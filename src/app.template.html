@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1F5C4A">
+<title>كلمة اليوم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F2F4EF; --surface: #FFFFFF; --text: #17201B; --muted: #56625B;
+  --green: #1F5C4A; --meaning: #1F5C4A; --hl: #DAEBE1; --reflect: #F7EDD9; --wrong: #F8E4DC;
+  --line: rgba(23, 32, 27, .14);
+  --ui: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --quran: "Amiri Quran", "Amiri", "Traditional Arabic", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0F1412; --surface: #18201C; --text: #E7EDE9; --muted: #9DAAA2;
+    --green: #3E8E73; --hl: #1F3A30; --reflect: #2E2618; --wrong: #3A211A;
+    --line: rgba(231, 237, 233, .16);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--ui); }
+body { min-height: 100dvh; display: flex; justify-content: center; }
+#app { width: 100%; max-width: 480px; min-height: 100dvh; display: flex; flex-direction: column; padding: 0 16px; }
+a { color: inherit; }
+.top { display: flex; justify-content: space-between; align-items: center; padding: 16px 0 8px; }
+.brand { font-family: var(--quran); font-size: 24px; text-decoration: none; color: var(--green); }
+.menu { font-size: 16px; color: var(--muted); text-decoration: none; padding: 8px 0 8px 8px; }
+main { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 8px 0 24px; }
+main.top-aligned { justify-content: flex-start; }
+.meta { color: var(--muted); font-size: 16px; text-align: center; }
+.verse { font-family: var(--quran); font-size: 30px; line-height: 2.05; text-align: center; margin: 0; }
+.verse + .verse { margin-top: 4px; }
+.verse.small { font-size: 25px; }
+mark { background: var(--hl); color: inherit; border-radius: 6px; padding: 0 6px; }
+.prompt { font-size: 22px; font-weight: 600; text-align: center; line-height: 1.6; margin: 4px 0 0; }
+.options { display: grid; gap: 10px; }
+.opt, .btn { font: inherit; cursor: pointer; border-radius: 14px; }
+.opt { display: flex; gap: 14px; align-items: center; text-align: right; background: var(--surface); color: var(--text);
+  border: 1.5px solid var(--line); padding: 14px 16px; font-size: 19px; min-height: 56px; }
+.opt .letter { color: var(--muted); font-weight: 600; min-width: 1.4em; }
+.opt.dont { color: var(--muted); justify-content: center; border-style: dashed; font-size: 17px; }
+.opt:hover { border-color: var(--green); }
+.btn { border: 0; padding: 16px; font-size: 19px; font-weight: 600; background: var(--green); color: #fff; flex: 1; min-height: 56px; }
+.btn.secondary { background: transparent; color: var(--text); border: 1.5px solid var(--line); }
+.opt:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+.actions { display: flex; gap: 10px; padding: 8px 0 24px; }
+.verdict { align-self: center; padding: 6px 18px; border-radius: 99px; font-weight: 600; font-size: 17px; background: var(--hl); }
+.verdict.wrong { background: var(--wrong); }
+.meaning { background: var(--meaning); color: #fff; border-radius: 18px; padding: 22px 20px; text-align: center; }
+.meaning .w { font-size: 17px; opacity: .85; }
+.meaning .m { font-size: 30px; font-weight: 600; line-height: 1.45; margin-top: 6px; }
+.meaning .n { font-size: 17px; margin-top: 10px; line-height: 1.7; opacity: .92; font-family: var(--ui); }
+.view { background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; line-height: 1.7; }
+.view .who { color: var(--muted); font-size: 15px; }
+.sabab { background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; line-height: 1.8; font-size: 17px; }
+.sabab h3 { margin: 0 0 4px; font-size: 15px; color: var(--muted); font-weight: 600; }
+.source { color: var(--muted); font-size: 15px; text-align: center; }
+.source a { text-decoration: none; border-bottom: 1px solid var(--line); }
+.reflection { background: var(--reflect); border-radius: 14px; padding: 16px; font-size: 19px; line-height: 1.75; text-align: center; }
+.note-line { color: var(--muted); font-size: 16px; text-align: center; }
+.center { text-align: center; }
+h1 { margin: 0; font-size: 22px; }
+.hero { font-family: var(--quran); font-size: 56px; color: var(--green); text-align: center; margin: 0; }
+.lead { font-size: 20px; line-height: 1.8; text-align: center; margin: 0; }
+.list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--surface);
+  border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px; text-decoration: none; min-height: 56px; font-size: 18px; }
+.row .side { color: var(--muted); font-size: 15px; white-space: nowrap; }
+.row.done .side { color: var(--green); font-weight: 600; }
+.row .q { font-family: var(--quran); font-size: 24px; }
+.stats { display: grid; gap: 6px; text-align: center; font-size: 19px; }
+.tool { display: flex; gap: 10px; flex-wrap: wrap; }
+.tool .btn { flex: 1 1 140px; font-size: 16px; min-height: 48px; padding: 10px; }
+.toggle { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 18px; padding: 6px 0; }
+.toggle input { width: 24px; height: 24px; accent-color: var(--green); }
+.fine { color: var(--muted); font-size: 15px; line-height: 1.8; }
+.seg { display: flex; gap: 8px; }
+.seg .btn { font-size: 17px; min-height: 48px; }
+.seg .btn.on { background: var(--green); color: #fff; }
+.seg .btn:not(.on) { background: transparent; color: var(--text); border: 1.5px solid var(--line); }
+.preview { width: 100%; max-width: 270px; align-self: center; border-radius: 12px; border: 1.5px solid var(--line); display: block; }
+h2 { font-size: 18px; margin: 14px 0 4px; }
+</style>
+</head>
+<body>
+<div id="app" aria-live="polite"></div>
+
+<script>
+/*__ENGINE__*/
+</script>
+<script>
+window.__KALIMA__ = /*__DATA__*/;
+</script>
+<script>
+(function () {
+"use strict";
+const E = KalimaEngine;
+const D = window.__KALIMA__;
+const NAME = "كلمة اليوم";
+const KEY = "kalima:v1";
+const app = document.getElementById("app");
+
+// ---------- البيانات ----------
+const byId = new Map(D.cards.map((c) => [c.id, c]));
+const catalog = {
+  surahNames: D.surahNames,
+  cards: D.cards.map((c) => ({ id: c.id, surah: c.surah, w: c.w, hasReview: !!c.review })),
+};
+// التسلسل (القسم ١٦): «الدين» أولًا، ثم السور من الناس إلى النبأ.
+const sequence = [...D.cards].sort(
+  (a, b) => (a.id === "S107-01" ? -1 : b.id === "S107-01" ? 1 : 0) || b.surah - a.surah || a.ayah - b.ayah,
+);
+const surahsAsc = [...new Set(D.cards.map((c) => c.surah))].sort((a, b) => a - b);
+
+// ---------- الحالة ----------
+let S = load() || { v: 1, welcomed: false, dayOffset: 0, pinned: null, engine: E.createInitialState() };
+function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* التخزين غير متاح: يعمل في الذاكرة */ } }
+const pad = (n) => String(n).padStart(2, "0");
+function today() {
+  const d = new Date(Date.now() + S.dayOffset * 864e5);
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+const uid = () => (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now());
+const dig = E.toArabicDigits;
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const seen = (id) => S.engine.words[id];
+const surahName = (n) => D.surahNames[n] || dig(n);
+
+function dispatch(event) {
+  const r = E.applyEvent(S.engine, { id: uid(), date: today(), ...event }, catalog);
+  if (r.applied) S.engine = r.state;
+  save();
+  return r;
+}
+
+function todaysCard() {
+  const t = today();
+  if (S.pinned && S.pinned.date === t) return byId.get(S.pinned.cardId);
+  const next = sequence.find((c) => !seen(c.id));
+  if (!next) return null;
+  S.pinned = { date: t, cardId: next.id };
+  save();
+  return next;
+}
+
+// ---------- مساعدات العرض ----------
+const normOptions = (q) => q.options.map((o, i) => (typeof o === "string" ? { id: "abc"[i], text: o } : o));
+const LETTERS = { a: "أ", b: "ب", c: "ج" };
+
+function highlight(text, word) {
+  const i = word ? text.indexOf(word) : -1;
+  if (i < 0) return esc(text);
+  return esc(text.slice(0, i)) + "<mark>" + esc(word) + "</mark>" + esc(text.slice(i + word.length));
+}
+const verseText = (surah, ayah) => D.verses[`${surah}:${ayah}`] || "";
+const verseHtml = (surah, ayah, word, small) =>
+  `<p class="verse${small ? " small" : ""}">﴿${highlight(verseText(surah, ayah), word)}﴾</p>`;
+const metaLine = (surah, ayah) => `سورة ${esc(surahName(surah))} · الآية ${dig(ayah)}`;
+
+function cardVerses(card) {
+  const list = [{ ayah: card.ayah, word: card.word }];
+  if (card.neighbour) list.push({ ayah: card.neighbour, word: null });
+  list.sort((a, b) => a.ayah - b.ayah);
+  return list.map((v) => verseHtml(card.surah, v.ayah, v.word)).join("");
+}
+
+function sourceLine(src) {
+  if (!src) return "";
+  const label = `${esc(src.scholar)}، ${esc(src.book)}`;
+  return `<div class="source">${src.url ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${label}</a>` : label}</div>`;
+}
+
+function shell(inner, actions, cls) {
+  return `<header class="top"><a class="brand" href="#/">${NAME}</a><a class="menu" href="#/surahs">السور</a></header>
+<main class="${cls || ""}">${inner}</main>${actions ? `<footer class="actions">${actions}</footer>` : ""}`;
+}
+function render(html) { app.innerHTML = html; window.scrollTo(0, 0); }
+
+// ---------- الشاشات ----------
+function renderWelcome() {
+  render(`<main>
+    <h1 class="hero">${NAME}</h1>
+    <p class="lead">كل يوم كلمة من جزء عمّ، ومعناها من كتب التفسير</p>
+    <p class="note-line">بدون تسجيل</p>
+  </main><footer class="actions"><button class="btn" data-act="start">ابدأ</button></footer>`);
+}
+
+function renderQuestion(card, mode) {
+  const q = mode === "review" ? card.review : card;
+  const opts = normOptions(q)
+    .map((o) => `<button class="opt" data-act="pick" data-id="${card.id}" data-mode="${mode}" data-opt="${o.id}">
+      <span class="letter">${LETTERS[o.id] || ""}</span><span>${esc(o.text)}</span></button>`)
+    .join("");
+  const verse = mode === "review" ? verseHtml(q.surah, q.ayah, q.word) : cardVerses(card);
+  const meta = mode === "review" ? `مراجعة · ${metaLine(q.surah, q.ayah)}` : metaLine(card.surah, card.ayah);
+  render(shell(`
+    <div class="meta">${meta}</div>
+    ${verse}
+    <p class="prompt">${esc(q.prompt)}</p>
+    <div class="options">${opts}
+      <button class="opt dont" data-act="pick" data-id="${card.id}" data-mode="${mode}" data-opt="">ما أدري</button>
+    </div>`));
+}
+
+function renderAnswer(card, mode, result, outcomes) {
+  const q = mode === "review" ? card.review : card;
+  const verdict = result === "correct" ? `<div class="verdict">صح</div>`
+    : result === "wrong" ? `<div class="verdict wrong">غير صحيح</div>` : "";
+  const verse = mode === "review" ? verseHtml(q.surah, q.ayah, q.word, true) : cardVerses(card);
+  const meta = mode === "review" ? `مراجعة · ${metaLine(q.surah, q.ayah)}` : metaLine(card.surah, card.ayah);
+
+  let body = "";
+  if (card.kind === "explain" && mode !== "review") {
+    body += (card.views || []).map((v) => `<div class="view">${v.by || v.who || v.scholar ? `<div class="who">${esc(v.by || v.who || v.scholar)}</div>` : ""}${esc(v.text || v.view || "")}</div>`).join("");
+    if (card.meaning) body += meaningBox(card);
+  } else {
+    body += meaningBox(q.meaning ? { ...q, w: card.w, note: mode === "review" ? null : card.note } : card);
+  }
+  if (mode !== "review") {
+    if (card.sabab) {
+      body += `<div class="sabab"><h3>${card.sabab.type === "context" ? "سياق الآيات" : "سبب النزول"}</h3>${esc(card.sabab.text)}
+        ${sourceLine(card.sabab.source)}</div>`;
+    }
+  }
+  body += sourceLine(q.source || card.source);
+  if (card.source2 && mode !== "review") body += sourceLine(card.source2);
+  if (mode !== "review" && card.reflection) body += `<div class="reflection">${esc(card.reflection)}</div>`;
+
+  const notes = (outcomes || []).map((o) => {
+    const seal = o.kind === "surah_completed"
+      ? ` <a href="#/share/seal/${o.surah}" class="menu">صورة المشاركة</a>` : "";
+    return `<div class="note-line">${esc(o.message)}${seal}</div>`;
+  }).join("");
+
+  const share = mode === "review" ? "" : `<button class="btn secondary" data-act="share" data-id="${card.id}">مشاركة</button>`;
+  render(shell(`<div class="meta">${meta}</div>${verse}${verdict}${body}${notes}`,
+    `${share}<button class="btn" data-act="next" data-mode="${mode}">التالي</button>`, "top-aligned"));
+}
+
+function meaningBox(c) {
+  return `<div class="meaning"><div class="w">«${esc(c.w)}»</div><div class="m">${esc(c.meaning)}</div>
+    ${c.note ? `<div class="n">${esc(c.note)}</div>` : ""}</div>`;
+}
+
+function renderDone() {
+  const d = E.describe(S.engine, catalog, today());
+  render(shell(`
+    <h1 class="center">خلصت كلمة اليوم</h1>
+    <div class="stats">${d.lines.map((l) => `<div>${esc(l)}</div>`).join("")}</div>`,
+    `<button class="btn secondary" data-act="todays">كلمة اليوم</button><a class="btn" href="#/surahs" style="text-align:center;text-decoration:none">تصفّح السور</a>`));
+}
+
+function renderAllDone() {
+  const d = E.describe(S.engine, catalog, today());
+  render(shell(`<h1 class="center">لا توجد كلمات جديدة الآن</h1>
+    <p class="lead">أنهيت كل كلمات هذه النسخة.</p>
+    <div class="stats">${d.lines.map((l) => `<div>${esc(l)}</div>`).join("")}</div>`,
+    `<a class="btn" href="#/surahs" style="text-align:center;text-decoration:none">تصفّح السور</a>`));
+}
+
+function renderSurahs() {
+  const d = E.describe(S.engine, catalog, today());
+  const sum = E.summary(S.engine, catalog, today());
+  const rows = surahsAsc.map((n) => {
+    const line = d.surahLines[n] || "";
+    const done = sum.surahs.find((x) => x.surah === n).complete;
+    return `<li><a class="row ${done ? "done" : ""}" href="#/surah/${n}"><span>سورة ${esc(surahName(n))}</span>
+      <span class="side">${S.engine.prefs.gamificationEnabled ? esc(line) : ""}</span></a></li>`;
+  }).join("");
+  const stats = d.lines.map((l) => `<div>${esc(l)}</div>`).join("");
+  render(shell(`
+    <h1>السور</h1>
+    ${stats ? `<div class="stats" style="text-align:right">${stats}</div>` : ""}
+    <ul class="list">${rows}</ul>
+    <a class="row" href="#/about"><span>عن التطبيق</span></a>`, "", "top-aligned"));
+}
+
+function renderSurah(n) {
+  const cards = D.cards.filter((c) => c.surah === n).sort((a, b) => a.ayah - b.ayah);
+  if (!cards.length) return renderSurahs();
+  const rows = cards.map((c) => {
+    const w = seen(c.id);
+    const mark = !w ? "" : w.masteredDate ? "ثابتة" : "✓";
+    return `<li><a class="row ${w ? "done" : ""}" href="#${c.id}"><span class="q">${esc(c.word)}</span>
+      <span class="side">الآية ${dig(c.ayah)} ${S.engine.prefs.gamificationEnabled ? esc(mark) : ""}</span></a></li>`;
+  }).join("");
+  render(shell(`<h1>سورة ${esc(surahName(n))}</h1><ul class="list">${rows}</ul>`,
+    `<a class="btn secondary" href="#/surahs" style="text-align:center;text-decoration:none">السور</a>`, "top-aligned"));
+}
+
+function renderAbout() {
+  const p = S.engine.prefs;
+  render(shell(`
+    <h1>عن التطبيق</h1>
+    <p class="fine">${NAME} تطبيق غير ربحي، بلا إعلانات وبلا تسجيل. كل يوم كلمة من جزء عمّ يظن القارئ أنه يفهمها، ثم معناها الموثّق. ولا يحلّ محل المصحف.</p>
+    <h2>المصادر</h2>
+    <p class="fine">التفسير: السعدي (تيسير الكريم الرحمن)، الطبري (جامع البيان)، ابن كثير (تفسير القرآن العظيم)، القرطبي (الجامع لأحكام القرآن).</p>
+    <h2>أسباب النزول</h2>
+    <p class="fine">لا تظهر إلا إذا وردت في صحيح البخاري أو صحيح مسلم، أو في «الصحيح المسند من أسباب النزول» للوادعي. وما عداها يُترك.</p>
+    <h2>نص القرآن</h2>
+    <p class="fine">${esc(D.textNotice)}</p>
+    <h2>حالة المحتوى</h2>
+    <p class="fine">${dig(D.cards.length)} بطاقة. ${esc(D.contentStatus)}</p>
+    <h2>الخصوصية</h2>
+    <p class="fine">لا حساب ولا تسجيل. تقدّمك محفوظ على هذا الجهاز فقط، فإذا مسحت بيانات المتصفح ضاع.</p>
+    <h2>العرض</h2>
+    <label class="toggle"><span>إظهار التقدّم (العدّ والسور المكتملة)</span><input type="checkbox" data-pref="gamificationEnabled" ${p.gamificationEnabled ? "checked" : ""}></label>
+    <label class="toggle"><span>إظهار الأرقام</span><input type="checkbox" data-pref="showNumbers" ${p.showNumbers ? "checked" : ""}></label>
+    <h2>أدوات التجربة</h2>
+    <div class="tool">
+      <button class="btn secondary" data-act="nextday">اليوم التالي</button>
+      <button class="btn secondary" data-act="reset">البدء من جديد</button>
+    </div>
+    <p class="fine">اليوم الحالي في التطبيق: ${esc(today())}</p>`, "", "top-aligned"));
+}
+
+// ---------- المشاركة (صورة ٩:١٦) ----------
+let shareState = null;
+
+async function renderShare(spec) {
+  shareState = { ...spec, kind: spec.kind };
+  const card = spec.id ? byId.get(spec.id) : null;
+  const isSeal = spec.kind === "seal";
+  const seg = isSeal || card.kind === "explain" ? "" : `<div class="seg">
+    <button class="btn ${spec.kind === "q" ? "on" : ""}" data-act="sharekind" data-kind="q">السؤال</button>
+    <button class="btn ${spec.kind === "a" ? "on" : ""}" data-act="sharekind" data-kind="a">الجواب</button></div>`;
+  render(shell(`${seg}<img class="preview" id="preview" alt="معاينة صورة المشاركة">`,
+    `<button class="btn secondary" data-act="close" data-id="${card ? card.id : ""}">إغلاق</button>
+     ${card ? `<button class="btn secondary" data-act="copylink" data-id="${card.id}">نسخ الرابط</button>` : ""}
+     <button class="btn" data-act="save">حفظ الصورة</button>`, "top-aligned"));
+  const cv = await drawShare(spec);
+  shareState.canvas = cv;
+  const img = document.getElementById("preview");
+  if (img) img.src = cv.toDataURL("image/png");
+}
+
+function wrapTokens(g, text, maxW) {
+  const words = text.split(" ");
+  const lines = [];
+  let cur = [];
+  let w = 0;
+  const space = g.measureText(" ").width;
+  for (const t of words) {
+    const tw = g.measureText(t).width;
+    if (cur.length && w + space + tw > maxW) { lines.push({ tokens: cur, w }); cur = []; w = 0; }
+    w += (cur.length ? space : 0) + tw;
+    cur.push(t);
+  }
+  if (cur.length) lines.push({ tokens: cur, w });
+  return lines;
+}
+
+async function drawShare(spec) {
+  try {
+    await Promise.all([
+      document.fonts.load('64px "Amiri Quran"', "ابت"),
+      document.fonts.load('600 40px "IBM Plex Sans Arabic"', "ابت"),
+    ]);
+  } catch (e) { /* الخط الاحتياطي */ }
+  const css = getComputedStyle(document.documentElement);
+  const UI = '"IBM Plex Sans Arabic", system-ui, sans-serif';
+  const Q = '"Amiri Quran", "Amiri", serif';
+  const colors = { bg: "#F2F4EF", surface: "#FFFFFF", text: "#17201B", muted: "#56625B", green: "#1F5C4A", hl: "#DAEBE1" };
+  void css;
+  const W = 1080, H = 1920, LEFT = 150, RIGHT = 930, MAXW = RIGHT - LEFT, CX = 540, LIMIT = 1500;
+  const cv = document.createElement("canvas");
+  cv.width = W; cv.height = H;
+
+  function paint(scale, startY) {
+    const g = cv.getContext("2d");
+    g.clearRect(0, 0, W, H);
+    g.fillStyle = colors.bg; g.fillRect(0, 0, W, H);
+    g.direction = "rtl"; g.textAlign = "right"; g.textBaseline = "alphabetic";
+    let y = startY;
+
+    const centered = (text, font, color, lh) => {
+      g.font = font; g.fillStyle = color;
+      for (const ln of wrapTokens(g, text, MAXW)) {
+        g.textAlign = "center"; g.fillText(ln.tokens.join(" "), CX, y); y += lh;
+      }
+    };
+
+    if (spec.kind === "seal") {
+      y = 760;
+      centered("أكملت كلمات", `${60 * scale}px ${UI}`, colors.muted, 90);
+      centered(`سورة ${surahName(spec.surah)}`, `${110 * scale}px ${Q}`, colors.green, 170);
+    } else {
+      const card = byId.get(spec.id);
+      g.font = `${40 * scale}px ${UI}`; g.fillStyle = colors.muted; g.textAlign = "center";
+      g.fillText(`سورة ${surahName(card.surah)} · الآية ${dig(card.ayah)}`, CX, y); y += 110 * scale;
+
+      // الآية بالكلمة المظلّلة، كل سطر في الوسط
+      const verses = [{ ayah: card.ayah, word: card.word }];
+      if (card.neighbour) verses.push({ ayah: card.neighbour, word: null });
+      verses.sort((a, b) => a.ayah - b.ayah);
+      const vf = `${64 * scale}px ${Q}`;
+      const lh = 118 * scale;
+      for (const v of verses) {
+        const text = `﴿${verseText(card.surah, v.ayah)}﴾`;
+        g.font = vf;
+        const wordTokens = v.word ? v.word.split(" ") : [];
+        for (const ln of wrapTokens(g, text, MAXW)) {
+          let x = CX + ln.w / 2;
+          const space = g.measureText(" ").width;
+          ln.tokens.forEach((t, i) => {
+            const tw = g.measureText(t).width;
+            const clean = t.replace(/[﴿﴾]/g, "");
+            if (wordTokens.includes(clean)) {
+              // الأقواس ملتصقة بأول الكلمة وآخرها: نقيس الكلمة وحدها حتى لا يشملها التظليل
+              const lead = t.startsWith("﴿") ? g.measureText("﴿").width : 0;
+              const cw = g.measureText(clean).width;
+              g.fillStyle = colors.hl;
+              g.fillRect(x - lead - cw - 10, y - 78 * scale, cw + 20, 112 * scale);
+            }
+            g.fillStyle = colors.text; g.textAlign = "right"; g.fillText(t, x, y);
+            x -= tw + space;
+          });
+          y += lh;
+        }
+      }
+      y += 40 * scale;
+
+      if (spec.kind === "q") {
+        centered(card.prompt, `600 ${52 * scale}px ${UI}`, colors.text, 84 * scale);
+        y += 20 * scale;
+        for (const o of normOptions(card)) {
+          g.font = `${44 * scale}px ${UI}`;
+          const lines = wrapTokens(g, o.text, MAXW - 140);
+          const h = Math.max(110, 70 + lines.length * 62) * scale;
+          g.fillStyle = colors.surface; g.strokeStyle = "rgba(23,32,27,.18)"; g.lineWidth = 3;
+          roundRect(g, LEFT, y, MAXW, h, 28); g.fill(); g.stroke();
+          g.fillStyle = colors.muted; g.textAlign = "right"; g.font = `600 ${44 * scale}px ${UI}`;
+          g.fillText(LETTERS[o.id] || "", RIGHT - 36, y + h / 2 + 15 * scale);
+          g.fillStyle = colors.text; g.font = `${44 * scale}px ${UI}`;
+          lines.forEach((ln, i) => g.fillText(ln.tokens.join(" "), RIGHT - 110, y + (h - lines.length * 62 * scale) / 2 + 46 * scale + i * 62 * scale));
+          y += h + 22 * scale;
+        }
+      } else {
+        // بطاقة الأقوال: كل قول وقائله بدل معنى واحد
+        const fs = card.views ? 56 : 76;
+        g.font = `600 ${fs * scale}px ${UI}`;
+        const texts = card.views ? card.views.map((v) => `${v.by}: ${v.text}`) : [card.meaning || ""];
+        const mLines = texts.flatMap((s, i) => wrapTokens(g, s, MAXW - 80).map((ln, j, arr) => ({ ...ln, gap: i < texts.length - 1 && j === arr.length - 1 })));
+        const lineH = (fs + 28) * scale;
+        const boxH = 70 + 64 * scale + mLines.length * lineH + mLines.filter((l) => l.gap).length * 30 * scale + 40;
+        g.fillStyle = colors.green; roundRect(g, LEFT, y, MAXW, boxH, 36); g.fill();
+        let by = y + 80 * scale;
+        g.fillStyle = "rgba(255,255,255,.85)"; g.font = `${40 * scale}px ${UI}`; g.textAlign = "center";
+        g.fillText(`«${card.w}»`, CX, by); by += 110 * scale;
+        g.fillStyle = "#fff"; g.font = `600 ${fs * scale}px ${UI}`;
+        for (const ln of mLines) { g.fillText(ln.tokens.join(" "), CX, by); by += lineH + (ln.gap ? 30 * scale : 0); }
+        y += boxH + 50 * scale;
+        if (card.source) {
+          g.fillStyle = colors.muted; g.font = `${38 * scale}px ${UI}`; g.textAlign = "center";
+          g.fillText(`${card.source.scholar}، ${card.source.book}`, CX, y); y += 60 * scale;
+        }
+      }
+    }
+    // اسم التطبيق في الأسفل ضمن الحدود الآمنة
+    g.fillStyle = colors.green; g.textAlign = "center"; g.font = `64px ${Q}`;
+    g.fillText(NAME, CX, 1480);
+    return y;
+  }
+
+  // نرسم أولًا لقياس الارتفاع، ثم نوسّط المحتوى بين الأعلى الآمن واسم التطبيق.
+  const TOP = 220, BOTTOM = 1380;
+  let scale = 1;
+  let endY = paint(scale, TOP);
+  while (endY - TOP > BOTTOM - TOP && scale > 0.55) { scale -= 0.08; endY = paint(scale, TOP); }
+  const height = endY - TOP;
+  paint(scale, TOP + Math.max(0, (BOTTOM - TOP - height) / 2));
+  return cv;
+}
+
+function roundRect(g, x, y, w, h, r) {
+  g.beginPath();
+  g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r);
+  g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
+}
+
+// ---------- التوجيه ----------
+function home() {
+  if (!S.welcomed) return renderWelcome();
+  const rev = E.dueReview(S.engine, catalog, today());
+  if (rev) return renderQuestion(byId.get(rev), "review");
+  const c = todaysCard();
+  if (!c) return renderAllDone();
+  if (seen(c.id)) return renderDone();
+  openQuestion(c);
+}
+
+function openQuestion(card) {
+  if (card.kind === "explain") {
+    const r = dispatch({ type: "card_seen", cardId: card.id });
+    return renderAnswer(card, "card", null, r.outcomes);
+  }
+  renderQuestion(card, "card");
+}
+
+function openCard(id) {
+  const card = byId.get(id);
+  if (!card) return home();
+  if (!S.welcomed) { S.welcomed = true; save(); } // الرابط المُرسل يفتح البطاقة مباشرة بلا شاشة البداية
+  const w = seen(id);
+  if (w) return renderAnswer(card, "card", w.result, []);
+  openQuestion(card);
+}
+
+function route() {
+  const h = location.hash;
+  let m;
+  if (!h || h === "#" || h === "#/") return home();
+  if (h === "#/surahs") return renderSurahs();
+  if (h === "#/about") return renderAbout();
+  if ((m = h.match(/^#\/surah\/(\d+)$/))) return renderSurah(Number(m[1]));
+  if ((m = h.match(/^#\/share\/seal\/(\d+)$/))) return renderShare({ kind: "seal", surah: Number(m[1]) });
+  if ((m = h.match(/^#(S\d+-\d+)$/))) return openCard(m[1]);
+  home();
+}
+
+// ---------- الأفعال ----------
+const ACTIONS = {
+  start() { S.welcomed = true; save(); home(); },
+  pick(el) {
+    const card = byId.get(el.dataset.id);
+    const mode = el.dataset.mode;
+    const q = mode === "review" ? card.review : card;
+    const opt = el.dataset.opt;
+    const result = !opt ? "unknown" : opt === q.correct ? "correct" : "wrong";
+    const r = dispatch({ type: mode === "review" ? "review_answered" : "card_seen", cardId: card.id, result });
+    renderAnswer(card, mode, result, r.outcomes);
+  },
+  next() { show("#/"); },
+  todays() { const c = todaysCard(); if (c) show("#" + c.id); },
+  share(el) { renderShare({ kind: byId.get(el.dataset.id).kind === "explain" ? "a" : "q", id: el.dataset.id }); },
+  sharekind(el) { renderShare({ kind: el.dataset.kind, id: shareState.id }); },
+  close(el) { show(el.dataset.id ? "#" + el.dataset.id : "#/"); },
+  save() {
+    if (!shareState || !shareState.canvas) return;
+    shareState.canvas.toBlob((blob) => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `kalima-${shareState.id || "surah-" + shareState.surah}-${shareState.kind}.png`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    }, "image/png");
+  },
+  copylink(el) {
+    const url = location.origin === "null" ? `${location.pathname}#${el.dataset.id}` : `${location.origin}${location.pathname}#${el.dataset.id}`;
+    const done = () => { el.textContent = "تم النسخ"; };
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, () => prompt("انسخ الرابط", url));
+    else prompt("انسخ الرابط", url);
+  },
+  nextday() { S.dayOffset += 1; save(); renderAbout(); },
+  reset() {
+    if (!confirm("يُمسح تقدّمك على هذا الجهاز. المتابعة؟")) return;
+    try { localStorage.removeItem(KEY); } catch (e) { /* لا شيء */ }
+    S = { v: 1, welcomed: false, dayOffset: 0, pinned: null, engine: E.createInitialState() };
+    show("#/");
+  },
+};
+
+/** ينتقل إلى المسار، ويعيد رسمه إن كان هو الحالي (hashchange لا يُطلق حينها). */
+function show(hash) {
+  const cur = location.hash || "#/";
+  if (cur === hash) route(); else location.hash = hash;
+}
+
+app.addEventListener("click", (e) => {
+  const el = e.target.closest("[data-act]");
+  if (el && ACTIONS[el.dataset.act]) { e.preventDefault(); ACTIONS[el.dataset.act](el); }
+});
+app.addEventListener("change", (e) => {
+  const key = e.target.dataset && e.target.dataset.pref;
+  if (key) dispatch({ type: "prefs_set", prefs: { [key]: e.target.checked } });
+});
+window.addEventListener("hashchange", route);
+route();
+window.__kalima = { get state() { return S; }, route };
+})();
+</script>
+</body>
+</html>
