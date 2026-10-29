@@ -119,7 +119,7 @@ const sequence = [...D.cards].sort(
 const surahsAsc = [...new Set(D.cards.map((c) => c.surah))].sort((a, b) => a - b);
 
 // ---------- الحالة ----------
-let S = load() || { v: 1, welcomed: false, dayOffset: 0, pinned: null, engine: E.createInitialState() };
+let S = load() || { v: 1, welcomed: false, dayOffset: 0, engine: E.createInitialState() };
 function load() { try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; } }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* التخزين غير متاح: يعمل في الذاكرة */ } }
 const pad = (n) => String(n).padStart(2, "0");
@@ -140,15 +140,8 @@ function dispatch(event) {
   return r;
 }
 
-function todaysCard() {
-  const t = today();
-  if (S.pinned && S.pinned.date === t) return byId.get(S.pinned.cardId);
-  const next = sequence.find((c) => !seen(c.id));
-  if (!next) return null;
-  S.pinned = { date: t, cardId: next.id };
-  save();
-  return next;
-}
+/** الكلمة التالية بالترتيب: تكمل السورة تلو السورة حتى تنتهي كل البطاقات. */
+const nextCard = () => sequence.find((c) => !seen(c.id)) || null;
 
 // ---------- مساعدات العرض ----------
 const normOptions = (q) => q.options.map((o, i) => (typeof o === "string" ? { id: "abc"[i], text: o } : o));
@@ -247,14 +240,6 @@ function renderAnswer(card, mode, result, outcomes) {
 function meaningBox(c) {
   return `<div class="meaning"><div class="w">«${esc(c.w)}»</div><div class="m">${esc(c.meaning)}</div>
     ${c.note ? `<div class="n">${esc(c.note)}</div>` : ""}</div>`;
-}
-
-function renderDone() {
-  const d = E.describe(S.engine, catalog, today());
-  render(shell(`
-    <h1 class="center">خلصت كلمة اليوم</h1>
-    <div class="stats">${d.lines.map((l) => `<div>${esc(l)}</div>`).join("")}</div>`,
-    `<button class="btn secondary" data-act="todays">كلمة اليوم</button><a class="btn" href="#/surahs" style="text-align:center;text-decoration:none">تصفّح السور</a>`));
 }
 
 function renderAllDone() {
@@ -490,9 +475,8 @@ function home() {
   if (!S.welcomed) return renderWelcome();
   const rev = E.dueReview(S.engine, catalog, today());
   if (rev) return renderQuestion(byId.get(rev), "review");
-  const c = todaysCard();
+  const c = nextCard();
   if (!c) return renderAllDone();
-  if (seen(c.id)) return renderDone();
   openQuestion(c);
 }
 
@@ -538,7 +522,6 @@ const ACTIONS = {
     renderAnswer(card, mode, result, r.outcomes);
   },
   next() { show("#/"); },
-  todays() { const c = todaysCard(); if (c) show("#" + c.id); },
   share(el) { renderShare({ kind: byId.get(el.dataset.id).kind === "explain" ? "a" : "q", id: el.dataset.id }); },
   sharekind(el) { renderShare({ kind: el.dataset.kind, id: shareState.id }); },
   close(el) { show(el.dataset.id ? "#" + el.dataset.id : "#/"); },
@@ -562,7 +545,7 @@ const ACTIONS = {
   reset() {
     if (!confirm("يُمسح تقدّمك على هذا الجهاز. المتابعة؟")) return;
     try { localStorage.removeItem(KEY); } catch (e) { /* لا شيء */ }
-    S = { v: 1, welcomed: false, dayOffset: 0, pinned: null, engine: E.createInitialState() };
+    S = { v: 1, welcomed: false, dayOffset: 0, engine: E.createInitialState() };
     show("#/");
   },
 };
