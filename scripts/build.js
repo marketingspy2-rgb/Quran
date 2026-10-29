@@ -98,8 +98,23 @@ const engineInline = `${engine}\nconst KalimaEngine = { ${names.join(", ")} };`;
 const TANZIL = "Tanzil Quran Text © 2007–2021 Tanzil Project، بترخيص CC BY 3.0، النسخ الحرفي فقط (tanzil.net).";
 const DEV = "نص تجريبي من موسوعة القرآن الكريم (quranenc.com) عبر حزمة quran-json، وليس نص Tanzil المعتمد. لا يُنشر.";
 const statusSet = [...new Set(cards.map((c) => c.editorial?.status))].join("، ");
+// اللطائف (اختيارية): مقاطع جزء عمّ، كل مقطع بنطاق آياته وأسئلته.
+const lataifPath = arg("lataif", has("data/juz_amma_lataif.json"));
+const lataifFile = lataifPath ? read(lataifPath) : null;
+const lataif = lataifFile ? lataifFile.passages : [];
+for (const p of lataif) {
+  const n = Object.keys(text[p.surah] ?? {}).length;
+  if (!n || p.from < 1 || p.to > n || p.from > p.to) err(`لطائف ${p.surah}:${p.from}-${p.to}`, "نطاق آيات غير صحيح");
+  if (!p.items?.length) err(`لطائف ${p.surah}:${p.from}-${p.to}`, "مقطع بلا لطائف");
+}
+if (errors.length) {
+  console.error(`فشل فحص اللطائف:\n` + errors.map((e) => " - " + e).join("\n"));
+  process.exit(1);
+}
 const data = {
   cards,
+  lataif,
+  lataifStatus: lataifFile?.status ?? "",
   verses,
   surahNames,
   textNotice: devText ? DEV : TANZIL,
@@ -114,5 +129,5 @@ mkdirSync(dirname(outPath), { recursive: true });
 writeFileSync(outPath, html);
 // لا فهرسة في محركات البحث ما دام المحتوى قيد المراجعة الشرعية.
 writeFileSync(resolve(dirname(outPath), "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n  Referrer-Policy: no-referrer\n");
-console.log(`${outPath}\n  بطاقات: ${cards.length}، آيات مضمّنة: ${Object.keys(verses).length}، الحجم: ${(html.length / 1024).toFixed(0)} ك.ب`);
+console.log(`${outPath}\n  بطاقات: ${cards.length}، مقاطع اللطائف: ${lataif.length}، آيات مضمّنة: ${Object.keys(verses).length}، الحجم: ${(html.length / 1024).toFixed(0)} ك.ب`);
 if (devText) console.warn("تنبيه: بُني بنص تجريبي. مرّر --text quran_uthmani.json (Tanzil) للنسخة الحقيقية.");

@@ -7,21 +7,43 @@
 <title>كلمة اليوم</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Naskh+Arabic:wght@400;500&family=Readex+Pro:wght@400;600&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg: #F2F4EF; --surface: #FFFFFF; --text: #17201B; --muted: #56625B;
-  --green: #1F5C4A; --meaning: #1F5C4A; --hl: #DAEBE1; --reflect: #F7EDD9; --wrong: #F8E4DC;
-  --line: rgba(23, 32, 27, .14);
+/* ثلاثة مظاهر يختارها القارئ من «عن التطبيق»: سكينة (الافتراضي الفاتح)، الليل (الافتراضي الداكن)، المخطوطة. */
+:root, :root[data-skin="sakina"] {
+  --bg: #FAFAF7; --surface: #FFFFFF; --text: #1A1A1A; --muted: #5E5E58;
+  --green: #3E6B57; --meaning: #3E6B57; --on-green: #FFFFFF; --hl: #E3EEE8; --reflect: #F1EFE6; --wrong: #F8E4DC;
+  --line: rgba(26, 26, 26, .13); --radius: 14px;
   --ui: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  --head: var(--ui);
   --quran: "Amiri Quran", "Amiri", "Traditional Arabic", serif;
+  color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0F1412; --surface: #18201C; --text: #E7EDE9; --muted: #9DAAA2;
-    --green: #3E8E73; --hl: #1F3A30; --reflect: #2E2618; --wrong: #3A211A;
-    --line: rgba(231, 237, 233, .16);
+  :root:not([data-skin]) {
+    --bg: #0E1626; --surface: #17223A; --text: #EDE7DA; --muted: #A3AEC2;
+    --green: #F2B35B; --meaning: #1F2C47; --on-green: #1A1206; --hl: #2A3A5C; --reflect: #22304D; --wrong: #3A2A2A;
+    --line: rgba(237, 231, 218, .14); --radius: 18px;
+    --ui: "Readex Pro", system-ui, sans-serif; --head: var(--ui);
+    --quran: "Scheherazade New", "Amiri Quran", "Amiri", serif;
+    color-scheme: dark;
   }
+}
+:root[data-skin="layl"] {
+  --bg: #0E1626; --surface: #17223A; --text: #EDE7DA; --muted: #A3AEC2;
+  --green: #F2B35B; --meaning: #1F2C47; --on-green: #1A1206; --hl: #2A3A5C; --reflect: #22304D; --wrong: #3A2A2A;
+  --line: rgba(237, 231, 218, .14); --radius: 18px;
+  --ui: "Readex Pro", system-ui, sans-serif; --head: var(--ui);
+  --quran: "Scheherazade New", "Amiri Quran", "Amiri", serif;
+  color-scheme: dark;
+}
+:root[data-skin="makhtuta"] {
+  --bg: #F4ECD8; --surface: #FBF6E9; --text: #2B2118; --muted: #5C4A36;
+  --green: #1F4A3A; --meaning: #1F4A3A; --on-green: #F4ECD8; --hl: #E6D7AE; --reflect: #EFE3C4; --wrong: #F1D9C8;
+  --line: rgba(138, 100, 32, .38); --radius: 3px;
+  --ui: "Amiri", "Traditional Arabic", serif; --head: "Reem Kufi", "Amiri", serif;
+  --quran: "Amiri Quran", "Amiri", serif;
+  color-scheme: light;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--ui); }
@@ -46,13 +68,13 @@ mark { background: var(--hl); color: inherit; border-radius: 6px; padding: 0 6px
 .opt .letter { color: var(--muted); font-weight: 600; min-width: 1.4em; }
 .opt.dont { color: var(--muted); justify-content: center; border-style: dashed; font-size: 17px; }
 .opt:hover { border-color: var(--green); }
-.btn { border: 0; padding: 16px; font-size: 19px; font-weight: 600; background: var(--green); color: #fff; flex: 1; min-height: 56px; }
+.btn { border: 0; padding: 16px; font-size: 19px; font-weight: 600; background: var(--green); color: var(--on-green); flex: 1; min-height: 56px; }
 .btn.secondary { background: transparent; color: var(--text); border: 1.5px solid var(--line); }
 .opt:focus-visible, .btn:focus-visible, a:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
 .actions { display: flex; gap: 10px; padding: 8px 0 24px; }
 .verdict { align-self: center; padding: 6px 18px; border-radius: 99px; font-weight: 600; font-size: 17px; background: var(--hl); }
 .verdict.wrong { background: var(--wrong); }
-.meaning { background: var(--meaning); color: #fff; border-radius: 18px; padding: 22px 20px; text-align: center; }
+.meaning { background: var(--meaning); color: var(--on-green); border-radius: var(--radius); padding: 22px 20px; text-align: center; }
 .meaning .w { font-size: 17px; opacity: .85; }
 .meaning .m { font-size: 30px; font-weight: 600; line-height: 1.45; margin-top: 6px; }
 .meaning .n { font-size: 17px; margin-top: 10px; line-height: 1.7; opacity: .92; font-family: var(--ui); }
@@ -82,10 +104,37 @@ h1 { margin: 0; font-size: 22px; }
 .fine { color: var(--muted); font-size: 15px; line-height: 1.8; }
 .seg { display: flex; gap: 8px; }
 .seg .btn { font-size: 17px; min-height: 48px; }
-.seg .btn.on { background: var(--green); color: #fff; }
+.seg .btn.on { background: var(--green); color: var(--on-green); }
 .seg .btn:not(.on) { background: transparent; color: var(--text); border: 1.5px solid var(--line); }
 .preview { width: 100%; max-width: 270px; align-self: center; border-radius: 12px; border: 1.5px solid var(--line); display: block; }
 h2 { font-size: 18px; margin: 14px 0 4px; }
+h1, h2, .brand { font-family: var(--head); }
+:root[data-skin="makhtuta"] .brand { font-family: "Reem Kufi", serif; }
+:root[data-skin="layl"] .meaning { color: var(--text); }
+:root[data-skin="layl"] .meaning .m { color: var(--green); }
+@media (prefers-color-scheme: dark) { :root:not([data-skin]) .meaning { color: var(--text); } :root:not([data-skin]) .meaning .m { color: var(--green); } }
+:root[data-skin="makhtuta"] .meaning { outline: 1px solid #A8803A; outline-offset: -7px; }
+:root[data-skin="makhtuta"] .opt, :root[data-skin="makhtuta"] .row, :root[data-skin="makhtuta"] .view,
+:root[data-skin="makhtuta"] .sabab, :root[data-skin="makhtuta"] .lataif, :root[data-skin="makhtuta"] .btn { border-radius: 3px; }
+/* اللطائف: قائمة منسدلة تحت الجواب، من المقطع الذي فيه الآية */
+.lataif { background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius); }
+.lataif > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 12px 16px; min-height: 52px; font-weight: 600; font-size: 18px; color: var(--green); font-family: var(--head); }
+.lataif > summary::-webkit-details-marker { display: none; }
+.lataif > summary .sub { display: block; font-weight: 400; font-size: 14px; color: var(--muted); font-family: var(--ui); }
+.lataif > summary .chev { transition: transform .2s; flex-shrink: 0; }
+.lataif[open] > summary .chev { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .lataif > summary .chev { transition: none; } }
+.lataif .items { display: grid; gap: 14px; padding: 0 16px 16px; }
+.lataif .item h3 { margin: 0 0 4px; font-size: 17px; line-height: 1.6; display: flex; gap: 8px; align-items: flex-start; }
+.lataif .item p { margin: 0; font-size: 17px; line-height: 1.8; }
+.lataif .kind { flex-shrink: 0; font-size: 13px; font-weight: 400; padding: 1px 10px; border-radius: 99px; background: var(--hl); margin-top: 3px; }
+.lataif .kind.l { background: var(--reflect); }
+.lataif .item.match { background: var(--hl); margin: 0 -8px; padding: 8px; border-radius: 10px; }
+.skins { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.skins .btn { font-size: 16px; min-height: 48px; }
+.skins .btn.on { background: var(--green); color: var(--on-green); }
+.skins .btn:not(.on) { background: transparent; color: var(--text); border: 1.5px solid var(--line); }
 </style>
 </head>
 <body>
@@ -117,6 +166,34 @@ const sequence = [...D.cards].sort(
   (a, b) => (a.id === "S107-01" ? -1 : b.id === "S107-01" ? 1 : 0) || b.surah - a.surah || a.ayah - b.ayah,
 );
 const surahsAsc = [...new Set(D.cards.map((c) => c.surah))].sort((a, b) => a - b);
+
+// ---------- المظهر ----------
+const SKIN_KEY = "kalima:skin";
+const SKINS = [["", "تلقائي"], ["sakina", "سكينة"], ["makhtuta", "المخطوطة"], ["layl", "الليل"]];
+function getSkin() { try { return localStorage.getItem(SKIN_KEY) || ""; } catch (e) { return ""; } }
+function applySkin(k) {
+  if (k) document.documentElement.setAttribute("data-skin", k); else document.documentElement.removeAttribute("data-skin");
+  try { if (k) localStorage.setItem(SKIN_KEY, k); else localStorage.removeItem(SKIN_KEY); } catch (e) { /* يعمل في الذاكرة */ }
+}
+applySkin(getSkin());
+
+// ---------- اللطائف ----------
+const LATAIF = D.lataif || [];
+const passageOf = (surah, ayah) => LATAIF.find((p) => p.surah === surah && ayah >= p.from && ayah <= p.to) || null;
+const bare = (s) => String(s).replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g, "").replace(/[ٱأإآ]/g, "ا").replace(/ى/g, "ي");
+function lataifBox(card) {
+  const p = passageOf(card.surah, card.ayah);
+  if (!p || !p.items.length) return "";
+  const w = bare(card.w || card.word || "");
+  const items = p.items.map((it) => {
+    const hit = w && bare(it.title).includes(w);
+    return `<div class="item${hit ? " match" : ""}"><h3><span class="kind${it.kind === "لطيفة" ? " l" : ""}">${esc(it.kind)}</span><span>${esc(it.title)}</span></h3><p>${esc(it.body)}</p></div>`;
+  }).join("");
+  const range = p.to > p.from ? `الآيات ${dig(p.from)}–${dig(p.to)}` : `الآية ${dig(p.from)}`;
+  return `<details class="lataif"><summary><span>اللطائف (${dig(p.items.length)})<span class="sub">${esc(p.title)} · ${range}</span></span>
+    <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+    <div class="items">${items}</div></details>`;
+}
 
 // ---------- الحالة ----------
 let S = load() || { v: 1, welcomed: false, dayOffset: 0, engine: E.createInitialState() };
@@ -225,6 +302,7 @@ function renderAnswer(card, mode, result, outcomes) {
   body += sourceLine(q.source || card.source);
   if (card.source2 && mode !== "review") body += sourceLine(card.source2);
   if (mode !== "review" && card.reflection) body += `<div class="reflection">${esc(card.reflection)}</div>`;
+  if (mode !== "review") body += lataifBox(card);
 
   const notes = (outcomes || []).map((o) => {
     const seal = o.kind === "surah_completed"
@@ -287,6 +365,8 @@ function renderAbout() {
     <p class="fine">${NAME} تطبيق غير ربحي، بلا إعلانات وبلا تسجيل. كل يوم كلمة من جزء عمّ يظن القارئ أنه يفهمها، ثم معناها الموثّق. ولا يحلّ محل المصحف.</p>
     <h2>المصادر</h2>
     <p class="fine">التفسير: السعدي (تيسير الكريم الرحمن)، الطبري (جامع البيان)، ابن كثير (تفسير القرآن العظيم)، القرطبي (الجامع لأحكام القرآن).</p>
+    <h2>اللطائف</h2>
+    <p class="fine">تحت كل جواب قائمة «اللطائف» للمقطع الذي فيه الآية: أسئلة مثل «لماذا هذه الكلمة دون غيرها؟» وفوائد من معاني كتب التفسير. ${esc(D.lataifStatus || "")}</p>
     <h2>أسباب النزول</h2>
     <p class="fine">لا تظهر إلا إذا وردت في صحيح البخاري أو صحيح مسلم، أو في «الصحيح المسند من أسباب النزول» للوادعي. وما عداها يُترك.</p>
     <h2>نص القرآن</h2>
@@ -295,6 +375,9 @@ function renderAbout() {
     <p class="fine">${dig(D.cards.length)} بطاقة. ${esc(D.contentStatus)}</p>
     <h2>الخصوصية</h2>
     <p class="fine">لا حساب ولا تسجيل. تقدّمك محفوظ على هذا الجهاز فقط، فإذا مسحت بيانات المتصفح ضاع.</p>
+    <h2>المظهر</h2>
+    <div class="skins" role="group" aria-label="المظهر">${SKINS.map(([k, label]) => `<button class="btn ${getSkin() === k ? "on" : ""}" data-act="skin" data-skin="${k}" aria-pressed="${getSkin() === k}">${label}</button>`).join("")}</div>
+    <p class="fine">«تلقائي» يتبع إعداد جهازك: سكينة في الوضع الفاتح، والليل في الوضع الداكن.</p>
     <h2>العرض</h2>
     <label class="toggle"><span>إظهار التقدّم (العدّ والسور المكتملة)</span><input type="checkbox" data-pref="gamificationEnabled" ${p.gamificationEnabled ? "checked" : ""}></label>
     <label class="toggle"><span>إظهار الأرقام</span><input type="checkbox" data-pref="showNumbers" ${p.showNumbers ? "checked" : ""}></label>
@@ -542,6 +625,7 @@ const ACTIONS = {
     else prompt("انسخ الرابط", url);
   },
   nextday() { S.dayOffset += 1; save(); renderAbout(); },
+  skin(el) { applySkin(el.dataset.skin); renderAbout(); },
   reset() {
     if (!confirm("يُمسح تقدّمك على هذا الجهاز. المتابعة؟")) return;
     try { localStorage.removeItem(KEY); } catch (e) { /* لا شيء */ }
