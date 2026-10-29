@@ -3,6 +3,9 @@ const fs = require("fs");
 const q = JSON.parse(fs.readFileSync(__dirname + "/../data/dev/quran-quranenc.json", "utf8")).surahs;
 const base = JSON.parse(fs.readFileSync(__dirname + "/../data/fixture-cards.json", "utf8")).cards;
 const strip = (s) => s.replace(/[ً-ٰٟۖ-ۭ]/g, "").replace(/ٱ/g, "ا");
+// بطاقة الوثيقة بتشكيل Tanzil: نطابقها مع نص quranenc المستعمل في هذا الاختبار.
+const align = (word, surah, ayah) => q[surah - 1].ayahs[ayah - 1].split(" ").find((tok) => strip(tok) === strip(word)) || word;
+for (const c of base) { c.word = align(c.word, c.surah, c.ayah); if (c.review) c.review.word = align(c.review.word, c.review.surah, c.review.ayah); }
 const mk = (surah, ayah, i, extra = {}) => {
   const word = q[surah - 1].ayahs[ayah - 1].split(" ")[0];
   return {

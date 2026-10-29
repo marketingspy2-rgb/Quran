@@ -51,40 +51,27 @@ const FONT = "/home/claude/nakhil/node_modules/@expo-google-fonts/amiri-quran/40
   await page.getByRole("button", { name: "إغلاق" }).click();
   await page.waitForFunction(() => /غير صحيح/.test(document.getElementById("app").innerText));
 
+  // «التالي» يأتي بالكلمة التالية بالترتيب، لا بشاشة «خلصت»
   await page.getByRole("button", { name: "التالي" }).click();
-  await page.waitForFunction(() => /خلصت/.test(document.getElementById("app").innerText));
-  t = await text();
-  assert.match(t, /خلصت كلمة اليوم/); assert.match(t, /عرفت كلمة واحدة من ٨/); assert.match(t, /عرفت كلمة واحدة هذا الأسبوع/);
-  assert.doesNotMatch(t, /[!！]/);
-  await shot("05-done");
-
-  // إعادة الفتح في اليوم نفسه تبقى على «خلصت»
-  await page.reload();
-  assert.match(await text(), /خلصت كلمة اليوم/);
-
-  // اليوم الثاني: كلمة جديدة (بطاقة شرح: الإخلاص تأتي بعد الناس)
-  await page.goto(url + "#/about");
-  await shot("06-about");
-  await page.getByRole("button", { name: "اليوم التالي" }).click();
-  await page.goto(url + "#/");
   await page.waitForFunction(() => /الناس/.test(document.getElementById("app").innerText));
-  t = await text();
-  assert.match(t, /الناس/);                       // التسلسل: من الناس
-  await shot("07-day2-question");
+  assert.doesNotMatch(await text(), /خلصت/);
+  await shot("05-next-card");
   await page.getByRole("button", { name: "ما أدري" }).click();
   assert.doesNotMatch(await text(), /صح|غير صحيح/);   // «ما أدري» بلا حكم
   await shot("08-dont-know");
   await page.getByRole("button", { name: "التالي" }).click();
-
-  // اليوم الثالث والرابع: لا مراجعة قبل الموعد، ثم المراجعة قبل كلمة اليوم
-  await page.goto(url + "#/about");
-  await page.getByRole("button", { name: "اليوم التالي" }).click();
-  await page.goto(url + "#/");
   await page.waitForFunction(() => /الإخلاص/.test(document.getElementById("app").innerText));
-  assert.doesNotMatch(await text(), /مراجعة/);
-  await shot("08b-explain");
+  await shot("08b-explain");                         // بطاقة الشرح تُعرض بلا اختبار
+  await page.getByRole("button", { name: "التالي" }).click();
+  await page.waitForFunction(() => /الكوثر/.test(document.getElementById("app").innerText));
+
+  // إعادة الفتح تكمل من حيث توقفت، بلا شاشة «خلصت»
+  await page.reload();
+  assert.match(await text(), /سورة الكوثر · الآية ١/);
+
+  // بعد ٣ أيام: المراجعة قبل الكلمة التالية
   await page.goto(url + "#/about");
-  await page.getByRole("button", { name: "اليوم التالي" }).click();
+  for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "اليوم التالي" }).click();
   await page.goto(url + "#/");
   await page.waitForFunction(() => /مراجعة/.test(document.getElementById("app").innerText));
   t = await text();
@@ -96,7 +83,7 @@ const FONT = "/home/claude/nakhil/node_modules/@expo-google-fonts/amiri-quran/40
   assert.ok(st.masteredDate, "الكلمة ثبتت بعد نجاح المراجعة");
   await shot("10-review-answer");
   await page.getByRole("button", { name: "التالي" }).click();
-  await page.waitForFunction(() => /الكوثر/.test(document.getElementById("app").innerText)); // بعد المراجعة تأتي كلمة اليوم
+  await page.waitForFunction(() => /الكوثر/.test(document.getElementById("app").innerText)); // بعد المراجعة تأتي الكلمة التالية
   assert.doesNotMatch(await text(), /مراجعة ·/);
 
   // رابط كلمة مباشر
@@ -113,6 +100,16 @@ const FONT = "/home/claude/nakhil/node_modules/@expo-google-fonts/amiri-quran/40
   await page.goto(url + "#/surah/107");
   assert.match(await text(), /ثابتة/);
   await shot("12-surah-words");
+
+  // الاستمرار حتى تنتهي كل البطاقات ثم رسالة النهاية
+  for (let i = 0; i < 30; i++) {
+    await page.goto(url + "#/");
+    if (/لا توجد كلمات جديدة/.test(await text())) break;
+    if (await page.locator(".opt.dont").count()) await page.locator(".opt.dont").click();
+    await page.getByRole("button", { name: "التالي" }).click().catch(() => {});
+  }
+  assert.match(await text(), /لا توجد كلمات جديدة الآن/);
+  await shot("14-all-done");
 
   // إيقاف التحفيز يخفي العدّ
   await page.goto(url + "#/about");
