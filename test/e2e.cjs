@@ -40,29 +40,36 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 
-  // First run
+  // First run: onboarding
   await page.goto(base);
   await page.waitForSelector('#start:not([hidden])');
   await page.evaluate(() => document.fonts.ready);
   await shot(page, '1-welcome');
-  await page.click('#begin');
+  await page.click('#onbSkip');
 
-  // Home: starts with الناس, lists every story
+  // Home: starts with الناس
   await page.waitForSelector('#home:not([hidden])');
-  assert.strictEqual(await page.textContent('#heroTitle'), 'الناس');
-  const count = await page.$$eval('#list li', l => l.length);
-  assert.strictEqual(count, 41, 'all stories listed');
+  await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الناس');
+  assert.ok(await page.$$eval('#shelves .card', l => l.length) > 20, 'shelves are filled');
   await shot(page, '2-home');
 
+  // Library lists every story, search works
+  await page.click('#tabs a[data-tab="library"]');
+  await page.waitForSelector('#library:not([hidden])');
+  assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 41, 'all stories in the library');
+  await page.fill('#q', 'فجر');
+  assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 1, 'search finds الفجر');
+  await page.fill('#q', '');
+
   // Story
-  await page.click('#hero');
+  await page.goto(base + '#an-nas');
   await page.waitForSelector('#rBody p');
   assert.strictEqual(await page.textContent('#rTitle'), 'الناس');
   assert.ok(await page.$$eval('#rBody .v', l => l.length) >= 6, 'verses are marked');
   assert.ok(await page.isHidden('#play'), 'no play button without narration');
   await shot(page, '3-story');
   await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
-  await page.waitForTimeout(400);
+  await page.waitForFunction(() => document.getElementById('after').classList.contains('done'));
   await shot(page, '4-story-end');
   assert.strictEqual(await page.textContent('#aNextTitle'), 'الفلق');
   await page.click('#aNext');
@@ -71,8 +78,14 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Back home: الناس is done, الفلق is next
   await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
-  await page.waitForFunction(() => document.getElementById('heroTitle').textContent === 'الفلق');
-  assert.match(await page.textContent('#homeCount'), /خلصت ١ من ٤١/);
+  await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الفلق');
+  assert.match(await page.textContent('#journeyMini'), /خلصت ١ من ٣٧/);
+
+  // Journey shows every surah, الناس done
+  await page.goto(base + '#journey');
+  await page.waitForSelector('#path .node');
+  assert.strictEqual(await page.$$eval('#path .node', l => l.length), 37);
+  assert.strictEqual(await page.$$eval('#path .node.done', l => l.length), 1);
 
   // Half-read story resumes where it stopped
   await page.goto(base + '#al-ikhlas');
@@ -81,7 +94,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.waitForTimeout(400);
   await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
-  assert.strictEqual(await page.textContent('#heroKicker'), 'كمّل من مكانك');
+  assert.strictEqual(await page.textContent('#hero .pill'), 'كمّل من مكانك');
   await page.click('#hero');
   await page.waitForSelector('#rBody p');
   await page.waitForTimeout(300);
@@ -96,10 +109,14 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await shot(page, '5-duha-playing');
   await page.click('#play');
 
-  // Text size
-  await page.goto(base + '#home');
+  // Reading settings: text size and page colour
+  await page.click('#aa');
   await page.click('#bigger');
-  assert.strictEqual(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--fs').trim()), '22px');
+  assert.strictEqual(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--fs').trim()), '21px');
+  await page.click('#themes [data-th="paper"]');
+  assert.strictEqual(await page.evaluate(() => document.documentElement.dataset.theme), 'paper');
+  await page.click('#themes [data-th="auto"]');
+  await page.click('#scrim');
 
   // No horizontal scroll at phone width
   for (const h of ['#home', '#an-naba-2']) {

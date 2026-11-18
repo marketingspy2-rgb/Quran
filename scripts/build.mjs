@@ -57,7 +57,7 @@ function build() {
   }
 
   const css = rd('src/style.css');
-  const js = rd('src/app.js');
+  const js = rd('src/art.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const version = crypto.createHash('sha256').update(css + js + data + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
