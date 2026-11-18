@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قصص السور</title>
+<meta name="description" content="كل سورة لها قصة. نحكي لك سور جزء عمّ من أولها لآخرها، كأننا جالسين نسولف.">
+<meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="قصص السور">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<div class="bar" id="bar" aria-hidden="true"></div>
+
+<main>
+<section class="screen" id="start" hidden>
+  <h1>كل سورة، لها قصة.</h1>
+  <p>نحكي لك السورة من أولها لآخرها، كأننا جالسين نسولف. ما تحتاج تعرف شي قبل. كل كلمة مهمة بنشرحها، وكل آية بنمشي معها خطوة خطوة.</p>
+  <p class="soft">بنبدأ بجزء عمّ، من سورة الناس لين النبأ.</p>
+  <button class="go" id="begin" type="button">يلا نبدأ ←</button>
+  <p class="draft">القصص مسودات، ولسه ما راجعها مختص شرعي.</p>
+</section>
+
+<section class="screen" id="home" hidden>
+  <p class="label" id="homeCount">القصص</p>
+  <a class="hero" id="hero" href="#">
+    <span class="kicker" id="heroKicker"></span>
+    <span class="t" id="heroTitle"></span>
+    <span class="s" id="heroSub"></span>
+    <span class="st" id="heroState"></span>
+  </a>
+  <p class="label">كل القصص</p>
+  <ol class="list" id="list"></ol>
+  <footer class="foot">
+    <p>القصص مسودات، ولسه ما راجعها مختص شرعي. كل معلومة فيها لها مصدر تلقاه في آخر القصة.</p>
+    <p class="size">حجم الخط: <button type="button" class="link" id="smaller" aria-label="صغّر الخط">أصغر</button> · <button type="button" class="link" id="bigger" aria-label="كبّر الخط">أكبر</button></p>
+    <p id="install" hidden></p>
+  </footer>
+</section>
+
+<article id="read" hidden>
+  <a class="back" href="#home">→ القصص</a>
+  <h1 id="rTitle"></h1>
+  <p class="sub" id="rSub"></p>
+  <p class="meta" id="rMeta"></p>
+  <div id="rBody" class="prose"></div>
+  <div class="after" id="after">
+    <p class="soft" id="aDone"></p>
+    <a class="next" id="aNext" href="#">
+      <span class="kicker">اللي بعدها</span>
+      <span class="t" id="aNextTitle"></span>
+      <span class="s" id="aNextSub"></span>
+    </a>
+    <p id="aFinal" hidden>وبهذا خلصت قصص جزء عمّ كلها، من الناس لين النبأ. تقدر ترجع لأي قصة متى ما بغيت.</p>
+    <div class="acts">
+      <button class="go" id="share" type="button">شارك القصة</button>
+      <a class="go" href="#home">ارجع للقصص</a>
+    </div>
+    <p id="copied" class="soft small" aria-live="polite"></p>
+  </div>
+  <div id="rSources"></div>
+</article>
+</main>
+
+<button id="play" type="button" aria-label="استمع" hidden><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="pz" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+
+<noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>
+<script>
+const STORIES = "__DATA__";
+const VERSION = "__VERSION__";
+/*JS*/
+</script>
+</body>
+</html>

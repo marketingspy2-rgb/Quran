@@ -1,0 +1,79 @@
+// Builds the app into dist/: one HTML shell, one fragment per story, the service worker.
+// Usage: node scripts/build.mjs [--out dist]
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { parseStory, renderStory, renderSources } from './story.mjs';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const argOut = process.argv.indexOf('--out');
+const out = path.resolve(argOut > 0 ? process.argv[argOut + 1] : path.join(root, 'dist'));
+const rd = p => fs.readFileSync(path.join(root, p), 'utf8');
+const WPM = 160; // calm reading pace for this kind of text
+
+export function loadStories() {
+  const dir = path.join(root, 'content/stories');
+  const stories = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseStory(fs.readFileSync(path.join(dir, f), 'utf8'), f));
+  // Reading order chosen for the project: from الناس up to النبأ, episodes in order.
+  stories.sort((a, b) => b.num - a.num || a.ep - b.ep);
+  const seen = new Set();
+  for (const s of stories) { if (seen.has(s.slug)) throw new Error(`duplicate slug ${s.slug}`); seen.add(s.slug); }
+  return stories;
+}
+
+function build() {
+  const stories = loadStories();
+  fs.rmSync(out, { recursive: true, force: true });
+  fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
+  fs.cpSync(path.join(root, 'public'), out, { recursive: true });
+
+  const index = [];
+  const files = [];
+  for (const s of stories) {
+    const narrFile = path.join(root, 'content/narration', s.file.replace(/\.md$/, '.json'));
+    const narration = fs.existsSync(narrFile) ? JSON.parse(fs.readFileSync(narrFile, 'utf8')) : null;
+    const { html, report } = renderStory(s, narration);
+    if (narration) {
+      const ratio = report.matched / report.words;
+      if (ratio < 0.97 || report.versesMatched !== narration.verses.length)
+        throw new Error(`${s.file}: narration no longer matches the text (words ${report.matched}/${report.words}, verses ${report.versesMatched}/${narration.verses.length}). Re-record or update content/narration.`);
+      console.log(`  ${s.file}: narration aligned ${report.matched}/${report.words} words, ${report.versesMatched} verses`);
+      // Reciter file per verse: audio/ayah/SSSAAA.mp3, or SSSAAA-part.mp3 when only part of the verse is quoted.
+      const ayah = narration.refs.map(r => {
+        const code = r.split(':').map(x => x.padStart(3, '0')).join('');
+        const name = [`${code}.mp3`, `${code}-part.mp3`].find(f => fs.existsSync(path.join(root, 'public/audio/ayah', f)));
+        if (!name) throw new Error(`${s.file}: no reciter audio for ${r} in public/audio/ayah`);
+        return `audio/ayah/${name}`;
+      });
+      for (const st of narration.steps) if (st.n && !fs.existsSync(path.join(root, 'public/audio', st.n))) throw new Error(`${s.file}: missing public/audio/${st.n}`);
+      const audio = { steps: narration.steps, refs: narration.refs, ayah, words: narration.words.map(w => [w[0], w[1], w[2]]) };
+      fs.writeFileSync(path.join(out, 'stories', `${s.slug}.audio.json`), JSON.stringify(audio));
+      files.push(`stories/${s.slug}.audio.json`);
+    }
+    fs.writeFileSync(path.join(out, 'stories', `${s.slug}.html`), html + '\n' + renderSources(s));
+    files.push(`stories/${s.slug}.html`);
+    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
+  }
+
+  const css = rd('src/style.css');
+  const js = rd('src/app.js');
+  const data = JSON.stringify(index);
+  const version = crypto.createHash('sha256').update(css + js + data + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+
+  const shell = rd('src/index.html')
+    .replace('/*CSS*/', () => css)
+    .replace('/*JS*/', () => js)
+    .replace('"__DATA__"', () => data)
+    .replace('__VERSION__', version);
+  fs.writeFileSync(path.join(out, 'index.html'), shell);
+
+  const precache = ['./', 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
+    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files];
+  fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
+
+  const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);
+  console.log(`built ${stories.length} stories into ${path.relative(root, out) || out} (shell ${kb} KB, version ${version})`);
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) build();

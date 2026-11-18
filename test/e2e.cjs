@@ -1,128 +1,129 @@
-// اختبار شامل بالمتصفح. الاستخدام: node test/e2e.cjs app.html outdir
-const { chromium } = require("playwright");
-const fs = require("fs");
-const assert = require("assert/strict");
-const [, , appPath, outDir] = process.argv;
-const FONT = "/home/claude/nakhil/node_modules/@expo-google-fonts/amiri-quran/400Regular/AmiriQuran_400Regular.ttf";
+// Browser check of the built app on a phone-sized screen.
+// Usage: node test/e2e.cjs dist [screenshot-dir]
+const { chromium, devices } = require('playwright');
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const assert = require('assert');
+
+const dir = path.resolve(process.argv[2] || 'dist');
+const shots = process.argv[3] && path.resolve(process.argv[3]);
+if (shots) fs.mkdirSync(shots, { recursive: true });
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.woff2': 'font/woff2', '.png': 'image/png', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json' };
+
+const server = http.createServer((req, res) => {
+  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  if (p.endsWith('/')) p += 'index.html';
+  const f = path.join(dir, p);
+  if (!f.startsWith(dir) || !fs.existsSync(f)) { res.writeHead(404); return res.end(); }
+  const data = fs.readFileSync(f);
+  const range = req.headers.range && /bytes=(\d+)-(\d*)/.exec(req.headers.range);
+  const type = TYPES[path.extname(f)] || 'application/octet-stream';
+  if (range) {
+    const a = +range[1], b = range[2] ? +range[2] : data.length - 1;
+    res.writeHead(206, { 'Content-Type': type, 'Content-Range': `bytes ${a}-${b}/${data.length}`, 'Accept-Ranges': 'bytes', 'Content-Length': b - a + 1 });
+    return res.end(data.subarray(a, b + 1));
+  }
+  res.writeHead(200, { 'Content-Type': type, 'Content-Length': data.length, 'Accept-Ranges': 'bytes' });
+  res.end(data);
+});
+
+const shot = async (page, name) => shots && page.screenshot({ path: path.join(shots, name + '.png') });
 
 (async () => {
-  fs.mkdirSync(outDir, { recursive: true });
-  const browser = await chromium.launch();
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 780 }, acceptDownloads: true });
+  await new Promise(r => server.listen(0, r));
+  const base = `http://localhost:${server.address().port}/`;
+  const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  const ctx = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 2 });
   const page = await ctx.newPage();
   const errors = [];
-  page.on("pageerror", (e) => errors.push(String(e)));
-  page.on("console", (m) => m.type() === "error" && !/net::ERR|Failed to load resource/.test(m.text()) && errors.push(m.text()));
-  await page.route("**/fonts.googleapis.com/**", (r) => r.fulfill({ contentType: "text/css", body: `@font-face{font-family:"Amiri Quran";src:url(https://fonts.gstatic.com/a.ttf)}` }));
-  await page.route("**/fonts.gstatic.com/**", (r) => r.fulfill({ contentType: "font/ttf", headers: { "access-control-allow-origin": "*" }, body: fs.readFileSync(FONT) }));
-  const url = "file://" + appPath;
-  const shot = (n) => page.screenshot({ path: `${outDir}/${n}.png` });
-  const text = () => page.locator("#app").innerText();
+  page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 
-  await page.goto(url);
-  assert.match(await text(), /كل يوم كلمة من جزء عمّ/);
-  await shot("01-welcome");
-  await page.getByRole("button", { name: "ابدأ" }).click();
+  // First run
+  await page.goto(base);
+  await page.waitForSelector('#start:not([hidden])');
+  await page.evaluate(() => document.fonts.ready);
+  await shot(page, '1-welcome');
+  await page.click('#begin');
 
-  // اليوم الأول: «الدين» أولًا
-  assert.match(await text(), /سورة الماعون · الآية ١/);
-  assert.match(await text(), /وش معنى «الدين» هنا؟/);
-  assert.equal(await page.locator("mark").count(), 1);
-  await shot("02-question");
-  await page.getByRole("button", { name: /الإسلام والتدين/ }).click();
-  let t = await text();
-  assert.match(t, /غير صحيح/); assert.match(t, /يوم الحساب والجزاء/); assert.match(t, /السعدي، تيسير الكريم الرحمن/);
-  assert.match(t, /وش العلاقة بين تكذيب الحساب/);
-  await shot("03-answer-wrong");
+  // Home: starts with الناس, lists every story
+  await page.waitForSelector('#home:not([hidden])');
+  assert.strictEqual(await page.textContent('#heroTitle'), 'الناس');
+  const count = await page.$$eval('#list li', l => l.length);
+  assert.strictEqual(count, 41, 'all stories listed');
+  await shot(page, '2-home');
 
-  // المشاركة
-  await page.getByRole("button", { name: "مشاركة" }).click();
-  await page.waitForFunction(() => document.getElementById("preview")?.src.startsWith("data:image/png"));
-  await shot("04-share-q");
-  const dl = page.waitForEvent("download");
-  await page.getByRole("button", { name: "حفظ الصورة" }).click();
-  const d = await dl; const qpath = `${outDir}/share-q.png`; await d.saveAs(qpath);
-  await page.getByRole("button", { name: "الجواب", exact: true }).click();
-  await page.waitForFunction(() => document.querySelector(".seg .btn.on")?.textContent === "الجواب");
-  await page.waitForFunction(() => document.getElementById("preview")?.src.startsWith("data:image/png"));
-  const dl2 = page.waitForEvent("download");
-  await page.getByRole("button", { name: "حفظ الصورة" }).click();
-  await (await dl2).saveAs(`${outDir}/share-a.png`);
-  await page.getByRole("button", { name: "إغلاق" }).click();
-  await page.waitForFunction(() => /غير صحيح/.test(document.getElementById("app").innerText));
+  // Story
+  await page.click('#hero');
+  await page.waitForSelector('#rBody p');
+  assert.strictEqual(await page.textContent('#rTitle'), 'الناس');
+  assert.ok(await page.$$eval('#rBody .v', l => l.length) >= 6, 'verses are marked');
+  assert.ok(await page.isHidden('#play'), 'no play button without narration');
+  await shot(page, '3-story');
+  await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+  await page.waitForTimeout(400);
+  await shot(page, '4-story-end');
+  assert.strictEqual(await page.textContent('#aNextTitle'), 'الفلق');
+  await page.click('#aNext');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'الفلق');
 
-  // «التالي» يأتي بالكلمة التالية بالترتيب، لا بشاشة «خلصت»
-  await page.getByRole("button", { name: "التالي" }).click();
-  await page.waitForFunction(() => /الناس/.test(document.getElementById("app").innerText));
-  assert.doesNotMatch(await text(), /خلصت/);
-  await shot("05-next-card");
-  await page.getByRole("button", { name: "ما أدري" }).click();
-  assert.doesNotMatch(await text(), /صح|غير صحيح/);   // «ما أدري» بلا حكم
-  await shot("08-dont-know");
-  await page.getByRole("button", { name: "التالي" }).click();
-  await page.waitForFunction(() => /الإخلاص/.test(document.getElementById("app").innerText));
-  await shot("08b-explain");                         // بطاقة الشرح تُعرض بلا اختبار
-  await page.getByRole("button", { name: "التالي" }).click();
-  await page.waitForFunction(() => /الكوثر/.test(document.getElementById("app").innerText));
+  // Back home: الناس is done, الفلق is next
+  await page.goto(base + '#home');
+  await page.waitForSelector('#home:not([hidden])');
+  await page.waitForFunction(() => document.getElementById('heroTitle').textContent === 'الفلق');
+  assert.match(await page.textContent('#homeCount'), /خلصت ١ من ٤١/);
 
-  // إعادة الفتح تكمل من حيث توقفت، بلا شاشة «خلصت»
-  await page.reload();
-  assert.match(await text(), /سورة الكوثر · الآية ١/);
+  // Half-read story resumes where it stopped
+  await page.goto(base + '#al-ikhlas');
+  await page.waitForSelector('#rBody p');
+  await page.evaluate(() => { const h = document.documentElement; scrollTo(0, (h.scrollHeight - h.clientHeight) * 0.5); });
+  await page.waitForTimeout(400);
+  await page.goto(base + '#home');
+  await page.waitForSelector('#home:not([hidden])');
+  assert.strictEqual(await page.textContent('#heroKicker'), 'كمّل من مكانك');
+  await page.click('#hero');
+  await page.waitForSelector('#rBody p');
+  await page.waitForTimeout(300);
+  const f = await page.evaluate(() => { const h = document.documentElement; return h.scrollTop / (h.scrollHeight - h.clientHeight); });
+  assert.ok(f > 0.4 && f < 0.6, 'resumed near the middle, got ' + f);
 
-  // بعد ٣ أيام: المراجعة قبل الكلمة التالية
-  await page.goto(url + "#/about");
-  for (let i = 0; i < 3; i++) await page.getByRole("button", { name: "اليوم التالي" }).click();
-  await page.goto(url + "#/");
-  await page.waitForFunction(() => /مراجعة/.test(document.getElementById("app").innerText));
-  t = await text();
-  assert.match(t, /مراجعة · سورة الإنفطار · الآية ٩/);
-  await shot("09-review");
-  await page.getByRole("button", { name: /يوم الحساب والجزاء/ }).click();
-  assert.match(await text(), /صح/);
-  const st = await page.evaluate(() => window.__kalima.state.engine.words["S107-01"]);
-  assert.ok(st.masteredDate, "الكلمة ثبتت بعد نجاح المراجعة");
-  await shot("10-review-answer");
-  await page.getByRole("button", { name: "التالي" }).click();
-  await page.waitForFunction(() => /الكوثر/.test(document.getElementById("app").innerText)); // بعد المراجعة تأتي الكلمة التالية
-  assert.doesNotMatch(await text(), /مراجعة ·/);
+  // Narrated story: words light up while it plays
+  await page.goto(base + '#ad-duha');
+  await page.waitForSelector('#play:not([hidden])');
+  await page.click('#play');
+  await page.waitForSelector('.w.now', { timeout: 8000 });
+  await shot(page, '5-duha-playing');
+  await page.click('#play');
 
-  // رابط كلمة مباشر
-  const p2 = await ctx.newPage();
-  await p2.goto(url + "#S108-02");
-  assert.match(await p2.locator("#app").innerText(), /سورة الكوثر · الآية ٢/);
-  await p2.close();
+  // Text size
+  await page.goto(base + '#home');
+  await page.click('#bigger');
+  assert.strictEqual(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--fs').trim()), '22px');
 
-  // قائمة السور وكلمات السورة
-  await page.goto(url + "#/surahs");
-  t = await text();
-  assert.match(t, /سورة الماعون/);
-  await shot("11-surahs");
-  await page.goto(url + "#/surah/107");
-  assert.match(await text(), /ثابتة/);
-  await shot("12-surah-words");
-
-  // الاستمرار حتى تنتهي كل البطاقات ثم رسالة النهاية
-  for (let i = 0; i < 30; i++) {
-    await page.goto(url + "#/");
-    if (/لا توجد كلمات جديدة/.test(await text())) break;
-    if (await page.locator(".opt.dont").count()) await page.locator(".opt.dont").click();
-    await page.getByRole("button", { name: "التالي" }).click().catch(() => {});
+  // No horizontal scroll at phone width
+  for (const h of ['#home', '#an-naba-2']) {
+    await page.goto(base + h); await page.waitForTimeout(300);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
   }
-  assert.match(await text(), /لا توجد كلمات جديدة الآن/);
-  await shot("14-all-done");
 
-  // إيقاف التحفيز يخفي العدّ
-  await page.goto(url + "#/about");
-  await page.getByLabel("إظهار التقدّم").uncheck();
-  await page.goto(url + "#/surahs");
-  assert.doesNotMatch(await text(), /عرفت/);
+  // Offline: once the service worker is in, stories open without network
+  await page.goto(base);
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.reload();
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  await ctx.setOffline(true);
+  await page.goto(base + '#an-naziat-1');
+  await page.waitForSelector('#rBody p');
+  await ctx.setOffline(false);
 
-  // الوضع الداكن
-  await page.emulateMedia({ colorScheme: "dark" });
-  await page.goto(url + "#S107-01");
-  await shot("13-dark-answer");
+  // Dark mode
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.goto(base + '#al-asr'); await page.waitForSelector('#rBody p');
+  await shot(page, '6-dark');
 
-  assert.deepEqual(errors, []);
-  await browser.close();
-  console.log("e2e ok");
-})().catch((e) => { console.error(e); process.exit(1); });
+  const real = errors.filter(e => !/net::ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e));
+  assert.deepStrictEqual(real, [], 'no page errors');
+  await browser.close(); server.close();
+  console.log('e2e ok');
+})().catch(e => { console.error(e); process.exit(1); });
