@@ -102,3 +102,19 @@ test('all real stories parse, in reading order from الناس back to الفا�
     assert.ok(s.sources.length > 0, s.file + ' has sources');
   }
 });
+
+test('glossary marks a hard verse word once, and skips words the story already explains', () => {
+  const s = parseStory(md.replace('**قُلْ هُوَ اللَّهُ أَحَدٌ**', '**قُلْ هُوَ اللَّهُ أَحَدٌ، اللَّهُ الصَّمَدُ**'), '112-al-ikhlas.md');
+  const gl = [
+    { id: 'ahad', match: ['احد'], surahs: [112] },
+    { id: 'allah', match: ['الله'], surahs: [112] },
+    { id: 'samad', match: ['الصمد'], surahs: [113] },
+  ];
+  const { html, report } = renderStory(s, null, gl);
+  assert.deepStrictEqual(report.glossed, ['allah', 'ahad']);
+  assert.strictEqual((html.match(/data-g="allah"/g) || []).length, 1, 'first occurrence only');
+  assert.match(html, /<span class="g" data-g="ahad" role="button" tabindex="0">أَحَدٌ<\/span>/);
+  assert.doesNotMatch(html, /data-g="samad"/, 'other surah');
+  const explained = parseStory(md.replace('وش رأيك؟', '«أحد» يعني واحد. وش رأيك؟'), '112-al-ikhlas.md');
+  assert.deepStrictEqual(renderStory(explained, null, gl).report.glossed, ['allah'], 'prose already explains أحد');
+});
