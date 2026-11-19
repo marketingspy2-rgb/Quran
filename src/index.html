@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>قصص السور</title>
-<meta name="description" content="كل سورة لها قصة. سور جزء عمّ محكية من أولها لآخرها، كأننا جالسين نسولف.">
+<meta name="description" content="كل سورة لها قصة. سور القرآن كلها محكية من أولها لآخرها، كأننا جالسين نسولف.">
 <meta name="theme-color" content="#F4F4F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C0C0F" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="noindex">
@@ -15,8 +15,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="preload" href="fonts/readex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/vazirmatn-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /*CSS*/
 </style>
@@ -29,7 +29,7 @@
     <div class="onb-track" id="onbTrack">
       <div class="onb-slide"><div class="onb-art" data-art="93"></div><h1>كل سورة،<br>لها قصة.</h1><p>نحكي لك السورة من أولها لآخرها، كأننا جالسين نسولف. ما تحتاج تعرف شي قبل.</p></div>
       <div class="onb-slide"><div class="onb-art" data-art="108"></div><h1>اقرأها<br>أو اسمعها.</h1><p>الآيات بصوت قارئ حقيقي، والكلام ينوّر قدامك كلمة كلمة وانت تسمع.</p></div>
-      <div class="onb-slide"><div class="onb-art" data-art="90"></div><h1>رحلة جزء عمّ،<br>سورة سورة.</h1><p>من الناس لين النبأ. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p></div>
+      <div class="onb-slide"><div class="onb-art" data-art="90"></div><h1>رحلة المصحف،<br>سورة سورة.</h1><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p></div>
     </div>
     <div class="onb-foot">
       <div class="dots" id="onbDots"><i class="on"></i><i></i><i></i></div>
@@ -56,7 +56,7 @@
   <header class="top"><h1 class="h-title">المكتبة</h1></header>
   <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="دوّر على سورة" autocomplete="off"></label>
   <div class="chips" id="chips" role="tablist"></div>
-  <div class="grid" id="grid"></div>
+  <div id="grid"></div>
   <p class="empty" id="empty" hidden>ما لقينا سورة بهالاسم.</p>
 </section>
 
@@ -64,7 +64,7 @@
 <section class="view tabbed" id="journey" hidden>
   <header class="top"><h1 class="h-title">رحلتي</h1></header>
   <div class="stats" id="stats"></div>
-  <p class="j-hint">جزء عمّ من الناس لين النبأ. كل دائرة سورة، اضغط عليها وابدأ.</p>
+  <p class="j-hint">المصحف كله، من الناس لين الفاتحة. كل دائرة سورة، اضغط عليها وابدأ.</p>
   <div class="path" id="path"></div>
   <div class="j-tools">
     <button class="btn ghost small" id="reset" type="button">ابدأ الرحلة من جديد</button>
@@ -101,7 +101,7 @@
         <div class="next-in"><span class="kicker">اللي بعدها</span><span class="t" id="aNextTitle"></span><span class="s" id="aNextSub"></span></div>
         <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </a>
-      <p class="final" id="aFinal" hidden>وبهذا خلصت قصص جزء عمّ كلها، من الناس لين النبأ.</p>
+      <p class="final" id="aFinal" hidden>وبهذا خلصت قصص المصحف كله، من الناس لين الفاتحة.</p>
       <div class="acts">
         <button class="btn primary" id="share" type="button">شارك القصة</button>
         <a class="btn ghost" href="#home">الرئيسية</a>

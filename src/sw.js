@@ -1,4 +1,4 @@
-// Offline support: the app shell, fonts and every story are cached on install.
+// Offline support: the app shell, fonts and Juz Amma are cached on install; any other story is cached the first time it is opened.
 // Audio is streamed from the network (browsers request it in ranges).
 const CACHE = 'qisas-__VERSION__';
 const PRECACHE = "__PRECACHE__";
@@ -25,5 +25,8 @@ self.addEventListener('fetch', e => {
     }).catch(() => caches.match('./')));
     return;
   }
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req)));
+  e.respondWith(caches.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req).then(r => {
+    if (r.ok && url.pathname.includes('/stories/')) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
+    return r;
+  })));
 });

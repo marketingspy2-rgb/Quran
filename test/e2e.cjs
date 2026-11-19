@@ -56,7 +56,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Library lists every story, search works
   await page.click('#tabs a[data-tab="library"]');
   await page.waitForSelector('#library:not([hidden])');
-  assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 41, 'all stories in the library');
+  assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 114, 'every surah in the library');
   await page.fill('#q', 'فجر');
   assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 1, 'search finds الفجر');
   await page.fill('#q', '');
@@ -79,12 +79,12 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
   await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الفلق');
-  assert.match(await page.textContent('#journeyMini'), /خلصت ١ من ٣٧/);
+  assert.match(await page.textContent('#journeyMini'), /خلصت ١ من ١١٤/);
 
   // Journey shows every surah, الناس done
   await page.goto(base + '#journey');
   await page.waitForSelector('#path .node');
-  assert.strictEqual(await page.$$eval('#path .node', l => l.length), 37);
+  assert.strictEqual(await page.$$eval('#path .node', l => l.length), 114);
   assert.strictEqual(await page.$$eval('#path .node.done', l => l.length), 1);
 
   // Half-read story resumes where it stopped

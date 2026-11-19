@@ -1,19 +1,18 @@
-@font-face{font-family:"Readex";font-weight:500;font-display:swap;src:url(fonts/readex-arabic-500.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Readex";font-weight:700;font-display:swap;src:url(fonts/readex-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Readex";font-weight:500;font-display:swap;src:url(fonts/readex-latin-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:"Readex";font-weight:700;font-display:swap;src:url(fonts/readex-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:"Plex";font-weight:400;font-display:swap;src:url(fonts/plex-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Plex";font-weight:600;font-display:swap;src:url(fonts/plex-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Plex";font-weight:700;font-display:swap;src:url(fonts/plex-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Plex";font-weight:400;font-display:swap;src:url(fonts/plex-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:"Plex";font-weight:600 700;font-display:swap;src:url(fonts/plex-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Vazirmatn";font-weight:400;font-display:swap;src:url(fonts/vazirmatn-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:500;font-display:swap;src:url(fonts/vazirmatn-arabic-500.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:600;font-display:swap;src:url(fonts/vazirmatn-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:700;font-display:swap;src:url(fonts/vazirmatn-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:800;font-display:swap;src:url(fonts/vazirmatn-arabic-800.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:400;font-display:swap;src:url(fonts/vazirmatn-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Vazirmatn";font-weight:600;font-display:swap;src:url(fonts/vazirmatn-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Vazirmatn";font-weight:700;font-display:swap;src:url(fonts/vazirmatn-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
 
 /* Layout: phone-first app shell. Art-filled cards on a quiet neutral ground; reading is a sheet sliding over the surah's cover. */
 :root{
   --bg:#F4F4F6;--surface:#FFFFFF;--surface2:#ECECF0;--text:#121216;--soft:#686A73;--faint:#9C9EA6;--line:rgba(18,18,22,.08);
   --brand:#E4572E;--brand-ink:#C2441F;--on-brand:#FFFFFF;--hl:rgba(228,87,46,.16);--glass:rgba(255,255,255,.72);--shadow:0 10px 30px -12px rgba(20,20,40,.28);
   --ink:var(--brand-ink);--fs:20px;
-  --display:"Readex","Plex",system-ui,sans-serif;--body:"Plex",system-ui,sans-serif;
+  --display:"Vazirmatn",system-ui,sans-serif;--body:"Vazirmatn",system-ui,sans-serif;
   --r-lg:26px;--r-md:18px;--tabh:64px;
   color-scheme:light;
 }
@@ -176,6 +175,17 @@ svg{display:block}
 .sheet-body{position:relative;margin-top:-28px;border-radius:28px 28px 0 0;background:var(--bg);padding:38px 0 calc(130px + env(safe-area-inset-bottom,0px));transition:background-color .3s}
 .prose,.finish,.recap{max-width:38rem;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
 .prose p{font-size:var(--fs);line-height:2.05;margin:0 0 1.15em}
+.prose h2{font-family:var(--display);font-weight:800;font-size:calc(var(--fs) * 1.12);line-height:1.5;margin:2.1em 0 .7em;color:var(--ink,var(--text));text-wrap:balance}
+.prose h2:first-child{margin-top:.4em}
+.prose ul,.prose ol{font-size:var(--fs);line-height:1.95;margin:0 0 1.2em;padding-inline-start:1.3em}
+.prose li{margin:0 0 .45em}
+.prose li::marker{color:var(--ink,var(--soft))}
+.prose strong{font-weight:700}
+.prose p.note{font-size:calc(var(--fs) * .78);line-height:1.9;color:var(--faint);border-inline-start:3px solid var(--line);padding-inline-start:12px;margin:-.3em 0 1.3em}
+.grp{font-family:var(--display);font-weight:800;font-size:18px;margin:26px 0 12px;color:var(--soft)}
+.grp:first-child{margin-top:6px}
+.grid{content-visibility:auto;contain-intrinsic-size:auto 600px}
+.juz-mark{position:absolute;inset-inline:0;width:max-content;margin:0 auto;z-index:1;font-family:var(--display);font-weight:700;font-size:12px;color:var(--soft);background:var(--bg);padding:2px 12px;border-radius:999px;box-shadow:0 0 0 1px var(--line);pointer-events:none}
 .prose.loading{min-height:60vh}
 .prose .skel{height:16px;border-radius:8px;background:var(--surface2);margin:0 0 18px;animation:shimmer 1.2s ease-in-out infinite alternate}
 @keyframes shimmer{to{opacity:.45}}

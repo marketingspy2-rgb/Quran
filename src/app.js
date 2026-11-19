@@ -4,7 +4,9 @@ const $ = id => document.getElementById(id);
 const AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 const root = document.documentElement;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const ORD = ['', 'الأولى', 'الثانية', 'الثالثة'];
+const ORD = ['', 'الأولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة', 'التاسعة', 'العاشرة', 'الحادية عشرة', 'الثانية عشرة'];
+// Juz labels: a story is filed under the juz where its surah ends; البقرة covers 1-3 and النساء 5-6.
+const juzLabel = j => j === 3 ? 'الأجزاء ١ إلى ٣' : j === 6 ? 'الجزءان ٥ و٦' : j === 1 ? 'الجزء الأول' : 'الجزء ' + AR(j);
 const SIZES = [17, 19, 21, 23, 25];
 
 const bySlug = {};
@@ -13,7 +15,7 @@ STORIES.forEach((s, i) => { s.i = i; bySlug[s.slug] = s; });
 const SURAHS = [];
 for (const s of STORIES) {
   let g = SURAHS.find(x => x.num === s.num);
-  if (!g) SURAHS.push(g = { num: s.num, name: s.name, eps: [] });
+  if (!g) SURAHS.push(g = { num: s.num, name: s.name, juz: s.juz, eps: [] });
   g.eps.push(s);
 }
 const epsOf = s => SURAHS.find(g => g.num === s.num).eps;
@@ -131,13 +133,13 @@ function renderHome() {
     </span>`;
   } else {
     hero.href = '#journey';
-    hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت جزء عمّ كامل</span><span class="hero-s">تقدر ترجع لأي قصة متى ما بغيت.</span></span>`;
+    hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت المصحف كامل</span><span class="hero-s">من الناس لين الفاتحة. تقدر ترجع لأي قصة متى ما بغيت.</span></span>`;
   }
 
   const doneS = SURAHS.filter(surahDone).length;
   const frac = doneS / SURAHS.length;
   $('journeyMini').innerHTML = `<span class="jm-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${AR(Math.round(frac * 100))}٪</b></span>
-    <span class="jm-in"><span class="jm-t">رحلتك في جزء عمّ</span><span class="jm-s">${doneS ? `خلصت ${AR(doneS)} من ${AR(SURAHS.length)} سورة` : `${AR(SURAHS.length)} سورة تنتظرك، من الناس لين النبأ`}</span></span>
+    <span class="jm-in"><span class="jm-t">رحلتك في المصحف</span><span class="jm-s">${doneS ? `خلصت ${AR(doneS)} من ${AR(SURAHS.length)} سورة` : `${AR(SURAHS.length)} سورة تنتظرك، من الناس لين الفاتحة`}</span></span>
     <svg class="chev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>`;
 
   const upSlug = up && up.s.slug;
@@ -145,7 +147,7 @@ function renderHome() {
   let html = shelf('اللي بعدها', 'بالترتيب، سورة ورا سورة', ahead);
   for (const sh of SHELVES) html += shelf(sh.t, sh.d, sh.n.map(firstOf).filter(Boolean));
   html += shelf('على السريع', 'قصص تخلصها في أقل من ٥ دقائق', STORIES.filter(s => s.min < 5));
-  html += shelf('بالحلقات', 'سور طويلة، كل وحدة على حلقتين', STORIES.filter(s => s.ep === 1));
+  html += shelf('السور الطويلة', 'كل سورة موسم كامل من الحلقات', SURAHS.filter(g => g.eps.length >= 4).map(g => g.eps[0]));
   const doneList = STORIES.filter(s => isDone(s.slug));
   if (doneList.length) html += shelf('خلصتها', 'ترجع لها متى ما بغيت', doneList.slice(-10).reverse());
   $('shelves').innerHTML = html;
@@ -163,12 +165,32 @@ const FILTERS = [
 ];
 let filter = 'all';
 const normAr = t => t.replace(/[ً-ْٰ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/^ال/, '').replace(/\sال/g, ' ').trim();
+function surahCard(g) {
+  const doneN = g.eps.filter(e => isDone(e.slug)).length;
+  const target = g.eps.find(e => !isDone(e.slug)) || g.eps[0];
+  const n = g.eps.length;
+  let badge = '';
+  if (doneN === n) badge = `<span class="card-badge">${ICON.check}</span>`;
+  else if (target.audio) badge = `<span class="card-badge audio">${ICON.wave}</span>`;
+  else if (n > 1) badge = `<span class="card-badge">${AR(n)} حلقات</span>`;
+  const frac = n > 1 ? doneN / n : (st.p[target.slug] && st.p[target.slug].max) || 0;
+  const bar = doneN < n && frac > 0.03 ? `<span class="card-prog"><i style="width:${Math.round(frac * 100)}%"></i></span>` : '';
+  const sub = n > 1 ? (doneN ? `خلصت ${AR(doneN)} من ${AR(n)} حلقات` : `${AR(n)} حلقات · ${minutes(g.eps.reduce((m, e) => m + e.min, 0))}`) : target.sub;
+  return `<a class="card" href="#${target.slug}"><span class="card-art">${artSVG(g.num)}${badge}<span class="card-name">${g.name}</span>${bar}</span><span class="card-sub">${sub}</span></a>`;
+}
 function renderLibrary() {
   $('chips').innerHTML = FILTERS.map(([k, t]) => `<button class="chip" type="button" role="tab" data-f="${k}" aria-selected="${k === filter}">${t}</button>`).join('');
   const q = normAr($('q').value);
   const fn = FILTERS.find(f => f[0] === filter)[2];
-  const list = STORIES.filter(s => fn(s) && (!q || normAr(s.name).includes(q) || normAr(s.sub).includes(q)));
-  $('grid').innerHTML = list.map(card).join('');
+  // One card per surah; a surah shows when any of its episodes passes the filter.
+  const list = SURAHS.filter(g => g.eps.some(fn) && (!q || normAr(g.name).includes(q) || g.eps.some(e => normAr(e.sub).includes(q))));
+  let html = '', lastJ = null;
+  for (const g of list) {
+    if (g.juz !== lastJ) { if (lastJ !== null) html += '</div>'; html += `<h2 class="grp">${juzLabel(g.juz)}</h2><div class="grid">`; lastJ = g.juz; }
+    html += surahCard(g);
+  }
+  if (lastJ !== null) html += '</div>';
+  $('grid').innerHTML = html;
   $('empty').hidden = list.length > 0;
   $('empty').textContent = q ? 'ما لقينا سورة بهالاسم.' : 'ما فيه قصص هنا للحين.';
 }
@@ -183,9 +205,12 @@ function renderJourney() {
   $('stats').innerHTML = `<div class="stat"><b>${AR(doneS)}</b><span>سورة خلصتها</span></div><div class="stat"><b>${AR(totalMin)}</b><span>دقيقة قراءة</span></div><div class="stat"><b>${AR(streak())}</b><span>أيام ورا بعض</span></div>`;
   const up = nextUp();
   const curNum = up ? up.s.num : null;
-  const W = $('path').clientWidth || 340, STEP = 124, TOP = 56;
-  const pts = SURAHS.map((g, i) => ({ x: W * ZIG[i % ZIG.length] / 100, y: TOP + i * STEP }));
-  const H = TOP + (SURAHS.length - 1) * STEP + 90;
+  const W = $('path').clientWidth || 340, STEP = 112, TOP = 56;
+  // Each new juz opens a gap in the trail with its name in it.
+  const GAP = 46;
+  let gaps = 0;
+  const pts = SURAHS.map((g, i) => { if (i && SURAHS[i - 1].juz !== g.juz) gaps++; return { x: W * ZIG[i % ZIG.length] / 100, y: TOP + GAP + i * STEP + gaps * GAP }; });
+  const H = pts[pts.length - 1].y + 90;
   const d = pts.map((p, i) => i ? `C${pts[i - 1].x} ${pts[i - 1].y + STEP / 2} ${p.x} ${p.y - STEP / 2} ${p.x} ${p.y}` : `M${p.x} ${p.y}`).join(' ');
   let lastDone = -1; SURAHS.forEach((g, i) => { if (surahDone(g)) lastDone = i; });
   const dDone = lastDone > 0 ? pts.slice(0, lastDone + 1).map((p, i) => i ? `C${pts[i - 1].x} ${pts[i - 1].y + STEP / 2} ${p.x} ${p.y - STEP / 2} ${p.x} ${p.y}` : `M${p.x} ${p.y}`).join(' ') : '';
@@ -194,6 +219,7 @@ function renderJourney() {
     const done = surahDone(g), isCur = g.num === curNum, any = g.eps.some(e => started(e.slug) || isDone(e.slug));
     const target = g.eps.find(e => !isDone(e.slug)) || g.eps[0];
     const cls = done ? 'done' : isCur ? 'cur' : any ? 'going' : 'todo';
+    if (!i || SURAHS[i - 1].juz !== g.juz) html += `<span class="juz-mark" style="top:${pts[i].y - 92}px">${juzLabel(g.juz)}</span>`;
     html += `<a class="node ${cls}" href="#${target.slug}" style="left:${pts[i].x - 35}px;top:${pts[i].y - 32}px" aria-label="${g.name}${done ? '، خلصتها' : ''}">
       ${isCur ? '<span class="here">انت هنا</span>' : ''}
       <span class="node-dot">${artSVG(g.num)}${done ? `<span class="node-check">${ICON.check}</span>` : ''}</span>
@@ -221,7 +247,7 @@ async function openStory(s) {
   const eps = epsOf(s);
   setInk(s);
   $('coverArt').innerHTML = artSVG(s.num);
-  $('rKicker').textContent = 'سورة ' + s.name + (eps.length > 1 ? ' · الحلقة ' + ORD[s.ep] + ' من ' + AR(eps.length) : '');
+  $('rKicker').textContent = 'سورة ' + s.name + (eps.length > 1 ? ' · الحلقة ' + ORD[s.ep] + ' من ' + AR(eps.length) : '') + ' · ' + juzLabel(s.juz);
   $('rTitle').textContent = s.name;
   $('topTitle').textContent = s.name;
   $('rSub').textContent = s.sub;
@@ -236,7 +262,7 @@ async function openStory(s) {
   $('aDoneSub').textContent = '';
   const nx = STORIES[s.i + 1];
   $('aNext').hidden = !nx; $('aFinal').hidden = !!nx;
-  if (nx) { $('aNext').href = '#' + nx.slug; $('aNextArt').innerHTML = artSVG(nx.num); $('aNextTitle').textContent = nx.title; $('aNextSub').textContent = nx.sub; }
+  if (nx) { $('aNext').href = '#' + nx.slug; $('aNextArt').innerHTML = artSVG(nx.num); $('aNextTitle').textContent = nx.title; $('aNextSub').textContent = nx.sub || (nx.juz !== s.juz ? juzLabel(nx.juz) : ''); }
   $('play').hidden = true;
   document.title = s.title + ' · قصص السور';
   updateDock();

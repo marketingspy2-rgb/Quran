@@ -2,7 +2,7 @@
 const { chromium } = require('playwright');
 const path = require('path');
 const root = path.resolve(__dirname, '..');
-const font = 'file://' + path.join(root, 'public/fonts/plex-arabic-700.woff2');
+const font = 'file://' + path.join(root, 'public/fonts/vazirmatn-arabic-700.woff2');
 const page = (size, scale) => `<!doctype html><html dir="rtl"><style>
 @font-face{font-family:P;font-weight:700;src:url(${font})}
 html,body{margin:0;width:${size}px;height:${size}px;background:#B4441F}

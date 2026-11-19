@@ -40,12 +40,27 @@ const ART = {
   114: { m: 'dots',   p: ['#1F2041', '#4B3F72', '#FFC857'] },
 };
 
+// Surahs 1-77: a motif drawn from each surah's imagery (the cave, the ants, the light, the web...)
+// and a palette generated from its number, so every surah keeps one look everywhere.
+const MOTIF = 'rise one rays halves dots path split bars rope waves waves stars rays rise stars dots stars hills one path orbit rings rise rays split waves dots path spiral halves one moon bars hills orbit sun bars one path dawn split rings dots spiral quake waves one rise halves one waves hills stars moon orbit quake bars one split halves bars path split halves rings one orbit path quake rise waves stars moon one dawn sun waves'.split(' ');
+function hsl2hex(h, s, l) {
+  s /= 100; l /= 100;
+  const f = n => { const k = (n + h / 30) % 12, c = l - s * Math.min(l, 1 - l) * Math.max(-1, Math.min(k - 3, 9 - k, 1)); return Math.round(c * 255).toString(16).padStart(2, '0'); };
+  return '#' + f(0) + f(8) + f(4);
+}
+for (let n = 1; n <= 77; n++) {
+  const h = (n * 137.508 + 200) % 360;
+  ART[n] = { m: MOTIF[n - 1], p: [hsl2hex(h, 48, 13), hsl2hex((h + 24) % 360, 52, 44), hsl2hex((h + 48) % 360, 82, 82)] };
+}
+
 // Editorial shelves on the home screen (grouping only, no claims about the text).
 const SHELVES = [
-  { t: 'مشاهد من يوم القيامة', d: 'سور تاخذك لذاك اليوم كأنك تشوفه', n: [78, 79, 81, 82, 84, 88, 99, 101] },
-  { t: 'عن النبي ﷺ', d: 'مواقف من حياته، وكلام نزل له هو', n: [93, 94, 108, 96, 80, 110] },
+  { t: 'قصص الأنبياء', d: 'أنبياء وأقوامهم، قصة ورا قصة', n: [12, 19, 20, 21, 11, 28, 71, 38, 18, 14] },
+  { t: 'مشاهد من يوم القيامة', d: 'سور تاخذك لذاك اليوم كأنك تشوفه', n: [78, 79, 81, 82, 84, 88, 99, 101, 56, 69] },
+  { t: 'عن النبي ﷺ', d: 'مواقف من حياته، وكلام نزل له هو', n: [93, 94, 108, 96, 80, 110, 48, 33] },
+  { t: 'البيت والناس', d: 'سور تبني البيت والعلاقات', n: [24, 49, 65, 66, 58, 31] },
   { t: 'قبل لا تنام', d: 'سور قصيرة كان النبي ﷺ يقرأها قبل النوم', n: [112, 113, 114] },
-  { t: 'قصص وأحداث', d: 'ناس وأقوام وأحداث صارت فعلًا', n: [105, 106, 85, 89, 91, 111] },
+  { t: 'قصص وأحداث', d: 'ناس وأقوام وأحداث صارت فعلًا', n: [105, 106, 85, 89, 91, 111, 18, 34] },
 ];
 
 function rng(seed) {

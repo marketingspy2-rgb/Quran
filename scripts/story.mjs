@@ -14,13 +14,38 @@ export const norm = s =>
   s.replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '')
    .replace(/[^\p{L}\p{N}]/gu, '');
 
-const ORDINAL = { 'الأولى': 1, 'الثانية': 2, 'الثالثة': 3 };
+// Surah names as the stories use them, by number.
+export const SURAH_NAMES = [, 'الفاتحة', 'البقرة', 'آل عمران', 'النساء', 'المائدة', 'الأنعام', 'الأعراف', 'الأنفال', 'التوبة', 'يونس',
+  'هود', 'يوسف', 'الرعد', 'إبراهيم', 'الحجر', 'النحل', 'الإسراء', 'الكهف', 'مريم', 'طه',
+  'الأنبياء', 'الحج', 'المؤمنون', 'النور', 'الفرقان', 'الشعراء', 'النمل', 'القصص', 'العنكبوت', 'الروم',
+  'لقمان', 'السجدة', 'الأحزاب', 'سبأ', 'فاطر', 'يس', 'الصافات', 'ص', 'الزمر', 'غافر',
+  'فصلت', 'الشورى', 'الزخرف', 'الدخان', 'الجاثية', 'الأحقاف', 'محمد', 'الفتح', 'الحجرات', 'ق',
+  'الذاريات', 'الطور', 'النجم', 'القمر', 'الرحمن', 'الواقعة', 'الحديد', 'المجادلة', 'الحشر', 'الممتحنة',
+  'الصف', 'الجمعة', 'المنافقون', 'التغابن', 'الطلاق', 'التحريم', 'الملك', 'القلم', 'الحاقة', 'المعارج',
+  'نوح', 'الجن', 'المزمل', 'المدثر', 'القيامة', 'الإنسان', 'المرسلات', 'النبأ', 'النازعات', 'عبس',
+  'التكوير', 'الانفطار', 'المطففين', 'الانشقاق', 'البروج', 'الطارق', 'الأعلى', 'الغاشية', 'الفجر', 'البلد',
+  'الشمس', 'الليل', 'الضحى', 'الشرح', 'التين', 'العلق', 'القدر', 'البينة', 'الزلزلة', 'العاديات',
+  'القارعة', 'التكاثر', 'العصر', 'الهمزة', 'الفيل', 'قريش', 'الماعون', 'الكوثر', 'الكافرون', 'النصر',
+  'المسد', 'الإخلاص', 'الفلق', 'الناس'];
+
+export const ORD = ['', 'الأولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة', 'التاسعة', 'العاشرة', 'الحادية عشرة', 'الثانية عشرة'];
+
+// The juz a story is filed under: the juz where its surah ENDS (a surah that spans two juz is told whole there).
+const JUZ_END = [[1, 1], [2, 3], [3, 4], [4, 6], [5, 7], [6, 8], [7, 9], [8, 10], [10, 11], [11, 12], [14, 13], [16, 14], [17, 15], [20, 16],
+  [22, 17], [24, 18], [26, 19], [28, 20], [32, 21], [35, 22], [38, 23], [40, 24], [45, 25], [50, 26], [57, 27], [66, 28], [77, 29], [114, 30]];
+export const juzOf = num => JUZ_END.find(([last]) => num <= last)[1];
+
+const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const HARAKAT =/[ً-ْٰ]/;
 
 export function parseStory(md, file) {
-  const m = file.match(/^(\d{3})-([a-z-]+?)(?:-(\d))?\.md$/);
-  if (!m) throw new Error(`${file}: name must look like 093-ad-duha.md or 078-an-naba-1.md`);
+  const m = file.match(/^(\d{3})-([a-z-]+?)(?:-(\d{1,2}))?\.md$/);
+  if (!m) throw new Error(`${file}: name must look like 093-ad-duha.md or 002-al-baqarah-12.md`);
   const num = +m[1], ep = m[3] ? +m[3] : 0;
+  if (!SURAH_NAMES[num]) throw new Error(`${file}: no surah ${num}`);
+  if (ep > 12) throw new Error(`${file}: episode ${ep} has no ordinal`);
   const slug = file.replace(/\.md$/, '').replace(/^\d{3}-/, '');
+  const name = SURAH_NAMES[num];
 
   const det = md.indexOf('<details>');
   const body = det < 0 ? md : md.slice(0, det);
@@ -30,38 +55,52 @@ export function parseStory(md, file) {
     .filter(b => !b.startsWith('>'));
   const h = blocks.shift();
   if (!h || !h.startsWith('# ')) throw new Error(`${file}: missing "# title"`);
-  const title = h.slice(2).trim();
-  const name = title.split(':')[0].trim();
-  const sub = (blocks.shift() || '').trim();
-  if (!sub || /\*/.test(sub)) throw new Error(`${file}: second block should be the one-line subtitle`);
-  if (ep) {
-    const word = title.split('الحلقة')[1]?.trim();
-    if (ORDINAL[word] !== ep) throw new Error(`${file}: title episode "${word}" does not match file number ${ep}`);
-  }
+  const heading = h.slice(2).trim();
+  // An episode title names its episode; it must agree with the file number.
+  const said = heading.match(/الحلقة (الحادية عشرة|الثانية عشرة|[^\s):،]+)/);
+  if (ep && said && ORD.indexOf(said[1]) !== ep) throw new Error(`${file}: title episode "${said[1]}" does not match file number ${ep}`);
+  if (!ep && said) throw new Error(`${file}: title names an episode but the file has no episode number`);
+  const title = ep ? `${name}: الحلقة ${ORD[ep]}` : name;
+
+  // Subtitle: the title's own tagline after ":" ("سورة البقرة (الحلقة الأولى): هدى للمتقين"),
+  // else a short first line under the title (the Juz Amma style).
+  let sub = heading.includes(':') ? heading.slice(heading.indexOf(':') + 1).replace(/الحلقة (الحادية عشرة|الثانية عشرة|\S+)/, '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim() : '';
+  if (!sub && blocks[0] && !/^[#\-(*]|\*\*/.test(blocks[0]) && !blocks[0].includes('\n') && blocks[0].length <= 140) sub = blocks.shift();
+  // Last resort: the verse range the title gives ("(الآيات 1 إلى 29)").
+  const range = heading.match(/\(الآيات (\d+) إلى (\d+)\)/);
+  if (!sub && range) sub = `الآيات ${toAr(range[1])} إلى ${toAr(range[2])}`;
 
   const paras = blocks.map((b, i) => {
+    if (/^#{2,3} /.test(b)) return { k: 'h', segs: inline(b.replace(/^#+ /, ''), file) };
+    const lines = b.split('\n').map(l => l.trim());
+    if (lines.every(l => l.startsWith('- '))) return { k: 'ul', items: lines.map(l => inline(l.slice(2), file)) };
+    if (lines.every(l => /^\d+\. /.test(l))) return { k: 'ol', items: lines.map(l => inline(l.replace(/^\d+\. /, ''), file)) };
     if (/^(#|-|\d+\.|<)/.test(b)) throw new Error(`${file}: unexpected block ${i}: ${b.slice(0, 40)}`);
-    return inline(b.replace(/\s*\n\s*/g, ' '), file);
+    const one = b.replace(/\s*\n\s*/g, ' ');
+    if (/^\(/.test(one) && /\)\.?$/.test(one)) return { k: 'note', segs: inline(one, file) };
+    return { k: 'p', segs: inline(one, file) };
   });
 
   const sources = [...tail.matchAll(/^- (.+)$/gm)].map(x => x[1].trim());
   if (det >= 0 && !sources.length) throw new Error(`${file}: sources block is empty`);
 
-  const words = paras.flat().filter(s => s.t === 'text').reduce((n, s) => n + s.s.split(/\s+/).filter(Boolean).length, 0)
-    + paras.flat().filter(s => s.t !== 'text').reduce((n, s) => n + s.s.split(/\s+/).length, 0);
+  const segs = paras.flatMap(p => p.items ? p.items.flat() : p.segs);
+  const words = segs.reduce((n, s) => n + s.s.split(/\s+/).filter(Boolean).length, 0);
 
-  return { file, slug, num, ep, title, name, sub, paras, sources, words };
+  return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words };
 }
 
-// Split one paragraph into text / verse (**) / quote (*) segments.
+// Split one paragraph into text / verse (** with tashkeel) / bold (** without) / quote (*) segments.
 function inline(p, file) {
   const out = [];
   const re = /\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*/g;
   let last = 0, x;
   while ((x = re.exec(p))) {
     if (x.index > last) out.push({ t: 'text', s: p.slice(last, x.index) });
-    // A lone " * " inside a verse run separates two verses; show it the way the other stories do.
-    out.push(x[1] != null ? { t: 'verse', s: x[1].trim().replace(/\s+\*\s+/g, '، ') } : { t: 'quote', s: x[2].trim() });
+    if (x[1] != null) {
+      // A lone " * " inside a verse run separates two verses; show it the way the other stories do.
+      out.push(HARAKAT.test(x[1]) ? { t: 'verse', s: x[1].trim().replace(/\s+\*\s+/g, '، ') } : { t: 'bold', s: x[1].trim() });
+    } else out.push({ t: 'quote', s: x[2].trim() });
     last = re.lastIndex;
   }
   if (last < p.length) out.push({ t: 'text', s: p.slice(last) });
@@ -93,7 +132,7 @@ export function renderStory(story, narration) {
   const report = { words: 0, matched: 0, verses: 0, versesMatched: 0 };
   if (narration) {
     const storyWords = [];
-    for (const p of story.paras) for (const s of p) if (s.t === 'text') for (const tok of s.s.split(/\s+/).filter(Boolean)) storyWords.push(norm(tok));
+    for (const p of story.paras) for (const s of (p.items ? p.items.flat() : p.segs)) if (s.t === 'text') for (const tok of s.s.split(/\s+/).filter(Boolean)) storyWords.push(norm(tok));
     wmap = align(storyWords, narration.words.map(w => norm(w[3])));
     report.words = narration.words.length; report.matched = wmap.size;
     const used = new Set();
@@ -103,22 +142,25 @@ export function renderStory(story, narration) {
       return k;
     };
   }
-  const html = story.paras.map(p => {
-    const inner = p.map(s => {
-      if (s.t !== 'text') {
-        const cls = s.t === 'verse' ? 'v' : 'v q';
-        const k = vmap ? vmap(s.s) : -1;
-        if (vmap) { report.verses++; if (k >= 0) report.versesMatched++; }
-        return `<span class="${cls}"${k >= 0 ? ` data-v="${k}"` : ''}>${esc(s.s)}</span>`;
-      }
-      if (!wmap) return esc(s.s);
-      return s.s.split(/(\s+)/).map(tok => {
-        if (!tok || /^\s+$/.test(tok)) return tok;
-        const j = wmap.get(wi++);
-        return j == null ? esc(tok) : `<span class="w" data-w="${j}">${esc(tok)}</span>`;
-      }).join('');
+  const segHTML = segs => segs.map(s => {
+    if (s.t === 'bold') return `<strong>${esc(s.s)}</strong>`;
+    if (s.t !== 'text') {
+      const cls = s.t === 'verse' ? 'v' : 'v q';
+      const k = vmap ? vmap(s.s) : -1;
+      if (vmap) { report.verses++; if (k >= 0) report.versesMatched++; }
+      return `<span class="${cls}"${k >= 0 ? ` data-v="${k}"` : ''}>${esc(s.s)}</span>`;
+    }
+    if (!wmap) return esc(s.s);
+    return s.s.split(/(\s+)/).map(tok => {
+      if (!tok || /^\s+$/.test(tok)) return tok;
+      const j = wmap.get(wi++);
+      return j == null ? esc(tok) : `<span class="w" data-w="${j}">${esc(tok)}</span>`;
     }).join('');
-    return `<p>${inner}</p>`;
+  }).join('');
+  const html = story.paras.map(p => {
+    if (p.k === 'h') return `<h2>${segHTML(p.segs)}</h2>`;
+    if (p.k === 'ul' || p.k === 'ol') return `<${p.k}>${p.items.map(it => `<li>${segHTML(it)}</li>`).join('')}</${p.k}>`;
+    return `<p${p.k === 'note' ? ' class="note"' : ''}>${segHTML(p.segs)}</p>`;
   });
   // The closing reflective question (last paragraph ending in "؟") reads as the story's last beat.
   for (let i = html.length - 1; i >= Math.max(0, html.length - 3); i--) {

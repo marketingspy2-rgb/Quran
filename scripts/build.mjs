@@ -15,7 +15,7 @@ const WPM = 160; // calm reading pace for this kind of text
 export function loadStories() {
   const dir = path.join(root, 'content/stories');
   const stories = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseStory(fs.readFileSync(path.join(dir, f), 'utf8'), f));
-  // Reading order chosen for the project: from الناس up to النبأ, episodes in order.
+  // Reading order chosen for the project: from الناس back to الفاتحة, episodes in order.
   stories.sort((a, b) => b.num - a.num || a.ep - b.ep);
   const seen = new Set();
   for (const s of stories) { if (seen.has(s.slug)) throw new Error(`duplicate slug ${s.slug}`); seen.add(s.slug); }
@@ -53,7 +53,7 @@ function build() {
     }
     fs.writeFileSync(path.join(out, 'stories', `${s.slug}.html`), html + '\n' + renderSources(s));
     files.push(`stories/${s.slug}.html`);
-    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
+    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
   }
 
   const css = rd('src/style.css');
@@ -68,8 +68,10 @@ function build() {
     .replace('__VERSION__', version);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
 
+  // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
+  const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
   const precache = ['./', 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
-    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files];
+    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => first.has(f.split('/')[1].replace(/\.(audio\.json|html)$/, '')))];
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
   const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);
