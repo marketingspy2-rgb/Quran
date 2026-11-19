@@ -125,11 +125,39 @@ function align(a, b) {
   return map;
 }
 
+// Word key for the glossary: letters only, with alef forms, ى and ة folded.
+export const wordKey = s => norm(s).replace(/[ٱأإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[ؤئ]/g, 'ء');
+// Rough stem for "does the prose already talk about this word": no و/ف/ال in front, no tanween alef at the end.
+const stemKey = k => k.replace(/^(وال|فال|بال|لل|ال|و|ف)(?=.{3,})/, '').replace(/^ال(?=.{3,})/, '').replace(/(?<=.{3})ا$/, '');
+
+// Which glossary words this story marks: words for this surah, minus any the story's own prose already
+// mentions (it explains them there). Returns Map wordKey -> entry id.
+function glossFor(story, glossary) {
+  const map = new Map();
+  if (!glossary) return map;
+  const prose = wordKey(story.paras.flatMap(p => p.items ? p.items.flat() : p.segs).filter(s => s.t === 'text').map(s => s.s).join(''));
+  for (const g of glossary) {
+    if (g.surahs && !g.surahs.includes(story.num)) continue;
+    for (const m of g.match) { const k = wordKey(m); if (!prose.includes(stemKey(k))) map.set(k, g.id); }
+  }
+  return map;
+}
+
 // Render the story body. With narration, every narrated word gets data-w (its index in
 // the narration timing) and every recited verse gets data-v, so the player can light them.
-export function renderStory(story, narration) {
+// With a glossary, the first time a listed hard word appears in a verse it becomes tappable (data-g).
+export function renderStory(story, narration, glossary) {
   let wmap = null, vmap = null, wi = 0;
-  const report = { words: 0, matched: 0, verses: 0, versesMatched: 0 };
+  const report = { words: 0, matched: 0, verses: 0, versesMatched: 0, glossed: [] };
+  const gmap = glossFor(story, glossary), gused = new Set();
+  const glossHTML = text => !gmap.size ? esc(text) : text.split(/(\s+)/).map(tok => {
+    const id = gmap.get(wordKey(tok));
+    if (!id || gused.has(id)) return esc(tok);
+    gused.add(id); report.glossed.push(id);
+    const lead = tok.match(/^[^\p{L}]*/u)[0], tail = tok.match(/[^\p{L}\p{M}]*$/u)[0];
+    const core = tok.slice(lead.length, tok.length - tail.length);
+    return `${esc(lead)}<span class="g" data-g="${id}" role="button" tabindex="0">${esc(core)}</span>${esc(tail)}`;
+  }).join('');
   if (narration) {
     const storyWords = [];
     for (const p of story.paras) for (const s of (p.items ? p.items.flat() : p.segs)) if (s.t === 'text') for (const tok of s.s.split(/\s+/).filter(Boolean)) storyWords.push(norm(tok));
@@ -148,7 +176,7 @@ export function renderStory(story, narration) {
       const cls = s.t === 'verse' ? 'v' : 'v q';
       const k = vmap ? vmap(s.s) : -1;
       if (vmap) { report.verses++; if (k >= 0) report.versesMatched++; }
-      return `<span class="${cls}"${k >= 0 ? ` data-v="${k}"` : ''}>${esc(s.s)}</span>`;
+      return `<span class="${cls}"${k >= 0 ? ` data-v="${k}"` : ''}>${s.t === 'verse' ? glossHTML(s.s) : esc(s.s)}</span>`;
     }
     if (!wmap) return esc(s.s);
     return s.s.split(/(\s+)/).map(tok => {

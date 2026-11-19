@@ -22,7 +22,7 @@ const epsOf = s => SURAHS.find(g => g.num === s.num).eps;
 
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-v2';
-const st = { seen: false, last: null, size: 1, theme: 'auto', p: {}, days: [], mins: 0 };
+const st = { seen: false, last: null, size: 1, theme: 'auto', gloss: true, p: {}, days: [], mins: 0 };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 let saveT = 0;
 const saveNow = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
@@ -445,10 +445,57 @@ function makePlayer(story, T, rootEl) {
 function openSheet(on) { $('sheet').hidden = !on; $('scrim').hidden = !on; $('dock').classList.toggle('away', on); }
 $('aa').onclick = () => openSheet(true);
 $('scrim').onclick = () => openSheet(false);
-addEventListener('keydown', e => { if (e.key === 'Escape') openSheet(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape') { openSheet(false); closeGloss(); } });
 $('smaller').onclick = () => { st.size--; applySize(); save(); };
 $('bigger').onclick = () => { st.size++; applySize(); save(); };
 $('themes').onclick = e => { const b = e.target.closest('button'); if (!b) return; st.theme = b.dataset.th; applyTheme(); save(); };
+function applyGloss() {
+  root.classList.toggle('noglos', !st.gloss);
+  $('glossSw').setAttribute('aria-checked', String(st.gloss));
+}
+$('glossSw').onclick = () => { st.gloss = !st.gloss; applyGloss(); save(); };
+
+// ---------- word meanings ----------
+// A hard word in a verse is marked at build time (span.g); tapping it opens a light sheet with its meaning.
+// The sheet never touches the narration, so listening carries on underneath.
+let gFrom = null;
+function openGloss(el) {
+  const g = GLOSS[el.dataset.g];
+  if (!g || !st.gloss) return;
+  gFrom = el;
+  $('gRef').textContent = g.r + ' · مسودة';
+  $('gWord').textContent = g.w;
+  $('gText').textContent = g.g;
+  $('gSrc').textContent = g.s + ': «' + g.q + '»';
+  const sh = $('gSheet');
+  sh.style.transform = '';
+  sh.hidden = false; $('gScrim').hidden = false;
+  $('gClose').focus({ preventScroll: true });
+}
+function closeGloss() {
+  if ($('gSheet').hidden) return;
+  $('gSheet').hidden = true; $('gScrim').hidden = true;
+  if (gFrom) { gFrom.focus({ preventScroll: true }); gFrom = null; }
+}
+$('rBody').addEventListener('click', e => { const el = e.target.closest('.g'); if (el) openGloss(el); });
+$('rBody').addEventListener('keydown', e => {
+  const el = e.target.closest && e.target.closest('.g');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openGloss(el); }
+});
+$('gClose').onclick = closeGloss;
+$('gScrim').onclick = closeGloss;
+// Swipe the sheet down to close it.
+{
+  const sh = $('gSheet');
+  let y0 = null, dy = 0;
+  sh.addEventListener('touchstart', e => { y0 = e.touches[0].clientY; dy = 0; sh.style.transition = 'none'; }, { passive: true });
+  sh.addEventListener('touchmove', e => { if (y0 == null) return; dy = Math.max(0, e.touches[0].clientY - y0); sh.style.transform = dy ? `translateY(${dy}px)` : ''; }, { passive: true });
+  sh.addEventListener('touchend', () => {
+    sh.style.transition = '';
+    if (dy > 70) closeGloss(); else sh.style.transform = '';
+    y0 = null;
+  });
+}
 
 $('share').onclick = async () => {
   const s = bySlug[cur]; if (!s) return;
@@ -486,7 +533,7 @@ function show() {
   const v = route();
   const h = decodeURIComponent(location.hash.slice(1));
   if (player) { player.dispose(); player = null; }
-  openSheet(false);
+  openSheet(false); closeGloss();
   for (const k of VIEWS) $(k).hidden = k !== v;
   const el = $(v); el.classList.remove('enter'); void el.offsetWidth; if (!reduce) el.classList.add('enter');
   view = v;
@@ -532,5 +579,6 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
 
 applySize();
 applyTheme();
+applyGloss();
 show();
 })();

@@ -284,6 +284,30 @@ svg{display:block}
 .sw.light{background:#fff}.sw.paper{background:#F5EFE3}.sw.dark{background:#16161B}
 .install{font-size:14px;line-height:1.8;color:var(--soft);margin:18px 0 0}
 
+/* settings switch */
+.set-row{display:flex;align-items:center;gap:14px;margin-top:18px}
+.set-row>div{flex:1;min-width:0}
+.set-t{font-family:var(--display);font-weight:600;font-size:15px;margin:0}
+.set-d{font-size:13px;line-height:1.7;color:var(--soft);margin:2px 0 0}
+.switch{flex:0 0 auto;width:52px;height:32px;border-radius:999px;border:0;padding:3px;background:var(--surface2);transition:background-color .2s}
+.switch i{display:block;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
+.switch[aria-checked="true"]{background:var(--brand)}
+.switch[aria-checked="true"] i{transform:translateX(-20px)}
+
+/* hard words and their meaning */
+.g{cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:.42em;text-decoration-color:color-mix(in srgb,var(--ink) 60%,transparent);-webkit-tap-highlight-color:transparent;border-radius:4px;transition:background-color .15s}
+.g:hover,.g:active{background:var(--hl)}
+.g:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.noglos .g{cursor:inherit;text-decoration:none;background:none}
+.scrim.soft{background:rgba(0,0,0,.18);z-index:42}
+.gsheet{z-index:43;padding-top:10px;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.g-x{position:absolute;top:12px;left:14px;width:36px;height:36px;background:var(--surface2)}
+.g-x svg{width:18px;height:18px}
+.g-ref{margin:4px 0 0;font-size:13px;color:var(--soft)}
+.g-word{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.5;margin:2px 0 8px;color:var(--ink)}
+.g-text{font-size:18px;line-height:1.95;margin:0 0 14px}
+.g-src{font-size:13px;line-height:1.8;color:var(--faint);margin:0;padding-top:12px;border-top:1px solid var(--line)}
+
 #confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
 
 @media (min-width:700px){

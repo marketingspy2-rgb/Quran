@@ -28,12 +28,15 @@ function build() {
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
   fs.cpSync(path.join(root, 'public'), out, { recursive: true });
 
+  const glossary = JSON.parse(rd('content/glossary.json')).words;
+  const glossUsed = {};
   const index = [];
   const files = [];
   for (const s of stories) {
     const narrFile = path.join(root, 'content/narration', s.file.replace(/\.md$/, '.json'));
     const narration = fs.existsSync(narrFile) ? JSON.parse(fs.readFileSync(narrFile, 'utf8')) : null;
-    const { html, report } = renderStory(s, narration);
+    const { html, report } = renderStory(s, narration, glossary);
+    for (const id of report.glossed) (glossUsed[id] = glossUsed[id] || []).push(s.slug);
     if (narration) {
       const ratio = report.matched / report.words;
       if (ratio < 0.97 || report.versesMatched !== narration.verses.length)
@@ -56,15 +59,23 @@ function build() {
     index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
   }
 
+  // Every glossary word must show up somewhere, or its match/surahs are wrong (or the story already explains it).
+  const unused = glossary.filter(g => !glossUsed[g.id]).map(g => g.id);
+  if (unused.length) throw new Error(`glossary words never marked: ${unused.join(', ')}. Fix "match"/"surahs", or drop the word if the story explains it.`);
+  const gloss = Object.fromEntries(glossary.map(g => [g.id, { w: g.word, g: g.gloss, s: g.src, q: g.quote, r: g.ref }]));
+  console.log(`  glossary: ${glossary.length} words marked in ${new Set(Object.values(glossUsed).flat()).size} stories`);
+
   const css = rd('src/style.css');
   const js = rd('src/art.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
-  const version = crypto.createHash('sha256').update(css + js + data + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const glossData = JSON.stringify(gloss);
+  const version = crypto.createHash('sha256').update(css + js + data + glossData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
   const shell = rd('src/index.html')
     .replace('/*CSS*/', () => css)
     .replace('/*JS*/', () => js)
     .replace('"__DATA__"', () => data)
+    .replace('"__GLOSS__"', () => glossData)
     .replace('__VERSION__', version);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
 

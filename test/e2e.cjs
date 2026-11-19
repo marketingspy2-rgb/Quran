@@ -116,7 +116,27 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.click('#themes [data-th="paper"]');
   assert.strictEqual(await page.evaluate(() => document.documentElement.dataset.theme), 'paper');
   await page.click('#themes [data-th="auto"]');
-  await page.click('#scrim');
+  await page.click('#scrim', { position: { x: 20, y: 20 } });
+
+  // Hard words: tap opens the meaning, it closes by X, tapping outside or Esc, and the setting turns it off
+  await page.goto(base + '#al-mutaffifin-1');
+  await page.waitForSelector('#rBody .g');
+  await page.evaluate(() => document.querySelector('#rBody .g').scrollIntoView({ block: 'center' }));
+  await page.click('#rBody .g');
+  await page.waitForSelector('#gSheet:not([hidden])');
+  assert.strictEqual(await page.textContent('#gWord'), 'أَثِيمٍ');
+  assert.match(await page.textContent('#gSrc'), /^السعدي: «/);
+  await shot(page, '7-word-meaning');
+  await page.click('#gScrim', { position: { x: 20, y: 20 } });
+  await page.waitForSelector('#gSheet', { state: 'hidden' });
+  await page.click('#rBody .g'); await page.click('#gClose');
+  await page.waitForSelector('#gSheet', { state: 'hidden' });
+  await page.click('#rBody .g'); await page.keyboard.press('Escape');
+  await page.waitForSelector('#gSheet', { state: 'hidden' });
+  await page.click('#aa'); await page.click('#glossSw'); await page.click('#scrim', { position: { x: 20, y: 20 } });
+  await page.click('#rBody .g'); await page.waitForTimeout(200);
+  assert.ok(await page.isHidden('#gSheet'), 'word meanings off in settings');
+  await page.click('#aa'); await page.click('#glossSw'); await page.click('#scrim', { position: { x: 20, y: 20 } });
 
   // No horizontal scroll at phone width
   for (const h of ['#home', '#an-naba-2']) {

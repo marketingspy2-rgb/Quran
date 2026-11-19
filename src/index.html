@@ -143,13 +143,29 @@
     <button type="button" data-th="paper"><i class="sw paper"></i>ورقي</button>
     <button type="button" data-th="dark"><i class="sw dark"></i>داكن</button>
   </div>
+  <div class="set-row">
+    <div><p class="set-t">شرح الكلمات</p><p class="set-d">الكلمات الصعبة في الآيات يطلع تحتها خط منقّط، اضغط عليها ويطلع لك معناها.</p></div>
+    <button class="switch" id="glossSw" type="button" role="switch" aria-checked="true" aria-label="شرح الكلمات"><i></i></button>
+  </div>
   <p class="install" id="install" hidden></p>
+</div>
+
+<!-- word meaning -->
+<div class="scrim soft" id="gScrim" hidden></div>
+<div class="sheet gsheet" id="gSheet" role="dialog" aria-modal="true" aria-labelledby="gWord" hidden>
+  <div class="grab"></div>
+  <button class="round g-x" id="gClose" type="button" aria-label="سكّر"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p class="g-ref" id="gRef"></p>
+  <h2 class="g-word" id="gWord"></h2>
+  <p class="g-text" id="gText"></p>
+  <p class="g-src" id="gSrc"></p>
 </div>
 
 <canvas id="confetti" aria-hidden="true"></canvas>
 <noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>
 <script>
 const STORIES = "__DATA__";
+const GLOSS = "__GLOSS__";
 const VERSION = "__VERSION__";
 /*JS*/
 </script>
