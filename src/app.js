@@ -286,7 +286,9 @@ async function openStory(s) {
     const v = el.querySelectorAll('.v');
     if (v.length === 1 && !el.classList.contains('end') && el.textContent.replace(v[0].textContent, '').trim().replace(/[.،:؛!؟«»"\s]/g, '') === '') el.classList.add('ayah');
   });
+  applyNotes();
   body.classList.remove('loading');
+  if (Date.now() - notesAt > 60000) loadNotes();
   if (resumeAt > 0.01) requestAnimationFrame(() => { const h = root; scrollTo(0, resumeAt * (h.scrollHeight - h.clientHeight)); });
   updateDock();
   if (s.audio) {
@@ -335,7 +337,7 @@ function finish(s) {
   $('aDoneSub').textContent = `أضفت ${minutes(s.min)} لرحلتك · ${AR(doneN)} من ${AR(STORIES.length)} قصة`;
   $('after').classList.add('done');
   confetti((ART[s.num] || { p: ['#E4572E'] }).p.concat(['#ffffff']));
-  if (navigator.vibrate) try { navigator.vibrate(18); } catch (e) {}
+  if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) try { navigator.vibrate(18); } catch (e) {}
   updateDock();
 }
 
@@ -445,7 +447,7 @@ function makePlayer(story, T, rootEl) {
 function openSheet(on) { $('sheet').hidden = !on; $('scrim').hidden = !on; $('dock').classList.toggle('away', on); }
 $('aa').onclick = () => openSheet(true);
 $('scrim').onclick = () => openSheet(false);
-addEventListener('keydown', e => { if (e.key === 'Escape') { openSheet(false); closeGloss(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape') { openSheet(false); closeGloss(); closeE(); } });
 $('smaller').onclick = () => { st.size--; applySize(); save(); };
 $('bigger').onclick = () => { st.size++; applySize(); save(); };
 $('themes').onclick = e => { const b = e.target.closest('button'); if (!b) return; st.theme = b.dataset.th; applyTheme(); save(); };
@@ -458,15 +460,29 @@ $('glossSw').onclick = () => { st.gloss = !st.gloss; applyGloss(); save(); };
 // ---------- word meanings ----------
 // A hard word in a verse is marked at build time (span.g); tapping it opens a light sheet with its meaning.
 // The sheet never touches the narration, so listening carries on underneath.
-let gFrom = null;
+let gFrom = null, gCur = null;
 function openGloss(el) {
-  const g = GLOSS[el.dataset.g];
-  if (!g || !st.gloss) return;
+  if (!st.gloss) return;
+  let ref, word, text, src;
+  if (el.dataset.n) { // an extra explanation the editor added
+    const n = NOTES.notes.find(x => x.id === el.dataset.n);
+    if (!n) return;
+    gCur = { note: n };
+    ref = 'شرح إضافي'; word = n.quote; text = n.text; src = n.src;
+  } else {
+    const g = GLOSS[el.dataset.g];
+    if (!g) return;
+    const o = override(el.dataset.g);
+    gCur = { gid: el.dataset.g, note: o };
+    ref = g.r; word = g.w; text = o ? o.text : g.g; src = o ? o.src : g.s + ': «' + g.q + '»';
+  }
   gFrom = el;
-  $('gRef').textContent = g.r + ' · مسودة';
-  $('gWord').textContent = g.w;
-  $('gText').textContent = g.g;
-  $('gSrc').textContent = g.s + ': «' + g.q + '»';
+  $('gRef').textContent = ref + ' · مسودة';
+  $('gWord').textContent = word;
+  $('gWord').classList.toggle('long', word.length > 30);
+  $('gText').textContent = text;
+  $('gSrc').textContent = src || ''; $('gSrc').hidden = !src;
+  $('gEdit').hidden = !editing();
   const sh = $('gSheet');
   sh.style.transform = '';
   sh.hidden = false; $('gScrim').hidden = false;
@@ -477,7 +493,7 @@ function closeGloss() {
   $('gSheet').hidden = true; $('gScrim').hidden = true;
   if (gFrom) { gFrom.focus({ preventScroll: true }); gFrom = null; }
 }
-$('rBody').addEventListener('click', e => { const el = e.target.closest('.g'); if (el) openGloss(el); });
+$('rBody').addEventListener('click', e => { const el = e.target.closest('.g'); if (el && getSelection().isCollapsed) openGloss(el); });
 $('rBody').addEventListener('keydown', e => {
   const el = e.target.closest && e.target.closest('.g');
   if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openGloss(el); }
@@ -496,6 +512,246 @@ $('gScrim').onclick = closeGloss;
     y0 = null;
   });
 }
+
+// ---------- extra explanations ----------
+// The editor highlights any word or phrase in a story and writes an explanation for it. It is saved on the
+// server, so every reader sees it, marked like a hard word and opened in the same sheet.
+// A note finds its place again by its exact text plus a little of what comes before and after it.
+// A note with gid replaces the meaning of one of the built-in hard words.
+const NKEY = 'qisas-notes', EKEY = 'qisas-ed';
+let NOTES = { v: 0, notes: [] }, notesAt = 0;
+try { const c = JSON.parse(localStorage.getItem(NKEY)); if (c && Array.isArray(c.notes)) NOTES = c; } catch (e) {}
+const override = gid => NOTES.notes.find(n => n.gid === gid);
+function setNotes(doc) {
+  if (JSON.stringify(doc) === JSON.stringify(NOTES)) return;
+  NOTES = doc;
+  try { localStorage.setItem(NKEY, JSON.stringify(doc)); } catch (e) {}
+  if (view === 'read' && !$('rBody').classList.contains('loading')) applyNotes();
+}
+async function loadNotes() {
+  notesAt = Date.now();
+  try {
+    const r = await fetch('api/notes', { cache: 'no-store' });
+    if (!r.ok) return;
+    const doc = await r.json();
+    // Right after a save the server can briefly hand back the older copy; keep the newer one.
+    if (doc && Array.isArray(doc.notes) && (doc.v || 0) >= (NOTES.v || 0)) setNotes({ v: doc.v || 0, notes: doc.notes });
+  } catch (e) { /* offline: the copy saved on this device stays */ }
+}
+
+function textNodes(body) {
+  const nodes = []; let pos = 0;
+  const tw = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
+  for (let n; (n = tw.nextNode());) { nodes.push({ n, a: pos }); pos += n.data.length; }
+  return { nodes, text: nodes.map(x => x.n.data).join('') };
+}
+// Where the note's text sits in the story: of all the places it appears, the one whose surroundings match best.
+function locate(text, note) {
+  const q = note.quote, pre = note.prefix || '', suf = note.suffix || '';
+  if (!q) return -1;
+  let best = -1, top = -1;
+  for (let i = text.indexOf(q); i >= 0; i = text.indexOf(q, i + 1)) {
+    let k = 0, j = 0;
+    while (k < pre.length && text[i - 1 - k] === pre[pre.length - 1 - k]) k++;
+    while (j < suf.length && text[i + q.length + j] === suf[j]) j++;
+    if (k + j > top) { top = k + j; best = i; }
+  }
+  return best;
+}
+function wrapNote(body, a, b, id) {
+  let first = true;
+  for (const { n, a: s } of textNodes(body).nodes) {
+    const e = s + n.data.length;
+    if (e <= a || s >= b || n.parentNode === body || !n.data.trim()) continue;
+    let t = n;
+    if (a > s) t = t.splitText(a - s);
+    if (b < e) t.splitText(b - Math.max(a, s));
+    const sp = document.createElement('span');
+    sp.className = 'g n'; sp.dataset.n = id;
+    if (first) { sp.tabIndex = 0; sp.setAttribute('role', 'button'); first = false; }
+    t.replaceWith(sp); sp.appendChild(t);
+  }
+}
+function applyNotes() {
+  const body = $('rBody');
+  body.querySelectorAll('span.n').forEach(sp => sp.replaceWith(...sp.childNodes));
+  body.normalize();
+  for (const note of NOTES.notes) {
+    if (note.slug !== cur || note.gid) continue;
+    const i = locate(textNodes(body).text, note);
+    if (i >= 0) wrapNote(body, i, i + note.quote.length, note.id);
+  }
+}
+
+// ---------- editing (locked by a PIN that only the server knows) ----------
+let tok = null;
+try { tok = JSON.parse(localStorage.getItem(EKEY)); } catch (e) {}
+const editing = () => !!(tok && tok.exp > Date.now());
+function applyEditing() {
+  const on = editing();
+  root.classList.toggle('editing', on);
+  $('edPill').hidden = !on || view !== 'read';
+  if (!on) $('edAdd').hidden = true;
+}
+function lockEditing() { tok = null; try { localStorage.removeItem(EKEY); } catch (e) {} applyEditing(); }
+let toastT = 0;
+function toast(msg) {
+  const t = $('edToast'); t.textContent = msg; t.hidden = false;
+  clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 2800);
+}
+let eOpen = null;
+function openE(id) {
+  closeGloss(); openSheet(false);
+  if (eOpen) $(eOpen).hidden = true;
+  eOpen = id; $(id).hidden = false; $('eScrim').hidden = false; $('edToast').hidden = true;
+  $('dock').classList.add('away'); $('edAdd').hidden = true;
+}
+function closeE() {
+  if (!eOpen) return;
+  $(eOpen).hidden = true; eOpen = null; $('eScrim').hidden = true;
+  $('dock').classList.remove('away');
+}
+$('eScrim').onclick = () => { draft = null; closeE(); };
+$('pinCancel').onclick = () => { draft = null; closeE(); };
+$('edCancel').onclick = closeE;
+$('edLock').onclick = () => { lockEditing(); toast('انقفل التعديل.'); };
+
+let draft = null; // what was being written when the unlock ran out, so it isn't lost
+function askPin(msg) {
+  $('pinIn').value = ''; $('pinErr').textContent = '';
+  $('pinD').textContent = msg || 'اكتب الرقم السري. بعدها تقدر تظلل أي كلمة أو عبارة في القصة وتضيف لها شرح.';
+  openE('pinSheet');
+  setTimeout(() => $('pinIn').focus(), 60);
+}
+$('pinSheet').onsubmit = async e => {
+  e.preventDefault();
+  const pin = $('pinIn').value.trim();
+  if (!pin) return;
+  const go = $('pinGo'); go.disabled = true; $('pinErr').textContent = '';
+  try {
+    const r = await fetch('api/unlock', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pin }) });
+    if (r.ok) {
+      const d = await r.json();
+      tok = { t: d.token, exp: d.exp };
+      try { localStorage.setItem(EKEY, JSON.stringify(tok)); } catch (e) {}
+      applyEditing(); closeE();
+      if (draft) { const d2 = draft; draft = null; openEditor(d2.d, d2.exists); }
+      else toast(view === 'read' ? 'انفتح التعديل. ظلل أي كلمة أو عبارة وبيطلع لك زر «أضف شرح».' : 'انفتح التعديل. افتح أي قصة وظلل الكلمة اللي تبي تشرحها.');
+    } else {
+      $('pinErr').textContent = r.status === 429 ? 'محاولات كثيرة غلط. انتظر ربع ساعة وجرّب.' : r.status === 401 ? 'الرقم السري غلط.' : 'صار خطأ، جرّب بعد شوي.';
+      $('pinIn').select();
+    }
+  } catch (err) { $('pinErr').textContent = 'تحتاج نت عشان تفتح التعديل.'; }
+  go.disabled = false;
+};
+
+// Highlighting text in a story shows the «أضف شرح» button next to it.
+let sel = null, selT = 0, held = null;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSelect, 160); });
+function onSelect() {
+  const btn = $('edAdd'), body = $('rBody');
+  sel = null;
+  const s = getSelection();
+  if (!editing() || view !== 'read' || eOpen || !s.rangeCount || s.isCollapsed) { btn.hidden = true; return; }
+  const r = s.getRangeAt(0);
+  if (!body.contains(r.commonAncestorContainer) || body.classList.contains('loading')) { btn.hidden = true; return; }
+  const pre = document.createRange();
+  pre.setStart(body, 0); pre.setEnd(r.startContainer, r.startOffset);
+  const text = textNodes(body).text;
+  let a = pre.toString().length, b = a + r.toString().length;
+  while (a < b && /\s/.test(text[a])) a++;
+  while (b > a && /\s/.test(text[b - 1])) b--;
+  if (b <= a) { btn.hidden = true; return; }
+  sel = { a, b, text };
+  btn.hidden = false;
+  const box = r.getBoundingClientRect(), w = btn.offsetWidth, h = btn.offsetHeight;
+  let top = box.bottom + 14;
+  if (top + h > innerHeight - 90) top = box.top - h - 14;
+  top = Math.min(innerHeight - h - 90, Math.max(70, top));
+  btn.style.top = top + 'px';
+  btn.style.left = Math.min(innerWidth - w - 12, Math.max(12, box.left + box.width / 2 - w / 2)) + 'px';
+}
+$('edAdd').addEventListener('pointerdown', e => { held = sel; e.preventDefault(); });
+$('edAdd').onclick = () => {
+  const s = held || sel; held = null;
+  if (!s || !editing()) return;
+  const quote = s.text.slice(s.a, s.b);
+  if (quote.length > 400) { toast('التظليل طويل. اختر عبارة أقصر (٤٠٠ حرف بالكثير).'); return; }
+  getSelection().removeAllRanges();
+  openEditor({ id: newId(), slug: cur, quote, prefix: s.text.slice(Math.max(0, s.a - 60), s.a), suffix: s.text.slice(s.b, s.b + 60) }, false);
+};
+function newId() {
+  const a = new Uint8Array(10); crypto.getRandomValues(a);
+  return ('n' + [...a].map(x => x.toString(36)).join('')).slice(0, 16);
+}
+const glossNoteId = gid => ('gloss' + gid.replace(/[^a-z0-9]/g, '')).slice(0, 24);
+$('gEdit').onclick = () => {
+  const c = gCur;
+  if (!c || !editing()) return;
+  if (c.gid) {
+    const g = GLOSS[c.gid], o = c.note;
+    openEditor({ id: o ? o.id : glossNoteId(c.gid), slug: cur, gid: c.gid, quote: g.w, text: o ? o.text : g.g, src: o ? o.src : g.s + ': «' + g.q + '»' }, !!o);
+  } else openEditor({ ...c.note }, true);
+};
+
+let edCur = null;
+function openEditor(d, exists) {
+  edCur = { d, exists };
+  $('edRef').textContent = d.gid ? 'معنى كلمة · اللي تكتبه يطلع بدل الشرح الأصلي' : exists ? 'تعديل شرح إضافي' : 'شرح إضافي جديد';
+  $('edQuote').textContent = d.quote;
+  $('edQuote').classList.toggle('long', d.quote.length > 30);
+  $('edText').value = d.text || ''; $('edSrc').value = d.src || '';
+  $('edErr').textContent = '';
+  const del = $('edDel');
+  del.hidden = !exists; delete del.dataset.sure;
+  del.textContent = d.gid ? 'رجّع الشرح الأصلي' : 'احذف الشرح';
+  openE('edSheet');
+  setTimeout(() => $('edText').focus(), 60);
+}
+async function send(method, d, body, btn) {
+  btn.disabled = true; $('edErr').textContent = '';
+  try {
+    const r = await fetch('api/notes/' + d.id, {
+      method, headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + (tok ? tok.t : '') },
+      body: body ? JSON.stringify(body) : undefined
+    });
+    if (r.status === 401) {
+      lockEditing();
+      draft = { d: { ...d, ...(body || {}) }, exists: edCur.exists };
+      askPin('انتهت مدة فتح التعديل. اكتب الرقم السري، وبيرجع لك اللي كتبته.');
+      return null;
+    }
+    if (!r.ok) { $('edErr').textContent = 'ما انحفظ. جرّب مرة ثانية.'; return null; }
+    return await r.json();
+  } catch (e) {
+    $('edErr').textContent = 'ما فيه نت. اللي كتبته باقي هنا، احفظ لما يرجع النت.';
+    return null;
+  } finally { btn.disabled = false; }
+}
+$('edSheet').onsubmit = async e => {
+  e.preventDefault();
+  if (!edCur) return;
+  const { d } = edCur;
+  const text = $('edText').value.trim(), src = $('edSrc').value.trim();
+  if (!text) { $('edErr').textContent = 'اكتب الشرح أول.'; return; }
+  const body = d.gid ? { slug: d.slug, gid: d.gid, quote: d.quote, text, src }
+    : { slug: d.slug, quote: d.quote, prefix: d.prefix, suffix: d.suffix, text, src };
+  const r = await send('PUT', d, body, $('edSave'));
+  if (!r) return;
+  setNotes({ v: r.v, notes: NOTES.notes.filter(n => n.id !== d.id).concat(r.note) });
+  closeE();
+  toast('انحفظ. كل اللي يفتحون القصة بيشوفونه.');
+};
+$('edDel').onclick = async () => {
+  const b = $('edDel');
+  if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = 'متأكد؟ اضغط مرة ثانية'; return; }
+  const { d } = edCur;
+  const r = await send('DELETE', d, null, b);
+  if (!r) return;
+  setNotes({ v: r.v, notes: NOTES.notes.filter(n => n.id !== d.id) });
+  closeE();
+  toast(d.gid ? 'رجع الشرح الأصلي.' : 'انحذف الشرح.');
+};
 
 $('share').onclick = async () => {
   const s = bySlug[cur]; if (!s) return;
@@ -529,11 +785,14 @@ function route() {
   if (h === 'home' || h === 'library' || h === 'journey') return h;
   return st.seen ? 'home' : 'start';
 }
+let lastHash = '', wantPin = false;
 function show() {
+  if (location.hash === '#edit') { history.replaceState(null, '', '#' + (lastHash || 'home')); wantPin = true; }
+  lastHash = location.hash.slice(1);
   const v = route();
   const h = decodeURIComponent(location.hash.slice(1));
   if (player) { player.dispose(); player = null; }
-  openSheet(false); closeGloss();
+  openSheet(false); closeGloss(); closeE(); $('edAdd').hidden = true;
   for (const k of VIEWS) $(k).hidden = k !== v;
   const el = $(v); el.classList.remove('enter'); void el.offsetWidth; if (!reduce) el.classList.add('enter');
   view = v;
@@ -549,6 +808,8 @@ function show() {
   if (v === 'start') onbUI();
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
+  applyEditing();
+  if (wantPin) { wantPin = false; if (editing()) toast('التعديل مفتوح.'); else askPin(); }
 }
 function go() {
   if (document.startViewTransition && !reduce) document.startViewTransition(show); else show();
@@ -556,7 +817,7 @@ function go() {
 addEventListener('hashchange', go);
 addEventListener('scroll', onScroll, { passive: true });
 addEventListener('pagehide', saveNow);
-addEventListener('visibilitychange', () => { if (document.hidden) saveNow(); });
+addEventListener('visibilitychange', () => { if (document.hidden) saveNow(); else applyEditing(); });
 
 // ---------- install ----------
 const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
@@ -580,5 +841,7 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
 applySize();
 applyTheme();
 applyGloss();
+applyEditing();
+loadNotes();
 show();
 })();

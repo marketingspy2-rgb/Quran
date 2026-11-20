@@ -1,7 +1,6 @@
 // Browser check of the built app on a phone-sized screen.
 // Usage: node test/e2e.cjs dist [screenshot-dir]
 const { chromium, devices } = require('playwright');
-const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const assert = require('assert');
@@ -9,30 +8,15 @@ const assert = require('assert');
 const dir = path.resolve(process.argv[2] || 'dist');
 const shots = process.argv[3] && path.resolve(process.argv[3]);
 if (shots) fs.mkdirSync(shots, { recursive: true });
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.woff2': 'font/woff2', '.png': 'image/png', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json' };
-
-const server = http.createServer((req, res) => {
-  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  if (p.endsWith('/')) p += 'index.html';
-  const f = path.join(dir, p);
-  if (!f.startsWith(dir) || !fs.existsSync(f)) { res.writeHead(404); return res.end(); }
-  const data = fs.readFileSync(f);
-  const range = req.headers.range && /bytes=(\d+)-(\d*)/.exec(req.headers.range);
-  const type = TYPES[path.extname(f)] || 'application/octet-stream';
-  if (range) {
-    const a = +range[1], b = range[2] ? +range[2] : data.length - 1;
-    res.writeHead(206, { 'Content-Type': type, 'Content-Range': `bytes ${a}-${b}/${data.length}`, 'Accept-Ranges': 'bytes', 'Content-Length': b - a + 1 });
-    return res.end(data.subarray(a, b + 1));
-  }
-  res.writeHead(200, { 'Content-Type': type, 'Content-Length': data.length, 'Accept-Ranges': 'bytes' });
-  res.end(data);
-});
+const PIN = '482915';
 
 const shot = async (page, name) => shots && page.screenshot({ path: path.join(shots, name + '.png') });
 
 (async () => {
-  await new Promise(r => server.listen(0, r));
-  const base = `http://localhost:${server.address().port}/`;
+  // The app runs behind its own Worker, as it does online: built files from dist/, explanations kept in a test KV.
+  const { startServer } = await import('./worker-server.mjs');
+  const server = await startServer({ dir, env: { EDITOR_PIN: PIN } });
+  const base = server.url;
   const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 2 });
   const page = await ctx.newPage();
@@ -138,6 +122,125 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.ok(await page.isHidden('#gSheet'), 'word meanings off in settings');
   await page.click('#aa'); await page.click('#glossSw'); await page.click('#scrim', { position: { x: 20, y: 20 } });
 
+  // Extra explanations: a reader sees no editing tools, even when selecting text
+  const selectIn = async () => page.evaluate(() => {
+    const body = document.getElementById('rBody');
+    const tw = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
+    for (let n; (n = tw.nextNode());) {
+      if (n.parentNode.tagName !== 'P' || n.parentNode.classList.contains('ayah') || n.data.length < 40) continue;
+      const a = n.data.indexOf(' ', 4) + 1, b = n.data.indexOf(' ', a + 8);
+      n.parentNode.scrollIntoView({ block: 'center' });
+      const r = document.createRange(); r.setStart(n, a); r.setEnd(n, b);
+      getSelection().removeAllRanges(); getSelection().addRange(r);
+      return n.data.slice(a, b).trim();
+    }
+  });
+  await page.goto(base + '#al-mutaffifin-1');
+  await page.waitForSelector('#rBody p');
+  assert.ok(await page.isHidden('#edPill'), 'no editing badge for readers');
+  await selectIn(); await page.waitForTimeout(400);
+  assert.ok(await page.isHidden('#edAdd'), 'no add button for readers');
+
+  // Unlocking: #edit asks for the PIN, a wrong one is refused, the right one opens editing on the same page
+  await page.goto(base + '#edit');
+  await page.waitForSelector('#pinSheet:not([hidden])');
+  assert.strictEqual(await page.evaluate(() => location.hash), '#al-mutaffifin-1', 'stays on the story');
+  await page.fill('#pinIn', '000000'); await page.click('#pinGo');
+  await page.waitForFunction(() => document.getElementById('pinErr').textContent.includes('غلط'));
+  await page.fill('#pinIn', PIN); await page.click('#pinGo');
+  await page.waitForSelector('#edPill:not([hidden])');
+  await page.waitForSelector('#rBody p');
+
+  // Highlight a phrase, write an explanation, save
+  const quote = await selectIn();
+  await page.waitForSelector('#edAdd:not([hidden])');
+  await shot(page, '8-edit-select');
+  await page.click('#edAdd');
+  await page.waitForSelector('#edSheet:not([hidden])');
+  assert.strictEqual(await page.textContent('#edQuote'), quote);
+  await page.fill('#edText', 'شرح تجريبي للعبارة.');
+  await page.fill('#edSrc', 'تجربة');
+  await shot(page, '9-edit-sheet');
+  await page.click('#edSave');
+  await page.waitForSelector('#edSheet', { state: 'hidden' });
+  await page.waitForSelector('#rBody .n');
+  assert.strictEqual(await page.$$eval('#rBody .n', l => l.map(x => x.textContent).join('')), quote);
+  assert.strictEqual(JSON.parse(server.kv.map.get('notes').value).notes.length, 1, 'saved on the server');
+
+  // A different reader (another phone) sees it in the same sheet, with no edit button
+  const reader = await browser.newContext({ ...devices['iPhone 13'] });
+  const rp = await reader.newPage();
+  await rp.goto(base + '#al-mutaffifin-1');
+  await rp.waitForSelector('#rBody .n');
+  await rp.evaluate(() => document.querySelector('#rBody .n').scrollIntoView({ block: 'center' }));
+  await rp.click('#rBody .n');
+  await rp.waitForSelector('#gSheet:not([hidden])');
+  assert.strictEqual(await rp.textContent('#gText'), 'شرح تجريبي للعبارة.');
+  assert.strictEqual(await rp.textContent('#gRef'), 'شرح إضافي · مسودة');
+  assert.strictEqual(await rp.textContent('#gSrc'), 'تجربة');
+  assert.ok(await rp.isHidden('#gEdit'), 'readers cannot edit');
+  const hacked = await rp.evaluate(() => fetch('api/notes/abcdefgh', { method: 'DELETE' }).then(r => r.status));
+  assert.strictEqual(hacked, 401, 'the server refuses edits without the PIN');
+
+  // The editor edits it from the same sheet
+  await page.evaluate(() => document.querySelector('#rBody .n').scrollIntoView({ block: 'center' }));
+  await page.click('#rBody .n');
+  await page.waitForSelector('#gEdit:not([hidden])');
+  await shot(page, '10-note-sheet-editor');
+  await page.click('#gEdit');
+  await page.waitForSelector('#edSheet:not([hidden])');
+  assert.strictEqual(await page.inputValue('#edText'), 'شرح تجريبي للعبارة.');
+  await page.fill('#edText', 'شرح معدّل.');
+  await page.click('#edSave');
+  await page.waitForSelector('#edSheet', { state: 'hidden' });
+  assert.strictEqual(JSON.parse(server.kv.map.get('notes').value).notes[0].text, 'شرح معدّل.');
+
+  // A built-in hard word: the editor rewrites its meaning, readers see the new one, then it goes back
+  await page.evaluate(() => document.querySelector('#rBody .g:not(.n)').scrollIntoView({ block: 'center' }));
+  await page.click('#rBody .g:not(.n)');
+  await page.click('#gEdit');
+  await page.waitForSelector('#edSheet:not([hidden])');
+  assert.strictEqual(await page.textContent('#edQuote'), 'أَثِيمٍ');
+  await page.fill('#edText', 'معنى جديد للكلمة.');
+  await page.click('#edSave');
+  await page.waitForSelector('#edSheet', { state: 'hidden' });
+  await rp.reload(); await rp.waitForSelector('#rBody .g:not(.n)');
+  await rp.evaluate(() => document.querySelector('#rBody .g:not(.n)').scrollIntoView({ block: 'center' }));
+  await rp.click('#rBody .g:not(.n)');
+  await rp.waitForSelector('#gSheet:not([hidden])');
+  assert.strictEqual(await rp.textContent('#gText'), 'معنى جديد للكلمة.');
+  await page.click('#rBody .g:not(.n)'); await page.click('#gEdit');
+  await page.click('#edDel'); await page.click('#edDel');
+  await page.waitForSelector('#edSheet', { state: 'hidden' });
+  await page.click('#rBody .g:not(.n)');
+  assert.match(await page.textContent('#gSrc'), /^السعدي: «/, 'original meaning is back');
+  await page.click('#gClose');
+
+  // When the unlock has run out, saving asks for the PIN again and keeps what was written
+  await page.evaluate(() => localStorage.setItem('qisas-ed', JSON.stringify({ t: '1.bad', exp: Date.now() + 1e6 })));
+  await page.reload(); await page.waitForSelector('#rBody .n');
+  await page.click('#rBody .n'); await page.click('#gEdit');
+  await page.fill('#edText', 'نص ما يضيع.');
+  await page.click('#edSave');
+  await page.waitForSelector('#pinSheet:not([hidden])');
+  await page.fill('#pinIn', PIN); await page.click('#pinGo');
+  await page.waitForSelector('#edSheet:not([hidden])');
+  assert.strictEqual(await page.inputValue('#edText'), 'نص ما يضيع.');
+  await page.click('#edSave');
+  await page.waitForSelector('#edSheet', { state: 'hidden' });
+
+  // Delete it (asks twice), then lock editing
+  await page.click('#rBody .n'); await page.click('#gEdit');
+  await page.click('#edDel');
+  assert.match(await page.textContent('#edDel'), /متأكد/);
+  await page.click('#edDel');
+  await page.waitForSelector('#edSheet', { state: 'hidden' });
+  assert.strictEqual(await page.$$eval('#rBody .n', l => l.length), 0);
+  assert.strictEqual(JSON.parse(server.kv.map.get('notes').value).notes.length, 0);
+  await page.click('#edLock');
+  await page.waitForSelector('#edPill', { state: 'hidden' });
+  await reader.close();
+
   // No horizontal scroll at phone width
   for (const h of ['#home', '#an-naba-2']) {
     await page.goto(base + h); await page.waitForTimeout(300);
@@ -158,6 +261,20 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.emulateMedia({ colorScheme: 'dark' });
   await page.goto(base + '#al-asr'); await page.waitForSelector('#rBody p');
   await shot(page, '6-dark');
+
+  // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
+  const locked = await startServer({ dir, env: { EDITOR_PIN: PIN, APP_PASSWORD: 'test-pass' } });
+  const lc = await browser.newContext({ ...devices['iPhone 13'] });
+  const lp = await lc.newPage();
+  await lp.goto(locked.url);
+  await lp.waitForSelector('form[action="/__login"]');
+  assert.strictEqual(await lp.evaluate(() => fetch('api/notes').then(r => r.status)), 401);
+  assert.strictEqual(await lp.evaluate(() => fetch('stories/an-nas.html').then(r => r.status)), 401);
+  await lp.fill('input[name=password]', 'wrong'); await lp.click('button');
+  await lp.waitForSelector('.err');
+  await lp.fill('input[name=password]', 'test-pass'); await lp.click('button');
+  await lp.waitForSelector('#start:not([hidden])');
+  await lc.close(); locked.close();
 
   const real = errors.filter(e => !/net::ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e));
   assert.deepStrictEqual(real, [], 'no page errors');

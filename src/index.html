@@ -159,7 +159,34 @@
   <h2 class="g-word" id="gWord"></h2>
   <p class="g-text" id="gText"></p>
   <p class="g-src" id="gSrc"></p>
+  <button class="btn ghost small ed-edit" id="gEdit" type="button" hidden>عدّل هالشرح</button>
 </div>
+
+<!-- editing: none of this shows until the editor unlocks with the PIN (open the app at #edit) -->
+<div class="ed-pill" id="edPill" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg><span>وضع التعديل</span><button type="button" id="edLock" class="link">اقفل</button></div>
+<button class="ed-add" id="edAdd" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>أضف شرح</button>
+<p class="ed-toast" id="edToast" role="status" aria-live="polite" hidden></p>
+<div class="scrim soft" id="eScrim" hidden></div>
+<form class="sheet esheet" id="pinSheet" role="dialog" aria-modal="true" aria-labelledby="pinT" hidden>
+  <div class="grab"></div>
+  <h2 class="g-word" id="pinT">افتح التعديل</h2>
+  <p class="set-d" id="pinD">اكتب الرقم السري. بعدها تقدر تظلل أي كلمة أو عبارة في القصة وتضيف لها شرح.</p>
+  <input class="ed-in pin" id="pinIn" type="password" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="الرقم السري" required>
+  <p class="ed-err" id="pinErr" aria-live="polite"></p>
+  <div class="ed-acts"><button class="btn primary" id="pinGo">افتح</button><button class="btn ghost" type="button" id="pinCancel">إلغاء</button></div>
+</form>
+<form class="sheet esheet" id="edSheet" role="dialog" aria-modal="true" aria-labelledby="edQuote" hidden>
+  <div class="grab"></div>
+  <p class="g-ref" id="edRef"></p>
+  <h2 class="g-word" id="edQuote"></h2>
+  <label class="ed-l" for="edText">الشرح</label>
+  <textarea class="ed-in" id="edText" rows="5" maxlength="3000" required></textarea>
+  <label class="ed-l" for="edSrc">المصدر <span>(اختياري، يطلع تحت الشرح)</span></label>
+  <input class="ed-in" id="edSrc" maxlength="400" placeholder="مثلًا: السعدي">
+  <p class="ed-err" id="edErr" aria-live="polite"></p>
+  <div class="ed-acts"><button class="btn primary" id="edSave">احفظ</button><button class="btn ghost" type="button" id="edCancel">إلغاء</button></div>
+  <button class="link danger ed-del" type="button" id="edDel" hidden>احذف الشرح</button>
+</form>
 
 <canvas id="confetti" aria-hidden="true"></canvas>
 <noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>

@@ -17,11 +17,12 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin || url.pathname.includes('/audio/')) return;
+  // Audio streams from the network; the extra explanations (api/) are always fetched fresh, the app keeps its own copy.
+  if (url.origin !== location.origin || url.pathname.includes('/audio/') || url.pathname.includes('/api/')) return;
   if (req.mode === 'navigate') {
     // Network first so a new version shows up, cached shell when offline.
     e.respondWith(fetch(req).then(r => {
-      const copy = r.clone(); caches.open(CACHE).then(c => c.put('./', copy)); return r;
+      if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put('./', copy)); } return r;
     }).catch(() => caches.match('./')));
     return;
   }
