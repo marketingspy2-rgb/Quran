@@ -89,4 +89,12 @@ function build() {
   console.log(`built ${stories.length} stories into ${path.relative(root, out) || out} (shell ${kb} KB, version ${version})`);
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) build();
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  // The old Cloudflare Git build of worker "kalima" still runs on every push to main. Stop it here so it never
+  // replaces the old app or publishes this one without its password. This app is deployed with scripts/deploy-app.mjs.
+  if (process.env.WORKERS_CI) {
+    console.error('This repo is deployed with scripts/deploy-app.mjs to worker "qisas-app", not by the "kalima" Git build. Stopping on purpose.');
+    process.exit(1);
+  }
+  build();
+}
