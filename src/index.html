@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قصص السور</title>
+<meta name="description" content="كل سورة لها قصة. سور القرآن كلها محكية من أولها لآخرها، كأننا جالسين نسولف.">
+<meta name="theme-color" content="#F4F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C0C0F" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="قصص السور">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/vazirmatn-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+
+<!-- first run -->
+<section class="view" id="start" hidden>
+  <div class="onb" id="onb">
+    <div class="onb-track" id="onbTrack">
+      <div class="onb-slide"><div class="onb-art" data-art="93"></div><h1>كل سورة،<br>لها قصة.</h1><p>نحكي لك السورة من أولها لآخرها، كأننا جالسين نسولف. ما تحتاج تعرف شي قبل.</p></div>
+      <div class="onb-slide"><div class="onb-art" data-art="108"></div><h1>اقرأها<br>أو اسمعها.</h1><p>الآيات بصوت قارئ حقيقي، والكلام ينوّر قدامك كلمة كلمة وانت تسمع.</p></div>
+      <div class="onb-slide"><div class="onb-art" data-art="90"></div><h1>رحلة المصحف،<br>سورة سورة.</h1><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p></div>
+    </div>
+    <div class="onb-foot">
+      <div class="dots" id="onbDots"><i class="on"></i><i></i><i></i></div>
+      <button class="btn primary" id="onbNext" type="button">التالي</button>
+      <button class="btn ghost" id="onbSkip" type="button">تخطّ</button>
+    </div>
+  </div>
+</section>
+
+<!-- home -->
+<section class="view tabbed" id="home" hidden>
+  <header class="top">
+    <div><p class="hello" id="hello"></p><h1 class="h-title">قصص السور</h1></div>
+    <a class="streak" href="#journey" id="streak" aria-label="رحلتي"></a>
+  </header>
+  <a class="hero" id="hero" href="#"></a>
+  <a class="journey-mini" href="#journey" id="journeyMini"></a>
+  <div id="shelves"></div>
+  <p class="draft-note">القصص مسودات، ولسه ما راجعها مختص شرعي. كل معلومة لها مصدر في آخر القصة.</p>
+</section>
+
+<!-- library -->
+<section class="view tabbed" id="library" hidden>
+  <header class="top"><h1 class="h-title">المكتبة</h1></header>
+  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="دوّر على سورة" autocomplete="off"></label>
+  <div class="chips" id="chips" role="tablist"></div>
+  <div id="grid"></div>
+  <p class="empty" id="empty" hidden>ما لقينا سورة بهالاسم.</p>
+</section>
+
+<!-- journey -->
+<section class="view tabbed" id="journey" hidden>
+  <header class="top"><h1 class="h-title">رحلتي</h1></header>
+  <div class="stats" id="stats"></div>
+  <p class="j-hint">المصحف كله، من الناس لين الفاتحة. كل دائرة سورة، اضغط عليها وابدأ.</p>
+  <div class="path" id="path"></div>
+  <div class="j-tools">
+    <button class="btn ghost small" id="reset" type="button">ابدأ الرحلة من جديد</button>
+    <p class="confirm" id="resetConfirm" hidden>بتنمسح كل قراءاتك على هالجهاز. متأكد؟ <button class="link danger" id="resetYes" type="button">إيه، امسح</button> <button class="link" id="resetNo" type="button">لا</button></p>
+  </div>
+</section>
+
+<!-- story -->
+<article class="view" id="read" hidden>
+  <div class="cover" id="cover">
+    <div class="cover-art" id="coverArt"></div>
+    <div class="cover-shade"></div>
+    <div class="cover-text">
+      <p class="cover-kicker" id="rKicker"></p>
+      <h1 id="rTitle"></h1>
+      <p class="cover-sub" id="rSub"></p>
+      <div class="cover-chips" id="rChips"></div>
+    </div>
+  </div>
+  <div class="sheet-body" id="sheetBody">
+    <div class="recap" id="recap" hidden></div>
+    <div id="rBody" class="prose"></div>
+    <div class="finish" id="after">
+      <div class="finish-card" id="finishCard">
+        <div class="finish-art" id="finishArt"></div>
+        <div class="finish-in">
+          <div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <p class="finish-t" id="aDone"></p>
+          <p class="finish-s" id="aDoneSub"></p>
+        </div>
+      </div>
+      <a class="next-card" id="aNext" href="#">
+        <div class="next-art" id="aNextArt"></div>
+        <div class="next-in"><span class="kicker">اللي بعدها</span><span class="t" id="aNextTitle"></span><span class="s" id="aNextSub"></span></div>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+      </a>
+      <p class="final" id="aFinal" hidden>وبهذا خلصت قصص المصحف كله، من الناس لين الفاتحة.</p>
+      <div class="acts">
+        <button class="btn primary" id="share" type="button">شارك القصة</button>
+        <a class="btn ghost" href="#home">الرئيسية</a>
+      </div>
+      <p class="toast-inline" id="copied" aria-live="polite"></p>
+      <details class="sources" id="rSourcesWrap"><summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary><div id="rSources"></div></details>
+    </div>
+  </div>
+
+  <div class="topbar" id="topbar">
+    <a class="round" href="#home" id="backBtn" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <p class="topbar-title" id="topTitle"></p>
+    <button class="round" id="aa" type="button" aria-label="إعدادات القراءة"><span class="aa">Aa</span></button>
+  </div>
+  <div class="dock" id="dock">
+    <div class="ring" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="ring-bg"/><circle cx="18" cy="18" r="15.5" class="ring-fg" id="ringFg"/></svg></div>
+    <div class="dock-text"><span id="dockPct">٠٪</span><span class="dock-left" id="dockLeft"></span></div>
+    <button class="play" id="play" type="button" aria-label="استمع" hidden><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><svg class="pz" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><span id="playLbl">اسمعها</span></button>
+  </div>
+</article>
+
+<!-- tab bar -->
+<nav class="tabs" id="tabs" aria-label="التنقل">
+  <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>الرئيسية</span></a>
+  <a href="#library" data-tab="library"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg><span>المكتبة</span></a>
+  <a href="#journey" data-tab="journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20c0-4 12-4 12-8s-12-4-12-8"/><circle cx="6" cy="20" r="1.6"/><circle cx="6" cy="4" r="1.6"/></svg><span>رحلتي</span></a>
+</nav>
+
+<!-- reading settings -->
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="إعدادات القراءة" hidden>
+  <div class="grab"></div>
+  <p class="sheet-t">حجم الخط</p>
+  <div class="size-row"><button class="round" id="smaller" type="button" aria-label="صغّر الخط">ا</button><div class="size-track"><div class="size-fill" id="sizeFill"></div></div><button class="round big" id="bigger" type="button" aria-label="كبّر الخط">ا</button></div>
+  <p class="sheet-t">لون الصفحة</p>
+  <div class="themes" id="themes">
+    <button type="button" data-th="auto"><i class="sw auto"></i>تلقائي</button>
+    <button type="button" data-th="light"><i class="sw light"></i>فاتح</button>
+    <button type="button" data-th="paper"><i class="sw paper"></i>ورقي</button>
+    <button type="button" data-th="dark"><i class="sw dark"></i>داكن</button>
+  </div>
+  <div class="set-row">
+    <div><p class="set-t">شرح الكلمات</p><p class="set-d">الكلمات الصعبة في الآيات يطلع تحتها خط منقّط، اضغط عليها ويطلع لك معناها.</p></div>
+    <button class="switch" id="glossSw" type="button" role="switch" aria-checked="true" aria-label="شرح الكلمات"><i></i></button>
+  </div>
+  <p class="install" id="install" hidden></p>
+</div>
+
+<!-- word meaning -->
+<div class="scrim soft" id="gScrim" hidden></div>
+<div class="sheet gsheet" id="gSheet" role="dialog" aria-modal="true" aria-labelledby="gWord" hidden>
+  <div class="grab"></div>
+  <button class="round g-x" id="gClose" type="button" aria-label="سكّر"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <p class="g-ref" id="gRef"></p>
+  <h2 class="g-word" id="gWord"></h2>
+  <p class="g-text" id="gText"></p>
+  <p class="g-src" id="gSrc"></p>
+  <button class="btn ghost small ed-edit" id="gEdit" type="button" hidden>عدّل هالشرح</button>
+</div>
+
+<!-- editing: none of this shows until the editor unlocks with the PIN (open the app at #edit) -->
+<div class="ed-pill" id="edPill" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg><span>وضع التعديل</span><button type="button" id="edLock" class="link">اقفل</button></div>
+<button class="ed-add" id="edAdd" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>أضف شرح</button>
+<p class="ed-toast" id="edToast" role="status" aria-live="polite" hidden></p>
+<div class="scrim soft" id="eScrim" hidden></div>
+<form class="sheet esheet" id="pinSheet" role="dialog" aria-modal="true" aria-labelledby="pinT" hidden>
+  <div class="grab"></div>
+  <h2 class="g-word" id="pinT">افتح التعديل</h2>
+  <p class="set-d" id="pinD">اكتب الرقم السري. بعدها تقدر تظلل أي كلمة أو عبارة في القصة وتضيف لها شرح.</p>
+  <input class="ed-in pin" id="pinIn" type="password" inputmode="numeric" autocomplete="off" maxlength="12" aria-label="الرقم السري" required>
+  <p class="ed-err" id="pinErr" aria-live="polite"></p>
+  <div class="ed-acts"><button class="btn primary" id="pinGo">افتح</button><button class="btn ghost" type="button" id="pinCancel">إلغاء</button></div>
+</form>
+<form class="sheet esheet" id="edSheet" role="dialog" aria-modal="true" aria-labelledby="edQuote" hidden>
+  <div class="grab"></div>
+  <p class="g-ref" id="edRef"></p>
+  <h2 class="g-word" id="edQuote"></h2>
+  <label class="ed-l" for="edText">الشرح</label>
+  <textarea class="ed-in" id="edText" rows="5" maxlength="3000" required></textarea>
+  <label class="ed-l" for="edSrc">المصدر <span>(اختياري، يطلع تحت الشرح)</span></label>
+  <input class="ed-in" id="edSrc" maxlength="400" placeholder="مثلًا: السعدي">
+  <p class="ed-err" id="edErr" aria-live="polite"></p>
+  <div class="ed-acts"><button class="btn primary" id="edSave">احفظ</button><button class="btn ghost" type="button" id="edCancel">إلغاء</button></div>
+  <button class="link danger ed-del" type="button" id="edDel" hidden>احذف الشرح</button>
+</form>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+<noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>
+<script>
+const STORIES = "__DATA__";
+const GLOSS = "__GLOSS__";
+const VERSION = "__VERSION__";
+/*JS*/
+</script>
+</body>
+</html>

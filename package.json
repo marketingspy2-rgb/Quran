@@ -1,10 +1,12 @@
 {
-  "name": "kalima",
+  "name": "qisas-alsuwar",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.js",
-    "test": "node --test test/engine.test.js"
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/story.test.mjs test/worker.test.mjs",
+    "e2e": "node scripts/build.mjs && node test/e2e.cjs dist",
+    "icons": "node scripts/make-icons.cjs"
   }
 }

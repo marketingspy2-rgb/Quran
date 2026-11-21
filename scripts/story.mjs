@@ -1,0 +1,203 @@
+// Turns a story markdown file into the data and HTML the app shows.
+// The markdown is the small format used in content/stories:
+//   > مسودة...            (draft line, dropped: the app shows its own)
+//   # Title               (title)
+//   first paragraph       (subtitle)
+//   paragraphs            (**verse of this surah**, *verse quoted from elsewhere*)
+//   <details> ... - source lines ... </details>
+
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
+export const esc = s => s.replace(/[&<>"]/g, c => ESC[c]);
+
+// Letters only, no tashkeel or punctuation, so "«ودّعك»" and "ودعك" compare equal.
+export const norm = s =>
+  s.replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '')
+   .replace(/[^\p{L}\p{N}]/gu, '');
+
+// Surah names as the stories use them, by number.
+export const SURAH_NAMES = [, 'الفاتحة', 'البقرة', 'آل عمران', 'النساء', 'المائدة', 'الأنعام', 'الأعراف', 'الأنفال', 'التوبة', 'يونس',
+  'هود', 'يوسف', 'الرعد', 'إبراهيم', 'الحجر', 'النحل', 'الإسراء', 'الكهف', 'مريم', 'طه',
+  'الأنبياء', 'الحج', 'المؤمنون', 'النور', 'الفرقان', 'الشعراء', 'النمل', 'القصص', 'العنكبوت', 'الروم',
+  'لقمان', 'السجدة', 'الأحزاب', 'سبأ', 'فاطر', 'يس', 'الصافات', 'ص', 'الزمر', 'غافر',
+  'فصلت', 'الشورى', 'الزخرف', 'الدخان', 'الجاثية', 'الأحقاف', 'محمد', 'الفتح', 'الحجرات', 'ق',
+  'الذاريات', 'الطور', 'النجم', 'القمر', 'الرحمن', 'الواقعة', 'الحديد', 'المجادلة', 'الحشر', 'الممتحنة',
+  'الصف', 'الجمعة', 'المنافقون', 'التغابن', 'الطلاق', 'التحريم', 'الملك', 'القلم', 'الحاقة', 'المعارج',
+  'نوح', 'الجن', 'المزمل', 'المدثر', 'القيامة', 'الإنسان', 'المرسلات', 'النبأ', 'النازعات', 'عبس',
+  'التكوير', 'الانفطار', 'المطففين', 'الانشقاق', 'البروج', 'الطارق', 'الأعلى', 'الغاشية', 'الفجر', 'البلد',
+  'الشمس', 'الليل', 'الضحى', 'الشرح', 'التين', 'العلق', 'القدر', 'البينة', 'الزلزلة', 'العاديات',
+  'القارعة', 'التكاثر', 'العصر', 'الهمزة', 'الفيل', 'قريش', 'الماعون', 'الكوثر', 'الكافرون', 'النصر',
+  'المسد', 'الإخلاص', 'الفلق', 'الناس'];
+
+export const ORD = ['', 'الأولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة', 'التاسعة', 'العاشرة', 'الحادية عشرة', 'الثانية عشرة'];
+
+// The juz a story is filed under: the juz where its surah ENDS (a surah that spans two juz is told whole there).
+const JUZ_END = [[1, 1], [2, 3], [3, 4], [4, 6], [5, 7], [6, 8], [7, 9], [8, 10], [10, 11], [11, 12], [14, 13], [16, 14], [17, 15], [20, 16],
+  [22, 17], [24, 18], [26, 19], [28, 20], [32, 21], [35, 22], [38, 23], [40, 24], [45, 25], [50, 26], [57, 27], [66, 28], [77, 29], [114, 30]];
+export const juzOf = num => JUZ_END.find(([last]) => num <= last)[1];
+
+const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const HARAKAT =/[ً-ْٰ]/;
+
+export function parseStory(md, file) {
+  const m = file.match(/^(\d{3})-([a-z-]+?)(?:-(\d{1,2}))?\.md$/);
+  if (!m) throw new Error(`${file}: name must look like 093-ad-duha.md or 002-al-baqarah-12.md`);
+  const num = +m[1], ep = m[3] ? +m[3] : 0;
+  if (!SURAH_NAMES[num]) throw new Error(`${file}: no surah ${num}`);
+  if (ep > 12) throw new Error(`${file}: episode ${ep} has no ordinal`);
+  const slug = file.replace(/\.md$/, '').replace(/^\d{3}-/, '');
+  const name = SURAH_NAMES[num];
+
+  const det = md.indexOf('<details>');
+  const body = det < 0 ? md : md.slice(0, det);
+  const tail = det < 0 ? '' : md.slice(det);
+
+  const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean)
+    .filter(b => !b.startsWith('>'));
+  const h = blocks.shift();
+  if (!h || !h.startsWith('# ')) throw new Error(`${file}: missing "# title"`);
+  const heading = h.slice(2).trim();
+  // An episode title names its episode; it must agree with the file number.
+  const said = heading.match(/الحلقة (الحادية عشرة|الثانية عشرة|[^\s):،]+)/);
+  if (ep && said && ORD.indexOf(said[1]) !== ep) throw new Error(`${file}: title episode "${said[1]}" does not match file number ${ep}`);
+  if (!ep && said) throw new Error(`${file}: title names an episode but the file has no episode number`);
+  const title = ep ? `${name}: الحلقة ${ORD[ep]}` : name;
+
+  // Subtitle: the title's own tagline after ":" ("سورة البقرة (الحلقة الأولى): هدى للمتقين"),
+  // else a short first line under the title (the Juz Amma style).
+  let sub = heading.includes(':') ? heading.slice(heading.indexOf(':') + 1).replace(/الحلقة (الحادية عشرة|الثانية عشرة|\S+)/, '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim() : '';
+  if (!sub && blocks[0] && !/^[#\-(*]|\*\*/.test(blocks[0]) && !blocks[0].includes('\n') && blocks[0].length <= 140) sub = blocks.shift();
+  // Last resort: the verse range the title gives ("(الآيات 1 إلى 29)").
+  const range = heading.match(/\(الآيات (\d+) إلى (\d+)\)/);
+  if (!sub && range) sub = `الآيات ${toAr(range[1])} إلى ${toAr(range[2])}`;
+
+  const paras = blocks.map((b, i) => {
+    if (/^#{2,3} /.test(b)) return { k: 'h', segs: inline(b.replace(/^#+ /, ''), file) };
+    const lines = b.split('\n').map(l => l.trim());
+    if (lines.every(l => l.startsWith('- '))) return { k: 'ul', items: lines.map(l => inline(l.slice(2), file)) };
+    if (lines.every(l => /^\d+\. /.test(l))) return { k: 'ol', items: lines.map(l => inline(l.replace(/^\d+\. /, ''), file)) };
+    if (/^(#|-|\d+\.|<)/.test(b)) throw new Error(`${file}: unexpected block ${i}: ${b.slice(0, 40)}`);
+    const one = b.replace(/\s*\n\s*/g, ' ');
+    if (/^\(/.test(one) && /\)\.?$/.test(one)) return { k: 'note', segs: inline(one, file) };
+    return { k: 'p', segs: inline(one, file) };
+  });
+
+  const sources = [...tail.matchAll(/^- (.+)$/gm)].map(x => x[1].trim());
+  if (det >= 0 && !sources.length) throw new Error(`${file}: sources block is empty`);
+
+  const segs = paras.flatMap(p => p.items ? p.items.flat() : p.segs);
+  const words = segs.reduce((n, s) => n + s.s.split(/\s+/).filter(Boolean).length, 0);
+
+  return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words };
+}
+
+// Split one paragraph into text / verse (** with tashkeel) / bold (** without) / quote (*) segments.
+function inline(p, file) {
+  const out = [];
+  const re = /\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*/g;
+  let last = 0, x;
+  while ((x = re.exec(p))) {
+    if (x.index > last) out.push({ t: 'text', s: p.slice(last, x.index) });
+    if (x[1] != null) {
+      // A lone " * " inside a verse run separates two verses; show it the way the other stories do.
+      out.push(HARAKAT.test(x[1]) ? { t: 'verse', s: x[1].trim().replace(/\s+\*\s+/g, '، ') } : { t: 'bold', s: x[1].trim() });
+    } else out.push({ t: 'quote', s: x[2].trim() });
+    last = re.lastIndex;
+  }
+  if (last < p.length) out.push({ t: 'text', s: p.slice(last) });
+  if (out.some(s => s.t === 'text' && s.s.includes('*'))) throw new Error(`${file}: unbalanced * in: ${p.slice(0, 60)}`);
+  return out;
+}
+
+// Longest common subsequence over normalized words. Returns map storyWordIndex -> narrationWordIndex.
+function align(a, b) {
+  const n = a.length, m = b.length, w = m + 1;
+  const L = new Uint16Array((n + 1) * w);
+  for (let i = n - 1; i >= 0; i--)
+    for (let j = m - 1; j >= 0; j--)
+      L[i * w + j] = a[i] && a[i] === b[j] ? L[(i + 1) * w + j + 1] + 1 : Math.max(L[(i + 1) * w + j], L[i * w + j + 1]);
+  const map = new Map();
+  let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (a[i] && a[i] === b[j]) { map.set(i, j); i++; j++; }
+    else if (L[(i + 1) * w + j] >= L[i * w + j + 1]) i++;
+    else j++;
+  }
+  return map;
+}
+
+// Word key for the glossary: letters only, with alef forms, ى and ة folded.
+export const wordKey = s => norm(s).replace(/[ٱأإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[ؤئ]/g, 'ء');
+// Rough stem for "does the prose already talk about this word": no و/ف/ال in front, no tanween alef at the end.
+const stemKey = k => k.replace(/^(وال|فال|بال|لل|ال|و|ف)(?=.{3,})/, '').replace(/^ال(?=.{3,})/, '').replace(/(?<=.{3})ا$/, '');
+
+// Which glossary words this story marks: words for this surah, minus any the story's own prose already
+// mentions (it explains them there). Returns Map wordKey -> entry id.
+function glossFor(story, glossary) {
+  const map = new Map();
+  if (!glossary) return map;
+  const prose = wordKey(story.paras.flatMap(p => p.items ? p.items.flat() : p.segs).filter(s => s.t === 'text').map(s => s.s).join(''));
+  for (const g of glossary) {
+    if (g.surahs && !g.surahs.includes(story.num)) continue;
+    for (const m of g.match) { const k = wordKey(m); if (!prose.includes(stemKey(k))) map.set(k, g.id); }
+  }
+  return map;
+}
+
+// Render the story body. With narration, every narrated word gets data-w (its index in
+// the narration timing) and every recited verse gets data-v, so the player can light them.
+// With a glossary, the first time a listed hard word appears in a verse it becomes tappable (data-g).
+export function renderStory(story, narration, glossary) {
+  let wmap = null, vmap = null, wi = 0;
+  const report = { words: 0, matched: 0, verses: 0, versesMatched: 0, glossed: [] };
+  const gmap = glossFor(story, glossary), gused = new Set();
+  const glossHTML = text => !gmap.size ? esc(text) : text.split(/(\s+)/).map(tok => {
+    const id = gmap.get(wordKey(tok));
+    if (!id || gused.has(id)) return esc(tok);
+    gused.add(id); report.glossed.push(id);
+    const lead = tok.match(/^[^\p{L}]*/u)[0], tail = tok.match(/[^\p{L}\p{M}]*$/u)[0];
+    const core = tok.slice(lead.length, tok.length - tail.length);
+    return `${esc(lead)}<span class="g" data-g="${id}" role="button" tabindex="0">${esc(core)}</span>${esc(tail)}`;
+  }).join('');
+  if (narration) {
+    const storyWords = [];
+    for (const p of story.paras) for (const s of (p.items ? p.items.flat() : p.segs)) if (s.t === 'text') for (const tok of s.s.split(/\s+/).filter(Boolean)) storyWords.push(norm(tok));
+    wmap = align(storyWords, narration.words.map(w => norm(w[3])));
+    report.words = narration.words.length; report.matched = wmap.size;
+    const used = new Set();
+    vmap = s => {
+      const k = narration.verses.findIndex((v, i) => !used.has(i) && norm(v) === norm(s));
+      if (k >= 0) used.add(k);
+      return k;
+    };
+  }
+  const segHTML = segs => segs.map(s => {
+    if (s.t === 'bold') return `<strong>${esc(s.s)}</strong>`;
+    if (s.t !== 'text') {
+      const cls = s.t === 'verse' ? 'v' : 'v q';
+      const k = vmap ? vmap(s.s) : -1;
+      if (vmap) { report.verses++; if (k >= 0) report.versesMatched++; }
+      return `<span class="${cls}"${k >= 0 ? ` data-v="${k}"` : ''}>${s.t === 'verse' ? glossHTML(s.s) : esc(s.s)}</span>`;
+    }
+    if (!wmap) return esc(s.s);
+    return s.s.split(/(\s+)/).map(tok => {
+      if (!tok || /^\s+$/.test(tok)) return tok;
+      const j = wmap.get(wi++);
+      return j == null ? esc(tok) : `<span class="w" data-w="${j}">${esc(tok)}</span>`;
+    }).join('');
+  }).join('');
+  const html = story.paras.map(p => {
+    if (p.k === 'h') return `<h2>${segHTML(p.segs)}</h2>`;
+    if (p.k === 'ul' || p.k === 'ol') return `<${p.k}>${p.items.map(it => `<li>${segHTML(it)}</li>`).join('')}</${p.k}>`;
+    return `<p${p.k === 'note' ? ' class="note"' : ''}>${segHTML(p.segs)}</p>`;
+  });
+  // The closing reflective question (last paragraph ending in "؟") reads as the story's last beat.
+  for (let i = html.length - 1; i >= Math.max(0, html.length - 3); i--) {
+    if (/؟\s*<\/p>$|؟<\/span><\/p>$/.test(html[i])) { html[i] = html[i].replace(/^<p>/, '<p class="end">'); break; }
+  }
+  return { html: html.join('\n'), report };
+}
+
+export function renderSources(story) {
+  if (!story.sources.length) return '';
+  return `<details class="sources"><summary>المصادر</summary><ul>${story.sources.map(s => `<li>${esc(s)}</li>`).join('')}</ul></details>`;
+}
