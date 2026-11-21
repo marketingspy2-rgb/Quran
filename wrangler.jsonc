@@ -1,6 +1,9 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "kalima",
+  // The app, served from KV by worker/index.js. Files are uploaded with scripts/deploy-app.mjs (through qisas-admin).
+  // Secrets: EDITOR_PIN, APP_PASSWORD (optional). Never deploy this as "kalima": that is a different, older app.
+  "name": "qisas-app",
+  "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
-  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+  "kv_namespaces": [{ "binding": "APP", "id": "e99ebf1380c54d799037a6682a374751" }]
 }

@@ -1,19 +1,18 @@
-@font-face{font-family:"Readex";font-weight:500;font-display:swap;src:url(fonts/readex-arabic-500.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Readex";font-weight:700;font-display:swap;src:url(fonts/readex-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Readex";font-weight:500;font-display:swap;src:url(fonts/readex-latin-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:"Readex";font-weight:700;font-display:swap;src:url(fonts/readex-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:"Plex";font-weight:400;font-display:swap;src:url(fonts/plex-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Plex";font-weight:600;font-display:swap;src:url(fonts/plex-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Plex";font-weight:700;font-display:swap;src:url(fonts/plex-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
-@font-face{font-family:"Plex";font-weight:400;font-display:swap;src:url(fonts/plex-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:"Plex";font-weight:600 700;font-display:swap;src:url(fonts/plex-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Vazirmatn";font-weight:400;font-display:swap;src:url(fonts/vazirmatn-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:500;font-display:swap;src:url(fonts/vazirmatn-arabic-500.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:600;font-display:swap;src:url(fonts/vazirmatn-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:700;font-display:swap;src:url(fonts/vazirmatn-arabic-700.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:800;font-display:swap;src:url(fonts/vazirmatn-arabic-800.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Vazirmatn";font-weight:400;font-display:swap;src:url(fonts/vazirmatn-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Vazirmatn";font-weight:600;font-display:swap;src:url(fonts/vazirmatn-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Vazirmatn";font-weight:700;font-display:swap;src:url(fonts/vazirmatn-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
 
 /* Layout: phone-first app shell. Art-filled cards on a quiet neutral ground; reading is a sheet sliding over the surah's cover. */
 :root{
   --bg:#F4F4F6;--surface:#FFFFFF;--surface2:#ECECF0;--text:#121216;--soft:#686A73;--faint:#9C9EA6;--line:rgba(18,18,22,.08);
   --brand:#E4572E;--brand-ink:#C2441F;--on-brand:#FFFFFF;--hl:rgba(228,87,46,.16);--glass:rgba(255,255,255,.72);--shadow:0 10px 30px -12px rgba(20,20,40,.28);
   --ink:var(--brand-ink);--fs:20px;
-  --display:"Readex","Plex",system-ui,sans-serif;--body:"Plex",system-ui,sans-serif;
+  --display:"Vazirmatn",system-ui,sans-serif;--body:"Vazirmatn",system-ui,sans-serif;
   --r-lg:26px;--r-md:18px;--tabh:64px;
   color-scheme:light;
 }
@@ -176,6 +175,17 @@ svg{display:block}
 .sheet-body{position:relative;margin-top:-28px;border-radius:28px 28px 0 0;background:var(--bg);padding:38px 0 calc(130px + env(safe-area-inset-bottom,0px));transition:background-color .3s}
 .prose,.finish,.recap{max-width:38rem;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
 .prose p{font-size:var(--fs);line-height:2.05;margin:0 0 1.15em}
+.prose h2{font-family:var(--display);font-weight:800;font-size:calc(var(--fs) * 1.12);line-height:1.5;margin:2.1em 0 .7em;color:var(--ink,var(--text));text-wrap:balance}
+.prose h2:first-child{margin-top:.4em}
+.prose ul,.prose ol{font-size:var(--fs);line-height:1.95;margin:0 0 1.2em;padding-inline-start:1.3em}
+.prose li{margin:0 0 .45em}
+.prose li::marker{color:var(--ink,var(--soft))}
+.prose strong{font-weight:700}
+.prose p.note{font-size:calc(var(--fs) * .78);line-height:1.9;color:var(--faint);border-inline-start:3px solid var(--line);padding-inline-start:12px;margin:-.3em 0 1.3em}
+.grp{font-family:var(--display);font-weight:800;font-size:18px;margin:26px 0 12px;color:var(--soft)}
+.grp:first-child{margin-top:6px}
+.grid{content-visibility:auto;contain-intrinsic-size:auto 600px}
+.juz-mark{position:absolute;inset-inline:0;width:max-content;margin:0 auto;z-index:1;font-family:var(--display);font-weight:700;font-size:12px;color:var(--soft);background:var(--bg);padding:2px 12px;border-radius:999px;box-shadow:0 0 0 1px var(--line);pointer-events:none}
 .prose.loading{min-height:60vh}
 .prose .skel{height:16px;border-radius:8px;background:var(--surface2);margin:0 0 18px;animation:shimmer 1.2s ease-in-out infinite alternate}
 @keyframes shimmer{to{opacity:.45}}
@@ -274,6 +284,30 @@ svg{display:block}
 .sw.light{background:#fff}.sw.paper{background:#F5EFE3}.sw.dark{background:#16161B}
 .install{font-size:14px;line-height:1.8;color:var(--soft);margin:18px 0 0}
 
+/* settings switch */
+.set-row{display:flex;align-items:center;gap:14px;margin-top:18px}
+.set-row>div{flex:1;min-width:0}
+.set-t{font-family:var(--display);font-weight:600;font-size:15px;margin:0}
+.set-d{font-size:13px;line-height:1.7;color:var(--soft);margin:2px 0 0}
+.switch{flex:0 0 auto;width:52px;height:32px;border-radius:999px;border:0;padding:3px;background:var(--surface2);transition:background-color .2s}
+.switch i{display:block;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
+.switch[aria-checked="true"]{background:var(--brand)}
+.switch[aria-checked="true"] i{transform:translateX(-20px)}
+
+/* hard words and their meaning */
+.g{cursor:pointer;text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:.42em;text-decoration-color:color-mix(in srgb,var(--ink) 60%,transparent);-webkit-tap-highlight-color:transparent;border-radius:4px;transition:background-color .15s}
+.g:hover,.g:active{background:var(--hl)}
+.g:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.noglos .g{cursor:inherit;text-decoration:none;background:none}
+.scrim.soft{background:rgba(0,0,0,.18);z-index:42}
+.gsheet{z-index:43;padding-top:10px;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.g-x{position:absolute;top:12px;left:14px;width:36px;height:36px;background:var(--surface2)}
+.g-x svg{width:18px;height:18px}
+.g-ref{margin:4px 0 0;font-size:13px;color:var(--soft)}
+.g-word{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.5;margin:2px 0 8px;color:var(--ink)}
+.g-text{font-size:18px;line-height:1.95;margin:0 0 14px}
+.g-src{font-size:13px;line-height:1.8;color:var(--faint);margin:0;padding-top:12px;border-top:1px solid var(--line)}
+
 #confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
 
 @media (min-width:700px){
@@ -286,3 +320,28 @@ svg{display:block}
   .stat b{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* extra explanations and editing (editing shows only after the PIN) */
+.g-word.long{font-size:20px;line-height:1.85}
+.editing .g.n{background:color-mix(in srgb,var(--brand) 13%,transparent)}
+.ed-edit{width:100%;margin-top:16px}
+.editing .topbar-title{visibility:hidden}
+.ed-pill{position:fixed;z-index:35;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 13px);display:flex;align-items:center;gap:6px;height:36px;padding-inline:14px 6px;border-radius:999px;background:var(--text);color:var(--bg);font-family:var(--display);font-weight:600;font-size:13px;box-shadow:var(--shadow);white-space:nowrap}
+.ed-pill svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.ed-pill .link{color:inherit;opacity:.75;font-size:13px;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--bg) 14%,transparent)}
+.ed-add{position:fixed;z-index:36;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--brand);color:var(--on-brand);font-family:var(--display);font-weight:700;font-size:15px;box-shadow:var(--shadow);animation:pop .2s cubic-bezier(.2,.8,.2,1);-webkit-user-select:none;user-select:none}
+.ed-add svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+@keyframes pop{from{transform:scale(.8);opacity:0}}
+.ed-toast{position:fixed;z-index:50;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 92px);width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;margin:0;padding:12px 18px;border-radius:16px;background:var(--text);color:var(--bg);font-size:14px;line-height:1.7;text-align:center;box-shadow:var(--shadow);animation:fade .2s}
+#eScrim{z-index:44}
+.esheet{z-index:45;max-height:calc(100dvh - 24px);overflow-y:auto;box-sizing:border-box}
+.esheet .set-d{margin:0 0 14px}
+.ed-l{display:block;font-family:var(--display);font-weight:600;font-size:14px;color:var(--soft);margin:12px 0 6px}
+.ed-l span{font-weight:400;color:var(--faint)}
+.ed-in{display:block;width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;background:var(--surface2);color:var(--text);font:inherit;font-size:16px;line-height:1.8;padding:10px 14px;resize:vertical}
+.ed-in:focus{outline:2px solid var(--brand);outline-offset:0}
+.ed-in.pin{height:58px;text-align:center;direction:ltr;letter-spacing:.45em;font-size:24px}
+.ed-err{min-height:1.5em;color:#D23A3A;font-size:14px;margin:8px 0}
+.ed-acts{display:flex;gap:10px}
+.ed-acts .btn{flex:1}
+.ed-del{display:block;margin:12px auto 0}

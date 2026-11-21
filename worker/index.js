@@ -1,0 +1,158 @@
+// قصص السور: the app's Worker (qisas-app).
+// - Serves the built app (dist/) from KV: key "f:<path>", metadata { t: content type, h: hash }.
+//   Files are uploaded through the admin Worker (qisas-admin /__app), which shares the same KV.
+// - Optional reader password (secret APP_PASSWORD): while the stories await religious review the
+//   whole app can sit behind it. Fonts, icons and the manifest stay open so the login page looks right.
+// - Extra explanations ("notes") that the editor adds from inside the app: KV key "notes".
+//   Reading them is open to anyone who can open the app. Writing needs a short-lived token that
+//   POST /api/unlock hands out only for the right PIN (secret EDITOR_PIN). The PIN never reaches
+//   the browser's storage, only the token does.
+// Bindings: APP (KV). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
+
+const enc = new TextEncoder();
+const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+async function hmac(secret, msg) {
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return hex(await crypto.subtle.sign('HMAC', key, enc.encode(msg)));
+}
+function safeEq(a, b) { a = String(a); b = String(b); if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
+function cookie(req, name) { const m = (req.headers.get('Cookie') || '').match(new RegExp('(?:^|;\\s*)' + name + '=([^;]+)')); return m ? m[1] : ''; }
+const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
+const SEC = { 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer', 'X-Content-Type-Options': 'nosniff' };
+
+const TOKEN_HOURS = 12;
+const READER_COOKIE = 'qa_reader';
+const SLUG = /^[a-z0-9-]{2,40}$/;
+const NOTE_ID = /^[a-z0-9]{6,24}$/;
+const GLOSS_ID = /^[a-z0-9_-]{2,40}$/;
+
+async function readerToken(env) { return hmac(env.APP_PASSWORD, 'qisas-reader-v1'); }
+async function editorToken(env, exp) { return exp + '.' + await hmac(env.EDITOR_PIN, 'qisas-editor-v1:' + exp); }
+async function editorOk(req, env) {
+  const t = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/, '');
+  const [exp] = t.split('.');
+  if (!env.EDITOR_PIN || !/^\d{10,}$/.test(exp || '') || +exp < Date.now()) return false;
+  return safeEq(t, await editorToken(env, exp));
+}
+
+// A few wrong PINs in a row lock unlocking for that address for a while.
+async function tooMany(env, ip, fail) {
+  const k = 'rl:' + ip, n = +(await env.APP.get(k) || 0);
+  if (fail) await env.APP.put(k, String(n + 1), { expirationTtl: 900 });
+  return n >= 5;
+}
+
+async function getNotes(env) { return (await env.APP.get('notes', 'json')) || { notes: [] }; }
+
+function cleanNote(id, b) {
+  const s = (v, max) => typeof v === 'string' ? v.trim().slice(0, max) : '';
+  const n = { id, slug: s(b.slug, 40), text: s(b.text, 3000), src: s(b.src, 400), at: new Date().toISOString() };
+  if (!SLUG.test(n.slug) || !n.text) return null;
+  if (b.gid) { // replaces the meaning of a built-in glossary word
+    n.gid = s(b.gid, 40); if (!GLOSS_ID.test(n.gid)) return null;
+    n.quote = s(b.quote, 120);
+  } else { // a phrase the editor highlighted in the story
+    n.quote = typeof b.quote === 'string' ? b.quote.slice(0, 400) : '';
+    n.prefix = typeof b.prefix === 'string' ? b.prefix.slice(-60) : '';
+    n.suffix = typeof b.suffix === 'string' ? b.suffix.slice(0, 60) : '';
+    if (!n.quote.trim()) return null;
+  }
+  return n;
+}
+
+async function api(req, env, url) {
+  const p = url.pathname;
+  if (p === '/api/notes' && req.method === 'GET') return json(await getNotes(env));
+  if (p === '/api/unlock' && req.method === 'POST') {
+    const ip = req.headers.get('CF-Connecting-IP') || 'local';
+    if (await tooMany(env, ip, false)) return json({ error: 'wait' }, 429);
+    let pin = '';
+    try { pin = String((await req.json()).pin || ''); } catch (e) {}
+    if (!env.EDITOR_PIN || !(await safeEqHash(pin, env.EDITOR_PIN))) {
+      await tooMany(env, ip, true);
+      await new Promise(r => setTimeout(r, 700));
+      return json({ error: 'pin' }, 401);
+    }
+    const exp = Date.now() + TOKEN_HOURS * 3600e3;
+    return json({ token: await editorToken(env, exp), exp });
+  }
+  const m = p.match(/^\/api\/notes\/([a-z0-9]+)$/);
+  if (m && (req.method === 'PUT' || req.method === 'DELETE')) {
+    if (!(await editorOk(req, env))) return json({ error: 'locked' }, 401);
+    if (!NOTE_ID.test(m[1])) return json({ error: 'id' }, 400);
+    const doc = await getNotes(env);
+    doc.notes = doc.notes.filter(n => n.id !== m[1]);
+    let note = null;
+    if (req.method === 'PUT') {
+      let b = {}; try { b = await req.json(); } catch (e) {}
+      note = cleanNote(m[1], b);
+      if (!note) return json({ error: 'invalid' }, 400);
+      if (doc.notes.length >= 5000) return json({ error: 'full' }, 400);
+      doc.notes.push(note);
+    }
+    doc.v = Date.now();
+    await env.APP.put('notes', JSON.stringify(doc));
+    return json({ ok: true, note, v: doc.v });
+  }
+  return json({ error: 'not found' }, 404);
+}
+// Compare without leaking length or content through timing.
+async function safeEqHash(a, b) { return safeEq(await hmac('pin-compare', a), await hmac('pin-compare', b)); }
+
+function loginPage(err) {
+  return new Response(`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>قصص السور</title>
+<style>@font-face{font-family:V;font-weight:400 800;src:url(/fonts/vazirmatn-arabic-700.woff2) format("woff2")}
+:root{--bg:#F4F4F6;--card:#fff;--ink:#121216;--muted:#686A73;--line:rgba(18,18,22,.1);--brand:#E4572E}@media(prefers-color-scheme:dark){:root{--bg:#0C0C0F;--card:#17171C;--ink:#F2F2F5;--muted:#A0A2AC;--line:rgba(255,255,255,.1);--brand:#FF7A50}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font-family:V,system-ui,sans-serif;padding:16px;box-sizing:border-box}
+form{background:var(--card);border-radius:24px;padding:30px 24px;width:100%;max-width:360px;box-shadow:0 10px 30px -12px rgba(20,20,40,.28)}
+h1{font-size:26px;margin:0 0 6px}p{color:var(--muted);margin:0 0 20px;font-size:15px;line-height:1.8}
+input{width:100%;box-sizing:border-box;height:50px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:16px;margin-bottom:12px}
+button{width:100%;height:50px;border:0;border-radius:999px;background:var(--brand);color:#fff;font:700 16px V,system-ui,sans-serif;cursor:pointer}.err{color:var(--brand);font-size:14px;margin-bottom:10px}</style></head>
+<body><form method="post" action="/__login"><h1>قصص السور</h1><p>التطبيق في مرحلة التجربة. اكتب كلمة المرور اللي وصلتك.</p>${err ? '<div class="err">كلمة المرور غلط، جرّب مرة ثانية.</div>' : ''}
+<input type="password" name="password" autocomplete="current-password" autofocus required aria-label="كلمة المرور"><button>ادخل</button></form></body></html>`,
+    { status: 401, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', ...SEC } });
+}
+
+async function serveFile(req, env, path) {
+  let key = path === '/' ? 'index.html' : path.slice(1);
+  let { value, metadata } = await env.APP.getWithMetadata('f:' + key, 'arrayBuffer');
+  if (!value && !/\.[a-z0-9]+$/i.test(key)) ({ value, metadata } = await env.APP.getWithMetadata('f:index.html', 'arrayBuffer'));
+  if (!value) return new Response('not found', { status: 404, headers: SEC });
+  const type = (metadata && metadata.t) || 'application/octet-stream';
+  const etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
+  const fresh = key === 'index.html' || key === 'sw.js' || key.endsWith('.webmanifest') || key.startsWith('stories/');
+  const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': fresh ? 'no-cache' : 'public, max-age=300', ...SEC };
+  if (req.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: head });
+  const range = /bytes=(\d*)-(\d*)/.exec(req.headers.get('Range') || '');
+  if (range) {
+    const size = value.byteLength;
+    let a = range[1] === '' ? size - +range[2] : +range[1];
+    let b = range[1] !== '' && range[2] !== '' ? +range[2] : size - 1;
+    a = Math.max(0, a); b = Math.min(size - 1, b);
+    if (a > b) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}`, ...SEC } });
+    return new Response(value.slice(a, b + 1), { status: 206, headers: { ...head, 'Content-Range': `bytes ${a}-${b}/${size}`, 'Content-Length': String(b - a + 1) } });
+  }
+  return new Response(req.method === 'HEAD' ? null : value, { headers: head });
+}
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    const p = url.pathname;
+    if (env.APP_PASSWORD) {
+      if (p === '/__login' && req.method === 'POST') {
+        const f = await req.formData();
+        if (!safeEq(String(f.get('password') || ''), env.APP_PASSWORD)) { await new Promise(r => setTimeout(r, 700)); return loginPage(true); }
+        return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `${READER_COOKIE}=${await readerToken(env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=31536000`, ...SEC } });
+      }
+      const open = /^\/(fonts|icons)\//.test(p) || p === '/manifest.webmanifest';
+      if (!open && !safeEq(cookie(req, READER_COOKIE), await readerToken(env))) {
+        if (p.startsWith('/api/')) return json({ error: 'login' }, 401);
+        return (req.headers.get('Accept') || '').includes('text/html') || p === '/' ? loginPage(false) : new Response('login', { status: 401, headers: SEC });
+      }
+    }
+    if (p.startsWith('/api/')) return api(req, env, url);
+    if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('method', { status: 405 });
+    return serveFile(req, env, decodeURIComponent(p));
+  }
+};
