@@ -101,6 +101,7 @@
   </div>
   <div class="sheet-body" id="sheetBody">
     <div class="recap" id="recap" hidden></div>
+    <nav class="pgbar" id="pgBar" aria-label="صفحات السورة" hidden></nav>
     <div id="rBody" class="prose"></div>
     <div class="finish" id="after">
       <div class="finish-card" id="finishCard">
@@ -113,9 +114,10 @@
       </div>
       <a class="next-card" id="aNext" href="#">
         <div class="next-art" id="aNextArt"></div>
-        <div class="next-in"><span class="kicker">اللي بعدها</span><span class="t" id="aNextTitle"></span><span class="s" id="aNextSub"></span></div>
+        <div class="next-in"><span class="kicker" id="aNextK">اللي بعدها</span><span class="t" id="aNextTitle"></span><span class="s" id="aNextSub"></span></div>
         <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </a>
+      <a class="prev-link" id="aPrev" href="#" hidden></a>
       <p class="final" id="aFinal" hidden>وبهذا خلصت قصص المصحف كله، من الناس لين الفاتحة.</p>
       <div class="acts">
         <button class="btn primary" id="share" type="button">شارك القصة</button>
@@ -125,6 +127,8 @@
       <details class="sources" id="rSourcesWrap"><summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary><div id="rSources"></div></details>
     </div>
   </div>
+
+  <div class="pg-hint" id="pgHint" hidden aria-hidden="true"><span class="pg-hand"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-1.5a1.5 1.5 0 013 0V11m0-1a1.5 1.5 0 013 0v4.5a6 6 0 01-6 6h-1a6 6 0 01-4.7-2.3L4.2 15a1.6 1.6 0 012.4-2.1L9 15"/></svg></span><span>اسحب يمين للصفحة الجاية، ويسار للي قبلها</span></div>
 
   <div class="topbar" id="topbar">
     <a class="round" href="#home" id="backBtn" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>

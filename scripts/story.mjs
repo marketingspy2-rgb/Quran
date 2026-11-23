@@ -36,7 +36,7 @@ const JUZ_END = [[1, 1], [2, 3], [3, 4], [4, 6], [5, 7], [6, 8], [7, 9], [8, 10]
 export const juzOf = num => JUZ_END.find(([last]) => num <= last)[1];
 
 const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
-const HARAKAT =/[ً-ْٰ]/;
+const HARAKAT =/[ً-ْٰٓ]/; // tashkeel, maddah above (طسٓمٓ), dagger alef
 
 export function parseStory(md, file) {
   const m = file.match(/^(\d{3})-([a-z-]+?)(?:-(\d{1,2}))?\.md$/);
@@ -70,6 +70,12 @@ export function parseStory(md, file) {
   const range = heading.match(/\(الآيات (\d+) إلى (\d+)\)/);
   if (!sub && range) sub = `الآيات ${toAr(range[1])} إلى ${toAr(range[2])}`;
 
+  const { paras, sources, words } = parseBlocks(blocks, tail, file);
+  return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words };
+}
+
+// Paragraphs, lists, notes and the sources list of one story (or one mushaf page).
+function parseBlocks(blocks, tail, file) {
   const paras = blocks.map((b, i) => {
     if (/^#{2,3} /.test(b)) return { k: 'h', segs: inline(b.replace(/^#+ /, ''), file) };
     const lines = b.split('\n').map(l => l.trim());
@@ -82,12 +88,44 @@ export function parseStory(md, file) {
   });
 
   const sources = [...tail.matchAll(/^- (.+)$/gm)].map(x => x[1].trim());
-  if (det >= 0 && !sources.length) throw new Error(`${file}: sources block is empty`);
+  if (tail && !sources.length) throw new Error(`${file}: sources block is empty`);
 
   const segs = paras.flatMap(p => p.items ? p.items.flat() : p.segs);
   const words = segs.reduce((n, s) => n + s.s.split(/\s+/).filter(Boolean).length, 0);
 
-  return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words };
+  return { paras, sources, words };
+}
+
+const fromAr = t => +t.replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+
+// A surah told page by page with the Madinah mushaf: content/pages/NNN-slug.md, one
+// "## صفحة ٣٧٧: من الآية ١ إلى الآية ١٣" section per mushaf page, each with its own <details> sources.
+// Every page becomes its own entry (slug "an-naml-p377"), so progress, notes and links work per page.
+export function parsePages(md, file) {
+  const m = file.match(/^(\d{3})-([a-z-]+)\.md$/);
+  if (!m) throw new Error(`${file}: name must look like 027-an-naml.md`);
+  const num = +m[1], name = SURAH_NAMES[num];
+  if (!name) throw new Error(`${file}: no surah ${num}`);
+  const parts = md.split(/^(?=## صفحة )/m);
+  if (!/^\s*(>.*\n\s*)*# /.test(parts[0])) throw new Error(`${file}: missing "# title" before the first page`);
+  const pages = parts.slice(1).map((sec, i) => {
+    const nl = sec.indexOf('\n');
+    const head = sec.slice(3, nl).trim();
+    const hm = head.match(/^صفحة ([٠-٩]+)\s*:\s*(.+)$/);
+    if (!hm) throw new Error(`${file}: page heading must look like "## صفحة ٣٧٧: من الآية ١ إلى الآية ١٣", got "${head}"`);
+    const pg = fromAr(hm[1]);
+    if (pg < 1 || pg > 604) throw new Error(`${file}: no mushaf page ${pg}`);
+    const rest = sec.slice(nl + 1);
+    const det = rest.indexOf('<details>');
+    const body = det < 0 ? rest : rest.slice(0, det), tail = det < 0 ? '' : rest.slice(det);
+    const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
+    const { paras, sources, words } = parseBlocks(blocks, tail, `${file} page ${pg}`);
+    const slug = `${m[2]}-p${pg}`;
+    return { file, slug, num, ep: i + 1, pg, juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words };
+  });
+  if (!pages.length) throw new Error(`${file}: no "## صفحة" sections`);
+  pages.forEach((p, i) => { if (i && p.pg !== pages[i - 1].pg + 1) throw new Error(`${file}: page ${p.pg} does not follow page ${pages[i - 1].pg}`); });
+  return pages;
 }
 
 // Split one paragraph into text / verse (** with tashkeel) / bold (** without) / quote (*) segments.
