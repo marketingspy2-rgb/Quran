@@ -15,6 +15,10 @@ async function hmac(secret, msg) {
   const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
   return hex(await crypto.subtle.sign('HMAC', key, enc.encode(msg)));
 }
+// Phones with an Arabic keyboard type ٠١٢٣٤٥٦٧٨٩ (or Persian ۰-۹). Treat them as 0-9 so the same PIN or password works.
+const asciiDigits = v => String(v || '').replace(/[\u0660-\u0669\u06F0-\u06F9]/g, d => String((d.charCodeAt(0) & 0xF) % 10)).replace(/[\s\u200B-\u200F\u061C\u2066-\u2069\uFEFF]+/g, '');
+// The PIN is digits only, so anything else a keyboard slips in (spaces, direction marks) is dropped.
+const pinDigits = v => asciiDigits(v).replace(/\D/g, '');
 function safeEq(a, b) { a = String(a); b = String(b); if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
 function cookie(req, name) { const m = (req.headers.get('Cookie') || '').match(new RegExp('(?:^|;\\s*)' + name + '=([^;]+)')); return m ? m[1] : ''; }
 const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
@@ -28,7 +32,10 @@ const GLOSS_ID = /^[a-z0-9_-]{2,40}$/;
 
 async function readerToken(env) { return hmac(env.APP_PASSWORD, 'qisas-reader-v1'); }
 async function editorToken(env, exp) { return exp + '.' + await hmac(env.EDITOR_PIN, 'qisas-editor-v1:' + exp); }
+// EDITING_OPEN=1 (a plain variable) drops the PIN: anyone past the reader password can edit. For while the content is still being revised.
+const editingOpen = env => env.EDITING_OPEN === '1';
 async function editorOk(req, env) {
+  if (editingOpen(env)) return true;
   const t = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/, '');
   const [exp] = t.split('.');
   if (!env.EDITOR_PIN || !/^\d{10,}$/.test(exp || '') || +exp < Date.now()) return false;
@@ -62,13 +69,16 @@ function cleanNote(id, b) {
 
 async function api(req, env, url) {
   const p = url.pathname;
-  if (p === '/api/notes' && req.method === 'GET') return json(await getNotes(env));
+  if (p === '/api/notes' && req.method === 'GET') return json(editingOpen(env) ? { ...(await getNotes(env)), open: true } : await getNotes(env));
   if (p === '/api/unlock' && req.method === 'POST') {
     const ip = req.headers.get('CF-Connecting-IP') || 'local';
     if (await tooMany(env, ip, false)) return json({ error: 'wait' }, 429);
-    let pin = '';
-    try { pin = String((await req.json()).pin || ''); } catch (e) {}
-    if (!env.EDITOR_PIN || !(await safeEqHash(pin, env.EDITOR_PIN))) {
+    let raw = '', pin = '';
+    try { raw = String((await req.json()).pin || ''); pin = pinDigits(raw); } catch (e) {}
+    const ok = !!env.EDITOR_PIN && await safeEqHash(pin, pinDigits(env.EDITOR_PIN));
+    // For Workers Logs: why an unlock failed, never the PIN itself.
+    console.log(JSON.stringify({ unlock: ok ? 'ok' : env.EDITOR_PIN ? 'wrong' : 'no-pin-set', typed: raw.length, digits: pin.length, nonAscii: /[^\x20-\x7e]/.test(raw), letters: /[^0-9\u0660-\u0669\u06F0-\u06F9\s]/.test(raw) }));
+    if (!ok) {
       await tooMany(env, ip, true);
       await new Promise(r => setTimeout(r, 700));
       return json({ error: 'pin' }, 401);
@@ -142,12 +152,13 @@ export default {
     if (env.APP_PASSWORD) {
       if (p === '/__login' && req.method === 'POST') {
         const f = await req.formData();
-        if (!safeEq(String(f.get('password') || ''), env.APP_PASSWORD)) { await new Promise(r => setTimeout(r, 700)); return loginPage(true); }
+        if (!safeEq(asciiDigits(f.get('password')), asciiDigits(env.APP_PASSWORD))) { await new Promise(r => setTimeout(r, 700)); return loginPage(true); }
         return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `${READER_COOKIE}=${await readerToken(env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=31536000`, ...SEC } });
       }
       const open = /^\/(fonts|icons)\//.test(p) || p === '/manifest.webmanifest';
-      if (!open && !safeEq(cookie(req, READER_COOKIE), await readerToken(env))) {
-        if (p.startsWith('/api/')) return json({ error: 'login' }, 401);
+      const editorCall = !editingOpen(env) && (p === '/api/unlock' || (/^\/api\/notes\/[a-z0-9]+$/.test(p) && req.headers.has('Authorization')));
+      if (!open && !editorCall && !safeEq(cookie(req, READER_COOKIE), await readerToken(env))) {
+        if (p.startsWith('/api/')) { console.log(JSON.stringify({ api: p, blocked: 'reader-login' })); return json({ error: 'login' }, 401); }
         return (req.headers.get('Accept') || '').includes('text/html') || p === '/' ? loginPage(false) : new Response('login', { status: 401, headers: SEC });
       }
     }

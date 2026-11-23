@@ -537,6 +537,7 @@ async function loadNotes() {
     const r = await fetch('api/notes', { cache: 'no-store' });
     if (!r.ok) return;
     const doc = await r.json();
+    if (!!doc.open !== openMode) setOpenMode(!!doc.open);
     // Right after a save the server can briefly hand back the older copy; keep the newer one.
     if (doc && Array.isArray(doc.notes) && (doc.v || 0) >= (NOTES.v || 0)) setNotes({ v: doc.v || 0, notes: doc.notes });
   } catch (e) { /* offline: the copy saved on this device stays */ }
@@ -589,11 +590,16 @@ function applyNotes() {
 // ---------- editing (locked by a PIN that only the server knows) ----------
 let tok = null;
 try { tok = JSON.parse(localStorage.getItem(EKEY)); } catch (e) {}
-const editing = () => !!(tok && tok.exp > Date.now());
+// When the server says editing is open (no PIN for now), the tools show for everyone who can open the app.
+let openMode = false;
+try { openMode = localStorage.getItem('qisas-open') === '1'; } catch (e) {}
+function setOpenMode(on) { openMode = on; try { localStorage.setItem('qisas-open', on ? '1' : '0'); } catch (e) {} applyEditing(); }
+const editing = () => openMode || !!(tok && tok.exp > Date.now());
 function applyEditing() {
   const on = editing();
   root.classList.toggle('editing', on);
   $('edPill').hidden = !on || view !== 'read';
+  $('edLock').hidden = openMode;
   if (!on) $('edAdd').hidden = true;
 }
 function lockEditing() { tok = null; try { localStorage.removeItem(EKEY); } catch (e) {} applyEditing(); }
@@ -719,6 +725,7 @@ async function send(method, d, body, btn) {
       body: body ? JSON.stringify(body) : undefined
     });
     if (r.status === 401) {
+      if (openMode) setOpenMode(false);
       lockEditing();
       draft = { d: { ...d, ...(body || {}) }, exists: edCur.exists };
       askPin('انتهت مدة فتح التعديل. اكتب الرقم السري، وبيرجع لك اللي كتبته.');
