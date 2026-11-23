@@ -214,7 +214,7 @@ export function checkEntry(e, Q) {
 const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 
 function inline(s) {
-  return esc(s).replace(/\*\*([^*]+)\*\*/g, (_, x) => isVerse(x) ? `<b class="wq">${x}</b>` : `<strong>${x}</strong>`);
+  return esc(s).replace(/\*\*([^*]+)\*\*/g, (_, x) => isVerse(x) ? `<b class="wn-q">${x}</b>` : `<strong>${x}</strong>`);
 }
 export function renderBody(body) {
   return body.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean).map(p => {
