@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { parseStory, renderStory, renderSources } from './story.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
+import { buildProphets } from './prophets.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -67,6 +68,13 @@ function build() {
   const gloss = Object.fromEntries(glossary.map(g => [g.id, { w: g.word, g: g.gloss, s: g.src, q: g.quote, r: g.ref }]));
   console.log(`  glossary: ${glossary.length} words marked in ${new Set(Object.values(glossUsed).flat()).size} stories`);
 
+  // قصص الأنبياء: its own files (prophets/, quran/) and its own script and styles.
+  const surahSlug = {};
+  for (const s of stories) if (!surahSlug[s.num] || s.ep < surahSlug[s.num].ep) surahSlug[s.num] = s;
+  const pro = buildProphets(out, Object.fromEntries(Object.entries(surahSlug).map(([n, s]) => [n, s.slug])));
+  files.push(...pro.files);
+  if (pro.stories.length) console.log(`  prophets: ${pro.stories.length} stories, ${pro.stories.reduce((n, s) => n + s.chapters.length, 0)} chapters, ${pro.stories.reduce((n, s) => n + s.words, 0)} words`);
+
   // Daily tadabbur: a small index inside the shell, one file per journey fetched when opened.
   const tadabbur = loadTadabbur(root);
   fs.mkdirSync(path.join(out, 'tadabbur'), { recursive: true });
@@ -88,8 +96,8 @@ function build() {
     items: won.data.items.map(x => ({ id: x.id, cat: x.cat, title: x.title, hook: x.hook, level: x.level, k: [...new Set(x.v.map(v => v.ref.replace(/ [^ ]+$/, '')))].join(' ') })) });
   console.log(`  wonders: ${won.data.items.length} entries in ${won.data.cats.length} categories`);
 
-  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css');
-  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/app.js');
+  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css');
+  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
   const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
@@ -107,7 +115,7 @@ function build() {
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
   const precache = ['./', 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
-    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`];
+    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`, ...files.filter(f => f === 'prophets/index.json')];
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
   const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);

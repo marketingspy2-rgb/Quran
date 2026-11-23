@@ -241,6 +241,35 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.waitForSelector('#edPill', { state: 'hidden' });
   await reader.close();
 
+  // Prophets section: its own tab, timeline, map, a story across the mushaf, verses pasted from the mushaf text
+  await page.goto(base + '#home'); await page.waitForSelector('.p-new');
+  await page.click('.tabs [data-tab="prophets"]');
+  await page.waitForSelector('#pTlCard .tl-card');
+  assert.ok(await page.locator('#pTl .tl-node').count() >= 20, 'timeline has the prophets');
+  await page.click('#pTl .tl-node[data-id="nuh"]');
+  assert.ok((await page.textContent('#pTlCard h3')).includes('نوح'));
+  await page.click('#pMap .pin[data-p="judi"]');
+  assert.ok((await page.textContent('#pMapInfo')).includes('الجودي'));
+  await page.click('#pMg button[data-s="71"]'); await page.waitForSelector('#psSheet:not([hidden])');
+  assert.ok((await page.textContent('#psSheet')).includes('نوح'));
+  await page.click('#pssX');
+  await shot(page, '7-prophets');
+  await page.goto(base + '#p/nuh'); await page.waitForSelector('#psBody .ch');
+  await page.click('#psBody .ap-h'); await page.waitForSelector('#pvBody .v');
+  await page.click('#pvX');
+  await page.goto(base + '#p/nuh/1'); await page.waitForSelector('#prBody p');
+  const pv = await page.locator('#prBody .pv').first().getAttribute('data-r');
+  assert.ok(/^\d+:\d+/.test(pv), 'chapter verses carry their reference');
+  await page.locator('#prBody .pv').first().click(); await page.waitForSelector('#pvBody .v');
+  await page.click('#pvX');
+  await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+  await page.waitForFunction(() => { try { return Object.keys(JSON.parse(localStorage.getItem('qisas-prophets-v1')).p || {}).length > 0; } catch (e) { return false; } });
+  await page.goto(base + '#prophets/duas'); await page.waitForSelector('#pduas');
+  for (const h of ['#prophets', '#p/nuh', '#p/nuh/1']) {
+    await page.goto(base + h); await page.waitForTimeout(400);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
+  }
+
   // No horizontal scroll at phone width
   for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth']) {
     await page.goto(base + h); await page.waitForTimeout(300);

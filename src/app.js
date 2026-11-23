@@ -344,6 +344,7 @@ function finish(s) {
 }
 
 // ---------- confetti (small, once per finished story) ----------
+window.qisasConfetti = confetti;
 function confetti(colors) {
   if (reduce) return;
   const c = $('confetti'), x = c.getContext('2d'), dpr = devicePixelRatio || 1;
@@ -779,14 +780,20 @@ $('onbNext').onclick = () => { const i = slideIdx(); if (i >= 2) finishOnb(); el
 $('onbSkip').onclick = finishOnb;
 
 // ---------- routing ----------
-const VIEWS = ['start', 'home', 'library', 'journey', 'tadabbur', 'read', 'wonders'];
-const scrollMem = { home: 0, library: 0, journey: 0 };
+// Sections bring their own screens: each says which links are its own (route), is told when one is shown (show),
+// and says which of its screens hide the tab bar (deep).
+const SECTIONS = [
+  typeof Prophets !== 'undefined' && Prophets,
+  { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
+  { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
+].filter(Boolean);
+const VIEWS = ['start', 'home', 'library', 'journey', 'read'].concat(...SECTIONS.map(x => x.views));
+const scrollMem = { home: 0, library: 0, journey: 0, prophets: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
   if (h === 'home' || h === 'library' || h === 'journey') return h;
-  if (TADABBUR.owns(h)) return 'tadabbur';
-  if (Wonders.handles(h)) return 'wonders';
+  for (const x of SECTIONS) { const v = x.route(h); if (v) return v; }
   return st.seen ? 'home' : 'start';
 }
 let lastHash = '', wantPin = false;
@@ -801,7 +808,7 @@ function show() {
   const el = $(v); el.classList.remove('enter'); void el.offsetWidth; if (!reduce) el.classList.add('enter');
   view = v;
   cur = v === 'read' ? h : null;
-  $('tabs').classList.toggle('away', v === 'read' || v === 'start' || (v === 'wonders' && !Wonders.isHome(h)));
+  $('tabs').classList.toggle('away', v === 'read' || v === 'start' || SECTIONS.some(x => x.deep(v, h)));
   $('tabs').hidden = v === 'start';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === v));
   coverH = 0; $('topbar').classList.remove('solid'); $('coverArt').style.transform = '';
@@ -811,9 +818,9 @@ function show() {
   if (v === 'journey') requestAnimationFrame(renderJourney);
   if (v === 'start') onbUI();
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
-  if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast });
-  if (v === 'wonders') Wonders.show(h);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
+  for (const x of SECTIONS) x.show(v, h);
+  if (SECTIONS.some(x => x.views.includes(v)) && !st.seen) { st.seen = true; save(); }
   applyEditing();
   if (wantPin) { wantPin = false; if (editing()) toast('التعديل مفتوح.'); else askPin(); }
 }
