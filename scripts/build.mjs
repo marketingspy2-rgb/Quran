@@ -8,6 +8,7 @@ import { parseStory, renderStory, renderSources } from './story.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
 import { buildProphets } from './prophets.mjs';
+import { buildWords } from './words.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -68,6 +69,9 @@ function build() {
   const gloss = Object.fromEntries(glossary.map(g => [g.id, { w: g.word, g: g.gloss, s: g.src, q: g.quote, r: g.ref }]));
   console.log(`  glossary: ${glossary.length} words marked in ${new Set(Object.values(glossUsed).flat()).size} stories`);
 
+  // The word explorer (كلمات): its data files are fetched when the tab is first opened.
+  files.push(...buildWords(root, out));
+
   // قصص الأنبياء: its own files (prophets/, quran/) and its own script and styles.
   const surahSlug = {};
   for (const s of stories) if (!surahSlug[s.num] || s.ep < surahSlug[s.num].ep) surahSlug[s.num] = s;
@@ -96,8 +100,8 @@ function build() {
     items: won.data.items.map(x => ({ id: x.id, cat: x.cat, title: x.title, hook: x.hook, level: x.level, k: [...new Set(x.v.map(v => v.ref.replace(/ [^ ]+$/, '')))].join(' ') })) });
   console.log(`  wonders: ${won.data.items.length} entries in ${won.data.cats.length} categories`);
 
-  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css');
-  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/app.js');
+  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css');
+  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
   const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);

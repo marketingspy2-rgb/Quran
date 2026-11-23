@@ -786,6 +786,7 @@ const SECTIONS = [
   typeof Prophets !== 'undefined' && Prophets,
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
+  { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
 ].filter(Boolean);
 const VIEWS = ['start', 'home', 'library', 'journey', 'read'].concat(...SECTIONS.map(x => x.views));
 const scrollMem = { home: 0, library: 0, journey: 0, prophets: 0 };
@@ -854,6 +855,7 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 
+Words.init({ confetti });
 applySize();
 applyTheme();
 applyGloss();
