@@ -121,7 +121,7 @@ export function parsePages(md, file) {
     const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
     const { paras, sources, words } = parseBlocks(blocks, tail, `${file} page ${pg}`);
     const slug = `${m[2]}-p${pg}`;
-    return { file, slug, num, ep: i + 1, pg, juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words };
+    return { file, slug, num, ep: i + 1, pg, juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words, text: body };
   });
   if (!pages.length) throw new Error(`${file}: no "## صفحة" sections`);
   pages.forEach((p, i) => { if (i && p.pg !== pages[i - 1].pg + 1) throw new Error(`${file}: page ${p.pg} does not follow page ${pages[i - 1].pg}`); });

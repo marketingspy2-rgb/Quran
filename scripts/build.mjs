@@ -96,7 +96,7 @@ function build() {
   console.log(`  tadabbur: ${tadabbur.total} days in ${tadabbur.index.journeys.length} journeys`);
 
   // «عجائب القرآن»: titles and teasers go in the page, the full texts in one file fetched when the section is opened.
-  const won = buildWonders(root, stories.map(s => ({ num: s.num, slug: s.slug, text: rd(`content/stories/${s.file}`) })));
+  const won = buildWonders(root, stories.map(s => ({ num: s.num, slug: s.slug, text: s.pg ? s.text : rd(`content/stories/${s.file}`) })));
   if (won.warnings.length) throw new Error(`content/wonders: ${won.warnings.length} verse spelling/tashkeel problems:\n  ${won.warnings.join('\n  ')}`);
   const wFull = {};
   for (const x of won.data.items) wFull[x.id] = { v: x.v, html: x.html, note: x.note, src: x.src, quiz: x.quiz };
