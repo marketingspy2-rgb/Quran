@@ -5,6 +5,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { parseStory, renderStory, renderSources } from './story.mjs';
+import { loadTadabbur } from './tadabbur.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -65,24 +66,35 @@ function build() {
   const gloss = Object.fromEntries(glossary.map(g => [g.id, { w: g.word, g: g.gloss, s: g.src, q: g.quote, r: g.ref }]));
   console.log(`  glossary: ${glossary.length} words marked in ${new Set(Object.values(glossUsed).flat()).size} stories`);
 
-  const css = rd('src/style.css');
-  const js = rd('src/art.js') + '\n' + rd('src/app.js');
+  // Daily tadabbur: a small index inside the shell, one file per journey fetched when opened.
+  const tadabbur = loadTadabbur(root);
+  fs.mkdirSync(path.join(out, 'tadabbur'), { recursive: true });
+  for (const [id, days] of Object.entries(tadabbur.files)) {
+    fs.writeFileSync(path.join(out, 'tadabbur', `${id}.json`), JSON.stringify(days));
+    files.push(`tadabbur/${id}.json`);
+  }
+  const tadabburData = JSON.stringify(tadabbur.index);
+  console.log(`  tadabbur: ${tadabbur.total} days in ${tadabbur.index.journeys.length} journeys`);
+
+  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css');
+  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
-  const version = crypto.createHash('sha256').update(css + js + data + glossData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
   const shell = rd('src/index.html')
     .replace('/*CSS*/', () => css)
     .replace('/*JS*/', () => js)
     .replace('"__DATA__"', () => data)
     .replace('"__GLOSS__"', () => glossData)
+    .replace('"__TADABBUR__"', () => tadabburData)
     .replace('__VERSION__', version);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
 
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
   const precache = ['./', 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
-    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => first.has(f.split('/')[1].replace(/\.(audio\.json|html)$/, '')))];
+    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => first.has(f.split('/')[1].replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`];
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
   const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);

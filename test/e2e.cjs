@@ -262,6 +262,47 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#al-asr'); await page.waitForSelector('#rBody p');
   await shot(page, '6-dark');
 
+  // Daily tadabbur: today's verse, the action, the private note, finishing the day, journeys, journal, year map
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto(base + '#home'); await page.waitForSelector('#tdHome .td-home-t');
+  await page.click('#tabs a[data-tab="tadabbur"]');
+  await page.waitForSelector('#tadabbur:not([hidden]) .td-hero');
+  await shot(page, '7-tadabbur-today');
+  await page.click('.td-hero');
+  await page.waitForSelector('#tdDone');
+  assert.ok((await page.textContent('#tdVerseText')).includes('الْقُلُوبُ'), 'day 1 shows its verse');
+  assert.ok(await page.$$eval('.td-prose p', l => l.length) >= 2, 'the reflection is there');
+  await page.click('#tdAct');
+  assert.strictEqual(await page.getAttribute('#tdAct', 'aria-pressed'), 'true');
+  await page.fill('#tdNote', 'كتابة تجربة في الدفتر');
+  await page.click('#tdDone');
+  await page.waitForSelector('#tdFinish.done');
+  await shot(page, '8-tadabbur-day');
+  await page.waitForTimeout(400);
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-tadabbur-v1')));
+  assert.ok(saved.done[1] && saved.act[1] && saved.notes[1].t === 'كتابة تجربة في الدفتر', 'day, action and note are saved on the device');
+  await page.goto(base + '#tadabbur/journal'); await page.waitForSelector('.td-n');
+  assert.ok((await page.textContent('.td-n-text')).includes('كتابة تجربة'), 'the note is in the journal');
+  await page.fill('#tdQ', 'ما فيه كذا'); assert.ok(await page.isVisible('#tdNoHit'), 'journal search');
+  await page.goto(base + '#tadabbur/journeys'); await page.waitForSelector('.td-jcard');
+  assert.strictEqual(await page.$$eval('.td-jcard', l => l.length), 13, 'all journeys listed');
+  await shot(page, '9-tadabbur-journeys');
+  await page.click('.td-jcard[href="#tadabbur/j/sabr"]'); await page.waitForSelector('.td-days');
+  assert.strictEqual(await page.$$eval('.td-days li', l => l.length), 30, 'a journey has 30 days');
+  await page.click('#tdPick');
+  assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-tadabbur-v1')).active), 'sabr');
+  await page.goto(base + '#tadabbur/me'); await page.waitForSelector('.td-map');
+  assert.strictEqual(await page.$$eval('.td-map-dots a', l => l.length), 365, 'the year map has every day');
+  assert.strictEqual(await page.$$eval('.td-map-dots a.on', l => l.length), 1, 'one day done');
+  assert.ok(await page.$$eval('.td-badge.on', l => l.length) >= 2, 'badges for the first day and first note');
+  await shot(page, '10-tadabbur-year');
+  await page.goto(base + '#tadabbur'); await page.waitForSelector('.td-tomorrow');
+  await page.click('#tdMoods .chip'); await page.waitForSelector('.td-verse .pill');
+  // A journey opened once is there offline
+  await ctx.setOffline(true);
+  await page.goto(base + '#tadabbur/d/2'); await page.waitForSelector('#tdDone');
+  await ctx.setOffline(false);
+
   // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
   const locked = await startServer({ dir, env: { EDITOR_PIN: PIN, APP_PASSWORD: 'test-pass' } });
   const lc = await browser.newContext({ ...devices['iPhone 13'] });
