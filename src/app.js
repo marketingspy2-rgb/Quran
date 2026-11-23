@@ -788,12 +788,21 @@ const SECTIONS = [
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
 ].filter(Boolean);
-const VIEWS = ['start', 'home', 'library', 'journey', 'read'].concat(...SECTIONS.map(x => x.views));
-const scrollMem = { home: 0, library: 0, journey: 0, prophets: 0 };
+// The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
+const HUB = [
+  { h: 'tadabbur', t: 'تدبّر يومي', s: 'آية كل يوم، سنة كاملة', art: 93 },
+  { h: 'prophets', t: 'قصص الأنبياء', s: 'كل نبي، من كل السور اللي حكت قصته', art: 12 },
+  { h: 'wonders', t: 'عجائب القرآن', s: 'أسرار البلاغة واختيار الكلمة', art: 55 },
+  { h: 'words', t: 'كلمات القرآن', s: 'الكلمة وجذرها ووين جات في المصحف', art: 96 },
+];
+{ const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
+$('secGrid').innerHTML = HUB.map(x => `<a class="sec-card" href="#${x.h}"><span class="sec-art">${artSVG(x.art)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`).join('');
+const VIEWS = ['start', 'home', 'library', 'journey', 'sections', 'read'].concat(...SECTIONS.map(x => x.views));
+const scrollMem = { home: 0, library: 0, journey: 0, sections: 0, prophets: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
-  if (h === 'home' || h === 'library' || h === 'journey') return h;
+  if (h === 'home' || h === 'library' || h === 'journey' || h === 'sections') return h;
   for (const x of SECTIONS) { const v = x.route(h); if (v) return v; }
   return st.seen ? 'home' : 'start';
 }
@@ -821,6 +830,8 @@ function show() {
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
   for (const x of SECTIONS) x.show(v, h);
+  { const tab = v === 'sections' || SECTIONS.some(x => x.views.includes(v)) ? 'sections' : v;
+    document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab)); }
   if (SECTIONS.some(x => x.views.includes(v)) && !st.seen) { st.seen = true; save(); }
   applyEditing();
   if (wantPin) { wantPin = false; if (editing()) toast('التعديل مفتوح.'); else askPin(); }

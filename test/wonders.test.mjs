@@ -28,7 +28,7 @@ test('parses an entry: fields, highlighted word, quiz', () => {
   assert.deepStrictEqual(e.quiz, { q: 'سؤال؟', o: ['صح', 'غلط'], r: 0 });
   assert.deepStrictEqual(checkEntry(e, Q), []);
   const html = renderBody(e.body);
-  assert.ok(html.includes('<b class="wq">قُلْ هُوَ اللَّهُ أَحَدٌ</b>') && html.includes('<strong>مهمة</strong>') && html.includes('<li>نقطة ثانية</li>'));
+  assert.ok(html.includes('<b class="wn-q">قُلْ هُوَ اللَّهُ أَحَدٌ</b>') && html.includes('<strong>مهمة</strong>') && html.includes('<li>نقطة ثانية</li>'));
 });
 
 test('a verse with a wrong word is refused', () => {

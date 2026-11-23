@@ -243,7 +243,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 
   // Prophets section: its own tab, timeline, map, a story across the mushaf, verses pasted from the mushaf text
   await page.goto(base + '#home'); await page.waitForSelector('.p-new');
-  await page.click('.tabs [data-tab="prophets"]');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#prophets"]');
   await page.waitForSelector('#pTlCard .tl-card');
   assert.ok(await page.locator('#pTl .tl-node').count() >= 20, 'timeline has the prophets');
   await page.click('#pTl .tl-node[data-id="nuh"]');
@@ -279,44 +279,44 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Offline: once the service worker is in, stories open without network
   // «عجائب القرآن»: the section, a category, one entry, the quiz
   await page.goto(base + '#home');
-  await page.waitForSelector('#wHomeCard .jm-t');
-  await page.click('#tabs a[data-tab="wonders"]');
-  await page.waitForSelector('#wonders:not([hidden]) .w-cat');
-  assert.strictEqual(await page.$$eval('#wonders .w-cat', l => l.length), 9, 'nine categories');
+  await page.waitForSelector('#wnWHomeCard .jm-t');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#wonders"]');
+  await page.waitForSelector('#wonders:not([hidden]) .wn-cat');
+  assert.strictEqual(await page.$$eval('#wonders .wn-cat', l => l.length), 9, 'nine categories');
   assert.ok(await page.$eval('#tabs', el => !el.classList.contains('away')), 'tab bar stays on the section home');
   await shot(page, '11-wonders-home');
-  await page.fill('#wq', 'غيث');
-  await page.waitForSelector('#wFound .w-row');
-  await page.fill('#wq', '');
-  await page.click('#wonders .w-cat');
-  await page.waitForSelector('#wonders .w-list .w-row');
-  assert.ok(await page.$$eval('#wonders .w-row', l => l.length) >= 9, 'the category lists its entries');
+  await page.fill('#wnWq', 'غيث');
+  await page.waitForSelector('#wnWFound .wn-row');
+  await page.fill('#wnWq', '');
+  await page.click('#wonders .wn-cat');
+  await page.waitForSelector('#wonders .wn-list .wn-row');
+  assert.ok(await page.$$eval('#wonders .wn-row', l => l.length) >= 9, 'the category lists its entries');
   await shot(page, '12-wonders-category');
-  await page.click('#wonders .w-row');
-  await page.waitForSelector('#wReveal');
-  assert.ok(await page.isHidden('#wAnswer'), 'the explanation waits for the reader');
-  assert.ok(await page.$$eval('#wBody .w-verse mark', l => l.length) >= 1, 'the word in question is highlighted');
+  await page.click('#wonders .wn-row');
+  await page.waitForSelector('#wnWReveal');
+  assert.ok(await page.isHidden('#wnWAnswer'), 'the explanation waits for the reader');
+  assert.ok(await page.$$eval('#wnWBody .wn-verse mark', l => l.length) >= 1, 'the word in question is highlighted');
   await shot(page, '13-wonders-entry');
-  await page.click('#wReveal');
-  await page.waitForSelector('#wAnswer:not([hidden]) .w-prose p');
-  assert.ok((await page.textContent('#wAnswer .w-src')).length > 10, 'the source is shown');
-  assert.ok((await page.textContent('#wAnswer .w-draft')).includes('مسودة'), 'marked as a draft');
-  await page.evaluate(() => document.getElementById('wAnswer').scrollIntoView());
+  await page.click('#wnWReveal');
+  await page.waitForSelector('#wnWAnswer:not([hidden]) .wn-prose p');
+  assert.ok((await page.textContent('#wnWAnswer .wn-src')).length > 10, 'the source is shown');
+  assert.ok((await page.textContent('#wnWAnswer .wn-draft')).includes('مسودة'), 'marked as a draft');
+  await page.evaluate(() => document.getElementById('wnWAnswer').scrollIntoView());
   await shot(page, '14-wonders-answer');
-  await page.click('#wSave');
+  await page.click('#wnWSave');
   await page.goto(base + '#wonders/saved');
-  await page.waitForSelector('#wonders .w-row');
-  assert.strictEqual(await page.$$eval('#wonders .w-row', l => l.length), 1, 'the saved entry is listed');
-  assert.strictEqual(await page.$$eval('#wonders .w-row.seen', l => l.length), 1, 'and marked as read');
+  await page.waitForSelector('#wonders .wn-row');
+  assert.strictEqual(await page.$$eval('#wonders .wn-row', l => l.length), 1, 'the saved entry is listed');
+  assert.strictEqual(await page.$$eval('#wonders .wn-row.seen', l => l.length), 1, 'and marked as read');
   await page.goto(base + '#wonders/quiz');
-  await page.waitForSelector('#gOpts button');
+  await page.waitForSelector('#wnGOpts button');
   await shot(page, '15-wonders-quiz');
   for (let i = 0; i < 7; i++) {
-    await page.click('#gOpts button');
-    await page.waitForSelector('#gOpts button.ok');
-    await page.click('#gNext');
+    await page.click('#wnGOpts button');
+    await page.waitForSelector('#wnGOpts button.ok');
+    await page.click('#wnGNext');
   }
-  await page.waitForSelector('.w-score');
+  await page.waitForSelector('.wn-score');
   await shot(page, '16-wonders-result');
   // every entry opens, with its verses and text
   const bad = await page.evaluate(async () => {
@@ -368,7 +368,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Daily tadabbur: today's verse, the action, the private note, finishing the day, journeys, journal, year map
   await page.emulateMedia({ colorScheme: 'light' });
   await page.goto(base + '#home'); await page.waitForSelector('#tdHome .td-home-t');
-  await page.click('#tabs a[data-tab="tadabbur"]');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#tadabbur"]');
   await page.waitForSelector('#tadabbur:not([hidden]) .td-hero');
   await shot(page, '7-tadabbur-today');
   await page.click('.td-hero');
