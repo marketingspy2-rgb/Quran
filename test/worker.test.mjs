@@ -68,3 +68,14 @@ test('with a reader password, the app and the API stay closed until login', asyn
   assert.strictEqual((await call(e, 'GET', '/api/notes', null, { Cookie: cookie })).status, 200);
   assert.strictEqual((await call(e, 'GET', '/api/notes', null, { Cookie: 'qa_reader=nope' })).status, 401);
 });
+
+test('a PIN or password typed with Arabic or Persian digits works the same', async () => {
+  const e = env();
+  assert.strictEqual((await unlock(e, '٤٨٢٩١٥')).status, 200);
+  assert.strictEqual((await unlock(e, '۴۸۲۹۱۵')).status, 200);
+  assert.strictEqual((await unlock(e, ' 482 915 ')).status, 200);
+  assert.strictEqual((await unlock(e, '٤٨٢٩١٦')).status, 401);
+  const p = env({ APP_PASSWORD: 'test-1234' });
+  const fd = new FormData(); fd.set('password', 'test-١٢٣٤');
+  assert.strictEqual((await worker.fetch(new Request('https://app.test/__login', { method: 'POST', body: fd }), p)).status, 303);
+});

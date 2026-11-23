@@ -15,6 +15,8 @@ async function hmac(secret, msg) {
   const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
   return hex(await crypto.subtle.sign('HMAC', key, enc.encode(msg)));
 }
+// Phones with an Arabic keyboard type ٠١٢٣٤٥٦٧٨٩ (or Persian ۰-۹). Treat them as 0-9 so the same PIN or password works.
+const asciiDigits = v => String(v || '').replace(/[\u0660-\u0669\u06F0-\u06F9]/g, d => String((d.charCodeAt(0) & 0xF) % 10)).replace(/\s+/g, '');
 function safeEq(a, b) { a = String(a); b = String(b); if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
 function cookie(req, name) { const m = (req.headers.get('Cookie') || '').match(new RegExp('(?:^|;\\s*)' + name + '=([^;]+)')); return m ? m[1] : ''; }
 const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
@@ -67,7 +69,7 @@ async function api(req, env, url) {
     const ip = req.headers.get('CF-Connecting-IP') || 'local';
     if (await tooMany(env, ip, false)) return json({ error: 'wait' }, 429);
     let pin = '';
-    try { pin = String((await req.json()).pin || ''); } catch (e) {}
+    try { pin = asciiDigits((await req.json()).pin); } catch (e) {}
     if (!env.EDITOR_PIN || !(await safeEqHash(pin, env.EDITOR_PIN))) {
       await tooMany(env, ip, true);
       await new Promise(r => setTimeout(r, 700));
@@ -142,7 +144,7 @@ export default {
     if (env.APP_PASSWORD) {
       if (p === '/__login' && req.method === 'POST') {
         const f = await req.formData();
-        if (!safeEq(String(f.get('password') || ''), env.APP_PASSWORD)) { await new Promise(r => setTimeout(r, 700)); return loginPage(true); }
+        if (!safeEq(asciiDigits(f.get('password')), asciiDigits(env.APP_PASSWORD))) { await new Promise(r => setTimeout(r, 700)); return loginPage(true); }
         return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `${READER_COOKIE}=${await readerToken(env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=31536000`, ...SEC } });
       }
       const open = /^\/(fonts|icons)\//.test(p) || p === '/manifest.webmanifest';
