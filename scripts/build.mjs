@@ -9,6 +9,7 @@ import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
 import { buildProphets } from './prophets.mjs';
 import { buildWords } from './words.mjs';
+import { loadLataif } from './lataif.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -105,11 +106,20 @@ function build() {
     items: won.data.items.map(x => ({ id: x.id, cat: x.cat, title: x.title, hook: x.hook, level: x.level, k: [...new Set(x.v.map(v => v.ref.replace(/ [^ ]+$/, '')))].join(' ') })) });
   console.log(`  wonders: ${won.data.items.length} entries in ${won.data.cats.length} categories`);
 
-  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css');
-  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/app.js');
+  // لطائف القرآن: a small summary inside the shell; the index and one file per surah are fetched when the section opens.
+  const lataif = loadLataif(root);
+  fs.mkdirSync(path.join(out, 'lataif/s'), { recursive: true });
+  fs.writeFileSync(path.join(out, 'lataif/index.json'), JSON.stringify(lataif.index));
+  files.push('lataif/index.json');
+  for (const [n, notes] of Object.entries(lataif.surahs)) { fs.writeFileSync(path.join(out, 'lataif/s', `${n}.json`), JSON.stringify(notes)); files.push(`lataif/s/${n}.json`); }
+  const lataifData = JSON.stringify(lataif.data);
+  console.log(`  lataif: ${lataif.data.total} notes on ${lataif.data.pages} mushaf pages`);
+
+  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css');
+  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
-  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + lataifData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
   const shell = rd('src/index.html')
     .replace('/*CSS*/', () => css)
@@ -118,13 +128,14 @@ function build() {
     .replace('"__GLOSS__"', () => glossData)
     .replace('"__TADABBUR__"', () => tadabburData)
     .replace('"__WONDERS__"', () => wonData)
+    .replace('"__LATAIF__"', () => lataifData)
     .replace('__VERSION__', version);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
 
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
   const precache = ['./', 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
-    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`, ...files.filter(f => f === 'prophets/index.json')];
+    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`, ...files.filter(f => f === 'prophets/index.json'), 'lataif/index.json'];
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
   const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);

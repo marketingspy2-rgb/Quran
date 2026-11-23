@@ -140,6 +140,7 @@ function renderHome() {
   }
 
   TADABBUR.home($('tdHome'));
+  LATAIF.home($('ltHome'));
 
   const doneS = SURAHS.filter(surahDone).length;
   const frac = doneS / SURAHS.length;
@@ -267,7 +268,7 @@ async function openStory(s) {
   $('rTitle').textContent = pg ? 'صفحة ' + AR(s.pg) : s.name;
   $('topTitle').textContent = pg ? s.name + ' · صفحة ' + AR(s.pg) : s.name;
   $('rSub').textContent = s.sub;
-  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<span class="pill">${ICON.wave}مسموعة</span>` : ''}<span class="pill">مسودة</span>`;
+  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<span class="pill">${ICON.wave}مسموعة</span>` : ''}<span class="pill">مسودة</span>${LATAIF.chip(s.num)}`;
   renderPgBar(s, eps);
   const body = $('rBody');
   body.classList.add('loading');
@@ -907,6 +908,7 @@ const SECTIONS = [
   typeof Prophets !== 'undefined' && Prophets,
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
+  { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
 ].filter(Boolean);
 // The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
@@ -915,6 +917,7 @@ const HUB = [
   { h: 'prophets', t: 'قصص الأنبياء', s: 'كل نبي، من كل السور اللي حكت قصته', art: 12 },
   { h: 'wonders', t: 'عجائب القرآن', s: 'أسرار البلاغة واختيار الكلمة', art: 55 },
   { h: 'words', t: 'كلمات القرآن', s: 'الكلمة وجذرها ووين جات في المصحف', art: 96 },
+  { h: 'lataif', t: 'لطائف القرآن', s: 'ليش هالكلمة بالذات؟ معاني تفتح لك الآية', art: 36 },
 ];
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 $('secGrid').innerHTML = HUB.map(x => `<a class="sec-card" href="#${x.h}"><span class="sec-art">${artSVG(x.art)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`).join('');

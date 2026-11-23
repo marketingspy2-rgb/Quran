@@ -459,6 +459,41 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await ctx.setOffline(true);
   await page.goto(base + '#tadabbur/d/2'); await page.waitForSelector('#tdDone');
   await ctx.setOffline(false);
+  // لطائف القرآن: home card, kinds, a note with its source, saving, a mushaf page, the link from a story cover
+  await page.goto(base + '#home');
+  await page.waitForSelector('#ltHome .lt-home-t');
+  await page.goto(base + '#sections'); await page.waitForSelector('#sections a[href="#lataif"]');
+  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 5, 'five section cards on the hub');
+  await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
+  await page.click('#ltHome');
+  await page.waitForSelector('#lataif .lt-today');
+  assert.strictEqual(await page.$$eval('#lataif .lt-type', l => l.length), 8, 'eight kinds of notes');
+  await shot(page, '20-lataif');
+  await page.click('#lataif .lt-type');
+  await page.waitForSelector('#lataif .lt-item');
+  await page.click('#lataif .lt-item');
+  await page.waitForSelector('#lataif .lt-body p');
+  assert.ok(await page.$eval('.lt-verse blockquote', b => /[ً-ْ]/.test(b.textContent)), 'the verse is shown with tashkeel');
+  await page.click('.lt-src summary');
+  assert.ok((await page.$$eval('.lt-src-q', l => l.length)) >= 1, 'source quote shown');
+  assert.ok(await page.$eval('#tabs', t => t.classList.contains('away')), 'tabs step aside while reading a note');
+  await page.click('#ltSave');
+  assert.strictEqual(await page.getAttribute('#ltSave', 'aria-pressed'), 'true');
+  await shot(page, '21-lataif-note');
+  await page.goto(base + '#lataif');
+  await page.waitForSelector('.lt-saved-link');
+  await page.fill('#ltPg', '٢٤٥'); await page.click('#ltJump button');
+  await page.waitForFunction(() => location.hash === '#lataif/p/245');
+  await page.waitForSelector('#lataif .lt-item');
+  await page.goto(base + '#lataif');
+  await page.waitForSelector('#ltQ');
+  await page.fill('#ltQ', 'البقرة');
+  await page.waitForSelector('#ltRes .lt-item');
+  await page.goto(base + '#al-fatiha');
+  await page.waitForSelector('#rChips .lt-chip');
+  await page.click('#rChips .lt-chip');
+  await page.waitForFunction(() => location.hash === '#lataif/s/1');
+  await page.waitForSelector('#lataif .lt-item');
 
   // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
   const locked = await startServer({ dir, env: { EDITOR_PIN: PIN, APP_PASSWORD: 'test-pass' } });
