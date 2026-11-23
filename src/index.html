@@ -46,6 +46,7 @@
     <a class="streak" href="#journey" id="streak" aria-label="رحلتي"></a>
   </header>
   <a class="hero" id="hero" href="#"></a>
+  <a class="td-home" href="#tadabbur" id="tdHome"></a>
   <a class="journey-mini" href="#journey" id="journeyMini"></a>
   <a class="journey-mini" href="#wonders" id="wHomeCard"></a>
   <div id="shelves"></div>
@@ -73,6 +74,8 @@
   </div>
 </section>
 
+<!-- daily tadabbur: everything inside is drawn by src/tadabbur.js -->
+<section class="view tabbed" id="tadabbur" hidden></section>
 <!-- عجائب القرآن: filled by wonders.js -->
 <section class="view" id="wonders" hidden></section>
 
@@ -131,8 +134,9 @@
 <nav class="tabs" id="tabs" aria-label="التنقل">
   <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>الرئيسية</span></a>
   <a href="#library" data-tab="library"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg><span>المكتبة</span></a>
+  <a href="#tadabbur" data-tab="tadabbur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 16v4M16.5 18h4"/></svg><span>تدبّر</span></a>
   <a href="#journey" data-tab="journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20c0-4 12-4 12-8s-12-4-12-8"/><circle cx="6" cy="20" r="1.6"/><circle cx="6" cy="4" r="1.6"/></svg><span>رحلتي</span></a>
-  <a href="#wonders" data-tab="wonders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4l1.8 5.2L18 11l-5.2 1.8L11 18l-1.8-5.2L4 11l5.2-1.8z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>عجائب</span></a>
+  <a href="#wonders" data-tab="wonders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10l4 5.5L12 20 3 9.5z"/><path d="M3 9.5h18M9.5 9.5L12 20l2.5-10.5M7 4l2.5 5.5L12 4l2.5 5.5L17 4"/></svg><span>عجائب</span></a>
 </nav>
 
 <!-- reading settings -->
@@ -198,6 +202,7 @@
 <script>
 const STORIES = "__DATA__";
 const GLOSS = "__GLOSS__";
+const TADABBUR_DATA = "__TADABBUR__";
 const WONDERS = "__WONDERS__";
 const VERSION = "__VERSION__";
 /*JS*/

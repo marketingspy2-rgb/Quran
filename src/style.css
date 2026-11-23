@@ -262,6 +262,8 @@ svg{display:block}
 .tabs a span{display:none}
 .tabs a.on{background:var(--text);color:var(--bg)}
 .tabs a.on span{display:inline}
+/* five sections and more: tighter on small phones so the bar never leaves the screen */
+@media (max-width:26rem){.tabs{gap:2px;padding:5px}.tabs a{padding:0 11px;gap:6px;font-size:13px}}
 
 /* reading settings sheet */
 .scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.35);animation:fade .25s}
