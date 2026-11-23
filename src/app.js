@@ -263,7 +263,7 @@ async function openStory(s) {
   $('coverArt').innerHTML = artSVG(s.num);
   const pg = !!s.pg, lastPg = pg && s === eps[eps.length - 1];
   $('read').classList.toggle('pg', pg);
-  $('rKicker').textContent = pg ? 'سورة ' + s.name + ' · مع المصحف · ' + juzLabel(s.juz)
+  $('rKicker').textContent = pg ? 'سورة ' + s.name + ' · مع المصحف · ' + juzLabel(s.pjuz || s.juz)
     : 'سورة ' + s.name + (eps.length > 1 ? ' · الحلقة ' + ORD[s.ep] + ' من ' + AR(eps.length) : '') + ' · ' + juzLabel(s.juz);
   $('rTitle').textContent = pg ? 'صفحة ' + AR(s.pg) : s.name;
   $('topTitle').textContent = pg ? s.name + ' · صفحة ' + AR(s.pg) : s.name;

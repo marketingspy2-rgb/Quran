@@ -91,14 +91,15 @@ test('newer story format: tagline in the title, headings, lists, notes, bold lab
 
 test('all real stories parse, in reading order from الناس back to الفاتحة', () => {
   const all = loadStories();
-  // 291 stories, with النمل's 5 episodes replaced by its 9 mushaf pages (377 to 385).
-  assert.strictEqual(all.length, 295);
+  // 291 stories; النمل (5 episodes), الفاتحة (1) and البقرة (12) are replaced by their mushaf pages: 9, 1 and 48.
+  assert.strictEqual(all.length, 331);
   const naml = all.filter(s => s.num === 27);
   assert.deepStrictEqual(naml.map(s => s.pg), [377, 378, 379, 380, 381, 382, 383, 384, 385]);
   assert.deepStrictEqual(naml.map(s => s.ep), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
   assert.strictEqual(new Set(all.map(s => s.num)).size, 114);
   assert.strictEqual(all[0].name, 'الناس');
-  assert.strictEqual(all.at(-2).title, 'البقرة: الحلقة الثانية عشرة');
+  assert.strictEqual(all.at(-2).title, 'البقرة: صفحة ٤٩');
+  assert.deepStrictEqual(all.filter(s => s.num === 2).map(s => s.pjuz).filter((j, i, a) => a.indexOf(j) === i), [1, 2, 3]);
   assert.strictEqual(all.at(-1).name, 'الفاتحة');
   for (const s of all) {
     assert.ok(s.paras.length > 5, s.file + ' has a body');
@@ -152,6 +153,7 @@ test('a surah told page by page becomes one entry per mushaf page', () => {
   const pages = parsePages(pmd, '027-an-naml.md');
   assert.strictEqual(pages.length, 2);
   assert.deepStrictEqual(pages.map(p => [p.slug, p.pg, p.ep, p.num, p.juz]), [['an-naml-p377', 377, 1, 27, 20], ['an-naml-p378', 378, 2, 27, 20]]);
+  assert.deepStrictEqual(pages.map(p => p.pjuz), [19, 19]);
   assert.strictEqual(pages[0].title, 'النمل: صفحة ٣٧٧');
   assert.strictEqual(pages[0].sub, 'من الآية ١ إلى الآية ١٣');
   assert.deepStrictEqual(pages[0].sources, ['السعدي.']);

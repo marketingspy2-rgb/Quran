@@ -33,6 +33,8 @@ export const ORD = ['', 'الأولى', 'الثانية', 'الثالثة', 'ا�
 // The juz a story is filed under: the juz where its surah ENDS (a surah that spans two juz is told whole there).
 const JUZ_END = [[1, 1], [2, 3], [3, 4], [4, 6], [5, 7], [6, 8], [7, 9], [8, 10], [10, 11], [11, 12], [14, 13], [16, 14], [17, 15], [20, 16],
   [22, 17], [24, 18], [26, 19], [28, 20], [32, 21], [35, 22], [38, 23], [40, 24], [45, 25], [50, 26], [57, 27], [66, 28], [77, 29], [114, 30]];
+// Madinah mushaf: juz 1 is pages 1-21, then every juz is 20 pages (juz 30 runs to 604).
+export const juzOfPage = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
 export const juzOf = num => JUZ_END.find(([last]) => num <= last)[1];
 
 const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
@@ -121,7 +123,7 @@ export function parsePages(md, file) {
     const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
     const { paras, sources, words } = parseBlocks(blocks, tail, `${file} page ${pg}`);
     const slug = `${m[2]}-p${pg}`;
-    return { file, slug, num, ep: i + 1, pg, juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words, text: body };
+    return { file, slug, num, ep: i + 1, pg, pjuz: juzOfPage(pg), juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words, text: body };
   });
   if (!pages.length) throw new Error(`${file}: no "## صفحة" sections`);
   pages.forEach((p, i) => { if (i && p.pg !== pages[i - 1].pg + 1) throw new Error(`${file}: page ${p.pg} does not follow page ${pages[i - 1].pg}`); });

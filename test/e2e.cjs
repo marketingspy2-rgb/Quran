@@ -489,7 +489,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.waitForSelector('#ltQ');
   await page.fill('#ltQ', 'البقرة');
   await page.waitForSelector('#ltRes .lt-item');
-  await page.goto(base + '#al-fatiha');
+  await page.goto(base + '#al-fatiha-p1');
   await page.waitForSelector('#rChips .lt-chip');
   await page.click('#rChips .lt-chip');
   await page.waitForFunction(() => location.hash === '#lataif/s/1');
