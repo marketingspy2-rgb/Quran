@@ -257,6 +257,30 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.waitForSelector('#rBody p');
   await ctx.setOffline(false);
 
+  // The words section: home, a written root, a pair, a theme map, and a full quiz round
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words'); await page.waitForSelector('#wRoot .w-hero');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/r/' + encodeURIComponent('رحم')); await page.waitForSelector('#wRoot mark');
+  assert.ok((await page.locator('#wRoot').innerText()).includes('الرحمة'));
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/f/khawf-khashya'); await page.waitForSelector('#wRoot .w-quote');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/m/qalb'); await page.waitForSelector('#wRoot .w-legend');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/s/' + encodeURIComponent('صبر')); await page.waitForSelector('#wRoot a[href^="#words/r/"]');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/quiz'); await page.waitForSelector('#wRoot [data-act=qGo]');
+  await page.click('#wRoot [data-act=qGo]');
+  for (let i = 0; i < 8; i++) {
+    await page.waitForSelector('#wRoot .w-opt');
+    await page.click('#wRoot .w-opt');
+    await page.waitForSelector('#wFb:not([hidden]) [data-act=qNext]');
+    await page.click('#wFb [data-act=qNext]');
+  }
+  await page.waitForSelector('#wRoot .w-qend');
+  await shot(page, '7-words-quiz-end');
+
   // Dark mode
   await page.emulateMedia({ colorScheme: 'dark' });
   await page.goto(base + '#al-asr'); await page.waitForSelector('#rBody p');

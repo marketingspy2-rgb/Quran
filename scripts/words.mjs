@@ -145,7 +145,7 @@ export function buildWords(root, out) {
     const o = fillAll(W, e, where);
     o.words = e.words.map(w => {
       if (!w.w || !w.root || !w.d || !w.ref) throw new Error(`${where}: each word needs w, root, d and ref`);
-      return { w: w.w, root: w.root, lem: canon(W, w.root, w.lem), d: fill(W, w.d, where), n: countOf(W, w.root, w.lem), ns: surahsOf(W, w.root, w.lem), ex: example(W, w.ref, w.root, w.lem, where) };
+      return { w: w.w, root: w.root, lem: canon(W, w.root, w.lem), d: fill(W, w.d, where), clue: w.clue ? fill(W, w.clue, where) : '', n: countOf(W, w.root, w.lem), ns: surahsOf(W, w.root, w.lem), ex: example(W, w.ref, w.root, w.lem, where) };
     });
     return o;
   });
