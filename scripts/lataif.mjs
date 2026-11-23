@@ -1,0 +1,50 @@
+// لطائف القرآن: reads content/lataif/lataif.json and prepares what the app ships.
+// The content file is made by the writing tools (see content/lataif/README.md); reviewer flags stay in it and are never shipped.
+import fs from 'node:fs';
+import path from 'node:path';
+
+export const TYPES = [
+  { k: 'kalima', t: 'سر الكلمة', d: 'ليش هالكلمة بالذات وما جات غيرها', h: 18 },
+  { k: 'taqdim', t: 'تقديم وتأخير', d: 'ليش تقدّم هذا وتأخّر ذاك', h: 262 },
+  { k: 'khitam', t: 'ختام الآية', d: 'ليش ختمت الآية بهالكلمات', h: 205 },
+  { k: 'mutashabih', t: 'آيتان متشابهتان', d: 'آيتين شبه بعض، وش سر الفرق', h: 172 },
+  { k: 'sabab', t: 'سبب النزول', d: 'الموقف اللي نزلت فيه الآية', h: 38 },
+  { k: 'nahw', t: 'لمسة نحوية', d: 'حرف أو تركيب صغير يغيّر المعنى', h: 330 },
+  { k: 'hadhf', t: 'ذكر وحذف', d: 'ليش انحذفت كلمة أو انذكرت', h: 125 },
+  { k: 'siyaq', t: 'سياق ومناسبة', d: 'ليش جت الآية في مكانها', h: 230 },
+];
+export const NAMES = ['الفاتحة','البقرة','آل عمران','النساء','المائدة','الأنعام','الأعراف','الأنفال','التوبة','يونس','هود','يوسف','الرعد','إبراهيم','الحجر','النحل','الإسراء','الكهف','مريم','طه','الأنبياء','الحج','المؤمنون','النور','الفرقان','الشعراء','النمل','القصص','العنكبوت','الروم','لقمان','السجدة','الأحزاب','سبأ','فاطر','يس','الصافات','ص','الزمر','غافر','فصلت','الشورى','الزخرف','الدخان','الجاثية','الأحقاف','محمد','الفتح','الحجرات','ق','الذاريات','الطور','النجم','القمر','الرحمن','الواقعة','الحديد','المجادلة','الحشر','الممتحنة','الصف','الجمعة','المنافقون','التغابن','الطلاق','التحريم','الملك','القلم','الحاقة','المعارج','نوح','الجن','المزمل','المدثر','القيامة','الإنسان','المرسلات','النبأ','النازعات','عبس','التكوير','الانفطار','المطففين','الانشقاق','البروج','الطارق','الأعلى','الغاشية','الفجر','البلد','الشمس','الليل','الضحى','الشرح','التين','العلق','القدر','البينة','الزلزلة','العاديات','التكاثر','القارعة','العصر','الهمزة','الفيل','قريش','الماعون','الكوثر','الكافرون','النصر','المسد','الإخلاص','الفلق','الناس'];
+const TI = Object.fromEntries(TYPES.map((t, i) => [t.k, i]));
+const TASH = /[ً-ْٰ]/;
+
+// Returns { data (small, goes in the shell), index (rows), surahs: {n: {id: note}} } and throws on anything malformed.
+export function loadLataif(root) {
+  const file = path.join(root, 'content/lataif/lataif.json');
+  const { items } = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const err = m => { throw new Error(`content/lataif/lataif.json: ${m}`); };
+  const ids = new Set(); const pages = new Set(); let last = 0;
+  const index = []; const surahs = {}; const perSurah = Array(114).fill(0);
+  for (const e of items) {
+    const tag = e.id || JSON.stringify(e).slice(0, 60);
+    if (!/^\d{1,3}-\d{1,3}-[a-z]+(-\d+)?$/.test(e.id || '')) err(`bad id ${tag}`);
+    if (ids.has(e.id)) err(`duplicate id ${e.id}`); ids.add(e.id);
+    if (!(e.s >= 1 && e.s <= 114) || !/^\d{1,3}(-\d{1,3})?$/.test(String(e.a))) err(`${tag}: bad surah/ayah`);
+    if (!(e.p >= 1 && e.p <= 604)) err(`${tag}: bad page`);
+    if (e.pe !== undefined && !(e.pe > e.p && e.pe <= 604)) err(`${tag}: bad end page`);
+    if (!(e.type in TI)) err(`${tag}: unknown type ${e.type}`);
+    for (const k of ['title', 'quote', 'body']) if (typeof e[k] !== 'string' || !e[k].trim()) err(`${tag}: missing ${k}`);
+    if (!TASH.test(e.quote)) err(`${tag}: quote has no tashkeel (must be verse text)`);
+    if (!Array.isArray(e.src) || !e.src.length || e.src.some(s => !s.n || !s.q)) err(`${tag}: every note needs a source with a quote`);
+    if (e.type === 'mutashabih' && !(e.pair && e.pair.quote)) err(`${tag}: a comparison needs its pair verse`);
+    const order = e.s * 1000 + parseInt(e.a, 10);
+    if (order < last) err(`${tag}: notes must be in mushaf order`); last = order;
+    for (let p = e.p; p <= (e.pe || e.p); p++) pages.add(p); // a verse range can run onto the next page
+    perSurah[e.s - 1]++;
+    index.push([e.id, e.s, e.a, e.p, TI[e.type], e.title, e.quote, e.pe || e.p]);
+    const note = { title: e.title, quote: e.quote, body: e.body, src: e.src.map(s => ({ n: s.n, q: s.q })) };
+    if (e.pair) note.pair = { s: e.pair.s, a: e.pair.a, quote: e.pair.quote };
+    (surahs[e.s] = surahs[e.s] || {})[e.id] = note; // e.flag (for the reviewer) is left out on purpose
+  }
+  const data = { total: items.length, pages: pages.size, types: TYPES, surahs: perSurah, names: NAMES };
+  return { data, index, surahs };
+}

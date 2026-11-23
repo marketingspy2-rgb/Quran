@@ -46,6 +46,7 @@
     <a class="streak" href="#journey" id="streak" aria-label="رحلتي"></a>
   </header>
   <a class="hero" id="hero" href="#"></a>
+  <a class="lt-home" href="#lataif" id="ltHome"></a>
   <a class="journey-mini" href="#journey" id="journeyMini"></a>
   <div id="shelves"></div>
   <p class="draft-note">القصص مسودات، ولسه ما راجعها مختص شرعي. كل معلومة لها مصدر في آخر القصة.</p>
@@ -71,6 +72,9 @@
     <p class="confirm" id="resetConfirm" hidden>بتنمسح كل قراءاتك على هالجهاز. متأكد؟ <button class="link danger" id="resetYes" type="button">إيه، امسح</button> <button class="link" id="resetNo" type="button">لا</button></p>
   </div>
 </section>
+
+<!-- لطائف القرآن: everything inside is drawn by src/lataif.js -->
+<section class="view tabbed" id="lataif" hidden></section>
 
 <!-- story -->
 <article class="view" id="read" hidden>
@@ -193,6 +197,7 @@
 <script>
 const STORIES = "__DATA__";
 const GLOSS = "__GLOSS__";
+const LATAIF_DATA = "__LATAIF__";
 const VERSION = "__VERSION__";
 /*JS*/
 </script>

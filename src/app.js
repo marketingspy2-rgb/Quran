@@ -136,6 +136,8 @@ function renderHome() {
     hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت المصحف كامل</span><span class="hero-s">من الناس لين الفاتحة. تقدر ترجع لأي قصة متى ما بغيت.</span></span>`;
   }
 
+  LATAIF.home($('ltHome'));
+
   const doneS = SURAHS.filter(surahDone).length;
   const frac = doneS / SURAHS.length;
   $('journeyMini').innerHTML = `<span class="jm-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${AR(Math.round(frac * 100))}٪</b></span>
@@ -251,7 +253,7 @@ async function openStory(s) {
   $('rTitle').textContent = s.name;
   $('topTitle').textContent = s.name;
   $('rSub').textContent = s.sub;
-  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${s.audio ? `<span class="pill">${ICON.wave}مسموعة</span>` : ''}<span class="pill">مسودة</span>`;
+  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${s.audio ? `<span class="pill">${ICON.wave}مسموعة</span>` : ''}<span class="pill">مسودة</span>${LATAIF.chip(s.num)}`;
   const body = $('rBody');
   body.classList.add('loading');
   body.innerHTML = Array.from({ length: 7 }, (_, i) => `<div class="skel" style="width:${[96, 88, 92, 70, 94, 84, 60][i]}%"></div>`).join('');
@@ -777,12 +779,13 @@ $('onbNext').onclick = () => { const i = slideIdx(); if (i >= 2) finishOnb(); el
 $('onbSkip').onclick = finishOnb;
 
 // ---------- routing ----------
-const VIEWS = ['start', 'home', 'library', 'journey', 'read'];
+const VIEWS = ['start', 'home', 'library', 'journey', 'lataif', 'read'];
 const scrollMem = { home: 0, library: 0, journey: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
   if (h === 'home' || h === 'library' || h === 'journey') return h;
+  if (LATAIF.owns(h)) return 'lataif';
   return st.seen ? 'home' : 'start';
 }
 let lastHash = '', wantPin = false;
@@ -797,7 +800,7 @@ function show() {
   const el = $(v); el.classList.remove('enter'); void el.offsetWidth; if (!reduce) el.classList.add('enter');
   view = v;
   cur = v === 'read' ? h : null;
-  $('tabs').classList.toggle('away', v === 'read' || v === 'start');
+  $('tabs').classList.toggle('away', v === 'read' || v === 'start' || h.startsWith('lataif/l/'));
   $('tabs').hidden = v === 'start';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === v));
   coverH = 0; $('topbar').classList.remove('solid'); $('coverArt').style.transform = '';
@@ -807,12 +810,16 @@ function show() {
   if (v === 'journey') requestAnimationFrame(renderJourney);
   if (v === 'start') onbUI();
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
+  if (v === 'lataif') { if (!st.seen) { st.seen = true; save(); } LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
   applyEditing();
   if (wantPin) { wantPin = false; if (editing()) toast('التعديل مفتوح.'); else askPin(); }
 }
 function go() {
-  if (document.startViewTransition && !reduce) document.startViewTransition(show); else show();
+  if (!document.startViewTransition || reduce) return show();
+  // A second navigation before the first animation ends skips it; that is fine, not an error.
+  const t = document.startViewTransition(show);
+  if (t && t.ready) t.ready.catch(() => {});
 }
 addEventListener('hashchange', go);
 addEventListener('scroll', onScroll, { passive: true });

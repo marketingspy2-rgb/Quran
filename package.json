@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --test test/story.test.mjs test/worker.test.mjs",
+    "test": "node --test test/story.test.mjs test/worker.test.mjs test/lataif.test.mjs",
     "e2e": "node scripts/build.mjs && node test/e2e.cjs dist",
     "icons": "node scripts/make-icons.cjs"
   }
