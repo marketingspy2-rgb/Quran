@@ -91,8 +91,8 @@ test('newer story format: tagline in the title, headings, lists, notes, bold lab
 
 test('all real stories parse, in reading order from الناس back to الفاتحة', () => {
   const all = loadStories();
-  // 291 stories; النمل (5 episodes), الفاتحة (1) and البقرة (12) are replaced by their mushaf pages: 9, 1 and 48.
-  assert.strictEqual(all.length, 331);
+  // 291 stories; النمل (5 episodes), الفاتحة (1), البقرة (12) and آل عمران (7) are replaced by their mushaf pages: 9, 1, 48 and 27.
+  assert.strictEqual(all.length, 351);
   const naml = all.filter(s => s.num === 27);
   assert.deepStrictEqual(naml.map(s => s.pg), [377, 378, 379, 380, 381, 382, 383, 384, 385]);
   assert.deepStrictEqual(naml.map(s => s.ep), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
