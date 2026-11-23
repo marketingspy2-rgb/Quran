@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert';
-import { parseStory, renderStory, norm } from '../scripts/story.mjs';
+import { parseStory, parsePages, renderStory, norm } from '../scripts/story.mjs';
 import { loadStories } from '../scripts/build.mjs';
 
 const md = `> مسودة، لم تُراجع شرعيًا بعد.
@@ -91,7 +91,11 @@ test('newer story format: tagline in the title, headings, lists, notes, bold lab
 
 test('all real stories parse, in reading order from الناس back to الفاتحة', () => {
   const all = loadStories();
-  assert.strictEqual(all.length, 291);
+  // 291 stories, with النمل's 5 episodes replaced by its 9 mushaf pages (377 to 385).
+  assert.strictEqual(all.length, 295);
+  const naml = all.filter(s => s.num === 27);
+  assert.deepStrictEqual(naml.map(s => s.pg), [377, 378, 379, 380, 381, 382, 383, 384, 385]);
+  assert.deepStrictEqual(naml.map(s => s.ep), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
   assert.strictEqual(new Set(all.map(s => s.num)).size, 114);
   assert.strictEqual(all[0].name, 'الناس');
   assert.strictEqual(all.at(-2).title, 'البقرة: الحلقة الثانية عشرة');
@@ -117,4 +121,43 @@ test('glossary marks a hard verse word once, and skips words the story already e
   assert.doesNotMatch(html, /data-g="samad"/, 'other surah');
   const explained = parseStory(md.replace('وش رأيك؟', '«أحد» يعني واحد. وش رأيك؟'), '112-al-ikhlas.md');
   assert.deepStrictEqual(renderStory(explained, null, gl).report.glossed, ['allah'], 'prose already explains أحد');
+});
+
+test('a surah told page by page becomes one entry per mushaf page', () => {
+  const pmd = `> مسودة
+
+# سورة التجربة مع المصحف
+
+## صفحة ٣٧٧: من الآية ١ إلى الآية ١٣
+
+افتح مصحفك.
+
+**طس تِلْكَ آيَاتُ الْقُرْآنِ**
+
+شرح الآية.
+
+<details>
+<summary>مصادر الصفحة</summary>
+
+- السعدي.
+
+</details>
+
+## صفحة ٣٧٨: من الآية ١٤ إلى الآية ٢٢
+
+قلبت الصفحة؟
+
+**وَجَحَدُوا بِهَا**
+`;
+  const pages = parsePages(pmd, '027-an-naml.md');
+  assert.strictEqual(pages.length, 2);
+  assert.deepStrictEqual(pages.map(p => [p.slug, p.pg, p.ep, p.num, p.juz]), [['an-naml-p377', 377, 1, 27, 20], ['an-naml-p378', 378, 2, 27, 20]]);
+  assert.strictEqual(pages[0].title, 'النمل: صفحة ٣٧٧');
+  assert.strictEqual(pages[0].sub, 'من الآية ١ إلى الآية ١٣');
+  assert.deepStrictEqual(pages[0].sources, ['السعدي.']);
+  assert.deepStrictEqual(pages[1].sources, []);
+  assert.ok(pages[0].paras.some(p => p.segs && p.segs.some(s => s.t === 'verse')));
+  assert.throws(() => parsePages(pmd.replace('صفحة ٣٧٨', 'صفحة ٣٨٠'), '027-an-naml.md'), /does not follow/);
+  assert.throws(() => parsePages(pmd.replace('## صفحة ٣٧٧: ', '## صفحة ٣٧٧ '), '027-an-naml.md'), /page heading/);
+  assert.throws(() => parsePages(pmd, '027-an-naml-1.md'), /name must look like/);
 });

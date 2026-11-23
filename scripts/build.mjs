@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { parseStory, renderStory, renderSources } from './story.mjs';
+import { parseStory, parsePages, renderStory, renderSources } from './story.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -14,7 +14,12 @@ const WPM = 160; // calm reading pace for this kind of text
 
 export function loadStories() {
   const dir = path.join(root, 'content/stories');
-  const stories = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseStory(fs.readFileSync(path.join(dir, f), 'utf8'), f));
+  let stories = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseStory(fs.readFileSync(path.join(dir, f), 'utf8'), f));
+  // A surah rewritten page by page (content/pages) replaces its old episodes.
+  const pdir = path.join(root, 'content/pages');
+  const paged = fs.existsSync(pdir) ? fs.readdirSync(pdir).filter(f => f.endsWith('.md')).flatMap(f => parsePages(fs.readFileSync(path.join(pdir, f), 'utf8'), f)) : [];
+  const pagedNums = new Set(paged.map(p => p.num));
+  stories = stories.filter(s => !pagedNums.has(s.num)).concat(paged);
   // Reading order chosen for the project: from الناس back to الفاتحة, episodes in order.
   stories.sort((a, b) => b.num - a.num || a.ep - b.ep);
   const seen = new Set();
@@ -56,7 +61,7 @@ function build() {
     }
     fs.writeFileSync(path.join(out, 'stories', `${s.slug}.html`), html + '\n' + renderSources(s));
     files.push(`stories/${s.slug}.html`);
-    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
+    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, ...(s.pg ? { pg: s.pg } : {}), juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
   }
 
   // Every glossary word must show up somewhere, or its match/surahs are wrong (or the story already explains it).

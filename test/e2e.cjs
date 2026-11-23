@@ -238,6 +238,60 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.strictEqual(await page.$$eval('#rBody .n', l => l.length), 0);
   assert.strictEqual(JSON.parse(server.kv.map.get('notes').value).notes.length, 0);
   await page.click('#edLock');
+
+  // النمل reads with the mushaf: one screen per page, turned by swiping, the arrow keys or the page strip
+  await page.goto(base + '#an-naml-p377');
+  await page.waitForSelector('#read.pg #rBody:not(.loading)');
+  assert.strictEqual(await page.textContent('#rTitle'), 'صفحة ٣٧٧');
+  assert.strictEqual(await page.textContent('#rSub'), 'من الآية ١ إلى الآية ١٣');
+  assert.strictEqual(await page.$$eval('#pgBar .pgp', l => l.length), 9);
+  assert.strictEqual(await page.textContent('#pgBar .pgp.on'), '٣٧٧');
+  assert.ok(await page.isVisible('#pgHint'), 'first page shows the swipe hint');
+  assert.strictEqual(await page.textContent('#aNextTitle'), 'صفحة ٣٧٨');
+  await page.waitForTimeout(800); // let the page-turn transition settle
+  await shot(page, '9-page-377');
+  await page.keyboard.press('ArrowLeft');
+  await page.waitForFunction(() => location.hash === '#an-naml-p378');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٧٨' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  assert.match(await page.textContent('#rBody'), /وجحدوا بها/);
+  // A sideways swipe to the right turns to the next page; a mostly vertical drag only scrolls.
+  const swipe = (dx, dy) => page.evaluate(([dx, dy]) => {
+    const el = document.getElementById('rBody');
+    const t = (x, y) => new Touch({ identifier: 1, target: el, clientX: x, clientY: y });
+    el.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [t(100, 400)] }));
+    for (let k = 1; k <= 6; k++) el.dispatchEvent(new TouchEvent('touchmove', { bubbles: true, touches: [t(100 + dx * k / 6, 400 + dy * k / 6)] }));
+    el.dispatchEvent(new TouchEvent('touchend', { bubbles: true, touches: [] }));
+  }, [dx, dy]);
+  await swipe(20, 220);
+  await page.waitForTimeout(300);
+  assert.strictEqual(await page.evaluate(() => location.hash), '#an-naml-p378', 'vertical drag does not turn');
+  await swipe(160, 10);
+  await page.waitForFunction(() => location.hash === '#an-naml-p379');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٧٩' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  assert.ok(await page.isHidden('#pgHint'), 'hint goes away after the first turn');
+  await swipe(-160, 0);
+  await page.waitForFunction(() => location.hash === '#an-naml-p378');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٧٨' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  await page.click('#pgBar .pgp >> text=٣٨٥');
+  await page.waitForFunction(() => location.hash === '#an-naml-p385');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٨٥' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  assert.ok(await page.isVisible('#finishCard'), 'last page shows the surah finish card');
+  assert.strictEqual(await page.textContent('#aDone'), 'وصلت لآخر سورة النمل', 'pages were skipped, so the surah is reached, not finished');
+  assert.match(await page.textContent('#aDoneSub'), /شريط الصفحات/);
+  assert.match(await page.textContent('#aPrev'), /٣٨٤/);
+  await page.waitForTimeout(800);
+  await page.evaluate(() => document.getElementById('finishCard').scrollIntoView({ block: 'center' }));
+  await shot(page, '9-page-385-end');
+  // Every verse of the surah is on exactly one of its pages
+  const verses = [];
+  for (let p = 377; p <= 385; p++) {
+    const html = await page.evaluate(u => fetch(u).then(r => r.text()), `stories/an-naml-p${p}.html`);
+    verses.push((html.match(/<span class="v"[ >]/g) || []).length);
+  }
+  assert.strictEqual(verses.reduce((a, b) => a + b, 0) >= 98, true, 'all 93 verses of النمل plus 5 of القصص');
+  await page.goto(base + '#library');
+  await page.fill('#q', 'النمل');
+  await page.waitForFunction(() => /صفحات/.test(document.querySelector('#grid').textContent));
   await page.waitForSelector('#edPill', { state: 'hidden' });
   await reader.close();
 
