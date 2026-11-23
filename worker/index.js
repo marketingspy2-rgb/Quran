@@ -32,7 +32,10 @@ const GLOSS_ID = /^[a-z0-9_-]{2,40}$/;
 
 async function readerToken(env) { return hmac(env.APP_PASSWORD, 'qisas-reader-v1'); }
 async function editorToken(env, exp) { return exp + '.' + await hmac(env.EDITOR_PIN, 'qisas-editor-v1:' + exp); }
+// EDITING_OPEN=1 (a plain variable) drops the PIN: anyone past the reader password can edit. For while the content is still being revised.
+const editingOpen = env => env.EDITING_OPEN === '1';
 async function editorOk(req, env) {
+  if (editingOpen(env)) return true;
   const t = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/, '');
   const [exp] = t.split('.');
   if (!env.EDITOR_PIN || !/^\d{10,}$/.test(exp || '') || +exp < Date.now()) return false;
@@ -66,7 +69,7 @@ function cleanNote(id, b) {
 
 async function api(req, env, url) {
   const p = url.pathname;
-  if (p === '/api/notes' && req.method === 'GET') return json(await getNotes(env));
+  if (p === '/api/notes' && req.method === 'GET') return json(editingOpen(env) ? { ...(await getNotes(env)), open: true } : await getNotes(env));
   if (p === '/api/unlock' && req.method === 'POST') {
     const ip = req.headers.get('CF-Connecting-IP') || 'local';
     if (await tooMany(env, ip, false)) return json({ error: 'wait' }, 429);
@@ -153,7 +156,7 @@ export default {
         return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `${READER_COOKIE}=${await readerToken(env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=31536000`, ...SEC } });
       }
       const open = /^\/(fonts|icons)\//.test(p) || p === '/manifest.webmanifest';
-      const editorCall = p === '/api/unlock' || (/^\/api\/notes\/[a-z0-9]+$/.test(p) && req.headers.has('Authorization'));
+      const editorCall = !editingOpen(env) && (p === '/api/unlock' || (/^\/api\/notes\/[a-z0-9]+$/.test(p) && req.headers.has('Authorization')));
       if (!open && !editorCall && !safeEq(cookie(req, READER_COOKIE), await readerToken(env))) {
         if (p.startsWith('/api/')) { console.log(JSON.stringify({ api: p, blocked: 'reader-login' })); return json({ error: 'login' }, 401); }
         return (req.headers.get('Accept') || '').includes('text/html') || p === '/' ? loginPage(false) : new Response('login', { status: 401, headers: SEC });

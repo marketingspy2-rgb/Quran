@@ -90,3 +90,15 @@ test('unlocking works without the reader cookie, and invisible marks a keyboard 
   assert.strictEqual((await call(e, 'PUT', '/api/notes/abc124', note)).status, 401, 'an unsigned edit is still refused');
   assert.strictEqual((await call(e, 'GET', '/api/notes')).status, 401, 'reading still needs the login');
 });
+
+test('with EDITING_OPEN=1 anyone past the reader password can edit without a PIN', async () => {
+  const e = env({ EDITING_OPEN: '1', APP_PASSWORD: 'test-1234' });
+  assert.strictEqual((await call(e, 'PUT', '/api/notes/abc125', note)).status, 401, 'still needs the reader login');
+  const fd = new FormData(); fd.set('password', 'test-1234');
+  const cookie = (await worker.fetch(new Request('https://app.test/__login', { method: 'POST', body: fd }), e)).headers.get('Set-Cookie').split(';')[0];
+  const doc = await (await call(e, 'GET', '/api/notes', null, { Cookie: cookie })).json();
+  assert.strictEqual(doc.open, true);
+  assert.strictEqual((await call(e, 'PUT', '/api/notes/abc125', note, { Cookie: cookie })).status, 200);
+  assert.strictEqual((await call(e, 'DELETE', '/api/notes/abc125', null, { Cookie: cookie })).status, 200);
+  assert.strictEqual((await (await call(env(), 'GET', '/api/notes')).json()).open, undefined, 'locked by default');
+});
