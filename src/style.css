@@ -262,6 +262,18 @@ svg{display:block}
 .tabs a span{display:none}
 .tabs a.on{background:var(--text);color:var(--bg)}
 .tabs a.on span{display:inline}
+/* sections hub */
+.sec-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.sec-card{position:relative;display:block;height:170px;border-radius:var(--r-lg);overflow:hidden;color:#fff;box-shadow:var(--shadow);transition:transform .2s}
+.sec-card:active{transform:scale(.985)}
+.sec-art{position:absolute;inset:0}
+.sec-card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.1) 65%,transparent)}
+.sec-in{position:absolute;z-index:1;inset:auto 0 0 0;padding:18px 20px}
+.sec-t{display:block;font-family:var(--display);font-weight:700;font-size:26px;line-height:1.3}
+.sec-s{display:block;font-size:14.5px;opacity:.9;margin-top:2px}
+@media (min-width:40rem){.sec-grid{grid-template-columns:1fr 1fr}.sec-card{height:210px}}
+/* five sections and more: tighter on small phones so the bar never leaves the screen */
+@media (max-width:26rem){.tabs{gap:2px;padding:5px}.tabs a{padding:0 11px;gap:6px;font-size:13px}}
 
 /* reading settings sheet */
 .scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.35);animation:fade .25s}
@@ -340,8 +352,51 @@ svg{display:block}
 .ed-l span{font-weight:400;color:var(--faint)}
 .ed-in{display:block;width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;background:var(--surface2);color:var(--text);font:inherit;font-size:16px;line-height:1.8;padding:10px 14px;resize:vertical}
 .ed-in:focus{outline:2px solid var(--brand);outline-offset:0}
-.ed-in.pin{height:58px;text-align:center;direction:ltr;letter-spacing:.45em;font-size:24px}
+.ed-in.pin{height:58px;text-align:center;direction:ltr;letter-spacing:.45em;font-size:24px;-webkit-text-security:disc;text-security:disc}
 .ed-err{min-height:1.5em;color:#D23A3A;font-size:14px;margin:8px 0}
 .ed-acts{display:flex;gap:10px}
 .ed-acts .btn{flex:1}
 .ed-del{display:block;margin:12px auto 0}
+
+/* ---------- reading with the mushaf, page by page ---------- */
+#read.pg .cover{height:40vh;min-height:280px;max-height:420px}
+#read.pg .cover-text h1{font-size:clamp(40px,11vw,60px);letter-spacing:0;line-height:1.15}
+.pgbar{max-width:38rem;margin:0 auto 26px;padding:0 max(22px,env(safe-area-inset-right,0px)) 0 max(22px,env(safe-area-inset-left,0px))}
+.pgbar-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.pgbar-h b{font-family:var(--display);font-size:15px}
+.pgbar-h span{font-size:13px;color:var(--soft);white-space:nowrap}
+.pgbar-row{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 8px;margin:0 -2px;scrollbar-width:none;scroll-behavior:smooth}
+.pgbar-row::-webkit-scrollbar{display:none}
+.pgp{flex:0 0 auto;scroll-snap-align:center;position:relative;width:52px;height:68px;border-radius:10px 4px 4px 10px;background:var(--surface);box-shadow:0 1px 0 var(--line),inset -3px 0 0 var(--surface2);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:16px;color:var(--soft);transition:transform .2s,background-color .2s,color .2s}
+.pgp::after{content:"";position:absolute;top:0;left:0;width:14px;height:14px;border-radius:0 0 10px 0;background:linear-gradient(135deg,var(--bg) 50%,var(--surface2) 50%)}
+.pgp.done{color:var(--text)}
+.pgp.done::before{content:"";position:absolute;bottom:7px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--brand)}
+.pgp.on{background:var(--brand);color:var(--on-brand);box-shadow:var(--shadow);transform:translateY(-3px)}
+.pgp.on::before{background:var(--on-brand)}
+.pgp:active{transform:scale(.95)}
+.next-pg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--brand);color:var(--on-brand);font-family:var(--display);font-weight:800;font-size:22px}
+.next-pg::after{content:"";position:absolute;top:0;left:0;width:22px;height:22px;border-radius:0 0 14px 0;background:linear-gradient(135deg,var(--surface) 50%,rgba(0,0,0,.18) 50%)}
+.next-card.turn{padding:16px;background:var(--surface);outline:2px solid var(--brand);outline-offset:-2px}
+.next-card.turn .kicker{color:var(--brand-ink);font-weight:700}
+.prev-link{display:block;text-align:center;margin-top:12px;padding:10px;font-size:15px;color:var(--soft);border-radius:12px}
+.prev-link:active{background:var(--surface2)}
+.pg-hint{position:fixed;z-index:21;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);padding:10px 16px 10px 14px;border-radius:999px;background:var(--text);color:var(--bg);font-size:14px;line-height:1.5;box-shadow:var(--shadow);animation:fade .4s .8s both;pointer-events:none}
+.pg-hand svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;animation:swipe 1.6s ease-in-out infinite}
+@keyframes swipe{0%,100%{transform:translateX(-6px)}50%{transform:translateX(8px)}}
+#read:not(.pg) .pg-hint{display:none}
+
+/* The page turn: in an Arabic book the spine is on the right, so the next page is revealed by
+   lifting the current one from the left and laying it over to the right. */
+html[data-turn]::view-transition-group(root){animation-duration:.62s}
+html[data-turn="next"]::view-transition-old(root){z-index:2;transform-origin:100% 50%;animation:turnAway .62s cubic-bezier(.45,.05,.3,1) both}
+html[data-turn="next"]::view-transition-new(root){animation:turnUnder .62s ease both}
+html[data-turn="prev"]::view-transition-new(root){z-index:2;transform-origin:100% 50%;animation:turnBack .62s cubic-bezier(.45,.05,.3,1) both}
+html[data-turn="prev"]::view-transition-old(root){animation:turnUnderOut .62s ease both}
+@keyframes turnAway{0%{transform:perspective(2200px) rotateY(0);filter:brightness(1)}70%{filter:brightness(.82)}100%{transform:perspective(2200px) rotateY(92deg);filter:brightness(.7)}}
+@keyframes turnBack{0%{transform:perspective(2200px) rotateY(92deg);filter:brightness(.7)}100%{transform:perspective(2200px) rotateY(0);filter:brightness(1)}}
+@keyframes turnUnder{from{filter:brightness(.86);transform:scale(.985)}to{filter:none;transform:none}}
+@keyframes turnUnderOut{to{filter:brightness(.86);transform:scale(.985)}}
+#read.turn-next{animation:slideNext .42s cubic-bezier(.2,.8,.2,1)}
+#read.turn-prev{animation:slidePrev .42s cubic-bezier(.2,.8,.2,1)}
+@keyframes slideNext{from{opacity:0;transform:translateX(-36px)}}
+@keyframes slidePrev{from{opacity:0;transform:translateX(36px)}}

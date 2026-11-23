@@ -19,6 +19,9 @@ for (const s of STORIES) {
   g.eps.push(s);
 }
 const epsOf = s => SURAHS.find(g => g.num === s.num).eps;
+// A surah told page by page with the mushaf: each entry is one Madinah mushaf page.
+const epLabel = s => s.pg ? 'صفحة ' + AR(s.pg) : 'الحلقة ' + ORD[s.ep];
+const unitsLabel = (g, n) => (g.eps[0].pg ? (n <= 10 ? AR(n) + ' صفحات' : AR(n) + ' صفحة') : AR(n) + ' حلقات');
 
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-v2';
@@ -102,7 +105,7 @@ function card(s) {
   else if (s.audio) badge = `<span class="card-badge audio">${ICON.wave}</span>`;
   else if (eps.length > 1) badge = `<span class="card-badge">${AR(s.ep)}/${AR(eps.length)}</span>`;
   const bar = p && !p.done && p.max > 0.03 ? `<span class="card-prog"><i style="width:${Math.round(p.max * 100)}%"></i></span>` : '';
-  const name = eps.length > 1 ? `${s.name}<br><small style="font-size:13px;font-weight:500;opacity:.85">الحلقة ${ORD[s.ep]}</small>` : s.name;
+  const name = eps.length > 1 ? `${s.name}<br><small style="font-size:13px;font-weight:500;opacity:.85">${epLabel(s)}</small>` : s.name;
   return `<a class="card" href="#${s.slug}"><span class="card-art">${artSVG(s.num)}${badge}<span class="card-name">${name}</span>${bar}</span><span class="card-sub">${s.sub}</span></a>`;
 }
 function shelf(title, desc, list) {
@@ -127,7 +130,7 @@ function renderHome() {
     hero.innerHTML = artSVG(s.num) + `<span class="hero-shade"></span><span class="hero-in">
       <span class="pill">${up.k}</span>
       <span class="hero-t">${s.name}</span>
-      <span class="hero-s">${eps.length > 1 ? 'الحلقة ' + ORD[s.ep] + ' · ' : ''}${s.sub}</span>
+      <span class="hero-s">${eps.length > 1 ? epLabel(s) + ' · ' : ''}${s.sub}</span>
       ${pct > 3 && !(p && p.done) ? `<span class="bar"><i style="width:${pct}%"></i></span>` : ''}
       <span class="hero-row"><span class="hero-go">${ICON.play}${pct > 3 ? 'كمّل' : 'ابدأ القصة'}</span><span class="hero-meta">${minutes(s.min)}${s.audio ? ' · تقرأها أو تسمعها' : ''}</span></span>
     </span>`;
@@ -136,6 +139,9 @@ function renderHome() {
     hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت المصحف كامل</span><span class="hero-s">من الناس لين الفاتحة. تقدر ترجع لأي قصة متى ما بغيت.</span></span>`;
   }
 
+  TADABBUR.home($('tdHome'));
+  LATAIF.home($('ltHome'));
+
   const doneS = SURAHS.filter(surahDone).length;
   const frac = doneS / SURAHS.length;
   $('journeyMini').innerHTML = `<span class="jm-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${AR(Math.round(frac * 100))}٪</b></span>
@@ -143,7 +149,8 @@ function renderHome() {
     <svg class="chev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>`;
 
   const upSlug = up && up.s.slug;
-  const ahead = STORIES.filter(s => !isDone(s.slug) && s.slug !== upSlug).slice(0, 8);
+  const ahead = STORIES.filter(s => !isDone(s.slug) && s.slug !== upSlug)
+    .filter((s, i, a) => !s.pg || !a.slice(0, i).some(x => x.num === s.num) && !(up && up.s.num === s.num)).slice(0, 8);
   let html = shelf('اللي بعدها', 'بالترتيب، سورة ورا سورة', ahead);
   for (const sh of SHELVES) html += shelf(sh.t, sh.d, sh.n.map(firstOf).filter(Boolean));
   html += shelf('على السريع', 'قصص تخلصها في أقل من ٥ دقائق', STORIES.filter(s => s.min < 5));
@@ -172,10 +179,10 @@ function surahCard(g) {
   let badge = '';
   if (doneN === n) badge = `<span class="card-badge">${ICON.check}</span>`;
   else if (target.audio) badge = `<span class="card-badge audio">${ICON.wave}</span>`;
-  else if (n > 1) badge = `<span class="card-badge">${AR(n)} حلقات</span>`;
+  else if (n > 1) badge = `<span class="card-badge">${unitsLabel(g, n)}</span>`;
   const frac = n > 1 ? doneN / n : (st.p[target.slug] && st.p[target.slug].max) || 0;
   const bar = doneN < n && frac > 0.03 ? `<span class="card-prog"><i style="width:${Math.round(frac * 100)}%"></i></span>` : '';
-  const sub = n > 1 ? (doneN ? `خلصت ${AR(doneN)} من ${AR(n)} حلقات` : `${AR(n)} حلقات · ${minutes(g.eps.reduce((m, e) => m + e.min, 0))}`) : target.sub;
+  const sub = n > 1 ? (doneN ? `خلصت ${AR(doneN)} من ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'مع المصحف · ' : ''}${unitsLabel(g, n)} · ${minutes(g.eps.reduce((m, e) => m + e.min, 0))}`) : target.sub;
   return `<a class="card" href="#${target.slug}"><span class="card-art">${artSVG(g.num)}${badge}<span class="card-name">${g.name}</span>${bar}</span><span class="card-sub">${sub}</span></a>`;
 }
 function renderLibrary() {
@@ -241,17 +248,28 @@ function getText(url) {
 }
 let cur = null, view = null, player = null, coverH = 0;
 
+// Reaching the last page is not the same as reading them all: say which, and point at the strip for the rest.
+function pgDoneText(s, eps) {
+  const read = eps.filter(e => isDone(e.slug)).length, all = unitsLabel(SURAHS.find(g => g.num === s.num), eps.length);
+  $('aDone').textContent = read === eps.length ? 'خلصت سورة ' + s.name : 'وصلت لآخر سورة ' + s.name;
+  $('aDoneSub').textContent = read === eps.length ? `قريت صفحاتها كلها مع المصحف، ${all}` : `خلصت ${AR(read)} من ${all}، والباقي تلقاه في شريط الصفحات فوق`;
+}
+let hintTimer;
 async function openStory(s) {
   st.last = s.slug; save();
   const p = prog(s.slug), resumeAt = p.done ? 0 : p.pos;
   const eps = epsOf(s);
   setInk(s);
   $('coverArt').innerHTML = artSVG(s.num);
-  $('rKicker').textContent = 'سورة ' + s.name + (eps.length > 1 ? ' · الحلقة ' + ORD[s.ep] + ' من ' + AR(eps.length) : '') + ' · ' + juzLabel(s.juz);
-  $('rTitle').textContent = s.name;
-  $('topTitle').textContent = s.name;
+  const pg = !!s.pg, lastPg = pg && s === eps[eps.length - 1];
+  $('read').classList.toggle('pg', pg);
+  $('rKicker').textContent = pg ? 'سورة ' + s.name + ' · مع المصحف · ' + juzLabel(s.juz)
+    : 'سورة ' + s.name + (eps.length > 1 ? ' · الحلقة ' + ORD[s.ep] + ' من ' + AR(eps.length) : '') + ' · ' + juzLabel(s.juz);
+  $('rTitle').textContent = pg ? 'صفحة ' + AR(s.pg) : s.name;
+  $('topTitle').textContent = pg ? s.name + ' · صفحة ' + AR(s.pg) : s.name;
   $('rSub').textContent = s.sub;
-  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${s.audio ? `<span class="pill">${ICON.wave}مسموعة</span>` : ''}<span class="pill">مسودة</span>`;
+  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<span class="pill">${ICON.wave}مسموعة</span>` : ''}<span class="pill">مسودة</span>${LATAIF.chip(s.num)}`;
+  renderPgBar(s, eps);
   const body = $('rBody');
   body.classList.add('loading');
   body.innerHTML = Array.from({ length: 7 }, (_, i) => `<div class="skel" style="width:${[96, 88, 92, 70, 94, 84, 60][i]}%"></div>`).join('');
@@ -260,9 +278,24 @@ async function openStory(s) {
   $('finishArt').innerHTML = artSVG(s.num);
   $('aDone').textContent = 'خلصت قصة ' + s.title;
   $('aDoneSub').textContent = '';
-  const nx = STORIES[s.i + 1];
+  if (pg) pgDoneText(s, eps);
+  $('finishCard').hidden = pg && !lastPg;
+  const nx = STORIES[s.i + 1], pv = pg && s.ep > 1 ? STORIES[s.i - 1] : null;
   $('aNext').hidden = !nx; $('aFinal').hidden = !!nx;
-  if (nx) { $('aNext').href = '#' + nx.slug; $('aNextArt').innerHTML = artSVG(nx.num); $('aNextTitle').textContent = nx.title; $('aNextSub').textContent = nx.sub || (nx.juz !== s.juz ? juzLabel(nx.juz) : ''); }
+  $('aNext').classList.toggle('turn', pg && !lastPg);
+  if (nx) {
+    const inSurah = pg && nx.num === s.num;
+    $('aNext').href = '#' + nx.slug; $('aNextArt').innerHTML = inSurah ? `<span class="next-pg">${AR(nx.pg)}</span>` : artSVG(nx.num);
+    $('aNextK').textContent = inSurah ? 'قلّب الصفحة' : 'اللي بعدها';
+    $('aNextTitle').textContent = inSurah ? 'صفحة ' + AR(nx.pg) : nx.title;
+    $('aNextSub').textContent = nx.sub || (nx.juz !== s.juz ? juzLabel(nx.juz) : '');
+  }
+  $('aPrev').hidden = !pv;
+  if (pv) { $('aPrev').href = '#' + pv.slug; $('aPrev').textContent = 'ارجع لصفحة ' + AR(pv.pg); }
+  // The swipe hint shows on a mushaf page until the reader turns one; it steps aside after a few seconds so it never sits on the text.
+  clearTimeout(hintTimer);
+  $('pgHint').hidden = !(pg && !st.turned);
+  if (!$('pgHint').hidden) hintTimer = setTimeout(() => { $('pgHint').hidden = true; }, 6000);
   $('play').hidden = true;
   document.title = s.title + ' · قصص السور';
   updateDock();
@@ -305,7 +338,7 @@ function updateDock() {
   $('ringFg').style.strokeDashoffset = (97.4 * (1 - f)).toFixed(1);
   $('dockPct').textContent = AR(Math.round(f * 100)) + '٪';
   const left = Math.ceil(s.min * (1 - f));
-  $('dockLeft').textContent = isDone(s.slug) ? 'خلصتها' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);
+  $('dockLeft').textContent = (s.pg ? 'صفحة ' + AR(s.pg) + ' · ' : '') + (isDone(s.slug) ? 'خلصتها' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left));
 }
 
 let lastY = 0;
@@ -333,6 +366,15 @@ function finish(s) {
   if (p.done) return;
   p.done = true; p.max = 1;
   st.mins += s.min; markDay(); saveNow();
+  if (s.pg) {
+    renderPgBar(s, epsOf(s));
+    const eps = epsOf(s);
+    if (s !== eps[eps.length - 1]) { updateDock(); return; }
+    pgDoneText(s, eps);
+    $('after').classList.add('done');
+    confetti((ART[s.num] || { p: ['#E4572E'] }).p.concat(['#ffffff']));
+    updateDock(); return;
+  }
   const doneN = STORIES.filter(x => isDone(x.slug)).length;
   $('aDoneSub').textContent = `أضفت ${minutes(s.min)} لرحلتك · ${AR(doneN)} من ${AR(STORIES.length)} قصة`;
   $('after').classList.add('done');
@@ -342,6 +384,7 @@ function finish(s) {
 }
 
 // ---------- confetti (small, once per finished story) ----------
+window.qisasConfetti = confetti;
 function confetti(colors) {
   if (reduce) return;
   const c = $('confetti'), x = c.getContext('2d'), dpr = devicePixelRatio || 1;
@@ -443,6 +486,81 @@ function makePlayer(story, T, rootEl) {
   };
 }
 
+// ---------- turning mushaf pages ----------
+// A paged surah reads like the mushaf: swipe right for the next page and left for the one before
+// (an Arabic book opens from the right), or use the page strip, the arrow keys, or the card at the end.
+// A long page simply scrolls; only a clear sideways swipe turns it.
+function renderPgBar(s, eps) {
+  const bar = $('pgBar');
+  bar.hidden = !s.pg;
+  if (!s.pg) { bar.innerHTML = ''; return; }
+  bar.innerHTML = `<div class="pgbar-h"><b>صفحات سورة ${s.name} في المصحف</b><span>${AR(eps[0].pg)} إلى ${AR(eps[eps.length - 1].pg)}</span></div>`
+    + `<div class="pgbar-row">${eps.map(e => `<a class="pgp${e === s ? ' on' : ''}${isDone(e.slug) ? ' done' : ''}" href="#${e.slug}" data-slug="${e.slug}"${e === s ? ' aria-current="page"' : ''} aria-label="صفحة ${AR(e.pg)}${isDone(e.slug) ? '، قريتها' : ''}"><span>${AR(e.pg)}</span></a>`).join('')}</div>`;
+  const on = bar.querySelector('.pgp.on');
+  if (on) requestAnimationFrame(() => { const row = on.parentNode; row.scrollLeft = on.offsetLeft - row.clientWidth / 2 + on.offsetWidth / 2; });
+}
+function turnTo(target, dir) {
+  if (!target) return;
+  if (!st.turned) { st.turned = true; save(); }
+  root.dataset.turn = dir;
+  location.hash = target.slug;
+}
+function pageTurn(dir) {
+  const s = bySlug[cur]; if (!s || !s.pg) return;
+  const t = STORIES[s.i + (dir === 'next' ? 1 : -1)];
+  if (t && t.num === s.num) turnTo(t, dir);
+  else if (dir === 'next' && t) { $('after').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
+}
+$('pgBar').addEventListener('click', e => {
+  const a = e.target.closest('.pgp'); if (!a) return;
+  const s = bySlug[cur], t = bySlug[a.dataset.slug];
+  if (!s || !t || t === s) { e.preventDefault(); return; }
+  e.preventDefault(); turnTo(t, t.pg > s.pg ? 'next' : 'prev');
+});
+$('aNext').addEventListener('click', e => {
+  const s = bySlug[cur], t = s && STORIES[s.i + 1];
+  if (s && s.pg && t && t.num === s.num) { e.preventDefault(); turnTo(t, 'next'); }
+});
+$('aPrev').addEventListener('click', e => {
+  const s = bySlug[cur], t = s && STORIES[s.i - 1];
+  if (s && s.pg && t && t.num === s.num) { e.preventDefault(); turnTo(t, 'prev'); }
+});
+addEventListener('keydown', e => {
+  if (view !== 'read' || e.altKey || e.ctrlKey || e.metaKey || /INPUT|TEXTAREA/.test((e.target.tagName || ''))) return;
+  if (e.key === 'ArrowLeft') pageTurn('next');
+  else if (e.key === 'ArrowRight') pageTurn('prev');
+});
+{
+  const rd = $('read');
+  let x0 = null, y0 = 0, t0 = 0, dx = 0, horiz = null;
+  const busy = () => !$('sheet').hidden || !$('gSheet').hidden || eOpen || (getSelection && !getSelection().isCollapsed);
+  rd.addEventListener('touchstart', e => {
+    const s = bySlug[cur];
+    if (!s || !s.pg || e.touches.length !== 1 || busy() || e.target.closest('.pgbar-row')) { x0 = null; return; }
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now(); dx = 0; horiz = null;
+  }, { passive: true });
+  rd.addEventListener('touchmove', e => {
+    if (x0 == null) return;
+    const mx = e.touches[0].clientX - x0, my = e.touches[0].clientY - y0;
+    if (horiz == null && (Math.abs(mx) > 14 || Math.abs(my) > 14)) horiz = Math.abs(mx) > Math.abs(my) * 1.4;
+    if (!horiz) return;
+    const s = bySlug[cur], t = STORIES[s.i + (mx > 0 ? 1 : -1)], can = t && t.num === s.num;
+    dx = mx;
+    if (!reduce) $('sheetBody').style.transform = `translateX(${(can ? mx * 0.28 : mx * 0.08).toFixed(1)}px)`;
+  }, { passive: true });
+  const end = () => {
+    if (x0 == null) return;
+    const sb = $('sheetBody');
+    sb.style.transition = 'transform .25s'; sb.style.transform = '';
+    setTimeout(() => { sb.style.transition = ''; }, 260);
+    const fast = Date.now() - t0 < 350 && Math.abs(dx) > 45;
+    if (horiz && (Math.abs(dx) > 80 || fast)) pageTurn(dx > 0 ? 'next' : 'prev');
+    x0 = null;
+  };
+  rd.addEventListener('touchend', end);
+  rd.addEventListener('touchcancel', end);
+}
+
 // ---------- reading settings ----------
 function openSheet(on) { $('sheet').hidden = !on; $('scrim').hidden = !on; $('dock').classList.toggle('away', on); }
 $('aa').onclick = () => openSheet(true);
@@ -534,6 +652,7 @@ async function loadNotes() {
     const r = await fetch('api/notes', { cache: 'no-store' });
     if (!r.ok) return;
     const doc = await r.json();
+    if (!!doc.open !== openMode) setOpenMode(!!doc.open);
     // Right after a save the server can briefly hand back the older copy; keep the newer one.
     if (doc && Array.isArray(doc.notes) && (doc.v || 0) >= (NOTES.v || 0)) setNotes({ v: doc.v || 0, notes: doc.notes });
   } catch (e) { /* offline: the copy saved on this device stays */ }
@@ -586,11 +705,16 @@ function applyNotes() {
 // ---------- editing (locked by a PIN that only the server knows) ----------
 let tok = null;
 try { tok = JSON.parse(localStorage.getItem(EKEY)); } catch (e) {}
-const editing = () => !!(tok && tok.exp > Date.now());
+// When the server says editing is open (no PIN for now), the tools show for everyone who can open the app.
+let openMode = false;
+try { openMode = localStorage.getItem('qisas-open') === '1'; } catch (e) {}
+function setOpenMode(on) { openMode = on; try { localStorage.setItem('qisas-open', on ? '1' : '0'); } catch (e) {} applyEditing(); }
+const editing = () => openMode || !!(tok && tok.exp > Date.now());
 function applyEditing() {
   const on = editing();
   root.classList.toggle('editing', on);
   $('edPill').hidden = !on || view !== 'read';
+  $('edLock').hidden = openMode;
   if (!on) $('edAdd').hidden = true;
 }
 function lockEditing() { tok = null; try { localStorage.removeItem(EKEY); } catch (e) {} applyEditing(); }
@@ -716,6 +840,7 @@ async function send(method, d, body, btn) {
       body: body ? JSON.stringify(body) : undefined
     });
     if (r.status === 401) {
+      if (openMode) setOpenMode(false);
       lockEditing();
       draft = { d: { ...d, ...(body || {}) }, exists: edCur.exists };
       askPin('انتهت مدة فتح التعديل. اكتب الرقم السري، وبيرجع لك اللي كتبته.');
@@ -777,12 +902,32 @@ $('onbNext').onclick = () => { const i = slideIdx(); if (i >= 2) finishOnb(); el
 $('onbSkip').onclick = finishOnb;
 
 // ---------- routing ----------
-const VIEWS = ['start', 'home', 'library', 'journey', 'read'];
-const scrollMem = { home: 0, library: 0, journey: 0 };
+// Sections bring their own screens: each says which links are its own (route), is told when one is shown (show),
+// and says which of its screens hide the tab bar (deep).
+const SECTIONS = [
+  typeof Prophets !== 'undefined' && Prophets,
+  { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
+  { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
+  { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
+  { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
+].filter(Boolean);
+// The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
+const HUB = [
+  { h: 'tadabbur', t: 'تدبّر يومي', s: 'آية كل يوم، سنة كاملة', art: 93 },
+  { h: 'prophets', t: 'قصص الأنبياء', s: 'كل نبي، من كل السور اللي حكت قصته', art: 12 },
+  { h: 'wonders', t: 'عجائب القرآن', s: 'أسرار البلاغة واختيار الكلمة', art: 55 },
+  { h: 'words', t: 'كلمات القرآن', s: 'الكلمة وجذرها ووين جات في المصحف', art: 96 },
+  { h: 'lataif', t: 'لطائف القرآن', s: 'ليش هالكلمة بالذات؟ معاني تفتح لك الآية', art: 36 },
+];
+{ const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
+$('secGrid').innerHTML = HUB.map(x => `<a class="sec-card" href="#${x.h}"><span class="sec-art">${artSVG(x.art)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`).join('');
+const VIEWS = ['start', 'home', 'library', 'journey', 'sections', 'read'].concat(...SECTIONS.map(x => x.views));
+const scrollMem = { home: 0, library: 0, journey: 0, sections: 0, prophets: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
-  if (h === 'home' || h === 'library' || h === 'journey') return h;
+  if (h === 'home' || h === 'library' || h === 'journey' || h === 'sections') return h;
+  for (const x of SECTIONS) { const v = x.route(h); if (v) return v; }
   return st.seen ? 'home' : 'start';
 }
 let lastHash = '', wantPin = false;
@@ -797,22 +942,36 @@ function show() {
   const el = $(v); el.classList.remove('enter'); void el.offsetWidth; if (!reduce) el.classList.add('enter');
   view = v;
   cur = v === 'read' ? h : null;
-  $('tabs').classList.toggle('away', v === 'read' || v === 'start');
+  $('tabs').classList.toggle('away', v === 'read' || v === 'start' || SECTIONS.some(x => x.deep(v, h)));
   $('tabs').hidden = v === 'start';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === v));
   coverH = 0; $('topbar').classList.remove('solid'); $('coverArt').style.transform = '';
   if (v !== 'read') { root.style.removeProperty('--ink'); document.title = 'قصص السور'; }
-  if (v === 'home') renderHome();
+  if (v === 'home') { renderHome(); Wonders.homeCard(); }
   if (v === 'library') renderLibrary();
   if (v === 'journey') requestAnimationFrame(renderJourney);
   if (v === 'start') onbUI();
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
+  for (const x of SECTIONS) x.show(v, h);
+  { const tab = v === 'sections' || SECTIONS.some(x => x.views.includes(v)) ? 'sections' : v;
+    document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab)); }
+  if (SECTIONS.some(x => x.views.includes(v)) && !st.seen) { st.seen = true; save(); }
   applyEditing();
   if (wantPin) { wantPin = false; if (editing()) toast('التعديل مفتوح.'); else askPin(); }
 }
 function go() {
-  if (document.startViewTransition && !reduce) document.startViewTransition(show); else show();
+  const turning = root.dataset.turn;
+  if (document.startViewTransition && !reduce) {
+    // A second navigation before the first animation ends skips it; that is fine, not an error.
+    const vt = document.startViewTransition(show);
+    if (vt && vt.ready) vt.ready.catch(() => {});
+    if (vt && vt.finished) vt.finished.catch(() => {}).finally(() => { delete root.dataset.turn; });
+  } else {
+    show();
+    if (turning && !reduce) { const el = $('read'); el.classList.remove('enter'); el.classList.add('turn-' + turning); setTimeout(() => el.classList.remove('turn-' + turning), 500); }
+    delete root.dataset.turn;
+  }
 }
 addEventListener('hashchange', go);
 addEventListener('scroll', onScroll, { passive: true });
@@ -838,6 +997,7 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 
+Words.init({ confetti });
 applySize();
 applyTheme();
 applyGloss();

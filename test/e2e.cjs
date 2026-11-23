@@ -238,16 +238,149 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.strictEqual(await page.$$eval('#rBody .n', l => l.length), 0);
   assert.strictEqual(JSON.parse(server.kv.map.get('notes').value).notes.length, 0);
   await page.click('#edLock');
+
+  // النمل reads with the mushaf: one screen per page, turned by swiping, the arrow keys or the page strip
+  await page.goto(base + '#an-naml-p377');
+  await page.waitForSelector('#read.pg #rBody:not(.loading)');
+  assert.strictEqual(await page.textContent('#rTitle'), 'صفحة ٣٧٧');
+  assert.strictEqual(await page.textContent('#rSub'), 'من الآية ١ إلى الآية ١٣');
+  assert.strictEqual(await page.$$eval('#pgBar .pgp', l => l.length), 9);
+  assert.strictEqual(await page.textContent('#pgBar .pgp.on'), '٣٧٧');
+  assert.ok(await page.isVisible('#pgHint'), 'first page shows the swipe hint');
+  assert.strictEqual(await page.textContent('#aNextTitle'), 'صفحة ٣٧٨');
+  await page.waitForTimeout(800); // let the page-turn transition settle
+  await shot(page, '9-page-377');
+  await page.keyboard.press('ArrowLeft');
+  await page.waitForFunction(() => location.hash === '#an-naml-p378');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٧٨' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  assert.match(await page.textContent('#rBody'), /وجحدوا بها/);
+  // A sideways swipe to the right turns to the next page; a mostly vertical drag only scrolls.
+  const swipe = (dx, dy) => page.evaluate(([dx, dy]) => {
+    const el = document.getElementById('rBody');
+    const t = (x, y) => new Touch({ identifier: 1, target: el, clientX: x, clientY: y });
+    el.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [t(100, 400)] }));
+    for (let k = 1; k <= 6; k++) el.dispatchEvent(new TouchEvent('touchmove', { bubbles: true, touches: [t(100 + dx * k / 6, 400 + dy * k / 6)] }));
+    el.dispatchEvent(new TouchEvent('touchend', { bubbles: true, touches: [] }));
+  }, [dx, dy]);
+  await swipe(20, 220);
+  await page.waitForTimeout(300);
+  assert.strictEqual(await page.evaluate(() => location.hash), '#an-naml-p378', 'vertical drag does not turn');
+  await swipe(160, 10);
+  await page.waitForFunction(() => location.hash === '#an-naml-p379');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٧٩' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  assert.ok(await page.isHidden('#pgHint'), 'hint goes away after the first turn');
+  await swipe(-160, 0);
+  await page.waitForFunction(() => location.hash === '#an-naml-p378');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٧٨' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  await page.click('#pgBar .pgp >> text=٣٨٥');
+  await page.waitForFunction(() => location.hash === '#an-naml-p385');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٨٥' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  assert.ok(await page.isVisible('#finishCard'), 'last page shows the surah finish card');
+  assert.strictEqual(await page.textContent('#aDone'), 'وصلت لآخر سورة النمل', 'pages were skipped, so the surah is reached, not finished');
+  assert.match(await page.textContent('#aDoneSub'), /شريط الصفحات/);
+  assert.match(await page.textContent('#aPrev'), /٣٨٤/);
+  await page.waitForTimeout(800);
+  await page.evaluate(() => document.getElementById('finishCard').scrollIntoView({ block: 'center' }));
+  await shot(page, '9-page-385-end');
+  // Every verse of the surah is on exactly one of its pages
+  const verses = [];
+  for (let p = 377; p <= 385; p++) {
+    const html = await page.evaluate(u => fetch(u).then(r => r.text()), `stories/an-naml-p${p}.html`);
+    verses.push((html.match(/<span class="v"[ >]/g) || []).length);
+  }
+  assert.strictEqual(verses.reduce((a, b) => a + b, 0) >= 98, true, 'all 93 verses of النمل plus 5 of القصص');
+  await page.goto(base + '#library');
+  await page.fill('#q', 'النمل');
+  await page.waitForFunction(() => /صفحات/.test(document.querySelector('#grid').textContent));
   await page.waitForSelector('#edPill', { state: 'hidden' });
   await reader.close();
 
+  // Prophets section: its own tab, timeline, map, a story across the mushaf, verses pasted from the mushaf text
+  await page.goto(base + '#home'); await page.waitForSelector('.p-new');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#prophets"]');
+  await page.waitForSelector('#pTlCard .tl-card');
+  assert.ok(await page.locator('#pTl .tl-node').count() >= 20, 'timeline has the prophets');
+  await page.click('#pTl .tl-node[data-id="nuh"]');
+  assert.ok((await page.textContent('#pTlCard h3')).includes('نوح'));
+  await page.click('#pMap .pin[data-p="judi"]');
+  assert.ok((await page.textContent('#pMapInfo')).includes('الجودي'));
+  await page.click('#pMg button[data-s="71"]'); await page.waitForSelector('#psSheet:not([hidden])');
+  assert.ok((await page.textContent('#psSheet')).includes('نوح'));
+  await page.click('#pssX');
+  await shot(page, '7-prophets');
+  await page.goto(base + '#p/nuh'); await page.waitForSelector('#psBody .ch');
+  await page.click('#psBody .ap-h'); await page.waitForSelector('#pvBody .v');
+  await page.click('#pvX');
+  await page.goto(base + '#p/nuh/1'); await page.waitForSelector('#prBody p');
+  const pv = await page.locator('#prBody .pv').first().getAttribute('data-r');
+  assert.ok(/^\d+:\d+/.test(pv), 'chapter verses carry their reference');
+  await page.locator('#prBody .pv').first().click(); await page.waitForSelector('#pvBody .v');
+  await page.click('#pvX');
+  await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+  await page.waitForFunction(() => { try { return Object.keys(JSON.parse(localStorage.getItem('qisas-prophets-v1')).p || {}).length > 0; } catch (e) { return false; } });
+  await page.goto(base + '#prophets/duas'); await page.waitForSelector('#pduas');
+  for (const h of ['#prophets', '#p/nuh', '#p/nuh/1']) {
+    await page.goto(base + h); await page.waitForTimeout(400);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
+  }
+
   // No horizontal scroll at phone width
-  for (const h of ['#home', '#an-naba-2']) {
+  for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth']) {
     await page.goto(base + h); await page.waitForTimeout(300);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
   }
 
   // Offline: once the service worker is in, stories open without network
+  // «عجائب القرآن»: the section, a category, one entry, the quiz
+  await page.goto(base + '#home');
+  await page.waitForSelector('#wnWHomeCard .jm-t');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#wonders"]');
+  await page.waitForSelector('#wonders:not([hidden]) .wn-cat');
+  assert.strictEqual(await page.$$eval('#wonders .wn-cat', l => l.length), 9, 'nine categories');
+  assert.ok(await page.$eval('#tabs', el => !el.classList.contains('away')), 'tab bar stays on the section home');
+  await shot(page, '11-wonders-home');
+  await page.fill('#wnWq', 'غيث');
+  await page.waitForSelector('#wnWFound .wn-row');
+  await page.fill('#wnWq', '');
+  await page.click('#wonders .wn-cat');
+  await page.waitForSelector('#wonders .wn-list .wn-row');
+  assert.ok(await page.$$eval('#wonders .wn-row', l => l.length) >= 9, 'the category lists its entries');
+  await shot(page, '12-wonders-category');
+  await page.click('#wonders .wn-row');
+  await page.waitForSelector('#wnWReveal');
+  assert.ok(await page.isHidden('#wnWAnswer'), 'the explanation waits for the reader');
+  assert.ok(await page.$$eval('#wnWBody .wn-verse mark', l => l.length) >= 1, 'the word in question is highlighted');
+  await shot(page, '13-wonders-entry');
+  await page.click('#wnWReveal');
+  await page.waitForSelector('#wnWAnswer:not([hidden]) .wn-prose p');
+  assert.ok((await page.textContent('#wnWAnswer .wn-src')).length > 10, 'the source is shown');
+  assert.ok((await page.textContent('#wnWAnswer .wn-draft')).includes('مسودة'), 'marked as a draft');
+  await page.evaluate(() => document.getElementById('wnWAnswer').scrollIntoView());
+  await shot(page, '14-wonders-answer');
+  await page.click('#wnWSave');
+  await page.goto(base + '#wonders/saved');
+  await page.waitForSelector('#wonders .wn-row');
+  assert.strictEqual(await page.$$eval('#wonders .wn-row', l => l.length), 1, 'the saved entry is listed');
+  assert.strictEqual(await page.$$eval('#wonders .wn-row.seen', l => l.length), 1, 'and marked as read');
+  await page.goto(base + '#wonders/quiz');
+  await page.waitForSelector('#wnGOpts button');
+  await shot(page, '15-wonders-quiz');
+  for (let i = 0; i < 7; i++) {
+    await page.click('#wnGOpts button');
+    await page.waitForSelector('#wnGOpts button.ok');
+    await page.click('#wnGNext');
+  }
+  await page.waitForSelector('.wn-score');
+  await shot(page, '16-wonders-result');
+  // every entry opens, with its verses and text
+  const bad = await page.evaluate(async () => {
+    const d = await (await fetch('wonders.json')).json();
+    return WONDERS.items.filter(x => { const f = d.items[x.id]; return !f || !f.v.length || !f.v.every(v => v.pg >= 1 && v.pg <= 604) || f.html.length < 200 || !f.src; }).map(x => x.id);
+  });
+  assert.deepStrictEqual(bad, [], 'every entry has verses, a page, a text and a source');
+  await page.goto(base + '#wonders/not-there');
+  await page.waitForSelector('#home:not([hidden])');
+
   await page.goto(base);
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.reload();
@@ -257,10 +390,110 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.waitForSelector('#rBody p');
   await ctx.setOffline(false);
 
+  // The words section: home, a written root, a pair, a theme map, and a full quiz round
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words'); await page.waitForSelector('#wRoot .w-hero');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/r/' + encodeURIComponent('رحم')); await page.waitForSelector('#wRoot mark');
+  assert.ok((await page.locator('#wRoot').innerText()).includes('الرحمة'));
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/f/khawf-khashya'); await page.waitForSelector('#wRoot .w-quote');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/m/qalb'); await page.waitForSelector('#wRoot .w-legend');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/s/' + encodeURIComponent('صبر')); await page.waitForSelector('#wRoot a[href^="#words/r/"]');
+  await page.waitForTimeout(400);
+  await page.goto(base + '#words/quiz'); await page.waitForSelector('#wRoot [data-act=qGo]');
+  await page.click('#wRoot [data-act=qGo]');
+  for (let i = 0; i < 8; i++) {
+    await page.waitForSelector('#wRoot .w-opt');
+    await page.click('#wRoot .w-opt');
+    await page.waitForSelector('#wFb:not([hidden]) [data-act=qNext]');
+    await page.click('#wFb [data-act=qNext]');
+  }
+  await page.waitForSelector('#wRoot .w-qend');
+  await shot(page, '7-words-quiz-end');
+
   // Dark mode
   await page.emulateMedia({ colorScheme: 'dark' });
   await page.goto(base + '#al-asr'); await page.waitForSelector('#rBody p');
   await shot(page, '6-dark');
+
+  // Daily tadabbur: today's verse, the action, the private note, finishing the day, journeys, journal, year map
+  await page.emulateMedia({ colorScheme: 'light' });
+  await page.goto(base + '#home'); await page.waitForSelector('#tdHome .td-home-t');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#tadabbur"]');
+  await page.waitForSelector('#tadabbur:not([hidden]) .td-hero');
+  await shot(page, '7-tadabbur-today');
+  await page.click('.td-hero');
+  await page.waitForSelector('#tdDone');
+  assert.ok((await page.textContent('#tdVerseText')).includes('الْقُلُوبُ'), 'day 1 shows its verse');
+  assert.ok(await page.$$eval('.td-prose p', l => l.length) >= 2, 'the reflection is there');
+  await page.click('#tdAct');
+  assert.strictEqual(await page.getAttribute('#tdAct', 'aria-pressed'), 'true');
+  await page.fill('#tdNote', 'كتابة تجربة في الدفتر');
+  await page.click('#tdDone');
+  await page.waitForSelector('#tdFinish.done');
+  await shot(page, '8-tadabbur-day');
+  await page.waitForTimeout(400);
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-tadabbur-v1')));
+  assert.ok(saved.done[1] && saved.act[1] && saved.notes[1].t === 'كتابة تجربة في الدفتر', 'day, action and note are saved on the device');
+  await page.goto(base + '#tadabbur/journal'); await page.waitForSelector('.td-n');
+  assert.ok((await page.textContent('.td-n-text')).includes('كتابة تجربة'), 'the note is in the journal');
+  await page.fill('#tdQ', 'ما فيه كذا'); assert.ok(await page.isVisible('#tdNoHit'), 'journal search');
+  await page.goto(base + '#tadabbur/journeys'); await page.waitForSelector('.td-jcard');
+  assert.strictEqual(await page.$$eval('.td-jcard', l => l.length), 13, 'all journeys listed');
+  await shot(page, '9-tadabbur-journeys');
+  await page.click('.td-jcard[href="#tadabbur/j/sabr"]'); await page.waitForSelector('.td-days');
+  assert.strictEqual(await page.$$eval('.td-days li', l => l.length), 30, 'a journey has 30 days');
+  await page.click('#tdPick');
+  assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-tadabbur-v1')).active), 'sabr');
+  await page.goto(base + '#tadabbur/me'); await page.waitForSelector('.td-map');
+  assert.strictEqual(await page.$$eval('.td-map-dots a', l => l.length), 365, 'the year map has every day');
+  assert.strictEqual(await page.$$eval('.td-map-dots a.on', l => l.length), 1, 'one day done');
+  assert.ok(await page.$$eval('.td-badge.on', l => l.length) >= 2, 'badges for the first day and first note');
+  await shot(page, '10-tadabbur-year');
+  await page.goto(base + '#tadabbur'); await page.waitForSelector('.td-tomorrow');
+  await page.click('#tdMoods .chip'); await page.waitForSelector('.td-verse .pill');
+  // A journey opened once is there offline
+  await ctx.setOffline(true);
+  await page.goto(base + '#tadabbur/d/2'); await page.waitForSelector('#tdDone');
+  await ctx.setOffline(false);
+  // لطائف القرآن: home card, kinds, a note with its source, saving, a mushaf page, the link from a story cover
+  await page.goto(base + '#home');
+  await page.waitForSelector('#ltHome .lt-home-t');
+  await page.goto(base + '#sections'); await page.waitForSelector('#sections a[href="#lataif"]');
+  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 5, 'five section cards on the hub');
+  await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
+  await page.click('#ltHome');
+  await page.waitForSelector('#lataif .lt-today');
+  assert.strictEqual(await page.$$eval('#lataif .lt-type', l => l.length), 8, 'eight kinds of notes');
+  await shot(page, '20-lataif');
+  await page.click('#lataif .lt-type');
+  await page.waitForSelector('#lataif .lt-item');
+  await page.click('#lataif .lt-item');
+  await page.waitForSelector('#lataif .lt-body p');
+  assert.ok(await page.$eval('.lt-verse blockquote', b => /[ً-ْ]/.test(b.textContent)), 'the verse is shown with tashkeel');
+  await page.click('.lt-src summary');
+  assert.ok((await page.$$eval('.lt-src-q', l => l.length)) >= 1, 'source quote shown');
+  assert.ok(await page.$eval('#tabs', t => t.classList.contains('away')), 'tabs step aside while reading a note');
+  await page.click('#ltSave');
+  assert.strictEqual(await page.getAttribute('#ltSave', 'aria-pressed'), 'true');
+  await shot(page, '21-lataif-note');
+  await page.goto(base + '#lataif');
+  await page.waitForSelector('.lt-saved-link');
+  await page.fill('#ltPg', '٢٤٥'); await page.click('#ltJump button');
+  await page.waitForFunction(() => location.hash === '#lataif/p/245');
+  await page.waitForSelector('#lataif .lt-item');
+  await page.goto(base + '#lataif');
+  await page.waitForSelector('#ltQ');
+  await page.fill('#ltQ', 'البقرة');
+  await page.waitForSelector('#ltRes .lt-item');
+  await page.goto(base + '#al-fatiha');
+  await page.waitForSelector('#rChips .lt-chip');
+  await page.click('#rChips .lt-chip');
+  await page.waitForFunction(() => location.hash === '#lataif/s/1');
+  await page.waitForSelector('#lataif .lt-item');
 
   // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
   const locked = await startServer({ dir, env: { EDITOR_PIN: PIN, APP_PASSWORD: 'test-pass' } });

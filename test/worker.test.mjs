@@ -68,3 +68,37 @@ test('with a reader password, the app and the API stay closed until login', asyn
   assert.strictEqual((await call(e, 'GET', '/api/notes', null, { Cookie: cookie })).status, 200);
   assert.strictEqual((await call(e, 'GET', '/api/notes', null, { Cookie: 'qa_reader=nope' })).status, 401);
 });
+
+test('a PIN or password typed with Arabic or Persian digits works the same', async () => {
+  const e = env();
+  assert.strictEqual((await unlock(e, '٤٨٢٩١٥')).status, 200);
+  assert.strictEqual((await unlock(e, '۴۸۲۹۱۵')).status, 200);
+  assert.strictEqual((await unlock(e, ' 482 915 ')).status, 200);
+  assert.strictEqual((await unlock(e, '٤٨٢٩١٦')).status, 401);
+  const p = env({ APP_PASSWORD: 'test-1234' });
+  const fd = new FormData(); fd.set('password', 'test-١٢٣٤');
+  assert.strictEqual((await worker.fetch(new Request('https://app.test/__login', { method: 'POST', body: fd }), p)).status, 303);
+});
+
+test('unlocking works without the reader cookie, and invisible marks a keyboard adds are ignored', async () => {
+  const e = env({ APP_PASSWORD: 'test-1234' });
+  assert.strictEqual((await unlock(e, '‏٤٨٢٩١٥‎')).status, 200);
+  assert.strictEqual((await unlock(e, '4829')).status, 401);
+  const { token } = await (await unlock(e)).json();
+  const r = await call(e, 'PUT', '/api/notes/abc123', note, { Authorization: 'Bearer ' + token });
+  assert.strictEqual(r.status, 200, 'a signed edit needs no reader cookie');
+  assert.strictEqual((await call(e, 'PUT', '/api/notes/abc124', note)).status, 401, 'an unsigned edit is still refused');
+  assert.strictEqual((await call(e, 'GET', '/api/notes')).status, 401, 'reading still needs the login');
+});
+
+test('with EDITING_OPEN=1 anyone past the reader password can edit without a PIN', async () => {
+  const e = env({ EDITING_OPEN: '1', APP_PASSWORD: 'test-1234' });
+  assert.strictEqual((await call(e, 'PUT', '/api/notes/abc125', note)).status, 401, 'still needs the reader login');
+  const fd = new FormData(); fd.set('password', 'test-1234');
+  const cookie = (await worker.fetch(new Request('https://app.test/__login', { method: 'POST', body: fd }), e)).headers.get('Set-Cookie').split(';')[0];
+  const doc = await (await call(e, 'GET', '/api/notes', null, { Cookie: cookie })).json();
+  assert.strictEqual(doc.open, true);
+  assert.strictEqual((await call(e, 'PUT', '/api/notes/abc125', note, { Cookie: cookie })).status, 200);
+  assert.strictEqual((await call(e, 'DELETE', '/api/notes/abc125', null, { Cookie: cookie })).status, 200);
+  assert.strictEqual((await (await call(env(), 'GET', '/api/notes')).json()).open, undefined, 'locked by default');
+});
