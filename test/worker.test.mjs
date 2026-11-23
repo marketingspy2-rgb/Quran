@@ -79,3 +79,14 @@ test('a PIN or password typed with Arabic or Persian digits works the same', asy
   const fd = new FormData(); fd.set('password', 'test-١٢٣٤');
   assert.strictEqual((await worker.fetch(new Request('https://app.test/__login', { method: 'POST', body: fd }), p)).status, 303);
 });
+
+test('unlocking works without the reader cookie, and invisible marks a keyboard adds are ignored', async () => {
+  const e = env({ APP_PASSWORD: 'test-1234' });
+  assert.strictEqual((await unlock(e, '‏٤٨٢٩١٥‎')).status, 200);
+  assert.strictEqual((await unlock(e, '4829')).status, 401);
+  const { token } = await (await unlock(e)).json();
+  const r = await call(e, 'PUT', '/api/notes/abc123', note, { Authorization: 'Bearer ' + token });
+  assert.strictEqual(r.status, 200, 'a signed edit needs no reader cookie');
+  assert.strictEqual((await call(e, 'PUT', '/api/notes/abc124', note)).status, 401, 'an unsigned edit is still refused');
+  assert.strictEqual((await call(e, 'GET', '/api/notes')).status, 401, 'reading still needs the login');
+});
