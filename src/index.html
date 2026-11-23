@@ -47,6 +47,7 @@
   </header>
   <a class="hero" id="hero" href="#"></a>
   <a class="journey-mini" href="#journey" id="journeyMini"></a>
+  <a class="journey-mini" href="#wonders" id="wHomeCard"></a>
   <div id="shelves"></div>
   <p class="draft-note">القصص مسودات، ولسه ما راجعها مختص شرعي. كل معلومة لها مصدر في آخر القصة.</p>
 </section>
@@ -71,6 +72,9 @@
     <p class="confirm" id="resetConfirm" hidden>بتنمسح كل قراءاتك على هالجهاز. متأكد؟ <button class="link danger" id="resetYes" type="button">إيه، امسح</button> <button class="link" id="resetNo" type="button">لا</button></p>
   </div>
 </section>
+
+<!-- عجائب القرآن: filled by wonders.js -->
+<section class="view" id="wonders" hidden></section>
 
 <!-- story -->
 <article class="view" id="read" hidden>
@@ -128,6 +132,7 @@
   <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>الرئيسية</span></a>
   <a href="#library" data-tab="library"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg><span>المكتبة</span></a>
   <a href="#journey" data-tab="journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20c0-4 12-4 12-8s-12-4-12-8"/><circle cx="6" cy="20" r="1.6"/><circle cx="6" cy="4" r="1.6"/></svg><span>رحلتي</span></a>
+  <a href="#wonders" data-tab="wonders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4l1.8 5.2L18 11l-5.2 1.8L11 18l-1.8-5.2L4 11l5.2-1.8z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>عجائب</span></a>
 </nav>
 
 <!-- reading settings -->
@@ -193,6 +198,7 @@
 <script>
 const STORIES = "__DATA__";
 const GLOSS = "__GLOSS__";
+const WONDERS = "__WONDERS__";
 const VERSION = "__VERSION__";
 /*JS*/
 </script>

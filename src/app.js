@@ -777,12 +777,13 @@ $('onbNext').onclick = () => { const i = slideIdx(); if (i >= 2) finishOnb(); el
 $('onbSkip').onclick = finishOnb;
 
 // ---------- routing ----------
-const VIEWS = ['start', 'home', 'library', 'journey', 'read'];
+const VIEWS = ['start', 'home', 'library', 'journey', 'read', 'wonders'];
 const scrollMem = { home: 0, library: 0, journey: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
   if (h === 'home' || h === 'library' || h === 'journey') return h;
+  if (Wonders.handles(h)) return 'wonders';
   return st.seen ? 'home' : 'start';
 }
 let lastHash = '', wantPin = false;
@@ -797,16 +798,17 @@ function show() {
   const el = $(v); el.classList.remove('enter'); void el.offsetWidth; if (!reduce) el.classList.add('enter');
   view = v;
   cur = v === 'read' ? h : null;
-  $('tabs').classList.toggle('away', v === 'read' || v === 'start');
+  $('tabs').classList.toggle('away', v === 'read' || v === 'start' || (v === 'wonders' && !Wonders.isHome(h)));
   $('tabs').hidden = v === 'start';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === v));
   coverH = 0; $('topbar').classList.remove('solid'); $('coverArt').style.transform = '';
   if (v !== 'read') { root.style.removeProperty('--ink'); document.title = 'قصص السور'; }
-  if (v === 'home') renderHome();
+  if (v === 'home') { renderHome(); Wonders.homeCard(); }
   if (v === 'library') renderLibrary();
   if (v === 'journey') requestAnimationFrame(renderJourney);
   if (v === 'start') onbUI();
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
+  if (v === 'wonders') Wonders.show(h);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
   applyEditing();
   if (wantPin) { wantPin = false; if (editing()) toast('التعديل مفتوح.'); else askPin(); }

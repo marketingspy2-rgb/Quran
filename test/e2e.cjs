@@ -242,12 +242,62 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await reader.close();
 
   // No horizontal scroll at phone width
-  for (const h of ['#home', '#an-naba-2']) {
+  for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth']) {
     await page.goto(base + h); await page.waitForTimeout(300);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
   }
 
   // Offline: once the service worker is in, stories open without network
+  // «عجائب القرآن»: the section, a category, one entry, the quiz
+  await page.goto(base + '#home');
+  await page.waitForSelector('#wHomeCard .jm-t');
+  await page.click('#tabs a[data-tab="wonders"]');
+  await page.waitForSelector('#wonders:not([hidden]) .w-cat');
+  assert.strictEqual(await page.$$eval('#wonders .w-cat', l => l.length), 9, 'nine categories');
+  assert.ok(await page.$eval('#tabs', el => !el.classList.contains('away')), 'tab bar stays on the section home');
+  await shot(page, '11-wonders-home');
+  await page.fill('#wq', 'غيث');
+  await page.waitForSelector('#wFound .w-row');
+  await page.fill('#wq', '');
+  await page.click('#wonders .w-cat');
+  await page.waitForSelector('#wonders .w-list .w-row');
+  assert.ok(await page.$$eval('#wonders .w-row', l => l.length) >= 9, 'the category lists its entries');
+  await shot(page, '12-wonders-category');
+  await page.click('#wonders .w-row');
+  await page.waitForSelector('#wReveal');
+  assert.ok(await page.isHidden('#wAnswer'), 'the explanation waits for the reader');
+  assert.ok(await page.$$eval('#wBody .w-verse mark', l => l.length) >= 1, 'the word in question is highlighted');
+  await shot(page, '13-wonders-entry');
+  await page.click('#wReveal');
+  await page.waitForSelector('#wAnswer:not([hidden]) .w-prose p');
+  assert.ok((await page.textContent('#wAnswer .w-src')).length > 10, 'the source is shown');
+  assert.ok((await page.textContent('#wAnswer .w-draft')).includes('مسودة'), 'marked as a draft');
+  await page.evaluate(() => document.getElementById('wAnswer').scrollIntoView());
+  await shot(page, '14-wonders-answer');
+  await page.click('#wSave');
+  await page.goto(base + '#wonders/saved');
+  await page.waitForSelector('#wonders .w-row');
+  assert.strictEqual(await page.$$eval('#wonders .w-row', l => l.length), 1, 'the saved entry is listed');
+  assert.strictEqual(await page.$$eval('#wonders .w-row.seen', l => l.length), 1, 'and marked as read');
+  await page.goto(base + '#wonders/quiz');
+  await page.waitForSelector('#gOpts button');
+  await shot(page, '15-wonders-quiz');
+  for (let i = 0; i < 7; i++) {
+    await page.click('#gOpts button');
+    await page.waitForSelector('#gOpts button.ok');
+    await page.click('#gNext');
+  }
+  await page.waitForSelector('.w-score');
+  await shot(page, '16-wonders-result');
+  // every entry opens, with its verses and text
+  const bad = await page.evaluate(async () => {
+    const d = await (await fetch('wonders.json')).json();
+    return WONDERS.items.filter(x => { const f = d.items[x.id]; return !f || !f.v.length || !f.v.every(v => v.pg >= 1 && v.pg <= 604) || f.html.length < 200 || !f.src; }).map(x => x.id);
+  });
+  assert.deepStrictEqual(bad, [], 'every entry has verses, a page, a text and a source');
+  await page.goto(base + '#wonders/not-there');
+  await page.waitForSelector('#home:not([hidden])');
+
   await page.goto(base);
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.reload();

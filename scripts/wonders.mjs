@@ -251,7 +251,7 @@ export function buildWonders(root, stories = []) {
     cats: cats.map(c => ({ ...c, n: entries.filter(e => e.cat === c.id).length })),
     levels: LEVELS,
     items: entries.map(e => ({
-      id: e.id, cat: e.cat, title: e.title, hook: e.hook, level: e.level, note: e.note || '', src: e.src,
+      id: e.id, cat: e.cat, title: e.title, hook: e.hook, level: e.level, note: e.note ? inline(e.note) : '', src: e.src,
       v: e.v.map(v => ({
         h: verseHtml(v.t), s: v.s, a: v.a, b: v.b,
         ref: `${SURAH_NAMES[v.s]} ${toAr(v.a)}${v.b !== v.a ? '–' + toAr(v.b) : ''}`,
