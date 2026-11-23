@@ -5,6 +5,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { parseStory, renderStory, renderSources } from './story.mjs';
+import { buildWords } from './words.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -65,8 +66,11 @@ function build() {
   const gloss = Object.fromEntries(glossary.map(g => [g.id, { w: g.word, g: g.gloss, s: g.src, q: g.quote, r: g.ref }]));
   console.log(`  glossary: ${glossary.length} words marked in ${new Set(Object.values(glossUsed).flat()).size} stories`);
 
-  const css = rd('src/style.css');
-  const js = rd('src/art.js') + '\n' + rd('src/app.js');
+  // The word explorer (كلمات): its data files are fetched when the tab is first opened.
+  files.push(...buildWords(root, out));
+
+  const css = rd('src/style.css') + rd('src/words.css');
+  const js = rd('src/art.js') + '\n' + rd('src/words.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
   const version = crypto.createHash('sha256').update(css + js + data + glossData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);

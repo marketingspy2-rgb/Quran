@@ -777,12 +777,13 @@ $('onbNext').onclick = () => { const i = slideIdx(); if (i >= 2) finishOnb(); el
 $('onbSkip').onclick = finishOnb;
 
 // ---------- routing ----------
-const VIEWS = ['start', 'home', 'library', 'journey', 'read'];
+const VIEWS = ['start', 'home', 'library', 'journey', 'words', 'read'];
 const scrollMem = { home: 0, library: 0, journey: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
   if (h === 'home' || h === 'library' || h === 'journey') return h;
+  if (h === 'words' || h.startsWith('words/')) return 'words';
   return st.seen ? 'home' : 'start';
 }
 let lastHash = '', wantPin = false;
@@ -805,6 +806,7 @@ function show() {
   if (v === 'home') renderHome();
   if (v === 'library') renderLibrary();
   if (v === 'journey') requestAnimationFrame(renderJourney);
+  if (v === 'words') Words.show(h);
   if (v === 'start') onbUI();
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
@@ -838,6 +840,7 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 
+Words.init({ confetti });
 applySize();
 applyTheme();
 applyGloss();
