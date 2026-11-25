@@ -910,6 +910,7 @@ const SECTIONS = [
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
+  { views: ['extra'], route: h => EXTRA.owns(h) && 'extra', show: (v, h) => { if (v === 'extra') EXTRA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'extra' && EXTRA.deep(h) },
 ].filter(Boolean);
 // The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
 const HUB = [
@@ -918,6 +919,7 @@ const HUB = [
   { h: 'wonders', t: 'عجائب القرآن', s: 'أسرار البلاغة واختيار الكلمة', art: 55 },
   { h: 'words', t: 'كلمات القرآن', s: 'الكلمة وجذرها ووين جات في المصحف', art: 96 },
   { h: 'lataif', t: 'لطائف القرآن', s: 'ليش هالكلمة بالذات؟ معاني تفتح لك الآية', art: 36 },
+  ...EXTRA.hub.map(x => ({ h: x.id, t: x.t, s: x.s, art: x.art })),
 ];
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 $('secGrid').innerHTML = HUB.map(x => `<a class="sec-card" href="#${x.h}"><span class="sec-art">${artSVG(x.art)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`).join('');
