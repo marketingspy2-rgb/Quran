@@ -31,9 +31,9 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await shot(page, '1-welcome');
   await page.click('#onbSkip');
 
-  // Home: starts with الناس
+  // Home: starts with the mushaf's last page (الإخلاص, then الفلق and الناس)
   await page.waitForSelector('#home:not([hidden])');
-  await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الناس');
+  await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الإخلاص');
   assert.ok(await page.$$eval('#shelves .card', l => l.length) > 20, 'shelves are filled');
   await shot(page, '2-home');
 
@@ -46,33 +46,43 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.fill('#q', '');
 
   // Story
-  await page.goto(base + '#an-nas');
+  // The first page in reading order is the mushaf's last: الإخلاص, الفلق and الناس on page 604
+  await page.goto(base + '#al-ikhlas-p604');
   await page.waitForSelector('#rBody p');
-  assert.strictEqual(await page.textContent('#rTitle'), 'الناس');
+  assert.strictEqual(await page.textContent('#rTitle'), 'صفحة ٦٠٤');
+  assert.match(await page.textContent('#rKicker'), /^سورة الإخلاص والفلق والناس/);
   assert.ok(await page.$$eval('#rBody .v', l => l.length) >= 6, 'verses are marked');
   assert.ok(await page.isHidden('#play'), 'no play button without narration');
   await shot(page, '3-story');
   await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
   await page.waitForFunction(() => document.getElementById('after').classList.contains('done'));
   await shot(page, '4-story-end');
-  assert.strictEqual(await page.textContent('#aNextTitle'), 'الفلق');
+  assert.strictEqual(await page.textContent('#aNextTitle'), 'الكافرون: صفحة ٦٠٣');
   await page.click('#aNext');
-  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'الفلق');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٦٠٣');
 
-  // Back home: الناس is done, الفلق is next
+  // Back home: page 604 finished three surahs, الكافرون is next
   await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
-  await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الفلق');
-  assert.match(await page.textContent('#journeyMini'), /خلصت ١ من ١١٤/);
+  await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الكافرون');
+  assert.match(await page.textContent('#journeyMini'), /خلصت ٣ من ١١٤/);
 
-  // Journey shows every surah, الناس done
+  // Journey shows every surah, the three on page 604 done
   await page.goto(base + '#journey');
   await page.waitForSelector('#path .node');
   assert.strictEqual(await page.$$eval('#path .node', l => l.length), 114);
-  assert.strictEqual(await page.$$eval('#path .node.done', l => l.length), 1);
+  assert.strictEqual(await page.$$eval('#path .node.done', l => l.length), 3);
+
+  // A surah inside another surah's page opens that page from the library
+  await page.goto(base + '#library');
+  await page.waitForSelector('#grid .card');
+  await page.fill('#q', 'الفلق');
+  const falaq = await page.$$eval('#grid .card', l => l.filter(a => a.querySelector('.card-name').textContent === 'الفلق').map(a => [a.getAttribute('href'), a.querySelector('.card-sub').textContent]));
+  assert.deepStrictEqual(falaq, [['#al-ikhlas-p604', 'مع المصحف · في صفحة ٦٠٤']], 'الفلق has its own card, opening page 604');
+  await page.fill('#q', '');
 
   // Half-read story resumes where it stopped
-  await page.goto(base + '#al-ikhlas');
+  await page.goto(base + '#al-kafirun-p603');
   await page.waitForSelector('#rBody p');
   await page.evaluate(() => { const h = document.documentElement; scrollTo(0, (h.scrollHeight - h.clientHeight) * 0.5); });
   await page.waitForTimeout(400);
@@ -85,13 +95,11 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   const f = await page.evaluate(() => { const h = document.documentElement; return h.scrollTop / (h.scrollHeight - h.clientHeight); });
   assert.ok(f > 0.4 && f < 0.6, 'resumed near the middle, got ' + f);
 
-  // Narrated story: words light up while it plays
-  await page.goto(base + '#ad-duha');
-  await page.waitForSelector('#play:not([hidden])');
-  await page.click('#play');
-  await page.waitForSelector('.w.now', { timeout: 8000 });
-  await shot(page, '5-duha-playing');
-  await page.click('#play');
+  // No story is narrated now: the old narrated الضحى was replaced by page 596 and waits for a new recording.
+  // When a narrated page comes back, restore the play check (words light up while it plays).
+  await page.goto(base + '#al-layl-p596');
+  await page.waitForSelector('#rBody p');
+  assert.ok(await page.isHidden('#play'), 'no play button until الضحى is re-recorded');
 
   // Reading settings: text size and page colour
   await page.click('#aa');
@@ -416,7 +424,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 
   // Dark mode
   await page.emulateMedia({ colorScheme: 'dark' });
-  await page.goto(base + '#al-asr'); await page.waitForSelector('#rBody p');
+  await page.goto(base + '#al-asr-p601'); await page.waitForSelector('#rBody p');
   await shot(page, '6-dark');
 
   // Daily tadabbur: today's verse, the action, the private note, finishing the day, journeys, journal, year map
@@ -502,7 +510,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await lp.goto(locked.url);
   await lp.waitForSelector('form[action="/__login"]');
   assert.strictEqual(await lp.evaluate(() => fetch('api/notes').then(r => r.status)), 401);
-  assert.strictEqual(await lp.evaluate(() => fetch('stories/an-nas.html').then(r => r.status)), 401);
+  assert.strictEqual(await lp.evaluate(() => fetch('stories/al-ikhlas-p604.html').then(r => r.status)), 401);
   await lp.fill('input[name=password]', 'wrong'); await lp.click('button');
   await lp.waitForSelector('.err');
   await lp.fill('input[name=password]', 'test-pass'); await lp.click('button');
