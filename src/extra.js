@@ -117,6 +117,7 @@ UI.akhira = {
       <div class="x-list">${bayn.map(e => card(s, d, e)).join('')}</div>
       <div class="x-scale-head"><span class="jannah" style="${hue(d.group.jannah.h)}">${I.leaf}الجنة</span><span class="nar" style="${hue(d.group.nar.h)}">${I.flame}النار</span></div>
       <div class="x-scale">${topics.map(t => `<div class="x-row">${half(side(t, 'jannah'), 'jannah')}${half(side(t, 'nar'), 'nar')}</div>`).join('')}</div>
+      ${d.ayat ? `<a class="x-ayat-link" href="#${s}/ayat">${I.book}<span><b>كل آيات الجنة والنار</b><small>${AR(d.ayat)} آية بترتيب المصحف</small></span>${I.chev}</a>` : ''}
       ${savedLink(s)}${draftNote}</div>`;
   },
   // At the end of an entry: the same topic on the other side.
@@ -193,6 +194,23 @@ function savedScreen(s, d) {
   const list = st.saved.filter(k => k.startsWith(s + '/')).map(k => d.byId[k.slice(s.length + 1)]).filter(Boolean);
   root.innerHTML = head('محفوظاتك', SEC[s].t, '#' + s) + (list.length ? `<div class="x-list">${list.map(e => card(s, d, e)).join('')}</div>` : '<div class="x-empty"><p>ما حفظت شي للحين.</p></div>');
 }
+// All the verses of a section (بين الجنة والنار): by surah, filtered by side, each linked to the entry that explains it.
+const ayatData = {};
+async function ayatScreen(s, d, side) {
+  const all = await (ayatData[s] ||= fetch(`extra/${s}-ayat.json?v=${VERSION}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete ayatData[s]; throw e; }));
+  if (decodeURIComponent(location.hash.slice(1)) !== `${s}/ayat${side ? '/' + side : ''}`) return;
+  const sides = d.groups.filter(([k]) => all.items.some(v => v.g === k));
+  const list = side ? all.items.filter(v => v.g === side) : all.items;
+  const bySurah = [];
+  for (const v of list) { const last = bySurah[bySurah.length - 1]; if (last && last.s === v.s) last.v.push(v); else bySurah.push({ s: v.s, v: [v] }); }
+  const one = v => { const g = d.group[v.g]; const e = v.e && d.byId[v.e];
+    return `<figure class="x-ayah" style="${hue(g.h)}"><blockquote>${esc(v.t)} <span class="x-ayah-n">${AR(v.a)}</span></blockquote>
+      <figcaption><span class="x-ayah-g">${gIcon(v.g)}${esc(g.t)}</span>${e ? `<a href="#${s}/e/${e.id}">${esc(e.t)}${I.chev}</a>` : ''}</figcaption></figure>`; };
+  root.innerHTML = `${head('كل آيات ' + esc(SEC[s].t), `${AR(list.length)} آية بترتيب المصحف، وتحت كل آية الموضوع اللي يشرحها إذا كتبنا عنها.`, '#' + s)}
+    <div class="x-tabs" role="tablist"><a class="x-tab${side ? '' : ' on'}" href="#${s}/ayat">الكل <small>${AR(all.items.length)}</small></a>${sides.map(([k, t, h]) => `<a class="x-tab${side === k ? ' on' : ''}" href="#${s}/ayat/${k}" style="${hue(h)}">${esc(t)} <small>${AR(all.items.filter(v => v.g === k).length)}</small></a>`).join('')}</div>
+    ${bySurah.map(b => `<h2 class="x-h2 x-ayat-s">سورة ${d.names[b.s - 1]}<small>${AR(b.v.length)}</small></h2>${b.v.map(one).join('')}`).join('')}`;
+  const on = root.querySelector('.x-tab.on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'center' });
+}
 function notFound(s) { root.innerHTML = head('ما لقيناه', 'يمكن الرابط قديم.', '#' + (s || 'sections')); }
 
 // ---------- glue ----------
@@ -209,6 +227,7 @@ async function show(h, c) {
   if (decodeURIComponent(location.hash.slice(1)) !== h) return;
   if (kind === 'e') entryScreen(s, d, id);
   else if (kind === 'saved') savedScreen(s, d);
+  else if (kind === 'ayat' && d.ayat) { try { await ayatScreen(s, d, id); } catch (e) { root.innerHTML = failed(); return; } }
   else {
     root.innerHTML = (UI[s] && UI[s].home ? UI[s].home : defaultHome)(s, d); wireSearch(s, d);
     root.querySelectorAll('.x-chip[data-g]').forEach(a => a.onclick = ev => { ev.preventDefault(); const t = $('xg-' + a.dataset.g); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });

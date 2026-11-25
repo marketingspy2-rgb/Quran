@@ -133,3 +133,26 @@
 .x-chip b{font-family:var(--display);font-weight:700;font-size:14.5px;line-height:1.5;color:var(--text)}
 .x-chip span{font-weight:800;color:var(--x);font-size:15px}
 .x-h2[id]{scroll-margin-top:16px}
+
+/* All the verses of a section (#akhira/ayat) */
+.x-ayat-link{display:flex;align-items:center;gap:14px;margin:22px 0 0;padding:16px 18px;border-radius:var(--r-lg);background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--line);transition:transform .2s}
+.x-ayat-link:active{transform:scale(.985)}
+.x-ayat-link>svg:first-child{flex:0 0 22px;width:22px;height:22px}
+.x-ayat-link span{flex:1;display:flex;flex-direction:column;gap:2px}
+.x-ayat-link small{font-size:13px;color:var(--soft)}
+.x-ayat-link .chev{width:18px;height:18px;color:var(--soft)}
+.x-tabs{position:sticky;top:0;z-index:2;display:flex;gap:8px;overflow-x:auto;margin:4px -16px 6px;padding:10px 16px;background:var(--bg);scrollbar-width:none}
+.x-tabs::-webkit-scrollbar{display:none}
+.x-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:999px;background:var(--surface2);font-weight:700;font-size:14px}
+.x-tab small{font-weight:500;opacity:.75}
+.x-tab.on{background:var(--x,var(--ink));color:var(--surface)}
+.x-ayat-s{display:flex;align-items:baseline;gap:8px;margin-top:26px}
+.x-ayat-s small{font-size:13px;font-weight:500;color:var(--soft)}
+.x-ayah{margin:0 0 10px;padding:16px 18px 12px;border-radius:var(--r-lg);background:var(--x-soft)}
+.x-ayah blockquote{margin:0;font-family:var(--display);font-weight:600;font-size:var(--fs);line-height:2;color:var(--x);text-wrap:pretty}
+.x-ayah-n{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 4px;border-radius:999px;background:var(--surface);font-size:12px;font-weight:700;line-height:1;vertical-align:middle}
+.x-ayah figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin-top:8px;font-size:13px;color:var(--soft)}
+.x-ayah-g{display:inline-flex;align-items:center;gap:5px}
+.x-ayah-g svg{width:15px;height:15px}
+.x-ayah figcaption a{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:var(--x)}
+.x-ayah figcaption a .chev{width:14px;height:14px}
