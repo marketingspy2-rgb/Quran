@@ -103,12 +103,12 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.click('#scrim', { position: { x: 20, y: 20 } });
 
   // Hard words: tap opens the meaning, it closes by X, tapping outside or Esc, and the setting turns it off
-  await page.goto(base + '#al-mutaffifin-1');
+  await page.goto(base + '#ar-rahman-p534');
   await page.waitForSelector('#rBody .g');
   await page.evaluate(() => document.querySelector('#rBody .g').scrollIntoView({ block: 'center' }));
   await page.click('#rBody .g');
   await page.waitForSelector('#gSheet:not([hidden])');
-  assert.strictEqual(await page.textContent('#gWord'), 'أَثِيمٍ');
+  assert.strictEqual(await page.textContent('#gWord'), 'يَطْمِثْهُنَّ');
   assert.match(await page.textContent('#gSrc'), /^السعدي: «/);
   await shot(page, '7-word-meaning');
   await page.click('#gScrim', { position: { x: 20, y: 20 } });
@@ -135,7 +135,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
       return n.data.slice(a, b).trim();
     }
   });
-  await page.goto(base + '#al-mutaffifin-1');
+  await page.goto(base + '#ar-rahman-p534');
   await page.waitForSelector('#rBody p');
   assert.ok(await page.isHidden('#edPill'), 'no editing badge for readers');
   await selectIn(); await page.waitForTimeout(400);
@@ -144,7 +144,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Unlocking: #edit asks for the PIN, a wrong one is refused, the right one opens editing on the same page
   await page.goto(base + '#edit');
   await page.waitForSelector('#pinSheet:not([hidden])');
-  assert.strictEqual(await page.evaluate(() => location.hash), '#al-mutaffifin-1', 'stays on the story');
+  assert.strictEqual(await page.evaluate(() => location.hash), '#ar-rahman-p534', 'stays on the story');
   await page.fill('#pinIn', '000000'); await page.click('#pinGo');
   await page.waitForFunction(() => document.getElementById('pinErr').textContent.includes('غلط'));
   await page.fill('#pinIn', PIN); await page.click('#pinGo');
@@ -170,7 +170,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // A different reader (another phone) sees it in the same sheet, with no edit button
   const reader = await browser.newContext({ ...devices['iPhone 13'] });
   const rp = await reader.newPage();
-  await rp.goto(base + '#al-mutaffifin-1');
+  await rp.goto(base + '#ar-rahman-p534');
   await rp.waitForSelector('#rBody .n');
   await rp.evaluate(() => document.querySelector('#rBody .n').scrollIntoView({ block: 'center' }));
   await rp.click('#rBody .n');
@@ -200,7 +200,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.click('#rBody .g:not(.n)');
   await page.click('#gEdit');
   await page.waitForSelector('#edSheet:not([hidden])');
-  assert.strictEqual(await page.textContent('#edQuote'), 'أَثِيمٍ');
+  assert.strictEqual(await page.textContent('#edQuote'), 'يَطْمِثْهُنَّ');
   await page.fill('#edText', 'معنى جديد للكلمة.');
   await page.click('#edSave');
   await page.waitForSelector('#edSheet', { state: 'hidden' });

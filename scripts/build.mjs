@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { parseStory, parsePages, renderStory, renderSources } from './story.mjs';
+import { parseStory, parsePages, renderStory, renderSources, INSIDE_PAGE, SURAH_NAMES, juzOf } from './story.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
 import { buildProphets } from './prophets.mjs';
@@ -24,6 +24,13 @@ export function loadStories() {
   const pdir = path.join(root, 'content/pages');
   const paged = fs.existsSync(pdir) ? fs.readdirSync(pdir).filter(f => f.endsWith('.md')).flatMap(f => parsePages(fs.readFileSync(path.join(pdir, f), 'utf8'), f)) : [];
   const pagedNums = new Set(paged.map(p => p.num));
+  // A surah that sits wholly inside a page opened by another surah is read on that page: list it there.
+  for (const [num, pg] of Object.entries(INSIDE_PAGE)) {
+    const host = paged.find(p => p.pg === pg);
+    if (!host) continue;
+    (host.also = host.also || []).push({ num: +num, name: SURAH_NAMES[num], juz: juzOf(+num) });
+    pagedNums.add(+num);
+  }
   stories = stories.filter(s => !pagedNums.has(s.num)).concat(paged);
   // Reading order chosen for the project: from الناس back to الفاتحة, episodes in order.
   stories.sort((a, b) => b.num - a.num || a.ep - b.ep);
@@ -66,7 +73,7 @@ function build() {
     }
     fs.writeFileSync(path.join(out, 'stories', `${s.slug}.html`), html + '\n' + renderSources(s));
     files.push(`stories/${s.slug}.html`);
-    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, ...(s.pg ? { pg: s.pg, pjuz: s.pjuz } : {}), juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
+    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, ...(s.pg ? { pg: s.pg, pjuz: s.pjuz } : {}), ...(s.also ? { also: s.also } : {}), juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
   }
 
   // Every glossary word must show up somewhere, or its match/surahs are wrong (or the story already explains it).

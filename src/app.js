@@ -18,6 +18,9 @@ for (const s of STORIES) {
   if (!g) SURAHS.push(g = { num: s.num, name: s.name, juz: s.juz, eps: [] });
   g.eps.push(s);
 }
+// A surah read wholly inside a page opened by another surah (الانشقاق on page 589) still gets its own entry, pointing at that page.
+for (const s of STORIES) for (const a of s.also || []) if (!SURAHS.some(g => g.num === a.num)) SURAHS.push({ num: a.num, name: a.name, juz: a.juz, eps: [s], inside: true });
+SURAHS.sort((a, b) => b.num - a.num);
 const epsOf = s => SURAHS.find(g => g.num === s.num).eps;
 // A surah told page by page with the mushaf: each entry is one Madinah mushaf page.
 const epLabel = s => s.pg ? 'صفحة ' + AR(s.pg) : 'الحلقة ' + ORD[s.ep];
@@ -182,7 +185,7 @@ function surahCard(g) {
   else if (n > 1) badge = `<span class="card-badge">${unitsLabel(g, n)}</span>`;
   const frac = n > 1 ? doneN / n : (st.p[target.slug] && st.p[target.slug].max) || 0;
   const bar = doneN < n && frac > 0.03 ? `<span class="card-prog"><i style="width:${Math.round(frac * 100)}%"></i></span>` : '';
-  const sub = n > 1 ? (doneN ? `خلصت ${AR(doneN)} من ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'مع المصحف · ' : ''}${unitsLabel(g, n)} · ${minutes(g.eps.reduce((m, e) => m + e.min, 0))}`) : target.sub;
+  const sub = g.inside ? 'مع المصحف · في صفحة ' + AR(target.pg) : n > 1 ? (doneN ? `خلصت ${AR(doneN)} من ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'مع المصحف · ' : ''}${unitsLabel(g, n)} · ${minutes(g.eps.reduce((m, e) => m + e.min, 0))}`) : target.sub;
   return `<a class="card" href="#${target.slug}"><span class="card-art">${artSVG(g.num)}${badge}<span class="card-name">${g.name}</span>${bar}</span><span class="card-sub">${sub}</span></a>`;
 }
 function renderLibrary() {
@@ -190,7 +193,7 @@ function renderLibrary() {
   const q = normAr($('q').value);
   const fn = FILTERS.find(f => f[0] === filter)[2];
   // One card per surah; a surah shows when any of its episodes passes the filter.
-  const list = SURAHS.filter(g => g.eps.some(fn) && (!q || normAr(g.name).includes(q) || g.eps.some(e => normAr(e.sub).includes(q))));
+  const list = SURAHS.filter(g => g.eps.some(fn) && (!q || normAr(g.name).includes(q) || !g.inside && g.eps.some(e => normAr(e.sub).includes(q))));
   let html = '', lastJ = null;
   for (const g of list) {
     if (g.juz !== lastJ) { if (lastJ !== null) html += '</div>'; html += `<h2 class="grp">${juzLabel(g.juz)}</h2><div class="grid">`; lastJ = g.juz; }
@@ -263,7 +266,7 @@ async function openStory(s) {
   $('coverArt').innerHTML = artSVG(s.num);
   const pg = !!s.pg, lastPg = pg && s === eps[eps.length - 1];
   $('read').classList.toggle('pg', pg);
-  $('rKicker').textContent = pg ? 'سورة ' + s.name + ' · مع المصحف · ' + juzLabel(s.pjuz || s.juz)
+  $('rKicker').textContent = pg ? 'سورة ' + [s.name].concat((s.also || []).map(a => a.name)).join(' و') + ' · مع المصحف · ' + juzLabel(s.pjuz || s.juz)
     : 'سورة ' + s.name + (eps.length > 1 ? ' · الحلقة ' + ORD[s.ep] + ' من ' + AR(eps.length) : '') + ' · ' + juzLabel(s.juz);
   $('rTitle').textContent = pg ? 'صفحة ' + AR(s.pg) : s.name;
   $('topTitle').textContent = pg ? s.name + ' · صفحة ' + AR(s.pg) : s.name;

@@ -92,11 +92,14 @@ test('newer story format: tagline in the title, headings, lists, notes, bold lab
 test('all real stories parse, in reading order from الناس back to الفاتحة', () => {
   const all = loadStories();
   // 291 stories; النمل (5 episodes), الفاتحة (1), البقرة (12), آل عمران (7) and النساء (7) are replaced by their mushaf pages: 9, 1, 48, 27 and 30.
-  assert.strictEqual(all.length, 620);
+  assert.strictEqual(all.length, 618);
   const naml = all.filter(s => s.num === 27);
   assert.deepStrictEqual(naml.map(s => s.pg), [377, 378, 379, 380, 381, 382, 383, 384, 385]);
   assert.deepStrictEqual(naml.map(s => s.ep), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
-  assert.strictEqual(new Set(all.map(s => s.num)).size, 114);
+  // A surah wholly inside a page opened by another surah is listed on that page (الانشقاق on 589).
+  assert.strictEqual(new Set(all.flatMap(s => [s.num, ...(s.also || []).map(a => a.num)])).size, 114);
+  assert.deepStrictEqual(all.find(s => s.pg === 589).also.map(a => a.name), ['الانشقاق']);
+  assert.ok(!all.some(s => s.num === 84), 'the old الانشقاق story is replaced by page 589');
   assert.strictEqual(all[0].name, 'الناس');
   assert.strictEqual(all.at(-2).title, 'البقرة: صفحة ٤٩');
   assert.deepStrictEqual(all.filter(s => s.num === 2).map(s => s.pjuz).filter((j, i, a) => a.indexOf(j) === i), [1, 2, 3]);

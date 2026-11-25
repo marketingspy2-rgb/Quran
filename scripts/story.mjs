@@ -36,6 +36,9 @@ const JUZ_END = [[1, 1], [2, 3], [3, 4], [4, 6], [5, 7], [6, 8], [7, 9], [8, 10]
 // Madinah mushaf: juz 1 is pages 1-21, then every juz is 20 pages (juz 30 runs to 604).
 export const juzOfPage = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
 export const juzOf = num => JUZ_END.find(([last]) => num <= last)[1];
+// Surahs that begin and end inside a mushaf page opened by another surah, with that page (Madinah mushaf).
+// They have no page of their own, so the page that holds them stands for them too.
+export const INSIDE_PAGE = { 84: 589, 88: 592, 90: 594, 93: 596, 94: 596, 96: 597, 99: 599, 101: 600, 102: 600, 104: 601, 105: 601, 107: 602, 108: 602, 110: 603, 111: 603, 113: 604, 114: 604 };
 
 const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 const HARAKAT =/[ً-ْٰٓ]/; // tashkeel, maddah above (طسٓمٓ), dagger alef
@@ -177,7 +180,7 @@ function glossFor(story, glossary) {
   if (!glossary) return map;
   const prose = wordKey(story.paras.flatMap(p => p.items ? p.items.flat() : p.segs).filter(s => s.t === 'text').map(s => s.s).join(''));
   for (const g of glossary) {
-    if (g.surahs && !g.surahs.includes(story.num)) continue;
+    if (g.surahs && !g.surahs.includes(story.num) && !(story.also || []).some(a => g.surahs.includes(a.num))) continue;
     for (const m of g.match) { const k = wordKey(m); if (!prose.includes(stemKey(k))) map.set(k, g.id); }
   }
   return map;
