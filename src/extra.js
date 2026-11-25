@@ -127,6 +127,10 @@ UI.akhira = {
     return `<a class="x-other ${o}" href="#${s}/e/${x.id}" style="${hue(d.group[o].h)}"><span class="x-other-ic">${gIcon(o)}</span><span><span class="x-other-k">وفي المقابل، في ${o === 'nar' ? 'النار' : 'الجنة'}</span><span class="x-other-t">${esc(x.t)}</span></span>${I.chev}</a>`;
   },
 };
+// دعوات القرآن: who said it and when to say it, above the du'a.
+UI.duas = {
+  head: (s, d, e) => `<div class="x-meta"><span><small>مين دعا به</small><b>${esc(e.who)}</b></span><span><small>متى تدعي فيه</small><b>${esc(e.when)}</b></span></div>`,
+};
 // The default home: groups, each a list of cards.
 function defaultHome(s, d) {
   return `${hero(s, d)}${searchBox()}<div id="xMain">${d.groups.map(([k, t, h, line]) => {

@@ -120,3 +120,9 @@
 .x-ak-hero p{margin:0 0 8px;font-size:15.5px;opacity:.92;line-height:1.8}
 .x-ak-k{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px!important;margin:0!important;opacity:1!important}
 .x-ak-k svg{width:17px;height:17px}
+
+/* a pair of short facts above an entry (دعوات: who and when) */
+.x-meta{display:grid;grid-template-columns:1fr;gap:8px;margin:0 0 14px}
+.x-meta>span{display:block;padding:12px 16px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line)}
+.x-meta small{display:block;font-size:12.5px;font-weight:700;color:var(--x)}
+.x-meta b{display:block;font-weight:600;font-size:15.5px;line-height:1.85;margin-top:2px}
