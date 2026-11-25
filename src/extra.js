@@ -145,6 +145,16 @@ UI.names = {
   },
   head: (s, d, e) => `<div class="x-names"><small>${e.names.length > 1 ? 'أسماؤها' : 'اسمها'}</small>${e.names.map((n, i) => `<span class="${i ? '' : 'main'}">${esc(n)}</span>`).join('')}</div>`,
 };
+// آية لموقفك: the home is a picker of feelings (one button each), grouped; the entry opens with all its verses.
+UI.mawqif = {
+  home(s, d) {
+    const used = d.groups.filter(([k]) => d.items.some(e => e.g === k));
+    return `${hero(s, d)}${searchBox()}<div id="xMain"><h2 class="x-h2">${esc(SEC[s].ask)}</h2>
+      ${used.map(([k, t, h]) => `<h3 class="x-h3" style="${hue(h)}">${esc(t)}</h3><div class="x-feels" style="${hue(h)}">${d.items.filter(e => e.g === k).map(e => `<a class="x-feel${isRead(s, e.id) ? ' read' : ''}" href="#${s}/e/${e.id}">${esc(e.feel || e.t)}</a>`).join('')}</div>`).join('')}
+      ${savedLink(s)}${draftNote}</div>`;
+  },
+  head: (s, d, e) => e.feel ? `<p class="x-feel-head">إذا كنت: <b>${esc(e.feel)}</b></p>` : '',
+};
 // شخصيات بلا أسماء: how the Quran calls them, above the story. حيوانات القرآن: the animal's name.
 UI.people = { head: (s, d, e) => e.known ? `<div class="x-meta one"><span><small>كيف ذكره القرآن</small><b>${esc(e.known)}</b></span></div>` : '' };
 UI.animals = { head: (s, d, e) => e.animal ? `<div class="x-meta one"><span><small>الحيوان</small><b>${esc(e.animal)}</b></span></div>` : '' };

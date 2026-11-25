@@ -15,6 +15,8 @@ export const EXTRA = [
       ['khayr', 'الرزق وخير الدنيا', 140, ''], ['ilm', 'العلم وتيسير الأمر', 45, ''], ['nasr', 'الصبر والنصر', 0, ''], ['akhira', 'الآخرة والنجاة', 172, ''], ['shukr', 'الشكر وصلاح العمل', 100, '']] },
   { id: 'names', t: 'ليش سُمّيت السورة كذا؟', s: 'قصة اسم كل سورة من الـ١١٤', art: 2, hue: 28, unit: 'سورة', ask: 'اختر من وين تبدأ',
     groups: [['g1', 'من الفاتحة إلى التوبة', 28, ''], ['g2', 'من يونس إلى الفرقان', 200, ''], ['g3', 'من الشعراء إلى الحجرات', 262, ''], ['g4', 'من ق إلى المرسلات', 160, ''], ['g5', 'من النبأ إلى الناس', 330, '']] },
+  { id: 'mawqif', t: 'آية لموقفك', s: 'وش تحس فيه الحين؟ آيات تكلمك أنت', art: 93, hue: 200, unit: 'موقف', ask: 'وش تحس فيه الحين؟',
+    groups: [['qalb', 'هموم القلب', 215, ''], ['dhanb', 'الذنب والرجوع', 262, ''], ['nas', 'مع الناس', 20, ''], ['dunya', 'الرزق والعمل والقرار', 140, ''], ['bala', 'المرض والفقد والابتلاء', 330, ''], ['farah', 'الفرح والنعمة', 45, '']] },
   { id: 'people', t: 'شخصيات بلا أسماء', s: 'ناس حكى عنهم القرآن وما ذكر أسماءهم', art: 40, hue: 250, unit: 'شخصية',
     groups: [['rijal', 'رجال', 220, ''], ['nisa', 'نساء', 330, ''], ['jamaat', 'جماعات', 40, '']] },
   { id: 'animals', t: 'حيوانات القرآن', s: 'النملة والهدهد والحوت، وش علّمتنا', art: 27, hue: 95, unit: 'حيوان',
@@ -28,7 +30,7 @@ const BOOK = {
   ibnkathir: 'ابن كثير، تفسير القرآن العظيم', baghawi: 'البغوي، معالم التنزيل', qurtubi: 'القرطبي، الجامع لأحكام القرآن', muyassar: 'التفسير الميسر',
 };
 // Fields each section may ship besides the common ones.
-const KEEP = { akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
