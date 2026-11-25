@@ -141,12 +141,56 @@ UI.names = {
   },
   head: (s, d, e) => `<div class="x-names"><small>${e.names.length > 1 ? 'أسماؤها' : 'اسمها'}</small>${e.names.map((n, i) => `<span class="${i ? '' : 'main'}">${esc(n)}</span>`).join('')}</div>`,
 };
+// أماكن القرآن: an offline map with a pin per place (a dashed ring where the place is disputed), region buttons to zoom,
+// and the usual lists below. Each entry opens with a small map around its pin.
+const CERT = { thabit: 'موقعه معروف', taqribi: 'موقعه تقريبي', khilaf: 'مختلف في موقعه' };
+const REGIONS = [['الكل', null], ['مكة وما حولها', [38.4, 41.6, 20, 23.2]], ['الحجاز واليمن', [36, 52, 12, 27]], ['الشام ومصر وسيناء', [28.5, 39.5, 26.5, 34.5]], ['العراق والجزيرة', [38, 50, 28, 38]]];
+const mapXY = (m, lon, lat) => [(lon - m.box.w) * m.k * m.s, (m.box.n - lat) * m.s];
+function mapSVG(m, pins, vb, cls) {
+  return `<svg class="x-map-svg ${cls || ''}" viewBox="${vb.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="خريطة">
+    <rect x="-50" y="-50" width="${m.w + 100}" height="${m.h + 100}" class="x-map-sea"/><path d="${m.land}" class="x-map-land"/><path d="${m.borders}" class="x-map-border"/>
+    ${pins}</svg>`;
+}
+const regionVB = (m, r) => { if (!r) return [0, 0, m.w, m.h]; const [x1, y1] = mapXY(m, r[0], r[3]), [x2, y2] = mapXY(m, r[1], r[2]); return [x1, y1, x2 - x1, y2 - y1]; };
+UI.places = {
+  home(s, d) {
+    const m = d.map; if (!m) return defaultHome(s, d);
+    const pins = d.items.map(e => { const [x, y] = mapXY(m, e.lon, e.lat), g = d.group[e.g];
+      return `<a class="x-pin ${e.cert}" href="#${s}/e/${e.id}" data-id="${e.id}" style="${hue(g.h)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})" aria-label="${esc(e.t)}"><circle class="x-pin-ring" r="9"/><circle class="x-pin-dot" r="4.5"/></a>`; }).join('');
+    const top = `<div class="x-map" id="xMap">${mapSVG(m, pins, regionVB(m, null))}</div><div class="x-map-card" id="xPin" hidden></div>
+      <div class="x-regions">${REGIONS.map(([t], i) => `<button class="x-region${i ? '' : ' on'}" type="button" data-r="${i}">${t}</button>`).join('')}</div>
+      <p class="x-map-key"><span><i class="thabit"></i>موقعه معروف</span><span><i class="taqribi"></i>تقريبي</span><span><i class="khilaf"></i>مختلف فيه</span></p>`;
+    return defaultHome(s, d, top);
+  },
+  wire(s, d) {
+    const m = d.map, box = $('xMap'); if (!m || !box) return;
+    const svg = box.querySelector('svg'), card = $('xPin');
+    // pins keep the same size on screen whatever the zoom: viewBox units per screen pixel, times a base size
+    const size = vb => { const z = vb[2] / (svg.clientWidth || 360) * 1.25; svg.querySelectorAll('.x-pin').forEach(p => { const t = p.getAttribute('transform').replace(/ scale\([^)]*\)/, ''); p.setAttribute('transform', `${t} scale(${z.toFixed(3)})`); }); };
+    let cur = regionVB(m, null), anim = 0;
+    const go = to => { cancelAnimationFrame(anim); const from = cur.slice(), t0 = performance.now(), D = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 450;
+      const step = t => { const k = D ? Math.min(1, (t - t0) / D) : 1, e = 1 - Math.pow(1 - k, 3); cur = from.map((v, i) => v + (to[i] - v) * e); svg.setAttribute('viewBox', cur.join(' ')); size(cur); if (k < 1) anim = requestAnimationFrame(step); };
+      anim = requestAnimationFrame(step); };
+    size(cur);
+    root.querySelectorAll('.x-region').forEach(b => b.onclick = () => { root.querySelectorAll('.x-region').forEach(x => x.classList.toggle('on', x === b)); card.hidden = true; go(regionVB(m, REGIONS[+b.dataset.r][1])); });
+    svg.querySelectorAll('.x-pin').forEach(p => p.onclick = ev => { ev.preventDefault(); const e = d.byId[p.dataset.id], g = d.group[e.g];
+      svg.querySelectorAll('.x-pin.on').forEach(x => x.classList.remove('on')); p.classList.add('on');
+      card.style.cssText = hue(g.h); card.hidden = false;
+      card.innerHTML = `<a href="#${s}/e/${e.id}"><span class="x-map-card-k">${esc(g.t)} · ${CERT[e.cert]}</span><b>${esc(e.t)}</b><small>${esc(e.where)}</small>${I.chev}</a>`; });
+  },
+  head(s, d, e) {
+    const m = d.map; if (!m) return '';
+    const [x, y] = mapXY(m, e.lon, e.lat), w = 160, h = 110;
+    return `<div class="x-place"><div class="x-place-map">${mapSVG(m, `<g class="x-pin ${e.cert} on" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(1.1)"><circle class="x-pin-ring" r="9"/><circle class="x-pin-dot" r="4.5"/></g>`, [x - w / 2, y - h / 2, w, h], 'small')}</div>
+      <div class="x-place-in"><small>${CERT[e.cert]}</small><b>${esc(e.where)}</b></div></div>`;
+  },
+};
 // The default home: groups, each a list of cards.
 // With many groups, a grid of chips on top jumps to each one.
-function defaultHome(s, d) {
+function defaultHome(s, d, top = '') {
   const used = d.groups.filter(([k]) => d.items.some(e => e.g === k));
   const chips = used.length > 3 ? `<h2 class="x-h2">${esc(SEC[s].ask || 'اختر')}</h2><div class="x-chips">${used.map(([k, t, h]) => `<a class="x-chip" href="#${s}" data-g="${k}" style="${hue(h)}"><b>${esc(t)}</b><span>${AR(d.items.filter(e => e.g === k).length)}</span></a>`).join('')}</div>` : '';
-  return `${hero(s, d)}${searchBox()}<div id="xMain">${chips}${used.map(([k, t, h, line]) => {
+  return `${hero(s, d)}${top}${searchBox()}<div id="xMain">${chips}${used.map(([k, t, h, line]) => {
     const list = d.items.filter(e => e.g === k);
     return `<h2 class="x-h2" id="xg-${k}" style="${hue(h)}"><span class="x-h2-ic">${gIcon(k)}</span>${esc(t)}<small>${esc(line || '')}</small></h2><div class="x-list">${list.map(e => card(s, d, e, true)).join('')}</div>`;
   }).join('')}${savedLink(s)}${draftNote}</div>`;
@@ -239,6 +283,7 @@ async function show(h, c) {
   else if (kind === 'ayat' && d.ayat) { try { await ayatScreen(s, d, id); } catch (e) { root.innerHTML = failed(); return; } }
   else {
     root.innerHTML = (UI[s] && UI[s].home ? UI[s].home : defaultHome)(s, d); wireSearch(s, d);
+    if (UI[s] && UI[s].wire) UI[s].wire(s, d);
     root.querySelectorAll('.x-chip[data-g]').forEach(a => a.onclick = ev => { ev.preventDefault(); const t = $('xg-' + a.dataset.g); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   }
   document.title = SEC[s].t;

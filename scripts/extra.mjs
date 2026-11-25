@@ -91,6 +91,9 @@ export function loadExtra(root) {
       ayat = list.length;
     }
     files[sec.id] = { names: NAMES, groups: sec.groups, items: out, ayat };
+    // أماكن القرآن ships its offline base map (made by the writing tools from Natural Earth, see places-map.json "src").
+    const mapFile = path.join(root, 'content/extra', sec.id + '-map.json');
+    if (fs.existsSync(mapFile)) files[sec.id].map = JSON.parse(fs.readFileSync(mapFile, 'utf8'));
     hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, ask: sec.ask, n: out.length });
   }
   return { hub, files };

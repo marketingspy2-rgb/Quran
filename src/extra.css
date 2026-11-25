@@ -169,3 +169,46 @@
 .x-names small{font-size:13px;color:var(--soft);margin-inline-end:2px}
 .x-names span{padding:5px 12px;border-radius:999px;background:var(--x-soft);font-size:14px;font-weight:600;color:var(--x)}
 .x-names span.main{background:var(--x);color:var(--surface)}
+
+/* أماكن القرآن: the map */
+.x-map{position:relative;margin:14px 0 10px;border-radius:var(--r-lg);overflow:hidden;background:var(--map-sea);box-shadow:inset 0 0 0 1px var(--line)}
+#extra{--map-sea:hsl(205 45% 88%);--map-land:hsl(40 40% 93%);--map-border:hsl(38 18% 70%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) #extra{--map-sea:hsl(210 28% 13%);--map-land:hsl(35 8% 22%);--map-border:hsl(35 8% 34%)}}
+:root[data-theme="dark"] #extra{--map-sea:hsl(210 28% 13%);--map-land:hsl(35 8% 22%);--map-border:hsl(35 8% 34%)}
+:root[data-theme="paper"] #extra{--map-sea:hsl(200 25% 82%);--map-land:hsl(40 42% 90%);--map-border:hsl(36 20% 64%)}
+.x-map-svg{display:block;width:100%;aspect-ratio:689/600;touch-action:manipulation}
+.x-map-svg.small{aspect-ratio:16/11}
+#extra .x-map-svg{stroke-linecap:round;stroke-linejoin:round}
+.x-map-sea{fill:var(--map-sea);stroke:none}
+.x-map-land{fill:var(--map-land);stroke:none}
+.x-map-border{fill:none;stroke:var(--map-border);stroke-width:calc(1px * var(--z,1));stroke-dasharray:none}
+#extra .x-map-svg .x-map-border{stroke-width:.8;vector-effect:non-scaling-stroke}
+.x-pin{cursor:pointer}
+.x-pin .x-pin-dot{fill:var(--x);stroke:var(--surface);stroke-width:2}
+.x-pin .x-pin-ring{fill:var(--x);opacity:.18;stroke:none}
+.x-pin.taqribi .x-pin-ring{opacity:.3}
+.x-pin.khilaf .x-pin-ring{fill:none;opacity:1;stroke:var(--x);stroke-width:1.6;stroke-dasharray:3 2.5}
+.x-pin.on .x-pin-ring{opacity:.45;r:12}
+.x-pin.khilaf.on .x-pin-ring{opacity:1}
+.x-map-card{margin:0 0 10px;animation:x-up .25s ease-out}
+@keyframes x-up{from{opacity:0;transform:translateY(6px)}}
+.x-map-card a{display:flex;flex-direction:column;gap:2px;position:relative;padding:12px 16px 12px 40px;border-radius:var(--r-md);background:var(--x-soft);box-shadow:inset 0 0 0 1.5px var(--x-mid)}
+.x-map-card-k{font-size:12px;font-weight:700;color:var(--x)}
+.x-map-card b{font-size:16px}
+.x-map-card small{font-size:13px;color:var(--soft)}
+.x-map-card .chev{position:absolute;left:14px;top:50%;width:18px;height:18px;margin-top:-9px;color:var(--soft)}
+.x-regions{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}
+.x-regions::-webkit-scrollbar{display:none}
+.x-region{flex:0 0 auto;height:36px;padding:0 14px;border:0;border-radius:999px;background:var(--surface2);color:var(--text);font:inherit;font-weight:700;font-size:13.5px;cursor:pointer}
+.x-region.on{background:var(--text);color:var(--bg)}
+.x-map-key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 16px;font-size:12.5px;color:var(--soft)}
+.x-map-key span{display:inline-flex;align-items:center;gap:6px}
+.x-map-key i{width:12px;height:12px;border-radius:50%;background:var(--soft)}
+.x-map-key i.taqribi{opacity:.55}
+.x-map-key i.khilaf{background:none;box-shadow:inset 0 0 0 1.5px var(--soft);border:1px dashed var(--soft)}
+.x-place{display:flex;align-items:stretch;gap:0;margin:0 0 18px;border-radius:var(--r-lg);overflow:hidden;background:var(--x-soft)}
+.x-place-map{flex:0 0 44%;background:var(--map-sea)}
+.x-place-map .x-map-svg{height:100%}
+.x-place-in{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:14px 16px}
+.x-place-in small{font-size:12.5px;font-weight:700;color:var(--x)}
+.x-place-in b{font-size:15px;line-height:1.6}
