@@ -325,7 +325,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   }
 
   // No horizontal scroll at phone width
-  for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth']) {
+  for (const h of ['#home', '#an-naba-p583', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth']) {
     await page.goto(base + h); await page.waitForTimeout(300);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
   }
@@ -386,7 +386,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.reload();
   await page.waitForFunction(() => navigator.serviceWorker.controller);
   await ctx.setOffline(true);
-  await page.goto(base + '#an-naziat-1');
+  await page.goto(base + '#an-naziat-p584');
   await page.waitForSelector('#rBody p');
   await ctx.setOffline(false);
 
