@@ -56,7 +56,11 @@ const I = {
   scale: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M4 7h16"/><path d="M6.5 7L4 13a3 3 0 005 0zM17.5 7L15 13a3 3 0 005 0z"/></svg>',
   spark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/></svg>',
 };
-const GI = { jannah: I.leaf, nar: I.flame, bayn: I.scale };
+const person = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/></svg>';
+const people = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19.5c.6-3.4 2.8-5 5.5-5s4.9 1.6 5.5 5M14.5 14.6c.6-.2 1.3-.3 2-.3 2.4 0 4 1.4 4.5 4.2"/></svg>';
+const pin = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>';
+const paw = '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.5" ry="3.6"/><circle cx="6" cy="10.5" r="1.8"/><circle cx="9.5" cy="6.5" r="1.8"/><circle cx="14.5" cy="6.5" r="1.8"/><circle cx="18" cy="10.5" r="1.8"/></svg>';
+const GI = { jannah: I.leaf, nar: I.flame, bayn: I.scale, rijal: person, nisa: person, jamaat: people, qisas: paw, amthal: I.spark, ayat: I.leaf, haram: pin, arab: pin, sham: pin, ghayb: pin };
 const gIcon = g => GI[g] || I.spark;
 
 // ---------- pieces ----------
