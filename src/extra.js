@@ -141,6 +141,9 @@ UI.names = {
   },
   head: (s, d, e) => `<div class="x-names"><small>${e.names.length > 1 ? 'أسماؤها' : 'اسمها'}</small>${e.names.map((n, i) => `<span class="${i ? '' : 'main'}">${esc(n)}</span>`).join('')}</div>`,
 };
+// شخصيات بلا أسماء: how the Quran calls them, above the story. حيوانات القرآن: the animal's name.
+UI.people = { head: (s, d, e) => e.known ? `<div class="x-meta one"><span><small>كيف ذكره القرآن</small><b>${esc(e.known)}</b></span></div>` : '' };
+UI.animals = { head: (s, d, e) => e.animal ? `<div class="x-meta one"><span><small>الحيوان</small><b>${esc(e.animal)}</b></span></div>` : '' };
 // أماكن القرآن: an offline map with a pin per place (a dashed ring where the place is disputed), region buttons to zoom,
 // and the usual lists below. Each entry opens with a small map around its pin.
 const CERT = { thabit: 'موقعه معروف', taqribi: 'موقعه تقريبي', khilaf: 'مختلف في موقعه' };
