@@ -132,6 +132,15 @@ UI.akhira = {
 UI.duas = {
   head: (s, d, e) => `<div class="x-meta"><span><small>مين دعا به</small><b>${esc(e.who)}</b></span><span><small>متى تدعي فيه</small><b>${esc(e.when)}</b></span></div>`,
 };
+// ليش سُمّيت السورة كذا: every surah as a tile in mushaf order, its names above the entry.
+UI.names = {
+  home(s, d) {
+    const tile = e => `<a class="x-sura${isRead(s, e.id) ? ' read' : ''}" href="#${s}/e/${e.id}"><span class="x-sura-n">${AR(e.s)}</span><b>${esc(e.names[0])}</b>${e.names.length === 2 ? '<small>لها اسمين</small>' : e.names.length > 2 ? `<small>${AR(e.names.length)} ${e.names.length > 10 ? 'اسم' : 'أسماء'}</small>` : ''}</a>`;
+    const used = d.groups.filter(([k]) => d.items.some(e => e.g === k));
+    return `${hero(s, d)}${searchBox()}<div id="xMain">${used.map(([k, t, h]) => `<h2 class="x-h2" style="${hue(h)}">${esc(t)}</h2><div class="x-suras" style="${hue(h)}">${d.items.filter(e => e.g === k).map(tile).join('')}</div>`).join('')}${savedLink(s)}${draftNote}</div>`;
+  },
+  head: (s, d, e) => `<div class="x-names"><small>${e.names.length > 1 ? 'أسماؤها' : 'اسمها'}</small>${e.names.map((n, i) => `<span class="${i ? '' : 'main'}">${esc(n)}</span>`).join('')}</div>`,
+};
 // The default home: groups, each a list of cards.
 // With many groups, a grid of chips on top jumps to each one.
 function defaultHome(s, d) {

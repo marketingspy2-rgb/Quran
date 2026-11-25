@@ -156,3 +156,16 @@
 .x-ayah-g svg{width:15px;height:15px}
 .x-ayah figcaption a{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:var(--x)}
 .x-ayah figcaption a .chev{width:14px;height:14px}
+
+/* ليش سُمّيت السورة كذا */
+.x-suras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.x-sura{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:78px;padding:10px 12px;border-radius:var(--r-md);background:var(--x-soft);transition:transform .2s}
+.x-sura:active{transform:scale(.97)}
+.x-sura-n{font-size:12px;font-weight:700;color:var(--x);opacity:.8}
+.x-sura b{font-size:16px;line-height:1.35;color:var(--text)}
+.x-sura small{font-size:11.5px;color:var(--soft)}
+.x-sura.read::after{content:"";position:absolute;top:10px;left:10px;width:8px;height:8px;border-radius:50%;background:var(--x)}
+.x-names{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 18px}
+.x-names small{font-size:13px;color:var(--soft);margin-inline-end:2px}
+.x-names span{padding:5px 12px;border-radius:999px;background:var(--x-soft);font-size:14px;font-weight:600;color:var(--x)}
+.x-names span.main{background:var(--x);color:var(--surface)}
