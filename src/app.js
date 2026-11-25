@@ -923,7 +923,7 @@ const HUB = [
 ];
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 // The hub in four shelves; a section a shelf doesn't name (a new one) lands on the last shelf.
-const SHELVES = [
+const SEC_SHELVES = [
   ['تدبّر وعِش مع الآية', ['tadabbur', 'mawqif', 'lataif', 'wonders']],
   ['قصص وشخصيات', ['prophets', 'people', 'animals', 'places']],
   ['موضوعات من القرآن', ['akhira', 'duas', 'names']],
@@ -932,7 +932,7 @@ const SHELVES = [
 {
   const byH = Object.fromEntries(HUB.map(x => [x.h, x])), used = new Set();
   const card = (x, big) => `<a class="sec-card${big ? '' : ' small'}" href="#${x.h}"><span class="sec-art">${artSVG(x.art)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`;
-  const shelves = SHELVES.map(([t, hs]) => [t, hs.filter(h => byH[h]).map(h => (used.add(h), byH[h]))]);
+  const shelves = SEC_SHELVES.map(([t, hs]) => [t, hs.filter(h => byH[h]).map(h => (used.add(h), byH[h]))]);
   const rest = HUB.filter(x => !used.has(x.h)); if (rest.length) shelves[shelves.length - 1][1].push(...rest);
   $('secGrid').innerHTML = shelves.filter(([, l]) => l.length).map(([t, l]) => `<h2 class="sec-shelf">${t}</h2><div class="sec-row">${l.map((x, i) => card(x, i === 0)).join('')}</div>`).join('');
 }
