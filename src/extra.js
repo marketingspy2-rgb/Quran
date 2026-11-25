@@ -190,10 +190,12 @@ UI.places = {
       anim = requestAnimationFrame(step); };
     size(cur);
     root.querySelectorAll('.x-region').forEach(b => b.onclick = () => { root.querySelectorAll('.x-region').forEach(x => x.classList.toggle('on', x === b)); card.hidden = true; go(regionVB(m, REGIONS[+b.dataset.r][1])); });
-    svg.querySelectorAll('.x-pin').forEach(p => p.onclick = ev => { ev.preventDefault(); const e = d.byId[p.dataset.id], g = d.group[e.g];
-      svg.querySelectorAll('.x-pin.on').forEach(x => x.classList.remove('on')); p.classList.add('on');
-      card.style.cssText = hue(g.h); card.hidden = false;
-      card.innerHTML = `<a href="#${s}/e/${e.id}"><span class="x-map-card-k">${esc(g.t)} · ${CERT[e.cert]}</span><b>${esc(e.t)}</b><small>${esc(e.where)}</small>${I.chev}</a>`; });
+    // Pins closer than a fingertip on screen (the Kaaba, the Maqam and the Haram) open together as a short list.
+    const one = e => { const g = d.group[e.g]; return `<a href="#${s}/e/${e.id}" style="${hue(g.h)}"><span class="x-map-card-k">${esc(g.t)} · ${CERT[e.cert]}</span><b>${esc(e.t)}</b><small>${esc(e.where)}</small>${I.chev}</a>`; };
+    svg.querySelectorAll('.x-pin').forEach(p => p.onclick = ev => { ev.preventDefault();
+      const r0 = p.getBoundingClientRect(), near = [...svg.querySelectorAll('.x-pin')].filter(q => { const r = q.getBoundingClientRect(); return Math.hypot(r.x - r0.x, r.y - r0.y) < 16; });
+      svg.querySelectorAll('.x-pin.on').forEach(x => x.classList.remove('on')); near.forEach(q => q.classList.add('on'));
+      card.hidden = false; card.innerHTML = near.map(q => one(d.byId[q.dataset.id])).join(''); });
   },
   head(s, d, e) {
     const m = d.map; if (!m) return '';

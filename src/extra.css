@@ -190,7 +190,7 @@
 .x-pin.khilaf .x-pin-ring{fill:none;opacity:1;stroke:var(--x);stroke-width:1.6;stroke-dasharray:3 2.5}
 .x-pin.on .x-pin-ring{opacity:.45;r:12}
 .x-pin.khilaf.on .x-pin-ring{opacity:1}
-.x-map-card{margin:0 0 10px;animation:x-up .25s ease-out}
+.x-map-card{display:grid;gap:8px;margin:0 0 10px;animation:x-up .25s ease-out}
 @keyframes x-up{from{opacity:0;transform:translateY(6px)}}
 .x-map-card a{display:flex;flex-direction:column;gap:2px;position:relative;padding:12px 16px 12px 40px;border-radius:var(--r-md);background:var(--x-soft);box-shadow:inset 0 0 0 1.5px var(--x-mid)}
 .x-map-card-k{font-size:12px;font-weight:700;color:var(--x)}
