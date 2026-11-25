@@ -467,7 +467,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
   await page.click('#ltHome');
   await page.waitForSelector('#lataif .lt-today');
-  assert.strictEqual(await page.$$eval('#lataif .lt-type', l => l.length), 8, 'eight kinds of notes');
+  assert.ok(await page.$$eval('#lataif .lt-type', l => l.length) >= 8, 'at least the eight first kinds of notes');
   await shot(page, '20-lataif');
   await page.click('#lataif .lt-type');
   await page.waitForSelector('#lataif .lt-item');

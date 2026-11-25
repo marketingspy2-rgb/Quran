@@ -73,6 +73,16 @@ const I = {
   sabab: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>',
   nahw: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 14.5l5-5M8 11l-2 2a3.5 3.5 0 005 5l2-2M16 13l2-2a3.5 3.5 0 00-5-5l-2 2"/></svg>',
   hadhf: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="10" rx="2.5" stroke-dasharray="3 2.6"/><path d="M10 12h4"/></svg>',
+  amthal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V10M12 10c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6zM12 13c0-3-2.2-5-5-5 0 3 2.2 5 5 5z"/></svg>',
+  asila: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9a3 3 0 115 2.2c-1.2.8-2 1.5-2 2.8"/><circle cx="12" cy="17.5" r=".6"/><circle cx="12" cy="12" r="9"/></svg>',
+  nida: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l6 4V6L7 10z"/><path d="M16.5 9a4 4 0 010 6M19 6.5a7.5 7.5 0 010 11"/></svg>',
+  ifrad: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="15" cy="8" r="2.2"/><circle cx="19" cy="14" r="2.2"/><circle cx="14" cy="16.5" r="2.2"/></svg>',
+  iltifat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18V10a4 4 0 014-4h10M15 2.5L19 6l-4 3.5"/></svg>',
+  arqam: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L7 20M17 4l-2 16M4.5 9h15M4 15h15"/></svg>',
+  hawass: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  hiwar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h11v7h-6l-3.5 3v-3h-1.5z"/><path d="M14.5 9.5h6v7H19v3l-3.5-3h-4v-4"/></svg>',
+  qasam: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>',
+  taswir: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 16l5-5 4 4 2.5-2.5 5.5 5.5"/><circle cx="15.5" cy="9" r="1.5"/></svg>',
   siyaq: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="2.2"/><circle cx="18" cy="7" r="2.2"/><path d="M8 16c5-1 3-8 8-9"/></svg>',
 };
 const tIcon = k => I[k] || I.spark;
@@ -132,7 +142,7 @@ function homeScreen() {
         ${saved.length ? `<a class="lt-saved-link" href="#lataif/saved">${I.save}${AR(saved.length)}</a>` : ''}
       </div>
       <h2 class="lt-h2">اختر من وين تبدأ</h2>
-      <div class="lt-types">${D.types.map(t => `<a class="lt-type" href="#lataif/t/${t.k}" style="--h:${t.h}">
+      <div class="lt-types">${D.types.filter(t => INDEX.some(x => x.t === t.k)).map(t => `<a class="lt-type" href="#lataif/t/${t.k}" style="--h:${t.h}">
         <span class="lt-type-ic">${tIcon(t.k)}</span><span class="lt-type-t">${t.t}</span><span class="lt-type-d">${t.d}</span><span class="lt-type-n">${AR(INDEX.filter(x => x.t === t.k).length)}</span></a>`).join('')}</div>
       <h2 class="lt-h2">امشِ مع المصحف</h2>
       <div class="lt-ways">
