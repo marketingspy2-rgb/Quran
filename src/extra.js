@@ -283,18 +283,91 @@ async function ayatScreen(s, d, side) {
 }
 function notFound(s) { root.innerHTML = head('ما لقيناه', 'يمكن الرابط قديم.', '#' + (s || 'sections')); }
 
+// ---------- اختبار المفردات الصعبة: a quiz over a bank of words ----------
+// #<s> home (start a round, review misses, browse by surah), #<s>/play[/miss] a round of ten, #<s>/e/<id> one word's card.
+const QN = 10;
+const gh = () => (st.gh ||= {}); // id -> 1 (got it right last time) or 0 (missed it)
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const markWord = (e, cls = 'x-gw') => esc(e.q).replace(esc(e.w), `<mark class="${cls}">${esc(e.w)}</mark>`);
+const ghSrc = e => `<details class="x-src"><summary>${I.book}<span>من وين أخذناه؟ <b>${[...new Set(e.src.map(x => x.n.split('،')[0]))].map(esc).join('، و')}</b></span></summary>${e.src.map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}</details>`;
+function quizHome(s, d) {
+  const g = gh(), known = d.items.filter(e => g[e.id] === 1).length, miss = d.items.filter(e => g[e.id] === 0).length;
+  const bySurah = []; for (const e of d.items) { const b = bySurah[bySurah.length - 1]; if (b && b.s === e.s) b.v.push(e); else bySurah.push({ s: e.s, v: [e] }); }
+  root.innerHTML = `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${known ? `عرفت ${AR(known)} من ${AR(d.items.length)}` : `${AR(d.items.length)} كلمة`}</span>`)}
+    <div class="x-qhome"><a class="btn primary x-qgo" href="#${s}/play">${known || miss ? 'جولة جديدة' : 'يلا نبدأ'}: ${AR(QN)} كلمات</a>
+      ${miss ? `<a class="btn ghost x-qgo" href="#${s}/play/miss">راجع اللي غلطت فيها (${AR(miss)})</a>` : ''}
+      <p class="x-sub">يطلع لك جزء من آية فيه كلمة ملوّنة، واختر معناها. بعد كل جواب نشرح لك الكلمة من كتب التفسير.</p></div>
+    ${searchBox()}<div id="xMain"><h2 class="x-h2">${I.book}كل الكلمات سورة سورة</h2>
+    ${bySurah.map(b => `<h3 class="x-h3">سورة ${d.names[b.s - 1]}</h3><div class="x-words">${b.v.map(e => `<a class="x-word${g[e.id] === 1 ? ' ok' : g[e.id] === 0 ? ' no' : ''}" href="#${s}/e/${e.id}">${esc(e.w)}</a>`).join('')}</div>`).join('')}
+    ${draftNote}</div>`;
+  const qi = $('xQ'); qi.oninput = () => { const w = fold(qi.value.trim()); $('xMain').hidden = !!w;
+    const hits = w ? d.items.filter(e => fold(e.w + ' ' + e.r + ' ' + e.q).includes(w)) : [];
+    $('xRes').innerHTML = !w ? '' : hits.length ? `<div class="x-words">${hits.map(e => `<a class="x-word" href="#${s}/e/${e.id}">${esc(e.w)}</a>`).join('')}</div>` : '<div class="x-empty"><p>ما لقينا هالكلمة. جرّب كلمة ثانية.</p></div>'; };
+}
+let G = null;
+function quizPlay(s, d, miss) {
+  const g = gh();
+  let pool = miss ? d.items.filter(e => g[e.id] === 0) : d.items.filter(e => g[e.id] !== 1);
+  if (pool.length < QN && !miss) pool = pool.concat(shuffle(d.items.filter(e => g[e.id] === 1)).slice(0, QN - pool.length));
+  if (!pool.length) { location.hash = '#' + s; return; }
+  G = { s, qs: shuffle(pool).slice(0, QN).map(e => ({ e, opts: shuffle([e.r, ...e.x]) })), i: 0, score: 0, miss };
+  quizQ(d);
+}
+function quizQ(d) {
+  const { s } = G, Q = G.qs[G.i], e = Q.e;
+  root.innerHTML = `<div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a><span class="x-qcount">${AR(G.i + 1)} من ${AR(G.qs.length)}</span></div>
+    <div class="x-qbar">${G.qs.map((x, i) => `<i class="${i < G.i ? (x.ok ? 'ok' : 'no') : i === G.i ? 'on' : ''}"></i>`).join('')}</div>
+    <figure class="x-qverse"><blockquote>${markWord(e)}</blockquote><figcaption>سورة ${d.names[e.s - 1]} · ${ayahLabel(e.a)}</figcaption></figure>
+    <h2 class="x-qask">وش معنى «${esc(e.w)}»؟</h2>
+    <div class="x-opts">${Q.opts.map((o, k) => `<button class="x-opt" type="button" data-k="${k}">${esc(o)}</button>`).join('')}</div>
+    <div id="xFb"></div>`;
+  root.querySelectorAll('.x-opt').forEach(b => b.onclick = () => {
+    if (Q.done) return; Q.done = true;
+    const pick = Q.opts[+b.dataset.k], ok = pick === e.r; Q.ok = ok; if (ok) G.score++;
+    gh()[e.id] = ok ? 1 : 0; save();
+    root.querySelectorAll('.x-opt').forEach(x => { x.disabled = true; const o = Q.opts[+x.dataset.k]; if (o === e.r) x.classList.add('ok'); else if (x === b) x.classList.add('no'); });
+    const last = G.i === G.qs.length - 1;
+    $('xFb').innerHTML = `<div class="x-fb ${ok ? 'ok' : 'no'}"><p class="x-fb-k">${ok ? 'صح، ما شاء الله' : 'لا، المعنى الصحيح:'}</p><p class="x-fb-r">«${esc(e.w)}»: ${esc(e.r)}</p><p>${prose(e.d)}</p>${ghSrc(e)}</div>
+      <button class="btn primary x-qnext" type="button" id="xNext">${last ? 'شوف نتيجتك' : 'الكلمة اللي بعدها'}</button>`;
+    $('xNext').onclick = () => { if (last) quizEnd(d); else { G.i++; quizQ(d); scrollTo(0, 0); } };
+    $('xFb').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+}
+function quizEnd(d) {
+  const { s, score } = G, n = G.qs.length, missed = G.qs.filter(x => !x.ok).map(x => x.e);
+  const line = score === n ? 'كاملة! ما شاء الله عليك' : score >= n * 0.7 ? 'ممتاز، قريب من الكمال' : score >= n * 0.4 ? 'بداية حلوة، وكل جولة تثبّت كلمات أكثر' : 'عادي، هذي كلمات صعبة فعلًا. راجعها وارجع لها';
+  root.innerHTML = `<div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a></div>
+    <div class="x-qend"><p class="x-qend-n">${AR(score)}<span>/${AR(n)}</span></p><h2>${line}</h2></div>
+    ${missed.length ? `<h3 class="x-h3">راجع هالكلمات</h3><div class="x-words">${missed.map(e => `<a class="x-word no" href="#${s}/e/${e.id}">${esc(e.w)}</a>`).join('')}</div>` : ''}
+    <div class="x-qhome"><a class="btn primary x-qgo" href="#${s}/play" id="xAgain">جولة ثانية</a><a class="btn ghost x-qgo" href="#${s}">رجوع للكلمات</a></div>`;
+  if (score === n) ctx.confetti(['#7B61FF', '#FFB547', '#2EC4B6', '#E4572E']);
+  $('xAgain').onclick = ev => { ev.preventDefault(); quizPlay(s, d, false); };
+}
+function quizCard(s, d, id) {
+  const e = d.byId[id]; if (!e) return notFound(s);
+  const k = d.items.indexOf(e), next = d.items[k + 1], prev = d.items[k - 1], g = gh();
+  root.innerHTML = `<article class="x-entry"><div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a></div>
+    <a class="x-kind" href="#${s}">${I.book}${esc(SEC[s].t)}</a>
+    <h1 class="x-title x-gword">${esc(e.w)}</h1><p class="x-lead">${esc(e.r)}</p>
+    <figure class="x-qverse"><blockquote>${markWord(e)}</blockquote><figcaption>سورة ${d.names[e.s - 1]} · ${ayahLabel(e.a)}</figcaption></figure>
+    <div class="x-body"><p>${prose(e.d)}</p></div>${ghSrc(e)}
+    ${g[e.id] === 0 ? '<p class="x-note">غلطت فيها آخر مرة، وبتطلع لك في المراجعة.</p>' : ''}
+    <div class="x-after"><div class="x-pager">${prev ? `<a class="btn ghost small" href="#${s}/e/${prev.id}">${I.back}اللي قبلها</a>` : '<span></span>'}${next ? `<a class="btn ghost small" href="#${s}/e/${next.id}">اللي بعدها${I.next}</a>` : ''}</div></div></article>`;
+}
+
 // ---------- glue ----------
 const owns = h => !!SEC[h.split('/')[0]];
 const deep = h => h.split('/').length > 1;
 async function show(h, c) {
   ctx = Object.assign(ctx, c || {});
-  root = $('extra');
+  root = $('extra'); root.style.setProperty('--h', SEC[h.split('/')[0]].hue);
   const [s, kind, id] = h.split('/');
   if (kind !== 'e') from[s] = '#' + h;
   root.innerHTML = loading();
   let d;
   try { d = await load(s); } catch (e) { root.innerHTML = failed(); return; }
   if (decodeURIComponent(location.hash.slice(1)) !== h) return;
+  if (d.quiz) { if (kind === 'play') quizPlay(s, d, id === 'miss'); else if (kind === 'e') quizCard(s, d, id); else quizHome(s, d); document.title = SEC[s].t; return; }
   if (kind === 'e') entryScreen(s, d, id);
   else if (kind === 'saved') savedScreen(s, d);
   else if (kind === 'ayat' && d.ayat) { try { await ayatScreen(s, d, id); } catch (e) { root.innerHTML = failed(); return; } }

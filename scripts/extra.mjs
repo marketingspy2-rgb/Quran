@@ -17,6 +17,7 @@ export const EXTRA = [
     groups: [['g1', 'من الفاتحة إلى التوبة', 28, ''], ['g2', 'من يونس إلى الفرقان', 200, ''], ['g3', 'من الشعراء إلى الحجرات', 262, ''], ['g4', 'من ق إلى المرسلات', 160, ''], ['g5', 'من النبأ إلى الناس', 330, '']] },
   { id: 'mawqif', t: 'آية لموقفك', s: 'وش تحس فيه الحين؟ آيات تكلمك أنت', art: 93, hue: 200, unit: 'موقف', ask: 'وش تحس فيه الحين؟',
     groups: [['qalb', 'هموم القلب', 215, ''], ['dhanb', 'الذنب والرجوع', 262, ''], ['nas', 'مع الناس', 20, ''], ['dunya', 'الرزق والعمل والقرار', 140, ''], ['bala', 'المرض والفقد والابتلاء', 330, ''], ['farah', 'الفرح والنعمة', 45, '']] },
+  { id: 'gharib', kind: 'quiz', t: 'اختبار المفردات الصعبة', s: 'كلمات تقرأها كل يوم، تعرف معناها؟', art: 100, hue: 262, unit: 'كلمة', groups: [] },
   { id: 'people', t: 'شخصيات بلا أسماء', s: 'ناس حكى عنهم القرآن وما ذكر أسماءهم', art: 40, hue: 250, unit: 'شخصية',
     groups: [['rijal', 'رجال', 220, ''], ['nisa', 'نساء', 330, ''], ['jamaat', 'جماعات', 40, '']] },
   { id: 'animals', t: 'حيوانات القرآن', s: 'النملة والهدهد والحوت، وش علّمتنا', art: 27, hue: 95, unit: 'حيوان',
@@ -61,6 +62,21 @@ export function loadExtra(root) {
     const err = m => { throw new Error(`content/extra/${sec.id}.json: ${m}`); };
     const items = JSON.parse(fs.readFileSync(file, 'utf8'));
     const ids = new Set(), groups = new Set(sec.groups.map(g => g[0]));
+    if (sec.kind === 'quiz') { // اختبار المفردات الصعبة: a bank of words, each with its verse, the right meaning and three wrong ones
+      const bank = items.map(e => {
+        if (!/^[a-z0-9-]+$/.test(e.id || '') || ids.has(e.id)) err(`bad or duplicate id ${e.id}`); ids.add(e.id);
+        const r = parseRef(e.ref); if (!r || r.a !== r.b || !q[r.s] || !q[r.s][r.a - 1]) err(`${e.id}: bad ref ${e.ref}`);
+        const quote = String(e.quote).normalize('NFC'), w = String(e.w).normalize('NFC');
+        if (!q[r.s][r.a - 1].includes(quote)) err(`${e.id}: quote is not exact text of ${e.ref}`);
+        if (!quote.includes(w)) err(`${e.id}: the word is not in its quote`);
+        if (!e.right || !Array.isArray(e.wrong) || e.wrong.length !== 3 || !e.note) err(`${e.id}: needs right, three wrong and a note`);
+        if (!Array.isArray(e.src) || !e.src.length || e.src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: every word needs a source with a quote`);
+        return { id: e.id, s: r.s, a: r.a, w, q: quote, r: e.right, x: e.wrong, d: e.note, l: e.level || 1, src: e.src.map(s => ({ n: BOOK[s.b], q: s.q })) };
+      });
+      files[sec.id] = { names: NAMES, groups: [], items: bank, quiz: true };
+      hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, kind: 'quiz', n: bank.length });
+      continue;
+    }
     const out = items.map(e => {
       if (!/^[a-z0-9-]+$/.test(e.id || '') || ids.has(e.id)) err(`bad or duplicate id ${e.id}`); ids.add(e.id);
       if (!groups.has(e.group)) err(`${e.id}: unknown group ${e.group}`);
