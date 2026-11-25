@@ -62,11 +62,11 @@ const gIcon = g => GI[g] || I.spark;
 // ---------- pieces ----------
 let root, ctx = { confetti: () => {}, toast: () => {} };
 const hue = h => `--h:${h}`;
-function card(s, d, e) {
+function card(s, d, e, noKind) {
   const g = d.group[e.g];
   return `<a class="x-item${isRead(s, e.id) ? ' read' : ''}" href="#${s}/e/${e.id}" style="${hue(g.h)}">
     <span class="x-item-ic">${gIcon(e.g)}</span>
-    <span class="x-item-in"><span class="x-item-k">${esc(g.t)}</span><span class="x-item-t">${esc(e.t)}</span>${e.h ? `<span class="x-item-h">${esc(e.h)}</span>` : ''}</span>
+    <span class="x-item-in">${noKind ? '' : `<span class="x-item-k">${esc(g.t)}</span>`}<span class="x-item-t">${esc(e.t)}</span>${e.h ? `<span class="x-item-h">${esc(e.h)}</span>` : ''}</span>
     ${isSaved(s, e.id) ? `<span class="x-item-saved" aria-label="محفوظ">${I.save}</span>` : ''}</a>`;
 }
 const head = (title, sub, back) => `<div class="x-top"><a class="round" href="${back}" aria-label="رجوع">${I.back}</a></div>
@@ -81,7 +81,7 @@ function hero(s, d) {
   return `<div class="x-hero" style="${hue(S.hue)}">${artSVG(S.art)}<span class="x-hero-shade"></span>
     <div class="x-hero-in"><a class="round" href="#sections" aria-label="الأقسام">${I.back}</a>
       <h1>${esc(S.t)}</h1><p>${esc(S.s)}</p>
-      <span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} موضوع`}</span></div></div>`;
+      <span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} ${S.unit || 'موضوع'}`}</span></div></div>`;
 }
 const searchBox = () => `<label class="x-search">${I.search}<input id="xQ" type="search" placeholder="دوّر: كلمة أو آية أو فكرة" autocomplete="off" enterkeyhint="search"></label><div id="xRes"></div>`;
 function wireSearch(s, d) {
@@ -132,10 +132,13 @@ UI.duas = {
   head: (s, d, e) => `<div class="x-meta"><span><small>مين دعا به</small><b>${esc(e.who)}</b></span><span><small>متى تدعي فيه</small><b>${esc(e.when)}</b></span></div>`,
 };
 // The default home: groups, each a list of cards.
+// With many groups, a grid of chips on top jumps to each one.
 function defaultHome(s, d) {
-  return `${hero(s, d)}${searchBox()}<div id="xMain">${d.groups.map(([k, t, h, line]) => {
-    const list = d.items.filter(e => e.g === k); if (!list.length) return '';
-    return `<h2 class="x-h2" style="${hue(h)}"><span class="x-h2-ic">${gIcon(k)}</span>${esc(t)}<small>${esc(line || '')}</small></h2><div class="x-list">${list.map(e => card(s, d, e)).join('')}</div>`;
+  const used = d.groups.filter(([k]) => d.items.some(e => e.g === k));
+  const chips = used.length > 3 ? `<h2 class="x-h2">${esc(SEC[s].ask || 'اختر')}</h2><div class="x-chips">${used.map(([k, t, h]) => `<a class="x-chip" href="#${s}" data-g="${k}" style="${hue(h)}"><b>${esc(t)}</b><span>${AR(d.items.filter(e => e.g === k).length)}</span></a>`).join('')}</div>` : '';
+  return `${hero(s, d)}${searchBox()}<div id="xMain">${chips}${used.map(([k, t, h, line]) => {
+    const list = d.items.filter(e => e.g === k);
+    return `<h2 class="x-h2" id="xg-${k}" style="${hue(h)}"><span class="x-h2-ic">${gIcon(k)}</span>${esc(t)}<small>${esc(line || '')}</small></h2><div class="x-list">${list.map(e => card(s, d, e, true)).join('')}</div>`;
   }).join('')}${savedLink(s)}${draftNote}</div>`;
 }
 
@@ -206,7 +209,10 @@ async function show(h, c) {
   if (decodeURIComponent(location.hash.slice(1)) !== h) return;
   if (kind === 'e') entryScreen(s, d, id);
   else if (kind === 'saved') savedScreen(s, d);
-  else { root.innerHTML = (UI[s] && UI[s].home ? UI[s].home : defaultHome)(s, d); wireSearch(s, d); }
+  else {
+    root.innerHTML = (UI[s] && UI[s].home ? UI[s].home : defaultHome)(s, d); wireSearch(s, d);
+    root.querySelectorAll('.x-chip[data-g]').forEach(a => a.onclick = ev => { ev.preventDefault(); const t = $('xg-' + a.dataset.g); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  }
   document.title = SEC[s].t;
 }
 return { owns, deep, show, hub: HUB };
