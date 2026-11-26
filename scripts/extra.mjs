@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { NAMES } from './lataif.mjs';
+import { ULUM, ULUM_SHELVES, KEEP3, HURUF, checkUlum } from './ulum.mjs';
 
 // What the hub and each section's home show. groups: [key, title, hue, line].
 export const EXTRA = [
@@ -24,14 +25,20 @@ export const EXTRA = [
     groups: [['qisas', 'في القصص', 30, ''], ['amthal', 'في الأمثال', 262, ''], ['ayat', 'من آيات الله ونعمه', 140, '']] },
   { id: 'places', t: 'أماكن القرآن', s: 'من مكة إلى مدين وسبأ، على الخريطة', art: 34, hue: 190, unit: 'مكان',
     groups: [['haram', 'مكة وما حولها', 28, ''], ['arab', 'جزيرة العرب والعراق', 40, ''], ['sham', 'الشام ومصر وسيناء', 200, ''], ['ghayb', 'مواضع مختلف فيها', 262, '']] },
+  // علوم القرآن: one card on the sections page opens the #ulum hub (no file of its own), then the fifteen sciences.
+  { id: 'ulum', kind: 'hub', t: 'علوم القرآن', s: 'كيف نزل القرآن، وكيف وصلنا، وكيف نقرأه ونفهمه', art: 96, hue: 262, groups: [] },
+  ...ULUM,
 ];
 const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
   biqai: 'البقاعي، نظم الدرر', alusi: 'الآلوسي، روح المعاني', bahr: 'أبو حيان، البحر المحيط', saadi: 'السعدي، تيسير الكريم الرحمن',
   ibnkathir: 'ابن كثير، تفسير القرآن العظيم', baghawi: 'البغوي، معالم التنزيل', qurtubi: 'القرطبي، الجامع لأحكام القرآن', muyassar: 'التفسير الميسر',
+  tabari: 'الطبري، جامع البيان', mukhtasar: 'المختصر في التفسير', adwa: 'الشنقيطي، أضواء البيان', uthaymeen: 'ابن عثيمين، تفسير القرآن الكريم',
+  shawkani: 'الشوكاني، فتح القدير', mathoor: 'موسوعة التفسير المأثور', nashr: 'ابن الجزري، النشر في القراءات العشر', qiraat: 'الموسوعة القرآنية، القراءات',
 };
+const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم' };
 // Fields each section may ship besides the common ones.
-const KEEP = { mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { ...KEEP3, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
@@ -57,6 +64,7 @@ export function loadExtra(root) {
   const all = Object.values(q).flat().join(' \n ');
   const hub = [], files = {};
   for (const sec of EXTRA) {
+    if (sec.kind === 'hub') { hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, kind: 'hub', n: 0 }); continue; }
     const file = path.join(root, 'content/extra', sec.id + '.json');
     if (!fs.existsSync(file)) continue;
     const err = m => { throw new Error(`content/extra/${sec.id}.json: ${m}`); };
@@ -88,9 +96,18 @@ export function loadExtra(root) {
         return { s: r.s, a: r.a === r.b ? String(r.a) : `${r.a}-${r.b}`, q: v.quote };
       });
       for (const m of (e.body + ' ' + e.title).matchAll(/«([^»]*)»/g)) if (TASH.test(m[1]) && !all.includes(m[1].trim().normalize('NFC'))) err(`${e.id}: «${m[1].slice(0, 30)}» has tashkeel but is not mushaf text`);
-      if (!Array.isArray(e.src) || !e.src.length || e.src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: every entry needs a source with a quote`);
-      const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: e.src.map(s => ({ n: BOOK[s.b], q: s.q })) };
+      const src = e.src || [], hd = e.h || [];
+      if (!Array.isArray(src) || src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: a source without a known book or a quote`);
+      if (hd.some(h => !HADITH[h.b] || !h.q || !h.k)) err(`${e.id}: a hadith needs its book (bukhari or muslim), its كتاب and its words`);
+      if (!src.length && !hd.length) err(`${e.id}: every entry needs a source with a quote`);
+      const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: src.map(s => ({ n: BOOK[s.b], q: s.q })) };
+      if (hd.length) x.hd = hd.map(h => ({ n: HADITH[h.b], k: h.k, q: h.q }));
       for (const k of KEEP[sec.id] || []) if (e[k] !== undefined) x[k] = e[k];
+      if (sec.ulum) {
+        Object.assign(x, checkUlum(sec.id, e, q, err));
+        if (x.faces) x.faces.forEach(f => { if (f.src) f.src = { n: BOOK[f.src.b] || err(`${e.id}: unknown book in faces`), q: f.src.q }; });
+        for (const t of [...(x.do || []), ...(x.qr || []).map(r => r.m), ...(x.faces || []).map(f => f.d)]) if (/[A-Za-z]/.test(t)) err(`${e.id}: Latin letters in reader text`);
+      }
       return x; // e.flag (for the reviewer) is left out on purpose
     });
     // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
@@ -109,10 +126,22 @@ export function loadExtra(root) {
       ayat = list.length;
     }
     files[sec.id] = { names: NAMES, groups: sec.groups, items: out, ayat };
+    // المكي والمدني and رحلة النزول draw all 114 surahs (Meccan or Medinan, and the common revelation order);
+    // الحروف المقطعة its 29 openings; مناهج المفسرين its «عدسات» (one verse through several books).
+    if (sec.id === 'makki' || sec.id === 'nuzul') files[sec.id].meta = JSON.parse(fs.readFileSync(path.join(root, 'data/surah-meta.json'), 'utf8'));
+    if (sec.id === 'huruf') files[sec.id].huruf = HURUF;
+    const lensFile = path.join(root, 'content/extra', sec.id + '-lens.json');
+    if (fs.existsSync(lensFile)) files[sec.id].lens = JSON.parse(fs.readFileSync(lensFile, 'utf8')).map(l => {
+      const r = parseRef(l.ref); if (!r || !q[r.s].slice(r.a - 1, r.b).join(' ').includes(String(l.quote).normalize('NFC'))) err(`lens: bad verse ${l.ref}`);
+      return { s: r.s, a: r.a === r.b ? String(r.a) : `${r.a}-${r.b}`, q: l.quote, note: l.note, items: l.items.map(i => ({ n: BOOK[i.b] || err(`lens: unknown book ${i.b}`), b: i.b, q: i.q, say: i.say })) };
+    });
     // أماكن القرآن ships its offline base map (made by the writing tools from Natural Earth, see places-map.json "src").
     const mapFile = path.join(root, 'content/extra', sec.id + '-map.json');
     if (fs.existsSync(mapFile)) files[sec.id].map = JSON.parse(fs.readFileSync(mapFile, 'utf8'));
-    hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, ask: sec.ask, n: out.length });
+    hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, ask: sec.ask, n: out.length, ...(sec.ulum ? { ulum: 1 } : {}), ...(sec.kind ? { kind: sec.kind } : {}) });
   }
+  // The #ulum hub shows only the sciences that have content.
+  const u = hub.find(x => x.id === 'ulum');
+  if (u) { u.shelves = ULUM_SHELVES.map(([t, line, ids]) => [t, line, ids.filter(id => hub.some(x => x.id === id))]).filter(s => s[2].length); u.n = u.shelves.reduce((n, s) => n + s[2].length, 0); if (!u.n) hub.splice(hub.indexOf(u), 1); }
   return { hub, files };
 }
