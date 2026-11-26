@@ -463,8 +463,11 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#home');
   await page.waitForSelector('#ltHome .lt-home-t');
   await page.goto(base + '#sections'); await page.waitForSelector('#sections a[href="#lataif"]');
-  const hubNew = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).length;
-  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 5 + hubNew, 'the five first sections plus every new one on the hub');
+  const ulumIds = [...fs.readFileSync(path.join(__dirname, '..', 'scripts', 'ulum.mjs'), 'utf8').matchAll(/\{ id: '([a-z]+)', t:/g)].map(m => m[1]);
+  const newFiles = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).map(f => f.slice(0, -5));
+  const ulumHave = newFiles.filter(x => ulumIds.includes(x));
+  const hubNew = newFiles.length - ulumHave.length + (ulumHave.length ? 1 : 0);
+  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 5 + hubNew, 'the five first sections plus every new one on the hub (the sciences of the Quran as one card)');
   assert.ok(await page.$$eval('#secGrid .sec-shelf', l => l.length) >= 3, 'the hub is split into shelves');
   await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
   await page.click('#ltHome');
@@ -504,6 +507,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     // the first visible link (on the map, pins open a card instead of the entry)
     const link = page.locator(`#extra a[href^="#${s}/e/"]:not(.x-pin)`).first();
     await link.waitFor(); await link.click();
+    await page.waitForSelector('#extra .x-entry');
+    if (await page.$('#uReveal')) await page.click('#uReveal');
     await page.waitForSelector('#extra .x-body p').catch(e => { throw new Error(s + ' at ' + page.url() + ': ' + e.message); });
     assert.ok((await page.$$eval('#extra .x-src-q', l => l.length)) >= 1, s + ': source quotes shown');
   }
@@ -521,6 +526,38 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.strictEqual(await page.$$eval('#extra .x-opt', l => l.length), 4, 'four choices per word');
     await page.click('#extra .x-opt'); await page.waitForSelector('#extra .x-fb .x-src');
     await shot(page, '32-gharib-quiz');
+  }
+
+  // علوم القرآن: the hub of the sciences and the interactive pieces
+  if (ulumHave.length) {
+    await page.goto(base + '#sections'); await page.click('#secGrid a[href="#ulum"]');
+    await page.waitForSelector('#extra .u-tile');
+    assert.strictEqual(await page.$$eval('#extra .u-tile', l => l.length), ulumHave.length, 'one tile per science with content');
+    await shot(page, '40-ulum-hub');
+    const first = async s => { await page.goto(base + '#' + s); const l = page.locator(`#extra a[href^="#${s}/e/"]`).first(); await l.waitFor(); await l.click(); };
+    if (ulumHave.includes('asbab')) {
+      await first('asbab'); await page.waitForSelector('#extra .x-entry .u-scene');
+      assert.ok(!(await page.isVisible('#extra .x-body p')), 'the story waits until you ask what came down');
+      await page.click('#uReveal'); await page.waitForSelector('#extra .x-body p');
+    }
+    if (ulumHave.includes('mutashabih')) {
+      await page.goto(base + '#mutashabih/play'); await page.waitForSelector('#extra .u-ask');
+      await page.click('#extra .x-opt'); await page.waitForSelector('#extra .x-fb .u-pair');
+      await shot(page, '41-mutashabih-quiz');
+    }
+    if (ulumHave.includes('makki')) { await page.goto(base + '#makki'); await page.waitForSelector('#extra .u-mosaic'); assert.strictEqual(await page.$$eval('#extra .u-mosaic a, #extra .u-mosaic button', l => l.length), 114); }
+    if (ulumHave.includes('qiraat')) {
+      await page.goto(base + '#qiraat'); const l = page.locator('#extra a[href^="#qiraat/e/"]').nth(5); await l.waitFor(); await l.click();
+      if (await page.$('#extra .u-qr-seg')) { await page.click('#extra .u-qr-seg button[data-k="1"]'); await page.waitForSelector('#extra .u-qr-seg button[data-k="1"][aria-selected="true"]'); await shot(page, '42-qiraat'); }
+    }
+    if (ulumHave.includes('waqf')) {
+      await page.goto(base + '#waqf'); const l = page.locator('#extra a[href^="#waqf/e/"]').nth(4); await l.waitFor(); await l.click();
+      if (await page.$('#extra .u-stop')) { await page.click('#extra .u-stop'); await page.waitForSelector('#extra .u-stop.on'); await shot(page, '43-waqf'); }
+    }
+    if (ulumHave.includes('wujuh')) {
+      await page.goto(base + '#wujuh'); const l = page.locator('#extra a[href^="#wujuh/e/"]').nth(3); await l.waitFor(); await l.click();
+      if (await page.$('#extra .u-petal')) { await page.click('#extra .u-petal'); await page.waitForSelector('#extra .u-petal.on'); }
+    }
   }
 
   // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
