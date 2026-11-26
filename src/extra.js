@@ -83,7 +83,7 @@ function hero(s, d) {
   const S = SEC[s];
   const read = d.items.filter(e => isRead(s, e.id)).length;
   return `<div class="x-hero" style="${hue(S.hue)}">${artSVG(S.art)}<span class="x-hero-shade"></span>
-    <div class="x-hero-in"><a class="round" href="#sections" aria-label="الأقسام">${I.back}</a>
+    <div class="x-hero-in"><a class="round" href="${S.ulum ? '#ulum' : '#sections'}" aria-label="${S.ulum ? 'علوم القرآن' : 'الأقسام'}">${I.back}</a>
       <h1>${esc(S.t)}</h1><p>${esc(S.s)}</p>
       <span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} ${S.unit || 'موضوع'}`}</span></div></div>`;
 }
@@ -236,11 +236,14 @@ function entryScreen(s, d, id) {
     <h1 class="x-title">${prose(e.t)}</h1>
     ${e.h ? `<p class="x-lead">${esc(e.h)}</p>` : ''}
     ${U.head ? U.head(s, d, e) : ''}
-    ${versesBlock(d, e)}
+    ${U.verses ? U.verses(s, d, e) : versesBlock(d, e)}
+    ${U.mid ? U.mid(s, d, e) : ''}
+    ${e.hd && U.hdFirst ? hadithBlock(e) : ''}
     <div class="x-body">${paras(e.b)}</div>
+    ${e.hd && !U.hdFirst ? hadithBlock(e) : ''}
     ${U.after ? U.after(s, d, e) : ''}
-    <details class="x-src"><summary>${I.book}<span>من وين أخذناه؟ <b>${[...new Set(e.src.map(x => x.n.split('،')[0]))].map(esc).join('، و')}</b></span></summary>
-      ${e.src.map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}
+    <details class="x-src"><summary>${I.book}<span>من وين أخذناه؟ <b>${[...new Set([...(e.hd || []), ...e.src].map(x => x.n.split('،')[0]))].map(esc).join('، و')}</b></span></summary>
+      ${(e.hd || []).map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>`).join('')}${e.src.map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}
       <p class="x-src-note">هذا نص كلامهم كما هو في الكتاب، وفوق شرحناه بكلامنا. المحتوى مسودة وما راجعه مختص شرعي للحين.</p></details>
     <div class="x-after">
       ${next ? `<a class="x-next" href="#${s}/e/${next.id}"><span class="x-next-k">اللي بعده في «${esc(g.t)}»</span><span class="x-next-t">${esc(next.t)}</span>${I.chev}</a>` : ''}
@@ -251,6 +254,7 @@ function entryScreen(s, d, id) {
     const n = d.items.filter(x => isRead(s, x.id)).length;
     if (n === d.items.length) setTimeout(() => { ctx.toast(`خلّصت «${SEC[s].t}» كله، ما شاء الله`); ctx.confetti(['#E4572E', '#FFB547', '#2EC4B6', '#5B8DEF']); }, 900);
   }
+  if (U.wireEntry) U.wireEntry(s, d, e);
   $('xSave').onclick = () => {
     const on = !isSaved(s, id), kk = key(s, id);
     st.saved = on ? [kk, ...st.saved] : st.saved.filter(x => x !== kk); save();
@@ -262,6 +266,8 @@ function entryScreen(s, d, id) {
     try { if (navigator.share) await navigator.share({ title: e.t, text }); else { await navigator.clipboard.writeText(text); ctx.toast('نسخناه، الصقه وين ما تبي'); } } catch (err) {}
   };
 }
+// A hadith from the two Sahihs, as its own quiet card under the story.
+const hadithBlock = e => e.hd.map(x => `<figure class="x-hadith"><span class="x-hadith-k">${I.book}في ${esc(x.n)} · ${esc(x.k)}</span><blockquote>«${esc(x.q)}»</blockquote></figure>`).join('');
 function savedScreen(s, d) {
   const list = st.saved.filter(k => k.startsWith(s + '/')).map(k => d.byId[k.slice(s.length + 1)]).filter(Boolean);
   root.innerHTML = head('محفوظاتك', SEC[s].t, '#' + s) + (list.length ? `<div class="x-list">${list.map(e => card(s, d, e)).join('')}</div>` : '<div class="x-empty"><p>ما حفظت شي للحين.</p></div>');
@@ -365,10 +371,12 @@ async function show(h, c) {
   root = $('extra'); root.style.setProperty('--h', SEC[h.split('/')[0]].hue);
   const [s, kind, id] = h.split('/');
   if (kind !== 'e') from[s] = '#' + h;
+  if (SEC[s].kind === 'hub') { root.innerHTML = UI[s].home(s); if (UI[s].wire) UI[s].wire(s); document.title = SEC[s].t; return; }
   root.innerHTML = loading();
   let d;
   try { d = await load(s); } catch (e) { root.innerHTML = failed(); return; }
   if (decodeURIComponent(location.hash.slice(1)) !== h) return;
+  if (UI[s] && UI[s].route && UI[s].route(s, d, kind, id)) { document.title = SEC[s].t; return; }
   if (d.quiz) { if (kind === 'play') quizPlay(s, d, id === 'miss'); else if (kind === 'e') quizCard(s, d, id); else quizHome(s, d); document.title = SEC[s].t; return; }
   if (kind === 'e') entryScreen(s, d, id);
   else if (kind === 'saved') savedScreen(s, d);
@@ -380,5 +388,7 @@ async function show(h, c) {
   }
   document.title = SEC[s].t;
 }
-return { owns, deep, show, hub: HUB };
+// src/ulum.js adds its sections' homes and pieces to UI, using these helpers.
+const kit = { $, AR, esc, prose, paras, fold, I, hue, card, head, hero, searchBox, wireSearch, savedLink, defaultHome, versesBlock, ayahLabel, draftNote, notFound, entryScreen, isRead, isSaved, st, save, SEC, HUB, root: () => root, ctx: () => ctx };
+return { owns, deep, show, hub: HUB, UI, kit };
 })();

@@ -919,12 +919,13 @@ const HUB = [
   { h: 'wonders', t: 'عجائب القرآن', s: 'أسرار البلاغة واختيار الكلمة', art: 55 },
   { h: 'words', t: 'كلمات القرآن', s: 'الكلمة وجذرها ووين جات في المصحف', art: 96 },
   { h: 'lataif', t: 'لطائف القرآن', s: 'ليش هالكلمة بالذات؟ معاني تفتح لك الآية', art: 36 },
-  ...EXTRA.hub.map(x => ({ h: x.id, t: x.t, s: x.s, art: x.art })),
+  ...EXTRA.hub.filter(x => !x.ulum).map(x => ({ h: x.id, t: x.t, s: x.s, art: x.art })),
 ];
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 // The hub in four shelves; a section a shelf doesn't name (a new one) lands on the last shelf.
 const SEC_SHELVES = [
   ['تدبّر وعِش مع الآية', ['tadabbur', 'mawqif', 'lataif', 'wonders']],
+  ['علوم القرآن', ['ulum']],
   ['قصص وشخصيات', ['prophets', 'people', 'animals', 'places']],
   ['موضوعات من القرآن', ['akhira', 'duas', 'names']],
   ['العب وتعلّم', ['words', 'gharib']],
