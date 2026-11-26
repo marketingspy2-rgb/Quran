@@ -1,0 +1,118 @@
+// The second wave of sections (بين الجنة والنار، دعوات القرآن، ...): one content file each in content/extra/<id>.json,
+// made and checked by the writing tools in the project files (sections2/). This script checks what the app needs
+// (every verse quote is exact mushaf text, every entry has a source) and writes one data file per section.
+// Reviewer flags stay in the content files and are never shipped.
+import fs from 'node:fs';
+import path from 'node:path';
+import { NAMES } from './lataif.mjs';
+
+// What the hub and each section's home show. groups: [key, title, hue, line].
+export const EXTRA = [
+  { id: 'akhira', t: 'بين الجنة والنار', s: 'كل ما وصف القرآن من الجنة والنار', art: 56, hue: 160,
+    groups: [['bayn', 'بين الرجاء والخوف', 38, 'ابدأ من هنا'], ['jannah', 'الجنة', 158, 'دار الرجاء'], ['nar', 'النار', 12, 'دار الخوف']] },
+  { id: 'duas', t: 'دعوات القرآن', s: 'كل دعاء في القرآن، قصته ومتى تدعي فيه', art: 21, hue: 215, unit: 'دعاء', ask: 'وش تحتاج الحين؟',
+    groups: [['tawba', 'التوبة والمغفرة', 200, ''], ['thabat', 'الهداية والثبات', 262, ''], ['karb', 'الضيق والكرب', 20, ''], ['usra', 'الأهل والذرية', 330, ''],
+      ['khayr', 'الرزق وخير الدنيا', 140, ''], ['ilm', 'العلم وتيسير الأمر', 45, ''], ['nasr', 'الصبر والنصر', 0, ''], ['akhira', 'الآخرة والنجاة', 172, ''], ['shukr', 'الشكر وصلاح العمل', 100, '']] },
+  { id: 'names', t: 'ليش سُمّيت السورة كذا؟', s: 'قصة اسم كل سورة من الـ١١٤', art: 2, hue: 28, unit: 'سورة', ask: 'اختر من وين تبدأ',
+    groups: [['g1', 'من الفاتحة إلى التوبة', 28, ''], ['g2', 'من يونس إلى الفرقان', 200, ''], ['g3', 'من الشعراء إلى الحجرات', 262, ''], ['g4', 'من ق إلى المرسلات', 160, ''], ['g5', 'من النبأ إلى الناس', 330, '']] },
+  { id: 'mawqif', t: 'آية لموقفك', s: 'وش تحس فيه الحين؟ آيات تكلمك أنت', art: 93, hue: 200, unit: 'موقف', ask: 'وش تحس فيه الحين؟',
+    groups: [['qalb', 'هموم القلب', 215, ''], ['dhanb', 'الذنب والرجوع', 262, ''], ['nas', 'مع الناس', 20, ''], ['dunya', 'الرزق والعمل والقرار', 140, ''], ['bala', 'المرض والفقد والابتلاء', 330, ''], ['farah', 'الفرح والنعمة', 45, '']] },
+  { id: 'gharib', kind: 'quiz', t: 'اختبار المفردات الصعبة', s: 'كلمات تقرأها كل يوم، تعرف معناها؟', art: 100, hue: 262, unit: 'كلمة', groups: [] },
+  { id: 'people', t: 'شخصيات بلا أسماء', s: 'ناس حكى عنهم القرآن وما ذكر أسماءهم', art: 40, hue: 250, unit: 'شخصية',
+    groups: [['rijal', 'رجال', 220, ''], ['nisa', 'نساء', 330, ''], ['jamaat', 'جماعات', 40, '']] },
+  { id: 'animals', t: 'حيوانات القرآن', s: 'النملة والهدهد والحوت، وش علّمتنا', art: 27, hue: 95, unit: 'حيوان',
+    groups: [['qisas', 'في القصص', 30, ''], ['amthal', 'في الأمثال', 262, ''], ['ayat', 'من آيات الله ونعمه', 140, '']] },
+  { id: 'places', t: 'أماكن القرآن', s: 'من مكة إلى مدين وسبأ، على الخريطة', art: 34, hue: 190, unit: 'مكان',
+    groups: [['haram', 'مكة وما حولها', 28, ''], ['arab', 'جزيرة العرب والعراق', 40, ''], ['sham', 'الشام ومصر وسيناء', 200, ''], ['ghayb', 'مواضع مختلف فيها', 262, '']] },
+];
+const BOOK = {
+  tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
+  biqai: 'البقاعي، نظم الدرر', alusi: 'الآلوسي، روح المعاني', bahr: 'أبو حيان، البحر المحيط', saadi: 'السعدي، تيسير الكريم الرحمن',
+  ibnkathir: 'ابن كثير، تفسير القرآن العظيم', baghawi: 'البغوي، معالم التنزيل', qurtubi: 'القرطبي، الجامع لأحكام القرآن', muyassar: 'التفسير الميسر',
+};
+// Fields each section may ship besides the common ones.
+const KEEP = { mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+
+// Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
+let Q;
+function quran(root) {
+  if (Q) return Q;
+  const raw = JSON.parse(fs.readFileSync(path.join(root, 'data/quran-simple.json'), 'utf8'));
+  Q = {};
+  for (const s in raw) Q[s] = raw[s].map((t, i) => {
+    if (i === 0 && s !== '1' && t.startsWith('بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ')) t = t.split(' ').slice(4).join(' ');
+    return t.replace(/[ۖ-ۜ۞۩۝]/g, '').replace(/\s+/g, ' ').trim().normalize('NFC');
+  });
+  return Q;
+}
+export function parseRef(r) {
+  const m = /^(\d{1,3}):(\d{1,3})(?:-(\d{1,3}))?$/.exec(String(r || ''));
+  return m ? { s: +m[1], a: +m[2], b: m[3] ? +m[3] : +m[2] } : null;
+}
+const TASH = /[ً-ْٰ]/;
+
+// Returns { hub: [...], files: { id: data } } and throws on anything malformed.
+export function loadExtra(root) {
+  const q = quran(root);
+  const all = Object.values(q).flat().join(' \n ');
+  const hub = [], files = {};
+  for (const sec of EXTRA) {
+    const file = path.join(root, 'content/extra', sec.id + '.json');
+    if (!fs.existsSync(file)) continue;
+    const err = m => { throw new Error(`content/extra/${sec.id}.json: ${m}`); };
+    const items = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const ids = new Set(), groups = new Set(sec.groups.map(g => g[0]));
+    if (sec.kind === 'quiz') { // اختبار المفردات الصعبة: a bank of words, each with its verse, the right meaning and three wrong ones
+      const bank = items.map(e => {
+        if (!/^[a-z0-9-]+$/.test(e.id || '') || ids.has(e.id)) err(`bad or duplicate id ${e.id}`); ids.add(e.id);
+        const r = parseRef(e.ref); if (!r || r.a !== r.b || !q[r.s] || !q[r.s][r.a - 1]) err(`${e.id}: bad ref ${e.ref}`);
+        const quote = String(e.quote).normalize('NFC'), w = String(e.w).normalize('NFC');
+        if (!q[r.s][r.a - 1].includes(quote)) err(`${e.id}: quote is not exact text of ${e.ref}`);
+        if (!quote.includes(w)) err(`${e.id}: the word is not in its quote`);
+        if (!e.right || !Array.isArray(e.wrong) || e.wrong.length !== 3 || !e.note) err(`${e.id}: needs right, three wrong and a note`);
+        if (!Array.isArray(e.src) || !e.src.length || e.src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: every word needs a source with a quote`);
+        return { id: e.id, s: r.s, a: r.a, w, q: quote, r: e.right, x: e.wrong, d: e.note, l: e.level || 1, src: e.src.map(s => ({ n: BOOK[s.b], q: s.q })) };
+      });
+      files[sec.id] = { names: NAMES, groups: [], items: bank, quiz: true };
+      hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, kind: 'quiz', n: bank.length });
+      continue;
+    }
+    const out = items.map(e => {
+      if (!/^[a-z0-9-]+$/.test(e.id || '') || ids.has(e.id)) err(`bad or duplicate id ${e.id}`); ids.add(e.id);
+      if (!groups.has(e.group)) err(`${e.id}: unknown group ${e.group}`);
+      for (const k of ['title', 'body']) if (typeof e[k] !== 'string' || !e[k].trim()) err(`${e.id}: missing ${k}`);
+      const verses = (e.verses || []).map(v => {
+        const r = parseRef(v.ref); if (!r || !q[r.s] || r.b > q[r.s].length) err(`${e.id}: bad ref ${v.ref}`);
+        const text = q[r.s].slice(r.a - 1, r.b).join(' ');
+        if (!text.includes(String(v.quote).normalize('NFC'))) err(`${e.id}: quote is not exact text of ${v.ref}: ${v.quote}`);
+        return { s: r.s, a: r.a === r.b ? String(r.a) : `${r.a}-${r.b}`, q: v.quote };
+      });
+      for (const m of (e.body + ' ' + e.title).matchAll(/«([^»]*)»/g)) if (TASH.test(m[1]) && !all.includes(m[1].trim().normalize('NFC'))) err(`${e.id}: «${m[1].slice(0, 30)}» has tashkeel but is not mushaf text`);
+      if (!Array.isArray(e.src) || !e.src.length || e.src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: every entry needs a source with a quote`);
+      const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: e.src.map(s => ({ n: BOOK[s.b], q: s.q })) };
+      for (const k of KEEP[sec.id] || []) if (e[k] !== undefined) x[k] = e[k];
+      return x; // e.flag (for the reviewer) is left out on purpose
+    });
+    // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
+    // each verse with its text and the entry that explains it, if any.
+    const ixFile = path.join(root, 'content/extra', sec.id + '-index.json');
+    let ayat = 0;
+    if (fs.existsSync(ixFile)) {
+      const where = {};
+      for (const x of out) for (const v of x.v) { const [a, b = a] = v.a.split('-').map(Number); for (let k = a; k <= b; k++) where[v.s + ':' + k] ??= x.id; }
+      const list = JSON.parse(fs.readFileSync(ixFile, 'utf8')).map(({ ref, side }) => {
+        const r = parseRef(ref); if (!r || r.a !== r.b || !q[r.s] || !q[r.s][r.a - 1]) err(`index: bad ref ${ref}`);
+        if (!groups.has(side)) err(`index: unknown side ${side} at ${ref}`);
+        return { s: r.s, a: r.a, g: side, t: q[r.s][r.a - 1], e: where[ref] || '' };
+      });
+      files[sec.id + '-ayat'] = { names: NAMES, items: list };
+      ayat = list.length;
+    }
+    files[sec.id] = { names: NAMES, groups: sec.groups, items: out, ayat };
+    // أماكن القرآن ships its offline base map (made by the writing tools from Natural Earth, see places-map.json "src").
+    const mapFile = path.join(root, 'content/extra', sec.id + '-map.json');
+    if (fs.existsSync(mapFile)) files[sec.id].map = JSON.parse(fs.readFileSync(mapFile, 'utf8'));
+    hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, ask: sec.ask, n: out.length });
+  }
+  return { hub, files };
+}

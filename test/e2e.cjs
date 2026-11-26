@@ -463,11 +463,13 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#home');
   await page.waitForSelector('#ltHome .lt-home-t');
   await page.goto(base + '#sections'); await page.waitForSelector('#sections a[href="#lataif"]');
-  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 5, 'five section cards on the hub');
+  const hubNew = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).length;
+  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 5 + hubNew, 'the five first sections plus every new one on the hub');
+  assert.ok(await page.$$eval('#secGrid .sec-shelf', l => l.length) >= 3, 'the hub is split into shelves');
   await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
   await page.click('#ltHome');
   await page.waitForSelector('#lataif .lt-today');
-  assert.strictEqual(await page.$$eval('#lataif .lt-type', l => l.length), 8, 'eight kinds of notes');
+  assert.ok(await page.$$eval('#lataif .lt-type', l => l.length) >= 8, 'at least the eight first kinds of notes');
   await shot(page, '20-lataif');
   await page.click('#lataif .lt-type');
   await page.waitForSelector('#lataif .lt-item');
@@ -494,6 +496,32 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.click('#rChips .lt-chip');
   await page.waitForFunction(() => location.hash === '#lataif/s/1');
   await page.waitForSelector('#lataif .lt-item');
+
+  // The newer sections share one engine: each home lists entries, and an entry shows its verses, body and sources
+  const extraIds = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).map(f => f.slice(0, -5));
+  for (const s of extraIds.filter(x => x !== 'gharib')) {
+    await page.goto(base + '#' + s);
+    // the first visible link (on the map, pins open a card instead of the entry)
+    const link = page.locator(`#extra a[href^="#${s}/e/"]:not(.x-pin)`).first();
+    await link.waitFor(); await link.click();
+    await page.waitForSelector('#extra .x-body p').catch(e => { throw new Error(s + ' at ' + page.url() + ': ' + e.message); });
+    assert.ok((await page.$$eval('#extra .x-src-q', l => l.length)) >= 1, s + ': source quotes shown');
+  }
+  await shot(page, '30-extra-entry');
+  if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
+  if (extraIds.includes('places')) {
+    await page.goto(base + '#places'); await page.waitForSelector('#xMap .x-pin');
+    await page.click('#extra .x-region[data-r="1"]'); await page.waitForTimeout(700);
+    await page.click('#xMap .x-pin[data-id="rihla"]'); await page.waitForSelector('#extra a[href^="#places/e/"]:not(.x-pin)');
+    await shot(page, '31-places-map');
+  }
+  if (extraIds.includes('gharib')) {
+    await page.goto(base + '#gharib'); await page.waitForSelector('#extra .x-qgo');
+    await page.click('#extra .x-qgo'); await page.waitForSelector('#extra .x-opt');
+    assert.strictEqual(await page.$$eval('#extra .x-opt', l => l.length), 4, 'four choices per word');
+    await page.click('#extra .x-opt'); await page.waitForSelector('#extra .x-fb .x-src');
+    await shot(page, '32-gharib-quiz');
+  }
 
   // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
   const locked = await startServer({ dir, env: { EDITOR_PIN: PIN, APP_PASSWORD: 'test-pass' } });
