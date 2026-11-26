@@ -31,3 +31,13 @@ self.addEventListener('fetch', e => {
     return r;
   })));
 });
+
+// رحلة ختمة: a tap on its reminder opens the app on the planner.
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || '#khatma', self.registration.scope).href;
+  e.waitUntil(clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+    for (const c of list) if ('focus' in c) { c.navigate ? c.navigate(url).catch(() => {}) : 0; return c.focus(); }
+    return clients.openWindow(url);
+  }));
+});
