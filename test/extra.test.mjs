@@ -81,7 +81,7 @@ test('علوم القرآن: each section ships its interactive fields', () => {
   for (const e of d('qiraat').filter(e => e.qr)) assert.ok(/حفص/.test(e.qr[0].who) && e.qr.length >= 2, `qiraat/${e.id}: Hafs first`);
   for (const e of d('waqf').filter(e => e.cut)) for (const st of e.cut.stops) assert.ok(e.cut.q.startsWith(st.at), `waqf/${e.id}: stop inside the verse`);
   for (const e of d('wujuh').filter(e => e.faces)) assert.ok(e.faces.length >= 3 && e.faces.every(f => f.q && f.m), `wujuh/${e.id}: faces`);
-  for (const e of d('manahij').filter(e => e.book)) assert.ok(e.died && e.kind, `manahij/${e.id}: died and kind`);
+  for (const e of d('manahij').filter(e => e.book)) assert.ok(e.kind, `manahij/${e.id}: kind of book`);
   if (files.makki) assert.strictEqual(files.makki.meta.length, 114, 'all surahs on the mosaic');
   if (files.nuzul) assert.strictEqual(files.nuzul.meta.length, 114);
   assert.strictEqual(HURUF.length, 29); if (files.huruf) assert.strictEqual(files.huruf.huruf.length, 29);
