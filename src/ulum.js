@@ -124,18 +124,21 @@ UI.naskh = {
 
 // ---------- المتشابه اللفظي: the two verses side by side, the different words lit; and a quiz ----------
 // Word-level difference: words of a that are not in the longest common run with b (tashkeel ignored).
-function diffMarks(a, b) {
+function diffMarks(a, b, da = '', db = '') {
   const A = a.split(' '), B = b.split(' '), x = A.map(strip), y = B.map(strip);
   const L = Array.from({ length: A.length + 1 }, () => new Array(B.length + 1).fill(0));
   for (let i = A.length - 1; i >= 0; i--) for (let j = B.length - 1; j >= 0; j--) L[i][j] = x[i] === y[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
-  const inA = new Set(), inB = new Set();
+  const okA = new Set(), okB = new Set();
   let i = 0, j = 0;
-  while (i < A.length && j < B.length) { if (x[i] === y[j]) { i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) inA.add(i++); else inB.add(j++); }
-  while (i < A.length) inA.add(i++); while (j < B.length) inB.add(j++);
-  const out = (W, set) => W.map((w, k) => set.has(k) ? `<mark class="u-diff">${esc(w)}</mark>` : esc(w)).join(' ');
-  return [out(A, inA), out(B, inB)];
+  while (i < A.length && j < B.length) { if (x[i] === y[j]) { okA.add(i++); okB.add(j++); } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }
+  // Words the two quotes don't share, but only between their first and last shared word (a quote cut shorter is not a
+  // difference), plus the words the entry names as its difference (da / db).
+  const span = (W, s) => { if (!s) return [-1, -1]; const k = W.join(' ').indexOf(s); if (k < 0) return [-1, -1]; const f = W.join(' ').slice(0, k).split(' ').length - 1; return [f, f + s.split(' ').length - 1]; };
+  const out = (W, ok, s) => { const m = [...ok], lo = Math.min(...m), hi = Math.max(...m), [f, l] = span(W, s);
+    return W.map((w, k) => (!ok.has(k) && k > lo && k < hi) || (k >= f && k <= l) ? `<mark class="u-diff">${esc(w)}</mark>` : esc(w)).join(' '); };
+  return [out(A, okA, da), out(B, okB, db)];
 }
-const pairView = (d, e) => { const [a, b] = diffMarks(e.v[0].q, e.v[1].q);
+const pairView = (d, e) => { const [a, b] = diffMarks(e.v[0].q, e.v[1].q, e.da, e.db);
   return `<div class="u-pair">${fig(d, e.v[0], 'u-pa', a)}<span class="u-pair-vs" aria-hidden="true">≈</span>${fig(d, e.v[1], 'u-pb', b)}</div>`; };
 const QN = 8;
 let G = null;
