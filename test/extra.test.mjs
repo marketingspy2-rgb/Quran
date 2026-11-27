@@ -20,7 +20,7 @@ test('every second-wave section that has content loads, and the hub lists it wit
 
 test('every entry cites a book with its words, and reviewer flags never ship', () => {
   for (const [id, d] of Object.entries(files)) {
-    if (id.endsWith('-ayat')) continue;
+    if (id.endsWith('-ayat') || /^khatma-t\d+$/.test(id)) continue; // verse indexes and the mushaf pages of رحلة ختمة
     const text = JSON.stringify(d);
     assert.ok(!/"flag"/.test(text), `${id}: a flag leaked into the app data`);
     for (const e of d.items) {
@@ -85,4 +85,21 @@ test('علوم القرآن: each section ships its interactive fields', () => {
   if (files.makki) assert.strictEqual(files.makki.meta.length, 114, 'all surahs on the mosaic');
   if (files.nuzul) assert.strictEqual(files.nuzul.meta.length, 114);
   assert.strictEqual(HURUF.length, 29); if (files.huruf) assert.strictEqual(files.huruf.huruf.length, 29);
+});
+
+test('الموجة الرابعة: each section ships its interactive fields', () => {
+  const d = id => files[id] ? files[id].items : [];
+  for (const e of d('mawdui')) assert.ok(Number.isInteger(e.st), `mawdui/${e.id}: station number`);
+  for (const g of new Set(d('mawdui').map(e => e.g))) { const ns = d('mawdui').filter(e => e.g === g).map(e => e.st); assert.deepStrictEqual(ns, ns.map((_, i) => i + 1), `mawdui/${g}: stations 1..n in order`); }
+  for (const e of d('asma')) assert.ok(e.nm && e.nm.length && e.athar && e.athar.length >= 2, `asma/${e.id}: names and their effect`);
+  for (const e of d('khawatim').filter(e => e.end)) { assert.strictEqual(e.end.alt.length, 2, `khawatim/${e.id}: two wrong endings`); assert.ok(!e.end.alt.includes(e.end.end), `khawatim/${e.id}: the right ending is not among the wrong ones`); }
+  for (const e of d('akhlaq')) assert.ok(e.do && e.do.length >= 2, `akhlaq/${e.id}: things to do`);
+  const yrs = d('sira').map(e => e.yr); assert.deepStrictEqual(yrs, yrs.slice().sort((a, b) => a - b), 'sira: events in time order');
+  for (const e of d('sira')) assert.ok(e.when && yrs.every(y => y >= -13 && y <= 11), `sira/${e.id}: when, and a year on the line`);
+  if (files.khatma) {
+    const m = files.khatma.mushaf; assert.strictEqual(m.pages.length, 604); assert.strictEqual(m.juz.length, 30); assert.strictEqual(m.juz[0], 1);
+    let n = 0; for (let c = 1; files['khatma-t' + c]; c++) n += Object.keys(files['khatma-t' + c]).length;
+    assert.strictEqual(n, 604, 'every mushaf page ships its text');
+    assert.deepStrictEqual(files['khatma-t1'][1].map(v => v[1]), [1, 2, 3, 4, 5, 6, 7], 'page 1 is al-Fatiha');
+  }
 });

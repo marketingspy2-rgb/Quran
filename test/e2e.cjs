@@ -505,14 +505,32 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   for (const s of extraIds.filter(x => x !== 'gharib')) {
     await page.goto(base + '#' + s);
     // the first visible link (on the map, pins open a card instead of the entry)
-    const link = page.locator(`#extra a[href^="#${s}/e/"]:not(.x-pin)`).first();
+    // التفسير الموضوعي lists topics first: open the first one
+    await page.waitForSelector(`#extra a[href^="#${s}/"]`);
+    if (await page.locator(`#extra a[href^="#${s}/t/"]`).count()) { await page.locator(`#extra a[href^="#${s}/t/"]`).first().click(); await page.waitForSelector('#extra .md-road'); }
+    const link = page.locator(`#extra a[href^="#${s}/e/"]:not(.x-pin):not(.sr-dot)`).first();
     await link.waitFor(); await link.click();
-    await page.waitForSelector('#extra .x-entry');
+    await page.waitForSelector('#extra .x-entry').catch(e => { throw new Error(s + ' at ' + page.url() + ': ' + e.message); });
     if (await page.$('#uReveal')) await page.click('#uReveal');
     await page.waitForSelector('#extra .x-body p').catch(e => { throw new Error(s + ' at ' + page.url() + ': ' + e.message); });
     assert.ok((await page.$$eval('#extra .x-src-q', l => l.length)) >= 1, s + ': source quotes shown');
   }
   await shot(page, '30-extra-entry');
+
+  // رحلة ختمة: make a plan, open today's portion (real mushaf pages), mark it read
+  await page.goto(base + '#khatma/new');
+  await page.click('#khGo');
+  await page.waitForFunction(() => location.hash === '#khatma');
+  await page.click('#extra a[href="#khatma/read"]');
+  await page.waitForSelector('#extra .kh-page .kh-text');
+  assert.ok((await page.textContent('#extra .kh-page')).includes('الْحَمْدُ'), 'the first portion starts with al-Fatiha');
+  await shot(page, '31-khatma-read');
+  // خمّن الختام: a round shows a verse without its ending, and a guess opens the why
+  await page.goto(base + '#khawatim/play');
+  await page.click('#kwG1 .kw-opts button');
+  await page.waitForSelector('#kwAfter:not([hidden])');
+  assert.ok(await page.$('#kwG1 .kw-opts button.the'), 'the right ending is shown after a guess');
+  await shot(page, '32-khawatim-play');
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
   if (extraIds.includes('places')) {
     await page.goto(base + '#places'); await page.waitForSelector('#xMap .x-pin');

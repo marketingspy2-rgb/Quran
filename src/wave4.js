@@ -328,7 +328,7 @@ UI.khatma = {
 // ======================================================================================================
 // التفسير الموضوعي: twelve topics, each a road of stations; the station knows where it stands on its road
 // ======================================================================================================
-const stations = (d, g) => d.items.filter(e => e.g === g).sort((a, b) => a.n - b.n);
+const stations = (d, g) => d.items.filter(e => e.g === g).sort((a, b) => a.st - b.st);
 UI.mawdui = {
   home(s, d) {
     const S = SEC[s], used = d.groups.filter(([k]) => d.items.some(e => e.g === k));
@@ -345,14 +345,14 @@ UI.mawdui = {
     const next = list.find(e => !isRead(s, e.id)) || list[0];
     K.root().innerHTML = `<div class="md-topic" style="${hue(g.h)}"><div class="x-top"><a class="round" href="#${s}" aria-label="المواضيع">${I.back}</a></div>
       <span class="md-k">${ic.route}موضوع</span><h1 class="x-h1">${esc(g.t)}</h1><p class="x-sub">${esc(g.line)}</p>
-      <a class="btn primary md-go" href="#${s}/e/${next.id}">${ic.play}${list.some(e => isRead(s, e.id)) ? 'كمّل من المحطة ' + AR(next.n) : 'ابدأ الرحلة'}</a>
-      <ol class="md-road">${list.map((e, i) => `<li class="${isRead(s, e.id) ? 'done' : ''}${e === next ? ' cur' : ''}" style="--i:${i}"><a href="#${s}/e/${e.id}"><span class="md-st">${AR(e.n)}</span><span class="md-st-in"><b>${esc(e.t)}</b>${e.h ? `<small>${esc(e.h)}</small>` : ''}</span></a></li>`).join('')}</ol>
+      <a class="btn primary md-go" href="#${s}/e/${next.id}">${ic.play}${list.some(e => isRead(s, e.id)) ? 'كمّل من المحطة ' + AR(next.st) : 'ابدأ الرحلة'}</a>
+      <ol class="md-road">${list.map((e, i) => `<li class="${isRead(s, e.id) ? 'done' : ''}${e === next ? ' cur' : ''}" style="--i:${i}"><a href="#${s}/e/${e.id}"><span class="md-st">${AR(e.st)}</span><span class="md-st-in"><b>${esc(e.t)}</b>${e.h ? `<small>${esc(e.h)}</small>` : ''}</span></a></li>`).join('')}</ol>
       ${d.ayat ? `<a class="md-all" href="#${s}/ayat/${id}">${ic.open}كل آيات «${esc(g.t)}» في القرآن${I.chev}</a>` : ''}${draftNote}</div>`;
     return true;
   },
   head(s, d, e) {
     const list = stations(d, e.g);
-    return `<div class="md-where"><span>المحطة ${AR(e.n)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : isRead(s, x.id) ? 'on' : ''}"></a>`).join('')}</span></div>`;
+    return `<div class="md-where"><span>المحطة ${AR(e.st)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : isRead(s, x.id) ? 'on' : ''}"></a>`).join('')}</span></div>`;
   },
   after(s, d, e) {
     const list = stations(d, e.g), nx = list[list.indexOf(e) + 1];
@@ -498,12 +498,14 @@ UI.sira = {
     const S = SEC[s];
     const ev = d.items.slice().sort((a, b) => a.yr - b.yr);
     const pos = y => ((y + 13) / 24 * 100).toFixed(2);
-    const ticks = [-13, -10, -5, 0, 5, 10].map(y => `<span class="sr-tick" style="--x:${pos(y)}%">${y === 0 ? 'الهجرة' : y < 0 ? `${AR(-y)} قبل` : `${AR(y)} بعد`}</span>`).join('');
-    const dots = ev.map((e, i) => `<a class="sr-dot${isRead(s, e.id) ? ' read' : ''}" href="#${s}/e/${e.id}" data-id="${e.id}" style="--x:${pos(e.yr)}%;--row:${i % 3};${hue(d.group[e.g].h)}" aria-label="${esc(e.t)}، ${esc(e.when)}"></a>`).join('');
+    const ticks = [-13, -10, -5, 0, 5, 10].map(y => `<span class="sr-tick" style="--at:${pos(y)}%">${y === 0 ? 'الهجرة' : y < 0 ? `${AR(-y)} قبل` : `${AR(y)} بعد`}</span>`).join('');
+    // each dot takes the lowest of three rows where it doesn't touch the dot before it, so close events stack instead of hiding
+    const last = [-99, -99, -99], row = ev.map(e => { let r = last.findIndex(y => e.yr - y >= 0.6); if (r < 0) r = last.indexOf(Math.min(...last)); last[r] = e.yr; return r; });
+    const dots = ev.map((e, i) => `<a class="sr-dot${isRead(s, e.id) ? ' read' : ''}" href="#${s}/e/${e.id}" data-id="${e.id}" style="--at:${pos(e.yr)}%;--row:${row[i]};${hue(d.group[e.g].h)}" aria-label="${esc(e.t)}، ${esc(e.when)}"></a>`).join('');
     const pins = d.map && d.places ? [...new Set(ev.map(e => e.place).filter(Boolean))].map(p => { const P = d.places[p]; const [x, y] = mapXY(d.map, P.lon, P.lat);
       return `<g class="x-pin sr-pin" data-p="${p}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)})" tabindex="0" role="button" aria-label="${esc(P.t)}"><circle class="x-pin-ring" r="9"/><circle class="x-pin-dot" r="4.5"/></g>`; }).join('') : '';
-    return `${hero(s, d)}<p class="x-sub">ثلاث وعشرين سنة من أول ما نزل «اقرأ» لين آخر يوم. اسحب على الخط واضغط على أي نقطة. النقاط الكبيرة أحداث هالقسم، والصغيرة محطات «رحلة النزول».</p>
-      <div class="sr-line-box" style="${hue(S.hue)}"><div class="sr-line" id="srLine"><span class="sr-axis"></span><span class="sr-hijra" style="--x:${pos(0)}%"></span>${ticks}${dots}<span id="srNz"></span></div></div>
+    return `${hero(s, d)}<p class="x-sub sr-intro">ثلاث وعشرين سنة من أول ما نزل «اقرأ» لين آخر يوم. اسحب على الخط واضغط على أي نقطة. النقاط الكبيرة أحداث هالقسم، والصغيرة محطات «رحلة النزول».</p>
+      <div class="sr-line-box" style="${hue(S.hue)}"><div class="sr-line" id="srLine"><span class="sr-axis"></span><span class="sr-hijra" style="--at:${pos(0)}%"></span>${ticks}${dots}<span id="srNz"></span></div></div>
       <div class="sr-peek" id="srPeek" aria-live="polite"><p>اضغط على نقطة وشوف وش صار فيها.</p></div>
       ${pins ? `<h2 class="x-h2">${ic.map}على الخريطة<small>الحجاز</small></h2><div class="x-map sr-map"><svg class="x-map-svg" id="srSvg" viewBox="${hijazVB(d.map).map(v => v.toFixed(1)).join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="خريطة الحجاز"><rect x="-50" y="-50" width="${d.map.w + 100}" height="${d.map.h + 100}" class="x-map-sea"/><path d="${d.map.land}" class="x-map-land"/><path d="${d.map.borders}" class="x-map-border"/>${pins}</svg></div><div class="sr-place" id="srPlace" aria-live="polite"><p>اضغط على أي مكان.</p></div>` : ''}
       ${searchBox()}<div id="xMain">${d.groups.filter(([k]) => ev.some(e => e.g === k)).map(([k, t, h]) => `<h2 class="x-h2" style="${hue(h)}"><span class="x-h2-ic">${ic.route}</span>${esc(t)}</h2><ol class="sr-list">${ev.filter(e => e.g === k).map(e => `<li style="${hue(h)}"><a href="#${s}/e/${e.id}" class="${isRead(s, e.id) ? 'read' : ''}"><small>${esc(e.when)}</small><b>${esc(e.t)}</b></a></li>`).join('')}</ol>`).join('')}${savedLink(s)}${draftNote}</div>`;
@@ -522,7 +524,7 @@ UI.sira = {
     // the stations of رحلة النزول, as small dots under the line
     const nz = await getNuzul(); const box = $('srNz'); if (!box) return;
     const pos = y => ((y + 13) / 24 * 100).toFixed(2);
-    box.outerHTML = (nz.items || []).filter(e => typeof e.yr === 'number').map(e => `<a class="sr-nz" href="#nuzul/e/${e.id}" style="--x:${pos(e.yr)}%" title="${esc(e.t)}" aria-label="من رحلة النزول: ${esc(e.t)}"></a>`).join('');
+    box.outerHTML = (nz.items || []).filter(e => typeof e.yr === 'number').map(e => `<a class="sr-nz" href="#nuzul/e/${e.id}" style="--at:${pos(e.yr)}%" title="${esc(e.t)}" aria-label="من رحلة النزول: ${esc(e.t)}"></a>`).join('');
     // start the line where the story starts: the far right (the first year) in a right-to-left page
     if (!still()) K.root().querySelectorAll('.sr-dot').forEach((x, i) => x.style.animationDelay = (i * 40) + 'ms');
   },

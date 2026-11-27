@@ -26,7 +26,7 @@ export const WAVE4 = [
     groups: [['makka', 'في مكة', 30, ''], ['hijra', 'الهجرة', 190, ''], ['madina', 'في المدينة', 150, '']] },
 ];
 // Fields each section ships besides the common ones.
-export const KEEP4 = { mawdui: ['n'], asma: ['nm', 'mean', 'athar', 'pair'], akhlaq: ['role', 'do'], sira: ['yr', 'when', 'place'], khatma: ['tip'] };
+export const KEEP4 = { asma: ['nm', 'mean', 'athar', 'pair'], akhlaq: ['role', 'do'], sira: ['yr', 'when', 'place'], khatma: ['tip'] };
 
 // Checks a section's own fields against the mushaf text. q: surah -> verse texts; all: the whole text; err throws.
 export function checkWave4(id, e, q, all, err) {
@@ -37,9 +37,10 @@ export function checkWave4(id, e, q, all, err) {
     if (!text.includes(String(v.quote).normalize('NFC'))) err(`${e.id}: ${name} quote is not exact text of ${v.ref}`);
     return { s: +m[1], a: m[3] && m[3] !== m[2] ? `${m[2]}-${m[3]}` : m[2], q: v.quote };
   };
-  const inText = (w, name) => { if (typeof w !== 'string' || !all.includes(w.normalize('NFC'))) err(`${e.id}: ${name} is not mushaf text`); return w; };
   const x = {};
-  if (id === 'mawdui' && !(Number.isInteger(e.n) && e.n >= 1)) err(`${e.id}: a station needs its number n`);
+  const inText = (w, name) => { if (typeof w !== 'string' || !all.includes(w.normalize('NFC'))) err(`${e.id}: ${name} is not mushaf text`); return w; };
+  // a station's number ships as st: the engine numbers every entry n by its place in the file
+  if (id === 'mawdui') { if (!(Number.isInteger(e.n) && e.n >= 1)) err(`${e.id}: a station needs its number n`); x.st = e.n; }
   if (id === 'asma') {
     if (!Array.isArray(e.nm) || !e.nm.length) err(`${e.id}: a name entry needs nm`);
     e.nm.forEach((w, k) => inText(w, `nm[${k}]`)); (e.pair || []).forEach((w, k) => inText(w, `pair[${k}]`));
