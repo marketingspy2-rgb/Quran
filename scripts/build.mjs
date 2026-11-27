@@ -11,6 +11,7 @@ import { translateSource, leftovers } from './i18n.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
 import { buildProphets } from './prophets.mjs';
+import { buildKids } from './kids.mjs';
 import { buildWords } from './words.mjs';
 import { loadLataif } from './lataif.mjs';
 import { loadExtra } from './extra.mjs';
@@ -147,6 +148,11 @@ function build() {
   files.push(...pro.files);
   if (pro.stories.length) console.log(`  prophets: ${pro.stories.length} stories, ${pro.stories.reduce((n, s) => n + s.chapters.length, 0)} chapters, ${pro.stories.reduce((n, s) => n + s.words, 0)} words`);
 
+  // ركن الصغار: kids/index.json and one file per story, fetched when the section is opened.
+  const kids = EN ? { files: [], list: [] } : buildKids(out); // English edition: no kids section yet
+  files.push(...kids.files);
+  if (kids.list.length) console.log(`  kids: ${kids.list.length} stories, ${kids.list.reduce((n, k) => n + k.words, 0)} words`);
+
   // Daily tadabbur: a small index inside the shell, one file per journey fetched when opened.
   const tadabbur = loadTadabbur(croot);
   fs.mkdirSync(path.join(out, 'tadabbur'), { recursive: true });
@@ -192,8 +198,8 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css');
-  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + rd('src/app.js');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + (EN ? '' : '\n' + rd('src/kids.css'));
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + (EN ? '' : rd('src/kids.js') + '\n') + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.

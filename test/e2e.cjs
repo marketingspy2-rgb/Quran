@@ -467,7 +467,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   const newFiles = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).map(f => f.slice(0, -5));
   const ulumHave = newFiles.filter(x => ulumIds.includes(x));
   const hubNew = newFiles.length - ulumHave.length + (ulumHave.length ? 1 : 0);
-  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 6 + hubNew, 'the five first sections, teacher mode, and every new one on the hub (the sciences of the Quran as one card)');
+  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 7 + hubNew, 'the five first sections, teacher mode, ركن الصغار, and every new one on the hub (the sciences of the Quran as one card)');
   assert.ok(await page.$$eval('#secGrid .sec-shelf', l => l.length) >= 3, 'the hub is split into shelves');
   await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
   await page.click('#ltHome');
