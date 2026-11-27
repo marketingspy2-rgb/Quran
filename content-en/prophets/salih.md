@@ -495,7 +495,7 @@ And after all this, there's one scene outside the mushaf that completes the stor
 
 In the ninth year, as the Prophet ﷺ was setting out with the army for Tabuk, the road passed through al-Hijr. Ibn Kathir says that he ﷺ passed "by their towns and their dwellings, while he was going to Tabuk in the year nine." The same carved doors we started with. And the Companions stopped at them. What did he tell them?
 
-He ﷺ said: "Do not enter the dwellings of those who wronged themselves, lest what befell them befall you, unless you are weeping." Narrated by al-Bukhari. And Ibn 'Umar (may Allah be pleased with him and his father), who narrates the hadith, describes what he ﷺ did after that: "Then he covered his head and hurried on until he had crossed the valley." He covered his head and quickened his pace until he was out of the valley.
+He ﷺ said: "Do not enter {{14:45|the dwellings of those who wronged themselves}}, lest what befell them befall you, unless you are weeping." Narrated by al-Bukhari. And Ibn 'Umar (may Allah be pleased with him and his father), who narrates the hadith, describes what he ﷺ did after that: "Then he covered his head and hurried on until he had crossed the valley." He covered his head and quickened his pace until he was out of the valley.
 
 Stop at this. People today see the remains and are dazzled by the carving and the doors. And the Prophet ﷺ saw the same doors, covered his head and hurried. He didn't tell them not to pass by. He told them not to enter unless they were weeping. In other words, this place isn't to be seen with the eye of a sightseer. It is to be seen with the eye of someone who says to himself: these people were stronger than me, more skilled than me and safer than me, and look where they went.
 

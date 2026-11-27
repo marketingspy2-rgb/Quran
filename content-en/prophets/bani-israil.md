@@ -629,7 +629,7 @@ And straight after this heavy ayah, Al-Baqarah puts an ayah about those of these
 
 ## A cow
 
-:: An order of a few words that turned into five ayahs of questions. And the story the longest surah is named after.
+:: An order of two words that turned into five ayahs of questions. And the story the longest surah is named after.
 
 The longest surah in the Qur'an wasn't named after Adam, or Abraham (Ibrahim), or Moses (peace be upon them), even though all their stories are in it. It was named after a cow. And you won't find the story in any other surah, only here.
 
@@ -769,7 +769,7 @@ But not everyone was afraid. Two voices spoke up:
 
 [[5:23|Said two men from those who feared to disobey upon whom Allah had bestowed favor]]. The Qur'an didn't name them; it only described them: they fear Allah, and Allah bestowed favor on them. And al-Sa'di says: He favored them with success and with the word of truth in this situation that needed words like theirs. And Ibn Kathir reports from Ibn 'Abbas and others, with the words "it is said," that one of them was Yusha' ibn Nun (Joshua), Moses' young companion.
 
-And their plan was simple: [[5:23|Enter upon them through the gate, for when you have entered it, you will be predominant]]. Just go in through the gate. The first step is everything. And al-Sa'di explains it: there is nothing between you and victory except that you make up your minds and go in. And they finished: [[5:23|And upon Allah rely, if you should be believers]]. And al-Sa'di calls the reliance here an equipment that is the strongest of all equipment.
+And their plan was simple: [[5:23|Enter upon them through the gate, for when you have entered it, you will be predominant]]. Just go in through the gate. The first step is everything. And al-Sa'di explains it: there is nothing between you and victory except that you make up your minds and go in. And they finished: [[5:23|And upon Allah rely, if you should be believers]]. And al-Sa'di calls the reliance here a provision that is the strongest of all provisions.
 
 Two men out of a whole nation. And the Qur'an made their words last forever. Don't think little of your voice if you're in the right and everyone else is silent.
 
@@ -849,7 +849,7 @@ In Al-Anbiya' (The Prophets): [[21:48]]. Three names: the criterion (*al-furqan*
 
 In Ghafir (The Forgiver): [[40:53|And We had certainly given Moses guidance, and We caused the Children of Israel to inherit the Scripture]]. We made them inherit it. The Book is an inheritance, passed from generation to generation.
 
-In Al-Ma'idah there is an ayah saying that the Torah has [[5:44|in which was guidance and light]], and the prophets, the rabbis and the scholars judged by it. And in Al-Ahqaf (The Wind-Curved Sandhills) it is called [[46:12|to lead and as a mercy]]; the Arabic word is *imam*, a guide to follow.
+In Al-Ma'idah there is an ayah saying of the Torah: [[5:44|in which was guidance and light]], and the prophets, the rabbis and the scholars judged by it. And in Al-Ahqaf (The Wind-Curved Sand Dunes) it is called [[46:12|to lead and as a mercy]]; the Arabic word is *imam*, a guide to follow.
 
 Guidance, light, criterion, illumination, reminder, insights, mercy, a guide to follow, completion, detailed explanation. Ten descriptions. This is how the Qur'an speaks of the Book that came down to Moses. So when you hear the Qur'an reproach those who didn't act on it, understand that the reproach is in proportion to the worth of what they lost.
 
@@ -991,7 +991,7 @@ And the law itself is written in the text of the ayahs:
 
 [[17:7]]
 
-[[17:7|If you do good, you do good for yourselves; and if you do evil, you do it to yourselves]]. There's no flattery. What you do comes back to you. Then the second time: [[17:7|and to enter the temple in Jerusalem, as they entered it the first time]], and al-Sa'di says the mosque here is the mosque of Jerusalem (Bayt al-Maqdis). And [[17:7|and to destroy]]: the Arabic word is *li-yutabbiru*, the same word Moses used at the start of the story about the idol-worshippers, that what they were in was *mutabbar*, destroyed. The destruction he warned them about at the sea reached them.
+[[17:7|If you do good, you do good for yourselves; and if you do evil, you do it to yourselves]]. There's no flattery. What you do comes back to you. Then the second time: [[17:7|and to enter the temple in Jerusalem, as they entered it the first time]], and al-Sa'di says the *masjid* here (Saheeh International: "the temple") is the mosque of Jerusalem (Bayt al-Maqdis). And [[17:7|and to destroy]]: the Arabic word is *li-yutabbiru*, the same word Moses used at the start of the story about the idol-worshippers, that what they were in was *mutabbar*, destroyed. The destruction he warned them about at the sea reached them.
 
 And the last ayah leaves the door open and the law at work:
 
@@ -1011,7 +1011,7 @@ And how did the Qur'an come back to Moses himself after all of this? With three 
 
 It said of him [[33:69|And he, in the sight of Allah, was distinguished]]. His people wore him out, talked about him, and disobeyed him at the gate. And with his Lord he was distinguished.
 
-And it sent peace upon him in As-Saffat (Those Who Set the Ranks): [[37:120]].
+And it sent peace upon him in As-Saffat (Those Lined Up in Rows): [[37:120]].
 
 And it said to our Prophet ﷺ about the Book he was given [[32:23|so do not be in doubt over his meeting]]. And al-Sa'di explains that the Qur'an is nothing new among books, and what came in it is nothing strange among messengers. In other words, this road of yours, someone walked it before you. The same Book, the same weariness, and the same patience.
 

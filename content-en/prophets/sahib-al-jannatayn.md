@@ -100,7 +100,7 @@ Now look at the orchard. The Qur'an describes it for you like someone painting:
 
 [[18:33|And We caused to gush forth within them a river]]: and the water? A river flowing through the middle of them. Not a well they have to draw from, and not rain they have to wait for. And al-Biqa'i says the benefit of the river is that through it the orchard "has no need of rain in times of drought." Even if the sky doesn't rain, it's watered.
 
-And notice something before we go on. All the verbs in the description came in one form: [[18:32|We granted]], [[18:32|and We bordered them]], [[18:32|and placed]], [[18:33|And We caused to gush forth]]. In the Arabic all four begin with "We": four times Allah says, I am the one who did it. Not once did He say the man planted, or dug, or watered. The reader knows from the first line who the favor belongs to. And the man? You'll see what he says.
+And notice something before we go on. All the verbs in the description came in one form: [[18:32|We granted]], [[18:32|and We bordered them]], [[18:32|and placed]], [[18:33|And We caused to gush forth]]. In the Arabic all four carry the ending *-na*, "We": four times Allah says, I am the one who did it. Not once did He say the man planted, or dug, or watered. The reader knows from the first line who the favor belongs to. And the man? You'll see what he says.
 
 ?? If someone described your life the way the Qur'an described this orchard, how many times would you find "We made" in it that you've forgotten?
 
@@ -208,7 +208,7 @@ He didn't deny it. Yes, I have less. You see me like that, and you're right. And
 
 [[18:40-41]]
 
-[[18:40|It may be that my Lord will give me something better than your garden]]: *'asa*, "it may be," is a word of hope. I have less than you today, but my Lord is there. Ibn Kathir says he meant "in the Home of the Hereafter." And al-Sa'di explains what was in his heart: "For what is with Allah is better and more lasting." That's what kept him standing firm. His eyes weren't on the orchard.
+[[18:40|It may be that my Lord will give me something better than your garden]]: *'asa*, "it may be," is a word of hope. I have less than you today, but my Lord is there. Ibn Kathir says he meant "in the Home of the Hereafter." And al-Sa'di explains what was in his heart: "For {{28:60|what is with Allah is better and more lasting}}." That's what kept him standing firm. His eyes weren't on the orchard.
 
 And see the difference between the two men in one word. The rich man said [[18:35|I do not think]]. And the believer said [[18:40|It may be]]. One is guessing about his orchard, and one is hoping in his Lord.
 

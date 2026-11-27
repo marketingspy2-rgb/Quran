@@ -177,7 +177,7 @@ The fourth ayah:
 
 [[105:4|Striking them]]. In Arabic it's a present-tense verb, *tarmihim*, "they pelt them," even though the event is in the past. Ibn 'Ashur says it came this way "to bring the scene to mind." As if you were standing there now and seeing the pelting in front of you.
 
-And [[105:4|hard clay]], *sijjil*. A strange word to your ear. Ibn 'Ashur transmits from Ibn 'Abbas that it is clay in stones. In other words, clay turned to stone. And this word comes in the Qur'an only here and for the people of Lot: [[11:82|and rained upon them stones of layered hard clay]], and likewise in Surah Al-Hijr. And Surah Adh-Dhariyat (The Winnowing Winds) explains it for you itself, because it said of the stones of Lot's people: [[51:33|stones of clay]].
+And [[105:4|hard clay]], *sijjil*. A strange word to your ear. Ibn 'Ashur transmits from Ibn 'Abbas that it is clay in stones. In other words, clay turned to stone. And this word comes in the Qur'an only here and for the people of Lot: [[11:82|and rained upon them stones of layered hard clay]], and likewise in Surah Al-Hijr. And Surah Adh-Dhariyat (The Winds That Scatter) explains it for you itself, because it said of the stones of Lot's people: [[51:33|stones of clay]].
 
 And how many stones, and how big, and what did they do to whoever they struck? There are reports, and the ayah didn't say. What it said is the result.
 
@@ -261,7 +261,7 @@ Look at the two phrases side by side. Held back, and gave power. The army that c
 
 In other words, the sanctity of the House that was protected on the day of the elephant went back to how it was. And what changed is that the idols that were around it were gone.
 
-And here the circle closes. Abraham (peace be upon him) prayed two prayers in a single ayah: [[14:35|My Lord, make this city Makkah secure and keep me and my sons away from worshipping idols]]. Safety, and being kept away from idols. The first appeared on the day of the elephant, while the people of the town were worshipping idols. And the second appeared on the day of the conquest.
+And here the circle closes. Abraham (peace be upon him) prayed two prayers in a single ayah: [[14:35|My Lord, make this city secure and keep me and my sons away from worshipping idols]]. Safety, and being kept away from idols. The first appeared on the day of the elephant, while the people of the town were worshipping idols. And the second appeared on the day of the conquest.
 
 And Surah Quraysh stands between the two days, saying to whoever lives in the blessing and forgets its Giver: [[106:3|Let them worship the Lord of this House]].
 
