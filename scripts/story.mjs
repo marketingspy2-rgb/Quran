@@ -247,9 +247,10 @@ export function figureHTML(f) {
 export function placeFigures(story, list) {
   const texts = story.paras.map(p => norm((p.items ? p.items.flat() : p.segs).map(s => s.s).join(' ')));
   return list.map(f => {
-    const key = norm(f.after);
-    const hits = texts.map((t, i) => t.includes(key) ? i : -1).filter(i => i >= 0);
-    if (hits.length !== 1) throw new Error(`illustrations: ${f.file} in ${story.slug}: "after" matches ${hits.length} paragraphs (needs exactly 1): ${f.after}`);
+    // "heading": the picture opens that section (exact heading text); "after": a few words of a paragraph.
+    const key = norm(f.heading || f.after || '');
+    const hits = key ? texts.map((t, i) => (f.heading ? story.paras[i].k === 'h' && t === key : t.includes(key)) ? i : -1).filter(i => i >= 0) : [];
+    if (hits.length !== 1) throw new Error(`illustrations: ${f.file} in ${story.slug}: "${f.heading ? 'heading' : 'after'}" matches ${hits.length} paragraphs (needs exactly 1): ${f.heading || f.after}`);
     return { ...f, at: hits[0] };
   });
 }
