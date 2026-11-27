@@ -1,0 +1,8 @@
+- [other] The she-camel "came out for them from a rock they had asked for": the Arabic's own hedge ("in the reports... and Allah knows best") kept.
+- [aqidah] 15:12 "Thus do We insert denial into the hearts of the criminals": al-Sa'di's "as a punishment, since their hearts had become alike in disbelief and denial" translated literally.
+- [aqidah] al-Sa'di on the soothsayer who receives one word from the eavesdropping devil "and tells a hundred lies along with it": translated as is.
+- [hadith] The Night Journey and Ascension "as is in the two Sahihs": attributed as in the Arabic, "Jerusalem (Bayt al-Maqdis)".
+- [ruling] 15:4: "sins must have their effect, even if it is delayed ... unless you repent": translated faithfully.
+- [arabic] *al-dhikr* is "the message" in Saheeh 15:6 and "the Qur'an" in 15:9; the Arabic's point "the same word" for the protected Qur'an (15:9 *hafizun*) and the protected sky (15:17 *hafiznaha*) explained in prose, since Saheeh uses "guardian" and "protected". Emphasis *inna nahnu* and the *la-* of emphasis explained in plain words. *mawzun* glossed "literally 'weighed'".
+- [arabic] al-Biqa'i's link of the word *al-hijr* to enclosing: rendered as "a stone wall that surrounds", with the Arabic's editorial note kept.
+- [other] Every unmarked repeated quote of 15:1-25 made a token, plus 15:33 at the end.

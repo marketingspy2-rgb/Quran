@@ -1,0 +1,8 @@
+- [aqidah] 14:1 "by permission of their Lord": "even guidance is something you can't reach by your own strength"; and "mighty with the might of Allah": translated as is.
+- [aqidah] 14:10: al-Sa'di "whoever doubts Allah would have no confidence in anything known, not even what is perceived by the senses": translated literally.
+- [aqidah] 14:8: "acts of obedience do not add to His dominion, and sins do not take away from it" (al-Sa'di): literal.
+- [attribute] Names in the tokens: "the Exalted in Might, the Praiseworthy", "Free of need and Praiseworthy" (Saheeh). "Allah confers favor" (*yamunnu*): Saheeh's wording kept.
+- [ruling] 14:4: al-Sa'di "the sciences of Arabic ... are sought after and loved by Allah"; the Arabic's "your learning Arabic... is worship if your intention is to understand the Qur'an": translated faithfully.
+- [arabic] Plural "darknesses" vs singular "the light" (14:1): Saheeh keeps the plural, so the point carries; the Arabic's editorial note kept. *ta'adhdhana* "proclaimed" glossed; *sabbar*/*shakur* transliterated.
+- [other] The Arabic's three bolded items of gratitude (heart, tongue, limbs) kept bold (not verses). "The surah of favors" for An-Nahl kept in quotes as in the Arabic.
+- [other] Unmarked ayahs made tokens: 16:120, 16:112, 15:97, 16:127, and the repeated pieces of 14:1-12.
