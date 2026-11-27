@@ -1,0 +1,11 @@
+- [hadith] "'Umar ibn al-Khattab ... dodge the way foxes dodge": the Arabic itself notes the chain is broken (al-Zuhri did not meet 'Umar) but the meaning is sound; kept, "chain of narration is broken".
+- [hadith] Sufyan ibn 'Abdullah al-Thaqafi hadith (Sahih Muslim): «قل آمنت بالله، فاستقم» rendered "Say: I believe in Allah, and then stand firm."
+- [term] *istiqamah*: rendered "remain on a right course" in Saheeh tokens and "stand firm / stand straight" in prose; added one sentence that 42:15, 41:6 and 41:30 share the same Arabic word, because Saheeh renders them differently ("remain on a right course", "take a straight course").
+- [aqidah] "The angels come down": "at death" (Mujahid, al-Suddi via Ibn Kathir) translated as is.
+- [ruling] "Repel by what is better": reconciling 42:39 (defending oneself) and 41:34; al-Sa'di's "justice vs generosity" (عدل / فضل) rendered "justice" and "generosity". Editorial note kept.
+- [ruling] "Prostrate" section: prostration of recitation (sajdat al-tilawah) and the difference over its exact place; kept with the editorial note.
+- [arabic] *khashi'ah* (41:39): Saheeh "stilled"; the Arabic's image is humbled, head bowed; explained with "literally means humbled, lowly".
+- [arabic] *nuzul* (41:32): Saheeh "accommodation"; explained as what is offered to a guest on arrival.
+- [term] *ilhad* (41:40): Saheeh "inject deviation"; al-Sa'di's definition kept with the Arabic term.
+- [other] "the influencer": «المؤثر» rendered literally as the modern social-media sense.
+- [other] uncited ayah quotes without tashkeel made into tokens: 41:4, 43:67, 42:15, 41:6, 41:25, 43:68, 42:39, 44:35, 41:42, 41:53.

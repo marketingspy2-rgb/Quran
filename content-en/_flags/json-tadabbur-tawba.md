@@ -1,0 +1,13 @@
+- [attribute] 5.tadabbur: "wanting nothing in it but His Face" (وجهه) kept literally.
+- [attribute] 7.tadabbur: إنما التوبة على الله, "a right Allah has made binding on Himself", rendered literally with a note that the Arabic says repentance is "upon Allah".
+- [attribute] 19.tadabbur: "He wrote it (mercy) upon Himself" rendered literally after the 6:54 token.
+- [aqidah] 12.tadabbur and 22.tadabbur: al-Sa'di's "Adam was better after repenting than before" and "restored to his first state or higher", translated as is.
+- [ruling] 15.tadabbur: al-Sa'di's restriction of 11:114 (good deeds removing bad ones) to minor sins, translated as is.
+- [hadith] 8.tadabbur: Ka'b ibn Malik and his two companions named as in the Arabic; "about fifty nights" (al-Sa'di) kept.
+- [arabic] 15.tadabbur: زلفا من الليل explained as "some hours of the night", noting Saheeh renders it "the approach of the night".
+- [arabic] 17.tadabbur: ذي الطول, Saheeh "owner of abundance"; the tafsir sense (grace and all-embracing kindness) given in prose.
+- [arabic] 24.tadabbur: the لا of لا أقسم (Saheeh "And I swear") explained as *la*, usually "no", here not a negation.
+- [arabic] 25.tadabbur: دسّاها, literally "buried/hid it", noted against Saheeh "instills it [with corruption]".
+- [arabic] 6.tadabbur: التوابين word-form point (repeated repentance) carried by Saheeh's "constantly repentant".
+- [term] 2.tadabbur: التوفيق rendered "tawfiq (success and help from Allah)"; 4.tadabbur and 20.tadabbur: التقوى as "taqwa (mindfulness of Allah)".
+- [other] 10.amal: "even a single riyal" kept (Gulf currency).
