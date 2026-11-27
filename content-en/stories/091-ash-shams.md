@@ -14,7 +14,7 @@ Now listen to how it begins:
 
 Count them with me: seven ayahs (verses) one after another, each one beginning with the *wa* of oath, the Arabic "by." And notice that every ayah ends in *-ha*, an ending that means "it" or "its": *duhaha*, *talaha*, *jallaha*, *yaghshaha*. One single tune runs through the whole surah, right to its end.
 
-Let me walk through them with you one by one. "The sun and its brightness": al-Sa'di says it means "its light and the benefit that comes from it." "The moon when it follows it" means it comes after it, rising after it. "The day when it displays it" means it lights up the earth and shows what is on it. And "the night when it covers it" means it covers it in its darkness.
+Let me walk through them with you one by one. "The sun and its brightness": al-Sa'di says it means "its light and the benefit that comes from it." {{91:2|The moon when it follows it}} means it comes after it, rising after it. {{91:3|The day when it displays it}} means it lights up the earth and shows what is on it. And {{91:4|the night when it covers it}} means it covers it in its darkness.
 
 Then the sky "and He who constructed it." That is: and Allah, who built it. And the earth "and He who spread it": al-Sa'di says, "He stretched it out and made it wide." So that you can walk on it and live.
 
@@ -60,7 +60,7 @@ And notice: the one who hamstrung her was one man. But the ayah says "they hamst
 
 {{91:14-15|So their Lord brought down upon them destruction for their sin and made it equal [upon all of them]. And He does not fear the consequence thereof}}.
 
-*Damdama*, "brought down destruction": al-Sa'di says, "He destroyed them, and covered them all with His punishment." And *sawwaha*, "made it equal," means "He made them equal in the punishment": not one of them was spared. And "He does not fear the consequence thereof" means He doesn't fear what will come after it. Ibn 'Ashur explains it: when a person defeats someone, he fears that the other will come back and take revenge. But Allah is "the Victor whose defeated one is unable to take revenge on Him."
+*Damdama*, "brought down destruction": al-Sa'di says, "He destroyed them, and covered them all with His punishment." And *sawwaha*, "made it equal," means "He made them equal in the punishment": not one of them was spared. And {{91:15|He does not fear the consequence thereof}} means He doesn't fear what will come after it. Ibn 'Ashur explains it: when a person defeats someone, he fears that the other will come back and take revenge. But Allah is "the Victor whose defeated one is unable to take revenge on Him."
 
 Now look at where the surah began, and where it ended. Ibn 'Ashur notices that between *fa-sawwaha* at its end and *wa ma sawwaha* at its beginning there is "the beauty of perfect wordplay (*jinas*)." In other words, the very same word. At the beginning, Allah *sawwa* the soul: He "proportioned" it, created it complete and well ordered. At the end, He *sawwa* over Thamud: He leveled them with the ground. The same word. But one is building, and one is tearing down. And the whole difference between them lies in the middle: did you purify your soul, or did you bury it?
 

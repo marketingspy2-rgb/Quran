@@ -5,3 +5,4 @@
 - [arabic] paragraph 13 (*lahab* = the nickname): Saheeh has "[blazing] flame"; I glossed "Abu Lahab" as "father of flame" so the match survives.
 - [other] paragraph 7 ("his face was radiant and glowing"): Ibn Kathir's reason for the nickname, translated as is; the gloss "literally 'the father of flame'" is my addition.
 - [other] paragraph 2: «قل هو الله أحد» without tashkeel rendered with the Saheeh token for 112:1.
+- [other] paragraph 6 (review stories-r13): the Prophet's words «فإني نذير لكم بين يدي عذاب شديد» match the wording of 34:46 ("a warner to you before a severe punishment"); left as hadith speech without a token, since here they are his own words at al-Safa, not a recitation of the ayah. Reviewer may prefer a token.

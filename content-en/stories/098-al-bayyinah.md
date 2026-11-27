@@ -8,7 +8,7 @@ In Az-Zalzalah you saw the earth speak, and people come out in scattered groups,
 
 But let me start with a story that happened with this surah in particular.
 
-In al-Bukhari and Muslim, the Prophet ﷺ said to a Companion named Ubayy ibn Ka'b: "Allah has commanded me to recite to you *Lam yakun alladhina kafaru*," the opening words of this surah. Ubayy said: "And He named me to you?" In other words: Allah mentioned my name? The Prophet said: "Yes." "So he wept."
+In al-Bukhari and Muslim, the Prophet ﷺ said to a Companion named Ubayy ibn Ka'b: "Allah has commanded me to recite to you *Lam yakun alladhina kafaru*," the opening words of this surah: {{98:1|Those who disbelieved among the People of the Scripture and the polytheists were not}}... Ubayy said: "And He named me to you?" In other words: Allah mentioned my name? The Prophet said: "Yes." "So he wept."
 
 Imagine your Lord mentioning you by name. Ubayy couldn't hold back his tears. And this surah is the one that was recited to him.
 
@@ -18,7 +18,7 @@ And it has many names. Ibn 'Ashur mentions six: "Lam Yakun," "Al-Qayyimah," "Al-
 
 First, "the People of the Scripture": that means the Jews and the Christians, who had been sent scriptures before, the Torah and the Gospel. And "the polytheists" (*mushrikun*): those who worshipped idols.
 
-Then the word *munfakkin*, "parted." It comes from *infikak*, which means untying something that is tied. Al-Sa'di explains it: "from their disbelief and the misguidance they were in; that is, they remain in their error." In other words, they were tied up in what they were in, and couldn't untie themselves. And al-Muyassar, a simplified tafsir (explanation of the Qur'an), says they were not going to leave their disbelief "until the sign they had been promised in the earlier scriptures came to them."
+Then the word *munfakkin*, "parted." It comes from *infikak*, which means untying something that is tied. Al-Sa'di explains it: "from their disbelief and the misguidance they were in; that is, they remain in their error." In other words, they were tied up in what they were in, and couldn't untie themselves. And al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says they were not going to leave their disbelief "until the sign they had been promised in the earlier scriptures came to them."
 
 And what is *al-bayyinah*, "the clear evidence"? Al-Muyassar says: "the proof and the evidence, and what is meant here is the Qur'an." And it notices something: the word *al-bayyinah* with *al-*, "the," doesn't come in this form in the Qur'an "anywhere other than this surah." And al-Sa'di says it is "the clear one and the shining proof." In other words, evidence so clear that it needs no evidence for it.
 
@@ -42,9 +42,9 @@ So what had been asked of them in the first place?
 
 {{98:5|And they were not commanded except to worship Allah, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakah. And that is the correct religion}}.
 
-Al-Sa'di says something important here: "The scriptures all came with one foundation and one religion." In other words, Moses (Musa), Jesus (Isa) and Muhammad, peace be upon them, all came with the same foundation: worship Allah alone.
+Al-Sa'di says something important here: "The scriptures all came with one foundation and one religion." In other words, Moses (Musa), Jesus (Isa) and Muhammad (peace be upon them) all came with the same foundation: worship Allah alone.
 
-And "sincere to Him in religion" means that all your worship is for Allah, not for people. And *hunafa'*, "inclining to truth," means, as al-Sa'di explains: "turning away from all the religions that oppose the religion of tawhid," the belief in the oneness of Allah. And al-Muyassar says: "turning away from shirk (associating partners with Allah) towards faith."
+And {{98:5|sincere to Him in religion}} means that all your worship is for Allah, not for people. And *hunafa'*, "inclining to truth," means, as al-Sa'di explains: "turning away from all the religions that oppose the religion of tawhid," the belief in the oneness of Allah. And al-Muyassar says: "turning away from shirk (associating partners with Allah) towards faith."
 
 And why mention prayer and zakah (obligatory charity) in particular? Al-Sa'di says: "because of their virtue and their honour." Prayer is your relationship with your Lord, and zakah is your relationship with people.
 

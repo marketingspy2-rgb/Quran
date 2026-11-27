@@ -12,13 +12,13 @@ And it starts with an oath, by four things:
 
 The fig and the olive: the fruits you know. Mujahid says about the fig: "It is this fig of yours." And about the olive, he and 'Ikrimah say: "It is this olive that you press." So why would Allah swear by a fruit?
 
-Al-Sa'di gives you two reasons. The first: "because of the many benefits of their trees and their fruit." And the second goes deeper: "because their home ground is the land of al-Sham (the Levant), the place of the prophethood of Jesus, son of Mary (Maryam)." In other words, the place where figs and olives grow in abundance is the place where Jesus (Isa), peace be upon him, was sent.
+Al-Sa'di gives you two reasons. The first: "because of the many benefits of their trees and their fruit." And the second goes deeper: "because their home ground is the land of al-Sham (the Levant), the place of the prophethood of Jesus (Isa), son of Mary (Maryam)." In other words, the place where figs and olives grow in abundance is the place where Jesus (peace be upon him) was sent.
 
-And *Tur Sinin*, "Mount Sinai," is the mountain of al-Tur in Sinai. Al-Muyassar, a simplified tafsir (explanation of the Qur'an), says it is the mountain "on which Allah spoke to Moses directly."
+And *Tur Sinin*, "Mount Sinai," is the mountain of al-Tur in Sinai. Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says it is the mountain "on which Allah spoke to Moses (Musa) directly."
 
 And "this secure city" is Makkah. And Ibn Kathir says: "There is no disagreement about that." And why "this"? Ibn 'Uthaymeen says: "Because the surah is Makkan, so what is pointed to is near." In other words, the Prophet ﷺ is standing in Makkah as he recites, so he says "this." And *al-amin*, "secure," al-Muyassar explains as "safe from every fear."
 
-Now look at the whole picture. Al-Sa'di says that Allah swore "by these holy places that He chose, and from which He sent the best of the prophets." Three places, three messages: the land of Jesus, the mountain of Moses (Musa), and the city of Muhammad ﷺ. And Ibn Kathir says the order was "by the noble, then by what is nobler than it, then by what is noblest of them both." In other words, each place is nobler than the one before it, until you reach Makkah.
+Now look at the whole picture. Al-Sa'di says that Allah swore "by these holy places that He chose, and from which He sent the best of the prophets." Three places, three messages: the land of Jesus, the mountain of Moses, and the city of Muhammad ﷺ. And Ibn Kathir says the order was "by the noble, then by what is nobler than it, then by what is noblest of them both." In other words, each place is nobler than the one before it, until you reach Makkah.
 
 And the surah is called At-Tin (The Fig), and al-Muyassar says: "because it opens with Allah swearing by the fig." And Ibn 'Ashur says that its name in most copies of the Qur'an is "Surah Wat-Tin," with the "wa," meaning by its first word. And it came down in Makkah according to most scholars.
 

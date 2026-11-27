@@ -26,7 +26,7 @@ Stop here for a moment. Did you notice something? The words repeat. Nearly the s
 
 Ibn 'Uthaymeen states an important rule that will help you with the whole Qur'an: "There is nothing in the Qur'an repeated without a benefit." In other words, if you see repetition, look for the difference, because there is definitely a difference.
 
-And here the difference is subtle. Focus on the words. The first time He said: *la a'budu*, "I do not worship," and that's a verb. The second time He said: *wa la ana 'abidun*, "nor will I be a worshipper," and that's a description.
+And here the difference is subtle. Focus on the words. The first time He said: *la a'budu*, "I do not worship," and that's a verb. The second time He said: *wa la ana 'abidun*, {{109:4|nor will I be a worshipper}}, and that's a description.
 
 Take an example from your own life. There's a difference between someone who says "I don't smoke" and someone who says "I'm not a smoker." The first is talking about what he does. The second is talking about who he is in the first place.
 
@@ -36,7 +36,7 @@ And notice how exactly this answers their offer. They said "a year and a year." 
 
 {{109:6|For you is your religion, and for me is my religion}}. This is the last ayah, and the most famous one.
 
-And some people understand it wrongly, as if it's saying "everyone does their own thing, and it's all fine." But al-Sa'di explains it: "You are free of what I do, and I am free of what you do." In other words, it's a clear line between me and you. Not a polite nicety, and not "we're all the same." It's a parting of ways: this is my path, and that is your path, and they don't mix.
+And some people understand it wrongly, as if it's saying "everyone does their own thing, and it's all fine." But al-Sa'di explains it with the words of another ayah: {{10:41|You are disassociated from what I do, and I am disassociated from what you do}}. In other words, it's a clear line between me and you. Not a polite nicety, and not "we're all the same." It's a parting of ways: this is my path, and that is your path, and they don't mix.
 
 And here you understand why it's called "Al-Muqashqishah," the one that clears: because it clears you of shirk, of associating partners with Allah, and cleans your heart of any mixture.
 
@@ -57,7 +57,7 @@ But before that, think: what is the thing they keep offering you to give up "jus
 
 - Quraysh's offer of "a year and a year" and their giving up hope after hearing it: Ibn 'Ashur, from Ibn Ishaq and al-Wahidi, and Ibn Kathir with the wording "and it was said." (It is narrated, not attributed to the Sahih collections.)
 - The surah being Makkan, its names, and the meaning of "Al-Muqashqishah": Ibn 'Ashur.
-- "Openly and declaring it," "has become a fixed description," and "You are free of what I do": al-Sa'di.
+- "Openly and declaring it," "has become a fixed description," and "You are disassociated from what I do" (the words of 10:41): al-Sa'di.
 - "Announces to them by calling out," the rule "nothing in it is repeated without a benefit," the saying of Ibn Taymiyyah, and the two surahs of sincerity: Ibn 'Uthaymeen.
 - Reciting it in the two units of prayer after tawaf: Sahih Muslim (1218), from Jabir. And in the two units before Fajr: Sahih Muslim (726), from Abu Hurayrah.
 - The hadith of Nawfal "then sleep at its end": Musnad Ahmad, as cited by Ibn Kathir. (Its grading needs confirming.)

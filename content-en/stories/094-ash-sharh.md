@@ -38,7 +38,7 @@ First: notice the word "with." He didn't say "after hardship." He said "with." A
 
 And second, and this is what many scholars of tafsir (explanation of the Qur'an) love: the ayah is repeated. But notice the difference between the two words. In Arabic, *al-'usr*, "the hardship," comes with *al-*, "the." And *yusra*, "ease," comes without it. And what's the difference? Al-Sa'di explains: "Making 'hardship' definite in the two ayahs shows that it is one, and making 'ease' indefinite shows that it is repeated." In other words, the hardship both times is the same one: one single hardship. But the ease each time is a new ease. So you end up with one hardship, and two eases. And Ibn 'Ashur looks at it from another angle: that the repetition itself is emphasis, meaning ease wins out over hardship.
 
-That's why it's reported from Ibn 'Abbas, as Ibn 'Uthaymeen passes on, that he said at this ayah: "One hardship will never overcome two eases." (It's also reported as the Prophet's own words, *mursal*, with a link missing in its chain, through al-Hasan, as Ibn Kathir mentions, and its grading needs confirming.)
+That's why it's reported from Ibn 'Abbas, as Ibn 'Uthaymeen passes on, that he said at this ayah: "One hardship will never overcome two eases." (It's also reported as the Prophet's own words, *mursal* (a report missing the Companion in its chain), through al-Hasan, as Ibn Kathir mentions, and its grading needs confirming.)
 
 And Ibn 'Ashur says this promise means that "whenever a hardship comes to him, he will find ease in his affair." In other words, this is a rule, not a one-off.
 
@@ -54,7 +54,7 @@ And there's a second view that al-Sa'di mentions: when you've finished the praye
 
 And {{94:8|And to your Lord direct [your] longing}}. Ibn 'Ashur notices that *ila rabbika*, "to your Lord," comes before *farghab*, "direct your longing," and this means: "towards Him, and not towards anyone else, is your longing to be." Everything you wish for, ask Him alone for it.
 
-And the surah is called Ash-Sharh (The Opening Up of the Chest), and al-Muyassar, a simplified tafsir, says: "because it opens with Allah, glorified and exalted is He, reminding our Prophet Muhammad ﷺ of His favour in expanding his chest." And Ibn 'Ashur says its name in Sahih al-Bukhari is "Surah Alam Nashrah." And it is Makkan, revealed in Makkah, by agreement.
+And the surah is called Ash-Sharh (The Opening Up of the Chest), and al-Muyassar, a concise modern tafsir, says: "because it opens with Allah, glorified and exalted is He, reminding our Prophet Muhammad ﷺ of His favour in expanding his chest." And Ibn 'Ashur says its name in Sahih al-Bukhari is "Surah Alam Nashrah." And it is Makkan, revealed in Makkah, by agreement.
 
 Now look at the beginning of the surah and its end. Its beginning is all Allah's actions: We expanded, We removed, We raised. And its end is all your actions: stand up, direct your longing. And this is exactly what al-Biqa'i says about its purpose: that thanking Him for a blessing is "by toiling in the worship of Allah and longing for Him." Allah gave to you, so get up and give thanks through action.
 
@@ -71,7 +71,7 @@ But first: what is the hardship you're in right now? And where is the ease that'
 - "One hardship will never overcome two eases" from Ibn 'Abbas, and "tire yourself for another work": Ibn 'Uthaymeen.
 - "whenever a hardship comes to him," putting "to your Lord" first to make it exclusive, the names of the surah, its being Makkan, its coming down after Ad-Duha, and the saying of Tawus and 'Umar ibn 'Abd al-'Aziz: Ibn 'Ashur.
 - The reason for the name: al-Muyassar.
-- "One hardship will never overcome two eases" as the Prophet's words: a *mursal* report of al-Hasan in Ibn Jarir (al-Tabari). (Its grading needs confirming.)
+- "One hardship will never overcome two eases" as the Prophet's words: a *mursal* report of al-Hasan in al-Tabari. (Its grading needs confirming.)
 - The parallel between Allah's actions at its beginning and the servant's actions at its end, and the link to Al-Kawthar: an editorial note that needs review.
 
 </details>

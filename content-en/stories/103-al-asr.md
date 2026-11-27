@@ -22,7 +22,7 @@ The *wa* (و) here, the little "and" at the start, is the *waw* of oaths. In oth
 
 Time. The hours and the days you live through. And why swear by time in particular? Ibn 'Uthaymeen answers: "because of the changing conditions that happen in it," and he lists them: "hardship and ease, war and peace, health and sickness." Time is the place where everything in your life happens. It's the stage on which you play your part.
 
-And a small pause here: Allah swears by whatever He wills of His creation. But we don't. Al-Muyassar, a simplified tafsir (explanation of the Qur'an), points out: "It is not permissible for a servant to swear by anything except Allah."
+And a small pause here: Allah swears by whatever He wills of His creation. But we don't. Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), points out: "It is not permissible for a servant to swear by anything except Allah."
 
 And there's something lovely in the name itself. Al-Biqa'i notices that the word *al-'asr* (العصر) carries the meaning of *'asir*, juice, from the verb for squeezing something. He says: "For pressing draws out the essence of what is pressed and sets apart its purest part." Like when you squeeze an orange: the pure juice comes out, and the peel is left behind. And it's as if the surah squeezes all of humanity and brings out the purest of them for you.
 
@@ -42,7 +42,7 @@ So, does anyone escape?
 
 Four qualities. Let me lay them out for you one by one.
 
-The first: {{103:3|have believed}}. And faith isn't a vague word. For this, Ibn 'Uthaymeen goes back to the hadith (a report of the Prophet's words) of Jibril (Gabriel) in Sahih Muslim, when Jibril asked the Prophet about faith, and he said: that you believe in Allah, His angels, His books, His messengers, the Last Day, and the divine decree, its good and its bad. Six pillars.
+The first: {{103:3|have believed}}. And faith isn't a vague word. For this, Ibn 'Uthaymeen goes back to the hadith (a report of the Prophet's words) of Gabriel (Jibril) in Sahih Muslim, when Gabriel asked the Prophet about faith, and he said: that you believe in Allah, His angels, His books, His messengers, the Last Day, and the divine decree, its good and its bad. Six pillars.
 
 The second: {{103:3|and done righteous deeds}}. Faith has to come out in what you do. Not just in what's in your heart.
 
@@ -64,7 +64,7 @@ But first: what is the thing that takes up your time every day, and that, if you
 - One of the three shortest surahs, its being Makkan, and its order of revelation: Ibn 'Ashur.
 - The report about the Companions meeting and reciting Surah Al-'Asr: Ibn Kathir, from al-Tabarani. (Its grading needs confirming.)
 - Al-Shafi'i's saying and its explanation "enough for them as an admonition": Ibn 'Uthaymeen.
-- *Al-'asr* as time and the changing conditions in it, putting "every" in place of "the," *fi* for containment and the loss that surrounds, and the pillars of faith from the hadith of Jibril (Muslim 8): Ibn 'Uthaymeen.
+- *Al-'asr* as time and the changing conditions in it, putting "every" in place of "the," *fi* for containment and the loss that surrounds, and the pillars of faith from the hadith of Gabriel (Muslim 8): Ibn 'Uthaymeen.
 - "the night and the day, the setting of the servants' actions," "loss has levels," the three kinds of patience, and perfecting oneself and others: al-Sa'di.
 - "It is not permissible for a servant to swear by anything except Allah": al-Muyassar.
 - "pressing draws out the essence of what is pressed," and the link to Surah At-Takathur: al-Biqa'i, Nazm al-Durar.

@@ -34,7 +34,7 @@ Woe to those who pray?! The people who pray? "Woe" (*wayl*) is a word of severe 
 
 {{107:5|[But] who are heedless of their prayer}}.
 
-And here there's a small word that makes a big difference: *'an*, "of." Ibn Kathir quotes one of the Tabi'un (the generation after the Companions), named 'Ata' ibn Dinar, who said: "Praise be to Allah, who said: heedless *of* their prayer, and did not say: heedless *in* their prayer."
+And here there's a small word that makes a big difference: *'an*, "of." Ibn Kathir quotes one of the Tabi'un (the generation after the Companions), named 'Ata' ibn Dinar, who said: "Praise be to Allah, who said: {{107:5|heedless of their prayer}}, and did not say: heedless *in* their prayer."
 
 Why does he praise Allah for this one little word? Because "in their prayer" would mean that while you're inside the prayer your mind wanders, you forget how many units you've prayed, you think about your work. And that happens to everyone; even the Prophet became forgetful in his prayer, as al-Sa'di and Ibn 'Uthaymeen mention. If He had said "in their prayer," we'd all be included.
 

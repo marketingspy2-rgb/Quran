@@ -40,7 +40,7 @@ The *fa* here, the "so" at the start of *fal-ya'budu*, "so let them worship" (th
 
 And worship isn't just prayer. Ibn 'Uthaymeen explains it as humbling yourself before Allah, together with love and reverence. In other words, you submit to Him, while you love Him, and while you hold Him in awe. All three together.
 
-And notice: "the Lord of this House." Allah is the Lord of everything, so why did He say "the House" in particular? Al-Sa'di says: "Allah singled out His lordship over the House because of its virtue and honor; otherwise, He is the Lord of everything." In other words, Quraysh was proud to be the Ka'bah's neighbors, and lived off its blessing. So the surah tells them: this House you're so proud of has a Lord. Worship Him.
+And notice: {{106:3|the Lord of this House}}. Allah is the Lord of everything, so why did He say "the House" in particular? Al-Sa'di says: "Allah singled out His lordship over the House because of its virtue and honor; otherwise, He is the Lord of everything." In other words, Quraysh was proud to be the Ka'bah's neighbors, and lived off its blessing. So the surah tells them: this House you're so proud of has a Lord. Worship Him.
 
 And there's a nice piece of advice from Ibn 'Uthaymeen for when you're reciting. He says: it's good to pause after {{106:3|Let them worship the Lord of this House}}, and then start {{106:4|Who has fed them}}. Because "who" (*alladhi*) is talking about the Lord, not about the House. So if you join them together, the meaning might get muddled for the person listening to you, since in Arabic the word could seem to describe either.
 

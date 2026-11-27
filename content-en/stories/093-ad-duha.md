@@ -8,7 +8,7 @@ In Ash-Sharh you saw the blessings Allah counted out for His Prophet: a chest th
 
 Let me tell you the story of this surah from the very beginning, and we'll walk through it one ayah (verse) at a time.
 
-The first thing you need to know: revelation, called *wahy*, used to come down to the Prophet ﷺ. Wahy is the speech of Allah that the angel Jibril (Gabriel) carried to the Prophet, and that is where the Qur'an came from. So the Prophet lived in constant contact with the heavens, and he had grown used to it.
+The first thing you need to know: revelation, called *wahy*, used to come down to the Prophet ﷺ. Wahy is the speech of Allah that the angel Gabriel (Jibril) carried to the Prophet, and that is where the Qur'an came from. So the Prophet lived in constant contact with the heavens, and he had grown used to it.
 
 Then one day he fell ill, and for a night or two he didn't get up to pray at night. A woman from the idol-worshippers of Makkah, the people who called him a liar and mocked him, came and said to him: "I see your devil has finally left you." She meant: whoever brings you these words is a devil, and look, he has abandoned you and gone.
 

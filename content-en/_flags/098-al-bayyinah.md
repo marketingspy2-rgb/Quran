@@ -5,3 +5,4 @@
 - [aqidah] paragraph 25 (disbelievers among the People of the Scripture in Hell forever, "because they knew the truth, and left it"): translated literally, no softening.
 - [aqidah] paragraph 20 ("Moses, Jesus and Muhammad, peace be upon them, all came with the same foundation"): translated as is.
 - [term] paragraph 21 (*hunafa'*, tawhid, shirk): glossed briefly as "the belief in the oneness of Allah" and "associating partners with Allah".
+- [hadith] paragraph 4 (review stories-r13): the words the Prophet was told to recite, «لم يكن الذين كفروا», now also carry a Saheeh token (98:1) after the transliteration, following the rule that an ayah quoted inside a hadith is a token.

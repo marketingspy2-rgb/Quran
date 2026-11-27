@@ -76,7 +76,7 @@ An orphan from among your relatives. And al-Muyassar says that in him "the merit
 
 {{90:17|And then being among those who believed and advised one another to patience and advised one another to compassion}}.
 
-Remember Al-'Asr (Time)? {{103:3|and advised each other to truth and advised each other to patience}}. And here: "advised one another to patience and advised one another to compassion." That is, you urge others to show mercy to people. Al-Sa'di explains *marhamah*, "compassion": "giving to those of them in need, and teaching those of them who do not know," and he says: "and that he loves for them what he loves for himself."
+Remember Al-'Asr (Time)? {{103:3|and advised each other to truth and advised each other to patience}}. And here: {{90:17|advised one another to patience and advised one another to compassion}}. That is, you urge others to show mercy to people. Al-Sa'di explains *marhamah*, "compassion": "giving to those of them in need, and teaching those of them who do not know," and he says: "and that he loves for them what he loves for himself."
 
 {{90:18-20|Those are the companions of the right. But they who disbelieved in Our signs - those are the companions of the left. Over them will be fire closed in}}.
 

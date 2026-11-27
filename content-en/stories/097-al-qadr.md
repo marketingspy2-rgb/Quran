@@ -10,7 +10,7 @@ In Al-Bayyinah you saw people who were tied up in what they were in, who wouldn'
 
 Notice something. In Arabic the word is *anzalnahu*, "We sent *it* down." Sent down what? It doesn't actually say "the Qur'an"; the English translation adds that to make the meaning clear. Al-Biqa'i says the Qur'an is so present in every heart that it doesn't need to be mentioned by name. You say "We sent it down," and everyone knows what's meant. And that is a way of honouring it.
 
-Al-Sa'di says: "Allah the Exalted began sending down the Qur'an in Ramadan, on the Night of Decree." In other words, the very first part of the Qur'an to come down came down on this night. And al-Muyassar, a simplified tafsir (explanation of the Qur'an), explains it: "We sent down the Qur'an on the night of honour and virtue."
+Al-Sa'di says: "Allah the Exalted began sending down the Qur'an in Ramadan, on the Night of Decree." In other words, the very first part of the Qur'an to come down came down on this night. And al-Muyassar, a concise modern tafsir (explanation of the Qur'an), explains it: "We sent down the Qur'an on the night of honour and virtue."
 
 So why is it called *Laylat al-Qadr*, "the Night of Decree"? Al-Sa'di mentions two reasons. "Because of how great its standing and its virtue are with Allah." In other words, a night that has *qadr*, standing, the way you'd say: so-and-so is a man of standing. And the second reason: "because in it is decreed what will happen in the year, of life spans and provision." In other words, on it is written what will happen during the year.
 
@@ -30,7 +30,7 @@ And in al-Bukhari and Muslim, the Prophet ﷺ said: "Whoever stands in prayer on
 
 {{97:4|The angels and the Spirit descend therein by permission of their Lord for every matter}}.
 
-"The Spirit" here is Jibril (Gabriel), peace be upon him. And al-Muyassar says: "the angels and Jibril come down in great numbers." And Ibn 'Uthaymeen describes the scene: the angels live in the heavens, and they come down "little by little until they fill the earth."
+"The Spirit" here is Gabriel (Jibril) (peace be upon him). And al-Muyassar says: "the angels and Gabriel come down in great numbers." And Ibn 'Uthaymeen describes the scene: the angels live in the heavens, and they come down "little by little until they fill the earth."
 
 Imagine: the night you're in, in your room or in the mosque, and the whole earth full of angels. And Ibn 'Uthaymeen says that the angels coming down is "a sign of mercy, good and blessing." In other words, wherever the angels come down, good comes down.
 
@@ -59,7 +59,7 @@ But first: if you knew you had one night worth your whole lifetime, what's the f
 
 - The Qur'an not being named in "We sent it down" because it is present in the hearts, the purpose of the surah, and the link to Surah Al-'Alaq: al-Biqa'i, Nazm al-Durar.
 - The revelation beginning in Ramadan, the two reasons for the name, "its matter is lofty," "eighty-odd years," "safe from every harm," its time from sunset to dawn, the last ten nights and the odd ones, its remaining every year, and the i'tikaf of the Prophet ﷺ: al-Sa'di.
-- "the night of honour and virtue," the reason for the surah's name, deeds on it being better than a thousand months, "the angels and Jibril come down in great numbers," and "it is all security": al-Muyassar.
+- "the night of honour and virtue," the reason for the surah's name, deeds on it being better than a thousand months, "the angels and Gabriel come down in great numbers," and "it is all security": al-Muyassar.
 - The angels coming down "until they fill the earth," "a sign of mercy, good and blessing," and the meaning of peace as safety from sins: Ibn 'Uthaymeen.
 - Its being Makkan according to most, and the view that it is Madinan: Ibn 'Ashur.
 - "Whoever stands in prayer on the Night of Decree out of faith and seeking reward": al-Bukhari (1901) and Muslim (760).

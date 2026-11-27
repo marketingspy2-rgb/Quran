@@ -64,7 +64,7 @@ But before you go: the last time you finished something you'd worked hard on, an
 - "The last surah of the Qur'an to come down complete": from Ibn 'Abbas, as cited by Ibn Kathir (its origin is in Sahih Muslim 3024).
 - The name "the Farewell" from Ibn Mas'ud, the surah being Madinan, and "the conquest" being the conquest of Makkah: Ibn 'Ashur.
 - The meaning of victory, the Year of Delegations, the meaning of forgiveness, and pointing out the unexpected command: Ibn 'Uthaymeen.
-- "Go, for you are free": from the books of the Prophet's biography (sirah). (Given as "it is narrated," not attributed to the Sahih collections.)
+- "Go, for you are the freed ones": from the books of the Prophet's biography (sirah). (Given as "it is narrated," not attributed to the Sahih collections.)
 - Sealing virtuous deeds with seeking forgiveness, and the sign that his term was near: al-Sa'di.
 - Seeking forgiveness three times after the closing salam of the prayer: Sahih Muslim (591), from Thawban.
 - The story of 'Umar and Ibn 'Abbas: Sahih al-Bukhari (4970).

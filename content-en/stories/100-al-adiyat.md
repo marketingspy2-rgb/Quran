@@ -54,7 +54,7 @@ And then the surah turns the scene around once more:
 
 {{100:9-10|But does he not know that when the contents of the graves are scattered, And that within the breasts is obtained}}.
 
-*Bu'thira*, "are scattered," means turned over so that what's inside comes out. The graves open up, and people come out. And "that within the breasts is obtained" means what's in the hearts is laid bare. Al-Sa'di says: "So the secret became public, and the hidden became plain." Every intention you hid comes out.
+*Bu'thira*, "are scattered," means turned over so that what's inside comes out. The graves open up, and people come out. And {{100:10|that within the breasts is obtained}} means what's in the hearts is laid bare. Al-Sa'di says: "So the secret became public, and the hidden became plain." Every intention you hid comes out.
 
 {{100:11|Indeed, their Lord with them, that Day, is [fully] Acquainted}}.
 

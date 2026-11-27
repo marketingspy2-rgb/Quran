@@ -91,7 +91,7 @@ But first: when was the last time you stayed long in your prostration, and made 
 - "the first mercy with which Allah had mercy on His servants," "where did you gather it from?", its coming down about Abu Jahl, admonishing him "in the best way first," and the Prophet ﷺ prostrating at it: Ibn Kathir.
 - "with his heart trembling," *kalla* meaning truly, "man" for the species, "self-sufficient through health, he forgets sickness," the explanation of "Do not obey him," and prostration as a pillar: Ibn 'Uthaymeen.
 - "If I see Muhammad praying at the Ka'bah": Sahih al-Bukhari (4958).
-- "a trench of fire, and terror, and wings": Sahih Muslim (2797), with the wording in Ibn Jarir (al-Tabari) as Ibn Kathir reports it.
+- "a trench of fire, and terror, and wings": Sahih Muslim (2797), with the wording in al-Tabari as Ibn Kathir reports it.
 - "I have more people in my gathering than anyone in this valley": Ahmad and al-Tirmidhi (3349), and al-Tirmidhi said: *hasan gharib sahih*, and the wording is Ahmad's. (Needs confirming.)
 - "The closest a servant is to his Lord is while he is prostrating": Sahih Muslim (482).
 - The Companions prostrating at it with the Prophet ﷺ: Sahih Muslim (578), from Abu Hurayrah.

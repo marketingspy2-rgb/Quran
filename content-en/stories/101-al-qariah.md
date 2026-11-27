@@ -10,7 +10,7 @@ Imagine you're asleep at night, and suddenly someone pounds on the door. Not a l
 
 {{101:1|The Striking Calamity}}.
 
-*Qar'* is a hard blow, like when you pound on a door. And *al-qari'ah*, "the Striking Calamity," is one of the names of the Day of Resurrection. Al-Sa'di says: "It was named that because it strikes people and alarms them with its terrors." And al-Muyassar, a simplified tafsir (explanation of the Qur'an), says it "strikes people's hearts." In other words, the knock isn't on the door; it's on the heart.
+*Qar'* is a hard blow, like when you pound on a door. And *al-qari'ah*, "the Striking Calamity," is one of the names of the Day of Resurrection. Al-Sa'di says: "It was named that because it strikes people and alarms them with its terrors." And al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says it "strikes people's hearts." In other words, the knock isn't on the door; it's on the heart.
 
 And this surah has no other name, as Ibn 'Ashur mentions. And it came down in Makkah, by agreement.
 
@@ -20,7 +20,7 @@ What is the Striking Calamity? A question. And instead of answering, He adds to 
 
 {{101:3|And what can make you know what is the Striking Calamity}}.
 
-And you, do you know what it is? Three times the word repeats: the Striking Calamity, what is the Striking Calamity, and what can make you know what is the Striking Calamity. And each time it's heavier than the time before. Al-Sa'di says this is to show how great and how tremendous the matter is. It's as if someone says to you: something has happened. And you ask him: what is it? And he says: you can't even imagine. You feel the answer is bigger than words.
+And you, do you know what it is? Three times the word repeats: {{101:1-3|The Striking Calamity. What is the Striking Calamity. And what can make you know what is the Striking Calamity}}. And each time it's heavier than the time before. Al-Sa'di says this is to show how great and how tremendous the matter is. It's as if someone says to you: something has happened. And you ask him: what is it? And he says: you can't even imagine. You feel the answer is bigger than words.
 
 And then the answer comes, in two pictures:
 
