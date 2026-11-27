@@ -1,0 +1,17 @@
+- [other] 7.body: the prep marked «فِي سَبِيلِ اللَّهِ» as ⟨VERSE 9:19 (or 9:20, 9:34, 9:38)⟩, but the context is the eight zakah categories of 9:60. Rendered as {{9:60|and for the cause of Allah}}, so the checker still reports "ayah 9:19 ... no token" for this unit. The marker needs fixing to 9:60; the other category phrases are also tokened as 9:60.
+- [ruling] 5.body: the 2:184 token is given as "And upon those who are able - a ransom of feeding a poor person", leaving out Saheeh's brackets "[to fast, but with hardship]" and "[as substitute]", because the brackets take one side of the two views (abrogated / about the very old) that the paragraph lays out.
+- [term] 5.body, 8.body, 8.do.3: taqwa. Saheeh gives "that you may become righteous" (2:183) and "fear of Allah" (2:197). Explained in prose as *taqwa*, being mindful of Allah and guarding yourself against His displeasure.
+- [attribute] 9.body, 9.src.0.q: "indeed I am near" (2:186) and al-Mukhtasar's "near to them, knowing their circumstances, hearing their du'a" are translated literally.
+- [attribute] 9.h.0.q: "He is with you; He is All-Hearing, Near" is translated literally, with no interpretation.
+- [attribute] 16.body: in 5:94 the Arabic literally says "that Allah may know (*li-ya'lama*) those who fear Him unseen". Saheeh's "make evident" is kept, with a note on the literal wording.
+- [hadith] 13.h.0.q: the ayah inside 'A'ishah's report ("la yu'akhidhukum Allah bil-laghw fi aymanikum") is tokened as 5:89. Its Arabic matches 2:225 word for word, and al-Bukhari places it under Surah Al-Ma'idah. Please check which ref the app wants.
+- [hadith] 3.h.0.q: the Prophet's prayer against the polytheists ("May Allah fill their houses and their graves with fire") is translated as is.
+- [hadith] 17.h.0.q: "raghima anfuh" is rendered "May his nose be rubbed in the dust" (repeated three times). The prose (17.body) follows the Arabic: "prayed three times for loss".
+- [ruling] 18.body: the 2:228 token keeps Saheeh's bracket "[in responsibility and authority]". *Qiwamah* is glossed as "the husband's responsibility for leading and providing for the family", and the al-Mukhtasar explanation (qiwamah and divorce) is translated faithfully.
+- [arabic] 10.body: al-Sa'di's point that *min* ("some of") in "an taqsuru min al-salah" means only part of the prayer is shortened does not show in Saheeh's "for shortening the prayer". It is explained in prose, with a bracketed note on Saheeh's rendering.
+- [arabic] 3.body: the point "hafizu = guard, not just pray" is explained against Saheeh's "Maintain with care". *Rijalan* ("on foot", not "men") is explained against Saheeh's "on foot".
+- [arabic] 15.body: 24:36 says *buyut* ("houses"), which Saheeh renders "mosques". A bracketed note was added. *'Asa* ("it is expected") is explained as "perhaps", which from Allah is binding.
+- [term] 20.body: *'awrat* in 24:58 (Saheeh: "three times of privacy") is explained as times of exposure.
+- [term] 18.body: *al-ma'ruf* (Saheeh: "kindness") is explained as the good that people recognize and approve of.
+- [other] 3.h.0.k: this unit is labeled kind "hadith", but it is a chapter name (كتاب المساجد ومواضع الصلاة). Rendered as "Book of Mosques and Places of Prayer".
+- [ruling] 20.src.2.q: al-Sa'di's "the master and the guardian of a child ... their slaves" is translated literally.
