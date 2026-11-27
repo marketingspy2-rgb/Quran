@@ -162,7 +162,7 @@ But then he says that the only thing that held their punishment back was this: "
 
 One is on clear evidence, meaning he sees the road. And one is {{47:14|him to whom the evil of his work has been made attractive}}, meaning he sees what's wrong as beautiful.
 
-And al-Sa'di describes the second: "like one who is blind in the heart, who has rejected the truth and led others astray from it, and followed his desire without guidance from Allah, and yet he sees that what he is upon is the truth."
+And al-Sa'di describes the second: "like one who is blind in the heart, who has rejected the truth and lost it, and {{28:50|follows his desire without guidance from Allah}}, and yet he sees that what he is upon is the truth."
 
 "Blind in the heart." And remember the last part, the one we called "Do you see?" There, the question was about the eye. And here we learn that real blindness is in the heart.
 
@@ -240,7 +240,7 @@ In other words, "there is no deity except Allah" isn't a phrase you only say wit
 
 So how does the heart come to know it? Al-Sa'di counts eight ways. Let me tell you the most important.
 
-The first, which he calls "rather, the greatest of them": "reflecting on His names, His attributes and His actions, which point to His perfection, His greatness and His majesty." In other words, the more you get to know Allah, the more you know there is no god besides Him.
+The first, which he calls "rather, the greatest of them": "reflecting on His names, His attributes and His actions, which point to His perfection, His greatness and His majesty." In other words, the more you get to know Allah, the more you know there is no deity besides Him.
 
 And the third: "knowing that He alone grants the outward and inward blessings." In other words, every blessing you have is from Him. And this, al-Sa'di says, "requires that the heart be attached to Him and love Him."
 

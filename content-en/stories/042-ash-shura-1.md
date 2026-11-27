@@ -148,7 +148,7 @@ Remember Al-Jathiyah (The Kneeling)? {{45:17|And they did not differ except afte
 
 Almost the same words. And the same cause: *baghy*, jealous animosity.
 
-And al-Sa'di explains *baghy* here: "For they hated one another and envied one another, and quarrelling and enmity arose between them, and so the differing happened."
+And al-Sa'di explains *baghy* here: "For they hated one another and envied one another, and quarreling and enmity arose between them, and so the differing happened."
 
 The differing didn't come from a lack of knowledge. It came from envy and enmity.
 
@@ -211,7 +211,7 @@ In other words, Allah has given you two things. A Book that tells you the truth.
 
 And al-Sa'di says something directly connected to Az-Zukhruf: "As for one who is deceived by gilded phrases and glossy words, and whose insight does not get through to the intended meaning, he is not one of the people of this matter."
 
-"Gilded" here is *muzakhrafah*, from the same root as *zukhruf*. In other words, there is speech that glitters like gold, but there's nothing behind it. Like Pharaoh's words, with which he made his people take things lightly.
+"Gilded" here is *muzakhrafah*, from the same root as *zukhruf*. In other words, there is speech that glitters like gold, but there's nothing behind it. Like Pharaoh's words, with which he made light of his people.
 
 ## Fearful
 
@@ -223,7 +223,7 @@ And al-Sa'di explains that the believers are afraid because they know their Lord
 
 The believer isn't deceived by his own deeds. He always feels he has fallen short.
 
-And al-Sa'di uses the Prophet's ﷺ comparison for this world: "like a rider who took a midday rest in the shade of a tree, then moved on and left it." *Qala* means he rested in the heat of midday. A traveller who stopped under a tree for a little while, and then carried on. And the Prophet ﷺ said: "I am nothing in this world but like a rider who sought shade under a tree, then went off and left it" (narrated by al-Tirmidhi, who graded it sahih, authentic).
+And al-Sa'di uses the Prophet's ﷺ comparison for this world: "like a rider who took a midday rest in the shade of a tree, then moved on and left it." *Qala* means he rested in the heat of midday. A traveler who stopped under a tree for a little while, and then carried on. And the Prophet ﷺ said: "I am nothing in this world but like a rider who sought shade under a tree, then went off and left it" (narrated by al-Tirmidhi, who graded it sahih, authentic).
 
 ## Subtle and kind
 

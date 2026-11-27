@@ -108,7 +108,7 @@ Ibn Kathir says: "This is by way of drawing attention, through the journey of th
 
 Every time you ride and travel, remember there's another, bigger journey. Your journey to Allah.
 
-And Ibn Kathir mentions that 'Ali ibn Abi Talib mounted a riding animal, said the supplication, praised Allah three times, declared Allah's greatness three times, and said: "Glory be to You, there is no god but You. I have wronged myself, so forgive me." And then he laughed. So they asked him why he laughed. He said he had seen the Prophet ﷺ do the same thing and laugh. And he asked him, and the Prophet ﷺ said: "The Lord marvels at His servant when he says: My Lord, forgive me. And He says: My servant knows that no one forgives sins but Me."
+And Ibn Kathir mentions that 'Ali ibn Abi Talib mounted a riding animal, said the supplication, praised Allah three times, declared Allah's greatness three times, and said: "Glory be to You, there is no deity except You. I have wronged myself, so forgive me." And then he laughed. So they asked him why he laughed. He said he had seen the Prophet ﷺ do the same thing and laugh. And he asked him, and the Prophet ﷺ said: "The Lord marvels at His servant when he says: My Lord, forgive me. And He says: My servant knows that no one forgives sins but Me."
 
 (This hadith, a report of the Prophet's words, is in Ahmad, Abu Dawud, al-Tirmidhi and al-Nasa'i. An editorial note that needs review)
 

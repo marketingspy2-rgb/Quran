@@ -30,7 +30,7 @@ The One who created you and knew what sets your body right surely knows what set
 
 {{43:28|a word remaining}}. What is it? Al-Sa'di says: "Making worship sincerely for Allah alone, and disowning the worship of anything besides Him."
 
-In other words, *la ilaha illa Allah*, there is no god but Allah. Abraham left it to his children and grandchildren. {{43:28|that they might return [to it]}}. If any of them got lost, he could come back to it.
+In other words, *la ilaha illa Allah*, there is no deity except Allah. Abraham left it to his children and grandchildren. {{43:28|that they might return [to it]}}. If any of them got lost, he could come back to it.
 
 And here's the irony. The idol-worshippers say: we follow our fathers. But if they truly followed their father Abraham, they would have said the same word he said.
 

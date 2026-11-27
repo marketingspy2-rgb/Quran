@@ -190,7 +190,7 @@ And al-Sa'di says that in following this Shari'ah there is "everlasting happines
 
 In other words, if you followed them, what would they give you? Nothing. On the Day of Resurrection everyone will be busy with himself.
 
-But {{45:19|Allah is the protector of the righteous}}. And al-Sa'di says: "He brings them out of the darkness into the light because of their *taqwa*," their mindfulness of Allah.
+But {{45:19|Allah is the protector of the righteous}}. And al-Sa'di says: "{{2:257|He brings them out from darknesses into the light}} because of their *taqwa*," their mindfulness of Allah.
 
 ## Lights of insight
 

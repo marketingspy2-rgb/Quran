@@ -76,7 +76,7 @@ And here is the secret. Allah saw the treaty with different eyes than theirs. Th
 
 Al-Sa'di explains why it is a conquest: "And the reason for that is that when people became safe from one another, the circle of the call to the religion of Allah, the Mighty and Majestic, grew wide."
 
-Before the treaty, there was war. Nobody could come and hear about Islam calmly. After the treaty, there was safety. People started talking to each other. And al-Sa'di says: "So in that period people entered the religion of Allah in crowds."
+Before the treaty, there was war. Nobody could come and hear about Islam calmly. After the treaty, there was safety. People started talking to each other. And al-Sa'di says: "So in that period people entered {{110:2|into the religion of Allah in multitudes}}."
 
 That's why the Companions themselves came to understand it later. Ibn Kathir reports from Ibn Mas'ud: "You count the conquest as the conquest of Makkah, but we count the conquest as the treaty of al-Hudaybiyah."
 
@@ -164,7 +164,7 @@ And notice that {{48:7|And to Allah belong the soldiers of the heavens and the e
 
 Here there's something lovely that ties Al-Fath to Al-Hujurat. Al-Hujurat began with good manners toward the Prophet ﷺ. And here: {{48:9|and honor him and respect the Prophet}}.
 
-Al-Sa'di explains: "That is: that you magnify him, revere him, and fulfil his rights."
+Al-Sa'di explains: "That is: that you magnify him, revere him, and fulfill his rights."
 
 But pay attention: "and exalt Him." Who does this pronoun go back to? Al-Sa'di makes a precise distinction. He says the ayah mentioned three things:
 

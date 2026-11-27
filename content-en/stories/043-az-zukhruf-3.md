@@ -4,7 +4,7 @@
 
 ## An argument
 
-In the last episode we saw Pharaoh making his people take things lightly, with gold and with rivers. Now we go back to Makkah, to a debate that took place between the Prophet ﷺ and Quraysh, the tribe that ruled Makkah.
+In the last episode we saw Pharaoh making light of his people with gold and with rivers. Now we go back to Makkah, to a debate that took place between the Prophet ﷺ and Quraysh, the tribe that ruled Makkah.
 
 {{43:57|And when the son of Mary was presented as an example, immediately your people laughed aloud}}
 
@@ -22,7 +22,7 @@ And they were delighted. Ibn Kathir reports from Ibn 'Abbas that *yasiddun*, whi
 
 But the ayah exposes them: {{43:58|They did not present the comparison except for [mere] argument. But, [in fact], they are a people prone to dispute}}.
 
-They know the argument is weak. They just want to argue, that's all. *Khasimun*, {{43:58|prone to dispute}}, means they love quarrelling.
+They know the argument is weak. They just want to argue, that's all. *Khasimun*, {{43:58|prone to dispute}}, means they love quarreling.
 
 And al-Sa'di says it is "one of the weakest and most baseless of doubts." Why? Because forbidding the worship of Jesus doesn't mean Jesus is bad. It means worship belongs to Allah alone. "Because worship is the right of Allah the Exalted; no one of the creation deserves it, not the angels brought near, nor the prophets sent as messengers."
 
@@ -204,7 +204,7 @@ And right after it: {{43:82|Exalted is the Lord of the heavens and the earth, Lo
 
 (This ayah involves a question of belief, and the ways of explaining it need verifying. A delicate place. An editorial note that needs review)
 
-## A God in the heaven, and a God on the earth
+## A deity in the heaven, and a deity on the earth
 
 {{43:83|So leave them to converse vainly and amuse themselves until they meet their Day which they are promised}}
 
@@ -274,7 +274,7 @@ Al-Jathiyah: don't follow your desire. Follow the Shari'ah.
 
 Ad-Dukhan: don't be like Pharaoh, {{44:31|a haughty one}}, "high."
 
-Az-Zukhruf: don't follow your forefathers without knowledge. And don't let anyone make you take things lightly (*yastakhiffak*) with gold.
+Az-Zukhruf: don't follow your forefathers without knowledge. And don't let anyone make light of you (*yastakhiffak*) with gold.
 
 And the next surah, Ash-Shura (The Consultation), tells you how to build your life, and the lives of the people around you, on revelation. And in it is an ayah saying that the religion Muhammad ﷺ came with is the very same one Noah (Nuh), Abraham (Ibrahim), Moses (Musa) and Jesus (peace be upon them) came with: {{42:13|to establish the religion and not be divided therein}}.
 

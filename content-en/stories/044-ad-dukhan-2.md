@@ -138,7 +138,7 @@ And look at the word *maqam*. Pharaoh had a *maqam karim*, {{44:26|noble sites}}
 
 (This contrast between the two episodes is an editorial note that needs review.)
 
-And {{44:53|facing each other}}. Al-Sa'di says: "in their hearts and their faces, in perfect ease, tranquility, love and good companionship."
+And {{44:53|facing each other}}. Al-Sa'di says: "in their hearts and their faces, in perfect ease, tranquillity, love and good companionship."
 
 Their faces turned toward one another. Nobody turns his back on anyone. And their hearts are pure.
 

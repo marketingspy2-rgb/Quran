@@ -24,7 +24,7 @@ But now pay attention to the next sentence: {{48:18|and He knew what was in thei
 
 Al-Sa'di says something precise here. He says Allah knew two things in their hearts.
 
-The first: faith. He says: "He knew what was in their hearts: of faith."
+The first: faith. He says: "{{48:18|and He knew what was in their hearts}}: of faith."
 
 And the second? Distress. He says: "And He knew what was in their hearts of distress at those conditions which the polytheists imposed on His Messenger."
 
@@ -178,7 +178,7 @@ So what is "the word of righteousness" (*kalimat al-taqwa*)?
 
 Ibn Kathir reports a hadith in al-Tirmidhi that the Prophet ﷺ said it is: "There is no deity except Allah (*la ilaha illa Allah*)." (Al-Tirmidhi called it *gharib*, a hadith reported through a single narrow chain, so its chain is an editorial note that needs review.)
 
-And al-Sa'di says: "It is 'There is no deity except Allah' and its rights; He bound them to fulfil them."
+And al-Sa'di says: "It is 'There is no deity except Allah' and its rights; He bound them to fulfill them."
 
 See the contrast. Suhayl refused "In the name of Allah, the Entirely Merciful, the Especially Merciful." And Allah bound the believers to "There is no deity except Allah."
 
@@ -194,7 +194,7 @@ This is the answer to 'Umar's question.
 
 The dream is true. You will enter. You will shave. And you will be safe.
 
-But when? Not this year. Al-Sa'di says: "and the delay in its fulfilment does not detract from that."
+But when? Not this year. Al-Sa'di says: "and the delay in its fulfillment does not detract from that."
 
 Then {{48:27|He knew what you did not know}}. Meaning Allah knew something you didn't. Al-Sa'di says: "of the good that would come of it, and the benefits."
 
@@ -257,7 +257,7 @@ And in Surah Muhammad there's a question that seems aimed at every heart: {{47:2
 <details>
 <summary>Sources</summary>
 
-- "Because of Allah's pleasure with the believers in it," "He knew what was in their hearts: of faith," "And He knew what was in their hearts of distress...," "makes them firm, and by which their hearts are put at rest," "and it is the conquest of Khaybar...," "So do not think it is the only one...," "And this is the way of Allah...," the eighty men ("They were about eighty men..." and "They found the Muslims alert..."), the oppressed believers ("and they were not set apart..." "from having struck them with harm..." and "so He favors them with faith after disbelief"), the chauvinism of the time of ignorance ("since they disdained to write...," "so that people would not say..." and "so anger did not drive them..."), the word of righteousness ("It is 'There is no deity except Allah' and its rights..." and "because of the good that Allah knows..."), "and the delay in its fulfilment does not detract from that," "of the good that would come of it, and the benefits," "And since this event was one...," "loving one another, merciful to one another...," "When their inner selves were lit up by prayer...," and "and the young, and those whose Islam came later...": al-Sa'di.
+- "Because of Allah's pleasure with the believers in it," "He knew what was in their hearts: of faith," "And He knew what was in their hearts of distress...," "makes them firm, and by which their hearts are put at rest," "and it is the conquest of Khaybar...," "So do not think it is the only one...," "And this is the way of Allah...," the eighty men ("They were about eighty men..." and "They found the Muslims alert..."), the oppressed believers ("and they were not set apart..." "from having struck them with harm..." and "so He favors them with faith after disbelief"), the chauvinism of the time of ignorance ("since they disdained to write...," "so that people would not say..." and "so anger did not drive them..."), the word of righteousness ("It is 'There is no deity except Allah' and its rights..." and "because of the good that Allah knows..."), "and the delay in its fulfillment does not detract from that," "of the good that would come of it, and the benefits," "And since this event was one...," "loving one another, merciful to one another...," "When their inner selves were lit up by prayer...," and "and the young, and those whose Islam came later...": al-Sa'di.
 - The story of Abu Jandal ("shuffling in his shackles" and "This, Muhammad, is the first thing I hold you to..."): al-Sa'di, quoting Ibn al-Qayyim in "Zad al-Ma'ad."
 - The hadith "None of the people of the tree... will enter the Fire" (Muslim), the writing of the treaty ("Write: In Your name, O Allah" and "We would have wronged you if you were His messenger..."), Abu Jandal's cry and the Prophet's ﷺ answer, 'Umar's exchange with the Prophet ﷺ and with Abu Bakr, the story of the sacrifice and shaving and Umm Salamah's advice, the hadith "the word of righteousness: There is no deity except Allah" (al-Tirmidhi, who said: *gharib*), "So he performed 'umrah the following year..." (from Ibn 'Umar, al-Bukhari 2701, 4252), and "It is enough for them that Allah has praised them...": Ibn Kathir.
 - The release of the eighty ("and he took them without a fight, and spared their lives"): Muslim, from Anas.

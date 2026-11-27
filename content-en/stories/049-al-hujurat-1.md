@@ -64,7 +64,7 @@ And do you want to know what 'Umar did after that? Ibn al-Zubayr says: "After th
 
 He began speaking to the Prophet ﷺ so quietly that the Prophet ﷺ would ask him: what did you say?
 
-Let this stop you for a moment. The two best people in the nation after the Prophet ﷺ. They weren't quarrelling over worldly things. They were discussing what was best for people. And still Qur'an came down about them. Because good manners aren't only about your intention. They're about your manner.
+Let this stop you for a moment. The two best people in the nation after the Prophet ﷺ. They weren't quarreling over worldly things. They were discussing what was best for people. And still Qur'an came down about them. Because good manners aren't only about your intention. They're about your manner.
 
 ## Thabit, the man with the loud voice
 
@@ -224,7 +224,7 @@ And any Muslim anywhere in the world who believes in Allah, His angels, His book
 
 And notice: {{49:10|between your brothers}}. The Arabic, *akhawaykum*, is a dual: "your two brothers"; Saheeh International renders it "your brothers." A moment ago it said "two factions." And now it says "your two brothers." In other words, when you make peace between people who are fighting, see them as two brothers. Not two groups.
 
-And the last thing: {{49:10|that you may receive mercy}}. And al-Sa'di draws something frightening from it: "And that shows that failing to fulfil the rights of the believers is among the greatest things that block mercy."
+And the last thing: {{49:10|that you may receive mercy}}. And al-Sa'di draws something frightening from it: "And that shows that failing to fulfill the rights of the believers is among the greatest things that block mercy."
 
 If you neglect the rights of your brothers, that is one of the biggest things that blocks Allah's mercy from you.
 
@@ -243,7 +243,7 @@ And the next episode continues with good manners toward people. Ridicule, nickna
 
 - The naming of the surah: al-Tafsir al-Muyassar.
 - The aim of the surah: al-Biqa'i (Nazm al-Durar).
-- "So they should not speak until he speaks...", "Rather, one should lower the voice...", "just as good manners with him...", "tested" ("He tried them and examined them...", "And in this is proof that Allah tests hearts...", "it is purified and refined for righteousness..."), the bedouins ("They were not patient and did not show good manners..." and "For a servant's manners are the sign of his reason"), the report of a *fasiq* ("So in it is proof that the report of the truthful is accepted..."), "by what He placed in your hearts of love for the truth and preferring it", *fusuq* and *'isyan*, "not by their own might and power", "and that faith and the brotherhood of faith do not disappear...", "For a settlement may come about...", "This is a bond that Allah has tied between the believers", "requires the believers to love for him...", "And that shows that failing to fulfil the rights of the believers...": al-Sa'di.
+- "So they should not speak until he speaks...", "Rather, one should lower the voice...", "just as good manners with him...", "tested" ("He tried them and examined them...", "And in this is proof that Allah tests hearts...", "it is purified and refined for righteousness..."), the bedouins ("They were not patient and did not show good manners..." and "For a servant's manners are the sign of his reason"), the report of a *fasiq* ("So in it is proof that the report of the truthful is accepted..."), "by what He placed in your hearts of love for the truth and preferring it", *fusuq* and *'isyan*, "not by their own might and power", "and that faith and the brotherhood of faith do not disappear...", "For a settlement may come about...", "This is a bond that Allah has tied between the believers", "requires the believers to love for him...", "And that shows that failing to fulfill the rights of the believers...": al-Sa'di.
 - The sayings of Ibn 'Abbas and Mujahid on "do not put [yourselves] before", the story of Abu Bakr and 'Umar (al-Bukhari), the story of Thabit ibn Qays (al-Bukhari and Ahmad), 'Umar's words to two men from Ta'if, "And the scholars said: it is disliked to raise the voice at his grave...", the story of al-Aqra' ibn Habis and "That is Allah, the Mighty and Majestic", the story of al-Walid ibn 'Uqbah and al-Harith ibn Dirar (Ahmad), the story of 'Abdullah ibn Ubayy and the donkey (al-Bukhari and Muslim): Ibn Kathir.
 - Editorial notes that need review: extending the manners of not raising the voice to the hadith of the Prophet ﷺ after his death; the story of al-Walid ibn 'Uqbah, its chains and how it is presented, since it concerns a Companion; that fighting rebels belongs to those in authority and the people of knowledge.
 
