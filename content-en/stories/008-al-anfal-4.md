@@ -118,7 +118,7 @@ And then the mercy: {{8:69|So consume what you have taken of war booty [as being
 
 And al-Sa'di mentions: "And this is part of His kindness, the Exalted, to this ummah: that He made the spoils of war lawful for it, and they were not lawful for any nation before it."
 
-(The rebuke about the captives, the place of the Prophet's ﷺ own reasoning (*ijtihad*) in it, and how it stands with his protection from error (*'ismah*), is a point that needs precise wording. And the hadith that al-Sa'di mentions, "If a punishment had come down on the day of Badr, no one would have been saved from it except 'Umar," has some criticism in its chain. Editorial note, needs checking.)
+(The rebuke about the captives, the place of the Prophet's ﷺ own reasoning (*ijtihad*) in it, and how it stands with his protection from error (*'ismah*), is a point that needs precise wording. And the hadith that al-Sa'di mentions, "If a punishment had come down on the day of Badr, no one would have been saved from it except 'Umar," has some criticism in its chain. An editorial note that needs review.)
 
 ## If Allah knows any good in your hearts
 

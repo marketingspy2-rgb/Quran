@@ -64,7 +64,7 @@ And remember that on the Night Journey, Moses was the one who told the Prophet �
 
 {{17:3|O descendants of those We carried [in the ship] with Noah. Indeed, he was a grateful servant}}.
 
-Once again: "servant." Noah (Nuh) (peace be upon him) is a servant. And Muhammad ﷺ is a servant. And Noah's quality: {{17:3|grateful}}.
+Once again: "servant." Noah (Nuh, peace be upon him) is a servant. And Muhammad ﷺ is a servant. And Noah's quality: {{17:3|grateful}}.
 
 ## Twice
 

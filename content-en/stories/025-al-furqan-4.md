@@ -66,7 +66,7 @@ And notice the order. By day, they walk among people humbly. And by night, they 
 
 And look at something important. These people pray a great deal at night, and even so they're afraid. They didn't say: we're guaranteed Paradise. They said: O Lord, avert it from us.
 
-And do you remember Abraham (Ibrahim) (peace be upon him) in Ash-Shu'ara'? {{26:82|And who I aspire that He will forgive me my sin on the Day of Recompense}}. The same spirit. A lot of good deeds, and along with them fear and hope.
+And do you remember Abraham (Ibrahim, peace be upon him) in Ash-Shu'ara'? {{26:82|And who I aspire that He will forgive me my sin on the Day of Recompense}}. The same spirit. A lot of good deeds, and along with them fear and hope.
 
 ## Neither excessive nor stingy
 
@@ -240,7 +240,7 @@ And in Al-Furqan, the thread became the name *al-Rahman*, the Most Merciful. {{2
 
 The whole juz answers one question: who is your Lord? Exalted in Might, so you fear Him. And Merciful, so you hope in Him. And Most Merciful, His mercy encompasses everything.
 
-And there's a second thread coming back from the past parts: patience and certainty. Moses (Musa) (peace be upon him) said {{26:62|No! Indeed, with me is my Lord; He will guide me}}, and that is certainty. And the magicians said {{26:50|No harm}}, and that is patience. And the servants of the Most Merciful {{25:75|will be awarded the Chamber for what they patiently endured}}. And al-Sa'di says that leadership in religion only comes with patience and certainty.
+And there's a second thread coming back from the past parts: patience and certainty. Moses (Musa, peace be upon him) said {{26:62|No! Indeed, with me is my Lord; He will guide me}}, and that is certainty. And the magicians said {{26:50|No harm}}, and that is patience. And the servants of the Most Merciful {{25:75|will be awarded the Chamber for what they patiently endured}}. And al-Sa'di says that leadership in religion only comes with patience and certainty.
 
 And there's a third thread: trustworthiness. Five prophets in Ash-Shu'ara', Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb (peace be upon them), each one said to his people {{26:107|Indeed, I am to you a trustworthy messenger}}. And the Qur'an was brought down by {{26:193|The Trustworthy Spirit}}. And you, when you read this Qur'an and act on it, become part of this trust.
 

@@ -54,7 +54,7 @@ And the meaning: O Lord, give us a healthy child, and we promise You we'll be gr
 
 The child came. And they forgot the promise. (And the talk here is about the descendants, not about Adam and Eve.)
 
-(There are several views on these two ayahs, among them a report about naming the child 'Abd al-Harith that was attributed to Adam and Eve; its chain is weak, and it does not befit the station of prophethood. Al-Sa'di's view has been followed. Editorial note, needs checking.)
+(There are several views on these two ayahs, among them a report about naming the child 'Abd al-Harith that was attributed to Adam and Eve; its chain is weak, and it does not befit the station of prophethood. Al-Sa'di's view has been followed. An editorial note that needs review.)
 
 And how often do we see this? People pray to Allah for years: O Lord, a child. And when he comes, some of them credit the blessing to someone other than Allah, or hang an amulet on him, thinking it will protect him, or get so busy with him that they forget their Lord.
 
@@ -164,7 +164,7 @@ The angels.
 
 And this is a place of the prostration of recitation (*sajdat al-tilawah*: a prostration made when reciting certain ayahs). The first one in the mushaf.
 
-(The place of the prostration at the end of Al-A'raf is one of the places agreed upon; to be checked. Editorial note, needs checking.)
+(The place of the prostration at the end of Al-A'raf is one of the places agreed upon; to be checked. An editorial note that needs review.)
 
 ## The start of the surah and its end
 

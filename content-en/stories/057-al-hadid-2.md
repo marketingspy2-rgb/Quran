@@ -174,7 +174,7 @@ And here the thread of the juz' (one of the thirty parts of the Qur'an) comes ba
 
 *Qaffayna* (قفّينا), "We sent following." It comes from *qafa*, the back of the head. In other words, We sent messenger after messenger, each one walking in the footsteps of the one before him.
 
-As for Jesus (Isa) (peace be upon him), his early followers had {{57:27|compassion and mercy}} in their hearts. Al-Sa'di says: "That is why the Christians were softer of heart than others when they were following the law of Jesus (peace be upon him)."
+As for Jesus (Isa, peace be upon him), his early followers had {{57:27|compassion and mercy}} in their hearts. Al-Sa'di says: "That is why the Christians were softer of heart than others when they were following the law of Jesus (peace be upon him)."
 
 And then {{57:27|monasticism, which they innovated}}. Al-Sa'di explains: "Monasticism is worship. They invented, of their own accord, a form of worship and imposed it on themselves, and committed themselves to obligations that Allah had not prescribed for them or made obligatory."
 

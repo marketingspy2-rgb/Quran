@@ -28,7 +28,7 @@ And al-Biqa'i says that the story of the table is "the thing in it that points m
 
 And it is a Madinan surah. It came down after the Muslims had a state. That's why it has many rulings in it: food, ablution (*wudu'*), hunting, legal retribution, and testimony.
 
-(It is reported that Al-Ma'idah is among the last parts of the Qur'an to come down, and there are reports on this that need verifying. Editorial note, needs checking.)
+(It is reported that Al-Ma'idah is among the last parts of the Qur'an to come down, and there are reports on this that need verifying. An editorial note that needs review.)
 
 ## Fulfill all contracts
 
@@ -140,7 +140,7 @@ And al-Sa'di says something beautiful: "That the purity of the outside with wate
 
 Next time you make ablution, think about it. The water cleans your face. And tawhid cleans your heart.
 
-(The detailed rulings of ablution and tayammum involve differences among the jurists, and what was taken from them is what al-Sa'di mentioned, in brief. Editorial note, needs checking.)
+(The detailed rulings of ablution and tayammum involve differences among the jurists, and what was taken from them is what al-Sa'di mentioned, in brief. An editorial note that needs review.)
 
 ## We hear and we obey
 

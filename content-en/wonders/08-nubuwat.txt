@@ -196,7 +196,7 @@ And down comes: {{28:85|will take you back to a place of return}}.
 
 And the emphasis is strong: *inna* ("indeed") at the start of the sentence, the *la-* in *la-radduka* (لرادّك), and the active participle *radd* (رادّ), "one who brings back," which shows the matter is settled as if it had already happened.
 
-And the surah itself prepares for this promise from its very beginning. It opens with the story of Moses (Musa) (peace be upon him), and in it there is a promise to his mother: {{28:7|Indeed, We will return him to you}}. The same word, *radd*. Moses left Egypt fleeing in fear, and came back to it a victorious prophet. So it's as if the surah is saying: just as We brought Moses back, We will bring you back.
+And the surah itself prepares for this promise from its very beginning. It opens with the story of Moses (Musa, peace be upon him), and in it there is a promise to his mother: {{28:7|Indeed, We will return him to you}}. The same word, *radd*. Moses left Egypt fleeing in fear, and came back to it a victorious prophet. So it's as if the surah is saying: just as We brought Moses back, We will bring you back.
 
 And eight years later, he returned to Makkah. Not in hiding this time. As a conqueror, with ten thousand men.
 
@@ -276,7 +276,7 @@ note: What is established among the scholars of tafsir is that Allah brought Pha
 v: 10:92 | فَالْيَوْمَ [نُنَجِّيكَ بِبَدَنِكَ] لِتَكُونَ لِمَنْ خَلْفَكَ آيَةً
 src: Ibn Kathir in his tafsir on the ayah (he reports from Ibn 'Abbas and others: some of the Children of Israel doubted that Pharaoh had died, so Allah commanded the sea to cast him out with his body), and al-Tabari.
 ---
-Pharaoh chased Moses (Musa) (peace be upon him) and his people into the sea, and the waves closed over him. And at the moment he was drowning he said: "I believe." And the reply came: {{10:91|Now? And you had disobeyed [Him] before}}?
+Pharaoh chased Moses (Musa, peace be upon him) and his people into the sea, and the waves closed over him. And at the moment he was drowning he said: "I believe." And the reply came: {{10:91|Now? And you had disobeyed [Him] before}}?
 
 And after it: {{10:92|So today We will save you in body}}.
 

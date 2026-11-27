@@ -4,7 +4,7 @@
 
 ## Lot
 
-In the last episode, Lot (Lut) (peace be upon him) believed along with Abraham (Ibrahim) (peace be upon him) and emigrated with him. Now he has become a prophet, and he has been sent to a people.
+In the last episode, Lot (Lut, peace be upon him) believed along with Abraham (Ibrahim, peace be upon him) and emigrated with him. Now he has become a prophet, and he has been sent to a people.
 
 {{29:28|And [mention] Lot, when he said to his people, "Indeed, you commit such immorality as no one has preceded you with from among the worlds}}
 

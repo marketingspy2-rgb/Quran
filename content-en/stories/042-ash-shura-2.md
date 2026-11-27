@@ -262,7 +262,7 @@ The beginning: {{42:3|Thus has He revealed to you, [O Muhammad], and to those be
 
 The same words: "thus," "He revealed," "We have revealed." The surah began with revelation and ended with revelation.
 
-And in the middle? One religion, from Noah (Nuh) (peace be upon him) to Muhammad ﷺ. And the qualities of people who lived by it: they rely on Allah, they forgive, they pray, they consult one another, and they spend.
+And in the middle? One religion, from Noah (Nuh, peace be upon him) to Muhammad ﷺ. And the qualities of people who lived by it: they rely on Allah, they forgive, they pray, they consult one another, and they spend.
 
 And the last words: {{42:53|Unquestionably, to Allah do [all] matters evolve}}. Everything, in the end, goes back to Him.
 

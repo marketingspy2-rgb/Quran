@@ -30,7 +30,7 @@ So what did Zaynab do? In the same report she said: "Then I will not disobey the
 
 And she married Zayd.
 
-(Note: the report of al-'Awfi from Ibn 'Abbas has some criticism of its chain of narration, and the story is well known among the scholars of tafsir. Needs checking. Editorial note, needs checking.)
+(Note: the report of al-'Awfi from Ibn 'Abbas has some criticism of its chain of narration, and the story is well known among the scholars of tafsir. Needs checking. An editorial note that needs review.)
 
 ## Keep your wife
 
@@ -64,7 +64,7 @@ So why conceal it? {{33:37|And you feared the people}}. He was afraid of what pe
 
 And that is exactly what Allah wanted to break.
 
-(Note: al-Sa'di mentions a second view on the meaning of what he concealed, and the scholars have much to say about this ayah; the view reported from 'Ali ibn al-Husayn is the one adopted by many careful scholars. This is a delicate point of belief concerning the station of prophethood, and it needs review by a specialist. Editorial note, needs checking.)
+(Note: al-Sa'di mentions a second view on the meaning of what he concealed, and the scholars have much to say about this ayah; the view reported from 'Ali ibn al-Husayn is the one adopted by many careful scholars. This is a delicate point of belief concerning the station of prophethood, and it needs review by a specialist. An editorial note that needs review.)
 
 And look at the honesty. This is an ayah with a reproach for the Prophet ﷺ himself: {{33:37|while Allah has more right that you fear Him}}. And even so, he conveyed it to people exactly as it came down.
 
@@ -136,7 +136,7 @@ Imagine a beautiful house, complete, except for one missing brick. And everyone 
 
 And notice how it all ties together: the ayah that cut off Zayd's lineage is the very same one that said he is the last of the prophets. It's as if Allah is saying: Muhammad ﷺ has no son to inherit prophethood, because prophethood ended with him.
 
-(Note: linking the denial of fatherhood to the sealing of prophethood is a reflection some scholars of tafsir mention, and the wording here is the writer's. Editorial note, needs checking.)
+(Note: linking the denial of fatherhood to the sealing of prophethood is a reflection some scholars of tafsir mention, and the wording here is the writer's. An editorial note that needs review.)
 
 ## Remember Allah with much remembrance
 
@@ -222,7 +222,7 @@ But there's something new here: *wa da' adhahum*. The Arabic literally means "an
 
 It's as if the ayah is saying: you've learned how to deal with them by fighting, at the Trench. Now learn how to deal with them by patiently bearing what they say.
 
-(Note: linking ayah 48 to the beginning of the surah is the writer's observation, based on the matching words. Editorial note, needs checking.)
+(Note: linking ayah 48 to the beginning of the surah is the writer's observation, based on the matching words. An editorial note that needs review.)
 
 ## The thread
 

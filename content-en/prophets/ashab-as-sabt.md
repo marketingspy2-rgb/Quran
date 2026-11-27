@@ -76,9 +76,9 @@ The Qur'an answered it in Surah An-Nahl (The Bee), in a single ayah:
 
 The Prophet ﷺ said it, in the two Sahihs (al-Bukhari and Muslim). He said of Friday: "This is their day that was made obligatory on them, and they differed over it." And in al-Bukhari's wording, before it: "We are the last, and the first on the Day of Resurrection." Agreed upon (reported by both).
 
-Surah An-Nahl is Makkan, and just before this ayah it is talking about the religion of Abraham (Ibrahim) (peace be upon him). So it doesn't tell the story or mention the town. It takes only the root of the matter, and closes: [[16:124|And indeed, your Lord will judge between them on the Day of Resurrection]].
+Surah An-Nahl is Makkan, and just before this ayah it is talking about the religion of Abraham (Ibrahim, peace be upon him). So it doesn't tell the story or mention the town. It takes only the root of the matter, and closes: [[16:124|And indeed, your Lord will judge between them on the Day of Resurrection]].
 
-So what was required on the Sabbath? Ibn 'Ashur says that what was owed to this day in the law of Moses (Musa) (peace be upon him) was to stop work on it, so that they could devote themselves to worship. And the command wasn't a piece of advice. Surah An-Nisa' (The Women) puts it in among the great covenants:
+So what was required on the Sabbath? Ibn 'Ashur says that what was owed to this day in the law of Moses (Musa, peace be upon him) was to stop work on it, so that they could devote themselves to worship. And the command wasn't a piece of advice. Surah An-Nisa' (The Women) puts it in among the great covenants:
 
 [[4:154]]
 
@@ -194,7 +194,7 @@ And there's an ayah in Surah Al-Ma'idah (The Table Spread) that states the other
 
 [[5:78-79]]
 
-[[5:79|They used not to prevent one another from wrongdoing that they did]]. They didn't forbid one another. And the first ayah mentions the curse on the tongue of David (Dawud) (peace be upon him). Ibn Kathir passes on from some of the early generations, while explaining the ayah of Al-Baqarah about the people of the Sabbath, that this is what is meant by the ayah of Al-Ma'idah. And Ibn 'Ashur passes on from the scholars of tafsir that the story of the Sabbath took place in the time of David. So on this view, our town here is included in the ayah of Al-Ma'idah.
+[[5:79|They used not to prevent one another from wrongdoing that they did]]. They didn't forbid one another. And the first ayah mentions the curse on the tongue of David (Dawud, peace be upon him). Ibn Kathir passes on from some of the early generations, while explaining the ayah of Al-Baqarah about the people of the Sabbath, that this is what is meant by the ayah of Al-Ma'idah. And Ibn 'Ashur passes on from the scholars of tafsir that the story of the Sabbath took place in the time of David. So on this view, our town here is included in the ayah of Al-Ma'idah.
 
 Al-Ma'idah is a surah of rulings and covenants, so it takes from the story only its final cause: a society in which forbidding wrong had stopped.
 

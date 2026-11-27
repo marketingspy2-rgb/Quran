@@ -4,7 +4,7 @@
 
 In Episode 5, we watched the magicians come in as disbelievers and walk out as patient believers: {{7:126|Our Lord, pour upon us patience and let us die as Muslims [in submission to You]}}. Pharaoh drowned, and the Children of Israel were saved {{7:137|because of what they had patiently endured}}.
 
-Now comes a completely different story: Moses (Musa) (peace be upon him) with his own people.
+Now comes a completely different story: Moses (Musa, peace be upon him) with his own people.
 
 ## Make for us a god
 
@@ -134,7 +134,7 @@ Angry, and sad. Al-Sa'di says: "Because of the completeness of his protective ze
 
 {{7:150|And he threw down the tablets and seized his brother by [the hair of] his head, pulling him toward him}}.
 
-And Aaron (Harun) (peace be upon him) said: {{7:150|O son of my mother, indeed the people oppressed me and were about to kill me}}.
+And Aaron (Harun, peace be upon him) said: {{7:150|O son of my mother, indeed the people oppressed me and were about to kill me}}.
 
 {{7:150|O son of my mother}}. In other words, O child of my own mother. He was appealing to his tenderness.
 

@@ -200,7 +200,7 @@ Why did glorifying Allah come here? Perhaps because after He said {{30:4|To Alla
 
 Al-Sa'di gives examples: "As He brings plants out of dead earth, the ear of grain out of the seed, the tree out of the date stone, the chick out of the egg, and the believer out of the disbeliever."
 
-Notice the last example: "the believer out of the disbeliever." Like Abraham (Ibrahim) (peace be upon him), whose father worshipped idols. And like many of the Companions, whose fathers died as idol-worshippers.
+Notice the last example: "the believer out of the disbeliever." Like Abraham (Ibrahim, peace be upon him), whose father worshipped idols. And like many of the Companions, whose fathers died as idol-worshippers.
 
 And now go back to the beginning of the surah: the Romans were defeated, and afterwards they won. It's as if they died, and then came back to life. And the same with the Muslims in Makkah: a small, weak band, out of which a whole Ummah, a great community, would come.
 

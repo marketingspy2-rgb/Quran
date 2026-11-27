@@ -14,11 +14,11 @@ Ibn Kathir says: "Because the Companions did not write the basmalah at its begin
 
 And al-Biqa'i mentions a report from Ibn 'Abbas that he asked 'Uthman about this. And 'Uthman said that Al-Anfal (The Spoils of War) was among the first of what came down in Madinah, and Bara'ah among the last of what came down, "and its story resembled its story." And the Prophet ﷺ passed away without making clear whether it was part of it. So they didn't write the basmalah between them.
 
-(The hadith of 'Uthman about leaving out the basmalah was narrated by al-Tirmidhi and others, and there is some criticism of its chain. Editorial note, needs checking.)
+(The hadith of 'Uthman about leaving out the basmalah was narrated by al-Tirmidhi and others, and there is some criticism of its chain. An editorial note that needs review.)
 
 And there's another well-known view: that the basmalah is mercy and safety, and this surah came down with a declaration of disassociation from people who had broken their treaties, so it doesn't suit it.
 
-(This view is attributed to 'Ali (may Allah be pleased with him) and others, and its source needs to be traced. Editorial note, needs checking.)
+(This view is attributed to 'Ali (may Allah be pleased with him) and others, and its source needs to be traced. An editorial note that needs review.)
 
 ## A surah with many names
 
@@ -94,7 +94,7 @@ The ayah before it made an exception for those who kept faith. And the ayah afte
 
 {{9:5|But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful}}.
 
-(The ayahs about fighting in this surah have a context and precise rulings that the people of knowledge set out in detail. They are not to be understood cut off from their context, and they are not applied except with their conditions. Editorial note, needs checking.)
+(The ayahs about fighting in this surah have a context and precise rulings that the people of knowledge set out in detail. They are not to be understood cut off from their context, and they are not applied except with their conditions. An editorial note that needs review.)
 
 ## Grant him protection so that he may hear the words of Allah
 

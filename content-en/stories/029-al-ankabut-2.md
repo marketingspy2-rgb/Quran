@@ -20,7 +20,7 @@ Remember? In the third ayah (verse) it said: {{29:3|But We have certainly tried 
 
 Nine hundred and fifty years.
 
-Think about it. You might get fed up if you advised someone a few times and they didn't listen. Noah (Nuh) (peace be upon him) advised his people for nine and a half centuries.
+Think about it. You might get fed up if you advised someone a few times and they didn't listen. Noah (Nuh, peace be upon him) advised his people for nine and a half centuries.
 
 Al-Sa'di says that through this whole stretch "he did not slacken in calling them, nor tire in advising them; he called them by night and by day, in secret and in public, yet they were not rightly guided, nor did they find guidance."
 
@@ -48,7 +48,7 @@ Every ship you see on the sea today reminds you of the first ship.
 
 {{29:18|And if you [people] deny [the message] - already nations before you have denied. And there is not upon the Messenger except [the duty of] clear notification}}
 
-After Noah comes Abraham (Ibrahim) (peace be upon him).
+After Noah comes Abraham (Ibrahim, peace be upon him).
 
 {{29:16|Worship Allah and fear Him. That is best for you, if you should know}}.
 
@@ -144,7 +144,7 @@ And remember in Ar-Rum, the "affection and mercy" between husband and wife? This
 
 {{29:26|And Lot believed him}}.
 
-After all this calling, no one from his people believed him except Lot (Lut) (peace be upon him), and with him Abraham's wife, Sarah.
+After all this calling, no one from his people believed him except Lot (Lut, peace be upon him), and with him Abraham's wife, Sarah.
 
 And Abraham said: {{29:26|Indeed, I will emigrate to [the service of] my Lord}}.
 

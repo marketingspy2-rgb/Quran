@@ -186,7 +186,7 @@ And we come back to our question: who is really the mad one? In the report Ibn K
 
 And here the first episode ends. We saw an oath by the pen that the Prophet ﷺ is not mad, but rather {{68:4|of a great moral character}}. We saw the portrait of the man whose nine qualities are the opposite of the Prophet's ﷺ. And we saw the companions of the garden, and how their clever plan ended in ashes.
 
-In the next episode, the surah will ask Quraysh questions that have no answer. And you'll see a Day when people are called to prostrate, and some people cannot prostrate. And you'll hear the story of a noble prophet, Jonah (Yunus) (peace be upon him), who left his people before being patient with them as he was required to be, and the whale swallowed him, and he called out to his Lord from the darkness. And you'll find out why Allah said to the Prophet ﷺ: {{68:48|and be not like the companion of the fish}}.
+In the next episode, the surah will ask Quraysh questions that have no answer. And you'll see a Day when people are called to prostrate, and some people cannot prostrate. And you'll hear the story of a noble prophet, Jonah (Yunus, peace be upon him), who left his people before being patient with them as he was required to be, and the whale swallowed him, and he called out to his Lord from the darkness. And you'll find out why Allah said to the Prophet ﷺ: {{68:48|and be not like the companion of the fish}}.
 
 But before that: is there something in your life you say "definitely" about, without "*in sha' Allah*"?
 

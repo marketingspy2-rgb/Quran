@@ -63,7 +63,7 @@
 
 :: How Ishmael came as the answer to a prayer, and why the Qur'an described him as forbearing before he was born.
 
-Before there was any Ishmael (Isma'il) (peace be upon him), there was a man leaving his country on his own. His father, Abraham (Ibrahim) (peace be upon him), had left his people after they tried to burn him and Allah saved him from them. You'll find the whole story of that departure in Abraham's entry, but what matters to us here are two sentences he said as he walked, in Surah As-Saffat (Those Lined Up in Rows):
+Before there was any Ishmael (Isma'il, peace be upon him), there was a man leaving his country on his own. His father, Abraham (Ibrahim, peace be upon him), had left his people after they tried to burn him and Allah saved him from them. You'll find the whole story of that departure in Abraham's entry, but what matters to us here are two sentences he said as he walked, in Surah As-Saffat (Those Lined Up in Rows):
 
 [[37:99-100]]
 

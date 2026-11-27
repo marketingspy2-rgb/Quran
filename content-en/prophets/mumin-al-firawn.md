@@ -223,7 +223,7 @@ And after the distant past and the distant future, he brings them to something c
 
 [[40:34]]
 
-Joseph (Yusuf) (peace be upon him). The one who entered Egypt as a slave and ended up in charge of its storehouses, and whose full story is in this section. The man is telling them: this isn't the first time a messenger has come to you. One came to you before, in your own land, and he had clear proofs with him.
+Joseph (Yusuf, peace be upon him). The one who entered Egypt as a slave and ended up in charge of its storehouses, and whose full story is in this section. The man is telling them: this isn't the first time a messenger has come to you. One came to you before, in your own land, and he had clear proofs with him.
 
 And what did you do with him? [[40:34|but you remained in doubt of that which he brought to you]]. All his life you were doubting. And al-Sa'di goes on: and when he died, "your doubt and your shirk (associating partners with Allah) increased." And then you said the words that put you at ease: [[40:34|Never will Allah send a messenger after him]]. In other words: that's it, we've closed the door, no one else is coming to demand anything of us. And al-Sa'di says this is a supposition unbefitting Allah, because He doesn't leave His creation without command and prohibition.
 

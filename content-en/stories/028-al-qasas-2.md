@@ -4,7 +4,7 @@
 
 ## On the road to Madyan
 
-In the last episode, Moses (Musa) (peace be upon him) left Egypt on the run. Afraid. With nothing on him.
+In the last episode, Moses (Musa, peace be upon him) left Egypt on the run. Afraid. With nothing on him.
 
 {{28:22|And when he directed himself toward Madyan, he said, "Perhaps my Lord will guide me to the sound way}}
 

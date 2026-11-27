@@ -44,7 +44,7 @@ The prescribed punishment (*hadd*) has conditions. It isn't that for anything st
 
 And straight after it: {{5:39|But whoever repents after his wrongdoing and reforms, indeed, Allah will turn to him in forgiveness}}.
 
-(The prescribed punishment for theft, its conditions and its minimum amount (*nisab*) are judicial rulings with detailed provisions, and only the one in authority carries them out. Editorial note, needs checking.)
+(The prescribed punishment for theft, its conditions and its minimum amount (*nisab*) are judicial rulings with detailed provisions, and only the one in authority carries them out. An editorial note that needs review.)
 
 ## O Messenger, let them not grieve you
 
@@ -74,7 +74,7 @@ Think about it. When you ask a shaykh about a question, do you want the truth? O
 
 {{5:43|But how is it that they come to you for judgement while they have the Torah, in which is the judgement of Allah}}?
 
-(The scholars of tafsir mention, as the reason these ayahs came down, the story of the Jews seeking judgment about the two who had committed adultery, and its origin is in the Sahih collections; it is not detailed here. Editorial note, needs checking.)
+(The scholars of tafsir mention, as the reason these ayahs came down, the story of the Jews seeking judgment about the two who had committed adultery, and its origin is in the Sahih collections; it is not detailed here. An editorial note that needs review.)
 
 ## Indeed, We sent down the Torah, in which was guidance and light
 
@@ -104,7 +104,7 @@ And Ibn Kathir reports from 'Ata': "Disbelief less than disbelief, wrongdoing le
 
 There's a difference. One person holds it lawful to judge by other than what Allah revealed: he thinks it's permissible, or that something else is equal to Allah's ruling or better than it. That is disbelief that takes him out of the religion. And another person knows that Allah's ruling is the truth and that he himself is wrong, but his desire or his greed got the better of him. That is a major sin, but it doesn't take him out of Islam.
 
-(This ayah is one of the places of disagreement and of extremism, and applying it to particular individuals and rulers is the business of the scholars. Editorial note, needs checking.)
+(This ayah is one of the places of disagreement and of extremism, and applying it to particular individuals and rulers is the business of the scholars. An editorial note that needs review.)
 
 ## And for wounds is legal retribution
 

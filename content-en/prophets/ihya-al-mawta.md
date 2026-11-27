@@ -76,7 +76,7 @@ And the surah itself hands you the key early, before the stories begin:
 
 Look at the order: you were lifeless, meaning you were nothing, and He brought you to life. Then He will cause you to die. Then He will bring you to life. The One who did it the first time will do it a second time. This is the rule, and the five stories coming up are all examples of it. And each time, notice who the surah is talking to and what it wants from the story, because each of the five scenes is in its place for a reason.
 
-The first two of the five scenes happened with the Children of Israel in the days of Moses (Musa) (peace be upon him). You'll find their full story in the entry on Moses with the Children of Israel after the sea, so here we take from it only what concerns our subject.
+The first two of the five scenes happened with the Children of Israel in the days of Moses (Musa, peace be upon him). You'll find their full story in the entry on Moses with the Children of Israel after the sea, so here we take from it only what concerns our subject.
 
 The first scene: the surah is counting out to the Children of Israel Allah's favors on them, favor after favor. He saved them from Pharaoh, He parted the sea for them, He pardoned them after the calf. And in the middle of this counting:
 
@@ -262,7 +262,7 @@ And now gather the five in front of you, and see how the surah arranged them.
 
 Three with groups and two with individuals. Three before the Verse of the Throne, and two after the Verse of the Throne and its words about the Ever-Living, the Sustainer. And between them a king who said {{2:258|I give life and cause death}} and couldn't do anything. And the level rose step by step: from people who had the scene imposed on them, to a man who asked, to an intimate friend who requested.
 
-And the door didn't close at Al-Baqarah. One surah later, in Ali 'Imran, Jesus (Isa) (peace be upon him) comes and tells the Children of Israel [[3:49|and I give life to the dead - by permission of Allah]]. And in Al-Ma'idah his Lord reminds him of the favor: [[5:110|and when you brought forth the dead with My permission]]. And his story is in its own entry. But notice the words that never leave it: by permission of Allah, with My permission. The king said "I." And Jesus said "by permission of Allah." That is the whole difference.
+And the door didn't close at Al-Baqarah. One surah later, in Ali 'Imran, Jesus (Isa, peace be upon him) comes and tells the Children of Israel [[3:49|and I give life to the dead - by permission of Allah]]. And in Al-Ma'idah his Lord reminds him of the favor: [[5:110|and when you brought forth the dead with My permission]]. And his story is in its own entry. But notice the words that never leave it: by permission of Allah, with My permission. The king said "I." And Jesus said "by permission of Allah." That is the whole difference.
 
 What stays with you? The surah began by praising people who believe in the unseen and are certain of the Hereafter. And it didn't leave them alone with the unseen. It opened five windows for them onto something of the same kind, which happened in this world and which people saw. You didn't see, but the news came to you in a Book in which there is no doubt. And what's asked of you isn't to ask to see like them. What's asked of you is that when you read [[2:28|then He will cause you to die, then He will bring you to life, and then to Him you will be returned]], you read it knowing that it has happened before, and it will happen.
 

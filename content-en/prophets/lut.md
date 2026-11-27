@@ -80,13 +80,13 @@
 
 :: How Lot began: he believed Abraham when no one else did, emigrated with him, and then settled alone among people where he had not a single relative.
 
-Abraham (Ibrahim) (peace be upon him) came out of the fire safe and sound in front of all his people. A miracle they saw with their own eyes. You'd expect the whole land to believe after that, right? Surah Al-'Ankabut (The Spider) gives you the result in three words:
+Abraham (Ibrahim, peace be upon him) came out of the fire safe and sound in front of all his people. A miracle they saw with their own eyes. You'd expect the whole land to believe after that, right? Surah Al-'Ankabut (The Spider) gives you the result in three words:
 
 [[29:26]]
 
 [[29:26|And Lot believed him]]. One. The surah counts no one else. And Ibn 'Ashur stops at the letter *fa* (ف, "and so") at the start of the ayah and says: "The *fa* conveys Lot's hastening to believe Abraham." In other words, he didn't hold back, or sit thinking it over and weighing it up. He saw the truth and believed it right away, while all the people around him were heading the other way.
 
-This is the first appearance of Lot (Lut) (peace be upon him) in the story, and notice how the Qur'an introduced him to you: it didn't tell you what he looked like, or his age, or his house. It told you his stand. And what was he to Abraham? The Qur'an doesn't mention the kinship, and Ibn Kathir says: "It is said that he was Abraham's nephew." We mention it the way he mentioned it, with "it is said," and we don't need more than that.
+This is the first appearance of Lot (Lut, peace be upon him) in the story, and notice how the Qur'an introduced him to you: it didn't tell you what he looked like, or his age, or his house. It told you his stand. And what was he to Abraham? The Qur'an doesn't mention the kinship, and Ibn Kathir says: "It is said that he was Abraham's nephew." We mention it the way he mentioned it, with "it is said," and we don't need more than that.
 
 After belief came the heavy step: [[29:26|said, Indeed, I will emigrate to my Lord]]. Who said it? Ibn Kathir mentions that the pronoun could go back to Lot, since his is the nearest name mentioned, or it could go back to Abraham. And Ibn 'Ashur is certain it is Abraham: he is the one who announced he was leaving his people's land (Saheeh International writes "[Abraham] said," following this view). Either way the result is the same: both of them left their land and their people and walked away. Ibn 'Ashur says of this emigration: "And this is the first emigration for the sake of religion." And look at the phrase: it doesn't say emigrating to such-and-such a country. It says to my Lord. The place isn't what matters. What matters is why you left, and for whom.
 

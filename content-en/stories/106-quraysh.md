@@ -8,7 +8,7 @@ In Al-Ma'un (Small Kindnesses) you saw a person who holds back even a bucket, an
 
 And the tribe is Quraysh. The tribe of the Prophet ﷺ, living in Makkah around the Ka'bah. And this is the only surah in the Qur'an that mentions Quraysh by name.
 
-And to understand the surah, you need to understand where they lived. Makkah is a valley between mountains, and its land can't be farmed. Abraham (Ibrahim) (peace be upon him) described it in his supplication in the Qur'an: {{14:37|in an uncultivated valley}}. So where did they get their food from?
+And to understand the surah, you need to understand where they lived. Makkah is a valley between mountains, and its land can't be farmed. Abraham (Ibrahim, peace be upon him) described it in his supplication in the Qur'an: {{14:37|in an uncultivated valley}}. So where did they get their food from?
 
 From trade. Every year they would set out on two journeys. Ibn 'Uthaymeen explains it: in winter they would go to Yemen, because its weather suits the winter, and it has farm crops. And in summer they would go to the Levant (al-Sham), because it's cool. One caravan heading south, one caravan heading north, and they'd come back with food and goods.
 

@@ -102,7 +102,7 @@ Even as you are dying, there is a contract. The bequest (*wasiyyah*, a will). An
 
 And al-Sa'di mentions: "And these noble ayahs came down about the well-known story of Tamim al-Dari and 'Adiyy ibn Badda'."
 
-(The story of Tamim al-Dari and 'Adiyy ibn Badda' is mentioned by al-Sa'di, and there is disagreement over the rulings on a non-Muslim's testimony to a bequest. Editorial note, needs checking.)
+(The story of Tamim al-Dari and 'Adiyy ibn Badda' is mentioned by al-Sa'di, and there is disagreement over the rulings on a non-Muslim's testimony to a bequest. An editorial note that needs review.)
 
 Remember? {{5:1|fulfill [all] contracts}}. Right up to the last moment.
 
@@ -166,7 +166,7 @@ And this is the whole purpose of the surah. A clear blessing, and after it a con
 
 So did it come down? Al-Sa'di says that Allah promised to send it down, "and He did not mention that He sent it down." And he mentions two possibilities.
 
-(There are two views on whether the table came down, and most of what is reported describing its food comes from the Isra'iliyyat (reports from the People of the Book), so it was not mentioned. Editorial note, needs checking.)
+(There are two views on whether the table came down, and most of what is reported describing its food comes from the Isra'iliyyat (reports from the People of the Book), so it was not mentioned. An editorial note that needs review.)
 
 ## Did you say to the people
 
@@ -200,7 +200,7 @@ And al-Sa'di says: "So I am a servant following Your command, not one who dares 
 
 {{5:117|And I was a witness over them as long as I was among them; but when You took me up, You were the Observer over them}}.
 
-(The meaning of *tawaffaytani*, "You took me up," according to the majority of Ahl al-Sunnah is being raised up to heaven; Jesus (peace be upon him) is alive, was raised up, and will come down. Editorial note, needs checking.)
+(The meaning of *tawaffaytani*, "You took me up," according to the majority of Ahl al-Sunnah is being raised up to heaven; Jesus (peace be upon him) is alive, was raised up, and will come down. An editorial note that needs review.)
 
 ## If You should punish them, they are Your servants
 
@@ -216,7 +216,7 @@ And Ibn Kathir reports from Abu Dharr: "The Messenger of Allah ﷺ prayed one ni
 
 And it is this ayah. And when Abu Dharr asked him, he said: "I asked my Lord, Mighty and Majestic, for intercession for my ummah, and He granted it to me, and it will reach, if Allah wills, whoever does not associate anything with Allah."
 
-(The hadith of Abu Dharr was narrated by Ahmad, and in its chain is Jasrah bint Dajajah; its grading should be checked. Editorial note, needs checking.)
+(The hadith of Abu Dharr was narrated by Ahmad, and in its chain is Jasrah bint Dajajah; its grading should be checked. An editorial note that needs review.)
 
 Imagine it. The Prophet ﷺ standing the whole night. Bowing, and prostrating. And repeating: {{5:118|If You should punish them - indeed they are Your servants}}. And thinking of us.
 
@@ -258,7 +258,7 @@ And after it came Al-Ma'idah, telling the believers: {{5:1|fulfill [all] contrac
 
 In other words: did you see what happened to those who broke them? They were deprived of the good things. And you: keep your contracts, and eat of the good things.
 
-(The point of connection was taken from al-Biqa'i's words, and it involves a link to Al-An'am 146. Editorial note, needs checking.)
+(The point of connection was taken from al-Biqa'i's words, and it involves a link to Al-An'am 146. An editorial note that needs review.)
 
 ## The threads of Juz' 7
 

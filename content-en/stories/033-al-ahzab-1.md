@@ -128,7 +128,7 @@ And here there's a lovely touch: Islam didn't throw this boy away. It didn't say
 
 Then comes mercy: {{33:5|And there is no blame upon you for that in which you have erred}}. In other words, if your tongue slipped and you called him by the name of the man who adopted him, out of habit, there's nothing against you. Al-Sa'di says: "If the tongue of one of you runs ahead and calls him after the one who adopted him, he is not held to account for that." What you are held to account for is {{33:5|what your hearts intended}}.
 
-(Note: the ayah doesn't forbid you from raising an orphan, being good to him, and having him live in your home. That is one of the greatest of deeds. What is forbidden is changing his lineage and attributing him to yourself. The fiqh details of sponsorship and fostering need review by a specialist. Editorial note, needs checking.)
+(Note: the ayah doesn't forbid you from raising an orphan, being good to him, and having him live in your home. That is one of the greatest of deeds. What is forbidden is changing his lineage and attributing him to yourself. The fiqh details of sponsorship and fostering need review by a specialist. An editorial note that needs review.)
 
 ## Closer to you than yourself
 

@@ -250,7 +250,7 @@ Sa'd had been wounded at the Trench. They brought him. His people were around hi
 
 And he judged that their fighting men should be killed, the women and children taken captive, and their wealth divided. And the Prophet ﷺ said: "You have judged them with the judgment of Allah" (Muslim 1768).
 
-(This is a very sensitive point, and it needs to be presented carefully to today's reader: the judgment was upon those who broke their treaty in wartime and joined the enemy; it was the ruling of an arbiter they chose themselves; and taking captives was a known ruling in the wars of that time. The numbers of those killed differ between the reports. It needs review by a specialist before publishing. Editorial note, needs checking.)
+(This is a very sensitive point, and it needs to be presented carefully to today's reader: the judgment was upon those who broke their treaty in wartime and joined the enemy; it was the ruling of an arbiter they chose themselves; and taking captives was a known ruling in the wars of that time. The numbers of those killed differ between the reports. It needs review by a specialist before publishing. An editorial note that needs review.)
 
 And the ayah says: {{33:26|And He brought down those who supported them among the People of the Scripture from their fortresses}}. *Sayasi* means fortresses. And do you remember the word *zaharuhum*, "supported them"? It means they backed them up; they became a back for them (from *zahr*, "back," the same root as *zihar* in the first episode).
 

@@ -208,7 +208,7 @@ Ibn Kathir reports from Sa'id ibn 'Abd al-'Aziz and others that this ayah came d
 
 And here you come back to the question of the whole juz', but in its hardest form. If Allah hears what goes on between you and your family, what would change in your home?
 
-In At-Tahrim (The Prohibition), we saw that even the house of the Prophet ﷺ, the purest house, had jealousy between his wives (may Allah be pleased with them) and a secret that came out, and Qur'an came down about it to teach and to raise them. In At-Talaq (Divorce), we saw how to separate with kindness. In At-Taghabun (Mutual Loss and Gain): {{64:14|among your wives and your children are enemies to you}}. In Al-Mumtahanah, Abraham (Ibrahim) (peace be upon him) disowns his people and his father, and Hatib (may Allah be pleased with him) makes a mistake for the sake of his family in Makkah, and the Prophet ﷺ accepts his excuse. And here, in the last surah of the juz', the ayah puts the father, the son, the brother and the tribe on one side of the scale, and Allah on the other.
+In At-Tahrim (The Prohibition), we saw that even the house of the Prophet ﷺ, the purest house, had jealousy between his wives (may Allah be pleased with them) and a secret that came out, and Qur'an came down about it to teach and to raise them. In At-Talaq (Divorce), we saw how to separate with kindness. In At-Taghabun (Mutual Loss and Gain): {{64:14|among your wives and your children are enemies to you}}. In Al-Mumtahanah, Abraham (Ibrahim, peace be upon him) disowns his people and his father, and Hatib (may Allah be pleased with him) makes a mistake for the sake of his family in Makkah, and the Prophet ﷺ accepts his excuse. And here, in the last surah of the juz', the ayah puts the father, the son, the brother and the tribe on one side of the scale, and Allah on the other.
 
 The whole juz' kept circling around the home, the family and kinship. And at the end it tells you: all of this is precious. But if any of them stands on the side that opposes Allah, then Allah is more precious.
 
@@ -238,7 +238,7 @@ And "the party of Allah" here is a description of every believer in whom these q
 
 And now let me stop here with you, because the journey is over.
 
-We started with At-Tahrim. A story about honey, and a secret between two wives, and the Prophet ﷺ saying: {{66:3|I was informed by the Knowing, the Acquainted}}. And the last thing in At-Tahrim: two women in two righteous homes, the home of Noah (Nuh) and the home of Lot (Lut) (peace be upon them), who betrayed them in religion and did not believe, and a woman in the house of Pharaoh who believed. In other words, your home doesn't decide your heart.
+We started with At-Tahrim. A story about honey, and a secret between two wives, and the Prophet ﷺ saying: {{66:3|I was informed by the Knowing, the Acquainted}}. And the last thing in At-Tahrim: two women in two righteous homes, the home of Noah (Nuh) and the home of Lot (Lut, peace be upon them), who betrayed them in religion and did not believe, and a woman in the house of Pharaoh who believed. In other words, your home doesn't decide your heart.
 
 After that came At-Talaq. How to end a relationship without doing wrong. And how {{65:1|You know not; perhaps Allah will bring about after that a [different] matter}}.
 

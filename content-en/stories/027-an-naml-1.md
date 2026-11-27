@@ -4,7 +4,7 @@
 
 ## Why "The Ants"?
 
-Al-Tafsir al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named An-Naml (The Ants) because it alone has the word *al-naml* (the ants) in the Noble Qur'an, and because it contains the story of the ant that Allah's Prophet Solomon (Sulayman) (peace be upon him) passed by in the Valley of the Ants."
+Al-Tafsir al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named An-Naml (The Ants) because it alone has the word *al-naml* (the ants) in the Noble Qur'an, and because it contains the story of the ant that Allah's Prophet Solomon (Sulayman, peace be upon him) passed by in the Valley of the Ants."
 
 A tiny ant. And a whole surah named after it.
 

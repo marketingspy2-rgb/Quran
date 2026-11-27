@@ -24,7 +24,7 @@ And remember what we said at the start of the first episode? Al-Biqa'i says the 
 
 Compare: the criminal on the Day of Resurrection has his head hanging, against his will. And the believer in this world has his head on the ground, by his own will. Whoever truly prostrates to Allah today will not hang his head tomorrow. And in al-Bukhari it is reported that the believers will prostrate to Allah on the Day of Resurrection, and whoever used to prostrate in this world "for show and reputation" will want to prostrate with them, "and his back will become a single plate," meaning it won't bend.
 
-(Note: the contrast between "hanging their heads" and "fall down in prostration" is the writer's reflection. Editorial note, needs checking.)
+(Note: the contrast between "hanging their heads" and "fall down in prostration" is the writer's reflection. An editorial note that needs review.)
 
 ## The bed that can't hold them
 
@@ -122,7 +122,7 @@ But pay attention to the end of the ayah: {{32:21|that perhaps they will repent}
 
 The ayah is about those who deny: Allah makes them taste some punishment in this world before the greater punishment, so that perhaps they will come back. And the lesson is for all of us: a calamity is a message and a chance to come back, and for the believer it is an expiation. He ﷺ said: "No fatigue or illness befalls a Muslim... except that Allah expiates some of his sins by it" (al-Bukhari).
 
-(Note: the early generations (the Salaf) have several views about "the nearer punishment": the calamities of this world, the legal punishments, the punishment of the grave, and what befell Quraysh on the day of Badr. Editorial note, needs checking.)
+(Note: the early generations (the Salaf) have several views about "the nearer punishment": the calamities of this world, the legal punishments, the punishment of the grave, and what befell Quraysh on the day of Badr. An editorial note that needs review.)
 
 {{32:22|And who is more unjust than one who is reminded of the verses of his Lord; then he turns away from them? Indeed We, from the criminals, will take retribution}}
 
@@ -140,7 +140,7 @@ Notice "gratitude." The thread hasn't been broken.
 
 And here is the ayah we promised you.
 
-The surah mentions Moses (Musa) (peace be upon him): {{32:23|And We certainly gave Moses the Scripture}}. And after that: {{32:24|And We made from among them leaders guiding by Our command when they were patient and [when] they were certain of Our signs}}.
+The surah mentions Moses (Musa, peace be upon him): {{32:23|And We certainly gave Moses the Scripture}}. And after that: {{32:24|And We made from among them leaders guiding by Our command when they were patient and [when] they were certain of Our signs}}.
 
 In other words, from among the Children of Israel there came to be *a'immah*, leaders. Leaders who guided people. And why did they become leaders? For two reasons: they were patient, and they had certainty.
 

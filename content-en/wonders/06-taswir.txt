@@ -245,7 +245,7 @@ v: 19:4 | قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ م�
 src: 'Abd al-Qahir al-Jurjani in Dala'il al-I'jaz (he analysed the sentence and showed the secret of its beauty), and al-Zamakhshari in al-Kashshaf.
 quiz: Why is ishta'ala al-ra'su shayba ("the head blazed with gray") more powerful than ishta'ala shaybu al-ra's ("the gray of the head blazed")? | *Because it means the gray spread over the whole head | Because it's shorter | Because it's easier to pronounce
 ---
-Zechariah (Zakariyya) (peace be upon him) is praying to his Lord for a son, and he begins by describing his state: I've grown old.
+Zechariah (Zakariyya, peace be upon him) is praying to his Lord for a son, and he begins by describing his state: I've grown old.
 
 He said: {{19:4|and my head has filled with white}}. The Arabic is *wa-shta'ala al-ra'su shayba*, literally "and the head has blazed with gray."
 

@@ -141,7 +141,7 @@ After the prohibition comes a command to do good: prayer, zakah, and obeying All
 
 Ibn Kathir says: "He first forbade them evil, then commanded them to do good."
 
-(Note: the scholars differed over these commands: are they specific to the wives of the Prophet ﷺ because of their station, or do they include all women? Al-Tafsir al-Muyassar, a concise modern tafsir, says it is "an address to the believing women of every age." The details of fiqh, such as the limits of going out for a need or for work, need review by a specialist. Editorial note, needs checking.)
+(Note: the scholars differed over these commands: are they specific to the wives of the Prophet ﷺ because of their station, or do they include all women? Al-Tafsir al-Muyassar, a concise modern tafsir, says it is "an address to the believing women of every age." The details of fiqh, such as the limits of going out for a need or for work, need review by a specialist. An editorial note that needs review.)
 
 Then comes a famous sentence: {{33:33|Allah intends only to remove from you the impurity [of sin], O people of the [Prophet's] household, and to purify you with [extensive] purification}}.
 
@@ -155,7 +155,7 @@ But he also says that there are hadiths that "show that what is meant is wider t
 
 So Ibn Kathir's conclusion: the people of the household include his wives, and they include 'Ali, Fatimah, al-Hasan and al-Husayn. And he says: "Then, what no one who reflects on the Qur'an doubts is that the wives of the Prophet ﷺ are included" in the ayah.
 
-(This is a point on which there is a well-known disagreement between different groups, and presenting it needs care and balance. Editorial note, needs checking.)
+(This is a point on which there is a well-known disagreement between different groups, and presenting it needs care and balance. An editorial note that needs review.)
 
 ## Revelation in your houses
 

@@ -30,7 +30,7 @@ And in al-Bukhari and Muslim, the Prophet ﷺ said: "Whoever stands in prayer on
 
 {{97:4|The angels and the Spirit descend therein by permission of their Lord for every matter}}.
 
-"The Spirit" here is Gabriel (Jibril) (peace be upon him). And al-Muyassar says: "the angels and Gabriel come down in great numbers." And Ibn 'Uthaymeen describes the scene: the angels live in the heavens, and they come down "little by little until they fill the earth."
+"The Spirit" here is Gabriel (Jibril, peace be upon him). And al-Muyassar says: "the angels and Gabriel come down in great numbers." And Ibn 'Uthaymeen describes the scene: the angels live in the heavens, and they come down "little by little until they fill the earth."
 
 Imagine: the night you're in, in your room or in the mosque, and the whole earth full of angels. And Ibn 'Uthaymeen says that the angels coming down is "a sign of mercy, good and blessing." In other words, wherever the angels come down, good comes down.
 

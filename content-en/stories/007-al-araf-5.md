@@ -4,7 +4,7 @@
 
 In Episode 4, we finished five stories. And we learned Allah's way with people (His *sunnah*): hardship, then ease, then seizing. And {{7:96|And if only the people of the cities had believed and feared Allah, We would have opened upon them blessings}}.
 
-Now comes the longest story in the surah: the story of Moses (Musa) (peace be upon him).
+Now comes the longest story in the surah: the story of Moses (Musa, peace be upon him).
 
 ## Why is Moses' story the longest?
 

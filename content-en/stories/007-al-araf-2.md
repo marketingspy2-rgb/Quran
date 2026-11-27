@@ -112,7 +112,7 @@ The fourth time: {{7:35|O children of Adam, if there come to you messengers from
 
 This is the last piece of advice. Messengers will come to you. Follow them.
 
-And a little later the surah is going to tell you the stories of these messengers: Noah (Nuh), Hud, Salih, Lot (Lut), Shu'ayb and Moses (Musa) (peace be upon them). They all came, and every people made its choice.
+And a little later the surah is going to tell you the stories of these messengers: Noah (Nuh), Hud, Salih, Lot (Lut), Shu'ayb and Moses (Musa, peace be upon them). They all came, and every people made its choice.
 
 ## It will curse its sister
 

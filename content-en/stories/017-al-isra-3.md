@@ -120,7 +120,7 @@ Al-Sa'di points out that He knows you better "than you know yourselves, and that
 
 Remember Moses (Musa) and al-Khidr (peace be upon them both)? The boat that was holed turned out to be a good thing.
 
-{{17:55|And your Lord is most knowing of whoever is in the heavens and the earth}}. And after it: {{17:55|And We have made some of the prophets exceed others [in various ways]}}, and He gave David (Dawud) (peace be upon him) the Psalms, the *Zabur*.
+{{17:55|And your Lord is most knowing of whoever is in the heavens and the earth}}. And after it: {{17:55|And We have made some of the prophets exceed others [in various ways]}}, and He gave David (Dawud, peace be upon him) the Psalms, the *Zabur*.
 
 ## Seek means of access to their Lord
 

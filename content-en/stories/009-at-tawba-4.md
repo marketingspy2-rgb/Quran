@@ -91,7 +91,7 @@ And this is a warning for us today. There are jokes that spread around, with moc
 
 But al-Sa'di goes on: "And that repentance is accepted for every sin, even if it is enormous."
 
-(The rulings on mocking the religion and declaring someone a disbeliever for it, and the conditions for applying that to a specific person, are a delicate matter for the people of knowledge. Editorial note, needs checking.)
+(The rulings on mocking the religion and declaring someone a disbeliever for it, and the conditions for applying that to a specific person, are a delicate matter for the people of knowledge. An editorial note that needs review.)
 
 ## Of one another
 
@@ -172,7 +172,7 @@ And al-Sa'di warns: "So let the believer beware of this hideous trait: that he m
 
 How many people have said: if I pass, I'll pray. If I get a job, I'll give in charity. If I get married, I'll repent. And then?
 
-(The famous story that these ayahs came down about Tha'labah is mentioned by al-Sa'di, but its chain of narration is weak according to the scholars of hadith, so it has not been told in this story. Editorial note, needs checking.)
+(The famous story that these ayahs came down about Tha'labah is mentioned by al-Sa'di, but its chain of narration is weak according to the scholars of hadith, so it has not been told in this story. An editorial note that needs review.)
 
 ## They criticize the contributors
 

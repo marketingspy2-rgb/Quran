@@ -65,7 +65,7 @@
 
 :: Where Job is mentioned in the Qur'an, what it said about him, and what it kept silent about.
 
-If you asked anyone, "Give me the name of one person who is the byword for patience," they'd answer before you finished: Job (Ayyub) (peace be upon him). The name and patience have become one thing on people's tongues. So you'd expect his story in the Qur'an to be long, page after page, like Joseph or Moses. You open the mushaf (the written copy of the Qur'an) and search, and you're surprised: the whole story is six ayahs (verses). Two in Surah Al-Anbiya' (The Prophets), and four in Surah Sad. And his name is mentioned twice besides, among the names of other prophets. And that's it.
+If you asked anyone, "Give me the name of one person who is the byword for patience," they'd answer before you finished: Job (Ayyub, peace be upon him). The name and patience have become one thing on people's tongues. So you'd expect his story in the Qur'an to be long, page after page, like Joseph or Moses. You open the mushaf (the written copy of the Qur'an) and search, and you're surprised: the whole story is six ayahs (verses). Two in Surah Al-Anbiya' (The Prophets), and four in Surah Sad. And his name is mentioned twice besides, among the names of other prophets. And that's it.
 
 Six ayahs, and through them he became an example for everyone who is afflicted, to this day. That alone makes you ask: what is in these ayahs?
 
@@ -133,7 +133,7 @@ This is what all the scholars of tafsir stopped at. Ibn 'Ashur calls it "hinting
 
 And Ibn 'Ashur brought for it an old line of poetry by Umayyah ibn Abi al-Salt, whose meaning is that the one who praises you has, in his praise, enough not to need to ask. Someone who knows the generosity of the one in front of him doesn't need to spell it out.
 
-And here a question comes to anyone's mind: Allah praised him for patience, and he complained. How do the two go together? Al-Biqa'i answers in a short sentence: "And complaining to Allah the Exalted is not impatience, so it does not contradict patience." Impatience (*jaza'*) is complaining about your Lord to people. But going back to Him Himself and telling Him your state is part of the completeness of servanthood. And al-Sa'di says of Job in his tafsir of Sad: "So he did not complain to other than his Lord, and did not take refuge except in Him." And remember Jacob (Ya'qub) (peace be upon him) before him, when he told his sons: [[12:86|I only complain of my suffering and my grief to Allah]]. The same school.
+And here a question comes to anyone's mind: Allah praised him for patience, and he complained. How do the two go together? Al-Biqa'i answers in a short sentence: "And complaining to Allah the Exalted is not impatience, so it does not contradict patience." Impatience (*jaza'*) is complaining about your Lord to people. But going back to Him Himself and telling Him your state is part of the completeness of servanthood. And al-Sa'di says of Job in his tafsir of Sad: "So he did not complain to other than his Lord, and did not take refuge except in Him." And remember Jacob (Ya'qub, peace be upon him) before him, when he told his sons: [[12:86|I only complain of my suffering and my grief to Allah]]. The same school.
 
 Now go to Surah Sad, and listen to the same moment:
 
@@ -239,7 +239,7 @@ Three testimonies one after another.
 
 Now open Surah Sad and go back fourteen ayahs. You'll find the same sentence, with the same letters, about a man whose state was the exact opposite of Job's: [[38:30|And to David We gave Solomon. An excellent servant, indeed he was one repeatedly turning back]]. Solomon (peace be upon him), the king for whom the wind and the jinn were made subservient. And Job, the afflicted one, left with nothing but his tongue to pray with. And the medal is one.
 
-Ibn 'Ashur stopped at this and said: "So Solomon was turning back to Allah from the trial of wealth and luxury, and Job was turning back to Allah from the trial of adversity and need." And he passed on a lovely saying from Sufyan: "Allah praised two servants who were tested, one of them patient and the other grateful, with one and the same praise." In other words, wealth is a test and illness is a test, and success in both is one thing: that you turn back to your Lord. And before them in the same surah it was said of David (Dawud) (peace be upon him): [[38:17|indeed, he was one who repeatedly turned back]]. Three prophets, and three times the same word. This is the word of Surah Sad.
+Ibn 'Ashur stopped at this and said: "So Solomon was turning back to Allah from the trial of wealth and luxury, and Job was turning back to Allah from the trial of adversity and need." And he passed on a lovely saying from Sufyan: "Allah praised two servants who were tested, one of them patient and the other grateful, with one and the same praise." In other words, wealth is a test and illness is a test, and success in both is one thing: that you turn back to your Lord. And before them in the same surah it was said of David (Dawud, peace be upon him): [[38:17|indeed, he was one who repeatedly turned back]]. Three prophets, and three times the same word. This is the word of Surah Sad.
 
 And here we reach the question that ties the story together: why did Surah Sad tell it this way, and Surah Al-Anbiya' another way?
 
@@ -263,6 +263,6 @@ And now go back to the ayah I told you to keep in mind, the ayah of Al-An'am aft
 
 Six ayahs. With no name of an illness in them, no number of years, and no name of a country. They have a call one line long, an answer that comes with "so," and a testimony from Allah in three words. And everything left out was left out so that this would stay clear before you: on the day something grows tight for you, you know where to go, and you know what to say.
 
-And a few ayahs after Job, in the same Surah Al-Anbiya', another prophet called to his Lord. But his call came out of a place no one had called from before him: from the belly of a whale, at the bottom of a sea, in the night. And that is the story of Jonah (Yunus) (peace be upon him).
+And a few ayahs after Job, in the same Surah Al-Anbiya', another prophet called to his Lord. But his call came out of a place no one had called from before him: from the belly of a whale, at the bottom of a sea, in the night. And that is the story of Jonah (Yunus, peace be upon him).
 
 ?? If a single sentence were written about you today beginning with the words "We found him," what word would you wish came after it?

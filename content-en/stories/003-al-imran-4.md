@@ -18,7 +18,7 @@ And now the fourth part begins.
 
 Why is this ayah (verse) here? Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), explains: the Jews said that abrogation, *naskh*, is false. In other words, a prophet can't come and change the ruling of a prophet before him. And so they said: Muhammad isn't a prophet, because he made things lawful.
 
-And the answer: "So Allah proved them liars with something they know, for they admit that all food before the Torah was revealed was lawful for the Children of Israel, except a few things which Israel, who is Jacob (Ya'qub) (peace be upon him), made unlawful for himself."
+And the answer: "So Allah proved them liars with something they know, for they admit that all food before the Torah was revealed was lawful for the Children of Israel, except a few things which Israel, who is Jacob (Ya'qub, peace be upon him), made unlawful for himself."
 
 The meaning: the Torah itself made unlawful things that were lawful before it. So abrogation already happened with you!
 

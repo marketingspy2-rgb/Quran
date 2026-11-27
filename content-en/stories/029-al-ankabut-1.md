@@ -166,7 +166,7 @@ And think about it from the bright side too: if you teach someone something good
 
 In this episode we saw three tests: harm from an enemy, pressure from family, and temptation from the one who says to you: we'll carry it for you.
 
-In the next episode, we'll see prophets who were tested. The first of them is Noah (Nuh) (peace be upon him), who stayed among his people {{29:14|a thousand years minus fifty years}}. And after him Abraham (Ibrahim) (peace be upon him), whom they threw into the fire.
+In the next episode, we'll see prophets who were tested. The first of them is Noah (Nuh, peace be upon him), who stayed among his people {{29:14|a thousand years minus fifty years}}. And after him Abraham (Ibrahim, peace be upon him), whom they threw into the fire.
 
 <details>
 <summary>Sources</summary>

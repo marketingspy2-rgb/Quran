@@ -22,7 +22,7 @@ And he says that its second name is "al-Jihad." And he explains why: because the
 
 And you'll see this idea in every episode: {{8:17|And you did not kill them, but it was Allah who killed them}}. {{8:10|And victory is not but from Allah}}.
 
-(Al-Biqa'i mentions, from books of sirah and of the conquests, that Al-Anfal used to be recited when meeting the enemy, and the chains of those reports include Sayf ibn 'Umar, who is weak. Editorial note, needs checking.)
+(Al-Biqa'i mentions, from books of sirah and of the conquests, that Al-Anfal used to be recited when meeting the enemy, and the chains of those reports include Sayf ibn 'Umar, who is weak. An editorial note that needs review.)
 
 ## They ask you about the spoils
 
@@ -132,7 +132,7 @@ Ibn Kathir reports from 'Umar ibn al-Khattab (may Allah be pleased with him): th
 
 And he kept on praying until his cloak fell from his shoulders. And Abu Bakr (may Allah be pleased with him) came, put the cloak back, and said: "O Messenger of Allah, that is enough of your pleading with your Lord, for He will fulfill for you what He promised you."
 
-(The hadith of 'Umar about the Prophet's ﷺ supplication on the day of Badr is originally in Sahih Muslim, and the quotation here follows Ibn Kathir's wording. Editorial note, needs checking.)
+(The hadith of 'Umar about the Prophet's ﷺ supplication on the day of Badr is originally in Sahih Muslim, and the quotation here follows Ibn Kathir's wording. An editorial note that needs review.)
 
 And this came down: {{8:9|[Remember] when you asked help of your Lord, and He answered you, "Indeed, I will reinforce you with a thousand from the angels, following one another}}.
 

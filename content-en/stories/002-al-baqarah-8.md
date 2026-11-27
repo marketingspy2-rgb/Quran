@@ -242,7 +242,7 @@ Today they laugh at you. Tomorrow, you are above them.
 
 {{2:213|Mankind was [of] one religion [before their deviation]; then Allah sent the prophets as bringers of good tidings and warners}}.
 
-And Ibn 'Abbas (may Allah be pleased with them both) says: "Between Noah and Adam there were ten generations, all of them following a law of truth." In other words, humanity began on *tawhid*, the worship of Allah alone. Then they differed, so Allah sent the messengers, and the first of them was Noah (Nuh) (peace be upon him).
+And Ibn 'Abbas (may Allah be pleased with them both) says: "Between Noah and Adam there were ten generations, all of them following a law of truth." In other words, humanity began on *tawhid*, the worship of Allah alone. Then they differed, so Allah sent the messengers, and the first of them was Noah (Nuh, peace be upon him).
 
 The original state of humanity was *tawhid*. And associating partners with Allah came in later.
 

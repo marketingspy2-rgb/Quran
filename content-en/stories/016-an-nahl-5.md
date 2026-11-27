@@ -4,7 +4,7 @@
 
 In the fourth episode, we reached the most comprehensive ayah (verse): {{16:90|Indeed, Allah orders justice and good conduct}}. And we finished with seeking refuge in Allah before reciting, because Satan hovers around you the moment you open the mushaf, the written copy of the Qur'an.
 
-And now we'll see how the disbelievers attacked the Qur'an itself. And we'll close with the most beautiful picture in the surah: Abraham (Ibrahim) (peace be upon him), the man who was "a nation."
+And now we'll see how the disbelievers attacked the Qur'an itself. And we'll close with the most beautiful picture in the surah: Abraham (Ibrahim, peace be upon him), the man who was "a nation."
 
 ## A verse in place of a verse
 
@@ -22,7 +22,7 @@ It's like a doctor. He gives you a medicine for a week, and then switches you to
 
 {{16:102|Say, [O Muhammad], "The Pure Spirit has brought it down from your Lord in truth to make firm those who believe}}.
 
-The Pure Spirit (*Ruh al-Qudus*) is Gabriel (Jibril) (peace be upon him). And the Qur'an came down little by little {{16:102|to make firm those who believe}}. And al-Sa'di says: "So the truth keeps reaching their hearts, bit by bit."
+The Pure Spirit (*Ruh al-Qudus*) is Gabriel (Jibril, peace be upon him). And the Qur'an came down little by little {{16:102|to make firm those who believe}}. And al-Sa'di says: "So the truth keeps reaching their hearts, bit by bit."
 
 ## It is only a human being who teaches him
 

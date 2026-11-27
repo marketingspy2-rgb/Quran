@@ -90,7 +90,7 @@ And Allah reproached him. But look at how the reproach began: {{9:43|May Allah p
 
 And al-Sa'di explains that the reproach was for giving them permission "without testing them, so that the truthful would become clear to him from the liar."
 
-(The reproach of the Prophet ﷺ in this ayah, and how it stands with his protection from error (*'ismah*), is a point that needs precise wording. Editorial note, needs checking.)
+(The reproach of the Prophet ﷺ in this ayah, and how it stands with his protection from error (*'ismah*), is a point that needs precise wording. An editorial note that needs review.)
 
 ## They would have prepared for it
 
@@ -138,7 +138,7 @@ In other words, he dressed up his staying behind in the robe of piety!
 
 And the reply: {{9:49|Unquestionably, into trial they have fallen}}. He's already in the trial (*fitnah*). The trial of hypocrisy and lying.
 
-(Naming the speaker as al-Jadd ibn Qays comes in the reports of the sirah. Editorial note, needs checking.)
+(Naming the speaker as al-Jadd ibn Qays comes in the reports of the sirah. An editorial note that needs review.)
 
 ## Never will we be struck except by what Allah has decreed for us
 

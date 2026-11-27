@@ -22,7 +22,7 @@ Everything that came before was an introduction. And now the talk is about you, 
 
 {{26:192-195|And indeed, the Qur'an is the revelation of the Lord of the worlds The Trustworthy Spirit has brought it down Upon your heart, [O Muhammad] - that you may be of the warners In a clear Arabic language}}.
 
-The Trustworthy Spirit, al-Sa'di says, "is Gabriel (Jibril) (peace be upon him)." And why "trustworthy"? He says: "The trustworthy one, who is safe from adding anything to it or taking anything away."
+The Trustworthy Spirit, al-Sa'di says, "is Gabriel (Jibril, peace be upon him)." And why "trustworthy"? He says: "The trustworthy one, who is safe from adding anything to it or taking anything away."
 
 And do you remember the five prophets in the past episodes? Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb, each one of them said: {{26:107|Indeed, I am to you a trustworthy messenger}}. And now Gabriel himself is {{26:193|The Trustworthy Spirit}}. A chain of trust: from Allah, to the trustworthy Gabriel, to the trustworthy Prophet. (This is a link between the words of the surah, an editorial note that needs review.)
 

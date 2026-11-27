@@ -136,7 +136,7 @@ Imagine the silence. Millions of people, and all of them waiting.
 
 And {{45:28|Every nation will be called to its record}}. The Arabic word here, *kitab*, literally means "book"; Saheeh International renders it as "record." So what is its book?
 
-Al-Sa'di mentions two possibilities. The first: "to the law of their prophet, who came to them from Allah." In other words, the nation of Moses (Musa) (peace be upon him) is asked about the law of Moses, and the nation of Muhammad ﷺ about the law of Muhammad ﷺ.
+Al-Sa'di mentions two possibilities. The first: "to the law of their prophet, who came to them from Allah." In other words, the nation of Moses (Musa, peace be upon him) is asked about the law of Moses, and the nation of Muhammad ﷺ about the law of Muhammad ﷺ.
 
 And the second: "to the book of its deeds, and the good and evil written in it against it."
 

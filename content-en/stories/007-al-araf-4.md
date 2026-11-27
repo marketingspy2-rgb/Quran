@@ -2,9 +2,9 @@
 
 # Al-A'raf: Episode 4: We Would Have Opened Upon Them Blessings
 
-In Episode 3, we saw Noah (Nuh), Hud, Salih and Lot (Lut) (peace be upon them). Three of them began with the very same words: {{7:59|O my people, worship Allah; you have no deity other than Him}}. And all of them had the same good manners with their people.
+In Episode 3, we saw Noah (Nuh), Hud, Salih and Lot (Lut, peace be upon them). Three of them began with the very same words: {{7:59|O my people, worship Allah; you have no deity other than Him}}. And all of them had the same good manners with their people.
 
-Now comes the last prophet before Moses (Musa) (peace be upon him) in this series: Shu'ayb (peace be upon him).
+Now comes the last prophet before Moses (Musa, peace be upon him) in this series: Shu'ayb (peace be upon him).
 
 ## Shu'ayb: the scales
 

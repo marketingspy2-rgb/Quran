@@ -62,7 +62,7 @@ But that doesn't mean you cut them off. In Surah Luqman: {{31:15|But if they end
 
 In other words, you treat them with dutifulness and kindness, but you don't follow them in disbelief.
 
-(The difference between the alliance that is forbidden and the dutifulness and kindness that are commanded is a matter the scholars set out in detail. Editorial note, needs checking.)
+(The difference between the alliance that is forbidden and the dutifulness and kindness that are commanded is a matter the scholars set out in detail. An editorial note that needs review.)
 
 ## The scale
 
@@ -159,7 +159,7 @@ And the *jizyah*: money paid by a non-Muslim who lives under the rule of the Isl
 
 And al-Sa'di mentions the difference of opinion: is the jizyah taken from the People of the Book only, or from all disbelievers?
 
-(The rulings on the jizyah and the protected non-Muslims (*ahl al-dhimmah*), the meaning of {{9:29|while they are humbled}}, and the historical context of the ayah are matters the jurists set out in detail, and they need careful review before publication. Editorial note, needs checking.)
+(The rulings on the jizyah and the protected non-Muslims (*ahl al-dhimmah*), the meaning of {{9:29|while they are humbled}}, and the historical context of the ayah are matters the jurists set out in detail, and they need careful review before publication. An editorial note that needs review.)
 
 ## They have taken their scholars and monks as lords
 
@@ -179,7 +179,7 @@ The Prophet ﷺ said: "Yes they did: they forbade them what was lawful, and made
 
 In other words, worship isn't only prostration. If someone changes Allah's ruling, making the haram lawful or the lawful haram, and you follow him and believe the ruling has become what he said, while you know it goes against Allah's ruling, then you have taken him as a lord. But the one who slips and obeys someone in a sin while knowing it is haram is a sinner; he is not like that.
 
-(The hadith of 'Adi ibn Hatim was narrated by Ahmad and al-Tirmidhi, and there is some criticism of its chain. Editorial note, needs checking.)
+(The hadith of 'Adi ibn Hatim was narrated by Ahmad and al-Tirmidhi, and there is some criticism of its chain. An editorial note that needs review.)
 
 ## They want to extinguish the light of Allah
 

@@ -6,7 +6,7 @@
 
 Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named Al-Qasas (The Stories) because it contains the stories of Moses (peace be upon him), which he related to the old man Shu'ayb in the land of Madyan."
 
-Moses (Musa) (peace be upon him), after he had fled and was worn out, reached an old man in Madyan, and sat and told him his story. And that telling is what the surah is named after: {{28:25|So when he came to him and related to him the story}}. The word for "the story" there is *al-qasas*.
+Moses (Musa, peace be upon him), after he had fled and was worn out, reached an old man in Madyan, and sat and told him his story. And that telling is what the surah is named after: {{28:25|So when he came to him and related to him the story}}. The word for "the story" there is *al-qasas*.
 
 (Note: al-Muyassar names the man "Shu'ayb," while al-Sa'di holds that he is not Shu'ayb the prophet, and we will mention his words in the second episode. An editorial note that needs review.)
 

@@ -72,7 +72,7 @@ And "with sin," *bil-khati'ah*. In other words, with the wrong deed. Al-Sa'di sa
 
 {{69:11|Indeed, when the water overflowed, We carried your ancestors in the sailing ship}}.
 
-And here we're back to a story we saw before: Noah (Nuh) (peace be upon him). {{69:11|when the water overflowed}}, meaning it rose and went beyond every limit, until it covered the mountains.
+And here we're back to a story we saw before: Noah (Nuh, peace be upon him). {{69:11|when the water overflowed}}, meaning it rose and went beyond every limit, until it covered the mountains.
 
 But pay attention to the word: *hamalnakum*, which literally means "We carried you." It didn't say "We carried them." It said We carried you, all of you! Saheeh International renders it "We carried your ancestors." How? You weren't there in Noah's time.
 

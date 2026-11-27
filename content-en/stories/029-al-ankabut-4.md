@@ -108,7 +108,7 @@ The words here are for the persecuted Muslims in Makkah. It's as if Allah is tel
 
 And al-Sa'di mentions: "So if worshipping your Lord becomes impossible for you in one land, move from it to another land, wherever worship can be for Allah alone; for the places and spots of worship are wide, and the One worshipped is One."
 
-And do you remember Abraham (Ibrahim) (peace be upon him) in the second episode? {{29:26|Indeed, I will emigrate to [the service of] my Lord}}. The same idea. Whoever can't worship Allah in one place leaves.
+And do you remember Abraham (Ibrahim, peace be upon him) in the second episode? {{29:26|Indeed, I will emigrate to [the service of] my Lord}}. The same idea. Whoever can't worship Allah in one place leaves.
 
 And straight after it: {{29:57|Every soul will taste death. Then to Us will you be returned}}.
 
@@ -266,7 +266,7 @@ The surah before Al-'Ankabut in the mushaf (the written copy of the Qur'an) is A
 
 It is in the twentieth juz', along with Surah An-Naml (The Ant).
 
-Al-Qasas has the fullest account in the Qur'an of the beginning of Moses (Musa) (peace be upon him), from the day he was born until he became a prophet. A mother afraid for her son puts him in a box and casts him into the river.
+Al-Qasas has the fullest account in the Qur'an of the beginning of Moses (Musa, peace be upon him), from the day he was born until he became a prophet. A mother afraid for her son puts him in a box and casts him into the river.
 
 And do you remember the start of Al-'Ankabut? {{29:2|Do the people think that they will be left to say, "We believe" and they will not be tried}}. In Al-Qasas you'll see this trial being lived out: the mother of Moses, and Moses himself, on the run, a stranger, with nothing.
 

@@ -2,7 +2,7 @@
 
 # Al-A'raf: Episode 7: Am I Not Your Lord?
 
-In the sixth episode, Moses (Musa) (peace be upon him) asked to see his Lord, and the mountain turned to sand. And his people worshipped the calf, and repented. And we heard the widest sentence of all: {{7:156|but My mercy encompasses all things}}.
+In the sixth episode, Moses (Musa, peace be upon him) asked to see his Lord, and the mountain turned to sand. And his people worshipped the calf, and repented. And we heard the widest sentence of all: {{7:156|but My mercy encompasses all things}}.
 
 And now, three short stories. And each one asks you a question.
 
@@ -55,7 +55,7 @@ And this is an answer for you when you say: what's the use of advising so-and-so
 
 And the group that kept quiet? Al-Sa'di says: "And it appears that they were among those saved, because Allah singled out the wrongdoers for destruction."
 
-(The fate of the group that kept quiet is a matter of disagreement among the scholars of tafsir, and al-Sa'di's preferred view has been followed. Editorial note, needs checking.)
+(The fate of the group that kept quiet is a matter of disagreement among the scholars of tafsir, and al-Sa'di's preferred view has been followed. An editorial note that needs review.)
 
 {{7:166|So when they were insolent about that which they had been forbidden, We said to them, "Be apes, despised}}.
 
@@ -103,7 +103,7 @@ And he says: "For Allah the Exalted created His servants upon the upright, true 
 
 Inside every human being is something that knows he has a Lord. Even if he denies it with his tongue. And when the world closes in on him, he lifts his head to the sky.
 
-(There are two well-known views on the meaning of the covenant: that the descendants were actually brought out from the loins of Adam, or that it is the fitrah. Al-Sa'di explained it as the fitrah, and there are hadiths on the subject that Ibn Kathir mentions. Editorial note, needs checking.)
+(There are two well-known views on the meaning of the covenant: that the descendants were actually brought out from the loins of Adam, or that it is the fitrah. Al-Sa'di explained it as the fitrah, and there are hadiths on the subject that Ibn Kathir mentions. An editorial note that needs review.)
 
 And why? {{7:172|lest you should say on the day of Resurrection, "Indeed, we were of this unaware}}. In other words, there is no excuse.
 
@@ -127,7 +127,7 @@ And here is the story of one man. The Qur'an didn't name him.
 
 {{7:175|but he detached himself from them}}. The Arabic word, *insalakha*, is used of a snake when it sheds its skin. He came out of them completely.
 
-(Some scholars of tafsir named him Bal'am ibn Ba'ura', and some said someone else; the Qur'an did not name him, so he has not been identified here. Editorial note, needs checking.)
+(Some scholars of tafsir named him Bal'am ibn Ba'ura', and some said someone else; the Qur'an did not name him, so he has not been identified here. An editorial note that needs review.)
 
 {{7:176|And if We had willed, we could have elevated him thereby, but he adhered [instead] to the earth and followed his own desire}}.
 

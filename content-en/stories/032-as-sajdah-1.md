@@ -12,7 +12,7 @@ Every Friday, in the dawn prayer, the Prophet ﷺ would recite this surah in the
 
 And Ibn Kathir also mentions a hadith recorded by Imam Ahmad from Jabir: "The Prophet ﷺ would not sleep until he had recited" As-Sajdah and Tabarak (Surah Al-Mulk).
 
-(Note: the hadith of Jabir is reported by Ahmad alone, as Ibn Kathir said, and its chain includes Layth ibn Abi Sulaym, who has been criticized; it has supporting reports in al-Tirmidhi. Needs checking. Editorial note, needs checking.)
+(Note: the hadith of Jabir is reported by Ahmad alone, as Ibn Kathir said, and its chain includes Layth ibn Abi Sulaym, who has been criticized; it has supporting reports in al-Tirmidhi. Needs checking. An editorial note that needs review.)
 
 ## Why "The Prostration"?
 
@@ -52,7 +52,7 @@ Then: {{32:3|Or do they say, "He invented it"?}} In other words, the polytheists
 
 And the answer: {{32:3|Rather, it is the truth from your Lord, [O Muhammad], that you may warn a people to whom no warner has come before you}}.
 
-No prophet had come to the Arabs for a very long time, not since the days of Ishmael (Isma'il) (peace be upon him). And al-Sa'di describes their condition: "They were in dire need and want of a messenger being sent and a Book being revealed, since there was no warner; rather, they were wandering blindly in their ignorance, and going back and forth in the darkness of their misguidance."
+No prophet had come to the Arabs for a very long time, not since the days of Ishmael (Isma'il, peace be upon him). And al-Sa'di describes their condition: "They were in dire need and want of a messenger being sent and a Book being revealed, since there was no warner; rather, they were wandering blindly in their ignorance, and going back and forth in the darkness of their misguidance."
 
 ## Six days
 
@@ -72,7 +72,7 @@ Allah teaches us that things come in order and step by step. Even He, glorified 
 
 {{32:4|then He established Himself above the Throne}}. Al-Sa'di says: "an *istiwa'* (establishing Himself) befitting His majesty." In other words, Allah is above His Throne, truly established above it, but not like the way created beings settle on something. And we don't ask "how."
 
-(Note: this is a point about Allah's attributes, and the wording follows the way of the Salaf, the early generations: affirming without asking how and without likening. Editorial note, needs checking.)
+(Note: this is a point about Allah's attributes, and the wording follows the way of the Salaf, the early generations: affirming without asking how and without likening. An editorial note that needs review.)
 
 {{32:4|You have not besides Him any protector or any intercessor}}. In other words, there is no one besides Him who takes charge of your affairs, and no one who can intercede for you except by His permission.
 
@@ -82,7 +82,7 @@ Think about your day. The provision that came to you today, the person you happe
 
 {{32:5|then it will ascend to Him in a Day, the extent of which is a thousand years of those which you count}}. In other words, the command comes down and goes back up to Allah. And the distance? A thousand of our years. But al-Sa'di says: "and it ascends to Him and reaches Him in an instant."
 
-(Note: in Surah Al-Ma'arij it says {{70:4|fifty thousand years}}, and the scholars have several views on how to reconcile the two ayahs. Editorial note, needs checking.)
+(Note: in Surah Al-Ma'arij it says {{70:4|fifty thousand years}}, and the scholars have several views on how to reconcile the two ayahs. An editorial note that needs review.)
 
 ## Who perfected everything He created
 
@@ -151,7 +151,7 @@ Then the ayah reveals the real reason: {{32:10|Rather, they are, in [the matter 
 
 {{32:11|Say, "The angel of death will take you who has been entrusted with you}}. In other words, there is an angel put in charge of taking your souls. Al-Sa'di says: "Allah made him the one in charge of taking souls, and he has helpers."
 
-(Note: Ibn Kathir says that the name "'Azra'il" for the angel of death has come "in some reports," and we have not mentioned it in the story. Editorial note, needs checking.)
+(Note: Ibn Kathir says that the name "'Azra'il" for the angel of death has come "in some reports," and we have not mentioned it in the story. An editorial note that needs review.)
 
 ## Hanging their heads
 
@@ -173,7 +173,7 @@ Remember the thread of the juz'? Certainty. But this is a certainty that's of no
 
 The certainty that benefits you is the one that comes before you see. Not after.
 
-(Note: linking "hearing and vision" in ayah 9 with "we have seen and heard" in ayah 12 is the writer's reflection. Editorial note, needs checking.)
+(Note: linking "hearing and vision" in ayah 9 with "we have seen and heard" in ayah 12 is the writer's reflection. An editorial note that needs review.)
 
 ## If We had willed
 
@@ -185,7 +185,7 @@ In other words, if Allah had willed, He would have granted guidance to all peopl
 
 And Allah has wronged no one: He gave every human being a mind and a real choice, and made the path clear to him; guidance is a favor from Him that He gives to whom He wills, and everyone is held to account for his own choice. And with all that, your will falls under Allah's will, as He said in Surah At-Takwir: {{81:29|And you do not will except that Allah wills - Lord of the worlds}}.
 
-(Note: the question of divine will and human choice is one of the delicate questions of divine decree (*qadar*), and how it is presented needs review by a specialist. Editorial note, needs checking.)
+(Note: the question of divine will and human choice is one of the delicate questions of divine decree (*qadar*), and how it is presented needs review by a specialist. An editorial note that needs review.)
 
 ## You forgot, so We have forgotten you
 
