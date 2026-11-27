@@ -130,7 +130,7 @@ In other words, the whole surah sits between two rows: a row at its start, and a
 
 They used to say: if only a book had come to us like the one that came to the earlier peoples, we would have become {{37:169|the chosen servants of Allah}}.
 
-And this is the fifth time "the chosen servants of Allah" comes. But this time it's on their tongues. A claim.
+And this is the fifth time {{37:169|the chosen servants of Allah}} comes. But this time it's on their tongues. A claim.
 
 Al-Sa'di says: "And they were liars in that; for the best of books came to them, and they disbelieved in it."
 
@@ -224,7 +224,7 @@ Its end: {{37:165-166|And indeed, we are those who line up [for prayer]. And ind
 
 And in the middle: the row of the prophets, all of whom walked in the same row. The row of servanthood.
 
-And the surah's key phrase, "the chosen servants of Allah," came four times, and the fifth time it came as a claim on the tongues of those who didn't live up to it.
+And the surah's key phrase, {{37:40|the chosen servants of Allah}}, came four times, and the fifth time it came as a claim on the tongues of those who didn't live up to it.
 
 It's as if the surah is saying to you: the row is there. The angels are in it. And the prophets are in it. And you? Do you want to be in it?
 

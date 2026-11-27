@@ -130,7 +130,7 @@ And who speaks in his place? His hand. And his foot.
 
 The hand that stole says: he stole. The foot that walked to the forbidden says: he walked there.
 
-And al-Sa'di says: "And the One who gave speech to all things makes them speak."
+And al-Sa'di says: "And the One {{41:21|who has made everything speak}} makes them speak."
 
 And let this ayah sit with you. Your hand, as you read these words, will bear witness on the Day of Resurrection. What will it say?
 
@@ -252,7 +252,7 @@ In other words: something moist and green, and fire comes out of it. Two opposit
 
 {{36:81|Is not He who created the heavens and the earth Able to create the likes of them? Yes, [it is so]; and He is the Knowing Creator}}
 
-The fourth proof: the One who created the heavens and the earth, can He not create human beings? Al-Sa'di says: "For the creation of the heavens and the earth is greater than the creation of people."
+The fourth proof: the One who created the heavens and the earth, can He not create human beings? Al-Sa'di says: "For {{40:57|The creation of the heavens and earth is greater than the creation of mankind}}."
 
 And the fifth proof: {{36:81|and He is the Knowing Creator}}. The word *al-khallaq*, "the Creator," is an intensive form in Arabic. It means He creates, and creates, and creates. And al-Sa'di says that all created things are "one of the traces of His creating and His power."
 

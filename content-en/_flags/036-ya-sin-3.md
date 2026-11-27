@@ -7,3 +7,4 @@
 - [arabic] last paragraph: the link *Fatir* (35:1) / *fatarani* (36:22) is lost in Saheeh ("Creator" / "who created me"), so one sentence explains the shared root.
 - [term] *awwab* glossed with Saheeh's "one repeatedly turning back [to Allah]" (38:30, 38:44).
 - [other] uncited quotes without tashkeel made into tokens: 20:108, 37:79/109/120/130/181, 38:24, 38:30, 38:44, 39:53, 35:1, 37:84, 37:102, and earlier Ya-Sin ayahs (36:3-4, 36:9, 36:11, 36:15, 36:22, 36:38, 36:48).
+- [other] ayah wording inside al-Sa'di's quotes made into tokens (review stories-r8): 40:57 ("For the creation of the heavens and the earth is greater...") and 41:21 ("the One who gave speech to all things").

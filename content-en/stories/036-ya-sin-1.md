@@ -58,7 +58,7 @@ Heedlessness doesn't come all at once. It comes when the one who reminds falls s
 
 These are ayahs that need you to stop.
 
-Al-Sa'di says the people split into two groups. One group rejected. They are the ones on whom {{36:7|the word has come into effect upon most of them}}. And al-Sa'di explains: "The word only came into effect upon them after the truth was offered to them and they rejected it; then they were punished by having their hearts sealed."
+Al-Sa'di says the people split into two groups. One group rejected. They are the ones meant by {{36:7|the word has come into effect upon most of them}}. And al-Sa'di explains: "The word only came into effect upon them after the truth was offered to them and they rejected it; then they were punished by having their hearts sealed."
 
 Pay attention to this point. The shackles didn't come first. They came after they refused. In other words, they chose first, and then the result came.
 

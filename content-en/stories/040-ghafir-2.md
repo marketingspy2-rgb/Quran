@@ -218,7 +218,7 @@ Al-Sa'di says: "I turn to Him for refuge, I hold fast to Him, and I lay all my a
 
 {{40:45|So Allah protected him}}. Remember the angels' prayer in the last episode? {{40:9|And protect them from the evil consequences}}. And now: {{40:45|So Allah protected him from the evils they plotted}}. The same word. This man was one of those the angels pray for.
 
-(The link between "protect them from the evil consequences" and "So Allah protected him from the evils they plotted" is an editorial note that needs review.)
+(The link between {{40:9|protect them from the evil consequences}} and {{40:45|So Allah protected him from the evils they plotted}} is an editorial note that needs review.)
 
 {{40:46|The Fire, they are exposed to it morning and evening. And the Day the Hour appears [it will be said], "Make the people of Pharaoh enter the severest punishment}}
 

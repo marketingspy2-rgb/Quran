@@ -78,7 +78,7 @@ And the shooting stars you see at night? The Qur'an says they are thrown at the 
 
 {{37:11|Then inquire of them}}. Meaning ask them. Are you harder to create, or the heavens and the stars and the angels?
 
-The heavens, of course. And al-Sa'di says: "So they must admit that the creation of the heavens and the earth is greater than the creation of people." Remember Ghafir? {{40:57|The creation of the heavens and earth is greater than the creation of mankind}}. The same argument.
+The heavens, of course. And al-Sa'di says: "So they must admit that {{40:57|the creation of the heavens and earth is greater than the creation of mankind}}." Remember Ghafir? {{40:57|The creation of the heavens and earth is greater than the creation of mankind}}. The same argument.
 
 And {{37:12|But you wonder, while they mock}}. O Muhammad, you are astonished at them calling it a lie. And they are laughing.
 

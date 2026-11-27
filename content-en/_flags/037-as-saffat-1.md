@@ -6,3 +6,4 @@
 - [other] "Ask us for something other than this" (Abu Jahl, from the Sad episode) is not an ayah; kept in quotes.
 - [other] uncited quotes without tashkeel made into tokens: 37:165-166, 38:83, 40:57, 44:43-44, 43:22, 37:102, and the phrases of 37:1-74 discussed in «».
 - [aqidah] the explanation of shooting stars as thrown at devils (37:6-10): translated as is.
+- [other] ayah wording (40:57) inside al-Sa'di's quote made into a token (review stories-r8).

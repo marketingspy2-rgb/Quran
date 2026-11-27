@@ -212,7 +212,7 @@ And the answer: {{41:21|We were made to speak by Allah, who has made everything 
 
 Remember the beginning of the surah? They said: {{41:5|Our hearts are within coverings from that to which you invite us, and in our ears is deafness}}. In other words, their ears were locked against the truth. And now those very same ears speak against them.
 
-(Linking "in our ears is deafness" to the testimony of hearing is an editorial note that needs review.)
+(Linking {{41:5|in our ears is deafness}} to the testimony of hearing is an editorial note that needs review.)
 
 ## The assumption
 
