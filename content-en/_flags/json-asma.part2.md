@@ -26,3 +26,5 @@
 - [source] 44.body: 7:195 ("call your partners... give me no respite") is paraphrased in the Arabic, so paraphrased, no token. 44/45: al-Sa'di's "bringing them out of the darknesses into the light" (wording of 2:257) left as his prose where not quoted.
 - [other] 24.body, 32.body: cross-references ("the entry on al-Razzaq", "the section on the sciences of the Qur'an", "you met in its own entry") translated literally; check they still point to the right places in the English app.
 - [other] 27.src.1.q: Ibn Kathir's aside "and 'Umar used to recite it al-Qayyam" kept in parentheses. truncated quotes (26.src.0.q, 29.src.4.q, 33.src.2.q, 40.src.2.q, 42.src.3.q) marked with "...".
+- [attribute] 43.body (review json-j1): Ibn 'Uthaymeen's "شيخ الإسلام" is glossed "Shaykh al-Islam (Ibn Taymiyyah)"; the name is not in the Arabic, it is the usual identification in his works. Please confirm.
+- [other] 45.body (review json-j1): the 6:62 token was "Then they His servants are returned" (the Saheeh data lost the brackets of "[i.e., His servants]"); now written "Then they [His servants] are returned", which the checker accepts.

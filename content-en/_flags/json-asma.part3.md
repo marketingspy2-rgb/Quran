@@ -25,3 +25,5 @@
 - [attribute] 68.body/68.src.1.q: al-Sayyid; 'izzat al-qadr rendered "might of standing"; asma' tawqifiyyah glossed "fixed by revelation". 3:39 sayyidan explained as literally "a master" (Saheeh "honorable").
 - [hadith] 68.h.0.q: "wa la yastajriyannakum al-shaytan" rendered "do not let Satan make you his agents".
 - [other] 64.h.0.k: the Arabic chapter name is cut off after "صلى الله"; rendered in full with ﷺ.
+- [attribute] 61.title/61.hook: (review) *al-Ilah* rendered "the Deity" / "the true Deity" (was "the God"), so that "God" is never used for Allah; the calf stays "a god", as Saheeh 20:88/20:97 has it.
+- [other] whole asma section: (review) the Names are transliterated with a short i (al-'Aziz, al-Rahim, al-Hakim, al-Jamil) all through parts 1 to 4, while the settled stories use al-'Azeez / al-Hakeem. Left as is for consistency inside the section; needs one section-wide decision.

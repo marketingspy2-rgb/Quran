@@ -21,3 +21,5 @@
 - [hadith] 8.body, 8.h.0.q: "the keys of the unseen are five" (Bukhari) faithfully; the prose paraphrase kept as paraphrase.
 - [other] 17.body: the claim that *'Alim* as a description of Allah occurs 13 times, all with al-ghayb, 10 as "'Alim al-ghayb wa al-shahadah", and three times followed by "fa-yunabbi'ukum bima kuntum ta'malun", translated as stated; not verified.
 - [other] 17.src.4.q, 21.src.3.q, 22.src.4.q: the Arabic quotes start or stop mid-sentence; "..." added.
+- [attribute] 21.body, 21.src.2.q (review json-j1): al-Sa'di's "إرادته الشاملة ومشيئته العامة" was "His general wish"; changed to "His all-embracing will (iradah) and His universal will (mashi'ah)", since "wish" suggests something that may not happen. Both Arabic words are "will"; the pair has no clean English.
+- [arabic] 20.body (review json-j1): the English calls al-Qadeer "its intensive form" (of al-Qadir); the Arabic says nothing about the form. It is a short linguistic gloss to tell the two names apart; the reviewer may prefer to cut it.
