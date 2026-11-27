@@ -32,8 +32,11 @@ let index = null, loading = null;
 const cache = {};
 const loadIndex = () => index ? Promise.resolve(index) : (loading ||= fetch('kids/index.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => (index = d)));
 const loadStory = slug => cache[slug] ? Promise.resolve(cache[slug]) : fetch(`kids/${slug}.json`).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => (cache[slug] = d));
-const sub = k => k.parts > 1 ? `${k.name} · الجزء ${AR(k.part)} من ${AR(k.parts)}` : `سورة ${k.name}`;
-const ayat = k => k.parts > 1 ? `الآيات ${AR(k.a)} إلى ${AR(k.b)}` : `${AR(k.b - k.a + 1)} آيات`;
+// A prophet's story (k.p) gathers verses from several surahs; a surah story covers one passage.
+const isP = k => k.p != null;
+const sub = k => isP(k) ? (k.parts > 1 ? `${k.name} · الحلقة ${AR(k.part)} من ${AR(k.parts)}` : k.name)
+  : k.parts > 1 ? `${k.name} · الجزء ${AR(k.part)} من ${AR(k.parts)}` : `سورة ${k.name}`;
+const ayat = k => isP(k) ? `${AR(k.cards)} آيات من القرآن` : k.parts > 1 ? `الآيات ${AR(k.a)} إلى ${AR(k.b)}` : `${AR(k.b - k.a + 1)} آيات`;
 
 // ---------- audio: one player for the whole section ----------
 const audio = new Audio();
@@ -72,19 +75,20 @@ function tree(done, total) {
     <ellipse class="kt-bud" cx="49" cy="44" rx="7" ry="4" transform="rotate(-30 49 44)"/><ellipse class="kt-bud" cx="71" cy="40" rx="7" ry="4" transform="rotate(25 71 40)"/>${leaves.join('')}${flowers}</svg>`;
 }
 function renderHome(el) {
-  const total = index.length, mem = index.filter(k => st.mem[k.slug]).length;
+  const surahs = index.filter(k => !isP(k)), total = surahs.length, mem = surahs.filter(k => st.mem[k.slug]).length;
   const nextUp = index.find(k => !st.read[k.slug]) || index[0];
   let lastS = 0;
   el.innerHTML = `<div class="k-home">
     <header class="k-top">
       <div class="k-top-in"><p class="k-hi">أهلًا يا بطل</p><h1 class="k-h1">ركن الصغار</h1>
-        <p class="k-lead">حكايات السور، نسمعها ونفهمها ونحفظها مع بعض.</p></div>
+        <p class="k-lead">حكايات السور وقصص الأنبياء، نسمعها ونفهمها ونحفظها مع بعض.</p></div>
       <div class="k-tree">${tree(mem, total)}<span>${mem ? `حفظت ${AR(mem)} من ${AR(total)}` : 'شجرتك تكبر مع كل سورة تحفظها'}</span></div>
     </header>
     <a class="k-next" href="#kids/${nextUp.slug}" style="--h:${nextUp.hue}"><small>${st.read[nextUp.slug] ? 'ارجع لها' : 'الحكاية الجاية'}</small><b>${esc(nextUp.title)}</b><span>${esc(sub(nextUp))}</span><i>${ic.play}</i></a>
     <ol class="k-path">${index.map((k, i) => {
-      const head = k.s !== lastS && k.s !== 1 && lastS === 1 ? '<li class="k-sep">جزء عمّ، من الناس طالعين</li>' : '';
-      lastS = k.s;
+      const head = isP(k) ? (lastS !== 'p' ? '<li class="k-sep">قصص الأنبياء عليهم السلام</li>' : '')
+        : k.s !== lastS && k.s !== 1 && lastS === 1 ? '<li class="k-sep">جزء عمّ، من الناس طالعين</li>' : '';
+      lastS = isP(k) ? 'p' : k.s;
       return `${head}<li><a class="k-card${st.mem[k.slug] ? ' mem' : st.read[k.slug] ? ' read' : ''}" href="#kids/${k.slug}" style="--h:${k.hue};--i:${i}">
         <span class="k-num">${AR(i + 1)}</span><span class="k-card-in"><b>${esc(k.title)}</b><span>${esc(sub(k))} · ${ayat(k)}</span></span>
         ${st.mem[k.slug] ? `<span class="k-badge">${ic.star}حفظتها</span>` : st.read[k.slug] ? '<span class="k-badge soft">قريتها</span>' : ''}</a></li>`;
@@ -99,8 +103,8 @@ function card(k, b, i) {
     const key = j >= b.k[0] && j < b.k[0] + b.k[1];
     return `<span class="kv-w${key ? ' key' : ''}" style="--j:${j}">${esc(w)}</span>`;
   }).join(' ');
-  return `<figure class="kv" data-n="${b.n}" style="--h:${k.hue}">
-    <div class="kv-top"><span class="kv-n">الآية ${AR(b.n)}</span>${b.i ? `<span class="kv-pic" aria-hidden="true">${b.i}</span>` : ''}</div>
+  return `<figure class="kv" data-n="${i}" style="--h:${k.hue}">
+    <div class="kv-top"><span class="kv-n">${isP(k) ? `${esc(b.sn || '')} · الآية ${AR(b.n)}` : `الآية ${AR(b.n)}`}</span>${b.i ? `<span class="kv-pic" aria-hidden="true">${b.i}</span>` : ''}</div>
     <p class="kv-t" lang="ar">${words}</p>
     <div class="kv-tools"><button type="button" class="kv-btn" data-play="${i}">${ic.play}<span>اسمعها</span></button>
       <button type="button" class="kv-btn" data-rep="${i}">${ic.rep}<span>كرّرها ٣ مرات</span></button></div>
@@ -134,15 +138,15 @@ function renderStory(el, k) {
       <p class="k-cover-s">${esc(sub(k))}</p><h1 class="k-cover-t">${esc(k.title)}</h1></header>
     <div class="k-body">${body}</div>
     <section class="k-sec"><h2 class="k-h2">لعبة: وش الكلمة الجاية؟</h2><p class="k-sec-s">اقرأ أول الآية، واختر الكلمة اللي تكمّلها.</p><div class="kg">${game(k)}</div></section>
-    <section class="k-sec"><h2 class="k-h2">اسمع ${k.parts > 1 ? 'المقطع' : 'السورة'} كاملة</h2><p class="k-sec-s">بصوت القارئ مشاري العفاسي، آية آية. ردّد وراه.</p>
+    <section class="k-sec"><h2 class="k-h2">اسمع ${isP(k) ? 'آيات الحكاية' : k.parts > 1 ? 'المقطع' : 'السورة'} كاملة</h2><p class="k-sec-s">بصوت القارئ مشاري العفاسي، آية آية. ردّد وراه.</p>
       <div class="kl-tools"><button type="button" class="k-big" id="kAll">${ic.play}<span>شغّل</span></button>
         <button type="button" class="k-chip" id="kTimes" aria-pressed="false">${ic.rep}<span>كل آية ٣ مرات</span></button>
         <button type="button" class="k-chip" id="kHide" aria-pressed="false">${ic.eye}<span>خبّي الكلمات</span></button></div>
-      <ol class="kl" id="kList">${verses.map(v => `<li data-n="${v.n}"><span class="kl-n">${AR(v.n)}</span><span class="kl-t">${v.text.split(' ').map(w => `<span class="kl-w">${esc(w)}</span>`).join(' ')}</span></li>`).join('')}</ol></section>
+      <ol class="kl" id="kList">${verses.map((v, i) => `<li data-n="${i}"><span class="kl-n">${AR(v.n)}</span><span class="kl-t">${v.text.split(' ').map(w => `<span class="kl-w">${esc(w)}</span>`).join(' ')}</span></li>`).join('')}</ol></section>
     <section class="k-end"><span class="k-end-k">الفكرة الكبيرة</span><p class="k-idea">${esc(k.idea)}</p>
       <div class="k-ask"><b>سؤال لك</b><p>${esc(k.ask)}</p></div>
       <div class="k-mission"><b>مهمة اليوم</b><p>${esc(k.mission)}</p><button type="button" class="k-chip${st.mission[k.slug] ? ' on' : ''}" id="kMission">${st.mission[k.slug] ? 'سوّيتها، ما شاء الله' : 'سوّيتها!'}</button></div>
-      <button type="button" class="k-mem${st.mem[k.slug] ? ' on' : ''}" id="kMem">${ic.star}<span>${st.mem[k.slug] ? 'حفظتها! شجرتك كبرت' : 'حفظتها'}</span></button>
+      ${isP(k) ? '' : `<button type="button" class="k-mem${st.mem[k.slug] ? ' on' : ''}" id="kMem">${ic.star}<span>${st.mem[k.slug] ? 'حفظتها! شجرتك كبرت' : 'حفظتها'}</span></button>`}
       ${nx ? `<a class="k-nx" href="#kids/${nx.slug}" style="--h:${nx.hue}"><small>الحكاية الجاية</small><b>${esc(nx.title)}</b><span>${esc(sub(nx))}</span></a>` : ''}
     </section>
     <details class="k-parents"><summary>للأهل</summary>
@@ -154,9 +158,9 @@ function renderStory(el, k) {
   wire(el, k, verses);
 }
 function wire(el, k, verses) {
-  const src = n => k.audio[n - k.a];
+  const src = i => k.audio[i];
   const cardOf = n => el.querySelector(`.kv[data-n="${n}"]`);
-  const lit = n => { el.querySelectorAll('.kv.on,.kl li.on').forEach(x => x.classList.remove('on')); if (n) { const c = cardOf(n); if (c) c.classList.add('on'); const li = el.querySelector(`.kl li[data-n="${n}"]`); if (li) li.classList.add('on'); } };
+  const lit = n => { el.querySelectorAll('.kv.on,.kl li.on').forEach(x => x.classList.remove('on')); if (n >= 0) { const c = cardOf(n); if (c) c.classList.add('on'); const li = el.querySelector(`.kl li[data-n="${n}"]`); if (li) li.classList.add('on'); } };
   const setBtn = (b, on) => {
     if (!b) return;
     b.classList.toggle('on', on);
@@ -164,7 +168,7 @@ function wire(el, k, verses) {
     if (b.id === 'kAll') b.lastElementChild.textContent = on ? 'وقّف' : 'شغّل';
   };
   let active = null;
-  const end = () => { setBtn(active, false); active = null; lit(0); };
+  const end = () => { setBtn(active, false); active = null; lit(-1); };
   el.addEventListener('click', e => {
     const t = e.target.closest('button');
     if (!t) return;
@@ -180,17 +184,17 @@ function wire(el, k, verses) {
       return;
     }
     if (t.dataset.play != null || t.dataset.rep != null) {
-      const v = verses[+(t.dataset.play ?? t.dataset.rep)];
+      const vi = +(t.dataset.play ?? t.dataset.rep);
       if (active === t) { stopAudio(); return; }
       const times = t.dataset.rep != null ? 3 : 1;
-      playQueue(Array.from({ length: times }, () => ({ src: src(v.n), n: v.n, gap: 900 })), it => lit(it.n), end);
+      playQueue(Array.from({ length: times }, () => ({ src: src(vi), n: vi, gap: 900 })), it => lit(it.n), end);
       setBtn(active, false); active = t; setBtn(t, true);
       return;
     }
     if (t.id === 'kAll') {
       if (active === t) { stopAudio(); return; }
       const times = $('kTimes').getAttribute('aria-pressed') === 'true' ? 3 : 1;
-      playQueue(verses.flatMap(v => Array.from({ length: times }, (_, r) => ({ src: src(v.n), n: v.n, gap: r < times - 1 ? 1200 : 600 }))), it => {
+      playQueue(verses.flatMap((v, vi) => Array.from({ length: times }, (_, r) => ({ src: src(vi), n: vi, gap: r < times - 1 ? 1200 : 600 }))), it => {
         lit(it.n);
         const li = el.querySelector(`.kl li[data-n="${it.n}"]`);
         if (li && li.getBoundingClientRect().top > innerHeight - 140) li.scrollIntoView({ block: 'center', behavior: still() ? 'auto' : 'smooth' });
