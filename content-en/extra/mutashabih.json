@@ -1,0 +1,1511 @@
+[
+ {
+  "id": "harf-fakula-wakula-adam",
+  "group": "harf",
+  "title": "*Wa-kula* (وكلا) in Al-Baqarah and *fa-kula* (فكلا) in Al-A'raf",
+  "hook": "The same command to Adam, twice, and the difference is one letter at the start of a word: *wa* (و) or *fa* (ف)?",
+  "verses": [
+   {
+    "ref": "7:19",
+    "quote": "اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ فَكُلَا مِنْ حَيْثُ شِئْتُمَا"
+   },
+   {
+    "ref": "2:35",
+    "quote": "اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا"
+   }
+  ],
+  "da": "فَكُلَا",
+  "db": "وَكُلَا",
+  "ask": "In Surah Al-A'raf, after Adam is told to dwell in Paradise: which letter comes before *kula* (كلا), \"eat\"?",
+  "body": "The command to Adam (peace be upon him) is mentioned twice in almost the same words. In Al-Baqarah: {{2:35|and eat therefrom in [ease and] abundance}}, in Arabic *wa-kula minha raghadan*. And in Al-A'raf: {{7:19|and eat from wherever you will}}, in Arabic *fa-kula min haythu shi'tuma*. Saheeh International renders both openings as \"and eat\", so the English hides the first difference, which is a single letter: *wa* (و) there and *fa* (ف) here. Both mean something like \"and\", but they don't join in the same way. The second difference is that the word *raghadan* (رغدا) comes only in Al-Baqarah. *Raghad* is a wide, pleasant life with no toil in it, and that is what Saheeh's \"in ease and abundance\" is carrying.\n\nAl-Razi explains that *wa* simply joins two things and that's all: it doesn't tell you which one came first. *Fa* joins them in order: this, and right after it, that. So the meaning of *fa* is one kind that falls under the meaning of *wa*, and there is no contradiction between the two ayahs (verses). Ibn 'Ashur says the ayah of Al-A'raf adds a piece of information: that Allah permitted Adam to enjoy the fruits of Paradise immediately after commanding him to dwell in it, with no waiting.\n\nSo why *wa* in Al-Baqarah in particular? Al-Biqa'i says the context of Al-Baqarah is a listing of blessings and a winning over of hearts, so *wa* was enough, and the mention of *raghad*, the easy abundance, was in its right place, because it is one of the greatest blessings. In Al-A'raf, along with the reminder of the blessing, something else is meant: that all this settledness and plenty did not prevent the expulsion from Paradise. And this is a warning to everyone who is well established on earth and lives in plenty.\n\nFor the memorizer: Al-Baqarah is the surah of wide blessings, so take the two words from it together, *wa-kula* (وكلا) and *raghadan* (رغدا). Al-A'raf is shorter, without *raghadan*, and its letter is *fa*.",
+  "src": [
+   {
+    "b": "razi",
+    "q": "The *waw* (و) indicates joining without qualification, and the *fa'* (ف) indicates joining by way of immediate sequence; so what is understood from the *fa'* is a kind that falls under what is understood from the *waw*.",
+    "r": "7:19",
+    "q_ar": "إنَّ الواوَ تُفِيدُ الجَمْعَ المُطْلَقَ، والفاءَ تُفِيدُ الجَمْعَ عَلى سَبِيلِ التَّعْقِيبِ، فالمَفْهُومُ مِنَ الفاءِ نَوْعٌ داخِلٌ تَحْتَ المَفْهُومِ مِنَ الواوِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "Joining with the *waw* is more general; so the ayah here conveyed that Allah the Exalted permitted Adam to enjoy the fruits of Paradise immediately after His command to him to dwell in Paradise.",
+    "r": "7:19",
+    "q_ar": "والعَطْفُ بِالواوِ أعَمُّ، فالآيَةُ هُنا أفادَتْ أنَّ اللَّهَ تَعالى أذِنَ آدَمَ بِأنْ يَتَمَتَّعَ بِثِمارِ الجَنَّةِ عَقِبَ أمْرِهِ بِسُكْنى الجَنَّةِ"
+   },
+   {
+    "b": "biqai",
+    "q": "For what is intended by it, along with the reminder of the blessings, is to make known the increase in settledness, and that it did not prevent the expulsion, as a warning to those who are well established on earth and live in ample means.",
+    "r": "2:35",
+    "q_ar": "فَإنَّهُ أُرِيدَ مِنهُ مَعَ التَّذْكِيرِ بِالنِّعَمِ التَّعْرِيفُ بِزِيادَةِ التَّمْكِينِ وأنَّها لَمْ تَمْنَعْ مِنَ الإخْراجِ تَحْذِيرًا لِلْمُتَمَكِّنِينَ في الأرْضِ المُتَوَسِّعِينَ في المَعايِشِ"
+   }
+  ]
+ },
+ {
+  "id": "harf-walamma-falamma-hud",
+  "group": "harf",
+  "title": "Four stories in Hud: two with *wa* and two with *fa*",
+  "hook": "{{11:94|And when Our command came}} and {{11:66|So when Our command came}}: the letter follows something mentioned before it",
+  "verses": [
+   {
+    "ref": "11:94",
+    "quote": "وَلَمَّا جَاءَ أَمْرُنَا نَجَّيْنَا شُعَيْبًا وَالَّذِينَ آمَنُوا مَعَهُ بِرَحْمَةٍ مِنَّا"
+   },
+   {
+    "ref": "11:66",
+    "quote": "فَلَمَّا جَاءَ أَمْرُنَا نَجَّيْنَا صَالِحًا وَالَّذِينَ آمَنُوا مَعَهُ بِرَحْمَةٍ مِنَّا"
+   }
+  ],
+  "da": "وَلَمَّا",
+  "db": "فَلَمَّا",
+  "ask": "In Surah Hud, the rescue of Shu'ayb and those with him: what is the first letter of the sentence?",
+  "body": "Surah Hud tells the stories of one nation after another, and at the end of each story the same opening comes: *lamma ja'a amruna* (لما جاء أمرنا), {{11:58|when Our command came}}. In the stories of Hud, Salih and Shu'ayb it goes on: Allah saved His prophet and those who believed with him. In the story of Lot (Lut) it goes on with the punishment: {{11:82|We made the highest part [of the city] its lowest}}. Focus on the first letter. The story of 'Ad with Hud: *wa-lamma* (ولما). The story of Thamud with Salih: *fa-lamma* (فلما). The story of Lot: *fa-lamma*. The story of Madyan with Shu'ayb: *wa-lamma*. Two at the ends with *wa*, and two in the middle with *fa*. Here Saheeh International shows the difference for you: it renders *wa-lamma* as \"And when\" and *fa-lamma* as \"So when.\"\n\nAl-Zamakhshari raises this very question himself and answers it: the two stories in the middle were preceded by words that contain an appointed time. In the story of Salih, he told them {{11:65|That is a promise not to be denied}}, and in the story of Lot the angels said {{11:81|indeed, their appointment is [for] the morning}}. So the *fa* came, which ties a cause to its result, the way you'd say: I gave him an appointment, so when the appointment came, such and such happened. As for the story of 'Ad and the story of Madyan, no promise like this came before them, so the coming of the punishment was a new piece of news joined to what came before with *wa*, the way one story is joined to another. And Abu al-Su'ud states the same thing: no mention of a promise came before them that could stand in place of the cause that brings the *fa*.\n\nFor the memorizer: before you recite \"when Our command came\" in Hud, look back with your eyes an ayah or two. If you find an appointed time, it's *fa-lamma*. If there is no appointed time, it's *wa-lamma*. Thamud and Lot have the appointed time, and 'Ad and Madyan are without it.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "The two middle ones came after the mention of the promise, and that is His saying {{11:81|Indeed, their appointment is [for] the morning}}, {{11:65|That is a promise not to be denied}}; so the *fa'*, which is for causation, was brought, just as you say: I gave him a promise, so when the appointed time came, such and such happened.",
+    "r": "11:94",
+    "q_ar": "قد وقعت الوسطيان بعد ذكر الوعد، وذلك قوله إِنَّ مَوْعِدَهُمُ الصُّبْحُ، ذلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍ فجيء بالفاء الذي هو للتسبيب، كما تقول: وعدته فلما جاء الميعاد كان كيت وكيت"
+   },
+   {
+    "b": "abusuud",
+    "q": "Because no mention of a promise preceded it there that would function as the cause requiring the entry of the *fa'* into its effect, as in the two stories of Salih and Lot.",
+    "r": "11:94",
+    "q_ar": "لِما أنَّهُ لَمْ يَسْبِقْهُ فِيها ذِكْرُ وعْدٍ يَجْرِي مَجْرى السَّبَبِ المُقْتَضِي لِدُخُولِ الفاءِ في مَعْلُولِهِ كَما في قِصَّتَيْ صالِحٍ ولُوطٍ"
+   }
+  ]
+ },
+ {
+  "id": "harf-fasawfa-sawfa",
+  "group": "harf",
+  "title": "*Fa-sawfa ta'lamun* (فسوف تعلمون) in Al-An'am and *sawfa ta'lamun* (سوف تعلمون) in Hud",
+  "hook": "The same threat in the same words, but the *fa* is missing in Hud. Why?",
+  "verses": [
+   {
+    "ref": "6:135",
+    "quote": "قُلْ يَا قَوْمِ اعْمَلُوا عَلَىٰ مَكَانَتِكُمْ إِنِّي عَامِلٌ فَسَوْفَ تَعْلَمُونَ"
+   },
+   {
+    "ref": "11:93",
+    "quote": "وَيَا قَوْمِ اعْمَلُوا عَلَىٰ مَكَانَتِكُمْ إِنِّي عَامِلٌ سَوْفَ تَعْلَمُونَ"
+   }
+  ],
+  "da": "عَامِلٌ فَسَوْفَ",
+  "db": "عَامِلٌ سَوْفَ",
+  "ask": "In Surah Al-An'am, after *inni 'amil* (إني عامل), \"indeed, I am working\": which word comes?",
+  "body": "{{6:135|work according to your position}}, *i'malu 'ala makanatikum*, means: carry on in your way and the state you are in, and I'm going on in my way. Then comes the threat: you will know. In Al-An'am and Al-Zumar it comes as *fa-sawfa ta'lamun* (فسوف تعلمون), with the *fa* (ف), and on the tongue of Shu'ayb (peace be upon him) in Hud it comes as *sawfa ta'lamun* (سوف تعلمون), without it. Saheeh International keeps a trace of this: \"And you are going to know\" in Al-An'am, and \"You are going to know\" in Hud.\n\nIbn 'Ashur explains that the sentence in Hud comes as if it were the answer to a question. When Shu'ayb opened with the threat, a question rises in their minds: what's going to happen? And the answer comes to them straight away: you will know. The result is the same as the result of the *fa* in Al-An'am, but this way is more powerful in showing that the second statement springs out of the first. Al-Alusi says that the *fa* in Al-An'am states openly that the threat branches out of their insisting on what they are doing, while the wording in Hud is more terrifying.\n\nAnd Ibn 'Ashur notices that Shu'ayb's address to his people has a harshness that is not in the address the Prophet ﷺ was commanded to make in Al-An'am, in keeping with the gentleness with which Allah sent His Prophet Muhammad ﷺ to his people. And look at the difference in what follows. In Hud: {{11:93|to whom will come a punishment that will disgrace him and who is a liar}}, harsh, severe words. And in Al-An'am: {{6:135|who will have succession in the home}}, calm words.\n\nFor the memorizer: tie the harshness to Shu'ayb in Hud. His address to his people has harshness in it, so it came without the *fa*, and after it he brought up the punishment and the liar. Al-An'am and Al-Zumar are an address to the Prophet ﷺ, and they have the *fa*.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And because it is like that, it was equal in outcome to the branching with the *fa'* found in the ayah of Al-An'am, but it is more powerful in indicating that the content of the new sentence arises from the content of the one before it.",
+    "r": "11:93",
+    "q_ar": "ولِكَوْنِهِ كَذَلِكَ كانَ مُساوِيًا لِلتَّفْرِيعِ بِالفاءِ الواقِعِ في آيَةِ الأنْعامِ في المَآلِ، ولَكِنَّهُ أبْلَغُ في الدَّلالَةِ عَلى نَشْأةِ مَضْمُونِ الجُمْلَةِ المُسْتَأْنَفَةِ عَنْ مَضْمُونِ الَّتِي قَبْلَها"
+   },
+   {
+    "b": "alusi",
+    "q": "It was mentioned in the ayah of Al-An'am to state openly that the threat arises and branches out from their insisting on what they are upon and being fixed in it, while what is here is more powerful in terrifying.",
+    "r": "11:93",
+    "q_ar": "وذُكِرَتْ في آيَةِ الأنْعامِ لِلتَّصْرِيحِ بِأنَّ الوَعِيدَ ناشِئٌ ومُتَفَرِّعٌ عَنْ إصْرارِهِمْ عَلى ما هم عَلَيْهِ والتَّمَكُّنِ فِيهِ، وما هُنا أبْلُغُ في التَّهْوِيلِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And likewise the disparity between the two objects of *ta'lamun* (\"you will know\"): here it is harsh and severe.",
+    "r": "11:93",
+    "q_ar": "وكَذَلِكَ التَّفاوُتُ بَيْنَ مَعْمُولَيْ (تَعْلَمُونَ) فَهو هُنا غَلِيظٌ شَدِيدٌ"
+   }
+  ]
+ },
+ {
+  "id": "harf-ilayna-alayna",
+  "group": "harf",
+  "title": "*Unzila ilayna* (أنزل إلينا) in Al-Baqarah and *unzila 'alayna* (أنزل علينا) in Al 'Imran",
+  "hook": "The same declaration of faith in two surahs, and the preposition has changed: *ila* (إلى) or *'ala* (على)?",
+  "verses": [
+   {
+    "ref": "3:84",
+    "quote": "قُلْ آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ عَلَيْنَا"
+   },
+   {
+    "ref": "2:136",
+    "quote": "قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ إِلَيْنَا"
+   }
+  ],
+  "da": "عَلَيْنَا",
+  "db": "إِلَيْنَا",
+  "ask": "In Surah Al 'Imran: {{3:84|Say, \"We have believed in Allah and in what was revealed}} ...? In Arabic, is it *ilayna* (إلينا) or *'alayna* (علينا)?",
+  "body": "Two ayahs with a declaration of faith in all the messengers. In Al-Baqarah: {{2:136|Say, [O believers], \"We have believed in Allah and what has been revealed to us}}, and in Al 'Imran: {{3:84|Say, \"We have believed in Allah and in what was revealed to us}}. Saheeh International says \"to us\" both times, but the Arabic differs: *ilayna* (إلينا) in Al-Baqarah and *'alayna* (علينا) in Al 'Imran. The preposition *'ala* (على) carries the meaning of being above, as if the thing comes down from overhead. The preposition *ila* (إلى) carries the meaning of arriving at an end point, as if the thing has reached you.\n\nAl-Zamakhshari says both meanings are true of revelation at once: revelation comes down from above, and it ends with the messengers. So it came once with the first meaning and once with the second. In other words, each preposition pictured one side of the same truth.\n\nThere is a second view, reported by al-Zamakhshari and al-Razi: that *'alayna* came with *qul* (قل), \"Say,\" because the address is to the Prophet ﷺ and revelation comes down upon him, and *ilayna* came with *qulu* (قولوا), \"Say\" addressed to many, because the address is to the community, and revelation reaches them by way of the Messenger. But neither of them accepted it, and al-Razi called it *ta'assuf*, that is, forced and strained. They argued that the Qur'an said to the Prophet himself {{2:4|in what has been revealed to you}} (with *ilayka*, \"to you\"), and a few ayahs earlier in Al 'Imran comes {{3:72|Believe in that which was revealed to the believers}}, which reports the words of a faction of the People of the Scripture and uses *'ala* with the believers. So this rule doesn't hold.\n\nFor the memorizer: notice that the same difference repeats a second time in the same ayah. Al-Baqarah has {{2:136|and what has been revealed to Abraham}} (*ila Ibrahim*), and Al 'Imran has {{3:84|and what was revealed to Abraham}} (*'ala Ibrahim*). And even though the scholars did not accept that view as an explanation, you can use it simply as a memory link: the short *qul* goes with *'alayna*, and the long *qulu* goes with *ilayna*.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "Because both meanings are present together, since revelation comes down from above and ends with the messengers; so it came once with one of the two meanings, and another time with the other.",
+    "r": "3:84",
+    "q_ar": "لوجود المعنيين جميعا، لأن الوحى ينزل من فوق وينتهى إلى الرسل، فجاء تارة بأحد المعنيين، وأخرى بالآخر"
+   },
+   {
+    "b": "razi",
+    "q": "\"*'Alayna*\" concerns the Messenger, because revelation comes down upon him, and \"*wa-ilayna*\" concerns the community, because revelation comes to them from the Messenger by way of reaching an end; and this is forced.",
+    "r": "3:84",
+    "q_ar": "عَلَيْنا“ في حَقِّ الرَّسُولِ؛ لِأنَّ الوَحْيَ يَنْزِلُ عَلَيْهِ ”وإلَيْنا“ في حَقِّ الأُمَّةِ؛ لِأنَّ الوَحْيَ يَأْتِيهِمْ مِنَ الرَّسُولِ عَلى وجْهِ الِانْتِهاءِ وهَذا تَعَسُّفٌ"
+   }
+  ]
+ },
+ {
+  "id": "harf-baladan-albalad",
+  "group": "harf",
+  "title": "*Baladan aminan* (بلدا آمنا) and *al-balada aminan* (البلد آمنا) in Abraham's supplication",
+  "hook": "Once *baladan* (بلدا), indefinite, \"a city,\" and once *al-balad* (البلد), definite, \"the city\": what did Abraham ask for each time?",
+  "verses": [
+   {
+    "ref": "14:35",
+    "quote": "وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا"
+   },
+   {
+    "ref": "2:126",
+    "quote": "وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا"
+   }
+  ],
+  "da": "الْبَلَدَ",
+  "db": "بَلَدًا",
+  "ask": "In Surah Ibrahim: {{14:35|My Lord, make this}} ... secure? *Baladan* (بلدا) or *al-balad* (البلد)?",
+  "body": "The supplication of Abraham (Ibrahim) (peace be upon him) for Makkah to be safe is reported in two surahs. In Al-Baqarah: {{2:126|make this a secure city}}, *ij'al hadha baladan aminan*, with *baladan* (بلدا). And in Surah Ibrahim: {{14:35|make this city [Makkah] secure}}, *ij'al hadha al-balada aminan*, with *al-balad* (البلد). The difference is only the definite article *al-* (ال), \"the,\" but its meaning is big.\n\nAl-Alusi brings it close with an example. If you said to a goldsmith \"make this a nice ring\" while holding a piece of gold, you're asking him for two things: to make it into a ring, and for it to be nice. And if you said \"make this ring nice,\" the ring already exists, and you're only asking for it to be nice. It's the same in Al-Baqarah: he asked for the place to become a city, and for it to be secure. And in Surah Ibrahim: the city exists, and the request is for safety. Al-Zamakhshari says that in the first he asked Allah to make it one of the lands whose people are safe, and in the second he asked Him to move it from fear to safety.\n\nAl-Biqa'i says it's as if the supplication in Surah Ibrahim came after people had settled in Makkah and it had become a town, while the supplication in Al-Baqarah was on the day he left his son with his mother and the place was empty, with no one living there. But there is a difference of opinion on this matter. Al-Alusi reports that some see them as two supplications at two different times, and some see it as one supplication reported twice in two wordings, each wording bringing out one side of the request.\n\nFor the memorizer: on al-Biqa'i's view, Al-Baqarah is like the beginning of the story, with the valley empty, so *baladan* came indefinite, as if it wasn't a city yet. Surah Ibrahim is like what came after it: the city had become known, so *al-balad* came.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "If you say: \"Make this a nice ring,\" you have pointed to the material, asking that a nice ring be cast from it; and if you say: \"Make this ring nice,\" you have intended niceness, not ring-ness.",
+    "r": "14:35",
+    "q_ar": "إذا قُلْتَ: اجْعَلْ هَذا خاتَمًا حَسَنًا فَقَدْ أشَرْتَ إلى المادَّةِ طالِبًا أنْ يُسْبَكَ مِنها خاتَمٌ حَسَنٌ وإذا قُلْتَ: اجْعَلْ هَذا الخاتَمَ حَسَنًا فَقَدْ قَصَدْتَ الحُسْنَ دُونَ الخاتِمِيَّةِ"
+   },
+   {
+    "b": "kashshaf",
+    "q": "In the first he asked that He make it one of the lands whose people are safe and do not fear, and in the second that He bring it out of a state it was in, fear, to its opposite, safety.",
+    "r": "14:35",
+    "q_ar": "قد سأل في الأوّل أَن يجعله من جملة البلاد التي يأمن أهلها ولا يخافون، وفي الثاني أن يخرجه من صفة كان عليها من الخوف إلى ضدها من الأمن"
+   },
+   {
+    "b": "biqai",
+    "q": "It is as if this supplication came from him after people had settled in Makkah and it had become a town, while the one in Al-Baqarah was when he placed his son with his mother and it was empty of any inhabitant, so he prayed that Allah make it a city.",
+    "r": "14:35",
+    "q_ar": "وكَأنَّ هَذا الدُّعاءَ صَدَرَ مِنهُ بَعْدَ أنْ سَكَنَ النّاسُ مَكَّةَ وصارَتْ مَدِينَةً، والَّذِي في البَقَرَةِ كانَ حَيْثُ وضَعَ ابْنُهُ مَعَ أُمِّهِ وهي خالِيَةٌ عَنْ ساكِنٍ، فَدَعا أنْ يَجْعَلَها اللَّهُ بَلَدًا"
+   }
+  ]
+ },
+ {
+  "id": "harf-awalam-afalam-ghafir",
+  "group": "harf",
+  "title": "In Surah Ghafir: *a-wa-lam yasiru* (أولم يسيروا), then *a-fa-lam yasiru* (أفلم يسيروا)",
+  "hook": "The same question twice in one surah, once with *wa* and once with *fa*",
+  "verses": [
+   {
+    "ref": "40:82",
+    "quote": "أَفَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِنْ قَبْلِهِمْ"
+   },
+   {
+    "ref": "40:21",
+    "quote": "أَوَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ كَانُوا مِنْ قَبْلِهِمْ"
+   }
+  ],
+  "da": "أَفَلَمْ",
+  "db": "أَوَلَمْ",
+  "ask": "At the end of Surah Ghafir: {{40:82|traveled through the land and observed}}? Which word opens the question?",
+  "body": "A question that repeats in the Qur'an: haven't they walked through the land and seen what happened to the nations before them? It means the ruins and the dwellings left standing after they were destroyed. Sometimes it comes as *a-wa-lam* (أولم) and sometimes as *a-fa-lam* (أفلم). The *a-* (the hamzah) at the start is for asking, and the letter after it ties the question to what came before it. Saheeh International renders both simply as \"Have they not,\" so in English you can't see the difference; it is only in the Arabic.\n\nIn Surah Ghafir the question comes twice. The first is in ayah 21: *a-wa-lam yasiru*, {{40:21|Have they not traveled}}. Ibn 'Ashur says the *wa* here joins the sentence to {{40:18|And warn them, [O Muhammad], of the Approaching Day}}. In other words, the speech moved on from warning about the Day of Resurrection to admonishing with the fate of the nations. A new topic added to a topic, so *wa* came.\n\nThe second is at the end of the surah: *a-fa-lam yasiru*, {{40:82|Have they not traveled}}. Ibn 'Ashur says it came with *fa* because it falls after words from which this rebuke can properly branch out. What are the words before it? {{40:81|And He shows you His signs. So which of the signs of Allah do you deny}}. In other words: Allah shows you His signs, so how can you not walk and take a lesson? And Abu al-Su'ud brings the meaning of the *fa* here closer: it's as if the question were, did they sit still, and so not travel?\n\nFor the memorizer: *fa* needs something before it to build on. At the end of Ghafir, before it comes {{40:81|So which of the signs of Allah do you deny}}, so *a-fa-lam* came. And at its beginning, before it comes the warning about the Approaching Day, words on another topic, so *a-wa-lam* came. And watch for a second small difference in the same sentence: the first has {{40:21|those who were before them}}, with the extra word *kanu* (كانوا), \"were,\" and the second has {{40:82|those before them}}.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "So it was joined with the *fa'* for branching, because it came after something from which the rebuke of their not looking at {{40:82|the end of those before them}} can properly branch out, unlike its counterpart before it, which came after warning them of the Approaching Day.",
+    "r": "40:82",
+    "q_ar": "فَعُطِفَتْ بِالفاءِ لِلتَّفْرِيعِ لِوُقُوعِها بَعْدَ ما يَصْلُحُ لِأنْ يُفَرَّعُ عَنْهُ إنْكارُ عَدَمِ النَّظَرِ في عاقِبَةِ الَّذِينَ مِن قَبْلِهِمْ بِخِلافِ نَظِيرِها الَّذِي قَبْلَها فَقَدْ وقَعَ بَعْدَ إنْذارِهِمْ بِيَوْمِ الآزِفَةِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "A move from warning them of the punishment of the Hereafter for their disbelief to admonishing them and cautioning them.",
+    "r": "40:21",
+    "q_ar": "انْتِقالٌ مِن إنْذارِهِمْ بِعَذابِ الآخِرَةِ عَلى كُفْرِهِمْ إلى مَوْعِظَتِهِمْ وتَحْذِيرِهِمْ"
+   },
+   {
+    "b": "abusuud",
+    "q": "{{40:82|Have they not traveled}}, that is: were they made to sit still, so they did not travel? {{40:82|through the land and observed how was the end of those before them}}, of the destroyed nations.",
+    "r": "40:82",
+    "q_ar": "أفَلَمْ يَسِيرُوا﴾ أيْ: أُقْعِدُوا فَلَمْ يَسِيرُوا. ﴿فِي الأرْضِ فَيَنْظُرُوا كَيْفَ كانَ عاقِبَةُ الَّذِينَ مِن قَبْلِهِمْ﴾ مِنَ الأُمَمِ المُهْلِكَةِ"
+   }
+  ]
+ },
+ {
+  "id": "harf-fakaayyin-wakaayyin-hajj",
+  "group": "harf",
+  "title": "*Fa-ka'ayyin* (فكأين), then *wa-ka'ayyin* (وكأين), two ayahs apart in Surah Al-Hajj",
+  "hook": "Two sentences that look alike, two ayahs apart, once with *fa* and once with *wa*",
+  "verses": [
+   {
+    "ref": "22:48",
+    "quote": "وَكَأَيِّنْ مِنْ قَرْيَةٍ أَمْلَيْتُ لَهَا وَهِيَ ظَالِمَةٌ"
+   },
+   {
+    "ref": "22:45",
+    "quote": "فَكَأَيِّنْ مِنْ قَرْيَةٍ أَهْلَكْنَاهَا وَهِيَ ظَالِمَةٌ"
+   }
+  ],
+  "da": "وَكَأَيِّنْ",
+  "db": "فَكَأَيِّنْ",
+  "ask": "In Surah Al-Hajj, the city that Allah gave respite to: what is the first letter?",
+  "body": "*Ka'ayyin* (كأين) means \"how many,\" and what's meant is a large number. {{22:45|And how many a city did We destroy while it was committing wrong}}: many cities We destroyed while they were doing wrong. And *amlaytu laha*, \"I gave it respite\" (Saheeh: {{22:48|did I prolong enjoyment}}), means I gave it time and did not rush the punishment on it, and then I seized it. The two sentences in Surah Al-Hajj are two ayahs apart, one with *fa* (ف) and one with *wa* (و). Saheeh International begins both with \"And,\" so the difference shows only in the Arabic.\n\nAl-Zamakhshari and al-Razi give the same answer: the first came as a substitute for {{22:44|and how [terrible] was My reproach}} just before it, that is, as a detailing of it. The ayah before it says: {{22:44|so I prolonged enjoyment for the disbelievers; then I seized them, and how [terrible] was My reproach}}, meaning: so how was My rejection of them? And straight after it: so how many a city We destroyed. So it went along with it with *fa*.\n\nThe second, though, takes the same ruling as the two sentences before it, which are joined with *wa*: {{22:47|But Allah will never fail in His promise}} and {{22:47|And indeed, a day with your Lord is like a thousand years of those which you count}}, and all of them are a reply to those who {{22:47|urge you to hasten the punishment}}. Al-Alusi makes clear that it is joined to what came before it to confirm the reply to those who want the punishment hurried: know that it is coming, and the respite doesn't mean it won't come. So it entered the chain of *wa*'s.\n\nFor the memorizer: read the ayahs from above. \"And how was My reproach\" pulls *fa-ka'ayyin* after it, with *fa* and destruction. \"But Allah will never fail\" and \"And indeed, a day\" pull *wa-ka'ayyin* after them, with *wa* and respite. And respite suits the talk about hurrying.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "The first came as a substitute for His saying {{22:44|and how [terrible] was My reproach}}; as for this one, its ruling is the ruling of the two sentences before it that are joined with the *waw*, I mean His saying {{22:47|But Allah will never fail in His promise}}.",
+    "r": "22:48",
+    "q_ar": "الأولى وقعت بدلا عن قوله فَكَيْفَ كانَ نَكِيرِ وأمّا هذه فحكمها حكم ما تقدّمها من الجملتين المعطوفتين بالواو، أعنى قوله وَلَنْ يُخْلِفَ اللَّهُ وَعْدَهُ"
+   },
+   {
+    "b": "razi",
+    "q": "We said: the first came as a substitute for His saying {{22:44|and how [terrible] was My reproach}}; as for this one, its ruling is the ruling of the two sentences before it that are joined with the *waw*.",
+    "r": "22:48",
+    "q_ar": "قُلْنا: الأُولى وقَعَتْ بَدَلًا عَنْ قَوْلِهِ: ﴿فَكَيْفَ كانَ نَكِيرِ﴾ وأمّا هَذِهِ فَحُكْمُها حُكْمُ ما تَقَدَّمَها مِنَ الجُمْلَتَيْنِ المَعْطُوفَتَيْنِ بِالواوِ"
+   },
+   {
+    "b": "alusi",
+    "q": "The sentence is joined to what came before it; it was brought to confirm the reply, as has passed, and that is why the *waw* was brought.",
+    "r": "22:48",
+    "q_ar": "والجُمْلَةُ عَطْفٌ عَلى ما تَقَدَّمَها جِيءَ بِها لِتَحْقِيقِ الرَّدِّ كَما تَقَدَّمَ فَلِذا جِيءَ بِالواوِ"
+   },
+   {
+    "b": "muyassar",
+    "q": "Many cities were wrongdoing, through their people persisting in disbelief, so I gave them respite and did not hasten the punishment upon them.",
+    "r": "22:48",
+    "q_ar": "وكثير من القرى كانت ظالمة بإصرار أهلها على الكفر، فأمهلْتُهم ولم أعاجلهم بالعقوبة"
+   }
+  ]
+ },
+ {
+  "id": "harf-bighayri-haqq",
+  "group": "harf",
+  "title": "*Bi-ghayri al-haqq* (بغير الحق) in Al-Baqarah and *bi-ghayri haqq* (بغير حق) in Al 'Imran",
+  "hook": "The same crime in the same words, but once *al-haqq*, \"the right,\" is definite, and once *haqq*, \"a right,\" is indefinite",
+  "verses": [
+   {
+    "ref": "3:21",
+    "quote": "إِنَّ الَّذِينَ يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ حَقٍّ"
+   },
+   {
+    "ref": "2:61",
+    "quote": "بِأَنَّهُمْ كَانُوا يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ الْحَقِّ"
+   }
+  ],
+  "da": "بِغَيْرِ حَقٍّ",
+  "db": "بِغَيْرِ الْحَقِّ",
+  "ask": "In Surah Al 'Imran: {{3:21|and kill the prophets}} ...? *bi-ghayri haqq* or *bi-ghayri al-haqq*?",
+  "body": "Killing prophets is never by right, so why the qualifier at all? Abu Hayyan says that *bi-ghayri al-haqq*, \"without right,\" is an emphasizing circumstance, that is, a stressing of how hideous the deed is, not a restriction that leaves something out. Fine, but why *al-haqq* (الحق), \"the right,\" once, and *haqq* (حق), \"a right,\" the other time? Saheeh International says \"without right\" in both places, so the English can't show it.\n\nAbu Hayyan explains: the ayah of Al-Baqarah is a report about particular, known people, the Children of Israel that the ayahs before it talked about: {{2:61|That was because they [repeatedly] disbelieved in the signs of Allah}}. So the definite form suited it, because the right by which taking a life becomes permitted was known to them in their scripture, as Allah said: {{5:45|And We ordained for them therein a life for a life}}. It's as if He were saying: they killed them without the right they knew very well.\n\nThe ayah of Al 'Imran, though, comes in a form close to a condition: {{3:21|Those who disbelieve}}... {{3:21|give them tidings of a painful punishment}}. A condition is general speech that applies to everyone who does this deed at any time, so the indefinite *haqq* suited it, so that the denial becomes general: any right at all, there is no right whatsoever. And take note: the indefinite *bi-ghayri haqq* came later in other places that speak about the same people, like Al 'Imran {{3:112|and killed the prophets without right}} and Al-Nisa' {{4:155|and their killing of the prophets without right}}. So Abu Hayyan's explanation is particular to the comparison between these two ayahs, and the place in Al-Baqarah is the only one where the killing of the prophets comes with the definite *al-haqq*.\n\nFor the memorizer: Al-Baqarah tells the story of the Children of Israel in detail, known people, so *al-haqq* came definite, like them. Al 'Imran lays down a general ruling on everyone who does such a thing, so *haqq* came indefinite and general. And remember that all the other places about the killing of the prophets are indefinite, and the definite one is only one, in Al-Baqarah.",
+  "src": [
+   {
+    "b": "bahr",
+    "q": "Because the sentence here was brought out in the form of a condition, and that is general and is not restricted, so it was fitting that what is denied be in the indefinite form so that it is general; while in Al-Baqarah that came in the form of a report about known people.",
+    "r": "3:21",
+    "q_ar": "لِأنَّ الجُمْلَةَ هُنا أُخْرِجَتْ مَخْرَجَ الشَّرْطِ، وهو عامٌّ لا يَتَخَصَّصُ، فَناسَبَ أنْ يَكُونَ المَنفِيُّ بِصِيغَةِ التَّنْكِيرِ حَتّى يَكُونَ عامًّا، وفي البَقَرَةِ جاءَ ذَلِكَ في صُورَةِ الخَبَرِ عَنْ ناسٍ مَعْهُودِينَ"
+   },
+   {
+    "b": "bahr",
+    "q": "Because the right by which killing souls was made permissible was known among them.",
+    "r": "3:21",
+    "q_ar": "لِأنَّ الحَقَّ الَّذِي كانَ يُسْتَباحُ بِهِ قَتْلُ الأنْفُسِ عِنْدَهم كانَ مَعْرُوفًا"
+   },
+   {
+    "b": "bahr",
+    "q": "It is an emphasizing circumstantial phrase, since the killing of a prophet only ever happens without right.",
+    "r": "3:21",
+    "q_ar": "هي حالٌ مُؤَكِّدَةٌ، إذْ لا يَقَعُ قَتْلُ نَبِيٍّ إلّا بِغَيْرِ الحَقِّ"
+   }
+  ],
+  "flag": "تعليل أبي حيان يفرق بين 2:61 و3:21 بالخبر والشرط، لكن 3:112 و4:155 و3:181 جات «بغير حق» منكّرة وهي خبر عن معهودين أيضًا. نبّهنا على ذلك في النص؛ يحتاج نظر عالم هل يُكتفى بهذا التعليل."
+ },
+ {
+  "id": "harf-ajal-fa-maqam",
+  "group": "harf",
+  "title": "The *fa* changes its place: Al-A'raf and Yunus",
+  "hook": "{{7:34|So when their time has come, they will not}} and {{10:49|When their time has come, then they will not}}: the same letter, a different place",
+  "verses": [
+   {
+    "ref": "10:49",
+    "quote": "لِكُلِّ أُمَّةٍ أَجَلٌ إِذَا جَاءَ أَجَلُهُمْ فَلَا يَسْتَأْخِرُونَ سَاعَةً وَلَا يَسْتَقْدِمُونَ"
+   },
+   {
+    "ref": "7:34",
+    "quote": "وَلِكُلِّ أُمَّةٍ أَجَلٌ فَإِذَا جَاءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً وَلَا يَسْتَقْدِمُونَ"
+   }
+  ],
+  "da": "إِذَا جَاءَ أَجَلُهُمْ فَلَا",
+  "db": "فَإِذَا جَاءَ أَجَلُهُمْ لَا",
+  "ask": "In Surah Yunus, the ayah of the term for every nation: where does the *fa* go?",
+  "body": "Here the letter itself is in both ayahs, but it has moved. In Al-A'raf: {{7:34|So when their time has come, they will not remain behind}}, with the *fa* (ف) at the start, *fa-idha*. And in Yunus: {{10:49|When their time has come, then they will not remain behind}}, where the *fa* has moved to the answer of the condition, *fa-la*. Saheeh International lets you see this: \"So when\" in the first, and \"then they will not\" in the second. The *ajal*, \"term\" or \"time,\" is the fixed time that is not moved forward or back by an hour.\n\nAl-Alusi ties it to the context. The ayah of Yunus came as a reply to those who wanted the punishment hurried, and the ayah right before it is: {{10:48|And they say, \"When is [the fulfillment of] this promise, if you should be truthful}}. So the speech paid the greatest attention to tying the condition to its answer. It brought the sentence without a *fa* at its start, as if it were a fixed truth standing on its own that doesn't branch off anything, and it strengthened how bound the answer is to the condition with the *fa* that ties them. As if it were saying: when the time comes, that's it, there's no delay. And al-Alusi says the ayah of Al-A'raf is not like that.\n\nIbn 'Ashur adds that the sentence {{10:49|When their time has come}} in Yunus describes the word *ajal*, that is, a fixed term that does not accept change.\n\nFor the memorizer: in Yunus there is the question \"When?\", and the answer needs a strong tie between the appointed time and its result, so the *fa* went to *fa-la* (فلا). In Al-A'raf and Al-Nahl the *fa* is at the start of the sentence: *fa-idha* (فإذا). And watch for a second difference at the start of the ayah: Al-A'raf has *wa-li-kulli ummah* (ولكل أمة), \"And for every nation,\" with *wa*, and Yunus has *li-kulli ummah*, \"For every nation,\" without it.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "That is because, when the ayah was brought as a reply to their asking to hasten the promised punishment, as you have just learned, the greatest attention was given to the matter of the condition and its being binding, so it was brought not branching off anything.",
+    "r": "10:49",
+    "q_ar": "وذَلِكَ أنَّهُ لَما سِيقَتِ الآيَةُ جَوابًا عَنِ اسْتِعْجالِهِمُ العَذابَ المَوْعُودَ حَسْبَما عَلِمْتَ آنِفًا اعْتُنِيَ بِأمْرِ الشَّرْطِيَّةِ ولُزُومِها كَمالَ الِاعْتِناءِ فَأْتِيَ بِها غَيْرَ مُتَفَرِّعَةٍ عَلى شَيْءٍ"
+   },
+   {
+    "b": "alusi",
+    "q": "And He strengthened the binding of the consequent to the antecedent in it by adding the *fa'*, which is brought for linking in cases like this; and the ayah of Al-A'raf is not like that.",
+    "r": "10:49",
+    "q_ar": "وقَوّى لُزُومَ التّالِي فِيها لِلْمُقَدَّمِ بِزِيادَةِ الفاءِ الَّتِي بِها يُؤْتى لِلرَّبْطِ في أمْثالِ ذَلِكَ ولا كَذَلِكَ آيَةُ الأعْرافِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "A description of \"*ajal*\" (term), that is, a fixed term that does not accept change.",
+    "r": "10:49",
+    "q_ar": "صِفَةٌ لـِ ”أجَلٌ“، أيْ أجْلٌ مَحْدُودٌ لا يَقْبَلُ التَّغَيُّرَ"
+   }
+  ]
+ },
+ {
+  "id": "infajarat-inbajasat",
+  "group": "kalima",
+  "title": "*Fanfajarat* (فانفجرت) in Al-Baqarah, and *fanbajasat* (فانبجست) in Al-A'raf",
+  "hook": "Moses struck the stone with his staff and the water came out. But one ayah says it burst out, and the other says it seeped out. Why?",
+  "verses": [
+   {
+    "ref": "2:60",
+    "quote": "فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ فَانْفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا"
+   },
+   {
+    "ref": "7:160",
+    "quote": "أَنِ اضْرِبْ بِعَصَاكَ الْحَجَرَ فَانْبَجَسَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا"
+   }
+  ],
+  "da": "فَانْفَجَرَتْ",
+  "db": "فَانْبَجَسَتْ",
+  "ask": "In Surah Al-Baqarah, the water from the stone: which word comes?",
+  "body": "The people of Moses (Musa) (peace be upon him) were thirsty, so Allah commanded him to strike the stone with his staff, and twelve springs came out of it. It's one story, but in Al-Baqarah the word is *fanfajarat* (فانفجرت), from *infijar*, \"bursting out,\" and in Al-A'raf it is *fanbajasat* (فانبجست), from *inbijas*, \"flowing out, seeping.\" Saheeh International renders both as \"there gushed forth,\" so in English the two ayahs look the same.\n\nThe first thing you need to know: the scholars differed over whether there is any difference between the two words at all. Al-Alusi reports both views, and says that the apparent meaning is that they are used with one meaning, and if there is a difference, there's no contradiction, because the situation differs. Al-Razi reports from some scholars that *inbijas* is water coming out in a small amount, and *infijar* is its coming out in a large amount. So the water started out little and then became plentiful, and each ayah described one stage.\n\nAl-Biqa'i ties it to the context. Al-Baqarah here is listing Allah's blessings on the Children of Israel, so it is a context of reminding them of His favor, and that's why *fanfajarat* came, which carries the meaning of streaming, spreading out and abundance. And the ayah went on with {{2:60|Eat and drink from the provision of Allah}}. In Al-A'raf, though, he says the context is not one of reminding of favor, and that's why it didn't bring the completion that is in Al-Baqarah.\n\nAdvice for the memorizer: Al-Baqarah is full of reminders of the blessings on the Children of Israel, and a great blessing suits water that bursts out and is plentiful. So if you're in Al-Baqarah say *fanfajarat*, and leave *fanbajasat* for Al-A'raf.",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "2:60",
+    "q": "And because this is a context of reminding of favor, He expressed it with *infijar*, whose meaning revolves around a splitting open in which there is streaming and gushing, with spreading, wideness and abundance.",
+    "q_ar": "ولأن هذا سياق الامتنان عبر بالانفجار الذي يدور معناه على انشقاق فيه سيلان وانبعاث مع انتشار واتساع وكثرة"
+   },
+   {
+    "b": "alusi",
+    "r": "2:60",
+    "q": "The apparent meaning is that they are used with one meaning; and supposing that they differ, there is no contradiction, because the situations differ.",
+    "q_ar": "والظاهر استعمالها بمعنى واحد، وعلى فرض المغايرة لا تعارض لاختلاف الأحوال"
+   },
+   {
+    "b": "razi",
+    "r": "7:160",
+    "q": "*Inbijas* is water coming out in a small amount, and *infijar* is its coming out in a large amount; and the way to reconcile them is that the water began coming out a little, then became a lot.",
+    "q_ar": "الانبجاس خروج الماء بقلة، والانفجار خروجه بكثرة، وطريق الجمع: أن الماء ابتدأ بالخروج قليلا، ثم صار كثيرا"
+   }
+  ]
+ },
+ {
+  "id": "darihim-diyarihim",
+  "group": "kalima",
+  "title": "With the earthquake, *darihim* (دارهم), and with the shriek, *diyarihim* (ديارهم)",
+  "hook": "The same end for the people of Salih: {{7:78|and they became within their home [corpses] fallen prone}}, and once \"their homes.\" What decides it?",
+  "verses": [
+   {
+    "ref": "7:78",
+    "quote": "فَأَخَذَتْهُمُ الرَّجْفَةُ فَأَصْبَحُوا فِي دَارِهِمْ جَاثِمِينَ"
+   },
+   {
+    "ref": "11:67",
+    "quote": "وَأَخَذَ الَّذِينَ ظَلَمُوا الصَّيْحَةُ فَأَصْبَحُوا فِي دِيَارِهِمْ جَاثِمِينَ"
+   }
+  ],
+  "da": "دَارِهِمْ",
+  "db": "دِيَارِهِمْ",
+  "ask": "In Al-A'raf, the end of the people of Salih: which word comes?",
+  "body": "The end of Thamud, the people of Salih (peace be upon him), is mentioned in Al-A'raf and in Hud. *Jathimin*, \"fallen prone,\" means collapsed on their knees where they were, with no movement in them. But notice: in Al-A'raf it is *fi darihim* (دارهم), \"in their home,\" singular, and in Hud *fi diyarihim* (ديارهم), \"in their homes,\" plural. Saheeh International keeps this difference: \"within their home\" and \"within their homes.\"\n\nAl-Razi says that *al-dar*, \"the home,\" here means the whole land, as people say *dar al-harb*, \"the land of war,\" and that's why it came singular. And in Hud it's plural because what is meant is each one of them's own house.\n\nAl-Biqa'i notices something else, and he says it with \"perhaps\": look at the word before it. In Al-A'raf it is *al-rajfah* (الرجفة), which is the earthquake, and in Hud *al-sayhah* (الصيحة), the shriek. An earthquake, when it strikes one place, is more severe and more firmly fixed there, so the single home suited it. A shriek, by its nature, spreads and reaches far-off places, so the many homes suited it. And he ends his words with \"and Allah knows best.\" The same rule works in the story of Shu'ayb (peace be upon him): in Al-A'raf {{7:91|So the earthquake seized them, and they became within their home}}, and in Hud {{11:94|the shriek seized those who had wronged, and they became within their homes}}.\n\nAdvice for the memorizer: tie the two words to each other. *Rajfah* brings *dar*, and *sayhah* brings *diyar*. Al-A'raf has the earthquake, and Hud has the shriek, in both stories.",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "7:78",
+    "q": "The upshot is that wherever He expressed it with the earthquake, He made \"home\" singular, pointing to the severity of the punishment through the greatness of the shaking; and wherever He expressed it with the shriek, He made it plural, hinting at death being general through the force of the sound.",
+    "q_ar": "وحاصله أنه حيث عبر بالرجفة وحد الدار؛ إشارة إلى شدة العذاب بعظم الاضطراب، وحيث عبر بالصيحة جمع؛ إيماء إلى عموم الموت بشدة الصوت"
+   },
+   {
+    "b": "razi",
+    "r": "7:78",
+    "q": "{{7:78|and they became within their home [corpses] fallen prone}} means in their land; and that is why He made \"home\" singular, as it is said: *dar al-harb*, \"the land of war.\"",
+    "q_ar": "فأصبحوا في دارهم جاثمين يعني في بلدهم؛ ولذلك وحد الدار، كما يقال: دار الحرب"
+   }
+  ]
+ },
+ {
+  "id": "madudah-madudat",
+  "group": "kalima",
+  "title": "Days *ma'dudah* (معدودة) and *ma'dudat* (معدودات): the same lie in two forms",
+  "hook": "The Children of Israel said the Fire would only touch them for a few days. Once *ma'dudah*, and once *ma'dudat*.",
+  "verses": [
+   {
+    "ref": "3:24",
+    "quote": "قَالُوا لَنْ تَمَسَّنَا النَّارُ إِلَّا أَيَّامًا مَعْدُودَاتٍ"
+   },
+   {
+    "ref": "2:80",
+    "quote": "وَقَالُوا لَنْ تَمَسَّنَا النَّارُ إِلَّا أَيَّامًا مَعْدُودَةً"
+   }
+  ],
+  "da": "مَعْدُودَاتٍ",
+  "db": "مَعْدُودَةً",
+  "ask": "In Surah Al 'Imran: *ayyaman* (days)... which word?",
+  "body": "There were people from the Children of Israel who used to say: if we enter the Fire, it will only be a few days and it'll be over. *Ma'dudah* means \"few,\" that can be counted on your fingers, because something large isn't counted. These words are reported from them twice: in Al-Baqarah *ayyaman ma'dudah* (معدودة), {{2:80|except for a few days}}, and in Al 'Imran *ayyaman ma'dudat* (معدودات), {{3:24|except for [a few] numbered days}}. The first is the singular feminine form of the describing word, and the second is the plural.\n\nIn terms of language, both are correct. Abu Hayyan says they are two eloquent ways, just as you'd say *jibal shamikhah* and *jibal shamikhat*, \"lofty mountains,\" once in the singular feminine form and once in the plural. And al-Razi adds: the basic rule in describing a plural like *ayyam*, \"days,\" is that the describing word comes in the singular feminine, so Al-Baqarah came with the basic form, and Al 'Imran came with the branch form.\n\nAl-Alusi first says that it is a variation in expression, and then he mentions a reason for choosing the plural in Al 'Imran: the form *ma'dudat* carries an indication of smallness, and this better suits a setting of expressing amazement at their state and condemning them. And notice that the ayah before it begins with {{3:23|Do you not consider, [O Muhammad], those who were given a portion of the Scripture}}, and this is a style of expressing amazement.\n\nAdvice for the memorizer: the ayah of Al 'Imran begins with {{3:24|That is because they say}} and comes after \"Do you not consider,\" so keep it with the plural *ma'dudat*. And note that Al-Baqarah itself has *ma'dudat* in two other places: fasting, {{2:184|a limited number of days}}, and Hajj, {{2:203|during [specific] numbered days}}. As for the words of the Children of Israel in Al-Baqarah, that is the only one in the singular form: *ma'dudah*.",
+  "src": [
+   {
+    "b": "razi",
+    "r": "2:80",
+    "q": "So Allah the Exalted spoke in Surah Al-Baqarah with what is the basic form, which is His saying {{2:80|a few days}}, and in Al 'Imran with what is the branch form.",
+    "q_ar": "فالله تعالى تكلم في سورة البقرة بما هو الأصل وهو قوله: أياما معدودة وفي آل عمران بما هو الفرع"
+   },
+   {
+    "b": "alusi",
+    "r": "3:24",
+    "q": "He singled out the plural here because of the indication of smallness in it, like what it describes, and that better suits a setting of expressing amazement and condemnation.",
+    "q_ar": "وخص الجمع هنا لما فيه من الدلالة على القلة كموصوفه وذلك أليق بمقام التعجيب والتشنيع"
+   },
+   {
+    "b": "bahr",
+    "r": "3:24",
+    "q": "They are two eloquent ways; you say: *jibal shamikhah*, and *jibal shamikhat* (lofty mountains).",
+    "q_ar": "وهما طريقان فصيحان تقول: جبال شامخة، وجبال شامخات"
+   }
+  ]
+ },
+ {
+  "id": "sahir-sahhar",
+  "group": "kalima",
+  "title": "Pharaoh was worried, so they told him *sahhar* (سحار), not *sahir* (ساحر)",
+  "hook": "The same advice to Pharaoh: gather the magicians. In Al-A'raf {{7:112|every learned magician}}, and in Al-Shu'ara' {{26:37|every learned, skilled magician}}.",
+  "verses": [
+   {
+    "ref": "26:37",
+    "quote": "يَأْتُوكَ بِكُلِّ سَحَّارٍ عَلِيمٍ"
+   },
+   {
+    "ref": "7:112",
+    "quote": "يَأْتُوكَ بِكُلِّ سَاحِرٍ عَلِيمٍ"
+   }
+  ],
+  "da": "سَحَّارٍ",
+  "db": "سَاحِرٍ",
+  "ask": "In Surah Al-Shu'ara': {{26:37|Who will bring you every}} ... ? In Arabic, *bi-kulli sahirin 'alim* or *bi-kulli sahharin 'alim*?",
+  "body": "When Pharaoh saw the staff and the hand, he gathered the leaders of his people to consult them, and they said to him: put off Moses and his brother, and send people into the cities to gather the magicians. *Sahhar* (سحار) is on the pattern *fa''al*, like *najjar* (carpenter) and *khabbaz* (baker), a pattern for someone who does a thing a lot or as his trade, while *sahir* (ساحر) is simply \"a magician.\" Saheeh International brings out the difference by adding \"skilled\" in Al-Shu'ara'.\n\nLook at who said {{7:109|Indeed, this is a learned magician}} before it. In Al-A'raf, the leaders said it: {{7:109|Said the eminent among the people of Pharaoh, \"Indeed, this is a learned magician}}. Abu Hayyan says: since they themselves had earlier described Moses as *sahirun 'alim*, \"a learned magician,\" it was fitting that they match it with {{7:112|every learned magician}}, in the same wording.\n\nIn Al-Shu'ara', though, Pharaoh is the one who said it: {{26:34|[Pharaoh] said to the eminent ones around him, \"Indeed, this is a learned magician}}. Al-Razi reports that they answered him with the all-encompassing word *kull*, \"every,\" and with the intensive form *sahhar*, to put his heart at ease and calm some of his worry. In other words: don't be afraid, we'll bring you magicians more skilled than him. Ibn 'Ashur, though, sees *sahhar* and *sahir* as synonyms in usage, and that the pattern *fa''al* here is to indicate a trade, like *najjar*, the carpenter, not for intensity.\n\nAdvice for the memorizer: in Al-Shu'ara', Pharaoh himself is the one afraid, so they reassured him with the intensive *sahhar*. In Al-A'raf, the words are all from the leaders, so they answered with their own word, *sahir*. And note that this is according to the reading of Hafs: Hamzah, al-Kisa'i and Khalaf read *sahhar* in Al-A'raf and in Yunus too, while in Al-Shu'ara' all the reciters agreed on *sahhar*.",
+  "src": [
+   {
+    "b": "bahr",
+    "r": "7:112",
+    "q": "And since {{7:109|Indeed, this is a learned magician}} had come before, it was fitting here that it be matched with His saying: {{7:112|every learned magician}}.",
+    "q_ar": "ولما كان قد تقدم إن هذا لساحر عليم ناسب هنا أن يقابل بقوله: بكل ساحر عليم"
+   },
+   {
+    "b": "razi",
+    "r": "26:37",
+    "q": "So they came with the all-encompassing word and with the intensive form, to put his heart at ease and to calm some of his worry.",
+    "q_ar": "فجاءوا بكلمة الإحاطة وبصيغة المبالغة ليطيبوا قلبه وليسكنوا بعض قلقه"
+   },
+   {
+    "b": "tanwir",
+    "r": "26:37",
+    "q": "*Sahhar* is synonymous with *sahir* in usage, because the pattern *fa''al* here is for attribution, indicating a trade, like *najjar* (carpenter) and *qassab* (butcher).",
+    "q_ar": "والسحار مرادف للساحر في الاستعمال؛ لأن صيغة فعال هنا للنسب دلالة على الصناعة مثل النجار والقصاب"
+   },
+   {
+    "b": "nashr",
+    "q": "They agreed on the wording in Al-Shu'ara' being *sahhar*, because it is an answer to Pharaoh's words when he consulted them about the matter of Moses.",
+    "r": "7:112",
+    "q_ar": "واتفقوا على حرف الشعراء أنه سحار لأنه جواب لقول فرعون فيما استشارهم فيه من أمر موسى"
+   }
+  ],
+  "flag": "المدخل مبني على رواية حفص. ابن الجزري في النشر وأبو حيان يذكرون إن حمزة والكسائي وخلف قرأوا «بكل سحار» في الأعراف ويونس، والكل اتفقوا على «سحار» في الشعراء."
+ },
+ {
+  "id": "yastamiu-yastamiun",
+  "group": "kalima",
+  "title": "*Man yastami'u* (من يستمع) in the singular and *man yastami'un* (من يستمعون) in the plural",
+  "hook": "The same opening, *wa-minhum man*, \"and among them are those who...\". In Al-An'am *yastami'u*, and in Yunus *yastami'un*. What's the story?",
+  "verses": [
+   {
+    "ref": "10:42",
+    "quote": "وَمِنْهُمْ مَنْ يَسْتَمِعُونَ إِلَيْكَ"
+   },
+   {
+    "ref": "6:25",
+    "quote": "وَمِنْهُمْ مَنْ يَسْتَمِعُ إِلَيْكَ"
+   }
+  ],
+  "da": "يَسْتَمِعُونَ",
+  "db": "يَسْتَمِعُ",
+  "ask": "In Surah Yunus: {{10:42|And among them are those who}} ... to you? *Yastami'u* or *yastami'un*?",
+  "body": "The word *man* (من), \"who, whoever,\" works in Arabic for one person or a group, so you can refer back to it with a singular or a plural pronoun. In Al-An'am He said {{6:25|And among them are those who listen to you}}, with the verb in the singular, *yastami'u* (يستمع). And in Yunus: {{10:42|And among them are those who listen to you}}, with the verb in the plural, *yastami'un* (يستمعون). Saheeh International has to say \"those who listen\" both times, because English has no way to keep the singular here, so the difference shows only in the Arabic. Why the difference?\n\nAl-Alusi reports from al-Karkhi that those in Al-An'am were a small group of people, so they were treated as if they were one, while the ayah in Yunus is about the disbelievers in general, so the plural suited them.\n\nAnd Abu al-Su'ud draws your attention to something lovely in Yunus itself. The very next ayah is {{10:43|And among them are those who look at you}}, with the verb in the singular, *yanzuru*. So he says: perhaps the plural with listening is a hint at the large number of those who listen, because hearing doesn't need what seeing needs. To see, you have to be facing the person, with no barrier and no darkness between you. Hearing, though, reaches you from far away and from behind a wall. So the listeners are more than the lookers, and listening came in the plural and looking in the singular.\n\nAdvice for the memorizer: in Yunus there are two ayahs one after the other, one for hearing and one for looking. Hearing gathers more people, so say *yastami'un*, and looking gathers fewer, so say *yanzuru*. And all the other places that begin with *wa-minhum man*, \"and among them are those who,\" with listening came in the singular, like Al-An'am and Surah Muhammad.",
+  "src": [
+   {
+    "b": "alusi",
+    "r": "6:25",
+    "q": "It was said here *yastami'u* and in Yunus *yastami'un* only because what is here concerns a small group of people, so they were treated as one, while what is there concerns the whole body of the disbelievers, so the plural was fitting.",
+    "q_ar": "إنما قيل: هنا يستمع وفي يونس يستمعون لأن ما هنا في قوم قليلين فنزلوا منزلة الواحد، وما هناك في جمع الكفار فناسب الجمع"
+   },
+   {
+    "b": "abusuud",
+    "r": "10:42",
+    "q": "Perhaps that is to hint at the large number of listeners, based on listening not depending on what looking depends on: facing, and the absence of any barrier and of darkness.",
+    "q_ar": "ولعل ذلك للإيماء إلى كثرة المستمعين بناء على عدم توقف الاستماع على ما يتوقف عليه النظر من المقابلة وانتفاء الحجاب والظلمة"
+   }
+  ]
+ },
+ {
+  "id": "anzalna-arsalna-rijz",
+  "group": "kalima",
+  "title": "The punishment: *anzalna* (أنزلنا), \"We sent down,\" in Al-Baqarah, and *arsalna* (أرسلنا), \"We sent,\" in Al-A'raf",
+  "hook": "The Children of Israel changed the word they were commanded to say, so a punishment came to them from the sky. Once *anzalna*, and once *arsalna*.",
+  "verses": [
+   {
+    "ref": "7:162",
+    "quote": "فَأَرْسَلْنَا عَلَيْهِمْ رِجْزًا مِنَ السَّمَاءِ"
+   },
+   {
+    "ref": "2:59",
+    "quote": "فَأَنْزَلْنَا عَلَى الَّذِينَ ظَلَمُوا رِجْزًا مِنَ السَّمَاءِ"
+   }
+  ],
+  "da": "فَأَرْسَلْنَا",
+  "db": "فَأَنْزَلْنَا",
+  "ask": "In Surah Al-A'raf: ... {{7:162|upon them a punishment from the sky}}? *Fa-anzalna* or *fa-arsalna*?",
+  "body": "The Children of Israel were commanded to enter the town and say *hittah*, Saheeh: {{2:58|Relieve us of our burdens}}, meaning: O Lord, put down our sins from us. But the wrongdoers among them changed the word, so *rijz* came upon them, which is punishment. In Al-Baqarah: {{2:59|so We sent down upon those who wronged a punishment from the sky}}, and in Al-A'raf: {{7:162|So We sent upon them a punishment from the sky}}. Saheeh International keeps the difference: \"We sent down\" for *anzalna* and \"We sent\" for *arsalna*.\n\nHere the scholars did not agree, and this in itself is a lesson. Al-Razi says that *inzal*, \"sending down,\" doesn't suggest a large amount, while *irsal*, \"sending,\" does suggest it, so it's as if the punishment started out small in Al-Baqarah and then became large in Al-A'raf. Al-Alusi reports al-Razi's words, and then objects to them: this explanation would hold only if Al-Baqarah had been revealed before Al-A'raf, and the reality is that Al-Baqarah is Madinan and Al-A'raf is Makkan, meaning Al-A'raf was revealed earlier. Ibn 'Ashur, for his part, says: since both are qualified with \"from the sky,\" their meaning is one, and the difference is a variation of style between the two tellings of the story.\n\nSo take it like this: both words are right, the overall meaning is one, and the scholars tried to look for a subtle point, and some of them answered others.\n\nAdvice for the memorizer: the ayah of Al-A'raf is shorter in this part: *fa-arsalna 'alayhim*, {{7:162|So We sent upon them}}, two words. The ayah of Al-Baqarah is longer: {{2:59|so We sent down upon those who wronged}}. So memorize it like this: Al-A'raf is brief, with \"We sent upon them,\" and Al-Baqarah is detailed, with \"We sent down upon those who wronged.\"",
+  "src": [
+   {
+    "b": "razi",
+    "r": "7:162",
+    "q": "Because *inzal* does not suggest a large amount, while *irsal* does suggest it; so it is as if He, the Exalted, began by sending down a small punishment, then made it large.",
+    "q_ar": "فلأن الإنزال لا يشعر بالكثرة، والإرسال يشعر بها، فكأنه تعالى بدأ بإنزال العذاب القليل، ثم جعله كثيرا"
+   },
+   {
+    "b": "alusi",
+    "r": "2:59",
+    "q": "Because it would only hold if Surah Al-Baqarah came before Surah Al-A'raf in revelation, just as it comes before it in arrangement, and that is not so.",
+    "q_ar": "فلأنها إنما تصح إذا كانت سورة البقرة متقدمة على سورة الأعراف نزولا، كما أنها متقدمة عليها ترتيبا، وليس كذلك"
+   },
+   {
+    "b": "tanwir",
+    "r": "7:162",
+    "q": "And since both of them are qualified by His saying \"from the sky,\" what they convey is one, so the difference is merely a variation between the two tellings of the story.",
+    "q_ar": "ولما قيد كلاهما بقوله من السماء كان مفادهما واحدا، فالاختلاف لمجرد التفنن بين القصتين"
+   }
+  ]
+ },
+ {
+  "id": "tabia-ittabaa-huda",
+  "group": "kalima",
+  "title": "{{2:38|whoever follows My guidance}} (*fa-man tabi'a*) and {{20:123|whoever follows My guidance}} (*fa-man ittaba'a*)",
+  "hook": "Adam goes down to the earth, and with him a promise: whoever follows the guidance is saved. But the verb is once *tabi'a* (تبع) and once *ittaba'a* (اتبع).",
+  "verses": [
+   {
+    "ref": "20:123",
+    "quote": "فَمَنِ اتَّبَعَ هُدَايَ فَلَا يَضِلُّ وَلَا يَشْقَىٰ"
+   },
+   {
+    "ref": "2:38",
+    "quote": "فَمَنْ تَبِعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ"
+   }
+  ],
+  "da": "فَمَنِ اتَّبَعَ",
+  "db": "فَمَنْ تَبِعَ",
+  "ask": "In Surah Ta-Ha: {{20:123|whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter]}}. Is the verb *tabi'a* or *ittaba'a*?",
+  "body": "When Adam (peace be upon him) went down to the earth, a promise came with him: {{2:38|And when guidance comes to you from Me}}, meaning a clear message will come to you from Allah. Then comes the condition. In Al-Baqarah: {{2:38|whoever follows My guidance}}, with *tabi'a* (تبع), and in Ta-Ha: {{20:123|whoever follows My guidance}}, with *ittaba'a* (اتبع). Saheeh International says \"follows\" both times, so the difference is only in the Arabic. And the reward after it differs too: Al-Baqarah has {{2:38|there will be no fear concerning them, nor will they grieve}}, and Ta-Ha has {{20:123|will neither go astray [in the world] nor suffer [in the Hereafter]}}.\n\nAl-Biqa'i ties the verb to the reward. *Tabi'a*, for him, points to the least following that counts for anything, and that's why in Al-Baqarah it was enough to deny fear. *Ittaba'a*, though, is on the pattern *ifta'ala* (افتعل), and this pattern carries effort and striving: a complete following that comes from intense concern. And because the following is stronger, the reward came stronger: he will neither go astray nor suffer. And he says that denying suffering entails denying fear and grief, while the reverse is not entailed, so the ayah of Ta-Ha is more powerful.\n\nAnd he ties it to the mood of each surah. Al-Baqarah calls to worship in general, while in Ta-Ha the setting is one of fear of Allah and urging to earnestness. The surah began with {{20:3|But only as a reminder for those who fear [Allah]}}, and the story of Adam in it came with {{20:115|but he forgot; and We found not in him determination}}, so the context stirs up resolve.\n\nAdvice for the memorizer: the longer word, *ittaba'a*, goes with the bigger reward, {{20:123|will neither go astray}}, in Ta-Ha. The lighter word, *tabi'a*, goes with {{2:38|there will be no fear concerning them}} in Al-Baqarah. And remember that the story of Adam in Ta-Ha has {{20:115|and We found not in him determination}}, and determination suits the following that takes effort: *ittaba'a*.",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "2:38",
+    "q": "\"Whoever follows\" (*tabi'a*), that is, the least following that counts; and that is why, in its reward, He was content with denying fear.",
+    "q_ar": "فمن تبع أي أدنى اتباع يعتد به، ولذلك اكتفى في جزائه بنفي الخوف"
+   },
+   {
+    "b": "biqai",
+    "r": "20:123",
+    "q": "He expressed it with the form *ifta'ala*, which carries effort and a completing of the following that arises from intense concern.",
+    "q_ar": "عبر بصيغة افتعل التي فيها تكلف وتتميم للتبع الناشئ عن شدة الاهتمام"
+   },
+   {
+    "b": "biqai",
+    "r": "20:123",
+    "q": "So it is more powerful than what is in Al-Baqarah, for what is called to in that one is worship in general, while the setting in this one is for fear of Allah and urging to earnestness, through the enmity.",
+    "q_ar": "فهو أبلغ مما في البقرة، فإن المدعو إليه في تلك مطلق العبادة، والمقام في هذه للخشية والبعث على الجد بالعداوة"
+   }
+  ]
+ },
+ {
+  "id": "kasabu-amilu",
+  "group": "kalima",
+  "title": "{{39:48|the evils they had earned}} in Al-Zumar and {{45:33|what they did}} in Al-Jathiyah",
+  "hook": "On the Day of Resurrection the disbelievers' evil deeds will appear to them. Once *ma kasabu*, \"what they earned,\" and once *ma 'amilu*, \"what they did,\" and the rest is the same words.",
+  "verses": [
+   {
+    "ref": "39:48",
+    "quote": "وَبَدَا لَهُمْ سَيِّئَاتُ مَا كَسَبُوا وَحَاقَ بِهِمْ مَا كَانُوا بِهِ يَسْتَهْزِئُونَ"
+   },
+   {
+    "ref": "45:33",
+    "quote": "وَبَدَا لَهُمْ سَيِّئَاتُ مَا عَمِلُوا وَحَاقَ بِهِمْ مَا كَانُوا بِهِ يَسْتَهْزِئُونَ"
+   }
+  ],
+  "da": "كَسَبُوا",
+  "db": "عَمِلُوا",
+  "ask": "In Surah Al-Zumar: *wa-bada lahum sayyi'atu ma ...*, \"And there will appear to them the evils of what they ...\"? Which verb?",
+  "body": "Two ayahs that match except for one word: {{39:48|And there will appear to them the evils they had earned}}, with *kasabu* (كسبوا), \"they earned,\" and {{45:33|And the evil consequences of what they did will appear to them}}, with *'amilu* (عملوا), \"they did.\" *Bada* means appeared and became clear, and *haqa bihim*, {{39:48|they will be enveloped}}, means it surrounded them and came down upon them.\n\nAl-Biqa'i distinguishes between the two words: *kasb*, earning, is more specific than *'amal*, doing. *Kasb* is the thing you gather and are keen on and think will benefit you, like the essence and the cream of something. *'Amal* is more general: it includes everything you did.\n\nThen he goes back to the context. In Al-Zumar, the ayah before it talks about ransom: {{39:47|And if those who did wrong had all that is in the earth entirely and the like of it with it, they would [attempt to] ransom themselves thereby}}. And when a person comes to ransom himself, he offers the most precious thing he has, so it was fitting to say \"they earned\": even the most special of their deeds, which they toiled over and thought would benefit them, turned out to be evils. In Al-Jathiyah, though, the context is about the disbelievers being taken to account for all their deeds, and there is nothing specific like in Al-Zumar, so the more general word came: \"they did.\"\n\nAdvice for the memorizer: in Al-Zumar, the ransom is mentioned before it, and a ransom is money you earn and pay, so say *kasabu*. In Al-Jathiyah, the talk is about deeds in general, so say *'amilu*.",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "39:48",
+    "q": "And since it is in the context of ransom, and a person, when ransoming, spends the most desirable and precious things to free himself, He expressed it here with *kasb* (earning).",
+    "q_ar": "ولما كان في سياق الافتداء وكان الإنسان يبذل عند الافتداء في فكاك نفسه الرغائب والنفائس عبر هنا بالكسب"
+   },
+   {
+    "b": "biqai",
+    "r": "45:33",
+    "q": "And since the context concerns the disbelievers, and they are taken to account for all their deeds,",
+    "q_ar": "ولما كان السياق للكفرة، وكانوا مؤاخذين بجميع أعمالهم"
+   },
+   {
+    "b": "biqai",
+    "r": "45:33",
+    "q": "and the context did not call for anything specific like Al-Zumar, He expressed it with *'amal* (doing), which is more general than *kasb*, and said:",
+    "q_ar": "ولم يقتض السياق خصوصا مثل الزمر، عبر بالعمل الذي هو أعم من الكسب فقال"
+   }
+  ]
+ },
+ {
+  "id": "iqab-waid",
+  "group": "kalima",
+  "title": "*Fa-haqqa 'iqab* (فحق عقاب) in Sad and *fa-haqqa wa'id* (فحق وعيد) in Qaf",
+  "hook": "The nations denied the messengers, so something came true against them. In Surah Sad it is *'iqab*, \"penalty,\" and in Surah Qaf *wa'id*, \"threat.\"",
+  "verses": [
+   {
+    "ref": "38:14",
+    "quote": "إِنْ كُلٌّ إِلَّا كَذَّبَ الرُّسُلَ فَحَقَّ عِقَابِ"
+   },
+   {
+    "ref": "50:14",
+    "quote": "كُلٌّ كَذَّبَ الرُّسُلَ فَحَقَّ وَعِيدِ"
+   }
+  ],
+  "da": "عِقَابِ",
+  "db": "وَعِيدِ",
+  "ask": "In Surah Sad: {{38:14|Each of them denied the messengers, so}} ... ? *'Iqab* or *wa'id*?",
+  "body": "Both surahs count off nations that denied their messengers: the people of Noah (Nuh), 'Ad, Thamud, the people of Lot and others. And after the counting comes the summing up. In Sad: *fa-haqqa 'iqab* (عقاب), {{38:14|so My penalty was justified}}, and in Qaf: *fa-haqqa wa'id* (وعيد), {{50:14|so My threat was justly fulfilled}}. *Haqqa* means it became established and binding. *'Iqab* is the punishment itself, and *wa'id* is the threat of punishment.\n\nAl-Biqa'i goes back to the theme of each surah. Surah Sad begins with {{38:2|But those who disbelieve are in pride and dissension}}, meaning stubbornness and hostility, so the situation calls for the punishment itself, and He said *'iqab*. Surah Qaf, though, is about their denial of the resurrection and their amazement at the warner: {{50:3|When we have died and have become dust, [we will return to life]? That is a distant return}}. So the setting is one of warning, and the threat is enough in it.\n\nAnd there is a second small difference. Sad said *in kullun illa* (إن كل إلا), \"not one of them but,\" in an emphatic style, and Qaf said *kullun*, \"all,\" without it. Saheeh International renders them as \"Each of them\" and \"All,\" so the emphasis doesn't show in English. Al-Biqa'i says Qaf doesn't have what calls for the emphasis that is in Sad.\n\nAdvice for the memorizer: Sad is the surah of stubbornness and dissension, so the penalty came. Qaf is the surah of warning, and it ends with the same word: {{50:45|But remind by the Qur'an whoever fears My threat}}. So if you're in Qaf, remember its ending, and say *wa'id*.",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "38:14",
+    "q": "The situation called for punishment, unlike what is in Qaf, for the context there is their denial of the resurrection.",
+    "q_ar": "كان الحال مقتضيا للعقوبة؛ بخلاف ما في ق؛ فإن السياق لإنكارهم البعث"
+   },
+   {
+    "b": "biqai",
+    "r": "50:14",
+    "q": "And since there was nothing here calling for emphasis, of what was explained in Sad, He said it stripped of it.",
+    "q_ar": "ولما لم يكن هنا ما يقتضي التأكيد مما مر بيانه في ص قال معريا منه"
+   }
+  ]
+ },
+ {
+  "id": "aba-istakbara",
+  "group": "kalima",
+  "title": "Iblees *aba* (أبى), \"refused,\" in Al-Hijr and *istakbara* (استكبر), \"was arrogant,\" in Sad",
+  "hook": "The angels all prostrated except Iblees. In Al-Hijr *aba*, \"he refused,\" and in Sad *istakbara*, \"he was arrogant.\" And Al-Baqarah put them together.",
+  "verses": [
+   {
+    "ref": "38:74",
+    "quote": "إِلَّا إِبْلِيسَ اسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ"
+   },
+   {
+    "ref": "15:31",
+    "quote": "إِلَّا إِبْلِيسَ أَبَىٰ أَنْ يَكُونَ مَعَ السَّاجِدِينَ"
+   }
+  ],
+  "da": "اسْتَكْبَرَ",
+  "db": "أَبَىٰ",
+  "ask": "In Surah Sad: *illa Iblisa* ..., \"except Iblees\" ... which word comes?",
+  "body": "The story of the angels prostrating to Adam (peace be upon him) repeats, and the one excepted is always Iblees. But the verb changes. In Al-Hijr: {{15:31|Except Iblees, he refused to be with those who prostrated}}, and in Sad: {{38:74|Except Iblees; he was arrogant and became among the disbelievers}}. *Aba* means he refused and held back, and *istakbara* means he set himself above and saw himself as greater.\n\nIbn 'Ashur says the ayah of Sad makes clear the thing that made him refuse. Al-Hijr mentioned the act itself: refusing to prostrate. Sad mentioned the cause behind it: arrogance. And he says that the addition {{38:74|and became among the disbelievers}} in Sad makes clear what is meant by the refusal in Al-Hijr.\n\nAnd notice that Al-Baqarah put the two words together in one place: {{2:34|He refused and was arrogant and became of the disbelievers}}. So it's as if Al-Hijr took its beginning, and Sad took its end.\n\nAdvice for the memorizer: in Sad, right after it, Allah asks him: {{38:75|Were you arrogant [then], or were you [already] among the haughty}}. The same word comes back in the question, so if you're in Sad say *istakbara*. In Al-Hijr the ayah goes on {{15:31|to be with those who prostrated}}, and after it he is told {{15:32|what is [the matter] with you that you are not with those who prostrate}}, so all of Al-Hijr revolves around holding back from prostrating, and this is the meaning of *aba*.",
+  "src": [
+   {
+    "b": "tanwir",
+    "r": "38:74",
+    "q": "In Surah Al-Hijr came {{15:31|Except Iblees, he refused}}, and in this surah {{38:74|Except Iblees; he was arrogant}}; so what is in this ayah makes clear the motive for the refusal.",
+    "q_ar": "ووقع في سورة الحجر إلا إبليس أبى وفي هذه السورة إلا إبليس استكبر فيكون ما في هذه الآية يبين الباعث على الإباية"
+   }
+  ]
+ },
+ {
+  "id": "tartib-lahw-laib",
+  "group": "tartib",
+  "title": "*La'ib wa-lahw* (لعب ولهو) in Al-An'am and *lahw wa-la'ib* (لهو ولعب) in Al-'Ankabut",
+  "hook": "The same two-word description of this world, but their order is flipped. What's the difference between *la'ib*, play, and *lahw*, diversion?",
+  "verses": [
+   {
+    "ref": "29:64",
+    "quote": "وَمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا إِلَّا لَهْوٌ وَلَعِبٌ"
+   },
+   {
+    "ref": "6:32",
+    "quote": "وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا لَعِبٌ وَلَهْوٌ"
+   }
+  ],
+  "da": "لَهْوٌ وَلَعِبٌ",
+  "db": "لَعِبٌ وَلَهْوٌ",
+  "ask": "In Surah Al-'Ankabut: {{29:64|And this worldly life is not but}} ...? *Lahw wa-la'ib* or *la'ib wa-lahw*?",
+  "body": "Before the order, what's the difference between the two words? Al-Razi says: there are people for whom this world is *la'ib*, play. They busy themselves with it and say: after this bit of business, we'll make time for worship and the Hereafter. And there are people for whom this world is *lahw*, diversion. They busy themselves with it until they forget the Hereafter completely. So *lahw* goes deeper than *la'ib*: there is total absorption in it. Saheeh International renders *la'ib* as \"amusement\" and *lahw* as \"diversion,\" so in English too you can see the order flip: {{6:32|amusement and diversion}} in Al-An'am, and {{29:64|diversion and amusement}} in Al-'Ankabut.\n\nSo why the order? Al-Razi ties it to what comes before each ayah. In Al-An'am, the ayah before it is about the Hereafter and the disbelievers' regret: {{6:31|Oh, [how great is] our regret over what we neglected concerning it}}. In that situation, it's unlikely that a person is drowning in this world, so He put the more far-off one, *lahw*, last. In Al-'Ankabut, though, the talk before it is about this world and its provision, and this world is deceptive and pulls the soul toward it, so being absorbed in it is closer here, and He put *lahw* first. And al-Razi mentions this same reason for the addition of *hadhihi* (هذه), \"this,\" in Al-'Ankabut: the talk before it is about this world, while in Al-An'am what comes before it is about the Hereafter.\n\nAnd notice that Al-'Ankabut added two things. Ibn 'Ashur points out that the word *hadhihi*, \"this,\" is a pointing word of belittling and of caring little for this world. And at the close, al-Razi says that the ending of Al-An'am is {{6:32|but the home of the Hereafter is best}}, and the ending of Al-'Ankabut is *la-hiya al-hayawan*, {{29:64|that is the [eternal] life}}, meaning it is the real life. The second is stronger, because the situation is one of being busy with this world, and it needs a stronger deterrent.\n\nFor the memorizer: Al-'Ankabut is stronger all round: the extra *hadhihi*, *lahw* in front, and *al-hayawan* at the close. Al-An'am is calmer: *la'ib* first, and \"best\" at the close. And most of the other places in the Qur'an are *la'ib wa-lahw*, like Al-An'am, and apart from Al-'Ankabut, *lahwan wa-la'iban* came in Al-A'raf: {{7:51|distraction and amusement}}.",
+  "src": [
+   {
+    "b": "razi",
+    "q": "Since what was mentioned there before it was the Hereafter and their showing of regret, at that time being absorbed in this world is far-fetched, indeed even being busy with it at all, so He put the more far-off one last.",
+    "r": "29:64",
+    "q_ar": "لَمّا كانَ المَذْكُورُ هُناكَ مِن قَبْلُ الآخِرَةَ وإظْهارَهم لِلْحَسْرَةِ، فَفي ذَلِكَ الوَقْتِ يَبْعُدُ الِاسْتِغْراقُ في الدُّنْيا بَلْ نَفْسُ الِاشْتِغالِ بِها، فَأخَّرَ الأبْعَدَ"
+   },
+   {
+    "b": "razi",
+    "q": "So this world, for some, is play that they busy themselves with, saying: after this business I will busy myself with worship and the Hereafter; and for some it is diversion that they busy themselves with, and they forget the Hereafter completely.",
+    "r": "29:64",
+    "q_ar": "فالدُّنْيا لِلْبَعْضِ لَعِبٌ يَشْتَغِلُ بِهِ، ويَقُولُ بَعْدَ هَذا الشُّغْلِ أشْتَغِلُ بِالعِبادَةِ والآخِرَةِ، ولِلْبَعْضِ لَهْوٌ يَشْتَغِلُ بِهِ ويَنْسى الآخِرَةَ بِالكُلِّيَّةِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And this ayah added the directing of the demonstrative to \"life,\" and it is a pointing of belittlement and of caring little.",
+    "r": "29:64",
+    "q_ar": "وقَدْ زادَتْ هَذِهِ الآيَةُ بِتَوْجِيهِ اسْمِ الإشارَةِ إلى الحَياةِ وهي إشارَةُ تَحْقِيرٍ وقِلَّةِ اكْتِراثٍ"
+   }
+  ]
+ },
+ {
+  "id": "tartib-uhilla-bihi",
+  "group": "tartib",
+  "title": "{{2:173|dedicated to other than Allah}}: *bihi* before it once, and after it three times",
+  "hook": "The word *bihi* (به), \"over it,\" comes first in Al-Baqarah, and later in Al-Ma'idah, Al-An'am and Al-Nahl",
+  "verses": [
+   {
+    "ref": "16:115",
+    "quote": "إِنَّمَا حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيرِ وَمَا أُهِلَّ لِغَيْرِ اللَّهِ بِهِ"
+   },
+   {
+    "ref": "2:173",
+    "quote": "إِنَّمَا حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيرِ وَمَا أُهِلَّ بِهِ لِغَيْرِ اللَّهِ"
+   }
+  ],
+  "da": "لِغَيْرِ اللَّهِ بِهِ",
+  "db": "بِهِ لِغَيْرِ اللَّهِ",
+  "ask": "In Surah Al-Nahl: *wa-ma uhilla ...*, \"and that which has been dedicated ...\"? *Bihi li-ghayri Allah* or *li-ghayri Allah bihi*?",
+  "body": "What does *uhilla* (أهل) mean? Al-Alusi says that the root meaning of *ihlal*, for many of the scholars of the language, is seeing the new crescent moon (*hilal*), and because people's habit was to raise their voices with \"Allahu akbar\" when they saw it, *ihlal* became a name for raising the voice. What's meant here is the slaughtered animal over which the voice is raised for other than Allah, meaning the name of someone other than Him is mentioned over it.\n\nIn Al-Baqarah it came as *wa-ma uhilla bihi li-ghayri Allah*, {{2:173|and that which has been dedicated to other than Allah}}, and in Al-Ma'idah, Al-An'am and Al-Nahl as *uhilla li-ghayri Allah bihi*, {{16:115|dedicated to other than Allah}}. Saheeh International renders them the same way, because *bihi*, literally \"over it,\" has no separate word in its English. Al-Alusi explains that *bihi* came first in Al-Baqarah because it is more closely attached to the verb, and its natural place is next to it. And it came later in the other places because what is meant there is to bring out the objectionable thing, which is slaughtering for other than Allah, so that was put first to stand out.\n\nAl-Biqa'i says about the ayah of Al-Nahl that the aim of the surah is to show Allah's perfection, so putting *li-ghayri Allah*, \"for other than Allah,\" first was more fitting, to show how ugly the state is of someone who paid attention to other than Allah while slaughtering.\n\nFor the memorizer: Al-Baqarah is the first time the forbidden things are mentioned in this form, so it came in the basic order, *bihi li-ghayri Allah*. The three remaining ones are all *li-ghayri Allah bihi*. Memorize it like this: one in Al-Baqarah, and the rest in a single pattern.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "*Bihi* was put first here only because it is more closely attached to the verb, and it was put later in other places in view of what is meant there, the mention of the objectionable thing, which is slaughtering for other than Allah.",
+    "r": "2:173",
+    "q_ar": "وإنَّما قَدِمَ بِهِ هُنا؛ لِأنَّهُ أمَسُّ بِالفِعْلِ وأُخِّرَ في مَواضِعَ أُخَرَ نَظَرًا لِلْمَقْصُودِ فِيها مِن ذِكْرِ المُسْتَنْكَرِ، وهو الذَّبْحُ لِغَيْرِ اللَّهِ"
+   },
+   {
+    "b": "alusi",
+    "q": "The root meaning of *ihlal*, for many of the scholars of the language, is seeing the new crescent; but since it became the custom to raise the voice with *takbir* (saying \"Allahu akbar\") when it was seen, that was called *ihlal*.",
+    "r": "2:173",
+    "q_ar": "وأصْلُ الإهْلالِ عِنْدَ كَثِيرٍ مِن أهْلِ اللُّغَةِ رُؤْيَةُ الهِلالِ، لَكِنْ لَمّا جَرَتِ العادَةُ أنْ يُرْفَعَ الصَّوْتُ بِالتَّكْبِيرِ إذا رُؤِيَ سُمِّي بِذَلِكَ إهْلالًا"
+   },
+   {
+    "b": "biqai",
+    "q": "And since the aim of the surah is to show perfection, putting the other first, to show the ugliness of the state of the one to whom attention was given, was more fitting.",
+    "r": "16:115",
+    "q_ar": "ولَمّا كانَ مَقْصُودُ السُّورَةِ لِبَيانِ الكَمالِ؛ كانَ تَقْدِيمُ غَيْرِهِ لِتَقْبِيحِ حالِ المُعْتَنى بِهِ أوْلى"
+   }
+  ]
+ },
+ {
+  "id": "tartib-wuidna-hadha",
+  "group": "tartib",
+  "title": "{{23:83|We have been promised this, we and our forefathers}}: *hadha* (هذا), \"this,\" last in Al-Mu'minun and first in Al-Naml",
+  "hook": "The same words of those who deny the resurrection, in two surahs, and the word *hadha*, \"this,\" has changed its place",
+  "verses": [
+   {
+    "ref": "27:68",
+    "quote": "لَقَدْ وُعِدْنَا هَٰذَا نَحْنُ وَآبَاؤُنَا مِنْ قَبْلُ إِنْ هَٰذَا إِلَّا أَسَاطِيرُ الْأَوَّلِينَ"
+   },
+   {
+    "ref": "23:83",
+    "quote": "لَقَدْ وُعِدْنَا نَحْنُ وَآبَاؤُنَا هَٰذَا مِنْ قَبْلُ إِنْ هَٰذَا إِلَّا أَسَاطِيرُ الْأَوَّلِينَ"
+   }
+  ],
+  "da": "هَٰذَا نَحْنُ وَآبَاؤُنَا",
+  "db": "نَحْنُ وَآبَاؤُنَا هَٰذَا",
+  "ask": "In Surah Al-Naml: {{27:68|We have been promised ... before}}? Where does *hadha* go?",
+  "body": "The words here are on the tongue of those who deny the resurrection. They say: these words were said to us and to our fathers long ago and nothing happened, and they are nothing but {{23:83|legends of the former peoples}}. *Asatir* is the plural of *usturah*, and Ibn 'Ashur explains it: a false report dressed up to look like reality, like fables.\n\nIn Al-Mu'minun it is *wu'idna nahnu wa-aba'una hadha*, \"we have been promised, we and our forefathers, this,\" and in Al-Naml *wu'idna hadha nahnu wa-aba'una*, \"we have been promised this, we and our forefathers.\" Saheeh International renders both ayahs the same way, {{27:68|We have been promised this, we and our forefathers, before}}, so the difference is only in the Arabic. Al-Alusi says that putting *hadha*, meaning the thing promised, first in Al-Naml shows that it is what they deliberately meant and aimed at with their words, as if everything else were secondary. And he points to their words right before it, emphatic and repeated: {{27:67|When we have become dust as well as our forefathers, will we indeed be brought out [of the graves]}}. All the talk is about being brought out of the graves, so they put it first.\n\nAs for Al-Mu'minun, al-Alusi says that *hadha* came later, in its basic place, because there is no reason there to depart from it: the words before it mention that they followed their fathers in disbelief and in denying the resurrection. And Abu al-Su'ud sums it up: He put the thing promised first because it is what is meant by the mention, and where it came later, what was meant was the people who are resurrected.\n\nFor the memorizer: note that both surahs have a similar question before it (*la-mukhrajun*, \"brought out,\" in Al-Naml and *la-mab'uthun*, \"resurrected,\" in Al-Mu'minun), so don't rely on that. The clearer link: Al-Mu'minun has before it {{23:81|Rather, they say like what the former peoples said}}, talk about people and their following of their fathers, so \"we and our forefathers\" is in front. In Al-Naml the focus is on the thing promised itself, so *hadha* is in front.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "Putting the thing promised before *nahnu* (\"we\") here is to show that it is what was deliberately meant by the words and aimed at, so that it is as if everything else were discarded, an add-on to it.",
+    "r": "27:68",
+    "q_ar": "وتَقْدِيمُ المَوْعُودِ عَلى (نَحْنُ) هُنا لِلدَّلالَةِ عَلى أنَّهُ هو الَّذِي تَعَمَّدَ بِالكَلامِ وقَصَدَ بِهِ حَتّى كَأنَّ ما سِواهُ مُطْرَحٌ وعِلاوَةٌ لَهُ"
+   },
+   {
+    "b": "alusi",
+    "q": "And putting it after it in the ayah of Surah Al-Mu'minun is to keep to the basic order, with nothing calling for a departure.",
+    "r": "27:68",
+    "q_ar": "وتَأْخِيرُهُ عَنْهُ في آيَةِ سُورَةِ المُؤْمِنِينَ لِرِعايَةِ الأصْلِ، ولا مُقْتَضى لِلْعُدُولِ"
+   },
+   {
+    "b": "abusuud",
+    "q": "Putting the thing promised before *nahnu* is because it is what is meant by the mention; and where it was put later, what was meant by it was the one resurrected.",
+    "r": "27:68",
+    "q_ar": "وتَقْدِيمُ المَوْعُودِ عَلى نَحْنُ لِأنَّهُ المَقْصُودُ بِالذِّكْرِ وحَيْثُ أُخِّرَ قُصِدَ بِهِ المَبْعُوثُ"
+   },
+   {
+    "b": "tanwir",
+    "q": "*Al-asatir*: the plural of *usturah*, which is a false report that is clothed with the appearance of reality, like fables.",
+    "r": "23:83",
+    "q_ar": "والأساطِيرُ: جَمْعُ أُسْطُورَةٍ وهي الخَبَرُ الكاذِبُ الَّذِي يُكْسى صِفَةَ الواقِعِ مِثْلُ الخُرافاتِ"
+   }
+  ]
+ },
+ {
+  "id": "tartib-mawakhira-fihi",
+  "group": "tartib",
+  "title": "*Mawakhira fihi* (مواخر فيه) in Al-Nahl and *fihi mawakhira* (فيه مواخر) in Fatir",
+  "hook": "The same ships in two surahs, but once their cutting through the water comes first, and once the sea comes first",
+  "verses": [
+   {
+    "ref": "35:12",
+    "quote": "وَتَرَى الْفُلْكَ فِيهِ مَوَاخِرَ لِتَبْتَغُوا مِنْ فَضْلِهِ"
+   },
+   {
+    "ref": "16:14",
+    "quote": "وَتَرَى الْفُلْكَ مَوَاخِرَ فِيهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ"
+   }
+  ],
+  "da": "فِيهِ مَوَاخِرَ",
+  "db": "مَوَاخِرَ فِيهِ",
+  "ask": "In Surah Fatir: {{35:12|and you see the ships}} ... {{35:12|that you might seek of His bounty}}? *Fihi mawakhira* or *mawakhira fihi*?",
+  "body": "*Al-fulk* is ships, and *mawakhir* is the plural of *makhirah*. Al-Alusi reports that *makhr* means cleaving: the ship *tamkhuru* the water, meaning it cleaves it with its breast as it moves. In Al-Nahl it is *mawakhira fihi*, \"cleaving through it,\" and in Fatir *fihi mawakhira*, \"through it, cleaving.\" Saheeh International renders both as \"you see the ships plowing through,\" so the word order is lost in English.\n\nAl-Alusi says the ayah of Al-Nahl came in the context of listing blessings, and what is before it and what is after it bear witness to this, and a few ayahs after it comes {{16:18|And if you should count the favors of Allah, you could not enumerate them}}. So what mattered most there was putting first the thing that is a blessing, which is that the ships cleave the water and move through it and get you where you're going.\n\nAs for Fatir, Ibn 'Ashur says its context is drawing proof of the precision of Allah's making in His creation. And the fact that the ship floats on the water and doesn't sink in it shows the greatness of the making more clearly than the mere blessing does, so He put first the word that points to this: *fihi*, \"in it,\" meaning inside the sea itself. Ibn 'Ashur also points out a second small difference that helps the memorizer: in Al-Nahl it is *wa-li-tabtaghu*, \"and that you may seek,\" with *wa*, and in Fatir *li-tabtaghu*, without *wa*.\n\nFor the memorizer: Al-Nahl is the surah of blessings, so the blessing comes first: *mawakhira*, and after it *wa-li-tabtaghu* with *wa*, as if it were a new blessing on the list. Fatir is a context of reflecting on creation, so the sea comes first: *fihi*, and *li-tabtaghu* without *wa*.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "That the ayah of Al-Nahl was brought to list the blessings, as what comes before it and what comes after it indicate.",
+    "r": "35:12",
+    "q_ar": "أنَّ آيَةَ النَّحْلِ سِيقَتْ لِتَعْدادِ النِّعَمِ كَما يُؤْذِنُ بِذاكَ سَوابِقُها ولَواحِقُها"
+   },
+   {
+    "b": "alusi",
+    "q": "So what mattered most there was putting first what is a blessing, which is the ships' cleaving of the water.",
+    "r": "35:12",
+    "q_ar": "فَكانَ الأهَمُّ هُناكَ تَقْدِيمَ ما هو نِعْمَةٌ وهو مَخْرُ الفُلْكِ لِلْماءِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And since the ships floating on the water so that they do not sink in it is clearer as a proof of the greatness of the making than the blessing and favor that was mentioned, what points to it was put first, which is being inside the sea.",
+    "r": "35:12",
+    "q_ar": "ولَمّا كانَ طَفْوُ الفُلْكِ عَلى الماءِ حَتّى لا يَغْرَقَ فِيهِ أظْهَرَ في الِاسْتِدْلالِ عَلى عَظِيمِ الصُّنْعِ مِنَ الَّذِي ذُكِرَ مِنَ النِّعْمَةِ والِامْتِنانِ قُدِّمَ ما يَدُلُّ عَلَيْهِ وهو الظَّرْفِيَّةُ في البَحْرِ"
+   },
+   {
+    "b": "alusi",
+    "q": "Al-Raghib said: it is said *makharat al-safinah makhran wa-mukhuran* when the ship cleaves the water with its breast.",
+    "r": "35:12",
+    "q_ar": "قالَ الرّاغِبُ: يُقالُ مَخَرَتُ السَّفِينَةُ مَخْرًا ومُخُورًا إذا شَقَّتِ الماءَ بِجُؤْجُئِها"
+   }
+  ]
+ },
+ {
+  "id": "tartib-shahada-rasul-umma",
+  "group": "tartib",
+  "title": "The community's witness first in Al-Baqarah, and the Messenger's witness first in Al-Hajj",
+  "hook": "The same two witnessings in two surahs, but who is mentioned first has changed",
+  "verses": [
+   {
+    "ref": "22:78",
+    "quote": "لِيَكُونَ الرَّسُولُ شَهِيدًا عَلَيْكُمْ وَتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ"
+   },
+   {
+    "ref": "2:143",
+    "quote": "لِتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ وَيَكُونَ الرَّسُولُ عَلَيْكُمْ شَهِيدًا"
+   }
+  ],
+  "da": "لِيَكُونَ الرَّسُولُ شَهِيدًا عَلَيْكُمْ",
+  "db": "لِتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ",
+  "ask": "At the end of Surah Al-Hajj: which witnessing comes first?",
+  "body": "In both ayahs there are two witnessings: the community bears witness over the people, and the Messenger ﷺ bears witness over the community. In Al-Baqarah it begins with the witness of the community: {{2:143|that you will be witnesses over the people and the Messenger will be a witness over you}}. In Al-Hajj it begins with the witness of the Messenger: {{22:78|that the Messenger may be a witness over you and you may be witnesses over the people}}.\n\nIbn 'Ashur ties it to the beginning of each ayah. The ayah of Al-Baqarah began with praise of the community: {{2:143|And thus we have made you a just community}}. The Arabic word is *wasat*, \"middle,\" and *wasat* here means the best and the just, as al-Biqa'i explains it. So mentioning the community's witness mattered more there. The ayah of Al-Hajj, though, came in a setting of praising the religion that the Messenger brought: {{22:78|He has chosen you and has not placed upon you in the religion any difficulty. [It is] the religion of your father, Abraham. Allah named you \"Muslims\"}}. So here the Messenger is quicker to come to mind, and mentioning his witness matters more.\n\nAnd there is a second difference inside the same sentence. In Al-Baqarah it is *'alaykum shahidan*, \"over you a witness,\" and in Al-Hajj *shahidan 'alaykum*, \"a witness over you.\" Saheeh says \"a witness over you\" both times. Al-Zamakhshari says the aim in Al-Baqarah was to establish the community's witness over the nations, and then their being singled out by having the Messenger in particular as a witness over them, so He put *'alaykum*, \"over you,\" first.\n\nFor the memorizer: the context of Al-Baqarah is praise of the community, \"a just community,\" so the community comes first. The context of Al-Hajj is the religion and the way of Abraham, so the Messenger comes first. And remember that the order flips completely: Al-Baqarah begins *li-takunu*, \"that you will be,\" and Al-Hajj begins *li-yakuna*, \"that he may be.\"",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "Because the ayah of this surah is in a setting of praising the religion that the Messenger brought, so the Messenger here is quicker to come to mind, and mentioning his witness mattered more; while the ayah of Al-Baqarah was opened with praise of the community, so mentioning the witness of the community mattered more.",
+    "r": "22:78",
+    "q_ar": "لِأنَّ آيَةَ هَذِهِ السُّورَةِ في مَقامِ التَّنْوِيهِ بِالدِّينِ الَّذِي جاءَ بِهِ الرَّسُولُ. فالرَّسُولُ هُنا أسْبَقُ إلى الحُضُورِ فَكانَ ذِكْرُ شَهادَتِهِ أهَمَّ، وآيَةُ البَقَرَةِ صُدِّرَتْ بِالثَّناءِ عَلى الأُمَّةِ فَكانَ ذِكْرُ شَهادَةِ الأُمَّةِ أهَمَّ"
+   },
+   {
+    "b": "biqai",
+    "q": "*Wasatan*, that is: noble and chosen, because *al-wasat* is the just middle to which all the sides stand in equal relation.",
+    "r": "2:143",
+    "q_ar": "وسَطًا﴾ أيْ: شَرِيفَةً خِيارًا، لِأنَّ الوَسَطَ العَدْلُ الَّذِي نِسْبَةُ الجَوانِبِ كُلِّها إلَيْهِ سَواءٌ"
+   },
+   {
+    "b": "kashshaf",
+    "q": "Because the aim in the first was to establish their witness over the nations, and in the other their being singled out by the Messenger being a witness over them.",
+    "r": "2:143",
+    "q_ar": "لأن الغرض في الأوّل إثبات شهادتهم على الأمم، وفي الآخر اختصاصهم بكون الرسول شهيدا عليهم"
+   }
+  ]
+ },
+ {
+  "id": "tartib-hitta-sujjadan",
+  "group": "tartib",
+  "title": "{{2:58|enter the gate bowing humbly and say, 'Relieve us of our burdens.'}}, and the reverse",
+  "hook": "Two commands to the Children of Israel when entering the town: which was mentioned first in Al-A'raf?",
+  "verses": [
+   {
+    "ref": "7:161",
+    "quote": "وَقُولُوا حِطَّةٌ وَادْخُلُوا الْبَابَ سُجَّدًا نَغْفِرْ لَكُمْ خَطِيئَاتِكُمْ"
+   },
+   {
+    "ref": "2:58",
+    "quote": "وَادْخُلُوا الْبَابَ سُجَّدًا وَقُولُوا حِطَّةٌ نَغْفِرْ لَكُمْ خَطَايَاكُمْ"
+   }
+  ],
+  "da": "وَقُولُوا حِطَّةٌ",
+  "db": "وَادْخُلُوا الْبَابَ سُجَّدًا",
+  "ask": "In Surah Al-A'raf, the commands for entering the town: which command comes first?",
+  "body": "When entering the town, the Children of Israel were given two commands: to enter the gate *sujjadan*, meaning submissive and humbled before Allah (Saheeh: \"bowing humbly\"), and to say *hittah*. *Hittah* comes from *hatt*, putting down, meaning: O Lord, put down our sins from us (Saheeh: \"Relieve us of our burdens\"). In Al-Baqarah the entering came first and the saying after it, and in Al-A'raf the saying came first and the entering after it. In these same two ayahs there are other differences too, but let's stay with the order.\n\nAl-Alusi says this reversal does no harm, because what is required is doing both things together without there being any order between them, and *wa* joins but doesn't put in order. Al-Razi says the difference contains a pointer that putting either of them first is good, because what's meant by both is glorifying Allah and showing submission, so the situation doesn't change if this one comes first or that one.\n\nAl-Biqa'i has a subtle point about Al-A'raf: He put {{7:161|and say, 'Relieve us of our burdens,'}} first so that it would be the first thing to strike the ear of the worship they were commanded to do, and so that it would make them feel how great the sins they had taken on were. And this suits the context of their stories in Al-A'raf, which brings out how quickly they rushed to disbelief and Allah's anger with them. Then, after they were commanded to the *hittah* in word, they were commanded to back it up with a deed.\n\nFor the memorizer: in Al-A'raf the order runs: {{7:161|Dwell in this city}}, then \"and say, 'Relieve us of our burdens,'\" then {{7:161|and enter the gate}}. Saying before doing. And Al-Baqarah began with {{2:58|Enter this city}}, so it carried on with entering: {{2:58|and enter the gate bowing humbly}} before the saying.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "Because what is commanded is doing the two things together, without regard to an order between them.",
+    "r": "7:161",
+    "q_ar": "لِأنَّ المَأْمُورَ بِهِ هو الجَمْعُ بَيْنَ الأمْرَيْنِ مِن غَيْرِ اعْتِبارِ التَّرْتِيبِ بَيْنَهُما"
+   },
+   {
+    "b": "razi",
+    "q": "So what is meant is to point out that it is good to put either of these two mentions before the other; except that, since what is meant by both of them is glorifying Allah the Exalted and showing submission and humility, the situation did not differ according to putting first or last.",
+    "r": "7:161",
+    "q_ar": "فالمُرادُ التَّنْبِيهُ عَلى أنَّهُ يَحْسُنُ تَقْدِيمُ كُلِّ واحِدٍ مِن هَذَيْنِ الذِّكْرَيْنِ عَلى الآخَرِ، إلّا أنَّهُ لَمّا كانَ المَقْصُودُ مِنهُما تَعْظِيمَ اللَّهِ تَعالى، وإظْهارَ الخُضُوعِ والخُشُوعِ لَمْ يَتَفاوَتِ الحالُ بِحَسَبِ التَّقْدِيمِ والتَّأْخِيرِ"
+   },
+   {
+    "b": "biqai",
+    "q": "So that it would be the first thing to strike the ear of the worship they were commanded to do, making them feel the greatness of the sins they had taken on.",
+    "r": "7:161",
+    "q_ar": "لِيَكُونَ أوَّلَ قارِعٍ لِلسَّمْعِ مِمّا أُمِرُوا بِهِ مِنَ العِبادَةِ مُشْعِرًا بِعَظِيمِ ما تَحَمَّلُوهُ مِنَ الآثامِ"
+   },
+   {
+    "b": "muyassar",
+    "q": "And be, in your entering, submissive to Allah, humbled before Him, and say: Our Lord, put down our sins from us.",
+    "r": "2:58",
+    "q_ar": "وكونوا في دخولكم خاضعين لله، ذليلين له، وقولوا: ربَّنا ضَعْ عنّا ذنوبنا"
+   }
+  ]
+ },
+ {
+  "id": "tartib-sarrafna-lilnas",
+  "group": "tartib",
+  "title": "{{17:89|We have certainly diversified for the people in this Qur'an}}, and the reverse in Al-Kahf",
+  "hook": "Al-Isra' put the people first, and Al-Kahf put the Qur'an first. And the reason is in the ayah before it",
+  "verses": [
+   {
+    "ref": "18:54",
+    "quote": "وَلَقَدْ صَرَّفْنَا فِي هَٰذَا الْقُرْآنِ لِلنَّاسِ مِنْ كُلِّ مَثَلٍ"
+   },
+   {
+    "ref": "17:89",
+    "quote": "وَلَقَدْ صَرَّفْنَا لِلنَّاسِ فِي هَٰذَا الْقُرْآنِ مِنْ كُلِّ مَثَلٍ"
+   }
+  ],
+  "da": "فِي هَٰذَا الْقُرْآنِ لِلنَّاسِ",
+  "db": "لِلنَّاسِ فِي هَٰذَا الْقُرْآنِ",
+  "ask": "In Surah Al-Kahf: {{18:54|And We have certainly diversified ... from every [kind of] example}}? *Fi hadha al-Qur'ani li-l-nas* or *li-l-nasi fi hadha al-Qur'an*?",
+  "body": "*Sarrafna* (صرفنا), \"We have diversified,\" means We have made clear and varied the examples and the proofs in many ways. The two surahs come one after the other in the mushaf (the written copy of the Qur'an), and the sentence in both is the same, except that in Al-Isra' it is {{17:89|for the people in this Qur'an}}, and in Al-Kahf {{18:54|in this Qur'an for the people}}.\n\nIbn 'Ashur says that mentioning the Qur'an is, in principle, more important than mentioning the people. But in Al-Isra' He put the people first, because the ayah right before it is a challenge: {{17:88|Say, \"If mankind and the jinn gathered in order to produce the like of this Qur'an, they could not produce the like of it}}. The words are driven toward challenging people and establishing the proof against them, so mentioning them became more important in this setting. And he says that eloquent speech puts the reason arising from the setting ahead of the basic order, because the basic order has become known and familiar to people's minds.\n\nIn Al-Kahf, though, there's no reason to depart from the basic order. In fact it's the opposite: the talk there runs on praising the standing of the Qur'an, and that it comes down with the truth, not with the whims of people's souls. So the Qur'an went back to its original first place.\n\nFor the memorizer: in Al-Isra', right before it comes \"mankind and the jinn,\" meaning the people are present in the talk, so He put them first: \"for the people.\" In Al-Kahf the basic order came back: the Qur'an first. And remember the endings: Al-Isra' has {{17:89|but most of the people refused [anything] except disbelief}}, and Al-Kahf has {{18:54|but man has ever been, most of anything, [prone to] dispute}}.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "The reason for putting one of the two phrases attached to the verb *sarrafna* before the other is that mentioning the people is more important in this setting, because the speech is driven toward challenging them and the proof against them.",
+    "r": "17:89",
+    "q_ar": "ووَجْهُ تَقْدِيمِ أحَدِ المُتَعَلِّقَيْنِ بِفِعْلِ ”صَرَّفْنا“ عَلى الآخَرِ: أنَّ ذِكْرَ النّاسِ أهَمُّ في هَذا المَقامِ؛ لِأجْلِ كَوْنِ الكَلامِ مَسُوقًا لِتَحَدِّيهِمْ والحُجَّةِ عَلَيْهِمْ"
+   },
+   {
+    "b": "tanwir",
+    "q": "Except that the considerations that arise are put first in eloquent speech, ahead of the basic considerations, because the basic considerations, being settled in people's minds, become customary.",
+    "r": "17:89",
+    "q_ar": "إلّا أنَّ الِاعْتِباراتِ الطّارِئَةَ تُقَدَّمُ في الكَلامِ البَلِيغِ عَلى الِاعْتِباراتِ الأصْلِيَّةِ؛ لِأنَّ الِاعْتِباراتِ الأصْلِيَّةَ لِتَقَرُّرِها في النُّفُوسِ تَصِيرُ مُتَعارَفَةً"
+   },
+   {
+    "b": "tanwir",
+    "q": "And there is nothing calling for a departure from it here; rather, the matter is the reverse, because the speech is running on praising the standing of the Qur'an, and that it comes down with the truth, not with the whims of souls.",
+    "r": "18:54",
+    "q_ar": "ولا مُقْتَضى لِلْعُدُولِ عَنْهُ هُنا بَلِ الأمْرُ بِالعَكْسِ؛ لِأنَّ الكَلامَ جارٍ في التَّنْوِيهِ بِشَأْنِ القُرْآنِ، وأنَّهُ يَنْزِلُ بِالحَقِّ لا بِهَوى الأنْفُسِ"
+   },
+   {
+    "b": "muyassar",
+    "q": "And We have certainly made clear and varied {{17:89|for the people in this Qur'an from every [kind] of example}} that ought to be taken as a lesson.",
+    "r": "17:89",
+    "q_ar": "ولقد بيَّنّا ونَوَّعنا للناس في هذا القرآن من كل مثل ينبغي الاعتبار به"
+   }
+  ]
+ },
+ {
+  "id": "tartib-yanfauhum-yadurruhum",
+  "group": "tartib",
+  "title": "{{10:18|that which neither harms them nor benefits them}}, and the reverse in Al-Furqan",
+  "hook": "The idols described with the same two words, but once harm comes first and once benefit comes first",
+  "verses": [
+   {
+    "ref": "25:55",
+    "quote": "وَيَعْبُدُونَ مِنْ دُونِ اللَّهِ مَا لَا يَنْفَعُهُمْ وَلَا يَضُرُّهُمْ"
+   },
+   {
+    "ref": "10:18",
+    "quote": "وَيَعْبُدُونَ مِنْ دُونِ اللَّهِ مَا لَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ"
+   }
+  ],
+  "da": "لَا يَنْفَعُهُمْ وَلَا يَضُرُّهُمْ",
+  "db": "لَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ",
+  "ask": "In Surah Al-Furqan: {{25:55|But they worship rather than Allah that which}} ...? Harm first, or benefit first?",
+  "body": "Both ayahs describe what the polytheists worship besides Allah: something that can neither harm nor benefit. In Yunus: {{10:18|that which neither harms them nor benefits them}}, and in Al-Furqan: {{25:55|that which does not benefit them or harm them}}.\n\nAl-Biqa'i says the context of Yunus is one of threat and making afraid. The ayahs before it talk about the destruction of the generations that did wrong. So He put harm first, because it suits making afraid, and in it there is a pointer for them that they are drowning in Allah's blessings, which no one but Him has the power to hold back any of, so they must be grateful for them.\n\nIn Al-Furqan, though, the context before it is a listing of Allah's blessings: the shade, the night and the day, the winds, the purifying water, the two seas, and the creation of man from water. And al-Biqa'i says that what drives a person to yield is either hope of kindness or fear of humiliation, and hope of kindness makes him turn to the One who is kind, in secret and in the open, so He put benefit first.\n\nFor the memorizer: look at what comes before the ayah. Yunus has the destruction of nations and a threat before it, so harm comes first. Al-Furqan has a list of blessings before it, so benefit comes first.",
+  "src": [
+   {
+    "b": "biqai",
+    "q": "And since the context is for threat and making afraid, He put harm first for that reason, and as a pointer for them that they are immersed in His blessings, which no one other than Him has any power to withhold anything of.",
+    "r": "10:18",
+    "q_ar": "ولَمّا كانَ السِّياقُ لِلتَّهْدِيدِ والتَّخْوِيفِ، قَدَّمَ الضُّرَّ لِذَلِكَ وتَنْبِيهًا لَهم عَلى أنَّهم مَغْمُورُونَ في نِعَمِهِ الَّتِي لا قُدْرَةَ لِغَيْرِهِ عَلى مَنعِ شَيْءٍ مِنها"
+   },
+   {
+    "b": "biqai",
+    "q": "And since this context is for listing His blessings, glory be to Him, and what drives a person to yield is hope of kindness or fear of humiliation, and hope of kindness turns him toward the One who is kind, in secret and in the open, He put benefit first.",
+    "r": "25:55",
+    "q_ar": "ولَمّا كانَ هَذا السِّياقُ لِتَعْدادِ نِعَمِهِ سُبْحانَهُ، وكانَ الحامِلُ لِلْإنْسانِ عَلى الإذْعانِ رَجاءَ الإحْسانِ، أوْ خَوْفَ الهَوانِ، وكانَ رَجاءُ الإحْسانِ مُقْبِلًا بِهِ إلى المُحْسِنِ في السِّرِّ والإعْلانِ، قَدَّمَ النَّفْعَ"
+   }
+  ]
+ },
+ {
+  "id": "tartib-yuadhdhib-yaghfir",
+  "group": "tartib",
+  "title": "Only once did He put \"punishes\" before \"forgives\"",
+  "hook": "In four places forgiveness comes first, and in Al-Ma'idah punishment comes first. What comes before it?",
+  "verses": [
+   {
+    "ref": "5:40",
+    "quote": "لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ يُعَذِّبُ مَنْ يَشَاءُ وَيَغْفِرُ لِمَنْ يَشَاءُ"
+   },
+   {
+    "ref": "48:14",
+    "quote": "وَلِلَّهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ يَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ"
+   }
+  ],
+  "da": "يُعَذِّبُ مَنْ يَشَاءُ",
+  "db": "يَغْفِرُ لِمَنْ يَشَاءُ",
+  "ask": "In Surah Al-Ma'idah, after the ayahs on theft and repentance: what is the first thing that comes after {{5:40|the dominion of the heavens and the earth}}?",
+  "body": "The two sentences {{48:14|He forgives whom He wills}} and {{5:40|He punishes whom He wills}} are mentioned together in the Qur'an five times. In Al-Baqarah, Al 'Imran, Al-Ma'idah in another ayah, and Al-Fath, forgiveness comes first. And in only one place is the order reversed: Al-Ma'idah, ayah 40.\n\nWhat comes before it? Two ayahs about the male thief and the female thief: the first has their punishment, and the second {{5:39|But whoever repents after his wrongdoing and reforms, indeed, Allah will turn to him in forgiveness}}. Al-Razi says that when Allah mentioned the punishment of the thief before repentance, and after it mentioned that He accepts his repentance if he repents, He followed it with making clear that it is His to do whatever He wills. And He put punishing before forgiving because it matches theft coming before repentance in the two ayahs before it. In other words, the order goes along with the order of the story: a sin and then a punishment, repentance and then forgiveness.\n\nIbn 'Ashur says the ayah is like an answer to a question that comes to mind: how does the state of the thief turn from punishment to forgiveness after repentance, when his crime is so great? And the answer: Allah is the Owner of the heavens and the earth, and He knows best where punishment belongs and where pardon belongs.\n\nFor the memorizer: in this particular sentence forgiveness comes first in four places, and the most similar one is the ayah of Al-Fath, {{48:14|And to Allah belongs the dominion of the heavens and the earth. He forgives whom He wills}}. And don't mix it up with Al-'Ankabut, {{29:21|He punishes whom He wills and has mercy upon whom He wills}}: that one has *yarhamu*, \"has mercy,\" not *yaghfiru*, \"forgives.\" Al-Ma'idah 40 is the exception, so tie it to what is before it: theft before repentance, so punishment before forgiveness.",
+  "src": [
+   {
+    "b": "razi",
+    "q": "He put punishing before forgiving only because it is set against theft coming before repentance.",
+    "r": "5:40",
+    "q_ar": "وإنَّما قَدَّمَ التَّعْذِيبَ عَلى المَغْفِرَةِ؛ لِأنَّهُ في مُقابَلَةِ تَقَدُّمِ السَّرِقَةِ عَلى التَّوْبَةِ"
+   },
+   {
+    "b": "razi",
+    "q": "Then, when He mentioned that He accepts his repentance if he repents, He followed it with making clear that it is His to do what He wills and to rule as He wishes.",
+    "r": "5:40",
+    "q_ar": "ثُمَّ ذَكَرَ أنَّهُ يَقْبَلُ تَوْبَتَهُ إنْ تابَ أرْدَفَهُ بِبَيانِ أنَّ لَهُ أنْ يَفْعَلَ ما يَشاءُ ويَحْكُمَ ما يُرِيدُ"
+   },
+   {
+    "b": "tanwir",
+    "q": "An answer to whoever asks about the turning of the thief's state from punishment to forgiveness after repentance, despite the greatness of his crime.",
+    "r": "5:40",
+    "q_ar": "جَوابٌ لِمَن يَسْألُ عَنِ انْقِلابِ حالِ السّارِقِ مِنَ العِقابِ إلى المَغْفِرَةِ بَعْدَ التَّوْبَةِ مَعَ عِظَمِ جُرْمِهِ"
+   }
+  ]
+ },
+ {
+  "id": "tartib-jinn-ins",
+  "group": "tartib",
+  "title": "{{17:88|mankind and the jinn}} in Al-Isra' and {{55:33|jinn and mankind}} in Al-Rahman",
+  "hook": "Two challenges in the Qur'an to mankind and the jinn, and each time a different one comes first. Why?",
+  "verses": [
+   {
+    "ref": "55:33",
+    "quote": "يَا مَعْشَرَ الْجِنِّ وَالْإِنْسِ إِنِ اسْتَطَعْتُمْ أَنْ تَنْفُذُوا مِنْ أَقْطَارِ السَّمَاوَاتِ وَالْأَرْضِ"
+   },
+   {
+    "ref": "17:88",
+    "quote": "قُلْ لَئِنِ اجْتَمَعَتِ الْإِنْسُ وَالْجِنُّ عَلَىٰ أَنْ يَأْتُوا بِمِثْلِ هَٰذَا الْقُرْآنِ"
+   }
+  ],
+  "da": "الْجِنِّ وَالْإِنْسِ",
+  "db": "الْإِنْسُ وَالْجِنُّ",
+  "ask": "In Surah Al-Rahman: {{55:33|O company of ... if you are able to pass}}? *Al-jinni wa-l-ins* or *al-insi wa-l-jinn*?",
+  "body": "There is a challenge in both ayahs. In Al-Isra', the challenge is for them to bring the like of this Qur'an, even if they all gathered and helped one another. In Al-Rahman, the challenge is for them to pass, that is, to get out, beyond the *aqtar* of the heavens and the earth, and *aqtar* are the edges and regions. And *ma'shar*, \"company,\" is a group.\n\nAl-Razi answers in one clear sentence: passing beyond the regions of the heavens and the earth is more fitting for the jinn, if it were possible, and producing the like of the Qur'an is more fitting for mankind, if it were possible, so in each place He put first the one thought to be capable of that thing. In other words, each time He begins with the one thought more capable of that particular thing.\n\nAl-Biqa'i says about Al-Isra' that He put mankind first because those addressed could easily gather with them, and because to those addressed they are the root of eloquence and speech. And in Al-Rahman He put the jinn first because they are thought to have more strength, movement and power to pass through.\n\nFor the memorizer: ask yourself, what is the challenge about? If it's about speech and the Qur'an, mankind comes first. And if it's about movement and getting out beyond the regions of the heavens and the earth, the jinn come first.",
+  "src": [
+   {
+    "b": "razi",
+    "q": "Passing beyond {{55:33|the regions of the heavens and the earth}} is more fitting for the jinn, if it were possible, and producing the like of the Qur'an is more fitting for mankind, if it were possible; so in each place He put first the one thought to have the ability to do that.",
+    "r": "55:33",
+    "q_ar": "النُّفُوذُ مِن أقْطارِ السَّماواتِ والأرْضِ بِالجِنِّ ألْيَقُ إنْ أمْكَنَ، والإتْيانُ بِمِثْلِ القُرْآنِ بِالإنْسِ ألْيَقُ إنْ أمْكَنَ، فَقَدَّمَ في كُلِّ مَوْضِعٍ مَن يُظَنُّ بِهِ القُدْرَةُ عَلى ذَلِكَ"
+   },
+   {
+    "b": "biqai",
+    "q": "He put them first because of how easily they could gather with them, and because to them they are the root of eloquence.",
+    "r": "17:88",
+    "q_ar": "وقَدَّمَهم لِسُهُولَةِ اجْتِماعِهِمْ بِهِمْ؛ ولِأنَّهم عِنْدَهُمُ الأصْلُ في البَلاغَةِ"
+   },
+   {
+    "b": "biqai",
+    "q": "He put them first because of their greater strength, their passing through the pores, and their ability to be hidden.",
+    "r": "55:33",
+    "q_ar": "قَدَّمَهم لِمَزِيدِ قُوَّتِهِمْ ونُفُوذِهِمْ في المَسامِّ وقُدْرَتِهِمْ عَلى الخَفاءِ"
+   }
+  ]
+ },
+ {
+  "id": "addin-kulluhu",
+  "group": "ziyada",
+  "title": "{{8:39|and [until] the religion, all of it, is for Allah}}: a word added in Al-Anfal",
+  "hook": "Two ayahs with almost the same opening. In Al-Anfal the word *kulluhu* (كله), \"all of it,\" was added, and in Al-Baqarah it doesn't come.",
+  "verses": [
+   {
+    "ref": "8:39",
+    "quote": "وَقَاتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ الدِّينُ كُلُّهُ لِلَّهِ"
+   },
+   {
+    "ref": "2:193",
+    "quote": "وَقَاتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ الدِّينُ لِلَّهِ"
+   }
+  ],
+  "da": "الدِّينُ كُلُّهُ لِلَّهِ",
+  "db": "الدِّينُ لِلَّهِ",
+  "ask": "In Surah Al-Anfal: *wa-yakuna* ..., \"and [until] ...\"?",
+  "body": "{{8:39|until there is no fitnah}} means until no one is left who is tormented away from his religion and harmed because of it, and this is the meaning of *fitnah* here according to Ibn 'Ashur. The difference between the two ayahs is a single word. Al-Anfal: {{8:39|and [until] the religion, all of it, is for Allah}}, and Al-Baqarah: {{2:193|and [until] worship is [acknowledged to be] for Allah}}. In both, the Arabic word is *al-din* (الدين), \"the religion\"; Saheeh International renders it \"worship\" in Al-Baqarah, so in English the two look further apart than they are. The real difference is that Al-Anfal adds *kulluhu*, \"all of it.\"\n\nIbn 'Ashur explains the reason by the order of revelation: the ayah of Al-Anfal was revealed before the ayah of Al-Baqarah, so it needed emphasis with the word *kulluhu*, so that no one would think that what was required could be satisfied by most of the polytheists accepting Islam. Then, once this meaning had been settled and made clear in Al-Anfal, the ayah of Al-Baqarah came without repeating the word, for the sake of brevity.\n\nAl-Biqa'i sees it from the side of the context: Al-Anfal is the surah of Badr, and that battle spread awe of it in people's hearts, so the chests of the disbelievers weakened and the hearts of the believers grew strong, and the setting called for emphasis.\n\nAdvice for the memorizer: Al-Anfal is the surah of Badr and the first victory, and victory suits the full emphasis, *kulluhu*. Al-Baqarah came after it, so it was content with *al-din li-llah*, \"the religion is for Allah.\" And one more thing to help you: the ayah of Al-Anfal ends {{8:39|then indeed, Allah is Seeing of what they do}}, and the ayah of Al-Baqarah ends {{2:193|then there is to be no aggression except against the oppressors}}.",
+  "src": [
+   {
+    "b": "tanwir",
+    "r": "8:39",
+    "q": "That is because this ayah was revealed earlier than the ayah of Al-Baqarah, so there was a need in it to emphasize what the form conveys, that the whole of religion belongs specifically to Allah the Exalted, so that it would not be imagined that being satisfied with most of the polytheists accepting Islam was enough.",
+    "q_ar": "وذلك لأن هذه الآية أسبق نزولا من آية البقرة فاحتيج فيها إلى تأكيد مفاد صيغة اختصاص جنس الدين بأنه لله تعالى لئلا يتوهم الاقتناع بإسلام غالب المشركين"
+   },
+   {
+    "b": "biqai",
+    "r": "8:39",
+    "q": "So the chests of the disbelievers became tight and weak, and the hearts of the believers opened up and grew strong; this context called for emphasis, so He said:",
+    "q_ar": "فضاقت وضعفت صدور الكافرين، وانشرحت وقويت قلوب المؤمنين؛ اقتضى هذا السياق التأكيد فقال"
+   }
+  ],
+  "flag": "آية قتال. المدخل ما يدخل في الحكم الفقهي، ويقتصر على الفرق اللفظي. ترتيب النزول (الأنفال قبل آية البقرة) هو رأي ابن عاشور، فانتبه لصياغته."
+ },
+ {
+  "id": "innahu-huwa-assami",
+  "group": "ziyada",
+  "title": "{{7:200|Indeed, He is Hearing and Knowing}} and {{41:36|Indeed, He is the Hearing, the Knowing}}",
+  "hook": "Seeking refuge from the prodding of Satan comes twice. In Fussilat *huwa* (هو), \"He,\" was added, and the names came definite.",
+  "verses": [
+   {
+    "ref": "41:36",
+    "quote": "فَاسْتَعِذْ بِاللَّهِ إِنَّهُ هُوَ السَّمِيعُ الْعَلِيمُ"
+   },
+   {
+    "ref": "7:200",
+    "quote": "فَاسْتَعِذْ بِاللَّهِ إِنَّهُ سَمِيعٌ عَلِيمٌ"
+   }
+  ],
+  "da": "إِنَّهُ هُوَ السَّمِيعُ الْعَلِيمُ",
+  "db": "إِنَّهُ سَمِيعٌ عَلِيمٌ",
+  "ask": "In Surah Fussilat: {{41:36|then seek refuge in Allah}} ...? How does it end?",
+  "body": "*Nazgh* (نزغ), which Saheeh renders \"evil suggestion,\" is originally a poke, like when someone jabs you with his finger or with a stick, and it is borrowed here for Satan's whispering that moves a person toward evil. The advice is the same in both places: seek refuge in Allah. But the ending differs. Al-A'raf: {{7:200|Indeed, He is Hearing and Knowing}}, *innahu sami'un 'alim*. Fussilat: {{41:36|Indeed, He is the Hearing, the Knowing}}, *innahu huwa al-sami'u al-'alim*. Fussilat added *huwa*, \"He,\" and made the two names definite with *al-*, \"the,\" and this is a style that conveys exclusiveness and emphasis: He, and He alone, is the Hearing, the Knowing. Saheeh shows the \"the,\" but the extra *huwa* has no separate word in its English.\n\nAl-Biqa'i says that a few ayahs before it, Al-A'raf refuted the idea that the idols can hear or know: {{7:195|Or do they have ears by which they hear}}. So since hearing and knowledge had been denied to the \"partners\" explicitly, affirming hearing and knowledge for Allah was enough to make it His alone, and no exclusiveness was needed.\n\nIn Fussilat, though, the ayah came after a heavy piece of advice: {{41:34|Repel [evil] by that [deed] which is better}}, that is, answer bad treatment with good. And Ibn 'Ashur says that *huwa* here is to strengthen the ruling, and what's meant is: if Satan whispers to you to take revenge on those who hurt you, seek refuge in Allah, and Allah hears and knows their words and their deeds, and He will take charge of repaying them.\n\nAdvice for the memorizer: Al-A'raf was preceded by long talk about idols that don't hear, so the meaning is clear and needs no emphasis: *sami'un 'alim*. Fussilat was preceded by the hard command {{41:34|Repel [evil] by that [deed] which is better}}, so it came emphasized: {{41:36|He is the Hearing, the Knowing}}.",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "7:200",
+    "q": "And since the Exalted had refuted that their \"partners\" have any hearing or knowledge, affirming that",
+    "q_ar": "ولما أبطل تعالى أن يكون لشركائهم سمع أو علم، صار إثبات ذلك"
+   },
+   {
+    "b": "biqai",
+    "r": "7:200",
+    "q": "for Him became enough to make it His alone, with no need for the exclusiveness that includes denying it of others, because that had come before explicitly; unlike what is in Fussilat.",
+    "q_ar": "له كافيا في اختصاصه به من غير حاجة إلى الحصر المتضمن لنفيه عن غيره لتقدمه صريحا بخلاف ما في فصلت"
+   },
+   {
+    "b": "tanwir",
+    "r": "41:36",
+    "q": "And the separating pronoun in His saying {{41:36|Indeed, He is the Hearing, the Knowing}} is to strengthen the ruling.",
+    "q_ar": "وضمير الفصل في قوله إنه هو السميع العليم لتقوية الحكم"
+   }
+  ]
+ },
+ {
+  "id": "wama-utiya-annabiyyun",
+  "group": "ziyada",
+  "title": "{{2:136|and what was given to the prophets}} in Al-Baqarah, and {{3:84|and to the prophets}} in Al 'Imran",
+  "hook": "The ayah of faith in all the prophets comes twice with the same names. In Al-Baqarah, *wa-ma utiya* (وما أوتي), \"and what was given,\" is repeated a second time.",
+  "verses": [
+   {
+    "ref": "2:136",
+    "quote": "وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ وَمَا أُوتِيَ النَّبِيُّونَ مِنْ رَبِّهِمْ"
+   },
+   {
+    "ref": "3:84",
+    "quote": "وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ وَالنَّبِيُّونَ مِنْ رَبِّهِمْ"
+   }
+  ],
+  "da": "وَعِيسَىٰ وَمَا أُوتِيَ النَّبِيُّونَ",
+  "db": "وَعِيسَىٰ وَالنَّبِيُّونَ",
+  "ask": "In Surah Al-Baqarah: {{2:136|and what was given to Moses ... from their Lord}}?",
+  "body": "Both ayahs teach us to say that we believe in Allah and in everything that was sent down to the prophets, without making distinctions. And there are small differences between them. Al-Baqarah begins {{2:136|Say, [O believers], \"We have believed in Allah}}, an address to all the believers, and Al 'Imran {{3:84|Say, \"We have believed in Allah}}, an address to the Prophet ﷺ. And the difference that trips up the memorizer: Al-Baqarah has {{2:136|and what was given to Moses and Jesus and what was given to the prophets}}, and Al 'Imran has {{3:84|and in what was given to Moses and Jesus and to the prophets}}. Saheeh International keeps the repeated \"what was given\" in Al-Baqarah, so you can see it in the English too.\n\nAl-Biqa'i ties the repetition to who is being addressed. In Al-Baqarah the words are on the tongue of the followers, *qulu*, \"say\" (to many), and the followers are more in need of emphasis, so He repeated *wa-ma utiya*. In Al 'Imran the focus is more on the Messenger ﷺ, so the emphasis in Al-Baqarah wasn't needed, and He gathered them all in a single glance.\n\nAbu Hayyan mentions a third difference: Al-Baqarah has *unzila ilayna* and Al 'Imran *unzila 'alayna*, both rendered \"revealed to us.\" There's a view reported by al-Razi that *'alayna*, \"upon us,\" suits the Messenger because revelation comes down upon him, and *ilayna*, \"to us,\" suits the community because it reaches them. But al-Razi himself calls it forced and rejects it, so take it only as a memory link, not as an explanation.\n\nAdvice for the memorizer: tie everything to the first word. Al-Baqarah has *qulu*, for the group, so everything in it is longer: *ilayna*, and *wa-ma utiya* repeated. Al 'Imran has *qul*, for one person, so everything in it is shorter: *'alayna*, and *wa-l-nabiyyun*, \"and the prophets.\"",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "2:136",
+    "q": "So He said it emphasizing the words, because it is on the tongue of the followers, and they are more deserving of emphasis.",
+    "q_ar": "فقال مؤكدا الكلام لأنه على لسان الأتباع وهم بالتأكيد أحق"
+   },
+   {
+    "b": "biqai",
+    "r": "3:84",
+    "q": "And since the focus here is more on the Messenger ﷺ, because it is the surah of *tawhid* (the oneness of Allah), which is most fitting for him and in which he is most deeply immersed, it was fitting to strip it of the emphasis found in Al-Baqarah.",
+    "q_ar": "ولما كان النظر هنا إلى الرسول ﷺ أكثر لكونها سورة التوحيد الذي هو أخلق به وأغرق فيه ناسب الإعراء عن التأكيد بما في البقرة"
+   },
+   {
+    "b": "razi",
+    "r": "3:84",
+    "q": "\"*'Alayna*\" concerns the Messenger, because revelation comes down upon him, and \"*wa-ilayna*\" concerns the community, because revelation comes to them from the Messenger by way of reaching an end; and this is forced.",
+    "q_ar": "عَلَيْنا“ في حَقِّ الرَّسُولِ؛ لِأنَّ الوَحْيَ يَنْزِلُ عَلَيْهِ ”وإلَيْنا“ في حَقِّ الأُمَّةِ؛ لِأنَّ الوَحْيَ يَأْتِيهِمْ مِنَ الرَّسُولِ عَلى وجْهِ الِانْتِهاءِ وهَذا تَعَسُّفٌ"
+   },
+   {
+    "b": "bahr",
+    "r": "3:84",
+    "q": "This ayah agrees with what is in Al-Baqarah except in *qul*, in *'alayna*, and in *'Isa wa-l-nabiyyun* (\"Jesus and the prophets\").",
+    "q_ar": "هذه الآية موافقة لما في البقرة إلا في: قل، وفي: علينا، وفي: عيسى والنبيون"
+   }
+  ]
+ },
+ {
+  "id": "rabbi-fa-anzirni",
+  "group": "ziyada",
+  "title": "Iblees asks for respite: *rabbi fa-anzirni* (رب فأنظرني) and *anzirni* (أنظرني)",
+  "hook": "The same request from Iblees. In Al-Hijr and Sad he said {{15:36|My Lord, then reprieve me}}, and in Al-A'raf only {{7:14|Reprieve me}}.",
+  "verses": [
+   {
+    "ref": "15:36",
+    "quote": "قَالَ رَبِّ فَأَنْظِرْنِي إِلَىٰ يَوْمِ يُبْعَثُونَ"
+   },
+   {
+    "ref": "7:14",
+    "quote": "قَالَ أَنْظِرْنِي إِلَىٰ يَوْمِ يُبْعَثُونَ"
+   }
+  ],
+  "da": "قَالَ رَبِّ فَأَنْظِرْنِي",
+  "db": "قَالَ أَنْظِرْنِي",
+  "ask": "In Surah Al-Hijr: ... {{15:36|until the Day they are resurrected}}? How does Iblees's request begin?",
+  "body": "After Iblees refused to prostrate and was cast out, he asked for respite. *Anzirni* means give me time and delay me, and don't make me die until the Day they are resurrected. The request comes in three surahs. Al-Hijr and Sad: {{15:36|He said, \"My Lord, then reprieve me until the Day they are resurrected}}, and Al-A'raf: {{7:14|[Satan] said, \"Reprieve me until the Day they are resurrected}}. The answer differs too. In Al-Hijr and Sad: {{15:37|[Allah] said, \"So indeed, you are of those reprieved}}, along with a fixing of the time, and in Al-A'raf: {{7:15|[Allah] said, \"Indeed, you are of those reprieved}}, without *fa* (\"So\") and without a fixed time.\n\nAbu al-Su'ud explains: words that were said once, the Qur'an reports in different styles, on condition that the same meaning is carried across. In Al-Hijr and Sad it reported the words in their full form: the call *Rabbi*, \"My Lord,\" the *fa* that ties the request to the casting out before it, and the answer with *fa* and the fixed time. In Al-A'raf, though, the setting called for a bare report that he asked for respite and was given it, so the telling came in brief, and it left out the call and the fixed time because they are mentioned in Al-Hijr and Sad.\n\nAdvice for the memorizer: Al-A'raf is the brief one in this story: *anzirni* without *Rabbi* and without *fa*, and its answer *innaka*, \"indeed, you,\" without *fa*. Al-Hijr and Sad are the full version: *Rabbi fa-anzirni* and *fa-innaka*. The *fa* in the request brings the *fa* in the answer.",
+  "src": [
+   {
+    "b": "abusuud",
+    "r": "7:15",
+    "q": "And He left out the fixing of the time for brevity, relying on what came in Surah Al-Hijr and Surah Sad, just as He left out the mention of the call.",
+    "q_ar": "وقد ترك التوقيت للإيجاز ثقة بما وقع في سورة الحجر وسورة ص، كما ترك ذكر النداء"
+   },
+   {
+    "b": "abusuud",
+    "r": "7:15",
+    "q": "As for here, since the setting of the telling called for merely reporting the asking for respite and the granting of respite, the telling was brought in the way of brevity and conciseness.",
+    "q_ar": "وأما ههنا فحيث اقتضى مقام الحكاية مجرد الإخبار بالاستنظار والإنظار، سيقت الحكاية على نهج الإيجاز والاختصار"
+   }
+  ]
+ },
+ {
+  "id": "albalad-alamin",
+  "group": "ziyada",
+  "title": "*Hadha al-balad* (هذا البلد) in Surah Al-Balad, and *al-balad al-amin* (البلد الأمين) in Al-Tin",
+  "hook": "Allah swears by Makkah in two surahs. Once He describes it as *al-amin*, \"secure,\" and once without a description. And the reason is in what the oath is sworn for.",
+  "verses": [
+   {
+    "ref": "95:3",
+    "quote": "وَهَٰذَا الْبَلَدِ الْأَمِينِ"
+   },
+   {
+    "ref": "90:1",
+    "quote": "لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ"
+   }
+  ],
+  "da": "الْبَلَدِ الْأَمِينِ",
+  "db": "الْبَلَدِ",
+  "ask": "In Surah Al-Tin: *wa-hadha al-balad*, \"and [by] this city\" ... which description comes?",
+  "body": "The city in both surahs is Makkah. In Surah Al-Balad: {{90:1|I swear by this city, Makkah}}, without a description, and in Al-Tin: {{95:3|And [by] this secure city [Makkah]}}. *Al-amin* is the place where whoever enters it is safe, and al-Biqa'i says its safety covers people, birds and wild animals, like the trustworthy man (*al-rajul al-amin*) whom you trust with your own life.\n\nSo why didn't He describe it with safety in Surah Al-Balad? Al-Biqa'i says it's because safety doesn't suit a context of hardship, unlike Al-Tin, where what is meant is perfections. And you find this clearly in the answer to the oath in each surah. Al-Balad: {{90:4|We have certainly created man into hardship}}; the Arabic word is *kabad*, toil and hardship. Al-Tin: {{95:4|We have certainly created man in the best of stature}}, meaning in the most perfect form.\n\nAnd al-Biqa'i mentions that in Surah Al-Balad, those heading for Makkah reach it only with great strain on themselves, and yet this toil only increases their love for it. So the mood of the whole surah is toil, and the mood of Al-Tin is beauty and perfection.\n\nAdvice for the memorizer: ask yourself what the answer to the oath is. If the answer is \"into hardship,\" you're in Surah Al-Balad, and toil doesn't come with the description of safety: *bi-hadha al-balad*, \"by this city.\" And if the answer is \"in the best of stature,\" you're in Al-Tin, and perfection suits *al-balad al-amin*, \"the secure city.\"",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "90:1",
+    "q": "He did not describe it with safety because that does not suit the context of hardship, unlike what is in Al-Tin, for what is meant there is perfections.",
+    "q_ar": "ولم يصفه بالأمن لأنه لا يناسب سياق المشقة بخلاف ما في التين، فإن المراد هناك الكمالات"
+   },
+   {
+    "b": "biqai",
+    "r": "95:3",
+    "q": "*Al-amin*, that is, the one in which whoever settles in it is safe, of humans, birds and wild animals; so by that it became like the trustworthy man whom another trusts with his own life.",
+    "q_ar": "الأمين أي الذي يأمن فيه من حل به من البشر والطير والوحش، فكان بذلك كالرجل الأمين الذي يأتمنه آخر على نفسه"
+   }
+  ]
+ },
+ {
+  "id": "min-qablika-nadhir",
+  "group": "ziyada",
+  "title": "{{34:34|And We did not send into a city any warner}} and {{43:23|We did not send before you any warner into a city}}",
+  "hook": "The affluent in every town deny the warner. In Al-Zukhruf *min qablika* (من قبلك), \"before you,\" was added, and in Saba' it doesn't come.",
+  "verses": [
+   {
+    "ref": "43:23",
+    "quote": "وَكَذَٰلِكَ مَا أَرْسَلْنَا مِنْ قَبْلِكَ فِي قَرْيَةٍ مِنْ نَذِيرٍ إِلَّا قَالَ مُتْرَفُوهَا"
+   },
+   {
+    "ref": "34:34",
+    "quote": "وَمَا أَرْسَلْنَا فِي قَرْيَةٍ مِنْ نَذِيرٍ إِلَّا قَالَ مُتْرَفُوهَا"
+   }
+  ],
+  "da": "أَرْسَلْنَا مِنْ قَبْلِكَ فِي",
+  "db": "أَرْسَلْنَا فِي",
+  "ask": "In Surah Al-Zukhruf: {{43:23|And similarly, We did not send}} ... {{43:23|any warner into a city}}? What comes in the gap?",
+  "body": "*Al-mutrafun*, \"the affluent,\" are those living in comfort and luxury, and in every age they are the first to answer back to the warner. Both ayahs say this. Saba': {{34:34|And We did not send into a city any warner except that its affluent said}}, and Al-Zukhruf: {{43:23|And similarly, We did not send before you any warner into a city}}. Al-Zukhruf added \"before you.\"\n\nAl-Biqa'i ties it to what comes before each ayah. In Al-Zukhruf, the words of Quraysh themselves came first: {{43:22|Rather, they say, \"Indeed, we found our fathers upon a religion, and we are in their footsteps [rightly] guided}}. So the ayah after it came to console the Prophet ﷺ with those before him: don't grieve, the same thing happened with every warner before you. And that's why He said \"before you.\" In Saba', though, no words of Quraysh came before it that would make the consolation specific to those before them, and what is meant is generality, so He dropped \"before you,\" and the ayah became general about all nations.\n\nAnd the ending differs too. Saba' has {{34:34|Indeed we, in that with which you were sent, are disbelievers}}, and Al-Zukhruf has {{43:23|Indeed, we found our fathers upon a religion, and we are, in their footsteps, following}}, repeating the same words of Quraysh in the ayah before it.\n\nAdvice for the memorizer: in Al-Zukhruf the ayah is preceded by the words of Quraysh about their fathers, so the comparison with \"before you\" is natural, and it begins with *wa-kadhalika*, \"And similarly.\" In Saba' the ayah begins with *wa-ma arsalna*, \"And We did not send,\" straight away, without \"similarly\" and without \"before you.\"",
+  "src": [
+   {
+    "b": "biqai",
+    "r": "34:34",
+    "q": "And since what is meant is generality, because the words of Quraysh had not come before so as to make the consolation specific to those before them, He dropped the \"before,\" unlike what is in Surah Al-Zukhruf.",
+    "q_ar": "ولما كان المقصود التعميم، لأنه لم يتقدم قول قريش ليخص التسلية بمن قبلهم، أسقط القبلية بخلاف ما في سورة الزخرف"
+   },
+   {
+    "b": "biqai",
+    "r": "43:23",
+    "q": "And He dropped this \"before\" in Saba' because what is meant there is generality, since no mention of Quraysh had come before so as to single out those before them.",
+    "q_ar": "وأسقط هذه القبلية في سبأ لأن المراد فيها التعميم لأنه لم يتقدم لقريش ذكر حتى يخص من قبلهم"
+   }
+  ]
+ },
+ {
+  "id": "hadhihi-alhayah",
+  "group": "ziyada",
+  "title": "{{6:32|And the worldly life is not}} and {{29:64|And this worldly life is not}}",
+  "hook": "This world is play and diversion: the Qur'an said it twice. In Al-'Ankabut the word *hadhihi* (هذه), \"this,\" was added. Why?",
+  "verses": [
+   {
+    "ref": "29:64",
+    "quote": "وَمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا إِلَّا لَهْوٌ وَلَعِبٌ"
+   },
+   {
+    "ref": "6:32",
+    "quote": "وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا لَعِبٌ وَلَهْوٌ"
+   }
+  ],
+  "da": "وَمَا هَٰذِهِ الْحَيَاةُ",
+  "db": "وَمَا الْحَيَاةُ",
+  "ask": "In Surah Al-'Ankabut: ... {{29:64|worldly life is not but diversion and amusement}}? What comes before \"worldly life\"?",
+  "body": "In Al-An'am: {{6:32|And the worldly life is not but amusement and diversion}}, and in Al-'Ankabut: {{29:64|And this worldly life is not but diversion and amusement}}. Al-'Ankabut added *hadhihi*, \"this,\" and notice too that the order flipped: *la'ib wa-lahw*, \"amusement and diversion,\" in Al-An'am, and *lahw wa-la'ib*, \"diversion and amusement,\" in Al-'Ankabut.\n\nIbn 'Ashur says that *hadhihi* here is a pointing word of belittling and of caring little, like when you say of something worthless: \"this thing.\" And why did it come here only? Because nothing came before the ayah of Al-'Ankabut that belittles this world, so He brought the pointing word to convey the belittling. Al-An'am, though, has enough before it: the disbelievers, when the Hour comes to them, say {{6:31|Oh, [how great is] our regret over what we neglected concerning it}}, so it became clear that their lives had gone to waste.\n\nAl-Razi puts it from another angle. In Al-'Ankabut what comes before it is talk about this world, the rain and the reviving of the earth: {{29:63|and gives life thereby to the earth after its lifelessness}}, so this world is present in front of you, and He pointed to it with \"this.\" In Al-An'am, what comes before it is the scene of the Hereafter and the regret, so this world isn't on their minds at that time, and He didn't point to it.\n\nAdvice for the memorizer: Al-'Ankabut has rain and earth coming to life before it, meaning this world is in front of your eyes, so you point to it: \"this worldly life.\" Al-An'am has the regret of the Day of Resurrection before it, so it comes without pointing.",
+  "src": [
+   {
+    "b": "tanwir",
+    "r": "29:64",
+    "q": "The reason for that is that nothing came before in this ayah that calls for belittling life, so the pointing word was brought to convey its belittlement.",
+    "q_ar": "ووجه ذلك أن هذه الآية لم يتقدم فيها ما يقتضي تحقير الحياة، فجيء باسم الإشارة لإفادة تحقيرها"
+   },
+   {
+    "b": "razi",
+    "r": "29:64",
+    "q": "Because what was mentioned before here is the matter of this world, where the Exalted said: {{29:63|and gives life thereby to the earth after its lifelessness}}, so He said \"this.\"",
+    "q_ar": "لأن المذكور من قبل ههنا أمر الدنيا، حيث قال تعالى: فأحيا به الأرض من بعد موتها فقال هذه"
+   }
+  ]
+ },
+ {
+  "id": "aqbil-wala-takhaf",
+  "group": "ziyada",
+  "title": "{{27:10|O Moses, fear not}} and {{28:31|O Moses, approach and fear not}}",
+  "hook": "The staff began to writhe as if it were a snake, and Moses turned and fled. In Al-Qasas the word *aqbil* (أقبل), \"approach,\" was added.",
+  "verses": [
+   {
+    "ref": "28:31",
+    "quote": "يَا مُوسَىٰ أَقْبِلْ وَلَا تَخَفْ إِنَّكَ مِنَ الْآمِنِينَ"
+   },
+   {
+    "ref": "27:10",
+    "quote": "يَا مُوسَىٰ لَا تَخَفْ إِنِّي لَا يَخَافُ لَدَيَّ الْمُرْسَلُونَ"
+   }
+  ],
+  "da": "يَا مُوسَىٰ أَقْبِلْ وَلَا تَخَفْ",
+  "db": "يَا مُوسَىٰ لَا تَخَفْ",
+  "ask": "In Surah Al-Qasas: what was the call to Moses when he turned away?",
+  "body": "Moses (peace be upon him) threw down his staff, and he saw it \"as if it were a *jann*,\" that is, a small, fast-moving snake, so {{27:10|he turned in flight and did not return}}: he turned his back on it and ran, and didn't look behind him. In Al-Naml the call came to him: {{27:10|O Moses, fear not}}, and in Al-Qasas: {{28:31|O Moses, approach and fear not}}.\n\nIbn 'Ashur says that *aqbil*, \"approach,\" states openly the meaning that is contained in \"fear not\" in Surah Al-Naml. Because when he ran away out of fear, forbidding him to fear pointed to asking him to come back and approach. So the words in Al-Naml are concise, and in Al-Qasas they came in full, a variation in telling the two accounts. And al-Biqa'i explains *aqbil* as: turn around and go forward to it.\n\nLikewise, Al-Qasas added {{28:31|Indeed, you are of the secure}}, and Ibn 'Ashur says it is an emphasis of \"and fear not.\" Al-Naml, though, ended with {{27:10|Indeed, in My presence the messengers do not fear}}.\n\nAdvice for the memorizer: Al-Qasas is the surah that tells the story of Moses in detail from his birth, and things come in detail in it: \"approach\" and \"Indeed, you are of the secure.\" Al-Naml is shorter: \"fear not\" straight away. And watch the ending: Al-Naml has *al-mursalun*, \"the messengers,\" and Al-Qasas has *al-aminin*, \"the secure.\"",
+  "src": [
+   {
+    "b": "tanwir",
+    "r": "28:31",
+    "q": "And the addition of *aqbil*, which is an open statement of the content of His saying \"fear not\" in Surah Al-Naml; because when he turned his back out of fear of the snake, forbidding fear indicated the meaning of asking him to approach.",
+    "q_ar": "وزيادة أقبل وهي تصريح بمضمون قوله لا تخف في سورة النمل؛ لأنه لما أدبر خوفا من الحية كان النهي عن الخوف يدل على معنى طلب إقباله"
+   },
+   {
+    "b": "biqai",
+    "r": "28:31",
+    "q": "So it was said to him: {{28:31|O Moses, approach}}, that is: turn around and go forward to it.",
+    "q_ar": "فقيل له: يا موسى أقبل أي: التفت وتقدم إليها"
+   }
+  ]
+ },
+ {
+  "id": "idha-kiltum",
+  "group": "ziyada",
+  "title": "{{17:35|And give full measure when you measure}}: a time phrase added in Al-Isra'",
+  "hook": "The command to give full measure comes in Al-An'am and in Al-Isra'. In Al-Isra', *idha kiltum* (إذا كلتم), \"when you measure,\" was added.",
+  "verses": [
+   {
+    "ref": "17:35",
+    "quote": "وَأَوْفُوا الْكَيْلَ إِذَا كِلْتُمْ وَزِنُوا بِالْقِسْطَاسِ الْمُسْتَقِيمِ"
+   },
+   {
+    "ref": "6:152",
+    "quote": "وَأَوْفُوا الْكَيْلَ وَالْمِيزَانَ بِالْقِسْطِ"
+   }
+  ],
+  "da": "الْكَيْلَ إِذَا كِلْتُمْ",
+  "db": "الْكَيْلَ وَالْمِيزَانَ",
+  "ask": "In Surah Al-Isra': *wa-awfu*, \"and give full\" ... which wording comes?",
+  "body": "*Kayl*, measuring, is when you measure something out with a measuring vessel, like the *sa'* for dates and wheat. The advice to give full measure comes in Al-An'am and in Al-Isra', and in both places the advice about the orphan's property comes right before it. But the wording differs. Al-An'am: {{6:152|And give full measure and weight in justice}}, and Al-Isra': {{17:35|And give full measure when you measure, and weigh with an even balance}}. The Arabic word there is *al-qistas*, which is the balance, the scale.\n\nIbn 'Ashur says that *idha*, \"when,\" carries the meaning of a condition, so it requires that the command be renewed every time you measure. In other words: every single time, without letting any shortfall slide. And he sees the ayah of Al-Isra' as an address to the Muslims, so it was more worthy of thoroughness in legislating, while the ayah of Al-An'am, in its content, is a pointed reference to the polytheists and their bad laws.\n\nAdvice for the memorizer: Al-Isra' spelled out the advice in detail: measuring on its own, with \"when you measure\" attached, and weighing on its own, {{17:35|and weigh with an even balance}}. Al-An'am put them together in a single phrase, \"full measure and weight in justice,\" and after it {{6:152|We do not charge any soul except [with that within] its capacity}}. So in Al-Isra', think of the seller who measures every day, time after time, and every time remembers \"when you measure.\"",
+  "src": [
+   {
+    "b": "tanwir",
+    "r": "17:35",
+    "q": "And the addition of the time phrase in this ayah, which is {{17:35|when you measure}}, without mention of its counterpart in the ayah of Al-An'am, is because of the meaning of condition in *idha*, so it requires the renewal of what the command contains.",
+    "q_ar": "وزيادة الظرف في هذه الآية وهو إذا كلتم دون ذكر نظيره في آية الأنعام لما في إذا من معنى الشرطية فتقتضي تجدد ما تضمنه الأمر"
+   },
+   {
+    "b": "tanwir",
+    "r": "17:35",
+    "q": "That is because this is an address to the Muslims, unlike the ayah of Al-An'am, for its content is a pointed reference to the polytheists in their bad laws; and it was more worthy here of thoroughness in legislating.",
+    "q_ar": "ذلك أن هذا خطاب للمسلمين بخلاف آية الأنعام فإن مضمونها تعريض بالمشركين في سوء شرائعهم، وكانت هنا أجدر بالمبالغة في التشريع"
+   }
+  ]
+ },
+ {
+  "id": "yaqdiru-lahu",
+  "group": "ziyada",
+  "title": "*Wa-yaqdiru* (ويقدر) in Al-Ra'd, and *wa-yaqdiru lahu* (ويقدر له) in Al-'Ankabut",
+  "hook": "Allah widens provision and narrows it. In Al-'Ankabut the word *lahu* (له), \"for him,\" was added after *wa-yaqdiru*. What does it add?",
+  "verses": [
+   {
+    "ref": "29:62",
+    "quote": "اللَّهُ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ لَهُ"
+   },
+   {
+    "ref": "13:26",
+    "quote": "اللَّهُ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ وَيَقْدِرُ"
+   }
+  ],
+  "da": "وَيَقْدِرُ لَهُ",
+  "db": "وَيَقْدِرُ",
+  "ask": "In Surah Al-'Ankabut: {{29:62|extends provision for whom He wills of His servants}} ...? How does it continue?",
+  "body": "*Yabsutu* means He widens, and *yaqdiru* means He narrows. The sentence repeats a lot in the Qur'an. In Al-'Ankabut it came as *wa-yaqdiru lahu* (ويقدر له), {{29:62|and restricts for him}}, and in Al-Ra'd as *wa-yaqdiru* (ويقدر), {{13:26|and restricts [it]}}, without *lahu*.\n\nIbn 'Ashur says that the addition of *lahu* in Al-'Ankabut, and not in the ayah of Al-Ra'd or the ayah of Al-Qasas, carries a pointed lesson to open the eyes of the believers who were tested in their wealth by the polytheists' attacks on it. It's as if the ayah were saying: this narrowing is for you, not against you, because it brings you reward and the raising of your ranks. And that's why He didn't say *yaqdiru 'alayhi*, \"narrows against him,\" as the meaning of narrowing would usually call for. And the ayahs before it in Al-'Ankabut bear witness to this mood: {{29:60|And how many a creature carries not its [own] provision. Allah provides for it and for you}}, words that reassure the believer who fears for his provision.\n\nAnd there is a second difference: Al-'Ankabut added *min 'ibadihi*, {{29:62|of His servants}}, after \"for whom He wills.\"\n\nAdvice for the memorizer: Al-'Ankabut is the surah of trial and emigration, and the believer in it is squeezed in his wealth, so the ayah reassures him: the narrowing is *lahu*, \"for him.\" And note that *wa-yaqdiru lahu* also came in Saba' in the second place, while most of the other places, like Al-Ra'd, Al-Rum, Al-Zumar and Al-Shura, came with *wa-yaqdiru* only.",
+  "src": [
+   {
+    "b": "tanwir",
+    "r": "29:62",
+    "q": "And the addition of *lahu* after *wa-yaqdiru* in this ayah, unlike the ayah of Surah Al-Ra'd and the ayah of Al-Qasas, is a pointed way of opening the eyes of the believers who were tested in their wealth by the polytheists' attacks on it,",
+    "q_ar": "وزيادة له بعد ويقدر في هذه الآية دون آية سورة الرعد وآية القصص للتعريض بتبصير المؤمنين الذين ابتلوا في أموالهم من اعتداء المشركين عليها"
+   },
+   {
+    "b": "tanwir",
+    "r": "29:62",
+    "q": "that this measuring out of provision is for them, not against them, because of the reward and raising of ranks that it brings them.",
+    "q_ar": "بأن ذلك القدر في الرزق هو لهم لا عليهم؛ لما ينجر لهم منه من الثواب ورفع الدرجات"
+   }
+  ]
+ }
+]

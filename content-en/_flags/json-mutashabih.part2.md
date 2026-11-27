@@ -1,0 +1,1 @@
+- [arabic] 38.body: the extra *lahu* ("for him") in one of the two verses shows in Saheeh ("restricts for him" vs "restricts [it]"); the tokens are kept exact and the difference is named in prose.

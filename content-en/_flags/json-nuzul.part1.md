@@ -1,0 +1,13 @@
+- [arabic] 0.body: *iqra'* means both "read" and "recite"; Saheeh's "Recite" is kept in the token and the story's "I am not a reader" is explained in prose. *'Alaq* glossed against Saheeh's "a clinging substance".
+- [other] 0.body: *Namus* (Waraqah's word for the bearer of revelation) glossed in prose.
+- [arabic] 5.body: Abu Lahab's *tabban* and the reply *tabbat* share a root; Saheeh's "be ruined" hides it, so it is explained in prose.
+- [hadith] 6.body: the narrator's doubt whether the revelation of 96:6 onward is part of Abu Hurayrah's hadith (Sahih Muslim) is kept as in the Arabic.
+- [aqidah] 10.body, 10.src.2.q: the guidance denied in 28:56 is the guidance of *tawfiq*; translated as in the Arabic, *tawfiq* glossed.
+- [other] 11.when, 11.body: the date of the Isra' is disputed; "a year before the Hijrah" is given as the best-known view, as in the Arabic.
+- [attribute] 12.body: 8:30 "But they plan, and Allah plans. And Allah is the best of planners" kept as the Saheeh token, no interpretation added (the Arabic says so explicitly).
+- [ruling] 16.body, 16.h.0.q: the 2:184 token leaves out Saheeh's bracket "[to fast, but with hardship]", because Salamah's report says the ransom was a free choice that was later abrogated.
+- [attribute] 19.body: the 33:9 token leaves out Saheeh's bracket "[of angels]", because the Arabic explicitly stops at the ayah's wording without describing the armies.
+- [term] 20.body: *ifk* is Saheeh's "falsehood" in 24:11; glossed in prose as the slanderous lie.
+- [term] 27.body: *kalalah* glossed in prose against Saheeh's bracket in 4:176.
+- [hadith] 26.body, 26.src.2.q: the report from Ibn 'Umar that Al-Nasr came down at Mina is given with Ibn Rajab's grading "very weak", as in the Arabic.
+- [hadith] 27.body: the 'Umar report on the ayah of riba and the Ibn 'Abbas report on 2:281 are stated to be outside the two Sahihs, as in the Arabic.

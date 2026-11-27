@@ -1,0 +1,1366 @@
+[
+ {
+  "id": "iqra-ghar-hira",
+  "group": "bidaya",
+  "yr": -13,
+  "when": "The start of the prophethood, in the Cave of Hira'",
+  "title": "*Iqra'*, \"Read!\": the first word of the journey",
+  "hook": "A man worships alone in a cave, and suddenly a voice comes to him saying: Read! From here began twenty-three years.",
+  "verses": [
+   {
+    "ref": "96:1-5",
+    "quote": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ الَّذِي عَلَّمَ بِالْقَلَمِ عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ"
+   }
+  ],
+  "body": "Before any ayah, there was a man who loved to be alone with himself. In Sahih al-Bukhari, 'A'ishah (may Allah be pleased with her) tells that the first way revelation began for the Prophet ﷺ was with true dreams in his sleep: he never saw a dream but it came out as clear as the light of dawn. After that he came to love seclusion, so he would go to the Cave of Hira', on a mountain near Makkah, and worship there for nights, and come back to Khadijah (may Allah be pleased with her) to take provisions, and go back again.\n\nWhile he was in the cave, the angel came to him and said: Read! He said: I am not a reader, meaning I don't know how to read. So the angel squeezed him tightly until he was exhausted, then let him go and said: Read! This happened three times, and the third time he said to him: {{96:1|Recite in the name of your Lord who created}}. The Arabic word is *iqra'*, which means both \"read\" and \"recite\"; Saheeh International renders it \"Recite,\" while in the story it answers \"I am not a reader.\" Al-Qurtubi reports that this is the first of the Qur'an to be revealed, according to most of the commentators.\n\nLook at the words themselves. *'Alaq* (Saheeh: \"a clinging substance\") is the moist piece of blood from which, the ayah says, Allah created man. And *al-akram*, \"the most Generous,\" means the One abundant in generosity and giving. And Ibn 'Ashur points out a lovely touch: the Prophet ﷺ said \"I don't know how to read,\" and the answer came that your Lord who taught by the pen will teach you what you did not know, so it is no wonder that you read, even if you never learned to read before.\n\nThe Prophet ﷺ went back home with his heart trembling, and said: *zammiluni*, meaning wrap me up. And when the fear left him, he told Khadijah that he feared for himself. She reassured him and swore that Allah would never disgrace him, and she listed his qualities: he keeps ties with his relatives, carries the burdens of the weak, honors the guest, and helps people in their calamities. And she took him to her cousin Waraqah ibn Nawfal, an old man who had become a Christian and used to write from the Gospel, and he told him that this was the *Namus*, the bearer of revelation whom Allah had sent down to Moses (peace be upon him), and wished he could be alive on the day his people would drive him out.\n\nNot many days passed before Waraqah died, and the revelation paused. The journey that began with the word \"Read\" had its first pause, and that is our next station.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "This surah is the first of the Qur'an to be revealed, according to the view of most of the commentators.",
+    "r": "96:1",
+    "q_ar": "هَذِهِ السُّورَةُ أَوَّلُ مَا نَزَلَ مِنَ الْقُرْآنِ، فِي قَوْلِ مُعْظَمِ الْمُفَسِّرِينَ"
+   },
+   {
+    "b": "tanwir",
+    "q": "There is no wonder in your reading, even if you were not before that acquainted with reading, since knowledge of reading can come by other means.",
+    "r": "96:5",
+    "q_ar": "لا عَجَبَ في أنْ تَقْرَأ وإنْ لَمْ تَكُنْ مِن قَبْلُ عالِمًا بِالقِراءَةِ، إذِ العِلْمُ بِالقِراءَةِ يَحْصُلُ بِوَسائِلَ أُخْرى"
+   },
+   {
+    "b": "muyassar",
+    "q": "It was named Al-'Alaq because of the occurrence of the word *al-'alaq*, which is the moist piece of blood, at its opening.",
+    "r": "96:1",
+    "q_ar": "سميت العلق؛ لوقوع لفظ العلق، وهو القطعة الرطبة من الدم في مطلعها"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 3,
+    "q": "So the angel came to him and said: Read. He said: I am not a reader. He said: So he took me and squeezed me until I was exhausted, then he released me and said: Read.",
+    "k": "Book of the Beginning of Revelation",
+    "q_ar": "فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. قَالَ مَا أَنَا بِقَارِئٍ. قَالَ فَأَخَذَنِي فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ"
+   },
+   {
+    "b": "bukhari",
+    "id": 3,
+    "q": "So Khadijah said: Never! By Allah, Allah will never disgrace you. You keep ties of kinship, you carry the burden of the weak, you earn for the destitute, you honor the guest, and you help against the calamities that come by right.",
+    "k": "Book of the Beginning of Revelation",
+    "q_ar": "فَقَالَتْ خَدِيجَةُ كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ"
+   }
+  ],
+  "flag": "أول ما نزل فيه خلاف: الأكثر على صدر العلق (حديث عائشة في البخاري)، وفي حديث جابر في البخاري إن المدثر أول ما نزل، والجمع في المحطة التالية. ونسبة السنة إلى سالب ١٣ تقريب مشهور للبعثة قبل الهجرة بثلاث عشرة سنة."
+ },
+ {
+  "id": "fatra-muddaththir",
+  "group": "bidaya",
+  "yr": -12.9,
+  "when": "After the pause in revelation, the start of the prophethood",
+  "title": "After the silence: {{74:2|Arise and warn}}",
+  "hook": "Revelation stopped for a while. And when it came back, it came back with a new command: get up from where you are and warn the people.",
+  "verses": [
+   {
+    "ref": "74:1-5",
+    "quote": "يَا أَيُّهَا الْمُدَّثِّرُ قُمْ فَأَنْذِرْ وَرَبَّكَ فَكَبِّرْ وَثِيَابَكَ فَطَهِّرْ وَالرُّجْزَ فَاهْجُرْ"
+   }
+  ],
+  "body": "After the Cave of Hira', revelation stopped for a while. No new ayahs, and the Prophet ﷺ was waiting. How long did this period last? The report in the two Sahihs (al-Bukhari and Muslim) doesn't specify it, so let's stop at what we know.\n\nIn Sahih al-Bukhari, Jabir ibn 'Abd Allah (may Allah be pleased with them both) tells that the Prophet ﷺ spoke about this period. He said that he was walking and heard a voice from the sky, so he raised his eyes, and there was the angel who had come to him at Hira', sitting on a chair between the sky and the earth. He was frightened of him and went back to his family and said: wrap me up. Then came down {{74:1-2|O you who covers himself [with a garment] Arise and warn}} up to {{74:5|And uncleanliness avoid}}. And he says that after that, revelation grew warm and came in succession, meaning it started coming down a lot, one after another.\n\n*Al-muddaththir* is the one wrapped in his garments. And the commands after it are short and decisive: get up from where you lie and warn people of Allah's punishment, glorify your Lord alone, purify your clothes from impurities, and abandon the idols and all acts of shirk (associating partners with Allah). And al-Muyassar, a concise modern tafsir, sums up the aim of this beginning: that Allah honored His Prophet with the message and charged him with carrying the call and conveying it.\n\nNotice the difference between the two stations. At Hira' the command was \"Read,\" knowledge coming down onto his heart. And here it became {{74:2|Arise and warn}}, meaning go out to people and convey it to them.\n\nAnd here a question comes up: Jabir himself used to say that Al-Muddaththir was the first to be revealed, so what do we do with 'A'ishah's hadith about \"Read\"? Ibn Kathir reconciles them: Al-Muddaththir was the first thing revealed after the pause in revelation, and \"Read\" came before it. That way each report has its place, and al-Alusi says the same thing. And now revelation was coming in succession, so another question comes up: why did it come down piece by piece?",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "And the way to reconcile them is that the first thing revealed after the pause in revelation was this surah.",
+    "r": "74:1",
+    "q_ar": "وَوَجْهُ الْجَمْعِ أَنَّ أَوَّلَ شَيْءٍ نَزَلَ بَعْدَ فَتْرَةِ الْوَحْيِ هَذِهِ السُّورَةُ"
+   },
+   {
+    "b": "alusi",
+    "q": "That what Jabir meant by \"first\" is a firstness specific to what came after the pause in revelation, not firstness in an absolute sense.",
+    "r": "74:1",
+    "q_ar": "أنَّ مُرادَ جابِرٍ بِالأوَّلِيَّةِ أوَّلِيَّةٌ مَخْصُوصَةٌ بِما بَعْدَ فَتْرَةِ الوَحْيِ لا أوَّلِيَّةً مُطْلَقَةً"
+   },
+   {
+    "b": "muyassar",
+    "q": "The honoring of the Prophet ﷺ with the message, and charging him with rising to carry the burdens of the call and to undertake the task of conveying.",
+    "r": "74:1",
+    "q_ar": "تكريمُ النبي ﷺ بالرسالة، وتكليفُه بالنهوضِ بأعباء الدعوة والقيامِ بمهمة التبليغ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4,
+    "q": "And there was the angel who had come to me at Hira', sitting on a chair between the sky and the earth. I was terrified of him, so I went back and said: wrap me up. Then Allah the Exalted sent down {{74:1-2|O you who covers himself [with a garment] Arise and warn}} up to His saying {{74:5|And uncleanliness avoid}}. Then revelation grew warm and came in succession.",
+    "k": "Book of the Beginning of Revelation",
+    "q_ar": "فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ، فَرُعِبْتُ مِنْهُ، فَرَجَعْتُ فَقُلْتُ زَمِّلُونِي. فَأَنْزَلَ اللَّهُ تَعَالَى يَا أَيُّهَا الْمُدَّثِّرُ قُمْ فَأَنْذِرْ إِلَى قَوْلِهِ وَالرُّجْزَ فَاهْجُرْ فَحَمِيَ الْوَحْىُ وَتَتَابَعَ"
+   }
+  ],
+  "flag": "مدة فترة الوحي ما تحددها رواية الصحيحين، وفيها أقوال عند أهل السير. والمدخل يذكر الجمع بين حديث جابر وحديث عائشة كما عند ابن كثير والآلوسي. السنة تقريبية."
+ },
+ {
+  "id": "limadha-mufarraq",
+  "group": "bidaya",
+  "yr": -12.8,
+  "when": "As revelation kept coming in Makkah, approximately",
+  "title": "Why didn't the Qur'an come down all at once?",
+  "hook": "Quraysh asked: why doesn't a complete book come down from the first day? And the answer came down in an ayah.",
+  "verses": [
+   {
+    "ref": "25:32",
+    "quote": "وَقَالَ الَّذِينَ كَفَرُوا لَوْلَا نُزِّلَ عَلَيْهِ الْقُرْآنُ جُمْلَةً وَاحِدَةً كَذَٰلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ وَرَتَّلْنَاهُ تَرْتِيلًا"
+   },
+   {
+    "ref": "17:106",
+    "quote": "وَقُرْآنًا فَرَقْنَاهُ لِتَقْرَأَهُ عَلَى النَّاسِ عَلَىٰ مُكْثٍ وَنَزَّلْنَاهُ تَنْزِيلًا"
+   }
+  ],
+  "body": "If revelation was coming in succession, the natural question is: why didn't the Qur'an come down as a complete book from the first day? We are not the first to ask this question. The disbelievers of Quraysh asked it, and the Qur'an itself reports it: {{25:32|And those who disbelieve say, \"Why was the Qur'an not revealed to him all at once?}} In other words, why didn't it come down in one go, as they say the books before it came down, like the Torah and the Gospel, as Ibn Kathir explains.\n\nAnd the answer came in the same ayah: {{25:32|Thus [it is] that We may strengthen thereby your heart}}. Al-Sa'di explains it like this: every time something of the Qur'an came down, the Prophet ﷺ grew in reassurance and firmness, especially when causes of worry arose. Because an ayah that comes down at the very moment of an event has an impact and gives a firmness greater than an ayah that came down long before and that you remember afterwards.\n\nImagine someone in a crisis, and on that very day words reach him that answer exactly what is in his chest. That's different from being given a complete book years earlier and told to search through it.\n\nAnd {{25:32|And We have spaced it distinctly}}, *rattalnahu tartilan*: al-Sa'di says it means We made it come gradually and took you through it step by step. And in Surah Al-Isra': {{17:106|And [it is] a Qur'an which We have separated [by intervals] that you might recite it to the people over a prolonged period}}. *'Ala mukth*, \"over a prolonged period,\" means with deliberateness and without haste: We sent it down in separate parts, one thing after another, according to events and circumstances, as al-Muyassar says.\n\nAnd Ibn Kathir sums up the picture: the Qur'an came down *munajjam*, that is, in installments, over twenty-three years, according to the events, the happenings and the rulings people needed. And this is exactly what we'll follow on this journey: every station is an event, and every event has ayahs with it. And among the first of these events in Makkah: a few nights when the Prophet ﷺ did not stand in night prayer, and a wounding remark from a woman.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "So Allah answered them about that: that it was only sent down in installments over twenty-three years, according to the events and happenings.",
+    "r": "25:32",
+    "q_ar": "فَأَجَابَهُمُ اللَّهُ عَنْ ذَلِكَ بِأَنَّهُ إِنَّمَا أُنْزِلَ مُنَجَّمًا فِي ثَلَاثٍ وَعِشْرِينَ سَنَةً بِحَسَبِ الْوَقَائِعِ وَالْحَوَادِثِ"
+   },
+   {
+    "b": "saadi",
+    "q": "Because every time something of the Qur'an came down to him, he increased in reassurance and firmness, especially when causes of worry arose.",
+    "r": "25:32",
+    "q_ar": "لأنه كلما نزل عليه شيء من القرآن ازداد طمأنينة وثباتا وخصوصا عند ورود أسباب القلق"
+   },
+   {
+    "b": "muyassar",
+    "q": "{{17:106|that you might recite it to the people}} with deliberateness and without haste, and We sent it down in separate parts, one thing after another, according to the events and what the circumstances required.",
+    "r": "17:106",
+    "q_ar": "لتقرأه على الناس في تؤدة وتمهُّل، ونَزَّلْناه مفرَّقًا، شيئًا بعد شيء، على حسب الحوادث ومقتضيات الأحوال"
+   }
+  ],
+  "flag": "اعتراض قريش في سورة الفرقان المكية وما فيه تاريخ محدد له؛ وضعناه هنا لأنه يشرح فكرة التتابع اللي ذكرها حديث جابر."
+ },
+ {
+  "id": "wad-duha",
+  "group": "makka",
+  "yr": -12.5,
+  "when": "The early years in Makkah, approximately",
+  "title": "{{93:3|Your Lord has not taken leave of you}}",
+  "hook": "For two or three nights the Prophet didn't stand in night prayer, and a woman said: your companion has left you. So a whole surah came down in reply.",
+  "verses": [
+   {
+    "ref": "93:1-3",
+    "quote": "وَالضُّحَىٰ وَاللَّيْلِ إِذَا سَجَىٰ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ"
+   }
+  ],
+  "body": "Once the Prophet ﷺ was unwell, that is, he fell ill, so he didn't stand in night prayer for two or three nights. In Sahih al-Bukhari, Jundub ibn Sufyan (may Allah be pleased with him) tells that a woman came to him and said something wounding: that she hoped his devil had left him, because she hadn't seen it come near him for two or three nights. So there came down: {{93:1-3|By the morning brightness And [by] the night when it covers with darkness Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]}}.\n\nLook at the words. *Al-duha*, \"the morning brightness,\" is the time when the sun's light bursts out. *Saja*, said of the night, means it stretched out and its darkness grew long, like someone covering himself completely with a blanket. *Wadda'aka*, \"taken leave of you,\" comes from *tawdi'*, saying farewell, the greeting of someone who is about to travel and part. And *qala* means hated. So the meaning is: your Lord has not left you and has not hated you.\n\nIbn 'Ashur says the oath came as emphasis, replying to the polytheists' claim that revelation had stopped, when they saw that he hadn't stood at night with the Qur'an for a few nights. As for the Prophet ﷺ himself, he never had doubts about anything Allah told him. And he has another subtle point: the morning brightness is the time light rises, so it hints at the coming down of revelation and guidance, and the night is the time of his standing in prayer with the Qur'an, the time they used to hear him from their houses.\n\nNotice how the surah came down replying to a sentence said in those very days. The reply wasn't delayed for years. And this is the idea we saw at the station before: the Qur'an comes down with the event and makes the heart firm right at its time.\n\nAnd now we'll go out from the house to the open square. The call was still a secret among a few, and the time had come to make it public.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "The oath is to emphasize the statement, in reply to the polytheists' claim that revelation had stopped coming to the Prophet ﷺ when they saw that he had not stood at night with the Qur'an for a few nights.",
+    "r": "93:1",
+    "q_ar": "القَسَمُ لِتَأْكِيدِ الخَبَرِ رَدًّا عَلى زَعْمِ المُشْرِكِينَ أنَّ الوَحْيَ انْقَطَعَ عَنِ النَّبِيءِ ﷺ حِينَ رَأوْهُ لَمْ يَقُمِ اللَّيْلَ بِالقُرْآنِ بِضْعَ لَيالٍ"
+   },
+   {
+    "b": "muyassar",
+    "q": "Your Lord has not left you, O Prophet, and has not hated you, by the delay of revelation to you.",
+    "r": "93:1",
+    "q_ar": "ما تركك -أيها النبي- ربك، وما أبغضك بإبطاء الوحي عنك"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4744,
+    "q": "The Messenger of Allah ﷺ fell ill and did not stand in prayer for two or three nights. Then a woman came and said: O Muhammad, I hope that your devil has left you.",
+    "k": "Book of Tafsir",
+    "q_ar": "اشْتَكَى رَسُولُ اللَّهِ صلى الله عليه وسلم فَلَمْ يَقُمْ لَيْلَتَيْنِ أَوْ ثَلاَثًا، فَجَاءَتِ امْرَأَةٌ فَقَالَتْ يَا مُحَمَّدُ إِنِّي لأَرْجُو أَنْ يَكُونَ شَيْطَانُكَ قَدْ تَرَكَكَ"
+   }
+  ],
+  "flag": "الحديث ما يحدد وقت القصة؛ وضعناها في أوائل مكة لأن السورة من أوائل المكي في ترتيب النزول الاجتهادي. التاريخ تقريبي."
+ },
+ {
+  "id": "al-jahr-as-safa",
+  "group": "makka",
+  "yr": -9.6,
+  "when": "The fourth or fifth year of the prophethood, approximately",
+  "title": "From secrecy to al-Safa",
+  "hook": "For years the call was a secret, in a house near al-Safa. Then came down \"declare it,\" and the Prophet climbed the hill and called out to Quraysh.",
+  "verses": [
+   {
+    "ref": "15:94",
+    "quote": "فَاصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ"
+   },
+   {
+    "ref": "26:214",
+    "quote": "وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ"
+   }
+  ],
+  "body": "In the first years of the call, Islam was a secret. Ibn 'Ashur reports that the Prophet ﷺ and his Companions went into the house of al-Arqam near al-Safa and began to hold the prayer there, and they continued like that for three years or more, until this came down: {{15:94|Then declare what you are commanded and turn away from the polytheists}}. And he mentions that it came down in the fourth or fifth year of the prophethood. *Isda'*, \"declare,\" means proclaim openly the call that Allah has commanded you with, and pay no attention to the polytheists. From that day on he stopped hiding and went public.\n\nAnd a specific command came down: {{26:214|And warn, [O Muhammad], your closest kindred}}, meaning warn the closest of your people, then the next closest. In Sahih al-Bukhari, Ibn 'Abbas (may Allah be pleased with them both) tells that when it came down, the Prophet ﷺ climbed al-Safa and began calling out to the clans of Quraysh by their names until they gathered, and whoever couldn't come out sent someone to see what was going on.\n\nAnd in the report of Abu Hurayrah (may Allah be pleased with him) in al-Bukhari, he called out to Quraysh, to Banu 'Abd Manaf, to his uncle al-'Abbas, to his aunt Safiyyah, and to his daughter Fatimah (may Allah be pleased with her), and he told each of them that he could not avail them anything against Allah.\n\nWhy the closest kindred in particular? Ibn 'Ashur says it's because they were the most deserving of people to accept his advice and strengthen his side, and so that they would not think their kinship with him would save them from the threatened punishment. And that's why, when the ayah came down, he called all his relatives, the believers among them and the disbelievers.\n\nImagine the scene: a small hill in the heart of Makkah, and people gathered waiting for the news. And what was the reply of his uncle Abu Lahab? That is the next station.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "So they used to hold the prayer in it, and they continued like that for three years or more; then the saying of the Exalted came down: {{15:94|Then declare what you are commanded}}.",
+    "r": "15:94",
+    "q_ar": "فَكانُوا يُقِيمُونَ الصَّلاةَ بِها واسْتَمَرُّوا كَذَلِكَ ثَلاثَ سِنِينَ أوْ تَزِيدُ، فَنَزَلَ قَوْلُهُ تَعالى ﴿فاصْدَعْ بِما تُؤْمَرُ﴾"
+   },
+   {
+    "b": "tanwir",
+    "q": "And for that reason the Prophet ﷺ, when this ayah came down, called his relatives, believers and disbelievers.",
+    "r": "26:214",
+    "q_ar": "ولِذَلِكَ دَعا النَّبِيءُ ﷺ عِنْدَ نُزُولِ هَذِهِ الآيَةِ قَرابَتَهُ مُؤْمِنِينَ وكافِرِينَ"
+   },
+   {
+    "b": "muyassar",
+    "q": "So proclaim openly the call of truth that Allah has commanded you with, and pay no attention to the polytheists.",
+    "r": "15:94",
+    "q_ar": "فاجهر بدعوة الحق التي أمرك الله بها، ولا تبال بالمشركين"
+   },
+   {
+    "b": "tanwir",
+    "q": "This ayah came down in the fourth or fifth year of the prophethood.",
+    "r": "15:94",
+    "q_ar": "نَزَلَتْ هَذِهِ الآيَةُ في السَّنَةِ الرّابِعَةِ أوِ الخامِسَةِ مِنَ البَعْثَةِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4564,
+    "q": "When {{26:214|And warn your closest kindred}} came down, the Prophet ﷺ climbed al-Safa and began calling out: \"O Banu Fihr! O Banu 'Adi!\", to the clans of Quraysh, until they gathered.",
+    "k": "Book of Tafsir",
+    "q_ar": "لَمَّا نَزَلَتْ وَأَنْذِرْ عَشِيرَتَكَ الأَقْرَبِينَ صَعِدَ النَّبِيُّ صلى الله عليه وسلم عَلَى الصَّفَا فَجَعَلَ يُنَادِي يَا بَنِي فِهْرٍ، يَا بَنِي عَدِيٍّ لِبُطُونِ قُرَيْشٍ حَتَّى اجْتَمَعُوا"
+   },
+   {
+    "b": "bukhari",
+    "id": 4565,
+    "q": "O people of Quraysh (or a word like it), buy yourselves! I cannot avail you anything against Allah.",
+    "k": "Book of Tafsir",
+    "q_ar": "يَا مَعْشَرَ قُرَيْشٍ ـ أَوْ كَلِمَةً نَحْوَهَا ـ اشْتَرُوا أَنْفُسَكُمْ، لاَ أُغْنِي عَنْكُمْ مِنَ اللَّهِ شَيْئًا"
+   }
+  ],
+  "flag": "مدة الدعوة السرية وسنة الجهر: ابن عاشور يذكر أن آية الحجر نزلت في الرابعة أو الخامسة من البعثة، وينقل من أخبار السيرة أن الاختفاء في دار الأرقم دام ثلاث سنين أو تزيد؛ تأكد من التاريخ. وابن عاشور في سورة المسد ينبه أن سورة الشعراء متأخرة النزول عن المسد، ويوجه حديث الصفا بأن آية تشبه آية الشعراء نزلت قبل ذلك، فترتيب الآيتين هنا تقريبي."
+ },
+ {
+  "id": "tabbat-abi-lahab",
+  "group": "makka",
+  "yr": -9.5,
+  "when": "The very day of al-Safa, approximately",
+  "title": "{{111:1|May the hands of Abu Lahab be ruined}}",
+  "hook": "The uncle who should have been his first support stood up and said: *tabban laka*, \"may you perish!\" And the reply came down with the very same word.",
+  "verses": [
+   {
+    "ref": "111:1-2",
+    "quote": "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ مَا أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ"
+   },
+   {
+    "ref": "111:5",
+    "quote": "فِي جِيدِهَا حَبْلٌ مِنْ مَسَدٍ"
+   }
+  ],
+  "body": "On al-Safa, after Quraysh had gathered, the Prophet ﷺ asked them: if I told you that horsemen were about to come out from the foot of this mountain to raid you, would you believe me? They said: we have never known you to lie. He said: then I am a warner to you ahead of a severe punishment. At this, his uncle Abu Lahab said: *tabban laka*, \"may you perish! Is this all you gathered us for?\" And he got up. The story is in Sahih al-Bukhari, from the report of Ibn 'Abbas (may Allah be pleased with them both).\n\nSo there came down: {{111:1|May the hands of Abu Lahab be ruined, and ruined is he}}. *Tabbat* means lost and perished. And notice the word: Abu Lahab cursed with the word *tabban*, so the reply from Allah came with the same word, *tabbat*, from the same root (Saheeh renders it \"be ruined\"). Ibn 'Ashur says that Allah defended His Prophet with the very wording with which Abu Lahab had cursed him, a fitting recompense, that is, matching his deed.\n\nAnd the surah went on: his wealth and what he earned did not benefit him, and it mentioned his wife along with him, and its end is {{111:5|Around her neck is a rope of [twisted] fiber}}. *Al-jid* is the neck, and *al-masad* is a rope twisted from palm fiber, and from it the surah takes its name (Al-Masad).\n\nAnd there's something here that makes you stop. The surah came down while Abu Lahab was alive, and he lived for years after it, and al-Biqa'i mentions that he died a disbeliever in the second year after the Hijrah (the emigration to Madinah), after the battle of Badr. And Ibn Kathir points out that Allah foretold misery and no faith for him and his wife, and indeed not one of them believed, neither outwardly nor inwardly, neither in secret nor in public. In other words, he didn't even say it with his tongue in front of people. And Ibn Kathir counts this among the strongest proofs of prophethood.\n\nAnd the harm didn't stop at words. At the next station, a man tried to stop the Prophet ﷺ from the prayer itself.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "The words are a curse and a rebuke of Abu Lahab, with which Allah defended His Prophet, using the like of the wording with which Abu Lahab had cursed Muhammad ﷺ, as a fitting recompense.",
+    "r": "111:1",
+    "q_ar": "والكَلامُ دُعاءٌ وتَقْرِيعٌ لِأبِي لَهَبٍ دافَعَ اللَّهُ بِهِ عَنْ نَبِيئِهِ بِمِثالِ اللَّفْظِ الَّذِي شَتَمَ بِهِ أبُو لَهَبٍ مُحَمَّدًا ﷺ جَزاءً وِفاقًا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "So He foretold misery and no faith for both of them; He did not ordain for them that they would believe, not one of them, neither outwardly nor inwardly, neither in secret nor openly.",
+    "r": "111:5",
+    "q_ar": "فَأَخْبَرَ عَنْهُمَا بِالشَّقَاءِ وَعَدَمِ الْإِيمَانِ، لَمْ يُقَيِّضْ لَهُمَا أَنْ يُؤْمِنَا، وَلَا وَاحِدَ مِنْهُمَا لَا ظَاهِرًا وَلَا بَاطِنًا، لَا مُسِرًّا وَلَا مُعْلِنًا"
+   },
+   {
+    "b": "biqai",
+    "q": "Even though Allah had fulfilled this report by his dying a disbeliever in the second year of the Hijrah, after the battle of Badr.",
+    "r": "111:3",
+    "q_ar": "وإنَّ كانَ اللَّهُ قَدْ حَقَّقَ هَذا الخَبَرَ بِمَوْتِهِ كافِرًا في الثّانِيَةِ مِنَ الهِجْرَةِ عَقِبَ غَزْوَةَ بَدْرٍ"
+   },
+   {
+    "b": "muyassar",
+    "q": "The hands of Abu Lahab have lost, and he has become wretched through his harming the Messenger of Allah, Muhammad ﷺ; and the loss of Abu Lahab came true.",
+    "r": "111:1",
+    "q_ar": "خسرت يدا أبي لهب وشقي بإيذائه رسول الله محمدًا ﷺ، وقد تحقق خسران أبي لهب"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4765,
+    "q": "Abu Lahab said: May you perish! Is this all you gathered us for? Then he got up. So there came down: {{111:1|May the hands of Abu Lahab be ruined, and ruined is he}}.",
+    "k": "Book of Tafsir",
+    "q_ar": "قَالَ أَبُو لَهَبٍ تَبًّا لَكَ مَا جَمَعْتَنَا إِلاَّ لِهَذَا ثُمَّ قَامَ فَنَزَلَتْ تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ"
+   }
+  ],
+  "flag": "تاريخ يوم الصفا تقريبي (بعد سنين الدعوة السرية)، والربط بين يوم الصفا ونزول السورة من حديث ابن عباس في البخاري. وفي ترتيب نزول آية الشعراء مع سورة المسد كلام لابن عاشور (انظر محطة الصفا)."
+ },
+ {
+  "id": "abu-jahl-alaq",
+  "group": "makka",
+  "yr": -9.3,
+  "when": "The years of the open call in Makkah, approximately",
+  "title": "{{96:19|No! Do not obey him}}: the rest of Surah Al-'Alaq",
+  "hook": "A man swore he would tread on the Prophet's neck while he was prostrating. He got close to him, and went back walking on his heels.",
+  "verses": [
+   {
+    "ref": "96:9-10",
+    "quote": "أَرَأَيْتَ الَّذِي يَنْهَىٰ عَبْدًا إِذَا صَلَّىٰ"
+   },
+   {
+    "ref": "96:15",
+    "quote": "كَلَّا لَئِنْ لَمْ يَنْتَهِ لَنَسْفَعًا بِالنَّاصِيَةِ"
+   },
+   {
+    "ref": "96:19",
+    "quote": "كَلَّا لَا تُطِعْهُ وَاسْجُدْ وَاقْتَرِبْ"
+   }
+  ],
+  "body": "Remember the first five ayahs that came down in the cave? The surah itself didn't stop there. Al-Alusi reports that the opening of Al-'Alaq came down at Hira', and its end came down after that, after as long a time as Allah willed. And this end came during an incident that took place at the Ka'bah.\n\nIn Sahih Muslim, from Abu Hurayrah (may Allah be pleased with him), Abu Jahl asked Quraysh: does Muhammad prostrate and put his face in the dust in front of you? They said yes. So he swore by al-Lat and al-'Uzza that if he saw him doing it, he would tread on his neck. And indeed he came while the Prophet ﷺ was praying, and suddenly they saw him going backwards on his heels and shielding himself with his hands. They asked him what was wrong, and he said that between him and him there was a trench of fire, and terror, and wings.\n\nAnd in the same report: so Allah sent down {{96:6|No! [But] indeed, man transgresses}} to the end of the surah. The narrator himself says they don't know whether this part is from the hadith of Abu Hurayrah or something that reached him, so let's be faithful on this point.\n\nRead the ayahs while picturing the scene. {{96:9-10|Have you seen the one who forbids A servant when he prays}}, and al-Muyassar says plainly that the one forbidding is Abu Jahl and the servant is Muhammad ﷺ. Then comes the threat: {{96:15|We will surely drag him by the forelock}}, and al-Muyassar explains it as Allah seizing him by the front of his head, a violent seizing. And notice that the man who threatened about dust and necks got a reply about his *nasiyah*, his forelock, meaning the front of his head.\n\nAnd the last word in the surah is a command: {{96:19|No! Do not obey him. But prostrate and draw near [to Allah]}}. In other words, don't listen to what he says, and carry on with your prostration. The very prostration he tried to stop.\n\nAnd about prostration in particular, our next station has a strange scene: a surah that, on the day the Prophet ﷺ recited it, everyone prostrated with him, even the polytheists.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "The first of it to come down was its opening, up to {{96:5|that which he knew not}}, in the Cave of Hira'; then its end came down after that, after as long as Allah the Exalted willed.",
+    "r": "96:1",
+    "q_ar": "أوَّلُ ما نَزَلَ صَدْرُها إلى ما لَمْ يَعْلَمْ في غارِ حِراءَ ثُمَّ نَزَلَ آخِرُها بَعْدَ ذَلِكَ بِما شاءَ اللَّهُ تَعالى"
+   },
+   {
+    "b": "muyassar",
+    "q": "Have you seen anything more amazing than the transgression of this man, and he is Abu Jahl, {{96:9-10|who forbids A servant}} of Ours when he prays to his Lord?",
+    "r": "96:9",
+    "q_ar": "أرأيت أعجب مِن طغيان هذا الرجل، وهو أبو جهل، الذي ينهى عبدًا لنا إذا صلّى لربه"
+   },
+   {
+    "b": "muyassar",
+    "q": "If this one does not turn back from his hostility and his harm, We will surely seize him by the front of his head, a violent seizing.",
+    "r": "96:15",
+    "q_ar": "لئن لم يرجع هذا عن شقاقه وأذاه لنأخذنَّ بمقدَّم رأسه أخذًا عنيفًا"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 6891,
+    "q": "So he came to the Messenger of Allah ﷺ while he was praying, intending to tread on his neck. He said: and nothing took them by surprise except that he was retreating on his heels and shielding himself with his hands.",
+    "k": "Book of the Description of the Resurrection, Paradise and the Fire",
+    "q_ar": "فَأَتَى رَسُولَ اللَّهِ صلى الله عليه وسلم وَهُوَ يُصَلِّي زَعَمَ لِيَطَأَ عَلَى رَقَبَتِهِ قَالَ فَمَا فَجِئَهُمْ مِنْهُ إِلاَّ وَهُوَ يَنْكِصُ عَلَى عَقِبَيْهِ وَيَتَّقِي بِيَدَيْهِ"
+   }
+  ],
+  "flag": "في رواية مسلم نفسها يقول الراوي إنهم لا يدرون هل ذكر نزول الآيات من حديث أبي هريرة أو شيء بلغه. والسنة تقريبية، الثابت فقط إنها في مكة بعد الجهر بالدعوة."
+ },
+ {
+  "id": "sujud-an-najm",
+  "group": "makka",
+  "yr": -8.5,
+  "when": "Makkah, after the call became public, approximately",
+  "title": "Surah Al-Najm: the day everyone prostrated",
+  "hook": "The Prophet recited a surah in front of people in Makkah, and when he reached its end he prostrated. And everyone who was with him prostrated, except one man.",
+  "verses": [
+   {
+    "ref": "53:59-60",
+    "quote": "أَفَمِنْ هَٰذَا الْحَدِيثِ تَعْجَبُونَ وَتَضْحَكُونَ وَلَا تَبْكُونَ"
+   },
+   {
+    "ref": "53:62",
+    "quote": "فَاسْجُدُوا لِلَّهِ وَاعْبُدُوا"
+   }
+  ],
+  "body": "At the station before, Abu Jahl tried to stop the prostration. Here the scene is the complete opposite.\n\nIn Sahih al-Bukhari, 'Abd Allah ibn Mas'ud (may Allah be pleased with him) says that the first surah revealed with a prostration in it was Surah Al-Najm (The Star). The Messenger of Allah ﷺ recited it and prostrated, and everyone behind him prostrated, except one man who took a handful of dust and prostrated on it. Ibn Mas'ud says: and I saw him afterwards killed as a disbeliever, and he was Umayyah ibn Khalaf.\n\nAnd in another report in al-Bukhari, from Ibn 'Abbas (may Allah be pleased with them both), the Prophet ﷺ prostrated at Al-Najm, and the Muslims and the polytheists prostrated with him, and the jinn and mankind. Imagine the scene: people who were fighting the call found themselves prostrating.\n\nWhat exactly did he recite? The end of the surah runs like this: {{53:59-60|Then at this statement do you wonder And you laugh and do not weep}}, then {{53:62|So prostrate to Allah and worship [Him]}}. Ibn 'Ashur says that the consistency of the pronouns requires that the address in \"So prostrate\" is directed at the polytheists themselves, and he mentions that the authentic reports establish that the Prophet ﷺ prostrated at this ayah. And al-Muyassar explains the command: prostrate to Allah and make your worship purely for Him alone.\n\nThe prostration here wasn't just a movement. And Surah Al-Najm, as Ibn Mas'ud says, was the first surah revealed with a prostration in it, and the surah itself is what commanded it at its end.\n\nBut the prostration didn't change the hearts of Quraysh. Al-Qurtubi mentions that news of it reached the Companions who had emigrated to Abyssinia, so some of them came back thinking the people of Makkah had become Muslim, and the harm against them grew worse. So let's go back to the story of this first emigration.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And what the consistency of the pronouns requires is that the address in His saying {{53:62|So prostrate to Allah and worship [Him]}} is directed to the polytheists.",
+    "r": "53:62",
+    "q_ar": "ومُقْتَضى تَناسُقِ الضَّمائِرِ أنَّ الخِطابَ في قَوْلِهِ ﴿فاسْجُدُوا لِلَّهِ واعْبُدُوا﴾ مُوَجَّهٌ إلى المُشْرِكِينَ"
+   },
+   {
+    "b": "tanwir",
+    "q": "It has been established in the authentic reports that the Prophet ﷺ recited Al-Najm and prostrated in it.",
+    "r": "53:62",
+    "q_ar": "وقَدْ ثَبَتَ في الأخْبارِ الصَّحِيحَةِ أنَّ النَّبِيءَ ﷺ قَرَأ النَّجْمَ فَسَجَدَ فِيها"
+   },
+   {
+    "b": "muyassar",
+    "q": "So prostrate to Allah and make the worship purely for Him alone, and submit your affairs to Him.",
+    "r": "53:62",
+    "q_ar": "فاسجدوا لله وأخلصوا العبادة له وحده، وسلِّموا له أموركم"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4656,
+    "q": "The first surah revealed in which there is a prostration is Al-Najm. He said: so the Messenger of Allah ﷺ prostrated, and those behind him prostrated.",
+    "k": "Book of Tafsir",
+    "q_ar": "أَوَّلُ سُورَةٍ أُنْزِلَتْ فِيهَا سَجْدَةٌ وَالنَّجْمِ قَالَ فَسَجَدَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَسَجَدَ مَنْ خَلْفَهُ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4655,
+    "q": "The Prophet ﷺ prostrated at Al-Najm, and the Muslims, the polytheists, the jinn and mankind prostrated with him.",
+    "k": "Book of Tafsir",
+    "q_ar": "سَجَدَ النَّبِيُّ صلى الله عليه وسلم بِالنَّجْمِ وَسَجَدَ مَعَهُ الْمُسْلِمُونَ وَالْمُشْرِكُونَ وَالْجِنُّ وَالإِنْسُ"
+   }
+  ],
+  "flag": "سنة هذه السجدة غير محددة في الصحيح، ولا يعرف من مصادرنا هل كانت قبل الهجرة إلى الحبشة أو بعدها، فوضعها هنا تقريبي. وتجنبنا عمدًا ذكر قصة الغرانيق المتداولة في سبب سجود المشركين لأنها لا تثبت."
+ },
+ {
+  "id": "hijrat-al-habasha",
+  "group": "makka",
+  "yr": -8,
+  "when": "Makkah, the time of the emigration to Abyssinia, approximately",
+  "title": "{{39:10|and the earth of Allah is spacious}}: the first departure",
+  "hook": "He didn't tell them \"leave.\" He told them that Allah's earth is spacious, and they understood the hint.",
+  "verses": [
+   {
+    "ref": "39:10",
+    "quote": "قُلْ يَا عِبَادِ الَّذِينَ آمَنُوا اتَّقُوا رَبَّكُمْ لِلَّذِينَ أَحْسَنُوا فِي هَٰذِهِ الدُّنْيَا حَسَنَةٌ وَأَرْضُ اللَّهِ وَاسِعَةٌ إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ"
+   },
+   {
+    "ref": "16:41",
+    "quote": "وَالَّذِينَ هَاجَرُوا فِي اللَّهِ مِنْ بَعْدِ مَا ظُلِمُوا لَنُبَوِّئَنَّهُمْ فِي الدُّنْيَا حَسَنَةً وَلَأَجْرُ الْآخِرَةِ أَكْبَرُ لَوْ كَانُوا يَعْلَمُونَ"
+   }
+  ],
+  "body": "After years of harm, the weak Muslims in Makkah were being tortured, and they had no one to protect them. Here ayahs came down with a gentle hint in them.\n\nIn Surah Al-Zumar: {{39:10|and the earth of Allah is spacious. Indeed, the patient will be given their reward without account}}. Ibn 'Ashur says that what is meant is a hint at the emigration to Abyssinia. And he explains why it came as an indirect expression and not as an explicit command: because leaving one's homeland brings sorrow, so the hint came to them gently and comfortingly, instead of them being told \"leave.\" Look at the mercy in the very way it is said.\n\nAnd in Surah Al-Nahl: {{16:41|And those who emigrated for [the cause of] Allah after they had been wronged - We will surely settle them in this world in a good place}}. Abu Hayyan says they are those who emigrated to the land of Abyssinia, that this is the view of the majority and it is the correct one about the occasion of the ayah, because the emigration to Madinah only happened after the ayah came down. And al-Qurtubi describes the whole path: the polytheists wronged them in Makkah and drove them out, until a group of them went to Abyssinia, then Allah settled them in the abode of emigration (Madinah).\n\nAnd the promise was clear: {{16:41|We will surely settle them in this world in a good place}}, and al-Muyassar says: We will surely house them in this world in a good abode. And this promise wasn't fulfilled in Abyssinia alone; it was fulfilled completely when Madinah became their home.\n\nAnd now, with the Muslims scattered between Makkah and Abyssinia, the polytheists began asking the Prophet ﷺ for a sign they could see with their own eyes. And a sign came to them in the sky.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the subtle point of the indirect expression here is to cast the hint to them with gentleness and comfort, rather than an explicit command, because of the sorrow there is in leaving one's homeland.",
+    "r": "39:10",
+    "q_ar": "ونُكْتَةُ الكِنايَةِ هُنا إلْقاءُ الإشارَةِ إلَيْهِمْ بِلُطْفٍ وتَأْنِيسٍ دُونَ صَرِيحِ الأمْرِ لِما في مُفارَقَةِ الأوْطانِ مِنَ الغَمِّ"
+   },
+   {
+    "b": "bahr",
+    "q": "They are the ones who emigrated to the land of Abyssinia; this is the view of the majority, and it is the correct one about the occasion of the ayah, because the emigration to Madinah only took place after the time the ayah came down.",
+    "r": "16:41",
+    "q_ar": "وهُمُ الَّذِينَ هاجَرُوا إلى أرْضِ الحَبَشَةِ، هَذا قَوْلُ الجُمْهُورِ وهو الصَّحِيحُ في سَبَبِ الآيَةِ، لِأنَّ هِجْرَةَ المَدِينَةِ ما كانَتْ إلّا بَعْدَ وقْتِ نُزُولِ الآيَةِ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The polytheists wronged them in Makkah and drove them out, until a group of them went to Abyssinia; then Allah the Exalted settled them in the abode of emigration.",
+    "r": "16:41",
+    "q_ar": "ظَلَمَهُمُ الْمُشْرِكُونَ بِمَكَّةَ وَأَخْرَجُوهُمْ حَتَّى لَحِقَ طَائِفَةٌ مِنْهُمْ بِالْحَبَشَةِ، ثُمَّ بَوَّأَهُمُ اللَّهُ تَعَالَى دَارَ الْهِجْرَةِ"
+   },
+   {
+    "b": "muyassar",
+    "q": "We will surely house them in this world in a good abode, {{16:41|but the reward of the Hereafter is greater}}.",
+    "r": "16:41",
+    "q_ar": "لنسكننهم في الدنيا دارًا حسنة، ولأَجر الآخرة أكبر"
+   }
+  ],
+  "flag": "سنة الهجرة إلى الحبشة يذكرها ابن عاشور بأنها سنة خمس قبل الهجرة إلى المدينة، والمشهور عند أهل السير أنها في السنة الخامسة من البعثة؛ والرقم هنا تقريب. وربط آية الزمر بالحبشة إشارة من المفسر وليست رواية سبب نزول."
+ },
+ {
+  "id": "inshiqaq-al-qamar",
+  "group": "makka",
+  "yr": -5,
+  "when": "Makkah, about five years before the Hijrah, approximately",
+  "title": "{{54:1|and the moon has split [in two]}}",
+  "hook": "They asked for a sign, and they saw the moon in two parts: one part above the mountain and one part below it. And they said: magic.",
+  "verses": [
+   {
+    "ref": "54:1-2",
+    "quote": "اقْتَرَبَتِ السَّاعَةُ وَانْشَقَّ الْقَمَرُ وَإِنْ يَرَوْا آيَةً يُعْرِضُوا وَيَقُولُوا سِحْرٌ مُسْتَمِرٌّ"
+   }
+  ],
+  "body": "The people of Makkah weren't satisfied with the Qur'an. They said: show us a sign. And the answer came in the sky itself.\n\nIn Sahih al-Bukhari, from Anas (may Allah be pleased with him), the people of Makkah asked the Prophet ﷺ to show them a sign, so he showed them the splitting of the moon. And in the report of 'Abd Allah ibn Mas'ud (may Allah be pleased with him) in al-Bukhari, the moon split in the time of the Messenger of Allah ﷺ into two parts, one part above the mountain and one part below it, and he said to them: bear witness.\n\nAnd about this came down: {{54:1-2|The Hour has come near, and the moon has split [in two] And if they see a miracle, they turn away and say, \"Passing magic}}. Look how the second ayah describes their reaction before the story is even over: they see the sign and turn away. And al-Muyassar explains their words: this is false magic, passing, vanishing, with no lasting to it.\n\nAl-Alusi fixes the time as being in the days of the Messenger of Allah ﷺ, about five years before the Hijrah. And Ibn 'Ashur mentions that the event was reported by a number of Companions, and that they spoke of it only out of certainty.\n\nHere you see a pattern that will repeat on this journey: the sign comes, and locked hearts don't change. Even the people closest to the Prophet ﷺ, he did not have the power to guide, and this is what we'll see at the next station, at his uncle's deathbed.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "And that was in the time of the Messenger of Allah ﷺ, about five years before the Hijrah.",
+    "r": "54:1",
+    "q_ar": "وذَلِكَ عَلى عَهْدِ رَسُولِ اللَّهِ صَلّى اللَّهُ تَعالى عَلَيْهِ وسَلَّمَ قَبْلَ الهِجْرَةِ بِنَحْوِ خَمْسِ سِنِينَ"
+   },
+   {
+    "b": "muyassar",
+    "q": "This is false magic, passing, vanishing, with no lasting to it.",
+    "r": "54:2",
+    "q_ar": "هذا سحر باطل ذاهب مضمحل لا دوام له"
+   },
+   {
+    "b": "tanwir",
+    "q": "But they did not speak except out of certainty.",
+    "r": "54:1",
+    "q_ar": "ولَكِنَّهم ما تَكَلَّمُوا إلّا عَنْ يَقِينٍ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4660,
+    "q": "The people of Makkah asked that he show them a sign, so he showed them the splitting of the moon.",
+    "k": "Book of Tafsir",
+    "q_ar": "سَأَلَ أَهْلُ مَكَّةَ أَنْ يُرِيَهُمْ آيَةً فَأَرَاهُمُ انْشِقَاقَ الْقَمَرِ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4657,
+    "q": "The moon split in the time of the Messenger of Allah ﷺ into two parts: one part above the mountain and one part below it.",
+    "k": "Book of Tafsir",
+    "q_ar": "انْشَقَّ الْقَمَرُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِرْقَتَيْنِ فِرْقَةً فَوْقَ الْجَبَلِ وَفِرْقَةً دُونَهُ"
+   }
+  ],
+  "flag": "تحديد الوقت بنحو خمس سنين قبل الهجرة من كلام الآلوسي وليس في الصحيح، فهو تقريبي."
+ },
+ {
+  "id": "abu-talib",
+  "group": "makka",
+  "yr": -3,
+  "when": "Makkah, the year Abu Talib died",
+  "title": "{{28:56|Indeed, [O Muhammad], you do not guide whom you like}}",
+  "hook": "His uncle had stood by him for long years, and when death came to him, the Prophet sat by him pleading for one single word.",
+  "verses": [
+   {
+    "ref": "28:56",
+    "quote": "إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَنْ يَشَاءُ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ"
+   }
+  ],
+  "body": "From the start of the journey, Abu Talib had stood by his nephew. He protected him from Quraysh and pushed harm away from him, though he did not become Muslim. And the moment of farewell came.\n\nIn Sahih al-Bukhari, from al-Musayyab (may Allah be pleased with him): when death came to Abu Talib, the Messenger of Allah ﷺ came to him and found Abu Jahl and 'Abd Allah ibn Abi Umayyah with him. He said to him: O uncle, say *la ilaha illa Allah*, \"there is no deity but Allah,\" a word with which I can plead for you before Allah. And the two of them kept saying to him: will you turn away from the religion of 'Abd al-Muttalib? And the Prophet ﷺ kept repeating it to him, and they kept repeating theirs, until his last words were that he was on the religion of 'Abd al-Muttalib, and he refused to say it.\n\nAnd in the same hadith: Allah sent down about Abu Talib, saying to His Messenger ﷺ: {{28:56|Indeed, [O Muhammad], you do not guide whom you like, but Allah guides whom He wills}}. Ibn 'Ashur reports that the Muslims agree unanimously that it came down about Abu Talib, and he mentions that his death was three years before the Hijrah.\n\nAnd al-Muyassar makes clear the kind of guidance that is denied here: you cannot give the guidance of *tawfiq* (Allah's granting of success) to whomever you love to be guided. In other words, explaining and calling are your job, and the heart is in Allah's hand. And this is a heavy lesson for anyone calling someone he loves: you do everything you can, and the result is not in your hands.\n\nAnd after the uncle who used to protect him was gone, the harm grew worse. And in this hardship came a night unlike any night before it.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the death of Abu Talib was in the year three before the Hijrah.",
+    "r": "28:56",
+    "q_ar": "وكانَتْ وفاةُ أبِي طالِبٍ سَنَةَ ثَلاثٍ قَبْلَ الهِجْرَةِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "The Muslims agree unanimously that it came down about Abu Talib.",
+    "r": "28:56",
+    "q_ar": "أجْمَعَ المُسْلِمُونَ أنَّها نَزَلَتْ في أبِي طالِبٍ"
+   },
+   {
+    "b": "muyassar",
+    "q": "You do not guide, with the guidance of *tawfiq* (granted success), whomever you love to be guided.",
+    "r": "28:56",
+    "q_ar": "لا تهدي هداية توفيق مَن أحببت هدايته"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4566,
+    "q": "And Allah sent down about Abu Talib, saying to the Messenger of Allah ﷺ: {{28:56|Indeed, you do not guide whom you like, but Allah guides whom He wills}}.",
+    "k": "Book of Tafsir",
+    "q_ar": "وَأَنْزَلَ اللَّهُ فِي أَبِي طَالِبٍ، فَقَالَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم إِنَّكَ لاَ تَهْدِي مَنْ أَحْبَبْتَ وَلَكِنَّ اللَّهَ يَهْدِي مَنْ يَشَاءُ"
+   }
+  ],
+  "flag": "سنة وفاة أبي طالب: ابن عاشور يذكر أنها ثلاث سنين قبل الهجرة، وهو المشهور؛ تأكد من التاريخ."
+ },
+ {
+  "id": "al-isra",
+  "group": "makka",
+  "yr": -1,
+  "when": "Makkah, a year before the Hijrah according to the best-known view, approximately",
+  "title": "{{17:1|Exalted is He who took His Servant by night}}",
+  "hook": "A journey in one night from Makkah to Jerusalem. And when he came back and told of it, Quraysh called him a liar, so he described the place to them while looking at it.",
+  "verses": [
+   {
+    "ref": "17:1",
+    "quote": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ"
+   }
+  ],
+  "body": "According to the best-known view, after the Year of Sorrow came an ayah that begins with glorifying Allah: {{17:1|Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa, whose surroundings We have blessed, to show him of Our signs}}. And al-Muyassar says that Allah took His servant Muhammad ﷺ on a journey during a part of the night.\n\nAnd notice the word *bi-'abdihi*, \"His Servant.\" Ibn 'Ashur says that attaching \"servant\" to Allah here is an attachment of honor, meaning an honoring and raising of his standing, not merely identifying who he is. And the same description came in Surah Al-'Alaq: {{96:10|A servant when he prays}}.\n\nWhen the Prophet ﷺ came back and told Quraysh, they called him a liar. In Sahih al-Bukhari, from Jabir (may Allah be pleased with him), he said: when Quraysh called me a liar, I stood in the Hijr (the area beside the Ka'bah), and Allah displayed Jerusalem (Bayt al-Maqdis) before me, so I began telling them about its features while looking at it. In other words, Allah unveiled Jerusalem before his eyes, and he described it to them while seeing it.\n\nWhen did this happen? Al-Razi says that night was a year before the Hijrah. But al-Alusi mentions that just as they differed about its starting point, they differed about its year. So the closest thing we can say: at the end of the Makkan period, according to the best-known view a year before the Hijrah.\n\nAnd we stop at what the ayah and the report mention, without adding to the description of what he saw. And now Makkah was closing in even more, and Quraysh began thinking of a final solution. The next station is a secret meeting.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "He took His servant Muhammad ﷺ on a night journey during a part of the night.",
+    "r": "17:1",
+    "q_ar": "أسرى بعبده محمد ﷺ زمنًا من الليل"
+   },
+   {
+    "b": "razi",
+    "q": "That night was a year before the Hijrah.",
+    "r": "17:1",
+    "q_ar": "كانَ ذَلِكَ اللَّيْلُ قَبْلَ الهِجْرَةِ بِسَنَةٍ"
+   },
+   {
+    "b": "alusi",
+    "q": "And just as there was a difference about where the Night Journey began, there was a difference about its year.",
+    "r": "17:1",
+    "q_ar": "وكَما اخْتُلِفَ في مَبْدَأِ الإسْراءِ اخْتُلِفَ في سَنَتِهِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "The attachment is an attachment of honor, not an attachment of identification, because the description of being a servant of Allah is true of all created beings.",
+    "r": "17:1",
+    "q_ar": "والإضافَةُ إضافَةُ تَشْرِيفٍ لا إضافَةُ تَعْرِيفٍ؛ لِأنَّ وصْفَ العُبُودِيَّةِ لِلَّهِ مُتَحَقِّقٌ لِسائِرِ المَخْلُوقاتِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4504,
+    "q": "When Quraysh called me a liar, I stood in the Hijr, and Allah displayed Jerusalem before me, so I began telling them about its features while I was looking at it.",
+    "k": "Book of Tafsir",
+    "q_ar": "لَمَّا كَذَّبَنِي قُرَيْشٌ قُمْتُ فِي الْحِجْرِ، فَجَلَّى اللَّهُ لِي بَيْتَ الْمَقْدِسِ فَطَفِقْتُ أُخْبِرُهُمْ عَنْ آيَاتِهِ وَأَنَا أَنْظُرُ إِلَيْهِ"
+   }
+  ],
+  "flag": "سنة الإسراء فيها خلاف ذكره الآلوسي؛ قبل الهجرة بسنة هو المشهور، وهو قول الرازي."
+ },
+ {
+  "id": "makr-dar-an-nadwa",
+  "group": "hijra",
+  "yr": -0.05,
+  "when": "The night of the Hijrah, Makkah",
+  "title": "{{8:30|when those who disbelieved plotted against you}}",
+  "hook": "Three options on the table at Dar al-Nadwah: we imprison him, we kill him, we drive him out. And the ayah recalls it later, in Madinah.",
+  "verses": [
+   {
+    "ref": "8:30",
+    "quote": "وَإِذْ يَمْكُرُ بِكَ الَّذِينَ كَفَرُوا لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ وَيَمْكُرُونَ وَيَمْكُرُ اللَّهُ وَاللَّهُ خَيْرُ الْمَاكِرِينَ"
+   }
+  ],
+  "body": "Quraysh had reached the end of their patience. The Muslims were emigrating to Madinah one after another, and the Prophet ﷺ was still in Makkah. So they gathered to decide.\n\nAl-Sa'di says the ayah recalls the time when the polytheists consulted together in Dar al-Nadwah (their council house) about what to do with the Prophet ﷺ. And the ayah itself lays out the options: {{8:30|And [remember, O Muhammad], when those who disbelieved plotted against you to restrain you or kill you or evict you [from Makkah]. But they plan, and Allah plans. And Allah is the best of planners}}. And al-Muyassar explains the three: to imprison you, or kill you, or banish you from your land.\n\nAnd here is an important point on this journey: this ayah did not come down on the night of the meeting. It is in Surah Al-Anfal, and Al-Anfal came down in Madinah after Badr. In other words, the event took place in Makkah, and the ayah came later to recall it, in the form *wa-idh*, meaning \"and remember when,\" as Ibn 'Ashur reads it.\n\nImagine the Prophet ﷺ and the Muslims after the victory at Badr, and the Qur'an takes them back to that night: do you remember when they were planning to imprison you or kill you? And now here you are. The memory here is part of the lesson.\n\nAnd we pass on the ayah as it is, in His saying {{8:30|But they plan, and Allah plans. And Allah is the best of planners}}, without adding any interpretation to it. And we go out of Makkah with the Prophet ﷺ; the next station is in a cave on top of a mountain.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "When the polytheists consulted together in Dar al-Nadwah about what they would do with the Prophet.",
+    "r": "8:30",
+    "q_ar": "حين تشاور المشركون في دار الندوة فيما يصنعون بالنبي"
+   },
+   {
+    "b": "muyassar",
+    "q": "To imprison you, or kill you, or banish you from your land.",
+    "r": "8:30",
+    "q_ar": "ليحبسوك أو يقتلوك أو ينفوك من بلدك"
+   },
+   {
+    "b": "tanwir",
+    "q": "So *idh* (\"when\") is attached to an omitted verb, whose implied meaning is: and remember {{8:30|when those who disbelieved plotted against you}}.",
+    "r": "8:30",
+    "q_ar": "فَيَكُونَ إذْ مُتَعَلِّقًا بِفِعْلٍ مَحْذُوفٍ تَقْدِيرُهُ: واذْكُرْ إذْ يَمْكُرُ بِكَ الَّذِينَ كَفَرُوا"
+   }
+  ]
+ },
+ {
+  "id": "thani-ithnayn",
+  "group": "hijra",
+  "yr": 0,
+  "when": "The Hijrah, the Cave of Thawr",
+  "title": "{{9:40|as one of two, when they were in the cave}}",
+  "hook": "The pursuers were standing above the cave. If one of them had looked down below his feet, he would have seen them.",
+  "verses": [
+   {
+    "ref": "9:40",
+    "quote": "إِلَّا تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا فَأَنْزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ وَأَيَّدَهُ بِجُنُودٍ لَمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ الَّذِينَ كَفَرُوا السُّفْلَىٰ وَكَلِمَةُ اللَّهِ هِيَ الْعُلْيَا وَاللَّهُ عَزِيزٌ حَكِيمٌ"
+   }
+  ],
+  "body": "The Prophet ﷺ left with Abu Bakr (may Allah be pleased with him), and they didn't take the road to Madinah directly. They hid in a cave.\n\nAl-Muyassar mentions that they hid in the Cave of Thawr for three nights, and that the Prophet ﷺ said to his companion, when he saw his fear for him: do not grieve. And in Sahih al-Bukhari, Abu Bakr (may Allah be pleased with him) tells that he said to the Prophet ﷺ while they were in the cave: if one of them looked below his feet, he would see us. And he said to him: what do you think, Abu Bakr, of two whose third is Allah?\n\nAnd the ayah tells the scene: {{9:40|If you do not aid the Prophet - Allah has already aided him when those who disbelieved had driven him out [of Makkah] as one of two, when they were in the cave and he said to his companion, \"Do not grieve; indeed Allah is with us.\"}} Notice that the fear in the story was for the Prophet ﷺ, not Abu Bakr's fear for himself.\n\nAnd like the station of Dar al-Nadwah, this ayah did not come down in the cave. It is in Surah Al-Tawbah, and Ibn 'Ashur says that the more likely view, and the view of most commentators, is that the surah came down after the expedition of Tabuk. In other words, about nine years after the Hijrah, Allah reminds the people who held back from Tabuk: if you don't support him, Allah already supported him on the day when he had only one man with him.\n\nAnd the Prophet ﷺ reached Madinah. And the first thing that drew attention in the new town wasn't a battle; it was something happening in the marketplace.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "So they stayed in it for three nights, {{9:40|when ... he said to his companion}}, Abu Bakr, when he saw his fear for him.",
+    "r": "9:40",
+    "q_ar": "فمكثا فيه ثلاث ليال، إذ يقول لصاحبه «أبي بكر» لَمّا رأى منه الخوف عليه"
+   },
+   {
+    "b": "tanwir",
+    "q": "And that it was after the expedition of Tabuk, as is the more likely view, and it is the view of most of the commentators.",
+    "r": "9:40",
+    "q_ar": "وأنَّهُ بَعْدَ غَزْوَةِ تَبُوكَ، كَما هو الأرْجَحُ، وهو قَوْلُ جُمْهُورِ المُفَسِّرِينَ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 3497,
+    "q": "What do you think, O Abu Bakr, of two whose third is Allah?",
+    "k": "Book of the Virtues of the Companions of the Prophet ﷺ",
+    "q_ar": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا"
+   }
+  ]
+ },
+ {
+  "id": "al-mutaffifin",
+  "group": "hijra",
+  "yr": 0.1,
+  "when": "The first arrival of the Prophet in Madinah",
+  "title": "{{83:1|Woe to those who give less [than due]}}: a lesson in the marketplace",
+  "hook": "As soon as the Prophet reached Madinah, he found its people among the worst of people in measuring. So a surah came down.",
+  "verses": [
+   {
+    "ref": "83:1-3",
+    "quote": "وَيْلٌ لِلْمُطَفِّفِينَ الَّذِينَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ وَإِذَا كَالُوهُمْ أَوْ وَزَنُوهُمْ يُخْسِرُونَ"
+   }
+  ],
+  "body": "Madinah was a town of farming and trade, and measuring and weighing were daily work. And here came a surah that begins with a heavy word: {{83:1-3|Woe to those who give less [than due] Who, when they take a measure from people, take in full But if they give by measure or by weight to them, they cause loss}}.\n\nIbn 'Ashur reports that the commentators agree that the people of Yathrib (the old name of Madinah) were among the worst of people in measuring, and that a group of commentators said the ayah came down about them, and they measured well after that. And he mentions that the report is in Ibn Majah, from Ibn 'Abbas (may Allah be pleased with them both). And he adds that the ayah signals that short-measuring was widespread in Madinah at the start of the time after the Hijrah.\n\nShort-measuring, *tatfif*, simply means: when you buy, you take your right in full and more, and when you sell, you give people less. And the surah didn't begin with a legal ruling. It began with a threat, then mentioned the Day of Resurrection: {{83:4-5|Do they not think that they will be resurrected For a tremendous Day}}.\n\nAnd see how the address changed as the place changed. In Makkah the talk was about idols, resurrection and denial. And according to those who count it as a Madinan surah, as soon as he entered the new society, the talk came about the market and the scale. The Qur'an comes down on the reality in front of it.\n\nAnd the new society needed an identity. And the biggest sign of that identity was the direction they prayed toward. That is the next station.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the word of the commentators has agreed that the people of Yathrib were among the worst of people in measuring.",
+    "r": "83:1",
+    "q_ar": "واجْتَمَعَتْ كَلِمَةُ المُفَسِّرِينَ عَلى أنَّ أهْلَ يَثْرِبَ كانُوا مِن أخْبَثِ النّاسِ كَيْلًا"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the ayah signals that short-measuring was widespread in Madinah at the start of the period of the Hijrah.",
+    "r": "83:1",
+    "q_ar": "والآيَةُ تُؤْذِنُ بِأنَّ التَّطْفِيفَ كانَ مُتَفَشِّيًا في المَدِينَةِ في أوَّلِ مُدَّةِ الهِجْرَةِ"
+   }
+  ],
+  "flag": "رواية النزول في أهل المدينة خارج الصحيحين: عند ابن ماجه وابن حبان والحاكم عن ابن عباس، وصحح إسنادها ابن حجر. وفي كون السورة مكية أو مدنية خلاف، ومنهم من عدها مكية."
+ },
+ {
+  "id": "tahwil-al-qibla",
+  "group": "madina",
+  "yr": 1.8,
+  "when": "Madinah, sixteen or seventeen months after the Hijrah",
+  "title": "{{2:144|We have certainly seen the turning of your face, [O Muhammad], toward the heaven}}",
+  "hook": "He was praying toward Jerusalem, and his heart was longing for the Ka'bah. And he would raise his eyes to the sky, waiting.",
+  "verses": [
+   {
+    "ref": "2:144",
+    "quote": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ وَحَيْثُ مَا كُنْتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ وَإِنَّ الَّذِينَ أُوتُوا الْكِتَابَ لَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ وَمَا اللَّهُ بِغَافِلٍ عَمَّا يَعْمَلُونَ"
+   }
+  ],
+  "body": "When the Prophet ﷺ first reached Madinah, the Muslims were praying in the direction of Jerusalem (Bayt al-Maqdis). And their hearts were attached to the Ka'bah they had left behind in Makkah.\n\nIn Sahih al-Bukhari, al-Bara' ibn 'Azib (may Allah be pleased with them both) tells that the Messenger of Allah ﷺ prayed toward Jerusalem for sixteen or seventeen months, and he loved to be turned toward the Ka'bah. So Allah sent down: {{2:144|We have certainly seen the turning of your face, [O Muhammad], toward the heaven, and We will surely turn you to a qiblah with which you will be pleased. So turn your face toward al-Masjid al-Haram}}.\n\nAl-Muyassar paints the scene: the turning of your face toward the sky, time after time, waiting for revelation to come down about the qiblah (the direction of prayer). In other words, the longing showed in his looking at the sky. And the ayah came to say: We have seen you, and We will give you what pleases you.\n\nAnd in the same hadith there is a second scene: a man prayed the new qiblah with the Prophet ﷺ, then passed by some people of the Ansar while they were praying 'Asr toward Jerusalem, and told them, so they turned around while still in their prayer. The command came down, and people applied it in that very moment.\n\nAnd al-Baghawi reports that the first things abrogated after the Hijrah were the matter of the qiblah and fasting. And both came in about the same period. And this is what we'll see at the next station.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "We have seen the turning of your face, O Messenger, toward the sky, time after time, waiting for revelation to come down to you about the matter of the qiblah.",
+    "r": "2:144",
+    "q_ar": "قد نرى تحوُّل وجهك -أيها الرسول- في جهة السماء، مرة بعد مرة؛ انتظارًا لنزول الوحي إليك في شأن القبلة"
+   },
+   {
+    "b": "baghawi",
+    "q": "The first things abrogated after the Hijrah were the matter of the qiblah and fasting.",
+    "r": "2:183",
+    "q_ar": "أَوَّلُ مَا نُسِخَ بَعْدَ الْهِجْرَةِ أَمْرُ الْقِبْلَةِ وَالصَّوْمِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 394,
+    "q": "He prayed toward Jerusalem for sixteen or seventeen months, and the Messenger of Allah ﷺ loved to be turned toward the Ka'bah, so Allah sent down {{2:144|We have certainly seen the turning of your face ... toward the heaven}}.",
+    "k": "Book of Prayer",
+    "q_ar": "صَلَّى نَحْوَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ أَوْ سَبْعَةَ عَشَرَ شَهْرًا، وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُحِبُّ أَنْ يُوَجَّهَ إِلَى الْكَعْبَةِ، فَأَنْزَلَ اللَّهُ قَدْ نَرَى تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ"
+   }
+  ],
+  "flag": "المدة في الحديث نفسه على الشك: ستة عشر أو سبعة عشر شهرًا، فالشهر الدقيق للتحويل فيه خلاف، والمشهور أنه في السنة الثانية."
+ },
+ {
+  "id": "fard-as-siyam",
+  "group": "madina",
+  "yr": 1.9,
+  "when": "The second year of the Hijrah, before Badr",
+  "title": "{{2:183|decreed upon you is fasting}}: an obligation in stages",
+  "hook": "When fasting first came down, whoever didn't want to fast would ransom it by feeding a poor person. And after that the ruling changed.",
+  "verses": [
+   {
+    "ref": "2:183-184",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ أَيَّامًا مَعْدُودَاتٍ فَمَنْ كَانَ مِنْكُمْ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِنْ أَيَّامٍ أُخَرَ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ فَمَنْ تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَهُ وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ"
+   },
+   {
+    "ref": "2:187",
+    "quote": "أُحِلَّ لَكُمْ لَيْلَةَ الصِّيَامِ الرَّفَثُ إِلَىٰ نِسَائِكُمْ هُنَّ لِبَاسٌ لَكُمْ وَأَنْتُمْ لِبَاسٌ"
+   }
+  ],
+  "body": "The Muslims had only just got used to their new qiblah, and a new command came to them: {{2:183|O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous}}. Ibn 'Ashur says that the fast of Ramadan was made obligatory in the second year of the Hijrah, and al-Baghawi reports that it came down a month and some days before Badr.\n\nAnd the obligation didn't come complete from the first day. In Sahih al-Bukhari, Salamah ibn al-Akwa' (may Allah be pleased with him) says that when {{2:184|And upon those who are able ... a ransom [as substitute] of feeding a poor person}} came down, whoever wanted to break the fast would break it and pay the ransom, until the ayah after it came down and abrogated it. In other words, the first stage had a choice in it, and after that fasting became binding on whoever is able.\n\nAnd there is a second stage, told in the report of al-Bara' (may Allah be pleased with him) in al-Bukhari. If a fasting person slept before breaking his fast, he would not eat that night or the next day until the evening. And Qays ibn Sirmah al-Ansari (may Allah be pleased with him) was fasting and working all day, and he came back to his family asking for food, and his wife went to look for some for him, and sleep overcame him before she came back. And in the middle of the next day he fainted. So there came down: {{2:187|It has been made permissible for you the night preceding fasting to go to your wives [for sexual relations]}}, and they rejoiced at it greatly.\n\nSee how the ruling comes down step by step, and with every step there is a story of real people who struggled, and the revelation comes to make it lighter for them.\n\nAnd in that very first Ramadan, the Muslims would go out to a confrontation they hadn't planned for.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "For the fast of Ramadan was made obligatory in the second year of the Hijrah.",
+    "r": "2:185",
+    "q_ar": "فَإنَّ صِيامَ رَمَضانَ فُرِضَ في السَّنَةِ الثّانِيَةِ لِلْهِجْرَةِ"
+   },
+   {
+    "b": "baghawi",
+    "q": "The fast of the month of Ramadan came down a month and some days before Badr.",
+    "r": "2:183",
+    "q_ar": "نَزَلَ صَوْمُ شَهْرِ رَمَضَانَ قَبْلَ بَدْرٍ بِشَهْرٍ وَأَيَّامٍ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4306,
+    "q": "When {{2:184|And upon those who are able ... a ransom [as substitute] of feeding a poor person}} came down, whoever wanted to would break the fast and pay the ransom, until the ayah after it came down and abrogated it.",
+    "k": "Book of Tafsir",
+    "q_ar": "لَمَّا نَزَلَتْ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ كَانَ مَنْ أَرَادَ أَنْ يُفْطِرَ وَيَفْتَدِيَ حَتَّى نَزَلَتِ الآيَةُ الَّتِي بَعْدَهَا فَنَسَخَتْهَا"
+   },
+   {
+    "b": "bukhari",
+    "id": 1847,
+    "q": "So this ayah came down: {{2:187|It has been made permissible for you the night preceding fasting to go to your wives}}.",
+    "k": "Book of Fasting",
+    "q_ar": "فَنَزَلَتْ هَذِهِ الآيَةُ أُحِلَّ لَكُمْ لَيْلَةَ الصِّيَامِ الرَّفَثُ إِلَى نِسَائِكُمْ"
+   }
+  ]
+ },
+ {
+  "id": "badr",
+  "group": "madina",
+  "yr": 2,
+  "when": "The second year of the Hijrah, Ramadan",
+  "title": "Badr: {{8:9|[Remember] when you asked help of your Lord}}",
+  "hook": "Three hundred and nineteen against a thousand. And the Prophet raised his hands in supplication until his cloak fell from his shoulders.",
+  "verses": [
+   {
+    "ref": "8:9",
+    "quote": "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ أَنِّي مُمِدُّكُمْ بِأَلْفٍ مِنَ الْمَلَائِكَةِ مُرْدِفِينَ"
+   },
+   {
+    "ref": "8:1",
+    "quote": "يَسْأَلُونَكَ عَنِ الْأَنْفَالِ قُلِ الْأَنْفَالُ لِلَّهِ وَالرَّسُولِ فَاتَّقُوا"
+   }
+  ],
+  "body": "The Muslims went out for a caravan, and they met an army. In Sahih Muslim, 'Umar ibn al-Khattab (may Allah be pleased with him) tells that on the day of Badr the Messenger of Allah ﷺ looked at the polytheists, and they were a thousand, while his Companions were three hundred and nineteen men.\n\nSo he faced the qiblah, stretched out his hands, and began calling on his Lord out loud: O Allah, fulfil for me what You promised me. And he said that if this small band of the people of Islam were destroyed, Allah would not be worshipped on the earth. And he kept supplicating until his cloak fell from his shoulders. So Abu Bakr (may Allah be pleased with him) came and put the cloak back on his shoulders, held him from behind, and said to him: your pleading with your Lord is enough, for He will fulfil for you what He promised you.\n\nAnd in the same report: so Allah sent down {{8:9|[Remember] when you asked help of your Lord, and He answered you, \"Indeed, I will reinforce you with a thousand from the angels, following one another}}\". And al-Muyassar explains it: remember Allah's favor upon you on the day of Badr, when you were asking for victory over your enemy. Notice the word *tastaghithun*, \"you asked help.\" *Istighathah* is asking for *ghawth*, rescue, meaning help in lifting a hardship. And Ibn 'Ashur says that on that day they were in hardship, calling for victory over a strong enemy, so their supplication became a cry for rescue.\n\nAnd after the victory a new question came up: to whom do the spoils belong? And Ibn 'Ashur says that the opening of Surah Al-Anfal with {{8:1|They ask you, [O Muhammad], about the bounties [of war]}} signals that the Muslims did not know what its ruling was, and that this was on the day of Badr. And many of the ayahs of Surah Al-Anfal revolve around this battle.\n\nBut victory doesn't stay in one state. The next year, at the mountain of Uhud, the lesson would be different.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "Remember Allah's favor upon you on the day of Badr, when you were asking for victory over your enemy.",
+    "r": "8:9",
+    "q_ar": "اذكروا نعمة الله عليكم يوم «بدر» إذ تطلبون النصر على عدوكم"
+   },
+   {
+    "b": "tanwir",
+    "q": "It signals that the Muslims did not know what would be done about what they called the *anfal* (spoils), and that was on the day of Badr.",
+    "r": "8:1",
+    "q_ar": "مُؤْذِنٌ بِأنَّ المُسْلِمِينَ لَمْ يَعْلَمُوا ماذا يَكُونُ في شَأْنِ المُسَمّى عِنْدَهُمُ الأنْفالَ وكانَ ذَلِكَ يَوْمَ بَدْرٍ"
+   },
+   {
+    "b": "tanwir",
+    "q": "Asking for rescue, which is help in lifting hardship and difficulty; and since they were on that day in hardship.",
+    "r": "8:9",
+    "q_ar": "طَلَبُ الغَوْثِ، وهو الإعانَةُ عَلى رَفْعِ الشِّدَّةِ والمَشَقَّةِ ولَمّا كانُوا يَوْمَئِذٍ في شِدَّةٍ"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 4456,
+    "q": "And he said: O Prophet of Allah, enough of your pleading with your Lord, for He will fulfil for you what He promised you. So Allah, Mighty and Majestic, sent down {{8:9|[Remember] when you asked help of your Lord, and He answered you, \"Indeed, I will reinforce you with a thousand from the angels, following one another}}\".",
+    "k": "Book of Jihad and Expeditions",
+    "q_ar": "وَقَالَ يَا نَبِيَّ اللَّهِ كَذَاكَ مُنَاشَدَتُكَ رَبَّكَ فَإِنَّهُ سَيُنْجِزُ لَكَ مَا وَعَدَكَ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ أَنِّي مُمِدُّكُمْ بِأَلْفٍ مِنَ الْمَلاَئِكَةِ مُرْدِفِينَ"
+   }
+  ],
+  "flag": "تاريخ بدر في رمضان من السنة الثانية مشهور. والمدخل يحكي حديث عمر في صحيح مسلم كما هو؛ تأكد من التاريخ."
+ },
+ {
+  "id": "uhud",
+  "group": "madina",
+  "yr": 3,
+  "when": "The third year of the Hijrah, Shawwal",
+  "title": "Uhud: {{3:128|Not for you, [O Muhammad, but for Allah], is the decision}}",
+  "hook": "His tooth was broken and his head was wounded, and he was wiping away the blood and saying: how can a people succeed who did this to their Prophet?",
+  "verses": [
+   {
+    "ref": "3:122",
+    "quote": "إِذْ هَمَّتْ طَائِفَتَانِ مِنْكُمْ أَنْ تَفْشَلَا وَاللَّهُ وَلِيُّهُمَا وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ"
+   },
+   {
+    "ref": "3:128",
+    "quote": "لَيْسَ لَكَ مِنَ الْأَمْرِ شَيْءٌ أَوْ يَتُوبَ عَلَيْهِمْ أَوْ يُعَذِّبَهُمْ فَإِنَّهُمْ ظَالِمُونَ"
+   },
+   {
+    "ref": "3:172",
+    "quote": "الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاتَّقَوْا أَجْرٌ عَظِيمٌ"
+   }
+  ],
+  "body": "Uhud was not like Badr. And Surah Al 'Imran tells it from more than one angle, and every angle has an authentic report.\n\nBefore the battle: {{3:122|When two parties among you were about to lose courage, but Allah was their ally}}. In Sahih al-Bukhari, Jabir (may Allah be pleased with him) says: it came down about us; we were the two parties, Banu Harithah and Banu Salimah. And he says they would not have liked it if the ayah had not come down, because of Allah's words {{3:122|but Allah was their ally}}. See how a man admits that the ayah mentioned a moment of weakness they went through, and he is happy about it, because Allah said after it that He was their ally.\n\nIn the battle: in Sahih Muslim, from Anas (may Allah be pleased with him), the Messenger of Allah ﷺ had his front tooth broken on the day of Uhud and was wounded in his head, and he began wiping away the blood and saying: how can a people succeed who did this to their Prophet, while he calls them to Allah? So Allah sent down: {{3:128|Not for you, [O Muhammad, but for Allah], is the decision}}. And al-Muyassar says that the whole matter belongs to Allah, and perhaps some of those who fought you will have their hearts opened to Islam.\n\nAnd after the battle: 'A'ishah (may Allah be pleased with her) tells in al-Bukhari about the ayah {{3:172|Those [believers] who responded to Allah and the Messenger after injury had struck them}}, that the Prophet ﷺ feared the polytheists would come back, so he said: who will go after them? And seventy men volunteered, among them Abu Bakr and al-Zubayr (may Allah be pleased with them both). And al-Muyassar names the place: Hamra' al-Asad.\n\nAnd from this same surah there is an ayah that will come back to us at the end of the journey, on a day far harder than Uhud. And before that, Madinah itself would be besieged.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "Nothing of the affair of the servants is for you, O Messenger; rather the whole affair belongs to Allah the Exalted alone, who has no partner, and perhaps some of these who fought you will have their hearts opened to Islam.",
+    "r": "3:128",
+    "q_ar": "ليس لك -أيها الرسول- من أمر العباد شيء، بل الأمر كله لله تعالى وحده لا شريك له، ولعل بعض هؤلاء الذين قاتلوك تنشرح صدورهم للإسلام"
+   },
+   {
+    "b": "muyassar",
+    "q": "Those who answered the call of Allah and His Messenger and went out after the polytheists to Hamra' al-Asad, after their defeat in the battle of Uhud.",
+    "r": "3:172",
+    "q_ar": "الذين لبَّوا نداء الله ورسوله وخرجوا في أعقاب المشركين إلى «حمراء الأسد» بعد هزيمتهم في غزوة «أُحد»"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4352,
+    "q": "It came down about us, {{3:122|When two parties among you were about to lose courage, but Allah was their ally}}. He said: we are the two parties, Banu Harithah and Banu Salimah.",
+    "k": "Book of Tafsir",
+    "q_ar": "فِينَا نَزَلَتْ إِذْ هَمَّتْ طَائِفَتَانِ مِنْكُمْ أَنْ تَفْشَلاَ وَاللَّهُ وَلِيُّهُمَا قَالَ نَحْنُ الطَّائِفَتَانِ بَنُو حَارِثَةَ وَبَنُو سَلِمَةَ"
+   },
+   {
+    "b": "muslim",
+    "id": 4514,
+    "q": "How can a people succeed who wounded their Prophet and broke his front tooth, while he calls them to Allah? So Allah, Mighty and Majestic, sent down {{3:128|Not for you ... is the decision}}.",
+    "k": "Book of Jihad and Expeditions",
+    "q_ar": "كَيْفَ يُفْلِحُ قَوْمٌ شَجُّوا نَبِيَّهُمْ وَكَسَرُوا رَبَاعِيَتَهُ وَهُوَ يَدْعُوهُمْ إِلَى اللَّهِ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ لَيْسَ لَكَ مِنَ الأَمْرِ شَىْءٌ"
+   },
+   {
+    "b": "bukhari",
+    "id": 3906,
+    "q": "He feared that they would come back. He said: who will go after them? And seventy men from among them volunteered. He said: among them were Abu Bakr and al-Zubayr.",
+    "k": "Book of Military Expeditions",
+    "q_ar": "خَافَ أَنْ يَرْجِعُوا قَالَ مَنْ يَذْهَبُ فِي إِثْرِهِمْ فَانْتَدَبَ مِنْهُمْ سَبْعُونَ رَجُلاً، قَالَ كَانَ فِيهِمْ أَبُو بَكْرٍ وَالزُّبَيْرُ"
+   }
+  ]
+ },
+ {
+  "id": "al-ahzab",
+  "group": "madina",
+  "yr": 5,
+  "when": "The fifth year of the Hijrah according to the best-known view, the battle of the Trench",
+  "title": "The Trench: {{33:10|and hearts reached the throats}}",
+  "hook": "Armies from above and from below, and Madinah under siege. And the Qur'an describes even the state of the eyes and the hearts.",
+  "verses": [
+   {
+    "ref": "33:9-10",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ إِذْ جَاءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَمْ تَرَوْهَا وَكَانَ اللَّهُ بِمَا تَعْمَلُونَ بَصِيرًا إِذْ جَاءُوكُمْ مِنْ فَوْقِكُمْ وَمِنْ أَسْفَلَ مِنْكُمْ وَإِذْ زَاغَتِ الْأَبْصَارُ وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ وَتَظُنُّونَ بِاللَّهِ الظُّنُونَا"
+   }
+  ],
+  "body": "This time the Muslims didn't go out to their enemy. The enemy came to them, right up to their homes, and confederates (*ahzab*) from different tribes gathered against Madinah.\n\nAl-Alusi says that these ayahs begin the story of the Confederates, which is the battle of the Trench (al-Khandaq), and that according to what Ibn Ishaq said it was in Shawwal of the year five. And he mentions that others said otherwise, so there is a small difference about the year, and the best-known view is the fifth.\n\nAnd the ayah describes the siege as if you were standing in it: {{33:10|[Remember] when they came at you from above you and from below you, and when eyes shifted [in fear], and hearts reached the throats and you assumed about Allah [various] assumptions}}. And in Sahih al-Bukhari, 'A'ishah (may Allah be pleased with her) says about this ayah: that was the day of the Trench.\n\nAnd al-Muyassar explains: they came at you from the top of the valley on the east side, and from the bottom of the valley on the west side, and eyes stared fixed from the intensity of confusion and shock, and hearts reached the throats from the intensity of terror. The Qur'an didn't hide the fear or dress it up. It called it by its name.\n\nAnd at the start of the same passage there is a reminder of the ending: {{33:9|and We sent upon them a wind and armies ... you did not see}}. And we stop here at the limit of the ayah, without adding anything to the description of these armies.\n\nAnd at about the same time, Madinah held a danger of another kind, one that touched the household of the Prophet ﷺ himself.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "A beginning of the mention of the story of the Confederates, which is the battle of the Trench, and it was, according to what Ibn Ishaq said, in Shawwal of the year five.",
+    "r": "33:9",
+    "q_ar": "شُرُوعٌ في ذِكْرِ قِصَّةِ الأحْزابِ، وهي وقْعَةُ الخَنْدَقِ، وكانَتْ عَلى ما قالَ ابْنُ إسْحاقَ في شَوّالٍ سَنَةَ خَمْسٍ"
+   },
+   {
+    "b": "muyassar",
+    "q": "And when eyes stared fixed from the intensity of confusion and shock, and {{33:10|hearts reached the throats}} from the intensity of terror.",
+    "r": "33:10",
+    "q_ar": "وإذ شخصت الأبصار من شدة الحَيْرة والدهشة، وبلغت القلوب الحناجر من شدة الرعب"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 3931,
+    "q": "{{33:10|[Remember] when they came at you from above you and from below you, and when eyes shifted [in fear]}}. She said: that was the day of the Trench.",
+    "k": "Book of Military Expeditions",
+    "q_ar": "إِذْ جَاءُوكُمْ مِنْ فَوْقِكُمْ وَمِنْ أَسْفَلَ مِنْكُمْ وَإِذْ زَاغَتِ الأَبْصَارُ قَالَتْ كَانَ ذَاكَ يَوْمَ الْخَنْدَقِ"
+   }
+  ],
+  "flag": "سنة الخندق: ابن إسحاق على شوال سنة خمس وهو المشهور، ونقل الآلوسي بعده قولًا آخر لمالك."
+ },
+ {
+  "id": "hadith-al-ifk",
+  "group": "madina",
+  "yr": 5.5,
+  "when": "After the expedition of Banu al-Mustaliq, the fifth or sixth year, approximately",
+  "title": "The Ifk: a month without revelation",
+  "hook": "A whole month of talk going around Madinah, and the revelation was silent. And 'A'ishah wept until she thought the weeping would split her liver.",
+  "verses": [
+   {
+    "ref": "24:11",
+    "quote": "إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِنْكُمْ لَا تَحْسَبُوهُ شَرًّا لَكُمْ بَلْ"
+   },
+   {
+    "ref": "24:16",
+    "quote": "وَلَوْلَا إِذْ سَمِعْتُمُوهُ قُلْتُمْ مَا يَكُونُ لَنَا أَنْ نَتَكَلَّمَ بِهَٰذَا سُبْحَانَكَ هَٰذَا بُهْتَانٌ عَظِيمٌ"
+   }
+  ],
+  "body": "The army came back from the expedition of Banu al-Mustaliq, which is the expedition of al-Muraysi', as Ibn 'Ashur and al-Qurtubi mention. And 'A'ishah (may Allah be pleased with her) went out to relieve herself, and she lost a necklace, and went back to look for it, and the army moved on thinking she was in her howdah. She arrived late with a Companion who had stayed behind the army, and the talk began. This is the *ifk*, the slanderous lie.\n\n'A'ishah tells the story in detail in Sahih al-Bukhari. And in it there is a sentence that makes you stop: the Prophet ﷺ stayed a month without anything being revealed to him about her. A whole month. The whole journey rests on revelation coming down with events, and here the event was huge and the revelation did not come down.\n\nAnd 'A'ishah says that she never thought Allah would send down about her a revelation to be recited; she thought herself too small for that, and all she hoped for was a dream the Prophet ﷺ would see in which Allah would clear her. And the answer came bigger than what she hoped for: {{24:11|Indeed, those who came with falsehood are a group among you. Do not think it bad for you; rather it is good for you}}, all ten ayahs, as she says in the hadith.\n\nAnd al-Muyassar explains why it is good: because of what it contained of clearing the Mother of the Believers, her purity, and the honoring of her name. And the surah didn't only clear her; it taught the society: {{24:16|And why, when you heard it, did you not say, \"It is not for us to speak of this}}\". In other words, the first response to a rumor is that you don't pass it on.\n\nAnd after this test from within, the Prophet ﷺ goes out with his Companions to Makkah, and this time he doesn't want fighting. He wants to perform 'umrah.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "When he came back from the expedition of Banu al-Mustaliq of Khuza'ah, which is called the expedition of al-Muraysi'.",
+    "r": "24:11",
+    "q_ar": "لَمّا قَفَلَ مِن غَزْوَةِ بَنِي المُصْطَلِقِ مِن خُزاعَةَ، وتُسَمّى غَزْوَةَ المُرَيْسِيعِ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "When the Messenger of Allah ﷺ went out with 'A'ishah with him on the expedition of Banu al-Mustaliq, which is the expedition of al-Muraysi'.",
+    "r": "24:11",
+    "q_ar": "لَمَّا خَرَجَ رَسُولُ اللَّهِ ﷺ بِعَائِشَةَ مَعَهُ فِي غَزْوَةِ بَنِي الْمُصْطَلِقِ وَهِيَ غَزْوَةُ الْمُرَيْسِيعِ"
+   },
+   {
+    "b": "muyassar",
+    "q": "{{24:11|rather it is good for you}}, because of what it contained of clearing the Mother of the Believers, her purity, and the honoring of her name.",
+    "r": "24:11",
+    "q_ar": "بل هو خير لكم، لما تضمن ذلك مِن تبرئة أم المؤمنين ونزاهتها والتنويه بذكرها"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4544,
+    "q": "And he had stayed a month without anything being revealed to him about me.",
+    "k": "Book of Tafsir",
+    "q_ar": "وَقَدْ لَبِثَ شَهْرًا، لاَ يُوحَى إِلَيْهِ فِي شَأْنِي"
+   },
+   {
+    "b": "bukhari",
+    "id": 4544,
+    "q": "And Allah sent down {{24:11|Indeed, those who came with falsehood are a group among you. Do not think it}}, the ten ayahs, all of them.",
+    "k": "Book of Tafsir",
+    "q_ar": "وَأَنْزَلَ اللَّهُ إِنَّ الَّذِينَ جَاءُوا بِالإِفْكِ عُصْبَةٌ مِنْكُمْ لاَ تَحْسِبُوهُ الْعَشْرَ الآيَاتِ كُلَّهَا"
+   }
+  ],
+  "flag": "سنة غزوة بني المصطلق فيها خلاف بين أهل السير (خمس أو ست)، والمصادر المعتمدة هنا تذكر الغزوة بدون سنة، فالرقم تقريبي."
+ },
+ {
+  "id": "al-hudaybiya-al-fath",
+  "group": "madina",
+  "yr": 6,
+  "when": "The sixth year of the Hijrah, Dhu al-Qa'dah",
+  "title": "{{48:1|Indeed, We have given you, [O Muhammad], a clear conquest}}: a treaty they called a conquest",
+  "hook": "They went back without performing 'umrah, and with terms that weighed heavily on many of them. And on the way back a surah came down called The Conquest.",
+  "verses": [
+   {
+    "ref": "48:1",
+    "quote": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا"
+   }
+  ],
+  "body": "The Prophet ﷺ went out with his Companions wanting to perform 'umrah, and Quraysh stopped them at al-Hudaybiyah. And the matter ended with a peace treaty, and its terms weighed heavily on many of the Companions.\n\nIbn Kathir says that Surah Al-Fath came down when the Messenger of Allah ﷺ returned from al-Hudaybiyah in Dhu al-Qa'dah of the year six of the Hijrah, when the polytheists had barred him from al-Masjid al-Haram. And he mentions that the treaty was against the liking of a group of the Companions, among them 'Umar (may Allah be pleased with him).\n\nAnd in Sahih al-Bukhari, from 'Umar himself, there is a story that happened on the way back. He asked the Prophet ﷺ three times and he didn't answer him, so he feared that Qur'an would come down about him, and he went ahead in front of the people. And it wasn't long before someone was calling him, so he came, and the Prophet ﷺ told him that a surah had come down to him that night which was dearer to him than everything the sun rises upon, then he recited: {{48:1|Indeed, We have given you, [O Muhammad], a clear conquest}}.\n\nAnd in Sahih Muslim, when 'Umar heard it he asked: O Messenger of Allah, is it a conquest? He said: yes. So he was content and went back. And Ibn 'Ashur says that the majority hold that what is meant by the conquest in the surah is the Treaty of al-Hudaybiyah, and they called it a conquest because it led to the conquest of Khaybar and the conquest of Makkah.\n\nAnd that is exactly what happened. Two years after a treaty they had thought was a loss, the Muslims entered Makkah itself.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "This noble surah came down when the Messenger of Allah ﷺ returned from al-Hudaybiyah in Dhu al-Qa'dah of the year six of the Hijrah.",
+    "r": "48:1",
+    "q_ar": "نَزَلَتْ هَذِهِ السُّورَةُ الْكَرِيمَةُ لَمَّا رَجَعَ رَسُولُ اللَّهِ ﷺ من الْحُدَيْبِيَةِ فِي ذِي الْقِعْدَةِ مِنْ سَنَةِ سِتٍّ مِنَ الْهِجْرَةِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the majority hold that what is meant in Surah Al-Fath is the Treaty of al-Hudaybiyah, and they made the use of the name \"conquest\" for it a figurative usage, considering that it led to the conquest of Khaybar and the conquest of Makkah.",
+    "r": "48:1",
+    "q_ar": "والجُمْهُورُ عَلى أنَّ المُرادَ في سُورَةِ الفَتْحِ هو صُلْحُ الحُدَيْبِيَةِ، وجَعَلُوا إطْلاقَ اسْمِ الفَتْحِ عَلَيْهِ مَجازًا مُرْسَلًا بِاعْتِبارِ أنَّهُ آلَ إلى فَتْحِ خَيْبَرَ وفَتْحِ مَكَّةَ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4626,
+    "q": "A surah has been sent down to me tonight that is dearer to me than everything the sun rises upon.",
+    "k": "Book of Tafsir",
+    "q_ar": "لَقَدْ أُنْزِلَتْ عَلَىَّ اللَّيْلَةَ سُورَةٌ لَهِيَ أَحَبُّ إِلَىَّ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمْسُ"
+   },
+   {
+    "b": "muslim",
+    "id": 4502,
+    "q": "So he said: O Messenger of Allah, is it a conquest? He said: yes. So he was content and went back.",
+    "k": "Book of Jihad and Expeditions",
+    "q_ar": "فَقَالَ يَا رَسُولَ اللَّهِ أَوَفَتْحٌ هُوَ قَالَ نَعَمْ فَطَابَتْ نَفْسُهُ وَرَجَعَ"
+   }
+  ]
+ },
+ {
+  "id": "fath-makka",
+  "group": "madina",
+  "yr": 8,
+  "when": "The eighth year of the Hijrah, Ramadan",
+  "title": "{{17:81|Truth has come, and falsehood has departed}}",
+  "hook": "An ayah that came down in Makkah while the Muslims were weak, and the Prophet said it years later while striking the idols around the Ka'bah with a stick.",
+  "verses": [
+   {
+    "ref": "17:81",
+    "quote": "وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا"
+   }
+  ],
+  "body": "This ayah is from Surah Al-Isra', and it is a Makkan surah, meaning it came down while the Muslims were few and afraid: {{17:81|And say, \"Truth has come, and falsehood has departed. Indeed is falsehood, [by nature], ever bound to depart}}\". And al-Muyassar says in its meaning: Islam has come and shirk has gone, and falsehood has no lasting and no firmness.\n\nAnd the years pass. The Hijrah, Badr, Uhud, the Trench, al-Hudaybiyah. And in the eighth year the Prophet ﷺ enters Makkah.\n\nAnd in Sahih al-Bukhari, 'Abd Allah ibn Mas'ud (may Allah be pleased with him) tells that the Prophet ﷺ entered Makkah, and around the Ka'bah there were three hundred and sixty idols, so he began striking them with a stick in his hand and saying: {{17:81|Truth has come, and falsehood has departed}}.\n\nAnd Ibn 'Ashur captures the moment in a beautiful phrase: Allah kept this majestic word in his safekeeping until he cast it, on the day of the conquest of Makkah, into the hearing of those who had been his enemies. In other words, the word was kept with him for years, waiting for its day. And al-Sa'di mentions about the ayah that falsehood dwindled and vanished.\n\nAnd this is one of the most beautiful moments of the journey: an ayah comes down at one time and is fulfilled at another. The same place, the same Ka'bah, but the situation was turned upside down.\n\nAfter the conquest people entered Islam, but a great test remained, in intense heat and on a long road.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And Allah kept this majestic word in his safekeeping until he cast it, on the day of the conquest of Makkah, into the hearing of those who had been his enemies.",
+    "r": "17:81",
+    "q_ar": "واسْتَحْفَظَهُ اللَّهُ هَذِهِ الكَلِمَةَ الجَلِيلَةَ إلى أنْ ألْقاها يَوْمَ فَتْحِ مَكَّةَ عَلى مَسامِعِ مَن كانُوا أعْداءَهُ"
+   },
+   {
+    "b": "muyassar",
+    "q": "Islam has come and shirk has gone; indeed falsehood has no lasting and no firmness.",
+    "r": "17:81",
+    "q_ar": "جاء الإسلام وذهب الشرك، إن الباطل لا بقاء له ولا ثبات"
+   },
+   {
+    "b": "saadi",
+    "q": "The truth has come which nothing can stand against, and falsehood has departed, meaning it dwindled and vanished.",
+    "r": "17:81",
+    "q_ar": "قد جاء الحق الذي لا يقوم له شيء، وزهق الباطل أي: اضمحل وتلاشى"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 2382,
+    "q": "The Prophet ﷺ entered Makkah, and around the Ka'bah there were three hundred and sixty idols, so he began striking them with a stick in his hand and saying: {{17:81|Truth has come, and falsehood has departed}}.",
+    "k": "Book of Injustices",
+    "q_ar": "دَخَلَ النَّبِيُّ صلى الله عليه وسلم مَكَّةَ، وَحَوْلَ الْكَعْبَةِ ثَلاَثُمِائَةٍ وَسِتُّونَ نُصُبًا فَجَعَلَ يَطْعَنُهَا بِعُودٍ فِي يَدِهِ وَجَعَلَ يَقُولُ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ"
+   }
+  ]
+ },
+ {
+  "id": "tabuk-kaab",
+  "group": "madina",
+  "yr": 9,
+  "when": "The ninth year of the Hijrah, the expedition of Tabuk",
+  "title": "{{9:118|the three who were left behind}}",
+  "hook": "Fifty nights and no one would speak to him. The earth closed in on him in spite of its vastness, then he heard a voice from the top of a mountain: rejoice.",
+  "verses": [
+   {
+    "ref": "9:118",
+    "quote": "وَعَلَى الثَّلَاثَةِ الَّذِينَ خُلِّفُوا حَتَّىٰ إِذَا ضَاقَتْ عَلَيْهِمُ الْأَرْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمْ أَنْفُسُهُمْ وَظَنُّوا أَنْ لَا مَلْجَأَ مِنَ اللَّهِ إِلَّا إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوا إِنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ"
+   }
+  ],
+  "body": "The expedition of Tabuk was in intense heat, on a long road to the borders of the Byzantines. And some people stayed behind: some of them brought excuses and the Prophet ﷺ accepted their outward words, and among them were three truthful men who had no excuse: Ka'b ibn Malik, Hilal ibn Umayyah and Murarah ibn al-Rabi' (may Allah be pleased with them), as al-Muyassar names them.\n\nIn Sahih al-Bukhari, Ka'b tells his story himself, and it is a long story. When the Prophet ﷺ came back, he didn't lie; he told the truth: he had no excuse. So the Prophet ﷺ forbade people to speak to the three.\n\nAnd Ka'b says that they stayed in that state for fifty nights. And he describes his state: his soul was confined, and the earth closed in on him in spite of its vastness. Then he heard the voice of a man who had climbed Mount Sal' calling out at the top of his voice: O Ka'b ibn Malik, rejoice.\n\nAnd notice that Ka'b himself, as he tells it, says that he was in the state Allah mentioned, and he describes his state with the words of the ayah: {{9:118|And [He also forgave] the three who were left behind [and regretted their error] to the point that the earth closed in on them in spite of its vastness and their souls confined them and they were certain that there is no refuge from Allah except in Him. Then He turned to them so they could repent}}. In other words, the ayah told their state exactly, and when Ka'b came to describe his experience, he found nothing more precise than its words.\n\nAnd Surah Al-Tawbah, which contains this ayah, had its opening come down with a great announcement that people heard in the Hajj season of that same year.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "And likewise Allah accepted the repentance of {{9:118|the three who were left behind}} from the Ansar, and they are Ka'b ibn Malik, Hilal ibn Umayyah and Murarah ibn al-Rabi'.",
+    "r": "9:118",
+    "q_ar": "وكذلك تاب الله على الثلاثة الذين خُلِّفوا من الأنصار -وهم كعب بن مالك وهلال بن أُميَّة ومُرارة بن الرَّبيع"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4224,
+    "q": "So people avoided us and changed toward us, until the very land seemed strange to me, and it was not the land I knew. And we stayed like that for fifty nights.",
+    "k": "Book of Military Expeditions",
+    "q_ar": "فَاجْتَنَبَنَا النَّاسُ وَتَغَيَّرُوا لَنَا حَتَّى تَنَكَّرَتْ فِي نَفْسِي الأَرْضُ، فَمَا هِيَ الَّتِي أَعْرِفُ، فَلَبِثْنَا عَلَى ذَلِكَ خَمْسِينَ لَيْلَةً"
+   },
+   {
+    "b": "bukhari",
+    "id": 4224,
+    "q": "My soul had become confined for me, and the earth had closed in on me in spite of its vastness, when I heard the voice of someone shouting, who had climbed Mount Sal', at the top of his voice: O Ka'b ibn Malik, rejoice!",
+    "k": "Book of Military Expeditions",
+    "q_ar": "قَدْ ضَاقَتْ عَلَىَّ نَفْسِي، وَضَاقَتْ عَلَىَّ الأَرْضُ بِمَا رَحُبَتْ، سَمِعْتُ صَوْتَ صَارِخٍ أَوْفَى عَلَى جَبَلِ سَلْعٍ بِأَعْلَى صَوْتِهِ يَا كَعْبُ بْنَ مَالِكٍ، أَبْشِرْ"
+   }
+  ]
+ },
+ {
+  "id": "baraa-hajj-9",
+  "group": "madina",
+  "yr": 9.9,
+  "when": "The ninth year of the Hijrah, the Hajj season",
+  "title": "Bara'ah: an announcement at Mina",
+  "hook": "A surah that doesn't begin with the Basmalah, and callers going around Mina announcing: after this year no polytheist will perform Hajj.",
+  "verses": [
+   {
+    "ref": "9:1",
+    "quote": "بَرَاءَةٌ مِنَ اللَّهِ وَرَسُولِهِ إِلَى الَّذِينَ عَاهَدْتُمْ مِنَ الْمُشْرِكِينَ"
+   },
+   {
+    "ref": "9:3",
+    "quote": "وَأَذَانٌ مِنَ اللَّهِ وَرَسُولِهِ إِلَى النَّاسِ يَوْمَ الْحَجِّ الْأَكْبَرِ أَنَّ اللَّهَ بَرِيءٌ"
+   }
+  ],
+  "body": "The ninth year, and Abu Bakr (may Allah be pleased with him) was the leader of the Hajj. And al-Razi says that Surah Bara'ah (Al-Tawbah) came down in the year nine, and that when it came down the Prophet ﷺ ordered 'Ali (may Allah be pleased with him) to go to the people of the season and recite it to them.\n\nAnd in Sahih al-Bukhari, Abu Hurayrah (may Allah be pleased with him) says that Abu Bakr sent him during that Hajj with callers; he sent them on the Day of Sacrifice to announce in Mina: after this year no polytheist will perform Hajj, and no one will circle the House naked. Then the Prophet ﷺ sent 'Ali after them and ordered him to announce Bara'ah, so he announced it with them on the Day of Sacrifice among the people of Mina.\n\nAnd the ayah says: {{9:3|And [it is] an announcement from Allah and His Messenger to the people on the day of the greater pilgrimage that Allah is disassociated from the disbelievers, and [so is] His Messenger}}. And al-Muyassar explains that the *adhan*, the \"announcement,\" is informing and warning people on the Day of Sacrifice.\n\nRemember the day of al-Safa at the start of the journey? The Prophet ﷺ climbed up and called out to Quraysh, and his uncle said to him: may you perish. And now, in Mina near Makkah, the call goes out in the name of Allah and His Messenger, and all the people hear it.\n\nAnd the next year the Prophet ﷺ would perform Hajj himself. And it would be the Farewell Hajj.",
+  "src": [
+   {
+    "b": "razi",
+    "q": "And this surah came down in the year nine, and the Messenger of Allah ﷺ ordered Abu Bakr (may Allah be pleased with him) in the year nine to be in charge of the season.",
+    "r": "9:1",
+    "q_ar": "ونُزُولُ هَذِهِ السُّورَةِ سَنَةَ تِسْعٍ، «وأمَرَ رَسُولُ اللَّهِ ﷺ أبا بَكْرٍ رَضِيَ اللَّهُ عَنْهُ سَنَةَ تِسْعٍ أنْ يَكُونَ عَلى المَوْسِمِ"
+   },
+   {
+    "b": "muyassar",
+    "q": "And an informing from Allah and His Messenger, and a warning to the people on the Day of Sacrifice, that Allah is disassociated from the polytheists.",
+    "r": "9:3",
+    "q_ar": "وإعلام من الله ورسوله، وإنذار إلى الناس يوم النحر أن الله بريء من المشركين"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4449,
+    "q": "He sent them on the Day of Sacrifice to announce in Mina: after this year no polytheist will perform Hajj, and no one will circle the House naked.",
+    "k": "Book of Tafsir",
+    "q_ar": "بَعَثَهُمْ يَوْمَ النَّحْرِ يُؤَذِّنُونَ بِمِنًى أَنْ لاَ يَحُجَّ بَعْدَ الْعَامِ مُشْرِكٌ، وَلاَ يَطُوفَ بِالْبَيْتِ عُرْيَانٌ"
+   }
+  ]
+ },
+ {
+  "id": "akmaltu-lakum-dinakum",
+  "group": "khitam",
+  "yr": 10,
+  "when": "The tenth year of the Hijrah, the day of 'Arafah in the Farewell Hajj",
+  "title": "{{5:3|This day I have perfected for you your religion}}",
+  "hook": "A Jewish man said to 'Umar: if this ayah had come down to us, we would have taken its day as a festival. And 'Umar replied: we know the day and the place.",
+  "verses": [
+   {
+    "ref": "5:3",
+    "quote": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا"
+   }
+  ],
+  "body": "The Farewell Hajj. The Prophet ﷺ was standing at 'Arafah, and at this standing there came down: {{5:3|This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion}}.\n\nAnd in Sahih al-Bukhari there is a story that happened years after it. A Jewish man said to 'Umar ibn al-Khattab (may Allah be pleased with him), while he was the Commander of the Believers: there is an ayah in your Book which, if it had come down to us, the Jews, we would have taken that day as a festival. He said: which ayah? So he mentioned {{5:3|This day I have perfected for you your religion}}. And 'Umar said that they knew that day and the place where it came down to the Prophet ﷺ, while he was standing at 'Arafah on a Friday.\n\nAnd Ibn 'Ashur says that it came down on the day of 'Arafah in the Farewell Hajj, and that this is the most correct view. And al-Razi is more specific: it came down on Friday, and it was the day of 'Arafah, after 'Asr, in the Farewell Hajj, in the year ten.\n\nThe word that began in the cave with *iqra'*, \"Read,\" reached here the word *akmaltu*, \"I have perfected.\" About twenty-three years between the two words.\n\nBut \"I have perfected\" doesn't mean that revelation stopped on that same day. Ayahs and surahs came down after it, and the Companions themselves reported different views: what was the last surah to come down? And what was the last ayah? We start with the surah.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "It came down on the day of 'Arafah in the Farewell Hajj, together with the ayah that will come after it.",
+    "r": "5:3",
+    "q_ar": "نَزَلَتْ يَوْمَ عَرَفَةَ في حَجَّةِ الوَداعِ مَعَ الآيَةِ الَّتِي سَتَأْتِي عَقِبَها"
+   },
+   {
+    "b": "razi",
+    "q": "And it came down on Friday, and it was the day of 'Arafah, after 'Asr, in the Farewell Hajj, in the year ten.",
+    "r": "5:3",
+    "q_ar": "وقَدْ نَزَلَتْ يَوْمَ الجُمُعَةَ وكانَ يَوْمَ عَرَفَةَ بَعْدَ العَصْرِ في حَجَّةِ الوَداعِ سَنَةَ عَشْرٍ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 45,
+    "q": "'Umar said: we know that day and the place where it came down to the Prophet ﷺ, while he was standing at 'Arafah on a Friday.",
+    "k": "Book of Faith",
+    "q_ar": "قَالَ عُمَرُ قَدْ عَرَفْنَا ذَلِكَ الْيَوْمَ وَالْمَكَانَ الَّذِي نَزَلَتْ فِيهِ عَلَى النَّبِيِّ صلى الله عليه وسلم وَهُوَ قَائِمٌ بِعَرَفَةَ يَوْمَ جُمُعَةٍ"
+   }
+  ]
+ },
+ {
+  "id": "akhir-sura",
+  "group": "khitam",
+  "yr": 10.3,
+  "when": "Among the last to come down, and its time is disputed",
+  "title": "{{110:1|When the victory of Allah has come}}: the last surah",
+  "hook": "A short surah with good news of victory in it. But Ibn 'Abbas understood something completely different from it.",
+  "verses": [
+   {
+    "ref": "110:1-3",
+    "quote": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إِنَّهُ كَانَ تَوَّابًا"
+   }
+  ],
+  "body": "What was the last surah to come down? Here the authentic reports themselves differ, so let's present them faithfully.\n\nIn Sahih Muslim, 'Ubayd Allah ibn 'Abd Allah ibn 'Utbah tells that Ibn 'Abbas (may Allah be pleased with them both) asked him: do you know the last surah of the Qur'an that came down all together, meaning complete at one time? 'Ubayd Allah said: yes, {{110:1|When the victory of Allah has come and the conquest}}. Ibn 'Abbas said: you are right. And in Sahih al-Bukhari, from al-Bara' (may Allah be pleased with him), the last surah to come down was Bara'ah.\n\nNotice the condition in Ibn 'Abbas's report: it came down all together. And Bara'ah came down in sections. So it is possible that Al-Nasr was the last surah to come down complete, and Bara'ah the last surah to come down overall, and Allah knows best. And when did Al-Nasr come down? Here too there is a difference. Ibn 'Ashur mentions that the view of the majority is that it came down after the conquest of Khaybar. And there is a report from Ibn 'Umar (may Allah be pleased with them both) that it came down at Mina in the Farewell Hajj, but al-Alusi reports from Ibn Rajab that its chain is very weak.\n\nAnd the most beautiful part is the story of the surah with 'Umar. In Sahih al-Bukhari, 'Umar ibn al-Khattab (may Allah be pleased with him) used to bring Ibn 'Abbas close while he was young, so 'Abd al-Rahman ibn 'Awf (may Allah be pleased with him) said to him: we have sons like him. So 'Umar asked Ibn 'Abbas about {{110:1|When the victory of Allah has come and the conquest}}, and he said: it is the appointed end of the Messenger of Allah ﷺ; He informed him of it. And 'Umar said: I know nothing of it except what you know. In other words, the surah is a hint that his death was near.\n\nAnd al-Muyassar mentions among the aims of the surah the hint at the completion of this religion and the nearness of the Messenger of Allah ﷺ moving on to the abode of the Hereafter. The victory came, and people entered the religion of Allah in multitudes, and the mission was close to complete. And the surah closes with a command: {{110:3|Then exalt [Him] with praise of your Lord and ask forgiveness of Him}}.\n\nAnd if there is a difference about the last surah, the difference about the last ayah is bigger. And that is the next station.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "And the command to the Prophet ﷺ to give thanks for this blessing by declaring Allah's perfection and asking forgiveness much, and the hint at the completion of this religion and the nearness of the Messenger of Allah ﷺ moving on to the abode of the Hereafter.",
+    "r": "110:1",
+    "q_ar": "وأمرُ النبي ﷺ بشكر هذه النعمة بتنزيه الله والإكثار من الاستغفار، والإشارةُ إلى اكتمال هذا الدين، وقُربِ انتقال رسول الله ﷺ إلى الدار الآخرة"
+   },
+   {
+    "b": "tanwir",
+    "q": "It is sound that this surah came down after the conquest of Khaybar, and this is the view of the majority about the time of its coming down.",
+    "r": "110:1",
+    "q_ar": "يَسْتَقِيمُ أنْ تَكُونَ هَذِهِ السُّورَةُ نَزَلَتْ بَعْدَ فَتْحِ خَيْبَرَ وهو قَوْلُ الأكْثَرِينَ في وقْتِ نُزُولِها"
+   },
+   {
+    "b": "alusi",
+    "q": "But the hafiz Ibn Rajab said, after narrating it from the first two: its chain is very weak.",
+    "r": "110:1",
+    "q_ar": "لَكِنْ قالَ الحافِظُ ابْنُ رَجَبٍ بَعْدَ أنْ أخْرَجَهُ عَنِ الأوَّلَيْنِ: إنَّ إسْنادَهُ ضَعِيفٌ جِدًّا"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 7352,
+    "q": "The last surah of the Qur'an to come down that came down all together? I said: yes, {{110:1|When the victory of Allah has come and the conquest}}.",
+    "k": "Book of Tafsir",
+    "q_ar": "آخِرَ سُورَةٍ نَزَلَتْ مِنَ الْقُرْآنِ نَزَلَتْ جَمِيعًا قُلْتُ نَعَمْ إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4448,
+    "q": "The last ayah to come down was {{4:176|They request from you a [legal] ruling. Say, \"Allah gives you a ruling concerning one having neither descendants nor ascendants [as heirs]}}\", and the last surah to come down was Bara'ah.",
+    "k": "Book of Tafsir",
+    "q_ar": "آخِرُ آيَةٍ نَزَلَتْ يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلاَلَةِ وَآخِرُ سُورَةٍ نَزَلَتْ بَرَاءَةٌ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4236,
+    "q": "So 'Umar asked Ibn 'Abbas about this ayah, {{110:1|When the victory of Allah has come and the conquest}}, and he said: the appointed end of the Messenger of Allah ﷺ; He informed him of it.",
+    "k": "Book of Military Expeditions",
+    "q_ar": "فَسَأَلَ عُمَرُ ابْنَ عَبَّاسٍ عَنْ هَذِهِ الآيَةِ إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ فَقَالَ أَجَلُ رَسُولِ اللَّهِ صلى الله عليه وسلم أَعْلَمَهُ إِيَّاهُ"
+   }
+  ],
+  "flag": "آخر سورة نزلت فيها روايتان صحيحتان: النصر عند مسلم عن ابن عباس (بقيد نزلت جميعًا)، وبراءة عند البخاري عن البراء. والتوفيق بينهما في المدخل فهم من القيد وليس منقولًا عن مفسر بعينه. ووقت نزول النصر مختلف فيه: ابن عاشور ينقل أن الأكثرين على أنها بعد خيبر، ورواية ابن عمر أنها نزلت بمنى في حجة الوداع أخرجها الترمذي والبيهقي وغيرهما، وضعّف ابن رجب إسنادها جدًا كما نقله الآلوسي. السنة على الخط الزمني تقريبية."
+ },
+ {
+  "id": "akhir-aya",
+  "group": "khitam",
+  "yr": 10.9,
+  "when": "A few days before his death according to one view, approximately",
+  "title": "{{2:281|And fear a Day}}: the last ayah revealed",
+  "hook": "The ayah of riba, or the ayah of *kalalah*, or {{2:281|And fear a Day when you will be returned to Allah}}. Three views, and all of them from Companions.",
+  "verses": [
+   {
+    "ref": "2:281",
+    "quote": "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ ثُمَّ تُوَفَّىٰ كُلُّ نَفْسٍ مَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ"
+   },
+   {
+    "ref": "2:278",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَذَرُوا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُؤْمِنِينَ"
+   },
+   {
+    "ref": "4:176",
+    "quote": "يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلَالَةِ إِنِ"
+   }
+  ],
+  "body": "The question is simple: what was the last ayah revealed to the Prophet ﷺ? And the answer isn't simple, because the Companions themselves reported different views, and each one told what he knew.\n\nThe first view is in Sahih al-Bukhari from Ibn 'Abbas (may Allah be pleased with them both): the last ayah revealed to the Prophet ﷺ was the ayah of riba (usury). And it is supported by a report from 'Umar (may Allah be pleased with him), outside the two Sahihs, which al-Alusi reports: that among the last things revealed was the ayah of riba, and that the Messenger of Allah ﷺ was taken before he explained it to them.\n\nThe second view is in Sahih al-Bukhari from al-Bara' (may Allah be pleased with him): the last ayah revealed was {{4:176|They request from you a [legal] ruling. Say, \"Allah gives you a ruling concerning one having neither descendants nor ascendants [as heirs]}}\", and it is the last ayah of Surah Al-Nisa'. *Al-kalalah* is the one who dies leaving neither children nor parents, which is what Saheeh spells out in its brackets.\n\nAnd the third, well-known view is that it is {{2:281|And fear a Day when you will be returned to Allah. Then every soul will be compensated for what it earned, and they will not be treated unjustly}}. And Abu al-Su'ud reports it from Ibn 'Abbas, that it was the last ayah Jibril (peace be upon him) came down with. And this report is not in the two Sahihs, and the place of the ayah in the mushaf is right after the ayahs of riba. And there is a view from al-Zuhri, one of the Successors (the generation after the Companions), which al-Biqa'i reports: that the last of the Qur'an to come down was the ayah of riba and the ayah of debt, and the ayah of debt is the one right after it.\n\nWhat do we learn from the difference? That all these ayahs are among the last to come down, and each one told according to what he knew, and Allah knows best the exact order. And the most beautiful thing is that the third ayah, whatever its place in the order, closes the journey with a reminder of the Day of returning to Allah.\n\nAnd in these last days, the man on whom all of this came down fell ill. And the final station is in the house of 'A'ishah (may Allah be pleased with her).",
+  "src": [
+   {
+    "b": "abusuud",
+    "q": "From Ibn 'Abbas (may Allah be pleased with them both), that it was the last ayah that Jibril (peace be upon him) came down with.",
+    "r": "2:281",
+    "q_ar": "عَنِ ابْنِ عَبّاسٍ - رَضِيَ اللَّهُ عَنْهُما - أنَّها آخِرُ آيَةٍ نَزَلَ بِها جِبْرِيلُ - عَلَيْهِ السَّلامُ"
+   },
+   {
+    "b": "alusi",
+    "q": "Among the last of what was revealed is the ayah of riba, and the Messenger of Allah ﷺ was taken before he explained it to us.",
+    "r": "2:281",
+    "q_ar": "مِن آخِرِ ما أُنْزِلَ آيَةُ الرِّبا وأنَّ رَسُولَ اللَّهِ ﷺ قُبِضَ قَبْلَ أنْ يُفَسِّرَها لَنا"
+   },
+   {
+    "b": "biqai",
+    "q": "And Abu 'Ubayd has from Ibn Shihab, who said: the last of the Qur'an in its time with the Throne is the ayah of riba and the ayah of debt.",
+    "r": "2:280",
+    "q_ar": "ولِأبِي عُبَيْدٍ عَنِ ابْنِ شِهابٍ قالَ: آخِرُ القُرْآنِ عَهْدًا بِالعَرْشِ آيَةُ الرِّبا وآيَةُ الدَّيْنِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4339,
+    "q": "The last ayah revealed to the Prophet ﷺ was the ayah of riba.",
+    "k": "Book of Tafsir",
+    "q_ar": "آخِرُ آيَةٍ نَزَلَتْ عَلَى النَّبِيِّ صلى الله عليه وسلم آيَةُ الرِّبَا"
+   },
+   {
+    "b": "bukhari",
+    "id": 4448,
+    "q": "The last ayah to come down was {{4:176|They request from you a [legal] ruling. Say, \"Allah gives you a ruling concerning one having neither descendants nor ascendants [as heirs]}}\".",
+    "k": "Book of Tafsir",
+    "q_ar": "آخِرُ آيَةٍ نَزَلَتْ يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلاَلَةِ"
+   }
+  ],
+  "flag": "آخر آية فيها خلاف مشهور: آية الربا (البخاري عن ابن عباس، ويؤيده أثر عمر عند أحمد وابن ماجه من رواية سعيد بن المسيب عنه، صحح إسناده البوصيري مع الكلام في سماع سعيد من عمر، حسب حاشية موسوعة التفسير المأثور)، وآية الكلالة (البخاري عن البراء)، وواتقوا يومًا (عند النسائي في الكبرى والطبراني عن ابن عباس، خارج الصحيحين، قال الهيثمي: رجال أحد إسنادي الطبراني ثقات)، وقول الزهري في آية الربا وآية الدين (عند أبي عبيد). ورواية أنها نزلت قبل الوفاة بأيام معدودة لا تثبت في الصحيح، وفي بعض طرقها الكلبي وهو متروك."
+ },
+ {
+  "id": "wafat-an-nabi",
+  "group": "khitam",
+  "yr": 11,
+  "when": "The eleventh year of the Hijrah, Rabi' al-Awwal",
+  "title": "{{3:144|Muhammad is not but a messenger}}: the end of the journey",
+  "hook": "People couldn't believe it. 'Umar was standing talking to people and refused to sit down. Then Abu Bakr recited an ayah, and it was as if they were hearing it for the first time.",
+  "verses": [
+   {
+    "ref": "3:144",
+    "quote": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ أَفَإِنْ مَاتَ أَوْ قُتِلَ انْقَلَبْتُمْ عَلَىٰ أَعْقَابِكُمْ وَمَنْ يَنْقَلِبْ عَلَىٰ عَقِبَيْهِ فَلَنْ يَضُرَّ اللَّهَ شَيْئًا وَسَيَجْزِي اللَّهُ الشَّاكِرِينَ"
+   }
+  ],
+  "body": "In Sahih al-Bukhari, Anas (may Allah be pleased with him) says that Allah sent down revelation in succession to His Messenger ﷺ before his death, until He took him when revelation was at its most. In other words, his last days were among the days of the most revelation, and then he died.\n\nAnd when he died, the shock was greater than everyone. And in Sahih al-Bukhari, from 'A'ishah (may Allah be pleased with her), Abu Bakr (may Allah be pleased with him) came on his horse from his home, and went in to him while he was covered with a cloth, so he uncovered his face, kissed him and wept. Then he went out to the people while 'Umar was talking to them, and said to them his famous words: whoever used to worship Muhammad ﷺ, then Muhammad has died, and whoever used to worship Allah, then Allah is Ever-Living and does not die. And he recited: {{3:144|Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]?}}\n\nAnd Ibn 'Abbas (may Allah be pleased with them both) says in the same report: by Allah, it was as if people did not know that Allah had sent down this ayah until Abu Bakr recited it, and then all the people took it from him. And 'Umar says that as soon as he heard Abu Bakr reciting it, his legs could no longer carry him and he fell to the ground.\n\nAnd this ayah didn't come down on the day of his death. It came down at Uhud, about seven and a half years earlier. And Ibn 'Ashur says that these ayahs are a reproach over states that were the cause of the defeat on the day of Uhud, and that the ayah points to the turmoil of the Muslims when the death of the Messenger ﷺ was rumored. The ayah that came down after their turmoil on the day of the rumor became the very thing that held them firm on the day of the truth.\n\nAnd here the journey ends. It began with a word in a cave, went on for twenty-three years with real people, and ended with an ayah that came down years before and then became the consolation. And the Qur'an that came down in parts is now complete in our hands.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "The sentences go back to reproach and rebuke over many states that were the cause of the defeat on the day of Uhud.",
+    "r": "3:144",
+    "q_ar": "الجُمَلِ تَرْجِعُ إلى العِتابِ والتَّقْرِيعِ عَلى أحْوالٍ كَثِيرَةٍ، كانَتْ سَبَبَ الهَزِيمَةِ يَوْمَ أُحُدٍ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the ayah points to the turmoil that came over the Muslims when the death of the Messenger ﷺ was falsely rumored.",
+    "r": "3:144",
+    "q_ar": "والآيَةُ تُشِيرُ إلى ما كانَ مِنَ المُسْلِمِينَ مِنَ الِاضْطِرابِ حِينَ أُرْجِفَ بِمَوْتِ الرَّسُولِ ﷺ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4775,
+    "q": "That Allah the Exalted sent revelation in succession to His Messenger ﷺ before his death, until He took him when revelation was at its most.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "أَنَّ اللَّهَ، تَعَالَى تَابَعَ عَلَى رَسُولِهِ صلى الله عليه وسلم قَبْلَ وَفَاتِهِ حَتَّى تَوَفَّاهُ أَكْثَرَ مَا كَانَ الْوَحْىُ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4256,
+    "q": "By Allah, it was as if the people did not know that Allah had sent down this ayah until Abu Bakr recited it.",
+    "k": "Book of Military Expeditions",
+    "q_ar": "وَاللَّهِ لَكَأَنَّ النَّاسَ لَمْ يَعْلَمُوا أَنَّ اللَّهَ أَنْزَلَ هَذِهِ الآيَةَ حَتَّى تَلاَهَا أَبُو بَكْرٍ"
+   }
+  ],
+  "flag": "تاريخ الوفاة في ربيع الأول سنة إحدى عشرة مشهور؛ تأكد من التاريخ."
+ }
+]
