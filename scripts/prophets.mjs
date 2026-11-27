@@ -215,6 +215,8 @@ export function parseProphet(md, file) {
 }
 
 // ---------- HTML ----------
+// these notes are shown escaped (textContent-like), so English *italics* lose their asterisks
+const plainEn = t => EN() ? String(t).replace(/\*([^*\s][^*]*?)\*/g, '$1') : t;
 const EN_TOKEN = /\{\{([0-9:,\-]+)\|([^{}]+)\}\}/g, EN_ITALIC = /\*[^*\s][^*]*?\*/g;
 const enText = h => h.replace(EN_TOKEN, (_, r, t) => `<span class="v" data-r="${r}" tabindex="0" role="button">\u201C${t}\u201D</span>`).replace(EN_ITALIC, x => `<em>${x.slice(1, -1)}</em>`);
 function seg(s) {
@@ -266,15 +268,21 @@ export function loadProphets(base = root) {
     if (!ids.has(d.who)) throw new Error(`${where}: no story "${d.who}"`);
     if (!d.when) throw new Error(`${where}: "when" is missing`);
     const r = resolve(d.r, where);
-    return { who: d.who, r: refKey(r), label: refLabel(r), text: r.text, when: d.when, note: d.note || '' };
+    return { who: d.who, r: refKey(r), label: refLabel(r), text: r.text, when: plainEn(d.when), note: plainEn(d.note || '') };
   });
   // Why a surah gathers the stories it gathers.
   const surahNotes = {};
   for (const [s, v] of Object.entries(readJson('_surahs.json', {}))) {
     if (!SURAH_NAMES[+s]) throw new Error(`_surahs.json: no surah ${s}`);
     if (typeof v.note !== 'string' || !v.note.trim()) throw new Error(`_surahs.json: surah ${s} has no "note"`);
-    surahNotes[s] = { note: v.note.trim(), src: v.src || '' };
+    surahNotes[s] = { note: plainEn(v.note.trim()), src: v.src || '' };
   }
+  // English edition: verse tokens in the du'a and surah notes must be Saheeh International's exact wording.
+  if (EN()) for (const [where, t] of [...duas.flatMap((d, i) => [[`_duas.json[${i}]`, d.when], [`_duas.json[${i}]`, d.note]]), ...Object.entries(surahNotes).map(([s, v]) => [`_surahs.json ${s}`, v.note])])
+    for (const m of String(t).matchAll(EN_TOKEN)) {
+      const k = m[1].match(/^(\d+):(\d+)(?:-(\d+))?$/);
+      if (!k || !checkPiece(+k[1], +k[2], +(k[3] || k[2]), m[2])) throw new Error(`${where}: {{${m[1]}|${m[2].slice(0, 50)}}} is not Saheeh International's wording`);
+    }
   return { stories, duas, surahNotes };
 }
 
