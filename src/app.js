@@ -140,6 +140,7 @@ function renderHome() {
   }
 
   if (typeof WAVE4 !== 'undefined') WAVE4.home($('khHome'));
+  RIHLA.home($('rhHome'));
   TADABBUR.home($('tdHome'));
   LATAIF.home($('ltHome'));
 
@@ -281,6 +282,8 @@ async function openStory(s) {
   $('aDoneSub').textContent = '';
   if (pg) pgDoneText(s, eps);
   $('finishCard').hidden = pg && !lastPg;
+  $('rhTake').hidden = pg && !lastPg;
+  RIHLA.storyEnd($('rhTake'), pg ? eps[0] : s);
   const nx = STORIES[s.i + 1], pv = pg && s.ep > 1 ? STORIES[s.i - 1] : null;
   $('aNext').hidden = !nx; $('aFinal').hidden = !!nx;
   $('aNext').classList.toggle('turn', pg && !lastPg);
@@ -907,6 +910,7 @@ $('onbSkip').onclick = finishOnb;
 // and says which of its screens hide the tab bar (deep).
 const SECTIONS = [
   typeof Prophets !== 'undefined' && Prophets,
+  { views: ['rihla'], route: h => RIHLA.owns(h) && 'rihla', show: (v, h) => { if (v === 'rihla') RIHLA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'rihla' && RIHLA.deep(h) },
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
@@ -973,6 +977,7 @@ function show() {
   scrollTo(0, v in scrollMem ? scrollMem[v] : 0);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
   for (const x of SECTIONS) x.show(v, h);
+  RIHLA.track(h);
   { const tab = v === 'sections' || SECTIONS.some(x => x.views.includes(v)) ? 'sections' : v;
     document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab)); }
   if (SECTIONS.some(x => x.views.includes(v)) && !st.seen) { st.seen = true; save(); }
