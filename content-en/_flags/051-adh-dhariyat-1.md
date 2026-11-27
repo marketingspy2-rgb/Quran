@@ -1,0 +1,11 @@
+- [other] 51:3 *al-jariyat* : Saheeh's bracket says "[ships]" ('Ali's view); al-Sa'di's view "the stars" is given in prose. Tokens kept with "[ships]"; the Arabic's own editorial note on the two views is kept.
+- [hadith] 'Ali on the pulpit of Kufa : "Do not ask me about any ayah... except that I will tell you" translated faithfully; no grading given in the Arabic.
+- [hadith] *ihsan* definition "that they worship Him as though they see Him; and if they do not see Him, then He sees them" : this is al-Sa'di's wording echoing the hadith of Jibril; rendered as al-Sa'di's words, no hadith claim added.
+- [ruling] 51:19 "the right" : al-Sa'di "obligatory and recommended" (zakah and voluntary charity) translated as is.
+- [arabic] 51:25 *salaman* / *salamun* : nominal-sentence point explained through the endings "-an" / "-un", and I added that this is why Saheeh fills in "[We greet you with]" and "[And upon you]". Please check that added sentence.
+- [arabic] 51:6 *al-din* : Saheeh "the recompense"; I noted that Saheeh renders it so, prose follows al-Sa'di (Day of Recompense).
+- [arabic] 51:7 *al-hubuk* : Saheeh "pathways"; al-Sa'di's image of ripples in sand and water translated; may not map neatly onto "pathways".
+- [term] *ihsan* / *muhsinin* : rendered "doing good" / "doers of good" to match Saheeh 51:16 and 55:60.
+- [other] Wasil al-Ahdab report and the Gulf hospitality aside : both carry the Arabic's own editorial notes, kept.
+- [other] al-Sa'di "kindness to slaves (*mamalik*) and animals" : "slaves" kept literally.
+- [aqidah] al-Sa'di "Allah is One, Unique, Single, Self-Sufficient" (واحد أحد فرد صمد) : four names rendered as near-synonyms; *samad* rendered "Self-Sufficient" (Saheeh 112:2 uses "the Eternal Refuge"), please check.
