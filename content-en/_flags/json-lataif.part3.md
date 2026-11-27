@@ -1,0 +1,6 @@
+- [aqidah] items.123 (whiteness and blackness of faces, 3:106): rendered both views (literal and figurative) as the Arabic gives them.
+- [aqidah] item 130 (numbers of angels at Badr and Uhud): rendered faithfully, no reconciliation added beyond the sources.
+- [aqidah] item 131 (width of Paradise, 3:133 / 57:21): rendered as the Arabic; Saheeh's "heavens" in 57:21 where the Arabic is singular al-sama' explained in prose.
+- [source] items.139.src.1.q (report that Abu Sufyan turned back at Marr al-Zahran): rendered faithfully as a report in the tafsir.
+- [ruling] item 146 (mathna wa thulatha wa ruba', the claim of nine wives): rendered Ibn 'Ashur's refutation faithfully; Saheeh's "two or three or four" hides the distributive form, explained in prose.
+- [arabic] Saheeh hides the word point, explained in prose: 3:173 "hypocrites" for al-nas, 3:153 "repaid" for athabakum, 3:90/3:91 the fa-, 3:112 "rope from the Muslims", 3:142 "made evident", 3:123 "few in number", 4:5 "with it" for fiha (item 147), 4:13/4:14 khalidina/khalidan both "abiding" (item 149), 4:26/4:27 fronting of the name hidden by "Allah wants" in both (item 153), 3:195 anni shown as a separate quotation (item 144).

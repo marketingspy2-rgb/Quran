@@ -1,0 +1,30 @@
+- [aqidah] items.436 (Satan's confession, "I had no authority over you"; human choice): rendered faithfully, following Abu al-Su'ud and al-Razi on the absence of compulsion, without entering the dispute.
+- [other] items.432 (Ibn 'Ashur says he knows this expression nowhere in Arab speech before the Qur'an): rendered as his statement.
+- [aqidah] items.444 (the seven gates of Hell, unseen): rendered both views as the Arabic gives them, and its leaving aside of lists without a text.
+- [attribute] items.445 ("inform My servants that it is I who am the Forgiving, the Merciful"): al-Razi's emphasis points rendered literally.
+- [aqidah] items.446 (Abraham's amazement read as finding the blessing great, not despair): rendered per Abu al-Su'ud.
+- [ruling] items.447 (oath "By your life"; a created being may swear only by Allah, from al-Muyassar): rendered faithfully; both views on who is addressed kept.
+- [other] items.439 (meaning of *min*, "some of" per al-Razi from Mujahid vs. explanatory per Ibn 'Ashur): both kept as a difference of views, as in the Arabic.
+- [arabic] items.449 (16:1 past-tense *ata*): Saheeh "is coming" hides the past tense the point rests on; token kept exact, the Arabic tense explained in prose.
+- [arabic] items.452 (*zaytun* singular): Saheeh's "olives" is plural; explained in prose.
+- [arabic] items.457 (singular "right", plural "lefts" in 16:48): explained in prose with transliteration, since the English cannot show it.
+- [arabic] items.458 (16:51 *ilahayn ithnayn*): Saheeh "two deities" drops the repeated "two"; explained in prose.
+- [arabic] items.461 (*bushshira*, "given good tidings"): Saheeh "informed"; explained in prose.
+- [arabic] items.462 (16:66 *butunihi*, singular pronoun): Saheeh "their bellies"; explained in prose.
+- [other] items.463 (the Arabic leaves out the scholars' talk on milk forming from blood and on honey's colors): nothing added.
+- [other] items.465 (two views on what the parable stands for: the idols, or the disbeliever and believer): both rendered; Ibn 'Abbas's honorific given in dual as "both".
+- [arabic] items.466 (*af'idah*, "hearts"): Saheeh "intellect"; explained in prose that the word is the plural of *fu'ad*, the heart.
+- [arabic] items.467 (*dif'* in 16:5): Saheeh "warmth"; explained as what protects against the cold.
+- [other] items.468 (the woman's name, a report): the Arabic body does not name her; only "a woman of Quraysh" per Ibn 'Ashur kept, no name added.
+- [hadith] items.470 (occasion of revelation about 'Ammar ibn Yasir; the concession under coercion): rendered as al-Biqa'i and Ibn 'Ashur give it, no hadith text and no details of the rulings on coercion added. [ruling] same item: "the first is excused" kept as in the Arabic.
+- [arabic] items.471 (*libas*, "garment"): Saheeh "envelopment" hides the garment image the whole point rests on; explained in prose. *An'um* as a plural of paucity explained in one sentence.
+- [arabic] items.473 (*ittaqaw* past tense vs. noun sentence *hum muhsinun*): Saheeh "those who fear Him" hides the past tense; explained in prose. [term] *taqwa* rendered "God-consciousness".
+- [aqidah] items.474 (servanthood as the noblest of descriptions, "as those who know (Allah) have stated", al-Alusi's *al-'arifun*): rendered literally as "those who know (Allah)".
+- [arabic] items.475 (*asra* already means night travel; indefinite *laylan*): Saheeh merges both into "took ... by night"; explained with transliteration *sirtu al-layl* / *sirtu laylan*.
+- [attribute] items.476 (*iltifat* to the "We" of majesty; "He is the Hearing, the Seeing"): the dispute over whom "He" refers to is not entered, as in the Arabic.
+- [arabic] items.477 (*aqwam*, "most upright"): Saheeh "most suitable"; explained in prose with the omitted noun.
+- [arabic] items.478 (*ta'ir*, "bird"): Saheeh "fate" hides the bird image the title rests on; explained in prose.
+- [arabic] items.479 (*kana yuridu* vs. *arada*): Saheeh "should desire" / "desires" do not show the present/past contrast; explained in prose.
+- [arabic] items.480 (*'indaka*): Saheeh "[while] with you"; explained in prose.
+- [arabic] items.482 (*mahsur*): Saheeh "insolvent", the Arabic explains it as regretful or stranded; both kept, explained in prose.
+- [arabic] items.483 (*min imlaq* vs. *khashyata imlaq*; order of "you" and "them"): Saheeh shows both differences clearly ("out of poverty" / "for fear of poverty"), transliteration added. "they did not let daughters inherit" in the Jahiliyyah kept as Ibn 'Ashur says.

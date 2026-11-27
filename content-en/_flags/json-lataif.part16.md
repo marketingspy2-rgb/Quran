@@ -1,0 +1,13 @@
+- [aqidah] items.811.body: scope of "Allah forgives all sins" (the Arabic reviewer note says scholars differ on who is addressed); rendered only the mercy signs and the link to repentance, as in the Arabic.
+- [aqidah] items.812.body: the soul's excuse "If only Allah had guided me" touches arguing from divine decree; rendered faithfully with the reply (39:59).
+- [aqidah] items.817.body / src.1.q: al-Razi's use of 40:11 as proof of the punishment of the grave and life in the grave; rendered faithfully as "most scholars used the verse as proof", with the disagreement over the count kept as in the Arabic.
+- [attribute] items.818.body: "the answer comes from the same One who asked ... the speaker gives the answer himself" (Allah answering His own question on the Day of Resurrection, one of two possibilities in Ibn 'Ashur); kept as a possibility, not stated as certain.
+- [attribute] items.833.body: Allah's strength, kept to the verse wording; Abu al-Su'ud's report that a man of 'Aad could pull a boulder from the mountain is attributed to him ("mentions").
+- [arabic] items.810: Saheeh renders both 39:8 and 39:49 as "And when adversity touches man"; the wa/fa difference is explained in prose (wa-idha vs fa-idha). Title uses two identical Saheeh tokens with "with wa (و)" / "with fa (ف)".
+- [arabic] items.813, 814, 826, 843: points about a single particle that Saheeh does not show (wa-futihat; the "and" between "forgiver of sin" and "acceptor of repentance"; the extra la in wa-la al-musi'; the pronoun hum before yaghfirun); tokens kept exact and the Arabic explained in prose.
+- [arabic] items.819 (kha'inat al-a'yun, "treachery of the eyes" vs Saheeh "that which deceives the eyes"), 846 (ruh, "spirit", vs Saheeh "an inspiration"), 854 (istakhaffa, "made light", vs Saheeh "bluffed"), 852 (al-mashriqayn, "the two easts", vs Saheeh "the east and west"), 817 (amattana, "You caused us to die", vs "made us lifeless"), 818 (barizun vs "come forth"): explained in prose next to the exact tokens.
+- [term] items.807.body, 830: tawhid glossed as "worshipping Allah alone".
+- [aqidah] items.840.src.0.q: "the religion of Islam is the seal of the religions" (Ibn 'Ashur), translated literally.
+- [other] items.857: identifies the "blessed night" as the Night of Decree (Laylat al-Qadr), following Ibn 'Ashur (the Arabic reviewer note mentions the weaker mid-Sha'ban view, not in the text).
+- [other] items.827.body: "Shaykh 'Abd al-Qahir" identified as al-Jurjani (a short added identification).
+- [other] items.851.src.1.q: the variant reading ya'sha (with fatha) mentioned by Abu al-Su'ud, translated as given.

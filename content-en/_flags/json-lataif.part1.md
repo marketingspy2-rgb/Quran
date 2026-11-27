@@ -1,0 +1,7 @@
+- [term] items.14 (tawhid and shirk): kept the terms in transliteration with a short gloss at first use, as the brief's standard terms.
+- [aqidah] items.15 ("We" of majesty): rendered as the "We" of majesty, with one line that it is for greatness, not number.
+- [term] items.20 (khalifah in 2:30): kept khalifah in transliteration beside Saheeh's "successive authority", following the tafsir quoted; no position taken beyond the sources.
+- [attribute] items.21 (an attribute of Allah in the ayah): rendered literally with "affirm without delving into how", as the Arabic does.
+- [other] items.41 (claim about a Hebrew word): rendered faithfully as the source's claim, attributed to the exegete, not stated as fact.
+- [aqidah] items.45 (intercession): rendered as in the Arabic, that intercession is only with Allah's permission.
+- [arabic] items 0-54 (Saheeh hides the word point): 2:2 "This" for dhalika, 2:83/2:84 statement form and "your blood", 2:87 present tense, 2:93 "absorbed" for "made to drink", 2:96 indefinite hayatin; each explained in prose with "Saheeh International renders it as...".
