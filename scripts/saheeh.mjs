@@ -10,7 +10,7 @@ export function saheeh() {
   if (!SAH) SAH = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '../content-en/saheeh.json'), 'utf8'));
   return SAH;
 }
-const norm = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/(?<![a-z0-9])'|'(?![a-z0-9])/g, ' ').replace(/[^a-z0-9']+/g, ' ').trim();
+const norm = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/(?<=[a-z]) '(s|t|ll|re|ve|d|m)\b/g, "'$1").replace(/(?<![a-z0-9])'|'(?![a-z0-9])/g, ' ').replace(/[^a-z0-9']+/g, ' ').trim();
 function toks(s) {
   const out = []; let opt = false;
   for (const part of s.split(/(\[|\])/)) {
