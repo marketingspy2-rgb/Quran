@@ -15,9 +15,10 @@ export const WAVE4 = [
       ['zulm', 'الظلم', 10, 'من ظلم النفس إلى ظلم الناس'], ['kibr', 'الكبر', 30, 'أول ذنب عُصي الله به'], ['maa', 'الماء', 195, 'منه كل شي حي'],
       ['dunya', 'الدنيا', 45, 'متاع، ولا مزرعة؟'], ['mawt', 'الموت', 250, 'الحقيقة اللي ما أحد ينكرها'], ['shaytan', 'الشيطان وكيده', 0, 'عدو تعرف خطته'],
       ['hidaya', 'الهداية', 140, 'اهدنا الصراط المستقيم'], ['ilm', 'العلم', 225, 'من اقرأ إلى رب زدني علمًا'], ['layl', 'الليل والنهار', 235, 'آيتان تمرّ عليك كل يوم']] },
-  { id: 'asma', t: 'أسماء الله الحسنى', s: 'كل اسم، وين ورد في القرآن، ووش أثره عليك', art: 59, hue: 42, unit: 'اسم', ask: 'من وين تبدأ؟',
+  { id: 'asma', t: 'أسماء الله الحسنى', s: 'تسعة وتسعين اسم من القرآن والسنة، ووش أثر كل اسم عليك', art: 59, hue: 42, unit: 'باب', ask: 'من وين تبدأ؟',
     groups: [['kamal', 'الكمال والجلال', 42, ''], ['rahma', 'الرحمة والمغفرة', 330, ''], ['ilm', 'العلم والحكمة', 205, ''], ['qudra', 'القوة والعزة', 12, ''],
-      ['mulk', 'الملك والتدبير', 262, ''], ['ata', 'العطاء والخلق', 140, ''], ['qurb', 'القرب والولاية', 175, '']] },
+      ['mulk', 'الملك والتدبير', 262, ''], ['ata', 'العطاء والخلق', 140, ''], ['qurb', 'القرب والولاية', 175, ''],
+      ['sunna', 'أسماء من السنة', 95, 'جمعها ابن عثيمين من الأحاديث']] },
   { id: 'khawatim', t: 'خواتيم الآيات', s: 'ليش «غفور رحيم» هنا و«عزيز حكيم» هناك؟ خمّن', art: 55, hue: 300, unit: 'ختام', ask: 'من وين تبدأ؟',
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['asma', 'ختام باسمين', 300, ''], ['afala', 'ختام يخاطب عقلك', 205, ''], ['siyaq', 'ختام يربط الحكاية', 30, '']] },
   { id: 'akhlaq', t: 'أخلاق القرآن والأسرة', s: 'كيف تكون مع نفسك وأهلك والناس', art: 68, hue: 22, unit: 'موضوع', ask: 'وش تبي تشتغل عليه؟',
@@ -43,7 +44,8 @@ export function checkWave4(id, e, q, all, err) {
   if (id === 'mawdui') { if (!(Number.isInteger(e.n) && e.n >= 1)) err(`${e.id}: a station needs its number n`); x.st = e.n; }
   if (id === 'asma') {
     if (!Array.isArray(e.nm) || !e.nm.length) err(`${e.id}: a name entry needs nm`);
-    e.nm.forEach((w, k) => inText(w, `nm[${k}]`)); (e.pair || []).forEach((w, k) => inText(w, `pair[${k}]`));
+    // a name from the Sunna is checked against its hadith by the writing tools, not against the mushaf
+    if (e.group !== 'sunna') e.nm.forEach((w, k) => inText(w, `nm[${k}]`)); (e.pair || []).forEach((w, k) => inText(w, `pair[${k}]`));
     if (!Array.isArray(e.athar) || e.athar.length < 2) err(`${e.id}: needs athar`);
     if (e.dua) x.dua = piece(e.dua, 'dua');
   }

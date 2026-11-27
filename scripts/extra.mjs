@@ -37,10 +37,12 @@ const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
   biqai: 'البقاعي، نظم الدرر', alusi: 'الآلوسي، روح المعاني', bahr: 'أبو حيان، البحر المحيط', saadi: 'السعدي، تيسير الكريم الرحمن',
   ibnkathir: 'ابن كثير، تفسير القرآن العظيم', baghawi: 'البغوي، معالم التنزيل', qurtubi: 'القرطبي، الجامع لأحكام القرآن', muyassar: 'التفسير الميسر',
-  tabari: 'الطبري، جامع البيان', mukhtasar: 'المختصر في التفسير', adwa: 'الشنقيطي، أضواء البيان', uthaymeen: 'ابن عثيمين، تفسير القرآن الكريم',
+  tabari: 'الطبري، جامع البيان', qawaid: 'ابن عثيمين، القواعد المثلى في صفات الله وأسمائه الحسنى', mukhtasar: 'المختصر في التفسير', adwa: 'الشنقيطي، أضواء البيان', uthaymeen: 'ابن عثيمين، تفسير القرآن الكريم',
   shawkani: 'الشوكاني، فتح القدير', mathoor: 'موسوعة التفسير المأثور', nashr: 'ابن الجزري، النشر في القراءات العشر', qiraat: 'الموسوعة القرآنية، القراءات',
 };
 const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم' };
+// The four Sunan are allowed only for the names of Allah that Ibn Uthaymeen gathered from the Sunna (أسماء الله الحسنى، من السنة).
+const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 // Fields each section may ship besides the common ones.
 const KEEP = { ...KEEP3, ...KEEP4, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
@@ -103,10 +105,11 @@ export function loadExtra(root) {
       for (const m of (e.body + ' ' + e.title).matchAll(/«([^»]*)»/g)) if (TASH.test(m[1]) && !all.includes(m[1].trim().normalize('NFC'))) err(`${e.id}: «${m[1].slice(0, 30)}» has tashkeel but is not mushaf text`);
       const src = e.src || [], hd = e.h || [];
       if (!Array.isArray(src) || src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: a source without a known book or a quote`);
-      if (hd.some(h => !HADITH[h.b] || !h.q || !h.k)) err(`${e.id}: a hadith needs its book (bukhari or muslim), its كتاب and its words`);
+      const HB = sec.id === 'asma' && e.group === 'sunna' ? { ...HADITH, ...SUNAN } : HADITH;
+      if (hd.some(h => !HB[h.b] || !h.q || !h.k)) err(`${e.id}: a hadith needs its book (bukhari or muslim), its كتاب and its words`);
       if (!src.length && !hd.length) err(`${e.id}: every entry needs a source with a quote`);
       const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: src.map(s => ({ n: BOOK[s.b], q: s.q })) };
-      if (hd.length) x.hd = hd.map(h => ({ n: HADITH[h.b], k: h.k, q: h.q }));
+      if (hd.length) x.hd = hd.map(h => ({ n: HB[h.b], k: h.k, q: h.q }));
       for (const k of KEEP[sec.id] || []) if (e[k] !== undefined) x[k] = e[k];
       if (sec.ulum) {
         Object.assign(x, checkUlum(sec.id, e, q, err));
