@@ -1,0 +1,7 @@
+- [source] Abrahah, Yemen and the reason he came : from the sirah books via Ibn Kathir and Ibn 'Ashur; kept as "in the books of the sirah", as in the Arabic. The year of the Prophet's birth kept as "the best-known view".
+- [aqidah] Ibn Kathir: the religion of the companions of the elephant (Christians) "was in a better state than what Quraysh were on", and "We did not give you victory, O people of Quraysh..." : translated faithfully; the Arabic's sensitive[] note asks whether to keep it.
+- [hadith] al-Bukhari 2731 (al-Qaswa' "held back by the One who held back the elephant", "they will not ask me for any plan in which they honour the sacred things of Allah...") and al-Bukhari 2434 / Muslim 1355 (the sermon of the conquest, "made lawful for me for an hour of a day") : meanings translated faithfully, with wording matched to the 105-al-fil story where they overlap.
+- [arabic] 105:1 *alam tara* (literally "have you not seen") : Saheeh "Have you not considered"; one clause added on the literal sense, since Ibn 'Ashur's point is about seeing.
+- [arabic] 105:4 *tarmihim* (present tense, "to bring the scene to mind") : Saheeh "Striking them"; the Arabic verb is transliterated and the point explained.
+- [arabic] 2:126 *baladan* vs 14:35 *al-balad* (with and without "the") : Saheeh keeps the difference ("a secure city" / "this city"), so the tokens carry it.
+- [arabic] 106:1 the opening *lam* (*li-ilafi Quraysh*) : Saheeh "For"; explained with transliteration. *ababil* and *sijjil* explained as descriptions, as in the Arabic.
