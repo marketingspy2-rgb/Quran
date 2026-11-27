@@ -1,0 +1,11 @@
+- [aqidah] al-Sa'di: "the faith that benefits is only faith in the unseen", and "Allah doesn't want faith by force. He wants faith by your own choice": translated as is.
+- [attribute] al-Sa'di: "for guidance is in the hand of Allah" («فإن الهداية بيد الله»): translated literally.
+- [other] "the refrain repeated eight times": the Arabic itself flags the count as needing checking (it is 8 for the pair 26:8-9 etc.).
+- [attribute] al-Sa'di on "We are with you, listening": "I will protect you both and guard you both", kept literally.
+- [other] 26:19 Saheeh "of the ungrateful" for «من الكافرين»; al-Sa'di's gloss on 26:20 "it was not out of disbelief" kept; the link to *kufr* is not explained further, as the Arabic does not discuss the word.
+- [other] "Moses' mother cast him into the river" (Arabic «البحر», the sea/river): rendered "river" since Al-Qasas refers to the Nile (al-yamm). Reviewer may prefer "the water".
+- [arabic] *muqinin* (26:24) from *yaqin*: Saheeh "convinced"; the Arabic's "certainty once again" explained with the root.
+- [arabic] «بعزة فرعون» vs «العزيز»: same root; explained in brackets.
+- [arabic] *fa-ulqiya* (26:46) in the passive: Saheeh "fell down in prostration"; explained "literally 'they were thrown down'". Marked in the Arabic as an editorial note.
+- [other] "the thread of the twenty-first juz: patience and certainty": series reference, kept.
+- [other] Al-Sa'di "the Creator, the Exalted" for «الباري تعالى».
