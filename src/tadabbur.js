@@ -131,7 +131,7 @@ const hueStyle = j => `--h:${j.hue}`;
 
 function nav(on) {
   const tabs = [['', 'اليوم'], ['journeys', 'الرحلات'], ['journal', 'دفتري'], ['me', 'سنتي']];
-  return `<nav class="td-nav" aria-label="أقسام التدبّر">${tabs.map(([k, t]) => `<a href="#tadabbur${k ? '/' + k : ''}"${k === on ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
+  return `<nav class="td-nav" aria-label="أقسام التدبّر">${tabs.map(([k, t]) => `<a href="#${k === 'journal' ? 'daftar' : 'tadabbur' + (k ? '/' + k : '')}"${k === on ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
 }
 function head(title, on) {
   const sk = streak();
@@ -283,6 +283,7 @@ function drawDay(d, e, mood) {
       <blockquote id="tdVerseText" class="${shown(e).length > 170 ? 'long' : ''}">${partial ? esc(e.q) : versesHTML(e, d)}</blockquote>
       <p class="td-verse-ref">${refLabel(d)}${partial ? ' · جزء من الآية' : ''}</p>
       ${partial ? '<button class="td-full" type="button" id="tdFull" aria-expanded="false">اقرأ الآية كاملة</button>' : ''}</figcaption></figure>
+    ${prev && prev.j === j && isDone(prev.n) ? `<p class="td-thread"><span>الخيط اللي يربط الأيام</span>أمس وقفت عند «${esc(prev.t)}». واليوم نكمّل من نفس الخيط.</p>` : ''}
     <h1 class="td-title">${esc(d.t)}</h1>
     <div class="td-prose">${e.td.map(p => `<p>${prose(p)}</p>`).join('')}</div>
     ${e.w ? `<div class="td-word"><span class="td-word-k">كلمة من الآية</span><b>${esc(e.w[0])}</b><span>${esc(e.w[1])}</span></div>` : ''}
@@ -480,5 +481,13 @@ function home(el) {
   el.innerHTML = `<span class="td-home-ic">${done ? I.check : I.star}</span><span class="td-home-in"><span class="td-home-k">${done ? 'تمّ تدبّر اليوم' : 'تدبّر اليوم · ٣ دقايق'}</span>
     <span class="td-home-t">${esc(d.t)}</span><span class="td-home-s">${refLabel(d)} · ${d.j.name}</span></span>${I.chev}`;
 }
-return { owns, show, home, _state: st, _streak: streak };
+// For the guided layer (src/rihla.js): the year's days, their texts, and marking a day done from a session.
+function markDone(n) {
+  if (isDone(n)) return;
+  st.done[n] = today(); st.last = n; st.lastDate = today(); st.best = Math.max(st.best, streak()); saveNow();
+}
+function setNote(n, t) { if (t && t.trim()) st.notes[n] = { t, at: (st.notes[n] && st.notes[n].at) || today(), up: today() }; else delete st.notes[n]; save(); }
+function setAct(n, on) { if (on) st.act[n] = today(); else delete st.act[n]; saveNow(); }
+const api2 = { days: DAYS, entry, shown, isDone, markDone, setNote, setAct, todayDay, doneToday, moods: D.moods, journeys: D.journeys, refLabel, ayahLabel, state: st };
+return { owns, show, home, api: api2, _state: st, _streak: streak };
 })();
