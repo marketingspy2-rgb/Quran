@@ -310,7 +310,7 @@
    },
    {
     "b": "ibnkathir",
-    "q": "From your Companions, so that you do not let them hear the Qur'an, so that they can take it from you.",
+    "q": "From your Companions, so that you would not be letting them hear the Qur'an so they could take it from you.",
     "r": "17:110",
     "q_ar": "عَنْ أَصْحَابِكَ فَلَا تُسْمِعُهُمُ الْقُرْآنَ حَتَّى يَأْخُذُوهُ عَنْكَ"
    },
@@ -969,7 +969,7 @@
    },
    {
     "b": "muyassar",
-    "q": "And to Allah the Exalted belongs honor, and to His Messenger ﷺ, and to the believers in Allah and His Messenger, not to others; but the hypocrites do not know that, because of how great their ignorance is.",
+    "q": "And to Allah the Exalted belongs honor, and to His Messenger ﷺ, and to the believers in Allah and His Messenger, not to others; {{63:8|but the hypocrites do not know}} that, because of how great their ignorance is.",
     "r": "63:8",
     "q_ar": "ولله تعالى العزة ولرسوله ﷺ، وللمؤمنين بالله ورسوله لا لغيرهم، ولكن المنافقين لا يعلمون ذلك؛ لكثرةِ جهلهم"
    }
@@ -1028,8 +1028,8 @@
  {
   "id": "ifk-khayrun-lakum",
   "group": "mujtama",
-  "title": "Do Not Think It Bad for You",
-  "hook": "A whole month of Madinah passing around false talk about the Mother of the Believers, 'A'ishah (may Allah be pleased with her). Then her innocence is revealed, with a sentence that stops you in your tracks: it is good for you.",
+  "title": "{{24:11|Do not think it bad for you}}",
+  "hook": "A whole month of Madinah passing around false talk about the Mother of the Believers, 'A'ishah (may Allah be pleased with her). Then her innocence is revealed, with a sentence that stops you in your tracks: {{24:11|it is good for you}}.",
   "scene": "Madinah, after returning from one of the military expeditions. People are spreading the *ifk*, the lie, about the Mother of the Believers 'A'ishah (may Allah be pleased with her), while she is ill and doesn't know, and then she finds out and her illness gets worse.",
   "verses": [
    {
@@ -1642,7 +1642,7 @@
     "q_ar": "قَالَ أَنَسٌ كُنَّا نَرَى أَوْ نَظُنُّ أَنَّ هَذِهِ الآيَةَ نَزَلَتْ فِيهِ وَفِي أَشْبَاهِهِ مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللَّهَ عَلَيْهِ"
    }
   ],
-  "body": "We all say sometimes: if I get the chance again, I'll do this and that. But how many of us actually keep our word when it comes?\n\nIn Sahih al-Bukhari, Anas ibn Malik (may Allah be pleased with him) tells about his uncle Anas ibn al-Nadr. He missed the Battle of Badr, so he said to the Prophet ﷺ: I was absent from the first battle you fought against the polytheists; if Allah lets me witness fighting them, Allah will see what I do.\n\nThen came the day of Uhud, and the Muslims were exposed and fell back. So he said: O Allah, I apologize to You for what these have done, meaning his companions, and I declare myself innocent before You of what those have done, meaning the polytheists. And he went forward, and Sa'd ibn Mu'adh met him, and he told him that he could smell the scent of Paradise from beyond Uhud. And he fought until he was martyred, and they found on him eighty-some wounds, some from sword blows, some from spear thrusts and some from arrows, and no one recognized him except his sister, by his fingertips.\n\nAnas says: we used to think, or suppose, that this ayah came down about him and those like him. Notice how careful the Companion is: he didn't say it for certain; he said, \"we think, or suppose.\" And this teaches you that the phrase \"it was revealed about so-and-so\" is sometimes the Companions' understanding that the man is included in the ayah. And Ibn 'Ashur says that the context of the ayah and its position in Surah Al-Ahzab require that it came down after the Battle of the Trench (al-Khandaq), and whatever the time of its revelation, what is meant is men who stood firm before the enemy; and among them he mentions Anas ibn al-Nadr, Hamzah and Mus'ab ibn 'Umayr, who were martyred on the day of Uhud.\n\nSo what does \"fulfilled his vow\" (*qada nahbah*) mean? The *nahb* is a vow, something a person binds himself to, such as a pledge and the like. So the one who \"fulfilled his vow\" kept his pledge to the very end, and {{33:23|among them is he who awaits}} means he is still on his pledge, waiting for his turn. Al-Muyassar explains that this one who waits is waiting for one of the two best outcomes: victory or martyrdom. And {{33:23|they did not alter [the terms of their commitment] by any alteration}} means they didn't change their pledge or break it.\n\nThe story tells you something simple: talk is easy, and keeping your word is the test. Anas ibn al-Nadr said one sentence, and he lived until he made it true with his deeds.",
+  "body": "We all say sometimes: if I get the chance again, I'll do this and that. But how many of us actually keep our word when it comes?\n\nIn Sahih al-Bukhari, Anas ibn Malik (may Allah be pleased with him) tells about his uncle Anas ibn al-Nadr. He missed the Battle of Badr, so he said to the Prophet ﷺ: I was absent from the first battle you fought against the polytheists; if Allah lets me witness fighting them, Allah will see what I do.\n\nThen came the day of Uhud, and the Muslims' ranks broke and they fell back. So he said: O Allah, I apologize to You for what these have done, meaning his companions, and I declare myself innocent before You of what those have done, meaning the polytheists. And he went forward, and Sa'd ibn Mu'adh met him, and he told him that he could smell the scent of Paradise from beyond Uhud. And he fought until he was martyred, and they found on him eighty-some wounds, some from sword blows, some from spear thrusts and some from arrows, and no one recognized him except his sister, by his fingertips.\n\nAnas says: we used to think, or suppose, that this ayah came down about him and those like him. Notice how careful the Companion is: he didn't say it for certain; he said, \"we think, or suppose.\" And this teaches you that the phrase \"it was revealed about so-and-so\" is sometimes the Companions' understanding that the man is included in the ayah. And Ibn 'Ashur says that the context of the ayah and its position in Surah Al-Ahzab require that it came down after the Battle of the Trench (al-Khandaq), and whatever the time of its revelation, what is meant is men who stood firm before the enemy; and among them he mentions Anas ibn al-Nadr, Hamzah and Mus'ab ibn 'Umayr, who were martyred on the day of Uhud.\n\nSo what does \"fulfilled his vow\" (*qada nahbah*) mean? The *nahb* is a vow, something a person binds himself to, such as a pledge and the like. So the one who \"fulfilled his vow\" kept his pledge to the very end, and {{33:23|among them is he who awaits}} means he is still on his pledge, waiting for his turn. Al-Muyassar explains that this one who waits is waiting for one of the two best outcomes: victory or martyrdom. And {{33:23|they did not alter [the terms of their commitment] by any alteration}} means they didn't change their pledge or break it.\n\nThe story tells you something simple: talk is easy, and keeping your word is the test. Anas ibn al-Nadr said one sentence, and he lived until he made it true with his deeds.",
   "src": [
    {
     "b": "tanwir",
