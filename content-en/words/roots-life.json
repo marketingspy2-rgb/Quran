@@ -5,7 +5,7 @@
    "group": "life",
    "title": "Al-Dunya (الدنيا): this world",
    "short": "The nearest",
-   "hook": "\"Al-dunya\" isn't a name, it's a description. It means: the nearest. Or the lowest.",
+   "hook": "\"Al-dunya\" isn't a name, it's a description. It means: the nearest. Or the lesser.",
    "core": [
     "*Al-dunya* (الدنيا) is the feminine of *al-adna* (الأدنى), \"the nearer.\" And *dunuww* (الدنوّ) means nearness. So when the Qur'an says *al-hayat al-dunya*, \"the life of this world,\" it is describing this life as the near one: the one right in front of you now, as opposed to the Hereafter (*al-akhirah*), which comes later.",
     "*Al-adna* also comes with the meaning of \"the lesser\" and \"the lower.\" So the name itself carries a judgment: a life that is near, and of less worth than the one after it.",
@@ -72,7 +72,7 @@
     "*Al-akhir* (الآخِر), \"the last,\" is the opposite of *al-awwal*, \"the first.\" And *al-akhirah* (الآخرة) is the home that comes after this home. The name itself reminds you that there is something after, and that what you're living in now is not the end.",
     "Among the names of Allah is *al-Akhir* (الآخِر), \"the Last\": the One who remains after everything has passed away.",
     "In many places the Qur'an pairs believing in Allah with believing in the Last Day, as if they were two ends: you believe in the One who began you, and you believe in the Day on which you return to Him.",
-    "A note on the count: the root comes {n:أخر} times, of which {n:أخر/آخِر} are the word *akhir*, with a long \"a\" and a kasra on the *kh* (\"last\"), as in \"the Last,\" \"the Hereafter\" and \"the later ones.\" Most of the rest is the word *akhar* (آخَر), with a fatha on the *kh*, which means \"other,\" plus the verbs of delaying."
+    "A note on the count: the root comes {n:أخر} times, of which {n:أخر/آخِر} are the word *akhir* (آخِر), with an \"i\" sound after the *kh* (\"last\"), as in \"the Last,\" \"the Hereafter\" and \"the later ones.\" Most of the rest is the word *akhar* (آخَر), with an \"a\" sound after the *kh*, which means \"other,\" plus the verbs of delaying."
    ],
    "senses": [
     {
@@ -429,7 +429,7 @@
     },
     {
      "t": "A shield they hide behind",
-     "d": "The hypocrites {{63:2|They have taken their oaths as a cover}}: they swear oaths to protect themselves. The word for \"cover\" is *junnah* (جُنّة), a shield.",
+     "d": "About the hypocrites: {{63:2|They have taken their oaths as a cover}}: they swear oaths to protect themselves. The word for \"cover\" is *junnah* (جُنّة), a shield.",
      "ref": "63:2",
      "lem": [
       "جُنَّة"
@@ -606,7 +606,7 @@
     },
     {
      "t": "Luxury",
-     "d": "Pharaoh's people left behind them {{44:27|And comfort wherein they were amused}}. The word for \"comfort\" here is *na'mah* (نَعمة), soft living.",
+     "d": "Pharaoh's people left behind them {{44:27|comfort wherein they were amused}}. The word for \"comfort\" here is *na'mah* (نَعمة), soft living.",
      "ref": "44:27",
      "lem": [
       "نَعْمَة"

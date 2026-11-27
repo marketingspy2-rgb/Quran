@@ -9,3 +9,4 @@
 - [other] 22.tadabbur: al-Khidr named as in the Arabic, no added description.
 - [term] 12.tadabbur: التقوى rendered "taqwa (mindfulness of Allah)".
 - [attribute] 15.tadabbur: لطيف خبير kept as Saheeh "Subtle and Acquainted"; al-Sa'di's explanation of His subtle knowledge translated literally.
+- [other] 11.word.w: data key (the ayah word shown in Arabic) had been translated "Protect (*qu*)"; review restored the Arabic قُوا; the meaning stays in 11.word.m.

@@ -7,5 +7,5 @@
 - [aqidah] 9.tadabbur: the one asking to return "isn't truthful in it, and would go back" (tafsir), and barzakh glossed as barrier between this world and the Hereafter, literal.
 - [aqidah] 23.tadabbur: sleep as "the lesser death", the soul kept or released, literal.
 - [aqidah] 28.tadabbur: Paradise attained "through Allah's mercy and bounty and righteous deeds" (al-Muyassar), literal.
-- [ruling] 14.amal: voluntary prayer "outside the times when prayer is disliked" (أوقات النهي), rendered as is.
+- [ruling] 14.amal: voluntary prayer "outside the times when voluntary prayer is prohibited" (أوقات النهي); review changed "disliked" to "prohibited" to match النهي.
 - [term] 21.tadabbur: taqwa glossed "mindfulness of Allah".
