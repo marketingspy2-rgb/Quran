@@ -39,6 +39,8 @@ function stageEn() {
   const en = path.join(root, 'content-en'), c = path.join(stage, 'content');
   for (const d of ['stories', 'narration', 'pages']) { fs.rmSync(path.join(c, d), { recursive: true, force: true }); fs.mkdirSync(path.join(c, d)); }
   fs.writeFileSync(path.join(c, 'glossary.json'), JSON.stringify({ words: [] }));
+  // Story pictures are placed by paragraph text, so the English edition uses its own list (content-en/illustrations.json).
+  fs.rmSync(path.join(c, 'illustrations.json'), { force: true });
   if (fs.existsSync(en)) fs.cpSync(en, c, { recursive: true });
   fs.symlinkSync(path.join(root, 'data'), path.join(stage, 'data'));
   return stage;
@@ -62,8 +64,8 @@ export function loadStories(base = root, en = false) {
 
 // content/illustrations.json: pictures inside the stories. Each must name a real story, a file in
 // public/illustrations, alt text, and the paragraph it follows. No people are ever drawn (project rule).
-export function loadIllustrations(stories) {
-  const f = path.join(root, 'content/illustrations.json');
+export function loadIllustrations(stories, base = root) {
+  const f = path.join(base, 'content/illustrations.json');
   if (!fs.existsSync(f)) return {};
   const { images } = JSON.parse(fs.readFileSync(f, 'utf8'));
   const bySlug = Object.fromEntries(stories.map(s => [s.slug, s]));
@@ -86,13 +88,13 @@ function build() {
   const stories = loadStories(croot, EN);
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
-  // The English edition has no narration and no story pictures yet: its copy of public/ leaves both out.
+  // The English edition has no narration, and shares the Arabic edition's picture files (../illustrations/): its copy of public/ leaves both out.
   fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations)([\\/]|$)/.test(src)) });
   if (EN) fs.copyFileSync(path.join(root, 'i18n/en/manifest.webmanifest'), path.join(out, 'manifest.webmanifest'));
 
   const glossary = JSON.parse(rc('content/glossary.json')).words;
-  // Story pictures are placed by Arabic paragraph text, so the English edition has none for now.
-  const art = EN ? {} : loadIllustrations(stories);
+  const art = loadIllustrations(stories, croot);
+  if (EN) for (const list of Object.values(art)) for (const f of list) f.dir = '../illustrations/';
   const glossUsed = {};
   const index = [];
   const files = [];
