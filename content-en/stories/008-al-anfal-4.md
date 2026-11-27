@@ -166,7 +166,7 @@ Go back to the start of the surah. The fourth ayah: {{8:4|Those are the believer
 
 And one ayah before the last: {{8:74|it is they who are the believers, truly. For them is forgiveness and noble provision}}.
 
-The same description: "the believers, truly"!
+The same description: {{8:4|Those are the believers, truly}}!
 
 But look at the difference. At the start, it begins with the heart: {{8:2|when Allah is mentioned, their hearts become fearful}}, and after that prayer and spending.
 

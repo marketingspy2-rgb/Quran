@@ -138,7 +138,7 @@ And do you remember Surah Hud? There the story of Noah is told in full, with the
 
 Noah, they called astray. And Hud (peace be upon him), they called a fool, and a liar.
 
-And how did he answer? {{7:67-68|O my people, there is not foolishness in me, but I am a messenger from the Lord of the worlds I convey to you the messages of my Lord, and I am to you a trustworthy adviser}}.
+And how did he answer? {{7:67-68|O my people, there is not foolishness in me, but I am a messenger from the Lord of the worlds. I convey to you the messages of my Lord, and I am to you a trustworthy adviser}}.
 
 {{7:68|a trustworthy adviser}}. He didn't answer an insult with an insult.
 

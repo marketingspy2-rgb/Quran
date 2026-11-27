@@ -1,4 +1,4 @@
-- [aqidah] 9:43 "May Allah pardon you": the reproach of the Prophet ﷺ and his *'ismah* (protection from error). Rendered "Allah gently reproached him"; the Arabic's editorial note kept. Please check the wording.
+- [aqidah] 9:43 "May Allah pardon you": the reproach of the Prophet ﷺ and his *'ismah* (protection from error). Rendered "Allah reproached him" (reviewer stories-r2 removed an added "gently", not in the Arabic; the Arabic's paraphrase سامحك الله kept as a prayer, "may Allah forgive you", matching the Saheeh token); the Arabic's editorial note kept. Please check the wording.
 - [aqidah] Al-Sa'di: the unique virtue of Abu Bakr in 9:40 and "the Muslims are unanimous that he is the one meant": translated as is.
 - [ruling] 9:41-42: going out to fight "in every situation"; the definition of a valid excuse (al-Sa'di). Translated faithfully, with the Arabic's own application to Fajr prayer.
 - [ruling] 9:52 "one of the two best things": victory or martyrdom; al-Sa'di "martyrdom, which is among the highest ranks of creation". Translated as is.

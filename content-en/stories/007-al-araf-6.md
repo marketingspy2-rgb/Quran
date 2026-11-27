@@ -130,7 +130,7 @@ The Arabic phrase here, *suqita fi aydihim*, literally means "it was dropped int
 
 {{7:150|And when Moses returned to his people, angry and grieved}}.
 
-Angry, and sad. Al-Sa'di says: "Because of the completeness of his jealousy for Allah, [blessings and] peace be upon him, and the perfection of his sincere care and compassion."
+Angry, and sad. Al-Sa'di says: "Because of the completeness of his protective zeal, [blessings and] peace be upon him, and the perfection of his sincere care and compassion."
 
 {{7:150|And he threw down the tablets and seized his brother by [the hair of] his head, pulling him toward him}}.
 

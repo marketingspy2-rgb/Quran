@@ -206,7 +206,7 @@ And who are the "men" of the Heights? Al-Sa'di says: "And what is correct about 
 
 They look at Paradise, and long for it. And when they turn toward the Fire: {{7:47|they say, "Our Lord, do not place us with the wrongdoing people}}.
 
-Then they speak to people they recognize among the people of the Fire. In this world they were big men. Money, children and status. {{7:48|saying, "Of no avail to you was your gathering and [the fact] that you were arrogant}}.
+Then they speak to people they recognize among the people of the Fire. In this world they were big men. Money, children and status. They say: {{7:48|"Of no avail to you was your gathering and [the fact] that you were arrogant}}.
 
 And they point to people in Paradise. In this world they were poor, and the big men used to laugh at them: {{7:49|Are these the ones whom you [inhabitants of Hell] swore that Allah would never offer them mercy}}.
 

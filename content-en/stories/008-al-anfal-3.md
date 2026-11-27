@@ -6,7 +6,7 @@ In the second episode, we heard the call: {{8:24|respond to Allah and to the Mes
 
 And now we go back to Badr. And we look at details we never used to notice.
 
-## The fifth
+## The one-fifth (*khumus*)
 
 {{8:41|And know that anything you obtain of war booty - then indeed, for Allah is one fifth of it and for the Messenger and for [his] near relatives and the orphans, the needy, and the [stranded] traveler, if you have believed in Allah and in that which We sent down to Our Servant on the day of criterion - the day when the two armies met. And Allah, over all things, is competent}}
 

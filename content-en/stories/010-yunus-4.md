@@ -267,7 +267,7 @@ And at the beginning: {{10:2|Have the people been amazed that We revealed [revel
 
 In other words: don't be amazed. This is the truth. Follow it.
 
-And remember Hud? Hud begins straight after Yunus: {{11:1|a Book whose verses are perfected}}. And we said that al-Biqa'i links it to the end of Yunus.
+And remember Surah Hud? It begins straight after Yunus: {{11:1|a Book whose verses are perfected}}. And we said that al-Biqa'i links it to the end of Yunus.
 
 ## Before it: Surah At-Tawbah
 

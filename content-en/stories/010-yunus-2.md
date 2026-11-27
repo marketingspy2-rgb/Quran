@@ -187,7 +187,7 @@ And here is an ayah you need to read slowly:
 Four qualities of the Qur'an:
 
 - **"Instruction"** (*maw'izah*, admonition). It alerts you. It warns you.
-- **"Healing for what is in the breasts."** It treats your heart.
+- {{10:57|Healing for what is in the breasts}}. It treats your heart.
 - **"Guidance."** It shows you the way.
 - **"Mercy."** Comfort and blessing.
 
@@ -234,7 +234,7 @@ And al-Sa'di draws out an important rule of fiqh (Islamic law): "This ayah is us
 
 Don't forbid anything on your own. What is lawful is lawful until evidence comes that forbids it.
 
-And remember Hud? {{11:18|And who is more unjust than he who invents a lie about Allah}}. Whoever says "this is forbidden" without evidence is inventing a lie about Allah.
+And remember Surah Hud? {{11:18|And who is more unjust than he who invents a lie about Allah}}. Whoever says "this is forbidden" without evidence is inventing a lie about Allah.
 
 {{10:60|Indeed, Allah is full of bounty to the people, but most of them are not grateful}}.
 

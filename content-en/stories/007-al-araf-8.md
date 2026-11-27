@@ -44,7 +44,7 @@ So what about anyone else? What about someone who tells you: I know your future?
 
 {{7:189|that he might dwell in security with her}}. Marriage is a place of rest (*sakan*). Comfort. And al-Sa'di says: "Because when she is from him, there arises between them such affinity and harmony as calls for each of them to find rest in the other."
 
-And al-Sa'di says that the start of the ayah is about Adam and Eve (Hawwa') (peace be upon them both), and then the talk turns to their descendants: "And this is a move from the individual to the kind." In other words, about the people who are given a child and name him "servant" (*'Abd*) of someone other than Allah, or who associate partners with Him.
+And al-Sa'di says that the start of the ayah is about Adam and Eve (Hawwa') (peace be upon them both), and then the talk turns to their descendants: "And this is a move from the particular to the general kind." In other words, about the people who are given a child and name him "servant" (*'Abd*) of someone other than Allah, or who associate partners with Him.
 
 And then the talk moves on to any couple from Adam's descendants: a light pregnancy, and then it grows heavy. And the mother and father pray: {{7:189|If You should give us a good [child], we will surely be among the grateful}}.
 
@@ -104,7 +104,7 @@ Your wife, or your husband, or your children, or your friends. Nobody is perfect
 
 **Enjoin what is good** (*al-'urf*). In other words, kind words and beautiful deeds.
 
-**Turn away from the ignorant.** Whoever insults you or is rude to you, don't answer him in the same way. Ignore him.
+{{7:199|turn away from the ignorant}}. Whoever insults you or is rude to you, don't answer him in the same way. Ignore him.
 
 ## When an impulse touches them
 
@@ -212,7 +212,7 @@ The ninth juz' holds the end of Al-A'raf (from the story of Shu'ayb) and the sta
 
 **Seeking refuge.** The end of Al-A'raf: {{7:200|then seek refuge in Allah}}, and the start of Al-Anfal holds the dispute that needs refuge to be sought.
 
-**Those who are near your Lord.** The end of Al-A'raf: the angels who are near Allah prostrate. And the start of Al-Anfal: {{8:12|when your Lord inspired to the angels, "I am with you}}. The same angels, coming down to give victory.
+{{7:206|those who are near your Lord}}. The end of Al-A'raf: the angels who are near Allah prostrate. And the start of Al-Anfal: {{8:12|when your Lord inspired to the angels, "I am with you}}. The same angels, coming down to give victory.
 
 In the next episode, we begin the eighth juz' with Surah Al-An'am. The surah of tawhid, proof after proof. And its beginning: {{6:1|[All] praise is [due] to Allah, who created the heavens and the earth and made the darkness and the light}}.
 

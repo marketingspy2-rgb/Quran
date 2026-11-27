@@ -131,7 +131,7 @@ Remember Surah Hud? The story of Noah (Nuh) was told in detail there. The ship, 
 
 In other words: gather, all of you. You and your idols. And plan it out clearly. And do to me whatever you want. And don't give me any delay.
 
-And remember Hud? Hud said the same thing: {{11:55|So plot against me all together; then do not give me respite}}.
+And remember Surah Hud? Hud said the same thing: {{11:55|So plot against me all together; then do not give me respite}}.
 
 Al-Sa'di says this stand is "a decisive proof and a tremendous sign of the truth of his message." Why? "Since he was alone, with no clan to protect him and no soldiers to shelter him."
 
@@ -206,7 +206,7 @@ Remember Surah Ar-Ra'd (The Thunder)? Like the foam. {{13:17|As for the foam, it
 
 {{10:82|And Allah will establish the truth by His words, even if the criminals dislike it}}.
 
-And remember Hud? Shu'ayb said: {{11:88|I only intend reform}}. And now: {{10:81|Indeed, Allah does not amend the work of corrupters}}. Allah is with the one who sets things right. (In Arabic, "reform" (*islah*) and "does not amend" (*la yuslihu*) come from the same root, *s-l-h*, "to set right.")
+And remember Surah Hud? Shu'ayb said: {{11:88|I only intend reform}}. And now: {{10:81|Indeed, Allah does not amend the work of corrupters}}. Allah is with the one who sets things right. (In Arabic, "reform" (*islah*) and "does not amend" (*la yuslihu*) come from the same root, *s-l-h*, "to set right.")
 
 In the last episode, Pharaoh drowns. And says "I believe." But too late. And the people of Jonah (Yunus), who believed when they saw the punishment coming, and Allah lifted it from them.
 

@@ -128,7 +128,7 @@ Why? Al-Sa'di says: because they were the people who knew magic best. "So they k
 
 In other words, everyone else might have doubts. But the magicians? They know the difference between a trick and the real thing. So when they saw the real thing, they couldn't stubbornly deny it.
 
-{{7:121-122|They said, "We have believed in the Lord of the worlds The Lord of Moses and Aaron}}.
+{{7:121-122|They said, "We have believed in the Lord of the worlds, The Lord of Moses and Aaron}}.
 
 A few minutes earlier: {{7:113|Indeed for us is a reward}}. And now: on their faces in prostration.
 

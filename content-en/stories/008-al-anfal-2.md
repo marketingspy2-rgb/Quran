@@ -220,7 +220,7 @@ And al-Sa'di explains *fitnah* here as: "idolatry (*shirk*), and turning people 
 
 And al-Sa'di says: "And whoever has Allah as his protector and helper, there is no fear for him."
 
-In the next episode: the fifth. And the day of criterion. And why Allah made each side see the other as few.
+In the next episode: the one-fifth (*khumus*) of the spoils. And the day of criterion. And why Allah made each side see the other as few.
 
 <details>
 <summary>Sources</summary>

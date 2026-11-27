@@ -86,7 +86,7 @@ Test yourself. Do you pray the dawn prayer (*Fajr*) in winter? Do you give chari
 
 The hypocrites came to the Prophet ﷺ making excuses. And the Prophet ﷺ, out of his mercy, accepted their excuses.
 
-And Allah gently reproached him. But look at how the reproach began: {{9:43|May Allah pardon you}}. Before He said "why," He said: Allah has pardoned you.
+And Allah reproached him. But look at how the reproach began: {{9:43|May Allah pardon you}}. Before He said "why," He said: may Allah forgive you.
 
 And al-Sa'di explains that the reproach was for giving them permission "without testing them, so that the truthful would become clear to him from the liar."
 
