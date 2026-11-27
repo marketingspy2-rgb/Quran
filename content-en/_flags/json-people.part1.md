@@ -1,0 +1,11 @@
+- [aqidah] 0.body / 0.src.1.q: the thousands who "died" and were brought back to life: rendered literally, as the Arabic takes the ayah at face value (no figurative reading added).
+- [arabic] 1.body: Saheeh names Talut and Jalut "Saul" and "Goliath"; prose uses "Saul (Talut)" and "Goliath (Jalut)" so it matches the tokens. Shamwil rendered "Shamwil (Samuel)".
+- [source] 3.src.2.q: al-Zamakhshari's text reads «عزيز» (likely a slip for عزير); rendered as 'Uzayr in the body and kept "'Uzayr" in the quote. Worth checking against the book.
+- [term] 6.body: taqwa rendered "fearing Allah (*taqwa*)"; "the righteous" kept as in Saheeh 5:27.
+- [other] 7.body: report from Ibn 'Abbas that the magicians "started the day as magicians and ended it as martyrs", and al-Sa'di's remark that no authentic hadith confirms the punishment: translated as given.
+- [aqidah] 8.body: the Sabbath-breakers turned into apes: rendered literally ("were turned, by Allah's permission, into apes"), as al-Sa'di says.
+- [other] 9.body: identification of the man with Bal'am or Umayyah ibn Abi al-Salt kept as reported views.
+- [arabic] 13.body: the point about khullifu ("were left behind") vs takhallafu ("stayed behind"), and zannu meaning certainty here, explained in prose.
+- [aqidah] 14.body: "he is not of your family": rendered with Ibn Kathir's statement that he was truly Noah's son, as in the Arabic.
+- [arabic] 17.body: rabbi in 12:23 ("my master" in Saheeh; Ibn 'Ashur gives Allah or al-'Azeez as two readings): explained in prose, token unchanged.
+- [arabic] 18.body: shaghafaha (love reaching the membrane of the heart) and murawadah (from rada yarudu) explained in prose; Saheeh's "impassioned her with love" kept.

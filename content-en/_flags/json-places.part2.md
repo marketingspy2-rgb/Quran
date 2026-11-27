@@ -1,0 +1,11 @@
+- [other] 30.src.3.q: al-Sa'di reports that the sandals were of donkey hide and comments "Allah knows best"; translated as given, without relying on the detail.
+- [arabic] 31.body: *qarar* explained as "a place to settle" (Ibn 'Ashur); Saheeh 23:50 renders it "level [areas]"; both noted in prose. The location (Damascus, al-Ramlah, Bayt al-Maqdis, Egypt) kept as disputed.
+- [other] 32.body: the companions of al-Rass (Falaj, Thamud's village, the people of Ya-Sin, the companions of the trench) kept as disputed.
+- [other] 33.body: the valley of the ants (al-Sham, al-Ta'if, Yemen) kept as disputed; the map point near al-Ta'if is approximate.
+- [arabic] 34.body: *sayl al-'arim*; Saheeh 34:16 renders it "the flood of the dam", which is one of Abu al-Su'ud's listed meanings; noted in prose.
+- [arabic] 35.body: *bid' sinin*; Saheeh 30:4 renders it "Within three to nine years" while al-Asma'i gives three to ten; noted in prose. Al-Rum rendered "the Romans (al-Rum, the Byzantines)" to match Saheeh's "Byzantines".
+- [other] 37.body: the town in Ya-Sin as Antioch, with Ibn Kathir's objection and al-Sa'di's refusal to name it: all kept.
+- [arabic] 39.body: *bi-batni Makkah*; Saheeh 48:24 renders it "within [the area of] Makkah"; the literal sense "hollow of Makkah" is explained in prose.
+- [arabic] 40.body: *qutila* (literally "were killed"), a supplication against them; Saheeh 85:4 renders it "Cursed were"; explained in prose.
+- [other] 41.body: Iram as a tribe vs a city; Ibn Kathir's warning about the city of gold and silver bricks is kept.
+- [arabic] 42.body: *ilaf* (being accustomed); Saheeh 106:1-2 renders it "accustomed security"; explained in prose.
