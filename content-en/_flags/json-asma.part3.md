@@ -1,0 +1,27 @@
+- [attribute] 47.mean/47.body: al-Mu'min rendered "the Giver of Security, the Bestower of Faith" (Saheeh 59:23 has only "Bestower of Faith"); al-Muhaymin "the Overseer". In 5:48 Saheeh renders muhayminan as "a criterion over it"; noted in prose that this is the word muhaymin.
+- [attribute] 49.body/49.src.4.q: Ibn 'Uthaymeen's hesitation over al-Hafiyy kept; "the attribute itself is established" rendered literally. al-Hafiyy glossed "the Ever-Gracious" after Saheeh 19:47.
+- [aqidah] 49.body: added a 9:114 token for "when it became clear to him he was an enemy of Allah, he disassociated himself" (al-Sa'di's wording follows the ayah).
+- [attribute] 50.athar.2/50.body: "you leave the 'how' to Him" and "we affirm the meaning as it came, and Allah knows best the 'how'" (الكيفية الله أعلم بها) kept literally; Ahl al-Sunnah method: "affirming the attributes, and denying any likeness to created things".
+- [hadith] 50.body: Ibn Kathir's note that the list of names is inserted (mudraj) in the hadith, rendered "inserted into the hadith".
+- [arabic] 51.body: samiyy (19:65) explained as literally "a namesake"; Saheeh renders "similarity".
+- [attribute] 52.body/52.src.1.q: "life that entails ... hearing, sight, power, knowledge and speech" rendered literally; "attributes of the essence" for صفات الذات.
+- [arabic] 53.body: ahad in affirmative vs negative sentences ("ma jani ahad") explained in one line.
+- [attribute] 54.body: al-Samad sayings incl. "the One who has no hollow (jawf) inside" and "does not eat or drink" rendered literally.
+- [arabic] 55.body: 2:30 nuqaddisu laka explained as literally "we sanctify for You"; Saheeh "sanctify You" fits only al-Sa'di's first option. ihtiras (Ibn 'Ashur) kept transliterated and explained.
+- [attribute] 56.mean/56.body/56.h.0.q: al-Zahir/al-Batin given Saheeh's "the Ascendant / the Intimate"; hadith "laysa dunaka shay'" rendered "there is nothing beyond You", then Ibn 'Uthaymeen's explanation "nothing stands as a barrier before Him". Hard to render: "duna" can mean beneath / beyond / short of; please check.
+- [attribute] 57.body/57.src.1.q/57.src.3.q: highness of essence: "above His servants, having risen over His Throne" (مستو على عرشه); al-Sa'di's three kinds of 'uluww (essence, prevailing, standing/qadr); "without likening them to anything and without asking how" kept for بلا تشبيه ولا تكييف. 57.src.4.q "the noses of kings are made small" kept literally (idiom for humbling).
+- [ruling] 58.body: 4:34 context (qawwam, nushuz explained as "she raises herself above obeying her husband"); only the end of the ayah tokened, as in the Arabic.
+- [arabic] 59.body/62.body/62.src.3.q: 24:25 al-haqq al-mubin: Saheeh renders "the perfect in justice"; explained in prose that the Arabic literally says "the Clear Truth". The names al-Haqq/al-Mubin rest on this ayah, so the mismatch matters.
+- [arabic] 60.hook/60.body: tashahhud wording "innaka Hamidun Majid" translated "You are Praiseworthy, Glorious" (hadith, our translation), while Saheeh 11:73 renders majid "Honorable"; noted in prose. 60.body/60.src.4.q: the two readings of 85:15 (al-Majidu / al-Majidi) explained as "the ending -u / -i".
+- [attribute] 61.body/61.src.3.q: 43:84 and 6:3: "He Himself is above His Throne, separate and distinct from His creation" for فوق عرشه بائن من خلقه. 61.src.1.q "nothing is worshipped except His Noble Face" (وجهه الكريم) kept literally.
+- [aqidah] 61.body: Ibn 'Uthaymeen's view that al-Lat derives from al-Ilah "according to one of the two views" kept; 50.body has Mujahid's view (from Allah).
+- [attribute] 63.mean/63.body: al-Jamil: "beautiful ... with a beauty that befits Him, whose 'how' we do not know"; "we affirm it for Allah as a reality, in the way that befits Him ... we don't imagine a 'how'".
+- [hadith] 64.body: grading: al-Tirmidhi hasan; al-Albani and Ahmad Shakir da'if; core meaning in Sahih Muslim. Translated as in the Arabic.
+- [attribute] 64.body/64.src.1.q: "His giving is a word and His punishment is a word"; speech as an attribute of action: "He speaks when He wills, with what He wills".
+- [attribute] 65 (whole entry): al-Hayiyy / haya' rendered "Modest" and "too shy to send them back", with "in the way that befits Him, not like the haya' of a created being". Hard to render: English "shy/modest" sounds weak; 2:26 Saheeh "not timid" (la yastahyi), explained in prose. Please check the wording of 65.mean, 65.hook and the title.
+- [hadith] 65.body/65.h.0.q: hasan gharib glossed; "some did not trace it back to the Prophet" for لم يرفعه.
+- [attribute] 66.body/66.src.2.q: al-Rafiq: "created things share names and differ in reality and in 'how'"; "the gentleness of Allah does not resemble the gentleness of anyone in His creation".
+- [aqidah] 67.body/67.src.3.q: Ibn 'Uthaymeen's rule that negation implies affirming the perfection of the opposite, rendered literally (the wall example kept).
+- [attribute] 68.body/68.src.1.q: al-Sayyid; 'izzat al-qadr rendered "might of standing"; asma' tawqifiyyah glossed "fixed by revelation". 3:39 sayyidan explained as literally "a master" (Saheeh "honorable").
+- [hadith] 68.h.0.q: "wa la yastajriyannakum al-shaytan" rendered "do not let Satan make you his agents".
+- [other] 64.h.0.k: the Arabic chapter name is cut off after "صلى الله"; rendered in full with ﷺ.

@@ -1,0 +1,14 @@
+- [aqidah] 69.body/69.h.1.q: medicine as a means, healing "by the permission of Allah"; "healing for bodies" from the Qur'an, al-Sa'di's restriction "for the believers who act upon it" kept.
+- [arabic] 69.src.4.q: grammar term sifah mushabbahah glossed "an adjective of a fixed quality"; the Arabic ends mid-sentence ("as came before at His saying"), kept as is.
+- [attribute] 70.body/70.src.0.q: al-Tayyib: "all His attributes, actions and words are good". 70.src.0.q "ومنا أيضا ما يكون لله" rendered "from us also, what is good is for Allah": the Arabic is elliptical, hard to render; please check.
+- [ruling] 70.body: haram food/drink/clothing and supplication not being answered, as in the hadith.
+- [ruling] 71.body: price-fixing ruling deliberately not discussed (as in the Arabic).
+- [attribute] 71 (whole entry): al-Qabid / al-Basit rendered "the Withholder / the Extender"; Saheeh 2:245 "withholds and grants abundance". 71.src.4.q/72.body: "every attribute connected to His will follows His wisdom" kept literally.
+- [attribute] 72.mean/72.body: al-Muqaddim / al-Mu'akhkhir rendered "the One who brings forward / the One who puts back". In the hadith, ma qaddamtu wa ma akhkhartu "what I have done before and what I have left until later" so the mirroring survives.
+- [aqidah] 72.body: 71:4 tokened inside a paraphrase of Noah's promise ("delay you for a specified term").
+- [arabic] 73.body/73.h.1.q: jadd kept transliterated and glossed "wealth" (al-Hasan), as the Arabic explains it.
+- [attribute] 74 (whole entry): al-Mannan rendered "the Bestower of Favors"; the blameworthy human "mannan" (one who reminds of his gifts) distinguished, as in the Arabic. 14:10 tokened for the nations' words "You are not but men like us" (paraphrased in the Arabic).
+- [hadith] 74.body: grading chain (al-Tirmidhi gharib from Thabit from Anas; al-Albani sahih) translated as in the Arabic.
+- [attribute] 75 (whole entry): al-Witr rendered "the Odd, the Single"; "by His essence has no need of anyone else" (مستغن بذاته عن غيره).
+- [attribute] 76 (whole entry): al-Muhsin: Ibn 'Uthaymeen's hesitation and the note that "Allah is Muhsin" was not found in the two Sahihs or the four Sunan kept exactly; the app says it is not presenting the name as settled.
+- [other] 73.h.0.k: كتاب فرض الخمس rendered "Book of the Obligation of the Khumus (the One-Fifth of War Gains)".
