@@ -161,3 +161,27 @@ test('a surah told page by page becomes one entry per mushaf page', () => {
   assert.throws(() => parsePages(pmd.replace('## صفحة ٣٧٧: ', '## صفحة ٣٧٧ '), '027-an-naml.md'), /page heading/);
   assert.throws(() => parsePages(pmd, '027-an-naml-1.md'), /name must look like/);
 });
+
+test('illustrations sit after the paragraph they name, and a wrong anchor fails the build', async () => {
+  const { placeFigures } = await import('../scripts/story.mjs');
+  const s = parseStory(md, '112-al-ikhlas.md');
+  const figs = placeFigures(s, [{ file: 'x.webp', after: 'أول فقرة فيها', alt: 'وصف', caption: 'تعليق' }]);
+  assert.strictEqual(figs[0].at, 0);
+  const html = renderStory(s, null, [], figs).html;
+  assert.match(html, /<\/p>\n<figure class="art"><img src="illustrations\/x\.webp" alt="وصف"[^>]*><figcaption>تعليق<\/figcaption><\/figure>\n<p/);
+  assert.throws(() => placeFigures(s, [{ file: 'y.webp', after: 'كلام مو موجود', alt: 'وصف' }]), /matches 0 paragraphs/);
+});
+
+test('every illustration in content/illustrations.json finds its story, file and paragraph', async () => {
+  const { loadIllustrations } = await import('../scripts/build.mjs');
+  const art = loadIllustrations(loadStories());
+  assert.ok(Object.values(art).flat().length >= 1);
+});
+
+test('an illustration can open a section by its exact heading', async () => {
+  const { placeFigures } = await import('../scripts/story.mjs');
+  const s = parseStory('# الإخلاص\n\nقصة.\n\n## البداية\n\nفقرة عن البداية.\n\n## النهاية\n\nفقرة.', '112-al-ikhlas.md');
+  const [f] = placeFigures(s, [{ file: 'x.webp', heading: 'البداية', alt: 'وصف' }]);
+  assert.strictEqual(s.paras[f.at].k, 'h');
+  assert.throws(() => placeFigures(s, [{ file: 'x.webp', heading: 'البدا', alt: 'وصف' }]), /matches 0/);
+});

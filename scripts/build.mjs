@@ -6,7 +6,7 @@ import crypto from 'node:crypto';
 import os from 'node:os';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
-import { parseStory, parsePages, parseStoryEn, renderStory, renderSources } from './story.mjs';
+import { parseStory, parsePages, parseStoryEn, renderStory, renderSources, placeFigures } from './story.mjs';
 import { translateSource, leftovers } from './i18n.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
@@ -60,23 +60,46 @@ export function loadStories(base = root, en = false) {
   return stories;
 }
 
+// content/illustrations.json: pictures inside the stories. Each must name a real story, a file in
+// public/illustrations, alt text, and the paragraph it follows. No people are ever drawn (project rule).
+export function loadIllustrations(stories) {
+  const f = path.join(root, 'content/illustrations.json');
+  if (!fs.existsSync(f)) return {};
+  const { images } = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const bySlug = Object.fromEntries(stories.map(s => [s.slug, s]));
+  const out = {};
+  for (const im of images) {
+    const s = bySlug[im.story];
+    if (!s) throw new Error(`illustrations: no story "${im.story}"`);
+    if (!im.alt) throw new Error(`illustrations: ${im.file} needs alt text`);
+    if (!fs.existsSync(path.join(root, 'public/illustrations', im.file))) throw new Error(`illustrations: missing public/illustrations/${im.file}`);
+    (out[im.story] = out[im.story] || []).push(im);
+  }
+  for (const k of Object.keys(out)) out[k] = placeFigures(bySlug[k], out[k]);
+  const n = images.length;
+  if (n) console.log(`  illustrations: ${n} pictures in ${Object.keys(out).length} stories`);
+  return out;
+}
+
 function build() {
   if (EN) { croot = stageEn(); process.env.QISAS_LANG = 'en'; }
   const stories = loadStories(croot, EN);
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
-  // The English edition has no narration: its copy of public/ leaves the Arabic audio out.
-  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/]audio([\\/]|$)/.test(src)) });
+  // The English edition has no narration and no story pictures yet: its copy of public/ leaves both out.
+  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations)([\\/]|$)/.test(src)) });
   if (EN) fs.copyFileSync(path.join(root, 'i18n/en/manifest.webmanifest'), path.join(out, 'manifest.webmanifest'));
 
   const glossary = JSON.parse(rc('content/glossary.json')).words;
+  // Story pictures are placed by Arabic paragraph text, so the English edition has none for now.
+  const art = EN ? {} : loadIllustrations(stories);
   const glossUsed = {};
   const index = [];
   const files = [];
   for (const s of stories) {
     const narrFile = path.join(croot, 'content/narration', s.file.replace(/\.md$/, '.json'));
     const narration = fs.existsSync(narrFile) ? JSON.parse(fs.readFileSync(narrFile, 'utf8')) : null;
-    const { html, report } = renderStory(s, narration, glossary);
+    const { html, report } = renderStory(s, narration, glossary, art[s.slug] || []);
     for (const id of report.glossed) (glossUsed[id] = glossUsed[id] || []).push(s.slug);
     if (narration) {
       const ratio = report.matched / report.words;
