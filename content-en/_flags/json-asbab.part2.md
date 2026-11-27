@@ -1,0 +1,20 @@
+- [hadith] general: almost every unit cites Sahih al-Bukhari or Sahih Muslim; "authentic (sahih)" glossed at first use (35.body); no weak or mursal grading in this part.
+- [other] unmarked ayahs made tokens (prep missed them): 24.src.3.q (4:128), 25.title (4:19), 26.h.0.q (33:5), 28.h.0.q (8:9), 28.src.1.q (8:10), 29.h.0.q / 29.h.1.q (3:128), 30.h.0.q (3:122), 31.h.1.q / 31.src.2.q (3:173), 32.h.1.q / 32.body / 32.src.2.q (33:23), 33.h.0.q / 33.body / 33.src.1.q (4:94), 35.src.1.q (9:118), 36.src.1.q (5:6), 37.body (2:196), 38.src.0.q (48:24), 40.h.0.q (4:176), 40.h.1.q (4:11), 41.src.1.q (5:101), 42.h.0.q (5:93); hook 24.hook "settlement is best" (4:128). Tafsir paraphrases that alter the ayah wording (al-Muyassar in 24.src.2.q, 29.src.2.q, 38.src.2.q, 43.src.2.q) left as plain translation.
+- [ruling] 24.*: wife giving up her right to maintenance and her share of nights (al-qasm) to stay married; rendered faithfully.
+- [ruling] 25.*: Jahiliyyah custom of inheriting a dead man's wife; Ibn 'Ashur's "putting women in the place of inherited property" kept.
+- [ruling] 26.*: adoption, *mawla* rendered "freed servant (mawla)"; al-Sa'di "binding, not permitted" kept.
+- [ruling] 27.*: obeying parents vs shirk (29:8, 31:15); "obeying them in disobedience to Allah" kept.
+- [aqidah] 28.body: angels at Badr "part of the unseen, which we believe in ... without adding details" kept.
+- [hadith] 29.*: three differing reasons for 3:128 (Uhud, qunut against named Qurashis, Bi'r Ma'unah); Ibn 'Ashur's reading "he was reminded of this ayah" kept; the named men later became Companions (al-Sa'di, al-Tirmidhi).
+- [other] 30.src.0.q: Ibn 'Ashur calls the clans' inclination "satanic" (الهم الشيطاني); kept literally.
+- [other] 30.*, 30.src.2.q: 'Abdullah ibn Ubayy called "the hypocrite" (al-Muyassar); kept.
+- [other] 33.*: Companions killing a man who greeted them with salam; al-Sa'di "a mistake as to what was really the case"; rendered without softening.
+- [hadith] 32.body / 32.h.1.q: Anas "we used to think, or suppose" kept as non-certain; Ibn 'Ashur dates 33:23 after al-Khandaq.
+- [term] 34.*: al-daniyyah rendered "humiliation" (hadith) / "something lesser, that involves giving in" (prose).
+- [attribute] none difficult; 28.h.0.q "Allah, the Mighty and Majestic" for عز وجل.
+- [arabic] 35.body: *khullifu* (9:118) "left behind" vs Ka'b's sense "deferred"; explained in prose, Saheeh token kept.
+- [arabic] 40.body: Saheeh 4:176 hides the word *kalalah*; added a short bracket note "(The Arabic word behind ... is *al-kalalah*)".
+- [arabic] 41.body: Saheeh "Allah has pardoned that which is past" (5:101) vs al-Muyassar's reading "Allah left these things, sparing His servants"; both rendered as given, not reconciled.
+- [ruling] 36.*: tayammum, which ayah (An-Nisa' vs Al-Ma'idah); 37.*: fidyah for shaving in ihram (half a sa' per poor person, a sheep "for the poor of the Sanctuary"); 42.*: wine prohibition in stages; 43.*: entering houses from the back. Rendered faithfully.
+- [other] 39.*: "the Jews" asking about the soul; rendered as in the Arabic.
+- [term] chapter names: كتاب الجزية والموادعة "Book of the Jizyah and Truces"; كتاب المغازى "Book of Military Expeditions (al-Maghazi)"; كتاب الجهاد والسير "Book of Jihad and Military Expeditions"; كتاب الفرائض "Book of the Laws of Inheritance"; كتاب التيمم "Book of Tayammum (Dry Ablution)".
