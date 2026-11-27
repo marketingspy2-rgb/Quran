@@ -778,7 +778,7 @@ And Ad-Dukhan (The Smoke), a surah that warns Quraysh, conveys sentences from Mo
 
 [[44:17-21]]
 
-[[44:18|Render to me the servants of Allah]]: hand over to me the servants of Allah. He called them the servants of Allah, not the slaves of Pharaoh. And [[44:18|Indeed, I am to you a trustworthy messenger]]. And [[44:19|Be not haughty with Allah]]: don't be arrogant toward Allah. In the Arabic this is the very same word Al-Qasas began with: Pharaoh 'ala, "exalted himself"; here it's la ta'lu, "do not exalt yourselves." And then a sentence that shows he'd heard a threat: [[44:20|And indeed, I have sought refuge in my Lord and your Lord, lest you stone me]]. And last, an offer with fairness in it: [[44:21|But if you do not believe me, then leave me alone]]. If you don't want to believe me, leave me be. Nothing for me and nothing against me.
+[[44:18|Render to me the servants of Allah]]: hand over to me the servants of Allah. He called them the servants of Allah, not the slaves of Pharaoh. And [[44:18|Indeed, I am to you a trustworthy messenger]]. And [[44:19|Be not haughty with Allah]]: don't be arrogant toward Allah. In the Arabic this is the very same word Al-Qasas began with: {{28:4|Indeed, Pharaoh exalted himself}}, where the Arabic verb is 'ala; here it's la ta'lu, "do not exalt yourselves." And then a sentence that shows he'd heard a threat: [[44:20|And indeed, I have sought refuge in my Lord and your Lord, lest you stone me]]. And last, an offer with fairness in it: [[44:21|But if you do not believe me, then leave me alone]]. If you don't want to believe me, leave me be. Nothing for me and nothing against me.
 
 Now Pharaoh had heard. And what was his reply?
 
@@ -914,7 +914,7 @@ And then two ayahs in the very same letters in Al-A'raf and Ash-Shu'ara', withou
 
 [[7:107-108]]
 
-[[7:107|a serpent, manifest]]. Do you remember what it was at the Mount? A snake {{27:10|writhing as if it were a snake}}; the Arabic word here is jann. And here a thu'ban, a serpent, the big, huge one. And "manifest": clear, not imagination or a trick of the eye. Al-Sa'di says: "Apparent to everyone, not imagination or illusion." And this time Moses didn't turn and flee, and wasn't afraid. What he'd trained for alone in the valley, he did before the throne, standing firm.
+[[7:107|a serpent, manifest]]. Do you remember what it was at the Mount? A snake (hayyah), and {{27:10|writhing as if it were a snake}}, where the Arabic word for this last "snake" is jann, the small, quick one. And here a thu'ban, a serpent, the big, huge one. And "manifest": clear, not imagination or a trick of the eye. Al-Sa'di says: "Apparent to everyone, not imagination or illusion." And this time Moses didn't turn and flee, and wasn't afraid. What he'd trained for alone in the valley, he did before the throne, standing firm.
 
 [[7:108|And he drew out his hand; thereupon it was white for the observers]]. "Drew out": he brought it out of his garment. And "for the observers": meaning everyone in the council saw it, not just one or two.
 
@@ -1780,7 +1780,7 @@ And this explains for you why each surah told it in its own way. Because each su
 
 Ta-Ha came down to tell the Prophet ﷺ {{20:2|We have not sent down to you the Qur'an that you be distressed}}, so it told him the story tenderly: I have chosen you, {{20:39|that you would be brought up under My eye}}, I produced you for Myself, fear not.
 
-And Ash-Shu'ara' came down to people who demanded signs and were stubborn, so it told it confrontation after confrontation, and ended it with the refrain: {{26:8|but most of them were not to be believers}}.
+And Ash-Shu'ara' came down to people who demanded signs and were stubborn, so it told it confrontation after confrontation, and ended it with the refrain: {{26:67|but most of them were not to be believers}}.
 
 And Al-Qasas came down while the believers were oppressed, so it began with the baby in the box, and showed them how the oppressed inherit the land.
 

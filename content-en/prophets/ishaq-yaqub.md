@@ -194,7 +194,7 @@ And Surah Sad gathers the three in one praise:
 
 And [[38:46|Indeed, We chose them for an exclusive quality: remembrance of the home of the Hereafter]]: the "home" here is the Hereafter. Al-Sa'di says: "We made remembrance of the Hereafter be in their hearts, and working for it the purest part of their time." In other words, what set them apart from others was that the Hereafter never left their minds.
 
-And why Sad in particular? The surah from its start tells the Prophet ﷺ to be patient with what they say and to remember Our servants. And Ibn 'Ashur says they were mentioned here "so that the Prophet ﷺ would follow the example of all three of them in strength in establishing the religion and insight into the realities of things."
+And why Sad in particular? The surah from its start tells the Prophet ﷺ: {{38:17|Be patient over what they say and remember}} Our servants. And Ibn 'Ashur says they were mentioned here "so that the Prophet ﷺ would follow the example of all three of them in strength in establishing the religion and insight into the realities of things."
 
 And the Prophet ﷺ gathered this household in one sentence. In the hadith narrated by al-Bukhari he said: "The noble one, son of the noble one, son of the noble one, son of the noble one: Joseph son of Jacob son of Isaac son of Abraham." Four in a row, each a prophet, son of a prophet.
 

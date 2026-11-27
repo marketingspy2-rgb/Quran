@@ -254,8 +254,8 @@ Three orchards and a land. And the lesson in all four is one, but each story gra
 
 And what stays with you from Sheba?
 
-That the destruction didn't come from poverty or from an enemy. It came from boredom. People who had a good land, a forgiving Lord and a safe road, and their first mistake was that they turned their faces away, and their last mistake was that they grew tired of the ease itself. And that the difference between the household of David and the people of Sheba wasn't in how much they were given. Both were given a great deal. The difference was in one word said to both: be grateful. One did it, and one turned away.
+That the destruction didn't come from poverty or from an enemy. It came from boredom. People who had a good land, {{34:15|a forgiving Lord}} and a safe road, and their first mistake was that they turned their faces away, and their last mistake was that they grew tired of the ease itself. And that the difference between the household of David and the people of Sheba wasn't in how much they were given. Both were given a great deal. The difference was in one word said to both: be grateful. One did it, and one turned away.
 
-And that Satan, in all of this, had no authority over them.
+And that Satan, in all of this, {{34:21|had over them no authority}}.
 
 ?? If you wrote a list today of the things you consider guaranteed in your life, what would be the first three things on it? And when did you last give thanks for them?
