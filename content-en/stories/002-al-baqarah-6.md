@@ -176,9 +176,9 @@ And who are the patient?
 
 Let's understand these words. Because a lot of people say them without understanding them.
 
-**Indeed we belong to Allah.** Meaning: I am owned by Allah. My child is owned by Allah. My money is owned by Allah. Al-Sa'di says: "So nothing of ourselves or our wealth belongs to us." So when He takes something, He's taking what is His.
+{{2:156|Indeed we belong to Allah}}. Meaning: I am owned by Allah. My child is owned by Allah. My money is owned by Allah. Al-Sa'di says: "So nothing of ourselves or our wealth belongs to us." So when He takes something, He's taking what is His.
 
-**And indeed to Him we will return.** Meaning: I too am going back to Him. The one who has gone has only gone ahead of me. And al-Sa'di says: "So if we are patient and seek the reward from Allah, we will find our reward in full with Him."
+{{2:156|and indeed to Him we will return}}. Meaning: I too am going back to Him. The one who has gone has only gone ahead of me. And al-Sa'di says: "So if we are patient and seek the reward from Allah, we will find our reward in full with Him."
 
 These words carry surrender, and they carry hope.
 

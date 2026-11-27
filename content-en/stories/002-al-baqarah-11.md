@@ -2,7 +2,7 @@
 
 # Al-Baqarah: Episode 11: But [I ask] only that my heart may be satisfied
 
-In Episode 10, we read the Verse of the Throne (Ayat al-Kursi) one sentence at a time: {{2:255|the Ever-Living, the Sustainer of [all] existence}}, who never sleeps. And {{2:256|There shall be no compulsion in [acceptance of] the religion}}. And {{2:257|Allah is the ally of those who believe. He brings them out from darknesses into the light}}.
+In Episode 10, we read Ayat al-Kursi (the Verse of the Throne) one sentence at a time: {{2:255|the Ever-Living, the Sustainer of [all] existence}}, who never sleeps. And {{2:256|There shall be no compulsion in [acceptance of] the religion}}. And {{2:257|Allah is the ally of those who believe. He brings them out from darknesses into the light}}.
 
 Now, three stories. All of them about the same question: how does Allah give life to the dead? And remember the aim of the surah? The resurrection.
 
@@ -264,7 +264,7 @@ You see him and say: this one doesn't need anything. His clothes are clean. He d
 
 And al-Sa'di mentions: "Rather, if a request does come from them when they need it, they do not press the one they ask."
 
-Go looking for them. Because they won't come to you. Your neighbour, maybe. Your relative, maybe.
+Go looking for them. Because they won't come to you. Your neighbor, maybe. Your relative, maybe.
 
 {{2:274|Those who spend their wealth [in Allah 's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve}}.
 

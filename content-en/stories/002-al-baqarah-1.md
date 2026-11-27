@@ -274,7 +274,7 @@ There are several reports about why it came down: it is said the hypocrites obje
 
 What matters is that the reply came clearly: why not?
 
-Al-Sa'di explains: "Because examples contain wisdom and make the truth clear, and Allah is not shy of the truth."
+Al-Sa'di explains: "Because examples contain wisdom and make the truth clear, and {{33:53|Allah is not shy of the truth}}."
 
 And think about the mosquito. Tiny. But it has eyes, and wings, and a complete system. And the whole of mankind together couldn't create a single one.
 

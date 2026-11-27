@@ -136,7 +136,7 @@ Al-Sa'di explains: "They sought victory through this prophet, and threatened the
 
 The Prophet ﷺ they had been waiting for came. And he turned out to be an Arab, not one of them. So they disbelieved.
 
-And al-Sa'di says: "They disbelieved in him out of transgression and envy, that Allah would send down His favor upon whom He wills from among His servants."
+And al-Sa'di says: "They disbelieved in him out of transgression and envy, {{2:90|that Allah would send down His favor upon whom He wills from among His servants}}."
 
 Envy. He knows it's the truth. But he can't bear that it came to someone else.
 

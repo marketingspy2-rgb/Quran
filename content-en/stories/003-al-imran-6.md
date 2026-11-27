@@ -18,7 +18,7 @@ And now, after the battle. And the wound is still open.
 
 "If." The most dangerous word after a disaster.
 
-If only he hadn't gone. If only he hadn't travelled. If only he hadn't gone out that day.
+If only he hadn't gone. If only he hadn't traveled. If only he hadn't gone out that day.
 
 And al-Sa'di says that they "are objecting to the decree (*qadar*)." And he says: "And this is a lie on their part."
 

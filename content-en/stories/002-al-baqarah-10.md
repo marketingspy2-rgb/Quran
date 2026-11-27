@@ -162,15 +162,15 @@ Al-Sa'di explains that Allah made them differ in rank "through the praiseworthy 
 
 {{2:254|O you who have believed, spend from that which We have provided for you before there comes a Day in which there is no exchange and no friendship and no intercession}}.
 
-A Day with no trading in which you could buy your rescue. No friendship that will help you. And no string-pulling will help, except the intercession Allah permits for those He is pleased with. And you'll see this in a moment in the Verse of the Throne: {{2:255|except by His permission}}.
+A Day with no trading in which you could buy your rescue. No friendship that will help you. And no string-pulling will help, except the intercession Allah permits for those He is pleased with. And you'll see this in a moment in Ayat al-Kursi: {{2:255|except by His permission}}.
 
 {{2:254|And the disbelievers - they are the wrongdoers}}.
 
-## The Verse of the Throne
+## Ayat al-Kursi
 
 {{2:255|Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great}}
 
-And here is the ayah: Ayat al-Kursi, the Verse of the Throne.
+And here is the ayah: Ayat al-Kursi, the Verse of the *Kursi*, which English speakers often call the Verse of the Throne.
 
 Al-Sa'di says: "This noble ayah is the greatest of the ayahs of the Qur'an, the most excellent of them, and the most majestic."
 
@@ -222,9 +222,9 @@ In other words, it doesn't tire Him. He preserves the heavens and the earth, and
 
 {{2:255|And He is the Most High, the Most Great}}.
 
-And al-Sa'di says: "And He is the Most High in His Essence, above His Throne; the Most High in His dominance over all creatures; the Most High in His worth, through the perfection of His attributes." In other words: Allah is above everything, above His heavens, risen over His Throne, His attributes are the highest attributes, and everything is under His dominance.
+And al-Sa'di says: "And He is the Most High in His Essence, above His Throne; the Most High in His dominance over all creatures; the Most High in His rank, through the perfection of His attributes." In other words: Allah is above everything, above His heavens, risen over His Throne, His attributes are the highest attributes, and everything is under His dominance.
 
-And this ayah has a special virtue. In Sahih al-Bukhari there is the story of Abu Hurayrah (may Allah be pleased with him) with the devil who said to him: "When you go to your bed, recite the Verse of the Throne, and there will not cease to be a guardian over you from Allah, and no devil will come near you until morning." And the Prophet ﷺ said: "He told you the truth, though he is a great liar." And it is reported from Abu Umamah (may Allah be pleased with him) that the Prophet ﷺ said: "Whoever recites the Verse of the Throne after every obligatory prayer, nothing will prevent him from entering Paradise except dying," narrated by al-Nasa'i in al-Kubra and by Ibn Hibban, and Ibn Kathir said its chain of narration meets al-Bukhari's conditions.
+And this ayah has a special virtue. In Sahih al-Bukhari there is the story of Abu Hurayrah (may Allah be pleased with him) with the devil who said to him: "When you go to your bed, recite Ayat al-Kursi, and there will not cease to be a guardian over you from Allah, and no devil will come near you until morning." And the Prophet ﷺ said: "He told you the truth, though he is a great liar." And it is reported from Abu Umamah (may Allah be pleased with him) that the Prophet ﷺ said: "Whoever recites Ayat al-Kursi after every obligatory prayer, nothing will prevent him from entering Paradise except dying," narrated by al-Nasa'i in al-Kubra and by Ibn Hibban, and Ibn Kathir said its chain of narration meets al-Bukhari's conditions.
 
 (Reciting it after every prayer is in a hadith narrated by al-Nasa'i, and before sleep in the story of Abu Hurayrah with the devil in Sahih al-Bukhari; to be checked. Editorial note that needs review.)
 
@@ -266,6 +266,6 @@ In the next episode, three stories about life and death. Nimrod saying: I give l
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: who the people of the thousands were; the chest; David and Goliath; the hadith of the greatest ayah; the Kursi; the hadiths on reciting the Verse of the Throne; the ayah "no compulsion."
+- Editorial notes that need review: who the people of the thousands were; the chest; David and Goliath; the hadith of the greatest ayah; the Kursi; the hadiths on reciting Ayat al-Kursi; the ayah "no compulsion."
 
 </details>

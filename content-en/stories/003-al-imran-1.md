@@ -172,7 +172,7 @@ Five qualities. And stop at the last one: {{3:17|before dawn}}. The Arabic word,
 
 Why that time in particular? Because it has a special virtue. The Prophet ﷺ said, and the hadith is in the two Sahihs, al-Bukhari and Muslim: "Our Lord, blessed and exalted is He, descends every night to the lowest heaven when the last third of the night remains, and says: Who is calling upon Me, so that I may answer him? Who is asking of Me, so that I may give him? Who is asking My forgiveness, so that I may forgive him?" And on top of that, it's a time when no one sees you and no one praises you. Just you and your Lord.
 
-And al-Biqa'i says that describing the God-fearing with faith, prayer, patience, truthfulness, devout obedience, spending and seeking forgiveness is something "that many of the varied styles of this surah turn back to." In other words, you'll see these qualities come back again and again in the surah.
+And al-Biqa'i says that describing the God-fearing with faith, supplication, patience, truthfulness, devout obedience, spending and seeking forgiveness is something "that many of the varied styles of this surah turn back to." In other words, you'll see these qualities come back again and again in the surah.
 
 ## Allah witnesses
 

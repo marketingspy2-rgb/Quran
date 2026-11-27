@@ -242,13 +242,13 @@ And Jesus (peace be upon him) will come down at the end of time, and al-Sa'di sa
 
 ## Like that of Adam
 
-{{3:59|Indeed, the example of Jesus to Allah is like that of Adam. He created Him from dust; then He said to him, "Be," and he was}}
+{{3:59|Indeed, the example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, "Be," and he was}}
 
 {{3:60|The truth is from your Lord, so do not be among the doubters}}
 
 And here is the argument that silences.
 
-{{3:59|Indeed, the example of Jesus to Allah is like that of Adam. He created Him from dust; then He said to him, "Be," and he was}}.
+{{3:59|Indeed, the example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, "Be," and he was}}.
 
 The delegation of Najran said: Jesus has no father, so he must be the son of God!
 

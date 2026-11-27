@@ -86,7 +86,7 @@ So they asked. And the answer:
 
 And al-Sa'di mentions: "Because the believing woman, however plain she may be, is better than the polytheist woman, however beautiful she may be."
 
-And al-Sa'di points out that the ayah in Al-Ma'idah made an exception for the women of the People of the Scripture: {{5:5|chaste women from among those who were given the Scripture before you}}. As for a Muslim woman, she never marries a man who isn't a Muslim: "and this is general, with no exception."
+And al-Sa'di points out that the ayah in Al-Ma'idah made an exception for the women of the People of the Scripture: {{5:5|chaste women from among those who were given the Scripture}}. As for a Muslim woman, she never marries a man who isn't a Muslim: "and this is general, with no exception."
 
 Beauty fades. And religion remains.
 
@@ -230,7 +230,7 @@ Even in divorce. Even in separation. Don't forget the good times you shared.
 
 And al-Sa'di says that dealing with people comes in two levels: "Either justice and fairness, which is obligatory, and that is taking what is due and giving what is due; or graciousness and kindness, which is giving what is not obligatory and being easygoing about one's rights."
 
-And he says: "So a person should not forget this level, even at some times."
+And he says: "So a person should not forget this level, even if only at some times."
 
 Don't let your whole relationship be accounting. You get this, and I owe that. Leave some graciousness in it.
 

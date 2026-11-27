@@ -100,7 +100,7 @@ And Allah speaks to them:
 
 {{3:140|If a wound should touch you - there has already touched the [opposing] people a wound similar to it}}.
 
-The meaning: you were wounded, and they were wounded at Badr. And al-Sa'di says: "So you and they are equal in wounds, but you hope from Allah for what they do not hope for."
+The meaning: you were wounded, and they were wounded at Badr. And al-Sa'di says: "So you and they are equal in wounds, but {{4:104|you expect from Allah that which they expect not}}."
 
 {{3:140|And these days [of varying conditions] We alternate among the people}}.
 

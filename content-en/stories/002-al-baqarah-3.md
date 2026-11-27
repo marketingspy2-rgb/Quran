@@ -208,7 +208,7 @@ But no. A second question:
 
 {{2:69|He said, "He says, 'It is a yellow cow, bright in color - pleasing to the observers}}.
 
-Yellow. A strong colour. Beautiful.
+Yellow. A strong color. Beautiful.
 
 And a third question:
 
@@ -216,7 +216,7 @@ And a third question:
 
 {{2:71|He said, "He says, 'It is a cow neither trained to plow the earth nor to irrigate the field, one free from fault with no spot upon her.'}}
 
-In other words, it had never worked ploughing the fields. Or drawing water. It had no defect. And no other colour on it.
+In other words, it had never worked ploughing the fields. Or drawing water. It had no defect. And no other color on it.
 
 {{2:71|They said, "Now you have come with the truth."}}
 

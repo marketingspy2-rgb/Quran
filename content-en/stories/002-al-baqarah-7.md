@@ -191,7 +191,7 @@ And it is narrated with a weak (*da'if*) chain that some people asked the Prophe
 
 {{2:186|And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me}}.
 
-And notice something amazing. In most of the Qur'an, when they ask the Prophet ﷺ something, the answer comes: "Say." {{2:189|They ask you, [O Muhammad], about the new moons. Say}}. They ask you about wine: say.
+And notice something amazing. In most of the Qur'an, when they ask the Prophet ﷺ something, the answer comes: "Say." {{2:189|They ask you, [O Muhammad], about the new moons. Say}}. {{2:219|They ask you about wine}}: say.
 
 But here? There's no "Say." Allah answered directly: {{2:186|indeed I am near}}.
 

@@ -142,7 +142,7 @@ It's not just reading the letters. It's walking behind it.
 
 {{2:123|And fear a Day when no soul will suffice for another soul at all, and no compensation will be accepted from it, nor will any intercession benefit it, nor will they be aided}}
 
-Remember Episode 2? The same call, in almost the same words: {{2:47|O Children of Israel, remember My favor}}. And Ibn Kathir says it "was repeated here for emphasis, and to urge them to follow the Messenger, the unlettered Prophet, whose description they find in their books." In other words: remember Allah's favor upon you, and don't let envy make you call the Prophet ﷺ a liar because he came from the Arabs.
+Remember Episode 2? The same call, in almost the same words: {{2:47|O Children of Israel, remember My favor}}. And Ibn Kathir says it "was repeated here for emphasis, and to urge them to follow {{7:157|the Messenger, the unlettered prophet}}, whose description they find in their books." In other words: remember Allah's favor upon you, and don't let envy make you call the Prophet ﷺ a liar because he came from the Arabs.
 
 ## When Abraham was tried by his Lord with commands
 
@@ -282,7 +282,7 @@ The Arabic word here, *sibghah*, literally means "dye"; Saheeh International ren
 
 And al-Sa'di says: "So that it becomes a dye for you, and one of your own qualities."
 
-Religion isn't a garment you put on on Friday and take off again. It's a dye. You're coloured by it all the way through.
+Religion isn't a garment you put on on Friday and take off again. It's a dye. You're colored by it all the way through.
 
 ## That is a nation which has passed on
 
