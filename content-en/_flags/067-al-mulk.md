@@ -1,0 +1,12 @@
+- [attribute] 67:1 "in whose hand is dominion": al-Muyassar "the affirmation of the attribute of the hand for Allah ... in the way that befits His majesty" rendered literally; "in His hand ... in His grasp" (في قبضته) kept as in the Arabic. The Arabic's own Sources line flags this for shar'i review.
+- [attribute] 67:16-17 «من في السماء»: Saheeh renders "He who [holds authority] in the heaven", while the paragraph (al-Sa'di "high above His creation", al-Muyassar "affirmation of highness for Allah") is about Allah's highness. Token kept exact; I added "the Arabic, *man fi al-sama'*, literally reads 'He who is in the heaven'" so the prose matches the point. Please check this addition.
+- [attribute] names *al-'Aziz*, *al-Ghafur*, *al-Latif* (Saheeh "the Exalted in Might", "the Forgiving", "the Subtle"); al-Sa'di's meaning of *al-Latif* ("gentle with His servant and His ally ... makes him taste hardships") translated literally; "His ally" for وليه.
+- [aqidah] Ibn Kathir: death before life, "He called the first state, which is nothingness, death": translated faithfully.
+- [hadith] "People will not be destroyed until they have left themselves no excuse" (Ahmad, Abu Dawud, al-Albani: sahih): the Arabic's gloss "no one enters the Fire except that he himself admits he deserves it" kept.
+- [hadith] the seven shaded (two Sahihs), and "Is not the One who made him walk on two legs..." (two Sahihs): translated; "grades and numbers need confirming" kept.
+- [hadith] hadiths on the virtue of the surah: not quoted, as in the Arabic; "munkar" glossed "very objectionable" in Sources.
+- [arabic] 67:5 *masabih* "lamps": Saheeh "stars"; added "literally 'lamps' ... Saheeh International renders it 'stars'".
+- [arabic] 67:15 *dhalul* (a riding animal that lets itself be led) and *mankib* "shoulder" (Saheeh "slopes"): transliterated and explained so the images survive.
+- [arabic] 67:7 *shahiq* "inhaling", 67:4 *khasi'an* / *hasir*, 67:3 *tafawut* / *futur*, 67:27 *zulfah*: transliterated with Saheeh glosses.
+- [other] ayahs from other surahs quoted without tashkeel (72:9, 72:1, 71:7, 69:12, 70:1, 70:6-7) written as tokens.
+- [other] al-Biqa'i's names «المانعة والواقية والمنجية» transliterated with English meanings (the Preventer, the Protector, the Saviour), my glosses.

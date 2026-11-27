@@ -1,0 +1,13 @@
+- [aqidah] the separated letters (Nun): al-Muyassar's "a pointer to the inimitability of the Qur'an" and al-Sa'di's "the safest course is to refrain from going into their meaning" both translated as in the Arabic.
+- [arabic] 96:1 «اقرأ» quoted as one word: rendered *iqra'*, "Read" with "(Saheeh International renders it 'Recite')", per the brief; 96:4 «علم بالقلم» written as a token.
+- [arabic] 68:4 the point on «على» (*la-'ala*, "upon"): Saheeh "you are of a great moral character" hides "upon"; I transliterated and explained "you are indeed upon"; the Arabic's "(And Allah knows best)" kept.
+- [arabic] 68:9 *tudhin* from *duhn* (oil): Saheeh "soften"; transliterated with the oil image explained; *idhan* kept transliterated.
+- [arabic] 68:13 *'utull*, *zanim* (al-Sa'di's «دعي ليس له أصل» rendered "one falsely attached to a people, with no real lineage"; *zanamah* a mark): Saheeh "illegitimate pretender". A reviewer may check the wording of «دعي».
+- [arabic] 68:16 *al-khurtum*: Saheeh "snout", Arabic "the nose"; explained. The idiom «رافع خشمه» rendered "he holds his nose up high".
+- [arabic] 68:17-20 play between *la-yasrimunnaha* ("to cut its fruit") and *ka-al-sarim* ("as though reaped"; Ibn 'Abbas "like the black night"): transliterated so "the same root" point survives.
+- [arabic] 68:6 *al-maftun*: Saheeh "the afflicted [by a devil]"; the Arabic glosses it "the mad one, or one who has lost his mind"; kept both.
+- [term] «إن شاء الله» kept as *in sha' Allah* with "if Allah wills" once. السلف rendered "the early Muslims (the Salaf)".
+- [hadith] 'A'ishah "the character of the Prophet of Allah ﷺ was the Qur'an" (Muslim), Anas "ten years ... never said 'Uff!'" (two Sahihs), 'A'ishah "never struck a servant ... nor a woman" (Ahmad): translated faithfully.
+- [source] the companions of the garden details (Darwan, six miles from San'a', the father's conduct, "Our father was a fool"): from some of the Salaf via Ibn Kathir; the Arabic's "needs review" kept.
+- [other] 68:5-6 are quoted in the Arabic without a ⟨VERSE⟩ marker; written as a token {{68:5-6|...}}. 74:12-13 (Al-Muddaththir) and 70:25 quoted without tashkeel: written as tokens. 68:7 stands alone as a paragraph with no commentary, as in the Arabic.
+- [other] "our mother 'A'ishah" (أمنا عائشة) kept literally.

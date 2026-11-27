@@ -1,0 +1,17 @@
+- [attribute] 20.body (paragraph 3) and 20.src.1.q/20.src.2.q: seeing Allah in the Hereafter, "His noble Face, which nothing is like"; rendered literally ("see Him with their own eyes", "noble Face"), kept "We believe in this as it has come, and we do not burden ourselves with asking how."
+- [attribute] 20.body (paragraph 4), 20.src.3.q: "the extra is looking at the noble Face of Allah" (al-Baghawi); rendered literally.
+- [attribute] 36.body, 36.src.0.q/36.src.1.q: the disbelievers screened off from seeing their Lord; al-Shafi'i's inference that believers will see Him; rendered literally, kept "Allah knows best how that will be."
+- [attribute] 36.body (paragraph 4): Ibn Kathir "nor look at them with the eye of mercy"; rendered literally.
+- [attribute] 35.body (paragraph 5), 35.src.3.q: 39:56 فِي جَنْبِ اللَّهِ kept as the Saheeh token "in regard to Allah"; no comment added on the word *janb*.
+- [attribute] 24.body (paragraph 3): Hell "became angry with them because its Creator is angry"; 36.body (paragraph 4) and 36.src.4.q: Allah "is angry with them and has turned away from them"; rendered literally.
+- [aqidah] 32.body (paragraph 5): Ibn 'Ashur says eternity in the Fire is for the disbeliever and the sinful believer will not stay in it forever; rendered faithfully.
+- [aqidah] 35.body (paragraph 4): *ahqab* (78:23) explained by Ibn 'Ashur as permanence without end, not a limited stay; rendered faithfully.
+- [aqidah] 24.body (paragraph 1): Hell speaking ("Are there some more"), with the minority reading from Mujahid and 'Ata' ("I'm full"); rendered faithfully with "Allah knows best its true nature."
+- [arabic] 20.body (paragraph 3): the ناضرة / ناظرة (dad vs za') point; explained with transliteration and the two letters.
+- [arabic] 23.body (paragraph 5): 101:9 *ummuhu* "his mother" vs Saheeh "His refuge"; explained with the brief's pattern. Also Saheeh renders Laza as "the Flame", al-Hutamah as "the Crusher", al-Sa'ir as "the Blaze": names transliterated and the Saheeh rendering noted.
+- [arabic] 27.body (paragraph 5): 74:29 *lawwahah*, Saheeh "Blackening the skins", while Ibn 'Ashur derives it from "change from pain"; explained in prose. 32.body (paragraph 3): 23:104 *kalihun*, Saheeh "will have taut smiles", explained as lips shrunk back with teeth showing.
+- [arabic] 28.body (paragraph 1): 37:62 *nuzul* (meal for a guest) is "accommodation" in Saheeh, and Saheeh adds "Paradise"; the sarcasm point explained in prose.
+- [arabic] 24.body (paragraph 5): the doubled form *burrizat* (برّزت) vs Saheeh "exposed"; explained briefly. 30.body (paragraph 3): doubled *qutti'at* likewise.
+- [term] 20.body (last paragraph): *ihsan* rendered "doing good" with al-Sa'di's explanation; 21.body: *khushu'* "humble submission"; 35.body: *inabah* "returning", *islam* "submitting".
+- [other] 21.body, 23.body etc.: several Arabic units quote ayahs without tashkeel and without ⟨VERSE⟩ marks (sections 23 to 31); all were turned into Saheeh tokens after looking them up by context. In 31.body (paragraph 6) the unmarked quote "الذين كفروا بآياتنا" was taken as 90:19 (Al-Balad), worth a check.
+- [other] 25.body (paragraph 4): al-Sa'di "each gate is lower than the one before it" and the gates having no names in the Qur'an; rendered faithfully.
