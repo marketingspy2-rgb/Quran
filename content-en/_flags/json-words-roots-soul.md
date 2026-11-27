@@ -1,0 +1,11 @@
+- [term] entries.0.*: taqwa kept as *taqwa*, explained from wiqayah (protection); Saheeh tokens render it "fear Allah", "the most righteous", "conscious of Allah".
+- [hadith] entries.0.core.1: the narration of 'Umar asking Ubayy ibn Ka'b about taqwa ("it is narrated", يُروى) translated faithfully as a report, no grading added.
+- [attribute] entries.4.core.2: al-Wakil "the One who is enough for whoever relies on Him"; 6.core.2: al-Shakur/al-Shakir "gives a great reward for a small deed"; 8.core.2: al-Mu'min "keeps His servants safe from injustice, and confirms His messengers with signs"; 9.core.0: al-Salam; 11.core.2: al-Barr. Rendered as in the Arabic.
+- [attribute] entries.10.senses.2.d: "the 'more' was explained in a hadith as looking at the noble Face of Allah" kept literally.
+- [hadith] entries.10.senses.0.d: "as narrated from Ibn Mas'ud" kept.
+- [aqidah] entries.7.core.0-2: kufr explained as "covering"; kafir for farmer and night kept as in Arabic.
+- [arabic] entries.13.core.2: mukhlisin vs mukhlasin (kasra/fatha on the lam) explained in words; Saheeh 15:40 "chosen servants" token used.
+- [arabic] entries.3.core.2: 71:13 Saheeh "attribute to Allah [due] grandeur"; explained that the Arabic verb is tarjun (hope/fear).
+- [arabic] entries.9.senses.2.d: 59:23 Saheeh "the Perfection" noted as al-Salam.
+- [other] entries.8.core.3: "one of the five most frequent roots in the whole Qur'an" translated as stated, not verified.
+- [other] entries.11.title, 8.senses.2.t, 12.senses.4.t are not separate units (merged as "same" with other labels by the prep).
