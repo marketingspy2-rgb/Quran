@@ -109,7 +109,12 @@ function inline(text, where, used) {
     last = re.lastIndex;
   }
   if (last < text.length) out.push({ t: 'text', s: text.slice(last) });
-  for (const s of out) if (s.t === 'text' && /\[\[|\]\]|\*/.test(s.s)) throw new Error(`${where}: stray [[ ]] or * in: ${s.s.slice(0, 70)}`);
+  for (const s of out) if (s.t === 'text' && /\[\[|\]\]|\*/.test(EN() ? s.s.replace(EN_ITALIC, '') : s.s)) throw new Error(`${where}: stray [[ ]] or * in: ${s.s.slice(0, 70)}`);
+  // English: an ayah quoted inside the prose may be a {{S:A|Saheeh words}} token, as in the stories.
+  if (EN()) for (const s of out) if (s.t === 'text') for (const m of s.s.matchAll(EN_TOKEN)) {
+    const k = /^(\d+):(\d+)(?:-(\d+))?$/.exec(m[1]);
+    if (k && !checkPiece(+k[1], +k[2], +(k[3] || k[2]), m[2])) throw new Error(`${where}: {{${m[1]}|${m[2].slice(0, 50)}}} is not Saheeh International's wording`);
+  }
   return out;
 }
 
@@ -210,8 +215,10 @@ export function parseProphet(md, file) {
 }
 
 // ---------- HTML ----------
+const EN_TOKEN = /\{\{([0-9:,\-]+)\|([^{}]+)\}\}/g, EN_ITALIC = /\*[^*\s][^*]*?\*/g;
+const enText = h => h.replace(EN_TOKEN, (_, r, t) => `<span class="v" data-r="${r}" tabindex="0" role="button">\u201C${t}\u201D</span>`).replace(EN_ITALIC, x => `<em>${x.slice(1, -1)}</em>`);
 function seg(s) {
-  if (s.t === 'text') return esc(s.s);
+  if (s.t === 'text') return EN() ? enText(esc(s.s)) : esc(s.s);
   if (s.t === 'bold') return `<strong>${esc(s.s)}</strong>`;
   const r = s.r, key = refKey(r);
   // English: a whole-verse token shows Saheeh International's meaning (a tap opens the Arabic).
