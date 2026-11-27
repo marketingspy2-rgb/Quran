@@ -9,3 +9,4 @@
 - [source] 4.body / 9.body: "Mawsu'at al-Tafsir al-Ma'thur" rendered "Encyclopedia of Transmitted Tafsir"; please confirm the preferred English title.
 - [source] 14.body: the Arabic says the mushaf marks Ar-Ra'd, Ar-Rahman and Al-Insan "Madinan"; kept as is (classification varies by printing).
 - [other] 1.body: "ما دخل بها إلا في المدينة" rendered "only began married life with her in Madinah".
+- [source] 9.src.0.q: al-Qurtubi's quote (made at 2:21) carries an editorial bracket "[النساء: ١٩]" after "يا أيها الذين آمنوا", which does not fit the Al-Baqarah context; kept as in the Arabic; token for "O mankind" set to 2:21 (the ayah al-Qurtubi is commenting on).
