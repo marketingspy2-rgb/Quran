@@ -164,7 +164,7 @@ And you can say this supplication right now. Every day. {{14:40|My Lord, make me
 
 {{14:41|Our Lord, forgive me and my parents and the believers the Day the account is established}}.
 
-And al-Sa'di points out: "Except that his prayer for his father was only because of a promise he had made him; then when it became clear to him that he was an enemy of Allah, he disassociated himself from him."
+And al-Sa'di points out: "Except that his prayer for his father {{9:114|was only because of a promise he had made to him. But when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him}}."
 
 And see the link with the last episode. The good word, {{14:24|whose root is firmly fixed and its branches [high] in the sky}}. And Abraham planted his descendants in a valley with no crops. And out of it grew the greatest tree: a line of descendants that included Muhammad ﷺ.
 

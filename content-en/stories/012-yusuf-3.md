@@ -66,7 +66,7 @@ And notice: "I have left" doesn't mean he was once on it and then left it. Josep
 
 {{12:38|That is from the favor of Allah upon us and upon the people, but most of the people are not grateful}}.
 
-And al-Sa'di says: "For there is no favor greater than Allah's favor upon the servants of Islam and the upright religion."
+And al-Sa'di says: "For there is no favor greater than Allah's favor upon the servants in granting them Islam and the upright religion."
 
 ## Separate lords
 

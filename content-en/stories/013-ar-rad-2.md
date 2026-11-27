@@ -34,7 +34,7 @@ And Ibn Kathir reports that 'Abdullah ibn al-Zubayr (may Allah be pleased with h
 
 Ibn al-Zubayr would stop talking. Fall silent. And glorify Allah along with the thunder.
 
-Try it. Next time you hear thunder, stop what you're doing. And say: "Glory be to the One whom the thunder glorifies with His praise, and the angels out of fear of Him."
+Try it. Next time you hear thunder, stop what you're doing. And say: "Glory be to the One whom {{13:13|the thunder exalts [Allah] with praise of Him - and the angels [as well] from fear of Him}}."
 
 (The report of Ibn al-Zubayr is his own words (mawquf, stopping at him, not the Prophet's), and its grading needs confirming. An editorial note that needs checking.)
 

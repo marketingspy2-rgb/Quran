@@ -46,7 +46,7 @@ A little boy saw a dream. And now, after the well, and slavery, and prison, and 
 
 {{12:4|O my father}} at the beginning of the surah. And {{12:100|O my father}} at its end.
 
-And al-Sa'di says: "My Lord has made it reality: He did not make it a mixture of false dreams." And remember the third episode? The king's council said about the king's dream: {{12:44|a mixture of false dreams}}. But Joseph's dreams are all true.
+And al-Sa'di says: "{{12:100|My Lord has made it reality}}: He did not make it a mixture of false dreams." And remember the third episode? The king's council said about the king's dream: {{12:44|a mixture of false dreams}}. But Joseph's dreams are all true.
 
 ## He was good to me
 

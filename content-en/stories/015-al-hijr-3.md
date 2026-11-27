@@ -18,7 +18,7 @@ Abraham's guests were angels. And al-Sa'di says: "Allah honored him by making th
 
 {{15:52|When they entered upon him and said, "Peace." [Abraham] said, "Indeed, we are fearful of you}}.
 
-Why was he afraid? Al-Sa'di tells the story: Abraham thought they were ordinary guests. He hurried off to his household and brought them a roasted calf. And he set it before them. "So when he saw that their hands did not reach toward it, he became afraid of them."
+Why was he afraid? Al-Sa'di tells the story: Abraham thought they were ordinary guests. He hurried off to his household and brought them a roasted calf. And he set it before them. "{{11:70|But when he saw their hands not reaching for it}}, he became afraid of them."
 
 In the culture of the Arabs, a guest who won't eat your food might be planning harm. So he was afraid.
 

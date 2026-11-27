@@ -162,7 +162,7 @@ In other words: this story is no lie. It is the truth.
 
 And Ar-Ra'd begins: {{13:1|and what has been revealed to you from your Lord is the truth}}.
 
-And al-Biqa'i links them: "Since He closed the one before it with the proof that the Qur'an is the truth, and that it is guidance and mercy for a people who believe." Ar-Ra'd began with the same thing.
+And al-Biqa'i links them: "Since He closed the one before it with the proof that the Qur'an is the truth, and that it is {{12:111|guidance and mercy for a people who believe}}." Ar-Ra'd began with the same thing.
 
 And there's a second thread. Yusuf says near its end: {{12:103|And most of the people, although you strive [for it], are not believers}}. And Ar-Ra'd, in its first ayah: {{13:1|but most of the people do not believe}}. And al-Biqa'i himself cites the ayah of Yusuf while explaining the start of Ar-Ra'd.
 

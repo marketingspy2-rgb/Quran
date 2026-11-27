@@ -78,7 +78,7 @@ In other words, Allah can wipe you all out and bring other people in your place.
 
 The Day of Resurrection. {{14:21|And they will come out [for judgement] before Allah all together}}. All of them came out before Allah.
 
-And al-Sa'di paints the picture: "So they stand on level ground, a smooth plain, in which you see no crookedness and no rise." There's nowhere to hide.
+And al-Sa'di paints the picture: "So they stand on level ground, a smooth plain: {{20:107|You will not see therein a depression or an elevation}}." There's nowhere to hide.
 
 And the trial begins between the followers and the leaders.
 

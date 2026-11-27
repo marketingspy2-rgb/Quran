@@ -84,7 +84,7 @@ And notice: the episode began with {{14:42|And never think that Allah is unaware
 
 The earth you know will be changed. And al-Sa'di says: "For the earth on the Day of Resurrection will be levelled and stretched out as the *adim* is stretched." And the *adim* is leather. In other words, like a hide when you stretch it out, it becomes flat.
 
-"So it becomes a level, smooth plain, in which you see no crookedness and no rise." No mountains and no valleys.
+"So it becomes {{20:106-107|a level plain. You will not see therein a depression or an elevation}}." No mountains and no valleys.
 
 (Al-Sa'di holds that the replacing is a change of its attributes, and there is another view in the matter, that it is a change of the thing itself, with hadiths about that. An editorial note that needs checking.)
 

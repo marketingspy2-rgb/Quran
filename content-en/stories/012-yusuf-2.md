@@ -124,7 +124,7 @@ And Ibn Kathir mentions the hadith qudsi (a saying of the Prophet ﷺ in which h
 
 Joseph's inclination, which he left for Allah's sake, became a good deed for him.
 
-And Ibn Kathir mentions other views on the meaning of *hamm*. And he mentions that some of the scholars of tafsir said the meaning is: had it not been for the proof, he would have inclined to her. In other words, he never had an inclination at all. And Ibn Kathir says: "And in this view there is something to consider from the point of view of the Arabic language."
+And Ibn Kathir mentions other views on the meaning of *hamm*. And he mentions that some of the scholars of tafsir said the meaning is: had it not been for the proof, he would have inclined to her. In other words, he never had an inclination at all. And Ibn Kathir says: "And this view is questionable from the point of view of the Arabic language."
 
 (The meaning of Joseph's inclination and the protection of the prophets from sin is a delicate point of belief, and what is followed here is al-Sa'di's view together with the hadith of the two Sahihs. Editorial note, needs review.)
 

@@ -160,7 +160,7 @@ And then, one of the most important rules in the Qur'an:
 
 Let's understand it properly. Al-Sa'di explains it in both directions:
 
-**The first direction:** people who are living in blessing. Their condition doesn't change "until they change what is in themselves: by moving from faith to disbelief, from obedience to disobedience, or from thanking Allah for His blessings to growing arrogant and ungrateful with them, and then Allah takes them away from them."
+**The first direction:** people who are living in blessing. Their condition doesn't change "{{13:11|until they change what is in themselves}}: by moving from faith to disbelief, from obedience to disobedience, or from thanking Allah for His blessings to growing arrogant and ungrateful with them, and then Allah takes them away from them."
 
 **The second direction:** people who are living in disobedience. "And likewise, when the servants change what is in themselves, from disobedience, and move to obeying Allah, Allah changes" their condition for them, for the better.
 

@@ -176,7 +176,7 @@ And here is a beautiful ayah: {{15:47|And We will remove whatever is in their br
 
 Resentment, *ghill*. The grudge that stays in the heart. Even believers, in this world, can have hurt feelings and disagreements between them. And Allah says: in Paradise, We will pull it out of their hearts.
 
-And Ibn Kathir reports a hadith from Abu Sa'id al-Khudri that when the believers are rescued from the Fire, "they will be held back on a bridge between Paradise and the Fire, and they will be made to settle with one another for wrongs that were between them in this world, until, when they have been refined and purified, they will be given permission to enter Paradise." (The origin of this hadith is in Sahih al-Bukhari, and its wording needs confirming. An editorial note that needs checking.)
+And Ibn Kathir reports a hadith from Abu Sa'id al-Khudri that when the believers have come safely past the Fire, "they will be held back on a bridge between Paradise and the Fire, and they will be made to settle with one another for wrongs that were between them in this world, until, when they have been refined and purified, they will be given permission to enter Paradise." (The origin of this hadith is in Sahih al-Bukhari, and its wording needs confirming. An editorial note that needs checking.)
 
 No one enters Paradise with something in his heart against his brother.
 
