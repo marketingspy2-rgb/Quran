@@ -8,6 +8,7 @@ import { parseStory, parsePages, renderStory, renderSources } from './story.mjs'
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
 import { buildProphets } from './prophets.mjs';
+import { buildKids } from './kids.mjs';
 import { buildWords } from './words.mjs';
 import { loadLataif } from './lataif.mjs';
 import { loadExtra } from './extra.mjs';
@@ -86,6 +87,11 @@ function build() {
   files.push(...pro.files);
   if (pro.stories.length) console.log(`  prophets: ${pro.stories.length} stories, ${pro.stories.reduce((n, s) => n + s.chapters.length, 0)} chapters, ${pro.stories.reduce((n, s) => n + s.words, 0)} words`);
 
+  // ركن الصغار: kids/index.json and one file per story, fetched when the section is opened.
+  const kids = buildKids(out);
+  files.push(...kids.files);
+  if (kids.list.length) console.log(`  kids: ${kids.list.length} stories, ${kids.list.reduce((n, k) => n + k.words, 0)} words`);
+
   // Daily tadabbur: a small index inside the shell, one file per journey fetched when opened.
   const tadabbur = loadTadabbur(root);
   fs.mkdirSync(path.join(out, 'tadabbur'), { recursive: true });
@@ -123,8 +129,8 @@ function build() {
   const extraData = JSON.stringify(extra.hub);
   for (const x of extra.hub) console.log(`  ${x.id}: ${x.n} entries`);
 
-  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css');
-  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/app.js');
+  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/kids.css');
+  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/kids.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
   const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + lataifData + extraData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);

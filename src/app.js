@@ -907,6 +907,7 @@ $('onbSkip').onclick = finishOnb;
 // and says which of its screens hide the tab bar (deep).
 const SECTIONS = [
   typeof Prophets !== 'undefined' && Prophets,
+  typeof Kids !== 'undefined' && { views: Kids.views, route: Kids.route, show: (v, h) => Kids.show(v, h, { toast }), deep: Kids.deep },
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
@@ -915,6 +916,7 @@ const SECTIONS = [
 ].filter(Boolean);
 // The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
 const HUB = [
+  { h: 'kids', t: 'ركن الصغار', s: 'حكايات السور للأطفال، نسمعها ونفهمها ونحفظها', art: 105 },
   { h: 'tadabbur', t: 'تدبّر يومي', s: 'آية كل يوم، سنة كاملة', art: 93 },
   { h: 'prophets', t: 'قصص الأنبياء', s: 'كل نبي، من كل السور اللي حكت قصته', art: 12 },
   { h: 'wonders', t: 'عجائب القرآن', s: 'أسرار البلاغة واختيار الكلمة', art: 55 },
@@ -925,6 +927,7 @@ const HUB = [
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 // The hub in four shelves; a section a shelf doesn't name (a new one) lands on the last shelf.
 const SEC_SHELVES = [
+  ['للصغار', ['kids']],
   ['رافقك في التلاوة', ['khatma']],
   ['تدبّر وعِش مع الآية', ['tadabbur', 'asila', 'mawqif', 'lataif', 'wonders', 'khawatim']],
   ['اعرف ربك', ['asma']],
