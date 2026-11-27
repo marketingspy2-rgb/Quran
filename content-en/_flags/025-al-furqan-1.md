@@ -1,0 +1,11 @@
+- [attribute] *tabaraka* "Blessed is He": al-Sa'di's gloss "exalted in greatness, His attributes are perfect, His good things abundant" translated literally.
+- [aqidah] 25:2 "has not taken a son ... partner in dominion": token only, no comment added.
+- [aqidah] al-Sa'di: "no one can deny this Qur'an except after denying the knowledge of Allah", and the argument that Allah would not support a man forging lies about Him: translated as is.
+- [attribute] al-Sa'di on the Fire "angry with them because of the anger of its Creator": anger attributed to Allah translated literally.
+- [attribute] [aqidah] al-Sa'di: "looking at the Face of the Merciful Lord, hearing His speech, nearness to Him": translated literally ("Face"); the Arabic's editorial note on seeing Allah in the Hereafter kept.
+- [hadith] "A month, two months would pass without a fire being lit in his houses": an unattributed allusion to a hadith (from 'A'ishah in al-Bukhari and Muslim); translated without adding a source. The Arabic gives no source line for it.
+- [term] *fitnah* (25:20) "trial", per Saheeh; al-Sa'di's "abode of trials, tribulation and testing".
+- [term] "servitude" (*'ubudiyyah*): "perfected the ranks of servitude to Allah"; "His Servant" (*'abd*) kept with the Arabic word once.
+- [arabic] 25:18 "You provided comforts" and 26:205 "We gave them enjoyment": the Arabic says "the same word"; Saheeh uses different English words, so I added that both come from the root *m-t-'*.
+- [other] Unmarked ayahs quoted without tashkeel made tokens: 26:192, 26:72-73, 26:225, 26:205, 25:63.
+- [other] "the thread of the twenty-first juz" (patience and certainty): refers to the app's series; kept, with a short gloss of "juz".

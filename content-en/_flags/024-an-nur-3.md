@@ -1,0 +1,14 @@
+- [ruling] 24:27-29: asking permission before entering others' houses; going back if told to; exception for uninhabited houses ("rented lodgings", al-Sa'di): translated faithfully.
+- [hadith] "Asking permission was made only because of the eyes" (al-Bukhari 6241 per the sources) and "Peace be upon you. May I come in?" (Abu Dawud 5177, al-Tirmidhi 2710, al-Albani: sahih): meaning translated; grading glossed.
+- [ruling] 24:30: lowering the gaze from *'awrat* and from non-mahram women; al-Sa'di: looking permitted out of need (witness, business, a man proposing); guarding the private parts "absolutely ... except in marriage": translated literally.
+- [arabic] *min* in *yaghuddu min absarihim* ("some of"): Saheeh's "reduce [some] of" keeps the point; transliteration and short explanation added.
+- [arabic] *tasta'nisu* (Saheeh "ascertain welcome") vs *tasta'dhinu* "ask permission", from *uns*: explained.
+- [ruling] 24:31: women's adornment, the khimar over the *jayb*; "except that which appears thereof": al-Sa'di = outer garments; the Arabic's editorial note on the known difference over the face and hands kept. I did not add any view.
+- [arabic] *jayb* = neck opening of the garment, not "pocket" (modern sense); Saheeh "chests"; explained.
+- [ruling] the list of those who may see a woman's adornment, plus "two more categories", details referred to fiqh books: translated as is.
+- [ruling] 24:31 anklets and "the principle of blocking the means" (sadd al-dhara'i'): "something permitted that leads to the forbidden is prevented".
+- [aqidah] "every believer needs repentance" (al-Sa'di): as is.
+- [ruling] 24:32-33: guardians marrying off the unmarried; promise of enrichment; hadith "O young men..." (fasting as *wija'*); translated.
+- [ruling] [other] slavery: mukatabah, "the wealth of Allah", the prohibition of forcing slave girls into prostitution; the Arabic's framing ("slavery existed all over the world; Islam opened many doors to freeing slaves") and its editorial note kept as is, nothing softened or added.
+- [other] Honorific: "our mother 'A'ishah (may Allah be pleased with her)" as the Arabic has رضي الله عنها.
+- [other] Unmarked ayah 24:1 made a token.

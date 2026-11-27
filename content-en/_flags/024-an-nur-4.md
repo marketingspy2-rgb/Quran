@@ -1,0 +1,9 @@
+- [attribute] 24:35 "Allah is the Light of the heavens and the earth"; al-Sa'di: Allah "is Himself light" («بذاته نور») and by Him the Throne, the Footstool, the sun and the moon are lit: translated literally, not interpreted; the Arabic's editorial note on affirming light as an attribute in the way of the Salaf kept.
+- [aqidah] al-Sa'di: fitrah = pure oil, knowledge and faith = fire, clear heart = glass: translated as is.
+- [aqidah] "every thing glorifies Him; birds have a prayer, trees have glorification" (24:41, al-Sa'di): translated as is.
+- [arabic] 24:36 *buyut* "houses" vs Saheeh "mosques": the link to the previous episode about houses depends on the literal word; explained with the "Saheeh renders it as" pattern.
+- [arabic] *absar* repeated (24:30, 24:37, 24:43, 24:44): Saheeh uses "vision", "eyes", "eyesight"; I added one sentence saying the Arabic uses the same word.
+- [other] The intro's list of rulings (hadd, qadhf, li'an): short glosses added.
+- [other] "Whoever lowers his gaze from what is forbidden, Allah lights up his inner sight": a saying quoted in episode 3 (not an ayah); translated in quotes with the same wording as in my An-Nur 3.
+- [other] Unmarked ayahs made tokens: 30:30, 26:88, 25:23, 24:30, 24:55 (and the repeated 24:35 "Light upon light", 24:40).
+- [other] Saheeh's 24:43 spells "lightening"; copied exactly as required.

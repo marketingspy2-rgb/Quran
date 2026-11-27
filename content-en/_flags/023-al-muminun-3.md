@@ -1,0 +1,12 @@
+- [aqidah] al-Sa'di on the believers' fear: "that He will apply His justice to them so that no good deed remains", fear for their faith: translated literally.
+- [aqidah] open vs hidden shirk, riya' (showing off) as hidden shirk: translated as is, terms glossed.
+- [hadith] 'A'ishah's question on 23:60 ("steals, commits zina and drinks wine ...") and the Prophet's answer; extra narration "afraid it will not be accepted from them": meaning translated; the Arabic's note that its grading needs stating kept (sources say Ahmad and al-Tirmidhi via Ibn Kathir; no grade added).
+- [aqidah] 23:62 al-Sa'di: Allah asks less than one's full strength: as is.
+- [arabic] *ghamrah* (Saheeh "covered with confusion"), *yaj'arun* (Saheeh "crying for help", Arabic "like the sound a cow makes"), *tankisun*, *samir*, *tahjurun*: transliterated and explained.
+- [arabic] 23:89 *tusharun*: Saheeh "deluded"; the Arabic's reflection "are you bewitched?" depends on the literal sense, so I added one sentence: "literally means 'bewitched'".
+- [arabic] 23:61 "hasten to good deeds" / 23:56 "hasten for them good things": Saheeh keeps "hasten" in both, so the Arabic's link survives; 23:56 was unmarked in the input, made a token.
+- [aqidah] tawhid al-rububiyyah vs tawhid al-uluhiyyah (al-Sa'di): rendered "oneness of His lordship" / "oneness of His divinity and worship", with the Arabic terms.
+- [aqidah] 23:91 argument from one order in the universe: as is.
+- [other] "the hunger that struck them for seven years" (Makkah): the Arabic's editorial note kept.
+- [other] "al-Amin (the Trustworthy)": glossed.
+- [other] Unmarked ayahs made tokens: 23:56, 24:49, 26:109, 23:99, 23:100.
