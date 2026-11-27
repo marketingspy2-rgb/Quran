@@ -9,3 +9,4 @@
 - [aqidah] 14.body: "he is not of your family": rendered with Ibn Kathir's statement that he was truly Noah's son, as in the Arabic.
 - [arabic] 17.body: rabbi in 12:23 ("my master" in Saheeh; Ibn 'Ashur gives Allah or al-'Azeez as two readings): explained in prose, token unchanged.
 - [arabic] 18.body: shaghafaha (love reaching the membrane of the heart) and murawadah (from rada yarudu) explained in prose; Saheeh's "impassioned her with love" kept.
+- [arabic] 10.body: 9:40 *junud* ("soldiers") is rendered "angels" by Saheeh; prose now notes the literal word so al-Sa'di/al-Muyassar's explanation (these soldiers are the angels) is not circular.

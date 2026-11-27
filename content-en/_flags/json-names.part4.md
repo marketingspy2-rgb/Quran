@@ -10,3 +10,4 @@
 - [names] 108.names.3 Al-Ikhlas, 106.names.3 Al-Din, 112.names.3 Al-Mu'awwidhatayn translated in their canonical units (shared ids left to the tool).
 - [other] 108.src.3.q: the Arabic excerpt ends mid-sentence ("...and the surah"); translated as the same fragment.
 - [term] 101.src.1.q: narrator is Sa'd ibn Abi Hilal as in the Arabic.
+- [source] 104.src.1.q: al-Biqa'i's "bi-ta'ammuli suratihi" ("by reflecting on its surah") may be a misprint for "qissatihi" ("its story"), which the body paraphrase uses; rendered literally as "its surah" (review j9).

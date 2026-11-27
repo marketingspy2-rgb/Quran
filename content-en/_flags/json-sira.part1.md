@@ -15,3 +15,4 @@
 - [term] 7.body: سرية rendered "a small raiding party (*sariyyah*)"; 16.title "the Compensatory 'Umrah ('Umrat al-Qada')"; 16.body ramal glossed; 16.body taqwa glossed "being mindful of Allah".
 - [other] 6.body: 3:186 phrase "of the matters [worthy] of determination" tokened for al-Sa'di's من عزم الأمور; 12.src.1.q "ask forgiveness for them of Allah" tokened from 60:12 (al-Sa'di paraphrase); 9.src.1.q Ibn Kathir's interleaved quote of 3:13 tokened in part.
 - [other] 2.src.0.q: al-Baghawi's حلفوا بالله جهد أيمانهم is a gloss reworking 6:109, not a verbatim quote; translated as prose with *jahda aymanihim* transliterated, no token.
+- [source] 18.body: the Arabic spells the pardoned man مخشن بن حمير (Makhshin); Ibn Kathir's text has مخشي (Makhshi). The English uses "Makhshi ibn Humayyir"; the spelling of the name needs checking against the source.

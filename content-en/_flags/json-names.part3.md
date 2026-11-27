@@ -11,3 +11,4 @@
 - [other] 90.src.2.q: the Arabic excerpt ends mid-sentence ("...with the surah"); translated as the same fragment.
 - [arabic] 93.src.1.q: the editorial bracket "[that]" in the Arabic kept as "[that]".
 - [other] 88.body: al-Biqa'i's dawn/sleep as "lesser death" image kept as his reading, attributed to him.
+- [arabic] 81.src.1.q: al-Biqa'i's "wa la tughni fihi nafsun 'an nafsin shay'an" echoes the Qur'anic phrasing but matches no ayah word for word (2:48 has "la tajzi"); rendered as plain English, not as a 2:48 token (review j9).
