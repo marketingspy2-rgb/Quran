@@ -1,0 +1,8 @@
+- [aqidah] 12:37 "I have left the religion of a people": the Arabic's explanation that Joseph never followed it (protection of the prophets), with its editorial note, kept.
+- [aqidah] 12:52-53 who says "And I do not acquit myself": al-Sa'di's view that it is the wife of al-'Azeez, with the editorial note, kept. Saheeh's bracket in 12:52 ("al-'Azeez will know") fits that view.
+- [hadith] Intercession on the Day of Resurrection, "أنا لها": rendered "I am the one for it", attributed as in the Arabic to the two Sahihs (al-Bukhari and Muslim).
+- [aqidah] 12:39 "the One, the Prevailing": al-Sa'di's "whatever He wills happens, and whatever He does not will does not happen" translated literally.
+- [other] Paragraph on Adam and the angels and the names (2:31-33): only paraphrased in the Arabic, kept as paraphrase with no token.
+- [arabic] *bid' sinin* "several years" (three to nine), *ummah* "a time", *adghath* "a mixture", *hashasa* "has become evident", *al-siddiq* "man of truth": named and explained as the Arabic does.
+- [other] Unmarked ayahs made tokens: 12:33 (twice), 14:40 (Abraham's prayer), 13:33 «قل سموهم» ("Say, Name them").
+- [other] 12:41 "he will give drink to his master": the Arabic's "his master, the king" kept; Saheeh "master" for *rabb* agrees.
