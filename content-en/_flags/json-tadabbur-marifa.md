@@ -1,0 +1,12 @@
+- [attribute] 4.tadabbur and 24.tadabbur: معية (Allah being "with you") rendered as the tafsir gives it, "with you by His knowledge", "the with-ness of knowledge and awareness"; the rising over the Throne kept literal: "a rising that befits His majesty, above all His creation".
+- [attribute] 9.tadabbur: the Face of Allah kept literal ("affirms the Face for Allah... a Face that no faces resemble"), Saheeh token "there is the Face of Allah".
+- [attribute] 10.tadabbur, 15.tadabbur, 22.tadabbur, 13.tadabbur: the hand, the grip, the right hand, the folding and the Face affirmed "as befits Him, without asking how and without likening", translated literally from al-Muyassar.
+- [attribute] 12.tadabbur: speech affirmed for Allah "truly, as befits His majesty and perfection", literal.
+- [aqidah] 7.tadabbur: believers seeing their Lord in the Hereafter "without taking Him in fully"; إدراك rendered "take in fully / full perception", رؤية "seeing".
+- [aqidah] 8.tadabbur: "Ahl al-Sunnah wal-Jama'ah" kept with a short gloss "(the people of the Sunnah and the main body of Muslims)".
+- [attribute] 3.tadabbur: الظاهر/الباطن kept as Saheeh "the Ascendant / the Intimate" with transliteration; the tafsir's "nothing above Him / nothing beneath Him" literal.
+- [attribute] 2.tadabbur: al-Jabbar kept as Saheeh "the Compeller", with al-Sa'di's second meaning "mends what is broken".
+- [arabic] 29.tadabbur: مثقال ذرة: Saheeh "atom's weight" kept; prose adds that the tafsir explains dharrah as the weight of a tiny ant.
+- [arabic] 1.tadabbur, 14.tadabbur, 16.tadabbur: points about single words («قل», «شيئا», «فيكون») rendered by quoting the English word and explaining.
+- [term] 18.tadabbur and 19.tadabbur: الودود rendered as Saheeh "the Affectionate", المودة "affection (mawaddah)"; istighfar / tawbah glossed.
+- [other] 17.tadabbur: al-Sa'di's "Allah loves the names and loves whoever loves them, memorizes them and searches out their meanings", translated as is.
