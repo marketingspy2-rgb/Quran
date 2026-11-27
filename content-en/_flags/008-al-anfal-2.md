@@ -1,0 +1,7 @@
+- [ruling] 8:39 "And fight them until there is no fitnah and [until] the religion, all of it, is for Allah": Saheeh token; al-Sa'di's gloss of fitnah as "shirk and turning people away from the way of Allah"; the Arabic's editorial note on context and conditions kept (a token placed inside the note). High-sensitivity passage: please review.
+- [aqidah] 8:23 al-Sa'di "He does not withhold faith and good except from the one in whom there is no good... justice, not injustice": translated as is.
+- [aqidah] 8:30 "Allah plans... the best of planners" (Arabic *makr*): only Saheeh tokens, no comment in the Arabic on the attribute.
+- [ruling] 8:25 punishment spreading when wrong is not changed; enjoining right and forbidding wrong as protection of society. Translated as is.
+- [hadith] Ibn 'Abbas "two safeguards" (Ibn Kathir): no grading in the Arabic. Story of Dar al-Nadwah and the dust on the heads: from al-Sa'di; editorial note kept.
+- [other] "Abu Sufyan himself (may Allah be pleased with them)": Arabic has رضي الله عنهم over Khalid, 'Ikrimah and Abu Sufyan; kept.
+- [other] Unmarked ayahs made tokens: 8:17 (opening), 33:72, 8:41 ("the day of criterion"), plus all «» prose quotes of 8:20-40.

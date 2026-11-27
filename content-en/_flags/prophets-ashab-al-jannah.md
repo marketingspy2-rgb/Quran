@@ -1,0 +1,7 @@
+- [aqidah] "Such is the punishment" chapter and "Rather, we have been deprived" chapter, Ibn Kathir "They came with obedience where it was of no benefit" : translated faithfully with the Arabic's own direction of it (it would not bring back the garden); the Arabic's sensitive[] note asks the reviewer to look at this.
+- [aqidah] al-Sa'di on the oath without "if Allah wills" as seeing one's own power as independent : rendered literally.
+- [arabic] 68:20 *ka-al-sarim* : Saheeh's "as though reaped" carries only one of the meanings (black night / harvested crop); I added one sentence that Saheeh follows the second meaning. The *la-yasrimunnaha* / *ka-al-sarim* root play is explained with transliteration.
+- [arabic] 68:24 the heavy *nun* (emphatic ending): explained in one short added clause. 34:16 "replaced" and 68:32 "substitute" are the same Arabic verb; I added a short clause saying so, since the English words differ.
+- [arabic] 68:25 *hard* : Saheeh "determination"; the three meanings (withholding, purpose, anger) kept as a list with the transliteration.
+- [term] *istidraj* (gradual leading on), *tasbih* (glorifying), *raghbah* (desire): glossed in place.
+- [source] Ibn Mas'ud report about the replacement garden described as "passed on without a connected chain" (Arabic بلاغ): rendered as "a report passed on without a chain".

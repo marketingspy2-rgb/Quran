@@ -1,0 +1,12 @@
+- [aqidah] 5:13-14 punishments for breaking the covenant (curse, hard hearts, distortion, forgetting, betrayal); al-Sa'di "found in everyone who takes on their qualities"; "except a few of them... Some of them kept faith." Translated as is.
+- [arabic] 5:13 *hazz* "a portion" also means luck/fortune: al-Sa'di's point needs that sense, so a short gloss was added ("a share of fortune").
+- [aqidah] 5:17-18 "Allah doesn't favor anyone because of his name or his lineage... according to a person's faith and deeds, and above all of that is His mercy." Translated as is.
+- [arabic] 5:20 *muluk* "kings", Saheeh "possessors": not discussed in the Arabic; I added a one-line bracketed gloss for the English reader. Remove if unwanted.
+- [hadith] 5:24 the Companions at Badr ("If you plunged with us into this sea...", "we do not say as the people of Moses said"): via al-Sa'di; the editorial note (origin in the Sahih from al-Miqdad and Sa'd ibn Mu'adh) kept.
+- [other] Adam's two sons: unnamed in the text; the editorial note (commonly Qabil and Habil, Isra'iliyyat not mentioned) kept, "(Cain and Abel)" added as the English names. Consistent with prophets/adam.md on *tawwa'at* and the crow.
+- [attribute] 5:27 al-Sa'di "sincerely for the Face of Allah" rendered literally (لوجه الله).
+- [arabic] 5:30 *fa-tawwa'at*, Saheeh "permitted": the Arabic's explanation kept and a bracketed note on Saheeh's rendering added, following adam.md.
+- [hadith] 5:30 "the first son of Adam bears a share of its blood" (Ibn Kathir from Ibn Mas'ud; origin in the two Sahihs per the sources line).
+- [ruling] 5:32 killing one soul is as killing mankind; examples of saving a life (doctor, rescuer, blood donor). Translated as is.
+- [ruling] 5:33-34 hirabah: Saheeh token (killed, crucified, hands and feet cut off from opposite sides, exiled); al-Sa'di "highway robbers"; repentance before capture; editorial note (judicial, scholars disagree, only the one in authority) kept. High-sensitivity passage.
+- [other] Unmarked «» quotes made tokens: 5:1 and 5:3 (intro), 5:35, 5:41, 5:46 (teaser), the bold list items' «» quotes of 5:13, and prose repeats of 5:12-34.

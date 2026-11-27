@@ -1,0 +1,7 @@
+- [aqidah] "Two, and after them a third" chapter: whether the three were Allah's messengers or envoys of the Messiah (Qatadah) : rendered faithfully with Ibn Kathir's objection in his words; the Arabic's sensitive[] note asks for review of the presentation.
+- [hadith] "No contagion and no evil omen, and I like the good omen: a good word" (al-Bukhari 5756) : meaning translated faithfully.
+- [arabic] 36:14 vs 36:16 the added *la-* of emphasis (*mursalun* / *la-mursalun*) : Saheeh renders both "we are messengers to you"; explained in one added sentence.
+- [arabic] *qaryah* (town) vs *madinah* (city) : Saheeh has "city" for both; noted in brackets twice, since the Arabic makes a point of the change.
+- [arabic] 36:29 "one shout" vs 36:53 "one blast" : same Arabic word *sayhah*; added a short bracketed note.
+- [other] The killing of the man: the Qur'an only alludes to it; al-Sa'di's and Ibn 'Ashur's wording kept as theirs.
+- [term] *mutashabih* (ayahs that resemble each other) glossed once; *tatayyur* (seeing an evil omen, from *tayr*, birds) explained as in the Arabic.

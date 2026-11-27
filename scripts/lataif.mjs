@@ -2,6 +2,7 @@
 // The content file is made by the writing tools (see content/lataif/README.md); reviewer flags stay in it and are never shipped.
 import fs from 'node:fs';
 import path from 'node:path';
+import { checkPiece } from './saheeh.mjs';
 
 export const TYPES = [
   { k: 'kalima', t: 'سر الكلمة', d: 'ليش هالكلمة بالذات وما جات غيرها', h: 18 },
@@ -29,6 +30,7 @@ const TI = Object.fromEntries(TYPES.map((t, i) => [t.k, i]));
 const TASH = /[ً-ْٰ]/;
 
 // Returns { data (small, goes in the shell), index (rows), surahs: {n: {id: note}} } and throws on anything malformed.
+const EN = () => process.env.QISAS_LANG === 'en'; // read at call time: build.mjs sets the language after imports
 export function loadLataif(root) {
   const file = path.join(root, 'content/lataif/lataif.json');
   const { items } = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -52,6 +54,13 @@ export function loadLataif(root) {
     for (let p = e.p; p <= (e.pe || e.p); p++) pages.add(p); // a verse range can run onto the next page
     perSurah[e.s - 1]++;
     index.push([e.id, e.s, e.a, e.p, TI[e.type], e.title, e.quote, e.pe || e.p]);
+    if (EN()) { // English edition: Saheeh tokens checked; *italics* dropped (the app shows these fields escaped)
+      for (const t of [e.title, e.body, ...e.src.map(s => s.q)]) for (const m of String(t).matchAll(/\{\{(\d+):(\d+)(?:-(\d+))?\|([^{}]+)\}\}/g))
+        if (!checkPiece(+m[1], +m[2], +(m[3] || m[2]), m[4])) err(`${tag}: {{${m[1]}:${m[2]}|${m[4].slice(0, 50)}}} is not Saheeh International's wording`);
+      const pl = t => String(t).replace(/\*([^*\s][^*]*?)\*/g, '$1');
+      e.title = pl(e.title); e.body = pl(e.body); e.src = e.src.map(s => ({ ...s, q: pl(s.q) }));
+      index[index.length - 1][5] = e.title;
+    }
     const note = { title: e.title, quote: e.quote, body: e.body, src: e.src.map(s => ({ n: s.n, q: s.q })) };
     if (e.pair) note.pair = { s: e.pair.s, a: e.pair.a, quote: e.pair.quote };
     (surahs[e.s] = surahs[e.s] || {})[e.id] = note; // e.flag (for the reviewer) is left out on purpose

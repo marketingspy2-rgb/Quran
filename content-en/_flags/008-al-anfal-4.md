@@ -1,0 +1,8 @@
+- [ruling] 8:60 "prepare... power... by which you may terrify the enemy": al-Sa'di's definition of power and his rule that learning industries becomes obligatory ("whatever is needed to fulfil an obligation is itself obligatory"); the Arabic's "power sometimes prevents war". Translated as is; *turhibun* kept as Saheeh "terrify".
+- [ruling] 8:61 inclining to peace, al-Sa'di's benefits ("Islam rises high and is not risen above"). Translated as is.
+- [ruling] 8:65-66 one against ten lightened to one against two. Translated as is.
+- [aqidah] [ruling] 8:67-69 the rebuke over the Badr captives; Saheeh token 8:67 "until he inflicts a massacre... Some Muslims desire" unchanged (Arabic *turiduna*, "you desire"; not commented on in the Arabic here, so no note added). Al-Sa'di: spoils lawful for this ummah only. Editorial note on *ijtihad* and *'ismah* and on the weak hadith "no one would have been saved except 'Umar" kept.
+- [ruling] 8:72-75 alliance between Muhajirun and Ansar; inheritance by brotherhood abrogated by 8:75 (al-Sa'di). Translated as is.
+- [hadith] 'Ubadah ibn al-Samit "It came down about us, the people of Badr..." given without grading (none in the Arabic).
+- [other] Terms for Badr follow work/prophets/muhammad-madinah.md (spoils of war, the people of Badr, Emigrants/Helpers).
+- [other] Unmarked ayahs made tokens: 8:46, 8:1, 9:129, 8:4, 8:2, 7:206, 7:200, 8:41, 8:10, 9:25, 8:30, 9:40, 8:58, 9:7, 8:36, 9:34, 8:49, 7:11, plus all «» prose quotes of 8:59-75.

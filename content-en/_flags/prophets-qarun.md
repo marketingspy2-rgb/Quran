@@ -1,0 +1,8 @@
+- [aqidah] 28:78 "I was only given it because of knowledge I have" : both views from al-Sa'di (his own earning and skill / Allah's knowledge that he is worthy) and Ibn Kathir's choice translated as given; the closing line "the sentence that destroyed him wasn't, on the surface, open disbelief in Allah" kept as in the Arabic.
+- [other] Qarun's kinship to Moses : Ibn Kathir from Ibn Jarir ("most of the people of knowledge hold that he was his cousin, and Allah knows best") with the Arabic's own reminder that this is not the text of the ayah; Ibn 'Ashur's hint from "the people of Moses" kept.
+- [hadith] al-Bukhari 3485 "While a man was dragging his lower garment out of arrogance, he was swallowed by the earth..." : translated faithfully, with the Arabic's note that the hadith does not name Qarun.
+- [arabic] 28:79 *kharaja 'ala qawmihi* : Ibn 'Ashur's point on 'ala ("upon", not *ila* "to") kept; added that Saheeh renders it "before his people". 28:82 *way-ka'anna* : Saheeh "Oh, how"; the Arabic explanation of *way* as a word of amazement kept with the transliteration. "Seven words" / "three words" counts refer to the Arabic and are marked "in the Arabic".
+- [arabic] the "same two words" point (28:4 vs 28:83): Saheeh renders "exalted himself in the land" / "exaltedness upon the earth"; a bracketed sentence added that the Arabic words and the phrase *fi al-ard* are the same.
+- [other] al-Sa'di's "And they spoke the truth: Indeed, he is one of great fortune..." quotes 28:79 inside his words; written as a {{28:79}} token.
+- [term] *baghy* "tyranny", *khasf* "being swallowed by the earth", *kayd* "plan/scheming", Copts glossed "(al-Qibt, the people of Egypt)".
+- [source] sources lines translated as given; no doubtful lines.

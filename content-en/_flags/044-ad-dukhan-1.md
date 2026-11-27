@@ -1,0 +1,9 @@
+- [aqidah] 44:4 the year's affairs "separated out from the Preserved Tablet to the writers" on the Night of Decree, and al-Sa'di's "one of the writings... it matches the first Book" : translated literally.
+- [aqidah] Ibn Kathir rejecting the night of mid-Sha'ban, "He has gone far astray in his search" : translated as is.
+- [hadith] Ibn Mas'ud's account of the famine, "years like the years of Joseph", "until they ate bones and dead animals", "like smoke" (two Sahihs via Ibn Kathir) and the hadith of the ten signs including the smoke (Muslim) : meaning translated; the Arabic's editorial note on the views and the preference kept.
+- [hadith] Ibn 'Abbas on the sky and earth weeping for the believer (his gate in the sky, his place of prayer) : translated; the Arabic's note that the chain needs verifying kept.
+- [other] Moses wanting to strike the sea back "out of human nature" : concerns a prophet; translated faithfully as the Arabic and Ibn Kathir put it.
+- [arabic] 44:19 *la ta'lu* / 44:31 *'aliyan* : Saheeh "Be not haughty" / "a haughty one"; added that they literally mean "do not rise high" / "high", from the same root, since the link rests on it.
+- [arabic] 44:9 *yal'abun* : Saheeh "amusing themselves"; added "literally 'playing'" for the heading "Playing" and the phone example.
+- [arabic] 44:24 *rahwan* : Saheeh "in stillness"; Ibn 'Abbas's gloss "As it is, and go on" kept.
+- [source] 97:3 "better than a thousand months" inside al-Sa'di's quote : made a token.

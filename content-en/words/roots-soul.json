@@ -1,0 +1,839 @@
+{
+ "entries": [
+  {
+   "root": "وقي",
+   "group": "soul",
+   "title": "Al-Taqwa (التقوى): guarding yourself",
+   "short": "Putting a barrier between you and danger",
+   "hook": "Taqwa comes from \"wiqayah,\" protection. Like someone walking over ground full of thorns who hitches up his robe.",
+   "core": [
+    "The root meaning is pushing one thing away from another by means of a third. *Wiqayah* (الوقاية) is the barrier you put between yourself and what you fear. So *taqwa* (التقوى) is putting a barrier between yourself and Allah's anger: doing what He commanded and leaving what He forbade.",
+    "It is narrated that 'Umar asked Ubayy ibn Ka'b (may Allah be pleased with them both) about *taqwa*, and he said: \"Have you never walked a path that has thorns on it?\" He said: \"Of course.\" He said: \"So what did you do?\" He said: \"I hitched up my clothes and took great care.\" He said: \"That is *taqwa*.\"",
+    "The root comes {n:وقي} times in {s:وقي} surahs, and that's a big number. The verb *ittaqa*, \"he was mindful of Allah,\" alone comes {n:وقي/اتَّقَى} times, and *al-muttaqin*, \"the righteous,\" {n:وقي/مُتَّقي} times. And this is the Qur'an's scale for ranking people: {{49:13|Indeed, the most noble of you in the sight of Allah is the most righteous of you}}. (\"The most righteous\" here is *atqakum*, those with the most *taqwa*.)"
+   ],
+   "senses": [
+    {
+     "t": "Fear Allah",
+     "d": "{{3:102|fear Allah as He should be feared}}.",
+     "ref": "3:102",
+     "lem": [
+      "اتَّقَى"
+     ]
+    },
+    {
+     "t": "The Book is guidance for the righteous",
+     "d": "The first description of those who benefit from the Qur'an.",
+     "ref": "2:2",
+     "lem": [
+      "مُتَّقي"
+     ]
+    },
+    {
+     "t": "Protection in its original sense",
+     "d": "{{2:201|and protect us from the punishment of the Fire}}: shield us from it. The Arabic is *wa qina* (وقنا), from the same root.",
+     "ref": "2:201",
+     "lem": [
+      "وَقَى"
+     ]
+    },
+    {
+     "t": "Protect yourself and your family",
+     "d": "{{66:6|protect yourselves and your families from a Fire}}.",
+     "ref": "66:6",
+     "lem": [
+      "وَقَى"
+     ]
+    },
+    {
+     "t": "Clothing that protects from heat",
+     "d": "{{16:81|garments which protect you from the heat}}: here the word is completely physical.",
+     "ref": "16:81",
+     "lem": [
+      "وَقَى"
+     ]
+    },
+    {
+     "t": "The clothing of righteousness",
+     "d": "Clothing covers the body, and *taqwa* covers the heart, and it is better.",
+     "ref": "7:26",
+     "lem": [
+      "تَقْوَى"
+     ]
+    },
+    {
+     "t": "The scale of honor",
+     "d": "{{49:13|Indeed, the most noble of you in the sight of Allah is the most righteous of you}}.",
+     "ref": "49:13",
+     "lem": [
+      "أَتْقَى"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "خشي",
+   "group": "soul",
+   "title": "Al-Khashyah (الخشية): awe-filled fear",
+   "short": "Fear with reverence and knowledge",
+   "hook": "The more you know Allah, the more you fear Him. That's why the Qur'an tied this fear to those who have knowledge.",
+   "core": [
+    "According to al-Raghib, *khashyah* (الخشية) is fear mixed with reverence, and it mostly comes from knowing what you fear. In other words, it isn't the fear of an ignorant person facing the unknown; it's the fear of someone who knows and recognizes the greatness of what he knows.",
+    "That's why the Qur'an singled out the people of knowledge for it: {{35:28|Only those fear Allah, from among His servants, who have knowledge}}. The one who knows his Lord through His names and attributes is the one who truly fears Him.",
+    "The root comes {n:خشي} times. The word also comes for a person's fear of something worldly, like *khashyata imlaq*, meaning fear of poverty."
+   ],
+   "senses": [
+    {
+     "t": "The fear of those who know",
+     "d": "True awe is in proportion to knowledge.",
+     "ref": "35:28",
+     "lem": [
+      "خَشِيَ"
+     ]
+    },
+    {
+     "t": "Fear in the unseen",
+     "d": "He fears the Most Merciful though he doesn't see Him, and when he's alone, with no one aware of him.",
+     "ref": "50:33",
+     "lem": [
+      "خَشِيَ"
+     ]
+    },
+    {
+     "t": "Do not fear the people",
+     "d": "{{5:44|So do not fear the people but fear Me}}.",
+     "ref": "5:44",
+     "lem": [
+      "خَشِيَ"
+     ]
+    },
+    {
+     "t": "Stones that fall down out of fear",
+     "d": "Among the stones are {{2:74|some of them that fall down for fear of Allah}}, and the hearts of some people are harder than them.",
+     "ref": "2:74",
+     "lem": [
+      "خَشْيَة"
+     ]
+    },
+    {
+     "t": "Fear of poverty",
+     "d": "{{17:31|And do not kill your children for fear of poverty}}.",
+     "ref": "17:31",
+     "lem": [
+      "خَشْيَة"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "خوف",
+   "group": "soul",
+   "title": "Al-Khawf (الخوف): fear",
+   "short": "Expecting something bad",
+   "hook": "The promise to the believers that repeats most in the Qur'an: {{2:38|there will be no fear concerning them, nor will they grieve}}.",
+   "core": [
+    "*Khawf* (الخوف) is expecting something bad to come. It's about the future, unlike grief (*huzn*), which is over something that has passed. That's why, when the Qur'an reassures the believers, it brings the two together: no fear of what is coming, and no grief over what has gone.",
+    "Fear of Allah in the Qur'an isn't a terror that paralyzes you. It's a fear that makes you pay attention and walk straight. And it always comes with hope: {{32:16|they supplicate their Lord in fear and aspiration}}.",
+    "The root comes {n:خوف} times in {s:خوف} surahs."
+   ],
+   "senses": [
+    {
+     "t": "No fear concerning them",
+     "d": "A promise to whoever follows Allah's guidance.",
+     "ref": "2:38",
+     "lem": [
+      "خَوْف"
+     ]
+    },
+    {
+     "t": "Fear and hope together",
+     "d": "{{32:16|They arise from [their] beds; they supplicate their Lord in fear and aspiration}}.",
+     "ref": "32:16",
+     "lem": [
+      "خَوْف"
+     ]
+    },
+    {
+     "t": "Fearing the standing before Allah",
+     "d": "The one who feared standing before his Lord will have two gardens.",
+     "ref": "55:46",
+     "lem": [
+      "خافَ"
+     ]
+    },
+    {
+     "t": "Satan frightens",
+     "d": "{{3:175|That is only Satan who frightens [you] of his supporters. So fear them not}}.",
+     "ref": "3:175"
+    },
+    {
+     "t": "Natural human fear",
+     "d": "Moses (peace be upon him) felt fear within himself when he saw the magicians' ropes. Natural fear doesn't lower the rank of a prophet.",
+     "ref": "20:67",
+     "lem": [
+      "خِيفَة"
+     ]
+    },
+    {
+     "t": "Safety from fear",
+     "d": "Allah's blessing on Quraysh: {{106:4|Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear}}.",
+     "ref": "106:4",
+     "lem": [
+      "خَوْف"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "رجو",
+   "group": "soul",
+   "title": "Al-Raja' (الرجاء): hope",
+   "short": "Hope that comes with action",
+   "hook": "In the Qur'an, hope always comes with action. Whoever hopes without moving is just wishing.",
+   "core": [
+    "According to Ibn Faris, the root has two core meanings: hope, and the side or edge of a thing. From the second comes *arja'* (أرجاء) of a place, meaning its sides.",
+    "*Raja'* (الرجاء) is waiting for good while you can see its causes. And notice who the Qur'an described as those who {{2:218|expect the mercy of Allah}}: those who believed, emigrated and strove. In other words, hope came after action, not instead of it.",
+    "The word sometimes comes in the meaning of fear, because whoever hopes for something is afraid of missing it. Many commentators take this verse that way: {{71:13|What is [the matter] with you that you do not attribute to Allah [due] grandeur}}. Literally, \"that you do not *tarjun* (ترجون) for Allah any grandeur,\" meaning you don't fear His greatness.",
+    "The root comes {n:رجو} times."
+   ],
+   "senses": [
+    {
+     "t": "Hope after action",
+     "d": "They believed, emigrated and strove, and after that {{2:218|those expect the mercy of Allah}}.",
+     "ref": "2:218"
+    },
+    {
+     "t": "Hoping to meet Allah",
+     "d": "{{18:110|So whoever would hope for the meeting with his Lord - let him do righteous work and not associate}}.",
+     "ref": "18:110"
+    },
+    {
+     "t": "In the sense of fear and reverence",
+     "d": "Noah (Nuh, peace be upon him) says to his people: what is wrong with you that you don't revere Allah and fear Him?",
+     "ref": "71:13"
+    },
+    {
+     "t": "There was hope in him",
+     "d": "The people of Salih say to him: {{11:62|you were among us a man of promise before this}}. The word is *marjuww* (مرجوّ), \"hoped in,\" meaning we had hopes for you.",
+     "ref": "11:62"
+    },
+    {
+     "t": "The edges",
+     "d": "On the Day of Resurrection the angels will be {{69:17|at its edges}} (*arja'iha*): at the edges of the sky.",
+     "ref": "69:17"
+    }
+   ]
+  },
+  {
+   "root": "وكل",
+   "group": "soul",
+   "title": "Al-Tawakkul (التوكل): reliance",
+   "short": "Relying on someone else for your affairs",
+   "hook": "Tawakkul is making Allah the one you entrust your affairs to. Like hiring a lawyer to act for you, but for your whole life.",
+   "core": [
+    "The root meaning is relying on someone else for your affairs. The *wakil* (الوكيل) is the one you hand your work to, trusting that he will see it through. And *tawakkul* (التوكل) on Allah is your heart relying on Him while your limbs take the means.",
+    "The Qur'an puts it in order: {{3:159|And when you have decided, then rely upon Allah}}. Consult, decide, make up your mind, and then rely on Him. Reliance doesn't cancel planning.",
+    "The root comes {n:وكل} times. Among the names of Allah is *al-Wakil*: the One who is enough for whoever relies on Him. And *wakil* also came in the meaning of someone responsible for others, and Allah tells His Prophet ﷺ that he is not a *wakil* over the people, meaning he isn't responsible for their guidance."
+   ],
+   "senses": [
+    {
+     "t": "After deciding",
+     "d": "{{3:159|consult them in the matter. And when you have decided, then rely upon Allah}}.",
+     "ref": "3:159",
+     "lem": [
+      "تَوَكَّلْ"
+     ]
+    },
+    {
+     "t": "{{3:173|Sufficient for us is Allah, and [He is] the best Disposer of affairs}}",
+     "d": "The Companions said it when they were threatened with the army of Quraysh, and it increased them in faith.",
+     "ref": "3:173",
+     "lem": [
+      "وَكِيل"
+     ]
+    },
+    {
+     "t": "He is enough for whoever relies on Him",
+     "d": "{{65:3|And whoever relies upon Allah - then He is sufficient for him}}.",
+     "ref": "65:3",
+     "lem": [
+      "تَوَكَّلْ"
+     ]
+    },
+    {
+     "t": "Not responsible for them",
+     "d": "{{6:66|Say, \"I am not over you a manager}}: I only deliver the message.",
+     "ref": "6:66",
+     "lem": [
+      "وَكِيل"
+     ]
+    },
+    {
+     "t": "Being charged with a task",
+     "d": "The angel of death {{32:11|who has been entrusted with you}}: the one charged with taking your souls.",
+     "ref": "32:11",
+     "lem": [
+      "وُكِّلَ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "صبر",
+   "group": "soul",
+   "title": "Al-Sabr (الصبر): patience",
+   "short": "Holding yourself back",
+   "hook": "Sabr means holding back. You hold yourself back from panic, your tongue from complaint, and your hand from rashness.",
+   "core": [
+    "The root meaning of *sabr* (الصبر) is holding back, confining. So the patient person is holding himself back. Scholars divide it into three: patience in obedience until you do it, patience away from sin until you leave it, and patience with a calamity until it passes.",
+    "The form *istabir* (اصطبر) is stronger than *isbir* (اصبر), \"be patient\": an added letter, and an added meaning, a patience that takes struggle. It came with worship and with telling your family to pray, because these are things that repeat every day.",
+    "The root comes {n:صبر} times in {s:صبر} surahs. And the Qur'an said that the patient will be given their reward \"without account.\""
+   ],
+   "senses": [
+    {
+     "t": "Holding back in its original sense",
+     "d": "{{18:28|And keep yourself patient [by being] with those who call upon their Lord}}: hold yourself with them, and don't let your eyes wander to others.",
+     "ref": "18:28",
+     "lem": [
+      "صَبَرَ"
+     ]
+    },
+    {
+     "t": "Beautiful patience",
+     "d": "Jacob (Ya'qub, peace be upon him): a patience with no complaining to people.",
+     "ref": "12:18",
+     "lem": [
+      "صَبْر"
+     ]
+    },
+    {
+     "t": "Seek help through patience",
+     "d": "Patience and prayer are tools you can draw on for everything.",
+     "ref": "2:45",
+     "lem": [
+      "صَبْر"
+     ]
+    },
+    {
+     "t": "A reward without account",
+     "d": "{{39:10|Indeed, the patient will be given their reward without account}}.",
+     "ref": "39:10",
+     "lem": [
+      "صابِر"
+     ]
+    },
+    {
+     "t": "Istabir: persevere",
+     "d": "{{19:65|so worship Him and have patience for His worship}}: a patience that takes struggle. The Arabic here is *wastabir* (واصطبر).",
+     "ref": "19:65",
+     "lem": [
+      "اصْطَبِرْ"
+     ]
+    },
+    {
+     "t": "Very patient, very grateful",
+     "d": "Very patient in hardship, very grateful in ease.",
+     "ref": "14:5",
+     "lem": [
+      "صَبّار"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "شكر",
+   "group": "soul",
+   "title": "Al-Shukr (الشكر): gratitude",
+   "short": "Showing the blessing",
+   "hook": "In the Qur'an, shukr and kufr are opposites. One shows the blessing and the other covers it.",
+   "core": [
+    "According to al-Raghib, *shukr* (الشكر) is picturing the blessing and showing it, and its opposite is *kufr*, which is forgetting the blessing and covering it. The Arabs say *dabbah shakur*, \"a grateful animal,\" when the effect of a little fodder shows on it and it grows fat.",
+    "So the grateful person is the one on whom the effect of the blessing shows: acknowledgment in his heart, praise on his tongue, and action in his limbs. And the Qur'an said to the family of David (Dawud): {{34:13|Work, O family of David, in gratitude}}, making gratitude a deed.",
+    "Among the names of Allah are *al-Shakur* and *al-Shakir*: He gives a great reward for a small deed.",
+    "The root comes {n:شكر} times."
+   ],
+   "senses": [
+    {
+     "t": "Gratitude increases the blessing",
+     "d": "{{14:7|If you are grateful, I will surely increase you [in favor]}}.",
+     "ref": "14:7",
+     "lem": [
+      "شَكَرَ"
+     ]
+    },
+    {
+     "t": "Allah is Appreciative",
+     "d": "Whoever volunteers good, {{2:158|then indeed, Allah is appreciative and Knowing}}: He rewards a little with a lot. (\"Appreciative\" here is *shakir* (شاكر), \"grateful.\")",
+     "ref": "2:158",
+     "lem": [
+      "شاكِر"
+     ]
+    },
+    {
+     "t": "Forgiving and Appreciative",
+     "d": "He forgives many slips and appreciates a little work.",
+     "ref": "35:30",
+     "lem": [
+      "شَكُور"
+     ]
+    },
+    {
+     "t": "Gratitude through action",
+     "d": "{{34:13|Work, O family of David, in gratitude.\" And few of My servants are grateful}}.",
+     "ref": "34:13"
+    },
+    {
+     "t": "Effort that is appreciated",
+     "d": "{{17:19|whoever desires the Hereafter and exerts the effort due to it while he is a believer}}: his effort is accepted and rewarded.",
+     "ref": "17:19",
+     "lem": [
+      "مَشْكُور"
+     ]
+    },
+    {
+     "t": "Giving without waiting for thanks",
+     "d": "The righteous feed others and say: {{76:9|We wish not from you reward or gratitude}}.",
+     "ref": "76:9",
+     "lem": [
+      "شُكُور"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "كفر",
+   "group": "soul",
+   "title": "Al-Kufr (الكفر): disbelief, covering over",
+   "short": "Covering and concealing",
+   "hook": "The Arabs called a farmer a \"kafir,\" because he covers the seed with soil. And the Qur'an used the word that way.",
+   "core": [
+    "The root meaning is covering and concealing. The night is *kafir* because it covers with its darkness. The farmer is *kafir* because he buries the seed. So the one who disbelieves (*kafir*) in Allah has covered over the truth that reached him and denied it, and the one who is ungrateful (*kafir*) for a blessing has covered it over and not acknowledged it.",
+    "From the same root come *al-kaffarah* (الكفّارة), \"expiation,\" and *takfir al-sayyi'at*, \"removing misdeeds\": Allah covers the sin and wipes out its trace. See how the same root went to a thing and its opposite.",
+    "So *kufr* in the Qur'an isn't one meaning. It comes as the opposite of faith, and that's the most common. It comes as the opposite of gratitude, meaning denying a blessing. And it comes in the meaning of disowning: *kafarna bikum*, \"we have rejected you.\"",
+    "The root comes {n:كفر} times in {s:كفر} surahs."
+   ],
+   "senses": [
+    {
+     "t": "The opposite of faith",
+     "d": "{{2:6|Indeed, those who disbelieve - it is all the same for them whether you warn them or do not warn them}}.",
+     "ref": "2:6",
+     "lem": [
+      "كَفَرَ"
+     ]
+    },
+    {
+     "t": "The opposite of gratitude",
+     "d": "Solomon (peace be upon him): {{27:40|This is from the favor of my Lord to test me whether I will be grateful or ungrateful}}. \"Ungrateful\" here is *akfuru* (أكفر), from this root.",
+     "ref": "27:40",
+     "lem": [
+      "كَفَرَ"
+     ]
+    },
+    {
+     "t": "Farmers",
+     "d": "The parable of this world: a rain {{57:20|whose [resulting] plant growth pleases the tillers}}. The word for \"tillers\" is *al-kuffar* (الكفّار), and many commentators take it here to mean the farmers.",
+     "ref": "57:20"
+    },
+    {
+     "t": "Removing misdeeds",
+     "d": "{{3:193|and remove from us our misdeeds}}: cover them and wipe them out. The verb is *kaffir* (كفّر), from this root.",
+     "ref": "3:193",
+     "lem": [
+      "كَفَّرَ"
+     ]
+    },
+    {
+     "t": "Expiation",
+     "d": "The expiation (*kaffarah*) for an oath: something you do that covers over the effect of breaking it.",
+     "ref": "5:89",
+     "lem": [
+      "كَفّارَة"
+     ]
+    },
+    {
+     "t": "Disowning",
+     "d": "Abraham (peace be upon him) and those with him said to their people: {{60:4|We have denied you}}, meaning we have disowned you. The Arabic is *kafarna bikum* (كفرنا بكم).",
+     "ref": "60:4",
+     "lem": [
+      "كَفَرَ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "أمن",
+   "group": "soul",
+   "title": "Al-Iman (الإيمان): faith",
+   "short": "Belief that settles the heart",
+   "hook": "Faith, safety and trust come from one root. All of them carry a sense of calm.",
+   "core": [
+    "According to Ibn Faris, the root has two closely related core meanings: trustworthiness, the opposite of betrayal, which means the heart being at rest; and believing someone. So *iman* (الإيمان) is a belief with which the heart settles and feels at peace, not just a piece of information you memorize.",
+    "*Al-amn* (الأمن), \"safety,\" is the heart being at rest from fear. *Al-amanah* (الأمانة), \"a trust,\" is something you leave with someone with your heart at ease. And *amin* (آمين), \"Amen,\" comes from the same letters.",
+    "Among the names of Allah is *al-Mu'min*: the One who keeps His servants safe from injustice, and who confirms His messengers with signs.",
+    "This is one of the five most frequent roots in the whole Qur'an: it comes {n:أمن} times in {s:أمن} surahs. And the call {{2:104|O you who have believed}} on its own repeats dozens of times."
+   ],
+   "senses": [
+    {
+     "t": "Belief in Allah",
+     "d": "{{2:285|The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers}}.",
+     "ref": "2:285",
+     "lem": [
+      "آمَنَ"
+     ]
+    },
+    {
+     "t": "Believing someone",
+     "d": "Joseph's (Yusuf's) brothers say to their father: {{12:17|But you would not believe us}}, meaning you won't take our word. The Arabic is *wa ma anta bi-mu'minin lana*, literally \"you are no *mu'min* toward us.\"",
+     "ref": "12:17",
+     "lem": [
+      "مُؤْمِن"
+     ]
+    },
+    {
+     "t": "Safety from fear",
+     "d": "{{106:4|and made them safe, [saving them] from fear}}.",
+     "ref": "106:4",
+     "lem": [
+      "آمَنَ"
+     ]
+    },
+    {
+     "t": "The trust",
+     "d": "The trust that was offered {{33:72|to the heavens and the earth and the mountains, and they declined to bear it and feared it}}: the duties of religion.",
+     "ref": "33:72"
+    },
+    {
+     "t": "The secure city",
+     "d": "Makkah, the city where people are safe.",
+     "ref": "95:3",
+     "lem": [
+      "أَمِين"
+     ]
+    },
+    {
+     "t": "Prayer",
+     "d": "{{2:143|And never would Allah have caused you to lose your faith}}: meaning your prayers toward Jerusalem before the qiblah was changed. He called prayer *iman*, faith.",
+     "ref": "2:143",
+     "lem": [
+      "إِيمان"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "سلم",
+   "group": "soul",
+   "title": "Al-Islam (الإسلام): submission",
+   "short": "Soundness and surrender",
+   "hook": "Islam, peace, safety and a ladder all come from one root.",
+   "core": [
+    "The root meaning is soundness, well-being and being free of defects. *Al-salim* is what has no flaw. And *al-Salam* is one of the names of Allah: the One free of every imperfection, and the One who keeps His servants safe.",
+    "*Al-islam* (الإسلام) comes from *aslama*, meaning he surrendered himself and complied. So the Muslim has handed his affairs over to Allah without resistance. And when his Lord said to Abraham (peace be upon him) *aslim* (أسلم), \"Submit,\" he answered straight away: {{2:131|I have submitted [in Islam] to the Lord of the worlds}}.",
+    "The greeting *al-salamu 'alaykum*, \"peace be upon you,\" is a prayer for safety. Paradise is *dar al-salam*, \"the Home of Peace,\" because it is free of everything that spoils. And the *salim* heart, the \"sound\" heart, is the one free of shirk and resentment.",
+    "The root comes {n:سلم} times."
+   ],
+   "senses": [
+    {
+     "t": "The religion",
+     "d": "{{3:19|Indeed, the religion in the sight of Allah is Islam}}.",
+     "ref": "3:19",
+     "lem": [
+      "إِسْلام"
+     ]
+    },
+    {
+     "t": "Surrender",
+     "d": "Abraham (peace be upon him): {{2:131|I have submitted [in Islam] to the Lord of the worlds}}.",
+     "ref": "2:131",
+     "lem": [
+      "أَسْلَمَ"
+     ]
+    },
+    {
+     "t": "Allah's name, al-Salam",
+     "d": "{{59:23|the Sovereign, the Pure, the Perfection}}. (\"The Perfection\" here is *al-Salam* (السلام).)",
+     "ref": "59:23",
+     "lem": [
+      "سَلام"
+     ]
+    },
+    {
+     "t": "The Home of Peace",
+     "d": "Allah invites to Paradise.",
+     "ref": "10:25",
+     "lem": [
+      "سَلام"
+     ]
+    },
+    {
+     "t": "Words free of harm",
+     "d": "The servants of the Most Merciful, when the ignorant address them, {{25:63|they say [words of] peace}} (*salaman*): they answer with words that keep them safe from sin.",
+     "ref": "25:63",
+     "lem": [
+      "سَلام"
+     ]
+    },
+    {
+     "t": "Free of defects",
+     "d": "The cow of the Children of Israel was {{2:71|one free from fault with no spot upon her}}: no defect, and no other color. \"Free from fault\" is *musallamah* (مسلَّمة).",
+     "ref": "2:71",
+     "lem": [
+      "مُسَلَّمَة"
+     ]
+    },
+    {
+     "t": "Complete acceptance",
+     "d": "They will not believe until they make you judge {{4:65|and submit in [full, willing] submission}}: they accept with no discomfort in themselves.",
+     "ref": "4:65"
+    }
+   ]
+  },
+  {
+   "root": "حسن",
+   "group": "soul",
+   "title": "Al-Ihsan (الإحسان): excellence",
+   "short": "Beauty and doing things well",
+   "hook": "Ihsan is doing something beautifully. From it come the good deed, the best reward and the Most Beautiful Names.",
+   "core": [
+    "*Husn* (الحُسن), beauty or goodness, is the opposite of ugliness. And *ihsan* (الإحسان) is doing a thing in the best way. In the Qur'an it has two sides: *ihsan* in worshipping Allah, by doing it with excellence as if you see Him; and *ihsan* toward people, by giving them more than their due.",
+    "The Qur'an distinguishes between justice and *ihsan*: {{16:90|Indeed, Allah orders justice and good conduct}}. (\"Good conduct\" here is *al-ihsan*.) Justice is giving the full right. And *ihsan* is giving more than it.",
+    "*Al-hasanah* (الحسنة) comes in the meaning of a good deed, and in the meaning of the blessing and good that comes to you. And *al-husna* (الحسنى) is Paradise.",
+    "The root comes {n:حسن} times. And Allah said that He loves the *muhsinin*, those who do good, and that He is with them."
+   ],
+   "senses": [
+    {
+     "t": "Justice and good conduct",
+     "d": "The ayah in the Qur'an that gathers the most good and evil, as narrated from Ibn Mas'ud (may Allah be pleased with him).",
+     "ref": "16:90",
+     "lem": [
+      "إِحْسان"
+     ]
+    },
+    {
+     "t": "Excellence toward parents",
+     "d": "It came right after the command to worship Allah alone.",
+     "ref": "17:23",
+     "lem": [
+      "إِحْسان"
+     ]
+    },
+    {
+     "t": "The best reward and more",
+     "d": "For those who do good is Paradise and something more on top of it. And in a hadith the \"more\" was explained as looking at the noble Face of Allah.",
+     "ref": "10:26",
+     "lem": [
+      "حُسْنَى"
+     ]
+    },
+    {
+     "t": "The Most Beautiful Names",
+     "d": "All of Allah's names are supreme in beauty.",
+     "ref": "7:180",
+     "lem": [
+      "حُسْنَى"
+     ]
+    },
+    {
+     "t": "Hasanah in the sense of a blessing",
+     "d": "{{9:50|If good befalls you, it distresses them}}: a victory or some good.",
+     "ref": "9:50",
+     "lem": [
+      "حَسَنَة"
+     ]
+    },
+    {
+     "t": "Answering with what is better",
+     "d": "{{41:34|Repel [evil] by that [deed] which is better}}, and your enemy becomes like a close friend.",
+     "ref": "41:34",
+     "lem": [
+      "أَحْسَن"
+     ]
+    },
+    {
+     "t": "The reward for good",
+     "d": "{{55:60|Is the reward for good [anything] but good}}.",
+     "ref": "55:60",
+     "lem": [
+      "إِحْسان"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "برر",
+   "group": "soul",
+   "title": "البِرّ",
+   "short": "Wide-reaching goodness",
+   "hook": "Birr, righteousness, and barr, the dry land opposite the sea, come from one root. Both have a sense of wide open space.",
+   "core": [
+    "Al-Raghib says that *al-barr* (البَرّ) is the land, the opposite of the sea, and from it comes the idea of spaciousness, so *al-birr* (البِرّ) was derived from it: going wide in doing good. So *birr* isn't a small good deed; it's a wide goodness that takes in everything.",
+    "That's why the verse of *birr* in Surah Al-Baqarah gathered belief, wealth, prayer, keeping promises and patience into one ayah, and said: this is *birr*, righteousness.",
+    "Among the names of Allah is *al-Barr* (البَرّ): abundantly kind to His servants. *Al-abrar* is the plural of *barr*: the people of wide goodness. And *birr al-walidayn*, kindness to parents, is going wide in doing good to them.",
+    "The root comes {n:برر} times."
+   ],
+   "senses": [
+    {
+     "t": "The verse of righteousness",
+     "d": "Righteousness isn't turning your face toward the east or the west. Righteousness is faith, giving, prayer, keeping promises and patience.",
+     "ref": "2:177",
+     "lem": [
+      "بِرّ"
+     ]
+    },
+    {
+     "t": "You only reach it by giving",
+     "d": "{{3:92|Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love}}. (\"The good [reward]\" here is *al-birr*.)",
+     "ref": "3:92",
+     "lem": [
+      "بِرّ"
+     ]
+    },
+    {
+     "t": "Allah's name, al-Barr",
+     "d": "The people of Paradise say: {{52:28|Indeed, it is He who is the Beneficent, the Merciful}}. \"The Beneficent\" here is *al-Barr* (البَرّ).",
+     "ref": "52:28",
+     "lem": [
+      "بَرّ"
+     ]
+    },
+    {
+     "t": "Kindness to parents",
+     "d": "John (Yahya, peace be upon him): {{19:14|And dutiful to his parents}}. \"Dutiful\" here is *barran* (برًّا).",
+     "ref": "19:14",
+     "lem": [
+      "بَرّ"
+     ]
+    },
+    {
+     "t": "Kindness to a peaceful non-Muslim",
+     "d": "Allah doesn't forbid you, regarding those who didn't fight you, {{60:8|from being righteous toward them and acting justly toward them}}.",
+     "ref": "60:8"
+    },
+    {
+     "t": "Dry land",
+     "d": "{{30:41|Corruption has appeared throughout the land and sea}}.",
+     "ref": "30:41",
+     "lem": [
+      "بَرّ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "صدق",
+   "group": "soul",
+   "title": "Al-Sidq (الصدق): truthfulness",
+   "short": "Strength and firmness in word and deed",
+   "hook": "Truthfulness, charity and the true friend come from one root. Charity is proof that your faith is true.",
+   "core": [
+    "According to Ibn Faris, the root meaning is strength in a thing. Truthfulness, *sidq* (الصدق), was named that because of its inner strength, and a lie has no strength, because it is false.",
+    "Truthfulness in the Qur'an is wider than an honest tongue. There is being true to a covenant: {{33:23|men true to what they promised Allah}}. And being true in deeds and in where you stand.",
+    "*Al-sadaqah* (الصدقة), \"charity,\" was named that because it shows that the one who gives it is true in his faith. *Al-siddiq* (الصدّيق) is the one who is constantly truthful, whose deeds confirm his words, and it is a rank that comes after prophethood. And the Qur'an attaches things to *sidq* to praise them: a \"footing of truth,\" a \"seat of truth,\" a \"tongue of truth.\"",
+    "The root comes {n:صدق} times."
+   ],
+   "senses": [
+    {
+     "t": "Be with the truthful",
+     "d": "A command to keep company, before it is a command to have the quality.",
+     "ref": "9:119",
+     "lem": [
+      "صادِق"
+     ]
+    },
+    {
+     "t": "Truthful to the covenant",
+     "d": "{{33:23|men true to what they promised Allah}}.",
+     "ref": "33:23",
+     "lem": [
+      "صَدَقَ"
+     ]
+    },
+    {
+     "t": "The truthful woman",
+     "d": "The description of Mary (Maryam, peace be upon her): {{5:75|And his mother was a supporter of truth}}. The Arabic word is *siddiqah* (صدّيقة), a woman of constant truthfulness.",
+     "ref": "5:75"
+    },
+    {
+     "t": "Charity",
+     "d": "{{9:103|Take, [O, Muhammad], from their wealth a charity}}.",
+     "ref": "9:103",
+     "lem": [
+      "صَدَقَة"
+     ]
+    },
+    {
+     "t": "Believing someone",
+     "d": "The Qur'an came down {{3:3|confirming what was before it}} of the earlier Books. \"Confirming\" is *musaddiqan* (مصدّقًا), from this root.",
+     "ref": "3:3",
+     "lem": [
+      "مُصَدِّق"
+     ]
+    },
+    {
+     "t": "A seat of truth",
+     "d": "The righteous in a gathering of truth, with no idle talk and no lies, near a Sovereign, Perfect in Ability.",
+     "ref": "54:55",
+     "lem": [
+      "صِدْق"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "خلص",
+   "group": "soul",
+   "title": "Al-Ikhlas (الإخلاص): sincerity",
+   "short": "Purifying from what's mixed in",
+   "hook": "Milk comes out {{16:66|between excretion and blood - pure milk}}: \"khalisan,\" pure. That is the picture of sincerity.",
+   "core": [
+    "The root meaning is clearing a thing of everything mixed into it. *Al-khalis* (الخالص) is what is pure, with nothing blended in. So *ikhlas* (الإخلاص) is purifying your deed of every aim other than the Face of Allah.",
+    "The Qur'an gave you the picture in the verse of milk: from between the waste and the blood comes {{16:66|pure milk, palatable to drinkers}}, its color and taste unchanged. Just so, a sincere deed comes out pure from among the self's own wants.",
+    "There are two similar words in the Qur'an, and the difference between them is one vowel: *al-mukhlisin* (المخلِصين), with a kasra (\"i\") on the *l*, are those who made their religion sincerely for Allah. And *al-mukhlasin* (المخلَصين), with a fatha (\"a\"), are those whom Allah purified and chose. And Iblees admitted he has no power over them.",
+    "The root comes {n:خلص} times. The surah {{112:1|Say, \"He is Allah, [who is] One}} is named Surat al-Ikhlas (Sincerity), and yet the word itself isn't in it."
+   ],
+   "senses": [
+    {
+     "t": "Sincere to Him in religion",
+     "d": "The essence of what people were commanded: {{98:5|to worship Allah, [being] sincere to Him in religion}}.",
+     "ref": "98:5",
+     "lem": [
+      "مُخْلِص"
+     ]
+    },
+    {
+     "t": "The chosen ones",
+     "d": "Iblees: I will surely mislead them all, {{15:40|Except, among them, Your chosen servants}}. \"Chosen\" is *al-mukhlasin*, those made pure.",
+     "ref": "15:40",
+     "lem": [
+      "مُخْلَص"
+     ]
+    },
+    {
+     "t": "Pure milk",
+     "d": "From between waste and blood, {{16:66|pure milk, palatable to drinkers}}.",
+     "ref": "16:66",
+     "lem": [
+      "خالِص"
+     ]
+    },
+    {
+     "t": "The pure religion",
+     "d": "{{39:3|Unquestionably, for Allah is the pure religion}}.",
+     "ref": "39:3",
+     "lem": [
+      "خالِص"
+     ]
+    },
+    {
+     "t": "They withdrew to confer",
+     "d": "When Joseph's brothers lost hope, {{12:80|they secluded themselves in private consultation}}. The Arabic is *khalasu najiyya*: they drew apart from people to talk among themselves.",
+     "ref": "12:80"
+    },
+    {
+     "t": "Keeping him for myself",
+     "d": "The king of Egypt about Joseph (peace be upon him): {{12:54|I will appoint him exclusively for myself}}. The Arabic is *astakhlisuhu li-nafsi* (أستخلصه لنفسي).",
+     "ref": "12:54"
+    }
+   ]
+  }
+ ]
+}

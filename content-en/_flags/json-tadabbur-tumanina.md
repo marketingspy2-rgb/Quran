@@ -1,0 +1,10 @@
+- [attribute] 27.tadabbur: al-Muyassar's note affirming the attribute of two eyes for Allah "in a way befitting Him, without likening Him to His creation and without asking how" rendered literally; token 52:48 "you are in Our eyes" kept as Saheeh.
+- [aqidah] 9.tadabbur, 8.tadabbur: decree and destiny (qada' and qadar), the Preserved Tablet; rendered literally.
+- [aqidah] 28.tadabbur: al-Sa'di's two cases (complete security for one free of shirk and sins, the root of security for one free of shirk who sins); rendered faithfully.
+- [term] 18.tadabbur, 2.tadabbur: sakinah rendered "tranquillity (sakinah)" to match Saheeh 48:4 / 9:40.
+- [term] 10.tadabbur: Mawla rendered "protector" (Saheeh 9:51) with al-Muyassar's "helper"; tawakkul "reliance".
+- [arabic] 4.tadabbur: the point about al-'usr (definite, one hardship) vs yusr (indefinite, repeated) explained with transliteration; "ma'a" (with) vs "after".
+- [arabic] 17.tadabbur: wadda'aka / qala glossed; Saheeh renders them "taken leave of you" / "detested".
+- [ruling] 13.tadabbur: vow of silence described as worship in their law, not ours; rendered as in the Arabic.
+- [other] 24.amal: the user's adapted du'a "الحمد لله الذي أذهب عني هذا الحزن" (from 35:34, changed to "me" and "this sadness") rendered as a plain quote, not a token, since it is not the ayah's wording.
+- [other] 8.amal: "هذا من فضل ربي" made a 27:40 token; 21.title made a 26:62 token.

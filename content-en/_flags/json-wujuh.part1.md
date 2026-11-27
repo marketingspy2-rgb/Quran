@@ -1,0 +1,7 @@
+- [arabic] all entries: each key word is given in transliteration with the Arabic in brackets the first time (*ummah*, *salah*/*salawat*, *dhikr*, *kitab*, *qada*, *imam*, *su'*, *khayr*, *hasanah*, *rahmah*, *fitnah*, *huda*, *furqan*, *nur*, *wahy*, *din*), and each faces.N.d adds the Saheeh rendering of that place as a token, so the reader sees how the English changes with the face.
+- [other] N.w units are kept exactly in Arabic (UI field).
+- [term] 2.body: the Arabic example of *ra's* (head of a person, of the year, capital) is kept and paired with English "head" (of a person, of a company, of a river).
+- [other] 10.faces.3.d: added that Saheeh renders *bi-imamihim* (17:71) as "with their record [of deeds]", a third view beside the prophet / the Book.
+- [other] 7.faces.1.d, 7.faces.3.d, 4.faces.3.d: short notes on how Saheeh's wording ("a remembrance", "the [previous] mention", "[excuse upon] examination") relates to the face explained.
+- [attribute] 6.body, 6.faces.2.d, 14.body: Allah's *salah* upon His servants (praise in the highest assembly) and His mercy (attribute vs created effects) translated literally as Ibn 'Uthaymeen gives them, "we affirm it as it came, without asking how".
+- [other] 1.body, 6.faces.3.d: *salawat* in 22:40 = "synagogues" in Saheeh; the Hebrew name is given as *salota*.

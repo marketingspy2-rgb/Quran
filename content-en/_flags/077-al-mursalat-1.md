@@ -1,0 +1,9 @@
+- [hadith] paragraphs 11 and 13 (Ibn Mas'ud, the cave at Mina and the snake, al-Bukhari and Muslim via Ibn Kathir, numbers need confirming): our translations; «والمرسلات» inside the hadith kept as the transliteration *Wal-mursalat*, not a token.
+- [other] paragraphs 23 to 27 (two views on *al-mursalat*: winds, al-Muyassar and Ibn Mas'ud; angels, al-Sa'di and Abu Hurayrah): both kept. Note Saheeh's 77:1 to 3 inserts "[winds]" and 77:4 to 5 "[angels]", which itself takes a side; I kept the tokens exactly.
+- [arabic] paragraph 25 (*'urfan* and the horse's *'urf*, mane) and paragraph 27 (*'urf* as "what is right"): the double meaning rests on one Arabic root; both explained in prose, Saheeh's "in gusts" kept in the token.
+- [arabic] paragraph 31 (*al-farqat*, Saheeh "those who bring criterion"): added "literally 'those who separate'" so al-Muyassar's gloss fits.
+- [arabic] paragraph 53 (*yawm al-fasl*): Saheeh "the Day of Judgement"; added "literally means the Day of separating".
+- [aqidah] paragraph 27 (angels sent with Allah's "affairs of decree" and "affairs of law", شؤونه القدرية/الشرعية): rendered "affairs of decree and the running of the world" and "affairs of law and His revelation".
+- [aqidah] paragraph 69 (*sunnah* of Allah with criminals, compared to a falling stone): translated as given. The prep file's ⟨WORD⟩ guesses for «سنّة» (2:96 etc.) were wrong and ignored.
+- [aqidah] paragraph 91 (al-Sa'di: graves are a mercy and a covering): translated literally.
+- [other] the four "Woe" ayahs given their own numbers by position: 77:15, 19, 24, 28.

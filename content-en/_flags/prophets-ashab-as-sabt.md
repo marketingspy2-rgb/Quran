@@ -1,0 +1,7 @@
+- [arabic] "Fish that came only on one day", 7:163 : *ya'duna* is present tense (Ibn 'Ashur's point about repetition), while Saheeh has "transgressed"; the token is kept and the tense explained in prose.
+- [arabic] "One word: Be", 4:47 : *ashab al-sabt* ("the people of the Sabbath") is "the sabbath-breakers" in Saheeh; explained in prose.
+- [arabic] "Three groups in one town" : 'Ikrimah's words quote 7:164 without tashkeel; rendered as a story-style token {{7:164|...}}.
+- [aqidah] "One word: Be", 7:166 : the transformation into apes rendered as real, with Ibn Kathir's judgement on Mujahid's view and al-Sa'di's "word of decree" (a command of bringing into being), as in the Arabic.
+- [hadith] "Fish that came only on one day" and "One word: Be" : the Friday hadith, "We are the last, and the first", "May Allah fight the Jews ... the fat", and Muslim's "Allah did not give anything transformed offspring" translated faithfully.
+- [other] "One word: Be" : the closing paragraph warning against applying the story to people today kept exactly (the Arabic's own sensitive[] note asks for the wording to be reviewed).
+- [term] "Three groups in one town" : *ma'dhirah* ("To be absolved before your Lord") glossed as presenting one's excuse; "commanding what is right and forbidding what is wrong" used for al-amr bil-ma'ruf wal-nahy 'an al-munkar.

@@ -1,0 +1,17 @@
+- [hadith] paragraph on 73:1: «فأتى إلى أهله، فقال: زملوني زملوني، وهو ترعد فرائصه» (al-Sa'di) rendered "Wrap me up, wrap me up, and his shoulder muscles were trembling" (*fara'is*, the flesh between shoulder and chest).
+- [ruling] paragraphs on 73:2-4: the range of the night prayer (a third to two thirds) and its later lightening in 73:20 translated as in the Arabic; no ruling added.
+- [arabic] 73:4 «ترتيل»: Saheeh "measured recitation"; Ibn 'Ashur's root point «ثغر مرتل، وهو المفلج الأسنان» kept with *murattal* and an explanation.
+- [hadith] Hafsah in Sahih Muslim «كان يقرأ بالسورة فيرتلها، حتى تكون أطول من أطول منها»; Anas «كانت مدا» ("it was drawn out"); Ibn Mas'ud «لا تنثروه نثر الرمل ولا تهذوه هذ الشعر...» (al-Baghawi). Translated faithfully; "(may Allah be pleased with her)" added for Hafsah as the Arabic has رضي الله عنها.
+- [hadith] Zayd ibn Thabit «وفخذه على فخذي، فكادت ترض فخذي» rendered "while his thigh was on my thigh, and it almost crushed my thigh".
+- [arabic] 73:6 «أشد وطئا»: Saheeh "more effective for concurrence [of heart and tongue]"; the Arabic explains *wat'* as the footstep, so I kept the literal meaning and noted Saheeh's wording.
+- [arabic] 73:7 «سبحا»: Saheeh "prolonged occupation"; the Arabic's swimming image rests on *sabh* = swimming, explained and Saheeh's wording noted.
+- [term] 73:8 «تبتل»: rendered *tabattul*, "devotion", with the Arabic's note that the root is about cutting off.
+- [attribute] 73:9 «وكيلا»: Saheeh "Disposer of [your] affairs"; the Arabic's sentence «والله سبحانه ما هو مثل أي وكيل من البشر: هو المالك المدبر لكل شي» rendered "Allah, glory be to Him, isn't like any human agent: He is the Owner who manages everything". Worth a check.
+- [arabic] 73:11 al-Sa'di's play «وإن أمهلتهم؛ فلا أهملهم» (*amhala* / *ahmala*): explained with both Arabic words, since the near-identical sound does not carry into English.
+- [aqidah] al-Sa'di on 73:11 «فسأنتقم منهم» rendered "I will take vengeance on them".
+- [hadith] 'A'ishah to Sa'd ibn Hisham «حتى انتفخت أقدامهم» and Ibn 'Abbas «كان بين أولها وآخرها قريب من سنة» (Ibn Abi Hatim); the Arabic's "needs confirming" kept.
+- [arabic] 73:20 «علم أن لن تحصوه»: Saheeh "will not be able to do it"; the Arabic's point is about counting the hours, so I added that *lan tuhsuhu* means "you will not be able to keep exact count of it".
+- [attribute] 73:20 «وأقرضوا الله قرضا حسنا»: the Arabic's reflection "Allah asks you for a loan? Allah, the Rich?" kept as is.
+- [hadith] «أيكم مال وارثه أحب إليه من ماله؟... فإن ماله ما قدم، ومال وارثه ما أخر» (al-Bukhari) translated faithfully.
+- [attribute] «وجه الله» (al-Sa'di on the goodly loan) rendered literally "the face of Allah".
+- [other] last paragraph: «إنا سمعنا قرآنا عجبا» given as the token 72:1 starting at "a group of the jinn listened and said", because the checker does not accept the piece starting at "Indeed" without its opening quote mark.

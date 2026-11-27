@@ -1,0 +1,1 @@
+Arabic content the English was translated from: commit a66e09b05f8ef984c2091a6372e95f5923ae0f98 (content/ as of 2026-11-27 10:36:38 +0000). After the Arabic review, diff content/ against this commit to find English paragraphs that need re-translating.

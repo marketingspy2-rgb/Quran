@@ -1,0 +1,9 @@
+- [hadith] paragraphs 3 and 5 (Quraysh's "a year and a year" offer, and their giving up hope): marked "it is narrated" in the Arabic and its source line (not in the Sahih); kept as "it is narrated".
+- [hadith] paragraph 22 (Nawfal): «اقرأ قل يا أيها الكافرون، ثم نم على خاتمتها، فإنها براءة من الشرك» rendered "Recite" + Saheeh token 109:1 + "then sleep at its end, for it is a declaration of freedom from shirk." Source line says grading needs confirming.
+- [aqidah] paragraph 18 (al-Sa'di on 109:6): "You are free of what I do, and I am free of what you do"; the Arabic explicitly rejects the reading "everyone does their own thing, and it's all fine"; translated as is.
+- [term] paragraph 19 (shirk, and «براءة»): shirk glossed once as "associating partners with Allah"; «براءة» rendered "freedom from" / "clears".
+- [arabic] paragraph 7 ("Al-Muqashqishah", «تقشقش، أي: تبرئ»): the name has no English equivalent; transliterated and explained as "the one that clears/frees".
+- [arabic] paragraphs 14 to 16 (verb *la a'budu* vs noun *'abid*): Saheeh's "I do not worship" vs "Nor will I be a worshipper" keeps the verb/description contrast reasonably; the example "I don't smoke" / "I'm not a smoker" carries it well in English.
+- [ruling] paragraph 21 (reciting Al-Kafirun and Al-Ikhlas in the Sunnah of Fajr and the two units after tawaf): translated as given.
+- [other] paragraph 2 and 23: «لكم دينكم ولي دين», «يا أيها الكافرون», «إن شانئك هو الأبتر» appear without tashkeel; rendered with Saheeh tokens (109:6, 109:1, 108:3).
+- [other] paragraph 18 (review stories-r13): al-Sa'di's explanation «أنتم بريئون مما أعمل وأنا بريء مما تعملون» is the exact wording of 10:41; now a Saheeh token ("You are disassociated from what I do...") with the short note "with the words of another ayah".

@@ -1,0 +1,11 @@
+- [aqidah] "Show me that I may look at You" section and the editorial note: al-Sa'di on seeing Allah (not in this world; the people of Paradise will see their Lord; Allah will give them "a complete creation" to bear it), and "the 'extra' is looking at the Face of Allah" (10:26): translated as is; the Arabic's own editorial note kept.
+- [attribute] 7:143 "when his Lord appeared to the mountain" and "Moses is hearing the speech of Allah. Directly": kept literally, no interpretation added.
+- [attribute] "the Face of Allah" («النظر لوجه الله»): kept literally.
+- [arabic] 7:145 *bi-quwwah*: Saheeh "with determination"; explained "literally 'with strength'".
+- [arabic] 7:149 *suqita fi aydihim*: Saheeh "when regret overcame them"; literal image ("dropped into their hands") explained, then the Arabic's "like someone who bites his own hand".
+- [arabic] 7:154 *sakata*: Saheeh "subsided"; the Arabic's point (anger "fell silent" like a person) explained with the literal meaning.
+- [arabic] 7:161 *hittah*: Saheeh "Relieve us of our burdens"; the Arabic's gloss "put our sins down off us" kept.
+- [other] al-Sa'di's report of the seventy saying "Show us Allah outright": the phrase rendered as a token of 4:153 (it matches 4:153; 2:55 has a similar wording).
+- [other] al-Sa'di's "[blessings and] peace be upon him" for Moses: the square brackets are in the Arabic and were kept.
+- [ruling] "the heavy rulings that had been placed on the Children of Israel. And the Prophet ﷺ came with lightening of the load": translated as is.
+- [aqidah] al-Sa'di: "faith in the Prophet Muhammad ... is a condition for their entering into faith": translated as is.

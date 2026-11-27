@@ -1,0 +1,7 @@
+- [aqidah] 34:21 *li-na'lama* : Saheeh "that We might make evident"; I added one sentence that the Arabic literally means "that We might know", then Ibn 'Ashur's "the difference becomes apparent... not that Allah didn't know" as in the Arabic. Please check.
+- [aqidah] 34:21 Iblees has no *sultan* (compelling power), and al-Sa'di "an assumption, not certainty, because he does not know the unseen" : rendered literally.
+- [arabic] 34:16 *al-'arim* : Saheeh renders "the dam", while the Arabic discusses three meanings and notes the Qur'an doesn't say "dam"; I added "(Saheeh International renders it 'the dam')" before the three views.
+- [arabic] 34:16 *khamt*, *athl*, *sidr*, and the "matching in mockery" of calling them "two gardens" : transliterated and explained; *shay'* ("something") as a word of littleness kept.
+- [arabic] 34:18 *qura* (towns) shown as "cities" in Saheeh; one bracketed note added. Night before day point kept (Saheeh also has "by night or day").
+- [other] Ma'rib, the dam, Bilqis: attributed to the scholars of tafsir as in the Arabic. Ibn 'Ashur on rats as "myths" translated as is.
+- [term] *shukr* (gratitude) with al-Sa'di's three-part definition, *kafur* (very ungrateful, intensive form) glossed.

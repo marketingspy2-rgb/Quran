@@ -1,0 +1,393 @@
+@@ himar-asfar
+title: “Like that of a donkey who carries volumes [of books]”
+hook: Someone carries books on his back all day long. What did he get out of them? Only the weight.
+level: thabit
+v: 62:5 | مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا [كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا]
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and Ibn al-Qayyim in I'lam al-Muwaqqi'in (on the parables of the Qur'an).
+quiz: The asfar (أسفار) in the ayah are: | *Large books | Journeys | Loads of food
+---
+*Asfar* (أسفار) is the plural of *sifr* (سِفر), which means a large book. (It sounds close to *safar*, "a journey," but here it means books.)
+
+Picture a donkey loaded with precious books of knowledge. It walks along with them, gets tired from their weight, and sweats. But if you asked it what's in them? It has no idea. It would feel exactly the same if it were carrying firewood or stones. The tiredness is its share, and the benefit goes to someone else.
+
+This is the example of those who were given the Torah and knew what was in it, but didn't act on it.
+
+And look at the precision of the wording: {{62:5|those who were entrusted with the Torah and then did not take it on}}. In Arabic this is *hummilu al-tawrata thumma lam yahmiluha*, literally "they were made to carry the Torah, then they did not carry it." *Hummilu* (حُمّلوا) means it was placed on them as a duty and given to them. *Lam yahmiluha*, "they did not carry it," means they didn't give it its due. The same verb, once stated and once denied. The Book was with them, and yet it wasn't with them.
+
+And choosing the donkey in particular has a reason: for the Arabs it was the very picture of dullness. Carrying books is no different to it from carrying anything else, and it makes no difference to it.
+
+And the parable isn't only about them. Ibn al-Qayyim says: even though this parable was given about the Jews, it covers everyone who carries the Qur'an and leaves off acting on it. So the ayah is speaking to us before anyone else.
+
+@@ kalb-yalhath
+title: “If you chase him, he pants”
+hook: Every animal pants when it's tired or thirsty. Except one, which pants in every state it's in.
+level: thabit
+v: 7:176 | فَمَثَلُهُ كَمَثَلِ الْكَلْبِ إِنْ تَحْمِلْ عَلَيْهِ [يَلْهَثْ] أَوْ تَتْرُكْهُ [يَلْهَثْ]
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and Ibn al-Qayyim in I'lam al-Muwaqqi'in.
+---
+The ayah talks about a man to whom Allah gave His signs and whom He taught, {{7:175|but he detached himself from them}}. He came out of them the way a snake comes out of its skin. And he followed his desires and ran after this world.
+
+The Qur'an likened him to a dog in one particular state: panting. That is, hanging its tongue out and breathing fast.
+
+Every animal pants when it runs or when it's thirsty, and when it rests it calms down. The dog pants all the time. Chase it away, it pants. Leave it alone, it pants. Tired, it pants; rested, it pants.
+
+And this is the state of the one who abandoned knowledge and clung to this world. Advise him, and he gets nothing from it. Leave him, and he doesn't find guidance on his own. Both states are the same to him. And he is in endless panting after his desires: if he gets some of them he wants more, and if he doesn't he is eaten up with regret. He never finds rest.
+
+And notice the word *insalakha* (انسلخ), which Saheeh renders "detached himself." It didn't say "left them" or "went out of them." *Insilakh* is used for peeling away from something stuck to you, like skin. In other words, the knowledge surrounded him on every side, and even so he came out of it.
+
+This is one of the harshest parables in the Qur'an, and its subject is the scholar whose knowledge did him no good.
+
+@@ bayt-ankabut
+title: “The weakest of homes”
+hook: A house they shelter in and think of as protection. And it's the weakest house you could imagine.
+level: thabit
+note: Some modern writers link the feminine form of the verb *ittakhadhat* ("takes," for the spider) to facts about the female spider, or explain the weakness through the relationships inside its web. These are modern personal opinions that the scholars of tafsir did not hold, and *'ankabut*, "spider," is feminine in the Arabs' language anyway.
+v: 29:41 | مَثَلُ الَّذِينَ اتَّخَذُوا مِنْ دُونِ اللَّهِ أَوْلِيَاءَ كَمَثَلِ الْعَنْكَبُوتِ اتَّخَذَتْ بَيْتًا وَإِنَّ [أَوْهَنَ الْبُيُوتِ] لَبَيْتُ الْعَنْكَبُوتِ
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and the tafsir of al-Sa'di.
+quiz: What does “the home of the spider” stand for in the ayah? | *What the polytheist relies on instead of Allah | The whole of this world | The homes of the poor
+---
+You build a house for three things: it protects you from heat and cold, it hides you from people's eyes, and it keeps away whoever wants to harm you.
+
+The spider's house does not do a single one of them. Thin threads you can see right through, that keep out neither sun nor rain, and that snap with a puff of breath or a finger.
+
+And this is the example of whoever clings to something other than Allah: an idol, a saint, a power, money. He thinks he has built himself a refuge. And when it really matters, it doesn't protect him from anything.
+
+And the ayah didn't say "a weak house." It said {{29:41|the weakest of homes}}, *awhan al-buyut* (أوهن البيوت). That means there is nothing weaker. Among all the homes of all creatures, you won't find anything flimsier.
+
+And the parable has a second, deeper meaning: the spider works hard on its house, spinning it thread by thread, and feels it has made something. The polytheist is the same: he toils, makes offerings, makes vows, tries to draw near, and all his effort goes into threads.
+
+And the ayah ended: {{29:41|if they only knew}}. That is, if only they knew the truth of what they are clinging to.
+
+@@ sarab
+title: “Like a mirage in a lowland”
+hook: A thirsty man in the desert sees water in the distance. He walks towards it with all the strength he has left. And he gets there.
+level: thabit
+v: 24:39 | وَالَّذِينَ كَفَرُوا أَعْمَالُهُمْ [كَسَرَابٍ بِقِيعَةٍ] يَحْسَبُهُ الظَّمْآنُ مَاءً حَتَّى إِذَا جَاءَهُ لَمْ يَجِدْهُ شَيْئًا وَوَجَدَ اللَّهَ عِنْدَهُ فَوَفَّاهُ حِسَابَهُ
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and Ibn al-Qayyim in Ijtima' al-Juyush al-Islamiyyah (explaining the two parables).
+---
+*Qi'ah* (قيعة), "lowland," is flat, open ground. And *sarab* (سراب), "mirage," is what you see at midday on hot ground that looks like shimmering water.
+
+The ayah didn't say "which the onlooker thinks is water." It said {{24:39|a thirsty one}}, *al-zam'an* (الظمآن). The thirsty man. Because the thirsty man is the one who clings to the mirage most, believes it most, and is most let down when he arrives. Someone who isn't thirsty sees it and walks on.
+
+So he walks and walks, and all his hope is out there. {{24:39|until, when he comes to it, he finds it is nothing}}. It didn't say "he finds no water." It said *shay'an*, "a thing": he found it was not a thing at all. Nothing whatsoever. Even the mirage itself was gone.
+
+And this is the example of the disbeliever who does deeds he thinks will help him on the Day of Resurrection. That Day comes when he needs them most, and he finds nothing of them.
+
+Then comes the second shock. The ayah didn't stop at "he found nothing." It went on: {{24:39|but finds Allah before Him}}. He went looking for water, and found the reckoning waiting for him.
+
+Like someone who runs towards something he thinks will save him, gets there, and finds waiting for him exactly the thing he had been heedless of.
+
+@@ zulumat-bahr
+title: “Darknesses, some of them upon others”
+hook: Three layers of darkness one on top of the other. A man in the middle of them holds his hand up in front of his face, and can't see it.
+level: thabit
+v: 24:40 | أَوْ كَظُلُمَاتٍ فِي بَحْرٍ لُجِّيٍّ يَغْشَاهُ مَوْجٌ مِنْ فَوْقِهِ مَوْجٌ مِنْ فَوْقِهِ سَحَابٌ [ظُلُمَاتٌ بَعْضُهَا فَوْقَ بَعْضٍ] إِذَا أَخْرَجَ يَدَهُ لَمْ يَكَدْ يَرَاهَا
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and Ibn al-Qayyim in Ijtima' al-Juyush al-Islamiyyah.
+quiz: “He can hardly see it” (lam yakad yaraha) means: | *He didn't even come close to seeing it | He saw it with difficulty | He saw it clearly
+---
+This is the second parable in the same passage, right after the parable of the mirage.
+
+*Bahr lujjiyy* (بحر لجّي), "an unfathomable sea," means a deep sea with a great mass of water. Imagine yourself at its bottom:
+
+- The darkness of the deep sea itself.
+- Above it, waves covering it.
+- And above the waves, more waves.
+- And above it all, black clouds blocking out the sky.
+
+The ayah gathered them together: {{24:40|darknesses, some of them upon others}}.
+
+Then comes the image that makes you feel it: {{24:40|When one puts out his hand [therein], he can hardly see it}}. Your hand is the closest thing to you, and you hold it up in front of your eyes. The Arabic *lam yakad* (لم يكد), rendered "can hardly," means he didn't even come close to seeing it. Not "he saw it with difficulty." He didn't see it at all.
+
+The scholars of tafsir said: these are the darknesses of the disbeliever. The darkness of ignorance, the darkness of doubt, and the darkness of deeds. His heart is dark, his path is dark, and his end is dark.
+
+And the two parables together complete a picture: the mirage is for the one who thinks he has something when he is standing on an illusion. And the darknesses are for the one who is drowning and doesn't even know where he is.
+
+And the ayah ends: {{24:40|And he to whom Allah has not granted light, for him there is no light}}.
+
+@@ habba-sanabil
+title: “A seed [of grain] which grows seven spikes”
+hook: One seed in the ground brings out seven hundred. And the Qur'an lets you work it out yourself.
+level: thabit
+v: 2:261 | مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ [كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ]
+src: Ibn Kathir in his tafsir on the ayah ("this parable moves the soul more than mentioning the number seven hundred"), and al-Zamakhshari in al-Kashshaf.
+quiz: A seed grows 7 spikes, with 100 grains in each spike. What's the total? | *700 | 107 | 70
+---
+The ayah could have said: whoever spends in the way of Allah gets seven hundred times as much. A clear, direct sentence.
+
+But that's not how the Qur'an put it. It brought you a picture: a seed. It gets planted. Seven spikes grow out of it. And in every spike there are a hundred grains.
+
+Ibn Kathir says: this parable moves the soul more than mentioning the number directly. Why?
+
+Because a number is a piece of information you hear and forget. A picture lives on with you. You've seen crops grow, and you know the seed first has to be buried in the soil and disappear. Whoever watches it says it's lost. And then it comes back many times over.
+
+And this is exactly how it feels to the one who spends: the money leaves his hand and disappears. But it isn't lost, it's been planted.
+
+And there's a touch in the picture: the real grower of the seed isn't the farmer. The farmer only throws it in, and Allah is the One who makes it grow. Charity is the same: you give, and Allah is the One who multiplies it.
+
+And the ayah didn't stop at seven hundred: {{2:261|And Allah multiplies [His reward] for whom He wills}}. In other words, this is the lowest end of the offer, and above it is wide open.
+
+@@ safwan
+title: Safwan (صفوان): a smooth stone with dust on it
+hook: A smooth rock with a little dust on top. You'd think it was ground you could plant. And the first rain shows the truth.
+level: thabit
+v: 2:264 | فَمَثَلُهُ كَمَثَلِ [صَفْوَانٍ عَلَيْهِ تُرَابٌ] فَأَصَابَهُ وَابِلٌ فَتَرَكَهُ صَلْدًا
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and Ibn al-Qayyim in Tariq al-Hijratayn (on the parables of spending).
+---
+The ayah is about the one who gives charity so people will see him, or gives charity and then reminds people of it and hurts them.
+
+*Safwan* (صفوان) is a smooth stone. *Wabil* (وابل) is a heavy downpour. *Sald* (صلد) is smooth and bare with nothing on it.
+
+The picture: a big smooth rock with a thin layer of dust on top. Whoever sees it from far away says: this is good land. And its owner scatters seed on it and waits.
+
+The rain comes. And the rain that is supposed to bring the crop to life does the opposite here: it washes all the dust away and leaves the rock bare. No crop, no soil, nothing.
+
+And this is the deed of the show-off. From the outside it looks good. But under it is a hard heart with no sincerity in it. And the first real test exposes it.
+
+And straight after it the Qur'an brought the opposite picture, about the one who spends seeking the face of Allah: {{2:265|like a garden on high ground which is hit by a downpour, so it yields its fruits in double}}. An orchard on a raised hill, with deep soil. The same heavy rain fell on it, and it gave twice the fruit.
+
+The same rain. One it exposed, and one it doubled. The difference isn't in what came down from above; the difference is in what lies underneath.
+
+@@ lahm-akhih
+title: “Would one of you like to eat the flesh of his brother when dead?”
+hook: Backbiting is just talk, and people take it lightly. The Qur'an described it with a picture that makes you sick of it.
+level: thabit
+v: 49:12 | وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا [أَيُحِبُّ أَحَدُكُمْ أَنْ يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا] فَكَرِهْتُمُوهُ
+src: Al-Zamakhshari in al-Kashshaf on the ayah (he sets out the ways this image intensifies the meaning), Ibn Kathir, and Ibn al-Qayyim in I'lam al-Muwaqqi'in.
+quiz: Why is the person you backbite likened to someone “dead”? | *Because he's absent and can't defend himself | Because he can never hear | Because he's an enemy
+---
+The picture is built layer upon layer, and each layer adds to the ugliness:
+
+- **To eat the flesh**: not just any eating, but human flesh.
+- **Of his brother**: not just any human, but his brother.
+- **When dead** (*maytan*, ميتًا): and him dead.
+
+And each word has a match in backbiting:
+
+The one you're talking about is "your brother" in faith. And you are tearing into his honor the way the eater tears into the flesh. And he is "dead" as far as your gathering is concerned: absent, he can't hear, he can't answer back or defend himself, like the dead man who can't feel the one eating from him.
+
+Al-Zamakhshari paused at the form of a question. It didn't say "backbiting is like eating flesh." It asked you: {{49:12|Would one of you like}}? It made you give the answer yourself. And it said "one of you," meaning not a single one of you would accept it.
+
+And it didn't wait for your answer; it answered for you: {{49:12|You would detest it}}. In Arabic this is one word, *fa-karihtumuh* (فكرهتموه), in the past tense, literally "so you detested it," as if the disgust had already happened and was done. In other words: of course you'd hate that, so hate backbiting the same way.
+
+Here the Qur'an didn't just forbid you with a ruling. It changed how you feel about the thing.
+
+@@ khushub-musannada
+title: “Pieces of wood propped up”
+hook: Fine bodies, and speech that charms. And the Qur'an described them in two words: wood propped against a wall.
+level: thabit
+v: 63:4 | وَإِذَا رَأَيْتَهُمْ تُعْجِبُكَ أَجْسَامُهُمْ وَإِنْ يَقُولُوا تَسْمَعْ لِقَوْلِهِمْ كَأَنَّهُمْ [خُشُبٌ مُسَنَّدَةٌ]
+src: Al-Zamakhshari in al-Kashshaf on the ayah, Ibn Kathir, and al-Qurtubi.
+---
+The ayah is about the hypocrites. It starts by praising their outside: their looks please you, and when they speak you listen to them because their words are so sweet.
+
+And then: {{63:4|[They are] as if they were pieces of wood propped up}}.
+
+Wood is useful when it's in its place: a roof, a door, a pillar. Holding something up or supporting something.
+
+But wood propped against a wall? That's wood set aside in a corner. It isn't in a roof or in a door. It holds nothing up; it's the one that needs something to lean on. Shape and size, without any job at all.
+
+Al-Zamakhshari says: He likened them to propped-up wood because they are bodies without minds that benefit them and without faith, like wood that hasn't been put to use yet.
+
+And He said *musannadah* (مسنّدة), "propped up," with a doubled letter, which means propped up heavily: it can never stand on its own.
+
+And the ayah went on with a second description that exposes what's inside them: {{63:4|they think that every shout is against them}}. Any sound they hear, they think it's against them. They hide so much that they live in fear of being found out.
+
+So the full picture: on the outside, bodies and a tongue. On the inside, emptiness and fear.
+
+@@ humur-mustanfira
+title: “Alarmed donkeys fleeing from a lion”
+hook: People hear the Qur'an and run away. And the Qur'an painted their running with a scene from the desert.
+level: thabit
+v: 74:49-51 | فَمَا لَهُمْ عَنِ التَّذْكِرَةِ مُعْرِضِينَ كَأَنَّهُمْ [حُمُرٌ مُسْتَنْفِرَةٌ فَرَّتْ مِنْ قَسْوَرَةٍ]
+src: Ibn Kathir in his tafsir on the ayah (qaswarah: the lion, and it is also said: archers), and al-Zamakhshari in al-Kashshaf.
+quiz: Qaswarah (قسورة), on the best-known view, is: | *The lion | A fierce wind | A snake
+---
+The *humur* (حُمُر), "donkeys," here are wild asses, not the donkey you know. Fast wild animals that are very easily frightened.
+
+*Mustanfirah* (مستنفِرة), "alarmed," means fleeing with all their strength. The word has extra letters compared with the plain *nafirah*, "fleeing," and extra letters add to the meaning: it's as if they were driving themselves to flee and urging each other on.
+
+*Qaswarah* (قسورة) has two well-known meanings: the lion, or hunters with bows. Saheeh International renders it as "a lion."
+
+The scene: a herd of wild asses grazing. A lion comes out at them. The herd scatters in every direction, each one running without thinking where it's going.
+
+This describes the disbelievers when they hear the Qur'an. It isn't just a calm refusal. It's panicked flight.
+
+And there's a painful mockery in the comparison. The Qur'an comes to remind them and to benefit them, {{74:49|the reminder}}. And they run from it the way an animal runs from whatever wants to eat it. What has come to save them, they treat as if it were going to tear them apart.
+
+And there's a second mockery in the choice of animal. He didn't liken them to gazelles running away. He likened them to donkeys. Because whoever runs away from what is good for him has no sense.
+
+@@ ramad
+title: “Like ashes which the wind blows forcefully on a stormy day”
+hook: A heap of ashes on a stormy day. Try gathering any of it after the wind has passed.
+level: thabit
+v: 14:18 | مَثَلُ الَّذِينَ كَفَرُوا بِرَبِّهِمْ أَعْمَالُهُمْ [كَرَمَادٍ اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ] لَا يَقْدِرُونَ مِمَّا كَسَبُوا عَلَى شَيْءٍ
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and Ibn al-Qayyim in I'lam al-Muwaqqi'in.
+---
+A disbeliever might do good deeds in this world: feed a poor person, help someone in need. What happens to them on the Day of Resurrection?
+
+The ayah answered with a picture: ashes.
+
+Why ashes in particular? Because they are the lightest and finest thing there is. And most importantly: ashes are what's left after fire has eaten up everything. They are only the remains of something that burned. There's no life in them and nothing grows from them.
+
+Then the ayah didn't settle for the ashes alone. It said: {{14:18|which the wind blows forcefully}}. A strong wind. And it added: {{14:18|on a stormy day}}. The whole day is stormy, not a gust that comes and goes.
+
+Ashes, a fierce wind, and a stormy day. Three things together. What's left?
+
+Not a speck. And the ayah said it: {{14:18|they are unable [to keep] from what they earned a [single] thing}}. They can't hold on to any of it.
+
+And the reason is at the start of the ayah: {{14:18|those who disbelieve in their Lord}}. A deed needs a foundation to hold it firm, and that is faith. Without a foundation, the deed is like ashes: it's there, but it has no weight to hold it down.
+
+@@ ishtaala-rasu
+title: “And my head has filled with white”
+hook: Zechariah didn't say "my hair has turned gray." He said a sentence that scholars of rhetoric have written pages about.
+level: thabit
+v: 19:4 | قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي [وَاشْتَعَلَ الرَّأْسُ شَيْبًا] وَلَمْ أَكُنْ بِدُعَائِكَ رَبِّ شَقِيًّا
+src: 'Abd al-Qahir al-Jurjani in Dala'il al-I'jaz (he analysed the sentence and showed the secret of its beauty), and al-Zamakhshari in al-Kashshaf.
+quiz: Why is ishta'ala al-ra'su shayba ("the head blazed with gray") more powerful than ishta'ala shaybu al-ra's ("the gray of the head blazed")? | *Because it means the gray spread over the whole head | Because it's shorter | Because it's easier to pronounce
+---
+Zechariah (Zakariyya, peace be upon him) is praying to his Lord for a son, and he begins by describing his state: I've grown old.
+
+He said: {{19:4|and my head has filled with white}}. The Arabic is *wa-shta'ala al-ra'su shayba*, literally "and the head has blazed with gray."
+
+First: the verb *ishta'ala* (اشتعل), "blazed." This is a verb of fire. The white of gray hair spreading through black hair is likened to fire catching in firewood. And the comparison is precise in more than one way: the bright white color, the fast spread, and the fact that once fire catches, it doesn't go back. Grey hair is the same: it never turns black again.
+
+Second, and this is what al-Jurjani paused at: the order of the sentence. The ordinary way to say it would be *ishta'ala shaybu al-ra's*, "the gray of the head blazed." The gray is what blazed. But the ayah gave the blazing to the head itself, and then brought in the gray (*shayba*) afterwards to explain it.
+
+And the difference is big. "The gray of the head blazed" could mean gray in one patch. But "the head blazed" means the whole head became a flame. The gray covered it on every side.
+
+Al-Jurjani gave an example: "the house blazed with fire" is not the same as "the fire blazed in the house." The first means the whole house went up in flames.
+
+And he said *al-ra's*, "the head," not *ra'si*, "my head." As if the matter were so obvious it needed no "my."
+
+@@ janah-dhull
+title: “The wing of humility”
+hook: Humility has no wing. And the Qur'an gave it a wing, and told you: lower it for your mother and father.
+level: thabit
+v: 17:24 | وَاخْفِضْ لَهُمَا [جَنَاحَ الذُّلِّ] مِنَ الرَّحْمَةِ وَقُلْ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا
+src: Al-Zamakhshari in al-Kashshaf on the ayah, Ibn 'Ashur in al-Tahrir wa al-Tanwir, and al-Qurtubi.
+---
+When a bird wants to fly, it raises its wing. When it wants to come down and settle, it lowers it. And when a mother bird wants to protect her chicks, she lowers her wing over them and gathers them under it.
+
+The Qur'an took this picture and told you: {{17:24|And lower to them the wing of humility}}.
+
+In other words, be humble towards them and gentle with them, like the bird that lowers its wing. And there's a lovely hint in it: long ago they were the ones who gathered you under their wing when you were small. Now it's your turn to lower your wing for them.
+
+And the word *dhull* (الذل), rendered "humility," is strong. It really means abasement, lowering yourself, and usually that is blameworthy: nobody accepts it for himself. But with parents it becomes something asked of you. It means setting aside all your pride in front of them.
+
+And so that you don't take it as the abasement of someone afraid or forced, He qualified it: {{17:24|out of mercy}}. A lowering of yourself that springs from love and tenderness, not from fear.
+
+And the ayah ends with a reminder: {{17:24|as they brought me up [when I was] small}}. Remember how weak you were back then, so that you show mercy to their weakness today.
+
+@@ libas-ju
+title: Libas al-ju' (لباس الجوع): the garment of hunger and fear
+hook: Hunger is tasted, and clothing is worn. The ayah said Allah made them “taste the garment of hunger.” It joined the two.
+level: thabit
+v: 16:112 | فَكَفَرَتْ بِأَنْعُمِ اللَّهِ [فَأَذَاقَهَا اللَّهُ لِبَاسَ الْجُوعِ وَالْخَوْفِ] بِمَا كَانُوا يَصْنَعُونَ
+src: Al-Zamakhshari in al-Kashshaf on the ayah (he explains how tasting and clothing come together), and Ibn al-Qayyim in I'lam al-Muwaqqi'in.
+quiz: The word libas (لباس), "garment," with hunger and fear tells you: | *That it covered them and surrounded them on every side | That it was light | That it was temporary
+---
+The ayah is about a town that was safe and at peace, with its provision coming to it from everywhere. It was ungrateful for the blessing, and its state changed.
+
+Look at the expression: {{16:112|So Allah made it taste the envelopment of hunger and fear}}. The Arabic word rendered "envelopment" is *libas* (لباس), which literally means clothing, a garment: "Allah made it taste the garment of hunger and fear."
+
+You'd expect one of two things: "He made it taste the flavor of hunger," because tasting goes with flavor. Or "He clothed it in the garment of hunger," because a garment is put on.
+
+But the ayah took one word from each.
+
+**The garment**: clothing covers the whole body on every side, clings to it, and shows on whoever wears it. So the hunger and fear weren't something passing: they wrapped around them like a robe. And it showed on them: pale faces, thin bodies, frightened eyes.
+
+**The tasting**: taste is the strongest and deepest of the senses. Someone who wears a robe might get used to it and forget it. But taste is something you feel inside you. So it wasn't only a covering on the outside; it got inside them.
+
+So the two came together: surrounded from the outside, and pain from the inside.
+
+And He mentioned hunger and fear because they are the opposite of the two blessings they had: provision and safety. What they were ungrateful for was exactly what was stripped away from them.
+
+@@ subh-tanaffas
+title: “And by the dawn when it breathes”
+hook: The morning doesn't breathe. But when you read it, you feel the whole world has taken a breath.
+level: istinbat
+v: 81:17-18 | وَاللَّيْلِ إِذَا [عَسْعَسَ] وَالصُّبْحِ إِذَا [تَنَفَّسَ]
+src: Al-Zamakhshari in al-Kashshaf on the ayah, Ibn 'Ashur in al-Tahrir wa al-Tanwir, and al-Rafi'i in I'jaz al-Qur'an wa al-Balaghah al-Nabawiyyah.
+---
+Two short ayahs, and each has a word in it that paints a scene.
+
+*'As'as* (عسعس), which Saheeh renders {{81:17|as it closes in}}: this is one of the words that had two opposite meanings for the Arabs: it came on with its darkness, or it went away. The scholars of tafsir mentioned both views. And listen to the sound of the word: *'ayn* and *sin*, twice over, *'as-'as*. Quiet, whispered letters, like the movement of the night that comes without a sound and leaves without a sound.
+
+*Tanaffas* (تنفّس), {{81:18|when it breathes}}: here the morning has become like a living being. And the picture holds more than one meaning:
+
+Breathing comes little by little. The morning is the same: it doesn't come out all at once, its light seeps in thread after thread.
+
+Breathing is a sign of life. The night is a stillness that resembles death, and the morning is the return of life: the birds wake up and people start moving.
+
+And a breath brings relief. Someone who was stifled and distressed takes a breath and feels relief. It's as if the world was held stifled under the night, and with the dawn it breathed.
+
+And there's one more thing you can feel: the cool dawn breeze that blows with the first light. As if it really is the breath of the morning.
+
+One word, and you won't find a word in the language that could take its place.
+
+@@ naslakh
+title: Naslakhu (نسلخ): We strip the day from it
+hook: Salkh means stripping off skin. And the ayah says the day is “stripped” from the night. So which one is underneath, and which one is the covering?
+level: istinbat
+v: 36:37 | وَآيَةٌ لَهُمُ اللَّيْلُ [نَسْلَخُ] مِنْهُ النَّهَارَ فَإِذَا هُمْ مُظْلِمُونَ
+src: Al-Zamakhshari in al-Kashshaf on the ayah, al-Raghib in al-Mufradat (under the root s-l-kh), and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+quiz: In the picture of “We strip the day from it,” which one is like the skin that gets removed? | *The day | The night | The sun
+---
+*Salkh* (سلخ) is removing the skin from a slaughtered animal. Skin is a thin thing that covers what's under it, and when you remove it, what was covered shows.
+
+The ayah says: {{36:37|And a sign for them is the night. We remove from it [the light of] day}}. The Arabic verb here, *naslakhu*, literally means "We strip off," the word for skinning. So the day is the skin, and the night is what's underneath.
+
+This view turns the picture in our heads upside down. We feel that light is the original and darkness is something that comes over it. The ayah says the opposite: darkness is the original, and the day is a thin covering of light spread over it. And when this covering is taken off, everything goes back to how it originally was: {{36:37|so they are [left] in darkness}}.
+
+And the word *fa-idha* (فإذا), "so then," carries surprise. As if the darkness had been there underneath the whole time, just waiting for the covering to be lifted.
+
+And skinning happens little by little, not all at once. Sunset is the same: the light pulls back gradually until it disappears.
+
+And the ayah began with the words {{36:37|And a sign for them}}. In other words, this thing you see every day and have grown used to is a great sign. Who is it that spreads this covering every morning and lifts it every evening, without being late a single day?
+
+@@ libas-lakum
+title: “They are clothing for you”
+hook: Four words describe the bond between husband and wife. And everything any couple could wish for is in the word “clothing.”
+level: istinbat
+v: 2:187 | [هُنَّ لِبَاسٌ لَكُمْ وَأَنْتُمْ لِبَاسٌ لَهُنَّ]
+src: Ibn Kathir in his tafsir on the ayah (quoting Ibn 'Abbas and Mujahid: "a place of rest and comfort"), al-Raghib in al-Mufradat, and al-Zamakhshari in al-Kashshaf.
+---
+Think about it: what does clothing do for you? The Arabic word here is *libas* (لباس), clothing, a garment.
+
+- **It covers you**. It hides your faults from people. And each spouse knows things about the other that nobody else knows, and keeps them covered.
+- **It protects you**. From heat and cold. And each of them is protection for the other from what is forbidden and from loneliness.
+- **It makes you look good**. You go out in it looking your best. And each of them is an adornment for the other in front of people.
+- **It's the closest thing to you**. There's nothing between you and your clothes. And this is the closest bond between two people.
+- **It fits you**. Comfortable clothing is the kind that suits you yourself.
+
+All these meanings are in one word.
+
+And notice that it goes both ways: {{2:187|They are clothing for you and you are clothing for them}}. He didn't say "they are clothing for you" and stop. Both are clothing for each other. The same role, and the same need.
+
+And He began with the wives: {{2:187|They are clothing for you}} comes first. The scholars said: because a man's need to find rest and comfort with her comes up first, and the ayah is addressed to the men in the first place.
+
+And the ayah came in the middle of the rulings on fasting, when Allah allowed husbands and wives to be together on the nights of Ramadan. So even while laying down a ruling, He described the relationship in the tenderest way.
+
+@@ kharra-min-assama
+title: “As though he had fallen from the sky”
+hook: A man falling from the sky. And before he reaches the ground, there are two possibilities. And both are his end.
+level: thabit
+v: 22:31 | وَمَنْ يُشْرِكْ بِاللَّهِ فَكَأَنَّمَا [خَرَّ مِنَ السَّمَاءِ] فَتَخْطَفُهُ الطَّيْرُ أَوْ تَهْوِي بِهِ الرِّيحُ فِي مَكَانٍ سَحِيقٍ
+src: Al-Zamakhshari in al-Kashshaf on the ayah, Ibn Kathir, and Ibn al-Qayyim in I'lam al-Muwaqqi'in.
+quiz: In the ayah, the sky the polytheist fell from stands for: | *Tawhid (worshipping Allah alone) and faith | This world | Wealth
+---
+*Kharra* (خرّ), "fell," means fell from high up, fast and with a crash. And *sahiq* (سحيق), "remote," means very far away, deep.
+
+The picture: a person who was in the highest place, in the sky. And he fell.
+
+As he falls, he has nothing to hold on to. No ground under him, no rope, no wing. And ahead of him are two fates:
+
+{{22:31|and was snatched by the birds}}: birds of prey snatch him in mid-air and share him out in pieces.
+
+{{22:31|or the wind carried him down into a remote place}}: or the wind throws him into a far-off valley with no bottom.
+
+Ibn al-Qayyim explained the parable: tawhid, worshipping Allah alone, is high like the sky. Whoever leaves it has fallen from the highest place to the lowest. The birds that snatch him are the devils and his whims, each one taking a piece of him. And the wind is his own desire, throwing him to the place farthest from the truth.
+
+And the verbs are all fast: fell, then snatched, then carried down. The Arabic letter *fa* (ف), "then," means straight away. There is no time to think or to save himself.
+
+And the ayah, before this, says: {{22:31|Inclining [only] to Allah, not associating [anything] with Him}}. In other words, holding firm to tawhid is what keeps you up high.

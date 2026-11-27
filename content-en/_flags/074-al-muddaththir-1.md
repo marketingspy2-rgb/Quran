@@ -1,0 +1,13 @@
+- [hadith] paragraphs 4 and 5 (the angel on a chair between sky and earth): «فبينا أنا أمشي إذ سمعت صوتا من السماء... قاعد على كرسي بين السماء والأرض»، «فجثثت منه حتى هويت إلى الأرض»، «زملوني زملوني»، «دثروني. وصبوا علي ماء باردا» translated literally ("Wrap me up", "Cover me. And pour cold water over me"). Source line keeps "hadith numbers need confirming".
+- [arabic] paragraph 3 and Ibn Kathir's quote: «اقرأ» kept as "Read" in the prose, with "*iqra'*, 'Read' (Saheeh International renders it 'Recite')"; the quote «اقرأ باسم ربك الذي خلق» given as the Saheeh token 96:1.
+- [other] paragraph 3: «جزء عمّ» rendered "Juz' 'Amma (the last thirtieth of the Qur'an)".
+- [arabic] paragraph on «وربك فكبر»: the Arabic says «الله أكبر. هذي الكلمة اللي تبدأ فيها صلاتك»; Saheeh renders 74:3 "glorify", so I added that *kabbir* is from the same root as *Allahu akbar*.
+- [term] paragraph on «وثيابك فطهر»: «شرك» rendered "shirk (associating partners with Allah)"; «التوحيد» rendered "tawhid (declaring Him One)".
+- [attribute] «وجه الله» (al-Sa'di, twice): rendered literally "the face of Allah".
+- [other] paragraph on «والرجز فاهجر»: «الأوثان. يعني الأصنام» rendered "the idols. In other words, the statues they worshipped" to avoid repeating "idols".
+- [hadith] the story of al-Walid and Abu Jahl (al-Tabari from 'Ikrimah): «والله إن لقوله الذي يقول لحلاوة، وإنه ليحطم ما تحته، وإنه ليعلو وما يعلى» rendered "the words he speaks have a sweetness, and they crush whatever is beneath them, and they rise high and nothing rises above them"; the Arabic's "grade needs confirming" kept. "Ibn Jarir" rendered al-Tabari per the brief.
+- [other] paragraph on 74:18-19: «فلعن، واستحق بذلك الهلاك» (al-Muyassar on «فقتل») translated "So he was cursed, and by that deserved destruction"; Saheeh's token reads "may he be destroyed".
+- [arabic] 74:29 «لواحة للبشر»: Saheeh "Blackening the skins"; I noted that *bashar* here is the skin, to match Ibn 'Abbas's "It burns a person's skin".
+- [term] «الزبانية» rendered "the stern, mighty guardians (*al-zabaniyah*)".
+- [hadith] al-Bayt al-Ma'mur: «فإذا هو يدخله في كل يوم سبعون ألف ملك» rendered "And seventy thousand angels enter it every day"; the Arabic's own remark «وما يرجعون» kept as "and they never come back".
+- [aqidah] paragraph on 74:31: al-Sa'di's «فمن هداه الله... ومن أضله» translated literally ("whomever He leaves astray").

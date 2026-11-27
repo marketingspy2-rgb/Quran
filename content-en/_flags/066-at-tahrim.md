@@ -1,0 +1,13 @@
+- [other] whole piece, the honey story and the two wives who "cooperated against him": the Arabic names 'A'ishah and Hafsah (from al-Bukhari and Muslim) and itself flags the tone toward the Mothers of the Believers as sensitive; translated faithfully and courteously, kept "(may Allah be pleased with her/them)" only where the Arabic has it.
+- [ruling] paragraphs on 66:2 and the expiation: al-Muyassar's list of expiation, the example of the oath not to speak to a brother, the scholars' difference on the amount of food ("ask about your own case"), and al-Sa'di's "whoever forbids to himself ... food, drink or a slave-woman (سرية)": rendered literally; "slave-woman" for سرية.
+- [ruling] paragraph on 66:9: Ibn Kathir "the hypocrites by carrying out the prescribed punishments (hudud)", the Arabic's caveat that hudud and fighting belong to the one in authority, and al-Biqa'i's "with the whip ... with the sword": rendered faithfully, caveat kept.
+- [aqidah] al-Sa'di "the wife of a prophet never committed adultery" (ما بغت امرأة نبي قط): translated directly.
+- [attribute] al-Sa'di "the Creator made His noble Self (نفسه الكريمة) and the elite of His creation helpers"; "hearts are in the hand of the Almighty, the Bestower"; 67:1 "in whose hand is dominion": rendered literally, no interpretation.
+- [arabic] 66:4 *saghat*: Saheeh "have deviated"; the Arabic's point is the root "lean", linked to *isgha'* (listening, leaning the ear) and the Gulf phrase "أصغي لك"; kept the token and explained with transliteration.
+- [arabic] 66:5 *sa'ihat*: Saheeh "traveling", scholars quoted say "fasting"; kept the token and added "Saheeh International renders it as 'traveling'".
+- [arabic] 66:8 *nasuh* from *nasihah* (sincere advice): Saheeh "sincere" loses the link; explained in prose.
+- [arabic] 66:11 "near You" before "a house": Saheeh keeps the same order, so the point carries.
+- [arabic] 66:2 *mawlakum*: Saheeh "your protector"; the Arabic explains it as "the One who takes charge of your affairs"; added the transliteration so the explanation fits.
+- [term] *Juz' Qad Sami'a* / Juz' of Tabarak, *kaffarah* (expiation), *hudud*, *Sirat*, *Ummah*: glossed briefly at first use.
+- [other] 66:7 the Arabic says "في هاليوم" and quotes «لا تعتذروا اليوم»; Saheeh renders اليوم as "that Day", so the prose says "on that Day" to match the token.
+- [hadith] "Those are people whose good things have been hastened for them in the life of this world" and "Many men reached perfection...": translated by meaning; both attributed to al-Bukhari and Muslim as in the Arabic; hadith numbers are flagged "need confirming" in the Sources.

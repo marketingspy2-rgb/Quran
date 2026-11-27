@@ -1,0 +1,8 @@
+- [hadith] "Hud, Al-Waqi'ah... have made me grey" (al-Tirmidhi, «حسن غريب»): rendered "hasan gharib" with the gloss "(hasan means good, acceptable; *gharib* means it comes through a single chain)"; the gloss of *gharib* is mine. Surah names in the hadith given as in the Arabic with the English names in brackets.
+- [hadith] the Bedouin and the lote tree (Ibn Kathir): the Arabic's note that the chain needs checking kept.
+- [aqidah] description of Paradise and its women (56:17-38): al-Sa'di's words translated literally, nothing added; the Arabic's sensitive-point note kept. Saheeh's bracketed "[of wine]" in 56:18 kept as in the default rule.
+- [arabic] 56:29 *talh*: Saheeh renders it "[banana] trees", while al-Sa'di says "large trees found in the desert"; I added "Saheeh International renders it as '[banana] trees'" so the prose and token don't seem to contradict. Reviewer may want to check.
+- [arabic] *waqi'ah* from *waqa'a*; *khafidah / rafi'ah*; *haba'*; *azwaj* "kinds"; *thullah*; *makhdud*; *laghw*; *mutrafin / taraf*; *hinth*; *al-him / huyam*; *nuzul*: transliterated and explained in prose where the Arabic explains them.
+- [term] *shirk* glossed "associating partners with Allah" (Ibn 'Abbas on *al-hinth al-'azim*). *'Illiyyin* left transliterated.
+- [term] the three groups: "the forerunners", "those brought near", "the companions of the right", "the companions of the left", following Saheeh; used the same way in episode 2.
+- [other] *sidr* explained as "the lote tree, the tree of *nabq*" (the Arabic names the Gulf fruit *nabq*).

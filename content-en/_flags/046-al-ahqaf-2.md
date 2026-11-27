@@ -1,0 +1,9 @@
+- [arabic] 46:31 *da'i Allah* : Saheeh renders it "the Messenger of Allah" (46:31) and "the Caller of Allah" (46:32); al-Sa'di's comment rests on "the caller", so I used the pattern "The Arabic here, *da'i Allah*, literally means 'the caller of Allah'; Saheeh International renders it as...".
+- [arabic] 46:35 *balagh* : Saheeh "notification"; al-Sa'di's first meaning ("a meagre provision that just gets you there") needed a gloss: "*balagh*, which also means what is just enough to get you where you're going".
+- [arabic] 46:33 *lam ya'ya* : Saheeh "did not fail"; added "means He did not tire or grow weary" so the link to 50:38 "no weariness" holds.
+- [arabic] 46:17 *uff* : token "Uff to you" plus "a word of disgust".
+- [arabic] *af'idah* / *fu'ad* : explained as "hearts", matching Saheeh.
+- [hadith] 'A'ishah and the clouds (al-Bukhari and Muslim), the cloud and rain supplications (Ahmad, Abu Dawud, "authentic chain"; the rain one also in al-Bukhari), the jinn at Nakhlah (Ibn 'Abbas), Ibn Mas'ud's "*Sah*" : meanings translated; *sah* kept transliterated and glossed "hush".
+- [aqidah] Ibn Kathir on those of determination (Noah, Abraham, Moses, Jesus, Muhammad ﷺ, "the best-known view") and al-Sa'di "patient with a patience that no prophet before him had shown" : translated as is.
+- [aqidah] "But success is in the hand of Allah" (al-Sa'di) : *tawfiq* rendered "success"; "hand" kept literally.
+- [other] The part-level thread (five states of the heart; Tabarak / Qad Sami' / "do you see?" parts) is the Arabic's own editorial framing, flagged in its sources line; kept.

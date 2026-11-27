@@ -1,0 +1,10 @@
+- [other] refrains: the prep marked them 26:8-9; from context they are 26:67-68 (Moses) and 26:103-104 (Abraham), used as tokens. 26:66 alternative 37:82 ignored.
+- [aqidah] "He attributed the illness to himself, and he attributed the cure to Allah... even though everything happens by Allah's decree": translated faithfully; the Arabic itself flags that the source needs documenting.
+- [aqidah] al-Sa'di: "they did not make them equal to Allah except in worship, not in creation"; and equating "in worship, love, fear and hope": translated literally.
+- [term] *shirk*: glossed "associating partners with Allah"; "innovation" for «البدعة».
+- [arabic] *kalla*: Saheeh renders it "No" in 26:15 and "No!" in 26:62; the Arabic's point (the same word Moses heard from Allah) carries, with the word transliterated.
+- [arabic] *azlafna* (26:64) and *uzlifat* (26:90): Saheeh "advanced" and "brought near" hide the shared root; explained with "the same word (*azlafna*, from the same root)".
+- [other] al-Sa'di: the sea parted into "twelve paths": kept, the Arabic's source line notes it.
+- [other] "And in every prayer you say: as You sent blessings upon Abraham" (كما صليت على إبراهيم): a reference to the salah formula, translated as is.
+- [other] "Jews, Christians and Muslims all speak well of Abraham": as in the Arabic.
+- [term] *Khalil Allah*: rendered "the close friend of Allah".

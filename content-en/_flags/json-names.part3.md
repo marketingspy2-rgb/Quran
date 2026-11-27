@@ -1,0 +1,14 @@
+- [aqidah] 67.body (Al-Qalam, Nun): disjointed letter; "Allah knows best what He intended" kept, no meaning asserted.
+- [aqidah] 69.body / 69.src.*: angels and the Spirit ascending (70:4) rendered as al-Muyassar explains; no added detail.
+- [aqidah] 71.body: the jinn as an unseen world "we know only what Allah has told us"; knowledge of the unseen with Allah alone kept.
+- [arabic] 74.body: "La uqsimu" (75:1) explained as an oath, not a negation, as the source does; transliteration given.
+- [other] 78.body / 78.src.3.q: views on al-nazi'at (angels, death, stars, bows) kept with Ibn Kathir's preference for angels.
+- [prophet] 79.body / 79.src.*: the reproach of the Prophet ﷺ over Ibn Umm Maktum rendered as in al-Muyassar, without softening or adding.
+- [aqidah] 84.body: al-Muyassar's note that Allah swears by what He wills but a creature may swear only by Allah, kept.
+- [arabic] 87.body: "the Fire covers their faces" quoted from 14:50; token is the Saheeh piece "their faces covered by the Fire".
+- [arabic] 89.body: 90:1 Saheeh reads "this city, Makkah"; token kept whole, so "Makkah" appears inside the ayah.
+- [term] 86.body (tu'thirun "prefer"), 92.body (wadda'aka "left you", qala "hated"), 93.body (nasab "toil") glossed in English.
+- [other] 90.src.2.q: the Arabic excerpt ends mid-sentence ("...with the surah"); translated as the same fragment.
+- [arabic] 93.src.1.q: the editorial bracket "[that]" in the Arabic kept as "[that]".
+- [other] 88.body: al-Biqa'i's dawn/sleep as "lesser death" image kept as his reading, attributed to him.
+- [arabic] 81.src.1.q: al-Biqa'i's "wa la tughni fihi nafsun 'an nafsin shay'an" echoes the Qur'anic phrasing but matches no ayah word for word (2:48 has "la tajzi"); rendered as plain English, not as a 2:48 token (review j9).

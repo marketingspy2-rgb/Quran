@@ -1,0 +1,13 @@
+- [aqidah] 0.body: ta'wil in the later sense (turning a word from its apparent meaning) rejected without evidence "especially in the area of the attributes"; rendered as is.
+- [aqidah] 13.body / 13.src: Mu'tazili positions (eternity of grave sinners in the Fire, attributes, seeing Allah); rendered faithfully; "Mu'tazili school" briefly glossed.
+- [aqidah] 14.body: al-Razi as an Ash'ari theologian resorting to ta'wil at istiwa'; Salaf method "without distortion and without likening" rendered literally.
+- [aqidah] 15.body / 15.src.3: al-Alusi on the imams refraining from ta'wil while denying tashbih and tajsim; Malik's saying "The rising (istiwa') is known, and the how is unknown" rendered literally.
+- [aqidah] 16.body: Abu al-Su'ud taking istiwa' figuratively; rendered as given.
+- [attribute] 14.body / 15.body: "rising over the Throne (istiwa')" kept literal, as the brief requires.
+- [hadith] 2.h.0.q (al-Bukhari, 6:82 and Luqman's words), 20.h.0.q (Ibn 'Abbas and Sa'id ibn Jubayr on al-Kawthar), 21.h.0.q (beware of those who follow the unspecific): translated literally; chapter names "Book of the Prophets", "Book of Softening of the Hearts" (kitab al-riqaq), "Book of Tafsir".
+- [arabic] 0.body: tafsiran appears once in the Qur'an (25:33); Saheeh renders it "the best explanation"; token used.
+- [arabic] 21.body: 55:33 sultan; Saheeh "authority [from Allah]"; Ibn 'Uthaymeen's gloss "ability and power" kept in prose.
+- [arabic] 12.body / 12.src.2: the reading tashshaqqaqu (25:25) with assimilation of ta' into shin; transliterated and explained.
+- [term] *Isra'iliyyat* (5.body), *mujtahid* (3.body), *maqasid* (10.body), *iltifat* (13.body), *tanawwu'/tadadd* (20.body) glossed once each.
+- [other] 4.died etc.: death dates "ت ٣١٠ هـ" rendered "d. 310 AH"; please confirm the app's date format.
+- [source] 8.body: al-Sa'di placed "from al-Qasim (in Najd)"; "(in Najd)" is an added gloss.

@@ -1,0 +1,493 @@
+{
+ "entries": [
+  {
+   "root": "عبد",
+   "group": "worship",
+   "title": "Al-'Ibadah (العبادة): worship",
+   "short": "Submission with love",
+   "hook": "The Arabs say \"tariq mu'abbad,\" a smoothed road, for a road worn smooth by much walking. That's where 'ibadah, worship, comes from.",
+   "core": [
+    "The root meaning is softness and being made humble. A *tariq mu'abbad* (طريق معبّد) is a road that has become easy and level. And *'ibadah* (العبادة) is humbling yourself before Allah and submitting to Him, but with love and reverence. Not the submission of someone who has been crushed.",
+    "The noblest description Allah gave His Prophet ﷺ at his highest stations was \"His servant\" (*'abdihi*): at the Night Journey, {{17:1|Exalted is He who took His Servant by night}}, and at the sending down of the Qur'an, {{25:1|Blessed is He who sent down the Criterion upon His Servant}}.",
+    "The root comes {n:عبد} times in {s:عبد} surahs. And the Qur'an summed up the whole reason you exist in this word: {{51:56|And I did not create the jinn and mankind except to worship Me}}."
+   ],
+   "senses": [
+    {
+     "t": "{{1:5|It is You we worship}}",
+     "d": "It put *iyyaka*, \"You,\" first to make it exclusive: we worship none but You.",
+     "ref": "1:5",
+     "lem": [
+      "عَبَدَ"
+     ]
+    },
+    {
+     "t": "The reason for creation",
+     "d": "The jinn and mankind were created to worship.",
+     "ref": "51:56",
+     "lem": [
+      "عَبَدَ"
+     ]
+    },
+    {
+     "t": "A title of honor",
+     "d": "On the greatest journey, Allah called His Prophet ﷺ \"His servant.\"",
+     "ref": "17:1",
+     "lem": [
+      "عَبْد"
+     ]
+    },
+    {
+     "t": "The servants of the Most Merciful",
+     "d": "A pairing of honor: people singled out by qualities that begin with humility.",
+     "ref": "25:63",
+     "lem": [
+      "عَبْد"
+     ]
+    },
+    {
+     "t": "Enslaving",
+     "d": "Moses (peace be upon him) answers Pharaoh: is this a favor you remind me of, {{26:22|that you have enslaved the Children of Israel}}? Meaning you made them slaves. The verb is *'abbadta* (عبّدت), from this root.",
+     "ref": "26:22"
+    },
+    {
+     "t": "The owned slave",
+     "d": "A parable: {{16:75|a slave [who is] owned and unable to do a thing}}, and a man whom Allah has provided for and who spends.",
+     "ref": "16:75",
+     "lem": [
+      "عَبْد"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "صلو",
+   "group": "worship",
+   "title": "Al-Salah (الصلاة): prayer",
+   "short": "Supplication, and connection",
+   "hook": "Salah originally means supplication. So what does it mean that Allah \"yusalli,\" sends salah, upon the Prophet ﷺ?",
+   "core": [
+    "In the language, *salah* (الصلاة) is supplication. The well-known act of worship was called *salah* because it is supplication from beginning to end: supplication of praise and supplication of asking.",
+    "The word's meaning changes depending on who is doing the *salah*. *Salah* from the servant is supplication and worship. *Salah* from the angels is asking forgiveness and supplicating for the believers. And *salah* from Allah upon His servant is His praise of him in the highest assembly, and mercy.",
+    "The root comes {n:صلو} times, of which {n:صلو/صَلاة} are the word *al-salah*. And most of the time the Qur'an doesn't say *sallu*, \"pray.\" It says *aqimu al-salah*, \"establish prayer.\" To \"establish\" it is to bring it upright and straight, with its pillars and its humility, not just to get it done."
+   ],
+   "senses": [
+    {
+     "t": "Establishing prayer",
+     "d": "One of the first qualities of the righteous in Al-Baqarah: {{2:3|Who believe in the unseen, establish prayer}}.",
+     "ref": "2:3",
+     "lem": [
+      "صَلاة"
+     ]
+    },
+    {
+     "t": "The salah of Allah and His angels upon the Prophet ﷺ",
+     "d": "From Allah it is praise and mercy, from the angels it is supplication, and from the believers it is supplication for him ﷺ.",
+     "ref": "33:56",
+     "lem": [
+      "صَلَّى"
+     ]
+    },
+    {
+     "t": "Supplication",
+     "d": "*Wa salli 'alayhim* (وصلِّ عليهم), {{9:103|and invoke [Allah 's blessings] upon them}}, means pray for them. Your supplication is a reassurance to them.",
+     "ref": "9:103"
+    },
+    {
+     "t": "Blessings from their Lord",
+     "d": "Those who are patient at a calamity: {{2:157|Those are the ones upon whom are blessings from their Lord and mercy}}. \"Blessings\" here is *salawat*, the plural of *salah*.",
+     "ref": "2:157",
+     "lem": [
+      "صَلاة"
+     ]
+    },
+    {
+     "t": "A place of prayer",
+     "d": "{{2:125|And take, [O believers], from the standing place of Abraham a place of prayer}}. \"A place of prayer\" is *musalla* (مصلّى).",
+     "ref": "2:125",
+     "lem": [
+      "مُصَلًّى"
+     ]
+    },
+    {
+     "t": "Houses of worship",
+     "d": "*Salawat* here means the places of worship of the Jews, mentioned alongside the monasteries, the churches and the mosques. (Saheeh International renders it {{22:40|synagogues}}.)",
+     "ref": "22:40",
+     "lem": [
+      "صَلاة"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "زكو",
+   "group": "worship",
+   "title": "Al-Zakah (الزكاة): purifying alms",
+   "short": "Purity and growth",
+   "hook": "Zakah takes from your wealth, and yet its name means increase. How?",
+   "core": [
+    "The root points to two meanings: growth and increase, and purity. You say *zaka al-zar'*, meaning the crop grew and multiplied.",
+    "So *zakah* (الزكاة) was named that because it purifies the wealth and purifies its owner from stinginess, and because it makes the wealth grow through blessing. What goes out is less when you count it, and more in reality.",
+    "From the same root comes *tazkiyat al-nafs* (تزكية النفس), \"purifying the soul\": cleansing it of its faults and making it grow in good. And the Qur'an made success depend on it. But notice there is a *tazkiyah* that is praised and a *tazkiyah* that is forbidden: working on yourself and purifying yourself is praised, and praising yourself and declaring yourself righteous is forbidden.",
+    "The root comes {n:زكو} times, of which {n:زكو/زَكاة} are the word *al-zakah*, and most of those are paired with prayer."
+   ],
+   "senses": [
+    {
+     "t": "Zakah together with prayer",
+     "d": "{{2:43|And establish prayer and give zakah}}.",
+     "ref": "2:43",
+     "lem": [
+      "زَكاة"
+     ]
+    },
+    {
+     "t": "Purifying the soul",
+     "d": "{{91:9|He has succeeded who purifies it}}: he cleansed it and made it grow through obedience. The verb is *zakkaha* (زكّاها).",
+     "ref": "91:9",
+     "lem": [
+      "زَكَّى"
+     ]
+    },
+    {
+     "t": "Praising oneself",
+     "d": "{{53:32|So do not claim yourselves to be pure}}: don't praise yourselves and vouch for yourselves. Allah knows best who is righteous.",
+     "ref": "53:32",
+     "lem": [
+      "زَكَّى"
+     ]
+    },
+    {
+     "t": "Charity purifies",
+     "d": "{{9:103|Take, [O, Muhammad], from their wealth a charity by which you purify them and cause them increase}}. \"Cause them increase\" here is *tuzakkihim* (تزكّيهم), from this root.",
+     "ref": "9:103",
+     "lem": [
+      "زَكَّى"
+     ]
+    },
+    {
+     "t": "The best food",
+     "d": "The People of the Cave tell their companion to look for {{18:19|which is the best of food}}: the most wholesome and lawful. \"The best\" here is *azka* (أزكى).",
+     "ref": "18:19",
+     "lem": [
+      "أَزْكَى"
+     ]
+    },
+    {
+     "t": "A pure son",
+     "d": "The good news to Mary of {{19:19|a pure boy}} (*ghulaman zakiyya*): pure of sins.",
+     "ref": "19:19",
+     "lem": [
+      "زَكِيّ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "صوم",
+   "group": "worship",
+   "title": "Al-Sawm (الصوم): fasting",
+   "short": "Holding back",
+   "hook": "Mary (peace be upon her) vowed a \"sawm,\" a fast, and her fast was from speaking.",
+   "core": [
+    "In the language, *sawm* (الصوم) is holding back and stopping. The Arabs say *samat al-rih*, \"the wind fasted,\" when it stopped. And *sama al-faras*, \"the horse fasted,\" when it stopped eating or walking.",
+    "So the fast of the Shari'ah is holding back from food, drink and the other things that break the fast, from dawn until sunset, with the intention of worship. And the linguistic meaning stayed alive in one ayah: Mary vowed to the Most Merciful a *sawm* (صومًا), and she explained it herself: {{19:26|so I will not speak today to [any] man}}.",
+    "The root comes only {n:صوم} times. And the word *al-siyam*, \"fasting,\" {n:صوم/صِيام} times: in the obligation of Ramadan, and in the expiations. And the Qur'an stated the goal from the very first ayah: {{2:183|that you may become righteous}}."
+   ],
+   "senses": [
+    {
+     "t": "The obligation of fasting",
+     "d": "It was decreed upon you as it was decreed upon those before you, and the goal is *taqwa*, mindfulness of Allah.",
+     "ref": "2:183",
+     "lem": [
+      "صِيام"
+     ]
+    },
+    {
+     "t": "Fasting Ramadan",
+     "d": "{{2:185|So whoever sights [the new moon of] the month, let him fast it}}.",
+     "ref": "2:185"
+    },
+    {
+     "t": "A fast from speaking",
+     "d": "Mary vowed a fast, and her fast was silence.",
+     "ref": "19:26",
+     "lem": [
+      "صَوْم"
+     ]
+    },
+    {
+     "t": "Fasting as expiation",
+     "d": "The expiation for an oath: whoever can't find the means to feed or clothe [the needy] fasts three days.",
+     "ref": "5:89",
+     "lem": [
+      "صِيام"
+     ]
+    },
+    {
+     "t": "The fasting men and fasting women",
+     "d": "Among the qualities of those for whom Allah has prepared forgiveness and a great reward.",
+     "ref": "33:35"
+    }
+   ]
+  },
+  {
+   "root": "حجج",
+   "group": "worship",
+   "title": "Al-Hajj (الحج): pilgrimage",
+   "short": "Setting out for a goal",
+   "hook": "Hajj and hujjah, a proof, come from one root. Both of them carry the idea of \"heading for something.\"",
+   "core": [
+    "The root meaning is heading for something. *Hajja* a place means he headed for it. And the word became special to heading for the Sacred House of Allah to perform the rites.",
+    "*Al-hujjah* (الحُجّة) is a proof, because with it you head for the truth, or because with it you overcome your opponent. *Hajjahu* (حاجّه) means he argued with him, each one bringing his proof. And *al-hijjah* (الحِجّة) is a year, because Hajj comes once a year, so they named the year after it.",
+    "The root comes {n:حجج} times. And notice that the word for arguing, *hajja* (حاجّ), and its derived forms come more often than the word *hajj* itself: {n:حجج/حاجَّ} times."
+   ],
+   "senses": [
+    {
+     "t": "Pilgrimage to the House",
+     "d": "{{3:97|And [due] to Allah from the people is a pilgrimage to the House - for whoever is able to find thereto a way}}.",
+     "ref": "3:97"
+    },
+    {
+     "t": "The months of Hajj",
+     "d": "{{2:197|Hajj is [during] well-known months}}, and they have their manners: {{2:197|no sexual relations and no disobedience and no disputing}}.",
+     "ref": "2:197",
+     "lem": [
+      "حَجّ"
+     ]
+    },
+    {
+     "t": "Arguing",
+     "d": "The king {{2:258|who argued with Abraham about his Lord}}, and the debate ended with him dumbfounded.",
+     "ref": "2:258",
+     "lem": [
+      "حاجَّ"
+     ]
+    },
+    {
+     "t": "The proof",
+     "d": "{{6:149|Say, \"With Allah is the far-reaching argument}}: the proof that gets through and can't be answered. \"Argument\" here is *al-hujjah*.",
+     "ref": "6:149",
+     "lem": [
+      "حُجَّة"
+     ]
+    },
+    {
+     "t": "Years",
+     "d": "Moses (peace be upon him) works for the man of Madyan {{28:27|for eight years}}; the Arabic is *thamaniya hijaj* (ثماني حجج), eight years.",
+     "ref": "28:27",
+     "lem": [
+      "حِجَج"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "دعو",
+   "group": "worship",
+   "title": "Supplication",
+   "short": "Calling and asking",
+   "hook": "Du'a in the Qur'an is of two kinds: a du'a in which you ask, and a du'a that is worship itself.",
+   "core": [
+    "The root meaning is drawing a thing toward you with your voice and words. In other words, calling. So *du'a* (الدعاء) is a call, and when it is to Allah it becomes asking and pleading.",
+    "Scholars divide *du'a* in the Qur'an into two kinds. The *du'a* of asking: requesting what you need. And the *du'a* of worship: all worship is called *du'a*, because the worshipper is really someone who asks. That's why {{72:18|so do not invoke with Allah anyone}} covers both.",
+    "From the same root comes *al-da'wah* (الدعوة): calling people to something. And *al-da'wa* (الدعوى): a saying, a claim.",
+    "The root comes {n:دعو} times in {s:دعو} surahs."
+   ],
+   "senses": [
+    {
+     "t": "The du'a of asking",
+     "d": "{{40:60|Call upon Me; I will respond to you}}. A direct promise.",
+     "ref": "40:60",
+     "lem": [
+      "دَعا"
+     ]
+    },
+    {
+     "t": "Allah is near",
+     "d": "People asked about Allah, and the answer came directly, without \"Say\": {{2:186|indeed I am near}}.",
+     "ref": "2:186"
+    },
+    {
+     "t": "The du'a of worship",
+     "d": "The places of prostration are for Allah, so don't worship anyone with Him or ask anyone with Him.",
+     "ref": "72:18",
+     "lem": [
+      "دَعا"
+     ]
+    },
+    {
+     "t": "Calling out",
+     "d": "Don't call the Messenger ﷺ by his name the way you call one another. Call him: O Messenger of Allah.",
+     "ref": "24:63",
+     "lem": [
+      "دُعاء"
+     ]
+    },
+    {
+     "t": "Calling to Allah",
+     "d": "{{16:125|Invite to the way of your Lord with wisdom and good instruction}}.",
+     "ref": "16:125",
+     "lem": [
+      "دَعا"
+     ]
+    },
+    {
+     "t": "Saying",
+     "d": "{{10:10|Their call therein will be, \"Exalted are You, O Allah}}: their words in Paradise. \"Their call\" here is *da'wahum* (دعواهم).",
+     "ref": "10:10",
+     "lem": [
+      "دَعْوَى"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "سجد",
+   "group": "worship",
+   "title": "Al-Sujud (السجود): prostration",
+   "short": "Lowering and submitting",
+   "hook": "The sun, the moon, the stars and the trees all prostrate. And the masjid was named after prostration.",
+   "core": [
+    "The root meaning is bowing down and lowering. Everything that humbles itself and lowers itself has done *sujud* (السجود). And the prostration of prayer is its highest form: the noblest part of you, your face, on the ground.",
+    "The Qur'an says all creatures prostrate to Allah: {{22:18|the sun, the moon, the stars, the mountains, the trees, the moving creatures}}. A prostration fitting for each creature, even if we don't know how it happens.",
+    "The angels' prostration to Adam and the prostration of Joseph's brothers to him were prostrations of greeting and honor, not of worship. They were allowed in the laws of those before us, and were forbidden in our law.",
+    "The root comes {n:سجد} times. And the word *masjid* (مسجد), \"mosque,\" {n:سجد/مَسْجِد} times. As the hadith says, the servant is closest to his Lord while he is prostrating, and Surah Al-'Alaq (The Clinging Substance) ends with this meaning: {{96:19|But prostrate and draw near [to Allah]}}."
+   ],
+   "senses": [
+    {
+     "t": "Prostrate and draw near",
+     "d": "Prostration is the way to nearness.",
+     "ref": "96:19"
+    },
+    {
+     "t": "The universe prostrates",
+     "d": "{{22:18|whoever is in the heavens and whoever is on the earth and the sun, the moon, the stars, the mountains, the trees, the moving creatures}}.",
+     "ref": "22:18"
+    },
+    {
+     "t": "The angels prostrate to Adam",
+     "d": "A prostration of honor by Allah's command, and Iblees refused.",
+     "ref": "2:34"
+    },
+    {
+     "t": "Joseph's brothers prostrate",
+     "d": "The dream came true: {{12:100|and they bowed to him in prostration}}. A prostration of greeting, which was allowed for them.",
+     "ref": "12:100"
+    },
+    {
+     "t": "The masjids are for Allah",
+     "d": "The places of prostration belong to Allah alone.",
+     "ref": "72:18",
+     "lem": [
+      "مَسْجِد"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "قنت",
+   "group": "worship",
+   "title": "Al-Qunut (القنوت): devout obedience",
+   "short": "Constant obedience",
+   "hook": "Qunut isn't just the supplication of the witr prayer. In the Qur'an it is obedience that never stops.",
+   "core": [
+    "The root meaning is obedience and goodness in religion. And *qunut* (القنوت) is constant obedience with humility. Later it came to be used for standing long in prayer, for keeping silent in it, and for supplication.",
+    "The root comes {n:قنت} times. The Qur'an described Abraham (peace be upon him) with it, and Mary, and the Mothers of the Believers, and the believing men and women. And it came about all creatures: {{2:116|All are devoutly obedient to Him}}, meaning they all submit to His command, willingly or not."
+   ],
+   "senses": [
+    {
+     "t": "In prayer",
+     "d": "{{2:238|and stand before Allah, devoutly obedient}}: humble and obedient, and from this came the prohibition of talking during prayer.",
+     "ref": "2:238",
+     "lem": [
+      "قانِت"
+     ]
+    },
+    {
+     "t": "The submission of all creatures",
+     "d": "Everything in the heavens and the earth submits to Allah.",
+     "ref": "2:116",
+     "lem": [
+      "قانِت"
+     ]
+    },
+    {
+     "t": "A description of Abraham",
+     "d": "{{16:120|Indeed, Abraham was a [comprehensive] leader, devoutly obedient to Allah}}: obedient and constant.",
+     "ref": "16:120",
+     "lem": [
+      "قانِت"
+     ]
+    },
+    {
+     "t": "A command to Mary",
+     "d": "{{3:43|O Mary, be devoutly obedient to your Lord}}: keep up your obedience.",
+     "ref": "3:43"
+    },
+    {
+     "t": "Standing at night",
+     "d": "{{39:9|Is one who is devoutly obedient during periods of the night, prostrating and standing [in prayer]}}.",
+     "ref": "39:9",
+     "lem": [
+      "قانِت"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "خشع",
+   "group": "worship",
+   "title": "Al-Khushu' (الخشوع): humility",
+   "short": "Stillness and lowering",
+   "hook": "The earth has khushu', voices have khushu', and the mountain has khushu'. Khushu' is wider than prayer.",
+   "core": [
+    "The root meaning is bowing down: a thing lowering itself and growing still. *Khushu'* (الخشوع) in a person is the stillness of the heart before Allah, and its effect shows on the limbs: a calm gaze, a low voice and little movement.",
+    "The Qur'an used the word for things other than people so you can grasp the meaning: the earth is *khashi'ah*, meaning dry and still with no life in it, and when rain comes down on it, it stirs. Voices {{20:108|will be stilled before the Most Merciful}}, meaning they fall silent and drop low. And the mountain, if the Qur'an were sent down on it, would become {{59:21|humbled and coming apart}} (*khashi'an mutasaddi'a*).",
+    "The root comes {n:خشع} times. And the first quality of the successful believers in Surah Al-Mu'minun: {{23:2|They who are during their prayer humbly submissive}}."
+   ],
+   "senses": [
+    {
+     "t": "Humility in prayer",
+     "d": "The first of the qualities of the successful.",
+     "ref": "23:2",
+     "lem": [
+      "خاشِع"
+     ]
+    },
+    {
+     "t": "Humility of the heart",
+     "d": "A gentle reproach: {{57:16|Has the time not come for those who have believed that their hearts should become humbly submissive at the remembrance of Allah}}?",
+     "ref": "57:16"
+    },
+    {
+     "t": "The still earth",
+     "d": "Dry, lifeless land, and when the rain comes down it stirs and grows. (Saheeh International renders *khashi'ah* here as {{41:39|you see the earth stilled}}.)",
+     "ref": "41:39",
+     "lem": [
+      "خاشِع"
+     ]
+    },
+    {
+     "t": "Hushed voices",
+     "d": "On the Day of Resurrection voices fall silent; you hear nothing but a whisper.",
+     "ref": "20:108"
+    },
+    {
+     "t": "The mountain humbled",
+     "d": "If the Qur'an had been sent down on a mountain, you would have seen it {{59:21|humbled and coming apart from fear of Allah}}.",
+     "ref": "59:21",
+     "lem": [
+      "خاشِع"
+     ]
+    },
+    {
+     "t": "The humility of disgrace",
+     "d": "Faces on the Day of Resurrection will be {{88:2|humbled}}, *khashi'ah*: disgraced. A humility that came too late and is of no use.",
+     "ref": "88:2",
+     "lem": [
+      "خاشِع"
+     ]
+    }
+   ]
+  }
+ ]
+}

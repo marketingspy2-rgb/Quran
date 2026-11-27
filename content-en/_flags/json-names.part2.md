@@ -1,0 +1,16 @@
+- [aqidah] 35.body / 35.src.1.q / 37.body / 41.body / 49.body: disjointed letters (Ya-Sin, Sad, Ha Meem 'Ayn Seen Qaf, Qaf): "Allah knows best what He intended" kept; no meaning asserted.
+- [hadith] 35.body: Ibn 'Ashur says the name Ya-Sin was narrated from the Prophet ﷺ in a hadith with a weak chain; rendered "a hadith with a weak chain". Name "al-Qalb" said to come only in reports on its virtues.
+- [aqidah] 34.body / 36.body: angels' wings and rows: "we stop at what the ayah said, and Allah knows best their true nature" kept.
+- [attribute] 34.body / 34.src.1.q: Fatir explained as originating with no prior model; "to Allah belongs the highest example" kept with the copying-a-drawing analogy.
+- [attribute] 39.body / 39.src.1.q / 39.src.3.q: Ghafir, Shadid al-'Iqab, Dhi al-Tawl and al-Razi's point that mercy weighs heavier; rendered literally.
+- [aqidah] 43.body / 43.src.1.q / 43.src.2.q: the smoke (44:10): both views (drought on Quraysh vs. sign of the Hour) kept, with Ibn 'Ashur's preference and "Allah knows best".
+- [arabic] 44.body: 45:18 shari'ah, Saheeh "an ordained way"; noted in brackets. 52.body: hawa (fell) vs al-hawa (desire), Saheeh "inclination"; noted.
+- [arabic] 55.body: al-Waqi'ah rendered "The Inevitable" (surah list), Saheeh "the Occurrence"; noted in brackets.
+- [arabic] 63.body: 64:9 "Day of Taghabun", Saheeh "Day of Deprivation"; explained in brackets.
+- [arabic] 53.body: al-Biqa'i's remark about "al-Inshiqaq" belonging to the sky: added a bracket naming Surah Al-Inshiqaq as a reader aid.
+- [ruling] 56.body / 56.src.2.q: jihad against "those who need to be striven against, among those who disobeyed the Messenger" rendered literally.
+- [ruling] 57.body: zihar explained as in al-Muyassar; the woman named Khawlah bint Tha'labah as al-Muyassar does.
+- [other] 58.body / 58.src.3.q: Ibn Hajar's reading of Ibn 'Abbas (disliking "al-Hashr") and Ibn 'Ashur's rejection of it kept.
+- [other] 59.body / 59.src.2.q: al-Biqa'i's statement that the marriage tie is the greatest tie after religion, kept literally.
+- [term] 47.body: sakinah rendered "tranquility (sakinah)".
+- [other] 48.src.3.q / 53.src.3.q fragments: the Arabic tafsir excerpts end mid-sentence; translated as fragments with "..." where cut.

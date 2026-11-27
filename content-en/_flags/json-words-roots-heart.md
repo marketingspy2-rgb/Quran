@@ -1,0 +1,9 @@
+- [arabic] entries.1 (fu'ad): Saheeh renders fu'ad as "heart" (53:11, 17:36, 14:37), which hides the fu'ad/qalb distinction; a note added in core.2.
+- [arabic] entries.7.senses.1.d: 15:9 Saheeh "the Qur'an" for al-dhikr; explained in prose.
+- [arabic] entries.8.senses.4.d: 6:45 Saheeh "were eliminated" for "dabir al-qawm was cut off"; literal sense explained.
+- [arabic] entries.4.senses.4.d: 24:61 Saheeh "upon each other" for 'ala anfusikum "upon yourselves"; explained.
+- [attribute] entries.8.senses.2.d: 10:3 Saheeh token "then established Himself above the Throne, arranging the matter".
+- [aqidah] entries.4.senses.1.d: 12:53 attributed to the wife of al-'Aziz "according to the best-known view", kept.
+- [aqidah] entries.4.core.1: the three states of the nafs = one soul (many scholars), kept.
+- [ruling] entries.9.senses.0.d: not everyone must go out to fight (jihad), a group stays to study; rendered "go out to fight".
+- [other] entries.3.senses.2.t and entries.5.senses.1.t: titles hold Saheeh tokens (10:57, 2:164) because the Arabic titles quote 3+ words.

@@ -1,0 +1,13 @@
+- [aqidah] 23:93-94: why the Prophet prays not to be among the wrongdoers: al-Sa'di "a general punishment covers the sinner and others": translated as is.
+- [ruling] 23:96 commentary: answering a wrong in kind is permitted "without going further, and without lying, qadhf or obscene words, because those are forbidden in themselves", but doing good is better: translated faithfully.
+- [term] *ihsan* in al-Sa'di's list: "excellence in doing good (ihsan)".
+- [arabic] *hamazat* / *hamz* "pushing and jabbing": transliterated and explained; the Arabic's editorial note kept.
+- [aqidah] barzakh: "the obedient enjoy bliss, the disobedient are punished" (life in the grave): translated literally.
+- [aqidah] 23:103 and al-Sa'di: a believer with major sins whose bad deeds outweigh his good "will not abide in the Fire forever"; the Arabic's editorial note kept. Rendered literally.
+- [arabic] 23:104 *kalihun*: Saheeh "will have taut smiles"; al-Sa'di "faces grimaced and lips shrunk back"; explained with the "Saheeh renders it as" pattern.
+- [attribute] al-Sa'di: "this speech and anger from the Merciful Lord is harder on them than the punishment of Hell", and Allah forbidding them to speak to Him: anger and speech translated literally.
+- [attribute] al-Sa'di: Allah "more merciful to His servant than a mother to her child, and more merciful to him than he is to himself": as is.
+- [aqidah] 23:115-116: "created you uselessly"; "the Sovereign does nothing in vain": as is.
+- [other] Unmarked ayahs made tokens: 23:85 ("To Allah"), 41:34, 41:35, 80:34-36, 23:1, 23:2, 23:5, 23:60, 24:31, 24:35, 24:37, 24:51, 24:22, 22:77, 22:78.
+- [other] "Al-Hajj ... the first permission to fight": kept; the Arabic's editorial note on it kept.
+- [other] Juz numbering and reading order ("we begin the seventeenth juz with it"): app structure, kept, with a short gloss of juz.

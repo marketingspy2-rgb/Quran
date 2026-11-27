@@ -1,0 +1,10 @@
+- [arabic] paragraphs 5 to 6 (*al-din*): Saheeh renders it "the Recompense"; I added that *al-din* usually means "religion" so the point ("you'd understand it as Islam, but here it means the repayment") survives.
+- [arabic] paragraphs 17 to 19 (*'an salatihim* vs *fi salatihim*): carried well by Saheeh's "heedless of their prayer" vs "in their prayer"; 'Ata' ibn Dinar's quote rendered with italic *of* / *in*.
+- [aqidah] paragraph 18 ("even the Prophet became forgetful in his prayer"): translated as is, attributed to al-Sa'di and Ibn 'Uthaymeen as in the Arabic.
+- [ruling] paragraph 20 (Ibn Kathir's forms of heedlessness, "Whoever has any of these qualities has a share of this ayah"): translated as is.
+- [ruling] paragraph 26 (refusing *ma'un* to someone in severe need is a sin; otherwise not a sin but a missed good): translated as is.
+- [hadith] paragraph 21 («من سمّع سمّع الله به، ومن راءى راءى الله به»): "Whoever seeks to be heard of, Allah will make him heard of, and whoever shows off, Allah will show him off."
+- [term] paragraph 20 (*khushu'*): "humble focus", transliteration added.
+- [other] paragraph 24 (modern examples): «شاحن، سلّم، قِدر كبير لعزيمة» rendered "a phone charger, a ladder, a big cooking pot for a dinner party".
+- [source] last source line: the Arabic itself marks the link to 106:4 as an editorial note needing review; kept.
+- [other] paragraph 5 and 29: «مالك يوم الدين» and «أطعمهم من جوع» without tashkeel rendered with Saheeh tokens (1:4, 106:4).

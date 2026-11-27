@@ -1,0 +1,10 @@
+- [other] general: prep marked no ayahs at all; every note that quotes 3+ words of its own ref ayah (checked against the source ref of each entry) is now a Saheeh token (about 400 notes); paraphrases (colloquial or tafsir rewording) left as plain English. A few 2-word refrains were also tokened where Saheeh has the phrase (e.g. "Allah loves the doers of good", "Allah does not like transgressors").
+- [attribute] 424.note: istiwa' (57:4) given only as the Saheeh token "established Himself above the Throne", alongside "He is with you wherever you are".
+- [aqidah] 424.tag / 425.note / 426.note: ma'iyyah rendered "General Withness"; 426 "a withness of encompassing knowledge that carries a threat" (معية إحاطة فيها تهديد); "knowledge" follows Saheeh's [in His knowledge]; check wording.
+- [aqidah] 446.note / 447.note: "after the Prophet's mission, believing in the Prophet ﷺ is a must / no one enters this promise except by believing in him and following him"; kept as stated.
+- [aqidah] 249.note: "what the Prophet conveys of the Qur'an and the Sunnah is revelation from Allah"; kept.
+- [aqidah] 538.note / 544.note: works nullified by apostasy only if one dies in disbelief (al-Sa'di); kept.
+- [other] 467.note: who called Mary, Gabriel or Jesus "(peace be upon them both)", two views; kept.
+- [other] 279.note / 284.note / 496.note: statements about the Jews / People of the Scripture; rendered as in the Arabic.
+- [term] tags: الوجه الثاني "The Other Side"; التوحيد والشرك "Tawhid and Shirk"; الإحسان "Doing Good (Ihsan)"; التقوى "God-Consciousness (Taqwa)"; معية عامة "General Withness"; الآخرة والبرزخ "The Hereafter and the Barzakh".
+- [arabic] 2.note / 178.note / 189.note: *kabad* and *dhikr* kept in transliteration because the note glosses the word.

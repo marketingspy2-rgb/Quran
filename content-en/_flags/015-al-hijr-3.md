@@ -1,0 +1,7 @@
+- [aqidah] "By your life" (15:72): the Arabic says Allah swears by whatever He wills of His creation while we swear only by Allah, with the hadith "Whoever swears, let him swear by Allah or else stay silent" (no source given in the Arabic); Ibn Kathir, Ibn 'Abbas and al-Qadi 'Iyad's claim of consensus via al-Qurtubi: all translated faithfully.
+- [hadith] Passing by al-Hijr: "Do not enter upon these people who were punished unless you are weeping..." and al-Bukhari's narration "he covered his head and quickened his pace": translated faithfully, attributed as in the Arabic (al-Bukhari and Muslim, via Ibn Kathir).
+- [other] Lot's people and his guests (15:67-71): al-Sa'di "to commit the immoral act with them" kept as is, not made more explicit; "These are my daughters" explained with al-Muyassar (the women of his people, to marry) as in the Arabic.
+- [arabic] 15:80: the Arabic *ashab al-Hijr* is the name the surah is called after; Saheeh renders it "the companions of Thamud". Token kept, the Arabic name explained in prose. *Nabbi'* "inform" (15:49 and 15:51) word link kept in prose.
+- [term] *qunut* (despair), *mutawassim* (one who discerns), *al-aykah* (the thicket) transliterated with glosses.
+- [other] Ibn 'Abbas and Ibn 'Umar (رضي الله عنهما, dual): rendered "may Allah be pleased with him and his father".
+- [other] Unmarked ayahs made tokens: 15:49-50 (intro and recap), plus every repeated quote of 15:51-99 in the prose.

@@ -1,0 +1,8 @@
+- [arabic] Saheeh hides the word point, explained in prose: 2:120/2:145 identical Saheeh wording for different Arabic, 2:138 "religion" for sibghah, 16:112 "envelopment" for libas, 2:249 "certain" for yazunnuna, 2:273 "[or at all]", 3:3 "revealed" vs "sent down" (nazzala / anzala).
+- [ruling] item 63 (true and false dawn): rendered faithfully as in the tafsir quoted.
+- [hadith] items.65 (report with a weak chain): kept the source's own grading wording; nothing added.
+- [ruling] items.71 (abrogation of fighting in the sacred months): rendered the views as the Arabic gives them, no ruling added.
+- [ruling] items.73 (stages of the prohibition of wine): rendered faithfully.
+- [ruling] items.75 (menstruation, 2:222): rendered with the Arabic's modesty, following the sources.
+- [attribute] items.83 (slumber and sleep denied of Allah, 2:255): rendered literally as Saheeh does.
+- [source] items.79.src.0.q: the Arabic quote from Ibn 'Ashur has a stray page marker inside it ("دواء صفحة ٤٦٦ هذا الداء"), an artifact of the source text; the English leaves it out. The src.q should be cleaned in the Arabic.

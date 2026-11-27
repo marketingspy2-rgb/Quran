@@ -1,0 +1,11 @@
+- [aqidah] 3:93 al-Sa'di on abrogation (*naskh*): the Jews denied it, and the Torah itself made unlawful what had been lawful; "So abrogation already happened with you!" Translated as is.
+- [hadith] Abu Dharr: "which mosque was set up on the earth first? ... Al-Masjid al-Haram", said to be in the two Sahihs: translated as is. The Mujahid report on the boasting (Jerusalem vs the Ka'bah) given as "it is narrated".
+- [ruling] 3:97 "the ayah that made Hajj an obligation"; "able" = "with his health and his money". Translated as is.
+- [aqidah] al-Sa'di: Allah "answered his prayer, both in His law and in His decree" (*shar'an wa qadaran*), about 14:35. Ref chosen as 14:35 since the Arabic has the definite *al-balad* (2:126 has *baladan*).
+- [arabic] 3:96 *Bakkah*: Saheeh renders it directly "Makkah", so the prose says the Arabic word is *Bakkah* and means Makkah. 3:118 *bitanah* (lining of a garment) explained; Saheeh "intimates" kept. 3:123 *adhillah* ("few and weak") named; Saheeh "few in number" kept.
+- [other] 3:112 (humiliation of the People of the Scripture, killing the prophets) given only as a token, no comment in the Arabic.
+- [hadith] Ibn Ishaq report of al-Aws and al-Khazraj (a Jewish man stirring up the old wars): translated as is with the editorial note on its chain.
+- [other] "the best of people for people" is given in quotes as in the Arabic (it is not an ayah; the Arabic gives no source).
+- [hadith] "How can a people succeed who split open the head of their prophet..." (Narrated by Muslim): translated as is.
+- [ruling] 3:118 prohibition on taking intimates; al-Sa'di's wording ("hypocrites from among the People of the Scripture and others ... putting them in charge of some of the affairs of Islam") and the editorial note on the limits of allegiance kept.
+- [other] Unmarked quotes made tokens: 3:64, 3:92 (recap), 14:35, 8:10, 3:133, 3:134, 3:144 (preview), and all unvoweled repeats of 3:93-129.

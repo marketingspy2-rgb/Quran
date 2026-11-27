@@ -1,0 +1,9 @@
+- [attribute] entries.1.hook, 1.core.1: Allah's salah upon His servant "His praise of him in the highest assembly, and mercy", translated as in the Arabic.
+- [ruling] entries.6.core.2, 6.senses.3.d: prostration of greeting (angels to Adam, Joseph's brothers) "allowed in the laws of those before us, and forbidden in our law", translated as is.
+- [ruling] entries.3.core.1: definition of the fast "from dawn until sunset" kept; entries.3.senses.3.d expiation (three days' fast) kept.
+- [ruling] entries.7.senses.0.d: "from this came the prohibition of talking during prayer" kept.
+- [hadith] entries.6.core.3: "the servant is closest to his Lord while he is prostrating, as in the hadith" kept, no grading in the Arabic.
+- [term] entries.2.*: zakah and tazkiyah transliterated and explained (growth and purity).
+- [arabic] entries.1.senses.5.d: salawat = synagogues; Saheeh 22:40 token "synagogues" added in brackets.
+- [arabic] entries.8.senses.2.d: khashi'ah (earth) shown with Saheeh 41:39 "you see the earth stilled".
+- [other] entries.5.title is not a separate unit (merged with "الدعاء" in entries.1.senses.2.t by the prep), so "Supplication" will serve both.

@@ -1,0 +1,10 @@
+- [aqidah] "While you concealed within yourself" section (33:37): what the Prophet ﷺ concealed and the reproach "Allah has more right that you fear Him"; translated faithfully with the 'Ali ibn al-Husayn report, Ibn Kathir's rejection of inauthentic reports, and the editorial note on the station of prophethood kept.
+- [hadith] Zaynab's words "I will not marry him" / "I am better than him in lineage" / "I have given myself to him in marriage" (al-'Awfi and Ibn Lahi'ah chains); "meaning to Zayd" added after the last quote to remove the ambiguity of "him". Editorial note on the chain kept.
+- [attribute] "Allah married me off from above seven heavens" (Zaynab, al-Bukhari) and "We married her to you": translated literally.
+- [attribute] 33:43 *yusalli*: Saheeh "confers blessing upon you"; the root link to *salah* explained in one sentence; Abu al-'Aliyah: "Allah's salah is His praise of him before the angels". "Allah remembers you" (juz' thread paragraph) kept literal.
+- [attribute] al-Sa'di on 33:44: "seeing His beautiful Face": translated literally.
+- [arabic] 33:48 *wa da' adhahum*: the Arabic story reads it as "leave aside / pay no attention to their harm", while Saheeh renders "but do not harm them" (closer to al-Sa'di's quoted line). Token kept exact, literal meaning given in prose. Reviewer may want to check that the prose and token sit well together.
+- [arabic] *kathiran* thread (33:21, 33:35, 33:41): Saheeh renders "often" twice and "much" once; one bracketed sentence added saying it is the same Arabic word.
+- [term] *khatam al-nabiyyin*: Saheeh "last of the prophets"; literal "seal of the prophets" added in prose because the brick hadith says "sealed the prophets".
+- [hadith] the brick hadith (al-Bukhari and Muslim, Muslim 2287) translated in full.
+- [other] unmarked ayah quotes made into tokens: 33:6 (twice), 33:1, 33:3, 33:21, 33:35, 33:56, and 33:37 inside the 'Ali ibn al-Husayn and 'A'ishah quotes.

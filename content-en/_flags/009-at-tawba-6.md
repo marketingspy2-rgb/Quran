@@ -1,0 +1,12 @@
+- [ruling] 9:111 "They fight in the cause of Allah, so they kill and are killed": verse token only; the Arabic frames it as a "deal" (al-Sa'di). Translated faithfully.
+- [ruling] 9:123 "fight those adjacent to you of the disbelievers and let them find in you harshness": al-Sa'di's order of priority (nearest first unless the benefit lies elsewhere) and the Arabic's statement "a ruling for the Muslim state and its legitimate ruler, with its conditions, not for individuals" translated exactly; wording matches At-Tawbah 2 ("a ruling for the Muslim state and its legitimate ruler, with its conditions").
+- [ruling] 9:113 not asking forgiveness for polytheists: the Arabic limits it to one who died upon shirk or for whom it became clear he will; for the living, pray for guidance (hadith "O Allah, guide Daws and bring them", al-Bukhari). Translated as is.
+- [ruling] 9:122 al-Sa'di: the Muslims should prepare people for every public interest; translated as is.
+- [aqidah] al-Sa'di: "faith increases and decreases" (9:124-125): translated faithfully.
+- [aqidah] al-Sa'di: repentance is "the final state of His elect servants", and Allah "turned to the Prophet first": translated as is. Saheeh renders *taba 'ala* in 9:117 as "has forgiven"; a short bracket notes the Arabic is "turned in repentance to", same root as *tawbah*.
+- [hadith] Ka'b ibn Malik's story (Ibn Kathir's account, shortened in the Arabic, with its editorial note kept): quoted lines "I have been given a gift for argument", "By Allah, I had no excuse...", "As for this one, he has told the truth", the boycott, Abu Qatadah, Mount Sal'. Translated faithfully.
+- [hadith] "Truthfulness leads to righteousness, and righteousness leads to Paradise" (al-Bukhari and Muslim).
+- [hadith] Ubayy ibn Ka'b's report on the last ayah revealed (weakness of 'Ali ibn Zayd ibn Jud'an, contradicted by al-Bara' on *kalalah*): kept as in the Arabic's editorial note.
+- [arabic] *khullifu* ("were left behind") vs *takhallafu* ("stayed behind"): transliterated and explained, following al-Sa'di. *al-sa'ihun* / *siyahah* explained (modern sense "tourism" noted). *tawallaytum* / *tawallaw* (9:3 and 9:129) shown.
+- [other] 9:111 Saheeh "their lives and their properties": the Arabic prose says "your life (nafs) and your wealth"; prose uses "life and wealth".
+- [other] Unmarked ayahs made tokens: 19:47, 9:1, 9:3, 8:73, 8:75, 10:98, 11:3, 10:91, 10:2, 10:84, 10:57, 8:1, plus repeated quotes of 9:111-129.

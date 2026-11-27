@@ -1,0 +1,7 @@
+- [arabic] paragraph 27 (*al-dharrah*, "atom"): Saheeh renders ذرة as "atom", while Ibn 'Uthaymeen explicitly says it is NOT the atom known today but small ants. I kept the Saheeh token and explained in prose that the word translated "atom" means a tiny ant; reviewer may want to check this reads well beside the Saheeh wording.
+- [arabic] paragraph 9 (*zulzilat* in the passive, "He didn't say who shook it"): Saheeh's "is shaken" is also passive, so the point carries.
+- [aqidah] paragraph 15 ("the earth is among the witnesses") and paragraph 18 ("He commanded it ... it does not disobey His command"): the earth bearing witness and obeying; translated literally. Saheeh renders أوحى لها as "has commanded it".
+- [hadith] paragraph 16 ("Do you know what its news is?", Ahmad and al-Tirmidhi 3353): the Arabic says its grading needs confirming; kept.
+- [hadith] paragraph 30 (al-Bukhari 7512, Muslim 2626, al-Tirmidhi 1970): our own translations of the hadith texts; al-Tirmidhi's grading "حسن" rendered "*hasan*, good".
+- [hadith] paragraph 31 (Sa'sa'ah, "That is enough for me"): grading needs confirming, as the Arabic says.
+- [other] paragraph 4: "لرجل أجر، ولرجل ستر، وعلى رجل وزر" rendered "a reward, a cover, a burden of sin", same as in Al-'Adiyat.

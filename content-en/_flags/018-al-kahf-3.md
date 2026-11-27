@@ -1,0 +1,8 @@
+- [hadith] "When Allah wants good for His servant, He hastens the punishment for him in this world" (al-Tirmidhi, hasan per al-Albani, as given in the Arabic): translated by meaning, grading glossed.
+- [aqidah] al-Sa'di's hope that the owner of the two gardens repented: kept as a hope, with the Arabic's editorial note.
+- [attribute] "He, the Exalted, is Forbearing; He does not hasten the punishment. Rather, He gives respite, but He does not neglect" (al-Sa'di on 18:58): rendered literally.
+- [arabic] *sa'id* (18:40 "smooth, dusty ground" and 18:8 "barren ground"): Saheeh hides that it is the same word; explained in prose.
+- [arabic] *maw'id* (18:48, 18:58 "appointment", 18:59 "appointed time"): named once in prose.
+- [arabic] *ma sha' Allah, la quwwata illa billah* and *in sha' Allah*: transliterated with the Saheeh wording.
+- [term] *wali* rendered "protector" / "ally" (Saheeh's 18:44 "authority" is *walayah*); *tasbih*, *tahmid*, *tahlil* glossed.
+- [other] al-Sa'di's exercise addressed to one's own soul ("Suppose that you have died..."): the Arabic addresses the soul in the feminine; rendered "says to his own soul".

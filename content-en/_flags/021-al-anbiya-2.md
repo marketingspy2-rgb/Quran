@@ -1,0 +1,6 @@
+- [aqidah] note after 21:30 ("There is a second, well-known view"): the Arabic's own editorial note on the other meaning of *ratqan* and avoiding scientific links, translated as a note.
+- [other] "why is good a trial": the Arabic marks this reflection as an editorial note needing review; kept as is.
+- [aqidah] al-Sa'di: 21:34 "shows the falseness of the view of those who say that al-Khidr is still alive": translated faithfully with the Arabic's note that scholars differ; added a few words identifying al-Khidr (from Al-Kahf).
+- [attribute] "Allah the Exalted gives respite, but He does not neglect": translated literally.
+- [other] al-Sa'di's quote "Rather, everyone upon it will perish" made a token of 55:26.
+- [term] *fitnah* rendered "trial" (as Saheeh 21:35); *mushfiqun* "apprehensive" (as Saheeh 21:28, 21:49, 23:57).

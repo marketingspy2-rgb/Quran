@@ -1,0 +1,12 @@
+- [term] throughout: التوكل rendered "trusting Allah (*tawakkul*)" in 0.tadabbur, then mostly "relying on Allah / reliance", matching Saheeh's "rely"; الوكيل rendered "Disposer of affairs (*al-Wakil*)" as Saheeh 3:173, 33:3, 73:9.
+- [attribute] 8.tadabbur: الحي "the Ever-Living (*al-Hayy*)", "complete, absolute life, as befits His majesty", translated literally.
+- [attribute] 9.tadabbur: العزيز الرحيم "the Exalted in Might, the Merciful" (Saheeh 26:217); "He sees you when you stand" kept literally.
+- [attribute] 20.tadabbur: بصير بالعباد "Seeing of [His] servants", literal.
+- [aqidah] 5.tadabbur and 22.tadabbur: nothing moves or stays still except by His permission; "if He gives them power over him, it is for a wisdom He intended", translated as is.
+- [aqidah] 13.tadabbur: Jacob's fear of the evil eye (العين) for his sons, from tafsir, rendered "the evil eye", translated as is.
+- [other] 1.tadabbur: the Arabic (al-Muyassar) says "some of the polytheists" told the Companions about Abu Sufyan, while the Saheeh text of 3:173 says "hypocrites"; translated faithfully as "polytheists", not harmonized.
+- [arabic] 25.tadabbur: يظنون = يستيقنون explained: *yazunnun* usually "they think", here "they were certain", Saheeh already "were certain".
+- [arabic] 27.tadabbur: the fronting of إياك (restriction) explained; noted that Saheeh's "It is You" carries it.
+- [arabic] 26.tadabbur: ذاهب إلى ربي; Saheeh adds "[where I am ordered by]", prose notes the Arabic says simply "going to my Lord".
+- [arabic] 19.tadabbur: the conclusion "with the letter fa" kept as "the Arabic letter *fa* ('so')".
+- [other] 25.tadabbur: Talut / Jalut given as Saul (Talut) and Goliath (Jalut) to match Saheeh.

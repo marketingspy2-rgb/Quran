@@ -1,0 +1,8 @@
+- [arabic] entries.1.hook / core.1: kutiba "was written" = made obligatory; Saheeh 2:183 "decreed upon you"; literal sense explained in prose.
+- [attribute] entries.1.core.1 / senses.2: "kataba rabbukum 'ala nafsihi al-rahmah" = He made it binding on Himself as a favor (Saheeh 6:54 "decreed upon Himself").
+- [arabic] entries.3.senses.6.d: 99:5 Saheeh "has commanded it" for awha laha "inspired it"; explained.
+- [arabic] entries.4.senses.3.d: 7:26 Saheeh "bestowed" for anzalna "sent down"; explained, since the entry is about sending down.
+- [arabic] entries.4.senses.5.d: 36:39 Saheeh "phases" for manazil "stations"; explained.
+- [aqidah] entries.4.core.1: Qur'an sent down all at once to the lowest heaven on Laylat al-Qadr, then in parts over 23 years; translated as stated, with "this distinction holds mostly".
+- [aqidah] entries.3.core.2: special revelation "came to an end with the death of the Prophet".
+- [other] entries.0.senses.5.t: title holds the 87:6 Saheeh token (the Arabic title quotes the ayah).

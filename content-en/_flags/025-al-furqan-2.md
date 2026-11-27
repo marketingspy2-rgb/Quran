@@ -1,0 +1,13 @@
+- [aqidah] "or we see our Lord" (25:21) and al-Sa'di "who are you ... to ask to see Allah?": translated literally; no comment on seeing Allah in the Hereafter added.
+- [aqidah] al-Sa'di: the disbeliever sees the angels at death, in the grave, then on the Day of Resurrection: translated as is.
+- [other] "Prevented and inaccessible" (25:22): the Arabic gives two views on who says it (angels, per most mufassirun via Ibn Kathir; the criminals, per al-Sa'di). I added one short bracketed sentence explaining that Saheeh's "[the angels]" follows the first view, so the token does not seem to contradict al-Sa'di's view.
+- [attribute] al-Sa'di: sovereignty attributed to His name "the Most Merciful" (al-Rahman), "not the Compeller (al-Jabbar)", and "more merciful to them than they are to themselves and their parents": translated literally.
+- [aqidah] "none is destroyed before Allah except the one who is truly doomed" («ولا يهلك على الله إلا هالك»): rendered so.
+- [hadith] reason for revelation of 25:27 ('Uqbah ibn Abi Mu'ayt), with the Arabic's editorial note about checking the chains: kept, note translated.
+- [arabic] *fulan* ("that one" in Saheeh) = "so-and-so": the Arabic's point about namelessness explained by giving the Arabic word.
+- [arabic] *haba'* "dust", *maqil* "resting place" from *qaylulah* (midday rest), *khadhul* "deserter": transliterated and explained.
+- [arabic] 25:42 "steadfast" is from *sabr* (patience); al-Sa'di's point "patience is praised everywhere except here" and the link to 25:20 "will you have patience?" depend on this; I added a few words saying the Arabic word is *sabr*.
+- [arabic] "The same root" (نفس الجذر) after 25:21 / 25:11: read as "the same root of the problem" (not a linguistic root, the words differ); kept as "The same root."
+- [term] *hawa* "desire" (25:43): "desire", with the Arabic word once.
+- [other] Editorial notes (repetition of "the Most Merciful"; the namelessness reflection) translated as notes.
+- [source] para 219: the Arabic quotes al-Sa'di as «من جعل إلهه معبوده؛ فما هويه فعله» ("who made his god his object of worship"), which reads as a slip for "made his desire his god"; the English renders the evident sense ("made his desire his god, his object of worship"). Check the quotation against Taysir al-Karim al-Rahman. (added in review stories-r5)

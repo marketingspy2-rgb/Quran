@@ -1,0 +1,1013 @@
+{
+ "entries": [
+  {
+   "id": "khawf-khashya",
+   "title": "Khawf (الخوف) and khashyah (الخشية): two words for fear",
+   "hook": "Khawf is fear of the bad thing itself, and khashyah is fear of the one who has the power to bring it down on you.",
+   "body": [
+    "The two words are close, and many people use them to mean the same thing. But Abu Hilal al-'Askari drew a distinction between them: *khawf* (الخوف) is tied to the bad thing itself; you say \"I feared the illness\" and \"I feared the punishment.\" *Khashyah* (الخشية) is tied to the one in charge, who brings the bad thing down, and it only comes with reverence for him.",
+    "That's why the two words came in a single ayah, each in its own place: {{13:21|and fear their Lord and are afraid of the evil of [their] account}}. \"Fear their Lord\" is *yakhshawna*, from *khashyah*; \"are afraid of the evil of [their] account\" is *yakhafuna*, from *khawf*.",
+    "In the Qur'an the root of *khawf* comes {n:خوف} times, and the root of *khashyah* {n:خشي} times."
+   ],
+   "words": [
+    {
+     "w": "الخوف",
+     "root": "خوف",
+     "d": "Of the bad thing itself: punishment, the reckoning, illness.",
+     "clue": "Tied to the bad thing itself, like illness and an evil reckoning",
+     "ref": "13:21"
+    },
+    {
+     "w": "الخشية",
+     "root": "خشي",
+     "d": "Of the one in charge, with reverence for him, and in the Qur'an it mostly comes with Allah.",
+     "clue": "Tied to the one who brings the bad thing down, with reverence for him",
+     "ref": "35:28"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "And khashyah is tied to the one who brings the harm down, and fear of the harm itself is not called khashyah."
+   },
+   "caveat": "This is a linguistic distinction worked out by the scholars of language, and there are places in the Qur'an where the two words come very close in meaning."
+  },
+  {
+   "id": "khawf-wajal-rahba",
+   "title": "Wajal (الوجل) and rahbah (الرهبة): a tremor and a lasting fear",
+   "hook": "Wajal is a sudden tremor that comes over the heart. Rahbah is a fear that lasts and makes you careful.",
+   "body": [
+    "Fear has degrees and names. *Wajal* (الوجل) is the heart being shaken and losing its calm; it comes over you when you hear something mighty. And the Qur'an described the believers as those who, when Allah is mentioned, {{8:2|their hearts become fearful}} (*wajilat qulubuhum*).",
+    "According to al-'Askari, *rahbah* (الرهبة) is fear that is long and lasting. That's why the monk was called a *rahib* (راهب), because he keeps up his fear. And it carries the meaning of being on guard: a fear that makes you take precautions.",
+    "*Wajal* comes in the Qur'an {n:وجل} times, and *rahbah* {n:رهب} times."
+   ],
+   "words": [
+    {
+     "w": "الوجل",
+     "root": "وجل",
+     "d": "The heart shaken when it hears Allah mentioned.",
+     "clue": "A trembling in the heart, the opposite of calm",
+     "ref": "8:2"
+    },
+    {
+     "w": "الرهبة",
+     "root": "رهب",
+     "d": "A lasting fear that comes with caution.",
+     "clue": "A fear that lasts and goes on, and from it comes the word for monk",
+     "ref": "2:40"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That rahbah is the length of fear and its continuing."
+   },
+   "caveat": "A distinction that holds most of the time, and the meanings overlap."
+  },
+  {
+   "id": "hamd-shukr",
+   "title": "Hamd (الحمد) and shukr (الشكر): praise and thanks",
+   "hook": "Shukr is for a blessing that reached you. Hamd is wider: for the blessing, and for the qualities of the one praised himself.",
+   "body": [
+    "You thank (*shukr*) the one who did you a kindness. But you praise (*hamd*) the one who deserves praise even if nothing reached you from him: for his perfection and the beauty of his qualities. So every *shukr* has *hamd* in it, but not every *hamd* is *shukr*.",
+    "From another angle, *shukr* is wider in its tools: *hamd* is with the tongue together with the heart, while *shukr* is with the tongue, the heart and action. {{34:13|Work, O family of David, in gratitude}}.",
+    "That's why the mushaf opens with *al-hamdu lillah*, {{1:2|[All] praise is [due] to Allah}}, not \"thanks be to Allah\": praise of Allah for Himself and for His blessings together."
+   ],
+   "words": [
+    {
+     "w": "الحمد",
+     "root": "حمد",
+     "lem": [
+      "حَمْد"
+     ],
+     "d": "Praise of the one praised, for his qualities and his kindness.",
+     "clue": "Praise given for a blessing and for other things too",
+     "ref": "1:2"
+    },
+    {
+     "w": "الشكر",
+     "root": "شكر",
+     "d": "Acknowledging a blessing and showing it with the heart, the tongue and action.",
+     "clue": "Only given in return for a blessing, and it is also done through action",
+     "ref": "14:7"
+    }
+   ],
+   "caveat": "This distinction is well known among the scholars of language and tafsir, and some of them treat the two words as having one meaning."
+  },
+  {
+   "id": "aam-sana",
+   "title": "'Am (العام) and sanah (السنة): two words for year",
+   "hook": "Noah (Nuh) remained {{29:14|a thousand years minus fifty years}}. Why two different words for \"year\" in one sentence?",
+   "body": [
+    "Al-Raghib mentioned that *sanah* (السنة) is mostly used for a year of hardship and drought, and *'am* (العام) for a year of ease and plenty. The Arabs say *asabathum sanah*, \"a *sanah* struck them,\" meaning a famine.",
+    "And look at Surah Yusuf: {{12:47|You will plant for seven years consecutively}}, with *sinin*, the plural of *sanah*, for the toil, and after that {{12:49|a year in which the people will be given rain}}, with *'am*, for the relief.",
+    "On the basis of this distinction, some commentators said about the verse of Noah: the years he spent calling his people and toiling with them were called *sanah*, and the fifty that were subtracted were called *'am*."
+   ],
+   "words": [
+    {
+     "w": "السنة",
+     "root": "سنو",
+     "lem": [
+      "سَنَة"
+     ],
+     "d": "Mostly comes with toil and hardship.",
+     "clue": "Mostly used for a year of hardship and drought",
+     "ref": "29:14"
+    },
+    {
+     "w": "العام",
+     "root": "عوم",
+     "d": "Mostly comes with ease and good.",
+     "clue": "Mostly used for a year of ease and plenty",
+     "ref": "12:49"
+    }
+   ],
+   "caveat": "This distinction holds most of the time; it isn't a rule. There are places in the Qur'an where both words come for counting, without this meaning."
+  },
+  {
+   "id": "shakk-rayb",
+   "title": "Shakk (الشك) and rayb (الريب): doubt, and uneasy doubt",
+   "hook": "Shakk is wavering between two things. Rayb is doubt with unease and suspicion.",
+   "body": [
+    "*Shakk* (الشك) is when two possibilities weigh the same for you and you don't favor either. A calm state of mind.",
+    "*Rayb* (الريب) is more: doubt with a disturbance in the soul and suspicion. You say *rabani amruhu*, \"his affair gave me *rayb*,\" meaning it made me doubt and worried me. That's why the Qur'an sometimes describes *shakk* as *murib*, \"disquieting\": a doubt that has reached the level of unease.",
+    "And when the Qur'an denied doubt about itself, it said {{2:2|about which there is no doubt}} (*la rayba fih*): nothing in it that unsettles, and nothing in it to be suspected. The root of *shakk* comes {n:شكك} times, and the root of *rayb* {n:ريب} times."
+   ],
+   "words": [
+    {
+     "w": "الشك",
+     "root": "شكك",
+     "d": "Wavering between two equal possibilities.",
+     "clue": "The two possibilities equal, with neither favored",
+     "ref": "11:110"
+    },
+    {
+     "w": "الريب",
+     "root": "ريب",
+     "d": "Doubt with unease in the soul and suspicion.",
+     "clue": "Wavering with unease in the soul and suspicion",
+     "ref": "2:2"
+    }
+   ],
+   "caveat": "A well-known linguistic distinction, and some commentators explain rayb simply as doubt."
+  },
+  {
+   "id": "shuhh-bukhl",
+   "title": "Shuhh (الشح) and bukhl (البخل): greed and stinginess",
+   "hook": "Bukhl is not giving. Shuhh goes deeper: a craving in the soul that makes you not want anyone to take anything.",
+   "body": [
+    "*Bukhl* (البخل) is an act: withholding the right that you owe. *Shuhh* (الشح) is a trait inside the soul: an intense eagerness to withhold good. So *shuhh* is the root, and *bukhl* is its fruit.",
+    "The Qur'an attached *shuhh* to the soul: {{59:9|And whoever is protected from the stinginess of his soul - it is those who will be the successful}}. It didn't say \"whoever is not greedy\"; it said whoever *yuqa* (يوقَ), \"is protected\": meaning *shuhh* is present in souls, and the successful one is the one who is shielded from it.",
+    "*Shuhh* comes {n:شحح} times, and *bukhl* {n:بخل} times."
+   ],
+   "words": [
+    {
+     "w": "الشح",
+     "root": "شحح",
+     "d": "The soul's eagerness to withhold good.",
+     "clue": "An eagerness in the soul to withhold good, and the Qur'an attached it to the soul",
+     "ref": "59:9"
+    },
+    {
+     "w": "البخل",
+     "root": "بخل",
+     "d": "Withholding a right that is owed.",
+     "clue": "Actually withholding a right and holding back from giving",
+     "ref": "3:180"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "Shuhh is eagerness to withhold good."
+   }
+  },
+  {
+   "id": "nur-diya",
+   "title": "Nur (النور) and diya' (الضياء): two words for light",
+   "hook": "The sun is \"diya'\" and the moon is \"nur.\" One ayah drew the line between them.",
+   "body": [
+    "In Surah Yunus: {{10:5|It is He who made the sun a shining light and the moon a derived light}}. The Arabic says the sun is *diya'* (ضياء) and the moon is *nur* (نور). Many commentators said: *diya'* is stronger than *nur*, it has heat in it, and it belongs to what shines by itself. *Nur* is gentler and softer, and it belongs to what shines by something else.",
+    "And this agrees with what we know today: the sun is the source of the light, and the moon reflects it.",
+    ""
+   ],
+   "words": [
+    {
+     "w": "الضياء",
+     "root": "ضوأ",
+     "lem": [
+      "ضِياء"
+     ],
+     "d": "Strong light from the source itself. The description of the sun.",
+     "clue": "The description of the sun in Surah Yunus",
+     "ref": "10:5"
+    },
+    {
+     "w": "النور",
+     "root": "نور",
+     "lem": [
+      "نُور"
+     ],
+     "d": "A gentler light. The description of the moon.",
+     "clue": "The description of the moon in Surah Yunus",
+     "ref": "10:5"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That diya' is those parts of light that pervade the air."
+   },
+   "caveat": "Al-'Askari defined diya' by how it spreads through the air, and the commentators distinguished the two by strength and source."
+  },
+  {
+   "id": "kamal-tamam",
+   "title": "Ikmal (الإكمال) and itmam (الإتمام): perfecting and completing",
+   "hook": "{{5:3|This day I have perfected for you your religion and completed My favor upon you}}. The religion was perfected, and the favor was completed.",
+   "body": [
+    "The two words came in a single ayah of Surah Al-Ma'idah (The Table Spread). The scholars of language said: *tamam* (تمام), completeness, is removing a lack in the thing's basic parts, meaning a part of it was missing and then came. *Kamal* (كمال), perfection, is removing a lack in its qualities after its basic parts are complete, meaning it has reached its best state.",
+    "So the religion was \"perfected\" (*akmaltu*): it reached its best form and needs nothing added. And the favor was \"completed\" (*atmamtu*): nothing of it remains missing.",
+    "It's like {{2:196|Those are ten complete [days]}}, where \"complete\" is *kamilah*: ten days complete in their reward and their quality."
+   ],
+   "words": [
+    {
+     "w": "الإكمال",
+     "root": "كمل",
+     "d": "A thing reaching its best qualities.",
+     "clue": "Came with \"your religion\" in the verse of Al-Ma'idah",
+     "ref": "5:3"
+    },
+    {
+     "w": "الإتمام",
+     "root": "تمم",
+     "d": "Nothing of the thing remaining missing.",
+     "clue": "Came with \"My favor\" in the verse of Al-Ma'idah",
+     "ref": "5:3"
+    }
+   ],
+   "caveat": "A fine linguistic distinction, and many people use the two words with one meaning."
+  },
+  {
+   "id": "afw-safh-ghufran",
+   "title": "'Afw (العفو), safh (الصفح) and maghfirah (المغفرة): pardoning, overlooking, forgiving",
+   "hook": "Three levels in one ayah: you pardon, you overlook, and you forgive.",
+   "body": [
+    "In Surah At-Taghabun (Mutual Disillusion): {{64:14|But if you pardon and overlook and forgive - then indeed, Allah is Forgiving and Merciful}}. Three words in order.",
+    "*Al-'afw* (العفو), \"pardon,\" is letting go of the punishment. Its origin is wiping out: *'afat al-rih al-athar*, \"the wind wiped out the trace.\" *Al-safh* (الصفح), \"overlooking,\" is higher: letting go of the blame and reproach too, as if you turned the side of your face (*safhah*) to him and turned the page (*safhah*). And *al-maghfirah* (المغفرة), \"forgiveness,\" is covering: you cover over the mistake, don't mention it, and don't expose it.",
+    "So you might pardon someone and still keep reproaching him. And you might overlook and not reproach. And the most complete is to cover it over on top of that."
+   ],
+   "words": [
+    {
+     "w": "العفو",
+     "root": "عفو",
+     "d": "Wiping out the sin and letting go of the punishment.",
+     "clue": "Its origin is wiping out, and it means letting go of the punishment",
+     "ref": "64:14"
+    },
+    {
+     "w": "الصفح",
+     "root": "صفح",
+     "d": "Letting go of blame and reproach.",
+     "clue": "Letting go of blame and reproach, as if you turned the page",
+     "ref": "64:14"
+    },
+    {
+     "w": "المغفرة",
+     "root": "غفر",
+     "d": "Covering the sin and not exposing it.",
+     "clue": "Its origin is covering and concealing",
+     "ref": "64:14"
+    }
+   ],
+   "caveat": "This order was mentioned by a number of commentators, and the three words are close in meaning."
+  },
+  {
+   "id": "fil-amal-sun",
+   "title": "Fi'l (الفعل), 'amal (العمل) and sun' (الصنع): doing, working, making",
+   "hook": "Every making is a working, and every working is a doing. The reverse isn't true.",
+   "body": [
+    "*Al-fi'l* (الفعل), \"doing,\" is the most general of the three: anything that comes from you, intended or not, and it can come from a person, an animal or an inanimate thing.",
+    "*Al-'amal* (العمل), \"deed, work,\" is narrower: a doing that is intended and leaves an effect. That's why the Qur'an tied recompense to *'amal*: {{99:7|So whoever does an atom's weight of good}}, where \"does\" is *ya'mal*.",
+    "*Al-sun'* (الصنع), \"making,\" is narrower still: work with mastery and skill. {{27:88|[It is] the work of Allah, who perfected all things}}, where \"the work\" is *sun'*. From it come *san'ah*, a craft, and *sina'ah*, industry.",
+    "*Fi'l* comes {n:فعل} times, *'amal* {n:عمل} times, and *sun'* {n:صنع} times."
+   ],
+   "words": [
+    {
+     "w": "الفعل",
+     "root": "فعل",
+     "d": "Anything that comes from the one who does it.",
+     "clue": "The most general of the three, with or without intention",
+     "ref": "2:24"
+    },
+    {
+     "w": "العمل",
+     "root": "عمل",
+     "d": "An intended doing that has an effect, and recompense depends on it.",
+     "clue": "An intended doing that leaves an effect, and reward and punishment depend on it",
+     "ref": "99:7"
+    },
+    {
+     "w": "الصنع",
+     "root": "صنع",
+     "d": "Work done with mastery.",
+     "clue": "Work done with mastery and skill",
+     "ref": "27:88"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That 'amal is bringing an effect into being in a thing."
+   }
+  },
+  {
+   "id": "sirat-sabil-tariq",
+   "title": "Sirat (الصراط), sabil (السبيل) and tariq (الطريق): three words for path",
+   "hook": "The sirat is one, the subul are many, and a tariq is any track you walk along.",
+   "body": [
+    "*Al-tariq* (الطريق) is the most general of the words: any track that feet beat down (*taraqa*), easy or hard.",
+    "*Al-sabil* (السبيل), according to al-Raghib, is a path that is easy to travel (while al-'Askari makes easiness the quality of the *sirat*), and it often comes for a path in the abstract sense: the way of Allah, the way of the believers. Its plural is *subul* (سُبُل).",
+    "*Al-sirat* (الصراط) is the wide, clear, straight path. And it only ever comes in the Qur'an in the singular. *Sirat* comes {n:صرط} times, *sabil* {n:سبل} times, and *tariq* only {n:طرق/طَرِيق+طَرِيقَة} times."
+   ],
+   "words": [
+    {
+     "w": "الصراط",
+     "root": "صرط",
+     "d": "The wide, straight path, never made plural in the Qur'an.",
+     "clue": "Only ever comes in the Qur'an in the singular",
+     "ref": "1:6"
+    },
+    {
+     "w": "السبيل",
+     "root": "سبل",
+     "d": "A path that is easy to travel, physical or abstract, and it has a plural.",
+     "clue": "Its plural is subul, and it is most often attached to Allah: \"in the ... of Allah\"",
+     "ref": "6:153"
+    },
+    {
+     "w": "الطريق",
+     "root": "طرق",
+     "lem": [
+      "طَرِيق"
+     ],
+     "d": "Any track you walk along.",
+     "clue": "The most general of the three, any track beaten by feet",
+     "ref": "20:77"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That the sirat is the easy path."
+   }
+  },
+  {
+   "id": "ilm-marifa",
+   "title": "'Ilm (العلم) and ma'rifah (المعرفة): knowing and recognizing",
+   "hook": "Joseph (Yusuf) \"recognized\" his brothers. And the Qur'an says {{47:19|So know, [O Muhammad], that there is no deity except Allah}}.",
+   "body": [
+    "According to al-'Askari, *ma'rifah* (المعرفة) is narrower than *'ilm* (العلم): it is knowing a particular thing, distinguished from everything else. You recognize so-and-so's face, you know his house. And it often comes after forgetting or absence: you used to know him, and you recognized him again.",
+    "*'Ilm* is wider: it can be general or detailed, and it need not have been preceded by ignorance.",
+    "That's why Allah is described as *al-'Alim*, \"the All-Knowing,\" and is not described as *'arif*, \"one who recognizes.\" In the Qur'an Allah \"knows\" (*ya'lam*), and people \"recognize\" (*ya'rifun*) particular things: they recognize the Prophet ﷺ as they recognize their own sons, they recognize the favor of Allah."
+   ],
+   "words": [
+    {
+     "w": "العلم",
+     "root": "علم",
+     "d": "Grasping a thing as it really is, in general or in detail.",
+     "clue": "The wider one, and Allah is described by it",
+     "ref": "47:19"
+    },
+    {
+     "w": "المعرفة",
+     "root": "عرف",
+     "lem": [
+      "عَرَفَ"
+     ],
+     "d": "Telling a particular thing apart from others.",
+     "clue": "Picking out a particular thing, and it often comes after an absence",
+     "ref": "12:58"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That ma'rifah is narrower than 'ilm."
+   }
+  },
+  {
+   "id": "hamz-lamz",
+   "title": "Hamz (الهمز) and lamz (اللمز): two kinds of mockery",
+   "hook": "{{104:1|Woe to every scorner and mocker}}. Both mean finding fault with people, but one is behind their back and the other is to their face.",
+   "body": [
+    "The two words are at the start of Surah Al-Humazah (The Traducer): *humazah* (همزة) and *lumazah* (لمزة). The scholars of language and tafsir held several views on the difference between them, and all of them revolve around both being attacks on people and finding fault with them.",
+    "Among the best-known views: *hamz* is behind someone's back, in his absence, and *lamz* is to his face. It was also said: *hamz* is with a signal, the eye or the hand, and *lamz* is with the tongue. And al-'Askari reported that *lamz* is more open than *hamz*.",
+    "The Qur'an forbade *lamz* explicitly in Surah Al-Hujurat (The Rooms): {{49:11|And do not insult one another}}. Literally, \"do not *talmizu* yourselves\": it called the person you find fault with \"yourself.\""
+   ],
+   "words": [
+    {
+     "w": "الهمز",
+     "root": "همز",
+     "d": "Finding fault with people covertly: behind their back or by gestures.",
+     "clue": "The more hidden of the two",
+     "ref": "104:1"
+    },
+    {
+     "w": "اللمز",
+     "root": "لمز",
+     "d": "Finding fault with people more openly: to their face or with the tongue.",
+     "clue": "The more open of the two",
+     "ref": "104:1"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "And lamz is more open than hamz."
+   },
+   "caveat": "The commentators have several views on the difference between them, and this is one of them."
+  },
+  {
+   "id": "khushu-khudu",
+   "title": "Khushu' (الخشوع) and khudu' (الخضوع): two kinds of humility",
+   "hook": "Khushu' is in the heart, the voice and the eyes. Khudu' is in the body.",
+   "body": [
+    "Some scholars of language said: *khudu'* (الخضوع) is mostly used of the body, and *khushu'* (الخشوع) of the heart, the eyes and the voice. So *khushu'* starts from within and shows in the gaze and the tone of the voice. And *khudu'* is the body yielding and softening.",
+    "The Qur'an used *khudu'* in a place that makes the meaning clear: {{33:32|then do not be soft in speech [to men]}}, literally \"do not show *khudu'* in speech,\" a prohibition to the Mothers of the Believers against softening their voices with men. So *khudu'* here is softness and pliancy.",
+    "*Khushu'* comes {n:خشع} times, and *khudu'* only {n:خضع} times."
+   ],
+   "words": [
+    {
+     "w": "الخشوع",
+     "root": "خشع",
+     "d": "Stillness of the heart, showing in the voice and the eyes.",
+     "clue": "Mostly in the heart, the voice and the eyes",
+     "ref": "20:108"
+    },
+    {
+     "w": "الخضوع",
+     "root": "خضع",
+     "d": "Softness and yielding in the body and in speech.",
+     "clue": "Mostly in the body, and in the Qur'an it came about softening one's speech",
+     "ref": "33:32"
+    }
+   ],
+   "caveat": "A distinction that holds most of the time, mentioned by some scholars of language, and al-Raghib himself explained khudu' as khushu'."
+  },
+  {
+   "id": "rafa-rahma",
+   "title": "Ra'fah (الرأفة) and rahmah (الرحمة): tenderness and mercy",
+   "hook": "{{9:128|to the believers is kind and merciful}}. Ra'fah, \"kindness,\" is the tenderest kind of mercy.",
+   "body": [
+    "*Ra'fah* (الرأفة) is the most intense and tender mercy. The scholars of language said: *ra'fah* keeps harm away from you, and *rahmah* (الرحمة) brings good to you. So the one with *ra'fah* doesn't want you to be hurt, and the merciful one gives you what benefits you.",
+    "*Rahmah* may come with something you dislike, for your own good, like bitter medicine. *Ra'fah* comes with no pain.",
+    "That's why, in the prescribed punishment for zina (unlawful sexual intercourse), the Qur'an said {{24:2|and do not be taken by pity for them}}, using *ra'fah*, \"pity,\" not *rahmah*: because carrying out the punishment is itself a mercy to society, and what would stop you from it is excessive tenderness.",
+    "Allah described His Prophet ﷺ with both together at the end of Surah At-Tawbah (The Repentance)."
+   ],
+   "words": [
+    {
+     "w": "الرأفة",
+     "root": "رأف",
+     "d": "The tenderest mercy; it keeps harm away.",
+     "clue": "The more intense and tender, tied to keeping harm away",
+     "ref": "9:128"
+    },
+    {
+     "w": "الرحمة",
+     "root": "رحم",
+     "d": "Bringing good, and it may come with something disliked for a benefit.",
+     "clue": "The more general, tied to bringing good",
+     "ref": "9:128"
+    }
+   ],
+   "caveat": "A linguistic distinction mentioned by a number of scholars."
+  },
+  {
+   "id": "naba-khabar",
+   "title": "Naba' (النبأ) and khabar (الخبر): great news and news",
+   "hook": "Not every khabar is a naba'. A naba' is big news that concerns you.",
+   "body": [
+    "Al-Raghib said: a *naba'* (النبأ) is a report of great benefit, through which knowledge or a strong likelihood is gained. In other words, three conditions: important, useful and reliable.",
+    "*Khabar* (الخبر) is more general: any information passed on, big or small.",
+    "That's why the Qur'an called the Day of Resurrection {{78:2|the great news}} (*al-naba' al-'azim*), and called the stories of the prophets *anba'*. From the same root comes *nabi*, \"prophet\": the one who brings the *naba'* from Allah. And when the hoopoe came with news of Sheba, it said: {{27:22|and I have come to you from Sheba with certain news}}.",
+    "The root of *naba'* comes {n:نبأ} times, and most of its words are *nabi*."
+   ],
+   "words": [
+    {
+     "w": "النبأ",
+     "root": "نبأ",
+     "lem": [
+      "نَبَأ"
+     ],
+     "d": "News of great benefit.",
+     "clue": "News of great importance, and from it comes the word for prophet",
+     "ref": "78:2"
+    },
+    {
+     "w": "الخبر",
+     "root": "خبر",
+     "lem": [
+      "خَبَر"
+     ],
+     "d": "Any information passed on.",
+     "clue": "The more general, any information big or small",
+     "ref": "27:7"
+    }
+   ]
+  },
+  {
+   "id": "lahw-laib",
+   "title": "Lahw (اللهو) and la'ib (اللعب): diversion and play",
+   "hook": "La'ib is something you do with no aim. Lahw is something that distracts you from what matters more.",
+   "body": [
+    "The Qur'an described this world with the two words together more than once: {{57:20|amusement and diversion}} (*la'ib wa lahw*).",
+    "*La'ib* (اللعب) is an act with no sound purpose, like children's play. And *lahw* (اللهو) is anything that distracts you from what concerns you. So *la'ib* describes the act itself, and *lahw* describes its effect on you: *alhaka* means it kept you busy.",
+    "That's why the Qur'an says: {{102:1|Competition in [worldly] increase diverts you}}, and {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. Wealth and children aren't play, but they can become a diversion."
+   ],
+   "words": [
+    {
+     "w": "اللعب",
+     "root": "لعب",
+     "d": "An act with no sound purpose behind it.",
+     "clue": "An act with no sound purpose, like the play of children",
+     "ref": "57:20"
+    },
+    {
+     "w": "اللهو",
+     "root": "لهو",
+     "d": "Anything that distracts you from what matters more.",
+     "clue": "What distracts you from what concerns you",
+     "ref": "57:20"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That there is no lahw that is not la'ib, while there may be la'ib that is not lahw."
+   }
+  },
+  {
+   "id": "hamm-ghamm",
+   "title": "Hamm (الهمّ) and ghamm (الغمّ): worry and distress",
+   "hook": "Hamm is thinking about something ahead. Ghamm is a tightness that covers the heart.",
+   "body": [
+    "According to al-'Askari, *hamm* (الهمّ) is thought: thinking how to remove something bad or bring something you love. You tell your friend *ihtamma bi-hajati*, \"attend to my need.\" So it is the mind being occupied with something ahead of you.",
+    "*Ghamm* (الغمّ) comes from *ghamma al-shay'*, meaning it covered the thing, and from it comes *al-ghamam*: the clouds that cover the sky. So *ghamm* is a tightness that covers the heart and smothers it.",
+    "The two words came in a single ayah about the Battle of Uhud: security and drowsiness came down {{3:154|after distress}} (*min ba'di al-ghamm*), while other people {{3:154|worried about themselves}} (*ahammathum anfusuhum*)."
+   ],
+   "words": [
+    {
+     "w": "الهمّ",
+     "root": "همم",
+     "d": "The mind occupied with a matter you want to handle.",
+     "clue": "Thinking about removing something bad or bringing something loved",
+     "ref": "3:154"
+    },
+    {
+     "w": "الغمّ",
+     "root": "غمم",
+     "lem": [
+      "غَمّ"
+     ],
+     "d": "A tightness that covers the heart.",
+     "clue": "From covering, and from it comes the word for clouds",
+     "ref": "3:154"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That hamm is thinking about removing what is disliked and bringing what is loved."
+   }
+  },
+  {
+   "id": "huzn-bathth",
+   "title": "Huzn (الحزن) and bathth (البث): grief, and grief poured out",
+   "hook": "Jacob (Ya'qub, peace be upon him) said: {{12:86|I only complain of my suffering and my grief to Allah}}. Bathth is grief you couldn't keep in.",
+   "body": [
+    "*Huzn* (الحزن) is the grief you can keep inside your chest. *Bathth* (البث) is the most intense grief: so strong it can't be kept in, so you pour it out, meaning you spread it and speak of it. It comes from *baththa al-shay'*, meaning he spread the thing and scattered it. (In the ayah, Saheeh International renders *bathth* as \"my suffering\" and *huzn* as \"my grief.\")",
+    "Jacob (peace be upon him) put the two together: what he could keep in and what he couldn't. And he complained of all of it to Allah, not to people. And this is the beautiful patience."
+   ],
+   "words": [
+    {
+     "w": "الحزن",
+     "root": "حزن",
+     "d": "Pain of the heart over something past, which can be kept in.",
+     "clue": "Pain in the heart that you can keep inside",
+     "ref": "12:86"
+    },
+    {
+     "w": "البث",
+     "root": "بثث",
+     "d": "The most intense grief, which can't be kept in.",
+     "clue": "Intense grief that spreads out and can't be kept in",
+     "ref": "12:86"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "Bathth conveys that it spreads out and is not kept hidden."
+   }
+  },
+  {
+   "id": "bal-zawj",
+   "title": "Ba'l (البعل) and zawj (الزوج): husband and spouse",
+   "hook": "The Qur'an says \"zawj,\" spouse, for the man and for the woman. And \"ba'l\" only for the man.",
+   "body": [
+    "*Al-zawj* (الزوج) in the Qur'an is for both: the man is a *zawj* and the woman is a *zawj*. {{2:35|dwell, you and your wife, in Paradise}}, where \"your wife\" is *zawjuka*. The word *zawjah*, with the feminine ending, doesn't come in the Qur'an at all. Originally, a *zawj* is anything that has another of its kind with it, so the word carries the meaning of pairing and being equal.",
+    "*Al-ba'l* (البعل) is for the man, and its origin is master and owner. It carries the meaning of looking after the family and being responsible for them. And al-'Askari mentioned that a man isn't called a *ba'l* until the marriage has been consummated.",
+    "*Ba'l* comes {n:بعل} times, one of which is the name of an idol, {{37:125|Do you call upon Ba'l}}, and *zawj* {n:زوج} times."
+   ],
+   "words": [
+    {
+     "w": "الزوج",
+     "root": "زوج",
+     "lem": [
+      "زَوْج"
+     ],
+     "d": "Each one of a married pair, man or woman.",
+     "clue": "Said of both the man and the woman, and it carries the meaning of pairing",
+     "ref": "2:35"
+    },
+    {
+     "w": "البعل",
+     "root": "بعل",
+     "d": "The married man, carrying the meaning of looking after and responsibility.",
+     "clue": "Only for the man, and its origin is \"master\"",
+     "ref": "11:72"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That a man is not a ba'l to a woman until he has consummated the marriage with her."
+   }
+  },
+  {
+   "id": "nas-bashar-insan",
+   "title": "Insan (الإنسان), bashar (البشر) and nas (الناس): three words for human beings",
+   "hook": "\"Bashar\" when the Qur'an talks about your body. And \"insan\" when it talks about your nature.",
+   "body": [
+    "*Al-bashar* (البشر) comes from *al-basharah*: the outer surface of the skin. So the word looks at the outward, physical side. That's why the prophets say {{18:110|I am only a man like you}} (*bashar*): I eat and drink and fall ill like you. And Mary (Maryam) said: {{3:47|when no man has touched me}}.",
+    "*Al-insan* (الإنسان) comes most when the Qur'an talks about the nature of this creature: weak, hasty, ungrateful, in loss, and the one who took on the trust.",
+    "*Al-nas* (الناس) is people as a group. And the most frequent general call in the Qur'an: {{2:21|O mankind}} (*ya ayyuha al-nas*).",
+    "The word *al-nas* comes {n:أنس/ناس} times, *al-insan* {n:أنس/إِنسان} times, and *bashar* {n:بشر/بَشَر} times."
+   ],
+   "words": [
+    {
+     "w": "البشر",
+     "root": "بشر",
+     "lem": [
+      "بَشَر"
+     ],
+     "d": "The outward, physical side.",
+     "clue": "From the word for skin, it looks at the outward, physical side",
+     "ref": "18:110"
+    },
+    {
+     "w": "الإنسان",
+     "root": "أنس",
+     "lem": [
+      "إِنسان"
+     ],
+     "d": "This creature with its nature and its responsibility.",
+     "clue": "Comes with traits of nature: hasty, weak, in loss",
+     "ref": "103:2"
+    },
+    {
+     "w": "الناس",
+     "root": "أنس",
+     "lem": [
+      "ناس"
+     ],
+     "d": "People as a group, the children of Adam.",
+     "clue": "A word for the group, and the most general call in the Qur'an uses it",
+     "ref": "114:1"
+    }
+   ],
+   "caveat": "This is an observation that holds most of the time, from tracing the places, not a rule without exceptions."
+  },
+  {
+   "id": "ghayy-dalal",
+   "title": "Dalal (الضلال) and ghayy (الغَيّ): straying and going astray",
+   "hook": "{{53:2|Your companion [Muhammad] has not strayed, nor has he erred}}. Dalal is a fault in knowledge, and ghayy a fault in intention.",
+   "body": [
+    "At the start of Surah An-Najm (The Star), Allah denied two things of His Prophet ﷺ: *dalla* (ضلّ), \"strayed,\" and *ghawa* (غوى), \"erred.\" The scholars of tafsir said: *dalal* is not knowing the way, meaning a fault in knowledge. And *ghayy* is knowing the way and leaving it for your desires, meaning a fault in intention and will.",
+    "So the one in *dalal* is ignorant and lost. And the one in *ghayy* knows and deviates. And the ayah denied both: the Prophet ﷺ is sound in his knowledge and sound in his intention.",
+    "The opposite of *dalal* is guidance (*huda*), and the opposite of *ghayy* is right course (*rushd*): {{2:256|The right course has become clear from the wrong}}."
+   ],
+   "words": [
+    {
+     "w": "الضلال",
+     "root": "ضلل",
+     "d": "Losing the way because one doesn't know it.",
+     "clue": "A fault in knowing the way, and its opposite is guidance",
+     "ref": "53:2"
+    },
+    {
+     "w": "الغي",
+     "root": "غوي",
+     "d": "Deviating from the way while knowing it.",
+     "clue": "A fault in intention and will, and its opposite is right course",
+     "ref": "53:2"
+    }
+   ],
+   "caveat": "A distinction mentioned by a number of commentators on the verse of An-Najm."
+  },
+  {
+   "id": "ahd-mithaq",
+   "title": "'Ahd (العهد) and mithaq (الميثاق): covenant and binding pledge",
+   "hook": "A mithaq is a covenant tied tight and made firm. From wathaq: the rope you tie with.",
+   "body": [
+    "*'Ahd* (العهد) is committing to something and being charged with it. *Mithaq* (الميثاق) comes from *waththaqa*, meaning to tie tight and make firm. So a *mithaq* is a confirmed covenant, by an oath, by witnesses, or by solemn terms.",
+    "The Qur'an brought them together in the description of the people of understanding: {{13:20|Those who fulfill the covenant of Allah and do not break the contract}}. (\"The covenant\" is *'ahd*, and \"the contract\" is *mithaq*.) Fulfilling goes with the *'ahd*, and breaking goes with the *mithaq*, because breaking is undoing something tied tight.",
+    "And the Qur'an called the marriage contract *mithaqan ghaliza*, a \"solemn covenant.\" *'Ahd* comes {n:عهد} times, and *mithaq* {n:وثق/مِيثاق} times."
+   ],
+   "words": [
+    {
+     "w": "العهد",
+     "root": "عهد",
+     "d": "A commitment and a charge.",
+     "clue": "The commitment itself, and fulfillling came with it",
+     "ref": "13:20"
+    },
+    {
+     "w": "الميثاق",
+     "root": "وثق",
+     "lem": [
+      "مِيثاق"
+     ],
+     "d": "A covenant confirmed and tied tight.",
+     "clue": "A confirmed covenant, from tightening a rope and making it firm",
+     "ref": "13:20"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That the mithaq is the confirming of the 'ahd."
+   }
+  },
+  {
+   "id": "dua-nida",
+   "title": "Du'a' (الدعاء) and nida' (النداء): calling and calling out",
+   "hook": "Zechariah (Zakariyya) {{19:3|called to his Lord a private supplication}}. Nida' means raising the voice, so how can it be hidden?",
+   "body": [
+    "According to al-'Askari, *nida'* (النداء) is raising the voice with words that have meaning. *Du'a'* (الدعاء) is more general: it can be with a raised voice or a lowered one.",
+    "It was also said: *nida'* is for someone far, and *du'a'* for someone near. And the Qur'an put them together in the parable of the disbeliever: like one who shouts at sheep that hear {{2:171|nothing but calls and cries}} (*illa du'a'an wa nida'a*), sounds without understanding.",
+    "As for Zechariah (peace be upon him), he {{19:3|called to his Lord a private supplication}}, literally \"called out (*nada*) to his Lord a hidden calling-out (*nida'an khafiyya*).\" The commentators said: a *nida'* in its fervor and insistence, and hidden in its voice. He combined intensity in asking with the courtesy of keeping it hidden."
+   ],
+   "words": [
+    {
+     "w": "الدعاء",
+     "root": "دعو",
+     "lem": [
+      "دُعاء"
+     ],
+     "d": "Asking, in a loud voice or a low one.",
+     "clue": "The more general, with a raised voice or a lowered one",
+     "ref": "2:171"
+    },
+    {
+     "w": "النداء",
+     "root": "ندي",
+     "lem": [
+      "نِداء"
+     ],
+     "d": "Raising the voice with words that have meaning.",
+     "clue": "Raising the voice, and originally for someone far away",
+     "ref": "2:171"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That nida' is raising the voice with what has meaning."
+   }
+  },
+  {
+   "id": "kadhib-ifk",
+   "title": "Kadhib (الكذب) and ifk (الإفك): a lie, and a monstrous lie",
+   "hook": "Ifk isn't just any lie. It's a lie that turns the truth upside down.",
+   "body": [
+    "*Kadhib* (الكذب) is telling something other than how it really is, small or big.",
+    "*Ifk* (الإفك) at root means turning over and turning away: *afakahu 'an al-shay'* means he turned him away from the thing and turned him around. And *al-mu'tafikat*, \"the overturned,\" are the towns of the people of Lot (Lut) that were turned upside down. So *ifk* is the worst kind of lie: a lie that turns truth into falsehood and the innocent into the accused.",
+    "That's why the Qur'an called the accusation against the Mother of the Believers 'A'ishah (may Allah be pleased with her) *al-ifk*: because it was a complete overturning of the truth. *Ifk* comes {n:أفك} times, and *kadhib* {n:كذب} times."
+   ],
+   "words": [
+    {
+     "w": "الكذب",
+     "root": "كذب",
+     "lem": [
+      "كَذِب"
+     ],
+     "d": "Telling something contrary to reality.",
+     "clue": "The more general, any telling contrary to reality",
+     "ref": "61:7"
+    },
+    {
+     "w": "الإفك",
+     "root": "أفك",
+     "lem": [
+      "إِفْك"
+     ],
+     "d": "The most monstrous lie; it turns the truth over.",
+     "clue": "Its origin is turning over and turning away, and it is the most monstrous",
+     "ref": "24:11"
+    }
+   ]
+  },
+  {
+   "id": "thawab-ajr",
+   "title": "Thawab (الثواب) and ajr (الأجر): reward and wage",
+   "hook": "Ajr is payment for work. And thawab is something that \"comes back\" to you.",
+   "body": [
+    "*Ajr* (الأجر) is what you get in return for work, like a worker's wage. The Qur'an uses it for this world and the Hereafter: the daughter of Shu'ayb said to Moses (Musa) that her father invites him {{28:25|that he may reward you for having watered for us}}, literally \"to pay you the *ajr* of what you watered for us.\"",
+    "*Thawab* (الثواب) comes from *thaba*, meaning to return. So it is the recompense of a deed that comes back to its doer. From it comes *mathabah*: a place people keep returning to, and the Sacred House is {{2:125|a place of return for the people}}.",
+    "The word *ajr* reminds you that Allah was generous and called His giving a \"wage,\" as if you had earned it, when in truth the deed, and the success to do it, all come from Him.",
+    "*Ajr* comes {n:أجر} times, and *thawab* {n:ثوب/ثَواب} times."
+   ],
+   "words": [
+    {
+     "w": "الأجر",
+     "root": "أجر",
+     "d": "Payment in return for work.",
+     "clue": "Payment for work, like a worker's wage",
+     "ref": "28:25"
+    },
+    {
+     "w": "الثواب",
+     "root": "ثوب",
+     "lem": [
+      "ثَواب"
+     ],
+     "d": "The recompense that comes back to the one who did the deed.",
+     "clue": "From returning: a recompense that comes back to its doer",
+     "ref": "3:195"
+    }
+   ]
+  },
+  {
+   "id": "bath-nushur",
+   "title": "Ba'th (البعث) and nushur (النشور): raising and spreading forth",
+   "hook": "Ba'th is bringing them out of the graves. Nushur is their spreading out after that.",
+   "body": [
+    "Both are names for what happens on the Day of Resurrection, and each one looks at a moment.",
+    "*Al-ba'th* (البعث) is stirring and rousing: bringing people out of their graves. {{36:52|Who has raised us up from our sleeping place?}}",
+    "*Al-nushur* (النشور) comes from *nashr*: spreading out and scattering after being folded up. So it is the dead coming to life and spreading over the land of the Gathering, like {{54:7|locusts spreading}}. And the supplication when you wake from sleep: \"Praise be to Allah, who gave us life after He had caused us to die, and to Him is the rising (*al-nushur*).\""
+   ],
+   "words": [
+    {
+     "w": "البعث",
+     "root": "بعث",
+     "d": "Bringing the dead out of the graves.",
+     "clue": "Rousing and bringing out of the place of sleep",
+     "ref": "36:52"
+    },
+    {
+     "w": "النشور",
+     "root": "نشر",
+     "lem": [
+      "نُشُور"
+     ],
+     "d": "Their coming to life and spreading out after the raising.",
+     "clue": "From spreading and scattering after being folded up",
+     "ref": "67:15"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That the ba'th of creation is a name for bringing them out of their graves to the place of standing."
+   }
+  },
+  {
+   "id": "tawba-inaba",
+   "title": "Tawbah (التوبة) and inabah (الإنابة): repenting and turning back",
+   "hook": "Tawbah is turning back from a sin. Inabah is turning back to Allah with your whole heart, again and again.",
+   "body": [
+    "*Tawbah* (التوبة) is turning back from disobedience. *Inabah* (الإنابة) is higher: returning to Allah with the heart and coming toward Him with obedience. Al-'Askari said: *inabah* is returning to obedience, and *munib* is a term of praise, like *mu'min* (believer) and *muttaqi* (righteous).",
+    "It was also said that its origin is *naba yanubu*, meaning to come back time after time. So the *munib* is the one who, every time he drifts away, comes back, until it becomes his habit.",
+    "The Qur'an described the prophets with it: Abraham (Ibrahim) was {{11:75|forbearing, grieving and [frequently] returning [to Allah]}}, and David (Dawud) {{38:24|fell down bowing [in prostration] and turned in repentance [to Allah]}}. (\"[Frequently] returning\" is *munib*, and \"turned in repentance\" is *anaba*.) *Inabah* comes {n:نوب} times."
+   ],
+   "words": [
+    {
+     "w": "التوبة",
+     "root": "توب",
+     "d": "Turning back from sin.",
+     "clue": "Turning back from disobedience",
+     "ref": "66:8"
+    },
+    {
+     "w": "الإنابة",
+     "root": "نوب",
+     "d": "Returning to Allah with obedience and coming toward Him.",
+     "clue": "Returning to obedience, and the word for it is a term of praise",
+     "ref": "39:54"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That inabah is returning to obedience."
+   }
+  },
+  {
+   "id": "tawba-itidhar",
+   "title": "Tawbah (التوبة) and i'tidhar (الاعتذار): repenting and making excuses",
+   "hook": "The one who repents says: I did wrong. The one who makes excuses says: I did wrong, but I had a reason.",
+   "body": [
+    "Al-'Askari distinguished between them in one sentence: the one who repents admits his sin and confesses that he has no excuse. And the one who makes excuses says he had an excuse for what he did.",
+    "So *tawbah* is a full confession without justification. And *i'tidhar* (الاعتذار) might be sincere, and might be evasion.",
+    "In the Qur'an, most of the places with *ya'tadhirun*, \"they make excuses,\" came about the hypocrites who stayed behind from the expedition and came with excuses: {{9:94|They will make excuses to you when you have returned to them. Say, \"Make no excuse}}. And on the Day of Resurrection: {{66:7|make no excuses that Day}}."
+   ],
+   "words": [
+    {
+     "w": "التوبة",
+     "root": "توب",
+     "d": "Admitting the sin without justifying it, and turning back.",
+     "clue": "Admitting the sin without claiming an excuse",
+     "ref": "4:17"
+    },
+    {
+     "w": "الاعتذار",
+     "root": "عذر",
+     "d": "Giving a reason that justifies the act.",
+     "clue": "The one who does it says he had an excuse for what he did",
+     "ref": "9:94"
+    }
+   ],
+   "quote": {
+    "src": "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)",
+    "text": "That the one who repents admits the sin he is repenting from and confesses that he has no excuse for it."
+   }
+  },
+  {
+   "id": "matar-ghayth",
+   "title": "Matar (المطر) and ghayth (الغيث): two words for rain",
+   "hook": "Most \"matar\" in the Qur'an is punishment. And \"ghayth\" is always mercy.",
+   "body": [
+    "*Ghayth* (الغيث) comes from *ghawth*: rescue. So it is the rain that comes after need and rescues people. {{42:28|And it is He who sends down the rain after they had despaired}}. (Saheeh International renders *al-ghayth* here simply as \"the rain.\")",
+    "As for the word *matar* (المطر) and *amtarna*, \"We rained,\" if you trace them through the Qur'an you'll find most of them are about punishment: stones were rained on the people of Lot (Lut), {{26:173|and evil was the rain of those who were warned}}.",
+    "And the well-known exception is in Surah An-Nisa' (The Women): {{4:102|if you are troubled by rain}}, literally \"if there is harm to you from *matar*.\" Here it is ordinary rain, and even so it came in the context of harm and hardship.",
+    "When the Qur'an talks about beneficial rain, it usually uses: *ghayth*, or water, or mercy. *Matar* comes {n:مطر} times, and *ghayth* {n:غيث} times."
+   ],
+   "words": [
+    {
+     "w": "المطر",
+     "root": "مطر",
+     "d": "In the Qur'an, mostly for punishment or harm.",
+     "clue": "Most of its places in the Qur'an are punishment",
+     "ref": "26:173"
+    },
+    {
+     "w": "الغيث",
+     "root": "غيث",
+     "d": "The rain that rescues people after need.",
+     "clue": "From rescue, it comes after despair",
+     "ref": "42:28"
+    }
+   ],
+   "caveat": "An observation from tracing the places, not a difference in the root of the language. The Arabs also use matar for good rain."
+  },
+  {
+   "id": "qasam-half",
+   "title": "Qasam (القسم) and half (الحلف): two words for an oath",
+   "hook": "Allah \"yuqsim,\" swears, in the Qur'an. And the hypocrites \"yahlifun.\"",
+   "body": [
+    "Both words mean an oath. But if you trace the places, you'll notice something: *half* (الحلف) in the Qur'an mostly comes with the hypocrites and their false oaths: {{9:74|They swear by Allah that they did not say}}, {{9:96|They swear to you so that you might be satisfied with them}}. And with breaking oaths: {{5:89|That is the expiation for oaths when you have sworn}}.",
+    "And *qasam* (القسم) comes for great and truthful oaths, including Allah's oath: {{56:75-76|Then I swear by the setting of the stars And indeed, it is an oath - if you could know - [most] great}}.",
+    "*Half* comes {n:حلف} times, and *qasam* in the sense of an oath comes more often."
+   ],
+   "words": [
+    {
+     "w": "القسم",
+     "root": "قسم",
+     "d": "An oath, and Allah's oaths in the Qur'an came with it.",
+     "clue": "Allah's oaths by His creations came with it",
+     "ref": "56:76"
+    },
+    {
+     "w": "الحلف",
+     "root": "حلف",
+     "d": "An oath, mostly with the hypocrites in the Qur'an.",
+     "clue": "Most of its places are with the hypocrites and their oaths",
+     "ref": "9:56"
+    }
+   ],
+   "caveat": "An observation that holds most of the time, from tracing the places, and qasam also came in places on the lips of people who were not truthful."
+  },
+  {
+   "id": "jasad-jism",
+   "title": "Jism (الجسم) and jasad (الجسد): body and bodily frame",
+   "hook": "Allah increased Saul (Talut) abundantly in \"jism,\" stature. And the Samiri's calf was a \"jasad,\" a body.",
+   "body": [
+    "*Al-jism* (الجسم) is the living body with its height and breadth. It came in the Qur'an twice: about Saul, whom Allah {{2:247|increased him abundantly in knowledge and stature}}, and about the hypocrites, {{63:4|their forms please you}} (*ajsamuhum*).",
+    "*Al-jasad* (الجسد) comes {n:جسد} times, and notice the places: the calf of the Children of Israel, {{7:148|a calf - an image having a lowing sound}} (literally \"a calf, a *jasad*, that lowed\"), meaning a statue with no soul in it. And the prophets: {{21:8|And We did not make the prophets forms not eating food}} (\"forms\" here is *jasad*). So *jasad* comes for the body when you look at it without the soul and life, or just as a frame.",
+    "That's why some scholars of language said: *jasad* is only said of what neither eats nor drinks, or of the body after the soul has left it."
+   ],
+   "words": [
+    {
+     "w": "الجسم",
+     "root": "جسم",
+     "d": "The living body with its size and strength.",
+     "clue": "Came with Saul: abundance in knowledge and ...",
+     "ref": "2:247"
+    },
+    {
+     "w": "الجسد",
+     "root": "جسد",
+     "d": "The body as a frame, without regard to the soul.",
+     "clue": "The description of the Samiri's calf, which had no soul in it",
+     "ref": "21:8"
+    }
+   ],
+   "caveat": "An observation from tracing the few places these two words occur, and the scholars of language differ on it."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+- [attribute] "If the trees were pens" (31:27): "the words of Allah", al-Sa'di's "the speech of Allah the Exalted ... inconceivable that it could run out" and the editorial note on the attribute of speech (the way of the Salaf) translated literally.
+- [aqidah] "The five": the five keys of the unseen, Ibn Kathir's answer on knowing the baby's sex and the rain ("the angels charged with that ... and whomever Allah wills of His creation") translated as is; the editorial note asking for a specialist kept.
+- [hadith] Buraydah's hadith "Five things that no one knows except Allah" (Ahmad; Ibn Kathir: chain sahih), the supplication "I cannot count Your praise" (Muslim), 'A'ishah's saying "Whoever tells you that he knows what will happen tomorrow has lied" (via Ibn Kathir).
+- [term] *ihsan* (31:22, "a doer of good") explained via al-Sa'di's "worship Allah as though you see Him"; *tawhid* glossed once; *al-'urwah al-wuthqa* kept as Saheeh "the most trustworthy handhold".
+- [arabic] *sabbar shakur* / *khattar kafur* contrast transliterated so the pairing survives; *asbagha* explained as covering like a wide garment (Saheeh: "amply bestowed").
+- [other] "the last juz'" (الجزء اللي فات) rendered juz' (one of the thirty parts) as earlier files do. Unmarked ayah quotes made into tokens: 31:2, 31:4, 31:12, 31:33, 31:34 (several pieces), 34:19, 30:60.

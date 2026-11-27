@@ -1,0 +1,19 @@
+- [ruling] items.158.body: obedience to those in authority is translated as the source states it (the source carries its own caution); no extra ruling added.
+- [other] items.158.body, items.162.body: phrases that match Qur'an wording but are used as paraphrase or hypothetical ("Obey Allah and the Messenger", "from the favor of Allah") are kept as plain quotes, not tokens.
+- [hadith] items.164.body: the differing reports on the cause of revelation are kept as the source gives them, with no grading added.
+- [attribute] items.168.body: 4:108 "with them [in His knowledge]" is kept as Saheeh has it; no further interpretation.
+- [arabic] items.161.body: *rafiq* is singular in the Arabic; Saheeh has "companions". Explained in prose.
+- [arabic] items.168.body: *yastakhfun* (Saheeh "conceal") explained as trying to hide.
+- [arabic] items.174.body: *bashshir* literally "give good news", used for punishment as irony; Saheeh's wording noted in prose.
+- [arabic] items.177.body: the accusative *al-muqimin* among nominatives in 4:162 is explained with transliteration, since English cannot show case endings; Saheeh's bracket is noted.
+- [arabic] items.181.body: Saheeh's "lest" hides the implied "so that ... not"; explained in prose.
+- [aqidah] items.178.body: "Allah spoke to Moses directly" is translated literally, affirming real speech, with no interpretation.
+- [arabic] items.188.body: *muluk* means "kings"; Saheeh has "possessors". Explained in prose.
+- [other] items.194.body: al-Asma'i's mistaken recitation ("and Allah is Forgiving and Merciful") is kept plain on purpose, since it is not the ayah's text.
+- [ruling] items.194.body: cutting off the hand (5:38) is translated as the source states it.
+- [arabic] items.198.body: *muhaymin* (Saheeh "criterion") explained as watcher and guardian over earlier scriptures.
+- [arabic] items.201.body: *balligh* (Saheeh "announce") explained as "convey fully".
+- [aqidah] items.203.body, items.215.body: the trinity and "son of Allah" claims are translated as quoted statements of others, with the Qur'an's rebuttal as given.
+- [attribute] items.203.body: Allah being "with them" is rendered as "by His knowledge", following the source.
+- [term] items.209.body: taqwa and ihsan are given in italics with a short gloss.
+- [ruling] items.211.body: enjoining good and forbidding evil is translated as stated, no ruling added.

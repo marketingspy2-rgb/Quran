@@ -1,0 +1,6 @@
+- [hadith] paragraph 4 ("It's reported that when one of the Companions"): the report from al-Tabarani about Companions reciting Al-'Asr before parting; the Arabic itself says its grading needs confirming, kept that note.
+- [ruling] paragraph 12 ("It is not permissible for a servant to swear by anything except Allah"): ruling quoted from al-Muyassar, translated literally; al-Muyassar glossed as "a concise modern tafsir", as the brief now says (changed from "a simplified tafsir" in review stories-r13).
+- [aqidah] paragraph 21 ("the divine decree, its good and its bad"): the six pillars of faith from the hadith of Jibril, rendered "divine decree" for القدر; the Arabic only says "when he asked the Prophet", I made the asker explicit as Jibril.
+- [arabic] paragraph 13 (al-'asr and 'asir, juice): the link rests on the shared Arabic root ع ص ر (pressing); explained as "from the verb for squeezing something".
+- [arabic] paragraphs 15 to 16 (al-insan, la-fi khusr): the "every in place of the" test and the "in" of containment do not map cleanly onto Saheeh's "mankind is in loss"; explained with transliteration.
+- [term] paragraph 23 ("advised each other"): تواصوا rendered "urge one another" in prose to match Saheeh's "advised each other".

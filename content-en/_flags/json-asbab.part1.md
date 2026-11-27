@@ -1,0 +1,25 @@
+- [hadith] 0.body: grading terms glossed: "sahih (authentic)", "da'if (weak)"; 6.body "another view that is also authentic" (قول ثاني صحيح).
+- [ruling] 1.body / 1.h.1.q: سنّ الطواف بينهما rendered "established walking between them as a practice (sunnah), so no one may leave it out"; ruling on sa'y between al-Safa and al-Marwah, check wording of "sunnah" vs obligation.
+- [other] 1.h.0.q: مناة الطاغية rendered "Manat, the false deity (al-taghiyah)".
+- [ruling] 2.scene / 2.body: man who kissed a woman not lawful to him; Ibn 'Ashur takes "misdeeds" in 11:114 as minor sins (reconciled with avoiding major sins). Rendered faithfully.
+- [arabic] 2.body: 11:114 "at the approach of the night" (Saheeh) vs the Arabic gloss of zulafan min al-layl as "hours of the night close to one another"; explained in prose.
+- [ruling] 3.body: obedience to "those in authority" (rulers and scholars per Ibn Kathir) and "obedience is only in what is right" (الطاعة في المعروف); the commander ordering them into the fire. Rendered faithfully.
+- [aqidah] 3.body: "we ran to the Prophet to escape the Fire" (فررنا إلى النبي من النار) kept literally.
+- [hadith] 5.scene / 5.h.0.q: the woman's words شيطانك rendered literally "your devil"; 5.body (the app's paraphrase) rendered "that companion of yours who comes to you", as the Arabic softens it.
+- [attribute] 5.body / 5.src.1.q: "his Lord has bid him farewell" / "his Lord hates him" (mockery quoted from the polytheists); 93:3 denial explained as "He has not parted from you, and He does not hate you"; al-Sa'di: "He is with him, taking care of him and loving him".
+- [hadith] 5.body: Ibn 'Ashur says the differing narrations show the reason was unclear to the narrators; kept.
+- [attribute] 9.body / 9.h.0.q: the men's question whether Allah hears quiet speech; rendered literally ("He hears if we speak aloud..."), no interpretation added.
+- [aqidah] 8.body / 8.src: 39:53 "Allah forgives all sins" for whoever repents; al-Shawkani "the most hope-giving ayah"; Ibn Kathir "invitation to all sinners, disbelievers and others". Rendered faithfully.
+- [other] 7.scene / 7.body / 7.h.0.q: Abu Jahl's words are identical to 8:32, so they are given as a 8:32 token (also the partial in 7.src.0.q).
+- [other] 18.body: Ibn Ubayy's words given as tokens of 63:7 and 63:8 (the Arabic says the surah quotes them letter for letter); "the leader of the hypocrites in Madinah" added as an explanatory gloss.
+- [other] 11.body / 12 / 13.src.0.q / 14: mentions of the Jews (objecting to the qiblah change, the land dispute, concealing knowledge, "the Jewish man and the hypocrite"); rendered as in the Arabic, no softening.
+- [other] 13.body: the Ansari's accusation ("is it because he's your aunt's son?") and the Prophet's face changing; Ibn 'Ashur's defense of the Ansari kept.
+- [hadith] 13.h.1.q / 13.body: al-Zubayr's "I don't reckon" (ما أحسب) kept as his own guess; Ibn 'Ashur prefers the majority view (the hypocrite who went to the soothsayer).
+- [other] 15.body: Companions leaving the Friday sermon for the caravan; Ibn 'Ashur's note on hunger at the time kept ("doesn't justify going out").
+- [hadith] 19.body / 19.src: Anas's "it reached us" (بلغنا) and Ibn 'Ashur's doubt about this reason; Qatadah and al-Suddi's alternative (Aws/Khazraj husband and wife). Kept.
+- [other] 20.*: the slander (ifk) against 'A'ishah; rendered as "the lie" / "false talk" / "slander", no details added.
+- [attribute] 21.body: عجب الله من فعلهما rendered literally "Allah had wondered at what the two of them did", without interpretation.
+- [arabic] 21.body: Saheeh "even though" for 59:9 vs Ibn 'Ashur's point on *law* ("even if"); explained in prose.
+- [ruling] 22.*: 'adl (a guardian preventing a divorced woman from remarrying her former husband); rendered faithfully.
+- [ruling] 23.*: orphan girls, guardians marrying them, the bridal gift (mahr); 4:3 rendered with Saheeh tokens.
+- [term] 6.h.1.k: كتاب التوحيد rendered "Book of Tawhid (the Oneness of Allah)".

@@ -1,0 +1,10 @@
+- [hadith] Abu Dharr: "Its stopping point is beneath the Throne" (36:38), with the Arabic's line "part of the unseen that we believe in as it came, without straining to picture how it is": translated faithfully, editorial note kept.
+- [attribute] 36:38 *al-'Aziz*, *al-'Alim* ("the Exalted in Might, the Knowing"): al-Sa'di's explanations translated literally.
+- [aqidah] 36:47 al-Sa'di on Allah's will not being an excuse for the sinner ("by their own choice, not by compulsion"): translated faithfully.
+- [arabic] 36:41 *dhurriyyatahum*: al-Sa'di's whole discussion depends on its literal meaning "their descendants", but Saheeh renders "their forefathers" (the majority view). Token kept; one sentence explains the literal meaning. The Arabic's editorial note (al-Sa'di's view about sailing ships, engine ships and airplanes vs. the well-known view) kept.
+- [arabic] 36:37 *naslakhu* ("We strip off", like skin): explained in prose; Saheeh "We remove".
+- [arabic] 36:23 / 36:43: same root *yunqadhun*; Saheeh "save me" / "be saved"; one sentence says it is the same word.
+- [arabic] 36:29 / 36:49: same phrase *sayhatan wahidah*; Saheeh "one shout" / "one blast"; one clause says so.
+- [term] *barzakh* glossed ("the life between death and the Resurrection").
+- [other] the Arabic's own aside "this is my own reflection, not from the scholars" (36:9 / 36:45 parallel) kept.
+- [other] tokens added for quotes without tashkeel: 46:33 (inside al-Sa'di's words), 37:180, 37:140, 36:9, 36:22, 36:23, 36:29, 36:32, 36:52.

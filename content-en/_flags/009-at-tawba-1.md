@@ -1,0 +1,7 @@
+- [ruling] 9:5 "then kill the polytheists wherever you find them..." (Saheeh token unchanged): the Arabic's contextual reading (about those who broke treaties and fought, after the grace period; 9:4 excepts those who kept faith, 9:6 protects the one who seeks safety) and its editorial note on context and conditions translated faithfully. High-sensitivity passage: please review.
+- [ruling] 9:1-4 the declaration of disassociation: grace period of four months for open-ended treaties or those under four months, fixed-term treaties completed if kept (al-Sa'di, Ibn Kathir). Translated as is.
+- [ruling] 9:12-15 fighting those who broke their oaths; al-Sa'di's example of Quraysh helping Banu Bakr against Khuza'ah as the cause of the conquest of Makkah. Translated as is.
+- [hadith] 'Uthman's report on the missing basmalah (al-Tirmidhi and others, "some criticism of its chain") and the view attributed to 'Ali: editorial notes kept.
+- [term] 9:4 *taqwa* rendered "*taqwa* (God-consciousness)"; *walijah* "intimates" glossed "an inner circle" as the Arabic does.
+- [other] 9:3 Arabic *min al-mushrikin*, Saheeh "from the disbelievers": token unchanged, no comment in the Arabic.
+- [other] Unmarked ayahs made tokens: the basmalah (1:1) and all «» prose quotes of 9:1-16; the bold list items with «» quotes became tokens without bold.

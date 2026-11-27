@@ -1,0 +1,20 @@
+- [attribute] items.536.body: oath "by your Lord" attached to the Prophet ﷺ as an honoring of him; rendered literally.
+- [attribute] items.547.body/src: iltifat to the "We" of majesty in 20:53 and 27:60; Saheeh "produced" / "causing to grow" hide the "We", explained in prose (fa-akhrajna, fa-anbatna).
+- [attribute] items.586.body: al-Latif and al-Khabir glossed after Abu al-Su'ud ("whose kindness, or whose knowledge, reaches everything"); rendered as in the Arabic.
+- [attribute] items.587.body/src: Ra'uf / Rahim distinguished (warding off harm vs bringing benefit); Saheeh "Kind and Merciful" kept.
+- [aqidah] items.560.body/src: illa = ghayr in 21:22 (the proof of tawhid from the order of the universe); rendered faithfully with the "two captains" example.
+- [aqidah] items.573.body/src.0.q: Ibn 'Ashur, "the Messenger became one with mercy" (ittahada bil-rahmah); rendered literally ("became one with mercy and was wholly contained in it"), may need the reviewer's eye.
+- [aqidah] items.551.body, items.553.body, items.572.body: matters of the unseen ("Allah knows best") kept as in the Arabic.
+- [ruling] items.567.body/src.1.q: 21:79 as a basis for differing in ijtihad and excusing the mistaken mujtahid; rendered faithfully, ijtihad glossed.
+- [ruling] items.585.body/src: retaliation limited to the like (22:60); rendered faithfully.
+- [ruling] items.554.body: the man as guardian of his family and the toil of earning a living falling on him (al-Razi, Abu al-Su'ud); rendered faithfully.
+- [other] items.566.body/src.1.q: the reading li-hukmihima reported from Ibn 'Abbas, "not the reading in our mushaf (Hafs)"; rendered as in the Arabic.
+- [hadith] items.576.body/src.0.q, items.582.body/src.0.q: occasions of revelation (the man who judged Islam by his gains; smearing the Ka'bah with blood) reported by the commentators, no grading in the Arabic, none added.
+- [arabic] items.553.body: the same word 'iwaj in 20:107 and 20:108 is rendered by Saheeh "depression" and "deviation"; explained.
+- [arabic] items.566.body: dual yahkumani vs plural li-hukmihim; English "their" cannot show it, explained.
+- [arabic] items.554.body: dual yukhrijannakuma vs singular fa-tashqa; English "you" cannot show it, explained.
+- [arabic] items.575.body: 24:31 Saheeh "children" hides the singular al-tifl; explained.
+- [arabic] items.578.body: Saheeh adds "and" between "bow and prostrate", hiding the missing waw that al-Biqa'i comments on; explained.
+- [arabic] items.548.body: verse-ending sound (tas'a, Musa, al-a'la, ata) and rabb = "one who brings up"; explained.
+- [arabic] items.551.body: zurqan, Saheeh "blue-eyed" is one of the four views reported; explained.
+- [term] taqwa glossed in items.581 ("mindful fear of Allah"); Jahiliyyah glossed in items.582.

@@ -58,7 +58,7 @@ export function checkWave4(id, e, q, all, err) {
   }
   if (id === 'akhlaq' && e.scene) x.scene = piece(e.scene, 'scene');
   if (id === 'sira' && typeof e.yr !== 'number') err(`${e.id}: an event needs yr`);
-  for (const t of [...(e.athar || []), ...(e.do || []), e.mean || '', e.tip || '', e.role || '', e.when || '']) if (/[A-Za-z]/.test(t)) err(`${e.id}: Latin letters in reader text`);
+  for (const t of [...(e.athar || []), ...(e.do || []), e.mean || '', e.tip || '', e.role || '', e.when || '']) if (process.env.QISAS_LANG !== 'en' && /[A-Za-z]/.test(t)) err(`${e.id}: Latin letters in reader text`);
   return x;
 }
 

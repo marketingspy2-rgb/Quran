@@ -1,0 +1,9 @@
+- [arabic] 0.tadabbur: «ولا تلمزوا أنفسكم»: Saheeh "do not insult one another" kept; prose gives the literal "do not find fault with yourselves" because the point rests on "yourselves".
+- [term] 2.tadabbur, 18.tadabbur: التقوى rendered "taqwa (mindfulness of Allah)".
+- [ruling] 0.tadabbur: a nickname with no insult in it is not covered by the prohibition (al-Sa'di), translated as is.
+- [ruling] 15.tadabbur: pardon is not commanded when the wrongdoer is not fit for it and the good is in punishing him (al-Sa'di), literal.
+- [ruling] 20.tadabbur: every customary greeting with nothing objectionable falls under the ayah; starting the salam encouraged; not replying or replying with less forbidden by implication, literal.
+- [hadith] 13.tadabbur: the story of Abu Bakr and Mistah and his words "yes, by Allah, I would love Allah to forgive me", given as al-Sa'di's report of the reason for revelation; the incident of al-ifk glossed in a few words ("the false accusation against 'A'ishah").
+- [other] 21.tadabbur: the Ansari who fed his guest and his family slept hungry, given as al-Sa'di mentions it (no name added).
+- [other] 16.tadabbur: "the riyal" kept as the example currency.
+- [arabic] 7.tadabbur: العفو / العرف kept as Saheeh "what is given freely / what is good" with transliteration and the tafsir's meaning.

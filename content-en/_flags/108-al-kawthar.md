@@ -1,0 +1,10 @@
+- [attribute] paragraph 9 (*inna*, "We"): the plural of majesty explained as "a style of majesty in Arabic, not a number, like the way a king says 'we' about himself"; al-Biqa'i's «بما لنا من العظمة» "by the majesty that is Ours". The king comparison is in the Arabic; reviewer may wish to check it against the rule of not likening Allah to creation.
+- [hadith] paragraph 6 (Anas): «أغفى إغفاءة» "dozed off for a moment", «رفع رأسه مبتسما» "raised his head, smiling", «أنزلت علي آنفا سورة» "A surah has just now been sent down to me".
+- [hadith] paragraph 11 (Sahih Muslim 400): «فإنه نهر وعدنيه ربي عز وجل، عليه خير كثير، هو حوض ترد عليه أمتي يوم القيامة، آنيته عدد النجوم» rendered in full.
+- [hadith] paragraph 3 (al-'As ibn Wa'il, "Leave him, for he is a man who is *abtar*"): marked "it is narrated" in the Arabic; kept.
+- [aqidah] paragraph 12 (those who come to the pool are "the believers of the nation of the Prophet ﷺ"): translated as is.
+- [ruling] paragraph 17 (*nahr* originally for camels; sixty-three camels in the Farewell Hajj; Eid prayer then *udhiyah*): translated as is.
+- [arabic] paragraph 21 (*shani'aka*): Saheeh renders it "your enemy" while the Arabic explains it as "the one who hates you"; both kept.
+- [arabic] paragraph 7 ("Only ten words"): true of the Arabic, so I wrote "ten words in Arabic".
+- [arabic] paragraph 4 and 23 (*abtar*): kept transliterated, explained as "cut off", matching Saheeh "the one cut off".
+- [other] paragraph 2: «لكم دينكم ولي دين» without tashkeel rendered with the Saheeh token 109:6.

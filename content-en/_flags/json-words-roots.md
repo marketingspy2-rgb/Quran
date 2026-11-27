@@ -1,0 +1,3 @@
+- [attribute] entries.0.core.2: "Allah's mercy is as befits Him, glory be to Him" (rahmah tilqu bihi subhanahu), rendered literally; contrast with a creature's softening of heart kept as in the Arabic.
+- [term] groups.4.d: taqwa glossed once as "being mindful of Allah".
+- [other] all files of this batch: transliterations are italic *...* only in core/senses.d/note; titles, shorts, hooks, sense titles are plain text (the app inserts these fields as raw HTML), Arabic shown in brackets there without asterisks.

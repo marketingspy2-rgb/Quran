@@ -1,0 +1,21 @@
+- [other] all N.r units: verse ref + Arabic ayah text copied exactly unchanged, as required (the checker accepts exact copies of .r units).
+- [other] 22.note, 42.note, 48.when, 54.note, 73.when, 81.when, 84.note, 9.when, 11.note, 12.note, 80.note: ayah phrases quoted inside when/note (no «» in the source; found by n-gram locate) made into Saheeh tokens: 60:5, 10:85, 7:143, 2:250, 23:96, 3:146, 5:83, 23:33, 26:88-89, 37:101, 3:26. 84.note "فاكتبنا مع الشاهدين" is in both 3:53 and 5:83; token put at 5:83 (the card's own ayah).
+- [other] 28.note, 32.note, 48.note: the Arabic contains what look like editorial instructions to the writer ("التزم بنص الآية هنا", "التزم بعبارة القرآن في وصف حاله", "نلتزم هنا بعبارة الآية"); translated faithfully ("Stay with the wording of the ayah here", "Here we keep to the wording of the ayah"). The reviewer may want them removed from the app text.
+- [aqidah] 47.note: "the scholars of tafsir from Ahl al-Sunnah take the ayah as proof that seeing Allah is possible in the Hereafter" rendered literally.
+- [aqidah] 48.note: Moses' repentance "for asking something he hadn't been given permission for in this world, not for a sin": rendered literally.
+- [aqidah] 31.note: harm attributed to Satan "out of good manners ... even though everything happens by Allah's decree": rendered literally.
+- [aqidah] 80.note: "In Your hand is [all] good" and not mentioning evil out of good manners with Allah; His "hand" kept literal via the Saheeh token.
+- [hadith] 56.note: hadith in the two Sahihs where the Prophet mentions Solomon's supplication: only alluded to, rendered as is.
+- [hadith] 63.note: "Satan touches every child when it is born except Mary and her son" (the two Sahihs): paraphrase kept as in Arabic.
+- [hadith] 67.note: Sahih Muslim, the Prophet recited 5:118, raised his hands for his Ummah and wept: rendered as given.
+- [hadith] 77.note: Sahih Muslim, opening the night prayer with a supplication containing 39:46: rendered as given.
+- [hadith] 79.note: Sahih Muslim, Allah said "I have done so" after each prayer of 2:286: rendered as given.
+- [hadith] 82.note: Sahih al-Bukhari from Ibn 'Abbas that Abraham said "hasbuna Allah..." when thrown into the fire: rendered as given.
+- [source] 15.note: "And who can feel safe from trial after Abraham?" attributed loosely to "the Salaf" (السلف) with no named source; translated as a quote.
+- [arabic] 16.when/16.note: the point is بلدا (indefinite) vs البلد (definite); rendered with transliteration *baladan* / *al-balad* and "a city" / "the city".
+- [arabic] 45.note: the point that عندك ("near You") comes before بيتا ("a house"); rendered with *'indaka* (عندك) and "chose the Neighbor before the home" for اختارت الجار قبل الدار.
+- [arabic] 43.note: the answer "in the dual form" (10:89 قد أجيبت دعوتكما); Saheeh's "Your supplication" hides the dual, so explained in prose without a quote.
+- [arabic] 2.note, 25.note: فتح / افتح explained as "judge / decide" with the literal "opening" added, since Saheeh uses "judge" (26:118) and "decide" (7:89).
+- [term] 85.note "ghill" rendered "resentment" (Saheeh 59:10); 64.note تقيا rendered "God-fearing"; 20.note توفيق rendered "a gift of success from Allah".
+- [term] 70.when: إن شاء الله rendered "in sha' Allah (if Allah wills)", paraphrasing 18:23-24 (no token, the Arabic paraphrases).
+- [other] 1.note vs 9.r: the "messenger who came after" Noah (23:39) said the same words; 9.note says the scholars differ whether he is Hud or Salih: kept as is.

@@ -1,0 +1,9 @@
+- [ruling] "As they brought me up" section: the Arabic's bracketed note that asking forgiveness for parents who died outside Islam is not permitted, with 9:113 quoted (unmarked in the prep, made a token): translated faithfully.
+- [ruling] "And do not kill the soul": retribution (*qisas*) and al-Sa'di's three forms of "exceeding limits"; the Arabic's editorial note (a matter for courts and legitimate authorities) kept in brackets.
+- [ruling] 17:32 "do not approach": al-Sa'di's "prohibition of everything that leads up to it"; the Arabic's examples (the look, the talk, being alone together, pictures) translated as is.
+- [aqidah] 17:40: al-Sa'di "attributed to Him a child, which implies that He is in need"; translated literally.
+- [aqidah] 17:44: al-Sa'di "by the tongue of its state and by the tongue of speech" (*bi-lisan al-hal wa lisan al-maqal*); rendered literally with a short gloss.
+- [arabic] 17:22 / 17:29 *fa-taq'uda* ("so you would sit"): Saheeh renders "become" in both, which hides the Arabic's point "the sitting is back"; explained with the "Saheeh International renders as" pattern.
+- [arabic] "But speak to them a noble word": the Gulf terms of endearment (*Yumma*, *Yubba*, "al-ghaliyah", "taj rasi") and replies ("Abshir", "min 'uyuni") rendered with English equivalents ("Gladly", "With all my heart"), keeping *Yumma*/*Yubba*.
+- [term] *Shari'ah* (in al-Sa'di's "a command of the Shari'ah") glossed as "the sacred law"; *Jahiliyyah* glossed.
+- [other] Unmarked ayahs made tokens: 17:9, 17:22 (twice, and "become censured and forsaken"), 9:113, 17:47, 17:49, plus pieces of 17:23, 17:24, 17:29, 17:31, 17:33, 17:34, 17:44.

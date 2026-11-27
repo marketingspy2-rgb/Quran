@@ -13,6 +13,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="قصص السور">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='en'&&!/edit/.test(location.hash))location.replace('en/index.html'+location.hash)}catch(e){}</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
@@ -35,6 +37,7 @@
       <div class="dots" id="onbDots"><i class="on"></i><i></i><i></i></div>
       <button class="btn primary" id="onbNext" type="button">التالي</button>
       <button class="btn ghost" id="onbSkip" type="button">تخطّ</button>
+      <a class="lang-sw onb-lang" href="en/index.html" lang="en" hreflang="en" data-lang="en">Read in English</a>
     </div>
   </div>
 </section>
@@ -43,7 +46,7 @@
 <section class="view tabbed" id="home" hidden>
   <header class="top">
     <div><p class="hello" id="hello"></p><h1 class="h-title">قصص السور</h1></div>
-    <a class="streak" href="#journey" id="streak" aria-label="رحلتي"></a>
+    <div class="top-acts"><a class="lang-sw" href="en/index.html" lang="en" hreflang="en" data-lang="en">English</a><a class="streak" href="#journey" id="streak" aria-label="رحلتي"></a></div>
   </header>
   <a class="hero" id="hero" href="#"></a>
   <a class="kh-home" href="#khatma" id="khHome" hidden></a>
@@ -175,6 +178,10 @@
   <div class="set-row">
     <div><p class="set-t">شرح الكلمات</p><p class="set-d">الكلمات الصعبة في الآيات يطلع تحتها خط منقّط، اضغط عليها ويطلع لك معناها.</p></div>
     <button class="switch" id="glossSw" type="button" role="switch" aria-checked="true" aria-label="شرح الكلمات"><i></i></button>
+  </div>
+  <div class="set-row">
+    <div><p class="set-t">اللغة</p><p class="set-d">التطبيق كامل بالإنجليزي، ومعاني الآيات من ترجمة صحيح إنترناشيونال.</p></div>
+    <a class="lang-sw" href="en/index.html" lang="en" hreflang="en" data-lang="en">English</a>
   </div>
   <p class="install" id="install" hidden></p>
 </div>

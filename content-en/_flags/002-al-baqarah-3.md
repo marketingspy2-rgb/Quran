@@ -1,0 +1,9 @@
+- [aqidah] 2:62 (Jews, Christians, Sabeans): al-Sa'di "a report about them before the sending of Muhammad", 3:85 as a token, and the editorial note kept with "needs review".
+- [hadith] "No one of this community, Jew or Christian, hears of me and then dies without believing... except that he will be among the people of the Fire" (Muslim): translated as is.
+- [arabic] 2:58 *hittah* (Saheeh "Relieve us of our burdens"): named and explained; al-Sa'di's *habbah fi hintah* kept in transliteration with "a grain in wheat", so the sound-alike mockery survives.
+- [arabic] 2:57 *mann* and *salwa*: Saheeh "manna and quails"; al-Sa'di's *al-summana* given as "the quail".
+- [aqidah] 2:55 "until we see Allah outright": Saheeh token; al-Sa'di "the utmost boldness against Allah and His Messenger" translated as is.
+- [aqidah] 2:65 "Be apes, despised": Saheeh token only, no comment in the Arabic.
+- [other] Editorial note on the cow's owner, its price and "its hide filled with gold" (Isra'iliyyat, not mentioned) kept with "needs review".
+- [other] Added "Al-Baqarah means 'The Cow'" where the Arabic says the surah is named after the story.
+- [other] Recap "received" (2:37, one word) left as prose. Unmarked quotes made tokens: 2:40 (recap), 7:171, 3:85, 2:75 (preview), and all unvoweled repeats of 2:49-74.

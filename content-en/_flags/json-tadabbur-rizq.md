@@ -1,0 +1,11 @@
+- [attribute] 1.tadabbur: "Allah swore by His own noble Self" (أقسم بنفسه الكريمة), literal.
+- [attribute] 2.tadabbur: ذو القوة المتين, Saheeh "the firm possessor of strength"; الرزاق glossed "the One who provides a great deal" (al-Sa'di).
+- [aqidah] 0.tadabbur: كتاب مبين explained as the Preserved Tablet (*al-Lawh al-Mahfuz*), as in the Arabic.
+- [aqidah] 16.tadabbur: رحمة ربك in 43:32 explained as prophethood (al-Muyassar), translated as is.
+- [ruling] 11.tadabbur: killing children out of fear of poverty called "one of the greatest of the major sins" (al-Sa'di), translated as is.
+- [ruling] 26.tadabbur: 65:7 context of a husband's spending on his divorced wife and child, translated as is.
+- [ruling] 28.tadabbur: al-Sa'di's "give in what is obligatory, like zakah and required spending", translated as is.
+- [arabic] 4.tadabbur: كأين (how many) left to the Saheeh token "And how many" with a gloss of the great number.
+- [arabic] 23.tadabbur: لإيلاف explained via *ilaf* / *ilf* next to the Saheeh token "the accustomed security".
+- [arabic] 27.tadabbur: محسورا, Saheeh "insolvent"; the tafsir gloss (empty-handed, regretful) given in prose.
+- [other] review: file was already done; on review only 2.tadabbur was corrected ("a handful of words" changed to "seven words in the Arabic", matching سبع كلمات). Check reran OK.

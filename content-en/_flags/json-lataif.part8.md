@@ -1,0 +1,12 @@
+- [hadith] items.384 (the Companion who came remorseful, occasion of 11:114): told gently as in the Arabic, without a hadith text; Ibn 'Ashur's discussion of Makkan/Madinan rendered faithfully.
+- [other] items.392, 393 (the seduction scene with Joseph, peace be upon him): rendered only what the Arabic says, no addition about "his inclination".
+- [ruling] items.397 (praising oneself when there is a need, from Ibn Kathir): rendered faithfully.
+- [arabic] items.377, 378, 382, 388, 391, 395, 398: points of Arabic form (salaman/salamun, dhar', feminine -t, yakidu laka, dam kadhib, sanah/'am, nominal vs verbal sentence) that Saheeh's English does not show; Saheeh tokens kept exact and the Arabic explained in prose.
+- [other] items.405, 406 (Jacob's grief and the whitening of his eyes): rendered the views exactly as the Arabic gives them, with "Allah knows best the state of His prophet".
+- [aqidah] items.409 (Joseph's question "when you were ignorant"): rendered as advice and prompting of an excuse, plus the other view briefly, as in the Arabic.
+- [other] items.412 (Jacob sensing Joseph's scent): rendered Ibn 'Ashur's "an inspiration beyond the ordinary" literally.
+- [aqidah] items.419 ("full of forgiveness for the people despite their wrongdoing"): rendered as respite and delay of punishment, per Ibn 'Ashur and Abu al-Su'ud, as the Arabic says.
+- [attribute] items.427, 429 (al-'Aziz al-Hamid; "the days of Allah", the "We" of majesty): rendered literally.
+- [term] items.413 (sahar): glossed as "the last part of the night before dawn".
+- [other] items.416: added a short gloss on al-Nadr ibn al-Harith (a man of Quraysh who told Persian tales to draw people from the Qur'an); not in the Arabic, reviewer may remove.
+- [other] spelling: "al-'Azeez" used in prose to match Saheeh (12:51).

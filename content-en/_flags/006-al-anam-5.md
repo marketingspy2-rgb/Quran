@@ -1,0 +1,7 @@
+- [ruling] al-Sa'di: "the basic rule for things and foods is that they are permitted ... whatever Allah was silent about is halal": translated as is.
+- [ruling] 6:121 meat over which Allah's name was not mentioned (includes what is slaughtered for idols, and carrion); the Arabic's editorial note on the jurists' difference (left out on purpose or by forgetting) kept.
+- [aqidah] "whoever gives the right to make things lawful and unlawful to anyone other than Allah has associated partners with Him": translated as is.
+- [other] al-Sa'di on 6:129: "wrongdoers are put in charge over them" when people's wrongdoing increases; the Arabic's own note asking for a balanced presentation kept.
+- [arabic] 6:1 / 6:122 *al-zulumat* (plural) vs *al-nur* (singular): Saheeh's "the darkness" hides the plural; explained in prose.
+- [attribute] 6:133 "the Free of need, the possessor of mercy" (*al-Ghani*): Saheeh wording; prose follows it.
+- [term] *wa'd* (burying girls alive) and *al-ham* (a camel whose back is forbidden for riding): transliterated with short glosses.

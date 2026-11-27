@@ -1,0 +1,8 @@
+- [hadith] "I and the Hour have been sent like these two": translated meaning; no grading in the Arabic; source line keeps "attribution needs confirming".
+- [aqidah] al-Sa'di: "whoever dies, his resurrection has begun" and "enters the abode of recompense straight away": translated literally.
+- [aqidah] al-Sa'di on 21:28: "one of the proofs establishing intercession (*shafa'ah*)", with two conditions (permission and approval): kept as is.
+- [attribute] 21:23 "He is not questioned about what He does", with al-Sa'di's reason (perfection of His wisdom): literal.
+- [other] editorial reflections kept as in the Arabic: the repetition of *bal*; social media and asking the people of knowledge; the company with several bosses as an image for 21:22.
+- [arabic] *yadmaghuhu* (21:18): Saheeh "destroys it"; the Arabic's image "strikes it on the brain" explained in prose with *dimagh*.
+- [arabic] 21:7 *ahl al-dhikr*: Saheeh "the people of the message"; the Arabic glosses it "the people of knowledge", added *ahl al-dhikr* so the two agree.
+- [other] unmarked quotes from Al-Mu'minun made tokens: 23:115, 23:91, 23:57.

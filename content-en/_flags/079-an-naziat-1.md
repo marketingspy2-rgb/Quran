@@ -1,0 +1,8 @@
+- [aqidah] paragraphs 13 to 19 (angels pulling out souls, violently for disbelievers and gently for believers; angels put in charge of rain, plants, winds, seas and unborn babies): translated literally from al-Sa'di, al-Muyassar and al-Shinqiti.
+- [source] paragraph 15: the review moved the quote "extracting with violence is for the souls of the disbelievers..." from al-Sa'di to al-Shinqiti, but neither the Arabic nor the English Sources list names al-Shinqiti; kept as in the Arabic.
+- [arabic] paragraph 15 (*nashattu al-'iqal*): the image depends on the Arabic root; added a short gloss "the *'iqal* being the rope used to hobble a camel".
+- [arabic] paragraph 27 (*al-radifah*, from riding behind someone): Saheeh's "the subsequent [one]" loses the image; kept it in prose.
+- [arabic] paragraph 69 (*al-a'la* in 79:24 and 87:1): Saheeh renders "most exalted" and "the Most High", so I added "The Arabic word is the same, *al-a'la*". The Arabic's "the word you say in every prostration" (سبحان ربي الأعلى) kept as is, not expanded.
+- [other] paragraph 41 (Sahl ibn Sa'd, «أرض بيضاء عفراء ... كالخبزة النقي»): rendered "a white land, of a pale reddish white, empty, like a loaf of pure white bread"; *'afra'* is hard to render exactly.
+- [other] paragraph 55 ("who slaughtered children"): translated as given.
+- [other] 79:18 token begins with Saheeh's opening quote mark ('Would you...), as the checker requires.

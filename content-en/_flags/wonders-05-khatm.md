@@ -1,0 +1,9 @@
+- [arabic] zalum-ghafur paragraph 2: *zalum* and *kaffar* are intensive "a lot of" forms; Saheeh's "most unjust and ungrateful" carries it only partly. Explained in prose.
+- [arabic] sariq-aziz paragraph 3: the Bedouin's *'azza fa-hakama fa-qata'a* plays on the roots of *'Aziz* and *Hakim*; the wordplay is lost in English, so the roots are explained after the translation.
+- [other] sariq-aziz note: the al-Asma'i story is presented as unproven ("mentioned as a supporting illustration"); kept that hedge.
+- [ruling] sariq-aziz and quiz: cutting off the thief's hand (5:38) translated plainly, as in the Arabic.
+- [aqidah] isa-aziz-hakim paragraph 3-4: Jesus does not intercede for those who associated others with Allah; translated faithfully ("people who worshipped others besides Allah" for مشركين).
+- [attribute] latif-khabir, latif-absar: *latif* rendered by Saheeh as "Subtle"; the Arabic explains it as reaching good by fine hidden ways, and as too fine for the senses to take in. Kept Saheeh in tokens and explained the Arabic in prose.
+- [attribute] latif-absar paragraphs 2-3: "Eyes cannot take Him in / He takes in all eyes" for تحيط; translated literally.
+- [ruling] tawwab-hakim paragraph 3: the li'an procedure (four oaths, fifth with the curse, wife's oaths with anger, separation) and "the punishment for false accusation" (hadd al-qadhf, flogging) translated faithfully without adding detail.
+- [arabic] qawiyyan-aziza paragraph 2: Saheeh "sufficient was Allah for the believers in battle" hides the literal "spared the believers the fighting"; explained in prose.

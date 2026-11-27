@@ -1,0 +1,7 @@
+- [aqidah] 13:39 "Allah eliminates what He wills or confirms": al-Sa'di's two records (the Mother of the Book / the Preserved Tablet that never changes, and the scrolls of the angels where change happens), the example of keeping ties of kinship lengthening life, and "supplication and effort are themselves part of what is written": translated faithfully; the Arabic's own note that this is a delicate point of belief kept.
+- [attribute] 13:33: al-Sa'di "He knows of no partner for Himself"; "informing Allah of something that doesn't exist": literal. Saheeh's "[knowing]" bracket and "maintainer of every soul" kept in the token.
+- [aqidah] 13:43: al-Sa'di's three ways Allah bears witness (word, action, approval: "had he made up some sayings about Him, He would have hastened the punishment"): translated literally; the bold labels kept bold (not verses).
+- [aqidah] 13:41 "reducing it from its borders": al-Sa'di's preferred view (the lands of the deniers being opened up) kept, "several views" as in the Arabic.
+- [other] 13:38: "The religion isn't monasticism" and the enemies finding fault with the Prophet ﷺ for marrying: kept as in the Arabic ("may have").
+- [arabic] *al-kitab* links 13:1 and 13:43; Saheeh has "the Book" in 13:1 and "the Scripture" in 13:43; explained in a short bracket. *amlaytu* glossed.
+- [other] Unmarked ayahs made tokens: 13:28, 14:42, 13:11, 14:46, 13:1 (three times), 12:111 (twice), 12:103, 13:19, 12:4, and the repeated pieces of 13:32-43.

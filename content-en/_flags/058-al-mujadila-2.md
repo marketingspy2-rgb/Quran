@@ -1,0 +1,13 @@
+- [hadith] Muqatil ibn Hayyan's report (people of Badr left standing): the Arabic's note that it has no connected chain kept in brackets; «بلاغ» rendered "a statement passed on without a connected chain of narrators".
+- [hadith] 'Ali and the dirham: al-Tirmidhi's grading «حسن غريب» rendered "*hasan gharib* (hasan means good, acceptable; *gharib* means it comes through a single chain)"; the gloss of *gharib* is mine, not in the Arabic. Al-Albani's weakening and the Layth ibn Abi Sulaym note kept. «شعيرة» rendered "A barley grain", explained as the Arabic does.
+- [ruling] 58:12-13 charity before private consultation and its abrogation: al-Sa'di's «من باب المشروع لغيره، ليس مقصودا لنفسه» rendered "legislated for the sake of something else, not intended for itself"; «لم ينسخ» "was not abrogated".
+- [arabic] *unshuzu* / *nashz* (raised ground) vs Saheeh "Arise"/"will raise": explained in prose, tokens unchanged.
+- [arabic] *junnah* (shield) vs Saheeh "a cover": prose says "Saheeh International renders it as 'a cover'". The Arabic's "بضم الجيم" rendered "with a *u* after the first letter".
+- [arabic] *kataba* in 58:21 ("has written") and 58:22 ("has decreed"): the Arabic's point that it is the same verb explained in prose, since Saheeh uses two different words.
+- [arabic] *yuhaddun* / *hadd* (side, edge) vs Saheeh "oppose": explained in prose. *la yumana'* linked to *mani'atuhum* (59:2), kept consistent with the Al-Hashr translation.
+- [aqidah] 58:18 hypocrites swearing before Allah; "lies do not pass with the Knower of the unseen and the witnessed": translated literally.
+- [aqidah] 58:22 loyalty and disavowal (*al-wala' wa al-bara'*): balance with 60:8 and the Asma' hadith ("Keep ties with your mother", for «صلي أمك») kept exactly as in the Arabic; editorial note kept.
+- [hadith] Abu 'Ubaydah and his father at Badr: "whose chains are not connected" and al-Waqidi's doubt kept; 'Umar's "If Abu 'Ubaydah were alive, I would have appointed him as my successor" for «لاستخلفته».
+- [term] "the party of Allah" (*hizb Allah*): the Arabic's own clarification that it is not the name of a particular group or organization kept.
+- [other] Al-Biqa'i's «البأس الشديد»: Saheeh 57:25 has "great military might"; I added one bracketed sentence noting that the Arabic phrase *ba'sun shadid* is the same "severe might" al-Biqa'i means.
+- [other] "the Juz' of *Qad Sami'a*" glossed briefly at first mention as "the part of the Qur'an named after this surah's opening words".

@@ -1,0 +1,9 @@
+- [hadith] 'A'ishah "Do not curse Tubba', for he was a righteous man" (via Ibn Kathir) : translated faithfully; the Arabic's editorial note on the reports of Tubba' becoming Muslim kept in brackets.
+- [hadith] death brought as a ram and slaughtered, "O people of Paradise, eternity, and no death" (al-Bukhari and Muslim via Ibn Kathir) : meaning translated.
+- [aqidah] al-Sa'di "for it is He who granted them success in doing righteous deeds" and "Even the righteous deed itself: Allah is the One who enabled you" : translated as is.
+- [aqidah] 44:49 "Taste! Indeed, you are the honored, the noble" as mockery : al-Sa'di's explanation kept.
+- [arabic] 44:26 / 44:51 *maqam karim* / *maqam amin* : Saheeh "noble sites" / "a secure place"; I kept the tokens and noted in prose that both render *maqam*, since the contrast rests on the shared word.
+- [arabic] 44:31 *'aliyan* : Saheeh "a haughty one"; added that it literally means "high", which the story's point ("everyone who thinks he is high") needs.
+- [arabic] 44:9 *yal'abun* : Saheeh "amusing themselves"; added that it literally means "playing", to tie it to 44:38 "in play".
+- [arabic] 43:54 "in three words" : true of the Arabic only; added the transliteration in brackets after the Saheeh token.
+- [other] Abu Jahl as "the sinful" (44:44) : kept as Ibn Kathir's report with his "not specific to him".

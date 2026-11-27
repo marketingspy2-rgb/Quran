@@ -1,0 +1,10 @@
+- [hadith] Paragraph on 'A'ishah ("used to recite every night" Bani Isra'il and Az-Zumar): grading unknown; the Arabic's editorial note kept.
+- [hadith] Ibn Mas'ud «إنهن من العتاق الأول وهن من تلادي»: rendered "They are among the first, finest ones, and they are among my oldest treasures"; the Arabic's own gloss kept.
+- [aqidah] "Took His Servant by night": al-Sa'di that the Night Journey was with body and soul, the ascent above the heavens, seeing Paradise, Hell and the prophets, and the fifty prayers reduced to five at Moses' suggestion: translated as is.
+- [aqidah] 17:16 "We command its affluent": al-Sa'di's "a command of decree" (*amr qadari*) vs a command of the religious law; the Arabic's editorial note on other views kept.
+- [aqidah] 17:15: al-Sa'di on *ahl al-fatrah* and the children of polytheists; rendered "the people of the gaps between messengers"; the editorial note kept.
+- [other] 17:4-8 (the two corruptions): the Arabic's note that no view is committed to, and that al-Sa'di's printed text says "al-Masjid al-Haram" at ayah 5; kept. Added one bracketed sentence that the ayah's word is *al-masjid*, which Saheeh renders "the temple in Jerusalem", since al-Sa'di's quote explains the word *masjid*.
+- [arabic] 17:13 *ta'irahu*: Saheeh "his fate"; the Arabic says it means his deeds; explained with the "Saheeh International renders as" pattern (the literal "his bird" was not added).
+- [arabic] 17:9 *aqwam* (Saheeh "most suitable") linked to 18:2 *qayyiman* (Saheeh "straight"), "the same root"; added "literally 'most upright'" so the link makes sense.
+- [arabic] 17:22 *fa-taq'uda* "so you would sit" vs Saheeh "become"; explained. 17:11/17:18 *'ajul*/*'ajilah* and 17:3/17:19 *shakur*/*mashkur*: added a few words that they share a root, since the Arabic's link is by sound.
+- [other] Unmarked ayahs made tokens: 18:1, 18:2 "[He has made it] straight", 17:23 "say not to them... uff", plus many pieces of 17:1-22 repeated in the prose.

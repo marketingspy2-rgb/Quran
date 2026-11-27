@@ -1,0 +1,9 @@
+- [hadith] "Five names" chapter : the report of Ibn 'Abbas on Wadd, Suwa', Yaghuth, Ya'uq and Nasr (al-Bukhari 4920, his own words, mawquf) translated faithfully; "Satan inspired their people" renders أوحى الشيطان.
+- [hadith] the intercession hadith ("you are the first of the messengers to the people of the earth") and the testimony hadith (al-Bukhari 3339) : meanings translated; "Muhammad ﷺ and his nation" keeps the honorific the Arabic has.
+- [arabic] "Nine hundred and fifty years" chapter, 29:14 : the point that the Arabic uses *sanah* with the thousand and *'am* with the fifty is lost in Saheeh ("years" twice); explained in prose with the Arabic words shown once.
+- [aqidah] "The family who didn't board" chapter, 11:45-47 : Noah's question about his son, "I advise you lest you be among the ignorant", and al-Sa'di's "did not know that his asking ... was forbidden" translated literally; Ibn 'Ashur's "prohibition of gentle reproach" kept. Same point as the Arabic's sensitive[] list.
+- [arabic] 11:46 : Saheeh "he is [one whose] work was other than righteous" follows the reading that refers to the son, while al-Sa'di refers the pronoun to the supplication; I added one bracketed sentence explaining that the Arabic allows "it is a deed that is not righteous".
+- [hadith] "The wife of a prophet never committed adultery" (Ibn 'Abbas via Ibn Kathir) : translated literally, it is the Arabic's own wording.
+- [arabic] 69:11 : the Arabic "We carried you" is rendered by Saheeh as "We carried your ancestors"; the surah's point (addressing the listeners directly) is explained in prose with a note on Saheeh's rendering.
+- [arabic] 21:76 : *al-karb* (distress) is "the great flood" in Saheeh; the Arabic explains the word as distress, so I explained it and noted Saheeh's rendering.
+- [term] *ulu al-'azm* rendered "messengers of firm resolve"; *shinshinah* kept transliterated with the Arabic's own gloss.
