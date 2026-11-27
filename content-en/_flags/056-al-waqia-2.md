@@ -1,0 +1,11 @@
+- [attribute] 56:85: Saheeh renders «ونحن أقرب إليه منكم» as "And Our angels are nearer to him than you". Token kept exactly; prose keeps the Arabic's "Allah says: I am closer to him than you are" and adds: "The Arabic here literally says 'And We are nearer to him than you'; Saheeh International renders it as 'And Our angels are nearer...'", followed by al-Sa'di's "through Our knowledge and Our angels". Reviewer should check this sentence.
+- [aqidah] 56:78 "this hidden Book is the Preserved Tablet" and 56:79 Ibn 'Abbas "the purified ... the angels": literal.
+- [ruling] touching the mushaf without ritual purity: only the Arabic's own bracketed editorial note, translated; nothing added.
+- [hadith] 'Uqbah ibn 'Amir "Put it in your bowing": al-Nawawi "hasan", al-Albani "weak" kept; *Subhana Rabbiya al-'Azim* transliterated and translated ("Glory be to my Lord, the Most Great").
+- [hadith] Ibn 'Abbas in Muslim: «أصبح من الناس شاكر ومنهم كافر» "This morning some people are grateful and some are disbelievers"; «لقد صدق نوء كذا وكذا» "such-and-such a *naw'* has proved true". *Naw'* glossed "a star" as in the Arabic.
+- [arabic] *la-ja'alnahu* (56:65) vs *ja'alnahu* (56:70): Saheeh shows no difference, so the *lam* is explained in prose; the Arabic's note that no source is quoted kept.
+- [arabic] *hutam* in 56:65 ("[dry] debris") and 57:20 ("[scattered] debris"): "the same word" made explicit.
+- [arabic] *mudhinun* from *duhn* (oil) vs Saheeh "indifferent"; *muqwin* (Saheeh "travelers") with al-Sa'di's two meanings; *ujaj*, *al-muzn*, *turun*, *nuzul* explained in prose.
+- [arabic] *tanzurun* (looking on) vs *tubsirun* (see): both words transliterated so the distinction survives; editorial note kept.
+- [term] *tasbih* "exalting Allah", following Saheeh's "exalt".
+- [other] "Al-Waqi'ah said: exalt Him. And Al-Hadid said: everything has exalted Him": kept consistent with the Al-Hadid episode 1 wording.

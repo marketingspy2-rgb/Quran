@@ -1,0 +1,13 @@
+- [attribute] paragraph "The name 'Allah' is in every single ayah": «الله سامع ومطّلع، وهو فوق عرشه» rendered literally "Allah hears and is aware, and He is above His Throne".
+- [attribute] "above seven heavens, Allah heard every word" and "Allah is above His heavens, but His knowledge and His hearing are with you": literal, no interpretation added.
+- [attribute] al-Sa'di on *Sami'* and *Basir* ("Hearing: all voices, at all times, however varied the needs"; "sees the creeping of the black ant, on the solid rock, in the pitch-dark night"): literal; the Arabic's editorial note kept.
+- [aqidah] 58:7 *ma'iyyah*: Saheeh "He is with them [in knowledge]"; al-Sa'di's «معية العلم والإحاطة» rendered "being with them in knowledge, and in encompassing what they spoke of"; *ma'iyyah* transliterated and glossed "being with".
+- [attribute] hadith «فيضع عليه كنفه»: rendered "place His *kanaf* (His cover) over him"; the gloss "His cover" is mine (the Arabic has no gloss); reviewer may prefer leaving *kanaf* untranslated.
+- [ruling] thihar: spelled "thihar" as Saheeh does; Ibn 'Ashur's *zahr* derivation kept. The Arabic's parenthesis «الآية نصت على هذا في العتق والصيام، وفي الإطعام تفصيل عند العلماء» translated in brackets. Expiation stages translated as a 3-item list; «بلا عذر» "without an excuse".
+- [term] *kaffarah* glossed "expiation"; *wasq* glossed only as "a large measure" (no quantity given, as in the Arabic); *'araq* "a large basket woven from palm leaves" as in the Arabic.
+- [hadith] grading terms: «حسّنه الألباني» "al-Albani graded it hasan (good, acceptable)"; «ذكره البخاري تعليقًا» "mentioned by al-Bukhari in *ta'liq* form (without its full chain)"; «أسانيدها فيها إرسال وضعف» "whose chains contain gaps and weakness".
+- [hadith] Khawlah's words «ونثرت له بطني» kept literally "I scattered my womb for him", then explained as the Arabic does; «ظاهر مني» "he declared thihar on me".
+- [hadith] «إن الله لا يحب الفحش ولا التفحش» rendered "Allah does not love obscenity or deliberate coarseness".
+- [arabic] *qad* before a past verb (emphasis): explained, noting Saheeh renders it "Certainly". *Tuhsharun* linked to *hashr* / Al-Hashr in prose since Saheeh's "gathered" hides the root. *Naba'* / *inba'* across 58:6, 66:3, 64:7 explained in prose.
+- [arabic] *al-sam* vs *al-salam*: transliterated, explained.
+- [other] Khawlah's husband: «ابن عمك» rendered "your cousin".

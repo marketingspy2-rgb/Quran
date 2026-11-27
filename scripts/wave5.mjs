@@ -44,7 +44,7 @@ export function checkWave5(id, e, q, all, err) {
     // the engine numbers every entry n by its place in the file, so the step number ships as st
     if (!(Number.isInteger(e.n) && e.n >= 1)) err(`${e.id}: a step needs its number n`); x.st = e.n;
     for (const k of ['think', 'you']) if (typeof e[k] !== 'string' || e[k].trim().length < 15) err(`${e.id}: a step needs ${k}`);
-    if (/[A-Za-z]/.test(e.think + e.you)) err(`${e.id}: Latin letters in reader text`);
+    if (process.env.QISAS_LANG !== 'en' && /[A-Za-z]/.test(e.think + e.you)) err(`${e.id}: Latin letters in reader text`);
   }
   return x;
 }
