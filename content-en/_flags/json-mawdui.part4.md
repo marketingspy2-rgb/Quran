@@ -1,1 +1,1 @@
-none
+- [attribute] 77.body, 78.body: the angels "near your Lord" / "who are with your Lord" (عند ربك) and Allah's knowledge, hearing and sight (13:10, 57:6, 6:13) rendered literally, no interpretation added.

@@ -6,3 +6,4 @@
 - [arabic] 68.body: 35:28 *al-'ulama'* (Saheeh "who have knowledge") explained with "The Arabic word here..." note.
 - [hadith] 68.src.2.q: Ibn Mas'ud's saying on knowledge is cut off in the source quote; rendered with "..." at the cut, nothing supplied.
 - [arabic] 75.body: 6:60 *yatawaffakum* (death verb; Saheeh "takes your souls") and *yab'athukum* (Saheeh "revives you") explained in prose so Ibn 'Ashur's sleep/death, waking/resurrection point survives; 25:47 *nushur* glossed.
+- [aqidah] 63.body, 63.src.4.q: al-Sa'di's reply to "the two sects of the Qadariyyah" (al-nufat, who deny decree, and al-mujbirah, who hold man compelled) and the Ahl al-Sunnah position, rendered as in the source with short glosses in brackets.
