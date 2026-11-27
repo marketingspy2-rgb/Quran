@@ -43,3 +43,17 @@ export function startServer({ dir, env = {} } = {}) {
   });
   return new Promise(ok => server.listen(0, () => ok({ url: `http://localhost:${server.address().port}/`, kv, close: () => server.close() })));
 }
+
+// A stand-in for Cloudflare D1 on node:sqlite, with worker/schema.sql applied. Only what worker/class.js uses.
+export async function memoryD1() {
+  const { DatabaseSync } = await import('node:sqlite');
+  const db = new DatabaseSync(':memory:');
+  db.exec(fs.readFileSync(new URL('../worker/schema.sql', import.meta.url), 'utf8'));
+  const stmt = (sql, args = []) => ({
+    bind: (...a) => stmt(sql, a),
+    async first() { return db.prepare(sql).get(...args) ?? null; },
+    async all() { return { results: db.prepare(sql).all(...args) }; },
+    async run() { const r = db.prepare(sql).run(...args); return { success: true, meta: { changes: Number(r.changes) } }; },
+  });
+  return { raw: db, prepare: sql => stmt(sql) };
+}

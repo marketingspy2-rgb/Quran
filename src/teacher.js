@@ -35,6 +35,13 @@ const I = {
   full: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
   x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19V5M9 8h6M9 12h4"/></svg>',
+  pen: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></svg>',
+  people: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14c2.4.2 4 1.7 4.5 4.5"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  up: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>',
+  down: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
+  user: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4 4-6 8-6s7.2 2 8 6"/></svg>',
   check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
 };
 const LEVELS = [['kids', 'أطفال ٧ إلى ٩'], ['shabab', 'شباب'], ['kbar', 'كبار']];
@@ -47,22 +54,34 @@ const load = s => cache[s] || (cache[s] = fetch(`teacher/${s}.json?v=${VERSION}`
 function segments(L) {
   const kbar = st.level === 'kbar';
   return [
-    { m: 5, k: 'افتتاحية', s: 'سؤال يشد قبل القصة', c: 'sun', html: `<div class="tc-say"><small>قل للطلاب</small>«${esc(L.hook.q)}»</div>${L.hook.tip ? `<p class="tc-tip">${q(L.hook.tip)}</p>` : ''}` },
-    { m: 12, k: 'القصة', s: L.line, c: 'sky', html: `${L.story.text.map(p => `<p>${q(p)}</p>`).join('')}<div class="tc-say"><small>اللحظة المهمة</small>«${esc(L.story.moment)}»</div>${L.story.momentNote ? `<p>${q(L.story.momentNote)}</p>` : ''}${L.story.tip ? `<p class="tc-tip">${q(L.story.tip)}</p>` : ''}` },
-    { m: 8, k: 'الآيات والكلمات', s: `${verseWord(L.verses.length)} و${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'}`, c: 'brand', html: `<p>اقروا ${L.verses.length === L.nv ? 'السورة' : 'الآيات'} مع بعض، ووقفوا عند ${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'} (المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}):</p><ul class="tc-words">${L.words.map(w => `<li><b>${esc(w.w)}</b>: ${esc(w.m)}</li>`).join('')}</ul><p class="tc-tip">على الشاشة، البطاقات تنقلب بضغطة. خل كل طالب يخمّن قبل ما تقلبها.</p>` },
-    L.latifa && { m: 5, k: 'لطيفة', s: L.latifa.t.replace(/«|»/g, ''), c: 'plum', html: `<p>${q(L.latifa.body)}</p>${L.latifa.ask ? `<div class="tc-say"><small>واسألهم</small>${q(L.latifa.ask)}</div>` : ''}${L.latifa.answer ? `<p class="tc-tip">الجواب اللي نوصله: ${q(L.latifa.answer)}</p>` : ''}` },
-    { m: 5, k: 'نقاش', s: L.discuss.q.replace(/«|»/g, ''), c: 'leaf', html: `<div class="tc-say"><small>اسألهم</small>${q(L.discuss.q)}</div><p>اسمع منهم أول. بعدين: ${q(L.discuss.reveal)}</p>${L.discuss.kbar ? `<p class="tc-tip${kbar ? ' on' : ''}">${kbar ? '' : '<b>للكبار:</b> '}${q(L.discuss.kbar)}</p>` : ''}` },
-    { m: 3, k: 'نشاط', s: L.orderT || 'رتّب الأحداث', c: 'sun', html: `<p>${AR(L.events.length)} بطاقات ${L.orderT ? '' : 'للأحداث'}، والطلاب يرتبونها. موجودة في <a href="#teacher/print/${L.s}/work">ورقة العمل</a>، أو على الشاشة لو عندكم جهاز.</p><ol class="tc-events">${L.events.map(e => `<li>${esc(e)}</li>`).join('')}</ol>` },
-    { m: 2, k: 'خلاصة', s: 'فكرة يطلعون فيها', c: 'brand', html: `<div class="tc-say"><small>آخر جملة</small>«${esc(L.close.say)}»</div>${L.close.why ? `<p>${q(L.close.why)}</p>` : ''}<p class="tc-tip">وسؤالهم للأسبوع: ${q(L.close.ask)}</p>` },
+    { id: 'hook', m: 5, k: 'افتتاحية', s: 'سؤال يشد قبل القصة', c: 'sun', html: `<div class="tc-say"><small>قل للطلاب</small>«${esc(L.hook.q)}»</div>${L.hook.tip ? `<p class="tc-tip">${q(L.hook.tip)}</p>` : ''}` },
+    { id: 'story', m: 12, k: 'القصة', s: L.line, c: 'sky', html: `${L.story.text.map(p => `<p>${q(p)}</p>`).join('')}<div class="tc-say"><small>اللحظة المهمة</small>«${esc(L.story.moment)}»</div>${L.story.momentNote ? `<p>${q(L.story.momentNote)}</p>` : ''}${L.story.tip ? `<p class="tc-tip">${q(L.story.tip)}</p>` : ''}` },
+    { id: 'words', m: 8, k: 'الآيات والكلمات', s: `${verseWord(L.verses.length)} و${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'}`, c: 'brand', html: `<p>اقروا ${L.verses.length === L.nv ? 'السورة' : 'الآيات'} مع بعض، ووقفوا عند ${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'} (المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}):</p><ul class="tc-words">${L.words.map(w => `<li><b>${esc(w.w)}</b>: ${esc(w.m)}</li>`).join('')}</ul><p class="tc-tip">على الشاشة، البطاقات تنقلب بضغطة. خل كل طالب يخمّن قبل ما تقلبها.</p>` },
+    L.latifa && { id: 'latifa', m: 5, k: 'لطيفة', s: L.latifa.t.replace(/«|»/g, ''), c: 'plum', html: `<p>${q(L.latifa.body)}</p>${L.latifa.ask ? `<div class="tc-say"><small>واسألهم</small>${q(L.latifa.ask)}</div>` : ''}${L.latifa.answer ? `<p class="tc-tip">الجواب اللي نوصله: ${q(L.latifa.answer)}</p>` : ''}` },
+    { id: 'discuss', m: 5, k: 'نقاش', s: L.discuss.q.replace(/«|»/g, ''), c: 'leaf', html: `<div class="tc-say"><small>اسألهم</small>${q(L.discuss.q)}</div><p>اسمع منهم أول. بعدين: ${q(L.discuss.reveal)}</p>${L.discuss.kbar ? `<p class="tc-tip${kbar ? ' on' : ''}">${kbar ? '' : '<b>للكبار:</b> '}${q(L.discuss.kbar)}</p>` : ''}` },
+    { id: 'events', m: 3, k: 'نشاط', s: L.orderT || 'رتّب الأحداث', c: 'sun', html: `<p>${AR(L.events.length)} بطاقات ${L.orderT ? '' : 'للأحداث'}، والطلاب يرتبونها. موجودة في <a href="#teacher/print/${L.s}/work">ورقة العمل</a>، أو على الشاشة لو عندكم جهاز.</p><ol class="tc-events">${L.events.map(e => `<li>${esc(e)}</li>`).join('')}</ol>` },
+    { id: 'close', m: 2, k: 'خلاصة', s: 'فكرة يطلعون فيها', c: 'brand', html: `<div class="tc-say"><small>آخر جملة</small>«${esc(L.close.say)}»</div>${L.close.why ? `<p>${q(L.close.why)}</p>` : ''}<p class="tc-tip">وسؤالهم للأسبوع: ${q(L.close.ask)}</p>` },
   ].filter(Boolean);
 }
+// A teacher's kit: reviewed parts hidden or moved (never edited), plus the teacher's own cards, marked «من المعلم».
+const ownHTML = c => c.body.split(/\n+/).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('');
+function arrange(items, kit, own) {
+  if (!kit) return items;
+  const by = Object.fromEntries(items.map(x => [x.id, x]));
+  (kit.own || []).forEach(c => { by[c.id] = own(c); });
+  const out = [];
+  for (const id of kit.order || []) if (by[id] && !(kit.hidden || []).includes(id)) { out.push(by[id]); delete by[id]; }
+  for (const x of items) if (by[x.id] && !(kit.hidden || []).includes(x.id)) out.push(x); // parts added after the kit was saved
+  return out;
+}
+const kitSegments = (L, kit) => arrange(segments(L), kit, c => ({ id: c.id, m: c.m || 5, k: 'من المعلم', s: c.t || 'فقرة من المعلم', c: 'own', own: true, html: ownHTML(c) }));
 
 // ---------- home ----------
 function head(title, sub, back) {
   return `<header class="tc-head">${back ? `<a class="round" href="${back}" aria-label="رجوع">${I.back}</a>` : ''}<div><p class="hello">${sub}</p><h1 class="h-title">${title}</h1></div></header>`;
 }
 function nav(on) {
-  const T = [['', 'الدروس', I.book], ['plan', 'خطة الترم', I.plan]];
+  const T = [['', 'الدروس', I.book], ['plan', 'خطة الترم', I.plan], ['me', 'حقائبي وفصولي', I.user]];
   return `<nav class="tc-nav">${T.map(([k, t, ic]) => `<a href="#teacher${k ? '/' + k : ''}"${k === on ? ' aria-current="page"' : ''}>${ic}${t}</a>`).join('')}</nav>`;
 }
 function renderHome() {
@@ -81,51 +100,60 @@ function renderHome() {
 }
 
 // ---------- one lesson ----------
-function renderLesson(L) {
-  st.last = L.s; save();
-  const segs = segments(L), total = segs.reduce((n, x) => n + x.m, 0);
-  host.innerHTML = `${head(NAME[L.s] + ' · ' + AR(total) + ' دقيقة', 'درس جاهز · جزء عمّ', '#teacher')}
+// kit: a teacher's arrangement (from CLASSROOM). base: where the lesson's links point (#teacher/use/<kit> etc.).
+function renderLesson(L, kit, opt = {}) {
+  if (!kit) { st.last = L.s; save(); }
+  const segs = kitSegments(L, kit), total = segs.reduce((n, x) => n + x.m, 0);
+  const qsOn = !kit || !(kit.hidden || []).includes('qs');
+  const showHref = kit ? `#teacher/show/${L.s}/kit` : `#teacher/show/${L.s}`;
+  host.innerHTML = `${head((kit && kit.title ? esc(kit.title) : NAME[L.s]) + ' · ' + AR(total) + ' دقيقة', kit ? (opt.by ? 'حقيبة شاركها ' + esc(opt.by) : 'حقيبتك') + ' · سورة ' + esc(NAME[L.s]) : 'درس جاهز · جزء عمّ', opt.back || '#teacher')}
+    ${opt.top || ''}
     <div class="tc-levels" role="radiogroup" aria-label="المستوى">${LEVELS.map(([k, t]) => `<button type="button" role="radio" aria-checked="${st.level === k}" data-lv="${k}">${t}</button>`).join('')}</div>
     ${st.level === 'kids' ? '<p class="tc-soon">نسخة الأطفال نكتبها الحين مع قسم الأطفال، وتنضاف هنا أول ما تجهز. لين ذاك الوقت تشوف درس الشباب.</p>' : ''}
     <div class="tc-tbar" aria-hidden="true">${segs.map((x, i) => `<i class="c-${x.c}" style="--m:${x.m};--i:${i}"></i>`).join('')}</div>
     <p class="rh-hint tc-press">اضغط على أي فقرة وتشوف وش تقول بالضبط.</p>
-    <div class="tc-segs">${segs.map((x, i) => `<div class="tc-seg c-${x.c}${i === 0 ? ' open' : ''}" style="--i:${i}"><button type="button" aria-expanded="${i === 0}"><span class="tc-min"><b>${AR(x.m)}</b><small>د</small></span><span class="tc-st"><b>${x.k}</b><span>${esc(x.s)}</span></span>${I.chev}</button><div class="tc-in">${x.html}</div></div>`).join('')}</div>
+    <div class="tc-segs">${segs.map((x, i) => `<div class="tc-seg c-${x.c}${i === 0 ? ' open' : ''}" style="--i:${i}"><button type="button" aria-expanded="${i === 0}"><span class="tc-min"><b>${AR(x.m)}</b><small>د</small></span><span class="tc-st"><b>${x.k}</b><span>${esc(x.s)}</span></span>${I.chev}</button><div class="tc-in">${x.html}${x.own ? '<p class="tc-own-note">كتبها المعلم بنفسه، مو من محتوى التطبيق المراجَع.</p>' : ''}</div></div>`).join('')}</div>
     <div class="tc-acts">
-      <a class="btn primary" href="#teacher/show/${L.s}">${I.screen}اعرضه على الشاشة</a>
-      <a class="btn ghost" href="#teacher/q/${L.s}">${I.qs}الأسئلة والمسابقة</a>
+      <a class="btn primary" href="${showHref}">${I.screen}اعرضه على الشاشة</a>
+      ${qsOn ? `<a class="btn ghost" href="#teacher/q/${L.s}">${I.qs}الأسئلة والمسابقة</a>` : ''}
       <a class="btn ghost" href="#teacher/print/${L.s}/work">${I.print}أوراق تنطبع</a>
+      ${opt.acts != null ? opt.acts : `<a class="btn ghost" href="#teacher/kit/new/${L.s}">${I.pen}خصّصه في حقيبتك</a><a class="btn ghost" href="#teacher/class/new/${L.s}">${I.people}درّسه في فصل افتراضي</a>`}
     </div>
     <details class="tc-src"><summary>المصادر</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>الدرس مأخوذ من قصة السورة في التطبيق: <a href="#${STORIES.find(s => s.num === L.s).slug}">اقرأ القصة كاملة</a>. مسودة، لسه ما راجعها مختص شرعي.</p></details>`;
   host.querySelectorAll('.tc-seg>button').forEach(b => b.onclick = () => { const o = b.parentElement.classList.toggle('open'); b.setAttribute('aria-expanded', String(o)); });
-  host.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => { st.level = b.dataset.lv; save(); renderLesson(L); });
+  host.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => { st.level = b.dataset.lv; save(); renderLesson(L, kit, opt); });
 }
 
 // ---------- screen mode ----------
 let timers = [];
 const stopTimers = () => { timers.forEach(clearInterval); timers = []; };
-function slidesOf(L) {
+function slidesOf(L, kit) {
   const S = [];
   S.push({ cls: 'title', note: `افتح الدرس بالعنوان بس. خل الطلاب يخمّنون: وش علاقة «${NAME[L.s]}» بالقصة اللي بنحكيها؟`, html: `<p class="tv-k">درس اليوم</p><h1 class="tv-big">${esc(NAME[L.s])}</h1><p class="tv-sub">${esc(L.line)}</p>` });
-  S.push({ note: L.hook.tip || 'انتظر ٣ إلى ٤ إجابات قبل ما تكمّل. لا تصحح أحد هنا.', html: `<p class="tv-k">قبل ما نبدأ · فكّروا</p><p class="tv-q">${esc(L.hook.q)}</p>` });
-  S.push({ note: L.story.tip || 'احكِ القصة بصوتك، والشاشة تساعدك.', html: `<p class="tv-k">من القصة</p><p class="tv-moment">«${esc(L.story.moment)}»</p>${L.story.momentNote ? `<p class="tv-sub">${q(L.story.momentNote)}</p>` : ''}` });
+  S.push({ id: 'hook', note: L.hook.tip || 'انتظر ٣ إلى ٤ إجابات قبل ما تكمّل. لا تصحح أحد هنا.', html: `<p class="tv-k">قبل ما نبدأ · فكّروا</p><p class="tv-q">${esc(L.hook.q)}</p>` });
+  S.push({ id: 'story', note: L.story.tip || 'احكِ القصة بصوتك، والشاشة تساعدك.', html: `<p class="tv-k">من القصة</p><p class="tv-moment">«${esc(L.story.moment)}»</p>${L.story.momentNote ? `<p class="tv-sub">${q(L.story.momentNote)}</p>` : ''}` });
   // the verses, a few at a time
   const from = L.ayat[0];
   const groups = []; let g = [], len = 0;
   L.verses.forEach((v, i) => { if (g.length && (len + v.length > 190 || g.length >= 4)) { groups.push(g); g = []; len = 0; } g.push([from + i, v]); len += v.length; });
   if (g.length) groups.push(g);
-  groups.forEach((gr, k) => S.push({ cls: 'verses', note: k === 0 ? 'اقروها مع بعض بصوت، وبعدين خل واحد يقراها لحاله.' : 'كمّلوا القراءة.', html: `<p class="tv-k">سورة ${esc(NAME[L.s])}${groups.length > 1 ? `، الآيات ${AR(gr[0][0])} إلى ${AR(gr[gr.length - 1][0])}` : ''}</p><p class="tv-verse">${gr.map(([n, v], i) => v.split(' ').map((w, j) => `<span class="w" style="--d:${Math.min((i * 6 + j) * .07, 2.4)}s">${esc(w)}</span>`).join(' ') + ` <span class="tv-n">${AR(n)}</span>`).join(' ')}</p>` }));
-  S.push({ cls: 'flips', note: 'اسأل عن كل كلمة قبل ما تقلبها. البطاقة الأخيرة غالبًا أصعب وحدة.', html: `<p class="tv-k">${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'} · اضغط على أي بطاقة</p><div class="tv-flips">${L.words.map(w => `<button type="button" class="tv-flip${w.w.length > 7 ? ' long' : ''}"><span class="f"><b>${esc(w.w)}</b><small>وش معناها؟</small></span><span class="b"><b>${esc(w.w)}</b><span>${esc(w.m)}</span>${w.ex ? `<small>${esc(w.ex)}</small>` : ''}</span></button>`).join('')}</div><p class="tv-foot">المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}</p>` });
-  if (L.latifa) S.push({ note: L.latifa.answer ? 'اسألهم قبل ما تكشف، وانتظر إجابتين على الأقل.' : 'اقرأها معهم، واسألهم وش لاحظوا.', html: `<p class="tv-k">لطيفة</p><p class="tv-q">${q(L.latifa.t)}</p>${L.latifa.ask ? `<p class="tv-sub">${q(L.latifa.ask)}</p>` : ''}${L.latifa.answer ? `<button type="button" class="tv-hide"><span class="cta">خلّهم يفكرون، وبعدين اضغط واكشف</span><span class="ans">${q(L.latifa.answer)}</span></button>` : ''}<p class="tv-foot">${esc(L.latifa.src || '')}</p>` });
-  S.push({ note: 'انتظر إجابتين على الأقل قبل ما تكشف.', html: `<p class="tv-k">نقاش · ما فيه جواب غلط</p><p class="tv-q">${q(L.discuss.q)}</p><button type="button" class="tv-hide"><span class="cta">خلّهم يفكرون، وبعدين اضغط واكشف</span><span class="ans">${q(L.discuss.reveal)}</span></button>` });
-  S.push({ cls: 'close', note: 'اختم بالسؤال، وقل لهم يكتبون جوابهم في دفترهم.', html: `<p class="tv-k">خذها معك</p><p class="tv-moment">${esc(L.close.say)}</p><p class="tv-sub">${q(L.close.ask)}</p>` });
-  return S;
+  groups.forEach((gr, k) => S.push({ id: 'words', cls: 'verses', note: k === 0 ? 'اقروها مع بعض بصوت، وبعدين خل واحد يقراها لحاله.' : 'كمّلوا القراءة.', html: `<p class="tv-k">سورة ${esc(NAME[L.s])}${groups.length > 1 ? `، الآيات ${AR(gr[0][0])} إلى ${AR(gr[gr.length - 1][0])}` : ''}</p><p class="tv-verse">${gr.map(([n, v], i) => v.split(' ').map((w, j) => `<span class="w" style="--d:${Math.min((i * 6 + j) * .07, 2.4)}s">${esc(w)}</span>`).join(' ') + ` <span class="tv-n">${AR(n)}</span>`).join(' ')}</p>` }));
+  S.push({ id: 'words', cls: 'flips', note: 'اسأل عن كل كلمة قبل ما تقلبها. البطاقة الأخيرة غالبًا أصعب وحدة.', html: `<p class="tv-k">${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'} · اضغط على أي بطاقة</p><div class="tv-flips">${L.words.map(w => `<button type="button" class="tv-flip${w.w.length > 7 ? ' long' : ''}"><span class="f"><b>${esc(w.w)}</b><small>وش معناها؟</small></span><span class="b"><b>${esc(w.w)}</b><span>${esc(w.m)}</span>${w.ex ? `<small>${esc(w.ex)}</small>` : ''}</span></button>`).join('')}</div><p class="tv-foot">المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}</p>` });
+  if (L.latifa) S.push({ id: 'latifa', note: L.latifa.answer ? 'اسألهم قبل ما تكشف، وانتظر إجابتين على الأقل.' : 'اقرأها معهم، واسألهم وش لاحظوا.', html: `<p class="tv-k">لطيفة</p><p class="tv-q">${q(L.latifa.t)}</p>${L.latifa.ask ? `<p class="tv-sub">${q(L.latifa.ask)}</p>` : ''}${L.latifa.answer ? `<button type="button" class="tv-hide"><span class="cta">خلّهم يفكرون، وبعدين اضغط واكشف</span><span class="ans">${q(L.latifa.answer)}</span></button>` : ''}<p class="tv-foot">${esc(L.latifa.src || '')}</p>` });
+  S.push({ id: 'discuss', note: 'انتظر إجابتين على الأقل قبل ما تكشف.', html: `<p class="tv-k">نقاش · ما فيه جواب غلط</p><p class="tv-q">${q(L.discuss.q)}</p><button type="button" class="tv-hide"><span class="cta">خلّهم يفكرون، وبعدين اضغط واكشف</span><span class="ans">${q(L.discuss.reveal)}</span></button>` });
+  S.push({ id: 'close', cls: 'close', note: 'اختم بالسؤال، وقل لهم يكتبون جوابهم في دفترهم.', html: `<p class="tv-k">خذها معك</p><p class="tv-moment">${esc(L.close.say)}</p><p class="tv-sub">${q(L.close.ask)}</p>` });
+  if (!kit) return S;
+  // With a kit: same order and hiding as the lesson page (slides of one part stay together), the title first.
+  const parts = []; S.slice(1).forEach(x => { const last = parts[parts.length - 1]; if (last && last.id === x.id) last.list.push(x); else parts.push({ id: x.id, list: [x] }); });
+  const own = c => ({ id: c.id, list: [{ cls: 'own', note: 'فقرة كتبتها انت في حقيبتك.', html: `<p class="tv-k">من المعلم</p><p class="tv-q">${esc(c.t || '')}</p>${c.body ? `<div class="tv-sub">${ownHTML(c)}</div>` : ''}` }] });
+  return [S[0], ...arrange(parts, kit, own).flatMap(x => x.list)];
 }
-function renderShow(L) {
+function renderShow(L, kit) {
   stopTimers();
-  const S = slidesOf(L);
+  const S = slidesOf(L, kit);
   host.innerHTML = `<div class="tv" id="tv" style="--h:${(L.s * 37) % 360}">
     <div class="tv-bg">${artSVG(L.s)}</div>
-    <div class="tv-top"><a class="tv-btn" href="#teacher/l/${L.s}" aria-label="سكّر العرض">${I.x}</a><span>${esc(NAME[L.s])}</span><span class="tv-clock" id="tvClock">٠٠:٠٠</span><button class="tv-btn" type="button" id="tvFull" aria-label="ملء الشاشة">${I.full}</button></div>
+    <div class="tv-top"><a class="tv-btn" href="${kit ? (kit.back || '#teacher/l/' + L.s) : '#teacher/l/' + L.s}" aria-label="سكّر العرض">${I.x}</a><span>${esc(NAME[L.s])}</span><span class="tv-clock" id="tvClock">٠٠:٠٠</span><button class="tv-btn" type="button" id="tvFull" aria-label="ملء الشاشة">${I.full}</button></div>
     <div class="tv-slides">${S.map((x, i) => `<section class="tv-s ${x.cls || ''}" data-i="${i}" hidden>${x.html}</section>`).join('')}</div>
     <div class="tv-remote"><button class="tv-btn" type="button" id="tvPrev" aria-label="السابقة">${I.back}</button><div class="tv-dots">${S.map((_, i) => `<button type="button" data-d="${i}" aria-label="شريحة ${AR(i + 1)}"></button>`).join('')}</div><button class="tv-btn" type="button" id="tvNext" aria-label="التالية">${I.next}</button></div>
     <details class="tv-note" id="tvNote"><summary>ملاحظة لك (ما تطلع للطلاب لو كبّرت الشاشة)</summary><p id="tvNoteT"></p></details>
@@ -296,11 +324,15 @@ function renderPlan() {
 
 // ---------- entry points used by app.js ----------
 let host = null, api = {}, sub = '';
-const owns = h => h === 'teacher' || h.startsWith('teacher/');
+const owns = h => h === 'teacher' || h.startsWith('teacher/') || h === 'fasl' || h.startsWith('fasl/');
+const CL_ROUTE = /^(me|kit\/|use\/|k\/|class\/)/;
 const deep = h => /^teacher\/(show|quiz)\//.test(h);
 function show(h, a) {
   api = a || {}; host = $('teacher'); stopTimers(); keyHandler = null;
+  if (typeof CLASSROOM !== 'undefined') CLASSROOM.leave();
+  if (h === 'fasl' || h.startsWith('fasl/')) { sub = h; host.classList.remove('tc-full', 'tc-printing'); return CLASSROOM.show(h, ctx); }
   sub = h === 'teacher' ? '' : h.slice('teacher/'.length);
+  if (CL_ROUTE.test(sub)) { host.classList.remove('tc-full', 'tc-printing'); document.title = 'وضع المعلم'; return CLASSROOM.show(sub, ctx); }
   const m = /^(l|show|q|quiz|print)\/(\d+)(?:\/(\w+))?$/.exec(sub);
   host.classList.toggle('tc-full', deep(h));
   host.classList.toggle('tc-printing', !!(m && m[1] === 'print'));
@@ -313,11 +345,13 @@ function show(h, a) {
     if (!sub.includes('/' + s)) return;
     document.title = NAME[s] + ' · وضع المعلم';
     if (m[1] === 'l') renderLesson(L);
-    else if (m[1] === 'show') renderShow(L);
+    else if (m[1] === 'show') renderShow(L, m[3] === 'kit' && typeof CLASSROOM !== 'undefined' ? CLASSROOM.current(s) : null);
     else if (m[1] === 'q') renderBank(L);
     else if (m[1] === 'quiz') renderQuiz(L);
     else renderPrint(L, SHEETS.some(x => x[0] === m[3]) ? m[3] : 'work');
   }).catch(() => { host.innerHTML = '<p class="rh-loading">ما قدرنا نحمّل الدرس. تأكد من النت وجرّب مرة ثانية.</p>'; });
 }
+// What the class and kits module (classroom.js) borrows from here.
+const ctx = { host: () => host, api: () => api, load, renderLesson, renderShow, segments, kitSegments, head, nav, I, esc, AR, NAME, BY, D, verseWord };
 return { owns, deep, show, count: D.length };
 })();
