@@ -1,0 +1,202 @@
+{
+ "total": 365,
+ "versesHash": "3119d720df95d229",
+ "note": "Draft, not yet reviewed by a scholar. The ayah texts are taken from the Tanzil text (standard spelling) and checked automatically. The meanings are from al-Tafsir al-Muyassar and Tafsir al-Sa'di.",
+ "journeys": [
+  {
+   "id": "tumanina",
+   "name": "Peace of Heart",
+   "tag": "When the worry grows",
+   "days": 30,
+   "hue": 205,
+   "art": 94,
+   "about": "Thirty ayahs that came down to calm hearts that were afraid and grieving before yours. Each day, one ayah to settle something in your chest."
+  },
+  {
+   "id": "dua",
+   "name": "Calling on Allah",
+   "tag": "Talk to your Lord",
+   "days": 30,
+   "hue": 282,
+   "art": 40,
+   "about": "How do you talk to your Lord? Thirty ayahs holding the prayers of the prophets and the righteous, and how the answer came to them."
+  },
+  {
+   "id": "sabr",
+   "name": "Patience",
+   "tag": "When the road gets long",
+   "days": 30,
+   "hue": 28,
+   "art": 12,
+   "about": "Patience isn't just keeping quiet and putting up with things. Thirty ayahs that show you what it really looks like on an ordinary day."
+  },
+  {
+   "id": "tawakkul",
+   "name": "Trusting Allah",
+   "tag": "Do your part, then let go",
+   "days": 30,
+   "hue": 170,
+   "art": 65,
+   "about": "You do your part, and leave the rest to Allah. Thirty ayahs that teach you where your part ends."
+  },
+  {
+   "id": "rizq",
+   "name": "Provision",
+   "tag": "What's yours won't miss you",
+   "days": 30,
+   "hue": 44,
+   "art": 51,
+   "about": "Thirty ayahs that ease your worry about making a living, and teach you how to seek your provision and how to spend it."
+  },
+  {
+   "id": "shukr",
+   "name": "Gratitude",
+   "tag": "See what you have",
+   "days": 30,
+   "hue": 345,
+   "art": 14,
+   "about": "You have more than you imagine. Thirty ayahs that open your eyes to what you have before what you're missing."
+  },
+  {
+   "id": "marifa",
+   "name": "Knowing Allah",
+   "tag": "Get to know your Lord",
+   "days": 30,
+   "hue": 235,
+   "art": 112,
+   "about": "The more you know your Lord, the more you feel at peace with Him. Thirty ayahs in which Allah tells us about Himself."
+  },
+  {
+   "id": "salah",
+   "name": "Prayer and Remembrance",
+   "tag": "Your time with your Lord",
+   "days": 30,
+   "hue": 95,
+   "art": 73,
+   "about": "Prayer, remembrance and the Qur'an are your daily appointments with your Lord. Thirty ayahs that bring their life back to them."
+  },
+  {
+   "id": "tawba",
+   "name": "Turning Back to Allah",
+   "tag": "The door is open",
+   "days": 30,
+   "hue": 150,
+   "art": 9,
+   "about": "However far you've gone, the door is open. Thirty ayahs about coming back, and how Allah welcomes the one who comes back to Him."
+  },
+  {
+   "id": "akhlaq",
+   "name": "Good Character",
+   "tag": "With people",
+   "days": 30,
+   "hue": 10,
+   "art": 49,
+   "about": "Your religion shows in how you treat people. Thirty ayahs about your tongue, your assumptions, your forgiveness and your words with others."
+  },
+  {
+   "id": "ahl",
+   "name": "Home and Family",
+   "tag": "The people closest to you",
+   "days": 30,
+   "hue": 320,
+   "art": 31,
+   "about": "Your mother and father, your home and your relatives. Thirty ayahs about the people closest to you."
+  },
+  {
+   "id": "akhira",
+   "name": "This Life and the Next",
+   "tag": "Everything in its true size",
+   "days": 30,
+   "hue": 258,
+   "art": 57,
+   "about": "This world is sweet, but it isn't everything. Thirty ayahs that put everything in its right size."
+  },
+  {
+   "id": "thabat",
+   "name": "Staying Firm",
+   "tag": "Keep going",
+   "days": 5,
+   "hue": 18,
+   "art": 11,
+   "about": "The last five days of the year: how to stay firm and keep going once the journey is over."
+  }
+ ],
+ "moods": [
+  {
+   "t": "Anxious",
+   "j": [
+    "tumanina",
+    "tawakkul"
+   ]
+  },
+  {
+   "t": "Sad",
+   "j": [
+    "tumanina",
+    "sabr"
+   ]
+  },
+  {
+   "t": "Worn out",
+   "j": [
+    "sabr"
+   ]
+  },
+  {
+   "t": "Unsure what to do",
+   "j": [
+    "tawakkul",
+    "dua"
+   ]
+  },
+  {
+   "t": "Grateful",
+   "j": [
+    "shukr"
+   ]
+  },
+  {
+   "t": "Falling short",
+   "j": [
+    "tawba"
+   ]
+  },
+  {
+   "t": "Worried about my livelihood",
+   "j": [
+    "rizq"
+   ]
+  },
+  {
+   "t": "Upset with someone",
+   "j": [
+    "akhlaq"
+   ]
+  },
+  {
+   "t": "I want to be closer to my Lord",
+   "j": [
+    "marifa",
+    "salah"
+   ]
+  },
+  {
+   "t": "Preoccupied with my family",
+   "j": [
+    "ahl"
+   ]
+  },
+  {
+   "t": "Caught up in this world",
+   "j": [
+    "akhira"
+   ]
+  },
+  {
+   "t": "I need something from my Lord",
+   "j": [
+    "dua"
+   ]
+  }
+ ]
+}

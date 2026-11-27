@@ -1,0 +1,11 @@
+- [arabic] 0.tadabbur: أف kept as "uff" (Saheeh's own word) with a short gloss "like a sigh of irritation".
+- [arabic] 10.tadabbur: الجار ذي القربى explained as the neighbor who is a relative, while Saheeh 4:36 renders it "the near neighbor"; the token was kept and the prose carries the tafsir's meaning.
+- [arabic] 4.tadabbur and 13.tadabbur: the point about the word لي / لنا ("for me", "us") rendered by quoting the Saheeh phrase and naming the word (*li*).
+- [term] 9.tadabbur: الأرحام (Saheeh "the wombs") glossed in prose as ties of kinship / blood relatives.
+- [ruling] 6.tadabbur: al-Sa'di's note that staying in a marriage is not required once separation is unavoidable, translated as is.
+- [ruling] 26.tadabbur: settlement limited to one that "doesn't make the forbidden lawful or the lawful forbidden" (al-Sa'di), translated as is.
+- [aqidah] 18.tadabbur: "the dreams of prophets are true and are revelation", translated literally.
+- [aqidah] 21.tadabbur: descendants raised to their fathers' rank in Paradise (al-Muyassar), translated literally.
+- [other] 22.tadabbur: al-Khidr named as in the Arabic, no added description.
+- [term] 12.tadabbur: التقوى rendered "taqwa (mindfulness of Allah)".
+- [attribute] 15.tadabbur: لطيف خبير kept as Saheeh "Subtle and Acquainted"; al-Sa'di's explanation of His subtle knowledge translated literally.
