@@ -1,0 +1,10 @@
+- [hadith] "If this world weighed, with Allah, as much as the wing of a mosquito..." : the Arabic says "al-Tirmidhi, and he graded it sahih"; rendered "narrated by al-Tirmidhi, who graded it sahih (authentic)".
+- [hadith] 'Umar and the straw mat, "here are Chosroes and Caesar...", "Those are a people whose good things have been hastened for them..." and the other narration (two Sahihs via Ibn Kathir) : meaning translated.
+- [aqidah] al-Sa'di "There is no excuse for this one and those like him, whose ignorance comes from turning away..." : translated as is.
+- [other] Moses' heaviness of tongue "is not a defect in any way" : about a prophet; translated faithfully.
+- [arabic] 43:54 *istakhaffa* : Saheeh "bluffed"; kept the token and explained that the Arabic comes from *khafif*, "light", because the whole "light / have weight" lesson rests on it; "three words" noted as true of the Arabic.
+- [arabic] 43:32 *sukhriyyan* : Saheeh "make use of one another for service"; the Arabic's point (from *taskhir*, not *sukhriyah* mockery) explained in prose.
+- [arabic] 43:36 *ya'shu* / *'asha* : Saheeh "is blinded"; Ibn Kathir's night-blindness explanation kept with the transliteration.
+- [arabic] 43:21 / 43:43 *mustamsikun* / *fastamsik* : Saheeh "adhering" / "adhere"; added the Arabic forms so the "same word" link is visible.
+- [source] 88:7 "neither nourishes nor avails against hunger" inside al-Sa'di's quote : made a token.
+- [term] *fisq* in al-Sa'di's quote under 43:54 : rendered "disobedience" in line with Saheeh's "defiantly disobedient".
