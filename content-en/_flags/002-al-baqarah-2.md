@@ -1,0 +1,9 @@
+- [aqidah] 2:30: "the angels aren't objecting... it's a question" and al-Sa'di's "according to their assumption" translated as is.
+- [aqidah] 2:31: al-Sa'di "He taught him the name and the thing named... *qas'ah* and *qusay'ah*": both words kept in transliteration with glosses; the story's "bowl and little bowl" follows.
+- [aqidah] 2:34: al-Sa'di "the arrogance was the result of the disbelief he was hiding within" and "submit, suspect his own mind" translated as is.
+- [other] Editorial note on naming the tree (wheat, grapes...: no authentic evidence) kept with "needs review"; al-Sa'di "Allah knows best what it is" kept.
+- [aqidah] 2:37 repentance of two kinds (granting success to repent, then accepting it): translated as is; "Allah turns to you twice" kept.
+- [aqidah] 2:48 intercession: "only by Allah's permission, for those Allah is pleased with; the one who disbelieved... no one's intercession will benefit him" (the story's own words) translated as is.
+- [term] *khushu'* (2:45): Saheeh "the humbly submissive"; named once with al-Sa'di's definition.
+- [term] *al-muttaqin* in the recap rendered "the God-conscious", as in the brief's sample title for Episode 1; 2:2 token "those conscious of Allah".
+- [other] 2:47 chosen over 2:122 for the bold ayah here (its place in the surah). Unmarked quotes made tokens: 2:21 (recap), 7:12, 7:23, 2:2, and all unvoweled repeats of 2:30-48.

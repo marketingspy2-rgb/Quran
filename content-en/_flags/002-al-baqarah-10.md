@@ -1,0 +1,12 @@
+- [attribute] 2:255 al-Sa'di on *al-Hayy* ("complete life, which entails all the attributes of the Essence") and *al-Qayyum*: translated literally.
+- [attribute] 2:255 "the Most High in His Essence, above His Throne... risen over His Throne": rendered literally ("risen over His Throne" for مستوٍ على عرشه), without interpretation.
+- [attribute] 2:255 Kursi: Saheeh "His Kursi"; prose adds "(often translated 'the Footstool')". Editorial note "the place of the two Feet" (Ibn 'Abbas), "affirmed as it came, without asking how": translated literally, "without asking how" kept. Please review.
+- [attribute] 2:245 "loan Allah... as if He is saying: I will pay it back": translated as is.
+- [hadith] Ubayy ibn Ka'b (greatest ayah, Muslim), Abu Hurayrah and the devil (al-Bukhari, "He told you the truth, though he is a great liar"), Abu Umamah (al-Nasa'i al-Kubra, Ibn Hibban, Ibn Kathir "its chain meets al-Bukhari's conditions"): translated as is; notes kept with "needs review".
+- [ruling] 2:256 "no compulsion": al-Sa'di's reasons translated; editorial note (no contradiction with the ayahs of jihad) kept with "needs review".
+- [aqidah] 2:254 / 2:255 intercession "only that Allah permits for those He is pleased with": translated as is.
+- [term] *Taghut* kept as in Saheeh, with the short gloss "false objects of worship" added once.
+- [arabic] 6:1: Saheeh "darkness" (singular) hides the plural *al-zulumat* the story's point needs; one clause added: "where the Arabic is again the plural, *al-zulumat*, though Saheeh International renders it there as 'darkness'".
+- [arabic] 2:251 Saheeh renders *al-hikmah* as "prophethood"; the Arabic makes no point of the word, so the token stands without comment.
+- [other] Added "His name in Arabic is Talut" for Saul; Goliath (Jalut), David (Dawud). Editorial notes on the thousands, the chest's contents, and David's sling kept with "needs review".
+- [other] Unmarked quotes made tokens: 2:229, 2:237 (recap), 3:154, 2:46, 3:103, 6:1, 2:255 "except by His permission", and all unvoweled repeats of 2:243-257. Recap "They ask you" (one word in Arabic) left as prose.
