@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import os from 'node:os';
+import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { parseStory, parsePages, parseStoryEn, renderStory, renderSources } from './story.mjs';
 import { translateSource, leftovers } from './i18n.mjs';
@@ -60,7 +61,7 @@ export function loadStories(base = root, en = false) {
 }
 
 function build() {
-  if (EN) croot = stageEn();
+  if (EN) { croot = stageEn(); process.env.QISAS_LANG = 'en'; }
   const stories = loadStories(croot, EN);
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
@@ -118,7 +119,7 @@ function build() {
   // قصص الأنبياء: its own files (prophets/, quran/) and its own script and styles.
   const surahSlug = {};
   for (const s of stories) if (!surahSlug[s.num] || s.ep < surahSlug[s.num].ep) surahSlug[s.num] = s;
-  const pro = buildProphets(out, Object.fromEntries(Object.entries(surahSlug).map(([n, s]) => [n, s.slug])));
+  const pro = buildProphets(out, Object.fromEntries(Object.entries(surahSlug).map(([n, s]) => [n, s.slug])), croot);
   files.push(...pro.files);
   if (pro.stories.length) console.log(`  prophets: ${pro.stories.length} stories, ${pro.stories.reduce((n, s) => n + s.chapters.length, 0)} chapters, ${pro.stories.reduce((n, s) => n + s.words, 0)} words`);
 
@@ -160,7 +161,7 @@ function build() {
   for (const x of extra.hub) console.log(`  ${x.id}: ${x.n} entries`);
 
   let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css');
-  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/app.js');
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.
@@ -172,6 +173,7 @@ function build() {
     for (const f of files) if (f.endsWith('.json') && !/^(words|quran|saheeh)\//.test(f)) { const p = path.join(out, f); fs.writeFileSync(p, trJSON(fs.readFileSync(p, 'utf8'))); }
     tadabburDataX = trJSON(tadabburData); wonDataX = trJSON(wonData); lataifDataX = trJSON(lataifData); extraDataX = trJSON(extraData);
   }
+  if (EN) { try { new vm.Script(js); } catch (e) { throw new Error(`English edition: the page script does not compile after the i18n swaps (check quotes in i18n/en/*.js.json): ${e.message}`); } }
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
   const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
