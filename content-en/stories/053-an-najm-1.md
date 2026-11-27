@@ -32,7 +32,7 @@ But why swear by the stars in order to say that the Prophet ﷺ is truthful? Al-
 
 And he goes on: "If it were not for the knowledge inherited from the prophets, people would be in a darkness more intense than the darkness of the pitch-black night."
 
-Just as the traveller in the desert finds his way by the stars, a person in life finds his way by revelation.
+Just as the traveler in the desert finds his way by the stars, a person in life finds his way by revelation.
 
 {{53:2|Your companion [Muhammad] has not strayed, nor has he erred}}. *Dalal*, "straying," means not knowing the way. And *ghayy*, "erring," means knowing it but not walking on it. And al-Sa'di says that what is meant is to declare the Messenger ﷺ free "of straying in his knowledge and of erring in his intention." In other words, his knowledge is right, and his intention is right.
 

@@ -226,7 +226,7 @@ And remember Surah As-Saff? {{61:2|why do you say what you do not do}}. These pe
 
 Now come the Ansar. The people of Madinah.
 
-*Tabawwa'u al-dara wa al-iman*: "settled in the home and the faith." (Saheeh International: "settled in al-Madinah and [adopted] the faith.") *Tabawwa'a* a place means to live in it and settle there. In other words, they had been living in Madinah, and living in faith, before the Emigrants came to them. And reflect on the expression: faith became like a home. Something you live in.
+*Tabawwa'u al-dara wa al-iman*: "settled in the home and the faith." (Saheeh International: {{59:9|settled in al-Madinah and [adopted] the faith}}.) *Tabawwa'a* a place means to live in it and settle there. In other words, they had been living in Madinah, and living in faith, before the Emigrants came to them. And reflect on the expression: faith became like a home. Something you live in.
 
 And their first description: {{59:9|They love those who emigrated to them}}.
 
@@ -308,7 +308,7 @@ And then: {{59:10|put not in our hearts [any] resentment toward those who have b
 
 *Ghill*, "resentment," means hidden rancor. Something that is in the heart and doesn't show. And remember the description of the Ansar? {{59:9|and find not any want in their breasts}}. It's the same meaning. The Ansar's chests were clean toward the Emigrants. And those who came after them pray to Allah that their hearts will be clean toward everyone. In other words, the surah builds you a chain: a clean chest, handing on to a clean chest, handing on to a clean chest.
 
-And 'A'ishah, may Allah be pleased with her, used to read this ayah and be pained. Ibn Kathir reports that she said: "They were commanded to ask forgiveness for them, and they cursed them!" In other words, the ayah tells you: pray for them. And there are people who, instead of praying for them, started cursing them. The exact opposite of what they were commanded.
+And 'A'ishah, may Allah be pleased with her, used to read this ayah and be pained. Ibn Kathir reports that she said: "They were commanded to ask forgiveness for them, and they reviled them!" In other words, the ayah tells you: pray for them. And there are people who, instead of praying for them, started reviling them. The exact opposite of what they were commanded.
 
 And 'Umar ibn al-Khattab, as he was dying, gave advice to the caliph who would come after him. Ibn Kathir reports that he advised him "concerning the first Emigrants, that he should recognize their right and preserve their honor." And he advised him concerning the Ansar.
 
@@ -351,7 +351,7 @@ In the next episode, Allah will open up the hearts of the hypocrites for you, an
 - The description of the Ansar ("they loved those He loves," "they do not envy the Emigrants...," and "the most complete kind of generosity"): al-Sa'di.
 - The story of the guest ("Is there not a man who will host this one tonight..." through "at so-and-so and so-and-so," and his being named Abu Talhah in Muslim's narration): al-Bukhari and Muslim, via Ibn Kathir.
 - The hadith "And beware of *shuhh*...": Muslim, via Ibn Kathir.
-- The saying of 'A'ishah ("They were commanded to ask forgiveness for them, and they cursed them!"): Ibn Kathir.
+- The saying of 'A'ishah ("They were commanded to ask forgiveness for them, and they reviled them!"): Ibn Kathir.
 - Editorial notes that need review: linking "taking warning" to personal questions; the limits of cutting the palm trees; applying "so that it will not be a perpetual distribution" today; the reference for the story of Ibn Mas'ud; the comparison between the story of the guest and At-Tahrim; the stance toward the Companions; the comparison between Allah "expelling" Banu al-Nadir and the Emigrants being "expelled"; the links to At-Taghabun and As-Saff.
 - Sensitive point: the account of Banu al-Nadir is a historical story caused by the breaking of a covenant; the focus in it is on the general lesson ("the lesson is in the generality of the meaning"), and the reviewer needs to make sure it is not read as a generalization.
 

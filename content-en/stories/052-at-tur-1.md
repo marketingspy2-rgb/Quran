@@ -22,7 +22,7 @@ Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was 
 
 A mountain. But not just any mountain. The mountain where Moses (Musa) heard the speech of Allah.
 
-And do you remember An-Najm (The Star), the surah before this one in our journey? Its last ayah: {{53:62|So prostrate to Allah and worship [Him]}}. And al-Biqa'i said that An-Najm urges you to follow the Prophet ﷺ in his warning, the warning that "(At-Tur) made fall and specified." In other words, At-Tur is the surah that tells you: the punishment "will occur." Not a possibility.
+And do you remember An-Najm (The Star), the surah before this one in our journey? Its last ayah: {{53:62|So prostrate to Allah and worship [Him]}}. And al-Biqa'i said that An-Najm urges you to follow the Prophet ﷺ in his warning, the warning that "(At-Tur) made certain to occur and spelled out." In other words, At-Tur is the surah that tells you: the punishment "will occur." Not a possibility.
 
 And in our journey "Do you see?", At-Tur has an ayah that will shake you: {{52:15|Then is this magic, or do you not see}}.
 
@@ -50,7 +50,7 @@ And {{52:3|In parchment spread open}}. The *raqq*, "parchment," is the leather t
 
 Look at the word: *basir*, "one who sees." The Book is open, for anyone who has eyes to see.
 
-**The frequented House** (*al-bayt al-ma'mur*): this is a house in the heavens. Ibn Kathir mentioned the hadith in al-Bukhari and Muslim about the Night Journey (*al-Isra'*): "Then I was raised up to the Frequented House, and every day seventy thousand enter it, and they never return to it, until the last of them."
+**The frequented House** (*al-bayt al-ma'mur*): this is a house in the heavens. Ibn Kathir mentioned the hadith in al-Bukhari and Muslim about the Night Journey (*al-Isra'*): "Then I was raised up to the Frequented House, and every day seventy thousand enter it, and they never return to it again: it is the last [turn] they will have."
 
 Think about that number. Every day, seventy thousand angels go in, and they never come back. Day after day. How many angels are there? No one knows their number except Allah.
 
@@ -68,7 +68,7 @@ Think about it. The sea is much bigger than the dry land. Why doesn't it cover i
 
 Al-Biqa'i has a clever observation. He says the punishment Allah swore about is "more firmly established and more certain" than all of these things. That is:
 
-The mountain? It can be torn down. The book written on paper or leather? It can be washed away or burned, though as for the words of Allah themselves, al-Biqa'i says of them: "there is no changer of His words." The house? It can fall into ruin. The roof? It can come down. And the sea? It can overflow.
+The mountain? It can be torn down. The book written on paper or leather? It can be washed away or burned, though as for the words of Allah themselves, al-Biqa'i says of them: "{{18:27|there is no changer of His words}}." The house? It can fall into ruin. The roof? It can come down. And the sea? It can overflow.
 
 All these solid things you see can change. But what Allah swore about does not change. (An understanding of al-Biqa'i's words; an editorial note that needs review.)
 
@@ -108,7 +108,7 @@ Do you see? The very things Allah swore by will move on the Day of Resurrection.
 
 Imagine. The sky is going to sway, and the mountains are going to move, and they are "amusing themselves."
 
-## "This is the Fire"
+## {{52:14|This is the Fire}}
 
 {{52:13|The Day they are thrust toward the fire of Hell with a [violent] thrust, [its angels will say]}}
 
@@ -118,7 +118,7 @@ Imagine. The sky is going to sway, and the mountains are going to move, and they
 
 And {{52:14|This is the Fire}}. Right in front of them. They can see it.
 
-## "Or do you not see"
+## {{52:15|Or do you not see}}
 
 {{52:15|Then is this magic, or do you not see}}
 
@@ -202,7 +202,7 @@ Think about it. What spoils gatherings most in this world? Empty talk, backbitin
 
 And compare: the people of the Fire were {{52:12|in [empty] discourse amusing themselves}}. And the people of Paradise are in a gathering with {{52:23|no ill speech}}.
 
-## "We were previously"
+## {{52:26|We were previously}}
 
 {{52:25|And they will approach one another, inquiring of each other}}
 
@@ -246,7 +246,7 @@ In the next episode, the surah turns to the deniers in this world. And it asks t
 - The naming of the surah: al-Tafsir al-Muyassar.
 - The Mount ("Allah spoke on it to Moses..."), the Book inscribed ("the Preserved Tablet..." or "the Noble Qur'an..."), "apparent, not hidden...", "a roof for the creatures", the sea filled ("filled with water...", "even though the course of nature...", "the one set ablaze..."), "because the power of Allah cannot be overcome...", "sways" and "move along", "then what of the weak son of Adam?!", "wading into falsehood", "thrust", "Then is this magic" ("Is this magic with no reality to it...", "that both are ruled out", "Rather, Allah's proof had been established against them"), "patience will not benefit you...", "to combine encouragement and warning...", "enjoying", "So He provided them with what they love...", "thrones lined up", "*'in*", joining the descendants ("For the Fire is the abode of justice..."), "no ill speech or commission of sin", those asking each other ("about the matters of the world...", "fearful and anxious...", "with guidance and success", "the supplication of worship and the supplication of asking"): al-Sa'di.
 - The hadith of Jubayr ibn Mut'im ("I heard the Prophet ﷺ recite At-Tur in the sunset prayer...", and "My heart almost flew," al-Bukhari), the hadith of the Frequented House (agreed upon by al-Bukhari and Muslim), "the Ka'bah of the people of the seventh heaven", Abraham "leaning his back against the Frequented House...", the report about 'Umar (Ibn Abi al-Dunya), and the saying of Ibn 'Abbas on joining the descendants: Ibn Kathir.
-- "(At-Tur) made fall and specified" (from the aim of An-Najm), and "more firmly established and more certain": al-Biqa'i, Nazm al-Durar.
+- "(At-Tur) made certain to occur and spelled out" (from the aim of An-Najm), and "more firmly established and more certain": al-Biqa'i, Nazm al-Durar.
 - Editorial notes that need review: the understanding of al-Biqa'i's words on the five oaths; the chain of the report about 'Umar; the description of the *hur 'in*; the link between "Then is this magic" and "Passing magic" in Al-Qamar; the link between "fearful" and "But for he who has feared the position of his Lord."
 
 </details>

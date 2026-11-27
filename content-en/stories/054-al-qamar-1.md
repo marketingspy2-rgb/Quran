@@ -48,9 +48,9 @@ Here is the answer to our question. People saw the moon split. What did they say
 
 "Magic."
 
-And al-Sa'di tells the whole story. Quraysh said: Muhammad has bewitched us. But there's a way we can make sure. "Ask whoever comes to you from travelling." In other words, the travellers who were outside Makkah that night. If Muhammad had bewitched us who are here, he couldn't bewitch those who were far away.
+And al-Sa'di tells the whole story. Quraysh said: Muhammad has bewitched us. But there's a way we can make sure. "Ask whoever comes to you from traveling." In other words, the travelers who were outside Makkah that night. If Muhammad had bewitched us who are here, he couldn't bewitch those who were far away.
 
-"So they asked everyone who arrived, and they told them that it had happened." In other words, even the travellers had seen it!
+"So they asked everyone who arrived, and they told them that it had happened." In other words, even the travelers had seen it!
 
 And what did they say after that? They said: {{54:2|Passing magic}}. The word *mustamirr*, which Saheeh International renders as "passing," is understood here as "continuing," "ongoing": in other words, he bewitched us, and he bewitched everyone else too!
 
@@ -168,7 +168,7 @@ In other words, the ayah isn't only a question. It's an offer. Allah is telling 
 
 And you, right now, are reading this story so you can understand a surah. That means you've answered the question. You are one who remembers, a *muddakir*.
 
-## The second story: 'Ad
+## The second story: 'Aad
 
 {{54:18|Aad denied; and how [severe] were My punishment and warning}}
 
@@ -176,13 +176,13 @@ And you, right now, are reading this story so you can understand a surah. That m
 
 {{54:20|Extracting the people as if they were trunks of palm trees uprooted}}
 
-Notice that the story of 'Ad is very short. Just two ayahs about the punishment. As if it's saying: the story is well known, it doesn't need details.
+Notice that the story of 'Aad is very short. Just two ayahs about the punishment. As if it's saying: the story is well known, it doesn't need details.
 
 {{54:19|a screaming wind}}: al-Sa'di says: "extremely violent." And it went on, he says, {{69:7|for seven nights and eight days in succession}}.
 
 {{54:20|Extracting the people}}. It tears them out of the ground. Al-Sa'di says: "So it lifts them up into the air of the sky, then smashes them against the ground."
 
-And {{54:20|as if they were trunks of palm trees uprooted}}. Anyone who has lived in the Gulf knows this picture. When a palm tree falls and is torn out from its roots, the long trunk is left lying on the ground, hollow. And 'Ad were known for how tall their bodies were. So they became like fallen palm trunks.
+And {{54:20|as if they were trunks of palm trees uprooted}}. Anyone who has lived in the Gulf knows this picture. When a palm tree falls and is torn out from its roots, the long trunk is left lying on the ground, hollow. And 'Aad were known for how tall their bodies were. So they became like fallen palm trunks.
 
 And al-Sa'di comments: "How insignificant creatures are to Allah when they disobey His command!"
 
@@ -244,9 +244,9 @@ And a third time.
 
 ## Where have we got to?
 
-Three stories. Noah, 'Ad and Thamud. And each one ends with the same question.
+Three stories. Noah, 'Aad and Thamud. And each one ends with the same question.
 
-And notice something in the three stories. Every people had something they "saw": Noah's people saw a prophet calling them night and day. 'Ad saw Hud. And Thamud saw a she-camel with their own eyes, drinking and being milked.
+And notice something in the three stories. Every people had something they "saw": Noah's people saw a prophet calling them night and day. 'Aad saw Hud. And Thamud saw a she-camel with their own eyes, drinking and being milked.
 
 And all of them, like Quraysh on the night of the moon, saw and didn't see.
 
@@ -256,7 +256,7 @@ And in the next episode, two more stories. And in one of them, the eyes themselv
 <summary>Sources</summary>
 
 - The naming of the surah: al-Tafsir al-Muyassar.
-- The place of the splitting of the moon ("One piece over the mountain of Abu Qubays..."), asking the travellers ("Ask whoever comes to you from travelling" and "So they asked everyone who arrived..."), "And this is the kind of brazen lie...," "So the pronoun did not refer back to the splitting of the moon," "For if their aim had been to follow guidance...," "for every matter is a [time of] settlement," "deterrence," the Caller being Israfil, "Their eyes humbled," "locusts spreading," "a difficult Day," the story of Noah ("because they claimed that the idolatry and misguidance...," "Indeed, I am overpowered," "pouring down," the oven, the "nails," and "Sailing under Our observation"), "made the Qur'an easy for remembrance" ("its words for memorizing and reciting...," "the easiest of all sciences and the most exalted of them," and "Is there any seeker of knowledge, so that he may be helped in it?"), the story of 'Ad, and the story of Thamud ("How can we follow a human being...," "For they scorned...," the she-camel, and "the most wretched of the tribe"): al-Sa'di.
+- The place of the splitting of the moon ("One piece over the mountain of Abu Qubays..."), asking the travelers ("Ask whoever comes to you from traveling" and "So they asked everyone who arrived..."), "And this is the kind of brazen lie...," "So the pronoun did not refer back to the splitting of the moon," "For if their aim had been to follow guidance...," "for every matter is a [time of] settlement," "deterrence," the Caller being Israfil, "Their eyes humbled," "locusts spreading," "a difficult Day," the story of Noah ("because they claimed that the idolatry and misguidance...," "Indeed, I am overpowered," "pouring down," the oven, the "nails," and "Sailing under Our observation"), "made the Qur'an easy for remembrance" ("its words for memorizing and reciting...," "the easiest of all sciences and the most exalted of them," and "Is there any seeker of knowledge, so that he may be helped in it?"), the story of 'Aad, and the story of Thamud ("How can we follow a human being...," "For they scorned...," the she-camel, and "the most wretched of the tribe"): al-Sa'di.
 - The hadith of Ibn Mas'ud on the splitting of the moon (al-Bukhari 3636, Muslim 2800), the hadith of Anas ("what remains of this world...," whose chain Ibn Kathir discussed), and the explanation of "like the dry twig fragments of an [animal] pen" with the saying of Ibn Zayd: Ibn Kathir.
 - Editorial notes that need review: the chain of the hadith of Anas; applying Noah's supplication; the link between "Their eyes humbled" and seeing the moon; linking *al-dhikr* in the story of Thamud to the ayah about making the Qur'an easy.
 

@@ -184,7 +184,7 @@ This is the sentence the whole of Al-Hashr was proving. Remember? Al-Biqa'i said
 
 "Cannot be resisted" (*la yumana'*). The word again. Banu al-Nadir thought their fortresses were *mani'atuhum*, would "protect them" and hold Allah back. And Allah is saying: I am the One whom nothing can hold back.
 
-So, since we're reading in reverse order, we saw the proof before the promise. We saw in Al-Hashr how Allah overcame, and then we reached the ayah that says: {{58:21|Allah has written, "I will surely overcome}}.
+So, since we're reading in reverse order, we saw the proof before the promise. We saw in Al-Hashr how Allah overcame, and then we reached the ayah that says: {{58:21|Allah has written, "I will surely overcome, I and My messengers."}}
 
 ## The hardest test
 
@@ -246,7 +246,7 @@ Then At-Taghabun. The day you discover you were the one who lost out. And your w
 
 Then Al-Munafiqun. People who swear, and Allah testifies that they are liars. And young Zayd ibn Arqam, whom nobody believed, and Allah confirmed he was telling the truth.
 
-Then Al-Jumu'ah (Friday). A sermon, and a caravan, and people who left the words behind and went off to trade. {{62:11|and left you standing}}.
+Then Al-Jumu'ah (Friday). A sermon, and a caravan, and people who left the sermon and went off to trade. {{62:11|and left you standing}}.
 
 Then As-Saff (The Ranks). {{61:2|why do you say what you do not do}}. And {{61:4|a [single] structure joined firmly}}.
 

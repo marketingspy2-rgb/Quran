@@ -86,7 +86,7 @@ The Arabic word for "the tillers" here is *al-kuffar*, which usually means "the 
 
 And then? {{57:20|then it dries}}. In other words, it withers. {{57:20|and you see it turned yellow}}. "You see" once again. See it with your own eyes: the green has turned yellow. {{57:20|then it becomes [scattered] debris}}. In other words, it breaks apart and turns into straw.
 
-Ibn Kathir applies it to people: "And man is like that: at the beginning of his life and in the vigour of his youth he is fresh and tender, supple of limb, beautiful to look at. Then he begins to reach middle age, and his nature changes and some of his strength runs out. Then he grows old and becomes a very old man, weak in strength, slow of movement, defeated by the smallest thing."
+Ibn Kathir applies it to people: "And man is like that: at the beginning of his life and in the vigor of his youth he is fresh and tender, supple of limb, beautiful to look at. Then he begins to reach middle age, and his nature changes and some of his strength runs out. Then he grows old and becomes a very old man, weak in strength, slow of movement, defeated by the smallest thing."
 
 Picture a photo of your grandfather when he was young. And a photo of him today. The same person. But the crop has turned yellow.
 
@@ -124,7 +124,7 @@ Why did Allah tell you that everything is written? The ayah says: for something 
 
 {{57:23|In order that you not despair over what has eluded you}}. In other words, so that you don't grieve over something that's gone with a grief that breaks you. A job you didn't get, a deal you lost, a chance that slipped away. It was written that it wouldn't come to you.
 
-{{57:23|and not exult [in pride] over what He has given you}}. In other words, so that you don't rejoice with a joy that makes you overstep. Al-Sa'di makes clear what kind of joy is forbidden: "the joy of arrogance and insolence; because they know that they did not attain it by their own power and strength, but attained it only by the bounty and favour of Allah."
+{{57:23|and not exult [in pride] over what He has given you}}. In other words, so that you don't rejoice with a joy that makes you overstep. Al-Sa'di makes clear what kind of joy is forbidden: "the joy of arrogance and insolence; because they know that they did not attain it by their own power and strength, but attained it only by the bounty and favor of Allah."
 
 But does that mean you never grieve and never rejoice? No. 'Ikrimah said a beautiful thing, which Ibn Kathir quotes: "There is no one who does not rejoice and grieve, but make your joy gratitude and your grief patience."
 
@@ -148,7 +148,7 @@ And then, a new sentence: {{57:25|And We sent down iron}}.
 
 Why iron here? Because the Scripture and the balance are enough for a person who wants to listen. But there are people who don't listen. They oppress, and they transgress. And that's where iron comes in.
 
-{{57:25|wherein is great military might}}. Al-Sa'di says: "of the tools of war, such as weapons and armour." In other words, the force that protects justice.
+{{57:25|wherein is great military might}}. Al-Sa'di says: "of the tools of war, such as weapons and armor." In other words, the force that protects justice.
 
 {{57:25|and benefits for the people}}. Al-Sa'di says: "That is what is seen of its benefit in all kinds of industries, crafts, vessels and ploughing tools, so much so that hardly anything exists that does not need iron."
 

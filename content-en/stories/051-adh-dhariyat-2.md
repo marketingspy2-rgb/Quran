@@ -2,13 +2,13 @@
 
 # Adh-Dhariyat: Episode 2 (Ayahs 31 to 60)
 
-Abraham (Ibrahim), peace be upon him, is sitting with his guests. He has realised they are angels. They have given him the good news of a son. And his wife is still astonished with joy.
+Abraham (Ibrahim), peace be upon him, is sitting with his guests. He has realized they are angels. They have given him the good news of a son. And his wife is still astonished with joy.
 
 But something is on his mind. Angels? At my house? There must be a bigger reason.
 
 And from here, from this question, the twenty-seventh juz' (one of the thirty equal parts of the Qur'an) begins.
 
-## "Then what is your business"
+## {{51:31|Then what is your business}}
 
 {{51:31|[Abraham] said, "Then what is your business [here], O messengers}}
 
@@ -26,7 +26,7 @@ Abraham understood that these guests hadn't come only for the good news. There w
 
 {{51:33|stones of clay}}. In other words, clay that had turned to stone.
 
-And {{51:34|Marked}} (*musawwamah*). That means labelled. And al-Sa'di says: "marked, on every stone the name of the one it was for." Imagine. Every stone with one person's name written on it. Not a single stone falls by mistake.
+And {{51:34|Marked}} (*musawwamah*). That means labeled. And al-Sa'di says: "marked, on every stone the name of the one it was for." Imagine. Every stone with one person's name written on it. Not a single stone falls by mistake.
 
 And do you remember Surah Al-Qamar (The Moon)? {{54:49|Indeed, all things We created with predestination}}. Even the stones have their measure. Each one has its owner.
 
@@ -120,7 +120,7 @@ And {{51:48|excellent is the preparer}}. Allah praises Himself. Excellent is the
 
 Think about it. Everything Allah created has a pair and a counterpart. As for Allah, glorified is He, He is the One, the Unique, with nothing like Him and no equal. And this is the lesson: {{51:49|perhaps you will remember}}. And Ibn Kathir says: "so that you know that the Creator is One, with no partner."
 
-## "So flee to Allah"
+## {{51:50|So flee to Allah}}
 
 {{51:50|So flee to Allah. Indeed, I am to you from Him a clear warner}}
 
@@ -144,7 +144,7 @@ What do you flee from? Al-Sa'di says: "fleeing from ignorance to knowledge, from
 
 And notice: {{51:50|Indeed, I am to you from Him a clear warner}}. It is repeated twice, one after the other. Once after {{51:50|So flee to Allah}}. And once after {{51:51|And do not make [as equal] with Allah another deity}}. And al-Sa'di says that leaving shirk (associating partners with Allah) "is the foundation of fleeing to Him."
 
-## "Did they suggest it to them?"
+## {{51:53|Did they suggest it to them?}}
 
 {{51:52|Similarly, there came not to those before them any messenger except that they said, "A magician or a madman}}
 

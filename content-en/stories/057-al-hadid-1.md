@@ -10,7 +10,7 @@ Now we're starting a new juz' (one of the thirty parts the Qur'an is divided int
 
 Do you see?
 
-You'll notice it in every surah. In Al-Waqi'ah (The Inevitable Event), Allah asks you four times: "Have you seen?" Did you see? In At-Tur (The Mount): {{52:15|Then is this magic, or do you not see}}. In An-Najm (The Star), the Prophet ﷺ saw something tremendous, and Allah says: {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And at the last stop, in Adh-Dhariyat (The Winnowing Winds), comes the ayah (verse) we'll close the whole juz' with: {{51:21|And in yourselves. Then will you not see}}.
+You'll notice it in every surah. In Al-Waqi'ah (The Inevitable Event), Allah asks you four times: "Have you seen?" Did you see? In At-Tur (The Mount): {{52:15|Then is this magic, or do you not see}}. In An-Najm (The Star), the Prophet ﷺ saw something tremendous, and Allah says: {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And at the last stop, in Adh-Dhariyat (The Winds That Scatter), comes the ayah (verse) we'll close the whole juz' with: {{51:21|And in yourselves. Then will you not see}}.
 
 It's as if this juz' takes your head in its hands, turns it, and says: look. See. The signs are all around you, everywhere.
 
@@ -40,7 +40,7 @@ Al-Sa'di says that in the ayah there is "a statement that all created things, ab
 
 {{57:2|His is the dominion of the heavens and earth. He gives life and causes death, and He is over all things competent}}
 
-## The First and the Last, the Ascendant and the Intimate
+## {{57:3|The First and the Last, the Ascendant and the Intimate}}
 
 {{57:3|He is the First and the Last, the Ascendant and the Intimate, and He is, of all things, Knowing}}
 

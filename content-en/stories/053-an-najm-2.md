@@ -80,7 +80,7 @@ Ibn Kathir says: "As for supplication and charity, there is consensus that they 
 
 But recitation? Ibn Kathir mentioned that al-Shafi'i drew from this ayah "that the reward of recitation, when gifted, does not reach the dead."
 
-And al-Sa'di has a different view. He says that using the ayah as proof that it doesn't reach them "is open to question," because "the ayah only shows that man has nothing except what he strove for himself," "and there is nothing in it to show that he does not benefit from the striving of someone else, if that other person gifts it to him." And he gives an example: just as "man owns no wealth except what is in his possession," yet that doesn't stop him from owning something that someone gave him as a gift.
+And al-Sa'di has a different view. He says that using the ayah as proof that it doesn't reach them "is open to question," because "the ayah only shows that {{53:39|there is not for man except that [good] for which he strives}} himself," "and there is nothing in it to show that he does not benefit from the striving of someone else, if that other person gifts it to him." And he gives an example: just as "man owns no wealth except what is in his possession," yet that doesn't stop him from owning something that someone gave him as a gift.
 
 And Ibn Kathir mentioned a hadith in Sahih Muslim: "When a person dies, his deeds are cut off except for three: a righteous child who prays for him, ongoing charity after him, or knowledge that is benefited from." And he said that these three "are, in reality, part of his own striving, toil and work."
 
@@ -142,7 +142,7 @@ In other words, the star they used to worship: Allah is its Lord. And remember t
 
 {{53:54|And covered them by that which He covered}}
 
-The same nations as in Surah Al-Qamar (The Moon): 'Ad, Thamud, the people of Noah (Nuh), and the people of Lot (Lut). But here in a few lines. And in Al-Qamar in detail.
+The same nations as in Surah Al-Qamar (The Moon): 'Aad, Thamud, the people of Noah (Nuh), and the people of Lot (Lut). But here in a few lines. And in Al-Qamar in detail.
 
 It's as if An-Najm reminds you of them quickly, and Al-Qamar comes after it and gives the details. And this is what al-Biqa'i said: that Al-Qamar came as "an explanation of the end of An-Najm."
 
@@ -226,7 +226,7 @@ And in the middle, the eye of the Prophet ﷺ did not swerve as it saw the great
 
 ## What's coming next
 
-Al-Biqa'i says that the aim of An-Najm includes "urging people to follow the Prophet ﷺ in his warning, which Surah Qaf made clear, Adh-Dhariyat (The Winds That Scatter) confirmed, and At-Tur (The Mount) made happen and specified."
+Al-Biqa'i says that the aim of An-Najm includes "urging people to follow the Prophet ﷺ in his warning, which Surah Qaf made clear, Adh-Dhariyat (The Winds That Scatter) confirmed, and At-Tur (The Mount) made certain to occur and spelled out."
 
 The warning came in Qaf, was confirmed in Adh-Dhariyat, and was made to happen in At-Tur. And this is the order of our coming journey, in reverse: At-Tur, then Adh-Dhariyat.
 

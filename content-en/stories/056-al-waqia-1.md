@@ -16,9 +16,9 @@ Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was 
 
 *Al-Waqi'ah* comes from *waqa'a*, to fall, to happen. The thing that "falls," meaning it happens and is settled. It's as if the very name of the Resurrection is telling you: this is something that will happen, for certain. Not a possibility.
 
-And in Ibn Kathir there is a hadith (a report of the Prophet's words), from Ibn 'Abbas, that Abu Bakr said to the Prophet ﷺ: "O Messenger of Allah, you have gone grey!" In other words, your hair has turned white. And he ﷺ said: "Hud, Al-Waqi'ah, Al-Mursalat, 'Amma yatasa'alun (An-Naba') and Idha al-shamsu kuwwirat (At-Takwir) have made me grey." Al-Tirmidhi reported it and said: "hasan gharib" (hasan means good, acceptable; *gharib* means it comes through a single chain).
+And in Ibn Kathir there is a hadith (a report of the Prophet's words), from Ibn 'Abbas, that Abu Bakr said to the Prophet ﷺ: "O Messenger of Allah, you have gone gray!" In other words, your hair has turned white. And he ﷺ said: "Hud, Al-Waqi'ah, Al-Mursalat, 'Amma yatasa'alun (An-Naba') and Idha al-shamsu kuwwirat (At-Takwir) have made me gray." Al-Tirmidhi reported it and said: "hasan gharib" (hasan means good, acceptable; *gharib* means it comes through a single chain).
 
-This surah is one of the surahs that made the Prophet's ﷺ hair turn grey. From the weight of what's in it.
+This surah is one of the surahs that made the Prophet's ﷺ hair turn gray. From the weight of what's in it.
 
 And do you remember Al-Hadid (The Iron), which came before it on our journey? Al-Hadid began with {{57:1|Whatever is in the heavens and earth exalts Allah}}. And Al-Waqi'ah, as you'll see, ends with {{56:96|So exalt the name of your Lord, the Most Great}}. Since we're reading in reverse order, we've stepped back one step and found the command whose answer came in Al-Hadid.
 
@@ -122,7 +122,7 @@ A drink. But not like the drinks of this world. {{56:19|No headache will they ha
 
 {{56:24|As reward for what they used to do}}
 
-{{56:23|pearls well-protected}}. In other words, a pearl kept safe in its shell, which no one has touched, and which no dust or sun has reached. Al-Sa'di says: "hidden from eyes, wind and sun, whose colour is the most beautiful of colours."
+{{56:23|pearls well-protected}}. In other words, a pearl kept safe in its shell, which no one has touched, and which no dust or sun has reached. Al-Sa'di says: "hidden from eyes, wind and sun, whose color is the most beautiful of colors."
 
 {{56:24|As reward for what they used to do}}. Al-Sa'di says: "Just as their deeds were good, Allah made their reward good."
 
@@ -282,7 +282,7 @@ And the surah hasn't yet asked you its big question. Because in the next episode
 <summary>Sources</summary>
 
 - The reason for the name ("It was named Al-Waqi'ah because it opens with *al-waqi'ah*..."): al-Muyassar.
-- The hadith "Hud, Al-Waqi'ah... have made me grey": al-Tirmidhi ("hasan gharib"), from Ibn Kathir.
+- The hadith "Hud, Al-Waqi'ah... have made me gray": al-Tirmidhi ("hasan gharib"), from Ibn Kathir.
 - The sayings of Muhammad ibn Ka'b and al-Suddi on "It will bring down [some] and raise up [others]," "And likewise He divided them into these three kinds at the end of the surah, at the time of their death throes," Ibn 'Abbas's saying on *hinth*, al-Suddi's saying on *al-him*, and "That is: this that We have described is their hospitality...": Ibn Kathir.
 - The hadith "In Paradise there is a tree in whose shade a rider can travel for a hundred years...": al-Bukhari and Muslim, from Ibn Kathir.
 - The Bedouin's narration about the lote tree ("Does Allah not say: 'among lote trees with thorns removed'..."): from Ibn Kathir.

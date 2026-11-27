@@ -40,7 +40,7 @@ Then he went out. He sat with his people for a while. Then he came back, and he 
 
 In other words: no. You said something serious. We're not going back to how things were until we know Allah's ruling on it.
 
-So she went out. She went to her neighbour and borrowed some clothes from her. In other words, she didn't even have a decent garment of her own to go out in. And she went to the Prophet ﷺ.
+So she went out. She went to her neighbor and borrowed some clothes from her. In other words, she didn't even have a decent garment of her own to go out in. And she went to the Prophet ﷺ.
 
 ## "You are to me like my mother's back"
 

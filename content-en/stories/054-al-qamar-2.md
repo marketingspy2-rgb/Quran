@@ -2,7 +2,7 @@
 
 # Al-Qamar: Episode 2 (Ayahs 33 to 55)
 
-Three stories are over. Noah, 'Ad and Thamud. And after each one: {{54:17|so is there any who will remember}}.
+Three stories are over. Noah, 'Aad and Thamud. And after each one: {{54:17|so is there any who will remember}}.
 
 And now the fourth story. It is the story in which eyes are wiped out.
 
