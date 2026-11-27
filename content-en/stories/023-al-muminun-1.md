@@ -204,7 +204,7 @@ And the resurrection? He said *tub'athun*, "you will be resurrected," without th
 
 {{23:17|And We have created above you seven layered heavens, and never have We been of [Our] creation unaware}}.
 
-The seven *tara'iq*, "layered heavens," al-Sa'di says, are "seven heavens, one above the other."
+The seven *tara'iq*, "layered heavens," al-Sa'di says, are "{{67:3|seven heavens in layers}}," one above the other.
 
 {{23:17|and never have We been of [Our] creation unaware}}. And al-Sa'di says: "and We do not forget a single atom in the depths of the seas or the far edges of the deserts."
 

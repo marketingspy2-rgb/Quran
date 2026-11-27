@@ -150,7 +150,7 @@ Quraysh used to say: where's this punishment you keep scaring us with? Bring it!
 
 And the answer: Allah never breaks His promise. But time with Him isn't like your time.
 
-And al-Sa'di mentions two meanings. The first is that the Day of Resurrection is long and severe. And the second: "And it may mean that Allah is Forbearing, and even if they hasten the punishment, a day with Him is like a thousand years of those which you count."
+And al-Sa'di mentions two meanings. The first is that the Day of Resurrection is long and severe. And the second: "And it may mean that Allah is Forbearing, and even if they hasten the punishment, a day with Him is {{22:47|like a thousand years of those which you count}}."
 
 And he says: "For Allah gives respite for long periods, but He does not neglect."
 

@@ -144,7 +144,7 @@ Think about it. Every night you sleep. And you have no idea what's happening aro
 
 {{21:44|We have provided good things for these [disbelievers] and their fathers until life was prolonged for them}}.
 
-Here's the reason. Al-Sa'di says: "And the time grew long for them, so their hearts hardened."
+Here's the reason. Al-Sa'di says, in words that echo Surah Al-Hadid: "{{57:16|and a long period passed over them, so their hearts hardened}}."
 
 In other words, when a person lives a long, comfortable life, he forgets. He feels he's going to live forever.
 

@@ -62,7 +62,7 @@ The second door: the eye.
 
 And notice: He started with the men. Before the women.
 
-*Yaghuddu*, "reduce," means to lower one's gaze. And al-Sa'di says this is about looking at "what should be covered (*'awrat*), and at women who are not one's close relatives."
+*Yaghuddu*, "reduce," means to lower one's gaze. And al-Sa'di says this is about looking at "what should be covered (*'awrat*), and at women who are not one's *mahram*" (that is, women outside the close family he can never marry).
 
 And here al-Sa'di notices something precise in the language. He said *yaghuddu min absarihim*, "reduce *some* of their vision." He didn't say *yaghuddu absarahum*, "lower their gaze" outright. The little word *min* means "some of."
 

@@ -20,7 +20,7 @@ But before we start, let me give you something to watch for. Two words: *nada*, 
 
 The first time: he called, so We responded.
 
-And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), mentions that Noah (Nuh) "remained among them a thousand years less fifty, calling them to the worship of Allah." And he called them "in secret and openly, by night and by day."
+And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), mentions that Noah (Nuh) "{{29:14|remained among them a thousand years minus fifty years}}, calling them to the worship of Allah." And he called them "in secret and openly, by night and by day."
 
 Nine hundred and fifty years. And after that, he called out.
 

@@ -112,7 +112,7 @@ And the fifth time: {{24:9|that the wrath of Allah be upon her if he was of the 
 
 And notice the difference: the husband calls the curse down on himself. And the wife, the wrath. (Some scholars of tafsir mention a wisdom behind this difference, and al-Sa'di does not touch on it here, an editorial note that needs review.)
 
-And after the li'an? Al-Sa'di says that "he separates the two of them," and says: forever.
+And after the li'an? Al-Sa'di says that "the two of them are separated," and says: forever.
 
 In other words, there's no going back. This is the view of the majority of scholars, and there is an authentic (*sahih*) hadith on it, and there is a difference of opinion in fiqh on the question.
 

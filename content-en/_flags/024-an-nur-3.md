@@ -12,3 +12,4 @@
 - [ruling] [other] slavery: mukatabah, "the wealth of Allah", the prohibition of forcing slave girls into prostitution; the Arabic's framing ("slavery existed all over the world; Islam opened many doors to freeing slaves") and its editorial note kept as is, nothing softened or added.
 - [other] Honorific: "our mother 'A'ishah (may Allah be pleased with her)" as the Arabic has رضي الله عنها.
 - [other] Unmarked ayah 24:1 made a token.
+- [ruling] 24:33 mukatabah: the Arabic says the ayah "commands the masters to agree" (تأمر السادة يوافقون); whether granting the contract is obligatory or recommended is a known fiqh difference (the majority hold it recommended). Translated faithfully as a command; reviewer may want to check. (added in review stories-r5)
