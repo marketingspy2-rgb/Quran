@@ -1,0 +1,7 @@
+- [hadith] Ja'far's words to the Negus: "He is the servant of Allah and His Messenger, and His spirit, and His word which He directed to Mary, the virgin, the chaste." The phrase "وكلمته ألقاها إلى مريم" is the wording of 4:171, so it is given as a 4:171 token inside the quote; the rest translated by meaning. The Arabic marks the story details as needing checking.
+- [arabic] "my head has filled with white" (19:4): the Arabic image *ishta'ala al-ra'su shayba* ("the head has blazed with grey hair") is lost in Saheeh; explained in prose.
+- [arabic] "take the Scripture with determination" (19:12): the Arabic *bi-quwwah* is literally "with strength", and the commentary builds on that word; kept the token and explained.
+- [arabic] the name *Yahya* ("he lives"): added a short gloss so al-Sa'di's point about the name matching its bearer makes sense in English; Saheeh says "John".
+- [aqidah] "this is one of the means most beloved to Allah" (al-Sa'di on seeking nearness, *tawassul*, through one's weakness and through Allah's past favors): rendered "sought nearness to Allah through".
+- [source] Sources line: al-Sa'di's available copy says "Madinan" while the well-known view is Makkan; kept as in the Arabic.
+- [other] Sufyan ibn 'Uyaynah's saying about the three loneliest moments (via Ibn Kathir): translated by meaning.
