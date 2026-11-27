@@ -199,7 +199,7 @@ Then he made his decision:
 
 He'll leave the whole place. And look at the word [[19:48|I expect]]. The Arabic word is 'asa, which literally means "perhaps" or "it may be." Even while praying to his Lord, he didn't speak with certainty. He said: perhaps I won't be unhappy in calling on Him. Humble before his Lord, even as he walks out of his house, thrown out.
 
-All right, so why was it Surah Maryam, of all surahs, that told this scene in such detail and with such tenderness, when you won't find it like this in any other surah? Look at what comes before it in the surah. First Zechariah (Zakariyya), an old man praying to his Lord for a son. After him Mary (Maryam), a mother carrying her son and facing her people. After her Jesus (Isa), a child speaking in the cradle about his devotion to his mother. The whole surah is households: fathers and mothers and children. And the words mercy and the Most Merciful (al-Rahman) are repeated in it from the very start. So when it reached Abraham, it didn't choose the axe or the fire. It chose the home. Only this time the picture is turned upside down: the son is the one who shows mercy, and the father is the one who is harsh. And even Abraham himself speaks in the surah's language: he said "a punishment from the Most Merciful," and he said that Satan has ever been disobedient to the Most Merciful.
+All right, so why was it Surah Maryam, of all surahs, that told this scene in such detail and with such tenderness, when you won't find it like this in any other surah? Look at what comes before it in the surah. First Zechariah (Zakariyya), an old man praying to his Lord for a son. After him Mary (Maryam), a mother carrying her son and facing her people. After her Jesus (Isa), a child speaking in the cradle about his devotion to his mother. The whole surah is households: fathers and mothers and children. And the words mercy and the Most Merciful (al-Rahman) are repeated in it from the very start. So when it reached Abraham, it didn't choose the axe or the fire. It chose the home. Only this time the picture is turned upside down: the son is the one who shows mercy, and the father is the one who is harsh. And even Abraham himself speaks in the surah's language: he said {{19:45|a punishment from the Most Merciful}}, and he said {{19:44|Indeed Satan has ever been, to the Most Merciful, disobedient}}.
 
 And Ibn 'Ashur gives you a second reason. He says that one of the most important things in the surah is honoring the earlier prophets, and that Abraham was put ahead of the rest because the Arabs were his heirs and had gone against his religion. And he says that in the story there is "consolation for the Prophet ﷺ for what he met from the polytheists among his people." In other words, our Prophet ﷺ was also calling his own family and relatives in Makkah and hearing harsh words from them. So it's as if the surah were saying to him: your forefather Abraham went through this before you, with his own father.
 
@@ -215,7 +215,7 @@ There's still the question of the promise. He said "I will ask forgiveness for y
 
 [[9:114]]
 
-In other words, his asking forgiveness was the keeping of a promise, and it was before things became clear to him. Al-Sa'di says: "And that was before he knew his father's end." And when it became clear to him that he was an enemy of Allah, he disassociated himself from him. Al-Sa'di says: "in agreement with his Lord, and out of courtesy toward Him." And the ayah closes with two descriptions of him: [[9:114|compassionate and patient]]. As if it were telling you why he asked forgiveness in the first place: because that was his nature. The Arabic word awwah means someone who calls on Allah a great deal and humbly beseeches Him, and halim is the forbearing one who doesn't pay back an offense with its like.
+In other words, his asking forgiveness was the keeping of a promise, and it was before things became clear to him. Al-Sa'di says: "And that was before he knew his father's end." And {{9:114|when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him}}. Al-Sa'di says: "in agreement with his Lord, and out of courtesy toward Him." And the ayah closes with two descriptions of him: [[9:114|compassionate and patient]]. As if it were telling you why he asked forgiveness in the first place: because that was his nature. The Arabic word awwah means someone who calls on Allah a great deal and humbly beseeches Him, and halim is the forbearing one who doesn't pay back an offense with its like.
 
 And Surah Al-Mumtahanah (The Woman to Be Examined), when it told the believers that they have an excellent example in Abraham, made an exception of this one point: [[60:4|except for the saying of Abraham to his father, I will surely ask forgiveness for you]]. Follow his example in everything except this. And al-Sa'di says that Allah mentioned Abraham's excuse for it in the ayah of At-Tawbah.
 
@@ -429,7 +429,7 @@ Look at what they called whoever did it: a wrongdoer. Al-Sa'di says they accused
 
 [[21:60-61]]
 
-This is the ayah we started the whole story with. We heard a young man mention them. And "mention them" here means find fault with them. So they said: bring him in front of all the people, [[21:61|before the eyes of the people]], so they can testify. They wanted a public trial, to teach a lesson to anyone who thought like him.
+This is the ayah we started the whole story with. {{21:60|We heard a young man mention them}}. And "mention them" here means find fault with them. So they said: bring him in front of all the people, [[21:61|before the eyes of the people]], so they can testify. They wanted a public trial, to teach a lesson to anyone who thought like him.
 
 And that is exactly what he wanted. Al-Sa'di says: "And this is what Abraham wanted and intended: that the truth be made clear in front of the people." They gathered for him the crowd he could never have gathered on his own. And al-Sa'di recalled Moses (peace be upon him) when he chose the day of the festival as the appointment with Pharaoh, so that all the people would come.
 
@@ -445,7 +445,7 @@ And it worked. Even if only for a moment:
 
 [[21:64]]
 
-[[21:64|So they returned to themselves]]. Al-Sa'di says: their minds came back to them. And they said to one another: [[21:64|Indeed, you are the wrongdoers]]. A little while ago he was the wrongdoer. And now they admitted it with their own tongues. And remember why he left the big one? That they might return to it. And the ayah here says they returned. The plan worked.
+[[21:64|So they returned to themselves]]. Al-Sa'di says: their minds came back to them. And they said to one another: [[21:64|Indeed, you are the wrongdoers]]. A little while ago he was the wrongdoer. And now they admitted it with their own tongues. And remember why he left the big one? {{21:58|that they might return to it}}. And the ayah here says they returned. The plan worked.
 
 But the moment didn't last:
 
@@ -911,7 +911,7 @@ This is one of the loveliest ayahs in the way it paints the scene, and there are
 
 The first: [[2:127|was raising]]. In the Arabic it's a present-tense verb, yarfa'u, "raises." It didn't say "when he raised." It said "raises," as if you were standing there watching him right now, with the stone in his hand.
 
-The second: the order of the names. It said Abraham raises the foundations of the House, and after the sentence was finished it said [[2:127|and Ishmael]]. The son's name came last, after the House. As if Abraham were the builder and Ishmael were with him, helping. And that's exactly what is in the hadith: "So Ishmael began bringing the stones, and Abraham building." And the hadith goes on that when the building had risen high, Ishmael brought him a stone, and Abraham stood on it while he built.
+The second: the order of the names. It said {{2:127|Abraham was raising the foundations of the House}}, and after the sentence was finished it said [[2:127|and Ishmael]]. The son's name came last, after the House. As if Abraham were the builder and Ishmael were with him, helping. And that's exactly what is in the hadith: "So Ishmael began bringing the stones, and Abraham building." And the hadith goes on that when the building had risen high, Ishmael brought him a stone, and Abraham stood on it while he built.
 
 The third: the supplication. There's no word "they said." It goes straight from the building to the prayer: [[2:127|Our Lord, accept from us]]. As if you could hear their voices coming out from between the stones. And the hadith says they were going around the House saying it.
 
@@ -1007,7 +1007,7 @@ And the last two requests:
 
 [[14:40|an establisher of prayer]]. The leader of the people and the intimate friend of the Most Merciful prays that his Lord will keep him praying. And [[14:40|from my descendants]]: once again he pulls his children along with him. Count how many times he mentioned them in these seven ayahs: my sons, my descendants, my descendants. The father doesn't pray for himself without his children in the same sentence. And Ibn Kathir took a point of good manners from it: "Everyone who supplicates ought to pray for himself, for his parents and for his descendants."
 
-And the last ayah has [[14:41|and my parents]]. And al-Sa'di points out here that Allah answered him in everything he prayed for, "except that his prayer for his father was only because of a promise he had made to him," and when it became clear to him that he was an enemy of Allah, he disassociated himself from him. And that's what we went through in the chapter on the father.
+And the last ayah has [[14:41|and my parents]]. And al-Sa'di points out here that Allah answered him in everything he prayed for, "except that his prayer for his father was {{9:114|only because of a promise he had made to him}}," and {{9:114|when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him}}. And that's what we went through in the chapter on the father.
 
 And he closed with [[14:41|and the believers the Day the account is established]]. He started with the city, then his children, then his parents, and he closed with every believer until the Day of Resurrection. In other words, you're included in this prayer.
 
@@ -1015,7 +1015,7 @@ And now the question: why did the surah named after him choose the supplication 
 
 Because Surah Ibrahim has a single theme running from its start: blessing, and being grateful for it or denying it. In it is [[14:7|If you are grateful, I will surely increase you]]. And a few ayahs before Abraham's supplication: [[14:28|Have you not considered those who exchanged the favor of Allah for disbelief]]. And one ayah before it: [[14:34|And if you should count the favor of Allah, you could not enumerate them]]. And straight after it: {{14:35|And when Abraham said}}.
 
-Ibn 'Ashur explains the link. He says that the people of Makkah who exchanged Allah's favor for disbelief "neglected to give thanks for the blessings Allah had settled them in, by answering the prayer of their father Abraham." In other words, Quraysh were living in a secure city while the people around them were being snatched away. Provisions came to them from everywhere, while they lived in a valley where nothing grows. And hearts fell toward them with longing. Where did all this come from? From the prayer of a man who stood here before them and said: make this city secure, provide for them from the fruits, and make hearts incline toward them. And what did they do? They worshipped idols. The very thing their father prayed that Allah would keep him and his sons away from.
+Ibn 'Ashur explains the link. He says that the people of Makkah who exchanged Allah's favor for disbelief "neglected to give thanks for the blessings Allah had settled them in, by answering the prayer of their father Abraham." In other words, Quraysh were living in a secure city while the people around them were being snatched away. Provisions came to them from everywhere, while they lived in a valley where nothing grows. And hearts fell toward them with longing. Where did all this come from? From the prayer of a man who stood here before them and said: {{14:35|make this city [Makkah] secure}}, {{14:37|provide for them from the fruits}}, and {{14:37|make hearts ... incline toward them}}. And what did they do? They worshipped idols. The very thing their father prayed that Allah would keep him and his sons away from.
 
 So the surah didn't need to tell about the fire or the sacrifice. It needed to make Quraysh hear the voice of their father praying for them. It tells them: this is what he asked for you. And this is what you did.
 
@@ -1057,7 +1057,7 @@ And now the titles. The Qur'an gave Abraham descriptions that were never gathere
 
 [[4:125|And Allah took Abraham as an intimate friend]]. Ibn Kathir says he reached "the rank of khullah (intimate friendship), which is the highest station of love." And he says its cause was how much he obeyed his Lord. And al-Sa'di ties it to what we've just read: He took him as an intimate friend "because he fulfilled what he was commanded, and carried out what he was tried with." And remember al-Sa'di's words in the chapter on the sacrifice, that intimate friendship accepts no partner in the heart. So the sacrifice was the test of the intimate friendship, and he passed it.
 
-And look at where the ayah comes. Before it there's talk about wishful thinking, with every religion saying "we're the best." So the ayah said the best religion is the religion of the one who submits his face to Allah while doing good and follows the religion of Abraham. And then it told you why his religion in particular: because the man behind it is the intimate friend of Allah.
+And look at where the ayah comes. Before it there's talk about wishful thinking, with every religion saying "we're the best." So the ayah said the best religion is the religion of {{4:125|one who submits himself to Allah while being a doer of good and follows the religion of Abraham}}. And then it told you why his religion in particular: because the man behind it is the intimate friend of Allah.
 
 **A nation (ummah).** Near the end of Surah An-Nahl (The Bee):
 
@@ -1073,7 +1073,7 @@ And [[16:121|grateful for His favors]]. An-Nahl is called the surah of blessings
 
 **Forbearing, beseeching, ever-returning.** Halim and awwah came twice: in At-Tawbah at the story of his father, and in Hud at his arguing on behalf of Lot's people, and Hud added munib, ever-returning. And notice that both times came in the same kind of situation: Abraham asking for good for someone who didn't deserve it. Once his idol-worshipping father, and once Lot's people. And both times his Lord didn't give him what he asked for, but praised him for the heart that asked.
 
-**The owner of a sound heart.** In As-Saffat: he came to his Lord with a sound heart.
+**The owner of a sound heart.** In As-Saffat: {{37:84|he came to his Lord with a sound heart}}.
 
 **People of strength and vision.** In Surah Sad, he and Isaac and Jacob:
 
@@ -1087,7 +1087,7 @@ And there's one more thing connected to his name: **the scriptures of Abraham**.
 
 And in An-Najm, together with the scriptures of Moses. The word suhuf, "scriptures," is the plural of sahifah, a page that is written on. In other words, a written revelation came down to Abraham. And what was in it? The Qur'an didn't give you the scriptures, but it gave you some of what was in them. An-Najm says that in them is: [[53:38-39|That no bearer of burdens will bear the burden of another And that there is not for man except that for which he strives]]. No one carries another's sin, and you have nothing but your own work. And Al-A'la says that what comes just before those two ayahs is in them, including: [[87:14-15|He has certainly succeeded who purifies himself And mentions the name of his Lord and prays]], and including: [[87:17|While the Hereafter is better and more enduring]].
 
-And look at how these meanings come out of the life of the man they were given to. No one bears another's burden: being Abraham's father didn't benefit his father, and having Azar as his father didn't harm Abraham. There is nothing for man except what he strives for: he was tried and he fulfilled. And the Hereafter is better and more enduring: he left his country and his family for its sake.
+And look at how these meanings come out of the life of the man they were given to. No one bears another's burden: being Abraham's father didn't benefit his father, and having Azar as his father didn't harm Abraham. {{53:39|There is not for man except that [good] for which he strives}}: he was tried and he fulfilled. And {{87:17|the Hereafter is better and more enduring}}: he left his country and his family for its sake.
 
 And these scriptures are all gone; nothing is left of them except what the Qur'an has preserved. And that's enough for you to know that the religion revealed to Muhammad ﷺ is nothing new. The same words were said to Abraham before him. And Surah An-Nisa' says it to those who find revelation strange: [[4:163|And we revealed to Abraham, Ishmael, Isaac, Jacob]]. And it says of his whole household, to those who envy: [[4:54|But we had already given the family of Abraham the Scripture and wisdom and conferred upon them a great kingdom]].
 
@@ -1133,7 +1133,7 @@ And he didn't let it die with him:
 
 [[2:132]]
 
-[[2:132|And Abraham instructed his sons and Jacob]]. A final instruction from grandfather to father to grandson. And Al-Baqarah shows you Jacob on his deathbed asking his sons: what will you worship after me? And their answer: [[2:133|We will worship your God and the God of your fathers, Abraham and Ishmael and Isaac - one God]]. And Surah Yusuf (Joseph) shows you the instruction carried on into the next generation. Joseph in prison, a stranger in Egypt, introduces himself: [[12:38|And I have followed the religion of my fathers, Abraham, Isaac and Jacob]]. This is the word remaining among his descendants that Az-Zukhruf spoke of.
+[[2:132|And Abraham instructed his sons and Jacob]]. A final instruction from grandfather to father to grandson. And Al-Baqarah shows you Jacob on his deathbed asking his sons: {{2:133|What will you worship after me}}? And their answer: [[2:133|We will worship your God and the God of your fathers, Abraham and Ishmael and Isaac - one God]]. And Surah Yusuf (Joseph) shows you the instruction carried on into the next generation. Joseph in prison, a stranger in Egypt, introduces himself: [[12:38|And I have followed the religion of my fathers, Abraham, Isaac and Jacob]]. This is the word remaining among his descendants that Az-Zukhruf spoke of.
 
 And when the People of the Scripture said to the Muslims, {{2:135|Be Jews or Christians so you will be guided}}, Al-Baqarah taught the Muslims the answer:
 
@@ -1153,7 +1153,7 @@ And Al-An'am, the surah that opened his story with the star, the moon and the su
 
 [[6:161-162]]
 
-Remember what Abraham said at the end of his debate? {{6:79|I have turned my face toward He who created the heavens and the earth, inclining toward truth}}. And now our Prophet ﷺ says the same meaning at the end of the same surah: my prayer, my rites of sacrifice, my living and my dying are for Allah. The words the grandfather said under the sky, the grandson says too.
+Remember what Abraham said at the end of his debate? {{6:79|I have turned my face toward He who created the heavens and the earth, inclining toward truth}}. And now our Prophet ﷺ says the same meaning at the end of the same surah: {{6:162|my prayer, my rites of sacrifice, my living and my dying are for Allah}}. The words the grandfather said under the sky, the grandson says too.
 
 And Ali 'Imran says it as a command to all people: [[3:95|So follow the religion of Abraham, inclining toward truth]]. And Surah Al-Hajj closes its last ayah with this: [[22:78|the religion of your father, Abraham]]. Your father. The address is to all the believers, Arabs and non-Arabs. He became the father of every Muslim.
 
@@ -1179,6 +1179,6 @@ And remember his prayer in Ash-Shu'ara': {{26:84|And grant me a reputation of ho
 
 [[37:108|And We left for him favorable mention among later generations]]: al-Sa'di says it means We kept for him true praise among those after him, so that in every age after Abraham he is loved, honored and praised. And you are a witness to this five times a day. At the end of every prayer you say what the Prophet ﷺ taught his Companions when they asked him how they should send prayers on him, and the hadith is in Sahih al-Bukhari: "Say: O Allah, send prayers upon Muhammad and upon the family of Muhammad, as You sent prayers upon Abraham and upon the family of Abraham; indeed, You are Praiseworthy and Honorable (Hamid Majid)." And the close of the prayer on him is the very same close the angels said to his household in Hud: {{11:73|Indeed, He is Praiseworthy and Honorable}}.
 
-A young man they described as "called Abraham." They weren't even sure of his name. And now there isn't a Muslim on the face of the earth who finishes his prayer without having said his name.
+A young man they spoke of as one {{21:60|who is called Abraham}}. They weren't even sure of his name. And now there isn't a Muslim on the face of the earth who finishes his prayer without having said his name.
 
 ?? Of the seven faces, which one do you need today?

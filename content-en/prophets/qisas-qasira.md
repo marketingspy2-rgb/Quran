@@ -125,7 +125,7 @@ Surah An-Nahl (The Bee), from its start, counts them out for you: the livestock,
 
 Ibn 'Ashur says this example is an admonition joined to an admonition, and the root it goes back to is the surah's talk of Allah's blessings on them. In other words, after it counted the blessings, it showed you what happens to the one who is ungrateful for them.
 
-[[16:112|a city]]. The ayah doesn't name it. And the Arabic word *qaryah*, used here, in the Qur'an also refers to a big town. Which city? Al-Sa'di says: "This city is honored Makkah, which was safe and secure, where no one was disturbed." And Ibn Kathir: "This is an example by which the people of Makkah are meant." And he reports this view from Ibn 'Abbas, Mujahid and Qatadah, and reports with it a second view from others. So this is the view of the scholars of tafsir, and the ayah itself came in wording that fits any city.
+[[16:112|a city]]. The ayah doesn't name it. And the Arabic word *qaryah*, used here, in the Qur'an also refers to a big town. Which city? Al-Sa'di says: "This city is honored Makkah, {{16:112|which was safe and secure}}, where no one was disturbed." And Ibn Kathir: "This is an example by which the people of Makkah are meant." And he reports this view from Ibn 'Abbas, Mujahid and Qatadah, and reports with it a second view from others. So this is the view of the scholars of tafsir, and the ayah itself came in wording that fits any city.
 
 And it described it with three qualities.
 
@@ -133,7 +133,7 @@ And it described it with three qualities.
 
 [[16:112|and secure]]. And this is different from safety. Safety is that there's no danger outside. And the Arabic *itmi'nan*, security, is that the heart is at ease inside. There can be a country with no war whose people are anxious. This city had both.
 
-[[16:112|its provision coming to it in abundance from every location]]. The Arabic *raghad*, "abundance," is plentiful and good, and Ibn Kathir says: "That is, pleasant and easy." And look: "coming to it." It doesn't go to its provision. Makkah is a valley with no crops, and al-Sa'di says: "It was a town with no crops and no trees, but Allah made provision easy for it, coming to it from every location."
+[[16:112|its provision coming to it in abundance from every location]]. The Arabic *raghad*, "abundance," is plentiful and good, and Ibn Kathir says: "That is, pleasant and easy." And look: "coming to it." It doesn't go to its provision. Makkah is a valley with no crops, and al-Sa'di says: "It was a town with no crops and no trees, but Allah made provision easy for it, {{16:112|coming to it ... from every location}}."
 
 And these two blessings didn't come by chance. This is the prayer of Abraham (Ibrahim, peace be upon him) when he left his family in that valley. He prayed for security: [[14:35|My Lord, make this city secure]]. And he prayed for provision: [[14:37|and provide for them from the fruits that they might be grateful]]. And his story is in his own chapter. So the city lived for centuries on the blessing of a prayer, and the prayer itself ended with gratitude.
 
