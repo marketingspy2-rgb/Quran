@@ -1,0 +1,23 @@
+- [hadith] ghulibat-arrum src: Abu Bakr's wager hadith "in al-Tirmidhi (who graded it sahih)"; kept as in the Arabic.
+- [ruling] ghulibat-arrum paragraph 5: "at that time wagering had not yet been forbidden"; translated as is.
+- [arabic] ghulibat-arrum paragraph 3: *bid'* (three to nine); Saheeh already renders it "three to nine years", noted in prose.
+- [hadith] latadkhulunna paragraph 3: 'Umar's exchange with the Prophet at al-Hudaybiyah translated as dialogue (meaning, not a fixed wording).
+- [ruling] latadkhulunna paragraph 7: "shaving the head is the last thing in it ('Umrah)"; translated as is.
+- [aqidah] tabbat: the argument that Abu Lahab could have feigned Islam; the note marks it as a later rational argument, kept.
+- [other] tabbat paragraph 5: "he died a disbeliever a few days after Badr" kept as in the Arabic.
+- [other] inna-lahu-lahafizun paragraph 3: "they lost and altered them" about earlier scriptures; translated faithfully.
+- [other] inna-lahu-lahafizun paragraph 5: al-Qurtubi's story of the Jewish man who tested the books (the src line names Yahya ibn Aktham and al-Ma'mun); translated as is, no grading in the Arabic.
+- [hadith] yasimuka src: 'A'ishah's hadith in al-Tirmidhi "graded hasan by al-Albani"; kept and glossed.
+- [hadith] yasimuka paragraph 5: the assassination attempts (the sword under the tree, Banu al-Nadir's rock, the poisoned sheep, the hypocrites at the pass of Tabuk) are summarised in the Arabic without sources; translated without adding any.
+- [aqidah] yasimuka paragraph 7: protection is from being killed, not from harm; kept.
+- [hadith] sayuhzam: 'Umar's words are "reported" (يُروى); kept the hedge.
+- [other] sayuhzam paragraph 4: "Three hundred and ten-odd men facing a thousand"; kept.
+- [hadith] walan-yatamannawhu paragraph 8: Ibn 'Abbas's saying translated faithfully.
+- [other] walan-yatamannawhu paragraph 1: the claim attributed to "the Jews of Madinah" translated as in the Arabic.
+- [hadith] istikhlaf paragraph 6: the 'Adi ibn Hatim hadith (called authentic in the Arabic) translated by meaning.
+- [other] istikhlaf paragraph 5: "in less than thirty years after him, from the borders of China to Morocco" kept as the Arabic states it.
+- [other] huwa-alabtar paragraph 2: most reports name al-'As ibn Wa'il; kept the hedge.
+- [other] kafaynaka note: details of the mockers' deaths are from reports with weak chains; kept.
+- [arabic] kafaynaka paragraph 2: the past tense *kafaynaka* is lost in Saheeh's "We are sufficient for you"; explained with a literal rendering.
+- [other] nunajjika-bibadanik note and paragraph 7: the mummy claim is presented as unproven; kept.
+- [arabic] nunajjika-bibadanik paragraph 3: the irony of *nunajjika* ("We will save you") carries in English through Saheeh's "save"; fine.

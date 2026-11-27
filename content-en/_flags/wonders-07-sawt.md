@@ -1,0 +1,12 @@
+- [arabic] Whole file: every entry is about the sound of Arabic letters and words; none of it carries into English. Each point is explained with transliteration and plain descriptions of the sounds (hissing s, doubled letters, heavy t/s, throat kh, nasal hum, long vowels).
+- [other] waswas-sin and maryam-fawasil notes: both say the sound points are reflections from taste, not handed-down tafsir; hedge kept.
+- [arabic] waswas-sin paragraph 2: Saheeh's "mankind" hides that every ayah ends in *-nas*; explained with transliteration.
+- [arabic] iththaqaltum: Saheeh "adhere heavily" vs the merged form *iththaqaltum* from *tathaqaltum*; explained.
+- [aqidah] zuhziha paragraph 5: "Salvation comes by Allah's mercy, not by your own strength" translated as is.
+- [arabic] kubkibu list: the five reduplicated words given in italic transliteration with Arabic, not as verse tokens (only 12:51 kept as a token because the phrase has 2 words and a Saheeh rendering helps; 69:6 and 99:1 are tokened elsewhere).
+- [arabic] yastarikhun paragraph 6: "no 'ya'" rendered as "not even the usual 'O' before 'our Lord'".
+- [arabic] asma-alqiyama paragraph 6: *al-madd al-lazim* glossed "the necessary prolongation", six counts; a recitation term.
+- [aqidah] maryam-fawasil paragraph 4: 19:35 ("not befitting for Allah to take a son") quoted in Saheeh; no comment added.
+- [ruling] layubattianna paragraph 1: "go out for jihad" kept as in the Arabic (الخروج للجهاد).
+- [attribute] damdama paragraph 8: "Allah fears the consequence of nothing" translated literally, following 91:15.
+- [attribute] hamsa paragraph 6: the choice of the name al-Rahman (Saheeh "the Most Merciful") in a scene of awe; translated as in the Arabic.

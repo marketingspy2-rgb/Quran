@@ -1,0 +1,320 @@
+@@ ghulibat-arrum
+title: “The Byzantines have been defeated”
+hook: The Byzantines (al-Rum) suffered a defeat no one expected them to rise from. And an ayah came down saying: they will win, and within a few years.
+level: thabit
+v: 30:2-4 | غُلِبَتِ الرُّومُ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ [سَيَغْلِبُونَ] فِي [بِضْعِ سِنِينَ]
+src: Ibn Kathir in his tafsir at the start of Surah Ar-Rum, the hadith of Abu Bakr's wager in al-Tirmidhi (who graded it sahih, authentic), and the tafsir of al-Tabari.
+quiz: Bid' sinin (بضع سنين), “a few years,” means in the Arabs' language: | *From three to nine | Exactly two years | More than twenty
+---
+In the Makkan days, the two biggest powers in the world were the Persians and the Byzantines, the Eastern Roman Empire, called *al-Rum* in Arabic. They went to war, and the Persians swept over the Byzantines and took the Levant (al-Sham) and Jerusalem from them.
+
+The polytheists of Quraysh were delighted, because the Persians were idol-worshippers like them, while the Byzantines were People of the Book, closer to the Muslims. And they said to the Muslims: just as our brothers beat your brothers, we'll beat you.
+
+The ayahs came down. And they contain a precise piece of news: {{30:3-4|But they, after their defeat, will overcome within three to nine years}}. The Arabic word here is *bid'* (بضع), and in Arabic *bid'* means from three to nine; Saheeh International translates it directly as "three to nine years."
+
+This is a serious statement. News about the future, about an empire in collapse, with a set time limit. If nine years had gone by and it hadn't happened, everything would have been over.
+
+Abu Bakr (may Allah be pleased with him) made a wager with the polytheists on this news, and at that time wagering had not yet been forbidden.
+
+And before the time was up, the Byzantines under Heraclius came back and defeated the Persians.
+
+And the ayahs contain a second piece of news: {{30:4-5|And that day the believers will rejoice in the victory of Allah}}. And the reports say that the news of the Byzantine victory arrived at the same time as the Muslims' victory at Badr.
+
+@@ latadkhulunna
+title: “You will surely enter al-Masjid al-Haram”
+hook: The Muslims were blocked from entering Makkah and went home. And the ayah came down to confirm: you will enter, in safety, and you will shave your heads.
+level: thabit
+v: 48:27 | [لَتَدْخُلُنَّ] الْمَسْجِدَ الْحَرَامَ إِنْ شَاءَ اللَّهُ [آمِنِينَ] مُحَلِّقِينَ رُءُوسَكُمْ وَمُقَصِّرِينَ لَا تَخَافُونَ
+src: Ibn Kathir in his tafsir on the ayah, and the story of al-Hudaybiyah and the Make-up 'Umrah in Sahih al-Bukhari.
+---
+The Prophet ﷺ saw in a dream that he was entering Makkah and going around the House, the Ka'bah. He told his Companions, and they were overjoyed and set out with him for 'Umrah, the lesser pilgrimage, in the year 6 after the Hijrah.
+
+Quraysh blocked them at al-Hudaybiyah. And the matter ended in a treaty, and one of its terms was that they would go back that year without doing 'Umrah.
+
+This weighed heavily on the Companions. 'Umar (may Allah be pleased with him) asked: "Didn't you tell us that we would come to the House and go around it?" He said: "Yes. But did I tell you we would come to it this year?" He said: "No." He said: "Then you will come to it and go around it."
+
+And on the way back, Surah Al-Fath (The Victory) came down, with this ayah in it. Look closely at its details:
+
+{{48:27|You will surely enter}}, *la-tadkhulunna* (لتدخلنّ): the *la-* of an oath at the front and the doubled *-nna* of emphasis at the end. Emphasis on top of emphasis.
+
+{{48:27|in safety}}: not by fighting.
+
+{{48:27|with your heads shaved and [hair] shortened}}: in other words, you will complete the 'Umrah to the very end, because shaving the head is the last thing in it.
+
+{{48:27|not fearing [anyone]}}: even after you're done.
+
+And one year later, they entered Makkah in the Make-up 'Umrah (*'Umrat al-Qada'*), in safety, went around the House, and shaved and shortened their hair. Exactly as the ayah said, word for word.
+
+@@ tabbat
+title: Surah Al-Masad
+hook: A surah came down saying Abu Lahab would enter the Fire. And he lived for years after it. One word would have been enough for him to “prove it false.”
+level: istinbat
+note: This is a well-known rational argument mentioned by later scholars. The surah itself is at root a piece of news and a warning, and the early scholars of tafsir did not present it this way.
+v: 111:1-3 | تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ مَا أَغْنَى عَنْهُ مَالُهُ وَمَا كَسَبَ [سَيَصْلَى نَارًا ذَاتَ لَهَبٍ]
+src: Ibn Kathir in his tafsir on the surah (he said: the scholars said that in this surah there is a plain miracle and a clear proof of prophethood), and the reason it came down in al-Bukhari and Muslim.
+quiz: What would have been enough for Abu Lahab to make people doubt the surah? | *To announce he had become Muslim, even if he was lying | To emigrate | To give his money in charity
+---
+Abu Lahab was the uncle of the Prophet ﷺ, and one of the people most hostile to him. When the Prophet gathered Quraysh on the hill of al-Safa and called them to Islam, Abu Lahab said to him: "May you perish! Is this what you gathered us for?" And the surah came down.
+
+The surah contains news about the future: {{111:3|He will [enter to] burn in a Fire of [blazing] flame}}. In other words, he would die a disbeliever.
+
+Think about it. Abu Lahab lived for years after the surah came down. He heard it being recited. And he was the person most eager to prove Muhammad a liar.
+
+He had an easy way out in front of him: stand up in front of people and say "I've become Muslim." Even if it was a lie and pure hypocrisy. And then he could say: look, your Qur'an said I would die a disbeliever, and here I am a Muslim.
+
+Many enemies of Islam became Muslim later: 'Umar, Khalid, 'Amr ibn al-'As, Abu Sufyan. But the man the surah came down about never did it. Not even as an act. And he died a disbeliever a few days after Badr.
+
+Ibn Kathir reports from the scholars that in this surah there is a plain miracle and a clear proof of prophethood.
+
+Whoever said these words was certain about something no human being has power over: another person's heart, and how his life will end.
+
+@@ inna-lahu-lahafizun
+title: “And indeed, We will be its guardian”
+hook: A book that says about itself that it will never change. And after more than fourteen centuries, it's still the same letters.
+level: thabit
+v: 15:9 | إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ [لَحَافِظُونَ]
+src: Ibn Kathir in his tafsir on the ayah, al-Qurtubi (who tells the story of Yahya ibn Aktham with al-Ma'mun on the difference between how the Qur'an is preserved and how the earlier books were), and al-Tabari.
+quiz: The preservation of the earlier books was entrusted to: | *Their own people: “that with which they were entrusted of the Scripture of Allah” | The angels | No one
+---
+The ayah is short, and it has five kinds of emphasis in it: *inna* ("indeed, We"), *nahnu* ("it is We"), *nazzalna* ("sent down," with a doubled letter), *wa-inna* ("and indeed, We"), and the *la-* in *la-hafizun* ("will be guardians"). {{15:9|Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian}}. And the last sentence is a noun sentence in Arabic, which signals permanence and continuity.
+
+And it puts a word first: *lahu la-hafizun*, literally "of it We are guardians." It put *lahu*, "of it," first, meaning this Book in particular.
+
+Compare this with what was said about the books before it: {{5:44|by that with which they were entrusted of the Scripture of Allah}}. In other words, their own people were asked to preserve them. The preservation was handed over to them, and they lost and altered them.
+
+The preservation of the Qur'an was not handed over to people. Allah took it on Himself.
+
+Al-Qurtubi tells a story: a Jewish man wanted to put the religions to the test. He copied the Torah, added to it and took things out, and sold it, and it was bought from him. He copied the Gospel and did the same, and it was bought. Then he copied the Qur'an, added and took things out, and showed it to the booksellers. They leafed through it, and when they found the additions and gaps they threw it away. So he became Muslim.
+
+And reality bears witness. The Qur'an is preserved in the hearts of millions, young and old, Arab and non-Arab. If an imam slips on a single letter in the prayer, the people behind him correct him. This has never happened with any other book.
+
+@@ yasimuka
+title: “And Allah will protect you from the people”
+hook: A leader with enemies everywhere. And an ayah comes down telling him: no one can kill you. So he sends his guards away.
+level: thabit
+v: 5:67 | يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ … [وَاللَّهُ يَعْصِمُكَ مِنَ النَّاسِ]
+src: Ibn Kathir in his tafsir on the ayah, and the hadith of 'A'ishah in al-Tirmidhi: "The Prophet used to be guarded until this ayah came down, so he put his head out of the tent and said: O people, go away, for Allah has protected me" (graded hasan, good, by al-Albani).
+---
+The Prophet ﷺ had enemies who wished him dead: Quraysh, the Jews, the hypocrites, and many tribes. And the Companions used to take turns guarding him at night.
+
+The ayah came down: {{5:67|And Allah will protect you from the people}}. *Ya'simuka* (يعصمك) means He will shield you and keep you safe.
+
+'A'ishah (may Allah be pleased with her) says that he used to be guarded until this ayah came down. Then he put his head out of the tent and said to the guards: "Go away, for Allah has protected me."
+
+Think about what he did. If the Qur'an were from himself, would he risk his life on a sentence he had made up? A liar doesn't send his guards away.
+
+And after that there were many attempts. A man stood over him with a sword while he was asleep under a tree and said: "Who will protect you from me?" He said: "Allah." And the sword fell from the man's hand. The Jews of Banu al-Nadir tried to drop a rock on him. A Jewish woman put poison in a sheep for him. And hypocrites tried to throw him off a mountain pass on the road to Tabuk.
+
+They all failed. And he ﷺ died in his bed, after he had delivered the message in full.
+
+And the protection here is from being killed. As for harm, a great deal of it reached him, and that does not contradict the ayah.
+
+@@ sayuhzam
+title: “[Their] assembly will be defeated”
+hook: An ayah that came down in Makkah when the Muslims were weak and had no army. 'Umar heard it and said: what assembly is this?
+level: thabit
+v: 54:45 | [سَيُهْزَمُ الْجَمْعُ] وَيُوَلُّونَ الدُّبُرَ
+src: Ibn Kathir in his tafsir on the ayah (he reports 'Umar's words), and the hadith of Ibn 'Abbas in Sahih al-Bukhari: the Prophet came out on the day of Badr saying: "[Their] assembly will be defeated, and they will turn their backs."
+quiz: When did 'Umar (may Allah be pleased with him) understand the meaning of “[Their] assembly will be defeated”? | *On the day of Badr | On the day it came down in Makkah | On the day Makkah was opened
+---
+Surah Al-Qamar (The Moon) is Makkan. It came down when the Muslims were few and being tortured in Makkah, with no army, no weapons, and not even permission to fight.
+
+And it says: {{54:44|Or do they say, "We are an assembly supporting [each other]}}? Quraysh were saying: we're a strong group, no one can beat us. And the reply: {{54:45|[Their] assembly will be defeated, and they will turn their backs [in retreat]}}. They will be defeated and turn their backs to you as they run.
+
+It is reported that 'Umar (may Allah be pleased with him) said: "When it came down, I kept saying: which assembly will be defeated?" In other words, he couldn't imagine how. Where was this assembly, and where was this defeat, when we were in such a state?
+
+The years went by. They emigrated to Madinah. And the day of Badr came. Three hundred and ten-odd men facing a thousand.
+
+And in al-Bukhari it says that the Prophet ﷺ was in his shelter praying to his Lord, then he came out reciting: {{54:45|[Their] assembly will be defeated, and they will turn their backs}}.
+
+'Umar said: "Then I knew what it meant, that day."
+
+And the assembly of Quraysh really was defeated, and they turned their backs and fled. Just as an ayah had said years before, at a time when no one could imagine such a thing.
+
+@@ walan-tafalu
+title: “And you will never be able to”
+hook: A challenge, and in its very wording a sentence that tells the opponent: and you won't be able to. Nobody issues a challenge like that unless he's certain.
+level: thabit
+v: 2:23-24 | وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَى عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ … فَإِنْ لَمْ تَفْعَلُوا [وَلَنْ تَفْعَلُوا]
+src: Ibn Kathir in his tafsir on the two ayahs ("this is another miracle: He gave firm, decisive news that this Qur'an will never be matched with anything like it, for ever and ever"), and al-Baqillani in I'jaz al-Qur'an.
+---
+The Qur'an challenged the Arabs in stages. First: bring something like it. Then it made it lighter: bring ten surahs. Then lighter still: bring a single surah. And the shortest surah is three ayahs.
+
+And the Arabs at that time were the masters of eloquence. Poetry and speech-making were their life. They held markets for words and hung up their great poems.
+
+And in the very wording of the challenge came a sentence: {{2:24|and you will never be able to}}. In Arabic it is *wa-lan taf'alu*, and *lan* denies the future. In other words, not just "you haven't done it," but "you never will."
+
+Ibn Kathir says: this is a second miracle. Firm news that the Qur'an would never be matched. And it happened just as it said.
+
+Think about it from Quraysh's side. They wanted to silence Muhammad any way they could. And the solution was right in front of them, clear and cheap: one short surah. Three sentences. And it would all be over.
+
+What did they do instead? They fought him. Badr, Uhud and the Trench. They lost their wealth, their sons and their chiefs. If they had been able to take the easy way, they wouldn't have gone the way that cost them everything.
+
+And the sentence is still written there. And the challenge still stands.
+
+@@ walan-yatamannawhu
+title: “But they will never wish for it, ever”
+hook: People claimed Paradise was theirs alone. So they were told: then wish for death. One word on the tongue. And they didn't say it.
+level: thabit
+v: 2:94-95 | قُلْ إِنْ كَانَتْ لَكُمُ الدَّارُ الْآخِرَةُ عِنْدَ اللَّهِ خَالِصَةً مِنْ دُونِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ إِنْ كُنْتُمْ صَادِقِينَ [وَلَنْ يَتَمَنَّوْهُ أَبَدًا] بِمَا قَدَّمَتْ أَيْدِيهِمْ
+src: Ibn Kathir in his tafsir on the two ayahs (he reports from Ibn 'Abbas: if they had wished for it on the day he told them that, not a single Jew would have been left on the earth without dying), and al-Tabari.
+quiz: Why was the challenge to wish for death easy “in theory”? | *Because it's just a word said with the tongue | Because it needs an army | Because it needs money
+---
+The Jews of Madinah used to say: Paradise is ours alone, {{2:94|for you alone and not the [other] people}}. And we are Allah's beloved.
+
+The Qur'an answered with a simple request: if you're so sure, {{2:94|then wish for death}}. Whoever is sure that Paradise is waiting for him, what does he want with this world and its hardship?
+
+And straight after it, the news: {{2:95|But they will never wish for it, ever}}.
+
+See how serious this sentence is. The challenge couldn't be easier: it doesn't need an army, or money, or even composing a surah. A word on the tongue: "I wish for death." Any one of them could say it, even if he was lying, and stand up in front of people and say: there, I've wished for it, and your Qur'an is proven false.
+
+And they were searching for anything they could attack him with.
+
+And not one of them said it.
+
+Why? The ayah answered: {{2:95|because of what their hands have put forth}}. They knew inside themselves what they had done. And they knew he was a truthful prophet, and that what he said would happen.
+
+Ibn 'Abbas (may Allah be pleased with them both) said: "If they had wished for it on the day he told them that, not a single Jew would have been left on the earth without dying."
+
+So their very silence became a proof.
+
+@@ laradduka
+title: “Will take you back to a place of return”
+hook: He is leaving Makkah hunted, with people behind him who want to kill him. And on the way an ayah comes down: you will come back.
+level: istinbat
+note: There are two well-known views among the scholars of tafsir on the meaning of *ma'ad*, "a place of return": Makkah, which is what is reported from Ibn 'Abbas in al-Bukhari; and the second, the Day of Resurrection or Paradise. The promise of returning to Makkah holds on the first view.
+v: 28:85 | إِنَّ الَّذِي فَرَضَ عَلَيْكَ الْقُرْآنَ [لَرَادُّكَ إِلَى مَعَادٍ]
+src: Sahih al-Bukhari from Ibn 'Abbas (on “will take you back to a place of return,” he said: to Makkah), and Ibn Kathir in his tafsir on the ayah (he lists the views).
+---
+Surah Al-Qasas (The Story) is Makkan. And many scholars of tafsir mention that this ayah in particular came down on the road of the Hijrah, the emigration to Madinah, at al-Juhfah, when the Prophet ﷺ longed for Makkah as he was leaving it.
+
+Imagine the situation. Leaving the home town he loves, at night, in hiding. Quraysh have put a bounty on him for whoever brings him back. And he has no one with him but his companion.
+
+And down comes: {{28:85|will take you back to a place of return}}.
+
+*Ma'ad* (معاد) is the place you return to. And Ibn 'Abbas (may Allah be pleased with them both) explained it: to Makkah.
+
+And the emphasis is strong: *inna* ("indeed") at the start of the sentence, the *la-* in *la-radduka* (لرادّك), and the active participle *radd* (رادّ), "one who brings back," which shows the matter is settled as if it had already happened.
+
+And the surah itself prepares for this promise from its very beginning. It opens with the story of Moses (Musa) (peace be upon him), and in it there is a promise to his mother: {{28:7|Indeed, We will return him to you}}. The same word, *radd*. Moses left Egypt fleeing in fear, and came back to it a victorious prophet. So it's as if the surah is saying: just as We brought Moses back, We will bring you back.
+
+And eight years later, he returned to Makkah. Not in hiding this time. As a conqueror, with ten thousand men.
+
+@@ istikhlaf
+title: “And He will surely substitute for them, after their fear, security”
+hook: People sleeping with their weapons out of fear. And an ayah comes down promising them three things, each further off than the last.
+level: thabit
+v: 24:55 | وَعَدَ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَعَمِلُوا الصَّالِحَاتِ [لَيَسْتَخْلِفَنَّهُمْ] فِي الْأَرْضِ … [وَلَيُبَدِّلَنَّهُمْ] مِنْ بَعْدِ خَوْفِهِمْ أَمْنًا
+src: Ibn Kathir in his tafsir on the ayah (he mentions why it came down and how the promise came true), and al-Tabari.
+quiz: The promise in the ayah depends on: | *Faith and righteous deeds | Large numbers | Being related to the Prophet
+---
+The reports on why it came down say that in the early days in Madinah, the Companions lived in constant fear. All the Arabs were against them. They spent every night with their weapons and woke up with them. So one of them said: when will a day come when we're safe and can put down our weapons?
+
+The ayah came down with three promises, each one made firm with the *la-* of an oath and the *-nna* of emphasis:
+
+{{24:55|He will surely grant them succession [to authority] upon the earth}}: they will become the rulers.
+
+{{24:55|He will surely establish for them [therein] their religion}}: their religion will stand firm and spread.
+
+{{24:55|He will surely substitute for them, after their fear, security}}: the fear will go and safety will come in its place.
+
+And it happened. The Prophet ﷺ did not die until the whole of the Arabian Peninsula was in Islam. And in less than thirty years after him, the Muslims reached from the borders of China to Morocco.
+
+And in an authentic hadith, the Prophet ﷺ said to 'Adi ibn Hatim: "If you live long, you will surely see a woman travel from al-Hirah until she goes around the Ka'bah, fearing no one but Allah." 'Adi said: "And I saw it."
+
+But the ayah has a condition that many forget: {{24:55|those who have believed among you and done righteous deeds}}. And at its end: {{24:55|[for] they worship Me, not associating anything with Me}}. The promise is tied to the condition.
+
+@@ huwa-alabtar
+title: “Indeed, your enemy is the one cut off”
+hook: They called him abtar, meaning he had no son to keep his name alive after him. And the ayah turned the word back on them. See whose name was cut off.
+level: thabit
+v: 108:3 | إِنَّ شَانِئَكَ هُوَ [الْأَبْتَرُ]
+src: Ibn Kathir in his tafsir on the surah (he mentions why it came down and the views on whom it was about), and al-Tabari.
+---
+*Al-abtar* (الأبتر) originally means an animal whose tail has been cut off. And the Arabs used to say it about a man who had no son, because his name would be cut off when he died.
+
+When the Prophet's ﷺ sons died as small children, one of the leading men of Quraysh, most reports say it was al-'As ibn Wa'il, said: "Leave him alone, he's *abtar*. When he dies, his name will be cut off and you'll be rid of him."
+
+The shortest surah in the Qur'an came down, Al-Kawthar (Abundance), and its last ayah is: {{108:3|Indeed, your enemy is the one cut off}}. *Shani'aka* (شانئك), "your enemy," means the one who hates you.
+
+And the wording has restriction in it: *huwa al-abtar*, "he is the one cut off." In other words, he is the one cut off, not you. The description belongs to him alone.
+
+Now look at what actually happened.
+
+The man who said the word: if he weren't mentioned in the books of the Prophet's biography because of this story, no one would know his name. He is not remembered except to be blamed.
+
+And the man it was said about: his name is raised in the call to prayer five times every day, in every country on earth, for more than fourteen centuries. Hundreds of millions send blessings on him every day. And there is no human being in history whose life has been preserved in such detail.
+
+And this fulfils another ayah: {{94:4|And raised high for you your repute}}.
+
+@@ kafaynaka
+title: “Indeed, We are sufficient for you against the mockers”
+hook: Five of the leading men of Quraysh used to mock him. The ayah said: We will deal with them for you. And it didn't say how.
+level: istinbat
+note: The details of how the five mockers died, and their names, come from reports in the books of the Prophet's biography, and their chains of narration have been criticised. But the basic fact that Allah dealt with them is established by the text of the ayah.
+v: 15:94-95 | فَاصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ إِنَّا [كَفَيْنَاكَ] الْمُسْتَهْزِئِينَ
+src: Ibn Kathir in his tafsir on the ayah (he gives Ibn Ishaq's report on the deaths of the mockers), and al-Tabari.
+quiz: Kafaynaka (كفيناك), “We are sufficient for you,” comes in the past tense even though they hadn't died yet. Why? | *Because Allah's promise is so certain it is as if it has happened | Because they died before it came down | A copyist's mistake
+---
+The ayah before it commanded him to proclaim the call openly: {{15:94|Then declare what you are commanded}}. And proclaiming it openly meant a confrontation with the great men of Makkah. So the reassurance came straight after it: {{15:95|Indeed, We are sufficient for you against the mockers}}.
+
+And notice the form of the verb. It didn't say *sa-nakfika*, "We will deal with them for you." It said *kafaynaka* (كفيناك), in the past tense, literally "We have dealt with them for you." As if the matter were finished. Allah's promise is so sure to come true that it is told as if it has already happened.
+
+The books of the Prophet's biography mention that the mockers were five of the chiefs of Quraysh and its elders, among them al-Walid ibn al-Mughirah and al-'As ibn Wa'il. And they mention that they died one after another from small causes: one from a thorn that went into his foot, one from an old wound that flared up on him, and so on.
+
+The ayah didn't say "take revenge on them" or "fight them." It said: you get on with your call, and leave them to Us.
+
+And this gives a lesson to everyone who is mocked while he is in the right: don't busy yourself answering every single one. Keep going on your way.
+
+And the ayahs after it gave him the cure for a tight, distressed chest: {{15:98|So exalt [Allah] with praise of your Lord and be of those who prostrate [to Him]}}.
+
+@@ nunajjika-bibadanik
+title: “So today We will save you in body”
+hook: Pharaoh drowned. And the ayah said his body would be saved so it could be a lesson. What is established in this ayah, and what do people say about it today?
+level: khilaf
+note: What is established among the scholars of tafsir is that Allah brought Pharaoh's corpse out of the sea so that the Children of Israel could see it and be sure he was dead. As for the claim that a particular mummy in a museum is the Pharaoh of Moses, there is no decisive evidence for it: historians disagree about who the Pharaoh of Moses even was. So we don't state it as certain and we don't build on it.
+v: 10:92 | فَالْيَوْمَ [نُنَجِّيكَ بِبَدَنِكَ] لِتَكُونَ لِمَنْ خَلْفَكَ آيَةً
+src: Ibn Kathir in his tafsir on the ayah (he reports from Ibn 'Abbas and others: some of the Children of Israel doubted that Pharaoh had died, so Allah commanded the sea to cast him out with his body), and al-Tabari.
+---
+Pharaoh chased Moses (Musa) (peace be upon him) and his people into the sea, and the waves closed over him. And at the moment he was drowning he said: "I believe." And the reply came: {{10:91|Now? And you had disobeyed [Him] before}}?
+
+And after it: {{10:92|So today We will save you in body}}.
+
+The word *nunajjika* (ننجّيك), "We will save you," carries a painful irony. He asked to be saved, so he was told: We will save you. But "in body." That is, a body with no soul in it. The saving you asked for didn't come to you; something else did.
+
+Ibn 'Abbas and others said: some of the Children of Israel didn't believe Pharaoh had died. They had been terrified of him for years, and thought he couldn't die. So Allah commanded the sea to throw his corpse up onto a high spot on the shore, so that they could see him with their own eyes.
+
+And this is the meaning of {{10:92|that you may be to those who succeed you a sign}}. A sign for those after you: the one who used to say "I am your most exalted lord," here he is, a corpse on the beach.
+
+This much is what is established in tafsir. And the rhetorical touch in the word *nunajjika* is enough on its own.
+
+In our time, some people link the ayah to a preserved mummy. That is possible, but we can't state it as certain, and the meaning of the ayah doesn't depend on it.
+
+@@ ikhtilafan-kathira
+title: “They would have found within it much contradiction”
+hook: A book that asks you to search it for contradictions. And tells you in advance: you won't find any.
+level: thabit
+v: 4:82 | أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ وَلَوْ كَانَ مِنْ عِنْدِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ [اخْتِلَافًا كَثِيرًا]
+src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and the tafsir of al-Sa'di.
+---
+Any author who writes a book writes in its introduction: I apologise for any mistakes. Because he knows he's human, and something is bound to slip past him.
+
+The Qur'an did the opposite. It said: go and look. {{4:82|Then do they not reflect upon the Qur'an?}} If it had been from anyone other than Allah, you would have found a great deal of contradiction in it.
+
+Think about the circumstances of this Book:
+
+It came down over roughly twenty-three years. Not in one sitting.
+
+It came down in completely different situations: weakness and strength, war and peace, Makkah and Madinah, joy and grief.
+
+It came down in pieces, according to events, and then it was arranged in the written copy (the *mushaf*) in an order different from the order in which it came down.
+
+It spoke about everything: belief, rulings, stories, history, morals, the unseen.
+
+And the man who delivered it could not read or write, and had no drafts to go back to.
+
+Any human being who talks for twenty-three years on all these subjects is bound to change his mind, forget, and contradict something he said before. His style changes. His level goes up and down.
+
+And the Qur'an, from beginning to end, is at one level, and each part of it confirms the rest.
+
+And the ayah didn't just say *ikhtilafan* (اختلافًا), "contradiction." It said *kathiran* (كثيرًا), "much." {{4:82|they would have found within it much contradiction}}. Because long human speech is never free of a great deal of it.

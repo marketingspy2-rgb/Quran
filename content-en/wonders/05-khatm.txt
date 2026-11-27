@@ -1,0 +1,183 @@
+@@ zalum-ghafur
+title: The same sentence, two endings
+hook: “And if you should count the favors of Allah, you could not enumerate them” comes twice, word for word. One time it ends with a word about man, and the other time with a word about Allah.
+level: istinbat
+v: 14:34 | وَإِنْ تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا [إِنَّ الْإِنْسَانَ لَظَلُومٌ كَفَّارٌ]
+v: 16:18 | وَإِنْ تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا [إِنَّ اللَّهَ لَغَفُورٌ رَحِيمٌ]
+src: Al-Suyuti in al-Itqan (on how verse endings fit their verses, quoting Ibn al-Munayyir), and al-Khatib al-Iskafi in Durrat al-Tanzil.
+quiz: In Surah An-Nahl, after “you could not enumerate them,” the ending is: | *“Indeed, Allah is Forgiving and Merciful” | “Indeed, mankind is most unjust and ungrateful” | “Allah is Exalted in Might and Wise”
+---
+Exactly the same words: if you tried to count Allah's blessings, you could never take stock of them all. But what comes after them is completely different.
+
+In Surah Ibrahim: {{14:34|Indeed, mankind is [generally] most unjust and ungrateful}}. The two Arabic words are *zalum* (ظلوم) and *kaffar* (كفّار), both shapes that mean "a lot of": man wrongs himself a great deal, and denies the blessing a great deal.
+
+In Surah An-Nahl: {{16:18|Indeed, Allah is Forgiving and Merciful}}.
+
+The secret is in the context. Before this ayah, Surah Ibrahim is talking about man and what he does: {{14:28|Have you not considered those who exchanged the favor of Allah for disbelief}}. The talk is about the one who takes the blessing and denies it. So the ending came describing the taker.
+
+Surah An-Nahl (The Bee), which is also called the Surah of Blessings, counts out Allah's attributes and His actions: He created, He made things serve you, He sent down. The whole passage is about the Giver. So the ending came describing the Giver.
+
+Ibn al-Munayyir brought the two ayahs together into one beautiful meaning. It's as if Allah is saying: when the blessings pile up, you are the one who takes them and I am the One who gives them. When you take them, you have two descriptions: most unjust and ungrateful. When I give them, I have two descriptions: Forgiving and Merciful. I meet your wrongdoing with My forgiveness, and your ingratitude with My mercy.
+
+@@ sariq-aziz
+title: The Bedouin and the ayah
+hook: A reciter slipped and ended the ayah about theft with “Forgiving and Merciful.” A Bedouin who didn't know the Qur'an by heart heard it and said: that isn't the speech of Allah.
+level: istinbat
+note: The story is well known in books of tafsir and literature and is told from al-Asma'i; it is mentioned as a supporting illustration. The meaning is sound even if the story itself is not proven.
+v: 5:38 | وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِنَ اللَّهِ [وَاللَّهُ عَزِيزٌ حَكِيمٌ]
+src: Ibn al-Jawzi in Zad al-Masir on this ayah (he mentions al-Asma'i's story), and al-Suyuti in al-Itqan.
+quiz: Why doesn't it suit the ayah about cutting off the thief's hand to end with “Forgiving and Merciful”? | *Because the setting is one of punishment, and if He had forgiven and shown mercy He would not have ordered the cutting | Because Allah never forgives a thief | Because it doesn't fit the rhythm
+---
+Al-Asma'i, the famous scholar of the Arabic language, tells that he was reciting the ayah about theft with a Bedouin, a desert Arab, beside him. He made a mistake and said at the end of it: "And Allah is Forgiving and Merciful" (*wallahu ghafurun rahim*).
+
+The Bedouin said: "Whose speech is this?" He said: "The speech of Allah." The Bedouin said: "Say it again." So he repeated it, noticed his mistake, and recited it correctly: {{5:38|And Allah is Exalted in Might and Wise}} (*wallahu 'azizun hakim*). The Bedouin said: "Now you've got it right."
+
+Al-Asma'i asked him: "Do you read the Qur'an?" He said: "No." He said: "Then how did you know?" He said: "My friend, He was mighty, so He judged, so He cut. Had He forgiven and shown mercy, He would not have cut." In Arabic his words were *'azza fa-hakama fa-qata'a*: *'azza*, "He was mighty," is the root of *'Aziz*, and *hakama*, "He judged," is the root of *Hakim*.
+
+So the Bedouin, with his natural Arab feel for the language, sensed that the ending didn't fit. The ayah contains a command for a severe punishment. What suits it are two names: *al-'Aziz* (العزيز), the One who has power and the upper hand, and so He rules; and *al-Hakim* (الحكيم), the Wise, the One who puts the punishment in its right place.
+
+And this is a rule that will stay with you through the whole Qur'an: the names of Allah at the end of an ayah are not decoration. They are the summary of the ayah and the reason behind it.
+
+@@ isa-aziz-hakim
+title: “But if You forgive them, indeed it is You who is the Exalted in Might, the Wise”
+hook: Jesus says “but if You forgive them.” You'd expect “the Forgiving, the Merciful” after it. But that's not what the ayah says.
+level: istinbat
+v: 5:118 | إِنْ تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ وَإِنْ تَغْفِرْ لَهُمْ فَإِنَّكَ أَنْتَ [الْعَزِيزُ الْحَكِيمُ]
+v: 14:36 | فَمَنْ تَبِعَنِي فَإِنَّهُ مِنِّي وَمَنْ عَصَانِي فَإِنَّكَ [غَفُورٌ رَحِيمٌ]
+src: Al-Zamakhshari in al-Kashshaf on the ayah of Surah Al-Ma'idah, Ibn Kathir, al-Qurtubi, and Ibn al-Qayyim in Madarij al-Salikin.
+---
+On the Day of Resurrection, Allah will ask Jesus (Isa) (peace be upon him): did you tell people to take you and your mother as gods? Jesus will declare himself free of it, and end his words with this ayah.
+
+When you hear "but if You forgive them," your ear is waiting for: "then You are the Forgiving, the Merciful" (*al-Ghafur al-Rahim*). But the ayah said: {{5:118|the Exalted in Might, the Wise}} (*al-'Aziz al-Hakim*).
+
+The scholars mentioned the reason. The setting is the Day of Resurrection, a setting of awe and reckoning. And the people he is talking about associated others with Allah. So Jesus does not intercede for them or ask forgiveness for them. He hands the matter over to Allah and declares himself free of them: if You punish them, they are Your servants and You know them best. And if You forgive, Your forgiveness does not come from weakness or from not knowing. You are *al-'Aziz*, the Exalted in Might, whose judgment no one can turn back, and *al-Hakim*, the Wise, all of whose actions are in their right place.
+
+If he had said "the Forgiving, the Merciful," his words would have been a request and a plea. And he does not want to plead for people who worshipped others besides Allah.
+
+Compare it with the prayer of Abraham (Ibrahim) (peace be upon him) in this world: {{14:36|and whoever disobeys me, indeed, You are [yet] Forgiving and Merciful}}. Here this life is still open and the door of repentance is still there, so the setting is one of hope.
+
+@@ latif-khabir
+title: Three ayahs, three endings
+hook: Three ayahs one after another in Surah Al-Hajj. Each one ends with two names of Allah, and each pair is cut to fit its own ayah.
+level: thabit
+v: 22:63 | أَلَمْ تَرَ أَنَّ اللَّهَ أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَتُصْبِحُ الْأَرْضُ مُخْضَرَّةً إِنَّ اللَّهَ [لَطِيفٌ خَبِيرٌ]
+v: 22:64 | لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَإِنَّ اللَّهَ لَهُوَ [الْغَنِيُّ الْحَمِيدُ]
+v: 22:65 | أَلَمْ تَرَ أَنَّ اللَّهَ سَخَّرَ لَكُمْ مَا فِي الْأَرْضِ … إِنَّ اللَّهَ بِالنَّاسِ [لَرَءُوفٌ رَحِيمٌ]
+src: Al-Suyuti in al-Itqan (chapter fifty-nine, on verse endings), and al-Zarkashi in al-Burhan.
+quiz: The ayah “To Him belongs what is in the heavens and what is on the earth” ends with “the Free of need, the Praiseworthy” to show that Allah: | *Owns everything and needs nothing from it | Needs what He owns | Owns only a little
+---
+**The first ayah**: the rain comes down and the earth turns green. Its ending: {{22:63|Indeed, Allah is Subtle and Acquainted}}. The Arabic word *latif* (لطيف), rendered "Subtle," means the One who brings good to you by fine, hidden ways you can't see. A drop of water sinks into the soil, reaches a buried seed, and a plant comes up out of it. And who knows where every seed under the ground is? *Al-Khabir* (الخبير), the Acquainted, the One who knows every detail.
+
+**The second ayah**: to Him belongs everything in the heavens and the earth. Its ending: {{22:64|the Free of need, the Praiseworthy}}. Why? Because when you hear that someone owns everything, it might cross your mind that he needs what he owns. So *al-Ghani* (الغني), "the Free of need," came: He owns it all and has no need of it. And *al-Hamid* (الحميد), "the Praiseworthy," came: because even though He needs nothing, He gives, and so He deserves praise. Not everyone who is rich is praised.
+
+**The third ayah**: He made what is on the earth serve you, the ships sail on the sea, and He holds the sky back from falling on you. Its ending: {{22:65|Indeed Allah, to the people, is Kind and Merciful}}. All of these are things for your good and for your protection. And the One who does all this for you is *Ra'uf* (رؤوف), full of tender kindness towards you, and *Rahim*, Merciful.
+
+Three blessings, and three endings. And not one of them could take the place of another.
+
+@@ tasmaun-tubsirun
+title: “Then will you not hear,” “Then will you not see”
+hook: If the night lasted forever: “Then will you not hear?” And if the day lasted forever: “Then will you not see?” Why did the sense change?
+level: thabit
+v: 28:71 | قُلْ أَرَأَيْتُمْ إِنْ جَعَلَ اللَّهُ عَلَيْكُمُ [اللَّيْلَ] سَرْمَدًا إِلَى يَوْمِ الْقِيَامَةِ مَنْ إِلَهٌ غَيْرُ اللَّهِ يَأْتِيكُمْ بِضِيَاءٍ [أَفَلَا تَسْمَعُونَ]
+v: 28:72 | قُلْ أَرَأَيْتُمْ إِنْ جَعَلَ اللَّهُ عَلَيْكُمُ [النَّهَارَ] سَرْمَدًا إِلَى يَوْمِ الْقِيَامَةِ مَنْ إِلَهٌ غَيْرُ اللَّهِ يَأْتِيكُمْ بِلَيْلٍ تَسْكُنُونَ فِيهِ [أَفَلَا تُبْصِرُونَ]
+src: Al-Suyuti in al-Itqan (on verse endings), and al-Zamakhshari in al-Kashshaf on the two ayahs.
+quiz: With the endless night, the ending was “Then will you not hear” because: | *In the dark the eye doesn't work, and hearing is what works | The night has lots of sounds | Hearing is always more important than sight
+---
+*Sarmadan* (سرمدًا), "continuous," means lasting without ever being cut off.
+
+The first ayah asks you to imagine: what if the night never ended? Darkness forever. Who would bring you light? And it ended: {{28:71|Then will you not hear}}.
+
+The second ayah imagines the opposite: a day that never ends. Who would bring you a night to rest in? And it ended: {{28:72|Then will you not see}}.
+
+Look at the precision. At night, in the dark, your eyes are no use to you. The sense that works is your ears. So He addressed your hearing.
+
+In the day, in the light, your eyes are the ones at work, seeing everything. So He addressed your sight.
+
+In other words, each ayah spoke to you through the sense you can actually use in the situation it describes.
+
+And there's another touch. With the night, He said {{28:71|could bring you light}} and stopped there. With the day, He said {{28:72|a night in which you may rest}}, and mentioned what the night is good for. Because the benefit of light is obvious and needs no explaining, but someone might think the night serves no purpose, so He told you: this is your time to rest.
+
+@@ yashurun-yalamun
+title: “They perceive it not,” “they know it not”
+hook: About the hypocrites: the corrupters “perceive it not,” and the foolish “know it not.” Two ayahs one after the other, and each has its own ending.
+level: istinbat
+v: 2:12 | أَلَا إِنَّهُمْ هُمُ الْمُفْسِدُونَ وَلَكِنْ [لَا يَشْعُرُونَ]
+v: 2:13 | أَلَا إِنَّهُمْ هُمُ السُّفَهَاءُ وَلَكِنْ [لَا يَعْلَمُونَ]
+src: Al-Zamakhshari in al-Kashshaf on the two ayahs, and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+---
+The beginning of Surah Al-Baqarah talks about the hypocrites, people who showed faith on the outside and hid disbelief. They were told: don't spread corruption in the land. They said: we're only setting things right. And they were told: believe as the people have believed. They said: should we believe as the fools have believed?
+
+The Qur'an answered every claim, and ended every answer with a word.
+
+**Corruption** is something visible that you can feel. Ruin, strife, harm. It's something a person should sense without even thinking, the way you feel heat and cold. So when they didn't notice it, He said: {{2:12|but they perceive [it] not}}. The Arabic word is *la yash'urun* (لا يشعرون), from *shu'ur*, which is awareness through the senses. In other words, they had reached the point where they couldn't even sense something you can feel.
+
+**Foolishness and faith** are another matter. To know who is foolish and who is wise, and who is in the right, you need reflection, thought and knowledge. It isn't something you can touch with your hand. So He said: {{2:13|but they know [it] not}}, *la ya'lamun* (لا يعلمون), from *'ilm*, knowledge.
+
+So in the first ayah He denied them the lowest level of awareness. And in the second He denied them the knowledge that takes a mind.
+
+And the result is the same: no feeling and no knowledge.
+
+@@ latif-absar
+title: “Vision perceives Him not... the Subtle, the Acquainted”
+hook: The ayah has two sentences, and it ends with two names. Each name goes back to one of the sentences, in order.
+level: thabit
+v: 6:103 | [لَا تُدْرِكُهُ الْأَبْصَارُ] وَهُوَ [يُدْرِكُ الْأَبْصَارَ] وَهُوَ [اللَّطِيفُ] [الْخَبِيرُ]
+src: Al-Zamakhshari in al-Kashshaf on the ayah, and al-Suyuti in al-Itqan (who gives it as an example of "folding and spreading").
+quiz: The name “the Acquainted” at the end of the ayah goes back to which sentence? | *“But He perceives [all] vision” | “Vision perceives Him not” | It doesn't go back to anything
+---
+The ayah is built like a piece of engineering:
+
+The first sentence: {{6:103|Vision perceives Him not}}. Eyes cannot take Him in.
+
+The second sentence: {{6:103|but He perceives [all] vision}}. He takes in all eyes, and everything else.
+
+Then the ending: {{6:103|and He is the Subtle, the Acquainted}}.
+
+"The Subtle" (*al-Latif*, اللطيف) goes back to the first sentence. One of the meanings of *al-Latif* is the One who is too fine for the senses to take in. So vision cannot perceive Him, because He is *al-Latif*.
+
+"The Acquainted" (*al-Khabir*, الخبير) goes back to the second sentence. *Al-Khabir* is the One who knows the inner sides of things and their finest details. So He perceives all vision, because He is *al-Khabir*.
+
+The scholars of rhetoric call this style *al-laff wa al-nashr*, "folding and spreading." You mention two things, then you mention what belongs to each of them in the same order, and leave the listener to make the link.
+
+There's another example like it in the Qur'an: {{28:73|And out of His mercy He made for you the night and the day that you may rest therein and [by day] seek from His bounty}}. The rest goes back to the night, and seeking provision goes back to the day.
+
+@@ tawwab-hakim
+title: Tawwabun hakim (توّاب حكيم): accepting of repentance and Wise
+hook: “And if not for the favor of Allah upon you and His mercy... and because Allah is Accepting of repentance...” You expect “Merciful.” But “Wise” comes instead.
+level: istinbat
+v: 24:10 | وَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ وَأَنَّ اللَّهَ تَوَّابٌ [حَكِيمٌ]
+src: Al-Suyuti in al-Itqan (on verse endings), and al-Zamakhshari in al-Kashshaf on the ayah.
+---
+In the Qur'an the name *al-Tawwab* (التوّاب), "the Accepting of repentance," comes up a lot, and it nearly always has *al-Rahim*, "the Merciful," beside it: *tawwabun rahim*, accepting of repentance and Merciful. Your ear gets used to it.
+
+Except in this ayah of Surah An-Nur (The Light): {{24:10|Accepting of repentance and Wise}} (*tawwabun hakim*).
+
+Look at what comes before it. The ayahs are about the ruling of *li'an*, the mutual cursing. This is when a husband accuses his wife and has no witnesses. The Shari'ah did not leave him to talk without any limit, it did not straight away give him the punishment for false accusation, and it did not punish the wife just on his word. It set up a precise system: he swears four times, and the fifth time he calls Allah's curse down on himself if he is lying. She swears the same way and calls Allah's anger down on herself. And after that they are separated.
+
+This is a solution to a problem that had no solution. Without this ruling, either the husband would have to keep quiet about something no one can keep quiet about, or he would speak and be flogged, or homes would be exposed to scandal without any proof.
+
+So the setting is one of firm, wise lawgiving that covers people's faults and protects their rights. And what suits it is *al-Hakim*, "the Wise."
+
+And mercy hasn't gone missing: it was mentioned just before, {{24:10|the favor of Allah upon you and His mercy}}. So if He had ended with "Merciful," it would have been a repetition. Instead He gave you a new meaning.
+
+@@ qawiyyan-aziza
+title: “And sufficient was Allah for the believers in battle”
+hook: The Confederates went home without a fight, beaten by a wind. And the ayah ended with “Powerful and Exalted in Might” so that you wouldn't misunderstand.
+level: istinbat
+v: 33:25 | وَرَدَّ اللَّهُ الَّذِينَ كَفَرُوا بِغَيْظِهِمْ لَمْ يَنَالُوا خَيْرًا وَكَفَى اللَّهُ الْمُؤْمِنِينَ الْقِتَالَ وَكَانَ اللَّهُ [قَوِيًّا عَزِيزًا]
+src: Al-Suyuti in al-Itqan (on verse endings, in the section on ihtiras, "guarding"), and Ibn Kathir on the ayah.
+quiz: Ending the ayah with “Powerful and Exalted in Might” rules out which idea? | *That the Confederates' going home was chance, or weakness on the believers' part | That the Confederates were few | That the wind wasn't strong
+---
+In the Battle of the Trench (al-Khandaq), ten thousand fighters from the allied tribes, the Confederates, besieged Madinah. The Muslims were few, and there was cold, hunger and fear. After a long siege, a fierce wind came that overturned their tents and put out their fires, and they went home without a battle.
+
+The ayah said: {{33:25|And sufficient was Allah for the believers in battle}}. The Arabic literally says Allah "spared the believers the fighting": they didn't need to fight.
+
+Here someone might get the wrong idea. They might say: so it was just a wind that happened to come along by chance? Or they might say: the believers didn't fight because they were weak, and Allah kept them out of the confrontation?
+
+So the ending came to shut that door: {{33:25|and ever is Allah Powerful and Exalted in Might}}.
+
+*Qawiyyan* (قويًّا), "Powerful": what happened was not chance, it was by His power. He can defeat an army with a wind, and He can do it with something else.
+
+*'Azizan* (عزيزًا), "Exalted in Might": the One who overcomes and is never overcome. He didn't spare them the fighting out of inability; He spared them because He needs no one.
+
+This is called *al-ihtiras*, "guarding": you add a word at the end of what you say that guards the meaning from being misunderstood.
