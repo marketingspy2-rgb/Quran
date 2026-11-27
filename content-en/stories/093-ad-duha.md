@@ -52,7 +52,7 @@ So the surah became like a set of scales: three blessings came to him, and oppos
 
 The surah started with a silent night and a wounding word, and it ended with a man being asked to be the light for others.
 
-And the surah we'll read after this one, Al-Layl (The Night), starts with the night and the day just like Ad-Duha, but the other way round: the night comes first. Al-Biqa'i says that Ad-Duha points to the end of Al-Layl, and that "the most righteous" there is "always in the eye of approval." Here Allah told His Prophet "and you will be satisfied." And at the end of Al-Layl you'll hear the same promise: "and he is going to be satisfied."
+And the surah we'll read after this one, Al-Layl (The Night), starts with the night and the day just like Ad-Duha, but the other way round: the night comes first. Al-Biqa'i says that Ad-Duha points to the end of Al-Layl, and that "the most righteous" there is "always in the eye of approval." Here Allah told His Prophet "and you will be satisfied." And at the end of Al-Layl you'll hear the same promise: {{92:21|And he is going to be satisfied}}.
 
 And you: think of one blessing that came to you when you needed it. Who needs it today, the way you once did?
 

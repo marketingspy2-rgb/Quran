@@ -1,0 +1,7 @@
+- [attribute] paragraph 7 ("the mountain on which Allah spoke to Moses directly"): كلم الله عليه موسى تكليما, Allah's speech, rendered literally as "spoke ... directly".
+- [arabic] paragraph 13 ("three emphasisers: the oath, the la-, and qad"): the Arabic emphasis markers have no English equivalent; explained as "the little Arabic words that together give 'certainly'", matching Saheeh's "certainly".
+- [term] paragraph 14 (*fitrah*): rendered "natural disposition (*fitrah*)"; Ibn 'Ashur's "Islam is the fitrah" kept as is.
+- [aqidah] paragraphs 17 to 20 (two views on "the lowest of the low": the Fire or old age, Ibn Kathir favouring the Fire): translated faithfully, both views kept.
+- [arabic] paragraph 26 (أحكم الحاكمين): Saheeh renders "the most just of judges", while al-Sa'di's comment builds on حكمته, "His wisdom", from the same root. Translated al-Sa'di literally ("Does His wisdom require..."); the wordplay with the ayah does not carry into English.
+- [hadith] paragraph 27 ("let him say: Yes indeed, and I am one of those who bear witness to that"): grading needs confirming, as the Arabic says; al-Bara' report (al-Bukhari 4952, Muslim 464) our translation.
+- [other] paragraph 23 ("Allah forbid! He meant man by it"): Mujahid's answer that 95:7 addresses man and not the Prophet, translated literally.

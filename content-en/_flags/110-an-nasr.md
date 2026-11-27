@@ -1,0 +1,9 @@
+- [hadith] paragraph 3 (Ibn 'Abbas): «آخر سورة نزلت من القرآن جميعا» rendered "the last surah of the Qur'an to come down complete".
+- [hadith] paragraph 7 ("Go, for you are the freed ones (*al-tulaqa'*)"): the Arabic and its source line mark it as "it is narrated", from the sirah books, not the Sahih; kept as "it is narrated".
+- [hadith] paragraph 21 (Ibn 'Abbas to 'Umar): «هو أجل رسول الله ﷺ أعلمه له» rendered "It is the end of the life of the Messenger of Allah ﷺ, which He made known to him."
+- [hadith] paragraph 24 ('A'ishah): «سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي» "Exalted are You, O Allah, our Lord, and with Your praise. O Allah, forgive me"; «يتأول القرآن» "He was acting on the Qur'an".
+- [aqidah] paragraph 17 ("The Prophet had been forgiven his past and future sins!"): translated as is (no ayah token, as the Arabic paraphrases 48:2 without quote marks).
+- [attribute] paragraphs 13 and 16 (forgiveness as Allah covering sins; *Tawwab*): Ibn 'Uthaymeen's definition translated literally; *Tawwab* explained as "He turns to His servants in forgiveness again and again" for «كثير التوبة على عباده»; please check this wording.
+- [term] paragraph 13 (*tasbih*, «التنزيه»): no clean English; rendered "declaring Allah far above things: saying that Allah is free of every deficiency and flaw".
+- [arabic] paragraph 5 and 8 (*nasr*): the surah list calls it "The Help" while Saheeh renders *nasr* "victory"; I wrote "An-Nasr, which means help and victory" and then used "victory" to match the ayah.
+- [other] paragraph 14 ("Three things in one word"): refers to covering, erasing and pardoning in *maghfirah*; kept as is.

@@ -1,0 +1,7 @@
+- [hadith] paragraphs 5 to 6 (al-Safa): «يا صباحاه» kept as "Ya sabahah!" and explained in the next paragraph; «ما جربنا عليك كذبًا» "We have never known you to lie"; «فإني نذير لكم بين يدي عذاب شديد» "Then I am a warner to you before a severe punishment"; «تبًّا لك سائر اليوم، ألهذا جمعتنا؟» "May you perish for the rest of the day! Is this what you gathered us for?"
+- [hadith] paragraph 8 (Rabi'ah ibn 'Abbad): «قولوا لا إله إلا الله تفلحوا» "say: there is no god but Allah, and you will succeed"; «إنه صابئ كاذب» "He is a *sabi'*, a liar" with *sabi'* explained. Source line says grading needs confirming.
+- [aqidah] paragraph 18 (they never became Muslim and died as disbelievers, a sign the Qur'an is from Allah): translated as is.
+- [arabic] paragraph 10 (*tabbat* echoing *tabban laka*): the echo is lost in English ("be ruined" vs "may you perish"); both Arabic forms are given in transliteration to keep the point.
+- [arabic] paragraph 13 (*lahab* = the nickname): Saheeh has "[blazing] flame"; I glossed "Abu Lahab" as "father of flame" so the match survives.
+- [other] paragraph 7 ("his face was radiant and glowing"): Ibn Kathir's reason for the nickname, translated as is; the gloss "literally 'the father of flame'" is my addition.
+- [other] paragraph 2: «قل هو الله أحد» without tashkeel rendered with the Saheeh token for 112:1.
