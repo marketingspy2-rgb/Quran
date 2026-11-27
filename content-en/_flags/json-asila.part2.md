@@ -11,3 +11,5 @@
 - [term] 26.body, 26.src.*: tamthil / compound vs single-part comparison (tashbih murakkab / mufrad) rendered "likening of a whole scene", "compound comparison", "single-part comparison".
 - [term] 27.body: tawhid / shirk glossed as "Allah's oneness" and "associating partners with Him".
 - [other] 37.body: the Arabic's caveat that the Qur'an's "healing" is not a promise to treat psychological illness in the medical sense kept as is.
+- [arabic] 20.body: 30:56 Saheeh "the extent of Allah's decree" renders fi kitab Allah; Ibn Kathir's "in the book of deeds" depends on the literal wording, so the prose now notes "literally 'in the Book of Allah'".
+- [source] 28.hook: the Arabic hook says "about ten" examples of deeds, while 27.body (and 28.body's framing) count about eleven; English kept faithful to each ("roughly ten" in the hook).

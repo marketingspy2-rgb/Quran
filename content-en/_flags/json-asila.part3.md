@@ -15,3 +15,4 @@
 - [arabic] 50.body, 53.body, 55.body: ghadaq (72:16, Saheeh "abundant provision"), dabbah, ma'dud (11:104 Saheeh "limited") explained in prose against the Saheeh wording.
 - [term] 39.body, 40.body: mubarak / barakah, dhikr ("reminder" / "remembrance"), tibyan ("clarification") kept consistent with Saheeh 16:89.
 - [term] 57.body: "about 111 places" kept as the Arabic's survey count (approximate).
+- [source] 53.src.0.q: al-Sa'di's quote reads "وَلَكِنْ يمهلهم تعالى ولا يهملهم" (the ayah word يؤخرهم of 35:45 is not in the quoted text); rendered as al-Sa'di's own words, no 35:45 token.
