@@ -127,7 +127,7 @@ Ouch. That one stings.
 
 Remember the thread of the last juz'? *Al-shakur*. Allah appreciates even the little His servant does (the same word, *shakur*, describes Allah as "Appreciative"). And now? The servant who is so little grateful.
 
-And Ibn Kathir says: "'Little are you grateful' means: for these faculties that Allah, the Mighty and Majestic, has provided you with. The happy one is he who uses them in obedience to his Lord, the Mighty and Majestic."
+And Ibn Kathir says: "{{32:9|little are you grateful}} means: for these faculties that Allah, the Mighty and Majestic, has provided you with. The happy one is he who uses them in obedience to his Lord, the Mighty and Majestic."
 
 Real gratitude for hearing is using it to listen to what pleases Allah. For sight, using it to look at what pleases Him. And for the heart, using it to think about Allah.
 

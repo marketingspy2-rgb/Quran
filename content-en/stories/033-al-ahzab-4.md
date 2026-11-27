@@ -56,7 +56,7 @@ Here we have to be careful. Ibn Kathir says that some books mention reports at t
 
 There are stories going around about this ayah that are not authentic. Don't pay any attention to them.
 
-The view Ibn Kathir mentions, with his chain of narration, comes from 'Ali ibn al-Husayn, the grandson of 'Ali ibn Abi Talib: "Allah informed His Prophet that she would be one of his wives before he married her. So when Zayd came to him to complain about her, he said: Fear Allah, and keep your wife. So He said: I have already told you that I am going to marry her to you, {{33:37|while you concealed within yourself that which Allah is to disclose}}."
+The view Ibn Kathir mentions, with his chain of narration, comes from 'Ali ibn al-Husayn, the grandson of 'Ali ibn Abi Talib: "Allah informed His Prophet that she would be one of his wives before he married her. So when Zayd came to him to complain about her, he said: {{33:37|fear Allah}}, and {{33:37|Keep your wife}}. So He said: I have already told you that I am going to marry her to you, {{33:37|while you concealed within yourself that which Allah is to disclose}}."
 
 In other words, Allah told His Prophet ﷺ by revelation: Zayd will divorce her, and you will marry her. That is what he was concealing.
 

@@ -6,11 +6,11 @@
 
 Ibn 'Abbas, known as "the interpreter of the Qur'an," had a word in the Qur'an whose exact meaning he didn't know: *fatir* (فاطر).
 
-Ibn Kathir says that Ibn 'Abbas said: "I did not know what *Fatir* of the heavens and the earth meant, until two Bedouins came to me arguing over a well." One of them said to the other: "I *fatartuha*, I began it."
+Ibn Kathir says that Ibn 'Abbas said: "I did not know what {{35:1|Creator of the heavens and the earth}} (*Fatir al-samawat wa al-ard*) meant, until two Bedouins came to me arguing over a well." One of them said to the other: "I *fatartuha*, I began it."
 
 I'm the one who dug it first. I'm the one who started it from nothing.
 
-So Ibn 'Abbas understood that {{35:1|Creator of the heavens and the earth}}, *Fatir al-samawat wa al-ard*, means: the One who began them. The One who brought them into being with no model before them. And he said it means "Originator of the heavens and the earth."
+So Ibn 'Abbas understood that {{35:1|Creator of the heavens and the earth}}, *Fatir al-samawat wa al-ard*, means: the One who began them. The One who brought them into being with no model before them. And he said it means {{2:117|Originator of the heavens and the earth}}.
 
 Do you remember the last episode of Ya-Sin? The man who came running said: {{36:22|And why should I not worship He who created me}}. The Arabic word there for "created me" is *fatarani*, from the same root. And now we open a whole surah named "Fatir" (The Originator).
 

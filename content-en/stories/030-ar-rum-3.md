@@ -112,7 +112,7 @@ But notice why this happens: {{30:41|so He may let them taste part of [the conse
 
 "Part." Not all of it. And "that perhaps they will return." In other words, the goal is for them to come back, not for them to be destroyed.
 
-And al-Sa'di says a beautiful sentence here: "So glory be to the One who blesses through His trials, and shows favor through His punishment; otherwise, if He had made them taste all that they earned, He would not have left a single creature on its surface."
+And al-Sa'di says a beautiful sentence here: "So glory be to the One who blesses through His trials, and shows favor through His punishment; otherwise, if He had made them taste all that they earned, {{35:45|He would not leave upon the earth any creature}}."
 
 Think about it: even the punishment here is a mercy. Because it's a warning. Like the pain that makes you go to the doctor before the illness gets worse.
 
@@ -274,7 +274,7 @@ That's what it means not to be made light.
 
 ## The surah's beginning and its end
 
-Go back to the start of the surah. After the news about the Romans, the surah said: {{30:6|Allah does not fail in His promise, but most of the people do not know}}.
+Go back to the start of the surah. After the news about the Romans, the surah said: {{30:6|[It is] the promise of Allah. Allah does not fail in His promise, but most of the people do not know}}.
 
 And the last ayah: {{30:60|Indeed, the promise of Allah is truth}}.
 

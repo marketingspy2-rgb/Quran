@@ -122,7 +122,7 @@ And remember in Surah Al-Hujurat (The Rooms) and others, we said the heart can b
 
 {{35:24|And there was no nation but that there had passed within it a warner}}. There is no nation that someone didn't come to, to warn it.
 
-And al-Sa'di mentions that Allah sent the Prophet ﷺ "at a time when there had been a gap in the messengers, the paths had been wiped out, and knowledge had worn away." In other words, he came at a time when the roads had been erased and knowledge was lost. So his being sent was a mercy.
+And al-Sa'di mentions that Allah sent the Prophet ﷺ "at a time {{5:19|after a period [of suspension] of messengers}}, when the paths had been wiped out, and knowledge had worn away." In other words, he came at a time when the roads had been erased and knowledge was lost. So his being sent was a mercy.
 
 {{35:25|And if they deny you - then already have those before them denied. Their messengers came to them with clear proofs and written ordinances and with the enlightening Scripture}}
 

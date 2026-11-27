@@ -60,7 +60,7 @@ Notice his mercy ﷺ. He doesn't want her to decide in a rush of feeling. He's s
 
 He recited the two ayahs to her. And what did she say?
 
-"Is it about this that I should consult my parents? I desire Allah and His Messenger and the home of the Hereafter."
+"Is it about this that I should consult my parents? I desire {{33:29|Allah and His Messenger and the home of the Hereafter}}."
 
 Do I need to ask anyone about this? This doesn't need any thinking over.
 
@@ -70,7 +70,7 @@ And the Prophet ﷺ gave her an amazing reply: "None of them will ask me without
 
 In other words: no, whoever asks me, I'll tell her. I came to make things easy for people, not to make them hard.
 
-And after that? Ibn Kathir says: "Then he gave all his wives the choice, and they said the same as 'A'ishah said." And al-Sa'di says: "They all chose Allah and His Messenger and the home of the Hereafter; not one of them held back."
+And after that? Ibn Kathir says: "Then he gave all his wives the choice, and they said the same as 'A'ishah said." And al-Sa'di says: "They all chose {{33:29|Allah and His Messenger and the home of the Hereafter}}; not one of them held back."
 
 All of them. Not a single one chose this world.
 
@@ -116,7 +116,7 @@ What does it mean? The Arabic word here, *takhda'na* (تخضعن), literally mea
 
 Speech full of coyness and flirtation. That is what is forbidden.
 
-But notice how precise the Qur'an is. It didn't say *la talinna*, "do not be gentle in speech." It said *la takhda'na*, "do not be yielding." Al-Sa'di draws attention to this: "Reflect on how He said 'do not be yielding in speech,' and did not say 'do not be gentle in speech.'" Why? Because gentleness itself is not the problem. Allah praised His Prophet for his gentleness, and He said to Moses (Musa) and Aaron (Harun): {{20:44|And speak to him with gentle speech}}. The problem is the "yielding": speech with a kind of melting softness in it that makes the other person hope for something.
+But notice how precise the Qur'an is. It didn't say *la talinna*, "do not be gentle in speech." It said *la takhda'na*, "do not be yielding." Al-Sa'di draws attention to this: "Reflect on how He said {{33:32|do not be soft in speech}} (*la takhda'na*, 'do not be yielding'), and did not say 'do not be gentle in speech' (*la talinna*)." Why? Because gentleness itself is not the problem. Allah praised His Prophet for his gentleness, and He said to Moses (Musa) and Aaron (Harun): {{20:44|And speak to him with gentle speech}}. The problem is the "yielding": speech with a kind of melting softness in it that makes the other person hope for something.
 
 
 You might say: so should she speak harshly, then? No. The ayah goes on: {{33:32|but speak with appropriate speech}}. Al-Sa'di says: "not coarse or harsh, just as it is not softness that yields."
@@ -189,16 +189,16 @@ And the ayah came. Ten qualities, and each quality twice: for the man and for th
 
 Let's go through them with al-Sa'di:
 
-- **The Muslim men and Muslim women:** al-Sa'di says: "This is about the outward laws." In other words, prayer, fasting, and the deeds that can be seen.
-- **The believing men and believing women:** "This is about the inner matters: the beliefs of the heart and its actions." In other words, what's inside you.
-- **The obedient men and obedient women:** those who obey.
-- **The truthful men and truthful women:** "in their words and their deeds." And remember truthfulness? It's the key to the surah.
-- **The patient men and patient women:** "through hardships and calamities." Like what happened at the Trench.
-- **The humble men and humble women:** hearts that bow in humility before Allah.
-- **The charitable men and charitable women:** "both the obligatory and the voluntary."
-- **The fasting men and fasting women.**
-- **The men who guard their private parts and the women who do so:** "from fornication and what leads up to it."
-- **The men who remember Allah often and the women who do so:** al-Sa'di says: "at most times, especially at the times of the set remembrances, such as morning and evening, and after the obligatory prayers."
+- {{33:35|The Muslim men and Muslim women}}: al-Sa'di says: "This is about the outward laws." In other words, prayer, fasting, and the deeds that can be seen.
+- {{33:35|The believing men and believing women}}: "This is about the inner matters: the beliefs of the heart and its actions." In other words, what's inside you.
+- {{33:35|The obedient men and obedient women}}: those who obey.
+- {{33:35|The truthful men and truthful women}}: "in their words and their deeds." And remember truthfulness? It's the key to the surah.
+- {{33:35|The patient men and patient women}}: "through hardships and calamities." Like what happened at the Trench.
+- {{33:35|The humble men and humble women}}: hearts that bow in humility before Allah.
+- {{33:35|The charitable men and charitable women}}: "both the obligatory and the voluntary."
+- {{33:35|The fasting men and fasting women}}.
+- {{33:35|The men who guard their private parts and the women who do so}}: "from fornication and what leads up to it."
+- {{33:35|The men who remember Allah often and the women who do so}}: al-Sa'di says: "at most times, especially at the times of the set remembrances, such as morning and evening, and after the obligatory prayers."
 
 And notice: {{33:35|the men who remember Allah often}}. It's the same word that came in the ayah of the excellent pattern: {{33:21|[who] remembers Allah often}}. And it will come back a third time in the next episode.
 

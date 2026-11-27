@@ -56,7 +56,7 @@ Here comes the natural question that rises in the heart: all right, but if I don
 
 And the answer: {{33:3|And rely upon Allah}}.
 
-Al-Sa'di says that relying on Allah (*tawakkul*) is "to depend on your Lord with the dependence of someone who has no power to harm or benefit himself, nor power over death, life or resurrection."
+Al-Sa'di says that relying on Allah (*tawakkul*) is "to depend on your Lord with the dependence of someone who has no power to harm or benefit himself, nor power over {{25:3|death or life or resurrection}}."
 
 Let's understand this. *Tawakkul* doesn't mean sitting there doing nothing. *Tawakkul* means doing what's yours to do, with your heart depending on Allah and not on your own effort. You know that you yourself can't guarantee the result, and that Allah is the One who can.
 

@@ -144,7 +144,7 @@ But afterwards: {{31:32|But when He delivers them to the land, there are [some] 
 
 And the rest? {{31:32|And none rejects Our signs except everyone treacherous and ungrateful}}.
 
-*Khattar*, "treacherous," is the one who betrays. Al-Sa'di says: "And part of his treachery is that he made a pledge to his Lord: if You save us from the sea and its terror, we will surely be among the grateful. Then he betrayed it, and did not keep it."
+*Khattar*, "treacherous," is the one who betrays. Al-Sa'di says: "And part of his treachery is that he made a pledge to his Lord: if You save us from the sea and its terror, {{10:22|we will surely be among the thankful}}. Then he betrayed it, and did not keep it."
 
 And notice: the ayah before it said "patient and grateful," *sabbar shakur*. And this ayah says "treacherous and ungrateful," *khattar kafur*. The exact opposite. The opposite of the patient one is the treacherous one who doesn't stay firm on his pledge, and the opposite of the grateful one is the ungrateful one.
 

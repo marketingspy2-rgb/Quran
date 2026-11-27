@@ -6,3 +6,4 @@
 - [attribute] *al-Latif* (33:34): Saheeh "Subtle"; al-Sa'di's definition kept. "Allah is protective of His Prophet" renders يغار لنبيه (literally "is jealous for").
 - [term] *taqwa* in "If you fear Allah" glossed as fearing Allah; *qunut* "constant obedience with humility"; *Jahiliyyah* glossed.
 - [other] unmarked ayah quotes made into tokens: 33:27, 33:21, 20:44, and 33:35 inside the hadith of Umm Salamah.
+- [arabic] (review stories-r7) para 59: al-Sa'di's quote now carries the Saheeh token {{33:32|do not be soft in speech}} with *la takhda'na* ('do not be yielding') vs *la talinna* ('do not be gentle') in brackets; the earlier explanation (para 57) that Saheeh's 'soft' renders *takhda'na* keeps the point. Reviewer: check it reads clearly.

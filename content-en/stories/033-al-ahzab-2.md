@@ -124,7 +124,7 @@ These ayahs paint a complete portrait of the hypocrite, like a precise caricatur
 
 In other words, the very same person: in the battle he trembles, and after the battle he becomes the bravest man around, in words. And maybe you know people like that.
 
-**"Indisposed toward [any] good":** here al-Sa'di says something worth stopping at: "This is the worst thing in a person: that he is stingy with what he has been commanded to give, stingy with his wealth so that he will not spend it where it should go, stingy with his body so that he will not strive against the enemies of Allah or call to the way of Allah, stingy with his standing, stingy with his knowledge, his advice and his opinion."
+{{33:19|indisposed toward [any] good}}: here al-Sa'di says something worth stopping at: "This is the worst thing in a person: that he is stingy with what he has been commanded to give, stingy with his wealth so that he will not spend it where it should go, stingy with his body so that he will not strive against the enemies of Allah or call to the way of Allah, stingy with his standing, stingy with his knowledge, his advice and his opinion."
 
 Pay attention to the last part: stinginess isn't only about money. There are people who are stingy with advice, with a kind word, with knowledge they have.
 
@@ -252,7 +252,7 @@ And he judged that their fighting men should be killed, the women and children t
 
 (This is a very sensitive point, and it needs to be presented carefully to today's reader: the judgment was upon those who broke their treaty in wartime and joined the enemy; it was the ruling of an arbiter they chose themselves; and taking captives was a known ruling in the wars of that time. The numbers of those killed differ between the reports. It needs review by a specialist before publishing. Editorial note, needs checking.)
 
-And the ayah says: {{33:26|And He brought down those who supported them among the People of the Scripture from their fortresses}}. *Sayasi* means fortresses. And notice the word *zaharuhum*, "supported them"? It means they backed them up; they became a back for them (from *zahr*, "back").
+And the ayah says: {{33:26|And He brought down those who supported them among the People of the Scripture from their fortresses}}. *Sayasi* means fortresses. And do you remember the word *zaharuhum*, "supported them"? It means they backed them up; they became a back for them (from *zahr*, "back," the same root as *zihar* in the first episode).
 
 {{33:27|And He caused you to inherit their land and their homes and their properties and a land which you have not trodden}}. A land you hadn't set foot on yet, meaning more conquests were still to come.
 
