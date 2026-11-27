@@ -1,0 +1,13 @@
+- [hadith] 22.body, 22.h.0.q: hadith of Sahih al-Bukhari "Allah has left no excuse (a'dhara) for a man whose term He delayed until He let him reach sixty years", rendered by meaning; the body paraphrases it as "leaves no excuse for anyone".
+- [hadith] 28.body, 28.h.0.q: 'Umar and Ibn 'Abbas on 2:266 (Sahih al-Bukhari, Book of Tafsir); "drowns his deeds" kept literally for أغرق أعماله.
+- [arabic] 19.body, 19.src.*: al-'asr explained as time / late afternoon; Saheeh 103:1 "By time" kept, the word al-'asr transliterated.
+- [arabic] 24.body, 24.src.4.q: in 25:33 Saheeh renders mathal as "argument"; prose notes the Arabic word is mathal (the point of the paragraph).
+- [arabic] 31.body, 32.body: mathani (Saheeh 39:23 "reiteration") and wassalna (28:51 "[repeatedly] conveyed") explained in prose; 20:99 and 15:9 Saheeh "the Qur'an" for dhikr, noted in prose.
+- [arabic] 37.body: 10:57 Saheeh "instruction" for maw'izah; prose glosses it as admonition, since the "doctor" reading depends on it. 85:21 "honored" for majid glossed as glorious.
+- [arabic] 38.body: Ibn 'Ashur's point on 'iwaj with kasrah (flaw in meanings) and ghayra dhi 'iwaj vs "straight" explained briefly; does not fully carry into English.
+- [arabic] 35.body, 35.src.0.q, 37.body, 37.src.2-3: the partitive "min" (tab'id) discussions kept with transliteration min.
+- [aqidah] 21.body, 21.src.4.q: "takes them in death against their will" (كرها عليهم) rendered literally.
+- [attribute] 33.body, 33.src.1-2: Ibn 'Ashur on "your Lord" calming Moses "from a speech whose speaker he does not see"; the call/speech of Allah rendered literally, "the way of a lord (rabb) to be gentle with the one in his care".
+- [term] 26.body, 26.src.*: tamthil / compound vs single-part comparison (tashbih murakkab / mufrad) rendered "likening of a whole scene", "compound comparison", "single-part comparison".
+- [term] 27.body: tawhid / shirk glossed as "Allah's oneness" and "associating partners with Him".
+- [other] 37.body: the Arabic's caveat that the Qur'an's "healing" is not a promise to treat psychological illness in the medical sense kept as is.
