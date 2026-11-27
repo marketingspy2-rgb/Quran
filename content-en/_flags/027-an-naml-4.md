@@ -6,3 +6,4 @@
 - [term] *tuftanun* / *fitnah* rendered "being tested" / "testing (*fitnah*)".
 - [other] "the believers' houses" note: "Trial is tied to what one says" (البلاء موكل بالمنطق) is a proverb al-Sa'di quotes; rendered literally.
 - [other] unmarked ayah quotes made into tokens: 27:44, 29:2, 28:9, 27:18, 27:14, 27:4, 27:62.
+- [source] para 73 (al-Sa'di: «فهم قالوا: أخرجوهم من قريتكم إنهم أناس يتطهرون»): al-Sa'di's wording is that of 7:82 (Al-A'raf), not 27:56 (أخرجوا آل لوط); rendered as the Saheeh token 7:82 inside his quote (review stories-r6).

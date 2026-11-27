@@ -5,3 +5,4 @@
 - [aqidah] al-Sa'di "someone who goes to a stone or a grave" (worship at graves), "may Allah not suffice whoever the Qur'an does not suffice" translated literally.
 - [other] al-Sa'di on Badr "Allah humiliated them and killed their leaders" translated as is. *Ummi* glossed "unlettered"; Furqan glossed.
 - [other] Unmarked ayah tokens added: 29:26, 29:41, 6:153, 29:2 (twice), 29:6, 29:8, 32:24, 31:31, 31:17, 31:4, 30:60, 28:7, 106:4 (inside al-Sa'di's words), 29:46 (start of the juz').
+- [hadith] para 15 (Bukhari, Abu Hurayrah: «وقولوا: آمنا بالله وما أنزل إلينا وما أنزل إليكم»): the hadith's wording ("in Allah") matches neither 29:46 nor 2:136 exactly (in al-Bukhari 4485 it continues with 2:136); the Arabic says «يعني الآية» (29:46). Rendered "We believe in Allah and in {{29:46|that which has been revealed to us and revealed to you}}" so the hadith's "in Allah" is not lost (review stories-r6).

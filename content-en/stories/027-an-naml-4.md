@@ -144,7 +144,7 @@ And al-Sa'di mentions: "May Allah disgrace them; they treated the best of good d
 
 In other words, purity became a crime. And cleanness became a reason to be thrown out.
 
-And al-Sa'di notices something subtle: "Trial is tied to what one says; they said: Expel them from your city, they are people who keep themselves pure! And what this speech implies is: and you are soiled with filth and uncleanness."
+And al-Sa'di notices something subtle: "Trial is tied to what one says; they said: {{7:82|Evict them from your city! Indeed, they are men who keep themselves pure}} And what this speech implies is: and you are soiled with filth and uncleanness."
 
 With their own words, they testified against themselves.
 

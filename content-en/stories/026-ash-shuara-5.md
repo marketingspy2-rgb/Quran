@@ -184,7 +184,7 @@ And al-Sa'di says that Allah singled out the prayer for mention because "whoever
 
 And this is the *ihsan* (excellence in worship) that the Prophet ﷺ spoke of: "That you worship Allah as though you see Him, and if you do not see Him, then He sees you." And the ayah here reminds you of the second half: He sees you. And al-Sa'di says that keeping this in mind "is among what helps him reach the station of *ihsan*."
 
-And do you remember Moses? {{26:62|Indeed, with me is my Lord}}. And now, to the Prophet ﷺ: {{26:218|Who sees you}}. The same being-with.
+And do you remember Moses? {{26:62|Indeed, with me is my Lord}}. And now, to the Prophet ﷺ: {{26:218|Who sees you}}. The same *ma'iyyah*: Allah being with His servant.
 
 ## Upon whom the devils descend
 

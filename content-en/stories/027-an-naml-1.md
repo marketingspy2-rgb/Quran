@@ -14,7 +14,7 @@ The ant, small as it is, has good management and wisdom. And in the next episode
 
 We are writing out this surah in full here, in the twentieth juz (the Qur'an is divided into thirty equal parts, each called a juz), even though it begins in the nineteenth juz, because it ends in the twentieth.
 
-Do you remember the end of the stories in Al-Qasas? Qarun said about the blessing he had been given: {{28:78|I was only given it because of knowledge I have}}. And in An-Naml you'll see Solomon, who had a far bigger blessing, and who says something completely different.
+Do you remember the end of Al-Qasas (The Stories)? Qarun said about the blessing he had been given: {{28:78|I was only given it because of knowledge I have}}. And in An-Naml you'll see Solomon, who had a far bigger blessing, and who says something completely different.
 
 ## Guidance and good tidings
 

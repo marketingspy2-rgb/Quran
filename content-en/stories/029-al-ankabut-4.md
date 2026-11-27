@@ -28,7 +28,7 @@ And here al-Sa'di gives a golden rule for any discussion: "What is required is t
 
 Think about it: if someone tells you something true, even if you disagree with him about everything else, accept the true part. Don't reject it just because he was the one who said it.
 
-And in Sahih al-Bukhari, from Abu Hurayrah (may Allah be pleased with him): "The People of the Book used to read the Torah in Hebrew and explain it in Arabic to the people of Islam. So the Messenger of Allah ﷺ said: 'Do not believe the People of the Book and do not deny them, but say: {{29:46|We believe in that which has been revealed to us and revealed to you}}.'" Meaning this very ayah.
+And in Sahih al-Bukhari, from Abu Hurayrah (may Allah be pleased with him): "The People of the Book used to read the Torah in Hebrew and explain it in Arabic to the people of Islam. So the Messenger of Allah ﷺ said: 'Do not believe the People of the Book and do not deny them, but say: We believe in Allah and in {{29:46|that which has been revealed to us and revealed to you}}.'" Meaning this very ayah.
 
 In other words, whatever they say from their books that you have no evidence for, don't believe it and don't deny it. It might be true, and it might be distorted.
 
@@ -204,7 +204,7 @@ And here is the last ayah of the surah. And one of the most beautiful ayahs of t
 
 *Fina*, "for Us." The Arabic word here literally means "in Us"; Saheeh International renders it as "for Us." Not just "in Our way." "In Us." In other words, their striving was for Allah, and for His sake.
 
-{{29:69|We will surely guide them to Our ways}}. Notice: "ways," *subulana*, is plural. In other words, the doors of good that lead to Allah's pleasure are many: prayer, kindness to parents, knowledge, charity, patience. But all of them lie inside one road, Allah's religion. And al-Biqa'i says: "*Subulana*: that is, there are no ways other than them." And Allah said in Al-An'am (The Cattle): {{6:153|And, [moreover], this is My path, which is straight, so follow it; and do not follow [other] ways, for you will be separated from His way}}.
+{{29:69|We will surely guide them to Our ways}}. Notice: "ways," *subulana*, is plural. In other words, the doors of good that lead to Allah's pleasure are many: prayer, righteous kindness (*birr*), knowledge, charity, patience. But all of them lie inside one road, Allah's religion. And al-Biqa'i says: "*Subulana*: that is, there are no ways other than them." And Allah said in Al-An'am (The Cattle): {{6:153|And, [moreover], this is My path, which is straight, so follow it; and do not follow [other] ways, for you will be separated from His way}}.
 
 And al-Sa'di explains: "That is: the roads that lead to Us, and that is because they are doers of good."
 

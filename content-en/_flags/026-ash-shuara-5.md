@@ -3,7 +3,7 @@
 - [hadith] the hadith of al-Safa: "Ya sabahah!", "They said: Yes", "Then I am a warner to you, ahead of a severe punishment": translated as hadith in quotes (not tokens), though the last line resembles 34:46. Grading as in the Arabic (Ahmad; Ibn Kathir: al-Bukhari, Muslim, al-Nasa'i, al-Tirmidhi). "Abu Lahab answered him with a harsh word" kept vague as in the Arabic.
 - [hadith] the hadith of ihsan: "That you worship Allah as though you see Him, and if you do not see Him, then He sees you": translated; no source line for it in the Arabic.
 - [term] *ihsan*: glossed "excellence in worship".
-- [aqidah] "The same being-with" («نفس المعية»): the Arabic term *ma'iyyah* (Allah's being with His servants) rendered "being-with"; reviewer may prefer "the same divine companionship" or a transliteration.
+- [aqidah] "The same being-with" («نفس المعية»): the Arabic term *ma'iyyah* (Allah's being with His servants) rendered "The same *ma'iyyah*: Allah being with His servant" (review stories-r6; was "being-with").
 - [aqidah] 26:210-212 and the explanation that the sky is guarded by shooting stars so the devils cannot reach the revelation: translated as is; al-Sa'di "the devil passes on one true word that he stole, and lies a hundred times along with it" translated as is.
 - [other] al-Sa'di on followers of the Prophet ﷺ who are harsh and boycott Muslims for a mistake: translated faithfully.
 - [other] "the believing poet... his poetry is worship": the Arabic's own conclusion, translated as is.

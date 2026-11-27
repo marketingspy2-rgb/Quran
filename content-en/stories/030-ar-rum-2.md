@@ -80,7 +80,7 @@ And why this difference? Al-Sa'di says: "So that there is no sameness, which wou
 
 Imagine if all people looked the same and sounded the same. How would you know your own child? How would you know who was talking to you? All of life would fall apart.
 
-And notice the end of the ayah: {{30:22|Indeed in that are signs for those of knowledge}}. In the reading of Hafs, the one most of us read in, the word is read with an *i* after the *'a*: *lil-'alimin*, meaning the people of knowledge. Al-Sa'di says: "And *al-'alimun* are the people of knowledge who understand the lessons and reflect on the signs."
+And notice the end of the ayah: {{30:22|Indeed in that are signs for those of knowledge}}. In the reading of Hafs, the one most of us read in, the *l* of the word is read with an *i*: *lil-'alimin*, meaning the people of knowledge (not *lil-'alamin*, "for the worlds"). Al-Sa'di says: "And *al-'alimun* are the people of knowledge who understand the lessons and reflect on the signs."
 
 In other words, the more you know about voices, languages and colors, the more amazed you become.
 

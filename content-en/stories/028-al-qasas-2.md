@@ -218,7 +218,7 @@ And Moses didn't get into a long argument. He said: {{28:37|My Lord is more know
 
 And Pharaoh said something: {{28:38|O eminent ones, I have not known you to have a god other than me}}.
 
-And al-Sa'di comments with sarcasm: "So look at this perfect scrupulousness of Pharaoh's: he did not say, You have no god other than me! Rather, he was scrupulous and said: I have not known you to have a god other than me!"
+And al-Sa'di comments with sarcasm: "So look at this perfect scrupulousness of Pharaoh's: he did not say, You have no god other than me! Rather, he was scrupulous and said: {{28:38|I have not known you to have a god other than me}}!"
 
 Then he asked: {{28:38|Then ignite for me, O Haman, [a fire] upon the clay and make for me a tower that I may look at the God of Moses}}.
 

@@ -140,7 +140,7 @@ And remember in Ar-Rum, the "affection and mercy" between husband and wife? This
 
 {{29:26|And Lot believed him. [Abraham] said, "Indeed, I will emigrate to [the service of] my Lord. Indeed, He is the Exalted in Might, the Wise}}
 
-{{29:27|And We gave to Him Isaac and Jacob and placed in his descendants prophethood and scripture. And We gave him his reward in this world, and indeed, he is in the Hereafter among the righteous}}
+{{29:27|And We gave to him Isaac and Jacob and placed in his descendants prophethood and scripture. And We gave him his reward in this world, and indeed, he is in the Hereafter among the righteous}}
 
 {{29:26|And Lot believed him}}.
 
@@ -160,7 +160,7 @@ And he gives as evidence: "And among what shows that is that he argued with the 
 
 In other words, Abraham was so merciful that he defended a people who weren't even his own.
 
-And look at what Allah gave him after the emigration: {{29:27|And We gave to Him Isaac and Jacob and placed in his descendants prophethood and scripture}}.
+And look at what Allah gave him after the emigration: {{29:27|And We gave to him Isaac and Jacob and placed in his descendants prophethood and scripture}}.
 
 Al-Sa'di mentions: "No prophet came after him except from his descendants, and no scripture came down except upon his descendants, until they were sealed with his son Muhammad" ﷺ.
 
