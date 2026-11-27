@@ -1,0 +1,13 @@
+- [attribute] 3.body / 3.src: al-Halim rendered "the Forbearing" (Saheeh's "Forbearing" in 2:225); al-Sa'di's analogy of a dignified elder kept with its own caveat "Allah is higher and greater."
+- [attribute] 6.body / 6.src.0: 'Aliyy, Kabir rendered "Exalted and Grand" (Saheeh 4:34); Ibn 'Ashur's "'Aliyy 'alaykum" rendered "High above you, ruling over you."
+- [ruling] 6.body: 4:34 (qiwamah and steps with a disobedient wife). The Arabic says only "then a step after that" without naming the third step; rendered the same, not expanded. Token for 4:34 quotes only "Men are in charge of women", "But if they obey you... seek no means against them", "Indeed, Allah is ever Exalted and Grand".
+- [ruling] 4.body: ila' (oath to stay away from one's wife), four months, then return or divorce; rendered faithfully.
+- [ruling] 17.body / 17.src.3: al-Sa'di's note that intoxicants (sakar) were lawful before, then abrogated; rendered as is.
+- [ruling] 27.body: guardian preventing a divorced woman from returning to her husband (2:232); rendered as is.
+- [arabic] 15.body: 9:117 "taba 'ala" (turned in repentance); Saheeh renders "forgave"; token kept and the literal sense explained in prose.
+- [arabic] 24.body / 24.src.3: "innahu rabbi" (pronoun for Allah or for her husband); Saheeh renders "my master"; explained that rabb can mean Lord or master.
+- [arabic] 0.body: the Luqman ending words given in transliteration (hamid, 'azim, al-masir, khabir, al-umur, fakhur, al-hamir) since the point is their sound.
+- [arabic] 16.body: "yasma'un" vs "mubsiran" (Saheeh "listen" / "giving sight"); the point about sight/hearing survives in English.
+- [term] 4.body: al-ila' glossed "the swearing"; 24.body: taqwa rendered "God-consciousness (taqwa)"; ijtihad in 2.body glossed "their own effort".
+- [aqidah] 19.body: Ibn 'Ashur's reading of 36:68 as humbling (warning to the polytheists) vs the others' reading as old age; both rendered.
+- [other] 12.body: the analogy of a rich father and son kept with its caveat "Allah is higher and greater than any comparison"; 14.body doctor analogy likewise.

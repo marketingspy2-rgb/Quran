@@ -1,0 +1,804 @@
+[
+ {
+  "id": "makki-madani-maana",
+  "group": "mafhum",
+  "title": "Makkan and Madinan: the clock, not the map",
+  "hook": "An ayah revealed near Makkah and counted as Madinan? Yes, because most scholars measure by the time of the Hijrah, not by the place.",
+  "verses": [
+   {
+    "ref": "5:3",
+    "quote": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا"
+   }
+  ],
+  "body": "If I asked you: what does a Makkan surah mean? The first answer that comes to mind: it was revealed in Makkah. That's close, but it isn't the well-known view. Ibn 'Uthaymeen says the words are named after Makkah and Madinah, so the mind jumps to the idea that they're about the place, but what is well known among the scholars is that the Makkan is what was revealed before the Hijrah (the Prophet's emigration), and the Madinan is what was revealed after the Hijrah, even if it was in Makkah.\n\nSo the dividing line is an event in time: the emigration of the Prophet ﷺ from Makkah to Madinah. Everything revealed before it is Makkan, and everything revealed after it is Madinan. And al-Qurtubi says it clearly: what was revealed after the Hijrah is Madinan, whether it was revealed in Madinah or on one of the journeys, and only what was revealed before the Hijrah is described as Makkan.\n\nLook at this example. In Sahih al-Bukhari, a man from the Jews said to 'Umar ibn al-Khattab (may Allah be pleased with him): there's an ayah among you that, if it had been revealed to us, we would have taken its day as a festival. He said: which ayah? He said: {{5:3|This day I have perfected for you your religion}}. So 'Umar said that they knew the day and the place: it was revealed while the Prophet ﷺ was standing at 'Arafah on a Friday. And al-Qurtubi mentions that this was during the Farewell Pilgrimage, in the year ten. 'Arafah is close to Makkah, and still the ayah is Madinan, because it was revealed years after the Hijrah.\n\nWhy did the majority of scholars choose time? Ibn 'Uthaymeen gives you two reasons. The first is that there are ayahs revealed while travelling, neither in Makkah nor in Madinah, so if we divided by place we'd need a third category. And the second is that pinning down the place ayah by ayah is hard, and time is more precise. And Ibn 'Ashur, when he spoke about Surah Al-Mutaffifin, said that what counts for the Madinan is what was revealed after the Hijrah, according to the preferred view among the scholars of the sciences of the Qur'an.\n\nBut watch out for one thing when you read the old books: Ibn 'Ashur points out that scholars sometimes use the word \"Makkan\" in two senses. Sometimes they mean before the Hijrah, and sometimes they mean that it was revealed in Makkah itself, like during the days of the conquest. So if you read \"it was revealed in Makkah,\" ask yourself: which of the two meanings does he intend?",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "But what is well known among the people of knowledge is that the Makkan is what was revealed before the Hijrah, and the Madinan is what was revealed after the Hijrah, even if it was in Makkah.",
+    "r": "5:95",
+    "q_ar": "ولكن المشهور عند أهل العلم أن المكي ما نزل قبل الهجرة وأن المدني ما نزل بعد الهجرة حتى لو كان في مكة"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Then it is Madinan, whether it was revealed in Madinah or on one of the journeys. Only what was revealed before the Hijrah is classed as Makkan.",
+    "r": "5:1",
+    "q_ar": "فهو مدني، سواء نزل بالمدينة أو في سفر من الأسفار. وإنما يرسم بالمكي ما نزل قبل الهجرة"
+   },
+   {
+    "b": "tanwir",
+    "q": "Because what counts for the Madinan is what was revealed after the Hijrah, according to the preferred view among the scholars of the sciences of the Qur'an.",
+    "r": "82:19",
+    "q_ar": "لأن العبرة في المدني بما نزل بعد الهجرة على المختار من الأقوال لأهل علم القرآن"
+   },
+   {
+    "b": "tanwir",
+    "q": "And perhaps he means that it was revealed in Makkah during the days of the conquest, not before the Hijrah, because they use \"Makkan\" in two senses.",
+    "r": "3:200",
+    "q_ar": "ولعله يعني أنها نزلت بمكة أيام الفتح لا قبل الهجرة لأنهم يطلقون المكي بإطلاقين"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 45,
+    "q": "'Umar said: \"We know that day and the place in which it was revealed to the Prophet ﷺ: he was standing at 'Arafah on a Friday.\"",
+    "k": "Book of Faith",
+    "q_ar": "قَالَ عُمَرُ قَدْ عَرَفْنَا ذَلِكَ الْيَوْمَ وَالْمَكَانَ الَّذِي نَزَلَتْ فِيهِ عَلَى النَّبِيِّ صلى الله عليه وسلم وَهُوَ قَائِمٌ بِعَرَفَةَ يَوْمَ جُمُعَةٍ"
+   }
+  ],
+  "flag": "تعريف المكي والمدني بالزمن هو قول الجمهور كما عند ابن عثيمين والقرطبي وابن عاشور، والمدخل يذكر إن الكلمة تطلق أحيانًا بمعنى المكان. تاريخ حجة الوداع (سنة عشر) من القرطبي."
+ },
+ {
+  "id": "kayf-arafu",
+  "group": "mafhum",
+  "title": "Who said this surah is Makkan?",
+  "hook": "No ayah says: I was revealed in Makkah. So where did the classification come from? From people who lived through the revelation themselves.",
+  "verses": [
+   {
+    "ref": "54:46",
+    "quote": "بَلِ السَّاعَةُ مَوْعِدُهُمْ وَالسَّاعَةُ أَدْهَىٰ وَأَمَرُّ"
+   }
+  ],
+  "body": "Open any mushaf (a printed copy of the Qur'an), and above every surah you'll find written: Makkan or Madinan. This word isn't from the Qur'an itself, and the ayahs don't say where they were revealed. Okay, so how did they know?\n\nThe first and most important way: the Companions who lived through the revelation. In Sahih al-Bukhari, 'Abdullah ibn Mas'ud (may Allah be pleased with him) swears that no surah of the Book of Allah was revealed except that he knew where it was revealed, and no ayah was revealed except that he knew about what it was revealed. And 'A'ishah (may Allah be pleased with her) tells a memory from her childhood: the ayah of Surah Al-Qamar, {{54:46|But the Hour is their appointment [for due punishment], and the Hour is more disastrous and more bitter}}, was revealed in Makkah while she was a little girl playing. And Surahs Al-Baqarah and An-Nisa' were only revealed when she was with the Prophet ﷺ.\n\nAnd these words of hers became evidence that scholars use. Ibn 'Ashur says that the revelation of Surah An-Nisa' began in Madinah, and he argues from this hadith of 'A'ishah, because the Prophet ﷺ only began married life with her in Madinah after the Hijrah. A single testimony from someone who was there, and it tells you where the revelation of a whole surah began.\n\nAfter the Companions, the Successors (*Tabi'un*, the generation after them) passed this knowledge on from them. That's why you find al-Qurtubi saying at the start of Surah Ar-Ra'd, for example: Makkan according to al-Hasan, 'Ikrimah, 'Ata' and Jabir, and Madinan according to al-Kalbi and Muqatil. In other words, each view is attributed to the one who held it, by name, and the scholars weigh these views and decide between them.\n\nAnd the second way: signs inside the ayahs themselves. Al-Tabari says that Allah only made fighting obligatory on the believers after the Hijrah, so if an ayah came with a command to fight, it was known to be Madinan, not Makkan. In other words, the subject itself points to the time.\n\nAnd Ibn 'Uthaymeen sets an important condition: if someone says \"this surah is Makkan except for such-and-such an ayah,\" this exception needs evidence, and the mere fact that it became well known isn't enough.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the beginning of its revelation was in Madinah, because of what is authentically reported from 'A'ishah, that she said: \"Surah Al-Baqarah and Surah An-Nisa' were only revealed when I was with him.\"",
+    "r": "3:200",
+    "q_ar": "وكان ابتداء نزولها بالمدينة، لما صح عن عائشة أنها قالت: ما نزلت سورة البقرة وسورة النساء إلا وأنا عنده"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Surah Ar-Ra'd is Makkan according to al-Hasan, 'Ikrimah, 'Ata' and Jabir, and Madinan according to al-Kalbi and Muqatil.",
+    "r": "13:1",
+    "q_ar": "سورة الرعد مكية في قول الحسن وعكرمة وعطاء وجابر، ومدنية في قول الكلبي ومقاتل"
+   },
+   {
+    "b": "tabari",
+    "q": "And Allah, exalted be His praise, only made fighting obligatory on the believers after the Hijrah. So it is known from that that His saying, {{2:194|So whoever has assaulted you, then assault him in the same way that he has assaulted you}}, is Madinan, not Makkan.",
+    "r": "2:194",
+    "q_ar": "واللهُ جل ثناؤه إنما فرض القتال على المؤمنين بعد الهجرة. فمعلوم بذلك أن قوله: فمن اعتدى عليكم فاعتدوا عليه بمثل ما اعتدى عليكم مدنيّ لا مكيّ"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "This exception needs evidence; as for the mere fact that it became well known, this is not accepted.",
+    "r": "5:95",
+    "q_ar": "هذا الاستثناء يحتاج إلى دليل، أما مجرد أنه اشتهر فهذا لا يقبل"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4795,
+    "q": "By Allah, besides whom there is no god, no surah of the Book of Allah was revealed except that I know where it was revealed, and no ayah of the Book of Allah was revealed except that I know about what it was revealed.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "وَاللَّهِ الَّذِي لاَ إِلَهَ غَيْرُهُ مَا أُنْزِلَتْ سُورَةٌ مِنْ كِتَابِ اللَّهِ إِلاَّ أَنَا أَعْلَمُ أَيْنَ أُنْزِلَتْ وَلاَ أُنْزِلَتْ آيَةٌ مِنْ كِتَابِ اللَّهِ إِلاَّ أَنَا أَعْلَمُ فِيمَ أُنْزِلَتْ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4786,
+    "q": "It was revealed in Makkah to Muhammad ﷺ while I was a girl playing: {{54:46|But the Hour is their appointment [for due punishment], and the Hour is more disastrous and more bitter}}. And Surah Al-Baqarah and An-Nisa' were only revealed when I was with him.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "لَقَدْ نَزَلَ بِمَكَّةَ عَلَى مُحَمَّدٍ صلى الله عليه وسلم وَإِنِّي لَجَارِيَةٌ أَلْعَبُ بَلِ السَّاعَةُ مَوْعِدُهُمْ وَالسَّاعَةُ أَدْهَى وَأَمَرُّ وَمَا نَزَلَتْ سُورَةُ الْبَقَرَةِ وَالنِّسَاءِ إِلاَّ وَأَنَا عِنْدَهُ"
+   }
+  ]
+ },
+ {
+  "id": "lesh-yhimmak",
+  "group": "mafhum",
+  "title": "Why does it matter to you where it was revealed?",
+  "hook": "'A'ishah (may Allah be pleased with her) explains to you why the Qur'an didn't begin by forbidding wine. And from her answer it becomes clear why this knowledge matters to you.",
+  "verses": [],
+  "body": "Imagine a teacher who walks in on the first day to students who don't know him, and starts with a list of things that are forbidden. What will happen? Most likely they'll shut their ears. 'A'ishah (may Allah be pleased with her) said something close to this while explaining how the Qur'an was revealed.\n\nIn Sahih al-Bukhari, a man from Iraq came to her wanting to arrange his copy of the Qur'an according to hers, and she told him: the first thing revealed was a surah of the *Mufassal* that mentions Paradise and the Fire. The *Mufassal* are the last surahs of the mushaf, and the two best-known views on where they begin, according to Ibn 'Ashur: from Surah Qaf, or from Al-Hujurat. And 'A'ishah went on: until, when people had flocked to Islam, meaning they came back to it and turned toward it, the lawful and the unlawful were revealed. And if the first thing revealed had been \"Do not drink wine,\" they would have said: we will never give up wine. And if \"Do not commit adultery\" had been revealed, they would have said: we will never give up adultery.\n\nThis is Makkan and Madinan in two lines. Ibn 'Uthaymeen says that the Makkan ayahs mostly talk about tawhid (the oneness of Allah) and the resurrection, because they were revealed among a people who denied tawhid and denied the resurrection. And the Madinan ayahs mostly deal with the branches of the religion and dealings between people, because tawhid and belief in the resurrection had become firm in hearts, and what remained was the rest of the laws.\n\nSo when you know a surah is Makkan, you read it picturing a small group facing a people who call them liars. And when you know it's Madinan, you picture a settled society asking: how do we live by this religion? And Ibn 'Uthaymeen calls this eloquence: that speech addresses people according to what their situations require.\n\nAnd there's another benefit that scholars need. If two ayahs come with different rulings and it isn't possible to reconcile them, knowing which of them came later helps. Ibn 'Uthaymeen says that in this case the Madinan abrogates the Makkan. And \"abrogation\" (*naskh*) means a new ruling lifts a ruling that came before it.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "Moreover, the Makkan ayahs mostly speak about tawhid and about the resurrection, because the situation required it, for it was revealed among a people who denied tawhid and denied the resurrection.",
+    "r": "5:95",
+    "q_ar": "ثم إن الغالب في الآيات المكية التحدث عن التوحيد وعن البعث؛ لأن المقام يقتضيه، فقد نزل بين قوم ينكرون التوحيد وينكرون البعث"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "It is that we know that eloquence requires addressing people according to what their situations require.",
+    "r": "5:95",
+    "q_ar": "هو أن نعرف أن البلاغة تقتضي مخاطبة الناس بما تقتضيه أحوالهم"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "If there is a ruling in it that differs from what is in the Makkan ayahs and it is not possible to reconcile them, we say: the Madinan surahs abrogate the Makkan surahs.",
+    "r": "5:95",
+    "q_ar": "إذا كان فيه حكم مخالف لما في الآيات المكية ولم يمكن الجمع قلنا: إن السور المدنية ناسخة للسور المكية"
+   },
+   {
+    "b": "tanwir",
+    "q": "And on the beginning of the *Mufassal* there are ten views among us, the best known of which are two: it was said that it begins with Surah Qaf, and it was said: Surah Al-Hujurat.",
+    "r": "48:29",
+    "q_ar": "وفي مبدأ المفصل عندنا أقوال عشرة أشهرها قولان: قيل: إن مبدأه سورة ق وقيل: سورة الحجرات"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4786,
+    "q": "The first of it to be revealed was only a surah of the *Mufassal* in which Paradise and the Fire are mentioned, until, when people had flocked to Islam, the lawful and the unlawful were revealed. And if the first thing revealed had been \"Do not drink wine,\" they would have said: \"We will never give up wine.\"",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "إِنَّمَا نَزَلَ أَوَّلَ مَا نَزَلَ مِنْهُ سُورَةٌ مِنَ الْمُفَصَّلِ فِيهَا ذِكْرُ الْجَنَّةِ وَالنَّارِ حَتَّى إِذَا ثَابَ النَّاسُ إِلَى الإِسْلاَمِ نَزَلَ الْحَلاَلُ وَالْحَرَامُ، وَلَوْ نَزَلَ أَوَّلَ شَىْءٍ لاَ تَشْرَبُوا الْخَمْرَ. لَقَالُوا لاَ نَدَعُ الْخَمْرَ أَبَدًا"
+   }
+  ],
+  "flag": "المدخل يحكي حديث عائشة في البخاري بالمعنى. تعريف «المفصل» وبدايته (ق أو الحجرات) من ابن عاشور في مقدمة الحجرات. ومسألة نسخ المدني للمكي منقولة من ابن عثيمين بشرط تعذر الجمع."
+ },
+ {
+  "id": "tartib-nuzul",
+  "group": "mafhum",
+  "title": "Flip the mosaic: the order of revelation",
+  "hook": "The mushaf starts with Al-Fatihah then Al-Baqarah, but the list of revelation starts with \"Recite\". What's the story of this second list?",
+  "verses": [
+   {
+    "ref": "96:1",
+    "quote": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ"
+   }
+  ],
+  "body": "At the top of this section there's a mosaic with all the surahs, and you can flip it from the order of the mushaf to the order of revelation. If you flip it, you'll see {{96:1|Recite in the name of your Lord who created}} at the top of the list, and Al-Baqarah, which is the second surah in the mushaf, comes out after eighty-six surahs.\n\nIn other words, the order of the mushaf is one thing, and the order of revelation is something else. And Ibn 'Uthaymeen points out that the order of the Qur'an in the mushaf isn't according to revelation, and he says this is one of the reasons it's hard to determine Makkan and Madinan by place.\n\nOkay, where did the list of the order of revelation come from? Ibn 'Ashur often mentions a list narrated from Jabir ibn Zayd, and says that al-Ja'bari relied on it. For example, he says about Surah Ya-Sin that it is the forty-first in the order of revelation according to Jabir ibn Zayd, revealed after Surah Al-Jinn and before Surah Al-Furqan. And this is the same place it has in the mosaic.\n\nBut don't read the numbers as if they were a precise clock. Ibn 'Ashur explains that when they say \"Surah so-and-so was revealed after Surah so-and-so,\" it means the start of its revelation came after the start of the revelation of the one before it. So a surah could begin and not be completed, and another surah could be revealed in the middle of its period.\n\nAnd there are surahs whose place in the list itself isn't settled. About Surah Ar-Rahman, Ibn 'Ashur says that because of the disagreement over it, its rank in the count of revelation was not established. So the list is a scholarly effort built on narrations; it helps you read the Qur'an as a journey moving through time, but take every number in it as an approximation.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "And the reason it is difficult is that the order of the Noble Qur'an is not according to revelation, and if it is not according to revelation, distinguishing becomes difficult.",
+    "r": "5:95",
+    "q_ar": "ووجه صعوبته أنه ليس ترتيب القرآن الكريم على حسب النزول وإذا لم يكن على حسب النزول صعب التمييز"
+   },
+   {
+    "b": "tanwir",
+    "q": "And it is the forty-first surah in the order of revelation according to Jabir ibn Zayd, which al-Ja'bari relied on; it was revealed after the surah \"Say: It has been revealed\" (Al-Jinn) and before Surah Al-Furqan.",
+    "r": "35:45",
+    "q_ar": "وهي السورة الحادية والأربعون في ترتيب النزول في قول جابر بن زيد الذي اعتمده الجعبري، نزلت بعد سورة قل أوحي وقبل سورة الفرقان"
+   },
+   {
+    "b": "tanwir",
+    "q": "Rather, what is meant is that the start of its revelation came after the start of the revelation of the one before it.",
+    "r": "2:286",
+    "q_ar": "بل المراد أنها ابتدئ نزولها بعد ابتداء نزول التي سبقتها"
+   },
+   {
+    "b": "tanwir",
+    "q": "And because of the disagreement over it, its rank in the count of the revelation of the surahs of the Qur'an has not been established.",
+    "r": "54:55",
+    "q_ar": "وللاختلاف فيها لم تحقق رتبتها في عداد نزول سور القرآن"
+   }
+  ],
+  "flag": "ترتيب النزول في الفسيفساء من tools/meta.mjs، ويوافق قول جابر بن زيد في مثال يس كما عند ابن عاشور. ما جزمت إن القائمة كلها لجابر بن زيد."
+ },
+ {
+  "id": "ya-ayyuha-alnas",
+  "group": "makki",
+  "title": "{{35:3|O mankind}}: a call to everyone",
+  "hook": "Scholars among the early generations said: if you hear {{35:3|O mankind}}, the ayah is Makkan. The rule is nice, but it has a gap.",
+  "verses": [
+   {
+    "ref": "35:3",
+    "quote": "يَا أَيُّهَا النَّاسُ اذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ هَلْ مِنْ خَالِقٍ غَيْرُ اللَّهِ يَرْزُقُكُمْ مِنَ السَّمَاءِ وَالْأَرْضِ لَا إِلَٰهَ إِلَّا هُوَ فَأَنَّىٰ تُؤْفَكُونَ"
+   },
+   {
+    "ref": "7:31",
+    "quote": "يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ عِنْدَ كُلِّ مَسْجِدٍ"
+   },
+   {
+    "ref": "4:1",
+    "quote": "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ"
+   }
+  ],
+  "body": "In Makkah, most of those who heard the Qur'an hadn't believed, and the believers were few. So it's natural that the call came out general: {{35:3|O mankind}}. Look at Surah Fatir, which is Makkan: {{35:3|O mankind, remember the favor of Allah upon you. Is there any creator other than Allah who provides for you from the heaven and earth}}. Al-Sa'di says that here Allah commands all people to remember His favour upon them, then draws their attention to the roots of all favours: creation and provision.\n\nAnd from here came the rule. Al-Qurtubi reports from 'Alqamah and Mujahid: every ayah that begins with {{35:3|O mankind}} was revealed in Makkah, and every ayah that begins with {{2:183|O you who have believed}} was revealed in Madinah. And in the *Encyclopedia of Transmitted Tafsir* (Mawsu'at al-Tafsir al-Ma'thur) there's a saying from Maymun ibn Mihran that adds {{7:26|O children of Adam}} to the Makkan. And if you trace \"O children of Adam\" through the mushaf, you'll find it in Al-A'raf and Ya-Sin, and both of them are Makkan.\n\nBut al-Qurtubi himself answers the first half: Al-Baqarah and An-Nisa' are Madinan and have \"O mankind\" in them. And Surah An-Nisa' actually begins with it: {{4:1|O mankind, fear your Lord, who created you from one soul}}.\n\nAnd Ibn 'Ashur puts the dot on the letter: being addressed with \"O mankind\" only shows that the people of Makkah are included in the address, and it doesn't follow that it was revealed in Makkah or before the Hijrah, because much of what has \"O mankind\" in it is Madinan by agreement.\n\nAnd try counting it yourself: \"O mankind\" comes in the mushaf a similar number of times in Makkan surahs like Yunus and Fatir, and in Madinan surahs like Al-Baqarah, An-Nisa', Al-Hajj and Al-Hujurat. So take it like this: a general call that suits the situation in Makkah, but it's a sign that makes you ask, not a final answer.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "He, the Exalted, commands all people to remember His favour upon them.",
+    "r": "35:3",
+    "q_ar": "يأمر تعالى، جميع الناس أن يذكروا نعمته عليهم"
+   },
+   {
+    "b": "qurtubi",
+    "q": "'Alqamah and Mujahid said: every ayah that begins with {{35:3|O mankind}} was revealed only in Makkah, and every ayah that begins with {{2:183|O you who have believed}} was revealed only in Madinah. I say: and this is refuted by the fact that this surah and An-Nisa' are Madinan and they contain \"O mankind\".",
+    "r": "2:21",
+    "q_ar": "قال علقمة ومجاهد: كل آية أولها يا أيها الناس فإنما نزلت بمكة، وكل آية أولها يا أيها الذين آمنوا فإنما نزلت بالمدينة. قلت: وهذا يرده أن هذه السورة والنساء مدنيتان وفيهما يا أيها الناس"
+   },
+   {
+    "b": "mathoor",
+    "q": "Whatever in the Qur'an is {{35:3|O mankind}} and {{7:26|O children of Adam}} is Makkan, and whatever is {{2:183|O you who have believed}} is Madinan.",
+    "r": "2:21",
+    "q_ar": "ما كان في القرآن يا أيها الناس و يا بني آدم فإنه مكي، وما كان يا آيها الذين آمنوا فإنه مدني"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the truth is that the address with {{35:3|O mankind}} only shows the intention to include the people of Makkah in the address, and it does not follow that it was in Makkah, nor before the Hijrah, for much of what contains \"O mankind\" is Madinan by agreement.",
+    "r": "3:200",
+    "q_ar": "والحق أن الخطاب ب يا أيها الناس لا يدل إلا على إرادة دخول أهل مكة في الخطاب، ولا يلزم أن يكون ذلك بمكة، ولا قبل الهجرة، فإن كثيرا مما فيه يا أيها الناس مدني بالاتفاق"
+   }
+  ],
+  "flag": "إن «يا بني آدم» ما تجي إلا في الأعراف ويس، وإن «يا أيها الناس» عددها متقارب في السور المكية والمدنية (عشرة مواضع تقريبًا في كل جهة، والحج المختلف فيها محسوبة مدنية حسب المصحف)، تتبع من المراجع لنص المصحف وtools/meta.mjs. والقول بها عن ميمون بن مهران من موسوعة التفسير المأثور (رواية أبي عبيد، ما راجعت حكمها)."
+ },
+ {
+  "id": "tawhid-muhajja",
+  "group": "makki",
+  "title": "{{27:60|Is there a deity with Allah}}: a question repeated in the face of Quraysh",
+  "hook": "In Makkah the first battle was over one question: who deserves worship? And the Qur'an didn't stop at commanding; it entered into a debate with them.",
+  "verses": [
+   {
+    "ref": "27:60",
+    "quote": "أَمَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَأَنْزَلَ لَكُمْ مِنَ السَّمَاءِ مَاءً فَأَنْبَتْنَا بِهِ حَدَائِقَ ذَاتَ بَهْجَةٍ مَا كَانَ لَكُمْ أَنْ تُنْبِتُوا شَجَرَهَا أَإِلَٰهٌ مَعَ اللَّهِ بَلْ هُمْ قَوْمٌ يَعْدِلُونَ"
+   },
+   {
+    "ref": "27:64",
+    "quote": "أَمَّنْ يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ وَمَنْ يَرْزُقُكُمْ مِنَ السَّمَاءِ وَالْأَرْضِ أَإِلَٰهٌ مَعَ اللَّهِ قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ"
+   }
+  ],
+  "body": "The polytheists in Makkah knew that Allah is the Creator and Provider, but they worshipped others along with Him. So the Makkan Qur'an doesn't just say: don't worship them. It questions them, lists things for them, and makes them face the answer themselves.\n\nOpen Surah An-Naml, which is Makkan. It has five ayahs in a row, each one beginning with *amman* (أمن), {{27:60|Is He [not best] who}}: who created the heavens and the earth, who made the earth a stable ground, who answers the one in distress, who guides you in the darkness, who begins creation and then repeats it. And in each one the same question is repeated: {{27:60|Is there a deity with Allah}}. Al-Muyassar (a concise modern tafsir) explains it: is there any object of worship along with Allah who did these things, so that it should be worshipped with Him?\n\nAnd *ya'dilun* (يعدلون) at the end of the first ayah, which Saheeh International renders {{27:60|a people who ascribe equals [to Him]}}, means: they make others equal to Allah in worship. And al-Sa'di says they make others equal to Him even though they know that He alone is the Creator of the whole world and the One who sends down provision. And at the end of these ayahs comes a direct challenge: {{27:64|Say, \"Produce your proof, if you should be truthful}}. Bring your evidence.\n\nThis is a clear Makkan feature: a debate by reason with people who hadn't yet believed, instead of commands and details. And Ibn 'Ashur, when he spoke about Surah Ar-Ra'd, said that its meanings run along the style of the meanings of the Makkan Qur'an in proving the oneness of Allah, confronting the polytheists and threatening them. In other words, for him this is a known sign by which the Makkan is recognized.\n\nAnd don't take it to mean that the Madinan has no tawhid in it. Tawhid is in the whole Qur'an, but Ibn 'Uthaymeen says that the Makkan ayahs mostly talk about tawhid and the resurrection, because they were revealed among a people who denied them.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "Is there any object of worship along with Allah who did these things, so that it should be worshipped with Him and associated with Him? Rather, these polytheists are a people who swerve from the path of truth and faith, and make others equal to Allah in worship and veneration.",
+    "r": "27:60",
+    "q_ar": "أمعبودٌ مع الله فعل هذه الأفعال حتى يُعبد معه ويُشرك به؟ بل هؤلاء المشركون قوم ينحرفون عن طريق الحق والإيمان، فيسوُّون بالله غيره في العبادة والتعظيم"
+   },
+   {
+    "b": "saadi",
+    "q": "[They make] others [equal] to Him, and make others equal to Him, even though they know that He alone is the Creator of the upper and lower worlds and the One who sends down provision.",
+    "r": "27:60",
+    "q_ar": "به غيره ويسوون به سواه مع علمهم أنه وحده خالق العالم العلوي والسفلي ومنزل الرزق"
+   },
+   {
+    "b": "tanwir",
+    "q": "And its meanings run along the style of the meanings of the Makkan Qur'an in proving the oneness [of Allah], rebuking the polytheists and threatening them.",
+    "r": "12:111",
+    "q_ar": "ومعانيها جارية على أسلوب معاني القرآن المكي من الاستدلال على الوحدانية وتفريع المشركين وتهديدهم"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "Moreover, the Makkan ayahs mostly speak about tawhid and about the resurrection.",
+    "r": "5:95",
+    "q_ar": "ثم إن الغالب في الآيات المكية التحدث عن التوحيد وعن البعث"
+   }
+  ]
+ },
+ {
+  "id": "akhira-baath",
+  "group": "makki",
+  "title": "{{50:3|When we have died and have become dust}}: the battle over the resurrection",
+  "hook": "The people of Makkah found it hard to believe that the dead would come back to life. And the Makkan surahs answer this disbelief time after time.",
+  "verses": [
+   {
+    "ref": "50:3",
+    "quote": "أَإِذَا مِتْنَا وَكُنَّا تُرَابًا ذَٰلِكَ رَجْعٌ بَعِيدٌ"
+   },
+   {
+    "ref": "50:15",
+    "quote": "أَفَعَيِينَا بِالْخَلْقِ الْأَوَّلِ بَلْ هُمْ فِي لَبْسٍ مِنْ خَلْقٍ جَدِيدٍ"
+   }
+  ],
+  "body": "The polytheists in Makkah thought the idea of the resurrection was far-fetched. Surah Qaf, which is Makkan, tells what they said: {{50:3|When we have died and have become dust, [we will return to life]? That is a distant return}}. They say: after we turn into dust, we'll come back as we were? That's a far-off return that won't happen. And al-Muyassar explains it like this: how could there be a return after that to what we were?\n\nAnd the reply comes with a question that turns the matter upside down: {{50:15|Did We fail in the first creation}}. *'Ayina* comes from being unable. Al-Muyassar says: were We unable to do the first creation, which We created when it was nothing, so that We would be unable to bring them back after they have perished? And the ayah continues: {{50:15|But they are in confusion over a new creation}}, that is, in bewilderment and doubt about the resurrection.\n\nAnd Ibn 'Ashur says that the aim of most of Surah Qaf is to show that the resurrection is possible, because the polytheists considered it impossible, and thought that Allah's power fell short of it. So the surah, almost all of it, is working on this point: from the built-up sky, to the spread-out earth, to the rain that brings dead land to life.\n\nAnd this isn't special to Surah Qaf. Ibn 'Uthaymeen says that the Makkan ayahs mostly talk about tawhid and the resurrection, because they were revealed among a people who denied tawhid and denied the resurrection. So if you read a Makkan surah and find it going back and forth over death, return and the reckoning, you're hearing an answer to a denial that was present at the time.\n\nAnd Ibn 'Uthaymeen completes the picture: in Madinah, tawhid and belief in the resurrection had become firm in hearts, so what remained was the laws, and that's why the Madinan surahs talk about them more.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "Were We unable to originate the first creation, which We created when it was nothing, so that We would be unable to bring them back as a new creation after they have perished?",
+    "r": "50:15",
+    "q_ar": "أفعَجَزْنا عن ابتداع الخلق الأول الذي خلقناه ولم يكن شيئًا، فنَعْجِز عن إعادتهم خلقًا جديدًا بعد فنائهم؟"
+   },
+   {
+    "b": "tanwir",
+    "q": "Because the aim of most of this surah is to show the possibility of the resurrection, since the polytheists considered it impossible, for reasons that come down to the divine power falling short of bringing it about.",
+    "r": "50:38",
+    "q_ar": "لأن الغرض من معظم هذه السورة بيان إمكان البعث إذ أحاله المشركون بما يرجع إلى ضيق القدرة الإلهية عن إيقاعه"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "For it was revealed among a people who denied tawhid and denied the resurrection, and that is why you find that most of what is in the Makkan ayahs is this.",
+    "r": "5:95",
+    "q_ar": "فقد نزل بين قوم ينكرون التوحيد وينكرون البعث، ولهذا تجدون في الآيات المكية أكثر ما يكون هو هذا"
+   },
+   {
+    "b": "muyassar",
+    "q": "When we have died and become dust, how could there be a return after that to what we were? That is a return that is far from happening.",
+    "r": "50:3",
+    "q_ar": "أإذا متنا وصِرْنا ترابًا، كيف يمكن الرجوع بعد ذلك إلى ما كنا عليه؟ ذلك رجع بعيد الوقوع"
+   }
+  ]
+ },
+ {
+  "id": "qasas-umam",
+  "group": "makki",
+  "title": "The stories of past nations: steadying a heart in hard days",
+  "hook": "Why are the stories of Noah, Hud, Salih and Moses so frequent in the Makkan surahs? An ayah at the end of Surah Hud answers you.",
+  "verses": [
+   {
+    "ref": "11:120",
+    "quote": "وَكُلًّا نَقُصُّ عَلَيْكَ مِنْ أَنْبَاءِ الرُّسُلِ مَا نُثَبِّتُ بِهِ فُؤَادَكَ وَجَاءَكَ فِي هَٰذِهِ الْحَقُّ وَمَوْعِظَةٌ وَذِكْرَىٰ لِلْمُؤْمِنِينَ"
+   }
+  ],
+  "body": "'Urwah ibn al-Zubayr had a rule that al-Qurtubi reports: whatever is about a prescribed punishment (*hadd*) or an obligation was revealed in Madinah, and whatever is about mentioning past nations and punishment was revealed in Makkah. And al-Qurtubi comments: and this is clear.\n\nOpen Surah Hud, which is Makkan. In it are Noah (Nuh) and his people, Hud and his people 'Ad, Salih and Thamud, Abraham (Ibrahim), Lot (Lut), Shu'ayb, and Moses (Musa). Nation after nation, and the story repeats along the same line: a messenger who gives sincere advice, a people who deny, and an end that everyone sees.\n\nAnd at the end of the surah, the reason comes plainly: {{11:120|And each [story] We relate to you from the news of the messengers is that by which We make firm your heart}}. *Anba'* means news, and *fu'adaka* means your heart. Al-Sa'di says: so that your heart is reassured, stands firm, and is patient as the messengers of firm resolve were patient, because souls find comfort in following an example.\n\nImagine the situation of the Prophet ﷺ in Makkah: his people calling him a liar, and his Companions few. And every story revealed tells him: this is what happened to your brothers before you, and this was the outcome. And at the same time it's a message to Quraysh. Al-Muyassar says that the surah has an admonition by which the disbelievers are deterred, and a reminder by which the believers take heed.\n\nAnd note that you'll find stories in Madinan surahs too, like the story of the cow of the Children of Israel in Surah Al-Baqarah. So 'Urwah's rule gives you the general direction, not a judgment on every ayah.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And 'Urwah ibn al-Zubayr said: whatever is about a prescribed punishment or an obligation was revealed in Madinah, and whatever is about mentioning past nations and punishment was revealed in Makkah. And this is clear.",
+    "r": "2:21",
+    "q_ar": "وقال عروة بن الزبير: ما كان من حد أو فريضة فإنه نزل بالمدينة، وما كان من ذكر الأمم والعذاب فإنه نزل بمكة. وهذا واضح"
+   },
+   {
+    "b": "saadi",
+    "q": "That is: your heart, so that it is reassured, stands firm and is patient, as the messengers of firm resolve were patient, for souls find comfort in following an example.",
+    "r": "11:120",
+    "q_ar": "أي: قلبك ليطمئن ويثبت ويصبر كما صبر أولو العزم من الرسل، فإن النفوس تأنس بالاقتداء"
+   },
+   {
+    "b": "muyassar",
+    "q": "And there has come to you in it an admonition by which the disbelievers are deterred, and a reminder by which those who believe in Allah and His messengers take heed.",
+    "r": "11:120",
+    "q_ar": "وجاءك فيها موعظة يرتدع بها الكافرون، وذكرى يتذكر بها المؤمنون بالله ورسله"
+   }
+  ]
+ },
+ {
+  "id": "quwwa-qasam",
+  "group": "makki",
+  "title": "Ayahs that knock on doors: force and oaths",
+  "hook": "Read the start of Surah Al-Qamar out loud, and you'll feel the words strike. This is speech to stubborn people.",
+  "verses": [
+   {
+    "ref": "54:1-2",
+    "quote": "اقْتَرَبَتِ السَّاعَةُ وَانْشَقَّ الْقَمَرُ وَإِنْ يَرَوْا آيَةً يُعْرِضُوا وَيَقُولُوا سِحْرٌ مُسْتَمِرٌّ"
+   },
+   {
+    "ref": "51:1-6",
+    "quote": "وَالذَّارِيَاتِ ذَرْوًا فَالْحَامِلَاتِ وِقْرًا فَالْجَارِيَاتِ يُسْرًا فَالْمُقَسِّمَاتِ أَمْرًا إِنَّمَا تُوعَدُونَ لَصَادِقٌ وَإِنَّ الدِّينَ لَوَاقِعٌ"
+   }
+  ],
+  "body": "Ibn 'Uthaymeen notices a difference you can feel with your ears: the Makkan ayahs are intense and forceful, because they clash with people who were tough, strong, eloquent and articulate; and the Madinan ayahs are mostly easy and gentle, because they address people in whose hearts faith had become firm. And he says: read Surah Al-Qamar and see how its ayahs shake the heart. And in another place he mentions that the scholars counted among the signs of the Makkan, mostly, the shortness of the ayahs and the force of the style, and among the signs of the Madinan, mostly, ease and long ayahs.\n\n{{54:1|The Hour has come near, and the moon has split [in two]}}. Two short sentences, and each has a huge event in it. And al-Muyassar mentions that the disbelievers of Makkah asked the Prophet ﷺ to show them a sign, so he called on Allah and He showed them the splitting of the moon. And after it: {{54:2|And if they see a miracle, they turn away and say, \"Passing magic}}, meaning they say it's a magic that goes away and doesn't last.\n\nAnd along with this force, you notice how many oaths there are at the openings of the Makkan surahs. Surah Adh-Dhariyat begins with four descriptions one after another: {{51:1-4|By those [winds] scattering [dust] dispersing. And those [clouds] carrying a load [of water]. And those [ships] sailing with ease. And those [angels] apportioning [each] matter}}, and after them the answer to the oath: {{51:5-6|Indeed, what you are promised is true. And indeed, the recompense is to occur}}. And al-Muyassar says that what you are promised of resurrection and reckoning is true, and that the reckoning and reward for deeds will happen without doubt.\n\nWhy the oath? Ibn 'Ashur says in Surah Al-Fajr that the oath carries an indirect affirmation that what is sworn about will really happen, aimed at those who deny it. In other words, the speech comes confirmed with an oath because the one hearing it denies it.\n\nAnd if you trace the surahs that begin with an oath, like As-Saffat, Adh-Dhariyat, At-Tur, An-Najm, Al-Mursalat, An-Nazi'at, Al-Fajr, Ash-Shams, Al-Layl, Ad-Duha, At-Tin, Al-'Adiyat and Al-'Asr, you'll find them all Makkan in the mushaf's classification. The listener in Makkah denied the resurrection, so the speech came to him confirmed with an oath.\n\nBut keep it in proportion: this is an observation that comes from tracing through the mushaf, not a rule. Oaths come in the Madinan too, like {{4:65|But no, by your Lord, they will not [truly] believe until they make you, [O Muhammad], judge concerning that over which they dispute among themselves}} in An-Nisa', and {{64:7|Say, \"Yes, by my Lord, you will surely be resurrected}} in At-Taghabun. And short ayahs are the majority, not the rule: there are long Makkan ayahs like the thirty-first ayah of Al-Muddaththir, and there's a Madinan surah with short ayahs like An-Nasr.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "So in the Makkan we find that the ayahs are intense and forceful, because they clash with people who were tough, strong, eloquent and articulate; and we find that the Madinan ayahs are mostly easy and gentle.",
+    "r": "5:95",
+    "q_ar": "ففي المكي نجد أن الآيات شديدة قوية؛ لأنها تصادم أناسًا أشداء أقوياء بلغاء فصحاء، ونجد أن الآيات المدنية في غالبها سهلة لينة"
+   },
+   {
+    "b": "muyassar",
+    "q": "The Resurrection has drawn near, and the moon was split into two halves, when the disbelievers of Makkah asked the Prophet ﷺ to show them a sign, so he called on Allah, and He showed them that sign.",
+    "r": "54:1",
+    "q_ar": "دنت القيامة، وانفلق القمر فلقتين، حين سأل كفار مكة النبي ﷺ أن يريهم آية، فدعا الله، فأراهم تلك الآية"
+   },
+   {
+    "b": "tanwir",
+    "q": "And for that reason the oath is an indirect affirmation that what is sworn about will really come about, with regard to those who deny it.",
+    "r": "89:1",
+    "q_ar": "ولذلك فالقسم تعريض بتحقيق حصول المقسم عليه بالنسبة للمنكرين"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "That the Makkan ayahs are mostly marked by shortness and force, force of style, and their subject is mostly tawhid and what relates to it; while the Madinan ayahs are mostly marked by ease and long ayahs.",
+    "r": "4:1",
+    "q_ar": "أن الغالب في الآيات المكية الغالب فيها القصر والقوة؛ قوة الأسلوب، وموضوعها في الغالب التوحيد وما يتعلق به، وأما الآيات المدنية فالغالب عليها السهولة وطول الآيات"
+   }
+  ],
+  "flag": "إن السور المفتتحة بالقسم كلها مكية في تصنيف المصحف ملاحظة من تتبع أوائل السور وtools/meta.mjs، مو نص مفسر، والمدخل يقدمها كملاحظة ويذكر أمثلة حلف في المدني (النساء ٦٥، التغابن ٧). قصر الآيات في المكي «في الغالب» من ابن عثيمين، والاستثناءات (المدثر ٣١ طويلة، النصر مدنية قصيرة) تتبع من المراجع. تعليل القسم بالمنكرين من ابن عاشور."
+ },
+ {
+  "id": "ya-ayyuha-alladhina-amanu",
+  "group": "madani",
+  "title": "{{2:183|O you who have believed}}: now there was a community",
+  "hook": "You'll find this call almost entirely in Madinan surahs. Why? Because the believers had become a settled community receiving commands.",
+  "verses": [
+   {
+    "ref": "2:183",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ"
+   },
+   {
+    "ref": "49:6",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ"
+   }
+  ],
+  "body": "Notice the difference: in Makkah the believers were few. In Madinah they had a land, a community and a structure. And with this change, the call changed: the Qur'an often began with {{2:183|O you who have believed}}, followed by a command, a prohibition, or a lesson in manners.\n\nLook: {{2:183|O you who have believed, decreed upon you is fasting}}. And {{49:6|O you who have believed, if there comes to you a disobedient one with information, investigate}}. The first is an act of worship repeated every year, and the second is a lesson in manners about news: al-Muyassar says that if a disobedient person brings you news, make sure of it before you believe it and pass it on. And all of these are matters that concern a community living together.\n\nAnd here comes the irony. Al-Qurtubi, who refuted the \"O mankind\" rule in the previous entry, confirms the second half of it: the saying of 'Alqamah and Mujahid that \"O you who have believed\" was revealed in Madinah is correct in his view. And in the *Encyclopedia of Transmitted Tafsir* there's a saying from al-Zuhri that everything in the Qur'an that is \"O you who have believed\" was revealed in Madinah when the matter had become firmly established, meaning when the Muslims' position had become firm and strong.\n\nAnd if you count this call in the mushaf, you'll find it in surahs classified as Madinan. The place that needs a pause is Surah Al-Hajj: it has {{22:77|O you who have believed, bow and prostrate}}, and Al-Hajj itself is a surah the scholars disagree about, whether it is Makkan or Madinan, and we'll come back to it in the entry on disagreement.\n\nSo this sign is stronger than its sister, but it remains a sign that helps you, and the judgment on a surah goes back to the narrations first.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "I say: and this is refuted by the fact that this surah and An-Nisa' are Madinan and they contain {{35:3|O mankind}}. As for what the two of them said about {{2:183|O you who have believed}} [An-Nisa': 19], it is correct.",
+    "r": "2:21",
+    "q_ar": "قلت: وهذا يرده أن هذه السورة والنساء مدنيتان وفيهما يا أيها الناس. وأما قولهما في يا أيها الذين آمنوا [النساء: ١٩] فصحيح"
+   },
+   {
+    "b": "mathoor",
+    "q": "And everything in the Qur'an that is {{2:183|O you who have believed}} was all revealed only in Madinah, when the matter had become firmly established.",
+    "r": "2:21",
+    "q_ar": "وكل شيء في القرآن يا أيها الذين آمنوا فإنما أنزل كله بالمدينة حين استحكم الأمر"
+   },
+   {
+    "b": "muyassar",
+    "q": "If a disobedient person brings you news, make sure of his news before believing it and passing it on, until you know whether it is true.",
+    "r": "49:6",
+    "q_ar": "إن جاءكم فاسق بخبر فتثبَّتوا من خبره قبل تصديقه ونقله حتى تعرفوا صحته"
+   }
+  ],
+  "flag": "حصر مواضع «يا أيها الذين آمنوا» في السور المصنفة مدنية (والحج المختلف فيها) تتبع مني لنص المصحف وtools/meta.mjs. وقول الزهري من موسوعة التفسير المأثور (رواية ابن وهب في الجامع، ما راجعت حكمها)."
+ },
+ {
+  "id": "ahkam-tafsil",
+  "group": "madani",
+  "title": "The lawful and the unlawful in detail: the longest ayah in the Qur'an",
+  "hook": "In Makkah, the foundation; in Madinah, the details. So much so that the longest ayah in the whole Qur'an is about recording debts.",
+  "verses": [
+   {
+    "ref": "2:282",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَىٰ أَجَلٍ مُسَمًّى فَاكْتُبُوهُ"
+   }
+  ],
+  "body": "Let's go back to the rule of 'Urwah ibn al-Zubayr that al-Qurtubi reports: whatever is about a prescribed punishment (*hadd*) or an obligation was revealed in Madinah. A \"prescribed punishment\" is like the punishment for adultery at the start of Surah An-Nur, which is a Madinan surah. And an \"obligation\" is like the fasting that came in Al-Baqarah: {{2:183|decreed upon you is fasting}}.\n\nWhy in Madinah? Ibn 'Ashur says about Surah An-Nisa' that it has detailed rulings of the kind that would come after the Muslims had settled in Madinah, their affairs had become orderly, and they were safe from their enemies. In other words, details need a settled society to apply them. And he adds that many rulings came in summary in Al-Baqarah, and were then detailed in An-Nisa'.\n\nAnd the clearest example is the ayah of debt at the end of Al-Baqarah. Ibn Kathir says of it that it is the longest ayah in the Qur'an. It begins: {{2:282|O you who have believed, when you contract a debt for a specified term, write it down}}. And then come the details: let a scribe write between you in justice, the debtor is the one who dictates, you bring two witnesses, and if it's an immediate transaction that you conduct among yourselves, there's no blame on you if you don't write it.\n\nCompare this with short Makkan ayahs that shake the heart. Here the ayah is long, calm and orderly, because the one hearing it already believes, and his question is: how do I apply this? And Ibn 'Uthaymeen mentions that the Madinan ayahs are mostly marked by ease and long ayahs, and that their subject is the secondary matters, like sales, the manners of gatherings, and the manners of asking permission to enter.\n\nAnd this describes what is most common. The point is that prescribed punishments and fine details about money, family and judgment have their natural place in Madinah.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And 'Urwah ibn al-Zubayr said: whatever is about a prescribed punishment or an obligation was revealed in Madinah.",
+    "r": "2:21",
+    "q_ar": "وقال عروة بن الزبير: ما كان من حد أو فريضة فإنه نزل بالمدينة"
+   },
+   {
+    "b": "tanwir",
+    "q": "Because in Surah An-Nisa' there are detailed rulings of the kind that would come after the Muslims had settled in Madinah, their affairs had become orderly, and they were safe from their enemies.",
+    "r": "3:200",
+    "q_ar": "لأن في سورة النساء من تفاصيل الأحكام ما شأنه أن يكون بعد استقرار المسلمين بالمدينة، وانتظام أحوالهم وأمنهم من أعدائهم"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "This noble ayah is the longest ayah in the Mighty Qur'an.",
+    "r": "2:282",
+    "q_ar": "هذه الآية الكريمة أطول آية في القرآن العظيم"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "As for the Madinan ayahs, they are mostly marked by ease and long ayahs, and their subject is secondary matters, like sales, the manners of gatherings, and the manners of asking permission to enter.",
+    "r": "4:1",
+    "q_ar": "وأما الآيات المدنية فالغالب عليها السهولة وطول الآيات، وموضوعها في الأمور الفرعية؛ كالبيوع، وآداب المجالس، وآداب الاستئذان"
+   }
+  ]
+ },
+ {
+  "id": "jihad-idhn",
+  "group": "madani",
+  "title": "From patience to \"Permission\": fighting after the Hijrah",
+  "hook": "Years in Makkah with the Muslims forbidden to fight. After the Hijrah an ayah was revealed with the word \"permission\" in it. What changed?",
+  "verses": [
+   {
+    "ref": "22:39-40",
+    "quote": "أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ بِغَيْرِ حَقٍّ إِلَّا أَنْ يَقُولُوا رَبُّنَا اللَّهُ"
+   },
+   {
+    "ref": "2:190",
+    "quote": "وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا إِنَّ اللَّهَ لَا يُحِبُّ الْمُعْتَدِينَ"
+   }
+  ],
+  "body": "In Makkah the Muslims were being harmed and had no permission to fight. Al-Muyassar says that at the beginning they were forbidden from fighting the disbelievers and commanded to be patient with their harm, and when the Prophet ﷺ emigrated to Madinah and Islam gained strength, Allah gave them permission to fight. And al-Tabari says that Allah only made fighting obligatory on the believers after the Hijrah.\n\nLook at the word: {{22:39|Permission [to fight] has been given to those who are being fought, because they were wronged}}. *Udhina* means \"permission has been given.\" It didn't say \"Fight\"; it said: it is now allowed for you, and the reason is {{22:39|because they were wronged}}. And the ayah after it explains this wrong: {{22:40|[They are] those who have been evicted from their homes without right - only because they say, \"Our Lord is Allah.\"}}\n\nAnd which ayah was the first ayah about fighting? There's disagreement here. Ibn Kathir reports, at the ayah of Al-Hajj, from more than one of the early generations that it was the first ayah revealed about jihad. And at the ayah of Al-Baqarah, {{2:190|Fight in the way of Allah those who fight you}}, he reports from Abu al-'Aliyah that it was the first ayah revealed about fighting in Madinah, and after that he mentions that it is reported from Abu Bakr al-Siddiq (may Allah be pleased with him) that the first was the ayah of Al-Hajj, and he says this is the better known. And what matters is that both came after the Hijrah.\n\nAnd from here, the battles became part of the Madinan Qur'an. In Sahih al-Bukhari, Sa'id ibn Jubayr asked Ibn 'Abbas (may Allah be pleased with them both) about Surah Al-Anfal and he said: it was revealed about Badr. And he asked him about Surah Al-Hashr and he said: it was revealed about Banu al-Nadir.\n\nSo if you read a surah with ranks, fighting, captives and spoils of war, you're most likely in Madinah. And this is the same sign the scholars used when they judged certain ayahs to be Madinan.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "At the beginning of their affair, the Muslims were forbidden from fighting the disbelievers, commanded to be patient with their harm.",
+    "r": "22:39",
+    "q_ar": "كان المسلمون في أول أمرهم ممنوعين من قتال الكفار، مأمورين بالصبر على أذاهم"
+   },
+   {
+    "b": "tabari",
+    "q": "And Allah, exalted be His praise, only made fighting obligatory on the believers after the Hijrah.",
+    "r": "2:194",
+    "q_ar": "واللهُ جل ثناؤه إنما فرض القتال على المؤمنين بعد الهجرة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "This is the first ayah revealed about jihad, and some have used this ayah as evidence that the surah is Madinan.",
+    "r": "22:39",
+    "q_ar": "هذه أول آية نزلت في الجهاد، واستدل بهذه الآية بعضهم على أن السورة مدنية"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And it is reported from Abu Bakr al-Siddiq (may Allah be pleased with him) that the first ayah revealed about fighting after the Hijrah was {{22:39|Permission [to fight] has been given to those who are being fought, because they were wronged}}, to the end of the ayah.",
+    "r": "2:190",
+    "q_ar": "وقد حكي عن أبي بكر الصديق، رضي الله عنه، أن أول آية نزلت في القتال بعد الهجرة، أذن للذين يقاتلون بأنهم ظلموا الآية"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4674,
+    "q": "He said: I said: \"Surah Al-Anfal.\" He said: \"It was revealed about Badr.\" He said: I said: \"Surah Al-Hashr.\" He said: \"It was revealed about Banu al-Nadir.\"",
+    "k": "Book of Tafsir",
+    "q_ar": "قَالَ قُلْتُ سُورَةُ الأَنْفَالِ. قَالَ نَزَلَتْ فِي بَدْرٍ. قَالَ قُلْتُ سُورَةُ الْحَشْرِ. قَالَ نَزَلَتْ فِي بَنِي النَّضِيرِ"
+   }
+  ],
+  "flag": "أول آية نزلت في القتال فيها خلاف: ابن كثير يقول عند الحج ٣٩ إنها أول آية في الجهاد، وعند البقرة ١٩٠ ينقل قول أبي العالية إنها أول آية بالمدينة ثم يذكر المحكي عن أبي بكر (آية الحج) ويقول إنه الأشهر."
+ },
+ {
+  "id": "munafiqun",
+  "group": "madani",
+  "title": "The hypocrites: a face Makkah never knew",
+  "hook": "Why do you hardly find the hypocrites in the Makkan surahs? Because in Makkah no one gained anything by pretending to be Muslim.",
+  "verses": [
+   {
+    "ref": "63:1",
+    "quote": "إِذَا جَاءَكَ الْمُنَافِقُونَ قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ"
+   },
+   {
+    "ref": "29:11",
+    "quote": "وَلَيَعْلَمَنَّ اللَّهُ الَّذِينَ آمَنُوا وَلَيَعْلَمَنَّ الْمُنَافِقِينَ"
+   }
+  ],
+  "body": "The \"hypocrite\" (*munafiq*) is someone who shows Islam outwardly and hides disbelief. And Ibn Kathir defines hypocrisy (*nifaq*) as showing good and concealing evil.\n\nAnd Ibn Kathir says that the descriptions of the hypocrites were only revealed in the Madinan surahs, because there was no hypocrisy in Makkah; rather the opposite: there were people who showed disbelief while being forced to, and in their hearts they were believers. And this makes sense: in Makkah the Muslim was being harmed, so who would pretend to be a Muslim?\n\nIn Madinah the situation changed, but not from the first day. Ibn Kathir relates that hypocrisy didn't appear even right after the Hijrah, because the Muslims didn't yet have strength that anyone feared. Then, when they won at Badr, 'Abdullah ibn Ubayy ibn Salul, who was a leading figure in Madinah, said: \"This is a matter that has taken its course,\" so he outwardly entered Islam, and people of his way entered with him. And al-Sa'di says the same meaning: after Badr some of them outwardly showed Islam out of fear and deception.\n\nThat's why you find the hypocrites in Al-Baqarah, An-Nisa', At-Tawbah and Al-Ahzab, and there's a whole surah called \"Al-Munafiqun\" (The Hypocrites). And in Sahih al-Bukhari, Ibn 'Abbas (may Allah be pleased with them both) called Surah At-Tawbah \"the Exposer\" (*al-Fadihah*), and said: it kept being revealed, \"and among them...\", \"and among them...\", until they thought it wouldn't leave any one of them without mentioning him.\n\nOkay, and Surah Al-'Ankabut, which is Makkan, has {{29:11|and He will surely make evident the hypocrites}}? Al-Alusi says that what appears, based on hypocrisy having appeared in Madinah, is that this ayah is Madinan. And whoever says it's Makkan can take it as news of the unseen before it happened. So even the exception has an explanation among the scholars.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "The descriptions of the hypocrites were only revealed in the Madinan surahs, because in Makkah there was no hypocrisy; rather there was its opposite: among the people were some who showed disbelief under compulsion while inwardly being believers.",
+    "r": "2:8",
+    "q_ar": "وإنما نزلت صفات المنافقين في السور المدنية؛ لأن مكة لم يكن فيها نفاق، بل كان خلافه، من الناس من كان يظهر الكفر مستكرها، وهو في الباطن مؤمن"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Then when the battle of Badr took place, he said: \"This is a matter that has taken its course,\" so he outwardly entered Islam, and with him entered groups of those who were of his way and creed.",
+    "r": "2:8",
+    "q_ar": "فلما كانت وقعة بدر قال: هذا أمر قد توجه فأظهر الدخول في الإسلام، ودخل معه طوائف ممن هو على طريقته ونحلته"
+   },
+   {
+    "b": "saadi",
+    "q": "So some of them outwardly showed Islam out of fear and deception, and so that their blood would be spared and their wealth kept safe.",
+    "r": "2:8",
+    "q_ar": "فأظهر بعضهم الإسلام خوفا ومخادعة, ولتحقن دماؤهم, وتسلم أموالهم"
+   },
+   {
+    "b": "alusi",
+    "q": "And what appears, based on hypocrisy having appeared in Madinah, is that the ayah is Madinan.",
+    "r": "29:11",
+    "q_ar": "والظاهر أن الآية بناء على أن النفاق ظهر في المدينة مدنية"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4674,
+    "q": "I said to Ibn 'Abbas: \"Surah At-Tawbah?\" He said: \"At-Tawbah is the Exposer. It kept being revealed: 'and among them...', 'and among them...', until they thought it would not leave any one of them without his being mentioned in it.\"",
+    "k": "Book of Tafsir",
+    "q_ar": "قُلْتُ لاِبْنِ عَبَّاسٍ سُورَةُ التَّوْبَةِ قَالَ التَّوْبَةُ هِيَ الْفَاضِحَةُ، مَا زَالَتْ تَنْزِلُ وَمِنْهُمْ وَمِنْهُمْ، حَتَّى ظَنُّوا أَنَّهَا لَمْ تُبْقِ أَحَدًا مِنْهُمْ إِلاَّ ذُكِرَ فِيهَا"
+   }
+  ],
+  "flag": "ذكر عبدالله بن أبي ابن سلول وقوله بعد بدر منقول من ابن كثير. وآية العنكبوت ١١ موضع خلاف في كونها مكية أو مدنية كما عند الآلوسي."
+ },
+ {
+  "id": "ahl-kitab",
+  "group": "madani",
+  "title": "{{3:64|O People of the Scripture}}: a dialogue with a new party",
+  "hook": "The call \"O People of the Scripture\" only comes in Madinan surahs. In Madinah the People of the Scripture were present, and a Christian delegation came to debate.",
+  "verses": [
+   {
+    "ref": "3:64",
+    "quote": "قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَىٰ كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا اللَّهَ وَلَا نُشْرِكَ بِهِ شَيْئًا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِنْ دُونِ اللَّهِ فَإِنْ تَوَلَّوْا فَقُولُوا اشْهَدُوا بِأَنَّا مُسْلِمُونَ"
+   },
+   {
+    "ref": "29:46",
+    "quote": "وَلَا تُجَادِلُوا أَهْلَ الْكِتَابِ إِلَّا بِالَّتِي هِيَ أَحْسَنُ"
+   }
+  ],
+  "body": "As long as the Prophet ﷺ was in Makkah, the party the Qur'an faced was the polytheists. In Madinah there was a second party, strongly present: the People of the Scripture, meaning the Jews and the Christians.\n\nAnd if you search the mushaf for the call {{3:64|O People of the Scripture}}, you'll find it in Al 'Imran, An-Nisa' and Al-Ma'idah, and all three are Madinan.\n\nAnd the best-known example is the opening of Surah Al 'Imran. Ibn 'Ashur says that the first of its purposes, the one it was revealed about, was the debate with the Christians of Najran when they came as a delegation to Madinah. And Ibn Kathir mentions that when the Christians arrived, they began arguing about Jesus (Isa) (peace be upon him), claiming sonship and divinity for him, so Allah revealed the opening of this surah in reply to them.\n\nAnd see how the dialogue comes: {{3:64|Say, \"O People of the Scripture, come to a word that is equitable between us and you - that we will not worship except Allah and not associate anything with Him}}. \"A word that is equitable\" (*kalimah sawa'*) means a word of justice and truth that we all commit to, as al-Muyassar says. An invitation to a common point. And if they turn away, the Muslims say to them: {{3:64|Bear witness that we are Muslims [submitting to Him]}}.\n\nThis doesn't mean the Makkan never mentioned the People of the Scripture at all. In Surah Al-'Ankabut, which is Makkan in the mushaf: {{29:46|And do not argue with the People of the Scripture except in a way that is best}}. And the story of Moses (Musa) (peace be upon him) is frequent in the Makkan surahs. And Ibn 'Uthaymeen mentions that the story of Moses is repeated in the Qur'an more than any other, and hints at a wisdom in this: that Allah knew His Prophet would emigrate to Madinah, where there were Jewish people, so it was wise that he should know the story of Moses in detail before facing them. But the direct dialogue, \"O People of the Scripture,\" has its place in Madinah.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "Since the first of the purposes of this surah, the one it was revealed about, was the matter of the debate with the Christians of Najran when they came as a delegation to Madinah.",
+    "r": "3:6",
+    "q_ar": "لما كان أول أغراض هذه السورة الذي نزلت فيه، هو قضية مجادلة نصارى نجران حين وفدوا إلى المدينة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "That the Christians, when they arrived, began arguing about Jesus, and claiming about him what they claim of sonship and divinity, so Allah revealed the opening of this surah in reply to them.",
+    "r": "3:61",
+    "q_ar": "أن النصارى حين قدموا فجعلوا يحاجون في عيسى، ويزعمون فيه ما يزعمون من البنوة والإلهية، فأنزل الله صدر هذه السورة ردا عليهم"
+   },
+   {
+    "b": "muyassar",
+    "q": "Come to a word of justice and truth that we all commit to.",
+    "r": "3:64",
+    "q_ar": "تعالَوْا إلى كلمة عدل وحق نلتزم بها جميعًا"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "[The story of Moses] is repeated in the Qur'an a great deal, more than any other, sometimes briefly and sometimes at length; and that is because Allah, the Mighty and Majestic, knew that the Messenger (upon him be blessings and peace) would move to Madinah, and in Madinah there were people from the Jews.",
+    "r": "5:95",
+    "q_ar": "تكررت كثيرًا في القرآن أكثر من غيرها على وجه الاختصار أحيانًا وعلى وجه البسط أحيانًا؛ وذلك لأن الرسول علية الصلاة والسلام علم الله عز وجل أنه سوف يرتحل إلى المدينة، والمدينة فيها أناس من اليهود"
+   }
+  ],
+  "flag": "حصر نداء «يا أهل الكتاب» في آل عمران والنساء والمائدة تتبع من نص المصحف، وذكر أهل الكتاب بغير نداء موجود في مكي (العنكبوت ٤٦). والحكمة في تكرار قصة موسى اجتهاد من ابن عثيمين، والمدخل ينسبه له."
+ },
+ {
+  "id": "raad-rahman-insan",
+  "group": "khilaf",
+  "title": "Ar-Ra'd, Ar-Rahman and Al-Insan: Madinan in the mushaf, and an old disagreement about them",
+  "hook": "Above Surah Ar-Rahman in the mushaf it says \"Madinan\", and Ibn 'Ashur says: the more correct view is that it is all Makkan. Why the disagreement?",
+  "verses": [
+   {
+    "ref": "55:1-4",
+    "quote": "الرَّحْمَٰنُ عَلَّمَ الْقُرْآنَ خَلَقَ الْإِنْسَانَ عَلَّمَهُ الْبَيَانَ"
+   },
+   {
+    "ref": "76:8",
+    "quote": "وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا"
+   }
+  ],
+  "body": "These three surahs have \"Madinan\" written above them in the commonly used mushaf. But open the books of tafsir, and you'll find a long discussion about them.\n\nSurah Ar-Rahman: al-Qurtubi reports that it is all Makkan according to al-Hasan, 'Urwah ibn al-Zubayr, 'Ikrimah, 'Ata' and Jabir, that Ibn 'Abbas made an exception of one ayah in it, and that Ibn Mas'ud and Muqatil said it is all Madinan. Then al-Qurtubi says: the first view is more correct. And Ibn 'Ashur says it is Makkan according to the majority of the Companions and the Successors, and the more correct view is that it is all Makkan.\n\nSurah Al-Insan: here even the report of \"the majority\" differs. Al-Qurtubi says it is Makkan according to Ibn 'Abbas, Muqatil and al-Kalbi, and the majority said it is Madinan. But Ibn 'Ashur says that the view that it is Makkan is the one most tafsirs limited themselves to, and that al-Khafaji attributed it to the majority. And he holds that it is Makkan, because its style and meanings run along the pattern of the Makkan surahs. And he thinks that what made some count it as Madinan is a narration about the reason for the revelation of {{76:8|And they give food in spite of love for it to the needy, the orphan, and the captive}} in Madinah, because they understood \"the captive\" to mean a prisoner of war, and the Muslims had no prisoners in Makkah.\n\nSurah Ar-Ra'd: Ibn 'Ashur says it is all Makkan or mostly Makkan, and that the reasons that raised the view that it is Madinan are flimsy reports, that is, weak. Though nothing prevents some ayahs in it from having been revealed in Madinah and added to it.\n\nWhat do you take from this? That the word above the surah is the conclusion of a scholarly effort, and the scholars themselves didn't agree on it. And that the style and meanings of the surah are among the evidence they turn to when the narrations differ.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "All of it is Makkan according to al-Hasan, 'Urwah ibn al-Zubayr, 'Ikrimah, 'Ata' and Jabir. And Ibn 'Abbas said: except for one ayah in it.",
+    "r": "55:1",
+    "q_ar": "مكية كلها في قول الحسن وعروة بن الزبير وعكرمة وعطاء وجابر. وقال ابن عباس: إلا آية منها"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the more correct view is that it is all Makkan, and in the mushaf of Ibn Mas'ud it is the first of the *Mufassal*.",
+    "r": "54:55",
+    "q_ar": "والأصح أنها مكية كلها وهي في مصحف ابن مسعود أول المفصل"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the more correct view is that it is Makkan, for its style and meanings run along the pattern of the Makkan surahs.",
+    "r": "75:40",
+    "q_ar": "والأصح أنها مكية فإن أسلوبها ومعانيها جارية على سنن السور المكية"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the reasons that raised the view that it is Madinan are flimsy reports, and we will mention them in their places in this tafsir; and nothing prevents it from being Makkan.",
+    "r": "12:111",
+    "q_ar": "والأسباب التي أثارت القول بأنها مدنية أخبار واهية، وسنذكرها في مواضعها من هذا التفسير ولا مانع من أن تكون مكية"
+   }
+  ],
+  "flag": "خلاف معتبر في تصنيف الرعد والرحمن والإنسان. المدخل يعرض نقل القرطبي وترجيح ابن عاشور ولا يجزم. وسبب نزول آية الإنسان ٨ (إطعام في المدينة) يذكره ابن عاشور كرواية دفعت البعض لعدها مدنية، وما ذكرت اسم الصحابي ولا حكمت على الرواية."
+ },
+ {
+  "id": "hajj-mukhtalita",
+  "group": "khilaf",
+  "title": "Surah Al-Hajj: Makkan or Madinan? Or both?",
+  "hook": "A surah that begins in a Makkan style, and in its middle is the permission to fight, which only came after the Hijrah. The majority said: mixed.",
+  "verses": [
+   {
+    "ref": "22:1",
+    "quote": "يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ إِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظِيمٌ"
+   },
+   {
+    "ref": "22:39",
+    "quote": "أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ"
+   }
+  ],
+  "body": "Surah Al-Hajj is an amazing example in this field. Its beginning: {{22:1|O mankind, fear your Lord. Indeed, the convulsion of the [final] Hour is a terrible thing}}, a general call and a warning about the Resurrection. And in its middle: {{22:39|Permission [to fight] has been given to those who are being fought, because they were wronged}}, and the permission to fight only came after the Hijrah.\n\nSo the views split. Ibn 'Ashur gathers them: from Ibn 'Abbas, Mujahid and 'Ata', that it is Makkan except for three ayahs starting from \"These are two adversaries.\" And from Ibn 'Abbas as well, al-Dahhak, Qatadah and al-Hasan, that it is Madinan except for ayahs from {{22:52|And We did not send before you any messenger or prophet}}. And from Ibn al-Zubayr, that it is Madinan. And the majority said: some of it is Makkan and some of it Madinan, and it is mixed.\n\nWhat does \"mixed\" mean? Ibn 'Ashur says they don't mean a few exempted ayahs, as they say about many surahs; they mean that much of it is Makkan and as much or nearly as much is Madinan, and it can't be pinned down exactly which is which. And he thinks its ayahs were revealed at different times, and perhaps their order was set by instruction from the Prophet ﷺ, meaning he was the one who fixed the place of each ayah.\n\nAnd notice how the signs work. Ibn Kathir says at the ayah of permission that some used it as evidence that the surah is Madinan. And Ibn 'Ashur says that its opening with \"O mankind\" follows the pattern of the openings of the Makkan surahs, and at the same time he points out that this opening alone doesn't settle that it is Makkan.\n\nAnd the tafsirs themselves differed over its heading. Al-Baghawi writes at its start: Makkan, except for ayahs from \"These are two adversaries.\" And the commonly used mushaf writes: Madinan. So read Surah Al-Hajj knowing that it has the spirit of Makkah and the spirit of Madinah together.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the majority said: some of this surah is Makkan and some of it Madinan, and it is mixed, that is, the Makkan cannot be identified exactly, nor the Madinan exactly.",
+    "r": "21:112",
+    "q_ar": "وقال الجمهور هذه السورة بعضها مكي وبعضها مدني وهي مختلطة، أي لا يعرف المكي بعينه، والمدني بعينه"
+   },
+   {
+    "b": "tanwir",
+    "q": "And it seems that its beginning was revealed in Makkah, for its opening with {{22:1|O mankind}} follows the pattern of the openings of the Makkan surahs.",
+    "r": "21:112",
+    "q_ar": "ويشبه أن يكون أولها نزل بمكة فإن افتتاحها بـ يا أيها الناس جار على سنن فواتح السور المكية"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "This is the first ayah revealed about jihad, and some have used this ayah as evidence that the surah is Madinan.",
+    "r": "22:39",
+    "q_ar": "هذه أول آية نزلت في الجهاد، واستدل بهذه الآية بعضهم على أن السورة مدنية"
+   },
+   {
+    "b": "baghawi",
+    "q": "Surah Al-Hajj is Makkan except for ayahs from His saying, the Mighty and Majestic, \"These are two adversaries,\" up to His saying, {{22:24|and they were guided to the path of the Praiseworthy}}.",
+    "r": "22:1",
+    "q_ar": "سورة الحج مكية غير آيات من قوله عز وجل هذان خصمان إلى قوله وهدوا إلى صراط الحميد"
+   }
+  ],
+  "flag": "خلاف معتبر في سورة الحج. الأقوال منقولة من مقدمة ابن عاشور للسورة، والتوقيف في ترتيبها ذكره ابن عاشور بصيغة «ولعل»."
+ },
+ {
+  "id": "ayat-mustathna",
+  "group": "khilaf",
+  "title": "A Madinan ayah at the end of a Makkan surah: the story of Al-Muzzammil",
+  "hook": "Al-Muzzammil begins with the command to pray at night in Makkah, and its last ayah mentions people fighting in the cause of Allah. What's the story?",
+  "verses": [
+   {
+    "ref": "73:1-2",
+    "quote": "يَا أَيُّهَا الْمُزَّمِّلُ قُمِ اللَّيْلَ إِلَّا قَلِيلًا"
+   },
+   {
+    "ref": "73:20",
+    "quote": "عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَىٰ وَآخَرُونَ يَضْرِبُونَ فِي الْأَرْضِ يَبْتَغُونَ مِنْ فَضْلِ اللَّهِ وَآخَرُونَ يُقَاتِلُونَ فِي سَبِيلِ اللَّهِ"
+   }
+  ],
+  "body": "A surah isn't always one piece revealed all at once. Sometimes most of it is revealed in one stage, and one ayah of it is revealed some time later and put in its place. And this is where you hear the scholars say: this surah is Makkan except for such-and-such an ayah.\n\nTake Surah Al-Muzzammil. Its beginning, {{73:1-2|O you who wraps himself [in clothing]. Arise [to pray] the night, except for a little}}, is a command to the Prophet ﷺ to pray at night. And its last ayah is a lightening: {{73:20|Indeed, your Lord knows, [O Muhammad], that you stand [in prayer] almost two thirds of the night}}. And Ibn 'Ashur reports from Ibn 'Atiyyah that according to the majority it is Makkan, except for this last ayah, which is Madinan.\n\nWhat's the evidence? The ayah itself: {{73:20|He has known that there will be among you those who are ill and others traveling throughout the land seeking [something] of the bounty of Allah and others fighting for the cause of Allah}}. {{73:20|traveling throughout the land}} means moving about in it for trade and work, as al-Muyassar says. And the mention of fighting in the cause of Allah fits Madinah. And Ibn 'Ashur says that what appears is that the more correct view is that this part was revealed in Madinah for this reason, unless it is news of something before it happened.\n\nBut even here there are other narrations. Ibn 'Ashur reports narrations from 'A'ishah (may Allah be pleased with her), and says they are inconsistent: some of them require the whole surah to be Makkan, and some of them require otherwise. So the matter is weighing between pieces of evidence, not something settled for certain.\n\nThat's why Ibn 'Uthaymeen sets a rule: the default is that all the ayahs of a Makkan surah are Makkan, and all the ayahs of a Madinan surah are Madinan, unless clear evidence comes. And the mere fact that an exception has become well known isn't enough.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "So what appears is that the more correct view is that from {{73:20|Indeed, your Lord knows}} to the end of the surah was revealed in Madinah, because of His saying, the Exalted, {{73:20|and others fighting for the cause of Allah}}.",
+    "r": "72:28",
+    "q_ar": "فالظاهر أن الأصح أن نزول إن ربك يعلم إلى آخر السورة نزل بالمدينة لقوله تعالى وآخرون يقاتلون في سبيل الله"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the narrations from 'A'ishah are inconsistent; some of them require that the whole surah is Makkan.",
+    "r": "72:28",
+    "q_ar": "والروايات عن عائشة مضطربة بعضها يقتضي أن السورة كلها مكية"
+   },
+   {
+    "b": "muyassar",
+    "q": "And there are other people moving about in the land for trade and work, seeking Allah's lawful provision, and other people striving in the cause of Allah.",
+    "r": "73:20",
+    "q_ar": "ويوجد قوم آخرون يتنقَّلون في الأرض للتجارة والعمل يطلبون من رزق الله الحلال، وقوم آخرون يجاهدون في سبيل الله"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So the default is that all the ayahs of the Makkan surahs are Makkan and that the ayahs of a Madinan surah are Madinan, unless there is clear evidence, in which case we accept it.",
+    "r": "5:95",
+    "q_ar": "فالأصل أن جميع آيات السور المكية مكية وأن آيات السورة المدنية مدنية إلا أن يكون هناك دليل صريح فحينئذ نوافق عليها"
+   }
+  ],
+  "flag": "نزول آخر المزمل في المدينة قول الجمهور كما نقله ابن عاشور عن ابن عطية، والروايات عن عائشة في المسألة يصفها ابن عاشور بالاضطراب."
+ },
+ {
+  "id": "tasnif-ijtihad",
+  "group": "khilaf",
+  "title": "The word above the surah: the conclusion of a scholarly effort",
+  "hook": "Al-Mutaffifin: the last revealed in Makkah or the first revealed in Madinah? And Az-Zalzalah is Madinan in the mushaf and Makkan according to Ibn 'Ashur.",
+  "verses": [
+   {
+    "ref": "83:1",
+    "quote": "وَيْلٌ لِلْمُطَفِّفِينَ"
+   },
+   {
+    "ref": "99:1-2",
+    "quote": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا"
+   }
+  ],
+  "body": "If you compared the mushaf with the books of tafsir, you'd be surprised. Surah Al-Mutaffifin has \"Makkan\" written above it in the commonly used mushaf. And al-Qurtubi reports that it is Madinan according to al-Hasan and 'Ikrimah, and that Muqatil said it was the first surah revealed in Madinah. And with Az-Zalzalah it's the opposite: the mushaf writes Madinan, and Ibn 'Ashur holds that it is Makkan.\n\nAl-Mutaffifin: Ibn 'Ashur sets out the disagreement. From Ibn Mas'ud and al-Dahhak, that it is Makkan; and from Ibn 'Abbas, in the more correct report from him, and from 'Ikrimah and al-Hasan, that it is Madinan. And al-Kalbi and Jabir ibn Zayd said: it was revealed between Makkah and Madinah. And Ibn 'Ashur's choice is that it was revealed before the Hijrah, because most of what it contains is an indirect jab at those who deny the resurrection, meaning speech aimed at those who deny the resurrection, and this is a Makkan subject.\n\nAnd Ibn 'Ashur says that the sum of their disagreement is that it is either the last thing revealed in Makkah or the first thing revealed in Madinah. In other words, the disagreement here sits right on the edge of the Hijrah itself.\n\nAz-Zalzalah: Ibn 'Ashur reports from Ibn 'Abbas, Ibn Mas'ud, Mujahid, 'Ata' and al-Dahhak that it is Makkan, and from Qatadah and Muqatil that it is Madinan, and the more correct view for him is that it is Makkan. And he mentions that it is counted among the Madinan surahs in what is narrated from Jabir ibn Zayd. And its subject? Establishing the resurrection and its portents, meaning its signs, and this is one of the features of the Makkan.\n\nThe conclusion: the word above the surah isn't from revelation. It's the conclusion of the effort of scholars who gathered the narrations of the Companions and the Successors and weighed them together with the style of the surah. And the classification of many surahs is agreed upon, like Al-Ma'idah, which al-Qurtubi says is Madinan by consensus. But with the surahs that are disputed, take the classification knowing there's a discussion behind it.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And Madinan according to al-Hasan and 'Ikrimah. It has thirty-six ayahs. Muqatil said: and it is the first surah revealed in Madinah.",
+    "r": "83:1",
+    "q_ar": "ومدنية في قول الحسن وعكرمة. وهي ست وثلاثون آية قال مقاتل: وهي أول سورة نزلت بالمدينة"
+   },
+   {
+    "b": "tanwir",
+    "q": "And what we choose is that it was revealed before the Hijrah, because most of what it contains is an indirect jab at those who deny the resurrection.",
+    "r": "82:19",
+    "q_ar": "والذي نختاره: أنها نزلت قبل الهجرة؛ لأن معظم ما اشتملت عليه التعريض بمنكري البعث"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the more correct view is that it is Makkan, and al-Baghawi, Ibn Kathir and Muhammad ibn al-Hasan al-Naysaburi limited themselves to this in their tafsirs.",
+    "r": "98:8",
+    "q_ar": "والأصح أنها مكية واقتصر عليه البغوي وابن كثير ومحمد بن الحسن النيسابوري في تفاسيرهم"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The tafsir of Surah Al-Ma'idah, by the strength and power of Allah, the Exalted; and it is Madinan by consensus.",
+    "r": "5:1",
+    "q_ar": "تفسير سورة المائدة بحول الله تعالى وقوته، وهي مدنية بإجماع"
+   }
+  ],
+  "flag": "التصنيف في المصحف المتداول (tools/meta.mjs): المطففين مكية والزلزلة مدنية، وكلاهما مختلف فيه عند المفسرين. المدخل ينقل ترجيح ابن عاشور ولا يجزم."
+ }
+]

@@ -1,0 +1,1050 @@
+[
+ {
+  "id": "wesh-yaani-tafsir",
+  "group": "mafhum",
+  "title": "What does tafsir mean?",
+  "hook": "The word *tafsiran* comes in the Qur'an only once, and its root in the language of the Arabs means uncovering and making clear.",
+  "verses": [
+   {
+    "ref": "25:33",
+    "quote": "إِلَّا جِئْنَاكَ بِالْحَقِّ وَأَحْسَنَ تَفْسِيرًا"
+   },
+   {
+    "ref": "3:7",
+    "quote": "وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ"
+   }
+  ],
+  "body": "The word *tafsir* (explanation of the Qur'an) has a clear root in the language of the Arabs. Ibn 'Uthaymeen says it is taken from *al-fasr*, from the Arabs' expression \"the fruit came out of its peel\" (*fassarat al-thamarah*), when it became clear and visible; and al-Baghawi says at the ayah of Al-Furqan that *al-fasr* is uncovering what had been covered. So tafsir, simply put: making the words of Allah clear and uncovering their meaning until it's plain in front of you, like a fruit that has been peeled.\n\nAnd the nice thing is that the word *tafsiran* comes in the Qur'an only once, in Surah Al-Furqan, where Allah mentions that the polytheists don't bring any argument to object with except that the reply comes with the truth and the best of explanations: {{25:33|We bring you the truth and the best explanation}}. So the Qur'an presents itself as the speech that makes clear and sets out in detail.\n\nAl-Qurtubi gives an easy example: tafsir is explaining the wording, like when you say about {{2:2|about which there is no doubt}} that *la rayba fihi* means \"no doubt.\" This is the simplest level: a word that needs explaining, which you make clear with a clearer word. Then the subject gets bigger: a reason for revelation, a ruling, linking one ayah with another, and a lesson for life.\n\nAnd you'll come across a word close to it: *ta'wil* (interpretation). Al-Tabari says that the meaning of *ta'wil* in the speech of the Arabs is explanation, what something refers back to, and where it ends up, and that's why you find him in his book saying \"The discussion on the interpretation (*ta'wil*) of His saying, the Exalted,\" meaning tafsir. But note that among later scholars the word took on another meaning, which is turning a word away from its apparent meaning, and when this comes without evidence the scholars reject it, especially in the area of Allah's attributes.\n\nAnd there's something you need to know from day one: not everything in the Qur'an can be fully grasped by human beings. Al-Shinqiti reports from Ibn 'Abbas (may Allah be pleased with them both) that tafsir is of four kinds: tafsir that no one is excused for not understanding, meaning it's clear and everyone understands it; tafsir that the Arabs know from their language; tafsir that the scholars know; and tafsir that no one knows but Allah. And al-Shinqiti links these words to His saying, the Exalted, {{3:7|And no one knows its [true] interpretation except Allah}}. So humility is part of the path, and the true scholar knows where to stop.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "*Tafsir* is taken from *al-fasr*: \"the fruit came out of its peel,\" that is, it became clear and visible; and it is an expression for making clear the speech of Allah, the Mighty and Majestic.",
+    "r": "40:30",
+    "q_ar": "التفسير مأخوذ من الفسر، فسرت الثمرة عن قشرها؛ أي: اتضحت وبانت، وهو عبارة عن توضيح كلام الله عز وجل"
+   },
+   {
+    "b": "baghawi",
+    "q": "[It is on the pattern] *taf'il*, from *al-fasr*, which is uncovering what had been covered.",
+    "r": "25:33",
+    "q_ar": "تفعيل، من الفسر، وهو كشف ما قد غطي"
+   },
+   {
+    "b": "qurtubi",
+    "q": "So tafsir is explaining the wording, as in His saying {{2:2|about which there is no doubt}}, that is, no doubt (*la shakk*). And its root is from *al-fasr*, which is making clear.",
+    "r": "3:7",
+    "q_ar": "فالتفسير بيان اللفظ، كقوله لا ريب فيه أي لا شك. وأصله من الفسر وهو البيان"
+   },
+   {
+    "b": "tabari",
+    "q": "As for the meaning of *ta'wil* in the speech of the Arabs, it is explanation, what a thing refers back to, and where it ends up.",
+    "r": "3:7",
+    "q_ar": "وأما معنى التأويل في كلام العرب، فإنه التفسير والمرجع والمصير"
+   },
+   {
+    "b": "adwa",
+    "q": "And tafsir that the Arabs know from their language, and tafsir that the scholars know, and tafsir that no one knows but Allah. So this is an explicit statement from Ibn 'Abbas that this which no one knows but Allah is in the sense of tafsir.",
+    "r": "3:7",
+    "q_ar": "وتفسير تعرفه العرب من لغاتها، وتفسير يعلمه العلماء، وتفسير لا يعلمه إلا الله. فهذا تصريح من ابن عباس أن هذا الذي لا يعلمه إلا الله بمعنى التفسير"
+   }
+  ],
+  "flag": "معنى التأويل عند المتأخرين (صرف اللفظ عن ظاهره) من المشهور عند أهل العلم وليس من نص المصادر المقتبسة."
+ },
+ {
+  "id": "mathur-wa-ray",
+  "group": "mafhum",
+  "title": "By transmission and by opinion: what's the difference?",
+  "hook": "There's tafsir transmitted from the early generations, tafsir that works through language and evidence, and there's a blameworthy opinion that twists the text to fit a ready-made idea.",
+  "verses": [
+   {
+    "ref": "17:36",
+    "quote": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ"
+   },
+   {
+    "ref": "43:3",
+    "quote": "إِنَّا جَعَلْنَاهُ قُرْآنًا عَرَبِيًّا"
+   }
+  ],
+  "body": "When you read about the books of tafsir, you'll hear a famous division: tafsir by transmission (*bil-ma'thur*), and tafsir by opinion (*bil-ra'y*). Tafsir by transmission is the kind that relies on what has been passed down: the Qur'an explaining itself, the Sunnah, and the sayings of the Companions and the Successors. And the clearest example of it is al-Tabari: you find him, after he explains the ayah, saying: \"Something like what we have said about this was said by the people of interpretation; mention of those who said that.\" And then he lists what they said with its chains of narration.\n\nAs for opinion, it is *ijtihad* (scholarly reasoning), and the word here needs some detail. Ibn 'Uthaymeen says about tafsir by opinion that among its people there are those who are wrong and those who are right, and he explains that what is forbidden is for a person to turn the Qur'an to his own opinion: to come with a ready-made idea and look for an ayah to carry it.\n\nAnd praiseworthy opinion? The Shaykh says that whoever explained the Qur'an according to what the Shari'ah and the language actually mean has not spoken about the Qur'an from his own opinion. And in another place he says that if you explain it according to the Arabic language, there's no harm, on condition that you have knowledge of the language, and he comments in his spontaneous way: it's not that any layman just comes along and explains the Qur'an. And the Qur'an was revealed {{12:2|as an Arabic Qur'an}}, so the language is a basic door to understanding it, but for those who master it.\n\nAnd underneath all this is a clear Qur'anic rule: {{17:36|And do not pursue that of which you have no knowledge}}. Al-Sa'di explains it: don't follow what you have no knowledge of; rather, make sure of everything you say and do. And the first thing to make sure of is what you say about what Allah meant.\n\nSo the summary: transmission is the foundation, opinion controlled by knowledge and language is accepted and useful, and the opinion that twists the text for a whim or a theory is rejected. And most books of tafsir combine the two in different proportions, and this is what you'll see with your own eyes in the entries on the books that follow.",
+  "src": [
+   {
+    "b": "tabari",
+    "q": "And something like what we have said about this was said by the people of interpretation; mention of those who said that.",
+    "r": "93:3",
+    "q_ar": "وبنحو الذي قلنا في ذلك قال أهل التأويل ذكر من قال ذلك"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "As for tafsir by opinion, among them are those who are wrong and those who are right; but it is not permissible for a person to explain the Qur'an by his opinion, in the sense of turning the Qur'an to his opinion.",
+    "r": "43:15",
+    "q_ar": "وأما التفسير بالرأي فمنهم المخطئ ومنهم المصيب، ولكن لا يجوز للإنسان أن يفسر القرآن برأيه، بمعنى أن يحول القرآن إلى رأيه"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "As for whoever explained the Qur'an according to the realities of the Shari'ah and the language (if there is no Shari'ah meaning), he has not spoken about the Qur'an from his own opinion.",
+    "r": "43:15",
+    "q_ar": "وأما من فسر القرآن بمقتضى الحقائق الشرعية واللغوية -إذا لم تكن حقيقة شرعية- فإنه لم يقل في القرآن برأيه"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So if you explain it according to the Arabic language, there is no harm, but on condition that I have knowledge of the Arabic language; it is not that any layman comes along and explains the Qur'an.",
+    "r": "40:30",
+    "q_ar": "فإذا فسرته بمقتضى اللغة العربية فلا بأس، لكن بشرط أن يكون لي علم باللغة العربية، ما هو أي عامي ييجي يفسر القرآن"
+   },
+   {
+    "b": "saadi",
+    "q": "That is: {{17:36|And do not pursue that of which you have no knowledge}}; rather, make sure of everything you say and do.",
+    "r": "17:36",
+    "q_ar": "أي: ولا تتبع ما ليس لك به علم، بل تثبت في كل ما تقوله وتفعله"
+   }
+  ],
+  "flag": "تقسيم التفسير إلى مأثور ورأي اصطلاح مشهور عند أهل العلم، وشرحه هنا من نصوص المصادر. وتركنا حديث «من قال في القرآن برأيه» لأنه ليس في الصحيحين."
+ },
+ {
+  "id": "ahsan-turuq",
+  "group": "mafhum",
+  "title": "The best ways of tafsir: where do we start?",
+  "hook": "The Qur'an by the Qur'an, then the Sunnah, then the Companions, then the senior Successors, then the language. An order with a reason behind it.",
+  "verses": [
+   {
+    "ref": "6:82",
+    "quote": "الَّذِينَ آمَنُوا وَلَمْ يَلْبِسُوا إِيمَانَهُمْ بِظُلْمٍ"
+   },
+   {
+    "ref": "31:13",
+    "quote": "إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ"
+   },
+   {
+    "ref": "101:4",
+    "quote": "يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": "3287",
+    "q": "That was hard on the Muslims, so they said: \"O Messenger of Allah, which of us does not wrong himself?\" He said: \"It is not that. It is only shirk. Have you not heard what Luqman said to his son while he was instructing him...\"",
+    "k": "Book of the Prophets",
+    "q_ar": "شق ذلك على المسلمين، فقالوا يا رسول الله، أينا لا يظلم نفسه قال ليس ذلك، إنما هو الشرك، ألم تسمعوا ما قال لقمان لابنه وهو يعظه"
+   }
+  ],
+  "body": "Ibn 'Uthaymeen sums up the rule that Ahl al-Sunnah wal-Jama'ah (the people of the Sunnah and the community) followed: the Qur'an is explained by the Qur'an; if not, then by the Sunnah; if not, then by the sayings of the Companions, especially those of them well known for tafsir; then by what the senior Successors said. And he used to go over it with his students in class like a recitation drill: he'd ask them, the Qur'an is explained first by what? And they'd answer: by the Qur'an, then by the Sunnah, then by the sayings of the Companions.\n\nWhy the Qur'an first? The Shaykh says: because the One who spoke it knows it better than anyone else. And among the examples he mentioned is Surah Al-Qari'ah: Allah asked {{101:3|And what can make you know what is the Striking Calamity}} and then answered Himself: {{101:4|It is the Day when people will be like moths, dispersed}}. And the \"moths\" (*al-farash*), in al-Tafsir al-Muyassar, are the ones that fall into the fire. The question and the answer in the same surah.\n\nAfter it, the Sunnah, because the person who knew the words of Allah best was the Messenger of Allah ﷺ. And the famous example in al-Bukhari: when {{6:82|and do not mix their belief with injustice}} was revealed, it was heavy on the Companions and they said: which of us doesn't wrong himself? So the Prophet ﷺ made clear to them that what is meant is shirk (associating partners with Allah), and reminded them of Luqman's words to his son: {{31:13|Indeed, association [with him] is great injustice}}. Look how: the Sunnah explained the ayah, and explained it with another ayah.\n\nAfter that, the sayings of the Companions, because, as Ibn 'Uthaymeen says, they were the people who knew best what Allah and His Messenger meant: they lived in the age of revelation and saw the circumstances and clues that point to the meaning. And among his examples is *al-kalalah*: Abu Bakr (may Allah be pleased with him) explained it as someone who has neither child nor parent. And after them, the senior Successors who took knowledge from the Companions.\n\nAnd then the Arabic language in which the Qur'an was revealed, on condition of knowing it. And the rule that holds the whole subject together: the default is that Allah means by His words their apparent meaning, and we don't turn away from the apparent meaning except with evidence. This order isn't a complication; it's protection for you from saying things about Allah without knowledge.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "And the Qur'an is explained by the Qur'an; if not, then by the Sunnah; if not, then by the sayings of the Companions, especially those of them well known for the knowledge of tafsir; if not, then by what the senior Successors among the people of tafsir said.",
+    "r": "43:15",
+    "q_ar": "والقرآن يفسر بالقرآن، فإن لم يكن فبالسنة، فإن لم يكن فبأقوال الصحابة ولا سيما المشهورون منهم بعلم التفسير، فإن لم يكن فبما قاله كبار التابعين من أهل التفسير"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So the Qur'an is first explained by the Qur'an, because the One who spoke it knows it better than anyone else.",
+    "r": "40:30",
+    "q_ar": "فيفسر القرآن أولا بالقرآن؛ لأن المتكلم به أعلم به من غيره"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "Because the Companions are the people who know best what Allah and His Messenger meant, since they were in the age of revelation and witnessed the circumstances and clues that point to what is meant.",
+    "r": "40:30",
+    "q_ar": "لأن الصحابة أعلم الناس بمراد الله ورسوله، حيث إنهم في عصر التنزيل، وشاهدوا الأحوال والقرائن الدالة على المراد"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So here Abu Bakr explained *al-kalalah* as someone who has neither child nor parent.",
+    "r": "40:30",
+    "q_ar": "فهنا فسر أبو بكر الكلالة بأنه من ليس له ولد ولا والد"
+   },
+   {
+    "b": "muyassar",
+    "q": "Like spread-out moths, which are those that fall into the fire.",
+    "r": "101:4",
+    "q_ar": "كالفراش المنتشر، وهو الذي يتساقط في النار"
+   }
+  ],
+  "flag": "المشهور أن ابن كثير قرر هذه الطرق في مقدمة تفسيره، ومقدمته ليست في نسختنا، فاعتمدنا على نص ابن عثيمين."
+ },
+ {
+  "id": "tafsir-tarjama-tadabbur",
+  "group": "mafhum",
+  "title": "Translation, tafsir and reflection: three things, not one",
+  "hook": "Translation carries the meaning into another language, tafsir explains what is meant with evidence, and reflection (*tadabbur*) is the heart and mind pausing with the ayah.",
+  "verses": [
+   {
+    "ref": "38:29",
+    "quote": "لِيَدَّبَّرُوا آيَاتِهِ وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ"
+   },
+   {
+    "ref": "47:24",
+    "quote": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَا"
+   }
+  ],
+  "body": "Many people mix up three words. The first is translation: carrying the meanings of the Qur'an into another language. Ibn 'Uthaymeen points out its importance in one of his lessons, and says that the Muslims must translate the Shari'ah into the language of those they are addressing, so that the proof is complete.\n\nAnd Ibn 'Ashur explains why translation helps but doesn't replace the original. He says the Qur'an has two effects: the first is the meanings acceptable to people of sound minds, and these are grasped by whoever they reach, even by way of translation, and the Arab and the non-Arab are equal in them. And the second effect is what its composition and eloquence show, that it is beyond the ability of the eloquent; and he says that Arabs feel this directly, and others reach it through reflection and study. So translation brings you the meanings, but the taste of the composition itself lives in the Arabic original.\n\nThe second is tafsir: explaining what Allah meant, with evidence, and this is what we explained in the previous entries. It needs knowledge and tools, and only someone qualified speaks about it.\n\nThe third is reflection (*tadabbur*). Ibn 'Ashur defines it as the thinking and contemplation by which a person reaches knowledge of the intended meanings, and the more the one who reflects reflects, the more meanings are uncovered for him that weren't apparent at first glance. And al-Sa'di says at {{38:29|that they might reflect upon its verses}} that this is the wisdom in sending it down, so that people reflect on its ayahs, draw out its knowledge and contemplate its secrets; and he states that recitation with reflection is better than fast recitation that doesn't achieve this aim.\n\nAnd reflection isn't reserved for scholars. Al-Shinqiti, at {{47:24|Then do they not reflect upon the Qur'an}}, answers the claim of some later scholars of legal theory (*usul*) that reflecting on the Qur'an, understanding it and acting on it is only permitted for *mujtahids* (scholars qualified for independent reasoning), and he states that everyone who doesn't busy himself with reflecting on its ayahs, by going through them, understanding them, grasping their meanings and acting on them, is turning away from them. So you reflect, and you go back to tafsir so that your reflection walks on solid ground.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "And that the Muslims must translate the Shari'ah into the language of those they are addressing, so that the proof is complete.",
+    "r": "5:32",
+    "q_ar": "وأن على المسلمين أن يترجموا الشريعة إلى لغة من يخاطبونهم بها حتى تتم الحجة"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the Qur'an has two effects. One of them is what it contains of meanings acceptable to people of sound minds, and these are the meanings grasped and accepted by whomever they reach, even by way of translation, such that the Arab and the non-Arab are equal in grasping them.",
+    "r": "27:80",
+    "q_ar": "وللقرآن أثران أحدهما ما يشتمل عليه من المعاني المقبولة لدى أهل العقول السليمة وهي المعاني التي يدركها ويسلم لها من تبلغ إليه ولو بطريقة الترجمة بحيث يستوي في إدراكها العربي والعجمي"
+   },
+   {
+    "b": "tanwir",
+    "q": "And *tadabbur* (reflection): the thinking and contemplation by which a person reaches knowledge of the intended meanings.",
+    "r": "38:29",
+    "q_ar": "والتدبر: التفكر والتأمل الذي يبلغ به صاحبه معرفة المراد من المعاني"
+   },
+   {
+    "b": "saadi",
+    "q": "And that recitation that includes reflection is better than fast recitation through which this aim is not achieved.",
+    "r": "38:29",
+    "q_ar": "وأن القراءة المشتملة على التدبر أفضل من سرعة التلاوة التي لا يحصل بها هذا المقصود"
+   },
+   {
+    "b": "adwa",
+    "q": "And it is known that everyone who does not busy himself with reflecting on the ayahs of this mighty Qur'an, that is, going through them and understanding them, grasping their meanings and acting on them, is turning away from them.",
+    "r": "47:24",
+    "q_ar": "ومعلوم أن كل من لم يشتغل بتدبر آيات هذا القرآن العظيم أي تصفحها وتفهمها، وإدراك معانيها والعمل بها، فإنه معرض عنها"
+   }
+  ]
+ },
+ {
+  "id": "tabari",
+  "group": "kutub",
+  "book": "tabari",
+  "died": "d. 310 AH",
+  "kind": "Tafsir by transmission, encyclopedic, with weighing of views",
+  "title": "Al-Tabari: Jami' al-Bayan, the father of tafsir by transmission",
+  "hook": "He lists the sayings of the Companions and Successors with their chains, and then tells you his own view plainly: \"The view most worthy of being right, in my opinion\".",
+  "verses": [
+   {
+    "ref": "108:1",
+    "quote": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ"
+   }
+  ],
+  "body": "Muhammad ibn Jarir al-Tabari lived in the third century and died at the start of the fourth (of the Hijri calendar), and his book *Jami' al-Bayan* is one of the oldest complete tafsirs that have reached us and the widest in transmitting the sayings of the early generations (the Salaf). If you open it, you'll notice that he refers to himself by his *kunyah* (the \"father of\" name), \"Abu Ja'far said,\" and he begins every section with the phrase \"The discussion on the interpretation of His saying, the Exalted,\" and *ta'wil* (interpretation) for him means tafsir.\n\nHis method moves in clear steps. He explains the meaning of the ayah in his own words, as he said about {{93:3|Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]}}: \"and its meaning: your Lord has not left you, O Muhammad, nor hated you.\" After that he says: \"Something like what we have said about this was said by the people of interpretation; mention of those who said that.\" And he lists the narrations with their chains: so-and-so told us, saying, so-and-so told us.\n\nAnd if they disagreed, he presents the disagreement in full. At al-Kawthar he said: \"The people of interpretation disagreed about the meaning of al-Kawthar; some of them said: it is a river in Paradise that Allah gave His Prophet Muhammad ﷺ.\" And after listing all the views, he settled it: \"The view most worthy of being right among these, in my opinion, is the view of whoever said: it is the name of the river that the Messenger of Allah ﷺ was given.\" And this is his great strength: he doesn't leave you confused; he weighs and gives reasons.\n\nAnd he's strong in language. When he explained *na'budu* (\"we worship\"), he said he chose that it means \"we humble ourselves, we submit and we yield,\" because servitude, among all the Arabs, has submission as its root. And when he explained *al-dallin* (\"those who are astray\"), he said that everyone who swerves from the right direction of the path and takes other than the straight way is, to the Arabs, astray (*dall*).\n\nWho is it suited for? For the student of knowledge who wants to know exactly what the early generations said about a particular ayah. For a beginner it will be heavy because of the long chains, so it's best to go back to it for an ayah you want to go deep into, not to read it cover to cover from day one. And the chains he brings include strong ones and others, and studying them is the work of the hadith scholars.",
+  "src": [
+   {
+    "b": "tabari",
+    "q": "And its meaning: your Lord has not left you, O Muhammad, nor hated you.",
+    "r": "93:3",
+    "q_ar": "ومعناه: ما تركك يا محمد ربك وما أبغضك"
+   },
+   {
+    "b": "tabari",
+    "q": "And something like what we have said about this was said by the people of interpretation; mention of those who said that.",
+    "r": "93:3",
+    "q_ar": "وبنحو الذي قلنا في ذلك قال أهل التأويل ذكر من قال ذلك"
+   },
+   {
+    "b": "tabari",
+    "q": "And the people of interpretation disagreed about the meaning of al-Kawthar; some of them said: it is a river in Paradise that Allah gave His Prophet Muhammad.",
+    "r": "108:1",
+    "q_ar": "واختلف أهل التأويل في معنى الكوثر، فقال بعضهم: هو نهر في الجنة أعطاه الله نبيه محمدا"
+   },
+   {
+    "b": "tabari",
+    "q": "And the view most worthy of being right among these, in my opinion, is the view of whoever said: it is the name of the river that the Messenger of Allah was given.",
+    "r": "108:1",
+    "q_ar": "وأولى هذه الأقوال بالصواب عندي، قول من قال: هو اسم النهر الذي أعطيه رسول الله"
+   },
+   {
+    "b": "tabari",
+    "q": "Because servitude, among all the Arabs, has submission as its root.",
+    "r": "1:5",
+    "q_ar": "لأن العبودية، عند جميع العرب أصلها الذلة"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. وكون جامع البيان من أقدم التفاسير الكاملة الواصلة من المشهور وليس من نص الكتاب."
+ },
+ {
+  "id": "ibnkathir",
+  "group": "kutub",
+  "book": "ibnkathir",
+  "died": "d. 774 AH",
+  "kind": "Tafsir by transmission, with care for hadith",
+  "title": "Ibn Kathir: the Qur'an by the Qur'an, then hadith",
+  "hook": "One of the most widespread tafsirs: it links an ayah with its sisters, brings the hadiths and names who narrated them, and warns against the Isra'iliyyat.",
+  "verses": [
+   {
+    "ref": "18:22",
+    "quote": "قُلْ رَبِّي أَعْلَمُ بِعِدَّتِهِمْ"
+   }
+  ],
+  "body": "Isma'il ibn Kathir al-Dimashqi was one of the scholars of the eighth century, and his tafsir is one of the most read tafsirs among people. His first strength is that he explains the Qur'an by the Qur'an. At {{1:5|It is You we worship and You we ask for help}} he said: \"And this meaning is in more than one ayah of the Qur'an, as He, the Exalted, said: {{11:123|so worship Him and rely upon Him}}.\" And at the argument of Abraham (Ibrahim) (peace be upon him) with his people he said: \"And this argument is like the argument that the Prophet of Allah Hud (peace be upon him) made against his people, 'Ad.\"\n\nHis second strength is hadith. Ibn Kathir was a hadith scholar, so you find him bringing the hadith and naming who recorded it. At Surah Ad-Duha he said: \"Al-Bukhari, Muslim, al-Tirmidhi, al-Nasa'i, Ibn Abi Hatim and Ibn Jarir narrated it through several routes from al-Aswad ibn Qays from Jundub.\" And sometimes he points out something strange in a narration, as in his saying about a report: \"and in some of it there is something objectionable.\"\n\nHis third strength is his position on the Isra'iliyyat, which are reports transmitted from the People of the Scripture. At the descent of Adam (peace be upon him) he said that the commentators mentioned the places where each of them descended, and that the sum of these reports goes back to the Isra'iliyyat, and Allah knows best how sound they are; and if there were any benefit for the accountable in their religion or their worldly life in pinning down these spots, Allah would have mentioned it in His Book. Balanced words that teach you where to stop.\n\nAnd he cares about the soundness of what is transmitted from the Companions, as in his saying about the number of the People of the Cave: \"These are sound chains to Ibn 'Abbas that they were seven.\"\n\nWho is it suited for? It could be your next step after the short tafsirs and al-Sa'di. Its style is clear, and you'll come away from it with a big harvest of hadiths and sayings of the early generations, and if you find it long, there are printed abridgements of it.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "And this meaning is in more than one ayah of the Qur'an, as He, the Exalted, said: {{11:123|so worship Him and rely upon Him}}",
+    "r": "1:5",
+    "q_ar": "وهذا المعنى في غير آية من القرآن، كما قال تعالى: فاعبده وتوكل عليه"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And this argument is like the argument that the Prophet of Allah Hud (peace be upon him) made against his people, 'Ad, in what He related about them in His Book.",
+    "r": "6:80",
+    "q_ar": "وهذه الحجة نظير ما احتج به نبي الله هود، عليه السلام، على قومه عاد، فيما قص عنهم في كتابه"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Al-Bukhari, Muslim, al-Tirmidhi, al-Nasa'i, Ibn Abi Hatim and Ibn Jarir narrated it through several routes from al-Aswad ibn Qays from Jundub.",
+    "r": "93:3",
+    "q_ar": "رواه البخاري ومسلم والترمذي والنسائي وابن أبي حاتم وابن جرير من طرق عن الأسود بن قيس عن جندب"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And the commentators have mentioned the places where each of them descended, and the sum of those reports goes back to the Isra'iliyyat, and Allah knows best how sound they are. And if there were in pinning down those spots a benefit returning to the accountable in the matter of their religion or their worldly life, Allah, the Exalted, would have mentioned it in His Book.",
+    "r": "7:24",
+    "q_ar": "وقد ذكر المفسرون الأماكن التي هبط فيها كل منهم، ويرجع حاصل تلك الأخبار إلى الإسرائيليات، والله أعلم بصحتها. ولو كان في تعيين تلك البقاع فائدة تعود على المكلفين في أمر دينهم، أو دنياهم، لذكرها الله تعالى في كتابه"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "So these are sound chains to Ibn 'Abbas: that they were seven.",
+    "r": "18:22",
+    "q_ar": "فهذه أسانيد صحيحة إلى ابن عباس: أنهم كانوا سبعة"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. ووجود مختصرات مطبوعة لتفسيره من المشهور، لم نتحقق منه في المصادر."
+ },
+ {
+  "id": "baghawi",
+  "group": "kutub",
+  "book": "baghawi",
+  "died": "d. 516 AH",
+  "kind": "Tafsir by transmission, medium-sized",
+  "title": "Al-Baghawi: Ma'alim al-Tanzil, the sayings of the early generations in brief",
+  "hook": "A medium-sized tafsir that lines up the sayings of the early generations, by name, in two lines, and explains in accessible words.",
+  "verses": [
+   {
+    "ref": "25:32",
+    "quote": "وَرَتَّلْنَاهُ تَرْتِيلًا"
+   }
+  ],
+  "body": "Al-Husayn ibn Mas'ud al-Baghawi was one of the scholars of the late fifth and early sixth centuries, and his book is called *Ma'alim al-Tanzil*. His style: he takes a word from the ayah and explains it, and then lines up the sayings of the early generations by name, briefly, without long chains. See how he explained {{25:32|And We have spaced it distinctly}} (*wa rattalnahu tartila*): \"Ibn 'Abbas said: We made it clear. And *tartil* is making clear with unhurried care and steadiness. Al-Suddi said: We set it out in detail. Mujahid said: part of it following on part. And al-Nakha'i, al-Hasan and Qatadah said: We sent it down in parts, ayah after ayah.\" Five views in two lines.\n\nAnd he explains in accessible words that walk along with the ayah. At {{25:33|And they do not come to you with an argument}} he said: \"O Muhammad, meaning these polytheists, with an argument they put forward to invalidate your cause.\" And in the same place he explained the root of the word *tafsir*: *taf'il*, from *al-fasr*, which is uncovering what had been covered.\n\nAnd sometimes he narrates the hadith with his own chain, so you find him saying: \"'Abd al-Wahid al-Malihi informed us, Ahmad ibn 'Abdullah al-Nu'aymi informed us,\" to the end of the chain. And this gives his book value among the hadith scholars, because he connects the narration through his own chain.\n\nWhat's the difference between him and al-Tabari? Al-Tabari lists the chains, discusses and weighs views at length, while al-Baghawi gives you the summary of the views with the names of those who held them. And the difference between him and Ibn Kathir is that Ibn Kathir goes wide on hadiths and judging them, and al-Baghawi is shorter.\n\nWho is it suited for? For someone who has finished a short tafsir and wants to know the sayings of the early generations without drowning in the chains. And many scholars praise the soundness of his belief and the quality of his choices.",
+  "src": [
+   {
+    "b": "baghawi",
+    "q": "Ibn 'Abbas said: We made it clear. And *tartil*: making clear with unhurried care and steadiness. Al-Suddi said: We set it out in detail. Mujahid said: part of it following on part. And al-Nakha'i, al-Hasan and Qatadah said: We sent it down in parts, ayah after ayah.",
+    "r": "25:32",
+    "q_ar": "قال ابن عباس: بيناه بيانا، والترتيل: التبيين في ترسل وتثبت. وقال السدي: فصلناه تفصيلا. وقال مجاهد: بعضه في إثر بعض. وقال النخعي والحسن وقتادة: فرقناه تفريقا، آية بعد آية."
+   },
+   {
+    "b": "baghawi",
+    "q": "{{25:33|And they do not come to you}}, O Muhammad, meaning these polytheists, with an argument they put forward to invalidate your cause.",
+    "r": "25:33",
+    "q_ar": "ولا يأتونك يا محمد يعني: هؤلاء المشركين، بمثل يضربونه في إبطال أمرك"
+   },
+   {
+    "b": "baghawi",
+    "q": "[It is on the pattern] *taf'il*, from *al-fasr*, which is uncovering what had been covered.",
+    "r": "25:33",
+    "q_ar": "تفعيل، من الفسر، وهو كشف ما قد غطي"
+   },
+   {
+    "b": "baghawi",
+    "q": "'Abd al-Wahid al-Malihi informed us, Ahmad ibn 'Abdullah al-Nu'aymi informed us, Muhammad ibn Yusuf informed us, Muhammad told us...",
+    "r": "93:3",
+    "q_ar": "أخبرنا عبد الواحد المليحي، أخبرنا أحمد بن عبد الله النعيمي، أخبرنا محمد بن يوسف، حدثنا محمد"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. وثناء أهل العلم على سلامة معتقده من المشهور وليس من نص الكتاب."
+ },
+ {
+  "id": "qurtubi",
+  "group": "kutub",
+  "book": "qurtubi",
+  "died": "d. 671 AH",
+  "kind": "Fiqh tafsir, rulings and issues",
+  "title": "Al-Qurtubi: al-Jami' li-Ahkam al-Qur'an, numbered issues",
+  "hook": "He divides the ayah into issues: the first, the second, the third, and goes wide in fiqh, language and the views of the schools of law.",
+  "verses": [
+   {
+    "ref": "2:183",
+    "quote": "كُتِبَ عَلَيْكُمُ الصِّيَامُ"
+   }
+  ],
+  "body": "Abu 'Abdullah al-Qurtubi was an Andalusian scholar of the seventh century, and his book's title says what it is: *al-Jami' li-Ahkam al-Qur'an* (The Compendium of the Rulings of the Qur'an). As soon as you open it at an ayah of rulings, you'll notice his distinctive method: he writes \"There are six issues in it\" and numbers them. At the ayah of fasting he wrote: \"There are six issues in it. The first: His saying, the Exalted, {{2:183|O you who have believed, decreed upon you is fasting}}.\" And at the ayah right after it he wrote: \"There are sixteen issues in it.\"\n\nAnd the issues revolve around language and fiqh (Islamic jurisprudence). In the first of the issues of fasting he explained the linguistic meaning: \"And its meaning in the language is holding back, and not moving from one state to another; and silence is called *sawm* because it is holding back from speech.\" And in the issue of the sick person he said: \"The sick person has two conditions; one of them is that he cannot bear fasting at all.\" And you find him reporting the views of the scholars and discussing them, and coming in with his own view with the word \"I say,\" as in his saying: \"I say: and al-Bukhari has a chapter heading on this.\"\n\nAnd he takes care to define terms, like his definition of tafsir: explaining the wording, as in {{2:2|about which there is no doubt}}, that is, no doubt; and its root is from *al-fasr*, which is making clear.\n\nWho is it suited for? For anyone who wants to know the fiqh rulings derived from the ayahs and the scholars' views on them. It's big, so use it as a reference: if you pass an ayah with a ruling and want its details, go to al-Qurtubi. And he mentions the disagreement between the schools of law a lot, so read it understanding that legitimate fiqh disagreement is something natural, and that you take the fatwa on a question from those qualified to give it.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "There are six issues in it. The first: His saying, the Exalted, {{2:183|O you who have believed, decreed upon you is fasting}}",
+    "r": "2:183",
+    "q_ar": "فيه ست مسائل: الأولى- قوله تعالى: يا أيها الذين آمنوا كتب عليكم الصيام"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And its meaning in the language: holding back, and not moving from one state to another. And silence is called *sawm*, because it is holding back from speech.",
+    "r": "2:183",
+    "q_ar": "ومعناه في اللغة: الإمساك، وترك التنقل من حال إلى حال. ويقال للصمت صوم، لأنه. إمساك عن الكلام"
+   },
+   {
+    "b": "qurtubi",
+    "q": "There are sixteen issues in it. The first: His saying, the Exalted, \"ill\": the sick person has two conditions; one of them is that he cannot bear fasting at all.",
+    "r": "2:184",
+    "q_ar": "فيه ست عشرة مسألة: الأولى- قوله تعالى: مريضا للمريض حالتان: إحداهما ألا يطيق الصوم بحال"
+   },
+   {
+    "b": "qurtubi",
+    "q": "So tafsir is explaining the wording, as in His saying {{2:2|about which there is no doubt}}, that is, no doubt. And its root is from *al-fasr*, which is making clear.",
+    "r": "3:7",
+    "q_ar": "فالتفسير بيان اللفظ، كقوله لا ريب فيه أي لا شك. وأصله من الفسر وهو البيان"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. وكونه أندلسيا من المشهور."
+ },
+ {
+  "id": "saadi",
+  "group": "kutub",
+  "book": "saadi",
+  "died": "d. 1376 AH",
+  "kind": "Easy tafsir, meanings and benefits",
+  "title": "Al-Sa'di: Taysir al-Karim al-Rahman, easy wording and benefits",
+  "hook": "Clear wording that walks along with the ayah, and then he draws out benefits and principles that help you in your life.",
+  "verses": [
+   {
+    "ref": "18:82",
+    "quote": "وَمَا فَعَلْتُهُ عَنْ أَمْرِي"
+   }
+  ],
+  "body": "'Abd al-Rahman ibn Nasir al-Sa'di was a scholar from al-Qasim (in Najd) in the fourteenth century, and his tafsir is called *Taysir al-Karim al-Rahman fi Tafsir Kalam al-Mannan*, and the title sums up his method: *taysir*, making things easy. He doesn't occupy you with chains of narration or long grammatical analysis; he explains the meaning in smooth words, as if he were chatting with you.\n\nSee how he explains {{17:36|And do not pursue that of which you have no knowledge}}: \"that is: don't follow what you have no knowledge of; rather, make sure of everything you say and do.\" One line that gets the meaning across and puts it into your daily life.\n\nAnd the most distinctive thing about him is the benefits. After the long stories he stops and draws them out. At the story of Moses (Musa) (peace be upon him) with al-Khidr he said: \"And in this wondrous, majestic story there are a great many benefits, rulings and principles, some of which we will point out; among them: the virtue of knowledge, and travelling in search of it.\" And then he lists many benefits, each in a line or two.\n\nAnd he draws out lessons for life even from ayahs you wouldn't expect. At {{25:33|and the best explanation}} he said: \"And in this ayah there is evidence that whoever speaks about knowledge, whether a narrator of hadith, a teacher or a preacher, should follow the example of his Lord in how He handled the situation of His Messenger.\" And at {{38:29|that they might reflect upon its verses}} he stated that recitation with reflection is better than fast recitation.\n\nWho is it suited for? For the beginner first of all, and for someone who wants a tafsir he can finish and come away from with practical benefit. It works well to read alongside your daily portion of the Qur'an (*wird*), page by page.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "That is: {{17:36|And do not pursue that of which you have no knowledge}}; rather, make sure of everything you say and do.",
+    "r": "17:36",
+    "q_ar": "أي: ولا تتبع ما ليس لك به علم، بل تثبت في كل ما تقوله وتفعله"
+   },
+   {
+    "b": "saadi",
+    "q": "And in this wondrous, majestic story there are a great many benefits, rulings and principles, some of which we will point out with the help of Allah; among them: the virtue of knowledge, and travelling in search of it.",
+    "r": "18:82",
+    "q_ar": "وفي هذه القصة العجيبة الجليلة من الفوائد والأحكام والقواعد شيء كثير، ننبه على بعضه بعون الله: فمنها: فضيلة العلم، والرحلة في طلبه"
+   },
+   {
+    "b": "saadi",
+    "q": "And in this ayah there is evidence that whoever speaks about knowledge, whether a narrator of hadith, a teacher or a preacher, should follow the example of his Lord in how He handled the situation of His Messenger.",
+    "r": "25:33",
+    "q_ar": "وفي هذه الآية دليل على أنه ينبغي للمتكلم في العلم من محدث ومعلم، وواعظ أن يقتدي بربه في تدبيره حال رسوله"
+   },
+   {
+    "b": "saadi",
+    "q": "And that recitation that includes reflection is better than fast recitation through which this aim is not achieved.",
+    "r": "38:29",
+    "q_ar": "وأن القراءة المشتملة على التدبر أفضل من سرعة التلاوة التي لا يحصل بها هذا المقصود"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. ونسبته إلى القصيم واسم الكتاب الكامل من المشهور."
+ },
+ {
+  "id": "muyassar-mukhtasar",
+  "group": "kutub",
+  "book": "muyassar",
+  "kind": "Short tafsir, overall meaning",
+  "title": "Al-Muyassar and al-Mukhtasar: the meaning in a line under every ayah",
+  "hook": "Two short modern tafsirs that give you the overall meaning of the ayah quickly and in easy words.",
+  "verses": [
+   {
+    "ref": "1:7",
+    "quote": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ"
+   }
+  ],
+  "body": "*Al-Tafsir al-Muyassar* and *al-Mukhtasar fi al-Tafsir* are two modern tafsirs, each prepared by a group of specialists, and their idea is the same: to give you the meaning of the ayah in the shortest possible wording. No listing of disagreements, no chains, no grammatical analysis, just the summary.\n\nSee al-Muyassar at {{1:5|It is You we worship and You we ask for help}}: \"We single You out alone for worship, and we seek help from You alone in all our affairs, for the whole matter is in Your hand; no one owns even an atom's weight of it.\" In two lines you got the meaning, and understood the secret of putting *iyyaka* (\"You\") first.\n\nAnd al-Mukhtasar at {{1:7|The path of those upon whom You have bestowed favor}} said: \"The path of those whom You have favoured among Your servants by guiding them, like the prophets, {{4:69|the steadfast affirmers of truth, the martyrs and the righteous. And excellent are those as companions}}.\" Notice that it explained the Qur'an by the Qur'an without telling you, because these four categories are in the same wording in the ayah of Surah An-Nisa'.\n\nAnd sometimes al-Muyassar adds a sentence with a benefit, like its saying at the end of Al-Fatihah: \"And in this supplication there is healing for the heart of the Muslim from the disease of denial, ignorance and misguidance,\" and it points out that *Amin* is not an ayah of Surah Al-Fatihah, by agreement of the scholars. And at the ayah of the unspecific verses, it described {{3:7|those in whose hearts is deviation}} as the people with sick, deviating hearts.\n\nWho is it suited for? For every beginner, and for someone who wants to understand the meaning of his daily portion quickly. It's the door you enter through, and then you go wider. But remember that it's an overall summary, so if something puzzles you, go back to a wider tafsir.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "We single You out alone for worship, and we seek help from You alone in all our affairs, for the whole matter is in Your hand; no one owns even an atom's weight of it.",
+    "r": "1:5",
+    "q_ar": "إنا نخصك وحدك بالعبادة، ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة"
+   },
+   {
+    "b": "mukhtasar",
+    "q": "The path of those whom You have favoured among Your servants by guiding them; like the prophets, {{4:69|the steadfast affirmers of truth, the martyrs and the righteous. And excellent are those as companions}}",
+    "r": "1:7",
+    "q_ar": "طريق الذين أنعمت عليهم من عبادك بهدايتهم؛ كالنبيين والصديقين والشهداء والصالحين وحسن أولئك رفيقا"
+   },
+   {
+    "b": "muyassar",
+    "q": "And in this supplication there is healing for the heart of the Muslim from the disease of denial, ignorance and misguidance.",
+    "r": "1:7",
+    "q_ar": "وفي هذا الدعاء شفاء لقلب المسلم من مرض الجحود والجهل والضلال"
+   },
+   {
+    "b": "muyassar",
+    "q": "And its meaning is: O Allah, answer; and it is not an ayah of Surah Al-Fatihah, by agreement of the scholars.",
+    "r": "1:7",
+    "q_ar": "ومعناها: اللهم استجب، وليست آية من سورة الفاتحة باتفاق العلماء"
+   },
+   {
+    "b": "muyassar",
+    "q": "So the people with sick, deviating hearts, because of their bad intent, follow these unspecific ayahs alone.",
+    "r": "3:7",
+    "q_ar": "فأصحاب القلوب المريضة الزائغة، لسوء قصدهم يتبعون هذه الآيات المتشابهات وحدها"
+   }
+  ],
+  "flag": "كون الكتابين من إعداد مجموعة من المتخصصين من المشهور وليس من نصهما، ولم نضع سنة وفاة لأنهما ليسا لمؤلف فرد."
+ },
+ {
+  "id": "tanwir",
+  "group": "kutub",
+  "book": "tanwir",
+  "died": "d. 1393 AH",
+  "kind": "Rhetorical and linguistic tafsir, with care for the higher aims",
+  "title": "Ibn 'Ashur: al-Tahrir wal-Tanwir, eloquence and higher aims",
+  "hook": "He stops at how the ayah is worded: why it came in this order, and what the wisdom of the ruling and the purpose of the story are.",
+  "verses": [
+   {
+    "ref": "1:5",
+    "quote": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+   }
+  ],
+  "body": "Muhammad al-Tahir Ibn 'Ashur was a Tunisian scholar of the fourteenth century, and his book *al-Tahrir wal-Tanwir* is one of the widest of the modern tafsirs. The first thing that strikes you about it is that he explains why the ayah came in this particular wording. At {{1:5|It is You we worship and You we ask for help}} he said: \"When the one praising has completed the praise of his Lord, he begins turning to Him by showing sincerity to Him, moving from declaring the right of the Lord to showing regard for what His right, the Exalted, over His servant requires, namely singling Him out for worship and for seeking help.\"\n\nThe second side is the higher aims (*maqasid*), meaning the wisdom behind the legislation. At the ayah of fasting he said that fasting is one of the acts of worship aimed at purifying the soul and training it, and in that is the well-being of individuals, one by one, since from them society is formed. So he connects worship with the individual and with society.\n\nAnd even in the stories he draws out a purpose for you. At the disagreement over the number of the People of the Cave, he said that the Qur'an left their number unspecified for people for a wisdom, which is that the community should become accustomed to leaving off busying itself with what brings no benefit to the religion or to people. And he examines the wording closely, saying: \"And there is no hint in ending at the number eight that it is the actual number.\"\n\nAnd he has an analysis of the meaning of reflection itself, saying it is the thinking and contemplation by which a person reaches knowledge of the intended meanings. And his book is built on long introductions in which he explained his principles, and he refers back to them in the course of the tafsir.\n\nWho is it suited for? For someone who has a foundation in Arabic and wants to taste the eloquence and higher aims of the Qur'an. His language is elevated and hard for a beginner, so leave it for an advanced stage. And he has his own scholarly conclusions in which other scholars disagree with him, like any commentator.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "When the one praising has completed the praise of his Lord, he begins turning to Him by showing sincerity to Him, moving from declaring the right of the Lord to showing regard for what His right, the Exalted, over His servant requires, namely singling Him out for worship and for seeking help.",
+    "r": "1:5",
+    "q_ar": "إذا أتم الحامد حمد ربه يأخذ في التوجه إليه بإظهار الإخلاص له انتقالا من الإفصاح عن حق الرب إلى إظهار مراعاة ما يقتضيه حقه تعالى على عبده من إفراده بالعبادة والاستعانة"
+   },
+   {
+    "b": "tanwir",
+    "q": "And it is one of the acts of worship aimed at purifying the soul and training it, and in that is the well-being of individuals, one by one, since from them society is formed.",
+    "r": "2:183",
+    "q_ar": "وهو من العبادات الرامية إلى تزكية النفس ورياضتها، وفي ذلك صلاح حال الأفراد فردا فردا؛ إذ منها يتكون المجتمع"
+   },
+   {
+    "b": "tanwir",
+    "q": "That the community should become accustomed to leaving off busying itself with what brings no benefit to the religion or to people.",
+    "r": "18:22",
+    "q_ar": "أن تتعود الأمة بترك الاشتغال فيما ليست منه فائدة للدين أو للناس"
+   },
+   {
+    "b": "tanwir",
+    "q": "And there is no hint in ending at the number eight that it is the actual number.",
+    "r": "18:22",
+    "q_ar": "وليس في الانتهاء إلى عدد الثمانية إيماء إلى أنه العدة في نفس الأمر"
+   },
+   {
+    "b": "tanwir",
+    "q": "And *tadabbur* (reflection): the thinking and contemplation by which a person reaches knowledge of the intended meanings.",
+    "r": "38:29",
+    "q_ar": "والتدبر: التفكر والتأمل الذي يبلغ به صاحبه معرفة المراد من المعاني"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. وكونه تونسيا من المشهور. وإحالته على مقدماته ثابتة في نصه (مثل قوله: بينته في المقدمة العاشرة) عند آل عمران ٧."
+ },
+ {
+  "id": "adwa",
+  "group": "kutub",
+  "book": "adwa",
+  "died": "d. 1393 AH",
+  "kind": "Explaining the Qur'an by the Qur'an, with issues of legal theory and fiqh",
+  "title": "Al-Shinqiti: Adwa' al-Bayan, the Qur'an explains itself",
+  "hook": "His book is built on one idea: an ayah that explains an ayah, along with issues of fiqh and legal theory.",
+  "verses": [
+   {
+    "ref": "1:7",
+    "quote": "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ"
+   }
+  ],
+  "body": "Muhammad al-Amin al-Shinqiti was a scholar from the land of Shinqit (Mauritania) in the fourteenth century, and his book is *Adwa' al-Bayan fi Idah al-Qur'an bil-Qur'an* (Lights of Clarity in Explaining the Qur'an by the Qur'an). The title is the method: he looks for an ayah that explains an ayah. And his repeated phrase, which you'll see everywhere: \"He did not make clear here such-and-such, and He made it clear in another place.\" At {{1:7|The path of those upon whom You have bestowed favor}} he said: \"He did not make clear here who these are upon whom He has bestowed favour, and He made that clear in another place,\" and he brings the ayah of Surah An-Nisa'.\n\nAnd he has kinds of clarification that he explained in the introduction to his book, and he refers back to them. At the ayah of the precise and unspecific verses he said: \"We have stated in the introduction to this book that among the kinds of clarification is that one of the two possible meanings being the predominant one in the Qur'an shows that this predominant meaning is what is intended.\" A useful rule for you: if a word can carry two meanings, see which is predominant in the Qur'an's use of it.\n\nAnd even disagreement he takes back to the Qur'an. At the \"limited number of days\" in fasting he said: \"And some scholars said it is Ramadan, and on this view He, the Exalted, has made them clear by His saying {{2:185|The month of Ramadhan}}.\"\n\nAnd the second side is the issues. You find him writing \"Issues connected with this ayah\" and going wide in fiqh and legal theory (*usul*), as in his answer, at {{47:24|Then do they not reflect upon the Qur'an}}, to those who restricted reflection to the *mujtahids*.\n\nWho is it suited for? For an intermediate student of knowledge and above, especially one who loves connecting ayahs with each other and with legal theory. And it is well known that the author died before completing it, and one of his students completed it.",
+  "src": [
+   {
+    "b": "adwa",
+    "q": "He did not make clear here who these are upon whom He has bestowed favour. And He made that clear in another place by His saying:",
+    "r": "1:7",
+    "q_ar": "لم يبين هنا من هؤلاء الذين أنعم عليهم. وبين ذلك في موضع آخر بقوله"
+   },
+   {
+    "b": "adwa",
+    "q": "And we have stated in the introduction to this book that among the kinds of clarification we mentioned is that one of the two possible meanings being the predominant one in the Qur'an shows that this predominant meaning is what is intended.",
+    "r": "3:7",
+    "q_ar": "وقد قدمنا في مقدمة هذا الكتاب أن من أنواع البيان التي ذكرنا أن كون أحد الاحتمالين هو الغالب في القرآن. يبين أن ذلك الاحتمال الغالب هو المراد"
+   },
+   {
+    "b": "adwa",
+    "q": "And some scholars said it is Ramadan, and on this view He, the Exalted, has made them clear by His saying {{2:185|The month of Ramadhan}}",
+    "r": "2:184",
+    "q_ar": "وقال بعض العلماء هي رمضان، وعلى هذا القول فقد بينها تعالى بقوله شهر رمضان"
+   },
+   {
+    "b": "adwa",
+    "q": "Issues connected with this noble ayah. The first issue: know that the saying of some later scholars of legal theory that reflecting on this mighty Qur'an, understanding it and acting on it is not permitted except for the *mujtahids* specifically...",
+    "r": "47:24",
+    "q_ar": "مسائل تتعلق بهذه الآية الكريمة المسألة الأولى: اعلم أن قول بعض متأخري الأصوليين: إن تدبر هذا القرآن العظيم، وتفهمه والعمل به لا يجوز إلا للمجتهدين خاصة"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. وإكمال تلميذه للكتاب بعد وفاته من المشهور وليس من نص الكتاب."
+ },
+ {
+  "id": "bahr",
+  "group": "kutub",
+  "book": "bahr",
+  "died": "d. 745 AH",
+  "kind": "Grammatical and linguistic tafsir, with the readings",
+  "title": "Abu Hayyan: al-Bahr al-Muhit, grammar and the readings",
+  "hook": "If you want to know the grammatical analysis of an ayah, its readings and the meanings of its particles, this is its ocean.",
+  "verses": [
+   {
+    "ref": "2:275",
+    "quote": "وَمَنْ عَادَ فَأُولَٰئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ"
+   }
+  ],
+  "body": "Abu Hayyan al-Andalusi was a leading grammarian of the eighth century, and his book *al-Bahr al-Muhit* (The Encompassing Ocean) lives up to its name in language and grammatical analysis. He stops at a single letter. As soon as he began with the Basmalah, he said: \"The *ba'* of *jarr* (the preposition 'by/with') comes with several meanings: attachment, seeking help, oath, cause, state, place or time, and transfer.\" Seven meanings for a single letter.\n\nAnd at *iyyaka* he entered into the grammarians' disagreement over this word, and stated that it is a detached object pronoun, not a noun in its own right put in a construct, contrary to those who claimed that. This kind of discussion is the heart of the book.\n\nAnd the readings (*qira'at*, the different authentic ways of reciting) are strongly present. At {{25:25|the heaven will split open with [emerging] clouds}} he said: \"Al-Haramiyyan and Ibn 'Amir read *tashshaqqaqu*, merging the *ta'* into the *shin*,\" and *al-Haramiyyan* (\"the two of the two Sanctuaries\") in the language of the reciters are Nafi', the reciter of Madinah, and Ibn Kathir, the reciter of Makkah. And in this way he mentions who read each way and how it is explained.\n\nAnd he quotes al-Zamakhshari a lot and follows up on him. At the ayah of usury (*riba*) he quoted his words and commented: \"And this runs along his Mu'tazili doctrine that the grave sinner remains in the Fire forever and never comes out of it.\" And he stated his own view: if it is about the disbelievers, the eternity is eternity forever; or if it is about a disobedient Muslim, his eternity is a long stay, not forever. So the book is also useful for someone reading al-Kashshaf, because it points out the places of Mu'tazili belief in it.\n\nWho is it suited for? For the student of knowledge who has gone a good way in grammar. For a beginner it will be hard, but if you have a question about the grammatical analysis of an ayah or a reading in it, it's one of the widest references.",
+  "src": [
+   {
+    "b": "bahr",
+    "q": "The *ba'* of *jarr* comes with several meanings: attachment, seeking help, oath, cause, state, place or time, and transfer.",
+    "r": "1:1",
+    "q_ar": "باء الجر تأتي لمعان: للإلصاق، والاستعانة، والقسم، والسبب، والحال، والظرفية، والنقل"
+   },
+   {
+    "b": "bahr",
+    "q": "So it is a detached object pronoun, not a noun in its own right put in a construct, contrary to those who claim so.",
+    "r": "1:5",
+    "q_ar": "فيكون ضمير نصب منفصلا لا اسما ظاهرا أضيف، خلافا لزاعمه"
+   },
+   {
+    "b": "bahr",
+    "q": "Al-Haramiyyan and Ibn 'Amir read (*tashshaqqaqu*), merging the *ta'* of *tatashaqqaqu* into the *shin* here.",
+    "r": "25:25",
+    "q_ar": "قرأ الحرميان وابن عامر (تشقق) بإدغام التاء من تتشقق في الشين هنا"
+   },
+   {
+    "b": "bahr",
+    "q": "\"...a clear proof of the eternity of grave sinners,\" end of quote. And this runs along his Mu'tazili doctrine that the grave sinner remains in the Fire forever and never comes out of it.",
+    "r": "2:275",
+    "q_ar": "دليل بين على تخليد الفساق، انتهى، وهو جار على مذهبه الاعتزالي في: أن الفاسق يخلد في النار أبدا ولا يخرج منها"
+   },
+   {
+    "b": "bahr",
+    "q": "So if it is about the disbelievers, the eternity is eternity forever; or if it is about a disobedient Muslim, then his eternity is a long stay, not forever.",
+    "r": "2:275",
+    "q_ar": "فإن كانت في الكفار فالخلود خلود تأبيد، أو في مسلم عاص فخلوده دوام مكثه لا التأبيد"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. وكونه أندلسيا إماما في النحو من المشهور."
+ },
+ {
+  "id": "kashshaf",
+  "group": "kutub",
+  "book": "kashshaf",
+  "died": "d. 538 AH",
+  "kind": "Rhetorical tafsir; its author followed the Mu'tazili school",
+  "title": "Al-Zamakhshari: al-Kashshaf, high eloquence with a caution on belief",
+  "hook": "One of the most famous books on the eloquence of the Qur'an, but its author was a Mu'tazili, so the scholars benefited from it and stayed alert.",
+  "verses": [
+   {
+    "ref": "1:5",
+    "quote": "وَإِيَّاكَ نَسْتَعِينُ"
+   }
+  ],
+  "body": "Mahmud ibn 'Umar al-Zamakhshari was a scholar of language from the sixth century, and his book *al-Kashshaf* is famous for a particular method: he imagines a question and answers it, so you find \"If you say... I say\" on most of its pages. At {{1:5|It is You we worship and You we ask for help}} he said: \"If you say: why was seeking help paired with worship? I say: to combine what the servants draw near to their Lord with, and what they ask for and need from Him.\" And why did He put worship first? \"Because putting the means before asking for the need is so that they become deserving of an answer to it.\"\n\nAnd he's strong on *iltifat* (the sudden shift of person in speech) and the secrets of expression. About the shift in Al-Fatihah from speaking about Allah to addressing Him, he said: \"Because when speech is moved from one style to another, that is better for refreshing the listener's energy and waking his attention to it.\" That's why many who came after him took from him, and you'll find a phrase very close to this in Abu al-Su'ud on the same ayah.\n\nAnd the caution on belief: al-Zamakhshari followed the Mu'tazili school (a theological school that departed from Ahl al-Sunnah on several points), and this shows in places in his book. Abu Hayyan, for example, when he quoted his words at the ayah of usury, said that it runs along his Mu'tazili doctrine that the grave sinner remains in the Fire forever, and at another ayah he said about his words: \"And these are good words, except that they did not leave the terminology of the Mu'tazilah.\" And among the most prominent points of disagreement with them is the area of Allah's attributes and the seeing of Allah (in the Hereafter), and Ahl al-Sunnah affirm what Allah has affirmed for Himself.\n\nAnd the printed edition has marginal notes by scholars who followed up on him and pointed out these places, so if you read it, read the notes with it.\n\nWho is it suited for? For a student of knowledge who is first well grounded in belief (*'aqidah*), and wants to benefit from the eloquence. As for the beginner, it's safer for him to take these benefits from books that quoted them with the necessary cautions, until he grows stronger. And the great scholars read it and benefited from its eloquence, and they knew where to stop, and the disagreement didn't stop them from being fair in their judgment of it.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "If you say: why was seeking help paired with worship? I say: to combine what the servants draw near to their Lord with, and what they ask for and need from Him.",
+    "r": "1:5",
+    "q_ar": "فإن قلت: لم قرنت الاستعانة بالعبادة؟ قلت: ليجمع بين ما يتقرب به العباد إلى ربهم وبين ما يطلبونه ويحتاجون إليه من جهته"
+   },
+   {
+    "b": "kashshaf",
+    "q": "Because putting the means before asking for the need is so that they become deserving of an answer to it.",
+    "r": "1:5",
+    "q_ar": "لأن تقديم الوسيلة قبل طلب الحاجة ليستوجبوا الإجابة إليها"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And because when speech is moved from one style to another, that is better for refreshing the listener's energy and waking his attention to it.",
+    "r": "1:5",
+    "q_ar": "ولأن الكلام إذا نقل من أسلوب إلى أسلوب، كان ذلك أحسن تطرية لنشاط السامع، وإيقاظا للإصغاء إليه"
+   },
+   {
+    "b": "bahr",
+    "q": "And this runs along his Mu'tazili doctrine that the grave sinner remains in the Fire forever and never comes out of it.",
+    "r": "2:275",
+    "q_ar": "وهو جار على مذهبه الاعتزالي في: أن الفاسق يخلد في النار أبدا ولا يخرج منها"
+   },
+   {
+    "b": "bahr",
+    "q": "And these are good words, except that they did not leave the terminology of the Mu'tazilah, in his saying: \"and His justice requires forgiveness\".",
+    "r": "3:135",
+    "q_ar": "وهو كلام حسن، غير أنه لم يخرج عن ألفاظ المعتزلة في قوله: وإن عدله يوجب المغفرة"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. والتنبيه على الاعتزال موثق بنص أبي حيان، والحواشي في نسختنا بأسماء من تعقبه (مثل: قال أحمد، والمشهور أنه ابن المنير). وكون الرؤية والصفات من أبرز مواضع الخلاف من المشهور، ولم ننقل كلامه فيها."
+ },
+ {
+  "id": "razi",
+  "group": "kutub",
+  "book": "razi",
+  "died": "d. 606 AH",
+  "kind": "Expansive tafsir, with theological and rational discussions",
+  "title": "Al-Razi: Mafatih al-Ghayb, issues, objections and answers",
+  "hook": "He divides the ayah into issues, raises the objection and answers it, and goes very wide in theology (*'ilm al-kalam*).",
+  "verses": [
+   {
+    "ref": "2:2",
+    "quote": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ"
+   }
+  ],
+  "body": "Fakhr al-Din al-Razi was a scholar of legal theory and theology (*'ilm al-kalam*) who lived in the sixth century and died at the start of the seventh, and his tafsir is *Mafatih al-Ghayb* (The Keys of the Unseen), which people call *al-Tafsir al-Kabir* (The Great Tafsir). His method resembles an organized lecture: \"His saying, the Exalted, {{2:2|This is the Book}}, and in it there are issues. The first issue: someone might say: what is pointed to here is present, and *dhalika* ('that') is a demonstrative used to point to what is far away; and the answer to this is from two angles.\" He anticipates the objection before it comes to your mind.\n\nAnd he loves branching out: at {{93:3|Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]}} he said: \"there are issues in it,\" and he discussed why it didn't say \"detested you,\" and said: \"and there are several views on dropping the *kaf* ('you').\" And sometimes he leaves the tafsir for long discussions, and then comes back with a phrase like: \"And now that you know these discussions, let us return to the tafsir.\"\n\nAnd there's a striking scholarly frankness in him, like his saying after listing the views on an ayah: \"This is the sum of what the people of tafsir said about this ayah, and to me it is problematic.\" He says frankly when something puzzles him, and after that discusses the views one by one.\n\nThe caution: al-Razi followed the way of the theologians of the Ash'ari school, and he goes so wide in rational and theological issues that it drags on for the reader and sometimes takes him away from the meaning of the ayah. And in the ayahs of the attributes he goes to *ta'wil*, which is turning a word away from its apparent meaning, and at the ayah of Allah rising over the Throne (*istiwa'*) he states plainly that there is no choice but to resort to *ta'wil*. And the method of the early generations (the Salaf) in this area is affirming the attributes in a way befitting Allah, without distortion and without likening, and the default is that Allah means by His words their apparent meaning. And al-Alusi says he doesn't rely on him for transmitting hadiths because he wasn't one of their memorizers; his original specialty was in the rational sciences, not in hadith.\n\nWho is it suited for? For an advanced student of knowledge, well grounded in belief, who wants to see how difficulties are discussed. For a beginner it isn't suitable. And his book has many linguistic and tafsir benefits that scholars make use of, while staying alert to the places of *ta'wil*.",
+  "src": [
+   {
+    "b": "razi",
+    "q": "His saying, the Exalted, {{2:2|This is the Book}}, and in it there are issues. The first issue: someone might say: what is pointed to here is present.",
+    "r": "2:2",
+    "q_ar": "قوله تعالى: ذلك الكتاب وفيه مسائل: المسألة الأولى: لقائل أن يقول: المشار إليه ههنا حاضر"
+   },
+   {
+    "b": "razi",
+    "q": "Al-Farra' said: He means \"nor has He detested you\"; and there are several views on dropping the *kaf*. The first of them: the *kaf* was dropped, relying on the first *kaf* in *wadda'aka*.",
+    "r": "93:3",
+    "q_ar": "قال الفراء: يريد وما قلاك، وفي حذف الكاف وجوه: أحدها: حذفت الكاف اكتفاء بالكاف الأولى في ودعك"
+   },
+   {
+    "b": "razi",
+    "q": "And now that you know these discussions, let us return to the tafsir.",
+    "r": "3:7",
+    "q_ar": "وإذا عرفت هذه المباحث فلنرجع إلى التفسير"
+   },
+   {
+    "b": "razi",
+    "q": "This is the sum of what the people of tafsir said about this ayah, and to me it is problematic.",
+    "r": "3:4",
+    "q_ar": "هذا جملة ما قاله أهل التفسير في هذه الآية وهي عندي مشكلة"
+   },
+   {
+    "b": "alusi",
+    "q": "And I do not rely on al-Fakhr (al-Razi) for hadiths; he is not one of their memorizers, and I see that when he transmits by meaning, he changes [it].",
+    "r": "1:1",
+    "q_ar": "وليس لي اعتماد على الفخر في الأحاديث، وليس من حفاظها، وأراه إذا نقل بالمعنى غير"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. ووصف التأويل عنده مبني على كلامه عند طه ٥ (لا بد من المصير إلى التأويل)، ولم ننقل كلامه في الصفات. وكونه على طريقة الأشاعرة وتسمية كتابه التفسير الكبير من المشهور. ووصف توسعه بأنه يطول ويبعد أحيانا عن معنى الآية تقييم مشهور عند أهل العلم، ويشهد له خروجه لمباحث ثم قوله: فلنرجع إلى التفسير."
+ },
+ {
+  "id": "alusi",
+  "group": "kutub",
+  "book": "alusi",
+  "died": "d. 1270 AH",
+  "kind": "Encyclopedic, comprehensive and linguistic tafsir, with sections of allusive meanings",
+  "title": "Al-Alusi: Ruh al-Ma'ani, the essence of those before him",
+  "hook": "He gathers the words of the commentators before him and criticizes some of them, and after the tafsir he opens a section of allusions in the Sufi way.",
+  "verses": [
+   {
+    "ref": "2:73",
+    "quote": "فَقُلْنَا اضْرِبُوهُ بِبَعْضِهَا"
+   }
+  ],
+  "body": "Shihab al-Din Mahmud al-Alusi was a scholar from Baghdad in the thirteenth century, and his tafsir *Ruh al-Ma'ani* is one of the widest of the later tafsirs. He came after centuries of writing, so he gathers the words of those before him, Abu Hayyan, al-Zamakhshari, al-Razi, Abu al-Su'ud and others, and quotes and discusses. For example, at {{47:24|or are there locks upon [their] hearts}} he said: \"Abu Hayyan and a group held that it (the word *am*, 'or') is disconnective.\"\n\nAnd he has a clear critical sense. At the story of the cow he said: \"The commentators mentioned fiqh rulings that they extracted and argued for from the story of this murdered man, and that does not appear from the ayah, and I see no point in mentioning it except length.\"\n\nAnd the important note: after he explains the ayah by its apparent meaning, he opens a section that he begins with the phrase \"And by way of allusion (*isharah*),\" in which he mentions meanings in the Sufi way. An example in the same story is his saying that the cow is the animal soul once the greed of youth has left it. And these allusive meanings aren't an explanation of the meaning of the ayah, which is why he himself puts them after the apparent tafsir; so don't build on them, and what counts for you is the apparent meaning he explained before them.\n\nAnd in the ayahs of the attributes he presents the schools of thought in long detail, and mentions that the way of many of the imams was to refrain from *ta'wil* while denying any likening (*tashbih*), and he counts among them Abu Hanifah, Malik, Ahmad and al-Shafi'i. And the way of these imams is affirming the attributes and their meanings without *ta'wil* and without likening, and leaving the \"how\" to Allah, like Malik's saying: \"The rising (*istiwa'*) is known, and the how is unknown.\" And along with this, in the same place he quotes and presents the views of the theologians who permitted *ta'wil*, so his reader needs to have a foundation in the belief of the early generations.\n\nWho is it suited for? For an advanced student of knowledge who wants to see the essence of the words of the commentators before him in one place. It's big, so it's a reference for research, not for continuous reading.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "And Abu Hayyan and a group held that it is disconnective.",
+    "r": "47:24",
+    "q_ar": "وذهب أبو حيان وجماعة إلى أنها منقطعة"
+   },
+   {
+    "b": "alusi",
+    "q": "And the commentators mentioned fiqh rulings that they extracted and argued for from the story of this murdered man, and that does not appear from the ayah, and I see no point in mentioning it except length.",
+    "r": "2:73",
+    "q_ar": "وقد ذكر المفسرون أحكاما فقهية انتزعوها واستدلوا عليها من قصة هذا القتيل، ولا يظهر ذلك من الآية، ولا أرى لذكر ذلك طائلا سوى الطول"
+   },
+   {
+    "b": "alusi",
+    "q": "And by way of allusion: the cow is the animal soul once the greed of youth has left it.",
+    "r": "2:73",
+    "q_ar": "ومن باب الإشارة: إن البقرة هي النفس الحيوانية حين زال عنها شره الصبا"
+   },
+   {
+    "b": "alusi",
+    "q": "And you know that the way of many of the distinguished scholars and pillars of Islam is to refrain from *ta'wil* entirely while denying likening and corporealism; among them are Imam Abu Hanifah, Imam Malik, Imam Ahmad and Imam al-Shafi'i.",
+    "r": "20:5",
+    "q_ar": "وأنت تعلم أن طريقة كثير من العلماء الأعلام وأساطين الإسلام الإمساك عن التأويل مطلقا مع نفي التشبيه والتجسيم منهم الإمام أبو حنيفة والإمام مالك والإمام أحمد والإمام الشافعي"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. وكونه بغداديا من المشهور. وكلامه في الصفات عند طه ٥ يميل إلى الإمساك والتفويض، فوصفناه بالعرض المفصل ولم ننسب له قولا بعينه."
+ },
+ {
+  "id": "abusuud",
+  "group": "kutub",
+  "book": "abusuud",
+  "died": "d. 982 AH",
+  "kind": "Rhetorical tafsir with condensed wording",
+  "title": "Abu al-Su'ud: Irshad al-'Aql al-Salim, condensed eloquence",
+  "hook": "Compressed wording full of pauses, whose concern is the secrets of composition: why the wording came like this and not like that.",
+  "verses": [
+   {
+    "ref": "93:3",
+    "quote": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ"
+   }
+  ],
+  "body": "Abu al-Su'ud al-'Imadi was one of the scholars of the Ottoman state in the tenth century, and his tafsir is *Irshad al-'Aql al-Salim ila Mazaya al-Kitab al-Karim* (Guiding the Sound Mind to the Merits of the Noble Book). The title makes the goal clear: the merits of the Qur'an's composition. And as soon as you read his text, you'll notice that his wording is tightly packed, short sentences following one after another.\n\nAt {{2:2|This is the Book}} he faced a fine question: why did it use the demonstrative for something far away (\"that\") when the Book is near? And he answered: \"And what it carries of the meaning of distance, even though the thing pointed to has just been mentioned, is to announce its high status, and that it is at the farthest limit of excellence and honour.\" In other words, the distance here is a distance of rank, not of place.\n\nAnd at the shift in Al-Fatihah to {{1:5|It is You we worship}} he said: \"A shift (*iltifat*) from the absent to direct address, and a variation of the composition from one mode to another, because moving from one style to another is more effective in drawing souls and winning hearts.\" And if you compare him with al-Kashshaf on the same ayah, you'll find the meaning close, and this shows you that the people of eloquence build on each other's words.\n\nAnd at {{93:3|Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]}} he explained the dropping of the object: either because it was not needed, having been mentioned before, or to intend denying that the act came from Him, the Exalted, at all, besides which it keeps to the endings of the ayahs. Three subtle points in a single line.\n\nThe caution: in some ayahs of the attributes he takes them as figurative, like what he says about the rising (*istiwa'*), and this goes against the method of the early generations in affirming them in a way befitting Allah. And even so, his book remains one of the respected references for the eloquence of the Qur'an.\n\nWho is it suited for? For someone with a foundation in rhetoric and grammar who wants the rhetorical essence without length.",
+  "src": [
+   {
+    "b": "abusuud",
+    "q": "And what it carries of the meaning of distance, even though the thing pointed to has just been mentioned, is to announce its high status, and that it is at the farthest limit of excellence and honour.",
+    "r": "2:2",
+    "q_ar": "وما فيه من معنى البعد؛ مع قرب العهد بالمشار إليه؛ للإيذان بعلو شأنه؛ وكونه في الغاية القاصية من الفضل والشرف"
+   },
+   {
+    "b": "abusuud",
+    "q": "A shift from the absent to direct address, and a variation of the composition from one mode to another, following the way of eloquence in the variety of speech and the path of excellence, as the situation requires; because moving from one style to another is more effective in drawing souls and winning hearts.",
+    "r": "1:5",
+    "q_ar": "التفات من الغيبة إلى الخطاب؛ وتلوين للنظم من باب إلى باب؛ جار على نهج البلاغة؛ في افتنان الكلام ومسلك البراعة؛ حسبما يقتضي المقام؛ لما أن التنقل من أسلوب إلى أسلوب أدخل في استجلاب النفوس؛ واستمالة القلوب"
+   },
+   {
+    "b": "abusuud",
+    "q": "And the object was dropped either because it was not needed, having been mentioned before, or to intend denying that the act came from Him, the Exalted, at all; besides which it keeps to the endings of the ayahs.",
+    "r": "93:3",
+    "q_ar": "وحذف المفعول إما للاستغناء عنه بذكره من قبل، أو للقصد إلى نفي صدور الفعل عنه تعالى بالكلية مع أن فيه مراعاة للفواصل"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And because when speech is moved from one style to another, that is better for refreshing the listener's energy and waking his attention to it.",
+    "r": "1:5",
+    "q_ar": "ولأن الكلام إذا نقل من أسلوب إلى أسلوب، كان ذلك أحسن تطرية لنشاط السامع، وإيقاظا للإصغاء إليه"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. واسم الكتاب الكامل وكونه من علماء الدولة العثمانية من المشهور. والتنبيه على المجاز في الصفات مأخوذ من كلامه عند طه ٥ (مجاز عن الملك والسلطان) والفتح ١٠ (على طريقة التخييل)."
+ },
+ {
+  "id": "biqai",
+  "group": "kutub",
+  "book": "biqai",
+  "died": "d. 885 AH",
+  "kind": "Tafsir on the coherence of ayahs and surahs",
+  "title": "Al-Biqa'i: Nazm al-Durar, the science of connections",
+  "hook": "He always asks: why did this ayah come after the one before it? And what is the aim of the whole surah?",
+  "verses": [
+   {
+    "ref": "1:5",
+    "quote": "إِيَّاكَ نَعْبُدُ"
+   }
+  ],
+  "body": "Burhan al-Din al-Biqa'i was a scholar of the ninth century, and his book is *Nazm al-Durar fi Tanasub al-Ayat wal-Suwar* (The Stringing of Pearls on the Coherence of the Ayahs and Surahs). His idea is that the Qur'an isn't scattered ayahs: every ayah is tied to what comes before and after it, and every surah has an aim it revolves around.\n\nAnd he explained the rule at the start of his book, quoting it from his teacher: \"The general principle that helps in recognizing the connections between the ayahs throughout the Qur'an is that you look at the purpose for which the surah was set out, and you look at what that purpose needs by way of preliminaries.\"\n\nAnd he tells of a personal discovery: \"It became clear to me, by using this rule, after I reached Surah Saba' in the tenth year since I began work on this book, that the name of every surah expresses its aim.\" In other words, the name of the surah itself points you to its subject.\n\nAnd on this basis he begins a surah by stating its aim. About Al-Baqarah he said: \"The aim of Surah Al-Baqarah is to establish the proof that the Book is guidance, to be followed in everything it says, and the greatest thing it guides to is belief in the unseen.\"\n\nAnd inside the surah he ties the ayah to what came before it. At {{1:5|It is You we worship}} he said: \"So when the matter had gathered together deservingness, endearment, encouragement and warning, it was fitting for every person of understanding to turn to Him and to direct all their aspirations to Him alone; so He said, turning from the style of speaking about someone absent to direct address.\" See how he made the first ayahs of Al-Fatihah an introduction that brings you naturally to the direct address.\n\nWho is it suited for? For someone who has read general tafsirs and wants to see the Qur'an as one connected whole. His wording is hard in places, and the connections are his own scholarly effort, so take from them what shows a clear reason.",
+  "src": [
+   {
+    "b": "biqai",
+    "q": "The general principle that helps in recognizing the connections between the ayahs throughout the Qur'an is that you look at the purpose for which the surah was set out, and you look at what that purpose needs by way of preliminaries.",
+    "r": "1:1",
+    "q_ar": "الأمر الكلي المفيد لعرفان مناسبات الآيات في جميع القرآن هو أنك تنظر الغرض الذي سيقت له السورة، وتنظر ما يحتاج إليه ذلك الغرض من المقدمات"
+   },
+   {
+    "b": "biqai",
+    "q": "And it became clear to me, by using this rule, after I reached Surah Saba' in the tenth year since I began work on this book, that the name of every surah expresses its aim.",
+    "r": "1:1",
+    "q_ar": "وقد ظهر لي باستعمالي لهذه القاعدة بعد وصولي إلى سورة سبأ في السنة العاشرة من ابتدائي في عمل هذا الكتاب أن اسم كل سورة مترجم عن مقصودها"
+   },
+   {
+    "b": "biqai",
+    "q": "The aim of Surah Al-Baqarah is to establish the proof that the Book is guidance, to be followed in everything it says, and the greatest thing it guides to is belief in the unseen.",
+    "r": "2:1",
+    "q_ar": "سورة البقرة مقصودها إقامة الدليل على أن الكتاب هدى ليتبع في كل ما قال، وأعظم ما يهدي إليه الإيمان بالغيب"
+   },
+   {
+    "b": "biqai",
+    "q": "So when the matter had gathered together deservingness, endearment, encouragement and warning, it was fitting for every person of understanding to turn to Him and to direct all their aspirations to Him alone; so He said, turning from the style of speaking about someone absent to direct address:",
+    "r": "1:5",
+    "q_ar": "فلما استجمع الأمر استحقاقا وتحبيبا وترغيبا وترهيبا كان من شأن كل ذي لب الإقبال إليه وقصر الهمم عليه فقال عادلا عن أسلوب الغيبة إلى الخطاب"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. ونقله القاعدة عن شيخه ثابت في نص كتابه عند الفاتحة."
+ },
+ {
+  "id": "uthaymeen",
+  "group": "kutub",
+  "book": "uthaymeen",
+  "died": "d. 1421 AH",
+  "kind": "Teaching tafsir, meanings, benefits and rulings",
+  "title": "Ibn 'Uthaymeen: tafsir with the spirit of the lesson and its benefits",
+  "hook": "Lessons that became books: explanation, questions and answers with the students, and numbered benefits: first, second, third.",
+  "verses": [
+   {
+    "ref": "2:183",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ"
+   }
+  ],
+  "body": "Shaykh Muhammad ibn Salih al-'Uthaymeen, one of the scholars of 'Unayzah in al-Qasim, died at the start of the fifteenth century, and his tafsir was originally lessons he gave to his students that were later printed. And this is clear in the text: you feel you're sitting in the study circle, the Shaykh asking and the students answering. When he went over the ways of tafsir with them he said: \"So let it be a reference for you: the Qur'an is explained first by...?\" The students said: \"By the Qur'an.\" He said: \"Then?\" They said: \"By the Sunnah.\"\n\nAnd his well-known method is that he explains the ayah, and then lists its benefits: first, second, third, and he branches even inside a benefit. At the ayah of fasting he said: \"Connecting this with the description of faith has three benefits: first, encouraging them to live up to the name; second, that this is what faith requires; and third, that leaving it is a deficiency in faith.\"\n\nAnd he cares about establishing belief according to the method of the early generations, and his rule in understanding is: what is meant is the apparent meaning, that is, Allah means by His words their apparent meaning, and we cannot turn away from the apparent meaning except with evidence.\n\nAnd he guides the student in the very way of seeking knowledge. He says: \"We must benefit from the thinking of the scholars who devoted their efforts to serving knowledge, otherwise we are lost.\" And he advises: \"Don't overload yourself with too many sciences, because too many sciences weaken a person in his resolve and in his understanding.\"\n\nWho is it suited for? For the beginner and the intermediate, especially someone who loves the teaching style and practical benefits. And note that his tafsir in our edition doesn't cover the whole Qur'an, so some surahs have no explanation from him.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "So let it be a reference for you: the Qur'an is explained first by...? * Students: By the Qur'an. * The Shaykh: Then? * Students: By the Sunnah.",
+    "r": "43:15",
+    "q_ar": "فلتكن مرجعا لكم، يفسر القرآن أولا؟ * طلبة: بالقرآن. * الشيخ: ثم؟ * طلبة: بالسنة"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "Second: connecting this with the description of faith has three benefits: first: encouraging them to live up to the name; second: that this is what faith requires; and third: that leaving it is a deficiency in faith.",
+    "r": "2:183",
+    "q_ar": "ثانيا: تعليق هذا بوصف الإيمان فيه ثلاث فوائد: أولا: الإغراء بالانتساب، وثانيا: أن هذا من مقتضى الإيمان، وثالثا: أن تركه نقص في الإيمان"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "What is meant is the apparent meaning; that is, Allah means by His words their apparent meaning, necessarily, and we cannot turn away from the apparent meaning except with evidence.",
+    "r": "40:30",
+    "q_ar": "المراد هو الظاهر، يعني أن الله يريد بكلامه ظاهره، ولا بد، ولا يمكن أن نعدل عن الظاهر إلا بدليل"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "We must benefit from the thinking of the scholars who devoted their efforts to serving knowledge, otherwise we are lost.",
+    "r": "40:30",
+    "q_ar": "لا بد أن ننتفع بأفكار العلماء الذين كرسوا جهودهم لخدمة العلم، وإلا ضعنا"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "Likewise, also, do not overload yourself with too many sciences, because too many sciences weaken a person in his resolve and in his understanding.",
+    "r": "40:30",
+    "q_ar": "كذلك أيضا لا تكثر على نفسك من العلوم؛ لأن كثرة العلوم تضعف الإنسان في همته وفي فهمه"
+   }
+  ],
+  "flag": "تأكد من سنة الوفاة. ونسبته إلى عنيزة وكون تفسيره دروسا مفرغة من المشهور، ويشهد له أسلوب النص."
+ },
+ {
+  "id": "bidaya",
+  "group": "kayf",
+  "title": "Which book should I start with?",
+  "hook": "A simple suggestion: al-Mukhtasar or al-Muyassar, then al-Sa'di, then Ibn Kathir and al-Baghawi, and then go wider according to your interest.",
+  "verses": [
+   {
+    "ref": "54:17",
+    "quote": "وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ"
+   }
+  ],
+  "body": "Good news before anything else: Allah said {{54:17|And We have certainly made the Qur'an easy for remembrance, so is there any who will remember}}. And al-Sa'di comments: \"That is why the knowledge of the Qur'an, memorizing it and explaining it, is the easiest of sciences and the most majestic of them all, and it is the beneficial knowledge that, when the servant seeks it, he is helped in it.\" So don't be afraid of starting.\n\nAnd before the ladder, take note: this is a suggestion, not a rule, and some teachers order them differently, and all of them are books by great imams. The order here is by how easy the wording is for a beginner, not by the rank of the author.\n\nThe first step: a short tafsir like *al-Mukhtasar fi al-Tafsir* or *al-Tafsir al-Muyassar*. Read the meaning of the ayah in a line along with your daily portion, and stay like this until you have gone through the whole Qur'an understanding the general meaning.\n\nThe second step: the tafsir of al-Sa'di. His wording is easy and he has practical benefits; he gives you the meaning and more, without complication.\n\nThe third step: Ibn Kathir or al-Baghawi. Here you start getting to know the sayings of the Companions and the Successors and the hadiths in tafsir. Ibn Kathir is wider in hadith, and al-Baghawi more concise.\n\nAfter that you go wider according to your interest: al-Tabari for the sayings of the early generations with their chains and his weighing of views, al-Qurtubi for rulings, al-Shinqiti for explaining the Qur'an by the Qur'an, Ibn 'Ashur and Abu al-Su'ud for the secrets of composition, Abu Hayyan for grammar and the readings, al-Biqa'i for the connections, and Ibn 'Uthaymeen for benefits in the style of a lesson. As for al-Kashshaf and al-Razi, leave them for the end of the road, after you are well grounded in belief.\n\nAnd Ibn 'Uthaymeen advises the student of knowledge with something similar: don't overload yourself with too many sciences, because too many sciences weaken a person in his resolve and in his understanding. And the same spirit helps you here: take one book and finish it with a teacher or a class if you can, and don't jump between ten books at the same time.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "That is why the knowledge of the Qur'an, memorizing it and explaining it, is the easiest of sciences and the most majestic of them all, and it is the beneficial knowledge that, when the servant seeks it, he is helped in it.",
+    "r": "54:17",
+    "q_ar": "ولهذا كان علم القرآن حفظا وتفسيرا، أسهل العلوم، وأجلها على الإطلاق، وهو العلم النافع الذي إذا طلبه العبد أعين عليه"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "Likewise, also, do not overload yourself with too many sciences, because too many sciences weaken a person in his resolve and in his understanding.",
+    "r": "40:30",
+    "q_ar": "كذلك أيضا لا تكثر على نفسك من العلوم؛ لأن كثرة العلوم تضعف الإنسان في همته وفي فهمه"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "We must benefit from the thinking of the scholars who devoted their efforts to serving knowledge, otherwise we are lost.",
+    "r": "40:30",
+    "q_ar": "لا بد أن ننتفع بأفكار العلماء الذين كرسوا جهودهم لخدمة العلم، وإلا ضعنا"
+   }
+  ],
+  "flag": "هذا الترتيب اقتراح تعليمي مبني على طبيعة الكتب كما تظهر في نصوصها وعلى المشهور عند أهل العلم في التدرج، وليس نصا لعالم بعينه."
+ },
+ {
+  "id": "ikhtilaf",
+  "group": "kayf",
+  "title": "When the commentators differ: mostly variety, not contradiction",
+  "hook": "You'll find many views on a single ayah, and most of them complete each other instead of clashing.",
+  "verses": [
+   {
+    "ref": "108:1",
+    "quote": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ"
+   },
+   {
+    "ref": "1:6",
+    "quote": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": "6338",
+    "q": "He said: \"Al-Kawthar is the abundant good that Allah gave him.\" Abu Bishr said: I said to Sa'id: \"Some people claim that it is a river in Paradise.\" So Sa'id said: \"The river that is in Paradise is part of the good that Allah gave him.\"",
+    "k": "Book of Softening of the Hearts",
+    "q_ar": "قال الكوثر الخير الكثير الذي أعطاه الله إياه. قال أبو بشر قلت لسعيد إن أناسا يزعمون أنه نهر في الجنة. فقال سعيد النهر الذي في الجنة من الخير الذي أعطاه الله إياه"
+   }
+  ],
+  "body": "The first time you open a book like al-Tabari, you might be shocked: a single ayah has two views, three, five. Don't worry; most of this disagreement is of the kind called \"difference of variety\" (*ikhtilaf al-tanawwu'*), meaning each one expressed one side of the meaning, and the views come together rather than clash.\n\nTake {{1:6|Guide us to the straight path}}. Ibn Kathir listed the expressions of the early generations about \"the path,\" among them Mujahid's saying: \"the truth,\" and he commented on it: \"And this is more comprehensive, and there is no contradiction between it and what came before.\" And among the views is that it is the Prophet ﷺ and his two companions after him. Then he brought them all together: \"And all these views are correct, and they go together, for whoever follows the Prophet ﷺ and follows the example of the two after him, Abu Bakr and 'Umar, has followed the truth, and whoever follows the truth has followed Islam, and whoever follows Islam has followed the Qur'an.\" So they are all correct, each confirming the others.\n\nAnd take al-Kawthar. Al-Tabari said: \"The people of interpretation disagreed about the meaning of al-Kawthar; some of them said it is a river in Paradise,\" and he mentioned other views, then weighed them: \"The view most worthy of being right among these, in my opinion, is the view of whoever said: it is the name of the river.\" And in Sahih al-Bukhari, Ibn 'Abbas (may Allah be pleased with them both) explained al-Kawthar as the abundant good that Allah gave His Prophet, and when his student Sa'id ibn Jubayr was told that some people say it is a river in Paradise, he said that the river in Paradise is part of the good that Allah gave him. See how he brought the two views together: the river is one instance of the abundant good.\n\nThis is the difference of variety: one view mentions an example, one view mentions the general meaning, or each expresses it in different words. As for the difference of contradiction (*ikhtilaf al-tadadd*), which is two views that can never come together, it is rare in the tafsir of the early generations, and in it the scholars decide by evidence, as al-Tabari does.\n\nSo the rule for you: if you find several views, first ask yourself: do they come together? Most of the time the answer is yes. And if they don't, look at what the scholars judged stronger and why, and don't judge on your own.",
+  "src": [
+   {
+    "b": "tabari",
+    "q": "And the people of interpretation disagreed about the meaning of al-Kawthar; some of them said: it is a river in Paradise that Allah gave His Prophet Muhammad.",
+    "r": "108:1",
+    "q_ar": "واختلف أهل التأويل في معنى الكوثر، فقال بعضهم: هو نهر في الجنة أعطاه الله نبيه محمدا"
+   },
+   {
+    "b": "tabari",
+    "q": "And the view most worthy of being right among these, in my opinion, is the view of whoever said: it is the name of the river that the Messenger of Allah was given.",
+    "r": "108:1",
+    "q_ar": "وأولى هذه الأقوال بالصواب عندي، قول من قال: هو اسم النهر الذي أعطيه رسول الله"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And Mujahid said: {{1:6|Guide us to the straight path}}; he said: the truth. And this is more comprehensive, and there is no contradiction between it and what came before.",
+    "r": "1:6",
+    "q_ar": "وقال مجاهد: اهدنا الصراط المستقيم، قال: الحق. وهذا أشمل، ولا منافاة بينه وبين ما تقدم"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And followed the example of the two after him, Abu Bakr and 'Umar, has followed the truth, and whoever follows the truth has followed Islam, and whoever follows Islam has followed the Qur'an.",
+    "r": "1:6",
+    "q_ar": "واقتدى باللذين من بعده أبي بكر وعمر، فقد اتبع الحق، ومن اتبع الحق فقد اتبع الإسلام، ومن اتبع الإسلام فقد اتبع القرآن"
+   }
+  ],
+  "flag": "مصطلحا اختلاف التنوع واختلاف التضاد مشهوران عند أهل العلم ولم نجدهما بلفظهما في مصادرنا، والأمثلة من نصوص الطبري وابن كثير والبخاري."
+ },
+ {
+  "id": "bila-ilm",
+  "group": "kayf",
+  "title": "Beware of tafsirs spread around without knowledge",
+  "hook": "Clips and messages that load the ayahs with meanings they don't point to, and the scholars warned clearly about this approach.",
+  "verses": [
+   {
+    "ref": "3:7",
+    "quote": "فَأَمَّا الَّذِينَ فِي قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ"
+   },
+   {
+    "ref": "55:33",
+    "quote": "لَا تَنْفُذُونَ إِلَّا بِسُلْطَانٍ"
+   },
+   {
+    "ref": "27:88",
+    "quote": "وَتَرَى الْجِبَالَ تَحْسَبُهَا جَامِدَةً وَهِيَ تَمُرُّ مَرَّ السَّحَابِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": "4342",
+    "q": "So if you see those who follow what is unspecific in it, those are the ones whom Allah named, so beware of them.",
+    "k": "Book of Tafsir",
+    "q_ar": "فإذا رأيت الذين يتبعون ما تشابه منه، فأولئك الذين سمى الله، فاحذروهم"
+   }
+  ],
+  "body": "Every so often a clip or a message spreads with a new tafsir of an ayah, usually linking it to a scientific discovery or a current event. Ibn 'Uthaymeen says: \"Explaining the Qur'an is no light matter, because explaining the Qur'an means that you are testifying that Allah meant such-and-such by it, so there must be evidence, either from the Qur'an itself or from the Sunnah.\"\n\nAnd he sets down a clear rule: \"It is never permissible for us to load the Qur'an with meanings it does not point to in order for it to support a theory or a current reality.\" And among his examples is the ayah {{27:88|And you see the mountains, thinking them rigid, while they will pass as the passing of clouds}}: some people made it evidence for the rotation of the earth, and the Shaykh made clear that its context is the Day of Resurrection, like His saying {{52:10|And the mountains will pass on, departing}}, and that the rotation of the earth is a question known through other evidence; it doesn't need an ayah to be twisted for it.\n\nAnd a second example: {{55:33|You will not pass except by authority [from Allah]}} became, for some, good news of travel into space. Ibn 'Uthaymeen said: \"And *sultan* (authority) here means ability and power, because the situation is one of challenge.\" And the ayah after it has the threat of the flame of fire and smoke, so the context is one of showing their inability, not good news.\n\nAnd the Qur'an itself warned about this approach: {{3:7|As for those in whose hearts is deviation [from truth], they will follow that of it which is unspecific}}. And al-Muyassar describes them as the people with sick, deviating hearts. And in Sahih al-Bukhari, the Prophet ﷺ recited this ayah, then pointed out that those who follow the unspecific are the ones Allah named, and commanded us to beware of them.\n\nSo if a strange tafsir reaches you, ask: which person of knowledge said it? Does it have a basis in the well-known books of tafsir? And does the context support it? And if you don't find an answer, the safest thing is to leave it and not spread it.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "And explaining the Qur'an is no light matter, because explaining the Qur'an means that you are testifying that Allah meant such-and-such by it, so there must be evidence, either from the Qur'an itself or from the Sunnah.",
+    "r": "52:9",
+    "q_ar": "وتفسير القرآن ليس بالأمر الهين؛ لأن تفسير القرآن يعني أنك تشهد على أن الله أراد به كذا وكذا، فلا بد أن يكون هناك دليل؛ إما من القرآن نفسه، وإما من السنة"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And it is never permissible for us to load the Qur'an with meanings it does not point to in order for it to support a theory or a current reality.",
+    "r": "52:9",
+    "q_ar": "ولا يجوز أبدا أن نحمل القرآن معاني لا يدل عليها من أجل أن يؤيد نظرية أو أمرا واقعا"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And *sultan* here means ability and power, because the situation is one of challenge.",
+    "r": "41:8",
+    "q_ar": "والسلطان هنا بمعنى القدرة والقوة؛ لأن المقام مقام تحد"
+   },
+   {
+    "b": "muyassar",
+    "q": "So the people with sick, deviating hearts, because of their bad intent, follow these unspecific ayahs alone.",
+    "r": "3:7",
+    "q_ar": "فأصحاب القلوب المريضة الزائغة، لسوء قصدهم يتبعون هذه الآيات المتشابهات وحدها"
+   }
+  ],
+  "flag": "مثال دوران الأرض ومثال السفر للفضاء من كلام ابن عثيمين على الآيتين في نسختنا، ووصف انتشار هذه التفسيرات من عندنا."
+ }
+]
