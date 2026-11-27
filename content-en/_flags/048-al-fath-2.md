@@ -1,0 +1,8 @@
+- [hadith] "None of the people of the tree... will enter the Fire, if Allah wills" (Muslim) : meaning translated, the "if Allah wills" kept where the Arabic has it.
+- [hadith] al-Tirmidhi's hadith "the word of righteousness is la ilaha illa Allah" : *gharib* glossed as "reported through a single narrow chain"; the Arabic's own editorial note on its chain kept.
+- [hadith] Treaty dialogue, Abu Jandal, 'Umar's questions, Umm Salamah's advice (Ibn Kathir), the eighty men (Muslim from Anas), "We have not come to fight anyone" (al-Bukhari), and the Prophet's ﷺ words to Abu Jandal (Ibn Ishaq) : meanings translated faithfully; *al-daniyyah* = "humiliation", *budn* = "your camels".
+- [other] "Write: In the name of Allah, the Entirely Merciful, the Especially Merciful" : the treaty dictation, rendered in plain quotes with Saheeh's wording of the basmalah and the transliteration (Suhayl objects to "al-Rahman al-Rahim"), not as a verse token, since it is a dictation formula rather than a quoted ayah. Please check.
+- [term] *sakinah* : "tranquillity" (Saheeh); *hamiyyat al-jahiliyyah* : Saheeh "the chauvinism of the time of ignorance", explained once as "fierce, stubborn pride"; *kalimat al-taqwa* : Saheeh "the word of righteousness".
+- [aqidah] Ibn Kathir's line on the Companions ("It is enough for them that Allah has praised them") and the Arabic's editorial note that the virtue of the Companions is a creed matter : kept as in the Arabic.
+- [other] "Some scholars say... say 'if Allah wills' about anything you'll do tomorrow" : unattributed in the Arabic, kept unattributed.
+- [other] "Allah has opened the way for you" : renders «الله فتح لكم», keeping the *fath* (opening/conquest) echo loosely.
