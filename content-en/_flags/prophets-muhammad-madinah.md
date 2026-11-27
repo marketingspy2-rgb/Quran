@@ -12,5 +12,5 @@
 - [term] fitnah (24:63) glossed once as "a trial or affliction"; wasat (2:143) glossed "middle, balanced"; mubahalah, fay', ghanimah, hady, ihram, talbiyah glossed once.
 - [arabic] ch. 14, 9:117 "taba" : Saheeh "forgiven"; the Arabic links it to tawbah (repentance); explained in prose.
 - [ruling] ch. 7/8 rulings on fay' and ghanimah, ch. 17 "condition for faith to be valid" (Ibn Kathir on 47:2): translated as in the Arabic.
-- [source] json "sensitive" and the hadith numbers "according to the library's copy" kept as given; numbers like al-Bukhari 4544 (ifk) and Muslim 3265/4490/6062 do not match the usual numbering, as the Arabic itself says.
+- [source] hadith numbers: after review the Arabic converted all al-Bukhari and Muslim numbers (sources and the ifk sensitive note, now al-Bukhari 4141) to the standard numbering and dropped "according to the library's copy"; English mirrors it.
 - [other] ch. 14 Ka'b ibn Malik "the smile of an angry man" and ch. 11 Zayd/Zaynab passage: kept strictly to the Arabic; see the json "sensitive" list (translated in full).

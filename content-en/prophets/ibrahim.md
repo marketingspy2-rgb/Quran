@@ -37,7 +37,7 @@
     {"s": 4, "a": "125", "w": "scene", "angle": "In the middle of an argument about whose religion is best comes the highest testimony to Abraham in the whole Qur'an: that Allah took him as an intimate friend (khalil)."},
     {"s": 4, "a": "163", "w": "mention", "angle": "The list of those who received revelation, so that the People of the Scripture know that revelation to Muhammad ﷺ is nothing new."},
     {"s": 6, "a": "74-83", "w": "main", "angle": "Al-An'am is the surah of the case against the polytheists from beginning to end, so it takes from Abraham the face of the debater: the star, the moon and the sun, and the question of which of the two parties has more right to security. And it calls this Allah's argument that He gave to Abraham."},
-    {"s": 6, "a": "84-90", "w": "mention", "angle": "Straight after the debate, the surah counts eighteen prophets, most of them from his descendants, as if it were saying: this is what came out of that stand."},
+    {"s": 6, "a": "84-90", "w": "mention", "angle": "Straight after the debate, the surah counts seventeen prophets, most of them from his descendants, as if it were saying: this is what came out of that stand."},
     {"s": 6, "a": "161-163", "w": "mention", "angle": "Al-An'am closes with the same thing Abraham's story opened with: the correct religion is his way, and prayer, sacrifice, living and dying are for Allah."},
     {"s": 9, "a": "70", "w": "mention", "angle": "At-Tawbah reminds the hypocrites of the nations before them, and the people of Abraham are on the list, between Thamud and the companions of Madyan."},
     {"s": 9, "a": "113-114", "w": "scene", "angle": "At-Tawbah is the surah of disavowal and of the clean break, so it takes a single point from the story: why Abraham asked forgiveness for his father, and when he stopped."},
@@ -97,8 +97,8 @@
     "Al-Qurtubi, al-Jami' li-Ahkam al-Qur'an: Al-Baqarah 260, Al-Anbiya' 62",
     "Al-Baghawi, Ma'alim al-Tanzil: Al-Baqarah 260",
     "Al-Biqa'i, Nazm al-Durar: Maryam 41, Hud 69",
-    "Sahih al-Bukhari, hadith numbers 3225 (the hadith of Hagar, Zamzam and building the House), 3220 (the three lies, and Sarah and the tyrant), 4332 (we have more right to doubt than Abraham), 4358 (Sufficient for me is Allah, and He is the best Disposer of affairs), 3212 (Abraham meets his father Azar), 3231 (the Abrahamic prayer), 138 (the dreams of the prophets are revelation)",
-    "Sahih Muslim, hadith number 289 (we have more right to doubt than Abraham)"
+    "Sahih al-Bukhari, hadith numbers 3364 (the hadith of Hagar, Zamzam and building the House), 3358 (the three lies, and Sarah and the tyrant), 4537 (we have more right to doubt than Abraham), 4564 (Sufficient for me is Allah, and He is the best Disposer of affairs), 3350 (Abraham meets his father Azar), 3370 (the Abrahamic prayer), 138 (the dreams of the prophets are revelation)",
+    "Sahih Muslim, hadith number 151 (we have more right to doubt than Abraham)"
   ]
 }
 ```
@@ -265,7 +265,7 @@ Then he announces what he stands on:
 
 [[6:79]]
 
-[[6:79|created]]: the Arabic verb fatara means to create from the very beginning, with no model before it. In other words: I don't turn to the star, I turn to the One who created the star. And [[6:79|inclining toward truth]]: the hanif is the one who turns away from falsehood toward the truth. Al-Sa'di says: turning toward Allah, and turning away from everything besides Him. And this word will stick to Abraham's name throughout the Qur'an. Every time his religion is mentioned, it's mentioned with it.
+[[6:79|created]]: the Arabic verb fatara means to create from the very beginning, with no model before it. In other words: I don't turn to the star, I turn to the One who created the star. And [[6:79|inclining toward truth]]: the hanif is the one who turns away from falsehood toward the truth. Al-Sa'di says: turning toward Allah, and turning away from everything besides Him. And this word will stick to Abraham's name throughout the Qur'an. Most times his religion is mentioned, it's mentioned with it.
 
 Did they keep quiet? No. [[6:80|And his people argued with him]]. They disputed with him, and tried to frighten him that their gods would harm him. And his reply was one of the strongest things said in the Qur'an:
 
@@ -285,7 +285,7 @@ And after it comes the ayah that settles the whole discussion about those words:
 
 And now the question I promised you: why was it Al-An'am that took the face of the debater? Because Al-An'am is a surah of argument through and through. From its very first ayah it is answering those who set up equals to their Lord, and the word "Say" is repeated in it dozens of times: say this to them, say, "Have you considered?" It's a surah teaching the Prophet ﷺ how to argue with Quraysh. So when it reached Abraham, it took from him the one who argues. Ibn 'Ashur says the surah followed its arguments by mentioning the debate of "the first messenger who proclaimed tawhid (the oneness of Allah) and debated to disprove shirk with a crushing argument," and that it was "the greatest argument against the Arab polytheists, that their father was not a polytheist." Quraysh say: we're Abraham's children. All right, here's your father; see what he said about what you worship.
 
-And the surah didn't leave you at the debate. Straight after it, it counted out for you what came out of this man: [[6:84|And We gave to Abraham, Isaac and Jacob - all of them We guided]], and after them David, Solomon, Job, Joseph, Moses and Aaron, and Zechariah, John, Jesus and Elias, and Ishmael, Elisha, Jonah and Lot. Eighteen prophets in three ayahs, and most of them from his descendants. And then it says to our Prophet ﷺ: [[6:90|so from their guidance take an example]].
+And the surah didn't leave you at the debate. Straight after it, it counted out for you what came out of this man: [[6:84|And We gave to Abraham, Isaac and Jacob - all of them We guided]], and after them David, Solomon, Job, Joseph, Moses and Aaron, and Zechariah, John, Jesus and Elias, and Ishmael, Elisha, Jonah and Lot, and Noah before them. Seventeen prophets in three ayahs, and most of them from his descendants. And then it says to our Prophet ﷺ: [[6:90|so from their guidance take an example]].
 
 The argument from the sky is over. But down on the earth the idols themselves are still there, standing in their temple with the people devoted to them. And Abraham will go to them. But before the axe, there's talk. A lot of talk, kept by four surahs.
 
@@ -359,7 +359,7 @@ And As-Saffat condenses the whole conversation into three ayahs:
 
 [[37:85-87]]
 
-[[37:85|What do you worship]]: in Arabic it's madha, one word longer than the ma of Ash-Shu'ara'. And al-Sa'di says of it: "This is a question by way of rebuke, and of binding them with the argument." And then the sentence you won't find anywhere but As-Saffat: [[37:87|Then what is your thought about the Lord of the worlds]]. In other words, what do you expect He'll do with you when you meet Him, having worshipped someone else? And al-Sa'di gives another meaning too: what is the deficient thought you've had about Him, that led you to give Him partners? One short question, and if you sat with it for an hour you wouldn't be done with it.
+[[37:85|What do you worship]]: in Arabic it's madha, one word longer than the ma of Ash-Shu'ara'. And al-Sa'di says of it: "This is a question in the sense of rebuke, and of binding them with the argument." And then the sentence you won't find anywhere but As-Saffat: [[37:87|Then what is your thought about the Lord of the worlds]]. In other words, what do you expect He'll do with you when you meet Him, having worshipped someone else? And al-Sa'di gives another meaning too: what is the deficient thought you've had about Him, that led you to give Him partners? One short question, and if you sat with it for an hour you wouldn't be done with it.
 
 And Al-'Ankabut (The Spider) takes an angle no one else took:
 
@@ -523,7 +523,7 @@ So, three surahs and one scene:
 - As-Saffat took the building, the height and the lowness, and it's a surah that begins with the angels lined up in rows in the sky.
 - Al-'Ankabut took the rescue as a sign for believers who are being tested.
 
-All right, and after he came out of the fire? Did they believe? A miracle like that, in front of a whole city. The Qur'an doesn't mention that anyone believed except one man, and you'll come to his name. And al-Sa'di noticed something else: that Allah didn't mention destroying Abraham's people with a punishment the way He destroyed the people of Noah, 'Aad and Thamud. And he says that what is mentioned in the Isra'iliyyat (reports taken from the People of the Scripture) about their destruction "depends, for being stated with certainty, on a proof from the Shari'ah, and none has been found." So we stop where the Qur'an stopped.
+All right, and after he came out of the fire? Did they believe? A miracle like that, in front of a whole city. The Qur'an doesn't name anyone who believed in him except one man, and you'll come to his name. And al-Sa'di noticed something else: that Allah didn't mention destroying Abraham's people with a punishment the way He destroyed the people of Noah, 'Aad and Thamud. And he says that what is mentioned in the Isra'iliyyat (reports taken from the People of the Scripture) about their destruction "depends, for being stated with certainty, on a proof from the Shari'ah, and none has been found." So we stop where the Qur'an stopped.
 
 But before he emigrates, there's one confrontation left. Not with the people this time. With the one above them.
 
@@ -537,7 +537,7 @@ The confrontation this time is with the head of the city. And Surah Al-Baqarah t
 
 [[2:258]]
 
-First thing: the Qur'an doesn't name him. It said [[2:258|the one who argued with Abraham about his Lord]], and that's all. The scholars of tafsir, such as Ibn Kathir and al-Sa'di, say he was Nimrod (al-Namrud), and Ibn Kathir says of him: "And he was the king of Babylon." Those are their words and we pass them on from them; the ayah was content with describing him. And it's as if there's a meaning in its leaving out his name: what matters about this man is what he did, he argued about his Lord. His name adds nothing for you.
+First thing: the Qur'an doesn't name him. It said [[2:258|the one who argued with Abraham about his Lord]], and that's all. The scholars of tafsir, such as Ibn Kathir, say he was Nimrod (al-Namrud), and Ibn Kathir says of him: "And he was the king of Babylon." Those are their words and we pass them on from them; the ayah was content with describing him. And it's as if there's a meaning in its leaving out his name: what matters about this man is what he did, he argued about his Lord. His name adds nothing for you.
 
 Second thing: why did he argue? The ayah answers: [[2:258|because Allah had given him kingship]]. In other words, what made him so bold against his Lord was his Lord's own favor on him. The kingship that should have made him grateful made him a tyrant. Ibn Kathir says: "And nothing drove him to this tyranny, this gross disbelief and this fierce stubbornness except his arrogance and the length of his time in kingship."
 
@@ -545,7 +545,7 @@ And when did this debate happen? The Qur'an doesn't say. Ibn Kathir reported fro
 
 And now the dialogue. Abraham began by describing his Lord: [[2:258|My Lord is the one who gives life and causes death]]. He chose something no created being is able to do. To bring life out of nothing, and to take it away.
 
-And the king answered: [[2:258|I give life and cause death]]. How? Al-Sa'di says he meant: I kill whoever I want to kill, and I spare whoever I want to spare. And that's a game played with words. Abraham is talking about creating life, and this man is talking about pardoning a condemned prisoner. Al-Sa'di calls it by its name: "a distortion and a falsification of what was meant."
+And the king answered: [[2:258|I give life and cause death]]. How? Al-Sa'di says he meant: I kill whoever I want to kill, and I spare whoever I want to spare. And that's a game played with words. Abraham is talking about creating life, and this man is talking about pardoning a condemned prisoner. Al-Sa'di says he was "being deceptive in his arguing, and saying something that isn't even fit to be a doubtful point, let alone a proof."
 
 And here, look at Abraham's intelligence. He could have stopped and explained to him the difference between the two meanings, and they'd have gone back and forth, with the king playing with words in front of his courtiers and the courtiers applauding. He didn't do that. He went to something that left no room for games:
 
@@ -553,7 +553,7 @@ And here, look at Abraham's intelligence. He could have stopped and explained to
 
 You say you have power over the universe? Go ahead. The sun comes up from here every day. Bring it up from over there, just once. And the sun is above everyone's head; everyone present can see it. There's no prisoner in it for you to pardon, and no prisoner for you to kill.
 
-And does this mean Abraham dropped his first argument because it was weak? No. Al-Sa'di says: "And this was not the Khalil moving from one proof to another," but rather binding the king to follow his own claim all the way to its end: if you really give life and cause death the way you say, then whoever gives life and causes death is the one who runs the universe, so run it. And Ibn Kathir says something close to it: the first stand was like the introduction to the second.
+And does this mean Abraham dropped his first argument because it was weak? No. Al-Sa'di says that he "kept the proof going with him," and that this was "binding him to carry his own proof through, if he was truthful in his claim," meaning going along with his words all the way to the end: if you really give life and cause death the way you say, then whoever gives life and causes death is the one who runs the universe, so run it. And Ibn Kathir says something close to it: the first stand was like the introduction to the second.
 
 And the result is one word: [[2:258|So the disbeliever was overwhelmed]]. Buhita means he was cut short, stunned, and found nothing to say. Ibn Kathir explains it: he was struck dumb and could not speak. And look at how the ayah changed what it calls him. At its start he was "the one who argued," the owner of kingship. And at its end he became "the disbeliever," literally "the one who disbelieved." The kingship fell away from his description, and the disbelief remained.
 
@@ -563,7 +563,7 @@ And take from the debate a lesson in how to talk. Abraham didn't tell the king "
 
 And the end of the ayah: [[2:258|and Allah does not guide the wrongdoing people]]. The argument got through in full, and the man was left speechless. But being left speechless is not the same as being guided. There are people who lose the argument and don't change.
 
-And now the question we ask every time: why Al-Baqarah? And why so briefly? Al-Baqarah told none of what came before. There are no smashed idols in it, no fire, and no "O my father." Look at where the ayah comes. Three ayahs before it is the Verse of the Throne (Ayat al-Kursi), the greatest ayah describing Allah: the Ever-Living, the Sustainer of all existence. And right after that is the ayah [[2:257|Allah is the ally of those who believe. He brings them out from darknesses into the light]]. And then come three stories, one after the other, all on one theme: life and death. The first is this one: a king claiming that he gives life and causes death. The second is a man who passed by a ruined town and wondered how Allah would bring it to life, so Allah caused him to die for a hundred years and then raised him. And the third is Abraham once again, asking to see how Allah gives life to the dead. Al-Sa'di says that the first story is one of the proofs of tawhid, and after it Allah mentioned "the proofs of the perfection of His power, of the resurrection and of the recompense." So Al-Baqarah wasn't telling Abraham's life story here. It was building a meaning: who holds life in His hand? And it took from his life the two moments that serve that meaning, and left the rest to other surahs.
+And now the question we ask every time: why Al-Baqarah? And why so briefly? Al-Baqarah told none of what came before. There are no smashed idols in it, no fire, and no "O my father." Look at where the ayah comes. Three ayahs before it is the Verse of the Throne (Ayat al-Kursi), the greatest ayah describing Allah: the Ever-Living, the Sustainer of all existence. And right after that is the ayah [[2:257|Allah is the ally of those who believe. He brings them out from darknesses into the light]]. And then come three stories, one after the other, all on one theme: life and death. The first is this one: a king claiming that he gives life and causes death. The second is a man who passed by a ruined town and wondered how Allah would bring it to life, so Allah caused him to die for a hundred years and then raised him. And the third is Abraham once again, asking to see how Allah gives life to the dead. Al-Sa'di says that the first story is one of the proofs of tawhid, and of the story of the birds he says that it holds "the greatest tangible proof of Allah's power and of His bringing the dead to life for the resurrection and the recompense." So Al-Baqarah wasn't telling Abraham's life story here. It was building a meaning: who holds life in His hand? And it took from his life the two moments that serve that meaning, and left the rest to other surahs.
 
 So in three ayahs, one after another, you see Abraham twice. Once saying to a king, {{2:258|My Lord is the one who gives life and causes death}}. And once saying to his Lord, {{2:260|show me how You give life}}. And that second one needs a chapter of its own, because there's a word in it we need to understand correctly.
 
@@ -643,9 +643,9 @@ When did this happen? The Qur'an doesn't specify. Ibn Kathir says the scholars o
 
 Look at exactly what he asked: [[2:260|show me how You give life to the dead]]. He didn't say "do You give life?" He said how. Someone who asks "whether" doesn't know. And someone who asks "how" knows that the thing happens, and wants to see the way it's done. Like saying to a skilled carpenter: show me how you make a door. You don't doubt he can make it. You just want to watch.
 
-So the question came from his Lord: [[2:260|Have you not believed]]? And Allah knows he believes. Al-Sa'di says the question was "to remove any doubtful notion about His Khalil." In other words, so that the answer would be written clearly in the Qur'an, and no one would come along later and think something wrong about Abraham.
+So the question came from his Lord: [[2:260|Have you not believed]]? And Allah knows he believes. Al-Qurtubi says that Allah asked him so that he would say "yes," "and so the matter was made complete and he was freed of all doubt." In other words, so that the answer would be written clearly in the Qur'an, and no one would come along later and think something wrong about Abraham.
 
-And the answer: [[2:260|Yes]]. In Arabic it's bala, one word that closes the matter. And after it, the reason: [[2:260|but only that my heart may be satisfied]]. The Arabic word, itmi'nan, is stillness, being at rest. The believing heart knows, and along with knowing it wants to be even more at rest. Al-Sa'di explains it in Abraham's voice: O Lord, I have believed that You have power over all things and that You give life to the dead, but I want my heart to be at rest "and to reach the level of the eye of certainty."
+And the answer: [[2:260|Yes]]. In Arabic it's bala, one word that closes the matter. And after it, the reason: [[2:260|but only that my heart may be satisfied]]. The Arabic word, itmi'nan, is stillness, being at rest. The believing heart knows, and along with knowing it wants to be even more at rest. Al-Sa'di explains it in Abraham's voice: O Lord, I have believed that You have power over all things and that You give life to the dead, but I want my heart to be at rest. And al-Sa'di says he loved to see it with his own eyes "so that he would attain the rank of the eye of certainty."
 
 What's the difference between the knowledge of certainty and the eye of certainty? You're sure Makkah exists, and you don't have a speck of doubt about it, even if you've never been there. That's the knowledge of certainty. And the day you stand in front of the Ka'bah and see it with your own eyes, you have something more. You weren't doubting before. But someone who has seen is not like someone who has heard.
 
@@ -661,15 +661,15 @@ Back to the ayah. His Lord answered him. And He didn't tell him, wait for the Da
 
 [[2:260|Take four birds and commit them to yourself]]
 
-[[2:260|commit them to yourself]]: the Arabic word is fa-surhunna, and Ibn Kathir reports from Ibn 'Abbas and others that it means "cut them up." And al-Sa'di says: gather them to you, slaughter them and tear them to pieces. In other words, take them to yourself first, get to know them, then cut them up.
+[[2:260|commit them to yourself]]: the Arabic word is fa-surhunna, and Ibn Kathir reports from Ibn 'Abbas and others that it means "cut them up." And al-Sa'di says: gather them to you, then tear them to pieces and mix their parts with one another. In other words, take them to yourself first, get to know them, then cut them up.
 
-And which birds were they? People love this question. And Ibn Kathir says the scholars of tafsir differed over it, then he says: "even though there is no benefit in specifying them." In other words, there's nothing to gain from pinning them down. And al-Sa'di says the same: "And He did not make clear which birds they were, so the sign is achieved with any kind of them." The Qur'an kept silent about what kind they were, so we keep silent.
+And which birds were they? People love this question. And Ibn Kathir says the scholars of tafsir differed over it, then he says: "even though there is no benefit in specifying them." In other words, there's nothing to gain from pinning them down. The Qur'an kept silent about what kind they were, so we keep silent.
 
 Then: [[2:260|put on each hill a portion of them]]. The Arabic word is jabal, a mountain, which Saheeh International renders as "hill." Spread them across the hilltops. A piece here and a piece there.
 
-Then: [[2:260|then call them - they will come to you in haste]]. Call out to them. Sa'y, "haste," is speed. Al-Sa'di says he did this, and called them, and they came to him quickly, and that the point isn't that they came walking on their feet: "Rather, they came flying, in the most complete state of life there could be."
+Then: [[2:260|then call them - they will come to you in haste]]. Call out to them. Sa'y, "haste," is speed. Al-Sa'di says: "They gain complete life, and come to you with this strength and swiftness of flight."
 
-And why in this particular way? Al-Sa'di lists the reasons for you, and they're all so that no other possibility remains. Four, not one. All of them cut to pieces. On the tops of the hills, so that the thing is plain to see, from near and from far. And far away from him, so that no one could say he played a trick with his hand. And he is the one who calls them himself, and they come to him.
+And why in this particular way? It's all so that no other possibility remains. Four, not one. All of them cut to pieces. On the tops of the hills, so that the thing is plain to see, from near and from far, and al-Sa'di says they were "from the mountains near him." And before that he gathered them to himself, and al-Sa'di says: "so that it would be within your sight and witnessing, and at your hands." And he is the one who calls them himself, and they come to him.
 
 And the close of the ayah: [[2:260|And know that Allah is Exalted in Might and Wise]]. Exalted in Might: nothing is beyond His power. And Wise in what He does, and part of that is answering His Khalil in what he asked for.
 
@@ -783,7 +783,7 @@ And the description itself tells them apart. The son of the sacrifice is forbear
 
 The question left for this part: why As-Saffat? Why didn't any other surah tell this scene, not even the surah named after Abraham?
 
-Look at the surah's name and its opening. As-Saffat: angels standing in rows, waiting for the command. And at its end they say of themselves that they are the ones lined up in rows, and that they are the ones who exalt Allah. A surah about creatures all standing ready for Allah's command. And in the middle it brings the prophets one by one, and closes each story with peace upon him and a sentence about the doers of good. Ibn 'Ashur says of these messengers that Abraham among them is "the messenger of the hanif religion, which is the seed of the good tree, the tree of Islam." And the word at the heart of the story of the sacrifice is aslama, "they submitted." So the surah that opens with angels surrendered to their Lord's command brought from Abraham's life the moment in which he and his son submitted. This is the meaning of Islam, whose name it carries, drawn in a father and a son.
+Look at the surah's name and its opening. As-Saffat: angels standing in rows, waiting for the command. And at its end they say of themselves that they are the ones lined up in rows, and that they are the ones who exalt Allah. A surah about creatures all standing ready for Allah's command. And in the middle it brings the prophets one by one, and closes most of their stories with peace upon him and a sentence about the doers of good. Ibn 'Ashur says of these messengers that Abraham among them is "the messenger of the hanif religion, which is the seed of the good tree, the tree of Islam." And the word at the heart of the story of the sacrifice is aslama, "they submitted." So the surah that opens with angels surrendered to their Lord's command brought from Abraham's life the moment in which he and his son submitted. This is the meaning of Islam, whose name it carries, drawn in a father and a son.
 
 And that's why the story in As-Saffat didn't stop at the ram. It went on: [[37:113|And We blessed him and Isaac]]. And it closed with a sentence that holds a warning: [[37:113|But among their descendants is the doer of good and the clearly unjust to himself]]. In other words, let no one rely on being one of Abraham's children. The descendants include this kind and that kind.
 
@@ -1065,7 +1065,7 @@ And look at where the ayah comes. Before it there's talk about wishful thinking,
 
 [[16:120|was a comprehensive leader]]: the Arabic says kana ummah, literally "he was a nation," which Saheeh International renders as "a comprehensive leader." One man, and the ayah calls him a nation. Ibn 'Ashur says there are two meanings in it. The first is that in his virtue and perfection he was "on the level of a whole nation." And the second is that he was a nation by himself in religion, "because at the time he was sent there was no one besides him who affirmed the oneness of Allah." Remember the hadith? "There is no believer on the face of the earth other than me and you." One man carrying a whole religion on his back. And al-Sa'di explains it: "a leader who gathered in himself the qualities of good, guiding and guided."
 
-And [[16:120|devoutly obedient to Allah]]: the Arabic word is qanit, meaning obedient and constant in obedience. And [[16:120|inclining toward truth]]: you've come across it, the hanif, the one who turns away from falsehood toward the truth. And this is the description that clings to him most closely. Every time the Qur'an says "the religion of Abraham," it says hanif right after it.
+And [[16:120|devoutly obedient to Allah]]: the Arabic word is qanit, meaning obedient and constant in obedience. And [[16:120|inclining toward truth]]: you've come across it, the hanif, the one who turns away from falsehood toward the truth. And this is the description that clings to him most closely. Most times the Qur'an says "the religion of Abraham," it says hanif right after it.
 
 And [[16:121|grateful for His favors]]. An-Nahl is called the surah of blessings: from its start it counts out Allah's blessings, the livestock, the rain, the sea and the bees. And at its end it brings you someone who was grateful. So An-Nahl took from Abraham the face of the grateful man, just as Surah Ibrahim took his supplication, because it's about being grateful for a favor or denying it.
 
@@ -1103,7 +1103,7 @@ In Madinah, long years after Abraham (peace be upon him), an argument broke out 
 
 [[3:65]]
 
-The argument is so simple that the ayah closed it with [[3:65|Then will you not reason]]. The Torah came down after him. And the Gospel came down after him. So how could he be following a religion that came after him? Al-Sa'di says that Judaism and Christianity "were only founded after the Khalil." This isn't something that needs scholarship; it only needs common sense.
+The argument is so simple that the ayah closed it with [[3:65|Then will you not reason]]. The Torah came down after him. And the Gospel came down after him. So how could he be following a religion that came after him? Al-Sa'di says: "And the Torah and the Gospel were only sent down after Abraham, so how can they attribute Abraham to themselves when he came before them?" This isn't something that needs scholarship; it only needs common sense.
 
 And then the verdict:
 
@@ -1139,7 +1139,7 @@ And when the People of the Scripture said to the Muslims, {{2:135|Be Jews or Chr
 
 [[2:135-136]]
 
-And this is the distinction that al-Sa'di says belongs to the Muslims in particular: that the religion of Abraham is the hanif way "in which there is belief in all the messengers and all the Books." A Muslim doesn't need to deny Moses in order to love Jesus, or to deny Jesus in order to follow Muhammad ﷺ. He says: [[2:136|We make no distinction between any of them]]. And Ali 'Imran repeats the same list, and Abraham's name is the first name in it. And Surah Ash-Shura (The Consultation) says that the religion ordained for us is the very same one: [[42:13|and what We enjoined upon Abraham and Moses and Jesus - to establish the religion and not be divided therein]]. And Surah Al-Ahzab (The Confederates) mentions the covenant that was taken from the prophets, and names five of them: [[33:7|and from you and from Noah and Abraham and Moses and Jesus, the son of Mary]]. Our Prophet ﷺ is the first of them to be mentioned, and Abraham is in the middle of them.
+And this is the distinction that al-Sa'di says is "the distinguishing mark of the Muslims, which they alone have": belief in all the messengers, and the ayah, in his words, "includes belief in all the messengers, and all the Books." A Muslim doesn't need to deny Moses in order to love Jesus, or to deny Jesus in order to follow Muhammad ﷺ. He says: [[2:136|We make no distinction between any of them]]. And Ali 'Imran repeats the same list, and Abraham's name is the first name in it. And Surah Ash-Shura (The Consultation) says that the religion ordained for us is the very same one: [[42:13|and what We enjoined upon Abraham and Moses and Jesus - to establish the religion and not be divided therein]]. And Surah Al-Ahzab (The Confederates) mentions the covenant that was taken from the prophets, and names five of them: [[33:7|and from you and from Noah and Abraham and Moses and Jesus, the son of Mary]]. Our Prophet ﷺ is the first of them to be mentioned, and Abraham is in the middle of them.
 
 And now the most important question in the last chapter: what did Allah command our Prophet ﷺ to take from Abraham?
 

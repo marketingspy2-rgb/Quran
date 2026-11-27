@@ -72,7 +72,7 @@
     {"title": "The staff: a snake, a jann, or a serpent?", "refs": ["20:20|فإذا هي حية تسعى", "27:10|تهتز كأنها جان", "7:107|فإذا هي ثعبان مبين"], "note": "At the Mount, before Moses alone: a snake (hayyah), and it writhes like a jann, which is the small, quick snake. And before Pharaoh: a serpent (thu'ban), which is the big one. Al-Baghawi reports, in reconciling these, that it had the size of the serpent and the speed of the jann."},
     {"title": "The white hand in three wordings", "refs": ["20:22|واضمم يدك إلى جناحك", "27:12|وأدخل يدك في جيبك", "28:32|اسلك يدك في جيبك"], "note": "The jayb is the opening of the garment at the chest, and the janah ('wing') is the upper arm and the side. Ta-Ha said 'draw in,' An-Naml said 'put,' and Al-Qasas said 'insert' and added drawing in the arm against fear. And the result in all three is in the same words: white without disease."},
     {"title": "Who said: 'a learned magician'?", "refs": ["26:34|قال للملإ حوله إن هذا لساحر عليم", "7:109|قال الملأ من قوم فرعون إن هذا لساحر عليم"], "note": "In Ash-Shu'ara' it is Pharaoh who said it to his chiefs, and in Al-A'raf it is the chiefs who said it. Both happened: the big man throws out the phrase, and those around him repeat it as if it were their own opinion. Ash-Shu'ara' is a surah of confrontation with Pharaoh himself, so it attributes it to him, and Al-A'raf tells of the chiefs in every nation, so it attributes it to them."},
-    {"title": "The magicians' prostration: who is named first?", "refs": ["7:121-122", "26:47-48", "20:70|آمنا برب هارون وموسى"], "note": "In Al-A'raf and Ash-Shu'ara': the Lord of the worlds, the Lord of Moses and Aaron. And in Ta-Ha: in the Lord of Aaron and Moses. The words are the same, and the ayahs of Ta-Ha all end in the long vowel 'a,' so Moses' name (Musa) came at the end of the ayah, in keeping with the pattern of the surah."},
+    {"title": "The magicians' prostration: who is named first?", "refs": ["7:121-122", "26:47-48", "20:70|آمنا برب هارون وموسى"], "note": "In Al-A'raf and Ash-Shu'ara': the Lord of the worlds, the Lord of Moses and Aaron. And in Ta-Ha: in the Lord of Aaron and Moses. The words are the same, and most of the ayahs of Ta-Ha end in the long vowel 'a,' so Moses' name (Musa) came at the end of the ayah, in keeping with the pattern of the surah."},
     {"title": "The magicians' reply to the threat", "refs": ["7:125|إنا إلى ربنا منقلبون", "26:50|لا ضير إنا إلى ربنا منقلبون", "20:72|فاقض ما أنت قاض"], "note": "Al-A'raf gave you the basic sentence, Ash-Shu'ara' added the words 'No harm' before it, and Ta-Ha spelled out the full reply, with an open challenge to Pharaoh in it. The longer the scene in the surah, the longer their reply."}
   ],
   "sensitive": [
@@ -97,7 +97,7 @@
     "Al-Biqa'i, Nazm al-Durar: the aim of Surah Al-Qasas, the aim of Surah An-Naml, the aim of Surah Ta-Ha, and the aim of Surah Ash-Shu'ara'",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-Qasas 15 and 25, Ta-Ha 27 and 70, Yunus 92",
     "Al-Baghawi, Ma'alim al-Tanzil: Ta-Ha 20",
-    "Sahih al-Bukhari, hadith no. 1931 (fasting on 'Ashura'), no. 2576 (which of the two terms Moses completed), no. 3021 (may Allah have mercy on Moses), and no. 3271 (Asiyah, the wife of Pharaoh)"
+    "Sahih al-Bukhari, hadith no. 2004 (fasting on 'Ashura'), no. 2684 (which of the two terms Moses completed), no. 3150 (may Allah have mercy on Moses), and no. 3411 (Asiyah, the wife of Pharaoh)"
   ]
 }
 ```
@@ -638,7 +638,7 @@ And here An-Naml does something no other surah does. It jumps from the valley to
 
 No conversation with Pharaoh, no magicians, no sea. Just the summary: the signs came to them, clear for the eye to see, and they said "magic." And then the sentence that uncovers what was in their chests: [[27:14|And they rejected them, while their selves were convinced thereof, out of injustice and haughtiness]]. Juhud is denying something while you know it's true. Inside they were certain, but injustice and arrogance held them back.
 
-And why didn't An-Naml carry on to the drowning? Al-Biqa'i answered: the surah didn't mention Pharaoh's drowning "because its aim is to display knowledge and wisdom, not crushing force and vengeance." An-Naml wants to show you that the problem with Pharaoh and his people wasn't a lack of knowledge. They knew. The problem was something else. And right after that it moves on to David (Dawud) and Solomon (Sulayman), peace be upon them, who were given knowledge and were grateful.
+And why didn't An-Naml carry on to the drowning? Al-Biqa'i says of the surah's aim: "Its greatest aim is to display knowledge and wisdom, just as the aim of the one before it was to display crushing force and vengeance." An-Naml wants to show you that the problem with Pharaoh and his people wasn't a lack of knowledge. They knew. The problem was something else. And right after that it moves on to David (Dawud) and Solomon (Sulayman), peace be upon them, who were given knowledge and were grateful.
 
 Moses now has two signs with him, and he knows what's required. And what's required is heavy. And before he moves, he has words he wants to say to his Lord.
 
@@ -1462,7 +1462,7 @@ And Az-Zukhruf:
 
 [[43:49]]
 
-Look at the difference. In Al-A'raf they called him: O Moses. And in Az-Zukhruf: [[43:49|O magician]]. Even while they needed him and were begging him, they called him a magician! And both happened, since the signs came more than once. Al-A'raf passed on the request, and Az-Zukhruf passed on the title they wouldn't give up even while they were asking.
+Look at the difference. In Al-A'raf they called him: O Moses. And in Az-Zukhruf: [[43:49|O magician]]. Even while they needed him and were begging him, they called him a magician! Al-Sa'di says it was either mockery, or, in their eyes, praise, because they used to call their learned men magicians. And both happened, since the signs came more than once. Al-A'raf passed on the request, and Az-Zukhruf passed on the title they wouldn't give up even while they were asking.
 
 [[7:134|invoke for us your Lord]]. Your Lord, yours. They didn't say "our Lord." They knew he had a Lord who hears and answers, and they asked Him, and they didn't want to count themselves as His.
 
@@ -1478,7 +1478,7 @@ And Az-Zukhruf has the same final words: [[43:50]].
 
 This cycle repeated: punishment, "O Moses, pray for us," a promise, relief, breaking the promise. And each time greater than its sister.
 
-How many signs were there? The Qur'an said nine, and didn't count them in one place. Al-Sa'di counted them in his tafsir of Al-Isra': the staff and the hand, and the flood, the locusts, the lice, the frogs and the blood, and he added to them the plague (al-rijz) and the parting of the sea. The scholars of tafsir have more than one view about which the nine are, and what's clear from the ayahs themselves is the first seven, which came with their names.
+How many signs were there? The Qur'an said nine, and didn't count them in one place. Al-Sa'di counted them in his tafsir of Al-Isra': the serpent and the staff, and the flood, the locusts, the lice, the frogs and the blood, and he added to them the plague (al-rijz) and the parting of the sea. The scholars of tafsir have more than one view about which the nine are, and what's clear from the ayahs themselves is the first seven, which came with their names.
 
 And Surah Al-Qamar (The Moon), which passes quickly over the nations, condensed all this into two ayahs:
 
@@ -1774,7 +1774,7 @@ And the third: warning. And this came outright in a surah from the very first re
 
 [[73:15-16]]
 
-[[73:15|just as We sent to Pharaoh a messenger]]. "Just as." A direct comparison. You, people of Makkah, a messenger has come to you, just as a messenger came to Pharaoh. And you know what happened to him: [[73:16|so We seized him with a ruinous seizure]]. Wabil, "ruinous," means heavy and severe. And al-Sa'di says it clearly: "And beware of disbelieving, and so disobeying your messenger, and so becoming like Pharaoh."
+[[73:15|just as We sent to Pharaoh a messenger]]. "Just as." A direct comparison. You, people of Makkah, a messenger has come to you, just as a messenger came to Pharaoh. And you know what happened to him: [[73:16|so We seized him with a ruinous seizure]]. Wabil, "ruinous," means heavy and severe. And al-Sa'di says it clearly: "And beware of being ungrateful for it... and so disobeying your messenger, and so becoming like Pharaoh."
 
 And this explains for you why each surah told it in its own way. Because each surah came down in a situation, and deals with something.
 

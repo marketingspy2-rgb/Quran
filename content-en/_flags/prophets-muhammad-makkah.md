@@ -18,4 +18,4 @@
 - [attribute] ch. 10, 52:48 "in Our eyes" : Saheeh wording kept, and al-Sa'di's explanation ("in Our sight, and in Our protection, and with care") translated as given, without further interpretation.
 - [ruling] ch. 8, An-Nahl 106 (concession for one forced to say a word of disbelief) and ch. 3 (night prayer obligatory for a year, then voluntary): translated as in the Arabic, no additions.
 - [term] fitnah (29:2, 17:60) rendered "trial/test" as the Arabic explains; sakinah "tranquillity"; ulu al-'azm "those of determination"; fitrah, rak'ah, Namus, Jahiliyyah, irhasat glossed once.
-- [source] json "sources" and "sensitive": hadith numbers follow "the tool's numbering (idInBook)" as the Arabic says; kept exactly.
+- [source] json "sources": after review the al-Bukhari and Muslim numbers were converted to the standard numbering (Fath al-Bari / Fu'ad 'Abd al-Baqi) and "by the tool's numbering" dropped; English mirrors it. The "sensitive" notes in the Arabic still cite "the tool's numbering" (al-Bukhari 3 and 4, Muslim 316); kept exactly, for the reviewer.
