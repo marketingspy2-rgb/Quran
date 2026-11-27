@@ -1,0 +1,9 @@
+- [attribute] 36:30 "How regretful for the servants": the Arabic states that the regret is not an attribute of Allah ("Allah is far above that") and gives Ibn 'Uthaymeen's reading; translated faithfully.
+- [attribute] 36:5 al-Muyassar "the Exalted in Might in His vengeance ... the Merciful to those who repent": translated literally; "fears the Compeller" (*al-Jabbar*) kept as the story's contrast.
+- [aqidah] 36:7-8 al-Sa'di: "the word only came into effect upon them after the truth was offered to them and they rejected it; then they were punished by having their hearts sealed": translated faithfully.
+- [hadith] "The heart of the Qur'an is Ya-Sin" (al-Tirmidhi): the Arabic says many scholars of hadith judged it weak; rendered "da'if (weak)", editorial note kept.
+- [hadith] "Whoever starts a good practice in Islam..." (Muslim 1017) and "O Banu Salimah, your homes: your footprints are recorded" (Muslim), with Ibn Kathir's remark that the occasion-of-revelation report is strange since the surah is Makkan: translated faithfully.
+- [other] the meaning of "Ya-Sin" as "O human being" (Ibn 'Abbas via Ibn Kathir): kept with the editorial note.
+- [arabic] 36:12 *atharahum*: Saheeh "what they left behind"; the story's word "traces" (footsteps, lasting effects) explained in prose.
+- [arabic] 36:13 *qaryah*: prose uses "town" (as in episodes 2 and 3); one parenthesis notes Saheeh's "city".
+- [other] tokens added for quotes without tashkeel: 41:42 (inside Ibn Kathir's words), 37:181, and Ya-Sin phrases discussed in «».

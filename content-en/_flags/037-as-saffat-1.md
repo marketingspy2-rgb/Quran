@@ -1,0 +1,8 @@
+- [hadith] "Will you not line up the way the angels line up before their Lord?" ... "They complete the front rows first, and they stand close together in the row" (Muslim and others, via Ibn Kathir): translated faithfully.
+- [arabic] 37:22 *azwajahum*: the story says "not only wives"; Saheeh has "their kinds", so one sentence explains the usual meaning "their spouses".
+- [arabic] 37:40 *al-mukhlasin* with fatha on the lam ("made pure"): explained in prose; Saheeh's "the chosen servants" kept in the tokens and title.
+- [arabic] 37:23 "guide them to the path of Hellfire": the story's irony ("not guided to the truth, so they are 'guided' to the Fire") carries into English through Saheeh's "guide"; the prep's WORD marker (7:159) was wrong and dropped.
+- [arabic] 37:27 vs 37:50: same Arabic verb *yatasa'alun*; Saheeh renders "blaming each other" in 37:27 and "inquiring of each other" in 37:50; the story's contrast was rendered with the 37:27 token.
+- [other] "Ask us for something other than this" (Abu Jahl, from the Sad episode) is not an ayah; kept in quotes.
+- [other] uncited quotes without tashkeel made into tokens: 37:165-166, 38:83, 40:57, 44:43-44, 43:22, 37:102, and the phrases of 37:1-74 discussed in «».
+- [aqidah] the explanation of shooting stars as thrown at devils (37:6-10): translated as is.

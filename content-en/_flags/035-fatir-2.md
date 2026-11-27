@@ -1,0 +1,8 @@
+- [attribute] *al-Ghani*, *al-Hamid* (35:15): al-Sa'di's explanations ("praised in His essence, His names, His attributes and His actions"; "the Praiseworthy in His richness, the Rich in His praiseworthiness") translated literally.
+- [attribute] *al-Shakur* (35:30; Saheeh "Appreciative"): the story says "Allah thanks His servant"; rendered literally ("He thanks", "the Thankful") with al-Sa'di's explanation; the Arabic's editorial note on the meaning of the name kept.
+- [arabic] 35:15 *al-fuqara'* ("the poor"; Saheeh "those in need"): one sentence explains the usual meaning, since the story contrasts it with money.
+- [arabic] 35:29 *tijarah* ("trade"; Saheeh "a profit"): the story's point about the merchants of Makkah depends on "trade", so the literal meaning is explained with the token unchanged.
+- [arabic] 35:27 *judad* and *gharabib* (Saheeh "tracts", "extremely black"): explained in prose with the Ibn Kathir quotes.
+- [term] *al-'ulama'* in 35:28 (Saheeh "those who have knowledge"): the Arabic widens it to anyone who reflects on creation; kept, with the editorial note.
+- [other] Ibn Mas'ud "Knowledge is not a matter of narrating a lot ..." is given in the Arabic as "narrated from" him; kept that way. Ibn Jarir in the sources rendered "al-Tabari" per the brief.
+- [other] tokens added for quotes without tashkeel: 36:11, 35:34.
