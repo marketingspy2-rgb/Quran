@@ -496,7 +496,7 @@ And the fourth call:
 
 [[7:35]]
 
-Compare it with the promise in Al-Baqarah on the day of the descent. The same beginning, [[7:35|if there come to you]], and the same ending, [[7:35|there will be no fear concerning them, nor will they grieve]]. The promise Adam heard as he was coming down, Al-A'raf repeats to his children by name: the guidance you were promised is the messengers. And all the stories of the prophets you'll read in this section, from Noah (Nuh) onwards, are the fulfillment of this promise.
+Compare it with the promise in Al-Baqarah on the day of the descent. The same beginning, [[7:35|if there come to you]], and the same ending, [[7:35|there will be no fear concerning them, nor will they grieve]]. The promise Adam heard as he was coming down, Al-A'raf repeats to his children by name: the guidance you were promised is the messengers. And all the stories of the prophets you'll read in this section, from Noah (Nuh) onwards, are the fulfilllment of this promise.
 
 And Al-A'raf didn't leave the children of Adam at this. Near its end it comes back to them with another scene:
 

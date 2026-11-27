@@ -44,7 +44,7 @@ Think about it. Every night, you switch off. You don't hear, you don't feel, you
 
 {{78:10-11|And made the night as clothing And made the day for livelihood}}.
 
-Al-Muyassar says the night covers you "as a garment covers the one who wears it." And Ibn 'Uthaymeen describes something he saw with his own eyes: "When you go up in an airplane and it climbs, after the sun has set on the surface of the earth," he says, "you find the earth as if it had been dressed in a black garment." Try this next time you're travelling at night. Look out of the window. The whole earth is wearing a black robe.
+Al-Muyassar says the night covers you "as a garment covers the one who wears it." And Ibn 'Uthaymeen describes something he saw with his own eyes: "When you go up in an airplane and it climbs, after the sun has set on the surface of the earth," he says, "you find the earth as if it had been dressed in a black garment." Try this next time you're traveling at night. Look out of the window. The whole earth is wearing a black robe.
 
 And "the day for livelihood": Ibn 'Uthaymeen says, "people live in it, seeking their provision."
 

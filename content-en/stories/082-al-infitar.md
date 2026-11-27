@@ -62,7 +62,7 @@ So how do you live, knowing this? Al-Sa'di says: "What befits you is to honor th
 
 {{82:13-16|Indeed, the righteous will be in pleasure. And indeed, the wicked will be in Hellfire. They will [enter to] burn therein on the Day of Recompense. And never therefrom will they be absent}}.
 
-Al-Sa'di says that "the righteous" (*al-abrar*) are "those who fulfill the rights of Allah and the rights of His servants." And "the wicked" (*al-fujjar*) are "those whose hearts were wicked, so their deeds were wicked." In other words, wickedness starts in the heart, and then comes out through the hands.
+Al-Sa'di says that "the righteous" (*al-abrar*) are "those who fulfilll the rights of Allah and the rights of His servants." And "the wicked" (*al-fujjar*) are "those whose hearts were wicked, so their deeds were wicked." In other words, wickedness starts in the heart, and then comes out through the hands.
 
 And al-Sa'di says something else: that the pleasure of the righteous isn't only in the Hereafter. He says: "Their reward is bliss in the heart, the soul and the body, in the abode of this world, in the abode of the *barzakh*, and in the Abode of Permanence." The *barzakh* is the stage between death and the Resurrection. In other words, even in this world, the heart of a righteous person is at rest.
 

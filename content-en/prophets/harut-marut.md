@@ -95,7 +95,7 @@ Pay attention to the word. They accused him of magic. And the Qur'an didn't say 
 
 And after it the Qur'an puts the charge where it belongs: [[2:102|but the devils disbelieved, teaching people magic]]. The disbelief is with the devils, not with Solomon, and the proof is right in front of you: they are the ones who teach people magic. And al-Sa'di says this is "part of their leading astray and their eagerness to mislead the children of Adam."
 
-And here is something that concerns you. A prophet who died centuries ago, who can't defend himself, and an ugly rumour goes around about him among whole nations. Then a Qur'an comes down that will be recited until the Day of Resurrection, and the first thing it does on the subject is clear his name. A short sentence, and the charge is over. Allah defends His allies, even after centuries. So don't worry about what people say about you if you're in the right.
+And here is something that concerns you. A prophet who died centuries ago, who can't defend himself, and an ugly rumor goes around about him among whole nations. Then a Qur'an comes down that will be recited until the Day of Resurrection, and the first thing it does on the subject is clear his name. A short sentence, and the charge is over. Allah defends His allies, even after centuries. So don't worry about what people say about you if you're in the right.
 
 But the ayah didn't stop at the devils. The magic they followed had a second source, and the ayah names it and names its place, and mentions two names that come in the Qur'an only here.
 
@@ -145,7 +145,7 @@ And Ibn Kathir went on with a sentence that works as a rule for this whole subje
 
 And Ibn 'Ashur is harsher than him. He says: "And the storytellers have a mythical story here, among the fabrications of the Jews in their later myths, which some scholars of tafsir got used to mentioning." And he mentions that the careful scholars, among whom he named Ibn Kathir and al-Qurtubi, pointed to its being a lie.
 
-And beyond what the scholars of tafsir said, the story itself clashes with the ayah we read a moment ago: {{66:6|they do not disobey Allah in what He commands them}}. The angels are honoured servants, and this story attributes to them what doesn't befit them. So the safest thing for your religion is to leave it.
+And beyond what the scholars of tafsir said, the story itself clashes with the ayah we read a moment ago: {{66:6|they do not disobey Allah in what He commands them}}. The angels are honored servants, and this story attributes to them what doesn't befit them. So the safest thing for your religion is to leave it.
 
 And notice something in the Qur'an's way. It mentioned the two names, mentioned the place, and mentioned a single sentence of what they said. And it didn't say when they came down, or how long they stayed, or where they went. Why? Because the ayah isn't about Harut and Marut. The ayah is about people who threw away Allah's Book and went looking for magic. Harut and Marut came in a parenthetical sentence so you'd know that even the second source of magic was telling them "do not disbelieve," and they didn't listen.
 
@@ -191,7 +191,7 @@ And the ayah ends in the language of the market:
 
 [[2:102|purchased]]. Al-Sa'di: "That is, desired magic the way a buyer desires goods." And buying involves paying. What did they pay? The ayah answers: [[2:102|And wretched is that for which they sold themselves]]. The Arabic *sharaw* here means "sold." They sold themselves. And the word for "share," *khalaq*, Ibn 'Ashur explains: "And *khalaq* is a portion of good specifically." And Ibn Kathir transmits from Ibn 'Abbas that it is the portion. In other words, whoever buys magic has no portion of good in the Hereafter at all. He paid his whole self, and took something that harms him and doesn't benefit him. That's the worst deal you could imagine.
 
-And notice something strange at the end of the ayah. It said [[2:102|But the Children of Israel certainly knew]], and then a few words later [[2:102|if they only knew]]. Did they know or didn't they? Al-Sa'di resolves it: what is denied is the knowledge that "bears fruit in action." They knew the information, but it didn't reach the place that changes behaviour. And this takes you back to the start of the story: [[2:101|as if they did not know]]. It began with knowledge that didn't benefit, and ended with knowledge that didn't benefit.
+And notice something strange at the end of the ayah. It said [[2:102|But the Children of Israel certainly knew]], and then a few words later [[2:102|if they only knew]]. Did they know or didn't they? Al-Sa'di resolves it: what is denied is the knowledge that "bears fruit in action." They knew the information, but it didn't reach the place that changes behavior. And this takes you back to the start of the story: [[2:101|as if they did not know]]. It began with knowledge that didn't benefit, and ended with knowledge that didn't benefit.
 
 And after it, a short ayah with the door that was open to them:
 

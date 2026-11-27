@@ -34,7 +34,7 @@ What they say to you, they said to every messenger before you. The very same wor
 
 Al-Sa'di says: "Since their hearts resembled each other in disbelief, their words resembled each other."
 
-And do you remember this whole part of the Qur'an? {{43:23|Indeed, we found our fathers}}: the people of luxury said it in every town. {{45:25|Bring [back] our forefathers}} in Al-Jathiyah, and {{44:36|Then bring [back] our forefathers}} in Ad-Dukhan: the people of Makkah said that. And {{41:14|If our Lord had willed, He would have sent down the angels}}: 'Ad and Thamud said that one.
+And do you remember this whole part of the Qur'an? {{43:23|Indeed, we found our fathers}}: the people of luxury said it in every town. {{45:25|Bring [back] our forefathers}} in Al-Jathiyah, and {{44:36|Then bring [back] our forefathers}} in Ad-Dukhan: the people of Makkah said that. And {{41:14|If our Lord had willed, He would have sent down the angels}}: 'Aad and Thamud said that one.
 
 The same sentences. Because the hearts are the same.
 

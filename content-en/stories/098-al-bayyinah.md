@@ -46,7 +46,7 @@ Al-Sa'di says something important here: "The scriptures all came with one founda
 
 And {{98:5|sincere to Him in religion}} means that all your worship is for Allah, not for people. And *hunafa'*, "inclining to truth," means, as al-Sa'di explains: "turning away from all the religions that oppose the religion of tawhid," the belief in the oneness of Allah. And al-Muyassar says: "turning away from shirk (associating partners with Allah) towards faith."
 
-And why mention prayer and zakah (obligatory charity) in particular? Al-Sa'di says: "because of their virtue and their honour." Prayer is your relationship with your Lord, and zakah is your relationship with people.
+And why mention prayer and zakah (obligatory charity) in particular? Al-Sa'di says: "because of their virtue and their honor." Prayer is your relationship with your Lord, and zakah is your relationship with people.
 
 And notice: the word *qayyimah*, "correct," came twice. First "correct writings," then "the correct religion." And one of the surah's names comes from it. It's as if the whole surah is about what is straight: a straight Book, and a straight religion.
 

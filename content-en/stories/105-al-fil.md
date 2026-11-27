@@ -4,7 +4,7 @@
 
 A story about an army that never arrived.
 
-In Quraysh you saw caravans travelling through the desert in safety, while people all around them were being snatched away. And a question was left over: why did the Arabs respect the Sanctuary (*al-Haram*, the sacred area around the Ka'bah) and its people that much?
+In Quraysh you saw caravans traveling through the desert in safety, while people all around them were being snatched away. And a question was left over: why did the Arabs respect the Sanctuary (*al-Haram*, the sacred area around the Ka'bah) and its people that much?
 
 The answer is in this surah. And the story happened in the year the Prophet ﷺ was born. Al-Sa'di says this, and Ibn Kathir says it is "according to the best-known of the views."
 

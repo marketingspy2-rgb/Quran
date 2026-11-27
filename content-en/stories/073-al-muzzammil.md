@@ -110,7 +110,7 @@ And why Pharaoh in particular? Because Quraysh saw themselves as strong. And Pha
 
 {{73:17|Then how can you fear, if you disbelieve, a Day that will make the children white- haired}}.
 
-A day that turns children into grey-haired old men. A small child, his hair black, goes grey from the terror. Al-Muyassar says: "In it small children turn grey, from the severity of its terror and distress."
+A day that turns children into gray-haired old men. A small child, his hair black, goes gray from the terror. Al-Muyassar says: "In it small children turn gray, from the severity of its terror and distress."
 
 {{73:18-19|The heaven will break apart therefrom; ever is His promise fulfilled Indeed, this is a reminder, so whoever wills may take to his Lord a way}}.
 
@@ -134,7 +134,7 @@ And He mentions the reasons, and see how precise they are:
 
 {{73:20|He has known that there will be among you those who are ill and others traveling throughout the land seeking [something] of the bounty of Allah and others fighting for the cause of Allah}}.
 
-Three kinds of people. The sick. The one who travels looking for his livelihood, trading and working. And the one who fights in Allah's cause. Allah knows your circumstances. He knows you're worn out, or travelling, or busy with something great. Al-Sa'di says: "So to Allah be the praise and the thanks, who has not placed any hardship upon the Ummah in religion; rather, He made His law easy, and took into account the circumstances of His servants."
+Three kinds of people. The sick. The one who travels looking for his livelihood, trading and working. And the one who fights in Allah's cause. Allah knows your circumstances. He knows you're worn out, or traveling, or busy with something great. Al-Sa'di says: "So to Allah be the praise and the thanks, who has not placed any hardship upon the Ummah in religion; rather, He made His law easy, and took into account the circumstances of His servants."
 
 And notice that Allah mentioned the one who works and seeks his livelihood right next to the one who fights in Allah's cause. In other words, your lawful work, as you toil for your children, Allah has mentioned in the Qur'an as an accepted excuse.
 
@@ -174,7 +174,7 @@ And before you go: if you got up tonight for just ten minutes before dawn, which
 - The Prophet's ﷺ recitation ("He would recite a surah and recite it in measured tones..." from Hafsah, Sahih Muslim (733), and "it was drawn out" from Anas in al-Bukhari), Ibn Mas'ud's words ("Do not scatter it like scattering sand...," reported by al-Baghawi), the two views on "heavy" ("that is, acting upon it," and "heavy at the time it comes down, because of its greatness"), the hadith of Zayd ibn Thabit ("it almost crushed my thigh"), 'A'ishah's words to Sa'd ibn Hisham ("until their feet swelled"), and Ibn 'Abbas's words ("Between its beginning and its end there was close to a year"): Ibn Kathir. (The hadith numbers and the grade of the reports on the time span need confirming.)
 - The hadith "Which of you loves his heir's wealth more than his own wealth?": Sahih al-Bukhari.
 - "A *murattal* mouth, meaning one whose teeth are set apart," and "that his inner self should grow in purity by it, which would strengthen his readiness to receive the revelation": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
-- The reason for the name, "Stand for half the night, or take a little away...," "And recite the Qur'an slowly and unhurriedly...," "because the heart is free of the busyness of this world," "So rely on Him, and entrust your affairs to Him," "loathsome food that sticks in the throats and cannot be swallowed," and "In it small children turn grey...": al-Muyassar.
+- The reason for the name, "Stand for half the night, or take a little away...," "And recite the Qur'an slowly and unhurriedly...," "because the heart is free of the busyness of this world," "So rely on Him, and entrust your affairs to Him," "loathsome food that sticks in the throats and cannot be swallowed," and "In it small children turn gray...": al-Muyassar.
 - The aim of the surah, and its link to the end of Al-Jinn ("the glorification of the revelation"): al-Biqa'i, Nazm al-Durar.
 - Editorial notes that need review: the comparison between "Arise and warn" and "Arise [to pray] the night"; likening standing at night to training before lifting a weight; comparing the opening with the ending; and the link between the endings of Al-Muddaththir and Al-Muzzammil.
 

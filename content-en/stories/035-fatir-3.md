@@ -168,7 +168,7 @@ And al-Sa'di explains that their oath wasn't sincere. It "came from arrogance in
 
 {{35:44|Have they not traveled through the land and observed how was the end of those before them? And they were greater than them in power. But Allah is not to be caused failure by anything in the heavens or on the earth. Indeed, He is ever Knowing and Competent}}
 
-Al-Sa'di says the travelling that is asked for is travelling "with hearts and bodies, to take lessons, not just to look and stay heedless."
+Al-Sa'di says the traveling that is asked for is traveling "with hearts and bodies, to take lessons, not just to look and stay heedless."
 
 You can travel and see the ruins of ancient peoples, and come back with nice photos and that's it. Or you can travel and come back with your heart changed. The ayah wants the second.
 

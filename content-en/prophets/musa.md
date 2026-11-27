@@ -262,7 +262,7 @@ And in Al-Qasas:
 
 [[28:13]]
 
-Compare the two verbs. Ta-Ha: [[20:40|So We restored you to your mother]], with the Arabic ending -ka, "you," because Moses is the one listening. Al-Qasas: [[28:13|So We restored him to his mother]]. And the Arabic verb here, radadnahu, is from the very same root as the word in the promise at the beginning: inna radduhu ilayki, {{28:7|Indeed, We will return him to you}}. In other words, the promise said "We will return him," and the fulfilment said "We returned him." Letter for letter.
+Compare the two verbs. Ta-Ha: [[20:40|So We restored you to your mother]], with the Arabic ending -ka, "you," because Moses is the one listening. Al-Qasas: [[28:13|So We restored him to his mother]]. And the Arabic verb here, radadnahu, is from the very same root as the word in the promise at the beginning: inna radduhu ilayki, {{28:7|Indeed, We will return him to you}}. In other words, the promise said "We will return him," and the fulfillment said "We returned him." Letter for letter.
 
 And Al-Qasas added something that isn't in Ta-Ha: [[28:13|and that she would know that the promise of Allah is true]]. The promise had two things in it: he'll come back to you, and he'll become one of the messengers. The first came true before her eyes. So once she'd seen the first with her own eyes, she'd believe the second with an easy heart, even if there were long years between her and it.
 
@@ -1696,7 +1696,7 @@ And Al-A'raf closes the circle that opened at the beginning of Surah Al-Qasas:
 
 [[7:137]]
 
-[[7:137|the people who had been oppressed]]. Do you remember the promise? {{28:5|And We wanted to confer favor upon those who were oppressed in the land... and make them inheritors}}. That was a promise, and this is its fulfilment. In the same words: "oppressed," and "caused to inherit."
+[[7:137|the people who had been oppressed]]. Do you remember the promise? {{28:5|And We wanted to confer favor upon those who were oppressed in the land... and make them inheritors}}. That was a promise, and this is its fulfillment. In the same words: "oppressed," and "caused to inherit."
 
 And by what did they earn it? [[7:137|because of what they had patiently endured]]. Do you remember what Moses told them the day the slaughter returned? {{7:128|Seek help through Allah and be patient}}. And do you remember what the magicians asked for? {{7:126|pour upon us patience}}. Patience is what got them there.
 

@@ -115,7 +115,7 @@ And then an exception:
 
 [[37:128]]
 
-*Al-mukhlasin*, [[37:128|the chosen servants of Allah]], with a *fatha* on the *lam*, means that Allah is the One who purified them and chose them, not only that they were sincere. Al-Sa'di says: "those whom Allah purified and favoured with following their prophet." And Ibn Kathir says: "that is, the monotheists among them." So the picture isn't all black: there were people who heard Elias and followed him, even though the Qur'an didn't say how many there were.
+*Al-mukhlasin*, [[37:128|the chosen servants of Allah]], with a *fatha* on the *lam*, means that Allah is the One who purified them and chose them, not only that they were sincere. Al-Sa'di says: "those whom Allah purified and favored with following their prophet." And Ibn Kathir says: "that is, the monotheists among them." So the picture isn't all black: there were people who heard Elias and followed him, even though the Qur'an didn't say how many there were.
 
 And in the books of tafsir there is a long report about what happened between him and his people after that, and how his affair ended. Ibn Kathir reported it from Wahb ibn Munabbih and closed it with this sentence: "This is how Wahb told it from the People of the Scripture, and Allah knows best whether it is true." So it is one of the reports of the Children of Israel that we can't be certain about, and we won't tell it. The Qur'an stopped here, so we stop with it.
 

@@ -18,12 +18,12 @@
     {"id": "bani-israil", "why": "The journey began with a sermon Moses gave among the Children of Israel, and his young servant Joshua (Yusha') is the one who led them after him"},
     {"id": "ashab-al-kahf", "why": "The first of the stories of Surah Al-Kahf; it and Dhul-Qarnayn are what Quraysh asked about"},
     {"id": "sahib-al-jannatayn", "why": "The story before it in the surah: a man deluded by his wealth, and after him a prophet humble about his knowledge"},
-    {"id": "dhul-qarnayn", "why": "The story straight after it: travelling the earth with kingship, after travelling the earth for knowledge"},
+    {"id": "dhul-qarnayn", "why": "The story straight after it: traveling the earth with kingship, after traveling the earth for knowledge"},
     {"id": "muhammad-makkah", "why": "The surah came down while the Prophet ﷺ was in Makkah, with Quraysh asking him questions that the People of the Scripture had coached them in"},
     {"id": "adam", "why": "A few ayahs before the story come the prostration of the angels and the arrogance of Iblees, and Ibn 'Ashur counts the story of Moses as an example of its opposite"}
   ],
   "appearances": [
-    {"s": 18, "a": "60-82", "w": "main", "angle": "The story comes in the Qur'an only here, a single time. Al-Kahf is a surah that came down while people were questioning the Prophet ﷺ and testing him, so in it came the story of a great prophet from whom something was hidden and who set out to learn it, between a man deluded by his wealth and a king who travelled the earth with his power."}
+    {"s": 18, "a": "60-82", "w": "main", "angle": "The story comes in the Qur'an only here, a single time. Al-Kahf is a surah that came down while people were questioning the Prophet ﷺ and testing him, so in it came the story of a great prophet from whom something was hidden and who set out to learn it, between a man deluded by his wealth and a king who traveled the earth with his power."}
   ],
   "compare": [
     {"title": "One word added to the reproach", "refs": ["18:72|ألم أقل إنك لن تستطيع معي صبرا", "18:75|ألم أقل لك إنك لن تستطيع معي صبرا"], "note": "The second time, \"to you\" (*laka*) was added. Ibn 'Ashur says that stating it outright confirms that the words were said, fixes them and strengthens them, because Moses had neglected to act on them. And Ibn Kathir says he emphasized the reminder of the first condition."},
@@ -78,13 +78,13 @@ Let's go back to the ayah and walk through it word by word.
 
 [[18:60|when Moses said to his servant]]: the word *fata*, here "servant," originally means a young man, and the Arabs call the attendant who stays close to you a *fata*. And al-Sa'di identifies him: "And he is Joshua son of Nun (Yusha' ibn Nun), whom Allah later made a prophet." And his name comes in the hadith itself. In other words, this young man carrying the basket behind Moses is the one who would lead the Children of Israel later. And right now he is seeing his teacher with his own eyes as he seeks knowledge.
 
-[[18:60|I will not cease]]: the Arabic *abrahu* means to leave and depart. *La abrahu*: I won't leave off walking, I won't stop. Al-Sa'di explains it: "I will keep on travelling, even if the long distance (*shuqqah*) stretches out before me and hardship overtakes me." The *shuqqah* is the long, tiring distance.
+[[18:60|I will not cease]]: the Arabic *abrahu* means to leave and depart. *La abrahu*: I won't leave off walking, I won't stop. Al-Sa'di explains it: "I will keep on traveling, even if the long distance (*shuqqah*) stretches out before me and hardship overtakes me." The *shuqqah* is the long, tiring distance.
 
 [[18:60|until I reach the junction of the two seas]]: the place where two seas meet. Which two seas? The Qur'an didn't name them. And the scholars of tafsir have views about it: Ibn Kathir reports: "Qatadah and more than one other said: they are the Persian Sea, toward the East, and the Roman Sea, toward the West," and he reports from Muhammad ibn Ka'b al-Qurazi that "the junction of the two seas is at Tangier," and then Ibn Kathir closes with the words: and Allah knows best. And Ibn 'Ashur has a third opinion; he sees that it was close to Moses' land: "And the most apparent is that it is where the River Jordan flows into Lake Tiberias," and his argument is that Moses reached it on foot. Three views far apart from each other, and there is nothing in the ayah or in the authentic hadith that settles it. And the story loses nothing if you don't know the place on the map, so let's stay with what the Qur'an mentioned: a particular place, with a sign, and Moses determined to reach it.
 
 [[18:60|or continue for a long period]]: the *huqub* is a long time. Ibn Kathir reports from Ibn 'Abbas that he said: an age. In other words, either I get there, or I keep walking for a whole lifetime. Moses didn't set himself a period after which he would go back. And al-Sa'di says about this word: "The meaning is that longing and eagerness drove Moses to say these words to his young servant."
 
-Stop here for a moment. The one speaking isn't a young student wanting a certificate. This is a messenger of firm resolve (*ulu al-'azm*), who has a whole people he teaches and judges between, and he left them for a while to increase his knowledge. Al-Sa'di counts this as the first lesson of the story: "the virtue of knowledge, and of travelling in search of it." And he sees that Moses chose travelling to increase in knowledge over staying put to teach.
+Stop here for a moment. The one speaking isn't a young student wanting a certificate. This is a messenger of firm resolve (*ulu al-'azm*), who has a whole people he teaches and judges between, and he left them for a while to increase his knowledge. Al-Sa'di counts this as the first lesson of the story: "the virtue of knowledge, and of traveling in search of it." And he sees that Moses chose traveling to increase in knowledge over staying put to teach.
 
 And Ibn 'Ashur alerts you to something important, so you don't misunderstand the words "more knowledgeable than you." He says: "The difference in knowledge in this context is a difference in branches of knowledge, and it is a relative difference." In other words, it isn't that al-Khidr was more knowledgeable than Moses in everything. He had a door of knowledge that hadn't been opened to Moses, and Moses had doors that hadn't been opened to him. And al-Khidr will say this meaning with his own tongue when they meet.
 
@@ -98,7 +98,7 @@ Now he has a basket with a fish in it, a young man walking with him, and a road 
 
 :: How the provisions for the road became the guide, how they forgot it, and who the man was that they found by the rock.
 
-Moses (peace be upon him) and his young servant walked on, with the basket, and in it the fish that was the sign. In Muslim's narration he was told: "Take a salted fish as provision." In other words, a salted fish, a traveller's provision, long dead. Keep this detail in mind.
+Moses (peace be upon him) and his young servant walked on, with the basket, and in it the fish that was the sign. In Muslim's narration he was told: "Take a salted fish as provision." In other words, a salted fish, a traveler's provision, long dead. Keep this detail in mind.
 
 [[18:61]]
 
@@ -376,7 +376,7 @@ And is he still alive? You hear this said a lot. The Qur'an didn't say a word ab
 
 Let's step out of the story now and see its place. It came in the Qur'an only once, in Surah Al-Kahf. Moses is mentioned in dozens of places, with Pharaoh, with his people, and at Mount Sinai (al-Tur), and this journey wasn't mentioned in any of them. So why Al-Kahf?
 
-Ibn Kathir reports from Muhammad ibn Ishaq the occasion of the surah's revelation: "Quraysh sent al-Nadr ibn al-Harith and 'Uqbah ibn Abi Mu'ayt to the Jewish rabbis in Madinah" to ask them about the affair of the Prophet ﷺ. And they said to them: "Ask him about three things we command you to ask": about young men who went away in ancient times, about a man who travelled far and reached the east and the west of the earth, and about the soul. And that the Prophet ﷺ said to them: "I will tell you tomorrow about what you have asked," and didn't say "if Allah wills," so the revelation was delayed: "And the Messenger of Allah ﷺ waited fifteen nights." Then the surah came down, with the news of the young men and the news of the man who travelled far, and with the teaching about saying "if Allah wills" that we read.
+Ibn Kathir reports from Muhammad ibn Ishaq the occasion of the surah's revelation: "Quraysh sent al-Nadr ibn al-Harith and 'Uqbah ibn Abi Mu'ayt to the Jewish rabbis in Madinah" to ask them about the affair of the Prophet ﷺ. And they said to them: "Ask him about three things we command you to ask": about young men who went away in ancient times, about a man who traveled far and reached the east and the west of the earth, and about the soul. And that the Prophet ﷺ said to them: "I will tell you tomorrow about what you have asked," and didn't say "if Allah wills," so the revelation was delayed: "And the Messenger of Allah ﷺ waited fifteen nights." Then the surah came down, with the news of the young men and the news of the man who traveled far, and with the teaching about saying "if Allah wills" that we read.
 
 The story of Moses and al-Khidr isn't one of the three questions. No one asked about it. So why did it come in the middle, between the answer to the first question and the answer to the second?
 

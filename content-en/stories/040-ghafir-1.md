@@ -72,7 +72,7 @@ Remember the word "disputes" (*yujadil*). It's going to come up a lot in this su
 
 But not all arguing is blameworthy. Al-Sa'di makes it clear that "what is meant by disputing here is disputing in order to reject the signs of Allah and to meet them with falsehood." In other words, someone asking in order to understand is one thing. Someone arguing to push back the truth while he knows it is something else.
 
-And {{40:4|so be not deceived by their [uninhibited] movement throughout the land}}. In other words, don't be taken in when you see them travelling about, their business booming and their money piling up.
+And {{40:4|so be not deceived by their [uninhibited] movement throughout the land}}. In other words, don't be taken in when you see them traveling about, their business booming and their money piling up.
 
 Al-Sa'di says something important: don't think that if Allah has given someone worldly things, that means he is in the right. He says: "Rather, what the servant must do is judge people by the truth, look to the truths of the shari'ah and weigh people by them, and not weigh the truth by people."
 

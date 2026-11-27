@@ -4,7 +4,7 @@
 
 ## A place toward the east
 
-In the last episode, you saw Zechariah (Zakariyya, peace be upon him) calling on his Lord in a hidden voice, and Allah granting him John (Yahya, peace be upon him) when he was an old man with grey hair and his wife was barren.
+In the last episode, you saw Zechariah (Zakariyya, peace be upon him) calling on his Lord in a hidden voice, and Allah granting him John (Yahya, peace be upon him) when he was an old man with gray hair and his wife was barren.
 
 Al-Sa'di says that after this the surah moved on "to what is more wondrous than it, step by step, from the lesser to the greater."
 

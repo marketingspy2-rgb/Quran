@@ -174,7 +174,7 @@ The one who is patient through the test doesn't only get his reward in the Herea
 
 Lot, who believed along with Abraham, became a prophet. And he was sent to a people.
 
-In the next episode, we'll see what happened with his people. And we'll see other nations: Madyan, 'Ad, Thamud, Qarun, Pharaoh and Haman.
+In the next episode, we'll see what happened with his people. And we'll see other nations: Madyan, 'Aad, Thamud, Qarun, Pharaoh and Haman.
 
 And we'll reach the parable the surah is named after: the house of the spider.
 

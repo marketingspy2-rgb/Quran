@@ -6,7 +6,7 @@
   "kind": "prophet",
   "name": "Joseph (Yusuf)",
   "title": "Joseph (peace be upon him)",
-  "tagline": "A little boy's dream, fulfilled after a whole lifetime",
+  "tagline": "A little boy's dream, fulfillled after a whole lifetime",
   "order": 11,
   "era": "After Abraham, Isaac and Jacob, and before Moses",
   "people": "His brothers, the sons of Jacob, and the people of Egypt",
@@ -21,7 +21,7 @@
     {"id": "muhammad-makkah", "why": "The surah came down in Makkah to make the Prophet ﷺ firm, and its ending speaks to him directly"}
   ],
   "appearances": [
-    {"s": 12, "a": "1-111", "w": "main", "angle": "The whole story is here, from the dream to its fulfilment, in a single surah, and it is never repeated. The surah wants to show you that the Qur'an makes clear what none of the Arabs knew, and it wants to comfort the Prophet ﷺ in the hard days of Makkah: the one who was hurt by the people closest to him ends in honor and forgiveness."},
+    {"s": 12, "a": "1-111", "w": "main", "angle": "The whole story is here, from the dream to its fulfillment, in a single surah, and it is never repeated. The surah wants to show you that the Qur'an makes clear what none of the Arabs knew, and it wants to comfort the Prophet ﷺ in the hard days of Makkah: the one who was hurt by the people closest to him ends in honor and forgiveness."},
     {"s": 6, "a": "84", "w": "mention", "angle": "Al-An'am is the surah of the argument for Allah's oneness (tawhid), so when it finishes Abraham's debate with his people it counts eighteen prophets who walked this road. Joseph is one of them, in a single line, and with him comes the description \"the doers of good\" that will stay with him in his own surah."},
     {"s": 40, "a": "34", "w": "scene", "angle": "Ghafir is the surah of arguing about Allah's signs, so the believer from Pharaoh's family reminds the people of Egypt that Joseph came to them before Moses with clear proofs and they doubted him. One ayah that tells you what happened in Egypt after Surah Yusuf ends."}
   ],
@@ -46,7 +46,7 @@
     "The reason the story is not repeated: we quoted al-Biqa'i's explanation (protecting the great ones), which is his own reasoning, and Ibn 'Ashur's statement that the story was not known to the Arabs. And we did not find Ibn 'Ashur's introduction to the surah in the library.",
     "Linking the surah's revelation to the hard years of Makkah: its source is al-Biqa'i's words about comfort, the siege in the valley (al-Shi'b) and the emigration, and al-Bukhari's hadith of the prayer \"seven like the seven of Joseph.\" We did not fix a year of revelation.",
     "The prostration to Joseph: we quoted Ibn Kathir's words that it was permitted in their laws and was forbidden in our religion.",
-    "Linking Joseph's forgiveness to the day of the conquest of Makkah: its source is al-Biqa'i in the introduction to the surah, and we did not mention any hadith about it because there is none in the two Sahihs. And those who said \"your old error\": we followed Ibn 'Ashur's view that they were the members of his family who were with him, not his sons who were travelling.",
+    "Linking Joseph's forgiveness to the day of the conquest of Makkah: its source is al-Biqa'i in the introduction to the surah, and we did not mention any hadith about it because there is none in the two Sahihs. And those who said \"your old error\": we followed Ibn 'Ashur's view that they were the members of his family who were with him, not his sons who were traveling.",
     "We did not mention the name of the wife of al-'Azeez, nor any report of a later marriage, nor the number of years in prison, nor the length of the separation, even though al-Sa'di mentioned one view about the seven years and about the thirty years."
   ],
   "sources": [
@@ -101,7 +101,7 @@ So who is Joseph? The Qur'an introduces you to him through his father, Jacob (Ya
 
 And this same lineage is what Surah Al-An'am mentioned. After telling of Abraham's debate with his people, it said that Allah gave him Isaac and Jacob, then it listed names from his descendants one after another, and among them: [[6:84|and Job and Joseph and Moses and Aaron]]. And it ended the ayah with a sentence: [[6:84|Thus do We reward the doers of good]]. One name in a list, without any detail. But memorize the words "doers of good" well. In Arabic it's one word, *al-muhsinin*, those who do good, who do things with excellence, and this word will follow Joseph through his surah five times: Allah says it about him, two prisoners who don't know him say it about him, his brothers say it to him without knowing who he is, and he himself says it at the end of the story. Saheeh International renders it in slightly different ways in different ayahs ("the doers of good," "those who do good," "a doer of good"), but in the Arabic it's the same word every time. It's as if Al-An'am gave you the title, and Surah Yusuf gave you the explanation.
 
-And our way here is different from reading the surah ayah by ayah. We'll walk with the story from its beginning to its end, but with our eye on the threads that tie it together: a dream at the start of the surah and its fulfilment at the end. Three shirts, each at a turning point. Three dreams, each one opening a door. Four stations: a well, a house, a prison, and storehouses. A father who was patient twice with the same words. And brothers who began with envy and ended with confession.
+And our way here is different from reading the surah ayah by ayah. We'll walk with the story from its beginning to its end, but with our eye on the threads that tie it together: a dream at the start of the surah and its fulfillment at the end. Three shirts, each at a turning point. Three dreams, each one opening a door. Four stations: a well, a house, a prison, and storehouses. A father who was patient twice with the same words. And brothers who began with envy and ended with confession.
 
 And all of this begins with a little boy who woke up from his sleep and went to his father.
 
@@ -117,7 +117,7 @@ The story doesn't begin with a birth, or a lineage, or a description of a countr
 
 Eleven stars, and the sun, and the moon. And all of them prostrating to him, to him himself. And notice that he said [[12:4|I have seen]], and then went back and said [[12:4|I saw them prostrating to me]]. The verb came twice, as if what he saw was too big to be said only once.
 
-This is the first of three dreams the whole story walks on. The first is his own dream, the second is the dream of two men imprisoned with him, and the third is the dream of a king. And each one of them opens a door that wouldn't have opened without it. But this first one is different: it's the only one that isn't interpreted in its place. It's told in the fourth ayah, and its fulfilment comes in ayah 100. Everything in between, the well, the sale, the prison and the famine, is the road from the dream to its fulfilment. The whole surah is one long sentence, beginning with a dream and ending with [[12:100|this is the explanation of my vision of before]].
+This is the first of three dreams the whole story walks on. The first is his own dream, the second is the dream of two men imprisoned with him, and the third is the dream of a king. And each one of them opens a door that wouldn't have opened without it. But this first one is different: it's the only one that isn't interpreted in its place. It's told in the fourth ayah, and its fulfillment comes in ayah 100. Everything in between, the well, the sale, the prison and the famine, is the road from the dream to its fulfillment. The whole surah is one long sentence, beginning with a dream and ending with [[12:100|this is the explanation of my vision of before]].
 
 Jacob (peace be upon him) heard, and understood from the first moment. Al-Sa'di explains how a dream like this is understood, and says that dreams are built on resemblance: "These lights are the adornment of the sky and its beauty, and through them come its benefits; in the same way the prophets and the scholars are an adornment for the earth and a beauty." And the prostration? He says: "The one who prostrates honors and respects the one he prostrates to." So the meaning is that this boy will reach a place where his whole family honors him: his father, his mother, and his eleven brothers.
 
@@ -229,7 +229,7 @@ And back to the well:
 
 [[12:19]]
 
-[[12:19|a company of travelers]]. The Arabic word, *sayyarah*, means a caravan on the move, named that from *sayr*, travelling. And [[12:19|their water drawer]], their *warid*, is the one who goes ahead of them to the water. He let down his bucket, and a boy came up with it. [[12:19|Good news! Here is a boy]]. He was happy about him the way someone is happy who's found something that can be sold. [[12:19|And they concealed him, taking him as merchandise]]: they hid him and counted him as one of their goods.
+[[12:19|a company of travelers]]. The Arabic word, *sayyarah*, means a caravan on the move, named that from *sayr*, traveling. And [[12:19|their water drawer]], their *warid*, is the one who goes ahead of them to the water. He let down his bucket, and a boy came up with it. [[12:19|Good news! Here is a boy]]. He was happy about him the way someone is happy who's found something that can be sold. [[12:19|And they concealed him, taking him as merchandise]]: they hid him and counted him as one of their goods.
 
 [[12:20]]
 
@@ -485,7 +485,7 @@ The palace has a problem. The king saw something in his sleep and couldn't forge
 
 Seven fat cows, eaten by seven weak ones. [[12:43|lean]], *'ijaf*, means scrawny, skin and bone. And seven green ears of grain, and seven dry ones. The weak eating the strong. Something frightening. So he gathered the great men of his state: [[12:43|O eminent ones, explain to me my vision]].
 
-And this is the third and last dream. Put the three side by side and see how the circle grows wider. Joseph's dream was about one household: a father, a mother and brothers. The prisoners' dream was about two men. And the king's dream is about a whole country and everything around it. Al-Sa'di says of it: "Allah showed the king this amazing dream whose interpretation covers the whole nation, so that its interpretation would come at the hands of Joseph." And the first waited a lifetime for its fulfilment, the second came true in days, and the third will rule over years.
+And this is the third and last dream. Put the three side by side and see how the circle grows wider. Joseph's dream was about one household: a father, a mother and brothers. The prisoners' dream was about two men. And the king's dream is about a whole country and everything around it. Al-Sa'di says of it: "Allah showed the king this amazing dream whose interpretation covers the whole nation, so that its interpretation would come at the hands of Joseph." And the first waited a lifetime for its fulfillment, the second came true in days, and the third will rule over years.
 
 And what did the eminent ones say?
 
@@ -899,7 +899,7 @@ And one thing is still left unfinished: a little boy's dream, told at the start 
 
 ?? Joseph said "no blame" while he had power over everything. Who is waiting for those words from you, when you're able to say them?
 
-## The fulfilment of the dream
+## The fulfillment of the dream
 
 :: The prostration the story had been waiting for from its beginning, Joseph's last prayer, and the ayah of Ghafir about Egypt after him.
 
@@ -923,7 +923,7 @@ And Joseph sees them in front of him, and turns to his father:
 
 [[12:100|O my father]]. The same call as in the fourth ayah. That day he was a little boy telling his father he'd seen something in his sleep, and now he's a man on the throne telling the same father: this is it. And the surah closes the bracket it opened. Eleven stars: his brothers. And the sun and the moon: his father and his mother. And everything between the two ayahs was the road between them.
 
-And this is the meaning of the word *ta'wil*, which Saheeh International renders here as "explanation." It isn't just an explanation. The *ta'wil* is what the words come back to, meaning what they end up as and what actually happens in reality. The dream was a picture, and this is its fulfilment standing in front of him.
+And this is the meaning of the word *ta'wil*, which Saheeh International renders here as "explanation." It isn't just an explanation. The *ta'wil* is what the words come back to, meaning what they end up as and what actually happens in reality. The dream was a picture, and this is its fulfillment standing in front of him.
 
 And he said: [[12:100|My Lord has made it reality]]. He didn't say it came true. He said my Lord made it so.
 
@@ -1047,7 +1047,7 @@ And the surah ends with an ayah that takes you back to the first page:
 
 And now, after you've walked the whole story, what stays with you?
 
-A little boy's dream, which he told his father in the fourth ayah, and saw fulfilled in ayah 100. And everything that happened between them was walking toward it, even what looked as though it was walking away from it.
+A little boy's dream, which he told his father in the fourth ayah, and saw fulfillled in ayah 100. And everything that happened between them was walking toward it, even what looked as though it was walking away from it.
 
 Three shirts. One lied to the father, one told the truth about the son, and one brought them together.
 

@@ -57,13 +57,13 @@ The surah passes by the people of Noah (Nuh), 'Aad, Thamud, and the people of Lo
 
 Four times, word for word.
 
-*Yassarna* (يسّرنا) means "We made easy." *Lil-dhikr*, "for remembrance," means for memorising and for taking the lesson. And *muddakir* (مدّكر) means someone who remembers and learns from it.
+*Yassarna* (يسّرنا) means "We made easy." *Lil-dhikr*, "for remembrance," means for memorizing and for taking the lesson. And *muddakir* (مدّكر) means someone who remembers and learns from it.
 
 Al-Zamakhshari says about the benefit of this repetition: it is so that with every story the lesson is made fresh for them, and the stories don't pass them by while they are heedless. It's as if the surah stops you after every scene and asks: did you get it?
 
-And the repetition has a second meaning. The stories tell of people who were warned and didn't listen. And the ayah tells you: you have it easier than they did. You've been given a Book made easy, clear, that can be memorised and understood. What's your excuse?
+And the repetition has a second meaning. The stories tell of people who were warned and didn't listen. And the ayah tells you: you have it easier than they did. You've been given a Book made easy, clear, that can be memorized and understood. What's your excuse?
 
-And the ease of the Qur'an is something you can see with your own eyes. A seven-year-old child memorises the whole of it. Someone who doesn't speak Arabic memorises it letter for letter. There is no other book of this size that is memorised like this.
+And the ease of the Qur'an is something you can see with your own eyes. A seven-year-old child memorizes the whole of it. Someone who doesn't speak Arabic memorizes it letter for letter. There is no other book of this size that is memorized like this.
 
 And the question {{54:17|so is there any who will remember}} is left open. As if it were waiting for someone to put up his hand.
 
@@ -208,7 +208,7 @@ The surah after it begins: {{106:1|For the accustomed security of the Quraysh}}.
 
 For the sake of the accustomed security of Quraysh... what happened? The sentence needs something to attach to.
 
-Some scholars of tafsir said: it attaches to the surah before it. That is: We destroyed the companions of the elephant so that Quraysh would stay safe in their land and carry on with their journeys. If Abrahah had torn down the Ka'bah, Quraysh's standing would have gone, and they couldn't have travelled for trade in safety.
+Some scholars of tafsir said: it attaches to the surah before it. That is: We destroyed the companions of the elephant so that Quraysh would stay safe in their land and carry on with their journeys. If Abrahah had torn down the Ka'bah, Quraysh's standing would have gone, and they couldn't have traveled for trade in safety.
 
 A second view: the *li-* attaches to what comes after it: {{106:3|Let them worship the Lord of this House}}. That is: for the sake of this blessing, let them worship Him.
 
@@ -285,10 +285,10 @@ There are sound numerical observations, without any forcing, that the scholars o
 The Qur'an said about itself that it came down {{38:29|that they might reflect upon its verses}}. And its miracle lies in its eloquence, its guidance and the news it brings, and that is enough and more.
 
 @@ yusuf-ruya
-title: Joseph: from the dream to its fulfilment
+title: Joseph: from the dream to its fulfillment
 hook: The surah begins with a young boy telling a dream. And it ends with the same boy, now a ruler, saying: this is the explanation of my dream.
 level: istinbat
-note: The view that all the events of the surah unwind in the reverse order of how they happened (a complete ring structure) is a modern observation. What is established and clear is that the two ends match: the dream and its fulfilment.
+note: The view that all the events of the surah unwind in the reverse order of how they happened (a complete ring structure) is a modern observation. What is established and clear is that the two ends match: the dream and its fulfillment.
 v: 12:4 | إِنِّي رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ [رَأَيْتُهُمْ لِي سَاجِدِينَ]
 v: 12:100 | وَقَالَ يَا أَبَتِ [هَذَا تَأْوِيلُ رُؤْيَايَ] مِنْ قَبْلُ قَدْ جَعَلَهَا رَبِّي حَقًّا
 src: Ibn Kathir in his tafsir of Surah Yusuf, Ibn 'Ashur in al-Tahrir wa al-Tanwir (on how the story is built), and al-Biqa'i in Nazm al-Durar.
@@ -314,9 +314,9 @@ hook: Young men and a cave, a man and two gardens, Moses and al-Khidr, Dhul-Qarn
 level: istinbat
 note: Dividing the surah's stories into four trials (faith, wealth, knowledge, power) is a reflection that spread among modern preachers. It is a good reflection, not a tafsir handed down from the early generations.
 v: 18:13 | إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى
-src: The hadith in Muslim from Abu al-Darda': "Whoever memorises ten ayahs from the beginning of Surah Al-Kahf will be protected from the Dajjal," Ibn Kathir in his tafsir of the surah, and Abu al-Hasan al-Nadwi in al-Sira' bayn al-Iman wa al-Maddiyyah: Ta'ammulat fi Surat al-Kahf.
+src: The hadith in Muslim from Abu al-Darda': "Whoever memorizes ten ayahs from the beginning of Surah Al-Kahf will be protected from the Dajjal," Ibn Kathir in his tafsir of the surah, and Abu al-Hasan al-Nadwi in al-Sira' bayn al-Iman wa al-Maddiyyah: Ta'ammulat fi Surat al-Kahf.
 ---
-In the authentic hadith, whoever memorises ten ayahs from the beginning of Surah Al-Kahf (The Cave) is protected from the Dajjal, the false messiah. And the Dajjal is the greatest trial (*fitnah*) that will ever come upon mankind. So what is in this surah that protects from trials?
+In the authentic hadith, whoever memorizes ten ayahs from the beginning of Surah Al-Kahf (The Cave) is protected from the Dajjal, the false messiah. And the Dajjal is the greatest trial (*fitnah*) that will ever come upon mankind. So what is in this surah that protects from trials?
 
 Many who have reflected on it said: the surah has four stories, and each story deals with a trial.
 

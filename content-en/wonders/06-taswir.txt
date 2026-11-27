@@ -239,21 +239,21 @@ And the reason is at the start of the ayah: {{14:18|those who disbelieve in thei
 
 @@ ishtaala-rasu
 title: “And my head has filled with white”
-hook: Zechariah didn't say "my hair has turned grey." He said a sentence that scholars of rhetoric have written pages about.
+hook: Zechariah didn't say "my hair has turned gray." He said a sentence that scholars of rhetoric have written pages about.
 level: thabit
 v: 19:4 | قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي [وَاشْتَعَلَ الرَّأْسُ شَيْبًا] وَلَمْ أَكُنْ بِدُعَائِكَ رَبِّ شَقِيًّا
 src: 'Abd al-Qahir al-Jurjani in Dala'il al-I'jaz (he analysed the sentence and showed the secret of its beauty), and al-Zamakhshari in al-Kashshaf.
-quiz: Why is ishta'ala al-ra'su shayba ("the head blazed with grey") more powerful than ishta'ala shaybu al-ra's ("the grey of the head blazed")? | *Because it means the grey spread over the whole head | Because it's shorter | Because it's easier to pronounce
+quiz: Why is ishta'ala al-ra'su shayba ("the head blazed with gray") more powerful than ishta'ala shaybu al-ra's ("the gray of the head blazed")? | *Because it means the gray spread over the whole head | Because it's shorter | Because it's easier to pronounce
 ---
 Zechariah (Zakariyya) (peace be upon him) is praying to his Lord for a son, and he begins by describing his state: I've grown old.
 
-He said: {{19:4|and my head has filled with white}}. The Arabic is *wa-shta'ala al-ra'su shayba*, literally "and the head has blazed with grey."
+He said: {{19:4|and my head has filled with white}}. The Arabic is *wa-shta'ala al-ra'su shayba*, literally "and the head has blazed with gray."
 
-First: the verb *ishta'ala* (اشتعل), "blazed." This is a verb of fire. The white of grey hair spreading through black hair is likened to fire catching in firewood. And the comparison is precise in more than one way: the bright white color, the fast spread, and the fact that once fire catches, it doesn't go back. Grey hair is the same: it never turns black again.
+First: the verb *ishta'ala* (اشتعل), "blazed." This is a verb of fire. The white of gray hair spreading through black hair is likened to fire catching in firewood. And the comparison is precise in more than one way: the bright white color, the fast spread, and the fact that once fire catches, it doesn't go back. Grey hair is the same: it never turns black again.
 
-Second, and this is what al-Jurjani paused at: the order of the sentence. The ordinary way to say it would be *ishta'ala shaybu al-ra's*, "the grey of the head blazed." The grey is what blazed. But the ayah gave the blazing to the head itself, and then brought in the grey (*shayba*) afterwards to explain it.
+Second, and this is what al-Jurjani paused at: the order of the sentence. The ordinary way to say it would be *ishta'ala shaybu al-ra's*, "the gray of the head blazed." The gray is what blazed. But the ayah gave the blazing to the head itself, and then brought in the gray (*shayba*) afterwards to explain it.
 
-And the difference is big. "The grey of the head blazed" could mean grey in one patch. But "the head blazed" means the whole head became a flame. The grey covered it on every side.
+And the difference is big. "The gray of the head blazed" could mean gray in one patch. But "the head blazed" means the whole head became a flame. The gray covered it on every side.
 
 Al-Jurjani gave an example: "the house blazed with fire" is not the same as "the fire blazed in the house." The first means the whole house went up in flames.
 

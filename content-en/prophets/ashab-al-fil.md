@@ -109,7 +109,7 @@ Someone came. And here the event begins.
 
 The Qur'an didn't tell you why the army came, or from where, or the name of its commander. In the books of the sirah (the Prophet's biography), their commander was named Abrahah, and he came from the direction of Yemen wanting to tear down the Ka'bah. These are the reports of the sirah writers, which Ibn Kathir and Ibn 'Ashur transmit, and they have many details we can't be certain of and don't need in order to understand the surah.
 
-What's enough for you from them, al-Sa'di says in two lines. He says they wanted to ruin the House, prepared for it, and brought elephants with them, and he goes on: "And they came with a host the Arabs had no power against." "No power against" means they had no strength to face it. And the Arabs didn't know the elephant in their wars, and this was an army that brought one with it. And al-Sa'di says that when they drew near to Makkah, the Arabs had no means of defence, and the people of Makkah left it, fearing for their lives.
+What's enough for you from them, al-Sa'di says in two lines. He says they wanted to ruin the House, prepared for it, and brought elephants with them, and he goes on: "And they came with a host the Arabs had no power against." "No power against" means they had no strength to face it. And the Arabs didn't know the elephant in their wars, and this was an army that brought one with it. And al-Sa'di says that when they drew near to Makkah, the Arabs had no means of defense, and the people of Makkah left it, fearing for their lives.
 
 Stop at this picture. The town is empty. Its people are in the mountains. The House is alone in the valley, with not a single man around it carrying a sword. And the army is at the door.
 
@@ -141,7 +141,7 @@ And this kind of question is called a question of affirmation. In other words, i
 
 Then [[105:1|how]]. It didn't say "have you not seen what He did." Ibn 'Ashur says the choice of "how" came "to point to an astonishing state that is called to mind by whoever knows the details of the story." In other words, the surah doesn't want to inform you of the event; you know it. It wants you to reflect on the way it happened.
 
-Then [[105:1|your Lord dealt]]. Your Lord, yours, Muhammad. It didn't say "the Lord of the House," or "the Lord of Quraysh." And Ibn 'Ashur stops here and says this attribution holds "a hint that the aim of reminding them of this story is to honour the Prophet." As if the surah were telling Quraysh, quietly: the One who protected your House that day is the Lord of this man you're calling a liar.
+Then [[105:1|your Lord dealt]]. Your Lord, yours, Muhammad. It didn't say "the Lord of the House," or "the Lord of Quraysh." And Ibn 'Ashur stops here and says this attribution holds "a hint that the aim of reminding them of this story is to honor the Prophet." As if the surah were telling Quraysh, quietly: the One who protected your House that day is the Lord of this man you're calling a liar.
 
 And here comes the matter of the year. Al-Sa'di says: "And that was the year in which the Messenger of Allah was born." And Ibn Kathir says that in that year he ﷺ was born "according to the best-known of the views." So this is the well-known view among the sirah writers, and it isn't a text in the Qur'an or in the two Sahihs. And if it was so, then the House was protected in the year that the one who would cleanse it of idols came into the world.
 
@@ -165,7 +165,7 @@ The third ayah:
 
 [[105:3|birds]]. Indefinite. It didn't say "the birds." And Ibn 'Ashur says of this indefiniteness: "And it is indefinite to indicate a kind, because it was a kind not known to the Arabs." Birds they didn't know.
 
-What did they look like? What colour? How big? Here, pay attention. The books have many descriptions. And Ibn 'Ashur says of them frankly: "And the storytellers have disagreed about their description in imaginative ways." So let's stay with what the ayah said: birds. And the ayah didn't describe them, because the lesson isn't in their appearance.
+What did they look like? What color? How big? Here, pay attention. The books have many descriptions. And Ibn 'Ashur says of them frankly: "And the storytellers have disagreed about their description in imaginative ways." So let's stay with what the ayah said: birds. And the ayah didn't describe them, because the lesson isn't in their appearance.
 
 And [[105:3|in flocks]]. The Arabic word is *ababil*, and it isn't the name of a kind of bird, as some people think. It's a description. Ibn Kathir transmits its meaning from the early generations: from Ibn 'Abbas and al-Dahhak, that they follow one another; from al-Hasan and Qatadah, that it means many; and from Ibn Zayd, that it means varied, coming from here and there. And Ibn 'Ashur sums it up: "And *ababil*: groups." In other words, flock after flock, from every direction.
 
@@ -227,7 +227,7 @@ And then the request. One request:
 
 [[106:3]]
 
-It didn't say "let them worship Allah." It said [[106:3|the Lord of this House]]. It reminds them of the House they are neighbours to, which was protected while they were up in the mountains. And al-Sa'di says Allah singled out the House for mention because of its merit and honour, while He is the Lord of everything.
+It didn't say "let them worship Allah." It said [[106:3|the Lord of this House]]. It reminds them of the House they are neighbors to, which was protected while they were up in the mountains. And al-Sa'di says Allah singled out the House for mention because of its merit and honor, while He is the Lord of everything.
 
 And look at the irony the surah wants you to notice. They know that what turned the army back wasn't their idols. And they've placed the idols around the House itself.
 
@@ -239,7 +239,7 @@ Food and safety. Does that remind you of something? Abraham's (peace be upon him
 
 And when Ibn 'Ashur explained the sending of the birds in Surah Al-Fil, he said it was part of Allah's care for His House, and went on: "in answer to the prayer of Abraham."
 
-And al-Biqa'i brings the two surahs together in a phrase: "Pointing out that whoever acts arrogantly toward Him, He breaks him, and whoever humbles himself before Him and serves Him, He honours and exalts him." The first is in the companions of the elephant, and the second is on offer to Quraysh.
+And al-Biqa'i brings the two surahs together in a phrase: "Pointing out that whoever acts arrogantly toward Him, He breaks him, and whoever humbles himself before Him and serves Him, He honors and exalts him." The first is in the companions of the elephant, and the second is on offer to Quraysh.
 
 On offer, not guaranteed. Ibn Kathir ends his tafsir of the surah with an ayah from Surah An-Nahl (The Bee), about a town that had the same two blessings: [[16:112]]
 
@@ -251,7 +251,7 @@ The first time was the day of al-Hudaybiyah. He ﷺ set out from Madinah wanting
 
 So he ﷺ said: "Al-Qaswa' has not become stubborn, and that is not her nature, but she was held back by the One who held back the elephant." Narrated by al-Bukhari.
 
-The One who held back the elephant from Makkah is the One who held back the she-camel. An elephant coming to tear down, and a prophet's she-camel coming for 'umrah, both stopped at the same limit. And he ﷺ understood it as a sign that entering by force that day wasn't what was wanted. So straight after it he said: "By Him in whose hand my soul is, they will not ask me for any plan in which they honour the sacred things of Allah but I will give it to them." The Arabic *khuttah*, "plan," here means a proposal, a condition. And he went back that year without the 'umrah, with a peace treaty.
+The One who held back the elephant from Makkah is the One who held back the she-camel. An elephant coming to tear down, and a prophet's she-camel coming for 'umrah, both stopped at the same limit. And he ﷺ understood it as a sign that entering by force that day wasn't what was wanted. So straight after it he said: "By Him in whose hand my soul is, they will not ask me for any plan in which they honor the sacred things of Allah but I will give it to them." The Arabic *khuttah*, "plan," here means a proposal, a condition. And he went back that year without the 'umrah, with a peace treaty.
 
 And the Qur'an told of that day in Surah Al-Fath (The Victory): [[48:24|And it is He who withheld their hands from you and your hands from them within the area of Makkah]]. Withholding hands within Makkah. The sanctuary stayed a sanctuary, even when the one entering was a prophet.
 

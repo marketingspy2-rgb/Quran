@@ -38,7 +38,7 @@ Don't be afraid. We've come to give you good news. Of a son. And al-Sa'di says: 
 
 And Abraham was amazed: {{15:54|Have you given me good tidings although old age has come upon me? Then of what [wonder] do you inform}}.
 
-I'm an old man with grey hair! How am I going to have a son now?
+I'm an old man with gray hair! How am I going to have a son now?
 
 And al-Sa'di says: "In what way do you give me good news, when the means are gone?!"
 

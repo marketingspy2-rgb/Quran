@@ -84,7 +84,7 @@ And al-Sa'di makes a fine point: "That is because nothing of their beauty goes b
 
 Allah didn't only mention the practical benefit. He even mentioned the enjoyment and the beauty. And this teaches you that enjoying lawful beauty is a blessing worth being grateful for.
 
-And then: {{16:7|And they carry your loads to a land you could not have reached except with difficulty to yourselves}}. Imagine travelling from Makkah to the Levant (al-Sham) on foot, with your belongings on your back. It would leave you breathless. Allah subjected to you an animal that carries it for you.
+And then: {{16:7|And they carry your loads to a land you could not have reached except with difficulty to yourselves}}. Imagine traveling from Makkah to the Levant (al-Sham) on foot, with your belongings on your back. It would leave you breathless. Allah subjected to you an animal that carries it for you.
 
 And the ayah ends: {{16:7|Indeed, your Lord is Kind and Merciful}}. In other words, this subjecting of animals to you is no accident. It is mercy.
 
@@ -164,7 +164,7 @@ And the ayah ends: {{16:14|and perhaps you will be grateful}}. That is the goal 
 
 The mountains are *rawasi*, {{16:15|firmly set mountains}}. Like the anchor that holds a ship steady. Al-Sa'di says: "So that it does not sway with them and shake with the creatures upon it."
 
-And the rivers and the roads. And the landmarks by which the traveller knows his way. {{16:16|And by the stars they are [also] guided}}. The Bedouin in the desert at night has no map. He lifts his head to the sky and knows where north is.
+And the rivers and the roads. And the landmarks by which the traveler knows his way. {{16:16|And by the stars they are [also] guided}}. The Bedouin in the desert at night has no map. He lifts his head to the sky and knows where north is.
 
 ## The big question
 

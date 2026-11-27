@@ -116,7 +116,7 @@ And al-Sa'di says a beautiful sentence here: "So glory be to the One who blesses
 
 Think about it: even the punishment here is a mercy. Because it's a warning. Like the pain that makes you go to the doctor before the illness gets worse.
 
-Then: {{30:42|Say, [O Muhammad], "Travel through the land and observe how was the end of those before}}. And al-Sa'di says the travelling here is of two kinds: "Travelling with the body, and travelling in the heart, to look at and reflect on the outcomes of those who came before."
+Then: {{30:42|Say, [O Muhammad], "Travel through the land and observe how was the end of those before}}. And al-Sa'di says the traveling here is of two kinds: "Travelling with the body, and traveling in the heart, to look at and reflect on the outcomes of those who came before."
 
 ## Direct your face, once again
 

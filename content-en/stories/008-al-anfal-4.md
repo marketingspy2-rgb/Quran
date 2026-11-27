@@ -24,7 +24,7 @@ Look at the words: {{8:60|whatever you are able}}. Not: prepare a power greater 
 
 And what is "power" (*quwwah*)? Al-Sa'di says: "everything you are able to of mental and physical strength and the kinds of weapons."
 
-And he says something important: if power can only be gained by learning industries, then learning them becomes obligatory, "because whatever is needed to fulfil an obligation is itself obligatory."
+And he says something important: if power can only be gained by learning industries, then learning them becomes obligatory, "because whatever is needed to fulfill an obligation is itself obligatory."
 
 The Muslim ummah has to be strong in knowledge, in industry, and in everything. Not just pray for it.
 

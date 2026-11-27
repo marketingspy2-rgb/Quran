@@ -26,7 +26,7 @@ So Allah swore by all of this. About what?
 
 {{95:4|We have certainly created man in the best of stature}}.
 
-Ibn 'Uthaymeen notices that this sentence is "emphasised with three emphasisers: the oath, the *la-*, and *qad*," the little Arabic words that together give "certainly." In other words, Allah is telling you: for sure, and for sure, and for sure. You were created in the finest form.
+Ibn 'Uthaymeen notices that this sentence is "emphasized with three emphasisers: the oath, the *la-*, and *qad*," the little Arabic words that together give "certainly." In other words, Allah is telling you: for sure, and for sure, and for sure. You were created in the finest form.
 
 And what does "the best of stature" (*ahsan taqwim*) mean? Al-Sa'di says: "complete in creation, well proportioned in limbs, upright in stature." In other words, you walk upright, and every limb is in its place. But Ibn 'Uthaymeen adds something else: "in the best of stature in shape and make, and in the best of stature in natural disposition and intention." In other words, it's not just that you look good. Even your heart was created knowing its Lord. And Ibn 'Ashur says that Allah created man "upon the upright natural disposition (*fitrah*), so that they would know that Islam is the *fitrah*."
 
@@ -40,7 +40,7 @@ The first view is that it is the Fire. Ibn Kathir passes it on from Mujahid, al-
 
 The second view is that it is old age. It's reported from Ibn 'Abbas and 'Ikrimah that it is "the most decrepit old age," and al-Tabari chose this view. And Ibn 'Uthaymeen explains it: "The older a person grows, the more he changes for the worse," in strength, in looks, and in the freshness of his face.
 
-But Ibn Kathir favours the first view, and his argument is a lovely one. He says: if what's meant were old age, why would He make an exception for the believers in the next ayah (verse)? "Because old age may strike some of them." The believer grows old too. So the exception only fits if it's about the Fire.
+But Ibn Kathir favors the first view, and his argument is a lovely one. He says: if what's meant were old age, why would He make an exception for the believers in the next ayah (verse)? "Because old age may strike some of them." The believer grows old too. So the exception only fits if it's about the Fire.
 
 {{95:6|Except for those who believe and do righteous deeds, for they will have a reward uninterrupted}}.
 
@@ -71,7 +71,7 @@ But first: if you really were created in the finest form, what is it that's drag
 
 - "because of the many benefits of their trees" and "the place of the prophethood of Jesus," "these holy places that He chose," "complete in creation," "the lowest of things and the meanest of manners," and "leave creation to no purpose": al-Sa'di.
 - "on which Allah spoke to Moses," "safe from every fear," the reason for the name, and "not cut off and not reduced": al-Muyassar.
-- The sayings of Mujahid and 'Ikrimah about the fig and the olive, Makkah "There is no disagreement about that," the order "by the noble," the two views on "the lowest of the low" and favouring the Fire, the link to Al-'Asr, "Allah forbid! He meant man by it," "whoever was able to make the beginning," and "give the one who was wronged justice": Ibn Kathir.
+- The sayings of Mujahid and 'Ikrimah about the fig and the olive, Makkah "There is no disagreement about that," the order "by the noble," the two views on "the lowest of the low" and favoring the Fire, the link to Al-'Asr, "Allah forbid! He meant man by it," "whoever was able to make the beginning," and "give the one who was wronged justice": Ibn Kathir.
 - "what is pointed to is near," "three emphasisers," "natural disposition and intention," and "changes for the worse": Ibn 'Uthaymeen.
 - Its name "Surah Wat-Tin," its being Makkan according to most, and "Islam is the fitrah": Ibn 'Ashur.
 - "the most perfect of His creation and what He perfected him with" on the link to Surah Ash-Sharh: al-Biqa'i, Nazm al-Durar.

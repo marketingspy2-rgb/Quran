@@ -60,7 +60,7 @@ And Sa'id ibn Jubayr says: "*Bid'* is less than ten." Then the Romans won.
 
 And when exactly did they win? Ibn Kathir mentions two views: one, that the Romans won on the day of Badr, and there is a report about it from Abu Sa'id: "On the day of Badr, the Romans overcame the Persians, and that delighted the believers and they rejoiced at it." And the second view is that it was "the year of al-Hudaybiyah; Ikrimah, al-Zuhri and Qatadah said this."
 
-Either way: the news came true. And the promise was fulfilled.
+Either way: the news came true. And the promise was fulfillled.
 
 ## To Allah belongs the command before and after
 
@@ -142,7 +142,7 @@ Think about your own journey. You were a drop of fluid. Then you became a child 
 
 "They plowed the earth": they tilled it and dug it. And "built it up": they built on it.
 
-The nations before, like 'Ad and Thamud, were stronger than you, people of Quraysh (the tribe that ruled Makkah), and they built more than you did. And where are they now?
+The nations before, like 'Aad and Thamud, were stronger than you, people of Quraysh (the tribe that ruled Makkah), and they built more than you did. And where are they now?
 
 Al-Sa'di says: "They found nothing but nations that had perished, peoples that had been destroyed, and dwellings left desolate after them."
 

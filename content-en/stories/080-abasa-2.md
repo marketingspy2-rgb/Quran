@@ -24,7 +24,7 @@ Then "He will resurrect him," He raises him up. So: from a drop, to life, to a g
 
 {{80:23|No! Man has not yet accomplished what He commanded him}}.
 
-And after all this? Al-Sa'di says: "And despite all this he does not carry out what Allah commanded him, and has not fulfilled what He made obligatory on him; rather, he is still falling short, with the debt still owing!"
+And after all this? Al-Sa'di says: "And despite all this he does not carry out what Allah commanded him, and has not fulfillled what He made obligatory on him; rather, he is still falling short, with the debt still owing!"
 
 Then the surah gives him a simple test. Not the sky, not the stars. His plate:
 

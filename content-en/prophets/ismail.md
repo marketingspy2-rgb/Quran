@@ -95,11 +95,11 @@ And there's another detail Abraham himself gives you, but in another surah and a
 
 [[14:39]]
 
-[[14:39|in old age]]. In other words, the boy didn't come in his youth. He came when he was grey-haired. And the Qur'an didn't say how old he was, and we don't need the number. Al-Sa'di counts the favors in this ayah one by one: that granting them is one of the greatest favors, that it came in old age, at a time of despair of having children, is a second favor, and that they became righteous prophets is a greater favor still. And look at the end of the ayah: [[14:39|Indeed, my Lord is the Hearer of supplication]]. The man who said in As-Saffat [[37:100|grant me]] is the same man who says here [[14:39|who has granted to me]]. The same verb in the Arabic, *hab* and *wahaba*. He asked with a word, and gave thanks with the same word.
+[[14:39|in old age]]. In other words, the boy didn't come in his youth. He came when he was gray-haired. And the Qur'an didn't say how old he was, and we don't need the number. Al-Sa'di counts the favors in this ayah one by one: that granting them is one of the greatest favors, that it came in old age, at a time of despair of having children, is a second favor, and that they became righteous prophets is a greater favor still. And look at the end of the ayah: [[14:39|Indeed, my Lord is the Hearer of supplication]]. The man who said in As-Saffat [[37:100|grant me]] is the same man who says here [[14:39|who has granted to me]]. The same verb in the Arabic, *hab* and *wahaba*. He asked with a word, and gave thanks with the same word.
 
 And why does As-Saffat tell it this way and Surah Ibrahim tell it that way? What you see in the text is that As-Saffat is walking through the prophets one after another, Noah, then Abraham, then Moses and Aaron, Elias, Lot and Jonah, and it closes each one with peace upon him and the sentence [[37:110|Indeed, We thus reward the doers of good]]. So from each story it wants the strongest moment that shows doing good (*ihsan*). So from Abraham it takes the supplication, the good news, and straight after that the test. And Surah Ibrahim is walking along the theme of gratitude and favor, so it takes from the same story the voice of the father giving praise.
 
-So now we have a boy who came through a prayer, and was described as forbearing before he opened his eyes. His father is grey-haired, this is his first child, and the most precious thing he has in the world. You'd expect a son like this to be treasured and never to leave his father's side for a day. But the first thing that will happen to him is that his father will carry him while he's still nursing, and take him far away, very far away.
+So now we have a boy who came through a prayer, and was described as forbearing before he opened his eyes. His father is gray-haired, this is his first child, and the most precious thing he has in the world. You'd expect a son like this to be treasured and never to leave his father's side for a day. But the first thing that will happen to him is that his father will carry him while he's still nursing, and take him far away, very far away.
 
 ?? If you were to ask your Lord for something for your children or your family, what quality would you ask for them before provision and health?
 
@@ -107,7 +107,7 @@ So now we have a boy who came through a prayer, and was described as forbearing 
 
 :: The nursing baby and his mother alone in Makkah, and the water that came up from below.
 
-The boy who came after a prayer and after grey hair: where do you expect his father to put him? In the best place there is. But the Qur'an tells you something else. Listen to Abraham (peace be upon him) describing in his own words where he left Ishmael (peace be upon him):
+The boy who came after a prayer and after gray hair: where do you expect his father to put him? In the best place there is. But the Qur'an tells you something else. Listen to Abraham (peace be upon him) describing in his own words where he left Ishmael (peace be upon him):
 
 [[14:37]]
 
@@ -267,7 +267,7 @@ In all the scenes so far, Ishmael (peace be upon him) was with someone: with his
 
 Why does he have a mention of his own, when his father and his brother Isaac have already been mentioned before him in the same surah? Ibn 'Ashur answers: "Because Ishmael is the firstborn son of Abraham and his partner in building the Ka'bah."
 
-The first quality: [[19:54|true to his promise]]. All the prophets were truthful, so why him in particular? Al-Sa'di says that he "would not make a promise except that he fulfilled it," with Allah or with people. And he reminds you of the biggest promise: on the day he promised his father patience in the face of the sacrifice, he kept it "and let his father carry out the sacrifice, which is the greatest calamity that can befall a person." Talk is easy. Anyone can say "I'll be patient." But he said it and lay down. And Ibn 'Ashur adds that Allah singled him out with this description "because he was famous for it and left it as a trait among his descendants."
+The first quality: [[19:54|true to his promise]]. All the prophets were truthful, so why him in particular? Al-Sa'di says that he "would not make a promise except that he fulfillled it," with Allah or with people. And he reminds you of the biggest promise: on the day he promised his father patience in the face of the sacrifice, he kept it "and let his father carry out the sacrifice, which is the greatest calamity that can befall a person." Talk is easy. Anyone can say "I'll be patient." But he said it and lay down. And Ibn 'Ashur adds that Allah singled him out with this description "because he was famous for it and left it as a trait among his descendants."
 
 The second quality is that he was [[19:54|a messenger and a prophet]]. He had a message to convey to the people around him.
 

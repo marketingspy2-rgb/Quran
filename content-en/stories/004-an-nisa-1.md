@@ -70,7 +70,7 @@ And then the number. Four, and no more.
 
 But the condition: {{4:3|But if you fear that you will not be just, then [marry only] one}}.
 
-And al-Sa'di says: "It is only permitted for him if he feels safe from being unjust and wronging them, and is confident he can fulfil their rights."
+And al-Sa'di says: "It is only permitted for him if he feels safe from being unjust and wronging them, and is confident he can fulfill their rights."
 
 Having more than one wife isn't a game. If you fear you won't be just, even if you're not sure, then one. And the justice meant here is in what is in your hands: spending on them, housing, and the nights you spend with each.
 

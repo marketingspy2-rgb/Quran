@@ -14,7 +14,7 @@ And now, from the home to the whole of society. Trust, and judging, and obedienc
 
 What is a trust (*amanah*)?
 
-Al-Sa'di says: "Trusts are everything a person has been entrusted with and commanded to fulfil." And he says: "And included in that are the trusts of positions of authority, of wealth, and of secrets."
+Al-Sa'di says: "Trusts are everything a person has been entrusted with and commanded to fulfill." And he says: "And included in that are the trusts of positions of authority, of wealth, and of secrets."
 
 And what that means:
 

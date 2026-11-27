@@ -245,13 +245,13 @@ The man who said the word: if he weren't mentioned in the books of the Prophet's
 
 And the man it was said about: his name is raised in the call to prayer five times every day, in every country on earth, for more than fourteen centuries. Hundreds of millions send blessings on him every day. And there is no human being in history whose life has been preserved in such detail.
 
-And this fulfils another ayah: {{94:4|And raised high for you your repute}}.
+And this fulfills another ayah: {{94:4|And raised high for you your repute}}.
 
 @@ kafaynaka
 title: “Indeed, We are sufficient for you against the mockers”
 hook: Five of the leading men of Quraysh used to mock him. The ayah said: We will deal with them for you. And it didn't say how.
 level: istinbat
-note: The details of how the five mockers died, and their names, come from reports in the books of the Prophet's biography, and their chains of narration have been criticised. But the basic fact that Allah dealt with them is established by the text of the ayah.
+note: The details of how the five mockers died, and their names, come from reports in the books of the Prophet's biography, and their chains of narration have been criticized. But the basic fact that Allah dealt with them is established by the text of the ayah.
 v: 15:94-95 | فَاصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ إِنَّا [كَفَيْنَاكَ] الْمُسْتَهْزِئِينَ
 src: Ibn Kathir in his tafsir on the ayah (he gives Ibn Ishaq's report on the deaths of the mockers), and al-Tabari.
 quiz: Kafaynaka (كفيناك), “We are sufficient for you,” comes in the past tense even though they hadn't died yet. Why? | *Because Allah's promise is so certain it is as if it has happened | Because they died before it came down | A copyist's mistake
@@ -297,7 +297,7 @@ level: thabit
 v: 4:82 | أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ وَلَوْ كَانَ مِنْ عِنْدِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ [اخْتِلَافًا كَثِيرًا]
 src: Ibn Kathir in his tafsir on the ayah, al-Zamakhshari in al-Kashshaf, and the tafsir of al-Sa'di.
 ---
-Any author who writes a book writes in its introduction: I apologise for any mistakes. Because he knows he's human, and something is bound to slip past him.
+Any author who writes a book writes in its introduction: I apologize for any mistakes. Because he knows he's human, and something is bound to slip past him.
 
 The Qur'an did the opposite. It said: go and look. {{4:82|Then do they not reflect upon the Qur'an?}} If it had been from anyone other than Allah, you would have found a great deal of contradiction in it.
 

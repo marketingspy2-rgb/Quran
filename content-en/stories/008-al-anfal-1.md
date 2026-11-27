@@ -128,9 +128,9 @@ The night of the battle.
 
 Ibn Kathir reports from 'Umar ibn al-Khattab (may Allah be pleased with him): the Prophet ﷺ looked at his Companions, "and they were three hundred and some," and he looked at the idol-worshippers, "and they were a thousand and more." And he faced the qiblah (the direction of prayer), stretched out his hands, and said:
 
-"O Allah, fulfil for me what You promised me. O Allah, if this little band of the people of Islam is destroyed, You will never be worshipped on earth."
+"O Allah, fulfill for me what You promised me. O Allah, if this little band of the people of Islam is destroyed, You will never be worshipped on earth."
 
-And he kept on praying until his cloak fell from his shoulders. And Abu Bakr (may Allah be pleased with him) came, put the cloak back, and said: "O Messenger of Allah, that is enough of your pleading with your Lord, for He will fulfil for you what He promised you."
+And he kept on praying until his cloak fell from his shoulders. And Abu Bakr (may Allah be pleased with him) came, put the cloak back, and said: "O Messenger of Allah, that is enough of your pleading with your Lord, for He will fulfill for you what He promised you."
 
 (The hadith of 'Umar about the Prophet's ﷺ supplication on the day of Badr is originally in Sahih Muslim, and the quotation here follows Ibn Kathir's wording. Editorial note, needs checking.)
 

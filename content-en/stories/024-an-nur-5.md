@@ -114,7 +114,7 @@ And He will establish their religion for them. In other words, they would be abl
 
 And He will replace their fear with security.
 
-And what happened? Al-Sa'di says of this promise that "its fulfillment and what it foretold were witnessed." And he says: "So He gave them power over lands and people, the east and west of the earth were opened up, and complete security and complete establishment came about."
+And what happened? Al-Sa'di says of this promise that "its fulfilllment and what it foretold were witnessed." And he says: "So He gave them power over lands and people, the east and west of the earth were opened up, and complete security and complete establishment came about."
 
 And the stories you read in the earlier parts of the Qur'an? Remember Al-Qasas (The Stories)? {{28:5|And We wanted to confer favor upon those who were oppressed in the land}}. The Children of Israel were oppressed, and Allah established them. And the same promise is here for the Muslims: {{24:55|just as He granted it to those before them}}.
 

@@ -10,7 +10,7 @@ Can you say afterwards: honestly, I forgot? No. You signed, which means you comm
 
 And Surah Al-Ma'idah (The Table Spread) begins with exactly that: {{5:1|O you who have believed, fulfill [all] contracts}}.
 
-And al-Biqa'i says its purpose is: "fulfilling what the Book guided to." And he says it is also called "Al-'Uqud" (The Contracts). And it is called "Al-Ahbar" (The Scholars).
+And al-Biqa'i says its purpose is: "fulfillling what the Book guided to." And he says it is also called "Al-'Uqud" (The Contracts). And it is called "Al-Ahbar" (The Scholars).
 
 The whole surah is about keeping faith. Have you kept your promise with Allah? And with people? And the surah will show you people who kept faith, and people who broke it.
 

@@ -197,7 +197,7 @@ Then the surah turns to the other side:
 
 And here is the question you have to ask. People were thrown into the fire and died. No rain came down to put it out, and no army came to rescue them. The boy died, and the monk was split in half. And then the ayah says [[85:11|That is the great attainment]]?
 
-Yes. And this description in particular, *al-fawz al-kabir*, "the great attainment," comes in the whole Qur'an only here. In other places you find [[9:111|the great attainment]] with the Arabic word *al-'azim*, "the mighty," but *al-kabir* only once, after this story. (Saheeh International renders both as "the great attainment.") And al-Sa'di explains what the attainment is: "That by which the attainment of Allah's pleasure and the abode of His honour was achieved."
+Yes. And this description in particular, *al-fawz al-kabir*, "the great attainment," comes in the whole Qur'an only here. In other places you find [[9:111|the great attainment]] with the Arabic word *al-'azim*, "the mighty," but *al-kabir* only once, after this story. (Saheeh International renders both as "the great attainment.") And al-Sa'di explains what the attainment is: "That by which the attainment of Allah's pleasure and the abode of His honor was achieved."
 
 In other words, the Qur'an changes the definition of the word for you. The king lived on after them, and he is the loser. And they died, and they are the winners. They took nothing from this world, but the one thing the king wanted from them, their faith, he couldn't take.
 

@@ -22,7 +22,7 @@ Eight categories. And al-Sa'di explains them:
 - **Freeing captives (literally "necks").** Those who want to buy their freedom.
 - **Those in debt.** Al-Sa'di mentions two kinds: one who took on debts in order to make peace between people who were quarrelling, "so he is given, even if he is rich." And one who owes a debt and can't pay it off.
 - **In the cause of Allah.** Al-Sa'di says: "the volunteer fighters who have no register," that is, who are not on the state's paid register (*diwan*).
-- **The traveller (literally "the son of the road").** Al-Sa'di says: "the stranger who is stranded away from his own land."
+- **The traveler (literally "the son of the road").** Al-Sa'di says: "the stranger who is stranded away from his own land."
 
 Look at the man in debt who makes peace between people. Even if he's rich, he is given from the zakah. Why? "So that it makes him more eager and strengthens his resolve." In other words, Islam encourages the one who makes peace between people.
 

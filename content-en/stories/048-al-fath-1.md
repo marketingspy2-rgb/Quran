@@ -164,7 +164,7 @@ And notice that {{48:7|And to Allah belong the soldiers of the heavens and the e
 
 Here there's something lovely that ties Al-Fath to Al-Hujurat. Al-Hujurat began with good manners toward the Prophet ﷺ. And here: {{48:9|and honor him and respect the Prophet}}.
 
-Al-Sa'di explains: "That is: that you magnify him, revere him, and fulfill his rights."
+Al-Sa'di explains: "That is: that you magnify him, revere him, and fulfilll his rights."
 
 But pay attention: "and exalt Him." Who does this pronoun go back to? Al-Sa'di makes a precise distinction. He says the ayah mentioned three things:
 

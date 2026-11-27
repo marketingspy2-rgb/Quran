@@ -191,7 +191,7 @@ So which Tubba'? And who was the messenger they denied? Al-Sa'di answers with a 
 
 And this teaches you how the Qur'an chooses. Look at Surah Ad-Dukhan. Quraysh said there is no resurrection, and bring back our forefathers if you're telling the truth. So the reply came: [[44:37|Are they better or the people of Tubba']]. Are you stronger, or were they? All the Arabs knew the kings of Yemen had the greatest kingdom and the biggest armies. And the answer is in the same ayah: [[44:37|We destroyed them, for indeed, they were criminals]]. That's it. No story needed. The name on its own is an argument, because the listener knows what's behind the name.
 
-And the same in Surah Qaf. The surah is about the resurrection, and about people who think it unlikely. So it listed the nations in a quick list, and closed with one verdict on all of them: [[50:14|All denied the messengers, so My threat was justly fulfilled]]. "Justly fulfilled" (*haqqa*) means it became due and came down. And the "threat" (*wa'id*) is the warning of punishment. It wasn't concerned with the details of each nation. Its concern was that the road is one and the end is one.
+And the same in Surah Qaf. The surah is about the resurrection, and about people who think it unlikely. So it listed the nations in a quick list, and closed with one verdict on all of them: [[50:14|All denied the messengers, so My threat was justly fulfilled]]. "Justly fulfillled" (*haqqa*) means it became due and came down. And the "threat" (*wa'id*) is the warning of punishment. It wasn't concerned with the details of each nation. Its concern was that the road is one and the end is one.
 
 So what do we learn from the Qur'an naming and then falling silent?
 

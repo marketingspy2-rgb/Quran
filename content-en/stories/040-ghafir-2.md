@@ -12,7 +12,7 @@ And now the surah gives us an answer, but in the form of a story.
 
 {{40:22|That was because their messengers were coming to them with clear proofs, but they disbelieved, so Allah seized them. Indeed, He is Powerful and severe in punishment}}
 
-{{40:21|Have they not traveled through the land}}. Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says what is meant is travelling "with their hearts and their bodies, a travelling of looking, taking lessons, and reflecting on the ruins."
+{{40:21|Have they not traveled through the land}}. Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says what is meant is traveling "with their hearts and their bodies, a traveling of looking, taking lessons, and reflecting on the ruins."
 
 Not sightseeing and photos. You walk and you think. You see the huge ruins, the pyramids, the cities carved into the mountains, and you ask: where are the people who lived here? They were stronger than us. So where did they go?
 
@@ -180,7 +180,7 @@ Did you notice? Pharaoh said {{40:29|and I do not guide you except to the way of
 
 {{40:39|O my people, this worldly life is only [temporary] enjoyment, and indeed, the Hereafter - that is the home of [permanent] settlement}}
 
-*Mata'*, {{40:39|[temporary] enjoyment}}. Something you enjoy for a little while and then it's gone. Like a traveller's provisions.
+*Mata'*, {{40:39|[temporary] enjoyment}}. Something you enjoy for a little while and then it's gone. Like a traveler's provisions.
 
 And {{40:39|the home of [permanent] settlement}}. That is, the place where you settle for good. There's no leaving it afterwards.
 
@@ -269,7 +269,7 @@ In the next episode, the last of Ghafir, we'll hear Allah say: {{40:60|Call upon
 <details>
 <summary>Sources</summary>
 
-- "with their hearts and their bodies, a travelling of looking, taking lessons, and reflecting on the ruins," the rule of tying a ruling to a general description in "But the plan of the disbelievers," "This is one of the most astonishing things there could be! That the worst of creation should be warning people against following the best of creation," linking Pharaoh's words to "So he bluffed his people," the comparison with Abu Talib, "This shows how sound his mind was, and how subtly he defended Moses...," "This shows how well he called them, since he made the matter something shared between himself and them," Pharaoh telling the truth in half of his sentence and lying in the other half, "without despairing of their guidance, as is the way of those who call to Allah the Exalted," the callings of the Day of Calling, "This is a description that always applies to everyone who disputes concerning the signs of Allah...," "until he saw it as good," "They are given their reward without limit and without counting," and "I turn to Him for refuge, I hold fast to Him, and I lay all my affairs before Him": al-Sa'di.
+- "with their hearts and their bodies, a traveling of looking, taking lessons, and reflecting on the ruins," the rule of tying a ruling to a general description in "But the plan of the disbelievers," "This is one of the most astonishing things there could be! That the worst of creation should be warning people against following the best of creation," linking Pharaoh's words to "So he bluffed his people," the comparison with Abu Talib, "This shows how sound his mind was, and how subtly he defended Moses...," "This shows how well he called them, since he made the matter something shared between himself and them," Pharaoh telling the truth in half of his sentence and lying in the other half, "without despairing of their guidance, as is the way of those who call to Allah the Exalted," the callings of the Day of Calling, "This is a description that always applies to everyone who disputes concerning the signs of Allah...," "until he saw it as good," "They are given their reward without limit and without counting," and "I turn to Him for refuge, I hold fast to Him, and I lay all my affairs before Him": al-Sa'di.
 - The hadith "The best jihad is a word of justice in front of an unjust ruler," and the story of Abu Bakr (may Allah be pleased with him) when the Prophet ﷺ was choked by the Ka'bah (reported by al-Bukhari): Ibn Kathir.
 - "This ayah is a foundation for affirming the punishment of the grave": al-Tafsir al-Muyassar.
 - Editorial notes that need review: the three (power, administration, and wealth); the significance of "some" in "there will strike you some of what he promises you"; throwing the phrase "the way of right conduct" back at Pharaoh; the link between "protect them from the evil consequences" and "So Allah protected him from the evils they plotted"; the place of Allah's being above in the ayah of the tower.

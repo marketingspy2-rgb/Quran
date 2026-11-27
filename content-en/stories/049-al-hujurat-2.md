@@ -251,7 +251,7 @@ And the surah didn't come to expose you. It came to teach you. How to speak to t
 
 And now we go to the surah before it in the mushaf (the written copy of the Qur'an). Al-Fath (The Victory).
 
-And al-Biqa'i reports from Abu Ja'far ibn al-Zubayr al-Gharnati, the Andalusian scholar who wrote on how the surahs connect, that Al-Fath ended by praising the Companions: {{48:29|Muhammad is the Messenger of Allah; and those with him are forceful against the disbelievers, merciful among themselves}}. So Al-Hujurat came after it. He says: "That fitted with asking them to fulfill the branches of faith completely, in word and deed, outwardly and inwardly."
+And al-Biqa'i reports from Abu Ja'far ibn al-Zubayr al-Gharnati, the Andalusian scholar who wrote on how the surahs connect, that Al-Fath ended by praising the Companions: {{48:29|Muhammad is the Messenger of Allah; and those with him are forceful against the disbelievers, merciful among themselves}}. So Al-Hujurat came after it. He says: "That fitted with asking them to fulfilll the branches of faith completely, in word and deed, outwardly and inwardly."
 
 Al-Fath praised them. And Al-Hujurat taught them how to complete it.
 

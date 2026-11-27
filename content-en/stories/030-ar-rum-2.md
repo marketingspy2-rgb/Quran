@@ -172,7 +172,7 @@ Every attribute of perfection, Allah is most worthy of it. Al-Sa'di says: "Every
 
 {{30:29|But those who wrong follow their [own] desires without knowledge. Then who can guide one whom Allah has sent astray? And for them there are no helpers}}
 
-Now the surah gives an example. And al-Sa'di says of it: "An example from yourselves that needs no travelling back and forth."
+Now the surah gives an example. And al-Sa'di says of it: "An example from yourselves that needs no traveling back and forth."
 
 You don't need to travel to understand it. The example is in your own house.
 

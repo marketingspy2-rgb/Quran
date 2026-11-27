@@ -98,7 +98,7 @@ Al-Sa'di explains that destruction comes in two kinds: "The physical destruction
 
 {{2:115|And to Allah belongs the east and the west. So wherever you [might] turn, there is the Face of Allah}}.
 
-Al-Sa'di mentions when this applies. For example: "or when you are commanded to pray while travelling, on your mount." In other words, if you're travelling and praying a voluntary prayer on your mount, then whichever way it faces.
+Al-Sa'di mentions when this applies. For example: "or when you are commanded to pray while traveling, on your mount." In other words, if you're traveling and praying a voluntary prayer on your mount, then whichever way it faces.
 
 Or if you didn't know the qiblah (the direction of prayer), did your best to work it out, and turned out to be wrong. Your prayer is valid according to the majority of scholars.
 
@@ -198,7 +198,7 @@ And here is the scene to keep in your heart.
 
 {{2:127|And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], "Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing}}.
 
-Picture it. An old, grey-haired father. And his son, a young man. Ishmael brings the stones, and Abraham builds. The sun is hot.
+Picture it. An old, gray-haired father. And his son, a young man. Ishmael brings the stones, and Abraham builds. The sun is hot.
 
 And what do they say while they build?
 

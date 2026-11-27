@@ -66,7 +66,7 @@ And al-Sa'di describes what happened: "Allah turned their homes over upon them, 
 
 In other words, their traces remain. Al-Sa'di says: "That is: We left, from the homes of the people of Lot, clear traces for a people who understand the lessons with their hearts and benefit from them."
 
-## Madyan, 'Ad and Thamud
+## Madyan, 'Aad and Thamud
 
 {{29:36|And to Madyan [We sent] their brother Shu'ayb, and he said, "O my people, worship Allah and expect the Last Day and do not commit abuse on the earth, spreading corruption}}
 
@@ -82,7 +82,7 @@ And al-Sa'di says their corruption was "by cheating in measures and weights, and
 
 *Jathimin*, "fallen prone," means collapsed on their faces, not moving.
 
-Then 'Ad and Thamud: {{29:38|and it has become clear to you from their [ruined] dwellings}}.
+Then 'Aad and Thamud: {{29:38|and it has become clear to you from their [ruined] dwellings}}.
 
 Quraysh, the tribe that ruled Makkah, used to pass by their abandoned homes on their journeys. They saw them with their own eyes.
 
@@ -109,7 +109,7 @@ And then comes an ayah (verse) that gathers together all the nations that have g
 {{29:40|So each We seized for his sin; and among them were those upon whom We sent a storm of stones, and among them were those who were seized by the blast [from the sky], and among them were those whom We caused the earth to swallow, and among them were those whom We drowned}}.
 
 Four punishments. And al-Sa'di links each one to a people:
-- The "storm of stones," *hasib*, meaning a wind carrying stones: "like the people of 'Ad."
+- The "storm of stones," *hasib*, meaning a wind carrying stones: "like the people of 'Aad."
 - The "blast": "like the people of Salih."
 - Being swallowed by the earth: "like Qarun."
 - Drowning: "like Pharaoh, Haman and their soldiers."
@@ -148,7 +148,7 @@ But whoever takes Allah as his ally? Al-Sa'di says: "The One who, when His serva
 
 And notice the end of the ayah: {{29:41|if they only knew}}. In other words, if they had known the truth, they would never have taken them. Al-Sa'di says: "If they had truly known their own state and the state of those they took, they would not have taken them."
 
-And go back over all the stories before: the people of Noah (Nuh), the people of Abraham, the people of Lot, Madyan, 'Ad, Thamud, Qarun, Pharaoh, Haman. All of them built spiders' houses. All of them thought they were strong.
+And go back over all the stories before: the people of Noah (Nuh), the people of Abraham, the people of Lot, Madyan, 'Aad, Thamud, Qarun, Pharaoh, Haman. All of them built spiders' houses. All of them thought they were strong.
 
 And do you remember al-Biqa'i in the first episode? "The surah of the weakness of the disbelievers and the strength of the believers." Here you see the weakness with your own eyes.
 

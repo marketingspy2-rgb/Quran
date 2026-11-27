@@ -114,7 +114,7 @@ And al-Sa'di mentions that Allah answered it: {{11:48|O Noah, disembark in secur
 
 {{23:31|Then We produced after them a generation of others}}.
 
-Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." (Many scholars of tafsir said they were 'Ad, the people of Hud, and al-Sa'di preferred Thamud because the shriek is mentioned: an editorial note that needs review.)
+Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." (Many scholars of tafsir said they were 'Aad, the people of Hud, and al-Sa'di preferred Thamud because the shriek is mentioned: an editorial note that needs review.)
 
 And the same call: {{23:32|Worship Allah; you have no deity other than Him; then will you not fear Him}}.
 
@@ -264,6 +264,6 @@ In the next episode, the surah shows you the opposite picture: people who do goo
 <summary>Sources</summary>
 
 - All the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
-- Editorial notes that need review: whether the "generation of others" was Thamud or 'Ad (a difference of opinion); al-Sa'di's view that the punishment of total destruction was lifted after the Torah (personal reasoning); the fine point of "a sign" in the singular; putting good food before righteous deeds.
+- Editorial notes that need review: whether the "generation of others" was Thamud or 'Aad (a difference of opinion); al-Sa'di's view that the punishment of total destruction was lifted after the Torah (personal reasoning); the fine point of "a sign" in the singular; putting good food before righteous deeds.
 
 </details>

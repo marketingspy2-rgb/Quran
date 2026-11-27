@@ -20,7 +20,7 @@ And now, the exact opposite picture.
 
 {{23:57|Indeed, they who are apprehensive from fear of their Lord}}.
 
-"Apprehensive" (*mushfiqun*) means afraid. And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says their fear is of different kinds: "fear that He will apply His justice to them, so that no good deed of theirs remains; thinking ill of themselves, that they may not have fulfilled the right of Allah the Exalted; and fear for their faith, that it might disappear."
+"Apprehensive" (*mushfiqun*) means afraid. And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says their fear is of different kinds: "fear that He will apply His justice to them, so that no good deed of theirs remains; thinking ill of themselves, that they may not have fulfillled the right of Allah the Exalted; and fear for their faith, that it might disappear."
 
 They're afraid their deeds aren't enough. And they're afraid for their faith, that it might slip away.
 

@@ -54,7 +54,7 @@ And there's a second view that al-Sa'di mentions: when you've finished the praye
 
 And {{94:8|And to your Lord direct [your] longing}}. Ibn 'Ashur notices that *ila rabbika*, "to your Lord," comes before *farghab*, "direct your longing," and this means: "towards Him, and not towards anyone else, is your longing to be." Everything you wish for, ask Him alone for it.
 
-And the surah is called Ash-Sharh (The Opening Up of the Chest), and al-Muyassar, a concise modern tafsir, says: "because it opens with Allah, glorified and exalted is He, reminding our Prophet Muhammad ﷺ of His favour in expanding his chest." And Ibn 'Ashur says its name in Sahih al-Bukhari is "Surah Alam Nashrah." And it is Makkan, revealed in Makkah, by agreement.
+And the surah is called Ash-Sharh (The Opening Up of the Chest), and al-Muyassar, a concise modern tafsir, says: "because it opens with Allah, glorified and exalted is He, reminding our Prophet Muhammad ﷺ of His favor in expanding his chest." And Ibn 'Ashur says its name in Sahih al-Bukhari is "Surah Alam Nashrah." And it is Makkan, revealed in Makkah, by agreement.
 
 Now look at the beginning of the surah and its end. Its beginning is all Allah's actions: We expanded, We removed, We raised. And its end is all your actions: stand up, direct your longing. And this is exactly what al-Biqa'i says about its purpose: that thanking Him for a blessing is "by toiling in the worship of Allah and longing for Him." Allah gave to you, so get up and give thanks through action.
 

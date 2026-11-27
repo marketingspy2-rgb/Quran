@@ -172,7 +172,7 @@ The same word, but the difference is in the timing.
 
 {{32:26|Has it not become clear to them how many generations We destroyed before them, [as] they walk among their dwellings?}}
 
-Quraysh used to travel to the Levant (al-Sham) and to Yemen, and pass by the lands of 'Ad, Thamud and the people of Lot (Lut). They walked over their ruined homes. Al-Sa'di says: "So they see them with their own eyes."
+Quraysh used to travel to the Levant (al-Sham) and to Yemen, and pass by the lands of 'Aad, Thamud and the people of Lot (Lut). They walked over their ruined homes. Al-Sa'di says: "So they see them with their own eyes."
 
 {{32:26|then do they not hear}}. And then the ayah of the rain: {{32:27|Then do they not see}}.
 

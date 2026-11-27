@@ -18,7 +18,7 @@ And that is what the second ayah (verse) says:
 
 {{102:2|Until you visit the graveyards}}.
 
-And the meaning: this kept you busy until you died and went into the graves. Ibn 'Uthaymeen has a line that hits the mark: a person "grows grey in age and grows young in hope." In other words, he gets older in years, while his dreams and his greed seem to be in the prime of their youth. And he says you'll find a man who is ninety years old with hopes longer than a fifteen-year-old boy's.
+And the meaning: this kept you busy until you died and went into the graves. Ibn 'Uthaymeen has a line that hits the mark: a person "grows gray in age and grows young in hope." In other words, he gets older in years, while his dreams and his greed seem to be in the prime of their youth. And he says you'll find a man who is ninety years old with hopes longer than a fifteen-year-old boy's.
 
 But stop at the word *zurtum*, "you visit." Why a "visit"? A visit is something temporary. You visit someone and then you go back home. Al-Sa'di says that the barzakh (the life of the grave) is "an abode whose purpose is passing on to the lasting abode," because "Allah called them visitors, and did not call them residents." So the grave isn't the last stop. It's a visit, and after it there's a return.
 
@@ -42,7 +42,7 @@ And here's the last ayah, and there's a lovely, authentic story about it in Sahi
 
 Dates, water and meat. And this is called "pleasure." So what about the air conditioner above you, and the full fridge?
 
-But what is the question here? Is eating forbidden? No. Al-Sa'di says the question is: "Did you fulfil the thanks for it?" In other words, the blessing itself isn't the problem. The question is: what did you do with it?
+But what is the question here? Is eating forbidden? No. Al-Sa'di says the question is: "Did you fulfill the thanks for it?" In other words, the blessing itself isn't the problem. The question is: what did you do with it?
 
 And there's a hadith (a report of the Prophet's words) in Sahih Muslim that sums up this whole surah. The Prophet recited {{102:1|Competition in [worldly] increase diverts you}} and said: "The son of Adam says: My wealth, my wealth! But do you have anything of your wealth except what you ate and used up, or wore and wore out, or gave in charity and sent on ahead?" In other words, out of all your money, what's really yours is three things: food that's finished, clothes that got old, and charity that went on ahead of you.
 
@@ -57,8 +57,8 @@ But first: what race are you in right now, without knowing where the finish line
 <details>
 <summary>Sources</summary>
 
-- The meaning of *alhakum* as "keeps you busy," and "grows grey in age and grows young in hope": Ibn 'Uthaymeen.
-- Leaving out what they compete in "so that it would include" everything, "called them visitors, and did not call them residents," "knowledge that reaches the hearts," "seeing with the eyes," and "Did you fulfil the thanks for it": al-Sa'di.
+- The meaning of *alhakum* as "keeps you busy," and "grows gray in age and grows young in hope": Ibn 'Uthaymeen.
+- Leaving out what they compete in "so that it would include" everything, "called them visitors, and did not call them residents," "knowledge that reaches the hearts," "seeing with the eyes," and "Did you fulfill the thanks for it": al-Sa'di.
 - The report of the two clans boasting and counting the graves: Ibn 'Ashur, from Muqatil and al-Kalbi. (A weak report, mentioned with "it's reported.")
 - The saying of 'Umar ibn 'Abd al-'Aziz, the Bedouin's saying, and "a threat after a threat" from al-Hasan: Ibn Kathir.
 - The story of the Prophet ﷺ, Abu Bakr, 'Umar and the man from the Ansar: Sahih Muslim (2038).

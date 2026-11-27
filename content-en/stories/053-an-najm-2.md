@@ -40,7 +40,7 @@ Notice the contrast. The Prophet ﷺ: {{53:18|He certainly saw of the greatest s
 
 And {{53:37|Abraham, who fulfilled [his obligations]}}. Al-Sa'di says: "He carried out everything with which Allah tested him, and everything He commanded him of the laws, the foundations of the religion and its branches."
 
-Look at the contrast again. This man {{53:34|gave a little and [then] refrained}}. And Abraham "fulfilled": he completed it. He didn't stop halfway.
+Look at the contrast again. This man {{53:34|gave a little and [then] refrained}}. And Abraham "fulfillled": he completed it. He didn't stop halfway.
 
 And now, what is in these scriptures? Rules. Rules that haven't changed from the time of Abraham until today.
 
@@ -237,7 +237,7 @@ And At-Tur begins with an oath. Five things. And its last ayah is:
 <details>
 <summary>Sources</summary>
 
-- "The one who turned away" ("one who was commanded to worship his Lord...," "If his soul allows him...," "For kindness is not his nature...," and "And despite this, he claims purity for himself"), "Abraham, who fulfilled," "his effort is going to be seen," "the fullest recompense," his view on gifting the reward of good deeds ("is open to question"...), "to your Lord is the finality," "laugh and weep," the drop, "the next creation," *aqna*, Sirius, the overturned towns, "Then which of the favors of your Lord do you doubt," "nothing new among the messengers," "The Approaching Day has approached," "Then at this statement do you wonder," "you laugh and do not weep," *samidun*, and prostration: al-Sa'di.
+- "The one who turned away" ("one who was commanded to worship his Lord...," "If his soul allows him...," "For kindness is not his nature...," and "And despite this, he claims purity for himself"), "Abraham, who fulfillled," "his effort is going to be seen," "the fullest recompense," his view on gifting the reward of good deeds ("is open to question"...), "to your Lord is the finality," "laugh and weep," the drop, "the next creation," *aqna*, Sirius, the overturned towns, "Then which of the favors of your Lord do you doubt," "nothing new among the messengers," "The Approaching Day has approached," "Then at this statement do you wonder," "you laugh and do not weep," *samidun*, and prostration: al-Sa'di.
 - Supplication and charity ("there is consensus that they reach..."), al-Shafi'i's deduction, the hadith "When a person dies, his deeds are cut off..." (Muslim), Sirius ("A group of the Arabs used to worship it"), the views on *samidun*, the hadith of Ibn 'Abbas on the prostration (al-Bukhari), and the report about al-Muttalib ibn Abi Wada'ah: Ibn Kathir.
 - "An explanation of the end of An-Najm..." (from the aim of Al-Qamar), and "urging people to follow the Prophet ﷺ in his warning...": al-Biqa'i, Nazm al-Durar.
 - "He" coming in "and that it is He who" and missing in "and that He creates the two mates": Ibn 'Ashur, al-Tahrir wa al-Tanwir.

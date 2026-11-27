@@ -97,7 +97,7 @@ And notice the difference in spending:
 
 The same money. But the intention makes the difference.
 
-And al-Sa'di notes: "that the believer should fulfil the dues upon him with an open heart and a tranquil soul, and be keen that they be a gain and not a loss."
+And al-Sa'di notes: "that the believer should fulfill the dues upon him with an open heart and a tranquil soul, and be keen that they be a gain and not a loss."
 
 ## The first forerunners
 

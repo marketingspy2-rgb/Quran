@@ -24,12 +24,12 @@
     {"id": "dawud", "why": "The number of the people of Badr was the number of Talut's (Saul's) companions who crossed the river, as in Sahih al-Bukhari"},
     {"id": "yusuf", "why": "In the incident of the slander, 'A'ishah (may Allah be pleased with her) found no words but those of Jacob: patience is most fitting"},
     {"id": "ashab-al-fil", "why": "On the day of al-Hudaybiyah he ﷺ said of his she-camel: she was held back by the One who held back the elephant"},
-    {"id": "hud", "why": "The wind of the Confederates: he ﷺ was given victory by the east wind, and 'Ad were destroyed by the west wind"},
+    {"id": "hud", "why": "The wind of the Confederates: he ﷺ was given victory by the east wind, and 'Aad were destroyed by the west wind"},
     {"id": "nuh", "why": "Surah At-Tahrim ends with the wife of Noah and the wife of Lot as an example for the households of the prophets"}
   ],
   "appearances": [
     {"s": 2, "a": "8-20", "w": "scene", "angle": "The first long Madinan surah introduces you to a kind of people who didn't exist in Makkah: the hypocrites. It spends longer describing them than it does the believers or the disbelievers, because they were the new danger in Madinah."},
-    {"s": 2, "a": "40-103", "w": "mention", "angle": "A long call to the Children of Israel, meaning the Jews of Madinah, who had been waiting for a prophet and then disbelieved in him when he came. Al-Baqarah speaks to the Prophet's ﷺ neighbours through the history of their forefathers."},
+    {"s": 2, "a": "40-103", "w": "mention", "angle": "A long call to the Children of Israel, meaning the Jews of Madinah, who had been waiting for a prophet and then disbelieved in him when he came. Al-Baqarah speaks to the Prophet's ﷺ neighbors through the history of their forefathers."},
     {"s": 2, "a": "125-129", "w": "mention", "angle": "Abraham and Ishmael build the House and pray for a messenger from their descendants. Al-Baqarah lays the foundation before it tells of the qiblah (the direction of prayer) returning to this House."},
     {"s": 2, "a": "142-150", "w": "main", "angle": "The change of the qiblah. Al-Baqarah is the surah of building the new ummah (community), so it takes from his life the moment the ummah got a qiblah of its own, and answers the objection of the People of the Book before it was even made."},
     {"s": 2, "a": "214", "w": "mention", "angle": "A promise of being shaken before victory comes, the very promise the believers remembered when they saw the Confederates."},
@@ -45,7 +45,7 @@
     {"s": 8, "a": "1-75", "w": "main", "angle": "The surah of Badr; Ibn 'Abbas said it came down about Badr. It came down after a victory, so it trains the victor: the victory is not from you, the spoils of war have a system, and in it is the rebuke about the captives and the bond of loyalty between the Emigrants and the Helpers."},
     {"s": 9, "a": "25-27", "w": "scene", "angle": "Hunayn in three ayahs. At-Tawbah counts out to the Muslims the places where they were given victory, and stops at the day their great numbers impressed them."},
     {"s": 9, "a": "38-49", "w": "main", "angle": "The call to march out to Tabuk, and with it the scene of the cave, told here to remind those who held back that Allah had given him victory when he was the second of two. And in it is the rebuke that began with pardon."},
-    {"s": 9, "a": "61", "w": "mention", "angle": "Part of the hurt the hypocrites caused him ﷺ with their words, and the Qur'an's defence of him."},
+    {"s": 9, "a": "61", "w": "mention", "angle": "Part of the hurt the hypocrites caused him ﷺ with their words, and the Qur'an's defense of him."},
     {"s": 9, "a": "80-96", "w": "main", "angle": "Those who stayed behind from Tabuk: the hypocrite happy to sit at home, the poor man weeping because he found nothing to ride, and the ban on praying over the hypocrites. At-Tawbah is the surah that exposes, as Ibn 'Abbas called it."},
     {"s": 9, "a": "100-101", "w": "mention", "angle": "The forerunners of the Emigrants and the Helpers at the front of the line, and with them the news that in Madinah there were hypocrites whom even he ﷺ did not know."},
     {"s": 9, "a": "107-110", "w": "scene", "angle": "The mosque of harm and the mosque of righteousness. A single ayah linked the first day in Quba' with the last years of Madinah."},
@@ -54,7 +54,7 @@
     {"s": 17, "a": "81", "w": "scene", "angle": "A Makkan ayah that came down as a promise while the idols were at the height of their glory, and he ﷺ recited it on the day of the conquest as he struck the idols with a stick."},
     {"s": 21, "a": "107", "w": "mention", "angle": "Surah Al-Anbiya' (The Prophets) counts the messengers one by one, and ends with him, and with his message being a mercy to the worlds."},
     {"s": 22, "a": "39-41", "w": "scene", "angle": "The first permission to fight, with its reason: that they had been wronged and driven out. And Al-Hajj is the surah of the House they were barred from."},
-    {"s": 24, "a": "11-26", "w": "main", "angle": "The incident of the slander (al-ifk). An-Nur is the surah of protecting homes and honour, so the incident came in its heart as a living example, together with training society in how to deal with a rumour."},
+    {"s": 24, "a": "11-26", "w": "main", "angle": "The incident of the slander (al-ifk). An-Nur is the surah of protecting homes and honor, so the incident came in its heart as a living example, together with training society in how to deal with a rumor."},
     {"s": 24, "a": "62-63", "w": "scene", "angle": "The manners of asking his permission and the manners of calling him. An-Nur begins with the manners of the home and ends with the manners due to the owner of the greatest home."},
     {"s": 28, "a": "85", "w": "mention", "angle": "A promise of returning to Makkah, which the scholars of tafsir mention came down on the road of the Hijrah."},
     {"s": 33, "a": "1-8", "w": "mention", "angle": "An opening that calls out to him ﷺ, the abolition of adoption, his being closer to the believers than their own selves, and the covenant of the prophets. The whole Qur'an is addressed to him ﷺ, so this list is the places of the events, not every place where he was addressed."},
@@ -74,10 +74,10 @@
     {"s": 59, "a": "2-14", "w": "main", "angle": "Banu al-Nadir. Al-Hashr takes from the story that fortresses don't protect, that the fay' (wealth gained without fighting) has a system, and it praises the Emigrants and the Helpers and exposes the promises of the hypocrites."},
     {"s": 60, "a": "1-10", "w": "scene", "angle": "Hatib's letter before the conquest, and the examining of the women emigrants after al-Hudaybiyah. Al-Mumtahanah is the surah of loyalty: who does your heart belong to?"},
     {"s": 61, "a": "6", "w": "mention", "angle": "Jesus giving the good news of him by the name Ahmad. As-Saff asks the believers to stand in one rank, so it reminds them that their Prophet was foretold by the one before him."},
-    {"s": 63, "a": "1-8", "w": "main", "angle": "A surah named after the hypocrites, drawing their faces and preserving their words about the more honoured and the more humble, and it came down confirming a young boy."},
+    {"s": 63, "a": "1-8", "w": "main", "angle": "A surah named after the hypocrites, drawing their faces and preserving their words about the more honored and the more humble, and it came down confirming a young boy."},
     {"s": 66, "a": "1-5", "w": "scene", "angle": "A rebuke about a matter in his home, sealed with forgiveness. At-Tahrim says that being close to the Prophet does not replace deeds."},
     {"s": 68, "a": "4", "w": "mention", "angle": "His Lord's testimony to his character; it came down in Makkah, and people saw it walking among them in Madinah."},
-    {"s": 94, "a": "4", "w": "mention", "angle": "A Makkan promise to raise his mention high, fulfilled in Madinah and after."},
+    {"s": 94, "a": "4", "w": "mention", "angle": "A Makkan promise to raise his mention high, fulfillled in Madinah and after."},
     {"s": 110, "a": "1-3", "w": "scene", "angle": "A short surah that on its surface is good news of the conquest and of people entering the religion, and from which Ibn 'Abbas understood the announcement that his ﷺ appointed time was near."}
   ],
   "compare": [
@@ -95,7 +95,7 @@
     "The incident of the slander: all the details are from 'A'ishah's hadith in al-Bukhari (number 4141), in its words or close to its meaning. The naming of Mistah, Safwan and Ibn Ubayy is from the hadith itself. I did not mention Hamnah or Hassan.",
     "Banu Qurayzah: I made do with the two ayahs, al-Sa'di's phrase about breaking the covenant, and the hadith about their surrendering to Sa'd's judgment, without details.",
     "The reason for the expulsion of Banu al-Nadir: the Qur'an mentioned opposition, and the details of the plot are reported by al-Sa'di from the sirah writers, so I referred to it only in general terms.",
-    "The throwing of the dust on the day of Badr (Al-Anfal 17), the rumour of his ﷺ being killed on the day of Uhud, and the reason Al-Qasas 85 came down at al-Juhfah: their source is the scholars of tafsir (al-Sa'di and Ibn Kathir), not the two Sahihs, and they are attributed to them in the text.",
+    "The throwing of the dust on the day of Badr (Al-Anfal 17), the rumor of his ﷺ being killed on the day of Uhud, and the reason Al-Qasas 85 came down at al-Juhfah: their source is the scholars of tafsir (al-Sa'di and Ibn Kathir), not the two Sahihs, and they are attributed to them in the text.",
     "My statement that the Qur'an never called the Prophet ﷺ by his name, and that the name Muhammad appears in four places, all of them Madinan: the second I verified by searching, and the first is well known among scholars, but I did not quote it from a scholar of tafsir word for word.",
     "The link between Suhayl's refusal to write 'Muhammad the Messenger of Allah' and Surah Al-Fath ending with those words: an observation from the plain text that I did not find stated by a scholar of tafsir in the library.",
     "Explaining why the name appears in Ali 'Imran 144 as being because the context is about his being human, and in Al-Ahzab 40 as cutting off Zayd's attribution: the second is stated by al-Sa'di, and the first is a deduction from the context.",
@@ -228,7 +228,7 @@ A test. Who walks behind the Messenger wherever he turns, and whose faith is tie
 
 And here is a painful question the Companions asked. In al-Bara''s hadith, some people had died before the qiblah changed, and their brothers didn't know what to say about them: the prayers they had prayed toward Jerusalem, were they lost? So the answer came down: [[2:143|And never would Allah have caused you to lose your faith]]. He called the prayer "faith." And whoever prayed toward a direction by Allah's command loses nothing when the command changes.
 
-And in the same ayah is a badge of honour for the whole ummah: [[2:143|And thus we have made you a just community that you will be witnesses over the people]]. The word Saheeh renders as "just," wasat, literally means "middle," the balanced community in the middle. A special qiblah for an ummah with a special place.
+And in the same ayah is a badge of honor for the whole ummah: [[2:143|And thus we have made you a just community that you will be witnesses over the people]]. The word Saheeh renders as "just," wasat, literally means "middle," the balanced community in the middle. A special qiblah for an ummah with a special place.
 
 Now why is all this in Surah Al-Baqarah (The Cow) in particular? Because Al-Baqarah came down in Madinah, and in Madinah there were Jews who had a scripture, and who used to tell the Arabs the good news of a prophet whose time was near. The Qur'an reminded them: [[2:89|although before they used to pray for victory against those who disbelieved - but then when there came to them that which they recognized, they disbelieved in it]]. That's why you find in Al-Baqarah a long call to them: [[2:40|O Children of Israel, remember My favor which I have bestowed upon you]], and you find their stories with Moses (Musa) (peace be upon him) told in detail, and they are told in this section in the story of the Children of Israel. In Makkah the opponent was an idol-worshipper with no scripture, and in Madinah there was now an opponent who read and knew. And the Qur'an says of them, in the qiblah ayahs themselves: [[2:146|know him as they know their own sons]], and tells His Prophet not to wear himself out with them: [[2:145|And if you brought to those who were given the Scripture every sign, they would not follow your qiblah]].
 
@@ -262,7 +262,7 @@ But the caravan slipped away, and a whole army came out of Makkah to protect it.
 
 [[8:7]]
 
-**One of the two groups**: either the caravan or the army. The Arabic contrasts dhat al-shawkah, "the one with thorns," meaning the group that has the weapons and the strength, that is, the army, with the one without thorns, which Saheeh renders as [[8:7|the unarmed one]]. And the ayah is frank with them: you [[8:7|wished]] for the caravan, the one with no thorns in it. And that's natural in human beings: people who had set out travelling light, not prepared for a fight. But Allah wanted something bigger than a caravan: [[8:7|But Allah intended to establish the truth by His words and to eliminate the disbelievers]].
+**One of the two groups**: either the caravan or the army. The Arabic contrasts dhat al-shawkah, "the one with thorns," meaning the group that has the weapons and the strength, that is, the army, with the one without thorns, which Saheeh renders as [[8:7|the unarmed one]]. And the ayah is frank with them: you [[8:7|wished]] for the caravan, the one with no thorns in it. And that's natural in human beings: people who had set out traveling light, not prepared for a fight. But Allah wanted something bigger than a caravan: [[8:7|But Allah intended to establish the truth by His words and to eliminate the disbelievers]].
 
 And Surah Al-Anfal didn't flatter anyone in describing the moment. Look at how it began the story:
 
@@ -288,7 +288,7 @@ Ibn 'Ashur noticed that the Qur'an described the place in detail here, which isn
 
 The small army slept that night. And tomorrow is a day that has a name in the Qur'an.
 
-?? They were hoping for the easy caravan, and Allah chose for them the harder road, the one with honour in it. What is the thing you hoped would be easy, and the good turned out to be in something else?
+?? They were hoping for the easy caravan, and Allah chose for them the harder road, the one with honor in it. What is the thing you hoped would be easy, and the good turned out to be in something else?
 
 ## The Day of the Criterion
 
@@ -302,7 +302,7 @@ The Qur'an didn't name that day only after the place. It gave it a name that des
 
 How many were they? 'Umar ibn al-Khattab (may Allah be pleased with him) tells in Sahih Muslim that the Prophet ﷺ looked at the idol-worshippers, "and they were a thousand, while his companions were three hundred and nineteen men." One to three. And al-Bara' (may Allah be pleased with him) says the Companions used to say "that the number of the people of Badr was the number of the companions of Talut who crossed the river with him, and none crossed with him but a believer: three hundred and ten-odd." Al-Bukhari narrated it. This ties you to the story of Talut (Saul) and David (Dawud) (peace be upon him) in Surah Al-Baqarah, and to the sentence that the few who stood firm there said: [[2:249|How many a small company has overcome a large company by permission of Allah]]. Almost the same number, and the same result.
 
-And what did the leader ﷺ do? 'Umar says: he faced the qiblah, stretched out his hands, and began calling out loudly to his Lord: "O Allah, fulfil for me what You promised me. O Allah, bring about what You promised me. O Allah, if this little band of the people of Islam is destroyed, You will not be worshipped on earth." And he kept praying with his hands stretched out until his cloak fell from his shoulders. So Abu Bakr (may Allah be pleased with him) came, put the cloak back on him, held him from behind, and said: "O Prophet of Allah, that is enough of your pleading with your Lord, for He will fulfil for you what He promised you." Muslim narrated it. And in the same hadith, this ayah came down about it:
+And what did the leader ﷺ do? 'Umar says: he faced the qiblah, stretched out his hands, and began calling out loudly to his Lord: "O Allah, fulfill for me what You promised me. O Allah, bring about what You promised me. O Allah, if this little band of the people of Islam is destroyed, You will not be worshipped on earth." And he kept praying with his hands stretched out until his cloak fell from his shoulders. So Abu Bakr (may Allah be pleased with him) came, put the cloak back on him, held him from behind, and said: "O Prophet of Allah, that is enough of your pleading with your Lord, for He will fulfill for you what He promised you." Muslim narrated it. And in the same hadith, this ayah came down about it:
 
 [[8:9]]
 
@@ -324,7 +324,7 @@ And they clashed. And after it was all over, an ayah came down that put everyone
 
 And after it, to the Prophet ﷺ himself: [[8:17|And you threw not, O Muhammad, when you threw, but it was Allah who threw]]. Al-Sa'di mentions that he ﷺ took a handful of dust and threw it toward the idol-worshippers, and Allah made it reach their faces, and he explains the meaning of the ayah: "It was not by your own strength, when you threw the dust, that you made it reach their eyes." It affirmed the throwing for him and denied it in the same sentence: the hand is your hand, and the reaching is from Allah.
 
-Later, when they were broken at Uhud, the Qur'an reminded them of this day with a word that made them small so that the favour would look big: [[3:123|And already had Allah given you victory at the battle of Badr while you were few in number]]. The Arabic word here, adhillah, literally means "lowly, humbled": few and weak; Saheeh International renders it as "few in number." And here the name **Badr** appears plainly, once in the entire Qur'an.
+Later, when they were broken at Uhud, the Qur'an reminded them of this day with a word that made them small so that the favor would look big: [[3:123|And already had Allah given you victory at the battle of Badr while you were few in number]]. The Arabic word here, adhillah, literally means "lowly, humbled": few and weak; Saheeh International renders it as "few in number." And here the name **Badr** appears plainly, once in the entire Qur'an.
 
 And to the idol-worshippers, who before the battle had been praying that Allah would give victory to whoever was in the right, the Qur'an said: [[8:19|If you disbelievers seek the victory - the defeat has come to you]]. The Arabic word fath here means a decision that opens the matter: you asked for the judgment, and this is the judgment.
 
@@ -346,7 +346,7 @@ They went back to Madinah with their heads held high. And Quraysh went back to M
 
 ## Fifty men on a hill
 
-:: Uhud: how it began as a victory, how it turned around in a moment, and what the Qur'an said about the moment when the rumour spread that he had been killed.
+:: Uhud: how it began as a victory, how it turned around in a moment, and what the Qur'an said about the moment when the rumor spread that he had been killed.
 
 Quraysh came back, just as they had sworn. A bigger army, with the revenge for Badr burning in their chests, and they camped near the mountain of Uhud, by Madinah. The Qur'an begins the story from his ﷺ home, in the morning:
 
@@ -398,7 +398,7 @@ Al-Sa'di explains that the messengers "are not immortal, and their remaining ali
 
 Then He reminded them that they weren't the first people to go through this: [[3:146|And how many a prophet fought and with him fought many religious scholars. But they never lost assurance due to what afflicted them in the cause of Allah]]. The Arabic word ribbiyyun, which Saheeh renders "religious scholars," here means the many large groups of the prophets' followers.
 
-Memorize the ayah [[3:144|Muhammad is not but a messenger]] well. It came down on a day when a rumour spread that he had died, and he hadn't. And it will come back at the end of this life story, on the day he really did die, on the tongue of the person closest to him.
+Memorize the ayah [[3:144|Muhammad is not but a messenger]] well. It came down on a day when a rumor spread that he had died, and he hadn't. And it will come back at the end of this life story, on the day he really did die, on the tongue of the person closest to him.
 
 The fighting ended. And the leader of Quraysh stood up shouting, as in al-Bara''s hadith: "Is Muhammad among the people?" three times, "and the Prophet ﷺ forbade them from answering him." He wanted to make sure. And they didn't give him what he wanted.
 
@@ -464,7 +464,7 @@ And the result: [[3:174|So they returned with favor from Allah and bounty, no ha
 
 See the difference between the two surahs. Al-Anfal came down after a victory, so it kept telling them: don't be deluded, the victory isn't from you. And Ali 'Imran came down after a wound, so it kept telling them: don't be broken, you are the superior ones. The same Lord, and the same people, but the medicine changes with the illness.
 
-And Madinah didn't only have hypocrites from among its own people. It had neighbours who had a treaty with the Prophet ﷺ. And one of those neighbours decided to play with fire.
+And Madinah didn't only have hypocrites from among its own people. It had neighbors who had a treaty with the Prophet ﷺ. And one of those neighbors decided to play with fire.
 
 ?? Allah commanded His Prophet to pardon those who caused his wound, and to go on consulting them. If someone made a big mistake against you, could you give them your trust back?
 
@@ -472,7 +472,7 @@ And Madinah didn't only have hypocrites from among its own people. It had neighb
 
 :: Banu al-Nadir: why they left Madinah, and how Surah Al-Hashr described their leaving and the hypocrites' promises to them.
 
-When he ﷺ arrived in Madinah, there were Jewish tribes around it, and there was a treaty between him and them. Al-Sa'di says that he "made a truce with all the groups of Jews who were his neighbours in Madinah." In other words, an agreement of peace and neighbourliness. One of these tribes was called Banu al-Nadir, living on the edge of Madinah, with palm groves and strong fortresses.
+When he ﷺ arrived in Madinah, there were Jewish tribes around it, and there was a treaty between him and them. Al-Sa'di says that he "made a truce with all the groups of Jews who were his neighbors in Madinah." In other words, an agreement of peace and neighborliness. One of these tribes was called Banu al-Nadir, living on the edge of Madinah, with palm groves and strong fortresses.
 
 What happened? The Qur'an summed up the reason in a sentence: [[59:4|That is because they opposed Allah and His Messenger]]. The Arabic word mushaqqah, "opposing," is when you stand on one side (shiqq) and the other party stands on the other side, meaning open hostility and defiance. Al-Sa'di reports from the sirah writers (the biographers of the Prophet) that they broke the treaty and plotted against his ﷺ life, and that the revelation informed him. The details are in the books of sirah, and what matters to us is that the Qur'an called what they did "opposing," and that 'Abd Allah ibn 'Umar (may Allah be pleased with them both) put it in one line: "Al-Nadir and Qurayzah made war, so he expelled Banu al-Nadir." Al-Bukhari narrated it.
 
@@ -524,7 +524,7 @@ In this chapter we'll go slowly, and we won't say a single word of our own. We h
 
 She says she was with the Prophet ﷺ on a campaign, and on the way back the army made camp, so she went to relieve herself, and when she came back she found her necklace had broken, so she went back to look for it. The men who carried her howdah, which is like a small room placed on top of a camel, lifted it and set it on the camel thinking she was inside it, because she was light. And the army moved off. She came back and found no one, so she sat where she was, waiting for them to miss her and come back, and sleep overcame her.
 
-Safwan ibn al-Mu'attal (may Allah be pleased with him) was travelling behind the army, and he arrived in the morning, saw her, and recognized her. And she says of that moment: "By Allah, he did not speak a single word to me, and I heard no word from him except his saying of the istirja'." The istirja' is saying {{2:156|Indeed we belong to Allah, and indeed to Him we will return}}. He made his camel kneel and she mounted, and he walked leading it until they caught up with the army in the heat of midday.
+Safwan ibn al-Mu'attal (may Allah be pleased with him) was traveling behind the army, and he arrived in the morning, saw her, and recognized her. And she says of that moment: "By Allah, he did not speak a single word to me, and I heard no word from him except his saying of the istirja'." The istirja' is saying {{2:156|Indeed we belong to Allah, and indeed to Him we will return}}. He made his camel kneel and she mounted, and he walked leading it until they caught up with the army in the heat of midday.
 
 That's all that happened. But there were people who saw an opportunity in it. She says: "And the one who took charge of the slander was 'Abd Allah ibn Ubayy ibn Salul." The head of the hypocrites himself.
 
@@ -550,13 +550,13 @@ And after that the Qur'an wasn't satisfied with declaring her innocent. It turne
 
 [[24:12|of one another]]: the Arabic word here, bi-anfusihim, literally means "of themselves"; Saheeh International renders it as "of one another." It didn't say think good of your brothers, it said of yourselves. Because the believers are one soul, and whoever attacks his brother attacks himself. And from the moment they heard it, they should have said: [[24:12|This is an obvious falsehood]].
 
-Then comes a precise description of how a rumour spreads:
+Then comes a precise description of how a rumor spreads:
 
 [[24:15]]
 
 [[24:15|When you received it with your tongues]]. Words are received with the ear, but here it said with the tongue. As if the words never passed through the mind at all: from tongue to tongue. And [[24:15|and thought it was insignificant while it was, in the sight of Allah, tremendous]]. A word you say while chatting, and in Allah's sight it's a mountain.
 
-And He built a wall around people's honour: whoever speaks must bring four witnesses, [[24:13|Why did they who slandered not produce for it four witnesses?]] And He warned [[24:19|those who like that immorality should be spread among those who have believed]]. Even liking it, without saying a word.
+And He built a wall around people's honor: whoever speaks must bring four witnesses, [[24:13|Why did they who slandered not produce for it four witnesses?]] And He warned [[24:19|those who like that immorality should be spread among those who have believed]]. Even liking it, without saying a word.
 
 There remained one situation. Abu Bakr (may Allah be pleased with him) used to spend on a poor relative of his named Mistah. And Mistah was among those who had talked. So Abu Bakr swore he would not spend on him from that day on. And that's something you understand from a father whose daughter has been wounded. So this came down:
 
@@ -566,11 +566,11 @@ There remained one situation. Abu Bakr (may Allah be pleased with him) used to s
 
 And the ayahs closed with the rule: [[24:26|And good words are for good men, and good men are an object of good words]]; the Arabic word al-tayyibat means "the good ones," and Saheeh International renders it as "good words." Then came the final verdict: [[24:26|Those good people are declared innocent of what the slanderers say]].
 
-And why in Surah An-Nur? Because all of An-Nur is about protecting homes and honour: asking permission to enter, lowering the gaze, the hijab, and the punishment for false accusation. So this incident came in its heart as a living example: this is what happens when the tongue runs loose, even in the purest home.
+And why in Surah An-Nur? Because all of An-Nur is about protecting homes and honor: asking permission to enter, lowering the gaze, the hijab, and the punishment for false accusation. So this incident came in its heart as a living example: this is what happens when the tongue runs loose, even in the purest home.
 
 And the one who started the slander didn't stop. And soon Madinah would see a heavier day, the day all the Arabs came at it.
 
-?? The Qur'an rebuked those who heard and kept quiet and didn't say "this is a lie." The last time a word about someone's honour reached you, what did you do with it?
+?? The Qur'an rebuked those who heard and kept quiet and didn't say "this is a lie." The last time a word about someone's honor reached you, what did you do with it?
 
 ## The day hearts reached the throats
 
@@ -578,7 +578,7 @@ And the one who started the slander didn't stop. And soon Madinah would see a he
 
 Quraysh had tried twice on their own. This time they gathered every tribe they could, and they all came at Madinah at once. And the Qur'an called them by a name that became the name of the surah: **Al-Ahzab**, "the Confederates." The Muslims dug a trench (khandaq) around Madinah, and from it came the other name of this day in the hadiths: the Day of the Trench.
 
-And the Prophet ﷺ didn't stand watching them dig. Al-Bara' (may Allah be pleased with him) says: "I saw the Prophet ﷺ on the day of the Trench carrying the earth until the earth covered the hair of his chest." Al-Bukhari narrated it. In other words, the dust covered his chest. And the Helpers would dig and chant that they had pledged to Muhammad to strive as long as they lived, and he would answer them: "O Allah, there is no life but the life of the Hereafter, so honour the Ansar and the Muhajirah." Al-Bukhari narrated it.
+And the Prophet ﷺ didn't stand watching them dig. Al-Bara' (may Allah be pleased with him) says: "I saw the Prophet ﷺ on the day of the Trench carrying the earth until the earth covered the hair of his chest." Al-Bukhari narrated it. In other words, the dust covered his chest. And the Helpers would dig and chant that they had pledged to Muhammad to strive as long as they lived, and he would answer them: "O Allah, there is no life but the life of the Hereafter, so honor the Ansar and the Muhajirah." Al-Bukhari narrated it.
 
 And the Qur'an begins the story from its end, from the blessing, and then goes back to tell of the hardship:
 
@@ -590,7 +590,7 @@ Then the picture of the siege:
 
 [[33:10|from above you and from below you]]: from every side. And [[33:10|when eyes shifted]] means the eyes swerved and couldn't stay still from terror. And [[33:10|and hearts reached the throats]]: from the intensity of fear, it was as if the heart had left its place and reached the throat. This is the Qur'an's description of the Companions themselves; it doesn't hide from you that they were afraid.
 
-And the second ayah: [[33:11|There the believers were tested and shaken with a severe shaking]]. Al-Sa'di says they were shaken "by fear, anxiety and hunger." Cold, hunger, an enemy in front of them, and a neighbour who had broken his covenant behind them.
+And the second ayah: [[33:11|There the believers were tested and shaken with a severe shaking]]. Al-Sa'di says they were shaken "by fear, anxiety and hunger." Cold, hunger, an enemy in front of them, and a neighbor who had broken his covenant behind them.
 
 At a time like this, people split apart, and the Qur'an recorded what each group said.
 
@@ -618,13 +618,13 @@ And between the two groups, the Qur'an placed an ayah that became a rule for eve
 
 Then comes a testimony for those who stood firm: [[33:23|Among the believers are men true to what they promised Allah]], and after it, [[33:23|Among them is he who has fulfilled his vow to the death, and among them is he who awaits his chance]]. People who kept their word and died, and people waiting for their turn, [[33:23|And they did not alter the terms of their commitment by any alteration]].
 
-And how did the siege end? Without a battle. [[33:9|and We sent upon them a wind and armies of angels you did not see]]. A wind that overturned their tents and knocked over their cooking pots. And the Prophet ﷺ said: "I was given victory by the saba, and 'Ad were destroyed by the dabur." Agreed upon. The saba is the east wind (and the dabur the west wind). And the Qur'an sums up the ending:
+And how did the siege end? Without a battle. [[33:9|and We sent upon them a wind and armies of angels you did not see]]. A wind that overturned their tents and knocked over their cooking pots. And the Prophet ﷺ said: "I was given victory by the saba, and 'Aad were destroyed by the dabur." Agreed upon. The saba is the east wind (and the dabur the west wind). And the Qur'an sums up the ending:
 
 [[33:25]]
 
 [[33:25|in their rage]]: they went back with their rage still in them. [[33:25|And sufficient was Allah for the believers in battle]]. And Quraysh never came back to Madinah after that.
 
-There remained the neighbour who betrayed. Banu Qurayzah were among the Jews of Madinah, and there was a covenant between them and the Prophet ﷺ. Al-Sa'di says that when they saw how many the Confederates were, "they broke the covenant that was between them and the Messenger of Allah," and sided with the enemy at the most critical moment. The Qur'an told what happened to them in two ayahs, and we'll make do with them:
+There remained the neighbor who betrayed. Banu Qurayzah were among the Jews of Madinah, and there was a covenant between them and the Prophet ﷺ. Al-Sa'di says that when they saw how many the Confederates were, "they broke the covenant that was between them and the Messenger of Allah," and sided with the enemy at the most critical moment. The Qur'an told what happened to them in two ayahs, and we'll make do with them:
 
 [[33:26-27]]
 
@@ -668,7 +668,7 @@ And 'A'ishah (may Allah be pleased with her) understood from this ayah something
 
 And look where the Qur'an placed the wisdom, stated plainly with no need for interpretation: [[33:37|in order that there not be upon the believers any discomfort concerning the wives of their adopted sons]]. And the marriage itself Allah attributed to Himself: [[33:37|We married her to you]]. Zaynab (may Allah be pleased with her) used to take pride in this before the other Mothers of the Believers, saying: "Your families married you off, and Allah the Exalted married me off from above seven heavens." Al-Bukhari narrated it.
 
-And in the ayah is an honour for Zayd that no one else attained. Al-Sa'di says: "That Allah named him in the Qur'an, and did not name any of the Companions by his name except him."
+And in the ayah is an honor for Zayd that no one else attained. Al-Sa'di says: "That Allah named him in the Qur'an, and did not name any of the Companions by his name except him."
 
 Then came the ayah with the name **Muhammad** for the second time:
 
@@ -706,7 +706,7 @@ He ﷺ saw in a dream that he was entering al-Masjid al-Haram (the Sacred Mosque
 
 So they set out to perform 'umrah (the lesser pilgrimage), wearing ihram (the pilgrim's garments), and driving the hady, the animals that are sacrificed at the House. They didn't set out for war. And Jabir (may Allah be pleased with him) says: "And we were one thousand four hundred." Al-Bukhari narrated it.
 
-And Quraysh decided to stop them. So he ﷺ camped at a place called al-Hudaybiyah, near Makkah. And in the long hadith in Sahih al-Bukhari, his she-camel knelt down on the road and refused to move, and people said she was tired, and he said: "Al-Qaswa' has not become stubborn, and that is not her nature, but she was held back by the One who held back the elephant." In other words, the One who long ago stopped the elephant from reaching Makkah is the One who stopped her. And the story of the People of the Elephant is told in this section. Then he said words that show what had been in his intention from the start: "By the One in whose hand is my soul, they will not ask me for any plan in which they honour the sanctities of Allah but I will give it to them."
+And Quraysh decided to stop them. So he ﷺ camped at a place called al-Hudaybiyah, near Makkah. And in the long hadith in Sahih al-Bukhari, his she-camel knelt down on the road and refused to move, and people said she was tired, and he said: "Al-Qaswa' has not become stubborn, and that is not her nature, but she was held back by the One who held back the elephant." In other words, the One who long ago stopped the elephant from reaching Makkah is the One who stopped her. And the story of the People of the Elephant is told in this section. Then he said words that show what had been in his intention from the start: "By the One in whose hand is my soul, they will not ask me for any plan in which they honor the sanctities of Allah but I will give it to them."
 
 He sent 'Uthman ibn 'Affan (may Allah be pleased with him) to Makkah to tell them they hadn't come to fight. And 'Uthman was delayed, and news came that he had been killed. Al-Sa'di mentions that this was the reason for the pledge. So he ﷺ sat under a tree, and his Companions pledged allegiance to him one by one. On what? Jabir says: "We pledged to him that we would not flee." Muslim narrated it. And the Qur'an immortalized that moment:
 
@@ -742,7 +742,7 @@ And the dream? The surah answered it by name:
 
 [[48:27]]
 
-[[48:27|Certainly has Allah showed to His Messenger the vision in truth]]. The dream was true, but it hadn't specified the year. Al-Sa'di says: "And the delay in its fulfilment does not detract from that." And [[48:27|He knew what you did not know]]: there was good in the delay that you didn't see. And among that good, which the surah mentioned, is that in Makkah there were believers hiding their faith, and if there had been fighting they would have been trampled without anyone knowing: [[48:25|And if not for believing men and believing women whom you did not know]].
+[[48:27|Certainly has Allah showed to His Messenger the vision in truth]]. The dream was true, but it hadn't specified the year. Al-Sa'di says: "And the delay in its fulfillment does not detract from that." And [[48:27|He knew what you did not know]]: there was good in the delay that you didn't see. And among that good, which the surah mentioned, is that in Makkah there were believers hiding their faith, and if there had been fighting they would have been trampled without anyone knowing: [[48:25|And if not for believing men and believing women whom you did not know]].
 
 And one thing the Qur'an made an exception to the treaty. The term said that whoever came from them would be sent back. So when believing women emigrated, Surah Al-Mumtahanah (The Woman to Be Examined) came down:
 
@@ -766,9 +766,9 @@ And the surah promised something bigger: [[48:28|to manifest it over all religio
 
 The books of sirah say that Quraysh broke the treaty. And he ﷺ prepared to march on Makkah. And at this time something happened that no one expected.
 
-'Ali ibn Abi Talib (may Allah be pleased with him) tells: the Messenger of Allah ﷺ sent me, al-Zubayr and al-Miqdad, and said: "Go until you reach Rawdat Khakh, for there is a za'inah there with a letter; take it from her." A za'inah is a woman travelling. Who told him? The revelation. They caught up with her and brought back the letter. And they found it was from a man who had fought at Badr, Hatib ibn Abi Balta'ah (may Allah be pleased with him), to some of the idol-worshippers in Makkah, informing them of something of the affairs of the Messenger of Allah ﷺ.
+'Ali ibn Abi Talib (may Allah be pleased with him) tells: the Messenger of Allah ﷺ sent me, al-Zubayr and al-Miqdad, and said: "Go until you reach Rawdat Khakh, for there is a za'inah there with a letter; take it from her." A za'inah is a woman traveling. Who told him? The revelation. They caught up with her and brought back the letter. And they found it was from a man who had fought at Badr, Hatib ibn Abi Balta'ah (may Allah be pleased with him), to some of the idol-worshippers in Makkah, informing them of something of the affairs of the Messenger of Allah ﷺ.
 
-And he ﷺ said to him: "O Hatib, what is this?" He didn't pass judgment on him before hearing him. And Hatib said: O Messenger of Allah, don't be hasty with me. And he explained: the Emigrants with you have relatives in Makkah who protect their families, and I have no blood ties among them, so I wanted to have done them a favour by which they would protect my relatives. And he swore: "I did not do it out of disbelief, nor apostasy, nor being pleased with disbelief after Islam."
+And he ﷺ said to him: "O Hatib, what is this?" He didn't pass judgment on him before hearing him. And Hatib said: O Messenger of Allah, don't be hasty with me. And he explained: the Emigrants with you have relatives in Makkah who protect their families, and I have no blood ties among them, so I wanted to have done them a favor by which they would protect my relatives. And he swore: "I did not do it out of disbelief, nor apostasy, nor being pleased with disbelief after Islam."
 
 And he ﷺ said: "He has told you the truth." And 'Umar (may Allah be pleased with him) stood up: "Let me strike the neck of this hypocrite." And the reply came that teaches you how to weigh men: "He was present at Badr, and what do you know? Perhaps Allah has looked upon the people of Badr and said: do whatever you wish." Al-Bukhari narrated it. A big mistake, but behind it a bigger history, and an intention that never reached disbelief.
 
@@ -866,7 +866,7 @@ And it was Ka'b's turn. He says that when the Prophet ﷺ saw him, "he smiled th
 
 And it turned out that two others had said the same as he did. And the three of them were sentenced to something heavier than any punishment: no one would speak to them. Ka'b says: "Until the earth itself became strange to me, and it was not the land I knew." And he would come and greet the Prophet ﷺ and watch: "Did he move his lips to return the greeting?" And the situation went on: "So we remained like that for fifty nights."
 
-And in the middle of this distress, a letter reached him from one of the kings of al-Sham, saying: we have heard that your companion has treated you harshly; come to us and we will honour you. Imagine the temptation at that moment. What did he say? "This too is part of the trial." And he threw it into the fire.
+And in the middle of this distress, a letter reached him from one of the kings of al-Sham, saying: we have heard that your companion has treated you harshly; come to us and we will honor you. Imagine the temptation at that moment. What did he say? "This too is part of the trial." And he threw it into the fire.
 
 And on the morning of the fiftieth night, as he sat on the roof of his house after the dawn prayer, his soul closing in on him, he heard someone shouting from the top of the mountain: "O Ka'b ibn Malik, rejoice!" He says: "So I fell down in prostration, and I knew that relief had come." And he went to the mosque, and the Prophet's ﷺ face was shining with joy, and he said to him: "Rejoice at the best day that has passed over you since your mother gave birth to you."
 
@@ -896,7 +896,7 @@ The first scene is on a campaign. A small quarrel broke out between a man of the
 
 [[63:8]]
 
-He meant that he was the more honoured one, and that he would drive the Prophet ﷺ out of Madinah. And Zayd passed on what was said. So the Prophet ﷺ sent for Ibn Ubayy and his companions, and they swore they hadn't said it. Zayd says: "They swore they had not said it, so the Messenger of Allah ﷺ thought me a liar and believed him, and a distress came over me like none that had ever come over me." A young boy told the truth, and was taken for a liar in front of people. He sat at home, distressed. Until a whole surah came down, and the Prophet ﷺ sent for him, recited it to him and said: "Allah has confirmed you, O Zayd." Al-Bukhari narrated it.
+He meant that he was the more honored one, and that he would drive the Prophet ﷺ out of Madinah. And Zayd passed on what was said. So the Prophet ﷺ sent for Ibn Ubayy and his companions, and they swore they hadn't said it. Zayd says: "They swore they had not said it, so the Messenger of Allah ﷺ thought me a liar and believed him, and a distress came over me like none that had ever come over me." A young boy told the truth, and was taken for a liar in front of people. He sat at home, distressed. Until a whole surah came down, and the Prophet ﷺ sent for him, recited it to him and said: "Allah has confirmed you, O Zayd." Al-Bukhari narrated it.
 
 The surah is called Al-Munafiqun (The Hypocrites), and it begins with a most astonishing sentence:
 
@@ -906,7 +906,7 @@ They said something true: [[63:1|We testify that you are the Messenger of Allah]
 
 And He described how they look: [[63:4|And when you see them, their forms please you]], [[63:4|and if they speak, you listen to their speech]]. Appearance and talk. Then the comparison: [[63:4|as if they were pieces of wood propped up]]. Timber leaned against a wall. It has a shape, and no life in it, and it holds nothing up. And their state of mind: [[63:4|they think that every shout is against them]]. Every sound, they think it's their exposure. Whoever lives with two faces never rests.
 
-And the Qur'an answered the words about the more honoured and the more humble in the same ayah: [[63:8|And to Allah belongs all honor, and to His Messenger, and to the believers]].
+And the Qur'an answered the words about the more honored and the more humble in the same ayah: [[63:8|And to Allah belongs all honor, and to His Messenger, and to the believers]].
 
 The second scene: a mosque. Notice how far they went. They didn't build a club or a fortress. They built a mosque, next to the Mosque of Quba' that this story began with. Al-Sa'di says they "wanted by it to cause harm and division among the believers." And Ibn Kathir mentions that they "set about building a mosque next to the Mosque of Quba'," and that they came to the Prophet ﷺ before Tabuk and asked him to pray in it, saying: we built it for the weak and the sick on a cold night. Nice words. And Ibn Kathir says: "But Allah protected him from praying in it." And the revelation came down as he was returning from Tabuk:
 
@@ -922,11 +922,11 @@ Then comes a parable that makes clear the difference between one building and an
 
 **Shafa**, "the edge," is the brink. And **juruf**, "a bank," is the side of a valley that the floodwater has eaten away underneath. And [[9:109|about to collapse]] means cracked and ready to fall. Imagine someone building his house on an edge like that. No one needs to knock it down: [[9:109|so it collapsed with him]]. A mosque is walls and a roof, and what makes the difference is what's underneath.
 
-The third scene is the last, and in it you see his ﷺ heart. 'Abd Allah ibn Ubayy died, the one who took charge of the slander and said the words about the more honoured and the more humble. And his son, who was a sincere believer, came asking the Prophet ﷺ for his shirt to shroud his father in. Ibn 'Umar (may Allah be pleased with them both) says: "He asked him to give him his shirt to shroud his father in, and he gave it to him." And he asked him to pray over him, so he stood up to pray. And 'Umar (may Allah be pleased with him) took hold of his garment and said: "Will you pray over him when your Lord has forbidden you to pray over him?" And the Qur'an had said before:
+The third scene is the last, and in it you see his ﷺ heart. 'Abd Allah ibn Ubayy died, the one who took charge of the slander and said the words about the more honored and the more humble. And his son, who was a sincere believer, came asking the Prophet ﷺ for his shirt to shroud his father in. Ibn 'Umar (may Allah be pleased with them both) says: "He asked him to give him his shirt to shroud his father in, and he gave it to him." And he asked him to pray over him, so he stood up to pray. And 'Umar (may Allah be pleased with him) took hold of his garment and said: "Will you pray over him when your Lord has forbidden you to pray over him?" And the Qur'an had said before:
 
 [[9:80|Ask forgiveness for them, O Muhammad, or do not ask forgiveness for them. If you should ask forgiveness for them seventy times - never will Allah forgive them]]
 
-And he ﷺ said that his Lord had given him a choice, and said: "And I will add to the seventy." Al-Bukhari narrated it. He understood from the ayah that there was a door in it, however small, so he went in through it. For a man who had hurt him in his honour. This is what the Qur'an described as mercy. And he prayed over him. So the decisive ruling came down:
+And he ﷺ said that his Lord had given him a choice, and said: "And I will add to the seventy." Al-Bukhari narrated it. He understood from the ayah that there was a door in it, however small, so he went in through it. For a man who had hurt him in his honor. This is what the Qur'an described as mercy. And he prayed over him. So the decisive ruling came down:
 
 [[9:84]]
 
@@ -956,7 +956,7 @@ The second has a story involving the two greatest names in the ummah after him. 
 
 [[49:2]]
 
-[[49:2|lest your deeds become worthless while you perceive not]]. In other words, your deeds are lost and you don't even know it. Just from raising your voice. And al-Sa'di says that what is required is to address him "with courtesy, gentleness, reverence, honour, respect and veneration." And what happened afterwards? Ibn al-Zubayr (may Allah be pleased with them both) says of 'Umar that he began speaking to the Prophet ﷺ in such a low voice that the Prophet would have to ask him what he had said.
+[[49:2|lest your deeds become worthless while you perceive not]]. In other words, your deeds are lost and you don't even know it. Just from raising your voice. And al-Sa'di says that what is required is to address him "with courtesy, gentleness, reverence, honor, respect and veneration." And what happened afterwards? Ibn al-Zubayr (may Allah be pleased with them both) says of 'Umar that he began speaking to the Prophet ﷺ in such a low voice that the Prophet would have to ask him what he had said.
 
 And one of the Companions, named Thabit ibn Qays (may Allah be pleased with him), had a naturally loud voice. When the ayah came down, he sat at home with his head hanging, saying of himself that his deeds were lost and that he was one of the people of the Fire. And the Prophet ﷺ missed him and asked about him, and sent him word: "You are not one of the people of the Fire, but one of the people of Paradise." Al-Bukhari narrated it. See how they took the ayah to heart. And see how he would miss a person when they were absent.
 
@@ -982,7 +982,7 @@ And Surah Al-Mujadilah (The Woman Who Disputes) contains a remarkable manner. Pe
 
 [[58:12]]
 
-Before you speak with him privately, give in charity. Al-Sa'di says this was "to discipline them, to teach them, and to honour the Messenger," and that it became a scale that showed who was eager for knowledge and who only wanted a lot of talk. Then Allah lightened it for them: [[58:13|Have you feared to present before your consultation charities?]] And the ruling was lifted, and the lesson remained: his time is precious.
+Before you speak with him privately, give in charity. Al-Sa'di says this was "to discipline them, to teach them, and to honor the Messenger," and that it became a scale that showed who was eager for knowledge and who only wanted a lot of talk. Then Allah lightened it for them: [[58:13|Have you feared to present before your consultation charities?]] And the ruling was lifted, and the lesson remained: his time is precious.
 
 And why all these manners? Because obeying him isn't like obeying just anyone. Surah An-Nisa' (The Women) said it with an oath: [[4:65|But no, by your Lord, they will not truly believe until they make you, O Muhammad, judge concerning that over which they dispute among themselves]]. And it said: [[4:80|He who obeys the Messenger has obeyed Allah]]. And Ali 'Imran made following him the proof of love: [[3:31|Say, O Muhammad, "If you should love Allah, then follow me, so Allah will love you]].
 
@@ -1012,13 +1012,13 @@ He ﷺ made a single Hajj from Madinah, and in it he bid the people farewell. He
 
 [[5:3|This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion]]
 
-Three sentences. The religion is complete, so it lacks nothing that anyone needs to add. The favour is completed. And Islam is what Allah has approved for you. Ibn Kathir says: "This is the greatest of the favours of Allah, the Mighty and Majestic, upon this ummah, in that the Exalted perfected their religion for them, so they need no religion other than it, nor any prophet other than their Prophet."
+Three sentences. The religion is complete, so it lacks nothing that anyone needs to add. The favor is completed. And Islam is what Allah has approved for you. Ibn Kathir says: "This is the greatest of the favors of Allah, the Mighty and Majestic, upon this ummah, in that the Exalted perfected their religion for them, so they need no religion other than it, nor any prophet other than their Prophet."
 
 And before it, in the same ayah, is a sentence that shows how much the world had changed: [[5:3|This day those who disbelieve have despaired of defeating your religion]]. Those who had besieged Madinah at the Trench had, today, given up hope.
 
 And the greatness of this ayah was felt even by people outside. A Jewish man came to 'Umar (may Allah be pleased with him) in the days of his caliphate and said to him: there is an ayah in your Book that you recite; "if it had come down to us, the community of the Jews, we would have taken that day as a festival ('id)." 'Umar asked him which ayah, and he recited it. And 'Umar said: "We know that day, and the place where it came down to the Prophet ﷺ: he was standing at 'Arafah, on a Friday." Al-Bukhari narrated it. In other words, it came down on a day that is already a festival for us: the day of 'Arafah, and a Friday.
 
-And in that Hajj he addressed the people in a sermon, urging them about their blood, their wealth and their honour, and he said to them: "Have I not conveyed?" They said yes. He said: "O Allah, bear witness. Let the one who is present convey it to the one who is absent." Al-Bukhari narrated it. He was calling them to witness that he had fulfilled the trust. And the Qur'an had commanded him: [[5:67|O Messenger, announce that which has been revealed to you from your Lord]]. And he conveyed it.
+And in that Hajj he addressed the people in a sermon, urging them about their blood, their wealth and their honor, and he said to them: "Have I not conveyed?" They said yes. He said: "O Allah, bear witness. Let the one who is present convey it to the one who is absent." Al-Bukhari narrated it. He was calling them to witness that he had fulfillled the trust. And the Qur'an had commanded him: [[5:67|O Messenger, announce that which has been revealed to you from your Lord]]. And he conveyed it.
 
 But think about it for a moment. If the religion is complete, and the message has been conveyed, what is left for the Messenger in this world?
 

@@ -64,7 +64,7 @@ Pay attention to this point, because it's the key to the surah. Every time {{77:
 
 {{77:16-18|Did We not destroy the former peoples Then We will follow them with the later ones Thus do We deal with the criminals}}.
 
-The second proof: history. Al-Muyassar says: "Did We not destroy the earlier ones of the past nations for denying the messengers, like the people of Noah (Nuh), 'Ad and Thamud?" And then "We will follow them with the later ones," meaning those who came after them and did the same.
+The second proof: history. Al-Muyassar says: "Did We not destroy the earlier ones of the past nations for denying the messengers, like the people of Noah (Nuh), 'Aad and Thamud?" And then "We will follow them with the later ones," meaning those who came after them and did the same.
 
 And al-Sa'di has an important sentence: "And this is His way (*sunnah*), before and after, with every criminal." *Sunnah* means a fixed law that doesn't change. Just as a stone falls when you throw it, the criminal who carries on in his crime has a punishment coming. And then al-Sa'di asks: "So why do you not take a lesson from what you see and hear?!" In other words, the ruins of these nations are right in front of you, and you hear their stories.
 
@@ -109,7 +109,7 @@ And before you go on: of the four proofs you've gone through, which one reaches 
 
 - The story of its coming down in a cave at Mina ("He was reciting it, and I was taking it from his mouth," and "It was protected from your harm, just as you were protected from its harm"): Sahih al-Bukhari, also narrated by Muslim, via Ibn Kathir. (The hadith numbers need confirming.)
 - "And it is Makkan": Ibn Kathir, al-Sa'di.
-- The reason for the name, the oath by the winds, "with what separates truth from falsehood," the description of the stars being blotted out and the mountains blown away, "a time and a term were set for them," "great destruction," the destruction of the people of Noah, 'Ad and Thamud, the meaning of *kifat*, and "so that it does not shake beneath you": al-Muyassar.
+- The reason for the name, the oath by the winds, "with what separates truth from falsehood," the description of the stars being blotted out and the mountains blown away, "a time and a term were set for them," "great destruction," the destruction of the people of Noah, 'Aad and Thamud, the meaning of *kifat*, and "so that it does not shake beneath you": al-Muyassar.
 - The view that they are the angels, "with what is right, with wisdom and benefit," "as hastening to His command," the spreading clouds, "cuts off their excuses," "its occurring is inevitable," "a question meant to magnify," "the reckoning of each of them on his own," "Oh, their regret," "Allah told them and swore to them," "His way, before and after," "so why do you not take a lesson," "utterly worthless," the stages of the embryo, "graves are a mercy for them," "fresh and pure," and "they met them with denial": al-Sa'di.
 - Ibn Mas'ud's saying "the wind," and Abu Hurayrah's saying "the angels": Ibn Kathir.
 - The order of the four proofs from the farthest to the closest: editorial note, needs review.

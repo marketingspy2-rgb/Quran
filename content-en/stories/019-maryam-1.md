@@ -48,7 +48,7 @@ No one heard him. Not his people, not his wife. Only Allah.
 
 "My bones have weakened." The bones are what carry you. Al-Sa'di says: "And when the bones, which are the pillar of the body, weaken, everything else weakens."
 
-"My head has filled with white." The Arabic, *ishta'ala al-ra'su shayba*, literally says "the head has blazed with grey hair." A beautiful image: grey hair spreading through the head like fire. Al-Sa'di says grey hair is "the sign of weakness and old age, and the messenger of death, its forerunner and its warner."
+"My head has filled with white." The Arabic, *ishta'ala al-ra'su shayba*, literally says "the head has blazed with gray hair." A beautiful image: gray hair spreading through the head like fire. Al-Sa'di says gray hair is "the sign of weakness and old age, and the messenger of death, its forerunner and its warner."
 
 Why did he begin his supplication by mentioning his weakness?
 
@@ -158,7 +158,7 @@ Remember al-Biqa'i said this surah is about mercy? Here is the mercy in John's h
 
 Dutiful to his parents. And pay attention: this is a prophet. And even so, the first description after his fear of Allah is: dutiful to his parents.
 
-Al-Sa'di says: "Rather, he was good to them in word and deed." And he says: "So he combined fulfilling the right of Allah and the right of His creation."
+Al-Sa'di says: "Rather, he was good to them in word and deed." And he says: "So he combined fulfillling the right of Allah and the right of His creation."
 
 {{19:14|and he was not a disobedient tyrant}}. In other words, he wasn't arrogant. Not toward Allah, not toward people, and not toward his parents.
 

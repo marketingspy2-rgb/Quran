@@ -172,7 +172,7 @@ Remember the beginning of the surah? The wife of 'Imran said: {{3:36|And the mal
 
 {{3:196-197|Be not deceived by the [uninhibited] movement of the disbelievers throughout the land. [It is but] a small enjoyment}}.
 
-You see them travelling, with their businesses, living it up. Don't be fooled. And al-Sa'di says: "Rather, they enjoy it for a little while and are punished for it for a long time."
+You see them traveling, with their businesses, living it up. Don't be fooled. And al-Sa'di says: "Rather, they enjoy it for a little while and are punished for it for a long time."
 
 {{3:198|But those who feared their Lord will have gardens beneath which rivers flow, abiding eternally therein, as accommodation from Allah}}.
 

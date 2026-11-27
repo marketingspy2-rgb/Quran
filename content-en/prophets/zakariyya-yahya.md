@@ -329,7 +329,7 @@ And the surah that began with [[19:2|a mention of the mercy of your Lord]] reach
 
 After the right of Allah comes the right of the parents. [[19:14|dutiful to his parents]], and al-Sa'di says: "Rather, he was good to them in word and deed." And imagine what this means for a father and mother who waited for him until their hair turned white. It wasn't just a son who came to them; a dutiful son came to them. And he had asked in his prayer that his Lord make him [[19:6|pleasing]], and this is the detail of the pleasing he asked for.
 
-[[19:14|he was not a disobedient tyrant]]. A *jabbar*, "tyrant", is the arrogant one who sees himself above people, and *'asiyy*, "disobedient", is one who disobeys a lot. And a boy who gains knowledge and standing while young is the most likely to become arrogant. So the ayah denies this of him in particular. And al-Sa'di puts the two ayahs together: "So he combined fulfilling the right of Allah and the right of His creation."
+[[19:14|he was not a disobedient tyrant]]. A *jabbar*, "tyrant", is the arrogant one who sees himself above people, and *'asiyy*, "disobedient", is one who disobeys a lot. And a boy who gains knowledge and standing while young is the most likely to become arrogant. So the ayah denies this of him in particular. And al-Sa'di puts the two ayahs together: "So he combined fulfillling the right of Allah and the right of His creation."
 
 Then the close:
 

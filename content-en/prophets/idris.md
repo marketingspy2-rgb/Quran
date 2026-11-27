@@ -24,7 +24,7 @@
     {"id": "muhammad-makkah", "why": "The Prophet ﷺ met him in the fourth heaven on the night of the Ascension (Mi'raj), as in the two Sahihs"}
   ],
   "appearances": [
-    {"s": 19, "a": "56-58", "w": "scene", "angle": "Surah Maryam counts off names and gives each name its description, and Idrees is the last name in the count. There's nothing of his story in it; there are two descriptions and a raising, and after them an ayah that gathers them all under Allah's favour."},
+    {"s": 19, "a": "56-58", "w": "scene", "angle": "Surah Maryam counts off names and gives each name its description, and Idrees is the last name in the count. There's nothing of his story in it; there are two descriptions and a raising, and after them an ayah that gathers them all under Allah's favor."},
     {"s": 21, "a": "85-86", "w": "mention", "angle": "Surah Al-Anbiya' passes quickly over the prophets and gives each one a word, and Idrees's word here is patience, because the ayah came straight after the story of Job."}
   ],
   "compare": [
@@ -66,7 +66,7 @@ If you opened the mushaf (the written copy of the Qur'an) looking for the story 
 
 That's everything. And that's why we'll go through it word by word, because we have nothing else, and we don't want to add anything to it of our own.
 
-The first words: [[19:56|And mention in the Book]]. The address is to our Prophet Muhammad ﷺ, and "the Book" is the Qur'an. Al-Tafsir al-Muyassar, a concise modern tafsir, says the meaning is: mention "in this Qur'an the news of Idrees (peace be upon him)." And al-Sa'di says this mention is "by way of honouring, exalting and describing with the attributes of perfection." In other words, it isn't a passing mention; it's a mention of honour.
+The first words: [[19:56|And mention in the Book]]. The address is to our Prophet Muhammad ﷺ, and "the Book" is the Qur'an. Al-Tafsir al-Muyassar, a concise modern tafsir, says the meaning is: mention "in this Qur'an the news of Idrees (peace be upon him)." And al-Sa'di says this mention is "by way of honoring, exalting and describing with the attributes of perfection." In other words, it isn't a passing mention; it's a mention of honor.
 
 And this sentence didn't come for Idrees alone. Surah Maryam moves to a single rhythm: [[19:16|And mention, O Muhammad, in the Book the story of Mary]], then [[19:41|And mention in the Book the story of Abraham]], then [[19:51|And mention in the Book, Moses]], then [[19:54|And mention in the Book, Ishmael]], and last of them Idrees. Five times, and each time a name followed by its description. And Idrees came as the last name in the count, right next to Ishmael (Isma'il, peace be upon him), who comes two ayahs before him.
 
@@ -76,7 +76,7 @@ The first description: [[19:56|Indeed, he was a man of truth]]. The Arabic word 
 
 And al-Sa'di widens it further and says that *siddiqiyyah* is "that which combines complete affirmation, perfect knowledge, firm certainty and righteous action." Four things in one word: he affirms, he knows, he is certain, and he acts. Someone who knows and doesn't act isn't a *siddiq*, and someone who acts while in doubt isn't a *siddiq*.
 
-And do you want to know where this word stands? Look how the Qur'an ranks the people of favour in Surah An-Nisa' (The Women): [[4:69|of the prophets, the steadfast affirmers of truth, the martyrs and the righteous]]. "The steadfast affirmers of truth," the *siddiqun*, are the second rank, with nothing above them but prophethood.
+And do you want to know where this word stands? Look how the Qur'an ranks the people of favor in Surah An-Nisa' (The Women): [[4:69|of the prophets, the steadfast affirmers of truth, the martyrs and the righteous]]. "The steadfast affirmers of truth," the *siddiqun*, are the second rank, with nothing above them but prophethood.
 
 And the second description is the rank above: [[19:56|a prophet]]. Al-Muyassar explains it: "A prophet to whom revelation was given." So Idrees had both ranks together, and al-Sa'di says Allah combined for him *siddiqiyyah* "and His choosing him for His revelation and selecting him for His message."
 
@@ -128,6 +128,6 @@ One question remains: when did he live? Here we have to be frank with you. The Q
 
 And the same is said about what you find in the books of tafsir, that he was the first to write with the pen and the first to sew clothes. It's mentioned, but without a chain we can rely on, so we leave it where it is.
 
-And what stays with you from Idrees is four words from his Lord: a man of truth, a prophet, patient, righteous. And a raising that Allah spoke of Himself. And al-Sa'di says of the three in the ayah of Al-Anbiya': "Even if their only reward were that Allah the Exalted made their mention renowned among all the worlds, and gave them a truthful reputation among later generations, that would be enough as honour and merit."
+And what stays with you from Idrees is four words from his Lord: a man of truth, a prophet, patient, righteous. And a raising that Allah spoke of Himself. And al-Sa'di says of the three in the ayah of Al-Anbiya': "Even if their only reward were that Allah the Exalted made their mention renowned among all the worlds, and gave them a truthful reputation among later generations, that would be enough as honor and merit."
 
 ?? Nothing of Idrees's story reached us, and his Lord's praise of him did. Which of the two matters more to you to remain of you?

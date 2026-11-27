@@ -166,7 +166,7 @@ What does "word" mean? It means Allah said, "Be," and it was. And al-Sa'di says 
 
 In other words, everything was created by the word of Allah. But Jesus (Isa) was created by the word without a father, so he was called "a word" as an honor for him.
 
-And notice: {{3:45|Jesus, the son of Mary}}. The son of Mary. Not the son of God. And the Qur'an repeats it many times.
+And notice: {{3:45|Jesus, the son of Mary}}. The son of Mary. Not the son of Allah. And the Qur'an repeats it many times.
 
 {{3:45|distinguished in this world and the Hereafter and among those brought near [to Allah]}}.
 
@@ -250,7 +250,7 @@ And here is the argument that silences.
 
 {{3:59|Indeed, the example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, "Be," and he was}}.
 
-The delegation of Najran said: Jesus has no father, so he must be the son of God!
+The delegation of Najran said: Jesus has no father, so he must be the son of Allah!
 
 And the answer: all right, what about Adam? He had no father and no mother!
 

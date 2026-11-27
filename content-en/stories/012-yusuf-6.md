@@ -10,7 +10,7 @@ And now, the last scene. The reunion.
 
 {{12:99|And when they entered upon Joseph, he took his parents to himself and said, "Enter Egypt, Allah willing, safe [and secure]}}
 
-Jacob and all his family got ready. And they travelled from Palestine to Egypt.
+Jacob and all his family got ready. And they traveled from Palestine to Egypt.
 
 {{12:99|And when they entered upon Joseph, he took his parents to himself}}.
 
@@ -226,15 +226,15 @@ We've finished the thirteenth juz' (one of the thirty parts the Qur'an is divide
 
 In other words, the whole juz' is telling you: this Book is the truth. And most people turn away. So be one of those of understanding. Be patient, be grateful, and trust that the whole matter belongs to Allah.
 
-In the next episode, we begin the twelfth juz' with Surah Hud. The surah the Prophet ﷺ said had turned his hair grey.
+In the next episode, we begin the twelfth juz' with Surah Hud. The surah the Prophet ﷺ said had turned his hair gray.
 
-(The hadith "Hud has turned my hair grey" needs its grading confirmed. Editorial note, needs review.)
+(The hadith "Hud has turned my hair gray" needs its grading confirmed. Editorial note, needs review.)
 
 <details>
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman, including the section of benefits at the end of the surah.
 - The link with Surah Hud: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the prostration of greeting and who is meant by "his parents"; the meaning of "and were certain that they had been denied"; the hadith "Hud has turned my hair grey."
+- Editorial notes that need review: the prostration of greeting and who is meant by "his parents"; the meaning of "and were certain that they had been denied"; the hadith "Hud has turned my hair gray."
 
 </details>

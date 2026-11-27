@@ -18,7 +18,7 @@ The spoils are divided into five parts. One fifth goes to these categories. And 
 
 And al-Sa'di says: "And Allah made paying the fifth in its proper way a condition of faith." Why? Because the ayah goes on: {{8:41|if you have believed in Allah}}.
 
-And look at who is mentioned in the fifth: the orphans, the needy, and the traveller. In other words, even in battle, in victory, with the spoils, the weak are not forgotten.
+And look at who is mentioned in the fifth: the orphans, the needy, and the traveler. In other words, even in battle, in victory, with the spoils, the weak are not forgotten.
 
 ## The day of criterion
 
