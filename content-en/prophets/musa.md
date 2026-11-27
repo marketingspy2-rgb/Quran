@@ -130,7 +130,7 @@ Pharaoh did five things in a single ayah. Take them one at a time.
 
 [[28:4|slaughtering their sons and keeping their females alive]]: and here's the horror. Pay attention to the verb. It doesn't say yadhbahu, "he slaughters," it says yudhabbihu (يذبّح), with a doubled middle letter. In Arabic that doubling means slaughtering a lot, again and again, ongoing work. Every boy born to the Children of Israel was slaughtered. And the girls he left alive, not out of mercy, only to serve.
 
-The Qur'an came back to this crime more than once while reminding the Children of Israel of Allah's favor on them. In Al-Baqarah (The Cow): [[2:49|who afflicted you with the worst torment, slaughtering your sons]], with no "and" in the Arabic, as if the slaughter were the explanation of "the worst torment" itself. In Surah Ibrahim (Abraham), in Moses' words: [[14:6|who were afflicting you with the worst torment and were slaughtering your sons]], with an "and," meaning a great deal of torment and the slaughter on top of it. And in Al-A'raf (The Heights): [[7:141|killing your sons]]. In all three places the ayah ends with the same words: and in that was a great trial from your Lord.
+The Qur'an came back to this crime more than once while reminding the Children of Israel of Allah's favor on them. In Al-Baqarah (The Cow): [[2:49|who afflicted you with the worst torment, slaughtering your sons]], with no "and" in the Arabic, as if the slaughter were the explanation of "the worst torment" itself. In Surah Ibrahim (Abraham), in Moses' words: [[14:6|who were afflicting you with the worst torment and were slaughtering your sons]], with an "and," meaning a great deal of torment and the slaughter on top of it. And in Al-A'raf (The Heights): [[7:141|killing your sons]]. In all three places the ayah ends with the same words: {{2:49|And in that was a great trial from your Lord}}.
 
 So why? Why would a king with an army and palaces be afraid of newborns? The Qur'an doesn't state the reason in so many words. Al-Sa'di says he did it "out of fear that they would grow numerous and overwhelm him in his land, and that kingship would become theirs." And the scholars of tafsir (explanation of the Qur'an) mention that there was a dream he saw, or news that reached him about a boy who would come out of them, and these are reports we can't be certain about. What we are certain about is what the Qur'an said: that he was on his guard. Afraid of something coming.
 
@@ -262,7 +262,7 @@ And in Al-Qasas:
 
 [[28:13]]
 
-Compare the two verbs. Ta-Ha: [[20:40|So We restored you to your mother]], with the Arabic ending -ka, "you," because Moses is the one listening. Al-Qasas: [[28:13|So We restored him to his mother]]. And the Arabic verb here, radadnahu, is from the very same root as the word in the promise at the beginning: inna radduhu ilayki, "Indeed, We will return him to you." In other words, the promise said "We will return him," and the fulfilment said "We returned him." Letter for letter.
+Compare the two verbs. Ta-Ha: [[20:40|So We restored you to your mother]], with the Arabic ending -ka, "you," because Moses is the one listening. Al-Qasas: [[28:13|So We restored him to his mother]]. And the Arabic verb here, radadnahu, is from the very same root as the word in the promise at the beginning: inna radduhu ilayki, {{28:7|Indeed, We will return him to you}}. In other words, the promise said "We will return him," and the fulfilment said "We returned him." Letter for letter.
 
 And Al-Qasas added something that isn't in Ta-Ha: [[28:13|and that she would know that the promise of Allah is true]]. The promise had two things in it: he'll come back to you, and he'll become one of the messengers. The first came true before her eyes. So once she'd seen the first with her own eyes, she'd believe the second with an easy heart, even if there were long years between her and it.
 
@@ -406,7 +406,7 @@ And it wasn't long:
 
 And her words were like her walk: [[28:25|Indeed, my father invites you that he may reward you for having watered for us]]. She didn't say "come." She said it's my father who invites you, and here's the reason. Clear words that couldn't carry two meanings.
 
-And Moses went. [[28:25|So when he came to him and related to him the story]]: he told him everything that had happened. The Arabic word for "the story" here is al-qasas, and from this word the surah took its name. And the old man listened, and said to him the first words of safety Moses had heard since the day he left: [[28:25|Fear not. You have escaped from the wrongdoing people]]. And this is exactly what Moses prayed for as he left Egypt: "My Lord, save me from the wrongdoing people." In the Arabic, "save me" and "you have escaped" come from the same root (najat, rescue). The prayer was said in Egypt, and its answer was said in Madyan.
+And Moses went. [[28:25|So when he came to him and related to him the story]]: he told him everything that had happened. The Arabic word for "the story" here is al-qasas, and from this word the surah took its name. And the old man listened, and said to him the first words of safety Moses had heard since the day he left: [[28:25|Fear not. You have escaped from the wrongdoing people]]. And this is exactly what Moses prayed for as he left Egypt: {{28:21|My Lord, save me from the wrongdoing people}}. In the Arabic, "save me" and "you have escaped" come from the same root (najat, rescue). The prayer was said in Egypt, and its answer was said in Madyan.
 
 And who was this old man? The Qur'an doesn't name him. It calls him an old man, and that's all. What's well known among many people is that he was Shu'ayb (peace be upon him), but there's an old difference of opinion on this. Ibn Kathir says: "The scholars of tafsir differed about this man: who was he? There are several views: one of them is that he was Shu'ayb the prophet (peace be upon him)." And he mentioned other views: that he was Shu'ayb's nephew, or a believing man from his people. And he said that what strengthens the view that he wasn't Shu'ayb is "that if it had been him, his name would most likely have been stated explicitly in the Qur'an here." And al-Sa'di is more definite: "And this man, the father of the two women, the man of Madyan, is not Shu'ayb the well-known prophet, as has become widespread among many people." And Ibn 'Ashur, in his tafsir, proceeds on the basis that he was Shu'ayb. So the matter is disputed, the Qur'an kept silent about the name, and what matters to us about the man is his righteousness, not his name.
 
@@ -436,7 +436,7 @@ And Surah Al-Qasas is the only one that tells of Madyan. The other surahs jump f
 
 And the years came to an end. Moses took his family and set off. And on a cold night, on a road he didn't know, he saw something shining in the distance.
 
-?? Moses prayed when he had nothing: "indeed I am, for whatever good You would send down to me, in need." When was the last time you told your Lord your state just as it is, without specifying what you want?
+?? Moses prayed when he had nothing: {{28:24|indeed I am, for whatever good You would send down to me, in need}}. When was the last time you told your Lord your state just as it is, without specifying what you want?
 
 ## A fire at the end of the night
 
@@ -486,9 +486,9 @@ So why did each surah choose what it chose?
 
 Ta-Ha, as we said, is the surah of reassurance and care. So it begins with a question that builds eagerness, chooses the word "guidance," and walks through the night slowly. It will spend about forty ayahs on it, and in it you'll hear words you don't hear anywhere else.
 
-And An-Naml, one ayah before the story begins, said to the Prophet ﷺ: [[27:6]]. You receive the Qur'an from One who is Wise and Knowing. And straight after it: "when Moses said to his family." Ibn 'Ashur says the connection of the story here is to liken the Prophet's receiving of the Qur'an to Moses' receiving of Allah's speech. In other words, just as you receive revelation today, Moses received it at the Mount. And he continues: "that Allah relates to you from the news of the messengers what holds an example for you and your people, and what makes your heart firm." So An-Naml doesn't need the details of the road; it wants to bring you to the moment of revelation as fast as possible.
+And An-Naml, one ayah before the story begins, said to the Prophet ﷺ: [[27:6]]. You receive the Qur'an from One who is Wise and Knowing. And straight after it: {{27:7|when Moses said to his family}}. Ibn 'Ashur says the connection of the story here is to liken the Prophet's receiving of the Qur'an to Moses' receiving of Allah's speech. In other words, just as you receive revelation today, Moses received it at the Mount. And he continues: "that Allah relates to you from the news of the messengers what holds an example for you and your people, and what makes your heart firm." So An-Naml doesn't need the details of the road; it wants to bring you to the moment of revelation as fast as possible.
 
-And Al-Qasas is walking with Moses on his journey, so it carries on from where it stopped: he completed the term, he travelled with his family. And it's the only one of the three that names the place here: [[28:29|from the direction of the mount]]. And al-Tur, the Mount, is the mountain.
+And Al-Qasas is walking with Moses on his journey, so it carries on from where it stopped: {{28:29|Moses had completed the term and was traveling with his family}}. And it's the only one of the three that names the place here: [[28:29|from the direction of the mount]]. And al-Tur, the Mount, is the mountain.
 
 And there's something in the whole scene that makes you stop. At that moment Moses was an ordinary man doing something very ordinary: a husband who wanted to warm his family. He wasn't worshipping in a cave, or waiting for anything. He told his family to wait for him, and walked toward the fire. He didn't know that when he came back to them, he'd come back a prophet.
 
@@ -522,7 +522,7 @@ Now look at what he heard in each surah.
 
 In Ta-Ha, the first thing after his name: [[20:12|Indeed, I am your Lord]]. Your Lord, yours. In the Arabic, the ending -ka, "your," is singular and personal. It didn't say "Lord of the worlds." The whole of Ta-Ha is built on this closeness: Allah speaks to Moses about Himself and about His relationship with him. And then the first command: [[20:12|so remove your sandals]]. And why? [[20:12|Indeed, you are in the sacred valley of Tuwa]]. The place is sacred, meaning purified and honored. And Tuwa is the name of the valley. And al-Sa'di says of its sacredness: "And even if there were nothing to its sacredness except that He chose it for His intimate speech with Moses, the one He spoke to, that would be enough." As for why the sandals in particular, al-Sa'di mentioned that many scholars of tafsir gave a reason for it, and commented: and Allah knows best about that. What's clear from the ayah itself is that the reason is the sacredness of the place.
 
-In An-Naml, the first thing he heard is different: [[27:8|Blessed is whoever is at the fire and whoever is around it. And exalted is Allah, Lord of the worlds]]. Blessing and glorification. The scene here is full of awe and majesty. And then: [[27:9|indeed it is I, Allah, the Exalted in Might, the Wise]]. Two names: the Exalted in Might and the Wise. And do you remember what An-Naml said about the Qur'an a few ayahs before the story? That it is from One Wise and Knowing. So the surah runs along one line: wisdom and knowledge. Al-Biqa'i says of An-Naml that its aim is "to display knowledge and wisdom." So the name Moses heard in it is "the Wise."
+In An-Naml, the first thing he heard is different: [[27:8|Blessed is whoever is at the fire and whoever is around it. And exalted is Allah, Lord of the worlds]]. Blessing and glorification. The scene here is full of awe and majesty. And then: [[27:9|indeed it is I, Allah, the Exalted in Might, the Wise]]. Two names: the Exalted in Might and the Wise. And do you remember what An-Naml said about the Qur'an a few ayahs before the story? That it is {{27:6|from one Wise and Knowing}}. So the surah runs along one line: wisdom and knowledge. Al-Biqa'i says of An-Naml that its aim is "to display knowledge and wisdom." So the name Moses heard in it is "the Wise."
 
 And in Al-Qasas: [[28:30|indeed I am Allah, Lord of the worlds]]. The Lord of all the worlds, Pharaoh among them, who'll later say he knows of no god for his people other than himself. And Al-Qasas added something that isn't in Ta-Ha or An-Naml: it described the place in detail. [[28:30|from the right side of the valley]]: from the right-hand side of the valley. [[28:30|in a blessed spot]]: on blessed ground. [[28:30|from the tree]]: the call came from the direction of a tree. Al-Qasas, just as it walks with you through the geography of the story from Egypt to Madyan, gives you a map of the place here.
 
@@ -556,7 +556,7 @@ And think again about the difference between the surahs. Ta-Ha gave you the less
 
 And Moses stood there, barefoot, in a sacred valley, having heard what he heard. And in his right hand was a staff. And about this staff, a question came to him.
 
-?? The first thing said to Moses after tawhid: "establish prayer for My remembrance." If you ask yourself honestly: was your prayer today for His remembrance, or was it a habit you got through?
+?? The first thing said to Moses after tawhid: {{20:14|establish prayer for My remembrance}}. If you ask yourself honestly: was your prayer today for His remembrance, or was it a habit you got through?
 
 ## And what is that in your right hand?
 
@@ -608,7 +608,7 @@ Ta-Ha: [[20:21|Seize it and fear not; We will return it to its former condition]
 
 An-Naml: [[27:10|O Moses, fear not. Indeed, in My presence the messengers do not fear]]. And here, in the middle of the reassurance, Moses learns something new: that he is one of the messengers. And An-Naml adds an ayah that isn't anywhere else: [[27:11]]. The door of forgiveness is open for whoever did wrong and then replaced evil with good.
 
-Al-Qasas: [[28:31|O Moses, approach and fear not. Indeed, you are of the secure]]. "Approach": come back, come here. "The secure": Al-Qasas, from the start of the story, has been talking about fear and safety. Moses' mother was told "do not fear." Moses left Egypt fearful and anticipating, twice. The old man told him "Fear not, you have escaped." And now at the Mount: "you are of the secure." The surah that told of his fear in detail is the one that grants him safety by name.
+Al-Qasas: [[28:31|O Moses, approach and fear not. Indeed, you are of the secure]]. "Approach": come back, come here. "The secure": Al-Qasas, from the start of the story, has been talking about fear and safety. Moses' mother was told "do not fear." Moses left Egypt fearful and anticipating, twice. The old man told him {{28:25|Fear not. You have escaped}}. And now at the Mount: {{28:31|you are of the secure}}. The surah that told of his fear in detail is the one that grants him safety by name.
 
 And after the staff, the second sign. And this one too came in three wordings.
 
@@ -694,7 +694,7 @@ Now listen to the same situation in Ash-Shu'ara'. And the tone is completely dif
 
 [[26:12-14]]
 
-In Ta-Ha, Moses asks: expand, ease, untie, appoint. And in Ash-Shu'ara', Moses describes what he's afraid of: [[26:12|I fear that they will deny me]], [[26:13|And that my breast will tighten and my tongue will not be fluent]], [[26:14|And they have upon me a sin, so I fear that they will kill me]]. The same meanings, but from the other side. In Ta-Ha: expand my breast. In Ash-Shu'ara': my breast will tighten. In Ta-Ha: untie the knot from my tongue. In Ash-Shu'ara': my tongue will not be fluent. And Aaron in Ta-Ha is a long request over four ayahs, and in Ash-Shu'ara' three words: [[26:13|so send for Aaron]].
+In Ta-Ha, Moses asks: expand, ease, untie, appoint. And in Ash-Shu'ara', Moses describes what he's afraid of: [[26:12|I fear that they will deny me]], [[26:13|And that my breast will tighten and my tongue will not be fluent]], [[26:14|And they have upon me a sin, so I fear that they will kill me]]. The same meanings, but from the other side. In Ta-Ha: expand my breast. In Ash-Shu'ara': my breast will tighten. In Ta-Ha: {{20:27|untie the knot from my tongue}}. In Ash-Shu'ara': {{26:13|my tongue will not be fluent}}. And Aaron in Ta-Ha is a long request over four ayahs, and in Ash-Shu'ara' three words: [[26:13|so send for Aaron]].
 
 And the sin he means is the incident of the Copt. He called it a sin they held against him, meaning something they'd demand he pay for.
 
@@ -854,9 +854,9 @@ And Moses didn't defend his sanity. He didn't say "I'm not mad." He carried on w
 
 [[26:28]]
 
-The Lord of the east and the west. The sun that rises from here every day and sets over there. Who brings it up? Can Pharaoh stop it? Can he bring it up from the other side? And this is the same proof with which Abraham (peace be upon him) silenced the man who argued with him about his Lord.
+{{26:28|Lord of the east and the west}}. The sun that rises from here every day and sets over there. Who brings it up? Can Pharaoh stop it? Can he bring it up from the other side? And this is the same proof with which Abraham (peace be upon him) silenced the man who argued with him about his Lord.
 
-And look at how the ending changed. The first answer: "if you should be convinced." And the last answer: [[26:28|if you were to reason]]. In other words, you said "mad"? Fine. If you have any reason yourselves, think. Al-Sa'di says: "And in it is a hint and an alert that the madness you accused Moses of is your own disease."
+And look at how the ending changed. The first answer: {{26:24|if you should be convinced}}. And the last answer: [[26:28|if you were to reason]]. In other words, you said "mad"? Fine. If you have any reason yourselves, think. Al-Sa'di says: "And in it is a hint and an alert that the madness you accused Moses of is your own disease."
 
 Three answers, each closer and clearer than the one before. And Pharaoh had run out of cards. Al-Sa'di describes the moment: "So when the proof choked Pharaoh, and his power and his eloquence were unable to oppose it." And what does someone with power and no proof do?
 
@@ -872,7 +872,7 @@ Here the question is with "who": [[20:49|So who is the Lord of you two]]. And lo
 
 And Moses' answer in Ta-Ha is different from his answers in Ash-Shu'ara'. One sentence with the whole world in it: [[20:50|Our Lord is He who gave each thing its form and then guided]]. He gave every creature the shape that suits it, and then guided it in how to live. Who taught the bird to build its nest? Who taught the newborn to suckle? And the bee? Al-Sa'di says of this answer that it is "an answer that is healing, sufficient and clear." And he explains: "Then He guided every creature to that for which He created it."
 
-And Ta-Ha is a surah with the word "guidance" in it from the beginning. Moses went to the fire looking for guidance. And the message ended with peace upon whoever follows the guidance. And now the very definition of the Lord: the One who created and then guided.
+And Ta-Ha is a surah with the word "guidance" in it from the beginning. Moses went to the fire looking for guidance. And the message ended with {{20:47|peace will be upon he who follows the guidance}}. And now the very definition of the Lord: the One who created and then guided.
 
 And Pharaoh found no reply to this. So what did he do? Al-Sa'di: "He turned to stirring up trouble, and swerved away from the point." He changed the subject:
 
@@ -914,7 +914,7 @@ And then two ayahs in the very same letters in Al-A'raf and Ash-Shu'ara', withou
 
 [[7:107-108]]
 
-[[7:107|a serpent, manifest]]. Do you remember what it was at the Mount? A snake writhing as if it were a jann. And here a thu'ban, a serpent, the big, huge one. And "manifest": clear, not imagination or a trick of the eye. Al-Sa'di says: "Apparent to everyone, not imagination or illusion." And this time Moses didn't turn and flee, and wasn't afraid. What he'd trained for alone in the valley, he did before the throne, standing firm.
+[[7:107|a serpent, manifest]]. Do you remember what it was at the Mount? A snake {{27:10|writhing as if it were a snake}}; the Arabic word here is jann. And here a thu'ban, a serpent, the big, huge one. And "manifest": clear, not imagination or a trick of the eye. Al-Sa'di says: "Apparent to everyone, not imagination or illusion." And this time Moses didn't turn and flee, and wasn't afraid. What he'd trained for alone in the valley, he did before the throne, standing firm.
 
 [[7:108|And he drew out his hand; thereupon it was white for the observers]]. "Drew out": he brought it out of his garment. And "for the observers": meaning everyone in the council saw it, not just one or two.
 
@@ -922,7 +922,7 @@ And An-Nazi'at, the surah that tells the whole story in eleven ayahs, condensed 
 
 [[79:20-22]]
 
-He showed him, and he denied, and disobeyed, then turned his back. Verbs one after another without a breath. That's the rhythm of the whole of An-Nazi'at, a surah whose ayahs are short like a pulse. And Ibn 'Ashur says the story came in it so that from it there would be "comfort for the Messenger ﷺ and admonition for the idol-worshippers and their leaders." So it doesn't need details; it needs the result, fast.
+He showed him, and {{79:21-22|denied and disobeyed. Then he turned his back}}. Verbs one after another without a breath. That's the rhythm of the whole of An-Nazi'at, a surah whose ayahs are short like a pulse. And Ibn 'Ashur says the story came in it so that from it there would be "comfort for the Messenger ﷺ and admonition for the idol-worshippers and their leaders." So it doesn't need details; it needs the result, fast.
 
 Now what happened in the council after they saw? Here the Qur'an opens many windows for you onto the same moment. Each surah preserved for you a sentence from their replies. And if you put them together, you hear the whole council.
 
@@ -932,7 +932,7 @@ Ash-Shu'ara': [[26:34]]
 
 Al-A'raf: [[7:109]]
 
-In Ash-Shu'ara', Pharaoh is the one who said it to the chiefs. And in Al-A'raf, the chiefs are the ones who said it. The same sentence, word for word. And both happened, and it's something you know from any gathering with a big man and people around him: the big man throws out the phrase, and those around him repeat it as if it were their own opinion. Ash-Shu'ara' is a surah of confrontation with Pharaoh himself, so it gave you his voice. And Al-A'raf walks through all the nations, and in every nation in it you hear the same phrase: "said the eminent among his people." So it gave you the voice of the chiefs.
+In Ash-Shu'ara', Pharaoh is the one who said it to the chiefs. And in Al-A'raf, the chiefs are the ones who said it. The same sentence, word for word. And both happened, and it's something you know from any gathering with a big man and people around him: the big man throws out the phrase, and those around him repeat it as if it were their own opinion. Ash-Shu'ara' is a surah of confrontation with Pharaoh himself, so it gave you his voice. And Al-A'raf walks through all the nations, and in every nation in it you hear the same phrase: {{7:60|Said the eminent among his people}}. So it gave you the voice of the chiefs.
 
 And after the accusation comes the scaremongering:
 
@@ -950,11 +950,11 @@ And Surah Al-Isra' (The Night Journey) preserved something else. Pharaoh there d
 
 [[17:102]]
 
-[[17:102|You have already known]]. You know. Moses didn't tell him he'd find out later. He said: you, now, sitting in front of me, know that none sends these down except the Lord of the heavens and the earth. Al-Sa'di explains it in Moses' voice: "So this saying of yours is not the reality; you only said it to sell it to your people and to make light of them." And then word for word: you told me you think I'm bewitched? [[17:102|and indeed I think, O Pharaoh, that you are destroyed]]. Mathbur, destroyed, means doomed to ruin.
+[[17:102|You have already known]]. You know. Moses didn't tell him he'd find out later. He said: you, now, sitting in front of me, know {{17:102|that none has sent down these except the Lord of the heavens and the earth}}. Al-Sa'di explains it in Moses' voice: "So this saying of yours is not the reality; you only said it to sell it to your people and to make light of them." And then word for word: you told me you think I'm bewitched? [[17:102|and indeed I think, O Pharaoh, that you are destroyed]]. Mathbur, destroyed, means doomed to ruin.
 
-And this matches what An-Naml said: that they rejected them while their inner selves were convinced of them. An-Naml said it about their hearts, and Al-Isra' put it on Moses' tongue, to Pharaoh's face.
+And this matches what An-Naml said: that {{27:14|they rejected them, while their inner selves were convinced thereof}}. An-Naml said it about their hearts, and Al-Isra' put it on Moses' tongue, to Pharaoh's face.
 
-And why did Al-Isra' take this? Because a few ayahs before it, Quraysh demanded that the Prophet ﷺ make a spring gush out for them, or have a house of gold, or climb up into the sky. So the answer came: Moses brought nine clear signs. Al-Sa'di says of them: "Each one of them is enough for whoever aims to follow the truth." And even so he was told "bewitched." The problem isn't the number of signs.
+And why did Al-Isra' take this? Because a few ayahs before it, Quraysh demanded that the Prophet ﷺ make a spring gush out for them, or have a house of gold, or climb up into the sky. So the answer came: Moses brought {{17:101|nine evident signs}}. Al-Sa'di says of them: "Each one of them is enough for whoever aims to follow the truth." And even so he was told "bewitched." The problem isn't the number of signs.
 
 And Surah Yunus preserved Moses' reply to the word "magic":
 
@@ -996,7 +996,7 @@ And Ghafir (The Forgiver) added two names to Pharaoh:
 
 [[40:23-24]]
 
-Pharaoh, Haman and Qarun. Haman the minister we know. And Qarun was from Moses' own people; his wealth deluded him and he stood in the other line, and he has his own story in this section. And the accusation here: [[40:24|a magician and a liar]]. And Ibn 'Ashur says the story of Moses in Ghafir goes beyond the stories of the other nations in that it holds two lessons: "a lesson in the scheming and stubbornness of those who denied, then their destruction, and a lesson in the patience and steadfastness of the believers, then their victory."
+{{40:24|Pharaoh, Haman and Qarun}}. Haman the minister we know. And Qarun was from Moses' own people; his wealth deluded him and he stood in the other line, and he has his own story in this section. And the accusation here: [[40:24|a magician and a liar]]. And Ibn 'Ashur says the story of Moses in Ghafir goes beyond the stories of the other nations in that it holds two lessons: "a lesson in the scheming and stubbornness of those who denied, then their destruction, and a lesson in the patience and steadfastness of the believers, then their victory."
 
 And Hud, which closed the chain of nations with him, said one thing about the chiefs that sums up their sin:
 
@@ -1010,7 +1010,7 @@ And Al-A'raf, before beginning the story, gave you its title in one ayah:
 
 [[7:103]]
 
-[[7:103|Then We sent after them]]: after Noah, Hud, Salih, Lot and Shu'ayb (peace be upon them), whom the surah told about before. Five nations, each of which took a limited number of ayahs. And then comes the story of Moses and goes on far longer than any of them. Why? Ibn 'Ashur gives reasons, among them that the state of those Moses was sent to was "more like the state of those to whom Muhammad was sent." Many people believed and many disbelieved. And the ayah tells you the ending from its start: [[7:103|So see how was the end of the corrupters]]. And do you remember the first description of Pharaoh in Al-Qasas? That he was of the corrupters. The same word.
+[[7:103|Then We sent after them]]: after Noah, Hud, Salih, Lot and Shu'ayb (peace be upon them), whom the surah told about before. Five nations, each of which took a limited number of ayahs. And then comes the story of Moses and goes on far longer than any of them. Why? Ibn 'Ashur gives reasons, among them that the state of those Moses was sent to was "more like the state of those to whom Muhammad was sent." Many people believed and many disbelieved. And the ayah tells you the ending from its start: [[7:103|So see how was the end of the corrupters]]. And do you remember the first description of Pharaoh in Al-Qasas? That {{28:4|he was of the corrupters}}. The same word.
 
 Anyway, the chiefs gave Pharaoh their advice. They said: don't rush with him. Put him off, and gather everyone who can stand against him.
 
@@ -1120,13 +1120,13 @@ And you won't find this ayah in Al-A'raf, Ash-Shu'ara' or Yunus. Only in Ta-Ha. 
 
 [[20:68]]
 
-[[20:68|Indeed, it is you who are superior]]. In the Arabic, al-a'la, "the highest," from the same root as "overcomes" and "exalted himself." Do you remember what the magicians said a moment ago? "He has succeeded today who overcomes," literally, who rises highest. And the answer from above: you are the highest. And do you remember the first words of the whole story? That Pharaoh exalted himself in the land. Pharaoh exalted himself, the magicians wanted to rise high, and the highest was Moses.
+[[20:68|Indeed, it is you who are superior]]. In the Arabic, al-a'la, "the highest," from the same root as "overcomes" and "exalted himself." Do you remember what the magicians said a moment ago? {{20:64|he has succeeded today who overcomes}}, literally, who rises highest. And the answer from above: you are the highest. And do you remember the first words of the whole story? That {{28:4|Pharaoh exalted himself in the land}}. Pharaoh exalted himself, the magicians wanted to rise high, and the highest was Moses.
 
 And then the command:
 
 [[20:69]]
 
-He didn't say "throw your staff." He said [[20:69|what is in your right hand]]. The same words in which he was asked at the Mount: "And what is that in your right hand?" And why won't they succeed? [[20:69|What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is]]. This is a magician's work, and a magician doesn't succeed wherever he goes.
+He didn't say "throw your staff." He said [[20:69|what is in your right hand]]. The same words in which he was asked at the Mount: {{20:17|And what is that in your right hand}}? And why won't they succeed? [[20:69|What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is]]. This is a magician's work, and a magician doesn't succeed wherever he goes.
 
 And Moses raised his right hand.
 
@@ -1166,7 +1166,7 @@ And what no one had reckoned on happened:
 
 [[7:120|And the magicians fell down in prostration]]. Look at the verb in the Arabic: ulqiya, literally "were thrown down," in the passive. It didn't say "they prostrated." As if something stronger than them threw them to the ground. What they saw didn't let them stay standing. A moment ago they were the ones throwing their ropes, and now they were the ones thrown.
 
-And they said: [[7:121-122]]. "We have believed in the Lord of the worlds." And why did they add "the Lord of Moses and Aaron"? Because Pharaoh called himself a lord. So if they'd stopped at "the Lord of the worlds," someone might have said they meant Pharaoh. So they made it specific: the Lord these two are calling to.
+And they said: [[7:121-122]]. {{7:121|We have believed in the Lord of the worlds}}. And why did they add {{7:122|the Lord of Moses and Aaron}}? Because Pharaoh called himself a lord. So if they'd stopped at "the Lord of the worlds," someone might have said they meant Pharaoh. So they made it specific: the Lord these two are calling to.
 
 And Ash-Shu'ara' has the same words: [[26:46-48]]. And Ta-Ha said it like this:
 
@@ -1210,7 +1210,7 @@ Ash-Shu'ara' added a word before it: [[26:50|No harm]]. There's no harm in it. I
 
 And Ta-Ha spelled out the whole reply. [[20:72|Never will we prefer you over what has come to us of clear proofs and He who created us]]: we won't put you above the proof we've seen, or above the One who created us. [[20:72|So decree whatever you are to decree]]: do what you're going to do. [[20:72|You can only decree for this worldly life]]: the most you can do is in this world. Your hand doesn't reach any further.
 
-And then they answer his question, "which of us is more severe in punishment and more enduring," with his own word: [[20:73|And Allah is better and more enduring]].
+And then they answer his question, {{20:71|which of us is more severe in punishment and more enduring}}, with his own word: [[20:73|And Allah is better and more enduring]].
 
 And in their reply there's a phrase that reveals something about before: [[20:73|and what you compelled us of magic]]. In other words, some of them had been forced into magic.
 
@@ -1238,7 +1238,7 @@ Pharaoh had been defeated in front of his people. And the chiefs were afraid peo
 
 [[7:127]]
 
-[[7:127|Will you leave Moses and his people to cause corruption in the land]]: you'll let them wreck the country? To them, Moses had become the corrupter! And the ayah the story began with said of Pharaoh that he was of the corrupters. But whoever holds the pulpit names people however he likes.
+[[7:127|Will you leave Moses and his people to cause corruption in the land]]: you'll let them wreck the country? To them, Moses had become the corrupter! And the ayah the story began with said of Pharaoh that {{28:4|he was of the corrupters}}. But whoever holds the pulpit names people however he likes.
 
 And Pharaoh replied: [[7:127|We will kill their sons and keep their women alive]]. He went back to the same old crime. The slaughter that had been going on before Moses was born came back after he was sent. And he finished it off: [[7:127|and indeed, we are subjugators over them]]. Al-Sa'di says: "And this is the utmost of tyranny, insolence and cruelty from Pharaoh."
 
@@ -1286,7 +1286,7 @@ And then came a revelation with a practical plan for this stage:
 
 [[10:87|Settle your people in Egypt in houses]]: take houses in Egypt for your people. And this is one of the places where the name of Egypt (Misr) comes explicitly. [[10:87|and make your houses qiblah]]: make your houses places of prayer. Al-Sa'di says: "Make them a place where you pray, since you were unable to establish prayer in the public churches and synagogues." You can't pray outside? Pray inside. The house becomes a mosque.
 
-[[10:87|and establish prayer]]. Do you remember the first revelation that came to Moses at the Mount? "Establish prayer for My remembrance." And now, in the hardest of times, the same command to all his people. He didn't tell them to take up arms, or tell them to run. He told them to pray. And al-Sa'di says of prayer: "For it is a help in all matters."
+[[10:87|and establish prayer]]. Do you remember the first revelation that came to Moses at the Mount? {{20:14|establish prayer for My remembrance}}. And now, in the hardest of times, the same command to all his people. He didn't tell them to take up arms, or tell them to run. He told them to pray. And al-Sa'di says of prayer: "For it is a help in all matters."
 
 And the last words: [[10:87|and give good tidings to the believers]]. In the middle of the slaughter and the fear: give them good news.
 
@@ -1304,9 +1304,9 @@ And Moses heard the threat of death. And what did he do?
 
 [[40:27|Indeed, I have sought refuge in my Lord and your Lord]]. He sought refuge. He didn't run this time, as he had ten years before. That day he was a man alone, and today he was a messenger. And [[40:27|from every arrogant one who does not believe in the Day of Account]]: he didn't name Pharaoh. He said "every arrogant one." And the description explains why he dares: he doesn't believe there's a reckoning.
 
-And the plea for refuge was answered in a way no one expected. A man from Pharaoh's own family, from the palace, stood up in the council. He was a believer hiding his faith, and he stood up to defend him: would you kill a man because he says "My Lord is Allah"? And this man, the believer of Pharaoh's family, has a complete story of his own in this section, and Surah Ghafir is also named after him: Surah Al-Mu'min (The Believer). And this explains why Ghafir took from Moses' story the council of the threat in particular: to bring you to this man.
+And the plea for refuge was answered in a way no one expected. A man from Pharaoh's own family, from the palace, stood up in the council. He was a believer hiding his faith, and he stood up to defend him: {{40:28|Do you kill a man because he says, 'My Lord is Allah'}}? And this man, the believer of Pharaoh's family, has a complete story of his own in this section, and Surah Ghafir is also named after him: Surah Al-Mu'min (The Believer). And this explains why Ghafir took from Moses' story the council of the threat in particular: to bring you to this man.
 
-And he wasn't the only one in the palace. There was a woman closer to Pharaoh than anyone. Do you remember her? The one who said, the day the box came: "a comfort of the eye for me and for you. Do not kill him." His wife. Surah At-Tahrim (The Prohibition) preserved her prayer for us:
+And he wasn't the only one in the palace. There was a woman closer to Pharaoh than anyone. Do you remember her? The one who said, the day the box came: {{28:9|a comfort of the eye for me and for you. Do not kill him}}. His wife. Surah At-Tahrim (The Prohibition) preserved her prayer for us:
 
 [[66:11]]
 
@@ -1316,11 +1316,11 @@ And listen to the prayer: [[66:11|My Lord, build for me near You a house in Para
 
 And then: [[66:11|and save me from Pharaoh and his deeds]]. She wanted to be saved from him and from what he did. [[66:11|and save me from the wrongdoing people]].
 
-Think about the whole picture. Pharaoh, who says "I have not known you to have a god other than me," in his own house: the boy he raised is a prophet calling to Allah. His wife is a believer praying to her Lord to save her from him. One of his family is a believer hiding his faith. And his magicians prostrated to the Lord of Moses. He couldn't even rule the hearts of those around him.
+Think about the whole picture. Pharaoh, who says {{28:38|I have not known you to have a god other than me}}, in his own house: the boy he raised is a prophet calling to Allah. His wife is a believer praying to her Lord to save her from him. One of his family is a believer hiding his faith. And his magicians prostrated to the Lord of Moses. He couldn't even rule the hearts of those around him.
 
 And he, instead of thinking, went to make a speech.
 
-?? The Children of Israel were told in the hardest of times: make your houses places of prayer and establish prayer. When the world closes in on you, what's the first thing you turn to?
+?? The Children of Israel were told in the hardest of times: {{10:87|make your houses [facing the] qiblah and establish prayer}}. When the world closes in on you, what's the first thing you turn to?
 
 ## Does not the kingdom of Egypt belong to me?
 
@@ -1340,7 +1340,7 @@ And then the comparison:
 
 [[43:52-53]]
 
-[[43:52|Or am I better than this one who is insignificant]]: am I better, or this nobody? Mahin, "insignificant," means weak and worthless. [[43:52|and hardly makes himself clear]]: and he can't speak properly. He taunts him over his tongue. Remember Moses' prayer, "And untie the knot from my tongue"? And we said that Ibn Kathir said he didn't ask for it to go entirely. This is the proof. And al-Sa'di answers Pharaoh: "And this is not a defect at all, as long as he makes clear what is in his heart."
+[[43:52|Or am I better than this one who is insignificant]]: am I better, or this nobody? Mahin, "insignificant," means weak and worthless. [[43:52|and hardly makes himself clear]]: and he can't speak properly. He taunts him over his tongue. Remember Moses' prayer, {{20:27|And untie the knot from my tongue}}? And we said that Ibn Kathir said he didn't ask for it to go entirely. This is the proof. And al-Sa'di answers Pharaoh: "And this is not a defect at all, as long as he makes clear what is in his heart."
 
 And the second argument: [[43:53|Then why have there not been placed upon him bracelets of gold]]. Why doesn't he have gold bracelets on? If he were really sent by a great Lord, He'd have dressed him in gold! [[43:53|or come with him the angels in conjunction]]: or angels would have come walking beside him.
 
@@ -1366,7 +1366,7 @@ And An-Nazi'at preserved the furthest he went, in three quick ayahs:
 
 [[79:23-24]]
 
-[[79:23|And he gathered and called out]]: he gathered the people and called out. [[79:24|I am your most exalted lord]]. Do you remember what was said to Moses on the day of the festival? "It is you who are superior," in the Arabic, you are al-a'la, "the highest." The very same word.
+[[79:23|And he gathered and called out]]: he gathered the people and called out. [[79:24|I am your most exalted lord]]. Do you remember what was said to Moses on the day of the festival? {{20:68|it is you who are superior}}, in the Arabic, you are al-a'la, "the highest." The very same word.
 
 And then he asks his minister for something amazing: [[28:38|Then ignite for me, O Haman, upon the clay and make for me a tower]]. A sarh, "tower," is a tall building. And "ignite upon the clay": bake the clay in fire so it becomes strong brick. Ibn 'Ashur explains that he referred to the building by its first step, which is lighting the kilns for the bricks.
 
@@ -1378,7 +1378,7 @@ And Ghafir tells of the same request, in the middle of the words of the believer
 
 [[40:36|that I might reach the ways]]. And the asbab, "ways," here are the roads and gates. And he repeated it to make it grander: [[40:37|The ways into the heavens]].
 
-Compare the two places. Al-Qasas: ignite for me upon the clay, and make for me a tower. It has the details of the building. And Ghafir: construct for me a tower, without details, but with the aim made bigger: the ways into the heavens. Al-Qasas is a surah about exaltation in the land, so it shows you the arrogant man building so he can get up high. And Ghafir tells of a council with argument in it, and Pharaoh in it is looking for anything to cut off the believer's words.
+Compare the two places. Al-Qasas: {{28:38|ignite for me... upon the clay and make for me a tower}}. It has the details of the building. And Ghafir: {{40:36|construct for me a tower}}, without details, but with the aim made bigger: the ways into the heavens. Al-Qasas is a surah about exaltation in the land, so it shows you the arrogant man building so he can get up high. And Ghafir tells of a council with argument in it, and Pharaoh in it is looking for anything to cut off the believer's words.
 
 And did Pharaoh really think he'd reach the sky with a tower of clay? Al-Sa'di says all this was "for show," meaning playacting for the people. And Ibn 'Ashur says he chose brick rather than stone because what was wanted was speed: "Rather, what was meant was quickly reaching its height so that people would witness it." In other words, he wanted a spectacle. He goes up, comes down, and tells the people: I went up and found nothing.
 
@@ -1394,7 +1394,7 @@ And Al-Qasas closes the scene with an ayah that explains the root of the problem
 
 [[28:39|And he was arrogant, he and his soldiers, in the land, without right]]. And [[28:39|and they thought that they would not be returned to Us]]. That's it. They didn't think there was any return. Al-Sa'di says: "For if they had known, or thought, that they would return to Allah, what came from them would not have come." Whoever reckons he won't be questioned will do anything.
 
-And do you remember the third thing said to Moses at the Mount, after tawhid and prayer? "Indeed, the Hour is coming." Moses was built, from the first night, on there being a reckoning. And Pharaoh built his whole kingdom on there being none.
+And do you remember the third thing said to Moses at the Mount, after tawhid and prayer? {{20:15|Indeed, the Hour is coming}}. Moses was built, from the first night, on there being a reckoning. And Pharaoh built his whole kingdom on there being none.
 
 The gentle words had been said. The two signs had been seen. The magicians had borne witness. And now a different kind of sign begins. Signs that aren't seen in a council and then over. Signs that come into their homes.
 
@@ -1404,7 +1404,7 @@ The gentle words had been said. The two signs had been seen. The magicians had b
 
 :: The signs come down on Egypt one after another, and each time they promise and break their promise.
 
-An-Naml told Moses (peace be upon him) at the Mount that the staff and the hand were among nine signs. And Al-Isra' said: [[17:101|And We had certainly given Moses nine evident signs]]. We saw two in the council. And the rest?
+An-Naml told Moses (peace be upon him) at the Mount that the staff and the hand were {{27:12|among the nine signs}}. And Al-Isra' said: [[17:101|And We had certainly given Moses nine evident signs]]. We saw two in the council. And the rest?
 
 The rest are in Surah Al-A'raf. It's the one that spells out what came down on Egypt after the day of the festival. And it begins with something quiet:
 
@@ -1444,7 +1444,7 @@ And the frogs: "So they filled their vessels, disturbed them and harmed them sev
 
 And the blood: al-Sa'di mentioned two views about it, among them the view of many scholars of tafsir that the water they drank turned to blood.
 
-And notice something: not one of these is a lion, an earthquake or a thunderbolt. Locusts, lice, frogs. The smallest of creatures. The one who says "I am your most exalted lord" couldn't get a frog out of his bedroom.
+And notice something: not one of these is a lion, an earthquake or a thunderbolt. Locusts, lice, frogs. The smallest of creatures. The one who says {{79:24|I am your most exalted lord}} couldn't get a frog out of his bedroom.
 
 And the ayah calls them: [[7:133|as distinct signs]]. Mufassalat, "distinct," means one after another, with gaps between them. They didn't all come at once. Each one comes, takes its time and goes, so they'd have a chance to think. And Surah Az-Zukhruf describes this gradual build-up:
 
@@ -1476,7 +1476,7 @@ And Az-Zukhruf has the same final words: [[43:50]].
 
 [[7:135|then at once they broke their word]]. Nakth is breaking a pledge, like unravelling a rope after you've twisted it. And idha here is the "idha of surprise": straight away, the moment the punishment lifts. And Al-A'raf added [[7:135|until a term which they were to reach]]: meaning the lifting itself was temporary, for a period they would reach.
 
-This cycle repeated: punishment, "O Moses, pray for us," a promise, relief, breaking the promise. And each time greater than its sister.
+This cycle repeated: punishment, {{7:134|O Moses, invoke for us}}, a promise, relief, breaking the promise. And each time {{43:48|greater than its sister}}.
 
 How many signs were there? The Qur'an said nine, and didn't count them in one place. Al-Sa'di counted them in his tafsir of Al-Isra': the serpent and the staff, and the flood, the locusts, the lice, the frogs and the blood, and he added to them the plague (al-rijz) and the parting of the sea. The scholars of tafsir have more than one view about which the nine are, and what's clear from the ayahs themselves is the first seven, which came with their names.
 
@@ -1516,7 +1516,7 @@ The revelation came to Moses (peace be upon him) in a few words, in three surahs
 
 [[26:52]]
 
-[[26:52|Travel by night with My servants]]. Sura is walking at night. Take them out by night. And look at the word: "My servants." Do you remember what Moses said to Pharaoh at their first meeting? "Render to me the servants of Allah." Pharaoh saw them as his slaves, and Allah calls them His servants.
+[[26:52|Travel by night with My servants]]. Sura is walking at night. Take them out by night. And look at the word: "My servants." Do you remember what Moses said to Pharaoh at their first meeting? {{44:18|Render to me the servants of Allah}}. Pharaoh saw them as his slaves, and Allah calls them His servants.
 
 And each surah added something to the command.
 
@@ -1540,7 +1540,7 @@ And they left. And Pharaoh found out. And Ash-Shu'ara' shows you his reaction:
 
 [[26:56|And indeed, we are a cautious society]]: and we're all on our guard.
 
-Well, if they're a small band, why round up men from every city against them? And why are all of you on your guard? The words contradict each other. And remember the start of the story: "and show Pharaoh and Haman and their soldiers through them that which they had feared." The caution he began with stayed with him to the last day.
+Well, if they're a small band, why round up men from every city against them? And why are all of you on your guard? The words contradict each other. And remember the start of the story: {{28:6|and show Pharaoh and Haman and their soldiers through them that which they had feared}}. The caution he began with stayed with him to the last day.
 
 And how many of the Children of Israel left? The Qur'an doesn't say. There are numbers in the books of the People of the Book that some scholars of tafsir pass on, and we have nothing to establish them with. It's enough for you that Pharaoh himself called them few.
 
@@ -1566,19 +1566,19 @@ And here Moses says one of the greatest things ever said in the Qur'an:
 
 [[26:62]]
 
-[[26:62|No]]. Kalla: absolutely not. They won't overtake us. Do you remember where we heard this word before? In the same surah, at the Mount, when Moses said "I fear that they will kill me," the answer came to him: "No." The word that was said to him while he was afraid, he said to his people while they were afraid. What you learn alone with your Lord is what you give people in times of hardship.
+[[26:62|No]]. Kalla: absolutely not. They won't overtake us. Do you remember where we heard this word before? In the same surah, at the Mount, when Moses said {{26:14|I fear that they will kill me}}, the answer came to him: "No." The word that was said to him while he was afraid, he said to his people while they were afraid. What you learn alone with your Lord is what you give people in times of hardship.
 
 [[26:62|Indeed, with me is my Lord]]. Notice the order. He didn't say "my Lord is with me." He put "with me" first. As if the most important thing in the sentence were the being-with itself. And he said "my Lord," and he said "with me," in the singular. He was the one who was sure at that moment.
 
 [[26:62|He will guide me]]. He'll show me the way. He didn't say "He'll save me." He said "He'll guide me." Moses didn't know how. With his own eyes he saw no way out, just like them. But he was sure there was a road, and that his Lord would show it to him. Al-Sa'di says: "So Moses spoke, making them firm and telling them of his Lord's true promise."
 
-And do you remember the night of the fire? He said to his family: "or find at the fire some guidance." And when he left Egypt the first time he was saying: "Perhaps my Lord will guide me to the sound way." All his life Moses was asking for guidance on the road. And here was the last time, and the biggest.
+And do you remember the night of the fire? He said to his family: {{20:10|or find at the fire some guidance}}. And when he left Egypt the first time he was saying: {{28:22|Perhaps my Lord will guide me to the sound way}}. All his life Moses was asking for guidance on the road. And here was the last time, and the biggest.
 
 And the answer came with the letter fa', at once:
 
 [[26:63]]
 
-[[26:63|Strike with your staff the sea]]. The staff. The same staff he leaned on and brought down leaves with for his sheep. The one he was asked about: "And what is that in your right hand?" The one that became a snake at the Mount, a serpent before Pharaoh, and ate the magicians' ropes. Its last job in this story.
+[[26:63|Strike with your staff the sea]]. The staff. The same staff he leaned on and brought down leaves with for his sheep. The one he was asked about: {{20:17|And what is that in your right hand}}? The one that became a snake at the Mount, a serpent before Pharaoh, and ate the magicians' ropes. Its last job in this story.
 
 [[26:63|and it parted]]. It split. And look at the speed: strike, and it parted. It didn't say "so he struck, and it parted." The strike itself was folded out of the words, as if there were nothing between the command and the result.
 
@@ -1632,13 +1632,13 @@ Al-Qasas and Adh-Dhariyat, with the same verb:
 
 [[28:40]]
 
-[[28:40|and threw them into the sea]]. The Arabic word, nabadhnahum, is used for throwing away something worthless. Like throwing away a date stone. Pharaoh, who exalted himself in the land, and his soldiers, who filled the cities, were tossed away. And Adh-Dhariyat added two words: [[51:40|and he was blameworthy]]. A mulim is someone who has done something that deserves blame. He didn't go down wronged.
+[[28:40|and threw them into the sea]]. The Arabic word, nabadhnahum, is used for throwing away something worthless. Like throwing away a date stone. Pharaoh, who {{28:4|exalted himself in the land}}, and his soldiers, who filled the cities, were tossed away. And Adh-Dhariyat added two words: [[51:40|and he was blameworthy]]. A mulim is someone who has done something that deserves blame. He didn't go down wronged.
 
-And do you remember where the story began? In the yamm, the river, the same word used here for the sea. Moses' mother was told: "cast him into the river." The baby was thrown into the yamm and was saved, and the king was thrown into the yamm and drowned. The same water. And Al-Qasas is the one that told of both, with the same word.
+And do you remember where the story began? In the yamm, the river, the same word used here for the sea. Moses' mother was told: {{28:7|cast him into the river}}. The baby was thrown into the yamm and was saved, and the king was thrown into the yamm and drowned. The same water. And Al-Qasas is the one that told of both, with the same word.
 
 And An-Nazi'at, in its brief way: [[79:25]]. Nakal, "exemplary punishment," means a punishment that makes others take warning. "The last and the first": two punishments.
 
-And Al-A'raf calls it by its name: [[7:136]]. Retribution, and its reason written along with it: that they denied the signs and were heedless of them.
+And Al-A'raf calls it by its name: [[7:136]]. Retribution, and its reason written along with it: that {{7:136|they denied Our signs and were heedless of them}}.
 
 And Az-Zukhruf has a phrase that shakes you: [[43:55]]. [[43:55|And when they angered Us]]: al-Sa'di explains it: "They angered Us with their deeds." He was patient with them for years, sign after sign, relief after relief. Until they reached this.
 
@@ -1648,13 +1648,13 @@ But there is one surah that went with you into the last moment of Pharaoh's life
 
 [[10:90|until, when drowning overtook him]]. "Overtook him": in the Arabic, adrakahu, the same word the companions of Moses used: "we are to be overtaken" (la-mudrakun). They were afraid Pharaoh would overtake them, and the one who was overtaken was him.
 
-And now listen to what he said. The man who said "I have not known you to have a god other than me." Who said "I am your most exalted lord." Who said "And what is the Lord of the worlds?":
+And now listen to what he said. The man who said {{28:38|I have not known you to have a god other than me}}. Who said {{79:24|I am your most exalted lord}}. Who said {{26:23|And what is the Lord of the worlds}}?:
 
 [[10:90|he said, I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims]]
 
-Three times he makes it emphatic in a single sentence: I believe, there is no deity except, and I am of the Muslims. He wanted to cling to anything.
+Three times he makes it emphatic in a single sentence: I believe, {{10:90|there is no deity except}}, and {{10:90|I am of the Muslims}}. He wanted to cling to anything.
 
-And look at something strange: he didn't say "I believe in Allah." He didn't say "I believe in the Lord of Moses." He said "that in whom the Children of Israel believe." The people whose children he used to slaughter, and whom he called a small band, now he was clinging to their faith.
+And look at something strange: he didn't say "I believe in Allah." He didn't say "I believe in the Lord of Moses." He said {{10:90|that in whom the Children of Israel believe}}. The people whose children he used to slaughter, and whom he called a small band, now he was clinging to their faith.
 
 And the answer:
 
@@ -1686,7 +1686,7 @@ And now the Qur'an looks back over the Egypt they left behind. Ad-Dukhan:
 
 [[44:25-29]]
 
-[[44:25|How much they left behind]]. How much! Gardens and springs, crops and noble sites, and comfort in which they were enjoying themselves. The rivers he boasted of, and the kingdom of which he said "does it not belong to me." It all stayed, and they went.
+[[44:25|How much they left behind]]. How much! {{44:25-27|gardens and springs. And crops and noble sites. And comfort wherein they were amused}}. The rivers he boasted of, and the kingdom of which he said "does it not belong to me." It all stayed, and they went.
 
 And then an ayah you won't forget: [[44:29|And the heaven and earth wept not for them]]. Nothing wept for them. Al-Sa'di explains it: "No one grieved for them, and no one felt sorrow at parting from them." And he gives the reason: they left nothing behind them except what blackens their faces. And Ad-Dukhan is a surah that warns Quraysh of a punishment that will envelop people, so it took this particular image from the story: those who cling to their worldly life will leave all of it, and no one will miss them.
 
@@ -1696,13 +1696,13 @@ And Al-A'raf closes the circle that opened at the beginning of Surah Al-Qasas:
 
 [[7:137]]
 
-[[7:137|the people who had been oppressed]]. Do you remember the promise? "And We wanted to confer favor upon those who were oppressed in the land and make them inheritors." That was a promise, and this is its fulfilment. In the same words: "oppressed," and "caused to inherit."
+[[7:137|the people who had been oppressed]]. Do you remember the promise? {{28:5|And We wanted to confer favor upon those who were oppressed in the land... and make them inheritors}}. That was a promise, and this is its fulfilment. In the same words: "oppressed," and "caused to inherit."
 
-And by what did they earn it? [[7:137|because of what they had patiently endured]]. Do you remember what Moses told them the day the slaughter returned? "Seek help through Allah and be patient." And do you remember what the magicians asked for? "Pour upon us patience." Patience is what got them there.
+And by what did they earn it? [[7:137|because of what they had patiently endured]]. Do you remember what Moses told them the day the slaughter returned? {{7:128|Seek help through Allah and be patient}}. And do you remember what the magicians asked for? {{7:126|pour upon us patience}}. Patience is what got them there.
 
 And [[7:137|And We destroyed that Pharaoh and his people were producing and what they had been building]]: everything they built and raised up.
 
-And here our story ends. Moses and Aaron (peace be upon them) and their people on the shore, free for the first time. And in front of them a desert, and a new test: the words Moses had said to them before, "and see how you will do." The calf, the tablets, the wandering and the cow. And all of these are in the second story: Moses with the Children of Israel.
+And here our story ends. Moses and Aaron (peace be upon them) and their people on the shore, free for the first time. And in front of them a desert, and a new test: the words Moses had said to them before, {{7:129|and see how you will do}}. The calf, the tablets, the wandering and the cow. And all of these are in the second story: Moses with the Children of Israel.
 
 But before we close, one question remains: what did the Qur'an do with this story after it ended? And why did it come back to it so many times?
 
@@ -1722,7 +1722,7 @@ In Al-Buruj (The Great Stars), after the story of the people of the ditch who bu
 
 In Al-Haqqah (The Inevitable Reality): [[69:9-10]]. [[69:10|a seizure exceeding in severity]]: a seizing beyond measure, out of the ordinary.
 
-In Al-Qamar: the warnings came to Pharaoh's people, and they denied all the signs. And in Qaf: his name in a list with 'Aad and the people of Lot. And in Al-'Ankabut (The Spider), with Qarun and Haman: [[29:39]]. And in Al-Hajj (The Pilgrimage), in an ayah that comforts the Prophet ﷺ by telling him that those before him were denied: [[22:44|And Moses was denied]].
+In Al-Qamar: {{54:41|there certainly came to the people of Pharaoh warning}}, and they denied all the signs. And in Qaf: his name in a list with 'Aad and the people of Lot. And in Al-'Ankabut (The Spider), with Qarun and Haman: [[29:39]]. And in Al-Hajj (The Pilgrimage), in an ayah that comforts the Prophet ﷺ by telling him that those before him were denied: [[22:44|And Moses was denied]].
 
 And even after the Hijrah (the emigration), in Madinah, after the Battle of Badr, Surah Al-Anfal (The Spoils of War) said of Quraysh, who had been defeated: [[8:54]]. [[8:54|like the custom of the people of Pharaoh]]: da'b is habit and way. In other words, what happened to Quraysh at Badr is the same as what happened to Pharaoh's people at the sea. The same way, the same end. And Ali 'Imran (The Family of 'Imran) said it in the same words.
 
@@ -1736,21 +1736,21 @@ And Hud shows you the scene on the Day of Resurrection:
 
 [[11:98-99]]
 
-[[11:98|He will precede his people]]: he walks in front of them. Just as he walked in front of them in this world with them behind him. They followed him to the sea, and they'll follow him to the Fire. [[11:98|and lead them into the Fire]]: the Arabic word, awradahum, comes from wird, going down to the water to drink. He brought them down to drink, but to a fire. And before it, Hud said the sentence that sums up his people's sin: that they followed the command of Pharaoh, and the command of Pharaoh was not discerning.
+[[11:98|He will precede his people]]: he walks in front of them. Just as he walked in front of them in this world with them behind him. They followed him to the sea, and they'll follow him to the Fire. [[11:98|and lead them into the Fire]]: the Arabic word, awradahum, comes from wird, going down to the water to drink. He brought them down to drink, but to a fire. And before it, Hud said the sentence that sums up his people's sin: that {{11:97|they followed the command of Pharaoh, and the command of Pharaoh was not discerning}}.
 
 And Ghafir tells you what happens to them now, between death and the Resurrection:
 
 [[40:45-46]]
 
-[[40:46|The Fire, they are exposed to it morning and evening]]. Morning and evening. And this is before the Resurrection, because the ayah goes on: "And the Day the Hour appears, 'Make the people of Pharaoh enter the severest punishment.'"
+[[40:46|The Fire, they are exposed to it morning and evening]]. Morning and evening. And this is before the Resurrection, because the ayah goes on: {{40:46|And the Day the Hour appears, Make the people of Pharaoh enter the severest punishment}}.
 
 That's Pharaoh. And Moses (peace be upon him)?
 
-As-Saffat (Those Lined Up in Rows), as it sends peace upon the prophets one by one, said: [[37:114-116]]. Favor, rescue from the great affliction, and victory. And a few ayahs later: [[37:120]]. Peace upon them, the two of them, together. Moses asked for his brother to be with him in the message, so he was with him even in the greeting of peace.
+As-Saffat (Those Lined Up in Rows), as it sends peace upon the prophets one by one, said: [[37:114-116]]. Favor, rescue {{37:115|from the great affliction}}, and victory. And a few ayahs later: [[37:120]]. Peace upon them, the two of them, together. Moses asked for his brother to be with him in the message, so he was with him even in the greeting of peace.
 
 And Maryam said of him: [[19:51]]. Mukhlas, "chosen": Allah chose him and made him pure. And Al-Furqan (The Criterion) condensed the whole story, from beginning to end, into two ayahs: [[25:35-36]]. A scripture, a brother as assistant, "Go both of you," then We destroyed them.
 
-And his name is in every list of the great prophets. In Al-Baqarah and Ali 'Imran: we believe in what was given to Moses and Jesus. In Al-An'am (The Cattle) with the descendants of Abraham. In Al-Ahzab (The Confederates) with the five from whom the covenant was taken. In Ash-Shura (The Consultation) with those whose religion is one. And in Al-A'la (The Most High) and An-Najm (The Star): the scriptures of Abraham and Moses.
+And his name is in every list of the great prophets. In Al-Baqarah and Ali 'Imran: we believe in {{2:136|what was given to Moses and Jesus}}. In Al-An'am (The Cattle) with the descendants of Abraham. In Al-Ahzab (The Confederates) with the five from whom the covenant was taken. In Ash-Shura (The Consultation) with those whose religion is one. And in Al-A'la (The Most High) and An-Najm (The Star): {{87:19|the scriptures of Abraham and Moses}}.
 
 Now let's go back to the big question. Why? Why is this the story told most in the Qur'an?
 
@@ -1764,7 +1764,7 @@ And Al-Qasas, after the story was over, turned to the Prophet ﷺ and said it mo
 
 [[28:44-46]]
 
-Three times: "you were not." You were not on the western side when the command was decreed for Moses. You were not a resident among the people of Madyan. You were not at the side of the Mount when We called. The scenes we've lived through in this story, one by one: the Mount, Madyan, and the call. You weren't present at a single one of them. So where did it come from? Al-Sa'di says: "He alerted the servants to the fact that this is purely divine news, to the knowledge of which the Messenger had no path except by way of revelation." And the answer is at the end of the ayah: [[28:46|but as a mercy from your Lord]].
+Three times: "you were not." You {{28:44|were not on the western side}} when the command was decreed for Moses. You {{28:45|were not a resident among the people of Madyan}}. You {{28:46|were not at the side of the mount when We called}}. The scenes we've lived through in this story, one by one: the Mount, Madyan, and the call. You weren't present at a single one of them. So where did it come from? Al-Sa'di says: "He alerted the servants to the fact that this is purely divine news, to the knowledge of which the Messenger had no path except by way of revelation." And the answer is at the end of the ayah: [[28:46|but as a mercy from your Lord]].
 
 That's the first purpose: the story is proof of revelation.
 
@@ -1778,9 +1778,9 @@ And the third: warning. And this came outright in a surah from the very first re
 
 And this explains for you why each surah told it in its own way. Because each surah came down in a situation, and deals with something.
 
-Ta-Ha came down to tell the Prophet ﷺ "We have not sent down to you the Qur'an that you be distressed," so it told him the story tenderly: I have chosen you, that you would be brought up under My eye, I produced you for Myself, fear not.
+Ta-Ha came down to tell the Prophet ﷺ {{20:2|We have not sent down to you the Qur'an that you be distressed}}, so it told him the story tenderly: I have chosen you, {{20:39|that you would be brought up under My eye}}, I produced you for Myself, fear not.
 
-And Ash-Shu'ara' came down to people who demanded signs and were stubborn, so it told it confrontation after confrontation, and ended it with the refrain: "but most of them were not to be believers."
+And Ash-Shu'ara' came down to people who demanded signs and were stubborn, so it told it confrontation after confrontation, and ended it with the refrain: {{26:8|but most of them were not to be believers}}.
 
 And Al-Qasas came down while the believers were oppressed, so it began with the baby in the box, and showed them how the oppressed inherit the land.
 
@@ -1804,8 +1804,8 @@ And Surah Yusuf (Joseph) said it of the stories of all the prophets: [[12:111|Th
 
 And the story didn't stay only in the mushaf. It stayed in the Sunnah, in a day that comes round every year. When the Prophet ﷺ came to Madinah, he saw the Jews fasting the day of 'Ashura', so he asked about it, and they said it was the day on which Allah saved the Children of Israel from their enemy, so Moses fasted it. So he said: "Then I have more right to Moses than you." So he fasted it and commanded that it be fasted. Al-Bukhari narrated it. "More right to Moses." Because the religion is one, the Lord is one, and the road is one.
 
-So if you fast 'Ashura' next year, remember what you're fasting for: a day on which a man stood before a sea, with an army behind him, and said: "No! Indeed, with me is my Lord; He will guide me."
+So if you fast 'Ashura' next year, remember what you're fasting for: a day on which a man stood before a sea, with an army behind him, and said: {{26:62|No! Indeed, with me is my Lord; He will guide me}}.
 
-And this is what stays with you from the whole story. A baby in a box who owned nothing, and a king who owned everything. And the years went by, and it turned around. Not because the baby came to have an army. Because above both of them was a will spoken from the very first line: "And We wanted to confer favor upon those who were oppressed in the land." And between the first line and the last: a mother whose heart Allah bound fast, a young man who said "I have wronged myself," a stranger who watered for two girls and asked for nothing, a man who asked for an expanded chest and a brother to remember Allah with him, and magicians who knew the truth when they saw it. Each of them did what was his to do, in his place, and didn't know where it would lead.
+And this is what stays with you from the whole story. A baby in a box who owned nothing, and a king who owned everything. And the years went by, and it turned around. Not because the baby came to have an army. Because above both of them was a will spoken from the very first line: {{28:5|And We wanted to confer favor upon those who were oppressed in the land}}. And between the first line and the last: a mother whose heart Allah bound fast, a young man who said "I have wronged myself," a stranger who watered for two girls and asked for nothing, a man who asked for an expanded chest and a brother to remember Allah with him, and magicians who knew the truth when they saw it. Each of them did what was his to do, in his place, and didn't know where it would lead.
 
 ?? After walking with Moses from the box to the sea, which of his moments do you feel is speaking to you today? And why that one in particular?

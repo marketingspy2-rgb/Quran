@@ -142,7 +142,7 @@ And this mosque has an ayah. But the ayah didn't come down that day. It came dow
 
 Pause at [[9:108|from the first day]]. A building is judged by the intention behind the first stone laid in it. This one was on righteousness from its first day, and that one was on harm from its first day. Then He praised its people: [[9:108|Within it are men who love to purify themselves]]. He didn't praise the walls, He praised the men inside them.
 
-So which mosque exactly is it? The hadith you just read says it's the Mosque of Quba'. And in Sahih Muslim, Abu Sa'id al-Khudri (may Allah be pleased with him) asked the Prophet ﷺ about the mosque that was founded on righteousness, and he took a handful of pebbles, struck the ground with them, and said: "It is this mosque of yours." He meant his own mosque in Madinah. Is there a contradiction? Ibn Kathir answers: "There is no conflict between the ayah and this," because if the Mosque of Quba' was founded on righteousness from the first day, then the mosque of the Messenger of Allah ﷺ is all the more deserving of that description.
+So which mosque exactly is it? The hadith you just read says it's the Mosque of Quba'. And in Sahih Muslim, Abu Sa'id al-Khudri (may Allah be pleased with him) asked the Prophet ﷺ about the mosque that was founded on righteousness, and he took a handful of pebbles, struck the ground with them, and said: "It is this mosque of yours." He meant his own mosque in Madinah. Is there a contradiction? Ibn Kathir answers: "There is no conflict between the ayah and this," because if the Mosque of Quba' was {{9:108|founded on righteousness from the first day}}, then the mosque of the Messenger of Allah ﷺ is all the more deserving of that description.
 
 After Quba' he rode his camel into Madinah, with people walking all around him, until the she-camel knelt down at a place where dates used to be laid out to dry, belonging to two orphan boys. And he said: "This, if Allah wills, is the place to stay." Al-Bukhari narrated it. He bought the land and built a mosque on it, and he carried the mud bricks with his own hands alongside his Companions.
 
@@ -354,7 +354,7 @@ Quraysh came back, just as they had sworn. A bigger army, with the revenge for B
 
 [[3:121|left your family in the morning]]: the Arabic ghadawta originally means going out at the start of the day, and al-Sa'di says that what is meant here is simply going out, because they set out after the Friday prayer. And [[3:121|to post the believers at their stations for the battle]] means placing each man in his spot and assigning him his position. Look at the picture: a prophet walking among his Companions one by one, telling this one stand here, and that one stand there. Al-Sa'di says that he ﷺ is "the one who personally took charge of arranging them and setting them in their stations for the battle."
 
-And before the battle began came the first crack. People turned back halfway along the road. Zayd ibn Thabit (may Allah be pleased with him) says: "When the Prophet ﷺ went out to Uhud, some people among his companions turned back." Al-Bukhari narrated it. These are the ones the Qur'an described later: they were told come and fight, or at least defend your town, and they said [[3:167|If we had known there would be fighting, we would have followed you]]. In other words, we don't think there's going to be any fighting. And the Qur'an passed judgment on them: [[3:167|They were nearer to disbelief that day than to faith]].
+And before the battle began came the first crack. People turned back halfway along the road. Zayd ibn Thabit (may Allah be pleased with him) says: "When the Prophet ﷺ went out to Uhud, some people among his companions turned back." Al-Bukhari narrated it. These are the ones the Qur'an described later: they were told {{3:167|Come, fight... or at least defend}} your town, and they said [[3:167|If we had known there would be fighting, we would have followed you]]. In other words, we don't think there's going to be any fighting. And the Qur'an passed judgment on them: [[3:167|They were nearer to disbelief that day than to faith]].
 
 Their turning back shook two clans of the Helpers, and they nearly went back with them:
 
@@ -524,7 +524,7 @@ In this chapter we'll go slowly, and we won't say a single word of our own. We h
 
 She says she was with the Prophet ﷺ on a campaign, and on the way back the army made camp, so she went to relieve herself, and when she came back she found her necklace had broken, so she went back to look for it. The men who carried her howdah, which is like a small room placed on top of a camel, lifted it and set it on the camel thinking she was inside it, because she was light. And the army moved off. She came back and found no one, so she sat where she was, waiting for them to miss her and come back, and sleep overcame her.
 
-Safwan ibn al-Mu'attal (may Allah be pleased with him) was travelling behind the army, and he arrived in the morning, saw her, and recognized her. And she says of that moment: "By Allah, he did not speak a single word to me, and I heard no word from him except his saying of the istirja'." The istirja' is saying "To Allah we belong and to Him we will return." He made his camel kneel and she mounted, and he walked leading it until they caught up with the army in the heat of midday.
+Safwan ibn al-Mu'attal (may Allah be pleased with him) was travelling behind the army, and he arrived in the morning, saw her, and recognized her. And she says of that moment: "By Allah, he did not speak a single word to me, and I heard no word from him except his saying of the istirja'." The istirja' is saying {{2:156|Indeed we belong to Allah, and indeed to Him we will return}}. He made his camel kneel and she mounted, and he walked leading it until they caught up with the army in the heat of midday.
 
 That's all that happened. But there were people who saw an opportunity in it. She says: "And the one who took charge of the slander was 'Abd Allah ibn Ubayy ibn Salul." The head of the hypocrites himself.
 
@@ -674,7 +674,7 @@ Then came the ayah with the name **Muhammad** for the second time:
 
 [[33:40]]
 
-Why the name here? Because people used to say "Zayd ibn Muhammad," Zayd son of Muhammad. So the name itself came in the denial: Muhammad is not the father of any of your men. It cut the attribution off at the root. Then it affirmed for him what is greater than being the father of one man: [[33:40|but he is the Messenger of Allah and last of the prophets]]. The Arabic khatam, "seal," means the last, with no prophet after him.
+Why the name here? Because people used to say "Zayd ibn Muhammad," Zayd son of Muhammad. So the name itself came in the denial: {{33:40|Muhammad is not the father of any one of your men}}. It cut the attribution off at the root. Then it affirmed for him what is greater than being the father of one man: [[33:40|but he is the Messenger of Allah and last of the prophets]]. The Arabic khatam, "seal," means the last, with no prophet after him.
 
 And at the wedding feast of this marriage, another ruling came down. Anas (may Allah be pleased with him) tells that the Prophet ﷺ made food and invited people, and they ate and stayed sitting: "They sat talking, and the Prophet ﷺ began going out and then coming back, while they sat talking." Al-Bukhari narrated it. He'd go out and come in, too shy to tell them to get up. And this came down:
 
@@ -892,7 +892,7 @@ In Makkah there were no hypocrites. No one pretends to be Muslim while Islam is 
 
 And you've seen them with us at every stop. They turned back on the road to Uhud. They made promises to Banu al-Nadir and let them down. They started the slander. They said on the day of the Trench that the promise was a deception. They stayed behind from Tabuk. And now we'll see three scenes that complete the picture.
 
-The first scene is on a campaign. A small quarrel broke out between a man of the Emigrants and a man of the Helpers, and the chief of the hypocrites saw it as an opportunity. Zayd ibn Arqam (may Allah be pleased with him), who was young at the time, heard him say something serious: don't spend on those who are with the Messenger of Allah until they scatter away from him. And he said the second sentence, the one the Qur'an preserved:
+The first scene is on a campaign. A small quarrel broke out between a man of the Emigrants and a man of the Helpers, and the chief of the hypocrites saw it as an opportunity. Zayd ibn Arqam (may Allah be pleased with him), who was young at the time, heard him say something serious: {{63:7|Do not spend on those who are with the Messenger of Allah until they disband}}. And he said the second sentence, the one the Qur'an preserved:
 
 [[63:8]]
 
@@ -1110,7 +1110,7 @@ And the seventh is something said of no one else:
 
 [[33:56]]
 
-Allah and His angels confer blessing on him. Al-Sa'di explains Allah's conferring of blessing on him: "Allah praises him among the angels and in the highest assembly." And then the command to you: [[33:56|ask Allah to confer blessing upon him and ask Allah to grant him peace]]. Every time you say "O Allah, send blessings upon Muhammad," you are carrying out this ayah.
+{{33:56|Allah confers blessing upon the Prophet, and His angels}}. Al-Sa'di explains Allah's conferring of blessing on him: "Allah praises him among the angels and in the highest assembly." And then the command to you: [[33:56|ask Allah to confer blessing upon him and ask Allah to grant him peace]]. Every time you say "O Allah, send blessings upon Muhammad," you are carrying out this ayah.
 
 And now his name. We said the Qur'an never once called him by his name. And the name **Muhammad** came in only four places, all of them Madinan, and each one has a reason you saw in its place. In Ali 'Imran, on the day of Uhud: [[3:144|Muhammad is not but a messenger]], because the subject is his death and his being human. In Al-Ahzab: [[33:40|Muhammad is not the father of any one of your men]], because people used to attribute Zayd to him as a son. At the end of Al-Fath: [[48:29|Muhammad is the Messenger of Allah]], after a treaty in which the opponent refused those two words. And the fourth is in the surah named after him:
 
