@@ -72,8 +72,8 @@ export function loadExtra(root) {
   for (const sec of EXTRA) {
     if (sec.kind === 'hub') { hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, kind: 'hub', n: 0 }); continue; }
     const file = path.join(root, 'content/extra', sec.id + '.json');
-    // رحلة ختمة is a tool first: it ships even before its few entries exist.
-    if (!fs.existsSync(file) && sec.kind !== 'khatma') continue;
+    // a section ships only with its content file (so a build can leave a section out by leaving its file out)
+    if (!fs.existsSync(file)) continue;
     const err = m => { throw new Error(`content/extra/${sec.id}.json: ${m}`); };
     const items = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
     const ids = new Set(), groups = new Set(sec.groups.map(g => g[0]));
