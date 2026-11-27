@@ -36,7 +36,7 @@ And this is the goal. Ibn 'Uthaymeen says: "So the One who was able to create ma
 
 *Al-sara'ir*, "secrets," is the plural of *sarirah*, the thing in your heart that no one knows about. And *tubla*, "put on trial," means they will be uncovered and tested. Al-Sa'di says: "In this world many things are kept hidden and do not appear openly to people. But on the Day of Resurrection the goodness of the righteous and the wickedness of the wicked will appear, and matters will become public."
 
-Think about that. All the things you hide from people. The intention behind the smile. The envy you never spoke. And on the other side, the charity that not even your mother knew about. All of it will come out. "No power" means he has no strength of his own, "or any helper" from outside. Al-Sa'di says: "[no power] from himself with which to push it away... [no helper] from outside to come to his aid."
+Think about that. All the things you hide from people. The intention behind the smile. The envy you never spoke. And on the other side, the charity that not even your mother knew about. All of it will come out. "No power" means he has no strength of his own, "or any helper" from outside. Al-Sa'di says: "[no power] with which to push it away from himself... [no helper] from outside to come to his aid."
 
 Then a second oath:
 
@@ -64,7 +64,7 @@ And now go back to the picture we started with, as the narration tells it: the P
 
 Now look at where the surah began, and where it ended. It began with a "piercing" star, a light that bores through the darkness of night. Then the secrets are uncovered, and the earth cracks open. The whole surah is about something hidden coming out. And it ended with "Leave them awhile." In other words, those who plot in the dark: what they're doing will come out, just be patient a little.
 
-The surah we'll read after this one is Al-Buruj (The Great Stars). Al-Biqa'i says that Al-Buruj ends with the Qur'an being {{85:22|[Inscribed] in a Preserved Slate}}, and At-Tariq begins with every soul having "over it a protector." In Arabic the two words, *mahfuz* "preserved" and *hafiz* "protector," come from the same root. In other words, a guardian for the Qur'an, and a guardian for you. And in the Musnad of Ahmad, Abu Hurayrah says that the Prophet used to recite in the 'Isha' (night) prayer {{85:1|By the sky containing great stars}} and At-Tariq. And in Al-Buruj you'll see people who plotted against the believers, and dug a trench for them.
+The surah we'll read after this one is Al-Buruj (The Great Stars). Al-Biqa'i says that Al-Buruj ends with the Qur'an being {{85:22|[Inscribed] in a Preserved Slate}}, and At-Tariq begins with every soul having "over it a protector." In Arabic the two words, *mahfuz* "preserved" and *hafiz* "protector," come from the same root. In other words, a guardian for the Qur'an, and a guardian for you. And in the Musnad of Ahmad, Abu Hurayrah says that the Prophet used to recite in the 'Isha' (night) prayer {{85:1|By the sky containing great stars}} and {{86:1|By the sky and the night comer}}. And in Al-Buruj you'll see people who plotted against the believers, and dug a trench for them.
 
 But first: if your secrets were uncovered in front of people today, what is the thing you'd hope they would see? And what is the thing you'd hope to wipe away before that Day?
 
@@ -74,7 +74,7 @@ But first: if your secrets were uncovered in front of people today, what is the 
 - The link to Surah Al-A'la, "in brief" and "in detail," and the link to Surah Al-Buruj, "in a Preserved Slate": al-Biqa'i, Nazm al-Durar.
 - The report of Khalid al-'Adwani, "I took it in during the Jahiliyyah," the hadith of Abu Hurayrah on reciting Al-Buruj and At-Tariq in the 'Isha' prayer, and its being Makkan: Ibn 'Ashur.
 - The reason the star is called *tariq*, the hadith forbidding coming home at night, "a guardian who protects it from harm," "an alert to man about the weakness of his origin," and Ibn 'Abbas's word "true": Ibn Kathir.
-- "The shining one whose light pierces," the two views on *al-tara'ib*, "in this world many things are kept hidden," "from himself with which to push it away," *al-raj'* and *al-sad'*, "the earth splits open to bring out the dead," "decides between the factions," the plotting, and "the son of Adam is too weak and too lowly": al-Sa'di.
+- "The shining one whose light pierces," the two views on *al-tara'ib*, "in this world many things are kept hidden," "with which to push it away from himself," *al-raj'* and *al-sad'*, "the earth splits open to bring out the dead," "decides between the factions," the plotting, and "the son of Adam is too weak and too lowly": al-Sa'di.
 - Swearing by created things and "the greatness of the created thing points to the greatness of the Creator," *al-tara'ib*, "able to bring him back," "the more you repeat it, the more you spit it out," and "comfort for the Messenger": Ibn 'Uthaymeen.
 - "There is no soul but that an angel has been assigned to it," and the reason for the name: al-Muyassar.
 - "He disliked a man coming to his family *turuqan*": Sahih al-Bukhari (5243), and with the wording "he forbade": Sahih Muslim (715).

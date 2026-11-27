@@ -54,7 +54,7 @@ And here is the first answer to our question. Why standing in prayer at night be
 
 *Nashi'at al-layl*, "the hours of the night," means the worship that arises in the night, that you get up for after you've slept. Al-Sa'di says: "that is, the prayer in it after sleep."
 
-And *ashaddu wat'an*, which Saheeh International renders "more effective for concurrence." *Wat'* is the place where the foot treads. In other words, firmer, with a stronger mark. Al-Sa'di explains it: "the heart and the tongue agree upon it." In other words, at night your tongue and your heart walk together. What you say with your tongue, your heart is present with it. Not like the daytime, when your tongue is reading and your heart is at work, on the phone, and out on errands.
+And *ashaddu wat'an*, which Saheeh International renders "more effective for concurrence." *Wat'* is the place where the foot treads. In other words, firmer, with a stronger mark. Al-Sa'di explains it: "the heart and the tongue agree upon the Qur'an." In other words, at night your tongue and your heart walk together. What you say with your tongue, your heart is present with it. Not like the daytime, when your tongue is reading and your heart is at work, on the phone, and out on errands.
 
 And *aqwamu qila*, "more suitable for words." That is, speech at that time is more correct and clearer. Al-Muyassar gives the reason: "because the heart is free of the busyness of this world."
 
@@ -134,7 +134,7 @@ And He mentions the reasons, and see how precise they are:
 
 {{73:20|He has known that there will be among you those who are ill and others traveling throughout the land seeking [something] of the bounty of Allah and others fighting for the cause of Allah}}.
 
-Three kinds of people. The sick. The one who travels looking for his livelihood, trading and working. And the one who fights in Allah's cause. Allah knows your circumstances. He knows you're worn out, or travelling, or busy with something great. Al-Sa'di says: "So to Allah be the praise and the thanks, since He has not placed any hardship upon us in religion; rather, He made His law easy, and took into account the circumstances of His servants."
+Three kinds of people. The sick. The one who travels looking for his livelihood, trading and working. And the one who fights in Allah's cause. Allah knows your circumstances. He knows you're worn out, or travelling, or busy with something great. Al-Sa'di says: "So to Allah be the praise and the thanks, who has not placed any hardship upon the Ummah in religion; rather, He made His law easy, and took into account the circumstances of His servants."
 
 And notice that Allah mentioned the one who works and seeks his livelihood right next to the one who fights in Allah's cause. In other words, your lawful work, as you toil for your children, Allah has mentioned in the Qur'an as an accepted excuse.
 
@@ -148,7 +148,7 @@ And notice that Allah mentioned the one who works and seeks his livelihood right
 
 Think about it. The money in your account right now, if you die, isn't yours. It's your heirs'. The money you gave in charity, that's what is truly yours.
 
-And here al-Sa'di says something as if he were sighing: "Oh, the sorrow for times that passed in heedlessness! Oh, the regret for days spent in things other than righteous deeds!"
+And here al-Sa'di says something as if he were sighing: "Oh, the sorrow for times that passed in heedlessness! Oh, the regret for days spent without righteous deeds!"
 
 {{73:20|And seek forgiveness of Allah. Indeed, Allah is Forgiving and Merciful}}.
 
@@ -170,7 +170,7 @@ And before you go: if you got up tonight for just ten minutes before dawn, which
 <summary>Sources</summary>
 
 - "*Al-muzzammil* and *al-muddaththir* have one meaning," and "There, earlier, came the command to him to do the excellent acts of worship that benefit only himself... and here He commanded him to proclaim the call openly": al-Sa'di, at the start of his tafsir of Al-Muddaththir.
-- "Wrap me up, wrap me up, and his shoulder muscles were trembling," "Glory be to Allah, how vast is the difference...," "And from His mercy, the Exalted, He did not command him to stand the whole night," "For it is through reciting the Qur'an in measured tones that reflection...," "whose meanings are tremendous...," "the prayer in it after sleep," "the heart and the tongue agree upon it," "going to and fro in your needs...," "separating the heart from created beings...," "as a Guardian and Manager of all your affairs," "a strong capacity for bearing heavy loads," "the one in which there is no harm," "Leave Me and them...," "like sand that pours down and scatters," "Praise your Lord...," "a path that leads to Him...," "You will not know its measure...," "So to Allah be the praise and the thanks...," "purely for the face of Allah...," "Oh, the sorrow...," and "Because the servant is never free of falling short...": al-Sa'di.
+- "Wrap me up, wrap me up, and his shoulder muscles were trembling," "Glory be to Allah, how vast is the difference...," "And from His mercy, the Exalted, He did not command him to stand the whole night," "For it is through reciting the Qur'an in measured tones that reflection...," "whose meanings are tremendous...," "the prayer in it after sleep," "the heart and the tongue agree upon the Qur'an," "going to and fro in your needs...," "separating the heart from created beings...," "as a Guardian and Manager of all your affairs," "a strong capacity for bearing heavy loads," "the one in which there is no harm," "Leave Me and them...," "like sand that pours down and scatters," "Praise your Lord...," "a path that leads to Him...," "You will not know its measure...," "So to Allah be the praise and the thanks...," "purely for the face of Allah...," "Oh, the sorrow...," and "Because the servant is never free of falling short...": al-Sa'di.
 - The Prophet's ﷺ recitation ("He would recite a surah and recite it in measured tones..." from Hafsah, Sahih Muslim (733), and "it was drawn out" from Anas in al-Bukhari), Ibn Mas'ud's words ("Do not scatter it like scattering sand...," reported by al-Baghawi), the two views on "heavy" ("that is, acting upon it," and "heavy at the time it comes down, because of its greatness"), the hadith of Zayd ibn Thabit ("it almost crushed my thigh"), 'A'ishah's words to Sa'd ibn Hisham ("until their feet swelled"), and Ibn 'Abbas's words ("Between its beginning and its end there was close to a year"): Ibn Kathir. (The hadith numbers and the grade of the reports on the time span need confirming.)
 - The hadith "Which of you loves his heir's wealth more than his own wealth?": Sahih al-Bukhari.
 - "A *murattal* mouth, meaning one whose teeth are set apart," and "that his inner self should grow in purity by it, which would strengthen his readiness to receive the revelation": Ibn 'Ashur, al-Tahrir wa al-Tanwir.

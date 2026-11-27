@@ -38,7 +38,7 @@ And here there's a small word that makes a big difference: *'an*, "of." Ibn Kath
 
 Why does he praise Allah for this one little word? Because "in their prayer" would mean that while you're inside the prayer your mind wanders, you forget how many units you've prayed, you think about your work. And that happens to everyone; even the Prophet became forgetful in his prayer, as al-Sa'di and Ibn 'Uthaymeen mention. If He had said "in their prayer," we'd all be included.
 
-But "of their prayer" is something else. It means heedless of the prayer itself, neglecting it. And al-Sa'di explains them: "neglecting it, abandoning its proper time, falling short in its pillars."
+But "of their prayer" is something else. It means heedless of the prayer itself, neglecting it. And al-Sa'di explains them: "neglecting it, abandoning its proper time, missing out its pillars."
 
 And Ibn Kathir counts the forms this heedlessness takes: that you leave it, or pray it outside its time, or always delay it to the very end of its time, or pray it without its pillars, or without humble focus (*khushu'*). And then he says a sentence that makes you take a good look at yourself: "Whoever has any of these qualities has a share of this ayah." In other words, whoever has one of these traits has a share of this ayah. He doesn't need to have all of them.
 

@@ -12,7 +12,7 @@ The surah opens with a strange oath:
 
 Who are "those who extract"? Al-Sa'di says: "They are the angels who pull out the souls with force, and go deep in pulling them out until the soul comes out." In other words, the angels of death.
 
-And "those who remove with ease" (*al-nashitat*): al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says, "the angels who take the souls of the believers briskly and gently." And al-Biqa'i explains the word with an image: the Arabs say *nashattu al-'iqal*, "when you untie it," the *'iqal* being the rope used to hobble a camel. In other words, like a knot that comes undone easily. And al-Sa'di mentions a view that "the gentle removing is for the souls of the believers, and the violent extracting is for the souls of the disbelievers."
+And "those who remove with ease" (*al-nashitat*): al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says, "the angels who take the souls of the believers briskly and gently." And al-Biqa'i explains the word with an image: the Arabs say *nashattu al-'iqal*, "when you untie it," the *'iqal* being the rope used to hobble a camel. In other words, like a knot that comes undone easily. And al-Shinqiti mentions that "extracting with violence is for the souls of the disbelievers, and removing lightly is for the souls of the believers."
 
 Think about it. The same moment, the moment of death. But for one person, the soul is dragged out with force and hardship. And for another, it comes loose like a knot, gently.
 
@@ -83,7 +83,7 @@ But first: if Moses came to you today and said to you {{79:18|'Would you [be wil
 <details>
 <summary>Sources</summary>
 
-- The meaning of "those who extract" and "those who arrange," "the gentle removing is for the souls of the believers," "agitated by the severity of what they see," "worn out and crumbled," "to show how easy this matter is for Him," "a praiseworthy trait" and "with gentle words and a kind way of speaking," "he exerted himself in fighting the truth," "the one who fears Allah is the one who benefits" and "the one from whose heart the fear of Allah has departed": al-Sa'di.
+- The meaning of "those who extract" and "those who arrange," "agitated by the severity of what they see," "worn out and crumbled," "to show how easy this matter is for Him," "a praiseworthy trait" and "with gentle words and a kind way of speaking," "he exerted himself in fighting the truth," "the one who fears Allah is the one who benefits" and "the one from whose heart the fear of Allah has departed": al-Sa'di.
 - The meaning of *al-nashitat*, *al-rajifah* and *al-radifah*, "the staff and the hand," and the reason for the name: al-Muyassar.
 - *Nashattu al-'iqal*, and the link to Surah 'Abasa: al-Biqa'i, Nazm al-Durar.
 - Ibn 'Abbas's sayings on *al-hafirah* and *al-sahirah*, Sahl ibn Sa'd's saying, "the purified," Tuwa being the name of the valley, and "he acted as a tyrant, rebelled and became insolent": Ibn Kathir.

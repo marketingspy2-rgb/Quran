@@ -20,7 +20,7 @@ And that is what the second ayah (verse) says:
 
 And the meaning: this kept you busy until you died and went into the graves. Ibn 'Uthaymeen has a line that hits the mark: a person "grows grey in age and grows young in hope." In other words, he gets older in years, while his dreams and his greed seem to be in the prime of their youth. And he says you'll find a man who is ninety years old with hopes longer than a fifteen-year-old boy's.
 
-But stop at the word *zurtum*, "you visit." Why a "visit"? A visit is something temporary. You visit someone and then you go back home. Al-Sa'di says: "Because Allah called them visitors, and did not call them residents, this points to the resurrection." So the grave isn't the last stop. It's a visit, and after it there's a return.
+But stop at the word *zurtum*, "you visit." Why a "visit"? A visit is something temporary. You visit someone and then you go back home. Al-Sa'di says that the barzakh (the life of the grave) is "an abode whose purpose is passing on to the lasting abode," because "Allah called them visitors, and did not call them residents." So the grave isn't the last stop. It's a visit, and after it there's a return.
 
 And Ibn Kathir passes on a story about the caliph 'Umar ibn 'Abd al-'Aziz. He recited this ayah, was quiet for a little while, and then said: "I see the graveyards as nothing but a visit, and a visitor has no choice but to go back to his home." And where does the visitor go back to? To Paradise or to the Hellfire. And he also reports that a Bedouin heard someone recite {{102:2|Until you visit the graveyards}} and said straight away: "Resurrection is today, by the Lord of the Ka'bah!" He understood it from a single word.
 

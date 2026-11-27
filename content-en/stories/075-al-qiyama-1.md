@@ -20,7 +20,7 @@ The word *lawwamah* comes from *lawm*, blame. So it's a soul that blames you. An
 
 Do you know that feeling? You say something to someone, and an hour later, while you're in the car, you ask yourself: why did I say that? Why like that? That voice is the reproaching soul. And al-Hasan says: the believer always has this voice, and the wicked man silences it and moves on.
 
-Al-Sa'di explains that it was called "reproaching" for two reasons. The first: "because it changes its colors so often, wavers, and does not stay fixed in any one of its states." In other words, the soul keeps turning over: one hour it wants good, another hour it wants evil. And the second: "and because at death it blames its owner for what it did; indeed, the believer's soul blames its owner in this world for whatever neglect or falling short came from him."
+Al-Sa'di explains that it was called "reproaching" for two reasons. The first: "because it wavers and blames so often, and does not stay fixed in any one of its states." In other words, the soul keeps turning over: one hour it wants good, another hour it wants evil. And the second: "and because at death it blames its owner for what it did; indeed, the believer's soul blames its owner in this world for whatever neglect or falling short came from him."
 
 Either you blame yourself now, and put things right. Or you'll blame it there, and the blame won't do any good.
 

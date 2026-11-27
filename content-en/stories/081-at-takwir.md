@@ -12,7 +12,7 @@ And it begins with something no mind can picture:
 
 On *kuwwirat* (كوّرت), "is wrapped up," Ibn 'Uthaymeen says: "*Takwir* is gathering a thing together, part onto part, and rolling it up, the way a turban is wound around the head." Imagine the sun, that enormous mass that burns you from far away, rolling up on itself like a headscarf being folded. And its light is gone.
 
-And *inkadarat*, "fall, dispersing": al-Sa'di says it means "they change and are scattered from their orbits." And "the mountains are removed": they move from their places until they turn into dust.
+And *inkadarat*, "fall, dispersing": al-Sa'di says it means "they change, and fall from their orbits." And "the mountains are removed": they move from their places until they turn into dust.
 
 Then the surah comes down from the sky to the earth, to people's lives:
 
@@ -20,7 +20,7 @@ Then the surah comes down from the sky to the earth, to people's lives:
 
 The *'ishar*, "full-term she-camels," may be something you've never heard of. Al-Sa'di says they are "the she-camels followed by their young, and they were the most precious wealth of the Arabs at that time." In other words, a pregnant she-camel was the most valuable thing an Arab owned. Like your car today, or your house, or your bank account. And "neglected" means they're abandoned. Nobody even glances at them. Al-Sa'di says that by mentioning the *'ishar* the ayah (verse) draws attention "to everything precious that is like them." In other words, the most precious thing you own, on that Day you won't even look at it.
 
-And "the wild beasts are gathered": even the animals are brought together. Why? Al-Sa'di says: "So that Allah may settle the scores between them, and show His servants the perfection of His justice, so much so that He settles the score for the hornless sheep against the horned sheep." That is, the sheep with no horns that got butted by a sheep with horns gets its due. And think about it: if an animal gets its due, what about a human being?
+And "the wild beasts are gathered": even the animals are brought together. Why? Al-Sa'di says: "So that Allah may settle the scores between them, and show His servants the perfection of His justice, so much so that He settles the score against the horned one for the hornless one." That is, the sheep with no horns that got butted by a sheep with horns gets its due. And think about it: if an animal gets its due, what about a human being?
 
 And "the seas are filled with flame": al-Sa'di says, "they are set alight, and, vast as they are, they become a blazing fire." And "the souls are paired": Ibn 'Uthaymeen says, "Every kind is joined to its like: the people of good with the people of good, and the people of evil with the people of evil." In other words, you'll be with the people who are like you. And that makes you ask: who's like me right now? Who are my people?
 

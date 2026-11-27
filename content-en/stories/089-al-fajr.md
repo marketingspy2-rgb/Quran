@@ -82,7 +82,7 @@ And after all this severity, suddenly, a calm voice:
 
 {{89:27-30|[To the righteous it will be said], "O reassured soul. Return to your Lord, well-pleased and pleasing [to Him]. And enter among My [righteous] servants. And enter My Paradise}}.
 
-*Al-mutma'innah*, "reassured": al-Sa'di says it is the soul at peace "with the remembrance of Allah, settled in His love, whose joy is complete in Allah." And "well-pleased and pleasing": Ibn Kathir says, "it is pleased with Allah, and He is pleased with it and has made it pleased." And when are these words said to it? Al-Sa'di says: "The soul is addressed with this on the Day of Resurrection, and it is addressed with it at the time of the death throes and death."
+*Al-mutma'innah*, "reassured": al-Sa'di says it is the soul at peace "with the remembrance of Allah, settled in His love, whose joy is complete in Allah." And "well-pleased and pleasing": Ibn Kathir says, "it is pleased with Allah, and He is pleased with it and has made it pleased." And when are these words said to it? Al-Sa'di says: "The soul is addressed with this on the Day of Resurrection, and it is addressed with it at the moment of death."
 
 Now put the start of the surah next to its end. It began with a dawn rising after a night. And al-Biqa'i says the dawn is "the sleepers rising from the lesser death, which is sleep." In other words, every dawn you see is a small picture of the Day of Resurrection. And it ended with the soul returning to its Lord. And between the two, the surah answered its own question. Man thought honor was money: "My Lord has honored me." And true honor came at the end of the surah, and al-Muyassar explains it: "Return to your Lord, pleased with Allah's honoring of you."
 

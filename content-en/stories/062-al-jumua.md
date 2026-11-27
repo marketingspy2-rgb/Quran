@@ -104,7 +104,7 @@ In real life: if you're one of those for whom Friday prayer is obligatory, and y
 
 And here is the beauty of Islam. It didn't tell you: sit in the mosque all day. It said: is the prayer over? Go. Disperse. Work. Look for your provision. Al-Sa'di says: "to seek earnings and trade." And the business you left a little while ago, go back to it.
 
-But with one condition: {{62:10|and remember Allah often}}. Why? Al-Sa'di says: "Since being busy with trade is a likely cause of forgetting to remember Allah, Allah commanded remembering Him a great deal, so that this makes up for it." In other words, the market makes you forget. So keep your tongue busy remembering Allah while you're in the market.
+But with one condition: {{62:10|and remember Allah often}}. Why? Al-Sa'di says: "Since being busy with trade is a likely cause of forgetting to remember Allah, Allah commanded remembering Him a great deal." In other words, the market makes you forget. So keep your tongue busy remembering Allah while you're in the market.
 
 {{62:11|But when they saw a transaction or a diversion, [O Muhammad], they rushed to it and left you standing. Say, "What is with Allah is better than diversion and than a transaction, and Allah is the best of providers}}.
 

@@ -72,7 +72,7 @@ But first: what is it that you keep burying in your soul, knowing that it puts o
 <summary>Sources</summary>
 
 - The reversed order of night and day compared with Surah Al-Layl, the name "Wash-Shamsi wa Duhaha" "so that it is not confused," its being Makkan, "the Victor whose defeated one is unable to take revenge," and the wordplay between *sawwaha* and *fa-sawwaha*: Ibn 'Ashur.
-- "Its light and its benefit," "He stretched it out and made it wide," the description of the soul and "nothing but a statue," "he purified his soul of sins," "his noble soul," Qudar and "they agreed on it and ordered him," "He destroyed them," and "He made them equal in the punishment": al-Sa'di.
+- "Its light and its benefit," "He stretched it out and made it wide," the description of the soul and "nothing but a statue," "he purified his soul of sins," "his noble soul," "they agreed on it and ordered him," "He destroyed them," and "He made them equal in the punishment": al-Sa'di.
 - Souls as "the lamps of bodies" and the sun as "the lamp of the heavens," and the link to Surah Al-Balad, "that man is in hardship": al-Biqa'i, Nazm al-Durar.
 - The reason for the name, "hid his soul away in sins," and "a day to drink": al-Muyassar.
 - "He made clear to it good and evil," from Ibn 'Abbas: Ibn Kathir.

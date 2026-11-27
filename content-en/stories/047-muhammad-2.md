@@ -76,9 +76,9 @@ And he goes on: "And it would have made them know their Lord, His names, His att
 
 Remember the last episode? Al-Sa'di said that the greatest way to come to know "there is no deity except Allah" is "reflecting on this great Qur'an." And now we know why. Reflection is the key.
 
-So what is the lock? Al-Sa'di says: "It has been locked over what is in them of turning away, heedlessness and objection."
+So what is the lock? Al-Sa'di says: "It has been shut over the evil that is in it and locked, so no good ever enters it."
 
-Three things: turning away, meaning you turn your back. Heedlessness, meaning you forget. And objection, meaning you argue.
+In other words, the heart has locked shut on the evil inside it, so no good gets in.
 
 And Ibn Kathir says about these hearts: "So they are sealed shut; nothing of its meanings gets through to them."
 

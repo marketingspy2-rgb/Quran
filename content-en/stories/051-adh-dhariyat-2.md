@@ -22,7 +22,7 @@ Abraham understood that these guests hadn't come only for the good news. There w
 
 {{51:34|Marked in the presence of your Lord for the transgressors}}
 
-{{51:32|a people of criminals}}. That is, the people of Lot (Lut). And al-Sa'di says they committed crimes "by associating partners with Allah, denying their messenger, and committing the obscenity that no one in all the worlds had done before them."
+{{51:32|a people of criminals}}. That is, the people of Lot (Lut). And al-Sa'di says: "They committed crimes: they associated partners with Allah, denied their messenger, and committed the hideous obscenity that no one in all the worlds had done before them."
 
 {{51:33|stones of clay}}. In other words, clay that had turned to stone.
 

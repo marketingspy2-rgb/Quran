@@ -58,7 +58,7 @@ And al-Muyassar mentions a second meaning: "And do not give a gift in order to s
 
 The fifth and last: be patient, and for your Lord. Al-Sa'di says: "that is, seek the reward for your patience, and intend by it the face of Allah the Exalted." Because whoever stands up to warn people is going to be hurt. Without a doubt.
 
-And al-Sa'di tells what happened after that: "So the Messenger of Allah ﷺ obeyed his Lord's command, and hurried to carry it out," and "was patient for his Lord with the most complete patience." In other words, the Prophet really did arise. And he didn't stop until the last day of his life.
+And al-Sa'di tells what happened after that: "So the Messenger of Allah ﷺ obeyed his Lord's command, and hurried to carry it out," and "was patient for Allah with the most complete patience." In other words, the Prophet really did arise. And he didn't stop until the last day of his life.
 
 Now let me show you the whole picture. Seven words: arise, warn, magnify, purify, avoid, don't hold favors over people, be patient. The first is movement, and the last is patience. And between them: magnify your Lord, clean yourself outside and inside, keep away from evil, and give and forget. (Arranging the commands this way is an editorial reading that needs review.)
 
@@ -72,7 +72,7 @@ And now the surah gives you a living example. A real man, whose name is known, w
 
 {{74:11-14|Leave Me with the one I created alone And to whom I granted extensive wealth And children present [with him] And spread [everything] before him, easing [his life]}}.
 
-Al-Muyassar and al-Sa'di say that these ayahs came down about al-Walid ibn al-Mughirah. And al-Sa'di says of him: "the one who stubbornly opposed the truth, who came out to fight Allah and His Messenger."
+Al-Muyassar and al-Sa'di say that these ayahs came down about al-Walid ibn al-Mughirah. And al-Sa'di says of him: "the stubborn opponent of the truth, and the one who came out to fight Allah and His Messenger."
 
 {{74:11|Leave Me with the one I created alone}}. In other words, leave him to Me. And the word *wahidan*, "alone": al-Sa'di says: "I created him on his own, with no wealth and no family." He was born like anyone else, with nothing. And then Allah gave him "extensive wealth," meaning a lot of it. And "children present [with him]": al-Sa'di says: "that is, always present with him." In other words, his sons were with him; they didn't need to travel to work, because their father was rich. And "spread [everything] before him": "I gave him a firm hold on this world and its means."
 

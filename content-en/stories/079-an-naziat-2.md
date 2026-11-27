@@ -18,7 +18,7 @@ And "He raised its ceiling" (*samkaha*): al-Sa'di says, "its body and its form."
 
 {{79:30-33|And after that He spread the earth He extracted from it its water and its pasture And the mountains He set firmly As provision for you and your grazing livestock}}.
 
-On *dahaha*, "He spread it," al-Sa'di says: "He placed its benefits in it, and He explained that by His saying: {{79:31|He extracted from it its water and its pasture}}." In other words, the water you drink and the grass your livestock eat are all "provision" for you. And al-Sa'di says: "So the One who created the mighty heavens... must surely resurrect the creatures who are held accountable, and repay them for their deeds."
+On *dahaha*, "He spread it," al-Sa'di says: "He placed its benefits in it," and then he explained it with {{79:31|He extracted from it its water and its pasture}}. In other words, the water you drink and the grass your livestock eat are all "provision" for you. And al-Sa'di says: "So the One who created the mighty heavens... must surely resurrect the creatures who are held accountable, and repay them for their deeds."
 
 {{79:34|But when there comes the greatest Overwhelming Calamity}}.
 

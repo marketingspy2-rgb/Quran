@@ -118,7 +118,7 @@ The believers were tearing down from the outside, and they were tearing down fro
 
 And straight after it: {{59:2|So take warning, O people of vision}}.
 
-Taking warning, *i'tibar*: what exactly does it mean? The word comes from *'ubur*, "crossing." Crossing over from one thing to another. You see a story that happened to someone else, and you cross over from it to yourself. Al-Sa'di defines it: "It is taking a lesson from something by its like, and comparing a thing with what resembles it."
+Taking warning, *i'tibar*: what exactly does it mean? The word comes from *'ubur*, "crossing." Crossing over from one thing to another. You see a story that happened to someone else, and you cross over from it to yourself. Al-Sa'di defines it: "It is taking a lesson from something by its like, and comparing a thing with its like."
 
 And {{59:2|O people of vision}} means people with eyes. But not the eyes that see colors. Al-Sa'di says: "penetrating insight and complete minds." In other words, those who see what lies behind a thing.
 

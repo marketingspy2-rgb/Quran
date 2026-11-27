@@ -26,7 +26,7 @@ And after that, instead of the surah arguing with them, it does something strang
 
 {{78:6-7|Have We not made the earth a resting place And the mountains as stakes}}.
 
-*Mihad*, "a resting place," like a baby's cradle (*mahd*). Al-Sa'di says: "levelled and made easy for you and for your needs." And Ibn 'Uthaymeen explains how: the earth "is not so hard that they cannot plough it," "nor so soft and loose." In other words, if it were rock, you couldn't plant or build. And if it were loose mud, your feet would sink into it. It's just the right fit.
+*Mihad*, "a resting place," like a baby's cradle (*mahd*). Al-Sa'di says: "levelled and made ready for you and for your needs." And Ibn 'Uthaymeen explains how: the earth "is not so hard that they cannot plough it," "nor so soft and loose." In other words, if it were rock, you couldn't plant or build. And if it were loose mud, your feet would sink into it. It's just the right fit.
 
 And "as stakes": Ibn 'Uthaymeen says, "like the stake for a tent." You know a tent when you pitch it out in the desert? Without stakes, the first gust of wind blows it away. And al-Sa'di says the mountains "hold the earth so that it does not shake beneath you."
 
@@ -50,7 +50,7 @@ And "the day for livelihood": Ibn 'Uthaymeen says, "people live in it, seeking t
 
 {{78:12-13|And constructed above you seven strong [heavens] And made [therein] a burning lamp}}.
 
-Seven heavens: al-Sa'di says, "in the utmost strength, solidity and firmness," "and He made them a roof for the earth." And "a burning lamp" is the sun. Al-Sa'di explains the two words: "By 'lamp' He drew attention to the blessing of its light," and by *wahhaj*, "burning," to its heat, "with the ripening that it brings." In other words, the sun gives you two things: light to see by, and heat that ripens your fruit.
+Seven heavens: al-Sa'di says, "in the utmost strength, solidity and firmness," "and He made them a roof for the earth." And "a burning lamp" is the sun. Al-Sa'di explains the two words: "By 'lamp' He drew attention to the blessing of its light," and by *wahhaj*, "burning," to its heat "and the benefits in it." In other words, the sun gives you two things: light to see by, and heat that ripens your fruit.
 
 {{78:14-16|And sent down, from the rain clouds, pouring water That We may bring forth thereby grain and vegetation And gardens of entwined growth}}.
 

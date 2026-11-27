@@ -20,7 +20,7 @@ Then the surah takes you inside:
 
 And here the picture is completed. The wicked are *mahjubun*, "partitioned," screened off from their Lord. And the righteous are "observing." One is kept from seeing, and the other sees.
 
-"You will recognize in their faces the radiance of pleasure." In other words, if you saw their faces, you'd know straight away that they are at ease. Al-Sa'di says: "For a constant stream of pleasures, delights and joys gives the face light, beauty and brightness."
+"You will recognize in their faces the radiance of pleasure." In other words, if you saw their faces, you'd know straight away that they are at ease. Al-Sa'di says: "For a constant stream of pleasure and delight gives the face light, beauty and brightness."
 
 {{83:25-26|They will be given to drink [pure] wine [which was] sealed. The last of it is musk}}.
 
@@ -83,7 +83,7 @@ But first: what are you competing for these days? And if you put it next to {{83
 <details>
 <summary>Sources</summary>
 
-- "*'Illiyyun* is taken from *'uluw*," "let those who boast boast [of this]," and Ibn 'Abbas's words "they were among the worst of people in measuring": Ibn Kathir.
+- "*'Illiyyun* is taken from *'uluw*," and Ibn 'Abbas's words "they were among the worst of people in measuring": Ibn Kathir.
 - "In the highest and widest of them," "from among the noble angels," "raised couches decorated," "they look at the Face of their Lord," "gives the face light," "among the finest drinks there are," the two meanings of "the last of it is musk," "the most precious breaths," "the very highest of the drinks of Paradise," "out of contempt for them," "pleased and delighted," "agents over the believers," "of the same kind as their deeds," and "as justice and wisdom from Allah": al-Sa'di.
 - "The weak among the people of Makkah," "a mocking metaphor," "the excellence of a fine ending," and the difference over whether it is Makkan or Madinan: Ibn 'Ashur.
 - The reason for the name: al-Muyassar.

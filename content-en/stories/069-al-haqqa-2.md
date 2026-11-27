@@ -68,7 +68,7 @@ He wishes he had died and that was the end of it. No resurrection. No reckoning.
 
 And here he turns to his riches. His money. His power. Where did it all go?
 
-Al-Sa'di says: "Then he turned to his wealth and his authority, and it was a ruin upon him." And he says the wealth "did not benefit me, not in this world, for I sent none of it ahead, nor in the Hereafter." And of {{69:29|Gone from me is my authority}}: "So the soldiers did not benefit, nor the large numbers, nor the equipment, nor the head count, nor wide standing; rather, all of that went with the wind."
+Al-Sa'di says: "Then he turned to his wealth and his authority, and it was a ruin upon him." And he says the wealth "did not benefit me, not in this world, for I sent none of it ahead, nor in the Hereafter." And of {{69:29|Gone from me is my authority}}: "So the many soldiers did not benefit, nor the formidable equipment, nor wide standing; rather, all of that went with the wind."
 
 And notice the silent *h* at the end of the words: *kitabiyah*, *hisabiyah*, *maliyah*, *sultaniyah* (my record, my account, my wealth, my authority). It's as if each word ends with a sigh. With a long breath. (This note on the sound is a reflection and needs review.)
 
@@ -98,7 +98,7 @@ He has no relative and no friend to intercede for him. And here al-Sa'di mention
 
 {{69:37|None will eat it except the sinners}}.
 
-In other words, no one eats this food except "the sinners," *al-khati'un*. Al-Sa'di says: "Those who missed the straight path, and took every road that leads them to Hellfire."
+In other words, no one eats this food except "the sinners," *al-khati'un*. Al-Sa'di says: "Those who missed the straight path, and took the paths of Hellfire."
 
 And look at the contrast once more. The one who fed people in this world: {{69:23|Its [fruit] to be picked hanging near}}, the food comes to him while he reclines. And the one who kept food from people: his food is *ghislin*.
 

@@ -82,7 +82,7 @@ So, if the sky melts and the mountains fly apart, what's going to happen to you?
 
 The *hamim* is the one close to you, the close friend. And here's something strange: {{70:11|They will be shown each other}}. In other words, they see each other. A brother sees his brother. A mother sees her son. But no one asks about the other.
 
-Why? Al-Muyassar says: "Because each one of them is busy with himself." And al-Sa'di says: "So there is no room left in his heart to ask about how the other is... and nothing concerns him but himself."
+Why? Al-Muyassar says: "Because each one of them is busy with himself." And al-Sa'di says: "So there is no room left in his heart to ask his close friend about how he is... and nothing concerns him but himself."
 
 Imagine it. The dearest person to you is right in front of you, you can see them, and you can't even say "How are you?" to them. That's how afraid you are for yourself.
 

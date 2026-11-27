@@ -218,7 +218,7 @@ And notice the word *al-dhikr* here: {{54:25|Has the message been sent down upon
 
 {{54:28|And inform them that the water is shared between them, each [day of] drink attended [by turn]}}
 
-The she-camel. A sign from Allah. And al-Sa'di says that she was "among the greatest of blessings to them," and "they milked from her flow what was enough for all of them."
+The she-camel. A sign from Allah. And al-Sa'di says that she was "among the greatest of blessings to them," and "they milked from her udder what was enough for all of them."
 
 But she was {{54:27|trial}} (*fitnah*). In other words, a test. And the test: the water. {{54:28|the water is shared between them}}. A day for the she-camel, and a day for them.
 

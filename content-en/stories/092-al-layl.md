@@ -20,7 +20,7 @@ Now, notice something about these three. Ibn 'Uthaymeen says: "He swore by thing
 
 *Sa'y*, "effort," means your work, the thing you're running after in your life. And *shatta*, "diverse," means scattered, varied. Ibn 'Uthaymeen goes on: "So what is sworn by matches what is sworn about, and this is part of the eloquence of the Qur'an." In other words, just as night is different from day, and that's clear to everyone, people's deeds are different too. There are some whose work is all good, and some whose work is all evil.
 
-Al-Sa'di says the difference isn't only in the kind of work. It's in the goal too: is it "the Face of Allah, the Most High, the Everlasting, so the deed lasts for Him as He lasts"? Or is it a goal that comes to an end, so all your effort ends along with it? Hold on to that phrase, "the Face of Allah, the Most High." We'll come back to it at the end of the surah.
+Al-Sa'di says the difference isn't only in the kind of work. It's in the goal too: is it "the Face of Allah, the Most High, the Everlasting, so the effort lasts for Him as He lasts"? Or is it a goal that comes to an end, so all your effort ends along with it? Hold on to that phrase, "the Face of Allah, the Most High." We'll come back to it at the end of the surah.
 
 The surah is called Al-Layl (The Night), and al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "because it opens with Allah swearing by the night." And Ibn 'Ashur says it is Makkan according to the majority of scholars, and one of the earliest to come down: the ninth.
 

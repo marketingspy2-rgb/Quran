@@ -50,7 +50,7 @@ And {{77:11|And when the messengers' time has come}}: al-Muyassar says, "a time 
 
 {{77:12-14|For what Day was it postponed For the Day of Judgement And what can make you know what is the Day of Judgement}}
 
-The surah asks you a question and answers it. Al-Sa'di says the question is "a question meant to magnify, to exalt and to fill with awe." In other words, it's not that Allah doesn't know; it's to make the Day great in your eyes. And *yawm al-fasl*, "the Day of Judgement," literally means the Day of separating: the day when everything is separated out, truth from falsehood, and people from one another. Al-Sa'di says: "between the creatures, one from another, and the reckoning of each of them on his own."
+The surah asks you a question and answers it. Al-Sa'di says the question is "a question meant to magnify, to exalt and to fill with awe." In other words, it's not that Allah doesn't know; it's to make the Day great in your eyes. And *yawm al-fasl*, "the Day of Judgement," literally means the Day of separating: the day when everything is separated out, truth from falsehood, and people from one another. Al-Sa'di says: "between the creatures, one and another, and the reckoning of each of them on his own."
 
 And now comes the first time:
 

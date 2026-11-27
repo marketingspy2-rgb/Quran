@@ -3,6 +3,5 @@
 - [arabic] *Al-rahiq*, "[pure] wine": Saheeh's rendering kept in tokens; al-Sa'di calls it "among the finest drinks", no further comment added.
 - [arabic] "*Thuwwiba*... from *thawab*, reward... 'a mocking metaphor'": Saheeh's "rewarded" carries Ibn 'Ashur's point.
 - [hadith] Ibn 'Abbas "they were among the worst of people in measuring, so Allah sent down 'Woe to those who give less'" (al-Nasa'i, Ibn Majah): grading needs confirming, as in the Arabic; the ayah inside it written as a token.
-- [source] the first Sources line cites Ibn Kathir for «فليتفاخر المتفاخرون» ("let those who boast boast [of this]"), which does not appear in the body; kept as in the Arabic.
 - [other] episode consistency with Episode 1: مطفف = "the man who gives short measure", كتاب = "record", حفنة = "handful", سجين = *sijjeen* (Saheeh spelling), عليين = *'illiyyun*.
 - [other] "the very worst of self-delusion" (أشد ما يكون من الاغترار) and "the most fragrant musk" (المسك الأذفر): al-Sa'di's words rendered closely.

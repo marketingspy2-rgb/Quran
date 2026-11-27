@@ -8,4 +8,3 @@
 - [term] *taqwa* glossed "righteousness, God-consciousness" (Saheeh 91:8 has "righteousness"); *fujur* "wickedness"; shirk glossed "associating partners with Allah".
 - [hadith] "O Allah, give my soul its righteousness" (Muslim 2722) and "A man rose up for her, fierce, mighty" (al-Bukhari 4942, Muslim 2855): our own translations. وليها ومولاها rendered "its Protector and its Master".
 - [other] Salih: the Arabic has عليه السلام, rendered "(peace be upon him)".
-- [source] the Sources line mentions Qudar (the man who hamstrung the camel) from al-Sa'di, but the body never names him; kept as in the Arabic.

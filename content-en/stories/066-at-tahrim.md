@@ -106,7 +106,7 @@ In real life: you teach your son to pray, and you pray in front of him before yo
 
 And in this surah in particular, this command came after the story of the Prophet's ﷺ home. So even the purest home in the world had mistakes in it, and had reproach, and had correction. So don't expect your home to be perfect. What's asked of you is to protect, to teach, and to correct. (This link between the story of the home and the command to protect your family is an editorial note that needs reviewing.)
 
-And the Fire here is described with something frightening: {{66:6|whose fuel is people and stones}}. In other words, the firewood it burns with is human beings. And over it are angels {{66:6|harsh and severe}}. Al-Sa'di says: "harsh in their manner, severe in their rebuke." And they show no mercy because of kinship or connections. {{66:6|they do not disobey Allah in what He commands them}}.
+And the Fire here is described with something frightening: {{66:6|whose fuel is people and stones}}. In other words, the firewood it burns with is human beings. And over it are angels {{66:6|harsh and severe}}. Al-Sa'di says: "harsh in their manner, fierce in their rebuke." And they show no mercy because of kinship or connections. {{66:6|they do not disobey Allah in what He commands them}}.
 
 {{66:7|O you who have disbelieved, make no excuses that Day. You will only be recompensed for what you used to do}}.
 
