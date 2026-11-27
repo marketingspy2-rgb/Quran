@@ -911,6 +911,7 @@ $('onbSkip').onclick = finishOnb;
 const SECTIONS = [
   typeof Prophets !== 'undefined' && Prophets,
   { views: ['rihla'], route: h => RIHLA.owns(h) && 'rihla', show: (v, h) => { if (v === 'rihla') RIHLA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'rihla' && RIHLA.deep(h) },
+  { views: ['teacher'], route: h => TEACHER.owns(h) && 'teacher', show: (v, h) => { if (v === 'teacher') TEACHER.show(h, { confetti, toast }); }, deep: (v, h) => v === 'teacher' && TEACHER.deep(h) },
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
@@ -919,6 +920,7 @@ const SECTIONS = [
 ].filter(Boolean);
 // The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
 const HUB = [
+  { h: 'teacher', t: 'وضع المعلم', s: 'دروس جاهزة، وعرض على الشاشة، وأسئلة، وأوراق تنطبع', art: 105 },
   { h: 'tadabbur', t: 'تدبّر يومي', s: 'آية كل يوم، سنة كاملة', art: 93 },
   { h: 'prophets', t: 'قصص الأنبياء', s: 'كل نبي، من كل السور اللي حكت قصته', art: 12 },
   { h: 'wonders', t: 'عجائب القرآن', s: 'أسرار البلاغة واختيار الكلمة', art: 55 },
@@ -929,6 +931,7 @@ const HUB = [
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 // The hub in four shelves; a section a shelf doesn't name (a new one) lands on the last shelf.
 const SEC_SHELVES = [
+  ['للمعلمين', ['teacher']],
   ['رافقك في التلاوة', ['khatma']],
   ['تدبّر وعِش مع الآية', ['tadabbur', 'asila', 'mawqif', 'lataif', 'wonders', 'khawatim']],
   ['اعرف ربك', ['asma']],

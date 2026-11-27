@@ -11,6 +11,7 @@ import { buildProphets } from './prophets.mjs';
 import { buildWords } from './words.mjs';
 import { loadLataif } from './lataif.mjs';
 import { loadExtra } from './extra.mjs';
+import { loadTeacher } from './teacher.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -123,11 +124,19 @@ function build() {
   const extraData = JSON.stringify(extra.hub);
   for (const x of extra.hub) console.log(`  ${x.id}: ${x.n} entries`);
 
-  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css');
-  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/app.js');
+  // وضع المعلم: one lesson file per surah, checked against its story; the shell gets a small index.
+  const teacher = loadTeacher(root);
+  if (teacher.problems.length) throw new Error(`content/teacher: ${teacher.problems.length} problems:\n  ${teacher.problems.join('\n  ')}`);
+  fs.mkdirSync(path.join(out, 'teacher'), { recursive: true });
+  for (const [s, L] of Object.entries(teacher.files)) { fs.writeFileSync(path.join(out, 'teacher', `${s}.json`), JSON.stringify(L)); files.push(`teacher/${s}.json`); }
+  const teacherData = JSON.stringify(teacher.index);
+  console.log(`  teacher: ${teacher.index.length} lessons`);
+
+  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css');
+  const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/app.js');
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
-  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + lataifData + extraData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + lataifData + extraData + teacherData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
   const shell = rd('src/index.html')
     .replace('/*CSS*/', () => css)
@@ -138,6 +147,7 @@ function build() {
     .replace('"__WONDERS__"', () => wonData)
     .replace('"__LATAIF__"', () => lataifData)
     .replace('"__EXTRA__"', () => extraData)
+    .replace('"__TEACHER__"', () => teacherData)
     .replace('__VERSION__', version);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
 
