@@ -14,7 +14,7 @@ And why was it named Al-A'raf (The Heights)? Al-Biqa'i says: "And the thing in i
 
 Whoever imagines himself up on that wall, seeing Paradise and seeing the Fire, will know what to do with his life.
 
-This is a long surah. It has the story of Adam (peace be upon him) from the very beginning. Then Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb (peace be upon them). And the longest story of all: Moses (Musa) (peace be upon him). It's as if it were the whole history of humankind, from day one.
+This is a long surah. It has the story of Adam (peace be upon him) from the very beginning. Then Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb (peace be upon them). And the longest story of all: Moses (Musa, peace be upon him). It's as if it were the whole history of humankind, from day one.
 
 ## Let there not be in your breast distress
 
@@ -200,7 +200,7 @@ The Arabic word here, *dallahuma*, "he made them fall," means he lowered them li
 
 {{7:22|And when they tasted of the tree, their private parts became apparent to them, and they began to fasten together over themselves from the leaves of Paradise}}.
 
-The moment they tasted it. And al-Sa'di says something deep: "So the inner nakedness of taqwa (mindfulness of Allah) in that state had an effect on the outer clothing, until it was stripped off."
+The moment they tasted it. And al-Sa'di says something deep: "So the inner nakedness, being bare of taqwa (mindfulness of Allah), in that state had an effect on the outer clothing, until it was stripped off."
 
 When something of the clothing of righteousness was uncovered in that moment through the disobedience, the clothing of the body was uncovered. And after that Adam (peace be upon him) repented, and Allah accepted his repentance. And you'll see this idea in the next episode: {{7:26|But the clothing of righteousness - that is best}}.
 

@@ -221,7 +221,7 @@ And that's why the Prophet ﷺ taught us to say when we wake up: "Praise be to A
 
 (The supplication is in Sahih al-Bukhari, and its wording should be checked. Editorial note, needs checking.)
 
-In the next episode, Abraham (Ibrahim) (peace be upon him). And the stars, and the moon, and the sun. And how he debated his people with proof, step by step.
+In the next episode, Abraham (Ibrahim, peace be upon him). And the stars, and the moon, and the sun. And how he debated his people with proof, step by step.
 
 <details>
 <summary>Sources</summary>

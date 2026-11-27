@@ -82,7 +82,7 @@ Think about it. When you ask a shaykh about a question, do you want the truth? O
 
 {{5:44|Indeed, We sent down the Torah, in which was guidance and light}}.
 
-Look how the Qur'an describes the Torah that Allah sent down to Moses (Musa) (peace be upon him): "guidance and light." This is what it was originally, before they distorted it, as we saw: {{5:13|They distort words from their [proper] usages}}.
+Look how the Qur'an describes the Torah that Allah sent down to Moses (Musa, peace be upon him): "guidance and light." This is what it was originally, before they distorted it, as we saw: {{5:13|They distort words from their [proper] usages}}.
 
 {{5:44|The prophets who submitted [to Allah] judged by it for the Jews, as did the rabbis and scholars}}. And the judging was {{5:44|by that with which they were entrusted of the Scripture of Allah}}.
 

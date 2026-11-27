@@ -12,7 +12,7 @@ Now we come to the end of the surah.
 
 {{6:154|Then We gave Moses the Scripture, making complete [Our favor] upon the one who did good and as a detailed explanation of all things and as guidance and mercy}}.
 
-Al-Sa'di draws attention to the word "then" (*thumma*) here. He says that "what is meant by it is not order in time." Because Moses (Musa) (peace be upon him) came before Muhammad ﷺ. Rather, it is an order in the speech.
+Al-Sa'di draws attention to the word "then" (*thumma*) here. He says that "what is meant by it is not order in time." Because Moses (Musa, peace be upon him) came before Muhammad ﷺ. Rather, it is an order in the speech.
 
 ## And this is a Book We have revealed, blessed
 
@@ -96,7 +96,7 @@ Then comes the declaration:
 
 {{6:161|Say, "Indeed, my Lord has guided me to a straight path - a correct religion - the way of Abraham, inclining toward truth. And he was not among those who associated others with Allah}}.
 
-Do you remember Abraham (Ibrahim) (peace be upon him)? In Episode 3 he said: {{6:79|Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allah}}. And now the Prophet ﷺ is saying the same thing: {{6:161|the way of Abraham, inclining toward truth}}.
+Do you remember Abraham (Ibrahim, peace be upon him)? In Episode 3 he said: {{6:79|Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allah}}. And now the Prophet ﷺ is saying the same thing: {{6:161|the way of Abraham, inclining toward truth}}.
 
 And then comes what may be the most beautiful ayah in the surah:
 

@@ -6,7 +6,7 @@ In Episode 6: {{3:159|So by mercy from Allah, [O Muhammad], you were lenient wit
 
 And now, the end of the surah.
 
-## Indeed, Allah is poor
+## "Indeed, Allah is poor"
 
 {{3:181|Allah has certainly heard the statement of those [Jews] who said, "Indeed, Allah is poor, while we are rich." We will record what they said and their killing of the prophets without right and will say, "Taste the punishment of the Burning Fire}}
 
@@ -233,7 +233,7 @@ In other words, Al-Baqarah said: O Lord, give us victory. And Ali 'Imran answere
 
 And the whole of Uhud was a lesson in this. When they were patient and feared Allah, they won. And when they disobeyed, they were defeated.
 
-And al-Biqa'i says that the end of Al-Baqarah "is in reality the Ayah of the Kursi (the Throne Verse)." And the beginning of Ali 'Imran: {{3:2|Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence}}. The same words as the Ayah of the Kursi.
+And al-Biqa'i says that the end of Al-Baqarah "is in reality Ayat al-Kursi (the Verse of the Throne)." And the beginning of Ali 'Imran: {{3:2|Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence}}. The same words as Ayat al-Kursi.
 
 ## The threads of Juz' 4
 

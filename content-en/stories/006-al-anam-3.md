@@ -4,7 +4,7 @@
 
 In Episode 2, we heard about a leaf that falls at the far end of the world, and Allah knows it: {{6:59|And with Him are the keys of the unseen}}. And we saw the poor people about whom Allah said to His Prophet: {{6:52|And do not send away}}.
 
-And now, argument after argument. Then a story. Abraham (Ibrahim) (peace be upon him), and the stars.
+And now, argument after argument. Then a story. Abraham (Ibrahim, peace be upon him), and the stars.
 
 ## Who rescues you
 
