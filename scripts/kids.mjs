@@ -125,7 +125,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv[2] === 'c
   for (const f of process.argv.slice(3)) {
     try {
       const k = parseKids(fs.readFileSync(f, 'utf8'), path.basename(f));
-      const lo = k.b - k.a + 1 > 3 ? 300 : 200;
+      const lo = k.b - k.a + 1 > 6 ? 300 : 230;
       console.log(`ok ${path.basename(f)}: ${k.b - k.a + 1} verse cards, ${k.blocks.filter(b => b.t === 'q').length} questions, ${k.words} words${k.words < lo || k.words > 650 ? '  (WARNING: aim for 300 to 500 words)' : ''}`);
     } catch (e) { bad++; console.log('ERROR ' + e.message); }
   }
