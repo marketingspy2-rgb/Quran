@@ -3,8 +3,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import os from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { parseStory, parsePages, renderStory, renderSources } from './story.mjs';
+import { parseStory, parsePages, parseStoryEn, renderStory, renderSources } from './story.mjs';
+import { translateSource, leftovers } from './i18n.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
 import { buildProphets } from './prophets.mjs';
@@ -14,15 +16,39 @@ import { loadExtra } from './extra.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
-const out = path.resolve(argOut > 0 ? process.argv[argOut + 1] : path.join(root, 'dist'));
-const rd = p => fs.readFileSync(path.join(root, p), 'utf8');
-const WPM = 160; // calm reading pace for this kind of text
+// --lang en builds the English edition into dist/en: same code, Arabic UI texts swapped (i18n/en), content from content-en.
+const argLang = process.argv.indexOf('--lang');
+const LANG = argLang > 0 ? process.argv[argLang + 1] : 'ar';
+const EN = LANG === 'en';
+const out = path.resolve(argOut > 0 ? process.argv[argOut + 1] : path.join(root, EN ? 'dist/en' : 'dist'));
+// src files (code): the English edition gets them with their Arabic texts swapped.
+const rd = p => { const t = fs.readFileSync(path.join(root, p), 'utf8'); return EN && p.startsWith('src/') ? translateSource(root, p.slice(4), t) : t; };
+// Content is read from croot: the repo for Arabic, a staging copy for English (see stageEn).
+let croot = root;
+const rc = p => fs.readFileSync(path.join(croot, p), 'utf8');
 
-export function loadStories() {
-  const dir = path.join(root, 'content/stories');
-  let stories = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseStory(fs.readFileSync(path.join(dir, f), 'utf8'), f));
+// The English content tree: the Arabic content (data files that are not prose: mushaf text, maps...) with every
+// translated file of content-en laid over it. Stories come only from content-en (an untranslated story is left out),
+// and the Arabic-only parts (word glossary inside Arabic verses, Arabic narration, mushaf pages) are dropped.
+function stageEn() {
+  // one staging folder per output folder, so two builds with different --out never share it
+  const stage = path.join(os.tmpdir(), 'qisas-stage-en-' + crypto.createHash('sha1').update(out).digest('hex').slice(0, 8));
+  fs.rmSync(stage, { recursive: true, force: true });
+  fs.cpSync(path.join(root, 'content'), path.join(stage, 'content'), { recursive: true });
+  const en = path.join(root, 'content-en'), c = path.join(stage, 'content');
+  for (const d of ['stories', 'narration', 'pages']) { fs.rmSync(path.join(c, d), { recursive: true, force: true }); fs.mkdirSync(path.join(c, d)); }
+  fs.writeFileSync(path.join(c, 'glossary.json'), JSON.stringify({ words: [] }));
+  if (fs.existsSync(en)) fs.cpSync(en, c, { recursive: true });
+  fs.symlinkSync(path.join(root, 'data'), path.join(stage, 'data'));
+  return stage;
+}
+const WPM = process.argv.includes('en') ? 220 : 160; // calm reading pace for this kind of text (English reads faster per word)
+
+export function loadStories(base = root, en = false) {
+  const dir = path.join(base, 'content/stories');
+  let stories = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => (en ? parseStoryEn : parseStory)(fs.readFileSync(path.join(dir, f), 'utf8'), f));
   // A surah rewritten page by page (content/pages) replaces its old episodes.
-  const pdir = path.join(root, 'content/pages');
+  const pdir = path.join(base, 'content/pages');
   const paged = fs.existsSync(pdir) ? fs.readdirSync(pdir).filter(f => f.endsWith('.md')).flatMap(f => parsePages(fs.readFileSync(path.join(pdir, f), 'utf8'), f)) : [];
   const pagedNums = new Set(paged.map(p => p.num));
   stories = stories.filter(s => !pagedNums.has(s.num)).concat(paged);
@@ -34,17 +60,20 @@ export function loadStories() {
 }
 
 function build() {
-  const stories = loadStories();
+  if (EN) croot = stageEn();
+  const stories = loadStories(croot, EN);
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
-  fs.cpSync(path.join(root, 'public'), out, { recursive: true });
+  // The English edition has no narration: its copy of public/ leaves the Arabic audio out.
+  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/]audio([\\/]|$)/.test(src)) });
+  if (EN) fs.copyFileSync(path.join(root, 'i18n/en/manifest.webmanifest'), path.join(out, 'manifest.webmanifest'));
 
-  const glossary = JSON.parse(rd('content/glossary.json')).words;
+  const glossary = JSON.parse(rc('content/glossary.json')).words;
   const glossUsed = {};
   const index = [];
   const files = [];
   for (const s of stories) {
-    const narrFile = path.join(root, 'content/narration', s.file.replace(/\.md$/, '.json'));
+    const narrFile = path.join(croot, 'content/narration', s.file.replace(/\.md$/, '.json'));
     const narration = fs.existsSync(narrFile) ? JSON.parse(fs.readFileSync(narrFile, 'utf8')) : null;
     const { html, report } = renderStory(s, narration, glossary);
     for (const id of report.glossed) (glossUsed[id] = glossUsed[id] || []).push(s.slug);
@@ -65,7 +94,7 @@ function build() {
       fs.writeFileSync(path.join(out, 'stories', `${s.slug}.audio.json`), JSON.stringify(audio));
       files.push(`stories/${s.slug}.audio.json`);
     }
-    fs.writeFileSync(path.join(out, 'stories', `${s.slug}.html`), html + '\n' + renderSources(s));
+    fs.writeFileSync(path.join(out, 'stories', `${s.slug}.html`), html + '\n' + renderSources(s, LANG));
     files.push(`stories/${s.slug}.html`);
     index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, ...(s.pg ? { pg: s.pg } : {}), juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
   }
@@ -76,8 +105,15 @@ function build() {
   const gloss = Object.fromEntries(glossary.map(g => [g.id, { w: g.word, g: g.gloss, s: g.src, q: g.quote, r: g.ref }]));
   console.log(`  glossary: ${glossary.length} words marked in ${new Set(Object.values(glossUsed).flat()).size} stories`);
 
+  // English edition: Saheeh International, one file per surah, for the ayah sheet (tap an ayah to see it whole).
+  if (EN) {
+    const sah = JSON.parse(fs.readFileSync(path.join(root, 'content-en/saheeh.json'), 'utf8'));
+    fs.mkdirSync(path.join(out, 'saheeh'), { recursive: true });
+    sah.forEach((v, i) => { if (i) { fs.writeFileSync(path.join(out, 'saheeh', `${i}.json`), JSON.stringify(v)); files.push(`saheeh/${i}.json`); } });
+  }
+
   // The word explorer (كلمات): its data files are fetched when the tab is first opened.
-  files.push(...buildWords(root, out));
+  files.push(...buildWords(croot, out));
 
   // قصص الأنبياء: its own files (prophets/, quran/) and its own script and styles.
   const surahSlug = {};
@@ -87,7 +123,7 @@ function build() {
   if (pro.stories.length) console.log(`  prophets: ${pro.stories.length} stories, ${pro.stories.reduce((n, s) => n + s.chapters.length, 0)} chapters, ${pro.stories.reduce((n, s) => n + s.words, 0)} words`);
 
   // Daily tadabbur: a small index inside the shell, one file per journey fetched when opened.
-  const tadabbur = loadTadabbur(root);
+  const tadabbur = loadTadabbur(croot);
   fs.mkdirSync(path.join(out, 'tadabbur'), { recursive: true });
   for (const [id, days] of Object.entries(tadabbur.files)) {
     fs.writeFileSync(path.join(out, 'tadabbur', `${id}.json`), JSON.stringify(days));
@@ -97,7 +133,7 @@ function build() {
   console.log(`  tadabbur: ${tadabbur.total} days in ${tadabbur.index.journeys.length} journeys`);
 
   // «عجائب القرآن»: titles and teasers go in the page, the full texts in one file fetched when the section is opened.
-  const won = buildWonders(root, stories.map(s => ({ num: s.num, slug: s.slug, text: s.pg ? s.text : rd(`content/stories/${s.file}`) })));
+  const won = buildWonders(croot, stories.map(s => ({ num: s.num, slug: s.slug, text: s.pg ? s.text : rc(`content/stories/${s.file}`) })));
   if (won.warnings.length) throw new Error(`content/wonders: ${won.warnings.length} verse spelling/tashkeel problems:\n  ${won.warnings.join('\n  ')}`);
   const wFull = {};
   for (const x of won.data.items) wFull[x.id] = { v: x.v, html: x.html, note: x.note, src: x.src, quiz: x.quiz };
@@ -108,7 +144,7 @@ function build() {
   console.log(`  wonders: ${won.data.items.length} entries in ${won.data.cats.length} categories`);
 
   // لطائف القرآن: a small summary inside the shell; the index and one file per surah are fetched when the section opens.
-  const lataif = loadLataif(root);
+  const lataif = loadLataif(croot);
   fs.mkdirSync(path.join(out, 'lataif/s'), { recursive: true });
   fs.writeFileSync(path.join(out, 'lataif/index.json'), JSON.stringify(lataif.index));
   files.push('lataif/index.json');
@@ -117,28 +153,49 @@ function build() {
   console.log(`  lataif: ${lataif.data.total} notes on ${lataif.data.pages} mushaf pages`);
 
   // The second wave of sections: one data file each, fetched when the section opens; the hub list goes in the shell.
-  const extra = loadExtra(root);
+  const extra = loadExtra(croot);
   fs.mkdirSync(path.join(out, 'extra'), { recursive: true });
   for (const [id, d] of Object.entries(extra.files)) { fs.writeFileSync(path.join(out, 'extra', `${id}.json`), JSON.stringify(d)); files.push(`extra/${id}.json`); }
   const extraData = JSON.stringify(extra.hub);
   for (const x of extra.hub) console.log(`  ${x.id}: ${x.n} entries`);
 
-  const css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css');
   const js = rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/app.js');
+  if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
+  // English edition: display texts that come from the build scripts themselves (section names, book names...) are
+  // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.
+  let tadabburDataX = tadabburData, wonDataX = wonData, lataifDataX = lataifData, extraDataX = extraData;
+  if (EN) {
+    const dict = Object.assign({}, ...fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^data.*\.json$/.test(f)).sort().map(f => JSON.parse(fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8'))));
+    const tr = v => typeof v === 'string' ? (Object.hasOwn(dict, v) ? dict[v] : v) : Array.isArray(v) ? v.map(tr) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tr(x)])) : v;
+    const trJSON = t => JSON.stringify(tr(JSON.parse(t)));
+    for (const f of files) if (f.endsWith('.json') && !/^(words|quran|saheeh)\//.test(f)) { const p = path.join(out, f); fs.writeFileSync(p, trJSON(fs.readFileSync(p, 'utf8'))); }
+    tadabburDataX = trJSON(tadabburData); wonDataX = trJSON(wonData); lataifDataX = trJSON(lataifData); extraDataX = trJSON(extraData);
+  }
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
-  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburData + wonData + lataifData + extraData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
-  const shell = rd('src/index.html')
+  let shell = rd('src/index.html')
     .replace('/*CSS*/', () => css)
     .replace('/*JS*/', () => js)
     .replace('"__DATA__"', () => data)
     .replace('"__GLOSS__"', () => glossData)
-    .replace('"__TADABBUR__"', () => tadabburData)
-    .replace('"__WONDERS__"', () => wonData)
-    .replace('"__LATAIF__"', () => lataifData)
-    .replace('"__EXTRA__"', () => extraData)
+    .replace('"__TADABBUR__"', () => tadabburDataX)
+    .replace('"__WONDERS__"', () => wonDataX)
+    .replace('"__LATAIF__"', () => lataifDataX)
+    .replace('"__EXTRA__"', () => extraDataX)
     .replace('__VERSION__', version);
+  if (EN) {
+    // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).
+    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'sw.js']
+      .flatMap(f => leftovers(root, f, rd('src/' + f)));
+    if (left.length) {
+      fs.writeFileSync(path.join(croot, 'ui-arabic-left.txt'), left.map(l => l.join(':')).join('\n'));
+      const msg = `English UI: ${left.length} code lines still hold Arabic (list in ${path.join(croot, 'ui-arabic-left.txt')})`;
+      if (process.argv.includes('--strict')) throw new Error(msg); else console.warn('  WARNING ' + msg);
+    }
+  }
   fs.writeFileSync(path.join(out, 'index.html'), shell);
 
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.

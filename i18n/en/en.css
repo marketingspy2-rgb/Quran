@@ -1,0 +1,12 @@
+/* English edition only (appended after the shared styles). */
+:root{--body-font-feature:normal}
+html[dir=ltr] body{letter-spacing:0}
+/* arrows drawn for right-to-left point the other way here */
+html[dir=ltr] .chev, html[dir=ltr] #backBtn svg, html[dir=ltr] .x-next svg{transform:scaleX(-1)}
+/* no word glossary inside English ayahs */
+.set-row:has(#glossSw){display:none}
+/* an ayah in the text: its colour, and a tap opens the Arabic with the whole meaning */
+#rBody .v[data-r]{cursor:pointer}
+#rBody .v[data-r]::before{content:"\201C"}
+#rBody .v[data-r]::after{content:"\201D"}
+.g-word.ayah-ar{font-size:24px;line-height:2;font-weight:500;text-align:right}

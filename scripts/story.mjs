@@ -74,6 +74,37 @@ export function parseStory(md, file) {
   return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words };
 }
 
+// English edition (content-en/stories, same file names): "# Ad-Duha" or "# Al-Baqarah: Episode 3: tagline".
+// Ayahs are written as {{93:3|exact Saheeh International words}} (checked by the translation tools).
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+export const SURAH_EN = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '../content-en/surahs.json'), 'utf8'));
+export function parseStoryEn(md, file) {
+  const m = file.match(/^(\d{3})-([a-z-]+?)(?:-(\d{1,2}))?\.md$/);
+  if (!m) throw new Error(`${file}: name must look like 093-ad-duha.md or 002-al-baqarah-12.md`);
+  const num = +m[1], ep = m[3] ? +m[3] : 0;
+  if (!SURAH_EN[num]) throw new Error(`${file}: no surah ${num}`);
+  const slug = file.replace(/\.md$/, '').replace(/^\d{3}-/, '');
+  const name = SURAH_EN[num][0];
+  const det = md.indexOf('<details>');
+  const body = det < 0 ? md : md.slice(0, det), tail = det < 0 ? '' : md.slice(det);
+  const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
+  const h = blocks.shift();
+  if (!h || !h.startsWith('# ')) throw new Error(`${file}: missing "# title"`);
+  const heading = h.slice(2).trim();
+  const said = heading.match(/Episode (\d+)/);
+  if (ep && (!said || +said[1] !== ep)) throw new Error(`${file}: title must say "Episode ${ep}"`);
+  if (!ep && said) throw new Error(`${file}: title names an episode but the file has no episode number`);
+  const title = ep ? `${name}: Episode ${ep}` : name;
+  let sub = heading.replace(/^[^:]*:?/, '').replace(/^\s*Episode \d+\s*:?/, '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  if (!sub && blocks[0] && !/^[#\-(*]|\*\*|\{\{/.test(blocks[0]) && !blocks[0].includes('\n') && blocks[0].length <= 160) sub = blocks.shift();
+  const range = heading.match(/\(Ayahs? (\d+) to (\d+)\)/i);
+  if (!sub && range) sub = `Ayahs ${range[1]} to ${range[2]}`;
+  const { paras, sources, words } = parseBlocks(blocks, tail, file);
+  return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words, en: true };
+}
+
 // Paragraphs, lists, notes and the sources list of one story (or one mushaf page).
 function parseBlocks(blocks, tail, file) {
   const paras = blocks.map((b, i) => {
@@ -129,16 +160,20 @@ export function parsePages(md, file) {
 }
 
 // Split one paragraph into text / verse (** with tashkeel) / bold (** without) / quote (*) segments.
+// English: {{ref|text}} is a verse, *italic* a transliterated word, **bold** emphasis.
 function inline(p, file) {
   const out = [];
-  const re = /\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*/g;
+  const re = /\{\{([0-9:,\-]+)\|([^{}]+)\}\}|\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*/g;
   let last = 0, x;
   while ((x = re.exec(p))) {
     if (x.index > last) out.push({ t: 'text', s: p.slice(last, x.index) });
-    if (x[1] != null) {
+    if (x[1] != null) out.push({ t: 'verse', s: x[2].trim(), r: x[1] });
+    else if (x[3] != null && !HARAKAT.test(x[3])) out.push({ t: 'bold', s: x[3].trim() });
+    else if (x[4] != null && /[A-Za-z]/.test(x[4])) out.push({ t: 'em', s: x[4].trim() });
+    else if ((x[1] = x[3]) != null) {
       // A lone " * " inside a verse run separates two verses; show it the way the other stories do.
       out.push(HARAKAT.test(x[1]) ? { t: 'verse', s: x[1].trim().replace(/\s+\*\s+/g, '، ') } : { t: 'bold', s: x[1].trim() });
-    } else out.push({ t: 'quote', s: x[2].trim() });
+    } else out.push({ t: 'quote', s: x[4].trim() });
     last = re.lastIndex;
   }
   if (last < p.length) out.push({ t: 'text', s: p.slice(last) });
@@ -210,6 +245,8 @@ export function renderStory(story, narration, glossary) {
   }
   const segHTML = segs => segs.map(s => {
     if (s.t === 'bold') return `<strong>${esc(s.s)}</strong>`;
+    if (s.t === 'em') return `<em>${esc(s.s)}</em>`;
+    if (s.r) return `<span class="v" data-r="${s.r}" role="button" tabindex="0">${esc(s.s)}</span>`;
     if (s.t !== 'text') {
       const cls = s.t === 'verse' ? 'v' : 'v q';
       const k = vmap ? vmap(s.s) : -1;
@@ -230,12 +267,15 @@ export function renderStory(story, narration, glossary) {
   });
   // The closing reflective question (last paragraph ending in "؟") reads as the story's last beat.
   for (let i = html.length - 1; i >= Math.max(0, html.length - 3); i--) {
-    if (/؟\s*<\/p>$|؟<\/span><\/p>$/.test(html[i])) { html[i] = html[i].replace(/^<p>/, '<p class="end">'); break; }
+    if (/[؟?]\s*<\/p>$|[؟?]<\/span><\/p>$/.test(html[i])) { html[i] = html[i].replace(/^<p>/, '<p class="end">'); break; }
   }
   return { html: html.join('\n'), report };
 }
 
-export function renderSources(story) {
+export function renderSources(story, lang = 'ar') {
   if (!story.sources.length) return '';
-  return `<details class="sources"><summary>المصادر</summary><ul>${story.sources.map(s => `<li>${esc(s)}</li>`).join('')}</ul></details>`;
+  const md = s => esc(s).replace(/\{\{[0-9:,\-]+\|([^{}]+)\}\}/g, '“$1”').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  // The English edition says once, under every story, where the ayahs' English comes from.
+  const extra = lang === 'en' ? ['English meanings of the ayahs: Saheeh International. Every other quotation (scholars, hadith) is our own translation of the Arabic.'] : [];
+  return `<details class="sources"><summary>${lang === 'en' ? 'Sources' : 'المصادر'}</summary><ul>${story.sources.concat(extra).map(s => `<li>${lang === 'en' ? md(s) : esc(s)}</li>`).join('')}</ul></details>`;
 }

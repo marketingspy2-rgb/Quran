@@ -74,6 +74,10 @@ svg{display:block}
 .top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:20px}
 .hello{margin:0 0 2px;color:var(--soft);font-size:15px}
 .h-title{font-family:var(--display);font-weight:700;font-size:32px;margin:0;line-height:1.25}
+.top-acts{display:flex;align-items:center;gap:8px}
+.lang-sw{display:inline-flex;align-items:center;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-weight:600;font-size:14px;color:var(--text);text-decoration:none;white-space:nowrap}
+.set-row .lang-sw{box-shadow:none;background:var(--surface2)}
+.onb-lang{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);inset-inline-end:20px;z-index:3;box-shadow:none;background:rgba(255,255,255,.12);color:#F4F4F6;height:34px}
 .streak{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-family:var(--display);font-weight:700;font-size:15px}
 .streak svg{width:18px;height:18px;fill:var(--brand)}
 .streak.off svg{fill:var(--faint)}
