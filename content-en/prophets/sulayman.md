@@ -258,7 +258,7 @@ The letter arrived. And the Qur'an doesn't stop at how it arrived or where it fe
 
 The first thing she said about the letter, before reading them what was in it: [[27:29|a noble letter]]. And al-Sa'di explains "noble": "Of great standing, from the greatest of the kings of the earth." A letter that threatens her kingdom, and she begins by describing it as noble. She didn't curse it, and she didn't belittle it. From the first sentence you know this woman rules with her mind, not her nerves.
 
-Then she read it out. And the whole letter is this: that it is from Solomon, that it is in the name of Allah, the Entirely Merciful, the Especially Merciful, and [[27:31|Be not haughty with me but come to me in submission]].
+Then she read it out. And the whole letter is this: {{27:30|Indeed, it is from Solomon, and indeed, it reads: 'In the name of Allah, the Entirely Merciful, the Especially Merciful}}', and [[27:31|Be not haughty with me but come to me in submission]].
 
 That's it. No titles, no introductions, no long explanation. Al-Sa'di says: "This is the utmost brevity together with complete clarity." He said who he is, in whose name he's speaking, and what he wants. And the request itself has two halves: don't be arrogant toward me, and come in submission, as Muslims. He didn't ask for land or money or tribute. The hoopoe had told him they prostrated to the sun, so the letter was about exactly that.
 
@@ -588,9 +588,9 @@ And then the request that stops anyone in their tracks: [[38:35|and grant me a k
 
 Wait a moment. A prophet asking for a kingdom? And asking that it not be for anyone else?
 
-Ibn 'Ashur stops at both questions. As for asking for a kingdom after asking forgiveness, he says that after what happened, he feared two things: the reckoning of the Hereafter, and that the blessing would be withdrawn from him in this world. So he asked for forgiveness for the first, and asked for the kingdom to remain for the second. And as for "will not belong to anyone after me," he gives more than one meaning for it, all of them far from envy. Among them is that he feared a kingdom this size reaching the hands of someone who didn't have what Solomon had, and his words are: "that such a kingdom would be taken over by one who does not have the prophethood, wisdom and protection from sin needed to bear it." A kingdom with wind and jinn in it: if it fell into the hands of someone who wasn't a prophet, what would he do with it?
+Ibn 'Ashur stops at both questions. As for asking for a kingdom after asking forgiveness, he says that after what happened, he feared two things: the reckoning of the Hereafter, and that the blessing would be withdrawn from him in this world. So he asked for forgiveness for the first, and asked for the kingdom to remain for the second. And as for {{38:35|will not belong to anyone after me}}, he gives more than one meaning for it, all of them far from envy. Among them is that he feared a kingdom this size reaching the hands of someone who didn't have what Solomon had, and his words are: "that such a kingdom would be taken over by one who does not have the prophethood, wisdom and protection from sin needed to bear it." A kingdom with wind and jinn in it: if it fell into the hands of someone who wasn't a prophet, what would he do with it?
 
-And look at the manners of the prayer itself. He didn't say don't give it to anyone. He said "such as will not belong to anyone," as if the kingdom itself wouldn't suit anyone else. And he closed with [[38:35|Indeed, You are the Bestower]]. He called it a gift before he received it. The same Solomon who in An-Naml said {{27:40|This is from the favor of my Lord}}.
+And look at the manners of the prayer itself. He didn't say don't give it to anyone. He said {{38:35|such as will not belong to anyone}}, as if the kingdom itself wouldn't suit anyone else. And he closed with [[38:35|Indeed, You are the Bestower]]. He called it a gift before he received it. The same Solomon who in An-Naml said {{27:40|This is from the favor of my Lord}}.
 
 And Ibn 'Ashur points out something lovely: this prayer was between him and his Lord; no one heard it. And the Qur'an told it to us. He says: "Allah has related the prayer of Solomon, though it was a secret between him and his Lord, as an indication that He inspired him with it."
 
@@ -648,7 +648,7 @@ And this is the end of the ayah, and the reason the whole scene was told:
 
 [[34:14|it became clear to the jinn that if they had known the unseen, they would not have remained in humiliating punishment]]
 
-The humiliating punishment here is the heavy work they were doing. And al-Sa'di says: "It is the work that was hard on them." And he explains the argument: if they had known the unseen, they would have known of Solomon's death, which is the very thing they were most eager to know, so they could rest. Freedom was in front of them, a glance away, and they were lifting and carrying without knowing.
+The humiliating punishment here is the heavy work they were doing. And al-Sa'di says: "It is the work that was hard on them." And he explains the argument: {{34:14|if they had known the unseen}}, they would have known of Solomon's death, which is the very thing they were most eager to know, so they could rest. Freedom was in front of them, a glance away, and they were lifting and carrying without knowing.
 
 And why does this matter? Al-Sa'di says the devils "had deceived humans, and told them that they knew the unseen." In other words, they had made a reputation for themselves, and people believed it. Then Solomon's death came and exposed them in front of everyone.
 
@@ -694,7 +694,7 @@ A few words to clear him. The ayah didn't say Solomon did not practice magic. It
 
 And Ibn 'Ashur notices the sentence's position. The ayah was talking about the Jews and the devils, and suddenly it paused and brought Solomon's innocence into the text, and then carried on. And he says the ayah put first the denial of disbelief from Solomon "because it is the most important, hastening to establish his purity and his protection from sin." In other words, it didn't wait until the speech was over. His name had been mentioned next to magic, so he had to be cleared before anything else.
 
-And then it put the accusation where it belonged: [[2:102|but the devils disbelieved]], and they are the ones [[2:102|teaching people magic]]. The devils who were workers for him, bound together in shackles, couldn't do anything against him while he was alive. When he died, they lied about him.
+And then it put the accusation where it belonged: [[2:102|but the devils disbelieved]], and they are the ones [[2:102|teaching people magic]]. The devils who were workers for him, {{38:38|bound together in shackles}}, couldn't do anything against him while he was alive. When he died, they lied about him.
 
 And the ayah goes on after that about magic itself, and about two angels in Babylon called Harut and Marut, and what they used to say to whoever came to them. That's a story of its own, and it has its place in this section. What concerns us here is Solomon's share in it: that his name is clean.
 

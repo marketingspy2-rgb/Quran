@@ -339,7 +339,7 @@ And pay attention: even if they were seven, look at what the ayah commanded afte
 
 Why all this over a number? Al-Sa'di says it plainly: this is a disagreement with no benefit beneath it; knowing their number brings no religious or worldly benefit. And he says about too much discussion of such things that it is "a waste of time, and an effect on the affection between hearts, with no benefit." And Ibn 'Ashur sees it as deliberate training: that Allah left the number vague to people at large for a wisdom, which is "that the Ummah should grow used to leaving aside being occupied with what has no benefit for the religion or for people."
 
-Three or five or seven: what's going to change in your prayer? What is useful to you was told to you from the first line: youths who believed in their Lord. And to this day people still argue about things of this kind, and quarrel over them, and leave aside what would benefit them.
+Three or five or seven: what's going to change in your prayer? What is useful to you was told to you from the first line: {{18:13|youths who believed in their Lord}}. And to this day people still argue about things of this kind, and quarrel over them, and leave aside what would benefit them.
 
 And after this ayah comes the ayah about Allah's will that we began with. And after it the Qur'an goes back to the story to say the last thing in it. The only number it gave you.
 

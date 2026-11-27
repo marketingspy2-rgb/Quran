@@ -124,7 +124,7 @@ And this is a lesson for you before it is for Qarun. The religion doesn't want y
 
 **The fourth:** [[28:77|And do good as Allah has done good to you]].
 
-Do good to whom? They didn't say. And Ibn 'Ashur says they left it out so that it would be general: himself, his people, and every creature he can do good to. And look at the argument in the sentence: as Allah has done good to you. You were nothing and your Lord gave to you, so treat people the way your Lord treated you. Ibn 'Ashur says that the meaning of the comparison here is that thanks for every blessing are of its own kind. Your blessing is money, so thanking for it is money going out from you.
+Do good to whom? They didn't say. And Ibn 'Ashur says they left it out so that it would be general: himself, his people, and every creature he can do good to. And look at the argument in the sentence: {{28:77|as Allah has done good to you}}. You were nothing and your Lord gave to you, so treat people the way your Lord treated you. Ibn 'Ashur says that the meaning of the comparison here is that thanks for every blessing are of its own kind. Your blessing is money, so thanking for it is money going out from you.
 
 **The fifth:** [[28:77|And desire not corruption in the land. Indeed, Allah does not like corrupters]].
 
