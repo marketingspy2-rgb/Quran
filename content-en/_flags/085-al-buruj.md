@@ -1,0 +1,9 @@
+- [attribute] "*Al-Wadud*, 'the Affectionate,' means the One who loves" and al-Sa'di's "He forgives them their sins, and loves them": Saheeh renders الودود as "the Affectionate"; the Arabic explains it as "the One who loves", so I kept Saheeh in the token and glossed *al-Wadud* as "the Loving" inside al-Sa'di's quote. Reviewer may want to check this pairing.
+- [attribute] "the vengeance of your Lord" (البطش, explained "seizing with force"), "Honorable Owner of the Throne", "Effecter of what He intends", "Allah encompasses them from behind", and al-Sa'di's "Allah's will has nothing that helps it and nothing that blocks it": all rendered literally.
+- [arabic] "*qutila*, literally 'were killed,' which Saheeh International renders 'cursed were'": al-Sa'di's point (a prayer for destruction) and the Arabic's "يعني لُعنوا" fit Saheeh; literal meaning added for clarity.
+- [arabic] "the great attainment" (*al-fawz al-kabir*, "the great win"): the story's "the one who won" depends on فوز; literal gloss added.
+- [arabic] "notice this word, 'witness'": شاهد/شهود/شهيد; Saheeh's "witness / witnesses / Witness" keeps the echo.
+- [hadith] the story of the boy and the king (Muslim 3005, wording from Ahmad via Ibn Kathir): retold as in the Arabic; the quoted lines ("O Allah, deal with them for me however You will", "In the name of Allah, the Lord of the boy", "Be patient, mother, for you are on the truth") are our translations.
+- [hadith] al-Mizzi "it may be from the words of Suhayb al-Rumi": kept; the body says the story is "in the words of the Prophet ﷺ" in Muslim, while this line raises doubt for al-Tirmidhi's version. Translated both faithfully.
+- [aqidah] al-Hasan al-Basri "they killed His allies (أولياءه)... and He calls them to repentance": أولياء rendered "allies"; later الولي (al-Biqa'i) rendered "the friend of Allah".
+- [term] "a monk, a man devoted to worshipping Allah" (راهب): the Arabic's own gloss kept.

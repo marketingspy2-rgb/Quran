@@ -1,0 +1,11 @@
+- [other] paragraph on «أدبر» for the night and for al-Walid: the Arabic itself marks this as the writer's own reflection, not from tafsir; kept with its note. Saheeh uses "departs" (74:33) and "turned back" (74:23), so I named the shared Arabic word *adbara* to keep the link.
+- [arabic] 74:38 «رهينة»: Saheeh "will be retained"; the story's whole pledge (rahn) image depends on the Arabic, so I explained *rahinah* from *rahn*, "a pledge", and noted Saheeh's wording.
+- [arabic] 74:42 «ما سلككم»: Saheeh "What put you into"; the thread-through-a-needle explanation of *salakakum* kept (marked editorial in the sources).
+- [arabic] 74:45 «نخوض»: Saheeh "enter into vain discourse"; the wading-through-mud image needs the literal "wade", so I gave *nakhud* = "to wade" and noted Saheeh's wording.
+- [arabic] 74:51 «قسورة»: Saheeh "a lion", while Ibn Kathir says the majority view is "the archer"; both kept, Saheeh's choice noted.
+- [attribute] 74:56 «أهل التقوى وأهل المغفرة»: Saheeh "worthy of fear and adequate for [granting] forgiveness"; I explained *ahl al-maghfirah* as literally "worthy of forgiveness" (worthy to forgive). Reviewer may want to check the wording "Allah is worthy to forgive".
+- [aqidah] paragraph on 74:56 (human will within Allah's will): al-Sa'di's «أثبت تعالى للعباد مشيئة حقيقة وفعلا، وجعل ذلك تابعا لمشيئته» rendered "established for His servants a real will and real action, and made that follow His own will".
+- [hadith] «قال ربكم: أنا أهل أن أتقى...»: translated "Your Lord has said: I am worthy to be feared, so let no god be set up alongside Me; and whoever fears setting up a god alongside Me, I am worthy to forgive him." Grading note kept in full; "hasan gharib" glossed as "good, but coming through a single line of narration" (gharib is not in the brief's glossary).
+- [term] «فطرتك» in the paragraph on 74:54-55: rendered "your *fitrah*, the nature you were created with".
+- [term] «الشفاعة»: rendered "intercession", as Saheeh.
+- [other] the closing paragraph on Al-Muzzammil: «قم الليل» (no tashkeel) rendered as the token 73:2 "Arise [to pray] the night".

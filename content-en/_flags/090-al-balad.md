@@ -1,0 +1,10 @@
+- [arabic] "The first word in Arabic is *la*": Saheeh renders لا أقسم as "I swear", which already follows Ibn 'Uthaymeen's reading; I added the literal "No, I swear" so the point about *la* makes sense.
+- [arabic] "*ahlaktu*": Saheeh renders أهلكت as "I have spent", which hides al-Sa'di's point; kept the token and explained "literally means 'I have destroyed' or 'I have wasted'; Saheeh International renders it as 'I have spent'", contrasted with *anfaqtu*.
+- [arabic] "three means of emphasis" (القسم واللام وقد): explained as "the *la-* (indeed), and *qad* (certainly)"; the oath itself is in 90:1.
+- [arabic] "*fakku raqabah*, literally 'freeing a neck'": Saheeh has "the freeing of a slave"; literal gloss added since Ibn 'Uthaymeen's second meaning (freeing a captive) depends on it.
+- [ruling] "fighting in it is not allowed... lawful for His Prophet for a single hour": the sanctity of Makkah; translated as given. Saheeh 90:2 "free of restriction"; al-Muyassar's حلال rendered "made lawful".
+- [ruling] "an orphan is one whose father died before he reached puberty... no longer an orphan": definition from Ibn 'Uthaymeen, translated as given.
+- [attribute] "al-Suddi... Allah, the Mighty and Majestic" and the aim "power is denied to man, and established for his Creator": translated literally. عز وجل rendered "the Mighty and Majestic".
+- [hadith] "Permission was given to me for it only for an hour of a day" (al-Bukhari 1832, 4295; Muslim 1354): our own translation.
+- [other] "helping a slave pay what he owes so that he can go free": al-Sa'di's الإعانة على الكتابة (the freedom contract) rendered in plain words without the term *mukatabah*.
+- [other] Ibn Mas'ud: the Arabic has no رضي الله عنه, none added.

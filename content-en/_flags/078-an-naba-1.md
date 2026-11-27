@@ -1,0 +1,6 @@
+- [arabic] paragraph 15 (*'amma* from *'an ma*, "a letter has been dropped"): the point depends on Arabic spelling; explained in prose. (Strictly the *nun* is assimilated and the *alif* of *ma* dropped; I kept the Arabic's "a letter".)
+- [arabic] paragraph 13 (براعة الاستهلال): rendered "an artful opening (*bara'at al-istihlal*)", and in Episode 2 براعة مقطع as "an artful close".
+- [arabic] paragraph 69 (*al-fasl*): Saheeh renders "Judgement"; added "literally means separating and settling" so the Arabic's «يتفصل فيه كل شي» makes sense.
+- [aqidah] paragraphs 41 to 43 (sleep as a rehearsal of death and resurrection): Ibn 'Ashur's words and the reflection translated literally.
+- [hadith] paragraph 43 (du'a on waking, al-Bukhari 6312, in meaning): our translation; *nushur* kept and glossed as "the resurrection".
+- [other] paragraph 17 (two views on "the great news": the resurrection, Qatadah and Ibn Zayd; the Qur'an, Mujahid): both kept, with Ibn Kathir's preference.

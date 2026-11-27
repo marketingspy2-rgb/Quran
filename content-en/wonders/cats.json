@@ -1,0 +1,11 @@
+[
+  {"id": "furuq", "name": "Two words you'd think are one", "short": "Word differences", "d": "Matar and ghayth (rain), sanah and 'am (year), zawj and imra'ah (wife). Words we take to mean the same thing, and the Qur'an tells them apart with precision.", "c": ["#0E3B43", "#2A9D8F", "#E9F5DB"], "m": "split"},
+  {"id": "kalima", "name": "A word in its place", "short": "Word choice", "d": "A single word: swap it for its sister and the meaning falls apart or the picture is lost.", "c": ["#3B1F2B", "#C2477F", "#FFD1A1"], "m": "one"},
+  {"id": "nazm", "name": "The order of the words", "short": "Word order and omission", "d": "Why did this word come first and that one later? And why was a letter dropped here and kept there?", "c": ["#1D2D44", "#4B6CB7", "#F6C177"], "m": "bars"},
+  {"id": "tashabuh", "name": "Two look-alike ayahs", "short": "Similar verses", "d": "Two ayahs so alike they trip up even people who know the Qur'an by heart, with one small difference that has a reason behind it.", "c": ["#2D0F3A", "#7B4FC9", "#E0AAFF"], "m": "rings"},
+  {"id": "khatm", "name": "How an ayah ends", "short": "Verse endings", "d": "Why does one ayah end with “Forgiving and Merciful” and its sister with “Exalted in Might and Wise”? The ending always fits the ayah.", "c": ["#36231A", "#B5835A", "#F0D9B5"], "m": "rise"},
+  {"id": "taswir", "name": "A picture in words", "short": "Similes and imagery", "d": "Comparisons and parables that paint the meaning before your eyes, as if you could see it.", "c": ["#6E1A1A", "#F25C05", "#FFD166"], "m": "sun"},
+  {"id": "sawt", "name": "The sound of the meaning", "short": "Sound and rhythm", "d": "Words whose meaning you hear in their sound before you even understand them.", "c": ["#140E27", "#E2563C", "#F7B32B"], "m": "waves"},
+  {"id": "nubuwat", "name": "Said before it happened", "short": "Promises that came true", "d": "Things the Qur'an said about events that hadn't happened yet, and then they happened just as it said.", "c": ["#0A1128", "#3F5AA6", "#FFE66D"], "m": "stars"},
+  {"id": "bina", "name": "How a surah is built", "short": "Structure and refrains", "d": "How a surah begins and how it ends, why a refrain keeps coming back, and how the surahs hold on to each other.", "c": ["#0B3C49", "#2EC4B6", "#CBF3F0"], "m": "orbit"}
+]

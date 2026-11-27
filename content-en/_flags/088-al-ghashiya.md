@@ -1,0 +1,9 @@
+- [aqidah] "Do not think that the *dari'* in the Fire of Hell is like the *dari'* in this world" (Ibn 'Uthaymeen): translated literally. "its name is 'al-shibriq'" (اسمه عندهم) rendered "in his region".
+- [aqidah] "its being spread flat 'does not contradict its being a round sphere'" (al-Sa'di on سطحت): translated literally; added the gloss "*sutihat*, literally 'made flat'" because Saheeh has "spread out".
+- [aqidah] "As for guidance, in whose hand is it? In the hand of Allah" (Ibn 'Uthaymeen): translated literally.
+- [aqidah] al-Sa'di's second possibility ("people of acts of worship and work" without faith, deeds become "scattered dust"): هباء منثورا is a two-word echo of 25:23, rendered in prose without a token.
+- [hadith] 'Umar and the monk (Ibn Kathir, chain from Abu 'Imran al-Jawni, "needs confirming"): our translation; 'Umar's quote of 88:3-4 written as a token. The Arabic has no رضي الله عنه, none added.
+- [hadith] al-Nu'man ibn Bashir, recitation at the two Eids and Friday (Muslim 878): paraphrased as in the Arabic, with the two surah openings as tokens.
+- [term] "in the Sunnah (the Prophet's sayings and practice)": Ibn 'Ashur's "في السنة" (named so in the hadith reports); glossed briefly.
+- [term] "Shurayh the judge" (شريح القاضي): kept, unglossed beyond "the judge".
+- [arabic] *khashi'ah*, *nasibah*, *aniyah*, *dari'*, *laghiyah*, *surur*, *namariq*, *zarabi*, *musaytir*, *iyab* transliterated beside Saheeh's renderings where the Arabic explains the word.

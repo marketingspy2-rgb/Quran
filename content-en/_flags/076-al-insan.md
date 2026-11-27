@@ -1,0 +1,12 @@
+- [hadith] paragraph 9 (Friday Fajr recitation, Muslim via Ibn Kathir, number needs confirming): the surah names inside the hadith rendered "*Alif Lam Mim Tanzil* (Surah As-Sajdah)" and a Saheeh token of the opening of 76:1.
+- [other] paragraph 11 (Makkan per Ibn Kathir and al-Sa'di; Madinan "attributed by al-Qurtubi to the majority"): translated as given; note the sources line only says "Makkan".
+- [ruling] paragraph 53 (vows: "the Prophet ﷺ forbade rushing to make vows, but whoever vows an act of obedience must fulfill it"): translated as given; example "I owe it to Allah to fast three days" for «لله علي».
+- [aqidah] paragraph 45 (al-Sa'di: the names of things in Paradise resemble this world's but the defects are absent; Paradise drink has no drunkenness): translated literally. Saheeh's tokens say "a cup [of wine]".
+- [aqidah] paragraph 93 (al-Sa'di: "winning the pleasure of the Merciful Lord, hearing Him speak, and the delight of being near Him"): Allah's speech and nearness rendered literally.
+- [aqidah] paragraphs 105 and 123 (His decree of fate / decree of religion, حكمه القدري / الديني; "Allah's will always comes to pass"): translated literally.
+- [hadith] paragraph 33 ("Every person goes out in the morning and sells himself", Muslim) and paragraph 61 (Ibn 'Umar and the grapes, al-Bayhaqi, grading needs confirming; "The best charity...", in the Sahih): our translations. شحيح rendered "tight-fisted".
+- [arabic] paragraph 55 (*mustatir* from *tara*, "to fly"): Saheeh's "widespread" loses the image; explained in prose.
+- [arabic] paragraph 97 (*mashkur* / *shakir*, same root): Saheeh renders "appreciated" and "grateful"; added "literally means 'thanked', from the same root" so the editorial link works.
+- [aqidah] paragraph 63 (captives were idol-worshippers, yet fed): Ibn 'Abbas via Ibn Kathir, translated as given.
+- [other] paragraph 85 ("if you live in the Gulf, you know how much that is worth"): kept, as the Arabic addresses a Gulf reader. Reviewer may want to generalize for English readers.
+- [source] last sources line (the report about 'Ali and Fatimah not mentioned because its authenticity is questioned): translated faithfully; رضي الله عنهما kept.

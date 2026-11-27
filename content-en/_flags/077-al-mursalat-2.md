@@ -1,0 +1,9 @@
+- [other] the ten "Woe, that Day, to the deniers": the prep file marks every one as 77:15 (or 19, 24, 28); in this episode I used the actual ayah numbers by position (77:34, 37, 40, 45, 47, 49), and 77:15 only in the recap at the start. The Saheeh text is identical.
+- [aqidah] paragraphs 15 to 23 (the shade of smoke with three branches, sparks like fortresses, the Fire being dark/black): translated literally from al-Muyassar, al-Sa'di and Ibn Kathir.
+- [aqidah] paragraph 53 (al-Sa'di: springs "of Salsabil and *rahiq*"): added a short gloss "Salsabil being a spring of Paradise and *rahiq* its pure drink".
+- [term] paragraph 55 (*al-muttaqin*, "the righteous", defined by al-Sa'di through التصديق): rendered "truthfulness, by affirming the truth" so the contrast with "deniers" survives.
+- [ruling] paragraph 77 (prayer "the noblest of acts of worship"; refusing to bow as the greatest crime): translated as given.
+- [term] paragraph 85 (*tawfiq*): rendered "Allah's help (*tawfiq*)".
+- [arabic] paragraph 89 (77:50 "after it"): Saheeh renders بعده as "after the Qur'an"; the prose "if they don't believe in this Qur'an" agrees, no issue.
+- [hadith] paragraph 95 (Umm al-Fadl, the two Sahihs, number needs confirming): our translation. The Arabic has no رضي الله عنها for her, none added.
+- [other] paragraphs 81 and 97: the Arabic's editorial notes in brackets kept inside the paragraphs, translated.

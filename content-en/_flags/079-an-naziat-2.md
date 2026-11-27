@@ -1,0 +1,8 @@
+- [arabic] paragraphs 17 and 73 (*duhaha* in 79:29 and 79:46): Saheeh renders the same word "its brightness" and "a morning thereof", so I added one sentence naming the shared Arabic word to keep the link.
+- [arabic] paragraph 29 (the word سعى followed across 'Abasa and An-Nazi'at): carries well, Saheeh has "striving" / "strove" in all three places.
+- [aqidah] paragraph 49 (Ibn 'Uthaymeen's three selves, *mutma'innah*, *ammarah*, *lawwamah*): rendered "at rest", "commands evil", "blames", transliterations kept.
+- [aqidah] paragraph 57 ("the benefit lies in keeping it hidden") and paragraph 59 ("I and the Hour were sent like these two", al-Bukhari 4936, Muslim 2951, in meaning): translated faithfully, our wording.
+- [ruling] paragraph 51 (example "sleep, skip the dawn prayer"): «نام وخل الفجر» rendered as given.
+- [other] paragraph 75: al-Biqa'i's «يوم يقوم الروح» rendered as a Saheeh token of 78:38 ("The Day that the Spirit and the angels will stand"), which includes "and the angels" from the ayah, slightly more than the Arabic quoted.
+- [other] 79:18 token begins with Saheeh's opening quote mark ('Would you...), as the checker requires.
+- [term] paragraph 39 (الطغيان, "transgression"): Saheeh's "transgressed" used throughout.

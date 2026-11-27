@@ -1,0 +1,9 @@
+- [attribute] paragraphs 13 and 34 ("the Face of Allah, the Most High"; "seeking the Face of his Lord"): وجه الله rendered literally as "the Face of Allah". In the Saheeh token 92:20 the word is "countenance"; I added one bracketed sentence explaining that *wajh* literally means "face".
+- [aqidah] paragraph 13 (al-Sa'di, "so the deed lasts for Him as He lasts", فيبقى العمل له ببقائه): rendered literally; reviewer may want to check the wording.
+- [aqidah] paragraphs 22 to 23 (the hadith "each one is eased toward what he was created for", and "the easing comes after the step"): decree and choice; translated as given, no additions.
+- [hadith] paragraph 22 (al-Bukhari 4945, Muslim 2647): our own translation of the hadith wording. Added "the graveyard of Madinah" as a gloss for al-Baqi'.
+- [hadith] paragraph 36 (Abu Bakr freeing weak slaves, his father's words, "I only want ... what is with Allah"): given as "it is narrated", as in the Arabic; the source line says the chain needs confirming. The "..." of the Arabic kept.
+- [term] paragraphs 18 and 31 (اتقى، تقواك، الأتقى): "fears Allah" follows Saheeh 92:5; تقوى in the prose rendered "God-consciousness"; الأتقى glossed "literally the most God-fearing" beside Saheeh's "the righteous one".
+- [term] paragraph 18 (واسطتك لأحد محتاج): rendered "putting in a good word for someone in need".
+- [arabic] paragraph 20 (أعطى/بخل، اتقى/استغنى، صدق/كذب): the paired opposites carry over through the Saheeh wording ("gives/withholds", "fears Allah/considers himself free of need", "believes/denies").
+- [other] paragraph 20: the link to Al-'Alaq quoted as the token 96:7 ("Because he sees himself self-sufficient"); the Arabic word استغنى is the same in both, which the English shows less clearly ("free of need" vs "self-sufficient").
