@@ -89,6 +89,7 @@ But first: if Moses came to you today and said to you {{79:18|'Would you [be wil
 - Ibn 'Abbas's sayings on *al-hafirah* and *al-sahirah*, Sahl ibn Sa'd's saying, "the purified," Tuwa being the name of the valley, and "he acted as a tyrant, rebelled and became insolent": Ibn Kathir.
 - "No one is above me," and "Allah drowned him in the very water he used to boast of": Ibn 'Uthaymeen.
 - Its being Makkan, and its coming down after An-Naba': Ibn 'Ashur.
+- "Drawing out the souls of the disbelievers violently, and drawing out the souls of the believers gently and lightly": al-Shinqiti, Adwa' al-Bayan.
 - The contrast between "came to you striving" in 'Abasa and "turned his back, striving" here, the repetition of "purify" and "fear" between the two surahs, the link to "the Most High," and the contrast between Pharaoh who saw and the blind man who did not: editorial note, needs review.
 
 </details>

@@ -61,7 +61,7 @@
     "The rain being held back from 'Aad before the punishment: an inference by Ibn 'Ashur at Hud fifty-two and Al-Ahqaf twenty-four, not an explicit text. We attributed it to him. And we did not report the story of the delegation of 'Aad to Makkah.",
     "The direction of the saba and dabur winds: we did not specify the directions because they are not mentioned in the library, and we were content with the text of the hadith and with Mujahid's view, in Ibn Kathir, that the wind of the Confederates was the saba.",
     "Ibn 'Ashur's description of the landmarks and reservoirs as beneficial in themselves, and that the objection is to idle play and showing off, not to building: an interpretation of his in explaining the ayah, and al-Sa'di explained the elevations and the reservoirs more briefly. We mentioned both views.",
-    "The hadith numbers in the sources are the numbers of the database used in the search tool, and may differ from the well-known numbering (the hadith of the saba and the dabur is well known as number 1035 in al-Bukhari and 900 in Muslim, as in Ibn Kathir)."
+    "The hadith numbers in the sources follow the well-known numbering (the hadith of the saba and the dabur is number 1035 in al-Bukhari and 900 in Muslim, as in Ibn Kathir)."
   ],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-A'raf 65 to 72, Hud 50 to 60, Ash-Shu'ara' 123 to 140, Fussilat 13 to 16, Al-Ahqaf 21 to 28, Adh-Dhariyat 41 and 42, Al-Qamar 18 to 21, Al-Haqqah 4 to 8, Al-Fajr 6 to 14, Al-Mu'minun 31",

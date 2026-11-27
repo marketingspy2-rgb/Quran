@@ -276,7 +276,7 @@ export function renderStory(story, narration, glossary, figures = []) {
 
 // One illustration. Width/height are given so the page never jumps while it loads.
 export function figureHTML(f) {
-  return `<figure class="art"><img src="illustrations/${esc(f.file)}" alt="${esc(f.alt)}" width="1280" height="720" loading="lazy" decoding="async">${f.caption ? `<figcaption>${esc(f.caption)}</figcaption>` : ''}</figure>`;
+  return `<figure class="art"><img src="${f.dir || 'illustrations/'}${esc(f.file)}" alt="${esc(f.alt)}" width="1280" height="720" loading="lazy" decoding="async">${f.caption ? `<figcaption>${esc(f.caption)}</figcaption>` : ''}</figure>`;
 }
 
 // Where each illustration of a story goes: "after" is a few words copied from the paragraph it follows

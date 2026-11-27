@@ -44,7 +44,7 @@
     "The seventy: linking ayah 55 of Al-Baqarah to the seventy in Al-A'raf 155 is reported from al-Rabi' ibn Anas and al-Suddi in Ibn Kathir, and is not stated in the text. And al-Sa'di mentions the possibility that the thunderbolt was death or a swoon, although ayah 56 states death explicitly.",
     "The name of the king who argued with Abraham (Nimrod) is from the words of the scholars of tafsir; the Qur'an didn't name him. We mentioned it attributed to them.",
     "Abraham's (peace be upon him) request: we kept to it being a request to see and witness, not doubt, in the words of Ibn Kathir, al-Sa'di and Ibn 'Ashur, and we quoted the hadith of the two Sahihs in its wording with Ibn Kathir's explanation of it. The way it is presented should be reviewed.",
-    "The number of the hadith 'We have more right to doubt than Abraham' in the library's edition: al-Bukhari 4332 and Muslim 289, while Ibn Kathir cites it with another numbering (al-Bukhari 4537, Muslim 151)."
+    "The number of the hadith 'We have more right to doubt than Abraham': al-Bukhari 4537 and Muslim 151, the same numbering Ibn Kathir cites it with."
   ],
   "sources": [
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-Baqarah 55 and 56, 72 and 73 (where he counts the five places), 243, 258 to 260",

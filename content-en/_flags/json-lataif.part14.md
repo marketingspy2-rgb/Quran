@@ -27,4 +27,3 @@
 - [arabic] items.753.body: past *arsala* vs present *tuthiru*; Saheeh puts 35:9 in the present ("sends"), so the tense switch is explained in prose.
 - [term] items.744.body: *al-hamdu lillah* glossed "praise be to Allah".
 - [arabic] items.728.body: the Arabic of 47:20 is *alladhina fi qulubihim marad* ("those in whose hearts is disease"), which Saheeh renders there as "hypocrisy"; token moved from 47:29 to 47:20 (the ayah the note means) and the literal wording explained in prose (review json-j25).
-- [source] items.744.body: the Arabic says "the ayah before" lists what the jinn made for Solomon, but the list (chambers, statues, bowls, kettles) is in 34:13 itself, the same ayah as "Work, O family of David"; kept faithful (review json-j25).
