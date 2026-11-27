@@ -1,0 +1,10 @@
+- [other] json "sensitive" (all lines) : the author's notes for the reviewer were translated in full and stand as written (Madyan and the thicket, the three names of the punishment, the old man in Madyan, "return to our religion", "how could I grieve", the report that he was blind, sitting on every path, the occasion of revelation of Al-Mutaffifin, Al-Mutaffifin and Ar-Rahman left out of the places list, the lineage of Madyan).
+- [aqidah] chapter "If not for your family", 7:88 "you must return" : al-Baghawi ("Shu'ayb was never on their religion"), Ibn Kathir ("addressed to the messenger, and what is meant is his followers, who were with him, on the religion", kept as ambiguous as the Arabic) and Ibn 'Ashur translated literally.
+- [attribute] 11:90 *Wadud* ("Affectionate", Saheeh) : Ibn 'Ashur's "Allah intensely loves whoever draws near to Him through repentance" and al-Sa'di's "Allah loves him and has affection for him" rendered literally, love affirmed as in the Arabic.
+- [hadith] chapter "One day by three names" : Ibn Kathir's ruling on the hadith that they were two nations: *gharib* glossed "reported through a single, isolated chain", and "its attribution to the Prophet is open to question" for *fi raf'ihi nazar*.
+- [hadith] last chapter : al-Bukhari's "submerged in his *rashh* up to the middle of his ears" translated literally, with *rashh* = sweat as the Arabic explains.
+- [arabic] 7:85 *ashya'ahum* : Saheeh renders "their due"; added that the Arabic literally means "their things", since the point is that the word is wide.
+- [arabic] 26:176 : Ibn 'Ashur's quote uses the reading *Laykah* (أصحاب ليكة); rendered simply "the companions of the thicket".
+- [arabic] 29:36 vs 7:85, the letter *fa-* : explained with the transliteration; Saheeh's "and he said" vs "He said" keeps the difference visible.
+- [other] "four words" (26:188 answer, 7:88 "Even if we were unwilling") : the Arabic counts its own words; rendered "four Arabic words".
+- [term] taqwa glossed once ("being mindful of Allah"); shirk glossed once.
