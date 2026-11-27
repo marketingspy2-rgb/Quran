@@ -1,0 +1,7 @@
+- [hadith] "Do not believe the People of the Book and do not deny them" (al-Bukhari 4485, 7362): the ayah inside the hadith (Arabic «آمنا بالله وما أنزل إلينا وما أنزل إليكم», which the text says means 29:46) was made a 29:46 token "We believe in that which has been revealed to us and revealed to you"; "in Allah" is therefore not in the English. Bukhari's wording is closer to 2:136; the reviewer may prefer 2:136.
+- [arabic] 29:69 *fina*: Saheeh "for Us", the Arabic point is "in Us" (not just "in Our way"); explained with the standard pattern. *Subulana* plural kept with al-Biqa'i and 6:153.
+- [arabic] *jahada* thread: Saheeh renders 29:8 "endeavor" and 29:6/29:69 "strive"; one bracketed phrase says so, so the start/end link still reads.
+- [arabic] 29:64 *al-hayawan*: explained as "not animals" with Saheeh's "the [eternal] life".
+- [aqidah] al-Sa'di "someone who goes to a stone or a grave" (worship at graves), "may Allah not suffice whoever the Qur'an does not suffice" translated literally.
+- [other] al-Sa'di on Badr "Allah humiliated them and killed their leaders" translated as is. *Ummi* glossed "unlettered"; Furqan glossed.
+- [other] Unmarked ayah tokens added: 29:26, 29:41, 6:153, 29:2 (twice), 29:6, 29:8, 32:24, 31:31, 31:17, 31:4, 30:60, 28:7, 106:4 (inside al-Sa'di's words), 29:46 (start of the juz').

@@ -1,0 +1,7 @@
+- [other] Luqman's description (paragraphs 5-8): Sa'id ibn al-Musayyib "one of the black people (سودان) of Egypt", Ibn 'Abbas "an Abyssinian slave, a carpenter", "three of the black people ... Bilal and Luqman" translated literally; race wording may need care for today's reader; the editorial note kept.
+- [ruling] *lahw al-hadith* (31:6): Ibn Mas'ud's "Singing, by Allah..." and al-Sa'di's "singing and the flutes of Satan" translated as is; the editorial note that the ruling on singing and instruments needs a specialist kept in full.
+- [hadith] Ibn Mas'ud's hadith on 6:82 "Which of us has not mixed his belief with injustice?" / "It is not that. Have you not heard what Luqman said" (al-Bukhari and Muslim); Luqman's quote inside the hadith made a 31:13 token.
+- [aqidah] *shirk* as "great injustice" (Saheeh 31:13), al-Sa'di "the Owner of all necks" (مالك الرقاب) kept literally.
+- [hadith] Khalid al-Rab'i's tongue-and-heart story ("Ibn Jarir" rendered al-Tabari); the note that it is not a hadith traced to the Prophet kept.
+- [arabic] *ya bunayya* (diminutive, "my little son") explained in prose since Saheeh has "O my son"; *tusa''ir* "to tilt"; *ihkam* of the Book glossed.
+- [other] "the last juz'" / "this juz'" thread (gratitude / patience and certainty) kept as in the Arabic. Unmarked ayah tokens added: 31:12 (opening), 32:24 (twice), 32:9, 6:82, 31:13 inside the hadith, many repeated pieces of 31:2-31:19.
