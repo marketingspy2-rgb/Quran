@@ -1,0 +1,8 @@
+- [aqidah] Abu Talib dying without saying the testimony and 28:56 coming down about him (two Sahihs via Ibn Kathir): translated faithfully, with the editorial note about differing sects kept in full.
+- [hadith] "O my uncle, say: There is no god but Allah..." and Abu Talib's reply "I would have said it to delight you" (idiom لأقررت بها عينك rendered by meaning).
+- [aqidah] two kinds of guidance (making clear vs *tawfiq*, enabling) and the paragraph on human will being beneath Allah's will: translated as is.
+- [aqidah] al-Sa'di: "after the Torah came down, the sweeping destruction came to an end": translated as is.
+- [other] al-Sa'di: "no one ever preferred this world except because of a deficiency in his reason": translated literally.
+- [term] 28:67 *'asa* ("perhaps"): Saheeh "it is promised by Allah that he will be among the successful"; kept the token, no comment added.
+- [arabic] *sarmadan* (Saheeh "continuous") explained as never ending; "will you not hear / see" point carries over.
+- [other] unmarked ayah quotes made into tokens: 29:48, 29:25, 28:56, 28:77; the second "Where are my partners" block given as 28:74 (the section's ayah 75 follows it).
