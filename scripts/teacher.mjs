@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const fold = t => String(t).replace(/[ً-ٰٟۡـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/[«»"“”.,،:؛!؟?()\-]/g, ' ').replace(/\s+/g, ' ').trim();
+const fold = t => String(t).replace(/[ً-ٰٟۖ-ۭـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/[«»"“”.,،:؛!؟?()\-]/g, ' ').replace(/\s+/g, ' ').trim();
 const FIELDS = ['kw', 'fh', 'td'];
 
 export function loadTeacher(root) {
