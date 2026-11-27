@@ -30,7 +30,7 @@ const TI = Object.fromEntries(TYPES.map((t, i) => [t.k, i]));
 const TASH = /[ً-ْٰ]/;
 
 // Returns { data (small, goes in the shell), index (rows), surahs: {n: {id: note}} } and throws on anything malformed.
-const EN = process.env.QISAS_LANG === 'en';
+const EN = () => process.env.QISAS_LANG === 'en'; // read at call time: build.mjs sets the language after imports
 export function loadLataif(root) {
   const file = path.join(root, 'content/lataif/lataif.json');
   const { items } = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -54,7 +54,7 @@ export function loadLataif(root) {
     for (let p = e.p; p <= (e.pe || e.p); p++) pages.add(p); // a verse range can run onto the next page
     perSurah[e.s - 1]++;
     index.push([e.id, e.s, e.a, e.p, TI[e.type], e.title, e.quote, e.pe || e.p]);
-    if (EN) { // English edition: Saheeh tokens checked; *italics* dropped (the app shows these fields escaped)
+    if (EN()) { // English edition: Saheeh tokens checked; *italics* dropped (the app shows these fields escaped)
       for (const t of [e.title, e.body, ...e.src.map(s => s.q)]) for (const m of String(t).matchAll(/\{\{(\d+):(\d+)(?:-(\d+))?\|([^{}]+)\}\}/g))
         if (!checkPiece(+m[1], +m[2], +(m[3] || m[2]), m[4])) err(`${tag}: {{${m[1]}:${m[2]}|${m[4].slice(0, 50)}}} is not Saheeh International's wording`);
       const pl = t => String(t).replace(/\*([^*\s][^*]*?)\*/g, '$1');
