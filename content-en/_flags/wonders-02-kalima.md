@@ -1,0 +1,17 @@
+- [arabic] qisma-diza paragraphs 4 to 5: the heaviness of ضيزى (dad, ya, zay) and the rhyme with al-untha / al-ukhra / al-huda cannot be heard in Saheeh's "an unjust division"; explained in prose with transliteration.
+- [arabic] tafta-harada: the three rare choices (tallahi, tafta'u, harad) disappear in Saheeh's "By Allah, you will not cease ... fatally ill"; each explained in the list.
+- [aqidah] ashab-alayka paragraph 5 (Ibn Kathir: a prophet cannot be the "brother" of a people by way of their shirk): translated as given.
+- [aqidah] ya-qawmi-isa paragraph 4 (Jesus created from a mother without a father, so no "my people"): translated as given.
+- [other] fasda-bima-tumar paragraph 5 (the Bedouin who prostrated to the eloquence of 15:94): the Arabic says "it is reported" (يُروى) with no source; kept as "It is reported".
+- [arabic] tastati-tasti paragraph 3: Saheeh renders 18:78 and 18:82 identically ("could not have patience"); the dropped ت is explained in prose only.
+- [aqidah] khidr-aradtu paragraph 5 and idha-maridtu paragraph 4 and jinn-sharr-urida paragraph 5: "good is attributed to Allah, apparent evil/illness to oneself, though all is by His decree": translated as given; "adab" glossed "good manners".
+- [hadith] jinn-sharr-urida paragraph 6: "والشر ليس إليك" from the Prophet's opening supplication, called "authentic (sahih)" in the Arabic; rendered "And evil is not to be ascribed to You". Wording needs a reviewer's check.
+- [attribute] anamta-maghdub paragraphs 3 to 4: Allah's anger (ghadab); kept literal ("those Allah is angry with"); Saheeh's "[Your]" bracket explained.
+- [arabic] ya-abati paragraph 1: the affectionate ending -ati (يا أبت) vs ya abi; the Gulf comparison "يا يبه" rendered as a loving son saying "Dad" softly.
+- [attribute] asaya-musa paragraphs 1 and 4 (Allah speaking to Moses directly; "a position no human being had ever been in"): translated literally as in the Arabic.
+- [arabic] ala-istihya paragraph 3: Saheeh's "with shyness" matches the wording the Arabic says was NOT used (bi-stihya'); noted in prose.
+- [ruling] uff paragraph 3 ("If uff is forbidden (حرام), shouting is worse"): translated as "forbidden"; and la-taqrabu paragraph 3 (the look, being alone together, the talk that draws you in): translated as given.
+- [term] la-taqrabu: zina rendered as "zina, unlawful sexual intercourse" following Saheeh's wording.
+- [other] yusuf-sijn paragraph 1: "لا تثريب عليكم اليوم" (12:92, without tashkeel) given as a Saheeh token.
+- [other] la-taqrabu paragraph 1: "لا تأكلوا أموالكم بينكم بالباطل" (no tashkeel) given as token 4:29 (also in 2:188); "do not kill" left as a short paraphrase.
+- [other] asaya-musa paragraph 3: Moses's words in 20:18, quoted without tashkeel in the Arabic, given as Saheeh tokens.

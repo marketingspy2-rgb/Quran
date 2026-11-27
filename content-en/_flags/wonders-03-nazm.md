@@ -1,0 +1,23 @@
+- [arabic] iyyaka-nabudu: the restriction (hasr) by putting iyyaka first; Saheeh's "It is You we worship" carries it, explained in prose with na'buduka vs iyyaka na'budu.
+- [aqidah] iyyaka-nabudu paragraph 4 ("la ilaha illa Allah is present in Al-Fatihah ... in the order of the words"): translated as given.
+- [arabic] la-rayba-fih paragraph 5: Saheeh's "about which there is no doubt" does not show the Arabic word order the entry is about; explained in prose.
+- [other] la-rayba-fih paragraph 4 (al-Zamakhshari: the other order would be a jab at the Torah and the Gospel): translated as given.
+- [arabic] qisas-hayat list: the sound comparison (q and l repeating in al-qatlu anfa lil-qatl) explained with transliteration only.
+- [attribute] ya-ardu-iblai paragraph 2 ("no one can command the earth and the sky except One, so there's no need to mention Him"): translated literally.
+- [arabic] ya-ardu-iblai paragraph 4: Saheeh needs "[your rain]" for the single word aqli'i; noted.
+- [arabic] umm-musa paragraph 4: اليم is "the river" in Saheeh; the Arabic body says البحر ("the sea"), rendered "the water" to avoid a clash.
+- [ruling] zaniya-sariq paragraphs 2 to 4: the hadd of zina and of theft, and the reasons the scholars give for putting the woman/man first (her role, pregnancy and scandal; men's daring). Translated as given; Saheeh's "[unmarried]" kept in the token. Sensitive for a general readership.
+- [other] sam-absar note (the "first sense to work in the unborn child" view and the advice to stop at the tafsir scholars' explanation): translated as given.
+- [arabic] wa-futihat: the waw of state; Saheeh's "while its gates have been opened" (39:73) and "[they will enter]" bracket noted in prose.
+- [arabic] wallayli-yasr: the dropped ي of يسري; al-Akhfash's story ("Serve me for a year") translated as reported ("They tell").
+- [arabic] zulumat-nur paragraph 1: Saheeh renders the plural الظلمات in 6:1 as "the darkness" (singular), which contradicts the point; noted in prose. In 2:257 Saheeh keeps "darknesses".
+- [hadith] zulumat-nur paragraph 4 (the Prophet drew a straight line and lines on either side): referred to as "the hadith", no grading in the Arabic; kept.
+- [arabic] wasal-alqarya: Saheeh "the city" for al-qaryah ("the town"); noted.
+- [arabic] salaman-salamun: -an / -un endings (nasb / raf') explained as verbal vs noun sentence; Saheeh's bracketed words in 51:25 noted.
+- [attribute] sina-nawm paragraphs 1 to 6: denial of drowsiness and sleep for Allah, al-Hayy al-Qayyum; translated literally as in the Arabic.
+- [attribute] amwal-anfus paragraph 4 ("The Buyer is Allah, the price is Paradise"): translated as in the Arabic, following 9:111.
+- [aqidah] abasa paragraphs 1 to 6: the rebuke of the Prophet ﷺ over Ibn Umm Maktum, and "no one writes a rebuke of himself" as proof the Qur'an is not from him; translated faithfully. Saheeh's "The Prophet frowned" (80:1) noted as supplying the subject.
+- [aqidah] afa-allahu-anka paragraphs 1 to 6: the rebuke of the Prophet ﷺ for giving the hypocrites leave at Tabuk; translated as given.
+- [hadith] mawt-hayat paragraph 6 ("death will be brought ... in the form of a ram and slaughtered", called sahih): translated as given.
+- [arabic] inath-dhukur paragraph 5: indefinite inathan vs definite al-dhukur; Saheeh has neither with "the", so noted in prose.
+- [other] namla: the ant is feminine in the Arabic (قالت نملة); rendered "she". The list has 9 items though the hook and source speak of "more than ten" / "eleven" kinds; kept as in the Arabic.

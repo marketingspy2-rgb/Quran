@@ -1,0 +1,18 @@
+- [arabic] matar-ghayth paragraph 3: Saheeh renders *al-ghayth* in 42:28 as "the rain", so the "rescue" (ghawth) sense is explained in prose only.
+- [arabic] sana-aam: Saheeh renders both *sanah* and *'am* in 29:14 as "years"; the hook was reworded ("two different words for 'years'") so the point survives without a token.
+- [arabic] zawj-imraa paragraph 3: Saheeh renders *imra'ah* in 66:10 and 19:5 as "wife", the same English word it uses for *zawj*; the difference is explained in prose ("literally 'the woman of Noah'").
+- [arabic] jaa-ata paragraph 4: Saheeh renders past-tense *ata* in 16:1 as "is coming"; the Arabic's "said it in the past tense" is kept with a note that *ata* literally means "came".
+- [arabic] jasad-jism paragraphs 2 and 4: Saheeh uses "forms" both for *jasad* (21:8) and for *ajsam* (63:4), and "[the statue of]" for *jasad* in 20:88; explained in prose.
+- [arabic] istaa-istataa paragraph 4: Saheeh renders both *istaa'u* and *istata'u* as "able"; the dropped ت is explained in transliteration only.
+- [arabic] fil-amal: Saheeh renders *fa'ala* as "dealt with" and *'amila* as "made"; explained in prose.
+- [attribute] fil-amal paragraph 4: "from what Our hands have made" (36:71), Allah's hands, kept literally as Saheeh has it.
+- [arabic] quud-julus paragraph 3: *maq'ad sidq* ("seat of truth") is "a seat of honor" in Saheeh; noted in prose.
+- [source] samia-istamaa paragraph 5: the Arabic says "in Surah Al-Jinn", but the ayah quoted ("Listen quietly", أنصتوا) is 46:29 in Surah Al-Ahqaf. Translated as the Arabic has it, with the token 46:29; needs correcting in the Arabic.
+- [arabic] qasit-muqsit paragraph 6 (Sa'id ibn Jubayr's "qasit, 'adil" to al-Hajjaj): the double meaning rests on the Arabic roots; explained via 72:15 and *ya'dilun* in 6:1 ("equate [others]"). The story is "it is told" (يُحكى) in the Arabic; kept as such.
+- [arabic] hawn-hun: fathah/dammah difference explained as "a" vowel / "u" vowel; Saheeh's "easily" (25:63) and "[extreme] humiliation" (6:93) noted.
+- [arabic] bakka-makka paragraph 1: Saheeh renders *Bakkah* in 3:96 as "Makkah", which hides the whole point; explained in prose.
+- [aqidah] kasabat-iktasabat paragraph 4 and note: "a good deed intended and not done is written for you; an evil one only once done", translated as given (no hadith cited in the Arabic).
+- [hadith] ruya-hulm paragraph 4: "The ru'ya is from Allah, and the hulm is from Satan" (Abu Qatadah, al-Bukhari and Muslim), translated keeping the two Arabic words; "authentic (sahih)" glossed.
+- [hadith] walidayn-abawayn paragraph 3: "the hadith that put the mother first three times" is only referred to, not quoted; kept as a reference.
+- [ruling] walidayn-abawayn paragraph 4: "in inheritance the father's share is larger in some cases", translated as given.
+- [other] rih-riyah note: "the reading of Hafs, the one we recite" kept as in the Arabic.

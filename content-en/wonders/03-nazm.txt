@@ -1,0 +1,465 @@
+@@ iyyaka-nabudu
+title: Iyyaka na'budu (إياك نعبد): “It is You we worship”
+hook: The usual way is to say na'buduka, “we worship You”. Al-Fatihah turned the order around: iyyaka na'budu. And that reversal is the whole of tawhid, the oneness of Allah.
+level: thabit
+v: 1:5 | [إِيَّاكَ] نَعْبُدُ وَ[إِيَّاكَ] نَسْتَعِينُ
+src: al-Zamakhshari in "al-Kashshaf" (putting the object first is meant for exclusivity), Ibn Kathir in his tafsir of Al-Fatihah, and Ibn al-Qayyim in "Madarij al-Salikin".
+quiz: If the ayah said na'buduka instead of iyyaka na'budu, what would be lost? | *The sense of exclusivity: we worship none but You | The meaning of worship itself | The direct address
+---
+The normal order of a sentence in Arabic is: the verb, then the one the action falls on. You say *na'buduka* (نعبدك), "we worship You," with the "You" (*-ka*) attached at the end. And the meaning is clear: we worship You.
+
+But *na'buduka* doesn't rule out worshipping someone else alongside Him. Someone who says "I love you" isn't saying he loves no one else.
+
+When you bring the object forward and say {{1:5|It is You we worship}}, *iyyaka na'budu*, the meaning changes: You, and You alone, are the One we worship. The masters of eloquence call this *hasr*, "restriction," and putting a word first is one of its strongest tools. (Saheeh International's "It is You we worship" carries this sense.)
+
+So the declaration of oneness, *la ilaha illa Allah*, "there is no god but Allah," is present in Al-Fatihah, though not in the same wording. It's present in the order of the words.
+
+The same goes for {{1:5|and You we ask for help}}, *wa iyyaka nasta'in*: we ask for help from none but You.
+
+And He repeated *iyyaka* twice, instead of saying *iyyaka na'budu wa nasta'in*, so that each one would get its own full restriction: worship is for You alone, and seeking help is from You alone.
+
+@@ fatiha-iltifat
+title: From “He” to “You”
+hook: Al-Fatihah begins by speaking about Allah as “He”. Then, halfway through, it suddenly turns to speaking to Him directly. What happened?
+level: istinbat
+v: 1:2-5 | الْحَمْدُ [لِلَّهِ] رَبِّ الْعَالَمِينَ الرَّحْمَنِ الرَّحِيمِ مَالِكِ يَوْمِ الدِّينِ [إِيَّاكَ] نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ
+src: al-Zamakhshari in "al-Kashshaf" on Al-Fatihah (he called it iltifat, "turning"), and Ibn Kathir.
+---
+The first three ayahs after the Basmalah all speak about Allah in the third person: {{1:2|[All] praise is [due] to Allah, Lord of the worlds}}, {{1:3|The Entirely Merciful, the Especially Merciful}}, {{1:4|Sovereign of the Day of Recompense}}. It's as if you are talking about someone great whom you cannot see.
+
+And then: {{1:5|It is You we worship}}. Now you are speaking to Him directly: "You."
+
+The scholars of rhetoric call this shift *iltifat*, "turning," meaning the speech turns from one direction to another. And here it has a beautiful meaning that al-Zamakhshari mentioned:
+
+You began praising Allah and counting His attributes: His lordship over all the worlds, His mercy, His sovereignty over the Day of Reckoning. And with each attribute, your heart comes closer and grows more present. So when the praise was complete, it was as if you were standing before Him. Saying "He" no longer fit; what fit was to say "You."
+
+In other words, the praise is what brought you near, and once you were near, you spoke to Him.
+
+And this teaches you the manners of supplication: begin with praise, then ask. Al-Fatihah goes exactly that way: the request {{1:6|Guide us}}, *ihdina*, only came after all this preparation.
+
+@@ la-rayba-fih
+title: La rayba fihi (لا ريب فيه) and la fiha ghawl (لا فيها غول)
+hook: About the Qur'an: la rayba fihi, “no doubt”, then “in it”. About the wine of Paradise: la fiha ghawl, “in it”, then “no bad effect”. Why does “in it” come first in one and last in the other?
+level: istinbat
+v: 2:2 | ذَلِكَ الْكِتَابُ لَا رَيْبَ [فِيهِ] هُدًى لِلْمُتَّقِينَ
+v: 37:47 | لَا [فِيهَا] غَوْلٌ وَلَا هُمْ عَنْهَا يُنْزَفُونَ
+src: al-Zamakhshari in "al-Kashshaf" on the ayah of Al-Baqarah.
+quiz: La fiha ghawl, with “in it” brought forward, hints that: | *It is the wine of this world that has ghawl in it | The wine of Paradise is scarce | Ghawl is something pleasant
+---
+*Al-ghawl* (الغول) is what steals away the mind and causes headaches; in other words, the familiar harm of wine. Saheeh International renders it "bad effect."
+
+The ayah about the wine of Paradise brought the "in it" forward: {{37:47|No bad effect is there in it}}, in Arabic *la fiha ghawl*, literally "not in it is any ghawl." And bringing something forward, as we saw, gives a sense of exclusivity. So the meaning is: this wine in particular has no ghawl in it, unlike others. And the others are the wine of this world. So the ayah praised the wine of Paradise and condemned the wine of this world at the same time.
+
+So why didn't the ayah of Al-Baqarah come the same way, *la fihi rayb*?
+
+Al-Zamakhshari says: if it had been said that way, the meaning would become: this Book in particular has no doubt in it, unlike other books that do have doubt in them. That would be a jab at the Torah and the Gospel, and the setting is not one of comparing the books of Allah.
+
+So it came as {{2:2|This is the Book about which there is no doubt}}, *la rayba fihi*: denying doubt about the Qur'an, and nothing more, without hinting at anything else. (Saheeh International's English order doesn't show this; in the Arabic, "no doubt" comes first and "in it" comes last.)
+
+The same structure, and the difference is where one word sits. And where the word sits changed the message.
+
+@@ qisas-hayat
+title: “In legal retribution [saving of] life”
+hook: The Arabs used to pride themselves on a short proverb: “Killing best prevents killing.” Then an ayah came down that made them forget it.
+level: thabit
+v: 2:179 | وَلَكُمْ فِي [الْقِصَاصِ حَيَاةٌ] يَا أُولِي الْأَلْبَابِ لَعَلَّكُمْ تَتَّقُونَ
+src: al-Rummani in "al-Nukat fi I'jaz al-Qur'an", al-Suyuti in "al-Itqan" (he counted some twenty ways in which the ayah surpasses the proverb), and al-Zamakhshari.
+---
+Before Islam, the Arabs had a proverb they considered the height of concision: *al-qatlu anfa lil-qatl*, "killing best prevents killing." Meaning: when you kill the killer, others are afraid and don't kill.
+
+Then this came down: {{2:179|And there is for you in legal retribution [saving of] life}}, in Arabic *wa lakum fi al-qisasi hayah*. The scholars compared the two sentences and drew out many differences. Among the clearest:
+
+- The proverb repeats the word "killing" twice. The ayah has no repetition.
+- The proverb isn't true as a general rule. Not every killing prevents killing; unjust killing brings more killing and blood feuds. The ayah said *al-qisas*, legal retribution, meaning just killing only.
+- The proverb ends with "killing," a frightening word. The ayah ends with "life."
+- The proverb aims only to stop killing. The ayah gave you something bigger: life for the whole community.
+- The word *hayah*, "life," comes indefinite, without "the," meaning a great life beyond what you can imagine.
+- And the ayah is lighter to pronounce; its letters flow together. Try saying the proverb: the *q* keeps coming back with the *l*, and it gets heavy.
+
+And how is retribution life? Whoever knows that if he kills he will be killed, stops. So he lives, and the one he would have killed lives too.
+
+@@ ya-ardu-iblai
+title: “O earth, swallow your water”
+hook: A single ayah told the whole end of the Flood. It is said that when the most eloquent Arabs heard it, they knew this was not the speech of a human being.
+level: istinbat
+v: 11:44 | وَقِيلَ يَا أَرْضُ ابْلَعِي مَاءَكِ وَيَا سَمَاءُ أَقْلِعِي وَغِيضَ الْمَاءُ وَقُضِيَ الْأَمْرُ وَاسْتَوَتْ عَلَى الْجُودِيِّ وَقِيلَ بُعْدًا لِلْقَوْمِ الظَّالِمِينَ
+src: al-Sakkaki in "Miftah al-'Ulum" (he devoted a study to it), al-Zamakhshari in "al-Kashshaf", and al-Suyuti in "al-Itqan".
+---
+The Flood had covered the earth. And now the time had come for it to end. Look at how it was told:
+
+{{11:44|And it was said}}, *wa qila*: who said it? It isn't mentioned. Because there is no one who can command the earth and the sky except One. So there's no need to mention Him.
+
+{{11:44|O earth, swallow your water}}: He called it the way you call someone with a mind, who hears and obeys. And He said *ibla'i*, "swallow," and swallowing is the fastest thing there is. He didn't say "soak it up" or "drink."
+
+{{11:44|and O sky, withhold [your rain]}}: that is, stop. A single word, *aqli'i*. (Saheeh International needs "[your rain]" in brackets; the Arabic is one word.)
+
+{{11:44|And the water subsided}}: it went down and was gone. {{11:44|and the matter was accomplished}}: everything was over. {{11:44|and the ship came to rest on the [mountain of] Judiyy}}: the ship settled on the mountain.
+
+Notice that all the verbs after that are in the passive: *qila*, "it was said," *ghida*, "it subsided," *qudiya*, "it was accomplished." No doer is mentioned. Things happen as if by themselves, out of sheer obedience and awe.
+
+And notice the order: the earth first, because the water had burst out of it. Then the sky. Then the result.
+
+Six short sentences, and each sentence is a scene. The scholars of eloquence have written page after page about this ayah.
+
+@@ umm-musa
+title: The ayah of Moses' mother
+hook: A single ayah with two commands, two prohibitions, two pieces of news and two glad tidings. Count them with me.
+level: thabit
+v: 28:7 | وَأَوْحَيْنَا إِلَى أُمِّ مُوسَى أَنْ [أَرْضِعِيهِ] فَإِذَا خِفْتِ عَلَيْهِ [فَأَلْقِيهِ] فِي الْيَمِّ [وَلَا تَخَافِي] [وَلَا تَحْزَنِي] إِنَّا [رَادُّوهُ] إِلَيْكِ [وَجَاعِلُوهُ] مِنَ الْمُرْسَلِينَ
+src: al-Qurtubi in his tafsir on the ayah (he reports the story of al-Asma'i and the girl), and Ibn Kathir.
+quiz: How many glad tidings are in the ayah of Moses' mother? | *Two: he will come back to her, and he will be a messenger | One | Three
+---
+They tell that al-Asma'i, one of the great scholars of the Arabic language, heard a young girl speaking eloquently and said to her: "How eloquent you are!" She said: "Is there any eloquence after the speech of Allah? A single ayah brought together two commands, two prohibitions, two pieces of news and two glad tidings." And she recited this ayah.
+
+Let's count:
+
+- **The two commands**: {{28:7|Suckle him}}, and {{28:7|cast him into the river}}.
+- **The two prohibitions**: {{28:7|do not fear}}, and {{28:7|do not grieve}}.
+- **The two pieces of news**: {{28:7|And We inspired to the mother of Moses}}, and {{28:7|when you fear for him}}. He told her that she would be afraid.
+- **The two glad tidings**: {{28:7|Indeed, We will return him to you}}, and {{28:7|will make him [one] of the messengers}}.
+
+And look at the difference between fear and grief. Fear (*khawf*) is about something coming: you fear he will drown. Grief (*huzn*) is over something gone: you grieve at being parted from him. So He forbade her both.
+
+And the most striking thing in the ayah: {{28:7|but when you fear for him, cast him into the river}}. Any mother who feared for her child would hold him close. And this mother of Moses (Musa) was told: when you fear for him, throw him into the water! Because safety isn't in the place; safety is with the One who protects.
+
+@@ namla
+title: The ant's speech
+hook: An ant said a single sentence, and the scholars counted more than ten kinds of speech in it.
+level: thabit
+v: 27:18 | قَالَتْ نَمْلَةٌ يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ [وَهُمْ لَا يَشْعُرُونَ]
+src: al-Suyuti in "al-Itqan" (he reports that it brought together eleven kinds of speech), and al-Qurtubi in his tafsir.
+quiz: The last thing the ant said was “while they perceive not”. This counts as: | *An excuse made on behalf of Solomon and his soldiers | A complaint against them | A curse on them
+---
+The army of Solomon (Sulayman, peace be upon him) is coming, and one ant noticed. What did she say? {{27:18|O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not}}
+
+- **Ya** ("O"): she called out.
+- **Ayyuha** (the word after "O" that catches attention): she alerted them.
+- **Al-naml** ("ants"): she named those she was addressing.
+- **Udkhulu** ("enter"): she gave a command.
+- **Masakinakum** ("your dwellings"): she specified where. And she said *masakin*, "dwellings," not *juhur*, "holes," a word that carries the sense of home and safety.
+- **La yahtimannakum** ("that you not be crushed"): she warned.
+- **Sulayman** ("Solomon"): she singled out the leader by name.
+- **Wa junuduhu** ("and his soldiers"): and she included all the rest.
+- **Wa hum la yash'urun** ("while they perceive not"): and she excused them.
+
+And the last one is the loveliest. The ant didn't accuse Solomon of injustice. She said: if they trample you, it's because they don't know you're there. She thought well of Allah's prophet and his soldiers, even while she was afraid of them.
+
+So in a single sentence she took responsibility, gave a clear solution, explained the reason, and was fair to the other side.
+
+That's why, when Solomon heard her: {{27:19|So [Solomon] smiled, amused at her speech}}, and he prayed to his Lord to help him be grateful.
+
+@@ zaniya-sariq
+title: Al-zaniyah wa al-zani (الزانية والزاني), al-sariq wa al-sariqah (السارق والسارقة)
+hook: In zina the woman is mentioned first. In theft the man is mentioned first. The order is not random.
+level: istinbat
+v: 24:2 | [الزَّانِيَةُ] وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِنْهُمَا مِائَةَ جَلْدَةٍ
+v: 5:38 | وَ[السَّارِقُ] وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا
+src: al-Qurtubi in his tafsir on the ayah of An-Nur, and al-Zamakhshari in "al-Kashshaf".
+---
+In most places the Qur'an mentions men before women: "Muslim men and Muslim women," "believing men and believing women," "the male thief and the female thief."
+
+Except in the ayah of the prescribed punishment (*hadd*) for zina: {{24:2|The [unmarried] woman or [unmarried] man found guilty of sexual intercourse}}, in Arabic *al-zaniyatu wa al-zani*. The woman comes first.
+
+The scholars of tafsir mentioned reasons. One is that this act usually only happens if the woman allows it and agrees, so her role at its start is essential. Another is that its shame falls more heavily on her and its consequences for her are greater, such as pregnancy and scandal, so putting her first adds to the warning to her.
+
+In theft it is the opposite: {{5:38|the thief, the male and the female}}, in Arabic *al-sariqu wa al-sariqah*. Because theft takes daring, strength and risk, and these are found more in men, and they are the ones who do it more.
+
+So in each crime, the Qur'an began with the party whose role in it is more prominent.
+
+And the punishment in both ayahs is the same for both of them: {{24:2|lash each one of them}}. The order is only in the mention; the justice is one.
+
+@@ sam-absar
+title: Hearing before sight
+hook: In most of the Qur'an, hearing comes before sight. Except in one place, on the Day of Resurrection, where the order is reversed.
+level: istinbat
+note: Explaining why hearing comes first by saying it is the first sense to work in the unborn child is something some contemporary writers mention; the safer course is to stop at the explanation of the scholars of tafsir: that hearing is the way revelation is received.
+v: 16:78 | وَجَعَلَ لَكُمُ [السَّمْعَ] وَ[الْأَبْصَارَ] وَالْأَفْئِدَةَ لَعَلَّكُمْ تَشْكُرُونَ
+v: 32:12 | رَبَّنَا [أَبْصَرْنَا] وَ[سَمِعْنَا] فَارْجِعْنَا نَعْمَلْ صَالِحًا إِنَّا مُوقِنُونَ
+src: Ibn 'Ashur in "al-Tahrir wa al-Tanwir", and Ibn al-Qayyim in "Bada'i' al-Fawa'id" (on which is superior, hearing or sight).
+quiz: Why did the criminals put “we have seen” before “we have heard” on the Day of Resurrection? | *Because they saw with their own eyes what they used to hear about and deny | Because hearing stops working on the Day of Resurrection | For no reason
+---
+When the Qur'an counts the blessings of the senses, it begins with hearing: {{16:78|He made for you hearing and vision and intellect}}. And {{17:36|Indeed, the hearing, the sight and the heart}}. And {{22:61|Allah is Hearing and Seeing}}.
+
+They said: because hearing is the gateway to guidance. Revelation reaches you by hearing, and the messengers conveyed their message by speaking. A blind person learns and understands, while someone who cannot hear from birth misses a great deal.
+
+And notice something else: *al-sam'* (السمع), "hearing," is singular, while *al-absar* (الأبصار), "sight" or literally "eyes," is plural. Because *sam'* is originally a verbal noun, and a verbal noun isn't made plural. They also said: sound reaches you from every direction at once, while the eye sees only what is in front of it and has to turn.
+
+Then comes the ayah of As-Sajdah. On the Day of Resurrection the criminals say: {{32:12|Our Lord, we have seen and heard}}. The order is reversed!
+
+Because the situation has changed. In this world they used to hear about the Fire and the Reckoning and not believe it. Now they have seen it with their own eyes. So the first thing they said was: we have seen. Then: and we have heard. The order followed what happened to them.
+
+@@ jinn-ins
+title: Jinn and mankind, mankind and jinn
+hook: In the challenge to pass beyond the heavens: “jinn and mankind”. In the challenge to produce the like of the Qur'an: “mankind and the jinn”. Who comes first, and when?
+level: istinbat
+v: 55:33 | يَا مَعْشَرَ [الْجِنِّ وَالْإِنْسِ] إِنِ اسْتَطَعْتُمْ أَنْ تَنْفُذُوا مِنْ أَقْطَارِ السَّمَاوَاتِ وَالْأَرْضِ فَانْفُذُوا
+v: 17:88 | قُلْ لَئِنِ اجْتَمَعَتِ [الْإِنْسُ وَالْجِنُّ] عَلَى أَنْ يَأْتُوا بِمِثْلِ هَذَا الْقُرْآنِ لَا يَأْتُونَ بِمِثْلِهِ
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", and Fadil al-Samarra'i in "al-Ta'bir al-Qur'ani".
+---
+There are two challenges in the Qur'an, both aimed at jinn and mankind. But the order is different.
+
+The first challenge: get out through the regions of the heavens and the earth, if you can. Here the jinn come first: {{55:33|O company of jinn and mankind}}. Because the jinn are more capable of this. They are the ones who used to go up toward the sky to eavesdrop, and their movement is faster and lighter. So when the challenge is about movement and passing through, it begins with the one who is stronger at it.
+
+The second challenge: produce the like of the Qur'an. Here mankind comes first: {{17:88|If mankind and the jinn gathered}}. Because the field is one of speech, eloquence and expression, and the Qur'an came down in the language of human beings, and they are the masters of this craft.
+
+So in each challenge, the Qur'an puts first the one with the greater hope of success. And if the more capable one fails, the one behind him fails all the more.
+
+And this makes the challenge stronger: it didn't bring the weaker one first to make things easy for itself.
+
+@@ wa-futihat
+title: Futihat (فتحت) and wa-futihat (وفتحت): “opened” and “while opened”
+hook: The people of the Fire arrive and the gates are opened. The people of Paradise arrive “and” the gates are opened. One letter, waw, was added, and behind it lies a great difference.
+level: istinbat
+note: There is a second, old view that this is "the waw of eight", because the gates of Paradise are eight, but most of the careful grammarians don't accept it.
+v: 39:71 | وَسِيقَ الَّذِينَ كَفَرُوا إِلَى جَهَنَّمَ زُمَرًا حَتَّى إِذَا جَاءُوهَا [فُتِحَتْ] أَبْوَابُهَا
+v: 39:73 | وَسِيقَ الَّذِينَ اتَّقَوْا رَبَّهُمْ إِلَى الْجَنَّةِ زُمَرًا حَتَّى إِذَا جَاءُوهَا [وَفُتِحَتْ] أَبْوَابُهَا
+src: al-Zamakhshari in "al-Kashshaf" on the ayah, Ibn al-Qayyim in "Hadi al-Arwah", and Ibn Kathir.
+quiz: The waw in wa-futihat abwabuha, about Paradise, tells you that the gates: | *Were already open before they arrived, to honor them | Opened with difficulty | Are exactly eight
+---
+The end of Surah Az-Zumar has two scenes facing each other, in almost the same words. And the difference is one letter.
+
+The people of the Fire: {{39:71|until, when they reach it, its gates are opened}}, in Arabic *hatta idha ja'uha futihat abwabuha*. No *waw* (و, "and"). That is, they arrived, and then it was opened. The gates had been shut, like a prison door that only opens when the prisoner arrives. And there's surprise and terror in this: the door opens all at once onto the punishment.
+
+The people of Paradise: {{39:73|until, when they reach it while its gates have been opened}}, in Arabic *hatta idha ja'uha wa futihat abwabuha*. With the *waw*. And the waw here describes the state they find: they arrived at it while it was already open. Like when you get your home ready and open your door before a dear guest arrives. (Saheeh International brings this out with "while its gates have been opened.")
+
+Another ayah supports this meaning: {{38:50|Gardens of perpetual residence, whose doors will be opened to them}}.
+
+And there's something else: the sentence about the people of Paradise has no completion. {{39:73|when they reach it while its gates have been opened and its keepers say, "Peace be upon you}}... and then? It doesn't say what happened. It leaves it open, because what they find is too great to be described. (Saheeh International adds "[they will enter]" in brackets at the end, because the Arabic leaves the sentence hanging.)
+
+@@ wallayli-yasr
+title: Wa al-layli idha yasr (والليل إذا يسر): the missing letter
+hook: The verb is originally yasri, with a final y. In the ayah it is written and recited without the y. Where did it go?
+level: khilaf
+note: The well-known view among the reciters and grammarians is that the y was dropped so that the ayah endings match (al-fajr, 'ashr, al-watr, yasr). The second explanation, reported from al-Akhfash, is a lovely one, but it is a deduction, not a rule.
+v: 89:4 | وَاللَّيْلِ إِذَا [يَسْرِ]
+src: al-Qurtubi in his tafsir on the ayah (he reports al-Akhfash's answer when he was asked about it), and al-Zamakhshari in "al-Kashshaf".
+---
+The opening of Surah Al-Fajr goes: *wa al-fajr, wa layalin 'ashr, wa al-shaf'i wa al-watr, wa al-layli idha yasr*. All the ayahs end in *r*. In Saheeh International: {{89:1|By the dawn}}, {{89:2|And [by] ten nights}}, {{89:3|And [by] the even [number] and the odd}}, {{89:4|And [by] the night when it passes}}.
+
+The verb *yasri* (يسري) means to travel by night, and it originally has a *y* (ي) at its end. But in the mushaf, the written copy of the Qur'an, it is written *yasr* (يسر) without the *y*, and it is recited that way.
+
+The near reason is clear: the rhythm. If it said *yasri*, the tune the ayahs are running on would break.
+
+But there's another lovely answer reported from al-Akhfash, one of the leading grammarians. They tell that someone asked him about it, and he said: "Serve me for a year and I'll tell you." After a year he told him: "The night doesn't travel; the night is traveled in. It's people who travel during it. So when the verb was given to the night figuratively, turned away from its real doer, one of its letters was taken away."
+
+In other words, since the word wasn't being used in its full meaning, it didn't come in its full form.
+
+And the two explanations don't clash: the tune is wanted, and the meaning is there too.
+
+@@ zulumat-nur
+title: Darknesses and light
+hook: Al-zulumat, “darknesses”, is always plural in the Qur'an, and al-nur, “light”, is always singular. Not once does it say “lights”.
+level: istinbat
+v: 6:1 | الْحَمْدُ لِلَّهِ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَجَعَلَ [الظُّلُمَاتِ] وَ[النُّورَ]
+v: 6:153 | وَأَنَّ هَذَا [صِرَاطِي] مُسْتَقِيمًا فَاتَّبِعُوهُ وَلَا تَتَّبِعُوا [السُّبُلَ] فَتَفَرَّقَ بِكُمْ عَنْ سَبِيلِهِ
+src: Ibn al-Qayyim in "Bada'i' al-Fawa'id", Ibn Kathir on the ayah of Al-An'am, and al-Zamakhshari in "al-Kashshaf".
+quiz: Why is “light” singular and “darknesses” plural in the Qur'an? | *Because the path of truth is one and the paths of falsehood are many | Because there is little light in this world | Because the word “lights” isn't Arabic
+---
+The word *al-zulumat* (الظلمات), "the darknesses," comes in the Qur'an more than twenty times, and every time it is plural. The word *al-nur* (النور), "the light," comes many times, and every time it is singular. There is no single *zulmah*, "darkness," and no *anwar*, "lights." For example: {{6:1|made the darkness and the light}}. (Saheeh International writes "the darkness" here, but the Arabic word is the plural, *al-zulumat*.)
+
+Ibn al-Qayyim and others said: the truth is one, and its path is one. Falsehood has no limit; every day it comes out in a new shape. Disbelief comes in many kinds, misguidance comes in many kinds, doubts come in many kinds. So darknesses came plural and light singular.
+
+You find the same idea in another ayah of the same surah, in other words: {{6:153|this is My path, which is straight, so follow it; and do not follow [other] ways}}. "Path" (*sirat*) is singular, and "ways" (*subul*) is plural.
+
+And in the hadith, the Prophet ﷺ drew a straight line, then drew lines to its right and left, and recited this ayah.
+
+The same pattern in: {{2:257|Allah is the ally of those who believe. He brings them out from darknesses into the light}}. They come out of many things into one thing.
+
+So even the form of a word, singular or plural, teaches you a belief.
+
+@@ tijara-lahw
+title: “A transaction or a diversion”, then “diversion and a transaction”
+hook: In one ayah, trade comes before amusement at the start, and at the end the two swap places.
+level: istinbat
+v: 62:11 | وَإِذَا رَأَوْا [تِجَارَةً أَوْ لَهْوًا] انْفَضُّوا إِلَيْهَا وَتَرَكُوكَ قَائِمًا قُلْ مَا عِنْدَ اللَّهِ خَيْرٌ مِنَ [اللَّهْوِ وَمِنَ التِّجَارَةِ]
+src: al-Zamakhshari in "al-Kashshaf" on the ayah, Ibn 'Ashur in "al-Tahrir wa al-Tanwir", and the reason for the revelation in al-Bukhari and Muslim from Jabir.
+---
+The story: the Prophet ﷺ was giving the Friday sermon when a trade caravan reached Madinah, at a time when people were going through hardship. So most of those in the mosque went out to see it, and only a small number remained.
+
+The ayah described what happened: {{62:11|But when they saw a transaction or a diversion, [O Muhammad], they rushed to it}}. Trade (*tijarah*, Saheeh's "transaction") first, because it was the real reason that drew them out. And amusement (*lahw*, Saheeh's "diversion"), the drums that were beaten as the caravan arrived, came after it.
+
+Then came the reply: {{62:11|Say, "What is with Allah is better than diversion and than a transaction}}. The order was reversed.
+
+Why? Because now the talk became a comparison that climbs. It starts with the lesser and rises to the greater: what is with Allah is better than amusement, and that's obvious and needs no convincing. And it is better even than trade, which has benefit, and which you need.
+
+If it had said "better than trade and than amusement," mentioning amusement after it would have had no point. If it's better than what is useful, it is surely better than what is useless.
+
+And it repeated *min* (من), "than," with each one, so that each would count on its own.
+
+@@ wasal-alqarya
+title: “And ask the city”
+hook: A town is walls and houses that don't talk. How can you ask it?
+level: thabit
+v: 12:82 | وَاسْأَلِ [الْقَرْيَةَ] الَّتِي كُنَّا فِيهَا وَ[الْعِيرَ] الَّتِي أَقْبَلْنَا فِيهَا وَإِنَّا لَصَادِقُونَ
+src: al-Zamakhshari in "al-Kashshaf" on the ayah, and 'Abd al-Qahir al-Jurjani in "Asrar al-Balaghah"; it is the grammarians' famous example of leaving a word out.
+---
+Joseph's (Yusuf's) brothers went back to their father without Benjamin (Binyamin), wanting to convince him that this time they were telling the truth. So they said: {{12:82|And ask the city in which we were}}. (The Arabic word is *al-qaryah*, "the town"; Saheeh International renders it "the city.")
+
+What's meant, of course, is: ask the people of the town. But the word *ahl*, "the people of," was left out.
+
+This is a well-known style in Arabic, and we use it every day without noticing: "the whole neighborhood knows," "the school went on a trip." No one thinks the walls know.
+
+But leaving the word out has a benefit here beyond brevity. When you say "ask the town" without "the people of," it's as if you are saying: the news is so widespread that the town itself, with its houses and streets, bears witness. Ask anything there. And that is more convincing.
+
+The same goes for {{12:82|and the caravan}}, *al-'ir*. What's meant is the people traveling with it.
+
+And the painful part of the story is that this time they really were telling the truth, and their father didn't believe them. Because they had lied to him before, about Joseph. Whoever lies once finds that his truth afterwards does him no good.
+
+@@ salaman-salamun
+title: Salaman (سلامًا) and salamun (سلامٌ): two ways to say “peace”
+hook: The angels greeted Abraham with salaman, and he answered them with salamun. One vowel ending, and his reply came out better than their greeting.
+level: istinbat
+v: 51:25 | إِذْ دَخَلُوا عَلَيْهِ فَقَالُوا [سَلَامًا] قَالَ [سَلَامٌ] قَوْمٌ مُنْكَرُونَ
+src: al-Zamakhshari in "al-Kashshaf" on the ayah, Ibn al-Qayyim in "Bada'i' al-Fawa'id", and Ibn Kathir (the -un ending is stronger and more lasting than the -an ending, so his reply was better than their greeting).
+quiz: Why is Abraham's reply salamun, with the -un ending, considered better than salaman, with the -an ending? | *Because the noun sentence points to something firm and lasting | Because it is shorter | Because he said it louder
+---
+The angels came in to Abraham (Ibrahim, peace be upon him) in the form of guests and said: *salaman* (سلامًا), with an *-an* ending. The meaning understood is *nusallimu 'alayka salaman*, "we greet you with peace." In other words, a sentence with a verb in it.
+
+Abraham replied: *salamun* (سلامٌ), with a *-un* ending. The meaning understood is *salamun 'alaykum*, "peace be upon you." In other words, a noun sentence with no verb in it. Saheeh International: {{51:25|and said, "[We greet you with] peace." He answered, "[And upon you] peace}}. The words in its brackets fill in what the Arabic leaves understood.
+
+What's the difference? In Arabic, a sentence with a verb points to something that happens and renews, that may be and may stop. A noun sentence points to something firm and settled.
+
+So their greeting meant: we greet you now. And his reply meant: peace be upon you, firm and lasting.
+
+In other words, he answered them with something better than their greeting. And this is acting on the ayah: {{4:86|And when you are greeted with a greeting, greet [in return] with one better than it or [at least] return it}}.
+
+And he didn't know them, as his words show: {{51:25|[you are] a people unknown}}. That is, people who were strangers to him. Even so, he honored them in his reply before he honored them with his hospitality. And after that he went and brought them a fat calf.
+
+@@ amwal-anfus
+title: “With your wealth and your lives”
+hook: In the ayahs of jihad, wealth always comes before life. Except in one ayah: the ayah of the sale with Allah.
+level: istinbat
+v: 61:11 | وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِـ[أَمْوَالِكُمْ وَأَنْفُسِكُمْ]
+v: 9:111 | إِنَّ اللَّهَ اشْتَرَى مِنَ الْمُؤْمِنِينَ [أَنْفُسَهُمْ وَأَمْوَالَهُمْ] بِأَنَّ لَهُمُ الْجَنَّةَ
+src: Ibn al-Qayyim in "Bada'i' al-Fawa'id", al-Alusi in "Ruh al-Ma'ani", and Fadil al-Samarra'i in "al-Ta'bir al-Qur'ani".
+---
+When the Qur'an talks about jihad, it puts wealth first: {{61:11|strive in the cause of Allah with your wealth and your lives}}, {{8:72|fought with their wealth and lives in the cause of Allah}}. It is repeated many times.
+
+And yet life is more precious than wealth! They said the reason is: jihad begins with wealth before anything else: equipment, weapons, provisions. And those who can spend their wealth are more than those who can fight. And a person gives his wealth first, and his life last of all. So the order went from the easier to the harder.
+
+Then comes the ayah of At-Tawbah: {{9:111|Indeed, Allah has purchased from the believers their lives and their properties}}. Life comes first.
+
+Because the setting here is one of buying and selling, and in a sale you start with the most valuable goods. The Buyer is Allah, the price is Paradise, the first of the goods is the soul, and wealth follows it.
+
+So when the talk was about giving, it began with the easier. And when it was about the deal, it began with the more precious.
+
+@@ sina-nawm
+title: “Neither drowsiness overtakes Him nor sleep”
+hook: If sleep never comes to Him, surely drowsiness doesn't either. So why mention both, and why start with the lighter one?
+level: istinbat
+v: 2:255 | لَا تَأْخُذُهُ [سِنَةٌ] وَلَا [نَوْمٌ]
+src: al-Zamakhshari in "al-Kashshaf" on Ayat al-Kursi (the Verse of the Throne), Ibn 'Ashur, and Ibn Kathir.
+quiz: In the Verse of the Throne, sinah is: | *Drowsiness, the beginning of sleep | Deep sleep | A year of time
+---
+*Al-sinah* (السِّنة), with an *i* after the *s*, is drowsiness: that slackness that comes before sleep, when your eyes grow heavy. And sleep (*nawm*) is well known. (Not to be confused with *sanah*, "year," which is written with the same letters.)
+
+At first glance you'd say: if it had said "sleep does not overtake Him," that would be enough, and drowsiness all the more so. Or the opposite: start with sleep, because it is the stronger.
+
+But the order is deliberate. The ayah follows the order of reality: drowsiness comes first, then sleep. So it denied the first, then denied the second.
+
+And there's a finer meaning. If it had denied drowsiness only, someone might say: well, maybe sleep comes on suddenly without drowsiness, like someone overcome by sleep against his will. And if it had denied sleep only, he might say: maybe a light drowsiness comes that doesn't reach sleep. So it denied both, to close off every possibility.
+
+And it repeated *la*, "not," with each one: {{2:255|Neither drowsiness overtakes Him nor sleep}}, *la ta'khudhuhu sinatun wa la nawm*, so that each of them is denied on its own.
+
+And this sentence comes straight after {{2:255|the Ever-Living, the Sustainer of [all] existence}}, *al-Hayy al-Qayyum*. Al-Qayyum is the One who maintains everything and manages it. And the One who manages the whole universe is never unaware of it for a single moment.
+
+@@ fulk-iltifat
+title: “When you are in ships... and they sail with them”
+hook: The ayah is speaking to you: “enables you to travel... when you are”. Then suddenly it speaks about people who are absent: “they sail with them”. Who are they?
+level: istinbat
+v: 10:22 | هُوَ الَّذِي يُسَيِّرُكُمْ فِي الْبَرِّ وَالْبَحْرِ حَتَّى إِذَا [كُنْتُمْ] فِي الْفُلْكِ وَجَرَيْنَ [بِهِمْ] بِرِيحٍ طَيِّبَةٍ وَفَرِحُوا بِهَا
+src: al-Zamakhshari in "al-Kashshaf" on the ayah (its benefit is emphasis, as if He describes their state to others to make them marvel at it), and Ibn 'Ashur.
+---
+The ayah begins by addressing you: {{10:22|It is He who enables you to travel on land and sea until, when you are in ships}}. "You" is the one meant.
+
+And then: {{10:22|and they sail with them}}, {{10:22|and they rejoice therein}}. Now the talk is about "them." The same people, but the pronoun has changed from "you" to "they."
+
+This is the *iltifat*, the "turning," that we met in Al-Fatihah, but in reverse: there it went from speaking about Him to speaking to Him, and here from speaking to you to speaking about them.
+
+Al-Zamakhshari says: it's as if Allah is telling their story to others so that they will marvel at it. In other words: come and see what these people do.
+
+And what do they do? Finish the ayah. They set out to sea, delighted with the good wind. Then a storm wind came upon them, and waves from every side, and they were sure they would perish. So they called on Allah, sincere to Him: {{10:22|If You should save us from this, we will surely be among the thankful}}. And when He saved them, they went back to committing injustice on the earth.
+
+So when the talk reached this ugly behavior, He turned the face of the address away from them. As if they didn't deserve to be spoken to directly, and became a story told as a lesson.
+
+@@ abasa
+title: 'Abasa wa tawalla (عبس وتولى): “frowned and turned away”
+hook: The gentle rebuke is to the Prophet ﷺ, yet the first two ayahs come in the third person: 'abasa, “he frowned”, not 'abasta, “you frowned”.
+level: istinbat
+v: 80:1-3 | [عَبَسَ] وَتَوَلَّى أَنْ جَاءَهُ الْأَعْمَى [وَمَا يُدْرِيكَ] لَعَلَّهُ يَزَّكَّى
+src: al-Qurtubi in his tafsir, Ibn 'Ashur in "al-Tahrir wa al-Tanwir" at the start of the surah, and al-Alusi in "Ruh al-Ma'ani".
+---
+The Prophet ﷺ was talking with the leaders of Quraysh and was eager for them to accept Islam. Then 'Abdullah ibn Umm Maktum, who was blind, came to him asking him to teach him. The Prophet disliked being interrupted at that moment, it showed on his face, and he turned his attention away from him.
+
+The rebuke came down. But look at how it began: {{80:1|frowned and turned away}}, *'abasa wa tawalla*. It didn't say *'abasta wa tawallayta*, "you frowned and turned away." It spoke in the third person, as if about someone else. (Saheeh International writes "The Prophet frowned," supplying the subject; the Arabic just says "he frowned.")
+
+The scholars of tafsir said: this is gentleness in rebuke. Confronting someone directly with blame is heavy, so the start of the words came without confronting him.
+
+And in the third ayah it turns to direct address: {{80:3|But what would make you perceive, [O Muhammad], that perhaps he might be purified}}. Once the blame had passed, the direct address came, along with teaching and guidance.
+
+And notice too: the man is described as {{80:2|the blind man}}, *al-a'ma*. Not to belittle him, Allah forbid. The word explains his excuse: he couldn't see that you were busy, so he isn't to blame for interrupting.
+
+After that, the Prophet ﷺ used to honor him whenever he saw him. And this surah is one of the proofs that the Qur'an is not from him: no one writes a rebuke of himself and leaves it to be recited until the Day of Resurrection.
+
+@@ afa-allahu-anka
+title: “May Allah pardon you”
+hook: An ayah of rebuke. But before the rebuke came, the pardon came.
+level: thabit
+v: 9:43 | [عَفَا اللَّهُ عَنْكَ] لِمَ أَذِنْتَ لَهُمْ حَتَّى يَتَبَيَّنَ لَكَ الَّذِينَ صَدَقُوا وَتَعْلَمَ الْكَاذِبِينَ
+src: Ibn Kathir in his tafsir on the ayah (he reports from 'Awn ibn 'Abdullah: "Have you ever heard of a rebuke finer than this? He began with the pardon before the rebuke"), and al-Qurtubi.
+quiz: In the ayah “May Allah pardon you; why did you give them permission”, what came first? | *The pardon | The rebuke | The command
+---
+At the expedition of Tabuk, some of the hypocrites came to the Prophet ﷺ asking permission to stay behind and not go out, and they brought excuses. So he gave them permission.
+
+The ayah came down telling him: it would have been better to wait, so that the one who was truthful in his excuse would become clear to you from the liar.
+
+This is a rebuke. But look at the order of the words: {{9:43|May Allah pardon you, [O Muhammad]; why did you give them permission [to remain behind]?}}
+
+The pardon first. Before he heard the question {{9:43|why did you give them permission}}, he heard that he was pardoned.
+
+One of the early Muslims (the *salaf*) said of this ayah: "Have you ever heard of a rebuke finer than this? He began with the pardon before the rebuke."
+
+Imagine if it were the other way round: "Why did you give them permission... may Allah pardon you." His heart would be taken up with the rebuke until he reached the pardon. But Allah put His Prophet's heart at ease first.
+
+And this teaches you a way of speaking to the people you love: if you want to reproach someone, reassure them first. "I'm not upset with you, but why did you do that?" is completely different from "Why did you do that?"
+
+@@ mawt-hayat
+title: “Who created death and life”
+hook: Life comes first and death after it. But the ayah began with death.
+level: istinbat
+v: 67:2 | الَّذِي خَلَقَ [الْمَوْتَ] وَ[الْحَيَاةَ] لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا
+src: al-Qurtubi in his tafsir on the ayah, Ibn 'Ashur in "al-Tahrir wa al-Tanwir", and al-Zamakhshari.
+---
+In our lives, a person lives and then dies. So you'd expect "created life and death." But the ayah put death first: {{67:2|[He] who created death and life}}.
+
+The scholars of tafsir mentioned more than one reason:
+
+The first: death really does come first. Before life we were nothing, dust and a drop of fluid. The Qur'an says it: {{2:28|you were lifeless and He brought you to life}}. So the order is right even in time.
+
+The second, which is closest to the context of the ayah: the ayah talks about testing and doing deeds well. And the strongest thing that makes you improve your deeds is remembering death. Whoever keeps death before his eyes works as he should. So it put first the thing that moves you most.
+
+And the third: the surah is called Al-Mulk (The Sovereignty), and its opening is about Allah's sovereignty and power. And death points more clearly to His overpowering might and power. No king has ever managed to escape it.
+
+And notice the words {{67:2|created death}}. Death is created, a thing that has existence, not just a going-out of life. And this fits the authentic (*sahih*) hadith that death will be brought on the Day of Resurrection in the form of a ram and slaughtered.
+
+And the end of the ayah didn't say "most in deeds." It said {{67:2|best in deed}}, *ahsanu 'amala*. What's asked for is quality, not quantity.
+
+@@ inath-dhukur
+title: “He gives to whom He wills female [children]”
+hook: In a society that hated daughters and buried them, an ayah came down that mentioned females before males.
+level: istinbat
+v: 42:49 | يَهَبُ لِمَنْ يَشَاءُ [إِنَاثًا] وَيَهَبُ لِمَنْ يَشَاءُ [الذُّكُورَ]
+src: Ibn al-Qayyim in "Tuhfat al-Mawdud bi-Ahkam al-Mawlud" (he gave the reasons for putting females first), and al-Qurtubi in his tafsir.
+quiz: With which verb did the ayah describe the coming of daughters and sons? | *Yahab, “He gives as a gift” | Yarzuq, “He provides” | Yabtali, “He tests”
+---
+In the days before Islam (the *Jahiliyyah*), when one of the Arabs was given the news of a daughter, his face darkened and he hid from people. And some of them would bury her alive.
+
+Into that atmosphere the ayah came down, and it has three touches in it: {{42:49|He gives to whom He wills female [children], and He gives to whom He wills males}}.
+
+The first: the verb {{42:49|He gives}}, *yahabu*, from *hibah*, a gift. A daughter is a *hibah*, a gift from Allah. And what do you call someone who is upset at a gift from the King?
+
+The second: it put the females first. Ibn al-Qayyim mentioned, as the wisdom behind this, that it consoles them, because their families used to find their arrival a burden. It's as if the ayah says: this kind that you don't want is the one I mention first.
+
+The third: *inathan* (إناثا), "females," comes indefinite, while *al-dhukur* (الذكور), "the males," comes definite, with *al-*, "the." They said: since He put the males later in the order, He made up for it with the definite article, so each kind has its own distinction: the one by coming first, and the other by being definite. (Saheeh International writes both without "the," so this last point only shows in the Arabic.)
+
+And then the ayah went on through all the possibilities: He gives both together, or He leaves whom He wills barren. And it closed: {{42:50|Indeed, He is Knowing and Competent}}. He gives with knowledge, not by chance.

@@ -1,0 +1,371 @@
+@@ imlaq
+title: “We will provide for you and them”, “We provide for them and for you”
+hook: Two ayahs forbid killing children because of poverty. In one, the parents' provision comes first; in the other, the children's comes first.
+level: thabit
+v: 6:151 | وَلَا تَقْتُلُوا أَوْلَادَكُمْ [مِنْ إِمْلَاقٍ] نَحْنُ [نَرْزُقُكُمْ وَإِيَّاهُمْ]
+v: 17:31 | وَلَا تَقْتُلُوا أَوْلَادَكُمْ [خَشْيَةَ إِمْلَاقٍ] نَحْنُ [نَرْزُقُهُمْ وَإِيَّاكُمْ]
+src: Ibn Kathir in his tafsir on the ayah of Al-An'am, al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Zamakhshari.
+quiz: Khashyata imlaq, “for fear of poverty”, in Surah Al-Isra' means that the poverty: | *Hasn't come yet; they only fear it | Is already here | Has come and gone
+---
+*Imlaq* (إملاق) is poverty. The two ayahs are so alike that people memorizing the Qur'an mix them up. And the difference is in two words.
+
+The ayah of Al-An'am: {{6:151|do not kill your children out of poverty}}, *min imlaq*. That is, because of a poverty that is already here. The father really is poor, and his first worry is: where will my own food come from? So the promise begins with him: {{6:151|We will provide for you and them}}, *narzuqukum wa iyyahum*. We provide for you first, and for them along with you.
+
+The ayah of Al-Isra': {{17:31|for fear of poverty}}, *khashyata imlaq*. That is, fear of a poverty that might come. The father is getting by for now, but he's afraid that when the children come they'll eat up his provision and he'll be poor. His worry is their provision. So the promise begins with them: {{17:31|We provide for them and for you}}, *narzuquhum wa iyyakum*. Their provision is with Us, not with you, and you're provided for along with them.
+
+So for each father, the Qur'an reassured him about exactly the thing on his mind.
+
+And if you swapped the two phrases between the ayahs, each would come out wrong in its place.
+
+@@ infajarat-inbajasat
+title: Infajarat (انفجرت) and inbajasat (انبجست): burst out and began to flow
+hook: The same stone, the same staff, the same twelve springs. Once the water infajarat, “burst out”, and once it inbajasat, “began to flow”.
+level: istinbat
+v: 2:60 | وَإِذِ اسْتَسْقَى مُوسَى لِقَوْمِهِ فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ [فَانْفَجَرَتْ] مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا
+v: 7:160 | وَأَوْحَيْنَا إِلَى مُوسَى إِذِ اسْتَسْقَاهُ قَوْمُهُ أَنِ اضْرِبْ بِعَصَاكَ الْحَجَرَ [فَانْبَجَسَتْ] مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا
+src: al-Raghib in "al-Mufradat" (inbijas is mostly said of what comes out of something narrow), al-Khatib al-Iskafi in "Durrat al-Tanzil", and Ibn al-Zubayr al-Gharnati in "Milak al-Ta'wil".
+quiz: Which comes first, inbijas or infijar? | *Inbijas: at first the water comes out a little | Infijar | They happen together
+---
+*Inbijas* (انبجاس) is the first coming-out of the water, when it starts to come out a little from a narrow place. *Infijar* (انفجار) is when it bursts out with force and in abundance.
+
+So the two words describe the same event at two moments: the water began to seep out, and then it burst forth.
+
+So why did each surah take one moment?
+
+In Al-Baqarah, Moses (Musa, peace be upon him) is the one who asked for water: {{2:60|when Moses prayed for water for his people}}. And the whole context is a list of Allah's blessings on the Children of Israel, and after it: {{2:60|Eat and drink from the provision of Allah}}. So it suited it to mention the blessing in its fullest form: the bursting out, *fa-nfajarat*.
+
+In Al-A'raf, it was the people who asked Moses: {{7:160|when his people implored him for water}}. And the context mentions their failings and their stubbornness. So the lesser word came: the seeping out, *fa-nbajasat*. (Saheeh International renders both verbs "gushed forth," so the difference only shows in the Arabic.)
+
+In other words, when the one asking was a noble prophet and the setting was one of honor, the bigger description came. And when those asking were a people who fell short, the smaller description came. And both are true; each of them happened.
+
+@@ yudhabbihun
+title: Yudhabbihun (يذبحون) and wa-yudhabbihun (ويذبحون)
+hook: One waw, “and”, was added in Surah Ibrahim, and that waw turned one torment into two.
+level: thabit
+v: 2:49 | يَسُومُونَكُمْ سُوءَ الْعَذَابِ [يُذَبِّحُونَ] أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ
+v: 14:6 | يَسُومُونَكُمْ سُوءَ الْعَذَابِ [وَيُذَبِّحُونَ] أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ
+src: al-Zamakhshari in "al-Kashshaf" on the ayah of Ibrahim, al-Khatib al-Iskafi in "Durrat al-Tanzil", and Ibn Kathir.
+quiz: In Surah Ibrahim, the one speaking and listing the hardships is: | *Moses (peace be upon him) | Allah, glorified is He, directly | Pharaoh
+---
+The talk is about what Pharaoh used to do to the Children of Israel.
+
+In Al-Baqarah: {{2:49|who afflicted you with the worst torment, slaughtering your [newborn] sons}}. No *waw*. So the phrase *yudhabbihuna*, "slaughtering," explains the torment: what was this worst torment? It was that they slaughtered your sons. In other words, one thing.
+
+In Ibrahim: {{14:6|who were afflicting you with the worst torment and were slaughtering your [newborn] sons}}. With the *waw*, "and." And the waw joins one thing to another. So the meaning became: they tormented you terribly, and on top of that they slaughtered your sons. In other words, two things. (Saheeh International keeps the difference: "slaughtering" in one, "and were slaughtering" in the other.)
+
+Why? Look at who is speaking.
+
+In Al-Baqarah the speaker is Allah, glorified is He, reminding the Children of Israel of His favor. And the Most Generous doesn't list and detail everything when He reminds of a favor. So He mentioned the blessing of being saved from the torment, and explained what it was.
+
+In Ibrahim the speaker is Moses (Musa, peace be upon him), and just before that he had been commanded: {{14:5|remind them of the days of Allah}}. He wanted to stir their hearts to gratitude, so he listed the hardships for them one by one: you were in forced labor and humiliation, and you used to watch your children being slaughtered.
+
+@@ fakulu-wakulu
+title: “Enter... then eat” and “Dwell... and eat”
+hook: With “enter” came fa, “then”: fa-kulu. With “dwell” came wa, “and”: wa-kulu. The joining letter changed with the verb.
+level: thabit
+v: 2:58 | وَإِذْ قُلْنَا [ادْخُلُوا] هَذِهِ الْقَرْيَةَ [فَكُلُوا] مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا
+v: 7:161 | وَإِذْ قِيلَ لَهُمُ [اسْكُنُوا] هَذِهِ الْقَرْيَةَ [وَكُلُوا] مِنْهَا حَيْثُ شِئْتُمْ
+src: al-Zamakhshari in "al-Kashshaf", al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Kirmani in "Asrar al-Tikrar".
+---
+To understand it, you need to know the difference between two letters:
+
+**Fa** (ف) means order with an immediate follow-on: this happened, and right after it, that happened.
+
+**Wa** (و) means joining without order: this and that together.
+
+In Al-Baqarah the verb is *udkhulu*, "enter." And entering is a moment: you go in, and that's that. And eating can only come after entering. So *fa* came: enter, and then eat. {{2:58|Enter this city and eat from it wherever you will}}. (Saheeh International renders the *fa* here as "and," so the difference doesn't show in the English.)
+
+In Al-A'raf the verb is *uskunu*, "dwell." And dwelling isn't a moment; dwelling is a long stay. And eating doesn't come "after" dwelling; eating happens while you are dwelling. So *wa* came: {{7:161|Dwell in this city and eat from it}}, the two together.
+
+If it had said "dwell, then eat," the meaning would be: dwell, and when you've finished dwelling, eat. And that makes no sense.
+
+The same precision appears in the story of Adam. In Al-Baqarah: {{2:35|dwell, you and your wife, in Paradise and eat}}, with *wa* alongside dwelling.
+
+And there's another difference between the two ayahs: Al-Baqarah has *raghadan*, {{2:58|in [ease and] abundance}}, and Al-A'raf doesn't. Because Al-Baqarah is a setting for listing blessings, so it gave them in full, while Al-A'raf is a setting for reminding them of their failings, so it kept it short.
+
+@@ baladan-albalad
+title: Baladan (بلدا) and al-balad (البلد): “a city” and “this city”
+hook: Abraham prayed for Makkah twice. Once he said baladan, “a city”, and once al-balad, “the city”. Years passed between the two prayers.
+level: istinbat
+v: 2:126 | وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَذَا [بَلَدًا] آمِنًا
+v: 14:35 | وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَذَا [الْبَلَدَ] آمِنًا
+src: al-Zamakhshari in "al-Kashshaf", al-Khatib al-Iskafi in "Durrat al-Tanzil", and Ibn Kathir on the ayah of Ibrahim.
+quiz: When Abraham said “make this a secure city” with baladan, without “the”, the place was: | *A valley with no buildings | A big city | A small village with people in it
+---
+In Al-Baqarah: {{2:126|My Lord, make this a secure city}}. *Baladan*, "a city," is indefinite.
+
+In Ibrahim: {{14:35|My Lord, make this city [Makkah] secure}}. *Al-balad*, "the city," is definite.
+
+The scholars said the two prayers were made at two different times.
+
+The first was when Abraham (Ibrahim, peace be upon him) brought Hagar (Hajar) and Ishmael (Isma'il) and left them in the valley. There was nothing there, no houses and no people: {{14:37|in an uncultivated valley}}. So he prayed for two things in one sentence: make this place a city, and make it secure. He asked for the city and for safety together.
+
+The second was years later, when he came back and the tribe of Jurhum had come and settled, the place had been built up, and it had become a known city. So he said "this city," with *al-*, "the," because it now existed. And he asked for one thing for it: safety.
+
+So two letters, the *alif* and *lam* of *al-*, told you the history of Makkah: how it was an empty valley, and how it became a city.
+
+And both prayers were answered. It became a city, and it became secure.
+
+@@ rajul-aqsa
+title: “A man came from the farthest end of the city”
+hook: In Al-Qasas: “a man came from the farthest end of the city”. In Ya-Sin: “there came from the farthest end of the city a man”. What comes first, and why?
+level: istinbat
+v: 28:20 | وَجَاءَ [رَجُلٌ] مِنْ أَقْصَى الْمَدِينَةِ يَسْعَى قَالَ يَا مُوسَى إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ
+v: 36:20 | وَجَاءَ [مِنْ أَقْصَى الْمَدِينَةِ] رَجُلٌ يَسْعَى قَالَ يَا قَوْمِ اتَّبِعُوا الْمُرْسَلِينَ
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", and Fadil al-Samarra'i in "al-Ta'bir al-Qur'ani".
+---
+Two men, each of whom came running from the far end of a city. And the Qur'an described them with the same words, but in a different order.
+
+In the story of Moses (Musa, peace be upon him): {{28:20|And a man came from the farthest end of the city}}. "A man" comes first. Because what matters in that story is the man himself and the news he brought: the people are plotting against you, get out. The place he came from is a detail.
+
+In Surah Ya-Sin: {{36:20|And there came from the farthest end of the city a man}}. The place comes first. Because here, the place is what carries the meaning. (Saheeh International keeps the two orders exactly.)
+
+The story is about a town that three messengers came to, and its people rejected them. Then one man comes out of the farthest place in the city to defend them. Putting "the farthest end of the city" first tells you: the call reached the farthest point. The people at the center, where the messengers were, disbelieved, and the one at the far edge believed and came running.
+
+So the Qur'an puts first the thing it wants you to notice. The same words, with the spotlight on a different word each time.
+
+@@ azm-alumur
+title: Min 'azm al-umur (من عزم الأمور) and la-min 'azm al-umur (لمن عزم الأمور)
+hook: Patience over a calamity is “of the matters [requiring] determination”. Patience together with forgiveness is la-min, “indeed of” those matters. A lam was added, because the task is harder.
+level: istinbat
+v: 31:17 | وَاصْبِرْ عَلَى مَا أَصَابَكَ إِنَّ ذَلِكَ [مِنْ] عَزْمِ الْأُمُورِ
+v: 42:43 | وَلَمَنْ صَبَرَ وَغَفَرَ إِنَّ ذَلِكَ [لَمِنْ] عَزْمِ الْأُمُورِ
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Kirmani in "Asrar al-Tikrar fi al-Qur'an".
+quiz: Why was the lam of emphasis added in the ayah of Ash-Shura, la-min 'azm al-umur? | *Because it has patience plus forgiveness for the one who did wrong, and that is harder | Because the ayah is longer | Because it is in a Madinan surah
+---
+*'Azm al-umur* (عزم الأمور) means matters that need resolve and strength of will.
+
+In Luqman's advice to his son: {{31:17|and be patient over what befalls you}}. Patience over the calamities that befall you: illness, loss, hardship. He said of it: {{31:17|Indeed, [all] that is of the matters [requiring] determination}}, *inna dhalika min 'azm al-umur*.
+
+In Ash-Shura: {{42:43|And whoever is patient and forgives}}. Here there are two things: patience, and forgiveness with it. And the context is about someone who has wronged you, when you could take your due from him. So you are patient, and on top of that you forgive him. It said of it: {{42:43|indeed, that is of the matters [requiring] determination}}, *inna dhalika la-min 'azm al-umur*, with the added *la-*, the lam of emphasis, "indeed." (Saheeh International renders both endings alike, so the extra letter only shows in the Arabic.)
+
+And the difference is clear if you think about it. A calamity that comes to you by decree has no opponent in it for you. You're patient, and that's that. But when a human being like you hurts you, your soul boils and wants revenge. Holding that in, and pardoning while you are able to strike back, takes double the resolve.
+
+So when the effort grew, the emphasis grew. One letter measures for you how hard the deed is.
+
+@@ taqilun-tadhakkarun
+title: Ta'qilun (تعقلون), tadhakkarun (تذكرون), tattaqun (تتقون)
+hook: Three ayahs in a row hold ten commandments. Each ayah ends with a different word. Why not the same ending for all three?
+level: istinbat
+v: 6:151 | ذَلِكُمْ وَصَّاكُمْ بِهِ لَعَلَّكُمْ [تَعْقِلُونَ]
+v: 6:152 | ذَلِكُمْ وَصَّاكُمْ بِهِ لَعَلَّكُمْ [تَذَكَّرُونَ]
+v: 6:153 | ذَلِكُمْ وَصَّاكُمْ بِهِ لَعَلَّكُمْ [تَتَّقُونَ]
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", Ibn al-Zubayr al-Gharnati in "Milak al-Ta'wil", and Abu Hayyan in "al-Bahr al-Muhit".
+---
+These three ayahs of Surah Al-An'am bring together ten commandments. And each ayah has an ending that suits what is in it.
+
+**The first ayah** has five: do not associate anything with Him, be good to your parents, do not kill your children, do not approach immoralities, do not kill the soul. These are big, obvious things; any sane person knows how ugly they are. Whoever does them is as if he has no mind at all. So it ended: {{6:151|that you may use reason}}, *la'allakum ta'qilun*.
+
+**The second ayah** has four: the orphan's property, giving full measure and weight, justice in what you say, and keeping the covenant. These are finer matters; a person knows them but forgets them and grows lax about them when his interests are at stake. So they need constant reminding. So it ended: {{6:152|that you may remember}}, *la'allakum tadhakkarun*.
+
+**The third ayah** has one all-embracing commandment: follow My path and do not follow other ways. And whoever holds to the whole path is the one who has *taqwa*, who is mindful of Allah. So it ended: {{6:153|that you may become righteous}}, *la'allakum tattaqun*. (*Tattaqun* comes from *taqwa*; Saheeh International renders it "become righteous.")
+
+And notice the order: first you use your reason, then you remember, then you reach *taqwa*. Steps, each one building on the one before.
+
+@@ rajfa-sayha
+title: The earthquake “within their home”, the shriek “within their homes”
+hook: With al-rajfah, “the earthquake”, it said darihim, “their home”, singular. With al-sayhah, “the shriek”, it said diyarihim, “their homes”, plural. And it is the same people.
+level: istinbat
+v: 7:78 | فَأَخَذَتْهُمُ [الرَّجْفَةُ] فَأَصْبَحُوا فِي [دَارِهِمْ] جَاثِمِينَ
+v: 11:67 | وَأَخَذَ الَّذِينَ ظَلَمُوا [الصَّيْحَةُ] فَأَصْبَحُوا فِي [دِيَارِهِمْ] جَاثِمِينَ
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Kirmani in "Asrar al-Tikrar fi al-Qur'an".
+quiz: Why did diyarihim, “their homes”, come in the plural with the shriek? | *Because sound spreads and reaches every house | Because the shriek is lighter than the earthquake | Because the people were few
+---
+The talk is about the destruction of the people of Salih (peace be upon him). The Qur'an mentions their punishment in more than one surah. Once it calls it *al-rajfah*, "the earthquake," and once *al-sayhah*, "the shriek." And both happened: a terrible shriek that made the earth shake.
+
+What stands out is that the word after it changes along with it:
+
+With {{7:78|the earthquake}}, *al-rajfah*, it said: {{7:78|within their home}}, *fi darihim*. Singular. And *dar* here means the whole land, the way you'd say "the land (*dar*) of such-and-such a tribe." The earthquake is a quake that strikes the ground, and the ground beneath them is one. So the singular came.
+
+With {{11:67|the shriek}}, *al-sayhah*, it said: {{11:67|within their homes}}, *fi diyarihim*. Plural. The shriek is a sound, and sound spreads through the air, goes into every house on its own, and reaches every person wherever he is. So the plural came.
+
+And this rule runs through the whole Qur'an. In every place with "the earthquake" you find "their home," and in every place with "the shriek" you find "their homes." With the people of Salih and with the people of Shu'ayb.
+
+So whoever memorizes the Qur'an and knows this secret will never get it wrong.
+
+@@ ard-sama
+title: “Within the earth or within the heaven”
+hook: Not an atom's weight escapes Allah's knowledge. In Yunus the ayah begins with the earth, and in Saba' it begins with the heavens.
+level: istinbat
+v: 10:61 | وَمَا يَعْزُبُ عَنْ رَبِّكَ مِنْ مِثْقَالِ ذَرَّةٍ فِي [الْأَرْضِ] وَلَا فِي [السَّمَاءِ]
+v: 34:3 | لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي [السَّمَاوَاتِ] وَلَا فِي [الْأَرْضِ]
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Zamakhshari in "al-Kashshaf" on the ayah of Yunus.
+---
+*Ya'zub* (يعزب) means to be absent, to be hidden; Saheeh International renders it "absent." Both ayahs mean the same thing: not the smallest thing is hidden from Allah. But the order is different.
+
+The Qur'an usually puts the heavens before the earth. And the ayah of Saba' follows that habit: {{34:3|Not absent from Him is an atom's weight within the heavens or within the earth}}. Its context is about the Hour and knowledge of the unseen, with the disbelievers saying the Hour will not come to us. And the unseen is a matter from above.
+
+The ayah of Yunus reversed it: {{10:61|within the earth or within the heaven}}. Why?
+
+Read the start of the ayah: {{10:61|you are not [engaged] in any matter or recite any of the Qur'an and you [people] do not do any deed except that We are witness over you}}. The whole talk is about what people do. And where are people? On the earth. So since the talk was about the people of the earth and their deeds, it began with the earth.
+
+It's as if the ayah is telling you: the deed you do here, in this very place of yours, is not hidden. And then it widened: nor anything in the heaven either.
+
+The order follows the subject the ayah is talking about.
+
+@@ ashudda-istawa
+title: “Reached his full strength... and was [mentally] mature”
+hook: About Joseph: “when Joseph reached maturity”. About Moses: “when he attained his full strength and was [mentally] mature”. One word was added for Moses.
+level: istinbat
+note: Explaining istawa as reaching the age of forty is reported from Ibn 'Abbas, Mujahid and others, and there are other views on the exact age.
+v: 12:22 | وَلَمَّا بَلَغَ أَشُدَّهُ آتَيْنَاهُ حُكْمًا وَعِلْمًا
+v: 28:14 | وَلَمَّا بَلَغَ أَشُدَّهُ [وَاسْتَوَى] آتَيْنَاهُ حُكْمًا وَعِلْمًا
+src: Ibn Kathir in his tafsir on the ayah of Al-Qasas, al-Kirmani in "Asrar al-Tikrar fi al-Qur'an", and al-Khatib al-Iskafi.
+---
+The two ayahs are almost copies of each other. The first is about Joseph (Yusuf) and the second about Moses (Musa), peace be upon them. And the difference is one word: {{28:14|and was [mentally] mature}}, *wa-stawa*.
+
+*Balagha ashuddahu* (بلغ أشده) means he reached the age of strength, when the body is fully formed. And *istawa* (استوى) adds something to it: his mind was complete and he was fully mature. Many scholars of tafsir said that is the age of forty. (In English, Saheeh International writes "reached maturity" for Joseph and "attained his full strength" for Moses, though the Arabic phrase is identical in both.)
+
+So why was it added for Moses?
+
+They said: Joseph (peace be upon him) received revelation when he was young. From the time he was in the well: {{12:15|But We inspired to him, "You will surely inform them [someday] about this affair of theirs}}. So when he reached his full strength he was already prepared, and didn't need to wait any longer.
+
+As for Moses (peace be upon him), after he reached his full strength, long events happened to him: he killed the man, fled to Madyan, and worked there for years. And the message only came to him as he was returning with his family, once he had fully matured. So *wa-stawa* came to tell you: wait, there's still another stage.
+
+One word summed up the difference between the life stories of two prophets.
+
+@@ naf-darr
+title: “Benefit or harm”, “harm or benefit”
+hook: The Prophet says “I hold not for myself” in two ayahs. Once benefit comes first, and once harm comes first.
+level: istinbat
+v: 7:188 | قُلْ لَا أَمْلِكُ لِنَفْسِي [نَفْعًا وَلَا ضَرًّا] إِلَّا مَا شَاءَ اللَّهُ وَلَوْ كُنْتُ أَعْلَمُ الْغَيْبَ لَاسْتَكْثَرْتُ مِنَ الْخَيْرِ
+v: 10:49 | قُلْ لَا أَمْلِكُ لِنَفْسِي [ضَرًّا وَلَا نَفْعًا] إِلَّا مَا شَاءَ اللَّهُ
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Kirmani in "Asrar al-Tikrar fi al-Qur'an".
+quiz: In Surah Yunus, harm comes first because what came just before it was: | *The disbelievers demanding that the punishment be hurried | A question about the spoils of war | Talk about Paradise
+---
+The same sentence, and the two words have swapped places. And the reason lies in what surrounds each ayah.
+
+The ayah of Al-A'raf: the context is knowledge of the unseen. And the ayah continues: {{7:188|And if I knew the unseen, I could have acquired much wealth}} (the Arabic literally says "I would have gained much good"). The talk is about gaining good and getting more of it. So benefit came first: {{7:188|I hold not for myself [the power of] benefit or harm}}.
+
+The ayah of Yunus: just before it, the disbelievers are throwing out a challenge: {{10:48|And they say, "When is [the fulfillment of] this promise, if you should be truthful}}. Meaning: where is this punishment you keep threatening us with? Bring it! So the answer came: I don't even have the power of harm over myself, so how could I bring it down on you? So harm came first: {{10:49|I possess not for myself any harm or benefit}}.
+
+In other words, each ayah began with the thing the question was about.
+
+And this is a method that helps you memorize and understand at the same time: when you get two similar ayahs mixed up, don't try to memorize the difference by rote. Go back an ayah and forward an ayah, and you'll find the reason written right in front of you.
+
+@@ yafalu-yakhluqu
+title: “He does what He wills”, “He creates what He wills”
+hook: Zechariah marveled at being promised a son, and Mary marveled at being promised a son. The answer to Zechariah: “He does”. And to Mary: “He creates”.
+level: istinbat
+v: 3:40 | قَالَ كَذَلِكَ اللَّهُ [يَفْعَلُ] مَا يَشَاءُ
+v: 3:47 | قَالَ كَذَلِكِ اللَّهُ [يَخْلُقُ] مَا يَشَاءُ
+src: al-Zamakhshari in "al-Kashshaf", Ibn 'Ashur in "al-Tahrir wa al-Tanwir" on the two ayahs of Ali 'Imran, and al-Khatib al-Iskafi.
+quiz: Why was Mary told “He creates what He wills” and not “He does”? | *Because birth without a father is a new creation with no precedent | Only because Mary was not married | For variety in the wording
+---
+In Surah Ali 'Imran there are two stories, one after the other, and two glad tidings of a child.
+
+Zechariah (Zakariyya, peace be upon him) was given the glad tidings of John (Yahya). And he marveled: I am an old man and my wife is barren! So the answer came: {{3:40|Such is Allah; He does what He wills}}.
+
+Mary (Maryam, peace be upon her) was given the glad tidings of Jesus (Isa). And she marveled: how, when no man has touched me? So the answer came: {{3:47|Such is Allah; He creates what He wills}}.
+
+The difference between the two cases is big. Zechariah and his wife are a married couple, and the usual means are there: a father and a mother. The only strange thing is that they are old. So this is an amazing "doing," but in the familiar way.
+
+With Mary there is no father at all. The usual means isn't there. This isn't doing something on an earlier pattern; it is bringing into being with no precedent. So the stronger verb came: *yakhluqu*, "He creates."
+
+And this word holds an early answer to those who went to extremes about Jesus (peace be upon him): he is created; Allah created him. And the ayah said it from the very moment of the glad tidings.
+
+@@ ajib-ujab
+title: 'Ajib (عجيب) and 'ujab (عجاب): amazing and astonishing
+hook: Sarah, told of a child in her old age, said “an amazing thing” ('ajib). The idol-worshippers, hearing the call to Allah's oneness, said “a curious thing” ('ujab).
+level: istinbat
+v: 11:72 | قَالَتْ يَا وَيْلَتَى أَأَلِدُ وَأَنَا عَجُوزٌ وَهَذَا بَعْلِي شَيْخًا إِنَّ هَذَا لَشَيْءٌ [عَجِيبٌ]
+v: 38:5 | أَجَعَلَ الْآلِهَةَ إِلَهًا وَاحِدًا إِنَّ هَذَا لَشَيْءٌ [عُجَابٌ]
+src: al-Zamakhshari in "al-Kashshaf" on the ayah of Sad ('ujab is more intense than 'ajib), and Fadil al-Samarra'i in "Lamasat Bayaniyyah".
+---
+*'Ajib* (عجيب) and *'ujab* (عجاب) come from the same root. But *'ujab* is on a pattern that carries exaggeration, like *kabir*, "big," and *kubar*, "enormous," or *tawil*, "tall," and *tuwal*, "towering." So it means extremely strange, beyond all limits.
+
+Sarah, the wife of Abraham (Ibrahim, peace be upon him), was given the news of a child when she was an old woman and her husband an old man. Something truly against the normal course of things. So she said: {{11:72|Indeed, this is an amazing thing}}, *la-shay'un 'ajib*. She described it for what it was, without adding anything.
+
+The disbelievers of Quraysh heard the Prophet ﷺ calling them to worship one God. And that is the clearest thing in existence and the closest to reason. But they said: {{38:5|Indeed, this is a curious thing}}, *la-shay'un 'ujab*. They used the form of exaggeration!
+
+See the irony. The thing that really was against the normal course was called *'ajib*. And the thing with no strangeness in it at all was called *'ujab*.
+
+So the word here doesn't describe tawhid, the belief in one God; it describes their own minds. They had grown so used to hundreds of idols that one God seemed stranger to them than an old woman giving birth.
+
+And the Qur'an reported their word just as it was, exaggeration and all, so that you can see how they thought. (Saheeh International's "amazing" and "curious" don't carry the difference in strength, so the point lives in the Arabic forms.)
+
+@@ bighayr-alhaqq
+title: Bi-ghayri al-haqq (بغير الحق) and bi-ghayri haqq (بغير حق): “without right”
+hook: There is never any “right” to kill prophets. So why is it once bi-ghayri al-haqq, with “the”, and once bi-ghayri haqq, without it?
+level: istinbat
+v: 2:61 | وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ [الْحَقِّ]
+v: 3:21 | وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ [حَقٍّ]
+src: al-Khatib al-Iskafi in "Durrat al-Tanzil", al-Zamakhshari in "al-Kashshaf", and Fadil al-Samarra'i in "al-Ta'bir al-Qur'ani".
+---
+The talk is about the Children of Israel, who killed their prophets. And of course no prophet is ever killed "rightly." So the phrase "without right" isn't there to separate one killing from another; it is there to condemn them: even by their own law they had no justification.
+
+But its form changed:
+
+{{2:61|killed the prophets without right}}: in Arabic *bi-ghayri al-haqq*, with *al-*, "the." That is, the known, specified right that permits killing under the law: legal retribution and the like. So the meaning is: they killed them without the known lawful cause.
+
+{{3:21|kill the prophets without right}}: in Arabic *bi-ghayri haqq*, indefinite. And an indefinite word in a negative sentence covers everything. So the meaning is: without any right of any kind. No lawful cause, no semblance of a cause, not even an excuse they could cling to. (Saheeh International renders both as "without right," so the difference only shows in the Arabic.)
+
+So the second is harsher in its condemnation than the first.
+
+And this fits the context. The ayah of Al-Baqarah tells their ancient history within a long story. And the ayahs of Ali 'Imran come in a context of severe warning, and also say: {{3:21|and kill those who order justice from among the people}}. So when the warning grew severe, the harsher wording came.
+
+@@ taku-takun
+title: Wa la taku (ولا تك) and wa la takun (ولا تكن): “do not be”
+hook: “Do not be in distress” comes in An-Nahl as wa la taku, and in An-Naml as wa la takun. The n was dropped in one and kept in the other.
+level: istinbat
+note: Dropping the n of *takun* is allowed in Arabic, to lighten the word. Linking it to the reason for the revelation is a deduction mentioned by al-Kirmani and others.
+v: 16:127 | وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا [تَكُ] فِي ضَيْقٍ مِمَّا يَمْكُرُونَ
+v: 27:70 | وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا [تَكُنْ] فِي ضَيْقٍ مِمَّا يَمْكُرُونَ
+src: al-Kirmani in "Asrar al-Tikrar fi al-Qur'an", Fadil al-Samarra'i in "al-Ta'bir al-Qur'ani", and the reason for the revelation of the end of An-Nahl in Ibn Kathir.
+quiz: Dropping the n in wa la taku fi dayq suggests: | *Denying all distress, even the smallest bit of it | That the distress has to stay | That the words don't matter
+---
+In Arabic, the verb *takun* (تكن), "be," may drop its *n* and become *taku* (تك). And dropping it gives the word lightness and speed.
+
+In Surah An-Nahl: {{16:127|and do not be in distress}}, *wa la taku fi dayq*. The *n* is dropped.
+
+In Surah An-Naml: {{27:70|or be in distress}}, *wa la takun fi dayq*. The *n* stays. (Saheeh International words the two ayahs a little differently, but the change from *taku* to *takun* doesn't show in English.)
+
+The reports say the end of Surah An-Nahl came down after the Battle of Uhud, when the Prophet ﷺ saw his uncle Hamzah killed and his body mutilated. It was one of the hardest moments ever to weigh on his heart. And the words just before say: {{16:127|And be patient, [O Muhammad], and your patience is not but through Allah}}.
+
+So the forbidding of distress came at its very fullest. Even the verb itself had a letter clipped from it. As if the meaning is: let there be no distress at all in your chest, not even a little. And comfort that comes quicker and lighter is closer to a wounded heart.
+
+In An-Naml, the context is an ordinary debate with those who deny the resurrection. There is no painful event of that size. So the verb came complete, with its *n*.
+
+So the bigger the wound, the gentler the word.
+
+@@ salam-yahya-isa
+title: Salamun (سلام) and al-salam (السلام): peace upon John, peace upon Jesus
+hook: About John: “And peace be upon him”, with salamun, indefinite. Jesus says: “And peace is on me”, with al-salam, definite. And there is a difference between them.
+level: istinbat
+v: 19:15 | [وَسَلَامٌ] عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا
+v: 19:33 | [وَالسَّلَامُ] عَلَيَّ يَوْمَ وُلِدْتُ وَيَوْمَ أَمُوتُ وَيَوْمَ أُبْعَثُ حَيًّا
+src: al-Zamakhshari in "al-Kashshaf" on the ayahs of Maryam, Ibn 'Ashur in "al-Tahrir wa al-Tanwir", and al-Qurtubi.
+---
+In Surah Maryam comes the story of John (Yahya), and after it the story of Jesus (Isa), peace be upon them. And each story has peace in three places: the day of birth, the day of death and the day of resurrection. And these are the three hardest moments a person goes through.
+
+With John: {{19:15|And peace be upon him}}, *wa salamun 'alayhi*. The speaker is Allah, glorified is He, greeting His servant with peace. And *salam* came indefinite. The indefinite here is for greatness: a tremendous peace beyond description. And a single peace from Allah is enough and more than enough.
+
+With Jesus: {{19:33|And peace is on me}}, *wa al-salamu 'alayya*. The speaker is Jesus himself, a baby in the cradle. And *al-salam* came definite, with *al-*, "the."
+
+They mentioned two meanings for this definiteness. The first: the *al-* points back to a peace already mentioned, meaning: the peace that was given to John a moment ago, I too have the like of it. The second: since he was the one speaking about himself, he didn't magnify his own peace by making it indefinite, and instead asked for peace in all its kinds.
+
+And in the words of Jesus there is an answer to those who accused his mother. When the baby says {{19:33|peace is on me the day I was born}}, it means: my birth was sound, with nothing shameful in it.
+
+And there's an answer to those who later made him a god: he said {{19:33|the day I will die}}. Whoever dies cannot be a god.
+
+@@ uhilla
+title: “Dedicated to other than Allah”: where does bihi go?
+hook: The ban on what is slaughtered for other than Allah comes four times. In Al-Baqarah, bihi, “over it”, comes early. In the other three it comes at the end.
+level: istinbat
+v: 2:173 | وَمَا أُهِلَّ [بِهِ] لِغَيْرِ اللَّهِ
+v: 5:3 | وَمَا أُهِلَّ لِغَيْرِ اللَّهِ [بِهِ]
+src: al-Kirmani in "Asrar al-Tikrar fi al-Qur'an", and al-Khatib al-Iskafi in "Durrat al-Tanzil".
+---
+*Uhilla* (أهل) means a voice was raised. They used to raise their voices with the name of the idol when they slaughtered. So the ayah forbids what has been slaughtered with a name other than Allah's pronounced over it.
+
+The sentence comes in four surahs: Al-Baqarah, Al-Ma'idah, Al-An'am and An-Nahl.
+
+In Al-Baqarah: {{2:173|and that which has been dedicated to other than Allah}}, in Arabic *wa ma uhilla bihi li-ghayri Allah*, literally "and what has had raised over it [a name] other than Allah's." *Bihi*, "over it," comes right next to the verb.
+
+In the other three: {{5:3|and that which has been dedicated to other than Allah}}, in Arabic *wa ma uhilla li-ghayri Allahi bihi*, literally "and what has had raised for other than Allah, over it." *Bihi* comes at the end. (Saheeh International uses the same English in all four places, so the word order only shows in the Arabic.)
+
+They said: the basic rule of word order is that a preposition tied to the verb comes next to it: *uhilla bihi*. And Al-Baqarah is the first of these places in the order of the mushaf, so it came on the basic pattern.
+
+In the places after it, {{5:3|to other than Allah}}, *li-ghayri Allah*, was brought forward, because it is the cause of the prohibition and the thing being condemned. So once you have learned the ruling the first time, in its normal order, the focus in the following times shifts to the reason: the problem is that it was "for other than Allah."
+
+And the Qur'an often goes this way: the first time it gives you the sentence in its basic form, and after that it brings the most important thing forward.
