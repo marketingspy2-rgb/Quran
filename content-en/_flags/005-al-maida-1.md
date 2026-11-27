@@ -1,0 +1,11 @@
+- [ruling] 5:1 contracts: al-Sa'di's scope (with Allah, the Messenger, parents and relatives) and the Arabic's list (family, friends, buying, renting, work). Translated as is.
+- [ruling] 5:2 not letting hatred of Quraysh lead to transgression; cooperation in righteousness; al-Sa'di's definition of *birr*. Translated as is.
+- [ruling] 5:3 forbidden foods (Saheeh token); al-Sa'di "Allah does not forbid... except to protect His servants". Translated as is.
+- [hadith] 5:3 'Umar and the Jewish man (Ibn Kathir; origin in the two Sahihs): "It came down on the evening of 'Arafah, on a Friday." "'Arafah (the great day of Hajj)" glossed.
+- [aqidah] 5:3 al-Sa'di "the Book and the Sunnah are entirely sufficient... its foundations and its branches"; "No one needs to add to it or take anything away from it." Translated as is.
+- [ruling] 5:4 hunting with trained dogs and falcons: send it, mention Allah's name, it holds the game for you not for itself; if found alive, slaughter it; "the scholars have details on these conditions". Translated precisely.
+- [ruling] 5:5 food of the People of the Scripture lawful; chaste women of the People of the Scripture (Saheeh token only, not discussed).
+- [ruling] 5:6 ablution: the four acts, order held by al-Sa'di and a group of scholars as the stronger view with his evidence (the wiped head placed between washed limbs), "some scholars consider the order a sunnah (recommended), not an obligation"; tayammum when there is no water or using it would harm through illness; the editorial note on jurists' differences kept. Translated precisely.
+- [ruling] 5:8 justice even toward one you dislike; al-Sa'di "even if he is a disbeliever or an innovator in religion, justice toward him is obligatory". Translated as is.
+- [other] "Al-'Uqud" (The Contracts) and "Al-Ahbar" (The Scholars) as other names of the surah, from al-Biqa'i: glosses added.
+- [other] Unmarked «» quotes made tokens: 5:115 (the table), 5:24 (teaser), and prose repeats of 5:1-11. ⟨VERSE 5:10 (or 5:86, 57:19)⟩ resolved to 5:10 from context.

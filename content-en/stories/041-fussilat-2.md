@@ -170,7 +170,7 @@ And the cure: {{41:36|then seek refuge in Allah}}. Say: I seek refuge with Allah
 
 ## Prostrate
 
-{{41:37|And of His signs are the night and day and the sun and moon. Do not prostrate to the sun or to the moon, but prostate to Allah, who created them, if it should be Him that you worship}}
+{{41:37|And of His signs are the night and day and the sun and moon. Do not prostrate to the sun or to the moon, but prostrate to Allah, who created them, if it should be Him that you worship}}
 
 {{41:38|But if they are arrogant - then those who are near your Lord exalt Him by night and by day, and they do not become weary}}
 

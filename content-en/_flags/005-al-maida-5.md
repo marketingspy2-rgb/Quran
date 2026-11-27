@@ -1,0 +1,12 @@
+- [aqidah] 5:72-76 Jesus is a servant; "They both used to eat food" as proof they were "two servants, poor and in need" (al-Sa'di); "God is not in need". Translated as is.
+- [aqidah] 5:75 Mary *siddiqah* (Saheeh "a supporter of truth"), short gloss added; al-Sa'di "the highest of creation in rank after the prophets".
+- [aqidah] 5:77 *ghuluw*: the Arabic applies it to shaykhs and to calling on a saint (wali) instead of Allah, "and that is shirk". Translated as is.
+- [ruling] 5:78-79 objecting to wrongdoing (al-Sa'di's harms of silence); the editorial note on conditions and levels (hand, tongue, heart) kept.
+- [aqidah] 5:82 nearness and enmity of Jews, polytheists and Christians: Saheeh token; the Arabic's editorial note restricting it to the prevailing state and to those with the qualities kept. Sensitive passage.
+- [hadith] 5:83 reports that it came down about the Negus or his delegation, or about all who have these qualities: translated as the Arabic gives them.
+- [ruling] 5:87 forbidding oneself something lawful: it does not become haram; al-Sa'di's view that eating it then requires an oath's expiation, "a matter on which the scholars differ"; declaring one's wife forbidden "has a different ruling, which the people of knowledge should be asked about". Translated precisely.
+- [ruling] 5:89 *laghw* oaths ("No, by Allah," "Yes, by Allah") not held to account; deliberate oath broken: feed ten needy, or clothe them, or free a slave, else fast three days. Translated precisely.
+- [ruling] 5:90-91 wine, gambling, stone altars, divining arrows; "so avoid it... Don't sit where it is"; 'Umar "We have desisted" (Ibn Kathir). Saheeh's spelling "alters" kept in the token as Saheeh has it.
+- [ruling] 5:93 those who died before the prohibition and used to drink have nothing against them. Translated as is.
+- [ruling] 5:94-96 hunting game in ihram forbidden, the penalty (Saheeh token), sea game lawful. "ihram" glossed.
+- [other] Unmarked «» quotes made tokens: 5:54 (twice), 5:67 (intro), 6:14, 5:1, 5:97 and 5:101 (teaser), and prose repeats of 5:72-96. ⟨VERSE 5:10 (or 5:86, 57:19)⟩ resolved to 5:86 from context.
