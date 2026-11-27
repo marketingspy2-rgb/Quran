@@ -1,4 +1,3 @@
-- [other] 5.body: the prep marked «قَالُوا سَمِعْنَا وَأَطَعْنَا» as ⟨VERSE 4:46⟩, but the context is the end of Al-Baqarah. Rendered as {{2:285|they say, "We hear and we obey}}, so the checker still reports "ayah 4:46 ... no token" for this unit. The marker needs fixing to 2:285.
 - [attribute] 8.body: al-Muyassar's note that "In Your hand is [all] good" affirms the attribute of the Hand for Allah "in the way that befits Him": rendered literally ("affirms the attribute of the Hand for Allah, in the way that befits Him").
 - [term] 7.body: *tawassul* (drawing near through a means, here through the blessing of faith) and *taqwa* kept with short English explanations.
 - [arabic] 12.body: *ribbiyyun* is explained by al-Sa'di as large groups of followers raised by the prophets; Saheeh International has "religious scholars". Token kept exact, with a note in prose that Saheeh renders it "religious scholars".
