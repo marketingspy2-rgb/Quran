@@ -1,0 +1,8 @@
+- [aqidah] 7:172 the covenant: the Arabic's two views (real bringing-out of the descendants, with hadiths Ibn Kathir mentions, vs al-Sa'di's fitrah reading); editorial note kept. *fitrah* glossed once as "the natural disposition a person is created with".
+- [aqidah] 7:169 "It will be forgiven for us": the Arabic's paragraph that the persistent sinner is under Allah's will (forgive or punish). Translated as is. Please check the wording.
+- [attribute] 7:180 "the best names": examples Ya Razzaq / Ya Ghafur / Ya Shafi transliterated with glosses; al-Sa'di's criterion "every name that points to an attribute of great perfection". 7:183 "my plan is firm" (Allah's *kayd*): Saheeh token only, no comment in the Arabic. 7:182 *istidraj* given as "step-by-step leading on".
+- [ruling] 7:163 tricks to get round the haram (the Sabbath pits and nets) and the modern application; 7:164 enjoining good "to be absolved before your Lord". Translated as is.
+- [other] Fate of the silent group (al-Sa'di: saved) and the unnamed man of 7:175 (Bal'am ibn Ba'ura' named only in the editorial note, as in the Arabic): notes kept.
+- [other] 7:166 "Be apes, despised": only in tokens, no comment in the Arabic.
+- [arabic] *yumassikuna* (doubled s, يُمسّكون) and *insalakha* (snake shedding its skin): explained as the Arabic does; Saheeh tokens unchanged.
+- [other] Unmarked ayahs made tokens: 7:156, 7:28, 7:70, 8:22, 7:159, 7:187, 7:199, plus all «» prose quotes of 7:163-185. 7:183 chosen over 68:45 (context).

@@ -1,0 +1,7 @@
+- [ruling] 8:41 the fifth of the spoils: "one fifth goes to these categories, the rest to the fighters"; al-Sa'di "paying the fifth in its proper way a condition of faith". Translated as is.
+- [ruling] 8:58 treaties: the Arabic's explanation (if clear signs of betrayal appear, the treaty is openly ended; otherwise it must be kept to its term) and al-Sa'di's "not lawful to act treacherously... until you inform them"; editorial note kept. 8:57 "disperse by [means of] them those behind them" only in the verse block.
+- [aqidah] Iblees appearing at Badr in the form of Suraqah ibn Malik (al-Sa'di, with his second possibility); editorial note kept.
+- [aqidah] 8:53 blessings removed only when people change; the Arabic's addition that loss can be a test of a righteous servant, not a punishment. Translated as is.
+- [arabic] 8:46 *rihukum*, literally "your wind": Saheeh "your strength" kept in the token; literal meaning explained with the Saheeh pattern, since the Arabic's sailing-ship image depends on it.
+- [other] Badr term "the day of criterion" (*yawm al-furqan*) and al-Sa'di's line as in work/prophets/muhammad-madinah.md.
+- [other] Unmarked ayahs made tokens: 8:24, 8:1, 12:21, 14:22, 13:11, 8:22, 8:60, 8:61, plus all «» prose quotes of 8:41-58 (8:45-46 and 8:55-56 quoted together as ranges). 8:51 chosen over 3:182 (context).

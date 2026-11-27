@@ -1,0 +1,10 @@
+- [ruling] 8:15-16 fleeing from the advancing army "one of the greatest of the major sins" (al-Sa'di), with the two exceptions. Translated as is.
+- [ruling] 8:1 the spoils "for Allah and the Messenger"; al-Sa'di's definition of *anfal* (spoils granted to this ummah from the wealth of the disbelievers). Translated as is.
+- [other] 8:12 "strike [them] upon the necks and strike from them every fingertip": only in the verse block, no comment in the Arabic.
+- [hadith] The Prophet's ﷺ supplication at Badr (hadith of 'Umar, Sahih Muslim via Ibn Kathir): wording aligned with work/prophets/muhammad-madinah.md; editorial note kept. 'Ubadah's account and Sa'd's sword given as in the Arabic ("other authentic reports"), no reference numbers.
+- [hadith] "May the faces be disfigured" (*shahat al-wujuh*), from Ibn Kathir, no grading in the Arabic.
+- [source] Al-Biqa'i's reports of Al-Anfal recited in the conquests through Sayf ibn 'Umar (weak): editorial note kept.
+- [arabic] 8:7 *ghayr dhat al-shawkah*: Saheeh "the unarmed one" kept; explained that *dhat al-shawkah* ("with the thorn") is the armed army, as the Arabic explains.
+- [arabic] 8:19 *tastaftihu... al-fath*: Saheeh "seek the victory - the defeat has come to you" kept; added a short note that the Arabic uses one root in both halves, so the Arabic's "you asked for the fath? here it is" still reads. Please check.
+- [aqidah] 8:19 Allah's being "with the believers" according to their deeds of faith (al-Sa'di): translated as is.
+- [other] Unmarked ayahs made tokens: 8:17, 8:10, 8:41 ("the day of criterion"), 8:24, plus all «» prose quotes of 8:1-19.
