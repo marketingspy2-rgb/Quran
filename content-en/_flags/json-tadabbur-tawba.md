@@ -11,3 +11,4 @@
 - [arabic] 6.tadabbur: التوابين word-form point (repeated repentance) carried by Saheeh's "constantly repentant".
 - [term] 2.tadabbur: التوفيق rendered "tawfiq (success and help from Allah)"; 4.tadabbur and 20.tadabbur: التقوى as "taqwa (mindfulness of Allah)".
 - [other] 10.amal: "even a single riyal" kept (Gulf currency).
+- [other] review json-j20: 3.surah corrected from "Al 'Imran" to "Ali 'Imran" per surahs.json
