@@ -1,0 +1,17 @@
+- [ruling] 2:215 spending: al-Sa'di "those with the greatest right over you, and they are the parents"; "the first people you spend on: your father and your mother". Translated as is.
+- [ruling] 2:216-217 fighting enjoined; fighting in the sacred month; editorial note on the expedition of 'Abdullah ibn Jahsh and the disagreement over abrogation kept. *Fitnah* (Saheeh leaves it untranslated) given a short neutral gloss "trial, persecution, turmoil" (my addition).
+- [ruling] 2:219 wine and gambling: al-Sa'di "a step toward forbidding them"; the final prohibition in Al-Ma'idah (5:90 "so avoid it"); 'Umar "We have stopped" (no source in the Arabic). *Al-'afw* ("the excess") with al-Sa'di's definition. Translated as is.
+- [ruling] 2:220 orphans: mixing food and living with them; al-Sa'di's report that they separated their food. Translated as is.
+- [ruling] 2:221 marriage to polytheists; exception of women of the People of the Scripture (5:5); "a Muslim woman never marries a man who isn't a Muslim ... general, with no exception" (al-Sa'di). Translated as is.
+- [ruling] 2:222-223 menstruation: "only one thing is forbidden: marital relations ... you eat with her, sit with her, and sleep beside her"; the editorial note on the hadith of 'A'ishah's lap; *harth* (Saheeh "a place of sowing of seed") explained as land you plant; the note that this was presented briefly and modestly. Translated as is, modestly.
+- [ruling] 2:224-225 oaths: "make the expiation for your oath, and do the good thing"; unintentional oath "no, by Allah, and yes, by Allah". Translated as is.
+- [ruling] 2:226 *ila'* (swearing off one's wife): "four months at the most, then he either comes back to her or divorces her" (the word *ila'* not named, as in the Arabic).
+- [ruling] 2:228 waiting period of "three periods" (Saheeh; the Arabic *quru'* not discussed); rights "according to what is customary ... in that land and that time" (al-Sa'di); the degree = "the responsibility of being in charge (*qiwamah*)"; editorial note asking for a balanced presentation kept.
+- [ruling] 2:229-230 divorce twice; the pre-Islamic practice of endless take-backs; "at the third time, it's over". The ransom (*khul'*) part of 2:229 and 2:230 only appear as tokens, not discussed in the Arabic.
+- [ruling] 2:231-232 harming by keeping/divorcing = taking the verses in jest; guardian must not prevent a divorced woman returning to her husband. Translated as is.
+- [ruling] 2:233 nursing two complete years; no harm to mother or father. Translated as is.
+- [ruling] 2:234 widow's waiting period four months and ten days, al-Sa'di's wisdom "so that any pregnancy becomes clear"; 2:235 indirect proposal. Translated as is.
+- [ruling] 2:236-237 half the dower before consummation; al-Sa'di's two levels (justice vs graciousness). Translated as is.
+- [ruling] 2:238 the middle prayer "is 'Asr" (al-Sa'di); 2:239 prayer in fear on foot or riding. Translated as is.
+- [ruling] 2:241 *mut'ah* for divorced women, "to mend their hearts". 2:240 (a year's maintenance) appears only as a token; the Arabic does not mention its abrogation.
+- [other] Unmarked quotes made tokens: 2:197, 2:201, 2:214 (recap), 5:90, 5:5, 4:129, 2:219-220 (the phrase runs across the two ayahs), and all unvoweled repeats of 2:215-242.
