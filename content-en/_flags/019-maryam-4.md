@@ -1,0 +1,12 @@
+- [aqidah] 19:71 "he will come to it": al-Sa'di's three views (being present, entering it as coolness and safety, passing over the Sirat) kept as a 3-item list; the Arabic's note that the strongest view needs review kept.
+- [hadith] Hafsah's question (Imam Ahmad via Ibn Kathir): the ayah inside her question made a token of 19:71.
+- [hadith] story of Khabbab and al-'As ibn Wa'il: kept with the Arabic's note that its being in the two Sahihs needs confirming.
+- [hadith] "No one is more patient with hurtful words he hears than Allah..." (al-Bukhari 6099, Muslim 2804) and "When Allah loves a servant, He calls out to Gabriel...": meaning translated; "sahih (authentic)" glossed.
+- [attribute] "No one is more patient... than Allah", "nothing harms Him", al-Sa'di "taking a son would show deficiency and need... Allah has nothing like Him", "Allah gave them affection because they loved Him": literal.
+- [aqidah] al-Sa'di: 19:76 is "proof that faith increases and decreases": literal.
+- [arabic] 19:66 *al-insan* ("man"): Saheeh "the disbeliever"; explained.
+- [arabic] *maqaman* (19:73) vs *makanan* (19:75): Saheeh "position" for both; the Arabic's contrast explained in prose.
+- [arabic] *'ahd* (19:78 "promise", 19:87 "covenant"): the Arabic's "same word" point explained.
+- [arabic] *khafiyyan* (19:3 "private") and *rikz* (19:98 "a sound"): the "hidden voice" link explained in prose (the Arabic marks it an editorial note).
+- [other] the closing line says the next episode begins Al-Kahf (the series reads backwards): kept as in the Arabic.
+- [other] unmarked quotes made tokens: 19:64, 19:65, 19:6, 19:30, 19:2, 19:3, 19:40, 18:4, 18:9, 18:109.
