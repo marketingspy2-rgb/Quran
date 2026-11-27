@@ -20,7 +20,7 @@ Then the surah takes you inside:
 
 And here the picture is completed. The wicked are *mahjubun*, "partitioned," screened off from their Lord. And the righteous are "observing." One is kept from seeing, and the other sees.
 
-"You will recognize in their faces the radiance of pleasure." In other words, if you saw their faces, you'd know straight away that they are at ease. Al-Sa'di says: "For a constant stream of pleasure and delight gives the face light, beauty and brightness."
+{{83:24|You will recognize in their faces the radiance of pleasure}}. In other words, if you saw their faces, you'd know straight away that they are at ease. Al-Sa'di says: "For a constant stream of pleasure and delight gives the face light, beauty and brightness."
 
 {{83:25-26|They will be given to drink [pure] wine [which was] sealed. The last of it is musk}}.
 
@@ -62,7 +62,7 @@ They were busy passing judgment on others, and forgot their own record, the one 
 
 {{83:34-35|So Today those who believed are laughing at the disbelievers. On adorned couches, observing}}.
 
-"So Today." The picture has changed. The laughter has come back, but to its true owners. Al-Sa'di says that the recompense is "of the same kind as their deeds." And the believers are "on adorned couches, observing," the same ayah you heard a little while ago.
+"So Today." The picture has changed. The laughter has come back, but to its true owners. Al-Sa'di says that the recompense is "of the same kind as their deeds." And the believers are {{83:35|On adorned couches, observing}}, the same words you heard a little while ago.
 
 {{83:36|Have the disbelievers [not] been rewarded [this Day] for what they used to do}}.
 
@@ -74,7 +74,7 @@ Now answer the question we started with. The man who gives short measure thought
 
 The surah is called Al-Mutaffifin (Those Who Give Short Measure), and al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "because it opens with the threat against those who give short measure, who cut down on measures, weights and rights." Ibn 'Ashur says the scholars differed over whether it is Makkan or Madinan. And he says: "It is either the last thing revealed in Makkah or the first thing revealed in Madinah." And Ibn Kathir reports from Ibn 'Abbas that when the Prophet ﷺ came to the people of Madinah, "they were among the worst of people in measuring, so Allah sent down {{83:1|Woe to those who give less [than due]}}, and after that they measured well."
 
-Now look at the beginning of the surah and its end. It began with "Woe to those who give less [than due]," people who cut down what others are owed. And it ended with "Have the disbelievers [not] been rewarded." In other words, the little scale they cheated with in this world turned into a great scale on which they themselves were weighed. And between the two, two records: one down in the narrowness below, and one in the wide space above.
+Now look at the beginning of the surah and its end. It began with {{83:1|Woe to those who give less [than due]}}, people who cut down what others are owed. And it ended with {{83:36|Have the disbelievers [not] been rewarded}}. In other words, the little scale they cheated with in this world turned into a great scale on which they themselves were weighed. And between the two, two records: one down in the narrowness below, and one in the wide space above.
 
 The surah we'll read after this one is Al-Infitar (The Breaking Apart). Al-Biqa'i says that Al-Mutaffifin came as "an explanation of the end of Al-Infitar: that the servants must be brought to account." In other words, here you saw where the record is kept. And there you'll learn who writes it, and they are with you right now, at this very moment.
 

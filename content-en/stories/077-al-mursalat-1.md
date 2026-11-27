@@ -44,9 +44,9 @@ Then the surah shows you what will happen on that Day:
 
 {{77:8-11|So when the stars are obliterated And when the heaven is opened And when the mountains are blown away And when the messengers' time has come}}.
 
-Al-Muyassar explains it: "So when the stars are blotted out and their light is gone, and when the sky cracks apart, and when the mountains fly about and scatter and become dust that the winds carry off." Remember At-Takwir (The Wrapping) and Al-Infitar (The Breaking Apart)? The same images. The stars you find your way by at night go out. The sky that has been above you since the day you were born splits open. And the mountains, the heaviest things on earth, fly off like dust.
+Al-Muyassar explains it: "{{77:8|So when the stars are obliterated}} and their light is gone, and when the sky cracks apart, and when the mountains fly about and scatter and become dust that the winds carry off." Remember At-Takwir (The Wrapping) and Al-Infitar (The Breaking Apart)? The same images. The stars you find your way by at night go out. The sky that has been above you since the day you were born splits open. And the mountains, the heaviest things on earth, fly off like dust.
 
-And {{77:11|And when the messengers' time has come}}: al-Muyassar says, "a time and a term were set for them, for judging between them and their nations." In other words, every messenger has an appointment, on which he stands with his people before Allah.
+{{77:11|And when the messengers' time has come}}: al-Muyassar says, "a time and a term were set for them, for judging between them and their nations." In other words, every messenger has an appointment, on which he stands with his people before Allah.
 
 {{77:12-14|For what Day was it postponed For the Day of Judgement And what can make you know what is the Day of Judgement}}
 
@@ -74,7 +74,7 @@ The second. And al-Sa'di says it came "after they had witnessed clear signs, pun
 
 {{77:20-23|Did We not create you from a liquid disdained And We placed it in a firm lodging For a known extent And We determined [it], and excellent [are We] to determine}}.
 
-The third proof: you yourself. "A liquid disdained": al-Sa'di says, "that is, utterly worthless." In other words, a drop of fluid that would mean nothing to you if you saw it. And "a firm lodging" means a settled, protected place, and al-Sa'di says: "it is the womb, in which it settles and grows." And "for a known extent" means until a set time, about nine months.
+The third proof: you yourself. "A liquid disdained": al-Sa'di says, "that is, utterly worthless." In other words, a drop of fluid that would mean nothing to you if you saw it. And "a firm lodging" means a settled, protected place, and al-Sa'di says: "it is the womb, in which it settles and grows." And {{77:22|For a known extent}} means until a set time, about nine months.
 
 And then: "We determined." Al-Sa'di says: "We determined and arranged that embryo in those darknesses, and moved it on from the *nutfah* (the drop) to the *'alaqah* (the clinging clot) to the *mudghah* (the lump of flesh), until Allah made it a body and breathed the soul into it."
 

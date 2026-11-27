@@ -16,7 +16,7 @@ The first word: "Say." In other words, Allah is telling the Prophet ﷺ: tell pe
 
 And *nafar*, "a group," means a small band, from about three to ten.
 
-And al-Sa'di mentions that Allah "turned them toward His Messenger to hear His verses." And he adds a lovely detail: "That is, when they came to him, they said: Listen quietly. And when they listened quietly, they understood its meanings, and its truths reached their hearts."
+And al-Sa'di mentions that Allah "turned them toward His Messenger to hear His verses." And he adds a lovely detail: "That is, {{46:29|when they attended it, they said, "Listen quietly}}. And when they listened quietly, they understood its meanings, and its truths reached their hearts."
 
 Stop here. "Listen quietly." That is the first step. They didn't say "let's hear what he says so we can answer him back." They said: be silent. Be silent and let us listen. And there's a difference between hearing and listening quietly (*insat*). Hearing is when the sound enters your ear. Listening quietly is when you silence everything inside you so that you can hear. And this is the first answer to our question.
 
@@ -154,7 +154,7 @@ Except the messengers. Allah gives them whatever of the unseen He wills. And He 
 
 And the surah ends. Allah has encompassed everything, and counted everything, in number.
 
-Now let's look at the whole surah from a distance. Pay attention to the word *rasadan*. It came twice. At the start of the surah, the jinn say: whoever tries to eavesdrop "will find a burning flame lying in wait for him," *rasadan*. And at the end of the surah, Allah says He sends for the messenger, "before each messenger and behind him," *rasadan*, which Saheeh International renders "observers." In other words, the same guarding. At the start we learned that the sky is guarded. And at the end we learned why: so that the revelation arrives intact, with no one adding to it or taking away from it. (This link between the two words is an editorial note that needs review.)
+Now let's look at the whole surah from a distance. Pay attention to the word *rasadan*. It came twice. At the start of the surah, the jinn say: whoever tries to eavesdrop {{72:9|will find a burning flame lying in wait for him}}: that is *rasadan*. And at the end of the surah, Allah says {{72:27|He sends before each messenger and behind him observers}}, and "observers" there is the same word, *rasadan*, as Saheeh International renders it. In other words, the same guarding. At the start we learned that the sky is guarded. And at the end we learned why: so that the revelation arrives intact, with no one adding to it or taking away from it. (This link between the two words is an editorial note that needs review.)
 
 And al-Biqa'i sums up the aim of the surah as "showing the honor of this noble Prophet," "since He softened the hearts of humans and jinn toward him," "and that is because of the greatness of this Qur'an."
 

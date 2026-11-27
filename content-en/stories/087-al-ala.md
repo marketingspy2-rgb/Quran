@@ -14,7 +14,7 @@ You might not realize it, but you say these words every day. In every prostratio
 
 So what does *sabbih*, "exalt," mean? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "Declare the name of your Lord, the Most High, free of any partner and of all deficiencies." In other words, you are saying: Allah is far above every flaw and every lack. And al-Sa'di says that the exalting is that which "includes remembering Him, worshipping Him, and humbling oneself before His majesty." And think about the position you say it in: while you're prostrating, your face on the ground, in the lowest position possible. And at that very moment you say: my Lord, the Most High. You are down below, and He is above.
 
-The surah is called Al-A'la (The Most High), and al-Muyassar says: "because it opens with this description of Allah, glorified and exalted be His standing." Ibn 'Ashur says that 'A'ishah called it "Sabbih," and that most scholars of tafsir called it Al-A'la. And it is Makkan according to the majority. Al-Bara' ibn 'Azib says, as reported in al-Bukhari: "The Messenger of Allah ﷺ had not yet come to Madinah before I had recited {{87:1|Exalt the name of your Lord, the Most High}}." In other words, the Companions memorized it early, before the Hijrah, the emigration to Madinah.
+The surah is called Al-A'la (The Most High), and al-Muyassar says: "because it opens with this description of Allah, glorified is He, exalted be His majesty." Ibn 'Ashur says that 'A'ishah called it "Sabbih," and that most scholars of tafsir called it Al-A'la. And it is Makkan according to the majority. Al-Bara' ibn 'Azib says, as reported in al-Bukhari: "The Messenger of Allah ﷺ had not yet come to Madinah before I had recited {{87:1|Exalt the name of your Lord, the Most High}}." In other words, the Companions memorized it early, before the Hijrah, the emigration to Madinah.
 
 Then the surah tells you who this Lord is:
 
@@ -28,7 +28,7 @@ Then the surah tells you who this Lord is:
 
 {{87:6-7|We will make you recite, [O Muhammad], and you will not forget. Except what Allah should will. Indeed, He knows what is declared and what is hidden}}.
 
-This is a promise to the Prophet. Ibn 'Uthaymeen says that the Prophet "used to... hurry when Jibril (Gabriel) came to deliver the revelation to him," afraid he would forget. So Allah reassured him: We will make you recite, and you will not forget. Al-Sa'di says: "And this is great good news from Allah." And "except what Allah should will" means, as al-Muyassar says, "what His wisdom required that He make him forget, for a benefit that He knows."
+This is a promise to the Prophet. Ibn 'Uthaymeen says that the Prophet "used to... hurry when Gabriel (Jibril) came to deliver the revelation to him," afraid he would forget. So Allah reassured him: We will make you recite, and you will not forget. Al-Sa'di says: "And this is great good news from Allah." And {{87:7|except what Allah should will}} means, as al-Muyassar says, "what His wisdom required that He make him forget, for a benefit that He knows."
 
 {{87:8|And We will ease you toward ease}}.
 
@@ -42,15 +42,15 @@ How do you put this into practice? When you want to advise someone, choose the t
 
 {{87:10-13|He who fears [Allah] will be reminded. But the wretched one will avoid it. [He] who will [enter and] burn in the greatest Fire. Neither dying therein nor living}}.
 
-The one who benefits from the reminder is the one who fears. And "neither dying therein nor living": al-Muyassar explains it: "He does not die in it and find rest, nor does he live a life that does him any good." He is neither dead nor alive.
+The one who benefits from the reminder is the one who fears. And {{87:13|neither dying therein nor living}}: al-Muyassar explains it: "He does not die in it and find rest, nor does he live a life that does him any good." He is neither dead nor alive.
 
 {{87:14-15|He has certainly succeeded who purifies himself. And mentions the name of his Lord and prays}}.
 
 Remember Ash-Shams (The Sun)? {{91:9|He has succeeded who purifies it}}. The same opening: *qad aflaha*, "has succeeded." There you learned that success belongs to the one who purifies his soul. And here you learn how: he purifies himself, remembers Allah, and prays.
 
-Ibn 'Uthaymeen says that *tazakka*, "purifies himself," means "one who purified his outward and his inward." And al-Sa'di says "and mentions the name of his Lord" means "he took on the remembrance of Allah as his quality, and his heart was dyed with it," and he says of prayer: "which is the scale of faith." And there is a view, which Ibn 'Ashur mentions from Ibn 'Umar and Ibn 'Abbas, that these two ayahs are about *zakat al-fitr* (the charity given at the end of Ramadan) and the Eid prayer. Al-Sa'di says this is "included in the wording," but "it is not the only meaning."
+Ibn 'Uthaymeen says that *tazakka*, "purifies himself," means "one who purified his outward and his inward." And al-Sa'di says {{87:15|and mentions the name of his Lord}} means "he took on the remembrance of Allah as his quality, and his heart was dyed with it," and he says of prayer: "which is the scale of faith." And there is a view, which Ibn 'Ashur mentions from Ibn 'Umar and Ibn 'Abbas, that these two ayahs are about *zakat al-fitr* (the charity given at the end of Ramadan) and the Eid prayer. Al-Sa'di says this is "included in the wording," but "it is not the only meaning."
 
-And notice something: the surah began with a command: "Exalt the name of your Lord." And here it describes the winner: "and mentions the name of his Lord." In other words, the one who carried out the command at the beginning of the surah is the one who succeeded.
+And notice something: the surah began with a command: {{87:1|Exalt the name of your Lord}}. And here it describes the winner: {{87:15|and mentions the name of his Lord}}. In other words, the one who carried out the command at the beginning of the surah is the one who succeeded.
 
 But why don't people do it?
 
@@ -58,7 +58,7 @@ But why don't people do it?
 
 *Tu'thirun*, "you prefer," means you favor it. And Ibn 'Uthaymeen says that man favors it "because it is immediate, and man was created of haste." In other words, the thing in front of you now is more tempting than the thing that comes later, even if the later one is better.
 
-And now, remember the grass? "Black stubble." This world is like that: green and lovely, and then it dries up. And the Hereafter is "better and more enduring." Al-Sa'di says: "So the sensible believer does not choose the worse over the better, nor sell the pleasure of an hour for the sorrow of eternity."
+And now, remember the grass? "Black stubble." This world is like that: green and lovely, and then it dries up. And the Hereafter is {{87:17|better and more enduring}}. Al-Sa'di says: "So the sensible believer does not choose the worse over the better, nor sell the pleasure of an hour for the sorrow of eternity."
 
 {{87:18-19|Indeed, this is in the former scriptures. The scriptures of Abraham and Moses}}.
 

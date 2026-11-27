@@ -7,3 +7,4 @@
 - [hadith] al-Mizzi "it may be from the words of Suhayb al-Rumi": kept; the body says the story is "in the words of the Prophet ﷺ" in Muslim, while this line raises doubt for al-Tirmidhi's version. Translated both faithfully.
 - [aqidah] al-Hasan al-Basri "they killed His allies (أولياءه)... and He calls them to repentance": أولياء rendered "allies"; later الولي (al-Biqa'i) rendered "the friend of Allah".
 - [term] "a monk, a man devoted to worshipping Allah" (راهب): the Arabic's own gloss kept.
+- [hadith] para 2 "it is narrated that the Prophet ﷺ recited it in Ta'if, while he was being rejected": the Arabic «وهو مرفوض» can also be read "and that [report] is rejected"; English follows the reading "while he was being rejected". The report (Khalid al-'Adwani, Ahmad) needs a grading check. 086-at-tariq tells the same scene with the people "rejecting him", which supports the English reading.

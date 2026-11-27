@@ -12,7 +12,7 @@ It begins with a question:
 
 Like when someone says to you: did you hear what happened? To catch your attention. *Al-ghashiyah*, "the Overwhelming [event]," is the Day of Resurrection. Why is it called that? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says it is because it "overwhelms people with its terrors." In other words, it covers them over. Like a wave that covers everything, that no one can get out of. And al-Biqa'i adds a touch: "For being overwhelmed only happens with something hateful."
 
-The surah is called Al-Ghashiyah, and al-Muyassar says: "because it opens with the mention of the Overwhelming [event]." Ibn 'Ashur says it was also called, in the Sunnah (the Prophet's sayings and practice), "Hal Ataka Hadith al-Ghashiyah" (Has there reached you the report of the Overwhelming), and that it is Makkan by agreement.
+The surah is called Al-Ghashiyah, and al-Muyassar says: "because it opens with the mention of the Overwhelming [event]." Ibn 'Ashur says it was also called, in the Sunnah (the Prophet's sayings and practice), "Hal Ataka Hadith al-Ghashiyah" ({{88:1|Has there reached you the report of the Overwhelming [event]}}), and that it is Makkan by agreement.
 
 Then the surah divides people into two kinds of faces. Pay attention to the description, because there's a surprise in it.
 
@@ -26,7 +26,7 @@ And al-Sa'di mentions a second possibility: that it means people who in this wor
 
 *Aniyah*, "boiling," means, as al-Muyassar says, "it has reached the utmost limit of heat." And *dari'*, "a poisonous, thorny plant": Ibn 'Uthaymeen says it is "a tree with huge thorns," and he says that in his region its name is "al-shibriq." But he warns: "Do not think that the *dari'* in the Fire of Hell is like the *dari'* in this world."
 
-And al-Sa'di explains why He said "neither nourishes nor avails against hunger": because food has only two benefits. "Either it stills the hunger of the one who eats it... or it fattens his body." And this food has neither.
+And al-Sa'di explains why He said {{88:7|neither nourishes nor avails against hunger}}: because food has only two benefits. "Either it stills the hunger of the one who eats it... or it fattens his body." And this food has neither.
 
 And now the second kind of face:
 
@@ -54,7 +54,7 @@ Why camels? Ibn Kathir says: "For they are a wondrous creation, and their make-u
 
 Now look at the order. Ibn Kathir says that Allah "alerted the Bedouin to draw proof from what he sees: his camel that he is riding on, the sky above his head, the mountain facing him, and the earth beneath him." In other words, picture someone in the desert, riding his camel. Under him a camel, above him the sky, in front of him a mountain, and under it all the earth. Everything he sees points him to Allah.
 
-And Shurayh the judge used to say: "Come out with us, so that we can look at the camels, how they were created." In other words, he would go out on purpose to reflect.
+And Shurayh the judge used to say: "Come out with us, so that we can look {{88:17|at the camels - how they are created}}." In other words, he would go out on purpose to reflect.
 
 And "spread out" (*sutihat*, literally "made flat"): al-Sa'di says its being spread flat "does not contradict its being a round sphere," because the earth is so very big that it looks flat to you while you're on it.
 
@@ -68,7 +68,7 @@ Think about it in your own life. When you advise someone you love, and they don'
 
 *Iyabahum*, "their return," means their coming back. And Ibn 'Ashur explains the word with a beautiful picture: returning to Allah on the Day of Gathering is like "the return of a traveler to his home." In other words, everyone is a traveler, and everyone is going back.
 
-Now look at the beginning of the surah and its end. It began with a question: "Has there reached you the report of the Overwhelming [event]?" That is, news that has come to you from far away. And it ended with "Indeed, to Us is their return." In other words, this news isn't about other people. It's about you, and you're on your way back to Him. And between the two, the surah showed you the two faces, showed you the evidence all around you, and told the Prophet: just remind.
+Now look at the beginning of the surah and its end. It began with a question: {{88:1|Has there reached you the report of the Overwhelming [event]}}? That is, news that has come to you from far away. And it ended with {{88:25|Indeed, to Us is their return}}. In other words, this news isn't about other people. It's about you, and you're on your way back to Him. And between the two, the surah showed you the two faces, showed you the evidence all around you, and told the Prophet: just remind.
 
 The surah we'll read after this one is Al-A'la (The Most High). It and Al-Ghashiyah are like sisters. In Sahih Muslim, al-Nu'man ibn Bashir says that the Prophet used to recite, at the two Eids and at Friday prayer, {{87:1|Exalt the name of your Lord, the Most High}} and {{88:1|Has there reached you the report of the Overwhelming [event]}}. And al-Biqa'i says that Al-Ghashiyah came to explain what is at the end of Al-A'la: "establishing the Home of the Hereafter." So here you saw the Hereafter. And there you'll see what makes you succeed in it.
 

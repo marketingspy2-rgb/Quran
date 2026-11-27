@@ -12,7 +12,7 @@ And here is our question for this surah: why must the one who rises to go to peo
 
 {{73:1|O you who wraps himself [in clothing]}}.
 
-Picture the scene. Night. And the Prophet ﷺ wrapped in his garment. Al-Sa'di links this wrapping to the beginning of revelation, when he saw Jibril (Gabriel) for the first time in the cave of Hira', "and he came to his family and said: Wrap me up, wrap me up, and his shoulder muscles were trembling."
+Picture the scene. Night. And the Prophet ﷺ wrapped in his garment. Al-Sa'di links this wrapping to the beginning of revelation, when he saw Gabriel (Jibril) for the first time in the cave of Hira', "and he came to his family and said: Wrap me up, wrap me up, and his shoulder muscles were trembling."
 
 And al-Muyassar, a concise modern tafsir, says the surah "was named Al-Muzzammil because it opens by calling the Prophet ﷺ by this description."
 
@@ -22,7 +22,7 @@ Notice something gentle here. Allah didn't call him "O Muhammad." He called him 
 
 The first command: stand in prayer at night. But not all of it. And the ayah gives him some room. Take it step by step:
 
-{{73:2|Arise [to pray] the night, except for a little}}: that is, stand for most of the night. Then it narrows it down: "Half of it." Or "subtract from it a little," meaning from the half, so you get to a third. Or "add to it," meaning to the half, so you get to two thirds. Al-Muyassar explains it like this: "Stand for half the night, or take a little away from the half until you reach a third, or add to the half until you reach two thirds."
+{{73:2|Arise [to pray] the night, except for a little}}: that is, stand for most of the night. Then it narrows it down: "Half of it." Or {{73:3|subtract from it a little}}, meaning from the half, so you get to a third. Or "add to it," meaning to the half, so you get to two thirds. Al-Muyassar explains it like this: "Stand for half the night, or take a little away from the half until you reach a third, or add to the half until you reach two thirds."
 
 So you have a range: from a third to two thirds. And al-Sa'di notices the mercy here: "And from His mercy, the Exalted, He did not command him to stand the whole night."
 
@@ -114,21 +114,21 @@ A day that turns children into grey-haired old men. A small child, his hair blac
 
 {{73:18-19|The heaven will break apart therefrom; ever is His promise fulfilled Indeed, this is a reminder, so whoever wills may take to his Lord a way}}.
 
-Do you notice almost the same sentence that Al-Muddaththir ended with? There: {{74:54-55|Indeed, the Qur'an is a reminder Then whoever wills will remember it}}. And here: "Indeed, this is a reminder, so whoever wills may take to his Lord a way." The twin surahs are telling you the same thing: the door is open, and the decision is yours. Al-Sa'di says: "a path that leads to Him, and that is by following His law."
+Do you notice almost the same sentence that Al-Muddaththir ended with? There: {{74:54-55|Indeed, the Qur'an is a reminder Then whoever wills will remember it}}. And here: {{73:19|Indeed, this is a reminder, so whoever wills may take to his Lord a way}}. The twin surahs are telling you the same thing: the door is open, and the decision is yours. Al-Sa'di says: "a path that leads to Him, and that is by following His law."
 
 And here the surah could have ended. But there's one last ayah, a long one, and it has a story.
 
-Remember the command at the start of the surah? Stand at night, half the night or a third or two thirds. The Prophet ﷺ stood. And the Companions stood with him. Ibn Kathir reports from 'A'ishah that when Sa'd ibn Hisham asked her about the Prophet's ﷺ night prayer, she said: "Don't you recite 'O you who wraps himself'? I said: Yes. She said: It was the night prayer of the Messenger of Allah ﷺ and his Companions, until their feet swelled." And in a report from Ibn 'Abbas: "Between its beginning and its end there was close to a year." (The report is in Ibn Abi Hatim. The reports on the time between the beginning of the surah and its end differ: a year, or more. Needs confirming.)
+Remember the command at the start of the surah? Stand at night, half the night or a third or two thirds. The Prophet ﷺ stood. And the Companions stood with him. Ibn Kathir reports from 'A'ishah that when Sa'd ibn Hisham asked her about the Prophet's ﷺ night prayer, she said: "Don't you recite {{73:1|O you who wraps himself [in clothing]}}? I said: Yes. She said: It was the night prayer of the Messenger of Allah ﷺ and his Companions, until their feet swelled." And in a report from Ibn 'Abbas: "Between its beginning and its end there was close to a year." (The report is in Ibn Abi Hatim. The reports on the time between the beginning of the surah and its end differ: a year, or more. Needs confirming.)
 
 Imagine it. Nearly a whole year, Companions standing at night until their feet swelled. And then the end of the surah came down:
 
 {{73:20|Indeed, your Lord knows, [O Muhammad], that you stand [in prayer] almost two thirds of the night or half of it or a third of it, and [so do] a group of those with you}}.
 
-The first words: "Indeed, your Lord knows." In other words, He saw you. He saw your exhaustion. Nothing was lost.
+The first words: {{73:20|Indeed, your Lord knows}}. In other words, He saw you. He saw your exhaustion. Nothing was lost.
 
 {{73:20|And Allah determines [the extent of] the night and the day. He has known that you [Muslims] will not be able to do it and has turned to you in forgiveness, so recite what is easy [for you] of the Qur'an}}.
 
-"He has known that you will not be able to do it." What does it mean? The Arabic, *lan tuhsuhu*, means "you will not be able to keep exact count of it." In those days there were no clocks. How do you know this is exactly half the night? Or a third of it? Al-Sa'di says: "You will not know its measure without going over or falling short, because that calls for extra watchfulness and effort." So Allah lightened it: {{73:20|so recite what is easy [for you] of the Qur'an}}.
+{{73:20|He has known that you [Muslims] will not be able to do it}}. What does it mean? The Arabic, *lan tuhsuhu*, means "you will not be able to keep exact count of it." In those days there were no clocks. How do you know this is exactly half the night? Or a third of it? Al-Sa'di says: "You will not know its measure without going over or falling short, because that calls for extra watchfulness and effort." So Allah lightened it: {{73:20|so recite what is easy [for you] of the Qur'an}}.
 
 And He mentions the reasons, and see how precise they are:
 
@@ -156,13 +156,13 @@ And the last word of the surah: seek forgiveness. After all these acts of worshi
 
 Patching. Like a garment with a tear in it, you patch it. Your worship has gaps in it, and seeking forgiveness patches them.
 
-Now look at the whole surah at once. It began with a heavy command: {{73:2|Arise [to pray] the night, except for a little}}. Half the night or more. And it ended with lightening and mercy: "so recite what is easy," and "Indeed, Allah is Forgiving and Merciful." It began with {{73:5|a heavy word}}, and it ended with "what is easy." It's as if the surah itself is a journey: from heaviness to ease. But notice: the ease only came after they had stood for a whole year. In other words, first you tire, then you rest. (This comparison between the beginning and the end is an editorial note that needs review.)
+Now look at the whole surah at once. It began with a heavy command: {{73:2|Arise [to pray] the night, except for a little}}. Half the night or more. And it ended with lightening and mercy: {{73:20|so recite what is easy}}, and {{73:20|Indeed, Allah is Forgiving and Merciful}}. It began with {{73:5|a heavy word}}, and it ended with "what is easy." It's as if the surah itself is a journey: from heaviness to ease. But notice: the ease only came after they had stood for a whole year. In other words, first you tire, then you rest. (This comparison between the beginning and the end is an editorial note that needs review.)
 
 And al-Biqa'i defines the aim of the surah as "making known that good deeds ward off dangers and fears and lighten heavy loads, above all standing before the Exalted King and devoting oneself wholly to His service in the darkness of the nights." In other words, if you have a heavy load in your life, standing before Allah at night is what lightens it.
 
 And we're back to our question: why standing at night before the call? Because you can't give people something you don't have. Whoever is going to tell people "Arise" must have arisen himself first. Al-Muzzammil before Al-Muddaththir in the mushaf, night before day, inside before outside. And whether it came down before it or after it, the lesson stands: you can't give people something you don't have.
 
-The next surah on our journey, the one before Al-Muzzammil in the mushaf, is Al-Jinn (The Jinn). And al-Biqa'i links them: he says the end of Al-Jinn contains "the glorification of the revelation," and that Allah guards the messenger who carries the revelation from everything. Then Al-Muzzammil comes and tells him: this revelation is "a heavy word," so prepare yourself for it. And in Al-Jinn you'll hear the story from an angle you'd never expect: creatures you can't see, whom Allah turned toward His Prophet ﷺ, so they listened to the Qur'an: {{72:1|a group of the jinn listened and said, 'Indeed, we have heard an amazing Qur'an}}. In other words, you'll see how this heavy word shook even a world we know nothing about.
+The next surah on our journey, the one before Al-Muzzammil in the mushaf, is Al-Jinn (The Jinn). And al-Biqa'i links them: he says the end of Al-Jinn contains "the glorification of the revelation," and that Allah guards the messenger who carries the revelation from everything. Then Al-Muzzammil comes and tells him: this revelation is "a heavy word," so prepare yourself for it. And in Al-Jinn you'll hear the story from an angle you'd never expect: creatures you can't see, whom Allah turned toward His Prophet ﷺ, so they listened to the Qur'an and said {{72:1|Indeed, we have heard an amazing Qur'an}}. In other words, you'll see how this heavy word shook even a world we know nothing about.
 
 And before you go: if you got up tonight for just ten minutes before dawn, which ayah would you like to recite slowly and pause at?
 

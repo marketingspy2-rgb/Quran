@@ -52,7 +52,7 @@ Then the surah changes completely. After the sun that went out, it takes you to 
 
 {{81:15-18|So I swear by the retreating stars Those that run [their courses] and disappear And by the night as it closes in And by the dawn when it breathes}}.
 
-On *al-khunnas, al-jawar al-kunnas*, "the retreating stars, those that run their courses and disappear," al-Muyassar says: "the stars whose lights are hidden by day, which run their courses and then conceal themselves in their constellations." Stars that vanish by day, and travel by night.
+On *al-khunnas, al-jawar al-kunnas*, {{81:15-16|the retreating stars Those that run [their courses] and disappear}}, al-Muyassar says: "the stars whose lights are hidden by day, which run their courses and then conceal themselves in their constellations." Stars that vanish by day, and travel by night.
 
 And *'as'as*, "closes in": Ibn 'Uthaymeen says that in the Arabic language it can mean either "came on" or "went away," "but what appears is that it means: came on, so that it agrees with, or matches, what follows it in the oath, which is His saying: {{81:18|And by the dawn when it breathes}}."
 

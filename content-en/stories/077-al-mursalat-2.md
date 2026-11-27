@@ -12,7 +12,7 @@ Al-Sa'di says that this is "part of the woe prepared for the criminal deniers: t
 
 {{77:30-31|Proceed to a shadow [of smoke] having three columns [But having] no cool shade and availing not against the flame}}.
 
-Here is a strange image. For the Arabs, people who lived in desert and heat, the word *zill*, "shade," is a lovely word. Shade means relief. But this shade is different. Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "So take shade in the smoke of Hell, which branches out into three pieces." In other words, smoke, splitting into three branches. And "no cool shade": al-Sa'di says, "that is, there is no rest in it and no ease." And "availing not against the flame" means it doesn't protect you from the Fire. Ibn Kathir says: "nor does it shield them from the heat of the flame."
+Here is a strange image. For the Arabs, people who lived in desert and heat, the word *zill*, "shade," is a lovely word. Shade means relief. But this shade is different. Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "So take shade in the smoke of Hell, which branches out into three pieces." In other words, smoke, splitting into three branches. And "no cool shade": al-Sa'di says, "that is, there is no rest in it and no ease." And {{77:31|availing not against the flame}} means it doesn't protect you from the Fire. Ibn Kathir says: "nor does it shield them from the heat of the flame."
 
 Imagine someone worn out by the heat who sees something that looks like shade, runs to it, and it turns out to be the smoke of a fire. This is the cruelest image: hope, and then disappointment.
 
@@ -56,7 +56,7 @@ And who are "the righteous" (*al-muttaqin*)? Al-Sa'di says: "Those marked by tru
 
 {{77:43-44|[Being told], "Eat and drink in satisfaction for what you used to do Indeed, We thus reward the doers of good}}.
 
-*Hani'an*, "in satisfaction": al-Sa'di says, "that is, without anything to spoil it or cloud it." In other words, food with no stomach-ache after it, and joy with no fear that it will end. And al-Sa'di says: "And so that they may be certain that it will not be cut off or come to an end." And "for what you used to do": "so your deeds are the cause that brings you to the gardens of lasting bliss."
+*Hani'an*, "in satisfaction": al-Sa'di says, "that is, without anything to spoil it or cloud it." In other words, food with no stomach-ache after it, and joy with no fear that it will end. And al-Sa'di says: "And so that they may be certain that it will not be cut off or come to an end." And {{77:43|for what you used to do}}: "so your deeds are the cause that brings you to the gardens of lasting bliss."
 
 {{77:45|Woe, that Day, to the deniers}}.
 
@@ -74,7 +74,7 @@ The ninth.
 
 {{77:48|And when it is said to them, "Bow [in prayer]," they do not bow}}.
 
-And here the surah puts its finger on the thing that exposes the denier: prayer. Al-Muyassar says: "And when these idol-worshippers are told: pray to Allah and humble yourselves before Him, they do not humble themselves and do not pray; rather, they persist in their arrogance." And al-Sa'di says: "And part of their crime is that when they were commanded to pray, which is the noblest of acts of worship," and "were told 'Bow,' they refused; so what crime is above this?"
+And here the surah puts its finger on the thing that exposes the denier: prayer. Al-Muyassar says: "And when these idol-worshippers are told: pray to Allah and humble yourselves before Him, they do not humble themselves and do not pray; rather, they persist in their arrogance." And al-Sa'di says: "And part of their crime is that when they were commanded to pray, which is the noblest of acts of worship," and when {{77:48|it is said to them, "Bow [in prayer]}}, they refused; so what crime is above this?"
 
 Why "bow" in particular? Bowing (*ruku'*) means bending your back. And there's humility in it. And the arrogant person doesn't want to bend his back to anyone. So the ayah is saying: the problem isn't that they didn't know. The problem is that they don't want to bow.
 

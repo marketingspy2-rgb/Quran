@@ -4,7 +4,7 @@
 
 A story about news they whisper about.
 
-In An-Nazi'at (Those Who Pull Out) you heard the idol-worshippers asking about the Hour: "when is its arrival?" When? And you heard the answer: on the Day they see it, they'll feel their whole life was {{79:46|an afternoon or a morning thereof}}. Now, in the last surah we'll read in Juz' 'Amma (the thirtieth and last part of the Qur'an), you'll find the same people, but this time they aren't asking the Prophet ﷺ. They're asking one another. And the question that will walk with you: why does Allah, before He talks to you about the Day of Resurrection, show you your earth, your night and your sleep? What has your pillow got to do with the Day of Resurrection?
+In An-Nazi'at (Those Who Pull Out) you heard the idol-worshippers asking {{79:42|about the Hour: when is its arrival}}? When? And you heard the answer: on the Day they see it, they'll feel their whole life was {{79:46|an afternoon or a morning thereof}}. Now, in the last surah we'll read in Juz' 'Amma (the thirtieth and last part of the Qur'an), you'll find the same people, but this time they aren't asking the Prophet ﷺ. They're asking one another. And the question that will walk with you: why does Allah, before He talks to you about the Day of Resurrection, show you your earth, your night and your sleep? What has your pillow got to do with the Day of Resurrection?
 
 {{78:1-3|About what are they asking one another About the great news That over which they are in disagreement}}.
 

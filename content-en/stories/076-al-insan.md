@@ -14,7 +14,7 @@ As for its name, al-Muyassar, a concise modern tafsir (explanation of the Qur'an
 
 The surah begins with a question. And "has there [not] come" here isn't a question for you to answer; it's a question that makes you think. In other words: isn't it true that a time passed over man when he was nothing?
 
-"A period of time" means a long stretch of time. And {{76:1|he was not a thing [even] mentioned}}: al-Muyassar says, "He was not anything worth mentioning, and no trace of him was known." And al-Sa'di says: "A long age passed over him, which is the time before he existed, when he was nothing at all."
+{{76:1|a period of time}} means a long stretch of time. And {{76:1|he was not a thing [even] mentioned}}: al-Muyassar says, "He was not anything worth mentioning, and no trace of him was known." And al-Sa'di says: "A long age passed over him, which is the time before he existed, when he was nothing at all."
 
 Think about it: a hundred years ago, where were you? Nobody knew your name. Nobody talked about you. You didn't exist. The earth was turning, people were living and dying, and you were nothing. The first ayah (verse) of the surah puts you in your true size, before you grow up and forget.
 

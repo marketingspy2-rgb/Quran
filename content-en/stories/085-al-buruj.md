@@ -46,17 +46,17 @@ The king was furious. He ordered trenches dug at the entrances of the roads, and
 
 This story is in Sahih Muslim, in the words of the Prophet ﷺ. Ibn Kathir mentions it at these ayahs (verses), and reports al-Tirmidhi's version, which at its end explicitly mentions the ayahs about the companions of the trench. But he says that al-Tirmidhi's wording "does not state explicitly that the telling of this story is from the words of the Prophet ﷺ," and he reports from his teacher al-Mizzi: "So it may be from the words of Suhayb al-Rumi," the Companion who narrated the story.
 
-Now go back to the ayah: "When they were sitting near it. And they, to what they were doing against the believers, were witnesses." In other words, they sat there watching. Al-Sa'di says: "And this is the very worst there can be of tyranny and hardness of heart."
+Now go back to the ayah: {{85:6-7|When they were sitting near it. And they, to what they were doing against the believers, were witnesses}}. In other words, they sat there watching. Al-Sa'di says: "And this is the very worst there can be of tyranny and hardness of heart."
 
 {{85:8-9|And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy. To whom belongs the dominion of the heavens and the earth. And Allah, over all things, is Witness}}.
 
 *Naqamu*, "resented," means they hated it and found fault with it. What fault did they find in them? Only that they believed. Al-Sa'di says: "They resented nothing in the believers except a state for which they deserve praise."
 
-And notice: they were "witnesses" to what they were doing. And Allah "over all things, is Witness." They witness their own crime, and Allah witnesses them.
+And notice: they were "witnesses" to what they were doing. And {{85:9|Allah, over all things, is Witness}}. They witness their own crime, and Allah witnesses them.
 
 {{85:10|Indeed, those who have tortured the believing men and believing women and then have not repented will have the punishment of Hell, and they will have the punishment of the Burning Fire}}.
 
-Stop at "and then have not repented." Al-Sa'di reports from al-Hasan al-Basri: "Look at this generosity and bounty: they killed His allies and the people who obeyed Him, and He calls them to repentance." In other words, even for those who burned the believers, the door of repentance is open.
+Stop at {{85:10|and then have not repented}}. Al-Sa'di reports from al-Hasan al-Basri: "Look at this generosity and bounty: they killed His allies and the people who obeyed Him, and He calls them to repentance." In other words, even for those who burned the believers, the door of repentance is open.
 
 {{85:11|Indeed, those who have believed and done righteous deeds will have gardens beneath which rivers flow. That is the great attainment}}.
 
@@ -66,7 +66,7 @@ And look: the boy died. The woman and her baby died. And the king lived on. But 
 
 *Al-batsh*, "vengeance," is seizing with force. And after this severity came two beautiful words: "the Forgiving, the Affectionate." *Al-Wadud*, "the Affectionate," means the One who loves. And al-Sa'di says something beautiful about it: "And in this there is a subtle secret: He joined *al-Wadud* (the Loving) with *al-Ghafur* (the Forgiving), to show that when the people of sins repent to Allah and turn back to Him, He forgives them their sins, and loves them." In other words, He doesn't only forgive you. He loves you too.
 
-And "Effecter of what He intends": al-Sa'di says, "For created beings, even if they want something, their will must have something that helps it and something that blocks it. But Allah's will has nothing that helps it and nothing that blocks it." The king wanted to kill the boy, and he could only do it the boy's way.
+And {{85:16|Effecter of what He intends}}: al-Sa'di says, "For created beings, even if they want something, their will must have something that helps it and something that blocks it. But Allah's will has nothing that helps it and nothing that blocks it." The king wanted to kill the boy, and he could only do it the boy's way.
 
 {{85:17-20|Has there reached you the story of the soldiers. [Those of] Pharaoh and Thamud. But they who disbelieve are in [persistent] denial. While Allah encompasses them from behind}}.
 
@@ -76,7 +76,7 @@ Pharaoh and Thamud, whom you saw in Al-Fajr (The Dawn). Soldiers, and power, and
 
 The surah is called Al-Buruj (The Great Stars), and al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "because it opens with Allah swearing by the great stars that are in the sky." And Ibn 'Ashur says it is Makkan by agreement.
 
-Let's compare the beginning of the surah with its end. It began with a sky full of great stars, a steady light that never goes out. Then it came down to the earth: pits, fire, and people watching. And it ended with a Qur'an "in a Preserved Slate." In other words, the fire on the earth went out, and the king died. But the truth, the one the boy spoke of when he said "My Lord and your Lord is Allah," is preserved up above. The fire never reached it.
+Let's compare the beginning of the surah with its end. It began with a sky full of great stars, a steady light that never goes out. Then it came down to the earth: pits, fire, and people watching. And it ended with a Qur'an {{85:22|[Inscribed] in a Preserved Slate}}. In other words, the fire on the earth went out, and the king died. But the truth, the one the boy spoke of when he said "My Lord and your Lord is Allah," is preserved up above. The fire never reached it.
 
 The surah we'll read after this one is Al-Inshiqaq (The Splitting Open). Al-Biqa'i says that the aim of Al-Buruj is "to show the power to bring about the aim of Al-Inshiqaq, which is stated plainly at its end: the blessing of the friend of Allah and the punishment of the wretched." In other words, here you saw the story of a friend of Allah and a wretched man in this world. And there you'll see how the sky itself splits open, and everyone receives his record.
 

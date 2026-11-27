@@ -12,7 +12,7 @@ And before we begin, picture this scene. Ibn 'Ashur reports from the Musnad of A
 
 *Al-tariq*, "the night comer," comes from *tarq*, and in the speech of the Arabs *tarq* is someone who comes by night. Ibn Kathir reports from Qatadah: "The star was only called *tariq* because it is only seen at night and disappears by day." And he cites an authentic hadith as evidence: Jabir says that the Prophet ﷺ "disliked a man coming to his family *turuqan*," that is, coming back from a journey and walking in on them suddenly at night.
 
-Then a question: "And what can make you know what is the night comer?" And the answer came straight away: "the piercing star." *Al-thaqib*, "piercing": al-Sa'di says, "the shining one whose light pierces." In other words, its light bores through the darkness, like a nail piercing wood.
+Then a question: {{86:2|And what can make you know what is the night comer}}? And the answer came straight away: "the piercing star." *Al-thaqib*, "piercing": al-Sa'di says, "the shining one whose light pierces." In other words, its light bores through the darkness, like a nail piercing wood.
 
 And here you might ask a question: we are not allowed to swear by anything except Allah. So how can Allah swear by a star? Ibn 'Uthaymeen answers: "Allah, the Glorified and Exalted, may swear by whatever He wills of His creation," and he says: "because the greatness of the created thing points to the greatness of the Creator." In other words, when He swears by the sky, He draws your attention to how great it is, so that you know the greatness of the One who created it.
 
@@ -36,7 +36,7 @@ And this is the goal. Ibn 'Uthaymeen says: "So the One who was able to create ma
 
 *Al-sara'ir*, "secrets," is the plural of *sarirah*, the thing in your heart that no one knows about. And *tubla*, "put on trial," means they will be uncovered and tested. Al-Sa'di says: "In this world many things are kept hidden and do not appear openly to people. But on the Day of Resurrection the goodness of the righteous and the wickedness of the wicked will appear, and matters will become public."
 
-Think about that. All the things you hide from people. The intention behind the smile. The envy you never spoke. And on the other side, the charity that not even your mother knew about. All of it will come out. "No power" means he has no strength of his own, "or any helper" from outside. Al-Sa'di says: "[no power] with which to push it away from himself... [no helper] from outside to come to his aid."
+Think about that. All the things you hide from people. The intention behind the smile. The envy you never spoke. And on the other side, the charity that not even your mother knew about. All of it will come out. {{86:10|no power}} means he has no strength of his own, {{86:10|or any helper}} from outside. Al-Sa'di says: "[no power] with which to push it away from himself... [no helper] from outside to come to his aid."
 
 Then a second oath:
 
@@ -48,13 +48,13 @@ And what is this second oath about?
 
 {{86:13-14|Indeed, the Qur'an is a decisive statement. And it is not amusement}}.
 
-"Indeed, it" means the Qur'an. And *fasl*, "decisive": Ibn 'Abbas says, "true." And al-Sa'di says it is "the statement that decides between the factions and the doctrines." And "it is not amusement" means it is serious, not a game.
+"Indeed, it" means the Qur'an. And *fasl*, "decisive": Ibn 'Abbas says, "true." And al-Sa'di says it is "the statement that decides between the factions and the doctrines." And {{86:14|it is not amusement}} means it is serious, not a game.
 
 And Ibn 'Uthaymeen mentions something you can try for yourself: "Idle talk among people's speech: the more you repeat it, the more you spit it out, hate it and grow tired of it. But the Book of Allah, no." In other words, any song, any story, you hear it ten times and you're bored of it. The Qur'an you read a thousand times, and every time you find something new in it.
 
 {{86:15-16|Indeed, they are planning a plan. But I am planning a plan}}.
 
-*Yakidun*, "they are planning," means they plot in secret. Al-Sa'di says they plot "to push away the truth with their plotting," and Allah plans "to make the truth prevail, even though the disbelievers hate it." And he says: "For the son of Adam is too weak and too lowly to overcome the Strong, the All-Knowing in His planning."
+*Yakidun*, "they are planning," means they plot in secret. Al-Sa'di says they plot "to push away the truth with their plotting," and Allah plans "to make the truth prevail, {{61:8|although the disbelievers dislike it}}." And he says: "For the son of Adam is too weak and too lowly to overcome the Strong, the All-Knowing in His planning."
 
 {{86:17|So allow time for the disbelievers. Leave them awhile}}.
 

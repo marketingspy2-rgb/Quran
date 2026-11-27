@@ -28,7 +28,7 @@ Then, instead of giving the answer straight away, it tells you about three great
 
 {{89:6-8|Have you not considered how your Lord dealt with 'Aad. [With] Iram - who had lofty pillars. The likes of whom had never been created in the land}}.
 
-'Aad, the people of Hud. Al-Muyassar describes them: "possessors of strength and of buildings raised up on pillars, the likes of whom had never been created in the land for the hugeness of their bodies and the force of their might." And be careful: there are stories going around about a city called Iram, built of gold, that moves from land to land. Ibn Kathir says of these stories: "All of this is from the myths of the Israelites." So don't believe them.
+'Aad, the people of Hud. Al-Muyassar describes them: "possessors of strength and of buildings raised up on pillars, {{89:8|the likes of whom had never been created in the land}} for the hugeness of their bodies and the force of their might." And be careful: there are stories going around about a city called Iram, built of gold, that moves from land to land. Ibn Kathir says of these stories: "All of this is from the myths of the Israelites." So don't believe them.
 
 {{89:9|And [with] Thamud, who carved out the rocks in the valley}}.
 
@@ -70,7 +70,7 @@ Remember the orphan and the needy person in Al-Balad? There they were the diffic
 
 {{89:23|And brought [within view], that Day, is Hell - that Day, man will remember, but what good to him will be the remembrance}}.
 
-In Sahih Muslim, the Prophet said: "Hell will be brought on that Day with seventy thousand reins, and with every rein seventy thousand angels dragging it." And now the man who used to say "My Lord has honored me" remembers. But when? Too late. "But what good to him will be the remembrance" means: what use is it to him now?
+In Sahih Muslim, the Prophet said: "Hell will be brought on that Day with seventy thousand reins, and with every rein seventy thousand angels dragging it." And now the man who used to say "My Lord has honored me" remembers. But when? Too late. The words {{89:23|but what good to him will be the remembrance}} mean: what use is it to him now?
 
 {{89:24|He will say, "Oh, I wish I had sent ahead [some good] for my life}}.
 
@@ -84,7 +84,7 @@ And after all this severity, suddenly, a calm voice:
 
 *Al-mutma'innah*, "reassured": al-Sa'di says it is the soul at peace "with the remembrance of Allah, settled in His love, whose joy is complete in Allah." And "well-pleased and pleasing": Ibn Kathir says, "it is pleased with Allah, and He is pleased with it and has made it pleased." And when are these words said to it? Al-Sa'di says: "The soul is addressed with this on the Day of Resurrection, and it is addressed with it at the moment of death."
 
-Now put the start of the surah next to its end. It began with a dawn rising after a night. And al-Biqa'i says the dawn is "the sleepers rising from the lesser death, which is sleep." In other words, every dawn you see is a small picture of the Day of Resurrection. And it ended with the soul returning to its Lord. And between the two, the surah answered its own question. Man thought honor was money: "My Lord has honored me." And true honor came at the end of the surah, and al-Muyassar explains it: "Return to your Lord, pleased with Allah's honoring of you."
+Now put the start of the surah next to its end. It began with a dawn rising after a night. And al-Biqa'i says the dawn is "the sleepers rising from the lesser death, which is sleep." In other words, every dawn you see is a small picture of the Day of Resurrection. And it ended with the soul returning to its Lord. And between the two, the surah answered its own question. Man thought honor was money: "My Lord has honored me." And true honor came at the end of the surah, and al-Muyassar explains it: "{{89:28|Return to your Lord}}, pleased with Allah's honoring of you."
 
 The surah we'll read after this one is Al-Ghashiyah (The Overwhelming Event). Al-Biqa'i says that the aim of Al-Fajr is "to give proof of the end of Al-Ghashiyah: the return and the reckoning." And Al-Ghashiyah ends with {{88:25|Indeed, to Us is their return}}. And Ibn 'Ashur, when he explained the word *iyab*, "return," there, cited the ayah (verse) of Al-Fajr: {{89:28|Return to your Lord}}. So here you saw the return. And there you'll see the day when everyone returns.
 

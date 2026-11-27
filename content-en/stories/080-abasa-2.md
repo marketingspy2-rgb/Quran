@@ -14,7 +14,7 @@ All right, so this man who feels he needs no one: the coming ayahs (verses) ask 
 
 {{80:18-19|From what substance did He create him From a sperm-drop He created him and destined for him}}.
 
-From a *nutfah*, a "sperm-drop." A drop. Al-Sa'di says: "And he, what is he? He is from the weakest of things; Allah created him from a disdained liquid." In other words, the great man who walks around Makkah with his head held high started out as a drop.
+From a *nutfah*, a "sperm-drop." A drop. Al-Sa'di says: "And he, what is he? He is from the weakest of things; Allah created him {{77:20|from a liquid disdained}}." In other words, the great man who walks around Makkah with his head held high started out as a drop.
 
 {{80:20-22|Then He eased the way for him Then He causes his death and provides a grave for him Then when He wills, He will resurrect him}}.
 

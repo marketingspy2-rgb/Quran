@@ -4,9 +4,9 @@
 
 A story about a single word that changed history: "Arise." And about a man who thought, and thought, and then turned his back.
 
-In Al-Qiyamah (The Resurrection) you saw the Prophet ﷺ moving his lips quickly after Jibril (Gabriel), afraid that a word of the Qur'an would slip past him. Now we're going to go back a little. To the beginning of the story. To the moment when he was told for the first time: arise, and convey the message.
+In Al-Qiyamah (The Resurrection) you saw the Prophet ﷺ moving his lips quickly after Gabriel (Jibril), afraid that a word of the Qur'an would slip past him. Now we're going to go back a little. To the beginning of the story. To the moment when he was told for the first time: arise, and convey the message.
 
-Remember Surah Al-'Alaq in Juz' 'Amma (the last thirtieth of the Qur'an)? The Prophet was in the cave of Hira', and Jibril came down to him and said *iqra'*, "Read" (Saheeh International renders it "Recite"). And he went back home trembling, saying "Wrap me up." After that, the revelation stopped for a while. The scholars call it "the pause in revelation." And the Prophet didn't know: would Jibril come back? Or was that it?
+Remember Surah Al-'Alaq in Juz' 'Amma (the last thirtieth of the Qur'an)? The Prophet was in the cave of Hira', and Gabriel came down to him and said *iqra'*, "Read" (Saheeh International renders it "Recite"). And he went back home trembling, saying "Wrap me up." After that, the revelation stopped for a while. The scholars call it "the pause in revelation." And the Prophet didn't know: would Gabriel come back? Or was that it?
 
 Then one day, while the Prophet was walking, this happened. Let me let him tell it himself, because the hadith is in Sahih al-Bukhari and Sahih Muslim, as Ibn Kathir reports it. The Prophet ﷺ says: "While I was walking, I suddenly heard a voice from the sky. I raised my eyes toward the sky, and there was the angel who had come to me at Hira', sitting on a chair between the sky and the earth." Imagine it: he raises his head, and sees the same angel he saw in the cave, sitting between the sky and the earth.
 
@@ -14,7 +14,7 @@ And he goes on: "I was so terrified of him that I fell down to the ground." In o
 
 And while he was covered up, the surah came down.
 
-There's a point you need to know. The Companion Jabir used to say that the first part of the Qur'an to come down was "O you who covers himself." But Ibn Kathir says: "The majority disagreed with him, and held that the first of the Qur'an to come down was the saying of the Exalted: {{96:1|Recite in the name of your Lord who created}}." And he says the hadith itself contains the proof, because the Prophet said "the angel who had come to me at Hira'," meaning there had been revelation before. So the correct view is: "Read" came first, and Al-Muddaththir was the first thing to come down after the revelation had paused.
+There's a point you need to know. The Companion Jabir used to say that the first part of the Qur'an to come down was {{74:1|O you who covers himself [with a garment]}}. But Ibn Kathir says: "The majority disagreed with him, and held that the first of the Qur'an to come down was the saying of the Exalted: {{96:1|Recite in the name of your Lord who created}}." And he says the hadith itself contains the proof, because the Prophet said "the angel who had come to me at Hira'," meaning there had been revelation before. So the correct view is: "Read" came first, and Al-Muddaththir was the first thing to come down after the revelation had paused.
 
 The surah is Makkan. As for its name, al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named Al-Muddaththir because it spoke about our Prophet Muhammad ﷺ at the start of the revelation and described him as *al-muddaththir*, the one covered with a garment and the like."
 
@@ -66,7 +66,7 @@ Now let me show you the whole picture. Seven words: arise, warn, magnify, purify
 
 *Al-naqur* is the trumpet, the horn that will be blown on the Day of Resurrection. Al-Muyassar says: "So when the horn is blown with the blast of resurrection and raising up." And "a difficult day" means a hard one. Al-Sa'di says: "because of how many its terrors and hardships are."
 
-And notice: "For the disbelievers, not easy." Al-Sa'di says: "And what is understood from that is that for the believers it is easy." In other words, the very same day is hard for some people and easy for others.
+And notice: {{74:10|For the disbelievers - not easy}}. Al-Sa'di says: "And what is understood from that is that for the believers it is easy." In other words, the very same day is hard for some people and easy for others.
 
 And now the surah gives you a living example. A real man, whose name is known, who lived in Makkah. And he is the opposite of the one who was told "Arise."
 
@@ -74,7 +74,7 @@ And now the surah gives you a living example. A real man, whose name is known, w
 
 Al-Muyassar and al-Sa'di say that these ayahs came down about al-Walid ibn al-Mughirah. And al-Sa'di says of him: "the stubborn opponent of the truth, and the one who came out to fight Allah and His Messenger."
 
-{{74:11|Leave Me with the one I created alone}}. In other words, leave him to Me. And the word *wahidan*, "alone": al-Sa'di says: "I created him on his own, with no wealth and no family." He was born like anyone else, with nothing. And then Allah gave him "extensive wealth," meaning a lot of it. And "children present [with him]": al-Sa'di says: "that is, always present with him." In other words, his sons were with him; they didn't need to travel to work, because their father was rich. And "spread [everything] before him": "I gave him a firm hold on this world and its means."
+{{74:11|Leave Me with the one I created alone}}. In other words, leave him to Me. And the word *wahidan*, "alone": al-Sa'di says: "I created him on his own, with no wealth and no family." He was born like anyone else, with nothing. And then Allah gave him "extensive wealth," meaning a lot of it. And "children present [with him]": al-Sa'di says: "that is, always present with him." In other words, his sons were with him; they didn't need to travel to work, because their father was rich. And {{74:14|spread [everything] before him, easing [his life]}}: "I gave him a firm hold on this world and its means."
 
 {{74:15-16|Then he desires that I should add more No! Indeed, he has been toward Our verses obstinate}}.
 
@@ -114,9 +114,9 @@ And how many times does one of us know that something is right, and leave it bec
 
 {{74:26-30|I will drive him into Saqar And what can make you know what is Saqar It lets nothing remain and leaves nothing [unburned] Blackening the skins Over it are nineteen [angels]}}.
 
-Saqar is one of the names of Hell. And "It lets nothing remain and leaves nothing": al-Muyassar says: "It leaves no flesh and spares no bone without burning it." And "Blackening the skins": the Arabic *lawwahatun lil-bashar* is about the *bashar*, the skin. Ibn Kathir reports from Ibn 'Abbas: "It burns a person's skin."
+Saqar is one of the names of Hell. And {{74:28|It lets nothing remain and leaves nothing [unburned]}}: al-Muyassar says: "It leaves no flesh and spares no bone without burning it." And "Blackening the skins": the Arabic *lawwahatun lil-bashar* is about the *bashar*, the skin. Ibn Kathir reports from Ibn 'Abbas: "It burns a person's skin."
 
-And "Over it are nineteen," meaning nineteen angels. Al-Muyassar says: "In charge of it, and given power over its people with punishment, are nineteen angels from the stern, mighty guardians (*al-zabaniyah*)."
+And {{74:30|Over it are nineteen}}, meaning nineteen angels. Al-Muyassar says: "In charge of it, and given power over its people with punishment, are nineteen angels from the stern, mighty guardians (*al-zabaniyah*)."
 
 {{74:31|And We have not made the keepers of the Fire except angels. And We have not made their number except as a trial for those who disbelieve - that those who were given the Scripture will be convinced and those who have believed will increase in faith and those who were given the Scripture and the believers will not doubt and that those in whose hearts is hypocrisy and the disbelievers will say, "What does Allah intend by this as an example?" Thus does Allah leave astray whom He wills and guides whom He wills. And none knows the soldiers of your Lord except Him. And mention of the Fire is not but a reminder to humanity}}.
 

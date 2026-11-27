@@ -18,7 +18,7 @@ But pay attention to the word after it: *wa adhinat li-rabbiha*, "and has respon
 
 *Muddat*, "has been extended," means it is spread out flat. Al-Sa'di says that Allah stretches it out "the way leather is stretched, until it becomes extremely wide, holding all the people standing there, many as they are." The word he uses, *adim*, is leather, a hide. Picture a crumpled hide, and someone pulling it from its edges until it is flat, without a single fold. That's how the earth will be: no mountain, and no valley.
 
-"And has cast out that within it": al-Sa'di says, "of the dead and of treasures." In other words, everything in its belly, people and gold, it brings out. And "relinquished [it]" means it is emptied. And the earth, too, "has responded to its Lord." The same word. The sky listened and obeyed, and the earth listened and obeyed.
+{{84:4|And has cast out that within it}}: al-Sa'di says, "of the dead and of treasures." In other words, everything in its belly, people and gold, it brings out. And "relinquished [it]" means it is emptied. And the earth, too, "has responded to its Lord." The same word. The sky listened and obeyed, and the earth listened and obeyed.
 
 Well, when all of this happens, what then? The ayahs don't say. Al-Biqa'i says the answer is "left out," because it is clear from the context. And the ayah after it speaks to you:
 
@@ -42,7 +42,7 @@ And now the surah shows you the end of the journey. Some people come back from t
 
 And al-Sa'di explains this presentation: Allah makes the servant admit his sins, "until, when the servant thinks he is ruined," Allah says to him, as in the hadith of the private conversation in al-Bukhari and Muslim: "I covered them for you in the world, and I forgive them for you today." Picture that moment. All your sins in front of you, and you feel you're finished. And then you hear: I covered them for you in the world, and I forgive them for you today.
 
-"And return to his people in happiness." He goes back to his family in Paradise, overjoyed.
+{{84:9|And return to his people in happiness}}. He goes back to his family in Paradise, overjoyed.
 
 {{84:10-12|But as for he who is given his record behind his back. He will cry out for destruction. And [enter to] burn in a Blaze}}.
 
@@ -60,7 +60,7 @@ Ibn 'Uthaymeen says: "Link His words, the Exalted, about the one given his recor
 
 Both of them were happy. But one was happy in this world, and his happiness ran out. And the other was happy after the journey, and his happiness never runs out. And Ibn Kathir says of the second one: "So that little joy was followed by long sorrow."
 
-And "he had thought he would never return": *yahur* means to return. He thought he would never go back to Allah. In other words, he lived as if there were no meeting. As if the labor had no end. And "But yes!": no, he will return. And his Lord was watching him the whole time.
+And {{84:14|he had thought he would never return [to Allah]}}: *yahur* means to return. He thought he would never go back to Allah. In other words, he lived as if there were no meeting. As if the labor had no end. And "But yes!": no, he will return. And his Lord was watching him the whole time.
 
 Now go back to Al-Buruj. The king was in his palace, happy, and the believers who believed in the Lord of the boy were in the trench. But these ayahs tell you: that's not the end of the story.
 
@@ -70,7 +70,7 @@ Then an oath:
 
 *Fa la uqsimu*, "So I swear," literally "No, I swear," is not a denial. Ibn 'Uthaymeen says: "Someone might think that the meaning of *la uqsimu* is a denial, and it is not so; rather it is an affirmation, and *la* is brought here to call attention."
 
-*Al-shafaq*, "the twilight glow," is the redness in the sky after the sun sets. Al-Sa'di says: "which is the remainder of the sun's light, which is the opening of the night." "The night and what it envelops": al-Sa'di says, "what it contains of animals and other things." In other words, the night gathers everything under it. And "the moon when it becomes full" means "it fills with light as it becomes full": it becomes a full moon.
+*Al-shafaq*, "the twilight glow," is the redness in the sky after the sun sets. Al-Sa'di says: "which is the remainder of the sun's light, which is the opening of the night." {{84:17|And [by] the night and what it envelops}}: al-Sa'di says, "what it contains of animals and other things." In other words, the night gathers everything under it. And {{84:18|the moon when it becomes full}} means "it fills with light as it becomes full": it becomes a full moon.
 
 Notice the order: a sun setting, then night, then a moon reaching its fullness. The sky itself changes, one state after another. And what is the oath about?
 
@@ -78,7 +78,7 @@ Notice the order: a sun setting, then night, then a moon reaching its fullness. 
 
 In al-Bukhari, Ibn 'Abbas says: "one state after another." And al-Sa'di explains it: "many stages and very different states, from the drop of fluid to the clinging clot to the lump of flesh to the breathing in of the soul, then he becomes a newborn, a child, and one who can tell right from wrong," and then being held responsible, and death, and the resurrection. And al-Hasan al-Basri says, as Ibn Kathir reports: "Ease after hardship, and hardship after ease; wealth after poverty, and poverty after wealth; health after sickness, and sickness after health."
 
-In other words, just as the sky changes from twilight to night to full moon, you change too. And every stage moves you one step along the journey: "laboring toward your Lord." There is no standing still.
+In other words, just as the sky changes from twilight to night to full moon, you change too. And every stage moves you one step along the journey: {{84:6|you are laboring toward your Lord}}. There is no standing still.
 
 {{84:20-21|So what is [the matter] with them [that] they do not believe. And when the Qur'an is recited to them, they do not prostrate [to Allah]}}.
 
@@ -98,7 +98,7 @@ And this is one of the ayahs of prostration. In al-Bukhari, Abu Rafi' says that 
 
 The surah is called Al-Inshiqaq (The Splitting Open), and al-Muyassar says: "because it opens with the mention of the sky splitting open." Ibn 'Ashur says that in the time of the Companions it was called "Idha al-Sama'u Inshaqqat" (When the sky has split open), and that it is Makkan by agreement.
 
-Now put the start of the surah next to its end. It began with the sky and the earth, each one "responded to its Lord." It listened and obeyed. And it ended with a human being who hears the Qur'an and "they do not prostrate." The vast sky gave in, and weak man refused. And between the two, a journey: {{84:6|you are laboring toward your Lord with [great] exertion and will meet it}}. And at the end of the journey, two joys: the joy of "he had [once] been among his people in happiness," which ran out, and the joy of "return to his people in happiness," which never runs out.
+Now put the start of the surah next to its end. It began with the sky and the earth, each one "responded to its Lord." It listened and obeyed. And it ended with a human being who hears the Qur'an and "they do not prostrate." The vast sky gave in, and weak man refused. And between the two, a journey: {{84:6|you are laboring toward your Lord with [great] exertion and will meet it}}. And at the end of the journey, two joys: the joy of {{84:13|he had [once] been among his people in happiness}}, which ran out, and the joy of {{84:9|return to his people in happiness}}, which never runs out.
 
 The surah we'll read after this one is Al-Mutaffifin (Those Who Give Short Measure). Al-Biqa'i says that Al-Inshiqaq came to point to what is at the end of Al-Mutaffifin: "that the friends of Allah are blessed and the enemies are punished." In other words, here you saw the record being given in the right hand or from behind the back. And there you'll learn where this record is kept before that Day, and you'll see people cheating on the scales.
 

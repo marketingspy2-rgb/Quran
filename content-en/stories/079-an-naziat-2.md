@@ -36,7 +36,7 @@ And now, the answer to our question:
 
 *Tagha*, "transgressed." The very word Allah said about Pharaoh: "Indeed, he has transgressed." And now He says it about anyone: {{79:37|So as for he who transgressed}}. In other words, Pharaoh isn't just one person in history. He's a trait.
 
-Al-Sa'di explains transgression: "He went beyond the limit, by daring to commit the major sins and not keeping within what Allah has set as limits." And "preferred the life of the world," he says: "so his striving was for it, and his time was swallowed up in its pleasures and desires, and he forgot the Hereafter."
+Al-Sa'di explains transgression: "He went beyond the limit, by daring to commit the major sins and not keeping within what Allah has set as limits." And {{79:38|preferred the life of the world}}, he says: "so his striving was for it, and his time was swallowed up in its pleasures and desires, and he forgot the Hereafter."
 
 Pharaoh said {{79:24|I am your most exalted lord}}. You'll never say that with your tongue. But when your own desire becomes the thing that decides everything, and you won't listen to anyone, not even your Lord, that is a little transgression.
 

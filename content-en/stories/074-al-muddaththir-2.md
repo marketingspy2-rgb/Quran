@@ -12,7 +12,7 @@ Now the surah is going to answer you. But in its own way.
 
 Three scenes you see with your own eyes almost every day. The moon. The night as it *adbara*, "departs," meaning it moves off and turns away. And the morning as it *asfara*, "brightens," meaning it lights up and is uncovered, the way a woman uncovers her face.
 
-Pay attention to that word: *adbara*. It's the very same word that was used about al-Walid a little earlier: "Then he turned back and was arrogant." Only here it's the night that turns away, and the morning comes after it. It's as if the surah is telling you: darkness doesn't last. The night turns away, and the light comes up. And the question is: which of the two are you with? (This link between the two words is a reflection of my own, not from the books of tafsir, and it needs review.)
+Pay attention to that word: *adbara*. It's the very same word that was used about al-Walid a little earlier: {{74:23|Then he turned back and was arrogant}}. Only here it's the night that turns away, and the morning comes after it. It's as if the surah is telling you: darkness doesn't last. The night turns away, and the light comes up. And the question is: which of the two are you with? (This link between the two words is a reflection of my own, not from the books of tafsir, and it needs review.)
 
 Why does Allah swear by these things in particular? Al-Sa'di says: because in them are "the tremendous signs of Allah that point to the perfection of Allah's power and wisdom." In other words, every night and every dawn is a small proof you see without noticing.
 
@@ -26,7 +26,7 @@ And after that comes the ayah I want you to stop at for a moment:
 
 {{74:37|To whoever wills among you to proceed or stay behind}}.
 
-Look at how the Qur'an phrases it. It didn't say "for whoever wills to believe or disbelieve." It said "to proceed or stay behind." As if life is a road, and you're standing on it. Either you walk forward, or you go backward. There's no standing still.
+Look at how the Qur'an phrases it. It didn't say "for whoever wills to believe or disbelieve." It said {{74:37|to proceed or stay behind}}. As if life is a road, and you're standing on it. Either you walk forward, or you go backward. There's no standing still.
 
 Al-Sa'di explains it like this: "So whoever of you wills to proceed, and does what brings him closer to Allah and nearer to His pleasure," "or to stay behind from what he was created for, and from what Allah loves and is pleased with, and so does acts of disobedience." And al-Muyassar puts it simply: "For whoever of you wants to draw closer to his Lord by doing acts of obedience, or to stay behind by committing sins."
 
@@ -50,7 +50,7 @@ And here begins the scene I promised you.
 
 Imagine it. People in Paradise. At ease. Everything they want is there. Al-Sa'di describes them as people who "had attained in it everything they sought, and their rest and peace of mind were complete, until they turned to questioning one another." In other words, they were so at ease that they started chatting with each other.
 
-And in the middle of the conversation, they remembered some people. People they used to know in the world, who denied and were stubborn. Where did they end up? So they asked them directly: "What put you into Saqar?" Meaning: what brought you in here? What led you to this place?
+And in the middle of the conversation, they remembered some people. People they used to know in the world, who denied and were stubborn. Where did they end up? So they asked them directly: {{74:42|What put you into Saqar}}? Meaning: what brought you in here? What led you to this place?
 
 And the word *salakakum*, "put you into," is a lovely one. *Salk* is putting something in, the way you thread a thread through a needle. It's as if the question were: what was the path you walked along until you got here?
 
@@ -74,7 +74,7 @@ The third: we used to wade in with those who waded in. The Arabic word, *nakhud*
 
 Ibn Kathir says: "We would talk about what we did not know." And he reports from Qatadah a line that stings: "Whenever someone went astray, we went astray with him." In other words, they had no opinion of their own. Anyone who got lost, they got lost with him. Anyone who mocked, they mocked with him. Wherever the herd went, they went.
 
-And think about it today. How many times does a person join in a conversation, a comment or a bit of mockery just because everyone else is in on it? That is exactly "entering into vain discourse with those who engaged in it."
+And think about it today. How many times does a person join in a conversation, a comment or a bit of mockery just because everyone else is in on it? That is exactly {{74:45|we used to enter into vain discourse with those who engaged [in it]}}.
 
 {{74:46-47|And we used to deny the Day of Recompense Until there came to us the certainty}}.
 
@@ -126,7 +126,7 @@ And the surah ends with three short ayahs:
 
 {{74:54-55|No! Indeed, the Qur'an is a reminder Then whoever wills will remember it}}.
 
-Ibn Kathir says: "Truly, the Qur'an is a reminder." In other words, the Qur'an didn't come to force you. It came to remind you. And reminding means that the root of the truth is already planted in your *fitrah*, the nature you were created with, and the Qur'an wakes it up in you and shows you the way you didn't know. And "Then whoever wills will remember it": the door is open. Al-Sa'di says: "because He has made the path clear to him and made the proof plain for him."
+Ibn Kathir says: "Truly, the Qur'an is a reminder." In other words, the Qur'an didn't come to force you. It came to remind you. And reminding means that the root of the truth is already planted in your *fitrah*, the nature you were created with, and the Qur'an wakes it up in you and shows you the way you didn't know. And {{74:55|Then whoever wills will remember it}}: the door is open. Al-Sa'di says: "because He has made the path clear to him and made the proof plain for him."
 
 {{74:56|And they will not remember except that Allah wills}}.
 
@@ -144,7 +144,7 @@ Now look at the surah from above. It began with {{74:1-2|O you who covers himsel
 
 And al-Biqa'i says the aim of the surah is "earnestness and striving in warning the people of arrogance of the Abode of Ruin." And see how the whole surah is about arrogance: al-Walid "turned back and was arrogant," his people are {{74:50|alarmed donkeys}}, and each one wants scriptures in his own name. And the whole cure is in a single word from its beginning: "Arise."
 
-The next surah on our journey is Al-Muzzammil (The Wrapped One). And al-Biqa'i notes that Al-Muzzammil and Al-Muddaththir are neighbors in the mushaf (the written copy of the Qur'an), with Al-Muzzammil before Al-Muddaththir. And he says Al-Muzzammil "ended with good tidings," and after it "this one opened with... the warning." And al-Sa'di says that "*al-muzzammil* and *al-muddaththir* have one meaning": both are the one who is wrapped up. In other words, we'll go back a step, and see the same wrapped-up man, but told something else: {{73:2|Arise [to pray] the night}}. In Al-Muddaththir he was told: arise and warn people. In Al-Muzzammil he'll be told: arise in the night and stand before your Lord. And Al-Muzzammil comes before Al-Muddaththir in the mushaf, even though Al-Muddaththir came down first, and you'll see why this order has a meaning.
+The next surah on our journey is Al-Muzzammil (The Wrapped One). And al-Biqa'i notes that Al-Muzzammil and Al-Muddaththir are neighbors in the mushaf (the written copy of the Qur'an), with Al-Muzzammil before Al-Muddaththir. And he says Al-Muzzammil "ended with good tidings," and after it "this one opened with... the warning." And al-Sa'di says that "*al-muzzammil* and *al-muddaththir* have one meaning": both are the one who is wrapped up. In other words, we'll go back a step, and see the same wrapped-up man, but told something else: {{73:2|Arise [to pray] the night}}. In Al-Muddaththir he was told: arise and warn people. In Al-Muzzammil he'll be told: arise in the night and stand before your Lord. And Al-Muzzammil comes before Al-Muddaththir in the mushaf, even if Al-Muddaththir came down first, and you'll see why this order has a meaning.
 
 And before you go: of the four confessions the people of the Fire made, which one do you feel is closer to you than you'd like to admit?
 

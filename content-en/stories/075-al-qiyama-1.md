@@ -48,7 +48,7 @@ And as for the words translated "to continue in sin," *li-yafjura amamahu*, lite
 
 Think about it. Sometimes you don't reject an idea because it's wrong. You reject it because if it were true, it would oblige you to do something you don't want to do. That's what the ayah lays bare.
 
-And "He asks, when is the Day of Resurrection?": *ayyana* means "when?" Al-Muyassar says he asks it "thinking the coming of the Hour far-fetched." It isn't the question of someone who wants to know. It's the question of someone mocking: go on then, when? Where is it?
+And {{75:6|He asks, "When is the Day of Resurrection}}? The word *ayyana* means "when?" Al-Muyassar says he asks it "thinking the coming of the Hour far-fetched." It isn't the question of someone who wants to know. It's the question of someone mocking: go on then, when? Where is it?
 
 And the surah doesn't give him a date. It gives him a scene:
 
@@ -56,29 +56,29 @@ And the surah doesn't give him a date. It gives him a scene:
 
 "Vision is dazzled" means the eyes freeze with fear. Al-Sa'di says: "The eyes are dazzled by the tremendous terror and stare fixed, and do not blink." In other words, you can't even blink. And "the moon darkens": "its light and its dominance are gone."
 
-And "the sun and the moon are joined." Al-Sa'di says something amazing: "and they have never come together since Allah the Exalted created them," and he says they are brought together "so that the servants may see that they are two servants made subject to His command, and so that those who worshipped them may see that they were liars." In other words, there were people who worshipped the sun and the moon. And on that Day they'll see that they are mere created things, switched off by Allah's command.
+And {{75:9|the sun and the moon are joined}}. Al-Sa'di says something amazing: "and they have never come together since Allah the Exalted created them," and he says they are brought together "so that the servants may see that they are two servants made subject to His command, and so that those who worshipped them may see that they were liars." In other words, there were people who worshipped the sun and the moon. And on that Day they'll see that they are mere created things, switched off by Allah's command.
 
 And then: "Where is the escape?" The same man who was mockingly asking "When is the Day of Resurrection?" now asks a different question, terrified: "Where do I run?" Notice the difference: the first question was the question of someone confident. And the second is the question of someone trapped. (The contrast between the two questions is an editorial note that needs review.)
 
 {{75:11-12|No! There is no refuge To your Lord, that Day, is the [place of] permanence}}.
 
-"There is no refuge," *la wazar*: al-Sa'di says: "that is, there is no shelter for anyone apart from Allah." In other words, there's nowhere for you to hide. And he says: "It is not within anyone's power to hide or to flee from that place." And "To your Lord, that Day, is the place of permanence" means the last stop for everyone is with Allah.
+"There is no refuge," *la wazar*: al-Sa'di says: "that is, there is no shelter for anyone apart from Allah." In other words, there's nowhere for you to hide. And he says: "It is not within anyone's power to hide or to flee from that place." And {{75:12|To your Lord, that Day, is the [place of] permanence}} means the last stop for everyone is with Allah.
 
 {{75:13|Man will be informed that Day of what he sent ahead and kept back}}.
 
-"Will be informed" means he will be told. Told what? "Of what he sent ahead and kept back." Al-Muyassar says: "On that Day man will be told of all his deeds, good and evil, what he sent ahead of them in his life and what he held back." And al-Sa'di says: "of all his deeds, good and bad, at the beginning of his time and at its end."
+"Will be informed" means he will be told. Told what? {{75:13|of what he sent ahead and kept back}}. Al-Muyassar says: "On that Day man will be told of all his deeds, good and evil, what he sent ahead of them in his life and what he held back." And al-Sa'di says: "of all his deeds, good and bad, at the beginning of his time and at its end."
 
 Your whole file. What you did and what you put off. The prayer you prayed on time, and the repentance you said "later" to. All of it will be laid out.
 
 {{75:14-15|Rather, man, against himself, will be a witness Even if he presents his excuses}}.
 
-This is one of the strongest ayahs in the surah. The Arabic says man is *basirah* against himself, literally "seeing clearly" into himself; Saheeh International renders it "will be a witness." Al-Sa'di says: "that is, a witness and one who holds to account." In other words, man knows himself well. He knows what he did. Even if nobody saw him.
+This is one of the strongest ayahs in the surah. {{75:14|man, against himself, will be a witness}}: the Arabic word here, *basirah*, literally means "seeing clearly" into himself; Saheeh International renders it "will be a witness." Al-Sa'di says: "that is, a witness and one who holds to account." In other words, man knows himself well. He knows what he did. Even if nobody saw him.
 
-And "Even if he presents his excuses" means even if he brings every excuse there is. Al-Muyassar says: "Even if he came with every excuse he could make for his crime, it would not benefit him." And al-Sa'di says: "His denial and his excuses will not help him at all, because his hearing, his sight and all his limbs will bear witness against him to what he used to do."
+And {{75:15|Even if he presents his excuses}} means even if he brings every excuse there is. Al-Muyassar says: "Even if he came with every excuse he could make for his crime, it would not benefit him." And al-Sa'di says: "His denial and his excuses will not help him at all, because his hearing, his sight and all his limbs will bear witness against him to what he used to do."
 
 And Ibn Kathir reports from Qatadah a remark that strikes the heart: "If you wish, by Allah, you will see him seeing clearly the faults and sins of other people, yet heedless of his own sins." And he reports an old saying that people used to say was written in the Injil (the Gospel): "You see the speck in your brother's eye, and you leave the log in your own eye and do not see it." The *qadhah* is a tiny speck. And the *jidhl* is a big piece of wood. In other words, you see the speck in someone else's eye, and you don't see the plank that's in your own.
 
-Now look at what has happened. Remember the reproaching soul at the start of the surah? The voice that tells you "Why did you say that?" And now, in this ayah, the same thing has come back: "Rather, man, against himself, will be a witness." In other words, the voice inside you, the one you try to silence with excuses, knows the truth. And on the Day of Resurrection, you won't be able to silence it.
+Now look at what has happened. Remember the reproaching soul at the start of the surah? The voice that tells you "Why did you say that?" And now, in this ayah, the same thing has come back: {{75:14|Rather, man, against himself, will be a witness}}. In other words, the voice inside you, the one you try to silence with excuses, knows the truth. And on the Day of Resurrection, you won't be able to silence it.
 
 And here the first episode ends. We've seen the first "Does man think": man supposes that Allah won't gather his bones. And we've learned that the problem isn't in the proof. The problem is that, as the ayah says, {{75:5|man desires to continue in sin}}.
 
