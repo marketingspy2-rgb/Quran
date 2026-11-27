@@ -139,6 +139,7 @@ function renderHome() {
     hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت المصحف كامل</span><span class="hero-s">من الناس لين الفاتحة. تقدر ترجع لأي قصة متى ما بغيت.</span></span>`;
   }
 
+  if (typeof WAVE4 !== 'undefined') WAVE4.home($('khHome'));
   TADABBUR.home($('tdHome'));
   LATAIF.home($('ltHome'));
 
@@ -924,10 +925,12 @@ const HUB = [
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 // The hub in four shelves; a section a shelf doesn't name (a new one) lands on the last shelf.
 const SEC_SHELVES = [
-  ['تدبّر وعِش مع الآية', ['tadabbur', 'mawqif', 'lataif', 'wonders']],
+  ['رافقك في التلاوة', ['khatma']],
+  ['تدبّر وعِش مع الآية', ['tadabbur', 'mawqif', 'lataif', 'wonders', 'khawatim']],
+  ['اعرف ربك', ['asma']],
   ['علوم القرآن', ['ulum']],
-  ['قصص وشخصيات', ['prophets', 'people', 'animals', 'places']],
-  ['موضوعات من القرآن', ['akhira', 'duas', 'names']],
+  ['قصص وشخصيات', ['prophets', 'sira', 'people', 'animals', 'places']],
+  ['موضوعات من القرآن', ['mawdui', 'akhlaq', 'akhira', 'duas', 'names']],
   ['العب وتعلّم', ['words', 'gharib']],
 ];
 {

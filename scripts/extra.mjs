@@ -6,6 +6,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { NAMES } from './lataif.mjs';
 import { ULUM, ULUM_SHELVES, KEEP3, HURUF, checkUlum } from './ulum.mjs';
+import { WAVE4, KEEP4, checkWave4, khatmaFiles } from './wave4.mjs';
+const W4 = new Set(WAVE4.map(x => x.id));
 
 // What the hub and each section's home show. groups: [key, title, hue, line].
 export const EXTRA = [
@@ -28,17 +30,21 @@ export const EXTRA = [
   // علوم القرآن: one card on the sections page opens the #ulum hub (no file of its own), then the fifteen sciences.
   { id: 'ulum', kind: 'hub', t: 'علوم القرآن', s: 'كيف نزل القرآن، وكيف وصلنا، وكيف نقرأه ونفهمه', art: 96, hue: 262, groups: [] },
   ...ULUM,
+  // The fourth wave (scripts/wave4.mjs).
+  ...WAVE4,
 ];
 const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
   biqai: 'البقاعي، نظم الدرر', alusi: 'الآلوسي، روح المعاني', bahr: 'أبو حيان، البحر المحيط', saadi: 'السعدي، تيسير الكريم الرحمن',
   ibnkathir: 'ابن كثير، تفسير القرآن العظيم', baghawi: 'البغوي، معالم التنزيل', qurtubi: 'القرطبي، الجامع لأحكام القرآن', muyassar: 'التفسير الميسر',
-  tabari: 'الطبري، جامع البيان', mukhtasar: 'المختصر في التفسير', adwa: 'الشنقيطي، أضواء البيان', uthaymeen: 'ابن عثيمين، تفسير القرآن الكريم',
+  tabari: 'الطبري، جامع البيان', qawaid: 'ابن عثيمين، القواعد المثلى في صفات الله وأسمائه الحسنى', mukhtasar: 'المختصر في التفسير', adwa: 'الشنقيطي، أضواء البيان', uthaymeen: 'ابن عثيمين، تفسير القرآن الكريم',
   shawkani: 'الشوكاني، فتح القدير', mathoor: 'موسوعة التفسير المأثور', nashr: 'ابن الجزري، النشر في القراءات العشر', qiraat: 'الموسوعة القرآنية، القراءات',
 };
 const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم' };
+// The four Sunan are allowed only for the names of Allah that Ibn Uthaymeen gathered from the Sunna (أسماء الله الحسنى، من السنة).
+const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 // Fields each section may ship besides the common ones.
-const KEEP = { ...KEEP3, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { ...KEEP3, ...KEEP4, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
@@ -66,9 +72,10 @@ export function loadExtra(root) {
   for (const sec of EXTRA) {
     if (sec.kind === 'hub') { hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, kind: 'hub', n: 0 }); continue; }
     const file = path.join(root, 'content/extra', sec.id + '.json');
+    // a section ships only with its content file (so a build can leave a section out by leaving its file out)
     if (!fs.existsSync(file)) continue;
     const err = m => { throw new Error(`content/extra/${sec.id}.json: ${m}`); };
-    const items = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const items = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
     const ids = new Set(), groups = new Set(sec.groups.map(g => g[0]));
     if (sec.kind === 'quiz') { // اختبار المفردات الصعبة: a bank of words, each with its verse, the right meaning and three wrong ones
       const bank = items.map(e => {
@@ -98,16 +105,18 @@ export function loadExtra(root) {
       for (const m of (e.body + ' ' + e.title).matchAll(/«([^»]*)»/g)) if (TASH.test(m[1]) && !all.includes(m[1].trim().normalize('NFC'))) err(`${e.id}: «${m[1].slice(0, 30)}» has tashkeel but is not mushaf text`);
       const src = e.src || [], hd = e.h || [];
       if (!Array.isArray(src) || src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: a source without a known book or a quote`);
-      if (hd.some(h => !HADITH[h.b] || !h.q || !h.k)) err(`${e.id}: a hadith needs its book (bukhari or muslim), its كتاب and its words`);
+      const HB = sec.id === 'asma' && e.group === 'sunna' ? { ...HADITH, ...SUNAN } : HADITH;
+      if (hd.some(h => !HB[h.b] || !h.q || !h.k)) err(`${e.id}: a hadith needs its book (bukhari or muslim), its كتاب and its words`);
       if (!src.length && !hd.length) err(`${e.id}: every entry needs a source with a quote`);
       const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: src.map(s => ({ n: BOOK[s.b], q: s.q })) };
-      if (hd.length) x.hd = hd.map(h => ({ n: HADITH[h.b], k: h.k, q: h.q }));
+      if (hd.length) x.hd = hd.map(h => ({ n: HB[h.b], k: h.k, q: h.q }));
       for (const k of KEEP[sec.id] || []) if (e[k] !== undefined) x[k] = e[k];
       if (sec.ulum) {
         Object.assign(x, checkUlum(sec.id, e, q, err));
         if (x.faces) x.faces.forEach(f => { if (f.src) f.src = { n: BOOK[f.src.b] || err(`${e.id}: unknown book in faces`), q: f.src.q }; });
         for (const t of [...(x.do || []), ...(x.qr || []).map(r => r.m), ...(x.faces || []).map(f => f.d)]) if (/[A-Za-z]/.test(t)) err(`${e.id}: Latin letters in reader text`);
       }
+      if (W4.has(sec.id)) Object.assign(x, checkWave4(sec.id, e, q, all, err));
       return x; // e.flag (for the reviewer) is left out on purpose
     });
     // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
@@ -130,6 +139,15 @@ export function loadExtra(root) {
     // الحروف المقطعة its 29 openings; مناهج المفسرين its «عدسات» (one verse through several books).
     if (sec.id === 'makki' || sec.id === 'nuzul') files[sec.id].meta = JSON.parse(fs.readFileSync(path.join(root, 'data/surah-meta.json'), 'utf8'));
     if (sec.id === 'huruf') files[sec.id].huruf = HURUF;
+    // رحلة ختمة: the page index (and each juz's first page) inside its file, the text of the pages in files of twenty.
+    if (sec.kind === 'khatma') { const k = khatmaFiles(root, q); files[sec.id].mushaf = k.index; for (const [c, pg] of Object.entries(k.chunks)) files[`khatma-t${c}`] = pg; }
+    // السيرة: its events sit on the map of أماكن القرآن.
+    if (sec.id === 'sira') {
+      const pl = path.join(root, 'content/extra/places.json'), mp = path.join(root, 'content/extra/places-map.json');
+      const places = Object.fromEntries(JSON.parse(fs.readFileSync(pl, 'utf8')).map(p => [p.id, { t: p.title.split(':')[0], lat: p.lat, lon: p.lon }]));
+      for (const x of out) if (x.place && !places[x.place]) err(`${x.id}: unknown place ${x.place}`);
+      files[sec.id].places = places; files[sec.id].map = JSON.parse(fs.readFileSync(mp, 'utf8'));
+    }
     const lensFile = path.join(root, 'content/extra', sec.id + '-lens.json');
     if (fs.existsSync(lensFile)) files[sec.id].lens = JSON.parse(fs.readFileSync(lensFile, 'utf8')).map(l => {
       const r = parseRef(l.ref); if (!r || !q[r.s].slice(r.a - 1, r.b).join(' ').includes(String(l.quote).normalize('NFC'))) err(`lens: bad verse ${l.ref}`);
