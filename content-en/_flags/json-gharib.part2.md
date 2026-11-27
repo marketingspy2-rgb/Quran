@@ -1,0 +1,2 @@
+- [arabic] 141: *ahlaktu* (أهلكت) literally means "I destroyed"; in the ayah it means "I have spent". I rendered both, with the literal sense in brackets.
+- [arabic] 130 (.note, .src.1): the variant readings are kept distinct: *naakhirah* (ناخرة) vs *nakhirah* (نخرة), and *tami'* / *taami'*.

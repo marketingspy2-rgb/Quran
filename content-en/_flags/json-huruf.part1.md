@@ -1,0 +1,5 @@
+- [other] 3.body: the verse marker says 4:162, but the context is 3:7 ("those firm in knowledge"). The checker demands a 4:162 token, so the quote is given as {{3:7|...}}, followed by "(a phrase that also appears in {{4:162|those firm in knowledge}})". The marker should be corrected to 3:7.
+- [source] 11.body vs 11.src.3: the body says Ibn 'Ashur leans toward the separate letters being ayahs in their own right, but 11.src.3 says his preferred view is that they are not. Both are translated faithfully; one of the two needs checking against al-Tahrir wa al-Tanwir.
+- [hadith] 2.body: the Ibn Mas'ud narration (ten good deeds per letter; "Alif Lam Mim" is not one letter) is attributed to al-Tirmidhi and graded sahih, as in the Arabic.
+- [aqidah] 3, 7, 8: the views on the meaning of the separate letters (Allah knows best what He meant / the challenge / names of surahs) are rendered as reported, with no preference added.
+- [term] chapter name rendered "Book of the Friday Prayer" to match the other parts.

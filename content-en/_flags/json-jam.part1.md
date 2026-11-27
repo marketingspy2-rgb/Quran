@@ -1,0 +1,4 @@
+- [other] 10.body: the marker offered 2:234 or 2:240. I used 2:240, because the context is the abrogated ayah ('Uthman's answer to Ibn al-Zubayr).
+- [hadith] 11.body: the Abu al-Aswad al-Du'ali dotting narration is presented, as in the Arabic, as a report whose ascription is not settled.
+- [source] 7: the Companion is named Khuzaymah in one place and Abu Khuzaymah in another (al-Tawbah vs al-Ahzab ending). The names are kept as the Arabic gives them.
+- [term] تواتر / متواتر rendered "tawatur (mass transmission)" and "mutawatir (mass-transmitted)".

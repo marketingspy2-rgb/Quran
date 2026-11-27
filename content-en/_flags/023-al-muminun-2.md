@@ -1,0 +1,7 @@
+- [attribute] 23:27 *bi-a'yunina* "under Our observation": added that the Arabic literally means "before Our eyes", then al-Sa'di's "in Our keeping... We see you and hear you"; not interpreted away.
+- [aqidah] al-Sa'di's view (from an unnamed scholar) that total destruction of nations was lifted after the Torah: translated as is, with the Arabic's editorial note.
+- [other] Identity of the "generation of others" (23:31), Thamud vs 'Ad: translated with the Arabic's editorial note.
+- [arabic] 23:52 *ummah* "nation" vs Saheeh "religion": the title and the link to Ash-Shu'ara' depend on "one nation"; explained with the "Saheeh renders it as" pattern. Title rendered "One Nation".
+- [arabic] 23:33 "luxury" / 23:46 *'alin* "haughty" linked to 28:4 "exalted himself" (same root 'ala): one sentence added that the word is about being high.
+- [term] 23:56 *istidraj* idea ("ممكن تكون استدراج"): rendered "a way of leading someone on, step by step, toward their downfall".
+- [other] Unmarked ayahs made tokens: 23:22, 14:11 (in al-Sa'di), 25:21, 26:218, 11:48, 25:7, 28:4, 26:111, 19:24, 30:32, 23:60, and 26:106 for "ألا تتقون".

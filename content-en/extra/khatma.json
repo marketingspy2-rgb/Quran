@@ -1,0 +1,573 @@
+[
+ {
+  "id": "tartil-huruf-mufarraqa",
+  "group": "adab",
+  "title": "Tartil: letters with space between them",
+  "hook": "Tartil isn't a set of complicated rules to scare you. The root of the word is a picture of teeth with a slight gap between them.",
+  "verses": [
+   {
+    "ref": "73:4",
+    "quote": "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا"
+   }
+  ],
+  "body": "Do you know where the word *tartil* comes from? Ibn 'Ashur mentions that the Arabs describe a mouth whose teeth are slightly spaced apart, not pressed together, as *thaghr murattal*. And from here comes the meaning of {{73:4|and recite the Qur'an with measured recitation}} (*wa rattil al-Qur'ana tartila*): you take your time in pronouncing, until every letter comes out of your mouth clearly, and you give each vowel its due.\n\nAnd what's the benefit? Ibn 'Ashur says that reciting this way makes the memorizing settle firmly, makes the words stick in the memory of those listening, and lets the reciter and the listener reflect on the meaning, so the tongue doesn't run ahead of the understanding.\n\nAnd in Sahih al-Bukhari, Anas (may Allah be pleased with him) was asked about the recitation of the Prophet ﷺ, and he said it was drawn out, and he recited the Basmalah to show them: he would draw out *bismillah*, draw out *al-Rahman*, and draw out *al-Rahim*.\n\nAnd in Sahih Muslim, a man came to 'Abdullah ibn Mas'ud (may Allah be pleased with him) and told him that he recites the Mufassal, which is the short surahs at the end of the mushaf, in a single rak'ah (unit of prayer). Ibn Mas'ud said to him: rattling it off like rattling off poetry? And *hadhdh* is reading fast. And he said there are people who recite the Qur'an and it doesn't go past their collarbones, and the collarbones are the bones at the top of the chest; but when it lands in the heart and settles there, it benefits.\n\nSo don't worry about the detailed rules of tajwid (the rules of recitation) from day one. Start with the foundation: don't rush, and let every letter take its place.",
+  "tip": "Read today's portion a little slower than usual, and let every letter come out clearly.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "Its root is from their saying *thaghr murattal*, which is the one with spaced teeth, that is: whose teeth are slightly separated.",
+    "r": "73:4",
+    "q_ar": "وأصْلُهُ مِن قَوْلِهِمْ: ثَغْرٌ مُرَتَّلٌ، وهو المُفَلَّجُ الأسْنانِ، أيْ: المُفَرَّقُ بَيْنَ أسْنانِهِ تَفْرِيقًا قَلِيلًا"
+   },
+   {
+    "b": "tanwir",
+    "q": "Taking one's time in pronouncing the letters of the Qur'an until they come out of the mouth clearly, while giving full length to the vowels that deserve full length.",
+    "r": "73:4",
+    "q_ar": "التَّمَهُّلُ في النُّطْقِ بِحُرُوفِ القُرْآنِ حَتّى تَخْرُجَ مِنَ الفَمِ واضِحَةً مَعَ إشْباعِ الحَرَكاتِ الَّتِي تَسْتَحِقُّ الإشْباعَ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the benefit of this is that its memorizing becomes firmly settled, and the listeners receive it so that it sticks in their memories, and its reciter and its listener reflect on its meanings.",
+    "r": "73:4",
+    "q_ar": "وفائِدَةُ هَذا أنْ يَرْسَخَ حِفْظَهُ ويَتَلَقّاهُ السّامِعُونَ فَيَعْلَقَ بِحَوافِظِهِمْ، ويَتَدَبَّرَ قارِئُهُ وسامِعُهُ مَعانِيَهُ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4841,
+    "q": "So he said: it was drawn out. Then he recited {{1:1|In the name of Allah, the Entirely Merciful, the Especially Merciful}}, drawing out *bismillah*, drawing out *al-Rahman*, and drawing out *al-Rahim*.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "فَقَالَ كَانَتْ مَدًّا‏.‏ ثُمَّ قَرَأَ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ، يَمُدُّ بِبِسْمِ اللَّهِ، وَيَمُدُّ بِالرَّحْمَنِ، وَيَمُدُّ بِالرَّحِيمِ"
+   },
+   {
+    "b": "muslim",
+    "id": 1800,
+    "q": "Rattling it off like rattling off poetry? There are people who recite the Qur'an and it does not go beyond their collarbones; but when it lands in the heart and settles firmly in it, it benefits.",
+    "k": "Book of the Prayer of Travellers and Its Shortening",
+    "q_ar": "هَذًّا كَهَذِّ الشِّعْرِ إِنَّ أَقْوَامًا يَقْرَءُونَ الْقُرْآنَ لاَ يُجَاوِزُ تَرَاقِيَهُمْ وَلَكِنْ إِذَا وَقَعَ فِي الْقَلْبِ فَرَسَخَ فِيهِ نَفَعَ"
+   }
+  ],
+  "flag": "تعريف المفصل بأنه السور القصار في آخر المصحف تقريبي، وفي بدايته خلاف معروف (من ق أو الحجرات أو غيرهما). كلام ابن مسعود في صحيح مسلم من قوله هو، لا من كلام النبي صلى الله عليه وسلم."
+ },
+ {
+  "id": "ala-mukth",
+  "group": "adab",
+  "title": "Over a long period: the Qur'an itself came down slowly",
+  "hook": "Your daily portion isn't too little. The Qur'an came down piece by piece so it would be read slowly.",
+  "verses": [
+   {
+    "ref": "17:106",
+    "quote": "وَقُرْآنًا فَرَقْنَاهُ لِتَقْرَأَهُ عَلَى النَّاسِ عَلَىٰ مُكْثٍ"
+   }
+  ],
+  "body": "Two pages a day, or a juz' (one of the thirty parts of the Qur'an). Maybe you feel it's something small, and you think if you sat a whole day you'd have finished many times that. This ayah from Surah Al-Isra' gives you a different picture.\n\n{{17:106|And [it is] a Qur'an which We have separated [by intervals]}}. *Faraqnahu*, \"We have separated it,\" means We sent it down in separate parts, one thing after another, not all at once. And Ibn 'Ashur mentions that the word can also mean We made it clear and set it out in detail. And then the reason: {{17:106|that you might recite it to the people over a prolonged period}}. The word here, *mukth*, means slowness and taking one's time. So reading slowly was intended from the very beginning.\n\nAnd why slowly? Ibn 'Ashur says the wisdom is that its words and meanings would be more firmly fixed in the hearts of those who hear it. And al-Sa'di says it is read slowly so they would reflect on it, think about its meanings, and draw out its knowledge.\n\nThe Companions (may Allah be pleased with them) lived with the Qur'an for years, ayahs coming down in their situations and walking along with them. And when you read your portion today and let it keep you company until tomorrow, you are moving to a rhythm close to that. So don't let it bother you that your khatmah (complete reading of the Qur'an) takes time; what matters is that it walks with you and settles in you.",
+  "tip": "After you finish your portion, pick one ayah from it and keep it with you until tomorrow's portion.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And that it be read \"over a prolonged period\" (*'ala mukth*), that is: slowly and unhurriedly, and this is the reason for separating it. And the wisdom in that is that its words and its meanings would be more firmly fixed in the souls of the listeners.",
+    "r": "17:106",
+    "q_ar": "وأنْ يُقْرَأ عَلى مُكْثٍ، أيْ مَهَلٍ وبُطْءٍ، وهي عِلَّةٌ لِتَفْرِيقِهِ. والحِكْمَةُ في ذَلِكَ أنْ تَكُونَ ألْفاظُهُ ومَعانِيهِ أثْبَتَ في نُفُوسِ السّامِعِينَ"
+   },
+   {
+    "b": "saadi",
+    "q": "Slowly, so that they would reflect on it, think about its meanings, and draw out its knowledge.",
+    "r": "17:106",
+    "q_ar": "على مهل، ليتدبروه ويتفكروا في معانيه، ويستخرجوا علومه"
+   }
+  ]
+ },
+ {
+  "id": "ma-tayassar-adwamuh",
+  "group": "adab",
+  "title": "Whatever is easy, but every day",
+  "hook": "An ayah that repeats {{73:20|what is easy}} twice, and a hadith that says the most beloved deed is the most constant, even if it is little.",
+  "verses": [
+   {
+    "ref": "73:20",
+    "quote": "عَلِمَ أَنْ لَنْ تُحْصُوهُ فَتَابَ عَلَيْكُمْ فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ"
+   }
+  ],
+  "body": "In the last ayah of Surah Al-Muzzammil, the phrase {{73:20|so recite what is easy}} is repeated twice. Once after mentioning that Allah knew you wouldn't be able to keep exact count of the hours of the night, and once after mentioning people's excuses. And al-Razi says it was repeated for emphasis.\n\nWhat does \"what is easy\" mean? Al-Biqa'i says: what has become easy and light for you, and has become gentle and yielding to you. And many scholars of tafsir, such as Abu al-Su'ud, say that what's meant is the night prayer, and it was expressed as \"reciting\" because recitation is part of it. And some said it is reciting the Qur'an itself, and al-Razi mentions this view and says its purpose is studying the Qur'an so it isn't forgotten. And on both views the message is the same: Allah took people's circumstances into account and asked of them what they are able to do.\n\nAnd in Sahih al-Bukhari, 'A'ishah (may Allah be pleased with her) relates that the Prophet ﷺ was asked about the deeds most beloved to Allah, and his answer was that it is the most constant of them, even if it is little. And he advised that you take on the deeds you are able to bear. And in Sahih Muslim, whenever 'A'ishah did a deed, she would stick to it.\n\nSo don't set yourself a portion that matches your enthusiasm on the first day. Set it to match your ordinary day: the day of work, tiredness and errands. A page you keep up for months is closer to this hadith than a whole juz' for two days and then you stop.",
+  "tip": "If your day is tight, don't drop the whole portion. Read even a single page.",
+  "src": [
+   {
+    "b": "biqai",
+    "q": "{{73:20|what is easy}}, that is: what has become as easy and light as can be for you, and has become gentle and yielding to you.",
+    "r": "73:20",
+    "q_ar": "﴿ما تَيَسَّرَ﴾ أيْ سَهُلَ وهانَ إلى الغايَةِ عَلَيْكم ولانَ وانْقادَ لَكم"
+   },
+   {
+    "b": "abusuud",
+    "q": "So pray what is easy for you of the night prayer; He expressed the prayer by \"reciting.\"",
+    "r": "73:20",
+    "q_ar": "فَصَلُّوا ما تَيَسَّرَ لَكم مِن صَلاةِ اللَّيْلِ، عَبَّرَ عَنِ الصَّلاةِ بِالقِراءَةِ"
+   },
+   {
+    "b": "razi",
+    "q": "Reciting the Qur'an itself, and its purpose is studying the Qur'an so that one is safe from forgetting.",
+    "r": "73:20",
+    "q_ar": "قِراءَةُ القُرْآنِ بِعَيْنِها، والغَرَضُ مِنهُ دِراسَةُ القُرْآنِ لِيَحْصُلَ الأمْنُ مِنَ النِّسْيانِ"
+   },
+   {
+    "b": "razi",
+    "q": "Then He repeated once more His saying: {{73:20|So recite what is easy from it}}, and that is for emphasis.",
+    "r": "73:20",
+    "q_ar": "ثُمَّ أعادَ مَرَّةً أُخْرى قَوْلَهُ: ﴿فاقْرَءُوا ما تَيَسَّرَ مِنهُ﴾ وذَلِكَ لِلتَّأْكِيدِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 6226,
+    "q": "The Prophet ﷺ was asked: which deeds are most beloved to Allah? He said: \"The most constant of them, even if little.\" And he said: \"Take on of deeds what you are able to bear.\"",
+    "k": "Book of Heart-Softening Narrations (al-Riqaq)",
+    "q_ar": "سُئِلَ النَّبِيُّ صلى الله عليه وسلم أَىُّ الأَعْمَالِ أَحَبُّ إِلَى اللَّهِ قَالَ ‏\"‏ أَدْوَمُهَا وَإِنْ قَلَّ ‏\"‏‏.‏ وَقَالَ ‏\"‏ اكْلَفُوا مِنَ الأَعْمَالِ مَا تُطِيقُونَ"
+   },
+   {
+    "b": "muslim",
+    "id": 1722,
+    "q": "\"The most beloved of deeds to Allah the Exalted is the most constant of them, even if little.\" He said: and whenever 'A'ishah did a deed, she would stick to it.",
+    "k": "Book of the Prayer of Travellers and Its Shortening",
+    "q_ar": "أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ ‏\"‏ ‏.‏ قَالَ وَكَانَتْ عَائِشَةُ إِذَا عَمِلَتِ الْعَمَلَ لَزِمَتْهُ"
+   }
+  ],
+  "flag": "في معنى (فاقرءوا ما تيسر من القرآن) خلاف: صلاة الليل، أو قراءة القرآن نفسها. المدخل ذكر القولين بلا ترجيح وأخذ منهما معنى التيسير العام."
+ },
+ {
+  "id": "khatma-fi-shahr",
+  "group": "adab",
+  "title": "Read it in a month: advice to an eager Companion",
+  "hook": "A Companion finishing the whole Qur'an every night, and the Prophet ﷺ steers him toward a month. Years later he said: if only I had accepted.",
+  "verses": [
+   {
+    "ref": "87:8",
+    "quote": "وَنُيَسِّرُكَ لِلْيُسْرَىٰ"
+   }
+  ],
+  "body": "'Abdullah ibn 'Amr (may Allah be pleased with them both) threw himself into worship with all his strength. In Sahih al-Bukhari he relates that his father married him off, and then kept asking his wife about him, and learned from her that he hadn't paid her any attention since the day she came. When this went on for a long time, his father mentioned it to the Prophet ﷺ.\n\nSo the Prophet ﷺ asked him about his fasting and about his khatmah. He said he fasted every day and finished the Qur'an every night. So the Prophet steered him to finish the Qur'an in a month. And 'Abdullah kept saying he could manage more. And in the narration of Sahih Muslim, the Prophet ﷺ gave it to him step by step: a month, then twenty days, then ten, until he told him to read it in seven and not to go beyond that.\n\nAnd the end of the story is what stops you. When 'Abdullah grew old and weak, he said: if only I had accepted the concession of the Messenger of Allah ﷺ. And he used to recite a seventh of the Qur'an to some of his family during the day, to make it lighter on him at night.\n\nAnd this whole religion is built on ease. In Surah Al-A'la: {{87:8|And We will ease you toward ease}}. And al-Sa'di says that Allah eases His Messenger ﷺ toward ease in all his affairs, and makes His law and His religion easy. And al-Muyassar says that Allah made His religion easy, with no hardship in it.\n\nSo a month is a fine start, and it is the first thing the Prophet ﷺ suggested to 'Abdullah. And if a month is heavy on you right now, choose a period you can stick to. Don't load yourself today with something you'll wish tomorrow you hadn't taken on.",
+  "tip": "Choose the length of your khatmah to fit your ordinary day, not your best day.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "That Allah eases His Messenger ﷺ toward ease in all his affairs, and makes His law and His religion easy.",
+    "r": "87:8",
+    "q_ar": "أن الله ييسر رسوله صلى الله عليه وسلم لليسرى في جميع أموره، ويجعل شرعه ودينه يسرا"
+   },
+   {
+    "b": "muyassar",
+    "q": "{{87:8|And We will ease you toward ease}} in all your affairs, and part of that is making it easy to receive the burdens of the message, and making your religion easy, with no hardship in it.",
+    "r": "87:8",
+    "q_ar": "ونيسرك لليسرى في جميع أمورك، ومن ذلك تسهيل تلقي أعباء الرسالة، وجعل دينك يسرا لا عسر فيه"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4848,
+    "q": "If only I had accepted the concession of the Messenger of Allah ﷺ. That was because I grew old and weak. And he used to recite the seventh of the Qur'an to some of his family during the day.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "فَلَيْتَنِي قَبِلْتُ رُخْصَةَ رَسُولِ اللَّهِ صلى الله عليه وسلم وَذَاكَ أَنِّي كَبِرْتُ وَضَعُفْتُ فَكَانَ يَقْرَأُ عَلَى بَعْضِ أَهْلِهِ السُّبْعَ مِنَ الْقُرْآنِ بِالنَّهَارِ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4850,
+    "q": "\"Read the Qur'an in a month.\" I said: I find I have strength, until he said: \"Then read it in seven, and do not go beyond that.\"",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "اقْرَإِ الْقُرْآنَ فِي شَهْرٍ ‏\"‏‏.‏ قُلْتُ إِنِّي أَجِدُ قُوَّةً حَتَّى قَالَ ‏\"‏ فَاقْرَأْهُ فِي سَبْعٍ وَلاَ تَزِدْ عَلَى ذَلِكَ"
+   },
+   {
+    "b": "muslim",
+    "id": 2614,
+    "q": "\"And read the Qur'an every month.\" He said: I said: O Prophet of Allah, I can manage better than that. He said: \"Then read it every twenty days.\"",
+    "k": "Book of Fasting",
+    "q_ar": "وَاقْرَإِ الْقُرْآنَ فِي كُلِّ شَهْرٍ ‏\"‏ ‏.‏ قَالَ قُلْتُ يَا نَبِيَّ اللَّهِ إِنِّي أُطِيقُ أَفْضَلَ مِنْ ذَلِكَ قَالَ ‏\"‏ فَاقْرَأْهُ فِي كُلِّ عِشْرِينَ"
+   }
+  ],
+  "flag": "المدخل يحكي توجيه النبي صلى الله عليه وسلم لعبد الله بن عمرو بالختم في شهر ثم في سبع، ولم يتطرق لأقل مدة الختم ولا للخلاف الفقهي فيها. والاستشهاد بآية الأعلى (ونيسرك لليسرى) على يسر الشريعة عمومًا، والخطاب فيها للنبي صلى الله عليه وسلم."
+ },
+ {
+  "id": "mahir-wa-yatataa",
+  "group": "adab",
+  "title": "Do you stumble when you read? You get two rewards",
+  "hook": "You trip over the words and feel embarrassed by your reading? This hadith is as if it were written for you.",
+  "verses": [
+   {
+    "ref": "80:13-16",
+    "quote": "فِي صُحُفٍ مُكَرَّمَةٍ مَرْفُوعَةٍ مُطَهَّرَةٍ بِأَيْدِي سَفَرَةٍ كِرَامٍ بَرَرَةٍ"
+   }
+  ],
+  "body": "You read and get muddled, you go back to a word two or three times, and you hear the person next to you reciting fluently in a beautiful voice. And maybe you say to yourself: let me leave reciting to the people who are good at it. Listen to this hadith before you decide.\n\nIn Sahih Muslim, from 'A'ishah (may Allah be pleased with her), the Prophet ﷺ said that the one skilled in the Qur'an, meaning the one who recites it with mastery, is with the noble, righteous *safarah*. And the one who recites the Qur'an and stumbles over it, hesitating and tripping, while it is hard for him, gets two rewards. And in the narration of al-Bukhari: the one who recites it while keeping at it, and it is hard for him.\n\nAnd *safarah* is a word that came in Surah 'Abasa, describing the pages of the Qur'an: {{80:15|[Carried] by the hands of messenger-angels}} {{80:16|Noble and dutiful}}. Ibn Kathir mentions several views, among them that they are the reciters, and he reports from Ibn Jarir (al-Tabari) that the correct view is that the *safarah* are the angels, called that because they are envoys (*sufara'*) between Allah and His creation. And \"noble and dutiful\": Ibn Kathir says their make is noble and honorable, and their character and deeds are righteous and pure. And al-Sa'di says this is part of Allah's preserving His Book: that He made its envoys to the messengers noble, God-fearing angels.\n\nAnd Ibn Kathir draws a lesson from the ayah: that the one who carries the Qur'an should be upright and rightly guided in his deeds and words. So skill isn't just fluency of tongue.\n\nSo don't let the difficulty keep you away from the mushaf. Your very effort in reading has a reward, and the fluency comes with the days.",
+  "tip": "If you stumble over a word, go back to it calmly and don't be embarrassed. There's a reward for you in that effort.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "The correct view is that the *safarah* are the angels; and *safarah* means between Allah and His creation.",
+    "r": "80:15",
+    "q_ar": "الصَّحِيحُ أَنَّ السَّفَرَةَ الْمَلَائِكَةُ، وَالسَّفَرَةُ يَعْنِي بَيْنَ اللَّهِ وَبَيْنَ خَلْقِهِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And from here, the one who carries the Qur'an should be upright and rightly guided in his deeds and his words.",
+    "r": "80:16",
+    "q_ar": "وَمِنْ هَاهُنَا يَنْبَغِي لِحَامِلِ الْقُرْآنِ أَنْ يَكُونَ فِي أَفْعَالِهِ وَأَقْوَالِهِ عَلَى السَّدَادِ وَالرَّشَادِ"
+   },
+   {
+    "b": "saadi",
+    "q": "And all of that is a preservation from Allah for His Book: that He made the envoys in it to the messengers the noble, strong, God-fearing angels.",
+    "r": "80:16",
+    "q_ar": "وذلك كله حفظ من الله لكتابه، أن جعل السفراء فيه إلى الرسل الملائكة الكرام الأقوياء الأتقياء"
+   },
+   {
+    "b": "tabari",
+    "q": "And the most correct of the views on that is the view of those who said: they are the angels who go as envoys between Allah and His messengers with the revelation.",
+    "r": "80:15",
+    "q_ar": "وأولى الأقوال في ذلك بالصواب قول من قال: هم الملائكة الذين يَسْفِرون بين الله ورسله بالوحي"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 1754,
+    "q": "The one skilled in the Qur'an is with the noble, righteous envoys, and the one who recites the Qur'an and stumbles over it, while it is hard for him, gets two rewards.",
+    "k": "Book of the Prayer of Travellers and Its Shortening",
+    "q_ar": "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَانِ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4730,
+    "q": "The example of the one who recites the Qur'an while he has memorized it is that he is with the noble, righteous envoys; and the example of the one who recites the Qur'an while keeping at it, and it is hard for him, is that he gets two rewards.",
+    "k": "Book of Tafsir",
+    "q_ar": "مَثَلُ الَّذِي يَقْرَأُ الْقُرْآنَ وَهْوَ حَافِظٌ لَهُ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ، وَمَثَلُ الَّذِي يَقْرَأُ الْقُرْآنَ وَهْوَ يَتَعَاهَدُهُ وَهْوَ عَلَيْهِ شَدِيدٌ، فَلَهُ أَجْرَانِ"
+   }
+  ],
+  "flag": "في معنى السفرة في سورة عبس أقوال ذكرها ابن كثير (الملائكة، القراء، الصحابة)، والمدخل أخذ القول الذي صححه ابن جرير كما نقله ابن كثير. فيه وصف للملائكة اقتصر فيه على كلام المفسرين."
+ },
+ {
+  "id": "taahud-ibil-muaqqala",
+  "group": "adab",
+  "title": "Your memorizing is like tethered camels",
+  "hook": "You memorized a surah, and a year later you get stuck in the middle of it? The Prophet ﷺ compared this to camels.",
+  "verses": [
+   {
+    "ref": "29:49",
+    "quote": "بَلْ هُوَ آيَاتٌ بَيِّنَاتٌ فِي صُدُورِ الَّذِينَ أُوتُوا الْعِلْمَ"
+   }
+  ],
+  "body": "You memorized a surah a year ago, and today you wanted to recite it in prayer and got stuck in the middle. This happens to everyone who memorizes, and the Sunnah has a comparison that explains it clearly.\n\nIn Sahih al-Bukhari, from Ibn 'Umar (may Allah be pleased with them both), the Prophet ﷺ likened the companion of the Qur'an to the owner of tethered camels: if he keeps checking on them, he holds on to them, and if he lets them loose, they go. \"Tethered\" (*mu'aqqalah*) means tied with an *'iqal*, the rope used to tie a camel so it doesn't wander off. And *ta'ahud* is going back to them and checking on them every so often.\n\nAnd also in al-Bukhari, from Ibn Mas'ud (may Allah be pleased with him), the Prophet ﷺ ordered that the Qur'an be kept fresh in the memory, and said that it escapes from men's hearts faster than *na'am*, which are camels and livestock.\n\nAnd notice the word \"hearts\" (literally \"breasts\"). The Qur'an describes itself: {{29:49|Rather, the Qur'an is distinct verses [preserved] within the breasts of those who have been given knowledge}}. Al-Qurtubi says they are the Companions of Muhammad ﷺ and those who believe in him, who memorize it and recite it, and he reports from al-Hasan that this Ummah was given memorizing, while those before it could only read their scripture by looking at it. And al-Muyassar says that the scholars memorize it. And there are other views on the ayah among the scholars of tafsir.\n\nSo revision isn't something extra on top of memorizing; it is part of it. If you are memorizing, keep a fixed part of your portion for something you memorized long ago.",
+  "tip": "Today, recite a page of what you memorized long ago without opening the mushaf, and then check it.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And they are the Companions of Muhammad ﷺ and those who believe in him; they memorize it and recite it.",
+    "r": "29:49",
+    "q_ar": "وَهُمْ أَصْحَابُ مُحَمَّدٍ ﷺ وَالْمُؤْمِنُونَ بِهِ، يَحْفَظُونَهُ وَيَقْرَءُونَهُ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "This Ummah was given memorizing, and those before it used to read their scripture only by looking at it.",
+    "r": "29:49",
+    "q_ar": "أُعْطِيَتْ هَذِهِ الْأُمَّةُ الْحِفْظَ، وَكَانَ مَنْ قَبْلَهَا لَا يَقْرَءُونَ كِتَابَهُمْ إِلَّا نَظَرًا"
+   },
+   {
+    "b": "muyassar",
+    "q": "{{29:49|Rather, the Qur'an is distinct verses}}, clear in pointing to the truth, which the scholars memorize.",
+    "r": "29:49",
+    "q_ar": "بل القرآن آيات بينات واضحة في الدلالة على الحق يحفظه العلماء"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4824,
+    "q": "The example of the companion of the Qur'an is only like the example of the owner of tethered camels: if he keeps watch over them, he holds on to them, and if he lets them loose, they go away.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "إِنَّمَا مَثَلُ صَاحِبِ الْقُرْآنِ كَمَثَلِ صَاحِبِ الإِبِلِ الْمُعَقَّلَةِ إِنْ عَاهَدَ عَلَيْهَا أَمْسَكَهَا وَإِنْ أَطْلَقَهَا ذَهَبَتْ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4825,
+    "q": "And keep the Qur'an fresh in your memory, for it escapes from the hearts of men faster than livestock.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "وَاسْتَذْكِرُوا الْقُرْآنَ فَإِنَّهُ أَشَدُّ تَفَصِّيًا مِنْ صُدُورِ الرِّجَالِ مِنَ النَّعَمِ"
+   }
+  ],
+  "flag": "في معنى (في صدور الذين أوتوا العلم) أقوال: القرآن محفوظ في صدور المؤمنين، أو المقصود صدر النبي صلى الله عليه وسلم (ابن عاشور)، أو صفة النبي في صدور أهل الكتاب (ابن عباس وقتادة واختيار الطبري كما في حاشية البغوي). المدخل أخذ قول القرطبي والميسر وأشار للخلاف."
+ },
+ {
+  "id": "istiadha-qabl-awwal-aya",
+  "group": "adab",
+  "title": "Before the first ayah: seek refuge",
+  "hook": "You open the mushaf and all the day's thoughts rush at you? The ayah gives you the first step before reading.",
+  "verses": [
+   {
+    "ref": "16:98",
+    "quote": "فَإِذَا قَرَأْتَ الْقُرْآنَ فَاسْتَعِذْ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ"
+   },
+   {
+    "ref": "16:99",
+    "quote": "إِنَّهُ لَيْسَ لَهُ سُلْطَانٌ عَلَى الَّذِينَ آمَنُوا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ"
+   }
+  ],
+  "body": "You open the mushaf, and suddenly you remember a message you haven't replied to, tomorrow's appointment, and something you left in the car. It's as if all the day's thoughts picked this very moment.\n\n{{16:98|So when you recite the Qur'an, [first] seek refuge in Allah from Satan, the expelled [from His mercy]}}. The surface of the words says: when you recite. But Ibn 'Ashur says the more apparent meaning is: when you intend to recite, like the saying of the Exalted {{5:6|when you rise to [perform] prayer, wash}}, where what's meant is: when you intend to rise for it. And Ibn Kathir mentions that the majority hold that seeking refuge comes before the recitation. And *al-rajim*, \"the expelled,\" is the one driven away from the mercy of Allah.\n\nAnd why before? Al-Sa'di says that Satan is most eager to get at a servant when he begins virtuous deeds, and he tries to turn him away from their aims and meanings. And Ibn Kathir says that seeking refuge is so that the reciter's recitation doesn't get muddled and confused for him, and Satan doesn't keep him from reflecting and thinking.\n\nAnd al-Sa'di points out that you say it while reflecting on its meaning, relying on Allah with your heart, not as a phrase that runs over your tongue out of habit. And the ayah after it reassures you: {{16:99|Indeed, there is for him no authority over those who have believed and rely upon their Lord}}. And al-Sa'di says the strongest means of repelling him is adorning yourself with faith and trust in Allah.\n\nSo seeking refuge isn't a formal preamble. It's a moment in which you close the door of this world for a little while, and open the door of the Qur'an.",
+  "tip": "Say \"I seek refuge in Allah from Satan, the expelled\" before your portion with your heart present, and take a breath before the first ayah.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the more apparent view is that \"you recite\" is used for intending the act, like the saying of the Exalted: {{5:6|when you rise to [perform] prayer, wash your faces}}.",
+    "r": "16:98",
+    "q_ar": "والأظْهَرُ أنَّ (قَرَأْتَ) مُسْتَعْمَلٌ في إرادَةِ الفِعْلِ، مِثْلُ قَوْلِهِ تَعالى ﴿إذا قُمْتُمْ إلى الصَّلاةِ فاغْسِلُوا وُجُوهَكُمْ﴾"
+   },
+   {
+    "b": "saadi",
+    "q": "For Satan is most eager to get at the servant when he starts on virtuous deeds, so he strives to turn him away from their aims and meanings.",
+    "r": "16:98",
+    "q_ar": "فإن الشيطان أحرص ما يكون على العبد عند شروعه في الأمور الفاضلة، فيسعى في صرفه عن مقاصدها ومعانيها"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "...and gets confused for him, and he keeps him from reflecting and thinking. And that is why the majority held that seeking refuge is only before the recitation.",
+    "r": "16:98",
+    "q_ar": "وَيُخْلَطَ عَلَيْهِ، وَيَمْنَعُهُ مِنَ التَّدَبُّرِ وَالتَّفَكُّرِ، وَلِهَذَا ذَهَبَ الْجُمْهُورُ إِلَى أَنَّ الِاسْتِعَاذَةَ إِنَّمَا تَكُونُ قَبْلَ التِّلَاوَةِ"
+   },
+   {
+    "b": "saadi",
+    "q": "Reflecting on its meaning, relying with his heart on Allah to turn him away from himself.",
+    "r": "16:98",
+    "q_ar": "متدبرا لمعناها، معتمدا بقلبه على الله في صرفه عنه"
+   }
+  ]
+ },
+ {
+  "id": "tijara-lan-tabur",
+  "group": "adab",
+  "title": "A trade that never loses",
+  "hook": "*Yatluna* (\"they recite\") in the present tense, and *aqamu* (\"they established\") in the past. A small difference in the ayah of Fatir that concerns your daily portion.",
+  "verses": [
+   {
+    "ref": "35:29",
+    "quote": "إِنَّ الَّذِينَ يَتْلُونَ كِتَابَ اللَّهِ وَأَقَامُوا الصَّلَاةَ وَأَنْفَقُوا مِمَّا رَزَقْنَاهُمْ سِرًّا وَعَلَانِيَةً يَرْجُونَ تِجَارَةً لَنْ تَبُورَ"
+   },
+   {
+    "ref": "35:30",
+    "quote": "لِيُوَفِّيَهُمْ أُجُورَهُمْ وَيَزِيدَهُمْ مِنْ فَضْلِهِ إِنَّهُ غَفُورٌ شَكُورٌ"
+   }
+  ],
+  "body": "Every trader reckons it this way: capital, profit, and fear of loss. And an ayah in Surah Fatir speaks to those who recite the Qur'an in that same language.\n\n{{35:29|Indeed, those who recite the Book of Allah and establish prayer}}. Look at the two verbs: *yatluna* (\"recite\") is in the present tense, and *aqamu* (\"establish\") is in the past tense. Ibn 'Ashur says the present tense conveys that their reciting is renewed again and again, because the Qur'an was coming down bit by bit, and whenever a portion of it came down, they received it and studied it together. As for the prayer and the spending, they came in the past tense because they were something already settled that they were practising. So reciting, in the ayah, is something renewed, day after day.\n\nAnd they hope for {{35:29|a profit that will never perish}} (literally \"a trade that will never perish\"). Ibn 'Ashur says that *bawar* is ruin, and the ruin of a trade is its owner's loss, so the meaning of \"will never perish\" is that it is profitable. And al-Sa'di says it is the grandest and highest of trades: the pleasure of their Lord, and winning His abundant reward. And he says that reciting here isn't only the words: they follow it in its commands, its prohibitions and its reports, and they recite its words and its meanings.\n\nAnd the next ayah closes: {{35:30|Indeed, He is Forgiving and Appreciative}}. And Ibn Kathir says: forgiving of their sins, appreciative of the little of their deeds. So the page you read in the rush of your day, with Allah being Appreciative, isn't lost.",
+  "tip": "Before you open today's portion, renew your intention: this is your trade with Allah.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "The present-tense verb has conveyed the renewal of their reciting, for the revelation of the Qur'an was being renewed, so whenever a portion of it came down they received it and studied it together.",
+    "r": "35:29",
+    "q_ar": "فَقَدْ أشْعَرَ الفِعْلُ المُضارِعُ بِتَجَدُّدِ تِلاوَتِهِمْ فَإنَّ نُزُولَ القُرْآنِ مُتَجَدِّدٌ فَكُلَّما نَزَلَ مِنهُ مِقْدارٌ تَلَقَّوْهُ وتَدارَسُوهُ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And in the case of establishing prayer and spending, the past-tense verb was used, because the obligation of prayer and charity had already been settled and they were acting upon it.",
+    "r": "35:29",
+    "q_ar": "وجِيءَ في جانِبِ إقامَةِ الصَّلاةِ والإنْفاقِ بِفِعْلِ المُضِيِّ لِأنَّ فَرْضَ الصَّلاةِ والصَّدَقَةِ قَدْ تَقَرَّرَ وعَمِلُوا بِهِ"
+   },
+   {
+    "b": "saadi",
+    "q": "A trade, which is the grandest, highest and best of trades, namely the pleasure of their Lord, and winning His abundant reward.",
+    "r": "35:29",
+    "q_ar": "تجارة، هي أجل التجارات وأعلاها وأفضلها، ألا وهي رضا ربهم، والفوز بجزيل ثوابه"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "{{35:30|Indeed, He is Forgiving}}, that is: of their sins, {{35:30|Appreciative}} of the little of their deeds.",
+    "r": "35:30",
+    "q_ar": "﴿إِنَّهُ غَفُورٌ﴾ أَيْ: لِذُنُوبِهِمْ، ﴿شَكُورٌ﴾ لِلْقَلِيلِ مِنْ أَعْمَالِهِمْ"
+   }
+  ]
+ },
+ {
+  "id": "haqqa-tilawatih",
+  "group": "adab",
+  "title": "The true recital: reading and following",
+  "hook": "The word *tala* in Arabic means \"he recited,\" and it also means \"he followed.\" And the ayah brings the two meanings together.",
+  "verses": [
+   {
+    "ref": "2:121",
+    "quote": "الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَتْلُونَهُ حَقَّ تِلَاوَتِهِ"
+   },
+   {
+    "ref": "91:2",
+    "quote": "وَالْقَمَرِ إِذَا تَلَاهَا"
+   }
+  ],
+  "body": "In Surah Ash-Shams: {{91:2|And [by] the moon when it follows it}}. *Talaha* here means \"followed it\": the moon comes after the sun. And this very ayah was cited by Ibn 'Abbas (may Allah be pleased with them both) while explaining an ayah of Surah Al-Baqarah.\n\nThe ayah is: {{2:121|Those to whom We have given the Book recite it with its true recital}}. Ibn Kathir reports from Ibn 'Abbas that it means they follow it as it truly should be followed. And he reports from Ibn Mas'ud (may Allah be pleased with him) that its true recital is that you treat as lawful what it makes lawful, treat as forbidden what it forbids, recite it as Allah revealed it, and do not twist the words from their places. And al-Sa'di says plainly: reciting is following.\n\nAnd the ayah came in the context of talking about the People of the Scripture, and the scholars of tafsir differed about who is meant: Qatadah said in one narration that they are the Jews and the Christians, and this is the choice of Ibn Jarir (al-Tabari), as Ibn Kathir reports, and in another narration from him they are the Companions of the Messenger of Allah ﷺ. But the meaning of \"true recital\" that they explained is clear.\n\nAnd in Sahih al-Bukhari, from Abu Musa (may Allah be pleased with him), the Prophet ﷺ likened the believer who recites the Qur'an and acts on it to the citron, a fruit whose taste is good and whose smell is good. And the believer who doesn't recite the Qur'an but acts on it is like the date: its taste is good, and it has no smell.\n\nSo your portion today has two sides: a voice you recite with, and a step you take. Read, and take from what you read one thing to act on.",
+  "tip": "Choose one command or one prohibition from today's portion, and try to act on it before tomorrow's portion.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "They follow it as it truly should be followed. Then he recited: {{91:2|And [by] the moon when it follows it}} [Ash-Shams: 2], saying: it followed it.",
+    "r": "2:121",
+    "q_ar": "يَتَّبِعُونَهُ حَقَّ اتِّبَاعِهِ، ثُمَّ قَرَأَ: ﴿وَالْقَمَرِ إِذَا تَلاهَا﴾ [الشَّمْسِ: ٢] ، يَقُولُ: اتَّبَعَها"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Its true recital is that one treats as lawful what it makes lawful, treats as forbidden what it forbids, recites it as Allah revealed it, and does not twist the words from their places.",
+    "r": "2:121",
+    "q_ar": "إِنَّ حَقَّ تِلَاوَتِهِ أَنْ يُحِلَّ حَلَالَهُ وَيُحَرِّمَ حَرَامَهُ وَيَقْرَأَهُ كَمَا أَنْزَلَهُ اللَّهُ، وَلَا يُحَرِّفَ الْكَلِمَ عَنْ مَوَاضِعِهِ"
+   },
+   {
+    "b": "saadi",
+    "q": "They follow it as it truly should be followed; and reciting is following. So they treat as lawful what it makes lawful, and treat as forbidden what it forbids.",
+    "r": "2:121",
+    "q_ar": "يتبعونه حق اتباعه, والتلاوة: الاتباع، فيحلون حلاله, ويحرمون حرامه"
+   },
+   {
+    "b": "tabari",
+    "q": "And this view is more correct than the view Qatadah held, because the ayahs before it went on with reports about the people of the two Scriptures.",
+    "r": "2:121",
+    "q_ar": "وهذا القول أولى بالصواب من القول الذي قاله قتادة. لأن الآيات قبلها مضت بأخبار أهل الكتابين"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4855,
+    "q": "The believer who recites the Qur'an and acts on it is like the citron: its taste is good and its smell is good. And the believer who does not recite the Qur'an but acts on it is like the date: its taste is good, and it has no smell.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "الْمُؤْمِنُ الَّذِي يَقْرَأُ الْقُرْآنَ وَيَعْمَلُ بِهِ كَالأُتْرُجَّةِ، طَعْمُهَا طَيِّبٌ وَرِيحُهَا طَيِّبٌ، وَالْمُؤْمِنُ الَّذِي لاَ يَقْرَأُ الْقُرْآنَ وَيَعْمَلُ بِهِ كَالتَّمْرَةِ، طَعْمُهَا طَيِّبٌ وَلاَ رِيحَ لَهَا"
+   }
+  ],
+  "flag": "الآية في سياق أهل الكتاب، واختلف في المقصود بها (اليهود والنصارى أو الصحابة كما في روايتين عن قتادة). المدخل ذكر الخلاف واعتمد تفسير التلاوة بالاتباع المنقول عن ابن عباس وابن مسعود عند ابن كثير."
+ },
+ {
+  "id": "iqra-alayya",
+  "group": "adab",
+  "title": "Recite to me: when he heard the Qur'an from someone else",
+  "hook": "The Prophet ﷺ, to whom the Qur'an was revealed, asked to hear it from a Companion. What happened?",
+  "verses": [
+   {
+    "ref": "4:41",
+    "quote": "فَكَيْفَ إِذَا جِئْنَا مِنْ كُلِّ أُمَّةٍ بِشَهِيدٍ وَجِئْنَا بِكَ عَلَىٰ هَٰؤُلَاءِ شَهِيدًا"
+   }
+  ],
+  "body": "Sometimes you read an ayah yourself many times and it passes you by as usual. And then you hear it in the voice of an imam in prayer, and it's as if you're hearing it for the first time.\n\nIn Sahih al-Bukhari, 'Abdullah ibn Mas'ud (may Allah be pleased with him) relates that the Prophet ﷺ asked him to recite to him. Ibn Mas'ud was surprised and said: shall I recite to you, when it was revealed to you? So the Prophet ﷺ told him that he loved to hear it from someone else.\n\nSo he recited Surah An-Nisa' to him, until he reached this ayah: {{4:41|So how [will it be] when We bring from every nation a witness and we bring you, [O Muhammad] against these [people] as a witness}}. Then the Prophet ﷺ asked him to stop. And Ibn Mas'ud says: and his eyes were overflowing, meaning tears were running from them.\n\nAnd the ayah is about the Day of Resurrection. Al-Muyassar explains that Allah will bring from every nation its messenger to bear witness against it for what it did, and will bring the Prophet ﷺ as a witness over his Ummah that he conveyed to them the message of his Lord. And Ibn 'Ashur says that his weeping ﷺ gathered many feelings, among them joy at Allah's honoring him in that scene, and sorrow for what had befallen the deniers among his people.\n\nSo listening is one of the doors of recitation: not a replacement for it, but a companion to it. Have, along with your portion, a reciter whose voice you love, or a friend you recite to and who recites to you.",
+  "tip": "Listen to part of today's portion in the voice of a reciter you love, and follow along with him in the mushaf.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "When Allah brings from every nation its messenger to bear witness against it for what it did, and brings you, O Messenger, to be a witness over your Ummah that you conveyed to them the message of your Lord.",
+    "r": "4:41",
+    "q_ar": "إذا جاء الله من كل أمة برسولها ليشهد عليها بما عملت، وجاء بك أيها الرسول لتكون شهيدا على أمتك أنك بلغتهم رسالة ربك"
+   },
+   {
+    "b": "tanwir",
+    "q": "And it is the joy at Allah's honoring him in that tremendous scene, and the believers' affirming him in his conveying of the message.",
+    "r": "4:41",
+    "q_ar": "وهي المَسَرَّةُ بِتَشْرِيفِ اللَّهِ إيّاهُ في ذَلِكَ المَشْهَدِ العَظِيمِ، وتَصْدِيقِ المُؤْمِنِينَ إيّاهُ في التَّبْلِيغِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4376,
+    "q": "\"Recite to me.\" I said: shall I recite to you, when it was revealed to you? He said: \"I love to hear it from someone else.\" So I recited Surah An-Nisa' to him until I reached {{4:41|So how [will it be] when We bring from every nation a witness and we bring you, [O Muhammad] against these [people] as a witness}}. He said: \"Stop.\" And his eyes were overflowing with tears.",
+    "k": "Book of Tafsir",
+    "q_ar": "اقْرَأْ عَلَىَّ ‏\"‏‏.‏ قُلْتُ آقْرَأُ عَلَيْكَ وَعَلَيْكَ أُنْزِلَ قَالَ ‏\"‏ فَإِنِّي أُحِبُّ أَنْ أَسْمَعَهُ مِنْ غَيْرِي ‏\"‏‏.‏ فَقَرَأْتُ عَلَيْهِ سُورَةَ النِّسَاءِ حَتَّى بَلَغْتُ ‏{‏فَكَيْفَ إِذَا جِئْنَا مِنْ كُلِّ أُمَّةٍ بِشَهِيدٍ وَجِئْنَا بِكَ عَلَى هَؤُلاَءِ شَهِيدًا‏}‏ قَالَ ‏\"‏ أَمْسِكْ ‏\"‏‏.‏ فَإِذَا عَيْنَاهُ تَذْرِفَانِ"
+   }
+  ],
+  "flag": "تفسير معاني بكاء النبي صلى الله عليه وسلم عند هذه الآية من اجتهاد ابن عاشور، والمدخل نسبه له. والآية عن مشهد من يوم القيامة، اقتصر فيه على كلام الميسر."
+ },
+ {
+  "id": "yakhirruna-yabkun",
+  "group": "adab",
+  "title": "They fall down weeping: when the ayah touches the heart",
+  "hook": "An ayah stirs something in you and your eyes fill with tears? Surah Al-Isra' describes people to whom this happened.",
+  "verses": [
+   {
+    "ref": "17:107",
+    "quote": "إِذَا يُتْلَىٰ عَلَيْهِمْ يَخِرُّونَ لِلْأَذْقَانِ سُجَّدًا"
+   },
+   {
+    "ref": "17:109",
+    "quote": "وَيَخِرُّونَ لِلْأَذْقَانِ يَبْكُونَ وَيَزِيدُهُمْ خُشُوعًا"
+   }
+  ],
+  "body": "Sometimes you pass an ayah and feel it's speaking to you. Your breathing changes, and maybe your eyes fill with tears and you surprise yourself. Surah Al-Isra' describes people to whom this happened.\n\n{{17:107|when it is recited to them, they fall upon their faces in prostration}}. *Yakhirruna* means they drop to the ground, and *adhqan* is the plural of *dhaqan*, the chin, which is the lowest part of the face (Saheeh International renders *lil-adhqan* as \"upon their faces\"). Ibn 'Ashur says that mentioning the chin shows that they placed their whole faces firmly on the ground out of the strength of their longing to prostrate. And Ibn Kathir says they were among the righteous of the People of the Scripture who held fast to their scripture, and when they heard the Qur'an, they prostrated to Allah.\n\nAnd one ayah later the phrase is repeated: {{17:109|And they fall upon their faces weeping}}. Ibn 'Ashur points out that it is a single falling down, but it was mentioned twice out of attention to the signs of humility that came with it. {{17:109|and the Qur'an increases them in humble submission}}: Ibn Kathir says it increases them in faith and submission, and al-Zamakhshari in al-Kashshaf says the Qur'an increases them in softness of heart and moistness of eye.\n\nAnd this ayah is one of the places of prostration in the mushaf, and Ibn 'Ashur mentions that it is part of the Sunnah for the reciter and the listener to prostrate at it, following the example of those who prostrated.\n\nAnd don't wait for the tear or force it. The ayah says \"increases them,\" and increase is something that grows little by little with the reading.",
+  "tip": "If you pass an ayah that moves your heart, pause at it for a moment before you go on.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And He mentioned the chin to show that they placed their whole faces firmly on the ground out of the strength of their longing to prostrate.",
+    "r": "17:107",
+    "q_ar": "وذَكَرَ الذَّقَنَ لِلدَّلالَةِ عَلى تَمْكِينِهِمُ الوُجُوهَ كُلَّها مِنَ الأرْضِ مِن قُوَّةِ الرَّغْبَةِ في السُّجُودِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And it is part of the Sunnah for the reciter and the one listening to him to prostrate, intending this ayah, following the example of those who prostrated.",
+    "r": "17:109",
+    "q_ar": "ومِنَ السُّنَّةِ سُجُودُ القارِئِ والمُسْتَمِعِ لَهُ؛ بِقَصْدِ هَذِهِ الآيَةِ اقْتِداءً بِأُولَئِكَ السّاجِدِينَ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Among the righteous of the People of the Scripture who hold fast to their scripture and establish it, and did not alter it or distort it.",
+    "r": "17:107",
+    "q_ar": "مِنْ صَالِحِ أَهْلِ الْكِتَابِ الَّذِينَ يُمَسَّكون بِكِتَابِهِمْ وَيُقِيمُونَهُ، وَلَمْ يُبَدِّلُوهُ وَلَا حَرَّفُوهُ"
+   },
+   {
+    "b": "kashshaf",
+    "q": "{{17:109|and the Qur'an increases them in humble submission}}, that is: the Qur'an increases them in softness of heart and moistness of eye.",
+    "r": "17:109",
+    "q_ar": "وَيَزِيدُهُمْ خُشُوعاً أى يزيدهم القرآن لين قلب ورطوبة عين"
+   }
+  ],
+  "flag": "ذكر سجود التلاوة عند هذه الآية بنقل ابن عاشور أنه من السنة، بدون أي تفصيل فقهي."
+ },
+ {
+  "id": "mutarassilan-yusabbih",
+  "group": "adab",
+  "title": "You pass an ayah of glorification, and you glorify",
+  "hook": "Hudhayfah (may Allah be pleased with him) described the Prophet's ﷺ recitation one night. The description itself is a lesson in reflection.",
+  "verses": [
+   {
+    "ref": "23:68",
+    "quote": "أَفَلَمْ يَدَّبَّرُوا الْقَوْلَ"
+   }
+  ],
+  "body": "One night Hudhayfah (may Allah be pleased with him) prayed with the Prophet ﷺ. And in Sahih Muslim he relates that he began Al-Baqarah and recited it, then An-Nisa', then Al 'Imran, all in a single rak'ah. And he described his recitation: he recited unhurriedly; when he passed an ayah with glorification of Allah in it, he glorified Him; when he passed a request, he asked; and when he passed a seeking of refuge, he sought refuge.\n\n*Mutarassil* means unhurried, not rushing. And notice that the recitation became an interaction with the ayahs: the ayah has glorification in it, so he glorifies; it has a request, so he asks; it has seeking refuge, so he seeks refuge.\n\nAnd this is reflection (*tadabbur*) at work. The Qur'an rebukes those who turned away from it: {{23:68|Then have they not reflected over the Qur'an}}. And \"the speech\" (*al-qawl*), the word in the Arabic here, means the Qur'an. And al-Biqa'i explains reflection as their looking into the *adbar* of the speech, its outcomes and consequences, meaning where it leads. And he draws attention to the fact that the word came with a merged letter, *yaddabbaru* (يدّبّروا), and he sees that this merging hints that if they had looked into it even a little, without reaching the end of it, it would have been enough for them to know that it calls them to come forward.\n\nAnd al-Sa'di says that if they had reflected on it, it would have obliged them to believe and kept them from disbelief, and that this shows that reflecting on the Qur'an calls to every good and protects from every evil.\n\nYou don't need to recite three long surahs in one rak'ah. Just try this small habit in your portion: an ayah with glorification, glorify Allah. An ayah with a request, ask Allah of His bounty. An ayah with seeking refuge, seek refuge in Allah.",
+  "tip": "Today, if you pass an ayah with glorification in it, say *subhan Allah* (\"glory be to Allah\") before you continue.",
+  "src": [
+   {
+    "b": "biqai",
+    "q": "That is, what is recited to them, by looking into its *adbar* (outcomes) and consequences, even if they did not reach, in their looking...",
+    "r": "23:68",
+    "q_ar": "أيِ المَتْلُوَّ عَلَيْهِمْ بِأنْ يَنْظُرُوا في أدْبارِهِ وعَواقِبِهِ ولَوْ لَمْ يَبْلُغُوا في نَظَرِهِمُ"
+   },
+   {
+    "b": "saadi",
+    "q": "For if they had reflected on it, it would have obliged them to believe, and kept them from disbelief.",
+    "r": "23:68",
+    "q_ar": "فإنهم لو تدبروه، لأوجب لهم الإيمان، ولمنعهم من الكفر"
+   },
+   {
+    "b": "saadi",
+    "q": "And this shows that reflecting on the Qur'an calls to every good and protects from every evil.",
+    "r": "23:68",
+    "q_ar": "ودل هذا على أن تدبر القرآن، يدعو إلى كل خير، ويعصم من كل شر"
+   },
+   {
+    "b": "muyassar",
+    "q": "Have they not thought about the Qur'an, so as to know its truthfulness?",
+    "r": "23:68",
+    "q_ar": "أفلم يتفكروا في القرآن فيعرفوا صدقه"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 1706,
+    "q": "Then he began An-Nisa' and recited it, then he began Al 'Imran and recited it, reciting unhurriedly. When he passed an ayah in which there was glorification, he glorified; when he passed a request, he asked; and when he passed a seeking of refuge, he sought refuge.",
+    "k": "Book of the Prayer of Travellers and Its Shortening",
+    "q_ar": "ثُمَّ افْتَتَحَ النِّسَاءَ فَقَرَأَهَا ثُمَّ افْتَتَحَ آلَ عِمْرَانَ فَقَرَأَهَا يَقْرَأُ مُتَرَسِّلاً إِذَا مَرَّ بِآيَةٍ فِيهَا تَسْبِيحٌ سَبَّحَ وَإِذَا مَرَّ بِسُؤَالٍ سَأَلَ وَإِذَا مَرَّ بِتَعَوُّذٍ تَعَوَّذَ"
+   }
+  ],
+  "flag": "آية المؤمنون (أفلم يدبروا القول) في سياق المشركين، والمدخل استشهد بها على فضل التدبر عمومًا كما فعل السعدي. وإشارة الإدغام في (يدبروا) من لطائف البقاعي ونُسبت له."
+ }
+]

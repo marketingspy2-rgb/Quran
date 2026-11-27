@@ -1,0 +1,5 @@
+- [arabic] 10.body: Saheeh renders يخرون للأذقان (17:107, 17:109) "fall upon their faces", while the Arabic is literally *adhqan* (chins). The token is kept, and the literal sense noted in the prose.
+- [arabic] 7.body: Saheeh renders تجارة لن تبور (35:29) as "a profit that will never perish". The token is kept, and "trade" is explained in the prose.
+- [arabic] 1.body: على مكث (17:106) uses Saheeh's "over a prolonged period"; the prose explains it as unhurried recitation.
+- [ruling] 10: the prostration of recitation at 17:109 is mentioned as in the Arabic, with no ruling added.
+- [hadith] 3: the 'Abdullah ibn 'Amr narration on completing the Qur'an (in seven / not under three days) is translated faithfully, with the collectors the Arabic names.
