@@ -62,7 +62,7 @@ And Ibn Kathir says they are "in a worse state than donkeys, because a donkey ha
 
 And now let me ask you a question. Don't think this example is only for the Jews. Do you have a mushaf (a copy of the Qur'an) at home? Do you have a Qur'an app on your phone? Do you know surahs by heart? Good. But have those surahs changed anything in you? Or are they just being carried?
 
-And Ibn Kathir reports a hadith (report of the Prophet's words) from Imam Ahmad in which the Prophet ﷺ used the same example for a Muslim: "Whoever talks on Friday while the imam is giving the sermon is like a donkey carrying volumes." (In its chain is Mujalid, about whom the hadith scholars have reservations; it needs reviewing before it is mentioned.)
+And Ibn Kathir reports a hadith (report of the Prophet's words) from Imam Ahmad in which the Prophet ﷺ used the same example for a Muslim: "Whoever talks on Friday while the imam is giving the sermon, he {{62:5|is like that of a donkey who carries volumes [of books]}}." (In its chain is Mujalid, about whom the hadith scholars have reservations; it needs reviewing before it is mentioned.)
 
 And notice the link. The hadith says: the one who talks while the imam is giving the sermon. In other words, the one who doesn't listen. And that's our thread. The donkey carries the books, but doesn't read them. And the one who talks during the sermon is present, but doesn't listen.
 

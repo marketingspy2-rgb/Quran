@@ -10,11 +10,11 @@ Let me start with the story. Al-Sa'di says: "Many of the scholars of tafsir, may
 
 Hatib was a Companion. And not just any Companion. He was one of the people of Badr, the first and greatest battle in Islam. In other words, one of the earliest people to believe, and one of the best of them.
 
-The Prophet ﷺ had decided to conquer Makkah. And he wanted the march to be kept secret, so that Quraysh, the tribe that ruled Makkah, wouldn't get ready, and there wouldn't be a big battle. So Hatib wrote a letter to Quraysh telling them that the Prophet ﷺ was coming for them. And he gave it to a woman who was travelling to Makkah.
+The Prophet ﷺ had decided to conquer Makkah. And he wanted the march to be kept secret, so that Quraysh, the tribe that ruled Makkah, wouldn't get ready, and there wouldn't be a big battle. So Hatib wrote a letter to Quraysh telling them that the Prophet ﷺ was coming for them. And he gave it to a woman who was traveling to Makkah.
 
 'Ali ibn Abi Talib tells what happened; the hadith (a report of the Prophet's words and deeds) is in al-Bukhari and Muslim, and Ibn Kathir reports it. The Prophet ﷺ sent 'Ali, al-Zubayr and al-Miqdad and said to them: "Go on until you reach Rawdat Khakh, for there is a *za'inah* there who has a letter with her. Take it from her."
 
-A *za'inah* is a woman travelling on a camel. And Rawdat Khakh is a place on the road between Madinah and Makkah. How did the Prophet ﷺ know? Nobody told him. Allah told him.
+A *za'inah* is a woman traveling on a camel. And Rawdat Khakh is a place on the road between Madinah and Makkah. How did the Prophet ﷺ know? Nobody told him. Allah told him.
 
 They went, and they found her. They said: bring out the letter. She said: "I have no letter with me." They searched, and found nothing. But they were sure, because the Prophet ﷺ does not lie. 'Ali says: "The Messenger of Allah ﷺ did not lie!" So they said to her: we will search you completely. And when she saw they were serious, she brought out the letter. And where had it been? In one narration: "So she brought the letter out of her braids." *'Iqas* means braids of hair. In other words, the letter had been rolled up in her hair.
 
@@ -80,7 +80,7 @@ Al-Sa'di explains {{60:4|animosity and hatred}}: "Hatred in the hearts and the d
 
 But pay attention to a small phrase: {{60:4|forever until you believe in Allah alone}}. In other words, the animosity has an end. It isn't personal animosity. It is animosity toward disbelief. Al-Sa'di says: "So if you believe in Allah alone, the animosity and hatred will go, and turn into affection and alliance."
 
-Then comes a strange exception: {{60:4|except for the saying of Abraham to his father, "I will surely ask forgiveness for you}}. In other words, follow Abraham's example in everything except this. Why? Al-Sa'di says: "So it is not for you to pray for the idol-worshippers and say: in this we are following the way of Abraham." And al-Muyassar, a concise modern tafsir, explains that Abraham did this "before it became clear to Abraham that his father was an enemy of Allah; when it became clear to him that he was an enemy of Allah, he disowned him."
+Then comes a strange exception: {{60:4|except for the saying of Abraham to his father, "I will surely ask forgiveness for you}}. In other words, follow Abraham's example in everything except this. Why? Al-Sa'di says: "So it is not for you to pray for the idol-worshippers and say: in this we are following the way of Abraham." And al-Muyassar, a concise modern tafsir, explains that Abraham did this "before it became clear to Abraham that his father was an enemy of Allah," and then, in words he takes from an ayah of Surah At-Tawbah (The Repentance): {{9:114|when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him}}.
 
 And notice the end of the ayah. After all this disowning, what did they say? {{60:4|Our Lord, upon You we have relied, and to You we have returned, and to You is the destination}}. In other words, they didn't say: we are strong. They said: we are weak, and upon You we rely. Al-Sa'di says they "admitted their helplessness and their shortcoming."
 
@@ -162,7 +162,7 @@ Six conditions. No associating partners with Allah, no stealing, no unlawful sex
 
 {{60:12|nor will they bring forth a slander they have invented between their arms and legs}}. This is a strange expression. Al-Muyassar explains it: "And they will not attach to their husbands children who are not theirs." In other words, a woman does not bring a child from someone other than her husband and claim it is his.
 
-And there is a story Ibn Kathir mentions, from the day of the conquest of Makkah. Hind bint 'Utbah, the wife of Abu Sufyan, who had been one of the fiercest enemies of the Prophet ﷺ, came in disguise with the women to give her pledge. When he said "nor will they commit unlawful sexual intercourse," she said: "Does a free woman commit adultery?" And when he said "nor will they kill their children," she said: "You killed them on the day of Badr, so you and they know best." In other words, her sons had been killed at Badr fighting against the Prophet ﷺ. And the Prophet ﷺ recognized her, and she said: "May Allah pardon what is past." (Ibn Kathir reported this story with a narration whose chain needs review.)
+And there is a story Ibn Kathir mentions, from the day of the conquest of Makkah. Hind bint 'Utbah, the wife of Abu Sufyan, who had been one of the fiercest enemies of the Prophet ﷺ, came in disguise with the women to give her pledge. When he said {{60:12|nor will they commit unlawful sexual intercourse}}, she said: "Does a free woman commit adultery?" And when he said {{60:12|nor will they kill their children}}, she said: "You killed them on the day of Badr, so you and they know best." In other words, her sons had been killed at Badr fighting against the Prophet ﷺ. And the Prophet ﷺ recognized her, and she said: "May Allah pardon what is past." (Ibn Kathir reported this story with a narration whose chain needs review.)
 
 Do you remember {{60:7|Perhaps Allah will put, between you and those to whom you have been enemies among them, affection}}? Hind is the example. The very woman who had fought against Islam became one who gave her pledge to the Prophet ﷺ.
 

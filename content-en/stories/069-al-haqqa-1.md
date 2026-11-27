@@ -18,7 +18,7 @@ The first meaning: it "comes true," meaning it has to happen. Like when you say 
 
 And the second meaning: "in it the realities of things appear." In other words, the Day on which everything shows as it really is. The one who was pretending to be good will be exposed. And the one who was good without anyone knowing will be revealed.
 
-And look at how the question is built. "The Inevitable Reality." Then "What is the Inevitable Reality?" Then "And what can make you know what is the Inevitable Reality?" As if someone tells you the name of something, falls silent, and asks you: do you know what it is? No, you don't. And this style switches your curiosity on. It wants you to stop and pay attention. Al-Sa'di says: "For it has a great matter and an immense terror."
+And look at how the question is built. {{69:1|The Inevitable Reality}}. Then {{69:2|What is the Inevitable Reality}}? Then {{69:3|And what can make you know what is the Inevitable Reality}}? As if someone tells you the name of something, falls silent, and asks you: do you know what it is? No, you don't. And this style switches your curiosity on. It wants you to stop and pay attention. Al-Sa'di says: "For it has a great matter and an immense terror."
 
 And then the surah doesn't explain al-Haqqah to you directly. It starts telling you stories. Stories of people who denied this Day. Al-Sa'di says: "And part of its greatness is that Allah destroyed the nations who denied it with a swift punishment." In other words, if you want to know how great this Day is, look at what happened to those who denied it.
 
@@ -92,7 +92,7 @@ And "a conscious ear." What's the difference between an ear that hears and an ea
 
 There's an ear the sound goes into and comes out of. And there's an ear the sound goes into and stays. It turns into understanding, and the understanding turns into action.
 
-And remember Surah Al-Jinn? {{72:1|a group of the jinn listened}}, and al-Sa'di said there: "When they came to it, they said: listen quietly; and when they listened quietly, they understood its meanings and its truths reached their hearts." And here, "a conscious ear." The same lesson from another angle.
+And remember Surah Al-Jinn? {{72:1|a group of the jinn listened}}, and al-Sa'di said there: "When {{46:29|they attended it, they said, "Listen quietly}}; and when they listened quietly, they understood its meanings and its truths reached their hearts." And here, "a conscious ear." The same lesson from another angle.
 
 And now the surah moves you from the past to the future. From the stories that happened, to the Day that will happen. Al-Sa'di says that the mention of the punishments of this world "was an introduction to the recompense of the Hereafter."
 
@@ -108,7 +108,7 @@ And look at the repetition: "one blast," "one blow." Everything happens at once.
 
 {{69:15-16|Then on that Day, the Resurrection will occur And the heaven will split [open], for that Day it is infirm}}.
 
-*Wahiyah*, "infirm," means weak, slack. And al-Sa'di describes the sky: "For it shakes, heaves, cracks apart, and its colour changes, and it grows weak after that firmness and immense strength."
+*Wahiyah*, "infirm," means weak, slack. And al-Sa'di describes the sky: "For it shakes, heaves, cracks apart, and its color changes, and it grows weak after that firmness and immense strength."
 
 The sky, that tightly built ceiling with no crack in it, becomes weak. Why? Al-Sa'di: "And that is only because of a tremendous matter that has shaken it, and an immense, terrifying distress that has weakened and enfeebled it."
 

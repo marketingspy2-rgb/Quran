@@ -54,13 +54,13 @@ And the third: "Those who, when they do a deed, keep it up and make it firm." An
 
 And al-Sa'di makes it clear by its opposite: "And they are not like the one who doesn't do it, or does it at one time and not another, or does it in a deficient way."
 
-And Ibn Kathir mentions something from Qatadah with an amazing link to Surah Nuh: "It was mentioned to us that Daniel (peace be upon him) described the Ummah of Muhammad ﷺ and said: they pray a prayer which, had the people of Noah prayed it, they would not have drowned." (This is one of the reports handed down from the earlier scriptures, and it needs review.)
+And Ibn Kathir mentions something from Qatadah with an amazing link to Surah Nuh: "It was mentioned to us that Daniel (peace be upon him) described the Ummah of Muhammad ﷺ and said: they pray a prayer which, had the people of Noah (Nuh) prayed it, they would not have drowned." (This is one of the reports handed down from the earlier scriptures, and it needs review.)
 
 {{70:24-25|And those within whose wealth is a known right For the petitioner and the deprived}}.
 
 The second quality: in their money there is a known right. And notice the word "right." Al-Sa'di says: "of zakah and charity." In other words, what they give, the obligatory zakah and more, they see as the right of the needy person in their wealth, not as a favor they're doing him.
 
-And "For the petitioner and the deprived." The petitioner is clear: the one who holds out his hand. But the deprived? Al-Sa'di says: "He is the poor person who does not ask people so that they give to him, and is not noticed so that charity is given to him." In other words, the one who's too shy to ask, and whom people don't notice. That is the deprived. And the believer goes looking for him.
+And {{70:25|For the petitioner and the deprived}}. The petitioner is clear: the one who holds out his hand. But the deprived? Al-Sa'di says: "He is the poor person who does not ask people so that they give to him, and is not noticed so that charity is given to him." In other words, the one who's too shy to ask, and whom people don't notice. That is the deprived. And the believer goes looking for him.
 
 And see how this quality is the opposite of {{70:18|And collected [wealth] and hoarded}} in the first episode. There he collected and tied the bag shut. And here he opened the bag and gave.
 
@@ -82,7 +82,7 @@ The fifth quality: chastity. And al-Sa'di widens it: they don't only leave what 
 
 {{70:31|But whoever seeks beyond that, then they are the transgressors}}.
 
-*Al-'adun*, "the transgressors," means those who overstep. Al-Muyassar says: "those who go beyond the lawful into the unlawful."
+*Al-'adun*, "the transgressors," means those who overstep. Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "those who go beyond the lawful into the unlawful."
 
 {{70:32|And those who are to their trusts and promises attentive}}.
 
@@ -104,7 +104,7 @@ And there's a difference between "constant" at the start and "maintain" at the e
 
 {{70:35|They will be in gardens, honored}}.
 
-And notice the word: "honored." He didn't just say "in gardens." He said honored. Al-Sa'di says: "Allah has brought to them honor and lasting bliss, whatever souls desire and eyes delight in."
+And notice the word: "honored." He didn't just say "in gardens." He said honored. Al-Sa'di says: "Allah has brought to them honor and lasting bliss, {{43:71|whatever the souls desire and [what] delights the eyes}}."
 
 And compare it with the first episode. There, the criminal {{70:11|will wish that he could be ransomed}} by his children and his wife. And here the believer is in gardens, honored. And then it comes back to Quraysh.
 
@@ -138,7 +138,7 @@ And what is the oath about? That Allah is able to replace them with a people bet
 
 {{70:43|The Day they will emerge from the graves rapidly as if they were, toward an erected idol, hastening}}.
 
-*Al-ajdath* are the graves. They come out of them rushing, "as if they were, toward an erected idol, hastening."
+*Al-ajdath* are the graves. They come out of them rushing, {{70:43|as if they were, toward an erected idol, hastening}}.
 
 And here there's a lovely touch. The word has two readings (the different authentic ways the Qur'an has been recited). Most of the reciters read it *nasb*, meaning a marker or a target, and Ibn 'Abbas and Mujahid said: "running toward a marker." In other words, like someone racing toward a goal.
 
@@ -148,7 +148,7 @@ Imagine it. In this world they used to race each other to the idol, to see who w
 
 {{70:44|Their eyes humbled, humiliation will cover them. That is the Day which they had been promised}}.
 
-And the last words: "That is the Day which they had been promised." Al-Sa'di describes them: "Their eyes were humbled, their movements were stilled, and their voices were cut off."
+And the last words: {{70:44|That is the Day which they had been promised}}. Al-Sa'di describes them: "Their eyes were humbled, their movements were stilled, and their voices were cut off."
 
 Now look at the surah from above. It began with {{70:1|A supplicant asked for a punishment bound to happen}}. Someone hurrying the Day on and challenging it. And it ended with {{70:44|That is the Day which they had been promised}}. In other words, the Day he was hurrying on has come. And the one who used to laugh now has his eyes on the ground.
 

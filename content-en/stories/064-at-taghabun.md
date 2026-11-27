@@ -90,7 +90,7 @@ What does it mean that He guides his heart? Let me explain it practically. Two p
 
 What's the difference between them? Not the disaster. The heart. Al-Sa'di says: "So if he believes that it is from Allah, and is content with that and submits to His command, Allah guides his heart, so it becomes calm and is not shaken when disasters come."
 
-And 'Alqamah, one of the great Tabi'un (the generation who learned from the Companions), had this ayah recited in front of him and was asked about it, and he said, as Ibn Kathir reports: "It is the man who is struck by a disaster, and knows that it is from Allah, so he is content and submits." And Sa'id ibn Jubayr says that guiding the heart here means: "he says *istirja'*," that is, he says: Indeed we belong to Allah, and indeed to Him we will return. And Ibn Kathir says Allah guides his heart "to certainty, so he knows that what struck him was never going to miss him, and what missed him was never going to strike him."
+And 'Alqamah, one of the great Tabi'un (the generation who learned from the Companions), had this ayah recited in front of him and was asked about it, and he said, as Ibn Kathir reports: "It is the man who is struck by a disaster, and knows that it is from Allah, so he is content and submits." And Sa'id ibn Jubayr says that guiding the heart here means: "he says *istirja'*," that is, he says: {{2:156|Indeed we belong to Allah, and indeed to Him we will return}}. And Ibn Kathir says Allah guides his heart "to certainty, so he knows that what struck him was never going to miss him, and what missed him was never going to strike him."
 
 And al-Sa'di says the reverse too: the one who doesn't believe when disaster strikes, and "stops at the mere means," "is forsaken, and Allah leaves him to himself; and when a servant is left to himself, the self has nothing but panic and impatience." And do you remember *hala'*, panic? In Al-Ma'arij, in the Juz' of Tabarak: {{70:19|Indeed, mankind was created anxious}}. Here the surah gives you the cure: faith guides the heart. (The link to Al-Ma'arij is an editorial note that needs reviewing.)
 
@@ -142,7 +142,7 @@ And {{64:16|And whoever is protected from the stinginess of his soul}}. *Shuhh*,
 
 {{64:17-18|If you loan Allah a goodly loan, He will multiply it for you and forgive you. And Allah is Most Appreciative and Forbearing. Knower of the unseen and the witnessed, the Exalted in Might, the Wise}}.
 
-{{64:17|If you loan Allah}}. Allah, the One free of all need, who said at the start of the surah {{64:6|and Allah is Free of need and Praiseworthy}}, calls your charity a loan, when He needs nothing from you. It's an honour for you, and a guarantee that He will pay it back to you multiplied.
+{{64:17|If you loan Allah}}. Allah, the One free of all need, who said at the start of the surah {{64:6|and Allah is Free of need and Praiseworthy}}, calls your charity a loan, when He needs nothing from you. It's an honor for you, and a guarantee that He will pay it back to you multiplied.
 
 And we're back at the market. Remember *taghabun*? The deal? Here is the winning deal. Al-Sa'di says the goodly loan is "every expenditure from what is lawful, when the servant intends by it the Face of Allah the Exalted and puts it in its right place."
 

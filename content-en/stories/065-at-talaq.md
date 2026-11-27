@@ -54,11 +54,11 @@ And if you notice, the Qur'an said {{65:1|You know not}}. In other words, right 
 
 {{65:2|And when they have [nearly] fulfilled their term, either retain them according to acceptable terms or part with them according to acceptable terms. And bring to witness two just men from among you and establish the testimony for [the acceptance of] Allah. That is instructed to whoever should believe in Allah and the Last day. And whoever fears Allah - He will make for him a way out}}.
 
-Now the waiting period is almost over. And you have only two options. And both of them have to be {{65:2|according to acceptable terms}}. The Arabic word is *bi-ma'ruf*, meaning in the decent, kind way that people recognise as right.
+Now the waiting period is almost over. And you have only two options. And both of them have to be {{65:2|according to acceptable terms}}. The Arabic word is *bi-ma'ruf*, meaning in the decent, kind way that people recognize as right.
 
 The first option: {{65:2|retain them according to acceptable terms}}. In other words, you take her back. But al-Sa'di points out: "in the manner of good companionship and fine company, not in the manner of causing harm, wanting evil, and confining her." In other words, there are people who take their wives back not out of love, but only to torment them and leave them hanging. And that is not permissible.
 
-The second option: {{65:2|or part with them according to acceptable terms}}. Al-Sa'di explains what parting on acceptable terms means: "a parting with nothing objectionable in it, without insulting each other, without quarrelling, and without forcing her to give up any of her money."
+The second option: {{65:2|or part with them according to acceptable terms}}. Al-Sa'di explains what parting on acceptable terms means: "a parting with nothing objectionable in it, without insulting each other, without quarreling, and without forcing her to give up any of her money."
 
 Think about these words. How many divorces do you know of that had insults in them, and scandals, and threats, and courts, and money taken by force? The Qur'an says: if you have to part, part with dignity.
 
@@ -66,7 +66,7 @@ Think about these words. How many divorces do you know of that had insults in th
 
 And then came the sentence that has become one of the most famous sentences of the Qur'an: {{65:2|And whoever fears Allah - He will make for him a way out}}.
 
-Lots of people have memorised it and repeat it in any difficulty. And it's true for every difficulty. But look where it came down. In the middle of a story about divorce. Al-Sa'di says: "Since divorce may throw a person into hardship, distress and grief, He, the Exalted, commanded taqwa of Him, and promised whoever has taqwa of Him, in divorce and other things, that He will make for him relief and a way out."
+Lots of people have memorized it and repeat it in any difficulty. And it's true for every difficulty. But look where it came down. In the middle of a story about divorce. Al-Sa'di says: "Since divorce may throw a person into hardship, distress and grief, He, the Exalted, commanded taqwa of Him, and promised whoever has taqwa of Him, in divorce and other things, that He will make for him relief and a way out."
 
 In other words, you are in the tightest moment of your life. Your home is coming apart. You're lost. And Allah says: have taqwa of Me in this very situation, and I'll bring you out of it.
 
@@ -148,7 +148,7 @@ Because the One who governs the seven heavens is the very One who told you: divo
 
 And al-Sa'di says the command here is of two kinds: "the laws and religious rulings," and "the commands of creation and decree by which He governs the creation." In other words, the command that told you to divorce for the waiting period, and the command that turns the earth, come from the same source.
 
-And the goal? {{65:12|so you may know that Allah is over all things competent and that Allah has encompassed all things in knowledge}}. Al-Sa'di says: "So when they know Him by His Most Beautiful Names and His holy attributes, they worship Him, love Him, and fulfil His right."
+And the goal? {{65:12|so you may know that Allah is over all things competent and that Allah has encompassed all things in knowledge}}. Al-Sa'di says: "So when they know Him by His Most Beautiful Names and His holy attributes, they worship Him, love Him, and fulfill His right."
 
 And do you remember At-Tahrim, which we've already passed on our journey? There, a secret between two wives, and the Prophet ﷺ said: {{66:3|I was informed by the Knowing, the Acquainted}}. And here: {{65:12|Allah has encompassed all things in knowledge}}. Al-Biqa'i says that At-Tahrim came after At-Talaq in the mushaf (the written copy of the Qur'an) to give you a living example of this all-encompassing knowledge. In other words, the One whose knowledge encompasses everything knows even what happens in your room.
 

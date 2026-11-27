@@ -14,9 +14,9 @@ But one of the words blew it up. The man from the Helpers shouted: "O people of 
 
 And here a man appeared named 'Abdullah ibn Ubayy ibn Salul. He had been a chief in Madinah before the Prophet ﷺ came. They had been close to crowning him king over them. Then Islam came, and the kingship went. So he entered Islam with his tongue, while his heart was something else.
 
-And when he heard the scuffle, he said something dangerous to his people. Ibn Kathir reports it: "By Allah, our situation with these *jalabib* of Quraysh (a mocking word for the poor Emigrants, literally 'cloaks') is nothing but as the saying goes: 'Fatten your dog and it will eat you.' By Allah, if we return to Madinah, the more honoured will surely drive out from it the more humble."
+And when he heard the scuffle, he said something dangerous to his people. Ibn Kathir reports it: "By Allah, our situation with these *jalabib* of Quraysh (a mocking word for the poor Emigrants, literally 'cloaks') is nothing but as the saying goes: 'Fatten your dog and it will eat you.' By Allah, {{63:8|If we return to al-Madinah, the more honored [for power] will surely expel therefrom the more humble}}."
 
-He's saying: we're the ones who took in these Emigrants, and fed them and gave them drink, and now they're getting above themselves with us. And when we get back to Madinah, we, "the honoured," will throw out "the humbled." And by "the humbled" he meant the Prophet ﷺ and his Companions.
+He's saying: we're the ones who took in these Emigrants, and fed them and gave them drink, and now they're getting above themselves with us. And when we get back to Madinah, we, "the honored," will throw out "the humbled." And by "the humbled" he meant the Prophet ﷺ and his Companions.
 
 And who heard these words? A young boy. Zayd ibn Arqam. And Ibn Kathir says he was a *ghulaym*, a little lad. In other words, a boy.
 
@@ -46,15 +46,15 @@ So how are they liars when what they said is true? Because the lie isn't in the 
 
 And why did the middle sentence come, {{63:1|And Allah knows that you are His Messenger}}? Ibn 'Ashur says it came so that someone hearing {{63:1|that the hypocrites are liars}} wouldn't understand that Allah was denying that he was a Messenger. In other words, Allah put the confirmation before the denial, so that there could be no confusion. And Ibn 'Ashur calls this *al-ihtiras*, "the precaution." In other words, guarding against being misunderstood.
 
-And Ibn 'Ashur points out something else. The ayah didn't say "'Abdullah ibn Ubayy is a liar." It said "the hypocrites." In other words, it didn't name him, even though he was the one meant. And he says this is in the manner of the Prophet ﷺ when he used to say: "What is wrong with some people...?" In other words, he criticised the act without exposing the person in front of everyone.
+And Ibn 'Ashur points out something else. The ayah didn't say "'Abdullah ibn Ubayy is a liar." It said "the hypocrites." In other words, it didn't name him, even though he was the one meant. And he says this is in the manner of the Prophet ﷺ when he used to say: "What is wrong with some people...?" In other words, he criticized the act without exposing the person in front of everyone.
 
 {{63:2|They have taken their oaths as a cover, so they averted [people] from the way of Allah. Indeed, it was evil that they were doing}}.
 
 *Junnah*, "a cover," means a shield. The thing a warrior protects himself from arrows with. Al-Sa'di says: "a shield they shelter behind from being accused of hypocrisy."
 
-In other words, every time they were exposed, they swore. And the oath became armour. And that's exactly what 'Abdullah ibn Ubayy did: when he was exposed, he swore.
+In other words, every time they were exposed, they swore. And the oath became armor. And that's exactly what 'Abdullah ibn Ubayy did: when he was exposed, he swore.
 
-And watch out for something in your own life. If you see someone who swears a lot, about every little thing, "By Allah, by Allah the Almighty, I swear by Allah," he might be telling the truth. But a lot of swearing is sometimes a sign that the person feels he needs armour. (This is an editorial note that needs reviewing.)
+And watch out for something in your own life. If you see someone who swears a lot, about every little thing, "By Allah, by Allah the Almighty, I swear by Allah," he might be telling the truth. But a lot of swearing is sometimes a sign that the person feels he needs armor. (This is an editorial note that needs reviewing.)
 
 {{63:3|That is because they believed, and then they disbelieved; so their hearts were sealed over, and they do not understand}}.
 
@@ -90,7 +90,7 @@ The enemy standing in front of you with his sword, you know him and you get read
 
 {{63:5|And when it is said to them, "Come, the Messenger of Allah will ask forgiveness for you," they turn their heads aside and you see them evading while they are arrogant}}.
 
-Look at the mercy. Even after everything they did, there's a door open. {{63:5|Come, the Messenger of Allah will ask forgiveness for you}}. Come, apologise, and the Prophet ﷺ will pray for you.
+Look at the mercy. Even after everything they did, there's a door open. {{63:5|Come, the Messenger of Allah will ask forgiveness for you}}. Come, apologize, and the Prophet ﷺ will pray for you.
 
 What did they do? {{63:5|they turn their heads aside}}. Al-Muyassar explains the movement: "They tilted their heads and moved them in mockery and arrogance." In other words, like someone who turns his head away and says with the gesture: no, I don't want it.
 
@@ -98,7 +98,7 @@ And Zayd ibn Arqam himself says, as Ibn Kathir reports: "And the Messenger of Al
 
 {{63:6|It is all the same for them whether you ask forgiveness for them or do not ask forgiveness for them; never will Allah forgive them. Indeed, Allah does not guide the defiantly disobedient people}}.
 
-And al-Sa'di says something subtle here: that their refusal was "part of Allah's kindness and honour to His Messenger, in that they did not come to him so that he would ask forgiveness for them." In other words, even if they had come and he had asked forgiveness for them, it wouldn't have helped them. So Allah protected His Prophet ﷺ from making a prayer that wouldn't be accepted.
+And al-Sa'di says something subtle here: that their refusal was "part of Allah's kindness and honor to His Messenger, in that they did not come to him so that he would ask forgiveness for them." In other words, even if they had come and he had asked forgiveness for them, it wouldn't have helped them. So Allah protected His Prophet ﷺ from making a prayer that wouldn't be accepted.
 
 {{63:7|They are the ones who say, "Do not spend on those who are with the Messenger of Allah until they disband." And to Allah belongs the depositories of the heavens and the earth, but the hypocrites do not understand}}.
 
@@ -126,13 +126,13 @@ And what did the Prophet ﷺ say? Ibn Kathir reports: "Rather, we will be gentle
 
 And do you remember 'Umar at the start of the story? He said to the Prophet ﷺ: let me strike his neck. And the Prophet ﷺ said: "Leave him; let people not say that Muhammad kills his companions."
 
-And then, when they returned to Madinah, the scene happened. Ibn Kathir mentions from 'Ikrimah and Ibn Zayd that the son, "this 'Abdullah son of 'Abdullah, stood at the gate of Madinah and drew his sword." And the people were passing through. And when his father came, the son said to him: get back. And he said: "By Allah, you will not pass from here until the Messenger of Allah ﷺ gives you permission, for he is the honoured one and you are the humbled one."
+And then, when they returned to Madinah, the scene happened. Ibn Kathir mentions from 'Ikrimah and Ibn Zayd that the son, "this 'Abdullah son of 'Abdullah, stood at the gate of Madinah and drew his sword." And the people were passing through. And when his father came, the son said to him: get back. And he said: "By Allah, you will not pass from here until the Messenger of Allah ﷺ gives you permission, for he is the honored one and you are the humbled one."
 
-Look how the sentence was turned around. The father said: the more honoured will throw out the more humble. And the son stood at the gate of the very same city and said: no, you are the humbled one, and you won't enter except with the permission of the honoured one. And when the Prophet ﷺ arrived, he gave him permission, and the son said to his father: "Now that the Messenger of Allah ﷺ has given you permission, pass through."
+Look how the sentence was turned around. The father said: the more honored will throw out the more humble. And the son stood at the gate of the very same city and said: no, you are the humbled one, and you won't enter except with the permission of the honored one. And when the Prophet ﷺ arrived, he gave him permission, and the son said to his father: "Now that the Messenger of Allah ﷺ has given you permission, pass through."
 
-True honour isn't in standing or in how big your group is. {{63:8|And to Allah belongs [all] honor, and to His Messenger, and to the believers}}. Al-Sa'di says: "So they are the honoured ones, and the hypocrites and their brothers among the disbelievers are the humbled ones."
+True honor isn't in standing or in how big your group is. {{63:8|And to Allah belongs [all] honor, and to His Messenger, and to the believers}}. Al-Sa'di says: "So they are the honored ones, and the hypocrites and their brothers among the disbelievers are the humbled ones."
 
-And look how the end of the ayah changed. The ayah before said {{63:7|but the hypocrites do not understand}}. And here it said {{63:8|but the hypocrites do not know}}. Why? (There is a difference between the two words among the scholars of tafsir: *fiqh*, understanding, is grasping what is hidden, and *'ilm*, knowledge, is knowing a thing. Linking this to the context here is an editorial note that needs reviewing.) The storehouses are something hidden; it takes understanding to grasp that provision comes from Allah. But honour is something plain to anyone who looks. And even so they don't know it.
+And look how the end of the ayah changed. The ayah before said {{63:7|but the hypocrites do not understand}}. And here it said {{63:8|but the hypocrites do not know}}. Why? (There is a difference between the two words among the scholars of tafsir: *fiqh*, understanding, is grasping what is hidden, and *'ilm*, knowledge, is knowing a thing. Linking this to the context here is an editorial note that needs reviewing.) The storehouses are something hidden; it takes understanding to grasp that provision comes from Allah. But honor is something plain to anyone who looks. And even so they don't know it.
 
 {{63:9|O you who have believed, let not your wealth and your children divert you from remembrance of Allah. And whoever does that - then those are the losers}}.
 
@@ -168,7 +168,7 @@ It began with people saying {{63:1|We testify}}. Words on the tongue, without th
 
 And its name is Al-Munafiqun (The Hypocrites). Al-Muyassar says: "because it mentioned the hypocrites, their qualities, and some of their sayings."
 
-And the next surah on our journey is Al-Jumu'ah (Friday). It comes before Al-Munafiqun in the mushaf (the written copy of the Qur'an). And there's a link that will make you smile. Here the hypocrites said: "Do not spend... until they disband." In other words, they wanted people to scatter away from the Prophet ﷺ. And at the end of Al-Jumu'ah, you'll see people who really did scatter. But not because of the hypocrites. Because of a trade caravan: {{62:11|But when they saw a transaction or a diversion, [O Muhammad], they rushed to it and left you standing}}. The Arabic word there, *infaddu*, is the same word as *yanfaddu*, "disband," here; Saheeh International renders it "rushed to it." And al-Biqa'i says that the end of Al-Jumu'ah warned against turning away from the Prophet ﷺ even for a moment, "because the outward form of all that is the form of hypocrisy."
+And the next surah on our journey is Al-Jumu'ah (Friday). It comes before Al-Munafiqun in the mushaf (the written copy of the Qur'an). And there's a link that will make you smile. Here the hypocrites said: {{63:7|Do not spend ... until they disband}}. In other words, they wanted people to scatter away from the Prophet ﷺ. And at the end of Al-Jumu'ah, you'll see people who really did scatter. But not because of the hypocrites. Because of a trade caravan: {{62:11|But when they saw a transaction or a diversion, [O Muhammad], they rushed to it and left you standing}}. The Arabic word there, *infaddu*, is the same word as *yanfaddu*, "disband," here; Saheeh International renders it "rushed to it." And al-Biqa'i says that the end of Al-Jumu'ah warned against turning away from the Prophet ﷺ even for a moment, "because the outward form of all that is the form of hypocrisy."
 
 Even a sincere believer might, in one moment, do something that looks like what a hypocrite does. Get up and leave the Prophet ﷺ standing. For the sake of trade.
 
@@ -181,7 +181,7 @@ And before you go: is there something you say with your tongue that your heart d
 - The hadith of Zayd ibn Arqam ("And he swore with the strongest oath that he had not done it," "Zayd has lied, O Messenger of Allah," "Such grief struck me as had never struck me before...", "All you achieved was that...", "Allah has confirmed that you told the truth," "And the Messenger of Allah ﷺ called them so that he could ask forgiveness for them, and they turned their heads aside," and "They were men of the most handsome kind"): al-Bukhari, Muslim and Ahmad, via Ibn Kathir.
 - "What is this call of the Jahiliyyah? Leave it, for it is foul," and "Leave him; let people not say that Muhammad kills his companions": al-Bukhari and Muslim from Jabir, via Ibn Kathir.
 - What 'Abdullah son of 'Abdullah ibn Ubayy said to the Prophet ﷺ, "Rather, we will be gentle with him and keep good company with him...", and his standing at the gate of Madinah ("By Allah, you will not pass from here..." and "Now that the Messenger of Allah ﷺ has given you permission..."): via Ibn Kathir, who mentioned the report of the gate from 'Ikrimah, Ibn Zayd and others. (Their chains of narration need reviewing.)
-- "a shield they shelter behind...", "such that good never enters them," "Because of how well they speak...", "There is no benefit in them...", "That is because of their cowardice, their alarm...", "Because the open, distinct enemy...", "part of Allah's kindness and honour to His Messenger...", "And this is the most amazing of amazing things," "the people keenest to see the religion let down," "imply that the storehouses of provision...", "So they are the honoured ones...", "so that their status would remain...", "For most souls are made with a love of wealth and children...", "did not burden His servants...", and "And this request and wish...": al-Sa'di.
+- "a shield they shelter behind...", "such that good never enters them," "Because of how well they speak...", "There is no benefit in them...", "That is because of their cowardice, their alarm...", "Because the open, distinct enemy...", "part of Allah's kindness and honor to His Messenger...", "And this is the most amazing of amazing things," "the people keenest to see the religion let down," "imply that the storehouses of provision...", "So they are the honored ones...", "so that their status would remain...", "For most souls are made with a love of wealth and children...", "did not burden His servants...", and "And this request and wish...": al-Sa'di.
 - The reason for the name, "in the testimony to you that they showed outwardly...", "They believed outwardly...", "They tilted their heads...", and "those whose shares are cheated": al-Muyassar.
 - *Al-ihtiras*, the manner of "What is wrong with some people," the definition of *fiqh*, the meaning of "you listen to their speech" ("inclining your ear to them..."), the explanation of "pieces of wood propped up," "When you see them, you think them...", and "They are people of cowardice in the shape of brave men": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - The aim of the surah ("against the inner deeds that chip away at faith"), and the link to Al-Jumu'ah ("because the outward form of all that is the form of hypocrisy"): al-Biqa'i, Nazm al-Durar.

@@ -18,9 +18,9 @@ Like the student whose results come out, and he's got full marks, and he runs ar
 
 And al-Sa'di says he says it "out of joy and delight, and loving for creation to see the honor Allah has graced him with."
 
-And there's something lovely Ibn Kathir reports from Abu 'Uthman. He says the believer "is given his record under a covering from Allah, and he reads his bad deeds, and every time he reads a bad deed his colour changes, until he passes on to his good deeds and reads them, and his colour comes back to him. Then he looks, and his bad deeds have been changed into good deeds. He said: and at that point he says: {{69:19|Here, read my record}}."
+And there's something lovely Ibn Kathir reports from Abu 'Uthman. He says the believer "is given his record under a covering from Allah, and he reads his bad deeds, and every time he reads a bad deed his color changes, until he passes on to his good deeds and reads them, and his color comes back to him. Then he looks, and his bad deeds have been changed into good deeds. He said: and at that point he says: {{69:19|Here, read my record}}."
 
-Even the believer has bad deeds; he reads them, and he's afraid, and his colour changes. And Abu 'Uthman says that afterwards he finds them changed into good deeds, and that is Allah's promise about the one who repents, believes and does righteous deeds: {{25:70|For them Allah will replace their evil deeds with good}}. And here he runs with joy. (These are the words of Abu 'Uthman, narrated by Ibn Abi Hatim, and they need review.)
+Even the believer has bad deeds; he reads them, and he's afraid, and his color changes. And Abu 'Uthman says that afterwards he finds them changed into good deeds, and that is Allah's promise about the one who repents, believes and does righteous deeds: {{25:70|For them Allah will replace their evil deeds with good}}. And here he runs with joy. (These are the words of Abu 'Uthman, narrated by Ibn Abi Hatim, and they need review.)
 
 {{69:20|Indeed, I was certain that I would be meeting my account}}.
 
@@ -28,7 +28,7 @@ What's the secret? Why did he succeed? He says it himself: {{69:20|Indeed, I was
 
 And the Arabic word here, *zanantu*, which usually means "I supposed," doesn't mean "I doubted" here. Al-Sa'di says: "That is, I was certain; *zann* here means certainty." That's why Saheeh International renders it "I was certain." In other words, I was sure I would meet my reckoning. And that's why I got ready.
 
-And al-Muyassar says: "So I made ready for it the provision of faith and righteous deeds."
+And al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "So I made ready for it the provision of faith and righteous deeds."
 
 And here is the first answer to our question. What will show of you? What you prepared. This man lived remembering that there's a Day on which everything will show. So he lived in a way he wouldn't be ashamed of when it showed.
 

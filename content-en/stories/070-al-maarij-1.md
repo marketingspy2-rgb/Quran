@@ -36,7 +36,7 @@ And al-Sa'di describes something that makes your heart tremble. He says that whe
 
 Imagine a soul reaching the gate of heaven, and asking permission to enter, and being told: no. Go back.
 
-And then "fifty thousand years." What is it? Ibn Kathir mentions four views on it, and al-Sa'di mentions two of them:
+And then {{70:4|fifty thousand years}}. What is it? Ibn Kathir mentions four views on it, and al-Sa'di mentions two of them:
 
 The first view: that it's the distance. In other words, the distance the angels cover in a single day would take a human being fifty thousand years if he walked it at a normal pace. Al-Sa'di says the angels cover it in a day "through the means made easy for them, and the subtlety, lightness and speed of travel with which He helped them."
 
@@ -72,7 +72,7 @@ Then the surah paints for you the scene they're hurrying on:
 
 What is *al-muhl*? Saheeh International renders it "murky oil." Al-Sa'di says: "It is molten lead." Imagine lead when it melts and becomes a shining liquid. The sky, that blue ceiling above you, will become like that. And al-Muyassar says: "flowing like the dregs of oil."
 
-And *al-'ihn* is wool. Al-Sa'di says: "It is fluffed-up wool." And al-Muyassar says: "like dyed, fluffed-up wool that the wind has scattered." In other words, the mountains, those huge rocks, will become like coloured wool blown about by the wind.
+And *al-'ihn* is wool. Al-Sa'di says: "It is fluffed-up wool." And al-Muyassar says: "like dyed, fluffed-up wool that the wind has scattered." In other words, the mountains, those huge rocks, will become like colored wool blown about by the wind.
 
 And al-Sa'di draws from it a question that stings you: "If this is the upheaval and agitation of these great, mighty bodies, then what do you think of the weak servant whose back has been weighed down with sins and burdens?!"
 

@@ -28,7 +28,7 @@ That's it. Quraysh say he's mad. And Allah swears by the pen that he is not mad.
 
 And look at the link. Al-Sa'di says that the pen and what it writes are "among His great signs, which deserve for Allah to swear by them to the innocence of His Prophet." Why the pen in particular? Because the pen writes down the mind. And what the Prophet ﷺ brought, the Qur'an, al-Sa'di calls "the best that pens have flowed with and that people have set down in lines." In other words, how can someone be mad who brought the best words ever written in history?
 
-And {{68:2|by the favor of your Lord}}. In other words, by Allah's grace upon you, you are not mad. Al-Sa'di says: Allah "graced him with a complete mind, sound judgement and decisive speech."
+And {{68:2|by the favor of your Lord}}. In other words, by Allah's grace upon you, you are not mad. Al-Sa'di says: Allah "graced him with a complete mind, sound judgment and decisive speech."
 
 {{68:3|And indeed, for you is a reward uninterrupted}}.
 
@@ -46,7 +46,7 @@ What is this character? Ibn Kathir reports from Ibn 'Abbas: "And indeed you are 
 
 And the best-known answer comes from our mother 'A'ishah (may Allah be pleased with her). Sa'd ibn Hisham asked her about the character of the Prophet ﷺ, and she said: "Don't you read the Qur'an?" He said: yes, I do. She said: "Then the character of the Prophet of Allah ﷺ was the Qur'an." (Narrated by Muslim.)
 
-"The character of the Prophet of Allah ﷺ was the Qur'an." In other words, if you want to see the Qur'an walking on the earth, look at the Prophet ﷺ. Ibn Kathir explains it: "Obeying the Qur'an, its commands and its prohibitions, became his nature, and a character he was moulded by," "so whatever the Qur'an commanded him, he did, and whatever it forbade him, he left."
+"The character of the Prophet of Allah ﷺ was the Qur'an." In other words, if you want to see the Qur'an walking on the earth, look at the Prophet ﷺ. Ibn Kathir explains it: "Obeying the Qur'an, its commands and its prohibitions, became his nature, and a character he was molded by," "so whatever the Qur'an commanded him, he did, and whatever it forbade him, he left."
 
 And how did this character show in daily life? Ibn Kathir reports from Anas (may Allah be pleased with him), who served the Prophet ﷺ as a boy: "I served the Messenger of Allah ﷺ for ten years, and he never once said to me 'Uff!', nor did he say about anything I had done: why did you do it? nor about anything I hadn't done: why didn't you do it?"
 
