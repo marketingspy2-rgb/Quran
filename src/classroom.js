@@ -25,7 +25,8 @@ async function call(method, path, body, token) {
   try {
     const r = await fetch('api/' + path, { method, cache: 'no-store', headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) }, body: body ? JSON.stringify(body) : undefined });
     let d = {}; try { d = await r.json(); } catch (e) {}
-    if (r.status === 503) d.error = 'no-db';
+    // 503: no database yet. A 404 on a route that always exists means the server has not been updated yet: same message.
+    if (r.status === 503 || (r.status === 404 && /^(t\/(signup|login|recover|me|kits|classes)|c\/(join|state|entry))$/.test(path))) d.error = 'no-db';
     return { ok: r.ok, status: r.status, ...d };
   } catch (e) { return { ok: false, status: 0, error: 'net' }; }
 }
