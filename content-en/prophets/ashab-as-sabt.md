@@ -150,7 +150,7 @@ Know these words? There's no point. They're not going to change. Mind your own b
 
 And Ibn 'Ashur describes the two groups fairly, saying both were among the righteous of the people: one group that had despaired of the admonition succeeding, "and a group whose hope of the admonition having an effect, through more repetition, had not been cut off." In other words, the disagreement wasn't between the righteous and the corrupt. It was between righteous people: one who got tired and stopped, and one who kept going.
 
-Now listen to the answer. A handful of words:
+Now listen to the answer. Five words in the Arabic:
 
 [[7:164|To be absolved before your Lord and perhaps they may fear Him]]
 
@@ -268,6 +268,6 @@ That the sin in the story wasn't the fishing. It was the getting around. Clever 
 
 And that the fish were "their fish." Their provision. If they had been patient, it would have come to them.
 
-And that those who were saved weren't saved because they changed the town. They didn't change it. They were saved because they spoke. And their argument was a handful of words that will serve you on any day you see a wrong and they tell you there's no point: [[7:164|To be absolved before your Lord and perhaps they may fear Him]].
+And that those who were saved weren't saved because they changed the town. They didn't change it. They were saved because they spoke. And their argument was five words in the Arabic, words that will serve you on any day you see a wrong and they tell you there's no point: [[7:164|To be absolved before your Lord and perhaps they may fear Him]].
 
 ?? Where is the line for you between looking for a lawful way out and getting around the command?

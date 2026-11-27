@@ -540,7 +540,7 @@ The fourth answer: even they aren't sure. [[4:157|And indeed, those who differ o
 
 The fifth answer closes it: [[4:157|And they did not kill him, for certain]].
 
-Then the truth in four words:
+Then the truth in four words in the Arabic:
 
 [[4:158]]
 
@@ -632,7 +632,7 @@ The second argument: the simplest thing in the world. Eating.
 
 [[5:75]]
 
-First look at how it defined him: [[5:75|a messenger; other messengers have passed on before him]]. In other words, one of a chain; messengers came before him and passed on. And his mother was [[5:75|a supporter of truth]]. The Arabic word is *siddiqah*: a woman who reached the highest degree of believing the truth and of being truthful. Great praise for her. Then the argument in three words: [[5:75|They both used to eat food]]. Al-Sa'di explains: "a plain proof that they were both servants, poor and in need, just as the children of Adam need food and drink." Whoever gets hungry is in need. And whoever is in need can't be a god. An argument that needs no philosophy. And remember the fresh dates under the palm tree.
+First look at how it defined him: [[5:75|a messenger; other messengers have passed on before him]]. In other words, one of a chain; messengers came before him and passed on. And his mother was [[5:75|a supporter of truth]]. The Arabic word is *siddiqah*: a woman who reached the highest degree of believing the truth and of being truthful. Great praise for her. Then the argument in three words in the Arabic: [[5:75|They both used to eat food]]. Al-Sa'di explains: "a plain proof that they were both servants, poor and in need, just as the children of Adam need food and drink." Whoever gets hungry is in need. And whoever is in need can't be a god. An argument that needs no philosophy. And remember the fresh dates under the palm tree.
 
 The third argument: who owns whom?
 
