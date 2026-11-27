@@ -89,7 +89,7 @@ So what did the believers do to deserve this? Did they steal? Kill? Betray?
 
 [[85:8]]
 
-[[85:8|And they resented them not]] means they found no fault in them and hated nothing in them. One crime: that they believed. Ibn Kathir says: "And they had no crime in their eyes except their faith in Allah, the Mighty, whose protection is never wronged for whoever takes refuge in it." And al-Sa'di turns it back on them: "They resented nothing in the believers except a quality for which they are praised, and in which lies their happiness."
+[[85:8|And they resented them not]] means they found no fault in them and hated nothing in them. One crime: that they believed. Ibn Kathir says: "And they had no crime in their eyes except their faith in Allah, the Mighty, the One under whose protection no one who takes refuge is ever wronged." And al-Sa'di turns it back on them: "They resented nothing in the believers except a quality for which they are praised, and in which lies their happiness."
 
 And you've heard this sentence before. When Pharaoh threatened his magicians with crucifixion, they said to his face: [[7:126|And you do not resent us except because we believed in the signs of our Lord when they came to us]]. The tyrant's name changes, and the charge doesn't.
 

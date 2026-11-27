@@ -104,7 +104,7 @@ And Surah Al-Qalam, three ayahs. Addressed to our Prophet ﷺ: don't be like him
 
 Fine, so why like this? Why wasn't it told once, in full, like the story of Joseph?
 
-The answer is in the surahs themselves. Each surah has a theme it's following, and it takes from the story what serves that theme. As-Saffat lists messengers, Noah, then Abraham, then Moses and Aaron, then Elias, then Lot, and shows you how Allah saved them. And when it reached the last one, it brought Jonah. Al-Biqa'i says about this order that the surah, after the one before him, "closed with the one whose people's affair ended in safety and faith, blessing and goodness." In other words, the end of the list is a people who weren't destroyed: they believed. So As-Saffat needs the whole story to reach this ending.
+The answer is in the surahs themselves. Each surah has a theme it's following, and it takes from the story what serves that theme. As-Saffat lists messengers, Noah, then Abraham, then Moses and Aaron, then Elias, then Lot, and shows you how Allah saved them. And when it reached the last one, it brought Jonah. Al-Biqa'i says about this order that the surah, after those before him, "closed with the one whose people's affair ended in safety and faith, blessing and goodness." In other words, the end of the list is a people who weren't destroyed: they believed. So As-Saffat needs the whole story to reach this ending.
 
 And Surah Al-Anbiya', in the passage where Jonah is, is going through prophets who called on their Lord and He answered them. So it wants the call and the answer, and has nothing to do with the ship.
 
