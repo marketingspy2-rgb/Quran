@@ -1,0 +1,15 @@
+- [other] headings that quote ayahs (e.g. «مَانِعَتُهُمْ حُصُونُهُمْ», «كَيْ لَا يَكُونَ دُولَةً بَيْنَ الْأَغْنِيَاءِ», «شُحَّ نَفْسِهِ») were written as verse tokens inside the `##` heading. Names and terms kept the same as in Episode 2 (Banu al-Nadir, Qurayzah, Ghatafan, Huyayy ibn Akhtab, "fortresses", the Emigrants, the Ansar).
+- [other] the story of Banu al-Nadir (sirah, via al-Sa'di): dating "in the fourth year according to the well-known view... (al-Zuhri: six months after Badr)" kept as in the Arabic; the Arabic's sensitive-point note (not to be read as a generalization) kept in the sources.
+- [hadith] «قل: سورة النضير» (al-Bukhari): "hadith" glossed here as a report of the Prophet's words and deeds, "or here of a Companion's", since this one is Ibn 'Abbas's saying.
+- [arabic] 59:2 «مانعتهم حصونهم»: Saheeh "would protect them"; the point (al-'Aziz vs *mani'*, "holding back") is carried in prose with "hold Allah back".
+- [arabic] 59:2 «فاعتبروا»: Saheeh "take warning"; the Arabic's root point (*i'tibar* from *'ubur*, crossing) explained in prose.
+- [ruling] 59:5 cutting and burning the palm trees (Ibn 'Umar in al-Bukhari): translated as in the Arabic; the Arabic's note that the reason and limits are rulings of war needing review is kept.
+- [ruling] 59:6-7 *fay'* and the fifth of the spoils (Surah Al-Anfal): al-Sa'di's definitions translated literally; *fay'* linked to Saheeh's "restored" in one short added sentence.
+- [arabic] 59:7 *dulah*: Saheeh "a perpetual distribution"; prose explains *dulah* from *tadawul* (circulating) and says it is not "a state" as in everyday Arabic (the Arabic says «مو بمعنى بلد»).
+- [hadith] Ibn Mas'ud and Umm Ya'qub (Ahmad via Ibn Kathir): "changing the shape of the body for adornment" kept as vague as the Arabic; the Arabic's note on checking the wording and the two Sahihs kept.
+- [aqidah] "why Muslims follow the Sunnah, not only the Qur'an": translated as in the Arabic; *Sunnah* glossed "the Prophet's teachings and practice".
+- [attribute] the guest story: «لقد عجب الله، عز وجل -أو: ضحك- من فلان وفلانة» rendered literally "Allah, the Mighty and Majestic, marveled (or he said: laughed) at so-and-so and so-and-so", no interpretation.
+- [hadith] «ونطوي بطوننا الليلة» rendered "we will go hungry tonight", with the literal "fold up our stomachs" given in the explanation.
+- [aqidah] 59:10 and 'A'ishah's «أمروا أن يستغفروا لهم، فسبوهم!» and 'Umar's advice: translated literally; the Arabic's note on the stance toward the Companions kept.
+- [term] *shuhh* vs *bukhl*: Saheeh "stinginess"; prose keeps both transliterated words so the distinction survives ("stinginess" / "miserliness").
+- [term] *ra'fah* vs *rahmah* (59:10): Saheeh "Kind and Merciful"; prose "kindness is gentler than mercy".
