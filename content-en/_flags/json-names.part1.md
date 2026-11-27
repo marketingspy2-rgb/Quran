@@ -1,0 +1,15 @@
+- [hadith] 0.body / 1.body / 2.body: "it came in the Sunnah" (names Umm al-Qur'an, al-Sab' al-Mathani, al-Zahrawan) kept as a general statement with no hadith text, as in the Arabic.
+- [aqidah] 6.body, 6.src.0.q, 6.src.1.q: the people of al-A'raf described as those whose good and bad deeds were equal (Ibn Kathir); rendered faithfully, with "Allah knows best its true nature" kept.
+- [arabic] 6.src.3.q: al-Biqa'i/Ibn 'Ashur's vowel notes on 'urf (damma, sukun) transliterated and glossed.
+- [arabic] 5.src.1.q: al-falq ("splitting forth") rendered as "splitting forth (creation)".
+- [arabic] 8.body: al-Muqashqishah etymology (qashqashahu = cured him) explained in English.
+- [arabic] 14.body: 15:80 Arabic says "companions of al-Hijr"; Saheeh renders "companions of Thamud"; token kept, difference explained in prose.
+- [arabic] 16.body: Subhan explained as declaring Allah free of imperfection; noted that Saheeh renders it "Exalted is He" in 17:1.
+- [arabic] 29.body: al-Rum = Romans, Saheeh "Byzantines"; bid' explained as 3-10 per al-Muyassar while the Saheeh token says "three to nine years"; both kept.
+- [arabic] 31.body: 32:16 Saheeh "They arise from [their] beds"; literal "their sides draw away from their beds" added in prose to carry the name al-Madaji'.
+- [aqidah] 18.body / 19.body: disjointed letters (Kaf Ha Ya 'Ayn Sad, Ta-Ha): "we don't claim a definite meaning", and al-Sa'di's statement that Ta-Ha is not a name of the Prophet ﷺ, kept as is.
+- [attribute] 23.src.1.q: "He, the Exalted, encompasses all things in knowledge, which entails the completeness of His power" rendered literally.
+- [term] 21.hook/21.body/21.src.1.q: taqwa glossed once as "being mindful of Allah", then kept as taqwa.
+- [source] 27.body / 27.src.0.q: al-Muyassar names the old man of Madyan as Shu'ayb while Ibn Kathir notes the commentators differed; both kept.
+- [other] 22.hook: the Arabic hook opens with the words of 23:1 unquoted; rendered as a {{23:1}} token.
+- [ruling] 32.body: abolishing adoption and zihar briefly glossed in brackets (adoption as legal kinship; zihar explained) as reader aids, no ruling added.

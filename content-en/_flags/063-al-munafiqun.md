@@ -1,0 +1,10 @@
+- [hadith] the story of Zayd ibn Arqam and Ibn Ubayy (al-Bukhari, Muslim, Ahmad via Ibn Kathir), "What is this call of the Jahiliyyah? Leave it, for it is foul", "Leave him; let people not say that Muhammad kills his companions": translated by meaning; the son's offer and the gate scene kept with the Arabic's "chains need reviewing".
+- [other] paragraph on Ibn Ubayy's words: *jalabib* of Quraysh is glossed by me as "a mocking word for the poor Emigrants, literally 'cloaks'"; the Arabic gives no gloss, so the reviewer may want to check the wording of this gloss.
+- [other] the son's offer to bring his father's head, and 'Umar's "let me strike his neck": rendered faithfully, no softening.
+- [aqidah] 63:3 "their hearts were sealed over" and al-Sa'di "such that good never enters them"; 63:6 "never will Allah forgive them": rendered literally.
+- [attribute] 63:1 "Allah testifies", "Allah knows"; "to Allah belongs the depositories of the heavens and the earth": rendered literally.
+- [arabic] Ibn 'Ashur's point on *tasma' li-qawlihim* (the preposition li-): Saheeh "you listen to their speech" kept; explained the small word *li-* ("to") in prose.
+- [arabic] 63:7 *yanfaddu* "disband" vs 62:11 *infaddu*: Saheeh renders the second "rushed to it", which hides the link; added a sentence saying it is the same word.
+- [arabic] 63:9 al-Muyassar "those whose shares are *tughban*" tying to *taghabun*: Saheeh "the losers" hides it; explained in prose.
+- [arabic] *al-ihtiras*, *junnah*, *fiqh* vs *'ilm*, the definite article in "*the* enemy": transliterated and explained.
+- [term] hypocrites (munafiqun), Jahiliyyah (glossed "age of ignorance"), Muhajirun and Ansar.

@@ -1,0 +1,14 @@
+- [attribute] 55:27 "the Face of your Lord" and al-Muyassar's "affirmation of the attribute of the Face for Allah ... in the way that befits Him ... without likening it to anything and without asking how": rendered literally, "without asking how" kept; the Arabic's editorial note kept.
+- [attribute] 55:31 *sanafrughu lakum*: Saheeh "We will attend to you"; the Arabic's point is the literal "We will make Ourselves free for you" (a threat), with Ibn 'Abbas "Allah has no occupation, and He is free" and al-Bukhari "We will call you to account": kept the token, explained the literal sense in prose, quotes translated literally.
+- [attribute] al-Sa'di on 55:29 "one matter does not distract Him from another ... the insistence of those who insist does not weary Him" (لا يبرمه): rendered "does not weary Him".
+- [aqidah] the father analogy introduced by «ولله المثل الأعلى»: rendered as token {{16:60|for Allah is the highest attribute}} (Saheeh's wording of the phrase); reviewer may prefer a prose formula.
+- [hadith] hadith of Jabir (jinn's reply), al-Tirmidhi "*gharib*": glossed "one that comes through a single, unusual chain"; the Arabic's note on its chain kept. "Ibn Jarir" rendered al-Tabari. The 'A'ishah hadith (Muslim) and the grave hadith (al-Bukhari) translated by meaning.
+- [hadith] Abu al-Darda' "Of His matters is that He forgives a sin...": the Arabic's remark (narrated as the Prophet's words and as his own; al-Bukhari recorded it without a chain, معلقًا) rendered "recorded it without a chain".
+- [other] "the Bride of the Qur'an" (عروس القرآن): the Arabic says the naming came in a weak hadith; kept.
+- [arabic] *bayan* (55:4): Saheeh "eloquence"; explained as clear expression, with "The word Saheeh International renders as 'eloquence' is *bayan*".
+- [arabic] *al-najm* (55:6): Saheeh "stars"; al-Muyassar's second meaning (stemless plants) explained in prose.
+- [arabic] *nuhas* (55:35): Saheeh "smoke", al-Muyassar "molten copper"; added one sentence noting the difference. *al-thaqalan* (55:31): Saheeh "prominent beings"; explained as literally "the two weighty ones" so the grave hadith (غير الثقلين) connects.
+- [arabic] *yukadhdhibu* / *tukadhdhiban* (55:43 / refrain): Saheeh "deny" in both, so the point carries; transliterated the shared root.
+- [arabic] dual "your Lord" (*rabbikuma*): English "your" has no dual; explained.
+- [other] Refrain tokens by position: generic mentions (intro, jinn hadith, "the next time you hear") use 55:13; after the pearls 55:23; after perishing 55:28; after the fire and copper 55:36; "at every stage" (end of the episode) 55:45. Un-marked quotes made tokens: 55:31, 55:33, 57:25 (Al-Hadid), 55:46.
+- [term] juz' (one of the thirty parts of the Qur'an) glossed; *dar al-hayawan* rendered "the abode of true life".

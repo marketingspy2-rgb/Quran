@@ -1,0 +1,9 @@
+- [attribute] paragraph 41 (Ibn 'Uthaymeen: «وقع في الأمن من مكر الله»): rendered "feeling secure from the plan of Allah", following Saheeh's rendering of مكر الله in 7:99; not interpreted away. Reviewer: check.
+- [arabic] paragraph 41 (*mathani*): added a short gloss "in pairs, each thing mentioned alongside its counterpart", to make Ibn 'Uthaymeen's point readable. Check the gloss.
+- [arabic] paragraph 47 (*jaza'* in 78:26 and 78:36): Saheeh renders "recompense" and "reward", so I added one sentence naming the shared Arabic word *jaza'* and *'ata'*, "a gift".
+- [arabic] paragraph 61 (*ma'ab* in 78:22 and 78:39): Saheeh has "a place of return" and "a [way of] return"; the shared word kept visible by transliteration.
+- [aqidah] paragraph 23 (Ibn 'Ashur: *ahqab* "a figure of speech for permanence without end") and paragraph 35 ("the severest of the ayahs about the punishment of the people of the Fire"): translated literally.
+- [aqidah] paragraph 51 ("the Spirit is Gabriel, peace be upon him, the best of the angels"): al-Sa'di, translated literally; عليه السلام kept as "peace be upon him" since the Arabic has it.
+- [aqidah] paragraph 67 (three meanings of "I wish that I were dust"; animals told "Be dust"; settling scores between animals): translated literally.
+- [other] paragraph 69: Ibn 'Ashur's «أإذا متنا وكنا ترابا وعظاما أإنا لمبعوثون» occurs in 37:16, 23:82 and 56:47; I used 37:16 (exact wording).
+- [other] paragraph 43 ("dihaq", "full cup") and paragraph 39 (78:33 "full-breasted [companions] of equal age"): only in the Saheeh token, no prose comment, as in the Arabic.

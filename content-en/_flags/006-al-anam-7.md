@@ -1,0 +1,8 @@
+- [attribute] 6:158 "or your Lord should come": Saheeh wording kept; the Arabic's editorial note (al-Sa'di affirms the attribute without likening) translated in brackets.
+- [hadith] al-Sa'di: "Many authentic hadiths have come ... that what is meant by some of the signs of Allah is the rising of the sun from where it sets": translated as is.
+- [aqidah] "Faith only benefits when it is by choice, not by compulsion" (al-Sa'di): translated as is.
+- [other] "You smile at someone: ten good deeds. You move a stone out of the road: ten ... if you repent, it's wiped away": the Arabic's own examples, kept.
+- [arabic] al-Biqa'i on 6:165: "Forgiving and Merciful" is emphasized and "swift in penalty" is not; added a short bracket naming the emphatic particles (*inna*, *la-*) so the point is understandable in English.
+- [attribute] 6:12 "He has decreed upon Himself mercy": Saheeh wording.
+- [other] 6:162 *nusuki* explained as the Arabic does ("my slaughtering"), with Saheeh "my rites of sacrifice" in the token.
+- [other] "do you remember Surah Hud? There the people of Salih said it, and the people of Shu'ayb said it": a paraphrase in the Arabic, no ayah quoted, so no token.

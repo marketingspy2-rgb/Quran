@@ -1,0 +1,14 @@
+- [other] 2.body / 2.src.*: Babylon's location, Harut and Marut, and magic: kept as the scholars' views, attributed to each scholar; no position added.
+- [arabic] 4.body: Saheeh 3:96 renders Bakkah as "Makkah"; the prose explains that the Arabic word is *Bakkah* and gives the scholars' reading of it.
+- [fiqh] 5.body: al-Sa'di's view that merely intending wrongdoing in the Haram is punished (22:25): translated as his view, attributed to him.
+- [other] 12.body / 13.body: the boundaries of the Holy Land and the place of the wandering: kept as disputed, with each scholar's view.
+- [other] 15.body: Ibn 'Ashur's suggestion that Lot's towns lie under the Dead Sea is given as the possibility he presents, not as a fact.
+- [other] 17.body: the town by the sea (Aylah and the other views) kept as disputed.
+- [saheeh] 18.body: Saheeh 9:26 reads "sent down soldiers angels whom you did not see" (the brackets are missing in the source); the token copies it exactly.
+- [aqidah] 19.body: the two views on whom the sakinah (tranquillity) came down, the Prophet or Abu Bakr: both kept, attributed.
+- [other] 20.body: Masjid al-Taqwa: Quba' or the Prophet's Mosque, both kept; the map point is at Quba'.
+- [arabic] 21.body: Saheeh 59:9 renders *al-dar* as "al-Madinah"; the prose explains the Arabic word.
+- [other] 22.body: al-Judi's location kept as the scholars' views.
+- [arabic] 25.body: *al-zullah* (the overshadowing cloud); Saheeh 26:189 renders it "the black cloud"; explained in prose. Whether the companions of the thicket are Madyan: both views (Ibn Kathir, Ibn 'Ashur) kept.
+- [arabic] 26.body: Saheeh 15:80 renders *ashab al-hijr* as "the companions of Thamud"; prose notes the Arabic names the place.
+- [other] 28.body / 29.body: the locations of the cave and of the junction of the two seas kept as disputed; the map points are marked as estimates, as in the Arabic.

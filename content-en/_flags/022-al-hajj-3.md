@@ -1,0 +1,6 @@
+- [ruling] Jihad (22:39-40): al-Sa'di's "prescribed to repel the aggressor... sought for the sake of something else" and "establishing the religion of Allah" translated as is; the Arabic's editorial note (rulings, conditions, belongs to those in authority) kept.
+- [aqidah] 22:52-54 Satan "throwing in": al-Sa'di's statement that the messengers are protected in conveying and the revelation preserved, translated faithfully.
+- [hadith] The story of the cranes (*al-gharaniq*): not told, as in the Arabic; Ibn Kathir's "all mursal... not seen with a connected chain from an authentic route" translated, mursal glossed; the Arabic's note that it needs careful review before publishing kept. The Sources line says al-Sa'di "mentioned it": translated as is; worth checking.
+- [aqidah] "Whoever claims to support Allah's religion without these qualities is a liar" (al-Sa'di on 22:41): translated as is.
+- [arabic] 22:52 *tamanna* (Saheeh "spoke [or recited]"): al-Sa'di's "recited" matches Saheeh's bracket; kept transliteration.
+- [other] Unmarked ayahs made tokens: 22:37, 22:25.

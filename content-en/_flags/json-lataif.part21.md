@@ -1,0 +1,11 @@
+- [arabic] items.1074, 1087, 1088, 1090, 1101, 1103, 1110, 1114: word-form and word-choice points that Saheeh's English does not show. Tokens kept exact and the Arabic explained in prose.
+- [arabic] items.1105 (ahkam al-hakimin): Saheeh "the most just of judges"; the note also uses the sense "wisest". Explained in prose.
+- [arabic] items.1120 (al-'asr): Saheeh "time"; the note follows al-Hasan's "late afternoon" view. Stated in one bracketed sentence.
+- [arabic] items.1121 (la-fi khusr vs la-khasir), 1122 (fu'alah pattern of humazah lumazah), 1123 (a-lam tara, "seen" vs Saheeh "considered"), 1124 (tayr vs ababil), 1125 ('asf, Saheeh "straw"), 1126 (the lam of li-ilaf): explained in prose, tokens exact.
+- [arabic] items.1118: the repeated wa takunu cannot be seen in Saheeh's single "will be"; explained in prose.
+- [aqidah] items.1075 (the name of Allah, and Abu al-Su'ud on twisting it): rendered faithfully.
+- [aqidah] items.1096 (being pleased with a sin counts as sharing it): rendered faithfully.
+- [attribute] items.1116 ("their Lord with them, that Day, is Acquainted"): rendered as Ibn 'Ashur explains it, knowledge followed by recompense, with His knowledge being eternal stated plainly.
+- [hadith] items.1111: the reports about "a thousand months" are mentioned as in the Arabic, not detailed or graded.
+- [other] items.1091 (meaning of hill): both views kept as in the Arabic.
+- [other] items.1099 (Abu Bakr and Bilal), 1109 (Abu Jahl), 1119.src.1 (the Banu Sahm report): rendered faithfully as reports the commentators cite.

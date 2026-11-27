@@ -1,0 +1,8 @@
+- [arabic] 16:1 *ata*: the point rests on the past tense ("has come"); Saheeh "is coming"; added "In the past tense: literally 'has come' (Saheeh International renders it as 'is coming')".
+- [arabic] 16:2 *bi-l-ruh*: Saheeh "with the inspiration of His command"; the Arabic's point ("the spirit here is the revelation"; "a heart without revelation is dead") needs the literal "with the spirit"; explained with the "Saheeh International renders as" pattern.
+- [aqidah] Al-Biqa'i's summary "acts by His own choice (*fa'il bi-l-ikhtiyar*), free of every trace of imperfection": translated literally.
+- [aqidah] 16:17: al-Sa'di "One in His creating and His running of things ... One in His divinity" (tawhid of lordship and of worship); rendered in plain words.
+- [other] 16:8: the Arabic's application to cars, planes and trains as al-Sa'di's understanding, with the editorial note that the ayah is more general; kept. The Arabic's "al-Sa'di lived about a hundred years ago" kept as is.
+- [other] 16:15 *rawasi* "like the anchor that holds a ship steady": the Arabic's image kept (Saheeh "firmly set mountains").
+- [other] 16:1 / 17:11: the link between the impatience and "man is ever hasty", with the Arabic's editorial note; kept.
+- [other] Unmarked ayahs made tokens: 17:11, 16:24 (next episode), and many pieces of 16:1-23 in the prose and the two bullet lists.

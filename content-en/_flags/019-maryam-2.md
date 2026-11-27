@@ -1,0 +1,8 @@
+- [arabic] "Our Angel" (19:17): the Arabic *ruhana* is literally "Our Spirit"; kept the Saheeh token and explained in prose that it is literally "Our Spirit" and refers to Jibril.
+- [arabic] "abstention" (19:26): the Arabic *sawm* is literally "a fast"; kept the Saheeh token and explained in prose that it was a fast from speaking.
+- [arabic] "be contented" (19:26): *qarri 'aynan* ("let your eye be cooled") explained in one sentence as an expression of gladness.
+- [hadith] paragraph "This is a sentence you may have said yourself": the hadith "O Allah, keep me alive as long as life is better for me..." translated by meaning; no source given in the Arabic.
+- [ruling] paragraph "The Arabic word Saheeh International renders as 'abstention'": a vow of silence was lawful in their law; in ours the Prophet said "Tell him to speak" (al-Bukhari). Rendered faithfully.
+- [aqidah] "I am the servant of Allah" section: statements that Jesus is not God or the son of God, and "Jesus will die. So he is not a god", with the note that his death comes after his descent at the end of time (Ahl al-Sunnah; glossed as "the mainstream of Sunni Muslims"). Rendered faithfully; the Arabic marks the note as needing checking.
+- [other] "O sister of Aaron": al-Sa'di's view that he was her real brother, with the editorial note that there are several views. Kept as is.
+- [term] *taqwa* rendered "the fear of Allah (*taqwa*)" in al-Sa'di's quote; *fitnah* rendered "a trial (*fitnah*)".

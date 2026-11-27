@@ -1,0 +1,9 @@
+- [aqidah] "the believers will see their Lord on the Day of Resurrection" (al-Sa'di and al-Muyassar, from the implied meaning of 83:15): translated literally.
+- [aqidah] "the screening 'is greater for them than the punishment of the Fire'" and "three kinds of punishment": al-Sa'di, translated literally.
+- [arabic] "the *tifaf* of a vessel... stop just a little short of the brim": al-Biqa'i's word point; Saheeh's "those who give less [than due]" kept in the token, *mutaffif* glossed "the man who gives short measure" and used throughout both episodes.
+- [arabic] "*sijjeen* comes from *sijn*, prison... the pattern *fi'il*": Saheeh leaves *sijjeen* untranslated; explained in prose.
+- [arabic] *Rana*: Saheeh "the stain has covered"; the mirror image in the Arabic fits.
+- [hadith] "until one of them disappears into his sweat up to the middle of his ears" (al-Bukhari 4938, Muslim 2862): our translation.
+- [hadith] the "black dot" hadith (al-Tirmidhi "*hasan sahih*", al-Nasa'i, Ibn Majah; grading needs confirming per the Arabic): our translation; "hasan sahih" glossed "good and authentic"; the ayah inside it written as a token.
+- [ruling] al-Sa'di "he must also make clear the evidence his opponent has... look into his opponent's proofs": applying the ayah to debate; يجب rendered "must".
+- [other] Muhammad ibn Ka'b al-Qurazi "no one will be added to it and no one taken from it": translated literally.

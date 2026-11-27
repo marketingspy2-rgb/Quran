@@ -1,0 +1,6 @@
+[
+  "^const TASHKEEL = /\\[ً-ْٰ\\]/;$",
+  "^  const plain = s => s\\.replace\\(/\\[ً-ْٰـ\\]/g",
+  "^const fold = t => String\\(t\\)\\.replace\\(/\\[ً-ْٰـ\\]/g",
+  "^    const n = parseInt\\(\\$\\('ltPg'\\)\\.value\\.replace\\(/\\[٠-٩\\]/g"
+]

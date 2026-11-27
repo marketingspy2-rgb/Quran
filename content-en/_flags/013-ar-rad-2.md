@@ -1,0 +1,6 @@
+- [attribute] 13:22 "seeking the countenance of their Lord" (*wajh*): Saheeh's "countenance" kept in the tokens, not interpreted. 13:13 *shadid al-mihal*: Saheeh "severe in assault", al-Sa'di "severe in might and strength" kept.
+- [aqidah] 13:13 "the thunder exalts [Allah] with praise of Him": al-Sa'di "it is submissive to its Lord, glorifying Him with praise" literal. 13:15 prostration "by compulsion": al-Sa'di's fitrah explanation and the Arabic's examples (heart beating, breath, shadow) kept.
+- [hadith] Ibn al-Zubayr's report (Malik, al-Adab al-Mufrad, via Ibn Kathir): the ayah inside his words made a 13:13 token; "mawquf" glossed; the Arabic's note on its grading kept. The suggested phrase for readers given as plain translation.
+- [ruling] "This is a place of the prostration of recitation": kept, with the Arabic's note that it needs confirming; *sajdat al-tilawah* briefly glossed.
+- [other] al-Sa'di's three-part explanation of the parable (water, valleys, foam) kept as a bold-labelled list (labels are not verses).
+- [other] Unmarked ayahs made tokens: 13:4, 13:11, 15:49-50, 14:1, 13:28, and the repeated pieces of 13:12-24. 13:21 and 13:22 split into qualities with tokens as the Arabic does.

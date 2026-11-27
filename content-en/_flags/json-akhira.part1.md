@@ -1,0 +1,18 @@
+- [aqidah] 0.body: the ten views on who the companions of al-A'raf are (equal good and bad deeds; scholars; martyrs; angels; Ibn 'Ashur's "light punishment" view) rendered faithfully, with the closing "Allah knows best who they really are".
+- [other] 0.body: the Arabic tags «ألم نكن معكم» as 4:141 (or 57:14); the context is the hypocrites behind the wall in Al-Hadid, so the token uses 57:14.
+- [aqidah] 2.body: Abu al-Su'ud's point that Allah describes His Self with forgiveness and mercy in an exclusive form but not with punishment, "punishment only comes about because of a cause on the servant's part"; rendered literally. Also 2.src.1.q ("these two are among what His Self requires").
+- [attribute] 2.body / 2.src.2.q: Allah "Forgiving and Merciful to the utmost degree" (intensive form, emphatic lam), rendered literally.
+- [other] 2.body: the Isra' quote «يرجون رحمته ويخافون عذابه» had no VERSE mark; tokened as 17:57.
+- [aqidah] 3.body / 3.src.*: the four views on wurud in 19:71 (entering, passing over the Sirat, being present, addressed to disbelievers only), al-Baghawi's "position of Ahl al-Sunnah", and the variant reading *wa in minhum* (Ibn 'Abbas, 'Ikrimah) rendered faithfully; "Ahl al-Sunnah" glossed as "the mainstream of Sunni scholars".
+- [term] 3.body: taqwa rendered "fearing Allah (*taqwa*)" / "God-fearing" to match Saheeh's "those who feared Allah" in 19:72.
+- [arabic] 6.body: 3:133 Saheeh "a garden as wide as the heavens and earth" hides the word 'ard (width) the passage is about; added "The Arabic word here, *'arduha*, literally means 'its width'".
+- [arabic] 7.body: the point about the waw in «وفتحت أبوابها» (39:73) vs no waw in 39:71; explained as the little word *wa* ("and") meaning "while already"; Saheeh's "while its gates have been opened" vs "its gates are opened" happens to reflect it.
+- [aqidah] 8.body: angels descending at death, in the grave and at resurrection ("some scholars of tafsir mention"), rendered as in the Arabic.
+- [arabic] 13.body: 56:29 Saheeh renders talh as "[banana] trees"; the Arabic says talh is a thorny Hijaz tree and banana is a reported early view; explained that Saheeh follows the banana view.
+- [arabic] 13.body: «ظلا ظليلا» (4:57) point about describing shade with a word of its own root; Saheeh "deepening shade" hides it, explained as *zillan zalilan*, "shade that is shady".
+- [arabic] 5.body: al-Firdaws and al-Ma'wa are named in the Arabic; Saheeh renders them "Gardens of Paradise" (18:107) and "Gardens of Refuge" (32:19); kept the transliterations beside the tokens.
+- [other] 5.body: «جزاء من تزكى» quoted without tashkeel, tokened as 20:76 "the reward of one who purifies himself".
+- [aqidah] 15.body / 15.src.2.q: the hur 'in including believers' wives from this world plus women created for Paradise (al-Sa'di, Ibn 'Ashur); and al-Sa'di's "men and women are equal in adornment in Paradise" (12.body); rendered faithfully.
+- [arabic] 15.body: 43:70 «أزواجكم» Saheeh "your kinds"; the Arabic says it usually means spouses and al-Sa'di takes it as every like-minded companion; explained beside the token.
+- [hadith] none; [ruling] none.
+- [attribute] 19.body: "looking at the noble Face of Allah" as the greatest "more" (al-Sa'di, al-Muyassar), rendered literally ("the noble Face of Allah").

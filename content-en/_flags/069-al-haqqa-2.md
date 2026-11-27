@@ -1,0 +1,13 @@
+- [term] كتاب / صحف: rendered "record" throughout to agree with Saheeh ("his record"), with "*kitab*, his book of deeds" once; صحف rendered "the records" ("the records fly").
+- [aqidah] Abu 'Uthman's report (the believer reads his bad deeds under a covering from Allah and finds them changed into good deeds): translated faithfully; the "needs review" note kept. The Arabic links it to 25:70, quoted without tashkeel; written as a token {{25:70|For them Allah will replace their evil deeds with good}}.
+- [arabic] 69:20 *zanantu* "I supposed" meaning certainty (al-Sa'di): Saheeh already says "I was certain"; I kept the point and explained that the word usually means "I supposed".
+- [arabic] 69:21 *'ishatin radiyah*: the Arabic's point "the life itself is pleased" is hidden by Saheeh "a pleasant life"; added "literally means 'a pleased life'; Saheeh International renders it 'a pleasant life'".
+- [arabic] 69:24 *aslaftum*: the Arabic plays on *salaf* "advance payment"; Saheeh "what you put forth"; explained in prose.
+- [arabic] the silent ه (*ha' al-sakt*) in *kitabiyah, hisabiyah, maliyah, sultaniyah*: transliterated with English glosses; the "sigh" reflection kept with its review note.
+- [other] al-Sa'di's quote «ما للظالمين من حميم ولا شفيع يطاع» is 40:18; written as a token.
+- [hadith] the story of 'Umar listening behind the Prophet (Musnad Ahmad): translated faithfully, with the Arabic's note that its chain is weak with a break, and "if it is authentic" kept.
+- [attribute] 69:44-46 "seize him with the seizing of One Almighty and All-Able" (أخذ عزيز مقتدر) and "by the right hand" with al-Muyassar's "the strength of everything is in its right side": rendered literally as in the Arabic.
+- [attribute] al-Sa'di on 69:38-39 "indeed, His own holy Self enters into it" (بل دخل في ذلك نفسه المقدسة): rendered literally.
+- [aqidah] the argument "if he were a liar, Allah would not leave him be" and the analogy of a king, with "to Allah belongs the highest example" (ولله المثل الأعلى) kept.
+- [term] *haqq al-yaqin*, *'ayn al-yaqin*, *'ilm al-yaqin*: rendered "the truth / eye / knowledge of certainty" with transliteration (Saheeh 69:51 "the truth of certainty").
+- [source] al-Biqa'i link "Al-Qalam closed with the Qur'an being a 'reminder' and 'admonitions for the worlds', and then Al-Haqqah came after it": translated as in the Arabic (it reads as if Al-Qalam precedes Al-Haqqah in the mushaf, which is correct; the reading journey goes the other way).

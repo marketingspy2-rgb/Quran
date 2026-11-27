@@ -1,0 +1,25 @@
+- [attribute] items.627.body/src: iltifat from third person to the "We" of majesty in 25:45-46 (ja'alna, qabadnahu); explained in prose.
+- [attribute] items.633.body/src.0.q: al-'Aziz before al-Rahim in 26:9 (mercy from power, not inability); rendered as al-Razi has it.
+- [attribute] items.629.body/src: al-Hayy alladhi la yamut as the ground of tawakkul; rendered faithfully.
+- [aqidah] items.618.body/src: 24:55 "they worship Me, not associating anything with Me" read as a hal tying the promise to Tawhid; Saheeh's "[for]" reads it causally, the difference noted in prose.
+- [aqidah] items.620.body: "upon His Servant" as a reply to the Christians about Jesus (Isa); kept as in Abu al-Su'ud.
+- [aqidah] items.641.body/src: illness ascribed to the self and healing to Allah out of adab; the body keeps "everything is by His decree".
+- [ruling] items.609.body/src: partitive min in 24:30 (lowering some of the gaze vs full guarding of the private parts); rendered faithfully.
+- [ruling] items.611.body/src: 24:32-33 marriage of the poor vs isti'faf for those without the means; rendered faithfully.
+- [hadith] items.604.body: report of Abu Ayyub al-Ansari and his wife (via Ibn Kathir) told as a report, no isnad given in the Arabic.
+- [hadith] items.607.body/src.0.q: sabab of 24:22 (Abu Bakr and Mistah) and Abu Bakr restoring the spending; told as the commentators' report.
+- [hadith] items.624.body/src.0.q: sabab of 25:27-28 ('Uqbah ibn Abi Mu'ayt and Ubayy ibn Khalaf, "or Umayyah ibn Khalaf"); kept as in the Arabic.
+- [source] items.628.src.1.q: Ibn Jarir (rendered "al-Tabari" per BRIEF) and Ibn al-Mundhir from Ibn 'Abbas (bihi = the Qur'an), via al-Alusi.
+- [arabic] items.604.body: bi-anfusihim in 24:12 and anfusakum in 49:11; Saheeh "one another" hides "themselves", explained in prose.
+- [arabic] items.608.body/src: tasta'nisu (uns) vs tasta'dhinu; Saheeh "ascertain welcome" loses the root, explained.
+- [arabic] items.614.body: bay' singled out after tijarah in 24:37; the "neither commerce ... distracts" token uses "..." to cut "nor sale".
+- [arabic] items.617.body: Saheeh renders yamshi as "move" for the crawlers and "walk" for the others; the Arabic uses one word for all three, explained.
+- [arabic] items.622.body: emphasis inna + lam (la-ya'kuluna) in 25:20 not visible in Saheeh "they ate"; explained.
+- [arabic] items.624.body: fulanan in 25:28; Saheeh "that one" for "so-and-so", explained.
+- [arabic] items.628.body: Saheeh inserts "with the Qur'an" in 25:52; the Arabic has only bihi, noted in prose.
+- [arabic] items.634.body/title: rasula (dual, 20:47) vs rasul (singular, 26:16); Saheeh renders both "messengers", so the point is carried in prose and the title names both forms.
+- [arabic] items.640.body: shirdhimatun qalilun (26:54); Saheeh folds both into "a small band", explained.
+- [arabic] items.635.body: al-kafirin in 26:19 rendered "ungrateful" by Saheeh while Abu al-Su'ud reads it as disbelief; noted in prose.
+- [term] items.605.body, 627.body: iltifat glossed as "a shift in the mode of address".
+- [term] items.618.body: hal glossed as "a circumstantial clause".
+- [other] items.643.body, 644.body: unmarked ayah phrases outside «» (26:106/107/109, 26:136) tokenized.

@@ -1,0 +1,11 @@
+- [attribute] "You are down below, and He is above" and "the Most High: Allah, above everything" (الأعلى، هو فوق): Allah's highness rendered literally, no interpretation added.
+- [attribute] al-Muyassar "glorified and exalted be His standing" (سبحانه جل شأنه): rendered literally.
+- [aqidah] "Except what Allah should will... what His wisdom required that He make him forget" (al-Muyassar on 87:7): the Prophet forgetting some revelation by Allah's will; translated as given.
+- [aqidah] "Who taught them?... Allah, the Mighty and Majestic, guided them" (Ibn 'Uthaymeen, instinct of babies and ants): translated literally.
+- [ruling] "if the reminding 'increases evil or decreases good, you are not commanded to do it'" (al-Sa'di) and the second view "remind in every case" (Ibn 'Uthaymeen): both kept as given.
+- [ruling] the view that 87:14-15 refer to *zakat al-fitr* and the Eid prayer (Ibn 'Umar and Ibn 'Abbas via Ibn 'Ashur); *zakat al-fitr* glossed "the charity given at the end of Ramadan".
+- [hadith] "Put it in your prostration" (Abu Dawud, Ibn Majah): given as "it is narrated", and the Arabic says its grading needs confirming.
+- [hadith] Mu'adh's long prayer (al-Bukhari 705, Muslim 465), al-Bara' (al-Bukhari 4941), al-Nu'man ibn Bashir (Muslim 878): our translations; surah openings inside the hadiths written as tokens. No رضي الله عنه in the Arabic, none added.
+- [hadith] 'Ali's saying "Speak to people of what they know" (via Ibn Kathir): our translation.
+- [arabic] "*Subhana Rabbiya al-A'la*": the link between *sabbih* in 87:1 and the words said in prostration rests on the same root; Saheeh's "Exalt" matches "Exalted is my Lord" in my rendering, so the link carries.
+- [arabic] *qad aflaha* in 87:14 and 91:9: Saheeh has "has certainly succeeded" vs "has succeeded"; added the transliteration so the "same opening" point holds.

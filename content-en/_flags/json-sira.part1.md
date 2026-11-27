@@ -1,0 +1,18 @@
+- [hadith] 3.body / 3.h.2.q: al-Bukhari 3649, the narrator's doubt whether "about him this ayah came down" is Malik's words or part of the hadith, kept as is; the Makkan/Madinan difficulty (Masruq vs Ibn 'Abbas et al.) translated faithfully, not resolved.
+- [hadith] 3.h.0.q: بهت rendered "a people of slander (*buht*)"; prose glosses it as telling lies about people, as the Arabic does.
+- [hadith] 4.body, 7.body, 9.body, 17.body, 18.body: the Arabic says these reasons for revelation are not in the two Sahihs / have criticism in their chains; kept as "a well-known view, not something certain" and "there is criticism of its chain of narration".
+- [hadith] 18.body: بأسانيد حسّنها بعض المحققين rendered "with chains of narration that some verifying scholars graded hasan (good, acceptable)".
+- [hadith] 12.h.0.q: the hadith text reads "Umm Kulthum bint 'Uqbah ibn Mu'ayt" (no "Abi"), while the prose says "ibn Abi Mu'ayt"; both kept as in the Arabic. عاتق rendered "a young woman".
+- [ruling] 5.body / 5.h.0.q / 5.src.*: inheritance through the Muhajirun-Ansar brotherhood and its abrogation (naskh) by 4:33 and 8:75; translated faithfully; naskh glossed as the Arabic does.
+- [ruling] 12.body / 12.src.0.q: Ibn Kathir: 60:10 "specified" (خصّصت / مخصصة للسنة) the treaty condition, or "abrogated it on the way of some of the Salaf"; rendered "made an exception to" / "a specification of the Sunnah".
+- [ruling] 15.body / 15.src.*: wala' (allegiance) vs birr (kindness) toward non-hostile idol-worshipping relatives; terms transliterated and explained as in the Arabic.
+- [aqidah] 18.body: 9:66 "you have disbelieved after your belief" with the Arabic's comment that joking about Allah, His ayahs and His Messenger is no excuse; rendered faithfully.
+- [aqidah] 11.body / 11.src.1.q: Dhat Anwat and 'Umar ordering the tree cut down, "seeking blessing from it" (يتيمنون / تيمنا); a short gloss added on Dhat Anwat (a tree the pagans hung weapons on for blessing). Check the gloss.
+- [arabic] 2.body: *qubulan* (6:111) explained with al-Sa'di's gloss; Saheeh "in front of them".
+- [arabic] 7.body: al-Sa'di's point on *yarjuna* "hope"; Saheeh renders it "expect", explained in prose.
+- [arabic] 1.src.2.q: al-Tabari quotes 16:103 in the reading تلحدون ("you incline toward"), not the mushaf's يلحدون; translated literally, no token, because it does not match the Saheeh text.
+- [arabic] 1.body: يلحدون إليه explained as "lean toward him and attribute the teaching to him"; Saheeh "the one they refer to".
+- [term] 7.body: سرية rendered "a small raiding party (*sariyyah*)"; 16.title "the Compensatory 'Umrah ('Umrat al-Qada')"; 16.body ramal glossed; 16.body taqwa glossed "being mindful of Allah".
+- [other] 6.body: 3:186 phrase "of the matters [worthy] of determination" tokened for al-Sa'di's من عزم الأمور; 12.src.1.q "ask forgiveness for them of Allah" tokened from 60:12 (al-Sa'di paraphrase); 9.src.1.q Ibn Kathir's interleaved quote of 3:13 tokened in part.
+- [other] 2.src.0.q: al-Baghawi's حلفوا بالله جهد أيمانهم is a gloss reworking 6:109, not a verbatim quote; translated as prose with *jahda aymanihim* transliterated, no token.
+- [source] 18.body: the Arabic spells the pardoned man مخشن بن حمير (Makhshin); Ibn Kathir's text has مخشي (Makhshi). The English uses "Makhshi ibn Humayyir"; the spelling of the name needs checking against the source.

@@ -1,0 +1,11 @@
+- [hadith] "Except for one who is forced": the 'Ammar ibn Yasir report (al-'Awfi from Ibn 'Abbas, via Ibn Kathir) and the Arabic's note on the weakness of its chain: translated as is; "the Followers" glossed.
+- [ruling] Same section: al-Sa'di that one may utter words of disbelief under coercion, and that coerced divorce, manumission, sale and contracts carry no weight; the Arabic's addition "majority of scholars, the Hanafis disagree about divorce; coercion has conditions, ask a scholar" kept.
+- [ruling] 16:114-116: lawful and good; al-Sa'di's "not ... the product of something taken by force"; the warning against declaring halal/haram without evidence: translated as is.
+- [ruling] 16:126: the Arabic's caution that responding in kind may not be by something forbidden, and that retribution for killing and wounds is for the courts: translated as is.
+- [aqidah] 16:119 "out of ignorance": al-Sa'di that even a deliberate sinner is "ignorant" at the moment of sinning: translated literally.
+- [arabic] 16:120 *ummah*: the title and the section rest on "a nation"; Saheeh "a [comprehensive] leader". Token kept, explained with the "Saheeh International renders it as" pattern; title rendered "Abraham Was a Nation".
+- [arabic] 16:112 *adhaqaha libas*: the reflection rests on "taste the clothing"; Saheeh "envelopment"; added that *libas* literally means clothing and Saheeh renders it "envelopment".
+- [arabic] 16:112 / 16:121 *an'um* "favors": Saheeh keeps "favors" in both, so the link carries.
+- [term] *taqwa* (fearing Allah), *ihsan* ("doing more than what is due"), *da'wah*: glossed once.
+- [other] 16:124: "The Jews differed over Friday, so the Sabbath was imposed on them" translated as is.
+- [other] Unmarked ayahs made tokens: 16:90 (twice), 16:30, 16:1, 16:2, 15:99, 15:97, 15:2, and many pieces of 16:101-128 repeated in the prose.

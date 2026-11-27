@@ -1,0 +1,9 @@
+- [hadith] "Who is the most knowledgeable" chapter : "So Allah reproached him, because he did not attribute the knowledge to Him" (al-Bukhari) translated literally, with no description added, as the Arabic insists. Same point as the Arabic's sensitive[] list.
+- [aqidah] "Who was it that intended?" chapter, 18:80-81 : the killing of the boy; Muslim's "created with the nature of a disbeliever" (طبع كافرا) rendered literally; Ibn 'Ashur "not in the station of legislation" kept. The question of divine decree is not entered, as in the Arabic.
+- [aqidah] last chapter : al-Khidr prophet or wali, and whether he is alive: all views translated in their wording, no preference added. Al-Qurtubi's teacher quoted only in the part the Arabic quotes.
+- [arabic] 18:61 / 18:63 : *saraba* (tunnel) is "slipping away" in Saheeh; explained in prose with the Saheeh token unchanged.
+- [arabic] 18:72 / 18:75 : the added *laka* ("to you") shows in Saheeh only as "say" vs "tell you"; explained in prose.
+- [arabic] 18:78 / 18:82 : *tastati'* vs *tasti'* is invisible in Saheeh (identical English); explained in prose. For 18:97 I added one bracketed sentence naming *ista'u* / *istata'u* so the reader can follow Ibn Kathir's point; please check.
+- [arabic] 18:77 : "a wall that wanted to collapse" explained, since Saheeh has "about to collapse". 18:79 : added a short note that *wara'ahum* ("after them" in Saheeh) literally means "behind them"; please check.
+- [hadith] the many al-Bukhari/Muslim wordings (the sparrow's peck, "Had he not been hasty...", "May Allah have mercy on Moses...", "the first was forgetfulness...") : meanings translated faithfully.
+- [source] the occasion of revelation from Ibn Ishaq via Ibn Kathir : kept as attributed to Ibn Ishaq, without certainty, as in the Arabic.

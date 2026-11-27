@@ -1,0 +1,8 @@
+- [hadith] Muslim 3005 (the boy and the king) translated in full as quoted, including the monk's instruction on what to say to the magician and the family, and the boy guiding the king to how he could be killed; no fiqh comment added (the Arabic's sensitive[] note asks whether a clarification is needed). "O mother, be patient": rendered as her little son speaking, as in the Arabic.
+- [hadith] al-Bukhari 3612 (Khabbab: the saw; "this matter will be completed... but you are impatient") : meaning translated faithfully.
+- [source] Link between the hadith and the surah kept as "the scholars of tafsir link", with Ibn 'Ashur's caution in his words.
+- [attribute] 85:14 *al-Wadud* "the Affectionate" and al-Sa'di "affection is pure love"; 85:12 *batsh* "vengeance": rendered literally with Saheeh's terms.
+- [arabic] 85:4 *qutila* (literally "were killed", meaning a curse) : Saheeh "Cursed were"; one clause added on the literal sense.
+- [arabic] 85:11 *al-fawz al-kabir* vs 9:111 *al-fawz al-'azim* : Saheeh renders both "the great attainment", which hides the point; transliterated and a bracketed note added. Same in the compare[] note.
+- [arabic] 85:10 *fatanu* : Saheeh "have tortured"; Ibn 'Abbas's "they burned" kept; *thumma* (delay) explained.
+- [other] Ibn 'Ashur: Pharaoh as an example for Abu Jahl, attributed to him.

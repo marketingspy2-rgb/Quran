@@ -1,0 +1,10 @@
+- [hadith] Ibn 'Uthaymeen: the Prophet ﷺ "used to write it [3:64] to the kings"; the letter to Heraclius with the editorial note (Sahih al-Bukhari, needs review). Translated as is.
+- [aqidah] 3:67-68 al-Sa'di: the most worthy of Abraham are "Muhammad ﷺ and his followers". Translated as is.
+- [arabic] 3:75: the Arabic *dinar* vs Saheeh "a [single] silver coin": a short bracketed note added. *Ummiyyin* ("the unlearned") glossed as "the people with no Scripture, like the Arabs" (my short gloss).
+- [arabic] 3:78 "twist their tongues" (Saheeh "alter the Scripture with their tongues") explained in prose. 3:79 *rabbaniyyin* (Saheeh "pious scholars of the Lord") explained as "people who belong to the Lord".
+- [aqidah] 3:81 the covenant of the prophets to believe in and support Muhammad ﷺ (view of 'Ali and Ibn 'Abbas, via Ibn Kathir); al-Sa'di "it would have been obligatory on them to believe in him". "Moses and Jesus themselves promised to follow Muhammad ﷺ": translated as is.
+- [aqidah] 3:85 and the editorial note on al-Sa'di's statement (at ayah 56) that Islam abrogated what came before: kept with "needs review".
+- [aqidah] 3:90 "never will their repentance be accepted": Ibn Kathir's reading (persisting until death, repenting only when death comes) translated as is.
+- [term] *al-birr* (3:92) kept in transliteration next to Saheeh "the good"; the sentence "the old clothes and leftover food are charity ... but *birr* itself..." translated as is.
+- [hadith] Abu Talhah and Bayruha' (Ibn Kathir): his words translated faithfully.
+- [other] Unmarked quotes made tokens: 3:59 (recap), 6:79 (Al-An'am "inclining toward truth, and I am not of..."), 3:103 and 3:110 (preview), and all unvoweled repeats of 3:64-92. 3:74 and 3:88/3:89 given their 3:xx refs (not 2:105, 2:162, 24:5).

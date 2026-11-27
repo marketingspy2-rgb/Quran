@@ -1,0 +1,6 @@
+- [arabic] 0.body: qalb / fu'ad / sadr word survey kept as transliterations with glosses ("heart", fu'ad, "the breast"); Saheeh renders both qalb and fu'ad as "heart", so the Arabic word is named in prose where the point depends on it.
+- [aqidah] 3.body: sealing of hearts (khatm, tab', zaygh, ran) after persistent sin; rendered faithfully as the consequence of the people's own deeds, with Saheeh 2:7 token, no added theology.
+- [aqidah] 16.body: words of the people of the Fire (67:10); kept the source's "Allah knows best the reality of that situation" reserve.
+- [term] 6.body, 8.body, 10.body: nafs, hawa, shuhh kept as italic transliterations glossed at first mention ("soul/self", "desire", "greed").
+- [term] 7.body: taqwa kept as transliteration, glossed once.
+- [term] 18.title to 23.body: zulm kept as *zulm* with gloss "wrongdoing/injustice"; Saheeh tokens unchanged.

@@ -1,0 +1,16 @@
+- [ruling] 0.body, 0.h.0.q: the ayah of stoning (abrogated in recitation, ruling remaining), from 'Umar's hadith in Sahih Muslim. Translated faithfully, no ruling added.
+- [aqidah] 1.body: the point that abrogation is not *bada'* and that Allah's knowledge does not change. Translated as in the Arabic.
+- [aqidah] 2.body: the statement that abrogation does not apply to reports (khabar), only to rulings. Translated as is.
+- [ruling] 5.body: the stages of the prohibition of wine, ending in it being forbidden (haram). Translated faithfully.
+- [ruling] 6.body, 6.h.0.q: the temporary ruling for zina (confinement) replaced by the hadd, with the hadith "take it from me". Translated faithfully.
+- [ruling] 8.body: the widow's waiting period (a year vs four months and ten days) and the housing provision; the scholars' difference is kept as in the Arabic.
+- [ruling] 9.body: the 2:184 token is given without Saheeh's bracket "[to fast, but with hardship]", because that bracket reflects the Ibn 'Abbas view (not abrogated) while the paragraph presents the abrogation view.
+- [ruling] 10.body: one Muslim against ten, lightened to one against two (8:65-66). Translated faithfully.
+- [ruling] 11.body: the charity before private consultation with the Prophet (58:12-13) and its removal. Translated faithfully.
+- [ruling] 12.body: the views on whether night prayer was obligatory and how it was lightened (73:20). Each view kept as in the Arabic.
+- [aqidah] 13.body: 2:284 (reckoning for what is in the self) and 2:286; the abrogation/explanation views are translated as is.
+- [ruling] 14.body: the inheritance division replacing the earlier arrangement. Translated faithfully.
+- [ruling] 15.body: the ayah of the sword and the views on its abrogating the ayahs of pardon, captives and peace. A sensitive topic, translated faithfully with each view attributed, no fatwa added.
+- [term] 16.body: *taqwa* ("fear Allah as He should be feared", 3:102 vs 64:16) explained in prose.
+- [hadith] 17.body: "no bequest for an heir" is an ahad hadith, not in the two Sahihs; its status is stated as in the Arabic.
+- [term] muhkam, mansukh, tawqifi and mawquf are glossed in prose at first use.

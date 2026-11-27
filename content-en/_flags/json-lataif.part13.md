@@ -1,0 +1,21 @@
+- [arabic] items.647.body: the point is the extra *wa* ("and") in 26:186 vs 26:154; Saheeh renders both "You are but a man like ourselves", so the difference is explained in prose with transliteration.
+- [other] items.646.body: the Arabic itself notes the disagreement over whether the companions of the thicket are the people of Madyan (reviewer flag in source); rendered faithfully with both views (Ibn 'Ashur / Ibn Kathir).
+- [aqidah] items.653.body: the ant's speech is taken at face value as in the Arabic (no claim on how she spoke); source flag notes some commentators read it figuratively.
+- [arabic] items.662.body: Saheeh "causing to grow" hides the switch to "We" (*fa-anbatna*); explained in prose, with "the 'We' of majesty and greatness, not of number".
+- [arabic] items.659.body: Saheeh "instead of good" renders *qabla* ("before"); the lata'if depends on "before", explained in prose.
+- [arabic] items.664.body/title: the dropped *nun* in *taku* (16:127) vs *takun* (27:70) cannot show in Saheeh; explained in prose. Linking An-Nahl to Uhud is al-Biqa'i's view based on a report on the cause of revelation (source flag).
+- [arabic] items.669.body: Saheeh renders *balagha ashuddahu* differently in 12:22 ("reached maturity") and 28:14 ("attained his full strength"), and adds "[mentally]" to *istawa*; I noted this in brackets. Ibn 'Ashur's reason (Moses tall and strongly built) touches on describing a prophet (source flag).
+- [arabic] items.668.body: Saheeh adds "[of all else]" after "empty" (28:10), which leans to one of the views the note presents; quoted without the bracket and the addition noted.
+- [arabic] items.677.body: *'amiyat* "went blind" vs Saheeh "will be unapparent"; explained in prose.
+- [arabic] items.681.body: *sanah* vs *'am* both "years" in Saheeh; explained with transliteration.
+- [arabic] items.682.body: indefinite *rizqan* vs definite *al-rizq* and the fronting of "with Allah" do not show in Saheeh ("provision" twice, "seek from Allah provision"); explained in prose.
+- [arabic] items.685.body: the extra *an* after *lamma* (29:33) does not show in Saheeh; explained in prose.
+- [arabic] items.690.body: fronted *iyyaya*; Saheeh's "worship only Me" conveys the restriction, noted.
+- [arabic] items.692.body: *al-hayawan* (Saheeh "the [eternal] life") vs *al-hayah*, pattern *fa'alan*; explained with transliteration.
+- [arabic] items.693.body: *fina* rendered by Saheeh "for Us"; explained as "for Our sake".
+- [arabic] items.694.body, 695.body, 696.body: indefinite *zahiran*, repeated *hum*, *yuhbarun* (verb) vs *muhdarun* (noun): none show in Saheeh; explained with transliteration.
+- [arabic] items.698.body: *lil-'alimin* (with kasra) vs *lil-'alamin*; Saheeh already reads "for those of knowledge"; I added one sentence explaining the other vowel reading.
+- [hadith] items.676.body: cause of revelation about Abu Talib dying not in Islam, as reported by Ibn 'Ashur ("the narrations support one another"); rendered faithfully (source flag: wording about his fate needs review).
+- [other] items.680.body: the report that 28:85 came down at al-Juhfah is given with "it was said"; kept as such. Ibn 'Abbas: "(may Allah be pleased with him and his father)" for رضي الله عنهما.
+- [attribute] items.700.body/src: "easier for Him" explained as bringing the idea close to human understanding, nothing being hard for Allah; *al-mathal al-a'la* glossed as "the highest likeness" next to Saheeh "highest attribute".
+- [term] items.689.body: *shirk* glossed as associating partners with Allah, "the great wrongdoing".

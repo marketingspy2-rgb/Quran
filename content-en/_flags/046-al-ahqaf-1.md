@@ -1,0 +1,10 @@
+- [aqidah] 46:9 "nor do I know what will be done with me or with you" : Ibn Kathir's view (matters of this world; the Prophet ﷺ "was certain that he would go to Paradise") translated as the Arabic gives it.
+- [ruling] 'Ali's deduction of the minimum pregnancy (six months) from 46:15 and 2:233 : translated with Ibn Kathir's "strong, sound deduction"; 2:233 quoted as a token ("Mothers may breastfeed their children two complete years").
+- [ruling] Masruq "When you reach forty, be on your guard" and the Arabic's clarification that accountability starts at puberty : kept; the Arabic's editorial note (Masruq's saying, not a hadith) kept in the sources.
+- [hadith] 'A'ishah "Allah did not send down anything of the Qur'an about us, except... my vindication" : translated; the Arabic's note about the Marwan report concerning Companions kept. *'udhri* rendered "my vindication".
+- [aqidah] 46:10 the witness from the Children of Israel : the views (Ibn 'Abbas, Mujahid, Qatadah vs Masruq, al-Sha'bi) and Ibn Kathir's reconciliation kept.
+- [term] 46:13 *istaqamu* : Saheeh "remained on a right course"; glossed "they went straight and stayed straight"; prose uses "staying on course".
+- [arabic] 46:9 *bid'an* : Saheeh "something original", glossed "something new that has never happened before".
+- [arabic] 46:15 *awzi'ni* : Saheeh "enable me"; al-Sa'di's gloss "inspire me and grant me success" kept.
+- [other] "worship Allah; you have no deity other than Him" : al-Sa'di's summary of all messengers' message, a phrase repeated in many surahs; tokenized as 7:59.
+- [other] 'Umar and "the good news of Paradise" : kept as in the Arabic; fox-and-grapes image kept as the Arabic has it.

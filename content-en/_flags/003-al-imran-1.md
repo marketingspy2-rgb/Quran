@@ -1,0 +1,11 @@
+- [aqidah] al-Biqa'i on the aim of the surah (*tawhid*) and on the name al-Zahra': translated as is; *tawhid* glossed "the oneness of Allah". Editorial note on the *zahrawayn* hadith (Sahih Muslim, needs review) kept.
+- [aqidah] 3:1 al-Sa'di on the separate letters: "the safest course is to stay silent ... for a wisdom we do not know". A short clause added that these are Arabic letters read one by one.
+- [attribute] 3:2 *al-Hayy*, *al-Qayyum* named in transliteration next to Saheeh's "the Ever-Living, the Sustainer of existence"; al-Sa'di's definition of *al-Qayyum* translated literally ("stands by Himself ... keeps everything else standing").
+- [term] 3:7 *muhkamat*/*mutashabihat* kept in transliteration beside Saheeh "precise"/"unspecific"; *zaygh* ("deviation", a leaning). Editorial note on the pause at "except Allah" kept.
+- [hadith] al-Tabari from al-Rabi' ibn Anas (Najran delegation: "the word of Allah and a soul from Him"): "a soul [created at a command] from Him" made a 4:171 token. Ibn Kathir from 'A'ishah "So when you see those who follow that of it which is unspecific... beware of them": the ayah phrase inside the hadith made a 3:7 token.
+- [aqidah] 3:8: the explanation that Allah makes hearts deviate only when their owner sees the truth and turns from it, with 61:5: translated as is.
+- [hadith] The descent hadith ("Our Lord, blessed and exalted is He, descends every night to the lowest heaven..."), two Sahihs: translated literally, without interpretation.
+- [aqidah] 3:26 al-Sa'di: evil is not attributed to Allah "not as a description, nor as a name, nor as an action, but it falls within what He brings about and comes under His decree and destiny" (paraphrase in the Arabic, kept as paraphrase).
+- [attribute] 3:28, 3:30 "Allah warns you of Himself": Saheeh token; the Arabic only comments "even the warning is a mercy".
+- [ruling] 3:28 allegiance (*muwalah*) to disbelievers: al-Sa'di's line and the editorial note asking for a balanced explanation (kindness and good dealings vs forbidden allegiance) kept.
+- [other] Unmarked quotes made tokens: 3:1, 2:255 "the Ever-Living...", 43:59, 61:5, 7:169 ("It will be forgiven for us"), 5:54, and all unvoweled repeats of 3:2-32. 3:2 given its own ref, not 2:255.

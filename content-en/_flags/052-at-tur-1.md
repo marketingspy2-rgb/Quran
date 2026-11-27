@@ -1,0 +1,10 @@
+- [hadith] Jubayr ibn Mut'im paragraphs : "I heard the Prophet ﷺ recite At-Tur in the sunset prayer, and that was the first time faith settled in my heart" and "My heart almost flew" translated literally; the Arabic attributes both to al-Bukhari.
+- [hadith] the Frequented House paragraph : Night Journey hadith "seventy thousand enter it... until the last of them" (آخر ما عليهم) rendered "until the last of them"; the phrase is compressed in Arabic, please check the rendering.
+- [hadith] 'Umar story : report via Ibn Abi al-Dunya, the Arabic itself notes its chain has been questioned; kept that note. "Satan runs away from" 'Umar is the Arabic's own aside, kept.
+- [aqidah] "Allah spoke to Moses" on the Mount : rendered literally ("the mountain on which Allah spoke to Moses"), no interpretation.
+- [arabic] 52:6 *masjur* : al-Sa'di's first meaning is "filled with water"; Saheeh has "filled [with fire]". I added one short sentence noting that Saheeh's wording matches the second view ("set ablaze"); please check this addition.
+- [arabic] 52:5 : the Arabic label is "the raised roof" (السقف); kept Saheeh "the heaven raised high" in the token and gave the literal "raised roof" in brackets, so "roof" in the al-Biqa'i paragraph still makes sense.
+- [arabic] "the eye again" (لتقر بهم عينه) : idiom kept literally ("his eye may be cooled") because the Arabic plays on the eye, then explained as comfort and joy.
+- [other] description of the *hur 'in* : translated faithfully with the Arabic's own editorial note that its presentation needs review.
+- [other] 52:23 "a cup [of wine]" : Saheeh's bracket kept in the token; the Arabic prose only says "cup".
+- [term] *muttaqin* in 52:17 rendered by Saheeh as "the righteous"; prose follows it.

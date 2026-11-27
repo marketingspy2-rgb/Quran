@@ -1,0 +1,12 @@
+- [ruling] 2:275-279 riba: "Allah has permitted trade and has forbidden interest"; the two reasons (Allah's ruling; Ibn Kathir "even though they knew..."; Ibn 'Ashur "exploiting the need of the poor"; al-Sa'di "injustice and evil outcome") translated as is. *Riba* glossed "interest, usury" and kept as *riba* in prose; Saheeh tokens say "interest". Editorial note on modern forms kept with "needs review".
+- [aqidah] 2:275 "abide eternally": al-Sa'di's "if nothing is found that prevents it", "*tawhid* and faith prevent eternity in the Fire", the *mutawatir* texts on the mustard seed of faith, and "the Muslim who commits it doesn't become a disbeliever": translated as is; *tawhid* and *mutawatir* glossed.
+- [aqidah] 2:279 "war from Allah and His Messenger": al-Sa'di "in opposition to his Lord and at war with Him" translated as is.
+- [ruling] 2:280 postponing for a debtor in hardship, and forgiving the debt being better: translated as is.
+- [hadith] 2:281 as the last ayah revealed (Ibn 'Abbas, al-Nasa'i; other views): kept as "it has been reported", note kept with "needs review".
+- [ruling] 2:282-283 writing debts, the scribe, the debtor dictating, "two men, or a man and two women" (Saheeh token only), security deposit: translated as is; editorial note on the rulings of testimony kept.
+- [hadith] Muslim (Abu Hurayrah) on 2:284: "Do you want to say what the people of the two Books... said: We hear and disobey? Rather say: We hear and we obey...": the Qur'anic phrases inside the hadith made tokens (2:93, 2:285); rest translated.
+- [aqidah] Al-Muyassar: Allah "pardoned the talk of the soul and the passing thoughts of the heart, as long as no word or deed follows them": translated as is; the story's "what you resolve to do, and hold firm to, that is what you are held to account for" kept.
+- [hadith] "I have done so" (Muslim, Ibn 'Abbas) and "whoever recites these two ayahs at night, they will be enough for him" (two Sahihs, Abu Mas'ud): translated as is, notes kept with "needs review".
+- [arabic] 2:276 *yamhaqu* (Saheeh "destroys"): named, with the story's moon image. 2:282 *tas'amu* (Saheeh "weary") named. 2:286 *isr* (Saheeh "burden") named. "Five words" given as "five Arabic words", since Saheeh's English is longer.
+- [other] Added "Ayat al-Kursi (the Verse of the Throne, 2:255)" gloss.
+- [other] Unmarked quotes made tokens: 2:258, 2:260 (recap), 2:93, 2:2-3, 2:5, 2:71, 1:6, 2:2, 1:7, 2:286, 2:85, 2:208, 2:285, 2:127, 2:201, 2:250, 2:185, 2:262, 2:187, 2:229, 2:237, and all unvoweled repeats of 2:275-286.

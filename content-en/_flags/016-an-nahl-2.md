@@ -1,0 +1,9 @@
+- [attribute] Sources line: al-Sa'di's phrase «فوقهم بالذات» at 16:50 (Allah being above them in His essence) is only mentioned in the sources line as needing review; rendered "above them, in essence" (*fawqahum bi-l-dhat*). The body keeps Saheeh's "They fear their Lord above them" without comment.
+- [aqidah] "The argument from Allah's will" (16:35): al-Sa'di's refutation and the Arabic's "Allah gave you a mind and a choice": translated as is.
+- [aqidah] 16:37: "Even if he took every means, none would guide him but Allah": translated literally.
+- [aqidah] "The shadow prostrates": al-Sa'di's two kinds of prostration (compulsion, choice); the Arabic's "every cell in him is submitting" kept.
+- [hadith] Sahih Muslim: "And whoever calls to misguidance will bear sin like the sins of those who follow him, without that taking anything away from their sins": translated as is (no ayah token).
+- [ruling] Prostration of recitation at 16:50: the Arabic's editorial note kept.
+- [other] 16:41: Ibn Kathir's "may have come down about" the emigrants to Abyssinia; names ('Uthman, Ruqayyah, Ja'far) as in the Arabic; "later they came back and opened up lands" translated literally.
+- [term] *Taghut* kept as Saheeh has it, with the Arabic's own gloss; Sunnah glossed.
+- [other] Unmarked ayahs made tokens: 16:22 "disapproving" (one word, but it is the recap of the previous episode), 16:2, 16:23, 16:49, and many pieces of 16:24-50. 16:42 used rather than the alternate 29:59.

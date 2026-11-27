@@ -1,0 +1,443 @@
+@@ matar-ghayth
+title: Matar (مطر) and ghayth (غيث): two words for rain
+hook: The same water falls from the sky, yet once it is called matar and once ghayth. Why?
+level: istinbat
+note: This is a rule that holds most of the time, not always. In Surah An-Nisa' the word *matar* comes in its ordinary meaning of rain, but even there it comes together with harm: {{4:102|if you are troubled by rain}} (literally "if there is harm to you from *matar*").
+v: 7:84 | وَأَمْطَرْنَا عَلَيْهِمْ [مَطَرًا] فَانْظُرْ كَيْفَ كَانَ عَاقِبَةُ الْمُجْرِمِينَ
+v: 42:28 | وَهُوَ الَّذِي يُنَزِّلُ [الْغَيْثَ] مِنْ بَعْدِ مَا قَنَطُوا وَيَنْشُرُ رَحْمَتَهُ
+src: al-Jahiz in "al-Bayan wa al-Tabyin" (he pointed out that the Qur'an mentions matar only in contexts of retribution), and al-Raghib al-Isfahani in "al-Mufradat".
+quiz: When the Qur'an speaks of water that comes down as mercy after despair, which word does it usually choose? | *Ghayth (غيث) | Matar (مطر) | Wabil (وابل), a heavy downpour
+---
+Ask any one of us: what's the difference between *matar* (مطر) and *ghayth* (غيث), two Arabic words for rain? They'll tell you there's no difference; it's all water falling from the sky. And in our everyday speech we say *matar* for every kind of good rain.
+
+But come and look at the Qur'an. The word *matar* and its verb *amtarna* (أمطرنا), "We rained," come in most places with punishment. The people of Lot (Lut), for example, didn't have water fall on them at all; stones fell on them. Even so, the Qur'an said {{7:84|And We rained upon them a rain [of stones]}}. Saheeh International adds "[of stones]" in brackets to make the meaning clear; the Arabic simply says "a *matar*." So the word itself became a name for the thing that falls from above and destroys.
+
+But when the water is mercy and rescue, another name comes: *al-ghayth*. *Ghayth* comes from *ghawth*, which means rescue, coming to someone's aid. Imagine people cut off from all good until they despaired, and suddenly mercy comes down on them. That isn't just rain; that's a rescue. That's why the ayah said {{42:28|after they had despaired}}, meaning after they had lost all hope. (In this ayah Saheeh International renders *al-ghayth* simply as "the rain," so the "rescue" inside the Arabic word doesn't show in English.)
+
+So the Qur'an doesn't choose a word only because it gets the meaning across; it chooses it because it carries the whole feeling with it.
+
+@@ sana-aam
+title: Sanah (سنة) and 'am (عام): two words for year
+hook: Noah (peace be upon him) remained “a thousand years minus fifty years”, but the Arabic uses two different words for “years” there. Why not the same word twice?
+level: istinbat
+note: Lexicographers mention this distinction as something that holds most of the time, and some scholars of tafsir say the word was changed here simply so that the same word wouldn't be repeated within one sentence.
+v: 29:14 | فَلَبِثَ فِيهِمْ أَلْفَ [سَنَةٍ] إِلَّا خَمْسِينَ [عَامًا]
+v: 12:47 | قَالَ تَزْرَعُونَ سَبْعَ [سِنِينَ] دَأَبًا
+v: 12:49 | ثُمَّ يَأْتِي مِنْ بَعْدِ ذَلِكَ [عَامٌ] فِيهِ يُغَاثُ النَّاسُ وَفِيهِ يَعْصِرُونَ
+src: al-Raghib al-Isfahani in "al-Mufradat" (the entries sanah and 'am), and al-Zamakhshari in "al-Kashshaf" on the ayah of Al-'Ankabut.
+quiz: In Surah Yusuf, the Qur'an calls the years of toil and hardship sinin (سنين). And the year in which the people are given rain, what does it call that? | *'Am (عام) | Sanah (سنة) | Hawl (حول)
+---
+In a single ayah, in a single sentence, the Qur'an used both words: {{29:14|a thousand years minus fifty years}}. In Arabic it is *alfa sanatin illa khamsina 'aman*: "a thousand *sanah* (سنة) minus fifty *'am* (عام)." Saheeh International renders both words as "years." If the meaning were exactly the same, it would have been enough to say "minus fifty *sanah*."
+
+Lexicographers say the Arabs often use *sanah* for a time of hardship and drought. To this day we say "a *sanah* struck them," meaning a year of drought. And *'am* often comes with ease and plenty.
+
+Apply it to Noah (Nuh, peace be upon him): nine hundred and fifty years he spent calling his people while they denied him and mocked him. Those were years of toil, so the word *sanah* came. And the remaining fifty, which weren't part of that toil, got the word *'am*.
+
+You see the same thing in the story of Joseph (Yusuf, peace be upon him). The years of farming and unbroken toil: {{12:47|seven years consecutively}}, and here the word is *sinin* (سنين), the plural of *sanah*. And the year in which relief and rain come: {{12:49|a year in which the people will be given rain}}, and here the word is *'am*.
+
+Two words we use without a second thought, and the Qur'an has put each one in its place.
+
+@@ zawj-imraa
+title: Zawj (زوج) and imra'ah (امرأة): spouse and woman
+hook: The Qur'an says “the wife of Noah” and “the wife of Lot” with the word imra'ah (woman), but to Adam it says “you and your wife” with the word zawj (spouse). What's the difference?
+level: istinbat
+note: This comes from a survey of the ayahs by modern researchers, and it holds most of the time. In the language itself, both words can properly be used for a wife, with no difference.
+v: 66:10 | ضَرَبَ اللَّهُ مَثَلًا لِلَّذِينَ كَفَرُوا [امْرَأَتَ] نُوحٍ وَ[امْرَأَتَ] لُوطٍ
+v: 2:35 | وَقُلْنَا يَا آدَمُ اسْكُنْ أَنْتَ وَ[زَوْجُكَ] الْجَنَّةَ
+v: 21:90 | فَاسْتَجَبْنَا لَهُ وَوَهَبْنَا لَهُ يَحْيَى وَأَصْلَحْنَا لَهُ [زَوْجَهُ]
+src: 'A'ishah 'Abd al-Rahman (Bint al-Shati') in "al-I'jaz al-Bayani lil-Qur'an", and Fadil al-Samarra'i in "Lamasat Bayaniyyah".
+---
+The word *zawj* (زوج) at its root means one of two matching things that complete each other. Like when you say "a *zawj* of sandals," a pair: each one is like the other, and neither is any use without its partner.
+
+That's why, when there is harmony and agreement between a man and his wife, the Qur'an usually says *zawj*. Adam and Eve (Hawwa'): {{2:35|dwell, you and your wife, in Paradise}}, where "your wife" is *zawjuka*.
+
+And when something is missing from that harmony, the word *imra'ah* (امرأة), "woman," comes. The wife of Noah (Nuh) and the wife of Lot (Lut) did not follow their husbands' religion. The wife of Pharaoh was a believer while he was a disbeliever. There was no harmony, so the word *zawj* didn't come. (Saheeh International renders *imra'ah* in these places as "wife," as in {{66:10|the wife of Noah and the wife of Lot}}, though the Arabic literally says "the woman of Noah and the woman of Lot.")
+
+The loveliest example is Zechariah (Zakariyya, peace be upon him). When he was praying to his Lord for a child and his wife could not bear children, he said {{19:5|my wife has been barren}}, and the word there is *imra'ati*, "my woman." And when Allah answered him and gave him John (Yahya), the word changed: {{21:90|and amended for him his wife}}, and here it is *zawjahu*, "his *zawj*." The same person, but once the picture was complete, her name became *zawj*.
+
+@@ khawf-khashya
+title: Khawf (خوف) and khashyah (خشية): two kinds of fear
+hook: One ayah brings both together: “fear their Lord and are afraid of the evil of [their] account”, with yakhshawn for the first and yakhafun for the second. Why not the same word twice?
+level: istinbat
+v: 13:21 | وَ[يَخْشَوْنَ] رَبَّهُمْ وَ[يَخَافُونَ] سُوءَ الْحِسَابِ
+v: 35:28 | إِنَّمَا [يَخْشَى] اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ
+src: al-Raghib al-Isfahani in "al-Mufradat" (khashyah is fear mixed with reverence, and it mostly comes from knowledge), and Ibn al-Qayyim in "Madarij al-Salikin".
+quiz: Which word means fear that comes with reverence and with knowing the greatness of the One you fear? | *Khashyah (خشية) | Khawf (خوف) | Faza' (فزع), panic
+---
+*Khawf* (خوف) is a feeling of fear that comes to you from anything that might harm you. You fear the dark, you fear an accident, you fear an exam. You don't need to know the thing well to be afraid of it.
+
+*Khashyah* (خشية) is different. Khashyah is fear that comes with reverence, and it comes from knowing. The more you know the greatness of what is in front of you, the more you hold it in awe.
+
+That's why the ayah handed out the two words with precision: {{13:21|fear their Lord and are afraid of the evil of [their] account}}. With Allah came *yakhshawn* (يخشون), from khashyah, because whoever knows his Lord reveres Him. With the evil of the reckoning came *yakhafun* (يخافون), from khawf, because the reckoning is something you fear for the harm it can bring.
+
+And this explains the famous ayah: {{35:28|Only those fear Allah, from among His servants, who have knowledge}}. The word here is *yakhsha*, from khashyah. It didn't say *yakhafu*, because it is talking about people who know, and it was their knowledge that gave birth to the khashyah.
+
+@@ jaa-ata
+title: Ja'a (جاء) and ata (أتى): two words for “came”
+hook: “But when there comes the greatest Overwhelming Calamity” uses ja'a, and “The command of Allah is coming” uses ata. In our speech the two verbs mean the same, but the Qur'an hands them out.
+level: istinbat
+note: The root of this distinction is in al-Raghib (*ityan*, the noun of *ata*, is coming with ease); stretching it to apply across the ayahs is a modern interpretation, and it has exceptions.
+v: 79:34 | فَإِذَا [جَاءَتِ] الطَّامَّةُ الْكُبْرَى
+v: 16:1 | [أَتَى] أَمْرُ اللَّهِ فَلَا تَسْتَعْجِلُوهُ
+src: al-Raghib al-Isfahani in "al-Mufradat" (the entry ata), and Fadil al-Samarra'i in "Lamasat Bayaniyyah".
+---
+Al-Raghib al-Isfahani, one of the best known of those who explained the words of the Qur'an, says that *ityan* (إتيان), the noun from the verb *ata* (أتى), is coming with ease. So *ata* has a lightness in it.
+
+When some researchers traced both verbs through the Qur'an, they found that *ja'a* (جاء) often comes with something heavy and hard, and *ata* with something lighter and easier.
+
+Look at the terrors of the Resurrection: {{79:34|But when there comes the greatest Overwhelming Calamity}}, and {{80:33|But when there comes the Deafening Blast}}, and {{110:1|When the victory of Allah has come and the conquest}}, which came after long years of struggle (jihad) and hardship. All of them are *ja'a*.
+
+On the other side: {{16:1|The command of Allah is coming, so be not impatient for it}}. Here the talk is about something near and easy for Allah, so much so that He said it in the past tense, as if it had already happened and was over. (The Arabic *ata* literally means "came"; Saheeh International renders it "is coming.")
+
+Even in the pronunciation you feel the difference. *Ja'a* has a long vowel and a heavy catch in the throat at the end (the *hamzah*), while *ata* is light on the tongue.
+
+@@ halaf-aqsama
+title: Halafa (حلف) and aqsama (أقسم): two words for swearing
+hook: Most of the hypocrites' oaths in the Qur'an come with the verb halafa, “they swear”. The great oath got a different verb.
+level: istinbat
+note: An observation from tracing the ayahs, mentioned by Bint al-Shati', and it holds most of the time.
+v: 9:74 | [يَحْلِفُونَ] بِاللَّهِ مَا قَالُوا وَلَقَدْ قَالُوا كَلِمَةَ الْكُفْرِ
+v: 56:76 | وَإِنَّهُ [لَقَسَمٌ] لَوْ تَعْلَمُونَ عَظِيمٌ
+v: 68:10 | وَلَا تُطِعْ كُلَّ [حَلَّافٍ] مَهِينٍ
+src: 'A'ishah 'Abd al-Rahman (Bint al-Shati') in "al-I'jaz al-Bayani lil-Qur'an wa Masa'il Ibn al-Azraq".
+quiz: In the Qur'an, which verb is often tied to the hypocrites' lying oaths? | *Yahlifun (يحلفون) | Yuqsimun (يقسمون) | Yu'ahidun (يعاهدون)
+---
+We say *halafa* (حلف) and *aqsama* (أقسم), both meaning "he swore," and we don't tell them apart. But if you trace the two verbs through the Qur'an, you notice something strange.
+
+*Al-hilf*, swearing with *halafa*, comes in most of its places with a lying oath, or one that was broken. The hypocrites: {{9:74|They swear by Allah that they did not say [anything against the Prophet]}}, and they had said it. And {{9:96|They swear to you so that you might be satisfied with them}}. Even the description of the lying man comes from it: {{68:10|worthless habitual swearer}}, where "habitual swearer" is *hallaf*, from the same root. And on the expiation for an oath its owner didn't keep: {{5:89|That is the expiation for oaths when you have sworn}}.
+
+*Al-qasam*, from *aqsama*, mostly comes with the serious, weighty oath. Allah, glorified is He, swears: {{56:75|Then I swear by the setting of the stars}}, and right after it: {{56:76|And indeed, it is an oath - if you could know - [most] great}}. The word for "oath" there is *qasam*.
+
+So it's as if the Qur'an gave each word a reputation: one for oaths tossed off on the fly, and one for oaths that carry weight.
+
+@@ rih-riyah
+title: Rih (ريح) and riyah (رياح): wind and winds
+hook: The plural “winds” (riyah) bring clouds and good tidings. The singular “wind” (rih) destroyed the people of 'Aad.
+level: istinbat
+note: This follows the reading of Hafs, the one we recite. In other mass-transmitted (*mutawatir*) readings, *al-rih* comes in the singular in some places of mercy, so the rule holds most of the time.
+v: 7:57 | وَهُوَ الَّذِي يُرْسِلُ [الرِّيَاحَ] بُشْرًا بَيْنَ يَدَيْ رَحْمَتِهِ
+v: 69:6 | وَأَمَّا عَادٌ فَأُهْلِكُوا [بِرِيحٍ] صَرْصَرٍ عَاتِيَةٍ
+v: 10:22 | وَجَرَيْنَ بِهِمْ [بِرِيحٍ طَيِّبَةٍ] وَفَرِحُوا بِهَا
+src: al-Suyuti in "al-Itqan" (he reports from Ubayy ibn Ka'b: "Everything in the Qur'an that is riyah is mercy, and everything that is rih is punishment"), and al-Qurtubi in his tafsir.
+quiz: When the Qur'an described the gentle wind carrying the ship, it didn't just say rih and stop. What did it add? | *Good (tayyibah, طيبة) | Strong | Cold
+---
+When the word comes in the plural, *al-riyah* (الرياح), "the winds," there is usually good behind it: they drive the clouds, they pollinate, they bring the good news of rain. {{7:57|sends the winds as good tidings}}.
+
+And when it comes in the singular, *rih* (ريح), "wind," there is usually punishment behind it: {{69:6|a screaming, violent wind}}, {{51:41|the barren wind}}, {{46:24|a wind, within it a painful punishment}}.
+
+Here is the reason they gave for this: the winds of mercy come from different directions and with different qualities, and they work together for good, so the plural suits them. The wind of punishment comes in one blast, from one direction, and nothing stops it, so the singular suits it.
+
+So what happened in the ayah of the ship? There it came in the singular even though it was a good wind. Look at the precision: a ship only sails well with one wind from one direction. If many winds blew on it from all sides, it would be lost. So it came in the singular, but so that your mind wouldn't go to punishment, it immediately added: {{10:22|by a good wind}}.
+
+@@ nazzala-anzala
+title: Nazzala (نزّل) and anzala (أنزل): two ways of sending down
+hook: In one ayah, the Qur'an was “sent down” with nazzala, while the Torah and the Gospel were “revealed” with anzala. One doubled letter changed the meaning.
+level: khilaf
+note: This is al-Zamakhshari's view, and many followed him in it. Abu Hayyan al-Andalusi objected to it with ayahs where *nazzala* is used for something that came down all at once, such as {{25:32|Why was the Qur'an not revealed to him all at once?}}, where "revealed" is *nuzzila*, the doubled form. So the distinction is sound in the ayah of Ali 'Imran, but it is not a rule across the whole Qur'an.
+v: 3:3 | [نَزَّلَ] عَلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ وَ[أَنْزَلَ] التَّوْرَاةَ وَالْإِنْجِيلَ
+src: al-Zamakhshari in "al-Kashshaf" on the ayah of Ali 'Imran, and Abu Hayyan in "al-Bahr al-Muhit" (in his discussion of it).
+---
+At the start of Surah Ali 'Imran there is an ayah that speaks about three books: {{3:3|He has sent down upon you, [O Muhammad], the Book in truth... And He revealed the Torah and the Gospel}}. With the Qur'an it said *nazzala* (نزّل), with a doubled z (a *shaddah* on the letter zay). And with the Torah and the Gospel it said *anzala* (أنزل).
+
+Al-Zamakhshari, one of the great masters of eloquence (*balaghah*), stopped at this and said: the form *nazzala*, with the doubling, carries a sense of repetition, something that happens time after time. And the form *anzala* fits something that comes down once.
+
+And the Qur'an really didn't come down all at once. It came down over roughly twenty-three years, a few ayahs at a time, in step with events. The Torah and the Gospel, on the other hand, each came down as a whole.
+
+So a single doubled letter told you the whole history of how the Book came down.
+
+@@ ruya-hulm
+title: Ru'ya (رؤيا) and hulm (حلم): vision and dream
+hook: The king said “my vision”, and his court answered “a mixture of false dreams”. Each side chose its own word.
+level: thabit
+v: 12:43 | يَا أَيُّهَا الْمَلَأُ أَفْتُونِي فِي [رُؤْيَايَ] إِنْ كُنْتُمْ لِلرُّؤْيَا تَعْبُرُونَ
+v: 12:44 | قَالُوا أَضْغَاثُ [أَحْلَامٍ] وَمَا نَحْنُ بِتَأْوِيلِ الْأَحْلَامِ بِعَالِمِينَ
+src: The hadith of Abu Qatadah in al-Bukhari and Muslim: "The ru'ya (true dream) is from Allah, and the hulm (bad dream) is from Satan", and Ibn 'Ashur's tafsir "al-Tahrir wa al-Tanwir" on the ayah.
+quiz: What does the Qur'an call what a sleeper sees when it is true and has meaning? | *Ru'ya (رؤيا) | Hulm (حلم) | Dighth (ضغث)
+---
+In Surah Yusuf, the king of Egypt saw in his sleep seven fat cows being eaten by seven lean ones. He woke up feeling that what he had seen was no ordinary thing, so he said to his court: {{12:43|explain to me my vision}}. The word for "my vision" is *ru'yaya* (رؤياي), "my *ru'ya*."
+
+They couldn't interpret it, so they tried to play it down and said: {{12:44|a mixture of false dreams}}, in Arabic *adghathu ahlam*. A *dighth* (ضغث) is a mixed-up bundle of grass, so they meant: these are jumbled dreams with no meaning. And *ahlam* (أحلام) is the plural of *hulm* (حلم), a dream.
+
+Notice: he said *ru'ya*, and they said *ahlam*. In all its places the Qur'an uses *ru'ya* for a true dream: the vision of Joseph (Yusuf), the vision of Abraham (Ibrahim), the vision of the Prophet ﷺ. And the word *ahlam* came with confusion and jumble.
+
+This is the same distinction that came in the authentic (*sahih*) hadith: "The *ru'ya* is from Allah, and the *hulm* is from Satan."
+
+And the result? It turned out to be a true vision indeed, and it saved Egypt from a famine.
+
+@@ walidayn-abawayn
+title: Walidayn (والدين) and abawayn (أبوين): two words for parents
+hook: Kindness to parents and prayer for them use al-walidayn. Inheritance uses abawayhi. Both are “parents” in English. Why does the word change?
+level: istinbat
+note: A modern deduction built on tracing the places where each word occurs.
+v: 17:23 | وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِـ[الْوَالِدَيْنِ] إِحْسَانًا
+v: 4:11 | وَ[لِأَبَوَيْهِ] لِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ مِمَّا تَرَكَ
+src: Fadil al-Samarra'i in "Lamasat Bayaniyyah".
+---
+*Al-walidayn* (الوالدين) is the dual of *walid*, and the word comes from *wiladah*, giving birth. *Al-abawayn* (الأبوين) is the dual of *ab*, father. (Arabic has a special "dual" form for exactly two of something.)
+
+Now, who actually gives birth? The mother. So when you say *walidayn*, you call to mind the birth, the pregnancy and the hardship, and all of that is first of all the mother's share. When you say *abawayn*, you have let the father's side take the lead.
+
+Now look where each word comes. All the ayahs of kindness, good treatment and prayer come with the word *walidayn*: {{17:23|and to parents, good treatment}}, {{71:28|My Lord, forgive me and my parents}}. It's as if the word tells you: remember the one who gave birth to you and went through all that hardship. And this fits with the hadith that put the mother first three times when it came to who most deserves your good company.
+
+In inheritance it came as *abawayhi*, "his two parents": {{4:11|for one's parents, to each one of them is a sixth}}. And in inheritance the father's share is larger in some cases. And in Surah Yusuf: {{12:100|And he raised his parents upon the throne}}, where the setting is one of honor and high standing.
+
+@@ jasad-jism
+title: Jasad (جسد) and jism (جسم): two words for body
+hook: The Samiri's calf was a jasad. Saul (Talut) was given greater stature in his jism. What separates the two?
+level: istinbat
+note: An observation from tracing where the two words occur in the Qur'an, mentioned by modern researchers.
+v: 20:88 | فَأَخْرَجَ لَهُمْ عِجْلًا [جَسَدًا] لَهُ خُوَارٌ
+v: 2:247 | وَزَادَهُ بَسْطَةً فِي الْعِلْمِ وَ[الْجِسْمِ]
+v: 21:8 | وَمَا جَعَلْنَاهُمْ [جَسَدًا] لَا يَأْكُلُونَ الطَّعَامَ
+src: al-Raghib al-Isfahani in "al-Mufradat" (the entry jasad), and Fadil al-Samarra'i in "Lamasat Bayaniyyah".
+quiz: The statue that the Samiri made in the shape of a calf: with which word did the Qur'an describe it? | *Jasadan (جسدًا) | Jisman (جسمًا) | Badanan (بدنًا)
+---
+The word *jasad* (جسد) comes in the Qur'an four times. Trace them one by one:
+
+The calf that the Samiri made of gold: {{20:88|[the statue of] a calf which had a lowing sound}}. The Arabic is *'ijlan jasadan*, "a calf, a *jasad*," and the "[statue of]" in Saheeh International's brackets stands for that word. A statue, a shape with no soul. In the story of Solomon (Sulayman, peace be upon him): {{38:34|placed on his throne a body}}. And about the prophets: {{21:8|And We did not make the prophets forms not eating food}}, where "forms" is *jasad*; that is, they weren't lifeless shapes that don't eat, they were living human beings.
+
+In every one of these places, the *jasad* is a body with no life in it, or without the signs of life such as eating and drinking.
+
+*Jism* (جسم), on the other hand, comes with the living. Saul (Talut): {{2:247|has increased him abundantly in knowledge and stature}}, where "stature" is *al-jism*. And the hypocrites: {{63:4|And when you see them, their forms please you}}, where "forms" is *ajsamuhum*, the plural of *jism*. (Saheeh International happens to use "forms" both here and in the ayah about the prophets, so the difference only shows in the Arabic.)
+
+If it had said *'ijlan jisman*, you might have pictured a living calf. The word *jasadan* shut that door: this is nothing but a shape.
+
+@@ istaa-istataa
+title: Istaa'u (اسطاعوا) and istata'u (استطاعوا): one letter dropped
+hook: In one ayah about the barrier of Dhul-Qarnayn: istaa'u, then istata'u. The letter t disappears and comes back!
+level: thabit
+v: 18:97 | فَمَا [اسْطَاعُوا] أَنْ يَظْهَرُوهُ وَمَا [اسْتَطَاعُوا] لَهُ نَقْبًا
+src: Ibn Kathir in his tafsir on the ayah (he matched each one with what suits it in wording and meaning), and al-Khatib al-Iskafi in "Durrat al-Tanzil".
+quiz: Which was harder for Gog and Magog, and so got the longer verb istata'u? | *Breaking through the barrier | Climbing over the barrier | Going around it
+---
+Dhul-Qarnayn built a barrier of iron and molten copper between two mountains, to hold back Gog and Magog (Ya'juj and Ma'juj). Then the ayah tells you what happened when they tried to get out.
+
+They had two ways in front of them: climb over it from the top, or break through it in the middle.
+
+With climbing it said: {{18:97|So Gog and Magog were unable to pass over it}}. The Arabic is *fama istaa'u an yazharuhu*, and *yazharuhu* means to get up onto its back (*zahr*), its top. With breaking through it said: {{18:97|nor were they able [to effect] in it any penetration}}, in Arabic *wa ma istata'u lahu naqba*. A *naqb* is a hole bored right through.
+
+It's the same verb, but in the first the letter *t* (ت) was dropped, so it became lighter: *istaa'u* (اسطاعوا). In the second it came back, so it became heavier: *istata'u* (استطاعوا). (Saheeh International renders both simply as "able," so the difference only shows in the Arabic.)
+
+Why? Because climbing a smooth barrier is easier than boring through iron with copper poured over it. So the light verb came with the lighter task, and the heavy verb came with the heavier task. Even the number of letters keeps pace with the size of the effort.
+
+@@ fil-amal
+title: Fi'l (فعل) and 'amal (عمل): two words for doing
+hook: “How your Lord dealt with the companions of the elephant” uses fa'ala, not 'amila. One word tells you how fast it was.
+level: istinbat
+v: 105:1 | أَلَمْ تَرَ كَيْفَ [فَعَلَ] رَبُّكَ بِأَصْحَابِ الْفِيلِ
+v: 36:71 | أَوَلَمْ يَرَوْا أَنَّا خَلَقْنَا لَهُمْ مِمَّا [عَمِلَتْ] أَيْدِينَا أَنْعَامًا
+src: al-Zarkashi in "al-Burhan fi 'Ulum al-Qur'an", al-Suyuti in "al-Itqan" ('amal is for what stretches over time, and fi'l is the opposite), and al-Raghib in "al-Mufradat".
+---
+The scholars who studied the words of the Qur'an noticed that *'amal* (عمل) is used for something that takes time and keeps going, and *fi'l* (فعل) for something that happens quickly or all at once. Both mean "doing."
+
+Abraha's army came with its elephant wanting to destroy the Ka'bah, and its fate was settled in moments. So it said: {{105:1|how your Lord dealt with}}, with the verb *fa'ala*; Saheeh's "dealt with" stands for *fa'ala*, literally "did." Likewise: {{89:6|Have you not considered how your Lord dealt with 'Aad}}. A swift destruction.
+
+As for acts of obedience, the Qur'an always says {{2:25|do righteous deeds}}, *wa 'amilu al-salihat*; it doesn't say *fa'alu al-salihat*. Because what's asked of you isn't one good deed and then you're off; what's asked is that you keep at it your whole life.
+
+And the creation of livestock, which takes its time, came with {{36:71|from what Our hands have made}}, *mimma 'amilat aydina*. And the jinn who worked for Solomon (Sulayman) on long building projects: {{34:13|They made for him what he willed}}, *ya'maluna lahu ma yasha'*. In both places Saheeh's "made" stands for the verb *'amila*.
+
+@@ quud-julus
+title: Qu'ud (قعود) and julus (جلوس): two words for sitting
+hook: In Paradise it is a maq'ad: “a seat of honor”. In this world, “Space yourselves” in assemblies, majalis. Why not a majlis of honor?
+level: istinbat
+v: 54:55 | فِي [مَقْعَدِ] صِدْقٍ عِنْدَ مَلِيكٍ مُقْتَدِرٍ
+v: 58:11 | إِذَا قِيلَ لَكُمْ تَفَسَّحُوا فِي [الْمَجَالِسِ] فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ
+src: al-Zarkashi in "al-Burhan", and al-Suyuti in "al-Itqan" (qu'ud carries a sense of staying, unlike julus).
+quiz: Which word carries the sense of staying a long time, and so came in describing the place of the people of Paradise? | *Maq'ad (مقعد) | Majlis (مجلس) | Mawqif (موقف)
+---
+They said: *qu'ud* (قعود) carries the sense of staying and remaining a long time, while *julus* (جلوس) is for a short while, and then you get up. Both mean "sitting."
+
+That's why the Arabs call an older woman who has stopped expecting marriage a *qa'id* (قاعد), "one who has sat down," and call the firm foundations of a house its *qawa'id* (قواعد). They don't say *jawalis*.
+
+Now read the two ayahs. The people of Paradise: {{54:55|In a seat of honor}}. A place with no getting up and no moving on, a sitting that lasts forever. So the word *maq'ad* (مقعد) came. (Literally it is *maq'ad sidq*, "a seat of truth"; Saheeh International renders it "a seat of honor.")
+
+And the gatherings of this world, where we sit a little while and then get up: {{58:11|Space yourselves in assemblies}}, where "assemblies" is *majalis* (مجالس), from *julus*. In fact they were asked to make room for others, because it's a temporary sitting, not worth crowding over.
+
+The word *maq'ad* on its own reassures you: whoever gets there never has to get up.
+
+@@ nazar-basar
+title: Looking (nazar) without seeing (basar)
+hook: “You see them looking at you while they do not see.” How can someone look and not see?
+level: thabit
+v: 7:198 | وَتَرَاهُمْ [يَنْظُرُونَ] إِلَيْكَ وَهُمْ لَا [يُبْصِرُونَ]
+src: al-Raghib al-Isfahani in "al-Mufradat" (nazar is turning the eye to perceive a thing, and it may happen without perceiving it), and Abu Hilal al-'Askari in "al-Furuq al-Lughawiyyah".
+quiz: In the Arabic language, nazar means: | *Turning your eye toward a thing, whether you saw it or not | Seeing a thing clearly | Understanding a thing with the heart
+---
+*Nazar* (نظر) is turning your eye toward something. But turning your eye doesn't mean you saw. How many times has your eye been on the screen while your mind drifted off and you had no idea what was on it?
+
+*Ibsar* (إبصار) is when the image actually reaches you and you take it in.
+
+So there's no contradiction in the ayah at all. It describes the idols, according to one view, or the idol-worshippers, according to another: their eyes are open and turned toward you, {{7:198|looking at you}}, *yanzuruna ilayka*, yet nothing reaches them, {{7:198|while they do not see}}, *wa hum la yubsirun*.
+
+This teaches you to read the Qur'an slowly. There are three words we take to be one: *nazara* (نظر) for turning the eye, *absara* (أبصر) for perceiving, and *ra'a* (رأى), which is used both for the eye and for the heart. So when you see the Qur'an say {{88:17|Then do they not look at the camels - how they are created}}, it is asking you only for the first step: turn your eye toward them and reflect.
+
+@@ samia-istamaa
+title: Hearing, listening, and listening in silence
+hook: “Listen to it and pay attention.” Two commands, not one, and each has its own meaning.
+level: thabit
+v: 7:204 | وَإِذَا قُرِئَ الْقُرْآنُ فَـ[اسْتَمِعُوا] لَهُ وَ[أَنْصِتُوا] لَعَلَّكُمْ تُرْحَمُونَ
+src: al-Raghib al-Isfahani in "al-Mufradat", and al-Sa'di's tafsir on the ayah (istima' is lending your hearing, and insat is leaving off talking).
+---
+There are three levels:
+
+- **Sam'** (سمع, hearing): the sound reached your ear, whether you meant it to or not. Your neighbor is chatting away and you hear it whether you like it or not.
+- **Istima'** (استماع, listening): you meant to hear, and you turned your ear toward it.
+- **Insat** (إنصات, listening in silence): you fell silent and set aside everything that distracts you, so that you could hear.
+
+The ayah wasn't content with one of them: {{7:204|then listen to it and pay attention}}. It said *istami'u*, "listen," meaning set out to hear, and it added *ansitu*, "pay attention," meaning be silent and clear yourselves for it.
+
+Why both? Because you can listen while you're talking or scrolling through your phone, and you can be silent while your mind is somewhere else. The ayah wants the two together: an ear turned toward it, and a silent tongue.
+
+And in Surah Al-Ahqaf, when the jinn passed by the Prophet ﷺ as he was reciting: {{46:29|And when they attended it, they said, "Listen quietly."}} The word is *ansitu*. The first thing they did was hush each other.
+
+@@ khati-mukhti
+title: Khati' (خاطئ) and mukhti' (مخطئ): the sinner and the one who errs
+hook: Joseph's brothers said “we have been sinners” (khati'in). The believers pray “if we have forgotten or erred” (akhta'na). The root is one and the meanings are opposite.
+level: thabit
+v: 12:97 | قَالُوا يَا أَبَانَا اسْتَغْفِرْ لَنَا ذُنُوبَنَا إِنَّا كُنَّا [خَاطِئِينَ]
+v: 2:286 | رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ [أَخْطَأْنَا]
+src: al-Raghib al-Isfahani in "al-Mufradat" (the entry khata'), and Abu Hilal al-'Askari in "al-Furuq al-Lughawiyyah".
+quiz: What does the Qur'an call someone who did wrong on purpose? | *Khati' (خاطئ) | Mukhti' (مخطئ) | Nasi (ناسي), one who forgot
+---
+In Arabic there are two verbs from the same root:
+
+*Khati'a* (خَطِئ), and the one who does it is a *khati'* (خاطئ): he did wrong while meaning it and knowing it.
+
+*Akhta'a* (أَخطأ), and the one who does it is a *mukhti'* (مخطئ): he wanted to do right, and a mistake came out of him without his meaning it.
+
+Joseph's (Yusuf's) brothers threw their brother into the well after planning it and insisting on it. So when they confessed, they said: {{12:97|indeed, we have been sinners}}, *khati'in*. They didn't say *mukhti'in*, because they knew it had been on purpose. The wife of al-'Aziz was told: {{12:29|Indeed, you were of the sinful}}, *min al-khati'in*. And Pharaoh and his soldiers: {{28:8|their soldiers were deliberate sinners}}.
+
+But the believers' prayer at the end of Surah Al-Baqarah says: {{2:286|if we have forgotten or erred}}, *in nasina aw akhta'na*. Here it is the mistake that slips out without intent, and that's why it is paired with forgetting.
+
+So when you read in the Qur'an that the food of the people of the Fire is such that {{69:37|None will eat it except the sinners}}, *al-khati'un*, know that it is talking about those who did wrong on purpose, not those who slipped.
+
+@@ qasit-muqsit
+title: Qasit (قاسط) and muqsit (مقسط): the unjust and the just
+hook: Allah “loves those who act justly” (al-muqsitin), while “the unjust” (al-qasitun) are firewood for Hell. One letter turned the meaning upside down.
+level: thabit
+v: 49:9 | وَأَقْسِطُوا إِنَّ اللَّهَ يُحِبُّ [الْمُقْسِطِينَ]
+v: 72:15 | وَأَمَّا [الْقَاسِطُونَ] فَكَانُوا لِجَهَنَّمَ حَطَبًا
+src: al-Raghib al-Isfahani in "al-Mufradat" (the entry qist), and Ibn Kathir in his tafsir on the ayah of Al-Jinn.
+quiz: In Surah Al-Jinn, al-qasitun means: | *The unjust | The just | The moderate
+---
+This is one of those words you really need to watch closely.
+
+*Qasata* (قَسَط), without a *hamzah* at the start, means: he was unjust and turned away from what is right. The one who does it is a *qasit* (قاسط).
+
+*Aqsata* (أَقسَط), with a *hamzah* at the start, means: he was just. The one who does it is a *muqsit* (مُقسِط).
+
+So the hamzah at the start of the verb took the injustice away. It's like saying *shaka* (شكا), "he complained," and *ashkahu* (أشكاه), meaning "he removed his complaint."
+
+So when you read {{49:9|Indeed, Allah loves those who act justly}}, these are the people of justice, *al-muqsitin*. And when you read in Surah Al-Jinn {{72:15|But as for the unjust, they will be, for Hell, firewood}}, these are the people of injustice, *al-qasitun*.
+
+It is told that when al-Hajjaj asked Sa'id ibn Jubayr his opinion of him, Sa'id said: "*Qasit, 'adil*." Those present took it as praise, "just and fair," but al-Hajjaj understood it: he meant {{72:15|the unjust}}, *al-qasitun*, the wrongdoers, and {{6:1|Then those who disbelieve equate [others] with their Lord}}, where "equate [others]" is *ya'dilun*, from the same root as *'adil*: one who sets up equals to his Lord.
+
+@@ hawn-hun
+title: Hawn (هَون) and hun (هُون): gentleness and humiliation
+hook: The servants of the Most Merciful walk hawnan, “easily”. The punishment is the punishment of al-hun, “humiliation”. One small vowel, and two meanings that never meet.
+level: thabit
+v: 25:63 | وَعِبَادُ الرَّحْمَنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ [هَوْنًا]
+v: 6:93 | الْيَوْمَ تُجْزَوْنَ عَذَابَ [الْهُونِ] بِمَا كُنْتُمْ تَقُولُونَ عَلَى اللَّهِ غَيْرَ الْحَقِّ
+src: al-Raghib al-Isfahani in "al-Mufradat" (the entry hun), and Ibn Kathir on the ayah of Al-Furqan.
+---
+It is the same word with the same letters; the difference is in the vowel on the h:
+
+*Al-hawn* (الهَون), with an "a" vowel (a *fathah*) on the h: gentleness, softness and calm.
+
+*Al-hun* (الهُون), with a "u" vowel (a *dammah*) on the h: abasement and humiliation.
+
+The servants of the Most Merciful {{25:63|walk upon the earth easily}}, where "easily" is *hawnan*. That is, calmly and with dignity, without arrogance or showing off. It doesn't mean they walk like someone sick and weak; it means they don't pound the ground with their feet as if the world belonged to them.
+
+On the other side: {{6:93|the punishment of [extreme] humiliation}}, *'adhab al-hun*, the punishment of abasement. Likewise, about the man in the days before Islam (the *Jahiliyyah*) who was given the news of a baby girl: {{16:59|Should he keep it in humiliation}}, *'ala hun*, meaning he keeps her while feeling humiliated.
+
+One vowel separates a quality Allah praises in His servants from a punishment He warns of.
+
+@@ bashar-insan
+title: Bashar (بشر) and insan (إنسان): two words for human
+hook: When the women saw Joseph they said “This is not a man”, using the word bashar. They didn't say insan.
+level: istinbat
+note: An observation from tracing the ayahs, mentioned by Bint al-Shati', and it holds most of the time.
+v: 12:31 | وَقُلْنَ حَاشَ لِلَّهِ مَا هَذَا [بَشَرًا] إِنْ هَذَا إِلَّا مَلَكٌ كَرِيمٌ
+v: 38:71 | إِنِّي خَالِقٌ [بَشَرًا] مِنْ طِينٍ
+v: 33:72 | وَحَمَلَهَا [الْإِنْسَانُ] إِنَّهُ كَانَ ظَلُومًا جَهُولًا
+src: 'A'ishah 'Abd al-Rahman (Bint al-Shati') in "al-Qur'an wa Qadaya al-Insan", and al-Raghib in "al-Mufradat" (al-basharah is the outer skin).
+---
+*Bashar* (بشر) comes from *basharah* (بشرة), the outer surface of the skin. So the word speaks of the human being in terms of his appearance and his body, and the fact that he eats and walks about.
+
+*Insan* (إنسان) comes when the talk is about this creature in terms of his mind, his responsibility and his nature.
+
+See it applied. In the creation from clay, the talk is about the body: {{38:71|Indeed, I am going to create a human being from clay}}, where "a human being" is *bashar*. The women, when they were dazzled by the looks of Joseph (Yusuf, peace be upon him): {{12:31|This is not a man}}, *ma hadha basharan*. It's all about what the eye sees. And the disbelievers, when they objected to the messengers, said: {{23:33|This is not but a man like yourselves. He eats of that from which you eat}}.
+
+But when the talk is about responsibility, the Trust and human nature: {{33:72|but man [undertook to] bear it}}, {{21:37|Man was created of haste}}, {{103:2|Indeed, mankind is in loss}}. Here the word is *insan*.
+
+@@ shuhh-bukhl
+title: Shuhh (شح) and bukhl (بخل): two kinds of stinginess
+hook: Success is tied to being “protected from the stinginess of his soul”, with the word shuhh. It didn't say bukhl.
+level: istinbat
+v: 59:9 | وَمَنْ يُوقَ [شُحَّ] نَفْسِهِ فَأُولَئِكَ هُمُ الْمُفْلِحُونَ
+v: 3:180 | وَلَا يَحْسَبَنَّ الَّذِينَ [يَبْخَلُونَ] بِمَا آتَاهُمُ اللَّهُ مِنْ فَضْلِهِ هُوَ خَيْرًا لَهُمْ
+src: al-Raghib al-Isfahani in "al-Mufradat" (shuhh is stinginess together with greed, when it has become a habit), and Ibn al-Qayyim in "al-Wabil al-Sayyib".
+quiz: Which goes deeper, bukhl or shuhh? | *Shuhh, because it is a trait inside the soul | Bukhl, because it covers everything | There's no difference between them
+---
+*Bukhl* (بخل) is a way of acting: someone has something and doesn't give.
+
+*Shuhh* (شح) goes deeper; it's the trait behind the action. An intense greed inside the soul that makes it want everything for itself and resent it if anything goes to someone else. Bukhl grows out of shuhh the way fruit grows out of a tree.
+
+That's why the ayah attributed shuhh to the soul: {{59:9|the stinginess of his soul}}, *shuhha nafsihi*. And it didn't say "whoever is not stingy"; it said {{59:9|whoever is protected}}, *man yuqa*. In other words, it is something already present in the soul, and the successful one is the one Allah protects from it.
+
+The ayah came in praise of the Helpers (the Ansar), who shared their homes and their wealth with the Emigrants (the Muhajirun): {{59:9|give [them] preference over themselves, even though they are in privation}}. That is, they give while they themselves are in need. These people didn't just leave stinginess behind; they defeated the trait itself.
+
+@@ kasabat-iktasabat
+title: Kasabat (كسبت) and iktasabat (اكتسبت): earning good and earning evil
+hook: “It will have what it has gained, and it will bear what it has earned.” Good gets a short verb and evil a longer one. Coincidence?
+level: istinbat
+note: This is al-Zamakhshari's explanation. There is another well-known explanation: a good deed is written down with the least effort, even by intention alone, while a bad deed is written down only after its doer strives for it and actually does it, so it got the verb with the extra letters.
+v: 2:286 | لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا لَهَا مَا [كَسَبَتْ] وَعَلَيْهَا مَا [اكْتَسَبَتْ]
+src: al-Zamakhshari in "al-Kashshaf" on the ayah, and Ibn 'Ashur in "al-Tahrir wa al-Tanwir".
+---
+In the last ayah of Surah Al-Baqarah, the good a soul does comes with the verb *kasabat* (كسبت), and the evil comes with *iktasabat* (اكتسبت), with two extra letters, an alif and a ta: {{2:286|It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned}}. Saheeh International's "gained" is *kasabat*, and "earned" is *iktasabat*.
+
+And there's a well-known rule in Arabic: more letters in a word point to more in its meaning. *Iktasaba* has more effort and strain in it than *kasaba*.
+
+Al-Zamakhshari says: the soul craves evil and is drawn to it, so it works hard to get it and schemes for it. So the verb with toil and effort in it suited it.
+
+There's another lovely meaning they mention: good is counted for you with the smallest thing. You intended a good deed and didn't do it? It's written for you. So the light verb *kasabat* suited it. And evil isn't written against you unless you strive for it and actually do it, so *iktasabat* suited it.
+
+Either way, the ayah reassures you: the road to good is shorter than you think.
+
+@@ nasab-lughub
+title: Nasab (نصب) and lughub (لغوب): fatigue and weariness
+hook: The people of Paradise say “There touches us not in it any fatigue, and there touches us not in it weariness”. Isn't that repetition?
+level: istinbat
+v: 35:35 | لَا يَمَسُّنَا فِيهَا [نَصَبٌ] وَلَا يَمَسُّنَا فِيهَا [لُغُوبٌ]
+src: al-Zamakhshari in "al-Kashshaf" on the ayah (nasab is toil and hardship, and lughub is the slackness that comes after it).
+quiz: Lughub is: | *The exhaustion that comes after toil | Intense hunger | Deep sleep
+---
+At first glance you feel the two words mean the same thing: tiredness and tiredness. But the Qur'an doesn't repeat itself without a purpose.
+
+*Al-nasab* (النَّصَب) is the tiredness itself, while you're working: the strain you feel while you're carrying something and working.
+
+*Al-lughub* (اللُّغوب) is what comes after it: the slump and exhaustion that fall on you when you're done. That feeling when you get home and have no strength left to move.
+
+So the people of Paradise deny both: {{35:35|There touches us not in it any fatigue, and there touches us not in it weariness [of mind]}}. No tiredness while doing a thing, and no exhaustion after it. (Saheeh International's "fatigue" is *nasab*, and "weariness" is *lughub*.) And the order is logical, because lughub is the result of nasab.
+
+And the same word came in a tremendous place. Allah, glorified is He, says about creating the heavens and the earth: {{50:38|and there touched Us no weariness}}, *wa ma massana min lughub*. He chose the word that denies even the after-effect of tiredness, not just the tiredness.
+
+@@ bakka-makka
+title: Bakkah (بكة) and Makkah (مكة): two names for one city
+hook: The city is one, yet in the Qur'an it comes once as Makkah and once as Bakkah. Each name is in its place.
+level: istinbat
+note: The scholars of tafsir have more than one view on the meaning of Bakkah: some say it is Makkah itself, with the letters b and m taking each other's place; some say Bakkah is the site of the House (the Ka'bah) and Makkah is the rest of the city; and some say it was called Bakkah because of how people crowd there.
+v: 3:96 | إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي [بِبَكَّةَ] مُبَارَكًا وَهُدًى لِلْعَالَمِينَ
+v: 48:24 | وَهُوَ الَّذِي كَفَّ أَيْدِيَهُمْ عَنْكُمْ وَأَيْدِيَكُمْ عَنْهُمْ بِبَطْنِ [مَكَّةَ]
+src: Ibn Kathir in his tafsir on the ayah of Ali 'Imran (he lists the views), and Fadil al-Samarra'i in "Lamasat Bayaniyyah".
+---
+*Makkah* (مكة) comes in the Qur'an under this name only once, in Surah Al-Fath: {{48:24|within [the area of] Makkah}}. And *Bakkah* (بكة) comes only once, in Surah Ali 'Imran: {{3:96|the first House [of worship] established for mankind was that at Makkah}}. (Here the Arabic word is *Bakkah*; Saheeh International renders it "Makkah," so the difference doesn't show in English.)
+
+One of the views about *Bakkah* is that it comes from *al-bakk* (البك), crowding. People say *tabakka al-nas*, meaning the people crowded together and pushed against one another.
+
+Now look at the context of each ayah. The ayah in Ali 'Imran talks about the House and about Hajj, and right after it comes: {{3:97|And [due] to Allah from the people is a pilgrimage to the House}}. And Hajj is the time when people crowd around the House the most. So the name that carries the sense of crowding came: Bakkah.
+
+The ayah in Al-Fath talks about an event that happened in the area of the city, with nothing to do with circling the House (*tawaf*) or crowds. So the familiar name came: Makkah.
+
+So even with the name of a place, the Qur'an chooses the one that serves what is being said.

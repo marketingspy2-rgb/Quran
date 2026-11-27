@@ -1,0 +1,12 @@
+- [attribute] 0.tadabbur: قربه من عباده، القرب اللائق بجلاله rendered "the nearness that befits His majesty"; al-Sa'di's two kinds of nearness (by knowledge to all creation; by answering and helping to those who call on Him) translated literally.
+- [attribute] 23.tadabbur: names used in du'a rendered the All-Knowing (al-'Alim), the Merciful (al-Rahim), the All-Capable (al-Qadir), O Provider (ya Razzaq), O Accepter of repentance (ya Tawwab), O Most Kind and Subtle (ya Latif); الإلحاد في الأسماء kept as the Saheeh token "practice deviation concerning His names" plus al-Sa'di's gloss.
+- [attribute] 8.tadabbur: الوهاب rendered "the Bestower" as Saheeh 3:8.
+- [aqidah] 10.tadabbur: Abraham's du'a for his father answered in all except that, per al-Muyassar and al-Sa'di, translated as is.
+- [aqidah] 16.tadabbur: Moses' killing "before his prophethood" (al-Muyassar), translated as is.
+- [hadith] 22.tadabbur: "the Sunnah forbids making du'a against yourself, your children and your wealth, because it might coincide with an hour of answer" is a hadith paraphrase with no source named in the Arabic; rendered as a paraphrase, no quote marks.
+- [ruling] 0.tadabbur: eating what is forbidden as a barrier to du'a being answered (al-Sa'di), translated as is.
+- [arabic] 4.tadabbur and 4.word.m: ذو النون / النون = الحوت explained as "the whale" while Saheeh 21:87 says "the man of the fish"; both kept.
+- [arabic] 9.tadabbur: هنالك, the point "where is there?" kept by noting the Arabic *hunalika* literally means "there", since Saheeh renders it "At that".
+- [arabic] 29.tadabbur: the dual in دعوتكما (Moses and Aaron) explained in prose with *da'watukuma* (دعوتكما), since Saheeh's "Your supplication" can't show it.
+- [arabic] 6.tadabbur: شقيا, Saheeh "unhappy"; the prose carries the tafsir meaning "turned away disappointed".
+- [other] 26.tadabbur: Asiyah bint Muzahim given رضي الله عنها as in the Arabic.

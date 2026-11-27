@@ -1,0 +1,9 @@
+- [aqidah] 43:81 "If the Most Merciful had a son, then I would be the first of [his] worshippers" : al-Sa'di's two explanations translated as is; the Arabic's own note that this is a delicate place of belief kept in brackets.
+- [attribute] 43:84 al-Sa'di "His divinity and the love of Him are in both; as for Him, He is above His Throne, separate from His creation" : rendered literally ("above His Throne, separate from His creation"); the Arabic's note on the attributes kept.
+- [aqidah] Jesus as "a servant", his descent at the end of time as a sign of the Hour, "not as the Christians said about him" : translated faithfully.
+- [hadith] "Do not drink from vessels of gold and silver... theirs in this world and ours in the Hereafter" (al-Bukhari and Muslim via Ibn Kathir) : meaning translated.
+- [arabic] 43:57 *yasiddun* : Saheeh "laughed aloud", which already matches Ibn 'Abbas's "they laugh"; noted Saheeh's rendering once.
+- [arabic] 43:3 *ta'qilun* : Saheeh "that you might understand"; added that it means "use your reason", since the closing point is "use your mind".
+- [arabic] 43:83 *yakhudu wa yal'abu* : Saheeh "converse vainly and amuse themselves"; added "wade in and play" to keep the link to "playing" in Ad-Dukhan.
+- [arabic] *yastakhiffak* (from 43:54) : rendered "make you take things lightly", consistent with episode 2.
+- [term] *zukhruf* rendered "gold ornament" following Saheeh 43:35.

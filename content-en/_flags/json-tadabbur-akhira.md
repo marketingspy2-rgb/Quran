@@ -1,0 +1,11 @@
+- [arabic] 2.tadabbur: «الحيوان» kept as Saheeh "that is the [eternal] life"; prose explains al-hayawan (everyday Arabic "animal") here means complete, everlasting life.
+- [arabic] 6.tadabbur: مثقال ذرة: Saheeh "atom's weight" kept; prose adds al-Muyassar's "weight of a tiny ant".
+- [arabic] 16.tadabbur: «طائره»: Saheeh "his fate" kept; prose says the tafsir explains it as his deeds.
+- [arabic] 24.tadabbur: «فملاقيه»: Saheeh "and will meet it" kept; prose says the tafsir followed takes it as meeting your Lord. Reviewer may wish to check this wording.
+- [arabic] 22.tadabbur: «فلانا»: Saheeh "that one"; prose notes the Arabic "so-and-so".
+- [arabic] 20.tadabbur: حرث: Saheeh "harvest"; prose explains the tilled field and its crop.
+- [aqidah] 9.tadabbur: the one asking to return "isn't truthful in it, and would go back" (tafsir), and barzakh glossed as barrier between this world and the Hereafter, literal.
+- [aqidah] 23.tadabbur: sleep as "the lesser death", the soul kept or released, literal.
+- [aqidah] 28.tadabbur: Paradise attained "through Allah's mercy and bounty and righteous deeds" (al-Muyassar), literal.
+- [ruling] 14.amal: voluntary prayer "outside the times when voluntary prayer is prohibited" (أوقات النهي); review changed "disliked" to "prohibited" to match النهي.
+- [term] 21.tadabbur: taqwa glossed "mindfulness of Allah".

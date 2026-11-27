@@ -1,0 +1,10 @@
+- [attribute] 1.tadabbur: Allah's remembering the one who remembers Him, "praising him in the highest assembly" (الملأ الأعلى), literal.
+- [attribute] 15.tadabbur: شاكرا, Saheeh "Appreciative"; prose notes *shakir* is from the same root as gratitude.
+- [attribute] 21.tadabbur: رب العالمين explained as the One who nurtures all the worlds (al-Rabb), general and special nurturing (al-Sa'di), literal.
+- [aqidah] 22.tadabbur: Paradise inherited "by His mercy and by the faith and righteous deeds they had sent ahead" (al-Muyassar), translated as is.
+- [aqidah] 18.tadabbur: al-Sa'di's second possible meaning that "Allah is a witness to that" (100:7), translated as is.
+- [arabic] 8.tadabbur: الأفئدة "hearts", Saheeh 16:78 "intellect"; prose notes Saheeh's rendering (13.tadabbur uses the 67:23 token "hearts").
+- [arabic] 18.tadabbur: الخير = المال (100:8), noted that *khayr* literally means "good".
+- [arabic] 24.tadabbur: فلولا = هلا explained as "why not".
+- [term] 21.tadabbur: أولياء rendered "His close servants (*awliya'*)".
+- [other] review: file was already done; on review only 13.tadabbur was corrected (awkward "the gratitude of you is little" changed to "your gratitude is little"). Check reran OK.

@@ -1,0 +1,8 @@
+- [aqidah] entries.1.core.2 / senses.1: 93:7 "found you lost (dallan)" = not knowing the Book and the Law, "not going astray in belief, far be it from him"; Saheeh token "lost" kept, explanation translated faithfully.
+- [aqidah] entries.0.core.1: two kinds of guidance (showing vs tawfiq, owned by Allah alone); tawfiq rendered "enabling".
+- [attribute] entries.2.senses.0.d: 24:35 "Allah is the Light of the heavens and the earth"; the tafsir gloss "He guides their inhabitants and gives them light" translated as given.
+- [hadith] entries.0.senses.2.d: 28:56 revealed about Abu Talib; stated without a source in the Arabic, kept.
+- [arabic] entries.1.senses.2.d: 2:282 Saheeh "errs" for tadilla, which the entry reads as "forgets"; explained.
+- [arabic] entries.3.core.2: 18:33 lam tazlim = "did not fall short" (zulm as lessening); explained.
+- [other] entries.4.hook / senses.0.t: "fi sabil Allah" quoted, token placed on 2:261 (a phrase repeated in many ayahs).
+- [other] entries.6.core.1: "fi amwalihim haqq" tokened as 70:24 ("a known right"); 51:19 is used in senses.2.

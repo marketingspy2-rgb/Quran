@@ -1,0 +1,12 @@
+- [other] items.964, items.965 (66:4-5, two of the Mothers of the Believers; the supposed replacement of the Prophet's wives): rendered faithfully, kept "we won't go into the reason" and Ibn 'Ashur's note that the replacement is only a supposition that never happened.
+- [arabic] items.964, 965, 969, 975, 978, 980, 992, 1012, 1013, 1015: word-form points (singular zahir/salih, missing wa before sa'ihat, masculine qanitin, noun vs verb saffat/yaqbidna, 'ala vs ila, singular ahad with plural hajizin, "[angels]" not in the Arabic, "the Fire" for the pronoun in 74:35, la uqsimu) that Saheeh's English hides or adds to: tokens kept exact, the Arabic explained in prose.
+- [hadith] items.968.src.1 (Ibn Kathir "hadith marfu'"): rendered "a hadith traced back to the Prophet".
+- [hadith] items.993.src.0 (al-Nadr ibn al-Harith as the asker, "al-Hakim declared it sahih"): grading term kept as sahih (authentic).
+- [aqidah] items.973 (Hell "almost bursts with rage": metaphor vs real awareness created in it): both of al-Alusi's views rendered, with the closing line that Allah knows best its reality.
+- [attribute] items.988 (the Throne carried by eight, 69:17): rendered literally with Saheeh's wording; kept the line about not relying on Isra'iliyyat.
+- [aqidah] items.1001 (fa-udkhilu naran as evidence for the punishment of the grave, per al-Razi): rendered faithfully, with the second view (the Fire of the Hereafter).
+- [aqidah] items.1003 (the jinn not attributing evil to Allah, 72:10): rendered faithfully including al-Biqa'i's note that nothing happens except by His permission.
+- [ruling] items.1008 (al-Qurtubi: earning lawful money is at the level of jihad): rendered faithfully as his view.
+- [other] items.983 (al-Alusi's second view: the evil eye): rendered "the evil eye".
+- [aqidah] items.994 (50,000 years vs 1,000 years, Ibn 'Abbas's refusal to speak without knowledge): rendered faithfully.
+- [other] items.979 (unquoted list of the man's qualities, 68:10-12): tokened with Saheeh's words of 68:10-12.

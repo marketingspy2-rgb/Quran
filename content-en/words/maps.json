@@ -1,0 +1,1603 @@
+{
+ "entries": [
+  {
+   "id": "rahma",
+   "title": "Mercy",
+   "hook": "The Qur'an doesn't talk about mercy with a single word. Around it there's a whole family of words.",
+   "intro": [
+    "Mercy is the widest theme in the Qur'an. Almost every surah opens with it in the Basmalah, {{1:1|In the name of Allah, the Entirely Merciful, the Especially Merciful}}, and your Lord {{6:12|has decreed upon Himself mercy}}.",
+    "But the Qur'an isn't content with the word *rahmah*, \"mercy,\" alone. Around it are words that each light up one angle: one for covering, one for wiping out, one for tenderness, and one for love. Tap any word and see the difference."
+   ],
+   "groups": [
+    {
+     "t": "Names of Allah",
+     "d": "Names that introduce you to Allah's mercy from more than one side.",
+     "nodes": [
+      {
+       "w": "الرحمن",
+       "root": "رحم",
+       "lem": [
+        "رَحْمٰن"
+       ],
+       "d": "*Al-Rahman*, the Most Merciful: the possessor of vast mercy that embraces all of creation.",
+       "ref": "55:1"
+      },
+      {
+       "w": "الرحيم",
+       "root": "رحم",
+       "lem": [
+        "رَحِيم"
+       ],
+       "d": "*Al-Rahim*, the Merciful: the One who brings His mercy to His servants. In some places it comes specifically for the believers.",
+       "ref": "33:43"
+      },
+      {
+       "w": "الرؤوف",
+       "root": "رأف",
+       "lem": [
+        "رَءُوف"
+       ],
+       "d": "*Al-Ra'uf*, the Kind: *ra'fah* is the tenderest mercy.",
+       "ref": "2:143"
+      },
+      {
+       "w": "الغفور",
+       "root": "غفر",
+       "lem": [
+        "غَفُور"
+       ],
+       "d": "*Al-Ghafur*, the Forgiving: He covers the sin and doesn't expose you by it.",
+       "ref": "39:53"
+      },
+      {
+       "w": "العفوّ",
+       "root": "عفو",
+       "lem": [
+        "عَفُوّ"
+       ],
+       "d": "*Al-'Afuww*, the Pardoning: He wipes out the sin as if it had never been.",
+       "ref": "4:43"
+      },
+      {
+       "w": "التوّاب",
+       "root": "توب",
+       "lem": [
+        "تَوّاب"
+       ],
+       "d": "*Al-Tawwab*, the Accepting of repentance: He accepts repentance time after time, and grants the success to repent.",
+       "ref": "2:37"
+      },
+      {
+       "w": "اللطيف",
+       "root": "لطف",
+       "lem": [
+        "لَطِيف"
+       ],
+       "d": "*Al-Latif*, the Subtle: He brings good to you by hidden ways you don't even notice.",
+       "ref": "42:19"
+      },
+      {
+       "w": "الودود",
+       "root": "ودد",
+       "lem": [
+        "وَدُود"
+       ],
+       "d": "*Al-Wadud*, the Affectionate: He loves His righteous servants and they love Him.",
+       "ref": "85:14"
+      },
+      {
+       "w": "البَرّ",
+       "root": "برر",
+       "lem": [
+        "بَرّ"
+       ],
+       "d": "*Al-Barr*, the Beneficent: vast in kindness.",
+       "ref": "52:28"
+      },
+      {
+       "w": "الحليم",
+       "root": "حلم",
+       "lem": [
+        "حَلِيم"
+       ],
+       "d": "*Al-Halim*, the Forbearing: He doesn't hurry to punish; He gives time, so that perhaps the servant will return.",
+       "ref": "2:225"
+      }
+     ]
+    },
+    {
+     "t": "Its traces in your life",
+     "d": "How mercy shows itself in this world.",
+     "nodes": [
+      {
+       "w": "رحمة",
+       "root": "رحم",
+       "lem": [
+        "رَحْمَة"
+       ],
+       "d": "*Rahmah*, mercy: the Qur'an calls rain mercy, and says: look at its effects.",
+       "ref": "30:50"
+      },
+      {
+       "w": "فضل",
+       "root": "فضل",
+       "lem": [
+        "فَضْل"
+       ],
+       "d": "*Fadl*, bounty: extra giving that you don't earn by your deeds.",
+       "ref": "62:4"
+      },
+      {
+       "w": "مودّة",
+       "root": "ودد",
+       "lem": [
+        "مَوَدَّة"
+       ],
+       "d": "*Mawaddah*, affection: the love Allah places between husband and wife.",
+       "ref": "30:21"
+      },
+      {
+       "w": "حنان",
+       "root": "حنن",
+       "d": "*Hanan*, tender affection: a word that comes only once, about John (Yahya, peace be upon him).",
+       "ref": "19:13"
+      },
+      {
+       "w": "سكينة",
+       "root": "سكن",
+       "lem": [
+        "سَكِينَة"
+       ],
+       "d": "*Sakinah*, tranquillity: a calm that comes down on the heart in a time of fear.",
+       "ref": "48:4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nur",
+   "title": "Light and darknesses",
+   "hook": "Siraj, misbah, diya', shihab: every light has a name.",
+   "intro": [
+    "The Qur'an uses light and darkness to explain faith and disbelief, knowledge and ignorance to you. And every word for them is precise: the sun is a *siraj* (lamp) and *diya'* (shining light), and the moon is *nur* (light) and *munir* (luminous).",
+    "And notice, throughout the whole mushaf: *nur*, light, is singular, and *zulumat*, darknesses, is plural."
+   ],
+   "groups": [
+    {
+     "t": "Light",
+     "nodes": [
+      {
+       "w": "نور",
+       "root": "نور",
+       "lem": [
+        "نُور"
+       ],
+       "d": "*Nur*, light: the light that reveals. For the physical and the spiritual.",
+       "ref": "24:35"
+      },
+      {
+       "w": "ضياء",
+       "root": "ضوأ",
+       "lem": [
+        "ضِياء"
+       ],
+       "d": "*Diya'*, shining light: strong light from the source. The description of the sun.",
+       "ref": "10:5"
+      },
+      {
+       "w": "سراج",
+       "root": "سرج",
+       "d": "*Siraj*, lamp: the sun is a {{71:16|burning lamp}}: a source of light and heat.",
+       "ref": "71:16"
+      },
+      {
+       "w": "مصباح",
+       "root": "صبح",
+       "lem": [
+        "مِصْباح"
+       ],
+       "d": "*Misbah*, lamp: in the parable of Allah's light, {{24:35|a niche within which is a lamp}}.",
+       "ref": "24:35"
+      },
+      {
+       "w": "منير",
+       "root": "نور",
+       "lem": [
+        "مُنِير"
+       ],
+       "d": "*Munir*, luminous: what gives light to others. The description of the moon, and the description of the Prophet ﷺ.",
+       "ref": "25:61"
+      },
+      {
+       "w": "برق",
+       "root": "برق",
+       "d": "*Barq*, lightning: a flashing light. In the parable of the hypocrites: they walk in it for a moment, then stand still.",
+       "ref": "2:20"
+      },
+      {
+       "w": "شهاب",
+       "root": "شهب",
+       "d": "*Shihab*, a flame: a flare of fire that flashes in the sky.",
+       "ref": "37:10"
+      },
+      {
+       "w": "أشرقت",
+       "root": "شرق",
+       "d": "*Ashraqat*, it shone: on the Day of Resurrection {{39:69|the earth will shine with the light of its Lord}}.",
+       "ref": "39:69"
+      }
+     ]
+    },
+    {
+     "t": "Darkness",
+     "nodes": [
+      {
+       "w": "ظلمات",
+       "root": "ظلم",
+       "lem": [
+        "ظُلُمَة"
+       ],
+       "d": "*Zulumat*, darknesses: always plural. {{24:40|darknesses, some of them upon others}}.",
+       "ref": "24:40"
+      },
+      {
+       "w": "ليل",
+       "root": "ليل",
+       "lem": [
+        "لَيْل"
+       ],
+       "d": "*Layl*, night: {{92:1|By the night when it covers}}: it covers everything.",
+       "ref": "92:1"
+      },
+      {
+       "w": "غسق",
+       "root": "غسق",
+       "d": "*Ghasaq*: the first darkness of night, when it deepens.",
+       "ref": "17:78"
+      },
+      {
+       "w": "أعمى",
+       "root": "عمي",
+       "d": "*A'ma*, blind: {{13:16|Is the blind equivalent to the seeing? Or is darkness equivalent to light}}?",
+       "ref": "13:16"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qalb",
+   "title": "The heart and its states",
+   "hook": "In the Qur'an the heart falls ill, hardens, gets locked, softens, and finds rest.",
+   "intro": [
+    "The Qur'an talks about the heart the way a doctor talks about an organ: it has health and it has diseases, and it has signs.",
+    "Here are three groups: the names of the heart, the signs that it is alive, and its diseases. And its diseases come in stages: they start with an illness, reach hardness, and end with the seal and the lock."
+   ],
+   "groups": [
+    {
+     "t": "Its names",
+     "nodes": [
+      {
+       "w": "قلب",
+       "root": "قلب",
+       "lem": [
+        "قَلْب"
+       ],
+       "d": "*Qalb*, heart: the most general name. It was named for how much it turns about (*taqallub*).",
+       "ref": "26:89"
+      },
+      {
+       "w": "فؤاد",
+       "root": "فأد",
+       "d": "*Fu'ad*: the heart as it burns with feelings.",
+       "ref": "28:10"
+      },
+      {
+       "w": "ألباب",
+       "root": "لبب",
+       "d": "*Albab*: pure minds, the people of understanding.",
+       "ref": "3:190"
+      },
+      {
+       "w": "صدر",
+       "root": "صدر",
+       "lem": [
+        "صَدْر"
+       ],
+       "d": "*Sadr*, breast: the space in which the heart sits.",
+       "ref": "94:1"
+      }
+     ]
+    },
+    {
+     "t": "Signs that it is alive",
+     "nodes": [
+      {
+       "w": "يطمئن",
+       "root": "طمأن",
+       "d": "*Yatma'inn*, it is assured: it settles and rests through the remembrance of Allah.",
+       "ref": "13:28"
+      },
+      {
+       "w": "يخشع",
+       "root": "خشع",
+       "d": "*Yakhsha'*, it is humbled: it grows still and submits to the remembrance of Allah.",
+       "ref": "57:16"
+      },
+      {
+       "w": "يوجل",
+       "root": "وجل",
+       "d": "*Yawjal*, it trembles: it quakes when Allah is mentioned.",
+       "ref": "8:2"
+      },
+      {
+       "w": "يلين",
+       "root": "لين",
+       "d": "*Yalin*, it softens: the skins shiver, and then they and the hearts {{39:23|relax at the remembrance of Allah}}.",
+       "ref": "39:23"
+      },
+      {
+       "w": "ينشرح",
+       "root": "شرح",
+       "d": "*Yansharih*, it is expanded: it opens wide to Islam, so its owner is upon a light.",
+       "ref": "39:22"
+      },
+      {
+       "w": "سليم",
+       "root": "سلم",
+       "lem": [
+        "سَلِيم"
+       ],
+       "d": "*Salim*, sound: free of shirk and doubt.",
+       "ref": "26:89"
+      }
+     ]
+    },
+    {
+     "t": "Its diseases",
+     "d": "Roughly in order from the mildest to the worst, and the order is for illustration.",
+     "nodes": [
+      {
+       "w": "مرض",
+       "root": "مرض",
+       "lem": [
+        "مَرَض"
+       ],
+       "d": "*Marad*, disease: doubt and hypocrisy, and it grows if it isn't treated.",
+       "ref": "2:10"
+      },
+      {
+       "w": "زيغ",
+       "root": "زيغ",
+       "d": "*Zaygh*, deviation: swerving away from what is straight.",
+       "ref": "3:8"
+      },
+      {
+       "w": "ران",
+       "root": "رين",
+       "d": "*Rana*, it stained: a layer of sins that covers the heart like rust.",
+       "ref": "83:14"
+      },
+      {
+       "w": "قسوة",
+       "root": "قسو",
+       "d": "*Qaswah*, hardness: it becomes like stone or even harder.",
+       "ref": "2:74"
+      },
+      {
+       "w": "غُلف",
+       "root": "غلف",
+       "d": "*Ghulf*, wrapped: they said: our hearts are covered over, your words don't reach them.",
+       "ref": "2:88"
+      },
+      {
+       "w": "أقفال",
+       "root": "قفل",
+       "d": "*Aqfal*, locks: hearts with their locks on them; they don't reflect.",
+       "ref": "47:24"
+      },
+      {
+       "w": "طبع",
+       "root": "طبع",
+       "d": "*Tab'*, sealing over: it is sealed over, so no good enters it.",
+       "ref": "9:87"
+      },
+      {
+       "w": "ختم",
+       "root": "ختم",
+       "d": "*Khatm*, a seal: it is locked and sealed. The last stage.",
+       "ref": "2:7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ilm",
+   "title": "The ways of knowing",
+   "hook": "Hearing, then looking, then thinking, then reflecting, until you reach certainty.",
+   "intro": [
+    "The Qur'an doesn't ask you to believe with your eyes closed. It asks you to hear, look, reason and think. And it has a word for each step.",
+    "Here is the journey of knowledge in the Qur'an: it starts with the senses, passes through the work of the mind, and ends in degrees: supposition, knowledge and certainty."
+   ],
+   "groups": [
+    {
+     "t": "The senses",
+     "d": "The first doors of knowledge.",
+     "nodes": [
+      {
+       "w": "السمع",
+       "root": "سمع",
+       "lem": [
+        "سَمْع"
+       ],
+       "d": "*Al-sam'*, hearing: in most of the Qur'an it comes before sight.",
+       "ref": "67:23"
+      },
+      {
+       "w": "البصر",
+       "root": "بصر",
+       "lem": [
+        "بَصَر"
+       ],
+       "d": "*Al-basar*, sight: seeing with the eye, and from it comes *basirah*: seeing with the heart.",
+       "ref": "67:23"
+      },
+      {
+       "w": "النظر",
+       "root": "نظر",
+       "lem": [
+        "نَظَرَ"
+       ],
+       "d": "*Al-nazar*, looking: turning the eye toward a thing with reflection.",
+       "ref": "88:17"
+      },
+      {
+       "w": "الرؤية",
+       "root": "رأي",
+       "lem": [
+        "رَأَى"
+       ],
+       "d": "*Al-ru'yah*, seeing: it comes for the eye and for the heart: *alam tara*, \"have you not seen / considered?\"",
+       "ref": "105:1"
+      }
+     ]
+    },
+    {
+     "t": "The work of the mind",
+     "nodes": [
+      {
+       "w": "يعقلون",
+       "root": "عقل",
+       "d": "*Ya'qilun*, they reason: they connect things and hold themselves back from error.",
+       "ref": "2:164"
+      },
+      {
+       "w": "يتفكرون",
+       "root": "فكر",
+       "d": "*Yatafakkarun*, they give thought: they turn a thing over in their minds.",
+       "ref": "3:191"
+      },
+      {
+       "w": "يتدبرون",
+       "root": "دبر",
+       "lem": [
+        "يَتَدَبَّرُ"
+       ],
+       "d": "*Yatadabbarun*, they reflect: they look into where the words lead in the end.",
+       "ref": "4:82"
+      },
+      {
+       "w": "يفقهون",
+       "root": "فقه",
+       "d": "*Yafqahun*, they understand: they grasp the meaning behind the words.",
+       "ref": "6:98"
+      },
+      {
+       "w": "يتذكرون",
+       "root": "ذكر",
+       "lem": [
+        "تَذَكَّرَ"
+       ],
+       "d": "*Yatadhakkarun*, they remember: they call to mind what they know and take heed.",
+       "ref": "39:9"
+      },
+      {
+       "w": "يشعرون",
+       "root": "شعر",
+       "lem": [
+        "يَشْعُرُ"
+       ],
+       "d": "*Yash'urun*, they perceive: a fine, hidden awareness. In the Qur'an it mostly comes negated: \"they perceive [it] not.\"",
+       "ref": "2:154"
+      }
+     ]
+    },
+    {
+     "t": "The degrees",
+     "nodes": [
+      {
+       "w": "اليقين",
+       "root": "يقن",
+       "d": "*Al-yaqin*, certainty: firm knowledge that no doubt can enter.",
+       "ref": "102:5"
+      },
+      {
+       "w": "العلم",
+       "root": "علم",
+       "lem": [
+        "عِلْم"
+       ],
+       "d": "*Al-'ilm*, knowledge: grasping a thing as it really is.",
+       "ref": "20:114"
+      },
+      {
+       "w": "الحكمة",
+       "root": "حكم",
+       "lem": [
+        "حِكْمَة"
+       ],
+       "d": "*Al-hikmah*, wisdom: knowledge joined with action and hitting the mark.",
+       "ref": "2:269"
+      },
+      {
+       "w": "الظن",
+       "root": "ظنن",
+       "lem": [
+        "ظَنّ"
+       ],
+       "d": "*Al-zann*, assumption: leaning one way without being sure. {{53:28|assumption avails not against the truth at all}}.",
+       "ref": "53:28"
+      },
+      {
+       "w": "الشك",
+       "root": "شكك",
+       "d": "*Al-shakk*, doubt: the two possibilities weighing the same.",
+       "ref": "10:94"
+      },
+      {
+       "w": "الجهل",
+       "root": "جهل",
+       "d": "*Al-jahl*, ignorance: the opposite of knowledge, and it also comes in the meaning of foolishness and recklessness.",
+       "ref": "25:63"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sabr",
+   "title": "Patience and its sisters",
+   "hook": "Patience has brothers: forbearance, swallowing anger, standing firm and resolve. And it has opposites.",
+   "intro": [
+    "Patience in the Qur'an isn't one word. Around it are words that explain its kinds: patience with harm is called *hilm*, forbearance; patience with anger is called *kazm*, restraint; and patience in battle is called *thabat*, standing firm.",
+    "And opposite it are words that explain what happens when it breaks: *jaza'*, panic; *hala'*, anxiety; *ya's*, despair; and *qunut*, utter hopelessness."
+   ],
+   "groups": [
+    {
+     "t": "Standing firm",
+     "nodes": [
+      {
+       "w": "الصبر",
+       "root": "صبر",
+       "lem": [
+        "صَبْر",
+        "صَبَرَ",
+        "صابِر"
+       ],
+       "d": "*Al-sabr*, patience: holding yourself back. And Allah is with the patient.",
+       "ref": "2:153"
+      },
+      {
+       "w": "المصابرة",
+       "root": "صبر",
+       "lem": [
+        "صابِرُ"
+       ],
+       "d": "*Al-musabarah*, enduring: {{3:200|persevere and endure}}: outlast your enemy in patience.",
+       "ref": "3:200"
+      },
+      {
+       "w": "الحلم",
+       "root": "حلم",
+       "lem": [
+        "حَلِيم"
+       ],
+       "d": "*Al-hilm*, forbearance: self-control at a time of anger, while having the power to act.",
+       "ref": "11:75"
+      },
+      {
+       "w": "الكظم",
+       "root": "كظم",
+       "d": "*Al-kazm*, restraining: restraining anger, holding your anger inside and not acting on it.",
+       "ref": "3:134"
+      },
+      {
+       "w": "العفو",
+       "root": "عفو",
+       "d": "*Al-'afw*, pardon: giving up your right against the one who wronged you.",
+       "ref": "3:134"
+      },
+      {
+       "w": "الثبات",
+       "root": "ثبت",
+       "d": "*Al-thabat*, standing firm: you don't budge when facing the enemy.",
+       "ref": "8:45"
+      },
+      {
+       "w": "الربط",
+       "root": "ربط",
+       "d": "*Al-rabt*, binding: Allah {{18:14|made firm their hearts}} for the People of the Cave, meaning He strengthened them.",
+       "ref": "18:14"
+      },
+      {
+       "w": "العزم",
+       "root": "عزم",
+       "d": "*Al-'azm*, resolve: strength of will. And the greatest messengers are {{46:35|those of determination among the messengers}} (*ulu al-'azm*).",
+       "ref": "46:35"
+      }
+     ]
+    },
+    {
+     "t": "When patience breaks",
+     "nodes": [
+      {
+       "w": "الجزع",
+       "root": "جزع",
+       "d": "*Al-jaza'*, panic: the exact opposite of patience. They came together in one ayah.",
+       "ref": "14:21"
+      },
+      {
+       "w": "الهلع",
+       "root": "هلع",
+       "d": "*Al-hala'*, anxiety: man's nature: he panics at evil and withholds good.",
+       "ref": "70:19"
+      },
+      {
+       "w": "اليأس",
+       "root": "يأس",
+       "d": "*Al-ya's*, despair: hope cut off. And Jacob (peace be upon him) forbids his sons from it.",
+       "ref": "12:87"
+      },
+      {
+       "w": "القنوط",
+       "root": "قنط",
+       "d": "*Al-qunut*, hopelessness: the deepest despair.",
+       "ref": "39:53"
+      },
+      {
+       "w": "العجلة",
+       "root": "عجل",
+       "d": "*Al-'ajalah*, haste: {{21:37|Man was created of haste}}.",
+       "ref": "21:37"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hidaya",
+   "title": "Guidance and straying",
+   "hook": "A path, a light that shows you the way to it, and things that lead you astray from it.",
+   "intro": [
+    "The Qur'an pictures religion as a journey: there is a path, there is light and direction, and there are crossroads where you could get lost.",
+    "And every kind of getting lost has a name: the one who doesn't know the way is *dall*, \"astray\"; the one who knows it and leaves it is *ghawi*, \"erring\"; and the one who drifts away from it little by little is *za'igh*, \"deviating.\""
+   ],
+   "groups": [
+    {
+     "t": "The path",
+     "nodes": [
+      {
+       "w": "الصراط",
+       "root": "صرط",
+       "d": "*Al-sirat*, the path: the wide, straight road. Only one.",
+       "ref": "1:6"
+      },
+      {
+       "w": "السبيل",
+       "root": "سبل",
+       "d": "*Al-sabil*, the way: the easy road. {{16:125|Invite to the way of your Lord}}.",
+       "ref": "16:125"
+      },
+      {
+       "w": "الطريق",
+       "root": "طرق",
+       "lem": [
+        "طَرِيق"
+       ],
+       "d": "*Al-tariq*, the road: the jinn said of the Qur'an that it {{46:30|guides to the truth and to a straight path}}.",
+       "ref": "46:30"
+      },
+      {
+       "w": "الاستقامة",
+       "root": "قوم",
+       "lem": [
+        "اسْتَقامُ"
+       ],
+       "d": "*Al-istiqamah*, uprightness: walking straight without veering.",
+       "ref": "41:30"
+      }
+     ]
+    },
+    {
+     "t": "What guides you",
+     "nodes": [
+      {
+       "w": "الهدى",
+       "root": "هدي",
+       "lem": [
+        "هُدًى"
+       ],
+       "d": "*Al-huda*, guidance: showing the way gently.",
+       "ref": "2:2"
+      },
+      {
+       "w": "الرشد",
+       "root": "رشد",
+       "d": "*Al-rushd*, right course: hitting on what is right. The opposite of *ghayy*.",
+       "ref": "2:256"
+      },
+      {
+       "w": "النور",
+       "root": "نور",
+       "lem": [
+        "نُور"
+       ],
+       "d": "*Al-nur*, light: {{5:15|There has come to you from Allah a light and a clear Book}}.",
+       "ref": "5:15"
+      },
+      {
+       "w": "البيّنة",
+       "root": "بين",
+       "lem": [
+        "بَيِّنَة"
+       ],
+       "d": "*Al-bayyinah*, clear evidence: the clear proof.",
+       "ref": "98:1"
+      },
+      {
+       "w": "البصيرة",
+       "root": "بصر",
+       "lem": [
+        "بَصِيرَة"
+       ],
+       "d": "*Al-basirah*, insight: seeing with the heart. The call to Allah is made {{12:108|with insight}}.",
+       "ref": "12:108"
+      }
+     ]
+    },
+    {
+     "t": "What leads you astray",
+     "nodes": [
+      {
+       "w": "الضلال",
+       "root": "ضلل",
+       "d": "*Al-dalal*, straying: losing the way.",
+       "ref": "1:7"
+      },
+      {
+       "w": "الغي",
+       "root": "غوي",
+       "lem": [
+        "غَيّ"
+       ],
+       "d": "*Al-ghayy*, error: leaving the way while knowing it.",
+       "ref": "2:256"
+      },
+      {
+       "w": "الزيغ",
+       "root": "زيغ",
+       "d": "*Al-zaygh*, deviation: swerving from what is straight. {{61:5|And when they deviated, Allah caused their hearts to deviate}}.",
+       "ref": "61:5"
+      },
+      {
+       "w": "العمى",
+       "root": "عمي",
+       "d": "*Al-'ama*, blindness: Thamud {{41:17|preferred blindness over guidance}}.",
+       "ref": "41:17"
+      },
+      {
+       "w": "التيه",
+       "root": "تيه",
+       "d": "*Al-tih*, wandering: the Children of Israel, {{5:26|for forty years [in which] they will wander throughout the land}}.",
+       "ref": "5:26"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khawf-raja",
+   "title": "Between fear and hope",
+   "hook": "The believer flies on two wings: fear and hope. And the Qur'an warns against both extremes: feeling safe, and despair.",
+   "intro": [
+    "The Qur'an trains you in balance. It doesn't want you to fear until you despair, or to hope until you feel safe and grow careless.",
+    "That's why the words for fear are many and come in degrees, and so do the words for hope. And at the two ends are two blameworthy words: feeling safe from the plan of Allah, and despairing of His mercy."
+   ],
+   "groups": [
+    {
+     "t": "Fear and its degrees",
+     "nodes": [
+      {
+       "w": "الخوف",
+       "root": "خوف",
+       "d": "*Al-khawf*, fear: expecting something bad.",
+       "ref": "32:16"
+      },
+      {
+       "w": "الخشية",
+       "root": "خشي",
+       "d": "*Al-khashyah*, awe: fear with reverence and knowledge.",
+       "ref": "35:28"
+      },
+      {
+       "w": "الرهبة",
+       "root": "رهب",
+       "d": "*Al-rahbah*, dread: a lasting fear. The prophets supplicate {{21:90|in hope and fear}} (*raghaban wa rahaba*).",
+       "ref": "21:90"
+      },
+      {
+       "w": "الوجل",
+       "root": "وجل",
+       "d": "*Al-wajal*, trembling: they give and give charity {{23:60|while their hearts are fearful}} that it won't be accepted from them.",
+       "ref": "23:60"
+      },
+      {
+       "w": "الإشفاق",
+       "root": "شفق",
+       "d": "*Al-ishfaq*, apprehension: fear mixed with tenderness and care.",
+       "ref": "21:28"
+      },
+      {
+       "w": "التقوى",
+       "root": "وقي",
+       "d": "*Al-taqwa*, mindfulness of Allah: fear that has turned into action: you've put a barrier between yourself and the punishment.",
+       "ref": "3:102"
+      }
+     ]
+    },
+    {
+     "t": "Hope and its degrees",
+     "nodes": [
+      {
+       "w": "الرجاء",
+       "root": "رجو",
+       "d": "*Al-raja'*, hope: {{39:9|fearing the Hereafter and hoping for the mercy of his Lord}}. Both together.",
+       "ref": "39:9"
+      },
+      {
+       "w": "الطمع",
+       "root": "طمع",
+       "d": "*Al-tama'*, aspiration: Abraham (peace be upon him): {{26:82|And who I aspire that He will forgive me my sin}}.",
+       "ref": "26:82"
+      },
+      {
+       "w": "الرغبة",
+       "root": "رغب",
+       "d": "*Al-raghbah*, longing: the soul reaching eagerly toward something.",
+       "ref": "21:90"
+      },
+      {
+       "w": "البشرى",
+       "root": "بشر",
+       "lem": [
+        "بُشْرَى"
+       ],
+       "d": "*Al-bushra*, good tidings: news that brings joy. For the allies of Allah are {{10:64|good tidings in the worldly life and in the Hereafter}}.",
+       "ref": "10:64"
+      }
+     ]
+    },
+    {
+     "t": "The two blameworthy extremes",
+     "nodes": [
+      {
+       "w": "الأمن",
+       "root": "أمن",
+       "lem": [
+        "أَمِنَ"
+       ],
+       "d": "*Al-amn*, feeling secure: feeling secure from the plan of Allah, growing too comfortable and forgetting that Allah will hold you to account.",
+       "ref": "7:99"
+      },
+      {
+       "w": "اليأس",
+       "root": "يأس",
+       "d": "*Al-ya's*, despair: {{12:87|no one despairs of relief from Allah except the disbelieving people}}.",
+       "ref": "12:87"
+      },
+      {
+       "w": "القنوط",
+       "root": "قنط",
+       "d": "*Al-qunut*, hopelessness: {{15:56|And who despairs of the mercy of his Lord except for those astray}}?",
+       "ref": "15:56"
+      },
+      {
+       "w": "الأمل",
+       "root": "أمل",
+       "d": "*Al-amal*, hope (in the sense of long-held wishes): long hopes that keep you from doing good deeds.",
+       "ref": "15:3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qiyama",
+   "title": "The names of the Day of Resurrection",
+   "hook": "One Day, and in the Qur'an it has many names. Each name describes a scene.",
+   "intro": [
+    "When the Arabs held something in awe, they gave it many names. And the Day of Resurrection has many names and descriptions in the Qur'an.",
+    "Each name gives you an angle: one name tells you that it will certainly happen, one describes its sound, and one describes what happens to people on it."
+   ],
+   "groups": [
+    {
+     "t": "It is certainly coming",
+     "nodes": [
+      {
+       "w": "القيامة",
+       "root": "قوم",
+       "lem": [
+        "قِيامَة"
+       ],
+       "d": "*Al-qiyamah*, the Resurrection: {{83:6|The Day when mankind will stand before the Lord of the worlds}}.",
+       "ref": "75:1"
+      },
+      {
+       "w": "الساعة",
+       "root": "سوع",
+       "lem": [
+        "ساعَة"
+       ],
+       "d": "*Al-sa'ah*, the Hour: it comes suddenly, in a moment.",
+       "ref": "54:1"
+      },
+      {
+       "w": "الواقعة",
+       "root": "وقع",
+       "lem": [
+        "واقِعَة"
+       ],
+       "d": "*Al-waqi'ah*, the Occurrence: the one that will occur, no doubt about it.",
+       "ref": "56:1"
+      },
+      {
+       "w": "الحاقّة",
+       "root": "حقق",
+       "lem": [
+        "حاقَّة"
+       ],
+       "d": "*Al-haqqah*, the Inevitable Reality: the one in which everything comes true and is established.",
+       "ref": "69:1"
+      },
+      {
+       "w": "الآزفة",
+       "root": "أزف",
+       "lem": [
+        "آزِفَة"
+       ],
+       "d": "*Al-azifah*, the Approaching Day: the near one.",
+       "ref": "40:18"
+      }
+     ]
+    },
+    {
+     "t": "Its terror",
+     "nodes": [
+      {
+       "w": "القارعة",
+       "root": "قرع",
+       "d": "*Al-qari'ah*, the Striking Calamity: it strikes the hearts with its terror.",
+       "ref": "101:1"
+      },
+      {
+       "w": "الصاخّة",
+       "root": "صخخ",
+       "d": "*Al-sakhkhah*, the Deafening Blast: a cry that deafens the ears.",
+       "ref": "80:33"
+      },
+      {
+       "w": "الطامّة",
+       "root": "طمم",
+       "d": "*Al-tammah*, the Overwhelming Calamity: it overflows and covers over everything.",
+       "ref": "79:34"
+      },
+      {
+       "w": "الزلزلة",
+       "root": "زلزل",
+       "lem": [
+        "زَلْزَلَة"
+       ],
+       "d": "*Al-zalzalah*, the convulsion: {{22:1|the convulsion of the [final] Hour is a terrible thing}}.",
+       "ref": "22:1"
+      }
+     ]
+    },
+    {
+     "t": "What happens on it",
+     "d": "Every word here comes attached to \"Day\": the Day of Recompense, the Day of Judgement, the Day of Reckoning.",
+     "nodes": [
+      {
+       "w": "الدين",
+       "root": "دين",
+       "lem": [
+        "دِين"
+       ],
+       "d": "*Al-din*, recompense: *yawm al-din* is the Day of Recompense. The word also comes in the meaning of religion.",
+       "ref": "1:4"
+      },
+      {
+       "w": "الفصل",
+       "root": "فصل",
+       "lem": [
+        "فَصْل"
+       ],
+       "d": "*Al-fasl*, judgement: *yawm al-fasl*, \"the Day of Judgement\": the Day people are judged between.",
+       "ref": "77:13"
+      },
+      {
+       "w": "الحساب",
+       "root": "حسب",
+       "lem": [
+        "حِساب"
+       ],
+       "d": "*Al-hisab*, reckoning: *yawm al-hisab*, \"the Day of Reckoning\": the Day everyone is called to account.",
+       "ref": "38:26"
+      },
+      {
+       "w": "الجمع",
+       "root": "جمع",
+       "lem": [
+        "جَمْع"
+       ],
+       "d": "*Al-jam'*, assembly: *yawm al-jam'*, \"the Day of Assembly\": the Day the first and the last are gathered.",
+       "ref": "64:9"
+      },
+      {
+       "w": "التغابن",
+       "root": "غبن",
+       "d": "*Al-taghabun*, deprivation: *yawm al-taghabun*, \"the Day of Deprivation\": the Day it becomes clear who was cheated: whoever sold the Hereafter for this world.",
+       "ref": "64:9"
+      },
+      {
+       "w": "الحسرة",
+       "root": "حسر",
+       "d": "*Al-hasrah*, regret: *yawm al-hasrah*, \"the Day of Regret\": the Day the one who fell short is filled with regret.",
+       "ref": "19:39"
+      },
+      {
+       "w": "التناد",
+       "root": "ندي",
+       "lem": [
+        "تَناد"
+       ],
+       "d": "*Al-tanad*, calling: *yawm al-tanad*, \"the Day of Calling\": the Day people call out to one another.",
+       "ref": "40:32"
+      },
+      {
+       "w": "الخلود",
+       "root": "خلد",
+       "lem": [
+        "خُلُود"
+       ],
+       "d": "*Al-khulud*, eternity: *yawm al-khulud*, \"the Day of Eternity\": the Day the stay that never ends begins.",
+       "ref": "50:34"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quran-names",
+   "title": "How the Qur'an describes itself",
+   "hook": "Qur'an, Book, Criterion, Reminder, Light, Healing and Spirit.",
+   "intro": [
+    "The best one to introduce you to the Qur'an is the Qur'an itself. It gave itself names and described itself with qualities, and each one tells you what to expect from it.",
+    "If it is a \"healing,\" then there is something in you that needs treatment. If it is a \"light,\" then there is a darkness it will lift. And if it is a \"spirit,\" then life without it is incomplete."
+   ],
+   "groups": [
+    {
+     "t": "Its names",
+     "nodes": [
+      {
+       "w": "القرآن",
+       "root": "قرأ",
+       "lem": [
+        "قُرْءان"
+       ],
+       "d": "*Al-Qur'an*: what is recited.",
+       "ref": "2:185"
+      },
+      {
+       "w": "الكتاب",
+       "root": "كتب",
+       "lem": [
+        "كِتاب"
+       ],
+       "d": "*Al-Kitab*, the Book: what is written and gathered together.",
+       "ref": "2:2"
+      },
+      {
+       "w": "الفرقان",
+       "root": "فرق",
+       "lem": [
+        "فُرْقان"
+       ],
+       "d": "*Al-Furqan*, the Criterion: what separates truth from falsehood.",
+       "ref": "25:1"
+      },
+      {
+       "w": "الذكر",
+       "root": "ذكر",
+       "lem": [
+        "ذِكْر"
+       ],
+       "d": "*Al-Dhikr*, the Reminder: what reminds you of what you forgot.",
+       "ref": "15:9"
+      },
+      {
+       "w": "التنزيل",
+       "root": "نزل",
+       "lem": [
+        "تَنزِيل"
+       ],
+       "d": "*Al-Tanzil*, the Revelation: what was sent down from the Lord of the worlds.",
+       "ref": "26:192"
+      }
+     ]
+    },
+    {
+     "t": "What it does in you",
+     "nodes": [
+      {
+       "w": "هدى",
+       "root": "هدي",
+       "d": "*Huda*, guidance: {{17:9|this Qur'an guides to that which is most suitable}}.",
+       "ref": "17:9"
+      },
+      {
+       "w": "نور",
+       "root": "نور",
+       "lem": [
+        "نُور"
+       ],
+       "d": "*Nur*, light: {{4:174|a clear light}}.",
+       "ref": "4:174"
+      },
+      {
+       "w": "شفاء",
+       "root": "شفي",
+       "d": "*Shifa'*, healing: {{17:82|healing and mercy for the believers}}.",
+       "ref": "17:82"
+      },
+      {
+       "w": "رحمة",
+       "root": "رحم",
+       "lem": [
+        "رَحْمَة"
+       ],
+       "d": "*Rahmah*, mercy: it came with healing in the same ayah.",
+       "ref": "17:82"
+      },
+      {
+       "w": "موعظة",
+       "root": "وعظ",
+       "d": "*Maw'izah*, instruction: {{10:57|instruction from your Lord and healing for what is in the breasts}}.",
+       "ref": "10:57"
+      },
+      {
+       "w": "بصائر",
+       "root": "بصر",
+       "lem": [
+        "بَصِيرَة"
+       ],
+       "d": "*Basa'ir*, enlightenment: it opens the eye of the heart.",
+       "ref": "45:20"
+      },
+      {
+       "w": "روح",
+       "root": "روح",
+       "lem": [
+        "رُوح"
+       ],
+       "d": "*Ruh*, spirit: hearts come alive by it as bodies come alive by the soul. (Saheeh International renders it here as \"an inspiration.\")",
+       "ref": "42:52"
+      },
+      {
+       "w": "بشرى",
+       "root": "بشر",
+       "lem": [
+        "بُشْرَى"
+       ],
+       "d": "*Bushra*, good tidings: {{16:89|guidance and mercy and good tidings for the Muslims}}.",
+       "ref": "16:89"
+      }
+     ]
+    },
+    {
+     "t": "Its qualities",
+     "nodes": [
+      {
+       "w": "مبارك",
+       "root": "برك",
+       "lem": [
+        "مُبارَك"
+       ],
+       "d": "*Mubarak*, blessed: its good is abundant and never ends.",
+       "ref": "6:92"
+      },
+      {
+       "w": "حكيم",
+       "root": "حكم",
+       "lem": [
+        "حَكِيم"
+       ],
+       "d": "*Hakim*, wise: precisely made, everything in it in its place.",
+       "ref": "36:2"
+      },
+      {
+       "w": "مبين",
+       "root": "بين",
+       "lem": [
+        "مُبِين"
+       ],
+       "d": "*Mubin*, clear: plain itself, and making things plain.",
+       "ref": "12:1"
+      },
+      {
+       "w": "كريم",
+       "root": "كرم",
+       "d": "*Karim*, noble: {{56:77|Indeed, it is a noble Qur'an}}.",
+       "ref": "56:77"
+      },
+      {
+       "w": "مجيد",
+       "root": "مجد",
+       "d": "*Majid*, honored: {{85:21|But this is an honored Qur'an}}.",
+       "ref": "85:21"
+      },
+      {
+       "w": "الحديث",
+       "root": "حدث",
+       "lem": [
+        "حَدِيث"
+       ],
+       "d": "*Al-hadith*, the statement: \"the best statement\": {{39:23|Allah has sent down the best statement}}.",
+       "ref": "39:23"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maa",
+   "title": "Water",
+   "hook": "Ghayth, wabil, tall, sayyib, wadq: in the Qur'an rain has names according to its strength and its effect.",
+   "intro": [
+    "{{21:30|and made from water every living thing}}. In the Qur'an water is a sign, a blessing and a parable, and sometimes a punishment.",
+    "The Arab lived in a land where rain meant life, so he had a name for every kind: a light rain is *tall*, a heavy one *wabil*, and the one that rescues after despair *ghayth*."
+   ],
+   "groups": [
+    {
+     "t": "From the sky",
+     "nodes": [
+      {
+       "w": "ماء",
+       "root": "موه",
+       "d": "*Ma'*, water: the most general name. Every living thing comes from it.",
+       "ref": "21:30"
+      },
+      {
+       "w": "غيث",
+       "root": "غيث",
+       "lem": [
+        "غَيْث"
+       ],
+       "d": "*Ghayth*, rescuing rain: rain that rescues after despair.",
+       "ref": "42:28"
+      },
+      {
+       "w": "مطر",
+       "root": "مطر",
+       "d": "*Matar*, rain: in the Qur'an mostly in punishment.",
+       "ref": "26:173"
+      },
+      {
+       "w": "وابل",
+       "root": "وبل",
+       "lem": [
+        "وابِل"
+       ],
+       "d": "*Wabil*, downpour: heavy, strong rain.",
+       "ref": "2:265"
+      },
+      {
+       "w": "طلّ",
+       "root": "طلل",
+       "d": "*Tall*, drizzle: light rain like dew. It comes only once.",
+       "ref": "2:265"
+      },
+      {
+       "w": "صيّب",
+       "root": "صوب",
+       "lem": [
+        "صَيِّب"
+       ],
+       "d": "*Sayyib*, rainstorm: rain pouring down hard, with darkness, thunder and lightning.",
+       "ref": "2:19"
+      },
+      {
+       "w": "وَدْق",
+       "root": "ودق",
+       "d": "*Wadq*: the rain as it comes out from among the clouds.",
+       "ref": "24:43"
+      },
+      {
+       "w": "بَرَد",
+       "root": "برد",
+       "lem": [
+        "بَرَد"
+       ],
+       "d": "*Barad*, hail: grains of ice coming down from the clouds.",
+       "ref": "24:43"
+      },
+      {
+       "w": "سحاب",
+       "root": "سحب",
+       "lem": [
+        "سَحاب"
+       ],
+       "d": "*Sahab*, clouds: driven along, brought together, and made into a mass.",
+       "ref": "24:43"
+      },
+      {
+       "w": "مُزن",
+       "root": "مزن",
+       "d": "*Muzn*: clouds laden with water. It comes only once.",
+       "ref": "56:69"
+      }
+     ]
+    },
+    {
+     "t": "On the earth",
+     "nodes": [
+      {
+       "w": "نهر",
+       "root": "نهر",
+       "lem": [
+        "نَهَر"
+       ],
+       "d": "*Nahr*, river: comes most often in the description of Paradise.",
+       "ref": "47:15"
+      },
+      {
+       "w": "بحر",
+       "root": "بحر",
+       "lem": [
+        "بَحْر"
+       ],
+       "d": "*Bahr*, sea: a great, wide body of water, salty or fresh.",
+       "ref": "55:19"
+      },
+      {
+       "w": "يمّ",
+       "root": "يمم",
+       "lem": [
+        "يَمّ"
+       ],
+       "d": "*Yamm*: the sea or a great river. Mostly in the story of Moses (peace be upon him).",
+       "ref": "28:7"
+      },
+      {
+       "w": "عين",
+       "root": "عين",
+       "lem": [
+        "عَيْن"
+       ],
+       "d": "*'Ayn*, spring: a source of water.",
+       "ref": "55:50"
+      },
+      {
+       "w": "ينبوع",
+       "root": "نبع",
+       "d": "*Yanbu'*, spring: a spring that gushes from the ground.",
+       "ref": "17:90"
+      },
+      {
+       "w": "مَعين",
+       "root": "عين",
+       "lem": [
+        "مَعِين"
+       ],
+       "d": "*Ma'in*, flowing water: running water on the surface, that the eye (*'ayn*) can see.",
+       "ref": "67:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zaman",
+   "title": "Time",
+   "hook": "Allah swore by the dawn, the morning brightness, the afternoon and the night. In the Qur'an, time has value.",
+   "intro": [
+    "The Qur'an swore by the times of the day one by one, and a number of surahs are named after a time: Al-Fajr (The Dawn), Ad-Duha (The Morning Brightness), Al-'Asr (Time), Al-Layl (The Night).",
+    "Here are the words for time in the Qur'an: the units of measure, the times of the day, and the words for the end and for eternity."
+   ],
+   "groups": [
+    {
+     "t": "Units of time",
+     "nodes": [
+      {
+       "w": "يوم",
+       "root": "يوم",
+       "d": "*Yawm*, day: one of the most frequent nouns in the Qur'an.",
+       "ref": "1:4"
+      },
+      {
+       "w": "ليلة",
+       "root": "ليل",
+       "lem": [
+        "لَيْلَة"
+       ],
+       "d": "*Laylah*, night: the greatest of them is the Night of Decree (*Laylat al-Qadr*).",
+       "ref": "97:1"
+      },
+      {
+       "w": "شهر",
+       "root": "شهر",
+       "d": "*Shahr*, month: Ramadan is the only month mentioned by name.",
+       "ref": "2:185"
+      },
+      {
+       "w": "سنة",
+       "root": "سنو",
+       "lem": [
+        "سَنَة"
+       ],
+       "d": "*Sanah*, year: mostly used with hardship.",
+       "ref": "29:14"
+      },
+      {
+       "w": "عام",
+       "root": "عوم",
+       "d": "*'Am*, year: mostly used with ease.",
+       "ref": "12:49"
+      },
+      {
+       "w": "ساعة",
+       "root": "سوع",
+       "lem": [
+        "ساعَة"
+       ],
+       "d": "*Sa'ah*, hour: a short stretch of time, and a name for the Resurrection.",
+       "ref": "10:45"
+      },
+      {
+       "w": "حين",
+       "root": "حين",
+       "d": "*Hin*, a time: an unspecified time, short or long.",
+       "ref": "76:1"
+      },
+      {
+       "w": "دهر",
+       "root": "دهر",
+       "d": "*Dahr*, a long age: long, stretched-out time. It comes twice.",
+       "ref": "76:1"
+      }
+     ]
+    },
+    {
+     "t": "Times of the day",
+     "nodes": [
+      {
+       "w": "الفجر",
+       "root": "فجر",
+       "lem": [
+        "فَجْر"
+       ],
+       "d": "*Al-fajr*, dawn: the light splitting out of the darkness.",
+       "ref": "89:1"
+      },
+      {
+       "w": "الصبح",
+       "root": "صبح",
+       "lem": [
+        "صُبْح"
+       ],
+       "d": "*Al-subh*, morning: {{81:18|And by the dawn when it breathes}}.",
+       "ref": "81:18"
+      },
+      {
+       "w": "الضحى",
+       "root": "ضحو",
+       "d": "*Al-duha*, morning brightness: when the day has risen high.",
+       "ref": "93:1"
+      },
+      {
+       "w": "العصر",
+       "root": "عصر",
+       "lem": [
+        "عَصْر"
+       ],
+       "d": "*Al-'asr*, afternoon: the end of the day, or all of time.",
+       "ref": "103:1"
+      },
+      {
+       "w": "الأصيل",
+       "root": "أصل",
+       "lem": [
+        "أَصِيل"
+       ],
+       "d": "*Al-asil*, late afternoon: the time before sunset.",
+       "ref": "33:42"
+      },
+      {
+       "w": "بكرة",
+       "root": "بكر",
+       "lem": [
+        "بُكْرَة"
+       ],
+       "d": "*Bukrah*, morning: the start of the day.",
+       "ref": "33:42"
+      },
+      {
+       "w": "العشيّ",
+       "root": "عشو",
+       "lem": [
+        "عَشِيّ"
+       ],
+       "d": "*Al-'ashiyy*, afternoon: the end of the day.",
+       "ref": "19:11"
+      },
+      {
+       "w": "السَّحَر",
+       "root": "سحر",
+       "lem": [
+        "سَحَر"
+       ],
+       "d": "*Al-sahar*, the hours before dawn: the last part of the night before dawn. The time for asking forgiveness.",
+       "ref": "51:18"
+      }
+     ]
+    },
+    {
+     "t": "The end and eternity",
+     "nodes": [
+      {
+       "w": "أجل",
+       "root": "أجل",
+       "lem": [
+        "أَجَل"
+       ],
+       "d": "*Ajal*, term: the appointed time that is neither brought forward nor put back.",
+       "ref": "7:34"
+      },
+      {
+       "w": "أمد",
+       "root": "أمد",
+       "d": "*Amad*, period: a span that has an end. {{57:16|and a long period passed over them, so their hearts hardened}}.",
+       "ref": "57:16"
+      },
+      {
+       "w": "ميقات",
+       "root": "وقت",
+       "lem": [
+        "مِيقات"
+       ],
+       "d": "*Miqat*, appointed time: a time set for something.",
+       "ref": "78:17"
+      },
+      {
+       "w": "أبدًا",
+       "root": "أبد",
+       "d": "*Abadan*, forever: time without end. It comes with eternal abiding.",
+       "ref": "98:8"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

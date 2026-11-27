@@ -1,0 +1,11 @@
+- [attribute] 52:48 "for indeed, you are in Our eyes" (Saheeh, literal) and the Arabic's «نثبت لله عينين تليق بجلاله، بلا تشبيه، ومن معنى الآية الحفظ والرعاية»: rendered "we affirm for Allah two eyes that befit His majesty, without likening them to anything, and part of the meaning of the ayah is protection and care"; Ibn 'Uthaymeen, Ibn Kathir and al-Sa'di quotes translated literally ("We see you with Our eyes", "within Our sight").
+- [aqidah] al-Sa'di's three-option argument on 52:35 ("utterly impossible" / "cannot be imagined that anyone brings himself into existence"): translated directly.
+- [aqidah] 52:47 al-Sa'di "the punishment of this world, by killing, captivity and being driven out of their homes, and the punishment of the barzakh and the grave": translated directly, *barzakh* glossed.
+- [hadith] expiation of the gathering (al-Tirmidhi "*hasan sahih*", glossed "good and authentic"): translated by meaning. Jubayr ibn Mut'im "My heart almost flew out of me": the Arabic gives no source; kept as is.
+- [arabic] *am* "or" repeated 15 times: Saheeh's "Or" carries it; added "which in Arabic opens a question". The count note "(The count is from the text of the ayahs.)" kept.
+- [arabic] 52:32 *ahlam*: Saheeh "minds"; added that the everyday meaning is "dreams" since the Arabic explains the word.
+- [arabic] 52:43 *subhan Allah*: Saheeh "Exalted is Allah"; the Arabic's point "the answer is tasbih" needed "The Arabic here is *subhan Allah*, 'glory be to Allah.'"
+- [arabic] 54:14 vs 52:48 *bi-a'yunina*: Saheeh "under Our observation" vs "in Our eyes"; added "the Arabic is the same word". 52:23 *laghw* "ill speech" linked to the hadith's idle talk with one line.
+- [arabic] 52:44 "magic (*sihr*) ... clouds (*sahab*)": transliterated so the sound echo shows; the Arabic itself does not make a sound point, it only contrasts the two.
+- [source] Sources line 1 lists «ليس عندهم علم تام...», which does not appear in the body (the body quotes «يقين يوجب لهم الانتفاع...»); translated as is, needs checking.
+- [other] Un-marked quotes made tokens: 52:26, 52:29 (phrase «بنعمة ربك»), 55:8, 53:17, 53:21, 53:35, 54:2, 54:14, 52:23, 53:1, 52:1, 52:9-10, 52:7, 51:60, 51:21. Consistent with At-Tur 1 by others: only standard terms used (At-Tur, Adh-Dhariyat, Lote Tree of the Utmost Boundary).

@@ -1,0 +1,8 @@
+- [arabic] 22:15 Saheeh "extend a rope to the ceiling, then cut off [his breath]" follows a different interpretation from al-Sa'di's (a rope to the sky, to cut off the help from above). Token kept exactly; a bracketed sentence added: *al-sama'* literally "the sky", Saheeh renders "the ceiling", following another view. The Arabic's editorial note on other views kept. Reviewer may want to look at this.
+- [arabic] 22:4 *yahdihi* "guides him" vs Saheeh "will lead him": the "guidance turned upside down" point explained with the "Saheeh renders it as" pattern.
+- [arabic] 22:1 *ya ayyuha al-nas*: Saheeh "O mankind", noted literally "O people"; contrasted with "O you who have believed" (token 22:77, a generic phrase).
+- [arabic] 22:9 *thaniya 'itfihi* (Saheeh "Twisting his neck"): literal "bending his side" added.
+- [aqidah] 22:17-18: the Arabic's statement that the truth is one and not every group is on it, with Ibn Kathir and al-Sa'di; and all creation prostrating: translated as is.
+- [hadith] Abu Dharr's oath on 22:19 (in the two Sahihs, via Ibn Kathir) and Ibn 'Abbas's report on 22:11: translated faithfully; names of the duelists kept with the Arabic's editorial note.
+- [other] Makkan/Madinan difference: al-Shawkani quoted; he is not in the Sources list (as in the Arabic).
+- [other] Embryo stages ('alaqah "red blood", mudghah): translated as al-Sa'di says, no science comment added.

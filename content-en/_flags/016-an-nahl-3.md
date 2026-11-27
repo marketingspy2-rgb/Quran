@@ -1,0 +1,10 @@
+- [ruling] "Dates and grapes" (16:67 *sakar*): two views (intoxicating drink before the prohibition, later abrogated / pleasant permitted food and drink), al-Sa'di's "abrogated the permission of intoxicants", and the remark that the Qur'an separates *sakar* from "good provision": translated as is, with the Arabic's editorial note.
+- [hadith] Abu Sa'id al-Khudri (al-Bukhari and Muslim): "Give him honey to drink" ... "Allah has spoken the truth, and your brother's stomach has lied!"; translated as is.
+- [aqidah] 16:60 "the highest attribute": al-Sa'di "every perfection in existence, Allah is more deserving of it"; translated literally.
+- [aqidah] 16:61: "Allah's forbearance ... the perfection of His forbearance and His patience" (*sabrih*): rendered "patience" literally.
+- [aqidah] "One God" / hard times: "The doctor is a means ... the One who heals is Allah": translated as is.
+- [arabic] 16:51 *ilahayni ithnayn* "two gods, two": Saheeh "two deities" hides the doubled word the Arabic comments on; explained with the "Saheeh International renders it as" pattern.
+- [arabic] 16:58 *bushshira* "given good news": Saheeh "is informed"; the section rests on "good news"; explained with the same pattern; section title "The good news that darkened his face".
+- [arabic] 16:66 *farth*: Saheeh "excretion"; the Arabic's "waste in the rumen" kept, with "the first stomach" added.
+- [other] 16:65 "who listen": the Arabic's reflection and editorial note kept.
+- [other] Unmarked ayahs made tokens: 16:49 "are not arrogant", 81:8-9, 16:90, and pieces of 16:51-76 in the prose.

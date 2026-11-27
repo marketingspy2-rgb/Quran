@@ -1,0 +1,9 @@
+- [ruling] "We will surely take over them a masjid" section: al-Sa'di's "this state of affairs is forbidden", its mention in the ayah not implying approval, and the hadiths against taking graves as places of worship. Rendered faithfully; "masjid" kept as in Saheeh and glossed "places of worship (masjids)" in the hadith.
+- [hadith] "May Allah curse the Jews and the Christians..." (al-Bukhari and Muslim) and the Sahih Muslim hadith "those who came before you used to take the graves...": translated by meaning; the opening "ألا" (beware) rendered "Indeed" / "So".
+- [hadith] the hadith about Solomon not saying "if Allah wills" ("Had he said 'if Allah wills', he would not have broken his oath, and it would have helped him attain what he needed"): kept as vague as the Arabic summary; the Arabic itself flags its wording.
+- [ruling] al-Sa'di: eating good and delicious food is permitted short of extravagance. Rendered faithfully.
+- [attribute] "He, the Exalted, is Wise; He willed that His way should run its course..." and "How Seeing is He and how Hearing!" (token): rendered literally.
+- [aqidah] al-Sa'di: "so whoever wills, let him believe..." is a threat, not permission for both. Rendered faithfully, with the ayah words as a token inside his quote.
+- [arabic] *rushd* (18:10 "right guidance", 18:24 "right conduct") and *mirfaqa* (18:16 "facility") / *murtafaqa* (18:29, 31 "resting place"): Saheeh hides the shared words/root; explained in prose.
+- [other] Ibn Kathir's solar/lunar explanation of "exceeded by nine": kept with the Arabic's editorial note.
+- [term] *tilawah* ("recitation is following"); "the youths" used for الفتية throughout Al-Kahf to match Saheeh.

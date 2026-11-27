@@ -1,0 +1,9 @@
+- [hadith] paragraph 7 and sources ("whoever wants to see the Day of Resurrection ... should read three surahs", al-Tirmidhi, *hasan gharib*): the Arabic says its grading needs confirming; kept. The hadith's words «إذا الشمس كورت» rendered as the Saheeh token for 81:1.
+- [arabic] paragraph 13 (*kuwwirat*): the Gulf image «مثل شماغ ينطوي» rendered "like a headscarf being folded"; Ibn 'Uthaymeen's turban comparison kept literally.
+- [other] paragraph 31 (Ibn 'Uthaymeen: "whether to keep this girl in humiliation and disgrace, or to bury her in the dust"): this echoes 16:59 but is quoted inside the scholar's words, so translated as his words, not as a token.
+- [hadith] paragraph 23 (the hornless sheep and the horned sheep): al-Sa'di's words; the source line says it is in Muslim (2582) in meaning only.
+- [aqidah] paragraph 67 (the "noble messenger" is Gabriel) and paragraph 81 (human will within Allah's will; al-Sa'di's reply to those who say man is forced and those who say he is independent of Allah's will): translated literally. In the sources "القدرية" rendered "the Qadariyyah (those who deny that Allah's decree covers people's deeds)", a short gloss I added.
+- [arabic] paragraph 67 (*innahu*, "indeed, it"): Saheeh's 81:19 already names "the Qur'an"; I added "which is why the translation names it".
+- [arabic] paragraph 71 (*danin*, "stingy"): Saheeh renders "a withholder"; explained with the brief's pattern.
+- [attribute] paragraph 65 ("the Owner of the Throne"): only in the Saheeh token; no prose rendering needed.
+- [hadith] paragraph 61 ('Amr ibn Hurayth, Muslim 456): the Arabic says he heard "these ayahs"; the sources line names «والليل إذا عسعس» (81:17), while the prose speaks of 81:18. Translated both as given.

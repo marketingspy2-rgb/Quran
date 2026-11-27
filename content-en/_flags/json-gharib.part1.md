@@ -1,0 +1,8 @@
+- [arabic] 53: Saheeh renders كالحون "with taut smiles", but the tafsir explains it as "frowning". I kept the Saheeh token and gave the tafsir's meaning in the prose.
+- [arabic] 58: Saheeh renders يوزعون "[marching] in rows". The token is kept, and the gloss (held back so the ranks stay in order) is explained in the prose.
+- [arabic] 95: Saheeh has "smokeless flame of fire", while al-Sa'di's second view is a flame mixed with smoke. Both are kept, with the difference noted.
+- [arabic] 115: Saheeh has "abundant provision" where the gloss says "abundant water". The token is kept and the gloss explained.
+- [arabic] 101: the double meaning of kuffar (disbelievers / tillers who cover the seed) is kept: *kuffar* (كفار) "tillers", with the point explained.
+- [other] 82.src.1: "Ibn Kathir" here is the Qur'an reciter (one of the seven), not the mufassir. I rendered it as "the reading of Ibn Kathir".
+- [attribute] 42, 53, 61 and similar: the unseen matters are given as the Arabic gives them, closing with "and Allah knows best", without adding interpretation.
+- [term] 47: السلف rendered "the Salaf (the early generations)".

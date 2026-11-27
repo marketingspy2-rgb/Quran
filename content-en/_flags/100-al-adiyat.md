@@ -1,0 +1,7 @@
+- [other] paragraph 7 ('Ali and Ibn 'Abbas on horses or camels): the Arabic compresses the exchange ("سرية انبعثت"); rendered "a raiding party that had been sent out". Added short glosses for Badr ("the first great battle of the Muslims") and Hajj, 'Arafah, Muzdalifah left unexplained beyond "the pilgrimage".
+- [hadith] paragraph 13 ("if he heard a call to prayer, he held back from them", al-Bukhari 610): the Prophet's practice when attacking, translated faithfully, with the Arabic's own explanation that the adhan showed they were Muslims.
+- [arabic] paragraph 26 (*al-khayr* as wealth): Saheeh already renders 100:8 "love of wealth", so the point "it isn't the good you have in mind" needed the literal meaning "good" spelled out; supporting ayah 2:180 quoted with Saheeh's "if he leaves wealth".
+- [arabic] paragraph 19 (*kanud*): "ungrateful" in Saheeh; Ibn 'Uthaymeen's gloss الكفور rendered "thankless".
+- [other] paragraph 31: the Arabic cites the word بعثرت with a 82:4 marker, but the context is clearly 100:9, so I quoted it as "scattered" in prose; the source line marks this parallel as an editorial note needing review.
+- [hadith] paragraph 34 (horses of three kinds, al-Bukhari 4962, Muslim 987): our own translation of "أجر، ستر، وزر" as "a reward, a cover, a burden of sin".
+- [aqidah] paragraph 29 ("His knowledge of you turns into a reckoning"): rendered literally from al-Sa'di's explanation of "that Day".

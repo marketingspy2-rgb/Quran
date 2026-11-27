@@ -1,0 +1,7 @@
+- [aqidah] paragraphs 19 to 25 (the Prophet frowned and turned away; Allah reproached him): translated literally, with the Arabic's own explanation (he hoped for their guidance, it was not his nature). Nothing softened or added.
+- [arabic] paragraph 23 (*'abasa* in the third person, "he frowned", not "you frowned"): Saheeh's 80:1 reads "The Prophet frowned", so I added one sentence: "Saheeh International adds 'The Prophet' to make clear who is meant." Reviewer: check you are happy with prose referring to the translation.
+- [other] paragraph 13 (Ibn 'Uthaymeen's «صلى الله عليه وآله وسلم»): rendered ﷺ inside his quote.
+- [hadith] paragraph 15 ('A'ishah, "guide me", al-Tirmidhi) and paragraph 61 (Anas, "used to honor him" and al-Qadisiyyah, Abu Ya'la): the sources say their grading needs confirming; kept. Added a short gloss for al-Qadisiyyah ("a great battle fought years after the Prophet's death").
+- [hadith] paragraph 61 ("Bilal calls the adhan while it is still night", al-Bukhari 617, Muslim 1092): our translation; added "before the fast began" to explain why people stopped eating in Ramadan.
+- [arabic] paragraph 59 (*safarah*, *safir* "envoy"): Saheeh has "messenger-angels"; explained *safir* in prose.
+- [other] paragraph 13: added the gloss "Hijrah (his emigration to Madinah)" and "Quraysh, the tribe that ruled Makkah".

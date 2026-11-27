@@ -1,0 +1,12 @@
+- [other] items.321 (reproach of the Prophet ﷺ at 9:43): rendered faithfully as a gentle reproach in a light matter, following Ibn 'Ashur, as the Arabic does.
+- [aqidah] items.324 (singular pronoun for "Allah and His Messenger", 9:62): rendered both explanations (al-Alusi, Ibn 'Ashur) and the closing line that the pronoun does not make them equal; English cannot show the pronoun since Saheeh's "to satisfy" has none, explained in prose.
+- [other] items.340 (Abraham asking forgiveness for his father, 9:114): rendered with the Arabic's courtesy, following Abu al-Su'ud; "(peace be upon him)" added once since the Arabic has عليه السلام.
+- [attribute] items.342 ("Then He turned to them so they could repent", Allah's turning, al-Tawwab): rendered literally as Saheeh does; added one line that the same verb taba is used for Allah's turning and theirs.
+- [arabic] items.338 (fa-yaqtuluna / wa yuqtaluna): the two words differ only in vowels; Saheeh's "so they kill and are killed" keeps the order, so the point carries; the other reading (passive first) mentioned as in the Arabic.
+- [aqidah] items.355 (al-Razi on min mithlihi, the Prophet ﷺ unlettered): rendered faithfully as al-Razi's reading.
+- [other] items.368 (order of revelation of the challenge verses, "abrogated" in Ibn 'Ashur's quote): rendered faithfully, kept the word "abrogated" in the tafsir quote.
+- [aqidah] items.374 (Noah's supplication about his son, "he is not of your family"): rendered as in the Arabic, following Ibn 'Ashur (not of the people of his religion).
+- [attribute] items.376 ("my Lord is near and responsive"): nearness rendered literally with Saheeh's wording, no interpretation.
+- [attribute] items.373 (passive verbs, the Doer is Allah): al-Zamakhshari's "All-Powerful, All-Compelling" rendered literally.
+- [arabic] items.330, 335, 354, 355, 367: word-form differences (wa/fa, min dropped, singular/plural basar, min mithlihi, da'iq vs dayyiq) that Saheeh's English does not show; Saheeh tokens kept exact and the Arabic explained in prose.
+- [other] items.331.title: quote locates to 5:83 by wording, but the item is 9:92 (context); tokened as 9:92.

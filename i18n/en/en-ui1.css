@@ -1,0 +1,24 @@
+/* ui1: Daily Reflection, Wonders, Subtle Gems (English edition, left to right) */
+/* back arrows and "next" arrows drawn for RTL */
+html[dir=ltr] #tadabbur a.round svg, html[dir=ltr] #wonders a.round svg, html[dir=ltr] #lataif a.round svg, html[dir=ltr] #lataif .lt-pager svg{transform:scaleX(-1)}
+html[dir=ltr] .td-back{right:auto;left:14px}
+html[dir=ltr] .wn-back{right:auto;left:16px}
+html[dir=ltr] .td-pn a.n{text-align:right}
+html[dir=ltr] .td-now{right:auto;left:9px}
+/* Arabic verses stay right to left */
+html[dir=ltr] #tadabbur [lang=ar], html[dir=ltr] #wonders [lang=ar], html[dir=ltr] #lataif [lang=ar]{direction:rtl;unicode-bidi:isolate}
+html[dir=ltr] .td-verse blockquote, html[dir=ltr] .lt-verse blockquote, html[dir=ltr] .lt-today-q{text-align:right}
+html[dir=ltr] .lt-item-q{text-align:right}
+/* the Saheeh International meaning under an Arabic verse */
+#tadabbur .v-en, #wonders .v-en, #lataif .v-en{display:block;direction:ltr;text-align:left;font-family:inherit;font-weight:400;font-size:14.5px;line-height:1.6;color:var(--soft);margin:8px 0 0;text-wrap:pretty}
+#tadabbur .v-en:empty, #wonders .v-en:empty, #lataif .v-en:empty{display:none}
+#tadabbur .v-en::before, #wonders .v-en::before, #lataif .v-en::before{content:"\201C"}
+#tadabbur .v-en::after, #wonders .v-en::after, #lataif .v-en::after{content:"\201D"}
+#tadabbur .td-verse .v-en, #tadabbur .td-hero .v-en{color:rgba(255,255,255,.86);font-size:15px}
+.td-hero-en{display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:-4px 0 10px!important}
+#lataif .lt-today .v-en{color:rgba(255,255,255,.86);display:-webkit-box!important;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 8px!important}
+.lt-item-en{font-size:13px!important;display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px!important}
+.wn-verse .v-en{text-align:center!important;margin-top:10px}
+/* inline ayahs in English prose */
+.td-v[data-r], .lt-v[data-r], .wn-q[data-r]{font-style:normal}
+html[dir=ltr] #tadabbur .streak{white-space:nowrap}

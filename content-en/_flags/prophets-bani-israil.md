@@ -1,0 +1,17 @@
+- [attribute] "The request no one had ever made", 7:143 : "his Lord appeared to the mountain" kept as Saheeh's token; the Arabic's "we add nothing to the word tajalla and don't describe how, because this is the unseen" translated literally. Al-Sa'di's "Allah created people in this world with a make-up in which they can't hold firm before seeing Him" and Ibn Kathir's line on the mass-transmitted hadiths about seeing Allah in the Hereafter translated faithfully.
+- [attribute] Same chapter, "With no go-between, with no angel between them" : Allah speaking to Moses, rendered literally as in the Arabic.
+- [aqidah] 7:143 "I have repented to You" : rendered only as the Arabic does ("the manners of the prophets... seek forgiveness for things we wouldn't count as sins. We say no more than the ayah said"). Matches the Arabic's own sensitive[] note.
+- [aqidah] "Angry and grieved" : Moses seizing Aaron's head; Ibn Kathir's "fearing that he had fallen short in forbidding them" and al-Sa'di's regret line translated faithfully; Ibn 'Ashur's "anger for Allah" framing kept.
+- [aqidah] 20:83-84 the gentle reproach for hastening : translated with Ibn 'Ashur's words only ("his own judgement and a desire for good").
+- [aqidah] 20:90 Ibn 'Ashur: Aaron "protected" (ma'sum) from making the calf, because he was a messenger : rendered "protected from that".
+- [term] 20:85 fatanna / fitnah : rendered "test", with the Arabic word named once.
+- [arabic] 20:88 jasad : Saheeh has only "[the statue of]" for it, so the token is [[20:88|the statue of]] with the explanation "Saheeh International renders it..." and Ibn 'Ashur's "a body that has no soul in it". Please check this reads well.
+- [arabic] 7:150 "ibna umm" without the calling word ya : Saheeh adds "O" in both 20:94 and 7:150, so I added a short bracket saying the Arabic of 7:150 has no "O"; Ibn 'Ashur's point is kept.
+- [arabic] 2:60 / 7:160 infajarat vs inbajasat : Saheeh renders both "gushed forth", so both tokens read the same; the Arabic verbs are named in the prose (also in compare[1].note).
+- [arabic] 7:171 nataqna vs 2:63 rafa'na : Saheeh renders both "raised"; explained in prose that the Arabic of 7:171 is a different verb ("tore up").
+- [arabic] 17:4 qadayna rendered by Saheeh "We conveyed"; 5:20 "made you possessors" (Arabic "kings"); 5:21 kataba "assigned"; 62:5 the hamala wordplay: each explained in a few words.
+- [ruling] 2:54 "kill yourselves" : al-Sa'di's "some of them killing others", no numbers or details, as in the Arabic.
+- [hadith] Hadiths quoted from al-Bukhari translated by meaning: the falling unconscious and Moses holding the leg of the Throne; "Truffles are part of the manna"; Moses "a modest man who kept himself covered" (the rest summarized without quotes, as in the Arabic); "May Allah have mercy on Moses..."; al-Miqdad before Badr and Ibn Mas'ud's words; "they went in shuffling on their backsides and said: a grain in a hair (habbah fi sha'rah)".
+- [aqidah] 7:157 "the complete mercy is written for those who live to meet the unlettered Prophet and follow him" : a close rendering of the Arabic's "للي يدركون النبي الأمي".
+- [other] "After Moses", the chapter on fairness and "no one carries anyone else's sin" : translated carefully so the blame stays on deeds, as the Arabic does.
+- [source] 2:58 Ibn Kathir's "with Yusha' ibn Nun" and the town not named; Yusha' glossed as (Joshua) by me, the Arabic gives only Yusha' ibn Nun.

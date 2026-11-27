@@ -1,0 +1,9 @@
+- [aqidah] the "inspiration" (*wahy*) to the mother of Moses: the Arabic's bracket (Ibn Kathir: an inner prompting, not the revelation of prophethood) kept; Saheeh "We inspired" token.
+- [hadith] Pharaoh's "For you, yes; but for me, no" from the Hadith of the Trials (*hadith al-futun*): editorial note on whether it goes back to the Prophet kept in full.
+- [other] who said "do you intend to kill me" (28:19): al-Tabari/Ibn Kathir (the Israelite) vs al-Sa'di (the Copt) both kept as in the Arabic.
+- [other] the killing of the Copt: Saheeh "[unintentionally] killed him" token; al-Sa'di's "because of its force" kept; matches prophets/musa.md handling.
+- [aqidah] al-Sa'di: lasting panic "is a sign of the weakness of his faith"; fear "in keeping with the human condition": translated as is.
+- [other] al-Muyassar calls the old man "Shu'ayb" in the naming quote; translated as is, with the Arabic's editorial note on al-Sa'di's contrary view.
+- [arabic] *al-yamm* glossed (Saheeh "the river"; al-Sa'di "the Nile of Egypt"); *shiya'an*, *wakazahu* transliterated once; *al-qasas* in 28:25 glossed as the name word.
+- [term] *fitnah* in the bridge from Al-'Ankabut rendered "trial (*fitnah*)".
+- [other] unmarked ayah quotes made into tokens: 28:25, 29:2, 30:60, 36:20 (Ya-Sin), 28:24.

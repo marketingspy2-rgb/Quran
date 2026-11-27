@@ -1,0 +1,8 @@
+- [attribute] 10:3 "then established Himself above the Throne": Saheeh wording kept, no comment in the Arabic.
+- [attribute] al-Sa'di: Allah created in six days "because He is gentle (*rafiq*) in His actions", and the Arabic's "Allah teaches us to take our time": translated faithfully. Please check that "gentle" is the preferred rendering of *rafiq* as an attribute.
+- [attribute] 10:26 "extra" (*ziyadah*): al-Sa'di "looking at the noble Face of Allah, hearing His speech..." kept literally; the Arabic's editorial note about the hadith in Muslim kept.
+- [attribute] 10:21 "Allah is swifter in strategy" (*makr*): Saheeh token kept, no interpretation added.
+- [aqidah] al-Sa'di on the Prophet being unlettered ("I do not read, I do not write"): translated as is. The Arabic's "forty years" kept.
+- [arabic] *al-Hakim* / *uhkimat* (same root h-k-m), *qadama sidq* (literally "a foot of truth"), *diya'* / *nur*, *marra*, *tablu*, and *taghna* / *yaghnaw* (10:24 and 11:68 "the same word"): explained in short brackets.
+- [other] al-Sa'di's line "the evil plot does not encompass except its own people" is 35:43 with the word order changed; made a token of 35:43 inside his quote. Reviewer may prefer plain quotes.
+- [other] Unmarked ayahs made tokens: 11:1, 13:28, 11:9, 13:33, 11:68 (marker guessed 7:92; the Arabic says "remember Hud"), 35:43, 10:31, 10:58, plus repeated quotes of 10:1-30.

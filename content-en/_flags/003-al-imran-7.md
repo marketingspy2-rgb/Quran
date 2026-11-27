@@ -1,0 +1,14 @@
+- [attribute] 3:181 "Indeed, Allah is poor, while we are rich" (the Jews' words, Saheeh token) and "Allah has certainly heard": translated as is; prose "Allah is poor! He's asking us for money!" renders «الله فقير! يطلب منا!».
+- [hadith] 3:181 occasion of revelation about Finhas (al-Sa'di "among them they mentioned Finhas"), editorial note on its chain kept.
+- [arabic] 3:185 *dha'iqah* "will taste" (point survives in Saheeh); *zuhziha* "drawn away" explained as pulled away little by little; I added that the Arabic says *faz*, "he has won", where Saheeh has "has attained [his desire]", so the prose "That is the real win" makes sense.
+- [aqidah] 3:188 al-Sa'di: liking praise for good actually done, without showing off, "is not blameworthy". Translated as is.
+- [hadith] Bilal and the Prophet ﷺ weeping before Fajr: "Should I not be a grateful servant? ... Woe to whoever recites it and does not reflect on it" (Ibn Kathir, Ibn Hibban), with the ayah inside the hadith as a 3:190 token; both editorial notes (chain of this hadith; the night recitation in the two Sahihs from Ibn 'Abbas) kept.
+- [hadith] Umm Salamah "we don't hear Allah mention women at all in connection with the emigration" (Ibn Kathir). Translated as meaning.
+- [aqidah] 3:193 al-Sa'di "the caller is Muhammad ﷺ": translated as is.
+- [other] 3:199 editorial note (al-Najashi) kept; al-Najashi glossed "the Negus, king of Abyssinia".
+- [term] 3:200 four words: bold labels use Saheeh's words "Persevere", "Endure", "Remain stationed", "And fear Allah" with transliteration; al-Biqa'i "let them never be more patient upon their falsehood than you are upon your truth"; *ribat* "used for keeping up acts of obedience". *taqwa* glossed in the Juz' 4 threads.
+- [hadith] "al-Zahrawan" (the two bright ones) for Al-Baqarah and Ali 'Imran, attributed to the Prophet ﷺ in the Arabic without a source; kept as is.
+- [other] al-Biqa'i "the end of Al-Baqarah is in reality the Ayah of the Kursi": translated literally; Kursi glossed "the Throne Verse" (a common English name; reviewer may prefer "the Verse of the Footstool" or just "Ayat al-Kursi").
+- [other] 3:196-197 quoted across two ayahs as one token {{3:196-197|...}}. Prep block "3:182 (or 8:51)" rendered as 3:182.
+- [other] Unmarked «» quotes made tokens: 3:159, 3:169, 3:173, 3:36, 3:7, 3:8, 3:5, 2:286 (twice), 3:2, 4:1 (twice), 4:2 (twice), 3:103, 3:92, 2:1-2, and all prose repeats of 3:181-200. The prep's guesses for "وما يذكر إلا أولو الألباب" (2:269 or 3:7) resolved to 3:7 from context (the start of Ali 'Imran); "واتقوا الله لعلكم تفلحون" to 3:200.
+- [other] Uhud thread: "Seventy martyrs" as in the Arabic.

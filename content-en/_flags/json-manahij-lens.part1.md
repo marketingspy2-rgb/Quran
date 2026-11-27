@@ -1,0 +1,8 @@
+- [aqidah] 0.items.3.q: al-Muyassar's statement that no act of worship (supplication, calling for rescue, sacrifice, circumambulation) may be directed to other than Allah; "[to other than Allah]" added in brackets since the Arabic excerpt is cut off before it.
+- [aqidah] 1.items.3.q: al-Muyassar: "swearing by other than Allah is shirk"; rendered literally, shirk glossed.
+- [arabic] 1.items.0.q / 1.items.5.q / 1.items.6.q: the point about the dropped object of qala ("detested you") and the reading of wada'aka without doubling; Saheeh 93:3 bracket "[you]" kept; explained in prose.
+- [arabic] 0.items.6.q: Abu Hayyan's grammar of iyya (detached object pronoun) rendered with transliterated letter names.
+- [arabic] 2.items.5.q: al-Kashshaf on the future prefix sin in 18:22; Saheeh's "They will say" hides it; explained as "the prefix that marks the future".
+- [term] 3.items.3.q / 3.items.6.q: taqwa rendered "God-consciousness (taqwa)"; Saheeh token "that you may become righteous" kept.
+- [source] 2.items.4.q: al-Mukhtasar paraphrases 18:22 ("bi-'adadihim") rather than quoting it, so rendered as paraphrase, no token.
+- [source] 3.items.1.q: the Arabic excerpt ends mid-sentence ("ما كتب على المكلفين من"); rendered with "..." at the cut.

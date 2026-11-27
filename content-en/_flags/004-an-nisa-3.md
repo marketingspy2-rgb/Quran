@@ -1,0 +1,10 @@
+- [ruling] 4:36 list of ten rights: bold list items rendered with Saheeh's own words as plain bold English (Relatives, Orphans, The needy, The near neighbor, The neighbor farther away, The companion at your side, The traveler, Those whom your right hands possess), so they read as list labels; the Arabic glosses kept ("the neighbor farther away" = far off or not a relative). *ibn al-sabil* glossed. Al-Sa'di on the neighbor's right and on "the companion at your side" (journey companion / wife / any companion) translated as is.
+- [hadith] Ibn Mas'ud "Recite to me ... I love to hear it from someone else ... That is enough for now ... his eyes were flowing with tears": via Ibn Kathir, source line says its basis is in the two Sahihs. Translated as meaning.
+- [ruling] 4:43: al-Sa'di "this noble ayah is abrogated by the absolute prohibition of wine"; 5:91 named as the final prohibition; the lesson about clearing the mind before prayer. Translated as is.
+- [arabic] 4:40 *dharrah*: Saheeh "an atom's weight"; the Arabic explains "a speck of dust in a sunbeam", so I named the Arabic word and noted Saheeh's rendering.
+- [aqidah] 4:48: al-Sa'di "this ayah concerns the one who does not repent; for the one who repents, shirk is forgiven him and whatever is less than it". Translated as is; *shirk* glossed.
+- [other] 4:46 vs 5:7: the Arabic says the believers' "We hear and obey" is in the first episode of Al-Ma'idah; token 5:7 chosen (Al-Ma'idah) rather than the prep's first guess 2:285.
+- [other] Editorial note on the occasion of revelation of 4:51 (delegation of Jews to Quraysh after Uhud) kept.
+- [aqidah] 4:56 skins replaced in the Fire, al-Sa'di "so that the punishment reaches them to the fullest extent": translated as is.
+- [arabic] 4:57 *zillan zalila* (Saheeh "deepening shade") named; "Fifty degrees" given as "Fifty degrees Celsius".
+- [other] Unmarked «» quotes made tokens: 4:19 (twice), 5:91, 5:7, 4:58, 4:65, and all prose repeats of 4:36-57.

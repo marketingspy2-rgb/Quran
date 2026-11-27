@@ -1,0 +1,23 @@
+- [other] whole part: the prep marked no ayahs at all (empty "saheeh", no ⟨VERSE⟩ marks), although every body quotes many ayahs without tashkeel in «». All of them were looked up and written as {{s:a|...}} tokens; titles that quote an ayah directly (4, 11, 22, 23) also carry a token.
+- [attribute] 0.body, 0.src.1.q, 0.src.2.q: Allah's attribute of haya' (shyness). Rendered with Saheeh's words, "Allah is not timid" (2:26) and "Allah is not shy of the truth" (33:53), translated literally, with no interpretation.
+- [arabic] 0.body: *fama fawqaha* literally "or what is above it"; Saheeh has "or what is smaller than it". Kept the token and explained both meanings Ibn 'Ashur gives (smaller / bigger).
+- [arabic] 1.body: *jasadan* (Saheeh "an image") literally "a body"; explained in prose before the two views (living calf / gold body).
+- [arabic] 2.body: the point about *nasbir* (endure, patience) and *lan* (never) is kept by transliteration around the Saheeh token "we can never endure one [kind of] food".
+- [term] 1.body: بقاه فتنة rendered "a trial (*fitnah*)".
+- [aqidah] 5.body: identity of the man of 2:259 ('Uzayr vs. a denier of resurrection) given as both views, without preference, as in the Arabic.
+- [arabic] 6.body: *surhunna* "commit them to yourself" (Saheeh) with the two views "draw them close" / "cut them into pieces". Saheeh's bracket "[after slaughtering them]" in 2:260 was kept.
+- [aqidah] 7.body: *akhluqu* (Saheeh "I design") literally "I create"; explained that creating here means shaping, and that bringing life is attributed to Allah alone. "by permission of Allah" / "with My permission" tokened from 3:49 and 5:110.
+- [arabic] 8.body: *saw'ah* "disgrace" (Saheeh) explained as the body, per al-Sa'di.
+- [ruling] 9.body: bahirah, sa'ibah, ham defined per al-Sa'di; wasilah is only in the 5:103 token (the Arabic does not define it).
+- [aqidah] 10.body: "the gathering of the animals is their death" (Ibn 'Abbas, via Ibn 'Ashur) and the animals' retribution in 81:5 (al-Muyassar) translated as given; "this is from the unseen" kept.
+- [arabic] 11.body, 11.src.3.q: the variant reading *al-jummal* (thick rope) is transliterated, not tokened, since Saheeh follows the reading *al-jamal* (camel).
+- [aqidah] 14.body: how they became apes (bodies vs. minds) given with both views and Ibn Kathir's judgment that Mujahid's view is odd.
+- [other] 15.body: the man of 7:175 identified as Umayyah ibn Abi al-Salt only as "the view that", following Ibn 'Ashur.
+- [arabic] 18.body: *dam kadhib* literally "blood of a lie" (Saheeh "false blood") and *sabrun jamil* literally "beautiful patience" (Saheeh "patience is most fitting") explained in prose.
+- [arabic] 19.body: "consume" (12:48) is *ya'kulna*, literally "they will eat"; explained, since the Arabic plays on the cows eating.
+- [other] 21.body: the fiqh discussion on eating horses is only alluded to in the Arabic; translated as such, nothing added.
+- [aqidah] 21.body: "And He creates that which you do not know" (16:8) applied to modern vehicles per al-Sa'di and Ibn 'Ashur; translated faithfully as their view.
+- [term] 22.body: *awha* to the bee, from *wahy* (revelation); explained as inspiration (*ilham*) per al-Razi and al-Alusi.
+- [ruling] 22.body: healing in honey, with al-Zamakhshari's limit "not a cure for every sick person", translated as given.
+- [other] 24.body: al-Sa'di's preference for "seven, and the eighth of them was their dog" kept with his "and Allah knows best".
+- [aqidah] 23.body: how birds glorify Allah: "we don't know" kept.

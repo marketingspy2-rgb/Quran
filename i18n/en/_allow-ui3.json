@@ -1,0 +1,9 @@
+[
+  "^const TASHKEEL = /\\[",
+  "^const fold = t => String\\(t\\)",
+  "^const strip = t => String\\(t\\)",
+  "^const LETTER = \\{ 'ا': 'Alif'",
+  "^const findName = \\(d, w\\) =>",
+  "^    const w = strip\\(e\\.w \\|\\| ''\\)\\.replace\\(/\\^ال/",
+  "^const verseHtml = .*بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+]

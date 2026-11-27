@@ -1,0 +1,8 @@
+- [arabic] paragraphs 4 to 6 (*Iqra'*, "Read"): Saheeh renders اقرأ as "Recite", while the story's point is that a man who could not read was told "Read". I explained *Iqra'* as "Read" or "Recite" and used "Read" in the prose, Saheeh's "Recite" in the tokens. "ما أنا بقارئ" rendered "I am not a reader".
+- [arabic] paragraph 7 (*al-'alaq*): Saheeh has "a clinging substance"; al-Muyassar's gloss "a piece of thick red blood" translated literally, and the prose follows it ("a small piece of blood").
+- [arabic] paragraph 15 (*kalla* "means truly"): Saheeh's token begins "No! [But] indeed", which does not match Ibn 'Uthaymeen's reading; translated his words as given.
+- [hadith] paragraphs 3 to 4 and 12 (beginning of revelation, al-Bukhari 3, Muslim 160): our translations of the hadith wording, including Khadijah's words. The Arabic has no رضي الله عنها for Khadijah, so none added.
+- [hadith] paragraphs 20 to 21 (Abu Jahl, al-Bukhari 4958, Muslim 2797) and paragraph 29 ("I have more people in my gathering", Ahmad and al-Tirmidhi 3349, grading corrected in the review to al-Tirmidhi's *hasan gharib sahih*, wording Ahmad's, needs confirming): our translations. Added a short gloss on Abu Jahl ("one of the fiercest enemies of the Prophet in Makkah").
+- [ruling] paragraph 33 (prostration of recitation at 96:19 "according to most scholars", "it is prescribed for you to prostrate"): ruling translated as given; يُشرع rendered "it is prescribed".
+- [ruling] paragraph 32 ("prostration is a pillar of the prayer, without which it is not valid"): Ibn 'Uthaymeen, translated literally.
+- [aqidah] paragraph 32 ("The closest a servant is to his Lord", Muslim 482): translated literally.

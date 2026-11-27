@@ -1,0 +1,10 @@
+- [arabic] Ibn 'Abbas and the well (opening paragraphs): the point rests on *fatir* / *fatartuha* ("I began it"); Saheeh renders *fatir* as "Creator", so the word is kept in transliteration and the root link to 36:22 (*fatarani*, "created me") is explained in one added sentence.
+- [other] Ibn 'Abbas's gloss "بديع السموات والأرض" (a Qur'anic phrase, 2:117 / 6:101) is kept as his words in quotes ("Originator of the heavens and the earth"), not as a token, since he uses it to explain *fatir*.
+- [hadith] "saw Gabriel on the night of the Night Journey, and he had six hundred wings": translated as Ibn Kathir's wording, with the Arabic's editorial note on the Sahih wording kept.
+- [hadith] "O Allah, none can withhold what You have given..." (al-Bukhari and Muslim) and "Whoever would love for his provision to be expanded and his *athar* to be extended..." (*athar* glossed as term of life, as the Arabic does). "Hadith sahih" glossed as authentic (sahih).
+- [aqidah] "He uses Allah's mercy to pull you away from Allah" (explanation of 35:5, being deceived about Allah): translated as is with its editorial note.
+- [aqidah] al-Sa'di on rain sent on the dead in their graves (35:9): translated as is with its editorial note.
+- [aqidah] lifespan lengthened or shortened by causes (35:11, fornication, disobedience to parents, cutting ties of kinship) and its reconciliation with the written term: translated as is with the editorial note on divine decree.
+- [term] *shakur*: the juz' thread. The Arabic uses one word for Allah (Saheeh "Appreciative", 35:30) and for His servants (Saheeh "grateful", 34:13); one sentence added in brackets to say so. *Al-awwab* (last juz' thread) glossed "the one who keeps turning back to Allah".
+- [arabic] *qitmir* (35:13): Saheeh "the membrane of a date seed"; the word kept in transliteration and explained with Ibn Kathir's gloss. *Al-fuqara'* (35:15, teaser): Saheeh "those in need", literal "the poor" noted in prose.
+- [other] uncited ayah fragments quoted without tashkeel made into tokens throughout (35:1-14, 36:22, 36:83, 36:33, 34:13, 35:15).

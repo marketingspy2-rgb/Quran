@@ -1,0 +1,10 @@
+- [other] whole part: no ⟨VERSE⟩ marks or saheeh list were prepared; quoted ayahs tokened by hand from the entries' refs (51:26-27, 15:68-69, 2:27, 13:25, 17:26, 30:38, 23:3, 28:55, 25:72, 28:27-28, 2:83, 3:92, 2:177, 51:19, 4:9, 89:17, 11:85, 26:183). Please spot-check.
+- [hadith] 28.h.0.q, 28.body: the Bukhari text "إن رسول الله صلى الله عليه وسلم إذا قال فعل" is translated literally as "the Messenger of Allah ﷺ, when he says something, does it", while the prose (from the Arabic) says it means Moses. In al-Bukhari the phrase refers to Moses; the ﷺ in the Arabic unit may be an addition. Please check.
+- [arabic] 28.body: *wakil* in 28:28 (Saheeh "Witness") glossed as "one entrusted with watching over a matter", following al-Sa'di's "a Guardian watching over us".
+- [arabic] 24.body: *ragha* ("went" in Saheeh 51:26) explained as slipping away quickly and quietly.
+- [arabic] 27.body: *kiram* ("with dignity" in 25:72) explained as "noble and generous" for Ibn 'Uthaymeen's point.
+- [term] 30.body: *al-birr* in 3:92, Saheeh "the good [reward]", kept and glossed as righteousness.
+- [ruling] 26.body, 26.src.2.q: "the relative includes a disbeliever, because the reason is kinship, not Islam" translated as is.
+- [aqidah] 25.body, 25.src.3.q: "cutting family ties is one of the major sins" translated as is.
+- [hadith] 25.h.0.q, 29.h.0.q, 29.h.1.q, 30.h.0.q, 31.h.0.q: translated faithfully; chapter 29.h.1.k rendered "Book of Righteousness, Joining Ties of Kinship, and Manners" (Sahih Muslim).
+- [other] 32.body: the Arabic's own caveat "by way of application, not as tafsir of the ayah" is kept.

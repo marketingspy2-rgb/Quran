@@ -44,7 +44,7 @@ export function checkWave5(id, e, q, all, err) {
     // the engine numbers every entry n by its place in the file, so the step number ships as st
     if (!(Number.isInteger(e.n) && e.n >= 1)) err(`${e.id}: a step needs its number n`); x.st = e.n;
     for (const k of ['think', 'you']) if (typeof e[k] !== 'string' || e[k].trim().length < 15) err(`${e.id}: a step needs ${k}`);
-    if (/[A-Za-z]/.test(e.think + e.you)) err(`${e.id}: Latin letters in reader text`);
+    if (process.env.QISAS_LANG !== 'en' && /[A-Za-z]/.test(e.think + e.you)) err(`${e.id}: Latin letters in reader text`);
   }
   return x;
 }
@@ -63,7 +63,7 @@ export function finishWave5(root, sec, out, q, err, NAMES) {
       if (!m || !q[s] || b > q[s].length || b < a || b - a > 4) err(`jard: bad ref ${j.ref}`);
       if (!order.has(j.side)) err(`jard: unknown question ${j.side} at ${j.ref}`);
       if (seen.has(j.side + j.ref)) err(`jard: ${j.ref} twice in ${j.side}`); seen.add(j.side + j.ref);
-      if (!j.tag || !j.note || /[A-Za-z]/.test(j.tag + j.note)) err(`jard: ${j.ref} needs a tag and a note in Arabic`);
+      if (!j.tag || !j.note || (process.env.QISAS_LANG !== 'en' && /[A-Za-z]/.test(j.tag + j.note))) err(`jard: ${j.ref} needs a tag and a note in Arabic`);
       jn[j.side] = (jn[j.side] || 0) + 1;
       return { s, a: a === b ? String(a) : `${a}-${b}`, g: j.side, tag: j.tag, d: j.note, t: q[s].slice(a - 1, b).join(' ') };
     });

@@ -1,0 +1,5 @@
+- [term] 0.tadabbur: استقامة rendered "steadfastness" / "remaining on a right course" (Saheeh's wording for 11:112), with *istiqamah* given once.
+- [arabic] 3.tadabbur: أنكاثا (into untwisted strands) has no separate word in Saheeh 16:92 ("untwisted her spun thread"); the sense is carried by 3.word.m.
+- [other] 3.tadabbur: the Arabic's own caveat "just as a way of bringing it close, not as an explanation of the ayah" (applying the spinner image to the year's habits) kept as is.
+- [term] 1.tadabbur: جهاد in 29:69 rendered "striving (*jihad*)", per al-Muyassar's explanation (striving against the self and Satan).
+- [aqidah] 2.tadabbur: questioning of the two angels in the grave, rendered literally as in al-Sa'di.

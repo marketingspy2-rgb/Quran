@@ -1,0 +1,11 @@
+- [aqidah] paragraph on 64:2: al-Sa'di "their faith and their disbelief are all by Allah's decree and destiny ... by giving them ability and will", and the Arabic's gloss "Allah has given you a real will, and you choose and are held to account": rendered faithfully.
+- [attribute] "Allah, of what you do, is Seeing", "Knowing of that within the breasts", "Most Appreciative and Forbearing", "the Face of Allah" (in al-Sa'di's definition of the goodly loan, وجه الله): all rendered literally, not interpreted.
+- [arabic] 64:9 *yawm al-taghabun*: Saheeh renders "the Day of Deprivation", which hides the whole market point (being cheated in a deal); kept the token and added that the Arabic word comes from *ghabn*, being cheated in a deal, and that Saheeh renders it "Day of Deprivation". Elsewhere in prose I used "the Day of *Taghabun*".
+- [arabic] *taghabun* on the pattern *tafa'ul* (تفاعل) meaning two sides: kept the pattern in transliteration and Arabic.
+- [arabic] 64:8 "the light which We have sent down": Saheeh renders النور as "the Qur'an"; added that the Arabic literally says "the light".
+- [arabic] 64:14 three verbs *ta'fu, tasfahu, taghfiru*: the Arabic's distinction (with *safh* tied to "a new page", *safhah*) is explained with transliteration; the Arabic itself flags it as needing review.
+- [arabic] 64:7 and 66:3 "the same root" *naba'a*: Saheeh uses "informed" in both, so the point carries.
+- [hadith] "A child is a cause of stinginess and a cause of cowardice" (Ibn Majah, al-Albani: sahih) and the hadith of al-Hasan and al-Husayn at the minbar (al-Tirmidhi "hasan gharib"): translated by meaning; "gharib" glossed as "reported through a single chain"; the quoted ayah inside the hadith written as a token.
+- [ruling] "if you can't pray standing, pray sitting" and the example of a loan with interest (*riba*): rendered as in the Arabic.
+- [term] *tasbih* / *Musabbihat*, *fitnah* ("trial, test"), *shuhh*, Tabi'un, *istirja'*, *hala'*: glossed briefly.
+- [other] 2:117 used as the token for «كن فيكون» (a repeated Qur'anic phrase; 36:82 is also possible).

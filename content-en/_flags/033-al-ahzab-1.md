@@ -1,0 +1,9 @@
+- [ruling] adoption (33:4-5): what is abolished (changing lineage) vs raising an orphan; translated as is with the editorial note on sponsorship/fostering kept.
+- [ruling] *zihar* ("You are to me like my mother's back"): kept literally, explained as the Arabic does; Saheeh's "whom you declare unlawful" left in the token.
+- [ruling] "his wives are [in the position of] their mothers": al-Sa'di's "not in being alone with them or in being mahram"; one short bracketed gloss of *mahram* added.
+- [ruling] inheritance to blood relatives and bequest "within the limit of a third" (33:6) translated as in the Arabic.
+- [term] *taqwa* glossed as fearing Allah; *tawakkul* (relying on Allah); *ulu al-'azm* "the messengers of firm resolve"; *al-shakur* as the juz' thread rendered "the grateful".
+- [attribute] "the One in whose hand my soul is" (hadith of 'Umar) translated literally.
+- [hadith] Ibn 'Umar "We used to call him nothing but Zayd ibn Muhammad" (al-Bukhari, Muslim), 'Umar "Now, O 'Umar" (al-Bukhari 6632), "I am his guardian" (al-Bukhari).
+- [source] Zayd's kidnapping/sale/Khadijah's gift "from the books of sirah, needs documenting", and Zayd as the only Companion named in the Qur'an: kept as the Arabic flags them.
+- [other] 33:3 marker listed alternatives (33:48, 4:81); 33:3 used. Unmarked quotes made into tokens: 33:23, and 33:5 inside Ibn 'Umar's report.

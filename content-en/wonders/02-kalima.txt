@@ -1,0 +1,382 @@
+@@ qisma-diza
+title: Qismatun diza (قسمة ضيزى): an unfair split
+hook: A strange word you won't hear anywhere else, and the Qur'an chose it on purpose for a strange division.
+level: istinbat
+v: 53:21-22 | أَلَكُمُ الذَّكَرُ وَلَهُ الْأُنْثَى تِلْكَ إِذًا قِسْمَةٌ [ضِيزَى]
+src: Mustafa Sadiq al-Rafi'i in "I'jaz al-Qur'an wa al-Balaghah al-Nabawiyyah", and Ibn al-Athir in "al-Mathal al-Sa'ir".
+quiz: Diza means: | *Unjust and wrongful | Equal | Quick
+---
+The Arab idol-worshippers hated having daughters; when a baby girl was born to one of them, his face darkened with gloom. And yet they said: the angels are the daughters of Allah! So what they hated for themselves they attributed to Allah, and kept the sons for themselves.
+
+The Qur'an answered them: {{53:21|Is the male for you and for Him the female}}? Then it passed judgment on that division with a single word: *diza* (ضيزى). It means unjust, short-changing, leaning away from fairness. Saheeh International renders the phrase as {{53:22|an unjust division}}.
+
+So why didn't it say *qismatun ja'irah* or *qismatun zalimah*, the everyday words for "an unjust division"? Both words are well known, and easier.
+
+The masters of eloquence stopped at this word a great deal. They said: this is a strange division that no sane mind can accept, so a strange word that you don't hear every day suited it. And the word is heavy on the tongue, with its *dad* (ض, a thick, heavy "d" sound special to Arabic), its *ya* and its *zay*, as if its very heaviness carries the outrage to you.
+
+On top of that, the ayahs around it all end on the same note: *al-untha* (the female), *al-ukhra* (the other one), *al-huda* (guidance). And *diza* is the only word that gives the meaning and also keeps that tune. Change it, and both the rhythm and the meaning break.
+
+@@ tafta-harada
+title: Tallahi tafta'u... harada (تالله تفتأ.. حرضا): three rare words
+hook: Three rare words, one after another, in a single ayah. Why did they all come together here?
+level: istinbat
+v: 12:85 | قَالُوا [تَاللَّهِ] [تَفْتَأُ] تَذْكُرُ يُوسُفَ حَتَّى تَكُونَ [حَرَضًا] أَوْ تَكُونَ مِنَ الْهَالِكِينَ
+src: al-Suyuti in "al-Itqan" (the chapter on the harmony of wording with meaning), quoting it from Ibn Abi al-Isba'.
+---
+Jacob (Ya'qub, peace be upon him) had spent long years weeping over Joseph (Yusuf), until his eyes turned white with grief. His sons grew tired of the situation and said this sentence to him: {{12:85|By Allah, you will not cease remembering Joseph until you become fatally ill or become of those who perish}}.
+
+What catches your attention is that the sentence holds three unusual choices:
+
+- To swear an oath there are three letters: *waw* (*wallahi*), *ba* (*billahi*) and *ta* (*tallahi*), all meaning "by Allah." The *ta* is the least used and the most unusual of them. And they chose it.
+- For "keep on doing something" there is *ma zala*, *ma bariha* and *ma fati'a*. And *tafta'u*, Saheeh's "you will not cease," is the rarest of them. And they chose it.
+- For perishing there are many words, and *harad* (حرضا), Saheeh's "fatally ill," is one of the strangest. It means someone whose body has wasted away from worry until he is close to death.
+
+The scholars said: since the speech began with the most unusual of the oath letters, it carried on with the most unusual of the verbs and the most unusual of the descriptions, so that all of it would stand on one level.
+
+And there's something else: the situation itself is unusual. A father weeping for a son who has been gone for decades, and never forgetting. A state that can't be described in ordinary words, so words that are anything but ordinary came for it.
+
+@@ ashab-alayka
+title: Shu'ayb without “their brother”
+hook: In Surah Ash-Shu'ara': “their brother Noah”, “their brother Hud”, “their brother Salih”, “their brother Lot”. Then we reach Shu'ayb... and it doesn't say “their brother”!
+level: thabit
+v: 26:106 | إِذْ قَالَ لَهُمْ [أَخُوهُمْ] نُوحٌ أَلَا تَتَّقُونَ
+v: 26:176-177 | كَذَّبَ أَصْحَابُ الْأَيْكَةِ الْمُرْسَلِينَ إِذْ قَالَ لَهُمْ [شُعَيْبٌ] أَلَا تَتَّقُونَ
+v: 7:85 | وَإِلَى مَدْيَنَ [أَخَاهُمْ] شُعَيْبًا
+src: Ibn Kathir in his tafsir on the ayah of Ash-Shu'ara'.
+quiz: Why didn't the Qur'an say “their brother Shu'ayb” about the companions of the thicket? | *Because they were named after a thicket they worshipped, so he wasn't linked to them as a brother | Because Shu'ayb wasn't from their tribe at all | Only for the sake of the rhythm
+---
+Surah Ash-Shu'ara' (The Poets) follows one pattern. Each story begins with the same sentence: the people of so-and-so denied the messengers, when their brother so-and-so said to them... Noah (Nuh), Hud, Salih, Lot (Lut). Four times. For example: {{26:106|When their brother Noah said to them, "Will you not fear Allah}}.
+
+Then comes the story of Shu'ayb (peace be upon him), and whoever knows the Qur'an by heart is used to the pattern. And the ayah comes: {{26:177|When Shu'ayb said to them}}. Where is "their brother"?
+
+And this even though the Qur'an itself, in other surahs, says: {{7:85|And to [the people of] Madyan [We sent] their brother Shu'ayb}}. So he is their brother by lineage.
+
+The secret lies in the name He called them by. In Al-A'raf He called them "Madyan," the name of their tribe, so he is their brother within the tribe. In Ash-Shu'ara' He called them {{26:176|The companions of the thicket}}, *ashab al-aykah*. The *aykah* was a thicket of tangled trees that they worshipped. So He named them after their false object of worship.
+
+Ibn Kathir says: since He linked them to the worship of the thicket, He cut the bond of brotherhood between them and him. A prophet cannot be the "brother" of a people by way of their idolatry (*shirk*).
+
+One word was dropped, and behind it stands a whole creed.
+
+@@ ya-qawmi-isa
+title: “O my people” (ya qawmi) and “O Children of Israel”
+hook: Moses called the Children of Israel “O my people”. Jesus, in the very next ayah, called them “O children of Israel”. Why didn't he say “O my people”?
+level: istinbat
+v: 61:5 | وَإِذْ قَالَ مُوسَى لِقَوْمِهِ [يَا قَوْمِ] لِمَ تُؤْذُونَنِي
+v: 61:6 | وَإِذْ قَالَ عِيسَى ابْنُ مَرْيَمَ [يَا بَنِي إِسْرَائِيلَ] إِنِّي رَسُولُ اللَّهِ إِلَيْكُمْ
+src: Mentioned by al-Alusi in "Ruh al-Ma'ani" on the ayah of As-Saff, and well known among the scholars of tafsir.
+quiz: Not once in the Qur'an did Jesus (peace be upon him) say: | *O my people (ya qawmi) | O Children of Israel | Indeed, I am the messenger of Allah to you
+---
+In Surah As-Saff (The Ranks) there are two ayahs, one right after the other. The first is about Moses (Musa) and the second about Jesus (Isa), peace be upon them, and both of them are addressing the same people: the Children of Israel.
+
+Moses said: {{61:5|O my people}}, *ya qawmi*. And this is the habit of all the prophets in the Qur'an: Noah, Hud, Salih and Shu'ayb all say *ya qawmi*.
+
+Jesus said: {{61:6|O children of Israel}}. And if you searched the whole Qur'an, you wouldn't find Jesus (peace be upon him) saying *ya qawmi* even once.
+
+They said: among the Arabs, a person belongs to his people (*qawm*) through his father. And Allah created Jesus (peace be upon him) from a mother without a father. So he had no lineage among them through a father that would let him say "my people." So he called them by their name: O Children of Israel.
+
+And notice that the same ayah names him {{61:6|Jesus, the son of Mary}}, linking him to his mother. So the way he addresses them and the name he is given go together, and both remind you of the miracle of his birth.
+
+@@ fasda-bima-tumar
+title: Fasda' bima tu'mar (فاصدع بما تؤمر): “declare what you are commanded”
+hook: It didn't say balligh (convey) or a'lin (announce). It said isda'. What's inside this word?
+level: istinbat
+v: 15:94 | [فَاصْدَعْ] بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ
+src: al-Raghib al-Isfahani in "al-Mufradat" (sad' is a crack in hard bodies such as glass and iron), and al-Zamakhshari in "al-Kashshaf".
+---
+In the language, *sad'* (صدع) is a crack in something hard. You say *insada'a al-jidar*, "the wall cracked," and *insada'a al-zujaj*, "the glass cracked." The sound of the cracking is loud, and the mark it leaves stays plain to see; it can't be hidden.
+
+At first the Prophet ﷺ was calling people in secret. Then the command came to do it openly, and it came with this word: {{15:94|Then declare what you are commanded}}. Saheeh International's "declare" is *isda'*.
+
+So it's not just "say," and not just "announce." The meaning is: proclaim the truth openly, in a way that splits falsehood apart and leaves a mark in it that never closes up. Just as glass, once cracked, never goes back to how it was.
+
+There's a second meaning they mentioned in the word: the dawn is called *sadi'* because it splits the darkness. So it's as if the call splits the darkness of idolatry the way dawn splits the night.
+
+It is reported that a Bedouin heard a reciter reading this ayah and fell down in prostration. When they asked him why, he said: "I prostrated to the eloquence of these words."
+
+@@ tastati-tasti
+title: Tastati' (تستطع), then tasti' (تسطع)
+hook: Al-Khidr told Moses “that about which you could not have patience” with tastati'. After explaining everything, he said it again with tasti'. The letter t vanished.
+level: istinbat
+v: 18:78 | سَأُنَبِّئُكَ بِتَأْوِيلِ مَا لَمْ [تَسْتَطِعْ] عَلَيْهِ صَبْرًا
+v: 18:82 | ذَلِكَ تَأْوِيلُ مَا لَمْ [تَسْطِعْ] عَلَيْهِ صَبْرًا
+src: Ibn Kathir in his tafsir on the ayah (once he had explained it, made it clear and removed the difficulty, he said tasti'; before that the difficulty was strong and heavy, so he said tastati').
+quiz: When did the lighter verb tasti' come? | *After al-Khidr explained the reasons and the worry lifted | Before the explanation began | When they boarded the ship
+---
+Moses (Musa, peace be upon him) saw al-Khidr do three things he couldn't keep quiet about: he made a hole in a ship belonging to poor people, he killed a boy, and he rebuilt a wall for stingy people without taking any pay. Three things that weigh heavily on the heart of anyone who sees them and doesn't know the reason.
+
+Before explaining to him, al-Khidr said: {{18:78|I will inform you of the interpretation of that about which you could not have patience}}. Here the verb is *tastati'* (تستطع), complete with all its letters, heavy.
+
+And after he had explained the three reasons to him and everything had come to light, he closed with: {{18:82|That is the interpretation of that about which you could not have patience}}. Here it is *tasti'* (تسطع): the same verb, but the letter *t* (ت) was dropped and it became lighter. (Saheeh International renders both sentences identically, so the change only shows in the Arabic.)
+
+Ibn Kathir says: before the explanation, the matter was puzzling and heavy for Moses, so the word came heavy. And once the difficulty was resolved and the load grew lighter, the word grew lighter with it.
+
+It's as if the word itself let out a sigh and relaxed along with Moses.
+
+@@ yusuf-sijn
+title: “When He took me out of prison”
+hook: Joseph counts Allah's blessings on him in front of his brothers. He mentioned the prison... and said nothing about the well. Why?
+level: istinbat
+v: 12:100 | وَقَدْ أَحْسَنَ بِي إِذْ أَخْرَجَنِي مِنَ [السِّجْنِ] وَجَاءَ بِكُمْ مِنَ الْبَدْوِ مِنْ بَعْدِ أَنْ [نَزَغَ الشَّيْطَانُ] بَيْنِي وَبَيْنَ إِخْوَتِي
+src: al-Qurtubi in his tafsir, Ibn Kathir on the ayah, and al-Sa'di's tafsir (he didn't say "took me out of the well", out of the perfection of his generosity, so that his brothers wouldn't be embarrassed).
+quiz: Whom did Joseph hold responsible for what happened between him and his brothers? | *Satan | His brothers | Himself
+---
+Picture the scene. Joseph (Yusuf, peace be upon him) has become the 'Aziz, the great minister of Egypt, and his brothers, who threw him into the well when he was small, are standing in front of him. He has just told them: {{12:92|No blame will there be upon you today}}. That is, no reproach at all.
+
+Now he begins thanking his Lord and counting the blessings. The two biggest trials of his life were the well and the prison. And the well was the first of the disasters, and the most dangerous.
+
+But he said: {{12:100|when He took me out of prison}}. And he didn't bring up the well at all.
+
+Why? Because the well was his brothers' doing, and they were standing there listening. If he had mentioned it, it would have been as if he were reminding them of their crime after he had forgiven them. So he kept quiet about it, so as not to embarrass them.
+
+And he didn't stop there. When he came to what had happened between him and them, he said: {{12:100|after Satan had induced [estrangement] between me and my brothers}}. He put all the blame on Satan. And he said "between me and my brothers," as if the fault had been shared, when he was the only one who had been wronged!
+
+This is a lesson in forgiveness: whoever truly forgives doesn't go back and reopen the old accounts.
+
+@@ khidr-aradtu
+title: “I intended”, “we intended”, “your Lord intended”
+hook: Al-Khidr explained three actions, and with each one he changed the pronoun: once “I”, once “we”, once “your Lord”.
+level: istinbat
+v: 18:79 | [فَأَرَدْتُ] أَنْ أَعِيبَهَا
+v: 18:81 | [فَأَرَدْنَا] أَنْ يُبْدِلَهُمَا رَبُّهُمَا خَيْرًا مِنْهُ
+v: 18:82 | [فَأَرَادَ رَبُّكَ] أَنْ يَبْلُغَا أَشُدَّهُمَا وَيَسْتَخْرِجَا كَنْزَهُمَا
+src: al-Qurtubi in his tafsir on the ayahs, al-Biqa'i in "Nazm al-Durar", and Ibn 'Ashur in "al-Tahrir wa al-Tanwir".
+quiz: When the talk was about “causing defect” in the ship, to whom did al-Khidr attribute the intention? | *To himself | To Allah, glorified is He | To himself and Allah together
+---
+Everything al-Khidr did was by Allah's command, and he said so plainly at the end: {{18:82|And I did it not of my own accord}}. But look at how he spoke about each action.
+
+The ship: he made a hole in it so that the unjust king wouldn't seize it. On the surface the act is damage and destruction. So he said: {{18:79|So I intended to cause defect in it}}, *fa-aradtu*, "I intended." He attributed the damage to himself, and didn't say "your Lord intended to damage it."
+
+The wall: he built it to protect the treasure of two orphans until they grew up. Pure good, with nothing in it anyone would dislike. So he said: {{18:82|So your Lord intended}}, *fa-arada rabbuka*. He attributed all of the good to Allah.
+
+The boy: here there are two sides. A killing, which on the surface is evil. And giving the parents a better child in his place, which is good. So he said: {{18:81|So we intended}}, *fa-aradna*, in a form that brings both together.
+
+This is called good manners with Allah (*adab*): the good you attribute to Him, and whatever looks on the surface like a flaw you attribute to yourself, even though all of it is by His command.
+
+@@ idha-maridtu
+title: “And when I am ill, it is He who cures me”
+hook: Abraham says “Who created me”, “guides me”, “feeds me”, “gives me drink”. When he reached illness, he changed the way he spoke.
+level: istinbat
+v: 26:78-80 | الَّذِي خَلَقَنِي فَهُوَ يَهْدِينِ وَالَّذِي هُوَ يُطْعِمُنِي وَيَسْقِينِ وَإِذَا [مَرِضْتُ] فَهُوَ يَشْفِينِ
+src: Ibn Kathir in his tafsir on the ayah (he attributed the illness to himself, even though it comes by Allah's decree, out of good manners), and al-Qurtubi.
+---
+Abraham (Ibrahim, peace be upon him) is telling his people about his Lord and counting His actions, glorified is He: {{26:78|Who created me, and He [it is who] guides me}}, {{26:79|And it is He who feeds me and gives me drink}}.
+
+All the actions are attributed to Allah directly. And you'd expect him to carry on in the same pattern: "and who makes me ill, then cures me."
+
+But no. He said: {{26:80|And when I am ill, it is He who cures me}}. For the illness he said *maridtu*, "I fall ill," and attributed it to himself. For the cure he said *huwa yashfin*, "He cures me," and attributed it to his Lord.
+
+And this even though Abraham knew very well that illness and cure both come by Allah's decree. But these are the manners of the prophets in speaking about their Lord: the thing that souls dislike they don't attribute to Him outright, and the blessing they attribute to Him straight away.
+
+You find the same manners in the prayer of Job (Ayyub, peace be upon him): {{21:83|Indeed, adversity has touched me, and you are the Most Merciful of the merciful}}. He didn't say "You have touched me with adversity."
+
+@@ jinn-sharr-urida
+title: “Whether evil is intended... or whether their Lord intends”
+hook: Even the jinn knew how to speak with good manners. One sentence with two verbs: one with its doer named, and one without.
+level: istinbat
+v: 72:10 | وَأَنَّا لَا نَدْرِي أَشَرٌّ [أُرِيدَ] بِمَنْ فِي الْأَرْضِ أَمْ [أَرَادَ بِهِمْ رَبُّهُمْ] رَشَدًا
+src: Ibn Kathir in his tafsir on the ayah (this is from their good manners in expression, since they attributed the evil to no named doer, and attributed the good to Allah).
+quiz: In the jinn's words, which of the two verbs came without naming the doer? | *The verb of evil: urida, “is intended” | The verb of good: arada, “intends” | Both of them
+---
+The jinn used to go up toward the sky to eavesdrop. Suddenly they found the sky full of guards and shooting flames. Something big was happening, and they didn't know what it was. So they said this sentence.
+
+Focus on how it's built. It holds two possibilities: either evil or good.
+
+With evil they said: {{72:10|whether evil is intended}}, *a-sharrun urida*. The verb *urida* (أريد), "is intended," is in the passive, meaning they didn't say who intended it.
+
+And with good they said: {{72:10|or whether their Lord intends for them a right course}}, *am arada bihim rabbuhum rashada*. Here they named the doer outright: their Lord.
+
+They knew that Allah is the One who decrees both good and evil. But they kept their manners: the evil they didn't attribute to Allah with their tongues, and the right course they did attribute to Him.
+
+Ibn Kathir commented on the ayah: "This is from their good manners in expression." And in the authentic (*sahih*) hadith, among the prayers of the Prophet ﷺ, comes: "And evil is not to be ascribed to You."
+
+@@ anamta-maghdub
+title: “You have bestowed favor” and “those who have evoked [Your] anger”
+hook: You read it every day in Al-Fatihah. An'amta has the -ta that means “You”, and al-maghdub doesn't. Had you noticed?
+level: istinbat
+v: 1:7 | صِرَاطَ الَّذِينَ [أَنْعَمْتَ] عَلَيْهِمْ غَيْرِ [الْمَغْضُوبِ] عَلَيْهِمْ وَلَا الضَّالِّينَ
+src: Ibn al-Qayyim in "Bada'i' al-Fawa'id" and in "Madarij al-Salikin", and Ibn Kathir in his tafsir of Al-Fatihah.
+---
+The last ayah of Al-Fatihah (The Opening) mentions three groups: those Allah has blessed, those He is angry with, and those who went astray.
+
+With the blessing, the verb comes attributed to Allah directly, speaking to Him: {{1:7|upon whom You have bestowed favor}}, *an'amta*, where the ending *-ta* means "You." You, my Lord, are the One who blessed.
+
+With the anger, you'd expect the same pattern: *ghayri alladhina ghadibta 'alayhim*, "not those You were angry with." But the ayah said: {{1:7|not of those who have evoked [Your] anger}}, *al-maghdubi 'alayhim*, literally "those who are the object of anger." It is a passive participle (*ism maf'ul*), with no mention of who is angry. (That's why Saheeh International puts "[Your]" in brackets: the Arabic doesn't say it.)
+
+Ibn al-Qayyim mentions more than one wisdom behind this. One is good manners: the blessing is attributed to Allah plainly because it is His bounty, while the anger is mentioned without being attributed to Him directly. Another is that the blessing comes from Allah alone, with no one sharing in it, whereas those who earned anger are the ones Allah is angry with, and His angels and His righteous servants are angry with them too, so the wording came in a general form.
+
+So in every unit (*rak'ah*) of your prayer, along with the supplication, you are learning how to address your Lord.
+
+@@ ya-abati
+title: Ya abati (يا أبت): “O my father”
+hook: Abraham is speaking to a father who worships idols. Four times in a row he calls him by the gentlest form of address in Arabic.
+level: istinbat
+v: 19:42 | إِذْ قَالَ لِأَبِيهِ [يَا أَبَتِ] لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِي عَنْكَ شَيْئًا
+v: 19:45 | [يَا أَبَتِ] إِنِّي أَخَافُ أَنْ [يَمَسَّكَ] عَذَابٌ مِنَ [الرَّحْمَنِ] فَتَكُونَ لِلشَّيْطَانِ وَلِيًّا
+src: al-Zamakhshari in "al-Kashshaf" on the ayahs of Maryam (he went into detail on Abraham's fine manners and the order of his words), and Ibn 'Ashur.
+quiz: When Abraham warned his father of punishment, which name of Allah did he choose? | *The Most Merciful (al-Rahman) | The Compeller (al-Jabbar) | The Avenger (al-Muntaqim)
+---
+*Ya abati* (يا أبتِ) is not the same as *ya abi* (يا أبي), the plain "O my father." The *t* (ت) at its end takes the place of the ending that means "my," and it gives the word tenderness and warmth. It's close to the way a loving son says "Dad" in a soft, affectionate voice. (Saheeh International renders it "O my father.")
+
+Abraham (Ibrahim, peace be upon him) is speaking to his father, who worships idols. And in four ayahs in a row, each one begins with *ya abati*: {{19:42|O my father, why do you worship that which does not hear and does not see}}.
+
+And look at how he ordered his words:
+
+- He began with a question, not an accusation: why do you worship something that doesn't hear and doesn't see?
+- Then he didn't say "you're ignorant." He said: some knowledge has come to me that hasn't come to you.
+- And when he reached the warning, he said: {{19:45|indeed I fear}}, *inni akhafu*. He didn't state the punishment as certain; he said "I fear."
+- And he said *yamassaka* (يمسك), {{19:45|that there will touch you a punishment}}, and a touch is the lightest thing there is. And he said "a punishment," with no description to make it sound terrifying.
+- And from the names of Allah he chose {{19:45|the Most Merciful}}, *al-Rahman*. Even while warning him, he reminded him of mercy.
+
+And after all that gentleness, his father answered him: {{19:46|I will surely stone you, so avoid me a prolonged time}}. And Abraham's only reply was: {{19:47|Peace will be upon you. I will ask forgiveness for you of my Lord}}.
+
+@@ musa-faqir
+title: “For whatever good You would send down to me, in need”
+hook: Moses is a stranger, hungry, with nothing to his name. He prayed to his Lord... and didn't ask for a single thing by name.
+level: istinbat
+v: 28:24 | فَسَقَى لَهُمَا ثُمَّ تَوَلَّى إِلَى الظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ [فَقِيرٌ]
+src: al-Sa'di's tafsir on the ayah (this is asking through his state, and asking through one's state is more eloquent than asking in words), and Ibn Kathir.
+---
+Moses (Musa, peace be upon him) left Egypt on the run and walked for days until he reached Madyan. No food, no home, no one who knew him. Tired as he was, he helped two young women and watered their flock for them, then went and sat down in the shade.
+
+And there he prayed: {{28:24|My Lord, indeed I am, for whatever good You would send down to me, in need}}.
+
+Look closely at the prayer. He didn't say: my Lord, feed me. Nor: my Lord, give me a home and work. He didn't ask for anything specific at all. He only described his state: I am in need of any good You send down to me.
+
+Al-Sa'di says: this is asking through one's state, and that is more eloquent than asking in words. In other words, it is enough for you to lay your need before the Most Generous, and He knows what you need.
+
+And look at what came to him. In the very next ayah: {{28:25|Then one of the two women came to him}}. And after that he had a home, work, a wife and safety. He didn't name a single one of them, and all of them came to him.
+
+@@ ala-istihya
+title: 'Ala istihya' (على استحياء): walking “with shyness”
+hook: It didn't say “walking shyly” or “a shy girl”. It said 'ala istihya', literally “upon shyness”. One small preposition painted the whole scene.
+level: istinbat
+v: 28:25 | فَجَاءَتْهُ إِحْدَاهُمَا تَمْشِي [عَلَى اسْتِحْيَاءٍ]
+src: Ibn 'Ashur in "al-Tahrir wa al-Tanwir" on the ayah ('ala expresses a figurative "being upon", meaning shyness had taken firm hold of her), and Ibn Kathir (he reports from 'Umar: she came walking with shyness, holding her garment over her face).
+quiz: In Arabic, the preposition 'ala at its root means: | *Being on top, one thing over another | Being in company with | Speed
+---
+The daughter of the righteous man came to Moses (Musa, peace be upon him) to tell him that her father wanted him. And the Qur'an described the way she walked in three words: {{28:25|walking with shyness}}, *tamshi 'ala istihya'*.
+
+The basic meaning of the preposition *'ala* (على) is that one thing is on top of another. You say: he rode *'ala* the horse, "upon" the horse. So when it says *tamshi 'ala istihya'*, literally "walking upon shyness," it's as if shyness has become the very road she walks on, or the mount she rides. In other words, shyness isn't something beside her; it has hold of her from every side.
+
+If it had said *tamshi bi-stihya'*, "walking with shyness," the meaning would be: she has a little shyness with her. The difference is huge. (Saheeh International's "with shyness" is closer to this second wording, so the "upon" has to be explained.)
+
+There's another touch some scholars mention: if, when reciting, you pause after {{28:25|walking with shyness}}, then the shyness is in her walk. And if you run on, "with shyness she said," then the shyness is in her speech as well. The ayah allows both: shyness in her walking, and shyness in her speaking.
+
+And she really did speak briefly and add nothing more: {{28:25|Indeed, my father invites you that he may reward you for having watered for us}}. An invitation from her father, and for a clear reason.
+
+@@ uff
+title: Uff (أف): “say not to them [so much as] uff”
+hook: The smallest word of annoyance in the language, just two letters. The Qur'an chose it on purpose, to shut the door from the very start.
+level: thabit
+v: 17:23 | فَلَا تَقُلْ لَهُمَا [أُفٍّ] وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلًا كَرِيمًا
+src: Ibn Kathir in his tafsir on the ayah (do not let them hear any bad word from you, not even "uff", which is the lowest level of bad speech), and it is the legal theorists' famous example of pointing to the greater by forbidding the lesser.
+quiz: Why did the Qur'an choose the word uff in particular for this prohibition? | *Because it is the least thing that can be said, so anything above it is forbidden all the more | Because it is the worst word in the language | Because it was an insult among the Arabs
+---
+*Uff* (أف) isn't a word with a specific meaning. It's a sound that comes out of you when you're fed up. A sigh. The least thing that can come out of a person who's had enough.
+
+When the Qur'an came to forbid hurting one's parents, it didn't start with hitting, or insults, or shouting. It started with the smallest thing: {{17:23|say not to them [so much as], "uff,"}}.
+
+And here is the brilliance of the choice. When it forbids you the lowest level, everything above it is forbidden without needing to be said. If *uff* is forbidden, shouting is worse, and insulting is worse still. Scholars call this "pointing to the greater by the lesser."
+
+And look at when the prohibition came. The ayah says: {{17:23|Whether one or both of them reach old age [while] with you}}. That is, when they grow old and are with you in your home, and their requests multiply and caring for them grows heavy. That is exactly the time when an *uff* slips out of you in spite of yourself. So the prohibition came exactly in its place.
+
+And it didn't stop at forbidding. It gave you the alternative: {{17:23|but speak to them a noble word}}.
+
+@@ la-taqrabu
+title: “Do not approach” unlawful sexual intercourse
+hook: It didn't say “do not commit zina”. It said “do not approach”. The ban begins before the first step.
+level: thabit
+v: 17:32 | وَلَا [تَقْرَبُوا] الزِّنَا إِنَّهُ كَانَ فَاحِشَةً وَسَاءَ سَبِيلًا
+src: al-Sa'di's tafsir on the ayah (forbidding approaching it is more emphatic than forbidding merely doing it, because that includes forbidding all its preliminaries and the things that lead to it), and Ibn Kathir.
+---
+There are sins the Qur'an forbids directly: "do not kill," {{4:29|do not consume one another's wealth unjustly}}. And there are sins about which it says: "do not approach."
+
+Zina, unlawful sexual intercourse, is of the second kind: {{17:32|And do not approach unlawful sexual intercourse}}.
+
+Al-Sa'di explains it: forbidding the approach is stronger than forbidding the act itself, because it forbids the act and also forbids every path that leads to it: the look, being alone together, and the talk that draws you in.
+
+The reason is that this sin doesn't come out of nowhere. It has preliminaries, each step pulls the next one along, and the soul is weak in the face of it. So whoever stops at the start of the road is safer than the one who walks halfway and says, "I'll stop."
+
+You find the same style with an orphan's property: {{17:34|And do not approach the property of an orphan, except in the way that is best}}. Because the money is right in front of you and the orphan is weak and can't hold you to account, the temptation is strong. So the ban came on approaching it at all.
+
+@@ ayyaman-madudat
+title: Ayyaman ma'dudat (أياما معدودات): “a limited number of days”
+hook: A whole month of fasting is prescribed for you. And the first description it is given is “a limited number of days”. Two words that make the whole thing feel lighter.
+level: istinbat
+v: 2:183-184 | كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ [أَيَّامًا مَعْدُودَاتٍ]
+src: Ibn 'Ashur in "al-Tahrir wa al-Tanwir" on the ayah (it described them as ma'dudat, "counted", to make it easier on those it is prescribed for), and al-Sa'di's tafsir.
+---
+Fasting is a duty with hardship in it: hunger and thirst from dawn to sunset, for a whole month. And when the Qur'an prescribed it, it prepared the ground in a way that makes you accept it before you hear its details.
+
+First, it called you by the dearest of descriptions: {{2:183|O you who have believed}}.
+
+Second, it told you that you're not the first: {{2:183|as it was decreed upon those before you}}. A hard thing becomes easier when you know others have done it before you.
+
+Third, it told you the benefit: {{2:183|that you may become righteous}}.
+
+Then it described how long it lasts: {{2:184|a limited number of days}}, in Arabic *ayyaman ma'dudat*, literally "counted days." It didn't say "a full month" at the start. It said "days," and it said "counted." And what you count is something small; when there's a lot of something, you don't count it.
+
+The same word came about the paltry price Joseph (Yusuf) was sold for: {{12:20|a few dirhams}}, in Arabic *darahima ma'dudah*, "counted dirhams." That is, so few they could be counted out one by one.
+
+And right after that it opened the door of concession: whoever is ill or traveling may break the fast and make it up later. So by the time you reach the name of the month, you are already at ease.
+
+@@ ghallaqat
+title: Ghallaqat al-abwab (غلقت الأبواب): “she closed the doors”
+hook: It didn't say aghlaqat al-bab, “she closed the door”. It said ghallaqat al-abwab: a doubled letter and a plural, and the scene became something else.
+level: istinbat
+v: 12:23 | وَ[غَلَّقَتِ] [الْأَبْوَابَ] وَقَالَتْ هَيْتَ لَكَ
+src: al-Razi in "Mafatih al-Ghayb" on the ayah (ghallaqat came in the form for multiplying the action), al-Zamakhshari in "al-Kashshaf", and Ibn 'Ashur in "al-Tahrir wa al-Tanwir" (the doubling conveys the intensity and force of the action).
+quiz: The doubled letter in ghallaqat points to: | *Doing it many times and with great force | That the door was broken | That she closed it quietly
+---
+*Aghlaqa* (أغلق) is an ordinary verb: he shut the door, and that's that.
+
+*Ghallaqa* (غلّق), with a doubled *l*, carries the sense of many times and great intensity. It's like the difference between *kasara*, "he broke," and *kassara*, "he smashed to pieces," or between *qata'a*, "he cut," and *qatta'a*, "he cut into pieces." The doubling tells you the action was repeated, or done with force.
+
+And the ayah didn't stop at the doubling. It said {{12:23|the doors}}, *al-abwab*, in the plural, not a single door.
+
+Put the two together and picture the scene: {{12:23|She closed the doors}}. The wife of al-'Aziz in her palace, shutting one door after another, and making each one fast. She left no way out.
+
+These two words tell you two things. First: she had planned it and was set on it; it wasn't a passing moment of weakness. Second: the size of the test Joseph (Yusuf, peace be upon him) was in. A young man, a stranger, in the house of his mistress, all the doors locked, and no one watching.
+
+And yet his answer was two words: {{12:23|[I seek] the refuge of Allah}}, *ma'adha Allah*.
+
+And two ayahs later, when Joseph ran for the door, the Qur'an said: {{12:25|And they both raced to the door}}. One door. Because someone running away only cares about the door in front of him.
+
+@@ asaya-musa
+title: “It is my staff”
+hook: Allah asked Moses a question whose answer was one word. Moses replied with four sentences. Why did he go on so long?
+level: istinbat
+v: 20:17-18 | وَمَا تِلْكَ بِيَمِينِكَ يَا مُوسَى قَالَ هِيَ عَصَايَ [أَتَوَكَّأُ عَلَيْهَا وَأَهُشُّ بِهَا عَلَى غَنَمِي وَلِيَ فِيهَا مَآرِبُ أُخْرَى]
+src: al-Zamakhshari in "al-Kashshaf" on the ayah, al-Biqa'i in "Nazm al-Durar" (he drew the answer out, taking comfort in the delight of being addressed), and al-Alusi in "Ruh al-Ma'ani".
+---
+Moses (Musa, peace be upon him) was standing in the sacred valley, and Allah was speaking to him. Then came the question: {{20:17|And what is that in your right hand, O Moses}}?
+
+The answer called for one word: a staff. And Allah, glorified is He, already knew what was in his hand.
+
+But Moses said: {{20:18|It is my staff}}. And he didn't stop there. He went on: {{20:18|I lean upon it}}. And on: {{20:18|and I bring down leaves for my sheep}}, meaning I beat the trees with it so the leaves fall for the sheep. And on: {{20:18|and I have therein other uses}}, meaning other purposes.
+
+The scholars of tafsir stopped at this lengthening. They said: when you love someone, you wish the conversation with them would never end. And Moses was in a position no human being had ever been in: his Lord was speaking to him directly. So he found a chance to go on, and he went on.
+
+And notice the last sentence: *ma'arib ukhra*, "other uses." He summed it up without going into detail, as if leaving the door open, hoping to be asked "what are these uses?" so that he could keep talking.
+
+And the question itself had a wisdom behind it: Allah wanted Moses to confirm with his own tongue that it was an ordinary staff, before he saw it turn into a snake.
+
+@@ hudhud-mali
+title: “Why do I not see the hoopoe?”
+hook: Solomon was a king with an army of men, jinn and birds. When a single bird went missing, the first thing he doubted was himself.
+level: istinbat
+v: 27:20 | وَتَفَقَّدَ الطَّيْرَ فَقَالَ [مَا لِيَ لَا أَرَى] الْهُدْهُدَ أَمْ كَانَ مِنَ الْغَائِبِينَ
+src: al-Qurtubi in his tafsir on the ayah, and al-Zamakhshari in "al-Kashshaf".
+quiz: The first question Solomon asked when he didn't see the hoopoe was about: | *Himself: why don't I see it? | The hoopoe: where did it go? | The soldiers: who let it go?
+---
+First: {{27:20|And he took attendance of the birds}}. A king of that stature, Solomon (Sulayman), with an army beyond counting, and still he checks for himself and notices that a small bird is missing. That alone is a lesson in responsibility.
+
+Then look at how the question is phrased. He didn't say: "Where is the hoopoe?" Nor: "Why is it absent?"
+
+He said: {{27:20|Why do I not see the hoopoe}}, *ma liya la ara al-hudhud*. In other words: what's wrong with me that I don't see it? He started with himself. Maybe it's here and I'm the one who hasn't noticed; maybe something is hiding it from me.
+
+And once he was sure, he moved on to the second possibility: {{27:20|or is he among the absent}}.
+
+This is a lesson in manners when judging people: before you accuse someone else of falling short, assume first that the fault lies with you.
+
+And even when he threatened it afterwards, he left it a way out: {{27:21|unless he brings me clear authorization}}. That is, unless it brought a clear excuse. And it really did bring an excuse no one could have imagined: news of the kingdom of Sheba (Saba').

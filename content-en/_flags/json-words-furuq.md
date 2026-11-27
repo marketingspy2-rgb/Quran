@@ -1,0 +1,13 @@
+- [source] all entries.*.quote.text: al-'Askari's words (al-Furuq al-Lughawiyyah) translated faithfully; the distinguishing Arabic terms kept in transliteration inside the quote.
+- [source] entries.0.quote.src (shared by 16 entries): "Abu Hilal al-'Askari, al-Furuq al-Lughawiyyah (Linguistic Distinctions)".
+- [arabic] entries.16.quote.text: "no lahw that is not la'ib, while there may be la'ib that is not lahw" translated literally, though it reads opposite to the order in the body; check against the source.
+- [arabic] entries.18.body.0: Saheeh 12:86 renders bathth "my suffering" and huzn "my grief"; noted in prose.
+- [arabic] entries.29.body.0: Saheeh 42:28 renders al-ghayth "the rain"; noted.
+- [arabic] entries.12.body.2: 49:11 Saheeh "do not insult one another"; explained the Arabic literally says "do not talmizu yourselves".
+- [arabic] entries.13.body.1: 33:32 Saheeh "do not be soft in speech"; explained literally "do not show khudu' in speech".
+- [ruling] entries.14.body.2: prescribed punishment for zina (24:2) and the reason ra'fah not rahmah is used, translated as is.
+- [aqidah] entries.11.body.2: Allah is described as al-'Alim and not as 'arif, kept.
+- [hadith] entries.26.body.2: the waking supplication (a hadith, not an ayah) translated in quotes, no token.
+- [other] entries.24.body.2: "the accusation against the Mother of the Believers 'A'ishah (may Allah be pleased with her)" kept with the honorific as in the Arabic.
+- [other] entries.10.words.1.clue, 31.words.0.clue: the "..." blanks of the Arabic clues kept as blanks.
+- [other] entries.11.hook: the unmarked quote of 47:19 ("So know ... no deity except Allah") made a token.

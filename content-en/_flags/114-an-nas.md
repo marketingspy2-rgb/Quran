@@ -1,0 +1,6 @@
+- [hadith] paragraph 5 ("Have you not seen ayahs..."): Sahih Muslim wording translated in double quotes as "Have you not seen ayahs that were sent down tonight, the like of which has never been seen?"
+- [hadith] paragraph 21 (the man with thoughts he could not speak about): translated "Praise be to Allah, who reduced his scheming to mere whispering"; the source line itself says the grading needs confirming and notes Abu Dawud's different wording ("that I should become charcoal", rendering of «حممة»).
+- [hadith] paragraph 22 (the donkey stumbling): "May Satan perish" for «تعس الشيطان», and "he shrinks until he becomes like a fly" for «تصاغر حتى يصير مثل الذباب».
+- [arabic] paragraphs 3 and 18 and 24: the count of the word «الناس» and the words *a'udhu*, *al-khannas*, *al-jinnah* are kept in transliteration and explained; "five times" refers to the Arabic word, which Saheeh renders "mankind" each time.
+- [attribute] paragraph 9 ("the King who holds everything in His hand", «بيده كل شي»): rendered literally.
+- [other] paragraphs 25 and 26: the Arabic quotes 112:1 («قل هو الله أحد») and Al-Fatihah («رب العالمين»، «مالك يوم الدين»، «إياك نعبد») without tashkeel; they are ayahs, so I rendered them as Saheeh verse tokens rather than our own translation.

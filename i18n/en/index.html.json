@@ -1,0 +1,274 @@
+[
+[
+"<html lang=\"ar\" dir=\"rtl\">",
+"<html lang=\"en\" dir=\"ltr\">"
+],
+[
+"<title>قصص السور</title>",
+"<title>Surah Stories</title>"
+],
+[
+"<meta name=\"description\" content=\"كل سورة لها قصة. سور القرآن كلها محكية من أولها لآخرها، كأننا جالسين نسولف.\">",
+"<meta name=\"description\" content=\"Every surah has a story. The surahs of the Qur'an told from beginning to end, as if we were sitting and chatting.\">"
+],
+[
+"<meta name=\"apple-mobile-web-app-title\" content=\"قصص السور\">",
+"<meta name=\"apple-mobile-web-app-title\" content=\"Surah Stories\">"
+],
+[
+"<link rel=\"alternate\" hreflang=\"en\" href=\"en/index.html\">",
+"<link rel=\"alternate\" hreflang=\"ar\" href=\"../\">"
+],
+[
+"<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='en'&&!/edit/.test(location.hash))location.replace('en/index.html'+location.hash)}catch(e){}</script>",
+"<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='ar')location.replace('../'+location.hash)}catch(e){}\n/* the English edition keeps its own saved progress and settings: every key it stores gets an \"en:\" prefix */\n(function(){try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,k=function(x){return x==='qisas-lang'?x:'en:'+x};S.getItem=function(x){return g.call(this,k(x))};S.setItem=function(x,v){return s.call(this,k(x),v)};S.removeItem=function(x){return r.call(this,k(x))}}catch(e){}})();</script>"
+],
+[
+"<link rel=\"preload\" href=\"fonts/vazirmatn-arabic-700.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>",
+"<link rel=\"preload\" href=\"fonts/vazirmatn-latin-700.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>"
+],
+[
+"<link rel=\"preload\" href=\"fonts/vazirmatn-arabic-400.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>",
+"<link rel=\"preload\" href=\"fonts/vazirmatn-latin-400.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>"
+],
+[
+"<h1>كل سورة،<br>لها قصة.</h1><p>نحكي لك السورة من أولها لآخرها، كأننا جالسين نسولف. ما تحتاج تعرف شي قبل.</p>",
+"<h1>Every surah<br>has a story.</h1><p>We tell you each surah from beginning to end, as if we were sitting and chatting. You don't need to know anything beforehand.</p>"
+],
+[
+"<h1>اقرأها<br>أو اسمعها.</h1><p>الآيات بصوت قارئ حقيقي، والكلام ينوّر قدامك كلمة كلمة وانت تسمع.</p>",
+"<h1>Ayah by ayah,<br>in plain words.</h1><p>Every ayah's meaning comes from the Saheeh International translation. Tap an ayah to see its Arabic text.</p>"
+],
+[
+"<h1>رحلة المصحف،<br>سورة سورة.</h1><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p>",
+"<h1>A journey through the mushaf,<br>surah by surah.</h1><p>From An-Nas all the way to Al-Fatihah. We remember where you stopped, and you watch your journey grow.</p>"
+],
+[
+"<button class=\"btn primary\" id=\"onbNext\" type=\"button\">التالي</button>",
+"<button class=\"btn primary\" id=\"onbNext\" type=\"button\">Next</button>"
+],
+[
+"<button class=\"btn ghost\" id=\"onbSkip\" type=\"button\">تخطّ</button>",
+"<button class=\"btn ghost\" id=\"onbSkip\" type=\"button\">Skip</button>"
+],
+[
+"<a class=\"lang-sw onb-lang\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" data-lang=\"en\">Read in English</a>",
+"<a class=\"lang-sw onb-lang\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">اقرأ بالعربي</a>"
+],
+[
+"<h1 class=\"h-title\">قصص السور</h1>",
+"<h1 class=\"h-title\">Surah Stories</h1>"
+],
+[
+"<a class=\"lang-sw\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" data-lang=\"en\">English</a><a class=\"streak\" href=\"#journey\" id=\"streak\" aria-label=\"رحلتي\"></a>",
+"<a class=\"lang-sw\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">العربية</a><a class=\"streak\" href=\"#journey\" id=\"streak\" aria-label=\"My journey\"></a>"
+],
+[
+"<p class=\"draft-note\">القصص مسودات، ولسه ما راجعها مختص شرعي. كل معلومة لها مصدر في آخر القصة.</p>",
+"<p class=\"draft-note\">The stories are drafts and have not yet been reviewed by a scholar. Every piece of information has a source at the end of the story. The meanings of the ayahs are from Saheeh International; everything else is our translation.</p>"
+],
+[
+"<h1 class=\"h-title\">المكتبة</h1>",
+"<h1 class=\"h-title\">Library</h1>"
+],
+[
+"placeholder=\"دوّر على سورة\"",
+"placeholder=\"Search for a surah\""
+],
+[
+"<p class=\"empty\" id=\"empty\" hidden>ما لقينا سورة بهالاسم.</p>",
+"<p class=\"empty\" id=\"empty\" hidden>No surah by that name.</p>"
+],
+[
+"<h1 class=\"h-title\">رحلتي</h1>",
+"<h1 class=\"h-title\">My journey</h1>"
+],
+[
+"<p class=\"j-hint\">المصحف كله، من الناس لين الفاتحة. كل دائرة سورة، اضغط عليها وابدأ.</p>",
+"<p class=\"j-hint\">The whole mushaf, from An-Nas to Al-Fatihah. Each circle is a surah: tap one and begin.</p>"
+],
+[
+"<button class=\"btn ghost small\" id=\"reset\" type=\"button\">ابدأ الرحلة من جديد</button>",
+"<button class=\"btn ghost small\" id=\"reset\" type=\"button\">Start the journey over</button>"
+],
+[
+"<p class=\"confirm\" id=\"resetConfirm\" hidden>بتنمسح كل قراءاتك على هالجهاز. متأكد؟ <button class=\"link danger\" id=\"resetYes\" type=\"button\">إيه، امسح</button> <button class=\"link\" id=\"resetNo\" type=\"button\">لا</button></p>",
+"<p class=\"confirm\" id=\"resetConfirm\" hidden>All your reading on this device will be erased. Are you sure? <button class=\"link danger\" id=\"resetYes\" type=\"button\">Yes, erase</button> <button class=\"link\" id=\"resetNo\" type=\"button\">No</button></p>"
+],
+[
+"<p class=\"hello\">أكثر من طريقة تعيش فيها مع القرآن</p><h1 class=\"h-title\">الأقسام</h1>",
+"<p class=\"hello\">More ways to live with the Qur'an</p><h1 class=\"h-title\">Sections</h1>"
+],
+[
+"aria-label=\"صفحات السورة\"",
+"aria-label=\"Pages of the surah\""
+],
+[
+"<span class=\"kicker\" id=\"aNextK\">اللي بعدها</span>",
+"<span class=\"kicker\" id=\"aNextK\">Up next</span>"
+],
+[
+"<p class=\"final\" id=\"aFinal\" hidden>وبهذا خلصت قصص المصحف كله، من الناس لين الفاتحة.</p>",
+"<p class=\"final\" id=\"aFinal\" hidden>And with that you have finished the stories of the whole mushaf, from An-Nas to Al-Fatihah.</p>"
+],
+[
+"<button class=\"btn primary\" id=\"share\" type=\"button\">شارك القصة</button>",
+"<button class=\"btn primary\" id=\"share\" type=\"button\">Share the story</button>"
+],
+[
+"<a class=\"btn ghost\" href=\"#home\">الرئيسية</a>",
+"<a class=\"btn ghost\" href=\"#home\">Home</a>"
+],
+[
+"<summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary>",
+"<summary>Sources <span>· draft, not yet reviewed by a scholar</span></summary>"
+],
+[
+"<span>اسحب يمين للصفحة الجاية، ويسار للي قبلها</span>",
+"<span>Swipe right for the next page, left for the previous one</span>"
+],
+[
+"aria-label=\"رجوع\"",
+"aria-label=\"Back\""
+],
+[
+"aria-label=\"إعدادات القراءة\"",
+"aria-label=\"Reading settings\""
+],
+[
+"<span id=\"dockPct\">٠٪</span>",
+"<span id=\"dockPct\">0%</span>"
+],
+[
+"aria-label=\"استمع\"",
+"aria-label=\"Listen\""
+],
+[
+"<span id=\"playLbl\">اسمعها</span>",
+"<span id=\"playLbl\">Listen</span>"
+],
+[
+"aria-label=\"التنقل\"",
+"aria-label=\"Navigation\""
+],
+[
+"<span>الرئيسية</span>",
+"<span>Home</span>"
+],
+[
+"<span>المكتبة</span>",
+"<span>Library</span>"
+],
+[
+"<span>رحلتي</span>",
+"<span>Journey</span>"
+],
+[
+"<span>الأقسام</span>",
+"<span>Sections</span>"
+],
+[
+"<p class=\"sheet-t\">حجم الخط</p>",
+"<p class=\"sheet-t\">Text size</p>"
+],
+[
+"aria-label=\"صغّر الخط\">ا</button>",
+"aria-label=\"Smaller text\">A</button>"
+],
+[
+"aria-label=\"كبّر الخط\">ا</button>",
+"aria-label=\"Bigger text\">A</button>"
+],
+[
+"<p class=\"sheet-t\">لون الصفحة</p>",
+"<p class=\"sheet-t\">Page colour</p>"
+],
+[
+"<i class=\"sw auto\"></i>تلقائي",
+"<i class=\"sw auto\"></i>Auto"
+],
+[
+"<i class=\"sw light\"></i>فاتح",
+"<i class=\"sw light\"></i>Light"
+],
+[
+"<i class=\"sw paper\"></i>ورقي",
+"<i class=\"sw paper\"></i>Paper"
+],
+[
+"<i class=\"sw dark\"></i>داكن",
+"<i class=\"sw dark\"></i>Dark"
+],
+[
+"<p class=\"set-t\">شرح الكلمات</p><p class=\"set-d\">الكلمات الصعبة في الآيات يطلع تحتها خط منقّط، اضغط عليها ويطلع لك معناها.</p>",
+"<p class=\"set-t\">Word meanings</p><p class=\"set-d\">Hard words get a dotted underline: tap one to see its meaning.</p>"
+],
+[
+"aria-label=\"شرح الكلمات\"",
+"aria-label=\"Word meanings\""
+],
+[
+"<p class=\"set-t\">اللغة</p><p class=\"set-d\">التطبيق كامل بالإنجليزي، ومعاني الآيات من ترجمة صحيح إنترناشيونال.</p>",
+"<p class=\"set-t\">Language</p><p class=\"set-d\">The whole app is also in Arabic, the language the stories were first written in.</p>"
+],
+[
+"<a class=\"lang-sw\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" data-lang=\"en\">English</a>\n  </div>",
+"<a class=\"lang-sw\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">العربية</a>\n  </div>"
+],
+[
+"aria-label=\"سكّر\"",
+"aria-label=\"Close\""
+],
+[
+">عدّل هالشرح</button>",
+">Edit this explanation</button>"
+],
+[
+"<span>وضع التعديل</span><button type=\"button\" id=\"edLock\" class=\"link\">اقفل</button>",
+"<span>Editing mode</span><button type=\"button\" id=\"edLock\" class=\"link\">Lock</button>"
+],
+[
+"</svg>أضف شرح</button>",
+"</svg>Add explanation</button>"
+],
+[
+"<h2 class=\"g-word\" id=\"pinT\">افتح التعديل</h2>",
+"<h2 class=\"g-word\" id=\"pinT\">Open editing</h2>"
+],
+[
+"<p class=\"set-d\" id=\"pinD\">اكتب الرقم السري. بعدها تقدر تظلل أي كلمة أو عبارة في القصة وتضيف لها شرح.</p>",
+"<p class=\"set-d\" id=\"pinD\">Enter the PIN. Then you can highlight any word or phrase in a story and add an explanation to it.</p>"
+],
+[
+"aria-label=\"الرقم السري\"",
+"aria-label=\"PIN\""
+],
+[
+"<button class=\"btn primary\" id=\"pinGo\">افتح</button><button class=\"btn ghost\" type=\"button\" id=\"pinCancel\">إلغاء</button>",
+"<button class=\"btn primary\" id=\"pinGo\">Open</button><button class=\"btn ghost\" type=\"button\" id=\"pinCancel\">Cancel</button>"
+],
+[
+"<label class=\"ed-l\" for=\"edText\">الشرح</label>",
+"<label class=\"ed-l\" for=\"edText\">Explanation</label>"
+],
+[
+"<label class=\"ed-l\" for=\"edSrc\">المصدر <span>(اختياري، يطلع تحت الشرح)</span></label>",
+"<label class=\"ed-l\" for=\"edSrc\">Source <span>(optional, shown under the explanation)</span></label>"
+],
+[
+"placeholder=\"مثلًا: السعدي\"",
+"placeholder=\"For example: al-Sa'di\""
+],
+[
+"<button class=\"btn primary\" id=\"edSave\">احفظ</button><button class=\"btn ghost\" type=\"button\" id=\"edCancel\">إلغاء</button>",
+"<button class=\"btn primary\" id=\"edSave\">Save</button><button class=\"btn ghost\" type=\"button\" id=\"edCancel\">Cancel</button>"
+],
+[
+">احذف الشرح</button>",
+">Delete the explanation</button>"
+],
+[
+"التطبيق يحتاج تفعيل JavaScript.",
+"The app needs JavaScript turned on."
+]
+]

@@ -1,0 +1,10 @@
+- [attribute] 25:46 *qabadnahu ilayna*: rendered "literally 'We drew it in to Ourselves'; Saheeh renders it 'We hold it in hand'", and "As if Allah pulls the shadow in toward Himself" for «كأن الله يسحب الظل شوي شوي لعنده». Reviewer may check this wording about Allah.
+- [attribute] 25:59 and al-Sa'di: "He established Himself above the vastest of created things with the vastest of attributes"; "His being high above the Throne and His being distinct from them"; and the Arabic's "an establishing that befits His majesty, whose manner we do not know and which we do not liken to anything": translated literally, following Saheeh's "established Himself above the Throne".
+- [attribute] "the Ever-Living who does not die", al-Sa'di "complete, absolute life": literal.
+- [term] 25:52 *jihad*: the Arabic says the great striving here is with the Qur'an, in Makkah with no fighting; rendered "striving (*jihad*)". Saheeh already includes "with the Qur'an", noted in the prose.
+- [arabic] 25:47 *subat* (cut off) and *nushur* (resurrection): Saheeh "rest" and "resurrection"; root explained. The link to 25:40 is the Arabic's own editorial note.
+- [arabic] 25:53 «حجرا محجورا»: Saheeh renders it "prohibiting partition" here and "Prevented and inaccessible" in 25:22; the Arabic's "you heard it in the last episode" kept with both tokens. The Arabic says the criminals say it in 25:22 (a view in tafsir; Saheeh brackets the angels as the speakers): translated as the Arabic has it; reviewer may check.
+- [ruling] *tahur*: al-Sa'di "it purifies from ritual impurity and from filth" (الحدث والخبث): translated.
+- [term] *wird*: glossed "regular portion of worship".
+- [other] "If you've lived in the Gulf, you know this feeling": kept as in the Arabic.
+- [other] al-Sa'di quoting Quraysh: "he says: O Most Merciful!": translated as is; 17:110 quoted without tashkeel rendered as token.

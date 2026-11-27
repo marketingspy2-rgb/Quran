@@ -23,6 +23,9 @@ const epsOf = s => SURAHS.find(g => g.num === s.num).eps;
 const epLabel = s => s.pg ? 'صفحة ' + AR(s.pg) : 'الحلقة ' + ORD[s.ep];
 const unitsLabel = (g, n) => (g.eps[0].pg ? (n <= 10 ? AR(n) + ' صفحات' : AR(n) + ' صفحة') : AR(n) + ' حلقات');
 
+// The language switch remembers the choice, so the app opens in that language next time.
+document.addEventListener('click', e => { const a = e.target.closest('.lang-sw'); if (a) try { localStorage.setItem('qisas-lang', a.dataset.lang); } catch (x) {} });
+
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-v2';
 const st = { seen: false, last: null, size: 1, theme: 'auto', gloss: true, p: {}, days: [], mins: 0 };
@@ -583,7 +586,38 @@ $('glossSw').onclick = () => { st.gloss = !st.gloss; applyGloss(); save(); };
 // A hard word in a verse is marked at build time (span.g); tapping it opens a light sheet with its meaning.
 // The sheet never touches the narration, so listening carries on underneath.
 let gFrom = null, gCur = null;
+// English edition: an ayah (span.v with data-r, e.g. "93:3" or "2:1-2") opens the same sheet with the Arabic
+// text and the whole Saheeh International meaning of the ayah(s) it quotes.
+const ayahCache = {};
+const ayahFile = (dir, n) => ayahCache[dir + n] || (ayahCache[dir + n] = fetch(`${dir}/${n}.json`).then(r => r.json()));
+async function openAyah(el) {
+  const keys = [];
+  for (const part of el.dataset.r.split(',')) {
+    const [n, a] = part.split(':'), [x, y] = a.split('-').map(Number);
+    for (let k = x; k <= (y || x); k++) keys.push([+n, k]);
+  }
+  try {
+    const nums = [...new Set(keys.map(k => k[0]))];
+    const ar = {}, en = {};
+    await Promise.all(nums.map(async n => { ar[n] = (await ayahFile('quran', n)).v; en[n] = await ayahFile('saheeh', n); }));
+    gFrom = el; gCur = null;
+    const name = n => (SURAHS.find(g => g.num === n) || {}).name || (window.SURAH_NAME ? SURAH_NAME[n] : n);
+    $('gRef').textContent = `${name(keys[0][0])} ${el.dataset.r}`;
+    $('gWord').textContent = keys.map(([n, a]) => ar[n][a - 1] + ' ﴿' + a + '﴾').join(' ');
+    $('gWord').lang = 'ar'; $('gWord').dir = 'rtl';
+    $('gWord').classList.add('long', 'ayah-ar');
+    $('gText').textContent = keys.map(([n, a]) => en[n][a - 1]).join(' ');
+    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;
+    $('gEdit').hidden = true;
+    const sh = $('gSheet');
+    sh.style.transform = '';
+    sh.hidden = false; $('gScrim').hidden = false;
+    $('gClose').focus({ preventScroll: true });
+  } catch (e) { /* offline and not cached yet: the ayah stays as it is */ }
+}
 function openGloss(el) {
+  if (el.dataset.r) return openAyah(el);
+  $('gWord').classList.remove('ayah-ar'); $('gWord').removeAttribute('lang'); $('gWord').removeAttribute('dir');
   if (!st.gloss) return;
   let ref, word, text, src;
   if (el.dataset.n) { // an extra explanation the editor added
@@ -615,9 +649,9 @@ function closeGloss() {
   $('gSheet').hidden = true; $('gScrim').hidden = true;
   if (gFrom) { gFrom.focus({ preventScroll: true }); gFrom = null; }
 }
-$('rBody').addEventListener('click', e => { const el = e.target.closest('.g'); if (el && getSelection().isCollapsed) openGloss(el); });
+$('rBody').addEventListener('click', e => { const el = e.target.closest('.g, .v[data-r]'); if (el && getSelection().isCollapsed) openGloss(el); });
 $('rBody').addEventListener('keydown', e => {
-  const el = e.target.closest && e.target.closest('.g');
+  const el = e.target.closest && e.target.closest('.g, .v[data-r]');
   if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openGloss(el); }
 });
 $('gClose').onclick = closeGloss;

@@ -1,0 +1,789 @@
+{
+ "entries": [
+  {
+   "root": "دنو",
+   "group": "life",
+   "title": "Al-Dunya (الدنيا): this world",
+   "short": "The nearest",
+   "hook": "\"Al-dunya\" isn't a name, it's a description. It means: the nearest. Or the lesser.",
+   "core": [
+    "*Al-dunya* (الدنيا) is the feminine of *al-adna* (الأدنى), \"the nearer.\" And *dunuww* (الدنوّ) means nearness. So when the Qur'an says *al-hayat al-dunya*, \"the life of this world,\" it is describing this life as the near one: the one right in front of you now, as opposed to the Hereafter (*al-akhirah*), which comes later.",
+    "*Al-adna* also comes with the meaning of \"the lesser\" and \"the lower.\" So the name itself carries a judgment: a life that is near, and of less worth than the one after it.",
+    "The root comes {n:دنو} times, and the word *al-dunya* on its own {n:دنو/دُنْيا} times. The Qur'an doesn't condemn this world as a blessing in itself; it condemns letting it distract you from what lasts longer. And it taught you to pray: {{2:201|Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good}}."
+   ],
+   "senses": [
+    {
+     "t": "The near life",
+     "d": "Amusement, diversion, adornment, boasting and competing for more. Like rain that made crops grow, and then they turned yellow and crumbled.",
+     "ref": "57:20",
+     "lem": [
+      "دُنْيا"
+     ]
+    },
+    {
+     "t": "Nearness",
+     "d": "Gabriel (Jibril, peace be upon him), when he came near the Prophet ﷺ: {{53:8|Then he approached and descended}}. The Arabic verb here, *dana* (دنا), means he came near.",
+     "ref": "53:8",
+     "lem": [
+      "دَنا"
+     ]
+    },
+    {
+     "t": "Fruit close at hand",
+     "d": "The fruit of Paradise, *qutufuha daniyah* (قطوفها دانية), \"its fruit to be picked hanging near\": close enough to take while you're sitting.",
+     "ref": "69:23",
+     "lem": [
+      "دانِيَة"
+     ]
+    },
+    {
+     "t": "The nearest land",
+     "d": "The Romans were defeated {{30:3|In the nearest land}} (*fi adna al-ard*): the part of their land nearest to the Arabian Peninsula.",
+     "ref": "30:3",
+     "lem": [
+      "أَدْنَى"
+     ]
+    },
+    {
+     "t": "The lesser",
+     "d": "The Children of Israel asked for herbs and onions instead of the manna and quails, so they were told: would you exchange the lesser (*al-adna*) for what is better?",
+     "ref": "2:61",
+     "lem": [
+      "أَدْنَى"
+     ]
+    },
+    {
+     "t": "A near punishment before the greater one",
+     "d": "*Al-'adhab al-adna*, \"the nearer punishment\": the calamities of this world, before the greater punishment, so that perhaps they will return.",
+     "ref": "32:21",
+     "lem": [
+      "أَدْنَى"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "أخر",
+   "group": "life",
+   "title": "Al-Akhirah (الآخرة): the Hereafter",
+   "short": "The one that comes later",
+   "hook": "This world is \"the nearest,\" and the Hereafter is \"the later one.\" And the Qur'an says the later one is the more lasting.",
+   "core": [
+    "*Al-akhir* (الآخِر), \"the last,\" is the opposite of *al-awwal*, \"the first.\" And *al-akhirah* (الآخرة) is the home that comes after this home. The name itself reminds you that there is something after, and that what you're living in now is not the end.",
+    "Among the names of Allah is *al-Akhir* (الآخِر), \"the Last\": the One who remains after everything has passed away.",
+    "In many places the Qur'an pairs believing in Allah with believing in the Last Day, as if they were two ends: you believe in the One who began you, and you believe in the Day on which you return to Him.",
+    "A note on the count: the root comes {n:أخر} times, of which {n:أخر/آخِر} are the word *akhir* (آخِر), with an \"i\" sound after the *kh* (\"last\"), as in \"the Last,\" \"the Hereafter\" and \"the later ones.\" Most of the rest is the word *akhar* (آخَر), with an \"a\" sound after the *kh*, which means \"other,\" plus the verbs of delaying."
+   ],
+   "senses": [
+    {
+     "t": "The Last Day",
+     "d": "People who say {{2:8|We believe in Allah and the Last Day,\" but they are not believers}}.",
+     "ref": "2:8",
+     "lem": [
+      "آخِر"
+     ]
+    },
+    {
+     "t": "Allah's name, the Last",
+     "d": "{{57:3|He is the First and the Last, the Ascendant and the Intimate}}.",
+     "ref": "57:3",
+     "lem": [
+      "آخِر"
+     ]
+    },
+    {
+     "t": "The Hereafter is better",
+     "d": "{{93:4|And the Hereafter is better for you than the first [life]}}.",
+     "ref": "93:4",
+     "lem": [
+      "آخِر"
+     ]
+    },
+    {
+     "t": "Delaying",
+     "d": "Allah is not unaware of the wrongdoers; He only \"delays them\" (*yu'akhkhiruhum*, يؤخّرهم) for a Day.",
+     "ref": "14:42",
+     "lem": [
+      "أَخَّرَ"
+     ]
+    },
+    {
+     "t": "The appointed term is not delayed",
+     "d": "When their time comes, {{7:34|they will not remain behind an hour, nor will they precede [it]}}.",
+     "ref": "7:34",
+     "lem": [
+      "يَسْتَأْخِرُ"
+     ]
+    },
+    {
+     "t": "A good name among those who come after me",
+     "d": "The prayer of Abraham (Ibrahim, peace be upon him): {{26:84|And grant me a reputation of honor among later generations}}. The Arabic word for \"later generations\" here is *al-akhirin* (الآخِرين), from the same root.",
+     "ref": "26:84",
+     "lem": [
+      "آخِر"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "حيي",
+   "group": "life",
+   "title": "Al-Hayah (الحياة): life",
+   "short": "The opposite of death",
+   "hook": "Life, modesty and greeting all come from one root. And the Qur'an calls the Hereafter \"al-hayawan,\" the fullest life.",
+   "core": [
+    "*Al-hayah* (الحياة), life, is the opposite of death. The Qur'an uses it for the life of the body, for the life of the earth through rain, and for the life of the heart through faith. And that last one is the most important: {{6:122|And is one who was dead and We gave him life}}.",
+    "Among the names of Allah is *al-Hayy* (الحيّ), \"the Ever-Living\": perfect life, not preceded by nonexistence and not followed by death.",
+    "*Al-haya'* (الحياء), modesty or shyness, comes from the same root. Scholars said: because modesty comes from the life of the heart, and the one whose heart is alive feels shy. And *al-tahiyyah* (التحية), \"greeting,\" was originally a prayer for life: *hayyak Allah*, \"may Allah give you life,\" meaning may He keep you.",
+    "In Surah Al-'Ankabut (The Spider) there is a word that doesn't come anywhere else: the home of the Hereafter {{29:64|that is the [eternal] life}}. The Arabic word is *al-hayawan* (الحيوان), an intensive form, meaning true, complete life.",
+    "The root comes {n:حيي} times."
+   ],
+   "senses": [
+    {
+     "t": "The Ever-Living, the Sustainer",
+     "d": "The opening of Ayat al-Kursi, the Verse of the Throne.",
+     "ref": "2:255",
+     "lem": [
+      "حَيّ"
+     ]
+    },
+    {
+     "t": "Giving life to the dead",
+     "d": "Abraham (peace be upon him) asks: {{2:260|My Lord, show me how You give life to the dead}}, so that his heart could be at rest.",
+     "ref": "2:260",
+     "lem": [
+      "أَحْيا"
+     ]
+    },
+    {
+     "t": "The life of the earth",
+     "d": "Look at the effects of Allah's mercy: {{30:50|how He gives life to the earth after its lifelessness}}.",
+     "ref": "30:50",
+     "lem": [
+      "أَحْيا"
+     ]
+    },
+    {
+     "t": "The life of the heart",
+     "d": "He was dead through disbelief, and Allah gave him life through faith and made for him a light by which to walk.",
+     "ref": "6:122",
+     "lem": [
+      "أَحْيا"
+     ]
+    },
+    {
+     "t": "Respond to what gives you life",
+     "d": "The call of the Messenger ﷺ is what holds your true life.",
+     "ref": "8:24",
+     "lem": [
+      "أَحْيا"
+     ]
+    },
+    {
+     "t": "The greeting",
+     "d": "When you are greeted with a greeting, answer with one better than it, or one like it.",
+     "ref": "4:86",
+     "lem": [
+      "تَحِيَّة"
+     ]
+    },
+    {
+     "t": "Complete life",
+     "d": "{{29:64|And indeed, the home of the Hereafter - that is the [eternal] life}}.",
+     "ref": "29:64"
+    }
+   ]
+  },
+  {
+   "root": "موت",
+   "group": "life",
+   "title": "Al-Mawt (الموت): death",
+   "short": "The opposite of life",
+   "hook": "The Qur'an says death is \"created.\" And it calls sleep a taking of the soul.",
+   "core": [
+    "*Al-mawt* (الموت), death, is the strength leaving a thing. The Qur'an uses it for the death of the body, for the death of the earth when it dries up, and for the death of the heart when it disbelieves.",
+    "At the start of Surah Al-Mulk (The Dominion): {{67:2|[He] who created death and life}}. Death isn't pure nothingness; it's something Allah created, and it has a purpose: {{67:2|to test you [as to] which of you is best in deed}}. And He mentioned death before life.",
+    "The Qur'an calls sleep *wafah* (وفاة), a \"taking\": {{39:42|Allah takes the souls at the time of their death, and those that do not die [He takes] during their sleep}}. So every night you go through something close to death, and come back.",
+    "The root comes {n:موت} times in {s:موت} surahs."
+   ],
+   "senses": [
+    {
+     "t": "{{3:185|Every soul will taste death}}",
+     "d": "It speaks of tasting: everyone will taste it for himself.",
+     "ref": "3:185",
+     "lem": [
+      "مَوْت"
+     ]
+    },
+    {
+     "t": "Death is created",
+     "d": "He created death and life to test you.",
+     "ref": "67:2",
+     "lem": [
+      "مَوْت"
+     ]
+    },
+    {
+     "t": "The death of the earth",
+     "d": "The dead earth is a sign: Allah brings it to life and brings grain out of it.",
+     "ref": "36:33"
+    },
+    {
+     "t": "The death of the heart",
+     "d": "{{27:80|Indeed, you will not make the dead hear}}: the disbelievers whose hearts have died; the words don't reach them.",
+     "ref": "27:80"
+    },
+    {
+     "t": "Sleep",
+     "d": "Allah takes the souls at death, and those that haven't died He takes during their sleep.",
+     "ref": "39:42"
+    },
+    {
+     "t": "Carrion",
+     "d": "*Al-maytah* (الميتة): an animal that died without being slaughtered in the lawful way; eating it is forbidden.",
+     "ref": "5:3",
+     "lem": [
+      "مَيْتَة"
+     ]
+    },
+    {
+     "t": "You were dead",
+     "d": "You were nothing before you were created, then He gave you life, then He will cause you to die, then He will bring you to life again.",
+     "ref": "2:28"
+    }
+   ]
+  },
+  {
+   "root": "بعث",
+   "group": "life",
+   "title": "Al-Ba'th (البعث): raising up",
+   "short": "Stirring and setting in motion",
+   "hook": "Sending messengers, waking the sleeper, raising the dead: one word, meaning to stir something and send it off.",
+   "core": [
+    "The root meaning of *ba'th* (البعث) is to stir a thing and move it from its place. You \"do *ba'th*\" to a camel when you make it stand up from kneeling. All the meanings come from here: *ba'atha* a messenger means he sent him. *Ba'atha* a sleeper means he woke him up. And *ba'atha* the dead means he brought them back to life and brought them out of their graves.",
+    "The Qur'an used the same word for the People of the Cave when they woke from their sleep and for the dead on the Day of Resurrection, as if it were bringing the picture close to you: the One who wakes you every day is able to raise you after death.",
+    "The root comes {n:بعث} times."
+   ],
+   "senses": [
+    {
+     "t": "Sending messengers",
+     "d": "In every nation Allah sent a messenger, saying: {{16:36|Worship Allah and avoid Taghut}} (false objects of worship).",
+     "ref": "16:36",
+     "lem": [
+      "بَعَثَ"
+     ]
+    },
+    {
+     "t": "Raising the dead",
+     "d": "The Hour is coming, there is no doubt about it, and Allah will raise those in the graves.",
+     "ref": "22:7",
+     "lem": [
+      "بَعَثَ"
+     ]
+    },
+    {
+     "t": "Waking from sleep",
+     "d": "The People of the Cave, after three hundred years: {{18:19|And similarly, We awakened them}}. The Arabic verb here is *ba'athnahum* (بعثناهم).",
+     "ref": "18:19",
+     "lem": [
+      "بَعَثَ"
+     ]
+    },
+    {
+     "t": "He sent a crow",
+     "d": "Allah sent a crow scratching in the ground to show the son of Adam how to bury his brother.",
+     "ref": "5:31",
+     "lem": [
+      "بَعَثَ"
+     ]
+    },
+    {
+     "t": "He rose and rushed forward",
+     "d": "{{91:12|When the most wretched of them was sent forth}}: the most wretched man of Thamud got up and went to hamstring the she-camel.",
+     "ref": "91:12"
+    },
+    {
+     "t": "The praised station",
+     "d": "{{17:79|it is expected that your Lord will resurrect you to a praised station}}.",
+     "ref": "17:79",
+     "lem": [
+      "بَعَثَ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "حسب",
+   "group": "life",
+   "title": "Al-Hisab (الحساب): the reckoning",
+   "short": "Counting, and being enough",
+   "hook": "\"Allah is sufficient for us\" and \"the Day of Reckoning\" come from one root. One means He is enough for us, and the other means counting.",
+   "core": [
+    "According to Ibn Faris, the root has more than one core meaning, and the best known are two: counting, and being enough. From the first come *al-hisab* (الحساب), \"the reckoning,\" and *al-husban* (الحُسبان), \"calculation.\" From the second comes *hasbiya Allah* (حسبي الله), meaning \"Allah is enough for me.\"",
+    "The two meet: the one who is enough for you is the one who gives you exactly what you need, by calculation. And among the names of Allah is *al-Hasib* (الحسيب): the One who suffices, and the One who takes account.",
+    "There is also a third verb that looks close: *hasiba* (حَسِب), meaning \"to think, suppose.\" {{29:2|Do the people think that they will be left}}. As if supposing were a calculation in the mind that hasn't been confirmed.",
+    "The root comes {n:حسب} times. And \"without account\" (*bi-ghayri hisab*) in the Qur'an means a generous giving that can't be counted."
+   ],
+   "senses": [
+    {
+     "t": "The Day of Reckoning",
+     "d": "The prayer of Abraham (peace be upon him): {{14:41|Our Lord, forgive me and my parents and the believers the Day the account is established}}.",
+     "ref": "14:41",
+     "lem": [
+      "حِساب"
+     ]
+    },
+    {
+     "t": "Being enough",
+     "d": "{{3:173|Sufficient for us is Allah, and [He is] the best Disposer of affairs}}: Allah is enough for us.",
+     "ref": "3:173",
+     "lem": [
+      "حَسْب"
+     ]
+    },
+    {
+     "t": "Supposing",
+     "d": "{{29:2|Do the people think that they will be left to say, \"We believe\" and they will not be tried}}?",
+     "ref": "29:2",
+     "lem": [
+      "حَسِبَ"
+     ]
+    },
+    {
+     "t": "Precise calculation",
+     "d": "{{55:5|The sun and the moon [move] by precise calculation}}: they run by an exact reckoning.",
+     "ref": "55:5",
+     "lem": [
+      "حُسْبان"
+     ]
+    },
+    {
+     "t": "{{65:3|from where he does not expect}}",
+     "d": "He provides for him from a place he never counted on.",
+     "ref": "65:3",
+     "lem": [
+      "يَحْتَسِبُ"
+     ]
+    },
+    {
+     "t": "Without account",
+     "d": "The reward of the patient can't be counted or weighed.",
+     "ref": "39:10",
+     "lem": [
+      "حِساب"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "جنن",
+   "group": "life",
+   "title": "Al-Jannah (الجنة): the Garden",
+   "short": "Covering and concealing",
+   "hook": "Paradise, the jinn, the unborn child, the madman and the shield: five words joined by one meaning, being covered.",
+   "core": [
+    "The root meaning is covering and concealing, and all the words follow it. *Al-jannah* (الجنة) is a garden whose trees are so thick they cover the ground. *Al-jinn* (الجن) are beings hidden from our eyes. *Al-janin* (الجنين), the unborn child, is hidden in its mother's womb. *Al-majnun* (المجنون), the madman, is the one whose mind has been covered. *Al-junnah* (الجُنّة) is the armor that covers you from blows. And *janna 'alayhi al-layl*, {{6:76|when the night covered him [with darkness]}}, means it covered him with its darkness.",
+    "The Paradise of the Hereafter was named after the garden, because it is gardens beyond description. It was also said: because its delights are hidden from us today, {{32:17|And no soul knows what has been hidden for them of comfort for eyes}}.",
+    "The root comes {n:جنن} times, of which {n:جنن/جَنَّة} are the word *jannah*, \"garden,\" and its plural *jannat*. The word is also used for gardens in this world, as in the story of the owner of the two gardens."
+   ],
+   "senses": [
+    {
+     "t": "The Garden of the Hereafter",
+     "d": "Give good tidings to those who believe and do righteous deeds that {{2:25|they will have gardens [in Paradise] beneath which rivers flow}}.",
+     "ref": "2:25",
+     "lem": [
+      "جَنَّة"
+     ]
+    },
+    {
+     "t": "A garden in this world",
+     "d": "A man had two gardens of grapevines bordered with palm trees, and they made him arrogant.",
+     "ref": "18:32",
+     "lem": [
+      "جَنَّة"
+     ]
+    },
+    {
+     "t": "The jinn",
+     "d": "A group of the jinn listened to the Qur'an and said: we have heard an amazing Qur'an.",
+     "ref": "72:1",
+     "lem": [
+      "جِنّ"
+     ]
+    },
+    {
+     "t": "The night covers",
+     "d": "Abraham (peace be upon him): {{6:76|So when the night covered him [with darkness], he saw a star}}.",
+     "ref": "6:76",
+     "lem": [
+      "جَنَّ"
+     ]
+    },
+    {
+     "t": "Unborn children",
+     "d": "Allah knows you best, from when {{53:32|you were fetuses in the wombs of your mothers}}. The Arabic word for \"fetuses\" is *ajinnah* (أجنّة), the hidden ones.",
+     "ref": "53:32",
+     "lem": [
+      "أَجِنَّة"
+     ]
+    },
+    {
+     "t": "A shield they hide behind",
+     "d": "About the hypocrites: {{63:2|They have taken their oaths as a cover}}: they swear oaths to protect themselves. The word for \"cover\" is *junnah* (جُنّة), a shield.",
+     "ref": "63:2",
+     "lem": [
+      "جُنَّة"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "فتن",
+   "group": "life",
+   "title": "Al-Fitnah (الفتنة): the trial",
+   "short": "Testing by fire",
+   "hook": "The root of fitnah is putting gold into the fire, so the pure metal shows apart from the fake.",
+   "core": [
+    "The Arabs say *fatantu al-dhahab*, \"I tried the gold,\" meaning I put it into the fire to test how good it is. That's where the word comes from: *fitnah* (فتنة) is a severe test that brings out a person's true nature.",
+    "In the Qur'an the word has many meanings depending on the context. It comes in the meaning of testing, which is the original sense. In the meaning of punishment and burning. In the meaning of shirk (associating others with Allah) and turning people away from their religion. And in the meaning of wealth and children keeping you busy.",
+    "So not every *fitnah* is evil. Wealth is a *fitnah* and a child is a *fitnah*, meaning a test: you pass it or you fail.",
+    "The root comes {n:فتن} times."
+   ],
+   "senses": [
+    {
+     "t": "Testing",
+     "d": "Do you think you will say \"we believe\" and not be tested?",
+     "ref": "29:2"
+    },
+    {
+     "t": "Burning in the fire",
+     "d": "{{51:13|[It is] the Day they will be tormented over the Fire}}: the Arabic *yuftanun* (يُفتنون) here means they will be burned. That is the word's original meaning.",
+     "ref": "51:13"
+    },
+    {
+     "t": "Turning people from the religion",
+     "d": "{{2:191|and fitnah is worse than killing}}: shirk, and pressuring a believer away from his religion, are graver than killing.",
+     "ref": "2:191",
+     "lem": [
+      "فِتْنَة"
+     ]
+    },
+    {
+     "t": "Wealth and children",
+     "d": "{{64:15|Your wealth and your children are but a trial}}: a test.",
+     "ref": "64:15",
+     "lem": [
+      "فِتْنَة"
+     ]
+    },
+    {
+     "t": "Good things are a trial too",
+     "d": "{{21:35|And We test you with evil and with good as trial}}: health and wealth are a test just like sickness and poverty.",
+     "ref": "21:35",
+     "lem": [
+      "فِتْنَة"
+     ]
+    },
+    {
+     "t": "Trials one after another",
+     "d": "Allah says to Moses (Musa, peace be upon him): {{20:40|and tried you with a [severe] trial}}. The Arabic, *wa fatannaka futuna* (وفتنّاك فتونًا), means We brought you out of one ordeal after another.",
+     "ref": "20:40"
+    }
+   ]
+  },
+  {
+   "root": "بلو",
+   "group": "life",
+   "title": "Al-Ibtila' (الابتلاء): testing",
+   "short": "A test that reveals",
+   "hook": "In the Qur'an, testing comes with good just as it comes with bad. And in one ayah it is called \"a good test.\"",
+   "core": [
+    "*Al-ibtila'* (الابتلاء) means testing. Allah knows the result before the test, but the test brings what is inside you out into reality, so that the proof against you comes from your own actions.",
+    "We use *bala'* (بلاء) only for calamity. The Qur'an is wider: {{21:35|And We test you with evil and with good}}. A blessing is a test: will you be grateful or will you transgress? And a calamity is a test: will you be patient or will you panic?",
+    "The purpose is written at the start of Surah Al-Mulk: {{67:2|to test you [as to] which of you is best in deed}}. He didn't say \"most in deed.\" He said \"best.\"",
+    "The root comes {n:بلو} times."
+   ],
+   "senses": [
+    {
+     "t": "Why death and life?",
+     "d": "{{67:2|to test you [as to] which of you is best in deed}}.",
+     "ref": "67:2",
+     "lem": [
+      "بَلَوْ"
+     ]
+    },
+    {
+     "t": "Testing by loss",
+     "d": "{{2:155|with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient}}.",
+     "ref": "2:155",
+     "lem": [
+      "بَلَوْ"
+     ]
+    },
+    {
+     "t": "The testing of Abraham",
+     "d": "His Lord tested him with commands and he fulfillled them, so he became a leader for the people.",
+     "ref": "2:124",
+     "lem": [
+      "ابْتَلَى"
+     ]
+    },
+    {
+     "t": "A good test",
+     "d": "Allah called the victory at Badr *bala'an hasanan* (بلاء حسنًا), \"a good test,\" for the believers: a blessing they are tested with. (Saheeh International renders it here as {{8:17|a good test}}.)",
+     "ref": "8:17",
+     "lem": [
+      "بَلاء"
+     ]
+    },
+    {
+     "t": "Testing the orphan",
+     "d": "{{4:6|And test the orphans}}: test them until you're sure they can manage their property well.",
+     "ref": "4:6",
+     "lem": [
+      "ابْتَلَى"
+     ]
+    },
+    {
+     "t": "Exposing secrets",
+     "d": "{{86:9|The Day when secrets will be put on trial}}: the secrets will be tested and laid bare.",
+     "ref": "86:9"
+    }
+   ]
+  },
+  {
+   "root": "نعم",
+   "group": "life",
+   "title": "Al-Ni'mah (النعمة): blessing",
+   "short": "A pleasant life",
+   "hook": "Blessing, bliss, livestock and softness come from one root. And there's a difference between ni'mah and na'mah.",
+   "core": [
+    "The root meaning is ease and a pleasant life. *Al-ni'mah* (النِّعمة), with a kasra (\"i\") on the *n*: what Allah has blessed you with. *Al-na'im* (النَّعيم): abundant, lasting blessing, used most often for Paradise. *Al-an'am* (الأنعام): camels, cattle and sheep, named this way because they were among the greatest blessings to the Arabs.",
+    "There is another word, *al-na'mah* (النَّعمة), with a fatha (\"a\") on the *n*, meaning soft living and luxury. It came in the Qur'an twice, about people living in luxury who came to an end.",
+    "The Qur'an said: {{16:18|And if you should count the favors of Allah, you could not enumerate them}}. It used *ni'mah*, \"favor,\" in the singular, and said you can't count it. The scholars of tafsir said: if you reflect on a single blessing, you'll find countless blessings inside it.",
+    "A note on the count: the root comes {n:نعم} times, of which {n:نعم/نِعْمَة} are *ni'mah*, \"blessing,\" {n:نعم/نَعَم} are for livestock, and {n:نعم/نِعْمَ} are *ni'ma*, the word of praise (\"how excellent\")."
+   ],
+   "senses": [
+    {
+     "t": "Blessings beyond counting",
+     "d": "{{16:18|And if you should count the favors of Allah, you could not enumerate them}}.",
+     "ref": "14:34",
+     "lem": [
+      "نِعْمَة"
+     ]
+    },
+    {
+     "t": "You have blessed them",
+     "d": "In Al-Fatihah: the path is known by its people, those whom Allah has blessed.",
+     "ref": "1:7",
+     "lem": [
+      "أَنْعَمَ"
+     ]
+    },
+    {
+     "t": "Being asked about pleasure",
+     "d": "{{102:8|Then you will surely be asked that Day about pleasure}}.",
+     "ref": "102:8",
+     "lem": [
+      "نَعِيم"
+     ]
+    },
+    {
+     "t": "Livestock",
+     "d": "He created them for you: {{16:5|in them is warmth and [numerous] benefits, and from them you eat}}.",
+     "ref": "16:5",
+     "lem": [
+      "نَعَم"
+     ]
+    },
+    {
+     "t": "A form of praise",
+     "d": "About Solomon (Sulayman, peace be upon him): {{38:30|An excellent servant, indeed he was one repeatedly turning back [to Allah]}}. \"An excellent\" here is *ni'ma* (نِعْمَ).",
+     "ref": "38:30",
+     "lem": [
+      "نِعْمَ"
+     ]
+    },
+    {
+     "t": "Luxury",
+     "d": "Pharaoh's people left behind them {{44:27|comfort wherein they were amused}}. The word for \"comfort\" here is *na'mah* (نَعمة), soft living.",
+     "ref": "44:27",
+     "lem": [
+      "نَعْمَة"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "فلح",
+   "group": "life",
+   "title": "Al-Falah (الفلاح): success",
+   "short": "Winning and lasting",
+   "hook": "The farmer who ploughs and the \"falah\" you hear in the call to prayer come from one root.",
+   "core": [
+    "According to Ibn Faris, the root has two core meanings: splitting, and winning and lasting. From the first comes *al-fallah* (الفلّاح), the farmer: the one who splits the earth by ploughing. From the second comes *al-falah* (الفلاح): getting what you want and remaining in good.",
+    "There's a lovely link between the two: the farmer splits the earth, toils and waits patiently, and then he harvests. The one who succeeds in the Hereafter is the same: toil and patience, and then a harvest that lasts.",
+    "The scholars of language say there is no word in Arabic that gathers the good of this world and the next more than *al-falah*. That's why the mu'adhdhin calls out five times a day: *hayya 'ala al-falah*, \"come to success.\"",
+    "The root comes {n:فلح} times, and all of them are about winning: {n:فلح/أَفْلَحَ} as the verb *aflaha*, \"he succeeded,\" and {n:فلح/مُفْلِح} as *al-muflihun*, \"the successful.\""
+   ],
+   "senses": [
+    {
+     "t": "{{23:1|Certainly will the believers have succeeded}}",
+     "d": "The start of Surah Al-Mu'minun (The Believers), followed by their qualities.",
+     "ref": "23:1",
+     "lem": [
+      "أَفْلَحَ"
+     ]
+    },
+    {
+     "t": "They are the successful",
+     "d": "The close of the qualities of the righteous at the start of Al-Baqarah.",
+     "ref": "2:5",
+     "lem": [
+      "مُفْلِح"
+     ]
+    },
+    {
+     "t": "The success of the one who purifies himself",
+     "d": "{{87:14-15|He has certainly succeeded who purifies himself And mentions the name of his Lord and prays}}.",
+     "ref": "87:14",
+     "lem": [
+      "أَفْلَحَ"
+     ]
+    },
+    {
+     "t": "The wrongdoer doesn't succeed",
+     "d": "{{6:21|Indeed, the wrongdoers will not succeed}}.",
+     "ref": "6:21",
+     "lem": [
+      "أَفْلَحَ"
+     ]
+    },
+    {
+     "t": "Success in the sense of winning out",
+     "d": "Pharaoh's magicians said: {{20:64|And he has succeeded today who overcomes}}. They meant whoever wins today is the winner.",
+     "ref": "20:64",
+     "lem": [
+      "أَفْلَحَ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "فوز",
+   "group": "life",
+   "title": "Al-Fawz (الفوز): triumph",
+   "short": "Rescue and winning",
+   "hook": "The Arabs call a deadly desert \"mafazah,\" a place of winning, hoping that whoever goes in will win through and come out.",
+   "core": [
+    "*Al-fawz* (الفوز) is gaining what is good while being saved from what is bad. In other words, it's not just getting something; it's being rescued too. And the Qur'an defined it precisely: {{3:185|So he who is drawn away from the Fire and admitted to Paradise has attained [his desire]}}. (The Arabic for \"has attained\" is *faza*, from this root.) Rescue first, and then entry.",
+    "In the speech of the Arabs, *al-mafazah* (المفازة) is the desert where people perish. They named it that out of hope for rescue. And in the Qur'an it came in the meaning of a place of safety.",
+    "The root comes {n:فوز} times. And the Qur'an describes triumph with three descriptions: \"great\" (*al-'azim*), which is the most frequent, \"clear\" (*al-mubin*), and \"great\" in the sense of big (*al-kabir*), only once, in Surah Al-Buruj (The Great Stars), after the story of the People of the Trench who were burned. It looked as if they had lost everything, and the Qur'an called it the great triumph."
+   ],
+   "senses": [
+    {
+     "t": "What triumph is",
+     "d": "You are kept away from the Fire and admitted into Paradise. That's it.",
+     "ref": "3:185",
+     "lem": [
+      "فازَ"
+     ]
+    },
+    {
+     "t": "The great attainment",
+     "d": "Gardens and pleasant dwellings, {{9:72|but approval from Allah is greater}}.",
+     "ref": "9:72",
+     "lem": [
+      "فَوْز"
+     ]
+    },
+    {
+     "t": "The great triumph",
+     "d": "After the story of the People of the Trench. The one who died upon faith is the one who triumphed.",
+     "ref": "85:11",
+     "lem": [
+      "فَوْز"
+     ]
+    },
+    {
+     "t": "The place of triumph",
+     "d": "{{78:31|Indeed, for the righteous is attainment}}: the Arabic word is *mafaz* (مفاز), a place of rescue and winning.",
+     "ref": "78:31",
+     "lem": [
+      "مَفاز"
+     ]
+    },
+    {
+     "t": "A refuge from punishment",
+     "d": "Never think them {{3:188|[to be] in safety from the punishment}} (*bi-mafazah*): they aren't saved from it.",
+     "ref": "3:188",
+     "lem": [
+      "مَفازَة"
+     ]
+    },
+    {
+     "t": "A worldly win the hypocrite wishes for",
+     "d": "When the Muslims win, he says: {{4:73|Oh, I wish I had been with them so I could have attained a great attainment}}. He means the spoils of war.",
+     "ref": "4:73"
+    }
+   ]
+  },
+  {
+   "root": "خسر",
+   "group": "life",
+   "title": "Al-Khusran (الخسران): loss",
+   "short": "A loss of capital",
+   "hook": "The Qur'an talks about your life in the language of trade: profit and loss. And your capital is your lifetime.",
+   "core": [
+    "*Al-khusran* (الخسران) is loss, a decrease. Its origin is in trade: losing part of your capital. The Qur'an uses the language of the market a lot to bring the idea close to you: trade, selling, buying, profit, loss.",
+    "In Surah Al-'Asr (Time): {{103:2|Indeed, mankind is in loss}}. Every person, every day, is losing some of his capital, which is his lifetime. Except four: whoever believes, does righteous deeds, urges others to the truth, and urges others to patience.",
+    "The worst loss in the Qur'an isn't the loss of money: {{39:15|the losers are the ones who will lose themselves and their families on the Day of Resurrection}}. And \"the greatest losers in deeds\" (*al-akhsarin a'malan*) are people who toiled and strove {{18:104|while they think that they are doing well in work}}.",
+    "The root comes {n:خسر} times."
+   ],
+   "senses": [
+    {
+     "t": "Mankind is in loss",
+     "d": "Loss is the rule, and the exception is for whoever gathers the four qualities.",
+     "ref": "103:2",
+     "lem": [
+      "خُسْر"
+     ]
+    },
+    {
+     "t": "Losing oneself",
+     "d": "The real losers are those who lose themselves and their families on the Day of Resurrection.",
+     "ref": "39:15"
+    },
+    {
+     "t": "The greatest losers in deeds",
+     "d": "Their toil in this world was wasted, {{18:104|while they think that they are doing well in work}}: they think they're on the right track.",
+     "ref": "18:103",
+     "lem": [
+      "أَخْسَر"
+     ]
+    },
+    {
+     "t": "Losing this world and the next",
+     "d": "The one who {{22:11|worships Allah on an edge}}: if good comes to him, he stays firm, and if a trial comes to him, he turns right around.",
+     "ref": "22:11",
+     "lem": [
+      "خَسِرَ"
+     ]
+    },
+    {
+     "t": "Shortchanging the scale",
+     "d": "{{55:9|and do not make deficient the balance}}: don't give short weight. The Arabic verb here, *tukhsiru* (تُخسروا), carries the word's original meaning.",
+     "ref": "55:9",
+     "lem": [
+      "يُخْسِرُ"
+     ]
+    },
+    {
+     "t": "A losing return",
+     "d": "Those who deny the resurrection mock: if we come back after death, then this would be \"a losing return,\" *karratun khasirah* (كرّة خاسرة).",
+     "ref": "79:12"
+    }
+   ]
+  }
+ ]
+}

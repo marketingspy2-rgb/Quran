@@ -1,0 +1,9 @@
+- [hadith] "'A'ishah ... would not sleep until he had recited Az-Zumar and Bani Isra'il": al-Tirmidhi; the Arabic's "grading needs confirming" kept; added a short gloss that Bani Isra'il is Surah Al-Isra'.
+- [hadith] the dying young man, "I have hope, and I have fear ... These two never come together...": al-Tirmidhi via Ibn Kathir, *gharib* glossed in brackets; "grading needs confirming" kept.
+- [source] Ibn 'Umar "That is 'Uthman ibn 'Affan" (Ibn Abi Hatim via Ibn Kathir): the Arabic's "chain needs review" kept.
+- [aqidah] "The intermediaries": al-Sa'di's comparison of kings and Allah, "This analogy is one of the most corrupt of analogies ... making the Creator equal to the created", and "all intercession belongs to Allah: no one intercedes with Him except by His permission": translated as is.
+- [aqidah] the father and the fire example, introduced with "to Allah belongs the highest description" (ولله المثل الأعلى): kept as in the Arabic.
+- [term] *ikhlas* / *mukhlisan* / *al-din al-khalis*: kept transliterations with a line that they share one Arabic root.
+- [arabic] 39:11 vs 39:14 (*an a'buda Allah* vs *Allaha a'budu*, putting the name first): transliterated, and noted that Saheeh shows it with "[alone]".
+- [arabic] *yukawwiru* (winding a turban); the Arabic's editorial note rejecting the link to the earth's roundness kept.
+- [other] uncited quotes without tashkeel made into tokens: 39:32, 40:3, 40:60, 40:42, 41:51, 41:26, plus phrases of 39:3-21.

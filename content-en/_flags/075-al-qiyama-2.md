@@ -1,0 +1,9 @@
+- [aqidah] paragraphs 45 to 49 (the believers seeing Allah on the Day of Resurrection, "established... through mass-transmitted chains", Jarir's hadith "You will see your Lord as you see this moon", Muslim's "looking at their Lord", al-Hasan "they look at the Creator"): translated literally, not interpreted. [attribute] "Mighty and Majestic" for عز وجل.
+- [arabic] paragraph 43 (*nadirah* with ض and *nazirah* with ظ): the point depends on two Arabic letters; I named the letters, showed them once, and added "They sound almost the same in Arabic".
+- [arabic] paragraph 31 (root ع ج ل in 75:16 "to hasten" and 75:20 "the immediate"): Saheeh's English hides the shared root; gave both transliterations and "the same Arabic root: '-j-l, haste".
+- [arabic] paragraph 67 (*al-mustaqarr* vs *al-masaq*): explained with both Saheeh renderings.
+- [arabic] paragraph 61 (*raq*, one who recites over the sick, ruqyah): Saheeh has "Who will cure [him]"; added the gloss. [aqidah] al-Sa'di's "ordinary means" / "divine means" and "the decree and destiny... cannot be turned back" translated literally.
+- [hadith] paragraph 93 (Ibn 'Abbas "Glory be to You; yes indeed", via Ibn Abi Hatim; a *marfu' mursal* version from Qatadah; grading needs confirming): kept inside the bracketed note; *mursal* glossed per the brief, مرفوعة rendered "attributed to the Prophet".
+- [hadith] paragraphs 15 and 21 (Ibn 'Abbas on the Prophet moving his lips, al-Bukhari and Muslim, numbers need confirming): our translations; يعالج من التنزيل شدة rendered "used to bear a great strain with the revelation".
+- [ruling] paragraph 73 (prayer placed next to belief; the disbeliever "did not perform the obligatory prayers"): translated as given.
+- [other] paragraph 7 recaps Episode 1 (not in my batch): I used Saheeh tokens for 75:5 and 75:14 and "the reproaching soul (*al-nafs al-lawwamah*)"; check consistency with whoever translated Episode 1.

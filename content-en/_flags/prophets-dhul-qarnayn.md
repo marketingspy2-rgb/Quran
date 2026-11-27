@@ -1,0 +1,9 @@
+- [arabic] "A man who traveled the earth", 18:83 : *minhu* ("of him", part of his story) is "about him" in Saheeh; the token is kept and the literal sense explained in prose.
+- [arabic] "A man who traveled the earth", 18:84-85 : *sabab* means "means" in 18:84 and "road" in 18:85, but Saheeh has "a way" for both; explained in prose.
+- [aqidah] "Where does the sun set?", 18:86 : the sun "setting in a spring of dark mud" explained, as in the Arabic, as what appeared to his eye; Saheeh's "[as if]" dropped from the token (brackets not allowed) and mentioned in prose.
+- [arabic] "Where does the sun set?", 18:86 : *qulna* ("We said") is "Allah said" in Saheeh; noted in prose. *tattakhidha fihim husnan* quoted as "or else adopt among them goodness" (optional "[a way of]" dropped) to keep Ibn 'Ashur's point.
+- [arabic] "A people with nothing between them and the sun", 18:93 : *al-saddayn* ("the two barriers") is "two mountains" in Saheeh; explained with the usual pattern.
+- [arabic] "Sheets of iron", 18:96 : *ja'alahu naran* ("made it fire") quoted without Saheeh's "[like]", which is mentioned in prose; 18:94-95 *sadd* / *radm* ("barrier" / "dam") kept with the Arabic words shown.
+- [arabic] "Sheets of iron", 18:97 : *ista'u* / *istata'u* (the dropped ta) does not show in Saheeh ("were unable" / "were they able"); explained with the Arabic shown once.
+- [hadith] "A people with nothing between them and the sun" and "When the promise comes" : al-Bukhari's "from Gog and Magog a thousand", the hadith of Zaynab bint Jahsh (agreed upon), two sentences from Muslim's hadith of al-Nawwas ibn Sam'an, and Muslim's "ten ayahs of Al-Kahf" hadith translated faithfully.
+- [other] "A man who traveled the earth" : the report from 'Ali (via al-Baghawi) translated, including the gloss that *malak* here means "angel", not "king"; its chain is unverified per the Arabic's sensitive[] note.

@@ -1,0 +1,18 @@
+- [arabic] himar-asfar paragraph 4: *hummilu ... lam yahmiluha* ("made to carry ... did not carry") is one verb affirmed then denied; Saheeh's "entrusted with ... did not take it on" hides it. Explained with a literal rendering.
+- [other] himar-asfar paragraph 6: Ibn al-Qayyim's line that the parable "was given about the Jews" but covers everyone who carries the Qur'an and does not act on it; translated faithfully.
+- [arabic] kalb-yalhath paragraph 5: *insalakha* (peeling off like skin) vs Saheeh "detached himself"; explained in prose.
+- [aqidah] bayt-ankabut paragraph 3: "an idol, a saint (wali), a power, money" as things clung to instead of Allah; "saint" used for ولي.
+- [other] bayt-ankabut note: the note rejecting modern readings of the feminine verb is translated as is.
+- [arabic] zulumat-bahr paragraph 5: *lam yakad yaraha* explained as "did not even come close to seeing it" while Saheeh has "can hardly see it", which an English reader may take as "saw it with difficulty", the very reading the Arabic rejects. Kept the token, explained in prose.
+- [arabic] lahm-akhih paragraph 6: *fa-karihtumuh* is a past tense; Saheeh's "You would detest it" is not. Explained in prose.
+- [ruling] lahm-akhih: backbiting forbidden; translated without adding detail.
+- [arabic] khushub-musannada paragraph 6: the doubled letter in *musannadah* (intensity) has no English equivalent; explained.
+- [arabic] humur-mustanfira paragraph 2: the extra letters of *mustanfirah* vs *nafirah* explained in prose.
+- [arabic] ishtaala-rasu: Saheeh "my head has filled with white" hides both the fire image and the word order al-Jurjani discusses; gave a literal rendering ("the head has blazed with grey") in prose and in the quiz.
+- [arabic] janah-dhull paragraph 4: *dhull* (abasement) is softer in Saheeh's "humility"; explained.
+- [arabic] libas-ju: Saheeh "envelopment" for *libas* hides the "garment" image the whole entry is about; explained in prose; title and hook use "garment".
+- [arabic] subh-tanaffas paragraph 2: *'as'as* has two opposite meanings (came on / went away); Saheeh gives one ("closes in"). The sound point (repeated 'ayn and sin) is explained in English terms.
+- [arabic] naslakh: Saheeh "We remove from it [the light of] day" hides the skinning image of *naslakhu*; explained in prose; title uses "We strip the day from it" as a plain-text gloss, not a quote.
+- [other] libas-lakum list: the Arabic list is translated with its five items; the quote from Ibn 'Abbas and Mujahid in the src line ("سكن") rendered "a place of rest and comfort".
+- [aqidah] kharra-min-assama paragraph 6: Ibn al-Qayyim's explanation (birds = devils and whims, wind = desire) translated faithfully.
+- [source] libas-lakum hook: the Arabic says "أربع كلمات" (four words) describe the marriage bond, but the quoted phrase هن لباس لكم وأنتم لباس لهن has six words (three in its first half); the English keeps "Four words" faithfully. Reviewer (wonders-w0) restored the number, which the first draft had softened to "A few words".

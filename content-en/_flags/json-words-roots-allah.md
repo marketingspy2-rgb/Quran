@@ -1,0 +1,7 @@
+- [attribute] entries.1.core.1: Allah "turns" ('ala) to the servant = comes back to him with acceptance and mercy and grants repentance; rendered literally with Saheeh 5:71 "Allah turned to them in forgiveness".
+- [attribute] entries.4.core.1 / 4.senses.0: tasbih = keeping every flaw far from Allah; noted that Saheeh renders subhan as "Exalted is".
+- [attribute] entries.5.core.1: malakut "used only of Allah" in the Qur'an, translated as stated.
+- [arabic] entries.5.senses.0.t: title is the Saheeh token 1:4 "Sovereign of the Day of Recompense"; d explains maalik = "owner".
+- [arabic] entries.2.senses.1.d: 12:42 Saheeh "your master" hides rabbika "your lord"; explained in prose.
+- [aqidah] entries.3.senses.2.d: al-maqam al-mahmud = the Great Intercession "as the books of tafsir explain" (Arabic: kama ja'a fi al-tafsir).
+- [arabic] entries.0.core.2 / 6.core.1 / 8.core.1: word-pattern points (ghaffar = repetition, razzaq = abundance, tabaraka only for Allah) kept as plain statements; Saheeh name renderings quoted without tokens.

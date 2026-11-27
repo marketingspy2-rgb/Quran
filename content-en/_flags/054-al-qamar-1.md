@@ -1,0 +1,12 @@
+- [attribute] 54:14 *tajri bi-a'yunina*: Saheeh "Sailing under Our observation"; the Arabic builds on "eyes" ("the little ship sails under Allah's eye"); kept the token and added "literally says 'sailing by Our eyes'"; al-Sa'di's "care ... protection ... watching and guarding" translated as is. No interpretation added.
+- [attribute] hadith of Anas "By the One in whose hand is my soul": rendered literally.
+- [hadith] hadith of Anas ("what remains of this world..."): Ibn Kathir's remark on its chain and the Arabic's editorial note kept. Ibn Mas'ud's hadith (al-Bukhari 3636, Muslim 2800) translated by meaning.
+- [aqidah] 54:6 the Caller "is Israfil, peace be upon him" (al-Sa'di): kept; "He blows the Horn" renders «ينفخ».
+- [aqidah] 54:12 "for a matter already predestined": prose "all of this had been written beforehand" follows the Arabic «مكتوب من قبل».
+- [arabic] 54:2 *mustamirr*: Saheeh "Passing magic", but the Arabic (with al-Sa'di's travellers story) takes it as "continuing"; kept the token and added "which Saheeh International renders as 'passing,' is understood here as 'continuing'".
+- [arabic] 54:2 «وإن يروا آية» vs «يروها»: Saheeh "a miracle"; explained that the Arabic word is *ayah*, any sign, so al-Sa'di's pronoun point holds.
+- [arabic] 54:25 *al-dhikr*: Saheeh "the message" here but "remembrance" in 54:17; added "it is the same Arabic word" so the link the Arabic draws survives.
+- [arabic] 54:10 "three words" and 54:29 "three words": transliterated (*anni maghlubun fantasir*; *fa-nadaw, fa-ta'ata, fa-'aqar*) since English needs more words. 54:11 the linking letter *fa* explained.
+- [term] *fitnah* (54:27) glossed "a test"; Salaf glossed; juz' glossed; *muddakir* transliterated.
+- [other] Refrain tokens by position: 54:15/16/17 after Noah, 54:21/22 after 'Ad, 54:30/32 after Thamud; generic mentions of the question use 54:17. Al-Sa'di's «سبع ليال وثمانية أيام حسوما» made token 69:7; final «فطمسنا أعينهم» made token 54:37.
+- [other] the parenthetical «وقبل الطوفان أمره الله يصنع السفينة، مثل ما في سورة هود» kept in brackets inside the paragraph, as in the Arabic.

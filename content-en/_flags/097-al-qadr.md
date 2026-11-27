@@ -1,0 +1,6 @@
+- [arabic] paragraph 5 (*anzalnahu*, "We sent it down"): the Arabic point is that the ayah does not name the Qur'an, but Saheeh's 97:1 reads "We sent the Qur'an down". I kept the Saheeh token and added one sentence: "It doesn't actually say 'the Qur'an'; the English translation adds that to make the meaning clear." Reviewer: check you are happy with prose referring to the translation. The same issue recurs in the closing comparison ("We sent it down"), rendered in plain quotes.
+- [aqidah] paragraph 8 ("in it is decreed what will happen in the year, of life spans and provision"): al-Sa'di on decree, translated literally.
+- [hadith] paragraph 15 ("Whoever stands in prayer on the Night of Decree", al-Bukhari 1901, Muslim 760) and paragraph 23 (the quarrel, al-Bukhari 2023): our translations; "rufi'at" rendered "it was taken up". The Arabic's own explanation of إيمانا واحتسابا is marked in the sources as an editorial note.
+- [hadith] paragraph 25 ('A'ishah's du'a, "O Allah, You are Pardoning and You love to pardon"): grading needs confirming as the Arabic says. [attribute] "عفو" rendered "Pardoning", as an attribute of Allah.
+- [ruling] paragraph 22 (the last ten nights, odd nights 21 to 29, i'tikaf): translated as given, i'tikaf glossed as staying in the mosque devoted to worship.
+- [aqidah] paragraph 17 ("The Spirit here is Jibril"): translated as given.

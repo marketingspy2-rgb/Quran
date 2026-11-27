@@ -1,0 +1,8 @@
+- [aqidah] 14:17: al-Sa'di "each kind of it reaches the point of death, but Allah has decreed that they will not die": translated literally.
+- [aqidah] 14:18: the disbeliever's good deeds "blow away on the Day of Resurrection" because "built on disbelief and denial": translated as is.
+- [aqidah] 14:22 and 16:100: al-Sa'di's reconciling of Satan's "authority" (denied: argument and evidence; affirmed: enticing his allies to sins) translated faithfully.
+- [aqidah] 14:27: al-Sa'di "evidence for the trial of the grave, its punishment and its bliss"; "when the two angels ask their questions": translated literally.
+- [hadith] Ibn 'Umar's hadith of the date palm (al-Bukhari): "resembles (or: is like) the Muslim man" kept with the narrator's doubt; 'Umar's "dearer to me than such-and-such" kept literally. Al-Bara' ibn 'Azib's hadith (al-Bukhari and Muslim): the ayah quoted inside it made a 14:27 token.
+- [term] The good word *La ilaha illa Allah* rendered "There is no deity but Allah" (Saheeh's usual wording for the phrase; not tokenized, since it is the testimony, not a quote of 37:35 or 47:19). "Sunnah (the way)" glossed.
+- [other] "Eight years later he came back as a conqueror" (the conquest of Makkah) kept as in the Arabic. The Gulf date-palm aside kept ("the people of the Gulf").
+- [other] The Arabic's bolded list items (verse pieces of 14:24-25) rendered as tokens without bold. Unmarked ayahs made tokens: 14:12 (twice), 16:100, 14:28, and the repeated pieces of 14:13-27.

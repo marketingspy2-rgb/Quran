@@ -1,0 +1,8 @@
+- [ruling] 13:25: cutting the ties of kinship "isn't a small thing... comes close to the qualities of these people": translated as in the Arabic.
+- [hadith] The Prophet's supplication in distress ("There is no deity but Allah, the Magnificent, the Forbearing...") given without source in the Arabic: translated faithfully.
+- [hadith] The tree of Tuba "in whose shade a rider travels for a hundred years" (al-Sa'di: "as the authentic hadiths have related"), with the Arabic's note that the name Tuba needs checking: kept; "sahih (authentic)" glossed.
+- [hadith] Reason for revelation of 13:31 via Ibn Kathir from 'Atiyyah al-'Awfi, "weak (da'if)" per the Arabic's note: kept.
+- [attribute] 13:30 "they disbelieve in the Most Merciful": al-Sa'di on why the name al-Rahman; translated literally.
+- [arabic] 13:28 *dhikr*: the Arabic links "the remembrance of Allah" to 15:9 *al-dhikr*, which Saheeh renders "the Qur'an"; explained with the "Saheeh International renders as" pattern. 13:29 *tuba*: Saheeh "a good state"; the Arabic word explained in prose. *qari'ah* "calamity" (knocking) glossed. 13:31 Saheeh "have... not accepted" for *a-fa-lam yay'as*; the Arabic's own gloss "don't you know?" kept in prose.
+- [term] Dhikr phrases (*Subhan Allah*, *al-hamdu lillah*, *La ilaha illa Allah*, *Allahu akbar*) transliterated with translations, not tokenized.
+- [other] Comparison list of 13:20-22 vs 13:25 rendered with tokens (13:20, 13:21, 13:22 unmarked in the prep). Other unmarked tokens: 13:24, 15:9, 13:39, and the repeated pieces of 13:25-31.

@@ -1,0 +1,12 @@
+- [hadith] the story of Hatib (al-Bukhari, Muslim, Ahmad via Ibn Kathir): all quoted wording translated literally; *za'inah* and *'iqas* (braids) explained as in the Arabic; 'Umar's "Let me strike the neck of this hypocrite" kept as is.
+- [aqidah] "Do whatever you wish, for I have forgiven you" (the people of Badr): kept literally, followed by Ibn al-Qayyim's qualification "would not leave their religion, but would die upon Islam" exactly as in the Arabic.
+- [other] paragraph on "O you who have believed": the Arabic's own note that the wording is editorial and needs review kept in brackets.
+- [term] 60:5 *fitnah*: Saheeh "[objects of] torment"; a short parenthesis added in prose: "The Arabic word is *fitnah*, which means a trial or a cause of turning people away", and later "a *fitnah*, a trial". Reviewer may want to check this gloss.
+- [hadith] Abu Sufyan "the first to fight against the apostasy...": the Arabic says «رواية مرسلة», rendered "a mursal report (a report missing the Companion in its chain)".
+- [hadith] Asma' and her mother: «في إسنادها كلام» rendered "whose chain has been criticized"; «إن أمي قدمت وهي راغبة» rendered "she is hoping [for something from me]", the word *raghibah* being ambiguous (wanting her kindness / averse to Islam). *Sinab* glossed "a mustard relish", *aqit* "dried yogurt" (glosses not in the Arabic).
+- [ruling] 60:8-9 kindness vs allegiance: *birr* "kindness", *wala'* "allegiance"; al-Sa'di's wording translated literally. Sensitive point (al-wala' wa al-bara') noted in the Arabic's sources line, kept.
+- [ruling] 60:10-11 rulings on the *mahr* (glossed "the bridal gift a husband gives his wife"); "compensate him from the spoils" for «من الغنيمة».
+- [ruling] 60:12 "even deliberately aborting a fetus is included in the prohibition, and for the details of its ruling one goes back to the people of knowledge": translated as in the Arabic, nothing added.
+- [hadith] Hind bint 'Utbah at the pledge: "Does a free woman commit adultery?" and "You killed them on the day of Badr..."; the Arabic's note that the chain needs review kept.
+- [ruling] al-Sa'di: "the prohibition of wailing, tearing the front of one's garment, and scratching the face" translated literally.
+- [other] 'Abdullah ibn Ubayy named only as "Ibn Ubayy" as in the Arabic.

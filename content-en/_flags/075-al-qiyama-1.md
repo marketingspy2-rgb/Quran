@@ -1,0 +1,9 @@
+- [arabic] paragraph on «لا أقسم» (*la uqsimu*): Saheeh renders 75:1 "I swear", so the Arabic's point about the "la" is lost in the token; I explained that *la* usually means "no" and kept al-Sa'di's explanation that it is for opening and emphasis.
+- [arabic] paragraph on «لوامة»: explained as coming from *lawm*, blame, to keep the "a soul that blames you" point.
+- [other] paragraph on al-Hasan al-Basri: «من كبار التابعين» rendered "one of the great Successors (the generation after the Companions)", a short gloss added.
+- [arabic] paragraph on «ليفجر أمامه»: Saheeh "to continue in sin"; I added the literal "to sin on ahead of him" (*li-yafjura amamahu*) before al-Muyassar's explanation.
+- [arabic] paragraph on «بل الإنسان على نفسه بصيرة»: Saheeh "will be a witness"; I added that *basirah* literally means "seeing clearly", because Qatadah's remark ("seeing clearly the faults of others") plays on it.
+- [aqidah] paragraph on the sun and moon being joined: al-Sa'di's «لم يجتمعا منذ خلقهما الله» and «عبدان مسخران» translated literally ("two servants made subject to His command"); the Arabic's «تنطفي بأمر الله» rendered "switched off by Allah's command".
+- [other] paragraph on Qatadah and the Injil saying: rendered "an old saying that people used to say was written in the Injil (the Gospel)", keeping the Arabic's distance from treating it as scripture; the source line keeps the same note.
+- [other] two editorial notes kept in brackets ("This last understanding is an editorial note that needs review", "The contrast between the two questions is an editorial note that needs review").
+- [other] closing paragraph of the episode: «يريد الإنسان ليفجر أمامه» (no tashkeel) rendered as the Saheeh token 75:5.
