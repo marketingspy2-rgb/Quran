@@ -52,7 +52,7 @@ function segments(L) {
     { m: 8, k: 'الآيات والكلمات', s: `${verseWord(L.verses.length)} و${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'}`, c: 'brand', html: `<p>اقروا ${L.verses.length === L.nv ? 'السورة' : 'الآيات'} مع بعض، ووقفوا عند ${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'} (المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}):</p><ul class="tc-words">${L.words.map(w => `<li><b>${esc(w.w)}</b>: ${esc(w.m)}</li>`).join('')}</ul><p class="tc-tip">على الشاشة، البطاقات تنقلب بضغطة. خل كل طالب يخمّن قبل ما تقلبها.</p>` },
     L.latifa && { m: 5, k: 'لطيفة', s: L.latifa.t.replace(/«|»/g, ''), c: 'plum', html: `<p>${q(L.latifa.body)}</p>${L.latifa.ask ? `<div class="tc-say"><small>واسألهم</small>${q(L.latifa.ask)}</div>` : ''}${L.latifa.answer ? `<p class="tc-tip">الجواب اللي نوصله: ${q(L.latifa.answer)}</p>` : ''}` },
     { m: 5, k: 'نقاش', s: L.discuss.q.replace(/«|»/g, ''), c: 'leaf', html: `<div class="tc-say"><small>اسألهم</small>${q(L.discuss.q)}</div><p>اسمع منهم أول. بعدين: ${q(L.discuss.reveal)}</p>${L.discuss.kbar ? `<p class="tc-tip${kbar ? ' on' : ''}">${kbar ? '' : '<b>للكبار:</b> '}${q(L.discuss.kbar)}</p>` : ''}` },
-    { m: 3, k: 'نشاط', s: 'رتّب الأحداث', c: 'sun', html: `<p>${AR(L.events.length)} بطاقات للأحداث، والطلاب يرتبونها. موجودة في <a href="#teacher/print/${L.s}/work">ورقة العمل</a>، أو على الشاشة لو عندكم جهاز.</p><ol class="tc-events">${L.events.map(e => `<li>${esc(e)}</li>`).join('')}</ol>` },
+    { m: 3, k: 'نشاط', s: L.orderT || 'رتّب الأحداث', c: 'sun', html: `<p>${AR(L.events.length)} بطاقات ${L.orderT ? '' : 'للأحداث'}، والطلاب يرتبونها. موجودة في <a href="#teacher/print/${L.s}/work">ورقة العمل</a>، أو على الشاشة لو عندكم جهاز.</p><ol class="tc-events">${L.events.map(e => `<li>${esc(e)}</li>`).join('')}</ol>` },
     { m: 2, k: 'خلاصة', s: 'فكرة يطلعون فيها', c: 'brand', html: `<div class="tc-say"><small>آخر جملة</small>«${esc(L.close.say)}»</div>${L.close.why ? `<p>${q(L.close.why)}</p>` : ''}<p class="tc-tip">وسؤالهم للأسبوع: ${q(L.close.ask)}</p>` },
   ].filter(Boolean);
 }
@@ -236,14 +236,14 @@ function renderPrint(L, which) {
   if (which === 'cards') {
     paper = `<div class="pp-head"><b>كلمات سورة ${esc(NAME[L.s])}</b><span>قص على الخط ✂</span></div><div class="pp-cards">${L.words.map(w => `<div class="pp-card"><b>${esc(w.w)}</b><p>${esc(w.m)}</p>${w.ex ? `<small>${esc(w.ex)}</small>` : ''}<em>﴿${esc(verseOf(w))}﴾</em></div>`).join('')}</div>`;
   } else if (which === 'map') {
-    paper = `<div class="pp-head"><b>خريطة القصة · سورة ${esc(NAME[L.s])}</b><span>اكتب وش صار في كل مربع</span></div>
+    paper = `<div class="pp-head"><b>${L.orderT ? 'خريطة السورة' : 'خريطة القصة'} · سورة ${esc(NAME[L.s])}</b><span>اكتب وش صار في كل مربع</span></div>
       <div class="pp-map">${L.events.map((e, i) => `<div class="pp-box"><small>${AR(i + 1)}</small><span class="pp-lines"><i></i><i></i><i></i></span></div>`).join('')}</div>
       <p class="pp-hint">ساعدك: ${shuffle(L.events, L.s).map(esc).join(' · ')}</p>`;
   } else {
     const meanings = shuffle(L.words.map(w => w.m), L.s + 5);
     paper = `<div class="pp-head"><b>ورقة عمل · سورة ${esc(NAME[L.s])}</b><span>الاسم: ............................ &nbsp; التاريخ: ..............</span></div>
       <h3>١ · صِل الكلمة بمعناها</h3><div class="pp-match"><ul>${L.words.map(w => `<li>${esc(w.w)}<i></i></li>`).join('')}</ul><ul>${meanings.map(m => `<li><i></i>${esc(m)}</li>`).join('')}</ul></div>
-      <h3>٢ · رتّب الأحداث من ١ إلى ${AR(L.events.length)}</h3><ul class="pp-order">${shuffle(L.events, L.s + 2).map(e => `<li><i></i>${esc(e)}</li>`).join('')}</ul>
+      <h3>٢ · ${esc(L.orderT || 'رتّب الأحداث')} من ١ إلى ${AR(L.events.length)}</h3><ul class="pp-order">${shuffle(L.events, L.s + 2).map(e => `<li><i></i>${esc(e)}</li>`).join('')}</ul>
       <h3>٣ · ${q(L.close.ask)}</h3><div class="pp-lines big"><i></i><i></i><i></i><i></i></div>`;
   }
   host.innerHTML = `<div class="no-print">${head(SHEETS.find(x => x[0] === which)[1], 'أوراق تنطبع · ' + esc(NAME[L.s]), '#teacher/l/' + L.s)}</div>${tabs}
