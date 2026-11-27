@@ -1,0 +1,7 @@
+- [aqidah] "Two angels in Babylon" chapter: angels teaching magic vs their sinlessness : al-Sa'di's "a test and a trial from Allah" and 66:6 kept as in the Arabic; the Arabic's sensitive[] note asks whether this is enough.
+- [aqidah] "Except by permission of Allah" chapter: permission of decree (*qadari*) vs permission of law (*shar'i*), causes "not independent in their effect", magic "is real and harms by Allah's permission": rendered literally.
+- [source] The story of the angels, the woman and the star: not told; Ibn Kathir's and Ibn 'Ashur's verdicts translated faithfully (Ibn 'Ashur "a mythical story... fabrications of the Jews").
+- [hadith] al-Bukhari 2766 (the seven destroyers) and Muslim 814 (the two surahs of refuge) : meanings translated faithfully.
+- [arabic] 2:102 *wa-ma* (relative "that which" vs negation): explained; I added that Saheeh's translation follows the first view.
+- [arabic] 2:102 *tatlu* present tense vs Saheeh "had recited": bracketed note added. The *bi-* in *bi-darrina* strengthening the negation: transliterated and explained in plain words. *sharaw* "sold" matches Saheeh "sold".
+- [term] *fitnah* (trial, test), *khalaq* (share), *mubiqat* (destroyers): glossed in place.

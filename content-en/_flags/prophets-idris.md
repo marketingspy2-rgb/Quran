@@ -1,0 +1,5 @@
+- [aqidah] "Where is the high place?" chapter, 19:57 : all views (rank, Paradise, fourth/sixth heaven, Mujahid "raised and did not die, as Jesus was raised") translated as views without preference, as in the Arabic; the Arabic's sensitive[] note asks whether one should be preferred.
+- [hadith] Muslim 162 ("And there I was with Idrees, and he welcomed me and prayed for good for me") and al-Bukhari ("Welcome to the righteous prophet and the righteous brother") : meanings translated faithfully. Note: sources[] says al-Bukhari 349 while sensitive[] says 345; kept both as in the Arabic. Please check.
+- [arabic] 19:56 *siddiq* vs *sadiq* : Saheeh "a man of truth" (and "steadfast affirmers of truth" in 4:69); transliterated and the difference explained, with one bracketed note on Saheeh's wording.
+- [arabic] al-Zamakhshari on the name being foreign: "its ending would change according to its position" (the name is not fully declined); rendered in plain words.
+- [source] Ka'b al-Ahbar report: only Ibn Kathir's verdict translated ("Isra'iliyyat... some of it is objectionable"), Isra'iliyyat glossed.
