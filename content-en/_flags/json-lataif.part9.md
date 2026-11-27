@@ -28,3 +28,4 @@
 - [arabic] items.480 (*'indaka*): Saheeh "[while] with you"; explained in prose.
 - [arabic] items.482 (*mahsur*): Saheeh "insolvent", the Arabic explains it as regretful or stranded; both kept, explained in prose.
 - [arabic] items.483 (*min imlaq* vs. *khashyata imlaq*; order of "you" and "them"): Saheeh shows both differences clearly ("out of poverty" / "for fear of poverty"), transliteration added. "they did not let daughters inherit" in the Jahiliyyah kept as Ibn 'Ashur says.
+- [other] items.441.src.1.q: al-Biqa'i's يخرج الناس من الظلمات إلى النور paraphrases 14:1 (verb form changed), left as prose, no token (review json-j23).

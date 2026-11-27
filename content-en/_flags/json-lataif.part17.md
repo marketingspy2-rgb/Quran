@@ -11,3 +11,4 @@
 - [other] items.894, 901, 905: the referents of the oaths are differed over; the views are kept as in the Arabic, without picking one.
 - [arabic] items.861, 872, 874, 876, 881, 882, 883, 886, 889, 897, 900, 903, 909 (19:4 cited): points about particles, word forms and order that Saheeh does not show; tokens kept exact and the Arabic explained in prose with transliteration.
 - [term] items.885: taqwa rendered as "mindfulness of Allah (taqwa)" at first mention.
+- [source] items.865.src.0.q: al-Razi quotes 46:15 in the reading «بوالديه حسنا» (Nafi'/Abu 'Amr etc.; Hafs reads «إحسانا»), wording identical to 29:8. Context (then singling out the mother, «حملته أمه كرها») shows 46:15 is meant, so the token is now 46:15 (reviewer json-j26).
