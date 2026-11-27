@@ -5,4 +5,3 @@
 - [ruling] items.73 (stages of the prohibition of wine): rendered faithfully.
 - [ruling] items.75 (menstruation, 2:222): rendered with the Arabic's modesty, following the sources.
 - [attribute] items.83 (slumber and sleep denied of Allah, 2:255): rendered literally as Saheeh does.
-- [source] items.79.src.0.q: the Arabic quote from Ibn 'Ashur has a stray page marker inside it ("دواء صفحة ٤٦٦ هذا الداء"), an artifact of the source text; the English leaves it out. The src.q should be cleaned in the Arabic.

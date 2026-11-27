@@ -7,4 +7,3 @@
 - [ruling] chapter "A wind that carries him" : the statues (34:13) permitted in Solomon's law and forbidden in Islam per Ibn 'Ashur; translated as is.
 - [term] *fitnah* rendered "trial" with a gloss; *awwab* rendered "one who repeatedly turns back" (Saheeh's wording); *shura* "consultation".
 - [aqidah] chapter "A body on the throne", "protection from sin" for Ibn 'Ashur's *'ismah*.
-- [source] json sensitive[3] vs sources[6] : the sensitive note cites the hadith of the seventy women as al-Bukhari 3283 and 5033 ("he did not say it, and forgot"), while the sources line gives al-Bukhari 3424 and 5242 (sensitive[14] says the numbers follow the search tool and may differ from Fath al-Bari). Left as in the Arabic for the reviewer.

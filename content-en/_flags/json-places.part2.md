@@ -9,4 +9,3 @@
 - [arabic] 40.body: *qutila* (literally "were killed"), a supplication against them; Saheeh 85:4 renders it "Cursed were"; explained in prose.
 - [other] 41.body: Iram as a tribe vs a city; Ibn Kathir's warning about the city of gold and silver bricks is kept.
 - [arabic] 42.body: *ilaf* (being accustomed); Saheeh 106:1-2 renders it "accustomed security"; explained in prose.
-- [source] 38.src.3.q: the Arabic quote of Ibn 'Ashur reads «ولم يسمعوا شخصين معينين» ("did not hear two particular persons"), almost certainly a typo for «يسموا» ("did not name"), which is how the body (38.body) and the English render it. Check against the tafsir.

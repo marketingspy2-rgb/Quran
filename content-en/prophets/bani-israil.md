@@ -955,7 +955,7 @@ So if someone asks you why the Qur'an repeats the story of the Children of Israe
 
 The Qur'an doesn't tell us about the death of Moses (peace be upon him). His last scene with his people is the gate, as he says he possesses nothing but himself and his brother. But the story didn't stop with him. The Children of Israel carried on after him for centuries, and the Qur'an follows them in glimpses.
 
-The first glimpse begins with a few words that fix the time: [[2:246|after the time of Moses]]. Chiefs of the Children of Israel asked a prophet of theirs to send them a king to fight alongside. And this is the beginning of the story of Talut and David (Dawud, peace be upon him), and it has its own telling. But stop at one sentence from it: [[2:246|But when fighting was prescribed for them, they turned away, except for a few of them]]. A new generation, and the same test as at the gate. And this time, the few who held firm were the ones who won.
+The first glimpse begins with three words in the Arabic that fix the time: [[2:246|after the time of Moses]]. Chiefs of the Children of Israel asked a prophet of theirs to send them a king to fight alongside. And this is the beginning of the story of Talut and David (Dawud, peace be upon him), and it has its own telling. But stop at one sentence from it: [[2:246|But when fighting was prescribed for them, they turned away, except for a few of them]]. A new generation, and the same test as at the gate. And this time, the few who held firm were the ones who won.
 
 And the second glimpse is about the messengers who came:
 
@@ -997,7 +997,7 @@ And the last ayah leaves the door open and the law at work:
 
 [[17:8]]
 
-[[17:8|It is expected, if you repent, that your Lord will have mercy upon you. But if you return to sin, We will return to punishment]]. A few words with everything in them: you go back to corruption, We go back to punishment. And you go back to doing good, the mercy is there.
+[[17:8|It is expected, if you repent, that your Lord will have mercy upon you. But if you return to sin, We will return to punishment]]. A short sentence with everything in it: you go back to corruption, We go back to punishment. And you go back to doing good, the mercy is there.
 
 And who were these ayahs told for? For us. Al-Sa'di says it without beating around the bush: "And in these ayahs is a warning to this nation against committing sins, lest what befell the Children of Israel befall them." And he goes on: for the way of Allah is one; it is not exchanged and does not change. The law isn't special to them. Any nation that has a Book and abandons it, the same way of Allah applies to it.
 

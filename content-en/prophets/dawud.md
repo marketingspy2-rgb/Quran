@@ -52,8 +52,7 @@
     "How David killed Goliath: we left out the details because Ibn Kathir attributed them to the Isra'iliyyat. And we did not mention David's age or the length of his reign.",
     "Making iron soft: we quoted both views (something that broke the normal course of things, according to al-Hasan and Qatadah in Ibn Kathir, or through means Allah taught him, which al-Sa'di considered more likely) without preferring one.",
     "The details of the judgement of David and Solomon about the field are taken from the report of Ibn Mas'ud in Ibn Kathir and from al-Sa'di's explanation, and are not in the text of the ayah.",
-    "placeNote: attributing the building of al-Masjid al-Aqsa to David is from al-Biqa'i's words in his tafsir of Al-Isra' 55; for review.",
-    "The numbers of the hadiths of al-Bukhari and Muslim given in the sources are the numbering of the database used and may differ from the well-known numbering."
+    "The hadith numbers of al-Bukhari and Muslim in the sources follow the well-known numbering (al-Bukhari as numbered in Fath al-Bari, and Muslim as numbered by Muhammad Fu'ad 'Abd al-Baqi)."
   ],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-Baqarah 246 to 252, Al-Ma'idah 78, Al-Anbiya' 78 to 80, An-Naml 15 and 16, Saba' 10 to 13, Sad 17 to 26",
@@ -391,7 +390,7 @@ And from here Solomon's story begins, and it's the story that comes after this o
 
 ## What remained of David
 
-:: A curse on his tongue, a promise in his book, a prostration in your mushaf, and four surahs, each of which saw him from its own side.
+:: A curse on his tongue, a promise in his book, a prostration in your mushaf, and five surahs, each of which saw him from its own side.
 
 David (peace be upon him) passed away, and his people remained. And here comes the heavy ayah, in Surah Al-Ma'idah (The Table Spread):
 

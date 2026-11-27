@@ -10,4 +10,3 @@
 - [arabic] "The same root" (نفس الجذر) after 25:21 / 25:11: read as "the same root of the problem" (not a linguistic root, the words differ); kept as "The same root."
 - [term] *hawa* "desire" (25:43): "desire", with the Arabic word once.
 - [other] Editorial notes (repetition of "the Most Merciful"; the namelessness reflection) translated as notes.
-- [source] para 219: the Arabic quotes al-Sa'di as «من جعل إلهه معبوده؛ فما هويه فعله» ("who made his god his object of worship"), which reads as a slip for "made his desire his god"; the English renders the evident sense ("made his desire his god, his object of worship"). Check the quotation against Taysir al-Karim al-Rahman. (added in review stories-r5)
