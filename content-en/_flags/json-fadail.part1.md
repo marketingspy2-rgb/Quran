@@ -15,3 +15,4 @@
 - [attribute] 14.body / 14.src.3.q: *al-Hayy* and *al-Qayyum* as explained by al-Sa'di ("subsists by Himself and sustains everything else") translated literally next to Saheeh's "the Ever-Living, the Sustainer of [all] existence".
 - [term] 1.body, 1.h.*: *ruqyah* kept transliterated and explained ("reciting over a sick person and praying for him"); *sakinah* (tranquillity) likewise in 7.
 - [other] 7.h.1.k: «كتاب المناقب» rendered "Book of Merits"; 3.h.0.k «كتاب صلاة المسافرين وقصرها» "Book of the Prayer of Travellers and Its Shortening".
+- [other] 15.body: "the zakah of Ramadan" carries the translator's added gloss "(the zakat al-fitr food)", not in the Arabic; it is the usual understanding but worth a check. (review json-j11)

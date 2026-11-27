@@ -16,3 +16,4 @@
 - [aqidah] 38.body: Resurrection-day pictures (locusts, moths); "this is from the unseen; we believe it as the Qur'an described it" kept.
 - [other] 41.body: 'Ali's view (camels) vs. Ibn 'Abbas's (horses) with all attributions; 'Ali given "(may Allah be pleased with him)" as in the Arabic.
 - [term] 41.body: *kanud* = Saheeh "ungrateful"; al-Sa'di's gloss "withholds the good he owes his Lord" given in prose.
+- [source] 27.src.2.q: the Arabic quote of al-Sa'di reads «وليس بمعلوم إذا أخطأ», which looks like a typo for «بملوم» (blamed); the English follows the evident meaning, "he is not blamed" (the body paraphrase in 27.body also says ما يلام). (review json-j11)
