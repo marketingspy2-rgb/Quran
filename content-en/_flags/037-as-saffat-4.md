@@ -1,0 +1,9 @@
+- [aqidah] 37:149-157 the claim that the angels are Allah's daughters and al-Sa'di's three objections: translated as is.
+- [aqidah] 37:158: Saheeh's brackets "they [who made such claims] will be brought to [punishment]" vs the story's reading that the jinn themselves know they will be brought for the reckoning (with al-Sa'di's "humbled servants"); token kept exactly, one sentence added naming the difference.
+- [arabic] *al-mukhlasin*: Saheeh "the chosen servants of Allah" (37:160 with the bracket "[who do not share in that sin]"); al-Sa'di's "that is how they were sincere" kept; consistent with Episode 1's explanation of the word.
+- [attribute] 37:180 "the Lord of might" and al-Sa'di's "too mighty for any evil they describe Him with": rendered literally.
+- [hadith] Khaybar, "Muhammad and the army (*al-khamis*)" and "Khaybar is ruined...": the two Sahihs from Anas via Ibn Kathir; the 37:177 words inside it made a token.
+- [hadith] al-Sha'bi's narration on closing a gathering with 37:180-182: *mursal* glossed, also as the words of 'Ali; the Arabic's editorial note on its chain kept.
+- [arabic] *al-hamd* "the *al-* ... for taking in everything" (الألف واللام للاستغراق): explained in plain words.
+- [other] the story's "fourth/fifth time" count of "the chosen servants of Allah" kept (37:40, 37:74, 37:128, 37:160; 37:169 as a claim).
+- [other] uncited quotes without tashkeel made into tokens: 37:11, 38:83, 37:1, 37:4, 37:79, 37:109, 37:120, 37:130, 37:98, 37:116, 37:84, 37:102, 36:83, 36:20, and 37:177 in the hadith.
