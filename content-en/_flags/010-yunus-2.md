@@ -1,0 +1,6 @@
+- [aqidah] al-Sa'di: the argument "through what they admitted of the oneness of His lordship (*tawhid al-rububiyyah*) against what they denied of the oneness of His divinity (*tawhid al-uluhiyyah*)": translated, with a one-sentence plain explanation added in brackets.
+- [ruling] 10:59 al-Sa'di: "the basic rule for all foods is that they are lawful, except what the Shari'ah has forbidden", and the Arabic's "what is lawful is lawful until evidence forbids it": translated faithfully.
+- [aqidah] 10:51 al-Sa'di: "faith does not benefit when Allah's punishment descends" and "Allah accepts their plea for pardon if they seek it before the punishment falls": translated faithfully.
+- [aqidah] al-Sa'di: "the bounty of Allah is the Qur'an; His mercy is the religion, faith...": kept as is.
+- [arabic] 10:57 *maw'izah*: Saheeh "instruction"; glossed "admonition" in the list.
+- [other] Unmarked ayahs made tokens: 10:24, 10:25, 11:13, 13:26, 11:18 (marker guessed 6:21; the Arabic says "remember Hud"), 10:61, 10:62, plus repeated quotes of 10:31-60. 10:48 given its own ref (marker offered 21:38, 27:71, 34:29).

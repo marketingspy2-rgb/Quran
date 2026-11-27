@@ -1,0 +1,10 @@
+- [aqidah] 10:88-89 Moses' supplication "obliterate their wealth and harden their hearts so that they will not believe": verse only; al-Sa'di's point that the one who says "Amin" shares in the supplication (dual *da'watukuma*) translated and the dual explained.
+- [aqidah] 10:91 "Now?": al-Sa'di "faith of seeing with their own eyes ... the faith that benefits is only faith in the unseen" translated faithfully; the Arabic's exhortation "repentance has a time" kept.
+- [aqidah] 10:98 the people of Jonah: al-Sa'di (wisdom unknown to us; perhaps Allah knew their faith would last) and al-Qurtubi / Ibn 'Ashur (they repented before the punishment actually fell) both kept as in the Arabic. The Arabic's own editorial note on the unverified details kept.
+- [aqidah] 10:103 "it is an obligation upon Us": the Arabic says "Allah made it binding upon Himself"; translated as is.
+- [aqidah] 10:94 "if you are in doubt": the Arabic says the Prophet was not in doubt, with al-Sa'di's explanation; kept.
+- [hadith] Hadith to Ibn 'Abbas ("if the whole community gathered together to benefit you..."): "al-Tirmidhi narrated it and graded it sahih" as in the Arabic. (Al-Tirmidhi's usual wording is "hasan sahih"; reviewer may wish to check.)
+- [other] 10:83: al-Sa'di (youths of the Children of Israel) vs Ibn Kathir (from Pharaoh's people): both kept.
+- [other] Ibn 'Abbas with رضي الله عنهما rendered "may Allah be pleased with him and his father".
+- [arabic] *dhurriyyah* (literally "offspring", Saheeh "youths") and the dual *da'watukuma* explained in prose.
+- [other] Unmarked ayahs made tokens: 10:81, 11:112, 79:24, 37:148, 11:28, 10:1, 10:2, 11:1, 9:128, 9:129, 1:1 (the basmalah), plus the repeated quotes of 10:83-109.
