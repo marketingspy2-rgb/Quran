@@ -72,7 +72,7 @@ After telling you what not to do, He told you what to do.
 
 And al-Sa'di explains the noble word: "with words that they love, with good manners and gentleness, with soft, beautiful speech that is sweet to their hearts and that puts their souls at ease."
 
-You choose the words they love. You call them by the sweetest names: *Yumma*, "Mum," *Yubba*, "Dad," "my precious one," "the crown of my head."
+You choose the words they love. You call them by the sweetest names: *Yumma*, "Mom," *Yubba*, "Dad," "my precious one," "the crown of my head."
 
 And when they get something wrong, you say: "Maybe, Dad, we could try it this way?" instead of "That's wrong."
 

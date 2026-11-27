@@ -14,7 +14,7 @@ In the second episode, we saw the shadow prostrating, and the angels who {{16:49
 
 The Arabic says *ilahayni ithnayn*, literally "two gods, two"; Saheeh International renders it as "two deities." Why the emphasis? "Two gods" already means two. It's as if the ayah (verse) is saying: even the bare idea of two, reject it at its root.
 
-And {{16:52|and to Him is [due] worship constantly}}. *Wasiba*, "constantly," means always. And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says: "Religion, worship and humble submission, at all times, belong to Allah alone."
+{{16:52|And to Him is [due] worship constantly}}. *Wasiba*, "constantly," means always. And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says: "Religion, worship and humble submission, at all times, belong to Allah alone."
 
 ## In hard times and when relief comes
 

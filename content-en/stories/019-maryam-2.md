@@ -26,7 +26,7 @@ Think about that. A woman who lived two thousand years ago. And every day, milli
 
 {{19:17|And she took, in seclusion from them, a screen. Then We sent to her Our Angel, and he represented himself to her as a well-proportioned man}}.
 
-The Arabic word here, *ruhana*, literally means "Our Spirit"; Saheeh International renders it as "Our Angel." It is Jibril (Gabriel). And he came to her in the form of a human being. Al-Sa'di says: "Because she could not bear to see him as he really is."
+The Arabic word here, *ruhana*, literally means "Our Spirit"; Saheeh International renders it as "Our Angel." It is Gabriel (Jibril). And he came to her in the form of a human being. Al-Sa'di says: "Because she could not bear to see him as he really is."
 
 ## I seek refuge in the Most Merciful from you
 
@@ -120,7 +120,7 @@ Food, drink, and joy. The Arabic, *qarri 'aynan*, literally "let your eye be coo
 
 The Arabic word Saheeh International renders as "abstention," *sawm*, literally means "a fast": here, a fast from speaking. Al-Sa'di says: "It was known among them that silence was one of the acts of worship that were prescribed." And that was in their law. As for our law, when the Prophet ﷺ saw a man who had vowed not to speak, he said: "Tell him to speak" (al-Bukhari).
 
-But why didn't she defend herself? Al-Sa'di answers: "Because people would not believe her, and there was no benefit in it, and so that her being cleared by the words of Jesus in the cradle would be the greatest witness to her innocence."
+But why didn't she defend herself? Al-Sa'di answers: "Because people would not believe her, and there was no benefit in it, and so that her being cleared by the words of Jesus (Isa) in the cradle would be the greatest witness to her innocence."
 
 So sometimes silence is the strongest defense. Let Allah defend you.
 
@@ -162,11 +162,11 @@ She's telling them: speak to him. A baby in the cradle!
 
 {{19:30|[Jesus] said, "Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet}}.
 
-The first words that Jesus (Isa, peace be upon him) spoke: {{19:30|Indeed, I am the servant of Allah}}.
+The first words that Jesus (peace be upon him) spoke: {{19:30|Indeed, I am the servant of Allah}}.
 
 Not "I am the son of Allah." Not "I am Allah." "The servant of Allah."
 
-Al-Sa'di says: "So he addressed them by describing himself as a servant, and that there is no quality in him by which he would deserve to be a god or a son of God."
+Al-Sa'di says: "So he addressed them by describing himself as a servant, and that there is no quality in him by which he would deserve to be a god or a son of the Deity."
 
 Allah knew that people would go to extremes about him, so He made the very first words he spoke an answer to them.
 
@@ -218,7 +218,7 @@ The One who says to a thing "Be," and it is, has no need of a son.
 
 {{19:37|Then the factions differed [concerning Jesus] from among them, so woe to those who disbelieved - from the scene of a tremendous Day}}.
 
-Al-Sa'di lists the views: "Some of them said: He is God! Some of them said: He is the son of God! Some of them said: He is the third of three! And some of them did not even count him a messenger."
+Al-Sa'di lists the views: "Some of them said: He is Allah! Some of them said: He is the son of Allah! Some of them said: He is the third of three! And some of them did not even count him a messenger."
 
 Some went to extremes about him. And some fell short. And the truth is in the text.
 

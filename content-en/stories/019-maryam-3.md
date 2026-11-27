@@ -116,7 +116,7 @@ And remember "the servants of the Most Merciful" in Surah Al-Furqan (The Criteri
 
 And {{19:47|I will ask forgiveness for you of my Lord}}. In other words, I'll pray for you.
 
-And here something needs clarifying. Al-Sa'di says that Abraham "kept asking Allah to forgive him, hoping that Allah would guide him, and when it became clear to him that he was an enemy of Allah and that it would do him no good, he stopped asking forgiveness for him and disowned him."
+And here something needs clarifying. Al-Sa'di says that Abraham "kept asking Allah to forgive him, hoping that Allah would guide him, and {{9:114|when it became apparent to Abraham that his father was an enemy to Allah}}, and that it would do him no good, he stopped asking forgiveness for him and disowned him."
 
 In other words, the asking for forgiveness here was a prayer for guidance while his father was alive. And when it became clear that he would die upon shirk (associating partners with Allah), he stopped.
 

@@ -32,7 +32,7 @@ If it had been a dream, no one would have found it strange.
 
 And then, from Bayt al-Maqdis, he rose up to the heavens. Al-Sa'di sums up what happened: "Then he was taken up from there to the heavens, until he reached what is above the highest heavens, and he saw Paradise and the Hellfire, and the prophets in their ranks."
 
-And on that night, the prayer (salah) was made obligatory. Al-Sa'di says: "And He made fifty prayers obligatory on him; then he kept going back to his Lord, at the suggestion of Moses, the one whom Allah spoke to, until they became five in practice and fifty in reward."
+And on that night, the prayer (salah) was made obligatory. Al-Sa'di says: "And He made fifty prayers obligatory on him; then he kept going back to his Lord, at the suggestion of Moses (Musa), the one whom Allah spoke to, until they became five in practice and fifty in reward."
 
 Think about it. The prayer you pray five times a day is the gift the Prophet ﷺ brought back from above the heavens. And its reward is the reward of fifty.
 
@@ -54,7 +54,7 @@ And {{17:1|whose surroundings We have blessed}}. Al-Sa'di says: "That is, with i
 
 {{17:3|O descendants of those We carried [in the ship] with Noah. Indeed, he was a grateful servant}}
 
-And the next ayah (verse) moves suddenly to Moses (Musa) (peace be upon him):
+And the next ayah (verse) moves suddenly to Moses (peace be upon him):
 
 {{17:2|And We gave Moses the Scripture and made it a guidance for the Children of Israel that you not take other than Me as Disposer of affairs}}.
 
@@ -174,7 +174,7 @@ And al-Sa'di says: "And this is the height of justice and fairness: that the ser
 
 {{17:15|And no bearer of burdens will bear the burden of another}} means no one carries anyone else's sins.
 
-And {{17:15|And never would We punish until We sent a messenger}}. Al-Sa'di says that scholars took this ayah as evidence "that the people of the gaps between messengers, and the children of the polytheists, will not be punished by Allah until He sends a messenger to them."
+And {{17:15|never would We punish until We sent a messenger}}. Al-Sa'di says that scholars took this ayah as evidence "that the people of the gaps between messengers, and the children of the polytheists, will not be punished by Allah until He sends a messenger to them."
 
 (The ruling on the people of the gaps between messengers (*ahl al-fatrah*) and the children of the polytheists is a matter of scholarly disagreement. Editorial note, needs review.)
 

@@ -84,7 +84,7 @@ And the answer: {{17:51|Perhaps it will be soon}}. And al-Sa'di says: "For every
 
 {{17:52|On the Day He will call you and you will respond with praise of Him and think that you had not remained [in the world] except for a little}}.
 
-Remember the people of the cave? They said: {{18:19|We have remained a day or part of a day}}. And they had been asleep for three hundred and nine years. And on the Day of Resurrection, everyone will feel like that. The whole of this world will seem like a little while.
+Remember the People of the Cave? They said: {{18:19|We have remained a day or part of a day}}. And they had been asleep for three hundred and nine years. And on the Day of Resurrection, everyone will feel like that. The whole of this world will seem like a little while.
 
 ## That which is best
 

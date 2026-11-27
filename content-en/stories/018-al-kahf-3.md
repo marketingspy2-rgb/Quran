@@ -264,7 +264,7 @@ And al-Sa'di says: "But He, the Exalted, is Forbearing; He does not hasten the p
 
 {{18:59|And those cities - We destroyed them when they wronged, and We made for their destruction an appointed time}}.
 
-And notice *maw'id*, "appointment." It's repeated. {{18:48|But you claimed that We would never make for you an appointment}}. And {{18:58|Rather, for them is an appointment}}. And {{18:59|and We made for their destruction an appointed time}}.
+And notice *maw'id*, "appointment." It's repeated. {{18:48|But you claimed that We would never make for you an appointment}}. And {{18:58|Rather, for them is an appointment}}. And {{18:59|We made for their destruction an appointed time}}.
 
 Everything has its time. Even the punishment.
 

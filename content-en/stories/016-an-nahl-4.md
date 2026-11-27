@@ -106,7 +106,7 @@ A clarification of all things. And al-Sa'di says: "Since this Qur'an is a clarif
 
 {{16:90|Indeed, Allah orders justice and good conduct and giving to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded}}
 
-And here is the ayah that Ibn Mas'ud said about: "The most comprehensive ayah in the Qur'an is in Surah An-Nahl." (Reported by al-Tabari, as Ibn Kathir relates, and the chain needs checking. Editorial note, needs review.)
+And here is the ayah about which Ibn Mas'ud said: "The most comprehensive ayah in the Qur'an is in Surah An-Nahl." (Reported by al-Tabari, as Ibn Kathir relates, and the chain needs checking. Editorial note, needs review.)
 
 {{16:90|Indeed, Allah orders justice and good conduct and giving to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded}}.
 
@@ -212,7 +212,7 @@ And be reassured: {{16:99|Indeed, there is for him no authority over those who h
 
 And remember in the second episode: {{16:42|[They are] those who endured patiently and upon their Lord relied}}? The same word. Relying on Allah (*tawakkul*) protects you from Satan, and brings you to what is good.
 
-In the last episode, the end of the surah: Abraham, who "was a nation," and the command {{16:125|Invite to the way of your Lord with wisdom}}.
+In the last episode, the end of the surah: Abraham (Ibrahim), who "was a nation," and the command {{16:125|Invite to the way of your Lord with wisdom}}.
 
 <details>
 <summary>Sources</summary>

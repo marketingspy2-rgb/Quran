@@ -166,7 +166,7 @@ And now, like the beginning of the surah, Moses (Musa, peace be upon him) and th
 
 Affected by magic! The same word they said about the Prophet ﷺ: {{17:47|You follow not but a man affected by magic}}.
 
-And al-Sa'di lists the nine: "Such as the snake, the staff, the flood, the locusts, the lice, the frogs, the blood, the plague, and the splitting of the sea."
+And al-Sa'di lists the nine: "Such as the snake, the staff, {{7:133|the flood and locusts and lice and frogs and blood}}, the plague, and the splitting of the sea."
 
 (Counting the nine signs is a matter on which the scholars of tafsir, explanation of the Qur'an, have several views; an editorial note that needs checking.)
 
@@ -280,7 +280,7 @@ Man without guidance. {{17:11|and man is ever hasty}}. {{17:67|And ever is man u
 
 {{17:53|that which is best}} and {{17:9|that which is most suitable}}. The Qur'an guides to what is most upright (*aqwam*). And speech should be in the best way (*ahsan*). And the orphan's wealth, you don't go near it {{17:34|except in the way that is best}}.
 
-The middle way. {{17:29|And do not make your hand [as] chained to your neck or extend it completely}}. And {{17:110|And do not recite [too] loudly in your prayer or [too] quietly}}.
+The middle way. {{17:29|And do not make your hand [as] chained to your neck or extend it completely}}. And {{17:110|do not recite [too] loudly in your prayer or [too] quietly}}.
 
 And the link with the juz' after it, Al-Kahf, is praise. Al-Isra' ended: {{17:111|And say, "Praise to Allah, who has not taken a son}}. And Al-Kahf began: {{18:1|[All] praise is [due] to Allah, who has sent down upon His Servant the Book}}.
 

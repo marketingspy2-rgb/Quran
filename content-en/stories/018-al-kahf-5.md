@@ -345,6 +345,6 @@ In the next episode, we begin Surah Al-Isra'. A journey in a single night, from 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and its link with Al-Isra': al-Biqa'i, Nazm al-Durar.
 - The hadith "Today an opening has been made in the barrier of Gog and Magog" (the two Sahihs), and distinguishing between Dhul-Qarnayn and Alexander of Macedon: Tafsir Ibn Kathir.
-- Editorial notes that need checking: who Dhul-Qarnayn was; the difference between *istaa'u* and *istata'u*; dividing the stories over four trials; the threads of the sixteenth juz'.
+- Editorial notes that need checking: who Dhul-Qarnayn was; the difference between *ista'u* and *istata'u*; dividing the stories over four trials; the threads of the sixteenth juz'.
 
 </details>
