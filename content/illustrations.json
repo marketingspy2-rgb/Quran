@@ -1,0 +1,26 @@
+{
+  "_rule": "Pictures that tell the moment of the story. Never draw prophets, companions, angels or any human figure or face: tell the scene through place, objects, animals, light and aftermath. 'after' = a few words copied from the paragraph the picture follows.",
+  "images": [
+    {
+      "story": "al-fil",
+      "file": "105-al-fil-1.webp",
+      "after": "وما تحرك خطوة وحدة باتجاه الكعبة",
+      "alt": "فيل ضخم بدرع حرب بارك على الرمل، والسماء فوقه مليانة طيور صغيرة تحمل حجارة",
+      "caption": "الفيل يبرك ويرفض يمشي لمكة، والطير جاية سرب ورا سرب"
+    },
+    {
+      "story": "al-fil",
+      "file": "105-al-fil-2.webp",
+      "after": "تخيّل ورق زرع ناشف، أكلته البهايم ورمته",
+      "alt": "وادي صحراوي فاضي وقت الفجر، فيه درع مرمي وراية مدفونة وورق زرع ناشف متناثر",
+      "caption": "«كعصف مأكول»: ما بقى من الجيش إلا ورق ناشف مرمي"
+    },
+    {
+      "story": "nuh",
+      "file": "071-nuh-1.webp",
+      "after": "وكل ما تكلمه، يبعد عنك أكثر",
+      "alt": "قرية طين بالليل كل أبوابها وشبابيكها مسكّرة ومظلمة، إلا باب واحد منوّر بسراج",
+      "caption": "يدعوهم ليل ونهار، والأبواب كلها مسكّرة إلا بابه"
+    }
+  ]
+}

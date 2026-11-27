@@ -184,7 +184,7 @@ function glossFor(story, glossary) {
 // Render the story body. With narration, every narrated word gets data-w (its index in
 // the narration timing) and every recited verse gets data-v, so the player can light them.
 // With a glossary, the first time a listed hard word appears in a verse it becomes tappable (data-g).
-export function renderStory(story, narration, glossary) {
+export function renderStory(story, narration, glossary, figures = []) {
   let wmap = null, vmap = null, wi = 0;
   const report = { words: 0, matched: 0, verses: 0, versesMatched: 0, glossed: [] };
   const gmap = glossFor(story, glossary), gused = new Set();
@@ -228,11 +228,30 @@ export function renderStory(story, narration, glossary) {
     if (p.k === 'ul' || p.k === 'ol') return `<${p.k}>${p.items.map(it => `<li>${segHTML(it)}</li>`).join('')}</${p.k}>`;
     return `<p${p.k === 'note' ? ' class="note"' : ''}>${segHTML(p.segs)}</p>`;
   });
+  // Illustrations (content/illustrations.json): each figure sits right after the paragraph it belongs to.
+  for (const f of [...figures].sort((a, b) => b.at - a.at)) html.splice(f.at + 1, 0, figureHTML(f));
   // The closing reflective question (last paragraph ending in "؟") reads as the story's last beat.
   for (let i = html.length - 1; i >= Math.max(0, html.length - 3); i--) {
     if (/؟\s*<\/p>$|؟<\/span><\/p>$/.test(html[i])) { html[i] = html[i].replace(/^<p>/, '<p class="end">'); break; }
   }
   return { html: html.join('\n'), report };
+}
+
+// One illustration. Width/height are given so the page never jumps while it loads.
+export function figureHTML(f) {
+  return `<figure class="art"><img src="illustrations/${esc(f.file)}" alt="${esc(f.alt)}" width="1280" height="720" loading="lazy" decoding="async">${f.caption ? `<figcaption>${esc(f.caption)}</figcaption>` : ''}</figure>`;
+}
+
+// Where each illustration of a story goes: "after" is a few words copied from the paragraph it follows
+// (tashkeel and punctuation ignored). It must match exactly one paragraph, so a story edit can't silently move a picture.
+export function placeFigures(story, list) {
+  const texts = story.paras.map(p => norm((p.items ? p.items.flat() : p.segs).map(s => s.s).join(' ')));
+  return list.map(f => {
+    const key = norm(f.after);
+    const hits = texts.map((t, i) => t.includes(key) ? i : -1).filter(i => i >= 0);
+    if (hits.length !== 1) throw new Error(`illustrations: ${f.file} in ${story.slug}: "after" matches ${hits.length} paragraphs (needs exactly 1): ${f.after}`);
+    return { ...f, at: hits[0] };
+  });
 }
 
 export function renderSources(story) {
