@@ -1,0 +1,18 @@
+- [aqidah] 41.body, 41.src.0-1, 42.body, 45.body: protection of the prophets ('ismah) framework kept as in the Arabic: "protected from error (ma'sum) in conveying the message and from the major sins ... not left upon it"; al-Qurtubi's and Ibn al-'Arabi's caution rendered literally.
+- [aqidah] 42.body, 42.src.3-4: David's (Dawud) test; Ibn Kathir and al-Shinqiti on the Isra'iliyyat rendered faithfully, no story added. Moses' killing rendered as "accidental", following Ibn 'Ashur and the Saheeh "[unintentionally]".
+- [aqidah] 43.body, 43.src.4.q: the two views on whom 8:67-68 addresses (al-Sa'di: the Prophet and the believers; Ibn 'Ashur: only the Muslims who advised ransom) kept side by side, "we don't need to decide".
+- [hadith] 41.body, 41.h.0.q: 'A'ishah's words (Sahih Muslim, Book of Faith) "if Muhammad had concealed anything ... he would have concealed this ayah" rendered by meaning.
+- [hadith] 44.body, 44.h.0.q: Ibn 'Umar on 'Uthman fleeing at Uhud (Sahih al-Bukhari, Book of Military Expeditions); "the man exclaimed Allahu akbar" for فكبّر.
+- [hadith] 49.body, 49.h.0.q: Heraclius's words to Abu Sufyan (Sahih al-Bukhari, Book of Jihad); the Arabic's caveat that these are Heraclius's own words, not a rule, kept. "may Allah be pleased with him" for Abu Sufyan kept as the Arabic has it, while noting he was not yet Muslim then.
+- [aqidah] 48.body, 48.src.1.q: the views on "We command its affluent" (17:16): command of decree vs command to obey vs "made many"; Ibn Kathir's "Allah does not command indecency" kept.
+- [attribute] 54.src.4.q, 56.src.3.q: al-Hasan al-Basri's يمكر به rendered "He is planning against him" (Saheeh's usage for makr); the body paraphrases it as "this plenty might be leading him on".
+- [attribute] 55.body, 55.title: 89:14 mirsad kept as Saheeh "in observation"; al-Baghawi's "the road from which one keeps watch" and Ibn 'Abbas's "He sees and hears" rendered literally.
+- [aqidah] 47.body, 47.src.2-3, 51.body: al-Qurtubi and al-Alusi: calamity may strike for others' sins, the "way of change" holds "in most cases"; and the Arabic's warning not to apply Allah's ways to a particular country or person kept.
+- [aqidah] 50.body, 50.src.4.q: 72:16-17 two views (test of the upright vs giving plenty to those straight on misguidance) both kept.
+- [arabic] 46.body, 49.body: sunnah / sunan (Saheeh "way", 3:137 "similar situations") glossed in prose; tabdil vs tahwil (Saheeh "change" / "alteration") explained; mudawalah from dawlah.
+- [arabic] 44.body, 45.body, 44.src.3.q: khullifu vs takhallafu ("were left behind" vs "stayed behind") transliterated and explained.
+- [arabic] 54.body, 54.src.0.q: imla' (Saheeh "extend") explained with amla li-farasihi "gave his horse rope"; 'afaw (7:95) glossed.
+- [arabic] 50.body, 53.body, 55.body: ghadaq (72:16, Saheeh "abundant provision"), dabbah, ma'dud (11:104 Saheeh "limited") explained in prose against the Saheeh wording.
+- [term] 39.body, 40.body: mubarak / barakah, dhikr ("reminder" / "remembrance"), tibyan ("clarification") kept consistent with Saheeh 16:89.
+- [term] 57.body: "about 111 places" kept as the Arabic's survey count (approximate).
+- [source] 53.src.0.q: al-Sa'di's quote reads "وَلَكِنْ يمهلهم تعالى ولا يهملهم" (the ayah word يؤخرهم of 35:45 is not in the quoted text); rendered as al-Sa'di's own words, no 35:45 token.

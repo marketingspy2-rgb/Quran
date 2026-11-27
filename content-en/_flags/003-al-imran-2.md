@@ -1,0 +1,11 @@
+- [other] Paragraph after al-Sa'di on the four houses: the Arabic says «لاحظ: «ونساءهم»» ("Notice: 'and their women'"), but these words are not in 3:33-34 nor in the quoted al-Sa'di line. Translated as is ("Notice: 'and their women.'"); the source of the phrase needs checking.
+- [arabic] 3:35 *muharraran* ("set free"; Saheeh "consecrated [for Your service]") named and explained. 3:37 *al-mihrab* named next to Saheeh "prayer chamber". 3:38 *hunalika* named. 3:39 *hasuran* named next to Saheeh "abstaining [from women]".
+- [arabic] The repeated *anna* (3:37, 3:40, 3:47): Saheeh renders it "from where" in 3:37 and "how" in 3:40 and 3:47; one added sentence explains it is one Arabic word, so the "three times" point survives.
+- [aqidah] 3:45 "word from Him": al-Sa'di "called the word of Allah because he came into being by the word from Allah"; "the son of Mary. Not the son of God": translated as is.
+- [aqidah] 3:40 vs 3:47 "does" vs "creates" point: Saheeh's two verbs match the Arabic, so explained directly.
+- [hadith] "Many men reached perfection..." (with 'A'ishah and *tharid*) and "The best of its women is Mary ... Khadijah", both said to be in the two Sahihs: translated as is; *tharid* glossed.
+- [aqidah] 3:55 *mutawaffika*: al-Sa'di "his likeness was cast onto someone else"; editorial note on the views (taken from the earth / sleep / the majority: raised alive) kept with "needs review".
+- [hadith] Descent of Jesus: "Very soon the son of Mary will come down among you as a just judge, and he will break the cross and kill the pig" (two Sahihs), and al-Sa'di in Az-Zukhruf "one of the signs of the Hour": translated as is.
+- [attribute] 3:54 "the disbelievers planned, but Allah planned. And Allah is the best of planners": Saheeh token only, no comment in the Arabic.
+- [other] 3:61 *mubahalah* named once with gloss "the mutual invocation of curses" (also the heading). Editorial note on the details kept.
+- [other] Unmarked quotes made tokens: 3:8, 3:31 (recap), 3:42 (quoted early), 3:37 "without account", 19:10, 3:41 "three days", 3:19, 3:64 and 3:92 (preview), and all unvoweled repeats of 3:33-63.

@@ -1,0 +1,9 @@
+- [hadith] Ibn 'Abbas (al-Bukhari 4563-4564): "حسبنا الله ونعم الوكيل" is word for word 3:173, so it is a token inside the hadith; the singular "حسبي الله..." is translated in prose. Also token 3:173 for "Indeed, the people have gathered against you".
+- [hadith] Abraham's "three lies" as *ma'arid* (indirect statements): translated with the Arabic's editorial note; the word "lies" kept as in the Arabic.
+- [hadith] Letter "To Heraclius, the great one of the Romans" (al-Bukhari): translated as is.
+- [arabic] 21:58 *kabiran lahum* "a big one of theirs" (Saheeh "a large one among them"): al-Sa'di's point on the attached *lahum* explained in one sentence.
+- [arabic] 21:65 *nukisu 'ala ru'usihim* literal "turned over onto their heads" vs Saheeh "reversed themselves": literal sense added.
+- [aqidah] al-Sa'di: Abraham given guidance "as no one in all the worlds except Muhammad"; only Lot believed with him: translated as is.
+- [aqidah] al-Sa'di: what anyone other than the messengers does is not a proof, especially in the foundations of the religion: translated as is.
+- [other] "Bayt al-Maqdis (in Jerusalem)" one of Allah's three sacred Houses: translated, place glossed.
+- [other] Unmarked ayahs made tokens: 3:173 (twice), 21:86.

@@ -1,0 +1,6 @@
+- [attribute] 6:103 "Vision perceives Him not": al-Sa'di "denying perception does not deny seeing; rather, it affirms it by implication", and the believers will see their Lord in Paradise without taking Him in completely; the Arabic's editorial note kept.
+- [aqidah] al-Sa'di on 6:93: "proof of the punishment and bliss of the *barzakh*"; *barzakh* glossed as "the stage between death and the Resurrection".
+- [ruling] 6:108 al-Sa'di: insulting their idols was originally permitted, then forbidden because it leads to insulting Allah; "the means to something forbidden, even if permitted, become forbidden if they lead to evil": translated as is.
+- [attribute] 6:110 "And We will turn away their hearts": Saheeh wording; the Arabic's "his heart gets turned about" kept.
+- [term] "the Mother of Cities" (*Umm al-Qura*) = Makkah, as the Arabic says.
+- [other] "Fajr (the dawn prayer)" glossed; "the Subtle, the Acquainted" kept as Saheeh.

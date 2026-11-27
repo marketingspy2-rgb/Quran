@@ -1,0 +1,273 @@
+@@ waswas-sin
+title: The whisper of the letter sin (س)
+hook: Read Surah An-Nas quietly, and listen to the letter s. The surah itself whispers.
+level: istinbat
+note: What is said here about the ring of the letters and how it fits the meaning is a reflection drawn from taste, mentioned by scholars of eloquence; it is not a tafsir handed down from the early generations.
+v: 114:4-6 | مِنْ شَرِّ [الْوَسْوَاسِ الْخَنَّاسِ] الَّذِي [يُوَسْوِسُ] فِي صُدُورِ [النَّاسِ] مِنَ الْجِنَّةِ وَ[النَّاسِ]
+src: Mustafa Sadiq al-Rafi'i in I'jaz al-Qur'an wa al-Balaghah al-Nabawiyyah (on how the sounds of letters fit their meanings), and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+quiz: Which letter repeats in Surah An-Nas and sounds like whispering? | *Sin (س), the "s" | Qaf (ق), a deep "q" | Mim (م), the "m"
+---
+The letter *sin* (س), the Arabic "s," is one the scholars of tajwid, the art of reciting the Qur'an, call *mahmus*, "whispered": it comes out without the vocal cords vibrating, with a light hiss. Try saying "ssss." That is exactly the sound of someone whispering in your ear.
+
+Now count the s's in Surah An-Nas (Mankind). Six short ayahs, and every ayah ends in an s: *an-nas, an-nas, an-nas, al-khannas, an-nas, an-nas*. (*An-nas* means "the people," "mankind.") And in the middle of it: *al-waswas* (الوسواس), "the whisperer," and *yuwaswisu*, "whispers."
+
+And the subject of the surah is whispering: the hidden voice that slips into your chest, and you don't know where it came from.
+
+So when you read it, especially in a quiet voice, you hear the whisper over and over. The sound of the surah has become a picture of its subject.
+
+And the word *waswas* itself is built this way: one syllable repeated twice, *was, was*. Because whispering doesn't come once and leave; it comes back again and again and keeps on at you.
+
+And so is *al-khannas* (الخنّاس), "the retreating": the one who *yakhnisu*, pulls back and hides when you remember Allah, and then comes back. And the doubled *n* in it carries a muffled nasal hum, as if the word were hiding in the nose.
+
+@@ iththaqaltum
+title: Iththaqaltum (اثّاقلتم): “you adhere heavily to the earth”
+hook: A word you feel the weight of as you say it. As if your tongue itself doesn't want to get up.
+level: istinbat
+v: 9:38 | مَا لَكُمْ إِذَا قِيلَ لَكُمُ انْفِرُوا فِي سَبِيلِ اللَّهِ [اثَّاقَلْتُمْ] إِلَى الْأَرْضِ
+src: Al-Zamakhshari in al-Kashshaf on the ayah (on the origin of the word and its meaning), Ibn 'Ashur in al-Tahrir wa al-Tanwir, and Sayyid Qutb in al-Taswir al-Fanni fi al-Qur'an (on its sound).
+quiz: The original form of the word iththaqaltum (اثّاقلتم) is: | *Tathaqaltum (تثاقلتم) | Athqaltum (أثقلتم) | Thaqultum (ثقلتم)
+---
+The ayah came down about the expedition of Tabuk. Fierce heat, a long journey, the fruit had ripened and the shade was pleasant. And some people dragged their feet about going out.
+
+The Qur'an described this sluggishness with one word: {{9:38|you adhere heavily}}, in Arabic *iththaqaltum* (اثّاقلتم).
+
+The original form of the word is *tathaqaltum* (تثاقلتم), "you grew heavy." That one is easy and light to say. But the ayah came with another form: the *t* merged into the *th*, so it became a doubled *th*, and an extra sound was added at the start.
+
+Try saying it: *ith-tha-qal-tum*. Your tongue stops at the doubled *th* and presses. After it, a long vowel. After that, a heavy *q* from the back of the throat. The whole word moves slowly.
+
+It's as if you're watching someone sitting down who is told "get up," and he makes one heavy movement and sinks back into his place. The word acts out the scene with its sound.
+
+And the picture was completed with {{9:38|to the earth}}. He didn't say "you grew heavy" and stop. He pulled them downwards. As if the earth were a magnet, and this world and its comforts were what was pulling them.
+
+If He had said *tathaqaltum*, the meaning would be there. But the feeling of heaviness would have been lost.
+
+@@ zuhziha
+title: Zuhziha (زُحزح): “drawn away from the Fire”
+hook: He didn't say “kept far from the Fire.” He said zuhziha (زُحزح). A word with dragging in it, little by little, and with effort.
+level: istinbat
+v: 3:185 | فَمَنْ [زُحْزِحَ] عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ
+src: Al-Raghib in al-Mufradat (*zahzahah*: moving something from where it rests), al-Zamakhshari in al-Kashshaf, and Sayyid Qutb in al-Taswir al-Fanni fi al-Qur'an.
+---
+*Zahzaha* (زحزح) is a verb made of one syllable repeated: *zah, zah*. And *zahh* is dragging and pushing quickly.
+
+When the syllable repeats, it gives you a repeated movement. Like when you shift a heavy sofa: you push it a bit, stop, push it a bit more. It doesn't move all at once.
+
+Why this verb in particular with the Fire?
+
+The scholars said: it's as if the Fire has a pull, drawing people towards it through their desires and their sins. And whoever is saved from it doesn't get out easily or in one go. He needs someone to drag him away from it, little by little, with effort.
+
+And the verb is in the passive: {{3:185|he who is drawn away from the Fire}}, *zuhziha*, "he was drawn away." It didn't say "he drew himself away." He can't get himself out on his own. Someone drew him away. Salvation comes by Allah's mercy, not by your own strength.
+
+And compare it with what comes next: {{3:185|and admitted to Paradise}}, *wa-udkhila al-jannah*. An easy, smooth verb, with no struggle and no repetition in it.
+
+And after it the verdict: {{3:185|has attained [his desire]}}, in Arabic just two short words, *faqad faz*, "he has won." After all that effort, the result is said simply.
+
+In other words, just being drawn away from the Fire is, on its own, a win.
+
+@@ kubkibu
+title: Kubkibu (فكُبكبوا): “so they will be overturned”
+hook: Kabbahu means he tipped it over on its face once. Kabkabahu means he tipped it over, and over, and over again.
+level: istinbat
+v: 26:94 | [فَكُبْكِبُوا] فِيهَا هُمْ وَالْغَاوُونَ
+v: 99:1 | إِذَا [زُلْزِلَتِ] الْأَرْضُ [زِلْزَالَهَا]
+src: Al-Zamakhshari in al-Kashshaf on the ayah of Surah Ash-Shu'ara' (kabkabah is the repetition of kabb; the repetition in the word was made a sign of repetition in the meaning), and al-Raghib in al-Mufradat.
+quiz: The repeated syllable in kubkibu (كُبكبوا) shows: | *That the falling repeats, time after time | That the fall was light | That there were only two of them
+---
+*Kabba* (كبّ) a thing means to tip it over on its face. One action, done once.
+
+*Kabkaba* (كبكب) takes the same letters and repeats them: *kab, kab*.
+
+Al-Zamakhshari said a sentence that sums up the idea: the repetition in the word was made a sign of repetition in the meaning. In other words, when the letters of the word repeat, you know the action itself repeats.
+
+So the picture: they are thrown into the Fire and they tumble, face over back, time after time, until they reach its bottom. It isn't a single fall.
+
+And this is a pattern found in Arabic, and the Qur'an uses it a lot:
+
+- *Zulzilat* (زُلزلت), "shaken": *zal, zal*. The earth shakes and shakes.
+- *Sarsar* (صرصر), the wind of 'Aad: *sar, sar*. A wind whose sound repeats.
+- *Waswasa* (وسوس), "whispered": a whisper that comes back and back.
+- *Damdama* (دمدم): *dam, dam*. A punishment that closes in, time after time.
+- *Hashasa al-haqq* (حصحص الحق), {{12:51|Now the truth has become evident}}: it showed, and showed ever more plainly.
+
+These are all words whose sound acts out their meaning. When you read {{99:1|When the earth is shaken with its [final] earthquake}}, *idha zulzilati al-ardu zilzalaha*, the *z* and the *l* repeat four times in three words, and you feel the shaking on your tongue.
+
+@@ yastarikhun
+title: Yastarikhun (يصطرخون): “and they will cry out therein”
+hook: Yasrukhun, “they scream,” exists and is easier. The ayah chose yastarikhun. A heavy t sound (ط) was added, and the screaming got louder.
+level: istinbat
+v: 35:37 | وَهُمْ [يَصْطَرِخُونَ] فِيهَا رَبَّنَا أَخْرِجْنَا نَعْمَلْ صَالِحًا غَيْرَ الَّذِي كُنَّا نَعْمَلُ
+src: Al-Zamakhshari in al-Kashshaf on the ayah (yastarikhun: they scream at one another, on the pattern yafta'ilun from screaming), and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+---
+The ordinary verb is *yasrukhun* (يصرخون), "they scream." The ayah said {{35:37|And they will cry out therein}}, *yastarikhun* (يصطرخون). It is on the pattern *yafta'ilun*: its original form is *yastarikhun* with a soft *t* (يصترخون), and the *t* turned into a heavy *t* (ط) to match the heavy *s* (ص) before it.
+
+What's the difference?
+
+First, the meaning. The pattern *ifta'ala* carries intensity and effort. *Istarakha* isn't just "screamed." It means he screamed with everything in him, cried for help, and strained himself screaming.
+
+Second, the sound. The *sad* (ص) and the *ta* (ط) are two "heavy" letters, strong ones that fill the mouth. And the *kha* (خ) comes out of the throat roughly, like the *ch* in Scottish "loch." When they come together, *s-ta-ri-kh*, you hear a thick, hoarse sound, like the voice of someone who has screamed until their voice gave out.
+
+*Yasrukhun* is lighter and softer. It doesn't get this feeling across to you.
+
+And look at what they say: {{35:37|Our Lord, remove us; we will do righteousness}}. No lead-in, not even the usual "O" before "our Lord." They go straight into the request. The speech of someone in a hurry, choking.
+
+And the answer came to them calm and final: {{35:37|But did We not grant you life enough for whoever would remember therein to remember}}. In other words: didn't We give you a lifetime that was enough?
+
+@@ sarsar
+title: Rih sarsar (ريح صرصر): “a screaming wind”
+hook: The name of the wind that destroyed the people of 'Aad carries its own sound. Say sarsar and listen.
+level: istinbat
+v: 69:6 | وَأَمَّا عَادٌ فَأُهْلِكُوا بِرِيحٍ [صَرْصَرٍ] عَاتِيَةٍ
+v: 41:16 | فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا [صَرْصَرًا] فِي أَيَّامٍ نَحِسَاتٍ
+src: Ibn Kathir in his tafsir on the ayah of Surah Al-Haqqah (sarsar: cold and violent, and it is also said: very loud), and al-Raghib in al-Mufradat (under the root s-r-r).
+quiz: Sarsar, describing the wind, means on the two well-known views: | *Bitterly cold, or very loud | Hot and humid | Light and calm
+---
+The scholars of tafsir gave *sarsar* (صرصر) two meanings, and both are true together:
+
+From *sirr* (الصِّرّ), which is severe cold that burns with its sharpness.
+
+And from *sarrah* (الصَّرّة), which is a shout, a loud noise. A wind with a shriek to it. Saheeh International renders it {{69:6|a screaming, violent wind}}.
+
+And the word itself tells its own sound. The *s* in it hisses. And the *r* is a letter that rolls on the tip of the tongue, vibrating. And when the syllable repeats, *sar, sar*, out comes the sound of a wind that whistles and howls and doesn't stop.
+
+And this wind really didn't stop: {{69:7|Which Allah imposed upon them for seven nights and eight days in succession}}. Continuous, without a break.
+
+And the second description: {{69:6|violent}}, *'atiyah* (عاتية). It comes from *'utuww*, going beyond the limit. In other words, a wind that broke out of all the usual bounds.
+
+And here is an irony. The people of 'Aad were the ones who said: {{41:15|Who is greater than us in strength?}} They boasted about their bodies and their strength. So the punishment came to them from the lightest thing there is: air. Something you can't see and can't hold.
+
+And the result: {{69:7|as if they were hollow trunks of palm trees}}. Like empty palm trunks, fallen over.
+
+@@ maryam-fawasil
+title: The tune of Surah Maryam
+hook: The surah moves along on one gentle tune. And suddenly, at two ayahs, the tune changes. What happened there?
+level: istinbat
+note: Noticing the change in verse endings and linking it to the meaning comes from modern writers on the beauty of the Qur'an; it is a reflection drawn from taste.
+v: 19:2-3 | ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ [زَكَرِيَّا] إِذْ نَادَى رَبَّهُ نِدَاءً [خَفِيًّا]
+v: 19:34 | ذَلِكَ عِيسَى ابْنُ مَرْيَمَ قَوْلَ الْحَقِّ الَّذِي فِيهِ [يَمْتَرُونَ]
+src: Sayyid Qutb in al-Taswir al-Fanni fi al-Qur'an, and Ibn 'Ashur in al-Tahrir wa al-Tanwir (on the features of this surah's verse endings).
+---
+Surah Maryam (Mary) begins with stories of mercy: Zechariah (Zakariyya) praying for a son, Mary and the birth of Jesus (Isa), Abraham (Ibrahim) with his father. Stories full of tenderness, prayer and tears.
+
+And all its ayahs end on one tune: a doubled *y* followed by a long *a*: *Zakariyya, khafiyya, shaqiyya, waliyya, radiyya, samiyya*. A soft, long tune, like the voice of someone telling a story calmly.
+
+The surah goes on like this until it reaches the end of the story of Jesus (peace be upon him). And here comes the decisive judgment about him:
+
+{{19:34|That is Jesus, the son of Mary, the word of truth about which they are in dispute}}. And after it: {{19:35|It is not [befitting] for Allah to take a son; exalted is He! When He decrees an affair, He only says to it, "Be," and it is}}.
+
+The tune has changed. Now the ayahs end in *n* and *m*: *yamtarun* ("they are in dispute"), *fa-yakun* ("and it is"), *mustaqim*, *'azim*. A stronger, firmer beat.
+
+Why? Because the speech has moved from storytelling to judgment. From the calm story to stating the belief and answering those who differed. And a judgment needs a different tone from a story.
+
+And once this passage ends, the surah goes back to its first tune with the story of Abraham: *siddiqan nabiyya*, "a man of truth and a prophet."
+
+@@ asma-alqiyama
+title: Names you can hear
+hook: Al-Sakhkhah, al-Tammah, al-Haqqah, al-Qari'ah. Names of the Day of Resurrection, and each name sounds like what it means.
+level: istinbat
+v: 80:33 | فَإِذَا جَاءَتِ [الصَّاخَّةُ]
+v: 79:34 | فَإِذَا جَاءَتِ [الطَّامَّةُ] الْكُبْرَى
+v: 101:1-2 | [الْقَارِعَةُ] مَا الْقَارِعَةُ
+src: Al-Raghib in al-Mufradat (on the meanings of these names), Ibn Kathir at the openings of these surahs, and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+quiz: Al-Sakhkhah (الصاخّة), “the Deafening Blast,” is called that because: | *It strikes the ears, deafening them with how loud it is | It comes in the morning | It hits the rocks
+---
+The Resurrection has many names in the Qur'an. And with some of them, you feel the meaning from the sound before you even know what it means.
+
+*Al-Sakhkhah* (الصاخّة), {{80:33|the Deafening Blast}}: from *sakhkha*, to strike the ear with a sound that deafens it. The word has a heavy *s* (ص), then a long *a*, then a doubled *kh* that comes out of the throat. The long vowel stretches the sound, and the doubled *kh* cuts it off roughly. Like the sound of an explosion.
+
+*Al-Tammah* (الطامّة), {{79:34|the greatest Overwhelming Calamity}}: from *tamma al-ma'*, said when water covers everything and rises over it. In other words, the disaster that covers over every other disaster. The heavy *t* (ط) is a strong letter said with the tongue pressed flat, and the doubled *m* shuts the lips and clamps down. As if the word were closing over you.
+
+*Al-Haqqah* (الحاقّة), {{69:1|The Inevitable Reality}}: from *haqq*, truth. The one that comes true and stands firm, with no doubt in it. And the doubled *q* is a hard letter that comes out with a strike.
+
+*Al-Qari'ah* (القارعة), {{101:1|The Striking Calamity}}: from *qar'*, striking something hard against something hard. The one that strikes hearts with terror. And the *q*, the *r* and the *'ayn* are all letters with a ring to them.
+
+And notice that the first three share the same shape: a long vowel, then a doubled letter. The reciters call this *al-madd al-lazim*, "the necessary prolongation," and it is stretched for six counts. So you are made to draw the sound out long and then press down. The name itself takes its time and shakes you.
+
+@@ adiyat
+title: The gallop of the racers
+hook: Three short ayahs, and you can hear the horses galloping in them.
+level: istinbat
+v: 100:1-3 | وَ[الْعَادِيَاتِ] ضَبْحًا فَـ[الْمُورِيَاتِ] قَدْحًا فَـ[الْمُغِيرَاتِ] صُبْحًا
+src: Ibn Kathir in his tafsir at the start of the surah (on the meanings of the words), and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+---
+First, the meanings:
+
+*Al-'adiyat* (العاديات), {{100:1|By the racers}}: horses that *ta'du*, run fast (according to most of the scholars of tafsir; 'Ali (may Allah be pleased with him) said: camels). *Dabhan* (ضبحًا), "panting": the sound of their breath as they run.
+
+*Al-muriyati qadhan* (الموريات قدحًا): the ones that strike sparks from their hooves when they hit stone.
+
+*Al-mughirati subhan* (المغيرات صبحًا): the ones that charge at the enemy at dawn.
+
+Now listen to the rhythm. Each ayah is just two words. The first is long and on the same pattern: *al-'adiyat, al-muriyat, al-mughirat*. The second is short and ends with the same sound: *dabhan, qadhan, subhan*.
+
+Long short, long short, long short. A fast, regular beat, like hooves hitting the ground.
+
+And the ayahs tell you the scene in order, through three senses: first you hear the sound of their breath. Then you see the sparks in the dark. Then dawn breaks and the attack begins.
+
+And after that: {{100:4|Stirring up thereby [clouds of] dust}}, that is, they raise up the dust. {{100:5|Arriving thereby in the center collectively}}, that is, they plunge into the middle of the enemy. The scene has reached its peak.
+
+And suddenly the rhythm and the subject change: {{100:6|Indeed mankind, to his Lord, is ungrateful}}. The horse gives its life for its owner who feeds it. And man is ungrateful to his Lord who created him.
+
+@@ damdama
+title: Damdama (دمدم): “so their Lord brought down upon them destruction”
+hook: “Destroyed them” would have been enough. But the ayah said damdama. A heavy word that closes in.
+level: istinbat
+v: 91:14 | فَكَذَّبُوهُ فَعَقَرُوهَا [فَدَمْدَمَ] عَلَيْهِمْ رَبُّهُمْ بِذَنْبِهِمْ فَسَوَّاهَا
+src: Al-Zamakhshari in al-Kashshaf on the ayah (damdama: He closed the punishment over them), Ibn Kathir, and al-Raghib in al-Mufradat.
+quiz: Damdama 'alayhim (دمدم عليهم) means: | *He closed the punishment over them and it covered them all | He warned them | He forgave them
+---
+The people of Thamud killed the she-camel that had been a sign for them. And the ayah tells the ending with four verbs one after the other, each starting with *fa* (ف), "so": *fa-kadhdhabuh, fa-'aqaruha, fa-damdama, fa-sawwaha*. The *fa* means each thing happened straight after the one before it. Denial, crime, punishment, over.
+
+And the third verb: {{91:14|So their Lord brought down upon them destruction}}, in Arabic *fa-damdama* (فدمدم).
+
+The scholars said about its meaning: He closed the punishment over them. You say *damdamtu 'ala al-shay'* when you close over something and cover it. And they said: *damdamah* is destruction that roots out, leaving no one behind.
+
+And the sound of the word helps its meaning. The *d* is a hard letter, said with a strike. And on the *m* the lips press shut. So the word goes: strike and close, strike and close. *Dam, dam*.
+
+And the repeated syllable gives you the feeling that the punishment came down on them layer upon layer.
+
+And after that: {{91:14|and made it equal [upon all of them]}}, *fa-sawwaha*. That is, He levelled the ground over them, or made them all equal in the punishment so that no one escaped, young or old.
+
+And the last ayah of the surah: {{91:15|And He does not fear the consequence thereof}}. When kings punish, they reckon with the backlash. And Allah fears the consequence of nothing.
+
+@@ layubattianna
+title: La-yubatti'anna (ليبطّئنّ): “he who lingers behind”
+hook: A word about someone who drags his feet and holds others back. And the word itself is slow: you can't say it fast.
+level: istinbat
+v: 4:72 | وَإِنَّ مِنْكُمْ لَمَنْ [لَيُبَطِّئَنَّ]
+src: Al-Zamakhshari in al-Kashshaf on the ayah (on the meaning of holding back), and Sayyid Qutb in al-Taswir al-Fanni fi al-Qur'an (on the sound of the word).
+---
+The ayah is about people in the Muslims' ranks who, when it's time to go out for jihad, hang back, and hold others back as well.
+
+The description came in one word: {{4:72|he who lingers behind}}, in Arabic *la-yubatti'anna* (ليبطّئنّ).
+
+Try saying it fast. You can't.
+
+It has an *l*, then a *yu*, then a *b*, then a doubled heavy *t* (ط) that you have to stop on, then a glottal stop with an *a* that cuts off your breath, then a doubled *n* with a nasal hum that takes its time: *la-yu-bat-ti-'an-na*. Your tongue stumbles from letter to letter.
+
+The word goes slowly in your mouth, just as the man it describes goes slowly on his feet.
+
+And it has four kinds of emphasis: the *la-* at its start, the doubled *-nna* at its end, and before it *inna* ("indeed") and *la-man* ("there is he who"). In other words, dragging his feet isn't chance with him; it's a fixed trait.
+
+And the verb *batta'a*, with its doubled letter, can carry two meanings: he lags behind himself, and he slows others down. And he does both.
+
+And the ayah went on to expose his inner self: if a disaster hit the Muslims, he'd say, "Praise be to Allah that I wasn't with them." And if victory and spoils came to them, he'd say, "If only I had been with them." In both cases, all he cares about is himself.
+
+@@ hamsa
+title: “So you will not hear except a whisper”
+hook: An ayah that describes the silence of the Day of Resurrection. And when you read it, your own voice drops.
+level: istinbat
+v: 20:108 | وَخَشَعَتِ الْأَصْوَاتُ لِلرَّحْمَنِ فَلَا تَسْمَعُ إِلَّا [هَمْسًا]
+src: Ibn Kathir in his tafsir on the ayah (he reports from Ibn 'Abbas: the hams is the tread of feet, and from others: a faint voice), and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+quiz: Hams (همس), “a whisper,” in the ayah was explained as: | *The soft sound of footsteps, or very faint speech | Screaming | The sound of the wind
+---
+On the Day of Resurrection, all of creation is standing. Millions beyond counting. You'd expect a din without limit.
+
+But the ayah says: {{20:108|and [all] voices will be stilled before the Most Merciful}}. The voices themselves are humbled, *khasha'at*. It didn't say "the people fell silent." It gave the humbling to the voice itself, as if the voice were a creature that bowed low and sank down.
+
+{{20:108|so you will not hear except a whisper [of footsteps]}}. And the *hams*, the "whisper," was explained as the sound of feet walking to the place of gathering, or as very faint speech.
+
+Now pay attention to the letters of the ayah: *kh, sh, t, s* (ص), *s* (س), *h* (ح), *h* (ه) and *m*. Most of them are "whispered" or "soft" letters, which come out on the breath without the voice ringing. And the last word, *hamsa* (همسًا), is *h*, *m* and *s*: three of the lightest and quietest letters there are.
+
+Try reading the ayah in a loud, strong voice. It doesn't fit. The letters themselves pull your voice down.
+
+And why the name {{20:108|the Most Merciful}}, *al-Rahman* (الرحمن), in particular, in a moment of awe and fear? The scholars said: this silence isn't only the silence of terror before a Compeller (*jabbar*). It is silence before the Most Merciful, whose mercy everyone is hoping for and waiting for. And hope silences you just as fear does.

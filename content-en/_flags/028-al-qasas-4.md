@@ -1,0 +1,8 @@
+- [attribute] 28:88 "Everything will be destroyed except His Face": Saheeh token kept; al-Sa'di's "besides whose Face everything will be destroyed" literal; the sources line on keeping the Face on its apparent meaning (method of Ahl al-Sunnah) translated in full.
+- [hadith] Ibn 'Abbas "to Makkah" (al-Bukhari, via Ibn Kathir) and al-Dahhak's al-Juhfah report: the Arabic's own "(the chain of this report is weak)" and editorial note kept.
+- [aqidah] "That Allah gave to you doesn't mean He is pleased with you" and al-Sa'di "His giving is not evidence that the one given is in a good state": translated as is.
+- [arabic] 28:7 / 28:85 *radd*: Saheeh "return him" vs "take you back"; one sentence added saying the Arabic uses the same word.
+- [arabic] "Do not exult" (*la tafrah*): prose explains it as joy that makes you forget; 30:36 "they rejoice therein" used for the Ar-Rum link.
+- [term] *'usbah* (Saheeh "a band"), "the people of the Book given their reward twice" left as short quote of 28:54.
+- [other] Arabic "الحمد لله إننا ما صرنا مثله" rendered "praise be to Allah that we didn't end up like him".
+- [other] unmarked ayah quotes made into tokens: 30:36, 30:7, 29:40, 28:4, 28:7, 28:13, 27:40, plus repeats of 28:76-85.

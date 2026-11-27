@@ -1,0 +1,15 @@
+- [arabic] 26.body: *iqra'* in 96:1 "literally means 'read'; Saheeh renders it 'recite'"; Ibn 'Ashur's point on the *ba'* of seeking help and Abu al-Su'ud's on *rabb* (nurturing, *tarbiyah*) kept with transliteration.
+- [arabic] 27.body: *maridtu* / *yashfin* (26:80), attributing illness to oneself and cure to Allah, explained in prose.
+- [arabic] 28.body: *kazim* (12:84) "heart full of intense grief; Saheeh renders it 'a suppressor'". *Salawat* (2:157) explained as praise per al-Sa'di; token keeps "blessings".
+- [arabic] 29.body/29.src.3: *rawh* (12:87) with al-Raghib's root "breathing"; token keeps Saheeh "relief".
+- [arabic] 33.body: *yahabu* linked to *hibah* (gift); token keeps Saheeh "gives".
+- [arabic] 36.body: *marra* (10:12) "moved on to another state", Saheeh "continues".
+- [arabic] 37.body/37.src.1: *shakur* as abundantly grateful, Saheeh "grateful"; Ibn 'Ashur's grammar note (*shukran* as object of purpose) kept.
+- [arabic] 39.src.0: Ibn 'Ashur on the intensive pattern *fa'il* (*farih*) kept with transliteration.
+- [aqidah] 27.src.0: illness "by Allah's decree, destiny and creation", attributed to oneself out of good manners; rendered literally.
+- [aqidah] 33.body/33.src.1-3: Allah's power to create without means, and His creating not being "careless"; rendered faithfully. The editorial caveat (prophets' stories are no promise; Allah makes whom He wills barren) kept.
+- [aqidah] 31.body/31.src.3: conditions for answered supplication (lawful food etc.) and that the answer may be something better or a compensation in the Hereafter, rendered as is.
+- [ruling] 27.body/27.src.3: the sick pray what is easy for them and are not commanded to pray standing when it is hard.
+- [other] 31.body: 10:89 is framed in the Arabic as news particular to two prophets; that caveat kept.
+- [hadith] 39.body/39.src.3: saying of Ibn 'Abbas (via 'Ikrimah, reported by al-Razi) translated as a report, no grading given in the Arabic.
+- [source] 30.src.0 and 34.src.2: the Arabic quotes are fragments ending in "so He said" / "following His saying"; rendered with "...".

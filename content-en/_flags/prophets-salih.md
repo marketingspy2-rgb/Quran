@@ -1,0 +1,10 @@
+- [arabic] "Houses carved into the mountain", 15:80 : the Arabic *ashab al-Hijr* ("companions of al-Hijr") is rendered by Saheeh as "the companions of Thamud"; kept the token and explained the Arabic wording in prose.
+- [arabic] "Houses carved into the mountain", 11:61 : *ista'marakum* ("made you build it up") is "settled you in it" in Saheeh; token kept, the Arabic sense explained.
+- [arabic] "The she-camel of Allah", 54:27 : the point that *istabir* is stronger than *isbir* does not show in Saheeh ("be patient"); explained with both words transliterated.
+- [arabic] "The she-camel of Allah", 91:13 : the Arabic has no verb (*naqat Allahi wa suqyaha*); Saheeh supplies "[Do not harm]" and "[prevent her from]"; brackets dropped inside the token as required and the point explained in prose.
+- [arabic] "Three days", 11:64 *qarib* ("near") is "impending" in Saheeh, and 54:31 *sayhah* ("shriek") is "blast"; both noted in prose.
+- [arabic] "The empty doorways", 14:9 vs 11:62 : the *tad'unana* / *tad'una* (two nuns / one nun) point is invisible in Saheeh ("you invite us" twice); explained with the Arabic shown once.
+- [source] "The she-camel of Allah" : the she-camel coming out of the rock, attributed to the scholars of tafsir with al-Sa'di's Isra'iliyyat remark, translated as in the Arabic (same point as the Arabic's own sensitive[] list).
+- [hadith] "Nine in the city" : "A man rose up for her, mighty, fierce, well protected among his clan, like Abu Zam'ah" (agreed upon, al-Bukhari's wording) translated faithfully; the name Qudar ibn Salif kept attributed to the scholars of tafsir.
+- [hadith] "The empty doorways" : "Do not enter the dwellings of those who wronged themselves ... unless you are weeping" (al-Bukhari) and the she-camel's well (Muslim's wording) translated faithfully; the hadith wording echoes 14:45 but is the Prophet's words, so no verse token.
+- [aqidah] "Nine in the city", 27:50 : Allah's planning (*makr*) rendered with Saheeh's "We planned a plan" and Ibn 'Ashur's explanation (striking them first with destruction) kept literally.

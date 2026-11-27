@@ -1,0 +1,19 @@
+- [hadith] fatiha-nisfayn: the hadith qudsi from Sahih Muslim ("I have divided the prayer...") translated by meaning; glossed "hadith qudsi" once.
+- [attribute] fatiha-nisfayn paragraphs 2-8: Allah's replies ("My servant has praised Me", etc.) translated literally.
+- [hadith] rahman-refrain paragraph 5: the jinn hadith (al-Tirmidhi, graded hasan by al-Albani per the src line) translated by meaning.
+- [arabic] rahman-refrain paragraph 1: the Arabic dual "you two" (*rabbikuma*, *tukadhdhiban*) has no English form; explained in a short bracket.
+- [other] rahman-refrain hook: "repeated 31 times" kept as in the Arabic.
+- [other] mursalat-wayl paragraph 2 and src: al-Qurtubi's explanation translated faithfully.
+- [aqidah] shuara-refrain paragraph 5: "this is a way of Allah (sunnah) that does not change"; rendered without the term sunnah to avoid confusion with the Prophet's Sunnah.
+- [other] fatiha-baqara paragraph 9: the note that 'ilm al-munasabat is "a personal effort to understand, strong in some places and weak in others" kept.
+- [other] fil-quraysh note: views on what the *li-* attaches to, al-Tabari preferring "wonder"; translated as is.
+- [arabic] hashr-tasbih: past *sabbaha* vs present *yusabbihu*; Saheeh's "exalts" vs "is exalting" carries it only partly; explained.
+- [attribute] hashr-tasbih paragraph 6: the list of Allah's names from 59:23 given in Saheeh's renderings (the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior, the Creator, the Inventor, the Fashioner).
+- [aqidah] huruf-muqattaa note and paragraph 2: "Allah knows best what He meant"; kept. *mutashabih* glossed "unclear matters".
+- [other] huruf-muqattaa paragraph 4: al-Zamakhshari's phonetic claim (half of each letter type) translated as stated, not checked.
+- [other] arqam-tanbih: the section's stance against "numerical miracles" translated faithfully, including the note on disagreement.
+- [other] yusuf-ruya note: the full ring-structure reading marked as a modern observation; kept.
+- [hadith] kahf-fitan paragraph 1: the Abu al-Darda' hadith (Muslim) on memorising ten ayahs and the Dajjal; "memorises" for حفظ as in the Arabic.
+- [term] kahf-fitan: *fitnah* rendered "trial"; Dajjal glossed "the false messiah".
+- [other] kahf-fitan note: the four-trials division is a modern reflection, not handed-down tafsir; kept.
+- [aqidah] falaq-nas paragraphs 4-5: harm from outside earns reward with patience, while losing to whispering makes you the sinner; translated as is. "the women who practise magic" for السواحر (Arabic of 113:4 is النفاثات, the entry paraphrases).

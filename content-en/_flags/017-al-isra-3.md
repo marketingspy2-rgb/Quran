@@ -1,0 +1,7 @@
+- [arabic] 17:53 "that which is best" (*allati hiya ahsan*) linked to 17:9 (Saheeh "most suitable", *aqwam*) and 17:34 "the way that is best": Saheeh hides the shared Arabic phrase in 17:9, so one sentence was added: "Each time the same Arabic phrase, *allati hiya*, 'that which is', followed by a word meaning 'the most'."
+- [arabic] 17:60 *al-ru'ya*: Saheeh "the sight"; explained with "which Saheeh International renders as 'the sight'".
+- [aqidah] "The vision and the tree": Ibn 'Abbas "It was a vision of the eye ... on the night he was taken on the Night Journey", and "he saw it with his own eyes, it wasn't a dream": translated as is.
+- [aqidah] 17:57: the worshipped ones (angels, prophets, righteous) themselves seeking nearness; al-Sa'di's "fear, hope and love ... the root and the substance of all good": translated as is.
+- [ruling] "With your voice...": al-Sa'di's examples of Satan's partnership (withholding zakah, expiations and obligatory dues; not disciplining children; not mentioning Allah's name over food and drink): translated as is; "Bismillah" glossed.
+- [other] 17:59: added "the people of the prophet Salih" after Thamud as a short gloss.
+- [other] Unmarked ayahs made tokens: 17:44 (recap), 18:19 "We have remained a day or part of a day", 17:9, 17:34, 17:53 pieces, 17:62 pieces, 17:64 "become a partner in their wealth and their children", 17:1 "took His Servant by night", 17:2, 17:65 pieces.

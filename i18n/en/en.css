@@ -1,0 +1,18 @@
+/* English edition only (appended after the shared styles). */
+:root{--body-font-feature:normal}
+html[dir=ltr] body{letter-spacing:0}
+/* arrows drawn for right-to-left point the other way here */
+html[dir=ltr] .chev, html[dir=ltr] #backBtn svg, html[dir=ltr] .x-next svg{transform:scaleX(-1)}
+/* no word glossary inside English ayahs */
+.set-row:has(#glossSw){display:none}
+/* an ayah in the text: its colour, and a tap opens the Arabic with the whole meaning */
+#rBody .v[data-r]{cursor:pointer}
+#rBody .v[data-r]::before{content:"\201C"}
+#rBody .v[data-r]::after{content:"\201D"}
+.g-word.ayah-ar{font-size:24px;line-height:2;font-weight:500;text-align:right}
+/* home header: English labels are longer, so the buttons sit at the top right and the title gets the full width */
+html[dir=ltr] #home .top{position:relative;padding-top:46px}
+html[dir=ltr] #home .top-acts{position:absolute;top:0;right:0}
+html[dir=ltr] .streak{white-space:nowrap}
+/* ayah sheet: the close button sits at the right in left-to-right */
+html[dir=ltr] .g-x{left:auto;right:14px}

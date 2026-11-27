@@ -1,0 +1,3 @@
+- [aqidah] 44.body: the zabaniyah rendered "the keepers of Hell" (Saheeh token "the angels of Hell"), with "Allah knows best their true nature" as in the Arabic.
+- [aqidah] 46.body: what Umm Jamil carries in Hell (al-Sa'di's two views, al-Suhayli on the neck): translated as given, ending with "Allah knows best the reality of that".
+- [other] 45.body: al-Sa'di glosses sijjil as "heated stones" while al-Muyassar says clay turned to stone: both kept beside the Saheeh token "stones of hard clay".

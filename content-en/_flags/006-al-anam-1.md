@@ -1,0 +1,8 @@
+- [attribute] 6:3 explanation: "He is the One worshipped in the heavens and on the earth... And He, glorified is He, is above His Throne, above everything": rendered literally as the Arabic has it. Please review.
+- [attribute] 6:12 "He has decreed upon Himself mercy" (Saheeh); "Allah, whom no one can bind to anything, bound Himself to mercy"; al-Sa'di "His mercy prevails over His anger". Translated as is.
+- [attribute] 6:14 "feeds and is not fed"; 6:18 "the subjugator over His servants" (Saheeh tokens).
+- [ruling] Why Al-An'am: the polytheists' self-made prohibitions on livestock, and "who decides what is lawful and unlawful in them? Allah alone". Translated as is.
+- [arabic] 6:1 *al-zulumat* is plural ("darknesses") but Saheeh renders "the darkness"; the token kept and a bracketed note added per the brief's pattern. *ya'dilun* "equate" and *thumma* "then" explained.
+- [term] tawhid "(Allah's oneness)", halal/haram glossed.
+- [other] 6:19 "whomever it reaches" applied by the Arabic to today's reader: kept.
+- [other] Unmarked «» quotes made tokens: 10:107 (Yunus), 7:187 (Al-A'raf), 6:29 inside 6:30 discussion, 6:33 and 6:59 (teaser), and all prose repeats of 6:1-32. The ⟨VERSE⟩ alternatives 36:46, 21:41, 39:13 resolved to 6:4, 6:10, 6:15 from context.

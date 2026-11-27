@@ -1,0 +1,9 @@
+- [arabic] 2:259 *anna* vs 2:260 *kayfa*: Saheeh renders both as "how", which hides the story's contrast; added one sentence naming both words (with Arabic script) and their difference ("how could it possibly?" vs "in what way?").
+- [arabic] 2:259 "fallen into ruin" (Saheeh): the story's image of roofs collapsed with walls on top comes from *khawiyah 'ala 'urushiha*; added "The Arabic pictures it 'fallen down on its roofs'".
+- [other] Editorial notes kept with "needs review": the king named as Nimrod (al-Namrud); the man named 'Uzayr or another; the details of cutting up the birds; the order of the ranks of doing good; the hadith on secret charity.
+- [other] Qatadah and the salaf: the king killing one condemned man and sparing another, translated as is.
+- [hadith] "Every deed of the son of Adam is multiplied: a good deed is ten times its like, up to seven hundred times" (Muslim) and the seven shaded "a man who gave a charity and concealed it..." (two Sahihs): translated as is.
+- [ruling] 2:272: "help everyone from your charity, even those who aren't of your religion... the obligatory zakah has categories set out in Surah At-Tawbah, and the basic rule is that it goes to poor Muslims": translated as is.
+- [attribute] 2:272 "seeking the countenance of Allah" (Saheeh token) and "seeking the face of Allah" in the prose for 2:265 (Arabic "يبون وجه الله"): rendered literally.
+- [other] "One riyal" kept as in the Arabic (local currency).
+- [other] Unmarked quotes made tokens: 2:255, 2:256, 2:257 (recap), 2:279 and 2:285 (preview), the quotes inside al-Sa'di's words (2:258), and all unvoweled repeats of 2:258-274.

@@ -1,0 +1,8 @@
+- [aqidah] 35:32: al-Sa'di's view that all three groups, even "the one who wrongs himself" (sins below disbelief), are among the chosen heirs of the Book: translated faithfully, the Arabic's editorial note on the differing views kept.
+- [attribute] *Shakur* (Saheeh "Appreciative"): the story's theme is "Allah thanks His servant"; the prose says "the One who thanks" and notes Saheeh's rendering; *kafur* (Saheeh "ungrateful one") presented as its opposite.
+- [attribute] 35:41 "Forbearing and Forgiving" and al-Sa'di's "if He commanded the sky, it would pelt them with stones ...": translated literally.
+- [aqidah] "by His bounty to us and His generosity, not by our deeds" (al-Sa'di on 35:35): translated faithfully.
+- [hadith] al-Bukhari, Allah "has left no excuse" for one who reaches sixty: the Arabic gives only the gist, kept as gist; editorial note on the wording kept. Ibn 'Abbas "sixty years" via Ibn Kathir.
+- [arabic] 35:2 / 35:41 *yumsik* ... *min ba'dihi*: Saheeh "withholds / holds" and "thereafter / after Him"; one sentence notes the shared Arabic word and phrase (marked in the Arabic as the writer's reflection).
+- [term] *sunnah* of Allah (Saheeh "the way of Allah") glossed as "the law that never changes", as in the Arabic. "Ummah" glossed.
+- [other] tokens added for quotes without tashkeel: 35:1, 35:2, 35:15, 35:28, 35:30, 34:1, 34:13.

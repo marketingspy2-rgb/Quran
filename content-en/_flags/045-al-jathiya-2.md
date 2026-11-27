@@ -1,0 +1,9 @@
+- [attribute] Hadith qudsi "The son of Adam hurts Me; he curses time, and I am time. In My hand is the command..." (al-Bukhari and Muslim) : translated literally ("hurts Me", "In My hand"); Ibn Kathir's explanation (cursing time amounts to cursing the One who runs it; "al-Dahr" is not one of Allah's names) kept, with the Arabic's editorial note. Hadith qudsi glossed once.
+- [attribute] Hadith "Greatness is My lower garment and grandeur is My cloak..." and Muslim's "Might is His lower garment, and grandeur is His cloak" : rendered literally; *izar* = "lower garment", *rida'* = "cloak". Please check the wording.
+- [aqidah] 45:23 "Allah has sent him astray due to knowledge" : both views kept (Allah's knowledge that guidance does not suit him / the man's own knowledge), with al-Sa'di's "Allah did not wrong him"; the Arabic's editorial note kept.
+- [aqidah] 45:34 "Today We will forget you" : al-Sa'di's "We will leave you in the punishment" and the Arabic's "Not that Allah forgets, glory be to Him" kept.
+- [aqidah] 45:30 "You are My mercy" : the Arabic's clarification that Allah's mercy is His attribute and Paradise one of its effects kept as written.
+- [arabic] 45:28 *kitab* : Saheeh "record"; al-Sa'di's first meaning ("the law of their prophet") needs "book", so I used the pattern "The Arabic word here, *kitab*, literally means 'book'; Saheeh International renders it as 'record.'"
+- [arabic] *kibriya'* / *istakbartum* : Saheeh "grandeur" / "you were arrogant"; added one sentence that they share a root, so "see how grandeur came back" survives in English.
+- [term] *hawa* = desire, *dahriyyun* kept transliterated, *shari'ah* = "law", consistent with episode 1 of Al-Jathiyah (already translated by another worker).
+- [other] Malik's saying "He does not desire anything but that he worships it" : given "as it is reported from him", as in the Arabic.

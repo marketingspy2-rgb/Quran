@@ -1,0 +1,9 @@
+- [attribute] "The tower": al-Sa'di says Pharaoh understood from Moses that Allah is above the heavens; the Arabic's own note "one of the places the people of the Sunnah cite as proof of Allah's being above (العلو), and the wording needs review" translated as is. Saheeh 40:37 "the deity of Moses" kept in the token; prose says "the god of Moses" for إله موسى in Pharaoh's mouth. Reviewer may prefer "deity" there too.
+- [aqidah] "The outcome": 40:46 and al-Muyassar "a foundation for affirming the punishment of the grave"; *barzakh* glossed as "the barrier between death and resurrection".
+- [hadith] "The best jihad is a word of justice in front of an unjust ruler" (via Ibn Kathir, no grading in the Arabic); the story of 'Uqbah ibn Abi Mu'ayt choking the Prophet ﷺ and Abu Bakr quoting 40:28 (al-Bukhari, via Ibn Kathir).
+- [other] "The man in the palace": al-Sa'di's comparison with Abu Talib ("If he had become Muslim, perhaps he wouldn't have been able to") translated as is.
+- [other] surah names: "Surah al-Mu'min" / "Ha Meem al-Mu'min", the chapter name in Sahih al-Bukhari; kept.
+- [arabic] *dharuni* (40:26, Saheeh "Let me"): the Arabic's point "leave me alone, as if someone were holding him" explained with "Literally".
+- [arabic] *asbab* repeated (40:36-37, Saheeh "the ways"), *tabab* (Saheeh "ruin", linked to 111:1 "be ruined"), *mata'*, *yawm al-tanad*, *bala*: transliterated and explained.
+- [arabic] *al-Ghaffar*: Saheeh "the Perpetual Forgiver", used in prose too.
+- [other] uncited quotes without tashkeel made into tokens: 43:54, 40:15, 111:1, 40:11, 40:9, 40:60.

@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "wein-tooqaf",
+  "group": "mafhum",
+  "title": "Where do you stop? A small question that changes the meaning",
+  "hook": "The pause you take to breathe can make the meaning clearer, and it can turn it upside down without you knowing",
+  "verses": [
+   {
+    "ref": "21:21",
+    "quote": "أَمِ اتَّخَذُوا آلِهَةً مِنَ الْأَرْضِ هُمْ يُنْشِرُونَ"
+   }
+  ],
+  "body": "When you recite the Qur'an aloud, you have to stop every so often. Your breath isn't enough for a long ayah, and the speech itself has sentences that end and sentences that begin. The scholars called this *al-waqf wa al-ibtida'*, \"stopping and starting\": *waqf* is cutting your voice off at a word and going silent for a moment, and *ibtida'* is starting again after it from a suitable place.\n\nSo why did it become a science with books written on it? Because where you pause takes part in making the meaning. Imagine someone texts you: \"No, I can't come tomorrow,\" and someone else texts: \"No I can't, come tomorrow.\" Exactly the same words, but the comma changed the whole appointment. And the Qur'an is Arabic speech, and the pause in it works like that comma.\n\nIbn 'Uthaymeen, when he spoke about the principles of tafsir, mentioned among them paying attention to the meanings when stopping, and he warns that some people stop at a place that doesn't fit the meaning, and that the matter comes down to how well the reader understands the speech. And he gives an example from Surah Al-Anbiya': {{21:21|Or have men taken for themselves gods from the earth who resurrect [the dead]}}. Some people read it as if it were one connected sentence, and so they spoil the meaning, because *hum yunshirun*, \"do they resurrect [the dead]?\", is a sentence on its own, separate from what comes before it: a question of denial, as if saying: these gods they've taken from the earth, do they bring the dead to life? And the understood answer: no.\n\nNotice that the words themselves didn't change. The only thing that changed is: did you leave a small breath between the two sentences to separate them, or did you stick them together? And this is exactly what this science cares about.\n\nIn this section you'll find two kinds of examples: a pause that, if you put it in the wrong place, turns the meaning upside down, and two places to pause, each of which is correct and gives you a meaning. Try it yourself: tap on where to pause, and see what happens to the meaning.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "Paying attention to the meanings, for some people stop at a place that does not fit the meaning, and this is a matter that needs a person's understanding",
+    "r": "5:41",
+    "q_ar": "مراعاة المعاني فإن بعض الناس يقف موقفًا لا يتلاءم مع المعنى، وهذه مسألة تحتاج إلى فهم الإنسان"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And with this the meaning is spoiled; because the sentence \"hum yunshirun\" is independent of the one before it, and its meaning is: or do they have gods from the earth? Do they resurrect the dead?",
+    "r": "5:41",
+    "q_ar": "وهذه يفسد به المعنى؛ لأن جملة ﴿هُمْ يُنْشِرُونَ﴾ مستقلة عن التي قبلها ومعناها: أم لهم آلهة من الأرض أهم ينشرون"
+   }
+  ]
+ },
+ {
+  "id": "darajat-alwaqf",
+  "group": "mafhum",
+  "title": "Complete, good and ugly: pauses aren't all one grade",
+  "hook": "There's a pause that closes the meaning, a pause that leaves it hanging a little, and a pause that breaks it. What's the difference between them?",
+  "verses": [
+   {
+    "ref": "2:2-3",
+    "quote": "هُدًى لِلْمُتَّقِينَ الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ"
+   },
+   {
+    "ref": "38:27",
+    "quote": "وَمَا خَلَقْنَا السَّمَاءَ وَالْأَرْضَ وَمَا بَيْنَهُمَا بَاطِلًا"
+   }
+  ],
+  "body": "The scholars weren't satisfied with just saying \"stop here\" and \"not here.\" They ranked pauses in grades, so that the reader knows what happens to the meaning if he goes silent at a particular word. Here are the best-known grades, with examples.\n\nThe complete stop (*al-waqf al-tamm*): you stop, and the speech before it has finished its meaning, and what comes after is new speech that doesn't need it. And the good stop (*al-waqf al-hasan*): the speech before it is understood and useful, but what comes after is still tied to it. Al-Razi makes the difference clear with an example from the start of Al-Baqarah: {{2:2|a guidance for those conscious of Allah}}, and after it {{2:3|Who believe in the unseen}}. If you understand \"who believe\" as a description of \"those conscious of Allah,\" then stopping on *al-muttaqin*, \"those conscious of Allah,\" is good but not complete, because the description is still coming. And if you understand it as the start of a new sentence, the stop becomes complete. The same pause, and its grade changes according to how you understand the structure of the sentence.\n\nAnd some scholars mention a third grade they call \"the sufficient stop\" (*al-waqf al-kafi*), and al-Qurtubi reports this name in his tafsir from al-Sijistani. And what's meant is that the people of this science looked closely at the small differences between one pause and another.\n\nAnd the last of the grades is the one they call the ugly stop (*al-waqf al-qabih*): stopping in a place that breaks the sentence or brings a wrong meaning out of it. Ibn 'Uthaymeen says you may not stop on {{38:27|And We did not create the heaven and the earth and that between them}} and go silent, because if you stopped it would lead to a false meaning, and you must join it and say \"aimlessly\" (*batilan*), because the denial falls on that word: Allah didn't create them in vain or for play. If you go silent before it, the speech becomes as if it denied the creation itself.\n\nThe summary to take with you: before you stop, ask yourself, if I go silent here, what will the person listening to me understand? If he understands something correct, your stop is sound, and if he understands something wrong, keep going.",
+  "src": [
+   {
+    "b": "razi",
+    "q": "So if it is connected, stopping on al-muttaqin is good but not complete, and if it is separate, it is a complete stop",
+    "r": "2:2",
+    "q_ar": "فَإذا كانَ مَوْصُولًا كانَ الوَقْفُ عَلى المُتَّقِينَ حَسَنًا غَيْرَ تامٍّ، وإذا كانَ مُنْقَطِعًا كانَ وقْفًا تامًّا"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And al-Sijistani said: whoever reads \"al-lu'lu'a\" (pearl) in the accusative, then the sufficient stop is \"min dhahab\" (of gold)",
+    "r": "22:23",
+    "q_ar": "وَقَالَ السِّجِسْتَانِيُّ: مَنْ نَصَبَ \"اللُّؤْلُؤَ\" فَالْوَقْفُ الْكَافِي \"مِنْ ذَهَبٍ\""
+   },
+   {
+    "b": "uthaymeen",
+    "q": "It is not allowed to stop on your saying {{38:27|And We did not create the heaven and the earth and that between them}}; because if you stopped, that would lead to the meaning being a false meaning",
+    "r": "38:27",
+    "q_ar": "لا يجوز الوقوف على قولك: ﴿وَمَا خَلَقْنَا السَّمَاءَ وَالْأَرْضَ وَمَا بَيْنَهُمَا﴾؛ لأنك لو وقفتَ لأدَّى ذلك إلى أن يكون المعنى معنىً باطلًا"
+   }
+  ],
+  "flag": "تعريف التام والحسن مأخوذ من مثال الرازي، أما الكافي فذكرت اسمه فقط كما ينقله القرطبي بلا تعريف، ومصطلح «القبيح» من اصطلاح علماء الوقف المشهور ومثاله من كلام ابن عثيمين."
+ },
+ {
+  "id": "wayl-lil-musallin",
+  "group": "mafhum",
+  "title": "\"So woe to those who pray\": the mistake isn't in the pause, the mistake is in cutting it off",
+  "hook": "Do you stop at \"So woe to those who pray\"? Yes, it's a complete ayah. But don't close the mushaf there",
+  "verses": [
+   {
+    "ref": "107:4-5",
+    "quote": "فَوَيْلٌ لِلْمُصَلِّينَ الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ"
+   }
+  ],
+  "cut": {
+   "ref": "107:4-5",
+   "quote": "فَوَيْلٌ لِلْمُصَلِّينَ الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ",
+   "stops": [
+    {
+     "at": "فَوَيْلٌ لِلْمُصَلِّينَ",
+     "ok": true,
+     "m": "This is the end of an ayah, and stopping on it is sound, on condition that you go on with what comes after. If you cut off here and leave, the listener understands that woe is for everyone who prays, and that is the opposite of what's meant."
+    }
+   ]
+  },
+  "body": "Maybe you've heard the famous example: someone recites {{107:4|So woe to those who pray}} and goes silent, so it's as if woe were for everyone who prays. But pay attention to a fine point here: {{107:4|So woe to those who pray}} is a complete ayah on its own, and the end of an ayah is a natural place to stop.\n\nIbn 'Uthaymeen was asked about it in particular, and he said there's no harm in stopping on {{107:4|So woe to those who pray}}, because it is the head of an ayah (the end of a verse), and Allah knows His Book best, and He is the One who made it an ayah separate from what follows it. And he mentions a lovely benefit: when you stop at it, the listener is surprised: how can there be woe for those who pray? So he waits eagerly for the words after it, and when you recite {{107:5|[But] who are heedless of their prayer}}, his heart is at ease and he understands.\n\nSo where is the mistake? The mistake is cutting the speech off and building on it without going on. Al-Shinqiti tells that a man said to someone who didn't pray: why don't you pray? He said: because Allah threatened those who pray with woe in {{107:4|So woe to those who pray}}. So he said to him: read what comes after it. He said: I have no need of what comes after it! And this is fooling oneself, not understanding the ayah.\n\nAnd the ayah is clear to whoever completes it. Ibn 'Ashur says that \"who are heedless of their prayer\" is a description that limits the ruling, so the woe is for the one who prays and is heedless of his prayer, not for the one who prays in general. And *sahun*, \"heedless,\" here means neglectful of it and letting it slip away, not someone who forgets a rak'ah or a prostration.\n\nSo the lesson: stopping at the head of an ayah is one thing, and cutting off in a way that changes the meaning is something else. You stop, take a breath and carry on, all of that is fine. But taking half the ayah and leaving half, that's what turns the meaning upside down.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "So there is no harm in stopping on His words {{107:4|So woe to those who pray}}. Why? Because it is the head of an ayah, and Allah, exalted is He, knows His Book best",
+    "r": "5:41",
+    "q_ar": "فلا بأس أن تقف على قوله: ﴿فَوَيْلٌ لِلْمُصَلِّينَ﴾ لماذا؟ لأنها رأس آية، فالله تعالى أعلم بكتابه"
+   },
+   {
+    "b": "adwa",
+    "q": "So he said: because Allah threatened prayer with woe in His words {{107:4|So woe to those who pray}}. So he said to him: read what comes after it. He said: I have no need of what comes after it",
+    "r": "107:4",
+    "q_ar": "فَقالَ لِأنَّ اللَّهَ تَوَعَّدَ عَلى الصَّلاةِ بِالوَيْلِ في قَوْلِهِ ﴿فَوَيْلٌ لِلْمُصَلِّينَ﴾، فَقالَ لَهُ: اقْرَأْ بَعْدَها، فَقالَ لا حاجَةَ لِي فِيما بَعْدَها"
+   },
+   {
+    "b": "tanwir",
+    "q": "A description of \"those who pray\" that limits the ruling on what it describes, for the woe is for the one who prays and is heedless of his prayer, not for the one who prays in general",
+    "r": "107:5",
+    "q_ar": "صِفَةٌ لِلْمُصَلِّينَ مُقَيِّدَةٌ لِحُكْمِ المَوْصُوفِ، فَإنَّ الوَيْلَ لِلْمُصَلِّي السّاهِي عَنْ صَلاتِهِ لا لِلْمُصَلِّي عَلى الإطْلاقِ"
+   }
+  ],
+  "flag": "الموجز يعد «فويل للمصلين» مثالا للوقف الخاطئ، لكن ابن عثيمين ينص أن الوقف عليها لا بأس به لأنها رأس آية، فجعلت المدخل في «افهم الفكرة» ووقفته صحيحة مع التنبيه على خطر القطع. القصة منقولة عن الشنقيطي بلا تسمية أشخاص."
+ },
+ {
+  "id": "inqataa-annafas",
+  "group": "mafhum",
+  "title": "Ran out of breath in the middle of an ayah? What to do",
+  "hook": "Stopping isn't an obligation you're held to account for in itself, but there's a pause you may not do on purpose",
+  "verses": [
+   {
+    "ref": "43:24",
+    "quote": "قَالَ أَوَلَوْ جِئْتُكُمْ بِأَهْدَىٰ مِمَّا وَجَدْتُمْ عَلَيْهِ آبَاءَكُمْ"
+   }
+  ],
+  "body": "A question that comes to the mind of everyone who starts reciting: do I have to memorize all the places to stop? And if I join one ayah to the next, or stop in a place that isn't ideal, have I made a mistake?\n\nIbn 'Uthaymeen answers calmly. He says that it is better to stop at every ayah, but if you join the ayahs together there's no harm, because no prohibition of that has come. That is, stopping is basically a courtesy of recitation that helps you understand and be understood, not an obligation you sin by leaving in some place.\n\nBut there is something else: the pause you do on purpose knowing it spoils the meaning, like someone who goes silent after {{4:43|do not approach prayer}} and leaves out {{4:43|while you are intoxicated}}. Ibn 'Uthaymeen says plainly about this that it isn't allowed, and you'll see it in detail in the other entries of the section.\n\nAnd what if your breath runs out against your will in a place that isn't suitable? Ibn 'Uthaymeen holds that this is stopping for an excuse, so carry on from where you stopped, and you don't need to repeat the word. And once a student was reciting to him from Surah Az-Zukhruf {{43:24|[Each warner] said, \"Even if I brought you better guidance than that [religion] upon which you found your fathers?\"}}, and he joined it to \"They said\" and stopped, then went back and repeated \"They said.\" So the shaykh said to him: stop on \"your fathers\"; my brother, stop first at the sound stopping place, then read on. And he criticized a habit among some reciters: they stop at the wrong place and then repeat the word, and he said: if you want to repeat so that the speech connects, then repeat the whole sentence.\n\nThe summary: don't get anxious. The pause marks in the mushaf help you, and the end of an ayah is a comfortable place. And the only thing you really need to watch: don't deliberately make a pause that makes the ayah say the opposite of its meaning.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "You read it like this, separated, and if you run it on, there is no harm; because no prohibition of that has come",
+    "r": "41:1",
+    "q_ar": "تقرأها كذا مُفَصَّلَة، وإن أدرجْتَ فلا بأس؛ لأنَّه لم يرد النهي عن ذلك"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "My brother, stop first at the sound stopping place, then read",
+    "r": "43:22",
+    "q_ar": "يا أخي قفْ بالأول على الموقف السليم، ثم اقرأ"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "If your breath runs out, then start from where the breath ran out, without exception; because this stopping is for an excuse; there is no need to repeat the word",
+    "r": "43:22",
+    "q_ar": "إذا انقطع النفس فابدأ بما انقطع النفس عليه مُطلَقًا؛ لأن هذا الوقوف لعذر، ما حاجة تكرر الكلمة"
+   }
+  ],
+  "flag": "رأي ابن عثيمين في الوقف الاضطراري (يبدأ من حيث انقطع النفس دون إعادة) نقلته منسوبا إليه، وكثير من أهل التجويد يعلمون إعادة ما يصح الابتداء به، وهذا غير مذكور في المصادر عندنا فلم أذكره في النص. يحسن أن ينظر فيه مختص بالتجويد. لا تفصيل فقهي."
+ },
+ {
+  "id": "la-taqrabu-assalah",
+  "group": "qalb",
+  "title": "{{4:43|do not approach prayer}}: a pause that turns the command into its opposite",
+  "hook": "Three words that, if you go silent after them, make the ayah forbid prayer itself",
+  "verses": [
+   {
+    "ref": "4:43",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَىٰ حَتَّىٰ تَعْلَمُوا مَا تَقُولُونَ"
+   }
+  ],
+  "cut": {
+   "ref": "4:43",
+   "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَىٰ حَتَّىٰ تَعْلَمُوا مَا تَقُولُونَ",
+   "stops": [
+    {
+     "at": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ",
+     "ok": false,
+     "m": "Now the words have become a prohibition of prayer itself! And the ayah doesn't forbid prayer; it only forbids approaching it while intoxicated. This pause spoils the meaning completely."
+    }
+   ]
+  },
+  "body": "This is one of the clearest examples. Recite {{4:43|O you who have believed, do not approach prayer}} and go silent, and imagine someone hearing you for the first time. What will he understand? That Allah forbids the believers from praying! And that's the opposite of the whole religion.\n\nThe ayah hasn't finished. Its completion: {{4:43|while you are intoxicated until you know what you are saying}}. The *wa* here is the *wa* of circumstance (\"while\"), and the whole clause is a condition: don't approach prayer in this particular state. Al-Sa'di explains it: Allah forbids His believing servants from approaching prayer while they are intoxicated, until they know what they are saying. And Ibn 'Ashur says that *sakran*, \"intoxicated,\" comes from *sakr*, which is shutting, as if his mind has been closed up, so he doesn't know what he is reciting in his prayer.\n\nAnd this ayah came down before the decisive prohibition of wine, at a time when the rulings came down little by little, and after it came the prohibition of wine in every situation. So the prohibition here is tied to a temporary state, and prayer itself is always commanded.\n\nIbn 'Uthaymeen mentions this very example, and says that stopping on \"do not approach prayer\" and then starting after it is not allowed, because the meaning is spoiled completely. And notice that he didn't say stopping is forbidden everywhere; he said this particular pause, which turns the ruling around.\n\nAnd if your breath runs out here against your will, that's an excuse, but never pause here on purpose. And it's best to take your breath before you start the sentence and carry on until \"what you are saying.\"",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "He, exalted is He, forbids His believing servants from approaching prayer while they are intoxicated, until they know what they are saying",
+    "r": "4:43",
+    "q_ar": "ينهى تعالى عباده المؤمنين أن يقربوا الصلاة وهم سكارى، حتى يعلموا ما يقولون"
+   },
+   {
+    "b": "tanwir",
+    "q": "And sukara is the plural of sakran, and the sakran is one whose mind has begun to close up; it is derived from sakr (shutting)",
+    "r": "4:43",
+    "q_ar": "وسُكارى جَمْعُ سَكْرانٍ، والسَّكْرانُ مَن أخَذَ عَقْلُهُ في الِانْغِلاقِ، مُشْتَقٌّ مِنَ السَّكْرِ"
+   },
+   {
+    "b": "muyassar",
+    "q": "Until you can tell and know what you are saying (and this was before the decisive prohibition of wine in every situation)",
+    "r": "4:43",
+    "q_ar": "حتى تميزوا وتعلموا ما تقولون (وقد كان هذا قبل التحريم القاطع للخمر في كل حال)"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So he stops at {{4:43|do not approach prayer}}, and this is not allowed; because if he recites {{4:43|O you who have believed, do not approach prayer}} and then starts again, the meaning is spoiled completely",
+    "r": "5:41",
+    "q_ar": "فيقف ﴿لَا تَقْرَبُوا الصَّلَاةَ﴾، وهذا لا يجوز؛ لأنه إذا قرأ ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَقْرَبُوا الصَّلَاةَ﴾ ثم استأنف فسد المعنى تمامًا"
+   }
+  ]
+ },
+ {
+  "id": "la-yastahyi-wa-madha-arad",
+  "group": "qalb",
+  "title": "The ayah of the mosquito: two traps in one ayah",
+  "hook": "An early pause that cuts the sentence, and a hasty joining that makes Allah's words sound like the words of the disbelievers",
+  "verses": [
+   {
+    "ref": "2:26",
+    "quote": "إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْرِبَ مَثَلًا مَا بَعُوضَةً فَمَا فَوْقَهَا"
+   }
+  ],
+  "cut": {
+   "ref": "2:26",
+   "quote": "إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْرِبَ مَثَلًا مَا بَعُوضَةً فَمَا فَوْقَهَا فَأَمَّا الَّذِينَ آمَنُوا فَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ وَأَمَّا الَّذِينَ كَفَرُوا فَيَقُولُونَ مَاذَا أَرَادَ اللَّهُ بِهَٰذَا مَثَلًا يُضِلُّ بِهِ كَثِيرًا",
+   "stops": [
+    {
+     "at": "إِنَّ اللَّهَ لَا يَسْتَحْيِي",
+     "ok": false,
+     "m": "If you go silent here, the denial seems general. And the ayah doesn't deny shyness of Allah; it denies that He is shy of presenting an example, because an example makes the truth clear. So don't go silent before {{2:26|to present an example}}."
+    },
+    {
+     "at": "إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْرِبَ مَثَلًا مَا بَعُوضَةً فَمَا فَوْقَهَا فَأَمَّا الَّذِينَ آمَنُوا فَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ وَأَمَّا الَّذِينَ كَفَرُوا فَيَقُولُونَ مَاذَا أَرَادَ اللَّهُ بِهَٰذَا مَثَلًا",
+     "ok": true,
+     "m": "A pause in its right place. Here the mocking question of the disbelievers has ended, and what comes after, {{2:26|He misleads many thereby}}, is an answer from Allah, not part of their words."
+    }
+   ]
+  },
+  "body": "There were people who used to object: how can Allah's speech mention small things like the fly and the spider? So this ayah came to answer them. And it has two places where, if you get the stop wrong, you jumble the meaning.\n\nThe first is at its start. *Inna Allaha la yastahyi*, \"Indeed, Allah is not shy,\" if you go silent there, the denial becomes absolute, as if the ayah denied the attribute of shyness (*haya'*) of Allah altogether. Al-Alusi points out that the denial here falls on a statement that has a condition in it, so it goes back to the condition: Allah is not shy {{2:26|to present an example}}. (The Arabic *la yastahyi* literally means \"is not shy\"; Saheeh International renders it \"is not timid.\") And al-Sa'di says: and Allah is not shy of the truth. And Ibn 'Uthaymeen says that the ayah affirms shyness for Allah, a shyness that befits Him and doesn't resemble the shyness of a creature. So the words aren't complete without {{2:26|to present an example - that of a mosquito or what is smaller than it}}.\n\nThe second is in its middle. The disbelievers say: {{2:26|What did Allah intend by this as an example?}}, a mocking question. And right after it: {{2:26|He misleads many thereby and guides many thereby}}. Ibn 'Uthaymeen points out that \"He misleads many thereby\" isn't part of what the disbelievers said; it is Allah's answer to them, and that's why one should stop on \"by this as an example.\" If you join it in one breath, it becomes as if the disbelievers were the ones saying that the example misleads and guides, and the difference between their question and Allah's answer is lost.\n\nAnd notice that the mushaf puts on *mathalan*, \"as an example,\" the mark of the necessary stop (*waqf lazim*), the small *mim*, as if telling you: here in particular, don't join.\n\nAnd the meaning once you've put the pauses in order: the example itself is one, and people face it as two groups. The believer sees in it the truth from his Lord and grows in guidance, and the stubborn one mocks and grows in misguidance. {{2:26|And He misleads not except the defiantly disobedient}}.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "And the ayah suggests that attributing shyness to Him, exalted is He, is correct, because in common usage shyness is only denied of someone whose nature it is to have it; besides, the denial falls on a statement that contains a condition, so it goes back to the condition",
+    "r": "2:26",
+    "q_ar": "والآيَةُ تُشْعِرُ بِصِحَّةِ نِسْبَةِ الحَياءِ إلَيْهِ تَعالى، لِأنَّهُ في العُرْفِ لا يُسْلَبُ الحَياءُ إلّا عَمَّنْ هو شَأْنُهُ، عَلى أنَّ النَّفْيَ داخِلٌ عَلى كَلامٍ فِيهِ قَيْدٌ، فَيَرْجِعُ إلى القَيْدِ"
+   },
+   {
+    "b": "saadi",
+    "q": "Because examples contain wisdom and make the truth clear, and Allah is not shy of the truth",
+    "r": "2:26",
+    "q_ar": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "In this noble ayah is the affirmation of shyness for Allah, because of His words {{2:26|Indeed, Allah is not timid to present an example}}; and is the shyness established for Allah like the shyness of a creature? No",
+    "r": "2:26",
+    "q_ar": "في هذه الآية الكريمة: إثبات الحياء لله؛ لقوله: ﴿إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْرِبَ مَثَلًا﴾، وهل الحياء الثابت لله كحياء المخلوق؟ لا"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "Allah, exalted is He, said: {{2:26|He misleads many thereby}}; this is not part of the words of those who disbelieved, and that is why one should stop at His words {{2:26|What did Allah intend by this as an example?}}",
+    "r": "2:26",
+    "q_ar": "قال الله تعالى: ﴿يُضِلُّ بِهِ كَثِيرًا﴾ هذا ليس من قول الذين كفروا، ولهذا ينبغي الوقوف على قوله: ﴿مَاذَا أَرَادَ اللَّهُ بِهَذَا مَثَلًا﴾"
+   }
+  ],
+  "flag": "الآية فيها صفة الحياء لله تعالى. أثبتّها كما في ابن عثيمين (حياء يليق به لا يشبه حياء المخلوق) والآلوسي (النفي راجع إلى القيد)، ولم آخذ تفسير الحياء بالترك (الرازي والكشاف وما ذكره الآلوسي عن أهل التأويل). وجه فساد الوقف على «لا يستحيي» مبني على كلام الآلوسي في رجوع النفي إلى القيد، ولم أجد نصا صريحا في الوقف عليها."
+ },
+ {
+  "id": "innama-yastajib",
+  "group": "qalb",
+  "title": "Those who hear respond, and the dead?",
+  "hook": "Joining one word to what comes before it puts the dead among those who respond",
+  "verses": [
+   {
+    "ref": "6:36",
+    "quote": "إِنَّمَا يَسْتَجِيبُ الَّذِينَ يَسْمَعُونَ وَالْمَوْتَىٰ يَبْعَثُهُمُ اللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ"
+   }
+  ],
+  "cut": {
+   "ref": "6:36",
+   "quote": "إِنَّمَا يَسْتَجِيبُ الَّذِينَ يَسْمَعُونَ وَالْمَوْتَىٰ يَبْعَثُهُمُ اللَّهُ ثُمَّ إِلَيْهِ يُرْجَعُونَ",
+   "stops": [
+    {
+     "at": "إِنَّمَا يَسْتَجِيبُ الَّذِينَ يَسْمَعُونَ",
+     "ok": true,
+     "m": "A pause in its right place. A sentence has ended: responding belongs to those who hear with understanding. And after it comes a new sentence about the dead."
+    },
+    {
+     "at": "إِنَّمَا يَسْتَجِيبُ الَّذِينَ يَسْمَعُونَ وَالْمَوْتَىٰ",
+     "ok": false,
+     "m": "If you join \"hear\" to \"and the dead\" without a pause and then go silent here, the words become: those who hear respond, and so do the dead! As if the dead were among those who respond, and the ayah means the opposite."
+    }
+   ]
+  },
+  "body": "The Prophet ﷺ used to grieve when the polytheists turned away from his call, so this ayah came to make clear to him: responding belongs to particular people. {{6:36|Only those who hear will respond}}, meaning those who hear with understanding and acceptance, not just hearing with the ear.\n\nThen comes {{6:36|But the dead - Allah will resurrect them}}. Here is the trap. If you recite *innama yastajibu alladhina yasma'una wa al-mawta*, \"only those who hear will respond, and the dead,\" in one breath, the *wa*, \"and,\" joins the dead to those who hear, as if the ayah said: those who hear respond, and the dead respond. And that's the opposite of what's meant.\n\nIbn 'Uthaymeen says that \"But the dead - Allah will resurrect them\" is a new sentence that can't correctly be joined to what came before. And Abu Hayyan says what appears is that it is an independent sentence: a subject and a predicate, \"the dead,\" and its predicate \"Allah will resurrect them.\" So the pause after \"hear\" is what separates the two sentences.\n\nWhat is meant by \"the dead\" here? The commentators have two views. Al-Qurtubi reports from al-Hasan and Mujahid that they are the disbelievers, and al-Baghawi says the same: He likened them to the dead because they get no benefit from hearing. And Abu Hayyan says what appears is that the death and the resurrection here are literal: Allah will resurrect all the dead and repay them. And Ibn 'Uthaymeen mentions both views, and says the ayah can be taken to cover both, since there's no conflict between them. And on all the views, the sentence stands apart from what came before.\n\nAnd the mark in the mushaf here is a necessary stop on *yasma'un*, \"hear,\" and it is one of the few places that carry this mark.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "This is a new sentence; it cannot correctly be joined to what came before",
+    "r": "6:36",
+    "q_ar": "هذه جملة مستأنفة لا يصح أن تعطف على ما سبق"
+   },
+   {
+    "b": "qurtubi",
+    "q": "{{6:36|But the dead - Allah will resurrect them}}, and they are the disbelievers, from al-Hasan and Mujahid, that is, they are in the position of the dead",
+    "r": "6:36",
+    "q_ar": "(وَالْمَوْتى يَبْعَثُهُمُ اللَّهُ) وَهُمُ الْكُفَّارُ، عَنِ الْحَسَنِ وَمُجَاهِدٍ، أَيْ هُمْ بِمَنْزِلَةِ الْمَوْتَى"
+   },
+   {
+    "b": "baghawi",
+    "q": "The believers who hear the reminder, follow it and benefit from it, unlike those whose hearing Allah has sealed; \"and the dead\" means the disbelievers",
+    "r": "6:36",
+    "q_ar": "الْمُؤْمِنِينَ الَّذِينَ يَسْمَعُونَ الذِّكْرَ فَيَتَّبِعُونَهُ وَيَنْتَفِعُونَ بِهِ دُونَ مَنْ خَتَمَ اللَّهُ عَلَى سَمْعِهِ، ﴿وَالْمَوْتَى﴾ يَعْنِي الْكُفَّارَ"
+   },
+   {
+    "b": "bahr",
+    "q": "And what appears is that death here and resurrection are literal, and that is a statement from Allah, exalted is He, that the dead in general",
+    "r": "6:36",
+    "q_ar": "والظّاهِرُ أنَّ المَوْتَ هُنا والبَعْثَ حَقِيقَةٌ، وذَلِكَ إخْبارٌ مِنَ اللَّهِ تَعالى أنَّ المَوْتى عَلى العُمُومِ"
+   }
+  ],
+  "flag": "خلاف في معنى الموتى: الكفار (الحسن ومجاهد عند القرطبي والطبري، والبغوي)، وموتى الأجساد (ظاهر أبي حيان)، وابن عثيمين يحملها على المعنيين. ذكرت الأقوال بلا ترجيح من عندي."
+ },
+ {
+  "id": "la-yahzunka-qawluhum",
+  "group": "qalb",
+  "title": "{{10:65|And let not their speech grieve you}}: whose words come after it?",
+  "hook": "If you join it, it's as if the polytheists were saying {{10:65|Indeed, honor [due to power] belongs to Allah}}. So why would the Prophet grieve over true words?",
+  "verses": [
+   {
+    "ref": "10:65",
+    "quote": "وَلَا يَحْزُنْكَ قَوْلُهُمْ إِنَّ الْعِزَّةَ لِلَّهِ جَمِيعًا هُوَ السَّمِيعُ الْعَلِيمُ"
+   }
+  ],
+  "cut": {
+   "ref": "10:65",
+   "quote": "وَلَا يَحْزُنْكَ قَوْلُهُمْ إِنَّ الْعِزَّةَ لِلَّهِ جَمِيعًا هُوَ السَّمِيعُ الْعَلِيمُ",
+   "stops": [
+    {
+     "at": "وَلَا يَحْزُنْكَ قَوْلُهُمْ",
+     "ok": true,
+     "m": "A pause in its right place. The prohibition of grieving over their words has ended, and what comes after is new speech from Allah reassuring His Prophet."
+    },
+    {
+     "at": "وَلَا يَحْزُنْكَ قَوْلُهُمْ إِنَّ الْعِزَّةَ لِلَّهِ جَمِيعًا",
+     "ok": false,
+     "m": "If you join \"their speech\" to what follows without a pause and then go silent here, the listener thinks that {{10:65|Indeed, honor [due to power] belongs to Allah entirely}} is their grieving speech, and this turns the meaning upside down."
+    }
+   ]
+  },
+  "body": "The polytheists used to say things that hurt the Prophet ﷺ: denial, mockery and threats. So the ayah came: {{10:65|And let not their speech grieve you}}. And right after it: {{10:65|Indeed, honor [due to power] belongs to Allah entirely}}.\n\nIf you recite it in one breath, the person beside you will hear it as one sentence: let not their saying that honor belongs to Allah grieve you. As if the polytheists were the ones who said that honor belongs to Allah! So he's puzzled: why would the Prophet grieve over true words?\n\nIbn 'Ashur points out this very thing: it is good to stop on *qawluhum*, \"their speech,\" so that some who hear don't imagine that \"Indeed, honor belongs to Allah entirely\" is what they said, and then search for why this saying would grieve the Messenger. And he says the context quickly guides the listener to what's meant, but the pause cuts off the false impression at its root.\n\nSo what is the place of \"Indeed, honor belongs to Allah entirely\"? Abu al-Su'ud says it gives the reason for the prohibition, as a new start. As if the ayah says: don't grieve over their words; why? Because all victory and power belong to Allah, and they own none of it. So it is a sentence of reassurance, not a report of their words.\n\nAnd on *qawluhum* in the mushaf there's the mark of a necessary stop. And almost the same structure is repeated in Surah Ya-Sin: {{36:76|So let not their speech grieve you. Indeed, We know what they conceal and what they declare}}, with the same mark on it.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And it is good to stop on the word \"their speech,\" so that some of those who hear the sentence {{10:65|Indeed, honor [due to power] belongs to Allah entirely}} do not imagine it and take it to be what they said",
+    "r": "10:65",
+    "q_ar": "ويَحْسُنُ الوَقْفُ عَلى كَلِمَةِ قَوْلِهِمْ لِكَيْ لا يَتَوَهَّمَ بَعْضُ مَن يَسْمَعُ جُمْلَةَ ﴿إنَّ العِزَّةَ لِلَّهِ جَمِيعًا﴾ فَيَحْسَبُهُ مَقُولًا لِقَوْلِهِمْ"
+   },
+   {
+    "b": "abusuud",
+    "q": "{{10:65|Indeed, honor [due to power] belongs to Allah entirely}} gives the reason for the prohibition, as a new start; that is, victory and dominance belong to Allah entirely",
+    "r": "10:65",
+    "q_ar": "إنَّ العِزَّةَ﴾ تَعْلِيلٌ لِلنَّهْيِ عَلى طَرِيقَةِ الِاسْتِئْنافِ، أيِ: الغَلَبَةَ والقَهْرَ ﴿لِلَّهِ جَمِيعًا﴾"
+   }
+  ]
+ },
+ {
+  "id": "thalith-thalatha",
+  "group": "qalb",
+  "title": "{{5:73|They have certainly disbelieved who say, \"Allah}}: don't go silent here",
+  "hook": "A pause in the middle of what they said makes it sound as if the disbelief were in mentioning the name of Allah",
+  "verses": [
+   {
+    "ref": "5:73",
+    "quote": "لَقَدْ كَفَرَ الَّذِينَ قَالُوا إِنَّ اللَّهَ ثَالِثُ ثَلَاثَةٍ وَمَا مِنْ إِلَٰهٍ إِلَّا إِلَٰهٌ وَاحِدٌ"
+   }
+  ],
+  "cut": {
+   "ref": "5:73",
+   "quote": "لَقَدْ كَفَرَ الَّذِينَ قَالُوا إِنَّ اللَّهَ ثَالِثُ ثَلَاثَةٍ وَمَا مِنْ إِلَٰهٍ إِلَّا إِلَٰهٌ وَاحِدٌ",
+   "stops": [
+    {
+     "at": "لَقَدْ كَفَرَ الَّذِينَ قَالُوا إِنَّ اللَّهَ",
+     "ok": false,
+     "m": "You went silent in the middle of their statement, before it was clear what statement they disbelieved by. And the statement whose speaker the ayah judged a disbeliever is the whole of {{5:73|Allah is the third of three}}, so don't cut it."
+    },
+    {
+     "at": "لَقَدْ كَفَرَ الَّذِينَ قَالُوا إِنَّ اللَّهَ ثَالِثُ ثَلَاثَةٍ",
+     "ok": true,
+     "m": "Here is the right pause. Their false statement has ended, and after it Allah's reply to them begins: there is no god but One God."
+    }
+   ]
+  },
+  "body": "This ayah has a false statement, a verdict on it, and a reply. And the pause is what separates the three.\n\nThe first trap is clear: if you recite {{5:73|They have certainly disbelieved who say, \"Allah}} (*laqad kafara alladhina qalu inna Allaha*) and stop, the words sound to people as if disbelief were simply saying *inna Allaha*, \"indeed, Allah\"! No sane person says that, but the wrong pause brings it out. The statement whose speaker the ayah judged a disbeliever is the whole statement: {{5:73|Allah is the third of three}}, meaning that He is one of three gods.\n\nAnd the second trap is finer. Right after \"the third of three\": {{5:73|And there is no god except one God}}. Ibn 'Uthaymeen says that stopping on \"the third of three\" is required, because if you joined it, the listener would understand that \"And there is no god except one God\" is part of what these disbelievers said. And in reality it is Allah's reply to them: there is no one rightfully worshipped except One God.\n\nSo notice how the reciter needs to tell apart two voices in the ayahs: the voice of the Qur'an relating their words, and the voice of the reply to them. The right pause lets the listener feel the move from their words to Allah's words, like a newsreader who reads out someone's statement and then pauses a moment before commenting on it.\n\nAnd in the mushaf, on *thalathah*, \"three,\" there's the mark of the necessary stop.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "Stopping on {{5:73|the third of three}} is required; because if he joined it, the one addressed would understand that His words {{5:73|And there is no god except one God}} are part of the words of these disbelievers",
+    "r": "5:73",
+    "q_ar": "الوقوف على ﴿ثَالِثُ ثَلَاثَةٍْ﴾ متعين؛ لأنه لو وصل لفهم المخاطب أن قوله: ﴿وَمَا مِنْ إِلَهٍ إِلَّا إِلَهٌ وَاحِدٌ﴾ من قول هؤلاء الكفار"
+   }
+  ],
+  "flag": "لم أعين من هم الثلاثة لاختلاف المفسرين في ذلك (الميسر يذكر الأب والابن وروح القدس، وابن عثيمين يرجح الله والمسيح وأمه)، واكتفيت بمعنى «واحد من ثلاثة». الوقف الأول المرفوض مأخوذ من دلالة النص نفسه."
+ },
+ {
+  "id": "yad-allah-maghlula",
+  "group": "qalb",
+  "title": "{{5:64|The hand of Allah is chained}}: where do the words of the Jews end?",
+  "hook": "The ayah relates a false statement and answers it in the same line. The pause is what separates them",
+  "verses": [
+   {
+    "ref": "5:64",
+    "quote": "وَقَالَتِ الْيَهُودُ يَدُ اللَّهِ مَغْلُولَةٌ غُلَّتْ أَيْدِيهِمْ وَلُعِنُوا بِمَا قَالُوا بَلْ يَدَاهُ مَبْسُوطَتَانِ يُنْفِقُ كَيْفَ يَشَاءُ"
+   }
+  ],
+  "cut": {
+   "ref": "5:64",
+   "quote": "وَقَالَتِ الْيَهُودُ يَدُ اللَّهِ مَغْلُولَةٌ غُلَّتْ أَيْدِيهِمْ وَلُعِنُوا بِمَا قَالُوا بَلْ يَدَاهُ مَبْسُوطَتَانِ يُنْفِقُ كَيْفَ يَشَاءُ",
+   "stops": [
+    {
+     "at": "وَقَالَتِ الْيَهُودُ يَدُ اللَّهِ مَغْلُولَةٌ",
+     "ok": true,
+     "m": "A pause in its right place. Here their false statement ends, and what comes after is Allah's reply to them. And on *maghlulah*, \"chained,\" the mushaf has the mark of a permissible stop."
+    },
+    {
+     "at": "وَقَالَتِ الْيَهُودُ يَدُ اللَّهِ مَغْلُولَةٌ غُلَّتْ أَيْدِيهِمْ وَلُعِنُوا بِمَا قَالُوا",
+     "ok": true,
+     "m": "A necessary stop in the mushaf. What comes before it is news about the Jews and their recompense, and what comes after is news about Allah, glorified is He, and between them is *bal*, \"Rather,\" which cancels what they said."
+    },
+    {
+     "at": "وَقَالَتِ الْيَهُودُ يَدُ اللَّهِ مَغْلُولَةٌ غُلَّتْ أَيْدِيهِمْ وَلُعِنُوا بِمَا قَالُوا بَلْ يَدَاهُ مَبْسُوطَتَانِ",
+     "ok": false,
+     "m": "Going silent here isn't the mistake. The mistake is that you joined \"for what they say\" to {{5:64|Rather, both His hands are extended}} in one breath and passed over the necessary stop, so the news about them got mixed with the news about Allah."
+    }
+   ]
+  },
+  "body": "The Jews said a hideous thing: {{5:64|The hand of Allah is chained}}. Al-Sa'di says they meant it was chained up from goodness and generosity, meaning they described Allah, the Most Generous, as stingy; exalted is Allah above what they say. And the ayah relates their words and then answers them straight away, so the reader has to know where their words end and where the reply begins.\n\nIn one of Ibn 'Uthaymeen's lessons, a student recited the ayah and stopped on {{5:64|and cursed are they for what they say}}, and one of those present asked: why did he stop here? So the shaykh said it carries the mark of the necessary stop, and that the words after \"The hand of Allah is chained\" are not the words of the Jews: {{5:64|Chained are their hands, and cursed are they for what they say}} is a supplication against them of the same kind as their saying, as al-Sa'di says.\n\nAnd as for the necessary stop on \"and cursed are they for what they say,\" Ibn 'Uthaymeen says the reason for it is that the first part is news about the state of the Jews, and the second is news about the attributes of Allah, glorified is He, and that's why it came with *bal*, \"Rather\": {{5:64|Rather, both His hands are extended; He spends however He wills}}. So the reader stops here so that the talk about them is separated from the talk about Allah.\n\nAnd \"Rather, both His hands are extended\" affirms two hands for Allah, and Ibn 'Uthaymeen establishes that they are two hands, as Allah said, and that this is what the early generations (the Salaf) agreed on. We affirm it as it came, without explaining it away, without likening it to the hands of creatures, and without asking how. And \"He spends however He wills\" means no one restricts Him or prevents Him, and His bounty is spread over His servants, as al-Sa'di says.\n\nTry reciting it aloud: their words, a pause, the reply to them, a pause, then the praise of Allah. And whenever the Qur'an relates a false statement, look for where the statement ends, and leave a breath between it and what follows.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "He stopped because the words after are not part of the words of the Jews",
+    "r": "5:64",
+    "q_ar": "وقف لأن الكلام اللي بعد ليس من كلام اليهود"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So it has \"necessary stop\" written on it; and the reason for that is that the first is news about what happened to the Jews, and the second is news about the attributes of Allah, blessed and exalted is He, and that is why it was joined with (bal, \"rather\")",
+    "r": "5:64",
+    "q_ar": "فهو مكتوب عليه وقف لازم؛ ووجه ذلك أن الأول خبر عما كان لليهود، والثاني خبر عن صفات الله تبارك وتعالى ولذلك قُرِن بـ (بل)"
+   },
+   {
+    "b": "saadi",
+    "q": "And this is a supplication against them of the same kind as their saying. For their words contain describing Allah, the Most Generous, with stinginess and lack of generosity",
+    "r": "5:64",
+    "q_ar": "وهذا دعاء عليهم بجنس مقالتهم. فإن كلامهم متضمن لوصف الله الكريم، بالبخل وعدم الإحسان"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So Allah, mighty and majestic is He, has two hands, and this is what the early generations agreed on, because the Qur'an and the Sunnah point to it",
+    "r": "5:64",
+    "q_ar": "إذن الله عز وجل له يدان اثنتان، وهذا ما أجمع عليه السلف لدلالة القرآن والسنة عليه"
+   }
+  ],
+  "flag": "آية صفات: أثبتّ اليدين لله كما في ابن عثيمين والسعدي بلا تأويل ولا تكييف ولا تشبيه. تفسير «مغلولة» بالبخل من السعدي. نقطة الوقف الخاطئ الثالثة تمثل الوصل عبر الوقف اللازم، لا السكتة نفسها، والنص يقول ذلك صراحة. على «مغلولة» علامة ج في نص المصحف عندنا، فلم أجعل الوصل بعدها خطأ."
+ },
+ {
+  "id": "ashab-annar-hamalat-alarsh",
+  "group": "qalb",
+  "title": "The companions of the Fire, then the bearers of the Throne: one breath mixes them up",
+  "hook": "Two neighboring ayahs: if you join them, the companions of the Fire become the ones who carry the Throne",
+  "verses": [
+   {
+    "ref": "40:6-7",
+    "quote": "أَنَّهُمْ أَصْحَابُ النَّارِ الَّذِينَ يَحْمِلُونَ الْعَرْشَ وَمَنْ حَوْلَهُ يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ"
+   }
+  ],
+  "cut": {
+   "ref": "40:6-7",
+   "quote": "أَنَّهُمْ أَصْحَابُ النَّارِ الَّذِينَ يَحْمِلُونَ الْعَرْشَ وَمَنْ حَوْلَهُ يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ",
+   "stops": [
+    {
+     "at": "أَنَّهُمْ أَصْحَابُ النَّارِ",
+     "ok": true,
+     "m": "A pause that is required here. The talk about the disbelievers has ended, and a new talk about the bearers of the Throne begins."
+    },
+    {
+     "at": "أَنَّهُمْ أَصْحَابُ النَّارِ الَّذِينَ يَحْمِلُونَ الْعَرْشَ",
+     "ok": false,
+     "m": "If you join \"companions of the Fire\" to what follows without a pause and then go silent here, {{40:7|Those [angels] who carry the Throne}} becomes as if it described the companions of the Fire! And that badly spoils the meaning."
+    }
+   ]
+  },
+  "body": "The start of Surah Ghafir (The Forgiver) speaks about the disbelievers who argue about Allah's signs, and the sixth ayah closes with a verdict on them: {{40:6|that they are companions of the Fire}}. And right after it, the start of the seventh ayah: {{40:7|Those [angels] who carry the Throne and those around it exalt [Allah] with praise of their Lord}}.\n\nSee the problem: *alladhina*, \"those who,\" is a word that usually describes what came before it. So if you recite *annahum ashab al-nar alladhina yahmiluna al-'arsh*, \"that they are companions of the Fire who carry the Throne,\" in one breath, the listener understands that the companions of the Fire are the ones who carry the Throne! When in reality they are two completely opposite groups. (Saheeh International's bracket \"[angels]\" makes the meaning clear in English.)\n\nIbn 'Uthaymeen says that *alladhina* here is the subject of a new sentence, and that you must stop on \"that they are companions of the Fire,\" because if you joined it, someone might think the companions of the Fire are the bearers of the Throne, and that spoils the meaning. And al-Shawkani analyzes the sentence the same way: *alladhina* is the subject, and its predicate is \"exalt [Allah] with praise of their Lord,\" and the whole sentence is a new start.\n\nAnd this move is deliberate. The previous ayah closes on the fate of the deniers, and the new one opens onto a different picture: the angels around the Throne glorifying their Lord and asking forgiveness for those who believe. So the pause between the two ayahs doesn't just prevent a mistake; it lets you feel the move from one atmosphere to another.\n\nAnd stopping here is easy because it's the end of an ayah anyway. The mistake comes from someone who rushes and runs the ayahs into each other without paying attention to the meaning.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "You must stop; because if you said {{40:7|Those [angels] who carry the Throne}} and joined it, someone might think that the companions of the Fire are the ones who carry the Throne, and this spoils the meaning",
+    "r": "40:7",
+    "q_ar": "يجب أن تقف؛ لأنك لو قلت: ﴿الَّذِينَ يَحْمِلُونَ الْعَرْشَ﴾ ووصلت لظن الظان أن أصحاب النار هم الذين يحملون العرش، وهذا فساد للمعنى"
+   },
+   {
+    "b": "shawkani",
+    "q": "And the relative pronoun is the subject, and its predicate is {{40:7|exalt [Allah] with praise of their Lord}}, and the sentence is a new start",
+    "r": "40:7",
+    "q_ar": "والمَوْصُولُ مُبْتَدَأٌ، وخَبَرُهُ ﴿يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ﴾، والجُمْلَةُ مُسْتَأْنَفَةٌ"
+   }
+  ],
+  "flag": "ذكر حملة العرش والملائكة بما في نص الآية فقط دون أي وصف زائد."
+ },
+ {
+  "id": "law-taalamun",
+  "group": "qalb",
+  "title": "{{102:5|If you only knew with knowledge of certainty}}: the answer left out on purpose",
+  "hook": "If you join \"You will surely see the Hellfire\" to what comes before it, seeing Hell becomes conditional on their knowing",
+  "verses": [
+   {
+    "ref": "102:5-7",
+    "quote": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ لَتَرَوُنَّ الْجَحِيمَ ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ"
+   }
+  ],
+  "cut": {
+   "ref": "102:5-7",
+   "quote": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ لَتَرَوُنَّ الْجَحِيمَ ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ",
+   "stops": [
+    {
+     "at": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ",
+     "ok": true,
+     "m": "The right pause. The \"if\" (*law*) here has its answer left out, and the silence makes the listener imagine what would have happened if they knew."
+    },
+    {
+     "at": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ لَتَرَوُنَّ الْجَحِيمَ",
+     "ok": false,
+     "m": "If you join \"knowledge of certainty\" to \"You will surely see the Hellfire\" without a pause, \"You will surely see the Hellfire\" becomes as if it were the answer to \"if,\" meaning seeing Hell depends on your knowing. And the meaning is that you will certainly see it."
+    }
+   ]
+  },
+  "body": "Surah At-Takathur (Competition in Increase) addresses people who were kept busy boasting of having more until they died. And at its end: {{102:5|No! If you only knew with knowledge of certainty}}, and after it a separate ayah: {{102:6|You will surely see the Hellfire}}.\n\nThere are reciters who join the two ayahs in one breath. Ibn 'Uthaymeen says this is a mistake, because the meaning is spoiled in an obvious way: if you join them, *la-tarawunna*, \"you will surely see,\" becomes the answer to *law ta'lamun*, \"if you only knew,\" as if the meaning were: if you knew, you would see Hell. And the correct view is that \"You will surely see the Hellfire\" is a new, independent sentence with an implied oath in it, in which Allah tells that they will see Hell, whether they know or not.\n\nIbn 'Ashur makes the idea clear from the side of the language: *law*, \"if,\" in Arabic has as its answer something that didn't happen, while *la-tarawunna* is emphasized with the *nun* of emphasis, meaning something that will certainly happen. So it can't be the answer to *law*. And the answer to *law* here is left out, and leaving it out adds to the terror, because the mind goes off imagining every possibility: if you knew with knowledge of certainty, something tremendous would become clear to you.\n\nImagine someone saying to you: \"If you knew what happened...\" and going silent. The silence itself frightens you more than any ending. That's what the pause after \"knowledge of certainty\" does.\n\nSo the stop here is at the head of an ayah, which is the norm in recitation. And the mistake is to rush and run them together.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "{{102:6|You will surely see the Hellfire}} is a new sentence with no connection to what came before it, and it is an oath sentence with an implied oath in it",
+    "r": "102:6",
+    "q_ar": "لَتَرَوُنَّ الْجَحِيمَ﴾ جملةٌ مستأنفةٌ لا صِلَةَ لها بما قبلها، وهي جملةٌ قَسَميَّة فيها قَسَمٌ مقدَّر"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And this is a mistake; because the meaning is spoiled by it in an obvious way; because if you joined it, {{102:6|You will surely see}} would be the answer to {{102:5|If you only knew}}",
+    "r": "29:41",
+    "q_ar": "وهذا خطَأ؛ لأنَّ المعنى يفسُد به فسَادًا واضِحًا؛ لأنَّك لو وصلْت لكان ﴿لَتَرَوُنَّ﴾ جواب ﴿لَوْ تَعْلَمُونَ﴾"
+   },
+   {
+    "b": "tanwir",
+    "q": "So this lam is not the lam of the answer to (law); because the answer to (law) is something that cannot happen, so the nun of emphasis is not attached to it",
+    "r": "102:6",
+    "q_ar": "فَلَيْسَتْ هَذِهِ اللّامُ لامَ جَوابِ (لَوْ)؛ لِأنَّ جَوابَ (لَوْ) مُمْتَنِعُ الوُقُوعِ فَلا تَقْتَرِنُ بِهِ نُونُ التَّوْكِيدِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "Because leaving out the answer to (law) makes the mind go off imagining it in every possible way",
+    "r": "102:5",
+    "q_ar": "لِأنَّ حَذْفَ جَوابِ (لَوْ) يَجْعَلُ النُّفُوسَ تَذْهَبُ في تَقْدِيرِهِ كُلَّ مَذْهَبٍ مُمْكِنٍ"
+   }
+  ],
+  "flag": "ذكر الجحيم بلا أي وصف زائد على النص."
+ },
+ {
+  "id": "buyutana-awra",
+  "group": "qalb",
+  "title": "{{33:13|Indeed, our houses are unprotected}}: their words, then the lie exposed",
+  "hook": "Two contradictory sentences one after the other. If you join them, the hypocrite ends up contradicting himself",
+  "verses": [
+   {
+    "ref": "33:13",
+    "quote": "يَقُولُونَ إِنَّ بُيُوتَنَا عَوْرَةٌ وَمَا هِيَ بِعَوْرَةٍ إِنْ يُرِيدُونَ إِلَّا فِرَارًا"
+   }
+  ],
+  "cut": {
+   "ref": "33:13",
+   "quote": "يَقُولُونَ إِنَّ بُيُوتَنَا عَوْرَةٌ وَمَا هِيَ بِعَوْرَةٍ إِنْ يُرِيدُونَ إِلَّا فِرَارًا",
+   "stops": [
+    {
+     "at": "يَقُولُونَ إِنَّ بُيُوتَنَا عَوْرَةٌ",
+     "ok": true,
+     "m": "The right pause. Here the hypocrites' excuse has ended, and what comes after is Allah's exposing them as liars."
+    },
+    {
+     "at": "يَقُولُونَ إِنَّ بُيُوتَنَا عَوْرَةٌ وَمَا هِيَ بِعَوْرَةٍ",
+     "ok": false,
+     "m": "If you join without a pause and then go silent here, {{33:13|while they were not exposed}} becomes as if it were part of their words, so the hypocrite says a thing and its opposite."
+    }
+   ]
+  },
+  "body": "In the battle of the Confederates (al-Ahzab), when fear grew intense, a group of the hypocrites started asking the Prophet ﷺ for permission to go back home. And their excuse: {{33:13|Indeed, our houses are unprotected}}. The *'awrah* here is something exposed that has no protection, as if they were saying: our houses are open to the enemy; we're afraid for them.\n\nAnd straight away comes Allah's reply: {{33:13|while they were not exposed. They did not intend except to flee}}. Meaning their houses weren't exposed as they claimed; they just wanted to run away. (In Arabic the same word, *'awrah*, is used in both sentences: *inna buyutana 'awrah*, \"our houses are exposed,\" and *wa ma hiya bi-'awrah*, \"and they are not exposed\"; Saheeh International renders the first \"unprotected\" and the second \"exposed.\")\n\nIbn 'Uthaymeen says that one should stop on \"Indeed, our houses are unprotected,\" because if you joined it, it would give the impression that \"while they were not exposed\" was part of what the hypocrites said, and there would be a contradiction in it and a spoiling of the meaning: they say our houses are exposed, and they say they're not exposed! So you stop after their words, then start reciting afresh and say \"while they were not exposed.\"\n\nAnd this pause has something beautiful in it: the listener hears the whole excuse, and after a moment of silence the excuse is exposed. Like someone telling you his story, and you go quiet for a bit, then say to him: no, that's not true. The silence itself gives the reply strength.\n\nAnd notice that this example belongs to the same family as many examples in this section: the Qur'an relates a statement and then answers it in the same ayah, and the pause between the statement and the answer is the key to understanding.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "Here one should stop on His words {{33:13|Indeed, our houses are unprotected}}; because if you joined it, it would give the impression that His words {{33:13|while they were not exposed}} are part of the words of the hypocrites, and there would be in that a contradiction and a spoiling of the meaning",
+    "r": "33:13",
+    "q_ar": "هنا ينبغي الوقوف على قوله: ﴿إِنَّ بُيُوتَنَا عَوْرَةٌ﴾؛ لأنك لو وصلت لأَوْهَم أن قوله: ﴿وَمَا هِيَ بِعَوْرَةٍ﴾ من قول المنافقين، فيكون في ذلك تناقض وفساد للمعنى"
+   }
+  ]
+ },
+ {
+  "id": "iwajan-qayyiman",
+  "group": "qalb",
+  "title": "*'Iwajan, qayyiman*: why does Hafs make a brief silence here?",
+  "hook": "Two words one after the other: if they stick together, the crooked becomes straight",
+  "verses": [
+   {
+    "ref": "18:1-2",
+    "quote": "الْحَمْدُ لِلَّهِ الَّذِي أَنْزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ وَلَمْ يَجْعَلْ لَهُ عِوَجًا قَيِّمًا لِيُنْذِرَ بَأْسًا شَدِيدًا مِنْ لَدُنْهُ"
+   }
+  ],
+  "cut": {
+   "ref": "18:1-2",
+   "quote": "وَلَمْ يَجْعَلْ لَهُ عِوَجًا قَيِّمًا لِيُنْذِرَ بَأْسًا شَدِيدًا مِنْ لَدُنْهُ",
+   "stops": [
+    {
+     "at": "وَلَمْ يَجْعَلْ لَهُ عِوَجًا",
+     "ok": true,
+     "m": "Here is the place to separate. The denial of any flaw in the Qur'an has ended, and *qayyiman*, \"straight,\" is a new word affirming its perfection."
+    },
+    {
+     "at": "وَلَمْ يَجْعَلْ لَهُ عِوَجًا قَيِّمًا",
+     "ok": false,
+     "m": "If you stick *'iwajan*, \"deviance,\" to *qayyiman*, \"straight,\" without separating them and then go silent here, the words become as if they described the deviance as upright and straight, and that is a contradiction."
+    }
+   ]
+  },
+  "body": "The start of Surah Al-Kahf (The Cave) praises Allah for sending down the Qur'an, and describes it with two qualities: {{18:1|and has not made therein any deviance}}, there's no crookedness or flaw in it. Then {{18:2|[He has made it] straight}}, upright to the utmost.\n\nThe problem is that *'iwajan*, \"deviance,\" and *qayyiman*, \"straight,\" come right after each other. And if you recite them stuck together, the listener hears it as if *qayyiman* described *'iwajan*: a straight crookedness! Ibn 'Uthaymeen says you must stop on \"and has not made therein any deviance,\" because if you joined it there would be a contradiction in the speech: how can crookedness be straight?\n\nAnd here there's something special in the transmission of Hafs from 'Asim, which most of our mushafs follow: Hafs makes a brief silence (*saktah*) on *'iwajan* without taking a breath, then carries on with *qayyiman*. Al-Shinqiti explains the wisdom: it signals that *qayyiman* isn't connected to *'iwajan* in meaning, and that it is in the accusative by an implied verb, as if the full sense were: He made it straight. (Saheeh International supplies that verb: \"[He has made it] straight.\")\n\nAnd *saktah* is different from *waqf*. In *waqf* you cut off your voice and take a breath, and in *saktah* you cut off your voice for a very short moment without a breath. So if you see in your mushaf a small *sin* above *'iwajan*, that's the mark of this brief silence.\n\nIbn 'Uthaymeen points out a beautiful order in the ayah: denying the flaw first, then affirming the perfection. Like someone who cleans a place before decorating it.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "You must stop on His words {{18:1|and has not made therein any deviance}}; because if you joined it, there would be a contradiction in the speech",
+    "r": "18:1",
+    "q_ar": "يجب الوقوف على قوله: ﴿وَلَمْ يَجْعَلْ لَهُ عِوَجًا﴾؛ لأنك لو وصلت لصار في الكلام تناقض"
+   },
+   {
+    "b": "adwa",
+    "q": "And Hafs from 'Asim read this word, when joining, as 'iwajan with a brief silence on the alif that replaces the tanwin, without taking a breath, to signal that qayyiman is not connected to 'iwajan in meaning",
+    "r": "18:1",
+    "q_ar": "وَقَرَأ هَذا الحَرْفَ حَفْصٌ عَنْ عاصِمٍ في الوَصْلِ عِوَجًا بِالسَّكْتِ عَلى الألِفِ المُبْدَلَةِ مِنَ التَّنْوِينِ سَكْتَةً يَسِيرَةً مِن غَيْرِ تَنَفُّسٍ، إشْعارًا بِأنَّ قَيِّمًا لَيْسَ مُتَّصِلًا بِـ عِوَجًا في المَعْنى"
+   }
+  ],
+  "flag": "السكت على «عوجا» لحفص منقول عن الشنقيطي، وعلامة السين الصغيرة من مصطلح مصحف المدينة، تأكد من معاني الرموز من مقدمة مصحف المدينة."
+ },
+ {
+  "id": "wama-yalamu-tawilahu-waqfa",
+  "group": "wajhan",
+  "title": "\"Except Allah\" or {{3:7|those firm in knowledge}}: where do you go silent?",
+  "hook": "One ayah, and two pauses, each of them held by great scholars of the early generations",
+  "verses": [
+   {
+    "ref": "3:7",
+    "quote": "وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ"
+   }
+  ],
+  "cut": {
+   "ref": "3:7",
+   "quote": "وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ",
+   "stops": [
+    {
+     "at": "وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ",
+     "ok": true,
+     "m": "Knowing the *ta'wil* here belongs to Allah alone, in the sense of the real outcome of things whose knowledge He kept to Himself, and \"those firm in knowledge\" begins new speech: they say, \"We believe in it.\" Al-Qurtubi says this is the view of most scholars."
+    },
+    {
+     "at": "وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ وَالرَّاسِخُونَ فِي الْعِلْمِ",
+     "ok": true,
+     "m": "\"Those firm in knowledge\" are joined to the name of Allah, so they know the *ta'wil* in the sense of explanation and understanding the meaning, and along with their knowledge they say, \"We believe in it.\" This is the view of Mujahid, and many exegetes followed him."
+    }
+   ]
+  },
+  "body": "This is one of the most famous ayahs where the meaning changes with the pause, and both pauses were held by scholars of the early generations. So it isn't an example of wrong and right; it's an example of two pauses, each with a meaning.\n\nThe first pause is at \"except Allah\": {{3:7|And no one knows its [true] interpretation except Allah}}. Al-Qurtubi says that the view of most scholars is that the complete stop is here, and that what follows, {{3:7|But those firm in knowledge say, \"We believe in it}}, is new speech, and this is reported from Ibn Mas'ud, Ubayy ibn Ka'b, Ibn 'Abbas and 'A'ishah, may Allah be pleased with them. Al-Tabari chooses this view, and for him *ta'wil* (تأويل) here means the real outcome of things whose knowledge Allah kept to Himself, like the time the Hour will come, and the merit of {{3:7|those firm in knowledge}} is that they know Allah is the One who knows that. The Saheeh translation you see follows this pause.\n\nThe second pause is at \"and those firm in knowledge\" (*wa al-rasikhuna fi al-'ilm*). Ibn Kathir mentions that some stop here, and that many exegetes and scholars of usul followed them, saying that Allah would not address people with something they cannot understand. And he reports from Mujahid: those firm in knowledge know its *ta'wil* and say, \"We believe in it.\" On this view the sentence reads: no one knows its interpretation except Allah and those firm in knowledge, who say, \"We believe in it.\" And *ta'wil* here means explanation and understanding the meaning.\n\nSo the difference between the two pauses comes down to the meaning of the word *ta'wil*: if it is the hidden reality of things, only Allah knows it; if it is explaining the meaning, the firmly grounded scholars know it too. In the mushaf, on \"except Allah\" there is the mark *qila* (قلى), meaning stopping is preferred. And you'll find the detail of what *ta'wil*, the precise and the unspecific mean in the section \"The precise and the unspecific.\"",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And the view of most scholars is that the complete stop in this ayah is only at His words, exalted is He, {{3:7|And no one knows its [true] interpretation except Allah}}, and that what comes after it is the start of other speech",
+    "r": "3:7",
+    "q_ar": "وَمَذْهَبُ أَكْثَرِ الْعُلَمَاءِ أَنَّ الْوَقْفَ التَّامَّ فِي هَذِهِ الْآيَةِ إِنَّمَا هُوَ عِنْدَ قَوْلِهِ تَعَالَى: \"وَما يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ\" وَأَنَّ مَا بَعْدَهُ اسْتِئْنَافُ كَلَامٍ آخَرَ"
+   },
+   {
+    "b": "tabari",
+    "q": "As for {{3:7|those firm in knowledge}}, they say, {{3:7|\"We believe in it. All [of it] is from our Lord.\"}}: they do not know that, but the merit of their knowledge in it over others is knowing that Allah is the One who knows that",
+    "r": "3:7",
+    "q_ar": "وأما الراسخون في العلم فيقولون:\"آمنا به، كل من عند ربنا\" - لا يعلمون ذلك، ولكن فَضْل عِلمهم في ذلك على غيرهم، العلمُ بأن الله هو العالم بذلك"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And among them are those who stop on His words {{3:7|those firm in knowledge}}, and many exegetes and scholars of usul followed them, and they said: addressing people with what cannot be understood is far-fetched",
+    "r": "3:7",
+    "q_ar": "وَمِنْهُمْ مَنْ يَقِفُ عَلَى قَوْلِهِ: ﴿وَالرَّاسِخُونَ فِي الْعِلْمِ﴾ وَتَبِعَهُمْ كَثِيرٌ مِنَ الْمُفَسِّرِينَ وَأَهْلِ الْأُصُولِ، وَقَالُوا: الْخِطَابُ بِمَا لَا يُفْهَمُ بَعِيدٌ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And Ibn Abi Najih said, from Mujahid: those firm in knowledge know its interpretation and say, \"We believe in it\"",
+    "r": "3:7",
+    "q_ar": "وَقَالَ ابْنُ أَبِي نَجِيحٍ، عَنْ مُجَاهِدٍ: وَالرَّاسِخُونَ فِي الْعِلْمِ يَعْلَمُونَ تَأْوِيلَهُ وَيَقُولُونَ آمَنَّا بِهِ"
+   }
+  ],
+  "flag": "خلاف معتبر بين السلف في الوقف ومعنى التأويل، عرضت القولين بمن قال بهما (القرطبي: أكثر العلماء، والطبري على الوقف عند لفظ الجلالة؛ ومجاهد وكثير من المفسرين كما ينقل ابن كثير على الوصل) بلا ترجيح. حذفت الاعتماد على ابن عاشور هنا لأن التأويل عنده يشمل تأويل المتشابه بمعنى الخلف. الجمع بين القولين وكلام الصفات مفصل في قسم المحكم والمتشابه فلم أكرره."
+ },
+ {
+  "id": "arbaina-sana",
+  "group": "wajhan",
+  "title": "Forty years: on the prohibition, or on the wandering?",
+  "hook": "A pause before \"forty years\" or after it, and each one draws a different fate for the Children of Israel",
+  "verses": [
+   {
+    "ref": "5:26",
+    "quote": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ أَرْبَعِينَ سَنَةً يَتِيهُونَ فِي الْأَرْضِ"
+   }
+  ],
+  "cut": {
+   "ref": "5:26",
+   "quote": "فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ أَرْبَعِينَ سَنَةً يَتِيهُونَ فِي الْأَرْضِ",
+   "stops": [
+    {
+     "at": "فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ",
+     "ok": true,
+     "m": "The prohibition on them has no time limit, and the forty years are the length of the wandering. So those who said \"we will not enter it\" never entered it, and their children entered it."
+    },
+    {
+     "at": "فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ أَرْبَعِينَ سَنَةً",
+     "ok": true,
+     "m": "The prohibition itself is limited to forty years, and after it the land opened to whoever of them was left. This is al-Tabari's choice."
+    }
+   ]
+  },
+  "body": "The story: Moses (Musa), peace be upon him, ordered his people to enter the Holy Land, and they refused and said: {{5:24|indeed we will not enter it, ever, as long as they are within it}}. So Allah's ruling came: {{5:26|it is forbidden to them for forty years [in which] they will wander throughout the land}}. And *yatihun* (يتيهون), \"they will wander,\" means walking about lost, not finding their way.\n\nThe question: what is \"forty years\" (*arba'ina sanah*) tied to? Al-Qurtubi presents two views, and each view has its pause. The first is the view of al-Hasan and Qatadah: the forty years are the time of the wandering, and the stop is on *'alayhim*, \"to them.\" So the land is forbidden to them for good, and they wander for forty years, and none of them entered it; their children entered it after them.\n\nThe second is the view of al-Rabi' ibn Anas and others: the forty years are the time of the prohibition, and the stop is on \"forty years.\" So the prohibition is limited to forty years, and then they wander. And on this view, those of them who were left after the forty years entered it.\n\nAl-Tabari clearly prefers the second view, and says that the most correct is that \"forty\" is governed by the prohibition, and that the prohibition covered the whole people during that period: none of them entered it until the years were over, then permission was given to whoever was left of them and to their descendants. The Saheeh translation, \"forbidden to them for forty years,\" reads it the same way.\n\nIn the mushaf you'll see three dots over *'alayhim* and three over *sanah*. This is the mark of *mu'anaqah*, \"embracing\": you stop on only one of them, not both. Because if you stopped on both, \"forty years\" would be left hanging on its own.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "\"Forty\" is an adverb of time for the wandering, in the view of al-Hasan and Qatadah; they said: and none of them entered it. So the stop on this view is on \"to them\"",
+    "r": "5:26",
+    "q_ar": "أَرْبَعِينَ\" ظَرْفَ زَمَانٍ لِلتِّيهِ، فِي قَوْلِ الْحَسَنِ وَقَتَادَةَ، قَالَا: وَلَمْ يَدْخُلْهَا أَحَدٌ مِنْهُمْ، فَالْوَقْفُ عَلَى هَذَا عَلَى \"عَلَيْهِمْ\""
+   },
+   {
+    "b": "qurtubi",
+    "q": "And al-Rabi' ibn Anas and others said: \"forty years\" is an adverb for the prohibition, so the stop on this view is on \"forty years\"",
+    "r": "5:26",
+    "q_ar": "وَقَالَ الرَّبِيعُ ابن أَنَسٍ وَغَيْرُهُ: إِنَّ \"أَرْبَعِينَ سَنَةً\" ظَرْفٌ لِلتَّحْرِيمِ، فَالْوَقْفُ عَلَى هَذَا عَلَى \"أَرْبَعِينَ سَنَةً\""
+   },
+   {
+    "b": "tabari",
+    "q": "And the more correct of the two views on that, in my opinion, is the view of whoever said that \"forty\" is governed by \"the prohibition,\" and that His words {{5:26|it is forbidden to them for forty years}} are meant for all the people of Moses",
+    "r": "5:26",
+    "q_ar": "وأولى القولين في ذلك عندي بالصواب، قولُ من قال: إن\"الأربعين\" منصوبة بـ\"التحريم\"= وإنّ قوله:\"محرمة عليهم أربعين سنة\"، معنيٌّ به جميع قوم موسى"
+   }
+  ],
+  "flag": "تركت التفاصيل الإسرائيلية في قصة التيه (أسماء الجبابرة وأوصافهم). معنى علامة المعانقة من مصطلح مصحف المدينة، تأكد من معاني الرموز من مقدمة مصحف المدينة."
+ },
+ {
+  "id": "la-rayba-fih",
+  "group": "wajhan",
+  "title": "{{2:2|about which there is no doubt, a guidance}}: a pause before \"about it\" or after it",
+  "hook": "The word *fihi*, \"in it,\" can go with what comes before it or with what comes after it, and each choice gives you a correct sentence",
+  "verses": [
+   {
+    "ref": "2:2",
+    "quote": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِلْمُتَّقِينَ"
+   }
+  ],
+  "cut": {
+   "ref": "2:2",
+   "quote": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِلْمُتَّقِينَ",
+   "stops": [
+    {
+     "at": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ",
+     "ok": true,
+     "m": "\"No doubt,\" that is, there is no doubt about that. Then you begin: \"in it is guidance for those conscious of Allah,\" that is, in this Book there is guidance for them. This stop is reported from Nafi' and 'Asim."
+    },
+    {
+     "at": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ",
+     "ok": true,
+     "m": "This is the well-known one: no doubt about this Book. Then you begin: \"a guidance for those conscious of Allah,\" that is, the Book itself is the guidance."
+    }
+   ]
+  },
+  "body": "The second ayah in the mushaf, and it has a lovely example. The word *fihi* (فيه), \"in it\" or \"about it,\" stands in the text between *la rayb*, \"no doubt,\" and *hudan li al-muttaqin*, \"a guidance for those conscious of Allah,\" and you can make it go with what comes before it or with what comes after it.\n\nThe well-known pause is after *fihi*: {{2:2|This is the Book about which there is no doubt}}, then {{2:2|a guidance for those conscious of Allah}}. Al-Alusi says this is the well-known one, and on it the Book itself is guidance. As if the ayah says: this Book has no doubt in it, and it is itself guidance. And describing a thing as \"guidance\" (*huda*) instead of \"guiding\" (*hadi*) has strength in it, like when you say about a generous person: he is generosity itself. The Saheeh translation follows this pause.\n\nThe second pause is after *la rayb*: \"This is the Book, no doubt,\" then *fihi hudan li al-muttaqin*, \"in it is guidance for those conscious of Allah.\" Al-Alusi reports this stop from Nafi' and 'Asim, and says the rest of the sentence is left unsaid here, as if the meaning were: no doubt about that. Then you begin a new sentence: in it is guidance for those conscious of Allah.\n\nAnd Ibn 'Ashur shows that, on one of the ways of parsing it, the meaning comes close on both pauses, so the difference is more in the way it's presented than a difference in the core meaning. On the first, the Book is the guidance; on the second, the guidance is found in it, and both are true.\n\nIn your mushaf you'll find three dots over *rayb* and three over *fihi*. This is the mark of *mu'anaqah*: stop on one of them, and don't stop on both.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "And the stop on \"about it\" is the well-known one, and on it the Book itself is guidance, and that has been repeated in the Revelation. And from Nafi' and 'Asim the stop is on \"no doubt,\" and there is no doubt that the predicate is omitted",
+    "r": "2:2",
+    "q_ar": "والوَقْفُ عَلى (فِيهِ)، هو المَشْهُورُ، وعَلَيْهِ يَكُونُ الكِتابُ نَفْسُهُ هُدًى، وقَدْ تَكَرَّرَ ذَلِكَ في التَّنْزِيلِ، وعَنْ نافِعٍ وعاصِمٍ الوَقْفُ عَلى ﴿لا رَيْبَ﴾، ولا رَيْبَ في حَذْفِ الخَبَرِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And by this way too the meaning can be the same for whoever stops on \"about it\" and for whoever stops on \"doubt\"",
+    "r": "2:2",
+    "q_ar": "وبِهَذا الوَجْهِ أيْضًا يَتَسَنّى اتِّحادُ المَعْنى عِنْدَ الوَقْفِ لَدى مَن وقَفَ عَلى ”فِيهِ“ ولَدى مَن وقَفَ عَلى ”رَيْبَ“"
+   }
+  ],
+  "flag": "نسبة الوقف على «لا ريب» إلى نافع وعاصم كما ينقلها الآلوسي. علامة المعانقة من مصطلح مصحف المدينة، تأكد من معاني الرموز من مقدمة مصحف المدينة."
+ },
+ {
+  "id": "min-marqadina-hadha",
+  "group": "wajhan",
+  "title": "{{36:52|from our sleeping place?\" \"This}}: is \"this\" for their sleeping place, or for the promise of the Most Merciful?",
+  "hook": "The word *hadha*, \"this,\" can be the end of their question, or the start of the answer to them",
+  "verses": [
+   {
+    "ref": "36:52",
+    "quote": "قَالُوا يَا وَيْلَنَا مَنْ بَعَثَنَا مِنْ مَرْقَدِنَا هَٰذَا مَا وَعَدَ الرَّحْمَٰنُ وَصَدَقَ الْمُرْسَلُونَ"
+   }
+  ],
+  "cut": {
+   "ref": "36:52",
+   "quote": "يَا وَيْلَنَا مَنْ بَعَثَنَا مِنْ مَرْقَدِنَا هَٰذَا مَا وَعَدَ الرَّحْمَٰنُ وَصَدَقَ الْمُرْسَلُونَ",
+   "stops": [
+    {
+     "at": "يَا وَيْلَنَا مَنْ بَعَثَنَا مِنْ مَرْقَدِنَا",
+     "ok": true,
+     "m": "Their question has ended. And after it comes a complete sentence: {{36:52|This is what the Most Merciful had promised}}, that is, what you see. Al-Nahhas calls this stop the complete one."
+    },
+    {
+     "at": "يَا وَيْلَنَا مَنْ بَعَثَنَا مِنْ مَرْقَدِنَا هَٰذَا",
+     "ok": true,
+     "m": "\"This\" describes their sleeping place: \"from this sleeping place of ours.\" Then you begin: \"what the Most Merciful promised,\" in the sense that what raised you is the promise of the Most Merciful."
+    }
+   ]
+  },
+  "body": "The scene is the Day of Resurrection: people who used to deny the resurrection get up from their graves terrified, saying: {{36:52|O woe to us! Who has raised us up from our sleeping place?}} And *marqad* (مرقد) is the place of lying down and sleeping, as if they thought the graves had been a nap.\n\nAfter it comes the word *hadha* (هذا), \"this,\" and it is the one the two pauses are about. Al-Qurtubi reports from al-Nahhas that the complete stop is on \"from our sleeping place,\" and \"this\" begins a new sentence: {{36:52|This is what the Most Merciful had promised, and the messengers told the truth}}. That is, what you see now is what the Most Merciful promised. The Saheeh translation follows this pause.\n\nAnd al-Qurtubi says you may also stop on *min marqadina hadha*, \"from this sleeping place of ours,\" so that \"this\" describes the sleeping place, and you begin *ma wa'ada al-rahman*, in the sense: what raised you is what the Most Merciful promised, that is, His promise. And al-Alusi reports that al-Zajjaj allowed this way.\n\nAnd on the first pause, who said \"This is what the Most Merciful had promised\"? The exegetes differed. Ibn 'Ashur mentions that some made it the words of the angels answering their question, and al-Alusi mentions that it may be the words of the disbelievers themselves: they remembered what they had heard from the messengers and answered themselves, or answered one another. So the pause here opens the scene to you in more than one picture.\n\nIn the mushaf, on *marqadina* there is the mark *qila*, meaning stopping is preferred, and with it a mark of *sakt* (a short silent pause without taking a breath) for Hafs.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And you may stop on \"from this sleeping place of ours,\" putting \"this\" in the genitive as following \"the sleeping place,\" and begin: \"what the Most Merciful promised,\" in the sense that what raised you is what the Most Merciful promised",
+    "r": "36:52",
+    "q_ar": "وَيَجُوزُ أَنْ تَقِفَ عَلَى مَرْقَدِنَا هَذَا \"فَتَخْفِضَ هَذَا عَلَى الْإِتْبَاعِ لِلْمَرْقَدِ، وَتَبْتَدِئَ:\" مَا وَعَدَ الرَّحْمَنُ \"عَلَى مَعْنَى بَعَثَكُمْ مَا وَعَدَ الرَّحْمَنُ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The complete stop is on {{36:52|from our sleeping place}}, and \"this\" is in the nominative as the subject, and its predicate is \"what the Most Merciful promised\"",
+    "r": "36:52",
+    "q_ar": "التَّمَامُ عَلَى\" مِنْ مَرْقَدِنا \"وَ\" هَذَا \"فِي مَوْضِعٍ رَفَعٍ بِالِابْتِدَاءِ وَخَبَرُهُ\" مَا وَعَدَ الرَّحْمنُ\""
+   },
+   {
+    "b": "alusi",
+    "q": "This answer is from the disbelievers, in that they answered themselves when they remembered what they had heard from the messengers",
+    "r": "36:52",
+    "q_ar": "هَذا الجَوابُ مِن قِبَلِ الكُفّارِ عَلى أنَّهم أجابُوا أنْفُسَهم حَيْثُ تَذَكَّرُوا ما سَمِعُوهُ مِنَ المُرْسَلِينَ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And among the exegetes are those who made His words {{36:52|This is what the Most Merciful had promised, and the messengers told the truth}} the words of the angels, answering with it what the disbelievers said",
+    "r": "36:52",
+    "q_ar": "ومِنَ المُفَسِّرِينَ مَن جَعَلَ قَوْلَهُ ﴿هَذا ما وعَدَ الرَّحْمَنُ وصَدَقَ المُرْسَلُونَ﴾ مِن كَلامِ المَلائِكَةِ يُجِيبُونَ بِهِ قَوْلَ الكُفّارِ"
+   }
+  ],
+  "flag": "مشهد من يوم القيامة، اقتصرت على ألفاظ الآية. القائل خلاف بين المفسرين ذكرته. السكت على «مرقدنا» لحفص مأخوذ من علامة السكت في نص المصحف العثماني عندنا، والآلوسي يذكر رواية عن حفص بالوقف على «هذا» لم أذكرها لغموضها، تأكد من الرموز من مقدمة مصحف المدينة."
+ },
+ {
+  "id": "la-tathriba-alaykum",
+  "group": "wajhan",
+  "title": "{{12:92|No blame will there be upon you today}}: whose is \"today\"?",
+  "hook": "Joseph (Yusuf), peace be upon him, forgives his brothers. But does the word \"today\" go with the reproach or with the forgiveness?",
+  "verses": [
+   {
+    "ref": "12:92",
+    "quote": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ يَغْفِرُ اللَّهُ لَكُمْ وَهُوَ أَرْحَمُ الرَّاحِمِينَ"
+   }
+  ],
+  "cut": {
+   "ref": "12:92",
+   "quote": "لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ يَغْفِرُ اللَّهُ لَكُمْ وَهُوَ أَرْحَمُ الرَّاحِمِينَ",
+   "stops": [
+    {
+     "at": "لَا تَثْرِيبَ عَلَيْكُمُ",
+     "ok": true,
+     "m": "No blame upon you. Then: \"today Allah will forgive you,\" news that the forgiveness has happened today. Al-Akhfash allowed it, and some said this would need revelation."
+    },
+    {
+     "at": "لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ",
+     "ok": true,
+     "m": "No blame upon you today. Then: {{12:92|Allah will forgive you}}, a prayer for them to be forgiven. This is what most of the reciters follow."
+    }
+   ]
+  },
+  "body": "One of the most beautiful moments in the Qur'an: the brothers of Joseph (Yusuf), peace be upon him, discover that the powerful man in front of them is their brother whom they threw into the well, and they confess: {{12:91|and indeed, we have been sinners}}. So he answers them: {{12:92|No blame will there be upon you today. Allah will forgive you}}. And *tathrib* (تثريب) is reproaching and blaming, that is: I won't blame you or shame you.\n\nThe word *al-yawm*, \"today,\" sits between two sentences, and it has two pauses. The first is after it: *la tathriba 'alaykum al-yawm*, \"no blame upon you today,\" then *yaghfiru Allahu lakum*, \"may Allah forgive you,\" as a prayer. Abu Hayyan says that most reciters stopped on \"today\" and began \"Allah will forgive you\" as a prayer, and he reports from Ibn 'Atiyyah that this stop is stronger in meaning. The Saheeh translation follows this pause.\n\nAnd the second is before it: \"no blame upon you,\" then *al-yawma yaghfiru Allahu lakum*, \"today Allah forgives you.\" Al-Qurtubi reports that al-Akhfash allowed this stop, but says the first is the one in use, because stopping on \"upon you\" and beginning with \"today Allah forgives you\" states for certain that forgiveness happened that day, and that can only come through revelation. And al-Alusi reports that some explained it by Joseph, peace be upon him, being a prophet who may have been given revelation about it.\n\nSo the reader can stop either way, and the better known is stopping on \"today.\" And either way the scene itself doesn't change: Joseph, peace be upon him, is in the strongest position, able to punish them, and he chooses to forgive and pray for them.\n\nIn the mushaf, on *al-yawm* there is the mark *sala* (صلى): stopping is allowed and joining is better. That is, the mushaf doesn't stop you pausing here, but it prefers that you join, and joining itself leaves both readings possible.",
+  "src": [
+   {
+    "b": "bahr",
+    "q": "And for that reason most of the reciters stopped on His words \"today,\" and began with {{12:92|Allah will forgive you}} as a prayer",
+    "r": "12:92",
+    "q_ar": "ولِذَلِكَ وقَفَ عَلى قَوْلِهِ: (اليَوْمَ) أكْثَرُ القُرّاءِ، وابْتَدَءُوا بِـ ﴿يَغْفِرُ اللَّهُ لَكُمْ﴾ عَلى جِهَةِ الدُّعاءِ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And al-Akhfash allowed the stop on \"upon you,\" but the first is the one in use, for in stopping on \"upon you\" and beginning with \"today Allah forgives you\" there is a firm statement of forgiveness on that day",
+    "r": "12:92",
+    "q_ar": "وَأَجَازَ الْأَخْفَشُ الْوَقْفَ عَلَى \"عَلَيْكُمُ\" وَالْأَوَّلُ هُوَ الْمُسْتَعْمَلُ، فَإِنَّ فِي الْوَقْفِ عَلَى \"عَلَيْكُمُ\" والابتداء ب \"الْيَوْمَ يَغْفِرُ اللَّهُ لَكُمْ\" جزم بِالْمَغْفِرَةِ فِي الْيَوْمِ"
+   },
+   {
+    "b": "alusi",
+    "q": "Because he, peace be upon him, may have been given revelation about that; and you know that most of the reciters stop on \"today\"",
+    "r": "12:92",
+    "q_ar": "لِأنَّهُ عَلَيْهِ السَّلامُ قَدْ أُوحِيَ إلَيْهِ بِذَلِكَ وأنْتَ تَعْلَمُ أنَّ أكْثَرَ القُرّاءِ عَلى الوَقْفِ عَلى ( اليَوْمَ )"
+   }
+  ],
+  "flag": "رمي يوسف في البئر من السورة نفسها (الجب). الترجيح منقول: أبو حيان عن ابن عطية والقرطبي على الوقف على «اليوم»."
+ },
+ {
+  "id": "qulillah-shahid",
+  "group": "wajhan",
+  "title": "{{6:19|Say, \"Allah is witness}}: an answer in one word or a whole sentence",
+  "hook": "A question: what thing is greatest in testimony? And you can hear the answer as one word, or as a sentence",
+  "verses": [
+   {
+    "ref": "6:19",
+    "quote": "قُلْ أَيُّ شَيْءٍ أَكْبَرُ شَهَادَةً قُلِ اللَّهُ شَهِيدٌ بَيْنِي وَبَيْنَكُمْ"
+   }
+  ],
+  "cut": {
+   "ref": "6:19",
+   "quote": "قُلْ أَيُّ شَيْءٍ أَكْبَرُ شَهَادَةً قُلِ اللَّهُ شَهِيدٌ بَيْنِي وَبَيْنَكُمْ وَأُوحِيَ إِلَيَّ هَٰذَا الْقُرْآنُ",
+   "stops": [
+    {
+     "at": "قُلْ أَيُّ شَيْءٍ أَكْبَرُ شَهَادَةً قُلِ اللَّهُ",
+     "ok": true,
+     "m": "The answer is one word: Allah, that is, Allah is greatest in testimony. Then a new sentence: He is witness between me and you."
+    },
+    {
+     "at": "قُلْ أَيُّ شَيْءٍ أَكْبَرُ شَهَادَةً قُلِ اللَّهُ شَهِيدٌ بَيْنِي وَبَيْنَكُمْ",
+     "ok": true,
+     "m": "The answer is a whole sentence: {{6:19|Allah is witness between me and you}}. And if Allah is the witness, then there is no one greater in testimony than Him."
+    }
+   ]
+  },
+  "body": "The Prophet ﷺ faces people who call him a liar, and the command came: {{6:19|Say, \"What thing is greatest in testimony?\"}} A question waiting for an answer. And the answer: {{6:19|Say, \"Allah is witness between me and you}}.\n\nNow where do you stop? Ibn 'Uthaymeen sets out the ways of parsing it, and says that stopping on any word depends on these ways. The first way: *qul Allah*, \"Say: Allah,\" is a complete answer in one word, and the understood meaning is: Allah is greatest in testimony, matching the question. Then you begin *shahidun bayni wa baynakum*, \"witness between me and you,\" that is, He is witness between me and you. On this way you stop on *qul Allah*.\n\nThe second way: \"Allah\" is the subject and its predicate is *shahid*, \"witness,\" so you read it as one sentence: {{6:19|Say, \"Allah is witness between me and you}}. And the meaning: if Allah Himself is witness between me and you, then who is greater than Him? No one.\n\nAnd the lovely thing is that Ibn 'Uthaymeen says these ways, however varied, don't go beyond one meaning: Allah is greater in testimony than everything. So both pauses are correct, and the difference is in the way you reach the meaning: once as a short decisive answer, and once as a sentence that carries the answer and the proof together.\n\nIn the mushaf, on *qul Allah* there is the mark *sala*, meaning joining is better and stopping is allowed. And this example shows you that both pauses can be correct, and the mark only points you to the better one.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "These ways of parsing are what stopping on any word depends on (...) \"Say: Allah,\" we stop on this; and there is another way, separate from these ways, that the noble name is a subject whose predicate is \"witness\"",
+    "r": "6:19",
+    "q_ar": "هذه الأوجه في الإعراب يتوقف عليها الوقوف على أي كلمة (...) ﴿قُلِ اللَّهُ﴾ نقف على هذا، فيه وجه آخر منفصل عن هذه الوجوه أن يكون الاسم الكريم مبتدأ خبره شهيد"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "All these ways, however varied, do not go beyond the meaning being: Allah is greater in testimony than everything",
+    "r": "6:19",
+    "q_ar": "كل هذه الأوجه مهما تنوعت لا تعدو أن يكون المعنى الله أكبر شهادة من كل شيء"
+   }
+  ]
+ },
+ {
+  "id": "alamat-allazim",
+  "group": "rumuz",
+  "title": "The small *mim*: a necessary stop, and don't join here",
+  "hook": "A small *mim* over a word in your mushaf means: if you join, the meaning may be turned upside down",
+  "verses": [
+   {
+    "ref": "5:51",
+    "quote": "لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَىٰ أَوْلِيَاءَ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ"
+   },
+   {
+    "ref": "6:36",
+    "quote": "إِنَّمَا يَسْتَجِيبُ الَّذِينَ يَسْمَعُونَ وَالْمَوْتَىٰ يَبْعَثُهُمُ اللَّهُ"
+   }
+  ],
+  "body": "Open the Madinah mushaf that's in most homes, and you'll find small letters over some words. These aren't part of the Qur'an itself; they are marks the scholars put there to help the reader know where to stop. And the strongest of them is the small *mim* (م), and it means the necessary stop (*al-waqf al-lazim*).\n\nThe necessary stop means that if you joined here with what comes after it, the listener might understand a meaning other than the one intended. And its places are few. Like {{6:36|Only those who hear will respond}} before \"But the dead,\" and {{10:65|And let not their speech grieve you}} before {{10:65|Indeed, honor [due to power] belongs to Allah entirely}}, and {{5:73|Allah is the third of three}} before {{5:73|And there is no god except one God}}. We've seen all of them in the entries of this section.\n\nAnd take a new example: {{5:51|do not take the Jews and the Christians as allies. They are [in fact] allies of one another}}. Ibn 'Uthaymeen says it is better to stop after the first \"allies,\" because if you joined, you would make \"they are allies of one another\" a clause describing their state, as if the prohibition were limited: don't take them as allies only while they are in that state. Then he said: I think it has \"necessary stop\" written on it. And indeed the mark is there. See how the shaykh reached the mark from the meaning, not the other way round.\n\nAnd the opposite of the *mim* is the mark *la* (لا), and it means stopping is not allowed here, because the speech before it is incomplete and is only finished by what comes after it.\n\nAnd Ibn 'Uthaymeen in another place points out that the matter comes down to the reader understanding the meaning before the symbols, and says that some of the symbols are mistaken. So the mark is a guide that helps you, and the meaning is what counts.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "So it is better to stop; because if you said {{5:51|do not take the Jews and the Christians as allies. They are [in fact] allies of one another}}, you would make the sentence describe their state, meaning: do not take them in this state. So for that reason, I think it has written on it: necessary stop",
+    "r": "5:51",
+    "q_ar": "فالأولى أن تقف؛ لأنك إذا قلت: ﴿لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَى أَوْلِيَاءَ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ﴾ جعلت الجملة حالية، يعني لا تتخذوهم في هذه الحال، فلذلك، أظن مكتوب عليها: وقف لازم"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And this is a matter that needs a person's understanding, not the symbols found in the printed copies, the mushaf; because some of the symbols are mistaken",
+    "r": "5:41",
+    "q_ar": "وهذه مسألة تحتاج إلى فهم الإنسان لا إلى الرموز الموجودة في المطبوعات؛ المصحف؛ لأن بعض الرموز خطأ"
+   }
+  ],
+  "flag": "معاني الرموز (م للوقف اللازم، لا للممنوع) من مصطلح مصحف المدينة وليست في المصادر صراحة، تأكد من معاني الرموز من مقدمة مصحف المدينة. مواضع الميم المذكورة (5:51، 6:36، 10:65، 5:73) تحققت منها في نص المصحف العثماني (رواية حفص) المتاح عندنا. علامة «لا» غير موجودة في النص الرقمي المتاح فلم أتحقق من مواضعها. قول ابن عثيمين إن بعض الرموز خطأ منقول كما قاله."
+ },
+ {
+  "id": "jim-sala-qala",
+  "group": "rumuz",
+  "title": "*Jim*, *sala* and *qila*: when you have the choice",
+  "hook": "Three small marks that tell you: you can stop and you can join, but which is better?",
+  "verses": [
+   {
+    "ref": "28:68",
+    "quote": "وَرَبُّكَ يَخْلُقُ مَا يَشَاءُ وَيَخْتَارُ مَا كَانَ لَهُمُ الْخِيَرَةُ"
+   }
+  ],
+  "body": "Not all the marks in the mushaf are orders. Most of them give you a choice, and hint to you which is better. And three of them come up a lot.\n\nThe first is *jim* (ج), the permitted stop: you stop or you join, both are equal. It is one of the most widespread marks in the mushaf. The second is *sala* (صلى), written as a small *sad*, *lam* and *alif*, and it means joining is better, with stopping allowed. Like {{12:92|No blame will there be upon you today}} and {{6:19|Say, \"Allah is witness}}, which we saw in the entries on two pauses. And the third is *qila* (قلى), *qaf*, *lam* and *alif*, and it means stopping is better, with joining allowed, like {{3:7|And no one knows its [true] interpretation except Allah}}.\n\nAnd take an example of *qila* from Surah Al-Qasas: {{28:68|And your Lord creates what He wills and chooses; not for them was the choice}}. On \"and chooses\" (*wa yakhtar*) there is the mark *qila*. Why is stopping better? Because most exegetes, among them Ibn 'Abbas as Ibn 'Uthaymeen says, hold that *ma* (ما) here is negative: the creatures have no choice; choosing belongs to Allah alone. Ibn Kathir and Ibn 'Uthaymeen consider this view correct, and al-Qurtubi reports from al-Qushayri that it is the correct one because they all agree on stopping on \"and chooses.\" And there is a second view: al-Tabari rejected *ma* being negative and made it mean \"that which,\" that is, Allah chooses for His friendship what is best of His creation, and on this view you join. The Saheeh translation, \"not for them was the choice,\" follows the majority view, and so does the mark.\n\nSo the mark here isn't arbitrary; behind it is the exegetes' understanding of the sentence. And when you see *qila* or *sala*, ask yourself: what's the difference in meaning if I stop or join? This question alone opens a door of reflection for you.\n\nThe simple rule: *jim*, equal; *sala*, joining is better; *qila*, stopping is better. And in all three, you haven't made a mistake if you choose the other.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "Al-Qushayri said: the first is correct, because they all agree on stopping on His words \"and chooses\"",
+    "r": "28:68",
+    "q_ar": "قَالَ الْقُشَيْرِيُّ: الصَّحِيحُ الْأَوَّلُ لِإِطْبَاقِهِمْ [عَلَى] الْوَقْفِ عَلَى قَوْلِهِ \"وَيَخْتارُ\""
+   },
+   {
+    "b": "uthaymeen",
+    "q": "But most of the exegetes, and at their head Ibn 'Abbas, may Allah be pleased with them both, say: *ma* is negative",
+    "r": "28:68",
+    "q_ar": "ولكن أكثر المفسرين وعلى رأسهم ابن عباس رضي الله عنهما يقولون: إن ما نافية"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And the correct view is that it is negative, as Ibn Abi Hatim reported from Ibn 'Abbas and others too",
+    "r": "28:68",
+    "q_ar": "وَالصَّحِيحُ أَنَّهَا نَافِيَةٌ، كَمَا نَقَلَهُ ابْنُ أَبِي حَاتِمٍ، عَنِ ابْنِ عَبَّاسٍ وَغَيْرُهُ أَيْضًا"
+   },
+   {
+    "b": "tabari",
+    "q": "*Wa yakhtaru ma kana lahum al-khiyarah* (read as \"and chooses what is best for them\"): *ma* is in the accusative position, as the object of \"chooses,\" and it means \"that which\"",
+    "r": "28:68",
+    "q_ar": "﴿وَيَخْتَارُ مَا كَانَ لَهُمُ الْخِيَرَةُ﴾ في موضع نصب، بوقوع يختار عليها، وأنها بمعنى الذي"
+   }
+  ],
+  "flag": "معاني ج وصلى وقلى من مصطلح مصحف المدينة، تأكد من معاني الرموز من مقدمة مصحف المدينة. في 28:68 ذكرت القولين بمن قال بهما: النفي (ابن عباس وأكثر المفسرين، وصححه ابن كثير وابن عثيمين والقشيري) والموصولة (الطبري، ونقله عنه القرطبي). ابن عثيمين ينسب قول الموصولة بمعنى وجوب فعل الأصلح للمعتزلة، ولم أذكره لأن تقدير الطبري غير هذا المعنى."
+ },
+ {
+  "id": "almuanaqa",
+  "group": "rumuz",
+  "title": "*Mu'anaqah*: three dots repeated twice",
+  "hook": "Three dots over a word, and three over the one after it: stop on one, and leave the other",
+  "verses": [
+   {
+    "ref": "2:2",
+    "quote": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ هُدًى لِلْمُتَّقِينَ"
+   },
+   {
+    "ref": "5:26",
+    "quote": "فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ أَرْبَعِينَ سَنَةً يَتِيهُونَ فِي الْأَرْضِ"
+   }
+  ],
+  "body": "One of the strangest-looking marks: three small dots like a triangle over a word, and the same over a nearby word after it. This is called the mark of *mu'anaqah* (معانقة), \"embracing,\" as if the two places were embracing and you couldn't pull them apart.\n\nIt means: there are two places to stop, and you can stop on either one of them, but don't stop on both together. Why? Because the word between the two sets of dots needs to go with one side or the other. If you stopped before it and after it, it would be left hanging on its own with no meaning.\n\nThe most famous example is at the start of Al-Baqarah: {{2:2|This is the Book about which there is no doubt, a guidance for those conscious of Allah}}, with the dots over *rayb*, \"doubt,\" and over *fihi*, \"about it.\" If you stop on *la rayb*, \"no doubt,\" then *fihi* goes with \"a guidance for those conscious of Allah\": in it is guidance. And if you stop on *fihi*, it goes with \"no doubt\": no doubt about it. And Ibn 'Ashur shows that the meaning comes close on both pauses on one way of parsing it.\n\nAnd a second example in Al-Ma'idah: {{5:26|it is forbidden to them for forty years [in which] they will wander throughout the land}}, with the dots over *'alayhim*, \"to them,\" and over *sanah*, \"years.\" And \"forty years\" is the word in the middle: once it goes with the prohibition, and once with the wandering. And Abu al-Su'ud says that if you make the forty the time of the prohibition, the prohibition becomes temporary, not forever.\n\nSo *mu'anaqah* is really a whole difference in tafsir summed up, which the scholars condensed into six dots. And when you see it, remember that behind it are two correct meanings, and choose one.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And by this way too the meaning can be the same for whoever stops on \"about it\" and for whoever stops on \"doubt\"",
+    "r": "2:2",
+    "q_ar": "وبِهَذا الوَجْهِ أيْضًا يَتَسَنّى اتِّحادُ المَعْنى عِنْدَ الوَقْفِ لَدى مَن وقَفَ عَلى ”فِيهِ“ ولَدى مَن وقَفَ عَلى ”رَيْبَ“"
+   },
+   {
+    "b": "abusuud",
+    "q": "\"Forty years\": if it is made an adverb for \"forbidden,\" the prohibition is temporary, not forever",
+    "r": "5:26",
+    "q_ar": "أرْبَعِينَ سَنَةً﴾ إنْ جُعِلَ ظَرْفًا لِمُحَرَّمَةٍ يَكُونُ التَّحْرِيمُ مُوَقَّتًا لا مُؤَبَّدًا"
+   }
+  ],
+  "flag": "معنى علامة المعانقة وشكلها من مصطلح مصحف المدينة، تأكد من معاني الرموز من مقدمة مصحف المدينة. وجودها في الموضعين تحققت منه في نص المصحف العثماني المتاح."
+ }
+]

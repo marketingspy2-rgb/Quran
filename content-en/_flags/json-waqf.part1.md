@@ -1,0 +1,6 @@
+- [arabic] all cut.stops.N.m and bodies: the pause places are named in transliteration (e.g. *hum yunshirun*, *la rayb* / *fihi*, *al-yawm*, *min marqadina hadha*) and the change of meaning is explained in English. Where the alternative pause gives a reading that Saheeh does not translate, it is rendered in transliteration plus an English paraphrase, not as a token.
+- [other] 14.body, 15.body, 16.body, 17.body, 18.body, 21.body: added one sentence noting which pause the Saheeh translation follows (3:7 stop at "except Allah", 5:26 forty years with the prohibition, 2:2 stop after "fihi", 36:52 stop at "marqadina", 12:92 stop after "today", 28:68 negative *ma*), so the English reader can see why the token reads that way.
+- [arabic] 20.body, 21.body, 22.body: the mushaf marks are named (*mim* م, *la* لا, *jim* ج, *sala* صلى, *qila* قلى, *mu'anaqah*) with the Arabic sign in brackets.
+- [arabic] 21.src.3.q: al-Tabari reads 28:68 with *ma* as "that which"; rendered as the transliteration *wa yakhtaru ma kana lahum al-khiyarah* with an English gloss, not as a token (Saheeh follows the negative reading).
+- [other] 17.body: "*sakt* for Hafs" explained as a short silent pause without taking a breath.
+- [attribute] 9.title, 9.body (5:64): kept as in the Arabic with Saheeh tokens; no interpretation added.

@@ -1,0 +1,10 @@
+- [other] "Do you remember the end of the stories in Al-Qasas?" («وتتذكر آخر القصص؟»): read as the end of Surah Al-Qasas (Qarun, 28:78); the line «على علم عندي» without tashkeel rendered with the Saheeh token 28:78.
+- [other] "the thread of the twenty-first juz" («خيط الجزء الحادي والعشرين»): kept literally; refers to the app's series structure.
+- [other] "We are writing out this surah in full here, in the twentieth juz": a note about the app's organization, translated as is, with a short gloss of "juz".
+- [arabic] "Perhaps I will bring you" vs *sa-atikum* "I will bring you": the point rests on Arabic «لعلي» vs the future «سـ»; 28:29 token used for the Al-Qasas wording, and the An-Naml word transliterated. The Arabic itself flags this as an editorial reflection.
+- [attribute] al-Sa'di on al-'Aziz: "their forelocks are in the hand of Allah" («نواصيهم بيد الله»): translated literally.
+- [aqidah] al-Sa'di: "all things that are feared fall under His decree, His predestination, His disposal and His command" (قضائه وقدره وتصريفه وأمره): rendered literally.
+- [aqidah] al-Sa'di: "He is more merciful to His servants than a mother to her child": translated as is.
+- [other] "He struck the Copt" (وكز القبطي): "Copt" glossed as "one of Pharaoh's Egyptian people"; 28:16 quoted without tashkeel, rendered as token.
+- [arabic] *'uluw* "haughtiness" and *yuqinun* / *istayqanat-ha* (same root): the link between 27:3 and 27:14 depends on the shared Arabic root, explained in the editorial note; Saheeh's "certain" and "convinced" hide it. Similarly 28:4 "exalted himself" and 28:83 "exaltedness" share the root with "haughtiness" in 27:14; the Arabic says "the same word", kept as is.
+- [term] "certainty" (yaqin): rendered "certainty" throughout.

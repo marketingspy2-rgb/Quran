@@ -1,0 +1,9 @@
+- [hadith] "A letter from 'Umar": the story of the man from the Levant (Ibn Abi Hatim, Abu Nu'aym via Ibn Kathir); the Arabic's "its chain needs checking" kept. «يتابع فيه» rendered "he keeps at it".
+- [hadith] Ibn Mas'ud "brocade of the Qur'an" and Ibn 'Abbas "core of the Qur'an" (Abu 'Ubayd via Ibn Kathir): chains flagged in the Arabic; kept.
+- [attribute] "The Day of Meeting": hadith of Ibn 'Umar "Allah folds up the heavens and the earth with His hand"; rendered literally "with His hand", and the Arabic's note "without asking how and without likening" kept. "I am the King, I am the Compeller, I am the Supreme in Greatness" for الملك، الجبار، المتكبر; reviewer may prefer other renderings of al-Jabbar / al-Mutakabbir.
+- [attribute] "Five attributes": 40:3 tokens; prose glosses "covers the sin and wipes it away" for غافر الذنب, *dhi al-tawl* per al-Sa'di. The Arabic's remark that severity is "surrounded by mercy" kept with its editorial note.
+- [aqidah] "Some reports say that no one answers, and Allah answers Himself" vs "what is established in the Sahih": kept as in the Arabic.
+- [aqidah] "The two deaths": al-Muyassar's view and al-Sa'di's second view ("between the two blasts of the Horn") kept.
+- [arabic] 40:15 *al-ruh* (Saheeh "the inspiration") and 40:19 *kha'inat al-a'yun* (Saheeh "that which deceives the eyes"), 40:18 *kazimin* (Saheeh "filled [with distress]"): Saheeh tokens kept, literal meanings explained with the brief's pattern.
+- [term] *shari'ah* in al-Sa'di's "the truths of the shari'ah" (الحقائق الشرعية), left as a term.
+- [other] «حم» rendered as the token {{40:1|Ha, Meem}}; all ayah quotes were already marked except the repeats, which are tokens.

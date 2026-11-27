@@ -1,0 +1,574 @@
+[
+ {
+  "id": "wesh-hiya-alhuruf",
+  "group": "mafhum",
+  "title": "Alif Lam Meem, Ha Meem, Qaf: what are these letters?",
+  "hook": "You open Surah Al-Baqarah, and the first thing you read is a row of letters that don't make up any word you know. That's where this section begins.",
+  "verses": [
+   {
+    "ref": "2:1",
+    "quote": "الم"
+   },
+   {
+    "ref": "19:1",
+    "quote": "كهيعص"
+   },
+   {
+    "ref": "50:1",
+    "quote": "ق وَالْقُرْآنِ الْمَجِيدِ"
+   }
+  ],
+  "body": "The moment you open the mushaf (the written copy of the Qur'an) after Al-Fatihah, you find Surah Al-Baqarah (The Cow) beginning with \"Alif Lam Meem\" (الم). It isn't the word *alam* that we know; it's three letters one after another: Alif, Lam, Meem. And most people reading the Qur'an for the first time stop at it and ask: what is this? And it's a fair question, because the scholars themselves stopped at it for a long time.\n\nThe scholars call these letters *al-huruf al-muqatta'ah*, \"the disjointed letters,\" because each letter is read on its own, cut off from the one after it. They also call them *fawatih al-suwar*, \"the openers of the surahs,\" because they come at the start of a surah. And Ibn 'Ashur begins what he says about them with a frank sentence: the scholars of tafsir (explanation of the Qur'an) were bewildered by them. He mentions that they are in twenty-nine surahs, most of them Makkan, meaning revealed in Makkah before the Hijrah (the emigration to Madinah), and that one of the earliest revealed is Surah Al-Qalam (The Pen), which begins with \"Nun,\" and he counts it as the second surah to be revealed.\n\nAnd they don't all come in one shape. Al-Zamakhshari, in al-Kashshaf, sorts them out for you: there are ones of a single letter, like \"Sad,\" \"Qaf\" and \"Nun\"; ones of two letters, like \"Ta Ha,\" \"Ya Seen\" and \"Ha Meem\"; ones of three, like \"Alif Lam Meem\" and \"Ta Seen Meem\"; four, like \"Alif Lam Meem Sad\" and \"Alif Lam Meem Ra\"; and five, like \"Kaf Ha Ya 'Ayn Sad\" and {{42:1-2|Ha, Meem. Ayn, Seen, Qaf}}. And he notices that this is exactly the length of the Arabs' words: their words are made of one up to five letters, never more, and these openers follow the same pattern.\n\nSo what do they mean? Here we have to be honest with you from the very first line: the scholars differed about them a great deal, and there is no single decisive answer you can point to and say, this is the meaning. There are views with strong grounds, there are weak views, and there are views with no basis at all.\n\nThis section walks with you step by step: first you get to know the letters themselves and why they aren't read like ordinary speech; then you hear the scholars' views on the wisdom behind them, who said each one, and how strong each view is; and at the end you learn how to recite them correctly. The goal isn't for you to come away with a final answer; the goal is for you to know where knowledge stops, and where good manners with the words of Allah begin.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "The scholars of tafsir were bewildered about the place of these letters that come at the start of these surahs, and at the openings of a number of other surahs, twenty-nine surahs in all, most of them among the Makkan surahs. Some of them came in the second surah to be revealed, which is {{68:1|Nun. By the pen}}.",
+    "r": "2:1",
+    "q_ar": "تَحَيَّرَ المُفَسِّرُونَ في مَحَلِّ هاتِهِ الحُرُوفِ الواقِعَةِ في أوَّلٍ هاتِهِ السُّوَرِ، وفي فَواتِحِ سُوَرٍ أُخْرى عِدَّةٍ جَمِيعُها تِسْعٌ وعِشْرُونَ سُورَةً ومُعْظَمُها في السُّوَرِ المَكِّيَّةِ، وكانَ بَعْضُها في ثانِي سُورَةٍ نَزَلَتْ وهي ن والقَلَمِ"
+   },
+   {
+    "b": "kashshaf",
+    "q": "So Sad, Qaf and Nun came as one letter; Ta Ha, Ta Seen, Ya Seen and Ha Meem as two letters; Alif Lam Meem, Alif Lam Ra and Ta Seen Meem as three letters; Alif Lam Meem Sad and Alif Lam Meem Ra as four letters; and Kaf Ha Ya 'Ayn Sad and Ha Meem 'Ayn Seen Qaf as five letters.",
+    "r": "2:1",
+    "q_ar": "فوردت ص وق ون على حرف، وطه وطس ويس وحم على حرفين، والم والر وطسم على ثلاثة أحرف، والمص والمر على أربعة أحرف، وكهيعص وحم عسق على خمسة أحرف"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And just as the structures of their words go from one letter and two letters up to five letters, never beyond that, these openers were made to follow that same course.",
+    "r": "2:1",
+    "q_ar": "وكما أن أبنية كلماتهم على حرف وحرفين إلى خمسة أحرف لم تتجاوز ذلك، سلك بهذه الفواتح ذلك المسلك"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "The scholars did not agree on anything specific about them; rather they differed. So whoever finds that one of the views is supported by evidence must follow it; otherwise, one holds back until it becomes clear.",
+    "r": "2:1",
+    "q_ar": "وَلَمْ يُجْمِعِ الْعُلَمَاءُ فِيهَا عَلَى شَيْءٍ مُعَيَّنٍ، وَإِنَّمَا اخْتَلَفُوا، فَمَنْ ظَهَرَ لَهُ بَعْضُ الْأَقْوَالِ بِدَلِيلٍ فَعَلَيْهِ اتِّبَاعُهُ، وَإِلَّا فَالْوَقْفُ حَتَّى يَتَبَيَّنَ"
+   }
+  ],
+  "flag": "كون القلم ثاني سورة نزلت منقول عن ابن عاشور (وهو الترتيب المشهور في tools/meta)، تأكد من الترتيب. عبارة الإجماع منسوبة لسياق ابن كثير."
+ },
+ {
+  "id": "arbaata-ashar-harf",
+  "group": "mafhum",
+  "title": "Only 14 letters: half the alphabet",
+  "hook": "The Arabic alphabet has twenty-eight letters, and the ones that appear at the start of the surahs, without repeats, are exactly fourteen. And Ibn Kathir gathered them for you in one sentence.",
+  "verses": [],
+  "body": "Try this exercise: write down all the letters at the start of the twenty-nine surahs, and cross out the repeats. You'll end up with these letters: Alif, Lam, Meem, Sad, Ra, Kaf, Ha, Ya, 'Ayn, Ta, Seen, Ha (the throaty one), Qaf and Nun. Fourteen letters, and Ibn 'Ashur and Ibn Kathir mention that this is exactly half the letters of the alphabet.\n\nIbn Kathir gathered them in an easy-to-memorize sentence: *nassun hakimun qati'un lahu sirr* (نصّ حكيم قاطع له سرّ), \"a wise, decisive text that has a secret.\" Count the letters of the sentence yourself after removing the repeats, and you'll find they're the very same fourteen. And pay attention to something important: this sentence is only a memory aid, like a teacher packing a rule into one word for you so you don't forget it. It is not an explanation of the letters, and there's no hidden message in it.\n\nAl-Zamakhshari, in al-Kashshaf, noticed something else. Language scholars divide the letters into types according to how they are pronounced, like the \"whispered\" ones that let the breath flow, the \"voiced\" ones that hold it in, the \"hard\" and the \"soft,\" and others. And he says these fourteen contain half of every one of these types, as if Allah were listing for the Arabs samples of the letters they build their speech from.\n\nBut don't think every scholar was dazzled by this observation. Al-Shawkani says frankly that this kind of fine detail brings no benefit worth counting, because the Arabs to whom the Qur'an was revealed didn't understand it that way, and the people of knowledge haven't reported from any one of them that he noticed anything like this. And this is a lesson you need from the start of the section: not every nice observation becomes proof of the meaning.\n\nThat's why the app highlights these fourteen letters for you at the top of the section: so you know them by sight and notice them as you read, not so you calculate with them or pull numbers out of them.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "I say: the total of the letters mentioned at the start of the surahs, with the repeated ones removed, is fourteen letters, namely: Alif, Lam, Meem, Sad, Ra, Kaf, Ya, 'Ayn, Ta, Seen, Ha, Qaf, Nun. They are gathered by your saying: *nassun hakimun qati'un lahu sirr* (\"a wise, decisive text that has a secret\"). And they are half of the letters in number.",
+    "r": "2:1",
+    "q_ar": "قُلْتُ: مَجْمُوعُ الْحُرُوفِ الْمَذْكُورَةِ فِي أَوَائِلِ السُّوَرِ بِحَذْفِ الْمُكَرَّرِ مِنْهَا أَرْبَعَةَ عَشَرَ حَرْفًا، وَهِيَ: ال م ص ر ك ي ع ط س ح ق ن، يَجْمَعُهَا قَوْلُكَ: نَصٌّ حَكِيمٌ قَاطِعٌ لَهُ سِرٌّ. وَهِيَ نِصْفُ الْحُرُوفِ عَدَدًا"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the total of the letters of the alphabet that occur at the start of the surahs is fourteen letters, which is half of the letters of the alphabet.",
+    "r": "2:1",
+    "q_ar": "ومَجْمُوعُ ما وقَعَ مِن حُرُوفِ الهِجاءِ أوائِلُ السُّوَرِ أرْبَعَةَ عَشَرَ حَرْفًا وهي نِصْفُ حُرُوفِ الهِجاءِ"
+   },
+   {
+    "b": "kashshaf",
+    "q": "Then, if you look at these fourteen, you find that they contain half of each of the classes of letters.",
+    "r": "2:1",
+    "q_ar": "ثم إذا نظرت في هذه الأربعة عشر وجدتها مشتملة على أنصاف أجناس الحروف"
+   },
+   {
+    "b": "shawkani",
+    "q": "And I say: this fine detail brings no benefit worth counting.",
+    "r": "2:1",
+    "q_ar": "وأقُولُ: هَذا التَّدْقِيقُ لا يَأْتِي بِفائِدَةٍ يُعْتَدُّ بِها"
+   }
+  ]
+ },
+ {
+  "id": "mo-kalam-aadi",
+  "group": "mafhum",
+  "title": "Why can't they be understood like the rest of the speech?",
+  "hook": "In an ordinary word, the letters melt into each other. Here each letter stands on its own and is read by its name, and that in itself is telling you something.",
+  "verses": [
+   {
+    "ref": "7:1",
+    "quote": "المص"
+   },
+   {
+    "ref": "26:1",
+    "quote": "طسم"
+   }
+  ],
+  "body": "When you say *qalam* (\"pen\"), you don't pronounce the names of the letters: Qaf, Lam, Meem. You pronounce their sounds blended together, and out comes a word with a meaning. But at the start of Surah Al-A'raf you read \"Alif Lam Meem Sad\" (المص): Alif, Lam, Meem, Sad. You pronounce the name of each letter on its own, the way a teacher spells out the letters for the kids on the first day of school.\n\nAbu Hayyan makes this point clear: these are names, and what they refer to is the letters of the alphabet themselves, and that's why they are pronounced the way the letters of the alphabet are pronounced, with their endings silent. And al-Mukhtasar fi al-Tafsir (a short modern tafsir) puts it simply: they are letters of the alphabet that have no meaning in themselves when they come on their own like this, just as you say: A, B, C.\n\nWell, if the language doesn't give us their meaning, where do we learn it from? All that's left is for Allah to make it clear, or for the Prophet ﷺ to make it clear. And here is the important point: al-Shawkani says he does not know of the Prophet ﷺ having spoken about any of their meanings, and that the most that is established from him is the number of their letters. He means a narration in al-Tirmidhi from Ibn Mas'ud (may Allah be pleased with him), which is not in the two Sahihs (al-Bukhari and Muslim), saying that the reciter of the Qur'an gets a good deed for every letter, and that \"Alif Lam Meem\" is not one letter, but three letters: Alif, Lam and Meem. In other words, even this narration talks about the number of its letters, not about its meaning.\n\nBut careful: this doesn't mean they are words without benefit. Al-Sa'di says the safest course is not to go into their meaning without support from the Shari'ah, while being certain that Allah did not reveal them in vain, but for a wisdom we don't know. And there is a big difference between two phrases: \"they have no wisdom,\" which is wrong, and \"their wisdom hasn't reached us in a clear text,\" which is what the scholars say.\n\nAnd from here the scholars went two ways: some stopped and said Allah knows best what He meant, and some made an effort to look for the wisdom in their coming at the start of the surahs. The coming entries lay out these views for you one by one, with who said them and how strong they are.",
+  "src": [
+   {
+    "b": "bahr",
+    "q": "Names whose referents are the letters of the alphabet, and that is why they are pronounced the way the letters of the alphabet are pronounced, and they are silent at the end.",
+    "r": "2:1",
+    "q_ar": "أسْماءٌ مَدْلُولُها حُرُوفُ المُعْجَمِ، ولِذَلِكَ نُطِقَ بِها نُطْقَ حُرُوفِ المُعْجَمِ، وهي مَوْقُوفَةُ الآخِرِ"
+   },
+   {
+    "b": "mukhtasar",
+    "q": "They are letters of the alphabet that have no meaning in themselves when they come on their own like this.",
+    "r": "2:1",
+    "q_ar": "وهي حروفٌ هجائية لا معنى لها في نفسها إذا جاءت مفردة هكذا"
+   },
+   {
+    "b": "shawkani",
+    "q": "I say: I do not know that the Messenger of Allah (may Allah bless him and his family and grant him peace) spoke about any of their meanings; rather the most that is established from him is merely the number of their letters.",
+    "r": "2:1",
+    "q_ar": "قُلْتُ: لا أعْلَمُ أنَّ رَسُولَ اللَّهِ صَلّى اللَّهُ عَلَيْهِ وآلِهِ وسَلَّمَ تَكَلَّمَ في شَيْءٍ مِن مَعانِيها، بَلْ غايَةُ ما ثَبَتَ عَنْهُ هو مُجَرَّدُ عَدَدِ حُرُوفِها"
+   },
+   {
+    "b": "shawkani",
+    "q": "Rather the most that is established from him is merely the number of their letters. Al-Bukhari reported it in his Tarikh, and al-Tirmidhi, who graded it sahih (authentic), and al-Hakim, who graded it sahih, from Ibn Mas'ud.",
+    "r": "2:1",
+    "q_ar": "بَلْ غايَةُ ما ثَبَتَ عَنْهُ هو مُجَرَّدُ عَدَدِ حُرُوفِها، فَأخْرَجَ البُخارِيُّ في تارِيخِهِ والتِّرْمِذِيُّ وصَحَّحَهُ والحاكِمُ وصَحَّحَهُ عَنِ ابْنِ مَسْعُودٍ"
+   },
+   {
+    "b": "saadi",
+    "q": "As for the disjointed letters at the beginnings of the surahs, the safest course regarding them is to refrain from going into their meaning without support from the Shari'ah, while being certain that Allah the Exalted did not reveal them in vain, but for a wisdom we do not know.",
+    "r": "2:1",
+    "q_ar": "الحروف المقطعة في أوائل السور, الأسلم فيها, السكوت عن التعرض لمعناها من غير مستند شرعي, مع الجزم بأن الله تعالى لم ينزلها عبثا بل لحكمة لا نعلمها"
+   }
+  ],
+  "flag": "يشير المدخل إلى حديث ابن مسعود (من قرأ حرفا من كتاب الله فله به حسنة... لا أقول الم حرف ولكن ألف حرف ولام حرف وميم حرف) بالمعنى دون نصه. ليس في الصحيحين: رواه الترمذي (كتاب ثواب القرآن) وقال: حسن صحيح غريب من هذا الوجه، وذكر الشوكاني أن الترمذي والحاكم صححاه وأن له طرقا عن ابن مسعود، وذكر الترمذي أن بعضهم رفعه وبعضهم وقفه على ابن مسعود."
+ },
+ {
+  "id": "allah-aalam-bimuradih",
+  "group": "aqwal",
+  "title": "The first view: Allah knows best what He meant",
+  "hook": "The view of a number of the early Muslims (the Salaf): we believe they are from Allah, we recite them as they came, and we keep silent about their meaning.",
+  "verses": [
+   {
+    "ref": "3:7",
+    "quote": "وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ كُلٌّ مِنْ عِنْدِ رَبِّنَا"
+   }
+  ],
+  "body": "Imagine someone you trust completely sends you a message with a word in it you don't understand. You don't say he got it wrong, and you don't invent a meaning for it yourself. You say: he knows best what he means. That is roughly the spirit of the first view on the disjointed letters, and to Allah belongs the highest example.\n\nAl-Qurtubi mentions that 'Amir al-Sha'bi, Sufyan al-Thawri and a group of the scholars of hadith said: these letters are among the *mutashabih* (the unclear), whose knowledge Allah kept to Himself, so we believe in them and recite them as they came, and we don't delve into their meaning. And *mutashabih* here is speech whose meaning isn't clear to us, the opposite of the *muhkam*, which is clear.\n\nAnd al-Qurtubi mentions that this view is also narrated from Abu Bakr al-Siddiq and 'Ali ibn Abi Talib (may Allah be pleased with them both), and he gives it with the wording \"it is narrated.\" But Ibn 'Ashur points out that attributing it to the four Caliphs came in weak narrations. So honesty means we say: it is a well-known view from scholars among the Salaf, and as for attributing it to the Caliphs, its narrations are not established according to Ibn 'Ashur.\n\nAnd there are scholars who favored this position openly. Al-Shawkani says that what he sees for himself, and for everyone who loves safety and follows the early generations of the Ummah, is not to speak about any of their meanings, while acknowledging that Allah has a wisdom in revealing them that our minds don't reach and our understanding isn't guided to.\n\nAnd Ibn Kathir reports the words of some scholars and goes along with them: if anything about them is authentically reported to us from the Prophet ﷺ, we say it; otherwise we stop where we stop, and we say as {{3:7|those firm in knowledge}} say in the ayah of Ali 'Imran (a phrase that also appears in {{4:162|those firm in knowledge}}): {{3:7|We believe in it. All [of it] is from our Lord}}. And notice that this view isn't running away from the question, or laziness. It's good manners: knowing the limits of your knowledge before the words of your Lord, and trusting that behind every letter there is wisdom, even if you don't know it.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "...that one should speak about them; rather we believe in them and recite them as they came. And this view is narrated from Abu Bakr al-Siddiq and from 'Ali ibn Abi Talib (may Allah be pleased with them both).",
+    "r": "2:1",
+    "q_ar": "أَنْ يُتَكَلَّمَ فِيهَا، وَلَكِنْ نُؤْمِنُ بِهَا وَنَقْرَأُ كَمَا جَاءَتْ. وَرُوِيَ هَذَا الْقَوْلُ عَنْ أَبِي بَكْرٍ الصِّدِّيقِ وَعَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُمَا"
+   },
+   {
+    "b": "tanwir",
+    "q": "The first is that they are knowledge which (Allah the Exalted) kept to Himself, and this was attributed to the four Caliphs in weak narrations.",
+    "r": "2:1",
+    "q_ar": "الأوَّلُ أنَّها عِلْمٌ اسْتَأْثَرَ (اللَّهُ تَعالى) بِهِ ونُسِبَ هَذا إلى الخُلَفاءِ الأرْبَعَةِ في رِواياتٍ ضَعِيفَةٍ"
+   },
+   {
+    "b": "shawkani",
+    "q": "And what I see for myself and for everyone who loves safety and follows the early generations of the Ummah is not to speak about anything of that, while acknowledging that in revealing them there is a wisdom of Allah, Mighty and Majestic, which our minds do not reach.",
+    "r": "2:1",
+    "q_ar": "والَّذِي أراهُ لِنَفْسِي ولِكُلِّ مَن أحَبَّ السَّلامَةَ واقْتَدى بِسَلَفِ الأُمَّةِ أنْ لا يَتَكَلَّمَ بِشَيْءٍ مِن ذَلِكَ، مَعَ الِاعْتِرافِ بِأنَّ في إنْزالِها حِكْمَةً لِلَّهِ عَزَّ وجَلَّ ولا تَبْلُغُها عُقُولُنا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "So if anything about them is authentically reported to us from the one protected from error (the Prophet), we say it; otherwise we stop where we stop, and we say: {{3:7|We believe in it. All [of it] is from our Lord}}.",
+    "r": "2:1",
+    "q_ar": "فَإِنْ صَحَّ لَنَا فِيهَا عَنِ الْمَعْصُومِ شَيْءٌ قُلْنَا بِهِ، وَإِلَّا وَقَفْنَا حَيْثُ وَقَفْنَا، وَقُلْنَا: ﴿آمَنَّا بِهِ كُلٌّ مِنْ عِنْدِ رَبِّنَا﴾"
+   }
+  ],
+  "flag": "ترجيح: المدخل ينقل ترجيح الشوكاني للتفويض. نسبة القول لأبي بكر وعلي ذكرها القرطبي بصيغة (روي)، وابن عاشور يصف نسبته للخلفاء الأربعة بأنها في روايات ضعيفة. كلام (إن صح عن المعصوم...) ينقله ابن كثير عن بعضهم ويقره."
+ },
+ {
+  "id": "tahaddi",
+  "group": "aqwal",
+  "title": "The second view: from your own letters, so bring something like it",
+  "hook": "A view favored by a number of scholars: as if the Qur'an were saying to the Arabs, these are the letters you speak with, so bring a surah like it.",
+  "verses": [
+   {
+    "ref": "2:23",
+    "quote": "وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ"
+   },
+   {
+    "ref": "17:88",
+    "quote": "قُلْ لَئِنِ اجْتَمَعَتِ الْإِنْسُ وَالْجِنُّ عَلَىٰ أَنْ يَأْتُوا بِمِثْلِ هَٰذَا الْقُرْآنِ لَا يَأْتُونَ بِمِثْلِهِ"
+   }
+  ],
+  "body": "Imagine someone puts in front of you the very same bricks, stones and cement you have in your own yard, and says to you: these are all the materials; build a house like this one. If you try and fail, the problem isn't the materials; the problem is that the one who built the house isn't like you. This picture brings the second view on the disjointed letters closer to you.\n\nThe Qur'an challenged the Arabs more than once. It told them: {{2:23|then produce a surah the like thereof}}, and it said that if mankind and the jinn gathered together, {{17:88|they could not produce the like of it}}. And the Arabs were people of eloquence, poetry and oratory. So the Qur'an comes and begins some of its surahs with the letters of the alphabet themselves, as if saying: this speech is built from the very same letters you build your speech from, so why couldn't you bring anything like it?\n\nAl-Qurtubi reports this view from Qutrub, al-Farra' and other scholars of the language: that they point to the letters of the alphabet, by which Allah made known to the Arabs, when He challenged them, that the Qur'an is composed of the very letters their own speech is built from, so that their inability would be an even stronger argument against them. And Ibn 'Ashur says outright: \"and it is the one we choose.\" And he explains why: the Arabs knew spelling out letters as a way of teaching, so when they heard the letters being counted out to them like this, in a setting that wasn't a teaching setting, they understood that they were being treated like a student who is learning.\n\nAnd al-Razi mentions that this view was held by al-Mubarrad and chosen by a large number of careful scholars. And Ibn 'Uthaymeen sums up the view in a nice sentence: these letters have no meaning in themselves, but they have a purpose. And Ibn Kathir distinguishes between two questions: what do the letters mean in themselves? And what is the wisdom of their coming at the start of the surahs? And this view is an answer to the second question more than the first.\n\nAnd to be honest with you: this is the scholars' preference and their own reasoning, not a text from the Prophet ﷺ saying that this is their wisdom. It is a view with strong grounds, and it fits the context of the surahs, as you'll see in the next entry, but Allah still knows best what He meant.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And Qutrub, al-Farra' and others said: they are a pointer to the letters of the alphabet, by which Allah made known to the Arabs, when He challenged them with the Qur'an, that it is composed of letters which are the ones from which their own speech is built.",
+    "r": "2:1",
+    "q_ar": "وَقَالَ قُطْرُبٌ وَالْفَرَّاءُ وَغَيْرُهُمَا: هِيَ إِشَارَةٌ إِلَى حُرُوفِ الْهِجَاءِ أَعْلَمَ اللَّهُ بِهَا الْعَرَبَ حِينَ تَحَدَّاهُمْ بِالْقُرْآنِ أَنَّهُ مُؤْتَلَفٌ مِنْ حُرُوفٍ هِيَ الَّتِي مِنْهَا بِنَاءُ كَلَامِهِمْ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And I said, and it is the one we choose, and by it the fittingness of their occurring at the openings of the surahs becomes apparent: that every surah is intended as a miraculous challenge.",
+    "r": "2:1",
+    "q_ar": "وقُلْتُ وهو الَّذِي نَخْتارُهُ وتَظْهَرُ المُناسَبَةُ لِوُقُوعِها في فَواتِحِ السُّوَرِ أنَّ كُلَّ سُورَةٍ مَقْصُودَةٍ بِالإعْجازِ"
+   },
+   {
+    "b": "razi",
+    "q": "What al-Mubarrad said and a great number of careful scholars chose: that Allah the Exalted mentioned them only as an argument against the disbelievers.",
+    "r": "2:1",
+    "q_ar": "ما قالَهُ المُبَرِّدُ واخْتارَهُ جَمْعٌ عَظِيمٌ مِنَ المُحَقِّقِينَ - إنَّ اللَّهَ تَعالى إنَّما ذَكَرَها احْتِجاجًا عَلى الكُفّارِ"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So the preponderant view on this issue, I mean the letters of the alphabet with which some surahs begin, is that they have no meaning, but they have a purpose.",
+    "r": "2:1",
+    "q_ar": "فالقول الراجح في هذه المسألة أعني الحروف الهجائية التي تُبتدأ بها بعض السور أنه ليس لها معنى، ولكن لها مغزى"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "The other issue is the wisdom that called for including these letters at the beginnings of the surahs.",
+    "r": "2:1",
+    "q_ar": "الْمَقَامُ الْآخَرُ فِي الْحِكْمَةِ الَّتِي اقْتَضَتْ إِيرَادَ هَذِهِ الْحُرُوفِ فِي أَوَائِلِ السُّوَرِ"
+   }
+  ],
+  "flag": "ترجيح: المدخل يعرض قول التحدي بوصفه أرجح عند ابن عاشور وابن عثيمين، وينقل عن الرازي أن جمعا من المحققين اختاره (مع أن الرازي نفسه يرجح أنها أسماء السور، وهذا مذكور في مدخل القول الثالث)، مع التنبيه أنه اجتهاد. ذكر ابن تيمية والمزي (المشار إليه في الموجز) غير موجود في نسخة ابن كثير المحلية، فلم يذكر."
+ },
+ {
+  "id": "lahith-wesh-baadaha",
+  "group": "aqwal",
+  "title": "Notice what comes right after them",
+  "hook": "Read the ayah that comes after the letters in most of the surahs, and you'll find it talks about the Qur'an itself. And this is one of the supporting signs the scholars mention for the second view.",
+  "verses": [
+   {
+    "ref": "2:1-2",
+    "quote": "الم ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ"
+   },
+   {
+    "ref": "7:1-2",
+    "quote": "المص كِتَابٌ أُنْزِلَ إِلَيْكَ"
+   },
+   {
+    "ref": "14:1",
+    "quote": "الر كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ"
+   },
+   {
+    "ref": "32:1-2",
+    "quote": "الم تَنْزِيلُ الْكِتَابِ لَا رَيْبَ فِيهِ مِنْ رَبِّ الْعَالَمِينَ"
+   },
+   {
+    "ref": "41:1-2",
+    "quote": "حم تَنْزِيلٌ مِنَ الرَّحْمَٰنِ الرَّحِيمِ"
+   },
+   {
+    "ref": "50:1",
+    "quote": "ق وَالْقُرْآنِ الْمَجِيدِ"
+   },
+   {
+    "ref": "30:1-3",
+    "quote": "الم غُلِبَتِ الرُّومُ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ"
+   }
+  ],
+  "body": "This is an exercise you can do yourself with the mushaf in your hands: open one of the twenty-nine surahs, and read what comes straight after the letters. In Al-Baqarah: {{2:2|This is the Book about which there is no doubt}}. In Al-A'raf: {{7:2|[This is] a Book revealed to you}}. In Ibrahim: {{14:1|[This is] a Book which We have revealed to you}}. In As-Sajdah: {{32:2|the revelation of the Book}}. In Fussilat: {{41:2|[This is] a revelation from the Entirely Merciful, the Especially Merciful}}. And in Surah Qaf there comes an oath by the Qur'an itself: {{50:1|By the honored Qur'an}}.\n\nThe scholars call this method *istiqra'*, \"induction,\" which is following up every single instance one by one and drawing the conclusion from all of them together. And Ibn Kathir says that every surah that opens with these letters must contain a defense of the Qur'an and an explanation of its miraculous nature and greatness, and that this is known by induction across the twenty-nine surahs. And for him this is a supporting sign for the second view: that the letters are a pointer to the challenge, so after them comes talk about the Qur'an with which Allah challenged them.\n\nBut honesty says: there are surahs where the letters aren't followed directly by a mention of the Qur'an. Ibn 'Ashur mentions that most of the time they are followed by a mention of the Qur'an and its revelation, and he makes exceptions for \"Kaf Ha Ya 'Ayn Sad\" in Maryam, \"Alif Lam Meem\" in Al-'Ankabut, which is followed by {{29:2|Do the people think}}, and \"Alif Lam Meem\" in Ar-Rum, which is followed by {{30:2|The Byzantines have been defeated}}. And notice the difference between the two statements: Ibn Kathir is talking about the whole surah, and Ibn 'Ashur is talking about what comes right after the letters.\n\nAnd Ibn 'Uthaymeen has a nice observation about Surah Ar-Rum (The Romans): true, no mention of the Qur'an comes after the letters, but something comes that could only be by revelation. The Romans (the Byzantines) had been defeated, and the ayah says: {{30:3|But they, after their defeat, will overcome}}. News of something that would happen later, and that in itself is a sign that the words are from Allah.\n\nSo what do you get out of all this? When you start a surah with these letters, expect the talk to revolve around the Qur'an, its standing, and its being from Allah. Make it a habit: as soon as you pass \"Alif Lam Meem\" or \"Ha Meem,\" pay attention to the ayah after it, and see how it opens the door of the surah for you. And remember that this is a sign that strengthens a view, not a proof that settles the meaning.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "And that is why every surah that opens with the letters must mention the defense of the Qur'an and the explanation of its miraculous nature and greatness. This is known by induction, and it is what happens in twenty-nine surahs.",
+    "r": "2:1",
+    "q_ar": "وَلِهَذَا كُلُّ سُورَةٍ افْتُتِحَتْ بِالْحُرُوفِ فَلَا بُدَّ أَنْ يُذْكَرَ فِيهَا الِانْتِصَارُ لِلْقُرْآنِ وَبَيَانُ إِعْجَازِهِ وَعَظَمَتِهِ، وَهَذَا مَعْلُومٌ بِالِاسْتِقْرَاءِ، وَهُوَ الْوَاقِعُ فِي تِسْعٍ وَعِشْرِينَ سُورَةً"
+   },
+   {
+    "b": "tanwir",
+    "q": "And this view is supported by the fact that, in most places, these letters are followed by a mention of the Qur'an and its revelation or its being written, except in {{19:1|Kaf, Ha, Ya, 'Ayn, Sad}}.",
+    "r": "2:1",
+    "q_ar": "ويُعَضِّدُ هَذا الوَجْهَ تَعْقِيبُ هاتِهِ الحُرُوفِ في غالِبِ المَواقِعِ بِذِكْرِ القُرْآنِ وتَنْزِيلِهِ أوْ كِتابَتِهِ إلّا في ﴿كهيعص﴾"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "No mention of the Qur'an came in it, but after them came something that could only be by revelation.",
+    "r": "2:1",
+    "q_ar": "لم يأت فيها ذكر القرآن، ولكن جاء بعدها ما لا يمكن إلا بوحي"
+   }
+  ],
+  "flag": "ترجيح: الاستقراء يعرض شاهدا لقول التحدي. الاستثناءات (مريم، العنكبوت، الروم) من ابن عاشور."
+ },
+ {
+  "id": "asmaa-lilsuwar",
+  "group": "aqwal",
+  "title": "The third view: names for the surahs",
+  "hook": "Just as you say \"I read Ya Seen\" and mean the whole surah. Some scholars said this is what the letters are for in the first place.",
+  "verses": [
+   {
+    "ref": "32:1-2",
+    "quote": "الم تَنْزِيلُ الْكِتَابِ"
+   },
+   {
+    "ref": "7:1",
+    "quote": "المص"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 870,
+    "q": "The Prophet ﷺ used to recite in the Fajr prayer on Friday \"Alif Lam Meem, Tanzil,\" (Surah) al-Sajdah, and {{76:1|Has there [not] come upon man}}.",
+    "k": "Book of the Friday Prayer",
+    "q_ar": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَقْرَأُ فِي الْجُمُعَةِ فِي صَلاَةِ الْفَجْرِ «الم تَنْزِيلُ» السَّجْدَةَ وَ«هَلْ أَتَى عَلَى الإِنْسَانِ»"
+   }
+  ],
+  "body": "If your friend tells you, \"I read Ya Seen last night,\" you understand straight away that he means the whole surah, not just the two letters. This simple idea is the basis of the third view: that the disjointed letters are names for the surahs they begin, a label by which you know the surah.\n\nAl-Qurtubi reports this view from Zayd ibn Aslam, one of the scholars of the Tabi'un (the generation after the Companions). And al-Razi says this is the one chosen by most of the careful scholars out of all the views. So it is a view with weight, not an odd opinion. But notice that al-Razi himself also mentions that the challenge view was chosen by a number of careful scholars, so the preference here isn't settled.\n\nAnd Ibn Kathir strengthens it with a hadith in the two Sahihs. In Sahih al-Bukhari, Abu Hurayrah (may Allah be pleased with him) relates that the Prophet ﷺ used to recite in the Fajr prayer on Friday the surah \"Alif Lam Meem, Tanzil,\" al-Sajdah, and the surah {{76:1|Has there [not] come upon man}}. Notice how the surah was referred to by its beginning. And Ibn Kathir adds an observation from how people talk: whoever hears someone say \"I read Alif Lam Meem Sad\" understands that he means Surah Al-A'raf specifically.\n\nBut there is an objection to this view. Ibn 'Ashur counts it among the three views closest to the truth, but says it is somewhat far-fetched, and he answers it with two points: the very same letters are repeated in more than one surah, so \"Alif Lam Meem,\" for example, is at the start of six surahs, and \"Ha Meem\" at the start of seven, so how can one name belong to six surahs? And then, the rest of the surahs of the Qur'an didn't have their names placed at their beginnings, so why these surahs in particular?\n\nSo the bottom line: it's true that people, from the time of the Prophet ﷺ, named some surahs by their beginnings, and this is established by the hadith. But is this the purpose for which the letters were revealed? Here the disagreement remains, and the hadith proves the naming; it doesn't prove that this is the meaning of the letters. And Allah knows best.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And Zayd ibn Aslam said: they are names for the surahs. And al-Kalbi said: they are oaths by which Allah the Exalted swore, because of their honor and excellence.",
+    "r": "2:1",
+    "q_ar": "وَقَالَ زَيْدُ بْنُ أَسْلَمَ: هِيَ أَسْمَاءٌ لِلسُّوَرِ. وَقَالَ الْكَلْبِيُّ: هِيَ أَقْسَامٌ أَقْسَمَ اللَّهُ تَعَالَى بِهَا لِشَرَفِهَا وَفَضْلِهَا"
+   },
+   {
+    "b": "razi",
+    "q": "And the one chosen by most of the careful scholars among these views is that they are the names of the surahs.",
+    "r": "2:1",
+    "q_ar": "والمُخْتارُ عِنْدَ أكْثَرِ المُحَقِّقِينَ مِن هَذِهِ الأقْوالِ أنَّها أسْماءُ السُّوَرِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "For it is unlikely that \"Alif Lam Meem Sad\" is a name for the whole Qur'an, because what comes first to the mind of someone who hears a person say \"I read Alif Lam Meem Sad\" is that this refers to Surah Al-A'raf.",
+    "r": "2:1",
+    "q_ar": "فَإِنَّهُ يَبْعُدُ أَنْ يَكُونَ \"المص\" اسْمًا لِلْقُرْآنِ كُلِّهِ؛ لِأَنَّ الْمُتَبَادِرَ إِلَى فَهْمِ سَامِعِ مَنْ يَقُولُ: قَرَأْتُ \"المص\"، إِنَّمَا ذَلِكَ عِبَارَةٌ عَنْ سُورَةِ الْأَعْرَافِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "Moreover, it is refuted by the fact that these letters are the same in a number of surahs, such as \"Alif Lam Meem,\" \"Alif Lam Ra\" and \"Ha Meem,\" and that the names of the other surahs were not placed at their beginnings.",
+    "r": "2:1",
+    "q_ar": "عَلى أنَّهُ يَرُدُّهُ اتِّحادُ هَذِهِ الحُرُوفِ في عِدَّةِ سُوَرٍ مِثْلَ ”الم“ و”الر“ و”حم“ . وأنَّهُ لَمْ تُوضَعْ أسْماءُ السُّوَرِ الأُخْرى في أوائِلِها"
+   },
+   {
+    "b": "tanwir",
+    "q": "And this view is somewhat far-fetched, since the norm is that a name is not part of the thing it names.",
+    "r": "2:1",
+    "q_ar": "ويَبْعُدُ هَذا القَوْلُ بُعْدًا ما إنِ الشَّأْنُ أنْ يَكُونَ الِاسْمُ غَيْرَ داخِلٍ في المُسَمّى"
+   }
+  ],
+  "flag": "ترجيح: الرازي يرجح أنها أسماء السور، وابن عاشور يعترض. حديث البخاري يثبت تسمية السورة بأولها، لا أنه معنى الحروف. عبارة (من زمن النبي) مستفادة من الحديث."
+ },
+ {
+  "id": "mafatih-asmaa",
+  "group": "aqwal",
+  "title": "Other views: letters taken from names and words?",
+  "hook": "Narrations saying each letter stands for a word. What are these views worth? And why didn't many of the scholars of tafsir rely on them?",
+  "verses": [
+   {
+    "ref": "2:1",
+    "quote": "الم"
+   }
+  ],
+  "body": "You'll sometimes hear that the Alif in \"Alif Lam Meem\" is taken from one of the names of Allah, the Lam from another name, and the Meem from a third. Or that \"Alif Lam Meem\" is an abbreviation of a whole sentence. This talk has a basis in the books of tafsir, but you need to know exactly what it weighs before you repeat it.\n\nSome scholars of tafsir mention narrations of this kind. Among them is that \"Alif Lam Meem\" means \"I am Allah, I know best\" (*ana Allahu a'lam*), and Ibn 'Ashur mentions that it is narrated by way of Abu al-Duha from Ibn 'Abbas. Another is that each letter points to one of the names of Allah. Another is that they are an oath by which Allah swore, and al-Qurtubi reports this from al-Kalbi. So the views are many and scattered.\n\nAnd Ibn Kathir mentions that some of the early scholars of tafsir tried to reconcile these views and say there is no contradiction between them, but he didn't agree with that. So why didn't many scholars of tafsir rely on them as an established explanation? Ibn Kathir says a single letter can point to one name, and it can just as well point to another name, and nothing tips the balance for one over the other, so this can only be understood by *tawqif*. And *tawqif* means the text coming from the Shari'ah itself. And Ibn 'Ashur notices that this method has no rule to it: in \"I am Allah, I know best,\" sometimes you take the letter from the beginning of the word, sometimes from its middle, and sometimes from its end.\n\nAnd Ibn 'Ashur has another objection you can feel on your own tongue: if the letters were taken from words, they should have been read with their sounds, the way words are read. But Muslims all recite them by the names of the letters: Alif, Lam, Meem. And al-Shawkani adds that what is narrated from the Companions on this subject differs and contradicts itself, so if you take the view of one of them and leave the other without proof, that would be an arbitrary choice with no basis.\n\nSo if you hear someone stating with certainty that \"Alif Lam Meem\" means exactly such-and-such, know that he is being certain about something the scholars weren't certain about. You can mention these views as views that were said in the books of tafsir, but don't build a meaning or a belief on them.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "Abu al-Duha narrated it from Ibn 'Abbas. And what weakens it is that it has no rule, because it sometimes matches the letter with the first letter of the word, and sometimes matches it with a letter in the middle of the word or at its end.",
+    "r": "2:1",
+    "q_ar": "رَواهُ أبُو الضُّحى عَنِ ابْنِ عَبّاسٍ، ويُوهِنُهُ أنَّهُ لا ضابِطَ لَهُ لِأنَّهُ أخَذَ مَرَّةً بِمُقابَلَةِ الحَرْفِ بِحَرْفِ أوَّلِ الكَلِمَةِ، ومَرَّةً بِمُقابَلَتِهِ بِحَرْفٍ وسَطِ الكَلِمَةِ أوْ آخِرِها"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And Zayd ibn Aslam said: they are names for the surahs. And al-Kalbi said: they are oaths by which Allah the Exalted swore, because of their honor and excellence.",
+    "r": "2:1",
+    "q_ar": "وَقَالَ زَيْدُ بْنُ أَسْلَمَ: هِيَ أَسْمَاءٌ لِلسُّوَرِ. وَقَالَ الْكَلْبِيُّ: هِيَ أَقْسَامٌ أَقْسَمَ اللَّهُ تَعَالَى بِهَا لِشَرَفِهَا وَفَضْلِهَا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "As for a single letter pointing to a name, when it could point to another name without one of them being more fitting than the other in the assumed or implied wording, whether by convention or otherwise, this is something that can only be understood by *tawqif* (a text from the Shari'ah).",
+    "r": "2:1",
+    "q_ar": "فَأَمَّا دَلَالَةُ الْحَرْفِ الْوَاحِدِ عَلَى اسْمٍ يُمْكِنُ أَنْ يَدُلَّ عَلَى اسْمٍ آخَرَ مِنْ غَيْرِ أَنْ يَكُونَ أَحَدُهُمَا أَوْلَى مِنَ الْآخَرِ فِي التَّقْدِيرِ أَوِ الْإِضْمَارِ بِوَضْعٍ وَلَا بِغَيْرِهِ، فَهَذَا مِمَّا لَا يُفْهَمُ إِلَّا بِتَوْقِيفٍ"
+   },
+   {
+    "b": "tanwir",
+    "q": "What invalidates them is that if these letters were cut out of names or words, it would have been right to pronounce them by their sounds, not by their names.",
+    "r": "2:1",
+    "q_ar": "يُبْطِلُها أنَّ هَذِهِ الحُرُوفَ لَوْ كانَتْ مُقْتَضَبَةً مِن أسْماءٍ أوْ كَلِماتٍ لَكانَ الحَقُّ أنْ يُنْطَقَ بِسَمِيّاتِها لا بِأسْمائِها"
+   },
+   {
+    "b": "shawkani",
+    "q": "And that is that what is narrated from the Companions on this differs and contradicts itself, so if we act on what one of them said and not the other, that would be an arbitrary choice with no basis.",
+    "r": "2:1",
+    "q_ar": "وهو أنَّ المَرْوِيَّ عَنِ الصَّحابَةِ في هَذا مُخْتَلِفٌ مُتَناقِضٌ، فَإنْ عَمِلْنا بِما قالَهُ أحَدُهم دُونَ الآخَرِ كانَ تَحَكُّمًا لا وجْهَ لَهُ"
+   }
+  ],
+  "flag": "يذكر بالمعنى روايات عن ابن عباس والسلف في تفسير الحروف بأسماء الله أو بكلمات (أنا الله أعلم، من طريق أبي الضحى عن ابن عباس عند ابن جرير وابن أبي حاتم) أو بالقسم، دون الحكم على أسانيدها لأن المصادر المحلية (ومنها حواشي موسوعة التفسير المأثور) لم تحكم عليها؛ وينقل نقد ابن كثير وابن عاشور والشوكاني لها، ويشير دون تسمية إلى محاولة ابن جرير الجمع بينها كما حكاها ابن كثير. لم يذكر تفصيل الأسماء المنسوبة لكل حرف."
+ },
+ {
+  "id": "la-tsadiq-altawarikh",
+  "group": "aqwal",
+  "title": "Don't believe anyone who pulls dates out of them",
+  "hook": "There are people who turn the letters into numbers and pull out dates and events. Ibn Kathir answered this method centuries ago.",
+  "verses": [],
+  "body": "Maybe you've come across a clip or a post saying: if you count the letters at the start of the surahs in a certain way, you'll get the year of some major event, or the date of something that's going to happen. The talk glitters and grabs your attention, but let's see what the scholars of tafsir said about this method before we believe it.\n\nThe idea is old: that every letter has a matching number, and if you add up the numbers you get a period of time or a date. And Ibn Kathir answers it in strong words: whoever claimed that these letters point to knowing durations, and that the times of events, trials and great battles can be extracted from them, \"has claimed what is not his, and flown where he has no business flying.\" And the great battles here are *malahim*, the major wars. And \"flown where he has no business flying\" is like when we say: he went into something that's not his field.\n\nAnd the narration that the people of this method rely on, Ibn Kathir says, is weak, and that it all revolves around Muhammad ibn al-Sa'ib al-Kalbi, meaning all its chains go back to him, and he is one of those whose reports cannot be used as proof when he is alone in narrating them. So even the foundation they built on isn't established.\n\nAnd think about it with your own mind: al-Shawkani says that if the Companions had had anything from the Prophet ﷺ about the meaning of these letters, they would not have failed to pass it on from him. So if the Companions, who lived through the revelation of the Qur'an, didn't pass on from him any calculations or dates, where did the person calculating today get them from?\n\nTake this as a rule that protects you: any talk that pulls numbers, dates and future events out of the Qur'an without an authentic text, leave it with a clear conscience. The Qur'an was revealed as guidance that you recite, reflect on and act upon, not riddles whose codes you crack. And the disjointed letters you recite with humility, and say what the scholars said: Allah knows best what He meant.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "As for whoever claimed that they point to knowing durations, and that the times of events, trials and great battles can be extracted from that, he has claimed what is not his, and flown where he has no business flying.",
+    "r": "2:1",
+    "q_ar": "وَأَمَّا مَنْ زَعَمَ أَنَّهَا دَالَّةٌ عَلَى مَعْرِفَةِ الْمَدَدِ، وَأَنَّهُ يُسْتَخْرَجُ مِنْ ذَلِكَ أَوْقَاتُ الْحَوَادِثِ وَالْفِتَنِ وَالْمَلَاحِمِ، فَقَدِ ادَّعَى مَا لَيْسَ لَهُ، وَطَارَ فِي غَيْرِ مَطَارِهِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "For this revolves around Muhammad ibn al-Sa'ib al-Kalbi, and he is one of those whose reports cannot be used as proof when he narrates them alone.",
+    "r": "2:1",
+    "q_ar": "فَهَذَا مَدَارُهُ عَلَى مُحَمَّدِ بْنِ السَّائِبِ الْكَلْبِيِّ، وَهُوَ مِمَّنْ لَا يُحْتَجُّ بِمَا انْفَرَدَ بِهِ"
+   },
+   {
+    "b": "shawkani",
+    "q": "Then, if they had had anything from the Prophet (may Allah bless him and his family and grant him peace) about this, they would not have failed to relate it from him and attribute it to him.",
+    "r": "2:1",
+    "q_ar": "ثُمَّ لَوْ كانَ عِنْدَهم شَيْءٌ عَنِ النَّبِيِّ صَلّى اللَّهُ عَلَيْهِ وآلِهِ وسَلَّمَ في هَذا لَما تَرَكُوا حِكايَتَهُ عَنْهُ ورَفْعَهُ إلَيْهِ"
+   }
+  ],
+  "flag": "يشير المدخل تحذيرا إلى الرواية الضعيفة (قصة يهود المدينة وحساب الجمل، مدارها على الكلبي) دون ذكر تفاصيلها ولا أرقامها، مع حكم ابن كثير عليها."
+ },
+ {
+  "id": "alif-lam-mim",
+  "group": "tilawa",
+  "title": "They are read: Alif, Lam, Meem",
+  "hook": "The first rule in reciting them: you pronounce the name of each letter, not its sound. And there are small details that make a difference in pronunciation.",
+  "verses": [
+   {
+    "ref": "2:1",
+    "quote": "الم"
+   },
+   {
+    "ref": "20:1",
+    "quote": "طه"
+   },
+   {
+    "ref": "36:1-2",
+    "quote": "يس وَالْقُرْآنِ الْحَكِيمِ"
+   }
+  ],
+  "body": "If someone sees \"Alif Lam Meem\" (الم) for the first time, he might read it as one word, like *alam*. But the correct recitation is: Alif, Lam, Meem, each letter by its name, with its ending silent. Ibn 'Ashur says there is no disagreement that the reciter pronounces them by the names of the letters of the alphabet, so he says \"Alif Lam Meem,\" and does not say *alam* as though it were a word.\n\nAnd notice that in the mushaf they are written with the shapes of the letters only, the way a teacher writes the shape of a letter on the board and says its name. So don't let the writing make you read them as a word; read them as letters.\n\nAnd there are letters whose names in the language are drawn out: Ra, Ha, Ya, Ta and the throaty Ha, which we normally say as *ra'*, *ha'*, *ya'*. But at the start of the surahs they are read short: *ra*, *ha*, *ya*, *ta*, *ha*. And Ibn 'Ashur says the reciters agreed on this unanimously. So \"Ta Ha\" is read *ta ha*, \"Ya Seen\" *ya seen*, \"Ha Meem\" *ha meem*, and \"Alif Lam Ra\" *alif lam ra*.\n\nAnd this pronunciation itself helps you tell apart the views that get passed around. Some people say \"Ya Seen\" means \"O master\" (*ya sayyid*), and Ibn 'Ashur weakens this by the fact that the reciters pronounce it with a *n* at the end: *ya seen*. And there is a narration that it means \"O human being\" in the language of Abyssinia, which Ibn Kathir reports from Sa'id ibn Jubayr and others, but Ibn 'Ashur says he doesn't think it is authentic from Ibn 'Abbas, because it is written in the mushafs as two letters.\n\nAnd the practical bottom line: recite each opening as separate letters by their names, keep the letters that end in *a* short, and take the details of elongation from a skilled teacher who listens to you. And the next entry shows you a special case at the start of Ali 'Imran.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And that is why the reciter only says (Alif, Lam, Meem), for example, and does not say (*alama*).",
+    "r": "2:1",
+    "q_ar": "ولِذَلِكَ إنَّما يَقُولُ القارِئُ (ألِفْ لامْ مِيمْ) مَثَلًا ولا يَقُولُ (ألَمَ)"
+   },
+   {
+    "b": "tanwir",
+    "q": "And that is why the reciters agreed unanimously not to lengthen the letters *ra*, *ha*, *ya*, *ta*, *ha* which are at the beginnings of the surahs, even though those names are lengthened in the ordinary use of the language.",
+    "r": "10:1",
+    "q_ar": "ولِذَلِكَ أجْمَعَ القُرّاءُ عَلى عَدَمِ مَدِّ الحُرُوفِ: را. ها. يا. طا. حا. الَّتِي في أوائِلِ السُّوَرِ وإنْ كانَتْ تِلْكَ الأسْماءُ مَمْدُودَةً في اسْتِعْمالِ اللُّغَةِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And among the people are some who said: \"Ya Seen\" is a shortening of *ya sayyid* (\"O master\"), addressed to the Prophet ﷺ. What weakens it is that the reciters pronounce it with a *n*.",
+    "r": "36:1",
+    "q_ar": "ومِنَ النّاسِ مَن قالَ: إنَّ يس اخْتِزالُ: يا سَيِّدُ، خِطابًا لِلنَّبِيءِ ﷺ ويُوهِنُهُ نُطْقُ القُرَّآءِ بِها بِنُونٍ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And in it, from Ibn 'Abbas, is that it means \"O human being\" in the language of Abyssinia. And from him, that it is so in the dialect of Tayy'. And I do not think this is authentic from him, because its being written in the mushafs as two letters contradicts that.",
+    "r": "36:1",
+    "q_ar": "وفِيهِ عَنِ ابْنِ عَبّاسٍ أنَّهُ: يا إنْسانُ، بِلِسانِ الحَبَشَةِ. وعَنْهُ أنَّها كَذَلِكَ بِلُغَةِ طَيِّءٍ. ولا أحْسَبُ هَذا يَصِحُّ عَنْهُ لِأنَّ كِتابَتَها في المَصاحِفِ عَلى حَرْفَيْنِ تُنافِي ذَلِكَ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "That \"Ya Seen\" means \"O human being.\" And Sa'id ibn Jubayr said: it is so in the language of Abyssinia.",
+    "r": "36:1",
+    "q_ar": "أَنَّ \"يس\" بِمَعْنَى: يَا إِنْسَانُ. وَقَالَ سَعِيدُ بْنُ جُبَيْرٍ: هُوَ كَذَلِكَ فِي لُغَةِ الْحَبَشَةِ"
+   }
+  ],
+  "flag": "خلاف في معنى (يس): ابن كثير ينقل (يا إنسان) عن ابن عباس وعكرمة والضحاك والحسن وابن عيينة وأنه بالحبشية عند سعيد بن جبير، وابن عاشور يستبعد صحته عن ابن عباس ويضعف (يا سيد)."
+ },
+ {
+  "id": "alif-lam-mim-allah",
+  "group": "tilawa",
+  "title": "\"Alif Lam Meem\" in Ali 'Imran: why does the Meem take an a?",
+  "hook": "In Al-Baqarah the Meem is silent, but in Ali 'Imran, if you join it to what follows, you hear it with an *a* (*meema*). And the reason is the name of Allah that comes after it.",
+  "verses": [
+   {
+    "ref": "3:1-2",
+    "quote": "الم اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ"
+   },
+   {
+    "ref": "19:1",
+    "quote": "كهيعص"
+   }
+  ],
+  "body": "Listen to a reciter reciting the start of Ali 'Imran without stopping, and you'll hear him say: *alif lam meema Allah*. The Meem has taken an *a*, even though at the start of Al-Baqarah you pronounce it silent. Why did it change?\n\nAl-Baghawi explains the reason like this: the Meem ends silent, and what comes after it is the name of Allah, *Allahu* (الله), and the *a* at its beginning drops out in pronunciation when you join the words, so the silent Meem meets the silent Lam. And the Arabs don't pronounce two silent letters one after the other like that, so a vowel is needed to separate them. And he says the Meem is read with an *a* and joined, according to most reciters, and that it took the *a* because two silent letters met, so it was given the lightest of the vowels, which is *a*. And there is another explanation from Abu al-Su'ud: that this *a* is the vowel of the *hamzah* (the glottal stop) at the start of the name of Allah, moved onto the Meem. So the scholars agree that the Meem takes an *a* when joined, and they differ in explaining why.\n\nAnd Ibn al-Jazari, in his book al-Nashr, one of the most important references on the ten readings, points out that reciters may recite this Meem, when joining, in two ways: lengthening it or keeping it short. So don't be surprised if you hear one reciter lengthen it and another keep it short. He also mentions that Abu Ja'far, one of the ten reciters, has his own way of making a *sakt* on the letters of the openings, and *sakt* is a brief pause without taking a breath.\n\nAnd if you stop at \"Alif Lam Meem\" and start again with *Allahu* (الله), the Meem goes back to being silent, as in Al-Baqarah, and you pronounce the first letter of the name of Allah normally. So the *a* only comes when you join.\n\nAnd close to this is \"Kaf Ha Ya 'Ayn Sad\" at the start of Maryam: Ibn al-Jazari mentions that the reciters have, for the \"'Ayn,\" long, medium and short elongation, meaning the length of the elongation differs from one line of transmission to another, and he mentions that they differed about *imalah* in \"Ha\" and \"Ya,\" and *imalah* is tilting the *a* sound a little toward an *i*. All of this is within the authentic readings, and the best thing is to take it from a skilled teacher who listens to you and whom you listen to, because pronunciation is passed on by listening before books.",
+  "src": [
+   {
+    "b": "baghawi",
+    "q": "So He, Mighty is the One who speaks, said: {{3:1-2|Alif, Lam, Meem. Allah}}, with the Meem taking an *a*, joined, according to most. And the Meem was given an *a* only because two silent letters met; it was moved to the lightest of the vowels.",
+    "r": "3:1",
+    "q_ar": "فَقَالَ عَزَّ مِنْ قَائِلٍ ﴿الم اللَّهُ﴾ مَفْتُوحُ الْمِيمِ، مَوْصُولٌ عِنْدَ الْعَامَّةِ، وَإِنَّمَا فَتْحُ الْمِيمِ لِالْتِقَاءِ السَّاكِنَيْنِ حُرِّكَ إِلَى أَخَفِّ الْحَرَكَاتِ"
+   },
+   {
+    "b": "abusuud",
+    "q": "As for the *a* in it in the well-known reading, it is only the vowel of the *hamzah* of the name of Allah, thrown onto the Meem.",
+    "r": "3:1",
+    "q_ar": "وأمّا ما فِيها مِنَ الفَتْحِ عَلى القِراءَةِ المَشْهُورَةِ فَإنَّما هي حَرَكَةُ هَمْزَةِ الجَلالَةِ أُلْقِيَتْ عَلى المِيمِ"
+   },
+   {
+    "b": "nashr",
+    "q": "Abu Ja'far's way of making a *sakt* on the letters of the openings has already been given in the chapter on *sakt*, and the pointer to the permissibility of both lengthening and shortening from them in \"Meem Allah,\" when joining, has also been given.",
+    "r": "3:1",
+    "q_ar": "تَقَدَّمَ مَذْهَبُ أبِي جَعْفَرٍ في السَكْتِ عَلى حُرُوفِ الفَواتِحِ مِن بابِ السَكْتِ وَتَقَدَّمَ أيْضًا الإشارَةُ إلى جَوازِ وجْهَيَ المَدِّ والقَصْرِ عَنْهم في م اللَهُ حالَةَ الوَصْلِ"
+   },
+   {
+    "b": "nashr",
+    "q": "And their ways regarding the permissibility of long, medium and short elongation in \"'Ayn\" have already been given in the chapter on lengthening and shortening.",
+    "r": "19:1",
+    "q_ar": "وَتَقَدَّمَ مَذاهِبُهم في جَوازِ المَدِّ والتَوَسُّطِ والقَصْرِ في \" عَيْنْ \" في بابِ المَدِّ والقَصْرِ"
+   },
+   {
+    "b": "nashr",
+    "q": "Abu Ja'far's way of making a *sakt* on the letters has already been given, and their difference about *imalah* in \"Ha\" and \"Ya\" has already been given in the chapter on *imalah*.",
+    "r": "19:1",
+    "q_ar": "تَقَدَّمَ مَذْهَبُ أبِي جَعْفَرٍ في السَكْتِ عَلى الحُرُوفِ وَتَقَدَّمَ اخْتِلافُهم في إمالَةِ \" ها \"، و\" يا \" مِن بابِ الإمالَةِ"
+   }
+  ],
+  "flag": "تعليل فتح الميم مختلف فيه: البغوي يقول لالتقاء الساكنين، وأبو السعود يقول هي حركة همزة الجلالة نقلت إلى الميم، والمدخل يذكر القولين. البغوي والرازي يذكران قراءة بسكون الميم وقطع الهمزة من طريق أبي بكر عن عاصم، ولم تذكر لأن النشر لم يذكرها عند الآية. تفاصيل القراءات (وجها المد والقصر في ميم الوصل، سكت أبي جعفر، المد والتوسط والقصر في عين، الخلاف في إمالة ها ويا) مأخوذة من إحالات مختصرة في النشر عند فرش السور، وأبوابها الأصلية (باب المد، باب السكت، باب الإمالة) غير متاحة بالأداة. تعريف السكت والإمالة تعريف عام، يحسن مراجعته مع مختص في القراءات."
+ },
+ {
+  "id": "aya-walla-la",
+  "group": "tilawa",
+  "title": "\"Alif Lam Meem\" is an ayah on its own, but \"Alif Lam Ra\" isn't?",
+  "hook": "Open Al-Baqarah: \"Alif Lam Meem\" is the first ayah on its own. Open Yunus: \"Alif Lam Ra\" is part of the first ayah along with other words. Why the difference?",
+  "verses": [
+   {
+    "ref": "2:1",
+    "quote": "الم"
+   },
+   {
+    "ref": "10:1",
+    "quote": "الر تِلْكَ آيَاتُ الْكِتَابِ الْحَكِيمِ"
+   },
+   {
+    "ref": "42:1-2",
+    "quote": "حم عسق"
+   }
+  ],
+  "body": "Try comparing with the mushaf in your hands: in Al-Baqarah, the first ayah is just \"Alif Lam Meem,\" and after it comes the ayah number marker. In Yunus, the first ayah is {{10:1|Alif, Lam, Ra. These are the verses of the wise Book}}, all together. And in Ash-Shura you find \"Ha Meem\" as an ayah, and \"'Ayn Seen Qaf\" as a second ayah on its own. What's the story?\n\nCounting the ayahs is a science with its own experts, and each of the old centers of recitation had its own count: the people of Madinah, Makkah, the Levant (al-Sham), Basra and Kufa. And the mushaf found in most homes today follows the count of the people of Kufa. And you can check this yourself with Surah Ash-Shura: Ibn 'Ashur mentions that its ayahs are fifty according to the people of Madinah, Makkah, the Levant and Basra, and fifty-three according to the people of Kufa. Open your mushaf and look at the last number in it: you'll find it's fifty-three.\n\nAnd al-Zamakhshari, in al-Kashshaf, lists the Kufan count for you in detail: \"Alif Lam Meem\" is an ayah in all six of its surahs, \"Alif Lam Meem Sad\" is an ayah, \"Ta Seen Meem\" is an ayah, \"Ta Ha\" and \"Ya Seen\" are each an ayah, \"Ha Meem\" is an ayah in all its surahs, \"Ha Meem 'Ayn Seen Qaf\" is two ayahs, and \"Kaf Ha Ya 'Ayn Sad\" is an ayah. As for \"Alif Lam Ra,\" \"Alif Lam Meem Ra,\" \"Ta Seen,\" \"Sad,\" \"Qaf\" and \"Nun,\" they didn't count them as ayahs. And he says that those other than the Kufans didn't count any of them as an ayah at all.\n\nSo why is \"Alif Lam Meem\" an ayah and \"Alif Lam Ra\" not? Al-Zamakhshari answers frankly: this is a *tawqifi* knowledge with no room for analogy, like knowing the surahs themselves. And *tawqifi* is an important word: something that reached us through transmission and teaching from generation to generation, not something we work out with our minds. There's no rule saying: if the letters are three, it becomes an ayah.\n\nAnd Ibn 'Ashur confirms that these openers are Qur'an without any doubt, and the disagreement is only over whether they are separate ayahs or part of the ayah after them. And he mentions that the view chosen by the majority of reciters is that they are part of the ayah after them, though he himself leans toward their being ayahs. In other words, the issue is one of disagreement among the scholars, and it is all within the bounds of counting; it changes nothing of the Qur'an itself. And he has an observation about the way \"Ha Meem 'Ayn Seen Qaf\" is written: why was \"Ha Meem\" written separately from \"'Ayn Seen Qaf,\" and not joined in writing like \"Alif Lam Meem Ra,\" \"Alif Lam Meem Sad\" and \"Kaf Ha Ya 'Ayn Sad\"? He says it's because what comes after the Meem in those surahs is a single letter, so joining it was more fitting, while \"'Ayn Seen Qaf\" is three letters that resemble a word, so separating it was more fitting.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And its ayahs were counted as fifty by the people of Madinah, Makkah, the Levant and Basra, and fifty-three by the people of Kufa.",
+    "r": "42:1",
+    "q_ar": "وعُدَّتْ آيُها عِنْدَ أهْلِ المَدِينَةِ ومَكَّةَ والشّامِ والبَصْرَةِ خَمْسِينَ، وعِنْدَ أهْلِ الكُوفَةِ ثَلاثًا وخَمْسِينَ"
+   },
+   {
+    "b": "kashshaf",
+    "q": "This is the school of the Kufans. As for those other than them, they did not count any of them as an ayah.",
+    "r": "2:1",
+    "q_ar": "هذا مذهب الكوفيين ومن عداهم، لم يعدّوا شيئا منها آية"
+   },
+   {
+    "b": "kashshaf",
+    "q": "I said: this is a *tawqifi* knowledge (known only by transmission) with no room for analogy in it, like knowing the surahs.",
+    "r": "2:1",
+    "q_ar": "قلت: هذا علم توقيفى لا مجال للقياس فيه كمعرفة السور"
+   },
+   {
+    "b": "tanwir",
+    "q": "And these openers are Qur'an without any doubt, but there is disagreement about whether they are separate ayahs. The most apparent view is that they are not separate ayahs; rather they are parts of the ayahs that follow them, according to the view chosen among the schools of the majority of reciters.",
+    "r": "2:1",
+    "q_ar": "وهاتِهِ الفَواتِحُ قُرْآنٌ لا مَحالَةَ ولَكِنِ اخْتُلِفَ في أنَّها آياتٌ مُسْتَقِلَّةٌ والأظْهَرُ أنَّها لَيْسَتْ بِآياتٍ مُسْتَقِلَّةٍ بَلْ هي أجْزاءٌ مِنَ الآياتِ المُوالِيَةِ لَها عَلى المُخْتارِ مِن مَذاهِبِ جُمْهُورِ القُرّاءِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "Because what comes after the Meem in the three surahs is a single letter, so joining it to what precedes it is more fitting, unlike what is in this surah, for it is three letters resembling a word, so it was more fitting to separate it.",
+    "r": "42:1",
+    "q_ar": "لِأنَّ ما بَعْدَ المِيمِ في السُّوَرِ الثَّلاثِ حَرْفٌ واحِدٌ فاتِّصالُهُ بِما قَبْلَهُ أوْلى بِخِلافِ ما في هَذِهِ السُّورَةِ فَإنَّهُ ثَلاثَةُ حُرُوفٍ تُشْبِهُ كَلِمَةً فَكانَتْ أوْلى بِالِانْفِصالِ"
+   }
+  ],
+  "flag": "القول بأن المصحف المتداول (رواية حفص) على العد الكوفي استنتاج من مطابقة عدد آيات الشورى فيه (53) لما ذكره ابن عاشور، ومن مطابقة ترقيم الفواتح فيه لتعداد الزمخشري لمذهب الكوفيين. تأكد من الصياغة. ابن عاشور (2:1) يذكر أن الصحيح عن الكوفيين أن جميعها آيات، وهذا يخالف تفصيل الزمخشري المطابق لترقيم المصحف المتداول؛ المدخل يعتمد تفصيل الزمخشري. وفي فصل حم عن عسق كلام ابن عاشور قد يكون عن الرسم لا عن العد."
+ }
+]

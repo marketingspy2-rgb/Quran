@@ -1,0 +1,8 @@
+- [hadith] paragraph 4 (Ubayy ibn Ka'b, al-Bukhari 4959, Muslim 799): our translation; the recited words «لم يكن الذين كفروا» kept as transliteration *Lam yakun alladhina kafaru* with "the opening words of this surah", rather than a Saheeh token inside the Prophet's speech.
+- [arabic] paragraph 10 (*al-bayyinah* with "al-" only in this surah): Saheeh renders it "clear evidence" with no article, so I spelled out that the point is about the Arabic definite form.
+- [arabic] paragraphs 14 and 23 (*qayyimah*): Saheeh has "correct writings" and "the correct religion"; the prose explains the Arabic word as "straight", and the repetition point uses Saheeh's "correct" in both places.
+- [aqidah] paragraphs 17 to 18 (People of the Scripture "agreed that his prophethood was true ... denied ... out of transgression and envy"): statement about Jews and Christians, from al-Muyassar, translated literally.
+- [aqidah] paragraph 25 (disbelievers among the People of the Scripture in Hell forever, "because they knew the truth, and left it"): translated literally, no softening.
+- [aqidah] paragraph 20 ("Moses, Jesus and Muhammad, peace be upon them, all came with the same foundation"): translated as is.
+- [term] paragraph 21 (*hunafa'*, tawhid, shirk): glossed briefly as "the belief in the oneness of Allah" and "associating partners with Allah".
+- [hadith] paragraph 4 (review stories-r13): the words the Prophet was told to recite, «لم يكن الذين كفروا», now also carry a Saheeh token (98:1) after the transliteration, following the rule that an ayah quoted inside a hadith is a token.

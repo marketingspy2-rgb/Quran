@@ -1,0 +1,18 @@
+- [aqidah] paragraph 4: al-Sa'di «وجود الجن، وأنهم مكلفون مأمورون منهيون مجازون بأعمالهم» rendered "the existence of the jinn, and that they are accountable, commanded, forbidden, and recompensed for their deeds".
+- [hadith] paragraph on 72:1 (Sahih al-Bukhari, Ibn 'Abbas): paraphrased as in the Arabic; the quoted phrase «وإنما أوحي إليه قول الجن» rendered "and what was revealed to him was only the words of the jinn"; «قل أوحي إلي» inside it given as the token 72:1.
+- [term] «أنصتوا» / «الإنصات»: rendered "Listen quietly" / "listening quietly (*insat*)", to keep the Arabic's contrast with plain hearing.
+- [aqidah] paragraph on al-Sa'di's «إيمان العوائد والمربى والإلف... فإنه إيمان تقليد تحت خطر الشبهات»: translated faithfully ("a faith of imitation, in danger from doubts"); the Arabic's own comment "the second isn't wrong, but it's weak" kept.
+- [attribute] 72:3 «جد ربنا»: Saheeh "nobleness"; the Arabic explains *jadd* as greatness and majesty (not "grandfather"), kept with Saheeh's wording noted. Al-Sa'di's «يضاد كمال الغنى» rendered "opposed to perfect self-sufficiency".
+- [aqidah] paragraph on 72:6: al-Muyassar's «هذه الاستعاذة بغير الله» من «الشرك الأكبر» rendered "this seeking refuge in other than Allah" is part of "the major shirk (associating partners with Allah)". 'Ikrimah's report that the jinn feared humans translated as is.
+- [arabic] 72:7 «أن لن يبعث الله أحدا»: Saheeh "send anyone [as a messenger]" while the Arabic story (and al-Sa'di, "when they denied the resurrection") reads it as resurrection; I wrote "would never raise anyone" and noted Saheeh's wording.
+- [hadith] paragraph on the soothsayers: «أكثر من مائة كذبة» ("more than a hundred lies") kept as the Prophet's words, as in the Arabic; no source given in the Arabic.
+- [aqidah] paragraph on 72:10 and the next one: Ibn Kathir «أسندوا الشر إلى غير فاعل، والخير أضافوه إلى الله عز وجل»; the hadith «والشر ليس إليك» rendered "And evil is not to be ascribed to You"; «قدر الله وما شاء فعل» rendered "Allah decreed it, and what He willed, He did"; the Arabic's own sentence "Everything is by Allah's decree, but good manners mean you don't ascribe the evil to Him" kept.
+- [other] paragraph on 72:11: al-Sa'di's «كل حزب بما لديهم فرحون» given as the Saheeh token 23:53 ("each faction, in what it has, rejoicing"); it also occurs in 30:32 with different wording.
+- [attribute] al-Sa'di on 72:12 «وأن نواصينا بيد الله» rendered literally "our forelocks are in the hand of Allah".
+- [arabic] 72:14 «القاسطون» vs «المقسطين»: added one sentence that both come from the same root but mean opposite things, which the Arabic reader sees at once.
+- [arabic] 72:16 «ماء غدقا»: Saheeh "abundant provision"; I noted the literal "abundant water".
+- [term] 72:18 «المساجد»: Saheeh "masjids"; I added "the places of prostration".
+- [other] paragraph on 72:19: Ibn Kathir's three views translated; "the most apparent" kept for the third.
+- [aqidah] paragraph on 72:23: al-Sa'di «المعصية الكفرية»، «وأما مجرد المعصية؛ فإنه لا يوجب الخلود في النار»، «أجمع عليه سلف الأمة» rendered "disobedience that amounts to disbelief", "mere disobedience... does not bring about abiding forever in the Fire", "the early generations of the Ummah agreed upon".
+- [aqidah] paragraph on 72:26-27 (the unseen and the messengers): translated as in the Arabic.
+- [other] paragraph on al-Biqa'i and Nuh: «يقشعر له البدن» rendered "gives you goosebumps"; «من غير الجنس» rendered "from another kind of being".

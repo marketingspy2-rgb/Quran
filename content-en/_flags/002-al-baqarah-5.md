@@ -1,0 +1,13 @@
+- [ruling] 2:104 "Ra'ina": al-Sa'di "the forbidding of what is permissible when it is a means to what is forbidden" (blocking the means) translated as is; *Ra'ina* and *Unthurna* kept as in Saheeh, with short glosses.
+- [ruling] 2:106 abrogation (*naskh*): al-Sa'di's definition and "never to something less beneficial" translated as is; the doctor-and-medicine example kept with "to Allah belongs the highest example".
+- [attribute] 2:115 "there is the Face of Allah": Saheeh token only; the Arabic gives only al-Sa'di's applications, no interpretation of the attribute.
+- [ruling] 2:115: voluntary prayer on one's mount while travelling facing any direction; praying in the wrong direction after doing one's best to find the qiblah "valid according to the majority of scholars": translated as is.
+- [aqidah] 2:116-117 "Allah has taken a son" / "Be, and it is": Saheeh tokens; al-Sa'di on *badi'* ("with no previous example") translated.
+- [other] Editorial note on 2:120 (understood in its context; does not rule out kindness, justice and good dealings) kept with "needs review".
+- [arabic] 2:121 *yatlunahu*: Saheeh "recite it with its true recital"; added that the word also means "follow", since al-Sa'di's point ("*tilawah* is following") depends on it.
+- [arabic] 2:138 *sibghah*: Saheeh "the religion of Allah"; explained with the brief's pattern that it literally means "dye", which the garment image needs.
+- [arabic] 2:93 recap *ushribu* (one word): given as Saheeh's "absorbed" with the literal "were made to drink".
+- [hadith] Hagar's words "Did Allah command you to do this?... Then He will not let us be lost" (Ibn Kathir): translated as is.
+- [aqidah] 2:124 "leadership isn't an inheritance" (the story's line on "My covenant does not include the wrongdoers"): translated as is.
+- [other] Choice of refs: the bold 2:122 (not 2:47) for the repeated call at its place in the surah; the recap "remember Episode 2... O Children of Israel, remember My favor" given 2:47; the first bold "That ... nation" after 2:133 given 2:134 and the second and the closing quote given 2:141, since the Arabic itself says "once at 134, and once here".
+- [other] Unmarked quotes made tokens: 2:83 (recap), 3:93, 14:35, 3:164, 2:47, 2:142-143 (preview), and all unvoweled repeats of 2:104-141. "What is it? What color is it?" (the cow, 2:68-69) left as prose: two-word paraphrase.

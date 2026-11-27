@@ -1,0 +1,22 @@
+- [arabic] items.273.body: *na'imun* (noun) against *yal'abun* (verb); Saheeh has "were" in both, so the point is explained in prose.
+- [arabic] items.275.body: *ulqiya* literally "were thrown"; Saheeh's "fell down" hides the passive. Explained in prose.
+- [arabic] items.279.body: *suqita fi aydihim* literally "it was dropped into their hands"; Saheeh "regret overcame them". Explained in prose.
+- [arabic] items.280.body: *sakata 'an Musa al-ghadab* literally "the anger fell silent"; Saheeh "subsided". Explained in prose.
+- [arabic] items.282.body: *asbatan* (plural counted noun after twelve) cannot show in English; explained with transliteration.
+- [arabic] items.283.body: *fa-kulu* against *wa-kulu*; Saheeh has "and eat" in both 2:58 and 7:161. Explained in prose.
+- [arabic] items.284.body: *yumassikun* (present) and *aqamu* (past); Saheeh renders both present. Explained in prose.
+- [source] items.285.body, items.285.src.1.q: Ibn 'Ashur calls the reports of the mountain being uprooted and raised weak; this is kept as he says it, beside the majority view.
+- [arabic] items.285.body: *zannu* ("thought") as certainty, and *waqi'un bihim* ("with them", not "on them"); Saheeh's "fall upon them" noted.
+- [aqidah] items.286.body: the covenant of 7:172 and the answer *bala*; Ibn 'Abbas's report "if they had said na'am they would have disbelieved" is translated as given.
+- [arabic] items.292.body: noun sentence *antum samitun* against verb *samattum*; English cannot show it, explained in prose.
+- [term] items.288.src.0.q, items.293.body: *taqwa* glossed as mindful fear of Allah.
+- [ruling] items.295.body: the ruling on spoils (for Allah and the Messenger) is translated as the source gives it.
+- [arabic] items.297.body: in 8:10 "thereby" is brought before "your hearts" in Arabic; Saheeh puts it last. Explained in prose.
+- [arabic] items.299.body: *li-yu'adhdhibahum* against *mu'adhdhibahum*; Saheeh has "would not punish" both times. Explained in prose.
+- [arabic] items.300.body: Saheeh's bracket "[source of]" in 8:36 is exactly what the Arabic leaves out; the token keeps the bracket and the prose explains it.
+- [arabic] items.302.body: *rihukum* literally "your wind"; Saheeh "your strength". Explained in prose.
+- [hadith] items.310.body, items.310.src.0.q: the report from 'Ali via Ibn 'Abbas (basmalah is a safe-conduct) is translated as given, with "may Allah honor his face" kept in the tafsir quote.
+- [hadith] items.313.body, items.313.src.0.q: the cause of revelation from al-Nu'man ibn Bashir is given as Ibn 'Ashur ranks it, no grading added.
+- [arabic] items.317.body: *minha* against *fihinna*; Saheeh has "them" for both. Explained in prose.
+- [arabic] items.320.body: *junud* ("soldiers"); Saheeh "angels". Noted in prose.
+- [other] items.310.body: the basmalah is tokened as 1:1.

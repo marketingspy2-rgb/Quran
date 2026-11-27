@@ -1,0 +1,9 @@
+- [arabic] 2:80 vs 3:24: the Arabic contrasts *ayyaman ma'dudah* (here) with *ayyaman ma'dudat* (Ali 'Imran) without explaining it; kept both transliterations next to the Saheeh tokens ("a few days" / "[a few] numbered days") and said only that the ending differs.
+- [aqidah] 2:81: al-Sa'di "what is meant here is *shirk*... whoever has faith, his sin does not encompass him" and "the believer... still has the light of faith": translated as is.
+- [arabic] 2:93 *ushribu* ("absorbed"): added that it literally means "were made to drink", which the dye image and al-Zamakhshari's quote depend on.
+- [other] 2:85 background (Aws and Khazraj, Banu Qurayzah, al-Nadir, Qaynuqa') from al-Sa'di: translated as is.
+- [aqidah] 2:87 "the Pure Spirit" = Gabriel, as the Arabic says.
+- [aqidah] 2:102 Harut and Marut: "two angels... magic was sent down to them as a test" (al-Sa'di); editorial note on the unauthentic Isra'iliyyat (al-Zuhrah) and the difference over their being angels kept with "needs review". "Babylon, in Iraq" kept.
+- [ruling] Editorial note: magic is real according to Ahl al-Sunnah, learning it and going to sorcerers is forbidden; kept with "needs review". "Protect yourself with the *adhkar*" kept.
+- [aqidah] Al-Sa'di: causes "follow the decree and predestination; they are not independent in their effect": translated as is.
+- [other] Unmarked quotes made tokens: 2:74 (recap), 3:24, 2:106 and 2:127 (preview), and all unvoweled repeats of 2:75-103.

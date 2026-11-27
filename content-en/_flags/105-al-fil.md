@@ -1,0 +1,8 @@
+- [hadith] paragraphs 6 to 12 (Abrahah, al-Qullays, Mahmud, 'Abd al-Muttalib, the elephant at al-Mughammas): sirah reports, marked "it is narrated" in the Arabic and the source lines; kept with "it is narrated".
+- [aqidah] paragraph 11 («إني أنا رب الإبل، وإن للبيت ربا سيمنعه»): rendered "I am the lord of the camels, and the House has a Lord who will protect it", lower-case "lord" for the man and capital "Lord" for Allah; the Arabic's gloss "*rabb* here means owner" kept, and "the House has an Owner" capitalized. Reviewer may prefer different wording for the Owner line.
+- [arabic] paragraph 16 (*alam tara*): Saheeh renders it "Have you not considered"; the Arabic's point rests on the literal "have you not seen", so I added "literally means: haven't you seen?".
+- [arabic] paragraph 18 (*tadlil*): Saheeh "misguidance" vs al-Muyassar "nullifying and wasting"; both kept.
+- [aqidah] paragraph 24 (Ibn Kathir: "as if destiny were telling them", «كأن القدر يقول لهم»): translated literally.
+- [hadith] paragraphs 28 and 29: «ما خلأت القصواء، وما ذاك لها بخلق، ولكن حبسها حابس الفيل» "Al-Qaswa' has not become stubborn, and that is not her nature, but she was held back by the One who held back the elephant"; «إن الله حبس عن مكة الفيل، وسلط عليها رسوله والمؤمنين» "Allah held back the elephant from Makkah, and gave His Messenger and the believers power over it."
+- [other] paragraph 25 (Ibn 'Ashur on why the story isn't repeated): translated as is.
+- [other] paragraph 30: «إذا جاء نصر الله والفتح» without tashkeel rendered with the Saheeh token 110:1.

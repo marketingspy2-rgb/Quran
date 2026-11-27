@@ -1,0 +1,7 @@
+- [attribute] 7:54 *istiwa'*: al-Sa'di's "He established Himself (*istawa*) in a manner that befits His majesty, His greatness and His dominion", following Saheeh's "established Himself above the Throne"; "We don't liken it to anything. And we don't deny it ... without asking how" kept; the Arabic's editorial note translated in brackets.
+- [aqidah] "The same sentence, letter for letter ... All of them: there is no god but Allah": translated as is.
+- [term] du'a glossed once as "call on Allah"; *fitrah* glossed as "human nature" in 7:81 paragraph.
+- [other] "the lightning in Surah Ar-Ra'd" with 13:12 "fear and aspiration": Saheeh spells it "lightening" in the token; left as in Saheeh.
+- [other] Lot section: the Arabic's discretion note kept; no added detail. 7:81 "transgressing" (Saheeh) and the Arabic's "went beyond the limit Allah set in human nature" kept.
+- [source] al-Sa'di on the she-camel from the rock and her calf as Isra'iliyyat: translated faithfully; "Isra'iliyyat" glossed.
+- [other] "The first words each of them said": the Arabic names four prophets (Noah, Hud, Salih, Shu'ayb) but lists three lines; kept as in the Arabic.

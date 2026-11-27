@@ -1,0 +1,10 @@
+- [other] Banu Qurayzah section (Sa'd ibn Mu'adh's judgment, killing of the fighters, captivity of women and children, "You have judged them with the judgment of Allah", Muslim 1768): translated faithfully, the editorial note on presenting it to today's reader kept in full.
+- [ruling] 33:26-27 "a party you killed, and you took captive a party": Saheeh token only, no extra comment added.
+- [aqidah] al-Sa'di on means and divine decree ("when decree and destiny come, every means vanishes") translated as is.
+- [aqidah] "armies [of angels] you did not see" = the angels (Ibn Kathir) translated as is.
+- [hadith] Anas ibn al-Nadr (al-Bukhari; Ahmad, Muslim, al-Tirmidhi, al-Nasa'i), the *saba*/*dabur* hadith, Hudhayfah's night (origin in Muslim; wording as in Ibn Kathir, editorial note kept), "There is no god but Allah alone... defeated the Confederates alone" (al-Bukhari 4114, Muslim 2724), "Now we will go out against them" (al-Bukhari).
+- [attribute] "Forgiving and Merciful" (33:24) introduced by al-Sa'di as "two names"; "the generosity of the Most Generous" (كرم الكريم) translated literally.
+- [term] *al-Ahzab* rendered "the Confederates" in prose; Saheeh 33:20/33:22 has "the companies": one bracketed sentence added saying so. *Fitnah* in 33:14 explained by a short bracketed sentence as turning back from their religion (as the Arabic paraphrase says).
+- [arabic] *kafa* ("sufficient") linking 33:3 and 33:25 carries over because Saheeh uses "sufficient" in both; *zaharuhum* explained via *zahr* "back" (short addition).
+- [arabic] "Indisposed toward you" (Saheeh for *ashihhah*): the Arabic explains it as "stingy"; prose says the Arabic word means stingy, holding back.
+- [other] unmarked ayah quotes made into tokens: 33:7, 33:8 (twice), 33:3, 2:214 (inside the Ibn 'Abbas/Qatadah report), 33:12 repeated.

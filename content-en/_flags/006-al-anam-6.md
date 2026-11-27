@@ -1,0 +1,8 @@
+- [ruling] al-Sa'di: "in this ayah is proof that zakah is obligatory on fruits"; giving so much that one harms one's family counted as excess: translated as is.
+- [ruling] 6:145 al-Sa'di: blood remaining in meat and veins after slaughter is lawful and pure; "don't get anxious and doubtful about it" (Arabic «لا توسوس»); the Arabic's editorial note on limiting the forbidden foods kept.
+- [aqidah] Using decree and destiny (*qadar*) as an excuse for sin: al-Sa'di's answers and the phone example translated as is; the Arabic's editorial note kept.
+- [hadith] Ibn Mas'ud's report "Whoever wants to read the scroll of the Messenger of Allah ﷺ that bears his seal..." (from Ibn Kathir) and the hadith of the lines (Ahmad and al-Hakim, via Ibn Kathir): translated faithfully; the Arabic itself says source and grading need checking.
+- [arabic] 6:152 *qultum* ("you speak"): Saheeh "you testify"; explained with the literal meaning since the Arabic's point is about all speech.
+- [arabic] 6:1 *al-zulumat* (plural) vs *al-nur* (singular): Saheeh "the darkness ... the light" hides the plural; explained in prose (no token, as the Arabic quotes single words).
+- [term] *ihsan* in "to parents, good treatment": glossed as "treat them with excellence".
+- [other] 6:153 *tattaqun*: Saheeh "become righteous"; in the "steps" paragraph rendered "become mindful of Allah" to keep the Arabic's sense of *taqwa*.

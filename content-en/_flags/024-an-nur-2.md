@@ -1,0 +1,14 @@
+- [hadith] The hadith of the slander (al-ifk): narrative and quoted lines ("my tears would not stop...", "except as the father of Joseph said", "I never thought that revelation would come down about me", "Rejoice, O 'A'ishah...", "I will praise none but Allah...") translated faithfully from the Arabic's wording; sourced in the Arabic to the two Sahihs via Ibn Kathir.
+- [hadith] 'A'ishah's quotation of 12:18 inside the hadith (﴿فصبر جميل والله المستعان على ما تصفون﴾) made a Saheeh token; "Abu Yusuf" rendered "the father of Joseph (Abu Yusuf)".
+- [other] "went out for her need" (لحاجتها) rendered "went out to relieve herself", the usual meaning.
+- [other] Honorifics: 'A'ishah, Safwan ibn al-Mu'attal, Abu Bakr "(may Allah be pleased with ...)" as in the Arabic; Jacob "peace be upon him" as in the Arabic.
+- [aqidah] "Do not think it bad for you; rather it is good for you": al-Sa'di's reasons translated as is.
+- [ruling] 24:12-13: obligation to think well of the believer and defend him verbally; accuser without four witnesses is a liar "in the sight of Allah" even if convinced (al-Sa'di): translated literally.
+- [arabic] 24:12 *bi-anfusihim* "of themselves" vs Saheeh "of one another": explained with the "Saheeh renders it as" pattern.
+- [arabic] 24:15 "received it with your tongues": Saheeh keeps the literal image; the Arabic's editorial note kept.
+- [ruling] 24:19: the threat for merely loving that immorality spread, "whether it actually happened or not"; covering up is the rule: translated faithfully.
+- [arabic] [aqidah] 24:26: Saheeh renders *al-khabithat / al-tayyibat* as "evil words / good words", while al-Sa'di (and the Arabic) read it as a general rule applying to spouses ("only a good woman is fitting for him"). I kept the Saheeh token and added one sentence explaining that the Arabic feminine plural can mean women or words and that Saheeh chose "words". Reviewer may want to check this sentence.
+- [aqidah] al-Sa'di: attacking 'A'ishah is an attack on the Prophet; she is "the most truthful of women (siddiqat al-nisa'), the best, most knowledgeable and purest of them": translated as is.
+- [other] "WhatsApp" / "Forward" modern example kept as in the Arabic.
+- [other] Editorial note on 'A'ishah's stance kept; "the reward came from above the seven heavens" kept literally.
+- [other] "Remember the previous part?" («تتذكر الجزء اللي فات؟») read as the earlier part of this story (her quoting 12:18), not the previous juz.

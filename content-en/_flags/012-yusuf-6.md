@@ -1,0 +1,8 @@
+- [ruling] 12:100 "they bowed to him in prostration": the Arabic's statement that it was a prostration of greeting and honor, permitted in their law, and that in our law prostration is for Allah alone, translated as is; the editorial note (abrogation, who is meant by "his parents") kept.
+- [attribute] 12:100 "Subtle" (*latif*): the Arabic's explanation "He brings good to you by a road you'd never expect" kept; Saheeh's "Subtle" left in the token and *latif* named in prose.
+- [aqidah] 12:110 "were certain that they had been denied": Saheeh's wording kept in the token; the Arabic's editorial note about readings and interpretations kept. Saheeh's "were certain" is stronger than the Arabic *zannu* may imply; flagged for the reviewer.
+- [aqidah] 12:106: al-Sa'di on associating others with Allah in His *uluhiyyah* rendered "in His being the only one worshipped and in His oneness".
+- [hadith] Last paragraph: "Hud has turned my hair grey" (شيبتني هود): grading not given; the Arabic's editorial note kept.
+- [other] Unmarked ayah quotes from Hud, Ibrahim and Ar-Ra'd (11:120, 11:123, 14:1, 14:5, 14:7, 14:46, 14:52, 13:1, 13:19, 13:24, 13:42) made tokens; 12:18 chosen for "so patience is most fitting" in the Patience thread (the first time Jacob said it), 13:19 for «إنما يتذكر أولو الألباب» since Ar-Ra'd is meant.
+- [arabic] 12:111 *'ibrah* "lesson" from *'ubur* "crossing over": explained in prose.
+- [term] "juz'": glossed once as one of the thirty parts of the Qur'an.

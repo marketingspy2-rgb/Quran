@@ -1,0 +1,5 @@
+- [arabic] paragraphs 22 to 25 ("fa-ummuhu hawiyah"): the whole discussion of "his mother" depends on the Arabic word *umm*, which Saheeh renders "His refuge will be an abyss". I explained that the word translated "refuge" literally means "mother" so the two explanations make sense.
+- [arabic] paragraph 21 (*radiyah*): Saheeh has "a pleasant life"; Ibn 'Ashur's point is about the literal "pleased life", so I gave the literal meaning in prose.
+- [other] paragraph 24 (the Bedouin's words "The eye of the mother of Abraham has surely been cooled!"): Arabic idiom for joy, kept literal and glossed; the ayah he heard (4:125) given as a Saheeh token though the Arabic quotes it without tashkeel.
+- [hadith] paragraph 28 ("one part of seventy parts of the fire of Hell"): our own translation of the hadith via Ibn Kathir from Ahmad (origin in al-Bukhari 3265, Muslim 2843); the al-Sa'di line "seventy times over" translated literally.
+- [aqidah] paragraph 23 ("al-hawiyah ... one of the names of the Fire"): belief statement from al-Sa'di, translated literally.

@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "ma-huwa-arrasm-alothmani",
+  "group": "mafhum",
+  "title": "Why is *al-salah* written with a *waw*? The first door into the 'Uthmani script",
+  "hook": "You open the mushaf and find words written differently from the spelling you learned at school. This isn't a mistake; there's a story behind it.",
+  "verses": [
+   {
+    "ref": "2:2",
+    "quote": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ"
+   },
+   {
+    "ref": "2:3",
+    "quote": "وَيُقِيمُونَ الصَّلَاةَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "2:2",
+    "w": "ٱلۡكِتَٰبُ",
+    "im": "الكتاب"
+   },
+   {
+    "ref": "2:3",
+    "w": "ٱلصَّلَوٰةَ",
+    "im": "الصلاة"
+   }
+  ],
+  "body": "Open the mushaf at the start of Surah Al-Baqarah, and this time focus on the letters, not on the meaning. You'll find *al-kitab*, \"the Book,\" written *al-ktb* (الكتب), without an alif (the long *a*) after the t, and above the t a small alif. And a line later you find *al-salah*, \"the prayer,\" written with a *waw*, the letter that normally stands for *w* or a long *u* (الصلوة), while you read it *al-salah* (الصلاة). If a student wrote it like that in a spelling test, the teacher would correct it. So why is the mushaf written like this?\n\nThis is called \"the 'Uthmani script\" (*al-rasm al-'uthmani*). The *rasm* is the way a word is written in letters, and *'uthmani* refers to 'Uthman ibn 'Affan (may Allah be pleased with him). In Sahih al-Bukhari, 'Uthman (may Allah be pleased with him) ordered Zayd ibn Thabit, 'Abdullah ibn al-Zubayr, Sa'id ibn al-'As and 'Abd al-Rahman ibn al-Harith ibn Hisham (may Allah be pleased with them) to copy the sheets into mushafs, and he said to the three men of Quraysh: if you and Zayd differ over anything of the Qur'an, write it in the tongue of Quraysh, because it was sent down in their tongue. And when they finished, he sent one of the mushafs they had copied to every region of the lands. And it is on the shape of these letters that the Muslims copied their mushafs, generation after generation.\n\nSo why are there words in it that go against the rules of spelling? Al-Zamakhshari, in al-Kashshaf, says that the writing of the mushaf has things in it that fall outside the standard patterns on which the science of writing and spelling was built, and that this did no harm at all, because the wording is sound and the memorization remains, and that following the writing of the mushaf is a practice that is not to be departed from. And Ibn 'Ashur adds a remark that will put you at ease: writing in the first century had no agreed rules like today. The spelling rules you know settled later, and the mushaf stayed in its first form.\n\nAnd notice something else: the Qur'an didn't reach us from paper alone. It reached us by being received in person: the teacher recites, the student listens and repeats, and every generation takes it from the one before. Ibn 'Uthaymeen says that the Qur'an is basically something recited, and recitation protects it from distortion. So the reader knows that *al-salah* written with a *waw* is read *al-salah* because he heard it that way, and the writing goes along with this hearing.\n\nIn this section we'll walk through examples from the mushaf: letters that are dropped, letters that are added, an open *t* in place of the round *t* (*ta' marbutah*, the \"-ah\" ending), words that are joined or separated, and letters that are swapped. And we'll see what the scholars said about each one, and when they said frankly that they don't know the reason.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "And there came about in the writing of the mushaf things that fall outside the standard patterns on which the science of writing and spelling was built; then that turned out to be no harm and no deficiency, because the wording is sound and the memorization remains, and following the writing of the mushaf was a practice that is not departed from",
+    "r": "2:1",
+    "q_ar": "وقد اتفقت في خط المصحف أشياء خارجة عن القياسات التي بنى عليها علم الخط والهجاء ثم ما عاد ذلك بضير ولا نقصان لاستقامة اللفظ وبقاء الحفظ، وكان اتباع خط المصحف سنة لا تخالف"
+   },
+   {
+    "b": "tanwir",
+    "q": "But the writing of the mushaf is a practice that is followed, and writing in the first century did not have agreed rules",
+    "r": "9:40",
+    "q_ar": "ولَكِنَّ رَسْمَ المُصْحَفِ سُنَّةٌ مُتَّبَعَةٌ، ولَمْ تَكُنْ لِلرَّسْمِ في القَرْنِ الأوَّلِ قَواعِدُ مُتَّفَقٌ عَلَيْها"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "No, it doesn't happen; its basis is that it is recited, so recitation protects it from distortion",
+    "r": "25:3",
+    "q_ar": "لا، ما يقع، أصله هو يُتْلَى، فالتلاوة تضبطه عن التحريف"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4780,
+    "q": "And 'Uthman said to the group of three men of Quraysh: \"If you and Zayd ibn Thabit differ over anything of the Qur'an, write it in the tongue of Quraysh, for it was sent down only in their tongue.\" So they did, until, when they had copied the sheets into the mushafs, 'Uthman returned the sheets to Hafsah, and sent to every region a mushaf of those they had copied.",
+    "k": "Book of the Virtues of the Qur'an",
+    "q_ar": "وَقَالَ عُثْمَانُ لِلرَّهْطِ الْقُرَشِيِّينَ الثَّلاَثَةِ إِذَا اخْتَلَفْتُمْ أَنْتُمْ وَزَيْدُ بْنُ ثَابِتٍ فِي شَىْءٍ مِنَ الْقُرْآنِ فَاكْتُبُوهُ بِلِسَانِ قُرَيْشٍ فَإِنَّمَا نَزَلَ بِلِسَانِهِمْ فَفَعَلُوا حَتَّى إِذَا نَسَخُوا الصُّحُفَ فِي الْمَصَاحِفِ رَدَّ عُثْمَانُ الصُّحُفَ إِلَى حَفْصَةَ وَأَرْسَلَ إِلَى كُلِّ أُفُقٍ بِمُصْحَفٍ مِمَّا نَسَخُوا"
+   }
+  ],
+  "flag": "الجملة الأخيرة في الفقرة الثانية (نسخ المسلمين مصاحفهم على صورة حروف المصاحف العثمانية) وصف عام مشهور وليس نصًا من المصادر. كلمة ابن عثيمين عن ضبط التلاوة قالها في سياق كلامه عن كتابة المصحف بغير الرسم العثماني."
+ },
+ {
+  "id": "tawqifi-am-istilahi",
+  "group": "mafhum",
+  "title": "Should we write the Qur'an in today's spelling? The scholars differed",
+  "hook": "Is the 'Uthmani script something fixed by revelation that we may not change, or a way of writing that belongs to its time? A question the scholars differed over.",
+  "verses": [
+   {
+    "ref": "25:3",
+    "quote": "وَلَا يَمْلِكُونَ مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "25:3",
+    "w": "حَيَوٰةࣰ",
+    "im": "حياة"
+   }
+  ],
+  "body": "Take the start of Surah Al-Furqan: you read *wa la hayatan*, \"nor life,\" but in the mushaf the word is written with a *waw*, *hywh* (حيوة), where ordinary spelling has *hayah* (حياة). Ibn 'Uthaymeen, explaining this place to his students, stopped at an important question: if someone wants to write the Qur'an today, must he write it in this script, or can he write it in the spelling people know?\n\nAnd he mentioned three views on the matter. The first view: departing from the 'Uthmani script is never allowed, not in teaching, not in recitation, not in any situation, because this belongs to *tawqif*. *Tawqif* means you stop at what has been handed down and don't change it; so just as we don't change the wording of the Qur'an, we don't change its writing. The second view: it may be written by the rules of each age, because the rules of writing differ with different ages and peoples, and the Qur'an came down recited, not written. And the third view distinguishes: if it is written for a scholar, then in the 'Uthmani script, and if it is written for someone who doesn't know, then in modern spelling, so that he doesn't make a mistake and read *al-salah* with a *w* sound.\n\nIbn 'Uthaymeen said in this place that the correct view is the second, because its writing isn't fixed by revelation, and that it was written in an age when the rules of writing were like this, so it stayed that way. But when he came back to the question in his tafsir of Surah Ghafir he was more careful: he said he leans toward there being no harm in writing it by today's rule for the learner, while for others there is room for both, and that the view forbidding it is, in his view, open to question. So even his own preference wasn't firm in every situation. And on the other side you find Ibn 'Ashur saying that the writing of the mushaf is a practice to be followed, even though he himself admits that writing in the first century had no agreed rules. And it is well known that the practice of the Muslims in writing mushafs, down to today, is the 'Uthmani script, and many scholars hold that it must be kept in the mushaf. So the question has a real disagreement among the people of knowledge, and each view has its evidence.\n\nWhat matters to you from this disagreement? First: don't be surprised if you hear one scholar say this and another say that; the question is a matter of scholarly judgement. And second: the mushafs in our hands today are written in the 'Uthmani script, with small marks above the letters that help you read correctly, like the small alif above the *waw* in *hayah*. So when a strange-looking word comes your way, remember that it is the same form that was copied from the mushafs of the Companions (may Allah be pleased with them), and that the correct pronunciation is preserved by being received in person.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "Departing from the 'Uthmani script is not allowed, and if a person writes the Qur'an for himself or for others, for teaching or recitation, or in any situation at all, it must be in the 'Uthmani script, on the basis that this belongs to what is fixed by revelation; so just as we do not change the wording, we do not change the writing",
+    "r": "25:3",
+    "q_ar": "لا تجوز مخالفة الرسم العثماني، ويجب على الإنسان إذا كتب القرآن لنفسه أو لغيره، تعليمًا أو تلاوة، أو أي حال من الأحوال، يجب أن يكون على الرسم العثماني، بناءً على أن هذا من باب التوقيف، فكما أننا لا نغيِّر اللفظ فكذلك لا نغيِّر الكتابة"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And the correct view is the second: that the Qur'an may be written according to the modern rules in which writing is done; because its writing is not fixed by revelation",
+    "r": "25:3",
+    "q_ar": "والصحيح القول الثاني: إنه يجوز أن يُكْتَبَ القرآن بحسب القواعد العصرية التي كُتِبَ بها؛ لأن كتابته ليست بتوقيفية"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "So I lean toward there being no harm in its being written according to the present rule for the learner, there is no doubt about that; as for others, there is room for both, but the view forbidding it is open to question",
+    "r": "40:85",
+    "q_ar": "فأنا أميل إلى أنه لا بأس أن يُكتب بمقتضى القاعدة الحاضرة بالنسبة للمتعلم لا شك في ذلك، بالنسبة لغيره فيه احتمال ولكن القول بالمنع فيه نظر"
+   },
+   {
+    "b": "tanwir",
+    "q": "But the writing of the mushaf is a practice that is followed, and writing in the first century did not have agreed rules",
+    "r": "9:40",
+    "q_ar": "ولَكِنَّ رَسْمَ المُصْحَفِ سُنَّةٌ مُتَّبَعَةٌ، ولَمْ تَكُنْ لِلرَّسْمِ في القَرْنِ الأوَّلِ قَواعِدُ مُتَّفَقٌ عَلَيْها"
+   }
+  ],
+  "flag": "المدخل يعرض خلافًا في حكم كتابة المصحف بغير الرسم العثماني كما نقله ابن عثيمين في موضعين (الفرقان 3 وغافر 85)، وترجيحه في الفرقان أقطع منه في غافر، فذكرنا الاثنين. المشهور عن جمهور العلماء (ويُنقل عن مالك وأحمد) وجوب التزام الرسم العثماني في كتابة المصحف، ولم أجد نصهم في المصادر المحلية فلم أنسبه لهم. وفي حاشية ابن المنير على الكشاف (2:1) نقل عن الباقلاني في الانتصار أن الله لم يأخذ على الحفظة رسمًا بعينه، وهو في الحاشية فلم يُقتبس. يحتاج مراجعة شرعية لطريقة عرض الخلاف، والأحسن أن يضاف قول الجمهور من مصدر معتمد. وأضاف المنسق جملة إن عمل المسلمين في كتابة المصاحف على الرسم العثماني وإن كثيرًا من العلماء يرون التزامه، بدون نسبة لأحد: تأكد منها."
+ },
+ {
+  "id": "rasm-yattasi-lilqiraat",
+  "group": "mafhum",
+  "title": "One way of writing that holds two sound readings",
+  "hook": "*Maaliki yawm al-din* or *maliki yawm al-din*? Both are mutawatir readings, and the word is written in the mushaf in a way that holds them both.",
+  "verses": [
+   {
+    "ref": "1:4",
+    "quote": "مَالِكِ يَوْمِ الدِّينِ"
+   },
+   {
+    "ref": "49:6",
+    "quote": "إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا"
+   },
+   {
+    "ref": "61:14",
+    "quote": "كُونُوا أَنْصَارَ اللَّهِ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "1:4",
+    "w": "مَٰلِكِ",
+    "im": "مالك"
+   },
+   {
+    "ref": "49:6",
+    "w": "فَتَبَيَّنُوٓاْ",
+    "im": "فتبينوا"
+   }
+  ],
+  "body": "If you hear a reciter reading in the transmission of Warsh, you'll hear him in Al-Fatihah say *maliki yawm al-din*, \"King of the Day of Recompense,\" without the long *a* after the m. Don't panic; he didn't make a mistake. This is a mutawatir reading, and mutawatir means passed on by a large group from a large group all the way back to the Prophet ﷺ, so there's no room for it to be a mistake.\n\nIbn 'Ashur mentions that the majority read it *maliki* (ملك), without an alif after the m, and that 'Asim, al-Kisa'i, Ya'qub and Khalaf read it *maaliki* (مالك), \"Owner,\" with the alif. And he points out that when the two words are joined to \"the Day of Recompense,\" their meaning becomes almost one: that Allah is the One who controls the affairs of that Day, without a partner. Now look at the word in the mushaf: it is written *mlk* without an alif, and above the m there's a small alif that tells you to lengthen it if you read in the transmission of Hafs. The bare frame itself fits both readings. (Saheeh International: {{1:4|Sovereign of the Day of Recompense}}.)\n\nAnd there's another thing that helped this roominess: the first mushafs had no vowel marks and no dots. Ibn 'Uthaymeen points out that the readings came on the script before vowel marks and *i'jam* existed, and *i'jam* is dotting. Take an example from Surah Al-Hujurat: *fa-tabayyanu* (فتبينوا), \"investigate.\" Take the dots off the word and see what's left: the same frame can be *fa-tabayyanu* and can be *fa-tathabbatu* (فتثبتوا), \"make sure.\" In Arabic script the letters *b*, *t*, *th*, *n* and *y* share one shape and only the dots tell them apart. And indeed Ibn 'Ashur mentions that Hamzah, al-Kisa'i and Khalaf read it *fa-tathabbatu*, from *tathabbut*, making sure. And the meaning in both goes together: don't believe the news until you're sure of it.\n\nAnd a third example in Surah As-Saff: {{61:14|be supporters of Allah}}, *kunu ansara Allah*. Al-Shawkani mentions that the reader of Makkah, Abu 'Amr and Nafi' (and with them Abu Ja'far, according to Ibn al-Jazari) read it with tanwin (the *-an* ending), *ansaran lillah*, \"supporters for Allah,\" and the rest as a possessive phrase, *ansara Allah*, and he says: and the script can carry both readings together. The letters are the same, and the difference is in the tanwin and where the two words are divided.\n\nSo the form of the writing in these places became like a container that holds more than one established reading. But pay attention to something important: the script isn't what produced the readings. The reading is passed on by hearing, and the script makes room for it, and this is the subject of the next entry.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And His words \"maliki\": the majority read it without an alif after the mim, and 'Asim, al-Kisa'i, Ya'qub and Khalaf read it maaliki with the alif",
+    "r": "1:4",
+    "q_ar": "وقَوْلُهُ ”مَلِكِ“ قَرَأهُ الجُمْهُورُ بِدُونِ ألِفٍ بَعْدَ المِيمِ وقَرَأهُ عاصِمٌ والكِسائِيُّ ويَعْقُوبُ وخَلَفٌ مالِكِ بِالألِفِ"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "The readings do come on the 'Uthmani script, true, but before vowel marks and grammatical endings existed. Dotting now prevents it",
+    "r": "25:3",
+    "q_ar": "القراءات على الرسم العثماني صحيح تأتي، لكن قبل أن يوجد التشكيل والإعراب. الإعجام الآن يمنع"
+   },
+   {
+    "b": "tanwir",
+    "q": "And Hamzah, al-Kisa'i and Khalaf read it fa-tathabbatu, with a ta', then a tha', then a ba', then a ta', from tathabbut",
+    "r": "49:6",
+    "q_ar": "وقَرَأ حَمْزَةُ والكِسائِيُّ وخَلَفٌ فَتَثَبَّتُوا بِفَوْقِيَّةٍ فَمُثَلَّثَةٍ فَمُوَحَّدَةٍ فَفَوْقِيَّةٍ مِنَ التَّثَبُّتِ"
+   },
+   {
+    "b": "shawkani",
+    "q": "And the rest read it as a possessive phrase, and the script can carry both readings together",
+    "r": "61:14",
+    "q_ar": "وقَرَأ الباقُونَ بِالإضافَةِ، والرَّسْمُ يَحْتَمِلُ القِراءَتَيْنِ مَعًا"
+   }
+  ],
+  "flag": "تشبيه الرسم بالوعاء الذي يتسع للقراءات صياغة تقريبية مني مبنية على قول الشوكاني «الرسم يحتمل القراءتين» وكلام ابن عثيمين؛ لم أذكر متى أضيف النقط والشكل لعدم وجود نص في المصادر. «قارئ مكة» هو ابن كثير المكي (المدقق يمنع اسمه لأنه يلتبس بالمفسر)، وابن الجزري في النشر يذكر معهم أبا جعفر أيضًا."
+ },
+ {
+  "id": "alqiraa-qabl-alkhat",
+  "group": "mafhum",
+  "title": "The reader doesn't read off the page: the story of *bil-ghudwah*",
+  "hook": "Did the readers pronounce some words a certain way because they saw them written that way? Abu Hayyan answers this suspicion firmly.",
+  "verses": [
+   {
+    "ref": "6:52",
+    "quote": "وَلَا تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "6:52",
+    "w": "بِٱلۡغَدَوٰةِ",
+    "im": "بالغداة"
+   }
+  ],
+  "body": "In Surah Al-An'am (The Cattle), Allah forbids His Prophet ﷺ from driving away the weak believers {{6:52|who call upon their Lord morning and afternoon}}. *Al-ghadah* is the start of the day, and *al-'ashiyy* its end. And in the mushaf the word is written with a *waw*, *bil-ghdwh*, like *al-salah* and *al-zakah*, which are also written with a *waw*.\n\nIbn al-Jazari, in his book al-Nashr, mentions that Ibn 'Amir, one of the ten readers, read it *bil-ghudwah* (بالغدوة), with a *u* on the gh, no vowel on the d, and a *w* after it, in this place and in Surah Al-Kahf. And the rest read it *bil-ghadah* (بالغداة), with an *a* on the gh and the d and an alif after it.\n\nHere came Abu 'Ubayd, a well-known authority on the language, and said he thought Ibn 'Amir read it this way following the writing, meaning because he saw the *waw* written. And he argued that the Companions wrote *al-salah* and *al-zakah* with a *waw* while pronouncing them with a long *a*. So by his words: the *waw* is just a way of writing, and Ibn 'Amir followed its shape.\n\nAbu Hayyan, in al-Bahr al-Muhit, answered him strongly. He said that *ghudwah*, pronounced this way, is a genuine Arabic usage reported by Sibawayh and al-Khalil, and that Ibn 'Amir read according to it, and that this usage was hidden from Abu 'Ubayd, so he thought badly of those who read with it. And he said a sentence that could serve as a rule for this whole section: how can it be thought of this group of readers that they read it so because it is written in the mushaf with a *waw*, when reading is only a practice that is followed? And he added that Ibn 'Amir was a pure Arab, who read the Qur'an to 'Uthman ibn 'Affan (may Allah be pleased with him).\n\nThe idea you come away with: a reading is passed on by hearing, from mouth to mouth, not from paper. And the script comes along with it and makes room for it. So if you see a word written in a strange way, don't think the readers invented a pronunciation for it from its shape. The pronunciation is handed down, and the writing bears witness to it.",
+  "src": [
+   {
+    "b": "nashr",
+    "q": "So Ibn 'Amir read it (bil-ghudwah) in both places with a dammah on the ghayn and a sukun on the dal, with a waw after it, and the rest read it with a fathah on the ghayn and the dal and an alif after it in both places",
+    "r": "6:52",
+    "q_ar": "فَقَرَأ ابْنُ عامِرٍ (بِالغُدْوَةِ) فِيهِما بِضَمِّ الغَيْنِ، وإسْكانِ الدالِ واوٌ بَعْدَها، وقَرَأ الباقُونَ بِفَتْحِ الغَيْنِ والدالِ وألِفٍ بَعْدَها في المَوْضِعَيْنِ"
+   },
+   {
+    "b": "bahr",
+    "q": "We only think that Ibn 'Amir and al-Sulami read that reading following the writing, and there is no proof for reading with the waw in its being written in the book; because they wrote al-salah and al-zakah with the waw while their pronunciation leaves it out",
+    "r": "6:52",
+    "q_ar": "إنَّما نَرى ابْنَ عامِرٍ والسُّلَمِيَّ قَرَآ تِلْكَ القِراءَةَ اتِّباعًا لِلْخَطِّ، ولَيْسَ في إثْباتِ الواوِ في الكِتابِ دَلِيلٌ عَلى القِراءَةِ بِها؛ لِأنَّهم كَتَبُوا الصَّلاةَ والزَّكاةَ بِالواوِ ولَفْظُهُما عَلى تَرْكِها"
+   },
+   {
+    "b": "bahr",
+    "q": "And how can it be thought of this group of readers that they read it so only because it is written in the mushaf with the waw, when reading is only a practice that is followed? And also, Ibn 'Amir was a pure Arab who lived before faulty speech appeared, because he read the Qur'an to 'Uthman ibn 'Affan",
+    "r": "6:52",
+    "q_ar": "وكَيْفَ يُظَنُّ بِهَؤُلاءِ الجَماعَةِ القُرّاءِ أنَّهم إنَّما قَرَءُوا بِها لِأنَّها مَكْتُوبَةٌ في المُصْحَفِ بِالواوِ، والقِراءَةُ إنَّما هي سُنَّةٌ مُتَّبَعَةٌ، وأيْضًا فابْنُ عامِرٍ عَرَبِيٌّ صَرِيحٌ كانَ مَوْجُودًا قَبْلَ أنْ يُوجَدَ اللَّحْنُ لِأنَّهُ قَرَأ القُرْآنَ عَلى عُثْمانَ بْنِ عَفّانَ"
+   }
+  ],
+  "flag": "قراءة ابن عامر على عثمان رضي الله عنه منقولة من كلام أبي حيان؛ تأكد من صحتها في كتب تراجم القراء."
+ },
+ {
+  "id": "bism-bila-alif",
+  "group": "hadhf",
+  "title": "*Bismi* without an alif, and *bismi* with an alif: why?",
+  "hook": "At the start of Al-Fatihah, *bismillah* is written without an alif, and in the first revelation, {{96:1|Recite in the name of your Lord}}, it's written with the alif. One word, two spellings.",
+  "verses": [
+   {
+    "ref": "1:1",
+    "quote": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+   },
+   {
+    "ref": "96:1",
+    "quote": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "1:1",
+    "w": "بِسۡمِ",
+    "im": "باسم"
+   },
+   {
+    "ref": "96:1",
+    "w": "بِٱسۡمِ",
+    "im": "باسم"
+   },
+   {
+    "ref": "1:1",
+    "w": "ٱلرَّحۡمَٰنِ",
+    "im": "الرحمن"
+   }
+  ],
+  "body": "The root of the word is *ism*, \"name,\" and when the *bi-*, \"in,\" is joined to it, it becomes *bismi*, written *b-a-s-m* (باسم). And that's how you find it written in Surah Al-'Alaq: {{96:1|Recite in the name of your Lord}}, and in Surah Al-Waqi'ah: {{56:74|So exalt the name of your Lord, the Most Great}}. But in the basmalah you read at the start of the surahs, it is written *b-s-m* (بسم), without the alif. And likewise in Surah Hud: {{11:41|Embark therein; in the name of Allah is its course and its anchorage}}.\n\nWhat's the reason? Al-Baghawi and Abu Hayyan say the alif was dropped here to lighten it, because it is used so often. The basmalah is one of the sentences said and written the most, so they lightened it in writing. And al-Qurtubi says the same: it is written without an alif, which is dispensed with because of the *b* in speech and in writing, since it is used so often. And notice that this alif isn't pronounced after the *b* in the first place, so you say *bismi* whether it is written or not. And this rule isn't special to the mushaf: even in our spelling today we write the basmalah *bism Allah* without an alif, and we write *iqra' bismi rabbik* (اقرأ باسم ربك), {{96:1|Recite in the name of your Lord}}, with the alif.\n\nAnd Abu Hayyan mentions that the same dropping happened in *al-Rahman* (الرحمن), \"the Most Merciful\": there's no alif after the m in the writing, even though you lengthen it in speech. And in our mushaf there's a small alif above the m to alert you to the lengthening. And this too has stayed in our ordinary spelling, so we write *al-Rahman* without an alif. And this small alif will come your way a lot in the mushaf.\n\nAnd there's another point you'll notice in many mushafs: the *b* in *bismi* is drawn out. Al-Baghawi reports from al-Qutaybi that it was lengthened so that the opening of the speech of Allah's Book would be with an honored letter. But Ibn 'Ashur wasn't convinced; he says that everything they said about lengthening the *b* is unconvincing, and he holds that the Companions lengthened it in Surah An-Naml because it is the start of the letter of Solomon (Sulayman, peace be upon him), and then carried it over in its written form when it became a mark at the beginnings of the surahs. So see how the scholars themselves differ about the wisdom behind it, and what is established is that this is how it was written and reached us.",
+  "src": [
+   {
+    "b": "baghawi",
+    "q": "And the alif was dropped from ism to lighten it and because it is used so often, and the ba' was lengthened; al-Qutaybi said: so that the opening of the speech of Allah's Book would be with an honored letter",
+    "r": "1:1",
+    "q_ar": "وَأُسْقِطَتِ الْأَلِفُ مِنَ الِاسْمِ طَلَبًا لِلْخِفَّةِ وَكَثْرَةِ اسْتِعْمَالِهَا وَطُوِّلَتِ الْبَاءُ قَالَ الْقُتَيْبِيُّ لِيَكُونَ افْتِتَاحُ كَلَامِ كِتَابِ اللَّهِ بِحَرْفٍ مُعَظَّمٍ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "It is written without an alif, dispensed with because of the ba' of attachment in speech and in writing, since it is used so often",
+    "r": "1:1",
+    "q_ar": "تُكْتَبُ بِغَيْرِ أَلِفٍ اسْتِغْنَاءً عَنْهَا بِبَاءِ الْإِلْصَاقِ فِي اللَّفْظِ وَالْخَطِّ لِكَثْرَةِ الِاسْتِعْمَالِ"
+   },
+   {
+    "b": "bahr",
+    "q": "And among the droppings also is the dropping of the alif in bismillah and in al-Rahman in writing, and that is because they are used so often",
+    "r": "1:1",
+    "q_ar": "ومِنَ الحَذْفِ أيْضًا حَذْفُ الألِفِ في بِسْمِ اللَّهِ وفي الرَّحْمَنِ في الخَطِّ، وذَلِكَ لِكَثْرَةِ الِاسْتِعْمالِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And they have spoken about the reason for lengthening the ba' in writing the basmalah with words that are all unconvincing, and what appears to me is that the Companions, when they wrote the mushaf, lengthened it in Surah An-Naml to indicate that it is the start of the letter of Solomon",
+    "r": "1:1",
+    "q_ar": "وقَدْ تَكَلَّمُوا عَلى مَلْحَظِ تَطْوِيلِ الباءِ في رَسْمِ البَسْمَلَةِ بِكَلامٍ كُلُّهُ غَيْرُ مُقْنِعٍ، والَّذِي يَظْهَرُ لِي أنَّ الصَّحابَةَ لَمّا كَتَبُوا المُصْحَفَ طَوَّلُوها في سُورَةِ النَّمْلِ لِلْإشارَةِ إلى أنَّها مَبْدَأُ كِتابِ سُلَيْمانَ"
+   }
+  ],
+  "flag": "تعليل تطويل الباء رأي للقتيبي نقله البغوي، وابن عاشور يرده برأي من اجتهاده؛ عُرضا رأيين لا حقيقة. أن الإملاء الحديث يكتب «بسم الله» في البسملة و«الرحمن» بلا ألف معلومة عامة من قواعد الإملاء وليست من المصادر؛ وبسببها im في البسملة (باسم) هو أصل الكلمة لا الإملاء الحديث للبسملة، وim في «الرحمن» صار الرحمن (التغيير المرئي هو الألف الصغيرة فقط)."
+ },
+ {
+  "id": "qal-wa-qul",
+  "group": "hadhf",
+  "title": "A two-letter word that holds two readings: *qala* and *qul*",
+  "hook": "The last ayah of Surah Al-Anbiya' begins with a word that Hafs reads *qala*, \"he said,\" and the rest of the ten readers *qul*, \"say.\" And the writing is one.",
+  "verses": [
+   {
+    "ref": "21:112",
+    "quote": "قَالَ رَبِّ احْكُمْ بِالْحَقِّ"
+   },
+   {
+    "ref": "23:112",
+    "quote": "قَالَ كَمْ لَبِثْتُمْ فِي الْأَرْضِ عَدَدَ سِنِينَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "21:112",
+    "w": "قَٰلَ",
+    "im": "قال"
+   },
+   {
+    "ref": "23:112",
+    "w": "قَٰلَ",
+    "im": "قال"
+   }
+  ],
+  "body": "The last ayah of Surah Al-Anbiya' we read in our mushaf as {{21:112|[The Prophet] has said, \"My Lord, judge [between us] in truth}}, *qala rabbi hkum bil-haqq*. But if you look closely at the first word in the mushaf, you'll find it written with just a *q* and an *l*, *ql* (قل), with a small alif above the *q*. The small alif is one of the pronunciation marks that help you read, and the written letters themselves are two: *q* and *l*.\n\nWhy wasn't the alif written in full? The answer becomes clear when you know that the readers differed over it. Ibn al-Jazari, in al-Nashr, mentions that Hafs transmitted *qala* (قال) with the alif, as a report, and that the rest of the readers read it as a command without an alif: *qul rabbi hkum bil-haqq*, \"Say: My Lord, judge in truth.\" So we have two mutawatir readings, and the two written letters suit both.\n\nAnd the meaning differs in a fine way. On the reading *qul*, the words are a command to the Prophet ﷺ to pray with this prayer. And on the reading *qala*, the words are a report that he prayed with it. And the prayer itself is one: O Lord, judge between us and those who denied us, in truth.\n\nAnd the same thing in Surah Al-Mu'minun: {{23:112|How long did you remain on earth in number of years}}, which begins with *qala*. It's written the same way, *q* and *l* with a small alif above. And Ibn al-Jazari mentions that the reader of Makkah, Hamzah and al-Kisa'i read it *qul* without an alif, as a command, and the rest with the alif, as a report.\n\nThis is a clear example of what we said at the start of the section: dropping a letter in the script isn't a defect. Sometimes it's exactly what lets the word hold two established readings, each of which has a correct meaning.",
+  "src": [
+   {
+    "b": "nashr",
+    "q": "So Hafs transmitted qala with the alif, as a report, and the rest read it as a command, without an alif",
+    "r": "21:112",
+    "q_ar": "فَرَوى حَفْصٌ قالَ بِالألِفِ عَلى الخَبَرِ، وقَرَأ الباقُونَ عَلى الأمْرِ مِن غَيْرِ ألِفٍ"
+   },
+   {
+    "b": "nashr",
+    "q": "So Ibn Kathir, Hamzah and al-Kisa'i read it (qul) without an alif, as a command, and the rest read it with the alif, as a report",
+    "r": "23:112",
+    "q_ar": "فَقَرَأ ابْنُ كَثِيرٍ وحَمْزَةُ والكِسائِيُّ، (قُلْ) بِغَيْرِ ألِفٍ عَلى الأمْرِ، وقَرَأ الباقُونَ بِالألِفِ عَلى الخَبَرِ"
+   }
+  ],
+  "flag": "وصف الألف الصغيرة بأنها من علامات الضبط وأن الرسم «قل» معلومة عامة من علم الرسم وليست منصوصة في المصادر المحلية. شرح معنى الدعاء «احكم بالحق» تقريب عام. «قارئ مكة» هو ابن كثير. ربط حذف الألف في الرسم باتساعه للقراءتين استنتاج من الكاتب على ضوء الخلاف الذي ذكره ابن الجزري، والمصدر لا يعلل الرسم."
+ },
+ {
+  "id": "ya-tusma-wala-tura",
+  "group": "hadhf",
+  "title": "A *ya* you hear but don't see: *al-da'* and *da'an*",
+  "hook": "{{2:186|I respond to the invocation of the supplicant when he calls upon Me}}: two words without their final *ya* in the mushaf, and some readers pronounce it.",
+  "verses": [
+   {
+    "ref": "2:186",
+    "quote": "أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ"
+   },
+   {
+    "ref": "4:146",
+    "quote": "وَسَوْفَ يُؤْتِ اللَّهُ الْمُؤْمِنِينَ أَجْرًا عَظِيمًا"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "2:186",
+    "w": "ٱلدَّاعِ",
+    "im": "الداعي"
+   },
+   {
+    "ref": "2:186",
+    "w": "دَعَانِ",
+    "im": "دعاني"
+   },
+   {
+    "ref": "4:146",
+    "w": "يُؤۡتِ",
+    "im": "يؤتي"
+   }
+  ],
+  "body": "Take the ayah of supplication in Al-Baqarah: {{2:186|I respond to the invocation of the supplicant when he calls upon Me}}. In Arabic, *ujibu da'wata al-da'i idha da'ani*. The full forms are *al-da'i* (الداعي), \"the supplicant,\" and *da'ani* (دعاني), \"he calls upon Me.\" But both words are written in the mushaf without the *ya* (the long *i*) at the end, and Hafs reads them that way, making do with the short *i*.\n\nAl-Baghawi mentions that some readers, among them Abu 'Amr, keep the *ya* in both when joining, meaning when you carry on reciting without stopping on them, and the rest drop it both when joining and when stopping. And he says the readers likewise differed over all the *ya*'s dropped from the writing throughout the Qur'an: some keep them in recitation and some drop them, and Ya'qub keeps all of them, joining and stopping. And they agreed on keeping any *ya* that is written in the script.\n\nAnd al-Biqa'i has a reflection on these two readings in particular: he says that making do with the short *i* and keeping the *ya* gives room in recitation to the Arab tribes, because some of them pronounced the *ya* and some dropped it. So the script without the *ya* holds both ways, and the readers passed on both ways.\n\nAnd a second example in Surah An-Nisa': {{4:146|And Allah is going to give the believers a great reward}}. The verb is basically *yu'ti* (يؤتي), with a *ya*, but here it's written without it. Abu Hayyan explains the reason: when the *ya* was dropped in pronunciation because two vowelless sounds met, it was dropped in writing. \"Two vowelless sounds meeting\" means two letters with no vowel one after the other, here the *ya* and the *l* of the name of Allah, so the *ya* falls away in speech, and the writing followed the speech.",
+  "src": [
+   {
+    "b": "baghawi",
+    "q": "The people of Madinah except Qalun, and Abu 'Amr, read it keeping the ya' in both when joining, and the rest drop it, joining and stopping; and likewise the readers differed over keeping the ya's dropped from the writing and dropping them in recitation; and Ya'qub keeps all of them, joining and stopping; and they agreed on keeping what is kept in the writing, joining and stopping",
+    "r": "2:186",
+    "q_ar": "قَرَأَ أَهْلُ الْمَدِينَةِ غَيْرُ قَالُونَ وَأَبُو عَمْرٍو بِإِثْبَاتِ الْيَاءِ فِيهِمَا فِي الْوَصْلِ، وَالْبَاقُونَ بِحَذْفِهَا وَصْلًا وَوَقْفًا، وَكَذَلِكَ اخْتَلَفَ الْقُرَّاءُ فِي إِثْبَاتِ الْيَاءَاتِ الْمَحْذُوفَةِ مِنَ الْخَطِّ وَحَذْفِهَا فِي التِّلَاوَةِ، وَيُثْبِتُ يَعْقُوبُ جَمِيعَهَا وَصْلًا وَوَقْفًا، وَاتَّفَقُوا عَلَى إِثْبَاتِ مَا هُوَ مُثْبَتٌ فِي الْخَطِّ وَصْلًا وَوَقْفًا"
+   },
+   {
+    "b": "biqai",
+    "q": "And in the reading that makes do with the kasrah of \"al-da'\" and \"da'an\" instead of their two ya's, and the reading that pronounces them fully, there is a widening of recitation by what is easy for the tribes of the Arabs, according to the full pronunciation on the tongues of some of them and the dropping on the tongues of others",
+    "r": "2:186",
+    "q_ar": "وفي قِراءَةِ الِاكْتِفاءِ بِكَسْرَةِ ”الدّاع“ و﴿دَعانِ﴾ عَنْ ياءَيْهِما وقِراءَةِ تَمْكِينِهِما تَوْسِعَةُ القِراءَةِ بِما تَيَسَّرَ عَلى قَبائِلِ العَرَبِ بِحَسَبِ ما في ألْسِنَةِ بَعْضِها مِنَ التَّمْكِينِ وما في ألْسِنَةِ بَعْضِها مِنَ الحَذْفِ"
+   },
+   {
+    "b": "bahr",
+    "q": "And (yu'ti) was written in the mushaf without a ya': when it was dropped in pronunciation because two vowelless letters met, it was dropped in writing",
+    "r": "4:146",
+    "q_ar": "وكَتَبَ (يُؤْتِ) في المُصْحَفِ بِغَيْرِ ياءٍ، لَمّا حُذِفَتْ في اللَّفْظِ لِالتِقاءِ السّاكِنَيْنِ حُذِفَتْ في الخَطِّ"
+   }
+  ],
+  "flag": "البغوي ينسب إثبات الياء في الوصل لأهل المدينة غير قالون ولأبي عمرو، والرازي ينسبه لأبي عمرو وقالون؛ لاختلاف النقل اكتفيت بذكر أبي عمرو المتفق عليه بينهما. تأمل البقاعي في التوسعة على القبائل رأي له."
+ },
+ {
+  "id": "laadhbahannahu",
+  "group": "ziyada",
+  "title": "An extra alif in *la-adhbahannahu*, and al-Alusi says: its reason is not known",
+  "hook": "Solomon (peace be upon him) threatens the hoopoe, and the word in the mushaf has an alif in it that isn't read. What did the scholars say about it?",
+  "verses": [
+   {
+    "ref": "27:21",
+    "quote": "لَأُعَذِّبَنَّهُ عَذَابًا شَدِيدًا أَوْ لَأَذْبَحَنَّهُ أَوْ لَيَأْتِيَنِّي بِسُلْطَانٍ مُبِينٍ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "27:21",
+    "w": "لَأَاْذۡبَحَنَّهُۥٓ",
+    "im": "لأذبحنه"
+   }
+  ],
+  "body": "Solomon (Sulayman, peace be upon him) inspected the birds and didn't find the hoopoe, so he threatened it: {{27:21|I will surely punish him with a severe punishment or slaughter him unless he brings me clear authorization}}. Either he punishes it, or he slaughters it, or the hoopoe brings a clear proof that excuses it. Notice the second word, *la-adhbahannahu* (لأذبحنه), \"I will surely slaughter him,\" in the mushaf: a *l*, then an alif, then a second alif, *la-a-adhbahannahu* (لأاذبحنه). And above the extra alif there's a small circle meaning it isn't pronounced.\n\nAl-Alusi says with complete frankness that it was written in the Imam with an extra alif, and its reason is not known, like most of what came in the mushaf that differs from the known way of writing. And by \"the Imam\" they mean the mushaf written in the time of 'Uthman (may Allah be pleased with him). And this is an honesty that deserves respect: a great scholar saying quite simply that he doesn't know the reason.\n\nBut there were some who tried to explain it. Some said the extra alif is a hint that the slaughtering never happened, and al-Alusi answered them: if that were so, they would have added it to *la-u'adhdhibannahu*, \"I will surely punish him,\" too, because the punishing didn't happen either. And al-Alusi also reports the words of Ibn Khaldun in the Muqaddimah (introduction) to his history: that Arabic writing at the start of Islam had not reached the peak of skill and quality, because the Arabs were desert people and far from the crafts, and that this addition came from a lack of skill in the craft of writing, and that the early generations followed their way of writing it as a source of blessing.\n\nAnd al-Alusi wasn't satisfied with these words. He holds that what appears is that the Companions who wrote the Qur'an were masters of the script, knowing what should be written and what shouldn't, what should be joined and what separated, but that they departed from the rules in some places for a wisdom. And he says that the claim that they didn't know the alif here goes against the rules of the people of writing is something no one with the least manners and fairness would dare say. And still he closed his words fairly: he said that the claim that the craft of writing was weak at that time would be strong if it were sound that these same departures also happened in their other writings besides the mushaf, and he thinks it likely that this isn't sound, because if it had happened it would have been passed on to us.\n\nSo you have more than one view on the reason: a fine point that al-Alusi rejected, Ibn Khaldun's view that writing in their time was simple, and al-Alusi's view that they were masters and departed from the rules for a wisdom we don't know exactly. As for what nobody disputes: the word is read *la-adhbahannahu* with one alif, and the addition was passed on to us just as it is.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "And it was written in the Imam \"la-adhbahannahu\" with an extra alif between the dhal and the alif joined to the lam, and its reason is not known, like most of what came in it that differs from the known way of writing; and it was said: it is to hint that the slaughtering did not happen",
+    "r": "27:21",
+    "q_ar": "وكُتِبَ في الإمامِ «لا أذْبَحُهُ» بِزِيادَةِ ألِفٍ بَيْنَ الذّالِ والألِفِ المُتَّصِلَةِ بِاللّامِ، ولا يُعْلَمُ وجْهُهُ كَأكْثَرِ ما جاءَ فِيهِ مِمّا يُخالِفُ الرَّسْمَ المَعْرُوفَ، وقِيلَ: هو لِلتَّنْبِيهِ عَلى أنَّ الذَّبْحَ لَمْ يَقَعْ"
+   },
+   {
+    "b": "alusi",
+    "q": "And what occurred in the writing of the mushaf by the Companions (may Allah the Exalted be pleased with them) of spellings that go against what the standard patterns of writing and its craft require among its people, like the extra alif in \"la-adhbahannahu,\" came from a lack of skill in the craft of writing, and the early generations' following of that way of writing was a matter of seeking blessing",
+    "r": "27:21",
+    "q_ar": "وما وقَعَ في رَسْمِ المُصْحَفِ مِنَ الصَّحابَةِ - رَضِيَ اللَّهُ تَعالى عَنْهم - مِنَ الرُّسُومِ المُخالِفَةِ لِما اقْتَضَتْهُ أقْيِسَةُ رُسُومِ الخَطِّ وصِناعَتُهُ عِنْدَ أهْلِها كَزِيادَةِ الألِفِ في «لا أذْبَحَنَّهُ» مِن قِلَّةِ الإجادَةِ لِصَنْعَةِ الخَطِّ، واقْتِفاءُ السَّلَفِ رَسْمَهم ذَلِكَ مِن بابِ التَّبَرُّكِ"
+   },
+   {
+    "b": "alusi",
+    "q": "And what appears is that the Companions who wrote the Qur'an were masters of the script, knowing what ought to be written and what ought not to be written, and what ought to be joined and what ought not to be joined, and so on; but they departed from the rules in some places for a wisdom",
+    "r": "27:21",
+    "q_ar": "والظّاهِرُ أنَّ الصَّحابَةَ الَّذِينَ كَتَبُوا القُرْآنَ كانُوا مُتْقِنِينَ رَسْمَ الخَطِّ، عارِفِينَ ما يَقْتَضِي أنْ يُكْتَبَ وما يَقْتَضِي أنْ لا يُكْتَبَ، وما يَقْتَضِي أنْ يُوصَلَ وما يَقْتَضِي أنْ لا يُوصَلَ، إلى غَيْرِ ذَلِكَ، لَكِنْ خالَفُوا القَواعِدَ في بَعْضِ المَواضِعِ لِحِكْمَةٍ"
+   },
+   {
+    "b": "alusi",
+    "q": "Then fairness, after all that has been said, requires admitting the strength of the claim that the departure was due to the weakness of the craft of writing at that time, if it is sound that it also occurred outside the Imam, in letters and other writings; and perhaps it is not sound, or else it would have been passed on",
+    "r": "27:21",
+    "q_ar": "ثُمَّ إنَّ الإنْصافَ بَعْدَ كُلِّ كَلامٍ يَقْتَضِي الإقْرارَ بِقُوَّةِ دَعْوى أنَّ المُخالَفَةَ لِضَعْفِ صِناعَةِ الكِتابَةِ؛ إذْ ذاكَ إنْ صَحَّ أنَّها وقَعَتْ أيْضًا في غَيْرِ الإمامِ مِنَ المُكاتَباتِ وغَيْرِها، ولَعَلَّهُ لَمْ يَصِحَّ وإلّا لَنُقِلَ"
+   }
+  ],
+  "flag": "الآلوسي يسمي ابن خلدون صراحة («وقال ابن خلدون في مقدمة تاريخه») فسُمّي في النص؛ الكاتب كان يظنه قولًا بصيغة «قيل». اللطيفة المردودة (التنبيه على أن الذبح لم يقع) منقولة عند الآلوسي بصيغة «قيل» وعُرضت مردودة. رأي الآلوسي أن المخالفة «لحكمة» عُرض كرأي له مع استدراكه الأخير. معنى «الإمام» مصحف عثمان رضي الله عنه معلومة مشهورة."
+ },
+ {
+  "id": "alif-maktuba-la-tunta",
+  "group": "ziyada",
+  "title": "*Mi'ah* and *li-shay'in*: an alif that is written and not read",
+  "hook": "You read *mi'ata 'am*, \"a hundred years,\" with an *i* on the m, and the word is written with an alif. And above the alif a small circle tells you: don't pronounce me.",
+  "verses": [
+   {
+    "ref": "2:259",
+    "quote": "فَأَمَاتَهُ اللَّهُ مِائَةَ عَامٍ ثُمَّ بَعَثَهُ"
+   },
+   {
+    "ref": "18:23",
+    "quote": "وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَٰلِكَ غَدًا"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "2:259",
+    "w": "مِاْئَةَ",
+    "im": "مئة"
+   },
+   {
+    "ref": "18:23",
+    "w": "لِشَاْيۡءٍ",
+    "im": "لشيء"
+   }
+  ],
+  "body": "In our dialect we say *miyyah*, and in standard Arabic *mi'ah*, \"a hundred,\" with an *i* on the m. And in the story of the man who passed by the ruined town: {{2:259|So Allah caused him to die for a hundred years; then He revived him}}. In the mushaf the word is written with an alif after the m, *m-a-'-h* (مائة), but the m has an *i* and the alif isn't pronounced.\n\nIbn 'Uthaymeen explains to his students what they see in the mushaf: the alif between the m and the hamzah has a circle on it, and the circle is a sign that this alif is written and not pronounced. And he warns against a common mistake: some people read it *ma'ah*, with an *a* on the m and the alif lengthened, and he says that whoever reads it like that in the Qur'an has made a *lahn*, and *lahn* is an error in pronunciation, and he must correct it.\n\nAnd Ibn 'Uthaymeen approves of the fact that some modern writers have started writing it in ordinary writing as *mi'ah* (مئة) without the alif, so that people don't make mistakes because the alif is written. But in the mushaf it stays in its written form, and the circle solves the problem for the reader.\n\nAnd you find the same circle in Surah Al-Kahf: {{18:23|And never say of anything, \"Indeed, I will do that tomorrow}}. The word *li-shay'in*, \"of anything,\" is written *sh*, then an alif, then a *y*: *li-sha-y'in* (لشايء), with the circle above the alif. It's read *li-shay'in* as normal, and the alif isn't pronounced. And why did they add the alif here? I didn't find an explanation for it in the commentators I went back to, and al-Alusi says of most of these additions that their reason is not known.\n\nSo when you see this little circle above any letter in the mushaf, know that the letter is written and preserved in the script, but isn't pronounced. And this is one of the marks that let anyone read the 'Uthmani script correctly, even if he never studied the script.",
+  "src": [
+   {
+    "b": "uthaymeen",
+    "q": "And the alif has a circle on it; the circle on it is a sign that this alif is written and not pronounced",
+    "r": "2:259",
+    "q_ar": "والألف عليها دائرة، عليها دائرة إشارة إلى أن الألف هذه تُكتب ولا ينطق بها"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And whoever says (ma'ah) in the Qur'an has made an error that he must correct",
+    "r": "2:259",
+    "q_ar": "ومن قال: (مَائة) في القرآن فقد لحن لحنًا يجب عليه أن يعدله"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "Some modern writers said: since the matter causes confusion, let us write mi'ah like fi'ah, that is (mim, hamzah and ta'), mi'at 'am, and this is right",
+    "r": "2:259",
+    "q_ar": "بعض الكتاب المعاصرين قالوا: ما دامت المسألة فيها تشويش فلنكتب مِائة كفِئة يعني (ميم وهمزة وتاء) مئة عام، وهذا صحيح"
+   },
+   {
+    "b": "alusi",
+    "q": "And its reason is not known, like most of what came in it that differs from the known way of writing",
+    "r": "27:21",
+    "q_ar": "ولا يُعْلَمُ وجْهُهُ كَأكْثَرِ ما جاءَ فِيهِ مِمّا يُخالِفُ الرَّسْمَ المَعْرُوفَ"
+   }
+  ],
+  "flag": "تعميم أن الدائرة فوق الحرف علامة عدم النطق مأخوذ من كلام ابن عثيمين على «مائة»، وهو اصطلاح ضبط مصحف المدينة. لم أجد تعليلًا لزيادة الألف في «لشايء» فاكتفيت بالوصف."
+ },
+ {
+  "id": "biayyd-ya-zaida",
+  "group": "ziyada",
+  "title": "*Bi-ayyd*: an extra *ya*, and watch the meaning",
+  "hook": "{{51:47|And the heaven We constructed with strength}}: the word is written in the mushaf with two *ya*'s, and the meaning isn't the plural of \"hand.\"",
+  "verses": [
+   {
+    "ref": "51:47",
+    "quote": "وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ"
+   },
+   {
+    "ref": "3:144",
+    "quote": "أَفَإِنْ مَاتَ أَوْ قُتِلَ انْقَلَبْتُمْ عَلَىٰ أَعْقَابِكُمْ"
+   },
+   {
+    "ref": "6:34",
+    "quote": "وَلَقَدْ جَاءَكَ مِنْ نَبَإِ الْمُرْسَلِينَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "51:47",
+    "w": "بِأَيۡيْدࣲ",
+    "im": "بأيد"
+   },
+   {
+    "ref": "3:144",
+    "w": "أَفَإِيْن",
+    "im": "أفإن"
+   },
+   {
+    "ref": "6:34",
+    "w": "نَّبَإِيْ",
+    "im": "نبأ"
+   }
+  ],
+  "body": "You read in Surah Adh-Dhariyat (The Scatterers): {{51:47|And the heaven We constructed with strength, and indeed, We are [its] expander}}. The word *bi-aydin* (بأيد), \"with strength,\" is written in the mushaf with two *ya*'s, *bi-a-y-y-d* (بأييد), and the second *ya* has the small circle above it, meaning it isn't pronounced. So you read it *bi-aydin* with one *ya*.\n\nAnd here you need to pay attention to the meaning before the shape. *Ayd* in this ayah isn't the plural of *yad*, \"hand,\" even though the plural of \"hand\" looks just like it. Al-Alusi reports from Ibn 'Abbas, Mujahid and Qatadah that its meaning is \"with strength,\" and he says it is not the plural of \"hand.\" So the ayah tells us that Allah built the heaven with strength. And the extra *ya* in the writing doesn't change this meaning or add anything to it.\n\nAnd there are other words with an extra *ya* in the same way. In Ali 'Imran: {{3:144|So if he was to die or be killed, would you turn back on your heels}}, where *a-fa-in*, \"so if,\" is written with an extra *ya*, *a-fa-iy-n* (أفإين). And in Al-An'am: {{6:34|And there has certainly come to you some information about the [previous] messengers}}, where *naba'*, \"information,\" is written *naba'y* (نبإي), with a *ya* at the end. And in both cases there's the circle above the extra *ya*, and it's read normally without a *ya*.\n\nWhy did they add the *ya*? I didn't find an explanation for these places in the tafsirs I went back to, and al-Alusi says of the words that differ from the known way of writing that the reason for most of them is not known. So honesty means we stop here: this is the form of the word as the Companions (may Allah be pleased with them) wrote it and as it was passed on to us, and the reading is known by being received in person, and we don't invent a wisdom for it of our own.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "{{51:47|We constructed with strength}}, that is, with power; Ibn 'Abbas, Mujahid and Qatadah said so; and like it is al-add (strength); and it is not the plural of yad (hand)",
+    "r": "51:47",
+    "q_ar": "بَنَيْناها بِأيْدٍ﴾ أيْ بِقُوَّةٍ قالَهُ ابْنُ عَبّاسٍ ومُجاهِدٌ وقَتادَةُ، ومِثْلُهُ - الآدُّ - ولَيْسَ جَمْعَ «يَدٍّ»"
+   },
+   {
+    "b": "alusi",
+    "q": "And its reason is not known, like most of what came in it that differs from the known way of writing",
+    "r": "27:21",
+    "q_ar": "ولا يُعْلَمُ وجْهُهُ كَأكْثَرِ ما جاءَ فِيهِ مِمّا يُخالِفُ الرَّسْمَ المَعْرُوفَ"
+   }
+  ],
+  "flag": "المدخل يمس باب الصفات: «بأيد» فسرها الآلوسي ناقلًا عن ابن عباس ومجاهد وقتادة بالقوة، وذكر أن الرازي جوّز كونها جمع يد؛ اقتصرت على تفسير السلف المنقول ولم أدخل في الصفة. يحتاج تأكيد المراجع الشرعي على الصياغة."
+ },
+ {
+  "id": "rahmat-maftuha",
+  "group": "ta",
+  "title": "*Rahmat Allah* with an open *t*: seven places",
+  "hook": "Most of the mushaf writes *rahmah*, \"mercy,\" with the round *t*, except in seven places where it was written open. What's the reason?",
+  "verses": [
+   {
+    "ref": "2:218",
+    "quote": "أُولَٰئِكَ يَرْجُونَ رَحْمَتَ اللَّهِ"
+   },
+   {
+    "ref": "7:56",
+    "quote": "إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِنَ الْمُحْسِنِينَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "2:218",
+    "w": "رَحۡمَتَ",
+    "im": "رحمة"
+   },
+   {
+    "ref": "7:56",
+    "w": "رَحۡمَتَ",
+    "im": "رحمة"
+   }
+  ],
+  "body": "The round *t* (*ta' marbutah*) is the one shaped like an *h* with two dots above it, as in *rahmah* (رحمة), \"mercy\"; it is pronounced *-ah* when you stop on it and *-at* when you carry on. And the open *t* (*ta' maftuhah*) is the ordinary long *t*, as in *rahmat* (رحمت). In the spelling we learned, *rahmah* is always written with the round *t*. But in the mushaf you sometimes find it with the open *t*, as in {{2:218|those expect the mercy of Allah}} in Al-Baqarah, and {{7:56|Indeed, the mercy of Allah is near to the doers of good}} in Al-A'raf.\n\nAbu Hayyan counts the places where *rahmat* was written with the open *t*, and says there are seven: in Al-Baqarah, Al-A'raf, Hud, Maryam, two places in Az-Zukhruf, and Ar-Rum. And if you look at them closely, you'll find the word in all of them joined to what comes after it: *rahmat Allah*, \"the mercy of Allah,\" or *rahmat rabbika*, \"the mercy of your Lord.\"\n\nSo why was it written like this? Abu Hayyan mentions two explanations. The first: that it was written with a *t* following the dialect of those who stop on it with a *t*, since some Arabs, when they stopped on the word, said *rahmat* with a *t*, not with an *h*. And the second: that it was written as it sounds when joined, because when you join it to the following word you pronounce it as a *t*, so you say *rahmat Allah*.\n\nAnd the effect of this shows when you stop on the word. Abu Hayyan mentions, in what he says about *imra'at*, \"wife,\" in Ali 'Imran, which belongs to the same group, that the people of Madinah stop on this *t* with a *t*, following the writing of the mushaf, and that Abu 'Amr and al-Kisa'i stop with an *h*, which is the dialect of most Arabs. So the script here isn't a spelling mistake; it is a form that preserves one of the ways the Arabs pronounced, and the readers passed on both ways.",
+  "src": [
+   {
+    "b": "bahr",
+    "q": "And \"rahmat\" here was written with the ta' following the dialect of those who stop on it with the ta' here, or taking account of joining, because when joined it is a ta'; and there are seven places in which \"rahmat\" was written with the ta'",
+    "r": "2:218",
+    "q_ar": "و”رَحْمَتَ“ هُنا كُتِبَ بِالتّاءِ عَلى لُغَةِ مَن يَقِفُ عَلَيْها بِالتّاءِ هُنا، أوْ عَلى اعْتِبارِ الوَصْلِ؛ لِأنَّها في الوَصْلِ تاءٌ، وهي سَبْعَةُ مَواضِعَ كُتِبَتْ ”رَحْمَتَ“ فِيها بِالتّاءِ"
+   },
+   {
+    "b": "bahr",
+    "q": "Seven places; and the people of Madinah stop with the ta', following the writing of the mushaf, while it is also the dialect of some Arabs who stop on Talhah as Talahat, with the ta'. And Abu 'Amr and al-Kisa'i stopped with the ha', and did not follow the writing of the mushaf in that, and it is the dialect of most Arabs",
+    "r": "3:35",
+    "q_ar": "سَبْعَةُ مَواضِعَ، فَأهْلُ المَدِينَةِ يَقِفُونَ بِالتّاءِ اتِّباعًا لِرَسْمِ المُصْحَفِ؛ مَعَ أنَّها لُغَةٌ لِبَعْضِ العَرَبِ يَقِفُونَ عَلى طَلْحَةَ طَلَحَتْ، بِالتّاءِ. ووَقَفَ أبُو عَمْرٍو، والكِسائِيُّ: بِالهاءِ ولَمْ يَتْبَعُوا رَسْمَ المُصْحَفِ في ذَلِكَ، وهي لُغَةُ أكْثَرِ العَرَبِ"
+   }
+  ],
+  "flag": "كلام أبي حيان عن الوقف ورد في «امرأت» (آل عمران 35) ونقلته هنا لأنه نفس الباب؛ المشهور في كتب القراءات أن ابن كثير ويعقوب يقفان بالهاء أيضًا مع أبي عمرو والكسائي، ولم أذكرهما لعدم النص عندي."
+ },
+ {
+  "id": "imraat-maftuha",
+  "group": "ta",
+  "title": "*Imra'at* with an open *t*: when she is mentioned with her husband",
+  "hook": "The wife of 'Imran, the wife of al-'Aziz, the wife of Noah, the wife of Lot, and the wife of Pharaoh: all of them were written in the mushaf with an open *t*.",
+  "verses": [
+   {
+    "ref": "3:35",
+    "quote": "إِذْ قَالَتِ امْرَأَتُ عِمْرَانَ رَبِّ إِنِّي نَذَرْتُ لَكَ مَا فِي بَطْنِي مُحَرَّرًا"
+   },
+   {
+    "ref": "12:30",
+    "quote": "امْرَأَتُ الْعَزِيزِ تُرَاوِدُ فَتَاهَا عَنْ نَفْسِهِ"
+   },
+   {
+    "ref": "66:11",
+    "quote": "وَضَرَبَ اللَّهُ مَثَلًا لِلَّذِينَ آمَنُوا امْرَأَتَ فِرْعَوْنَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "3:35",
+    "w": "ٱمۡرَأَتُ",
+    "im": "امرأة"
+   },
+   {
+    "ref": "12:30",
+    "w": "ٱمۡرَأَتُ",
+    "im": "امرأة"
+   },
+   {
+    "ref": "66:11",
+    "w": "ٱمۡرَأَتَ",
+    "im": "امرأة"
+   }
+  ],
+  "body": "In the Qur'an there are women whose names aren't mentioned; they're mentioned with their husbands: the wife of 'Imran, the wife of al-'Aziz in the story of Joseph (Yusuf, peace be upon him), the wife of Noah and the wife of Lot, and the wife of Pharaoh. Notice how the word *imra'ah*, \"woman, wife,\" was written in these places: *imra'at* (امرأت), with an open *t*, not the round one.\n\nAbu Hayyan says they wrote *imra'at 'Imran*, {{3:35|the wife of 'Imran}}, with a *t*, not with an *h*, and likewise \"the wife of al-'Aziz\" in two places, \"the wife of Noah,\" \"the wife of Lot,\" and \"the wife of Pharaoh\" in two places, and he counts seven places. And you can see the difference yourself: in Surah An-Naml the hoopoe says of the queen of Saba' {{27:23|Indeed, I found [there] a woman ruling them}}, and in Al-Ahzab {{33:50|and a believing woman}}, and in these two places the word isn't joined to a husband, and it was written with the round *t* (امرأة) as normal.\n\nAnd did Abu Hayyan mention a wisdom? No, he mentioned its effect on recitation. He says the people of Madinah stop on it with a *t*, following the writing of the mushaf, and that it is the dialect of some Arabs, who, when they stop on *Talhah*, say *Talahat*, with a *t*. And that Abu 'Amr and al-Kisa'i stop on it with an *h* and didn't follow the script in this, and it is the dialect of most Arabs.\n\nSo if you were reading {{3:35|when the wife of 'Imran said}} and stopped on the word for any reason, some readers say *imra'at* and some *imra'ah*. The script preserved the *t* way for us, and the readers passed on both ways. And this reminds you of the idea that keeps coming back in this section: the writing bears witness to a pronunciation that was handed down, and hearing is the basis.",
+  "src": [
+   {
+    "b": "bahr",
+    "q": "And they wrote imra'at 'Imran with the ta', not with the ha', and likewise imra'at al-'Aziz in two places, imra'at Nuh, imra'at Lut and imra'at Fir'awn: seven places",
+    "r": "3:35",
+    "q_ar": "وكَتَبُوا: امْرَأةُ عِمْرانَ، بِالتّاءِ، لا بِالهاءِ، وكَذَلِكَ امْرَأةُ العَزِيزِ في مَوْضِعَيْنِ، وامْرَأةُ نُوحٍ، وامْرَأةُ لُوطٍ، وامْرَأةُ فِرْعَوْنَ. سَبْعَةُ مَواضِعَ"
+   },
+   {
+    "b": "bahr",
+    "q": "So the people of Madinah stop with the ta', following the writing of the mushaf, while it is also the dialect of some Arabs who stop on Talhah as Talahat, with the ta'. And Abu 'Amr and al-Kisa'i stopped with the ha', and did not follow the writing of the mushaf in that, and it is the dialect of most Arabs",
+    "r": "3:35",
+    "q_ar": "فَأهْلُ المَدِينَةِ يَقِفُونَ بِالتّاءِ اتِّباعًا لِرَسْمِ المُصْحَفِ؛ مَعَ أنَّها لُغَةٌ لِبَعْضِ العَرَبِ يَقِفُونَ عَلى طَلْحَةَ طَلَحَتْ، بِالتّاءِ. ووَقَفَ أبُو عَمْرٍو، والكِسائِيُّ: بِالهاءِ ولَمْ يَتْبَعُوا رَسْمَ المُصْحَفِ في ذَلِكَ، وهي لُغَةُ أكْثَرِ العَرَبِ"
+   }
+  ],
+  "flag": "المقارنة بموضعي النمل 23 والأحزاب 50 (امرأة غير مضافة لزوج بالتاء المربوطة) من ملاحظتي على نص المصحف العثماني، وليست منصوصة في المصادر؛ لم أعمّمها قاعدة."
+ },
+ {
+  "id": "kalimat-wa-ghayabat",
+  "group": "ta",
+  "title": "An open *t* that holds both singular and plural: *kalimat rabbika*",
+  "hook": "{{6:115|And the word of your Lord has been fulfilled}}: some readers read it *kalimah*, \"word,\" and some *kalimat*, \"words,\" and the writing in the mushaf is one.",
+  "verses": [
+   {
+    "ref": "6:115",
+    "quote": "وَتَمَّتْ كَلِمَتُ رَبِّكَ صِدْقًا وَعَدْلًا لَا مُبَدِّلَ لِكَلِمَاتِهِ"
+   },
+   {
+    "ref": "12:10",
+    "quote": "وَأَلْقُوهُ فِي غَيَابَتِ الْجُبِّ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "6:115",
+    "w": "كَلِمَتُ",
+    "im": "كلمة"
+   },
+   {
+    "ref": "12:10",
+    "w": "غَيَٰبَتِ",
+    "im": "غيابة"
+   }
+  ],
+  "body": "Allah says in Surah Al-An'am: {{6:115|And the word of your Lord has been fulfilled in truth and in justice. None can alter His words}}. Its first word is written in the mushaf *klmt* (كلمت), with an open *t* and no alif before the *t*. And a few words later you find *li-kalimatihi*, \"His words,\" in the plural.\n\nWhy does this matter? Because the readers differed over it. Ibn al-Jazari, in al-Nashr, mentions that the Kufans and Ya'qub read it without an alif, as a singular, meaning *kalimatu*, \"word,\" and the rest with the alif, as a plural, *kalimaatu*, with a long *a*, \"words.\" And the Kufans among the ten readers are 'Asim, Hamzah, al-Kisa'i and Khalaf. Now look at the writing: *klmt*, without an alif and with an open *t*. It fits *kalimah* (كلمة) and fits *kalimat* (كلمات), because the plural ends in an open *t*, and the alif before it wasn't written.\n\nAnd the meaning on the two readings is close. Ibn 'Ashur says that the singular \"word\" is used for the Qur'an because it is the speech of Allah, and *kalimah* (word) and *kalam* (speech) mean the same; the Arabs say \"the word of Zuhayr\" and mean his whole poem. So whether you read \"word\" or \"words,\" what's meant is the speech of Allah, which was fulfillled in truth in what it tells and in justice in what it rules. (Saheeh International follows Hafs, the singular: \"the word of your Lord.\")\n\nAnd like it, in the story of Joseph (peace be upon him): {{12:10|but throw him into the bottom of the well}}. Al-Alusi explains *ghayabat al-jubb* as the bottom and depth of the well, called that because it hides what is in it from the eye of the one looking. And the word is written with an open *t*, and Ibn 'Ashur mentions that Nafi' and Abu Ja'far read it *ghayabaat* (غيابات), with a long *a* before the *t*, in the plural, while Hafs reads it in the singular, *ghayabat* (غيابة), as in our mushaf.",
+  "src": [
+   {
+    "b": "nashr",
+    "q": "So the Kufans and Ya'qub read it without an alif, as a singular, in all three, and Ibn Kathir and Abu 'Amr agreed with them in Yunus and Ghafir, and the rest read it with an alif, as a plural, in them",
+    "r": "6:115",
+    "q_ar": "فَقَرَأ الكُوفِيُّونَ، ويَعْقُوبُ بِغَيْرِ ألِفٍ عَلى التَوْحِيدِ في الثَلاثَةِ، وافَقَهُمُ ابْنُ كَثِيرٍ وأبُو عَمْرٍو في يُونُسَ وغافِرَ، وقَرَأ الباقُونَ بِألِفٍ عَلى الجَمْعِ فِيهِنَّ"
+   },
+   {
+    "b": "tanwir",
+    "q": "As for the singular reading, using \"word\" for the Qur'an is on the basis that it is a book from Allah, so it is of His speech and His saying, and kalimah and kalam are synonyms; and the Arabs say \"the word of Zuhayr,\" meaning his poem",
+    "r": "6:115",
+    "q_ar": "فَأمّا عَلى قِراءَةِ الإفْرادِ فَإطْلاقُ الكَلِمَةِ عَلى القُرْآنِ بِاعْتِبارِ أنَّهُ كِتابٌ مِن عِنْدِ اللَّهِ، فَهو مِن كَلامِهِ وقَوْلِهِ، والكَلِمَةُ والكَلامُ يَتَرادَفانِ، ويَقُولُ العَرَبُ كَلِمَةُ زُهَيْرٍ، يَعَنُونَ قَصِيدَتَهُ"
+   },
+   {
+    "b": "alusi",
+    "q": "That is, in its bottom and depth; it was called that because it is hidden from the eye of the one looking",
+    "r": "12:10",
+    "q_ar": "أيْ في قَعْرِهِ وغَوْرِهِ سُمِّيَ بِهِ لِغَيْبَتِهِ عَنْ عَيْنِ النّاظِرِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And Nafi' and Abu Ja'far read \"ghayabaat\" in the plural",
+    "r": "12:10",
+    "q_ar": "وقَرَأ نافِعٌ، وأبُو جَعْفَرٍ ”غَياباتِ“ بِالجَمْعِ"
+   }
+  ],
+  "flag": "تفسير «صدقا وعدلا» بالصدق في الأخبار والعدل في الأحكام مشهور عند المفسرين ولم أنقل نصه هنا؛ يراجع."
+ },
+ {
+  "id": "mal-hadha-alkitab",
+  "group": "wasl",
+  "title": "*Mal hadha al-kitab*: a *lam* standing on its own",
+  "hook": "The criminals see their record of deeds and cry out {{18:49|What is this book}}. And the *l* in the mushaf is separated from the word after it.",
+  "verses": [
+   {
+    "ref": "18:49",
+    "quote": "وَيَقُولُونَ يَا وَيْلَتَنَا مَالِ هَٰذَا الْكِتَابِ لَا يُغَادِرُ صَغِيرَةً وَلَا كَبِيرَةً إِلَّا أَحْصَاهَا"
+   },
+   {
+    "ref": "25:7",
+    "quote": "وَقَالُوا مَالِ هَٰذَا الرَّسُولِ يَأْكُلُ الطَّعَامَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "18:49",
+    "w": "مَالِ هَٰذَا",
+    "im": "ما لهذا"
+   },
+   {
+    "ref": "25:7",
+    "w": "مَالِ هَٰذَا",
+    "im": "ما لهذا"
+   }
+  ],
+  "body": "In ordinary spelling we write *ma li-hadha* (ما لهذا), \"what is with this\": the *l* (\"for, with\") is stuck onto *hadha*, \"this,\" because it's a preposition attached to it. But in the mushaf you find it as *mal hadha* (مال هذا): the *l* separated from the word after it, and you see it as if it belonged with *ma*. You find it in Al-Kahf, {{18:49|What is this book}}, in Al-Furqan, {{25:7|What is this messenger}}, in An-Nisa', {{4:78|So what is [the matter] with those people}}, and in Al-Ma'arij, {{70:36|So what is [the matter] with those who disbelieve}}.\n\nAl-Alusi says that the *l* of the preposition was written separately in the Imam, and the Imam is the mushaf written in the time of 'Uthman (may Allah be pleased with him). And he reports that al-Tabrisi claimed there is no reason for this separation.\n\nAnd some looked for a fine point in it. Al-Biqa'i says on the ayah of Al-Kahf that writing the *l* of the preposition on its own is a hint that the criminals, from the force of terror and the severity of distress, came to stop partway through a word, as they saw their record that left nothing small or great. And this is a reflection of al-Biqa'i's, not something stated in a text, and al-Alusi reported it and reported alongside it the view of those who saw no reason for the separation. So take it as an opinion that brings the scene closer to you, not as a settled fact.\n\nAnd this separation has a practical effect if the reader needs to stop on the word. Al-Alusi reports from a book called Lata'if al-Isharat that Abu 'Amr, al-Kisa'i and Ya'qub stop on *ma*, and the rest on the *l*, and that the more correct view according to the author of the book is to stop on *ma*, because it is an independent word. But al-Alusi himself comments that the 'Uthmani script is followed, isn't used as a basis for analogy, and its reason can hardly be known, and he says he holds back on which of the two stops is better.\n\nSee how in one word you've gathered: a description of the feature, a view that says it has no reason, a reflection that looks for a wisdom in it, and an effect on stopping. And this is fairness in the matter of the script: we describe what we know, and we call an opinion an opinion.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "And the lam of the preposition was written separately in the Imam, and al-Tabrisi claimed that there is no reason for that",
+    "r": "18:49",
+    "q_ar": "ولامُ الجَرِّ رُسِمَتْ في الإمامِ مَفْصُولَةً، وزَعَمَ الطَّبَرْسِيُّ أنَّهُ لا وجْهَ لِذَلِكَ"
+   },
+   {
+    "b": "biqai",
+    "q": "And writing the lam of the preposition on its own is a hint that, from the force of terror and the severity of distress, they came to stop on part of the writings",
+    "r": "18:49",
+    "q_ar": "ورَسْمُ لامِ الجَرِّ وحْدَهُ إشارَةٌ إلى أنَّهم صارُوا مِن قُوَّةِ الرُّعْبِ وشِدَّةِ الكَرْبِ يَقِفُونَ عَلى بَعْضِ الكُتُبِ"
+   },
+   {
+    "b": "alusi",
+    "q": "And in Lata'if al-Isharat: Abu 'Amr, al-Kisa'i and Ya'qub stopped on \"ma,\" and the rest on the lam, and the more correct is stopping on \"ma,\" because it is an independent word",
+    "r": "18:49",
+    "q_ar": "وفي لَطائِفِ الإشاراتِ وقَفَ عَلى «ما» أبُو عَمْرٍو والكِسائِيُّ ويَعْقُوبُ والباقُونَ عَلى اللّامِ والأصَحُّ الوَقْفُ عَلى «ما» لِأنَّها كَلِمَةٌ مُسْتَقِلَّةٌ"
+   },
+   {
+    "b": "alusi",
+    "q": "And you know that the 'Uthmani script is followed, is not used as a basis for analogy, and its reason can hardly be known; and as to whether it is better to stop on ma or on the lam, I hold back",
+    "r": "18:49",
+    "q_ar": "وأنْتَ تَعْلَمُ أنَّ الرَّسْمَ العُثْمانِيَّ مُتَّبَعٌ ولا يُقاسُ عَلَيْهِ ولا يَكادُ يُعْرَفُ وجْهُهُ وفي حُسْنِ الوَقْفِ عَلى ما أوِ اللّامِ تَوَقُّفٌ عِنْدِي"
+   }
+  ],
+  "flag": "لطيفة البقاعي تأمل منه وليست نصًا (وفي المطبوع «يقفون على بعض الكتب» ونقل الآلوسي عنه «على بعض الكلمة»، فاعتمدت معنى نقل الآلوسي). أقوال الوقف منقولة عن «لطائف الإشارات» عند الآلوسي؛ تأكد منها في كتب القراءات."
+ },
+ {
+  "id": "illa-tansuruhu-wa-failam",
+  "group": "wasl",
+  "title": "*Illa tansuruhu* and *fa-illam*: two words that became one",
+  "hook": "*Illa tansuruhu* isn't *illa*, \"except.\" It's *in*, \"if,\" and *la*, \"not,\" only written as one word, following the pronunciation.",
+  "verses": [
+   {
+    "ref": "9:40",
+    "quote": "إِلَّا تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ"
+   },
+   {
+    "ref": "11:14",
+    "quote": "فَإِلَّمْ يَسْتَجِيبُوا لَكُمْ فَاعْلَمُوا أَنَّمَا أُنْزِلَ بِعِلْمِ اللَّهِ وَأَنْ لَا إِلَٰهَ إِلَّا هُوَ"
+   },
+   {
+    "ref": "28:50",
+    "quote": "فَإِنْ لَمْ يَسْتَجِيبُوا لَكَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "9:40",
+    "w": "إِلَّا تَنصُرُوهُ",
+    "im": "إن لا تنصروه"
+   },
+   {
+    "ref": "11:14",
+    "w": "فَإِلَّمۡ",
+    "im": "فإن لم"
+   }
+  ],
+  "body": "Read the start of the ayah in Surah At-Tawbah: {{9:40|If you do not aid the Prophet - Allah has already aided him}}. In Arabic it begins *illa tansuruhu*. If you read it quickly you might think it's *illa* (إلا), \"except,\" as when you say: they all came except one. But the meaning is: if you yourselves don't support him, Allah has already supported him. So in reality it is two words: *in* (إن), \"if,\" and *la* (لا), \"not.\"\n\nIbn 'Ashur says it was written with a hamzah followed by *lam-alif*, following the way it is pronounced, merged, and that by the rule it should be written *in la*, because they are two particles. And merging (*idgham*) is when the *n* goes into the *l* and becomes a doubled *l*, so you hear *illa*. And he goes on: but the writing of the mushaf is a practice to be followed, and writing in the first century had no agreed rules. And like it, in Al-Anfal: {{8:73|If you do not do so, there will be fitnah on earth}}.\n\nAnd Ibn 'Ashur points out that this way of writing raised the worry that someone might imagine it to be the particle of exception, and that Ibn Hisham the grammarian spoke about it in his book Mughni al-Labib. So the scholars noticed the possibility of confusion and made it clear.\n\nAnd the same feature is in Surah Hud: {{11:14|And if they do not respond to you}}. Its origin is *fa-in lam* (فإن لم), \"and if not,\" and the *n* went into the *l*, and it was written as one word, *fa-illam* (فإلم). And the funny thing is that the same ayah, a few words later, has {{11:14|and that there is no deity except Him}}, where *an la*, \"that no,\" is written separated: *an* on its own and *la* on its own. And in Surah Al-Qasas, {{28:50|But if they do not respond to you}} was written separated, *fa-in lam*, in the original way, even though it's almost the same phrase. So see how the script doesn't follow one rule everywhere, and this is what Ibn 'Ashur means when he said that writing in the first century had no agreed rules.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "{{9:40|If you do not aid the Prophet}}, written with a hamzah followed by lam-alif, following the way it is pronounced, merged; and by the rule it should be written (in la), with a hamzah, then a nun, then lam-alif, because they are two particles",
+    "r": "9:40",
+    "q_ar": "﴿إلّا تَنْصُرُوهُ﴾ بِهَمْزَةٍ بَعْدَها لامْ ألِفْ، عَلى كَيْفِيَّةِ النُّطْقِ بِها مُدْغَمَةً، والقِياسُ أنْ تُكْتَبَ (إنْ لا) - بِهَمْزَةٍ فَنُونٍ فَلامْ ألِفْ - لِأنَّهُما حَرْفانِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "But the writing of the mushaf is a practice that is followed, and writing in the first century did not have agreed rules; and likewise was written {{8:73|If you do not do so, there will be fitnah on earth}}",
+    "r": "9:40",
+    "q_ar": "ولَكِنَّ رَسْمَ المُصْحَفِ سُنَّةٌ مُتَّبَعَةٌ، ولَمْ تَكُنْ لِلرَّسْمِ في القَرْنِ الأوَّلِ قَواعِدُ مُتَّفَقٌ عَلَيْها، ومِثْلُ ذَلِكَ كُتِبَ ﴿إلّا تَفْعَلُوهُ تَكُنْ فِتْنَةٌ في الأرْضِ﴾"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the writing of {{9:40|If you do not aid the Prophet}} in this form in the mushaf raised the worry that someone might imagine that illa is the particle of exception",
+    "r": "9:40",
+    "q_ar": "وقَدْ أثارَ رَسْمُ ﴿إلّا تَنْصُرُوهُ﴾ بِهَذِهِ الصُّورَةِ في المُصْحَفِ خَشْيَةَ تَوَهُّمِ مُتَوَهِّمٍ أنَّ إلّا هي حَرْفُ الِاسْتِثْناءِ"
+   }
+  ],
+  "flag": "تحليل «فإلم» بأنها «فإن لم» مدغمة وصف لغوي من عندي على قياس كلام ابن عاشور في «إلا تنصروه»، ولم أجد نصًا عليها في موضعها. المقارنة بموضع القصص 50 (فإن لم مفصولة) من نص المصحف العثماني نفسه."
+ },
+ {
+  "id": "alla-yasjudu",
+  "group": "wasl",
+  "title": "*Alla yasjudu*: one word in writing, two readings in speech",
+  "hook": "The hoopoe is amazed at a people who prostrate to the sun. And *alla yasjudu* has two mutawatir readings, and the script holds both.",
+  "verses": [
+   {
+    "ref": "27:25",
+    "quote": "أَلَّا يَسْجُدُوا لِلَّهِ الَّذِي يُخْرِجُ الْخَبْءَ فِي السَّمَاوَاتِ وَالْأَرْضِ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "27:25",
+    "w": "أَلَّاۤ",
+    "im": "أن لا"
+   }
+  ],
+  "body": "The hoopoe came back to Solomon (peace be upon him) with news of a people who prostrate to the sun, and said that Satan had made their deeds seem fair to them and turned them away from the path, and then came {{27:25|[And] so they do not prostrate to Allah, who brings forth what is hidden within the heavens and the earth}}. On the reading of Hafs and the majority it is read *alla* (ألا), with a doubled *l*, and Ibn 'Ashur says it is made up in writing of *an* (أن), \"that,\" and the negative *la* (لا), \"not,\" written as one word because of the way it is pronounced.\n\nBut there's a second mutawatir reading. Ibn al-Jazari, in al-Nashr, mentions that Abu Ja'far, al-Kisa'i and Ruways read it with a single *l*: *ala ya-sjudu* (ألا يا اسجدوا), meaning: \"Oh, you people, prostrate!\", or \"O mankind, prostrate!\" *Ala* here is a word for calling attention, as when you say: listen up. And *ya* is the word for calling someone, \"O,\" and *usjudu* is a command, \"prostrate.\" So the sentence became a call and a command to prostrate to Allah.\n\nSo how does the writing hold both? Ibn al-Jazari explains that the connecting hamzah after *ya* and before the *s* was dropped from the writing, as it is when the words are joined. And Abu Hayyan says the same idea: the alif of *ya* and the connecting alif of *usjudu*, since they fall away in speech, fall away in writing. So when you read the words joined, the letters you pronounce in the two readings are almost the same as the letters written. But Ibn 'Ashur has a reservation: he holds that the *ya usjudu* reading doesn't fit the writing of the mushaf unless we say it was written like this against the rule. So even the script's holding both readings is questioned by some scholars.\n\nAnd the difference shows when you stop. Ibn al-Jazari mentions that those who read with the single *l* stop on *ala ya* and start *usjudu* with a hamzah carrying a *u*. As for the rest, among them Hafs, *yasjudu* is a single word for them, so you may not break it off anywhere.\n\nAnd the meaning on both readings comes back to the same truth: prostration is the right of Allah alone, who knows what is hidden in the heavens and the earth. Once the words came as a rebuke of a people who left off prostrating to Him, and once they came as a call commanding prostration to Him.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "The majority read it with a doubled lam, on the basis that it is made up in writing of (an) and the negative (la), written as one word because of the way it is pronounced",
+    "r": "27:25",
+    "q_ar": "قَرَأهُ الجُمْهُورُ بِتَشْدِيدِ اللّامِ عَلى أنَّهُ مُرَكَّبٌ في الخَطِّ مِن (أنْ) و(لا) النّافِيَةِ كُتِبَتا كَلِمَةً واحِدَةً اعْتِبارًا بِحالَةِ النُّطْقِ بِها"
+   },
+   {
+    "b": "nashr",
+    "q": "So Abu Ja'far, al-Kisa'i and Ruways read it with a single lam, and when breaking off they stopped on (ala ya) and began usjudu with a hamzah carrying a dammah, as a command, in the sense of: \"Oh, you people,\" or \"O mankind, prostrate!\"; so the connecting hamzah after \"ya\" and before the sin was dropped from the writing, as intended in joining, not in separating",
+    "r": "27:25",
+    "q_ar": "فَقَرَأ أبُو جَعْفَرٍ والكِسائِيُّ، ورُوَيْسٌ بِتَخْفِيفِ اللامِ ووَقَفُوا في الِابْتِداءِ (ألا يا) وابْتَدَءُوا اسْجُدُوا بِهَمْزَةٍ مَضْمُومَةٍ عَلى الأمْرِ، عَلى مَعْنى: ألا يا هَؤُلاءِ، أوْ يا أيُّها الناسُ اسْجُدُوا، فَحُذِفَتْ هَمْزَةُ الوَصْلِ بَعْدَ \" يا \" وقَبْلَ السِينِ مِنَ الخَطِّ عَلى مُرادِ الوَصْلِ دُونَ الفَصْلِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "\"Ala ya-slami ya dara Mayya 'ala l-bila\" (Oh, be safe, O house of Mayy, despite decay); and it does not fit the writing of the mushaf unless it is said that it was written so against the rule",
+    "r": "27:25",
+    "q_ar": "ألا يا اسْلَمِي يا دارَ مَيَّ عَلى البِلى وهُوَ لا يُلائِمُ رَسْمَ المُصْحَفِ إلّا أنْ يُقالَ إنَّهُ رُسِمَ كَذَلِكَ عَلى خِلافِ القِياسِ"
+   },
+   {
+    "b": "bahr",
+    "q": "And the alif of \"ya\" for calling and the connecting alif of usjudu fell away, since the writing of the mushaf is yasjudu without the two alifs; since they fell away in speech, they fell away in writing",
+    "r": "27:25",
+    "q_ar": "وسَقَطَتْ ألِفُ“ يا ”الَّتِي لِلنِّداءِ، وألِفُ الوَصْلِ في اسْجُدُوا، إذْ رَسْمُ المُصْحَفِ يَسْجُدُوا بِغَيْرِ ألِفَيْنِ لَمّا سَقَطا لَفْظًا سَقَطا خَطًّا"
+   }
+  ],
+  "flag": "الفقرة الأخيرة (المعنى على القراءتين) تلخيص مني لما يلزم من القراءتين؛ ابن عاشور فصّل في توجيه قراءة الجمهور أوجهًا لم أنقلها. الوقف على «ألا يا» عند ابن الجزري في مقام الابتداء والاختبار."
+ },
+ {
+  "id": "waykaanna",
+  "group": "wasl",
+  "title": "*Wayka'anna*: a joined word the grammarians differed over",
+  "hook": "Those who had wished to be in Qarun's place, when they saw him swallowed by the earth, said *wayka'anna Allah*. The word is written joined, and the scholars differed over what it is made of.",
+  "verses": [
+   {
+    "ref": "28:82",
+    "quote": "وَأَصْبَحَ الَّذِينَ تَمَنَّوْا مَكَانَهُ بِالْأَمْسِ يَقُولُونَ وَيْكَأَنَّ اللَّهَ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "28:82",
+    "w": "وَيۡكَأَنَّ",
+    "im": "وي كأن"
+   },
+   {
+    "ref": "28:82",
+    "w": "وَيۡكَأَنَّهُۥ",
+    "im": "وي كأنه"
+   }
+  ],
+  "body": "Qarun went out before his people in his finery, and people wished they were in his place. Then Allah caused the earth to swallow him and his home. Those who had wished for his place the day before began to say: {{28:82|Oh, how Allah extends provision to whom He wills of His servants and restricts it!}} Ibn Kathir explains the meaning: wealth is no proof that Allah is pleased with the one who has it, for Allah gives and withholds, narrows and widens, and His is the perfect wisdom.\n\nBut the word itself, *wayka'anna* (ويكأن), \"Oh, how,\" made the scholars stop. Al-Biqa'i says that it and the word after it in the same ayah, *wayka'annahu* (ويكأنه), are joined by the agreement of all the mushafs. And the question: what is it made of? Is it one word, or two words written joined?\n\nIbn Kathir mentions the views of the grammarians: one view that it means *waylaka i'lam anna*, \"woe to you, know that,\" shortened into *wayka*. And Qatadah's view that it means \"have you not seen that.\" And a view that it is *way* (وي), an exclamation of wonder or a call to attention, and *ka'anna* (كأن) in the sense of \"I think, I reckon.\" And he mentions that some declared the first view weak and preferred Qatadah's, but he himself says that what appears is that it is strong, and that the only thing that makes it hard is its being written joined in the mushafs; then he says: and writing is a matter of convention, and the reference point is the Arabic wording. And al-Razi reports the same idea from those who hold another view and separate *way* from *ka'anna*: when it was objected to them that the Arabs didn't write it separately, they replied that the writing of the mushaf isn't used as a basis for analogy.\n\nAnd it has an effect on stopping if the reader needs to stop. Al-Biqa'i reports from al-Kisa'i that one stops on the *y* of *way*, and from Abu 'Amr that one stops on the *k*, *wayk* (ويك). It's as if each one stopped according to how he understood the origin of the word.\n\nThe idea you come away with: the script preserved the form of the word, and the scholars worked hard on its origin, and didn't let the shape of the writing settle the disagreement by itself. And despite their differing over the origin, the general meaning is clear: the people woke up after they saw Qarun's end.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "For Allah gives and withholds, narrows and widens, lowers and raises, and His is the perfect wisdom and the conclusive proof",
+    "r": "28:82",
+    "q_ar": "فَإِنَّ اللَّهَ يُعْطِي وَيَمْنَعُ، وَيُضَيِّقُ وَيُوَسِّعُ، وَيَخْفِضُ وَيَرْفَعُ، وَلَهُ الْحِكْمَةُ التَّامَّةُ وَالْحُجَّةُ الْبَالِغَةُ"
+   },
+   {
+    "b": "biqai",
+    "q": "\"They began to say, wayka'anna\": this word and the one after it are joined by the agreement of the mushafs; and from al-Kisa'i, that one stops on the ya' of way, and from Abu 'Amr, that one stops on the kaf",
+    "r": "28:82",
+    "q_ar": "﴿يَقُولُونَ ويْكَأنَّ﴾ هَذِهِ الكَلِمَةُ والَّتِي بَعْدَها مُتَّصِلَةٌ بِإجْماعِ المَصاحِفِ، وعَنِ الكِسائِيِّ أنَّهُ يُوقَفُ عَلى الياءِ مِن وى، وعَنْ أبِي عَمْرٍو أنَّهُ يُوقَفُ عَلى الكافِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And what appears is that it is strong, and nothing makes it hard except its being written joined in the mushafs, \"wayka'anna.\" And writing is a matter of convention, and the reference point is the Arabic wording",
+    "r": "28:82",
+    "q_ar": "وَالظَّاهِرُ أَنَّهُ قَوِيٌّ، وَلَا يُشْكِلُ عَلَى ذَلِكَ إِلَّا كِتَابَتُهَا فِي الْمَصَاحِفِ مُتَّصِلَةً \"وَيْكَأَنَّ\". وَالْكِتَابَةُ أَمْرٌ وَضْعِيٌّ اصْطِلَاحِيٌّ، وَالْمَرْجِعُ إِلَى اللَّفْظِ الْعَرَبِيِّ"
+   },
+   {
+    "b": "razi",
+    "q": "And the first group answered that the writing of the mushaf is not used as a basis for analogy",
+    "r": "28:82",
+    "q_ar": "وأجابَ الأوَّلُونَ بِأنَّ خَطَّ المُصْحَفِ لا يُقاسُ عَلَيْهِ"
+   }
+  ],
+  "flag": "نسبة الوقف على «وي» للكسائي وعلى «ويك» لأبي عمرو من نقل البقاعي؛ تأكد منها في كتب القراءات. ذكرت قول قتادة لأن ابن كثير نسبه إليه، والمضعّف للقول الأول هو ابن جرير الطبري كما ينقل ابن كثير، ولم يُسمّ في النص لأنه ليس في src. الإملاء «وي كأن» في im يوافق قول من فصل «وي» عن «كأن» (الخليل وسيبويه)، والكلمة مختلف في أصلها؛ إن رأى المراجع أن هذا ترجيح ضمني فيمكن جعل im «ويكأن»."
+ },
+ {
+  "id": "yabsut-bissad",
+  "group": "ibdal",
+  "title": "*Yabsut* written with a *sad* and a small *sin* above it",
+  "hook": "In Al-Baqarah, {{2:245|it is Allah who withholds and grants abundance}}: the word is written with a *sad*, and above it a small *sin*. Why two letters in one place?",
+  "verses": [
+   {
+    "ref": "2:245",
+    "quote": "وَاللَّهُ يَقْبِضُ وَيَبْسُطُ وَإِلَيْهِ تُرْجَعُونَ"
+   },
+   {
+    "ref": "7:69",
+    "quote": "وَزَادَكُمْ فِي الْخَلْقِ بَسْطَةً"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "2:245",
+    "w": "وَيَبۡصُۜطُ",
+    "im": "ويبسط"
+   },
+   {
+    "ref": "7:69",
+    "w": "بَصۜۡطَةࣰ",
+    "im": "بسطة"
+   }
+  ],
+  "body": "*Bast* is the opposite of *qabd*, \"withholding,\" and it means widening, giving abundance. And in the ayah of the loan in Al-Baqarah: {{2:245|And it is Allah who withholds and grants abundance, and to Him you will be returned}}. But in this place the word *yabsutu* is written in the mushaf *yabsut* with a *sad* (يبصط), the heavy, emphatic *s*, instead of the ordinary *sin* (يبسط), and above the *sad* there's a small *sin*. And the same in the story of Hud (peace be upon him) in Al-A'raf: {{7:69|and increased you in stature extensively}}, where *bastatan*, \"extensively,\" is written with a *sad*; that is, He gave you more strength and bigger bodies.\n\nWhy two letters? Because the readers differed over it. Ibn al-Jazari, in al-Nashr, goes into it at length. Some of the ten readers and their transmitters read it with the *sin* in both places, like Hisham and Ruways. And the two Madinans, Nafi' and Abu Ja'far, along with al-Kisa'i, Abu Bakr (Shu'bah) and Rawh, read it with the *sad*.\n\nAnd from Hafs himself both ways were transmitted. Ibn al-Jazari mentions that the transmission of most of the scholars of the West and the East from him is with the *sin* in both places, and that some transmitted the *sad* from him. And the small *sin* above the *sad* in our mushaf alerts you that the reading relied on in it is with the *sin*.\n\nSo the original letter written in the script is a *sad*, and it preserves the *sad* reading. And the small *sin* is a mark that the scholars of pronunciation marks added above the letter so that you know what to read, without changing the letter of the script itself. And this shows you how careful the scholars were: even when they needed to make the reading clear, they left the written letter as it was, and added a small mark above it.",
+  "src": [
+   {
+    "b": "nashr",
+    "q": "And 'Ubayd transmitted it from him, and al-Hudayni from 'Amr from him, with the sin in both, and it is the transmission of most of the Westerners and Easterners from him; and Abu al-'Abbas al-Mahdawi stated both ways for him together",
+    "r": "2:245",
+    "q_ar": "ورَوى عُبَيْدُ عَنْهُ والحُضَيْنِيُّ عَنْ عَمْرٍو عَنْهُ بِالسِينِ فِيهِما، وهي رِوايَةُ أكْثَرِ المَغارِبَةِ والمَشارِقَةِ عَنْهُ وبِالوَجْهَيْنِ جَمِيعًا نَصَّ لَهُ أبُو العَبّاسِ المَهْدَوِيُّ"
+   },
+   {
+    "b": "nashr",
+    "q": "And the rest read it, and they are the two Madinans, al-Kisa'i, al-Bazzi, Abu Bakr and Rawh, with the sad in both words",
+    "r": "2:245",
+    "q_ar": "وَقَرَأ الباقُونَ، وهُمُ المَدَنِيّانِ، والكِسائِيُّ والبَزِّيُّ وأبُو بَكْرٍ ورَوْحٌ بِالصادِ في الحَرْفَيْنِ"
+   },
+   {
+    "b": "nashr",
+    "q": "So Khalaf in his own reading, and from Hamzah, and al-Duri from Abu 'Amr, Hisham and Ruways read it with the sin in both words",
+    "r": "2:245",
+    "q_ar": "فَقَرَأ خَلَفٌ لِنَفْسِهِ، وعَنْ حَمْزَةَ والدُورِيِّ عَنْ أبِي عَمْرٍو وهِشامٍ ورُوَيْسٍ بِالسِينِ في الحَرْفَيْنِ"
+   },
+   {
+    "b": "saadi",
+    "q": "{{7:69|and increased you in stature extensively}}, in strength, in the size of bodies, and in the force of their might",
+    "r": "7:69",
+    "q_ar": "زَادَكُمْ فِي الْخَلْقِ بَسْطَةً } في القوة وكبر الأجسام، وشدة البطش"
+   }
+  ],
+  "flag": "دلالة السين الصغيرة على أن قراءة حفص المعتمدة في مصحفنا بالسين اصطلاح ضبط معروف (طريق الشاطبية) وليس منصوصًا في المصادر المحلية؛ ابن الجزري يذكر الخلاف عن حفص. قول إن العلماء تركوا حرف الرسم وزادوا علامة: وصف عام للضبط."
+ },
+ {
+  "id": "waw-makan-alif",
+  "group": "ibdal",
+  "title": "A *waw* in place of the alif: *al-zakah*, *al-hayah* and *al-riba*",
+  "hook": "Well-known words written with a *waw* and read with a long *a*. The scholars gave more than one explanation for them, and all of them are scholarly efforts.",
+  "verses": [
+   {
+    "ref": "2:43",
+    "quote": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ"
+   },
+   {
+    "ref": "2:86",
+    "quote": "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الْحَيَاةَ الدُّنْيَا بِالْآخِرَةِ"
+   },
+   {
+    "ref": "2:275",
+    "quote": "الَّذِينَ يَأْكُلُونَ الرِّبَا لَا يَقُومُونَ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "2:43",
+    "w": "ٱلزَّكَوٰةَ",
+    "im": "الزكاة"
+   },
+   {
+    "ref": "2:86",
+    "w": "ٱلۡحَيَوٰةَ",
+    "im": "الحياة"
+   },
+   {
+    "ref": "2:275",
+    "w": "ٱلرِّبَوٰاْ",
+    "im": "الربا"
+   }
+  ],
+  "body": "We came across *al-salah*, \"the prayer,\" written with a *waw*, at the start of the section. And with it are its sisters: *al-zakah* (الزكوة), \"the charity,\" *al-hayah* (الحيوة), \"the life,\" and *al-riba* (الربوا), \"interest, usury.\" All are read with a long *a* and written with a *waw*, with a small alif above the *waw* to show you the pronunciation. And *al-riba*, on top of the *waw*, has an alif after it that isn't pronounced.\n\nWhy the *waw*? Here the scholars didn't agree on one explanation. Al-Zamakhshari says that *al-riba* was written with a *waw* following the dialect of those who give it a \"full\" sound (*tafkhim*), just as *al-salah* and *al-zakah* were written, and the alif after it was added to make it look like the *waw* of the plural. And *tafkhim* is when the sound grows heavy and leans toward *w*, so it's as if some Arabs pronounced this long *a* close to an *o*.\n\nBut Ibn 'Ashur wasn't convinced; he says this explanation is far-fetched, because *tafkhim* wasn't the dialect of Quraysh, for the mushaf to be written in it. And he mentioned al-Farra''s view that the Arabs learned writing from the people of al-Hirah, who pronounced *riba* as *ribu*, with a *w*, so it was written like that, and he said it is the most far-fetched of all. And Ibn 'Ashur has a third view: he holds that the Companions wrote it with a *waw* to point to the origin of the word, as if at first they wanted to make the script point to the roots of words, and then it wasn't carried through consistently in their writing. And even the alif after the *waw*, he holds, they wrote instead of putting an alif above the *waw*, so that people wouldn't read it *al-ribu*, and that likening it to the plural *waw* makes no sense.\n\nAnd al-Alusi follows al-Zamakhshari's explanation, and adds a fine point about *al-riba* in particular: that the alif was added after the *waw*, so the word came to match its meaning, because *riba* itself has an undeserved increase in it. And this is a fine reflection that brings the picture closer to you, but it is an opinion about the wisdom, not a settled fact.\n\nSo you have several linguistic and historical explanations, and a fine point by way of reflection. And what is established, with no disagreement, is that these words reached us written in this form, and that their pronunciation with a long *a* is handed down by being received in person.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "Al-riba was written with the waw following the dialect of those who give it a full sound, just as al-salah and al-zakah were written, and the alif after it was added to liken it to the waw of the plural",
+    "r": "2:275",
+    "q_ar": "الربوا كتب بالواو على لغة من يفخم كما كتبت الصلاة والزكاة وزيدت الألف بعدها تشبيها بواو الجمع"
+   },
+   {
+    "b": "tanwir",
+    "q": "And what I hold is that the Companions wrote it with the waw to point to its origin, just as they wrote the alifs that come from a ya' in the middle of words as ya's with alifs on them; and it is as if they wanted at the start of the matter to make the script point to the roots of words, then they hurried, so it was not carried through consistently in their writing",
+    "r": "2:275",
+    "q_ar": "والَّذِي عِنْدِي أنَّ الصَّحابَةَ كَتَبُوهُ بِالواوِ لِيُشِيرُوا إلى أصْلِهِ كَما كَتَبُوا الألِفاتِ المُنْقَلِبَةَ عَنِ الياءِ في أواسِطِ الكَلِماتِ بِياءاتٍ عَلَيْها ألِفاتٌ، وكَأنَّهم أرادُوا في ابْتِداءِ الأمْرِ أنْ يَجْعَلُوا الرَّسْمَ مُشِيرًا إلى أُصُولِ الكَلِماتِ ثُمَّ اسْتَعْجَلُوا فَلَمْ يَطَّرِدْ في رَسْمِهِمْ"
+   },
+   {
+    "b": "tanwir",
+    "q": "It was written so following the dialect of those who give it a full sound, that is, who take the alif toward the waw, and tafkhim is the opposite of imalah; and this is far-fetched, since tafkhim is not the dialect of Quraysh for the mushaf to be written in it",
+    "r": "2:275",
+    "q_ar": "كُتِبَتْ كَذَلِكَ عَلى لُغَةِ مَن يُفَخِّمُ أيْ يَنْحُو بِالألِفِ مَنحى الواوِ، والتَّفْخِيمُ عَكْسُ الإمالَةِ، وهَذا بَعِيدٌ، إذْ لَيْسَ التَّفْخِيمُ لُغَةَ قُرَيْشٍ حَتّى يُكْتَبَ بِها المُصْحَفُ"
+   },
+   {
+    "b": "alusi",
+    "q": "And the alif was added after it to liken it to the waw of the plural, so the word came to match the meaning, in that each of them contains an undeserved increase",
+    "r": "2:275",
+    "q_ar": "وزِيدَتِ الألْفُ بَعْدَها تَشْبِيهًا بِواوِ الجَمْعِ فَصارَ اللَّفْظُ بِهِ عَلى طِبْقِ المَعْنى في كَوْنِ كُلٍّ مِنهُما مُشْتَمِلًا عَلى زِيادَةٍ غَيْرِ مُسْتَحَقَّةٍ"
+   }
+  ],
+  "flag": "تعليلات الواو آراء متعددة: التفخيم عند الزمخشري والآلوسي، وابن عاشور يرده ويرد قول الفراء (تعلم الخط من أهل الحيرة)، وله رأي الإشارة إلى الأصل. أبو حيان ينقل قول لغة الحيرة بصيغة «قيل» فحُذف نسبته إليه. اللطيفة عن ألف «الربوا» من الآلوسي عُرضت رأيًا. شرح التفخيم بميل الصوت نحو الواو موافق لعبارة ابن عاشور «ينحو بالألف منحى الواو»."
+ },
+ {
+  "id": "waw-tasqut-fi-alkhat",
+  "group": "ibdal",
+  "title": "*Sanad'u* and *yamhu*: a *waw* that falls away in speech falls away in writing",
+  "hook": "{{96:18|We will call the angels of Hell}} is written without a *waw*, even though the verb isn't jussive. Ibn 'Ashur explains the reason, and al-Biqa'i reflects.",
+  "verses": [
+   {
+    "ref": "96:18",
+    "quote": "سَنَدْعُ الزَّبَانِيَةَ"
+   },
+   {
+    "ref": "42:24",
+    "quote": "وَيَمْحُ اللَّهُ الْبَاطِلَ وَيُحِقُّ الْحَقَّ بِكَلِمَاتِهِ"
+   },
+   {
+    "ref": "17:11",
+    "quote": "وَيَدْعُ الْإِنْسَانُ بِالشَّرِّ دُعَاءَهُ بِالْخَيْرِ"
+   },
+   {
+    "ref": "54:6",
+    "quote": "يَوْمَ يَدْعُ الدَّاعِ إِلَىٰ شَيْءٍ نُكُرٍ"
+   }
+  ],
+  "rasm": [
+   {
+    "ref": "96:18",
+    "w": "سَنَدۡعُ",
+    "im": "سندعو"
+   },
+   {
+    "ref": "42:24",
+    "w": "وَيَمۡحُ",
+    "im": "ويمحو"
+   },
+   {
+    "ref": "17:11",
+    "w": "وَيَدۡعُ",
+    "im": "ويدعو"
+   },
+   {
+    "ref": "54:6",
+    "w": "يَدۡعُ",
+    "im": "يدعو"
+   }
+  ],
+  "body": "In grammar we learned that the *waw* of *yad'u* (يدعو), \"he calls,\" is only dropped when a jussive particle comes before the verb; and a jussive particle is a word that takes away the final vowel of a verb or drops its weak letter, as in *lam yad'u*, \"he did not call.\" But in the mushaf there are places where the *waw* isn't written and the verb isn't jussive: {{96:18|We will call the angels of Hell}}, *sanad'u al-zabaniyah* (سندع), in Al-'Alaq; {{42:24|And Allah eliminates falsehood}}, *wa yamhu Allahu al-batil* (يمح), in Ash-Shura; {{17:11|And man supplicates for evil}}, *wa yad'u al-insan* (ويدع), in Al-Isra'; and {{54:6|The Day the Caller calls}}, *yawma yad'u al-da'* (يدع), in Al-Qamar. And *al-zabaniyah* al-Biqa'i explains as the helpers put in charge of the Fire, and he mentions that the 'Uthmani mushafs all agreed on dropping the *waw* from it.\n\nWhat's the reason? Ibn 'Ashur explains it at the ayah of Ash-Shura: the verb *yamhu* ends in *-u*, and by right the *waw* should show at its end, but it was dropped to lighten the pronunciation, and its dropping in speech was followed by its dropping in the script, just as the *waw* of *sanad'u al-zabaniyah* was dropped. And Ibn 'Uthaymeen makes the idea clearer: the *waw* has no vowel, and after it comes a connecting hamzah with no vowel, and when two vowelless sounds meet and the first is a weak letter, it is dropped. So when you read *sanad'u z-zabaniyah* joined, you don't pronounce the *waw* at all, and the writing followed your pronunciation.\n\nAnd notice a benefit in the ayah of Ash-Shura: if *yamhu* were joined to *yakhtim*, \"He could seal,\" before it, in the answer of the condition, it would have been jussive and the meaning would change. Ibn 'Ashur chooses that the verb ends in *-u* and the sentence stands on its own, as shown by the *-u* ending of {{42:24|and establishes the truth by His words}} after it. So the words are an independent statement: Allah wipes out falsehood and establishes the truth.\n\nAnd some looked for a fine point in this dropping. Al-Biqa'i, on \"We will call the angels of Hell,\" mentions more than one possibility, and introduces them by saying \"and Allah knows best,\" and among them is that the meaning is: We call them with the easiest call and the simplest command, and from them comes what cannot be withstood. And these are reflections of al-Biqa'i's, which you read as an opinion, not as a rule. And al-Biqa'i in fact holds that there is nothing in Arabic requiring this *waw* to be dropped in speech, and that's why he looked for a meaning for it, while Ibn 'Ashur and Ibn 'Uthaymeen explain it by the writing following the pronunciation. And notice that in Surah Ar-Ra'd, {{13:39|Allah eliminates what He wills}}, *yamhu* was written with the *waw* (يمحوا), even though the name of Allah comes after it exactly as in *wa yamhu Allah*. So even this explanation doesn't hold everywhere, and what is established is that each place reached us written as the Companions (may Allah be pleased with them) wrote it.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "So the verb yamhu ends in -u, and by right the waw should show at its end, but it was dropped to lighten the pronunciation, and its dropping in pronunciation was followed by its dropping in writing, taking account of the state of pronunciation",
+    "r": "42:24",
+    "q_ar": "فَفِعْلُ يَمْحُ مَرْفُوعٌ وحَقُّهُ ظُهُورُ الواوِ في آخِرِهِ، ولَكِنَّها حُذِفَتْ تَخْفِيفًا في النُّطْقِ، وتَبِعَ حَذْفَها في النُّطْقِ حَذْفُها في الرَّسْمِ اعْتِبارًا بِحالِ النُّطْقِ"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "We said: it is dropped because two vowelless letters meet; because the waw has no vowel, and the hamzah, the connecting hamzah, has no vowel, and when two vowelless letters meet, if the letter is a sound letter it is given a kasrah, and if it is not sound it is dropped",
+    "r": "96:18",
+    "q_ar": "قلنا: إنها محذوفة لالتقاء الساكنين؛ لأنَّ الواو ساكنة، والهمزة -همزة الوصل- ساكنة، وإذا التقى ساكنانِ فإنَّه إن كان الحرف صحيحًا كُسِر، وإن كان غير صحيحٍ حُذِف"
+   },
+   {
+    "b": "biqai",
+    "q": "The helpers put in charge of the Fire to drag him to it, and they are originally the police; the singular is zibniyah, like hibriyah, from zabn, which is pushing, or zabni as an adjective of relation, originally zabani, with the ta' in place of the ya'; and they are anyone of great build and fierce force; and the 'Uthmani mushafs all agreed on dropping the waw from this verb in writing, and there is nothing in Arabic requiring it to be dropped in speech",
+    "r": "96:18",
+    "q_ar": "الأعْوانُ المُوكِلِينَ بِالنّارِ لِيَجُرُّوهُ إلَيْها، وهم في الأصْلِ الشَّرْطُ، الواحِدُ زَبْنِيَةٌ كَهِبْرِيَةٌ، مِنَ الزَّبْنِ وهو الدَّفْعُ أوْ زَبْنِي عَلى النِّسْبَةِ، أصْلُها زَبانِي والتّاءُ عِوَضٌ عَنِ الياءِ، وهم كُلُّ مَن عَظُمَ خَلْقُهُ، واشْتَدَّ بَطْشُهُ، وقَدِ اجْتَمَعَتِ المَصاحِفُ العُثْمانِيَّةُ عَلى حَذْفِ الواوِ مِن هَذا الفِعْلِ خَطَأً، ولا مُوجِبَ لِحَذْفِهِ مِنَ العَرَبِيَّةِ لَفْظًا"
+   },
+   {
+    "b": "biqai",
+    "q": "Or the meaning may be: We call them with the easiest call and the simplest command, and from them comes what cannot be withstood and cannot be repelled in any way",
+    "r": "96:18",
+    "q_ar": "أوْ يَكُونُ المَعْنى: إنّا نَدْعُوهم بِأيْسَرِ دُعاءٍ وأسْهَلِ أمْرٍ، فَيَكُونُ مِنهم ما لا يُطاقُ ولا يُسْتَطاعُ دِفاعُهُ بِوَجْهٍ"
+   }
+  ],
+  "flag": "لطائف البقاعي في حذف الواو تأملات منه بصيغة الاحتمال، وهو ينص على أنه لا موجب لحذفها في اللفظ، خلاف تعليل ابن عاشور وابن عثيمين. الآلوسي يجوّز في «يمح» الجزم عطفًا على جواب الشرط، خلاف اختيار ابن عاشور، وذكرت أنه اختيار ابن عاشور. ابن عاشور ينقل عن الكشاف أن الواو ثبتت في بعض المصاحف ولم يجده عند غيره. تفسير الزبانية من الغيب واقتصرت على نص البقاعي. مقارنة الرعد 39 (يمحوا بالواو) من نص المصحف العثماني نفسه."
+ }
+]

@@ -1,0 +1,11 @@
+- [aqidah] al-Sa'di on the two kinds of servanthood (*'ubudiyyah*): general (all creation) and special ("to His divinity, His worship and His mercy"): translated literally.
+- [aqidah] paragraph after 25:68-69: "abiding forever in the Fire is for the one who associates partners with Allah... all the believers will come out of the Fire": translated faithfully; the Arabic itself flags it as a question of creed needing review.
+- [ruling] al-Sa'di: "shirk is the ruin of religion, killing is the ruin of bodies, and fornication is the ruin of honor": translated as is; Saheeh "unlawful sexual intercourse" in the token, "fornication" in the prose.
+- [hadith] the hadith of the man whose evil deeds are replaced: "O my Lord! I have evil deeds that I don't see here": translated; al-Sa'di gives it by meaning, and the Arabic flags that its source and grading need documenting.
+- [other] Ibn 'Abbas: the Arabic has «رضي الله عنهما», rendered "(may Allah be pleased with him and his father)".
+- [arabic] 25:72 *la yashhaduna*: the Arabic glosses it "they do not attend"; Saheeh "do not testify". Kept both with the "Saheeh renders it" pattern.
+- [arabic] 25:65 *gharaman* and the creditor (*gharim*) image: depends on the root; explained.
+- [arabic] 25:74 *qurrat a'yun*: Saheeh "comfort to our eyes"; the Arabic explains the cool/hot eye image, kept literally since the Arabic plays on it.
+- [attribute] 25:59 "established Himself above the Throne" (Saheeh token): the Arabic quotes «ثم استوى على العرش الرحمن» without comment; token kept as Saheeh.
+- [other] "Al-Furqan's first episode" asking "will you have patience" (25:20) and "Quraysh in the second episode" (25:30): cross-references to episodes 1-2 kept.
+- [other] al-Biqa'i's link between An-Nur's end (24:64) and Al-Furqan's start (25:2): translated as is. "An-Nur is the surah of homes... chastity and covering" kept.

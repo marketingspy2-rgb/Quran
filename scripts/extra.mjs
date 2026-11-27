@@ -118,7 +118,7 @@ export function loadExtra(root) {
       if (sec.ulum) {
         Object.assign(x, checkUlum(sec.id, e, q, err));
         if (x.faces) x.faces.forEach(f => { if (f.src) f.src = { n: BOOK[f.src.b] || err(`${e.id}: unknown book in faces`), q: f.src.q }; });
-        for (const t of [...(x.do || []), ...(x.qr || []).map(r => r.m), ...(x.faces || []).map(f => f.d)]) if (/[A-Za-z]/.test(t)) err(`${e.id}: Latin letters in reader text`);
+        for (const t of [...(x.do || []), ...(x.qr || []).map(r => r.m), ...(x.faces || []).map(f => f.d)]) if (process.env.QISAS_LANG !== 'en' && /[A-Za-z]/.test(t)) err(`${e.id}: Latin letters in reader text`);
       }
       if (W4.has(sec.id)) Object.assign(x, checkWave4(sec.id, e, q, all, err));
       if (W5.has(sec.id)) Object.assign(x, checkWave5(sec.id, e, q, all, err));

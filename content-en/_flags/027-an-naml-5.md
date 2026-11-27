@@ -1,0 +1,9 @@
+- [aqidah] al-Sa'di: the unseen "neither an angel brought near nor a prophet sent knows"; the polytheists calling on Allah sincerely in hardship: translated as is.
+- [aqidah] the creature (*dabbah*) of 27:82 as a major sign of the Hour, "no evidence has come showing what it is like": translated as is.
+- [other] 27:88 the mountains passing: al-Sa'di's Day of Resurrection reading and the editorial note on modern "movement of the earth" readings kept in full.
+- [arabic] *amman* (Saheeh "Is He [not best] who"): one bracketed sentence says it literally means "or who?"; *a-ilahun ma'a Allah* tokenized.
+- [arabic] the *yaqin* thread: Saheeh "convinced" in 27:14; one bracketed sentence says it is the same root as "certainty".
+- [arabic] the *'uluw* thread: Saheeh "exalted himself" / "haughtiness" / "haughty" / "exaltedness"; one bracketed sentence explains the single Arabic word.
+- [arabic] *ayat* = verses (27:1) and signs (27:93): noted as the same Arabic word. *yuza'un* link carries over (Saheeh "in rows" in both).
+- [other] "the nine men": short "in the story of Salih" added.
+- [other] many unmarked ayah quotes made into tokens: 29:65, 31:32, 30:33, 31:34, 27:3, 27:50, 27:40, 28:56, 27:14, 27:22, 27:17, 27:44, 28:84, 27:1, 27:15, 28:4, 28:78, 27:31, 28:83, 28:24, 26:8-9, 26:61, 26:62.

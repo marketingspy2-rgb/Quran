@@ -1,0 +1,41 @@
+/* ui2: Stories of the Prophets (#prophets, #p/..., #prophets/duas) and Words of the Qur'an (#words), English edition */
+/* back arrows drawn for right-to-left point the other way here */
+html[dir=ltr] .p-back svg, html[dir=ltr] #psTop > a.round svg, html[dir=ltr] #prBack svg, html[dir=ltr] .w-top [data-act=back] svg{transform:scaleX(-1)}
+/* Arabic verses and words inside the English page */
+#prophets [lang=ar], #pstory [lang=ar], #pread [lang=ar], #pduas [lang=ar], #pvSheet [lang=ar], #psSheet [lang=ar], #words [lang=ar]{unicode-bidi:isolate}
+/* the English meaning (Saheeh International) under an Arabic verse */
+#pstory .v-en, #pread .v-en, #pduas .v-en, #pvSheet .v-en, #words .v-en{display:block;direction:ltr;text-align:left;font-family:var(--body);font-size:14px;line-height:1.6;font-weight:400;color:var(--soft);margin:6px 0 0}
+#pvSheet .v-en:empty, #pstory .v-en:empty, #pread .v-en:empty, #pduas .v-en:empty, #words .v-en:empty{display:none}
+/* the verses sheet: each ayah on its own, Arabic right-aligned with its meaning under it */
+#pvSheet .pv-v{display:block;text-align:right;margin-top:14px}
+#pvSheet .pv-v:first-child{margin-top:0}
+#pvSheet .v-en{margin-bottom:4px}
+/* a chapter: the meaning under a quoted ayah, the question box */
+#prBody .v-en{font-size:calc(var(--fs) * .8);margin:.5em 0 0}
+#prBody p.ayah .v-en{text-align:center;font-weight:400}
+#prBody p.ayah .pv[lang=ar]{display:block}
+html[dir=ltr] #prBody p.end::before{content:"A question for you"}
+/* inline ayah written in English prose */
+#prophets .v-in, #pstory .v-in, #pread .v-in, #pduas .v-in, #psSheet .v-in, #words .v-in{cursor:pointer}
+/* compared verses and duas: Arabic stays right-aligned */
+#pstory .cmp-it .v{display:block;text-align:right}
+#pstory .cmp-it .v-en{text-align:left}
+#pduas .dua-t{text-align:right;width:100%}
+#pduas .dua-t + .v-en{margin:8px 0 2px}
+/* words: Arabic verse lines keep their right-to-left flow */
+#words .w-verse .v{display:block;text-align:right}
+#words .w-verse .w-ref{display:inline-block;margin-top:4px}
+#words .w-mrow-v{display:block;text-align:right}
+html[dir=ltr] #words .w-card-n{left:auto;right:8px}
+html[dir=ltr] #words .w-card-ok{right:auto;left:8px}
+/* the close button of the sheets sits on the right here, where the title leaves room for it */
+html[dir=ltr] #pvSheet .g-x, html[dir=ltr] #psSheet .g-x, html[dir=ltr] #wSheet .g-x{left:auto;right:14px}
+/* an English ayah inside a chapter (Saheeh International) in quotation marks, like in the stories */
+#prBody .pv:not([lang=ar])::before{content:"\201C"}
+#prBody .pv:not([lang=ar])::after{content:"\201D"}
+/* an Arabic title or root among English lines lines up with them on the left */
+#words .w-hero-root, #words .w-card-t, #words .w-rootrow-t, #words .w-sense h3, #words .w-cover-in h1{text-align:left}
+#words .w-quote p[lang=ar]{text-align:right}
+html[dir=ltr] #words .w-sense-n{left:auto;right:14px}
+/* the surah bars run from Al-Fatihah on the left (the tap position is read the same way, see words.js.json) */
+html[dir=ltr] #words .w-dist{direction:ltr}

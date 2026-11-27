@@ -1,0 +1,17 @@
+- [arabic] 0.body: *wa-kula* (2:35) vs *fa-kula* (7:19) both come out "and eat" in Saheeh. Tokens kept exact; the wa/fa difference is named and explained in prose.
+- [arabic] 3.body, 31.body: *ilayna* vs *'alayna* both come out "to us" in Saheeh. Tokens kept exact; the difference explained in prose.
+- [arabic] 5.body: *a-wa-lam* vs *a-fa-lam* both come out "Have they not" in Saheeh. Explained in prose.
+- [arabic] 6.body: *fa-ka'ayyin* vs *wa-ka'ayyin* both come out "And" in Saheeh. Explained in prose.
+- [arabic] 7.body: *bi-ghayri al-haqq* vs *bi-ghayri haqq* both come out "without right" in Saheeh. The definite/indefinite difference explained in prose.
+- [arabic] 9.body: *infajarat* vs *inbajasat* both come out "gushed forth" in Saheeh. Explained in prose.
+- [arabic] 13.body: *yastami'u* vs *yastami'un* (singular/plural) does not show in Saheeh. Explained in prose.
+- [arabic] 15.body: *tabi'a* vs *ittaba'a* both come out "follows" in Saheeh. Explained in prose.
+- [arabic] 20.body: the position of *bihi* is invisible in Saheeh's word order. Explained in prose.
+- [arabic] 21.body: the word order of *hadha* differs in the Arabic but Saheeh renders both verses the same way. Explained in prose.
+- [arabic] 22.body: the order of *mawakhira fihi* does not show in Saheeh. Explained in prose.
+- [arabic] 23.body: the order of *'alaykum shahidan* does not show in Saheeh. Explained in prose.
+- [arabic] 29.body: *din* in 2:193 is "worship" in Saheeh; the comparison with 8:39 (*al-din kulluhu*) is explained in prose with the Arabic word named.
+- [arabic] 30.body: the emphatic pronoun *huwa* does not show in Saheeh. Explained in prose.
+- [other] 12.body: qira'at note kept: Hamzah, al-Kisa'i and Khalaf read *sahhar* ("skilled magician"); the other readers *sahir*. Translated as in the Arabic.
+- [attribute] 30.body: the point that *huwa* makes Hearing and Knowing belong to Allah in the fullest sense is translated literally, with no interpretation added.
+- [term] 29.body: *fitnah* rendered "persecution" (Saheeh's choice in 2:193) and explained as people being tormented away from their religion.

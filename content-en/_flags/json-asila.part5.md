@@ -1,0 +1,12 @@
+- [aqidah] 80.body, 82.body: the Arabic's caveat "what is said about the Resurrection and the Fire we pass on as it came; Allah knows best the reality of those situations" kept both times.
+- [aqidah] 85.body, 85.src.0-2: 39:65 and 6:88 addressed to the prophets rendered as "a supposition ... the prophets are protected from it, far be it from them", following al-Sa'di and Ibn 'Ashur.
+- [aqidah] 85.body, 85.src.3-4, 87.body, 87.src.4.q: apostasy wipes out deeds only if one dies on it; repentance returns earlier deeds (al-Sa'di); "all deeds become worthless only in disbelief" (Ibn 'Ashur).
+- [aqidah] 87.body, 87.src.0.q, 87.src.1.q, 87.src.3.q: Ibn 'Ashur "it never came that bad deeds do away with good deeds" and al-Sa'di "bad deeds cancel the good deeds set against them" presented side by side as in the Arabic, with the Mu'tazilah view; this is the point already raised for the shar'i reviewer in the quality review (ihbat-himaya).
+- [aqidah] 86.body, 86.src.2.q, 86.src.4.q: 11:15-16 two views (showing off by a Muslim, Ibn 'Abbas/Mujahid; vs only a disbeliever, al-Sa'di/Ibn 'Ashur) both kept.
+- [aqidah] 86.body, 86.src.3.q: 49:2, raising the voice over the Prophet ﷺ possibly leading to disbelief (Ibn 'Ashur) and the second possibility "some deeds, amount known to Allah" kept.
+- [hadith] 87.body, 87.h.0.q, 87.h.1.q: Thabit ibn Qays (Sahih al-Bukhari, Sahih Muslim) rendered by meaning; the narrator's aside "fa-qala Musa" rendered "(Musa, the narrator, said:)".
+- [arabic] 84.body, 84.src.1-3: habita (Saheeh "become worthless") explained from habat, camels' bloating; 18:105 wazn (Saheeh "importance") noted as literally "weight", since al-Sa'di's point is about weighing.
+- [arabic] 80.body, 80.src.1.q: the particle 'ala after ya hasrata, and farratna (Saheeh "neglected") explained in prose.
+- [arabic] 83.body: janb Allah (Saheeh "in regard to Allah") glossed per al-Sa'di as "the side of His right".
+- [term] 85.*: shirk glossed once as associating partners with Allah; tawhid as the Oneness of Allah.
+- [source] 80.src.0.q, 80.src.4.q, 85.src.1.q: the Arabic quotes are cut mid-sentence; English cut at the same point.

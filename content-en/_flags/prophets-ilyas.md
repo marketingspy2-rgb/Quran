@@ -1,0 +1,6 @@
+- [arabic] 37:130 *Il Yasin* : Saheeh renders the name simply as "Elias", so the whole point about the other form of the name is lost in the token; I kept the token and added "the Arabic reads *Il Yasin*, though Saheeh International renders it simply as 'Elias'", then the three views (Ibn Kathir, al-Farra' via al-Baghawi, the reading of Nafi' and Ibn 'Amir) translated faithfully. Please check.
+- [arabic] 37:125 *tadharun* vs *tada'un* (Ibn 'Ashur) : explained with transliteration, since "leave" shows no difference in English.
+- [arabic] 37:128 *al-mukhlasin* with a *fatha* : Saheeh's "the chosen servants of Allah" fits the point; the vowel point is transliterated.
+- [arabic] 37:82 : Saheeh has "the disbelievers" where the Arabic has *al-akharin* ("the others", as in 37:136); the Arabic's comparison still reads fine, token unchanged.
+- [aqidah] "Elias is Idrees" (Ibn Mas'ud) and his being from the Children of Israel : kept as views, as in the Arabic.
+- [source] Wahb ibn Munabbih's report : not told, Ibn Kathir's "Allah knows best whether it is true" kept, as in the Arabic.

@@ -1,0 +1,12 @@
+- [arabic] 69:11 *hamalnakum* "We carried you": the paragraph's whole point ("it didn't say 'carried them', it said carried you") is hidden by Saheeh "We carried your ancestors"; token kept exact, added "literally means 'We carried you' ... Saheeh International renders it 'We carried your ancestors'".
+- [arabic] 69:7 *a'jaz nakhl*: the Arabic explains *'ajuz* as the lower part / trunk; Saheeh "trunks", consistent. *Sarsar* sound point kept by transliteration.
+- [arabic] *al-taghiyah*, *rabiyah* (from *riba*, increase), *mu'tafikat* (*i'tifak*, overturning), *al-jariyah* (from *tajri*, runs): kept transliterated with short explanations so the word points survive.
+- [term] العرض / العرضة: rendered "presentation", "the Greatest Presentation" (العرض الأكبر); Saheeh 69:18 "exhibited [for judgement]", so I glossed "you will be exhibited, meaning you will be presented before Allah".
+- [term] الصيحة rendered "the Cry".
+- [attribute] 69:17 the Throne carried by eight, and al-Sa'di "When He comes to judge between the servants": rendered literally ("when He comes").
+- [hadith] "I covered them for you in the world, and I forgive them for you today" (the believer's private reckoning): paraphrased context and quote translated as in the Arabic; no source given in the Arabic.
+- [hadith] "Do not enter upon these people who were punished unless you are weeping": translated; no grading or source given in the Arabic.
+- [hadith] Ibn Mas'ud's three presentations: "as his own words" (من قوله); "روي مرفوعا" rendered "narrated as the words of the Prophet, with a weak chain".
+- [source] the saying of 'Umar ("Take account of yourselves..."): kept the Arabic's note that its chain has a break; source line says Ibn Abi al-Dunya via Ibn Kathir.
+- [other] Al-Jinn 72:1 «استمع نفر من الجن» quoted without tashkeel: written as a token.
+- [other] al-Sa'di's «قاعا صفصفا» (an echo of 20:106) rendered in prose "a flat, level plain", no token, as it sits inside al-Sa'di's words.

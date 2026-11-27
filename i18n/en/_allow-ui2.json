@@ -1,0 +1,11 @@
+[
+"^const strip = t => t\\.replace\\(/\\[",
+"^const norm = t => strip\\(t\\)\\.replace",
+"^const bare = t => norm\\(t\\)\\.replace\\(/\\^",
+"^const letters = r => \\[\\.\\.\\.r\\]\\.map",
+"rootIdx\\[r\\[0\\] \\|\\| 'علم:' \\+ r\\[3\\]\\] = i",
+"^const keyOf = i => D\\.index\\.roots\\[i\\]\\[0\\] \\|\\| 'علم:'",
+"if \\(r\\[0\\] && norm\\(r\\[0\\]\\)\\.replace\\(/ا/g, 'ء'\\)",
+"^const ABC = '[ء-ي]+';$",
+"^\\s*const first = r => r\\[0\\]\\[0\\] === 'أ' \\? 'ء' : r\\[0\\]\\[0\\];$"
+]

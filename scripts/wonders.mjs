@@ -14,7 +14,9 @@
 //   body paragraphs. **verse text with tashkeel** inside the prose is checked too.
 import fs from 'node:fs';
 import path from 'node:path';
-import { SURAH_NAMES, esc } from './story.mjs';
+import { SURAH_NAMES as SURAH_AR, SURAH_EN, esc } from './story.mjs';
+const EN = () => process.env.QISAS_LANG === 'en';
+const SURAH_NAMES = new Proxy(SURAH_AR, { get: (t, k) => EN() && /^\d+$/.test(String(k)) && SURAH_EN[+k] ? SURAH_EN[+k][0] : t[k] });
 
 export const LEVELS = { thabit: 'ثابت عند المفسرين', istinbat: 'استنباط بلاغي', khilaf: 'فيه أكثر من قول' };
 
@@ -211,10 +213,14 @@ export function checkEntry(e, Q) {
 }
 
 // ---------- output ----------
-const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const toAr = n => EN() ? String(n) : String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 
 function inline(s) {
-  return esc(s).replace(/\*\*([^*]+)\*\*/g, (_, x) => isVerse(x) ? `<b class="wn-q">${x}</b>` : `<strong>${x}</strong>`);
+  const h = esc(s).replace(/\*\*([^*]+)\*\*/g, (_, x) => isVerse(x) ? `<b class="wn-q">${x}</b>` : `<strong>${x}</strong>`);
+  if (!EN()) return h;
+  // English: {{S:A|Saheeh words}} becomes a verse; *word* is a transliterated word.
+  return h.replace(/\{\{([0-9:,\-]+)\|([^{}]+)\}\}/g, (_, r, t) => `<b class="wn-q" data-r="${r}">\u201C${t}\u201D</b>`)
+    .replace(/(^|[^*])\*([^*\s][^*]*?)\*(?!\*)/g, '$1<em>$2</em>');
 }
 export function renderBody(body) {
   return body.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean).map(p => {

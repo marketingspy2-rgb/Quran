@@ -1,0 +1,15 @@
+- [term] 3.title, 3.body, 3.src.*: *khalifah* rendered "successor" in prose (Saheeh token keeps "a successive authority"); 3.body adds one sentence explaining the word.
+- [aqidah] 3.body, 3.src.1-3: the view that man "succeeds Allah" in judging (al-Tabari's narration, now presented per the review as having a weak chain and only "attributed to" Ibn Mas'ud and Ibn 'Abbas) translated literally, with Ibn 'Uthaymeen's "not from ignorance or inability, far be it from Him" and Ibn 'Ashur's "the supreme management remains with Allah alone" kept.
+- [arabic] 3.body: *ista'marakum* (from the root of *'imarah*, building up) explained; Saheeh renders it "settled you in it".
+- [arabic] 2.body: 47:31 *hatta na'lama* noted as literally "until We know" (Saheeh: "until We make evident"), since Ibn 'Uthaymeen's point depends on it.
+- [aqidah] 1.body, 1.src.4: al-Shinqiti's two kinds of will rendered "religious, legislative will" and "cosmic will of decree".
+- [attribute] 7.body, 7.src.2-3: "My [created] soul" kept from Saheeh; Ibn 'Uthaymeen: the soul is a created soul attributed to Allah for honor; the breathing affirmed "according to its apparent meaning, without it being like the breathing of created beings".
+- [attribute] 7.body, 7.src.3: Allah created Adam "with His hand" / "with My hands" (38:75) rendered literally; refutation of interpreting it as mere "taking charge" kept; "without likening Him to created beings and without delving into how" kept.
+- [arabic] 10.body, 10.src.0: *qutila* (80:17) noted as literally "he was killed", explained by Ibn 'Abbas as "cursed" (Saheeh: "Cursed").
+- [arabic] 14.body: Ibn 'Ashur's point on *'anni* ("from me") in 11:10, hidden by Saheeh's "Bad times have left me", explained in prose.
+- [arabic] 6.body: *salsal* and *hama' masnun* transliterated and explained; Saheeh renders *salsal* "clay". 14.body: Ibn 'Ashur's hint linking *insan* and *nisyan* kept as a hint.
+- [hadith] 16.body, 16.h.0.q: the hadith of 'Ali and Fatimah (al-Bukhari) told as in the Arabic, including "the Prophet ﷺ turned away without replying"; Ibn 'Ashur's comment that 'Ali's reply is a human trait rendered faithfully.
+- [aqidah] 17.body, 17.src.1: "a reply to the two sects of the Qadariyyah: those who deny (the decree), and those who hold that man is compelled"; prose: "those who deny Allah's decree, and those who say man is compelled and has no choice".
+- [attribute] 17.src.2: al-Alusi's "obedience to the Truth (al-Haqq)", al-Haqq as a name of Allah.
+- [other] 12.body etc.: many ayahs quoted without tashkeel and not marked by the prep (70:19-25, 80:17, 11:9-11, 21:37, 17:11, 10:11, 75:20-21, 41:50-51, 39:8, 14:34, 17:67, 100:6-7, 33:72, 16:4, 18:54, 96:6-7, 4:28, 30:54, 17:100, 103:2-3, 81:28-29, 17:70, 95:4-6, 30:30, 91:7-8) were all made Saheeh tokens; also ayah pieces inside tafsir quotes (2:30, 7:56, 15:29, 32:8, 53:40, 70:22, 80:17, 11:11, 17:11, 95:5).
+- [other] 3.h.0.k / 17.h.0.k: كتاب الرقاق "Book of Heart-Softening Reports", كتاب الزهد والرقائق "Book of Asceticism and Heart-Softening Reports"; 16.h.0.k كتاب التهجد "Book of Night Prayer (Tahajjud)".

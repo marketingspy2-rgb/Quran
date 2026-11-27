@@ -1,0 +1,6 @@
+- [arabic] items.1127 (singular rihlah for two journeys; Saheeh "caravan"), 1128 ('an salatihim vs fi salatihim), 1129 (separating pronoun huwa, qasr qalb; shani' = Saheeh "enemy"), 1130 (iltifat from "We" to "your Lord"), 1131 (ya for the far, al-kafirun as a noun), 1135 (no conjunction and the repeated name in 112:2), 1136 (repeated min sharr), 1137 (repeated al-nas): explained in prose, tokens kept exact.
+- [arabic] items.1132 (109:4): the point rests on the past-tense 'abadtum; Saheeh renders the ayah in the future ("Nor will I be a worshipper of what you worship"). Token kept exact and the difference stated in one bracketed sentence.
+- [arabic] items.1133 (ghaffar in 71:10 vs tawwab in 110:3): tokens exact, both words named and explained.
+- [aqidah] items.1133 (the command to the Prophet ﷺ to seek forgiveness not implying a sin): rendered as Ibn 'Ashur says, no addition.
+- [other] items.1128: "Even the Prophet ﷺ had lapses in his prayer" kept as in the Arabic (al-Zamakhshari).
+- [other] items.1137.title: the order Lord/Sovereign/God left untokened in the title (paraphrase, not a quote); the body quotes 114:1-3 as one token.

@@ -1,0 +1,8 @@
+- [hadith] "The people most severely tested are the prophets..." (origin in al-Tirmidhi, hasan sahih, and Ibn Majah, via Ibn Kathir): grading term glossed.
+- [hadith] Sa'd ibn Abi Waqqas and his mother (Ahmad, Muslim, Abu Dawud, al-Nasa'i, via Ibn Kathir): translated with the editorial note on the wording kept; "shajaru faha" rendered "prise her mouth open" with the Arabic's own explanation.
+- [hadith] "There is no obedience in disobedience to Allah; obedience is only in what is right" and "Whoever calls to guidance..." (Sahih Muslim): translated by meaning.
+- [ruling] being good to non-Muslim parents but not obeying them in shirk or any disobedience: translated as in the Arabic, no addition.
+- [term] *jihad* in 29:6 (Saheeh "strives"): glossed in prose as striving, "not only fighting", as the Arabic says.
+- [aqidah] al-Sa'di on Allah's knowledge becoming manifest through the test (on 29:11): translated literally.
+- [other] the Arabic calls the spider "a small insect" (حشرة); rendered "a little bug" to keep the casual voice without stating a zoological error.
+- [other] unmarked ayah quotes made into tokens: 29:8 inside the hadith report, 31:15 (Luqman), 29:14 at the end; "So be patient" (30:60) left as a short quote.

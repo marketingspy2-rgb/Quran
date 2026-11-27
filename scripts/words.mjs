@@ -9,8 +9,17 @@
 // must really contain the word, or the build stops.
 import fs from 'node:fs';
 import path from 'node:path';
+import { checkPiece } from './saheeh.mjs';
 
-const AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const EN = () => process.env.QISAS_LANG === 'en';
+const AR = n => EN() ? String(n) : String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+// English edition: {{S:A|exact Saheeh words}} becomes a quoted verse (checked against Saheeh International), *x* italics.
+function enText(t, where) {
+  return t.replace(/\{\{(\d+):(\d+)(?:-(\d+))?\|([^{}]+)\}\}/g, (_, s, a, b, x) => {
+    if (!checkPiece(+s, +a, +(b || a), x)) throw new Error(`${where}: {{${s}:${a}|${x.slice(0, 50)}}} is not Saheeh International's wording`);
+    return `<b class="wn-q" data-r="${s}:${a}${b ? '-' + b : ''}">\u201C${x}\u201D</b>`;
+  }).replace(/\*([^*\s][^*]*?)\*/g, '<em>$1</em>');
+}
 const strip = t => t.replace(/[ً-ٰٟـ]/g, '');
 export const normAr = t => strip(t).replace(/[أإآٱ]/g, 'ا').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -80,7 +89,13 @@ function surahsOf(W, rootKey, lems) {
 }
 
 // {n:root}, {n:root/lemma+lemma}, {s:root} in any written text.
-function fill(W, text, where) {
+function fill(W, text, where, plain) {
+  const t = fillCounts(W, text, where);
+  if (!EN()) return t;
+  // plain: shown with textContent in the app, so no HTML (quotes and italics become plain text)
+  return plain ? t.replace(/\{\{[0-9:\-]+\|([^{}]+)\}\}/g, '\u201C$1\u201D').replace(/\*([^*\s][^*]*?)\*/g, '$1') : enText(t, where);
+}
+function fillCounts(W, text, where) {
   return text.replace(/\{(n|s):([^}/]+)(?:\/([^}]+))?\}/g, (_, k, r, l) => {
     try { const lems = l ? l.split('+') : null; return AR(k === 'n' ? countOf(W, r, lems) : surahsOf(W, r, lems)); }
     catch (e) { throw new Error(`${where}: ${e.message}`); }
@@ -159,7 +174,7 @@ export function buildWords(root, out) {
       t: g.t, d: g.d ? fill(W, g.d, where) : '',
       nodes: g.nodes.map(n => {
         if (!n.w || !n.root || !n.d) throw new Error(`${where}: each word needs w, root and d`);
-        const node = { w: n.w, root: n.root, lem: canon(W, n.root, n.lem), d: fill(W, n.d, where), n: countOf(W, n.root, n.lem) };
+        const node = { w: n.w, root: n.root, lem: canon(W, n.root, n.lem), d: fill(W, n.d, where, true), n: countOf(W, n.root, n.lem) };
         if (n.ref) node.ex = example(W, n.ref, n.root, n.lem, where);
         return node;
       }),

@@ -1,0 +1,17 @@
+- [other] whole file : the app's checker forbids *italics* and square brackets inside tokens, so transliterated words are plain (or **bold** where the Arabic bolds them) and Saheeh's [bracketed] words inside fragment tokens are either dropped or kept without the brackets.
+- [arabic] ch. 4, 8:7 "dhat al-shawkah" : the Arabic quotes "ذات الشوكة" (the armed group), but Saheeh only has "the unarmed one" (ghayr dhat al-shawkah); I used [[8:7|the unarmed one]] and explained the contrast in prose. Please check.
+- [arabic] ch. 5, 8:67 "turiduna" : the Arabic point is that "you desire" is plural; Saheeh renders "Some Muslims desire", so I explained it in prose. Linked to the sensitive item on the captives.
+- [arabic] ch. 5, 3:123 "adhillah" (lowly) rendered by Saheeh as "few in number"; 8:19 "fath" rendered "victory... defeat": explained in prose.
+- [arabic] ch. 6, 3:153 "tus'iduna" (Saheeh: "fled and climbed the mountain") and 3:146 "ribbiyyun" (Saheeh: "religious scholars", the Arabic explains "large groups of followers"): explained in prose.
+- [arabic] ch. 8, 59:2 "mani'atuhum" : the word-order point (the word put before "their fortresses") does not show in Saheeh; explained in prose.
+- [attribute] ch. 8, 59:2 "the decree of Allah came upon them" : Arabic fa-atahumu Allah; I kept Saheeh's bracketed "the decree of" (without brackets) in the token. Reviewer may prefer dropping it: "but Allah came upon them".
+- [arabic] ch. 9, 24:12 "bi-anfusihim" : Saheeh "of one another"; explained "literally: of themselves". 24:26 "al-tayyibat": Saheeh "good words"; I added one sentence saying so.
+- [hadith] ch. 2 "Allah laughed tonight, or marvelled" (al-Bukhari): translated literally, no explanation, as the Arabic does.
+- [attribute] ch. 17, 33:56 "Allah confers blessing", and 9:128 ra'uf/rahim said to be names Allah describes Himself with: rendered literally from the Arabic/al-Sa'di.
+- [aqidah] ch. 13, "Perhaps Allah has looked upon the people of Badr and said: do whatever you wish": hadith translated literally.
+- [term] fitnah (24:63) glossed once as "a trial or affliction"; wasat (2:143) glossed "middle, balanced"; mubahalah, fay', ghanimah, hady, ihram, talbiyah glossed once.
+- [arabic] ch. 14, 9:117 "taba" : Saheeh "forgiven"; the Arabic links it to tawbah (repentance); explained in prose.
+- [ruling] ch. 7/8 rulings on fay' and ghanimah, ch. 17 "condition for faith to be valid" (Ibn Kathir on 47:2): translated as in the Arabic.
+- [source] hadith numbers: after review the Arabic converted all al-Bukhari and Muslim numbers (sources and the ifk sensitive note, now al-Bukhari 4141) to the standard numbering and dropped "according to the library's copy"; English mirrors it.
+- [other] ch. 14 Ka'b ibn Malik "the smile of an angry man" and ch. 11 Zayd/Zaynab passage: kept strictly to the Arabic; see the json "sensitive" list (translated in full).
+- [other] whole file, verse tokens added after the fact (6) : ayahs that the prose had quoted as plain text (quotes, or untokened Arabic callbacks) are now {{S:A|Saheeh}} tokens: 9:108, 3:167, 2:156, 33:40, 63:7, 33:56. Left as plain quotes: hadith/scholar wording that echoes ayahs (the mosque "founded on righteousness" in the hadith, 'A'ishah's "I want Allah, His Messenger and the home of the Hereafter", "entered the religion of Allah in multitudes", "Do as you wish").

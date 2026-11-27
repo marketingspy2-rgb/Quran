@@ -1,0 +1,10 @@
+- [attribute] hadith "The Lord marvels at His servant when he says: My Lord, forgive me" (*ya'jabu al-rabb*) : rendered literally "marvels", not interpreted away.
+- [hadith] 'Ali's supplication for riding and the Prophet laughing (Ahmad, Abu Dawud, al-Tirmidhi, al-Nasa'i via Ibn Kathir) : meaning translated; the Arabic's editorial note kept.
+- [aqidah] 43:18 "one brought up in ornaments... during conflict unevident" : the Arabic's reading (most scholars: the girl; argument within the idol-worshippers' own logic) translated faithfully with its "delicate place" note; sensitive for gender.
+- [aqidah] al-Sa'di on using destiny (*qadar*) as an excuse, "false by reason and by revelation" : translated as is.
+- [aqidah] "the angels as daughters of Allah", "Allah is exalted far above that" (تعالى الله عن هذا) : kept.
+- [arabic] 43:10 *mahd* : Saheeh "a bed"; explained that *mahd* is a baby's cradle, matching the heading.
+- [arabic] 43:13 *muqrinin* : Saheeh "subdued"; Ibn 'Abbas's "able to manage it" kept.
+- [arabic] 43:22-23 *muhtadun* / *muqtadun* : Saheeh "[rightly] guided" / "following"; transliterations added so the one-letter difference shows.
+- [arabic] 43:3 *ta'qilun* : Saheeh "understand"; added "use your reason" (consistent with episode 3).
+- [other] al-Sa'di's "stumble about like a blind camel at night" (*khabt 'ashwa'*) : idiom kept as an image because it is a quote.

@@ -1,0 +1,10 @@
+- [ruling] 47:4 fighting and prisoners : the Arabic's framing (rulings of battle only, decision for the imam/those in authority, "every state has its own ruling") translated faithfully; the Arabic's editorial note kept. Sensitive passage for a general reader.
+- [arabic] 47:2 *balahum* : Saheeh "their condition"; the Arabic's point that the word is still used today ("my *bal* is busy / at ease") kept with transliteration and a gloss "state of mind, inner condition". The episode title «بالك» rendered "Your state of mind".
+- [arabic] 47:1 *adalla a'malahum* : Saheeh "He will waste their deeds"; added that *adalla* means "let them get lost" so "like something you search for and never find" makes sense.
+- [hadith] Sneeze reply *yahdikum Allah wa yuslihu balakum* : transliterated and translated "May Allah guide you and set your condition right".
+- [hadith] "By Allah, you are the best land of Allah" (al-Tirmidhi 3925, *hasan sahih gharib* in the sources line) : the body says "authentic hadith", as in the Arabic.
+- [hadith] "In Paradise there is a sea of milk..." (*hasan sahih* glossed), "I was sent, and the Hour, like these two", "more than seventy times a day", 'Abd Allah ibn Sarjis : meanings translated.
+- [aqidah] 47:19 al-Sa'di on knowing *la ilaha illa Allah* (the heart's acknowledgement, the ways of knowing tawhid) and 47:16 "the seal came because they followed their desires" : translated as in the Arabic.
+- [attribute] "the Face of Allah" in al-Sa'di's definitions of falsehood and of supporting Allah : rendered literally.
+- [other] 47:15 wine of Paradise : al-Sa'di's contrast with the wine of this world translated as is.
+- [other] "the last part, the one we called 'Do you see?'" : refers to the app's previous part title «تشوف؟»; rendered as a title in quotes.

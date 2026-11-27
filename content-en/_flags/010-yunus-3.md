@@ -1,0 +1,9 @@
+- [attribute] 10:61 "except that We are witness over you": the Arabic says "Allah sees you. He is with you"; translated as is.
+- [attribute] al-Sa'di "whose aim in their deeds is the Face of Allah": kept literally ("the Face of Allah").
+- [aqidah] 10:62-63 *awliya' Allah*: Saheeh "the allies of Allah"; prose notes the common rendering "the friends of Allah". al-Sa'di "everyone who is a believer and God-fearing is an ally of Allah" translated faithfully.
+- [aqidah] Good tidings in this world (good praise, affection, the good dream) and "when their souls are taken": al-Sa'di translated as is.
+- [aqidah] 10:68 al-Sa'di's three proofs against "Allah has taken a son": translated faithfully.
+- [term] *taqwa* glossed as "being mindful of Allah".
+- [arabic] 11:88 "I only intend reform" vs 10:81 "Allah does not amend the work of corrupters": the Arabic link (*islah* / *la yuslihu*, same root) does not survive in Saheeh; explained in a short bracket.
+- [other] al-Sa'di's "a deception on their part" explained as in the Arabic ("turning the issue from religion into politics").
+- [other] Unmarked ayahs made tokens: 10:57 (locator missed it because of the attached wa-), 10:58, 11:55, 13:17, 11:88, plus repeated quotes of 10:61-82. 10:63 given its own ref (marker offered 27:53, 41:18).

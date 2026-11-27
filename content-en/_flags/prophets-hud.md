@@ -1,0 +1,10 @@
+- [arabic] "A people whose like was never created", 7:69 : *bastah* is "stature extensively" in Saheeh; token kept and the Arabic sense (increase, breadth) explained.
+- [arabic] same chapter, 26:129 : *masani'* is "palaces and fortresses" in Saheeh while al-Sa'di explains it as water reservoirs (Ibn 'Ashur also gives palaces); noted in prose.
+- [arabic] "Their brother", 7:65 : the point "where is the verb?" is explained by pointing to Saheeh's bracketed "[We sent]".
+- [arabic] "A cloud on the horizon", 51:42 : *ramim* (rotten, crumbled bone) is "disintegrated ruins" in Saheeh; explained with the pattern from the brief. Also *husuman* ("in succession") and *'atiyah* ("violent") glossed beside Saheeh's words.
+- [arabic] "Nothing left but the houses", 7:72 : "We cut off the *dabir* (the last of them)" is "We eliminated" in Saheeh; the literal sense added in prose.
+- [hadith] "A cloud on the horizon" : 'A'ishah's hadith on the clouds and wind (al-Bukhari), "lifted from him" (Muslim) and the wind supplication (Muslim) translated faithfully.
+- [hadith] same chapter : "I was given victory by the saba, and 'Aad were destroyed by the dabur" (agreed upon); wind directions deliberately not added, as the Arabic's sensitive[] list says.
+- [source] "A people whose like was never created" : the golden city of Iram rejected with Ibn Kathir's "myths of the Israelites" and Ibn 'Ashur's "lies mixed with ignorance", translated literally.
+- [other] "Nothing left but the houses" : the unnamed generation of 23:31-41 ('Aad or Thamud) kept undecided as in the Arabic; reviewer decision pending (same as sensitive[]).
+- [aqidah] "One man facing a nation", 11:56 : "my Lord is on a path that is straight" kept as Saheeh; the Arabic's gloss "my Lord is just" translated as is.

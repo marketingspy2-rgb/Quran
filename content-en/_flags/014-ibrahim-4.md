@@ -1,0 +1,7 @@
+- [aqidah] 14:42: al-Sa'di "Allah gives the wrongdoer more time and respite so that he increases in sin, until, when He seizes him, He does not let him go": translated literally.
+- [aqidah] 14:48 the earth replaced: al-Sa'di's "levelled and stretched out as leather (*adim*) is stretched", with the Arabic's own editorial note on the other view (change of the thing itself, with hadiths) kept.
+- [attribute] 14:46-47: "Allah turned their plotting back on themselves"; Allah's names "the One, the Prevailing" (*al-Wahid al-Qahhar*, Saheeh's rendering) and "His prevailing power" for *qahr*; "Owner of Retribution" in the token only.
+- [aqidah] 14:51: al-Sa'di "this is not injustice from Allah [to them]": bracket kept as in the Arabic.
+- [arabic] 14:52 *balagh* "notification": the Arabic's sense "something that reaches you" explained in prose. 14:1 *kitabun* indefinite of magnifying: explained as "a Book, not 'the Book'". The shared *al-nas* in 14:1 and 14:52: Saheeh has "mankind" in 14:1, noted in a short bracket.
+- [other] The Arabic's bolded list of the four aims of 14:52 (verse pieces in bold) rendered as tokens without bold.
+- [other] Unmarked ayahs made tokens: 14:41, 15:76, 14:1 (three times), 16:81, 14:37, 13:43, 13:13, and the repeated pieces of 14:42-52.

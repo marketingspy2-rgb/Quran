@@ -1,0 +1,9 @@
+- [arabic] "A breast opened wide": *sharh al-sadr*; Saheeh "expanded", the story's "made it wide" kept in prose.
+- [arabic] "The skin that shivers" (*mutashabih*, *mathani*): Saheeh "consistent" and "reiteration"; the Arabic's contrast with the *mutashabihat* of Ali 'Imran explained in prose with the transliteration.
+- [arabic] the parable (39:29) and "Is not Allah sufficient for His Servant" (39:36): the story links both through the word *'abd*; Saheeh has "slave" in 39:29 and "Servant" in 39:36, so I added one sentence saying the Arabic word is the same. Title rendered "A Slave with One Master".
+- [aqidah] "the *mushrik* ... the one who worships Allah alone" (al-Sa'di's application of the parable) and the editorial application to modern "masters" (pleasing people, money, fame): translated as is, editorial note kept.
+- [term] *ikhlas* ("sincerity, devoting your worship to Allah alone"): short gloss added.
+- [hadith] Abu Dharr and the two sheep: "Do you know what they are butting each other over, Abu Dharr?" / "But Allah knows, and He will judge between them"; the Arabic's note that its grading needs confirming is kept.
+- [other] Abu Bakr reciting 39:30 and 3:144 at the Prophet's death: 3:144 quoted without tashkeel, made a token (first two sentences of the ayah).
+- [aqidah] "your worst moments are wiped away, and your best moments are the ones that count" (39:35): translated as is with the Arabic's editorial note.
+- [other] uncited quotes without tashkeel made into tokens: 39:18, 39:9, 39:3, 3:144 and several phrases of 39:22-41. 'Ali's saying (about 39:53) matched to the wording used in 040-ghafir-3.

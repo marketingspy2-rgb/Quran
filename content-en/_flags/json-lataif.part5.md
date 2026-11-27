@@ -1,0 +1,13 @@
+- [arabic] items.217.src: in 7:189 the Arabic *ja'ala* ("made") is rendered "created" by Saheeh; the difference is explained in prose.
+- [aqidah] items.216.body: intercession and handing the matter over to Allah are translated as the source states them.
+- [arabic] items.218.body: *tamtarun* (doubting, disputing) explained against Saheeh's rendering.
+- [arabic] items.228.body: *qut'a dabir* (literally "the last of them was cut off") explained against Saheeh's "eliminated".
+- [other] items.229.body: a tafsir quote of 6:53 is given as a Saheeh token, since it is the ayah's wording.
+- [arabic] items.232.body: *istahwathu* explained as being lured away by devils, beyond Saheeh's "enticed [to wander]".
+- [aqidah] items.233.body: Abraham's "This is my lord" is rendered with the source's explanation that he was arguing with his people, not doubting.
+- [arabic] items.238.body: *yukhriju* (verb) against *mukhrij* (noun); Saheeh has "brings" for both, so the switch is explained in prose.
+- [ruling] items.240.body: the ban on insulting idols lest Allah be insulted is translated as stated.
+- [arabic] items.247.body: *zawj* ("pair") explained where Saheeh's wording hides it.
+- [aqidah] items.251.body: Allah being Forgiving "by His very Self" is translated literally.
+- [aqidah] items.254.body: the scale on the Day of Resurrection is affirmed as real, with the Mu'tazilah view as the source reports it. [arabic] Saheeh's "whoever's scales" noted as singular person with plural scales.
+- [term] items.259.body: taqwa kept in italics with a gloss.

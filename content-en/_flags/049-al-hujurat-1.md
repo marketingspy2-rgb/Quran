@@ -1,0 +1,12 @@
+- [ruling] 49:9 fighting the faction that oppresses : translated faithfully; the Arabic's own note that this ruling belongs to those in authority and the scholars is kept in brackets.
+- [ruling] Ibn Kathir "it is disliked to raise the voice at his grave" and the Arabic's extension of these manners to the hadith after his death : translated; the extension carries the Arabic's own editorial note.
+- [aqidah] al-Sa'di "faith and the brotherhood of faith do not disappear when there is fighting" / "a major sin, but it doesn't take you out of Islam" : translated as is.
+- [hadith] Companion stories (Abu Bakr and 'Umar raising voices, Thabit ibn Qays, al-Aqra' ibn Habis, 'Abdullah ibn Ubayy and the donkey) : translated as reported by Ibn Kathir with the Arabic's source notes; "the two best ones nearly came to ruin" rendered literally.
+- [hadith] al-Walid ibn 'Uqbah story : concerns a Companion; the Arabic itself says the chain has been questioned and flags how it is presented; kept "He was afraid, and went back".
+- [hadith] al-Aqra' report : the Arabic's grading note (Ahmad; al-Tirmidhi 3267 from al-Bara'; al-Albani sahih) kept.
+- [arabic] 49:10 *akhawaykum* dual : Saheeh "your brothers"; added that the Arabic is dual ("your two brothers") with the Saheeh-renders pattern, since the point rests on it.
+- [arabic] 49:1 *bayna yaday* : Saheeh "do not put [yourselves] before"; added that the Arabic literally says "in front of (the hands of)", to fit the walking image.
+- [arabic] 49:7 *fusuq* / *'isyan* : Saheeh "defiance" / "disobedience"; al-Sa'di's major/minor sins distinction attached to them.
+- [term] *fasiq* (49:6) kept in transliteration in the heading and al-Sa'di's rule, glossed with Saheeh's "a disobedient one".
+- [term] Saheeh's "chambers" (49:4) vs the surah name "The Private Rooms" from surahs.json : noted in prose once.
+- [other] "WhatsApp groups" is in the Arabic, kept.

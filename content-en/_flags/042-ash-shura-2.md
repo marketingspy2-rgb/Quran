@@ -1,0 +1,9 @@
+- [attribute] 42:51 the three ways Allah speaks ("from behind a partition... as happened to Moses, the one to whom the Most Merciful spoke") : al-Sa'di translated literally; the Arabic's own note on the attribute of speech kept.
+- [ruling] 42:40 justice / grace / wrongdoing, and the Arabic's own aside "retaliation and penalties belong to the courts, not to your own hand" : translated faithfully, aside kept in brackets as in the Arabic.
+- [ruling] al-Sa'di: pardon is not commanded when "the lawful interest requires punishing him" : translated as is.
+- [aqidah] 42:30 calamities "for what your hands have earned" : translated; the Arabic's note on the calamities of prophets and the righteous kept.
+- [aqidah] al-Sa'di: some are set right by wealth, some by poverty : translated.
+- [arabic] 42:52 *ruh* : Saheeh "an inspiration"; added that it literally means "spirit", since al-Sa'di's explanation rests on it.
+- [arabic] 42:49-50 *yahabu* / *yuzawwijuhum* : Saheeh "gives" / "makes them [both]"; explained "give as a gift" and "pairs them" so the point about daughters as a "gift" survives.
+- [term] *shura* (consultation), *tawakkul* (reliance on Allah), zakah : glossed once.
+- [other] the Arabic's application of consultation to home and work kept with its editorial note.

@@ -1,0 +1,14 @@
+- [hadith] items.859.body: the report about Abu Jahl (cause of revelation) rendered as given in the Arabic, with no grading added.
+- [attribute] items.864.body: Allah Himself giving the good news "without an intermediary"; kept to the Arabic wording.
+- [attribute] items.876.body: the attribute of pleasure (rida) affirmed as in the Arabic, with no interpretation added.
+- [attribute] items.892.body: weariness denied of Allah (50:38) and the reply to the claim that He "rested on the seventh day"; rendered faithfully.
+- [aqidah] items.888, 893, 908: unseen matters (angels recording, the Hereafter's scenes) kept to the Arabic wording, with no added detail.
+- [aqidah] items.898.body: Lot's wife excluded from "Muslims/believers"; rendered as in the Arabic. Saheeh 51:35 "in the cities of" is kept exact; the point about the house (bayt) is explained in prose.
+- [other] items.877: the hypocrites' remark and the angles on "if Allah wills" in 48:27, kept as listed views.
+- [other] items.880.body: cause of revelation about Abu Bakr and 'Umar raising voices; the note on courtesy at the Prophet's grave translated as given.
+- [other] items.868.body: "the Torah, the last complete book of law before the Qur'an", translated as in the Arabic.
+- [other] items.862.src: an irregular (shadhdh) reading mentioned by the mufassir, translated as given and labelled as a reading.
+- [other] items.894, 901, 905: the referents of the oaths are differed over; the views are kept as in the Arabic, without picking one.
+- [arabic] items.861, 872, 874, 876, 881, 882, 883, 886, 889, 897, 900, 903, 909 (19:4 cited): points about particles, word forms and order that Saheeh does not show; tokens kept exact and the Arabic explained in prose with transliteration.
+- [term] items.885: taqwa rendered as "mindfulness of Allah (taqwa)" at first mention.
+- [source] items.865.src.0.q: al-Razi quotes 46:15 in the reading «بوالديه حسنا» (Nafi'/Abu 'Amr etc.; Hafs reads «إحسانا»), wording identical to 29:8. Context (then singling out the mother, «حملته أمه كرها») shows 46:15 is meant, so the token is now 46:15 (reviewer json-j26).

@@ -1,0 +1,10 @@
+- [aqidah] first section: Saheeh 40:51 "support" (ننصر); the Arabic's question about messengers who were killed and al-Sa'di's "through proof, evidence, and victory" translated as is, editorial note kept.
+- [other] "The prescription": 40:55 "ask forgiveness for your sin" addressed to the Prophet; Saheeh token only, no comment added. Added a short gloss of morning and evening *adhkar*.
+- [hadith] "Any one of you will be answered as long as he is not hasty..." (agreed upon) and "Supplication is worship" (al-Nu'man ibn Bashir; Ahmad, the Sunan; al-Tirmidhi: hasan sahih); gradings kept as in the Arabic and glossed.
+- [hadith] "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat" (ما لم يغرغر): the Arabic's "its grading needs confirming" kept.
+- [other] Sufyan al-Thawri's supplication and the line of poetry "Allah grows angry if you stop asking Him ... while the son of Adam, when he is asked, grows angry": translated faithfully.
+- [aqidah] "The door closes": al-Sa'di on faith of necessity vs faith in the unseen, and the link to Pharaoh's faith at drowning (10:90-91): translated as is.
+- [term] *tawhid*: glossed once as "the belief that Allah alone is God".
+- [arabic] 40:75 *tafrahun* (Saheeh "exult"): the Arabic's point is about joy (فرح), so I added "literally 'rejoice'" before al-Sa'di's distinction and the 10:58 token.
+- [other] last section: the prep's ⟨WORD 8:6⟩ for «يُساقون» was wrong; it refers to Az-Zumar 39:71/73; rendered as "driven" (*yusaqun*) in prose, no token. 'Ali's saying about 39:53 kept with (may Allah be pleased with him) as the Arabic has رضي الله عنه.
+- [other] uncited quotes without tashkeel made into tokens: 40:50, 40:49, 10:58, 40:12, 10:90, 10:91, 39:53, 40:3.

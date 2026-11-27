@@ -1,0 +1,9 @@
+- [attribute] 21:91 Saheeh "We blew into her [garment] through Our angel [Gabriel]" for «فنفخنا فيها من روحنا» (literally "of Our spirit"): token kept exactly; no comment added since the Arabic makes no point on it. Reviewer may want to check.
+- [arabic] 21:87 *naqdira*: al-Sa'di "constrict him", not "have power over"; Saheeh "decree [anything] upon him": one bracketed sentence added.
+- [arabic] 21:76 *al-karb al-'azim* "great distress" vs Saheeh "the great flood": the closing summary says "Noah was in distress", so the "Saheeh renders it as" sentence was added there.
+- [aqidah] Jonah left "before Allah commanded him", angry with his people: translated as al-Sa'di says.
+- [aqidah] Complaining to Allah does not contradict patience (38:44 quoted): translated as is.
+- [ruling] Al-Sa'di: a judge who errs after ijtihad is not blamed (David and Solomon): translated as is; ijtihad glossed.
+- [hadith] "The supplication of Dhul-Nun..." (al-Tirmidhi, al-Albani sahih): translated with the ellipsis as in the Arabic.
+- [other] Dhul-Kifl prophet or righteous man; Job's illness details; three darknesses; David's armor by ordinary means: Arabic's editorial notes kept.
+- [other] Unmarked ayahs made tokens: 38:44, 2:156, 23:61, 23:2, 23:5, 21:92.

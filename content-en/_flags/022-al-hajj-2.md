@@ -1,0 +1,8 @@
+- [ruling] 22:25: in the Sanctuary the mere intention of wrongdoing is punished (al-Sa'di): translated as is, with the Arabic's editorial note.
+- [ruling] Slaughter of camels standing with the left foreleg tied (al-Sa'di on 22:36); *budn* = camels, "and cattle on one of two views": translated as is.
+- [attribute] 22:26 "My House": al-Sa'di "the Most Merciful attributed it to Himself because of its honor": translated literally.
+- [hadith] Abraham's "how shall I reach the people... Call out, and the reaching is up to Us" and "your Lord has taken a House": a report Ibn Kathir gives in weakening wording; kept "it is said" and the editorial note.
+- [arabic] 22:29 *al-'atiq* "ancient" also "freed" (al-Sa'di's second meaning): one clause added that *'atiq* can mean "freed".
+- [term] *taqwa* in "built it on taqwa" rendered "fear of Allah (*taqwa*)"; 22:32 Saheeh "piety of hearts".
+- [other] "Snapchat" for «السناب»: kept as the Arabic's own example.
+- [other] Unmarked ayah made a token: 23:60 ("وقلوبهم وجلة").

@@ -1,0 +1,1 @@
+[["const CACHE = 'qisas-__VERSION__';", "const CACHE = 'qisas-en-__VERSION__';"], ["keys.filter(k => k.startsWith('qisas-') && !k.startsWith('qisas-en-') && k !== CACHE)", "keys.filter(k => k.startsWith('qisas-en-') && k !== CACHE)"]]

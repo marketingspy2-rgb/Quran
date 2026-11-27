@@ -1,0 +1,13 @@
+- [arabic] 5.tadabbur: فصبر جميل, the point "what makes patience beautiful?" depends on *jamil*; prose gives "*fa-sabrun jamil*, literally 'so, a beautiful patience'" then the Saheeh token "so patience is most fitting". 9.tadabbur links it to 70:5 "gracious patience" by naming the shared word *jamil*.
+- [arabic] 4.tadabbur: اصبروا وصابروا ورابطوا "sound alike": transliterated *isbiru, wa sabiru, wa rabitu*; the three explained by their nouns sabr / musabarah / murabatah next to the Saheeh token "persevere and endure and remain stationed".
+- [arabic] 25.tadabbur: ربيون, Saheeh "religious scholars", while the Arabic explains it as large groups of followers raised by the prophets; token kept, the gloss given in prose with a note on Saheeh's rendering.
+- [arabic] 12.tadabbur: لكبيرة explained as *kabirah*, literally "big", meaning hard (Saheeh "difficult").
+- [arabic] 24.tadabbur: ريحكم (Saheeh "your strength") noted as literally "your wind".
+- [arabic] 29.tadabbur: الحوت in prose as "the whale" while the Saheeh token says "the companion of the fish".
+- [aqidah] 2.tadabbur: الصلوات من ربهم glossed as "Allah's praise of them" (per the Arabic), after the Saheeh token "blessings from their Lord".
+- [aqidah] 20.tadabbur: أولو العزم listed as Noah, Abraham, Moses, Jesus and the Prophet ﷺ "according to the well-known view" (al-Muyassar), translated as is.
+- [ruling] 7.tadabbur: retaliation limited to the equivalent, forgiving preferred (16:126), translated as is.
+- [other] 17.tadabbur: Job's oath concerning his wife (38:44) only summarized as in the Arabic, no details added.
+- [other] 28.tadabbur: al-Khidr named as in the Arabic, no added description (Saheeh's bracket spelling in 18:72/75 not used).
+- [term] 4.tadabbur, 6.tadabbur: التقوى rendered "taqwa (mindfulness of Allah)"; 12.tadabbur الخشوع rendered "humility (*khushu'*)".
+- [aqidah] 14.tadabbur: al-Muyassar's «الله يعلم علمًا ظاهرًا للخلق» (29:3) rendered "Allah knows, with a knowledge made manifest to creation"; an earlier "comes to know" was removed on review since it could suggest knowledge that is new to Allah.

@@ -1,0 +1,11 @@
+- [aqidah] "those who have evoked [Your] anger" / "those who are astray" paragraphs : al-Muyassar's identification of them with the Jews and the Christians "and whoever is like them," and Ibn Kathir's wording, translated faithfully as quotes; the Arabic itself marks this as an editorial note needing review.
+- [attribute] Ibn 'Uthaymeen: the Lord "hears him, even if he is speaking quietly" : rendered literally.
+- [attribute] the names *al-Rahman* / *al-Rahim* : al-Muyassar's distinction (general mercy to all creation / mercy "to the believers") translated as is; added one clause linking them to Saheeh's "the Entirely Merciful, the Especially Merciful".
+- [ruling] "There is no prayer for the one who does not recite the Opening of the Book" paragraph : "the majority of scholars say it is recited in every rak'ah, and on the recitation of the one praying behind the imam the jurists go into detail" translated as is, nothing added.
+- [ruling] "Amin ... is not an ayah of Surah Al-Fatihah, by agreement of the scholars" : translated as is.
+- [hadith] hadith qudsi "I have divided the prayer between Myself and My servant into two halves" : responses rendered "My servant has praised / extolled / glorified Me"; the ayahs inside the hadith are given as Saheeh tokens (1:2-1:6).
+- [hadith] hadith of Abu Sa'id ibn al-Mu'alla : the ayah 1:2 inside it is a Saheeh token; "al-Sab' al-Mathani" rendered "the Seven Oft-Repeated".
+- [term] *al-Ruqyah* rendered "the Healing Recitation"; *takbir* glossed; *rabb* / *al-murabbi* "the One who nurtures".
+- [arabic] *iyyaka na'budu* vs *na'buduka* (fronting for restriction), *nasta'in* vs *ista'anna*, plural *na'budu*, *al-iltifat* : transliterated and explained in plain English; added one bracket that Saheeh's "It is You we worship" keeps the emphasis.
+- [other] the prophets' prayers "ربنا آتنا", "رب اغفر لي", "رب اشرح لي صدري" : given as tokens 2:201, 7:151 (Moses) and 20:25 (Moses); "Our Lord, give us" (2:201) is said by believers in general, not a prophet; the Arabic's example is kept as given.
+- [other] 4:69 "of the prophets, the steadfast affirmers of truth, the martyrs and the righteous" : quoted by al-Sa'di/al-Muyassar without marks; made a Saheeh token.

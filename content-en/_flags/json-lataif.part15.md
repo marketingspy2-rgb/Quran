@@ -1,0 +1,35 @@
+- [arabic] items.755.title/body: *li-* (35:13) vs *ila* (31:29); Saheeh renders both the same way, so the difference is explained in prose.
+- [arabic] items.756.body: plural "darknesses" vs singular "light", and the repeated *la* ("nor"); Saheeh shows "nor" only once in each pair, noted.
+- [arabic] items.758.body: word order in 35:28 (Allah as object placed first, *al-'ulama'* last), explained in prose with the Saheeh token kept exact.
+- [arabic] items.761.body: *bi-ma kasabu* / *'ala zahriha* (35:45) vs *bi-zulmihim* / *'alayha* (16:61); Saheeh "upon the earth" in both, noted.
+- [aqidah] items.763.body: consoling the Prophet ﷺ (al-Razi); al-Razi's "killing" of messengers is left out and only "harm" kept, as in the Arabic (source flag).
+- [arabic] items.764.body, 765.body: the object left out in 36:14 (Saheeh adds "them"); the extra *la-* in 36:16, which Saheeh does not show; both explained.
+- [arabic] items.768.body: *ya hasratan* (a call addressed to regret); Saheeh "How regretful", explained.
+- [other] items.767.body: *iltifat* from "I" to "you" in 36:22, glossed.
+- [arabic] items.776.body: *fa* joining 37:1-3; Saheeh uses "And", explained.
+- [arabic] items.778.body: *wa* = "while" (circumstantial) in 37:12, explained.
+- [aqidah] items.779.body: unseen scene; follows Ibn 'Ashur and adds nothing to the text (source flag).
+- [arabic] items.780.body: *'an* vs *min* in 37:28; Saheeh's "from the right" hides it, explained.
+- [arabic] items.781.body: fronting of *fiha* and of *hum* in 37:47; Saheeh uses normal English word order, so the specification is explained in prose.
+- [aqidah] items.782.body: unseen dialogue between a man of Paradise and one in the Fire; kept to the ayahs, and Abu al-Su'ud's "it was said" report about windows is left out (source flag).
+- [arabic] items.783.body: restriction from fronting *li-mithli hadha* (37:61); Saheeh keeps the order, but in English it doesn't give "only", explained.
+- [arabic] items.785.body: *shi'ah* = followers; Saheeh "his kind", noted.
+- [arabic] items.787.body: *min al-sabirin* (37:102) vs *sabiran* (18:69); Saheeh "steadfast"/"patient" hides the shared root. Moses' wording is explained as Ibn 'Ashur does (an effort to be patient in answer to al-Khidr's condition), with no suggestion of lowering him; a scholar may want to check this (source flag).
+- [other] items.786.body, 787.body, 788.body: the son is not named, as in the Arabic (source flag: the commentators differ).
+- [arabic] items.788.body: Saheeh's "[must]" in 37:102 supplies the command that the Arabic leaves unsaid; explained.
+- [aqidah] items.789.body: the stories of the knife are left out, and the caller is kept as "We called to him" (source flag); both views on the reason given (Ibn 'Ashur, Abu al-Su'ud). The answer of *lamma* is left out, which Saheeh's English hides; noted.
+- [arabic] items.790.body: *inna* is missing in 37:110, but Saheeh still renders "Indeed"; explained in prose.
+- [arabic] items.791.body: *al-musabbihin*, *tasbih* glossed; Saheeh "those who exalt Allah".
+- [arabic] items.792.body/src: *aw* = *bal* (Kufans, al-Farra', Abu 'Ali al-Farisi, Ibn Jinni, Ibn Burhan); rendered with transliteration.
+- [arabic] items.793.body: the object of *absir* is left out the second time (37:179); Saheeh's "[what will befall] them" shows it only the first time, noted.
+- [other] items.794.body: seven or eight views on the answer of the oath; only Ibn 'Ashur's two best are given, attributed to him (source flag).
+- [arabic] items.795.body: intensive pattern *fu'al* (*'ujab*); Saheeh "curious" loses it, explained.
+- [arabic] items.796.body: *lamma* vs *lam*; Saheeh's "not yet" carries it, noted.
+- [aqidah] items.798.body: Satan's "touch" on a prophet is read as whispering (Ibn 'Ashur), and the reports about the cause of the trial are left out (source flag).
+- [arabic] items.800.body: *inna* takes the place of *fa* to give the reason; Saheeh "Indeed", explained.
+- [arabic] items.801.body: *hadha* used to move between topics; Saheeh adds "[is so]" in 38:55, noted.
+- [attribute] items.802.body: order of al-Qahhar, al-'Aziz, al-Ghaffar (Ibn 'Ashur); rendered faithfully.
+- [arabic] items.803.body: Saheeh's "[is My oath]" in 38:84 follows the reading that takes it as an oath, while Ibn 'Ashur says the reply has no oath; the difference is noted in prose. *Ajma'in* is rendered "all" / "all together" by Saheeh, noted.
+- [arabic] items.804.body: *sajidan wa qa'iman* order; the missing predicate is supplied by Saheeh's "[like one who does not]", noted.
+- [arabic] items.805.body: *Allaha a'budu* (object fronted); Saheeh's "[alone]" shows it, noted.
+- [arabic] items.806.body: *talin* ("soften") rendered "relax" by Saheeh, noted.

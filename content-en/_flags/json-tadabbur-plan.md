@@ -1,0 +1,3 @@
+- [other] journeys.*.name: journey names chosen for reuse across all tadabbur files: Peace of Heart, Calling on Allah, Patience, Trusting Allah, Provision, Gratitude, Knowing Allah, Prayer and Remembrance, Turning Back (التوبة), Good Character, Home and Family, This Life and the Next, Staying Firm (الثبات).
+- [term] journeys.8.name: التوبة rendered "Turning Back" (repentance as returning to Allah) to keep the warm tone and match the tag "The door is open"; "Repentance" is the plainer alternative.
+- [term] journeys.1.name: الدعاء rendered "Calling on Allah" rather than the untranslated "Du'a".

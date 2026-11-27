@@ -1,0 +1,9 @@
+- [source] "A question that came from far away" chapter : the occasion of revelation (Ibn Ishaq via Ibn Kathir, an unnamed "elder from the people of Egypt"), the fifteen-day delay, and the Prophet ﷺ promising an answer "tomorrow" : kept as the report's, with the Arabic's frankness about the chain; no description added.
+- [aqidah] 18:12 "that We might know" : Saheeh has "that We might show"; I added one sentence that the Arabic *li-na'lama* literally means "that We might know", then al-Muyassar's "show people what We knew from eternity" as in the Arabic, so the knowledge is not read as newly arising. Please check.
+- [ruling] "The instruction that didn't hold" chapter, 18:21 masjid over them : al-Sa'di "this practice is forbidden", Ibn Kathir "that needs looking into", and the al-Bukhari curse hadith translated faithfully; the Arabic's own sensitive[] note asks for review of the ruling's wording.
+- [hadith] al-Bukhari 435 ("The curse of Allah be upon the Jews and the Christians...") and Muslim 809 / 2937 (ten ayahs, the opening ayahs against the Dajjal) : meanings translated faithfully.
+- [aqidah] 18:18 "the 'We' of majesty: We turned them" and al-Sa'di on Allah linking causes to their effects : rendered literally.
+- [arabic] 18:12 *ba'athnahum* ("We raised them up", the resurrection word) shows in Saheeh only as "We awakened them"; 18:14 *rabatna* ("We tied") is "We made firm" in Saheeh; both explained in prose with the tokens unchanged.
+- [arabic] 18:9 al-Raqim : Saheeh has "the inscription"; I added a short sentence linking this to the view that al-Raqim is a piece of writing. Please check.
+- [arabic] 18:19 *wal-yatalattaf* : the "middle letter of the Qur'an" point (reported as "it was said") depends on the Arabic letter *ta'*; kept as a view and transliterated.
+- [term] *karamah* (an honour from Allah, Ibn 'Ashur on the turning) : rendered "an honour (*karamah*)".

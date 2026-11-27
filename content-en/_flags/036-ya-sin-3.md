@@ -1,0 +1,10 @@
+- [attribute] 36:58 "Peace, a word from a Merciful Lord": al-Sa'di's "the speech of the Lord ... to the people of Paradise" and "a real word spoken by Allah" translated literally, not interpreted.
+- [attribute] 36:71 "from what Our hands have made" and 36:83 "in whose hand is the realm of all things": Saheeh's literal wording kept in tokens; the prose adds nothing.
+- [aqidah] 36:66-67: al-Sa'di's reading of "the path" as the *sirat* over Hell; the Arabic's editorial note on the two views (Hereafter or this world) kept.
+- [hadith] the man with the old bone and "Yes. Allah the Exalted will cause you to die, then raise you up, then gather you to the Fire" (from Mujahid, 'Ikrimah and others via Ibn Kathir; al-'As ibn Wa'il in a report from Ibn 'Abbas): translated faithfully, editorial note on the chains kept. "Successors" glossed.
+- [arabic] 36:55 *fi shughul*: the story's point "they are busy" explained in prose; Saheeh "[joyful] occupation" kept.
+- [arabic] 36:81 *al-khallaq* as an intensive form: explained in prose; Saheeh "Creator".
+- [arabic] last paragraph: the link *Fatir* (35:1) / *fatarani* (36:22) is lost in Saheeh ("Creator" / "who created me"), so one sentence explains the shared root.
+- [term] *awwab* glossed with Saheeh's "one repeatedly turning back [to Allah]" (38:30, 38:44).
+- [other] uncited quotes without tashkeel made into tokens: 20:108, 37:79/109/120/130/181, 38:24, 38:30, 38:44, 39:53, 35:1, 37:84, 37:102, and earlier Ya-Sin ayahs (36:3-4, 36:9, 36:11, 36:15, 36:22, 36:38, 36:48).
+- [other] ayah wording inside al-Sa'di's quotes made into tokens (review stories-r8): 40:57 ("For the creation of the heavens and the earth is greater...") and 41:21 ("the One who gave speech to all things").

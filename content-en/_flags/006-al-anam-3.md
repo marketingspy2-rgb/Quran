@@ -1,0 +1,11 @@
+- [attribute] 6:61 "the subjugator over His servants": Saheeh token only, no comment in the Arabic.
+- [attribute] paragraph on 6:65 hadith: "sought refuge in the Face of Allah" rendered literally (the Arabic: استعاذ بوجه الله).
+- [hadith] 6:65: "This is easier" (al-Bukhari) and the Prophet asking that his ummah's violence not be among themselves, not granted (Muslim): wording as the Arabic gives it, translated as meaning.
+- [ruling] 6:68-69: al-Sa'di "it is forbidden to sit and be present when there is wrongdoing (munkar) that one is unable to remove"; sitting to object and advise is no blame; applied by the Arabic to gatherings, group chats, clips. Translated as is.
+- [aqidah] 6:76-79 "This is my lord": rendered as debate, "by way of going along with the opponent" (al-Sa'di), consistent with prophets/ibrahim.md; the Arabic's editorial note on the two views kept.
+- [hadith] 6:82: Ibn Mas'ud's report (Ibn Kathir), "which of us does not wrong himself", "It is not what you think", and 31:13 made a token. The Arabic quotes the Companions' words slightly differently in the body (فأينا لا يظلم) and in the sources (وأينا لم يظلم); each translated as written.
+- [aqidah] 6:83-87: "Eighteen prophets" and "the prophets who came after him were all from his descendants, right up to Muhammad": translated as in the Arabic (Lot was his nephew, Noah before him; ibrahim.md says "most of them"). Please check.
+- [aqidah] 6:88 "If, hypothetically, they had associated others with Allah, all their deeds would be gone": kept as the Arabic's فرضًا.
+- [term] *millah* "their way", *fitnah* "strife", *munkar* "wrongdoing", *zulm* "injustice" glossed in the text.
+- [arabic] *afala* (أفل) "it went away, it set", explained; Saheeh "set"/"disappear".
+- [other] Unmarked «» quotes of 6:52, 6:59 (intro), 6:95 (closing teaser), 31:13 (in the hadith), and all prose repeats of 6:61-90 made tokens. Headings kept as plain text.

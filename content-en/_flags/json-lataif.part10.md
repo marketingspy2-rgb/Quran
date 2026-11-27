@@ -1,0 +1,15 @@
+- [aqidah] items.490.body/src.1.q: 17:74, the Prophet ﷺ "almost inclined" to the polytheists, and al-Razi on his being kept protected (ma'sum) only by Allah's help; rendered faithfully ("if Allah had not made you firm, you might have come close to a very slight leaning").
+- [attribute] items.492.body/src: good attributed to Allah ("We bestow"), evil not ("evil touches him"), "even though everything happens by His decree"; rendered literally.
+- [attribute] items.489.body/src.0.q: "your Lord" addressed to Iblees, Allah as his Owner who strips him of power to mislead; rendered literally.
+- [arabic] items.488.body: qul li-'ibadi yaqulu ("tell My servants, they will say") vs expected qulu ("say!"); Saheeh "to say" hides it, explained in prose.
+- [arabic] items.491.body: Saheeh renders qur'an al-fajr once "the Qur'an of dawn" and once "the recitation of dawn"; explained that the Arabic repeats the same phrase.
+- [arabic] items.502.body: Saheeh "stretched" (past) for the participle basit, which is the whole point (a present-like description); explained.
+- [arabic] items.511.body: Saheeh "mingles with it" follows the reading Ibn 'Ashur rejects (bihi = "because of it"); token kept, explained.
+- [arabic] items.513.body: Saheeh "and We will gather them" hides the past tense wa hasharnahum; explained in a bracketed note.
+- [arabic] items.524.body: ista'u / istata'u (and tastati' / tasti') cannot be seen in English; transliterated and explained.
+- [arabic] items.535.body: Saheeh renders al-insan in 19:66 as "the disbeliever"; explained that both ayahs say "man".
+- [arabic] items.521.body: Saheeh "about to collapse" for yuridu an yanqadda ("wants to fall"); explained. [aqidah] same item: al-Alusi rejects those who deny figurative speech (majaz) in the Qur'an; rendered faithfully.
+- [aqidah] items.516.body: whether al-Khidr was a prophet or a righteous servant (commentators differ; Abu al-Su'ud treats him as a prophet); rendered as in the Arabic.
+- [hadith] items.504.body/src.0.q: the occasion of revelation of 18:23-24 (Quraysh, prompted by the Jews; "come tomorrow" without "if Allah wills"; revelation delayed); no grading given in the Arabic, none added.
+- [other] items.530.src.1.q: al-Zamakhshari, the definite al-salam as "a hint at the curse upon those who accused Mary and her enemies among the Jews"; rendered faithfully.
+- [term] tawhid ("worshipping Allah alone") and shirk ("associating partners with Allah") glossed at first use (items.486, 531, 533).

@@ -1,0 +1,7 @@
+- [other] "a thousand years minus fifty" wording reflection and the Ar-Rum / Al-'Ankabut "affection" comparison: both editorial notes translated in full, still in brackets.
+- [source] Ibn 'Umar asking Mujahid (via Ibn Kathir): the Arabic says Ibn 'Umar asked Mujahid, but the quoted words read "He said: I said..."; translated as written.
+- [aqidah] al-Sa'di on two kinds of despair of Allah's mercy (disbelievers, sinners): translated faithfully.
+- [other] al-Sa'di rejecting the Isra'iliyyat gnat story and his "could it be" on Abraham not praying against his people: kept as a possibility, as in the Arabic. Isra'iliyyat glossed briefly.
+- [arabic] *takhluquna ifkan*: Saheeh "you produce a falsehood"; prose notes the Arabic word literally means "you create", which al-Sa'di's explanation depends on.
+- [arabic] "Four words" for فأنجاه الله من النار: made "Four words in the Arabic", since the Saheeh phrase is longer.
+- [other] unmarked ayah quotes made into tokens: 29:2, 29:3; "among His signs" and "affection and mercy" (Ar-Rum) left as short quoted phrases.

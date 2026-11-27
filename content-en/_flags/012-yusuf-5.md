@@ -1,0 +1,8 @@
+- [hadith] "No blame upon you" section: the Prophet ﷺ quoting Joseph's words on the day of the conquest of Makkah, given as "it is narrated"; the Arabic's editorial note on its chain kept.
+- [aqidah] 12:84-86 Jacob weeping until blind: the Arabic's statement "weeping is not the opposite of patience" translated as is.
+- [aqidah] 12:87 "no one despairs of relief from Allah except the disbelieving people": the Arabic's "despair is one of the traits of the disbelievers" translated as is.
+- [term] *sabr jamil* "patience is most fitting": Saheeh's wording kept in tokens; in prose rendered "fitting, beautiful patience"; *taqwa* glossed "fearing Allah" in the two-words paragraph.
+- [arabic] *rawh Allah* (Saheeh "relief from Allah"), *muzjat* (Saheeh "poor in quality"), *baththi* ("my suffering"), *kazim* ("a suppressor"), *la tathrib*: each named in transliteration with the Arabic's explanation.
+- [arabic] 12:98 "Why didn't he ask forgiveness straight away?": the point rests on *sawfa*; added a short bracketed gloss that it means "I will," later on.
+- [other] Unmarked ayah quotes resolved: «ونحن عصبة» to 12:8 (said among themselves, about their father's love), «معاذ الله» to 12:23 (the wife of al-'Azeez), the first «سولت لكم أنفسكم» to 12:18.
+- [other] "the plan of the drinking bowl": *al-siqayah* kept as in the Joseph prophet page; *al-suwa'* rendered "the measuring bowl".

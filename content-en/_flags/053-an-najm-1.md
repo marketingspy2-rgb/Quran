@@ -1,0 +1,12 @@
+- [aqidah] "Who did he see?" section: whether the Prophet ﷺ saw his Lord; al-Sa'di's preference (Jibril), 'A'ishah's hadith with 6:103, Abu Dharr "Light: how could I see Him?", Ibn 'Abbas "with his heart, twice", Ibn Kathir "nothing authentic from the Companions" about the eyes, and the believers seeing Allah in the Hereafter (75:22-23, "You will see your Lord just as you see this moon"): all translated faithfully, the Arabic's editorial note kept.
+- [attribute] al-Sa'di on 6:103 "visions do not encompass Him, even though they see Him": rendered literally.
+- [aqidah] al-Sa'di "the Sunnah is revelation from Allah to His Messenger"; "Paradise is in the highest of places, above the seventh heaven"; the two conditions of intercession: translated directly.
+- [aqidah] idol names "al-Lat from *al-Ilah*, al-'Uzza from *al-'Aziz*, Manat from *al-Mannan*": translated with short glosses of the divine names.
+- [hadith] Ibn Mas'ud's prostration hadith with Umayyah ibn Khalaf "killed as a disbeliever"; Jibril's six hundred wings; 'A'ishah "My hair has stood on end"; "moths of gold" (فراش من ذهب) in Muslim; "The five prayers... are expiations...": translated by meaning.
+- [arabic] *al-hawa* (53:3 "inclination") / *tahwa* (53:23 "desire") and al-Biqa'i's "condemning *hawa*": Saheeh uses two English words; explained they are the same word.
+- [arabic] *Sidrat al-Muntaha*: Saheeh "the Lote Tree of the Utmost Boundary"; the name point ("why al-Muntaha") explained with "literally 'the place where things end'". Kept consistent with An-Najm episode 2 (53:42 "the finality").
+- [arabic] 53:19 *a-fa-ra'aytum*: Saheeh "have you considered"; the Arabic's point is "seeing", so added "literally means 'have you seen'".
+- [arabic] *dalal* vs *ghayy* (53:2), *dhu mirrah* (53:6), *diza* (53:22), *al-lamam* (53:32): transliterated with the Arabic explanations.
+- [term] *taqwa* glossed "mindfulness and fear of Allah"; Isra' and Mi'raj, juz', Jumu'ah glossed.
+- [other] line of poetry «رأى جنة المأوى وما فوقها، ولو ... رأى غيره ما قد رآه لتاها» translated by meaning ("lost his head"), the "..." kept.
+- [other] Un-marked quotes made tokens: 52:49, 53:1 (opening), 6:103, 75:22-23, 55:8, 53:33, 53:39.

@@ -1,0 +1,16 @@
+- [other] 22.body / 22.src.3.q: report from Mujahid that the king became Muslim; Abu Hayyan's conditional sentence is cut off in the Arabic quote, rendered with a trailing "..." as in the source.
+- [term] 23.body: fitnah rendered "trial (*fitnah*)".
+- [aqidah] 24.body: al-Sa'di's hope that the garden owner was granted repentance vs al-Muyassar's "regret of no use": both kept as two views.
+- [aqidah] 26.body / 26.src.1.q / 26.src.2.q: whether al-Khidr was a prophet or a righteous servant (wali): both views kept, al-Sa'di's "not a prophet, according to the correct view" translated as given.
+- [ruling] 26.body: al-Sa'di's principle that rulings on wealth and blood follow the outward, and the "lesser harm to avert a greater harm" rule: translated as given.
+- [other] 27.body: Isra'iliyyat glossed "the stories of the Children of Israel"; Bilqis named only as the scholars' view.
+- [other] 30.body / 30.src.0.q / 30.src.1.q: the "inspiration" (wahy) to Moses' mother: rendered "inspiration", with the explicit note that it is not the revelation of prophethood and that she was not a prophet.
+- [hadith] 31.body: "the authentic Sunnah names her (Asiyah)": kept without a hadith text, as in the Arabic.
+- [other] 32.body: the two views on who said "do you intend to kill me" (the Israelite per Ibn Kathir, the Copt per al-Sa'di) both kept.
+- [other] 36.body: the man's death as a martyr (Ibn 'Ashur, al-Sa'di) vs being raised alive to Paradise (al-Hasan via Abu al-Su'ud): both kept.
+- [attribute] 38.body: Allah's hearing in 58:1: rendered "a hearing befitting His majesty, not resembling the hearing of created beings, and we don't ask how it is", following the Arabic; Ibn 'Ashur's "meant literally, in the way that befits Allah's attributes" kept.
+- [ruling] 38.body: zihar and its expiation (freeing a slave) translated; details referred to fiqh books as in the Arabic. Saheeh spells it "thihar" in the tokens; prose uses *zihar*.
+- [aqidah] 39.body: the "betrayal" of the wives of Noah and Lot rendered as betrayal in religion, with the Arabic's explicit statement that no prophet's wife committed adultery.
+- [other] 40.body: "in sha' Allah" added in brackets to explain "without making exception".
+- [other] 42.body: the rebuke of the Prophet ﷺ in 'Abasa rendered faithfully and gently, as in the Arabic. Ibn 'Ashur's point that the surah opens in the third person needed a note that Saheeh renders the "he" as "The Prophet".
+- [hadith] 43.body: the story of the king and the boy referred to as "in the authentic Sunnah", no text added.

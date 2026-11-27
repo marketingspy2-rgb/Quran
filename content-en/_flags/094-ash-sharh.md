@@ -1,0 +1,8 @@
+- [aqidah] paragraph 8 (the splitting open of the Prophet's chest on the night of the Isra', "no contradiction"): Ibn Kathir's view; حقيقي / معنوي rendered "physical" / "inward".
+- [aqidah] paragraph 9 ("al-wizr ... that is: your sin"): al-Sa'di explains the Prophet's burden as his sin; translated literally, not softened.
+- [arabic] paragraphs 16 to 17 (definite *al-'usr*, indefinite *yusra*): Saheeh's "with hardship [will be] ease" has no article on either word, so the point was explained through the Arabic forms only.
+- [hadith] paragraph 18 ("One hardship will never overcome two eases"): from Ibn 'Abbas; also a *mursal* report of the Prophet via al-Hasan; grading needs confirming, kept. Glossed *mursal* as "with a link missing in its chain".
+- [arabic] paragraph 21 (*fa-nsab* from *nasab*, toil): Saheeh renders "then stand up [for worship]"; the Arabic point ("when you've finished, work hard ... strange?") rests on the root meaning, explained in prose.
+- [ruling] paragraph 23 (some scholars took 94:7 as evidence for dhikr and du'a after the prayer): translated as given.
+- [other] paragraph 27 (Tawus and 'Umar ibn 'Abd al-'Aziz: "Alam Nashrah is part of Surah Ad-Duha"; Ibn 'Ashur calls this شذوذ): rendered "an odd view".
+- [other] paragraph 1 heading: the Arabic title الشرح is rendered "Ash-Sharh" as in surahs.json.

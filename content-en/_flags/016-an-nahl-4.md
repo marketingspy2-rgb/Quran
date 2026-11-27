@@ -1,0 +1,9 @@
+- [hadith] "The most comprehensive ayah": Ibn Mas'ud's saying (al-Tabari via Ibn Kathir) with the Arabic's note that the chain needs checking; kept.
+- [aqidah] 16:93: al-Sa'di that guidance and misguidance follow Allah's knowledge and wisdom ("gives guidance ... out of His bounty, withholds it ... out of His justice"): translated literally.
+- [aqidah] 16:86: "The idols themselves answer" (the Arabic's wording for the "partners" answering): translated as is.
+- [ruling] 16:90: al-Sa'di "justice is obligatory, *ihsan* is a recommended virtue"; translated as is.
+- [arabic] 16:78 *al-af'idah*: Saheeh "intellect"; the Arabic counts it as the heart/mind; added "the heart (*fu'ad*), which Saheeh International renders as 'intellect'".
+- [arabic] 16:80 *sakan* "a place of rest": the Arabic's root point (stillness, calm) explained in prose.
+- [term] *'adl*, *ihsan*, *fahsha'*, *munkar*, *baghy* kept in brackets beside Saheeh's "justice, good conduct, immorality, bad conduct, oppression"; *tawakkul*, Jahiliyyah glossed.
+- [other] The isti'adhah formula «أعوذ بالله من الشيطان الرجيم» is not a quoted ayah; transliterated and translated "I seek refuge in Allah from Satan, the accursed".
+- [other] Unmarked ayahs made tokens: 16:76 (two pieces, recap), 16:1, 16:5 "in them is warmth", 16:42, 16:125, and pieces of 16:77-99 in the prose.

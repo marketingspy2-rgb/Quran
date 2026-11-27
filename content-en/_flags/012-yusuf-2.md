@@ -1,0 +1,7 @@
+- [aqidah] 12:24 Joseph's *hamm*: the Arabic follows al-Sa'di (a passing inclination he left for Allah's sake) and mentions Ibn Kathir's objection to the "he never inclined" view. Saheeh's token "he would have inclined to her had he not seen the proof" reflects the other view; kept the token and added a bracketed note that the same word *hamm* is used for both and Saheeh renders it "determined" / "would have inclined" (as in the Joseph prophet page), and gave the Arabic wording in transliteration. The editorial note kept. Needs a careful look.
+- [hadith] The hadith qudsi on leaving a bad deed for Allah's sake: al-Bukhari "write it down for him as a good deed", Muslim "He only left it on My account"; translated; "hadith qudsi" glossed once.
+- [other] The proof (*burhan*): the reports (his father's image, writing on the wall) only mentioned, as in the Arabic; al-Tabari's "leave it unspecified" kept. "Ibn Jarir al-Tabari" rendered "al-Tabari" per the brief.
+- [aqidah] 12:23 list of al-Sa'di's causes ("a beauty that calls to what it calls to", etc.): translated faithfully, kept discreet as the Arabic is.
+- [other] 15:39-40 Iblees «ولأغوينهم أجمعين إلا عبادك منهم المخلصين»: unmarked; made a token 15:39-40.
+- [other] The three sentences of 12:23 in the list were bold quotes in the Arabic; written as tokens (not bold).
+- [arabic] *darahim ma'dudah* "counted dirhams", *rawadathu*, *hayta lak*, *ashuddahu*, *shaghafaha* (the *shaghaf*, membrane of the heart), *fa-sta'sam*: explained as the Arabic does; Saheeh wording kept in tokens.

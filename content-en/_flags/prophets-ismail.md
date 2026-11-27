@@ -1,0 +1,7 @@
+- [aqidah] "Who was the boy?" (chapter 3) : the son to be sacrificed given as Ishmael following al-Sa'di, Ibn Kathir and Ibn 'Ashur, with Ibn Kathir's mention that "a group of the people of knowledge held that the one to be sacrificed was Isaac" kept. Same point as the Arabic's own sensitive[] list.
+- [hadith] The long hadith of Ibn 'Abbas (al-Bukhari 3364): "Is it Allah who commanded you to do this?", "Then He will not let us be lost", "So that is the running of the people between them", "May Allah have mercy on the mother of Ishmael...", the angel's words, Jurhum, the two visits and the thresholds, the building: meanings translated; the Arabic itself flags which parts are marfu' and which mawquf.
+- [hadith] "Allah chose Kinanah from the descendants of Ishmael..." (Muslim 2276) : translated literally.
+- [arabic] 37:101 *ghulam* and *halim*, 15:53 / 51:28 *'alim*: "one letter changed" kept, with both words transliterated so the point survives.
+- [arabic] 37:102 "And when he reached with him exertion": Saheeh's bracketed "[the age of]" had to be dropped inside the fragment token, so the token reads awkwardly; the prose explains the meaning.
+- [term] *ihsan* (doing good) in the As-Saffat paragraph; *taghlib* (2:133, the uncle called a father) glossed.
+- [other] Ibn 'Ashur's quote "by his living in an uncultivated valley" contains 14:37 without tashkeel: rendered as a {{14:37|...}} token inside the quote.

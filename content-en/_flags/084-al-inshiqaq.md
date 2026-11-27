@@ -1,0 +1,11 @@
+- [arabic] "*fa-mulaqihi*... Saheeh International renders it 'will meet it'": Saheeh's 84:6 reads the pronoun as the labor ("it"); the Arabic story reads it as meeting your Lord ("بتلقاه", al-Sa'di "a recompense from Him"). Kept the token and explained in one sentence that the ending can mean "it" or "Him". Reviewer should check.
+- [arabic] "*wa adhinat li-rabbiha*, 'and has responded to its Lord'": Ibn 'Uthaymeen's "listened and obeyed" is narrower than Saheeh's "responded"; kept the token, transliterated *adhinat*, and gave his meaning. The input's ⟨WORD 10:33⟩ etc. for حقت were wrong and ignored.
+- [arabic] "tidings, *basharah*... affect the *basharah*, the skin": al-Sa'di's root play (بشارة / بشرة) explained in prose.
+- [arabic] *Fa la uqsimu*: Saheeh "So I swear"; literal "No, I swear" added for Ibn 'Uthaymeen's point.
+- [attribute] "Its Lord, the Mighty and Majestic, commanded it", "his Lord was ever of him, Seeing", and in the najwa hadith "I covered them for you... I forgive them for you today": Allah's speech and seeing rendered literally.
+- [aqidah] "the record from behind his back... in his left hand, his hand twisted round behind him" (Ibn Kathir) and Ibn 'Uthaymeen's "a sign that he threw the Book of Allah behind his back": translated literally.
+- [aqidah] Ibn 'Uthaymeen "prostration here is in the sense of humbling oneself... even if you do not prostrate on the ground": translated as given.
+- [ruling] "this is one of the ayahs of prostration... if you recite it, you prostrate at this ayah" (Abu Hurayrah, al-Bukhari 766, Muslim 578): translated as given.
+- [hadith] "Whoever is questioned closely in the reckoning will be punished" / "That is not the reckoning; that is the presentation" (al-Bukhari 4939, Muslim 2876) and the najwa hadith (al-Bukhari 2441, Muslim 2768): our own translations. 'A'ishah's quote of 84:8 written as a token.
+- [term] "the hadith of the private conversation" for حديث النجوى; Abu al-Qasim (the Prophet's kunyah) kept unglossed.
+- [other] Ibn 'Uthaymeen's والعياذ بالله rendered "and we seek refuge in Allah".

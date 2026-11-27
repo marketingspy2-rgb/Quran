@@ -1,0 +1,9 @@
+- [term] *libas al-taqwa*: Saheeh "the clothing of righteousness"; used in prose for consistency, with the Arabic in brackets once. *Rish* rendered "adornment" (Saheeh), glossed as finery.
+- [aqidah] "When Adam ate from the tree and something of the clothing of righteousness slipped away from him in that moment, his body was uncovered": translated faithfully; a statement about a prophet's lapse that the reviewer may want to check.
+- [ruling] "cover your *'awrah* ... and that is a condition for the prayer"; "Nice clothes are halal ... just without excess"; "Someone who gives religious rulings without knowledge ... a very great sin": translated as is.
+- [hadith] Ibn 'Abbas on 7:31 coming down about circling the House naked, "Muslim narrated it": kept; «رضي الله عنهما» rendered "(may Allah be pleased with him and his father)".
+- [aqidah] People of the Heights: al-Sa'di's view "a people whose good deeds and bad deeds were equal" and "Allah admits them into Paradise by His mercy"; the Arabic's editorial note kept.
+- [attribute] al-Sa'di "His mercy precedes and overcomes His anger": kept literally.
+- [attribute] 7:51 "So today We will forget them": Saheeh wording, no interpretation added.
+- [other] 7:49: Saheeh's bracket "[Allah will say]" attributes the words to Allah, while the Arabic prose says the people of the Heights point to the people of Paradise and say them. Token quoted from "Are these the ones..." (without the bracket) and the Arabic's framing kept; reviewer may want to align.
+- [other] "And here is the name of the surah": added one short sentence explaining that Saheeh's "elevations" is the word *al-A'raf*, so the reader can link the token to the surah name.

@@ -1,0 +1,9 @@
+- [aqidah] 33:63: "Your own resurrection begins the day you die" (the writer's reflection): translated as is.
+- [other] the advice "don't hand your mind over to anyone who goes against the command of Allah and His Messenger... Ask the people of knowledge, but your scale is the word of Allah and His Messenger": translated as is.
+- [hadith] Moses bathing and the rock moving off with his clothes (al-Bukhari), "they saw him unclothed, in the finest form Allah had created": translated faithfully; "peace be upon him" kept inside the hadith because the Arabic has it there.
+- [hadith] "May Allah have mercy on Moses; he was hurt with more than this, and he was patient" (the two Sahihs); "seeking Allah's face" kept literally.
+- [arabic] *sadid* (33:70): Saheeh "of appropriate justice"; the Arabic's meaning (right, correct, not crooked) given in prose with the pattern "Saheeh International renders it".
+- [aqidah] the Trust offered to the heavens, earth and mountains, their refusal "out of fear... not out of disobedience": translated literally, with the Arabic's note that the Salaf affirmed it on its apparent meaning and that "man" as Adam is the view of some of the Salaf.
+- [term] taqwa glossed once ("being mindful of Allah"); *al-amanah* "the Trust" as Saheeh; "the Salaf" glossed as the early generations.
+- [other] the summary of the juz' (three levels of thankfulness) and "Allah Himself 'thanked' the wives... by limiting him to them" (paraphrase of 33:52, no quote in the Arabic, so no token): translated as is with the editorial note.
+- [other] uncited quotes made into tokens: 33:56, 33:53, 33:59, 33:1, 33:36, 7:38, 33:4, 33:19, 33:32, 33:15, 33:23, 35:1, 35:34, 34:13, 34:19, 33:9, 35:2, 32:30, 32:9, 31:12. The Arabic's "«غفور شكور» twice" left as a phrase, not a token (it refers to 35:30 and 35:34).

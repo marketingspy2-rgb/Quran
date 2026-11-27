@@ -1,0 +1,8 @@
+- [aqidah] 6:35 paragraph "he can't put guidance into anyone's heart. That is in Allah's hand" and al-Sa'di "it is not within your power to guide one whose guidance Allah has not willed": translated as is.
+- [aqidah] 6:50 / 7:188: "the Prophet is a servant and a messenger who knows nothing of the unseen except what Allah has taught him": translated as is.
+- [attribute] 6:52 "seeking His countenance" (Saheeh token only); 6:54 / 6:12 "decreed upon Himself mercy" (Saheeh); al-Sa'di's "the Forbearing, the Patient" (al-Halim al-Sabur) rendered literally. Please check "the Patient" as a name.
+- [hadith] 6:52: Sa'd ibn Abi Waqqas (Ibn Kathir) "about six of the Companions... among them Ibn Mas'ud"; the Quraysh leaders' words via al-Sa'di. Translated as meaning.
+- [hadith] 6:60 waking supplication "Praise be to Allah, who gave us life after He had caused us to die, and to Him is the rising" (al-Bukhari); the Arabic's editorial note on its wording kept.
+- [term] *fitrah* "natural instinct", *sunnah* "law of Allah" (sunnat Allah), al-Amin "the Trustworthy" glossed.
+- [other] 6:44 "Every door opened. Money, and health, and success": Saheeh's "[good]" kept in the token as is.
+- [other] Unmarked «» quotes made tokens: 6:23 and 6:32 (intro), 10:22 (Yunus), 7:95 and 7:188 (Al-A'raf), 6:12 (Episode 1), 6:38 "flies with its wings", 6:44 "doors of every thing", 6:45 "And praise to Allah", and all prose repeats of 6:33-60. The intro's single words "darknesses" and "light" (6:1) left as plain words.

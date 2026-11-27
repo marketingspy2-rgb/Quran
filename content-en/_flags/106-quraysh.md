@@ -1,0 +1,9 @@
+- [arabic] paragraphs 10 and 15 (*ilaf*): Saheeh renders it "accustomed security", while the Arabic explains it as "gathering and joining" (trade) and as close to *ulfah*, familiarity; kept *ilaf* transliterated and noted "the word Saheeh renders 'accustomed security'".
+- [arabic] paragraph 11 (the opening *li-*): explained as "for / so that / because of"; the two views (tied to Al-Fil, or "Marvel!") translated.
+- [arabic] paragraph 17 (the *fa* of *fal-ya'budu*): Saheeh's "Let them worship" does not render the "so"; I said so in a short bracket.
+- [arabic] paragraph 21 (pausing before *alladhi*): in English "who" cannot refer to a house, so I added "since in Arabic the word could seem to describe either" to keep the reason for the pause.
+- [aqidah] paragraph 19 (al-Sa'di: "Allah singled out His lordship over the House because of its virtue and honor; otherwise, He is the Lord of everything"): translated literally.
+- [other] paragraph 13 (Ubayy ibn Ka'b writing Al-Fil and Quraysh as one surah, then consensus that they are two): translated as is; reviewer may want to check.
+- [other] paragraph 27 ("A story that happened a few years before"): the Arabic says «قبل كم سنة»; the Year of the Elephant was decades before the surah came down, but I kept "a few years before" faithfully. Reviewer may want to adjust the Arabic.
+- [source] last source line: the Arabic marks the link to Al-Ma'un as an editorial note needing review; kept.
+- [other] paragraph 5 and 9: «بوادٍ غير ذي زرع» and «أولم يروا أنا جعلنا حرمًا آمنًا...» rendered with Saheeh tokens (14:37, 29:67); Saheeh's "[Makkah]" bracket kept.

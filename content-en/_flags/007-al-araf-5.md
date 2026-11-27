@@ -1,0 +1,8 @@
+- [term] "Allah's way with people (His *sunnah*)" for «سنة الله»: glossed in brackets; not to be confused with the Prophet's sunnah.
+- [arabic] 7:118 *waqa'a* ("fell, landed"): Saheeh "was established"; the Arabic's image of something heavy landing explained with the literal meaning.
+- [arabic] 7:120 *ulqiya* (passive, "were thrown down"): Saheeh "fell down in prostration"; the Arabic's point about the passive explained.
+- [arabic] 7:126 *afrigh* "pour" and the indefinite *sabran* ("patience" without "the" = immense patience, al-Sa'di): explained in plain English.
+- [hadith] Ibn 'Abbas: "At the start of the day they were magicians, and at the end of the day they were martyrs": translated as a report ("It is reported"), no grading given in the Arabic. «رضي الله عنهما» rendered "(may Allah be pleased with him and his father)".
+- [aqidah] al-Sa'di: "it appears that Pharaoh carried out his threat" (the magicians were martyred): translated as is, as al-Sa'di's view.
+- [other] "He puts his hand into the opening of his garment" for «يدخل يده في جيبه»: *jayb* here is the opening of the garment at the chest, not a "pocket".
+- [other] "Five signs" (Arabic «خمس آيات») for the flood, locusts, lice, frogs and blood: translated as is.

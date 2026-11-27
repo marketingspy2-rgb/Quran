@@ -1,0 +1,4 @@
+- [attribute] "He has not hated you since He loved you" (al-Sa'di) and *qala*, "to hate": Allah's love and the denial of hatred rendered literally. (flag file created in review stories-r13)
+- [hadith] the woman's words "I see your devil has finally left you" and "Richness is not having a great deal of goods..." (al-Bukhari and Muslim): our own translations; the Arabic gives no hadith numbers.
+- [arabic] the dropped "-ka" in *qala* and in *awa, hada, aghna*: explained in prose; the sources line marks it as needing documentation.
+- [source] "the favor" as prophethood and the Qur'an, reported from Mujahid in al-Tabari: the Arabic sources line says it needs checking.
