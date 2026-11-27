@@ -20,7 +20,7 @@ test('every second-wave section that has content loads, and the hub lists it wit
 
 test('every entry cites a book with its words, and reviewer flags never ship', () => {
   for (const [id, d] of Object.entries(files)) {
-    if (id.endsWith('-ayat') || /^khatma-t\d+$/.test(id)) continue; // verse indexes and the mushaf pages of رحلة ختمة
+    if (id.endsWith('-ayat') || id.endsWith('-jard') || /^khatma-t\d+$/.test(id)) continue; // verse indexes and the mushaf pages of رحلة ختمة
     const text = JSON.stringify(d);
     assert.ok(!/"flag"/.test(text), `${id}: a flag leaked into the app data`);
     for (const e of d.items) {
@@ -102,4 +102,14 @@ test('الموجة الرابعة: each section ships its interactive fields', (
     assert.strictEqual(n, 604, 'every mushaf page ships its text');
     assert.deepStrictEqual(files['khatma-t1'][1].map(v => v[1]), [1, 2, 3, 4, 5, 6, 7], 'page 1 is al-Fatiha');
   }
+});
+
+test('أسئلة تدبّرية: steps in order with their two questions, shelves, and a full inventory', () => {
+  const d = files.asila; if (!d) return;
+  for (const e of d.items) assert.ok(Number.isInteger(e.st) && e.think && e.you, `asila/${e.id}: step number, think and you`);
+  for (const g of new Set(d.items.map(e => e.g))) { const ns = d.items.filter(e => e.g === g).map(e => e.st); assert.deepStrictEqual(ns, ns.map((_, i) => i + 1), `asila/${g}: steps 1..n in order`); }
+  const keys = d.shelves.flatMap(s => s[2]); assert.deepStrictEqual([...new Set(d.items.map(e => e.g))].sort(), keys.slice().sort(), 'every question with steps is on a shelf');
+  const j = files['asila-jard']; if (!j) return;
+  for (const v of j.items) { assert.ok(keys.includes(v.g) && v.tag && v.d && v.t, `jard ${v.g} ${v.s}:${v.a}`); }
+  for (const [g, n] of Object.entries(d.jn)) assert.strictEqual(j.items.filter(v => v.g === g).length, n, `jard count of ${g}`);
 });

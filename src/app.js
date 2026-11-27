@@ -926,7 +926,7 @@ const HUB = [
 // The hub in four shelves; a section a shelf doesn't name (a new one) lands on the last shelf.
 const SEC_SHELVES = [
   ['رافقك في التلاوة', ['khatma']],
-  ['تدبّر وعِش مع الآية', ['tadabbur', 'mawqif', 'lataif', 'wonders', 'khawatim']],
+  ['تدبّر وعِش مع الآية', ['tadabbur', 'asila', 'mawqif', 'lataif', 'wonders', 'khawatim']],
   ['اعرف ربك', ['asma']],
   ['علوم القرآن', ['ulum']],
   ['قصص وشخصيات', ['prophets', 'sira', 'people', 'animals', 'places']],
