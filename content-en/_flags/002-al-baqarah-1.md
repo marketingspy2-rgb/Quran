@@ -1,0 +1,14 @@
+- [attribute] "Allah mocks them" (2:15, in the opening ayah block of "We are but reformers") : quoted only in the Saheeh token, no comment in the story; left as Saheeh has it.
+- [attribute] 2:29 "Then He directed Himself to the heaven, [His being above all creation]" : appears only in the full-ayah token at the head of the last section; Saheeh's bracket kept as is.
+- [attribute] al-Sa'di's quote "Allah is not shy of the truth" (paragraph after "the reply came clearly") : rendered literally (wording as in Saheeh 33:53), while the token 2:26 has Saheeh's "not timid".
+- [aqidah] "Alif, Lam, Meem" paragraph : al-Sa'di's view that the safest course is silence about the meaning of the separate letters, translated as is.
+- [aqidah] two kinds of hypocrisy ("Hypocrisy in belief ... takes a person out of the religion") : translated as is.
+- [hadith] "The sign of the hypocrite is three" : translated in meaning; the Arabic gives no source beyond al-Sa'di mentioning it.
+- [hadith] "Everything has a hump, and the hump of the Qur'an is Surah Al-Baqarah" (al-Tirmidhi) : the Arabic itself says its chain is weak; kept with "da'if (weak)".
+- [hadith] editorial note on the virtue of Al-Baqarah (Satan does not enter the house where it is recited, Sahih Muslim) : kept as an editorial note "its wording should be checked".
+- [term] *al-muttaqin* : rendered "the God-conscious" in prose (title too), while the token 2:2 has Saheeh's "those conscious of Allah".
+- [arabic] "establish prayer" paragraph : *yusallun* vs *yuqimun* transliterated and explained; Saheeh's "establish" carries the point.
+- [arabic] *'ala huda* vs *fi* ("upon guidance" vs "in misguidance") : transliterated and explained.
+- [arabic] al-Sa'di's rhyme *al-ishraq* / *al-ihraq* : translated "brightness ... burning" with a short bracketed note on the rhyme (added).
+- [source] "al-Biqa'i said that Ali 'Imran came 'to establish the all-embracing call' in this very ayah" : the Arabic is unclear which ayah is meant (2:21 or 4:1) and why Ali 'Imran rather than An-Nisa'; translated literally, worth checking against Nazm al-Durar.
+- [other] "dinar ... dirham" : added a short bracket explaining the coins.
