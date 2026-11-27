@@ -1,0 +1,4 @@
+- [arabic] 30.body: *ma'* "water"; 2:22 Saheeh renders the same word as "rain", token kept, word explained in prose.
+- [arabic] 32.body: 50:11 *al-khuruj* and 35:9 *al-nushur* both rendered by Saheeh as "the resurrection"; tokens kept and a parenthetical gives the literal Arabic ("the coming out", "the raising").
+- [other] 48.body: 56:85 Saheeh "And Our angels are nearer to him" (an interpretive rendering of "We are nearer"); token kept as Saheeh, al-Muyassar's explanation (the angels) translated, no extra note added.
+- [aqidah] 24.body, 29.body: arrogance leading to the heart being sealed / turned away from the signs (summary paragraphs); rendered faithfully as recompense for the person's choice.

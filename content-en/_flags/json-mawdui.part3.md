@@ -1,0 +1,8 @@
+- [aqidah] 58.body: "Allah leaves astray whom He wills" (13:27, 61:5); rendered as the source does, misguidance following the people's own deviation, with no added theology.
+- [aqidah] 63.body, 70.body: qadar and Allah's will vs. human will; 45:23 *'ala 'ilm* given with Ibn Kathir's two views exactly as the source states.
+- [term] 58.body, 61.body, 62.body, 64.body: tawfiq kept as *tawfiq* with gloss ("success granted by Allah") at first mention; taqwa (71.body) likewise.
+- [arabic] 56.body: 14:22 *musrikh* explained in prose (the one who rescues you when you cry for help); Saheeh token kept.
+- [other] 57.body: 43:36 Saheeh "is blinded from remembrance" vs. al-Muyassar's "turns away" for *ya'shu*; token kept, al-Muyassar's gloss translated as his.
+- [arabic] 68.body: 35:28 *al-'ulama'* (Saheeh "who have knowledge") explained with "The Arabic word here..." note.
+- [hadith] 68.src.2.q: Ibn Mas'ud's saying on knowledge is cut off in the source quote; rendered with "..." at the cut, nothing supplied.
+- [arabic] 75.body: 6:60 *yatawaffakum* (death verb; Saheeh "takes your souls") and *yab'athukum* (Saheeh "revives you") explained in prose so Ibn 'Ashur's sleep/death, waking/resurrection point survives; 25:47 *nushur* glossed.
