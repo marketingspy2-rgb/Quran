@@ -1,0 +1,9 @@
+- [attribute] 32:4 *istiwa'*: Saheeh token "He established Himself above the Throne"; prose follows it ("truly established above it, but not like the way created beings settle on something. And we don't ask 'how'"), with the editorial note (affirming without asking how or likening) kept.
+- [aqidah] 32:9 "from His [created] soul": the Arabic's explanation (a created soul attributed to Allah to honor it, like "My House" for the Ka'bah; not a part of Allah) translated faithfully.
+- [aqidah] 32:13 divine will and human choice, with 81:29 as a token; editorial note on *qadar* kept.
+- [aqidah] "Allah does not forget": 32:14 "We have forgotten you" explained as "forgetting of leaving" per al-Sa'di.
+- [aqidah] the angel of death "has helpers"; the name 'Azra'il "in some reports" kept as an editorial note.
+- [attribute] "Allah appreciates even the little His servant does": one bracketed half-sentence added that *shakur* is the word Saheeh renders "Appreciative" for Allah, so the juz' thread makes sense in English.
+- [hadith] Friday Fajr recitation (al-Bukhari, Muslim); hadith of Jabir (Ahmad; Layth ibn Abi Sulaym in the chain), editorial note kept.
+- [other] the two surahs in the Friday hadith are named by their opening words in transliteration (*Alif Lam Mim Tanzil*, *Hal ata 'ala al-insan*) rather than as tokens, since they are used as titles.
+- [other] the Arabic's bold «...» labels on 32:7 and 32:8 became plain tokens (no bold around tokens). Unmarked quotes made into tokens: 32:1 (the bold «الم» line), 32:24, 70:4 (in the editorial note), 81:29, and repeats of 32:9, 32:10, 32:12.
