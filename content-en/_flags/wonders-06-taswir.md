@@ -15,3 +15,4 @@
 - [arabic] naslakh: Saheeh "We remove from it [the light of] day" hides the skinning image of *naslakhu*; explained in prose; title uses "We strip the day from it" as a plain-text gloss, not a quote.
 - [other] libas-lakum list: the Arabic list is translated with its five items; the quote from Ibn 'Abbas and Mujahid in the src line ("سكن") rendered "a place of rest and comfort".
 - [aqidah] kharra-min-assama paragraph 6: Ibn al-Qayyim's explanation (birds = devils and whims, wind = desire) translated faithfully.
+- [source] libas-lakum hook: the Arabic says "أربع كلمات" (four words) describe the marriage bond, but the quoted phrase هن لباس لكم وأنتم لباس لهن has six words (three in its first half); the English keeps "Four words" faithfully. Reviewer (wonders-w0) restored the number, which the first draft had softened to "A few words".

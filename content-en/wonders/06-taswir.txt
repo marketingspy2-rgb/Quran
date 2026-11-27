@@ -347,7 +347,7 @@ And the ayah began with the words {{36:37|And a sign for them}}. In other words,
 
 @@ libas-lakum
 title: “They are clothing for you”
-hook: A few words describe the bond between husband and wife. And everything any couple could wish for is in the word “clothing.”
+hook: Four words describe the bond between husband and wife. And everything any couple could wish for is in the word “clothing.”
 level: istinbat
 v: 2:187 | [هُنَّ لِبَاسٌ لَكُمْ وَأَنْتُمْ لِبَاسٌ لَهُنَّ]
 src: Ibn Kathir in his tafsir on the ayah (quoting Ibn 'Abbas and Mujahid: "a place of rest and comfort"), al-Raghib in al-Mufradat, and al-Zamakhshari in al-Kashshaf.

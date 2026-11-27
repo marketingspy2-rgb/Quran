@@ -10,3 +10,4 @@
 - [ruling] layubattianna paragraph 1: "go out for jihad" kept as in the Arabic (الخروج للجهاد).
 - [attribute] damdama paragraph 8: "Allah fears the consequence of nothing" translated literally, following 91:15.
 - [attribute] hamsa paragraph 6: the choice of the name al-Rahman (Saheeh "the Most Merciful") in a scene of awe; translated as in the Arabic.
+- [attribute] hamsa paragraph 6 (reviewer wonders-w0): «صمت رعب من جبار» was rendered "terror before a tyrant"; in this contrast with رحمن the word is the Name-like attribute al-Jabbar (Saheeh: "the Compeller"), so it now reads "before a Compeller (*jabbar*)". Please confirm.
