@@ -372,7 +372,7 @@ UI.asma = {
     const used = d.groups.filter(([k]) => d.items.some(e => e.g === k));
     const sky = d.items.map((e, i) => `<a class="as-n${isRead(s, e.id) ? ' read' : ''}" href="#${s}/e/${e.id}" data-g="${e.g}" style="${hue(d.group[e.g].h)};--i:${i};--d:${(i * 0.37) % 4}s">${esc(nameOf(e))}</a>`).join('');
     return `${hero(s, d)}${day ? `<a class="as-day" href="#${s}/e/${day.id}" style="${hue(d.group[day.g].h)}"><small>اسم اليوم</small><b>${esc(nameOf(day))}</b><span>${esc(day.mean || day.h)}</span></a>` : ''}
-      ${searchBox()}<div id="xMain"><h2 class="x-h2">${I.spark}سماء الأسماء</h2><p class="x-sub">كل اسم ورد في القرآن. اضغط على أي اسم، أو اختر باب تحت عشان يلمع.</p>
+      ${searchBox()}<div id="xMain"><h2 class="x-h2">${I.spark}سماء الأسماء</h2><p class="x-sub">التسعة والتسعون كما جمعها ابن عثيمين من القرآن والسنة. اضغط على أي اسم، أو اختر باب تحت عشان يلمع.</p>
       <div class="as-tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-g="">الكل</button>${used.map(([k, t, h]) => `<button type="button" role="tab" aria-selected="false" data-g="${k}" style="${hue(h)}">${esc(t)}</button>`).join('')}</div>
       <div class="as-sky" id="asSky">${sky}</div>
       ${used.map(([k, t, h]) => `<h2 class="x-h2" id="xg-${k}" style="${hue(h)}"><span class="x-h2-ic">${I.spark}</span>${esc(t)}</h2><div class="x-list">${d.items.filter(e => e.g === k).map(e => card(s, d, e, true)).join('')}</div>`).join('')}
