@@ -1,0 +1,9 @@
+- [other] "**المص**" (7:1) is a bold line without a prep marker; rendered as the token {{7:1|Alif, Lam, Meem, Sad}}, and its repeat in «» likewise.
+- [aqidah] "you were there, in Adam" with al-Sa'di "By creating your origin and the substance from which you came": translated as is.
+- [aqidah] "Whoever is arrogant, Allah humbles him" and al-Sa'di on the wisdom of Iblees's reprieve: translated as is.
+- [other] Editorial note on Iblees not mentioning "above" because mercy comes down from it: the Arabic's own note, kept in brackets; no source named.
+- [arabic] 7:22 *dallahuma*: Saheeh "he made them fall"; the Arabic's image of a bucket lowered into a well explained.
+- [term] al-Sa'di's «العري الباطن من التقوى»: "the inner nakedness of taqwa (mindfulness of Allah)"; paired in prose with "the clothing of righteousness" (Saheeh's term for *libas al-taqwa*, 7:26). The statement about Adam's lapse and repentance translated faithfully.
+- [term] *tawhid* glossed once as "the oneness of Allah" in al-Biqa'i's quote.
+- [other] "Al-hamdu lillah" kept in transliteration with "praise be to Allah"; not tokenized as it is said as a phrase of praise, not quoted as an ayah.
+- [arabic] 7:18 *madh'uman* / *madhuran*: Saheeh "reproached" / "expelled"; al-Sa'di's glosses kept.
