@@ -7,3 +7,4 @@
 - [hadith] the hadiths of al-Bara' (Badr and Saul), David's fasting and prayer, "he would not flee when he met the enemy", eating from the work of his hands, the *mizmar* of the family of David (glossed: literally a flute, meaning a beautiful voice), "the Qur'an was made easy for David", "we are not inherited from", and Ibn 'Abbas on the prostration of Sad: translated faithfully.
 - [ruling] chapter 5, Ibn 'Abbas: "not one of the emphasized prostrations" for *laysat min 'aza'im al-sujud*.
 - [other] chapter "What remained of David", teaser : the Arabic says "four surahs" while the list that follows has five (Al-Baqarah, Sad, Saba', Al-Anbiya', An-Naml); translated as "four" faithfully.
+- [source] json sensitive[10] : it speaks of al-Aqsa being attributed to David in placeNote, but the Arabic placeNote says nothing about al-Aqsa (it only cites al-Sa'di on the Levant); the note seems left over from an earlier draft. Translated faithfully; reviewer to check.

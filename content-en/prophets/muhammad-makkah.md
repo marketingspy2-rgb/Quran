@@ -161,7 +161,7 @@ We'll start before the revelation. The Qur'an didn't tell his childhood in order
 
 Three stages. The first is being an orphan: [[93:6|Did He not find you an orphan and give you refuge]]. An orphan is someone who lost his father when he was small. And it didn't just say to him: you were an orphan, full stop. It said **give you refuge** (fa-awa), and giving refuge means you find a place that takes you in and holds you close. The Qur'an didn't name who gave him refuge or count the years, and al-Sa'di mentions that his grandfather took care of him and then his uncle Abu Talib. What matters to the ayah is one thing: the One who gave you refuge when you were small isn't going to leave you now that you're grown.
 
-The second sounds heavier to the ear, so pay attention to how you understand it: [[93:7|And He found you lost and guided you]]. Al-Sa'di explains it in these words: "He found you not knowing what the Book is, nor faith, so He taught you what you did not know." In other words, he didn't have the knowledge of revelation and the details of the Sacred Law before it came down to him. And the Qur'an itself said it in other words at the end of Surah Ash-Shura (The Consultation):
+The second sounds heavier to the ear, so pay attention to how you understand it: [[93:7|And He found you lost and guided you]]. Al-Sa'di explains it in these words: "He found you not knowing {{42:52|what is the Book or what is faith}}, so He {{4:113|taught you that which you did not know}}." In other words, he didn't have the knowledge of revelation and the details of the Sacred Law before it came down to him. And the Qur'an itself said it in other words at the end of Surah Ash-Shura (The Consultation):
 
 [[42:52]]
 

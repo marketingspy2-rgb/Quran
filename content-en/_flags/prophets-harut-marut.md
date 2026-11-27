@@ -5,3 +5,4 @@
 - [arabic] 2:102 *wa-ma* (relative "that which" vs negation): explained; I added that Saheeh's translation follows the first view.
 - [arabic] 2:102 *tatlu* present tense vs Saheeh "had recited": bracketed note added. The *bi-* in *bi-darrina* strengthening the negation: transliterated and explained in plain words. *sharaw* "sold" matches Saheeh "sold".
 - [term] *fitnah* (trial, test), *khalaq* (share), *mubiqat* (destroyers): glossed in place.
+- [other] verse tokens added in review: 53:3 (inside Ibn Kathir's quote), 66:6 (callback in ch. 2), 2:102 (callbacks in ch. 3 and the closing summary). Left as plain hadith wording on purpose: "killing the soul that Allah has forbidden except by right" in the hadith of the seven destroyers (same wording as 6:151, but it is the Prophet's speech, not a recitation).

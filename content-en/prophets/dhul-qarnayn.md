@@ -89,7 +89,7 @@ Even the title itself: why Dhul-Qarnayn, "the one with the two horns"? Again, th
 
 And a second, more important question: was he a prophet?
 
-The scholars disagreed. Al-Baghawi passes on from 'Ali (may Allah be pleased with him) that he was asked about him and said: "He was neither a prophet nor an angel, but he was a servant who loved Allah and whom Allah loved; he was sincere toward Allah, so Allah was good to him." (The word for "angel" here, *malak*, is read with an *a* after the *l*, meaning he wasn't one of the angels, not *malik*, "king.") And al-Baghawi himself chooses: "And the more correct view is that he was not a prophet." Al-Sa'di, when he saw his justice, said: "And this shows that he was one of the righteous kings." But there are those who said he was a prophet, and al-Biqa'i sees this as "the most apparent of the possibilities," because Allah addressed him in the story. So the matter has two views and the Qur'an didn't settle it; what isn't disputed is that he was a righteous, believing, just servant. And that's enough for you to walk along with him.
+The scholars disagreed. Al-Baghawi passes on from 'Ali (may Allah be pleased with him) that he was asked about him and said: "He was neither a prophet nor an angel, but he was a servant who loved Allah and whom Allah loved; he was sincere toward Allah, so Allah was sincere toward him." (The word for "angel" here, *malak*, is read with an *a* after the *l*, meaning he wasn't one of the angels, not *malik*, "king.") And al-Baghawi himself chooses: "And the more correct view is that he was not a prophet." Al-Sa'di, when he saw his justice, said: "And this shows that he was one of the righteous kings." But there are those who said he was a prophet, and al-Biqa'i sees this as "the most apparent of the possibilities," because Allah addressed him in the story. So the matter has two views and the Qur'an didn't settle it; what isn't disputed is that he was a righteous, believing, just servant. And that's enough for you to walk along with him.
 
 Now listen to how the Qur'an introduced him to you. One sentence:
 
@@ -147,7 +147,7 @@ And here is the first test. A powerful king has reached people who have no power
 
 [[18:86|Allah said]]: the Arabic is *qulna*, "We said." How did Allah say it to him? This is what made some scholars say he was a prophet who received revelation. And al-Baghawi, who holds that he wasn't a prophet, says: "And what is meant by it is inspiration." In other words, Allah put it into his heart. Ibn 'Ashur mentions both possibilities. And on either view, the meaning is that Allah gave him authority over them and left the matter in his hands.
 
-Al-Sa'di explains the two choices: either he punishes them, by killing, beating or captivity, or he treats them well. And he says, "So he was given the choice between the two." And why should he have a choice about punishing them in the first place? Because they weren't on good. Al-Sa'di says: "Because if they had been believers and not wrongdoers, he would not have been permitted to punish them."
+Al-Sa'di explains the two choices: either he punishes them, by killing, beating or captivity, or he treats them well. And he says, "So he was given the choice between the two." And why should he have a choice about punishing them in the first place? Because they weren't upon any good. Al-Sa'di says: "Because if they had been believers and not wrongdoers, he would not have been permitted to punish them."
 
 And look at how the second choice comes. It didn't say, or else treat them well. It said [[18:86|or else adopt among them goodness]]: literally, "take among them goodness." Ibn 'Ashur sees in this wording an emphasis on doing good, as if he were to take up goodness itself among them, and says it contains a prompting for him to choose that side. In other words, the choice is open, but the words lean him toward doing good.
 
@@ -327,7 +327,7 @@ Surah Al-Anbiya' (The Prophets). It's a surah that begins, from its first ayah, 
 
 And straight after that: [[21:97|the true promise has approached]]. Al-Sa'di says this is the Day of Resurrection. Dhul-Qarnayn said [[18:98|and ever is the promise of my Lord true]], and Surah Al-Anbiya' says [[21:97|the true promise]]. The same two words. What the king said at the rampart, you see here coming.
 
-And the Prophet ﷺ lived these ayahs as if they were in front of him. Zaynab bint Jahsh (may Allah be pleased with her) tells that he came in to her one day in alarm, saying: "There is no god but Allah! Woe to the Arabs from an evil that has drawn near. Today an opening like this has been made in the rampart of Gog and Magog" (agreed upon, reported by both al-Bukhari and Muslim). And she says he "made a ring with his thumb and the finger next to it." In other words, he made a small circle with his fingers. An opening just that size in that rampart, and he rose up from it in alarm.
+And the Prophet ﷺ lived these ayahs as if they were in front of him. Zaynab bint Jahsh (may Allah be pleased with her) tells that he came in to her one day in alarm, saying: "There is no god but Allah! Woe to the Arabs from an evil that has drawn near. Today an opening like this has been made in the rampart of Gog and Magog" (agreed upon, reported by both al-Bukhari and Muslim). And she says he "made a ring with his thumb and the finger next to it." In other words, he made a small circle with his fingers. An opening just that size in that rampart, and it filled him with alarm.
 
 And she asked the question that will come to your mind: "Will we be destroyed while there are righteous people among us?" He said: "Yes, if wickedness becomes widespread." Having righteous people among you isn't enough once wickedness has become what prevails.
 
@@ -349,4 +349,4 @@ And this surah, the one with the rampart and Gog and Magog in it, is the same on
 
 And you don't have an army, or easts and wests. But you have your means: time, health, a mind, and people around you weaker than you who need you. And the whole story is two questions: what did you do with what Allah gave you? And when you succeeded, to whom did you credit it?
 
-?? What have you built and worked hard on that you can say about today: this is a mercy from my Lord, and it will pass?
+?? What have you built and worked hard on that you can say about today: {{18:98|This is a mercy from my Lord}}, and it will pass?
