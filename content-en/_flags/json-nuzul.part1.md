@@ -11,3 +11,4 @@
 - [term] 27.body: *kalalah* glossed in prose against Saheeh's bracket in 4:176.
 - [hadith] 26.body, 26.src.2.q: the report from Ibn 'Umar that Al-Nasr came down at Mina is given with Ibn Rajab's grading "very weak", as in the Arabic.
 - [hadith] 27.body: the 'Umar report on the ayah of riba and the Ibn 'Abbas report on 2:281 are stated to be outside the two Sahihs, as in the Arabic.
+- [arabic] 27.src.2.q: al-Biqa'i's quote of Ibn Shihab «آخر القرآن عهدًا بالعرش» rendered "the last of the Qur'an to have been with the Throne (that is, the last to come down)"; the bracket is a reader aid (review json-j8).
