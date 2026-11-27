@@ -1,0 +1,17 @@
+- [hadith] general: the prep marked no ayahs; every ayah quoted in bodies, hadith texts and tafsir quotes (8:24, 1:2-7, 15:87, 48:2, 48:4, 110:2, 112:1, 112:3, 113:1, 114:1, 98:1, 2:255, 2:284-286, 17:36) was written as a Saheeh token. Hadith texts translated literally; the phrase "the seven oft-repeated and the great Qur'an" inside the hadith (0.h.0.q) is left as hadith wording, not a 15:87 token.
+- [hadith] grading glosses: "sahih" glossed at 1.body ("the Sahih, the collections of authentic (*sahih*) hadith"); *da'if* (weak) and *mawdu'* (fabricated) at 19.body; *gharib* and *majhul* at 20.body; *mu'allaq* (suspended) at 5.body.
+- [hadith] 1.body: "a *ruqyah* firmly established in the Sahih" (al-Bukhari and Muslim): rendered as is.
+- [hadith] 5.body / 5.src.0.q: Usayd ibn Hudayr's story: al-Bukhari reports it *mu'allaq* (suspended), Muslim with a connected chain; al-Shawkani's note kept. Rendered as in the Arabic.
+- [hadith] 6.body: the hadith of the ten ayahs of Al-Kahf: Muslim's note that Shu'bah said "from the end of Al-Kahf" while others said "from the start" kept; the app's advice to memorize both sets is the Arabic's own.
+- [hadith] 8.body: Ibn Mas'ud's words about five surahs flagged in the Arabic as a Companion's statement, not a hadith with a specific reward; kept.
+- [hadith] 11.body: the hadith of the Ansari imam at Quba' ("your love for it has admitted you to Paradise"): al-Bukhari reports it *mu'allaq*; kept.
+- [hadith] 13.body: the Ubayy ibn Ka'b hadith: the Arabic says it carries no specific reward for reciting Al-Bayyinah; kept.
+- [hadith] 15.body / 15.src.0.q: the Ayat al-Kursi hadith (the devil and the zakah of Ramadan): al-Bukhari reports it *mu'allaq* "in a definite wording" (*bi-sighat al-jazm*), per Ibn Kathir; rendered as is.
+- [hadith] 18.body: the hadith that the closing ayahs of Al-Baqarah were "given" on the Night Journey: the Arabic's "the scholars have discussion about the meaning" kept without adding any view.
+- [hadith] 20.body / 20.src.0.q / 20.src.1.q: "Ya-Sin is the heart of the Qur'an": al-Tirmidhi's own verdict (*gharib*, Harun Abu Muhammad *majhul*), and the Abu Bakr narration "not authentic, its chain weak": translated faithfully; the Arabic's caution not to apply one verdict to all Ya-Sin narrations kept.
+- [hadith] 21.body / 21.src.0.q / 21.src.1.q: the Ubayy ibn Ka'b "virtue of every surah" narrations: Ibn 'Ashur "marked as fabricated"; al-Alusi quoting Shaykh Wali al-Din "I have not come across it, and these narrations are all fabricated": translated faithfully.
+- [aqidah] 3.body, 5.body, 7.body, 17.body: unseen matters (the two surahs as clouds, the angels, the *sakinah*, the door of the heaven): the Arabic's "Allah knows best its reality" kept.
+- [attribute] 0.src.1.q: al-Qurtubi «لا من حيث الصفة» (the preference is not with respect to the attribute, i.e. Allah's speech): rendered "not with respect to the attribute (of speech)"; the bracket is an explanatory addition, worth a check.
+- [attribute] 14.body / 14.src.3.q: *al-Hayy* and *al-Qayyum* as explained by al-Sa'di ("subsists by Himself and sustains everything else") translated literally next to Saheeh's "the Ever-Living, the Sustainer of [all] existence".
+- [term] 1.body, 1.h.*: *ruqyah* kept transliterated and explained ("reciting over a sick person and praying for him"); *sakinah* (tranquillity) likewise in 7.
+- [other] 7.h.1.k: «كتاب المناقب» rendered "Book of Merits"; 3.h.0.k «كتاب صلاة المسافرين وقصرها» "Book of the Prayer of Travellers and Its Shortening".

@@ -1,0 +1,3 @@
+- [other] 67.title, 68.title: titles quote 113:1 and 114:1 without tashkeel (not marked by the prep); written as Saheeh tokens.
+- [term] 67.body, 68.body: *al-falaq* (daybreak), *al-waswas al-khannas* ("the retreating whisperer") and the three names in 114:1-3 (Lord, Sovereign, God of mankind) given transliterated with plain glosses; only 113:2-5 and 114:5-6 (3+ word quotes) are tokens.
+- [aqidah] 68.body / 68.src.2.q: Ibn 'Ashur's point that the whispering of humans can be worse than that of devils translated as is.
