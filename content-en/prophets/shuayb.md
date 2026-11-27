@@ -500,7 +500,7 @@ And how did the surah treat them? With a question:
 
 [[83:4-6]]
 
-[[83:4|Do they not think that they will be resurrected]]. And al-Sa'di puts his finger on the wound: "What emboldened them to cheat in measure was their lack of faith in the Last Day." And here Shu'ayb's words in Al-'Ankabut come back to you, when he told his people to expect the Last Day. The same medicine for the same disease. And about that Day, the day mankind stands, the Prophet ﷺ says: "Until one of them is submerged in his *rashh* up to the middle of his ears." Narrated by al-Bukhari. *Al-rashh* is sweat. Picture the scene, and picture someone standing in it for the sake of a few extra riyals he took with a tilted pan.
+[[83:4|Do they not think that they will be resurrected]]. And al-Sa'di puts his finger on the wound: "What emboldened them to cheat in measure was their lack of faith in the Last Day." And here Shu'ayb's words in Al-'Ankabut come back to you, when he told his people to expect the Last Day. The same medicine for the same disease. And about that Day, {{83:6|The Day when mankind will stand}}, the Prophet ﷺ says: "Until one of them is submerged in his *rashh* up to the middle of his ears." Narrated by al-Bukhari. *Al-rashh* is sweat. Picture the scene, and picture someone standing in it for the sake of a few extra riyals he took with a tilted pan.
 
 And al-Sa'di widens the circle so you don't think the words are only for sellers. He says the ayah includes even debates and arguments: just as you're keen on your own evidence, you have to be fair to the evidence of the person in front of you. In other words, every time you take your right in full and give people less than theirs, at work, in marriage, in talk, you're standing in the market of Madyan.
 
