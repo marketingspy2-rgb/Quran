@@ -1,0 +1,349 @@
+{
+ "entries": [
+  {
+   "root": "قرأ",
+   "group": "book",
+   "title": "The Qur'an",
+   "short": "Reading and gathering",
+   "hook": "The first word revealed was iqra' (اقرأ), \"Recite\" or \"Read.\" And the Book's own name comes from the same root.",
+   "core": [
+    "According to al-Raghib (al-Raghib al-Isfahani, author of a classic dictionary of Qur'anic words), *qira'ah* (قراءة), reading, is joining letters and words to one another in speech. So the original word carries the meaning of gathering and joining. And *al-Qur'an* (القرآن) is a verbal noun, like *ghufran* (forgiveness), meaning \"reading\" or \"recitation,\" and it became the name of the Book sent down to Muhammad ﷺ.",
+    "Some scholars said it was called *Qur'an* because it gathered together the fruit of the books before it, and gathered all kinds of knowledge.",
+    "So the name itself tells you what's wanted: this is a Book to be read. And the very first word revealed of it was a command to read.",
+    "The root, *q-r-'*, occurs {n:قرأ} times, and {n:قرأ/قُرْءان} of those are the word *Qur'an*."
+   ],
+   "senses": [
+    {
+     "t": "The name of the Book",
+     "d": "{{2:185|The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people}}.",
+     "ref": "2:185",
+     "lem": [
+      "قُرْءان"
+     ]
+    },
+    {
+     "t": "The first word revealed",
+     "d": "{{96:1|Recite in the name of your Lord who created}}. (The Arabic *iqra'* means both \"read\" and \"recite.\")",
+     "ref": "96:1",
+     "lem": [
+      "قَرَأَ"
+     ]
+    },
+    {
+     "t": "The reading itself",
+     "d": "{{75:17|Indeed, upon Us is its collection [in your heart] and [to make possible] its recitation}}: it is upon Us to gather it in your heart and to have you read it. *Qur'anahu* here means \"its reading.\"",
+     "ref": "75:17",
+     "lem": [
+      "قُرْءان"
+     ]
+    },
+    {
+     "t": "The dawn prayer",
+     "d": "{{17:78|the Qur'an of dawn}}: the dawn prayer (Fajr). It was called *Qur'an* because the recitation in it is long, and the angels witness it.",
+     "ref": "17:78",
+     "lem": [
+      "قُرْءان"
+     ]
+    },
+    {
+     "t": "When you recite, seek refuge",
+     "d": "{{16:98|So when you recite the Qur'an, [first] seek refuge in Allah from Satan, the expelled [from His mercy]}}.",
+     "ref": "16:98",
+     "lem": [
+      "قَرَأَ"
+     ]
+    },
+    {
+     "t": "{{87:6|We will make you recite, [O Muhammad], and you will not forget}}",
+     "d": "A promise from Allah to His Prophet ﷺ that He would make him memorize the Qur'an.",
+     "ref": "87:6"
+    }
+   ]
+  },
+  {
+   "root": "كتب",
+   "group": "book",
+   "title": "The Book",
+   "short": "Gathering and joining",
+   "hook": "Kutiba 'alaykum al-siyam, {{2:183|decreed upon you is fasting}}, and dhalika al-kitab, {{2:2|This is the Book}}. In the Qur'an, writing can mean making something obligatory.",
+   "core": [
+    "The root, *k-t-b* (كتب), at its origin means gathering one thing to another. Writing, *kitabah*, is joining letters together. A *katibah* (كتيبة) is a battalion, a gathered body of an army. And a *kitab* (كتاب), a book, is a gathering of pages.",
+    "And because what is written is fixed and documented, *kataba* came to mean \"made obligatory,\" \"made binding\" and \"decreed.\" {{2:183|decreed upon you is fasting}}: the Arabic *kutiba*, literally \"was written,\" means it was made obligatory. {{58:21|Allah has written, \"I will surely overcome}}: meaning He decreed and ruled. {{6:54|Your Lord has decreed upon Himself mercy}}: meaning He made it binding on Himself, as a favor from Him.",
+    "And the word *al-kitab* in the Qur'an points to more than one thing: the Qur'an, the Torah and the Gospel, the Preserved Tablet (*al-Lawh al-Mahfuz*), your record of deeds, and the appointed term.",
+    "The root occurs {n:كتب} times in {s:كتب} surahs, and {n:كتب/كِتاب} of those are the word *kitab*."
+   ],
+   "senses": [
+    {
+     "t": "The Qur'an",
+     "d": "{{2:2|This is the Book about which there is no doubt}}.",
+     "ref": "2:2",
+     "lem": [
+      "كِتاب"
+     ]
+    },
+    {
+     "t": "An obligation",
+     "d": "{{2:183|O you who have believed, decreed upon you is fasting}}.",
+     "ref": "2:183",
+     "lem": [
+      "كَتَبَ"
+     ]
+    },
+    {
+     "t": "Made binding on Himself",
+     "d": "{{6:54|Your Lord has decreed upon Himself mercy}}.",
+     "ref": "6:54",
+     "lem": [
+      "كَتَبَ"
+     ]
+    },
+    {
+     "t": "The record of deeds",
+     "d": "{{17:14|Read your record. Sufficient is yourself against you this Day as accountant}}.",
+     "ref": "17:14",
+     "lem": [
+      "كِتاب"
+     ]
+    },
+    {
+     "t": "An obligation with a set time",
+     "d": "Prayer is *kitaban mawqutan* (كتابا موقوتا), {{4:103|a decree of specified times}}: an obligation tied to fixed times.",
+     "ref": "4:103",
+     "lem": [
+      "كِتاب"
+     ]
+    },
+    {
+     "t": "Decree",
+     "d": "{{58:21|Allah has written, \"I will surely overcome, I and My messengers}}.\"",
+     "ref": "58:21",
+     "lem": [
+      "كَتَبَ"
+     ]
+    },
+    {
+     "t": "Ordinary writing",
+     "d": "The ayah of debt: {{2:282|And let a scribe write [it] between you in justice}}.",
+     "ref": "2:282",
+     "lem": [
+      "كاتِب"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "أيي",
+   "group": "book",
+   "title": "The ayah",
+   "short": "A sign",
+   "hook": "An ayah (آية) means a sign. So a mountain is an ayah, rain is an ayah, and a sentence of the Qur'an is an ayah.",
+   "core": [
+    "An *ayah* is the visible sign that points you to something beyond it. Like a road sign: it isn't the sign itself you're after, it's the place it points to.",
+    "So the Qur'an calls the universe *ayat*, \"signs\": the night and the day, the diversity of languages and colors, sleep. It calls the miracles of the prophets *ayat*. And it calls the sentences of the Qur'an *ayat*, \"verses.\" All of them are signs that point to Allah.",
+    "And this changes the way you read: an ayah of the Qur'an isn't a text you read and pass over, it's a sign, and you need to see what it points to.",
+    "The word *ayah* and its forms occur {n:أيي/آيَة} times. In the data, the root occurs {n:أيي} times, because the question word *ayy* (أي), \"which,\" is counted along with it."
+   ],
+   "senses": [
+    {
+     "t": "The verses of the Qur'an",
+     "d": "{{3:7|in it are verses [that are] precise - they are the foundation of the Book - and others unspecific}}.",
+     "ref": "3:7",
+     "lem": [
+      "آيَة"
+     ]
+    },
+    {
+     "t": "The signs in the universe",
+     "d": "{{30:22|And of His signs is the creation of the heavens and the earth and the diversity of your languages and your colors}}.",
+     "ref": "30:22",
+     "lem": [
+      "آيَة"
+     ]
+    },
+    {
+     "t": "A miracle",
+     "d": "Moses (Musa) (peace be upon him) was given {{17:101|nine evident signs}}.",
+     "ref": "17:101",
+     "lem": [
+      "آيَة"
+     ]
+    },
+    {
+     "t": "A token",
+     "d": "{{2:248|Indeed, a sign of his kingship is that the chest will come to you}}: a token showing that Saul (Talut) was a king appointed by Allah.",
+     "ref": "2:248",
+     "lem": [
+      "آيَة"
+     ]
+    },
+    {
+     "t": "A lesson",
+     "d": "In the story of Joseph and his brothers there are {{12:7|signs for those who ask}}.",
+     "ref": "12:7",
+     "lem": [
+      "آيَة"
+     ]
+    },
+    {
+     "t": "A tall building",
+     "d": "Hud (peace be upon him) says to his people: {{26:128|Do you construct on every elevation a sign, amusing yourselves}}? Meaning a towering building, like a landmark, built with no need for it.",
+     "ref": "26:128",
+     "lem": [
+      "آيَة"
+     ]
+    },
+    {
+     "t": "A body left as a lesson",
+     "d": "Pharaoh was saved in his body {{10:92|that you may be to those who succeed you a sign}}.",
+     "ref": "10:92",
+     "lem": [
+      "آيَة"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "وحي",
+   "group": "book",
+   "title": "Revelation",
+   "short": "A swift, hidden message",
+   "hook": "Allah gave wahy (وحي) to the bee, to the mother of Moses, and to the earth. Wahy is wider than prophethood.",
+   "core": [
+    "According to Ibn Faris, the original meaning of *wahy* is casting knowledge in secret. And al-Raghib says: a swift signal. So in the language, anything you get across to someone else quickly and secretly is called *wahy*: a gesture, writing, a whisper, or an inspiration.",
+    "That's why you find the word in the Qur'an used for others than prophets. Allah gave *wahy* to the bee, meaning He inspired it. He gave *wahy* to the mother of Moses, meaning He cast it into her heart. Zechariah *awha* (أوحى) to his people, meaning he signaled to them. And the devils *yuhun* to their allies, meaning they whisper to them.",
+    "As for *wahy* to the prophets, it is the special kind: the speech of Allah, which the angel brings down. And this is what came to an end with the death of the Prophet ﷺ.",
+    "The root, *w-h-y*, occurs {n:وحي} times."
+   ],
+   "senses": [
+    {
+     "t": "The revelation of prophethood",
+     "d": "{{4:163|Indeed, We have revealed to you, [O Muhammad], as We revealed to Noah and the prophets after him}}.",
+     "ref": "4:163",
+     "lem": [
+      "أَوْحَى"
+     ]
+    },
+    {
+     "t": "The Qur'an is revelation",
+     "d": "{{53:4|It is not but a revelation revealed}}.",
+     "ref": "53:4",
+     "lem": [
+      "وَحْى"
+     ]
+    },
+    {
+     "t": "Inspiring the bee",
+     "d": "{{16:68|And your Lord inspired to the bee, \"Take for yourself among the mountains, houses}}.\"",
+     "ref": "16:68",
+     "lem": [
+      "أَوْحَى"
+     ]
+    },
+    {
+     "t": "Inspiring the mother of Moses",
+     "d": "Allah cast into her heart: {{28:7|Suckle him; but when you fear for him, cast him into the river}}.",
+     "ref": "28:7",
+     "lem": [
+      "أَوْحَى"
+     ]
+    },
+    {
+     "t": "A signal",
+     "d": "Zechariah (peace be upon him) was prevented from speaking, so *fa-awha ilayhim*, \"he gave them wahy,\" meaning he {{19:11|signaled to them to exalt [Allah]}}.",
+     "ref": "19:11",
+     "lem": [
+      "أَوْحَى"
+     ]
+    },
+    {
+     "t": "Whispering",
+     "d": "{{6:121|And indeed do the devils inspire their allies [among men] to dispute with you}}.",
+     "ref": "6:121",
+     "lem": [
+      "أَوْحَى"
+     ]
+    },
+    {
+     "t": "The earth's command",
+     "d": "On the Day of Resurrection the earth will report its news {{99:5|Because your Lord has commanded it}}. The Arabic here, *awha laha*, literally means \"inspired it\"; Saheeh International renders it \"has commanded it.\"",
+     "ref": "99:5",
+     "lem": [
+      "أَوْحَى"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "نزل",
+   "group": "book",
+   "title": "Sending down",
+   "short": "Coming down from above",
+   "hook": "Anzala (أنزل) and nazzala (نزّل): one doubled letter changes the meaning.",
+   "core": [
+    "*Nuzul* (نزول) is coming down from above to below. And the Qur'an \"came down\" because it comes from Allah, the Most High.",
+    "Many scholars distinguish between two forms. *Anzala* points to sending down all at once. And *nazzala*, with the middle letter doubled, points to sending down little by little. The Qur'an was sent down all at once to the lowest heaven on the Night of Decree (*Laylat al-Qadr*), and then it came down to the Prophet ﷺ in parts over twenty-three years. But this distinction holds mostly, not in every place.",
+    "And the Qur'an uses *anzala* for things other than revelation too: iron, livestock, clothing, and rain. The scholars of tafsir said: it means He created them and made them ready for you, or it is because their origin is by a command coming down from the sky.",
+    "From the same root comes *nuzul* (نُزُل): what is prepared for a guest as soon as he arrives. And Paradise is a *nuzul* for the believers.",
+    "The root, *n-z-l*, occurs {n:نزل} times."
+   ],
+   "senses": [
+    {
+     "t": "The sending down of the Qur'an",
+     "d": "{{97:1|Indeed, We sent the Qur'an down during the Night of Decree}}.",
+     "ref": "97:1",
+     "lem": [
+      "أَنزَلَ"
+     ]
+    },
+    {
+     "t": "Sending down step by step",
+     "d": "A Qur'an that We divided into parts so that you would recite it to people slowly, {{17:106|And We have sent it down progressively}}.",
+     "ref": "17:106",
+     "lem": [
+      "نَزَّلَ"
+     ]
+    },
+    {
+     "t": "Sending down iron",
+     "d": "{{57:25|And We sent down iron, wherein is great military might and benefits for the people}}.",
+     "ref": "57:25",
+     "lem": [
+      "أَنزَلَ"
+     ]
+    },
+    {
+     "t": "Sending down clothing",
+     "d": "{{7:26|O children of Adam, We have bestowed upon you clothing to conceal your private parts}}. The Arabic here, *anzalna*, literally means \"We have sent down\"; Saheeh International renders it \"We have bestowed.\"",
+     "ref": "7:26",
+     "lem": [
+      "أَنزَلَ"
+     ]
+    },
+    {
+     "t": "Hospitality",
+     "d": "Those who believed and did righteous deeds {{18:107|will have the Gardens of Paradise as a lodging}}. The Arabic word is *nuzulan*, the welcome prepared for an arriving guest.",
+     "ref": "18:107",
+     "lem": [
+      "نُزُل"
+     ]
+    },
+    {
+     "t": "The stations of the moon",
+     "d": "{{36:39|And the moon - We have determined for it phases}}: the Arabic word *manazil* means stopping places, the spots where it \"alights\" each night.",
+     "ref": "36:39",
+     "lem": [
+      "مَنازِل"
+     ]
+    },
+    {
+     "t": "The angels coming down",
+     "d": "On the Night of Decree, {{97:4|The angels and the Spirit descend therein}}.",
+     "ref": "97:4",
+     "lem": [
+      "تَنَزَّلَتْ"
+     ]
+    }
+   ]
+  }
+ ]
+}
