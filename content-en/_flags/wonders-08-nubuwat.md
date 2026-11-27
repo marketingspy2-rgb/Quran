@@ -15,7 +15,7 @@
 - [hadith] walan-yatamannawhu paragraph 8: Ibn 'Abbas's saying translated faithfully.
 - [other] walan-yatamannawhu paragraph 1: the claim attributed to "the Jews of Madinah" translated as in the Arabic.
 - [hadith] istikhlaf paragraph 6: the 'Adi ibn Hatim hadith (called authentic in the Arabic) translated by meaning.
-- [other] istikhlaf paragraph 5: "in less than thirty years after him, from the borders of China to Morocco" kept as the Arabic states it.
+- [other] istikhlaf paragraph 5: "in less than thirty years after him, from Khurasan to North Africa" (corrected in the Arabic from "the borders of China to Morocco") kept as the Arabic states it.
 - [other] huwa-alabtar paragraph 2: most reports name al-'As ibn Wa'il; kept the hedge.
 - [other] kafaynaka note: details of the mockers' deaths are from reports with weak chains; kept.
 - [arabic] kafaynaka paragraph 2: the past tense *kafaynaka* is lost in Saheeh's "We are sufficient for you"; explained with a literal rendering.

@@ -93,7 +93,7 @@ Even in the pronunciation you feel the difference. *Ja'a* has a long vowel and a
 
 @@ halaf-aqsama
 title: Halafa (حلف) and aqsama (أقسم): two words for swearing
-hook: The hypocrites in the Qur'an always “swear” with the verb halafa. The great oath got a different verb.
+hook: Most of the hypocrites' oaths in the Qur'an come with the verb halafa, “they swear”. The great oath got a different verb.
 level: istinbat
 note: An observation from tracing the ayahs, mentioned by Bint al-Shati', and it holds most of the time.
 v: 9:74 | [يَحْلِفُونَ] بِاللَّهِ مَا قَالُوا وَلَقَدْ قَالُوا كَلِمَةَ الْكُفْرِ
@@ -106,7 +106,7 @@ We say *halafa* (حلف) and *aqsama* (أقسم), both meaning "he swore," and w
 
 *Al-hilf*, swearing with *halafa*, comes in most of its places with a lying oath, or one that was broken. The hypocrites: {{9:74|They swear by Allah that they did not say [anything against the Prophet]}}, and they had said it. And {{9:96|They swear to you so that you might be satisfied with them}}. Even the description of the lying man comes from it: {{68:10|worthless habitual swearer}}, where "habitual swearer" is *hallaf*, from the same root. And on the expiation for an oath its owner didn't keep: {{5:89|That is the expiation for oaths when you have sworn}}.
 
-*Al-qasam*, from *aqsama*, comes with the serious, weighty oath. Allah, glorified is He, swears: {{56:75|Then I swear by the setting of the stars}}, and right after it: {{56:76|And indeed, it is an oath - if you could know - [most] great}}. The word for "oath" there is *qasam*.
+*Al-qasam*, from *aqsama*, mostly comes with the serious, weighty oath. Allah, glorified is He, swears: {{56:75|Then I swear by the setting of the stars}}, and right after it: {{56:76|And indeed, it is an oath - if you could know - [most] great}}. The word for "oath" there is *qasam*.
 
 So it's as if the Qur'an gave each word a reputation: one for oaths tossed off on the fly, and one for oaths that carry weight.
 
@@ -288,7 +288,7 @@ The ayah wasn't content with one of them: {{7:204|then listen to it and pay atte
 
 Why both? Because you can listen while you're talking or scrolling through your phone, and you can be silent while your mind is somewhere else. The ayah wants the two together: an ear turned toward it, and a silent tongue.
 
-And in Surah Al-Jinn, when the jinn passed by the Prophet ﷺ as he was reciting: {{46:29|And when they attended it, they said, "Listen quietly."}} The word is *ansitu*. The first thing they did was hush each other.
+And in Surah Al-Ahqaf, when the jinn passed by the Prophet ﷺ as he was reciting: {{46:29|And when they attended it, they said, "Listen quietly."}} The word is *ansitu*. The first thing they did was hush each other.
 
 @@ khati-mukhti
 title: Khati' (خاطئ) and mukhti' (مخطئ): the sinner and the one who errs

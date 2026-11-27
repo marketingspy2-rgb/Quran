@@ -4,7 +4,7 @@ hook: “And if you should count the favors of Allah, you could not enumerate th
 level: istinbat
 v: 14:34 | وَإِنْ تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا [إِنَّ الْإِنْسَانَ لَظَلُومٌ كَفَّارٌ]
 v: 16:18 | وَإِنْ تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا [إِنَّ اللَّهَ لَغَفُورٌ رَحِيمٌ]
-src: Al-Suyuti in al-Itqan (on how verse endings fit their verses, quoting Ibn al-Munayyir), and al-Khatib al-Iskafi in Durrat al-Tanzil.
+src: Al-Razi in Mafatih al-Ghayb on the ayah of Ibrahim, al-Suyuti in al-Itqan (on how verse endings fit their verses), and al-Khatib al-Iskafi in Durrat al-Tanzil.
 quiz: In Surah An-Nahl, after “you could not enumerate them,” the ending is: | *“Indeed, Allah is Forgiving and Merciful” | “Indeed, mankind is most unjust and ungrateful” | “Allah is Exalted in Might and Wise”
 ---
 Exactly the same words: if you tried to count Allah's blessings, you could never take stock of them all. But what comes after them is completely different.
@@ -17,7 +17,7 @@ The secret is in the context. Before this ayah, Surah Ibrahim is talking about m
 
 Surah An-Nahl (The Bee), which is also called the Surah of Blessings, counts out Allah's attributes and His actions: He created, He made things serve you, He sent down. The whole passage is about the Giver. So the ending came describing the Giver.
 
-Ibn al-Munayyir brought the two ayahs together into one beautiful meaning. It's as if Allah is saying: when the blessings pile up, you are the one who takes them and I am the One who gives them. When you take them, you have two descriptions: most unjust and ungrateful. When I give them, I have two descriptions: Forgiving and Merciful. I meet your wrongdoing with My forgiveness, and your ingratitude with My mercy.
+Al-Razi, in his tafsir, brought the two ayahs together into one beautiful meaning. It's as if Allah is saying: when the blessings pile up, you are the one who takes them and I am the One who gives them. When you take them, you have two descriptions: most unjust and ungrateful. When I give them, I have two descriptions: Forgiving and Merciful. I meet your wrongdoing with My forgiveness, and your ingratitude with My mercy.
 
 @@ sariq-aziz
 title: The Bedouin and the ayah
@@ -148,7 +148,7 @@ level: istinbat
 v: 24:10 | وَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ وَأَنَّ اللَّهَ تَوَّابٌ [حَكِيمٌ]
 src: Al-Suyuti in al-Itqan (on verse endings), and al-Zamakhshari in al-Kashshaf on the ayah.
 ---
-In the Qur'an the name *al-Tawwab* (التوّاب), "the Accepting of repentance," comes up a lot, and it nearly always has *al-Rahim*, "the Merciful," beside it: *tawwabun rahim*, accepting of repentance and Merciful. Your ear gets used to it.
+In the Qur'an the name *al-Tawwab* (التوّاب), "the Accepting of repentance," comes up a lot, and most of the time it has *al-Rahim*, "the Merciful," beside it: *tawwabun rahim*, accepting of repentance and Merciful. Your ear gets used to it.
 
 Except in this ayah of Surah An-Nur (The Light): {{24:10|Accepting of repentance and Wise}} (*tawwabun hakim*).
 

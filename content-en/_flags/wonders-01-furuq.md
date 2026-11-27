@@ -7,7 +7,6 @@
 - [arabic] fil-amal: Saheeh renders *fa'ala* as "dealt with" and *'amila* as "made"; explained in prose.
 - [attribute] fil-amal paragraph 4: "from what Our hands have made" (36:71), Allah's hands, kept literally as Saheeh has it.
 - [arabic] quud-julus paragraph 3: *maq'ad sidq* ("seat of truth") is "a seat of honor" in Saheeh; noted in prose.
-- [source] samia-istamaa paragraph 5: the Arabic says "in Surah Al-Jinn", but the ayah quoted ("Listen quietly", أنصتوا) is 46:29 in Surah Al-Ahqaf. Translated as the Arabic has it, with the token 46:29; needs correcting in the Arabic.
 - [arabic] qasit-muqsit paragraph 6 (Sa'id ibn Jubayr's "qasit, 'adil" to al-Hajjaj): the double meaning rests on the Arabic roots; explained via 72:15 and *ya'dilun* in 6:1 ("equate [others]"). The story is "it is told" (يُحكى) in the Arabic; kept as such.
 - [arabic] hawn-hun: fathah/dammah difference explained as "a" vowel / "u" vowel; Saheeh's "easily" (25:63) and "[extreme] humiliation" (6:93) noted.
 - [arabic] bakka-makka paragraph 1: Saheeh renders *Bakkah* in 3:96 as "Makkah", which hides the whole point; explained in prose.

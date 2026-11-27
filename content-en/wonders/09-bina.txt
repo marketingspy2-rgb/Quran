@@ -24,7 +24,7 @@ And when he says {{1:6|Guide us to the straight path}} to the end of the surah, 
 
 These are three ayahs, all of them a request for you.
 
-So the surah is built like a pair of scales: three on top, three underneath, and one ayah in the middle linking the two sides. And every time you read it in a unit of prayer, with every ayah there is a reply coming back to you.
+So the surah is built like a pair of scales: three on top, three underneath (counting the way of those who don't count the *basmalah* as one of its ayahs, which is what the hadith apparently indicates), and one ayah in the middle linking the two sides. And every time you read it in a unit of prayer, with every ayah there is a reply coming back to you.
 
 @@ rahman-refrain
 title: “So which of the favors of your Lord would you deny?”
@@ -48,12 +48,12 @@ So the ayah is a question, and it has an answer.
 
 @@ qamar-refrain
 title: “So is there any who will remember?”
-hook: Surah Al-Qamar tells of the destruction of four nations. And after every story comes the same sentence: the Qur'an is easy, so is there anyone who will take the lesson?
+hook: Surah Al-Qamar tells of the destruction of nations. And after the stories of four of them comes the same sentence: the Qur'an is easy, so is there anyone who will take the lesson?
 level: thabit
 v: 54:17 | وَلَقَدْ [يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ] فَهَلْ مِنْ مُدَّكِرٍ
 src: Ibn Kathir in his tafsir of Surah Al-Qamar, and al-Zamakhshari in al-Kashshaf (on the benefit of repeating the ayah after each story).
 ---
-The surah passes by four nations: the people of Noah (Nuh), 'Aad, Thamud, and the people of Lot (Lut). Each story is short and quick, and ends with the same ayah: {{54:17|And We have certainly made the Qur'an easy for remembrance, so is there any who will remember}}.
+The surah passes by the people of Noah (Nuh), 'Aad, Thamud, and the people of Lot (Lut), and after them, briefly, the people of Pharaoh. Each story is short and quick, and ends with the same ayah: {{54:17|And We have certainly made the Qur'an easy for remembrance, so is there any who will remember}}.
 
 Four times, word for word.
 
@@ -294,7 +294,7 @@ v: 12:100 | وَقَالَ يَا أَبَتِ [هَذَا تَأْوِيلُ ر
 src: Ibn Kathir in his tafsir of Surah Yusuf, Ibn 'Ashur in al-Tahrir wa al-Tanwir (on how the story is built), and al-Biqa'i in Nazm al-Durar.
 quiz: How many stars did Joseph see in his dream? | *Eleven, the number of his brothers | Seven | Twelve
 ---
-Surah Yusuf (Joseph) is the only story in the Qur'an that comes complete in one surah, from start to finish, without being spread out.
+The story of Joseph (Yusuf) is the longest story in the Qur'an that comes complete in one surah, from start to finish, without being spread out.
 
 **The beginning**: Joseph (Yusuf) (peace be upon him), as a boy, says to his father: {{12:4|O my father, indeed I have seen [in a dream] eleven stars and the sun and the moon; I saw them prostrating to me}}.
 

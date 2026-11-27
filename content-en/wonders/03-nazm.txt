@@ -52,7 +52,7 @@ The ayah about the wine of Paradise brought the "in it" forward: {{37:47|No bad 
 
 So why didn't the ayah of Al-Baqarah come the same way, *la fihi rayb*?
 
-Al-Zamakhshari says: if it had been said that way, the meaning would become: this Book in particular has no doubt in it, unlike other books that do have doubt in them. That would be a jab at the Torah and the Gospel, and the setting is not one of comparing the books of Allah.
+Al-Zamakhshari says: if it had been said that way, the meaning would become: this Book in particular has no doubt in it, unlike other books that do have doubt in them. That would suggest there is some other book that does have doubt in it, and the setting is not one of comparing the books of Allah.
 
 So it came as {{2:2|This is the Book about which there is no doubt}}, *la rayba fihi*: denying doubt about the Qur'an, and nothing more, without hinting at anything else. (Saheeh International's English order doesn't show this; in the Arabic, "no doubt" comes first and "in it" comes last.)
 
@@ -95,7 +95,7 @@ The Flood had covered the earth. And now the time had come for it to end. Look a
 
 {{11:44|And the water subsided}}: it went down and was gone. {{11:44|and the matter was accomplished}}: everything was over. {{11:44|and the ship came to rest on the [mountain of] Judiyy}}: the ship settled on the mountain.
 
-Notice that all the verbs after that are in the passive: *qila*, "it was said," *ghida*, "it subsided," *qudiya*, "it was accomplished." No doer is mentioned. Things happen as if by themselves, out of sheer obedience and awe.
+Notice that most of the verbs after that are in the passive: *qila*, "it was said," *ghida*, "it subsided," *qudiya*, "it was accomplished." No doer is mentioned. Things happen as if by themselves, out of sheer obedience and awe.
 
 And notice the order: the earth first, because the water had burst out of it. Then the sky. Then the result.
 
@@ -170,7 +170,7 @@ And the punishment in both ayahs is the same for both of them: {{24:2|lash each 
 
 @@ sam-absar
 title: Hearing before sight
-hook: In most of the Qur'an, hearing comes before sight. Except in one place, on the Day of Resurrection, where the order is reversed.
+hook: In most of the Qur'an, hearing comes before sight. And in the ayah of As-Sajdah, on the Day of Resurrection, the order is reversed.
 level: istinbat
 note: Explaining why hearing comes first by saying it is the first sense to work in the unborn child is something some contemporary writers mention; the safer course is to stop at the explanation of the scholars of tafsir: that hearing is the way revelation is received.
 v: 16:78 | وَجَعَلَ لَكُمُ [السَّمْعَ] وَ[الْأَبْصَارَ] وَالْأَفْئِدَةَ لَعَلَّكُمْ تَشْكُرُونَ
@@ -238,9 +238,9 @@ The opening of Surah Al-Fajr goes: *wa al-fajr, wa layalin 'ashr, wa al-shaf'i w
 
 The verb *yasri* (يسري) means to travel by night, and it originally has a *y* (ي) at its end. But in the mushaf, the written copy of the Qur'an, it is written *yasr* (يسر) without the *y*, and it is recited that way.
 
-The near reason is clear: the rhythm. If it said *yasri*, the tune the ayahs are running on would break.
+The near reason is clear: the rhythm. Dropping the *y*, in the reading of Hafs, suits the tune the ayahs are running on, and some of the reciters keep it.
 
-But there's another lovely answer reported from al-Akhfash, one of the leading grammarians. They tell that someone asked him about it, and he said: "Serve me for a year and I'll tell you." After a year he told him: "The night doesn't travel; the night is traveled in. It's people who travel during it. So when the verb was given to the night figuratively, turned away from its real doer, one of its letters was taken away."
+But there's another lovely answer reported from al-Akhfash, one of the leading grammarians. They tell that someone asked him about it, and he said: "Spend a year at my door and I'll tell you." After a year he told him: "The night doesn't travel; the night is traveled in. It's people who travel during it. So when the verb was given to the night figuratively, turned away from its real doer, one of its letters was taken away."
 
 In other words, since the word wasn't being used in its full meaning, it didn't come in its full form.
 

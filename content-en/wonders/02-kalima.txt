@@ -64,7 +64,7 @@ level: istinbat
 v: 61:5 | وَإِذْ قَالَ مُوسَى لِقَوْمِهِ [يَا قَوْمِ] لِمَ تُؤْذُونَنِي
 v: 61:6 | وَإِذْ قَالَ عِيسَى ابْنُ مَرْيَمَ [يَا بَنِي إِسْرَائِيلَ] إِنِّي رَسُولُ اللَّهِ إِلَيْكُمْ
 src: Mentioned by al-Alusi in "Ruh al-Ma'ani" on the ayah of As-Saff, and well known among the scholars of tafsir.
-quiz: Not once in the Qur'an did Jesus (peace be upon him) say: | *O my people (ya qawmi) | O Children of Israel | O mankind
+quiz: Not once in the Qur'an did Jesus (peace be upon him) say: | *O my people (ya qawmi) | O Children of Israel | Indeed, I am the messenger of Allah to you
 ---
 In Surah As-Saff (The Ranks) there are two ayahs, one right after the other. The first is about Moses (Musa) and the second about Jesus (Isa), peace be upon them, and both of them are addressing the same people: the Children of Israel.
 
@@ -217,7 +217,7 @@ quiz: When Abraham warned his father of punishment, which name of Allah did he c
 ---
 *Ya abati* (يا أبتِ) is not the same as *ya abi* (يا أبي), the plain "O my father." The *t* (ت) at its end takes the place of the ending that means "my," and it gives the word tenderness and warmth. It's close to the way a loving son says "Dad" in a soft, affectionate voice. (Saheeh International renders it "O my father.")
 
-Abraham (Ibrahim, peace be upon him) is speaking to his father, who makes idols and worships them. And in four ayahs in a row, each one begins with *ya abati*: {{19:42|O my father, why do you worship that which does not hear and does not see}}.
+Abraham (Ibrahim, peace be upon him) is speaking to his father, who worships idols. And in four ayahs in a row, each one begins with *ya abati*: {{19:42|O my father, why do you worship that which does not hear and does not see}}.
 
 And look at how he ordered his words:
 
@@ -325,7 +325,7 @@ title: Ghallaqat al-abwab (غلقت الأبواب): “she closed the doors”
 hook: It didn't say aghlaqat al-bab, “she closed the door”. It said ghallaqat al-abwab: a doubled letter and a plural, and the scene became something else.
 level: istinbat
 v: 12:23 | وَ[غَلَّقَتِ] [الْأَبْوَابَ] وَقَالَتْ هَيْتَ لَكَ
-src: al-Zamakhshari in "al-Kashshaf" on the ayah (the doubling is for multiplying the action), and Ibn 'Ashur in "al-Tahrir wa al-Tanwir".
+src: al-Razi in "Mafatih al-Ghayb" on the ayah (ghallaqat came in the form for multiplying the action), al-Zamakhshari in "al-Kashshaf", and Ibn 'Ashur in "al-Tahrir wa al-Tanwir" (the doubling conveys the intensity and force of the action).
 quiz: The doubled letter in ghallaqat points to: | *Doing it many times and with great force | That the door was broken | That she closed it quietly
 ---
 *Aghlaqa* (أغلق) is an ordinary verb: he shut the door, and that's that.
@@ -347,7 +347,7 @@ title: “It is my staff”
 hook: Allah asked Moses a question whose answer was one word. Moses replied with four sentences. Why did he go on so long?
 level: istinbat
 v: 20:17-18 | وَمَا تِلْكَ بِيَمِينِكَ يَا مُوسَى قَالَ هِيَ عَصَايَ [أَتَوَكَّأُ عَلَيْهَا وَأَهُشُّ بِهَا عَلَى غَنَمِي وَلِيَ فِيهَا مَآرِبُ أُخْرَى]
-src: al-Zamakhshari in "al-Kashshaf" on the ayah, and al-Qurtubi in his tafsir (he lengthened the answer because he relished being addressed).
+src: al-Zamakhshari in "al-Kashshaf" on the ayah, al-Biqa'i in "Nazm al-Durar" (he drew the answer out, taking comfort in the delight of being addressed), and al-Alusi in "Ruh al-Ma'ani".
 ---
 Moses (Musa, peace be upon him) was standing in the sacred valley, and Allah was speaking to him. Then came the question: {{20:17|And what is that in your right hand, O Moses}}?
 
