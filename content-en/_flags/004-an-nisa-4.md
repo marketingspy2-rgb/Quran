@@ -1,0 +1,12 @@
+- [hadith] Opening: the Prophet ﷺ saying to Ibn Mas'ud «حسبك الآن» rendered "That is enough for now", with tears in his eyes (from Episode 3).
+- [ruling] 4:58 trusts: al-Sa'di's definition and "positions of authority, wealth, and secrets"; the three bold list items kept as plain bold English.
+- [ruling] 4:59 obeying those in authority: al-Sa'di "on the condition that they do not command disobedience to Allah ... no obedience to a created being in disobedience to the Creator", and "perhaps this is the secret behind leaving out the verb". The point survives in Saheeh's English ("obey" twice, not before "those in authority"). "If you disagree, the judge is the Qur'an and the Sunnah": translated as is.
+- [term] 4:60 *Taghut* left as in Saheeh, not glossed (the Arabic does not explain it).
+- [attribute] 4:65 "And then an oath. Allah swears by Himself" (the Arabic «الله يحلف بنفسه») for "by your Lord": translated literally.
+- [aqidah] 4:65: belief requires referring to the Prophet's judgment, no resentment and full submission; al-Sa'di "not enough until the discomfort and tightness leave their hearts". Translated as is.
+- [term] 4:69 *siddiqin* glossed with Saheeh's "steadfast affirmers of truth".
+- [ruling] 4:71-76 fighting: editorial note "the rulings of jihad are determined by the scholars and those in authority ... needs review" kept.
+- [aqidah] 4:78-79: "the good and the bad are all by Allah's decree"; al-Sa'di "because of your sins and what you have earned, and what Allah pardons is more"; "blame no one but yourself". Translated as is. The Arabic says «وقبلها بآية» (one ayah before 4:79), rendered "just before that, in the previous ayah".
+- [other] 4:72-73 the one who lags behind: his words «الحمد لله إني ما رحت» rendered "praise be to Allah that I didn't go!".
+- [ruling] 4:83 spreading unverified news; 4:85 intercession = helping in a matter (al-Sa'di); 4:86 returning the greeting with a better one, Arabic greetings transliterated and translated.
+- [other] Unmarked «» quotes made tokens: 4:36, 1:7, 4:93, 4:94, and all prose repeats of 4:58-87. Bold list items in the 4:65 list dropped their bold because they are tokens.

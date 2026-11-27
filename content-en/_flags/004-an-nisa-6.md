@@ -1,0 +1,14 @@
+- [aqidah] 4:116 and the remark that it repeats 4:48 ("Episode 3"): translated as is.
+- [other] 4:119 list: al-Sa'di's *bahirah, sa'ibah, wasilah, ham* kept in transliteration with a short gloss ("the camels the idol-worshippers marked and set free in honor of their idols"); bold of list items dropped because they are verse tokens.
+- [ruling] 4:128 (settlement when a wife fears her husband's *nushuz*): the Arabic word *nushuz* named and Saheeh's "contempt" noted; al-Sa'di "the woman gives up some of the rights her husband owes her, in a way that lets her stay with her husband"; and his general rule that settlement in any dispute is good. Translated as is.
+- [hadith] Sawdah bint Zam'ah giving her day to 'A'ishah: in-text attribution "Abu Dawud and al-Tirmidhi, al-Albani graded it sahih; giving her day is in Sahih al-Bukhari", plus the editorial note "Abu Dawud al-Tayalisi and others ... needs review", and the source line says Ibn Kathir. The attributions disagree with each other (Abu Dawud vs Abu Dawud al-Tayalisi); all kept as in the Arabic.
+- [ruling] 4:129: justice between wives in love is not possible; "justice in food, and housing, and time, that you do own"; al-Sa'di "justice would require having exactly equal love". 4:130 separation. Translated as is.
+- [term] 4:131 *taqwa* glossed "being mindful of Allah and fearing Him".
+- [ruling] 4:135 testimony even against yourself and parents, not favoring rich or poor. *qawwamin* explained as an intensive form (*fa''al* pattern: doing it over and over); the pattern name is my brief addition to explain al-Sa'di's "intensive form".
+- [other] Editorial note on the word order of 4:135 vs 5:8 ("needs documenting") kept.
+- [aqidah] 4:137 al-Sa'di: "if they ... return to faith ... Allah forgives them, even if their apostasy was repeated"; and "Even if you slipped a thousand times, and repented a thousand times. Allah accepts you." Translated as is.
+- [ruling] 4:140: sitting silently with those mocking the ayahs; al-Sa'di "the one who is content with a sin is like the one who commits it"; "he objects if he can, and otherwise he gets up and leaves". Translated as is.
+- [attribute] 4:142 "the hypocrites [think to] deceive Allah, but He is deceiving them": Saheeh token only, no comment in the Arabic.
+- [aqidah] 4:145 al-Sa'di: hypocrites "beneath all the other disbelievers" because they "added cunning and deception". Translated as is.
+- [arabic] 4:129 *ka-l-mu'allaqah* (Saheeh "hanging") and 4:143 *mudhabdhabin* (Saheeh "wavering") named in transliteration for the images the Arabic draws.
+- [other] Unmarked «» quotes made tokens: 4:94, 4:105, 4:3 (twice), 5:8, 6:68, 4:148, 4:157, and all prose repeats of 4:116-147. The prose quote of the forgiveness ayah given as 4:116 (this section), not 4:48.
