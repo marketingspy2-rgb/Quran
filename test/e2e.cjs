@@ -507,7 +507,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     // the first visible link (on the map, pins open a card instead of the entry)
     // التفسير الموضوعي lists topics first: open the first one
     await page.waitForSelector(`#extra a[href^="#${s}/"]`);
-    if (await page.locator(`#extra a[href^="#${s}/t/"]`).count()) { await page.locator(`#extra a[href^="#${s}/t/"]`).first().click(); await page.waitForSelector('#extra .md-road'); }
+    // أسئلة تدبّرية lists questions first, the same way
+    for (const k of ['t', 'q']) if (await page.locator(`#extra a[href^="#${s}/${k}/"]`).count()) { await page.locator(`#extra a[href^="#${s}/${k}/"]`).first().click(); await page.waitForSelector('#extra .md-road'); break; }
     const link = page.locator(`#extra a[href^="#${s}/e/"]:not(.x-pin):not(.sr-dot)`).first();
     await link.waitFor(); await link.click();
     await page.waitForSelector('#extra .x-entry').catch(e => { throw new Error(s + ' at ' + page.url() + ': ' + e.message); });
@@ -531,6 +532,20 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.waitForSelector('#kwAfter:not([hidden])');
   assert.ok(await page.$('#kwG1 .kw-opts button.the'), 'the right ending is shown after a guess');
   await shot(page, '32-khawatim-play');
+  // أسئلة تدبّرية: a question's road, a step opens behind «فكّر قبل ما تكمل», and a question's inventory filters by tag
+  if (extraIds.includes('asila')) {
+    await page.goto(base + '#asila'); await page.click('#extra .tq-tile');
+    await page.waitForSelector('#extra .tq-road a'); await page.click('#extra .tq-road li:last-child a');
+    await page.waitForSelector('#extra .x-entry.tq-closed #tqOpen');
+    await page.fill('#tqNote', 'جوابي قبل ما أقرأ'); await page.click('#tqOpen');
+    await page.waitForSelector('#extra .x-entry:not(.tq-closed) .tq-you');
+    assert.ok((await page.textContent('#tqMine')).includes('جوابي'), 'what you wrote comes back under «وأنت؟»');
+    await shot(page, '33-asila-step');
+    const j = await page.$('#extra a[href^="#asila/j/"]');
+    if (j) { await j.click(); await page.waitForSelector('#extra .tq-v'); const n = await page.$$eval('#extra .tq-v', l => l.length);
+      await page.click('#extra .tq-tags button[data-c="0"]'); const m = await page.$$eval('#extra .tq-v:not([hidden])', l => l.length);
+      assert.ok(m > 0 && m <= n, 'a tag filters the inventory'); await shot(page, '34-asila-jard'); }
+  }
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
   if (extraIds.includes('places')) {
     await page.goto(base + '#places'); await page.waitForSelector('#xMap .x-pin');
