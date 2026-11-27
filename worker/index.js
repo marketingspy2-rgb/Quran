@@ -7,7 +7,10 @@
 //   Reading them is open to anyone who can open the app. Writing needs a short-lived token that
 //   POST /api/unlock hands out only for the right PIN (secret EDITOR_PIN). The PIN never reaches
 //   the browser's storage, only the token does.
-// Bindings: APP (KV). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
+// - Teacher accounts, kits and the virtual class: worker/class.js (D1 binding DB, optional).
+// Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
+
+import { classApi } from './class.js';
 
 const enc = new TextEncoder();
 const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
@@ -162,6 +165,7 @@ export default {
         return (req.headers.get('Accept') || '').includes('text/html') || p === '/' ? loginPage(false) : new Response('login', { status: 401, headers: SEC });
       }
     }
+    if (/^\/api\/(t|c|kit)\//.test(p)) return classApi(req, env, url);
     if (p.startsWith('/api/')) return api(req, env, url);
     if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('method', { status: 405 });
     return serveFile(req, env, decodeURIComponent(p));

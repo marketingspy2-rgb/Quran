@@ -15,6 +15,7 @@ import { buildKids } from './kids.mjs';
 import { buildWords } from './words.mjs';
 import { loadLataif } from './lataif.mjs';
 import { loadExtra } from './extra.mjs';
+import { loadTeacher } from './teacher.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -189,8 +190,16 @@ function build() {
   const extraData = JSON.stringify(extra.hub);
   for (const x of extra.hub) console.log(`  ${x.id}: ${x.n} entries`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + (EN ? '' : '\n' + rd('src/kids.css'));
-  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + (EN ? '' : rd('src/kids.js') + '\n') + rd('src/app.js');
+  // وضع المعلم: one lesson file per surah, checked against its story; the shell gets a small index.
+  const teacher = loadTeacher(root);
+  if (teacher.problems.length) throw new Error(`content/teacher: ${teacher.problems.length} problems:\n  ${teacher.problems.join('\n  ')}`);
+  fs.mkdirSync(path.join(out, 'teacher'), { recursive: true });
+  for (const [s, L] of Object.entries(teacher.files)) { fs.writeFileSync(path.join(out, 'teacher', `${s}.json`), JSON.stringify(L)); files.push(`teacher/${s}.json`); }
+  const teacherData = JSON.stringify(teacher.index);
+  console.log(`  teacher: ${teacher.index.length} lessons`);
+
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + (EN ? '' : '\n' + rd('src/kids.css'));
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + (EN ? '' : rd('src/kids.js') + '\n') + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.
@@ -205,7 +214,7 @@ function build() {
   if (EN) { try { new vm.Script(js); } catch (e) { throw new Error(`English edition: the page script does not compile after the i18n swaps (check quotes in i18n/en/*.js.json): ${e.message}`); } }
   const data = JSON.stringify(index);
   const glossData = JSON.stringify(gloss);
-  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + teacherData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
   let shell = rd('src/index.html')
     .replace('/*CSS*/', () => css)
@@ -216,6 +225,7 @@ function build() {
     .replace('"__WONDERS__"', () => wonDataX)
     .replace('"__LATAIF__"', () => lataifDataX)
     .replace('"__EXTRA__"', () => extraDataX)
+    .replace('"__TEACHER__"', () => teacherData)
     .replace('__VERSION__', version);
   if (EN) {
     // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).

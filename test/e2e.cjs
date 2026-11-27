@@ -14,8 +14,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 
 (async () => {
   // The app runs behind its own Worker, as it does online: built files from dist/, explanations kept in a test KV.
-  const { startServer } = await import('./worker-server.mjs');
-  const server = await startServer({ dir, env: { EDITOR_PIN: PIN } });
+  const { startServer, memoryD1 } = await import('./worker-server.mjs');
+  const server = await startServer({ dir, env: { EDITOR_PIN: PIN, DB: await memoryD1() } });
   const base = server.url;
   const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 2 });
@@ -467,7 +467,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   const newFiles = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).map(f => f.slice(0, -5));
   const ulumHave = newFiles.filter(x => ulumIds.includes(x));
   const hubNew = newFiles.length - ulumHave.length + (ulumHave.length ? 1 : 0);
-  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 6 + hubNew, 'the five first sections, ركن الصغار, plus every new one on the hub (the sciences of the Quran as one card)');
+  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 7 + hubNew, 'the five first sections, teacher mode, ركن الصغار, and every new one on the hub (the sciences of the Quran as one card)');
   assert.ok(await page.$$eval('#secGrid .sec-shelf', l => l.length) >= 3, 'the hub is split into shelves');
   await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
   await page.click('#ltHome');
@@ -592,6 +592,43 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
       if (await page.$('#extra .u-petal')) { await page.click('#extra .u-petal'); await page.waitForSelector('#extra .u-petal.on'); }
     }
   }
+
+  // Visitor journey: today's session, the notebook and the map
+  await page.goto(base + '#jalsa'); await page.waitForSelector('#rihla .rh-fig');
+  await shot(page, '50-jalsa');
+  await page.goto(base + '#daftar'); await page.waitForSelector('#rihla .rh-notes, #rihla .rh-empty');
+  await page.goto(base + '#khareeta'); await page.waitForSelector('#rihla .rh-head');
+  // Teacher mode: lesson list, a lesson plan, screen mode, the team quiz, a worksheet and the term plan
+  await page.goto(base + '#teacher'); await page.waitForSelector('#teacher a[href="#teacher/l/78"]');
+  assert.strictEqual(await page.locator('#teacher a[href^="#teacher/l/"]').count() >= 37, true, 'all 37 lessons listed');
+  await page.goto(base + '#teacher/l/114'); await page.waitForSelector('#teacher .tc-words', { state: 'attached' });
+  await page.goto(base + '#teacher/show/114'); await page.waitForSelector('.tv-s');
+  await page.keyboard.press('ArrowLeft'); await page.waitForTimeout(300);
+  await page.goto(base + '#teacher/quiz/114'); await page.waitForSelector('.qz-opts');
+  await page.goto(base + '#teacher/print/114/work'); await page.waitForSelector('.pp-wrap');
+  await page.goto(base + '#teacher/plan'); await page.waitForSelector('#teacher .tc-week');
+  await shot(page, '51-teacher-plan');
+  // Teacher account: sign up (recovery code shown once), a kit with a hidden part and an own card, a class a student joins
+  await page.goto(base + '#teacher/me'); await page.waitForSelector('#clAuth');
+  await page.fill('#clAuth [name=email]', 'teacher@school.test'); await page.fill('#clAuth [name=password]', 'long enough pw');
+  await page.click('#clAuth button.primary'); await page.waitForSelector('.cl-code');
+  await page.check('#clSaved'); await page.click('#clGo'); await page.waitForSelector('#clNewClass');
+  await page.goto(base + '#teacher/kit/new/105'); await page.waitForSelector('.cl-parts');
+  await page.click('.cl-part[data-id="events"] [data-hide]'); await page.click('#kAdd');
+  await page.fill('.cl-part.own [data-t]', 'نشاط رسم'); await page.click('#kSave'); await page.waitForSelector('#kShare');
+  const kitId = page.url().split('/kit/')[1];
+  await page.goto(base + '#teacher/use/' + kitId); await page.waitForSelector('#teacher .tc-seg.c-own');
+  assert.strictEqual(await page.locator('#teacher .tc-seg').count(), 7, 'one part hidden, one of the teacher\'s added');
+  await page.goto(base + '#teacher/class/new/105'); await page.waitForSelector('#clCN'); await page.click('#clCN button'); await page.waitForSelector('.cl-big');
+  const classCode = (await page.textContent('.cl-big')).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g, '');
+  const sctx = await browser.newContext({ ...devices['iPhone 13'] }); const sp = await sctx.newPage();
+  sp.on('pageerror', e => errors.push('student: ' + e.message));
+  await sp.goto(base + '#fasl/' + classCode); await sp.waitForSelector('#clJoin');
+  await sp.fill('#clJoin [name=nick]', 'نورة'); await sp.click('#clJoin button'); await sp.waitForSelector('#clWrite');
+  await sp.fill('#clWrite textarea', 'فكرة من الطالب'); await sp.click('#clWrite button'); await sp.waitForSelector('.cl-entry.mine');
+  await sctx.close();
+  await page.waitForSelector('.cl-entry', { timeout: 12000 });
+  await shot(page, '52-teacher-class');
 
   // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
   const locked = await startServer({ dir, env: { EDITOR_PIN: PIN, APP_PASSWORD: 'test-pass' } });
