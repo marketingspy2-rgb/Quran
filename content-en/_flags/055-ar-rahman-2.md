@@ -1,0 +1,10 @@
+- [attribute] hadith of Abu Musa "nothing stands between the people and their looking at their Lord ... except the cloak of grandeur over His Face": rendered literally ("the cloak of grandeur over His Face"), no interpretation; the Arabic's own editorial note kept.
+- [attribute] al-Sa'di "He feared his Lord and His standing over him" (قيامه عليه) and the prose "Allah is standing over you right now, seeing you": rendered literally.
+- [aqidah] Ibn Kathir "one of the clearest proofs that the jinn enter Paradise if they believe and are mindful of Allah": translated directly; "اتقوا" rendered "are mindful of Allah".
+- [other] description of the women of Paradise (55:56, 55:58, 55:70-74, qasirat/maqsurat): translated plainly and modestly; the Arabic's editorial note on presentation kept.
+- [term] *ihsan* in 55:60: Saheeh "good" hides the point (doing good, and doing it in the best way); kept the token and added "The word Saheeh International renders as 'good' here is *ihsan*...". Same for "those who do *ihsan*" (المحسنين).
+- [term] *al-muqarrabun* "those brought near", *ashab al-yamin* "the companions of the right", *al-sabiqun* "the forerunners" (from Al-Waqi'ah), hadith qudsi, *fadhlakah* (summing-up): glossed briefly.
+- [hadith] "Hold fast to 'O Owner of Majesty and Honor'" (ألظوا): translated by meaning; Ibn Kathir's gloss and the Arabic's note on al-Tirmidhi's weak grading kept. "O Allah, You are al-Salam..." (Muslim) and the tent hadith (al-Bukhari) translated by meaning.
+- [arabic] *afnan*, *istabraq*, *jana / dan*, *mudhammatan*, *naddakhatan*, *rafraf / 'abqari*, *tabaraka*: transliterated where the Arabic explains the word; the explanations given in prose next to the Saheeh tokens.
+- [other] Ibn Kathir's sentence contains «وعلم أن الآخرة خير وأبقى», rendered as token 87:17; the un-marked quotes 55:8, 55:22, 55:26, 55:27, 55:47 (refrain right after 55:46), 54:55 and 54:17 (Al-Qamar's refrain, first occurrence) were made tokens.
+- [other] The Arabic says "بعد إحدى وثلاثين مرة من السؤال" (the refrain 31 times): kept as is.

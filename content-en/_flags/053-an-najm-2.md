@@ -1,0 +1,12 @@
+- [ruling] "What about what others do for me?" (53:39): whether supplication, charity and gifted Qur'an recitation reach the dead; Ibn Kathir's consensus on supplication and charity, al-Shafi'i's deduction that gifted recitation does not reach, al-Sa'di's counter-view ("is open to question") with his gift analogy: all translated faithfully, the Arabic's editorial note kept.
+- [ruling] prostration of recitation at the end of An-Najm: "the Sunnah is that you prostrate" kept as in the Arabic; *sajdat al-tilawah* transliterated.
+- [aqidah] al-Sa'di "the people of the Fire will enter the Fire with their hearts full of praise for their Lord": translated directly.
+- [hadith] "Whoever is slowed down by his deeds will not be sped up by his lineage" (Muslim), "When a person dies, his deeds are cut off except for three" (Muslim), the prostration hadith of Ibn 'Abbas (al-Bukhari, "the jinn and mankind prostrated with him"), and the al-Muttalib ibn Abi Wada'ah report (*hasan*, glossed): translated by meaning.
+- [arabic] *al-muntaha*: Saheeh "the finality" (53:42) vs "the Utmost Boundary" (53:14); added "it is the same Arabic word" so the link holds.
+- [arabic] *ahwa* (53:53 "hurled down") / *hawa* (53:1 "descends"): Saheeh uses different English words; explained "the same root".
+- [arabic] *aqna* (53:48): Saheeh "suffices"; al-Sa'di's explanation (possessions to keep) given after "which Saheeh renders 'suffices'".
+- [arabic] *samidun* (53:61): Saheeh "proudly sporting"; the views (singing, turning away, heedless) given in prose.
+- [arabic] Ibn 'Ashur's point on *huwa* in *wa annahu huwa*: Saheeh's "it is He who" (53:43, 44, 48, 49) vs "He creates" (53:45) happens to show it; transliterated and explained.
+- [arabic] 53:55 "your Lord" singular vs 55:13 dual: English cannot show it; explained "singular in the Arabic, speaking to one person".
+- [other] al-Sa'di «ومع هذا؛ فهو يزكي نفسه» rendered "he claims purity for himself" to match the token {{53:32|So do not claim yourselves to be pure}}. Un-marked quotes made tokens: 53:17, 53:32, 53:18, 53:24, 53:14, 53:1, 53:16, 55:13, 54:1, 52:49, and 53:36-37 for «صحف موسى وإبراهيم».
+- [term] fiqh, *al-Jahiliyyah*, *al-dahr*, *hasan* glossed briefly.
