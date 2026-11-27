@@ -10,7 +10,7 @@
     const [s, a] = el.dataset.saheeh.split(':'), [x, y] = String(a).split('-').map(Number);
     const v = await surah(+s);
     if (!v) { delete el.dataset.saheehDone; return; }
-    const t = []; for (let k = x; k <= (y || x); k++) if (v[k - 1]) t.push(v[k - 1]);
+    const t = []; for (let k = x; k <= (y || x); k++) if (v[k - 1]) t.push((y && y > x ? '(' + k + ') ' : '') + v[k - 1]);
     el.textContent = t.join(' ');
     el.title = 'Saheeh International, ' + s + ':' + a;
   }
