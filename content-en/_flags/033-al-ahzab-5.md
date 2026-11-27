@@ -1,0 +1,12 @@
+- [ruling] 33:49 divorce before consummation (no *'iddah*, the gift of provision *mut'ah*, half the dowry): translated as is, with the Arabic's note that the fiqh details need a specialist.
+- [ruling] 33:50-52 rulings special to the Prophet ﷺ (a woman giving herself without dowry, not being obliged to divide time equally, no further marriages): translated faithfully; "those your right hand possesses" left as Saheeh has it, without explanation, as the Arabic does (its Sources note says this was deliberately left undetailed).
+- [hadith] "O Allah, this is my division in what I control...": grading kept exactly (Ibn Kathir: chain authentic; al-Tirmidhi: more likely mursal; al-Albani: da'if), terms glossed.
+- [hadith] 'A'ishah, "did not die until women were made lawful for him" (al-Tirmidhi 3216, chain authentic) as the view that 33:52 was abrogated: kept in the Arabic's bracketed note.
+- [attribute] al-Sa'di: "Allah, who has always been *shakur*, Appreciative" (thanking the wives): rendered literally.
+- [attribute] *salah* of Allah upon the Prophet = His praise in the highest assembly (Ibn Kathir's explanation): rendered literally; Saheeh "confers blessing" kept in tokens, prose uses "send blessings".
+- [attribute] 33:57 "those who abuse Allah": the Arabic explains offending Allah vs harming Him with the hadith qudsi "The son of Adam offends Me: he curses time" (al-Bukhari); rendered "offends", with the Arabic's distinction "offense is one thing, harm is another". Please check the wording.
+- [hadith] "May his nose be rubbed in the dust..." (al-Tirmidhi, hasan gharib): idiom kept literally because the Arabic explains it; grading note kept.
+- [ruling] 33:59 *jalabib* and whether covering the face is included: al-Sa'di's "they cover their faces and chests" translated, with the Arabic's note on the well-known difference of opinion.
+- [term] *mahram* glossed ("close relatives whom a woman can never marry"); *hijab* rendered "partition" as Saheeh; *murjifun* glossed; taqwa glossed once; *tashahhud* glossed.
+- [other] 33:58 applied to online comments and rumors: the writer's reflection, translated as is.
+- [other] uncited quotes made into tokens: 4:129, 33:43, 33:6, 33:12, and phrases of 33:49-62.
