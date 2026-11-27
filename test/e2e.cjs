@@ -467,7 +467,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   const newFiles = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).map(f => f.slice(0, -5));
   const ulumHave = newFiles.filter(x => ulumIds.includes(x));
   const hubNew = newFiles.length - ulumHave.length + (ulumHave.length ? 1 : 0);
-  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 5 + hubNew, 'the five first sections plus every new one on the hub (the sciences of the Quran as one card)');
+  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 6 + hubNew, 'the five first sections, teacher mode, and every new one on the hub (the sciences of the Quran as one card)');
   assert.ok(await page.$$eval('#secGrid .sec-shelf', l => l.length) >= 3, 'the hub is split into shelves');
   await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
   await page.click('#ltHome');
@@ -592,6 +592,22 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
       if (await page.$('#extra .u-petal')) { await page.click('#extra .u-petal'); await page.waitForSelector('#extra .u-petal.on'); }
     }
   }
+
+  // Visitor journey: today's session, the notebook and the map
+  await page.goto(base + '#jalsa'); await page.waitForSelector('#rihla .rh-fig');
+  await shot(page, '50-jalsa');
+  await page.goto(base + '#daftar'); await page.waitForSelector('#rihla .rh-notes, #rihla .rh-empty');
+  await page.goto(base + '#khareeta'); await page.waitForSelector('#rihla .rh-head');
+  // Teacher mode: lesson list, a lesson plan, screen mode, the team quiz, a worksheet and the term plan
+  await page.goto(base + '#teacher'); await page.waitForSelector('#teacher a[href="#teacher/l/78"]');
+  assert.strictEqual(await page.locator('#teacher a[href^="#teacher/l/"]').count() >= 37, true, 'all 37 lessons listed');
+  await page.goto(base + '#teacher/l/114'); await page.waitForSelector('#teacher .tc-words', { state: 'attached' });
+  await page.goto(base + '#teacher/show/114'); await page.waitForSelector('.tv-s');
+  await page.keyboard.press('ArrowLeft'); await page.waitForTimeout(300);
+  await page.goto(base + '#teacher/quiz/114'); await page.waitForSelector('.qz-opts');
+  await page.goto(base + '#teacher/print/114/work'); await page.waitForSelector('.pp-wrap');
+  await page.goto(base + '#teacher/plan'); await page.waitForSelector('#teacher .tc-week');
+  await shot(page, '51-teacher-plan');
 
   // With a reader password, nothing opens before it (fonts aside), and the right one lets you in
   const locked = await startServer({ dir, env: { EDITOR_PIN: PIN, APP_PASSWORD: 'test-pass' } });
