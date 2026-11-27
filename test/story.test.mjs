@@ -177,3 +177,11 @@ test('every illustration in content/illustrations.json finds its story, file and
   const art = loadIllustrations(loadStories());
   assert.ok(Object.values(art).flat().length >= 1);
 });
+
+test('an illustration can open a section by its exact heading', async () => {
+  const { placeFigures } = await import('../scripts/story.mjs');
+  const s = parseStory('# الإخلاص\n\nقصة.\n\n## البداية\n\nفقرة عن البداية.\n\n## النهاية\n\nفقرة.', '112-al-ikhlas.md');
+  const [f] = placeFigures(s, [{ file: 'x.webp', heading: 'البداية', alt: 'وصف' }]);
+  assert.strictEqual(s.paras[f.at].k, 'h');
+  assert.throws(() => placeFigures(s, [{ file: 'x.webp', heading: 'البدا', alt: 'وصف' }]), /matches 0/);
+});
