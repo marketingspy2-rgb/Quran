@@ -10,3 +10,4 @@
 - [other] 17.tadabbur: Job's oath concerning his wife (38:44) only summarized as in the Arabic, no details added.
 - [other] 28.tadabbur: al-Khidr named as in the Arabic, no added description (Saheeh's bracket spelling in 18:72/75 not used).
 - [term] 4.tadabbur, 6.tadabbur: التقوى rendered "taqwa (mindfulness of Allah)"; 12.tadabbur الخشوع rendered "humility (*khushu'*)".
+- [aqidah] 14.tadabbur: al-Muyassar's «الله يعلم علمًا ظاهرًا للخلق» (29:3) rendered "Allah knows, with a knowledge made manifest to creation"; an earlier "comes to know" was removed on review since it could suggest knowledge that is new to Allah.

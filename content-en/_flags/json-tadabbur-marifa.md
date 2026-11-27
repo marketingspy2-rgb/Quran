@@ -10,3 +10,5 @@
 - [arabic] 1.tadabbur, 14.tadabbur, 16.tadabbur: points about single words («قل», «شيئا», «فيكون») rendered by quoting the English word and explaining.
 - [term] 18.tadabbur and 19.tadabbur: الودود rendered as Saheeh "the Affectionate", المودة "affection (mawaddah)"; istighfar / tawbah glossed.
 - [other] 17.tadabbur: al-Sa'di's "Allah loves the names and loves whoever loves them, memorizes them and searches out their meanings", translated as is.
+- [attribute] 18.tadabbur: «وهو بالمرصاد للظالمين» first rendered "He lies in wait for the wrongdoers"; on review changed to "He keeps watch over the wrongdoers" (closer to Saheeh 89:14 "in observation"). Reviewer to confirm wording.
+- [attribute] 29.tadabbur: «أحاط به علمه وجرى به قلمه» rendered "His knowledge has encompassed it and His Pen has written it", literal.
