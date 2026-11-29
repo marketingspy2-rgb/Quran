@@ -10,6 +10,8 @@ import { WAVE4, KEEP4, checkWave4, khatmaFiles } from './wave4.mjs';
 const W4 = new Set(WAVE4.map(x => x.id));
 import { WAVE5, KEEP5, checkWave5, finishWave5 } from './wave5.mjs';
 const W5 = new Set(WAVE5.map(x => x.id));
+import { WAVE6, KEEP6, checkWave6, finishWave6 } from './wave6.mjs';
+const W6 = new Set(WAVE6.map(x => x.id));
 
 // What the hub and each section's home show. groups: [key, title, hue, line].
 export const EXTRA = [
@@ -36,6 +38,8 @@ export const EXTRA = [
   ...WAVE4,
   // The fifth wave (scripts/wave5.mjs).
   ...WAVE5,
+  // The sixth wave (scripts/wave6.mjs).
+  ...WAVE6,
 ];
 const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
@@ -48,7 +52,7 @@ const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم'
 // The four Sunan are allowed only for the names of Allah that Ibn Uthaymeen gathered from the Sunna (أسماء الله الحسنى، من السنة).
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 // Fields each section may ship besides the common ones.
-const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
@@ -78,6 +82,8 @@ export function loadExtra(root) {
     const file = path.join(root, 'content/extra', sec.id + '.json');
     // a section ships only with its content file (so a build can leave a section out by leaving its file out)
     if (!fs.existsSync(file)) continue;
+    // a section not translated yet stays out of the English edition
+    if (sec.arOnly && process.env.QISAS_LANG === 'en') continue;
     const err = m => { throw new Error(`content/extra/${sec.id}.json: ${m}`); };
     const items = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
     const ids = new Set(), groups = new Set(sec.groups.map(g => g[0]));
@@ -122,6 +128,7 @@ export function loadExtra(root) {
       }
       if (W4.has(sec.id)) Object.assign(x, checkWave4(sec.id, e, q, all, err));
       if (W5.has(sec.id)) Object.assign(x, checkWave5(sec.id, e, q, all, err));
+      if (W6.has(sec.id)) Object.assign(x, checkWave6(sec.id, e, q, all, err));
       return x; // e.flag (for the reviewer) is left out on purpose
     });
     // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
@@ -142,6 +149,8 @@ export function loadExtra(root) {
     files[sec.id] = { names: NAMES, groups: sec.groups, items: out, ayat };
     // أسئلة تدبّرية: its steps in order, its shelves, and the verse inventories of some questions in a file of their own.
     if (W5.has(sec.id)) { const w = finishWave5(root, sec, out, q, err, NAMES); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
+    // الوعود الربانية: the inventory of every promise in a file of its own, the count, and the root و ع د accounted for.
+    if (W6.has(sec.id)) { const w = finishWave6(root, sec, out, q, err, NAMES); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
     // المكي والمدني and رحلة النزول draw all 114 surahs (Meccan or Medinan, and the common revelation order);
     // الحروف المقطعة its 29 openings; مناهج المفسرين its «عدسات» (one verse through several books).
     if (sec.id === 'makki' || sec.id === 'nuzul') files[sec.id].meta = JSON.parse(fs.readFileSync(path.join(root, 'data/surah-meta.json'), 'utf8'));
