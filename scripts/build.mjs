@@ -10,6 +10,7 @@ import { parseStory, parsePages, parseStoryEn, renderStory, renderSources, place
 import { translateSource, leftovers } from './i18n.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
+import { makeLocator, annotateVerses } from './share.mjs';
 import { buildProphets } from './prophets.mjs';
 import { buildKids } from './kids.mjs';
 import { buildWords } from './words.mjs';
@@ -98,12 +99,17 @@ function build() {
   const art = loadIllustrations(stories, croot);
   if (EN) for (const list of Object.values(art)) for (const f of list) f.dir = '../illustrations/';
   const glossUsed = {};
+  const locate = EN ? null : makeLocator(JSON.parse(fs.readFileSync(path.join(root, 'content/words/quran.json'), 'utf8')).ayahs);
+  let versesSeen = 0, versesFound = 0;
   const index = [];
   const files = [];
   for (const s of stories) {
     const narrFile = path.join(croot, 'content/narration', s.file.replace(/\.md$/, '.json'));
     const narration = fs.existsSync(narrFile) ? JSON.parse(fs.readFileSync(narrFile, 'utf8')) : null;
-    const { html, report } = renderStory(s, narration, glossary, art[s.slug] || []);
+    const r0 = renderStory(s, narration, glossary, art[s.slug] || []), report = r0.report;
+    // Share cards: each quoted verse points to its place in the mushaf (data-a), so a card prints the mushaf text.
+    let html = r0.html;
+    if (locate) { const a = annotateVerses(html, locate, s.num); html = a.html; versesSeen += a.seen; versesFound += a.found; }
     for (const id of report.glossed) (glossUsed[id] = glossUsed[id] || []).push(s.slug);
     if (narration) {
       const ratio = report.matched / report.words;
@@ -127,6 +133,10 @@ function build() {
     index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, ...(s.pg ? { pg: s.pg } : {}), juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
   }
 
+  if (locate) {
+    console.log(`  share cards: ${versesFound}/${versesSeen} quoted verses found in the mushaf`);
+    if (versesFound < versesSeen * 0.98) throw new Error(`share cards: only ${versesFound}/${versesSeen} verses found in the mushaf text`);
+  }
   // Every glossary word must show up somewhere, or its match/surahs are wrong (or the story already explains it).
   const unused = glossary.filter(g => !glossUsed[g.id]).map(g => g.id);
   if (unused.length) throw new Error(`glossary words never marked: ${unused.join(', ')}. Fix "match"/"surahs", or drop the word if the story explains it.`);
@@ -200,8 +210,8 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + (EN ? '' : '\n' + rd('src/kids.css'));
-  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + (EN ? fs.readFileSync(path.join(root, 'i18n/en/stubs.js'), 'utf8') + '\n' : rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + rd('src/kids.js') + '\n') + rd('src/app.js');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + (EN ? '' : '\n' + rd('src/kids.css') + '\n' + rd('src/share.css'));
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + (EN ? fs.readFileSync(path.join(root, 'i18n/en/stubs.js'), 'utf8') + '\n' : rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + rd('src/kids.js') + '\n' + rd('src/vendor/qrcode.js') + '\n' + rd('src/share.js') + '\n') + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.

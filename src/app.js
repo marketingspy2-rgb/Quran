@@ -327,6 +327,7 @@ async function openStory(s) {
     if (v.length === 1 && !el.classList.contains('end') && el.textContent.replace(v[0].textContent, '').trim().replace(/[.،:؛!؟«»"\s]/g, '') === '') el.classList.add('ayah');
   });
   applyNotes();
+  decorateStory(s, body);
   body.classList.remove('loading');
   if (Date.now() - notesAt > 60000) loadNotes();
   if (resumeAt > 0.01) requestAnimationFrame(() => { const h = root; scrollTo(0, resumeAt * (h.scrollHeight - h.clientHeight)); });
@@ -338,6 +339,52 @@ async function openStory(s) {
     } catch (e) { /* reading still works without audio */ }
   }
 }
+
+// ---------- share cards (src/share.js) ----------
+// Under every verse moment and on every picture of a story: a «بطاقة» button. The story's share button opens
+// a ready series built from the story itself: its opening, its pictures and verse moments, and its closing line.
+const HAS_SHARE = typeof SHARE !== 'undefined';
+const storyCtx = s => ({ num: s.num, link: s.slug, label: 'من قصة سورة ' + s.name, src: 'قصة سورة ' + s.name });
+function verseNear(el) {
+  for (let n = el, i = 0; n && i < 4; n = n.nextElementSibling, i++) { const v = n.matches && n.matches('.v[data-a]') ? n : n.querySelector && n.querySelector('.v[data-a]'); if (v) return v.dataset.a; }
+  return null;
+}
+const figSpec = (s, f) => { const img = f.querySelector('img'), cap = f.querySelector('figcaption'); return { k: 'image', img: img.currentSrc || img.src, cap: cap ? cap.textContent : '', a: verseNear(f.nextElementSibling), ...storyCtx(s), id: 'i' + img.getAttribute('src') }; };
+const ayahSpec = (s, v) => ({ k: 'verse', a: v.dataset.a, label: 'آية', num: s.num, link: s.slug, id: 'v' + v.dataset.a });
+function decorateStory(s, body) {
+  if (!HAS_SHARE) return;
+  body.querySelectorAll('p.ayah').forEach(p => { const v = p.querySelector('.v[data-a]'); if (v) p.appendChild(SHARE.button(() => ayahSpec(s, v))); });
+  body.querySelectorAll('figure.art').forEach(f => f.appendChild(SHARE.button(() => figSpec(s, f), 'on-img')));
+  const chip = document.createElement('button');
+  chip.type = 'button'; chip.className = 'pill sh-series'; chip.textContent = 'سلسلة جاهزة للنشر';
+  chip.onclick = () => SHARE.openSeries(storySeries(s, location.href.split('#')[0] + '#' + s.slug));
+  $('rChips').appendChild(chip);
+}
+function storySeries(s, url) {
+  const body = $('rBody'), C = storyCtx(s), frames = [];
+  const first = body.querySelector('.v[data-a]');
+  frames.push({ k: 'title', label: 'قصة سورة ' + s.name, title: s.pg ? 'سورة ' + s.name + ' · صفحة ' + AR(s.pg) : s.title, text: s.sub, a: first ? first.dataset.a : null, part: null, num: s.num, link: s.slug, src: C.src, id: 's' + s.slug + '-0' });
+  const mid = [];
+  body.querySelectorAll('figure.art').forEach(f => mid.push(figSpec(s, f)));
+  body.querySelectorAll('p.ayah .v[data-a]').forEach(v => { if (v !== first && !mid.some(m => m.a === v.dataset.a)) mid.push({ ...ayahSpec(s, v), src: C.src }); });
+  // up to three moments, spread through the story
+  const pick = mid.length <= 3 ? mid : [mid[0], mid[Math.floor(mid.length / 2)], mid[mid.length - 1]];
+  frames.push(...pick);
+  const end = body.querySelector('p.end');
+  const q = end ? end.textContent.trim() : '';
+  frames.push({ k: 'end', label: 'آخر بطاقة', title: q && q.length <= 170 ? q : 'تبي القصة كاملة؟', text: 'القصة كاملة في «قصص السور». صوّر الرمز وكمّلها.', num: s.num, link: s.slug, src: C.src, id: 's' + s.slug + '-end' });
+  return { title: 'قصة ' + s.name + ' في ' + AR(frames.length) + ' ستوريات', frames, plain: { title: s.title, text: 'قصة سورة ' + s.name + ': ' + s.sub, url } };
+}
+if (HAS_SHARE) SHARE.init({
+  name: n => (SURAHS.find(g => g.num === n) || {}).name || String(n),
+  toast: m => toast(m),
+  context: node => {
+    if (view === 'read' && cur && node.closest('#rBody')) return storyCtx(bySlug[cur]);
+    const h1 = $(view) && $(view).querySelector('h1');
+    const t = h1 ? h1.textContent.trim().slice(0, 40) : '';
+    return { link: location.hash.slice(1), label: t ? 'من «' + t + '»' : 'من قصص السور', src: t ? '«' + t + '»، قصص السور' : 'قصص السور' };
+  },
+});
 
 function updateDock() {
   const s = bySlug[cur]; if (!s) return;
@@ -633,6 +680,11 @@ function openGloss(el) {
     ref = g.r; word = g.w; text = o ? o.text : g.g; src = o ? o.src : g.s + ': «' + g.q + '»';
   }
   gFrom = el;
+  if ($('gCard')) {
+    $('gCard').hidden = !HAS_SHARE;
+    const v = el.closest('.v[data-a]'), s = bySlug[cur];
+    $('gCard').onclick = () => { closeGloss(); SHARE.open({ k: 'word', label: 'معنى كلمة', word, text, src, a: v ? v.dataset.a : null, num: s ? s.num : null, link: cur || location.hash.slice(1), id: 'g' + (el.dataset.g || el.dataset.n) }); };
+  }
   $('gRef').textContent = ref + ' · مسودة';
   $('gWord').textContent = word;
   $('gWord').classList.toggle('long', word.length > 30);
@@ -919,6 +971,7 @@ $('edDel').onclick = async () => {
 $('share').onclick = async () => {
   const s = bySlug[cur]; if (!s) return;
   const url = location.href.split('#')[0] + '#' + s.slug;
+  if (HAS_SHARE && !$('rBody').classList.contains('loading')) { SHARE.openSeries(storySeries(s, url)); return; }
   if (navigator.share) { try { await navigator.share({ title: s.title, text: 'قصة سورة ' + s.name + ': ' + s.sub, url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
   try { await navigator.clipboard.writeText(url); $('copied').textContent = 'انتسخ الرابط، أرسله لمن تحب.'; }
   catch (e) { $('copied').textContent = url; }
@@ -1002,6 +1055,7 @@ function show() {
   if (player) { player.dispose(); player = null; }
   openSheet(false); closeGloss(); closeE(); $('edAdd').hidden = true;
   for (const k of VIEWS) $(k).hidden = k !== v;
+  root.dataset.view = v;
   const el = $(v); el.classList.remove('enter'); void el.offsetWidth; if (!reduce) el.classList.add('enter');
   view = v;
   cur = v === 'read' ? h : null;

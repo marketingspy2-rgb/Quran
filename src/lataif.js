@@ -262,6 +262,7 @@ async function noteScreen(id) {
   };
   $('ltShare').onclick = async () => {
     const text = `${x.title}\n«${x.quote}» (${name(e.s)} ${e.a})\n\n${x.body}\n\nالمصدر: ${[...new Set(x.src.map(s => s.n))].join('، ')}`;
+    if (typeof SHARE !== 'undefined') return SHARE.open({ k: 'note', label: 'لطيفة · ' + t.t, title: x.title, text: SHARE.excerpt(x.body), at: { s: e.s, a: e.a, q: x.quote }, num: e.s, link: 'lataif/l/' + id, src: [...new Set(x.src.map(s => s.n))].join('، '), id: 'l' + id, plain: { title: x.title, text } });
     try { if (navigator.share) await navigator.share({ title: x.title, text }); else { await navigator.clipboard.writeText(text); ctx.toast('نسخناها، الصقها وين ما تبي'); } } catch (err) {}
   };
 }
