@@ -509,7 +509,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     await page.waitForSelector(`#extra a[href^="#${s}/"]`);
     // أسئلة تدبّرية lists questions first, the same way
     for (const k of ['t', 'q']) if (await page.locator(`#extra a[href^="#${s}/${k}/"]`).count()) { await page.locator(`#extra a[href^="#${s}/${k}/"]`).first().click(); await page.waitForSelector('#extra .md-road'); break; }
-    const link = page.locator(`#extra a[href^="#${s}/e/"]:not(.x-pin):not(.sr-dot)`).first();
+    const link = page.locator(`#extra a[href^="#${s}/e/"]:not(.x-pin):not(.sr-dot):visible`).first();
     await link.waitFor(); await link.click();
     await page.waitForSelector('#extra .x-entry').catch(e => { throw new Error(s + ' at ' + page.url() + ': ' + e.message); });
     if (await page.$('#uReveal')) await page.click('#uReveal');
@@ -545,6 +545,22 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     if (j) { await j.click(); await page.waitForSelector('#extra .tq-v'); const n = await page.$$eval('#extra .tq-v', l => l.length);
       await page.click('#extra .tq-tags button[data-c="0"]'); const m = await page.$$eval('#extra .tq-v:not([hidden])', l => l.length);
       assert.ok(m > 0 && m <= n, 'a tag filters the inventory'); await shot(page, '34-asila-jard'); }
+  }
+  // الوعود الربانية: the count, the sealed «وعد اليوم», a promise's pact opens, the inventory filters, and the method page
+  if (extraIds.includes('wuud')) {
+    await page.goto(base + '#wuud'); await page.waitForSelector('#extra .wd-count .wd-bar');
+    await page.click('#wdSeal'); await page.waitForSelector('#wdEnv.open');
+    await shot(page, '35-wuud-home');
+    await page.click('#extra a.wd-card[href^="#wuud/e/"]:not([href*="/fahm-"])'); await page.waitForSelector('#wdPactSeal');
+    await page.click('#wdPactSeal'); await page.waitForSelector('#wdPact.open');
+    assert.ok(await page.$('#extra .wd-amal input'), 'a promise has small steps to try today');
+    await shot(page, '36-wuud-entry');
+    await page.goto(base + '#wuud/j'); await page.waitForSelector('#extra .wd-v');
+    const n = await page.$$eval('#extra .wd-v', l => l.length);
+    await page.click('#wdLafz'); await page.waitForTimeout(200);
+    const m = await page.$$eval('#extra .wd-v', l => l.length);
+    assert.ok(m > 0 && m <= n, 'the «وعد» switch filters the inventory'); await shot(page, '37-wuud-jard');
+    await page.goto(base + '#wuud/m'); await page.waitForSelector('#extra .wd-m');
   }
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
   if (extraIds.includes('places')) {

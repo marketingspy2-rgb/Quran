@@ -113,3 +113,15 @@ test('أسئلة تدبّرية: steps in order with their two questions, shelve
   for (const v of j.items) { assert.ok(keys.includes(v.g) && v.tag && v.d && v.t, `jard ${v.g} ${v.s}:${v.a}`); }
   for (const [g, n] of Object.entries(d.jn)) assert.strictEqual(j.items.filter(v => v.g === g).length, n, `jard count of ${g}`);
 });
+
+test('الوعود الربانية: every passage is explained by an entry, counts agree, and the root is accounted for', () => {
+  const d = files.wuud; if (!d) return;
+  const ids = new Set(d.items.map(e => e.id));
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.wad && e.who && e.amal && e.amal.length >= 2, `wuud/${e.id}: wad, who and amal`);
+  const j = files['wuud-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.stats.n, 'stats count every passage');
+  for (const v of j.items) assert.ok(v.e && ids.has(v.e) && v.t && v.t.length && v.g, `jard ${v.s}:${v.a} has its entry`);
+  for (const [e, n] of Object.entries(d.je)) assert.strictEqual(j.items.filter(v => v.e === e).length, n, `passages of ${e}`);
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(d.je[e.id] > 0, `wuud/${e.id} gathers at least one passage`);
+  assert.strictEqual(d.root.inJ + d.root.other.length, d.root.verses, 'every verse with the root و ع د is in the inventory or explained');
+});

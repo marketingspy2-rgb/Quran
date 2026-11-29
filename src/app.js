@@ -1025,7 +1025,7 @@ const SEC_SHELVES = [
   ['للصغار', ['kids']],
   ['للمعلمين', ['teacher']],
   ['رافقك في التلاوة', ['khatma']],
-  ['تدبّر وعِش مع الآية', ['tadabbur', 'asila', 'mawqif', 'lataif', 'wonders', 'khawatim']],
+  ['تدبّر وعِش مع الآية', ['tadabbur', 'asila', 'wuud', 'mawqif', 'lataif', 'wonders', 'khawatim']],
   ['اعرف ربك', ['asma']],
   ['علوم القرآن', ['ulum']],
   ['قصص وشخصيات', ['prophets', 'sira', 'people', 'animals', 'places']],
