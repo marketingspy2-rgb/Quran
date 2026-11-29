@@ -82,7 +82,7 @@ const draftNote = '<p class="x-note">هذا القسم مسودة، ولسه م�
 function hero(s, d) {
   const S = SEC[s];
   const read = d.items.filter(e => isRead(s, e.id)).length;
-  return `<div class="x-hero" style="${hue(S.hue)}">${artSVG(S.art)}<span class="x-hero-shade"></span>
+  return `<div class="x-hero" style="${hue(S.hue)}">${artSVG(S.art, 'sec-' + s)}<span class="x-hero-shade"></span>
     <div class="x-hero-in"><a class="round" href="${S.ulum ? '#ulum' : '#sections'}" aria-label="${S.ulum ? 'علوم القرآن' : 'الأقسام'}">${I.back}</a>
       <h1>${esc(S.t)}</h1><p>${esc(S.s)}</p>
       <span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} ${S.unit || 'موضوع'}`}</span></div></div>`;
