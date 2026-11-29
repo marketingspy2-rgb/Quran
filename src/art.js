@@ -68,8 +68,17 @@ function rng(seed) {
 }
 let artUid = 0;
 
+// Painted covers (public/covers/<key>.webp) replace the drawn motif wherever one exists.
+// The build fills COVERS with the keys it finds: a surah number ("114"), or a named key ("p-adam") passed by the caller.
+const COVERS = new Set(/*COVERS*/[]);
+const coverKey = (num, key) => key ? (COVERS.has(key) ? key : null) : (COVERS.has(String(num)) ? String(num) : null);
+function artSVG(num, key) {
+  const k = coverKey(num, key);
+  return k ? `<img class="art art-img" src="covers/${k}.webp" alt="" loading="lazy" decoding="async">` : drawArtSVG(num);
+}
+
 // Returns an <svg> string, 300x400 design space, sliced to fill any box.
-function artSVG(num) {
+function drawArtSVG(num) {
   const a = ART[num] || { m: 'one', p: ['#222', '#555', '#ddd'] };
   const [c1, c2, c3] = a.p;
   const r = rng(num * 7919);

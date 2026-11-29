@@ -62,8 +62,10 @@ function verseText(V, part) {
 const imgs = {};
 const loadImg = src => imgs[src] || (imgs[src] = new Promise((res, rej) => { const im = new Image(); im.decoding = 'async'; im.onload = () => res(im); im.onerror = rej; im.src = src; }));
 const artImg = num => {
-  if (typeof artSVG !== 'function') return Promise.reject(new Error('no art'));
-  const svg = artSVG(num).replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200"');
+  if (typeof drawArtSVG !== 'function') return Promise.reject(new Error('no art'));
+  const k = coverKey(num);
+  if (k) return loadImg('covers/' + k + '.webp');
+  const svg = drawArtSVG(num).replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200"');
   return loadImg('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg));
 };
 const palette = num => ((typeof ART !== 'undefined' && ART[num]) || { p: ['#1C2541', '#E4572E', '#F6C177'] }).p;

@@ -188,7 +188,7 @@ function renderToday() {
   const aj = (d && d.j) || byId[st.active] || D.journeys[0];
   const n = doneIn(aj);
   h += `<section class="td-block"><h2 class="td-h">رحلتك الحالية</h2>
-    <a class="td-jrow" href="#tadabbur/j/${aj.id}" style="${hueStyle(aj)}"><span class="td-jrow-art">${artSVG(aj.art)}</span>
+    <a class="td-jrow" href="#tadabbur/j/${aj.id}" style="${hueStyle(aj)}"><span class="td-jrow-art">${artSVG(aj.art, 'j-' + aj.id)}</span>
     <span class="td-jrow-in"><span class="td-jrow-t">${aj.name}</span><span class="td-jrow-s">${aj.tag} · ${AR(n)} من ${AR(aj.days.length)}</span>
     <span class="td-bar"><i style="width:${Math.round(n / aj.days.length * 100)}%"></i></span></span>${I.chev}</a>
     <a class="td-more" href="#tadabbur/journeys">كل الرحلات ${I.chev}</a></section>`;
@@ -216,7 +216,7 @@ function renderJourneys() {
   const cur = (todayDay() || {}).j;
   for (const j of D.journeys) {
     const n = doneIn(j), all = n === j.days.length;
-    h += `<a class="td-jcard" href="#tadabbur/j/${j.id}" style="${hueStyle(j)}"><span class="td-jcard-art">${artSVG(j.art)}<span class="td-jcard-shade"></span>
+    h += `<a class="td-jcard" href="#tadabbur/j/${j.id}" style="${hueStyle(j)}"><span class="td-jcard-art">${artSVG(j.art, 'j-' + j.id)}<span class="td-jcard-shade"></span>
       ${all ? `<span class="card-badge">${I.check}</span>` : cur === j ? '<span class="td-now">رحلتك الحين</span>' : ''}
       <span class="td-jcard-in"><span class="td-jcard-t">${j.name}</span><span class="td-jcard-s">${j.tag}</span></span></span>
       <span class="td-jcard-meta"><span>${daysWord(j.days.length)}</span><span>${n ? AR(n) + ' من ' + AR(j.days.length) : 'ما بدأت'}</span></span>
@@ -229,7 +229,7 @@ function renderJourney(j) {
   const n = doneIn(j);
   const next = j.days.find(d => !isDone(d.n));
   const active = st.active === j.id;
-  let h = `<div class="td-cover" style="${hueStyle(j)}">${artSVG(j.art)}<span class="td-hero-shade"></span>
+  let h = `<div class="td-cover" style="${hueStyle(j)}">${artSVG(j.art, 'j-' + j.id)}<span class="td-hero-shade"></span>
     <a class="round td-back" href="#tadabbur/journeys" aria-label="رجوع">${I.back}</a>
     <div class="td-cover-in"><p class="td-cover-k">${daysWord(j.days.length)} · ${j.tag}</p><h1>${j.name}</h1><p class="td-cover-s">${j.about}</p></div></div>
     <div class="td-jtools" style="${hueStyle(j)}"><span class="td-bar big"><i style="width:${Math.round(n / j.days.length * 100)}%"></i></span>
