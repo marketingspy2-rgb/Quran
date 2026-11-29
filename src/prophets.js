@@ -428,6 +428,7 @@ function renderStory(s) {
 $('psShare').onclick = async () => {
   const s = byId[cur]; if (!s) return;
   const url = location.href.split('#')[0] + '#p/' + s.id;
+  if (typeof SHARE !== 'undefined') return SHARE.open({ k: 'title', label: 'قصص الأنبياء', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'قصص الأنبياء، قصص السور', id: 'p' + s.id, plain: { title: s.title, text: s.title + ': ' + s.tagline, url } });
   if (navigator.share) { try { await navigator.share({ title: s.title, text: s.title + ': ' + s.tagline, url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
   try { await navigator.clipboard.writeText(url); } catch (e) {}
 };

@@ -360,6 +360,7 @@ function wrapLines(x, text, maxW) {
   return lines;
 }
 async function shareVerse(d, e) {
+  if (typeof SHARE !== 'undefined') return SHARE.open({ k: 'verse', label: 'تدبّر اليوم', title: d.t, at: { s: d.u, a: d.a, q: shown(e) }, num: d.u, link: 'tadabbur/d/' + d.n, id: 'td' + d.n });
   const msg = $('tdMsg');
   try {
     const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;

@@ -263,6 +263,7 @@ function entryScreen(s, d, id) {
   };
   $('xShare').onclick = async () => {
     const text = `${e.t}\n\n${e.v.slice(0, 3).map(v => `«${v.q}» (${d.names[v.s - 1]} ${v.a})`).join('\n')}\n\n${e.b}\n\nالمصدر: ${[...new Set(e.src.map(x => x.n))].join('، ')}`;
+    if (typeof SHARE !== 'undefined') { const v = e.v[0]; return SHARE.open({ k: 'note', label: SEC[s].t, title: e.t, text: SHARE.excerpt(e.b), at: v ? { s: v.s, a: v.a, q: v.q } : null, num: v ? v.s : null, link: `${s}/e/${id}`, src: [...new Set(e.src.map(x => x.n))].join('، '), id: 'x' + s + id, plain: { title: e.t, text } }); }
     try { if (navigator.share) await navigator.share({ title: e.t, text }); else { await navigator.clipboard.writeText(text); ctx.toast('نسخناه، الصقه وين ما تبي'); } } catch (err) {}
   };
 }
