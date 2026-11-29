@@ -92,7 +92,7 @@ function build() {
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
   // The English edition has no narration, and shares the Arabic edition's picture files (../illustrations/): its copy of public/ leaves both out.
-  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations)([\\/]|$)/.test(src)) });
+  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations|covers)([\\/]|$)/.test(src)) });
   if (EN) fs.copyFileSync(path.join(root, 'i18n/en/manifest.webmanifest'), path.join(out, 'manifest.webmanifest'));
 
   const glossary = JSON.parse(rc('content/glossary.json')).words;
@@ -211,7 +211,12 @@ function build() {
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
   let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + (EN ? '' : '\n' + rd('src/wave6.css') + '\n' + rd('src/kids.css') + '\n' + rd('src/share.css'));
-  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + rd('src/art.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + (EN ? fs.readFileSync(path.join(root, 'i18n/en/stubs.js'), 'utf8') + '\n' : rd('src/wave6.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + rd('src/kids.js') + '\n' + rd('src/vendor/qrcode.js') + '\n' + rd('src/share.js') + '\n') + rd('src/app.js');
+  // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
+  const coverDir = path.join(root, 'public/covers');
+  const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
+  if (covers.length) console.log(`  covers: ${covers.length} painted covers`);
+  const artJs = rd('src/art.js').replace('/*COVERS*/[]', () => JSON.stringify(covers)).replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/');
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + (EN ? fs.readFileSync(path.join(root, 'i18n/en/stubs.js'), 'utf8') + '\n' : rd('src/wave6.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + rd('src/kids.js') + '\n' + rd('src/vendor/qrcode.js') + '\n' + rd('src/share.js') + '\n') + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.

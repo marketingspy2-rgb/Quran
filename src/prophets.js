@@ -31,7 +31,7 @@ const LOOK = {
 };
 const artNo = {};
 Object.keys(LOOK).forEach((id, i) => { const [m, ...p] = LOOK[id]; artNo[id] = 1000 + i; ART[1000 + i] = { m, p }; });
-const art = id => artSVG(artNo[id] || 1099);
+const art = id => artSVG(artNo[id] || 1099, 'p-' + id);
 
 // ---------- places (pins on the map) ----------
 // named: the Quran names the place itself. The rest are where the mufassirin put the story.

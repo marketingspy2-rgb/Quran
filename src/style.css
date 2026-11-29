@@ -38,6 +38,7 @@ svg{display:block}
 .view{min-height:100vh;min-height:100dvh}
 .tabbed{max-width:44rem;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 18px) max(18px,env(safe-area-inset-right,0px)) calc(var(--tabh) + 40px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px))}
 .art{width:100%;height:100%}
+img.art{display:block;object-fit:cover}
 .view.enter{animation:enter .45s cubic-bezier(.2,.8,.2,1)}
 @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 

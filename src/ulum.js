@@ -25,7 +25,7 @@ UI.ulum = {
     const H = SEC.ulum, by = Object.fromEntries(HUB.map(x => [x.id, x]));
     let i = 0;
     const tile = x => { const r = readOf(x.id), pct = x.n ? Math.round(r / x.n * 100) : 0;
-      return `<a class="u-tile" href="#${x.id}" style="${hue(x.hue)};--i:${i++}"><span class="u-tile-art">${artSVG(x.art)}</span>
+      return `<a class="u-tile" href="#${x.id}" style="${hue(x.hue)};--i:${i++}"><span class="u-tile-art">${artSVG(x.art, 'sec-' + x.id)}</span>
         <span class="u-tile-in"><b>${esc(x.t)}</b><small>${esc(x.s)}</small>
         <span class="u-tile-bar" aria-label="${r ? `قرأت ${AR(r)} من ${AR(x.n)}` : `${AR(x.n)} ${x.unit || 'موضوع'}`}"><i style="width:${pct}%"></i></span>
         <span class="u-tile-n">${r ? `قرأت ${AR(r)} من ${AR(x.n)}` : `${AR(x.n)} ${x.unit || 'موضوع'}`}</span></span></a>`; };

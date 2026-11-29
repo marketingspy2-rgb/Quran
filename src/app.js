@@ -1034,7 +1034,7 @@ const SEC_SHELVES = [
 ];
 {
   const byH = Object.fromEntries(HUB.map(x => [x.h, x])), used = new Set();
-  const card = (x, big) => `<a class="sec-card${big ? '' : ' small'}" href="#${x.h}"><span class="sec-art">${artSVG(x.art)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`;
+  const card = (x, big) => `<a class="sec-card${big ? '' : ' small'}" href="#${x.h}"><span class="sec-art">${artSVG(x.art, 'sec-' + x.h)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`;
   const shelves = SEC_SHELVES.map(([t, hs]) => [t, hs.filter(h => byH[h]).map(h => (used.add(h), byH[h]))]);
   const rest = HUB.filter(x => !used.has(x.h)); if (rest.length) shelves[shelves.length - 1][1].push(...rest);
   $('secGrid').innerHTML = shelves.filter(([, l]) => l.length).map(([t, l]) => `<h2 class="sec-shelf">${t}</h2><div class="sec-row">${l.map((x, i) => card(x, i === 0)).join('')}</div>`).join('');
