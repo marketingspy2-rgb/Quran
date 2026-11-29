@@ -296,7 +296,10 @@ export function buildProphets(out, storySlugs, base = root) {
   const index = stories.map(s => {
     s.chapters.forEach((c, i) => {
       const f = `prophets/${s.id}-${i + 1}.html`;
-      fs.writeFileSync(path.join(out, f), renderChapter(c));
+      // A scene picture opens the chapter when public/pictures/pc-<id>-<n>.webp exists (no people are ever drawn).
+      const pic = `pc-${s.id}-${i + 1}.webp`;
+      const fig = fs.existsSync(path.join(root, 'public/pictures', pic)) ? `<figure class="art pc-pic"><img src="${EN() ? '../' : ''}pictures/${pic}" alt="${esc(c.title)}" width="1280" height="720" loading="lazy" decoding="async"></figure>\n` : '';
+      fs.writeFileSync(path.join(out, f), fig + renderChapter(c));
       files.push(f);
     });
     return {

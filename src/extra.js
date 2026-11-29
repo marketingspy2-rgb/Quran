@@ -69,7 +69,7 @@ const hue = h => `--h:${h}`;
 function card(s, d, e, noKind) {
   const g = d.group[e.g];
   return `<a class="x-item${isRead(s, e.id) ? ' read' : ''}" href="#${s}/e/${e.id}" style="${hue(g.h)}">
-    <span class="x-item-ic">${gIcon(e.g)}</span>
+    ${picSrc('x-' + s + '-' + e.id) ? `<span class="x-item-ic x-item-pic"><img src="${picSrc('x-' + s + '-' + e.id)}" alt="" loading="lazy" decoding="async"></span>` : `<span class="x-item-ic">${gIcon(e.g)}</span>`}
     <span class="x-item-in">${noKind ? '' : `<span class="x-item-k">${esc(g.t)}</span>`}<span class="x-item-t">${esc(e.t)}</span>${e.h ? `<span class="x-item-h">${esc(e.h)}</span>` : ''}</span>
     ${isSaved(s, e.id) ? `<span class="x-item-saved" aria-label="محفوظ">${I.save}</span>` : ''}</a>`;
 }
@@ -235,6 +235,7 @@ function entryScreen(s, d, id) {
     <a class="x-kind" href="#${s}">${gIcon(e.g)}${esc(SEC[s].t)} · ${esc(g.t)}</a>
     <h1 class="x-title">${prose(e.t)}</h1>
     ${e.h ? `<p class="x-lead">${esc(e.h)}</p>` : ''}
+    ${picHTML('x-' + s + '-' + e.id, e.t, 'x-pic')}
     ${U.head ? U.head(s, d, e) : ''}
     ${U.verses ? U.verses(s, d, e) : versesBlock(d, e)}
     ${U.mid ? U.mid(s, d, e) : ''}
