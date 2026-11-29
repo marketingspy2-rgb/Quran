@@ -92,7 +92,7 @@ function build() {
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
   // The English edition has no narration, and shares the Arabic edition's picture files (../illustrations/): its copy of public/ leaves both out.
-  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations|covers)([\\/]|$)/.test(src)) });
+  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations|covers|pictures)([\\/]|$)/.test(src)) });
   if (EN) fs.copyFileSync(path.join(root, 'i18n/en/manifest.webmanifest'), path.join(out, 'manifest.webmanifest'));
 
   const glossary = JSON.parse(rc('content/glossary.json')).words;
@@ -215,7 +215,11 @@ function build() {
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
   if (covers.length) console.log(`  covers: ${covers.length} painted covers`);
-  const artJs = rd('src/art.js').replace('/*COVERS*/[]', () => JSON.stringify(covers)).replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/');
+  const picDir = path.join(root, 'public/pictures');
+  const pics = fs.existsSync(picDir) ? fs.readdirSync(picDir).filter(f => f.endsWith('.webp') && !f.startsWith('pc-')).map(f => f.slice(0, -5)).sort() : [];
+  if (pics.length) console.log(`  pictures: ${pics.length} scene pictures`);
+  const artJs = rd('src/art.js').replace('/*COVERS*/[]', () => JSON.stringify(covers)).replace('/*PICS*/[]', () => JSON.stringify(pics))
+    .replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/').replace('`pictures/${key}', () => EN ? '`../pictures/${key}' : '`pictures/${key}');
   const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + (EN ? fs.readFileSync(path.join(root, 'i18n/en/stubs.js'), 'utf8') + '\n' : rd('src/wave6.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + rd('src/kids.js') + '\n' + rd('src/vendor/qrcode.js') + '\n' + rd('src/share.js') + '\n') + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are

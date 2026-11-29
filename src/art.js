@@ -71,6 +71,13 @@ let artUid = 0;
 // Painted covers (public/covers/<key>.webp) replace the drawn motif wherever one exists.
 // The build fills COVERS with the keys it finds: a surah number ("114"), or a named key ("p-adam") passed by the caller.
 const COVERS = new Set(/*COVERS*/[]);
+// Scene pictures (public/pictures/<key>.webp, 16:9) for kids stories ("k-<slug>") and section entries ("x-<section>-<id>").
+const PICS = new Set(/*PICS*/[]);
+const picSrc = key => PICS.has(key) ? `pictures/${key}.webp` : null;
+function picHTML(key, alt, cls) {
+  const src = picSrc(key);
+  return src ? `<figure class="pic${cls ? ' ' + cls : ''}"><img src="${src}" alt="${String(alt || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))}" width="1280" height="720" loading="lazy" decoding="async"></figure>` : '';
+}
 const coverKey = (num, key) => key ? (COVERS.has(key) ? key : null) : (COVERS.has(String(num)) ? String(num) : null);
 function artSVG(num, key) {
   const k = coverKey(num, key);

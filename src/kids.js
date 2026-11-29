@@ -136,6 +136,7 @@ function renderStory(el, k) {
     <header class="k-cover"><a class="k-back" href="#kids" aria-label="رجوع لركن الصغار">${ic.back}</a>
       <span class="k-cover-pic" aria-hidden="true">${verses.map(v => v.i).filter(Boolean).slice(0, 3).join('')}</span>
       <p class="k-cover-s">${esc(sub(k))}</p><h1 class="k-cover-t">${esc(k.title)}</h1></header>
+    ${picHTML('k-' + k.slug, k.title, 'k-pic')}
     <div class="k-body">${body}</div>
     <section class="k-sec"><h2 class="k-h2">لعبة: وش الكلمة الجاية؟</h2><p class="k-sec-s">اقرأ أول الآية، واختر الكلمة اللي تكمّلها.</p><div class="kg">${game(k)}</div></section>
     <section class="k-sec"><h2 class="k-h2">اسمع ${isP(k) ? 'آيات الحكاية' : k.parts > 1 ? 'المقطع' : 'السورة'} كاملة</h2><p class="k-sec-s">بصوت القارئ مشاري العفاسي، آية آية. ردّد وراه.</p>
