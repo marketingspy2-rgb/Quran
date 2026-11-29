@@ -219,6 +219,30 @@ function glossFor(story, glossary) {
 // Render the story body. With narration, every narrated word gets data-w (its index in
 // the narration timing) and every recited verse gets data-v, so the player can light them.
 // With a glossary, the first time a listed hard word appears in a verse it becomes tappable (data-g).
+
+// Ayah numbers for a paragraph that is only a verse of the story's own surah: the verse is matched letter by letter
+// (no tashkeel, one hamza/alif form) against content/words/quran.json. A whole ayah, a run of ayat, or part of one ayah.
+let QK = null;
+const akey = s => norm(s).replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/ء/g, '');
+function quranKeys() {
+  if (!QK) QK = JSON.parse(fs.readFileSync(new URL('../content/words/quran.json', import.meta.url), 'utf8')).ayahs.map(a => a.map(akey));
+  return QK;
+}
+// Returns { from, to } (1-based ayah numbers) or null. `after` prefers the first match after the last one numbered,
+// so a repeated ayah (فبأي آلاء ربكما تكذبان) gets the number of the place the story has reached.
+export function findAyat(surah, text, after = 0) {
+  const A = quranKeys()[surah - 1], t = akey(text);
+  if (!A || t.length < 4) return null;
+  const hits = [];
+  for (let i = 0; i < A.length; i++) {
+    let c = '';
+    for (let j = i; j < A.length && c.length < t.length; j++) { c += A[j]; if (c === t) { hits.push({ from: i + 1, to: j + 1 }); break; } }
+  }
+  if (!hits.length) for (let i = 0; i < A.length; i++) if (t.length >= 8 && A[i].includes(t)) hits.push({ from: i + 1, to: i + 1, part: true });
+  return hits.find(h => h.from > after) || hits[0] || null;
+}
+const ayahMark = n => `<span class="anum" aria-label="آية ${toAr(n)}">${toAr(n)}</span>`;
+
 export function renderStory(story, narration, glossary, figures = []) {
   let wmap = null, vmap = null, wi = 0;
   const report = { words: 0, matched: 0, verses: 0, versesMatched: 0, glossed: [] };
@@ -260,13 +284,45 @@ export function renderStory(story, narration, glossary, figures = []) {
       return j == null ? esc(tok) : `<span class="w" data-w="${j}">${esc(tok)}</span>`;
     }).join('');
   }).join('');
+  // A paragraph that is only a verse of this surah reads as one recited passage: its ayah number(s) follow the words,
+  // and consecutive verse paragraphs are joined below into one passage.
+  let lastAyah = 0;
+  const ayahPara = p => {
+    if (p.k !== 'p' || !p.segs || story.lang === 'en') return null;
+    const v = p.segs.filter(x => x.t === 'verse' && !x.r);
+    if (v.length !== 1 || p.segs.some(x => x.t !== 'verse' && (x.t !== 'text' || x.s.replace(/[.،:؛!؟«»"\s]/g, '')))) return null;
+    const hit = findAyat(story.num, v[0].s, lastAyah);
+    if (!hit) return null;
+    lastAyah = hit.to;
+    const seg = v[0];
+    let inner;
+    if (hit.to === hit.from) inner = segHTML([seg]) + '\u00A0' + ayahMark(hit.from);
+    else {
+      // Split the verse at each ayah's end so every number sits where its ayah ends.
+      const toks = seg.s.split(/\s+/).filter(Boolean), keys = quranKeys()[story.num - 1];
+      const parts = []; let cur = [], acc = '', a = hit.from, want = keys[a - 1];
+      for (const tok of toks) {
+        cur.push(tok); acc += akey(tok);
+        if (acc === want && a <= hit.to) { parts.push({ s: cur.join(' ').replace(/[،,]$/, ''), n: a }); cur = []; acc = ''; a++; want = keys[a - 1]; }
+      }
+      if (cur.length || parts.length !== hit.to - hit.from + 1) inner = segHTML([seg]) + '\u00A0' + ayahMark(hit.to);
+      else inner = parts.map(x => segHTML([{ ...seg, s: x.s }]) + '\u00A0' + ayahMark(x.n)).join(' ');
+    }
+    return `<p class="ayah">${inner}</p>`;
+  };
   const html = story.paras.map(p => {
     if (p.k === 'h') return `<h2>${segHTML(p.segs)}</h2>`;
+    const ap = ayahPara(p);
+    if (ap) return ap;
     if (p.k === 'ul' || p.k === 'ol') return `<${p.k}>${p.items.map(it => `<li>${segHTML(it)}</li>`).join('')}</${p.k}>`;
     return `<p${p.k === 'note' ? ' class="note"' : ''}>${segHTML(p.segs)}</p>`;
   });
   // Illustrations (content/illustrations.json): each figure sits right after the paragraph it belongs to.
   for (const f of [...figures].sort((a, b) => b.at - a.at)) html.splice(f.at + 1, 0, figureHTML(f));
+  // Consecutive verse paragraphs become one passage (the ayah numbers keep them apart).
+  for (let i = html.length - 1; i > 0; i--)
+    if (html[i].startsWith('<p class="ayah">') && html[i - 1].startsWith('<p class="ayah">'))
+      html.splice(i - 1, 2, html[i - 1].slice(0, -4) + ' ' + html[i].slice('<p class="ayah">'.length));
   // The closing reflective question (last paragraph ending in "؟") reads as the story's last beat.
   for (let i = html.length - 1; i >= Math.max(0, html.length - 3); i--) {
     if (/[؟?]\s*<\/p>$|[؟?]<\/span><\/p>$/.test(html[i])) { html[i] = html[i].replace(/^<p>/, '<p class="end">'); break; }
