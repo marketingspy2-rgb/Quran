@@ -134,6 +134,7 @@ const Wonders = (() => {
     $('wnWShare').onclick = () => {
       const url = location.href.split('#')[0] + '#wonders/' + x.id;
       const text = `${x.title}\n${x.hook}`;
+      if (typeof SHARE !== 'undefined') return SHARE.open({ k: 'note', label: 'عجائب الإعجاز · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'عجائب الإعجاز، قصص السور', id: 'w' + x.id, plain: { title: x.title, text, url } });
       if (navigator.share) navigator.share({ title: x.title, text, url }).catch(() => {});
       else if (navigator.clipboard) navigator.clipboard.writeText(text + '\n' + url).then(() => toast('انسخ الرابط.'), () => toast('ما قدرنا ننسخ الرابط.'));
     };
