@@ -353,7 +353,9 @@ const figSpec = (s, f) => { const img = f.querySelector('img'), cap = f.querySel
 const ayahSpec = (s, v) => ({ k: 'verse', a: v.dataset.a, label: 'آية', num: s.num, link: s.slug, id: 'v' + v.dataset.a });
 function decorateStory(s, body) {
   if (!HAS_SHARE) return;
-  body.querySelectorAll('p.ayah').forEach(p => { const v = p.querySelector('.v[data-a]'); if (v) p.appendChild(SHARE.button(() => ayahSpec(s, v))); });
+  // A passage of several ayat gets one card for the whole passage (the sheet lets the reader pick a part of it).
+  const passageCode = vs => { const f = vs[0].dataset.a.split(':'), l = vs[vs.length - 1].dataset.a.split(':'); return f[0] === l[0] && +l[1] >= +f[1] ? [f[0], f[1], f[2], l[3], l[4]].join(':') : vs[0].dataset.a; };
+  body.querySelectorAll('p.ayah').forEach(p => { const vs = [...p.querySelectorAll('.v[data-a]')]; if (vs.length) p.appendChild(SHARE.button(() => ({ ...ayahSpec(s, vs[0]), a: passageCode(vs), id: 'v' + passageCode(vs) }))); });
   body.querySelectorAll('figure.art').forEach(f => f.appendChild(SHARE.button(() => figSpec(s, f), 'on-img')));
   const chip = document.createElement('button');
   chip.type = 'button'; chip.className = 'pill sh-series'; chip.textContent = 'سلسلة جاهزة للنشر';
