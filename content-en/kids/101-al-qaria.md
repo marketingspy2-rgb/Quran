@@ -12,10 +12,10 @@
     "3": {"w": "know", "i": "❓", "move": "Put your hand under your chin, as if you are thinking"},
     "4": {"w": "moths", "i": "🦋", "move": "Flutter your hands like a butterfly"},
     "5": {"w": "wool", "i": "🧶", "move": "Pretend you are fluffing cotton with your fingers, and blow on it"},
-    "6": {"w": "heavy", "i": "⚖️", "move": "Open your hands like a scale, and lower your right hand, as if the good deeds are heavy"},
+    "6": {"w": "heavy", "i": "⚖️", "move": "Open your hands and say: O Lord, make the scale of my good deeds heavy"},
     "7": {"w": "pleasant life", "i": "🌈", "move": "Put your hand on your heart and smile"},
     "8": {"w": "light", "i": "🪶", "move": "Say quietly: A'udhu billah (I seek refuge in Allah)"},
-    "9": {"w": "abyss", "i": "🕳️", "move": "Say quietly: A'udhu billah (I seek refuge in Allah)"},
+    "9": {"w": "abyss", "i": "🔥", "move": "Say quietly: A'udhu billah (I seek refuge in Allah)"},
     "10": {"w": "know", "i": "❓", "move": "Put your hand under your chin again"},
     "11": {"w": "intensely hot", "i": "🔥", "move": "Raise your hands in front of you and say: May Allah keep us far from it"}
   },

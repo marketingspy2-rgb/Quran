@@ -25,7 +25,7 @@
     "32": {"w": "grapevines", "i": "🍇", "move": "Pretend you are picking a bunch of grapes"},
     "33": {"soft": true, "w": "equal age", "i": "", "move": "Say: O Allah, I ask You for Paradise"},
     "34": {"w": "full cup", "i": "", "move": "Pretend you are holding up a full cup"},
-    "35": {"w": "ill speech", "i": "🕊️", "move": "Put your finger on your lips, meaning: no bad words there"},
+    "35": {"w": "ill speech", "i": "", "move": "Put your finger on your lips, meaning: no bad words there"},
     "36": {"w": "gift", "i": "🎁", "move": "Open your hands, meaning: a gift from Allah"},
     "37": {"w": "Most Merciful", "i": "", "move": "Say: O Most Merciful, have mercy on us"},
     "38": {"w": "rows", "i": "", "move": "Say: Glory be to Allah, the Most Great"},

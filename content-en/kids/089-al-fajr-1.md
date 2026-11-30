@@ -49,7 +49,7 @@ Here is the big idea we will learn: **A strong person who does wrong is not help
 
 [[89:1]]
 
-Allah swears by «the dawn». That means the time at the end of the night, when the light starts to come out. And in it is the precious Fajr prayer.
+Allah swears by «the dawn». And we swear only by Allah. That means the time at the end of the night, when the light starts to come out. And in it is the precious Fajr prayer.
 
 [[89:2]]
 

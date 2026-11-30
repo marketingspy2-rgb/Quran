@@ -31,7 +31,7 @@
   "sources": [
     "Tafsir al-Sa'di: the great news is the news over which their dispute went on for long; the earth as a resting place, smoothed and made easy; the mountains as stakes that hold the earth so it does not shake; pairs, males and females; your sleep as rest, a rest for you and a break from your work; seven strong, of the utmost strength; a burning lamp: by \"lamp\" He points to its light and by \"burning\" to its heat; the rain clouds are the clouds; pouring water, a very great amount.",
     "Al-Tafsir al-Muyassar: the news of great importance, which is the Qur'an that tells of the Resurrection; the night as clothing that covers you as a garment covers the one who wears it; the day for livelihood, in which you spread out for your living; gardens of entwined growth, orchards whose trees are intertwined.",
-    "Sahih al-Bukhari (6075): when the Prophet ﷺ woke up, he would say: Praise is to Allah who gave us life after He had made us die, and to Him is the rising up.",
+    "Sahih al-Bukhari (6312): when the Prophet ﷺ woke up, he would say: Praise is to Allah who gave us life after He had made us die, and to Him is the rising up.",
     "Tafsir Ibn 'Uthaymeen: Allah made the earth a resting place, smoothed for creation; then Allah made clear His blessings upon His servants so that they would be bound to give thanks for them."
   ],
   "sensitive": [

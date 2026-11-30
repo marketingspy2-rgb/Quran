@@ -17,7 +17,7 @@
     "8": {"w": "evil", "i": "⚠️", "move": "Bring your fingers close again, and say: Astaghfirullah (I ask Allah's forgiveness)"}
   },
   "ask": "What does \"an atom's weight\" mean? And why does a small good deed matter?",
-  "mission": "Today, do three small good deeds: smile at someone, move something harmful out of people's way, and say a kind word.",
+  "mission": "Today, do three small good deeds: smile at someone, move something harmful out of people's way together with your family, and say a kind word.",
   "dinner": "Ask each other at dinner: What small good thing did you do today? And remember: even a smile is a good deed.",
   "parents": "The earthquake here is the earthquake of the Day of Resurrection, not the earthquakes that happen in this world, so we did not link the surah to fear of earthquakes in this world. For Ibn 'Uthaymeen, the earth discharging its burdens means the people of the graves, and al-Sa'di added treasures. \"It will report its news\" means it bears witness to the good or evil done on it, so we gave the child the lovely side: the earth bears witness for you with your prayer and your good deeds. For Ibn 'Uthaymeen, the dharrah (rendered \"atom\") is a tiny ant, not the dharrah (corn) known today. The hadith of \"the single, all-inclusive verse\" is in al-Bukhari, and the hadith \"Do not look down on any good deed\" is in Muslim.",
   "sources": [
@@ -79,7 +79,7 @@ Once, people asked the Prophet ﷺ about donkeys: is there reward in them? He sa
 
 [[99:8]]
 
-And it's the same with wrong deeds. Even a small wrong is written down. So when we make a mistake, we ask Allah to forgive us, and Allah loves the one who repents and comes back to Him.
+And it's the same with evil: whoever does evil, even a small one, will see it. And now, the good you do is written for you. So when we make a mistake, we ask Allah to forgive us, and Allah loves the one who repents and comes back to Him.
 
 ?? What is the smallest good deed you can do today? || Smile at someone! The Prophet said: "Do not look down on any good deed, even meeting your brother with a cheerful face." That means even a smiling face is a good deed.
 

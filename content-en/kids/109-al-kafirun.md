@@ -7,11 +7,11 @@
   "idea": "We worship Allah alone, and we don't mix His worship with anything else, whatever they offer us.",
   "hue": 222,
   "keys": {
-    "1": {"w": "disbelievers", "i": "", "move": "Put your hand beside your mouth as if you are calling out loudly"},
+    "1": {"w": "disbelievers", "i": "", "move": "Raise your index finger and say: La ilaha illa Allah"},
     "2": {"w": "worship", "i": "", "move": "Wag your finger right and left. It means: no, I worship no one but Allah"},
-    "3": {"w": "worshippers", "i": "", "move": "Point forward with your hand. It means: you"},
+    "3": {"w": "worshippers", "i": "", "move": "Raise your index finger. It means: I worship Allah alone"},
     "4": {"w": "worshipper", "i": "", "move": "Point to yourself. It means: me, not later either"},
-    "5": {"w": "worshippers", "i": "", "move": "Point forward with your hand again, because this verse repeats"},
+    "5": {"w": "worshippers", "i": "", "move": "Raise your index finger again, because this verse repeats"},
     "6": {"w": "religion", "i": "↔️", "move": "Open your hands: the right hand for you, and the left hand for me"}
   },
   "ask": "What did they offer the Prophet ﷺ? And what was the surah's answer?",
@@ -60,7 +60,7 @@ So this surah came down, with a really clear answer.
 
 [[109:3]]
 
-And you don't worship Allah the way I worship Him. We are different.
+That means: the disbelievers don't worship Allah alone the way the Prophet ﷺ worships Him. The two ways are different.
 
 [[109:4]]
 

@@ -4,7 +4,7 @@
 {
   "p": "ibrahim", "name": "Abraham (Ibrahim), peace be upon him", "part": 5, "parts": 5,
   "title": "The Honoured Guests",
-  "idea": "We welcome guests happily and quickly, and Allah gives what He wills, even when something seems very hard.",
+  "idea": "We welcome guests happily and quickly, and Allah is able to do all things, even when something seems very hard.",
   "hue": 35,
   "keys": {
     "51:24": {"w": "guests", "i": "🏡", "move": "Open your arms. It means: welcome!"},
@@ -21,7 +21,7 @@
   "dinner": "Ask each other at dinner: what things do we do to honour our guests?",
   "parents": "The fifth and last episode of the story of Abraham, peace be upon him (Adh-Dhariyat 24 to 27, and Hud 70, 71, 73 and 75). In al-Sa'di, the guests were angels whom Allah sent to destroy the people of Lot, and He commanded them to pass by Abraham, so they came to him in the form of guests. So we told the child they were angels who came like guests and he didn't recognise them, without describing their form. The fat roasted calf, 'Will you not eat?' as a gentle invitation, and his fear when they did not eat are from al-Muyassar. The good news of Isaac and after him Jacob, and Sarah's amazement as an old woman, are from al-Muyassar. We did not tell the child that she struck her face in amazement (Adh-Dhariyat 29). 'Indeed, Abraham was forbearing, awwah and munib' in al-Muyassar: very forbearing, often humbly calling on Allah and praying, repentant, turning back to Allah. Abraham's arguing about the people of Lot we put as 'he wanted mercy for them', from al-Muyassar; the details of the people of Lot are in their own episode.",
   "sources": [
-    "Al-Tafsir al-Muyassar: the angels came to Abraham to give him and his wife the good news of Isaac and of Jacob after him; they said: peace; he went quickly and brought them a fat roasted calf; when he saw their hands not reaching for it, he felt fear within himself; they said: do not fear, we are angels of your Lord sent to the people of Lot; Sarah was standing, and she laughed in amazement; she said: how can I have a child when I am an old woman; the mercy of Allah and His blessings be upon you, people of the house of prophethood; Abraham was very forbearing, often humbly calling on Allah, repentant; and he kept arguing about the punishment of the people of Lot, seeking mercy for them.",
+    "Al-Tafsir al-Muyassar: the angels came to Abraham to give him and his wife the good news of Isaac and of Jacob after him; they said: peace; he went quickly and brought them a fat roasted calf; when he saw their hands not reaching for it, he felt fear within himself; they said: do not fear, we are angels of your Lord sent to the people of Lot; Sarah was standing, and she laughed in amazement; she said: how can I have a child when I am an old woman; the mercy of Allah and His blessings be upon you, people of the house of prophethood; Abraham was very forbearing, often humbly calling on Allah, repentant; and he kept arguing with Our messengers about the punishment of the people of Lot, because he was very forbearing and did not like punishment to be hastened.",
     "Tafsir al-Sa'di (Adh-Dhariyat): the angels whom Allah sent to destroy the people of Lot, and He commanded them to pass by Abraham, so they came to him in the form of guests.",
     "Al-Tafsir al-Muyassar (Adh-Dhariyat): he turned aside and slipped away quietly to his family, went to a fat calf, slaughtered it and roasted it, then placed it before them and invited them gently to the food, saying: will you not eat?"
   ],
@@ -39,7 +39,7 @@ When guests come to your home, what do you do? You say: welcome! And you quickly
 
 Abraham, peace be upon him, was very generous to his guests. And today some strange guests came to him, bringing amazing news.
 
-Here is what we'll learn: **We welcome guests happily and quickly, and Allah gives what He wills, even when something seems very hard.**
+Here is what we'll learn: **We welcome guests happily and quickly, and Allah is able to do all things, even when something seems very hard.**
 
 In Surah Adh-Dhariyat, Allah says:
 
@@ -83,4 +83,4 @@ When Abraham, peace be upon him, learned that the angels were going to the peopl
 
 «Indeed, Abraham was forbearing, grieving and [frequently] returning [to Allah]». "Forbearing" means: calm, never rushing to be hard on anyone. The Arabic word here, *awwah*, sounds like the "aah" we say when we get hurt, but it doesn't mean that. It means: someone who prays to Allah a lot. Saheeh International renders it as "grieving". And "returning [to Allah]" means: he turns back to Allah in everything.
 
-In the next story, we'll learn what happened when the angels went to the people of Lot, peace be upon him. Because **we welcome guests happily and quickly, and Allah gives what He wills, even when something seems very hard.**
+In the next story, we'll learn what happened when the angels went to the people of Lot, peace be upon him. Because **we welcome guests happily and quickly, and Allah is able to do all things, even when something seems very hard.**

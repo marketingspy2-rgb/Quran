@@ -70,7 +70,7 @@ And here, al-Khidr said: «This is parting between me and you». It means: this 
 
 ?? Why did al-Khidr make a hole in the ship? || So the cruel king would not take it. The thing that looked bad had good in it!
 
-And the boy? Allah knows the unseen, and He told al-Khidr that if this boy lived, he would bring hardship to his believing father and mother and pull them away from Allah. So Allah had mercy on them, and would give them a better son who would be kinder to them. This was special revelation to al-Khidr from Allah. After him, no one knows the unseen, and no one is ever allowed to hurt anyone.
+And the boy? Allah knows the unseen, and He told al-Khidr that if this boy lived, he would bring hardship to his believing father and mother and pull them away from Allah. So Allah had mercy on them, and would give them a better son who would be kinder to them. This was special revelation to al-Khidr from Allah. No one knows the unseen except Allah, and no one is ever allowed to hurt anyone.
 
 [[18:82]]
 

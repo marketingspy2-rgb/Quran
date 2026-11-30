@@ -14,7 +14,7 @@
     "22": {"w": "pleasure", "i": "🌳", "move": "Open your hands and smile"},
     "23": {"w": "adorned couches", "i": "🛋️", "move": "Sit comfortably, as if on a lovely chair"},
     "24": {"w": "radiance", "i": "🌸", "move": "Put your hands beside your cheeks, meaning: happy and glowing"},
-    "25": {"soft": true, "w": "drink", "i": "🥤", "move": "Pretend you are holding a cup and drinking"},
+    "25": {"soft": true, "w": "drink", "i": "", "move": "Pretend you are holding a cup and drinking"},
     "26": {"w": "musk", "i": "🌹", "move": "Bring your hand close to your nose as if you are smelling something lovely"},
     "27": {"w": "Tasneem", "i": "⛲", "move": "Move your hand from up high to down low, like a spring of water from high up"},
     "28": {"w": "near", "i": "", "move": "Raise your hands and say: O Allah, I ask You for al-Firdaws"},
@@ -34,9 +34,9 @@
   "sources": [
     "Tafsir al-Sa'di: the record of the righteous is in the highest and widest of places, witnessed by the angels brought near; 'illiyyun is a name for the highest part of Paradise; the couches are adorned beds; they look at the Noble Face of their Lord; \"the radiance of pleasure\" is its splendour and glow; rahiq is one of the finest and most delicious drinks; Tasneem is the highest of the drinks of Paradise; the criminals used to mock the believers and exchange glances about them in contempt; and their recompense is of the same kind as their deeds.",
     "Al-Tafsir al-Muyassar: the record of the righteous is in the high ranks of Paradise; on couches they look at their Lord; and for that bliss let the competitors compete; when they saw the Companions of Muhammad ﷺ they said: these are lost; and they were not sent as watchers over them.",
-    "Sahih Muslim (1329), from Jarir: \"So if you are able not to be overcome in a prayer before the sun rises and before it sets\"; the narrator said: meaning 'Asr and Fajr.",
+    "Sahih Muslim (633), from Jarir: \"So if you are able not to be overcome in a prayer before the sun rises and before it sets\"; the narrator said: meaning 'Asr and Fajr.",
     "Surah Al-Hujurat (verse 11): \"O you who have believed, let not a people ridicule [another] people.\"",
-    "Sahih al-Bukhari (542, the hadith of Jarir): \"You will see your Lord as you see this moon; you will not be crowded in seeing Him. So if you are able not to be overcome in a prayer before the sun rises and before it sets, then do so.\""
+    "Sahih al-Bukhari (554, the hadith of Jarir): \"You will see your Lord as you see this moon; you will not be crowded in seeing Him. So if you are able not to be overcome in a prayer before the sun rises and before it sets, then do so.\""
   ],
   "sensitive": [
     "\"Rahiq makhtum\": we said a good drink, without mentioning wine, and alerted the parents. (Translator's note: Saheeh International renders 83:25 \"[pure] wine [which was] sealed\", and the verse card shows that. In the prose we quoted only the parts \"They will be given to drink\" and \"[which was] sealed\", so the story itself still does not say \"wine\"; the key word is \"drink\".)",
@@ -75,7 +75,7 @@ Here is the big idea we will learn: **If someone laughs at you because you obey 
 
 «Indeed, the righteous will be in pleasure». «On adorned couches, observing». "Couches" means lovely, decorated seats and beds. They look at all the blessings Allah gave them. And the most beautiful thing of all: they look at the Noble Face of their Lord!
 
-Once, the Prophet ﷺ looked at the moon on the night it was full, and said: "You will see your Lord as you see this moon." That means: you will see Him clearly, just as you see the moon clearly. It does not mean Allah is like the moon, glory be to Him. And after that he said: "So if you are able not to be overcome in a prayer before the sun rises and before it sets." That means Fajr and 'Asr: if you can keep them up, do it.
+Once, the Prophet ﷺ looked at the moon on the night it was full, and said: "You will see your Lord as you see this moon." That means: you will see Him clearly, just as you see the moon clearly. It does not mean Allah is like the moon, glory be to Him. Narrated by al-Bukhari. And after that he said: "So if you are able not to be overcome in a prayer before the sun rises and before it sets." That means Fajr and 'Asr: if you can keep them up, do it.
 
 «You will recognize in their faces the radiance of pleasure». The Arabic word for "radiance", *nadrah*, sounds almost like *nazrah*, which means a look, but it is a different word. It means light and joy: their faces are glowing and happy.
 

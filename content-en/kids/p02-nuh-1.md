@@ -76,6 +76,6 @@ If you ask forgiveness, Allah «will send [rain from] the sky upon you in [conti
 
 «And give you increase in wealth and children». The Arabic word here, *banin*, means sons and children. It means: Allah gives you money and children. «And provide for you gardens». "Gardens" here doesn't mean Paradise in the Hereafter. It means orchards and green gardens in this world. «And provide for you rivers».
 
-?? What good things come with asking forgiveness? || Rain, money, children, gardens and rivers. And the best thing of all: Allah forgives us.
+?? What good things come with asking forgiveness? || Noah, peace be upon him, promised his people rain, money, children, gardens and rivers. Asking forgiveness is one of the causes of good, and Allah, glory be to Him, gives each person according to His wisdom. And the best thing of all: Allah forgives us.
 
 But his people didn't listen. In the next episode, Allah tells Noah, peace be upon him, to make something really big! Because **whoever calls people to good is patient and doesn't give up, and asking Allah's forgiveness opens the doors of good.**

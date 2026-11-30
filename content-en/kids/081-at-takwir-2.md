@@ -31,7 +31,7 @@
     "Tafsir al-Sa'di: the retreating stars are the planets that retreat, that is, fall back, and their \"disappearing\" is their hiding in the daytime; the night as it closes in: as it comes, and it was also said: as it goes; the dawn when it breathes: when the signs of morning appear; a noble messenger is Gabriel, peace be upon him; possessed of power; secure, he has a high rank; obeyed among the highest gathering; trustworthy, he neither adds nor takes away; your companion, Muhammad ﷺ, is not mad; and he is not to be suspected regarding the unseen, of adding to it, taking from it, or hiding it.",
     "Al-Tafsir al-Muyassar: the Qur'an is conveyed by a noble messenger, who is Gabriel; Muhammad ﷺ saw Gabriel in his true form on the vast horizon; this Qur'an is not the word of an expelled devil; it is only an admonition for all people, for whoever among you wills to go straight; and you do not will to go straight except by Allah's will.",
     "Surah Al-Hijr (verse 9): \"Indeed, it is We who sent down the message [i.e., the Qur'an], and indeed, We will be its guardian.\"",
-    "Tafsir Ibn 'Uthaymeen: in \"fala uqsimu\" (So I swear), the la is for drawing attention and is not a negation; rather, it confirms the oath.",
+    "Tafsir Ibn 'Uthaymeen: in \"fala uqsimu\" (So I swear), the la is for emphasis and is not a negation; rather, it confirms the oath.",
     "Tafsir Ibn 'Uthaymeen: \"It is not except a reminder to the worlds\": the in is a negation, and \"reminder\" includes both reminding and remembering."
   ],
   "sensitive": [
@@ -60,7 +60,7 @@ Here is the big idea we will learn: **The Qur'an is a message from Allah, brough
 
 [[81:18]]
 
-Allah swears by lovely things in the sky. «So I swear by the retreating stars». The Arabic words here, *fala uqsimu*, begin with *la*, "no", but they do not mean He does not swear. Just the opposite: Allah is swearing. «Those that run [their courses] and disappear». The Arabic word for "those that run", *al-jawar*, does not mean neighbours (*jiran*). It means the ones that run and move along. That means the stars that move across the sky and disappear in the daytime. And the word for "disappear", *al-kunnas*, does not come from sweeping the house (*kans*). It means the ones that hide. «And by the night as it closes in» means when the night comes with its darkness. «And by the dawn when it breathes». "Breathes" here is not like the way we breathe through our noses. It means when the light of morning comes out little by little!
+Allah swears by lovely things in the sky. «So I swear by the retreating stars». The Arabic words here, *fala uqsimu*, begin with *la*, "no", but they do not mean He does not swear. Just the opposite: Allah is swearing. Allah, glory be to Him, swears by whatever He wills of what He created, but we swear only by Allah. «Those that run [their courses] and disappear». The Arabic word for "those that run", *al-jawar*, does not mean neighbours (*jiran*). It means the ones that run and move along. That means the stars that move across the sky and disappear in the daytime. And the word for "disappear", *al-kunnas*, does not come from sweeping the house (*kans*). It means the ones that hide. «And by the night as it closes in» means when the night comes with its darkness. «And by the dawn when it breathes». "Breathes" here is not like the way we breathe through our noses. It means when the light of morning comes out little by little!
 
 [[81:19]]
 
@@ -94,7 +94,7 @@ Then comes the Prophet Muhammad ﷺ. «And your companion is not [at all] mad».
 
 [[81:29]]
 
-«It is not except a reminder to the worlds». That means: the Qur'an is a reminder for all people. «For whoever wills among you to take a right course». That means: whoever wants to walk on the straight road, the road of good. «And you do not will except that Allah wills - Lord of the worlds». That means: you choose good, and Allah is the One who helps you do it. So we always ask Him to keep us firm.
+«It is not except a reminder to the worlds». That means: the Qur'an is a reminder for all people. «For whoever wills among you to take a right course». That means: whoever wants to walk on the straight road, the road of good. «And you do not will except that Allah wills - Lord of the worlds». That means: you choose good, but nothing happens unless Allah wills it, and Allah is the One who helps you do it. So we always ask Him to keep us firm.
 
 ?? If I want to walk on the road of good, what should I do? || I choose good, read the Qur'an, and make du'a: O Lord, keep me firm. And Allah helps whoever asks Him.
 

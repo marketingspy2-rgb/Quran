@@ -14,11 +14,11 @@
     "5": {"w": "know", "i": "❓", "move": "Put your hand under your chin, as if you are thinking"},
     "6": {"w": "fire of Allah", "i": "🔥", "move": "Raise your hands in front of you and say: A'udhu billah (I seek refuge in Allah)"},
     "7": {"w": "hearts", "i": "🔥", "move": "Say quietly: A'udhu billah (I seek refuge in Allah)"},
-    "8": {"w": "closed down", "i": "🚪", "move": "Raise your hands as in du'a and say: O Allah, save us from the Fire"},
-    "9": {"w": "columns", "i": "🏛️", "move": "Say: I seek refuge in Allah from the Fire"}
+    "8": {"w": "closed down", "i": "🔥", "move": "Raise your hands as in du'a and say: O Allah, save us from the Fire"},
+    "9": {"w": "columns", "i": "", "move": "Say: I seek refuge in Allah from the Fire"}
   },
   "ask": "Who is the \"scorner and mocker\"? And what do we do if we see someone laughing at someone?",
-  "mission": "Today, say a kind word to someone: your brother or sister, a classmate, or someone nobody pays attention to. And if you hear someone laughing at someone, say calmly: No, that upsets him. Or tell the teacher.",
+  "mission": "Today, say a kind word to someone: your brother or sister, a classmate, or someone nobody pays attention to. And if you hear someone laughing at someone, tell your family or the teacher.",
   "dinner": "Ask each other at dinner: What kind word did you say to someone today? And how did they feel?",
   "parents": "The surah has a strong warning and a description of the Fire. We gave it to the child calmly: that Allah is just and is not pleased with wrongdoing, and that these verses make us stay away from qualities Allah does not love, without frightening details. Ibn 'Uthaymeen and al-Sa'di distinguished between hamz by actions (pointing and frowning) and lamz by the tongue, while Ibn Kathir said the opposite: the hammaz is by words and the lammaz by actions, and he reported from Mujahid the same as Ibn 'Uthaymeen. So we told the child: he puts people down with his words or with his gestures, without saying which is which. The fine point about humazah, lumazah and hutamah having the same word pattern is from Ibn 'Uthaymeen: the reward matches the deed, even in the word. It was said that it was revealed about a particular man among the polytheists, and Mujahid said it is general, so we did not mention anyone's name.",
   "sources": [

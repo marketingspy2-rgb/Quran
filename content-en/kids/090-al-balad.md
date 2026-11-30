@@ -58,7 +58,7 @@ And the idea we will learn: **The road of goodness is like climbing a mountain. 
 
 [[90:1]]
 
-«I swear» means: Allah is swearing an oath. In Arabic it starts with the word *la*, which usually means "no". But here it does not mean no. It is there to make you listen, and to make the oath stronger. And «this city» means Makkah.
+«I swear» means: Allah is swearing an oath. In Arabic it starts with the word *la*, which usually means "no". But here it does not mean no. It is there to make you listen, and to make the oath stronger. And «this city» means Makkah. Allah swears by whatever He wills of what He created, and we swear only by Allah.
 
 [[90:2]]
 

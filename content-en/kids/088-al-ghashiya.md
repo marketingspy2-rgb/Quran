@@ -17,10 +17,10 @@
     "8": {"w": "pleasure", "i": "🌸", "move": "Put your hand on your heart and say: O Lord, make us among them"},
     "9": {"w": "effort", "i": "🌱", "move": "Pretend you are planting a seed, meaning: what I did in this world"},
     "10": {"w": "elevated", "i": "🏔️", "move": "Raise your hand above your head, meaning: very high"},
-    "11": {"w": "unsuitable speech", "i": "🕊️", "move": "Put your finger on your lips, meaning: no bad words there"},
+    "11": {"w": "unsuitable speech", "i": "", "move": "Put your finger on your lips, meaning: no bad words there"},
     "12": {"w": "flowing spring", "i": "💧", "move": "Move your hand like a wave, like water flowing"},
     "13": {"w": "couches", "i": "🛋️", "move": "Raise your flat hand up high, meaning: raised high"},
-    "14": {"w": "cups", "i": "🥛", "move": "Pretend you are holding a cup and drinking"},
+    "14": {"w": "cups", "i": "", "move": "Pretend you are holding a cup and drinking"},
     "15": {"w": "cushions", "i": "🪶", "move": "Put your hands under your cheek, like a pillow"},
     "16": {"w": "carpets", "i": "🧶", "move": "Stretch your hands out in front of you, as if you are spreading a rug"},
     "17": {"w": "camels", "i": "🐪", "move": "Stroke gently with your hand, as if you are patting a camel"},
@@ -39,7 +39,7 @@
   "dinner": "Ask each other at dinner: What is the most amazing thing Allah created that you saw today?",
   "parents": "The Prophet ﷺ reciting Surahs Al-A'la and Al-Ghashiyah at the two 'Eids and on Friday is in Sahih Muslim (the hadith of al-Nu'man ibn Bashir). \"The Overwhelming\" is the Day of Resurrection, which overwhelms people with its terrors, according to al-Muyassar and al-Sa'di. We mentioned the description of the people of the Fire in verses 2 to 7 in one calm sentence, without describing the drink and the food. Al-Sa'di mentioned the possibility that \"working [hard] and exhausted\" is in this world (wearing themselves out in worship without faith), and preferred that it is on the Day of Resurrection, so we told the child the preferred view. About the camels, Ibn 'Uthaymeen said that Allah began with them because they were what people dealt with most at that time: they rode them and milked them. \"You are not over them a controller\": your job is only to remind, and guidance is from Allah, according to al-Sa'di and al-Muyassar.",
   "sources": [
-    "Sahih Muslim (1920): \"The Messenger of Allah ﷺ used to recite at the two 'Eids and at Friday prayer 'Exalt the name of your Lord, the Most High' and 'Has there reached you the report of the Overwhelming'.\"",
+    "Sahih Muslim (878): \"The Messenger of Allah ﷺ used to recite at the two 'Eids and at Friday prayer 'Exalt the name of your Lord, the Most High' and 'Has there reached you the report of the Overwhelming'.\"",
     "Al-Tafsir al-Muyassar: the Overwhelming is the Day of Resurrection, which overwhelms people with its terrors; the faces of the believers are full of blessing, pleased with their effort in this world in acts of obedience; they hear no idle word there; the camels, how they were created in this amazing way; the mountains, how they were set up, so the earth became steady through them; so admonish, O Messenger; it is not your job to force them to believe.",
     "Tafsir al-Sa'di: they are separated into two groups, a group in Paradise and a group in the Blaze; \"show pleasure\" means their faces are shining; their effort is the good deeds and kindness to Allah's servants that they sent ahead; the couches are raised seats; cushions are pillows; carpets are beautiful rugs; the earth was spread out wide; and you were not sent over them as a controller.",
     "Tafsir Ibn 'Uthaymeen: He began with the camels because camels were what people dealt with most at that time, riding them and milking them; and the reminder is for everyone."
@@ -110,7 +110,7 @@ And in it is «a flowing spring». The Arabic word for "spring", *'ayn*, here is
 
 [[88:17]]
 
-So, how do we know these words are true? Allah says: look around you! «Then do they not look at the camels - how they are created». The scholars said: Allah began with the camels, because at that time the Arabs always had camels with them. They rode them, and they milked them. So He told them: look how Allah created them, and made them serve you!
+So, how do we know these words are true? Allah says: look around you! «Then do they not look at the camels - how they are created». Shaykh Ibn 'Uthaymeen said: Allah began with the camels, because at that time the Arabs always had camels with them. They rode them, and they milked them. So He told them: look how Allah created them, and made them serve you!
 
 [[88:18]]
 

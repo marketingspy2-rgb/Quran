@@ -36,7 +36,7 @@
     "Tafsir al-Sa'di: are you, O humans, a more difficult creation, or the sky with its huge body; He raised its ceiling and proportioned it with precision and perfection; He darkened its night, made it dark; and extracted its brightness, brought out the light; and after that He spread the earth: He placed its benefits in it; and the mountains He set firmly: made them steady; the Overwhelming Calamity is the great Resurrection; man will remember what he strove for; and whoever fears standing before his Lord and holds his self back from the desires that keep it from obeying Allah.",
     "Al-Tafsir al-Muyassar: recreating you on the Day of Resurrection is easier for Allah than creating these things; the polytheists ask you about the time of the Hour; you have no knowledge of it, rather it is referred back to Allah; on the Day they see the Hour come, it is as if they had stayed in the world only from midday to sunset, or from sunrise to midday.",
     "Sahih al-Bukhari (the hadith of Anas): \"I have been sent, and the Hour, like these two.\"",
-    "Sahih Muslim (7224), from Anas: \"I have been sent, and the Hour, like these two\", and he put his index finger and middle finger together.",
+    "Sahih Muslim (2951), from Anas: \"I have been sent, and the Hour, like these two\", and he put his index finger and middle finger together.",
     "Surah At-Tahrim (verse 11): \"My Lord, build for me near You a house in Paradise.\""
   ],
   "sensitive": [

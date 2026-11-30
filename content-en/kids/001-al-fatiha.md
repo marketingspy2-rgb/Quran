@@ -15,7 +15,7 @@
     "6": {"w": "straight path", "i": "🛤️", "move": "Stretch your hand straight out in front of you, like a road with no turns"},
     "7": {"w": "bestowed favor", "i": "🎁", "move": "Hold out both hands as if you are receiving a present"}
   },
-  "ask": "What does Allah say when you say: Praise is to Allah, Lord of the worlds?",
+  "ask": "What does Allah say when you say in your prayer: Praise is to Allah, Lord of the worlds?",
   "mission": "In your prayer today, read Al-Fatihah slowly, and remember that Allah hears you and answers you.",
   "dinner": "Ask your child: Which verse of Al-Fatihah do you love most? Why? Then tell them which one you choose, too.",
   "parents": "The hadith in the story is in Sahih Muslim. We gave its meaning in simple words, and quoted the sentence \"My servant has praised Me\" in its exact wording. In the seventh verse, al-Sa'di explains that \"those who have evoked [Your] anger\" are those who knew the truth and left it, and \"those who are astray\" are those who left the truth out of ignorance. We explained it to the child with this meaning, without naming particular nations. You can tell them more if they ask.",
@@ -60,13 +60,13 @@ And here Allah answers you and says: My servant has praised Me.
 
 [[1:4]]
 
-«The Day of Recompense» is the Day of Resurrection. It is the Day when Allah gives everyone the reward for what they did. Whoever did good will find good. Allah, glory be to Him, owns that Day, and He owns every day. And here Allah says: My servant has glorified Me. That means: he said that I am great.
+«The Day of Recompense» is the Day of Resurrection. The Arabic word here, *ad-Din*, does not mean Islam. It means the reward and the reckoning. It is the Day when Allah gives everyone the reward for what they did. Whoever did good will find good. Allah, glory be to Him, owns that Day, and He owns every day. And here Allah says: My servant has glorified Me. That means: he said that I am great.
 
 [[1:5]]
 
 This is the sweetest sentence. «It is You we worship» means: O Allah, we worship You, only You. We pray to You, and we love You. And «You we ask for help» means: and we ask You for help. If something is hard for you, like homework or memorising, say: Help me, O Lord.
 
-And here Allah says: This is between Me and My servant, and My servant shall have what he asked.
+And here Allah says: "This is between Me and My servant, and My servant shall have what he asked." That means: Allah gives you what you ask for.
 
 [[1:6]]
 
@@ -76,7 +76,7 @@ Now we ask Allah for something big. «Guide us» means: show us the way and help
 
 The right road is the road of the people Allah has blessed. That means He gave them the gift of faith, like the prophets and the good people. And we ask Allah to keep us away from the road of those who knew what was right and didn't do it, and from the road of those who got lost from the way.
 
-And here Allah says: This is for My servant, and My servant shall have what he asked. So Allah is saying to you: you shall have what you asked for!
+And here Allah says: "This is for My servant, and My servant shall have what he asked." That means: Allah gives you what you asked for!
 
 ?? How many times do you read Al-Fatihah in a day? || In every rak'ah (unit) of every prayer. That's at least 17 times in the five prayers. So Allah hears you and answers you many, many times every day!
 

@@ -39,13 +39,13 @@
 
 Have you ever seen an olive tree? Or eaten a fig? Really sweet and useful fruits, right?
 
-This surah starts with the fig and the olive. The Prophet ﷺ once recited it in the 'Isha prayer. And the Companion who heard him said: "I have never heard anyone with a more beautiful voice or recitation than him." That means: I never heard anyone whose voice or recitation was lovelier than his.
+This surah starts with the fig and the olive. The Prophet ﷺ once recited it in the 'Isha prayer. And al-Bara' ibn 'Azib (may Allah be pleased with him) heard him, and said: "I have never heard anyone with a more beautiful voice or recitation than him." That means: I never heard anyone whose voice or recitation was lovelier than his.
 
 And the idea we will learn: **Allah created us in the best form, and we take care of this blessing with faith and good deeds.**
 
 [[95:1]]
 
-Allah swears by the fig and the olive. Two trees full of goodness. And Allah swears by something to show us that it is important.
+Allah swears by the fig and the olive. Two trees full of goodness. And Allah swears by something to show us that it is important. And we swear only by Allah.
 
 And some scholars said: figs and olives grow a lot in the land of al-Sham (the Levant), the place where the Prophet Jesus (Isa), peace be upon him, lived.
 

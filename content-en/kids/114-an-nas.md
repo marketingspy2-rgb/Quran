@@ -63,7 +63,7 @@ So if a thought comes saying: Lie, say: A'udhu billah, I seek refuge in Allah. A
 
 [[114:5]]
 
-«The breasts of mankind» means their hearts, inside them. The whisperer doesn't speak with a voice you hear with your ears. He is like a thought that suddenly comes into your heart.
+«The breasts of mankind» means their hearts, inside them. The whisperer whispers in the chest. That means he puts thoughts into the heart. It is like a thought that suddenly comes into your heart.
 
 [[114:6]]
 

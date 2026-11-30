@@ -12,8 +12,8 @@
     "3": {"w": "guided", "i": "🐝", "move": "Move your finger through the air like a bee that knows its way"},
     "4": {"w": "pasture", "i": "🌿", "move": "Wiggle your fingers from down low to up high, like grass coming up"},
     "5": {"w": "stubble", "i": "🍂", "move": "Lower your hand gently, like a dry leaf falling"},
-    "6": {"w": "forget", "i": "📖", "move": "Put your hand on your head, meaning: kept safe"},
-    "7": {"w": "hidden", "i": "🌌", "move": "Put your hand on your heart, meaning: Allah knows what is in my heart"},
+    "6": {"w": "forget", "i": "📖", "move": "Point to your head, meaning: kept safe"},
+    "7": {"w": "hidden", "i": "🌌", "move": "Raise your hands and say: Allah knows what is in my heart"},
     "8": {"w": "ease", "i": "🌤️", "move": "Move your hand forward easily, like an easy road"},
     "9": {"w": "reminder", "i": "📢", "move": "Point to your ear, meaning: I listen to the reminder"},
     "10": {"w": "fears", "i": "💗", "move": "Put your hand on your heart"},
@@ -30,9 +30,9 @@
   "ask": "What are the three things that the one who has \"succeeded\" does?",
   "mission": "Today, in every sujud, say with your heart present: Glory be to my Lord, the Most High.",
   "dinner": "Ask each other at dinner: What is something lovely in this world that comes to an end? And what is something that lasts?",
-  "parents": "Al-Bara' reciting Surah Al-A'la before the Prophet ﷺ arrived in Madinah, and the little girls and boys rejoicing at his coming, is in Sahih al-Bukhari (4734). His ﷺ saying in his sujud \"Glory be to my Lord, the Most High\" is in Sahih Muslim (the hadith of Hudhayfah). Reciting it at the two 'Eids and on Friday is in Muslim. \"Except what Allah should will\" in verse 7: for al-Muyassar and al-Sa'di, what His wisdom required Him to make him forget for a good purpose, so we told the child: the whole matter is in Allah's hand, and He is the All-Wise, without going into the details of abrogation. \"He has certainly succeeded who purifies himself\": al-Sa'di said that explaining it as zakat al-fitr and the 'Eid prayer falls within the wording but is not its only meaning, so we gave the general meaning first. Al-Sa'di said that \"So remind, if the reminder should benefit\" means as long as the reminder is accepted.",
+  "parents": "Al-Bara' reciting Surah Al-A'la before the Prophet ﷺ arrived in Madinah, and the little girls and boys rejoicing at his coming, is in Sahih al-Bukhari (4941). His ﷺ saying in his sujud \"Glory be to my Lord, the Most High\" is in Sahih Muslim (the hadith of Hudhayfah). Reciting it at the two 'Eids and on Friday is in Muslim. \"Except what Allah should will\" in verse 7: for al-Muyassar and al-Sa'di, what His wisdom required Him to make him forget for a good purpose, so we told the child: the whole matter is in Allah's hand, and He is the All-Wise, without going into the details of abrogation. \"He has certainly succeeded who purifies himself\": al-Sa'di said that explaining it as zakat al-fitr and the 'Eid prayer falls within the wording but is not its only meaning, so we gave the general meaning first. Al-Sa'di said that \"So remind, if the reminder should benefit\" means as long as the reminder is accepted.",
   "sources": [
-    "Sahih al-Bukhari (4734), from al-Bara': \"I never saw the people of Madinah rejoice at anything as they rejoiced at him, until I saw the little girls and boys saying: This is the Messenger of Allah, he has come. And he did not arrive until I had recited 'Exalt the name of your Lord, the Most High' among other surahs like it.\"",
+    "Sahih al-Bukhari (4941), from al-Bara': \"I never saw the people of Madinah rejoice at anything as they rejoiced at him, until I saw the little girls and boys saying: This is the Messenger of Allah, he has come. And he did not arrive until I had recited 'Exalt the name of your Lord, the Most High' among other surahs like it.\"",
     "Sahih Muslim (the hadith of Hudhayfah): \"Then he prostrated and said: Glory be to my Lord, the Most High.\"",
     "Al-Tafsir al-Muyassar: declare the name of your Lord, the Most High, free of any partner and any flaw; He created and made it perfect, and He destined and guided every creature to what suits it; He brought out the pasture and made it dry stubble; We will make you recite the Qur'an in a way you will not forget, except what Allah wills; We will ease you toward ease in all your affairs; whoever purifies himself, remembers Allah and establishes the prayer has won; and the meaning of what is in the surah is established in the scriptures of Abraham and Moses.",
     "Tafsir al-Sa'di: He guided every creature to what is good for it; the pasture is plenty of grass; black stubble means dry and dark; \"We will make you recite\" is great good news that Allah will teach him knowledge he will not forget; \"purifies himself\" means he cleans himself of shirk, injustice and bad character; the prayer is the scale of faith; and the delights of this world come to an end.",
@@ -91,7 +91,7 @@ Then comes good news for the Prophet ﷺ: «We will make you recite, [O Muhammad
 
 [[87:10]]
 
-«So remind, if the reminder should benefit». That means: remind people, and teach them. «He who fears [Allah] will be reminded». That means: the one who fears Allah in his heart is the one who listens and benefits.
+«So remind, if the reminder should benefit». That means: O Messenger of Allah, remind people, and teach them. «He who fears [Allah] will be reminded». That means: the one who fears Allah in his heart is the one who listens and benefits.
 
 [[87:11]]
 
@@ -119,6 +119,6 @@ And here is the winner: «He has certainly succeeded who purifies himself». "Su
 
 [[87:19]]
 
-«Indeed, this is in the former scriptures». That means: these same words were written in the old books Allah sent down before the Qur'an. «The scriptures of Abraham and Moses», peace be upon them.
+«Indeed, this is in the former scriptures». That means: the meaning of these words was written in the old books Allah sent down before the Qur'an. «The scriptures of Abraham and Moses», peace be upon them.
 
 So when you go down in sujud today and say "Glory be to my Lord, the Most High", remember this lovely surah. Because **Allah, the Most High, created everything and guided it; whoever cleans his heart, remembers Allah and prays wins, and the Hereafter is better and more lasting.**

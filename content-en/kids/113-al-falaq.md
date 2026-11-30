@@ -30,7 +30,7 @@
 }
 ```
 
-Have you ever woken up at night, and the room was dark, and you felt a bit scared? And then the morning came, the light came, and the fear went away?
+Do you love the morning time? When the light comes out little by little, and you wake up rested, and start your day?
 
 The morning is an amazing thing. Every day, the darkness splits open, and light comes out of it.
 

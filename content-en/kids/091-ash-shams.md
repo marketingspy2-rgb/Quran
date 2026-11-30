@@ -56,7 +56,7 @@ And the idea we will learn: **Whoever cleans his soul by obeying Allah succeeds,
 
 [[91:2]]
 
-The surah begins with Allah swearing by lots of things. Count them with me! First: «By the sun and its brightness». That means the sun and its light. Second: «And [by] the moon when it follows it». That means the moon when it comes after the sun.
+The surah begins with Allah, glory be to Him, swearing by lots of things, and we swear only by Allah. Count them with me! First: «By the sun and its brightness». That means the sun and its light. Second: «And [by] the moon when it follows it». That means the moon when it comes after the sun.
 
 [[91:3]]
 

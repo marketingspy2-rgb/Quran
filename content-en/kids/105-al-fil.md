@@ -81,4 +81,4 @@ Look at the surah: it starts with «the companions of the elephant»: a strong a
 
 And do you know the lovely part? Many years later, on the day of al-Hudaybiyah, the Prophet ﷺ was riding his she-camel al-Qaswa' near Makkah. Suddenly the camel knelt down, and wouldn't get up. So the Prophet said: "She was held back by the One who held back the elephant." That means: Allah, who stopped the elephant long ago, is the One who stopped the camel this time, because Makkah is Allah's city, and it is very sacred.
 
-So if you're ever afraid of something big, remember the elephant and the birds. Remember: **Allah protected His House, and no one is stronger than Allah.** And Allah protects you too, so always ask Him: O my Lord, protect me.
+So if you're ever afraid of something big, remember the elephant and the birds. Remember: **Allah protected His House, and no one is stronger than Allah.** And Allah, glory be to Him, is the Protector, so always ask Him: O my Lord, protect me.

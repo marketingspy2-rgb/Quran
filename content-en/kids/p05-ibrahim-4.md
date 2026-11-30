@@ -56,7 +56,7 @@ When the two of them submitted to Allah's command, Allah called him:
 
 «And We ransomed him with a great sacrifice». The Arabic word here, *fadaynahu*, is like a word people say to someone they love, but here it means: Allah ransomed Ishmael, peace be upon him, with a great ram, which Abraham sacrificed in his place! Sacrificing for Allah became a sunnah, and we sacrifice at Eid al-Adha and remember this story.
 
-?? Why do we sacrifice at Eid al-Adha? || We remember how Abraham and Ishmael, peace be upon them, obeyed, and Allah's mercy when He saved Ishmael.
+?? Why do we sacrifice at Eid al-Adha? || We draw near to Allah by the sacrifice, because it is an act of worship that became a sunnah from that ransom. And we remember how Abraham and Ishmael, peace be upon them, obeyed, and Allah's mercy when He saved Ishmael.
 
 After that, Allah commanded Abraham and Ishmael to build a House for Allah, in that same valley. In Surah Al-Baqarah:
 

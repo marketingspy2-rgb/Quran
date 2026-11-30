@@ -52,7 +52,7 @@ And the idea we will learn: **Allah does not leave the one He loves, so we thank
 
 [[93:2]]
 
-Allah swears by «the morning brightness», which means the morning time when the sun lights up everything. And He swears by «the night when it covers with darkness», which means when the night grows quiet and dark. The day and the night are both blessings from Allah.
+Allah swears by «the morning brightness», which means the morning time when the sun lights up everything. And He swears by «the night when it covers with darkness», which means when the night grows quiet and dark. The day and the night are both blessings from Allah. Allah swears by whatever He wills, and we swear only by Allah.
 
 [[93:3]]
 

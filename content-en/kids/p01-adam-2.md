@@ -50,7 +50,7 @@ In Surah Ta-Ha, Allah says:
 
 [[20:120]]
 
-«Then Satan whispered to him». It means: Satan spoke to him in a hidden way, making the wrong thing look good. He said to him: come, let me show you a tree. If you eat from it, you'll live forever and never die! That was a lie.
+«Then Satan whispered to him». It means: Satan spoke to him in a hidden way, making the wrong thing look good. He said to him: «shall I direct you to the tree of eternity and possession that will not deteriorate». It means: a tree that, if you eat from it, you'll live forever and never die, and you'll have a kingdom that never ends! That was a lie.
 
 [[7:21]]
 
@@ -68,7 +68,7 @@ But look at what Adam, peace be upon him, did next. He wasn't stubborn, and he d
 
 [[2:37]]
 
-«Then Adam received from his Lord [some] words». It means: Allah taught Adam, peace be upon him, the words of repentance. They are the prayer we just read. «And He accepted his repentance». It means: Allah forgave him. «Indeed, it is He who is the Accepting of repentance, the Merciful». Allah loves those who repent, and He forgives them and has mercy on them. And in Surah Ta-Ha, Allah tells us that He chose Adam and brought him near after that.
+«Then Adam received from his Lord [some] words». It means: Allah taught Adam, peace be upon him, the words of repentance and inspired him with them, so he said them. They are the prayer we just read. «And He accepted his repentance». It means: Allah forgave him. «Indeed, it is He who is the Accepting of repentance, the Merciful». Allah loves those who repent, and He forgives them and has mercy on them. And in Surah Ta-Ha, Allah tells us that He chose Adam and brought him near after that.
 
 ?? What was the best thing Adam, peace be upon him, did in the story? || When he made a mistake, he came back to his Lord quickly, admitted it, and asked for forgiveness.
 

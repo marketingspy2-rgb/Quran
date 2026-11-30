@@ -67,7 +67,7 @@ Zechariah, peace be upon him, was amazed: how, when I am old and my wife cannot 
 
 [[19:10]]
 
-«[Zechariah] said, "My Lord, make for me a sign."». The Arabic word *aya* here means: a sign. «He said, "Your sign is that you will not speak to the people for three nights, [being] sound». The Arabic word here, *sawiyya*, sounds like the Gulf word *sawa*, "together", but here it is not that. It means: the sign was that he would not be able to speak to people for three nights and their days, while he was healthy and well. So he went out to his people and signalled to them: glorify Allah in the morning and the afternoon.
+«[Zechariah] said, "My Lord, make for me a sign."». The Arabic word *aya* here means: a sign. «He said, "Your sign is that you will not speak to the people for three nights, [being] sound». The Arabic word here, *sawiyya*, sounds like the Gulf word *sawa*, "together", but here it is not that. It means: the sign was that he would not be able to speak to people for three nights and their days, while he was healthy and well. This was a special sign from Allah for Zechariah, peace be upon him, not something we do. So he went out to his people and signalled to them: glorify Allah in the morning and the afternoon.
 
 John, peace be upon him, was born, and grew up. And Allah commanded him: «O John, take the Scripture with determination». It means: learn the Torah seriously, and act on it.
 

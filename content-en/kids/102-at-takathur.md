@@ -13,8 +13,8 @@
     "4": {"w": "Then no", "i": "🔁", "move": "Do the same movement as before again, because the verse repeats"},
     "5": {"w": "certainty", "i": "✅", "move": "Put your hand on your chest confidently. It means: one hundred percent sure"},
     "6": {"w": "Hellfire", "i": "🔥", "move": "Raise your hands in front of you and say: A'udhu billah (I seek refuge in Allah)"},
-    "7": {"w": "eye", "i": "🔍", "move": "Point to your eyes. It means: they will see it with their own eyes"},
-    "8": {"w": "pleasure", "i": "🍇", "move": "Open your hands as in du'a and say: Alhamdulillah"}
+    "7": {"w": "eye", "i": "🔥", "move": "Say quietly: I seek refuge in Allah from the Fire"},
+    "8": {"w": "pleasure", "i": "", "move": "Open your hands as in du'a and say: Alhamdulillah"}
   },
   "ask": "What does \"Competition in [worldly] increase diverts you\" mean? And what are the pleasures we will be asked about?",
   "mission": "Today, before you sleep, count three blessings you have, like cold water, food, and your home. And for each one say: Alhamdulillah.",

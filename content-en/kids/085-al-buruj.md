@@ -14,26 +14,26 @@
     "5": {"w": "fuel", "i": "", "move": "Say calmly: I seek refuge in Allah from injustice"},
     "6": {"w": "sitting", "i": "", "move": "Say: O Lord, do not make us among the wrongdoers"},
     "7": {"w": "witnesses", "i": "", "move": "Say: Allah sees everything"},
-    "8": {"w": "Praiseworthy", "i": "", "move": "Put your hand on your heart and say: I believe in Allah"},
+    "8": {"w": "Praiseworthy", "i": "", "move": "Raise your hands and say: I believe in Allah"},
     "9": {"w": "Witness", "i": "🌌", "move": "Point up, meaning: Allah sees and knows"},
     "10": {"soft": true, "w": "repented", "i": "🚪", "move": "Open your hands, meaning: the door of repentance is open"},
     "11": {"w": "great attainment", "i": "🏆", "move": "Raise your hands high, meaning: a great win"},
     "12": {"w": "severe", "i": "", "move": "Say: Allah is stronger than everyone"},
     "13": {"w": "repeats", "i": "🌱", "move": "Close your hand, then open it, meaning: Allah begins creation and brings it back"},
-    "14": {"w": "Affectionate", "i": "", "move": "Put your hand on your heart and say: O Lord, make me love You"},
+    "14": {"w": "Affectionate", "i": "", "move": "Raise your hands and say: O Lord, make me love You"},
     "15": {"w": "Honorable", "i": "", "move": "Raise your finger up, meaning: Allah the Mighty"},
     "16": {"w": "Effecter", "i": "", "move": "Say: Allah does what He wills, glory be to Him"},
     "17": {"w": "soldiers", "i": "", "move": "Point far away, meaning: people who lived long ago"},
     "18": {"w": "Thamud", "i": "🏜️", "move": "Point far away, meaning: a people who lived long ago"},
     "19": {"w": "denial", "i": "", "move": "Say calmly: O Lord, guide us"},
-    "20": {"w": "encompasses", "i": "", "move": "Put your hand on your heart and say: Allah knows everything"},
+    "20": {"w": "encompasses", "i": "", "move": "Raise your hands and say: Allah knows everything"},
     "21": {"w": "honored", "i": "📖", "move": "Hold your hands together as if you are holding a mushaf"},
     "22": {"w": "Preserved", "i": "🔒", "move": "Put your hands on your chest, meaning: kept safe, it never changes"}
   },
   "ask": "Why did the companions of the trench hurt the believers? And what did the believers do?",
   "mission": "Today, if someone tells you to do something wrong, say firmly: No, Allah doesn't love that. And tell your family.",
   "dinner": "Ask each other at dinner: What does Allah's name \"al-Wadud\" (the Affectionate) mean?",
-  "parents": "For al-Muyassar and al-Sa'di, al-buruj are the stations of the sun, the moon and the stars; \"the promised Day\" is the Day of Resurrection; and for al-Sa'di, \"the witness and what is witnessed\" includes everyone present and everything presented. For al-Sa'di, the companions of the trench were a disbelieving people who dug a trench with fire in it and put the believers before it so they would leave their religion, and the believers stood firm. Ibn 'Uthaymeen says several stories were reported about them, some in al-Sham and some in Yemen. The story of the boy and the king in Sahih Muslim (7325) has harsh details of killing, so we did not tell it to the child; you can tell it to them when they are older. Al-Hasan al-Basri said (as reported by Ibn Kathir): \"Look at this generosity and bounty: they killed His friends, and He invites them to repentance and forgiveness.\" For al-Muyassar, al-Wadud means the One with much affection and love for His friends.",
+  "parents": "For al-Muyassar and al-Sa'di, al-buruj are the stations of the sun, the moon and the stars; \"the promised Day\" is the Day of Resurrection; and for al-Sa'di, \"the witness and what is witnessed\" includes everyone present and everything presented. For al-Sa'di, the companions of the trench were a disbelieving people who dug a trench with fire in it and put the believers before it so they would leave their religion, and the believers stood firm. Ibn 'Uthaymeen says several stories were reported about them, some in al-Sham and some in Yemen. The story of the boy and the king in Sahih Muslim (3005) has harsh details of killing, so we did not tell it to the child; you can tell it to them when they are older. Al-Hasan al-Basri said (as reported by Ibn Kathir): \"Look at this generosity and bounty: they killed His friends, and He invites them to repentance and forgiveness.\" For al-Muyassar, al-Wadud means the One with much affection and love for His friends.",
   "sources": [
     "Al-Tafsir al-Muyassar: the sky with stations that the sun and the moon pass through; the Day of Resurrection, on which Allah promised creation that He would gather them; they held nothing against them except that they believed in Allah, the Exalted in Might, the Praiseworthy; He is the Forgiving to whoever repents, with much affection and love for His friends, al-Majid, who has reached the utmost in bounty and generosity; and the Qur'an is in a Preserved Slate that no change or distortion can reach.",
     "Tafsir al-Sa'di: al-ukhdud means the pits dug in the earth; they tried to make them enter their religion, and the believers refused; and \"the witness and what is witnessed\" includes everyone present and everything presented.",
@@ -42,7 +42,7 @@
   ],
   "sensitive": [
     "The story of the companions of the trench: we said they threatened the believers with fire and hurt them greatly, the believers were patient, and Allah did not let their patience go to waste, without describing the burning and without denying what happened. (Translator's note: the verse card of 85:10 shows the Saheeh International word \"tortured\"; the prose says \"hurt\".)",
-    "The story of the boy and the king (Muslim 7325): for the parents only, because it has killing and torture in it.",
+    "The story of the boy and the king (Muslim 3005): for the parents only, because it has killing and torture in it.",
     "Verses 4 to 7: the movements are a du'a for firmness and seeking refuge from injustice, so the child does not act out the wrongdoers, and the emoji is empty.",
     "\"Cursed were the companions of the trench\": for al-Sa'di, a prayer against them that they be destroyed, and for Ibn 'Uthaymeen, they were destroyed or cursed; so we told the child: Allah put them far from His mercy.",
     "\"Al-Wadud\" (the Affectionate) and \"al-Majid\" (Honorable): names of Allah, explained from al-Muyassar and al-Sa'di, without any likening; the movements are dhikr and du'a, not acting out the attribute. (Translator's note: Saheeh International renders 85:15 \"Honorable Owner of the Throne\"; we used \"Honorable\" for al-Majid in the prose.)",
@@ -63,7 +63,7 @@ Here is the big idea we will learn: **The believer stays firm on his religion ev
 
 [[85:3]]
 
-Allah swears by «the sky containing great stars». The Arabic word for "great stars", *al-buruj*, means the stations of the sun, the moon and the stars in the sky. Each one moves along its own path, in an amazing order. And He swears by «the promised Day», which means the Day of Resurrection. And He swears by «the witness and what is witnessed», which means everyone who sees, and everything that is seen.
+Allah swears by «the sky containing great stars». The Arabic word for "great stars", *al-buruj*, means the stations of the sun, the moon and the stars in the sky. Each one moves along its own path, in an amazing order. And He swears by «the promised Day», which means the Day of Resurrection. And He swears by «the witness and what is witnessed», which means everyone who sees, and everything that is seen. Allah, glory be to Him, swears by whatever He wills of what He created, and we swear only by Allah.
 
 [[85:4]]
 
@@ -75,7 +75,7 @@ Allah swears by «the sky containing great stars». The Arabic word for "great s
 
 Then comes the story. Long ago, there were some disbelieving people, and with them were some believing people. The disbelievers told the believers to leave their religion, and the believers refused.
 
-So the disbelievers dug "the trench". The trench means a long pit in the ground. They put fire in it and said: whoever doesn't leave his religion, we will hurt him. And they sat around it watching.
+So the disbelievers dug "the trench". The trench means a long pit in the ground. They put fire in it, and threatened to hurt whoever didn't leave his religion. And they sat around it watching.
 
 The believers were patient and did not leave their religion, and they were hurt very badly. But Allah saw them, and He did not let their patience go to waste: Paradise is theirs. And «Cursed were the companions of the trench» means: Allah put these wrongdoers far from His mercy.
 

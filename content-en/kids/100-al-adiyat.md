@@ -13,7 +13,7 @@
     "4": {"w": "dust", "i": "🌪️", "move": "Swirl your hands in the air, like dust flying"},
     "5": {"w": "center", "i": "", "move": "Point to the middle of your chest. It means: in the center"},
     "6": {"w": "ungrateful", "i": "🎁", "move": "Open your hands and say: Alhamdulillah, the opposite of ungrateful"},
-    "7": {"w": "witness", "i": "", "move": "Point to your eyes. It means: a witness who sees and knows"},
+    "7": {"w": "witness", "i": "", "move": "Say: O Lord, make me one of the thankful"},
     "8": {"w": "wealth", "i": "💰", "move": "Open your hand as if you are giving someone something"},
     "9": {"w": "scattered", "i": "🌱", "move": "Raise your hand slowly from low to high, like a plant coming out of the ground"},
     "10": {"w": "breasts", "i": "❤️", "move": "Put your hand on your chest. It means: what is in the heart"},
@@ -41,7 +41,7 @@
 
 Have you ever seen horses running fast? Their legs hit the ground, dust flies behind them, and their sound fills the place! A really powerful sight, right?
 
-This surah starts with exactly that sight. Allah swears by horses as they run. And Allah swears by something to show us that it is important and great.
+This surah starts with exactly that sight. Allah swears by horses as they run. And Allah swears by something to show us that it is important and great. And we swear only by Allah.
 
 And the idea we will learn: **Allah has given us so many blessings, so we thank Him for them, and He knows everything, even what is in our hearts.**
 

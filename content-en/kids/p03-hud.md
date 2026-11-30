@@ -23,7 +23,7 @@
     "Al-Tafsir al-Muyassar: We sent to the tribe of 'Aad their brother Hud when they worshipped idols; do you build on every high place a tall building from which you look down and mock those passing by, and take strong palaces and high-built fortresses as if you will live forever; they said in their arrogance: who is greater than us in strength; He will send rain upon you and add strength to your strength; when they saw the punishment as a cloud spreading in the sky, they said: this is a cloud that will rain on us; and We saved Hud and the believers by a favour and mercy from Us.",
     "Tafsir al-Sa'di (Al-Ahqaf): Allah sent upon them the wind that destroyed them; they said, rejoicing: this cloud will rain on us; even though Allah had poured great blessings upon them, they did not thank Him.",
     "Sahih al-Bukhari (Book of the Beginning of Creation): from 'A'ishah: when the Prophet ﷺ saw a rain cloud in the sky, his face changed; when the sky rained, his worry left him; and he said: I do not know; perhaps it is as a people said.",
-    "Sahih Muslim (Book of the Prayer for Rain): from 'A'ishah: when the wind blew strongly, the Prophet ﷺ would say: O Allah, I ask You for its good, and I seek refuge in You from its harm; on a day of wind and clouds it could be seen in his face, and when it rained he was glad; 'A'ishah asked him and he said: I feared that it might be a punishment sent upon my nation; and when he saw rain he would say: mercy."
+    "Sahih Muslim (Book of the Prayer for Rain): from 'A'ishah: when the wind blew strongly, the Prophet ﷺ would say: O Allah, I ask You for its good, the good of what is in it and the good of what it was sent with, and I seek refuge in You from its harm, the harm of what is in it and the harm of what it was sent with; on a day of wind and clouds it could be seen in his face, and when it rained he was glad; 'A'ishah asked him and he said: I feared that it might be a punishment sent upon my nation; and when he saw rain he would say: mercy."
   ],
   "sensitive": [
     "The destruction of 'Aad: one calm sentence with the reason (pride and disbelief), with no description of the wind.",
@@ -73,7 +73,7 @@ But they didn't listen. Then one day, they saw a big cloud coming towards their 
 
 In Surah Al-Ahqaf: «They said, "This is a cloud bringing us rain!"» The Arabic word here, *'arid*, can mean someone showing something, but here it means a cloud. They were happy and said: rain is coming! But it wasn't rain. It was a wind carrying a punishment from Allah, because of their disbelief and their pride. And Allah never wrongs anyone.
 
-When the Prophet ﷺ saw clouds in the sky, his face would change. 'A'ishah, may Allah be pleased with her, asked him, and he said: "I don't know; perhaps it is like what a people said." It means: maybe it's like what the people of 'Aad saw! And when the rain came down, he was happy and said: "Mercy."
+In Sahih al-Bukhari, 'A'ishah, may Allah be pleased with her, tells us that when the Prophet ﷺ saw clouds in the sky, his face would change, and when the rain came down he was relieved. 'A'ishah spoke to him about this, and he said: "I don't know; perhaps it is like what a people said." It means: maybe it's like what the people of 'Aad saw! And in another hadith, narrated by Muslim: when he saw the rain, he would say: "Mercy."
 
 [[11:58]]
 

@@ -15,7 +15,7 @@
     "6": {"soft": true, "w": "ejected", "i": "💧", "move": "Make a tiny drop of water with your finger"},
     "7": {"soft": true, "w": "Emerging", "i": "", "move": "Say: Glory be to the Creator"},
     "8": {"w": "return", "i": "🌱", "move": "Close your hand, then open it, meaning: Allah brings us back"},
-    "9": {"w": "secrets", "i": "", "move": "Put your hand on your heart, meaning: Allah knows what is in it"},
+    "9": {"w": "secrets", "i": "", "move": "Raise your hands and say: Allah knows what is in the hearts"},
     "10": {"w": "helper", "i": "", "move": "Point up, meaning: Allah alone gives victory"},
     "11": {"w": "returns", "i": "🌧️", "move": "Wiggle your fingers from up high to down low, like rain"},
     "12": {"w": "cracks open", "i": "🌱", "move": "Put your hands together, then slowly move them apart, like a plant coming out of the ground"},
@@ -56,7 +56,7 @@ Here is the big idea we will learn: **Allah created us and is able to bring us b
 
 [[86:3]]
 
-Allah swears by «the sky and the night comer». The Arabic word for "the night comer", *al-tariq*, is not the boy's name Tariq here. It means the one that comes at night, like someone knocking at the door. Then He asks: «And what can make you know what is the night comer»? That means: do you know what it is? And the answer: «It is the piercing star». That means the bright star, whose light is so strong it is as if it pierces the darkness.
+Allah swears by «the sky and the night comer». And we swear only by Allah. The Arabic word for "the night comer", *al-tariq*, is not the boy's name Tariq here. It means the one that comes at night, like someone knocking at the door. Then He asks: «And what can make you know what is the night comer»? That means: do you know what it is? And the answer: «It is the piercing star». That means the bright star, whose light is so strong it is as if it pierces the darkness.
 
 [[86:4]]
 

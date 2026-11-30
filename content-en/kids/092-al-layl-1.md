@@ -45,7 +45,7 @@ And the idea we will learn: **Whoever gives, fears Allah and believes, Allah mak
 
 [[92:1]]
 
-Allah swears by «the night when it covers». «Covers» means it wraps over everything. The night covers everything with its darkness, so people rest and sleep.
+Allah swears by «the night when it covers», and we swear only by Allah. «Covers» means it wraps over everything. The night covers everything with its darkness, so people rest and sleep.
 
 [[92:2]]
 

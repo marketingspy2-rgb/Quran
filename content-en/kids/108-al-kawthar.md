@@ -7,7 +7,7 @@
   "idea": "Allah gave our Prophet a great amount of good, and we thank Allah with prayer.",
   "hue": 195,
   "keys": {
-    "1": {"w": "al-Kawthar", "i": "🏞️", "move": "Open your hands really, really wide. It means: so much good"},
+    "1": {"w": "al-Kawthar", "i": "", "move": "Open your hands really, really wide. It means: so much good"},
     "2": {"w": "pray", "i": "🕌", "move": "Put your hands on your chest, like standing in prayer"},
     "3": {"w": "cut off", "i": "✂️", "move": "Make scissors with two fingers. It means: cut off"}
   },
@@ -47,7 +47,7 @@ And the idea we will learn: **Allah gave our Prophet a great amount of good, and
 
 The Prophet asked his Companions: "Do you know what al-Kawthar is?" They said: Allah and His Messenger know best.
 
-He said: "It is a river that my Lord, the Mighty and Majestic, has promised me, with a great amount of good on it." That means: it is a river Allah promised him, full of good. And on it is a Pool that his nation will come to on the Day of Resurrection, and its cups are as many as the stars!
+He said: "It is a river that my Lord, the Mighty and Majestic, has promised me, with a great amount of good on it." That means: it is a river Allah promised him, full of good. And he said that it is a Pool that his nation will come to on the Day of Resurrection, and its cups are as many as the stars!
 
 And in another hadith: its water is whiter than milk, and sweeter than honey.
 
