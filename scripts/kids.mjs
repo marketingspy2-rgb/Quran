@@ -8,6 +8,8 @@
 // Prophets' stories for children (files p01-adam-1.md ...) use { p, name, part, parts, title, ... } instead of { s, a }:
 //   their cards [[2:30]] may come from any surah, in the story's order, and each card's key is keyed "2:30".
 //   Only the verses the story needs get a card (not a whole passage).
+// Themed shelves use the same shape with { g, name, ... } instead of { p }: "g": "daily" (آيات كل يوم: آية الكرسي,
+//   خواتيم البقرة, the child memorises them) or "g": "qisas" (حكايات من القرآن: لقمان, أصحاب الكهف ...). Files d01-*.md, q01-*.md.
 // Check one file without building:  node scripts/kids.mjs check content/kids/105-al-fil.md
 import fs from 'node:fs';
 import path from 'node:path';
@@ -19,6 +21,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = 'content/kids';
 // Reading order: الفاتحة, then Juz Amma from الناس up to النبأ, then anything else in mushaf order.
 const rank = s => (s === 1 ? 0 : s >= 78 ? 115 - s : 200 + s);
+// The shelves on the home, in this order: the surahs, آيات كل يوم, the prophets, حكايات من القرآن.
+export const GROUPS = { daily: 'آيات كل يوم', qisas: 'حكايات من القرآن' };
+const shelf = k => (k.p != null ? 2 : k.g === 'daily' ? 1 : k.g ? 3 : 0);
 // No faces, people or hands among the key-word pictures.
 const PEOPLE = /[\u{1F466}-\u{1F487}\u{1F574}-\u{1F575}\u{1F57A}\u{1F590}\u{1F595}\u{1F596}\u{1F600}-\u{1F64F}\u{1F645}-\u{1F64F}\u{1F6B4}-\u{1F6B6}\u{1F918}-\u{1F91F}\u{1F926}\u{1F930}-\u{1F93E}\u{1F9D1}-\u{1F9DF}\u{1F44A}-\u{1F450}\u{270A}-\u{270D}\u{261D}\u{1F446}-\u{1F449}\u{1F44D}\u{1F44E}\u{1F64C}\u{1F64F}\u{1F932}\u{1FAF0}-\u{1FAF8}]/u;
 
@@ -32,7 +37,7 @@ export function parseKids(md, file) {
   if (!m) err('no ```json block');
   let meta;
   try { meta = JSON.parse(m[1]); } catch (e) { err(`bad json: ${e.message}`); }
-  if (meta.p != null) return parseProphet(md, file, meta, m, err);
+  if (meta.p != null || meta.g != null) return parseProphet(md, file, meta, m, err);
   for (const k of ['s', 'a', 'title', 'idea', 'keys', 'ask', 'mission', 'dinner', 'sources']) if (meta[k] == null) err(`json needs "${k}"`);
   const q = quran()[meta.s];
   if (!q) err(`no surah ${meta.s}`);
@@ -109,7 +114,9 @@ function verseCard(s, n, key, err) {
 }
 
 function parseProphet(md, file, meta, m, err) {
-  for (const k of ['p', 'name', 'title', 'idea', 'keys', 'ask', 'mission', 'dinner', 'sources']) if (meta[k] == null) err(`json needs "${k}"`);
+  if (meta.g != null && !GROUPS[meta.g]) err(`"g" must be one of: ${Object.keys(GROUPS).join(', ')}`);
+  if (meta.g != null && meta.p != null) err('a story has "p" (a prophet) or "g" (a shelf), not both');
+  for (const k of [meta.g != null ? 'g' : 'p', 'name', 'title', 'idea', 'keys', 'ask', 'mission', 'dinner', 'sources']) if (meta[k] == null) err(`json needs "${k}"`);
   const part = meta.part || 1, parts = meta.parts || 1;
   if (part > parts) err('part is bigger than parts');
   if (!Array.isArray(meta.sources) || !meta.sources.length) err('"sources" must list at least one source');
@@ -146,7 +153,7 @@ function parseProphet(md, file, meta, m, err) {
   if (!blocks.length || blocks[0].t === 'v') err('the story must open with the child (a paragraph), not with a verse');
   const slug = path.basename(file, '.md');
   return {
-    slug, p: meta.p, name: meta.name, part, parts, title: meta.title, idea: meta.idea, hue: meta.hue,
+    slug, p: meta.p, g: meta.g, name: meta.name, part, parts, title: meta.title, idea: meta.idea, hue: meta.hue,
     ask: meta.ask, mission: meta.mission, dinner: meta.dinner, parents: meta.parents || '', sources: meta.sources,
     sensitive: meta.sensitive || [], words, blocks, cards: seen.size,
   };
@@ -155,8 +162,8 @@ function parseProphet(md, file, meta, m, err) {
 export function loadKids(dir = path.join(root, DIR)) {
   if (!fs.existsSync(dir)) return [];
   const list = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseKids(fs.readFileSync(path.join(dir, f), 'utf8'), f));
-  // the surahs first (in reading order), then the prophets' stories by file name (p01-adam-1, p02-...)
-  list.sort((x, y) => (x.p != null) - (y.p != null) || (x.p != null ? x.slug.localeCompare(y.slug) : rank(x.s) - rank(y.s) || x.part - y.part));
+  // the surahs first (in reading order), then each shelf by file name (d01-..., p01-adam-1, q01-...)
+  list.sort((x, y) => shelf(x) - shelf(y) || (shelf(x) ? x.slug.localeCompare(y.slug) : rank(x.s) - rank(y.s) || x.part - y.part));
   return list;
 }
 
@@ -168,7 +175,7 @@ export function buildKids(out) {
   const files = [];
   for (const k of list) {
     const audio = [];
-    const refs = k.p != null ? k.blocks.filter(b => b.t === 'v').map(b => [b.s, b.n]) : Array.from({ length: k.b - k.a + 1 }, (_, i) => [k.s, k.a + i]);
+    const refs = k.s == null ? k.blocks.filter(b => b.t === 'v').map(b => [b.s, b.n]) : Array.from({ length: k.b - k.a + 1 }, (_, i) => [k.s, k.a + i]);
     for (const [s, n] of refs) {
       const code = String(s).padStart(3, '0') + String(n).padStart(3, '0');
       if (!fs.existsSync(path.join(root, 'public/audio/kids', code + '.mp3'))) throw new Error(`${k.slug}: no recitation public/audio/kids/${code}.mp3`);
@@ -178,7 +185,7 @@ export function buildKids(out) {
     fs.writeFileSync(path.join(out, 'kids', k.slug + '.json'), JSON.stringify({ ...shown, audio }));
     files.push(`kids/${k.slug}.json`);
   }
-  const index = list.map(k => ({ slug: k.slug, s: k.s, p: k.p, name: k.name, title: k.title, idea: k.idea, hue: k.hue, part: k.part, parts: k.parts, a: k.a, b: k.b, cards: k.cards, min: Math.max(3, Math.round(k.words / 110)) }));
+  const index = list.map(k => ({ slug: k.slug, s: k.s, p: k.p, g: k.g, name: k.name, title: k.title, idea: k.idea, hue: k.hue, part: k.part, parts: k.parts, a: k.a, b: k.b, cards: k.cards, min: Math.max(3, Math.round(k.words / 110)) }));
   fs.writeFileSync(path.join(out, 'kids/index.json'), JSON.stringify(index));
   files.push('kids/index.json');
   return { files, list };
@@ -189,7 +196,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv[2] === 'c
   for (const f of process.argv.slice(3)) {
     try {
       const k = parseKids(fs.readFileSync(f, 'utf8'), path.basename(f));
-      const nv = k.p != null ? k.cards : k.b - k.a + 1, lo = nv > 6 ? 300 : 230;
+      const nv = k.s == null ? k.cards : k.b - k.a + 1, lo = nv > 6 ? 300 : 230;
       console.log(`ok ${path.basename(f)}: ${nv} verse cards, ${k.blocks.filter(b => b.t === 'q').length} questions, ${k.words} words${k.words < lo || k.words > 650 ? '  (WARNING: aim for 300 to 500 words)' : ''}`);
     } catch (e) { bad++; console.log('ERROR ' + e.message); }
   }

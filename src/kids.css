@@ -145,5 +145,40 @@
 .k-parents ul{padding-inline-start:20px;margin:0}
 .k-src-h{margin:14px 0 4px;font-weight:800}
 .k-draft{font-size:13px!important}
+/* «راجع حفظك» on the home */
+.k-rev{display:flex;align-items:center;gap:14px;margin:4px 0 8px;padding:14px 18px;border-radius:24px;text-decoration:none;color:inherit;background:var(--k-card);
+  box-shadow:0 0 0 2.5px #8BD86B,0 10px 22px -16px #2f7d43}
+.k-rev-i{flex:none;width:50px;height:50px;border-radius:18px;display:grid;place-items:center;font-size:28px;background:#E8F7DF;animation:k-bob 3s ease-in-out infinite}
+.k-rev b{display:block;font-family:var(--display);font-weight:800;font-size:20px}.k-rev small{display:block;font-size:14px;line-height:1.6;color:var(--k-soft)}
+.k-rev:active{transform:scale(.98)}
+/* «رتّب الآيات» */
+.ko{display:grid;gap:12px}
+.ko-done{list-style:none;margin:0;padding:0;display:grid;gap:8px;min-height:8px}
+.ko-done li{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:18px;background:hsl(150 55% 92%);color:hsl(150 50% 22%);font-size:20px;line-height:1.8;animation:k-pop .35s cubic-bezier(.3,1.6,.5,1)}
+.ko-n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:800;background:hsl(150 50% 55%);color:#fff}
+.ko-pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.ko-o,.km-o{min-height:50px;padding:6px 16px;border-radius:16px;border:0;font:inherit;font-size:20px;line-height:1.7;font-weight:600;background:hsl(var(--h) 80% 93%);color:hsl(var(--h) 55% 25%);cursor:pointer;box-shadow:0 4px 0 hsl(var(--h) 60% 80%)}
+.ko-o:active,.km-o:active{transform:translateY(2px);box-shadow:0 2px 0 hsl(var(--h) 60% 80%)}
+.ko-o.no,.km-o.no,.kr-o.no{animation:k-shake .4s}
+.ko-again{justify-self:center}
+/* «طابق الكلمة بصورتها» */
+.km{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.km-col{display:grid;gap:10px;align-content:start}
+.km-e{font-size:34px;line-height:1.2}
+.km-o.sel{box-shadow:0 0 0 3px hsl(var(--h) 70% 50%),0 4px 0 hsl(var(--h) 60% 80%);transform:translateY(-2px)}
+.km-o.done{background:hsl(var(--mh) 75% 88%);color:hsl(var(--mh) 55% 25%);box-shadow:0 4px 0 hsl(var(--mh) 55% 70%);cursor:default;animation:k-pop .35s cubic-bezier(.3,1.6,.5,1)}
+/* «راجع حفظك» */
+.k-cover-sm{padding-bottom:24px}.k-cover-sm .k-cover-t{font-size:30px}
+.k-review .kv{margin-top:22px}
+.kr-opts{display:grid;gap:10px}
+.kr-opts.done .kr-o:not(.yes){opacity:.35}
+.kr-o{height:auto;min-height:54px;padding:8px 16px;line-height:1.8}
+.kr-next{margin-top:18px;text-align:center}
+.kr-full{margin:0 0 16px;padding:14px 16px;border-radius:22px;background:hsl(150 55% 92%);color:hsl(150 50% 20%);font-size:24px;line-height:2;animation:k-pop .4s cubic-bezier(.3,1.6,.5,1)}
+.k-back-in{position:static;margin:8px 0;background:var(--k-line);color:var(--k-ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) :is(.ko-done li,.kr-full){background:hsl(150 30% 20%);color:hsl(150 50% 85%)}
+  :root:not([data-theme="light"]):not([data-theme="paper"]) .k-rev-i{background:hsl(110 30% 22%)}}
+:root[data-theme="dark"] :is(.ko-done li,.kr-full){background:hsl(150 30% 20%);color:hsl(150 50% 85%)}
+:root[data-theme="dark"] .k-rev-i{background:hsl(110 30% 22%)}
 @media (prefers-reduced-motion:reduce){#kids *,#kids *::before,#kids *::after{animation:none!important;transition:none!important}}
 @media (max-width:380px){.k-tree{width:104px}.kt{width:96px;height:88px}.k-h1{font-size:32px}.kv-t{font-size:25px}}

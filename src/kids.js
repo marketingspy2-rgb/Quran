@@ -5,6 +5,11 @@
 // «فكّر» bubbles, the game «وش الكلمة الجاية؟», the whole part recited verse by verse (with «خبّي الكلمات» to test
 // yourself), and the ending: the big idea, a question, today's mission, «حفظتها» that grows the memorising tree,
 // and «للأهل» folded at the end. No points, no ranking, no telling off: a wrong answer just says try again.
+// Activities after the story: «رتّب الآيات» (tap the verses, or the pieces of one long verse, in order) and
+// «طابق الكلمة بصورتها» (key word ↔ its picture). The home has «راجع حفظك» (#kids/review): a verse from a surah the
+// child memorised, recited, and three beginnings to pick the verse that comes after it.
+// Shelves: the surahs (الفاتحة, جزء عمّ, جزء تبارك), «آيات كل يوم» (g: daily, memorised like a surah),
+// the prophets' stories (p) and «حكايات من القرآن» (g: qisas). A story without "s" gathers verses from anywhere.
 const Kids = (() => {
 'use strict';
 const $ = id => document.getElementById(id);
@@ -32,8 +37,17 @@ let index = null, loading = null;
 const cache = {};
 const loadIndex = () => index ? Promise.resolve(index) : (loading ||= fetch('kids/index.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => (index = d)));
 const loadStory = slug => cache[slug] ? Promise.resolve(cache[slug]) : fetch(`kids/${slug}.json`).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => (cache[slug] = d));
-// A prophet's story (k.p) gathers verses from several surahs; a surah story covers one passage.
-const isP = k => k.p != null;
+// A prophet's story (k.p) or a shelf story (k.g) gathers verses from several places; a surah story covers one passage.
+const isP = k => k.s == null;
+// The surahs and «آيات كل يوم» are memorised (the tree, «حفظتها», the review game); the stories are not.
+const canMem = k => !isP(k) || k.g === 'daily';
+const shelfOf = k => k.p != null ? 'p' : k.g ? k.g : k.s === 1 ? 'f' : k.s >= 78 ? 'amma' : k.s >= 67 ? 'tabarak' : 'other';
+const SHELF = { amma: 'جزء عمّ، من الناس طالعين', tabarak: 'جزء تبارك', other: 'سور ثانية', daily: 'آيات كل يوم', p: 'قصص الأنبياء عليهم السلام', qisas: 'حكايات من القرآن' };
+const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+// The first words of a verse, to name it on a button.
+const short = (t, n = 4) => { const w = t.split(' '); return w.length > n + 1 ? w.slice(0, n).join(' ') + ' …' : t; };
+// The pieces of one long verse between its stop marks (آية الكرسي has nine).
+const pieces = t => t.split(/\s*[\u06D6-\u06DB]\s*/).map(x => x.trim()).filter(x => x.split(' ').length >= 2);
 const sub = k => isP(k) ? (k.parts > 1 ? `${k.name} · الحلقة ${AR(k.part)} من ${AR(k.parts)}` : k.name)
   : k.parts > 1 ? `${k.name} · الجزء ${AR(k.part)} من ${AR(k.parts)}` : `سورة ${k.name}`;
 const ayat = k => isP(k) ? `${AR(k.cards)} آيات من القرآن` : k.parts > 1 ? `الآيات ${AR(k.a)} إلى ${AR(k.b)}` : `${AR(k.b - k.a + 1)} آيات`;
@@ -75,7 +89,7 @@ function tree(done, total) {
     <ellipse class="kt-bud" cx="49" cy="44" rx="7" ry="4" transform="rotate(-30 49 44)"/><ellipse class="kt-bud" cx="71" cy="40" rx="7" ry="4" transform="rotate(25 71 40)"/>${leaves.join('')}${flowers}</svg>`;
 }
 function renderHome(el) {
-  const surahs = index.filter(k => !isP(k)), total = surahs.length, mem = surahs.filter(k => st.mem[k.slug]).length;
+  const surahs = index.filter(canMem), total = surahs.length, mem = surahs.filter(k => st.mem[k.slug]).length;
   const nextUp = index.find(k => !st.read[k.slug]) || index[0];
   let lastS = 0;
   el.innerHTML = `<div class="k-home">
@@ -84,11 +98,11 @@ function renderHome(el) {
         <p class="k-lead">حكايات السور وقصص الأنبياء، نسمعها ونفهمها ونحفظها مع بعض.</p></div>
       <div class="k-tree">${tree(mem, total)}<span>${mem ? `حفظت ${AR(mem)} من ${AR(total)}` : 'شجرتك تكبر مع كل سورة تحفظها'}</span></div>
     </header>
+    ${mem ? `<a class="k-rev" href="#kids/review"><span class="k-rev-i" aria-hidden="true">🌱</span><span><b>راجع حفظك</b><small>نسمع آية من اللي حفظتها، وانت تختار الآية اللي بعدها</small></span></a>` : ''}
     <a class="k-next" href="#kids/${nextUp.slug}" style="--h:${nextUp.hue}"><small>${st.read[nextUp.slug] ? 'ارجع لها' : 'الحكاية الجاية'}</small><b>${esc(nextUp.title)}</b><span>${esc(sub(nextUp))}</span><i>${ic.play}</i></a>
     <ol class="k-path">${index.map((k, i) => {
-      const head = isP(k) ? (lastS !== 'p' ? '<li class="k-sep">قصص الأنبياء عليهم السلام</li>' : '')
-        : k.s !== lastS && k.s !== 1 && lastS === 1 ? '<li class="k-sep">جزء عمّ، من الناس طالعين</li>' : '';
-      lastS = isP(k) ? 'p' : k.s;
+      const sh = shelfOf(k), head = sh !== lastS && SHELF[sh] ? `<li class="k-sep">${SHELF[sh]}</li>` : '';
+      lastS = sh;
       return `${head}<li><a class="k-card${st.mem[k.slug] ? ' mem' : st.read[k.slug] ? ' read' : ''}" href="#kids/${k.slug}" style="--h:${k.hue};--i:${i}">
         <span class="k-num">${AR(i + 1)}</span><span class="k-card-in"><b>${esc(k.title)}</b><span>${esc(sub(k))} · ${ayat(k)}</span></span>
         ${st.mem[k.slug] ? `<span class="k-badge">${ic.star}حفظتها</span>` : st.read[k.slug] ? '<span class="k-badge soft">قريتها</span>' : ''}</a></li>`;
@@ -125,13 +139,43 @@ function game(k) {
       <div class="kg-opts">${opts.map(o => `<button type="button" class="kg-o">${esc(o)}</button>`).join('')}</div></div>`;
   }).join('');
 }
+// «رتّب الآيات»: the verses (up to six in a row), or the pieces of a story's one or two long verses.
+function orderSet(k) {
+  const vs = k.blocks.filter(b => b.t === 'v');
+  if (vs.length >= 3) {
+    const at = vs.length > 6 ? Math.floor(Math.random() * (vs.length - 5)) : 0;
+    return { what: isP(k) && k.g !== 'daily' ? 'آيات الحكاية' : 'الآيات', items: vs.slice(at, at + 6).map(v => short(v.text)) };
+  }
+  const ps = vs.flatMap(v => pieces(v.text));
+  return ps.length >= 3 ? { what: 'أجزاء الآية', items: ps.slice(0, 9).map(t => short(t, 5)) } : null;
+}
+function orderHTML(o) {
+  return `<div class="ko"><ol class="ko-done" aria-live="polite"></ol>
+    <div class="ko-pool">${shuffle(o.items.map((t, i) => [t, i])).map(([t]) => `<button type="button" class="ko-o">${esc(t)}</button>`).join('')}</div>
+    <button type="button" class="k-chip ko-again" hidden>${ic.rep}<span>مرة ثانية</span></button></div>`;
+}
+// «طابق الكلمة بصورتها»: the key words that have a picture (three to five, each picture once).
+function matchSet(k) {
+  const seen = new Set(), pairs = [];
+  for (const b of k.blocks) {
+    if (b.t !== 'v' || !b.i) continue;
+    const w = b.text.split(' ').slice(b.k[0], b.k[0] + b.k[1]).join(' ');
+    if (seen.has(b.i) || seen.has(w)) continue;
+    seen.add(b.i); seen.add(w); pairs.push([w, b.i]);
+  }
+  return pairs.length >= 3 ? shuffle(pairs).slice(0, 5) : null;
+}
+function matchHTML(pairs) {
+  return `<div class="km"><div class="km-col">${shuffle(pairs.map((p, i) => [p[0], i])).map(([w, i]) => `<button type="button" class="km-o km-w" data-m="${i}">${esc(w)}</button>`).join('')}</div>
+    <div class="km-col">${shuffle(pairs.map((p, i) => [p[1], i])).map(([e, i]) => `<button type="button" class="km-o km-e" data-m="${i}" aria-label="صورة">${e}</button>`).join('')}</div></div>`;
+}
 function renderStory(el, k) {
   const pos = index.findIndex(x => x.slug === k.slug), nx = index[pos + 1];
   let vi = 0;
   const body = k.blocks.map(b => b.t === 'p' ? `<p class="k-p">${b.h}</p>`
     : b.t === 'q' ? `<button type="button" class="k-think"><span class="k-think-q"><span class="k-think-k">فكّر</span>${b.q}</span><span class="k-think-a">${b.ans}</span></button>`
     : card(k, b, vi++)).join('');
-  const verses = k.blocks.filter(b => b.t === 'v');
+  const verses = k.blocks.filter(b => b.t === 'v'), ord = orderSet(k), mt = matchSet(k);
   el.innerHTML = `<div class="k-story" style="--h:${k.hue}">
     <header class="k-cover"><a class="k-back" href="#kids" aria-label="رجوع لركن الصغار">${ic.back}</a>
       <span class="k-cover-pic" aria-hidden="true">${verses.map(v => v.i).filter(Boolean).slice(0, 3).join('')}</span>
@@ -139,7 +183,9 @@ function renderStory(el, k) {
     ${picHTML('k-' + k.slug, k.title, 'k-pic')}
     <div class="k-body">${body}</div>
     <section class="k-sec"><h2 class="k-h2">لعبة: وش الكلمة الجاية؟</h2><p class="k-sec-s">اقرأ أول الآية، واختر الكلمة اللي تكمّلها.</p><div class="kg">${game(k)}</div></section>
-    <section class="k-sec"><h2 class="k-h2">اسمع ${isP(k) ? 'آيات الحكاية' : k.parts > 1 ? 'المقطع' : 'السورة'} كاملة</h2><p class="k-sec-s">بصوت القارئ مشاري العفاسي، آية آية. ردّد وراه.</p>
+    ${ord ? `<section class="k-sec" id="kOrd"><h2 class="k-h2">لعبة: رتّب ${ord.what}</h2><p class="k-sec-s">المس ${ord.what === 'أجزاء الآية' ? 'أجزاء الآية' : 'بدايات الآيات'} بالترتيب، من الأول للآخر.</p>${orderHTML(ord)}</section>` : ''}
+    ${mt ? `<section class="k-sec" id="kMatch"><h2 class="k-h2">لعبة: طابق الكلمة بصورتها</h2><p class="k-sec-s">المس كلمة، وبعدها المس الصورة اللي تناسبها.</p>${matchHTML(mt)}</section>` : ''}
+    <section class="k-sec"><h2 class="k-h2">اسمع ${isP(k) ? (verses.length > 1 ? 'آيات الحكاية' : 'الآية') : k.parts > 1 ? 'المقطع' : 'السورة'} ${verses.length > 1 ? 'كاملة' : ''}</h2><p class="k-sec-s">بصوت القارئ مشاري العفاسي، آية آية. ردّد وراه.</p>
       <div class="kl-tools"><button type="button" class="k-big" id="kAll">${ic.play}<span>شغّل</span></button>
         <button type="button" class="k-chip" id="kTimes" aria-pressed="false">${ic.rep}<span>كل آية ٣ مرات</span></button>
         <button type="button" class="k-chip" id="kHide" aria-pressed="false">${ic.eye}<span>خبّي الكلمات</span></button></div>
@@ -147,7 +193,7 @@ function renderStory(el, k) {
     <section class="k-end"><span class="k-end-k">الفكرة الكبيرة</span><p class="k-idea">${esc(k.idea)}</p>
       <div class="k-ask"><b>سؤال لك</b><p>${esc(k.ask)}</p></div>
       <div class="k-mission"><b>مهمة اليوم</b><p>${esc(k.mission)}</p><button type="button" class="k-chip${st.mission[k.slug] ? ' on' : ''}" id="kMission">${st.mission[k.slug] ? 'سوّيتها، ما شاء الله' : 'سوّيتها!'}</button></div>
-      ${isP(k) ? '' : `<button type="button" class="k-mem${st.mem[k.slug] ? ' on' : ''}" id="kMem">${ic.star}<span>${st.mem[k.slug] ? 'حفظتها! شجرتك كبرت' : 'حفظتها'}</span></button>`}
+      ${!canMem(k) ? '' : `<button type="button" class="k-mem${st.mem[k.slug] ? ' on' : ''}" id="kMem">${ic.star}<span>${st.mem[k.slug] ? 'حفظتها! شجرتك كبرت' : 'حفظتها'}</span></button>`}
       ${nx ? `<a class="k-nx" href="#kids/${nx.slug}" style="--h:${nx.hue}"><small>الحكاية الجاية</small><b>${esc(nx.title)}</b><span>${esc(sub(nx))}</span></a>` : ''}
     </section>
     <details class="k-parents"><summary>للأهل</summary>
@@ -156,9 +202,12 @@ function renderStory(el, k) {
       <p class="k-draft">مسودة، ما راجعها مختص شرعي للحين.</p></details>
   </div>`;
   if (!st.read[k.slug]) { st.read[k.slug] = Date.now(); save(); }
-  wire(el, k, verses);
+  wire(el, k, verses, ord);
 }
-function wire(el, k, verses) {
+const cheer = m => { toast(m); if (window.qisasConfetti) window.qisasConfetti(['#FFC94A', '#5EC8A8', '#FF7A8A', '#6FA8FF']); };
+const nope = t => { t.classList.remove('no'); void t.offsetWidth; t.classList.add('no'); };
+function wire(el, k, verses, ord) {
+  let pos = 0, pick = null;
   const src = i => k.audio[i];
   const cardOf = n => el.querySelector(`.kv[data-n="${n}"]`);
   const lit = n => { el.querySelectorAll('.kv.on,.kl li.on').forEach(x => x.classList.remove('on')); if (n >= 0) { const c = cardOf(n); if (c) c.classList.add('on'); const li = el.querySelector(`.kl li[data-n="${n}"]`); if (li) li.classList.add('on'); } };
@@ -170,18 +219,49 @@ function wire(el, k, verses) {
   };
   let active = null;
   const end = () => { setBtn(active, false); active = null; lit(-1); };
-  el.addEventListener('click', e => {
+  // onclick, not addEventListener: #kids stays the same element from story to story, so one handler at a time
+  el.onclick = e => {
     const t = e.target.closest('button');
     if (!t) return;
     if (t.classList.contains('k-think')) { t.classList.toggle('open'); return; }
+    if (t.classList.contains('ko-o')) {
+      // the right one is the next in order; two buttons with the same words are both right
+      if (t.textContent !== ord.items[pos]) { nope(t); return; }
+      pos++;
+      const box = t.closest('.ko'), li = document.createElement('li');
+      li.innerHTML = `<span class="ko-n">${AR(pos)}</span>${esc(t.textContent)}`;
+      box.querySelector('.ko-done').append(li); t.remove();
+      if (pos === ord.items.length) { box.querySelector('.ko-again').hidden = false; cheer('رتّبتها كلها، ما شاء الله!'); }
+      return;
+    }
+    if (t.classList.contains('ko-again')) {
+      const box = t.closest('.ko'), o = orderSet(k);
+      ord.items = o.items; pos = 0;
+      box.outerHTML = orderHTML(o);
+      return;
+    }
+    if (t.classList.contains('km-o')) {
+      if (t.classList.contains('done')) return;
+      if (!pick || pick.classList.contains('km-w') === t.classList.contains('km-w')) {
+        if (pick) pick.classList.remove('sel');
+        pick = t; t.classList.add('sel'); return;
+      }
+      if (pick.dataset.m === t.dataset.m) {
+        const hue = 40 + (+t.dataset.m) * 67;
+        for (const x of [pick, t]) { x.classList.remove('sel'); x.classList.add('done'); x.style.setProperty('--mh', hue); }
+        pick = null;
+        if (!el.querySelector('.km-o:not(.done)')) cheer('طابقتها كلها!');
+      } else { nope(t); }
+      return;
+    }
     if (t.classList.contains('kg-o')) {
       const q = t.closest('.kg-q');
       if (q.classList.contains('done')) return;
       if (t.textContent === q.dataset.ans) {
         q.classList.add('done'); t.classList.add('yes');
         q.querySelector('.kg-gap').textContent = q.dataset.ans;
-        if (!el.querySelector('.kg-q:not(.done)')) { toast('ممتاز! كمّلت كل الآيات'); if (window.qisasConfetti) window.qisasConfetti(['#FFC94A', '#5EC8A8', '#FF7A8A', '#6FA8FF']); }
-      } else { t.classList.remove('no'); void t.offsetWidth; t.classList.add('no'); }
+        if (!el.querySelector('.kg-q:not(.done)')) cheer('ممتاز! كمّلت كل الآيات');
+      } else nope(t);
       return;
     }
     if (t.dataset.play != null || t.dataset.rep != null) {
@@ -221,9 +301,61 @@ function wire(el, k, verses) {
       t.classList.toggle('on', on); t.lastElementChild.textContent = on ? 'حفظتها! شجرتك كبرت' : 'حفظتها';
       if (on) { if (window.qisasConfetti) window.qisasConfetti(['#5EC8A8', '#FFC94A', '#8BD86B']); toast('ورقة جديدة في شجرتك'); }
     }
-  });
+  };
   // In «خبّي الكلمات» a tap on a hidden word shows it.
   $('kList').addEventListener('click', e => { const w = e.target.closest('.kl-w'); if (w && $('kList').classList.contains('hide')) w.classList.add('show'); });
+}
+
+// ---------- «راجع حفظك»: a verse from what the child memorised, and three beginnings to pick the one after it ----------
+function reviewPool() {
+  const m = index.filter(k => canMem(k) && st.mem[k.slug]);
+  return m.length ? m : index.filter(k => canMem(k) && st.read[k.slug]);
+}
+function reviewRound(el, mine) {
+  const pool = reviewPool();
+  if (!pool.length) {
+    el.innerHTML = `<div class="k-home"><a class="k-back k-back-in" href="#kids" aria-label="رجوع لركن الصغار">${ic.back}</a>
+      <p class="k-wait">اقرأ حكاية سورة واحفظها، وبعدها تعال نراجع مع بعض.</p></div>`;
+    return;
+  }
+  const k0 = pool[Math.floor(Math.random() * pool.length)];
+  loadStory(k0.slug).then(k => {
+    if (decodeURIComponent(location.hash.slice(1)) !== mine) return;
+    const vs = k.blocks.filter(b => b.t === 'v');
+    // one long verse: its pieces (no recitation for a piece); otherwise the verses with their recitation
+    const byVerse = vs.length >= 2;
+    const units = byVerse ? vs.map((v, i) => ({ t: v.text, a: k.audio[i] })) : vs.flatMap(v => pieces(v.text)).map(t => ({ t }));
+    if (units.length < 3) { reviewRound(el, mine); return; }
+    const i = Math.floor(Math.random() * (units.length - 1)), ans = short(units[i + 1].t);
+    const others = shuffle([...new Set(units.map(u => short(u.t)).filter(x => x !== ans))]).slice(0, 2);
+    el.innerHTML = `<div class="k-story k-review" style="--h:${k.hue}">
+      <header class="k-cover k-cover-sm"><a class="k-back" href="#kids" aria-label="رجوع لركن الصغار">${ic.back}</a>
+        <p class="k-cover-s">راجع حفظك · ${esc(sub(k))}</p><h1 class="k-cover-t">وش ${byVerse ? 'الآية' : 'اللي'} بعدها؟</h1></header>
+      <div class="k-sec"><figure class="kv on"><div class="kv-top"><span class="kv-n">${esc(k.title)}</span></div>
+        <p class="kv-t" lang="ar">${esc(units[i].t)}</p>
+        ${units[i].a ? `<div class="kv-tools"><button type="button" class="kv-btn" id="krPlay">${ic.play}<span>اسمعها</span></button></div>` : ''}</figure>
+      <p class="k-sec-s">وش ${units[i].a ? 'الآية' : 'الجزء'} اللي بعدها؟ اختر بدايتها.</p>
+      <div class="kr-opts">${shuffle([ans, ...others]).map(o => `<button type="button" class="kg-o kr-o">${esc(o)}</button>`).join('')}</div>
+      <div class="kr-next" hidden><p class="kr-full" lang="ar">${esc(units[i + 1].t)}</p>
+        <button type="button" class="k-big" id="krMore">${ic.rep}<span>وحدة ثانية</span></button></div></div></div>`;
+    const play = (u, b) => { if (!u.a) return; playQueue([{ src: u.a, n: 0 }], null, () => b && b.classList.remove('on')); if (b) b.classList.add('on'); };
+    el.onclick = e => {
+      const t = e.target.closest('button');
+      if (!t) return;
+      if (t.id === 'krPlay') { play(units[i], t); return; }
+      if (t.id === 'krMore') { stopAudio(); reviewRound(el, mine); return; }
+      if (t.classList.contains('kr-o')) {
+        const box = el.querySelector('.kr-opts');
+        if (box.classList.contains('done')) return;
+        if (t.textContent !== ans) { nope(t); toast('قريب! جرّب مرة ثانية'); return; }
+        box.classList.add('done'); t.classList.add('yes');
+        el.querySelector('.kr-next').hidden = false;
+        play(units[i + 1]);
+        cheer('صح! الله يحفظك');
+      }
+    };
+    if (units[i].a && !still()) setTimeout(() => { if (decodeURIComponent(location.hash.slice(1)) === mine) play(units[i], el.querySelector('#krPlay')); }, 400);
+  }).catch(() => { el.innerHTML = '<p class="k-wait">ما قدرنا نفتح المراجعة. تأكد من الاتصال وجرّب مرة ثانية.</p>'; });
 }
 
 // ---------- routing ----------
@@ -240,8 +372,10 @@ function show(v, h, kit) {
   const fail = () => { el.innerHTML = '<p class="k-wait">ما قدرنا نفتح ركن الصغار. تأكد من الاتصال وجرّب مرة ثانية.</p>'; };
   loadIndex().then(() => {
     if (decodeURIComponent(location.hash.slice(1)) !== mine) return;
+    el.onclick = null;
     if (h === 'kids') { renderHome(el); return; }
     const slug = h.slice(5);
+    if (slug === 'review') { reviewRound(el, mine); return; }
     if (!index.some(k => k.slug === slug)) { location.hash = 'kids'; return; }
     return loadStory(slug).then(k => { if (decodeURIComponent(location.hash.slice(1)) === mine) renderStory(el, k); });
   }).catch(fail);
