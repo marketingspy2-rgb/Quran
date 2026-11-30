@@ -26,6 +26,11 @@ const LANG = argLang > 0 ? process.argv[argLang + 1] : 'ar';
 const EN = LANG === 'en';
 const out = path.resolve(argOut > 0 ? process.argv[argOut + 1] : path.join(root, EN ? 'dist/en' : 'dist'));
 // src files (code): the English edition gets them with their Arabic texts swapped.
+// Modules the English edition gets only once their UI is translated (i18n/en/<module>.js.json exists). Until then
+// rihla and teacher are replaced by the stand-ins in i18n/en/stub-<module>.js, and the others are left out.
+const OPT_MODS = ['wave6', 'rihla', 'teacher', 'classroom', 'kids', 'share'];
+const enOn = m => !EN || fs.existsSync(path.join(root, 'i18n/en', m + '.js.json'));
+const stub = m => { const f = path.join(root, 'i18n/en', `stub-${m}.js`); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') + '\n' : ''; };
 const rd = p => { const t = fs.readFileSync(path.join(root, p), 'utf8'); return EN && p.startsWith('src/') ? translateSource(root, p.slice(4), t) : t; };
 // Content is read from croot: the repo for Arabic, a staging copy for English (see stageEn).
 let croot = root;
@@ -161,7 +166,7 @@ function build() {
   if (pro.stories.length) console.log(`  prophets: ${pro.stories.length} stories, ${pro.stories.reduce((n, s) => n + s.chapters.length, 0)} chapters, ${pro.stories.reduce((n, s) => n + s.words, 0)} words`);
 
   // ركن الصغار: kids/index.json and one file per story, fetched when the section is opened.
-  const kids = EN ? { files: [], list: [] } : buildKids(out); // English edition: no kids section yet
+  const kids = enOn('kids') ? buildKids(out) : { files: [], list: [] }; // English edition: content-en/kids, once the kids UI is translated
   files.push(...kids.files);
   if (kids.list.length) console.log(`  kids: ${kids.list.length} stories, ${kids.list.reduce((n, k) => n + k.words, 0)} words`);
 
@@ -210,7 +215,7 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + (EN ? '' : '\n' + rd('src/wave6.css') + '\n' + rd('src/kids.css') + '\n' + rd('src/share.css'));
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + ['wave6', 'kids', 'share'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
@@ -220,7 +225,7 @@ function build() {
   if (pics.length) console.log(`  pictures: ${pics.length} scene pictures`);
   const artJs = rd('src/art.js').replace('/*COVERS*/[]', () => JSON.stringify(covers)).replace('/*PICS*/[]', () => JSON.stringify(pics))
     .replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/').replace('`pictures/${key}', () => EN ? '`../pictures/${key}' : '`pictures/${key}');
-  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + (EN ? fs.readFileSync(path.join(root, 'i18n/en/stubs.js'), 'utf8') + '\n' : rd('src/wave6.js') + '\n' + rd('src/rihla.js') + '\n' + rd('src/teacher.js') + '\n' + rd('src/classroom.js') + '\n' + rd('src/kids.js') + '\n' + rd('src/vendor/qrcode.js') + '\n' + rd('src/share.js') + '\n') + rd('src/app.js');
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.
@@ -250,7 +255,7 @@ function build() {
     .replace('__VERSION__', version);
   if (EN) {
     // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).
-    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'sw.js']
+    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'sw.js'].concat(OPT_MODS.filter(enOn).map(m => m + '.js'))
       .flatMap(f => leftovers(root, f, rd('src/' + f)));
     if (left.length) {
       fs.writeFileSync(path.join(croot, 'ui-arabic-left.txt'), left.map(l => l.join(':')).join('\n'));

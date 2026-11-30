@@ -12,11 +12,20 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, SURAH_NAMES } from './story.mjs';
-import { quran, fold } from './prophets.mjs';
+import { esc, SURAH_NAMES as SURAH_AR, SURAH_EN } from './story.mjs';
+import { quran as quranAr, fold as foldAr } from './prophets.mjs';
+import { saheeh } from './saheeh.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = 'content/kids';
+// The English edition (QISAS_LANG=en) reads content-en/kids: the same files with English prose. A card then shows the
+// Saheeh International meaning of the verse (the recitation stays Arabic), and its key word "w" must be in that meaning.
+const EN = () => process.env.QISAS_LANG === 'en';
+const DIR = () => EN() ? 'content-en/kids' : 'content/kids';
+const quran = () => EN() ? saheeh() : quranAr();
+const fold = w => EN() ? w.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9']+/g, '') : foldAr(w);
+const SURAH_NAMES = new Proxy(SURAH_AR, { get: (t, k) => EN() && /^\d+$/.test(String(k)) && SURAH_EN[+k] ? SURAH_EN[+k][0] : t[k] });
+// Prose must be in the edition's own script: no Latin letters in Arabic, no Arabic letters in English.
+const wrongScript = t => EN() ? /[\u0600-\u06FF]/.test(t) : /[A-Za-z]/.test(t);
 // Reading order: الفاتحة, then Juz Amma from الناس up to النبأ, then anything else in mushaf order.
 const rank = s => (s === 1 ? 0 : s >= 78 ? 115 - s : 200 + s);
 // No faces, people or hands among the key-word pictures.
@@ -60,7 +69,7 @@ export function parseKids(md, file) {
       const key = meta.keys[n] || meta.keys[String(n)];
       if (!key || !key.w) err(`verse ${n} needs a key word in "keys"`);
       const text = q[n - 1];
-      const tw = text.split(' '), fw = tw.map(fold), want = fold(key.w).split(' ');
+      const tw = text.split(' '), fw = tw.map(fold), want = EN() ? key.w.split(' ').map(fold).filter(Boolean) : fold(key.w).split(' ');
       let at = -1;
       for (let i = 0; i + want.length <= fw.length && at < 0; i++) if (want.every((w, k) => fw[i + k] === w)) at = i;
       if (at < 0) err(`key word "${key.w}" is not in verse ${n}: ${fold(text)}`);
@@ -78,7 +87,7 @@ export function parseKids(md, file) {
       continue;
     }
     if (/^#|^- |^\d+\. /.test(t)) err(`only paragraphs, cards and ?? questions in a kids story: ${t.slice(0, 60)}`);
-    if (/[A-Za-z]/.test(t)) err(`Latin letters in the story: ${t.slice(0, 60)}`);
+    if (wrongScript(t)) err(`${EN() ? 'Arabic' : 'Latin'} letters in the story: ${t.slice(0, 60)}`);
     words += t.split(/\s+/).length;
     blocks.push({ t: 'p', h: inline(t.replace(/\n/g, ' ')) });
   }
@@ -99,13 +108,13 @@ function verseCard(s, n, key, err) {
   const text = (quran()[s] || [])[n - 1];
   if (!text) err(`no verse ${s}:${n}`);
   if (!key || !key.w) err(`verse ${s}:${n} needs a key word in "keys"`);
-  const tw = text.split(' '), fw = tw.map(fold), want = fold(key.w).split(' ');
+  const tw = text.split(' '), fw = tw.map(fold), want = EN() ? key.w.split(' ').map(fold).filter(Boolean) : fold(key.w).split(' ');
   let at = -1;
   for (let i = 0; i + want.length <= fw.length && at < 0; i++) if (want.every((w, k) => fw[i + k] === w)) at = i;
   if (at < 0) err(`key word "${key.w}" is not in verse ${s}:${n}: ${fold(text)}`);
   if (key.i && PEOPLE.test(key.i)) err(`verse ${s}:${n}: the picture ${key.i} shows a person, a face or a hand`);
   if (!key.move || key.move.length < 6) err(`verse ${s}:${n} needs a "move" (a hand movement)`);
-  return { t: 'v', s, n, sn: `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move };
+  return { t: 'v', s, n, sn: EN() ? `Surah ${SURAH_NAMES[s]}` : `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move };
 }
 
 function parseProphet(md, file, meta, m, err) {
@@ -137,7 +146,7 @@ function parseProphet(md, file, meta, m, err) {
       continue;
     }
     if (/^#|^- |^\d+\. /.test(t)) err(`only paragraphs, cards and ?? questions in a kids story: ${t.slice(0, 60)}`);
-    if (/[A-Za-z]/.test(t)) err(`Latin letters in the story: ${t.slice(0, 60)}`);
+    if (wrongScript(t)) err(`${EN() ? 'Arabic' : 'Latin'} letters in the story: ${t.slice(0, 60)}`);
     words += t.split(/\s+/).length;
     blocks.push({ t: 'p', h: inline(t.replace(/\n/g, ' ')) });
   }
@@ -152,7 +161,7 @@ function parseProphet(md, file, meta, m, err) {
   };
 }
 
-export function loadKids(dir = path.join(root, DIR)) {
+export function loadKids(dir = path.join(root, DIR())) {
   if (!fs.existsSync(dir)) return [];
   const list = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseKids(fs.readFileSync(path.join(dir, f), 'utf8'), f));
   // the surahs first (in reading order), then the prophets' stories by file name (p01-adam-1, p02-...)
