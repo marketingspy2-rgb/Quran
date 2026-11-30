@@ -38,7 +38,7 @@
   "kbar": "A question for adults: Ibn Kathir reports that part of the reward of a good deed is a good deed after it, and part of the punishment of a bad deed is a bad deed after it. Have you seen this in your life?",
   "src": "al-Muyassar and Ibn Kathir"
  },
- "events": ["An oath by the night, the day, and male and female", "Your efforts are diverse", "Whoever gives, fears Allah and believes: eased toward ease", "Whoever withholds, thinks himself free of need and denies: eased toward difficulty", "His wealth won't help him when he falls", "The righteous one gives, seeking his Lord's countenance", "And he is going to be satisfied"],
+ "events": ["An oath by the night, the day, and male and female", "Your efforts are diverse", "Whoever gives, fears Allah and believes: eased toward ease", "Whoever withholds, thinks himself free of need and denies: eased toward difficulty", "His wealth won't help him when he falls", "The righteous one gives, seeking the countenance of his Lord, Most High", "And he is going to be satisfied"],
  "close": {
   "say": "The surah began with {{92:4|Indeed, your efforts are diverse}}: people running in every direction. And it ended with {{92:20|seeking the countenance of his Lord, Most High}}.",
   "why": "At the start it asked you: where are you running? And at the end it answered you: the running that lasts is the running done for Allah.",

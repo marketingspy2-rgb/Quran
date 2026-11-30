@@ -18,7 +18,7 @@
  "ayat": [1, 3],
  "words": [
   { "w": "والعصر", "a": 1, "m": "the night and the day, the setting of the servants' actions and deeds", "ex": "Ibn 'Uthaymeen: the most correct view is that it is time, the time you're living." },
-  { "w": "خسر", "a": 2, "m": "the opposite of profit", "ex": "And it comes with \"in\": as if a person is drowning in loss, and it surrounds him on every side." },
+  { "w": "خسر", "a": 2, "m": "the one in loss, the opposite of the one who profits", "ex": "And it comes with \"in\": as if a person is drowning in loss, and it surrounds him on every side." },
   { "w": "وتواصوا", "a": 3, "m": "they urge one another", "ex": "Not only doing what's right yourself: you urge others to it, and accept it when they urge you." },
   { "w": "بالصبر", "a": 3, "m": "patience in obeying Allah, in keeping away from disobeying Him, and with His painful decrees", "ex": "Three kinds of patience." }
  ],
@@ -46,7 +46,7 @@
  "qs": [
   { "f": "fh", "q": "What does Allah swear by at the start of the surah?", "o": ["The sun", "Al-'asr, meaning time", "The moon", "The dawn"], "a": 1, "why": "Ibn 'Uthaymeen: the most correct view is that al-'asr is time." },
   { "f": "fh", "q": "How many qualities save a person from loss?", "o": ["Two", "Three", "Four", "Five"], "a": 2, "why": "Believed, did righteous deeds, advised each other to truth, and advised each other to patience." },
-  { "f": "fh", "q": "\"Mankind\" in the surah means?", "o": ["One person", "Every human being", "Only the disbeliever", "The Prophet"], "a": 1, "why": "Ibn 'Uthaymeen: put \"every\" in place of \"the\"." },
+  { "f": "fh", "q": "\"Mankind\" in the surah means?", "o": ["One person", "Every human being", "Only the disbeliever", "The Prophet"], "a": 1, "why": "Ibn 'Uthaymeen: in the Arabic word al-insan, you can put \"every\" in place of al-, \"the\"." },
   { "f": "td", "q": "Al-Shafi'i said the surah would be enough for people. How is it enough?", "o": ["It holds all the rulings", "It is enough as a reminder and a wake-up call", "It has prayer and fasting in it", "It replaces the rest of the Qur'an"], "a": 1, "why": "Ibn 'Uthaymeen: enough as a reminder, not enough as law." },
   { "f": "td", "q": "May a person swear by time, the way Allah swore by al-'asr?", "o": ["Yes", "No: a servant swears only by Allah", "If he is telling the truth", "In small matters"], "a": 1, "why": "Al-Muyassar: a servant may not swear by anything but Allah." }
  ],

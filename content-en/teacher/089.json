@@ -13,7 +13,7 @@
   ],
   "moment": "The matter is not as this man thinks; rather, honor is in obeying Allah, and humiliation is in disobeying Him.",
   "momentNote": "Al-Muyassar's words about \"No!\" (kalla).",
-  "tip": "Write \"tries him\" twice on the board: once with \"is generous to him and favours him\" under it, and once with \"restricts his provision\" under it. Ask them: why is it the same word in both cases?"
+  "tip": "Write \"tries him\" twice on the board: once with {{89:15|is generous to him and favors him}} under it, and once with {{89:16|restricts his provision}} under it. Ask them: why is it the same word in both cases?"
  },
  "ayat": [1, 30],
  "words": [
@@ -50,7 +50,7 @@
   { "f": "fh", "q": "Who {{89:9|carved out the rocks in the valley}}?", "o": ["'Aad", "Thamud", "Pharaoh's people", "The people of Lot"], "a": 1, "why": "They used to carve their houses into the mountains." },
   { "f": "fh", "q": "What is Ibn Kathir's view of the stories about a city of Iram built of gold that moves from place to place?", "o": ["They are true", "They are among the myths from the Israelite reports", "They are in al-Bukhari", "He didn't discuss them"], "a": 1, "why": "Ibn Kathir." },
   { "f": "fh", "q": "Wealth and poverty in the surah are both?", "o": ["A punishment", "A test", "Chance", "A reward"], "a": 1, "why": "The same word, \"tries him\", in both cases." },
-  { "f": "td", "q": "When is the reassured soul told \"Return to your Lord\"?", "o": ["Every morning", "At death, and on the Day of Resurrection", "In Ramadan", "In Hajj"], "a": 1, "why": "Al-Sa'di." }
+  { "f": "td", "q": "When is the reassured soul told {{89:28|Return to your Lord}}?", "o": ["Every morning", "At death, and on the Day of Resurrection", "In Ramadan", "In Hajj"], "a": 1, "why": "Al-Sa'di." }
  ],
  "srcs": ["al-Sa'di", "al-Tafsir al-Muyassar", "Ibn Kathir", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Sahih Muslim (2842)", "al-Biqa'i, Nazm al-Durar"]
 }

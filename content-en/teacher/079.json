@@ -41,9 +41,9 @@
  },
  "events": ["An oath by the angels who extract and who remove with ease", "The blast that convulses, followed by the subsequent one", "Allah calls Moses: go to Pharaoh", "Pharaoh denies and says: I am your most exalted lord", "Allah seizes him in exemplary punishment for the last and the first", "Are you a more difficult creation, or is the heaven", "Whoever transgressed: the Hellfire; whoever feared and restrained the soul: Paradise"],
  "close": {
-  "say": "The surah began with the angels who extract the soul, the moment of death. And it ended with \"an afternoon or a morning thereof\".",
+  "say": "The surah began with the angels who extract the soul, the moment of death. And it ended with {{79:46|an afternoon or a morning thereof}}.",
   "why": "In other words, between the soul being pulled out and the Day of Resurrection, all of life is one afternoon. Allah brought out the morning's brightness so people would spread out to see to their affairs. And your whole life is a single morning.",
-  "ask": "If your whole life is \"an afternoon or a morning\", and you're halfway through it now, what will you stop wasting your time on, starting today?"
+  "ask": "If your whole life is {{79:46|an afternoon or a morning}}, and you're halfway through it now, what will you stop wasting your time on, starting today?"
  },
  "qs": [
   { "f": "fh", "q": "Who are \"those who extract\" and \"those who remove with ease\"?", "o": ["The stars", "The angels who take the souls", "Horses", "The winds"], "a": 1, "why": "Al-Sa'di and al-Muyassar." },

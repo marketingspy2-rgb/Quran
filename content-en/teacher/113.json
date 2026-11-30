@@ -41,7 +41,7 @@
  "close": {
   "say": "The Lord who brings the morning out of the heart of the night every day is able to bring you out of any harm.",
   "why": "Al-Biqa'i says the surah ends with envy because it is the most harmful of troubles. It began with the light that splits the dark, and ended with the most hidden evil in it.",
-  "ask": "Have you ever said \"I seek refuge in the Lord of daybreak\" and truly meant it?"
+  "ask": "Have you ever said {{113:1|I seek refuge in the Lord of daybreak}} and truly meant it?"
  },
  "qs": [
   { "f": "fh", "q": "Where does the word \"al-falaq\" come from?", "o": ["From falaqa, to split", "From falak, the orbit", "From qalaq, worry", "From falah, success"], "a": 0, "why": "As if the morning splits the darkness of the night and comes out of it." },

@@ -45,9 +45,9 @@
  },
  "qs": [
   { "f": "fh", "q": "Is {{94:1|Did We not expand for you, [O Muhammad], your breast}} a question that needs an answer?", "o": ["Yes, it needs a yes or a no", "No: it reminds him of something known: surely We expanded your chest", "It's a question about a place", "It's a question about a time"], "a": 1, "why": "Ibn Kathir: it means, surely We expanded your chest for you." },
-  { "f": "fh", "q": "How did Allah raise the Prophet's repute ﷺ?", "o": ["With palaces", "Allah is not mentioned without him being mentioned with Him", "With wealth", "With armies"], "a": 1, "why": "Al-Sa'di, and the words of Mujahid and Qatadah." },
+  { "f": "fh", "q": "How did Allah raise the repute of the Prophet ﷺ?", "o": ["With palaces", "Allah is not mentioned without him being mentioned with Him", "With wealth", "With armies"], "a": 1, "why": "Al-Sa'di, and the words of Mujahid and Qatadah." },
   { "f": "fh", "q": "How many hardships and how many eases are in the two ayahs?", "o": ["Two hardships and one ease", "One hardship and two eases", "Two hardships and two eases", "One hardship and one ease"], "a": 1, "why": "\"The hardship\" being definite shows it is one, and \"ease\" being indefinite shows it is repeated." },
-  { "f": "fh", "q": "What does \"when you have finished, then fansab\" mean?", "o": ["When you finish, sleep", "When you finish, tire yourself for another work", "When you finish, travel", "When you finish, play"], "a": 1, "why": "Ibn 'Uthaymeen." },
+  { "f": "fh", "q": "What does {{94:7|So when you have finished [your duties], then stand up [for worship]}} mean, where the Arabic word is fansab?", "o": ["When you finish, sleep", "When you finish, tire yourself for another work", "When you finish, travel", "When you finish, play"], "a": 1, "why": "Ibn 'Uthaymeen." },
   { "f": "td", "q": "Why does the Arabic put \"to your Lord\" first in {{94:8|And to your Lord direct [your] longing}}?", "o": ["Only for the rhyme", "Putting \"to your Lord\" first means: to Him and to no one else", "There's no difference", "Because it's the last ayah"], "a": 1, "why": "Ibn 'Ashur: your longing is for Him, not for anyone else." }
  ],
  "srcs": ["Ibn Kathir", "al-Sa'di", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Biqa'i, Nazm al-Durar", "al-Tafsir al-Muyassar"]

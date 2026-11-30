@@ -50,7 +50,7 @@
   { "f": "fh", "q": "Where is the record of the wicked?", "o": ["In 'illiyyun", "In sijjeen", "In the sky", "In the sea"], "a": 1, "why": "{{83:7|No! Indeed, the record of the wicked is in sijjeen}}." },
   { "f": "fh", "q": "On the Day of Resurrection, how deep will people sink in their sweat?", "o": ["To their knees", "To halfway up their ears", "To their feet", "There is no sweat"], "a": 1, "why": "Al-Bukhari and Muslim." },
   { "f": "fh", "q": "{{83:26|The last of it is musk}} means?", "o": ["Its beginning is musk", "Its end, even the dregs, is musk", "Its colour is black", "It has no scent"], "a": 1, "why": "Al-Sa'di mentions both meanings." },
-  { "f": "td", "q": "If the wicked are {{83:15|from their Lord, that Day, they will be partitioned}}, what do we understand about the believers?", "o": ["They are screened off too", "That they will see their Lord on the Day of Resurrection", "We understand nothing", "That they will sleep"], "a": 1, "why": "Al-Sa'di and al-Muyassar: the ayah implies that the believers will see their Lord." }
+  { "f": "td", "q": "If the wicked are \"partitioned\", screened off from their Lord, what do we understand about the believers?", "o": ["They are screened off too", "That they will see their Lord on the Day of Resurrection", "We understand nothing", "That they will sleep"], "a": 1, "why": "Al-Sa'di and al-Muyassar: the ayah implies that the believers will see their Lord." }
  ],
  "srcs": ["al-Sa'di", "Ibn Kathir", "al-Biqa'i, Nazm al-Durar", "al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (4938) and Muslim (2862)"]
 }

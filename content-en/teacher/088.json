@@ -40,7 +40,7 @@
  },
  "events": ["Has there reached you the report of the Overwhelming event", "Faces humbled, working hard and exhausted", "They burn in an intensely hot Fire, with thorny plants for food", "Faces showing pleasure, satisfied with their effort", "An elevated garden with couches, cups and cushions", "Do they not look at the camels, the sky, the mountains and the earth", "So remind: to Us is their return"],
  "close": {
-  "say": "The surah began with news that reached you from far away: \"Has there reached you the report of the Overwhelming event?\" And it ended with {{88:25|Indeed, to Us is their return}}.",
+  "say": "The surah began with news that reached you from far away: {{88:1|Has there reached you the report of the Overwhelming [event]}}? And it ended with {{88:25|Indeed, to Us is their return}}.",
   "why": "In other words, the news isn't about other people. It's about you, and you're heading back to it. And Ibn 'Ashur says this return is like a traveller returning to his home.",
   "ask": "The tiredness you're in right now: on the Day of Resurrection, will you say about it \"Alhamdulillah\"? Or \"if only\"?"
  },
@@ -49,7 +49,7 @@
   { "f": "fh", "q": "{{88:9|With their effort [they are] satisfied}} means?", "o": ["They didn't work hard", "They worked hard in this world and are satisfied with their effort", "They are asleep", "They are upset"], "a": 1, "why": "Al-Sa'di: they found its reward stored up and multiplied." },
   { "f": "fh", "q": "What are the \"namariq\"?", "o": ["Rivers", "Cushions", "Trees", "Cups"], "a": 1, "why": "Al-Sa'di." },
   { "f": "fh", "q": "What are the four things it tells us to look at?", "o": ["The sun, the moon, the stars and the sea", "The camels, the sky, the mountains and the earth", "Horses, birds, palm trees and water", "Night, day, rain and wind"], "a": 1, "why": "{{88:17|Then do they not look at the camels - how they are created}}..." },
-  { "f": "td", "q": "The Prophet ﷺ used to recite Al-Ghashiyah together with which surah at Eid and Friday prayers?", "o": ["Al-Fatihah", "Al-A'la", "Al-Ikhlas", "Al-Kahf"], "a": 1, "why": "Sahih Muslim: Exalt the name of your Lord, the Most High, and Has there reached you the report of the Overwhelming event." }
+  { "f": "td", "q": "The Prophet ﷺ used to recite Al-Ghashiyah together with which surah at Eid and Friday prayers?", "o": ["Al-Fatihah", "Al-A'la", "Al-Ikhlas", "Al-Kahf"], "a": 1, "why": "Sahih Muslim: {{87:1|Exalt the name of your Lord, the Most High}}, and {{88:1|Has there reached you the report of the Overwhelming [event]}}." }
  ],
  "srcs": ["al-Tafsir al-Muyassar", "Ibn 'Uthaymeen", "al-Sa'di", "Ibn Kathir", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Sahih Muslim (878)", "al-Biqa'i, Nazm al-Durar"]
 }

@@ -48,7 +48,7 @@
  "qs": [
   { "f": "fh", "q": "Who was the blind man who came to the Prophet ﷺ?", "o": ["Bilal", "Ibn Umm Maktum", "Abu Hurayrah", "Ibn 'Abbas"], "a": 1, "why": "'Abdullah, and it is also said 'Amr, Ibn Umm Maktum." },
   { "f": "fh", "q": "Why was the Prophet ﷺ busy with the great men of Quraysh?", "o": ["For their money", "Hoping for their guidance, because their Islam would bring the Islam of those under them", "Because he loved them more", "Because they were his relatives"], "a": 1, "why": "Ibn 'Uthaymeen and al-Sa'di." },
-  { "f": "fh", "q": "What did Ibn Umm Maktum become later?", "o": ["A merchant", "The Prophet's mu'adhdhin ﷺ", "A poet", "A judge"], "a": 1, "why": "Al-Bukhari and Muslim: «until you hear the adhan of Ibn Umm Maktum»." },
+  { "f": "fh", "q": "What did Ibn Umm Maktum become later?", "o": ["A merchant", "The mu'adhdhin of the Prophet ﷺ", "A poet", "A judge"], "a": 1, "why": "Al-Bukhari and Muslim: «until you hear the adhan of Ibn Umm Maktum»." },
   { "f": "fh", "q": "What is the \"abb\" according to Ibn 'Abbas?", "o": ["A father", "What animals eat and people do not", "Water", "Palm trees"], "a": 1, "why": "Ibn Kathir reports it." },
   { "f": "td", "q": "On the Day of Resurrection, the Prophet ﷺ said: the matter is too serious for...", "o": ["anyone to sleep", "them to look at one another", "anyone to eat", "anyone to speak"], "a": 1, "why": "Sahih Muslim: {{80:37|For every man, that Day, will be a matter adequate for him}}." }
  ],

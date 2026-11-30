@@ -46,8 +46,8 @@
   { "f": "fh", "q": "\"Mount Sinai\" (Tur Sinin) is?", "o": ["A mountain in Makkah", "The mountain on which Allah spoke to Moses", "Mount Uhud", "Mount 'Arafah"], "a": 1, "why": "Al-Muyassar." },
   { "f": "fh", "q": "\"The secure city\" is?", "o": ["Madinah", "Makkah", "Jerusalem", "Ta'if"], "a": 1, "why": "Ibn Kathir: there is no disagreement about that." },
   { "f": "fh", "q": "The fig and the olive are connected to which prophet?", "o": ["Moses", "Jesus", "Abraham", "Noah"], "a": 1, "why": "Al-Sa'di: the land of the Levant, the place of the prophethood of Jesus son of Mary." },
-  { "f": "fh", "q": "\"A reward uninterrupted\" means?", "o": ["A small reward", "Not cut off and not reduced", "A reward in this world only", "A delayed reward"], "a": 1, "why": "Al-Muyassar." },
-  { "f": "td", "q": "In which other surah does \"except for those who have believed and done righteous deeds\" come after mankind's loss is mentioned?", "o": ["Al-Fatihah", "Al-'Asr", "Al-Ikhlas", "An-Nas"], "a": 1, "why": "Ibn Kathir links the two." }
+  { "f": "fh", "q": "{{95:6|a reward uninterrupted}} means?", "o": ["A small reward", "Not cut off and not reduced", "A reward in this world only", "A delayed reward"], "a": 1, "why": "Al-Muyassar." },
+  { "f": "td", "q": "In which other surah does {{95:6|Except for those who believe and do righteous deeds}} come after mankind's loss is mentioned?", "o": ["Al-Fatihah", "Al-'Asr", "Al-Ikhlas", "An-Nas"], "a": 1, "why": "Ibn Kathir links the two." }
  ],
  "srcs": ["al-Sa'di", "al-Tafsir al-Muyassar", "Ibn Kathir", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (4952) and Muslim (464)", "al-Biqa'i, Nazm al-Durar"]
 }
