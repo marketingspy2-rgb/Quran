@@ -121,6 +121,7 @@ const Wonders = (() => {
       <a class="wn-kicker" href="#wonders/c/${c.id}">${esc(c.short)}</a>
       <h1 class="wn-title">${esc(x.title)}</h1>
       <p class="wn-hook">${esc(x.hook)}</p>
+      ${picHTML('w-' + x.id, x.title, 'w-pic')}
       <div id="wnWBody"><div class="wn-skel"><i></i><i></i><i></i></div></div>
       <p class="toast-inline" id="wnWToast" aria-live="polite"></p>
       <nav class="wn-nav">${at > 0 ? `<a href="#wonders/${seq[at - 1].id}" class="wn-nav-a"><span>اللي قبلها</span><b>${esc(seq[at - 1].title)}</b></a>` : '<span></span>'}
