@@ -70,7 +70,7 @@ Al-Sa'di notices that this ayah brings rights together: "obedience" is shared be
 
 ## Do not swear
 
-{{24:53|And they swear by Allah their strongest oaths that if you ordered them, they would go forth. Say, "Do not swear. [Such] obedience is known. Indeed, Allah is Acquainted with that which you do}}
+{{24:53|And they swear by Allah their strongest oaths that if you ordered them, they would go forth [in Allah's cause]. Say, "Do not swear. [Such] obedience is known. Indeed, Allah is Acquainted with that which you do}}
 
 {{24:54|Say, "Obey Allah and obey the Messenger; but if you turn away - then upon him is only that [duty] with which he has been charged, and upon you is that with which you have been charged. And if you obey him, you will be [rightly] guided. And there is not upon the Messenger except the [responsibility for] clear notification}}
 
@@ -114,7 +114,7 @@ And He will establish their religion for them. In other words, they would be abl
 
 And He will replace their fear with security.
 
-And what happened? Al-Sa'di says of this promise that "its fulfilllment and what it foretold were witnessed." And he says: "So He gave them power over lands and people, the east and west of the earth were opened up, and complete security and complete establishment came about."
+And what happened? Al-Sa'di says of this promise that "its fulfillment and what it foretold were witnessed." And he says: "So He gave them power over lands and people, the east and west of the earth were opened up, and complete security and complete establishment came about."
 
 And the stories you read in the earlier parts of the Qur'an? Remember Al-Qasas (The Stories)? {{28:5|And We wanted to confer favor upon those who were oppressed in the land}}. The Children of Israel were oppressed, and Allah established them. And the same promise is here for the Muslims: {{24:55|just as He granted it to those before them}}.
 

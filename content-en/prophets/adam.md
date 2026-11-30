@@ -496,7 +496,7 @@ And the fourth call:
 
 [[7:35]]
 
-Compare it with the promise in Al-Baqarah on the day of the descent. The same beginning, [[7:35|if there come to you]], and the same ending, [[7:35|there will be no fear concerning them, nor will they grieve]]. The promise Adam heard as he was coming down, Al-A'raf repeats to his children by name: the guidance you were promised is the messengers. And all the stories of the prophets you'll read in this section, from Noah (Nuh) onwards, are the fulfilllment of this promise.
+Compare it with the promise in Al-Baqarah on the day of the descent. The same beginning, [[7:35|if there come to you]], and the same ending, [[7:35|there will be no fear concerning them, nor will they grieve]]. The promise Adam heard as he was coming down, Al-A'raf repeats to his children by name: the guidance you were promised is the messengers. And all the stories of the prophets you'll read in this section, from Noah (Nuh) onwards, are the fulfillment of this promise.
 
 And Al-A'raf didn't leave the children of Adam at this. Near its end it comes back to them with another scene:
 
@@ -581,7 +581,7 @@ The first return is in Ali 'Imran, and it begins the list of honor:
 
 [[3:33]]
 
-[[3:33|chose]] means selected. And Adam is the first name. The one you read about, [[20:121|And Adam disobeyed]], is himself the first of the chosen, because between the two ayahs stands [[20:122|Then his Lord chose him]]. Ibn Kathir lists what Adam's being chosen means: "He created him with His hand, {{32:9|breathed into him from His soul}}, made His angels prostrate to him, and taught him the names of all things." After him comes Noah (peace be upon him), and Ibn Kathir says he was the first messenger to the people of the earth when people worshipped idols. And after him the family of Abraham (Ibrahim) and the family of 'Imran. One chain, [[3:34|Descendants, some of them from others]], and the first link is this man made of clay.
+[[3:33|chose]] means selected. And Adam is the first name. The one you read about, [[20:121|And Adam disobeyed]], is himself the first of the chosen, because between the two ayahs stands [[20:122|Then his Lord chose him]]. Ibn Kathir lists what Adam's being chosen means: "He created him with His hand, {{32:9|breathed into him from His [created] soul}}, made His angels prostrate to him, and taught him the names of all things." After him comes Noah (peace be upon him), and Ibn Kathir says he was the first messenger to the people of the earth when people worshipped idols. And after him the family of Abraham (Ibrahim) and the family of 'Imran. One chain, [[3:34|Descendants, some of them from others]], and the first link is this man made of clay.
 
 And in the same surah, after the story of Mary (Maryam) and the birth of Jesus (Isa, peace be upon him) without a father, with the Christians saying about him what they say, the Qur'an comes back to Adam as an argument:
 

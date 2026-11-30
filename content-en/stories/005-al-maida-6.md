@@ -242,7 +242,7 @@ And its end: {{5:119|This is the Day when the truthful will benefit from their t
 
 At the start: keep the contract. And at the end: this is the day of accounting for the contract. Whoever was truthful, and kept faith, his truthfulness benefits him.
 
-And al-Biqa'i says that Allah rules with "the benefit of the truthful who fulfilll the contracts, who stand firm on the covenants." And he says: "And the end of the surah has matched its beginning, as you see."
+And al-Biqa'i says that Allah rules with "the benefit of the truthful who fulfill the contracts, who stand firm on the covenants." And he says: "And the end of the surah has matched its beginning, as you see."
 
 And Jesus (peace be upon him)? He kept the contract. He said nothing except what Allah commanded him.
 

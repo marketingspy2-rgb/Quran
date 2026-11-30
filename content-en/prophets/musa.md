@@ -950,7 +950,7 @@ And Surah Al-Isra' (The Night Journey) preserved something else. Pharaoh there d
 
 [[17:102]]
 
-[[17:102|You have already known]]. You know. Moses didn't tell him he'd find out later. He said: you, now, sitting in front of me, know {{17:102|that none has sent down these except the Lord of the heavens and the earth}}. Al-Sa'di explains it in Moses' voice: "So this saying of yours is not the reality; you only said it to sell it to your people and to make light of them." And then word for word: you told me you think I'm bewitched? [[17:102|and indeed I think, O Pharaoh, that you are destroyed]]. Mathbur, destroyed, means doomed to ruin.
+[[17:102|You have already known]]. You know. Moses didn't tell him he'd find out later. He said: you, now, sitting in front of me, know {{17:102|that none has sent down these [signs] except the Lord of the heavens and the earth}}. Al-Sa'di explains it in Moses' voice: "So this saying of yours is not the reality; you only said it to sell it to your people and to make light of them." And then word for word: you told me you think I'm bewitched? [[17:102|and indeed I think, O Pharaoh, that you are destroyed]]. Mathbur, destroyed, means doomed to ruin.
 
 And this matches what An-Naml said: that {{27:14|they rejected them, while their inner selves were convinced thereof}}. An-Naml said it about their hearts, and Al-Isra' put it on Moses' tongue, to Pharaoh's face.
 
@@ -1210,7 +1210,7 @@ Ash-Shu'ara' added a word before it: [[26:50|No harm]]. There's no harm in it. I
 
 And Ta-Ha spelled out the whole reply. [[20:72|Never will we prefer you over what has come to us of clear proofs and He who created us]]: we won't put you above the proof we've seen, or above the One who created us. [[20:72|So decree whatever you are to decree]]: do what you're going to do. [[20:72|You can only decree for this worldly life]]: the most you can do is in this world. Your hand doesn't reach any further.
 
-And then they answer his question, {{20:71|which of us is more severe in punishment and more enduring}}, with his own word: [[20:73|And Allah is better and more enduring]].
+And then they answer his question, {{20:71|which of us is more severe in [giving] punishment and more enduring}}, with his own word: [[20:73|And Allah is better and more enduring]].
 
 And in their reply there's a phrase that reveals something about before: [[20:73|and what you compelled us of magic]]. In other words, some of them had been forced into magic.
 
@@ -1304,7 +1304,7 @@ And Moses heard the threat of death. And what did he do?
 
 [[40:27|Indeed, I have sought refuge in my Lord and your Lord]]. He sought refuge. He didn't run this time, as he had ten years before. That day he was a man alone, and today he was a messenger. And [[40:27|from every arrogant one who does not believe in the Day of Account]]: he didn't name Pharaoh. He said "every arrogant one." And the description explains why he dares: he doesn't believe there's a reckoning.
 
-And the plea for refuge was answered in a way no one expected. A man from Pharaoh's own family, from the palace, stood up in the council. He was a believer hiding his faith, and he stood up to defend him: {{40:28|Do you kill a man because he says, 'My Lord is Allah'}}? And this man, the believer of Pharaoh's family, has a complete story of his own in this section, and Surah Ghafir is also named after him: Surah Al-Mu'min (The Believer). And this explains why Ghafir took from Moses' story the council of the threat in particular: to bring you to this man.
+And the plea for refuge was answered in a way no one expected. A man from Pharaoh's own family, from the palace, stood up in the council. He was a believer hiding his faith, and he stood up to defend him: {{40:28|Do you kill a man [merely] because he says, 'My Lord is Allah'}}? And this man, the believer of Pharaoh's family, has a complete story of his own in this section, and Surah Ghafir is also named after him: Surah Al-Mu'min (The Believer). And this explains why Ghafir took from Moses' story the council of the threat in particular: to bring you to this man.
 
 And he wasn't the only one in the palace. There was a woman closer to Pharaoh than anyone. Do you remember her? The one who said, the day the box came: {{28:9|a comfort of the eye for me and for you. Do not kill him}}. His wife. Surah At-Tahrim (The Prohibition) preserved her prayer for us:
 
@@ -1540,7 +1540,7 @@ And they left. And Pharaoh found out. And Ash-Shu'ara' shows you his reaction:
 
 [[26:56|And indeed, we are a cautious society]]: and we're all on our guard.
 
-Well, if they're a small band, why round up men from every city against them? And why are all of you on your guard? The words contradict each other. And remember the start of the story: {{28:6|and show Pharaoh and Haman and their soldiers through them that which they had feared}}. The caution he began with stayed with him to the last day.
+Well, if they're a small band, why round up men from every city against them? And why are all of you on your guard? The words contradict each other. And remember the start of the story: {{28:6|and show Pharaoh and [his minister] Haman and their soldiers through them that which they had feared}}. The caution he began with stayed with him to the last day.
 
 And how many of the Children of Israel left? The Qur'an doesn't say. There are numbers in the books of the People of the Book that some scholars of tafsir pass on, and we have nothing to establish them with. It's enough for you that Pharaoh himself called them few.
 
@@ -1736,13 +1736,13 @@ And Hud shows you the scene on the Day of Resurrection:
 
 [[11:98-99]]
 
-[[11:98|He will precede his people]]: he walks in front of them. Just as he walked in front of them in this world with them behind him. They followed him to the sea, and they'll follow him to the Fire. [[11:98|and lead them into the Fire]]: the Arabic word, awradahum, comes from wird, going down to the water to drink. He brought them down to drink, but to a fire. And before it, Hud said the sentence that sums up his people's sin: that {{11:97|they followed the command of Pharaoh, and the command of Pharaoh was not discerning}}.
+[[11:98|He will precede his people]]: he walks in front of them. Just as he walked in front of them in this world with them behind him. They followed him to the sea, and they'll follow him to the Fire. [[11:98|and lead them into the Fire]]: the Arabic word, awradahum, comes from wird, going down to the water to drink. He brought them down to drink, but to a fire. And before it, Hud said the sentence that sums up his people's sin: that {{11:97|they followed the command of Pharaoh, and the command of Pharaoh was not [at all] discerning}}.
 
 And Ghafir tells you what happens to them now, between death and the Resurrection:
 
 [[40:45-46]]
 
-[[40:46|The Fire, they are exposed to it morning and evening]]. Morning and evening. And this is before the Resurrection, because the ayah goes on: {{40:46|And the Day the Hour appears, Make the people of Pharaoh enter the severest punishment}}.
+[[40:46|The Fire, they are exposed to it morning and evening]]. Morning and evening. And this is before the Resurrection, because the ayah goes on: {{40:46|And the Day the Hour appears [it will be said], "Make the people of Pharaoh enter the severest punishment}}.
 
 That's Pharaoh. And Moses (peace be upon him)?
 

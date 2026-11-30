@@ -88,7 +88,7 @@ So what did he say to them? Listen to him in Al-A'raf (The Heights):
 
 The first sentence: [[7:85|O my people, worship Allah; you have no deity other than Him]]. Noah (Nuh) said these very words, and Hud said them, and Salih said them. Ibn Kathir says of them: "This is the call of all the messengers." It never changed once.
 
-But look at what came straight after it: [[7:85|So fulfill the measure and weight]]. From tawhid (the oneness of Allah) to the market, with nothing in between. *Al-kayl*, "the measure," is measuring by volume, like filling a container with grain. And *al-mizan*, "the weight" or the scale, is measuring by heaviness. And *awfu*, "fulfilll," means give it in full, don't take anything off it.
+But look at what came straight after it: [[7:85|So fulfill the measure and weight]]. From tawhid (the oneness of Allah) to the market, with nothing in between. *Al-kayl*, "the measure," is measuring by volume, like filling a container with grain. And *al-mizan*, "the weight" or the scale, is measuring by heaviness. And *awfu*, "fulfill," means give it in full, don't take anything off it.
 
 And why the scale in particular? Because this was their disease. Ibn 'Ashur says Allah singled this out to forbid because it had spread among them until they forgot how ugly it was. And he says of shorting the measure and the weight that it is a great corruption, "because it combines the two traits of theft and treachery." Theft, because you took money that isn't yours. And treachery, because the person in front of you trusted you and put his affair in your hands, and you betrayed him while he was watching you.
 

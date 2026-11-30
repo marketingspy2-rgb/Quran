@@ -39,7 +39,7 @@ If you see a stranger in your country, lost, smile at him. Help him. That's a ri
 
 And the end of the ayah (verse): {{4:36|Indeed, Allah does not like those who are self-deluding and boastful}}.
 
-Why does it come here? Al-Sa'di says that the self-deluding and boastful "are kept by their conceit and boasting from fulfillling the rights."
+Why does it come here? Al-Sa'di says that the self-deluding and boastful "are kept by their conceit and boasting from fulfilling the rights."
 
 In other words, the one who sees himself as above people won't visit his neighbor, and won't help the stranger. His arrogance holds him back.
 

@@ -60,7 +60,7 @@ And Sa'id ibn Jubayr says: "*Bid'* is less than ten." Then the Romans won.
 
 And when exactly did they win? Ibn Kathir mentions two views: one, that the Romans won on the day of Badr, and there is a report about it from Abu Sa'id: "On the day of Badr, the Romans overcame the Persians, and that delighted the believers and they rejoiced at it." And the second view is that it was "the year of al-Hudaybiyah; Ikrimah, al-Zuhri and Qatadah said this."
 
-Either way: the news came true. And the promise was fulfillled.
+Either way: the news came true. And the promise was fulfilled.
 
 ## To Allah belongs the command before and after
 

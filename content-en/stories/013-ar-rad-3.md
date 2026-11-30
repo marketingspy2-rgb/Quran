@@ -2,7 +2,7 @@
 
 # Ar-Ra'd: Episode 3: Unquestionably, by the Remembrance of Allah Hearts Are Assured
 
-In the second episode, we saw the parable of the water and the foam, and the qualities of the people of understanding: they fulfilll, they join, they are patient, and they push back evil with good. And their reward: {{13:24|Peace be upon you for what you patiently endured}}.
+In the second episode, we saw the parable of the water and the foam, and the qualities of the people of understanding: they fulfill, they join, they are patient, and they push back evil with good. And their reward: {{13:24|Peace be upon you for what you patiently endured}}.
 
 And now, the opposite picture.
 
@@ -20,7 +20,7 @@ Compare it with the last episode:
 
 It's as if the ayah were a mirror of the ayahs before it. Every beautiful quality has its opposite.
 
-And al-Sa'di says that they "did not join what is between them and their Lord with faith and righteous deeds, nor did they keep the ties of kinship, nor did they fulfilll people's rights."
+And al-Sa'di says that they "did not join what is between them and their Lord with faith and righteous deeds, nor did they keep the ties of kinship, nor did they fulfill people's rights."
 
 And cutting the ties of kinship is mentioned here alongside spreading corruption on earth and the curse. In other words, it isn't a small thing. Whoever cuts himself off from his family comes close to the qualities of these people. So if there's a relative you're angry with, think again.
 

@@ -80,7 +80,7 @@ And here comes the story the surah was named after.
 
 The first prayer: security for Makkah. And al-Sa'di says that Allah answered it: "so much so that no wrongdoer ever intended evil against it except that Allah broke him, as He did to the companions of the elephant."
 
-And do you remember Surah Al-Fil (The Elephant) in Juz' 'Amma, the last of the thirty parts of the Qur'an? That was the fulfilllment of Abraham's prayer.
+And do you remember Surah Al-Fil (The Elephant) in Juz' 'Amma, the last of the thirty parts of the Qur'an? That was the fulfillment of Abraham's prayer.
 
 The second prayer: {{14:35|and keep me and my sons away from worshipping idols}}.
 
