@@ -1,0 +1,53 @@
+{
+ "s": 95,
+ "line": "A story about the finest form",
+ "about": "Eight ayahs: man was created in the best of stature, and can fall to the lowest place, except the one who believes and does good.",
+ "hook": {
+  "q": "If someone gave you the most expensive device in the world, and you threw it in the street, who would be to blame?",
+  "tip": "They'll say: I would. Say: today's surah says Allah created you in the finest form. And the question is: what will you do with it?"
+ },
+ "story": {
+  "text": [
+   "Allah swears by four things: the fig and the olive, from the land of Jesus (Isa, peace be upon him); Mount Sinai, where Allah spoke to Moses (Musa); and Makkah, the secure city. Three places, three messages.",
+   "And what does He swear about? That man was created in the best of stature. And then he can fall to the lowest place, except for the one who believes and does righteous deeds."
+  ],
+  "moment": "by these holy places that He chose, and from which He sent the best of the prophets",
+  "momentNote": "Al-Sa'di's words on why He swore by these places.",
+  "tip": "Draw a map: the Levant (the fig and the olive, Jesus), Sinai (the mountain, Moses), Makkah (Muhammad ﷺ). Let them connect each place to its prophet."
+ },
+ "ayat": [1, 8],
+ "words": [
+  { "w": "وطور سينين", "a": 2, "m": "on which Allah spoke to Moses directly", "ex": "The mountain of al-Tur in Sinai." },
+  { "w": "الأمين", "a": 3, "m": "safe from every fear", "ex": "The secure city is Makkah." },
+  { "w": "تقويم", "a": 4, "m": "complete in creation, well proportioned in limbs, upright in stature", "ex": "Ibn 'Uthaymeen adds: and in the best of stature in natural disposition and intention." },
+  { "w": "ممنون", "a": 6, "m": "not cut off and not reduced", "ex": "A reward that never runs out." }
+ ],
+ "wordsSrc": "al-Tafsir al-Muyassar and al-Sa'di, as in the surah's story",
+ "latifa": {
+  "t": "Three kinds of emphasis in one sentence",
+  "body": "Ibn 'Uthaymeen notices that {{95:4|We have certainly created man in the best of stature}} is emphasised three ways in Arabic: the oath before it, the la- at the start, and the word qad, \"certainly\". It's as if Allah is telling you: for sure, for sure, for sure. You were created in the finest form.",
+  "ask": "Why might a person need to hear this emphasis three times?",
+  "answer": "Because a person sometimes forgets his own worth, or looks down on himself, or forgets that Allah created him with a nature that knows Him.",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "{{95:5|the lowest of the low}}: some scholars of tafsir said it is the Fire, and some said old age. Ibn Kathir preferred the Fire. What is his argument?",
+  "reveal": "If old age were meant, why would the believers be made an exception in the next ayah? The believer grows old too. So the exception only fits the Fire.",
+  "kbar": "A question for adults: al-Sa'di asks: would Allah's wisdom leave creation without purpose, the wrongdoer and the wronged with the same ending? How does {{95:8|Is not Allah the most just of judges}} comfort the one who has been wronged?",
+  "src": "Ibn Kathir and al-Sa'di"
+ },
+ "events": ["Allah swears by the fig and the olive", "and by Mount Sinai", "and by this secure city", "Man is created in the best of stature", "Then We return him to the lowest of the low", "Except those who believe: a reward uninterrupted", "Is not Allah the most just of judges?"],
+ "close": {
+  "say": "The surah began with Allah swearing to you: by the fig, the mountain, and Makkah. And it ended with Allah asking you: Is not Allah the most just of judges?",
+  "why": "At the start, He is the one assuring you. At the end, you are the one who answers.",
+  "ask": "If you really were created in the finest form, what is pulling you down?"
+ },
+ "qs": [
+  { "f": "fh", "q": "\"Mount Sinai\" (Tur Sinin) is?", "o": ["A mountain in Makkah", "The mountain on which Allah spoke to Moses", "Mount Uhud", "Mount 'Arafah"], "a": 1, "why": "Al-Muyassar." },
+  { "f": "fh", "q": "\"The secure city\" is?", "o": ["Madinah", "Makkah", "Jerusalem", "Ta'if"], "a": 1, "why": "Ibn Kathir: there is no disagreement about that." },
+  { "f": "fh", "q": "The fig and the olive are connected to which prophet?", "o": ["Moses", "Jesus", "Abraham", "Noah"], "a": 1, "why": "Al-Sa'di: the land of the Levant, the place of the prophethood of Jesus son of Mary." },
+  { "f": "fh", "q": "{{95:6|a reward uninterrupted}} means?", "o": ["A small reward", "Not cut off and not reduced", "A reward in this world only", "A delayed reward"], "a": 1, "why": "Al-Muyassar." },
+  { "f": "td", "q": "In which other surah does {{95:6|Except for those who believe and do righteous deeds}} come after mankind's loss is mentioned?", "o": ["Al-Fatihah", "Al-'Asr", "Al-Ikhlas", "An-Nas"], "a": 1, "why": "Ibn Kathir links the two." }
+ ],
+ "srcs": ["al-Sa'di", "al-Tafsir al-Muyassar", "Ibn Kathir", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (4952) and Muslim (464)", "al-Biqa'i, Nazm al-Durar"]
+}

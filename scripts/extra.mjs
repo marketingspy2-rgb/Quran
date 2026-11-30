@@ -82,8 +82,8 @@ export function loadExtra(root) {
     const file = path.join(root, 'content/extra', sec.id + '.json');
     // a section ships only with its content file (so a build can leave a section out by leaving its file out)
     if (!fs.existsSync(file)) continue;
-    // a section not translated yet stays out of the English edition
-    if (sec.arOnly && process.env.QISAS_LANG === 'en') continue;
+    // a section not translated yet (no content-en/extra/<id>.json) stays out of the English edition
+    if (sec.arOnly && process.env.QISAS_LANG === 'en' && !fs.existsSync(new URL(`../content-en/extra/${sec.id}.json`, import.meta.url))) continue;
     const err = m => { throw new Error(`content/extra/${sec.id}.json: ${m}`); };
     const items = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
     const ids = new Set(), groups = new Set(sec.groups.map(g => g[0]));

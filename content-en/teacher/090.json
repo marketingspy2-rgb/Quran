@@ -1,0 +1,55 @@
+{
+ "s": 90,
+ "line": "A story about a road climbing a mountain",
+ "about": "Twenty ayahs: man is created into hardship, and Allah has shown him the two ways. And the road that gets you there is a difficult pass: freeing a person, feeding the hungry, and having mercy on people.",
+ "hook": {
+  "q": "What's the hardest thing you've done knowing it was right?",
+  "tip": "Let two of them tell it briefly. Then ask: was it easy? No. But was it worth it? Say: today's surah calls this \"the difficult pass\"."
+ },
+ "story": {
+  "text": [
+   "Allah swears by Makkah, where the Prophet ﷺ lives, and by every father and what was born of him, that man is created into hardship. Then a man boasts: I've spent so much money! And he thinks no one can overpower him, and no one sees him.",
+   "And Allah reminds him: I gave you two eyes, a tongue and two lips, and showed you the two ways. So why didn't you break through the difficult pass? And the difficult pass turns out to be deeds: freeing a person, feeding someone hungry on a day of famine, and urging people to compassion."
+  ],
+  "moment": "because the spender gets no benefit from what he spent",
+  "momentNote": "Al-Sa'di's words on why the Arabic says ahlaktu, \"I destroyed\", and not anfaqtu, \"I spent\". The money spent to show off wasn't spent; it was destroyed.",
+  "tip": "Draw a mountain on the board, with a road climbing it. Write on the road: freeing a slave, feeding on a day of severe hunger, an orphan of near relationship, a needy person in misery. And at the top: the companions of the right."
+ },
+ "ayat": [1, 20],
+ "words": [
+  { "w": "كبد", "a": 4, "m": "in strain and weariness from struggling with this world", "ex": "You wake up early, you wear yourself out, you get sick, you worry. No one is spared it." },
+  { "w": "لبدا", "a": 6, "m": "a great deal, piled one on top of another", "ex": "He boasts that he spent a lot of money." },
+  { "w": "النجدين", "a": 10, "m": "good and evil", "ex": "A najd is a high road. The words of Ibn Mas'ud." },
+  { "w": "العقبة", "a": 11, "m": "the road in a rugged mountain", "ex": "And iqtiham, breaking through, is getting past something with hardship." },
+  { "w": "مسغبة", "a": 14, "m": "famine", "ex": "Feeding, at a time of need, the people in the greatest need." },
+  { "w": "متربة", "a": 16, "m": "one who is stuck to the dust from need", "ex": "So poor that there is nothing between him and the ground." }
+ ],
+ "wordsSrc": "the surah's story, from al-Muyassar, al-Sa'di, Ibn 'Uthaymeen and Ibn Kathir",
+ "latifa": {
+  "t": "Why \"this city\" without \"secure\"?",
+  "body": "In Surah At-Tin He said {{95:3|this secure city}}. Here He said only \"this city\". Al-Biqa'i says He didn't describe it as secure here because that doesn't fit a passage about hardship, unlike in At-Tin. The whole surah is about toil, so mentioning safety wouldn't fit here.",
+  "ask": "If you compare At-Tin with Al-Balad, what does each one focus on in a human being?",
+  "answer": "At-Tin says he was created in the best of stature. Al-Balad says he was created into hardship. Both are true: the finest form, and a life with toil in it.",
+  "src": "al-Biqa'i, Nazm al-Durar"
+ },
+ "discuss": {
+  "q": "Why is {{90:14|feeding on a day of severe hunger}} a difficult pass? What's hard about it?",
+  "reveal": "It's easy to give from your food on a day when food is plentiful. But on a day when food is scarce, and you yourself are in need, that's the difficult pass. Al-Sa'di says: feeding, at a time of need, the people in the greatest need.",
+  "kbar": "A question for adults: al-Sa'di explains compassion as giving to the needy among people, teaching those who don't know, and loving for them what you love for yourself. Which of these is hardest for you?",
+  "src": "al-Sa'di"
+ },
+ "events": ["Allah swears by the city, and by the father and what was born", "Man is created into hardship", "He boasts: I have spent wealth in abundance", "Allah reminds him: two eyes, a tongue, two lips, and the two ways", "The difficult pass: freeing a slave, feeding the orphan and the needy", "The companions of the right, and the companions of the left"],
+ "close": {
+  "say": "The surah began with a city whose doors are open to everyone who comes, and ended with a fire closed in. And between the two, a difficult pass.",
+  "why": "Toil is coming either way: \"into hardship\". The only question is which road you tire yourself on.",
+  "ask": "What difficult pass is in front of you right now, that you know is right, but is hard?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Does \"La uqsimu\" (literally \"No, I swear\") mean He doesn't swear?", "o": ["Yes, He doesn't swear", "No: the \"la\" opens the sentence, and the oath stands", "He swears by something other than Allah", "It's a question"], "a": 1, "why": "Ibn 'Uthaymeen." },
+  { "f": "fh", "q": "In {{90:6|I have spent wealth in abundance}}, why is the Arabic word ahlaktu, \"I destroyed\", and not anfaqtu, \"I spent\"?", "o": ["Because the money was lost", "Because he spent it showing off and got no benefit from it", "Because it was stolen", "For no reason"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "fh", "q": "What are \"the two ways\"?", "o": ["Two mountains", "Good and evil", "The two eyes", "Two seas"], "a": 1, "why": "The words of Ibn Mas'ud, in Ibn Kathir." },
+  { "f": "fh", "q": "Who is an orphan?", "o": ["One whose mother died", "One whose father died before he reached puberty", "One who has no brothers", "One who is poor"], "a": 1, "why": "Ibn 'Uthaymeen: contrary to what some common people think." },
+  { "f": "td", "q": "Makkah is sacred, so how is {{90:2|And you, [O Muhammad], are free of restriction in this city}}?", "o": ["It was always permitted", "Allah made it permitted for His Prophet for an hour of a day, on the day of the conquest", "Because he was born there", "Because it was another city"], "a": 1, "why": "Al-Bukhari and Muslim: it was only made permitted for me for an hour of a day." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen", "al-Sa'di", "al-Tafsir al-Muyassar", "Ibn Kathir", "al-Bukhari (1832) and Muslim (1354)", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

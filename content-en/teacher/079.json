@@ -1,0 +1,56 @@
+{
+ "s": 79,
+ "line": "A story about two men striving",
+ "about": "Forty-six ayahs: angels who extract the souls, people amazed at the resurrection, and the story of Moses and Pharaoh, who \"turned his back, striving\". And at the end: the one who transgressed, and the one who feared the position of his Lord and kept his soul from its desires.",
+ "hook": {
+  "q": "Do you know that moment when your self tells you to do the wrong thing, and another voice inside you says no? Who usually wins?",
+  "tip": "Let them give examples: sleeping through Fajr, a hurtful word. Say: today's surah names this struggle, and tells you where each road ends."
+ },
+ "story": {
+  "text": [
+   "Allah sent Moses to Pharaoh, the most tyrannical of men, and told him to speak gently: {{79:18-19|And say to him, 'Would you [be willing to] purify yourself And let me guide you to your Lord so you would fear [Him]}}. And he showed him the staff and the hand. But he denied, {{79:22-24|Then he turned his back, striving And he gathered [his people] and called out And said, \"I am your most exalted lord}}. So Allah seized him.",
+   "At the end of the surah: on the Day when man remembers what he strove for, there are two roads. {{79:37|So as for he who transgressed}}, like Pharaoh, and preferred this world, the Hellfire is his refuge. {{79:40-41|But as for he who feared the position of his Lord and prevented the soul from [unlawful] inclination Then indeed, Paradise will be [his] refuge}}."
+  ],
+  "moment": "For the one who fears Allah is the one who benefits from the signs and the lessons.",
+  "momentNote": "Al-Sa'di's words: Pharaoh saw the staff become a serpent and did not believe. The difference is in the heart.",
+  "tip": "This surah has two sessions in the term plan. First session: the angels and the story of Moses and Pharaoh (ayahs 1 to 26). Second session: the sky and the earth, the one who transgressed and the one who feared (ayahs 27 to 46)."
+ },
+ "ayat": [1, 46],
+ "words": [
+  { "w": "والنازعات", "a": 1, "m": "the angels who pull out the souls with force, and go deep in pulling them out until the soul comes out", "ex": "The angels of death." },
+  { "w": "والناشطات", "a": 2, "m": "the angels who take the souls of the believers briskly and gently", "ex": "Like a knot that comes undone easily." },
+  { "w": "الراجفة", "a": 6, "m": "the first blowing of the Horn, the blowing of death", "ex": "And after it the subsequent one: the blowing for bringing back to life." },
+  { "w": "نخرة", "a": 11, "m": "worn out and crumbled", "ex": "An old bone that falls to pieces if you touch it." },
+  { "w": "بالساهرة", "a": 14, "m": "the whole earth", "ex": "The words of Ibn 'Abbas." },
+  { "w": "وأغطش", "a": 29, "m": "He made it dark, so that darkness covered every corner of the sky", "ex": "The night." },
+  { "w": "الطامة", "a": 34, "m": "it is called that because it overwhelms every terrifying, dreadful thing", "ex": "Like a huge wave that swallows up all the small waves." }
+ ],
+ "wordsSrc": "the surah's story, from al-Sa'di, al-Tafsir al-Muyassar and Ibn Kathir",
+ "latifa": {
+  "t": "{{79:18|Would you [be willing to] purify yourself}}",
+  "body": "Pharaoh was the most tyrannical of men, and Allah tells Moses to speak to him with \"would you\": would you like to? Al-Sa'di says: would you like a praiseworthy trait, a fine quality that people of understanding compete for? And Moses forbids him his tyranny with soft words and a gentle address.",
+  "ask": "If Allah commanded His prophet to speak to Pharaoh this gently, how should you speak to your brother or your friend when you advise him?",
+  "answer": "Even more gently. With a question that opens the door, not an order that shuts it.",
+  "src": "al-Sa'di"
+ },
+ "discuss": {
+  "q": "{{79:22|Then he turned his back, striving}}. Pharaoh was striving too, like the blind man in Surah 'Abasa. What is the difference between the two kinds of striving?",
+  "reveal": "The blind man came {{80:8-9|striving [for knowledge] While he fears [Allah]}}: he strove toward the truth. And Pharaoh turned his back, striving; al-Sa'di says he worked hard at fighting the truth and waging war on it. What sets them apart is fear of Allah.",
+  "kbar": "A question for adults: {{79:46|It will be, on the Day they see it, as though they had not remained [in the world] except for an afternoon or a morning thereof}}. Ibn 'Uthaymeen says the question you must have an answer to is: in what state will you die? What is your answer today?",
+  "src": "al-Sa'di and Ibn 'Uthaymeen"
+ },
+ "events": ["An oath by the angels who extract and who remove with ease", "The blast that convulses, followed by the subsequent one", "Allah calls Moses: go to Pharaoh", "Pharaoh denies and says: I am your most exalted lord", "Allah seizes him in exemplary punishment for the last and the first", "Are you a more difficult creation, or is the heaven", "Whoever transgressed: the Hellfire; whoever feared and restrained the soul: Paradise"],
+ "close": {
+  "say": "The surah began with the angels who extract the soul, the moment of death. And it ended with {{79:46|an afternoon or a morning thereof}}.",
+  "why": "In other words, between the soul being pulled out and the Day of Resurrection, all of life is one afternoon. Allah brought out the morning's brightness so people would spread out to see to their affairs. And your whole life is a single morning.",
+  "ask": "If your whole life is {{79:46|an afternoon or a morning}}, and you're halfway through it now, what will you stop wasting your time on, starting today?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Who are \"those who extract\" and \"those who remove with ease\"?", "o": ["The stars", "The angels who take the souls", "Horses", "The winds"], "a": 1, "why": "Al-Sa'di and al-Muyassar." },
+  { "f": "fh", "q": "What was \"the greatest sign\" that Moses showed Pharaoh?", "o": ["Splitting the sea", "The staff and the hand", "The flood", "The locusts"], "a": 1, "why": "Al-Muyassar." },
+  { "f": "fh", "q": "What did Pharaoh say to the people?", "o": ["I am a prophet", "I am your most exalted lord", "I am only your king", "He said nothing"], "a": 1, "why": "{{79:24|And said, \"I am your most exalted lord}}." },
+  { "f": "fh", "q": "What are the qualities of the one whose refuge is Paradise?", "o": ["Rich and strong", "He feared the position of his Lord and kept his soul from its desires", "He talks a lot", "He has children"], "a": 1, "why": "{{79:40|But as for he who feared the position of his Lord and prevented the soul from [unlawful] inclination}}." },
+  { "f": "td", "q": "When is the Hour?", "o": ["In a thousand years", "Its knowledge is with Allah, and there is wisdom in hiding it", "Tomorrow", "The Prophet ﷺ set a date"], "a": 1, "why": "{{79:44|To your Lord is its finality}}. And al-Sa'di: the benefit lies in keeping it hidden." }
+ ],
+ "srcs": ["al-Sa'di", "al-Tafsir al-Muyassar", "Ibn Kathir", "Ibn 'Uthaymeen", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Sahih al-Bukhari (4936)"]
+}

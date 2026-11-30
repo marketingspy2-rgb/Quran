@@ -1,0 +1,54 @@
+{
+ "s": 85,
+ "line": "A story about a boy, a king, and a fire",
+ "about": "Twenty-two ayahs about people who dug pits of fire for the believers and sat watching, and about a great attainment for the ones who were burned, not the ones who burned them.",
+ "hook": {
+  "q": "If someone made you choose: give up something you believe in, or lose everything. What would you choose?",
+  "tip": "It's a heavy question, so don't ask for an answer. Say: today we'll hear about a young boy who was put in front of this question, and his answer changed a whole nation."
+ },
+ "story": {
+  "text": [
+   "In Sahih Muslim, the Prophet ﷺ told of a boy who served a king. The king wanted him to learn sorcery, but the boy found a monk who worshipped Allah, and he believed. Allah began healing people through his prayers, and he would say: \"I do not heal anyone; it is only Allah who heals.\"",
+   "The king tried to kill him three times and couldn't. So the boy told him: gather the people, shoot me and say «In the name of Allah, the Lord of the boy». When he did it and the boy died, the people said: \"We believe in the Lord of the boy.\" So the king dug trenches of fire for everyone who would not turn back from their religion."
+  ],
+  "moment": "And this is the very worst there can be of tyranny and hardness of heart.",
+  "momentNote": "Al-Sa'di's words about {{85:7|And they, to what they were doing against the believers, were witnesses}}: they sat there watching.",
+  "tip": "A note for the teacher: the story is in Sahih Muslim, but Ibn Kathir reports from al-Mizzi that linking it explicitly to the ayahs of the trench may be the words of Suhayb. So say: this is one of the stories the scholars of tafsir mention here."
+ },
+ "ayat": [1, 22],
+ "words": [
+  { "w": "البروج", "a": 1, "m": "possessor of the stations that include the stations of the sun, the moon and the planets, ordered in their courses", "ex": "The great stars that move across the sky in order." },
+  { "w": "الأخدود", "a": 4, "m": "the pits that are dug in the ground", "ex": "They lit fires in them." },
+  { "w": "نقموا", "a": 8, "m": "they hated it and found fault with it", "ex": "And the only fault they found: that they believed." },
+  { "w": "بطش", "a": 12, "m": "seizing with force", "ex": "{{85:12|Indeed, the vengeance of your Lord is severe}}." },
+  { "w": "الودود", "a": 14, "m": "the One who loves", "ex": "It came with \"the Forgiving\": He forgives the one who repents, and loves him." }
+ ],
+ "wordsSrc": "al-Sa'di, and the explanation in the surah's story",
+ "latifa": {
+  "t": "\"The Forgiving, the Affectionate\": not only pardoning",
+  "body": "After {{85:12|Indeed, the vengeance of your Lord is severe}} came two beautiful words: {{85:14|And He is the Forgiving, the Affectionate}}. Al-Sa'di says: «And in this there is a subtle secret: He joined al-Wadud with al-Ghafur, to show that when the people of sins repent to Allah and turn back to Him, He forgives them their sins, and loves them».",
+  "ask": "What's the difference between someone who forgives you and that's it, and someone who forgives you and loves you too?",
+  "answer": "The first wipes away the mistake. The second brings you closer to him than before. And Allah forgives the one who repents, and loves him.",
+  "src": "al-Sa'di"
+ },
+ "discuss": {
+  "q": "{{85:10|and then have not repented}}. Even for those who burned the believers, the ayah opens the door of repentance. Why?",
+  "reveal": "Al-Sa'di reports from al-Hasan al-Basri: look at this generosity and kindness: they killed His friends and the people who obeyed Him, and He calls them to repent.",
+  "kbar": "A question for adults: the boy died, and the king lived. And the ayah calls this \"the great attainment\". How do we define winning in our own lives?",
+  "src": "al-Sa'di"
+ },
+ "events": ["An oath by the sky with great stars and the promised Day", "Cursed were the companions of the trench", "They sat by the fire, watching", "They resented the believers only because they believed", "The door of repentance stays open, even for them", "Gardens for the believers: that is the great attainment", "But this is an honoured Qur'an in a Preserved Slate"],
+ "close": {
+  "say": "The surah began with a sky full of great stars, a steady light. It came down to earth: trenches and fire. And it ended with a Qur'an in a Preserved Slate.",
+  "why": "The fire on earth went out, and the king died. But the truth the boy spoke of, \"my Lord and your Lord is Allah\", is preserved up above. The fire never reached it.",
+  "ask": "What is the one thing that, however much they pressured you, you would never give up?"
+ },
+ "qs": [
+  { "f": "fh", "q": "\"The trench\" (al-ukhdud) is?", "o": ["A mountain", "Pits in the ground", "A river", "A palace"], "a": 1, "why": "Al-Sa'di: the pits that are dug in the ground." },
+  { "f": "fh", "q": "What did the boy say to the blind man who asked him to heal him?", "o": ["I will heal you", "I do not heal anyone; it is only Allah who heals", "Go to the sorcerer", "I can't"], "a": 1, "why": "Sahih Muslim." },
+  { "f": "fh", "q": "What did the people say when the boy died?", "o": ["They said nothing", "We believe in the Lord of the boy", "They ran away", "They cheered for the king"], "a": 1, "why": "Sahih Muslim." },
+  { "f": "fh", "q": "What fault did they find in the believers?", "o": ["That they were poor", "That they believed in Allah", "That they were strangers", "That they stole"], "a": 1, "why": "{{85:8|And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy}}." },
+  { "f": "td", "q": "Why did \"the Affectionate\" come with \"the Forgiving\"?", "o": ["For the rhyme", "To show that Allah forgives the one who repents and loves him", "For no reason", "Because the names are similar"], "a": 1, "why": "Al-Sa'di: a subtle secret." }
+ ],
+ "srcs": ["Sahih Muslim (3005)", "al-Sa'di", "Ibn 'Uthaymeen", "Ibn Kathir", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Tafsir al-Muyassar", "al-Biqa'i, Nazm al-Durar"]
+}

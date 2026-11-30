@@ -1,0 +1,57 @@
+{
+ "s": 78,
+ "line": "A story about news they whispered about",
+ "about": "Forty ayahs: people whispering about the great news, and the surah shows them their earth, their sleep, their night and their rain. Then the Day of Judgement: a fitting recompense, a gift, and a disbeliever who wishes he were dust.",
+ "hook": {
+  "q": "Every night you sleep and switch off: you don't hear or feel anything. Then you wake up in the morning and all your memories come back. What does that resemble?",
+  "tip": "Let them guess. If someone says \"death\", say: exactly. Today's surah starts from this idea."
+ },
+ "story": {
+  "text": [
+   "People in Makkah are whispering: did you hear? Muhammad says we'll come back after we die! And instead of arguing with them, the surah says: look around you. The earth is a resting place, the mountains are stakes, your sleep is a rest that resembles death, the night is clothing, and the rain brings grain out of the ground.",
+   "Then: {{78:17|Indeed, the Day of Judgement is an appointed time}}. The mountains become a mirage, Hell lies in wait for the transgressors, and the righteous have attainment. The angels and the Spirit stand in rows, and no one speaks except by permission. And at the end, the disbeliever says: {{78:40|Oh, I wish that I were dust}}."
+  ],
+  "moment": "And the Wise One, being perfect in power and complete in authority, does not leave His servants to frolic about, some oppressing others, eating of His good and worshipping others besides Him, without a reckoning.",
+  "momentNote": "Al-Biqa'i's words: the One who built the house this perfectly will not leave it without a Day of Judgement.",
+  "tip": "This surah has two sessions in the term plan. First session: the questioning and the blessings (ayahs 1 to 16). Second session: the Day of Judgement and the recompense (ayahs 17 to 40). It is the last surah in the journey through Juz' 'Amma, so end with a question: what is your \"way of return\"?"
+ },
+ "ayat": [1, 40],
+ "words": [
+  { "w": "مهادا", "a": 6, "m": "levelled and made ready for you and for your needs", "ex": "Not so hard you can't plough it, and not so loose your feet sink in." },
+  { "w": "أوتادا", "a": 7, "m": "like the stake for a tent", "ex": "They hold the earth so it does not shake beneath you." },
+  { "w": "سباتا", "a": 9, "m": "a rest for you, and a break from your work", "ex": "And Ibn 'Ashur: the state that most resembles death, which is followed by the resurrection." },
+  { "w": "المعصرات", "a": 14, "m": "the clouds", "ex": "As if they're being wrung out with rain." },
+  { "w": "أحقابا", "a": 23, "m": "a long time, around eighty years", "ex": "And the plural is a figure of speech for permanence without end." },
+  { "w": "وفاقا", "a": 26, "m": "a recompense that matches their deeds, without their being wronged", "ex": "Made to the measure of the deed." },
+  { "w": "دهاقا", "a": 34, "m": "filled", "ex": "A cup full to the brim." },
+  { "w": "مآبا", "a": 39, "m": "deeds, and a sincere footing that he returns to on the Day of Resurrection", "ex": "So he who wills may take to his Lord a way of return." }
+ ],
+ "wordsSrc": "the surah's story, from al-Sa'di, Ibn 'Uthaymeen and Ibn 'Ashur",
+ "latifa": {
+  "t": "\"An appropriate recompense\" and \"reward... gift\"",
+  "body": "The people of the Fire get {{78:26|An appropriate recompense}}: Ibn 'Uthaymeen says, «a recompense that matches their deeds, without their being wronged». And the people of Paradise get {{78:36|[As] reward from your Lord, [a generous] gift [made due by] account}}: al-Sa'di says Allah gave them this great reward out of His bounty and kindness. There, justice; here, bounty.",
+  "ask": "Why is Paradise called a \"gift\" after it is called a \"reward\"?",
+  "answer": "Because our deeds would not be worth Paradise if they were weighed on the scale. Allah gives more than the deed, out of His bounty.",
+  "src": "Ibn 'Uthaymeen and al-Sa'di"
+ },
+ "discuss": {
+  "q": "Why, when the Qur'an mentions the Fire, does it mention Paradise straight after?",
+  "reveal": "Ibn 'Uthaymeen says: because the Qur'an is mathani, paired. When punishment is mentioned in it, reward is mentioned too, so that a person travels to his Lord between fear and hope. If hope wins, he falls into feeling safe from Allah's plan, and if fear wins, he falls into despair of Allah's mercy. Like a bird with two wings.",
+  "kbar": "A question for adults: Ibn 'Ashur says they used to mock, {{37:16|When we have died and become dust and bones, are we indeed to be resurrected}}, «so Allah made their punishment regret, and the wish to be of the same kind as dust». What do we mock today that we might wish for tomorrow?",
+  "src": "Ibn 'Uthaymeen and Ibn 'Ashur"
+ },
+ "events": ["About what are they asking one another: the great news", "The earth a resting place and the mountains stakes", "Sleep for rest, the night as clothing, the day for livelihood", "Rain from the rain clouds brings out grain", "The Day of Judgement: the Horn, the multitudes, the mountains a mirage", "Hell lies in wait for the transgressors, and the righteous have attainment", "Oh, I wish that I were dust"],
+ "close": {
+  "say": "The surah began with people \"asking one another\", whispering and disagreeing. And it ended with a man standing alone: {{78:40|a man will observe what his hands have put forth}}.",
+  "why": "No gathering, no argument. Just you, and your deeds. Ibn 'Ashur calls this ending «an artful close».",
+  "ask": "{{78:39|so he who wills may take to his Lord a [way of] return}}. If you wanted to start your way of return today, with one small deed you'll come back to on the Day of Resurrection, what would it be?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What is \"the great news\", in the view Ibn Kathir thinks most likely?", "o": ["The flood", "The resurrection after death", "The conquest of Makkah", "The Hijrah"], "a": 1, "why": "Qatadah and Ibn Zayd, and Ibn Kathir says the first view is the most apparent." },
+  { "f": "fh", "q": "{{78:7|And the mountains as stakes}} means?", "o": ["The mountains are high", "Like the stake for a tent, they hold the earth", "The mountains have trees", "The mountains are far away"], "a": 1, "why": "Ibn 'Uthaymeen and al-Sa'di." },
+  { "f": "fh", "q": "What are \"the rain clouds\" (al-mu'sirat)?", "o": ["Fruits", "The clouds", "The seas", "The winds"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "fh", "q": "What happens to the mountains on the Day of Judgement?", "o": ["They grow bigger", "They become a mirage", "They move to the sea", "They stay"], "a": 1, "why": "{{78:20|And the mountains are removed and will be [but] a mirage}}." },
+  { "f": "td", "q": "What does the disbeliever wish for at the end of the surah?", "o": ["To go back to the world and trade", "Oh, I wish that I were dust", "I wish I were a king", "I wish I were rich"], "a": 1, "why": "{{78:40|and the disbeliever will say, \"Oh, I wish that I were dust}}." }
+ ],
+ "srcs": ["Ibn Kathir", "al-Sa'di", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Tafsir al-Muyassar", "al-Biqa'i, Nazm al-Durar", "Sahih al-Bukhari (6312)"]
+}

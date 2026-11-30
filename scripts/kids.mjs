@@ -12,19 +12,36 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, SURAH_NAMES } from './story.mjs';
-import { quran, fold } from './prophets.mjs';
+import { esc, SURAH_NAMES as SURAH_AR, SURAH_EN } from './story.mjs';
+import { quran as quranAr, fold as foldAr } from './prophets.mjs';
+import { saheeh } from './saheeh.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = 'content/kids';
+// The English edition (QISAS_LANG=en) reads content-en/kids: the same files with English prose. A card then shows the
+// Saheeh International meaning of the verse (the recitation stays Arabic), and its key word "w" must be in that meaning.
+const EN = () => process.env.QISAS_LANG === 'en';
+const DIR = () => EN() ? 'content-en/kids' : 'content/kids';
+const quran = () => EN() ? saheeh() : quranAr();
+const fold = w => EN() ? w.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9']+/g, '') : foldAr(w);
+const SURAH_NAMES = new Proxy(SURAH_AR, { get: (t, k) => EN() && /^\d+$/.test(String(k)) && SURAH_EN[+k] ? SURAH_EN[+k][0] : t[k] });
+// Prose must be in the edition's own script: no Latin letters in Arabic, no Arabic letters in English.
+const wrongScript = t => EN() ? /[\u0600-\u06FF]/.test(t) : /[A-Za-z]/.test(t);
 // Reading order: الفاتحة, then Juz Amma from الناس up to النبأ, then anything else in mushaf order.
 const rank = s => (s === 1 ? 0 : s >= 78 ? 115 - s : 200 + s);
 // No faces, people or hands among the key-word pictures.
 const PEOPLE = /[\u{1F466}-\u{1F487}\u{1F574}-\u{1F575}\u{1F57A}\u{1F590}\u{1F595}\u{1F596}\u{1F600}-\u{1F64F}\u{1F645}-\u{1F64F}\u{1F6B4}-\u{1F6B6}\u{1F918}-\u{1F91F}\u{1F926}\u{1F930}-\u{1F93E}\u{1F9D1}-\u{1F9DF}\u{1F44A}-\u{1F450}\u{270A}-\u{270D}\u{261D}\u{1F446}-\u{1F449}\u{1F44D}\u{1F44E}\u{1F64C}\u{1F64F}\u{1F932}\u{1FAF0}-\u{1FAF8}]/u;
 
-const inline = t => esc(t)
+const inline0 = t => esc(t)
   .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
   .replace(/«([^»]+)»/g, '<q>$1</q>');
+// English prose also marks a transliterated Arabic word with *single stars*: it becomes <em>.
+const inline = t => EN() ? inline0(t).replace(/\*([^*\s][^*]*?)\*/g, '<em>$1</em>') : inline0(t);
+// English edition: a card also carries the verse's Arabic text ("ar"), shown small above the meaning. A key marked
+// "soft" (a meaning too heavy for a child reading alone) gets soft: 1: the card shows the Arabic and asks the parent to
+// read the meaning together, and the guessing game leaves it out.
+const withAr = (c, s, n, key) => EN() ? { ...c, ar: quranAr()[s][n - 1], ...(key && key.soft ? { soft: 1 } : {}) } : c;
+// English edition: its folder has no audio/, it shares the Arabic edition's recitations one level up.
+const AUDIO = () => EN() ? '../audio/kids/' : 'audio/kids/';
 
 export function parseKids(md, file) {
   const err = m => { throw new Error(`${file}: ${m}`); };
@@ -60,13 +77,13 @@ export function parseKids(md, file) {
       const key = meta.keys[n] || meta.keys[String(n)];
       if (!key || !key.w) err(`verse ${n} needs a key word in "keys"`);
       const text = q[n - 1];
-      const tw = text.split(' '), fw = tw.map(fold), want = fold(key.w).split(' ');
+      const tw = text.split(' '), fw = tw.map(fold), want = EN() ? key.w.split(' ').map(fold).filter(Boolean) : fold(key.w).split(' ');
       let at = -1;
       for (let i = 0; i + want.length <= fw.length && at < 0; i++) if (want.every((w, k) => fw[i + k] === w)) at = i;
       if (at < 0) err(`key word "${key.w}" is not in verse ${n}: ${fold(text)}`);
       if (key.i && PEOPLE.test(key.i)) err(`verse ${n}: the picture ${key.i} shows a person, a face or a hand`);
       if (!key.move || key.move.length < 6) err(`verse ${n} needs a "move" (a hand movement)`);
-      blocks.push({ t: 'v', n, text, k: [at, want.length], i: key.i || '', move: key.move });
+      blocks.push(withAr({ t: 'v', n, text, k: [at, want.length], i: key.i || '', move: key.move }, meta.s, n, key));
       continue;
     }
     if (/\[\[/.test(t)) err(`a verse card must be alone on its line: ${t.slice(0, 60)}`);
@@ -78,7 +95,7 @@ export function parseKids(md, file) {
       continue;
     }
     if (/^#|^- |^\d+\. /.test(t)) err(`only paragraphs, cards and ?? questions in a kids story: ${t.slice(0, 60)}`);
-    if (/[A-Za-z]/.test(t)) err(`Latin letters in the story: ${t.slice(0, 60)}`);
+    if (wrongScript(t)) err(`${EN() ? 'Arabic' : 'Latin'} letters in the story: ${t.slice(0, 60)}`);
     words += t.split(/\s+/).length;
     blocks.push({ t: 'p', h: inline(t.replace(/\n/g, ' ')) });
   }
@@ -99,13 +116,13 @@ function verseCard(s, n, key, err) {
   const text = (quran()[s] || [])[n - 1];
   if (!text) err(`no verse ${s}:${n}`);
   if (!key || !key.w) err(`verse ${s}:${n} needs a key word in "keys"`);
-  const tw = text.split(' '), fw = tw.map(fold), want = fold(key.w).split(' ');
+  const tw = text.split(' '), fw = tw.map(fold), want = EN() ? key.w.split(' ').map(fold).filter(Boolean) : fold(key.w).split(' ');
   let at = -1;
   for (let i = 0; i + want.length <= fw.length && at < 0; i++) if (want.every((w, k) => fw[i + k] === w)) at = i;
   if (at < 0) err(`key word "${key.w}" is not in verse ${s}:${n}: ${fold(text)}`);
   if (key.i && PEOPLE.test(key.i)) err(`verse ${s}:${n}: the picture ${key.i} shows a person, a face or a hand`);
   if (!key.move || key.move.length < 6) err(`verse ${s}:${n} needs a "move" (a hand movement)`);
-  return { t: 'v', s, n, sn: `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move };
+  return withAr({ t: 'v', s, n, sn: EN() ? `Surah ${SURAH_NAMES[s]}` : `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move }, s, n, key);
 }
 
 function parseProphet(md, file, meta, m, err) {
@@ -137,7 +154,7 @@ function parseProphet(md, file, meta, m, err) {
       continue;
     }
     if (/^#|^- |^\d+\. /.test(t)) err(`only paragraphs, cards and ?? questions in a kids story: ${t.slice(0, 60)}`);
-    if (/[A-Za-z]/.test(t)) err(`Latin letters in the story: ${t.slice(0, 60)}`);
+    if (wrongScript(t)) err(`${EN() ? 'Arabic' : 'Latin'} letters in the story: ${t.slice(0, 60)}`);
     words += t.split(/\s+/).length;
     blocks.push({ t: 'p', h: inline(t.replace(/\n/g, ' ')) });
   }
@@ -152,7 +169,7 @@ function parseProphet(md, file, meta, m, err) {
   };
 }
 
-export function loadKids(dir = path.join(root, DIR)) {
+export function loadKids(dir = path.join(root, DIR())) {
   if (!fs.existsSync(dir)) return [];
   const list = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => parseKids(fs.readFileSync(path.join(dir, f), 'utf8'), f));
   // the surahs first (in reading order), then the prophets' stories by file name (p01-adam-1, p02-...)
@@ -172,7 +189,7 @@ export function buildKids(out) {
     for (const [s, n] of refs) {
       const code = String(s).padStart(3, '0') + String(n).padStart(3, '0');
       if (!fs.existsSync(path.join(root, 'public/audio/kids', code + '.mp3'))) throw new Error(`${k.slug}: no recitation public/audio/kids/${code}.mp3`);
-      audio.push(`audio/kids/${code}.mp3`);
+      audio.push(`${AUDIO()}${code}.mp3`);
     }
     const { sensitive, ...shown } = k;
     fs.writeFileSync(path.join(out, 'kids', k.slug + '.json'), JSON.stringify({ ...shown, audio }));

@@ -1,0 +1,54 @@
+{
+ "s": 101,
+ "line": "A story about a knock at the door",
+ "about": "Eleven ayahs about a Day that strikes the hearts: people like moths, mountains like fluffed wool, and the scales dividing people into two kinds.",
+ "hook": {
+  "q": "If someone pounded on your door in the middle of the night, what's the first thing you'd feel?",
+  "tip": "Knock hard on the desk three times before you ask. They'll say: fear, panic, jumping up fast. Say: that is exactly the meaning of the first word of the surah."
+ },
+ "story": {
+  "text": [
+   "A hard knock that startles everyone. This is al-Qari'ah, \"the Striking Calamity\", one of the names of the Day of Resurrection. And the knock isn't on the door; it's on the heart.",
+   "On that Day, the people who used to boast become like moths around a light bulb, confused. And the mountains, the heaviest things on earth, become like fluffed-up cotton."
+  ],
+  "moment": "It was named that because it strikes people and alarms them with its terrors.",
+  "momentNote": "Al-Sa'di's words on why it has this name.",
+  "tip": "If you can, bring a bit of cotton or wool, fluff it up in front of them, and blow on it. Say: the mountains will become like this. So what about a human being?"
+ },
+ "ayat": [1, 11],
+ "words": [
+  { "w": "القارعة", "a": 1, "m": "strikes people's hearts", "ex": "Qar' is a hard blow, like when you pound on a door." },
+  { "w": "كالفراش", "a": 4, "m": "they do not know where they are heading", "ex": "The little insects that fly around a fire or a light bulb at night." },
+  { "w": "كالعهن", "a": 5, "m": "wool", "ex": "Ibn 'Uthaymeen says it could be cotton too." },
+  { "w": "ثقلت موازينه", "a": 6, "m": "his good deeds outweighed his bad deeds", "ex": "The good pan of the scale sank down." },
+  { "w": "هاوية", "a": 9, "m": "like a mother he clings to", "ex": "One of the names of the Fire. He goes back to it and clings to it, the way a child clings to his mother." }
+ ],
+ "wordsSrc": "al-Sa'di, al-Tafsir al-Muyassar and Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "\"His mother\": what does his mother have to do with it?",
+  "body": "The Arabic of {{101:9|His refuge will be an abyss}} begins with ummuhu, which literally means \"his mother\"; Saheeh International renders it as \"his refuge\". Ibn 'Ashur says the Arabs describe a person's state through his mother's state, in good and in bad, because of how much she loves her son. If the son is happy, his mother is the first to be happy. If he suffers, his mother is the first to break. Al-Sa'di explains it another way: the Fire becomes for him like a mother he clings to.",
+  "ask": "The two explanations are different. What meaning do they reach together?",
+  "answer": "That this person has lost, his state is ruin, and he clings to the Fire the way a child clings to his mother.",
+  "src": "Ibn 'Ashur and al-Sa'di"
+ },
+ "discuss": {
+  "q": "Why does the surah repeat \"the Striking Calamity\" three times before answering: {{101:1-3|The Striking Calamity ... What is the Striking Calamity ... And what can make you know what is the Striking Calamity}}?",
+  "reveal": "Al-Sa'di says this is to show how great and tremendous it is. It's like someone telling you: something has happened. You ask: what is it? He says: you can't imagine. You feel the answer is bigger than words.",
+  "kbar": "A question for adults: Ibn 'Ashur says the life is described as \"pleasant\" (literally \"pleased\") because the one living it is pleased with it. When did you last feel that your life itself was pleased?",
+  "src": "al-Sa'di and Ibn 'Ashur"
+ },
+ "events": ["The Striking Calamity strikes the hearts", "People become like moths, dispersed", "The mountains become like wool, fluffed up", "The scales: some heavy, some light", "The one whose scales are heavy is in a pleasant life", "The one whose scales are light: his refuge is an abyss, a Fire intensely hot"],
+ "close": {
+  "say": "The surah began with the question \"What is the Striking Calamity?\", and its answer is a Day that terrifies everyone. And it ended with the question \"what that is\", and its answer is a place only some will go to.",
+  "why": "The same style at the start and the end: a question that shows how great it is, and then an answer.",
+  "ask": "If your door were knocked on tonight, what would you wish you had done?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Why is the Day of Resurrection called \"the Striking Calamity\"?", "o": ["Because it is near", "Because it strikes people and alarms them with its terrors", "Because it has drums", "Because it is at night"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "fh", "q": "On the Day of Resurrection, people will be like what?", "o": ["Birds in rows", "Moths, dispersed", "Ants in order", "Fish"], "a": 1, "why": "{{101:4|It is the Day when people will be like moths, dispersed}}: confused, not knowing where they are heading." },
+  { "f": "fh", "q": "The mountains will become like what?", "o": ["Sand", "Fluffed-up wool", "Water", "Smoke"], "a": 1, "why": "{{101:5|And the mountains will be like wool, fluffed up}}." },
+  { "f": "fh", "q": "How many kinds of people are there at the end of the surah?", "o": ["One", "Two", "Three", "Four"], "a": 1, "why": "The one whose scales are heavy, and the one whose scales are light." },
+  { "f": "td", "q": "The fire of this world is what part of the fire of Hell?", "o": ["Half of it", "One part in seventy", "One part in ten", "The same as it"], "a": 1, "why": "The hadith in al-Bukhari and Muslim." }
+ ],
+ "srcs": ["al-Sa'di", "al-Tafsir al-Muyassar", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (3265) and Muslim (2843)", "al-Biqa'i, Nazm al-Durar"]
+}

@@ -1,0 +1,54 @@
+{
+ "s": 104,
+ "line": "A story about a man counting his money",
+ "about": "Nine ayahs about a man who mocks people with his eyes and his tongue, and thinks his money will let him live forever.",
+ "hook": {
+  "q": "If someone made fun of you with just a look, without a single word, would it hurt?",
+  "tip": "Let two or three answer. Most will say: a look sometimes hurts more than words. Say: this surah talks about both, the look and the word."
+ },
+ "story": {
+  "text": [
+   "A man sits in his gathering, winking at this one and saying a hurtful word about that one, and people laugh.",
+   "And when he gets home, he sits counting his money, then counts it all over again. The more it grows, the more he feels he's above people, and that he will live forever."
+  ],
+  "moment": "so that the recompense matches the deed, even in the wording",
+  "momentNote": "Ibn 'Uthaymeen's words: humazah, lumazah and hutamah share one pattern. He used to break people, so his recompense is something that breaks.",
+  "tip": "Write the three words on the board, one under the other: humazah, lumazah, hutamah. Let them notice what they have in common before you say it."
+ },
+ "ayat": [1, 9],
+ "words": [
+  { "w": "همزة", "a": 1, "m": "the one who finds fault with people and attacks them with gestures and actions", "ex": "He does it with his body: he winks, he twists his face, he imitates the way someone walks." },
+  { "w": "لمزة", "a": 1, "m": "the one who finds fault with them with his words", "ex": "He does it with his tongue: a hurtful word, or a joke at someone's expense." },
+  { "w": "الحطمة", "a": 4, "m": "crushes a thing; that is, it breaks it into pieces and smashes it", "ex": "One of the names of the Fire." },
+  { "w": "مؤصدة", "a": 8, "m": "shut", "ex": "The doors are closed on them." }
+ ],
+ "wordsSrc": "al-Sa'di and Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "Why humazah, and not hamiz?",
+  "body": "Al-Biqa'i says the pattern fu'alah means the thing has become a habit, like the Arabs saying duhakah for someone who laughs a lot. So the surah isn't talking about someone whose tongue slipped once; it's talking about someone for whom mocking has become his nature.",
+  "ask": "What's the difference between someone who made a mistake once and laughed at somebody, and someone for whom this is a habit?",
+  "answer": "The first is a slip he repents from. The second has become his nature, and that's what the surah warns about, so that a small slip doesn't start turning into a habit.",
+  "src": "al-Biqa'i, Nazm al-Durar"
+ },
+ "discuss": {
+  "q": "The man thinks his money will make him immortal. It's true that some rich, stingy people are remembered after they die. How are they remembered?",
+  "reveal": "Ibn 'Uthaymeen says: they live on with a bad name, so people say: stingier than so-and-so. His name lasted, but as an example of stinginess.",
+  "kbar": "A question for adults: al-Sa'di says stinginess cuts lives short, and that kindness adds to one's life. How do you think kindness adds to a life?",
+  "src": "Ibn 'Uthaymeen and al-Sa'di"
+ },
+ "events": ["The man finds fault with people with his looks and his words", "He collects money and counts it", "He thinks his money will make him immortal", "\"No!\" comes: stop, what you think is wrong", "He is thrown into the Crusher, with the doors shut on him"],
+ "orderT": "Put the man's story in order, from start to end",
+ "close": {
+  "say": "The surah began with a man out in front of everyone, laughing and counting his money in front of them all. And it ended with the same man shut in, with no one laughing with him.",
+  "why": "Al-Biqa'i says this surah shows what the loser looks like, after Surah Al-'Asr showed who will be saved.",
+  "ask": "How many times have you laughed at someone, with a look or a word, thinking it was just banter?"
+ },
+ "qs": [
+  { "f": "fh", "q": "The hammaz finds fault with people using what?", "o": ["Writing", "Gestures and actions", "Silence", "Gifts"], "a": 1, "why": "Al-Sa'di: the hammaz finds fault with gestures and actions, and the lammaz with his words." },
+  { "f": "fh", "q": "What was he doing with his money?", "o": ["Giving it in charity", "Collecting it and counting it", "Using it to keep family ties", "Wasting it"], "a": 1, "why": "{{104:2|Who collects wealth and [continuously] counts it}}." },
+  { "f": "fh", "q": "What does \"No!\" (kalla) mean here?", "o": ["Yes", "A rebuke: stop, what you think is wrong", "A question", "An oath"], "a": 1, "why": "Ibn 'Uthaymeen calls it a word of rebuke." },
+  { "f": "fh", "q": "Where does the fire reach at the end of the surah?", "o": ["The hands", "The hearts", "The feet", "The faces"], "a": 1, "why": "{{104:7|Which mounts directed at the hearts}}." },
+  { "f": "td", "q": "What do humazah, lumazah and hutamah have in common?", "o": ["The same letters", "The same pattern, and the recompense matches the deed", "They are all names of the Fire", "They are all verbs"], "a": 1, "why": "Ibn 'Uthaymeen: so that the recompense matches the deed, even in the wording." }
+ ],
+ "srcs": ["al-Sa'di", "Ibn 'Uthaymeen", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

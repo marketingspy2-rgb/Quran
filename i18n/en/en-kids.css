@@ -1,0 +1,39 @@
+/* English edition: Kids' Corner (src/kids.js). The card shows the ayah's Arabic small, its meaning (Saheeh International) big. */
+/* the "next story" banner and the back button were placed for right to left */
+html[dir=ltr] .k-next{padding:20px 84px 20px 22px}
+html[dir=ltr] .k-next i{left:auto;right:20px}
+html[dir=ltr] .k-next i svg{transform:none}
+html[dir=ltr] .k-back{right:auto;left:14px}
+html[dir=ltr] .k-back svg{transform:scaleX(-1)}
+html[dir=ltr] .k-think{border-radius:24px 24px 8px 24px}
+/* quotes and transliterated words in the story */
+html[dir=ltr] .k-p q{quotes:"\201C" "\201D" "\2018" "\2019"}
+#kids .k-p em{font-style:italic}
+html[dir=ltr] .k-p{line-height:1.75}
+html[dir=ltr] .k-h1{font-size:34px;line-height:1.1}
+/* the verse card: Arabic on top, small; the meaning under it with the key word lit */
+#kids .kv-ar{margin:12px 0 0;direction:rtl;text-align:center;font-size:20px;line-height:1.9;font-weight:500;color:hsl(var(--h) 35% 30%);text-wrap:balance}
+#kids .kv-t{direction:ltr;margin:8px 0 14px;font-size:21px;line-height:1.6;font-weight:600;letter-spacing:0}
+#kids .kv-ar+.kv-t{padding-top:10px;border-top:1.5px solid hsl(var(--h) 60% 85%)}
+#kids .kv-w.key{padding:0 6px;border-radius:9px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) #kids .kv-ar{color:hsl(var(--h) 40% 80%)}
+  :root:not([data-theme="light"]):not([data-theme="paper"]) #kids .kv-ar+.kv-t{border-color:hsl(var(--h) 30% 30%)}}
+:root[data-theme="dark"] #kids .kv-ar{color:hsl(var(--h) 40% 80%)}
+:root[data-theme="dark"] #kids .kv-ar+.kv-t{border-color:hsl(var(--h) 30% 30%)}
+/* the game is played on the meaning: English words are longer than one Arabic word */
+#kids .kg-v{font-size:19px;line-height:1.65}
+#kids .kg-gap{min-width:4em}
+#kids .kg-o{min-width:84px;font-size:17px}
+/* listen to the whole surah: the Arabic the reciter reads, its meaning under it */
+#kids .kl-in{flex:1;min-width:0}
+#kids .kl-t{display:block;direction:rtl;text-align:right}
+#kids .kl-en{display:block;margin-top:4px;font-size:14.5px;line-height:1.55;color:var(--k-soft)}
+#kids .kl li{align-items:flex-start}
+/* a closed "Think" bubble keeps no room for its hidden answer */
+#kids .k-think:not(.open) .k-think-a{max-height:0}
+/* the "memorised" button's English is longer */
+#kids .k-mem{font-size:17.5px;padding:0 24px}
+/* A card whose meaning is for a grown-up to read with the child: the Arabic shows, the meaning folds away. */
+html[dir=ltr] .kv-ar.soft{font-size:1.35em;line-height:2}
+html[dir=ltr] .kv-soft{margin:.4em 0 .2em;font-size:.92em}
+html[dir=ltr] .kv-soft summary{cursor:pointer;color:var(--muted, #777);font-weight:600}

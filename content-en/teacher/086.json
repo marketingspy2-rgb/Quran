@@ -1,0 +1,55 @@
+{
+ "s": 86,
+ "line": "A story about a light that pierces the dark",
+ "about": "Seventeen ayahs: a star that pierces the night, every soul with a protector over it, and a Day when secrets are uncovered. The Qur'an is a decisive word, and the plots against it don't last.",
+ "hook": {
+  "q": "If everything in your heart today were written on a screen in front of the class, how would you feel?",
+  "tip": "Don't let them answer out loud. Just let them feel the question. Say: today's surah talks about a Day like that, and also about a light that pierces the dark."
+ },
+ "story": {
+  "text": [
+   "Allah swears by the sky and the night comer, the star that rises at night, its light boring through the darkness. And about what? That every soul has a protector over it.",
+   "Then: look at what you were created from, a drop of fluid. The One who began you is able to bring you back, on the Day when secrets are put on trial, and you have no power and no helper."
+  ],
+  "moment": "In this world many things are kept hidden and do not appear openly to people. But on the Day of Resurrection the goodness of the righteous and the wickedness of the wicked will appear, and matters will become public.",
+  "momentNote": "Al-Sa'di's words about {{86:9|The Day when secrets will be put on trial}}.",
+  "tip": "Dim the lights a little, switch on a phone torch and point it at the wall. Say: this is \"the piercing\" one. A light that bores through the dark. And the whole surah is about something hidden coming out."
+ },
+ "ayat": [1, 17],
+ "words": [
+  { "w": "والطارق", "a": 1, "m": "the star was only called tariq because it is only seen at night and disappears by day", "ex": "In the speech of the Arabs, tarq is someone who comes by night." },
+  { "w": "الثاقب", "a": 3, "m": "the shining one whose light pierces", "ex": "Its light bores through the darkness, like a nail piercing wood." },
+  { "w": "حافظ", "a": 4, "m": "there is no soul but that an angel has been assigned to it, a watcher who keeps a record of its deeds", "ex": "Ibn Kathir mentions a second meaning: a guardian who protects it from harm." },
+  { "w": "تبلى", "a": 9, "m": "they will be uncovered and tested", "ex": "The secrets: what's in your heart that no one knows about." },
+  { "w": "فصل", "a": 13, "m": "true", "ex": "The words of Ibn 'Abbas. Al-Sa'di: it decides between the factions and the doctrines." },
+  { "w": "رويدا", "a": 17, "m": "a little", "ex": "Give them a little time." }
+ ],
+ "wordsSrc": "the surah's story, from Ibn Kathir, al-Sa'di and al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "How can Allah swear by a star, when we swear only by Allah?",
+  "body": "Ibn 'Uthaymeen says: Allah, glorified and exalted, may swear by whatever He wills of His creation, because the greatness of what is created points to the greatness of the Creator. When He swears by the sky, He draws your attention to how great it is, so that you know the greatness of the One who created it.",
+  "ask": "What's the greatest thing in the universe you've seen with your own eyes? What does it tell you about the One who created it?",
+  "answer": "Any answer: the night sky, the sea, the mountains. The bigger the created thing looks to you, the bigger the greatness of the Creator.",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "Ibn 'Uthaymeen says any words you repeat, you grow tired of, except the Qur'an. Have you found this?",
+  "reveal": "He says: idle words from people's speech, the more you repeat them, the more you find them distasteful, dislike them and grow tired of them; but the Book of Allah, no. Any song you hear ten times gets boring, and the Qur'an you can read a thousand times and find something new.",
+  "kbar": "A question for adults: if your secrets were uncovered today, what would you hope people see? And what would you wish you could wipe away before that Day? (Between you and yourself.)",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "events": ["An oath by the sky and the night comer, the piercing star", "Every soul has a protector over it", "So let man observe from what he was created", "Allah is able to return him", "The Day when secrets will be put on trial", "An oath by the sky which returns rain and the earth which cracks open", "It is a decisive statement, so give the disbelievers time"],
+ "close": {
+  "say": "The surah began with a piercing star, a light boring through the dark of night. Then the secrets are uncovered and the earth cracks open. And it ended with {{86:17|Leave them awhile}}.",
+  "why": "The whole surah is about something hidden coming out. Those who plot in the dark: their plans will come out. Just be patient a little.",
+  "ask": "What good thing do you do in secret that you'd like to come out on the Day when secrets are put on trial?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Why is the star called \"the night comer\" (tariq)?", "o": ["Because it is big", "Because it is seen at night and disappears by day", "Because it moves", "Because it is far away"], "a": 1, "why": "Qatadah, as Ibn Kathir reports." },
+  { "f": "fh", "q": "{{86:4|There is no soul but that it has over it a protector}} means?", "o": ["Everyone has an angel recording their deeds", "Everyone memorises the Qur'an", "Everyone has a human bodyguard", "Everyone keeps their own secret"], "a": 0, "why": "Al-Muyassar." },
+  { "f": "fh", "q": "Why is man told: look at what you were created from?", "o": ["So he learns medicine", "So he knows the One who began him can bring him back", "So he becomes proud", "For no reason"], "a": 1, "why": "{{86:8|Indeed, Allah, to return him [to life], is Able}}." },
+  { "f": "fh", "q": "In {{86:11|By the sky which returns [rain]}}, what is it that returns?", "o": ["An echo", "The rain, returning every year", "The sun", "The clouds"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "td", "q": "{{86:13|Indeed, the Qur'an is a decisive statement}}: what is the decisive statement?", "o": ["Poetry", "The Qur'an", "Hadith", "The words of fortune-tellers"], "a": 1, "why": "{{86:14|And it is not amusement}}: it is serious, not a game." }
+ ],
+ "srcs": ["Ibn Kathir", "al-Sa'di", "Ibn 'Uthaymeen", "al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (5243) and Muslim (715)", "al-Biqa'i, Nazm al-Durar"]
+}

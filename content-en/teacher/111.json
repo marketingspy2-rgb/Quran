@@ -1,0 +1,54 @@
+{
+ "s": 111,
+ "line": "A story about an uncle who chose the other side",
+ "about": "Five ayahs about a man who was one of the closest people to the Prophet, his wife, and the wealth that did him no good.",
+ "hook": {
+  "q": "If the person closest to you stood against you in front of everyone, how would you feel?",
+  "tip": "Listen to them for a bit. Then say: this is what happened to the Prophet ﷺ with his uncle, his father's brother."
+ },
+ "story": {
+  "text": [
+   "The command came to the Prophet to warn the people closest to him. So he climbed Mount al-Safa and called out: \"Ya sabahah!\" It was the alarm cry of someone who sees an enemy coming to attack at dawn. So Quraysh, the tribe that ruled Makkah, gathered around him.",
+   "He said to them: if I told you an enemy was about to attack you, would you believe me? They said: «We have never known you to lie». Then he said: «Then I am a warner to you before a severe punishment»."
+  ],
+  "moment": "May you perish for the rest of the day! Is this what you gathered us for?",
+  "momentNote": "His uncle Abu Lahab said it, shaking the dust off his hands. So the reply came down with the very same word: {{111:1|May the hands of Abu Lahab be ruined}}.",
+  "tip": "Focus on the fact that Quraysh themselves bore witness that he was truthful, and still his uncle refused. Ask them: why does a person reject the truth when he knows it?"
+ },
+ "ayat": [1, 5],
+ "words": [
+  { "w": "تبت", "a": 1, "m": "he lost and failed", "ex": "A reply to his own word: \"May you perish!\"" },
+  { "w": "سيصلى", "a": 3, "m": "he will enter it and it will surround him from every side", "ex": "And its fire is \"of blazing flame\" (lahab), the same as his nickname." },
+  { "w": "جيدها", "a": 5, "m": "the neck", "ex": "The place of a precious necklace." },
+  { "w": "مسد", "a": 5, "m": "a rough rope twisted out of palm fiber", "ex": "And that's where the surah gets its name." }
+ ],
+ "wordsSrc": "Ibn Kathir and Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "The only surah around it without \"Say\"",
+  "body": "Al-Biqa'i noticed that the surahs around it, Al-Kafirun before it, and Al-Ikhlas, Al-Falaq and An-Nas after it, all begin with \"Say\". But this surah has no \"Say\". Al-Biqa'i says this shows more courtesy, and respect for the family tie.",
+  "ask": "Why didn't Allah have the Prophet say these words with his own tongue?",
+  "answer": "It's as if Allah didn't have the Prophet say these words about his own uncle, out of respect for the family tie.",
+  "src": "al-Biqa'i, Nazm al-Durar"
+ },
+ "discuss": {
+  "q": "The surah came down while Abu Lahab was alive, and it said he would die a disbeliever. What does that mean?",
+  "reveal": "He lived for years after it and never became Muslim, not in public and not in secret, and he died a disbeliever just as it said. Al-Sa'di and Ibn Kathir count this as a clear sign that this Qur'an is from Allah.",
+  "kbar": "A question for adults: the Prophet's uncles were of three kinds: those who believed, like Hamzah and al-'Abbas; the one who protected him but did not become Muslim, Abu Talib; and the one who was his enemy, Abu Lahab. The same house, and three endings. What does this teach us about choice?",
+  "src": "al-Sa'di, Ibn Kathir and Ibn 'Uthaymeen"
+ },
+ "events": ["The Prophet climbs al-Safa and calls: Ya sabahah!", "Quraysh say: We have never known you to lie", "The Prophet warns them of a severe punishment", "Abu Lahab says: May you perish! Is this what you gathered us for?", "The reply comes down: May the hands of Abu Lahab be ruined, and ruined is he"],
+ "close": {
+  "say": "Family ties alone don't help you, and money doesn't help you. What helps you is your own choice.",
+  "why": "This is the aim of the surah, as al-Biqa'i says: the disbeliever is the loser, even if he is one of the closest people to the greatest of people.",
+  "ask": "What do you lean on that makes you feel safe, a family, money or a name, that on its own won't help you?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What did \"Ya sabahah!\" mean to them?", "o": ["A morning greeting", "An alarm cry about an enemy on the way", "A call to eat", "Announcing a festival"], "a": 1, "why": "It's what someone says who sees an enemy coming to attack the people at dawn." },
+  { "f": "fh", "q": "What did Quraysh say when the Prophet asked them: would you believe me?", "o": ["We don't know you", "We have never known you to lie", "You are a magician", "Go away from us"], "a": 1, "why": "They themselves bore witness that he was truthful." },
+  { "f": "fh", "q": "How was Abu Lahab related to the Prophet?", "o": ["His neighbour", "His uncle, his father's brother", "His friend", "Not related at all"], "a": 1, "why": "His name was 'Abd al-'Uzza ibn 'Abd al-Muttalib." },
+  { "f": "fh", "q": "According to Ibn 'Abbas, \"that which he gained\" means?", "o": ["His trade", "His children", "His house", "His camels"], "a": 1, "why": "Children are among the biggest things a person gains, and they did him no good." },
+  { "f": "td", "q": "Ibn Kathir gives two views on \"the carrier of firewood\". One of them:", "o": ["She used to sell firewood", "She used to throw thorns in the Prophet's path", "She used to cook", "She used to light fires for guests"], "a": 1, "why": "The second view: she went between people spreading gossip." },
+  { "f": "td", "q": "Why \"the hands\" in particular?", "o": ["Because his hands were big", "The hands are the tools of work, and he shook his hands while mocking", "For no reason", "Because he used to write"], "a": 1, "why": "Ibn 'Uthaymeen: with them you take and give and move." }
+ ],
+ "srcs": ["Sahih al-Bukhari (4801, 4972) and Sahih Muslim (208)", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Ibn Kathir", "Ibn 'Uthaymeen", "al-Sa'di", "al-Biqa'i, Nazm al-Durar"]
+}

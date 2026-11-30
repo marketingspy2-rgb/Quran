@@ -1,0 +1,56 @@
+{
+ "s": 81,
+ "line": "A story about a morning that breathes",
+ "about": "Twenty-nine ayahs: twelve \"when\"s, the sun wrapped up, the mountains moving, and the girl buried alive being asked. Then a morning that breathes, a Qur'an brought by a noble messenger, and the choice is in your hands.",
+ "hook": {
+  "q": "If everything around you suddenly turned upside down, the sun, the houses, the money, what's the one thing you would care about?",
+  "tip": "They'll say: my family, myself, my deeds. Say: today's surah paints exactly this moment, and asks you: what have you brought with you?"
+ },
+ "story": {
+  "text": [
+   "When the sun is wrapped up like a turban, the stars scatter, the mountains move, and the most precious thing the Arabs owned, the pregnant she-camels, is abandoned. The seas burst into flame. And in the middle of all this, Allah asks a little girl whose father buried her alive: for what sin were you killed?",
+   "After twelve \"when\"s, the answer comes: a soul will know what it has brought. Then the surah grows calm: stars that disappear by day, a night that closes in, and a dawn that breathes. And the Qur'an is the word of a noble messenger, for whoever wills among you to take a right course."
+  ],
+  "moment": "If the one who was wronged is questioned, then what should the wrongdoer expect?!",
+  "momentNote": "Ibn Kathir's words about the girl buried alive being asked.",
+  "tip": "Read the twelve \"when\"s out loud, and have them raise a finger with each one. Pause for a few seconds before {{81:14|A soul will [then] know what it has brought [with it]}}, so they feel the waiting that Ibn 'Ashur says is meant to build the dread."
+ },
+ "ayat": [1, 29],
+ "words": [
+  { "w": "كورت", "a": 1, "m": "gathering a thing together, part onto part, and rolling it up, the way a turban is wound around the head", "ex": "The sun rolls up on itself, and its light is gone." },
+  { "w": "انكدرت", "a": 2, "m": "they change, and fall from their orbits", "ex": "The stars fall." },
+  { "w": "العشار", "a": 4, "m": "the she-camels followed by their young, and they were the most precious wealth of the Arabs at that time", "ex": "Like the most valuable thing you own today." },
+  { "w": "سجرت", "a": 6, "m": "they are set alight, and, vast as they are, they become a blazing fire", "ex": "The seas burst into flame." },
+  { "w": "الموءودة", "a": 8, "m": "the female who is buried alive", "ex": "A custom among some Arabs before Islam." },
+  { "w": "أزلفت", "a": 13, "m": "brought close for the God-conscious", "ex": "Paradise is brought near." },
+  { "w": "بضنين", "a": 24, "m": "not stingy in conveying the revelation", "ex": "The Prophet ﷺ held back nothing of the revelation." }
+ ],
+ "wordsSrc": "the surah's story, from Ibn 'Uthaymeen, al-Sa'di and al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "{{81:18|And by the dawn when it breathes}}",
+  "body": "Al-Sa'di says: the signs of morning appear, and the light breaks through little by little. It's as if the world takes its first breath after holding it all night long. And in Sahih Muslim, the Prophet ﷺ used to recite these ayahs in the Fajr prayer.",
+  "ask": "Why does this calm picture come after all the frightening scenes of the Day of Resurrection?",
+  "answer": "As if it's saying: now, before that Day, there's a new morning, there's a Qur'an coming down, and there's a chance. Choose.",
+  "src": "al-Sa'di, and Sahih Muslim (456)"
+ },
+ "discuss": {
+  "q": "{{81:8|And when the girl [who was] buried alive is asked}}. Why does Allah ask the girl, and not her father?",
+  "reveal": "Al-Sa'di says: it is well known that she has no sin, but in this there is rebuke and reproach for those who killed her. The girl who had no voice in this world: the whole universe stops to hear her story.",
+  "kbar": "A question for adults: {{81:28-29|For whoever wills among you to take a right course. And you do not will except that Allah wills}}. Ibn 'Uthaymeen says a person's will is by his own choice. How do your will and Allah's will come together?",
+  "src": "al-Sa'di and Ibn 'Uthaymeen"
+ },
+ "events": ["The sun is wrapped up and the stars fall", "The mountains are removed and the she-camels neglected", "The seas are filled with flame and the souls are paired", "The girl buried alive is asked: for what sin was she killed", "The pages are made public and Paradise is brought near", "A soul will know what it has brought", "By the dawn when it breathes: it is the word of a noble messenger"],
+ "close": {
+  "say": "The surah began with the sun wrapped up, everything slipping out of its place, and nothing you can do. And it ended with something in your hands: {{81:28|For whoever wills among you to take a right course}}.",
+  "why": "On the Day of Resurrection you won't choose anything. But now, while the dawn is breathing, you can choose.",
+  "ask": "What is your \"she-camel\", the precious thing you'll leave behind that Day without a glance? Does it deserve all this attention today?"
+ },
+ "qs": [
+  { "f": "fh", "q": "{{81:1|When the sun is wrapped up [in darkness]}} means?", "o": ["It grows bigger", "It rolls up on itself and its light is gone", "It becomes a ball", "It rises from the west"], "a": 1, "why": "Ibn 'Uthaymeen: the way a turban is wound around the head." },
+  { "f": "fh", "q": "What are the \"'ishar\"?", "o": ["Trees", "Pregnant she-camels, the Arabs' most precious wealth", "Houses", "Ships"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "fh", "q": "Why are the wild beasts gathered on the Day of Resurrection?", "o": ["To eat", "So Allah can settle the wrongs between them", "To run away", "For no reason"], "a": 1, "why": "Al-Sa'di: even the hornless sheep gets its due from the horned one." },
+  { "f": "fh", "q": "Who is \"a noble messenger\" in the ayah?", "o": ["Moses", "Gabriel (Jibril)", "Jesus", "The angel of death"], "a": 1, "why": "The one who brought down the Qur'an." },
+  { "f": "td", "q": "{{81:7|And when the souls are paired}} means?", "o": ["People get married", "Everyone is joined to those like them: the people of good with the people of good", "Souls fall asleep", "Souls die"], "a": 1, "why": "Ibn 'Uthaymeen." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen", "al-Sa'di", "Ibn Kathir", "al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Sahih Muslim (456, 2582)", "al-Biqa'i, Nazm al-Durar"]
+}
