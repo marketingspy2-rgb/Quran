@@ -44,11 +44,11 @@ The Prophet ﷺ told us some lovely news. He told us that Allah said: when the s
 
 [[1:1]]
 
-We begin with "In the name of Allah". It's like when you open a door: first you say, In the name of Allah. And "the Entirely Merciful, the Especially Merciful" means Allah's mercy is very, very big. It is wide, and it reaches everyone.
+We begin with «In the name of Allah». It's like when you open a door: first you say, In the name of Allah. And «the Entirely Merciful, the Especially Merciful» means Allah's mercy is very, very big. It is wide, and it reaches everyone.
 
 [[1:2]]
 
-"Praise" means we say: Thank You, Allah, and we praise Him, because He is great. And "Lord of the worlds" means He is the One who made everything, and He takes care of it. People, birds, fish, and the tiny ants. All of them.
+«Praise» means we say: Thank You, Allah, and we praise Him, because He is great. And «Lord of the worlds» means He is the One who made everything, and He takes care of it. People, birds, fish, and the tiny ants. All of them.
 
 ?? Who gives the little sparrow its food every day? || Allah, because He is the Lord of the worlds. He takes care of everything He made.
 
@@ -60,7 +60,7 @@ And here Allah answers you and says: My servant has praised Me.
 
 [[1:4]]
 
-"The Day of Recompense" is the Day of Resurrection. It is the Day when Allah gives everyone the reward for what they did. Whoever did good will find good. Allah, glory be to Him, owns that Day, and He owns every day. And here Allah says: My servant has glorified Me. That means: he said that I am great.
+«The Day of Recompense» is the Day of Resurrection. It is the Day when Allah gives everyone the reward for what they did. Whoever did good will find good. Allah, glory be to Him, owns that Day, and He owns every day. And here Allah says: My servant has glorified Me. That means: he said that I am great.
 
 [[1:5]]
 
@@ -70,7 +70,7 @@ And here Allah says: This is between Me and My servant, and My servant shall hav
 
 [[1:6]]
 
-Now we ask Allah for something big. "Guide us" means: show us the way and help us. And "the straight path" is the right road, the straight road that never gets you lost, the one that takes you to Allah's pleasure and to Paradise.
+Now we ask Allah for something big. «Guide us» means: show us the way and help us. And «the straight path» is the right road, the straight road that never gets you lost, the one that takes you to Allah's pleasure and to Paradise.
 
 [[1:7]]
 

@@ -97,7 +97,7 @@ And he says, full of sorrow: «Oh, I wish I had sent ahead [some good] for my li
 
 [[89:26]]
 
-And on that Day, those who did wrong and disbelieved will have a severe punishment, a just punishment for whoever deserves it, punished as no one else punishes. We say: O Allah, protect us from the Fire. And we do not judge any particular person we know.
+And on that Day, those who did wrong and disbelieved will have a severe punishment, a just punishment for whoever deserves it. No one punishes the way He does. We say: O Allah, protect us from the Fire. And we do not judge any particular person we know.
 
 [[89:27]]
 

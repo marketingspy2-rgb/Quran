@@ -4,7 +4,7 @@
 {
   "p": "shuayb", "name": "Shu'ayb, peace be upon him", "part": 1, "parts": 1,
   "title": "The Fair Scale",
-  "idea": "We are fair and we do not cheat anyone, and we do the good advice we give to others.",
+  "idea": "We are fair and we do not cheat anyone, and we follow the good advice we give to others.",
   "hue": 90,
   "keys": {
     "11:84": {"w": "Madyan", "i": "", "move": "Raise your finger and say: La ilaha illallah, there is no god but Allah"},
@@ -36,7 +36,7 @@ Imagine you bought a bag of sweets. It says on it: ten pieces. You open it, and 
 
 The people of Shu'ayb, peace be upon him, used to do that to people.
 
-And here is the big idea we will learn: **We are fair and we do not cheat anyone, and we do the good advice we give to others.**
+And here is the big idea we will learn: **We are fair and we do not cheat anyone, and we follow the good advice we give to others.**
 
 In Surah Hud, Allah says:
 
@@ -74,4 +74,4 @@ But his people did not listen, and they threatened him. A punishment came to the
 
 «And when Our command came, We saved Shu'ayb and those who believed with him, by mercy from Us». It means: when Allah's command for the punishment came, Allah saved Shu'ayb, peace be upon him, and the believers, by His mercy. As for those who did wrong, Allah destroyed them with "the shriek", meaning: a mighty sound, not shouting or crying.
 
-So next time you share something with your brothers and sisters, share it fairly. And remember: **We are fair and we do not cheat anyone, and we do the good advice we give to others.**
+So next time you share something with your brothers and sisters, share it fairly. And remember: **We are fair and we do not cheat anyone, and we follow the good advice we give to others.**

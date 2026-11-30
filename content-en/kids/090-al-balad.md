@@ -58,11 +58,11 @@ And the idea we will learn: **The road of goodness is like climbing a mountain. 
 
 [[90:1]]
 
-«I swear» means Allah is making a promise by something. In Arabic it starts with the word "la", which usually means "no". But here it does not mean no. It is there to make you listen, and to make the promise stronger. And «this city» means Makkah.
+«I swear» means: Allah is swearing an oath. In Arabic it starts with the word *la*, which usually means "no". But here it does not mean no. It is there to make you listen, and to make the oath stronger. And «this city» means Makkah.
 
 [[90:2]]
 
-«And you, [O Muhammad], are free of restriction in this city». It means: and you, O Messenger of Allah, live in this city. Some scholars said a second meaning: that Allah would make Makkah allowed for him for one hour on the day of the conquest, and after that it went back to being sacred.
+«And you, [O Muhammad], are free of restriction in this city». The Arabic word here, *hill*, does not mean solving a question (*hall*). It means: and you, O Messenger of Allah, live in this city. Some scholars said a second meaning: that Allah would make Makkah allowed for him for one hour on the day of the conquest, and after that it went back to being sacred.
 
 [[90:3]]
 
@@ -70,7 +70,7 @@ And the idea we will learn: **The road of goodness is like climbing a mountain. 
 
 [[90:4]]
 
-And here is the thing Allah swore about: «We have certainly created man into hardship». «We have... created» means Allah created; it is a word of greatness. And «hardship» means tiredness and effort. Life has tiredness in it, and it has hard things. And the clever one is the one who works hard for what will give him rest in the Hereafter.
+And here is the thing Allah swore about: «We have certainly created man into hardship». «We have... created» means Allah created; it is a word of greatness. And the Arabic word for «hardship», *kabad*, is not the liver (*kabid*) inside our tummy. It means tiredness and effort. Life has tiredness in it, and it has hard things. And the clever one is the one who works hard for what will give him rest in the Hereafter.
 
 [[90:5]]
 
@@ -78,7 +78,7 @@ But there is a kind of person who is arrogant. «Does he think» means: does he 
 
 [[90:6]]
 
-And he says, showing off: «I have spent wealth in abundance». The Arabic word for "spent" here really means: I used up a whole lot of money. But he spent it on things that did him no good, not on goodness.
+And he says, showing off: «I have spent wealth in abundance». The Arabic word for "spent" here, *ahlaktu*, does not mean "I got tired", as in everyday speech. It means: I used up a whole lot of money. But he spent it on things that did him no good, not on goodness.
 
 [[90:7]]
 
@@ -92,7 +92,7 @@ Then Allah reminds people of His blessings. «Have We not made for him two eyes�
 
 [[90:10]]
 
-«And have shown him the two ways». The Arabic word here, *najd*, means a high road. And «the two ways» means two roads: the road of good, and the road of evil. Allah showed us both.
+«And have shown him the two ways». The Arabic word here, *najdayn*, does not mean the region of Najd. A *najd* means a high road. And «the two ways» means two roads: the road of good, and the road of evil. Allah showed us both.
 
 [[90:11]]
 

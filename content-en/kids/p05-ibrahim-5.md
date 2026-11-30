@@ -69,7 +69,7 @@ In Surah Hud: «They said, "Fear not."» It means: don't be afraid. The Arabic w
 
 [[11:71]]
 
-His wife Sarah was nearby, listening. «And she smiled». It means: she laughed, amazed at the news. «Then We gave her good tidings of Isaac». It means: Allah gave her the good news, through the angels, that she would have a son called Isaac, peace be upon him! «And after Isaac, Jacob». "After" here means after him in time, not behind his back. It means: and after him, a grandson called Jacob (Ya'qub), peace be upon him! Sarah was amazed and said: how can I have a child, when I'm an old woman and my husband is old?
+His wife Sarah was nearby, listening. «And she smiled». The Arabic word here, *dahikat*, means she laughed: she laughed, amazed at the news. «Then We gave her good tidings of Isaac». It means: Allah gave her the good news, through the angels, that she would have a son called Isaac, peace be upon him! «And after Isaac, Jacob». "After" here means after him in time, not behind his back. It means: and after him, a grandson called Jacob (Ya'qub), peace be upon him! Sarah was amazed and said: how can I have a child, when I'm an old woman and my husband is old?
 
 [[11:73]]
 

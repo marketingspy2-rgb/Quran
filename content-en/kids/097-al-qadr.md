@@ -43,7 +43,7 @@ And the idea we will learn: **Laylat al-Qadr is the night the Qur'an came down, 
 
 «Indeed, We sent the Qur'an down» means: Allah sent down the Qur'an. And «We» is a word Allah says about Himself, because He is the Great One, glory be to Him. The Qur'an started coming down on this night, in Ramadan.
 
-And «Decree» (*qadr*) means honor and great value. A night that is very precious to Allah. And the scholars also said: in it, Allah decrees the matters of the whole year.
+And the Arabic word *al-qadr*, which the card gives as «Decree», means honor and great value. A night that is very precious to Allah. And the scholars also said: in it, Allah decrees the matters of the whole year.
 
 [[97:2]]
 

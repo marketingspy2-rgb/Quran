@@ -33,7 +33,7 @@
 
 Sometimes we all get a thought that says: Go on, take your brother's toy without asking, it's fine! Or: Tell a little lie, nobody will know! Has that happened to you?
 
-This thought is called *waswasah*, whispering. And the one who puts it in your head is called in the Qur'an «the... whisperer». And today we'll learn a surah that teaches us how to make him run away.
+This thought is called *waswasah*, whispering. And the one who puts it in your head is called in the Qur'an the «whisperer». And today we'll learn a surah that teaches us how to make him run away.
 
 And the idea we will learn: **If a thought comes telling you to do wrong, remember Allah, and the whisperer runs away.**
 
@@ -57,7 +57,7 @@ Well, what do we take shelter with Allah from?
 
 [[114:4]]
 
-«The... whisperer» is the one who puts thoughts in your head telling you to do wrong. He is Satan (Shaytan). And «retreating» is a really lovely word. In Arabic it is *al-khannas*, and it means: the one who draws back and runs away. When does he run away? When you remember Allah!
+The «whisperer» is the one who puts thoughts in your head telling you to do wrong. He is Satan (Shaytan). And «retreating» is a really lovely word. In Arabic it is *al-khannas*, and it means: the one who draws back and runs away. When does he run away? When you remember Allah!
 
 So if a thought comes saying: Lie, say: A'udhu billah, I seek refuge in Allah. And he runs away. And if he comes back, remember Allah again, and he runs away again.
 

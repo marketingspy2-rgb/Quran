@@ -110,4 +110,4 @@ But they called him a liar, and «hamstrung her», which means they killed her. 
 
 «And He does not fear the consequence thereof». It means: Allah does not fear what comes after this punishment, because all power belongs to Him, and everything is in His hand.
 
-You see? The one who didn't clean his soul, and lied and was arrogant, lost. So let's clean our hearts every day. The Prophet ﷺ used to make this du'a: "O Allah, give my soul its piety and purify it, You are the best One to purify it." Because **whoever cleans his soul by obeying Allah succeeds, and whoever dirties it with sins loses.**
+You see? The one who didn't clean his soul, and called the truth a lie and was arrogant, lost. So let's clean our hearts every day. The Prophet ﷺ used to make this du'a: "O Allah, give my soul its piety and purify it, You are the best One to purify it." Because **whoever cleans his soul by obeying Allah succeeds, and whoever dirties it with sins loses.**

@@ -62,7 +62,7 @@ The angels answered politely: «Exalted are You; we have no knowledge except wha
 
 [[2:34]]
 
-Then Allah commanded the angels to bow down to Adam. This was a bowing of honour for Adam, and obedience to Allah's command. It was not worship. We bow down to no one but Allah. The angels all bowed down straight away. «Except for Iblees. He refused and was arrogant». "Refused" here means he said no. "Arrogant" means he thought he was too good to obey.
+Then Allah commanded the angels to prostrate, that is, to bow down, before Adam. This was a bowing of honour for Adam, and obedience to Allah's command. It was not worship. We bow down to no one but Allah. The angels all bowed down straight away. «Except for Iblees. He refused and was arrogant». "Refused" here means he said no. "Arrogant" means he thought he was too good to obey.
 
 [[18:50]]
 

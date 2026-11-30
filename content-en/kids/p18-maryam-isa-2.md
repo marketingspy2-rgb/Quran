@@ -45,7 +45,7 @@ In the last episode, Jesus (Isa), peace be upon him, was born without a father, 
 
 [[3:59]]
 
-«Indeed, the example of Jesus to Allah is like that of Adam. He created Him from dust; then He said to him, "Be," and he was». It means: Allah created Adam, peace be upon him, from dust, with no father and no mother! So creating Jesus without a father is not hard for Allah.
+«Indeed, the example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, "Be," and he was». It means: Allah created Adam, peace be upon him, from dust, with no father and no mother! So creating Jesus without a father is not hard for Allah.
 
 Jesus, peace be upon him, grew up, and Allah sent him to the Children of Israel.
 
@@ -71,4 +71,4 @@ On the Day of Resurrection, Allah will ask Jesus, peace be upon him, about those
 
 Jesus, peace be upon him, is a noble prophet; we love him and respect him. And if you have a friend whose religion is different from ours, we respect him and treat him kindly and fairly, because Allah told us to be kind and fair to those who do not harm us.
 
-In the next story, we will meet the prophet Jesus, peace be upon him, gave good news about: our Prophet Muhammad ﷺ. And remember: **All miracles are from Allah, and all the prophets are servants of Allah who called people to worship Allah alone.**
+In the next story, we will meet the prophet whom Jesus, peace be upon him, gave good news about: our Prophet Muhammad ﷺ. And remember: **All miracles are from Allah, and all the prophets are servants of Allah who called people to worship Allah alone.**

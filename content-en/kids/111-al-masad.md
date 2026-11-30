@@ -74,7 +74,7 @@ And his wife was like him too. She hurt the Prophet. They say she used to bring 
 
 [[111:5]]
 
-«Her neck» is what the Arabic word *jid* means. And «fiber» (*masad*) is a rough rope twisted from palm fiber, the fiber that grows on palm trees. It means around her neck is a rope of palm fiber that she ties the firewood with. And it's as if the verse says: she is the one who made herself low, when she started carrying firewood to hurt the Prophet.
+The Arabic word *jid* means «neck». And «fiber» (*masad*) is a rough rope twisted from palm fiber, the fiber that grows on palm trees. It means around her neck is a rope of palm fiber that she ties the firewood with. And it's as if the verse says: she is the one who made herself low, when she started carrying firewood to hurt the Prophet.
 
 ?? If you saw someone put something harmful on people's path, what would you do? || I'd pick it up off the path! And that is a deed Allah loves.
 
