@@ -226,9 +226,5 @@
 [
 "${ic.list}افتح كل المواضع</a>",
 "${ic.list}Open every place</a>"
-],
-[
-"label: 'وعد من القرآن'",
-"label: 'A promise from the Qur\\'an'"
 ]
 ]
