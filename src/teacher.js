@@ -112,7 +112,7 @@ function renderLesson(L, kit, opt = {}) {
     ${st.level === 'kids' ? '<p class="tc-soon">نسخة الأطفال نكتبها الحين مع قسم الأطفال، وتنضاف هنا أول ما تجهز. لين ذاك الوقت تشوف درس الشباب.</p>' : ''}
     <div class="tc-tbar" aria-hidden="true">${segs.map((x, i) => `<i class="c-${x.c}" style="--m:${x.m};--i:${i}"></i>`).join('')}</div>
     <p class="rh-hint tc-press">اضغط على أي فقرة وتشوف وش تقول بالضبط.</p>
-    <div class="tc-segs">${segs.map((x, i) => `<div class="tc-seg c-${x.c}${i === 0 ? ' open' : ''}" style="--i:${i}"><button type="button" aria-expanded="${i === 0}"><span class="tc-min"><b>${AR(x.m)}</b><small>د</small></span><span class="tc-st"><b>${x.k}</b><span>${esc(x.s)}</span></span>${I.chev}</button><div class="tc-in">${x.html}${x.own ? '<p class="tc-own-note">كتبها المعلم بنفسه، مو من محتوى التطبيق المراجَع.</p>' : ''}</div></div>`).join('')}</div>
+    <div class="tc-segs">${segs.map((x, i) => `<div class="tc-seg c-${x.c}${i === 0 ? ' open' : ''}" style="--i:${i}"><button type="button" aria-expanded="${i === 0}"><span class="tc-min"><b>${AR(x.m)}</b><small>د</small></span><span class="tc-st"><b>${x.k}</b><span>${esc(x.s)}</span></span>${I.chev}</button><div class="tc-in">${x.html}${x.own ? '<p class="tc-own-note">كتبها المعلم بنفسه، مو من محتوى التطبيق.</p>' : ''}</div></div>`).join('')}</div>
     <div class="tc-acts">
       <a class="btn primary" href="${showHref}">${I.screen}اعرضه على الشاشة</a>
       ${qsOn ? `<a class="btn ghost" href="#teacher/q/${L.s}">${I.qs}الأسئلة والمسابقة</a>` : ''}
@@ -196,7 +196,7 @@ async function questions(L) {
   const kw = L.words.map((w, i) => {
     const wrong = shuffle(others.concat(L.words.filter(x => x !== w).map(x => x.m)), L.s + i).filter((m, k, a) => a.indexOf(m) === k).slice(0, 3);
     const o = shuffle([w.m, ...wrong], L.s * 3 + i);
-    return { f: 'kw', q: `وش معنى «${w.w}»؟`, o, a: o.indexOf(w.m), why: `${L.wordsSrc || 'التفسير الميسر'}: «${w.m}».` };
+    return { f: 'kw', q: `وش معنى «${w.w}»؟`, o, a: o.indexOf(w.m), why: `${w.m} (المعنى من ${L.wordsSrc || 'التفسير الميسر'}).` };
   });
   return kw.concat(L.qs || []);
 }
@@ -258,7 +258,7 @@ async function renderQuiz(L) {
 const SHEETS = [['work', 'ورقة عمل'], ['cards', 'بطاقات الكلمات'], ['map', 'خريطة القصة']];
 function renderPrint(L, which) {
   const tabs = `<div class="tc-ptabs no-print">${SHEETS.map(([k, t]) => `<a href="#teacher/print/${L.s}/${k}"${k === which ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</div>`;
-  const foot = `<p class="pp-foot">من تطبيق قصص السور · المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}${which === 'map' ? ' · القصة من السيرة، تُذكر بصيغة «يُروى»' : ''}</p>`;
+  const foot = `<p class="pp-foot">من تطبيق قصص السور · المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}${which === 'map' && !L.orderT ? ' · أحداث القصة ومصادرها في الدرس' : ''}</p>`;
   let paper = '';
   const verseOf = w => L.verses[w.a - L.ayat[0]] || '';
   if (which === 'cards') {

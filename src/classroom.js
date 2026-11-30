@@ -127,7 +127,7 @@ function editor(L, kit) {
     const total = ids.filter(id => !kit.hidden.includes(id)).reduce((n, id) => n + (segs[id] ? segs[id].m : (kit.own.find(c => c.id === id).m || 5)), 0);
     host.innerHTML = page(kit.id ? 'عدّل حقيبتك' : 'حقيبة جديدة', surahName(L.s) + ' · ' + C.AR(total) + ' دقيقة', kit.id ? '#teacher/use/' + kit.id : '#teacher/l/' + L.s, `
       <label class="cl-title">اسم الحقيبة<input id="kTitle" maxlength="80" value="${C.esc(kit.title)}"></label>
-      <p class="cl-help">${C.I.lock}الفقرات اللي من التطبيق مراجَعة ومقفولة: تقدر تخفيها أو تغيّر مكانها بس. فقراتك انت تكتبها مثل ما تبي، وتطلع للطلاب بعلامة «من المعلم».</p>
+      <p class="cl-help">${C.I.lock}الفقرات اللي من التطبيق مقفولة: تقدر تخفيها أو تغيّر مكانها بس. فقراتك انت تكتبها مثل ما تبي، وتطلع للطلاب بعلامة «من المعلم».</p>
       <ol class="cl-parts">${ids.map((id, i) => { const own = kit.own.find(c => c.id === id), x = segs[id], off = kit.hidden.includes(id);
         return `<li class="cl-part${own ? ' own' : ''}${off ? ' off' : ''}" data-id="${id}">
           <div class="cl-ph"><span class="cl-move"><button type="button" data-up aria-label="فوق"${i ? '' : ' disabled'}>${C.I.up}</button><button type="button" data-down aria-label="تحت"${i < ids.length - 1 ? '' : ' disabled'}>${C.I.down}</button></span>
