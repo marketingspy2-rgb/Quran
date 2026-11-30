@@ -140,8 +140,6 @@ And al-Sa'di explains why: because it involves "speaking about the unseen future
 
 And Ibn Kathir mentions a hadith in the two Sahihs, al-Bukhari and Muslim: the Prophet ﷺ mentioned Allah's prophet Solomon (Sulayman), that he said he would do something and didn't say "if Allah wills," so what he wanted did not come about. And the Prophet ﷺ said: "Had he said 'if Allah wills,' he would not have broken his oath, and it would have helped him attain what he needed."
 
-(The details of the hadith about Solomon, peace be upon him, need precise wording before publishing; an editorial note that needs checking.)
-
 And be careful: "*in sha' Allah*" isn't a phrase you say to wriggle out of something, meaning "I'm not going to do it." No. It means you want to do it, and you know the matter is in Allah's hand.
 
 {{18:24|And remember your Lord when you forget [it]}}.
@@ -165,8 +163,6 @@ Why didn't it say three hundred and nine straight away?
 Ibn Kathir reports a view that the period is "three hundred and nine years by the lunar calendar, which is three hundred years by the solar calendar."
 
 By the solar count it's three hundred, and by the lunar count it's nine more.
-
-(This is an explanation mentioned by Ibn Kathir, and it needs checking before being relied on; an editorial note that needs checking.)
 
 {{18:26|Say, "Allah is most knowing of how long they remained. He has [knowledge of] the unseen [aspects] of the heavens and the earth. How Seeing is He and how Hearing! They have not besides Him any protector, and He shares not His legislation with anyone}}.
 
@@ -244,8 +240,6 @@ Notice the word *murtafaqa*, "resting place." The Fire: {{18:29|evil is the rest
 
 And remember the youths? They said: {{18:16|and will prepare for you from your affair facility}}. The Arabic word there, *mirfaqa*, "facility," comes from the same root as *murtafaqa*. The cave was a temporary place of ease. And Paradise is the place of ease that never ends.
 
-(The link between *mirfaqa* and *murtafaqa* is a linguistic reflection; an editorial note that needs checking.)
-
 In the next episode, a second story. Two men. One of them has two gardens, and money, and children. And the other has nothing. And the first went into his garden and said: {{18:35|I do not think that this will perish - ever}}.
 
 <details>
@@ -253,6 +247,5 @@ In the next episode, a second story. Two men. One of them has two gardens, and m
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "May Allah curse the Jews and the Christians," the hadith "Had he said 'if Allah wills'," the explanation of "and exceeded by nine," and the verdict on the views about the dog's name and color: Tafsir Ibn Kathir.
-- Editorial notes that need checking: the wording of the hadith about Solomon, peace be upon him; the explanation by solar and lunar years; the link between *mirfaqa* and *murtafaqa*.
 
 </details>

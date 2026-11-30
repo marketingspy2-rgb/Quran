@@ -74,7 +74,7 @@ And do you remember the start of the surah? {{51:1|By those [winds] scattering [
 
 Here is another wind. {{51:41|the barren wind}}. And al-Sa'di says: "that is, the one in which there is no good."
 
-Barren (*'aqim*). The same word Sarah used about herself: {{51:29|a barren old woman}}. But barren Sarah was given a son by the command of Allah. And the barren wind brought nothing but death. (A link between the two words; an editorial note that needs review.)
+Barren (*'aqim*). The same word Sarah used about herself: {{51:29|a barren old woman}}. But barren Sarah was given a son by the command of Allah. And the barren wind brought nothing but death.
 
 The same wind. Once it carries mercy, and once it carries punishment. All of it by one command.
 
@@ -108,7 +108,7 @@ And do you remember Surah Al-Qamar? The same nations. Noah, 'Aad, Thamud, Lot, a
 
 {{51:49|And of all things We created two mates; perhaps you will remember}}
 
-*Bi-aydin*, "with strength." What does it mean? Ibn Kathir says: "that is, with strength. Ibn 'Abbas, Mujahid, Qatadah, al-Thawri and more than one other said this." And al-Sa'di says: "with mighty strength and power." (The meaning of *bi-aydin* here being strength; an editorial note that needs review.)
+*Bi-aydin*, "with strength." What does it mean? Ibn Kathir says: "that is, with strength. Ibn 'Abbas, Mujahid, Qatadah, al-Thawri and more than one other said this." And al-Sa'di says: "with mighty strength and power."
 
 {{51:47|and indeed, We are [its] expander}}. Al-Sa'di says: "of its regions and sides." In other words, the sky is vast. And he gives a second meaning: "and We are also expanding provision for Our servants."
 
@@ -278,6 +278,5 @@ And Surah Qaf, which we'll reach on the next journey, also has an ayah about see
 - "Because he sensed that they were messengers...", the people of Lot ("by associating partners with Allah..."), "marked, on every stone the name of the one it was for", "arguing with them about the people of Lot...", "They were the household of Lot...", Pharaoh ("he turned his side away..." and "And they knew..."), "the barren wind" ("the one in which there is no good"), the she-camel "a visible sign", "looking at their punishment with their own eyes", "with mighty strength and power", "of its regions and sides", "with provision", "We have spread out", "prepared it in the best of ways...", "So flee to Allah" ("Allah called returning to Him 'fleeing'...", "Everyone you fear...", "fleeing from ignorance to knowledge...", "is the foundation of fleeing to Him"), "their hearts resembled each other...", "And likewise the believers...", "Your duty is only to convey...", the two kinds of reminder, "This is the purpose for which Allah created...", "that includes knowing Him, loving Him...", "Indeed, the more the servant grows in knowledge...", "the Provider", "*dhanuban*" ("a share and an allotment" and "For the way of Allah with the nations is one"): al-Sa'di.
 - "*Bi-aydin*" ("with strength," from Ibn 'Abbas, Mujahid, Qatadah and al-Thawri), the pairs, "so that you know that the Creator is One...", "I only created them to command them to worship Me...", and the hadith qudsi "O son of Adam, devote yourself to My worship..." (al-Tirmidhi: "hasan gharib"): Ibn Kathir.
 - "To show the truth of what Surah 'Qaf' warned of," and "since Adh-Dhariyat closed by confirming the threat" (from the aim of At-Tur): al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the meaning of *bi-aydin*; the link between "barren" in Sarah's story and the wind; the link between "a transgressing people" in At-Tur and Adh-Dhariyat; the closing summary of the juz' and its link to the juz' of Tabarak and Qad Sami'a.
 
 </details>

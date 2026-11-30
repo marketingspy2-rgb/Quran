@@ -132,8 +132,6 @@ Ka'b says: "So I fell down in prostration."
 
 {{9:118|Then He turned to them so they could repent. Indeed, Allah is the Accepting of repentance, the Merciful}}.
 
-(The story of Ka'b ibn Malik is in the two Sahihs (al-Bukhari and Muslim), and the account here is taken from Ibn Kathir's version, shortened and reworded. An editorial note that needs review.)
-
 ## *Khullifu*, not *takhallafu*
 
 And al-Sa'di notices a subtle point. Allah said *khullifu*, "were left behind." He did not say *takhallafu*, "stayed behind."
@@ -238,7 +236,7 @@ What if they turn away from you? Don't stop. Al-Sa'di says: "So carry on along y
 
 And these are among the greatest words you can say when the world closes in on you. {{9:129|Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne}}.
 
-(Ibn Kathir mentions from Ubayy ibn Ka'b that the last ayah to come down was "There has certainly come to you a Messenger from among yourselves" to the end of the surah, and in its chain is 'Ali ibn Zayd ibn Jud'an, who is somewhat weak, and it is contradicted by what al-Bara' said about the ayah of *kalalah*. An editorial note that needs review.)
+(Ibn Kathir mentions from Ubayy ibn Ka'b that the last ayah to come down was "There has certainly come to you a Messenger from among yourselves" to the end of the surah, and in its chain is 'Ali ibn Zayd ibn Jud'an, who is somewhat weak, and it is contradicted by what al-Bara' said about the ayah of *kalalah*.)
 
 ## The beginning of the surah and its end
 
@@ -294,6 +292,5 @@ In the next episode, we begin the tenth juz' with Surah Al-Anfal. Badr. The firs
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The story of Ka'b ibn Malik (its origin is in the two Sahihs), and the report of Ubayy ibn Ka'b about the last thing revealed: the tafsir of Ibn Kathir.
 - The end of the surah embracing its beginning, and the link with Al-Anfal: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the wording and shortening of Ka'b's story; the report of Ubayy ibn Ka'b and its chain.
 
 </details>

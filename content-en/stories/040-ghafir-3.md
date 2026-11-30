@@ -18,8 +18,6 @@ Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), 
 
 Think of the believer from Pharaoh's family. We don't know his name. But his words are preserved in the Qur'an, and we still read them today. And Pharaoh? He became the very example of tyranny.
 
-(Explaining support as proof and a lasting memory, in the case of messengers who were killed. Editorial note that needs review.)
-
 {{40:53|And We had certainly given Moses guidance, and We caused the Children of Israel to inherit the Scripture}}
 
 {{40:54|As guidance and a reminder for those of understanding}}
@@ -194,7 +192,7 @@ In other words, the faith asked of you is that you believe while you haven't see
 
 And Ibn Kathir links it to Pharaoh himself. When drowning overtook him he said: {{10:90|I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims}}. And the answer: {{10:91|Now? And you had disobeyed [Him] before and were of the corrupters}}.
 
-And Ibn Kathir mentions the hadith (a report of the Prophet's words): "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat." And he explains: that is, until the soul reaches the throat. After that, it's over. (The hadith is reported by al-Tirmidhi and others, and its grading needs confirming.)
+And Ibn Kathir mentions the hadith (a report of the Prophet's words): "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat." And he explains: that is, until the soul reaches the throat. After that, it's over.
 
 ## The start of the surah and its end
 
@@ -212,8 +210,6 @@ And between the first and the last? We saw the angels praying for those who repe
 
 And the word "dispute" that kept coming back? That's what makes people waste their time. They dispute, and dispute, until the punishment arrives.
 
-(The comparison between the start of the surah and its end is an editorial note that needs review.)
-
 ## What next?
 
 Before Ghafir in the mushaf (the written copy of the Qur'an) comes Surah Az-Zumar (The Groups). And the endings of Az-Zumar and Ghafir are remarkably close to each other.
@@ -229,6 +225,5 @@ And we'll see how Az-Zumar tells us about people who are "driven" (*yusaqun*) on
 - The hadith "Supplication is worship" from al-Nu'man ibn Bashir (Ahmad and the authors of the Sunan; al-Tirmidhi said: hasan sahih), the saying of Sufyan al-Thawri "O You whose most beloved servants to Him are those who ask of Him...," the line "Allah grows angry if you stop asking Him," linking the ayah to Pharaoh's faith as he drowned, and the hadith "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat": Ibn Kathir.
 - The hadith "Any one of you will be answered as long as he is not hasty...": agreed upon (al-Bukhari and Muslim).
 - The two ayahs of Pharaoh as he drowned: Surah Yunus 90 to 91. The ayah "Say, In the bounty of Allah and in His mercy": Surah Yunus 58. The ayah "Say, O My servants": Surah Az-Zumar 53.
-- Editorial notes that need review: explaining support in the case of messengers who were killed; applying the prescription (patience, seeking forgiveness, glorification) to the reader; following the repetition of "dispute"; the comparison between the start of the surah and its end; the link between Ghafir and Az-Zumar.
 
 </details>

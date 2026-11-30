@@ -36,8 +36,6 @@ Ibn al-Zubayr would stop talking. Fall silent. And glorify Allah along with the 
 
 Try it. Next time you hear thunder, stop what you're doing. And say: "Glory be to the One whom {{13:13|the thunder exalts [Allah] with praise of Him - and the angels [as well] from fear of Him}}."
 
-(The report of Ibn al-Zubayr is his own words (mawquf, stopping at him, not the Prophet's), and its grading needs confirming. An editorial note that needs checking.)
-
 {{13:13|and He sends thunderbolts and strikes therewith whom He wills while they dispute about Allah; and He is severe in assault}}.
 
 The thunderbolt comes down while they sit there arguing about Allah: about His oneness, and about His power to resurrect them! And al-Sa'di says: "Severe in assault (*shadid al-mihal*): meaning, severe in might and strength; He does not will anything except that He does it."
@@ -69,8 +67,6 @@ And {{13:15|willingly or by compulsion}}. And al-Sa'di says: "Willingly is for w
 Even the disbeliever is subject to Allah's command whether he likes it or not: his heart beats by Allah's command, his breath goes out by Allah's command, and his shadow prostrates. But he is arrogant and refuses to prostrate by choice, and his own natural disposition gives him the lie.
 
 And this is a place of the prostration of recitation (sajdat al-tilawah), where the reader prostrates on reaching this ayah.
-
-(The place of the prostration of recitation at ayah 15 needs confirming. An editorial note that needs checking.)
 
 ## The blind and the seeing
 
@@ -191,6 +187,5 @@ In the next episode, the opposite qualities, and the ayah that everyone weighed 
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The report of Ibn al-Zubayr on hearing thunder (Malik, and al-Bukhari in al-Adab al-Mufrad): Tafsir Ibn Kathir.
-- Editorial notes that need checking: the grading of the report of Ibn al-Zubayr; the place of the prostration of recitation.
 
 </details>

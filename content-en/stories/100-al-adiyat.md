@@ -78,6 +78,5 @@ But first: if you counted up what happened to you this week, which would be long
 - "they went thereby into the middle of the enemy's gatherings," "one who withholds the good," "except those whom Allah guides," the two meanings of "witness," "So the secret became public," and "because what is meant by this is the recompense": al-Sa'di.
 - The oath by what is among "the great blessings that call for thanks," and the purpose of the surah: al-Biqa'i, Nazm al-Durar.
 - "Horses: for one man a reward, for one man a cover, and for one man a burden of sin," and their question about donkeys: al-Bukhari (4962) and Muslim (987).
-- The parallel between "Stirring up thereby dust" and "the contents of the graves are scattered": an editorial note that needs review.
 
 </details>

@@ -42,7 +42,7 @@ The first view: that it's the distance. In other words, the distance the angels 
 
 The second view: that it's the Day of Resurrection itself, fifty thousand years long. And Ibn Kathir reports from Ibn 'Abbas (may Allah be pleased with them both) that Allah made it "for the disbelievers, the length of fifty thousand years."
 
-And Ibn Kathir mentions a hadith from Abu Sa'id that people said to the Prophet ﷺ: how long that day is! And he said: "By the One in whose hand my soul is, it will be made so light for the believer that it is lighter for him than an obligatory prayer he prays in this world." But Ibn Kathir himself says that two of the narrators in its chain are "da'if" (weak). So take it with caution. (Its grade needs confirming.)
+And Ibn Kathir mentions a hadith from Abu Sa'id that people said to the Prophet ﷺ: how long that day is! And he said: "By the One in whose hand my soul is, it will be made so light for the believer that it is lighter for him than an obligatory prayer he prays in this world." But Ibn Kathir himself says that two of the narrators in its chain are "da'if" (weak). So take it with caution.
 
 And here is the first answer to our question. Al-Nadr is hurrying on the Day of Resurrection. And he doesn't know that this Day, when it comes, is fifty thousand years long. In other words, he's hurrying on something that, if it came to him, he would wish had never come at all.
 
@@ -100,7 +100,7 @@ Then: {{70:13|And his nearest kindred who shelter him}}. His tribe, his clan. Al
 
 And then: {{70:14|And whoever is on earth entirely}}. Everyone.
 
-And this order is deliberate. It begins with the ones closest to his heart: the children. In other words, the terror is so great that the first thing he thinks of sacrificing is the most precious thing he has. (This note on the order needs review.)
+And this order is deliberate. It begins with the ones closest to his heart: the children. In other words, the terror is so great that the first thing he thinks of sacrificing is the most precious thing he has.
 
 {{70:15-16|No! Indeed, it is the Flame [of Hell] A remover of exteriors}}.
 
@@ -139,9 +139,8 @@ But before that: if you knew the Day of Resurrection was exactly one year away, 
 
 - The reason for the name, "patience in which there is no panic, and no complaint about it to anyone other than Allah," "flowing like the dregs of oil," "like dyed, fluffed-up wool...," "Because each one of them is busy with himself," "By the intensity of its heat it strips off the skin of the head...," and the Spirit being Gabriel: al-Muyassar.
 - The supplicant being "al-Nadr ibn al-Harith ibn Kaladah" (Ibn 'Abbas, narrated by al-Nasa'i), "a caller called for a punishment bound to happen" (Mujahid), the Day being "for the disbelievers, the length of fifty thousand years," "It pares the flesh and the skin off the bone..." (al-Dahhak), "in a fluent, eloquent tongue...," "He denied with his heart, and abandoned action with his limbs," "He piled up money on top of money and stored it away...," the report about 'Abdullah ibn 'Ukaym, and the saying of al-Hasan al-Basri: Ibn Kathir.
-- The hadith of Abu Sa'id ("it will be made so light for the believer that it is lighter for him than an obligatory prayer"): Ahmad and al-Tabari, from Ibn Kathir, who said: Darraj and his teacher are weak. (Its grade needs confirming.)
+- The hadith of Abu Sa'id ("it will be made so light for the believer that it is lighter for him than an obligatory prayer"): Ahmad and al-Tabari, from Ibn Kathir, who said: Darraj and his teacher are weak.
 - "Mockery, stubbornness and an attempt to prove it impossible," "Had they known Allah...," "This punishment has no one... to push it away...," "And for this reason He, the Exalted, mentioned of His greatness...," the two meanings of the Spirit, the description of the ascent of souls, the two views on the fifty thousand years and "through the means made easy for them...," "with no irritation in it and no weariness...," "their state is the state of one who denies it...," "Because He is gentle, forbearing, He does not hasten...," "It is molten lead," "It is fluffed-up wool," "If this is the upheaval and agitation...," "So there is no room left in his heart...," "whose habit in this world was to come to each other's aid...," and "They have no way out and no escape": al-Sa'di.
 - Linking Al-Ma'arij to Nuh ("the completeness of the power over what was warned of at the end of Sa'ala"): al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: illustrating beautiful patience with Noah's complaint to his Lord; the twenty-years example for "everything that is coming is near"; what the order of those he would ransom himself with signifies; and the link between "turned his back" here and in Al-Muddaththir.
 
 </details>

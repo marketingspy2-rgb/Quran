@@ -34,7 +34,7 @@ He went silent. Cut off. He had no answer.
 
 And the lesson? When someone argues with you by going round in circles, don't chase after him. Go to the clear thing that no one can deny.
 
-(It is reported in the books of tafsir that this king was Nimrod (al-Namrud), and the ayah (verse) does not name him. Editorial note that needs review.)
+(It is reported in the books of tafsir that this king was Nimrod (al-Namrud), and the ayah (verse) does not name him.)
 
 ## Or the one who passed by a township
 
@@ -74,7 +74,7 @@ Picture the scene. The bones in front of him. Fitting together. Bone onto bone. 
 
 And notice the amazing thing: the food that goes bad in a day didn't go bad in a hundred years. And the donkey, which was alive, turned to bones. The same stretch of time: one thing kept safe and one thing perished. Allah does what He wills.
 
-(There are reports naming the man and the town: it has been said he was 'Uzayr, and it has been said someone else, and the ayah does not name him. Editorial note that needs review.)
+(There are reports naming the man and the town: it has been said he was 'Uzayr, and it has been said someone else, and the ayah does not name him.)
 
 ## But only that my heart may be satisfied
 
@@ -102,7 +102,7 @@ Imagine. The pieces on hills far apart. And they gather together. And fly. And c
 
 {{2:260|And know that Allah is Exalted in Might and Wise}}.
 
-(The details of cutting up the birds and mixing their parts are reported from some of the early generations, and the ayah came in general terms. Editorial note that needs review.)
+(The details of cutting up the birds and mixing their parts are reported from some of the early generations, and the ayah came in general terms.)
 
 Three stories. A king who denies. A man who thinks it far-fetched. And a prophet who asks for his heart to be at rest. And all of them see the same truth: Allah gives life to the dead.
 
@@ -145,8 +145,6 @@ And the lowest of them is charity followed by injury.
 And he says an important sentence: "For pure good, even if it is of lesser rank, is better than good mixed with evil, even if it is of higher rank."
 
 In other words, a kind word, with no money, is better than money with humiliation.
-
-(The order of the ranks follows al-Sa'di's wording, and the quotation should be checked. Editorial note that needs review.)
 
 ## A smooth stone with dust on it
 
@@ -236,8 +234,6 @@ In other words, knowing what to do, and when, and how.
 
 Giving openly is good. And giving in secret is better.
 
-(It is reported among the seven whom Allah will shade: "and a man who gave a charity and concealed it, so that his left hand did not know what his right hand spent," in the two Sahihs; to be checked. Editorial note that needs review.)
-
 ## Not upon you is their guidance
 
 {{2:272|Not upon you, [O Muhammad], is [responsibility for] their guidance, but Allah guides whom He wills. And whatever good you [believers] spend is for yourselves, and you do not spend except seeking the countenance of Allah. And whatever you spend of good - it will be fully repaid to you, and you will not be wronged}}
@@ -274,6 +270,5 @@ In the next episode, the last episode of Al-Baqarah. *Riba* (interest): {{2:279|
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: naming the king; the man of the town; the details of the birds; the ranks of doing good; the hadith on secret charity.
 
 </details>

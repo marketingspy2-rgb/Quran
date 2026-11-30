@@ -74,6 +74,5 @@ Think about it: what is the *ma'un* you have? The small thing that, if someone a
 - "Whoever seeks to be heard of, Allah will make him heard of...": al-Bukhari (6499) and Muslim (2986).
 - The meaning of *al-ma'un* and "then how about what is more than that," and the right of Allah and the right of His servants: al-Sa'di.
 - "They neither worshipped their Lord well...": al-Muyassar.
-- The link to "has fed them, [saving them] from hunger" in Surah Quraysh: an editorial note that needs review.
 
 </details>

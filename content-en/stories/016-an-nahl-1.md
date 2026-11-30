@@ -28,8 +28,6 @@ And the disbelievers used to say to the Prophet ﷺ mockingly: if there's a puni
 
 And remember in Al-Isra': {{17:11|and man is ever hasty}}? The same nature. Man wants everything now, even the thing that harms him.
 
-(Linking the impatience here to "and man is ever hasty" in Al-Isra' is a reflection. Editorial note, needs review.)
-
 ## The whole message in one sentence
 
 {{16:2|He sends down the angels, with the inspiration of His command, upon whom He wills of His servants, [telling them], "Warn that there is no deity except Me; so fear Me}}
@@ -103,8 +101,6 @@ And al-Sa'di, who lived about a hundred years ago, understood from it: "of what 
 In other words, the car, the plane and the train. All of them fall under {{16:8|And He creates that which you do not know}}. Even if a human being assembled them, Allah is the One who created the iron, the fuel, and the mind that designed them.
 
 So next time you get into your car, remember: this is one of the blessings the Qur'an pointed to fourteen centuries ago.
-
-(Applying "And He creates that which you do not know" to modern vehicles is al-Sa'di's understanding, and the ayah is more general than that. Editorial note, needs review.)
 
 ## The other road
 
@@ -230,6 +226,5 @@ In the next episode, the disbelievers say about the Qur'an: {{16:24|Legends of t
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and the matter of the bee: al-Biqa'i, Nazm al-Durar.
 - Using the past tense in *ata* for a certain future: Tafsir Ibn Kathir.
-- Editorial notes needing review: linking the impatience to the ayah of Al-Isra'; applying "And He creates that which you do not know" to modern vehicles.
 
 </details>

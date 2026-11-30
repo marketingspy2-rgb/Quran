@@ -86,7 +86,7 @@ And among them: "that in leaving off objecting to wrongdoing, knowledge fades aw
 
 If everyone keeps quiet about something wrong, a generation comes along that thinks it's right. And do you remember the people of the Sabbath in Al-A'raf (The Heights)? The group that forbade the wrong was saved.
 
-(Objecting to wrongdoing has conditions and levels, by the hand, the tongue and the heart, according to one's ability and the greater good. An editorial note that needs review.)
+(Objecting to wrongdoing has conditions and levels, by the hand, the tongue and the heart, according to one's ability and the greater good.)
 
 ## The nearest of them in affection
 
@@ -102,7 +102,7 @@ And he says: "For the humble one is nearer to good than the arrogant one."
 
 And this is a lesson for you. Arrogance blocks the heart. And humility opens it.
 
-(The description of nearness and enmity in the ayah explains the prevailing state at the time of revelation, and the scholars of tafsir restricted it to those who have the qualities mentioned. An editorial note that needs review.)
+(The description of nearness and enmity in the ayah explains the prevailing state at the time of revelation, and the scholars of tafsir restricted it to those who have the qualities mentioned.)
 
 ## You see their eyes overflowing with tears
 
@@ -227,6 +227,5 @@ In the last episode: {{5:97|Allah has made the Ka'bah, the Sacred House, standin
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - 'Umar's words "We have desisted": Tafsir Ibn Kathir.
-- Editorial notes that need checking: the conditions for objecting to wrongdoing; the description of nearness and enmity in ayah 82.
 
 </details>

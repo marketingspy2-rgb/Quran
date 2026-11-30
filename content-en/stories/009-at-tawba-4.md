@@ -91,8 +91,6 @@ And this is a warning for us today. There are jokes that spread around, with moc
 
 But al-Sa'di goes on: "And that repentance is accepted for every sin, even if it is enormous."
 
-(The rulings on mocking the religion and declaring someone a disbeliever for it, and the conditions for applying that to a specific person, are a delicate matter for the people of knowledge. An editorial note that needs review.)
-
 ## Of one another
 
 {{9:67|The hypocrite men and hypocrite women are of one another. They enjoin what is wrong and forbid what is right and close their hands. They have forgotten Allah, so He has forgotten them [accordingly]. Indeed, the hypocrites - it is they who are the defiantly disobedient}}
@@ -171,8 +169,6 @@ He gave to them. And they forgot the promise.
 And al-Sa'di warns: "So let the believer beware of this hideous trait: that he makes a covenant with his Lord that if such-and-such a goal of his is achieved, he will certainly do this and that, and then he does not keep it."
 
 How many people have said: if I pass, I'll pray. If I get a job, I'll give in charity. If I get married, I'll repent. And then?
-
-(The famous story that these ayahs came down about Tha'labah is mentioned by al-Sa'di, but its chain of narration is weak according to the scholars of hadith, so it has not been told in this story. An editorial note that needs review.)
 
 ## They criticize the contributors
 
@@ -259,6 +255,5 @@ In the next episode: people with a real excuse. They couldn't go out, and they w
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: the rulings on mockery; the story of Tha'labah and the weakness of its chain.
 
 </details>

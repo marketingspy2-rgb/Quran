@@ -99,7 +99,6 @@ But first: if the sun folded up tomorrow, what are your *'ishar*, the precious t
 - The aim of the surah and the link to Surah 'Abasa, "the Day of the Deafening Blast": al-Biqa'i, Nazm al-Durar.
 - The Prophet ﷺ reciting "And by the night as it closes in" in the dawn prayer: Sahih Muslim (456).
 - Settling the score for the hornless sheep against the horned one: in meaning, in Sahih Muslim (2582).
-- The hadith "Whoever would be pleased to look at the Day of Resurrection": narrated by al-Tirmidhi, who said: *hasan gharib* (good, but with a single chain). (Its grading needs confirming.)
-- The link between the buried girl and "a soul will not possess for another soul [power to do] a thing" in Al-Infitar, the image of the dawn in the dawn prayer, and contrasting the beginning of the surah (what you have no power over) with its end (what you choose): editorial note, needs review.
+- The hadith "Whoever would be pleased to look at the Day of Resurrection": narrated by al-Tirmidhi, who said: *hasan gharib* (good, but with a single chain).
 
 </details>

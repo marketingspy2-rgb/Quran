@@ -67,8 +67,6 @@ Real understanding isn't knowing lots of information. Real understanding is know
 
 And turn back to yourself here. How many times have you left something right because you were afraid of what people would say? And how many times have you done something wrong because you were afraid of standing out? This ayah isn't only about hypocrites in Madinah 1400 years ago. It's a mirror.
 
-(Applying the ayah to the fear of people in the reader's life: an editorial note that needs review.)
-
 ## {{59:14|You think they are together, but their hearts are diverse}}
 
 {{59:14|They will not fight you all except within fortified cities or from behind walls. Their violence among themselves is severe. You think they are together, but their hearts are diverse. That is because they are a people who do not reason}}
@@ -109,8 +107,6 @@ And al-Sa'di puts the blame where it belongs: "And the blame, all of it, is on t
 
 And Ibn Kathir reports a well-known story about a worshipper from the Children of Israel whom Satan brought down step by step, until at the end he said to him: bow down to me and I'll save you; so he bowed down, and Satan disowned him. And Ibn Kathir himself says: "It became well known among many people that this worshipper was Barsisa, and Allah knows best."
 
-(The story of the worshipper is one of the reports from the Children of Israel narrated from some of the early generations, and the reviewer needs to decide whether it should be mentioned: an editorial note that needs review.)
-
 {{59:17|So the outcome for both of them is that they will be in the Fire, abiding eternally therein. And that is the recompense of the wrong-doers}}
 
 {{59:17|the outcome for both of them}}. Both. Satan, who called, and the person, who listened. The disowning that Satan declared didn't help him, and it didn't help the one who obeyed him.
@@ -139,8 +135,6 @@ Taking account of yourself isn't only counting your mistakes. It's putting in fr
 
 So how do you actually do it? Think of it the way you go over your bank account at the end of the month. What came in? What went out? Where did the money go? But here the account isn't money. The account is: what did I put forth today? A kind word? A prayer with a present heart? Helping someone? Or did a whole day go by in which I put forth nothing for tomorrow?
 
-(The practical examples of taking account of oneself: an editorial note that needs review.)
-
 And notice that {{59:18|fear Allah}} is repeated twice in the same ayah. At the beginning, and at the end. Ibn Kathir says of the second one: "a second emphasis." As if the ayah sets up boundaries: fear of Allah before, fear of Allah after, and taking account of yourself in the middle. (The word for this fear is *taqwa*: being mindful of Allah and guarding yourself from His displeasure.)
 
 And the end of the ayah: {{59:18|Indeed, Allah is Acquainted with what you do}}. *Khabir*, "Acquainted," means the One who knows the details of a thing, not just its outside. In other words, Allah doesn't only see what you did. He sees why you did it, and how.
@@ -159,7 +153,7 @@ In other words: let each person put forth something for his tomorrow, now. From 
 
 Then a man from the Ansar came with a heavy bag, "his hand could almost not carry it; indeed, it could not." And then the people followed one after another. Until there were two heaps of food and clothes. And Jarir says he saw the face of the Prophet ﷺ "shining as if it were gilded." In other words, glowing with joy, as if it were coated in gold.
 
-The Prophet's face changed twice in this story. Once with sadness for the poor. And once with joy at the people who put forth something for their tomorrow.
+The face of the Prophet ﷺ changed twice in this story. Once with sadness for the poor. And once with joy at the people who put forth something for their tomorrow.
 
 And remember the Ansar in the first episode? The first one to stand up here, too, was from the Ansar.
 
@@ -217,8 +211,6 @@ And when al-Hasan al-Basri told this hadith, he used to say: "You are more deser
 
 And do you remember Surah Al-Jumu'ah (Friday)? The sermon that people left to go to the caravan? {{62:11|and left you standing}}. The trunk didn't leave. The trunk wept when the words moved away from it. And some people got up and left the words themselves while they were listening to them.
 
-(The link between the yearning of the trunk and the story of the caravan in Al-Jumu'ah: an editorial note that needs review.)
-
 And the end of the ayah: {{59:21|And these examples We present to the people that perhaps they will give thought}}. Al-Sa'di says: "Nothing is more beneficial for the servant than thinking about the Qur'an and reflecting on its meanings."
 
 ## The names
@@ -257,8 +249,6 @@ And remember the Emigrants who tied stones on their stomachs? And the man from t
 
 The Creator, the Inventor, the Fashioner (*al-Khaliq, al-Bari', al-Musawwir*). Three names one after another, as if they were stages. Creating, then bringing into being, then fashioning, meaning giving each thing its own particular form. And Ibn 'Ashur says that in these three there is "a pointer to how He deals with human beings, bringing them into being in their marvelous form, to stir up in them the motive to thank Him for that." In other words, Allah fashioned you, in this form of yours, so that you would thank Him.
 
-(The explanation of the Most Beautiful Names is a matter of creed, and the reviewer needs to check every definition: an editorial note that needs review.)
-
 {{59:24|to Him belong the best names}}. And Ibn Kathir mentions the hadith in the two Sahihs (al-Bukhari and Muslim): "Allah the Exalted has ninety-nine names, one hundred less one; whoever enumerates them will enter Paradise."
 
 And al-Sa'di says of these names: "All of them are most beautiful, meaning attributes of perfection," and that part of their beauty is "that Allah loves them, and loves whoever loves them, and loves for His servants to call on Him and ask Him by them."
@@ -282,8 +272,6 @@ At the start of the surah, the exalting was a fact established long ago: everyth
 It's as if the surah is telling you: everything you saw in the story is itself an exalting of Allah. The fall of the fortresses is exalting Him, because it shows you that might belongs to Allah. The truthfulness of the Emigrants is exalting Him. The lamp the man from the Ansar put out is exalting Him. And everything around you right now is exalting Him.
 
 And the question is: what about you?
-
-(Comparing the opening of the surah with its ending, and reading the events of the surah as exalting: an editorial note that needs review.)
 
 ## What really protects you? One last time
 
@@ -324,7 +312,5 @@ But there was Someone who heard it.
 - Linking the names to the themes of the surah ("referring these beautiful attributes back..."), and "a pointer to how He deals with human beings, bringing them into being...": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - The explanation of the names: al-Sa'di ("the Holy One, free of every fault...," "the One who confirms the truth of His messengers and prophets," "The One who cannot be overcome or resisted," "The One who has subdued all servants...," and "All of them are most beautiful..."); and Ibn Kathir (the saying of Ibn 'Abbas on al-Mu'min and al-Muhaymin, the explanation of al-Mutakabbir, and the hadith "Allah the Exalted has ninety-nine names..." in the two Sahihs).
 - "That is: it repeats the supreme declaration...," and the link to Al-Mujadilah (the saying of Abu Ja'far ibn al-Zubayr, and the purpose of the surah): al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: applying the fear of people to the reader; the story of the worshipper; the practical examples of taking account of oneself; the link to Al-Jumu'ah (the trunk and the caravan); the explanation of the Most Beautiful Names; comparing the opening with the ending; the links to Al-Munafiqun, As-Saff and At-Taghabun; the scene from Al-Mujadilah at the end.
-- Sensitive point: the ayahs of the names and attributes (22 to 24); only the words of al-Sa'di and Ibn Kathir were relied on for them, and the reviewer needs to check every definition.
 
 </details>

@@ -84,7 +84,6 @@ But first: the last time you gave something, was it to someone who had done you 
 - The views on "the best [reward]," Ibn 'Abbas's words on "considers himself free of need," "part of the reward of a good deed is the good deed after it," Mujahid's words on *taradda* and *talazza*, the ayahs coming down about Abu Bakr and "the most deserving of the whole community to be covered by their general meaning," and the report of his freeing the weak, from al-Tabari: Ibn Kathir.
 - "Act, for each one is eased toward what he was created for": al-Bukhari (4945) and Muslim (2647).
 - The link to Ad-Duha, and "the state of the one who purified his soul and the state of the one who corrupted it" in the link to Ash-Shams: al-Biqa'i, Nazm al-Durar.
-- The report of Abu Bakr freeing the weak: narrated by al-Tabari with a chain that includes "some of my household." (Given as "it is narrated"; needs confirming.)
-- Linking "considers himself free of need" here with the same word in Al-'Alaq, and the contrast between "your efforts are diverse" and "the countenance of his Lord, Most High": an editorial note built on al-Sa'di's words, needs review.
+- The report of Abu Bakr freeing the weak: narrated by al-Tabari with a chain that includes "some of my household."
 
 </details>

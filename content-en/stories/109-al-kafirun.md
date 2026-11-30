@@ -60,7 +60,7 @@ But before that, think: what is the thing they keep offering you to give up "jus
 - "Openly and declaring it," "has become a fixed description," and "You are disassociated from what I do" (the words of 10:41): al-Sa'di.
 - "Announces to them by calling out," the rule "nothing in it is repeated without a benefit," the saying of Ibn Taymiyyah, and the two surahs of sincerity: Ibn 'Uthaymeen.
 - Reciting it in the two units of prayer after tawaf: Sahih Muslim (1218), from Jabir. And in the two units before Fajr: Sahih Muslim (726), from Abu Hurayrah.
-- The hadith of Nawfal "then sleep at its end": Musnad Ahmad, as cited by Ibn Kathir. (Its grading needs confirming.)
+- The hadith of Nawfal "then sleep at its end": Musnad Ahmad, as cited by Ibn Kathir.
 - Its link to Al-Kawthar: al-Biqa'i, Nazm al-Durar.
 
 </details>

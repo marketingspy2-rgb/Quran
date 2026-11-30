@@ -12,9 +12,9 @@ The surah is Makkan. It came down while the Muslims in Makkah were few, and the 
 
 And there are hadiths about its virtue. Ibn Kathir reports the hadith of Abu al-Darda' (may Allah be pleased with him) from the Prophet ﷺ: "Whoever memorizes ten ayahs (verses) from the beginning of Surah Al-Kahf will be protected from the Dajjal (the False Messiah)." And he says: "Muslim reported it."
 
-And there is a narration in Sahih Muslim with the wording "the end of Al-Kahf" instead of its beginning, and Ibn Kathir mentions it afterwards. (Its beginning or its end: both narrations are in Muslim, and the details need checking; an editorial note that needs checking.)
+And there is a narration in Sahih Muslim with the wording "the end of Al-Kahf" instead of its beginning, and Ibn Kathir mentions it afterwards.
 
-As for reading it on Friday, Ibn Kathir reports several narrations about it, and says about one of them: "There is doubt about this hadith being traced back to the Prophet, and the best that can be said of it is that it is *mawquf*," meaning it stops at a Companion. In other words, the more likely view is that it is the words of a Companion, not the words of the Prophet ﷺ in this wording. (The grading of the hadiths about reading Al-Kahf on Friday needs checking before publishing; an editorial note that needs checking.)
+As for reading it on Friday, Ibn Kathir reports several narrations about it, and says about one of them: "There is doubt about this hadith being traced back to the Prophet, and the best that can be said of it is that it is *mawquf*," meaning it stops at a Companion. In other words, the more likely view is that it is the words of a Companion, not the words of the Prophet ﷺ in this wording.
 
 And al-Biqa'i defines the aim of the surah as "describing the Book as upright." In other words, the Qur'an is straight, with no crookedness in it at all.
 
@@ -78,7 +78,7 @@ Third: {{18:5|they speak not except a lie}}. A pure lie.
 
 *Bakhi'un nafsak*, "you would kill yourself": al-Sa'di says it means "destroying it with grief and sorrow over them."
 
-The Prophet was intensely sad over his people who didn't believe. He almost killed himself with grief.
+The Prophet ﷺ was intensely sad over his people who didn't believe. He almost killed himself with grief.
 
 And al-Sa'di notes that he was "eager for the guidance of creation," and that he "grieved and sorrowed over those who called him a liar and went astray, out of compassion."
 
@@ -202,8 +202,6 @@ And al-Sa'di says that they combined "disowning their own power and strength and
 
 Think about the word: cave. A narrow, dark, cold place. No one wishes to live in one. But when Allah's mercy is in it, it becomes wider than palaces.
 
-(A reflection: the narrowness of the cave and the vastness of mercy; an editorial note that needs checking.)
-
 In the next episode, you'll see how the sun passes over the cave, and the dog at the entrance. And after three hundred years, one of them goes out to buy food.
 
 <details>
@@ -212,7 +210,6 @@ In the next episode, you'll see how the sun passes over the cave, and the dog at
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the reason for its name: al-Biqa'i, Nazm al-Durar.
 - The hadith of the ten ayahs, the grading of the Friday hadiths, and the remark about young people: Tafsir Ibn Kathir.
-- Editorial notes that need checking: the two narrations, the beginning of Al-Kahf and its end; the grading of the hadiths on reading Al-Kahf on Friday; the reflection on the narrowness of the cave.
 - We did not mention the narration of Quraysh asking the Jewish rabbis about the People of the Cave (in Ibn Ishaq, and its chain has an unnamed narrator: "a shaykh from the people of Egypt"); it needs checking before being used.
 
 </details>

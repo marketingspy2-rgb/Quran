@@ -8,7 +8,7 @@ In Al-Humazah (The Backbiter) you saw a man who was losing: he laughs at people,
 
 And this surah is very short. Ibn 'Ashur says it's one of the three shortest surahs in the Qur'an, along with Al-Kawthar and An-Nasr. Remember them? We read them just a little while ago. Only three ayahs (verses). But look at what has been said about it.
 
-It's reported that when one of the Companions, the people who lived alongside the Prophet ﷺ, met his friend, the two of them wouldn't part, as Ibn Kathir reports from al-Tabarani, "except after one of them had recited Surah Al-'Asr to the other," and then they would say salam, the greeting of peace, to each other and go on their way. (The grading of this report needs confirming.)
+It's reported that when one of the Companions, the people who lived alongside the Prophet ﷺ, met his friend, the two of them wouldn't part, as Ibn Kathir reports from al-Tabarani, "except after one of them had recited Surah Al-'Asr to the other," and then they would say salam, the greeting of peace, to each other and go on their way.
 
 And Imam al-Shafi'i, one of the great scholars of Islam, said a famous line about it, which Ibn 'Uthaymeen passes on: "If Allah had sent down to His servants no proof except this surah, it would have been enough for them." But Ibn 'Uthaymeen explains what he meant: "Enough for them as an admonition, not enough for them as legislation." In other words, there's no prayer in it, no fasting, no rulings. But whoever reads it and understands it, it's enough of a reminder to wake them up.
 
@@ -62,7 +62,7 @@ But first: what is the thing that takes up your time every day, and that, if you
 <summary>Sources</summary>
 
 - One of the three shortest surahs, its being Makkan, and its order of revelation: Ibn 'Ashur.
-- The report about the Companions meeting and reciting Surah Al-'Asr: Ibn Kathir, from al-Tabarani. (Its grading needs confirming.)
+- The report about the Companions meeting and reciting Surah Al-'Asr: Ibn Kathir, from al-Tabarani.
 - Al-Shafi'i's saying and its explanation "enough for them as an admonition": Ibn 'Uthaymeen.
 - *Al-'asr* as time and the changing conditions in it, putting "every" in place of "the," *fi* for containment and the loss that surrounds, and the pillars of faith from the hadith of Gabriel (Muslim 8): Ibn 'Uthaymeen.
 - "the night and the day, the setting of the servants' actions," "loss has levels," the three kinds of patience, and perfecting oneself and others: al-Sa'di.

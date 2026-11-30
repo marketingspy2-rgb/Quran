@@ -102,8 +102,6 @@ And this is frightening. It wasn't only that they were wrong. They thought their
 
 Three symbols: Qarun for money, Pharaoh for power, and Haman for the one who serves power.
 
-(Note: describing the three as symbols of wealth, power and those who help power comes from reflection. An editorial note that needs review.)
-
 And then comes an ayah (verse) that gathers together all the nations that have gone by:
 
 {{29:40|So each We seized for his sin; and among them were those upon whom We sent a storm of stones, and among them were those who were seized by the blast [from the sky], and among them were those whom We caused the earth to swallow, and among them were those whom We drowned}}.
@@ -204,8 +202,6 @@ Prayer protects you from evil. But greater than that, it connects you to Allah.
 
 And do you remember the spider's house? This is the strong house. Prayer. Remembrance. The connection with Allah.
 
-(Note: linking the spider's house to prayer as the strong house comes from reflection. An editorial note that needs review.)
-
 ## What's next
 
 In the last episode of Al-'Ankabut, we'll enter the twenty-first juz'. And we'll see how to argue with the People of the Book, and why the Prophet ﷺ couldn't read or write, and we'll hear {{29:56|O My servants who have believed, indeed My earth is spacious}}.
@@ -218,6 +214,5 @@ And we'll reach the last ayah of the surah: {{29:69|And those who strive for Us 
 - The hadith "Whoever's prayer does not stop him": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "The surah of the weakness of the disbelievers and the strength of the believers": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the description of Qarun, Pharaoh and Haman; linking the spider's house to prayer.
 
 </details>

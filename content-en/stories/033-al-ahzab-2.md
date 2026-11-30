@@ -250,8 +250,6 @@ Sa'd had been wounded at the Trench. They brought him. His people were around hi
 
 And he judged that their fighting men should be killed, the women and children taken captive, and their wealth divided. And the Prophet ﷺ said: "You have judged them with the judgment of Allah" (Muslim 1768).
 
-(This is a very sensitive point, and it needs to be presented carefully to today's reader: the judgment was upon those who broke their treaty in wartime and joined the enemy; it was the ruling of an arbiter they chose themselves; and taking captives was a known ruling in the wars of that time. The numbers of those killed differ between the reports. It needs review by a specialist before publishing. An editorial note that needs review.)
-
 And the ayah says: {{33:26|And He brought down those who supported them among the People of the Scripture from their fortresses}}. *Sayasi* means fortresses. And do you remember the word *zaharuhum*, "supported them"? It means they backed them up; they became a back for them (from *zahr*, "back," the same root as *zihar* in the first episode).
 
 {{33:27|And He caused you to inherit their land and their homes and their properties and a land which you have not trodden}}. A land you hadn't set foot on yet, meaning more conquests were still to come.
@@ -278,6 +276,5 @@ In the next episode, the story goes into the house of the Prophet ﷺ himself. A
 - The hadith "I was given victory by the saba, and 'Aad was destroyed by the dabur," the hadith of Hudhayfah on the night of the Confederates (its origin is in Sahih Muslim), the hadith "There is no god but Allah alone. He honored His army, gave victory to His servant, and defeated the Confederates alone, so there is nothing after Him" (al-Bukhari 4114, and Muslim 2724), and the hadith "Now we will go out against them, and they will not come against us" (al-Bukhari): reported by Ibn Kathir.
 - The story of Sa'd ibn Mu'adh and Qurayzah: "We will come down and accept the judgment of Sa'd ibn Mu'adh," "The time has come for Sa'd not to be held back, for the sake of Allah, by the blame of any blamer," and "You have judged them with the judgment of Allah" (Muslim 1768): reported by Ibn Kathir from the narrations of the sirah and hadith.
 - The saying of Mujahid about who came "from above you" and "from below you": al-Tabari, Jami' al-Bayan.
-- Editorial notes that need checking: presenting the judgment on Banu Qurayzah to the modern reader; the wording of Hudhayfah's story as in Ibn Kathir's narration.
 
 </details>

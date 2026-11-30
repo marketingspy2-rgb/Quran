@@ -78,8 +78,7 @@ But first: who is the "Ibn Umm Maktum" in your life? The person who comes to you
 - "Had found a certain softening in them," "honoring him ﷺ by speaking of him in the third person," "contrary to the nature He, glorified be He, had given him: mercy toward the poor," and "what lies within the breasts, only Allah knows": al-Biqa'i, Nazm al-Durar.
 - 'A'ishah's report "guide me," and Anas's sayings "After that, the Prophet ﷺ used to honor him" and "I saw him on the day of al-Qadisiyyah": Ibn Kathir.
 - "Bilal calls the adhan while it is still night... until you hear the adhan of Ibn Umm Maktum": in meaning in al-Bukhari (617) and Muslim (1092), in the wording Ibn Kathir reports.
-- The hadith of 'A'ishah on its being revealed about Ibn Umm Maktum: narrated by al-Tirmidhi. (Its grading needs confirming.)
-- The report of Anas on his being honored and on al-Qadisiyyah: narrated by Abu Ya'la. (Its grading needs confirming.)
-- The link to "for whoever wills among you to take a right course" in At-Takwir, the contrast between "thinks himself without need" and "striving," and the examples of applying it: editorial note, needs review.
+- The hadith of 'A'ishah on its being revealed about Ibn Umm Maktum: narrated by al-Tirmidhi.
+- The report of Anas on his being honored and on al-Qadisiyyah: narrated by Abu Ya'la.
 
 </details>

@@ -20,7 +20,7 @@ And the beginning of the story of Salih:
 
 The same words. Almost letter for letter. Only the name changes.
 
-Why? Because the surah wants to tell you: the message is one. The prophets didn't each invent a religion. All of them came with the same thing. And this answers Quraysh (the tribe that ruled Makkah), who said that Muhammad ﷺ had brought something strange. No, this is the same thing Noah, Hud and Salih said. (This is a reflection on the repetition, an editorial note that needs review.)
+Why? Because the surah wants to tell you: the message is one. The prophets didn't each invent a religion. All of them came with the same thing. And this answers Quraysh (the tribe that ruled Makkah), who said that Muhammad ﷺ had brought something strange. No, this is the same thing Noah, Hud and Salih said.
 
 ## The people of Noah denied the messengers
 
@@ -272,7 +272,7 @@ And their answer: {{26:153|You are only of those affected by magic}}. In other w
 
 So Salih brought them the sign: {{26:155|This is a she-camel. For her is a [time of] drink, and for you is a [time of] drink, [each] on a known day}}.
 
-And al-Sa'di says that the she-camel "came out of a solid, smooth rock." But pay attention: al-Sa'di himself, in Surah Al-A'raf, mentioned that many scholars of tafsir (explanation of the Qur'an) say she came out of a rock, and he said: "And all of this is from the Isra'iliyyat (reports taken from the Children of Israel), which should not be passed on in explaining the Book of Allah, and there is nothing in the Qur'an that points to any of it." In other words, there is no explicit text about her coming out of the rock. (The details of the she-camel coming out of the rock are not in the text of the ayah, an editorial note that needs review.)
+And al-Sa'di says that the she-camel "came out of a solid, smooth rock." But pay attention: al-Sa'di himself, in Surah Al-A'raf, mentioned that many scholars of tafsir (explanation of the Qur'an) say she came out of a rock, and he said: "And all of this is from the Isra'iliyyat (reports taken from the Children of Israel), which should not be passed on in explaining the Book of Allah, and there is nothing in the Qur'an that points to any of it." In other words, there is no explicit text about her coming out of the rock.
 
 And the sharing went like this, as al-Sa'di explains: one day the she-camel drank from the well, "and you drink her milk," and the next day was yours.
 
@@ -302,6 +302,5 @@ In the next episode, two more stories: Lot (Lut), and Shu'ayb. And with Shu'ayb,
 <summary>Sources</summary>
 
 - All the quotes are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
-- Editorial notes that need review: the wisdom of repeating the same words in the three stories (a reflection); the she-camel coming out of the rock (al-Sa'di reports it from many scholars of tafsir); linking the demand to drive away the poor to the stance of Quraysh (well known as the occasion of revelation of the ayah in Al-An'am, needs documenting).
 
 </details>

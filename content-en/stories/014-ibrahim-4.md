@@ -86,7 +86,7 @@ The earth you know will be changed. And al-Sa'di says: "For the earth on the Day
 
 "So it becomes {{20:106-107|a level plain. You will not see therein a depression or an elevation}}." No mountains and no valleys.
 
-(Al-Sa'di holds that the replacing is a change of its attributes, and there is another view in the matter, that it is a change of the thing itself, with hadiths about that. An editorial note that needs checking.)
+(Al-Sa'di holds that the replacing is a change of its attributes, and there is another view in the matter, that it is a change of the thing itself, with hadiths about that.)
 
 {{14:48|Allah, the One, the Prevailing}}. Do you remember the first episode? {{14:1|to the path of the Exalted in Might, the Praiseworthy}}. And now: {{14:48|the One, the Prevailing}}. In this world you came to know His might and His praiseworthiness. And on the Day of Resurrection, His prevailing power over all becomes plain.
 
@@ -103,8 +103,6 @@ The earth you know will be changed. And al-Sa'di says: "For the earth on the Day
 Tied with chains. And their clothing is made of pitch. And pitch, *qatiran*, is a black, sticky substance that catches fire quickly. And al-Sa'di says it is "because of how fiercely the fire burns in them, its heat, and the stench of its smell."
 
 And do you remember An-Nahl (The Bee)? {{16:81|garments which protect you from the heat}}. In this world Allah gave you clothing that protects you from the heat. And the criminal on the Day of Resurrection: his clothing is the very thing that burns him.
-
-(The contrast between "garments which protect you from the heat" in An-Nahl and "their garments of liquid pitch" here is a reflection. An editorial note that needs checking.)
 
 {{14:51|So that Allah will recompense every soul for what it earned. Indeed, Allah is swift in account}}.
 
@@ -158,6 +156,5 @@ In the next episode, we begin Surah Ar-Ra'd from its start. A surah named after 
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah, and the link with Surah Ar-Ra'd: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the replacing of the earth (attributes or the thing itself); the contrast between the garments of An-Nahl and the garments of pitch.
 
 </details>

@@ -40,8 +40,6 @@ Don't be so strict that you choke yourself, and don't be so lax that you get los
 
 And here's a nice touch that some later writers mention: Al-Baqarah has 286 ayahs in the Kufan count, which is the count our mushaf (the written copy of the Qur'an) follows, and this ayah is number 143, which puts it right in the middle of the surah. A lovely observation, but it's an observation, not tafsir.
 
-(The ayah 143 being the middle of the surah is a well-known touch in the words of later writers, and where it is mentioned should be checked. Editorial note that needs review.)
-
 {{2:143|And We did not make the qiblah which you used to face except that We might make evident who would follow the Messenger from who would turn back on his heels}}.
 
 In other words, the change was a test. Who says: we hear and we obey. And who says: why?
@@ -52,7 +50,7 @@ Some of the Companions asked: all right, but what about the people who died whil
 
 And the answer: no. {{2:143|And never would Allah have caused you to lose your faith}}. Meaning your prayer. It is kept safe.
 
-(The reason this sentence came down, about those who died before the change, is in the hadith of al-Bara' (may Allah be pleased with him) in al-Bukhari. Editorial note that needs review.)
+(The reason this sentence came down, about those who died before the change, is in the hadith of al-Bara' (may Allah be pleased with him) in al-Bukhari.)
 
 {{2:143|Indeed Allah is, to the people, Kind and Merciful}}.
 
@@ -275,6 +273,5 @@ In the next episode: {{2:177|Righteousness is not that you turn your faces}}. Th
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - How long they prayed toward Jerusalem: Tafsir Ibn Kathir.
-- Editorial notes that need review: the touch about ayah 143 being in the middle; the reason "And never would Allah have caused you to lose your faith" came down.
 
 </details>

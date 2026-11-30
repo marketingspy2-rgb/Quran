@@ -68,7 +68,7 @@ Notice the word *bal*, "but" or "rather," three times. Every time, they change t
 
 Once they say: jumbled-up dreams. Once: lies he made up himself. Once: poetry.
 
-If they were sure, they would have said one thing. But they keep jumping from one accusation to the next. (This is a reflection on the repetition of *bal*, an editorial note that needs review.)
+If they were sure, they would have said one thing. But they keep jumping from one accusation to the next.
 
 And al-Sa'di asks a powerful question: "So what was it that stirred them up and kept them from rest, robbed them of their sleep and confused their tongues, if not the truth that nothing can stand against?"
 
@@ -257,8 +257,7 @@ In the next episode, the surah opens your eyes to the universe. A heaven and an 
 
 - "It was named Al-Anbiya'...": al-Tafsir al-Muyassar.
 - "Proving that the Hour is real and near..." and "And not one of their stories is free...": al-Biqa'i, Nazm al-Durar.
-- The hadith "I and the Hour have been sent like these two": mentioned by al-Sa'di (it is in the two Sahihs, al-Bukhari and Muslim; the attribution needs confirming).
+- The hadith "I and the Hour have been sent like these two": mentioned by al-Sa'di.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the repetition of *bal* in the fifth ayah; the social media example and asking the people of knowledge; the example of the company with several bosses.
 
 </details>

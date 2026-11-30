@@ -36,7 +36,7 @@ Remember Ghafir? {{40:12|when Allah was called upon alone, you disbelieved}}. Th
 
 {{39:46|Say, "O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ}}
 
-Here the ayah (verse) teaches the Prophet a supplication. After he has seen how they recoil from *tawhid*, from worshipping Allah alone, his Lord tells him: call on Me alone, and leave the judgement to Me. And the Prophet ﷺ used to open his night prayer with a supplication containing these same words: "{{39:46|Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ}}." (Reported by Muslim.)
+Here the ayah (verse) teaches the Prophet ﷺ a supplication. After he has seen how they recoil from *tawhid*, from worshipping Allah alone, his Lord tells him: call on Me alone, and leave the judgement to Me. And the Prophet ﷺ used to open his night prayer with a supplication containing these same words: "{{39:46|Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ}}." (Reported by Muslim.)
 
 And Ibn Kathir mentions that Abu Bakr asked the Prophet ﷺ for a supplication to say in the morning and the evening, and he taught him: "{{39:46|O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed}}, there is no deity but You, Lord of everything and its Sovereign. I seek refuge in You from the evil of my own self, and from the evil of Satan and his *shirk* (his call to associate partners with Allah)." (Reported by al-Tirmidhi, who said: *hasan gharib* from this route, meaning good, acceptable, but with a single narrator at some point along this chain, as Ibn Kathir mentions.)
 
@@ -92,8 +92,6 @@ In other words, even while you are drowning in sins, you are His servant. And He
 
 And remember the parable of the slave with one master in the last episode? The Arabic word there, *'abd*, is the same word as "servant" here. Here the master is calling to his servant who has wandered far away. He doesn't drive him off. He calls him.
 
-(Reading the call "O My servants" in this sense is an editorial note that needs review.)
-
 {{39:53|do not despair of the mercy of Allah}}. *Qunut*, the word used here for despair, means the deepest despair of all.
 
 And al-Sa'di describes exactly what goes on in the head of someone who has given up hope. He says: "Our sins have grown many and our faults have piled up; there is no way to remove them and no path to turn them away." And then he carries on in sin, because he tells himself: that's it, there's no point.
@@ -112,9 +110,9 @@ So this ayah came down. (Reported by al-Bukhari and Muslim, as Ibn Kathir mentio
 
 And Ibn Kathir mentions another hadith (a report of the Prophet's words). A very old man came to the Prophet ﷺ, leaning on a stick. He said: O Messenger of Allah, I have "acts of treachery and acts of wickedness." Will I be forgiven?
 
-The Prophet ﷺ said to him: "Do you not bear witness that there is no deity but Allah?" He said: Yes, and I bear witness that you are the Messenger of Allah. So he said: "Your acts of treachery and your acts of wickedness have been forgiven you." (Ahmad alone reported it, as Ibn Kathir mentions, and its chain needs review.)
+The Prophet ﷺ said to him: "Do you not bear witness that there is no deity but Allah?" He said: Yes, and I bear witness that you are the Messenger of Allah. So he said: "Your acts of treachery and your acts of wickedness have been forgiven you."
 
-And Thawban narrates that the Prophet ﷺ said: "I would not love to have the world and everything in it in exchange for this ayah." (Ahmad alone reported it, and its chain needs review.)
+And Thawban narrates that the Prophet ﷺ said: "I would not love to have the world and everything in it in exchange for this ayah."
 
 This ayah is worth more than the whole world.
 
@@ -170,8 +168,6 @@ And remember Ghafir? The people of the Fire said "Yes" (*bala*) when they were a
 
 And notice the striking order. First {{39:53|O My servants}} and {{39:53|do not despair}}. And right after it: {{39:56|Oh [how great is] my regret}}. The open door, and straight after it, the picture of the closed door. So that you understand: the door is open now, but not forever.
 
-(The contrast between "O My servants" and "Oh, my regret" is an editorial note that needs review.)
-
 ## Faces
 
 {{39:60|And on the Day of Resurrection you will see those who lied about Allah [with] their faces blackened. Is there not in Hell a residence for the arrogant}}
@@ -207,6 +203,5 @@ And in the next episode, the last of Az-Zumar, we'll see the final scene. The da
 - The supplication "In Your name, my Lord, I lay down my side...," the supplication "O Allah, Creator of the heavens and the earth..." taught to Abu Bakr (al-Tirmidhi), the reason "Say, O My servants" came down, from Ibn 'Abbas (al-Bukhari and Muslim), the hadith of the old man with "acts of treachery and acts of wickedness" (Ahmad), the hadith of Thawban "I would not love to have the world and everything in it in exchange for this ayah" (Ahmad), "a call to all the disobedient, the disbelievers and others, to repentance and turning back to Allah," and "because *shirk* is not forgiven for the one who does not repent of it": Ibn Kathir.
 - The supplication opening the night prayer, "Creator of the heavens and the earth, Knower of the unseen and the witnessed...": Muslim.
 - Qarun's words "I was only given it because of knowledge I have": Surah Al-Qasas 78.
-- Editorial notes that need review: linking sleep to hurrying to repent; reading the call "O My servants" and the sinners being claimed by Allah as His own; the contrast between "O My servants" and "Oh, my regret"; linking "Yes" between Ghafir and Az-Zumar.
 
 </details>

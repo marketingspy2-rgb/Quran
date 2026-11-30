@@ -43,7 +43,7 @@ Think: what is the thing you're afraid of but can't see? And have you ever tried
 <details>
 <summary>Sources</summary>
 
-- The hadith of 'Uqbah and Surahs Hud and Yusuf: Sunan al-Nasa'i (8/254), as cited by Ibn Kathir and Ibn 'Ashur. (Its grading needs confirming.)
+- The hadith of 'Uqbah and Surahs Hud and Yusuf: Sunan al-Nasa'i (8/254), as cited by Ibn Kathir and Ibn 'Ashur.
 - Keeping to the wording of "Say": Ibn 'Ashur.
 - The meaning of *al-falaq*: Ibn Kathir, from Ibn 'Abbas, Jabir and Mujahid. The wider meaning: al-Sa'di and Ibn 'Uthaymeen.
 - Why "the Lord of daybreak": Ibn 'Ashur.

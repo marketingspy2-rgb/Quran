@@ -74,8 +74,6 @@ And al-Sa'di says: "And he was on a dark, cold night."
 
 And notice the small difference from Al-Qasas. In Al-Qasas he said: {{28:29|Perhaps I will bring you}}. In other words, maybe. And here he said: *sa-atikum*, "I will bring you." In other words, for sure.
 
-(Note: the comparison between "Perhaps I will bring you" in Al-Qasas and "I will bring you" in An-Naml is a personal reflection, and is not found in the sources relied on here. An editorial note that needs review.)
-
 {{27:8|But when he came to it, he was called, "Blessed is whoever is at the fire and whoever is around it. And exalted is Allah, Lord of the worlds}}.
 
 And al-Sa'di says that Allah told him "that this is a holy, blessed place, and part of its blessing is that Allah made it the place where Allah spoke to Moses, called him and sent him."
@@ -109,8 +107,6 @@ In other words, even someone who did wrong, if he comes back and replaces the ba
 And al-Sa'di explains: "So let no one despair of His mercy and His forgiveness; for He forgives all sins, and He is more merciful to His servants than a mother to her child."
 
 And do you remember Moses in Al-Qasas? He struck the Copt (one of Pharaoh's Egyptian people), and said: {{28:16|My Lord, indeed I have wronged myself, so forgive me}}. And it's as if the ayah here touches on this gently.
-
-(Note: linking the exception in ayah 11 to Moses killing the Copt is the view of some scholars of tafsir, and al-Sa'di does not mention it here. An editorial note that needs review.)
 
 ## Nine signs
 
@@ -154,8 +150,6 @@ Both of them have certainty! But the difference is huge. The believer's certaint
 
 Do you remember how al-Sa'di described certainty: "complete knowledge that reaches the heart and calls to action"? Pharaoh had the knowledge, but it didn't call him to action. So it did him no good.
 
-(Note: the contrast between "they are certain" (*yuqinun*) in ayah 3 and "were convinced" (*istayqanat-ha*, from the same root) in ayah 14 is a personal reflection. An editorial note that needs review.)
-
 And do you remember in Al-Qasas? {{28:4|Indeed, Pharaoh exalted himself in the land}}. And {{28:83|That home of the Hereafter We assign to those who do not desire exaltedness upon the earth}}. Here it's the same word: {{27:14|out of injustice and haughtiness}}.
 
 {{27:14|So see how was the end of the corrupters}}.
@@ -174,6 +168,5 @@ And in the next episode, you'll hear an ant speaking to its people. And you'll s
 - "It was named An-Naml because it alone has the word (al-naml) in the Noble Qur'an, and because it contains the story of the ant that Allah's Prophet Solomon (peace be upon him) passed by in the Valley of the Ants": al-Tafsir al-Muyassar.
 - "Showing knowledge and wisdom," and "the fine management the ants have, and the soundness of their ways of making a living": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the comparison between "Perhaps I will bring you" and "I will bring you"; linking ayah 11 to the story of the Copt; the contrast between ayah 3 and ayah 14.
 
 </details>

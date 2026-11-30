@@ -56,8 +56,6 @@ In other words, the calamities that reach you are few compared to what Allah has
 
 And al-Sa'di says: "And what Allah pardons is more; for Allah does not wrong His servants."
 
-(Understanding this ayah and how it relates to the calamities of the prophets and the righteous, which raise them in rank. An editorial note that needs review)
-
 ## The ships
 
 {{42:32|And of His signs are the ships in the sea, like mountains}}
@@ -131,8 +129,6 @@ And remember the beginning of the surah? {{42:13|to establish the religion and n
 And al-Biqa'i said that the aim of the surah is coming together, and that "the spirit of its matter is harmony through consultation."
 
 Think about your home, your work, your friends. When there's a decision that concerns everyone, do you decide on your own? Or do you listen to them?
-
-(Applying consultation to the home and work is an editorial note that needs review.)
 
 ## They defend themselves, and they pardon
 
@@ -222,8 +218,6 @@ And notice something about the order: the ayah began with females: {{42:49|He gi
 
 Remember Az-Zukhruf? When one of the idol-worshippers was given the news of a daughter, {{43:17|his face becomes dark}}. And now the Qur'an starts with daughters, and calls them a "gift."
 
-(The remark on putting females first in this ayah, and linking it to the ayah of Az-Zukhruf, is an editorial note that needs review.)
-
 ## How does Allah speak to human beings?
 
 {{42:51|And it is not for any human being that Allah should speak to him except by revelation or from behind a partition or that He sends a messenger to reveal, by His permission, what He wills. Indeed, He is Most High and Wise}}
@@ -237,8 +231,6 @@ Al-Sa'di explains it:
 **The second:** {{42:51|from behind a partition}}, "as happened to Moses son of 'Imran, the one to whom the Most Merciful spoke." In other words, he hears the speech, but doesn't see.
 
 **The third:** {{42:51|that He sends a messenger}}, meaning "through the angelic messenger... like Gabriel (Jibril)."
-
-(This place is connected with the attribute of speech. A delicate place. An editorial note that needs review)
 
 ## A spirit of Our command
 
@@ -290,6 +282,5 @@ And remember {{42:15|remain on a right course as you are commanded}}? In Fussila
 - "And the one who repents goes back to being honored with Him, as if he had never done any evil at all," "if its purpose is to reach one of the aims of this world" and "which no one knows but Allah," "They would have become heedless of obeying Allah...," "And what Allah pardons is more...," the explanation of "patient" and "grateful," "a pleasure that is spoiled and cut off" and "bliss with nothing to spoil it...," "the tool for every deed...," "So forbearance became their second nature...," "None of them insists on his own opinion alone..." and "can only grow out of their being united...," "and they were not humiliated, unable to defend themselves," the levels "justice, grace, and wrongdoing," the condition of setting things right in pardoning, "So just as he loves for Allah to pardon him, let him pardon them," "For giving up defending oneself..." and "Then when the servant tastes its sweetness...," "They look at the Fire stealthily and sidelong...," "condemnation of drawn-out hopes, and the command to seize the opportunity...," the three ways of speech, "He called it a spirit...": al-Sa'di.
 - "the spirit of its matter is harmony through consultation": al-Biqa'i, Nazm al-Durar.
 - The ayah of Fussilat, "Indeed, those who have said, 'Our Lord is Allah' and then remained on a right course...": the text of the Qur'an.
-- Editorial notes that need review: the ayah on calamities and the calamities of the righteous; applying consultation to the home and work; putting females first in the ayah of the gift and linking it to Az-Zukhruf; the ayah on the ways of speech and what relates to the attributes; the thread of this part, "Who do you follow?".
 
 </details>

@@ -189,8 +189,6 @@ Envy. They envied the Prophet ﷺ because the prophethood came to him.
 
 And envy blinds. It makes you say things you know are wrong.
 
-(The occasion of revelation of ayah 51, about a delegation of Jews who went to Quraysh after Uhud, is mentioned by the scholars of tafsir, and was not detailed. An editorial note that needs review.)
-
 ## Every time their skins are roasted through
 
 {{4:56|Indeed, those who disbelieve in Our verses - We will drive them into a Fire. Every time their skins are roasted through We will replace them with other skins so they may taste the punishment. Indeed, Allah is ever Exalted in Might and Wise}}
@@ -212,6 +210,5 @@ In the next episode: {{4:58|Indeed, Allah commands you to render trusts to whom 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith of Ibn Mas'ud "Recite to me": Tafsir Ibn Kathir (and its basis is in the two Sahihs, al-Bukhari and Muslim).
-- Editorial notes that need review: the occasion of revelation of ayah 51.
 
 </details>

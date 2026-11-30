@@ -28,8 +28,6 @@ The surah has other names too. Al-Biqa'i says: "And it was called al-Zahra' (the
 
 Al-Biqa'i also mentions that it is called "al-Sanam," the Hump. You know a camel's hump? It's the highest point on it. (There is a hadith about this in al-Tirmidhi: "Everything has a hump, and the hump of the Qur'an is Surah Al-Baqarah," but its chain of narration is da'if (weak).)
 
-(Several hadiths have come about the virtue of Al-Baqarah, among them that Satan does not enter the house in which it is recited, in Sahih Muslim; its wording should be checked. An editorial note that needs review.)
-
 ## This is the Book
 
 {{2:1|Alif, Lam, Meem}}
@@ -311,6 +309,5 @@ In the next episode, the story of the beginning. {{2:30|Indeed, I will make upon
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and its names Al-Baqarah, al-Zahra' and al-Sanam: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the hadiths on the virtue of Al-Baqarah.
 
 </details>

@@ -16,7 +16,7 @@ And now the surah pauses, and tells you the truth: these aren't chains. This is 
 
 Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says the light here is of two kinds: "the physical and the spiritual."
 
-The physical means the light you see with your eyes. And al-Sa'di says that Allah "is Himself light," and that by Him "the Throne, the Footstool (al-Kursi), the sun and the moon are lit up." (Affirming light as an attribute of Allah in the way of the early generations, the Salaf, is an editorial note that needs review.)
+The physical means the light you see with your eyes. And al-Sa'di says that Allah "is Himself light," and that by Him "the Throne, the Footstool (al-Kursi), the sun and the moon are lit up."
 
 The spiritual means the light in the heart. Al-Sa'di says: "His Book is light, His law is light, and faith and knowledge in the hearts of His messengers and His believing servants are light."
 
@@ -182,7 +182,7 @@ Think about it. If the rain came down all at once, like a waterfall, it would de
 
 {{24:43|The flash of its lightening almost takes away the eyesight}}. The lightning is so strong it almost blinds you.
 
-And do you remember? The word *absar*, "eyes" or "sight," comes up a lot in this surah. {{24:30|to reduce [some] of their vision}}. {{24:37|the hearts and eyes will [fearfully] turn about}}. And {{24:44|a lesson for those who have vision}}. In the Arabic these are all the same word, though Saheeh International renders it as "vision," "eyes" and "vision" here, and "eyesight" in 24:43. The whole surah is about looking: what you see, how you see, and what you lower your gaze from. (A reflection on the repetition of *absar* in the surah, an editorial note that needs review.)
+And do you remember? The word *absar*, "eyes" or "sight," comes up a lot in this surah. {{24:30|to reduce [some] of their vision}}. {{24:37|the hearts and eyes will [fearfully] turn about}}. And {{24:44|a lesson for those who have vision}}. In the Arabic these are all the same word, though Saheeh International renders it as "vision," "eyes" and "vision" here, and "eyesight" in 24:43. The whole surah is about looking: what you see, how you see, and what you lower your gaze from.
 
 {{24:44|Allah alternates the night and the day. Indeed in that is a lesson for those who have vision}}.
 
@@ -200,6 +200,5 @@ In the next episode, the surah comes back to people. There are people who say "w
 <summary>Sources</summary>
 
 - All the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
-- Editorial notes that need review: affirming light as an attribute of Allah (the way of the Salaf, and al-Sa'di's words "is Himself light"); the repetition of "*absar*" in the surah (a reflection); the explanation of "neither of the east nor of the west" (al-Sa'di's choice, and there are other views on it).
 
 </details>

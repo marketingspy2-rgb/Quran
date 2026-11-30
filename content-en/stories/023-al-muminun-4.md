@@ -78,7 +78,7 @@ Satan doesn't feel ashamed. He doesn't come back. So what do you do with him?
 
 {{23:97-98|And say, "My Lord, I seek refuge in You from the incitements of the devils, And I seek refuge in You, my Lord, lest they be present with me}}.
 
-"The incitements of the devils" (*hamazat al-shayatin*) means their prodding and their whispering. In the language, *hamz* is pushing and jabbing. It's as if Satan jabs you from behind to get you moving toward evil. (This is from the word's meaning in the language, an editorial note that needs review.)
+"The incitements of the devils" (*hamazat al-shayatin*) means their prodding and their whispering. In the language, *hamz* is pushing and jabbing. It's as if Satan jabs you from behind to get you moving toward evil.
 
 And notice the supplication has two things in it. The first: {{23:97|from the incitements of the devils}}. And the second: {{23:98|lest they be present with me}}. In other words, I don't even want them to come near me.
 
@@ -160,7 +160,7 @@ All right, an important question. A Muslim who has major sins, whose bad deeds o
 
 Al-Sa'di answers clearly: "As for whoever has the basis of faith, but his bad deeds were great and outweighed his good deeds, then even if he enters the Fire, he will not abide in it forever, as the texts of the Book and the Sunnah have shown."
 
-Abiding forever in the Fire is for the disbeliever. And the sinful believer, even if he is punished, comes out. (A matter of creed about the fate of those who commit major sins, an editorial note that needs review.)
+Abiding forever in the Fire is for the disbeliever. And the sinful believer, even if he is punished, comes out.
 
 ## Taut smiles
 
@@ -302,7 +302,7 @@ And there's something else, even more beautiful. The last ayah: {{23:118|My Lord
 
 Remember the party that was mocked? What did they used to say? {{23:109|Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful}}.
 
-Almost the same supplication. It's as if the surah tells you at its end: be one of that party. Pray their prayer. Even if they laugh at you. (This link between the two ayahs is a reflection, an editorial note that needs review.)
+Almost the same supplication. It's as if the surah tells you at its end: be one of that party. Pray their prayer. Even if they laugh at you.
 
 And at the start of the surah, the believers are {{23:2|during their prayer humbly submissive}}. And at its end, the believer is calling on Allah and asking for forgiveness. In other words, from humble submission to supplication, and the whole surah lies between them.
 
@@ -347,6 +347,5 @@ And we begin the seventeenth juz with it.
 
 - "Its purpose: that success belongs to the believers alone" and "Since Al-Hajj ended with a call to those who have believed...": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the meaning of *hamazat* in the language; the fate of those who commit major sins and their not abiding forever (a matter of creed); the link between the party's supplication in ayah 109 and the final supplication in ayah 118; describing Al-Hajj as containing the first permission to fight.
 
 </details>

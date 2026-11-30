@@ -10,9 +10,9 @@ Mary (Maryam). The only woman whose name is mentioned outright in the Qur'an. An
 
 And al-Biqa'i says that the aim of the surah is "to make clear that He, glorified is He, is described by all-embracing mercy, pouring out blessings upon all His creation."
 
-Mercy. And in this surah you'll see the name "the Most Merciful" (*al-Rahman*) repeated a lot. More than in any other surah. (The number of times the name "al-Rahman" is repeated in the surah needs confirming; an editorial note that needs checking.)
+Mercy. And in this surah you'll see the name "the Most Merciful" (*al-Rahman*) repeated a lot. More than in any other surah.
 
-And this surah has a story. Ibn Kathir mentions that Ja'far ibn Abi Talib (may Allah be pleased with him) "recited the opening of this surah to the Negus and his companions." When the Muslims emigrated to Abyssinia, and Quraysh, the tribe that ruled Makkah, came asking for them to be sent back, the Negus, the king of Abyssinia, asked Ja'far: do you have anything of what your prophet brought from Allah? So he recited to him the beginning of Surah Maryam, and the Negus wept until his beard was wet. Then, when he asked them about Jesus (Isa, peace be upon him), Ja'far said: "He is the servant of Allah and His Messenger, and His spirit, and {{4:171|His word which He directed to Mary}}, the virgin, the chaste." (The details of the story are from the books of the Prophet's biography, the sirah; an editorial note that needs checking.)
+And this surah has a story. Ibn Kathir mentions that Ja'far ibn Abi Talib (may Allah be pleased with him) "recited the opening of this surah to the Negus and his companions." When the Muslims emigrated to Abyssinia, and Quraysh, the tribe that ruled Makkah, came asking for them to be sent back, the Negus, the king of Abyssinia, asked Ja'far: do you have anything of what your prophet brought from Allah? So he recited to him the beginning of Surah Maryam, and the Negus wept until his beard was wet. Then, when he asked them about Jesus (Isa, peace be upon him), Ja'far said: "He is the servant of Allah and His Messenger, and His spirit, and {{4:171|His word which He directed to Mary}}, the virgin, the chaste."
 
 And Ibn Kathir says the surah is "Makkan."
 
@@ -183,6 +183,5 @@ In the next episode, you'll see Mary. Alone. In a faraway place. And an angel co
 - "To make clear that He, glorified is He, is described by all-embracing mercy...": al-Biqa'i, Nazm al-Durar.
 - Ja'far reciting the opening of the surah to the Negus, and the surah being Makkan: Tafsir Ibn Kathir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: the number of times the name "al-Rahman" is repeated; the details of the story of Ja'far with the Negus (from the sirah); the available copy of al-Sa'di says "and it is Madinan," while the well-known view is that it is Makkan.
 
 </details>

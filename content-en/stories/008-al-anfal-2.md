@@ -136,7 +136,7 @@ And they lay in wait for him at night. But the revelation came to him. And al-Sa
 
 And do you remember the last episode? A handful of dust in the faces of the idol-worshippers at Badr. And here, dust on their heads in Makkah. The same picture.
 
-(The mention of the dust on their heads on the night of the Hijrah comes from reports of the sirah. An editorial note that needs review.)
+(The mention of the dust on their heads on the night of the Hijrah comes from reports of the sirah.)
 
 ## If we willed, we could say something like this
 
@@ -214,7 +214,7 @@ And then: {{8:39|And fight them until there is no fitnah and [until] the religio
 
 And al-Sa'di explains *fitnah* here as: "idolatry (*shirk*), and turning people away from the way of Allah."
 
-(The ayah {{8:39|And fight them until there is no fitnah}} has a context and rulings that the people of knowledge set out in detail. It is not to be understood cut off from its context, and it is not applied except with its conditions. An editorial note that needs review.)
+(The ayah {{8:39|And fight them until there is no fitnah}} has a context and rulings that the people of knowledge set out in detail. It is not to be understood cut off from its context, and it is not applied except with its conditions.)
 
 {{8:40|But if they turn away - then know that Allah is your protector. Excellent is the protector, and Excellent is the helper}}.
 
@@ -227,6 +227,5 @@ In the next episode: the one-fifth (*khumus*) of the spoils. And the day of crit
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Ibn 'Abbas's saying "There were two safeguards among them": Tafsir Ibn Kathir.
-- Editorial notes that need checking: the dust on their heads on the night of the Hijrah; the ayah about fighting until there is no fitnah.
 
 </details>

@@ -134,8 +134,6 @@ In other words, everyone from these nations who believed truly in his own time h
 
 And al-Sa'di points out: "This is a report about them before the sending of Muhammad." In other words, whoever believed in Moses in the time of Moses, and in Jesus (Isa), peace be upon him, in the time of Jesus. But after Allah sent Muhammad ﷺ, Allah accepts no religion other than Islam: {{3:85|And whoever desires other than Islam as religion - never will it be accepted from him}}. And the Prophet ﷺ said: "No one of this community, Jew or Christian, hears of me and then dies without believing in what I was sent with, except that he will be among the people of the Fire" (narrated by Muslim).
 
-(This ayah is a place that needs precise explanation, and al-Sa'di mentioned that its ruling is about the time before the Prophet was sent; it is presented together with the ayah of Ali 'Imran 85. Editorial note that needs review.)
-
 ## Take what We have given you with determination
 
 {{2:63|And [recall] when We took your covenant, [O Children of Israel, to abide by the Torah] and We raised over you the mount, [saying], "Take what We have given you with determination and remember what is in it that perhaps you may become righteous}}
@@ -230,8 +228,6 @@ When he first said: slaughter a cow, any cow at all would have done! But every q
 
 And this is a big lesson. Don't make the religion complicated for yourself. When a clear command comes to you, do it. Don't go looking for questions that narrow things for you.
 
-(In the reports there are many details about the cow's owner, its price, and that it was sold for its hide filled with gold, and most of them come from the reports of the Children of Israel, so they were not mentioned. Editorial note that needs review.)
-
 ## Strike him with part of it
 
 {{2:72|And [recall] when you slew a man and disputed over it, but Allah was to bring out that which you were concealing}}
@@ -284,6 +280,5 @@ In the next episode: {{2:75|Do you covet [the hope, O believers], that they woul
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the story of the cow: al-Biqa'i, Nazm al-Durar.
 - Ibn 'Abbas's saying (may Allah be pleased with them both) about their being hard on themselves: Tafsir Ibn Kathir.
-- Editorial notes that need review: ayah 62; the details about the cow's owner.
 
 </details>

@@ -79,6 +79,5 @@ But first: what is it that you keep burying in your soul, knowing that it puts o
 - *Fujur* as "what stands opposite *taqwa*," putting it first "out of regard for the endings of the ayahs," "he won what he sought," and the difference between the purifying here and "So do not claim yourselves to be pure": Ibn 'Uthaymeen.
 - "O Allah, give my soul its righteousness": Sahih Muslim (2722).
 - "A man rose up for her, fierce, mighty, well protected among his clan": al-Bukhari (4942) and Muslim (2855).
-- The contrast of building and tearing down in *sawwaha*, and explaining the inspiration as the feeling that lying and injustice are ugly: an editorial note, needs review.
 
 </details>

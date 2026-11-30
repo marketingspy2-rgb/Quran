@@ -183,6 +183,5 @@ And we start Al-Mu'minun in the next episode.
 
 - "Since the one before it had set out the prohibition of zina and urged chastity," and "all-encompassing in knowledge": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: older women uncovering their faces (al-Sa'di's view); eating from relatives' houses according to custom.
 
 </details>

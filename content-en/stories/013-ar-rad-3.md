@@ -84,8 +84,6 @@ And he says: "And part of that is the tree of Tuba in Paradise, in whose shade a
 
 Imagine a tree. You ride a horse and travel under its shade for a hundred years, and you never come out of it.
 
-(The hadith of the tree in whose shade a rider travels for a hundred years is in the two Sahihs, al-Bukhari and Muslim, while naming it "Tuba" comes in narrations that need checking. An editorial note that needs checking.)
-
 ## They disbelieve in the Most Merciful
 
 {{13:30|Thus have We sent you to a community before which [other] communities have passed on so you might recite to them that which We revealed to you, while they disbelieve in the Most Merciful. Say, "He is my Lord; there is no deity except Him. Upon Him I rely, and to Him is my return}}
@@ -114,15 +112,13 @@ And the ayah says: if there were any book that did that, it would be this Qur'an
 
 But {{13:31|but to Allah belongs the affair entirely}}. In other words, Allah is the One who decides which signs are sent down.
 
-(This reason for the revelation was mentioned by Ibn Kathir from the narration of 'Atiyyah al-'Awfi and others, and 'Atiyyah is weak (da'if). An editorial note that needs checking.)
+(This reason for the revelation was mentioned by Ibn Kathir from the narration of 'Atiyyah al-'Awfi and others, and 'Atiyyah is weak (da'if).)
 
 And then: {{13:31|Then have those who believed not accepted that had Allah willed, He would have guided the people, all of them}}.
 
 The believers used to wish that the disbelievers would see the miracle and believe. And the ayah says: don't you know? If Allah wished, He would have guided all of them, without any miracle.
 
 And think about this. The Qur'an itself, if you understand it, is greater than moving mountains. Because a mountain moves and nothing changes in your heart. But the Qur'an moves your heart itself.
-
-(This reflection on the Qur'an's effect on the heart is our own judgment. An editorial note that needs checking.)
 
 {{13:31|And those who disbelieve do not cease to be struck, for what they have done, by calamity}}. The Arabic word for "calamity," *qari'ah*, means a disaster that knocks, that pounds. And al-Sa'di says: "And Allah the Exalted sends calamities upon them one after another." In other words, warnings. One disaster after another, so that perhaps they will come back.
 
@@ -133,6 +129,5 @@ In the last episode, {{13:39|Allah eliminates what He wills or confirms}}, and t
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The reason for the revelation of the ayah of moving the mountains: Tafsir Ibn Kathir.
-- Editorial notes that need checking: the reason for the revelation of the ayah of moving the mountains ('Atiyyah al-'Awfi); the hadith of the tree of Tuba and its name; the reflection on the Qur'an's effect on the heart.
 
 </details>

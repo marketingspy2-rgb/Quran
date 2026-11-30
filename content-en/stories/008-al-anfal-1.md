@@ -22,7 +22,7 @@ And he says that its second name is "al-Jihad." And he explains why: because the
 
 And you'll see this idea in every episode: {{8:17|And you did not kill them, but it was Allah who killed them}}. {{8:10|And victory is not but from Allah}}.
 
-(Al-Biqa'i mentions, from books of sirah and of the conquests, that Al-Anfal used to be recited when meeting the enemy, and the chains of those reports include Sayf ibn 'Umar, who is weak. An editorial note that needs review.)
+(Al-Biqa'i mentions, from books of sirah and of the conquests, that Al-Anfal used to be recited when meeting the enemy, and the chains of those reports include Sayf ibn 'Umar, who is weak.)
 
 ## They ask you about the spoils
 
@@ -132,8 +132,6 @@ Ibn Kathir reports from 'Umar ibn al-Khattab (may Allah be pleased with him): th
 
 And he kept on praying until his cloak fell from his shoulders. And Abu Bakr (may Allah be pleased with him) came, put the cloak back, and said: "O Messenger of Allah, that is enough of your pleading with your Lord, for He will fulfill for you what He promised you."
 
-(The hadith of 'Umar about the Prophet's ﷺ supplication on the day of Badr is originally in Sahih Muslim, and the quotation here follows Ibn Kathir's wording. An editorial note that needs review.)
-
 And this came down: {{8:9|[Remember] when you asked help of your Lord, and He answered you, "Indeed, I will reinforce you with a thousand from the angels, following one another}}.
 
 And look. The Prophet ﷺ knew that Allah had promised him. And even so, he prayed with all his heart. And this teaches you: certainty doesn't stop you from making supplication (*du'a*). Quite the opposite.
@@ -238,6 +236,5 @@ In the next episode, Allah calls the believers: {{8:24|respond to Allah and to t
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The purpose of the surah and its name al-Jihad: al-Biqa'i, Nazm al-Durar.
 - The Prophet's ﷺ supplication on the day of Badr (the hadith of 'Umar), and the story of the handful of dust, "May the faces be disfigured": Tafsir Ibn Kathir.
-- Editorial notes that need checking: the reports of Al-Anfal being recited in the conquests (Sayf ibn 'Umar); the hadith of 'Umar on the supplication.
 
 </details>

@@ -38,7 +38,7 @@ And why "often repeated" (*mathani*)? Al-Sa'di says: on the view that they are A
 
 Think about it. The surah you recite in every prayer, rak'ah after rak'ah, is the very thing Allah reminds His Prophet of as a favor. He says: We gave you this.
 
-(Al-Sa'di preferred the view that the seven often repeated are the seven long surahs, and mentioned Al-Fatihah as a second view, while Ibn Kathir put Al-Fatihah first because of the hadith. An editorial note that needs checking.)
+(Al-Sa'di preferred the view that the seven often repeated are the seven long surahs, and mentioned Al-Fatihah as a second view, while Ibn Kathir put Al-Fatihah first because of the hadith.)
 
 ## Do not extend your eyes
 
@@ -174,8 +174,6 @@ And there are threads that tie them together:
 
 **The thread of death and certainty.** Al-Hijr closes with {{15:99|until there comes to you the certainty}}. And An-Nahl opens with {{16:1|The command of Allah is coming}}. The command is coming, so get ready.
 
-(The wording of the threads of the juz' is an editorial reflection. An editorial note that needs checking.)
-
 ## Before it: Surah Ibrahim
 
 We're reading backwards. And the surah before Al-Hijr in the mushaf, the written copy of the Qur'an, is Surah Ibrahim (Abraham). And it's in the thirteenth juz'.
@@ -200,6 +198,5 @@ In the next episode, we enter the thirteenth juz' from its end: Surah Ibrahim, a
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "The Mother of the Qur'an is the seven often repeated," the answer to those who explained the certainty as knowledge, and the hadith "Pray standing" (al-Bukhari): Tafsir Ibn Kathir.
 - The aim of the surah and its evidence, and the link with Surah Ibrahim: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the disagreement over the seven often repeated; the wording of the threads of the juz'.
 
 </details>

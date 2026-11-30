@@ -183,8 +183,6 @@ Compare Pharaoh and the people of Jonah:
 
 Why them? Al-Sa'di says: an exception from Allah for a wisdom He knows, and perhaps He knew that their faith was sincere and would last. And some scholars, like al-Qurtubi and Ibn 'Ashur, say: they repented before the punishment actually fell on them, so they never reached Pharaoh's state. On both views the lesson is the same: don't wait for the signs. Repent now.
 
-(The details of the story of the people of Jonah and how they saw the punishment are not mentioned here, because they are reports most of which have no established chain of narration. An editorial note that needs review.)
-
 ## Would you compel the people?
 
 {{10:99|And had your Lord willed, those on earth would have believed - all of them entirely. Then, [O Muhammad], would you compel the people in order that they become believers}}
@@ -292,6 +290,5 @@ In the next episode, we begin Surah At-Tawbah. The only surah that does not begi
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and its link with Surah At-Tawbah: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the details of the story of the people of Jonah.
 
 </details>

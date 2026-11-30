@@ -24,7 +24,7 @@ And Ibn 'Uthaymeen says that the Prophet ﷺ "used to write it to the kings."
 
 When he wrote to Heraclius, the emperor of the Romans (the Byzantines), he put this ayah (verse) in the letter.
 
-(The letter of the Prophet ﷺ to Heraclius with this ayah in it is in Sahih al-Bukhari. Editorial note that needs review.)
+(The letter of the Prophet ﷺ to Heraclius with this ayah in it is in Sahih al-Bukhari.)
 
 {{3:64|But if they turn away, then say, "Bear witness that we are Muslims [submitting to Him]}}."
 
@@ -186,8 +186,6 @@ Everything submits to Allah. The stars, the trees, the seas. {{3:83|willingly or
 
 {{3:85|And whoever desires other than Islam as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers}}.
 
-(This ayah and the ayahs before it concern an important principle of belief, and al-Sa'di's statement at ayah 56 that Islam abrogated what came before it is to be presented with an explanation. Editorial note that needs review.)
-
 ## How shall Allah guide a people
 
 {{3:86|How shall Allah guide a people who disbelieved after their belief and had witnessed that the Messenger is true and clear signs had come to them? And Allah does not guide the wrongdoing people}}
@@ -244,6 +242,5 @@ In the next episode, the fourth part of the Qur'an begins. The first House estab
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - "Used to write it to the kings": Ibn 'Uthaymeen, Tafsir al-Qur'an al-Karim.
 - The story of Abu Talhah and Bayruha': Tafsir Ibn Kathir.
-- Editorial notes that need review: the letter to Heraclius; ayah 85 and the explanation of abrogation.
 
 </details>

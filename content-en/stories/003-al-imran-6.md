@@ -30,8 +30,6 @@ The word "if" doesn't bring the dead back. It only puts regret in your heart.
 
 And this is for you in every disaster. Don't torture yourself with the word "if." Say: Allah has decreed it, and He did what He willed (*qaddar Allah wa ma sha'a fa'al*).
 
-(The saying "Allah has decreed it, and He did what He willed" and the prohibition of saying "if" are in a hadith in Sahih Muslim, and the wording should be checked. An editorial note that needs review.)
-
 {{3:157|And if you are killed in the cause of Allah or die - then forgiveness from Allah and mercy are better than whatever they accumulate [in this world]}}.
 
 ## So by mercy from Allah, you were lenient with them
@@ -67,8 +65,6 @@ And then three commands:
 - **And consult them.** Even after they made a mistake, take their opinion.
 
 And this is amazing. Because the consultation itself happened before Uhud! The Prophet ﷺ consulted them, and he had wanted to stay in Madinah. And most of them said: let's go out. And he went out. And what happened, happened.
-
-(The Prophet's ﷺ consulting his Companions before Uhud about going out or staying is mentioned in the books of sirah (the Prophet's biography), and should be checked. An editorial note that needs review.)
 
 And even so, Allah says: and consult them.
 
@@ -165,8 +161,6 @@ Imagine it. A mother weeping over her son who was martyred at Uhud. And this aya
 Your son really was killed in this world and buried, but he isn't dead the way you think. He is alive with his Lord, with another kind of life whose nature we don't know. His soul is in Paradise, eating from its fruits and drinking from its rivers.
 
 And Ibn Kathir reports from the Prophet ﷺ that their souls are "inside green birds, which have lamps hanging from the Throne; they roam freely in Paradise wherever they wish."
-
-(The hadith is in Sahih Muslim from Ibn Mas'ud. An editorial note that needs review.)
 
 {{3:170|Rejoicing in what Allah has bestowed upon them of His bounty, and they receive good tidings about those [to be martyred] after them who have not yet joined them - that there will be no fear concerning them, nor will they grieve}}.
 
@@ -267,6 +261,5 @@ In the last episode: the end of the surah. {{3:185|Every soul will taste death}}
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith of the souls of the martyrs, and Ibn 'Abbas's words about "Sufficient for us is Allah, and He is the best Disposer of affairs": Tafsir Ibn Kathir.
-- Editorial notes that need review: the hadith forbidding "if"; the consultation before Uhud; the hadith of the green birds.
 
 </details>

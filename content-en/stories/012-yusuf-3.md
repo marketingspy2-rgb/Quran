@@ -60,8 +60,6 @@ He said: {{12:37|That is from what my Lord has taught me}}. In other words, this
 
 And notice: "I have left" doesn't mean he was once on it and then left it. Joseph never worshipped anyone but Allah. It means: I didn't go along with them; I refused their way.
 
-(This meaning of "I have left" is a well-known interpretation that fits the protection of the prophets from sin, and its wording here is editorial. Editorial note, needs review.)
-
 {{12:38|And I have followed the religion of my fathers, Abraham, Isaac and Jacob}}. And remember Surah Ibrahim (Abraham)? {{14:40|My Lord, make me an establisher of prayer, and [many] from my descendants}}. And Joseph is one of Abraham's descendants. Abraham's prayer reaches his great-grandson, Joseph, while he sits in a prison in Egypt.
 
 {{12:38|That is from the favor of Allah upon us and upon the people, but most of the people are not grateful}}.
@@ -268,8 +266,6 @@ There's a difference of opinion. Some said Joseph. And al-Sa'di says: "And this 
 
 She is saying: I don't declare myself innocent. I tried, and I schemed. And the soul commands evil.
 
-(The difference of opinion over who said "And I do not acquit myself" is well known, and what is followed here is al-Sa'di's preferred view. Editorial note, needs review.)
-
 And here is something lovely. {{12:53|Indeed, the soul is a persistent enjoiner of evil}}. In other words, the soul commands evil, and often. {{12:53|except those upon which my Lord has mercy}}. And al-Sa'di says that being saved from it "is not from the soul, but from Allah's favor and His mercy toward His servant."
 
 In other words, don't be fooled by yourself. If you pass a test, that's from Allah's favor. Just as Joseph said before: {{12:33|And if You do not avert from me their plan, I might incline toward them}}.
@@ -280,6 +276,5 @@ In the next episode, Joseph comes out of prison. Not just innocent. He is put in
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the meaning of "I have left the religion of a people"; the difference of opinion over who said "And I do not acquit myself."
 
 </details>

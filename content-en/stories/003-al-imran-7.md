@@ -22,8 +22,6 @@ Imagine the nerve. When ayahs (verses) came down asking for charity, some of the
 
 And al-Sa'di says they said "the ugliest and most hideous of statements." And he says: "And among them they mentioned Finhas."
 
-(The occasion of revelation about Finhas the Jew is mentioned by the scholars of tafsir (explanation of the Qur'an), and its chain of narration should be checked. An editorial note that needs review.)
-
 {{3:181|We will record what they said}}.
 
 And then comfort for the Prophet ﷺ: {{3:184|Then if they deny you, [O Muhammad] - so were messengers denied before you}}.
@@ -94,11 +92,7 @@ The Prophet ﷺ said: "Should I not be a grateful servant? And why should I not 
 
 Then he said: "Woe to whoever recites it and does not reflect on it."
 
-(The hadith was narrated by Ibn Hibban in his Sahih, as Ibn Kathir reports, and its chain of narration should be checked. An editorial note that needs review.)
-
 And when the Prophet ﷺ got up in the night, he would look up at the sky and recite these ayahs.
-
-(The Prophet's ﷺ reciting the end of Ali 'Imran when he got up in the night is established in the two Sahihs (al-Bukhari and Muslim) from the hadith of Ibn 'Abbas, and the wording should be checked. An editorial note that needs review.)
 
 Try it tonight. Go outside. And look up at the sky. The stars. And the darkness. And recite this ayah quietly.
 
@@ -184,8 +178,6 @@ You see them traveling, with their businesses, living it up. Don't be fooled. An
 
 Look. The surah began with the delegation of Najran. Christians who came to argue. And at its end: among the People of the Scripture there are people who believed. And humbled themselves.
 
-(The scholars of tafsir mention that the ayah came down about al-Najashi (the Negus, king of Abyssinia) and those of the People of the Scripture who believed; this should be checked. An editorial note that needs review.)
-
 ## Persevere and endure
 
 {{3:200|O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful}}
@@ -257,6 +249,5 @@ In the next episode, we begin the third juz' with Surah Al-Baqarah. The longest 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The end of the surah going back to its beginning, the link with Al-Baqarah, and the explanation of "endure and remain stationed": al-Biqa'i, Nazm al-Durar.
 - The hadith of Bilal and the Prophet's ﷺ weeping, and Umm Salamah's words: Tafsir Ibn Kathir.
-- Editorial notes that need review: the occasion of revelation of ayah 181; the chain of the hadith of Bilal; ayah 199 coming down about al-Najashi.
 
 </details>

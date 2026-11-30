@@ -36,7 +36,7 @@ Notice that the ayah (verse) has tied two things together: the nearness of the D
 
 Why? Because the splitting of the moon is a sign. Al-Sa'di says that the Hour "has come near, its moment has arrived, and the time of its coming is at hand."
 
-And Ibn Kathir mentioned a hadith from Anas, that the Prophet ﷺ addressed his Companions when the sun was close to setting and only a little of it was left, and said: "By the One in whose hand is my soul, what remains of this world, compared with what has passed of it, is only like what remains of this day of yours compared with what has passed of it." (There is discussion of its chain, which Ibn Kathir mentioned; editorial note, needs review.)
+And Ibn Kathir mentioned a hadith from Anas, that the Prophet ﷺ addressed his Companions when the sun was close to setting and only a little of it was left, and said: "By the One in whose hand is my soul, what remains of this world, compared with what has passed of it, is only like what remains of this day of yours compared with what has passed of it." (There is discussion of its chain, which Ibn Kathir mentioned.)
 
 Imagine. If the whole of this world were a single day, we would now be in the last few minutes before sunset.
 
@@ -116,7 +116,7 @@ No long introductions. No explanation. Just: my Lord, I can't do it. Help me.
 
 And al-Sa'di mentions: "I have no power to get victory over them, because only a rare few of his people believed."
 
-And you: when you feel overpowered, at work, in your worries, in something you can't manage, this is your supplication. In Arabic it is three words: *anni maghlubun fantasir*. (This is an application; editorial note, needs review.)
+And you: when you feel overpowered, at work, in your worries, in something you can't manage, this is your supplication. In Arabic it is three words: *anni maghlubun fantasir*.
 
 {{54:11|Then We opened the gates of the heaven with rain pouring down}}
 
@@ -258,6 +258,5 @@ And in the next episode, two more stories. And in one of them, the eyes themselv
 - The naming of the surah: al-Tafsir al-Muyassar.
 - The place of the splitting of the moon ("One piece over the mountain of Abu Qubays..."), asking the travelers ("Ask whoever comes to you from traveling" and "So they asked everyone who arrived..."), "And this is the kind of brazen lie...," "So the pronoun did not refer back to the splitting of the moon," "For if their aim had been to follow guidance...," "for every matter is a [time of] settlement," "deterrence," the Caller being Israfil, "Their eyes humbled," "locusts spreading," "a difficult Day," the story of Noah ("because they claimed that the idolatry and misguidance...," "Indeed, I am overpowered," "pouring down," the oven, the "nails," and "Sailing under Our observation"), "made the Qur'an easy for remembrance" ("its words for memorizing and reciting...," "the easiest of all sciences and the most exalted of them," and "Is there any seeker of knowledge, so that he may be helped in it?"), the story of 'Aad, and the story of Thamud ("How can we follow a human being...," "For they scorned...," the she-camel, and "the most wretched of the tribe"): al-Sa'di.
 - The hadith of Ibn Mas'ud on the splitting of the moon (al-Bukhari 3636, Muslim 2800), the hadith of Anas ("what remains of this world...," whose chain Ibn Kathir discussed), and the explanation of "like the dry twig fragments of an [animal] pen" with the saying of Ibn Zayd: Ibn Kathir.
-- Editorial notes that need review: the chain of the hadith of Anas; applying Noah's supplication; the link between "Their eyes humbled" and seeing the moon; linking *al-dhikr* in the story of Thamud to the ayah about making the Qur'an easy.
 
 </details>

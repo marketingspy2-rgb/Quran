@@ -16,8 +16,6 @@ The Qur'an is like the thunder. Its sound reaches everyone. But hearts are like 
 
 And Abu al-Su'ud says about the surah: "Madinan, and it has been said: Makkan." In other words, there is a difference of opinion about it.
 
-(There is a well-known difference of opinion about whether Surah Ar-Ra'd is Makkan or Madinan. Editorial note, needs review.)
-
 ## The truth
 
 {{13:1|Alif, Lam, Meem, Ra. These are the verses of the Book; and what has been revealed to you from your Lord is the truth, but most of the people do not believe}}
@@ -87,8 +85,6 @@ And al-Sa'di asks the question: "Is this variety in their own selves and their n
 If it were only a matter of nature, they should all have come out the same. The same land and the same water. But Allah made some of them better than others.
 
 And remember what the surah is about? The Qur'an is like the rain. {{13:4|watered with one water}}. The same Qur'an comes down on everyone. But the hearts bring out different fruit.
-
-(The link between "watered with one water" and how hearts differ with the Qur'an is a reflection drawn from what al-Biqa'i says the surah is about. Editorial note, needs review.)
 
 ## The astonishing thing
 
@@ -175,6 +171,5 @@ In the next episode, the thunder itself glorifies Allah. And the lightning that 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - What the surah is about, and why it is named after the thunder: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: whether the surah is Makkan or Madinan; the link between "watered with one water" and how hearts differ.
 
 </details>

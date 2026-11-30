@@ -117,6 +117,5 @@ But first: your labor today, the effort you've been putting in since morning, if
 - The hadith of the private conversation, "I covered them for you in the world, and I forgive them for you today": al-Bukhari (2441), and Muslim (2768) with similar wording.
 - Ibn 'Abbas's words "one state after another": Sahih al-Bukhari (4940).
 - Abu Hurayrah's prostration at it and "I will not stop prostrating at it until I meet him": al-Bukhari (766) and Muslim (578).
-- The contrast between "responded to its Lord" and "they do not prostrate," between the changing sky and the stages of man, and the link to the boy and the king in Al-Buruj: an editorial note, needs review.
 
 </details>

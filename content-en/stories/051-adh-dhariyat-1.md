@@ -50,7 +50,7 @@ So a man named Ibn al-Kawwa' stood up and asked him about exactly these ayahs. A
 
 {{51:4|And those [angels] apportioning [each] matter}}? He said: "The angels."
 
-And al-Sa'di agrees on the wind, the clouds and the angels. But for "those sailing" (*al-jariyat*) he says they are "the stars that run their course with ease and smoothness." (There are two views on *al-jariyat*: the ships or the stars; an editorial note that needs review.)
+And al-Sa'di agrees on the wind, the clouds and the angels. But for "those sailing" (*al-jariyat*) he says they are "the stars that run their course with ease and smoothness."
 
 And now look at the order. The wind blows. And it carries the clouds. And the clouds are {{51:2|carrying a load [of water]}}, heavy with water. And al-Sa'di says: "they carry a great deal of water, by which Allah benefits the servants and the lands."
 
@@ -196,7 +196,7 @@ And now Adh-Dhariyat tells you: look within yourself.
 
 {{51:22|And in the heaven is your provision}}. Ibn Kathir says: "meaning, the rain." And {{51:22|and whatever you are promised}}, he says: "meaning, Paradise."
 
-And Ibn Kathir mentioned an amusing story. A man named Wasil al-Ahdab read this ayah and said: "Do I see my provision in the sky, while I seek it on the earth?" So he went into a ruin and sat there for three days without eating anything. And on the third day he found a basket of fresh dates in front of him. (Ibn Kathir reported the story from Sufyan al-Thawri, and it is a report about a man, not a ruling; an editorial note that needs review.)
+And Ibn Kathir mentioned an amusing story. A man named Wasil al-Ahdab read this ayah and said: "Do I see my provision in the sky, while I seek it on the earth?" So he went into a ruin and sat there for three days without eating anything. And on the third day he found a basket of fresh dates in front of him.
 
 And then the oath: {{51:23|Then by the Lord of the heaven and earth, indeed, it is truth - just as [sure as] it is that you are speaking}}.
 
@@ -244,7 +244,7 @@ That he "brought it near to them, in the place where they were." He didn't tell 
 
 And that he said {{51:27|Will you not eat}}, "and did not say: Eat!" And al-Sa'di says he "used the word of polite offering." In other words, a gentle offer, not an order.
 
-And this is something the people of the Gulf know well. Generosity isn't only putting food down. Generosity is in the way you do it. In the word you say. In serving with your own hands. (A link to local customs of hospitality; an editorial note that needs review.)
+And this is something the people of the Gulf know well. Generosity isn't only putting food down. Generosity is in the way you do it. In the word you say. In serving with your own hands.
 
 ## Fear, and the good news
 
@@ -291,6 +291,5 @@ And in the next episode, Abraham will ask the guests: what brings you here? And 
 - The four oaths (the wind, "they carry a great deal of water...", "the stars that run their course...", "Allah has appointed each of them..."), "the *din*, which is the Day of Recompense...", "then why do the deniers deny it...", "*al-hubuk*", "differing speech" ("Among you is one who says: a magician!...", "The differing of their speech is proof that it is corrupt", "consistent; one part of it confirms another..."), the falsifiers ("those who say about Allah what they do not know", "in a deep sea...", "by way of doubt and denial"), *ihsan* ("that they worship Him as though they see Him...", "by giving benefit and kindness...", "kindness in word..."), night prayer and asking forgiveness before dawn, "the petitioner and the deprived", "signs for the certain", "Likewise, in the servant's own self...", "just as [sure as] it is that you are speaking", the story of the guests and its lessons ("shows how important it is...", "They were the angels...", "a greeting more complete and fuller than theirs...", "and did not say: I don't recognize you...", "he went quickly, discreetly...", "was the one who served his guests himself...", "brought it near to them...", "and did not say: Eat!", "used the word of polite offering", "when he saw their hands...", "whoever is feared by a person...", "He was Isaac", "a shout", "joyful and delighted", "So there are two obstacles...", "So there is nothing to wonder at in the power of Allah"): al-Sa'di.
 - The report of 'Ali on the pulpit of Kufa, the explanation of "Then will you not see" ("minds, understandings and movements...", and the saying of Qatadah), "the rain" and "Paradise", and the report about Wasil al-Ahdab: Ibn Kathir.
 - "Because they do not perceive any of its causes...", and "Since Adh-Dhariyat closed by confirming the threat..." (from the aim of At-Tur): al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the meaning of *al-jariyat* (the ships or the stars); the report about Wasil al-Ahdab; linking hospitality to Gulf customs; the link between Abraham's guests and Lot's guests in Al-Qamar; the link between "in the hours before dawn," "before dawn" and "after [the setting of] the stars."
 
 </details>

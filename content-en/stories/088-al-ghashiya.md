@@ -84,7 +84,6 @@ But first: the toil you're in right now, on the Day of Resurrection will you say
 - The possibility of "people of acts of worship and work" and that "the context of the words does not point to it," the two benefits of food, "what it sent ahead in this world," "stored up and multiplied," "in its place and its dwellings," "a word of idle talk and falsehood," the explanation of the couches, cushions and carpets, the earth spread flat and "does not contradict its being a sphere," and "there is no blame on you after that": al-Sa'di.
 - The story of 'Umar and the monk, the description of the camels, "alerted the Bedouin," and the words of Shurayh: Ibn Kathir.
 - The Prophet ﷺ reciting "Exalt the name" and "Al-Ghashiyah" at the two Eids and at Friday prayer: Sahih Muslim (878).
-- The story of 'Umar and the monk: reported by Ibn Kathir with his chain from Abu 'Imran al-Jawni. (Given as "it is narrated"; needs confirming.)
-- The contrast between "working [hard] and exhausted" and "with their effort [they are] satisfied," the link to *kabad* in Al-Balad, and comparing the start of the surah with its end: an editorial note, needs review.
+- The story of 'Umar and the monk: reported by Ibn Kathir with his chain from Abu 'Imran al-Jawni.
 
 </details>

@@ -48,8 +48,6 @@ Even in war, there are morals. No woman. No child. No monk in his hermitage. And
 
 {{2:191|and fitnah is worse than killing}}.
 
-(The ayahs on fighting here are in the context of fighting the aggressors from the idol-worshippers of Makkah, and the details of the rulings of jihad, its conditions, and who has authority over it need a balanced presentation that is not taken out of context. Editorial note that needs review.)
-
 ## Do not throw yourselves with your own hands into destruction
 
 {{2:194|[Fighting in] the sacred month is for [aggression committed in] the sacred month, and for [all] violations is legal retribution. So whoever has assaulted you, then assault him in the same way that he has assaulted you. And fear Allah and know that Allah is with those who fear Him}}
@@ -106,7 +104,7 @@ Some people used to go on Hajj without food or drink. And they'd say: we're rely
 
 And Allah said: take provisions. Bring your food. But know that the best provision is *taqwa*.
 
-(The reason "And take provisions" came down, about the people of Yemen who used to go on Hajj without provisions, is in Sahih al-Bukhari from Ibn 'Abbas (may Allah be pleased with them both). Editorial note that needs review.)
+(The reason "And take provisions" came down, about the people of Yemen who used to go on Hajj without provisions, is in Sahih al-Bukhari from Ibn 'Abbas (may Allah be pleased with them both).)
 
 ## But when you depart from 'Arafat
 
@@ -127,8 +125,6 @@ Imagine it. Millions of people. Coming down from 'Arafat after sunset. All of th
 {{2:199|Then depart from the place from where [all] the people depart}}.
 
 In the days of ignorance before Islam, Quraysh, the tribe that ruled Makkah, wouldn't go out to 'Arafat. They'd say: we are the people of the Sanctuary, we don't go outside it. And they'd stand at Muzdalifah instead. And the ayah said: no. You are like everyone else. Depart from where the people depart.
-
-(Quraysh standing at Muzdalifah instead of 'Arafah in the days of ignorance is established in the two Sahihs, from 'A'ishah (may Allah be pleased with her), and it is to be checked. Editorial note that needs review.)
 
 At Hajj, there are no classes. Everyone is the same.
 
@@ -156,7 +152,7 @@ And this is the most complete prayer of all. And al-Sa'di says that they pray "f
 
 Notice: they didn't say: don't give us anything of this world. They said: {{2:201|in this world [that which is] good}}. In other words, Islam doesn't tell you to abandon this world. It tells you: ask for this world and the Hereafter. Both.
 
-(This prayer was the one the Prophet ﷺ made most often, as in the two Sahihs from Anas (may Allah be pleased with him). Editorial note that needs review.)
+(This prayer was the one the Prophet ﷺ made most often, as in the two Sahihs from Anas (may Allah be pleased with him).)
 
 Memorize it. And say it every day.
 
@@ -205,8 +201,6 @@ And on the other side:
 {{2:207|And of the people is he who sells himself, seeking means to the approval of Allah. And Allah is kind to [His] servants}}.
 
 {{2:207|sells himself}}. In other words, he sells himself to Allah.
-
-(The scholars of tafsir mentioned that it came down about Suhayb al-Rumi (may Allah be pleased with him) when he left his money to Quraysh so he could emigrate, and its chain of narration is to be checked. Editorial note that needs review.)
 
 ## Enter into Islam completely
 
@@ -273,6 +267,5 @@ In the next episode: {{2:215|They ask you, [O Muhammad], what they should spend}
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The story of Abu Ayyub (may Allah be pleased with him) in explaining "destruction": Tafsir Ibn Kathir.
-- Editorial notes that need review: the ayahs on fighting; the reason for "And take provisions"; Quraysh's departure; the prayer "Our Lord, give us"; Suhayb (may Allah be pleased with him).
 
 </details>

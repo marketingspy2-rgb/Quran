@@ -124,7 +124,7 @@ And among them, that Shu'ayb's believing people wouldn't have accepted the daugh
 
 And he concludes: "In any case, it is not to be relied upon that he is Shu'ayb the prophet without an authentic report from the Prophet (peace and blessings of Allah be upon him)."
 
-(Note: the matter is disputed among the scholars of tafsir, and al-Muyassar, a concise modern tafsir, named him as Shu'ayb. An editorial note that needs review.)
+(the matter is disputed among the scholars of tafsir, and al-Muyassar, a concise modern tafsir, named him as Shu'ayb.)
 
 ## The fire in the night
 
@@ -151,8 +151,6 @@ And he went. And there came the call: {{28:30|O Moses, indeed I am Allah, Lord o
 Imagine. Moses went looking for a fire to warm himself by. And he came back with prophethood.
 
 And remember from the last episode? {{28:24|My Lord, indeed I am, for whatever good You would send down to me, in need}}. He said it without knowing what good was coming. First he was given a home and a wife. And then he was given the greatest good of all: the message.
-
-(Note: linking Moses' prayer with his prophethood comes from reflection. An editorial note that needs review.)
 
 ## Approach and fear not
 
@@ -246,8 +244,6 @@ And now Pharaoh and his soldiers were thrown into the *yamm*. The same word in t
 
 Moses was cast into the *yamm* and came out alive, and Pharaoh was cast into the *yamm* and never came out.
 
-(Note: the contrast between the casting into the *yamm* in ayah 7 and the throwing into the *yamm* in ayah 40 comes from reflection. An editorial note that needs review.)
-
 {{28:41|And We made them leaders inviting to the Fire}}.
 
 And remember the fifth ayah? {{28:5|and make them leaders}}. The oppressed became leaders in good. And Pharaoh and his people became leaders too, but in evil.
@@ -281,6 +277,5 @@ And we'll hear an ayah that came down about Abu Talib, the Prophet's ﷺ uncle: 
 
 - Ibn 'Abbas's saying "He completed the longer and the better of them," and explaining "without disease" as leprosy: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: whether the man of Madyan is Shu'ayb the prophet; linking Moses' prayer with his prophethood; the contrast between ayah 7 and ayah 40.
 
 </details>

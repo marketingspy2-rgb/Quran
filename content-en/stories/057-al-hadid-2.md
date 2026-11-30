@@ -72,8 +72,6 @@ And the end of the ayah puts the other group in front of you: {{57:19|But those 
 - **And boasting to one another** (*tafakhur*). When he grows a bit older, he starts comparing himself with others. Al-Sa'di says: "Every one of its people wants to outdo the other in boasting."
 - **And competition in increase of wealth and children** (*takathur*). When he's old, all he cares about is piling up: more money, more children. Al-Sa'di says: "Everyone wants to be the one who has more than others in wealth and children."
 
-(Dividing the five words across the stages of life is an editorial reading, drawing on the parable that comes after it: an editorial note that needs review)
-
 And think about your life today. How much of your time goes on one of these five? The phone, comparing yourself to people on Instagram, the race for the best car and the biggest house.
 
 ## The crops
@@ -156,15 +154,11 @@ Think about it today. Your car, your phone, your house, bridges, hospitals. All 
 
 And why "We sent down"? Ibn 'Ashur and al-Qurtubi mention that "sent down" here means He created it for you and bestowed it on you as a blessing, like His words: {{39:6|and He produced for you from the grazing livestock eight mates}} (where the Arabic verb is the same one, *anzala*, "sent down"). In other words, iron is a blessing from Allah. And the Scripture is a far greater blessing than it, because it is Allah's own speech, which came down from Him, not created.
 
-(The meaning of iron being "sent down" has several views among the scholars of tafsir (explanation of the Qur'an), and the reviewer needs to decide how to present it: an editorial note that needs review)
-
 {{57:25|and so that Allah may make evident those who support Him and His messengers unseen}}. Al-Sa'di says: "So that He, the Exalted, may set up the market of testing through what He sent down of the Scripture and iron."
 
 "The market of testing." Picture it. This world is a market. And the goods on offer: who will support Allah without having seen Him? {{57:25|unseen}}. Al-Sa'di says this is "in the state of the unseen, in which faith is of benefit, before things are witnessed."
 
 And here the thread of the juz' (one of the thirty parts of the Qur'an) comes back. Our Lord knows everything beforehand, but He wants to make clear and show people who supports Him "unseen," meaning before seeing, so that He rewards him for something that has actually happened. Because once you've seen everything on the Day of Resurrection, faith no longer has any value.
-
-(The ayah of iron and its "great military might" is one of the passages about fighting; it was presented in the context of establishing justice, and the reviewer needs to check the balance: an editorial note that needs review)
 
 ## Noah, Abraham and Jesus
 
@@ -185,8 +179,6 @@ Al-Sa'di notes: "So they fell short in two ways: in their innovating it, and in 
 There's a lesson here for each of us. Sometimes a person gets carried away with enthusiasm and loads himself with lots of things that Allah never asked of him. Then he gets worn out, and gives up. What's better? Hold on to what Allah commanded you, and keep it up.
 
 And notice the link with {{57:16|Has the time not come}}. The People of the Scripture: {{57:16|a long period passed over them, so their hearts hardened}}. And the followers of Jesus began with compassion and mercy, and then didn't keep up what they had begun. The same danger in two shapes: a heart that hardens with time, and enthusiasm that cools with time.
-
-(The link between hardened hearts and not observing monasticism: an editorial note that needs review)
 
 ## A light by which you walk
 
@@ -231,7 +223,5 @@ Al-Waqi'ah begins with a Day about which there is no doubt: {{56:1|When the Occu
 - The explanation of "amusement and diversion and adornment and boasting and competition in increase," "the enjoyment of delusion," the racing, "All of it has been written in the Preserved Tablet...," "the joy of arrogance and insolence...," the balance, the iron ("of the tools of war...," "That is what is seen of its benefit...," "So that He, the Exalted, may set up the market of testing...," and "in the state of the unseen..."), monasticism ("That is why the Christians were softer...," "Monasticism is worship...," and "So they fell short in two ways..."), and *kiflayn*: al-Sa'di.
 - The hadith "Three people will be given their reward twice...": al-Bukhari and Muslim, from Ibn Kathir.
 - The meaning of "We sent down iron" as creating and bestowing: Ibn 'Ashur, al-Tahrir wa al-Tanwir; and al-Qurtubi.
-- Editorial notes that need review: dividing the five words across the stages of life; the meaning of iron being sent down; presenting the ayah of iron in the context of justice; the link between hardness and monasticism; the link to Al-Hashr (the humbled mountain) and to the thread of the juz'.
-- Sensitive point: the ayah of iron ("great military might") and the ayahs about the People of the Scripture and monasticism; presented according to the words of al-Sa'di and Ibn Kathir.
 
 </details>

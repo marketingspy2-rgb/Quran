@@ -110,7 +110,7 @@ Ibn Kathir reports that 'Umar heard two men raising their voices in the Prophet'
 
 And Ibn Kathir says: "And the scholars said: it is disliked to raise the voice at his grave, just as it was disliked in his lifetime."
 
-And there's a wider meaning. When a hadith of the Prophet ﷺ is read, or his words are mentioned, don't raise your voice against it in argument. That is part of the same good manners. (Extending these manners after his death to his hadith; an editorial note that needs review.)
+And there's a wider meaning. When a hadith of the Prophet ﷺ is read, or his words are mentioned, don't raise your voice against it in argument. That is part of the same good manners.
 
 ## From behind the private rooms
 
@@ -152,7 +152,7 @@ And the story is narrated through many routes, and among the best of them is Ima
 
 And the Prophet ﷺ got some men ready to go to al-Harith. But al-Harith himself was on his way to Madinah, and they met on the road. And he said: "No, by the One who sent Muhammad with the truth, I never saw him."
 
-The whole report was wrong. And if they had believed it straight away, there would have been fighting between Muslims. (The story of al-Walid ibn 'Uqbah has questions about its chains, and it concerns a Companion, so how it is presented is an editorial note that needs review.)
+The whole report was wrong. And if they had believed it straight away, there would have been fighting between Muslims.
 
 And al-Sa'di draws a lovely rule from it: "So in it is proof that the report of the truthful is accepted, the report of the liar is rejected, and the report of the *fasiq* is held back until checked."
 
@@ -210,7 +210,7 @@ And if it comes back? {{49:9|then make settlement between them in justice}}.
 
 Notice that making peace is mentioned twice. And the second time comes with "in justice." Why? Al-Sa'di says: "For a settlement may come about, but not with justice; rather with injustice and unfairness to one of the two sides."
 
-There's a settlement that looks like peace, but someone is wronged in it. That isn't the settlement Allah wants. (The ruling on fighting rebels belongs to those in authority and the people of knowledge; an editorial note that needs review.)
+There's a settlement that looks like peace, but someone is wronged in it. That isn't the settlement Allah wants.
 
 ## Brothers
 
@@ -245,6 +245,5 @@ And the next episode continues with good manners toward people. Ridicule, nickna
 - The aim of the surah: al-Biqa'i (Nazm al-Durar).
 - "So they should not speak until he speaks...", "Rather, one should lower the voice...", "just as good manners with him...", "tested" ("He tried them and examined them...", "And in this is proof that Allah tests hearts...", "it is purified and refined for righteousness..."), the bedouins ("They were not patient and did not show good manners..." and "For a servant's manners are the sign of his reason"), the report of a *fasiq* ("So in it is proof that the report of the truthful is accepted..."), "by what He placed in your hearts of love for the truth and preferring it", *fusuq* and *'isyan*, "not by their own might and power", "and that faith and the brotherhood of faith do not disappear...", "For a settlement may come about...", "This is a bond that Allah has tied between the believers", "requires the believers to love for him...", "And that shows that failing to fulfill the rights of the believers...": al-Sa'di.
 - The sayings of Ibn 'Abbas and Mujahid on "do not put [yourselves] before", the story of Abu Bakr and 'Umar (al-Bukhari), the story of Thabit ibn Qays (al-Bukhari and Ahmad), 'Umar's words to two men from Ta'if, "And the scholars said: it is disliked to raise the voice at his grave...", the story of al-Aqra' ibn Habis and "That is Allah, the Mighty and Majestic", the story of al-Walid ibn 'Uqbah and al-Harith ibn Dirar (Ahmad), the story of 'Abdullah ibn Ubayy and the donkey (al-Bukhari and Muslim): Ibn Kathir.
-- Editorial notes that need review: extending the manners of not raising the voice to the hadith of the Prophet ﷺ after his death; the story of al-Walid ibn 'Uqbah, its chains and how it is presented, since it concerns a Companion; that fighting rebels belongs to those in authority and the people of knowledge.
 
 </details>

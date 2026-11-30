@@ -144,8 +144,6 @@ In other words: I won't worship something that rises and sets. I will worship th
 
 And al-Sa'di settles it: "And it is that the stand was a stand of debate from Abraham with his people." And he says: "As for whoever said that it was a stand of looking and searching in the time of his childhood, there is no evidence for it."
 
-(There are two views on whether Abraham's words "This is my lord" were a debate or a search of his own, and al-Sa'di's view was adopted. An editorial note that needs review.)
-
 And think about the method. Abraham (peace be upon him) didn't tell them from the start: you're fools. He walked along with them. He let them see with their own eyes. And this is a beautiful way to go about it if you want to convince someone.
 
 ## So which of the two parties has more right to security
@@ -237,6 +235,5 @@ In the next episode: {{6:95|the cleaver of grain and date seeds}}. And the signs
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith of Ibn Mas'ud, "And which of us has not wronged himself": Tafsir Ibn Kathir.
-- Editorial notes that need checking: whether Abraham's words "This is my lord" were a debate or a search.
 
 </details>

@@ -24,7 +24,7 @@ Pay attention to the word *yurid*, "intends." Not "does." Merely wanting to.
 
 And al-Sa'di explains: "So the mere intention of wrongdoing and deviation in the Sanctuary makes one deserve the punishment, whereas elsewhere the servant is only punished for actually doing wrong."
 
-Anywhere else, if you intend something wrong and don't do it, you aren't held to account for it. But in the Sanctuary (*al-Haram*), even the intention is held to account. (This is one of the special features of the Sanctuary according to many scholars of tafsir: an editorial note that needs review.)
+Anywhere else, if you intend something wrong and don't do it, you aren't held to account for it. But in the Sanctuary (*al-Haram*), even the intention is held to account.
 
 If you go to Makkah one day, remember this ayah (verse). There, even resolving to do wrong is counted, so keep your heart clean.
 
@@ -62,7 +62,7 @@ Call out to whom? The people are far away, and his voice won't reach them!
 
 And Ibn Kathir mentions that Abraham said: "O Lord, and how shall I reach the people when my voice will not carry to them? It was said: Call out, and the reaching is up to Us."
 
-And he mentions that he called out: "O people, your Lord has taken a House, so make pilgrimage to it." (This is one of the reports Ibn Kathir mentions with the wording "so he mentioned" and "it is said," and its details need documenting: an editorial note that needs review.)
+And he mentions that he called out: "O people, your Lord has taken a House, so make pilgrimage to it."
 
 But whether the details are sound or not, the result is right in front of you. Look at Makkah today. Millions come every year.
 
@@ -205,6 +205,5 @@ In the next episode, the surah moves you from Makkah and from Hajj to something 
 
 - Abraham's words "O Lord, and how shall I reach the people..." and his call: mentioned by Ibn Kathir in the wording that signals weakness, "so he mentioned" and "it is said."
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: being held to account for intending deviation in the Sanctuary; the report of Abraham's call and its details; the example of filming the sacrificial animal.
 
 </details>

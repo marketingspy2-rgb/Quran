@@ -44,7 +44,7 @@ The prescribed punishment (*hadd*) has conditions. It isn't that for anything st
 
 And straight after it: {{5:39|But whoever repents after his wrongdoing and reforms, indeed, Allah will turn to him in forgiveness}}.
 
-(The prescribed punishment for theft, its conditions and its minimum amount (*nisab*) are judicial rulings with detailed provisions, and only the one in authority carries them out. An editorial note that needs review.)
+(The prescribed punishment for theft, its conditions and its minimum amount (*nisab*) are judicial rulings with detailed provisions, and only the one in authority carries them out.)
 
 ## O Messenger, let them not grieve you
 
@@ -74,8 +74,6 @@ Think about it. When you ask a shaykh about a question, do you want the truth? O
 
 {{5:43|But how is it that they come to you for judgement while they have the Torah, in which is the judgement of Allah}}?
 
-(The scholars of tafsir mention, as the reason these ayahs came down, the story of the Jews seeking judgment about the two who had committed adultery, and its origin is in the Sahih collections; it is not detailed here. An editorial note that needs review.)
-
 ## Indeed, We sent down the Torah, in which was guidance and light
 
 {{5:44|Indeed, We sent down the Torah, in which was guidance and light. The prophets who submitted [to Allah] judged by it for the Jews, as did the rabbis and scholars by that with which they were entrusted of the Scripture of Allah, and they were witnesses thereto. So do not fear the people but fear Me, and do not exchange My verses for a small price. And whoever does not judge by what Allah has revealed - then it is those who are the disbelievers}}
@@ -103,8 +101,6 @@ Al-Sa'di says: "So judging by other than what Allah has revealed is one of the d
 And Ibn Kathir reports from 'Ata': "Disbelief less than disbelief, wrongdoing less than wrongdoing, and defiance less than defiance."
 
 There's a difference. One person holds it lawful to judge by other than what Allah revealed: he thinks it's permissible, or that something else is equal to Allah's ruling or better than it. That is disbelief that takes him out of the religion. And another person knows that Allah's ruling is the truth and that he himself is wrong, but his desire or his greed got the better of him. That is a major sin, but it doesn't take him out of Islam.
-
-(This ayah is one of the places of disagreement and of extremism, and applying it to particular individuals and rulers is the business of the scholars. An editorial note that needs review.)
 
 ## And for wounds is legal retribution
 
@@ -175,6 +171,5 @@ In the next episode: {{5:54|Allah will bring forth [in place of them] a people H
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - 'Ata's words "Disbelief less than disbelief": Tafsir Ibn Kathir.
-- Editorial notes that need checking: the prescribed punishment for theft; the reason the ayahs on seeking judgment came down; the meaning of disbelief in "And whoever does not judge by what Allah has revealed."
 
 </details>

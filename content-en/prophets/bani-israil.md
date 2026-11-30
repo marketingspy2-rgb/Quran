@@ -125,7 +125,7 @@ They didn't say we want to leave Allah. They said we want something like what th
 
 Notice, too, how they called him: by his bare name. They didn't say "O Prophet of Allah" or "O Messenger of Allah." Al-Biqa'i picked up on it and said they called him by his name out of coarseness and harshness, relying on his forbearance with them and his kindness to them. When someone gets used to the person in front of him never getting angry, he grows bold with his words. And you'll hear this tone from them again, a second and a third time: once when they ask for food, once at the cow, and once at the gate of the Holy Land.
 
-Moses' answer was short and sharp: [[7:138|Indeed, you are a people behaving ignorantly]]. He didn't say you've disbelieved, he said you're being ignorant. And al-Sa'di asks: what ignorance is greater than a man's ignorance of his Lord and Creator, wanting to make something equal to Him that has no power to benefit or harm?
+The answer of Moses (peace be upon him) was short and sharp: [[7:138|Indeed, you are a people behaving ignorantly]]. He didn't say you've disbelieved, he said you're being ignorant. And al-Sa'di asks: what ignorance is greater than a man's ignorance of his Lord and Creator, wanting to make something equal to Him that has no power to benefit or harm?
 
 Then he explained to them why:
 

@@ -96,8 +96,6 @@ After five questions, the challenge: bring one single piece of evidence.
 
 And notice how the questions move step by step: from the far-off heavens and earth, to the ground beneath you, to your heart in a time of distress, to your path in the dark, to your beginning and your end. From far away, until they reach you.
 
-(Note: the observation about the step-by-step order of the five questions comes from reflection. An editorial note that needs review.)
-
 ## The unseen
 
 {{27:65|Say, "None in the heavens and earth knows the unseen except Allah, and they do not perceive when they will be resurrected}}
@@ -204,8 +202,6 @@ And here, at the end of time: the people {{27:82|not certain [in faith]}}.
 
 In other words, the whole surah, from start to finish, runs along the thread of certainty.
 
-(Note: tracing the four places of certainty in the surah comes from reflection. An editorial note that needs review.)
-
 ## The Day of Gathering
 
 {{27:83|And [warn of] the Day when We will gather from every nation a company of those who deny Our signs, and they will be [driven] in rows}}
@@ -219,8 +215,6 @@ In other words, the whole surah, from start to finish, runs along the thread of 
 {{27:83|And [warn of] the Day when We will gather from every nation a company of those who deny Our signs, and they will be [driven] in rows}}.
 
 *Yuza'un*, "in rows." Remember Solomon's army? {{27:17|and they were [marching] in rows}}. The same word. There, an orderly army marching for a king. And here the deniers march in the same order, but to the reckoning.
-
-(Note: the link between *yuza'un* in ayah 17 and ayah 83 comes from reflection. An editorial note that needs review.)
 
 {{27:84|Did you deny My signs while you encompassed them not in knowledge, or what [was it that] you were doing}}.
 
@@ -244,7 +238,7 @@ Remember Bilqis (the Queen of Sheba) and her throne? And Pharaoh and his soldier
 
 And al-Sa'di explains it as being on the Day of Resurrection: you see the mountains as firm, but they "have crumbled, then fade away and become scattered dust."
 
-(Note: some modern writers take ayah 88 as referring to the movement of the earth in this world, while the context and most scholars of tafsir hold that it is about the Day of Resurrection, as al-Sa'di said. An editorial note that needs review.)
+(some modern writers take ayah 88 as referring to the movement of the earth in this world, while the context and most scholars of tafsir hold that it is about the Day of Resurrection, as al-Sa'di said.)
 
 And remember the palace? Bilqis {{27:44|thought it was a body of water}}. And here: {{27:88|thinking them rigid}}. In both cases, what your eye sees isn't the whole truth.
 
@@ -290,8 +284,6 @@ And in the middle, in ayah 59: {{27:59|Say, [O Muhammad], "Praise be to Allah}}.
 
 As if the surah is saying: whoever knows the signs, praises. David (Dawud) and Solomon at the start of their story: {{27:15|Praise [is due] to Allah, who has favored us}}. And Solomon, when he saw the throne, said: {{27:40|This is from the favor of my Lord}}.
 
-(Note: linking the start of the surah with its end, and the places of praise, comes from reflection. An editorial note that needs review.)
-
 And remember al-Biqa'i? He said the aim of the surah is "displaying knowledge and wisdom." And the surah ended with {{27:93|He will show you His signs, and you will recognize them}}. In other words, you will know. You will learn. And this knowledge leads you to praise.
 
 ## The twentieth juz': no exalting oneself in the land
@@ -329,6 +321,5 @@ And you'll hear Moses, with the sea in front of him and Pharaoh behind him, and 
 
 - All quotes: al-Sa'di, Taysir al-Karim al-Rahman.
 - Al-Biqa'i's saying on the aim of the surah was given in the first episode.
-- Editorial notes that need review: the step-by-step order of the five questions; the four places of certainty; the link between the two places of *yuza'un*; the meaning of the mountains passing in ayah 88; linking the start of the surah with its end.
 
 </details>

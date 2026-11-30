@@ -22,8 +22,6 @@ Ibn Kathir reports from Qatadah that this ayah "came down about the gatherings o
 
 There's also a report Ibn Kathir passes on from Muqatil ibn Hayyan, that the ayah came down on a Friday. Some of the people of Badr (the Companions who fought in the first great battle of Islam) arrived, stood there, greeted everyone, and waited for someone to make room for them. And nobody moved.
 
-(Muqatil's report about the reason for revelation is a statement passed on without a connected chain of narrators, and the reviewer needs to decide whether it should be mentioned: an editorial note that needs review)
-
 So the ayah came: when you are told to make space, make space.
 
 And what's the reward? {{58:11|Allah will make space for you}}.
@@ -39,8 +37,6 @@ The Prophet ﷺ said, in a hadith (a report of the Prophet's words) found in bot
 Don't make someone get up from his place so you can sit there. Instead, all of you, make room for each other.
 
 Think about it in your own life. A group of friends at university, and a new student arrives who doesn't know anyone. A circle of colleagues at work, and a new employee joins. A dinner spread on the floor at your family's house, and a guest arrives late. "Make space." Let them feel there's a place for them.
-
-(Applying "make space" to everyday situations: an editorial note that needs review)
 
 ## {{58:11|Allah will raise}}
 
@@ -93,8 +89,6 @@ Except one.
 Imagine. 'Ali had one single dinar. He changed it for ten dirhams. And every time he wanted to speak to the Prophet ﷺ, he put down a dirham in charity. Because he didn't want to miss out on talking with the Prophet ﷺ.
 
 In another narration, reported by al-Tirmidhi, who called it *hasan gharib* (hasan means good, acceptable; *gharib* means it comes through a single chain), and whose chain al-Albani judged weak, and which Ibn Kathir quotes: the Prophet ﷺ asked 'Ali what he thought the charity should be. "What do you think, a dinar?" 'Ali said: "They couldn't manage it." He said: "Half a dinar?" He said: "They couldn't manage it." He said: "Then what do you think?" He said: "A barley grain." That is, the weight of a grain of barley in gold. And afterwards 'Ali used to say: "Through me, Allah lightened things for this nation."
-
-(The chain of Mujahid's narration from 'Ali includes Layth ibn Abi Sulaym, and al-Tirmidhi said of his narration: hasan gharib. The reviewer needs to check: an editorial note that needs review)
 
 Then the next ayah came down and lightened the ruling. {{58:13|Have you feared}}. In other words: were you afraid? Was it hard on you? All right then, {{58:13|Allah has forgiven you}}.
 
@@ -196,23 +190,17 @@ This is the ayah I told you about at the start of the episode.
 
 And notice the precise wording: {{58:22|those who oppose Allah and His Messenger}}. Not just anyone who disagrees with you about religion. The one who "opposes" (*yuhadd*), meaning the one standing on the other side against Allah and His Messenger, showing hostility to Him and waging war on Him. And do you remember Al-Mumtahanah (The Woman to Be Examined)? Allah said: {{60:8|Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them}}. And Asma' bint Abi Bakr: her mother came to her while she was still an idol-worshipper, and the Prophet ﷺ said to her: "Keep ties with your mother." In other words, there is a difference between kindness, doing good and keeping family ties, on one side, and the kind of affection that carries loyalty to an enemy of Allah, on the other.
 
-(*Al-wala' wa al-bara'*, loyalty and disavowal, is one of the sensitive topics; the ayah was presented together with the ayah of kindness in Al-Mumtahanah and the story of Asma' so that it is not understood as cutting off relatives or showing hostility to everyone who differs, and the reviewer needs to check the balance and the wording: an editorial note that needs review)
-
 Then the ayah lists them: {{58:22|even if they were their fathers or their sons or their brothers or their kindred}}.
 
 Your father. Your son. Your brother. Your tribe.
 
 Ibn Kathir reports from Sa'id ibn 'Abd al-'Aziz and others that this ayah came down about Abu 'Ubaydah ibn al-Jarrah, on the day of Badr. In one narration, whose chains are not connected, Abu 'Ubaydah's father was in the ranks of the idol-worshippers at Badr and kept coming after him. Some historians, such as al-Waqidi, doubted this and said that his father died before Islam. Either way, the ayah is general and covers every believer. And Ibn Kathir mentions that 'Umar, as he was dying, said: "If Abu 'Ubaydah were alive, I would have appointed him as my successor."
 
-(The view that the ayah came down about Abu 'Ubaydah, and attributing the other examples to certain Companions, Ibn Kathir mentions with the phrase "and it was said"; the reviewer needs to decide how to present them: an editorial note that needs review)
-
 And here you come back to the question of the whole juz', but in its hardest form. If Allah hears what goes on between you and your family, what would change in your home?
 
 In At-Tahrim (The Prohibition), we saw that even the house of the Prophet ﷺ, the purest house, had jealousy between his wives (may Allah be pleased with them) and a secret that came out, and Qur'an came down about it to teach and to raise them. In At-Talaq (Divorce), we saw how to separate with kindness. In At-Taghabun (Mutual Loss and Gain): {{64:14|among your wives and your children are enemies to you}}. In Al-Mumtahanah, Abraham (Ibrahim, peace be upon him) disowns his people and his father, and Hatib (may Allah be pleased with him) makes a mistake for the sake of his family in Makkah, and the Prophet ﷺ accepts his excuse. And here, in the last surah of the juz', the ayah puts the father, the son, the brother and the tribe on one side of the scale, and Allah on the other.
 
 The whole juz' kept circling around the home, the family and kinship. And at the end it tells you: all of this is precious. But if any of them stands on the side that opposes Allah, then Allah is more precious.
-
-(The link between the ayah and all the surahs of the juz': an editorial note that needs review)
 
 ## The prize
 
@@ -291,7 +279,5 @@ Al-Hadid begins with words we know well by now: {{57:1|Whatever is in the heaven
 - The meaning of *muhaddah* ("those who are on one side while the Law is on another side," and "They are in one direction, and guidance is in another direction"), the explanation of "Allah has written, 'I will surely overcome'," ayah 22 coming down about Abu 'Ubaydah (the saying of Sa'id ibn 'Abd al-'Aziz and others), 'Umar's saying, the explanation of "and supported them with spirit from Him," and "a wonderful secret...": Ibn Kathir.
 - "To make clear what the end of Al-Mujadilah pointed to" (from the purpose of Al-Hashr), and "to announce the infliction of the severe might that Al-Hadid pointed to": al-Biqa'i, Nazm al-Durar.
 - The ayah of kindness and the story of Asma' ("Keep ties with your mother"): from the Al-Mumtahanah episode, from Ibn Kathir.
-- Editorial notes that need review: the narration of Muqatil; applying "make space" today; the chain of the story of 'Ali; the presentation and balance of ayah 22; attributing the examples to Companions; linking the ayah to the surahs of the juz'; the close of the juz'.
-- Sensitive point: loyalty and disavowal (*al-wala' wa al-bara'*) in ayah 22; it was presented together with the ayah of kindness in Al-Mumtahanah. The stories of Badr were presented briefly, without the details of the killing.
 
 </details>

@@ -118,8 +118,6 @@ And then the mercy: {{8:69|So consume what you have taken of war booty [as being
 
 And al-Sa'di mentions: "And this is part of His kindness, the Exalted, to this ummah: that He made the spoils of war lawful for it, and they were not lawful for any nation before it."
 
-(The rebuke about the captives, the place of the Prophet's ﷺ own reasoning (*ijtihad*) in it, and how it stands with his protection from error (*'ismah*), is a point that needs precise wording. And the hadith that al-Sa'di mentions, "If a punishment had come down on the day of Badr, no one would have been saved from it except 'Umar," has some criticism in its chain. An editorial note that needs review.)
-
 ## If Allah knows any good in your hearts
 
 {{8:70|O Prophet, say to whoever is in your hands of the captives, "If Allah knows [any] good in your hearts, He will give you [something] better than what was taken from you, and He will forgive you; and Allah is Forgiving and Merciful}}
@@ -217,6 +215,5 @@ In the next episode, we begin the ninth juz' with Surah Al-A'raf. All the storie
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The link with Al-A'raf: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the rebuke about the captives and the Prophet's protection from error (*'ismah*); the hadith "If a punishment had come down on the day of Badr."
 
 </details>

@@ -112,8 +112,6 @@ And al-Sa'di explains: "Because whoever knows that he will be killed if he kills
 
 In other words, when the killer knows his punishment is death, he thinks a thousand times. And so many people are protected. Life.
 
-(The rulings of legal retribution (*qisas*) and their details are carried out through the Islamic courts, and pardon is recommended, and this should be presented clearly. Editorial note that needs review.)
-
 ## The bequest
 
 {{2:180|Prescribed for you when death approaches [any] one of you if he leaves wealth [is that he should make] a bequest for the parents and near relatives according to what is acceptable - a duty upon the righteous}}
@@ -129,8 +127,6 @@ In other words, when the killer knows his punishment is death, he thinks a thous
 And al-Sa'di mentions: "Otherwise, the one who made the bequest has his reward secured with Allah."
 
 You made your bequest properly, and they changed it after you? Your reward is safe. And the sin is on them.
-
-(The ruling of a bequest for the parents and relatives in this ayah is abrogated according to the majority of scholars by the ayahs of inheritance and the hadith "No bequest for an heir," and this is to be checked. Editorial note that needs review.)
 
 ## Fasting is decreed upon you
 
@@ -199,8 +195,6 @@ As if He doesn't want even a go-between between you and Him.
 
 And why in the middle of the ayahs of fasting? Ibn Kathir says that in it is "guidance to strive hard in supplication when completing the number of days, and indeed at every breaking of the fast." And there are hadiths about the supplication of the fasting person when he breaks his fast, and the scholars disagree about whether they are authentic. But praying while you're fasting, humbled before Allah, is a door that doesn't close.
 
-(Hadiths have come about the virtue of the supplication of the fasting person and at the time of breaking the fast, and their authenticity is to be checked. Editorial note that needs review.)
-
 {{2:186|So let them respond to Me [by obedience] and believe in Me that they may be [rightly] guided}}.
 
 ## They are clothing for you
@@ -245,6 +239,5 @@ In the next episode: {{2:189|They ask you, [O Muhammad], about the new moons}}. 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the rulings of legal retribution; the abrogation of the ayah of the bequest; the supplication of the fasting person.
 
 </details>

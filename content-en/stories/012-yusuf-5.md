@@ -219,8 +219,6 @@ And al-Sa'di says: "So he forgave them completely, without shaming them by menti
 
 Remember the first episode? We said this surah was a comfort for the Prophet ﷺ. His people hurt him and drove him out of Makkah. And on the day he came back to it as a conqueror, with them standing before him, it is narrated that he said to them Joseph's words: {{12:92|No blame will there be upon you today}}.
 
-(The report of the Prophet ﷺ quoting Joseph's words on the day of the conquest of Makkah is well known in the books of sirah (the Prophet's biography), and its chain needs review. Editorial note, needs review.)
-
 And think about it. Is there someone who hurt you? A brother, a relative, a friend? And now your chance has come?
 
 Joseph taught us. Real strength isn't taking revenge. It's being able to, and forgiving.
@@ -297,6 +295,5 @@ In the last episode, the reunion. And the prostration. And the dream Joseph saw 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the report of "No blame will there be upon you today" on the day of the conquest of Makkah.
 
 </details>

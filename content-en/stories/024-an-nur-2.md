@@ -110,7 +110,7 @@ And notice {{24:13|in the sight of Allah}}. Al-Sa'di says: "And He did not say: 
 
 Stop at {{24:15|you received it with your tongues}}. The natural thing is to receive words with your ear. But the ayah says: with your tongues.
 
-In other words, the words never even passed through the mind. They went in through the ear and came straight out of the tongue. Al-Sa'di says: "You snatch it up and toss it to one another." (Receiving with the tongue instead of the ear is a subtle point the scholars of tafsir mention, an editorial note that needs review.)
+In other words, the words never even passed through the mind. They went in through the ear and came straight out of the tongue. Al-Sa'di says: "You snatch it up and toss it to one another."
 
 And this is exactly what happens today on WhatsApp. A message reaches you. You don't check it. You don't think. You press "Forward." You received it with your tongue.
 
@@ -218,7 +218,7 @@ And her mother said to her: get up and go to him. Meaning, thank the Prophet ﷺ
 
 And what did 'A'ishah say? In a narration Ibn Kathir reports: "By Allah, I will not get up to go to him, and I will praise none but Allah, the Mighty and Majestic. He is the one who sent down my innocence."
 
-This isn't disrespect toward the Prophet ﷺ. This is a woman who knew who had cleared her name. Allah, and Allah alone. ('A'ishah's stance needs careful presentation at review, an editorial note that needs review.)
+This isn't disrespect toward the Prophet ﷺ. This is a woman who knew who had cleared her name. Allah, and Allah alone.
 
 And remember the earlier part of the story? {{12:18|so patience is most fitting}}. 'A'ishah was patient. And the reward came from above the seven heavens.
 
@@ -229,6 +229,5 @@ In the next episode, the surah moves from the story to the house. How to protect
 
 - The hadith of the slander ("my tears would not stop, and I could not put sleep on my eyes like kohl," "except as the father of Joseph said," "but by Allah, I never thought that revelation would come down about me, to be recited," "Rejoice, O 'A'ishah. As for Allah, He has declared you innocent," "By Allah, I will not get up to go to him, and I will praise none but Allah, the Mighty and Majestic. He is the one who sent down my innocence"): from the narrations of the hadith in Sahih al-Bukhari and Sahih Muslim and elsewhere, as quoted in the tafsir of Ibn Kathir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the subtle point in "you received it with your tongues"; presenting 'A'ishah's stance "I will praise none but Allah"; the details of the story were shortened from al-Sa'di's summary, and the names of the believers who took part in the talk were left out, except Mistah, because the ayah concerns him.
 
 </details>

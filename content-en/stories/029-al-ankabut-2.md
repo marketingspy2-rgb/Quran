@@ -26,8 +26,6 @@ Al-Sa'di says that through this whole stretch "he did not slacken in calling the
 
 And notice how the ayah put it. It didn't say nine hundred and fifty years. It said "a thousand years minus fifty." As if it wants you to feel the thousand first. The big number reaches you before anything else.
 
-(Note: this is a reflection on how the number is worded, and is not taken from the sources here. An editorial note that needs review.)
-
 Ibn Kathir reports from Mujahid that Ibn 'Umar (may Allah be pleased with him and his father) asked him: "How long did Noah stay among his people? He said: I said, a thousand years minus fifty years. He said: Then people have kept on declining in their lifespans, their minds and their character, right up to this day of yours."
 
 And in the end: {{29:14|and the flood seized them while they were wrongdoers}}.
@@ -134,8 +132,6 @@ The very same people the idols brought together will, on the Day of Resurrection
 
 And remember in Ar-Rum, the "affection and mercy" between husband and wife? This is a different affection. An affection built on falsehood, so it turns into enmity.
 
-(Note: the comparison between the affection in Ar-Rum and the affection in Al-'Ankabut comes from reflection. An editorial note that needs review.)
-
 ## I will emigrate to my Lord
 
 {{29:26|And Lot believed him. [Abraham] said, "Indeed, I will emigrate to [the service of] my Lord. Indeed, He is the Exalted in Might, the Wise}}
@@ -183,6 +179,5 @@ And we'll reach the parable the surah is named after: the house of the spider.
 
 - Ibn 'Umar's question to Mujahid about how long Noah stayed: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the reflection on the wording "a thousand years minus fifty"; the comparison between the affection in Ar-Rum and the affection in Al-'Ankabut.
 
 </details>

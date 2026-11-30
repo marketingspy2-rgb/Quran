@@ -28,8 +28,6 @@ Imagine a dark room. Things are scattered all over it, and you keep tripping ove
 
 That is the Qur'an. One light that uncovers all the darknesses.
 
-(The observation that the darknesses are plural and the light singular is well known among the scholars of tafsir (explanation of the Qur'an), and it is not from al-Sa'di's text here. An editorial note that needs checking.)
-
 And {{14:1|by permission of their Lord}}. And al-Sa'di says: "So in it there is an urging of the servants to seek their Lord's help." In other words, even guidance is something you can't reach by your own strength. You have to ask Allah for it.
 
 And {{14:1|to the path of the Exalted in Might, the Praiseworthy}}. And al-Sa'di says something lovely: that whoever walks this path "is mighty with the might of Allah, strong even if he has no helpers but Allah."
@@ -177,6 +175,5 @@ In the next episode, the disbelievers threaten the messengers with expulsion. An
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the reason for its name: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the darknesses being plural and the light singular.
 
 </details>

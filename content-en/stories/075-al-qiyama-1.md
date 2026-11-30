@@ -24,7 +24,7 @@ Al-Sa'di explains that it was called "reproaching" for two reasons. The first: "
 
 Either you blame yourself now, and put things right. Or you'll blame it there, and the blame won't do any good.
 
-So why does Allah swear by the Day of Resurrection and the reproaching soul together? Al-Sa'di answers: "So He brought together swearing by the recompense, and about the recompense, and by the one who deserves the recompense." In other words, the Day of Resurrection is the Day of Reckoning, and the soul is the one that will be brought to account. And it's as if the voice that blames you in this world is a small proof that a great reckoning is coming. Why would there be something inside you holding you to account at all, if there were no reckoning? (This last understanding is an editorial note that needs review.)
+So why does Allah swear by the Day of Resurrection and the reproaching soul together? Al-Sa'di answers: "So He brought together swearing by the recompense, and about the recompense, and by the one who deserves the recompense." In other words, the Day of Resurrection is the Day of Reckoning, and the soul is the one that will be brought to account. And it's as if the voice that blames you in this world is a small proof that a great reckoning is coming. Why would there be something inside you holding you to account at all, if there were no reckoning?
 
 {{75:3|Does man think that We will not assemble his bones}}
 
@@ -58,7 +58,7 @@ And the surah doesn't give him a date. It gives him a scene:
 
 And {{75:9|the sun and the moon are joined}}. Al-Sa'di says something amazing: "and they have never come together since Allah the Exalted created them," and he says they are brought together "so that the servants may see that they are two servants made subject to His command, and so that those who worshipped them may see that they were liars." In other words, there were people who worshipped the sun and the moon. And on that Day they'll see that they are mere created things, switched off by Allah's command.
 
-And then: "Where is the escape?" The same man who was mockingly asking "When is the Day of Resurrection?" now asks a different question, terrified: "Where do I run?" Notice the difference: the first question was the question of someone confident. And the second is the question of someone trapped. (The contrast between the two questions is an editorial note that needs review.)
+And then: "Where is the escape?" The same man who was mockingly asking "When is the Day of Resurrection?" now asks a different question, terrified: "Where do I run?" Notice the difference: the first question was the question of someone confident. And the second is the question of someone trapped.
 
 {{75:11-12|No! There is no refuge To your Lord, that Day, is the [place of] permanence}}.
 
@@ -93,6 +93,5 @@ But first: the voice that blames you, when did you last hear it? Did you listen 
 - The reason for the name, "Does this disbelieving man suppose that We are not able," "a well-proportioned creation, just as they were before death," "He wants to remain in wickedness," "thinking the coming of the Hour far-fetched," "man will be told... what he sent ahead of them in his life and what he held back," and "Even if he came with every excuse": al-Muyassar.
 - "The *la* here is neither a negation nor a redundant word," the two reasons the soul is called "reproaching," "So He brought together swearing by the recompense," "the pillar of the body," the explanation of *banan*, "His denial of the power of Allah the Exalted is not because the proof falls short," "The eyes are dazzled," "its light and its dominance are gone," "they have never come together since Allah created them," "two servants made subject to His command," "there is no shelter for anyone apart from Allah," "at the beginning of his time and at its end," "a witness and one who holds to account," and "his hearing and his sight will bear witness against him": al-Sa'di.
 - "That He swore by both of them together," al-Hasan al-Basri's words about the believer and the wicked man, "you will see him seeing clearly the faults and sins of other people, yet heedless of his own sins" (Qatadah), and "You see the speck in your brother's eye" (Ibn Kathir reports it with the wording "it used to be said that it is written in the Injil," so it is treated as a saying, not as a text): Ibn Kathir.
-- The inner voice as a proof of the reckoning, the contrast between "when" and "Where is the escape," and the link between the start of the surah and "against himself, will be a witness": editorial notes that need review.
 
 </details>

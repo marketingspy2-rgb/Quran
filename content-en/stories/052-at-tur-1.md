@@ -70,7 +70,7 @@ Al-Biqa'i has a clever observation. He says the punishment Allah swore about is 
 
 The mountain? It can be torn down. The book written on paper or leather? It can be washed away or burned, though as for the words of Allah themselves, al-Biqa'i says of them: "{{18:27|there is no changer of His words}}." The house? It can fall into ruin. The roof? It can come down. And the sea? It can overflow.
 
-All these solid things you see can change. But what Allah swore about does not change. (An understanding of al-Biqa'i's words; an editorial note that needs review.)
+All these solid things you see can change. But what Allah swore about does not change.
 
 ## The answer
 
@@ -86,7 +86,7 @@ Five oaths. And then the answer, in two short ayahs.
 
 And Ibn Kathir mentioned a story about 'Umar ibn al-Khattab. He was walking in Madinah at night, and he passed a house where someone was praying. He stopped to listen. The man was reciting At-Tur. And when he reached {{52:7-8|Indeed, the punishment of your Lord will occur. Of it there is no preventer}}, 'Umar said: "An oath, by the Lord of the Ka'bah, that is true." He got down from his donkey and leaned against a wall. Then he went back home, "and he stayed for a month, with people visiting him in his sickness, not knowing what his illness was."
 
-'Umar ibn al-Khattab, the man Satan runs away from, was sick for a month because of an ayah. (The story was narrated by Ibn Abi al-Dunya, and its chain of narration has been questioned; an editorial note that needs review.)
+'Umar ibn al-Khattab, the man Satan runs away from, was sick for a month because of an ayah.
 
 ## The day the solid things move
 
@@ -162,7 +162,7 @@ Notice the contrast. To the people of the Fire: {{52:16|You are only being recom
 
 In other words, it's not each person in a corner on his own. They sit together. And Paradise isn't only pleasure. It is company.
 
-And *hur 'in*, "fair women with large, [beautiful] eyes." And al-Sa'di says *'in* means "with beautiful, lovely eyes, whose white and black are pure." (A description of the women of Paradise; an editorial note that it needs review in how it is presented.)
+And *hur 'in*, "fair women with large, [beautiful] eyes." And al-Sa'di says *'in* means "with beautiful, lovely eyes, whose white and black are pure."
 
 ## Your children with you
 
@@ -247,6 +247,5 @@ In the next episode, the surah turns to the deniers in this world. And it asks t
 - The Mount ("Allah spoke on it to Moses..."), the Book inscribed ("the Preserved Tablet..." or "the Noble Qur'an..."), "apparent, not hidden...", "a roof for the creatures", the sea filled ("filled with water...", "even though the course of nature...", "the one set ablaze..."), "because the power of Allah cannot be overcome...", "sways" and "move along", "then what of the weak son of Adam?!", "wading into falsehood", "thrust", "Then is this magic" ("Is this magic with no reality to it...", "that both are ruled out", "Rather, Allah's proof had been established against them"), "patience will not benefit you...", "to combine encouragement and warning...", "enjoying", "So He provided them with what they love...", "thrones lined up", "*'in*", joining the descendants ("For the Fire is the abode of justice..."), "no ill speech or commission of sin", those asking each other ("about the matters of the world...", "fearful and anxious...", "with guidance and success", "the supplication of worship and the supplication of asking"): al-Sa'di.
 - The hadith of Jubayr ibn Mut'im ("I heard the Prophet ﷺ recite At-Tur in the sunset prayer...", and "My heart almost flew," al-Bukhari), the hadith of the Frequented House (agreed upon by al-Bukhari and Muslim), "the Ka'bah of the people of the seventh heaven", Abraham "leaning his back against the Frequented House...", the report about 'Umar (Ibn Abi al-Dunya), and the saying of Ibn 'Abbas on joining the descendants: Ibn Kathir.
 - "(At-Tur) made certain to occur and spelled out" (from the aim of An-Najm), and "more firmly established and more certain": al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the understanding of al-Biqa'i's words on the five oaths; the chain of the report about 'Umar; the description of the *hur 'in*; the link between "Then is this magic" and "Passing magic" in Al-Qamar; the link between "fearful" and "But for he who has feared the position of his Lord."
 
 </details>

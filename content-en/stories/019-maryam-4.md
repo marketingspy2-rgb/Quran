@@ -72,8 +72,6 @@ Fine, but what does {{19:71|he will come to it}} mean? The scholars differed. An
 
 And al-Sa'di describes the passing over the Sirat: "Some of them will pass like the blink of an eye, some like the wind, some like the finest horses." And some will walk, and some will crawl. "Each according to his righteousness (*taqwa*)."
 
-(Deciding which meaning of "coming to it" is the strongest needs review. An editorial note that needs review)
-
 And Ibn Kathir reports from Imam Ahmad that when Hafsah (may Allah be pleased with her) heard the Prophet ﷺ express the hope that no one who had been present at Badr and al-Hudaybiyah would enter the Fire, she asked him: "Does Allah not say: {{19:71|And there is none of you except he will come to it}}?" So he recited to her the ayah after it:
 
 {{19:72|Then We will save those who feared Allah and leave the wrongdoers within it, on their knees}}.
@@ -159,8 +157,6 @@ Khabbab said: I will not disbelieve, "until you die and are then resurrected."
 So al-'As answered mockingly: when I die and am resurrected, come to me there; I'll have wealth and children, and I'll pay you.
 
 And the ayah came down.
-
-(Ibn Kathir mentioned this report through the chain of Imam Ahmad and others, and its being in the two Sahihs, al-Bukhari and Muslim, needs confirming. An editorial note that needs review)
 
 {{19:78|Has he looked into the unseen, or has he taken from the Most Merciful a promise}}.
 
@@ -336,8 +332,6 @@ And it began with Zechariah calling on his Lord {{19:3|a private supplication}};
 
 Think about the contrast. A hidden voice from a very old man, calling on his Lord privately between himself and Him, and Allah heard it and answered him. And the voices of the tyrant nations have vanished.
 
-(This link between the hidden call and the *rikz* is a reflection. An editorial note that needs review)
-
 And Zechariah worried about who would {{19:6|inherit me}}. And in its middle the surah said: {{19:40|Indeed, it is We who will inherit the earth and whoever is on it}}. And at its end: {{19:80|And We will inherit him [in] what he mentions, and he will come to Us alone}}.
 
 And the surah began with a son coming from a very old man and a barren woman, and a son coming from a mother with no father. And it ended with {{19:92|And it is not appropriate for the Most Merciful that He should take a son}}.
@@ -371,6 +365,5 @@ In the next episode, we begin Surah Al-Kahf. A surah you read every Friday. It h
 - The aim of the surah and the link with Al-Kahf: al-Biqa'i, Nazm al-Durar.
 - Hafsah's question about the coming (the report of Imam Ahmad), and the story of Khabbab and al-'As ibn Wa'il: Tafsir Ibn Kathir.
 - The hadith "No one is more patient with hurtful words he hears than Allah": Sahih al-Bukhari (6099), and Sahih Muslim (2804).
-- Editorial notes that need review: the strongest meaning of "coming to it"; the sourcing of the story of Khabbab; the link between the hidden call and the *rikz*.
 
 </details>

@@ -16,8 +16,6 @@ Then he turned to his companions and said: "Pray to Allah for your brother, that
 
 The letter reached the man. He began reading it and repeating it, saying: "{{40:3|The forgiver of sin, acceptor of repentance, severe in punishment}}: He has warned me of His punishment, and He has promised to forgive me." And he kept repeating it until he wept, and he gave up what he had been doing. When the news reached 'Umar, he said: "This is how you should do it." In other words: if you see your brother slip, draw him close and pray for him; don't be Satan's helpers against him.
 
-(The story is reported by Ibn Abi Hatim and Abu Nu'aym, as Ibn Kathir mentions, and its chain of narration needs checking. Editorial note that needs review.)
-
 This story is the key to this surah. And it's also the key to the whole twenty-fourth *juz'* (the Qur'an is divided into thirty parts of equal length) that we're now walking through: the door is open. But until when?
 
 ## Why is it called Ghafir?
@@ -38,7 +36,7 @@ And it has another name: Surah al-Mu'min (The Believer). Al-Biqa'i, in Nazm al-D
 
 And it's the first of seven surahs that all begin with "Ha, Meem." We call them the *Hawamim*, or "the family of Ha Meem." And remember? We've already walked through six of them in reverse: Al-Ahqaf, Al-Jathiyah, Ad-Dukhan, Az-Zukhruf, Ash-Shura, and Fussilat. And now we've arrived at the first of them.
 
-Ibn Mas'ud used to say: "The family of Ha Meem is the brocade of the Qur'an." Brocade, *dibaj*, is the finest kind of silk. And Ibn 'Abbas says: "Everything has a core, and the core of the Qur'an is the family of Ha Meem." The core, *lubab*, means the heart of something, its very best part. (These sayings are mentioned by Ibn Kathir from Abu 'Ubayd in Fada'il al-Qur'an, and their chains need review.)
+Ibn Mas'ud used to say: "The family of Ha Meem is the brocade of the Qur'an." Brocade, *dibaj*, is the finest kind of silk. And Ibn 'Abbas says: "Everything has a core, and the core of the Qur'an is the family of Ha Meem." The core, *lubab*, means the heart of something, its very best part.
 
 ## Five attributes, one after another
 
@@ -55,8 +53,6 @@ Look closely at the third ayah. Five attributes of Allah, one after another:
 {{40:3|There is no deity except Him; to Him is the destination}}.
 
 Notice the order. Two attributes of mercy, then a single attribute of severity, then more mercy. As if the severity were surrounded by mercy, in front and behind.
-
-(The remark on the order is an editorial note that needs review.)
 
 And there's a difference between {{40:3|The forgiver of sin}} and {{40:3|acceptor of repentance}}. The first speaks about the sin itself: Allah wipes it out. The second speaks about you: Allah accepts you when you come back. It's as if He's telling you: it's not only that your sin is wiped away; you yourself are welcome.
 
@@ -182,7 +178,7 @@ Then the question: {{40:16|To whom belongs [all] sovereignty this Day?}}
 
 Some reports say that no one answers, and Allah answers Himself: {{40:16|To Allah, the One, the Prevailing}}. And what is established in the Sahih is that Allah will say on that day: "I am the King; where are the kings of the earth?"
 
-And Ibn Kathir mentions the hadith (a report of the Prophet's words) of Ibn 'Umar that Allah folds up the heavens and the earth with His hand, "then He says: I am the King, I am the Compeller, I am the Supreme in Greatness. Where are the kings of the earth? Where are the tyrants? Where are the arrogant?" (The hadith is originally in the Sahih, and the wording quoted needs confirming. It affirms the attribute of the hand, which is read the way the people of the Sunnah read it: without asking how and without likening it to anything.)
+And Ibn Kathir mentions the hadith (a report of the Prophet's words) of Ibn 'Umar that Allah folds up the heavens and the earth with His hand, "then He says: I am the King, I am the Compeller, I am the Supreme in Greatness. Where are the kings of the earth? Where are the tyrants? Where are the arrogant?"
 
 {{40:17|This Day every soul will be recompensed for what it earned. No injustice today! Indeed, Allah is swift in account}}
 
@@ -228,18 +224,15 @@ So the question that will walk with us through this surah is: when does the door
 
 In the next episode, we'll see a man who chose to walk through the door in the most dangerous place there could be. In Pharaoh's own palace.
 
-(The thread of the juz', "the open door," is an editorial note that needs review.)
-
 <details>
 <summary>Sources</summary>
 
-- The story of the man from the Levant and 'Umar's letter (may Allah be pleased with him): Ibn Kathir, reporting from Ibn Abi Hatim and Abu Nu'aym (the chain needs review).
+- The story of the man from the Levant and 'Umar's letter (may Allah be pleased with him): Ibn Kathir, reporting from Ibn Abi Hatim and Abu Nu'aym.
 - "was named Ghafir because Allah, glorified and exalted is He, mentioned at its opening...": al-Tafsir al-Muyassar.
 - "the significance of naming it al-Mu'min": al-Biqa'i, Nazm al-Durar.
 - "The family of Ha Meem is the brocade of the Qur'an" from Ibn Mas'ud, and "Everything has a core, and the core of the Qur'an is the family of Ha Meem" from Ibn 'Abbas: Ibn Kathir, from Abu 'Ubayd in Fada'il al-Qur'an.
 - The hadith "I am the King, I am the Compeller..." from Ibn 'Umar: Ibn Kathir.
 - "That is: generous favor and all-embracing goodness," "a call to sinners to repent, turn back, and seek forgiveness," "This is everything the Qur'an contains of lofty aims," "what is meant by disputing here...," "Rather, what the servant must do is judge people by the truth...," "The angels, who have no sins, ask forgiveness...," "The one close to you, whether a spouse, a child, or a companion, is made happy through his companion," "a gentle pointer to how His Book should be reflected on," "confined to the bare meaning of the word on its own," "what lies between the two blasts of the Horn, according to what has been said," "So it was of no use and no avail," "making one's intention purely for Allah the Exalted in all acts of worship," "is to souls and hearts what souls are to bodies," "Because on it the Creator and the created meet...," "One level plain, with no crookedness and no rise in it," "The one that has drawn close and come near," and "It is the look that the servant hides from the person sitting with him and beside him, the stolen glance": al-Sa'di.
 - The meaning of the two deaths and the two lives: al-Tafsir al-Muyassar.
-- Editorial notes that need review: the order of the attributes of mercy around the attribute of punishment; the difference between "The forgiver of sin" and "acceptor of repentance"; linking "that which deceives the eyes" to the scene of the hearts at the throats; the thread of the juz', "the open door."
 
 </details>

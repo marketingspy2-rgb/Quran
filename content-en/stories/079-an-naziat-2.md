@@ -85,6 +85,5 @@ But first: if your whole life were {{79:46|an afternoon or a morning thereof}}, 
 - The meaning of "an afternoon or a morning thereof": al-Muyassar.
 - The link to Surah 'Abasa, and the link to Surah An-Naba', "the Day that the Spirit... will stand": al-Biqa'i, Nazm al-Durar.
 - The hadith "I and the Hour were sent like these two": Sahih al-Bukhari (4936) and Muslim (2951), given in meaning.
-- Following the word "strove" between 'Abasa and An-Nazi'at, "transgressed" between Pharaoh and "so as for he who transgressed," the contrast between "extracted its brightness" and "an afternoon or a morning thereof," and between the soul being pulled out at the start of the surah and its end: editorial note, needs review.
 
 </details>

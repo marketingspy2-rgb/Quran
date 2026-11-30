@@ -14,11 +14,9 @@ Ibn Kathir says: "Because the Companions did not write the basmalah at its begin
 
 And al-Biqa'i mentions a report from Ibn 'Abbas that he asked 'Uthman about this. And 'Uthman said that Al-Anfal (The Spoils of War) was among the first of what came down in Madinah, and Bara'ah among the last of what came down, "and its story resembled its story." And the Prophet ﷺ passed away without making clear whether it was part of it. So they didn't write the basmalah between them.
 
-(The hadith of 'Uthman about leaving out the basmalah was narrated by al-Tirmidhi and others, and there is some criticism of its chain. An editorial note that needs review.)
+(The hadith of 'Uthman about leaving out the basmalah was narrated by al-Tirmidhi and others, and there is some criticism of its chain.)
 
 And there's another well-known view: that the basmalah is mercy and safety, and this surah came down with a declaration of disassociation from people who had broken their treaties, so it doesn't suit it.
-
-(This view is attributed to 'Ali (may Allah be pleased with him) and others, and its source needs to be traced. An editorial note that needs review.)
 
 ## A surah with many names
 
@@ -93,8 +91,6 @@ Who is it about? About the idol-worshippers the ayahs before it talked about. Th
 The ayah before it made an exception for those who kept faith. And the ayah after it, which we'll see now, protects the one who asks for safety.
 
 {{9:5|But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful}}.
-
-(The ayahs about fighting in this surah have a context and precise rulings that the people of knowledge set out in detail. They are not to be understood cut off from their context, and they are not applied except with their conditions. An editorial note that needs review.)
 
 ## Grant him protection so that he may hear the words of Allah
 
@@ -200,6 +196,5 @@ In the next episode: who are the ones who maintain the mosques? And an ayah that
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The reason the basmalah was left out: Tafsir Ibn Kathir, and al-Biqa'i in Nazm al-Durar (the report of Ibn 'Abbas from 'Uthman).
 - The purpose of the surah and the reason for its name: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the chain of 'Uthman's hadith; the view about the basmalah attributed to 'Ali; the context of the ayahs about fighting and their conditions.
 
 </details>

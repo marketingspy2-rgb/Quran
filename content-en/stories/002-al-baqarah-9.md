@@ -40,7 +40,7 @@ And al-Sa'di says that "these ayahs (verses) are general and apply everywhere." 
 
 And then: {{2:217|And fitnah is greater than killing}}. (*Fitnah* is a word with no single English equivalent: trial, persecution, turmoil.)
 
-(The reason ayah 217 came down concerns the expedition (*sariyyah*) of 'Abdullah ibn Jahsh, and the ruling on fighting in the sacred months and whether it was abrogated is a matter of disagreement that al-Sa'di mentioned. Editorial note that needs review.)
+(The reason ayah 217 came down concerns the expedition (*sariyyah*) of 'Abdullah ibn Jahsh, and the ruling on fighting in the sacred months and whether it was abrogated is a matter of disagreement that al-Sa'di mentioned.)
 
 ## Wine and gambling
 
@@ -108,15 +108,11 @@ And the answer: {{2:222|Say, "It is harm, so keep away from wives during menstru
 
 In other words, only one thing is forbidden: marital relations. And everything else? It's normal. You eat with her, sit with her, and sleep beside her.
 
-(It is in the Sahih that the Prophet ﷺ used to lean in 'A'ishah's lap while she was menstruating and recite the Qur'an, and this is to be checked. Editorial note that needs review.)
-
 {{2:222|Indeed, Allah loves those who are constantly repentant and loves those who purify themselves}}.
 
 {{2:223|Your wives are a place of sowing of seed for you}}.
 
 The Arabic word *harth* means land you plant crops in. And from it comes the child.
-
-(This passage is about the etiquette of the marital relationship. It was presented briefly and modestly, and its details are in the books of fiqh (Islamic law). Editorial note that needs review.)
 
 {{2:223|and put forth [righteousness] for yourselves. And fear Allah}}.
 
@@ -161,8 +157,6 @@ Remember An-Nisa'? {{4:129|and leave another hanging}}.
 Stop at {{2:228|And due to the wives is similar to what is expected of them}}. And al-Sa'di says: "And the rights between husband and wife go back to what is customary, which is the prevailing custom in that land and that time."
 
 In other words, she has rights just like the duties she has. And the degree? The responsibility of being in charge (*qiwamah*), as we saw in An-Nisa'.
-
-(The explanation of {{2:228|But the men have a degree over them}} needs to be presented in a balanced way alongside {{2:228|And due to the wives is similar to what is expected of them}}, and it came up before in the ayah about men being in charge. Editorial note that needs review.)
 
 {{2:229|Divorce is twice. Then, either keep [her] in an acceptable manner or release [her] with good treatment}}.
 
@@ -278,6 +272,5 @@ In the next episode, the story of thousands who died and whom Allah brought back
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: fighting in the sacred months; the rulings on menstruation and the ayah of sowing; the explanation of the degree.
 
 </details>

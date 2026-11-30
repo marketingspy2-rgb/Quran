@@ -158,8 +158,6 @@ Eyes cannot take Him in completely.
 
 Al-Sa'di says: "So denying perception does not deny seeing; rather, it affirms it by implication." In other words, the believers will see their Lord in Paradise, but they will not take Him in completely.
 
-(The question of seeing Allah and the meaning of "perceiving" is one of the questions of belief, and al-Sa'di's view, which is the view of Ahl al-Sunnah, has been followed. An editorial note that needs review.)
-
 {{6:104|There has come to you enlightenment from your Lord. So whoever will see does so for [the benefit of] his soul, and whoever is blind [does harm] against it}}.
 
 ## And do not insult
@@ -250,6 +248,5 @@ In the next episode: {{6:122|And is one who was dead and We gave him life}}. And
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the question of seeing Allah and the meaning of "perceiving".
 
 </details>

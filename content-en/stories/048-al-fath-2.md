@@ -176,7 +176,7 @@ And here you understand {{48:26|imposed upon them the word of righteousness}}. E
 
 So what is "the word of righteousness" (*kalimat al-taqwa*)?
 
-Ibn Kathir reports a hadith in al-Tirmidhi that the Prophet ﷺ said it is: "There is no deity except Allah (*la ilaha illa Allah*)." (Al-Tirmidhi called it *gharib*, a hadith reported through a single narrow chain, so its chain is an editorial note that needs review.)
+Ibn Kathir reports a hadith in al-Tirmidhi that the Prophet ﷺ said it is: "There is no deity except Allah (*la ilaha illa Allah*)."
 
 And al-Sa'di says: "It is 'There is no deity except Allah' and its rights; He bound them to fulfill them."
 
@@ -234,7 +234,7 @@ And the final parable: the plant. A small seed, and out of it come small shoots.
 
 Al-Sa'di says this is a parable of the Companions. They started out few. Then new people came, "and the young, and those whose Islam came later, caught up with the elder who came first, and backed him up and helped him."
 
-And Ibn Kathir says about them: "It is enough for them that Allah has praised them and is pleased with them." (The virtue and standing of the Companions is a matter of creed; editorial note, needs review.)
+And Ibn Kathir says about them: "It is enough for them that Allah has praised them and is pleased with them."
 
 ## Where have we got to?
 
@@ -263,6 +263,5 @@ And in Surah Muhammad there's a question that seems aimed at every heart: {{47:2
 - The release of the eighty ("and he took them without a fight, and spared their lives"): Muslim, from Anas.
 - "We have not come to fight anyone; rather, we have come to perform 'umrah": al-Bukhari.
 - The link between Surah Muhammad and Al-Fath ("good news for those who strive... of triumph and victory"): al-Biqa'i (Nazm al-Durar).
-- Editorial notes that need review: the chain of the hadith on "the word of righteousness"; the virtue of the Companions and how it is presented.
 
 </details>

@@ -58,8 +58,6 @@ The same Qur'an. For the believer, a cure. For the one who turns away, blindness
 
 Like the sun. If your eyes are healthy, it lights up the road for you. If your eyes are diseased, it blinds you.
 
-(The comparison of the Qur'an to the sun is my own. Editorial note that needs review.)
-
 And {{41:44|Those are being called from a distant place}}. It's as if they're standing very, very far away. You call out to them, and all they hear is a sound, without understanding the words.
 
 ## Moses too
@@ -103,8 +101,6 @@ Think about that: every date on every palm tree in the world. Every grape. Every
 And {{41:47|nor does a female conceive or give birth except with His knowledge}}. Every pregnancy. Every birth. Human or animal.
 
 Remember Ash-Shura? {{42:49|He gives to whom He wills female [children], and He gives to whom He wills males}}. The same knowledge.
-
-(The comment that the juz' begins at the ayah {{41:47|To him [alone] is attributed knowledge of the Hour}} follows the well-known division of the mushaf. Editorial note that needs review.)
 
 ## Man
 
@@ -220,8 +216,6 @@ Fussilat: 'Utbah listened, but didn't follow. Quraysh said: don't listen. And th
 
 The answer to "who do you follow?" comes down to two things: say "My Lord is Allah," and stand firm.
 
-(The thread of the juz' and its summary is an editorial note that needs review.)
-
 ## What next?
 
 The next juz', the twenty-fourth, we'll come into from its end: from Surah Ghafir (The Forgiver).
@@ -239,6 +233,5 @@ And in it is the story of a man from Pharaoh's people. A man who was in Pharaoh'
 - The two meanings of "We will show them Our signs in the horizons and within themselves," and "What man is made up of, and what is in him and on him...": Ibn Kathir.
 - "Making known that knowledge is only what was chosen by the One who encompasses all things": al-Biqa'i, Nazm al-Durar.
 - The opening of Surah Ghafir: the text of the Qur'an.
-- Editorial notes that need review: the comparison of the Qur'an to the sun; the start of the twenty-fifth juz' at "To him [alone] is attributed knowledge of the Hour"; the summary of the juz' thread, "Who do you follow?"; the pointer to Ghafir and the believer from Pharaoh's family.
 
 </details>

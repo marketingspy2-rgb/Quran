@@ -148,6 +148,5 @@ But before that: if you could take account of yourself tonight, before "the Grea
 - "One after the other" (Ibn Mas'ud, Ibn 'Abbas and Mujahid), "ruined" (Ibn 'Abbas), "The wind began to strike one of them against the ground...," "retaining and hearing" (Ibn 'Abbas), "It understood from Allah..." (Qatadah), and the saying of 'Umar ("Take account of yourselves...," narrated by Ibn Abi al-Dunya): Ibn Kathir.
 - The report of the three presentations as the words of Ibn Mas'ud (al-Tabari), and narrated as the words of the Prophet from Abu Musa (Ahmad, Ibn Majah and al-Tirmidhi) with a weak chain: Ibn Kathir, and Mawsu'at al-Tafsir al-Ma'thur (the Encyclopedia of Transmitted Tafsir).
 - Linking Al-Ma'arij to Al-Haqqah ("as a reminder that it must come and there is no escaping it"): al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: reading the threefold repetition as a style that stirs curiosity; and drawing attention to "one" in the blast and the blow.
 
 </details>

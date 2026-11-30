@@ -128,8 +128,6 @@ And here there's a lovely touch: Islam didn't throw this boy away. It didn't say
 
 Then comes mercy: {{33:5|And there is no blame upon you for that in which you have erred}}. In other words, if your tongue slipped and you called him by the name of the man who adopted him, out of habit, there's nothing against you. Al-Sa'di says: "If the tongue of one of you runs ahead and calls him after the one who adopted him, he is not held to account for that." What you are held to account for is {{33:5|what your hearts intended}}.
 
-(Note: the ayah doesn't forbid you from raising an orphan, being good to him, and having him live in your home. That is one of the greatest of deeds. What is forbidden is changing his lineage and attributing him to yourself. The fiqh details of sponsorship and fostering need review by a specialist. An editorial note that needs review.)
-
 ## Closer to you than yourself
 
 {{33:6|The Prophet is more worthy of the believers than themselves, and his wives are [in the position of] their mothers. And those of [blood] relationship are more entitled [to inheritance] in the decree of Allah than the [other] believers and the emigrants, except that you may do to your close associates a kindness [through bequest]. That was in the Book inscribed}}
@@ -225,6 +223,5 @@ That is what we'll see at the Trench.
 - "urging truthfulness, in sincerity, in turning to the Creator without paying any regard at all to created beings": al-Biqa'i, Nazm al-Durar (the beginning of Surah Al-Ahzab).
 - The ayah "Among the believers are men true to what they promised Allah": Al-Ahzab 23.
 - The story of Zayd ibn Harithah (his kidnapping and sale, Khadijah's (may Allah be pleased with her) gift of him, his freeing and adoption): from the books of sirah; needs documenting with a specific source.
-- Editorial notes that need checking: the limits of sponsorship and fostering compared with adoption; the "one with two hearts" report through al-'Awfi, whose chain has been criticized; the claim that Zayd is the only Companion mentioned by name in the Qur'an (well known, needs documenting).
 
 </details>

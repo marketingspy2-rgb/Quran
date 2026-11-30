@@ -64,7 +64,7 @@ In other words, the ayah is saying: if there were no one to stop the oppressor, 
 
 And al-Sa'di says: "So this shows that jihad is prescribed to repel the aggressor and the one who does harm, and that it is sought for the sake of something else."
 
-In other words, fighting in Islam isn't a goal in itself; it's a means to something else. And al-Sa'di says its aim is "establishing the religion of Allah," and repelling the disbelievers who started the aggression against the believers, "from their wrongdoing and their aggression," so that people can worship Allah in safety. (The rulings of jihad, its details, its conditions, and that it belongs to those in authority, are a wide chapter of fiqh (Islamic law): an editorial note that needs review.)
+In other words, fighting in Islam isn't a goal in itself; it's a means to something else. And al-Sa'di says its aim is "establishing the religion of Allah," and repelling the disbelievers who started the aggression against the believers, "from their wrongdoing and their aggression," so that people can worship Allah in safety.
 
 {{22:40|And Allah will surely support those who support Him. Indeed, Allah is Powerful and Exalted in Might}}.
 
@@ -182,7 +182,7 @@ The revelation is preserved. And al-Sa'di says that what Satan throws in "is not
 
 And there's a famous story that many scholars of tafsir mention at this ayah, called "the story of the cranes" (*al-gharaniq*). And Ibn Kathir, after mentioning it, said: "But it comes through chains that are all *mursal* (reports missing the Companion in their chain), and I have not seen it with a connected chain from any authentic route."
 
-And the scholars differed about it greatly. Some rejected it completely, and some said it has a basis. And we won't tell it here, because its chain is weak according to many scholars, and the established foundation is that Allah protected His Prophet ﷺ in conveying the message. (The story of the cranes is a big issue; al-Sa'di mentioned it, and Ibn Kathir declared its chains weak; it needs careful review before publishing: an editorial note that needs review.)
+And the scholars differed about it greatly. Some rejected it completely, and some said it has a basis. And we won't tell it here, because its chain is weak according to many scholars, and the established foundation is that Allah protected His Prophet ﷺ in conveying the message.
 
 So, why does Allah let Satan throw things in?
 
@@ -231,6 +231,5 @@ In the last episode, you'll see the fly. A single fly. And from it you'll learn 
 
 - Ibn Kathir's words on the story of the cranes, "But it comes through chains that are all mursal...": Tafsir al-Qur'an al-'Azim.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the rulings of jihad and its conditions; the story of the cranes (al-Sa'di mentioned it, Ibn Kathir declared it weak, and the disagreement over it is great); the example of doubts online.
 
 </details>

@@ -58,7 +58,7 @@ And it's as if the question is saying: after all you've seen, what makes you den
 
 And al-Sa'di asks along with you: "Does His wisdom require that He leave creation to no purpose, not commanded, not forbidden, not rewarded and not punished?" In other words, can it make sense that the oppressor and the oppressed end up with the same ending? And Ibn Kathir says that part of His justice is "that He will establish the Resurrection, and give the one who was wronged in this world justice from the one who wronged him." Every wronged person who didn't get their right here will get it there.
 
-And it's reported that the Prophet said: when one of you recites the end of At-Tin, "let him say: Yes indeed, and I am one of those who bear witness to that." (The grading of this hadith needs confirming.) And in al-Bukhari and Muslim, al-Bara' ibn 'Azib heard the Prophet recite this surah on a journey, and he said: "I have never heard anyone with a more beautiful voice or recitation than his."
+And it's reported that the Prophet said: when one of you recites the end of At-Tin, "let him say: Yes indeed, and I am one of those who bear witness to that." And in al-Bukhari and Muslim, al-Bara' ibn 'Azib heard the Prophet recite this surah on a journey, and he said: "I have never heard anyone with a more beautiful voice or recitation than his."
 
 Now put the beginning of the surah next to its end. It started with Allah swearing to you: by the fig, by the Mount, and by Makkah. And it ended with Allah asking you: {{95:8|Is not Allah the most just of judges}}? At the beginning, He is the one assuring you. And at the end, you are the one who answers.
 
@@ -76,7 +76,6 @@ But first: if you really were created in the finest form, what is it that's drag
 - Its name "Surah Wat-Tin," its being Makkan according to most, and "Islam is the fitrah": Ibn 'Ashur.
 - "the most perfect of His creation and what He perfected him with" on the link to Surah Ash-Sharh: al-Biqa'i, Nazm al-Durar.
 - The Prophet ﷺ reciting it on a journey: al-Bukhari (4952) and Muslim (464).
-- "let him say: Yes indeed, and I am one of those who bear witness to that": mentioned by Ibn Kathir from Abu Hurayrah. (Its grading needs confirming.)
-- The parallel between the oath at its beginning and the question at its end: an editorial note that needs review.
+- "let him say: Yes indeed, and I am one of those who bear witness to that": mentioned by Ibn Kathir from Abu Hurayrah.
 
 </details>

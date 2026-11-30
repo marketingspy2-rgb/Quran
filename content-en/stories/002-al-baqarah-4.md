@@ -228,8 +228,6 @@ Two angels. In Babylon, in Iraq. Al-Sa'di says: "Magic was sent down to them as 
 
 Before they teach anyone, they warn him: look, we are a test. Don't disbelieve.
 
-(About Harut and Marut there are well-known reports taken from the Children of Israel (*Isra'iliyyat*) about their sinning and the story of al-Zuhrah, and they are not authentic, so they were not mentioned. And whether they were angels or something else is a matter the scholars of tafsir discussed, and al-Sa'di's view was followed. Editorial note that needs review.)
-
 {{2:102|And [yet] they learn from them that by which they cause separation between a man and his wife}}.
 
 See what the greatest harm of magic is: it separates a husband from his wife. And al-Sa'di says: "Even though the love between husband and wife cannot be compared with the love between any others."
@@ -239,8 +237,6 @@ See what the greatest harm of magic is: it separates a husband from his wife. An
 And this sentence is for you, if you're afraid of magic or of the evil eye. No one can harm you except by Allah's permission. Al-Sa'di says that all causes "follow the decree and predestination; they are not independent in their effect."
 
 Don't live in fear. Protect yourself with the words of remembrance (*adhkar*), and put your trust in Allah.
-
-(The reality of magic is established according to Ahl al-Sunnah, as al-Sa'di mentioned, as is the prohibition of learning it and of going to sorcerers, and presenting it needs a balance that doesn't plant obsessive fears. Editorial note that needs review.)
 
 {{2:102|But the Children of Israel certainly knew that whoever purchased the magic would not have in the Hereafter any share}}.
 
@@ -253,6 +249,5 @@ In the next episode: {{2:106|We do not abrogate a verse}}. And Abraham and Ishma
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Explaining "their hearts absorbed the calf" as love soaking in like dye: al-Zamakhshari, al-Kashshaf.
-- Editorial notes that need review: the story of Harut and Marut; how the rulings on magic are presented.
 
 </details>

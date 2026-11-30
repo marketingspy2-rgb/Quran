@@ -148,8 +148,6 @@ And the home of the Hereafter? It's for the one who never wants any of that.
 
 And remember al-Biqa'i in the first episode? He said the aim of the surah is "humility before Allah." This is that ayah.
 
-(Note: linking "exalted himself in the land" in ayah 4 with "do not desire exaltedness upon the earth" in ayah 83 comes from reflection. An editorial note that needs review.)
-
 {{28:84|Whoever comes [on the Day of Judgement] with a good deed will have better than it}}.
 
 And al-Sa'di notices the word "comes": "He made it a condition that the doer bring it; because he might do it, but something might accompany it that makes it unacceptable from him, or cancels it."
@@ -166,15 +164,13 @@ What is this "place of return"? Ibn Kathir mentions from Ibn 'Abbas (may Allah b
 
 And it is narrated from al-Dahhak (and the chain of this report is weak): "When the Prophet ﷺ left Makkah and reached al-Juhfah, he longed for Makkah, so Allah sent down to him: {{28:85|Indeed, [O Muhammad], He who imposed upon you the Qur'an will take you back to a place of return}}, to Makkah."
 
-Imagine. Makkah is the Prophet's home town, which he loves, and his own people are the ones who drove him out of it. And the ayah gives him good news: you'll go back to it. And what is firmly established in al-Bukhari is that Ibn 'Abbas explained the "place of return" as Makkah.
+Imagine. Makkah is the home town of the Prophet ﷺ, which he loves, and his own people are the ones who drove him out of it. And the ayah gives him good news: you'll go back to it. And what is firmly established in al-Bukhari is that Ibn 'Abbas explained the "place of return" as Makkah.
 
 And eight years later, he went back as a conqueror.
 
 Al-Sa'di explains it with another meaning: that the place of return is the Day of Resurrection: "Rather, He will certainly bring you back to a place of return where those who do good are rewarded for their good."
 
 And the two meanings don't contradict each other.
-
-(Note: al-Dahhak's saying that it came down at al-Juhfah needs its chain verified. An editorial note that needs review.)
 
 ## The start of the surah and its end
 
@@ -193,8 +189,6 @@ The same word. *Radd* (رادّ), "the one who brings back." Saheeh Internationa
 Moses went back to his mother. And he went back to Egypt after he had fled from it. And the Prophet ﷺ went back to Makkah after he had left it.
 
 As if the surah is saying to everyone who left a place they love, or lost something they love: Allah won't let you be lost. He may bring it back to you, or He may give you something better in its place, and He knows best what is right for you.
-
-(Note: the link between "We will return him to you" and "will take you back to a place of return" is mentioned by some later scholars of tafsir, and it has not been quoted word for word here from the relied-upon sources. An editorial note that needs review.)
 
 ## Everything will be destroyed except His Face
 
@@ -248,6 +242,5 @@ In other words, the exact opposite of Qarun. Qarun had a blessing, and he said: 
 - Ibn 'Abbas's saying "to Makkah," and al-Dahhak's saying about al-Juhfah: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "With the emphatic promise that He will show His signs, and they will be recognized": al-Biqa'i, Nazm al-Durar (the opening of Surah Al-Qasas).
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the link between ayah 4 and ayah 83; the chain of al-Dahhak's saying; the link between "We will return him" and "will take you back"; the attribute of the Face in ayah 88 is kept on its apparent meaning without figurative interpretation, as is the method of Ahl al-Sunnah.
 
 </details>

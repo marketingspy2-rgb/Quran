@@ -140,11 +140,11 @@ The angels heard [[2:30|Indeed, I know that which you do not know]] and fell sil
 
 [[2:31]]
 
-The first act mentioned for Adam after he was created isn't that he walked, or that he ate. The very first thing: he learned. [[2:31|And He taught Adam the names - all of them]]. And the teacher is Allah.
+The first act mentioned for Adam (peace be upon him) after he was created isn't that he walked, or that he ate. The very first thing: he learned. [[2:31|And He taught Adam the names - all of them]]. And the teacher is Allah.
 
 What are the names? Al-Sa'di says: "That is, the names of things and of what is named by them; so He taught him the name and the thing named." In other words, not a list of words for him to memorize and that's that. He taught him the word and the thing behind it. This is a mountain and this is its name; this is a tree and this is its name. And the words [[2:31|all of them]] shut out any exception. Ibn 'Ashur sees a wider meaning in this teaching: that Allah created in him the power of speech "and made him able to lay down language." In other words, the ability itself, to see something, give it a name and pass it on to someone else, is part of what your father learned that day. And Surah Ar-Rahman counts it among the very first blessings: [[55:3-4]].
 
-And if you go to the first ayahs revealed to the Prophet, you find the same meaning coming back: [[96:4-5]]. Your father's first lesson was being taught, and the first revelation to the last prophet was about teaching. It's one thread, from the first human being to the last of the messages.
+And if you go to the first ayahs revealed to the Prophet ﷺ, you find the same meaning coming back: [[96:4-5]]. Your father's first lesson was being taught, and the first revelation to the last prophet was about teaching. It's one thread, from the first human being to the last of the messages.
 
 Think about it for a moment. You're reading these lines right now and understanding them because you have names. Fear has a name, longing has a name, and your mother has a name. If we took the names out of your head, you'd have no way left to think, or to pray, or to apologize, or to tell someone you love them. All human knowledge begins with a name.
 
@@ -176,7 +176,7 @@ And the end of the ayah has a phrase you might pass over quickly, though it's he
 
 :: The command to prostrate, the one who refused, and the argument he made.
 
-The test was over, and Adam's virtue was clear. And now comes the command the angels had been waiting for ever since they were told [[38:72|then fall down to him in prostration]]:
+The test was over, and the virtue of Adam (peace be upon him) was clear. And now comes the command the angels had been waiting for ever since they were told [[38:72|then fall down to him in prostration]]:
 
 [[2:34]]
 
@@ -340,7 +340,7 @@ And Iblees went out. But he still had a score to settle with the one who, as he 
 
 :: Adam and his wife dwelling in Paradise, the one prohibition, and how the enemy got in to them.
 
-Iblees was expelled, and Adam was told something entirely different. Look how Al-A'raf sets the two speeches one after the other: one is told "get out," and the other is told "dwell":
+Iblees was expelled, and Adam (peace be upon him) was told something entirely different. Look how Al-A'raf sets the two speeches one after the other: one is told "get out," and the other is told "dwell":
 
 [[7:19]]
 

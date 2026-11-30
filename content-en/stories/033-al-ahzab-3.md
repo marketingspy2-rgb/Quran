@@ -141,8 +141,6 @@ After the prohibition comes a command to do good: prayer, zakah, and obeying All
 
 Ibn Kathir says: "He first forbade them evil, then commanded them to do good."
 
-(Note: the scholars differed over these commands: are they specific to the wives of the Prophet ﷺ because of their station, or do they include all women? Al-Tafsir al-Muyassar, a concise modern tafsir, says it is "an address to the believing women of every age." The details of fiqh, such as the limits of going out for a need or for work, need review by a specialist. An editorial note that needs review.)
-
 Then comes a famous sentence: {{33:33|Allah intends only to remove from you the impurity [of sin], O people of the [Prophet's] household, and to purify you with [extensive] purification}}.
 
 *Rijs*, "impurity," means harm, filth and evil. Al-Sa'di says that all these commands are not there to make life narrow for them, but rather "so that your souls may be purified, your character cleansed, your deeds made good, and your reward made great by it."
@@ -154,8 +152,6 @@ Ibn Kathir says: "This is an explicit text that the wives of the Prophet ﷺ are
 But he also says that there are hadiths that "show that what is meant is wider than that." And he mentions the hadith of 'A'ishah in Sahih Muslim: the Prophet ﷺ went out one morning wearing a cloak, and al-Hasan came, and he brought him in under it with him, then al-Husayn, then Fatimah, then 'Ali, and then he recited this ayah.
 
 So Ibn Kathir's conclusion: the people of the household include his wives, and they include 'Ali, Fatimah, al-Hasan and al-Husayn. And he says: "Then, what no one who reflects on the Qur'an doubts is that the wives of the Prophet ﷺ are included" in the ayah.
-
-(This is a point on which there is a well-known disagreement between different groups, and presenting it needs care and balance. An editorial note that needs review.)
 
 ## Revelation in your houses
 
@@ -225,6 +221,5 @@ The next episode holds the hardest test in the surah. A test for the Prophet ﷺ
 - "He first forbade them evil, then commanded them to do good," "This is an explicit text that the wives of the Prophet ﷺ are included among the people of the household here, because they are the reason this ayah came down," "show that what is meant is wider than that," the hadith of the cloak from 'A'ishah (Muslim), "Then, what no one who reflects on the Qur'an doubts is that the wives of the Prophet ﷺ are included," "And remember this blessing that you were singled out for among all people: that revelation comes down in your houses and not among the rest of the people," and the hadith of Umm Salamah "Why are we not mentioned in the Qur'an the way men are mentioned?" and "O people, Allah says: Indeed, the Muslim men and Muslim women, the believing men and believing women" (Ahmad and al-Nasa'i, and its chain is authentic (sahih), as stated in Mawsu'at al-Tafsir al-Ma'thur): Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "an address to the believing women of every age": al-Tafsir al-Muyassar (ayah 33).
 - The ayah "And speak to him with gentle speech": Surah Ta-Ha 44.
-- Editorial notes that need checking: whether the commands of ayah 33 are general or specific; presenting the question of the people of the household in a balanced way; describing the Prophet's house ﷺ as one where no fire was lit (well known from the hadith of 'A'ishah, needs documenting); the reason behind 'A'ishah's request that he not tell the others (the writer's reflection).
 
 </details>

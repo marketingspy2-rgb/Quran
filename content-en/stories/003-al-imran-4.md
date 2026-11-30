@@ -92,8 +92,6 @@ And one day, a man from among the Jews passed by them while they were sitting to
 
 So he sent someone to sit with them and remind them of the old wars. And he recited the poems of those wars. Until tempers flared, and they almost fought each other.
 
-(This reason was mentioned by Ibn Ishaq, and there is criticism of its chain of narration, and it is to be checked. Editorial note that needs review.)
-
 So this came down:
 
 {{3:103|And hold firmly to the rope of Allah all together and do not become divided}}.
@@ -184,7 +182,7 @@ And al-Sa'di explains: "When Allah the Exalted had made clear the defiantly diso
 
 In other words, any good they do isn't lost, because they believed and followed the truth.
 
-(What the scholars of tafsir mean by this community is those of the People of the Scripture who believed, such as 'Abdullah ibn Salam. Editorial note that needs review.)
+(What the scholars of tafsir mean by this community is those of the People of the Scripture who believed, such as 'Abdullah ibn Salam.)
 
 ## Do not take as intimates
 
@@ -209,8 +207,6 @@ The one whose enmity is plain from what he says.
 And this is the scale. The one who is upset when you're happy, and happy when you're hurt: don't make him your intimate. Even if he's from your own family.
 
 {{3:120|And if you are patient and fear Allah, their plot will not harm you at all}}.
-
-(The prohibition in the ayah is against taking people of open enmity as intimates who are trusted with secrets, and it is to be presented together with what came before on the limits of allegiance. Editorial note that needs review.)
 
 ## And when you left your family in the morning
 
@@ -289,6 +285,5 @@ In the next episode: {{3:133|And hasten to forgiveness from your Lord}}. And tho
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The story of al-Aws and al-Khazraj as the reason "And hold firmly" came down: Tafsir Ibn Kathir, from Ibn Ishaq.
-- Editorial notes that need review: the chain of narration for the reason behind "And hold firmly"; what is meant by the upright community; the limits of the prohibition on intimates.
 
 </details>

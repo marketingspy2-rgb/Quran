@@ -70,8 +70,6 @@ Notice the difference. The sun is *diya'*, "a shining light." And the moon is *n
 
 *Diya'* is a strong, brilliant light, and *nur* is calmer and softer. Ibn Kathir says: our Lord made them different so that they would not be confused with each other; each has its own job.
 
-(The difference between *diya'* and *nur* is mentioned by some scholars of tafsir and of the Arabic language, and the wording here is a reflection. An editorial note that needs review.)
-
 {{10:5|And determined for it phases}}. In other words, every night the moon has a shape. A crescent, then it grows until it becomes full, then it shrinks. And by this, we know the months.
 
 {{10:6|Indeed, in the alternation of the night and the day and [in] what Allah has created in the heavens and the earth are signs for a people who fear Allah}}.
@@ -282,8 +280,6 @@ And "extra" (*ziyadah*)? Al-Sa'di says: "It is looking at the noble Face of Alla
 
 Above Paradise itself. That you see your Lord.
 
-(The explanation of "the extra" as looking at the Face of Allah comes in an authentic (sahih) hadith in Muslim, and the quotation here is from al-Sa'di. An editorial note that needs review.)
-
 {{10:26|No darkness will cover their faces, nor humiliation}}. Their faces are full of light. No sadness in them.
 
 ## As if their faces are covered
@@ -327,6 +323,5 @@ In the next episode, questions. {{10:31|Say, "Who provides for you from the heav
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and why it is named after the people of Jonah: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the difference between *diya'* and *nur*; the hadith of "the extra."
 
 </details>

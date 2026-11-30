@@ -154,6 +154,5 @@ In the last episode, the surah comes back to the house once more. But this time 
 <summary>Sources</summary>
 
 - All the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
-- Editorial notes that need review: linking the promise of succession to authority with the historical reality (from al-Sa'di's words).
 
 </details>

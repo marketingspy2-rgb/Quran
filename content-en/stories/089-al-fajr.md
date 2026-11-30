@@ -101,7 +101,6 @@ But first: the last blessing that came to you, did you say about it: Allah honor
 - The dawn as "the sleepers rising from the lesser death," and the link to Surah Al-Ghashiyah: al-Biqa'i, Nazm al-Durar.
 - "There are no days in which righteous deeds are more beloved to Allah than these days": its origin is in al-Bukhari (969), and the wording is that of Abu Dawud (2438) and al-Tirmidhi (757); graded sahih (authentic) by al-Albani.
 - "Hell will be brought on that Day with seventy thousand reins": Sahih Muslim (2842).
-- The hadith of Jabir, "The odd is the day of 'Arafah, and the even is the day of sacrifice": Ahmad and al-Nasa'i. (Its grading needs confirming.)
-- Linking the orphan and the needy person in Al-Balad, and the contrast between "My Lord has honored me" and the honor at the end of the surah: an editorial note, needs review.
+- The hadith of Jabir, "The odd is the day of 'Arafah, and the even is the day of sacrifice": Ahmad and al-Nasa'i.
 
 </details>

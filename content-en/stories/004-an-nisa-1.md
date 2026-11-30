@@ -74,8 +74,6 @@ And al-Sa'di says: "It is only permitted for him if he feels safe from being unj
 
 Having more than one wife isn't a game. If you fear you won't be just, even if you're not sure, then one. And the justice meant here is in what is in your hands: spending on them, housing, and the nights you spend with each.
 
-(The rulings on polygyny and on "those your right hand possesses" need careful, balanced presentation. An editorial note that needs review.)
-
 ## Their bridal gifts graciously
 
 {{4:4|And give the women [upon marriage] their [bridal] gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease}}
@@ -160,8 +158,6 @@ And then a sentence that silences every objection:
 
 If it had been left to you to divide it, everyone would divide it the way he liked. And al-Sa'di says: "If the measuring of inheritance had been handed over to your minds and your choice, harm would have come about that only Allah knows."
 
-(The wisdom of {{4:11|for the male, what is equal to the share of two females}}: the scholars mention that it is tied to the man being responsible for providing and for the dowry, and not the woman, and this explanation is editorial and needs documenting. An editorial note that needs review.)
-
 ## And for you is half of what your wives leave
 
 {{4:12|And for you is half of what your wives leave if they have no child. But if they have a child, for you is one fourth of what they leave, after any bequest they [may have] made or debt. And for the wives is one fourth if you leave no child. But if you leave a child, then for them is an eighth of what you leave, after any bequest you [may have] made or debt. And if a man or woman leaves neither ascendants nor descendants but has a brother or a sister, then for each one of them is a sixth. But if they are more than two, they share a third, after any bequest which was made or debt, as long as there is no detriment [caused]. [This is] an ordinance from Allah, and Allah is Knowing and Forbearing}}
@@ -199,6 +195,5 @@ In the next episode: how to treat a woman. {{4:19|And live with them in kindness
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah, the reason for its name and its link with Uhud: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: polygyny and "those your right hand possesses"; the wisdom of "for the male, what is equal to the share of two females."
 
 </details>

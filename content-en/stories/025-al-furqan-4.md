@@ -100,7 +100,7 @@ Religion, life and honor. The three things that, if they collapse, society colla
 
 {{25:68-69|And whoever should do that will meet a penalty Multiplied for him is the punishment on the Day of Resurrection, and he will abide therein humiliated}}.
 
-And here al-Sa'di points out an important question of belief: abiding forever in the Fire is for the one who associates partners with Allah. As for the believer who kills or commits fornication, he says that "the texts of the Qur'an and the Prophet's Sunnah" have shown "that all the believers will come out of the Fire." (The question of abiding forever for those who commit major sins is one of the questions of creed, an editorial note that needs review.)
+And here al-Sa'di points out an important question of belief: abiding forever in the Fire is for the one who associates partners with Allah. As for the believer who kills or commits fornication, he says that "the texts of the Qur'an and the Prophet's Sunnah" have shown "that all the believers will come out of the Fire."
 
 ## Allah will replace their evil deeds with good
 
@@ -118,7 +118,7 @@ And not only does He forgive them. He replaces their evil deeds with good ones.
 
 What does that mean? Ibn Kathir mentions two views. The first, from Ibn 'Abbas (may Allah be pleased with him and his father): that they "were, before their faith, upon evil deeds, so Allah turned them away from that and changed them over to good deeds." In other words, their lives themselves are changed. The one who used to do evil starts doing good.
 
-And al-Sa'di mentions the second meaning as well. That the very evil deeds they did, if they repent of them, "are replaced with good deeds, as is the apparent meaning of the ayah." And he mentions that a hadith came about this, about a man whom Allah takes to account and replaces every evil deed with a good one, and the man says: "O my Lord! I have evil deeds that I don't see here." (Al-Sa'di mentions the hadith by its meaning, and its source and grading need documenting, an editorial note that needs review.)
+And al-Sa'di mentions the second meaning as well. That the very evil deeds they did, if they repent of them, "are replaced with good deeds, as is the apparent meaning of the ayah." And he mentions that a hadith came about this, about a man whom Allah takes to account and replaces every evil deed with a good one, and the man says: "O my Lord! I have evil deeds that I don't see here."
 
 Imagine. A man who was afraid of his sins. And then, when he saw that they had become good deeds, he started looking for the rest!
 
@@ -198,7 +198,7 @@ And do you remember the first episode? {{25:20|will you have patience}}? The sur
 
 {{25:75|and they will be received therein with greetings and [words of] peace}}.
 
-Do you remember {{25:63|they say [words of] peace}}? They answered the ignorant with peace in this world, so they will be welcomed with peace in Paradise. (This is a link between the two places, an editorial note that needs review.)
+Do you remember {{25:63|they say [words of] peace}}? They answered the ignorant with peace in this world, so they will be welcomed with peace in Paradise.
 
 And al-Sa'di closes their qualities with a long prayer, and in it is this sentence: "So we trust in nothing, our Lord, except Your mercy."
 
@@ -264,6 +264,5 @@ And with it we begin the eighteenth juz.
 - "Were, before their faith, upon evil deeds, so Allah turned them away from that and changed them over to good deeds": Ibn 'Abbas, quoted by Ibn Kathir in Tafsir al-Qur'an al-'Azim.
 - "When He, glory be to Him, closed that one with the vastness of dominion...": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: abiding forever for those who commit major sins (a question of creed); the hadith of evil deeds being replaced (needs documenting and grading); the meaning of *qurrat al-'ayn* (from the speech of the Arabs); the link between "they say [words of] peace" and "greetings and [words of] peace."
 
 </details>

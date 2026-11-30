@@ -114,7 +114,7 @@ And al-Sa'di mentions that Allah answered it: {{11:48|O Noah, disembark in secur
 
 {{23:31|Then We produced after them a generation of others}}.
 
-Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." (Many scholars of tafsir said they were 'Aad, the people of Hud, and al-Sa'di preferred Thamud because the shriek is mentioned: an editorial note that needs review.)
+Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story."
 
 And the same call: {{23:32|Worship Allah; you have no deity other than Him; then will you not fear Him}}.
 
@@ -162,7 +162,7 @@ If you see a valley after a flash flood, you'll see leftovers along its sides. D
 
 And right now you are reading their stories.
 
-And here al-Sa'di mentions a fine idea. He says that long ago he read the words of a scholar, whose name he doesn't remember, saying that after Allah sent down the Torah to Moses, He lifted the punishment of total destruction from the nations. In other words, there were no longer whole peoples wiped out by a shriek or a flood. And al-Sa'di says that when he reflected on the ayahs here and in Al-Qasas (The Stories), "its reasoning became clear to me." (This is a personal reasoning (*ijtihad*) al-Sa'di mentions: an editorial note that needs review.)
+And here al-Sa'di mentions a fine idea. He says that long ago he read the words of a scholar, whose name he doesn't remember, saying that after Allah sent down the Torah to Moses, He lifted the punishment of total destruction from the nations. In other words, there were no longer whole peoples wiped out by a shriek or a flood. And al-Sa'di says that when he reflected on the ayahs here and in Al-Qasas (The Stories), "its reasoning became clear to me."
 
 ## Moses and Aaron
 
@@ -196,7 +196,7 @@ And al-Sa'di gathers it all in a sentence you've heard before: "Their hearts res
 
 {{23:50|And We made the son of Mary and his mother a sign and sheltered them within a high ground having level [areas] and flowing water}}.
 
-Notice: "a sign" (*ayah*). Singular. Not two signs. Jesus (Isa) and his mother together are one single sign. Because the miracle is one: a child born without a father. (This is a fine point the scholars of tafsir mention: an editorial note that needs review.)
+Notice: "a sign" (*ayah*). Singular. Not two signs. Jesus (Isa) and his mother together are one single sign. Because the miracle is one: a child born without a father.
 
 And the *rabwah*, "high ground," al-Sa'di says, is "a raised place." "Having level [areas]" (*dhat qarar*): "a place to settle, and rest." And *ma'in*, "flowing water": "running water."
 
@@ -216,7 +216,7 @@ It's as if all the prophets are standing in a single row, and Allah is addressin
 
 What did He tell them? Eat what is lawful (*halal*), and do righteous deeds.
 
-And notice the order. Eating comes before deeds. Because a lawful mouthful helps you do righteous deeds. (Some scholars of tafsir pointed out this order: an editorial note that needs review.)
+And notice the order. Eating comes before deeds. Because a lawful mouthful helps you do righteous deeds.
 
 Al-Sa'di says this ayah shows "that the messengers all agree on making good foods lawful and making foul ones forbidden, and that they agree on every righteous deed."
 
@@ -264,6 +264,5 @@ In the next episode, the surah shows you the opposite picture: people who do goo
 <summary>Sources</summary>
 
 - All the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
-- Editorial notes that need review: whether the "generation of others" was Thamud or 'Aad (a difference of opinion); al-Sa'di's view that the punishment of total destruction was lifted after the Torah (personal reasoning); the fine point of "a sign" in the singular; putting good food before righteous deeds.
 
 </details>

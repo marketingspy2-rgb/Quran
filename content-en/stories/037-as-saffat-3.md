@@ -100,7 +100,7 @@ Even among a people who called their prophet a liar, there were some who followe
 
 Ibn Kathir explains that this is one of the Arabs' ways of saying names: "as they say for Isma'il, Isma'in. And it is the dialect of Banu Asad." And he gives other examples: "Tur Sayna' and Tur Sinin. And it is one place."
 
-The name is the same, but the way it's pronounced changes. And there is another reading, *Al Yasin*, which Ibn Kathir also mentions. (An editorial note that needs review: the views on *Il Yasin* and its readings.)
+The name is the same, but the way it's pronounced changes. And there is another reading, *Al Yasin*, which Ibn Kathir also mentions.
 
 And al-Sa'di mentions: "So Allah praised him as He praised his brothers, may the blessings and peace of Allah be upon them all."
 
@@ -116,7 +116,7 @@ And al-Sa'di mentions: "So Allah praised him as He praised his brothers, may the
 
 Here the story is very short. And notice: there's no refrain in it. No greeting of peace upon Lot by name. And no {{37:131|Indeed, We thus reward the doers of good}}.
 
-Why? Allah knows best. But Lot is described as {{37:133|among the messengers}}, and that is the highest praise. And al-Sa'di says this is "praise from Him, the Exalted, for His servant and messenger Lot." (An editorial note that needs review: the reason the stories of Lot and Jonah don't close with the refrain is something I did not find stated in the sources available.)
+Why? Allah knows best. But Lot is described as {{37:133|among the messengers}}, and that is the highest praise. And al-Sa'di says this is "praise from Him, the Exalted, for His servant and messenger Lot."
 
 {{37:135|Except his wife among those who remained [with the evildoers]}}: the Arabic word here, *'ajuz*, literally means "an old woman"; Saheeh International renders it as "his wife." This is his wife. Al-Sa'di says: "And she was Lot's wife, who was not of his religion."
 
@@ -150,7 +150,7 @@ Jonah ran away? From what?
 
 Al-Sa'di says that Allah "did not mention what he was angry about, nor the sin he committed, because mentioning it would be of no benefit to us." In other words, the Qur'an didn't give details, because the details don't help us. What helps us is the lesson.
 
-And in Surah Al-Anbiya' (The Prophets) he is described: {{21:87|And [mention] the man of the fish, when he went off in anger}}. And many scholars of tafsir say he left his people while he was angry with them, before his Lord had given him permission to leave. (An editorial note that needs review: there are several views on the reason for "ran away" and "in anger," and al-Sa'di expresses it in different words; the wording here needs review by a specialist.)
+And in Surah Al-Anbiya' (The Prophets) he is described: {{21:87|And [mention] the man of the fish, when he went off in anger}}. And many scholars of tafsir say he left his people while he was angry with them, before his Lord had given him permission to leave.
 
 What matters: he left, and boarded a ship. {{37:140|the laden ship}}, *al-fulk al-mashhun*. That is, the full one. Al-Sa'di says: full "of passengers and goods."
 
@@ -208,7 +208,7 @@ And look at the kindness: {{37:146|And We caused to grow over him a gourd vine}}
 
 In other words, Allah didn't only rescue him. He looked after him. He gave him shade while he lay exhausted on a land with nothing on it.
 
-And there are narrations in the books of tafsir about other details of this stage; Ibn Kathir mentions some of them with their chains. We haven't mentioned them here, because they are not established from the Prophet ﷺ. (An editorial note that needs review: avoiding the detailed narrations in the story of Jonah.)
+And there are narrations in the books of tafsir about other details of this stage; Ibn Kathir mentions some of them with their chains. We haven't mentioned them here, because they are not established from the Prophet ﷺ.
 
 ## A hundred thousand
 
@@ -242,8 +242,6 @@ And Jonah here: he glorified Allah in the belly of the whale, and so he was save
 
 And the Prophet ﷺ said: "It is not fitting for any servant to say: I am better than Jonah son of Matta." (In the two Sahihs, al-Bukhari and Muslim, and mentioned by Ibn Kathir.) In other words, don't think that what happened with Jonah (peace be upon him) lowers his standing. He is one of {{37:139|the messengers}}. And the Qur'an mentioned him with the same description it gave Elias and Lot.
 
-(An editorial note that needs review: the comparison between how the story of Jonah closes and how the other stories close is the writer's own reflection.)
-
 ## What's coming
 
 We've finished the row: Noah, Abraham and his son, Isaac, Moses and Aaron, Elias, Lot, and Jonah.
@@ -258,6 +256,5 @@ And now, in the last episode of the surah, the talk turns back to Quraysh. Becau
 - "a lord," "the name of an idol worshipped by the people of a city called Ba'labakk," "as they say for Isma'il, Isma'in. And it is the dialect of Banu Asad," "Tur Sayna' and Tur Sinin. And it is one place," "he drew lots," "Get to know Allah in times of ease, and He will know you in times of hardship" (mentioned by Ibn Kathir as a hadith from Ibn 'Abbas), "the gourd plant" (from Abu Hurayrah), and Ibn Mas'ud's saying on the three darknesses (at Al-Anbiya' 87): Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The hadith "It is not fitting for any servant to say: I am better than Jonah son of Matta": in the two Sahihs, and mentioned by Ibn Kathir.
 - The ayah "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers," and "And [mention] the man of the fish, when he went off in anger," and "And thus do We save the believers": Al-Anbiya' 87 to 88. The ayah "Do you worship that which you [yourselves] carve While Allah created you and that which you do": As-Saffat 95 to 96. The ayah "and fell down bowing [in prostration] and turned in repentance": Sad 24. The people of Jonah: Yunus 98.
-- Editorial notes that need review: the views on *Il Yasin*; the absence of the refrain from the stories of Lot and Jonah; the meaning of "ran away" and "in anger"; avoiding the detailed narrations in the story of Jonah; the comparison between how the story of Jonah closes and the other stories.
 
 </details>

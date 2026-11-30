@@ -92,8 +92,6 @@ If you divorce her after the marriage has been consummated, the whole dowry (*ma
 
 And the same words, {{33:7|a solemn covenant}}, come in the Qur'an about the covenant of the prophets. In other words, marriage is a pledge, as heavy as the pledges of the prophets.
 
-(The description {{4:21|a solemn covenant}} comes in An-Nisa' 21 and 154 and Al-Ahzab 7, and the link is editorial. An editorial note that needs review.)
-
 ## Prohibited to you are your mothers
 
 {{4:22|And do not marry those [women] whom your fathers married, except what has already occurred. Indeed, it was an immorality and hateful [to Allah] and was evil as a way}}
@@ -208,8 +206,6 @@ And {{4:34|Exalted and Grand}}. A reminder to the man: if you feel you're strong
 
 And in Sahih Muslim, from 'A'ishah: the Prophet ﷺ never once struck a woman. And he is our example.
 
-(This ayah is one of the most delicate and sensitive places. The words of al-Sa'di and Ibn Kathir were quoted with their conditions, and the words of 'A'ishah in Sahih Muslim were given by meaning and their exact text is needed. The whole passage needs careful review for its presentation and balance. An editorial note that needs review.)
-
 ## An arbitrator from his people and an arbitrator from her people
 
 {{4:35|And if you fear dissension between the two, send an arbitrator from his people and an arbitrator from her people. If they both desire reconciliation, Allah will cause it between them. Indeed, Allah is ever Knowing and Acquainted [with all things]}}
@@ -231,6 +227,5 @@ In the next episode: {{4:36|Worship Allah and associate nothing with Him, and to
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadiths "The best of you are the best to their families" and "A believing man should not hate a believing woman", and the sermon of the Farewell Pilgrimage: Tafsir Ibn Kathir.
-- Editorial notes that need review: "a solemn covenant"; the ayah of being in charge and of *nushuz*, in full; the words of 'A'ishah.
 
 </details>

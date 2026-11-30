@@ -82,7 +82,7 @@ When Allah sent Moses to Pharaoh, Moses was afraid. He said: {{26:14|And they ha
 
 Now, years later, the roles have turned around. Moses is the one saying *kalla*, "No!", to his people. The same word he heard from Allah, he now says to those who are afraid.
 
-And look at the fine difference. Allah said: {{26:15|indeed, We are with you}}. And Moses said: {{26:62|Indeed, with me is my Lord}}. (This is a reflection on the contrast between the two ayahs, an editorial note that needs review.)
+And look at the fine difference. Allah said: {{26:15|indeed, We are with you}}. And Moses said: {{26:62|Indeed, with me is my Lord}}.
 
 And Moses didn't say: my Lord will split the sea. He couldn't see the way out with his eyes, but he trusted his Lord's promise that He would save them. He only said: {{26:62|He will guide me}}. In other words, He'll show me the way. He doesn't know the way, but he knows there is a way.
 
@@ -194,7 +194,7 @@ Every bite you eat, and every sip of water, is from Him.
 
 Stop here for a moment. Abraham said: {{26:78|Who created me}}, and {{26:79|it is He who feeds me}}. In other words, he attributed creation to Allah, and he attributed food to Allah. But when he came to illness, he didn't say: who makes me ill. He said: {{26:80|And when I am ill}}. He attributed the illness to himself, and he attributed the cure to Allah.
 
-Many scholars of tafsir (explanation of the Qur'an) mention that this is part of Abraham's good manners with his Lord. He didn't want to attribute to Allah the thing people dislike, even though everything happens by Allah's decree. (Al-Sa'di did not mention this fine point in this place, and it is well known among the scholars of tafsir, an editorial note that needs review and attribution to a source.)
+Many scholars of tafsir (explanation of the Qur'an) mention that this is part of Abraham's good manners with his Lord. He didn't want to attribute to Allah the thing people dislike, even though everything happens by Allah's decree.
 
 {{26:81|And who will cause me to die and then bring me to life}}.
 
@@ -274,7 +274,7 @@ And look how the surah lines things up: money and children, the things people we
 
 *Uzlifat*, "brought near," means it was moved close.
 
-And do you remember a little while ago? {{26:64|And We advanced thereto the pursuers}}. The same word (*azlafna*, from the same root). There, Pharaoh and his army were brought near to the sea they would drown in. And here Paradise is brought near to the righteous. (A reflection on the repetition of the root in this episode, an editorial note that needs review.)
+And do you remember a little while ago? {{26:64|And We advanced thereto the pursuers}}. The same word (*azlafna*, from the same root). There, Pharaoh and his army were brought near to the sea they would drown in. And here Paradise is brought near to the righteous.
 
 And then they are asked: {{26:92-93|Where are those you used to worship Other than Allah? Can they help you or help themselves}}.
 
@@ -328,6 +328,5 @@ In the next episode, three stories one after another: Noah (Nuh), Hud and Salih.
 <summary>Sources</summary>
 
 - All the quotes are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
-- Editorial notes that need review: the contrast between "indeed, We are with you" and "Indeed, with me is my Lord"; the fine point of "And when I am ill" (well known among the scholars of tafsir, the source needs documenting); the repetition of *azlafa* in the episode; the number of paths in the sea (twelve according to al-Sa'di).
 
 </details>

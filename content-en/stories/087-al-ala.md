@@ -85,7 +85,6 @@ But first: next time you're in prostration, saying *Subhana Rabbiya al-A'la*, wh
 - Reciting "Exalt the name" and "Al-Ghashiyah" at the two Eids and at Friday prayer: Sahih Muslim (878).
 - "The Messenger of Allah ﷺ had not yet come to Madinah before I had recited Exalt the name of your Lord, the Most High": Sahih al-Bukhari (4941).
 - "Why did you not pray with Exalt the name of your Lord, By the sun and its brightness, and By the night when it covers": al-Bukhari (705), and Muslim (465) with similar wording.
-- "Put it in your prostration": Abu Dawud and Ibn Majah. (Its grading needs confirming.)
-- The links to Ash-Shams and Al-Layl, the contrast between "Exalt the name of your Lord" and "mentions the name of his Lord," and between the grass and this world, and the picture of prostration: an editorial note, needs review.
+- "Put it in your prostration": Abu Dawud and Ibn Majah.
 
 </details>

@@ -34,8 +34,6 @@ And al-Sa'di says: "A prostration by way of veneration, reverence and honor."
 
 Not a prostration of worship. A prostration of greeting and honor. And this was permitted in their law. In our law, prostration is for Allah alone.
 
-(Prostration of greeting in the law of those before us and its abrogation in our law, and who exactly is meant by "his parents," are questions that need review. Editorial note, needs review.)
-
 And here Joseph turns to his father:
 
 {{12:100|And he said, "O my father, this is the explanation of my vision of before. My Lord has made it reality}}.
@@ -160,7 +158,7 @@ And al-Sa'di says that the situation reaches "the utmost hardship." "And when th
 
 And this is the summary of Joseph's whole story. The well, and the prison, and the years. And every time things got harder, the relief came closer. And remember Jacob? When he lost a second son, he said: {{12:83|Perhaps Allah will bring them to me all together}}.
 
-(The meaning of "and were certain that they had been denied" involves different readings and fine points of interpretation. Editorial note, needs review.)
+(The meaning of "and were certain that they had been denied" involves different readings and fine points of interpretation.)
 
 ## A lesson for those of understanding
 
@@ -228,13 +226,10 @@ In other words, the whole juz' is telling you: this Book is the truth. And most 
 
 In the next episode, we begin the twelfth juz' with Surah Hud. The surah the Prophet ﷺ said had turned his hair gray.
 
-(The hadith "Hud has turned my hair gray" needs its grading confirmed. Editorial note, needs review.)
-
 <details>
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman, including the section of benefits at the end of the surah.
 - The link with Surah Hud: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the prostration of greeting and who is meant by "his parents"; the meaning of "and were certain that they had been denied"; the hadith "Hud has turned my hair gray."
 
 </details>

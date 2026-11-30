@@ -234,8 +234,6 @@ And so it was with Quraysh, the tribe that ruled Makkah. The Qur'an was clear to
 
 And the people of Lot, the companions of the thicket and the companions of al-Hijr: all their homes were on Quraysh's route when they traded with the Levant (al-Sham). They passed by them every year. And the Qur'an tells them: pay attention. {{15:79|and indeed, both [cities] are on a clear highway}}. In other words, on a plain road.
 
-(Linking the three stories to Quraysh's trade route is a reflection drawn from al-Sa'di's words on ayah 79. An editorial note that needs checking.)
-
 In the last episode, the end of the surah: {{15:87|And We have certainly given you, [O Muhammad], seven of the often repeated [verses] and the great Qur'an}}, and {{15:99|And worship your Lord until there comes to you the certainty (death)}}.
 
 <details>
@@ -245,6 +243,5 @@ In the last episode, the end of the surah: {{15:87|And We have certainly given y
 - The meaning of "These are my daughters": al-Tafsir al-Muyassar.
 - The oath by the life of the Prophet ﷺ and the saying of Ibn 'Abbas, and the hadith of passing by al-Hijr: Tafsir Ibn Kathir.
 - The saying of al-Qadi 'Iyad that the people of tafsir are unanimous on the oath by the life of the Prophet ﷺ: Tafsir al-Qurtubi.
-- Editorial notes that need checking: the link to Quraysh's trade route.
 
 </details>

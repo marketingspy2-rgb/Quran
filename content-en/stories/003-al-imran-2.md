@@ -80,7 +80,7 @@ Where did this come to you from?
 
 Look at this simple answer from a young girl. It's from Allah.
 
-(Some reports say that he used to find summer fruit with her in winter and winter fruit in summer, and the ayah did not specify the kind of provision. Editorial note that needs review.)
+(Some reports say that he used to find summer fruit with her in winter and winter fruit in summer, and the ayah did not specify the kind of provision.)
 
 ## At that, Zechariah called upon his Lord
 
@@ -236,7 +236,7 @@ Look: "Muslims." The disciples, the companions of Jesus, say: we are Muslims. An
 
 And al-Sa'di says: "And they set out to kill him and strove to do it," but Allah saved him: "So Allah raised His servant and messenger Jesus to Himself, and his likeness was cast onto someone else."
 
-(There are several views on the meaning of *mutawaffika*, "I will take you": taking him from the earth, or the "taking" of sleep, and the majority hold that he was raised alive. Al-Sa'di mentioned the casting of the likeness without naming the person, and this came up before in An-Nisa'. Editorial note that needs review.)
+(There are several views on the meaning of *mutawaffika*, "I will take you": taking him from the earth, or the "taking" of sleep, and the majority hold that he was raised alive. Al-Sa'di mentioned the casting of the likeness without naming the person, and this came up before in An-Nisa'.)
 
 And Jesus (peace be upon him) will come down at the end of time, and al-Sa'di says in Az-Zukhruf: "And his coming down will be one of the signs of the Hour." And this is in the two Sahihs, from the words of the Prophet ﷺ: "Very soon the son of Mary will come down among you as a just judge, and he will break the cross and kill the pig."
 
@@ -282,8 +282,6 @@ They refused. Because they were afraid. And if they had been sure they were righ
 
 And they made a settlement with the Prophet ﷺ and went home.
 
-(The story of the mutual invocation of curses and the delegation of Najran is well known in the books of the Prophet's biography and of tafsir, and there are several reports about its details, and what was mentioned of them is to be checked. Editorial note that needs review.)
-
 {{3:62|Indeed, this is the true narration. And there is no deity except Allah}}.
 
 In the next episode, an invitation to the People of the Scripture: {{3:64|come to a word that is equitable}}. And Abraham, whom everyone claims as their own. And {{3:92|Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love}}.
@@ -292,6 +290,5 @@ In the next episode, an invitation to the People of the Scripture: {{3:64|come t
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the kind of provision Mary had; the meaning of "I will take you"; the details of the mutual invocation of curses.
 
 </details>

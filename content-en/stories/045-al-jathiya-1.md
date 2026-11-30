@@ -138,8 +138,6 @@ In other words, people who give no thought to a day on which Allah will call the
 
 And Ibn Kathir gives us the historical context: "This was at the beginning of Islam." The Muslims were few in Makkah, and the idol-worshippers were hurting them. So Allah commanded them to be patient, so that hearts might be won over. Later, when the idol-worshippers persisted in their stubbornness, the ruling changed and Allah prescribed fighting. Ibn Kathir reports this from Ibn 'Abbas and Qatadah.
 
-(Understanding this ayah within the stages of legislation, and the view that it was abrogated, is an editorial note that needs review.)
-
 But the lesson that stays: don't burden yourself with taking revenge on your own. {{45:14|so that He may recompense a people for what they used to earn}}. Allah is the One who will repay. And you? {{45:15|Whoever does a good deed - it is for himself}}.
 
 The good you do, its profit is yours. And the evil someone else does, its reckoning is on him.
@@ -172,7 +170,7 @@ This is the ayah the surah took its second name from: Al-Shari'ah. The word *sha
 
 And look at the order. Right before it is the story of a people who had knowledge, left it, and followed desire. And right after: {{45:18|Then We put you}}. Meaning the Prophet ﷺ, and his nation after him: this is your path.
 
-In Arabic, *shari'ah* originally means the path that goes down to water. The place you drink from. (This linguistic meaning is my own, and needs review.)
+In Arabic, *shari'ah* originally means the path that goes down to water. The place you drink from.
 
 Imagine a man in the desert, thirsty. There's one path that will get him to water. And around him are lots of people pointing: go this way, go that way. And they themselves don't even know where the water is.
 
@@ -220,8 +218,6 @@ And there is a story Ibn Kathir mentions about a Companion named Tamim al-Dari. 
 
 A whole night. The same ayah. Repeating it and repeating it until dawn broke.
 
-(The report is in al-Tabarani, and its chain of narration needs verifying. An editorial note that needs review)
-
 Why did Tamim stop at it for so long? Maybe because it makes you ask yourself a hard question: which of the two groups are you in?
 
 And here the surah prepares us for the ayah we stopped at at the end of Al-Ahqaf. The ayah with the hearing and the heart and the sight. The ayah about a man who took his own desire as his god.
@@ -235,6 +231,5 @@ And that is in the next episode.
 - The naming of the surah, and the aim "Condemning the *dahriyyun*...": al-Tafsir al-Muyassar.
 - "Surah Al-Jathiyah, and it is also called Al-Shari'ah": al-Biqa'i, Nazm al-Durar.
 - "That is, they should overlook what they do and bear the harm that comes from them," "This was at the beginning of Islam" and what he reports from Ibn 'Abbas and Qatadah, "That is, they did them and earned them," "Evil is what they think of Us and of Our justice, that We would make the righteous and the wicked equal," and the story of Tamim al-Dari "stood one night until morning came, repeating this ayah" (al-Tabarani): Ibn Kathir.
-- Editorial notes that need review: the linguistic meaning of the word *shari'ah* (a watering place); the question of the abrogation of the ayah on overlooking; the thread of this part, "Who do you follow? Desire or revelation"; the chain of the Tamim report.
 
 </details>

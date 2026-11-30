@@ -140,13 +140,11 @@ But first: in your next prayer, try reciting Al-Fatihah slowly, ayah by ayah. An
 - The reason for the name, "I begin reciting the Qur'an in the name of Allah, seeking His help," "the most particular of the names of Allah the Exalted," the difference between *al-Rahman* and *al-Rahim*, "within it is a command to His servants to praise Him," "the day of recompense for deeds," "a reminder for him of the Last Day," "a cure for hearts from the disease of attachment to other than Allah," "Show us and direct us," the explanation of "those who have evoked [Your] anger" and "those who are astray," and the meaning of "Amin": al-Muyassar.
 - "Contains what no other surah contains," "And it is Makkan," "I begin with every name of Allah the Exalted," the definition of praise, "the One who nurtures all the worlds," the two kinds of nurturing, the prophets' prayers using the word "Lord," "on that day kings and subjects will be equal," bringing *iyyaka* forward for restriction, the definitions of worship and seeking help, "if Allah does not help him," "guide us to the path, and guide us on the path," "one of the most comprehensive prayers," and "of the prophets, the steadfast affirmers of truth": al-Sa'di.
 - The names of the surah, "repeated in the prayer," "seven ayahs, without disagreement," the disagreement over its being Makkan, the difference between praise and thanks, "as if he has drawn near and come to stand," "worship is the goal," the plural in *na'budu*, and the explanation of "those who have evoked [Your] anger" and "those who are astray": Ibn Kathir.
-- The hadith of Abu Sa'id ibn al-Mu'alla ("I will teach you the greatest surah in the Qur'an"): Sahih al-Bukhari, via Ibn Kathir. (The hadith number needs confirming.)
-- The hadith "I have divided the prayer between Myself and My servant into two halves": Sahih Muslim, via Ibn Kathir. (The hadith number needs confirming.)
+- The hadith of Abu Sa'id ibn al-Mu'alla ("I will teach you the greatest surah in the Qur'an"): Sahih al-Bukhari, via Ibn Kathir.
+- The hadith "I have divided the prayer between Myself and My servant into two halves": Sahih Muslim, via Ibn Kathir.
 - "There is no prayer for the one who does not recite the Opening of the Book": the two Sahihs, via Ibn Kathir.
 - *Al-iltifat*, and opening speech to the great "with praise and beautiful mention": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - "So the last has joined up with the first" (at the end of Surah An-Nas), and "It is the very essence of supplication": al-Biqa'i, Nazm al-Durar.
 - "Hears him, even if he is speaking quietly," and *nasta'in* as a present-tense verb indicating continuity: Ibn 'Uthaymeen.
-- The explanation of "those who have evoked [Your] anger" and "those who are astray" as the Jews and the Christians is quoted word for word, and applying it to our own lives: an editorial note that needs review.
-- The bridge to Al-Mursalat, likening the Qur'an to a circle, explaining the repetition of "the Entirely Merciful, the Especially Merciful" after "Lord of the worlds" as reassurance, and the examples of "whoever is like them" from our lives: editorial notes that need review.
 
 </details>

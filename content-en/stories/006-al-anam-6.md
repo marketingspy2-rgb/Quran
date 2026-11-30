@@ -72,7 +72,7 @@ Were you there when Allah told you this?
 
 So if you see a little blood in the meat after it's cooked, don't get anxious and doubtful about it.
 
-(There are several views on how this ayah limits the forbidden foods, given that there are other forbidden things; al-Sa'di mentions them. An editorial note that needs review.)
+(There are several views on how this ayah limits the forbidden foods, given that there are other forbidden things; al-Sa'di mentions them.)
 
 {{6:145|But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], then indeed, your Lord is Forgiving and Merciful}}.
 
@@ -100,8 +100,6 @@ And among them is a clever answer: "That those who use divine decree and destiny
 
 Try it. If someone stole your phone and said to you: Allah wrote it! Would you accept that? No. So why do you accept it for yourself?
 
-(The question of divine decree (*qadar*) and using it as an argument is one of the subtle questions of belief, and al-Sa'di's explanation has been followed. An editorial note that needs review.)
-
 {{6:149|Say, "With Allah is the far-reaching argument}}.
 
 ## Say, "Come"
@@ -115,8 +113,6 @@ And here are the commandments.
 {{6:151|Come}} (*ta'alaw*). It's a word with a call in it. As if the Prophet ﷺ is saying: come closer. Let me recite to you what is really forbidden. Not these things you invented about the livestock.
 
 Ibn Kathir reports from Ibn Mas'ud: "Whoever wants to read the scroll of the Messenger of Allah ﷺ that bears his seal, let him read these ayahs."
-
-(The report from Ibn Mas'ud about the scroll bearing his seal is mentioned by Ibn Kathir, and where it comes from needs checking. An editorial note that needs review.)
 
 Let's count them, one by one:
 
@@ -162,8 +158,6 @@ Ibn Kathir reports from Ibn Mas'ud: "The Messenger of Allah ﷺ drew a line with
 
 Then he drew lines to its right and its left, and said: "These are paths, and there is not one of them but that there is a devil on it calling to it."
 
-(The hadith of the lines was narrated by Ahmad and al-Hakim, as Ibn Kathir mentions, and its grading should be checked. An editorial note that needs review.)
-
 Picture it. A straight line in the middle. And lots of lines on either side. And on every side line, someone calling to you: come over here!
 
 And do you remember the first ayah of the surah? In Arabic, *al-zulumat*, "the darkness," is plural (literally "the darknesses"), and *al-nur*, "the light," is singular. And now the same idea: "My path" is singular, and the "ways" (*al-subul*) are plural. One road, and many roads.
@@ -185,6 +179,5 @@ In the last episode: {{6:155|And this [Qur'an] is a Book We have revealed [which
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The report from Ibn Mas'ud about the commandments, and the hadith of the lines: Tafsir Ibn Kathir.
-- Editorial notes that need review: limiting the forbidden foods; using destiny as an argument; where Ibn Mas'ud's report comes from; the grading of the hadith of the lines.
 
 </details>

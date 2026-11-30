@@ -80,6 +80,5 @@ But first: tonight, when you lay your head on the pillow and switch off, and the
 - The reason for the name, and "as a garment covers the one who wears it": al-Muyassar.
 - "Not so hard... nor so soft and loose," "like the stake for a tent," the airplane example, and "people live in it, seeking their provision": Ibn 'Uthaymeen.
 - The Prophet's ﷺ words on waking, "Praise be to Allah who gave us life after He had caused us to die, and to Him is the resurrection": Sahih al-Bukhari (6312), given in meaning.
-- The link between "they ask you about the Hour" in An-Nazi'at and "about what are they asking one another" here, the examples of the gathering and the tent, and counting the blessings across a person's day: editorial note, needs review.
 
 </details>

@@ -74,7 +74,7 @@ Even the one who enters the Fire will know that he deserves it. He won't be able
 
 ### What about what others do for me?
 
-Here is an important question of fiqh (Islamic law). If someone prays for me after my death, or gives charity on my behalf, or recites the Qur'an and gifts its reward to me, does it reach me? The ayah says {{53:39|there is not for man except that [good] for which he strives}}. (A question of fiqh on which there is a difference of opinion; editorial note, needs review.)
+Here is an important question of fiqh (Islamic law). If someone prays for me after my death, or gives charity on my behalf, or recites the Qur'an and gifts its reward to me, does it reach me? The ayah says {{53:39|there is not for man except that [good] for which he strives}}.
 
 Ibn Kathir says: "As for supplication and charity, there is consensus that they reach, and the Lawgiver has stated it explicitly." In other words, supplication and charity reach the dead, by agreement.
 
@@ -150,7 +150,7 @@ It's as if An-Najm reminds you of them quickly, and Al-Qamar comes after it and 
 
 And notice: *ahwa*. It comes from the same root as *hawa* in the first ayah: {{53:1|By the star when it descends}}. The star goes down over the horizon every night by Allah's command. And the towns of Lot's people went down once, forever.
 
-And {{53:54|And covered them by that which He covered}}. Do you remember {{53:16|When there covered the Lote Tree that which covered [it]}}? The same construction! The Lote Tree was covered by light and beauty beyond description. And the overturned towns were covered by punishment beyond description. Al-Sa'di says of it: "something tremendous that cannot be described." (A link between the two constructions; editorial note, needs review.)
+And {{53:54|And covered them by that which He covered}}. Do you remember {{53:16|When there covered the Lote Tree that which covered [it]}}? The same construction! The Lote Tree was covered by light and beauty beyond description. And the overturned towns were covered by punishment beyond description. Al-Sa'di says of it: "something tremendous that cannot be described."
 
 {{53:55|Then which of the favors of your Lord do you doubt}}
 
@@ -241,6 +241,5 @@ And At-Tur begins with an oath. Five things. And its last ayah is:
 - Supplication and charity ("there is consensus that they reach..."), al-Shafi'i's deduction, the hadith "When a person dies, his deeds are cut off..." (Muslim), Sirius ("A group of the Arabs used to worship it"), the views on *samidun*, the hadith of Ibn 'Abbas on the prostration (al-Bukhari), and the report about al-Muttalib ibn Abi Wada'ah: Ibn Kathir.
 - "An explanation of the end of An-Najm..." (from the aim of Al-Qamar), and "urging people to follow the Prophet ﷺ in his warning...": al-Biqa'i, Nazm al-Durar.
 - "He" coming in "and that it is He who" and missing in "and that He creates the two mates": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
-- Editorial notes that need review: the question of gifting reward and how the difference of opinion is presented; the link between "When there covered the Lote Tree that which covered [it]" and "And covered them by that which He covered"; the link between *hawa* and *ahwa*; the link between "makes [one] laugh and weep" and "you laugh and do not weep."
 
 </details>

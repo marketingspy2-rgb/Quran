@@ -44,7 +44,7 @@ And sleep is *subat*, "rest." The word means being cut off. And al-Sa'di says: "
 
 And the day is *nushur*, "a resurrection." And *nushur* is a word that has come up a lot in this surah. {{25:40|But they are not expecting resurrection}}. Meaning being raised from the dead. And now Allah says that the day is a resurrection.
 
-Do you see? Every night you sleep, it's as if you die a small death. And every morning you get up, it's as if you're raised again. And the idol-worshippers, who are {{25:40|not expecting resurrection}}, live it every day and don't notice. (This is a link between the meaning of *nushur* in the two places, an editorial note that needs review.)
+Do you see? Every night you sleep, it's as if you die a small death. And every morning you get up, it's as if you're raised again. And the idol-worshippers, who are {{25:40|not expecting resurrection}}, live it every day and don't notice.
 
 ## The wind, good tidings
 
@@ -94,7 +94,7 @@ Sweet water, and salt water. They meet. And they don't mix.
 
 The fresh one, al-Sa'di says: "And they are the rivers running over the face of the earth." And the barrier (*barzakh*): "A partition that prevents one of them from mixing with the other."
 
-And notice *hijran mahjura*, "prohibiting partition." You heard it a little while ago, in the last episode, as {{25:22|Prevented and inaccessible}}. The criminals say it when they see the angels; they want a barrier between themselves and the punishment. And they don't find one. And here Allah puts a barrier between the two seas, and the barrier holds. (A reflection on the repetition of the phrase, an editorial note that needs review.)
+And notice *hijran mahjura*, "prohibiting partition." You heard it a little while ago, in the last episode, as {{25:22|Prevented and inaccessible}}. The criminals say it when they see the angels; they want a barrier between themselves and the punishment. And they don't find one. And here Allah puts a barrier between the two seas, and the barrier holds.
 
 ## Lineage and marriage
 
@@ -182,7 +182,7 @@ The second: {{25:10|Blessed is He who, if He willed, could have made for you [so
 
 The third: {{25:61|Blessed is He who has placed in the sky great stars}}. About the universe.
 
-The Qur'an, the Messenger, and the universe. Three blessings. (This is a reflective ordering of the three places, an editorial note that needs review.)
+The Qur'an, the Messenger, and the universe. Three blessings.
 
 And the lamp, al-Sa'di says: "It has light and heat in it, and it is the sun." And the luminous moon: "It has light in it, but not heat."
 
@@ -208,6 +208,5 @@ In the last episode comes the most beautiful picture in the surah: {{25:63|And t
 <summary>Sources</summary>
 
 - All the quotes are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
-- Editorial notes that need review: the link between *nushur* as resurrection and "the day a resurrection"; the repetition of "prohibiting partition"; the ordering of the three places of "Blessed" (a reflection).
 
 </details>

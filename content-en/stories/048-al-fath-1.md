@@ -92,7 +92,7 @@ The very thing they were upset about turned out to be the real conquest. And the
 
 Four things came with this conquest.
 
-The first: forgiveness. Ibn Kathir says: "This is one of the things particular to him, may the blessings and peace of Allah be upon him, which no one else shares with him." (What "your sin" means for the Prophet ﷺ is a delicate question among the scholars; editorial note, needs review.)
+The first: forgiveness. Ibn Kathir says: "This is one of the things particular to him, may the blessings and peace of Allah be upon him, which no one else shares with him."
 
 And al-Sa'di ties it to the treaty itself. He says it was because of the acts of obedience that came after it, "and because of what he bore," the Prophet ﷺ, "of those conditions which none can be patient with except the messengers of firm resolve."
 
@@ -192,7 +192,7 @@ Then the news turned out to be false. 'Uthman was alive. But the pledge had been
 
 And the ayah tells the Prophet ﷺ: this pledge isn't only with you. {{48:10|they are actually pledging allegiance to Allah}}.
 
-And {{48:10|The hand of Allah is over their hands}}. Al-Muyassar, a concise modern tafsir, says: "And in the ayah is the affirmation of the attribute of the hand for Allah the Exalted, in a way that befits Him, glory be to Him." And Ibn Kathir says about its meaning: "He is present with them, hearing their words and seeing their place, and He knows their inner and outer selves." (The attribute of the hand for Allah is a matter of creed; editorial note, needs review.)
+And {{48:10|The hand of Allah is over their hands}}. Al-Muyassar, a concise modern tafsir, says: "And in the ayah is the affirmation of the attribute of the hand for Allah the Exalted, in a way that befits Him, glory be to Him." And Ibn Kathir says about its meaning: "He is present with them, hearing their words and seeing their place, and He knows their inner and outer selves."
 
 When they stretched out their hands to the Prophet ﷺ, Allah was witness. He knew what was in their hearts.
 
@@ -252,7 +252,7 @@ They should have understood that they were being kept out because of what they h
 
 But Allah didn't shut the door on them. He said: a second chance will come to you. You'll be called to fight a powerful people.
 
-Al-Sa'di says these people are: "Persia and Rome and those who followed their way." (Which people are meant is a matter on which the scholars of tafsir hold several views; editorial note, needs review.)
+Al-Sa'di says these people are: "Persia and Rome and those who followed their way."
 
 In other words, if you want to prove you're sincere, the chance is coming.
 
@@ -286,6 +286,5 @@ In the next episode we'll go back to the tree, to the pledge. And we'll hear one
 - The terms of the treaty ("on laying down war between him and them..."), "And the reason for that is that when people became safe...," "So in that period people entered...," "and because of what he bore... of those conditions...," "strong, in which Islam is not shaken," tranquillity ("It is stillness, calm, and steadfastness...," "so that he may receive these hardships...," "So when they were patient with it..." and "But He, the Exalted, is Knowing and Wise"), "will not support His religion nor raise His word high," "So Allah turned their assumption back around upon them," honoring and respecting ("that you magnify him, revere him..." and "that which is particular to Allah..."), those who stayed behind ("But what is in their hearts..." and "And this assumption kept being made pleasing..."), "So at all times He never ceases to forgive the sinners," "This is the furthest reach of their knowledge...," "They would have known that their being deprived was because of their disobedience...," and "Persia and Rome...": al-Sa'di.
 - "We were with the Messenger of Allah ﷺ, fourteen hundred" (al-Bukhari, from al-Bara'), the story of the camel ("She has not become stubborn..." and "By Allah, Quraysh will not ask me..."), 'Umar's story on the road and "Tonight a surah has come down to me..." (Ahmad, and the story is in al-Bukhari), the sayings of Ibn Mas'ud and Jabir about the conquest, "This is one of the things particular to him...," the hadith "Should I not be a grateful servant?" (al-Bukhari and Muslim), the news about 'Uthman and the pledge (Ibn Ishaq), Jabir's saying "he took our pledge that we would not run away," the meaning of "The hand of Allah is over their hands" ("He is present with them..."), and "No one is able to turn back what He has willed for you...": Ibn Kathir.
 - "And in the ayah is the affirmation of the attribute of the hand for Allah the Exalted...": al-Tafsir al-Muyassar.
-- Editorial notes that need review: what "your sin" means for the Prophet ﷺ; the attribute of the hand; which people are meant by "a people of great military might."
 
 </details>

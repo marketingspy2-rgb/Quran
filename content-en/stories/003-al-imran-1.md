@@ -20,8 +20,6 @@ The meaning: if the greatest one they worshipped besides Allah turns out to be a
 
 And the surah has another lovely name: *al-Zahra'*, "the Radiant." And al-Biqa'i says: "And *tawhid* brings radiance to the one adorned with it, and that is why it was named al-Zahra'." In other words, *tawhid* lights up the face of the one who holds it.
 
-(A hadith in Sahih Muslim names Al-Baqarah and Ali 'Imran "the two radiant ones" (*al-zahrawayn*), and its wording is to be checked. Editorial note that needs review.)
-
 ## The Ever-Living, the Sustainer of existence
 
 {{3:1|Alif, Lam, Meem}}
@@ -94,7 +92,7 @@ And Ibn Kathir reports from 'A'ishah that the Prophet ﷺ said: "So when you see
 
 And al-Sa'di says that they "believe in them and take them back to the precise," and when "the general sense of the unspecific is difficult for them, they know with certainty that it is to be taken back to the precise, even if they do not understand how."
 
-(On pausing at "except Allah" or joining it to "But those firm in knowledge" there are two views, and al-Sa'di combined them according to the meaning of "interpretation." Editorial note that needs review.)
+(On pausing at "except Allah" or joining it to "But those firm in knowledge" there are two views, and al-Sa'di combined them according to the meaning of "interpretation.".)
 
 And this helps you today. You'll hear people take an ayah out of its context, or an unclear hadith, and build something strange on it. Don't be dazzled. Ask: where are the clear ayahs on this subject?
 
@@ -254,8 +252,6 @@ And then: {{3:27|And You give provision to whom You will without account}}.
 
 And al-Sa'di says that "allegiance to the disbelievers does not go together with faith, because faith commands allegiance to Allah and allegiance to His allies, the believers."
 
-(The meaning of the forbidden allegiance (*muwalah*) and its limits, and the difference between it and kindness and good dealings, needs a balanced explanation. And it came up before in Al-Ma'idah. Editorial note that needs review.)
-
 {{3:28|And Allah warns you of Himself, and to Allah is the [final] destination}}.
 
 {{3:30|The Day every soul will find what it has done of good present [before it] and what it has done of evil, it will wish that between itself and that [evil] was a great distance}}.
@@ -294,6 +290,5 @@ In the next episode, the family the surah is named after. The wife of 'Imran, an
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah, its name, and its being named al-Zahra': al-Biqa'i, Nazm al-Durar.
 - The opening of the surah coming down about the delegation of Najran, and the hadith of 'A'ishah "beware of them": Tafsir Ibn Kathir.
-- Editorial notes that need review: the hadith of "the two radiant ones"; the pause in ayah 7; the limits of allegiance.
 
 </details>

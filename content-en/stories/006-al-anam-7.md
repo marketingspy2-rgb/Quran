@@ -54,7 +54,7 @@ Al-Sa'di mentions: "Faith only benefits when it is by choice, not by compulsion.
 
 The value of faith is that you choose it while you haven't seen everything. If you'd seen everything, what would the test be?
 
-(The ayah mentions Allah's coming, and al-Sa'di affirms in it the way of Ahl al-Sunnah of affirming the attributes without likening them to anything. An editorial note that needs review.)
+(The ayah mentions Allah's coming, and al-Sa'di affirms in it the way of Ahl al-Sunnah of affirming the attributes without likening them to anything.)
 
 ## They divided their religion
 
@@ -183,6 +183,5 @@ In the next episode, we begin the seventh juz' with Surah Al-Ma'idah. The surah 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The end of the surah returning to its beginning, the emphasis on mercy, and the link with Al-Ma'idah: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the attribute of coming.
 
 </details>
