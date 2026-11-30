@@ -439,10 +439,10 @@ function storyEnd(el, s) {
   if (!el || !s) return;
   const mine = st.notes.find(n => n.slug === s.slug);
   el.innerHTML = `<div class="rh-take"><p class="rh-take-k">${I.pen}قبل ما تطلع</p><p class="rh-take-t">وش الفكرة اللي بتاخذها من ${esc(s.name)}؟</p>
-    ${mine ? `<p class="rh-take-mine">${esc(mine.t)}</p><a class="link" href="#daftar">افتح دفترك</a>` : `<textarea id="rhTake" rows="2" maxlength="600" placeholder="بكلماتك انت، ولو سطر"></textarea><button class="btn ghost small" type="button" id="rhTakeSave">احفظها في دفتري</button>`}</div>`;
+    ${mine ? `<p class="rh-take-mine">${esc(mine.t)}</p><a class="link" href="#daftar">افتح دفترك</a>` : `<textarea id="rhTakeT" rows="2" maxlength="600" placeholder="بكلماتك انت، ولو سطر"></textarea><button class="btn ghost small" type="button" id="rhTakeSave">احفظها في دفتري</button>`}</div>`;
   const b = $('rhTakeSave');
   if (b) b.onclick = () => {
-    const t = $('rhTake').value.trim(); if (!t) { $('rhTake').focus(); return; }
+    const t = $('rhTakeT').value.trim(); if (!t) { $('rhTakeT').focus(); return; }
     addNote({ t, k: 'story', slug: s.slug, s: s.num, title: 'قصة ' + s.name + (s.sub ? ': ' + s.sub : ''), where: 'سورة ' + s.name, href: '#' + s.slug });
     storyEnd(el, s);
     if (api.toast) api.toast('انحفظت في دفترك');
