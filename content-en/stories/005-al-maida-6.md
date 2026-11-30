@@ -102,7 +102,7 @@ Even as you are dying, there is a contract. The bequest (*wasiyyah*, a will). An
 
 And al-Sa'di mentions: "And these noble ayahs came down about the well-known story of Tamim al-Dari and 'Adiyy ibn Badda'."
 
-(The story of Tamim al-Dari and 'Adiyy ibn Badda' is mentioned by al-Sa'di, and there is disagreement over the rulings on a non-Muslim's testimony to a bequest. An editorial note that needs review.)
+(The story of Tamim al-Dari and 'Adiyy ibn Badda' is mentioned by al-Sa'di, and there is disagreement over the rulings on a non-Muslim's testimony to a bequest.)
 
 Remember? {{5:1|fulfill [all] contracts}}. Right up to the last moment.
 
@@ -166,7 +166,7 @@ And this is the whole purpose of the surah. A clear blessing, and after it a con
 
 So did it come down? Al-Sa'di says that Allah promised to send it down, "and He did not mention that He sent it down." And he mentions two possibilities.
 
-(There are two views on whether the table came down, and most of what is reported describing its food comes from the Isra'iliyyat (reports from the People of the Book), so it was not mentioned. An editorial note that needs review.)
+(There are two views on whether the table came down, and most of what is reported describing its food comes from the Isra'iliyyat (reports from the People of the Book), so it was not mentioned.)
 
 ## Did you say to the people
 
@@ -200,7 +200,7 @@ And al-Sa'di says: "So I am a servant following Your command, not one who dares 
 
 {{5:117|And I was a witness over them as long as I was among them; but when You took me up, You were the Observer over them}}.
 
-(The meaning of *tawaffaytani*, "You took me up," according to the majority of Ahl al-Sunnah is being raised up to heaven; Jesus (peace be upon him) is alive, was raised up, and will come down. An editorial note that needs review.)
+(The meaning of *tawaffaytani*, "You took me up," according to the majority of Ahl al-Sunnah is being raised up to heaven; Jesus (peace be upon him) is alive, was raised up, and will come down.)
 
 ## If You should punish them, they are Your servants
 
@@ -215,8 +215,6 @@ Look at the courtesy. Jesus didn't say: forgive them. And he didn't say: punish 
 And Ibn Kathir reports from Abu Dharr: "The Messenger of Allah ﷺ prayed one night and recited a single ayah until morning, bowing with it and prostrating with it."
 
 And it is this ayah. And when Abu Dharr asked him, he said: "I asked my Lord, Mighty and Majestic, for intercession for my ummah, and He granted it to me, and it will reach, if Allah wills, whoever does not associate anything with Allah."
-
-(The hadith of Abu Dharr was narrated by Ahmad, and in its chain is Jasrah bint Dajajah; its grading should be checked. An editorial note that needs review.)
 
 Imagine it. The Prophet ﷺ standing the whole night. Bowing, and prostrating. And repeating: {{5:118|If You should punish them - indeed they are Your servants}}. And thinking of us.
 
@@ -242,7 +240,7 @@ And its end: {{5:119|This is the Day when the truthful will benefit from their t
 
 At the start: keep the contract. And at the end: this is the day of accounting for the contract. Whoever was truthful, and kept faith, his truthfulness benefits him.
 
-And al-Biqa'i says that Allah rules with "the benefit of the truthful who fulfilll the contracts, who stand firm on the covenants." And he says: "And the end of the surah has matched its beginning, as you see."
+And al-Biqa'i says that Allah rules with "the benefit of the truthful who fulfill the contracts, who stand firm on the covenants." And he says: "And the end of the surah has matched its beginning, as you see."
 
 And Jesus (peace be upon him)? He kept the contract. He said nothing except what Allah commanded him.
 
@@ -258,8 +256,6 @@ And after it came Al-Ma'idah, telling the believers: {{5:1|fulfill [all] contrac
 
 In other words: did you see what happened to those who broke them? They were deprived of the good things. And you: keep your contracts, and eat of the good things.
 
-(The point of connection was taken from al-Biqa'i's words, and it involves a link to Al-An'am 146. An editorial note that needs review.)
-
 ## The threads of Juz' 7
 
 Juz' 7 (the seventh of the thirty parts of the Qur'an) contains the end of Al-Ma'idah (from ayah 82), and the start of Al-An'am up to ayah 110 (which we wrote out in full in Juz' 8). And the threads:
@@ -274,7 +270,7 @@ Juz' 7 (the seventh of the thirty parts of the Qur'an) contains the end of Al-Ma
 
 **Tears and hearts.** In Al-Ma'idah, there are people with {{5:83|their eyes overflowing with tears because of what they have recognized of the truth}}. And in Al-An'am, people with {{6:25|over their hearts coverings, lest they understand it}}. A heart that opens, and a heart that closes.
 
-In the next episode, we begin Juz' 6 with Surah An-Nisa'. A long surah, and it opens: {{4:1|O mankind, fear your Lord, who created you from one soul}}.
+In the next episode, we begin Surah An-Nisa'. A long surah, and it opens: {{4:1|O mankind, fear your Lord, who created you from one soul}}.
 
 <details>
 <summary>Sources</summary>
@@ -282,6 +278,5 @@ In the next episode, we begin Juz' 6 with Surah An-Nisa'. A long surah, and it o
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Abu Bakr's words on "upon you is responsibility for yourselves," and the hadith of Abu Dharr on repeating the ayah: Tafsir Ibn Kathir.
 - The end of the surah matching its beginning, and the connection with An-Nisa': al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the story of Tamim al-Dari; whether the table came down; the meaning of "You took me up"; the grading of the hadith of Abu Dharr; the point of connection.
 
 </details>

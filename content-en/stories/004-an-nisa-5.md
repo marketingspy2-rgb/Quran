@@ -26,8 +26,6 @@ And Allah made the ruling clear. And He made exceptions for some people, among t
 
 Whoever wants peace, leave him be.
 
-(The rulings of these ayahs are tied to the circumstances of Madinah and the war at that time, and applying them is a matter for the scholars. An editorial note that needs review.)
-
 ## And never is it for a believer to kill a believer
 
 {{4:92|And never is it for a believer to kill a believer except by mistake. And whoever kills a believer by mistake - then the freeing of a believing slave and a compensation payment presented to the deceased's family [is required] unless they give [up their right as] charity. But if the deceased was from a people at war with you and he was a believer - then [only] the freeing of a believing slave; and if he was from a people with whom you have a treaty - then a compensation payment presented to his family and the freeing of a believing slave. And whoever does not find [one or cannot afford to buy one] - then [instead], a fast for two months consecutively, [seeking] acceptance of repentance from Allah. And Allah is ever Knowing and Wise}}
@@ -52,9 +50,9 @@ And then the warning:
 
 {{4:93|But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment}}.
 
-And al-Sa'di mentions that this warning is one "that makes hearts tremble."
+And al-Sa'di mentions that this warning is one "that makes hearts tremble." And he explains that the imams agree "that the view of the Khawarij and the Mu'tazilah, who make them stay forever in the Fire even if they affirmed Allah's oneness, is false": in other words, this is the recompense of the sin if nothing prevents it, and "repentance prevents it by consensus, and tawhid prevents it."
 
-(The eternity in this ayah has several explanations among Ahl al-Sunnah (the people of the Sunnah), and al-Sa'di mentioned them, among them that this is his recompense if He recompenses him, or that the eternity means a long stay. An editorial note that needs review.)
+(The eternity in this ayah has several explanations among Ahl al-Sunnah (the people of the Sunnah), and al-Sa'di mentioned them, among them that this is his recompense if He recompenses him, or that the eternity means a long stay.)
 
 ## Investigate
 
@@ -140,7 +138,7 @@ And al-Sa'di says: "And this ayah shows that praying in congregation is an indiv
 
 And al-Sa'di says: if the congregation is required in the middle of war, then how about when you're at home, and the mosque is right next to you? This is his view and the view of a group of scholars. Others say it is a communal obligation (*fard kifayah*, an obligation that is lifted from everyone once some people carry it out) or a strongly stressed sunnah. But they all agree that its reward is great, and that it shouldn't be taken lightly.
 
-(Praying in congregation being an individual obligation is al-Sa'di's view, and the scholars differ on the question. An editorial note that needs review.)
+(Praying in congregation being an individual obligation is al-Sa'di's view, and the scholars differ on the question.)
 
 {{4:103|And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides}}.
 
@@ -192,8 +190,6 @@ And the ayahs came down:
 
 {{4:107|And do not argue on behalf of those who deceive themselves}}.
 
-(The story of Tu'mah ibn Ubayriq is mentioned by Ibn Kathir and others in versions that differ in their details and in who the innocent man was, and the most authentic of them should be checked. An editorial note that needs review.)
-
 And think about it. The Qur'an came down to clear an innocent man, and to expose a thief from the very people who had come to defend him. In other words, justice in the religion of Allah doesn't favor a tribe or a relative. And in some versions the innocent man was a Jew, which means that even a non-Muslim is not to be wronged. That is the religion.
 
 {{4:108|They conceal [their evil intentions and deeds] from the people, but they cannot conceal [them] from Allah, and He is with them [in His knowledge]}}.
@@ -235,6 +231,5 @@ In the next episode: {{4:128|and settlement is best}}. And {{4:135|be persistent
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The story of Tu'mah ibn Ubayriq: Tafsir Ibn Kathir.
-- Editorial notes that need review: the rulings on the hypocrites in ayahs 88 to 91; the eternity in ayah 93; the obligation of the congregation; the story of Tu'mah.
 
 </details>

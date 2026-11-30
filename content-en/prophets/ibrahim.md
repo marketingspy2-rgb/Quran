@@ -62,7 +62,7 @@
     {"s": 42, "a": "13", "w": "mention", "angle": "Ash-Shura says that the religion ordained for us is the one Noah, Abraham, Moses and Jesus were enjoined with: establish the religion and do not be divided in it."},
     {"s": 43, "a": "26-28", "w": "scene", "angle": "Az-Zukhruf answers those who said 'we found our fathers on a religion': your forefather Abraham disowned the religion of his father and his people, and left tawhid as a word remaining among his descendants."},
     {"s": 51, "a": "24-37", "w": "scene", "angle": "Adh-Dhariyat is the surah of provision and generosity, so it takes from the story of the guests the face of the host: how he slipped away quietly to his family, brought a fat calf and set it near them. And it calls the guests honored."},
-    {"s": 53, "a": "36-37", "w": "mention", "angle": "An-Najm cites the scriptures of Abraham for the truth that every soul bears its own burden, and describes him with a single word that sums up his life: the one who fulfillled."},
+    {"s": 53, "a": "36-37", "w": "mention", "angle": "An-Najm cites the scriptures of Abraham for the truth that every soul bears its own burden, and describes him with a single word that sums up his life: the one who fulfilled."},
     {"s": 57, "a": "26", "w": "mention", "angle": "Al-Hadid says that prophethood and scripture were placed among the descendants of Noah and Abraham."},
     {"s": 60, "a": "4-6", "w": "scene", "angle": "Al-Mumtahanah came down about loyalty and disavowal, so it takes Abraham and those with him as the example of a clean break with their people, and makes one exception: his promise to ask forgiveness for his father."},
     {"s": 87, "a": "18-19", "w": "mention", "angle": "Al-A'la closes by saying that what is in it is in the former scriptures, the scriptures of Abraham and Moses."}
@@ -341,7 +341,7 @@ And the end of the supplication:
 
 Remember the phrase I told you to hold on to in the first chapter? As-Saffat said of him that he came to his Lord with a sound heart. And here he himself is the one saying that nothing else will benefit anyone on the Day of Resurrection. What he prayed for is what he was described with.
 
-And Ash-Shu'ara' doesn't stop at the supplication. It carries on from the words {{26:87|the Day they are resurrected}} and shows you that day itself. Paradise is brought near, Hellfire is laid open, and then you hear the voices of the worshippers in the Fire quarrelling with what they worshipped: [[26:97-98|By Allah, we were indeed in manifest error When we equated you with the Lord of the worlds]]. The very same words, "manifest error," that Abraham said to them in this world, they say about themselves there. And then the regret: [[26:100-101|So now we have no intercessors And not a devoted friend]].
+And Ash-Shu'ara' doesn't stop at the supplication. It carries on from the words {{26:87|the Day they are [all] resurrected}} and shows you that day itself. Paradise is brought near, Hellfire is laid open, and then you hear the voices of the worshippers in the Fire quarrelling with what they worshipped: [[26:97-98|By Allah, we were indeed in manifest error When we equated you with the Lord of the worlds]]. The very same words, "manifest error," that Abraham said to them in this world, they say about themselves there. And then the regret: [[26:100-101|So now we have no intercessors And not a devoted friend]].
 
 That's Ash-Shu'ara'. And now hear the same gathering from Surah Al-Anbiya':
 
@@ -587,7 +587,7 @@ And As-Saffat tells the same moment in different words:
 
 [[37:99]]
 
-There it was [[29:26|emigrate]], and here it's [[37:99|I will go]]. And there he closed with Allah's names, and here he closes with his own trust: [[37:99|He will guide me]]. He's going and he doesn't know the road, but he's sure his Lord will show him the way. And this isn't the first time you've heard it from him. In Ash-Shu'ara' he said {{26:78|Who created me, and He guides me}}. And in Az-Zukhruf he said [[43:27|Except for He who created me; and indeed, He will guide me]]. For him, guidance isn't a piece of information he picked up once and was done with. It's something he asks for with every step he takes.
+There it was [[29:26|emigrate]], and here it's [[37:99|I will go]]. And there he closed with Allah's names, and here he closes with his own trust: [[37:99|He will guide me]]. He's going and he doesn't know the road, but he's sure his Lord will show him the way. And this isn't the first time you've heard it from him. In Ash-Shu'ara' he said {{26:78|Who created me, and He [it is who] guides me}}. And in Az-Zukhruf he said [[43:27|Except for He who created me; and indeed, He will guide me]]. For him, guidance isn't a piece of information he picked up once and was done with. It's something he asks for with every step he takes.
 
 And Surah Maryam had already told you the decision from its very beginning, on the day his father threw him out: {{19:48|And I will leave you and those you invoke other than Allah}}. Three words for the same departure: withdrawing in Maryam, emigrating in Al-'Ankabut, and going in As-Saffat. Maryam called it withdrawing ('itizal) because the setting there is a home and a father, and a person withdraws from his family. And Al-'Ankabut called it emigrating (hijrah), because it's a surah that came down while the believers in Makkah were being persecuted for their religion, and near its end there's a call to them: [[29:56|O My servants who have believed, indeed My earth is spacious, so worship only Me]]. So Abraham in Al-'Ankabut is the first one who did it, before them.
 
@@ -1013,7 +1013,7 @@ And he closed with [[14:41|and the believers the Day the account is established]
 
 And now the question: why did the surah named after him choose the supplication and leave out all the events?
 
-Because Surah Ibrahim has a single theme running from its start: blessing, and being grateful for it or denying it. In it is [[14:7|If you are grateful, I will surely increase you]]. And a few ayahs before Abraham's supplication: [[14:28|Have you not considered those who exchanged the favor of Allah for disbelief]]. And one ayah before it: [[14:34|And if you should count the favor of Allah, you could not enumerate them]]. And straight after it: {{14:35|And when Abraham said}}.
+Because Surah Ibrahim has a single theme running from its start: blessing, and being grateful for it or denying it. In it is [[14:7|If you are grateful, I will surely increase you]]. And a few ayahs before Abraham's supplication: [[14:28|Have you not considered those who exchanged the favor of Allah for disbelief]]. And one ayah before it: [[14:34|And if you should count the favor of Allah, you could not enumerate them]]. And straight after it: {{14:35|when Abraham said}}.
 
 Ibn 'Ashur explains the link. He says that the people of Makkah who exchanged Allah's favor for disbelief "neglected to give thanks for the blessings Allah had settled them in, by answering the prayer of their father Abraham." In other words, Quraysh were living in a secure city while the people around them were being snatched away. Provisions came to them from everywhere, while they lived in a valley where nothing grows. And hearts fell toward them with longing. Where did all this come from? From the prayer of a man who stood here before them and said: {{14:35|make this city [Makkah] secure}}, {{14:37|provide for them from the fruits}}, and {{14:37|make hearts ... incline toward them}}. And what did they do? They worshipped idols. The very thing their father prayed that Allah would keep him and his sons away from.
 
@@ -1025,7 +1025,7 @@ What's left is to see what his Lord said about him. Because the Qur'an didn't se
 
 ?? If your prayer for your children or your family were written down in seven ayahs, what would be the first request in it?
 
-## Who fulfillled
+## Who fulfilled
 
 :: The commands he was tried with, the leadership that came after them, and the titles the Qur'an gave him.
 
@@ -1035,15 +1035,15 @@ You've walked with Abraham (peace be upon him) from the days he was a young man 
 
 [[2:124|was tried]]: ibtila' is testing. And [[2:124|with commands]]: the Arabic word is kalimat, literally "words." What were these words? Ibn Kathir says: "meaning: with laws, commands and prohibitions," and he mentions that the scholars differed over identifying them exactly. And al-Sa'di likewise: "meaning with commands and prohibitions." The ayah didn't list them. But you've just read the whole story, and you can count them yourself: he faced his father. He faced his people. He was thrown into the fire. He left his country. He set his nursing son and the boy's mother down in a valley with nothing in it. He was commanded to sacrifice his son. He built the House. Each one of these was a command that came to him.
 
-And the result is a single word: [[2:124|and he fulfilled them]]. It didn't say he did most of them. He fulfillled them, all of them. And al-Sa'di says: "So he fulfillled what Allah tried him with, completed it and carried it out in full."
+And the result is a single word: [[2:124|and he fulfilled them]]. It didn't say he did most of them. He fulfilled them, all of them. And al-Sa'di says: "So he fulfilled what Allah tried him with, completed it and carried it out in full."
 
 And Surah An-Najm (The Star) says it with another word, as it speaks about the scriptures:
 
 [[53:37]]
 
-[[53:37|fulfilled]]: the Arabic is waffa (وفّى), with a doubled middle letter, meaning he fulfillled again and again and again. Al-Sa'di says: "He carried out everything Allah tried him with." And Ibn Kathir reports from many of the early generations that he carried out everything he was commanded and fulfillled every station of worship, "so no great matter distracted him from a lesser one, nor a big one from a small one." If you were asked to sum up a person's life in a single word that would be written about him forever, there's nothing lovelier than this one.
+[[53:37|fulfilled]]: the Arabic is waffa (وفّى), with a doubled middle letter, meaning he fulfilled again and again and again. Al-Sa'di says: "He carried out everything Allah tried him with." And Ibn Kathir reports from many of the early generations that he carried out everything he was commanded and fulfilled every station of worship, "so no great matter distracted him from a lesser one, nor a big one from a small one." If you were asked to sum up a person's life in a single word that would be written about him forever, there's nothing lovelier than this one.
 
-And after the fulfillling came the reward: [[2:124|Indeed, I will make you a leader for the people]]. The imam, the leader, is the one people walk behind. Al-Sa'di says: "They follow your example in guidance and walk behind you to their eternal happiness." And look at the order: trial, then fulfillling, then leadership. He didn't become a leader and then get tried.
+And after the fulfilling came the reward: [[2:124|Indeed, I will make you a leader for the people]]. The imam, the leader, is the one people walk behind. Al-Sa'di says: "They follow your example in guidance and walk behind you to their eternal happiness." And look at the order: trial, then fulfilling, then leadership. He didn't become a leader and then get tried.
 
 And the moment he heard the reward, what did he say? [[2:124|And of my descendants]]. A couple of words. He didn't just say thank you and fall silent. He thought of his children straight away. This is the father you saw in the last chapter. And al-Sa'di says this came from his sincere care and his love that those who guide people should be many.
 
@@ -1055,7 +1055,7 @@ And now the titles. The Qur'an gave Abraham descriptions that were never gathere
 
 [[4:125]]
 
-[[4:125|And Allah took Abraham as an intimate friend]]. Ibn Kathir says he reached "the rank of khullah (intimate friendship), which is the highest station of love." And he says its cause was how much he obeyed his Lord. And al-Sa'di ties it to what we've just read: He took him as an intimate friend "because he fulfillled what he was commanded, and carried out what he was tried with." And remember al-Sa'di's words in the chapter on the sacrifice, that intimate friendship accepts no partner in the heart. So the sacrifice was the test of the intimate friendship, and he passed it.
+[[4:125|And Allah took Abraham as an intimate friend]]. Ibn Kathir says he reached "the rank of khullah (intimate friendship), which is the highest station of love." And he says its cause was how much he obeyed his Lord. And al-Sa'di ties it to what we've just read: He took him as an intimate friend "because he fulfilled what he was commanded, and carried out what he was tried with." And remember al-Sa'di's words in the chapter on the sacrifice, that intimate friendship accepts no partner in the heart. So the sacrifice was the test of the intimate friendship, and he passed it.
 
 And look at where the ayah comes. Before it there's talk about wishful thinking, with every religion saying "we're the best." So the ayah said the best religion is the religion of {{4:125|one who submits himself to Allah while being a doer of good and follows the religion of Abraham}}. And then it told you why his religion in particular: because the man behind it is the intimate friend of Allah.
 
@@ -1087,13 +1087,13 @@ And there's one more thing connected to his name: **the scriptures of Abraham**.
 
 And in An-Najm, together with the scriptures of Moses. The word suhuf, "scriptures," is the plural of sahifah, a page that is written on. In other words, a written revelation came down to Abraham. And what was in it? The Qur'an didn't give you the scriptures, but it gave you some of what was in them. An-Najm says that in them is: [[53:38-39|That no bearer of burdens will bear the burden of another And that there is not for man except that for which he strives]]. No one carries another's sin, and you have nothing but your own work. And Al-A'la says that what comes just before those two ayahs is in them, including: [[87:14-15|He has certainly succeeded who purifies himself And mentions the name of his Lord and prays]], and including: [[87:17|While the Hereafter is better and more enduring]].
 
-And look at how these meanings come out of the life of the man they were given to. No one bears another's burden: being Abraham's father didn't benefit his father, and having Azar as his father didn't harm Abraham. {{53:39|There is not for man except that [good] for which he strives}}: he was tried and he fulfillled. And {{87:17|the Hereafter is better and more enduring}}: he left his country and his family for its sake.
+And look at how these meanings come out of the life of the man they were given to. No one bears another's burden: being Abraham's father didn't benefit his father, and having Azar as his father didn't harm Abraham. {{53:39|There is not for man except that [good] for which he strives}}: he was tried and he fulfilled. And {{87:17|the Hereafter is better and more enduring}}: he left his country and his family for its sake.
 
 And these scriptures are all gone; nothing is left of them except what the Qur'an has preserved. And that's enough for you to know that the religion revealed to Muhammad ﷺ is nothing new. The same words were said to Abraham before him. And Surah An-Nisa' says it to those who find revelation strange: [[4:163|And we revealed to Abraham, Ishmael, Isaac, Jacob]]. And it says of his whole household, to those who envy: [[4:54|But we had already given the family of Abraham the Scripture and wisdom and conferred upon them a great kingdom]].
 
 A man of this standing: naturally everyone wants him for themselves. The Jews said he was one of them. The Christians said he was one of them. And the Arab polytheists said, we're his children. And the Qur'an judged between them.
 
-?? If your whole life were written in a single word, like "fulfillled," what word would you hope for? And what word would you be afraid of?
+?? If your whole life were written in a single word, like "fulfilled," what word would you hope for? And what word would you be afraid of?
 
 ## The most worthy of Abraham among the people
 
@@ -1171,7 +1171,7 @@ And now we come back to the question we started with: seven faces of one man. Wh
 
 Because each of these faces is the answer to a need. Someone who has a doubt and wants proof finds him in Al-An'am. Someone whose family isn't on his path finds him in Maryam. Someone standing alone in front of everyone finds him in Al-Anbiya'. Someone who wants to learn generosity finds him in Adh-Dhariyat. Someone who has been asked for the most precious thing he has finds him in As-Saffat. Someone building something for Allah and afraid it won't be accepted finds him in Al-Baqarah. And the father carrying the worry of his children finds him in Surah Ibrahim. If the story had been told once, in a single surah, it would have been a story you read and finished. But because it was spread out, Abraham is with you everywhere in the mushaf (the written copy of the Qur'an), and in every state you find yourself in.
 
-And beneath the seven faces there's one thing that never changes: {{2:131|I have submitted to the Lord of the worlds}}. The debater, the son, the young man, the host, the father, the builder and the one who prays: all of them are one man who said "I have submitted" and walked on it to the end of his life. And that's why the Qur'an called him a nation.
+And beneath the seven faces there's one thing that never changes: {{2:131|I have submitted [in Islam] to the Lord of the worlds}}. The debater, the son, the young man, the host, the father, the builder and the one who prays: all of them are one man who said "I have submitted" and walked on it to the end of his life. And that's why the Qur'an called him a nation.
 
 And remember his prayer in Ash-Shu'ara': {{26:84|And grant me a reputation of honor among later generations}}. As-Saffat tells you the answer:
 

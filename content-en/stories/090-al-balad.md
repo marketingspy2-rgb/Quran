@@ -100,6 +100,5 @@ But first: what is the difficult pass in front of you right now, the one you kno
 - The words of al-Suddi and Mujahid, the explanation of the two lips, and the two ways as "good and evil," from Ibn Mas'ud: Ibn Kathir.
 - "Permission was given to me for it only for an hour of a day": al-Bukhari (1832, 4295) and Muslim (1354), from Abu Shurayh.
 - Its name "Surah La Uqsimu," and its being Makkan: Ibn 'Ashur.
-- The links to At-Tin, Ash-Shams and Al-'Asr, and the contrast between the open city and the closed-in Fire: an editorial note, needs review.
 
 </details>

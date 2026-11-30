@@ -28,8 +28,6 @@ And if you ask them why? {{31:21|Rather, we will follow that upon which we found
 
 Notice the difference. Luqman, the wise father, taught his son *tawhid*, the belief that Allah alone is God and is worshipped alone. And these people follow fathers who went astray. It's the same fatherhood, but every father passes something different on to his son.
 
-(Note: the contrast between Luqman's fatherhood and blindly following the fathers is the writer's reflection. An editorial note that needs review.)
-
 ## The most trustworthy handhold
 
 {{31:22|And whoever submits his face to Allah while he is a doer of good - then he has grasped the most trustworthy handhold. And to Allah will be the outcome of [all] matters}}
@@ -84,8 +82,6 @@ And he mentions the Prophet's supplication that is in Sahih Muslim: "I cannot co
 
 In other words, however hard we try to describe Allah, we can't. And everything we know is little.
 
-(Note: this is a place about the attribute of speech belonging to Allah the Exalted, and the wording follows the way of the Salaf, the early generations of Muslims. An editorial note that needs review.)
-
 ## As a single soul
 
 {{31:28|Your creation and your resurrection will not be but as that of a single soul. Indeed, Allah is Hearing and Seeing}}
@@ -123,8 +119,6 @@ Al-Sa'di explains it: "Patient in hardship. Grateful in ease."
 The believer only has two states. If something good comes to him, he gives thanks. And if something hard comes to him, he is patient. And in both states he is doing well.
 
 And this ties together the threads of the two parts. The last juz': "the grateful." This juz': "patience and certainty." And the ayah says: the two together.
-
-(Note: linking the threads of the two parts is the writer's own arrangement. An editorial note that needs review.)
 
 ## Waves like canopies
 
@@ -166,8 +160,6 @@ As if it's saying: son of Luqman, your father taught you. But on the Day of Resu
 
 It's as if Luqman were saying to his son: I'm giving you wisdom now, because I won't be able to give you anything later.
 
-(Note: linking ayah 33 to the story of Luqman and his son is the writer's reflection. An editorial note that needs review.)
-
 {{31:33|so let not the worldly life delude you and be not deceived about Allah by the Deceiver}}. *Al-gharur*, the Deceiver, is Satan. Al-Sa'di says he is "the one who never stops deceiving the human being, and never neglects him at any time."
 
 ## The five
@@ -191,8 +183,6 @@ Ibn Kathir himself answers, hundreds of years ago: no one besides Him knows what
 After the baby has formed, some of His creation may be able to know its sex. But before that? And along with its sex: will this child be happy or wretched? What will its provision be? When will it die? That, no one knows except Allah.
 
 The same goes for the rain. Ibn Kathir says: "But when He commands it, the angels charged with that come to know it, and whomever Allah wills of His creation."
-
-(Note: the question of knowing what is in the wombs, and modern weather forecasting, needs careful presentation by a specialist; what is given here is Ibn Kathir's words. An editorial note that needs review.)
 
 And Ibn Kathir reports from 'A'ishah (may Allah be pleased with her): "Whoever tells you that he knows what will happen tomorrow has lied."
 
@@ -227,6 +217,5 @@ And Ar-Rum opens with astonishing news: a great empire was defeated, and the Qur
 - The Prophet's supplication "I cannot count Your praise; You are as You have praised Yourself": Sahih Muslim.
 - "These are the keys of the unseen, the knowledge of which Allah the Exalted has kept for Himself alone," the hadith of Buraydah "Five things that no one knows except Allah, the Mighty and Majestic" (Ahmad; Ibn Kathir said: its chain is sahih, authentic), "but when He commands that it be male or female, wretched or happy, the angels charged with that come to know it, and whomever Allah wills of His creation," "But when He commands it, the angels charged with that come to know it, and whomever Allah wills of His creation," and the saying of 'A'ishah "Whoever tells you that he knows what will happen tomorrow has lied": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - Ayahs from other surahs: "Indeed in that are signs for everyone patient and grateful" (Saba' 19), "So be patient. Indeed, the promise of Allah is truth. And let them not disquiet you who are not certain [in faith]" (Ar-Rum 60).
-- Editorial notes that need review: the contrast between Luqman's fatherhood and blindly following the fathers; the attribute of speech; linking the threads of the two parts; linking ayah 33 to the story of Luqman; knowing what is in the wombs in the light of modern medicine.
 
 </details>

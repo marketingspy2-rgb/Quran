@@ -61,7 +61,7 @@ His father said: «O my son, do not relate your vision to your brothers or they 
 
 [[12:8]]
 
-Joseph's brothers said to each other: «Joseph and his brother are more beloved to our father than we». It means: our father loves Joseph and his little brother more than us! «Indeed, our father is in clear error». "Error" here doesn't mean going wrong in religion. It means: they thought their father was mistaken in loving them so much. But Jacob, peace be upon him, was a prophet, and he wasn't mistaken.
+The brothers of Joseph (peace be upon him) said to each other: «Joseph and his brother are more beloved to our father than we». It means: our father loves Joseph and his little brother more than us! «Indeed, our father is in clear error». "Error" here doesn't mean going wrong in religion. It means: they thought their father was mistaken in loving them so much. But Jacob, peace be upon him, was a prophet, and he wasn't mistaken.
 
 Envy grew in their hearts. And envy spoils the heart. So they agreed on something very wrong: to take Joseph, peace be upon him, away from his father.
 

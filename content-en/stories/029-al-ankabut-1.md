@@ -112,8 +112,6 @@ And al-Sa'di says: "So be dutiful to your parents, and put obeying them first, e
 
 And do you remember the same meaning in Luqman? The same ban on obeying them in shirk, and it added: {{31:15|but accompany them in [this] world with appropriate kindness}}. The same test, repeated in two surahs close to each other: Al-'Ankabut and Luqman.
 
-(Note: the hadith is in Sahih Muslim at greater length, and the passage here is as Ibn Kathir quoted it. An editorial note that needs review.)
-
 ## Faith as far as it pays
 
 {{29:10|And of the people are some who say, "We believe in Allah," but when one [of them] is harmed for [the cause of] Allah, they consider the trial of the people as [if it were] the punishment of Allah. But if victory comes from your Lord, they say, "Indeed, We were with you." Is not Allah most knowing of what is within the breasts of all creatures}}
@@ -176,6 +174,5 @@ In the next episode, we'll see prophets who were tested. The first of them is No
 - "A question of denial," the hadith "The people most severely tested," and the story of Sa'd and his mother: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The hadith "Whoever calls to guidance": Sahih Muslim.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the wording of the hadith of Sa'd as Ibn Kathir quoted it.
 
 </details>

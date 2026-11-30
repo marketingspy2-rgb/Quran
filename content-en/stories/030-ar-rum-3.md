@@ -80,7 +80,7 @@ What is this *riba* here? Saheeh International renders the Arabic word *riba* as
 
 And he adds: "And like it is a deed by which one seeks more standing and showing off in front of people."
 
-(Note: taking *riba* in this ayah to mean a gift given to get back more is the view of al-Sa'di and a group of the scholars of tafsir; the prohibition of the well-known *riba*, interest, came in other ayahs. An editorial note that needs review.)
+(taking *riba* in this ayah to mean a gift given to get back more is the view of al-Sa'di and a group of the scholars of tafsir; the prohibition of the well-known *riba*, interest, came in other ayahs.)
 
 {{30:39|But what you give in zakah, desiring the countenance of Allah - those are the multipliers}}.
 
@@ -178,8 +178,6 @@ And then a shock: {{30:51|But if We should send a [bad] wind and they saw [their
 
 In other words, the very same people who were happy with the rain, if a wind came and ruined the crops and they turned yellow, would forget all the blessings. Al-Sa'di says: "So they forget the past blessings, and rush into disbelief!"
 
-(Note: in ayah 46, "the winds" came in the plural with mercy, and in ayah 51, "a wind" came in the singular with harm. This is a point some scholars of tafsir make about the Qur'an in general, but it did not appear in the sources relied on here for this place. An editorial note that needs review.)
-
 ## You will not make the dead hear
 
 {{30:52|So indeed, you will not make the dead hear, nor will you make the deaf hear the call when they turn their backs, retreating}}
@@ -230,8 +228,6 @@ You lived long enough. Al-Sa'di says: "That is: you were given a lifespan in whi
 
 And notice: "knowledge and faith" together. Not knowledge alone, and not faith alone. And do you remember, in the first episode, people who had knowledge of {{30:7|what is apparent of the worldly life}} but without faith? Here it's the opposite: knowledge with faith, and they are the ones who speak the truth on the Day of Resurrection.
 
-(Note: linking ayah 7 and ayah 56 comes from reflection. An editorial note that needs review.)
-
 {{30:57|So that Day, their excuse will not benefit those who wronged}}. Al-Sa'di says: "For the time for excuses has passed, so their excuse is not accepted."
 
 {{30:58|And We have certainly presented to the people in this Qur'an from every [kind of] example}}. Al-Sa'di says Allah set them out "because of Our care, Our mercy, Our kindness and the excellence of Our teaching."
@@ -260,7 +256,7 @@ And he says a sentence that sums up the whole juz': "This shows that every belie
 
 Certainty gives you weight. And whoever has no certainty is light; any wind carries him off.
 
-And Ibn Kathir mentions an amazing story about 'Ali ibn Abi Talib. From Qatadah: "A man from the Khawarij called out to 'Ali (may Allah be pleased with him) while he was in prayer, the dawn prayer, and said: {{39:65|And it was already revealed to you and to those before you that if you should associate [anything] with Allah, your work would surely become worthless, and you would surely be among the losers}}." The Khawarij were a group who broke away from 'Ali.
+And Ibn Kathir mentions a story that is narrated about 'Ali ibn Abi Talib. Qatadah narrates it: "A man from the Khawarij called out to 'Ali (may Allah be pleased with him) while he was in prayer, the dawn prayer, and said: {{39:65|And it was already revealed to you and to those before you that if you should associate [anything] with Allah, your work would surely become worthless, and you would surely be among the losers}}." The Khawarij were a group who broke away from 'Ali.
 
 In other words, this man was accusing 'Ali, while he was leading the people in the dawn prayer, by reciting at him the ayah about *shirk*, as if he were saying to him: you're a *mushrik*, someone who associates partners with Allah.
 
@@ -269,8 +265,6 @@ What did 'Ali do? Ibn Kathir says: "So 'Ali listened quietly to him until he und
 He didn't stop his prayer. He didn't shout. He didn't answer with words of his own. He answered with an ayah, and carried on.
 
 That's what it means not to be made light.
-
-(Note: the story was narrated by al-Tabari and Ibn Abi Hatim through more than one route, as Ibn Kathir mentions, and its chains need review before publication. An editorial note that needs review.)
 
 ## The surah's beginning and its end
 
@@ -287,8 +281,6 @@ At the end, the promise is bigger: your victory, your reward, and the Day of Res
 It's as if the surah is telling you: you saw how the small promise came true? So don't doubt the big promise.
 
 Al-Biqa'i sums up the aim of the surah: "Establishing that the whole matter belongs to Allah." And that's what the surah said at its start: {{30:4|To Allah belongs the command before and after}}.
-
-(Note: linking the promise about the Romans at the start of the surah with the promise at its end comes from reflection, and is not quoted word for word from a scholar of tafsir in the sources here. An editorial note that needs review.)
 
 ## The thread that ties it together
 
@@ -320,6 +312,5 @@ Ar-Rum told you {{30:60|So be patient}}. And Al-'Ankabut will tell you why you n
 - "That is: the shortfall in fruits and crops became clear because of sins," the saying of Abu al-'Aliyah, and the story of 'Ali with the man from the Khawarij in the dawn prayer: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "Establishing that the whole matter belongs to Allah," and "Since He, glory be to Him, ended the one before it with the statement that He is with the doers of good": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the meaning of *riba* in ayah 39; "the winds" and "a wind"; the link between ayah 7 and ayah 56; the chain of the story of 'Ali; the link between the promise about the Romans and the promise at the end of the surah.
 
 </details>

@@ -126,8 +126,6 @@ Joseph's inclination, which he left for Allah's sake, became a good deed for him
 
 And Ibn Kathir mentions other views on the meaning of *hamm*. And he mentions that some of the scholars of tafsir said the meaning is: had it not been for the proof, he would have inclined to her. In other words, he never had an inclination at all. And Ibn Kathir says: "And this view is questionable from the point of view of the Arabic language."
 
-(The meaning of Joseph's inclination and the protection of the prophets from sin is a delicate point of belief, and what is followed here is al-Sa'di's view together with the hadith of the two Sahihs. Editorial note, needs review.)
-
 What was the proof?
 
 There are many reports in the books. Some said he saw an image of his father. And some said he saw writing on the wall. And others besides.
@@ -187,8 +185,6 @@ And al-Sa'di says: "But Allah the Exalted has made signs and marks for truth and
 And remember the first episode? The shirt was the evidence of the lie. His brothers brought it with false blood on it. And now, the shirt itself is the evidence of his innocence.
 
 The shirt keeps coming back in this story. And we'll see it a third time at the end.
-
-(The recurring shirt in the story is a well-known observation, and the wording here is a reflection. Editorial note, needs review.)
 
 {{12:29|Joseph, ignore this}}. In other words, forget the matter; don't talk about it. And al-Sa'di says: "Seeking to cover it up for his household."
 
@@ -253,6 +249,5 @@ In the next episode, Joseph is in prison. Innocent, and wronged. But even there,
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "And if he intends a bad deed and does not do it" (the two Sahihs), the views on the inclination and the proof, and al-Tabari's words on leaving the proof unspecified: Tafsir Ibn Kathir.
-- Editorial notes that need review: the meaning of Joseph's inclination and the protection of the prophets; the recurring shirt.
 
 </details>

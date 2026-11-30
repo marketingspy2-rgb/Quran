@@ -28,7 +28,7 @@ And Ibn Kathir notices something in the word "sent down" (*nazzala*). He says th
 
 {{25:1|upon His Servant}}. He didn't say: upon His Messenger, or upon His Prophet. He said: His Servant (*'abd*). Al-Sa'di says of the Prophet ﷺ that he "perfected the ranks of servitude to Allah." In other words, the highest station the Prophet ﷺ reached is being a servant of Allah. And that is the most honorable description of all.
 
-And do you remember the end of the surah, which we'll reach in the last episode? {{25:63|And the servants of the Most Merciful}}. The surah begins with the servant and ends with the servants. (This is a reflection on the beginning and the end, an editorial note that needs review.)
+And do you remember the end of the surah, which we'll reach in the last episode? {{25:63|And the servants of the Most Merciful}}. The surah begins with the servant and ends with the servants.
 
 {{25:2|He to whom belongs the dominion of the heavens and the earth and who has not taken a son and has not had a partner in dominion and has created each thing and determined it with [precise] determination}}.
 
@@ -156,7 +156,7 @@ A simple question. I've put the two in front of you. Which is better?
 
 {{25:16|For them therein is whatever they wish, [while] abiding eternally}}. Anything you want.
 
-Al-Sa'di lists the delights of Paradise, and says the highest thing in it is "enjoying looking at the Face of the Merciful Lord, hearing His speech, being favored with nearness to Him, and the happiness of His pleasure." (Seeing Allah in the Hereafter is a matter of creed, an editorial note that needs review.)
+Al-Sa'di lists the delights of Paradise, and says the highest thing in it is "enjoying looking at the Face of the Merciful Lord, hearing His speech, being favored with nearness to Him, and the happiness of His pleasure."
 
 {{25:16|It is ever upon your Lord a promise [worthy to be] requested}}. In other words, it's a promise, and the believers ask Him for it.
 
@@ -212,7 +212,7 @@ In the next episode, Quraysh demand something bigger: why don't we see the angel
 - "It was named Al-Furqan because it opens by mentioning al-furqan, which is the Qur'an that separates truth from falsehood": al-Tafsir al-Muyassar.
 - "Clear in what it points to," and "for the Book came down only to separate the things that get confused, and to tell truth apart from falsehood": al-Biqa'i, Nazm al-Durar.
 - "Came down in portions, separated, set out ayah after ayah": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- "A month and two months would pass and no fire would be lit in his houses": the meaning of the hadith of 'A'ishah (may Allah be pleased with her) in Sahih al-Bukhari (6459).
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: "His Servant" at the beginning and "the servants of the Most Merciful" at the end (a reflection); seeing Allah in the Hereafter (a matter of creed).
 
 </details>

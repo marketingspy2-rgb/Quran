@@ -190,7 +190,7 @@ Al-Sa'di counts out the moments:
 
 - In this world, "when doubts come, by guiding to certainty." In other words, when someone tries to make you doubt your religion, Allah keeps you firm.
 - And "when desires appear, by firm resolve." In other words, when a chance to sin comes your way, Allah gives you the strength to refuse it.
-- And "at death, by firmness on the religion of Islam and a good ending."
+- And in the Hereafter: "at death, by firmness on the religion of Islam and a good ending."
 - And in the grave, "when the two angels ask their questions."
 
 And in al-Bukhari and Muslim, from al-Bara' ibn 'Azib (may Allah be pleased with him), the Prophet ﷺ said: "When the Muslim is questioned in the grave, he testifies that there is no deity but Allah and that Muhammad is the Messenger of Allah. That is His saying: {{14:27|Allah keeps firm those who believe, with the firm word}}."

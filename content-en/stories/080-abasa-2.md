@@ -24,7 +24,7 @@ Then "He will resurrect him," He raises him up. So: from a drop, to life, to a g
 
 {{80:23|No! Man has not yet accomplished what He commanded him}}.
 
-And after all this? Al-Sa'di says: "And despite all this he does not carry out what Allah commanded him, and has not fulfillled what He made obligatory on him; rather, he is still falling short, with the debt still owing!"
+And after all this? Al-Sa'di says: "And despite all this he does not carry out what Allah commanded him, and has not fulfilled what He made obligatory on him; rather, he is still falling short, with the debt still owing!"
 
 Then the surah gives him a simple test. Not the sky, not the stars. His plate:
 
@@ -86,7 +86,6 @@ But first: next time you eat, look at your plate and count. How many stages did 
 - The order of relatives "climbing upward," its being Makkan, and its being called "Surah al-A'ma": Ibn 'Ashur.
 - The aim of the surah, "purifying the one who is open to fearing Allah" and "feeling no need and living in luxury are a sign of turning away," and the link to Surah An-Nazi'at: al-Biqa'i, Nazm al-Durar.
 - "Barefoot, naked, uncircumcised": al-Bukhari (6527) and Muslim (2859); and "O 'A'ishah, the matter is too severe for them to look at one another": the wording of Muslim (2859).
-- The report of 'Umar on the *abb*: narrated by al-Tabari. (Narrated; needs checking.)
-- The contrast between "thinks himself without need" and *yughnihi*, and between the face that "frowned" and the faces at the end of the surah, and the example of the plate of rice: editorial note, needs review.
+- The report of 'Umar on the *abb*: narrated by al-Tabari.
 
 </details>

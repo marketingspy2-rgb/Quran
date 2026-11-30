@@ -87,7 +87,7 @@ And al-Sa'di says the settlement may be "that the woman gives up some of the rig
 
 And an example of this kind of settlement comes from the household of the Prophet ﷺ himself: the Mother of the Believers Sawdah bint Zam'ah (may Allah be pleased with her), when she grew old, was afraid the Prophet ﷺ would part from her. So she said: O Messenger of Allah, my day is for 'A'ishah. He accepted it from her, and she remained his wife. (Narrated by Abu Dawud and al-Tirmidhi, and al-Albani graded it sahih (authentic); her giving her day to 'A'ishah is in Sahih al-Bukhari.)
 
-(The report about Sawdah was narrated by Abu Dawud al-Tayalisi and others, and its basis in the Sahih is that she gave her day to 'A'ishah. An editorial note that needs review.)
+(The report about Sawdah was narrated by Abu Dawud al-Tayalisi and others, and its basis in the Sahih is that she gave her day to 'A'ishah.)
 
 And then: {{4:128|and settlement is best}}.
 
@@ -164,8 +164,6 @@ In other words, not just once. Always. In every situation.
 Don't lean toward the rich man because of his money. Or toward the poor man because you feel sorry for him. Justice.
 
 And remember Al-Ma'idah? {{5:8|be persistently standing firm for Allah, witnesses in justice}}. The same words, but turned around. Here it's {{4:135|standing firm in justice, witnesses for Allah}}. And there it's {{5:8|standing firm for Allah, witnesses in justice}}.
-
-(The difference between the word order of An-Nisa' 135 and Al-Ma'idah 8 is mentioned by some scholars of tafsir, and needs documenting. An editorial note that needs review.)
 
 ## O you who have believed, believe
 
@@ -252,6 +250,5 @@ In the last episode: {{4:148|Allah does not like the public mention of evil exce
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The report about Sawdah: Tafsir Ibn Kathir.
-- Editorial notes that need review: the report about Sawdah; the difference between the word order of the ayahs of An-Nisa' and Al-Ma'idah.
 
 </details>

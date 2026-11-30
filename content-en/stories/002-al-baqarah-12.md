@@ -28,13 +28,11 @@ And the reply comes in five Arabic words: {{2:275|But Allah has permitted trade 
 
 Let's understand the difference. First: it is Allah who made the distinction between them by His ruling, and He is the All-Knowing, the All-Wise. Ibn Kathir says they said these words "even though they knew that Allah had distinguished between this and that in His ruling." And second, from the wisdom of it: the person who borrows is usually in need. You give him a thousand, and you get back a thousand and a hundred, and that hundred you're taking out of his need. Ibn 'Ashur says: "He forbade *riba* because it is exploiting the need of the poor, and He permitted trade because it is helping those who seek what they need." And al-Sa'di says Allah forbade *riba* "because of the injustice and the evil outcome in it."
 
-(The modern forms of *riba* and their rulings are detailed by the people of fiqh (Islamic law) and fatwa, and the principle is presented here without going into the branches. Editorial note that needs review.)
-
 {{2:275|So whoever has received an admonition from his Lord and desists may have what is past}}.
 
 The door of repentance is open.
 
-And the one who goes back to it? {{2:275|those are the companions of the Fire; they will abide eternally therein}}. A severe threat. But al-Sa'di points out that eternity here is what it deserves "if nothing is found that prevents it," and "that *tawhid* (affirming Allah's oneness) and faith prevent eternity in the Fire," and that the texts are *mutawatir* (reported by so many that they cannot be doubted) that whoever has a mustard seed's weight of faith in his heart will come out of the Fire. In other words, it's a tremendous sin, but the Muslim who commits it doesn't become a disbeliever.
+And the one who goes back to it? {{2:275|those are the companions of the Fire; they will abide eternally therein}}. A severe threat. But al-Sa'di points out that eternity here is what it deserves "if nothing is found that prevents it," and "that *tawhid* (affirming Allah's oneness) and faith prevent eternity in the Fire," and that this is known "from the Book, the Sunnah and the consensus of the early generations of the Ummah." And in Sahih al-Bukhari, whoever has a mustard seed's weight of faith in his heart will come out of the Fire. In other words, it's a tremendous sin, but the Muslim who commits it doesn't become a disbeliever.
 
 ## Allah destroys interest
 
@@ -90,11 +88,11 @@ Compare it with *riba*. The lender who deals in interest: you haven't paid? We'l
 
 {{2:281|And fear a Day when you will be returned to Allah. Then every soul will be compensated for what it earned, and they will not be treated unjustly}}.
 
-And this ayah (verse), it has been reported, was the last ayah of the whole Qur'an to come down.
+And this ayah (verse), it has been reported from Ibn 'Abbas, may Allah be pleased with them both, was the last ayah of the whole Qur'an to come down, and the scholars have other views on the question too.
 
-(It is reported from Ibn 'Abbas (may Allah be pleased with them both) that it was the last thing revealed, narrated by al-Nasa'i and others, and there are other views on the question. Editorial note that needs review.)
+(It is reported from Ibn 'Abbas (may Allah be pleased with them both) that it was the last thing revealed, narrated by al-Nasa'i and others, and there are other views on the question.)
 
-Imagine. Twenty-three years of revelation. And the last word: remember the Day you will go back to Allah.
+Imagine. Twenty-three years of revelation. And among the very last things to come down: remember the Day you will go back to Allah.
 
 ## When you contract a debt
 
@@ -120,8 +118,6 @@ And the ayah goes into the details:
 And how many times has a friendship, or a bond between brothers, been ruined because of a debt that wasn't written down? One says: I gave you two thousand. And the other says: no, one thousand. And the Qur'an said from the start: write it down. Not because you don't trust him. Because you are human, and you forget.
 
 {{2:282|That is more just in the sight of Allah and stronger as evidence and more likely to prevent doubt between you}}.
-
-(The details of testimony, the number of witnesses and its rulings are set out in the books of fiqh, and the text is presented as it is. Editorial note that needs review.)
 
 ## A security deposit taken
 
@@ -201,13 +197,13 @@ Three words. "Pardon us": wipe out the sin. "Forgive us": cover it over. "Have m
 
 And the answer? Al-Sa'di says: "And Allah the Exalted answered their supplication on the tongue of His Prophet." And at every sentence, Allah said: "I have done so."
 
-(The hadith "I have done so" is in Sahih Muslim from Ibn 'Abbas. Editorial note that needs review.)
+(The hadith "I have done so" is in Sahih Muslim from Ibn 'Abbas.)
 
 This isn't just a supplication. It's a supplication that has been answered. And al-Sa'di says: "And from this is taken the principle of ease, and of removing hardship, in all matters of the religion."
 
 And al-Sa'di reports that the Prophet ﷺ said: whoever recites these two ayahs at night, they will be enough for him.
 
-(The hadith is in the two Sahihs from Abu Mas'ud al-Badri, may Allah be pleased with him. Editorial note that needs review.)
+(The hadith is in the two Sahihs from Abu Mas'ud al-Badri, may Allah be pleased with him.)
 
 Read them tonight. Before you sleep. After Ayat al-Kursi (the Verse of the Throne, 2:255).
 
@@ -262,6 +258,5 @@ Because the Qur'an never runs out. Every time you read it, it gives you somethin
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The pardon for "the talk of the soul and the passing thoughts of the heart": al-Tafsir al-Muyassar.
 - The link between the end of the surah and its start: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the modern forms of *riba*; the last ayah revealed; the rulings on testimony; the hadith "I have done so"; the hadith "they will be enough for him."
 
 </details>

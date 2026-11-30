@@ -52,13 +52,13 @@ And their answer: {{26:167|If you do not desist, O Lot, you will surely be of th
 
 We'll throw you out of the town.
 
-And notice how the threats progress. Noah's people said: we'll stone you. Lot's people said: we'll throw you out. And Pharaoh, at the beginning of the surah, said: I'll imprison you. Each one threatens in his own way, but the idea is the same: be quiet, or we'll get rid of you. (This brings together the places in the surah where threats are made, an editorial note that needs review.)
+And notice how the threats progress. Noah's people said: we'll stone you. Lot's people said: we'll throw you out. And Pharaoh, at the beginning of the surah, said: I'll imprison you. Each one threatens in his own way, but the idea is the same: be quiet, or we'll get rid of you.
 
 And what did Lot answer? {{26:168|Indeed, I am, toward your deed, of those who detest [it]}}.
 
 *Al-qalin*, "those who detest," al-Sa'di says: "those who hate it," meaning they loathe it, and "those who forbid it and warn against it."
 
-And notice the precision. Lot didn't say: I hate you. He said: I hate what you do. {{26:168|toward your deed}}. The hatred is for the act, and the sincere advice is for the person. (A reflection on the wording of the ayah, an editorial note that needs review.)
+And notice the precision. Lot didn't say: I hate you. He said: I hate what you do. {{26:168|toward your deed}}. The hatred is for the act, and the sincere advice is for the person.
 
 And he prayed: {{26:169|My Lord, save me and my family from [the consequence of] what they do}}.
 
@@ -116,7 +116,7 @@ Ibn Kathir answers. He says that Shu'ayb was one of them by lineage, "and He onl
 
 In other words, when He called them "the companions of the thicket," He linked them to the tree they worshipped. And Ibn Kathir says: "So He cut off the link of brotherhood between them, because of the meaning they were attributed to, even though he was their brother by lineage."
 
-And Ibn Kathir says that some people didn't notice this fine point, and thought that the companions of the thicket were a different people from Madyan. And he says that they are "the people of Madyan, according to the correct view." (There is a difference of opinion among the scholars of tafsir on this question, an editorial note that needs review.)
+And Ibn Kathir says that some people didn't notice this fine point, and thought that the companions of the thicket were a different people from Madyan. And he says that they are "the people of Madyan, according to the correct view."
 
 A single letter, one word left out, and all this meaning is in it. This is the Qur'an.
 
@@ -186,13 +186,13 @@ And al-Sa'di describes the scene: "A cloud shaded them, so they gathered beneath
 
 Imagine. People in intense heat. A cloud comes. They run under it, happy for the shade. And the cloud is the punishment itself.
 
-And look how the punishment came in the very form they had asked for. They said: {{26:187|So cause to fall upon us fragments of the sky}}. And the punishment came from the sky. (This is a reflection on the correspondence, an editorial note that needs review.)
+And look how the punishment came in the very form they had asked for. They said: {{26:187|So cause to fall upon us fragments of the sky}}. And the punishment came from the sky.
 
 ## The surah's second name
 
 Do you remember, in the first episode, I told you that al-Biqa'i explains why it's called Ash-Shu'ara' (The Poets)?
 
-Al-Biqa'i mentions a second name for it: Al-Zullah (The Cloud). And he says that "naming it Al-Zullah" carries a hint: that this Qur'an is more just in its clear explanation than "the measures that the story of Shu'ayb (peace be upon him) pointed to, with the measure and the scale." In other words, the Qur'an is the true scale, the scale that never tilts. And there's a warning in it: that its punishment is "more burning than the cloud, for whoever challenges Him with disobedience." (The name is mentioned by al-Biqa'i, an editorial note that needs review.)
+Al-Biqa'i mentions a second name for it: Al-Zullah (The Cloud). And he says that "naming it Al-Zullah" carries a hint: that this Qur'an is more just in its clear explanation than "the measures that the story of Shu'ayb (peace be upon him) pointed to, with the measure and the scale." In other words, the Qur'an is the true scale, the scale that never tilts. And there's a warning in it: that its punishment is "more burning than the cloud, for whoever challenges Him with disobedience."
 
 ## The Exalted in Might, the Merciful, for the last time in the stories
 
@@ -214,6 +214,5 @@ In the last episode, the surah goes back to Makkah. To the Prophet ﷺ and Quray
 - "He only did not say here 'their brother Shu'ayb' because they were attributed to the worship of al-Aykah, which was a tree," and "So He cut off the link of brotherhood between them...," and "the people of Madyan, according to the correct view": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "Naming it Al-Zullah," and "the measures that the story of Shu'ayb (peace be upon him) pointed to, with the measure and the scale," and "more burning than the cloud, for whoever challenges Him with disobedience": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: bringing together the places of threat; "toward your deed" (hatred for the act); whether the companions of the thicket are Madyan (a difference of opinion); the correspondence between "fragments of the sky" and the cloud; the name "Al-Zullah" for the surah.
 
 </details>

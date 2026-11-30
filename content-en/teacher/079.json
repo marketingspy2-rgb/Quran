@@ -46,7 +46,7 @@
   "ask": "If your whole life is {{79:46|an afternoon or a morning}}, and you're halfway through it now, what will you stop wasting your time on, starting today?"
  },
  "qs": [
-  { "f": "fh", "q": "Who are \"those who extract\" and \"those who remove with ease\"?", "o": ["The stars", "The angels who take the souls", "Horses", "The winds"], "a": 1, "why": "Al-Sa'di and al-Muyassar." },
+  { "f": "fh", "q": "Who are \"those who extract\" and \"those who remove with ease,\" according to most scholars of tafsir?", "o": ["The stars", "The angels who take the souls", "Horses", "The winds"], "a": 1, "why": "Al-Sa'di and al-Muyassar." },
   { "f": "fh", "q": "What was \"the greatest sign\" that Moses showed Pharaoh?", "o": ["Splitting the sea", "The staff and the hand", "The flood", "The locusts"], "a": 1, "why": "Al-Muyassar." },
   { "f": "fh", "q": "What did Pharaoh say to the people?", "o": ["I am a prophet", "I am your most exalted lord", "I am only your king", "He said nothing"], "a": 1, "why": "{{79:24|And said, \"I am your most exalted lord}}." },
   { "f": "fh", "q": "What are the qualities of the one whose refuge is Paradise?", "o": ["Rich and strong", "He feared the position of his Lord and kept his soul from its desires", "He talks a lot", "He has children"], "a": 1, "why": "{{79:40|But as for he who feared the position of his Lord and prevented the soul from [unlawful] inclination}}." },

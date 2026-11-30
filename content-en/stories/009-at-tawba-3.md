@@ -36,7 +36,7 @@ And here Allah reminds them of a story:
 
 If you don't support him, Allah supported him before. And there was no one with him except his companion, Abu Bakr al-Siddiq (may Allah be pleased with him).
 
-The day of the Hijrah (the emigration to Madinah). Quraysh were chasing the Prophet ﷺ. They wanted to kill him. And he and Abu Bakr al-Siddiq were in the cave of Thawr.
+The day of the Hijrah (the emigration to Madinah). Quraysh were chasing the Prophet ﷺ. They wanted to kill him. And he and Abu Bakr al-Siddiq (may Allah be pleased with him) were in the cave of Thawr.
 
 And al-Sa'di describes it: "when the enemies had spread out on every side, searching for the two of them to kill them."
 
@@ -90,8 +90,6 @@ And Allah reproached him. But look at how the reproach began: {{9:43|May Allah p
 
 And al-Sa'di explains that the reproach was for giving them permission "without testing them, so that the truthful would become clear to him from the liar."
 
-(The reproach of the Prophet ﷺ in this ayah, and how it stands with his protection from error (*'ismah*), is a point that needs precise wording. An editorial note that needs review.)
-
 ## They would have prepared for it
 
 {{9:44|Those who believe in Allah and the Last Day would not ask permission of you to be excused from striving with their wealth and their lives. And Allah is Knowing of those who fear Him}}
@@ -138,7 +136,7 @@ In other words, he dressed up his staying behind in the robe of piety!
 
 And the reply: {{9:49|Unquestionably, into trial they have fallen}}. He's already in the trial (*fitnah*). The trial of hypocrisy and lying.
 
-(Naming the speaker as al-Jadd ibn Qays comes in the reports of the sirah. An editorial note that needs review.)
+(Naming the speaker as al-Jadd ibn Qays comes in the reports of the sirah.)
 
 ## Never will we be struck except by what Allah has decreed for us
 
@@ -223,6 +221,5 @@ In the next episode: where does the zakah go? Eight categories. And the story of
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: the reproach "May Allah pardon you" and the Prophet's protection from error (*'ismah*); naming al-Jadd ibn Qays.
 
 </details>

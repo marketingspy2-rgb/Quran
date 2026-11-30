@@ -30,7 +30,7 @@ Second: {{62:2|and purifying them}}. The Arabic word is *yuzakkihim*. He makes t
 
 Third and fourth: {{62:2|and teaching them the Book and wisdom}}. Al-Muyassar says: "the Qur'an and the Sunnah (the Prophet's teachings and way)."
 
-And notice that purification (*tazkiyah*) came before teaching. In other words, before your head is filled with information, your heart has to be cleaned. Because knowledge in a dirty heart does no good. And in a little while you'll see a living example of this. (The note on the order of purification before teaching is an editorial note that needs reviewing; in Surah Al-Baqarah (The Cow), in the prayer of Abraham (Ibrahim), teaching came before purification.)
+And notice that purification (*tazkiyah*) came before teaching. In other words, before your head is filled with information, your heart has to be cleaned. Because knowledge in a dirty heart does no good. And in a little while you'll see a living example of this.
 
 And the result? Al-Sa'di says they became "among the most knowledgeable of creation; indeed, they were the leaders of the people of knowledge and religion, and the most perfect of creation in character." The very same people whose strong used to devour their weak.
 
@@ -62,7 +62,7 @@ And Ibn Kathir says they are "in a worse state than donkeys, because a donkey ha
 
 And now let me ask you a question. Don't think this example is only for the Jews. Do you have a mushaf (a copy of the Qur'an) at home? Do you have a Qur'an app on your phone? Do you know surahs by heart? Good. But have those surahs changed anything in you? Or are they just being carried?
 
-And Ibn Kathir reports a hadith (report of the Prophet's words) from Imam Ahmad in which the Prophet ﷺ used the same example for a Muslim: "Whoever talks on Friday while the imam is giving the sermon, he {{62:5|is like that of a donkey who carries volumes [of books]}}." (In its chain is Mujalid, about whom the hadith scholars have reservations; it needs reviewing before it is mentioned.)
+And Ibn Kathir reports a hadith (report of the Prophet's words) in Imam Ahmad's collection, with weakness in its chain (it includes Mujalid ibn Sa'id), in which it is narrated that the Prophet ﷺ used the same example for a Muslim: "Whoever talks on Friday while the imam is giving the sermon, he {{62:5|is like that of a donkey who carries volumes [of books]}}."
 
 And notice the link. The hadith says: the one who talks while the imam is giving the sermon. In other words, the one who doesn't listen. And that's our thread. The donkey carries the books, but doesn't read them. And the one who talks during the sermon is present, but doesn't listen.
 
@@ -78,7 +78,7 @@ And this is a question for you too. Why are you afraid of death? It's natural, e
 
 Look at the picture. You're fleeing from death. Running far away from it. And the ayah says: {{62:8|indeed, it will meet you}}. In other words, while you're running from it, it's coming at you from the front. As if you're running toward it without knowing.
 
-{{62:8|and He will inform you about what you used to do}}. And the word *yunabbi'*, "inform," has come back. In At-Tahrim: {{66:3|I was informed by the Knowing, the Acquainted}}. In At-Taghabun: {{64:7|then you will surely be informed of what you did}}. And now here. As if the whole juz' (part of the Qur'an) is saying: everything you did will be told to you. (Tracing the word "inform" across the juz' is an editorial note that needs reviewing.)
+{{62:8|and He will inform you about what you used to do}}. And the word *yunabbi'*, "inform," has come back. In At-Tahrim: {{66:3|I was informed by the Knowing, the Acquainted}}. In At-Taghabun: {{64:7|then you will surely be informed of what you did}}. And now here. As if the whole juz' (part of the Qur'an) is saying: everything you did will be told to you.
 
 {{62:9|O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade. That is better for you, if you only knew}}.
 
@@ -116,7 +116,7 @@ And Jabir ibn 'Abdullah, who was there, tells it, and the hadith is in al-Bukhar
 
 Imagine. The mosque was full. And a few minutes later, just twelve people. And the Prophet ﷺ standing, carrying on with his sermon, while the people went running out to the caravan.
 
-Why did they go out? We need to understand their circumstances. Madinah was going through days of hunger and high prices, and the caravan meant food and goods. So they were afraid of missing out. (The circumstance of high prices is mentioned in some reports; it needs reviewing.) But whatever the circumstances, Allah reproached them.
+Why did they go out? We need to understand their circumstances. Al-Hasan al-Basri mentions, and al-Tabari and al-Baghawi report it, that Madinah was going through days of hunger and high prices, and the caravan meant food and goods. So they were afraid of missing out. But whatever the circumstances, Allah reproached them.
 
 And who stayed? In the report of Muslim: "Among them were Abu Bakr and 'Umar."
 
@@ -126,7 +126,7 @@ And in another report that Ibn Kathir gives from Abu Ya'la, the Prophet ﷺ said
 
 And look at the words. Remember Al-Munafiqun? They said: {{63:7|until they disband}}. They wanted people to scatter away from the Prophet ﷺ. And they couldn't. And now here: {{62:11|they rushed to it}}. The Arabic word is *infaddu*, the same word as "disband" there; Saheeh International renders it here as "rushed to it." People scattered. But not because of the hypocrites. Because of trade. And al-Biqa'i says this ayah warns against turning away from the Prophet ﷺ "in any state at all, even while in agreement." In other words, even if you're a believer, and agree with him, if you left him during his sermon for something of this world, that is "the form of hypocrisy." Not hypocrisy, but its form.
 
-And the surah after it in the mushaf, Al-Munafiqun, closes with {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. And here: {{62:11|a diversion}}. The same root. As if Al-Jumu'ah gives you the scene, and Al-Munafiqun gives you the lesson. (The link between *lahw*, "diversion," and "let not ... divert you" is an editorial note that needs reviewing.)
+And the surah after it in the mushaf, Al-Munafiqun, closes with {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. And here: {{62:11|a diversion}}. The same root. As if Al-Jumu'ah gives you the scene, and Al-Munafiqun gives you the lesson.
 
 And the reply to those who went out was gentle: {{62:11|Say, "What is with Allah is better than diversion and than a transaction}}. There's no threat. There's a comparison. What is with Allah is better.
 
@@ -134,7 +134,7 @@ And {{62:11|and Allah is the best of providers}}. Al-Sa'di says a sentence that 
 
 And now take a step back, and look at the whole surah.
 
-It began with the Messenger who is {{62:2|reciting to them His verses and purifying them}}. And it ended with people leaving him {{62:11|standing}} as he gave the sermon. In other words, at the start you saw what the Messenger gives you: ayahs, purification and knowledge. And at the end you saw people who left that gift for a caravan. And in the middle, the donkey carrying books it doesn't read. Three pictures of the same idea: you have light; what are you going to do with it? (Comparing the opening with the close is an editorial note that needs reviewing.)
+It began with the Messenger who is {{62:2|reciting to them His verses and purifying them}}. And it ended with people leaving him {{62:11|standing}} as he gave the sermon. In other words, at the start you saw what the Messenger gives you: ayahs, purification and knowledge. And at the end you saw people who left that gift for a caravan. And in the middle, the donkey carrying books it doesn't read. Three pictures of the same idea: you have light; what are you going to do with it?
 
 And al-Biqa'i sums up the aim of the surah as "the obligation of gathering on it and the duty of turning toward it," and that its name, "Al-Jumu'ah," is the most fitting name for this meaning. In other words, the surah gathers you. And the caravan scattered them.
 
@@ -151,9 +151,7 @@ And before you go: the last Friday prayer you attended, do you remember what the
 - The explanation of the four names, the description of the Arabs' state before the Prophet was sent, "They knew his lineage...", the explanation of purification, "among the most knowledgeable of creation...", "And it is better than His blessing on them...", the questions in the example of the donkey, "And this is an easy matter...", "of sins and disobedience...", the meaning of *sa'y*, "And what necessarily follows from that is listening quietly to both," "So this shows that every matter, even if it is originally permissible...", "has lost the real loss...", "to seek earnings and trade," "Since being busy with trade...", "out of hurrying toward something that should not be hurried toward...", and "And being patient in obeying Allah does not make one miss provision": al-Sa'di.
 - The explanation of "the unlettered," "the Qur'an and the Sunnah," "They were charged with acting on the Torah...", "So go to listen to the sermon...", and "And in the ayah there is evidence that attending Friday prayer... are obligatory": al-Muyassar.
 - The hadith of Salman ("Who are they, O Messenger of Allah?" and "If faith were at the Pleiades..."): al-Bukhari and Muslim from Abu Hurayrah, via Ibn Kathir. And Mujahid's saying "They are the non-Arabs...": via Ibn Kathir.
-- "in a worse state than donkeys...", the hadith "Whoever talks on Friday while the imam is giving the sermon..." (Ahmad, with Mujalid in its chain; needs reviewing), the reason for the name and the virtues of Friday, the hadith of Jabir about the caravan ("so the people went out and only twelve men remained," and among them Abu Bakr and 'Umar), and "the valley would have flowed with fire upon you" (Abu Ya'la; needs reviewing): Ibn Kathir.
+- "in a worse state than donkeys...", the hadith "Whoever talks on Friday while the imam is giving the sermon..." (Ahmad, with a weak chain that includes Mujalid ibn Sa'id), the reason for the name and the virtues of Friday, the hadith of Jabir about the caravan ("so the people went out and only twelve men remained," and among them Abu Bakr and 'Umar), and "the valley would have flowed with fire upon you": Ibn Kathir.
 - "storing the volumes of the Torah and moving them from house to house...": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
-- Editorial notes that need reviewing: the order of purification before teaching; tracing the word "inform" across the juz'; the circumstance of high prices at the time of the caravan; the link between "a diversion" and "let not ... divert you"; and comparing the opening with the close.
-- A sensitive point: the example of the donkey about the Jews; it is presented as a general warning to everyone who carries the Book and does not act on it, as the scholars of tafsir did.
 
 </details>

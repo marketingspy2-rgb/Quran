@@ -28,7 +28,7 @@ And after the heavens and the earth come the angels: {{35:1|[who] made the angel
 
 Al-Sa'di says they are messengers in two senses: "in carrying out His commands of decree," meaning the ones who carry out Allah's commands in the universe, like the rain and the wind. "And as intermediaries between Him and His creation in conveying His religious commands," meaning the ones who come down with revelation to the prophets.
 
-{{35:1|having wings, two or three or four}}: some of them have two wings, some three, and some four. And Ibn Kathir mentions that the Prophet ﷺ "saw Gabriel (Jibril) on the night of the Night Journey, and he had six hundred wings." (An editorial note that needs review: the wording of the hadith in the Sahih is that the Prophet ﷺ saw Gabriel with six hundred wings, and Ibn Kathir mentioned it by its meaning; it needs checking.)
+{{35:1|having wings, two or three or four}}: some of them have two wings, some three, and some four. And Ibn Kathir mentions that the Prophet ﷺ "saw Gabriel (Jibril) on the night of the Night Journey, and he had six hundred wings."
 
 {{35:1|He increases in creation what He wills}}. In other words, Allah is not bound by anything. He adds to His creation whatever He wants.
 
@@ -106,7 +106,7 @@ The first: {{35:5|so let not the worldly life delude you}}. Al-Sa'di says: "with
 
 The second: {{35:5|and be not deceived about Allah by the Deceiver}}. Who is "the Deceiver," *al-gharur*? Al-Sa'di says: "who is Satan (Shaytan)."
 
-And how does he deceive you "about Allah"? He makes you bold about disobeying, and you say: Allah is Forgiving, Merciful. He uses Allah's mercy to pull you away from Allah. (An editorial note that needs review: this is an explanation of the meaning of being deceived about Allah, and it needs documenting from the sources.)
+And how does he deceive you "about Allah"? He makes you bold about disobeying, and you say: Allah is Forgiving, Merciful. He uses Allah's mercy to pull you away from Allah.
 
 {{35:6|Indeed, Satan is an enemy to you; so take him as an enemy}}.
 
@@ -140,7 +140,7 @@ The wind stirs up the clouds. The clouds are driven to a dead land. The rain com
 
 {{35:9|Thus is the resurrection}}. In other words, in exactly the same way, the dead will rise.
 
-Al-Sa'di explains: the One who gave life to the earth "will raise the dead from their graves after decay has torn them apart." And he says that He "will drive rain to them just as He drove it to the dead land, and send it down upon them, and the bodies and souls will come to life from the graves." (An editorial note that needs review: the mention of rain that brings the bodies back to life comes in hadiths, and al-Sa'di is pointing to it.)
+Al-Sa'di explains: the One who gave life to the earth "will raise the dead from their graves after decay has torn them apart." And he says that He "will drive rain to them just as He drove it to the dead land, and send it down upon them, and the bodies and souls will come to life from the graves."
 
 And do you remember Ya-Sin? {{36:33|And a sign for them is the dead earth. We have brought it to life}}. The same proof keeps coming back. Because it's a proof you see with your own eyes every year.
 
@@ -181,8 +181,6 @@ From dust. Then from a sperm-drop. Then mates, male and female.
 And al-Sa'di mentions two views on its meaning. One of them is that a lifespan is shortened through causes. And among them he mentions: "fornication, disobedience to parents, and cutting the ties of kinship." And Ibn Kathir mentions the authentic hadith: "Whoever would love for his provision to be expanded and his *athar* to be extended, let him keep the ties of kinship." (Reported by al-Bukhari and Muslim. And *athar* here means his term of life.)
 
 And al-Sa'di brings it together: "The meaning is that the length and shortness of life, whether through a cause or without a cause, are all within His knowledge, the Exalted."
-
-(An editorial note that needs review: the question of a lifespan increasing and decreasing, and how to reconcile that with the term that is already written, is one of the fine questions of divine decree.)
 
 ## The two seas
 
@@ -241,6 +239,5 @@ In the next episode, an ayah turns the picture around. Allah says to all people:
 - "Because that is proof of the perfection of His power, the vastness of His dominion, the comprehensiveness of His mercy, the wonder of His wisdom, and the all-encompassing reach of His knowledge," "in carrying out His commands of decree," "and as intermediaries between Him and His creation in conveying His religious commands," "This requires attachment to Allah the Exalted and needing Him in every respect, and that none be called upon except Him, and none be feared or hoped in except Him," "includes remembering it with the heart by acknowledging it, with the tongue by praising, and with the limbs by obeying," "For remembering His blessings, the Exalted, is a call to thanking Him," "You are turned away from worshipping the Creator, the Provider, to worshipping the created, the provided-for," "So you have an example in the messengers before you," "with its pleasures, its desires, and the cravings of the self, so that it distracts you from what you were created for," "who is Satan," "Let his enmity always be on your mind, and do not neglect fighting him at any time; for he sees you while you do not see him, and he is always lying in wait for you," "was made attractive to him by Satan and made to look good in his eyes," "The first did evil and saw truth as falsehood and falsehood as truth, and the second did good and saw truth as truth and falsehood as falsehood," "You are only responsible for conveying the message, and nothing of their guidance is your responsibility," "will raise the dead from their graves after decay has torn them apart," "will drive rain to them just as He drove it to the dead land, and send it down upon them, and the bodies and souls will come to life from the graves," "O you who want honor! Seek it from the One in whose hand it lies; for honor is in the hand of Allah, and it is only attained by obeying Him," "recitation, glorifying Allah, praising Him, declaring that there is no god but Him, and every good and fine word," "If he has no righteous deed, no word of his is raised to Allah the Exalted," "wants to be raised up by them," "only increases in humiliation and sinking down," "fornication, disobedience to parents, and cutting the ties of kinship," "The meaning is that the length and shortness of life, whether through a cause or without a cause, are all within His knowledge, the Exalted," "so that those who drink, those who plant, and those who farm may benefit from them," "so that the air surrounding the earth is not spoiled by the smells of the animals that die in the sea," "One of them increases and the other decreases, and they become equal," "Not even the *qitmir*, which is the most worthless of things," "Because they are either lifeless objects, or dead people, or angels busy obeying their Lord," and "So be certain that this matter He has informed you of is as if seen with the eye": al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "O Allah, none can withhold what You have given, and none can give what You have withheld": al-Bukhari and Muslim.
 - The ayah "And why should I not worship He who created me": Ya-Sin 22. "And to Him you will be returned": Ya-Sin 83. "And a sign for them is the dead earth. We have brought it to life": Ya-Sin 33. "Work, O family of David, in gratitude. And few of My servants are grateful": Saba' 13.
-- Editorial notes that need review: the wording of the hadith of the six hundred wings; the explanation of "being deceived about Allah"; the rain by which the bodies come back to life; the question of a lifespan increasing and decreasing.
 
 </details>

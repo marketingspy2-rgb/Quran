@@ -14,7 +14,7 @@ You might not realize it, but you say these words every day. In every prostratio
 
 So what does *sabbih*, "exalt," mean? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "Declare the name of your Lord, the Most High, free of any partner and of all deficiencies." In other words, you are saying: Allah is far above every flaw and every lack. And al-Sa'di says that the exalting is that which "includes remembering Him, worshipping Him, and humbling oneself before His majesty." And think about the position you say it in: while you're prostrating, your face on the ground, in the lowest position possible. And at that very moment you say: my Lord, the Most High. You are down below, and He is above.
 
-The surah is called Al-A'la (The Most High), and al-Muyassar says: "because it opens with this description of Allah, glorified is He, exalted be His majesty." Ibn 'Ashur says that 'A'ishah called it "Sabbih," and that most scholars of tafsir called it Al-A'la. And it is Makkan according to the majority. Al-Bara' ibn 'Azib says, as reported in al-Bukhari: "The Messenger of Allah ﷺ had not yet come to Madinah before I had recited {{87:1|Exalt the name of your Lord, the Most High}}." In other words, the Companions memorized it early, before the Hijrah, the emigration to Madinah.
+The surah is called Al-A'la (The Most High), and al-Muyassar says: "because it opens with this description of Allah, glorified is He, exalted be His majesty." Ibn 'Ashur says that 'A'ishah called it "Sabbih," and that most scholars of tafsir called it Al-A'la. And it is Makkan according to the majority. Al-Bara' ibn 'Azib mentions, as reported in al-Bukhari, that the Prophet ﷺ did not arrive in Madinah until he (al-Bara') had already recited {{87:1|Exalt the name of your Lord, the Most High}} "among other surahs like it." In other words, the Companions memorized it early, before the Hijrah, the emigration to Madinah.
 
 Then the surah tells you who this Lord is:
 
@@ -38,7 +38,7 @@ Remember Al-Layl (The Night)? {{92:7|We will ease him toward ease}}. The same wo
 
 And here is the same command you heard at the end of Al-Ghashiyah: remind. But here there's a condition: "if [it] should benefit." Ibn Kathir says: "That is: remind where the reminder benefits. And from this is taken the etiquette of spreading knowledge: one does not place it with those who are not fit for it." And he mentions the saying of 'Ali: "Speak to people of what they know."
 
-How do you put this into practice? When you want to advise someone, choose the time and the way. Not while they're angry, and not in front of people where it embarrasses them. And al-Sa'di says that if the reminding "increases evil or decreases good, you are not commanded to do it." And Ibn 'Uthaymeen mentions that there is a second view: remind in every case, whether it benefits or not.
+How do you put this into practice? When you want to advise someone, choose the time and the way. Not while they're angry, and not in front of people where it embarrasses them. And al-Sa'di says that if the reminding "increases evil or decreases good, the reminder is not something you are commanded to do." And Ibn 'Uthaymeen mentions that there is a second view: remind in every case, whether it benefits or not.
 
 {{87:10-13|He who fears [Allah] will be reminded. But the wretched one will avoid it. [He] who will [enter and] burn in the greatest Fire. Neither dying therein nor living}}.
 
@@ -83,9 +83,8 @@ But first: next time you're in prostration, saying *Subhana Rabbiya al-A'la*, wh
 - The link to Surah At-Tariq, "in brief" and "in detail": al-Biqa'i, Nazm al-Durar.
 - The Prophet ﷺ saying "Exalted is my Lord, the Most High" in prostration: Sahih Muslim (772).
 - Reciting "Exalt the name" and "Al-Ghashiyah" at the two Eids and at Friday prayer: Sahih Muslim (878).
-- "The Messenger of Allah ﷺ had not yet come to Madinah before I had recited Exalt the name of your Lord, the Most High": Sahih al-Bukhari (4941).
+- "He did not come until I had recited Exalt the name of your Lord, the Most High, among other surahs like it": Sahih al-Bukhari (4941).
 - "Why did you not pray with Exalt the name of your Lord, By the sun and its brightness, and By the night when it covers": al-Bukhari (705), and Muslim (465) with similar wording.
-- "Put it in your prostration": Abu Dawud and Ibn Majah. (Its grading needs confirming.)
-- The links to Ash-Shams and Al-Layl, the contrast between "Exalt the name of your Lord" and "mentions the name of his Lord," and between the grass and this world, and the picture of prostration: an editorial note, needs review.
+- "Put it in your prostration": Abu Dawud (869) and Ibn Majah (887), graded weak by al-Albani.
 
 </details>

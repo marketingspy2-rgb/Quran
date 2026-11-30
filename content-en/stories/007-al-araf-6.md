@@ -74,8 +74,6 @@ Created beings in this world can't bear it. But in Paradise, Allah will bring th
 
 And do you remember Surah Yunus? {{10:26|For them who have done good is the best [reward] and extra}}. And the "extra" is looking at the Face of Allah.
 
-(The question of seeing Allah in this world and in the Hereafter is one of the questions of belief, and what is quoted here is from al-Sa'di, following the way of Ahl al-Sunnah. An editorial note that needs review.)
-
 {{7:143|And when he awoke, he said, "Exalted are You! I have repented to You, and I am the first of the believers}}.
 
 ## Take them with determination
@@ -252,6 +250,5 @@ In the next episode: the people of the Sabbath. And {{7:172|Am I not your Lord}}
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the question of seeing Allah.
 
 </details>

@@ -12,7 +12,7 @@ In al-Bukhari and Muslim, the Prophet ﷺ said to a Companion named Ubayy ibn Ka
 
 Imagine your Lord mentioning you by name. Ubayy couldn't hold back his tears. And this surah is the one that was recited to him.
 
-And it has many names. Ibn 'Ashur mentions six: "Lam Yakun," "Al-Qayyimah," "Al-Bayyinah," "Ahl al-Kitab" (the People of the Scripture), "Al-Bariyyah" (Creation), and "Al-Infikak" (Being Parted). Al-Sa'di says it is Madinan, revealed in Madinah, and Ibn 'Ashur mentions that it came down around the end of the third year after the Hijrah, the Prophet's emigration to Madinah, or the beginning of the fourth.
+And it has many names. Ibn 'Ashur mentions six: "Lam Yakun," "Al-Qayyimah," "Al-Bayyinah," "Ahl al-Kitab" (the People of the Scripture), "Al-Bariyyah" (Creation), and "Al-Infikak" (Being Parted). The scholars differed over whether it is Makkan or Madinan, and Ibn 'Ashur prefers that it is Madinan, revealed in Madinah, and he mentions that it came down around the end of the third year after the Hijrah, the Prophet's emigration to Madinah, or the beginning of the fourth.
 
 {{98:1|Those who disbelieved among the People of the Scripture and the polytheists were not to be parted [from misbelief] until there came to them clear evidence}}.
 

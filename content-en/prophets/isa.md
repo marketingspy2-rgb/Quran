@@ -482,7 +482,7 @@ The promise is clear: [[5:115|Indeed, I will sent it down to you]]. And the thre
 
 Was it actually sent down? The Qur'an stopped at the promise. Al-Sa'di mentioned the two possibilities and closed: "And Allah knows best the reality of the matter." And Ibn Kathir reported the view of those who said that they were afraid of the condition, so it wasn't sent down, then he said: "But what the majority hold is that it was sent down." And what food was on it? The Qur'an didn't say, and the reports about it are many and differ, and we can't be certain about them.
 
-So why did this story come only in Al-Ma'idah? And why was the whole surah named after it? Look at the surah: it begins with a command to fulfilll contracts, it contains the lawful and the forbidden in food, and it contains the covenants that were taken from the People of the Scripture and that they broke. And the story of the table has all three: food, a sign, and a covenant that comes with a threat. Whoever asks for a sign and is given what he asked for now has a covenant around his neck. So the surah that began with contracts closed with people who asked for something from the heaven and were told: take it, but be careful what comes with it.
+So why did this story come only in Al-Ma'idah? And why was the whole surah named after it? Look at the surah: it begins with a command to fulfill contracts, it contains the lawful and the forbidden in food, and it contains the covenants that were taken from the People of the Scripture and that they broke. And the story of the table has all three: food, a sign, and a covenant that comes with a threat. Whoever asks for a sign and is given what he asked for now has a covenant around his neck. So the surah that began with contracts closed with people who asked for something from the heaven and were told: take it, but be careful what comes with it.
 
 These are the ones who believed. And the majority, the ones from whom he felt disbelief, didn't stop at denying him.
 
@@ -654,7 +654,7 @@ Then a direct call:
 
 The same words as An-Nisa': [[5:77|do not exceed limits in your religion]] (the Arabic is the same, *la taghlu fi dinikum*; Saheeh International renders it here "do not exceed limits" and in An-Nisa' "do not commit excess"). And the problem, according to the ayah, didn't start with them: [[5:77|and do not follow the inclinations of a people who had gone astray before]]. People before them went wrong, and they walked behind them.
 
-Why did Al-Ma'idah go on about this longer than other surahs? Because it is the surah of covenants. Al-Sa'di says at the first place: "When He, exalted is He, mentioned the taking of the covenant from the people of the two Scriptures, and that they did not fulfilll it but broke it, He mentioned their sayings." And the first and greatest covenant is tawhid.
+Why did Al-Ma'idah go on about this longer than other surahs? Because it is the surah of covenants. Al-Sa'di says at the first place: "When He, exalted is He, mentioned the taking of the covenant from the people of the two Scriptures, and that they did not fulfill it but broke it, He mentioned their sayings." And the first and greatest covenant is tawhid.
 
 And At-Tawbah has another angle. It is the surah of disavowal (Bara'ah) and the clean break, so it mentions the saying in one sentence:
 

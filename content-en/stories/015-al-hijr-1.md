@@ -14,9 +14,7 @@ And he says that the clearest thing that represents this meaning is the story of
 
 And so it was with Quraysh, the tribe that ruled Makkah. The Qur'an was clear to them; they knew it wasn't the words of a human being. And even so, they denied it.
 
-And al-Biqa'i also says that the word *al-hijr* itself carries the meaning of enclosing and gathering in. Like a stone wall that surrounds something and protects it. And the whole surah is about a Qur'an that is preserved, surrounded by protection on every side.
-
-(Linking the meaning of the word "al-Hijr" to enclosing and protecting is al-Biqa'i's choice, and it needs the reviewer's look. An editorial note that needs checking.)
+And al-Biqa'i also says that the word *al-hijr* itself carries the meaning of enclosing and gathering in. And he says its spirit is "the enclosing that sets what is enclosed apart from everything else, with no confusion at all." In other words, like a wall that surrounds something and sets it apart from everything else. And that is exactly the aim of the surah: a Qur'an that gathers the truth, clear, never confused with anything else.
 
 ## A Book and a Qur'an
 
@@ -220,6 +218,5 @@ In the next episode, the first story: Adam (peace be upon him), and Iblees, who 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah, the difference between "the Book" and "the Qur'an," and what the word "al-Hijr" points to: al-Biqa'i, Nazm al-Durar.
 - The saying of Ibn 'Abbas about the preceding and the later ones: Tafsir Ibn Kathir.
-- Editorial notes that need checking: linking the word "al-Hijr" to enclosing.
 
 </details>

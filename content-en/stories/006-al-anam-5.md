@@ -50,7 +50,7 @@ And the answer: {{6:121|And if you were to obey them, indeed, you would be assoc
 
 Al-Sa'di says: "Because you would have taken them as allies besides Allah." In other words, whoever gives the right to make things lawful and unlawful to anyone other than Allah has associated partners with Him.
 
-(The ruling on meat over which Allah's name was left out, on purpose or by forgetting, is a matter of difference among the jurists, and al-Sa'di mentions the view of many scholars. An editorial note that needs review.)
+(The ruling on meat over which Allah's name was left out, on purpose or by forgetting, is a matter of difference among the jurists, and al-Sa'di mentions the view of many scholars.)
 
 ## Is one who was dead...
 
@@ -132,8 +132,6 @@ In other words: O devils among the jinn, you led a great many people astray.
 
 And al-Sa'di says something frightening: "That when the wrongdoing and corruption of the servants increase, and they withhold the rights that are due, wrongdoers are put in charge over them."
 
-(Linking oppressive rulers being set over people to the people's own wrongdoing is al-Sa'di's view on this ayah, and it needs to be presented in a balanced way. An editorial note that needs review.)
-
 {{6:130|O company of jinn and mankind, did there not come to you messengers from among you}}.
 
 {{6:130|and the worldly life had deluded them}}.
@@ -186,7 +184,7 @@ Al-Sa'di says: "What was for Allah, they did not care about or pay attention to.
 
 {{6:137|And likewise, to many of the polytheists their partners have made [to seem] pleasing the killing of their children}}.
 
-Al-Sa'di mentions: "It is *wa'd*, the burying alive: they used to bury their children for fear of poverty, and the girls for fear of shame."
+Al-Sa'di mentions: "It is *wa'd*, the burying alive: they used to bury their sons for fear of poverty, and the girls for fear of shame."
 
 Imagine it. A little girl. And her father buries her alive. And for them this was religion and custom!
 
@@ -229,6 +227,5 @@ In the next episode, Allah answers them: who created the livestock? {{6:143|eigh
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The reason for the surah's name: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the ruling on meat over which Allah's name was left out; oppressors being set over people because of the people's wrongdoing.
 
 </details>

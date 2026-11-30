@@ -68,7 +68,7 @@ And al-Sa'di makes clear that this ruling is tied to the time of war only: "unti
 
 And he also says: "So if at some times there is no war, for one reason or another, then there is no killing and no taking of captives."
 
-In other words, the ayah isn't a general command for every time and place. These are rulings of battle. (Rulings on fighting and prisoners go back to those in authority and the people of knowledge, and how they are presented to a general reader is an editorial note that needs review.)
+In other words, the ayah isn't a general command for every time and place. These are rulings of battle.
 
 {{47:4|That [is the command]. And if Allah had willed, He could have taken vengeance upon them [Himself], but [He ordered armed struggle] to test some of you by means of others. And those who are killed in the cause of Allah - never will He waste their deeds}}
 
@@ -284,6 +284,5 @@ And in it is the question that has been waiting for us since the start of this p
 - The meaning of *balahum* from Ibn 'Abbas, Mujahid, Qatadah and Ibn Zayd, the hadith on replying to one who sneezes, the sayings of Mujahid and Muhammad ibn Ka'b on "which He has made known to them," the hadith "In Paradise there is a sea of milk..." (al-Tirmidhi), "since they used to sit with the Messenger of Allah ﷺ...," the hadith "I was sent, and the Hour, like these two" (al-Bukhari), and the hadith of 'Abd Allah ibn Sarjis (Muslim): Ibn Kathir.
 - The hadith "By Allah, I ask Allah's forgiveness and turn to Him in repentance...": al-Bukhari.
 - The hadith "By Allah, you are the best land of Allah..." (no. 3925, and he said: *hasan sahih gharib*): al-Tirmidhi.
-- Editorial notes that need review: the rulings of fighting and prisoners, and that they are rulings of war that go back to those in authority.
 
 </details>

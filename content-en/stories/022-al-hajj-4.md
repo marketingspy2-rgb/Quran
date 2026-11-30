@@ -136,7 +136,7 @@ But the ayah goes on with something even more amazing:
 
 If the fly came and took something from them, they couldn't get it back.
 
-Picture an idol, with food that people have placed in front of it. And a fly came and took some of it. The idol can't do a thing. (This is an illustrative picture: an editorial note that needs review.)
+Picture an idol, with food that people have placed in front of it. And a fly came and took some of it. The idol can't do a thing.
 
 {{22:73|Weak are the pursuer and pursued}}.
 
@@ -148,7 +148,7 @@ In other words, the idol is weak, and the fly is weak. But the weakest of all is
 
 {{22:74|They have not appraised Allah with true appraisal. Indeed, Allah is Powerful and Exalted in Might}}.
 
-And this isn't only about idols. Anything you attach yourself to instead of Allah, money, or people, or a position, ask yourself: can it create a fly? (This is a generalization of the meaning: an editorial note that needs review.)
+And this isn't only about idols. Anything you attach yourself to instead of Allah, money, or people, or a position, ask yourself: can it create a fly?
 
 ## He chooses
 
@@ -241,6 +241,5 @@ We'll see it in the next episode.
 
 - "Urging God-consciousness" and "Since the one before it ended by warning of the greatest terror...": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the picture of the fly and the idol; extending the example of the fly to everything a person attaches himself to besides Allah; the examples of jihad by teaching and advice; the examples of "hardship brings about ease."
 
 </details>

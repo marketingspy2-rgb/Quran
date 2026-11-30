@@ -795,7 +795,7 @@ Then the surah tells of the one who taught him, and that he saw him. Al-Sa'di ho
 
 And after it, an ayah about him: [[53:17|The sight of the Prophet did not swerve, nor did it transgress its limit]]. Swerve (zagha) means turn right and left. And transgress (tagha) means go beyond the limit. A man standing before the greatest thing any created being has seen, and his eye didn't wander here or there, and didn't go beyond what it was permitted. And al-Sa'di says: "And this is the perfection of good manners on his part, may the blessings and peace of Allah be upon him." And he explains it: "That he stood in the station in which Allah placed him, and did not fall short of it, nor go beyond it, nor turn away from it."
 
-And it ends: [[53:18|He certainly saw of the greatest signs of his Lord]]. The same word as the ayah of Al-Isra': [[17:1|to show him of Our signs]]. There it was a promise, and here it was fulfillled.
+And it ends: [[53:18|He certainly saw of the greatest signs of his Lord]]. The same word as the ayah of Al-Isra': [[17:1|to show him of Our signs]]. There it was a promise, and here it was fulfilled.
 
 And he came back the same night. And morning rose over Makkah. What was he going to tell them? They had called him a liar in things they could understand, so what about this? But he didn't keep quiet. And the Qur'an called what happened after it by its name:
 

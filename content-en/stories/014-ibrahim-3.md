@@ -48,7 +48,7 @@ So now is your time. And al-Sa'di says: "So let the servant send ahead for himse
 
 And then a list: the heavens and the earth. Rain. Fruits. Ships. Rivers. The sun and the moon, {{14:33|continuous [in orbit]}}. The night and the day.
 
-*Da'ibayn*, "continuous." In other words, they never stop. And al-Sa'di says: "They do not slacken and do not tire." The sun has been rising and setting for millions of years. It has never once broken down.
+*Da'ibayn*, "continuous." In other words, they never stop. And al-Sa'di says: "They do not slacken and do not tire." The sun rises and sets every day, in an order that never breaks down.
 
 {{14:34|And He gave you from all you asked of Him}}.
 
@@ -68,8 +68,6 @@ Why the difference? Here the context is about people who {{14:28|exchanged the f
 
 It's as if the two ayahs were two sides of one coin. The human being is most unjust and ungrateful. And Allah is Forgiving and Merciful. And praise be to Allah that He meets our wrongdoing with His forgiveness.
 
-(The comparison between the endings of the two ayahs in An-Nahl and Ibrahim is mentioned by some scholars of tafsir, and the explanation given here is our own judgment. An editorial note that needs checking.)
-
 ## Abraham's supplication
 
 {{14:35|And [mention, O Muhammad], when Abraham said, "My Lord, make this city [Makkah] secure and keep me and my sons away from worshipping idols}}
@@ -80,7 +78,7 @@ And here comes the story the surah was named after.
 
 The first prayer: security for Makkah. And al-Sa'di says that Allah answered it: "so much so that no wrongdoer ever intended evil against it except that Allah broke him, as He did to the companions of the elephant."
 
-And do you remember Surah Al-Fil (The Elephant) in Juz' 'Amma, the last of the thirty parts of the Qur'an? That was the fulfilllment of Abraham's prayer.
+And do you remember Surah Al-Fil (The Elephant) in Juz' 'Amma, the last of the thirty parts of the Qur'an? That was the fulfillment of Abraham's prayer.
 
 The second prayer: {{14:35|and keep me and my sons away from worshipping idols}}.
 
@@ -168,8 +166,6 @@ And al-Sa'di points out: "Except that his prayer for his father {{9:114|was only
 
 And see the link with the last episode. The good word, {{14:24|whose root is firmly fixed and its branches [high] in the sky}}. And Abraham planted his descendants in a valley with no crops. And out of it grew the greatest tree: a line of descendants that included Muhammad ﷺ.
 
-(Comparing Abraham's prayer to the good tree is a reflection. An editorial note that needs checking.)
-
 In the last episode, the Day {{14:42|when eyes will stare [in horror]}}, and the last ayah: {{14:52|This [Qur'an] is notification for the people}}.
 
 <details>
@@ -177,6 +173,6 @@ In the last episode, the Day {{14:42|when eyes will stare [in horror]}}, and the
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Hagar's words "Is it Allah who commanded you to do this?... Then He will not let us be lost" (al-Bukhari, from Ibn 'Abbas): Tafsir Ibn Kathir, at the ayah of Al-Baqarah 127.
-- Editorial notes that need checking: the comparison between the endings of the ayahs of An-Nahl and Ibrahim; comparing Abraham's prayer to the good tree.
+- The difference between the endings of the two ayahs in An-Nahl and Ibrahim: Ibn 'Ashur, al-Tahrir wa al-Tanwir (An-Nahl 18).
 
 </details>

@@ -94,8 +94,6 @@ So don't say "everything is written, so what's the use of supplication and effor
 
 And do you remember the first episode? {{13:11|Indeed, Allah will not change the condition of a people until they change what is in themselves}}. The same rule.
 
-(The matter of eliminating and confirming, and the relationship between the Preserved Tablet and the scrolls of the angels, is a delicate point of belief. An editorial note that needs checking.)
-
 ## Upon you is only notification
 
 {{13:40|And whether We show you part of what We promise them or take you in death, upon you is only the [duty of] notification, and upon Us is the account}}
@@ -175,6 +173,6 @@ In the next episode, we begin the best of stories. Joseph (Yusuf), and the dream
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The link with Surah Yusuf: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the matter of eliminating and confirming.
+- The example of keeping family ties and a long life: al-Bukhari (5986).
 
 </details>

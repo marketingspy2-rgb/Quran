@@ -184,7 +184,7 @@ And it is reported that this silence made one of the Companions most learned in 
 
 Ibn 'Abbas is afraid for himself. He's saying: we see things we're not happy with and we keep quiet, so where do we stand in this ayah?
 
-So 'Ikrimah, who was his student, said to him: Don't you see that they hated what those people were doing and went against them, and said, {{7:164|Why do you advise a people whom Allah is about to destroy}}? In other words, their very words show that they hated the wrongdoing. And in another report in Ibn Kathir, Ibn 'Abbas first says: "I don't know whether those who spoke were saved," and 'Ikrimah goes on: "I kept at him until I made him see that they were saved, so he gave me a garment to wear." He gave him a garment, out of his joy at the answer.
+So 'Ikrimah, who was his student, said to him: Don't you see that they hated what those people were doing and went against them, and said, {{7:164|Why do you advise [or warn] a people whom Allah is [about] to destroy}}? In other words, their very words show that they hated the wrongdoing. And in another report in Ibn Kathir, Ibn 'Abbas first says: "I don't know whether those who spoke were saved," and 'Ikrimah goes on: "I kept at him until I made him see that they were saved, so he gave me a garment to wear." He gave him a garment, out of his joy at the answer.
 
 So that's the first view: that the silent ones were saved. And al-Sa'di prefers it and says: "And the apparent meaning is that they were among those saved, because Allah singled out the wrongdoers for destruction, and He did not mention that they were wrongdoers." And Ibn Kathir mentions that there is a second view, that they were among those destroyed.
 

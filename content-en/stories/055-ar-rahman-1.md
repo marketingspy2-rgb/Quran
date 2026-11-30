@@ -36,7 +36,7 @@ The surah didn't begin with just "In the name of Allah." It began with Allah's n
 
 And straight after it, the first blessing: {{55:2|Taught the Qur'an}}.
 
-Pay attention to the order. The Qur'an is mentioned before the creation of man. It's as if Allah is telling you: the greatest thing I have given you, greater even than your own existence, is this Book. Because existence without guidance has no meaning. (This is one understanding of the order; editorial note, needs review.)
+Pay attention to the order. The Qur'an is mentioned before the creation of man. It's as if Allah is telling you: the greatest thing I have given you, greater even than your own existence, is this Book. Because existence without guidance has no meaning.
 
 And al-Sa'di says about the teaching of the Qur'an: "This is the greatest favor and mercy with which He showed mercy to His servants."
 
@@ -120,7 +120,7 @@ And here is a lovely story. Ibn Kathir mentioned a hadith from Jabir, that the P
 
 Imagine. The jinn responded better than the Companions. Because the Companions stayed silent, and the jinn answered.
 
-The hadith was narrated by al-Tirmidhi, who said: "This is a *gharib* hadith" (one that comes through a single, unusual chain). (There is discussion about its chain; editorial note, needs review.) And it has another narration from Ibn 'Umar in al-Tabari.
+The hadith was narrated by al-Tirmidhi, who said: "This is a *gharib* hadith" (one that comes through a single, unusual chain). And it has another narration from Ibn 'Umar in al-Tabari.
 
 And al-Sa'di says after it: "This is how the servant should be: when Allah's blessings and favors are recited to him, he should acknowledge them, and give thanks, and praise Allah for them."
 
@@ -202,7 +202,7 @@ Everything on the earth will pass away. Everything you've seen. You, and those a
 
 And only One remains: {{55:27|the Face of your Lord, Owner of Majesty and Honor}}.
 
-Al-Muyassar says: "And in the ayah is the affirmation of the attribute of the Face for Allah the Exalted, in the way that befits Him, glory be to Him, without likening it to anything and without asking how." (A matter of belief; editorial note, needs review.)
+Al-Muyassar says: "And in the ayah is the affirmation of the attribute of the Face for Allah the Exalted, in the way that befits Him, glory be to Him, without likening it to anything and without asking how."
 
 And Ibn Kathir reported a lovely piece of advice from al-Sha'bi: "When you recite {{55:26|Everyone upon the earth will perish}}, do not stop until you recite {{55:27|And there will remain the Face of your Lord, Owner of Majesty and Honor}}." In other words, don't stop at the perishing. Carry on to the remaining.
 
@@ -210,7 +210,7 @@ And {{55:27|Owner of Majesty and Honor}}: al-Sa'di explains it. Majesty (*al-jal
 
 And the question here is a little puzzling: is perishing a blessing? How can {{55:28|So which of the favors of your Lord would you deny}} come after it?
 
-Think about it. If this world never ended, the oppressor would stay an oppressor forever, and the oppressed would stay oppressed forever. Perishing is what opens the door to justice. And to the meeting. (This is a reflection; editorial note, needs review.)
+Think about it. If this world never ended, the oppressor would stay an oppressor forever, and the oppressed would stay oppressed forever. Perishing is what opens the door to justice. And to the meeting.
 
 ## {{55:29|every day He is bringing about a matter}}
 
@@ -325,6 +325,5 @@ And the next episode opens another door. The door of someone who feared. And bec
 - The hadith "He lets out a scream that is heard by everything near him except the two weighty ones": Sahih al-Bukhari.
 - "The repetition drives away heedlessness and reinforces the proof" (from al-Husayn ibn al-Fadl), and "This deserves to be called enumeration, not repetition": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - "The Bride of the Qur'an," "the one that holds what the Qur'an has of ornaments and fine garments...," and "the states of the three groups mentioned in Ar-Rahman": al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the meaning of mentioning the teaching of the Qur'an before the creation of man; the chain of the hadith about reciting the surah to the jinn; the attribute of the Face; perishing being a blessing; the link to Al-Hadid ("the Scripture and the balance"); the mention of pearls in the Gulf.
 
 </details>

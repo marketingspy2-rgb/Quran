@@ -212,8 +212,6 @@ And they point to people in Paradise. In this world they were poor, and the big 
 
 And how does it end for the people of the Heights? Al-Sa'di says: "Then Allah the Exalted admits them into Paradise by His mercy; for His mercy precedes and overcomes His anger."
 
-(There are many views on who the people of the Heights are, and what is adopted here is the one al-Sa'di judged correct. An editorial note that needs review.)
-
 ## Pour upon us some water
 
 {{7:50|And the companions of the Fire will call to the companions of Paradise, "Pour upon us some water or from whatever Allah has provided you." They will say, "Indeed, Allah has forbidden them both to the disbelievers}}
@@ -252,6 +250,5 @@ In the next episode: {{7:55|Call upon your Lord in humility and privately}}. And
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: who the people of the Heights are.
 
 </details>

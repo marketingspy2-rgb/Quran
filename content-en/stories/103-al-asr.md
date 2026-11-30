@@ -8,7 +8,7 @@ In Al-Humazah (The Backbiter) you saw a man who was losing: he laughs at people,
 
 And this surah is very short. Ibn 'Ashur says it's one of the three shortest surahs in the Qur'an, along with Al-Kawthar and An-Nasr. Remember them? We read them just a little while ago. Only three ayahs (verses). But look at what has been said about it.
 
-It's reported that when one of the Companions, the people who lived alongside the Prophet ﷺ, met his friend, the two of them wouldn't part, as Ibn Kathir reports from al-Tabarani, "except after one of them had recited Surah Al-'Asr to the other," and then they would say salam, the greeting of peace, to each other and go on their way. (The grading of this report needs confirming.)
+It's reported that when one of the Companions, the people who lived alongside the Prophet ﷺ, met his friend, the two of them wouldn't part, as Ibn Kathir reports from al-Tabarani, "except after one of them had recited Surah Al-'Asr to the other," and then they would say salam, the greeting of peace, to each other and go on their way.
 
 And Imam al-Shafi'i, one of the great scholars of Islam, said a famous line about it, which Ibn 'Uthaymeen passes on: "If Allah had sent down to His servants no proof except this surah, it would have been enough for them." But Ibn 'Uthaymeen explains what he meant: "Enough for them as an admonition, not enough for them as legislation." In other words, there's no prayer in it, no fasting, no rulings. But whoever reads it and understands it, it's enough of a reminder to wake them up.
 
@@ -50,7 +50,7 @@ The third: {{103:3|and advised each other to truth}}. *Tawasaw*, "advised each o
 
 The fourth: {{103:3|and advised each other to patience}}. And al-Sa'di divides patience into three: "patience in obeying Allah, patience in keeping away from disobeying Allah, and patience with Allah's painful decrees." Patience while you do the hard thing, like getting up for the Fajr (dawn) prayer. Patience while you leave something you want that is forbidden. And patience when something hurts you and changing it isn't in your hands.
 
-And al-Sa'di notices a lovely order: "With the first two matters the servant perfects himself, and with the last two he perfects others." So the first two are for you. And the last two are for the people around you. It isn't enough to save yourself alone.
+And al-Sa'di notices a lovely order: "With the first two matters a person perfects himself, and with the last two he perfects others." So the first two are for you. And the last two are for the people around you. It isn't enough to save yourself alone.
 
 Before we say goodbye to the surah, go back to its beginning and compare it with its end. It started with *al-'asr*, time, which moves on and runs out. And it ended with *al-sabr*, patience. It's as if it's telling you: time passes over you whether you like it or not, but patience is what lets you live it right.
 
@@ -62,7 +62,7 @@ But first: what is the thing that takes up your time every day, and that, if you
 <summary>Sources</summary>
 
 - One of the three shortest surahs, its being Makkan, and its order of revelation: Ibn 'Ashur.
-- The report about the Companions meeting and reciting Surah Al-'Asr: Ibn Kathir, from al-Tabarani. (Its grading needs confirming.)
+- The report about the Companions meeting and reciting Surah Al-'Asr: Ibn Kathir, from al-Tabarani.
 - Al-Shafi'i's saying and its explanation "enough for them as an admonition": Ibn 'Uthaymeen.
 - *Al-'asr* as time and the changing conditions in it, putting "every" in place of "the," *fi* for containment and the loss that surrounds, and the pillars of faith from the hadith of Gabriel (Muslim 8): Ibn 'Uthaymeen.
 - "the night and the day, the setting of the servants' actions," "loss has levels," the three kinds of patience, and perfecting oneself and others: al-Sa'di.

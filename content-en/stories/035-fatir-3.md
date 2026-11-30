@@ -38,8 +38,6 @@ Al-Sa'di says: "So all of them Allah the Exalted chose to inherit this Book, eve
 
 If you feel you fall short, that you wrong yourself, don't say: I'm not one of the people of the Qur'an. You are one of them. But there are higher levels. You can climb up to them.
 
-(Editorial note that needs review: the scholars of tafsir have different views on the three groups in this ayah, and on whether the one who wrongs himself is included among the chosen; we have relied on al-Sa'di's view.)
-
 And the words {{35:32|by permission of Allah}} after "foremost in good deeds." Why? Al-Sa'di says: "so that he is not deluded by his own deeds; rather, he only got ahead in good deeds by Allah the Exalted granting him success and helping him." And he says: "So he should busy himself with thanking Allah the Exalted for what He has blessed him with."
 
 You see? Even the one who is foremost is asked to be thankful. The thread of this juz' (one of the thirty parts of the Qur'an) once again.
@@ -100,7 +98,7 @@ In other words: didn't We give you a long enough life to remember in?
 
 And al-Sa'di lists what Allah gave them: "We let you enjoy the world, poured provision on you, arranged the means of comfort for you, lengthened your lives, sent you sign after sign, kept sending you warners, and tested you with ease and hardship, so that you would turn to Us and come back to Us."
 
-And how long a life is enough? Ibn Kathir mentions that the soundest report from Ibn 'Abbas is "sixty years." And in Sahih al-Bukhari there is a hadith that Allah has "left no excuse" for the one whom He lets reach sixty years. In other words, he has no excuse left. (Editorial note that needs review: the wording of the hadith in al-Bukhari.)
+And how long a life is enough? Ibn Kathir mentions that the soundest report from Ibn 'Abbas is "sixty years." And in Sahih al-Bukhari there is a hadith that Allah has "left no excuse" for the one whom He lets reach sixty years. In other words, he has no excuse left.
 
 {{35:37|and the warner had come to you}}. And al-Sa'di says after it: "Far from it, far from it! The time when it was possible has passed."
 
@@ -142,7 +140,7 @@ Here: {{35:41|Indeed, Allah holds the heavens and the earth, lest they cease. An
 
 The same word: *yumsik*, which Saheeh International renders "withholds" in the first and "holds" here. And the same phrase: *min ba'dihi*, "thereafter," "after Him."
 
-The One who holds back mercy is the One who holds up the sky. And if He let it go, there would be no one to hold it. (Editorial note that needs review: linking "holds" at the start of the surah with this ayah is the writer's own reflection.)
+The One who holds back mercy is the One who holds up the sky. And if He let it go, there would be no one to hold it.
 
 And al-Sa'di says something that makes your skin crawl: that if Allah "commanded the sky, it would pelt them with stones, and if He gave the earth leave, it would swallow them, but His forgiveness, His forbearance and His generosity encompass them."
 
@@ -218,6 +216,5 @@ And in Saba' we'll see a family that was thankful: David (Dawud) and Solomon (Su
 - Ibn 'Abbas's saying on the length of life, "sixty years," and al-Bukhari's hadith on leaving no excuse for the one who reaches sixty years: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "Establishing Allah's complete power": al-Biqa'i, Nazm al-Durar.
 - The ayah "[All] praise is [due] to Allah, to whom belongs whatever is in the heavens and whatever is in the earth": Saba' 1. "Work, O family of David, in gratitude. And few of My servants are grateful": Saba' 13.
-- Editorial notes that need review: the views on the three groups of heirs and whether the one who wrongs himself is included among the chosen; the wording of the hadith on leaving no excuse for the one who reaches sixty; linking "holds" at the start of the surah with ayah 41 (the writer's reflection).
 
 </details>

@@ -84,13 +84,11 @@ Before you can blink!
 
 Who was this person? Al-Sa'di reports: "The scholars of tafsir said: he was a learned, righteous man in Solomon's court, called Asaf ibn Barkhiya," and that he knew Allah's greatest name, and called on Allah by it, and the throne appeared. Then al-Sa'di says: "And Allah knows best whether this is what is meant, or whether he had knowledge from the Scripture by which he was able to bring what is far and achieve what is hard?!"
 
-(Note: naming the one who had knowledge from the Scripture as "Asaf ibn Barkhiya" is a reported saying, most likely from the Isra'iliyyat (reports taken from the People of the Book), and al-Sa'di himself held back on it. An editorial note that needs review.)
+(naming the one who had knowledge from the Scripture as "Asaf ibn Barkhiya" is a reported saying, most likely from the Isra'iliyyat (reports taken from the People of the Book), and al-Sa'di himself held back on it.)
 
 And notice something important: the *'ifrit* had strength. And this person had "knowledge." And knowledge got there before strength.
 
 And remember al-Biqa'i? The aim of the surah is "displaying knowledge and wisdom."
-
-(Note: linking the man of knowledge outdoing the *'ifrit* with the aim of the surah comes from reflection. An editorial note that needs review.)
 
 ## This is from the favor of my Lord
 
@@ -166,8 +164,6 @@ Meaning: this is glass, not water.
 
 And here Bilqis understood everything. She understood that the one in front of her was no ordinary king. And that what she sees with her eyes can be different from the truth. Just as she thought the glass was water, she used to think the sun was a god.
 
-(Note: linking the illusion of the water with the illusion of sun worship comes from reflection, and some scholars of tafsir mention it. An editorial note that needs review.)
-
 And she said: {{27:44|My Lord, indeed I have wronged myself, and I submit with Solomon to Allah, Lord of the worlds}}.
 
 Look at her words: "with Solomon." Not to Solomon. She submitted along with him, to Allah.
@@ -190,6 +186,5 @@ And in the next episode, we'll see a people who didn't come down from their prid
 <summary>Sources</summary>
 
 - All quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the name "Asaf ibn Barkhiya"; linking the man of knowledge with the aim of the surah; linking the illusion of the water with the illusion of sun worship.
 
 </details>

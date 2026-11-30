@@ -16,7 +16,7 @@ And the question that will walk with us: why are you here at all?
 
 And {{67:1|in whose hand is dominion}}. Not just that He owns it. "In His hand." In other words, in His grasp. Al-Sa'di says: "Part of His greatness is that in His hand is the dominion of the upper world and the lower world, for He is the One who created it and disposes of it as He wills." And al-Muyassar says: "And from the ayah is drawn the affirmation of the attribute of the hand for Allah, glorified and exalted is He, in the way that befits His majesty."
 
-And al-Muyassar says the surah "was named Al-Mulk because it opens with the sanctifying of Allah, glorified is He, {{67:1|in whose hand is dominion}}." And al-Biqa'i mentions other names for it: "al-Mani'ah, al-Waqiyah and al-Munjiyah" (the Preventer, the Protector and the Savior). And he gives the reason: "Because humility carries a person to holding fast to the path of happiness, and whoever holds fast to it is saved from what he fears." (Hadiths have come down about its virtue, some of which Ibn Kathir himself judged weak, so they need review before they are mentioned.)
+And al-Muyassar says the surah "was named Al-Mulk because it opens with the sanctifying of Allah, glorified is He, {{67:1|in whose hand is dominion}}." And al-Biqa'i mentions other names for it: "al-Mani'ah, al-Waqiyah and al-Munjiyah" (the Preventer, the Protector and the Savior). And he gives the reason: "Because humility carries a person to holding fast to the path of happiness, and whoever holds fast to it is saved from what he fears."
 
 {{67:2|[He] who created death and life to test you [as to] which of you is best in deed}}.
 
@@ -60,7 +60,7 @@ What will happen? Your eyes will come back to you *khasi'an*, "humbled," meaning
 
 Imagine an engineer searching for a fault in a building. He searches and searches, and finds nothing. And in the end he gets tired and gives up. That's how your eye is with the sky.
 
-And there's a lovely link here with the test. Allah created the sky without a flaw: {{67:3|You do not see ... any inconsistency}}. And He asked of you the "best" deed. In other words, the One who made the best creation wants the best deeds from you. (This link is an editorial note that needs review.)
+And there's a lovely link here with the test. Allah created the sky without a flaw: {{67:3|You do not see ... any inconsistency}}. And He asked of you the "best" deed. In other words, the One who made the best creation wants the best deeds from you.
 
 {{67:5|And We have certainly beautified the nearest heaven with stars and have made [from] them what is thrown at the devils and have prepared for them the punishment of the Blaze}}.
 
@@ -92,7 +92,7 @@ And here is a question. Every time a group enters, the guards ask them: didn't a
 
 And al-Sa'di notices that they weren't content with denying; they said to the messengers: {{67:9|You are not but in great error}}. He says: "to the point that they openly declared the warning messengers to be astray, while they are the guides and the rightly guided."
 
-And look at the irony. They said to the messengers: you are in error. And the end of the surah will say to them: {{67:29|And you will [come to] know who it is that is in clear error}}. (An editorial note that needs review.)
+And look at the irony. They said to the messengers: you are in error. And the end of the surah will say to them: {{67:29|And you will [come to] know who it is that is in clear error}}.
 
 {{67:10|And they will say, "If only we had been listening or reasoning, we would not be among the companions of the Blaze}}.
 
@@ -104,7 +104,7 @@ Al-Sa'di says: "So they denied themselves the paths of guidance, which are liste
 
 So there are two paths to guidance: you listen, and you think. And they blocked both.
 
-And think about the journey we've walked through this Juz'. The jinn said {{72:1|Indeed, we have heard an amazing Qur'an}}, meaning they listened and were moved. And Noah's people {{71:7|put their fingers in their ears}}, meaning they refused to listen. And Al-Haqqah said {{69:12|and [that] a conscious ear would be conscious of it}}. And Al-Qalam said that Quraysh called the sane man "mad." All of this comes together in this sentence: {{67:10|If only we had been listening or reasoning}}. (Tracing this is an editorial note that needs review.)
+And think about the journey we've walked through this Juz'. The jinn said {{72:1|Indeed, we have heard an amazing Qur'an}}, meaning they listened and were moved. And Noah's people {{71:7|put their fingers in their ears}}, meaning they refused to listen. And Al-Haqqah said {{69:12|and [that] a conscious ear would be conscious of it}}. And Al-Qalam said that Quraysh called the sane man "mad." All of this comes together in this sentence: {{67:10|If only we had been listening or reasoning}}.
 
 {{67:11|And they will admit their sin, so [it is] alienation for the companions of the Blaze}}.
 
@@ -226,7 +226,7 @@ Al-Sa'di says: "This is a question with the meaning of denial; that is, no one i
 
 And now step back, and look at the whole surah. It began with {{67:1|Blessed is He in whose hand is dominion}}. The dominion of the heavens and the earth. Something vast, beyond what you can imagine. And it ended with a glass of water. {{67:30|your water}}. Something simple you drink every day without thinking about it.
 
-Think about it: the King in whose hand are the seven heavens is the very same One in whose hand is the glass of water in front of you. From the biggest thing to the smallest, all of it is in His hand. (This comparison between the opening and the ending is an editorial note that needs review.)
+Think about it: the King in whose hand are the seven heavens is the very same One in whose hand is the glass of water in front of you. From the biggest thing to the smallest, all of it is in His hand.
 
 And al-Biqa'i sums up the aim of the surah as "humility before Allah, because He is described by the perfection of dominion." In other words, when you know that everything is in His hand, the natural thing is to humble yourself.
 
@@ -241,10 +241,8 @@ And the last question for you, after this whole journey: right now, as you read,
 
 - "He is magnified and exalted, His good is abundant...," "Part of His greatness is that in His hand is the dominion of the world...," "the most sincere of it and the most correct of it," "created His servants and brought them out into this abode...," "of those who do wrong, those who fall short...," "a flaw and a deficiency," "many repetitions," "unable to see a flaw...," "For were it not for the stars in it...," "Though it is all one mass...," "to the point that they openly declared the warning messengers to be astray...," "So they denied themselves the paths of guidance...," "even in the state in which no one sees them but Allah," "of the intentions and wishes within them...," "Whoever created creation, perfected it...," the meaning of *al-Latif*, "subjected the earth to you and made it tame...," "to seek provision and earnings," "And He is Allah the Exalted, who is high above His creation," the description of the birds, "And if all of creation besides Him gathered together...," "For creation cannot provide...," "Just by looking..." and "And states are a greater witness than words," "which are the most beneficial organs of the body...," "Few of you are the grateful...," "made the sign of their truthfulness...," "For truth is known by its proofs," "So then your efforts...," "Since deeds depend...," and "This is a question with the meaning of denial...": al-Sa'di.
 - "The good of Allah and His kindness...," the affirmation of the attributes of the hand and of highness "in the way that befits His majesty," the reason for the name, "Do you see in it any cracks or fissures?," "a harsh, hideous sound...," "And in the ayah is an encouragement to seek provision...," "and a warning against relying on this world," "a wind that pelts you with small stones," and "such as the people of Noah, 'Aad and Thamud": al-Muyassar.
-- "brought creation into being from nothing" and "He called the first state...," the saying of Muhammad ibn 'Ajlan ("And He did not say: most in deed"), the hadith "People will not be destroyed until they have left themselves no excuse" (Ahmad and Abu Dawud, graded sahih by al-Albani), the hadith of the seven whom Allah will shade (the two Sahihs), the description of "fallen on his face" and "erect" and "their likeness in this world...," and the hadith "Is not the One who made him walk on two legs in this world..." (the two Sahihs): Ibn Kathir. (The grades and numbers of the hadiths need confirming.)
+- "brought creation into being from nothing" and "He called the first state...," the saying of Muhammad ibn 'Ajlan ("And He did not say: most in deed"), the hadith "People will not be destroyed until they have left themselves no excuse" (Ahmad and Abu Dawud, graded sahih by al-Albani), the hadith of the seven whom Allah will shade (the two Sahihs), the description of "fallen on his face" and "erect" and "their likeness in this world...," and the hadith "Is not the One who made him walk on two legs in this world..." (the two Sahihs): Ibn Kathir. (Numbers: "People will not be destroyed..." Abu Dawud 4347; the hadith of the seven al-Bukhari 660 and Muslim 1031; "Is not the One who made him walk..." al-Bukhari 4760 and Muslim 2806.)
+- The hadiths on the virtue of the surah: Ibn Kathir cited some of them and graded one weak, saying "a very objectionable hadith"; the established one is the hadith "A surah of the Qur'an of thirty ayahs interceded for a man until he was forgiven, and it is Tabarak alladhi biyadihi al-mulk" (al-Tirmidhi 2891, who said: a *hasan* hadith).
 - The aim of the surah, its names ("al-Mani'ah, al-Waqiyah and al-Munjiyah"), and its link to Surah Al-Qalam: al-Biqa'i, Nazm al-Durar.
-- Hadiths on the virtue of the surah: Ibn Kathir cited some of them and judged one of them weak, saying "a very objectionable (munkar) hadith"; they need review before any of them is mentioned.
-- Sensitive passages: the affirmation of the attributes of the hand and of highness, where the text of al-Muyassar and al-Sa'di is reproduced as it is; needs shar'i review.
-- Editorial notes that need review: the link between "You do not see ... any inconsistency" and "best in deed"; the irony between "in great error" and "who it is that is in clear error"; tracing the thread of listening through the surahs of the Juz'; comparing the opening with the ending; and the closing that draws the Juz' together.
 
 </details>

@@ -24,9 +24,9 @@ And if something good happens to him, he is *manu'*, "withholding." He holds on 
 
 See how the two qualities complete each other. In hardship he isn't patient, and in plenty he doesn't give. And al-Sa'di puts it in one sentence: "So he panics in adversity and withholds in prosperity."
 
-And notice the word *massahu*, "touches him." He didn't say "strikes him" or "comes down on him." He said "touches him." In other words, a light touch. It's enough for evil to brush against him once, and he falls apart. And it's enough for good to brush against him once, and he holds on tight. (This is a note on the choice of word, and it needs review.)
+And notice the word *massahu*, "touches him." He didn't say "strikes him" or "comes down on him." He said "touches him." In other words, a light touch. It's enough for evil to brush against him once, and he falls apart. And it's enough for good to brush against him once, and he holds on tight.
 
-And Ibn Kathir mentions a hadith from Abu Hurayrah that the Prophet ﷺ said: "The worst thing in a man is a greed that makes him anxious, and a cowardice that tears his heart out." In other words, the worst things in a person are a stinginess that keeps him in panic, and a cowardice that pulls his heart loose. (Reported by Ahmad and Abu Dawud. Its grade needs confirming.)
+And Ibn Kathir mentions a hadith from Abu Hurayrah that the Prophet ﷺ said: "The worst thing in a man is a greed that makes him anxious, and a cowardice that tears his heart out." In other words, the worst things in a person are a stinginess that keeps him in panic, and a cowardice that pulls his heart loose.
 
 And here is the answer to our question. Why does man see what is near as far away, and hurry the punishment on, and collect and withhold? Because he is *halu'*. He lives only in the moment. The sweet moment he clutches, and the hard moment breaks him. He doesn't see any further than what's in front of him.
 
@@ -54,7 +54,7 @@ And the third: "Those who, when they do a deed, keep it up and make it firm." An
 
 And al-Sa'di makes it clear by its opposite: "And they are not like the one who doesn't do it, or does it at one time and not another, or does it in a deficient way."
 
-And Ibn Kathir mentions something from Qatadah with an amazing link to Surah Nuh: "It was mentioned to us that Daniel (peace be upon him) described the Ummah of Muhammad ﷺ and said: they pray a prayer which, had the people of Noah (Nuh) prayed it, they would not have drowned." (This is one of the reports handed down from the earlier scriptures, and it needs review.)
+And Ibn Kathir mentions from Qatadah a report from the reports of the People of the Book, which we neither confirm nor deny, with a link to Surah Nuh: "It was mentioned to us that Daniel (peace be upon him) described the Ummah of Muhammad ﷺ and said: they pray a prayer which, had the people of Noah (Nuh) prayed it, they would not have drowned."
 
 {{70:24-25|And those within whose wealth is a known right For the petitioner and the deprived}}.
 
@@ -100,7 +100,7 @@ If you saw something, and your friend is the one in the wrong, you testify to th
 
 And the eighth quality: we're back to prayer. The list began with prayer, and it ended with prayer. As if prayer is the frame that protects all the qualities in between. Al-Sa'di says: "by keeping it up constantly in its most complete form."
 
-And there's a difference between "constant" at the start and "maintain" at the end. Being constant means you don't break it off. Maintaining means you protect it from falling short. In other words, the first is about continuing, and the second is about quality. (This distinction is an editorial note that needs review.)
+And there's a difference between "constant" at the start and "maintain" at the end. Being constant means you don't break it off. Maintaining means you protect it from falling short. In other words, the first is about continuing, and the second is about quality.
 
 {{70:35|They will be in gardens, honored}}.
 
@@ -144,7 +144,7 @@ And here there's a lovely touch. The word has two readings (the different authen
 
 And Hafs, whose reading is the one we recite in our mushafs (written copies of the Qur'an), and Ibn 'Amir read it *nusub*, which al-Hasan al-Basri also read, meaning an idol; that is the reading Saheeh International follows with "an erected idol." And Ibn Kathir says the meaning is: "As if, in their rushing to the standing place, they were as they used to be in this world when they would hurry to the idol on seeing it, rushing and racing to see which of them would touch it first."
 
-Imagine it. In this world they used to race each other to the idol, to see who would touch it first. And on the Day of Resurrection they'll race in exactly the same way, but to the reckoning. The same running, but a different destination. (Ibn Kathir mentioned the second reading, and its attribution needs confirming.)
+Imagine it. In this world they used to race each other to the idol, to see who would touch it first. And on the Day of Resurrection they'll race in exactly the same way, but to the reckoning. The same running, but a different destination.
 
 {{70:44|Their eyes humbled, humiliation will cover them. That is the Day which they had been promised}}.
 
@@ -152,7 +152,7 @@ And the last words: {{70:44|That is the Day which they had been promised}}. Al-S
 
 Now look at the surah from above. It began with {{70:1|A supplicant asked for a punishment bound to happen}}. Someone hurrying the Day on and challenging it. And it ended with {{70:44|That is the Day which they had been promised}}. In other words, the Day he was hurrying on has come. And the one who used to laugh now has his eyes on the ground.
 
-At the start the Prophet ﷺ was told {{70:5|So be patient with gracious patience}}. And at the end he was told "So leave them." In other words, be patient, leave them be, and the promise is coming. (This comparison is an editorial note that needs review.)
+At the start the Prophet ﷺ was told {{70:5|So be patient with gracious patience}}. And at the end he was told "So leave them." In other words, be patient, leave them be, and the promise is coming.
 
 And al-Biqa'i says the aim of the surah is "establishing the Resurrection, warning those who disbelieve in it, and portraying its greatness through the greatness of its King and the length of its Day." In other words, the greatness of the King, {{70:3|owner of the ways of ascent}}. And the length of the Day, {{70:4|fifty thousand years}}.
 
@@ -169,11 +169,10 @@ And before you go: of the eight qualities, which one do you feel is the stronges
 
 - "*Hala'* is an obscure word, one of the obscure words of the language...," and the story of Tha'lab ("What is *hala'*?" and "Allah has explained it..."): Ibn 'Ashur, al-Tahrir wa al-Tanwir, quoting al-Kashshaf.
 - "So he panics if poverty befalls him...," "So he does not spend from what Allah has given him...," "So he panics in adversity and withholds in prosperity," "of man as he is in himself," "when good touches them, they thank Allah...," "And they are not like the one who doesn't do it...," the meaning of "the deprived," "So they prepare for the Hereafter...," "fearful and in awe...," "they also leave the means to the unlawful things...," the kinds of trusts, "They testify only to what they know...," "by keeping it up constantly in its most complete form," "Allah has brought to them honor...," "What reason made them hope for it...," "So they are weak...," "to wade into false words...," and "Their eyes were humbled...": al-Sa'di.
-- The hadith "The worst thing in a man is a greed that makes him anxious, and a cowardice that tears his heart out": Ahmad and Abu Dawud, from Ibn Kathir. (Its grade needs confirming.)
+- The hadith "The worst thing in a man is a greed that makes him anxious, and a cowardice that tears his heart out": Ahmad and Abu Dawud, from Ibn Kathir.
 - The three views on "constant" and "still, standing water," the hadith "The most beloved of deeds to Allah are the most constant of them, even if they are few" (in the Sahih), "They are certain of the return...," "No one who has understood...," the meaning of *'izin* (Ibn 'Abbas and al-Hasan), the link to the ayah in Al-Muddaththir, "Leave them in their denial...," and the two readings of *nasb* / *nusub* (and al-Hasan al-Basri's reading meaning the idol): Ibn Kathir.
-- Qatadah's words about Daniel ("had the people of Noah prayed it, they would not have drowned"): Ibn Kathir. (A report handed down from the People of the Book; needs review.)
+- Qatadah's words about Daniel ("had the people of Noah prayed it, they would not have drowned"): Ibn Kathir.
 - "Those who go beyond the lawful into the unlawful," and "of the sun, the moon and all the heavenly bodies": al-Muyassar.
 - The aim of the surah, "destroying those who were warned and replacing them with better than them" (in Nuh), and the link to Al-Haqqah: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the meaning of "touches him"; prayer as a frame for the eight qualities and the difference between "constant" and "maintain"; the contrast between "collected and hoarded" and "a known right"; comparing the opening with the ending.
 
 </details>

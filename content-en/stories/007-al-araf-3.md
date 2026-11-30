@@ -16,8 +16,6 @@ Al-Sa'di says: "He established Himself (*istawa*) in a manner that befits His ma
 
 We don't liken it to anything. And we don't deny it. We affirm it just as Allah said it, without asking how.
 
-(The attribute of *istiwa'*, Allah's establishing Himself above the Throne, is one of the subtle questions of belief, and the wording here is quoted from al-Sa'di, following the way of affirming the attribute without asking how and without likening it to anything. An editorial note that needs review.)
-
 {{7:54|He covers the night with the day, [another night] chasing it rapidly}}. Picture the night running after the day. Every day. And it never stops.
 
 {{7:54|Unquestionably, His is the creation and the command}}. The creating is His, and the commanding is His. He is the One who created, and He is the One who decides.
@@ -224,8 +222,6 @@ So we'll go along with the Qur'an. And that is enough.
 
 In other words, nobody had done this act before them. They were the first.
 
-(The story of the people of Lot (peace be upon him) is told here briefly and with discretion; the details are in Surah Hud. An editorial note that needs review.)
-
 {{7:81|Rather, you are a transgressing people}}. They went beyond the limit that Allah set in human nature (*fitrah*).
 
 And what was their answer?
@@ -248,6 +244,5 @@ In the next episode: Shu'ayb. And the scales. And {{7:96|And if only the people 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the attribute of *istiwa'*; telling the story of the people of Lot with discretion.
 
 </details>

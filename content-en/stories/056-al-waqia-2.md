@@ -94,9 +94,7 @@ And the people of the Gulf know the value of sweet water better than anyone. Lan
 
 {{56:70|so why are you not grateful}}. In other words, why aren't you grateful?
 
-Notice a small change here. With the crops He said: *la-ja'alnahu hutaman*, "We could make it debris," with the letter *lam* (*la-*) at the start of the verb. And with the water He said: *ja'alnahu ujajan*, "We could make it bitter," without the *lam*. The scholars of tafsir (explanation of the Qur'an) have things to say about this subtle difference, and it would be good for the reviewer to go back to them.
-
-(The difference between *la-ja'alnahu* and *ja'alnahu* is one of the well-known subtle points of tafsir, and no text about it has been quoted here: an editorial note that needs review)
+Notice a small change here. With the crops He said: *la-ja'alnahu hutaman*, "We could make it debris," with the letter *lam* (*la-*) at the start of the verb. And with the water He said: *ja'alnahu ujajan*, "We could make it bitter," without the *lam*. And al-Zamakhshari, in al-Kashshaf, gives one explanation of this difference: that the *lam* is for emphasis, "so it was put in the ayah about food and not in the ayah about drink, to show that the matter of food comes before the matter of drink, and that the threat of losing it is harder and more severe."
 
 ## The fourth: {{56:71|And have you seen the fire}}
 
@@ -128,7 +126,7 @@ Imagine. You're a traveler. From the day you were born. And this world is the ro
 
 After the four pictures, the ayah (verse) answers simply: exalt Him.
 
-Al-Sa'di says: "Having made clear those of His blessings that require His servants to praise Him, thank Him and worship Him, He commanded that He be exalted and glorified."
+Al-Sa'di says: "Having made clear those of His blessings that require His servants to praise Him, thank Him and worship Him, He commanded that He be glorified and praised."
 
 In other words, once you've seen, exalt Him. Exalting Allah (*tasbih*) is what comes out of you when you have truly seen.
 
@@ -159,8 +157,6 @@ And what is the oath about? About the Qur'an. {{56:77|Indeed, it is a noble Qur'
 {{56:78|In a Register well-protected}}. Al-Sa'di says: "That is: hidden from the eyes of creation, and this hidden Book is the Preserved Tablet."
 
 {{56:79|None touch it except the purified}}. Ibn Kathir reports from Ibn 'Abbas that what is meant is "the Book that is in the heaven," and that "the purified" are "meaning: the angels."
-
-(The ruling on touching the mushaf (the written copy of the Qur'an) for someone not in a state of ritual purity is a separate issue of fiqh from the explanation of the ayah, and the reviewer needs to decide whether it should be mentioned: an editorial note that needs review)
 
 ## {{56:81|that you are indifferent}}
 
@@ -206,9 +202,7 @@ And Allah says: I am closer to him than you are. The Arabic here literally says 
 
 There are things that happen right in front of your eyes, and you don't see them. Not because they're hidden. Because your eyes can't see them.
 
-And this is the question of the juz' in its strongest form. Do you see? You might be looking, {{56:84|looking on}} (*tanzurun*), and still not "see" (*tubsirun*). Looking is one thing. Seeing with insight is something else.
-
-(Distinguishing between *tanzurun*, "looking on," and *tubsirun*, "see," is an editorial reading of the context of the two ayahs: an editorial note that needs review)
+And this is the question of the juz' in its strongest form. Do you see? You might be looking, {{56:84|looking on}} (*tanzurun*), and still not "see" (*tubsirun*). Looking is one thing. Truly seeing what is happening right in front of you is something else.
 
 {{56:86|Then why do you not, if you are not to be recompensed}}
 
@@ -281,6 +275,5 @@ The three groups we saw here were mentioned before, in Surah Ar-Rahman. But in a
 - Ibn 'Abbas's saying on "None touch it except the purified": Ibn Kathir.
 - The hadith of Ibn 'Abbas on the reason "And make [the thanks for] your provision that you deny" came down ("This morning some people are grateful and some are disbelievers"): Sahih Muslim.
 - "To lay out the states of the three groups mentioned in Ar-Rahman": al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the difference between *la-ja'alnahu* and *ja'alnahu*; the ruling on touching the mushaf; distinguishing between *tanzurun* and *tubsirun*; the link to Al-Hadid (*hutam* and *sabbih*); the examples of water in the Gulf.
 
 </details>

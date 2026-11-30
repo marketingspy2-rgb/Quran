@@ -30,8 +30,6 @@ So what did Zaynab do? In the same report she said: "Then I will not disobey the
 
 And she married Zayd.
 
-(Note: the report of al-'Awfi from Ibn 'Abbas has some criticism of its chain of narration, and the story is well known among the scholars of tafsir. Needs checking. An editorial note that needs review.)
-
 ## Keep your wife
 
 {{33:37|And [remember, O Muhammad], when you said to the one on whom Allah bestowed favor and you bestowed favor, "Keep your wife and fear Allah," while you concealed within yourself that which Allah is to disclose. And you feared the people, while Allah has more right that you fear Him. So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort concerning the wives of their adopted sons when they no longer have need of them. And ever is the command of Allah accomplished}}
@@ -63,8 +61,6 @@ In other words, Allah told His Prophet ﷺ by revelation: Zayd will divorce her,
 So why conceal it? {{33:37|And you feared the people}}. He was afraid of what people would say: Muhammad has married his son's wife! Because the Arabs treated an adopted son like a real son, and his wife like a son's wife.
 
 And that is exactly what Allah wanted to break.
-
-(Note: al-Sa'di mentions a second view on the meaning of what he concealed, and the scholars have much to say about this ayah; the view reported from 'Ali ibn al-Husayn is the one adopted by many careful scholars. This is a delicate point of belief concerning the station of prophethood, and it needs review by a specialist. An editorial note that needs review.)
 
 And look at the honesty. This is an ayah with a reproach for the Prophet ﷺ himself: {{33:37|while Allah has more right that you fear Him}}. And even so, he conveyed it to people exactly as it came down.
 
@@ -130,13 +126,11 @@ So there is a fatherhood of blood: this one Allah denied. And there is a fatherh
 
 Then: {{33:40|and last of the prophets}}. The Arabic is *khatam al-nabiyyin*, literally "the seal of the prophets," meaning the last of them. There is no prophet after him.
 
-Ibn Kathir says: "This ayah is an explicit text that there is no prophet after him." And he mentions a hadith in al-Bukhari and Muslim in which the Prophet ﷺ says: "My example and the example of the prophets is like a man who built a house, completed it and made it beautiful, except for the place of one brick. People started going in, marveling at it and saying: If only it weren't for the place of that brick!" And he ﷺ says: "I am the place of that brick; I came and sealed the prophets" (Muslim 2287).
+Ibn Kathir says: "This ayah is an explicit text that there is no prophet after him." And he mentions a hadith in al-Bukhari and Muslim in which the Prophet ﷺ says: "My example and the example of the prophets is like a man who built a house, finished it and perfected it, except for the place of one brick. People started going in, marveling at it and saying: If only it weren't for the place of that brick!" And he ﷺ says: "I am the place of that brick; I came and sealed the prophets" (Muslim 2287).
 
 Imagine a beautiful house, complete, except for one missing brick. And everyone who goes in says: If only that brick were there! The Prophet ﷺ is that brick. With him the house was complete.
 
-And notice how it all ties together: the ayah that cut off Zayd's lineage is the very same one that said he is the last of the prophets. It's as if Allah is saying: Muhammad ﷺ has no son to inherit prophethood, because prophethood ended with him.
-
-(Note: linking the denial of fatherhood to the sealing of prophethood is a reflection some scholars of tafsir mention, and the wording here is the writer's. An editorial note that needs review.)
+And notice how it all ties together: the ayah that cut off Zayd's lineage is the very same one that said he is the last of the prophets. And some scholars of tafsir mention that the meaning is: Muhammad ﷺ has no grown son to inherit prophethood, because prophethood ended with him.
 
 ## Remember Allah with much remembrance
 
@@ -222,8 +216,6 @@ But there's something new here: *wa da' adhahum*. The Arabic literally means "an
 
 It's as if the ayah is saying: you've learned how to deal with them by fighting, at the Trench. Now learn how to deal with them by patiently bearing what they say.
 
-(Note: linking ayah 48 to the beginning of the surah is the writer's observation, based on the matching words. An editorial note that needs review.)
-
 ## The thread
 
 This episode was about Zayd. A boy who was kidnapped, sold, freed, and adopted by the greatest human being, and who then lost that lineage.
@@ -240,6 +232,5 @@ In the next episode, the surah carries on inside the Prophet's household ﷺ: th
 - "This was one of the customary things that hardly ever go away except through a major event," "So let him not make some of his own whims a veil between himself and the command of Allah and His Messenger," "Rather, the believing man and the believing woman know that the Messenger is more worthy of them than their own selves," "Allah named him in the Qur'an, and He did not name any other of the Companions by his name," "This is a testimony from Allah for him that he was a Muslim and a believer, outwardly and inwardly," "conveyed the message clearly, and left nothing of what was revealed to him without conveying it, even this matter in which he is reproached, and this shows that he is the Messenger of Allah," "Teaching by action is more effective than teaching by words, especially when it is joined with words," "a rebuttal of those who attacked the Messenger," "So He cut off Zayd ibn Harithah's being attributed to him in this way," "in his kindness to them and his sincere care for them, he is like a father to them," "that a person keeps up the morning and evening remembrances, those after the five prayers, and those for particular occasions and circumstances," "For it is an act of worship by which the one who does it gets ahead while he is at rest," "from the darknesses of sins and ignorance to the light of faith, success from Allah, knowledge and good deeds," "This is the greatest blessing He has bestowed on His obedient servants, and it calls on them to give thanks for it," "winning the pleasure of their Lord and His greeting, hearing His majestic speech, and seeing His beautiful Face," "are the purpose of his message, its essence and its foundations," "and making the call sincerely to Allah, not to himself and his own glory, as can happen to many souls in this position," "implies that creation was in great darkness, with no light to be guided by in its darknesses," "until Allah brought this noble Prophet, and through him Allah lit up those darknesses," "victory in this world, the guidance of hearts, the forgiveness of sins and the lifting of distress," "But this does not call for harming them; rather, do not obey them," and "draws them in and invites them to accept Islam": al-Sa'di, Taysir al-Karim al-Rahman.
 - The report of the Prophet asking for Zaynab's hand for Zayd: "I will not marry him," and "Then I will not disobey the Messenger of Allah ﷺ. I have given myself to him in marriage" (al-'Awfi from Ibn 'Abbas), and "I am better than him in lineage" (Ibn Lahi'ah from 'Ikrimah from Ibn 'Abbas): reported by Ibn Kathir.
 - "We preferred to turn away from them, because they are not authentic, so we do not cite them," the saying of 'Ali ibn al-Husayn "Allah informed His Prophet that she would be one of his wives before he married her..." (Ibn Abi Hatim), the saying of 'A'ishah "If Muhammad ﷺ had concealed anything of what was revealed to him of the Book of Allah, he would have concealed..." (al-Tabari), "Your families married you off, and Allah married me off from above seven heavens" (al-Bukhari), the hadith of Anas about Zayd asking for Zaynab's hand, "When I saw her, she became so great in my heart," "O Zaynab, good news! The Messenger of Allah ﷺ has sent me; he is asking for your hand," and "I will not do anything until I consult my Lord" (Muslim), "This ayah is an explicit text that there is no prophet after him," the hadith of the brick "My example and the example of the prophets is like a man who built a house, completed it and made it beautiful, except for the place of one brick" (al-Bukhari and Muslim), the saying of Ibn 'Abbas about remembrance, the saying of Abu al-'Aliyah "Allah's salah is His praise of him before the angels, and the angels' salah is supplication" (cited by al-Bukhari without its chain), and "And your affair is evident in the truth you have brought, like the sun in its rising and its brightness; none denies it except a stubborn person": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
-- Editorial notes that need checking: the meaning of "while you concealed within yourself that which Allah is to disclose" (the saying of 'Ali ibn al-Husayn compared with what al-Sa'di mentions); the chain of al-'Awfi's report; linking the denial of fatherhood to the sealing of prophethood; linking ayah 48 to the beginning of the surah; the first episode's wording about Zayd's lineage.
 
 </details>

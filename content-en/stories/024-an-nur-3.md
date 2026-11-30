@@ -88,7 +88,7 @@ And for the woman, adornment is added: {{24:31|and not expose their adornment ex
 
 The *khimar*, "headcover," is the covering for the head. And the word *jayb* here, which Saheeh International renders as "chests," isn't a pocket, as the word means in everyday Arabic today. The *jayb* is the neck opening at the top of the garment. In other words, she brings the khimar down from her head until it covers her chest.
 
-What does {{24:31|except that which [necessarily] appears thereof}} mean? Al-Sa'di says: "the outer garments that it is customary to wear, as long as there is nothing in them that invites temptation through them." (On the meaning of "that which appears thereof" there is a well-known difference of opinion among the scholars of tafsir and of fiqh over the face and the hands, and al-Sa'di chose that it means the outer garments, an editorial note that needs review.)
+What does {{24:31|except that which [necessarily] appears thereof}} mean? There is a well-known difference among the scholars of tafsir here: Ibn Kathir reports from Ibn Mas'ud that it is "like the cloak and the clothes," and from Ibn 'Abbas that it is "her face, her hands and the ring." And al-Sa'di chooses the first view, saying: "the outer garments that it is customary to wear, as long as there is nothing in them that invites temptation through them."
 
 Then the ayah (verse) lists who has the right to see a woman's adornment. The husband, the father, the husband's father, the sons, the husband's sons, the brothers, the brothers' sons, the sisters' sons, the women, and the child who knows nothing about these matters. And the ayah also mentions two more categories ("that which their right hands possess," and the attendants who have no desire for women), and the details are in the books of fiqh (Islamic law).
 
@@ -142,7 +142,7 @@ Then the ayah talks about slaves. You need to understand that this surah came do
 
 And notice {{24:33|the wealth of Allah}}. Al-Sa'di says: "Just as the wealth is Allah's wealth, and what is in your hands is only a gift from Allah to you and pure favor, so do good to the servants of Allah as Allah has done good to you."
 
-And the last thing: {{24:33|And do not compel your slave girls to prostitution}}. Al-Sa'di says this is "a prohibition of what they used to practice in the Jahiliyyah (the age of ignorance before Islam), where the master would force his slave girl into prostitution in order to take her earnings from it." And Islam came and forbade it. (The rulings on slavery are given here to explain the text in its historical context, an editorial note that needs review in how it is presented.)
+And the last thing: {{24:33|And do not compel your slave girls to prostitution}}. Al-Sa'di says this is "a prohibition of what they used to practice in the Jahiliyyah (the age of ignorance before Islam), where the master would force his slave girl into prostitution in order to take her earnings from it." And Islam came and forbade it.
 
 ## Distinct verses
 
@@ -162,9 +162,9 @@ In the next episode: {{24:35|Allah is the Light of the heavens and the earth}}.
 <summary>Sources</summary>
 
 - "Mentioning the means of protection from falling into the crime of zina": al-Tafsir al-Muyassar, the aims of the surah.
-- The hadiths "Asking permission was made only because of the eyes," "Peace be upon you. May I come in?" and "O young men...": as quoted by al-Sa'di.
+- The hadiths "Asking permission was made only because of the eyes," "Peace be upon you. May I come in?" and "O young men...": as quoted by al-Sa'di. The hadith "O young men" is agreed upon: al-Bukhari (5066) and Muslim (1400).
 - "Peace be upon you. May I come in?": reported by Abu Dawud (5177) and al-Tirmidhi (2710), and al-Albani graded it sahih (authentic). And the hadith "Asking permission was made only because of the eyes" is in Sahih al-Bukhari (6241).
+- The words of Ibn Mas'ud "like the cloak and the clothes" and of Ibn 'Abbas "her face, her hands and the ring": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: "except that which appears thereof" and the difference of opinion over the face and the hands; the meaning of *jayb*; presenting the rulings on slavery and the emancipation contract in their context.
 
 </details>

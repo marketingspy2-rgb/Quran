@@ -18,9 +18,9 @@ Like the student whose results come out, and he's got full marks, and he runs ar
 
 And al-Sa'di says he says it "out of joy and delight, and loving for creation to see the honor Allah has graced him with."
 
-And there's something lovely Ibn Kathir reports from Abu 'Uthman. He says the believer "is given his record under a covering from Allah, and he reads his bad deeds, and every time he reads a bad deed his color changes, until he passes on to his good deeds and reads them, and his color comes back to him. Then he looks, and his bad deeds have been changed into good deeds. He said: and at that point he says: {{69:19|Here, read my record}}."
+And there's something lovely Ibn Kathir reports from Abu 'Uthman, one of the Successors, through the chain of Ibn Abi Hatim. He says the believer "is given his record under a covering from Allah, and he reads his bad deeds, and every time he reads a bad deed his color changes, until he passes on to his good deeds and reads them, and his color comes back to him. Then he looks, and his bad deeds have been changed into good deeds. He said: and at that point he says: {{69:19|Here, read my record}}."
 
-Even the believer has bad deeds; he reads them, and he's afraid, and his color changes. And Abu 'Uthman says that afterwards he finds them changed into good deeds, and that is Allah's promise about the one who repents, believes and does righteous deeds: {{25:70|For them Allah will replace their evil deeds with good}}. And here he runs with joy. (These are the words of Abu 'Uthman, narrated by Ibn Abi Hatim, and they need review.)
+Even the believer has bad deeds; he reads them, and he's afraid, and his color changes. And Abu 'Uthman says that afterwards he finds them changed into good deeds, and that is Allah's promise about the one who repents, believes and does righteous deeds: {{25:70|For them Allah will replace their evil deeds with good}}. And here he runs with joy.
 
 {{69:20|Indeed, I was certain that I would be meeting my account}}.
 
@@ -70,7 +70,7 @@ And here he turns to his riches. His money. His power. Where did it all go?
 
 Al-Sa'di says: "Then he turned to his wealth and his authority, and it was a ruin upon him." And he says the wealth "did not benefit me, not in this world, for I sent none of it ahead, nor in the Hereafter." And of {{69:29|Gone from me is my authority}}: "So the many soldiers did not benefit, nor the formidable equipment, nor wide standing; rather, all of that went with the wind."
 
-And notice the silent *h* at the end of the words: *kitabiyah*, *hisabiyah*, *maliyah*, *sultaniyah* (my record, my account, my wealth, my authority). It's as if each word ends with a sigh. With a long breath. (This note on the sound is a reflection and needs review.)
+And notice the silent *h* at the end of the words: *kitabiyah*, *hisabiyah*, *maliyah*, *sultaniyah* (my record, my account, my wealth, my authority). It's as if each word ends with a sigh. With a long breath.
 
 {{69:30-32|Seize him and shackle him Then into Hellfire drive him Then into a chain whose length is seventy cubits insert him}}.
 
@@ -86,15 +86,15 @@ The first: {{69:33|he did not used to believe in Allah, the Most Great}}.
 
 And the second: {{69:34|Nor did he encourage the feeding of the poor}}. And pay attention: it didn't say "he didn't feed the poor." It said "he did not encourage," meaning he didn't even urge anyone else to feed them. He didn't give charity, and he didn't tell anyone else to give charity either.
 
-And here al-Sa'di states a principle that sums up the whole religion: "That is because the axis of happiness and its material are two things: sincerity to Allah, whose root is faith in Allah, and kindness to creation in every form of kindness." And he says of this person: "And these have neither sincerity nor kindness."
+And here al-Sa'di states a principle that sums up the whole religion: "That is because the axis of happiness and its material are two things: sincerity to Allah, whose root is faith in Allah, and kindness to creation in the forms of kindness, among the greatest of which is relieving the dire need of the needy by feeding them." And he says of this person: "And these have neither sincerity nor kindness."
 
 And Ibn Kathir says the same thing: "For Allah has a right over His servants that they single Him out in worship and associate nothing with Him, and the servants have over one another the right of kindness."
 
-And remember Al-Muddaththir? The people of the Fire said: {{74:43-44|We were not of those who prayed Nor did we used to feed the poor}}. And Al-Ma'arij: {{70:24-25|within whose wealth is a known right For the petitioner and the deprived}}. And here: {{69:33-34|he did not used to believe in Allah, the Most Great Nor did he encourage the feeding of the poor}}. The same pair repeats surah after surah: your duty to Allah, and your duty to people. (Tracing this is an editorial note that needs review.)
+And remember Al-Muddaththir? The people of the Fire said: {{74:43-44|We were not of those who prayed Nor did we used to feed the poor}}. And Al-Ma'arij: {{70:24-25|within whose wealth is a known right For the petitioner and the deprived}}. And here: {{69:33-34|he did not used to believe in Allah, the Most Great Nor did he encourage the feeding of the poor}}. The same pair repeats surah after surah: your duty to Allah, and your duty to people.
 
 {{69:35-36|So there is not for him here this Day any devoted friend Nor any food except from the discharge of wounds}}.
 
-He has no relative and no friend to intercede for him. And here al-Sa'di mentions: {{40:18|For the wrongdoers there will be no devoted friend and no intercessor [who is] obeyed}}. And reflect: in this world he didn't even urge anyone to feed the poor, and today no one can help him. And his food is *ghislin*, "the discharge of wounds." Ibn Kathir reports from Qatadah: "It is the worst food of the people of the Fire." And al-Muyassar says: "of the pus of the people of the Fire."
+He has no relative and no friend to intercede for him. And here al-Sa'di cites the ayah from Ghafir: {{40:18|For the wrongdoers there will be no devoted friend and no intercessor [who is] obeyed}}. And reflect: in this world he didn't even urge anyone to feed the poor, and today no one can help him. And his food is *ghislin*, "the discharge of wounds." Ibn Kathir reports from Qatadah: "It is the worst food of the people of the Fire." And al-Muyassar says: "of the pus of the people of the Fire."
 
 {{69:37|None will eat it except the sinners}}.
 
@@ -170,7 +170,7 @@ And the last word: exalt. Declare your Lord free of every flaw. Al-Sa'di says: "
 
 And notice that the disbeliever in the middle of the surah {{69:33|did not used to believe in Allah, the Most Great}}. And here at the end of the surah: {{69:52|So exalt the name of your Lord, the Most Great}}. The same description. The one who didn't believe in the Most Great ended up in the chain. And the one who exalts the Most Great: that is your path.
 
-And now look at the whole surah at once. It began with "al-Haqqah," from *haqq*, truth. And it ended with *haqq al-yaqin*, "the truth of certainty." The same root. It began with the question {{69:2|What is the Inevitable Reality}}, meaning: what is this reality that has to happen? And it ended with the answer: the Qur'an itself is "the truth of certainty." In other words, whoever wants to know al-Haqqah before it comes to him will find it in these words. (This comparison is an editorial note that needs review.)
+And now look at the whole surah at once. It began with "al-Haqqah," from *haqq*, truth. And it ended with *haqq al-yaqin*, "the truth of certainty." The same root. It began with the question {{69:2|What is the Inevitable Reality}}, meaning: what is this reality that has to happen? And it ended with the answer: the Qur'an itself is "the truth of certainty." In other words, whoever wants to know al-Haqqah before it comes to him will find it in these words.
 
 And al-Biqa'i says the aim of the surah is "declaring the Creator free of imperfection by resurrecting creation, in order to establish the truth and wipe out falsehood." In other words, Allah is far above creating people and leaving them without a reckoning.
 
@@ -187,6 +187,5 @@ And before you go: if your record came to you now, which page would you most wis
 - "Out of joy and delight...," "That is, I was certain; *zann* here means certainty," "They are pleased with it...," "Its people reach it standing, sitting and reclining," "prayer, fasting...," "So Allah made deeds a cause...," "If only I had been a thing forgotten...," "If only my death had been...," "Then he turned to his wealth and his authority...," "So the soldiers did not benefit...," "That is because the axis of happiness and its material are two things...," "And these have neither sincerity nor kindness," "Those who missed the straight path...," "So all of creation enters into that...," "It is a vessel connected to the heart...," "So His wisdom requires...," "So it is the greatest testimony from Him to his message," "For when they disbelieved in it...," the three levels of certainty, and "Declare Him free of what does not befit His majesty": al-Sa'di.
 - "So I made ready for it the provision of faith and righteous deeds," "So gather his hands to his neck with the shackles," "of the pus of the people of the Fire," "Because the strength of everything is in its right side," and "So none of you would be able to hold back Our punishment from him": al-Muyassar.
 - The aim of the surah, and the link to Surah Al-Qalam: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the note on the silent *h*; tracing the pair "faith in Allah and feeding the poor" through Al-Muddaththir, Al-Ma'arij and Al-Haqqah; the link between "did not used to believe in Allah, the Most Great" and "So exalt the name of your Lord, the Most Great"; comparing "al-Haqqah" with "the truth of certainty."
 
 </details>

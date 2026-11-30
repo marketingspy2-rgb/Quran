@@ -28,7 +28,7 @@ Look at the words straight after them:
 
 {{75:20-21|No! But you love the immediate And leave the Hereafter}}.
 
-Did you notice? The Prophet was told *li-ta'jala bihi*, "to hasten with it." And the disbelievers were told *tuhibbuna al-'ajilah*, "you love the immediate." The same Arabic root: '-j-l, haste. But the difference is huge. The Prophet was in a hurry for the sake of the Qur'an, so that nothing of the Hereafter would slip past him. And the disbelievers are in a hurry for the sake of this world, so that nothing of it slips past them. And even the Prophet's haste, which came from love, Allah taught him to calm. So what about the haste of someone running after this world and forgetting the Hereafter? (This link is an editorial note and needs review.)
+Did you notice? The Prophet was told *li-ta'jala bihi*, "to hasten with it." And the disbelievers were told *tuhibbuna al-'ajilah*, "you love the immediate." The same Arabic root: '-j-l, haste. But the difference is huge. The Prophet was in a hurry for the sake of the Qur'an, so that nothing of the Hereafter would slip past him. And the disbelievers are in a hurry for the sake of this world, so that nothing of it slips past them. And even the Prophet's haste, which came from love, Allah taught him to calm. So what about the haste of someone running after this world and forgetting the Hereafter?
 
 *Al-'ajilah*, "the immediate," means this world. And al-Sa'di explains why man loves it: "Because the bliss and pleasures of this world are immediate, and man is passionately fond of what is immediate, while the lasting bliss of the Hereafter is deferred." In other words, a person loves the thing he can get right now, even if it's smaller.
 
@@ -90,23 +90,22 @@ And the answer: go back to your beginning. You were a drop. Then an *'alaqah*, "
 
 {{75:40|Is not that [Creator] Able to give life to the dead}}
 
-And the last ayah is a question. And the answer is clear: *bala*, "yes indeed." Ibn Kathir reports from Ibn 'Abbas that when he reached this ayah he said: "Glory be to You; yes indeed." In other words: glory be to You, O Lord, of course You can. (This is narrated from Ibn 'Abbas through Ibn Abi Hatim, and there is a version attributed to the Prophet that is *mursal* (a report missing the Companion in its chain) from Qatadah, so its grading needs confirming.)
+And the last ayah is a question. And the answer is clear: *bala*, "yes indeed." Ibn Kathir reports from Ibn 'Abbas that when he reached this ayah he said: "Glory be to You; yes indeed." In other words: glory be to You, O Lord, of course You can.
 
-Now look at the surah from above. Its beginning: {{75:3|Does man think that We will not assemble his bones}}? And its end: {{75:36|Does man think that he will be left neglected}}? Two questions about two wrong assumptions. The first, the assumption that Allah can't bring him back. The second, the assumption that he was created without a purpose. And the surah answered both with the same proof: look at yourself. The One who made your fingertips can bring them back. And the One who made you from a drop didn't make you for nothing. (The contrast between the first "Does man think" and the second is an editorial note and needs review.)
+Now look at the surah from above. Its beginning: {{75:3|Does man think that We will not assemble his bones}}? And its end: {{75:36|Does man think that he will be left neglected}}? Two questions about two wrong assumptions. The first, the assumption that Allah can't bring him back. The second, the assumption that he was created without a purpose. And the surah answered both with the same proof: look at yourself. The One who made your fingertips can bring them back. And the One who made you from a drop didn't make you for nothing.
 
 And remember the question we started both episodes with: what does man think, and what is the truth? Man thinks he'll be spared the reckoning. And the truth is that inside him there's a voice blaming him already. The reproaching soul. And the whole surah, from beginning to end, is telling you: listen to that voice before it's too late for it to help.
 
-The surah after this one on our journey is Al-Muddaththir (The Cloaked One). And in it another story with the revelation begins: the Prophet ﷺ wrapped up in his cloak, and Allah telling him: arise. Al-Qiyamah taught you how he used to receive the Qur'an. And Al-Muddaththir will show you the first time he was told "Arise and warn." (An editorial link that needs review.)
+The surah after this one on our journey is Al-Muddaththir (The Cloaked One). And in it another story with the revelation begins: the Prophet ﷺ wrapped up in his cloak, and Allah telling him: arise. Al-Qiyamah taught you how he used to receive the Qur'an. And Al-Muddaththir will show you the first time he was told "Arise and warn."
 
 But first: if someone asked you right now, {{75:36|Does man think that he will be left neglected}}, what is the purpose you're living for? And does it show in your day?
 
 <details>
 <summary>Sources</summary>
 
-- The story of the Prophet ﷺ moving his lips ("The Messenger of Allah ﷺ used to bear a great strain with the revelation," and "So whenever Gabriel came to him, he would lower his head"): al-Bukhari and Muslim, via Ibn Kathir. (The hadith numbers need confirming.)
+- The story of the Prophet ﷺ moving his lips ("The Messenger of Allah ﷺ used to bear a great strain with the revelation," and "So whenever Gabriel came to him, he would lower his head"): al-Bukhari and Muslim, via Ibn Kathir.
 - "Out of eagerness, would rush ahead," "the fear of missing it and forgetting it," "He promised him the preservation of its wording and the preservation of its meanings," "a point of manners for taking knowledge," "so that what is true or false in it becomes clear," "passionately fond of what is immediate," "if you had preferred the Hereafter," "they forget the bliss they are in," "frowning, gloomy," the explanation of *al-taraqi*, "their hopes in ordinary means had been cut off," "the hardships gathered and wound about each other," "drives hearts toward what will save them," "his heart is at ease," "nothing is on his mind," "words of threat," the explanation of *suda*, "a false reckoning," "that is, blood," and "He perfected him and made him sound": al-Sa'di.
 - "To gather it in your heart," "breaks the vertebrae of the back," "and the dying man is certain," "the hardship of the end of this world joins onto the hardship of the beginning of the Hereafter," "the disbeliever did not believe... nor did he perform for Allah the Exalted the obligatory prayers," "strutting arrogantly," and "destruction to you, then destruction": al-Muyassar.
 - "Beautiful, splendid, shining, joyful," the seeing of Allah being established "in the authentic hadiths," the hadith of Jarir "You will see your Lord as you see this moon" (the two Sahihs), al-Hasan's saying "they have every right to shine," and Ibn 'Abbas's saying "Glory be to You; yes indeed": Ibn Kathir.
-- The link between "to hasten with it" and "you love the immediate," the contrast between the first and second "Does man think," and the link to Al-Muddaththir: editorial notes, need review.
 
 </details>

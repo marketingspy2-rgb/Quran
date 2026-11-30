@@ -12,7 +12,7 @@ But the surah doesn't begin with Hajj. It begins with something completely diffe
 
 And al-Biqa'i says that the aim of the surah is "urging God-consciousness (*taqwa*)." And he says: "and the most fitting thing in it for that is the Hajj."
 
-Why Hajj in particular? Think of the pilgrim. He wears two white pieces of cloth. He leaves his house, his work and his family. And he stands at 'Arafah with millions of people, all dressed the same, all waiting. This is a scene that reminds you of another Day. The Day of Resurrection. (This is a reflection on the link between Hajj and the Resurrection: an editorial note that needs review.)
+Why Hajj in particular? Think of the pilgrim. He wears two white pieces of cloth. He leaves his house, his work and his family. And he stands at 'Arafah with millions of people, all dressed the same, all waiting. This is a scene that reminds you of another Day. The Day of Resurrection.
 
 And the scholars differed about the surah: was it revealed in Makkah or in Madinah? Al-Shawkani says: "The people of knowledge differed: is it Makkan or Madinan?" It has ayahs (verses) that feel Makkan, about the resurrection and the oneness of Allah (*tawhid*). And ayahs that feel Madinan, about fighting and Hajj.
 
@@ -190,8 +190,6 @@ Can you? You can't.
 
 In other words, all your scheming won't stop the help. And al-Sa'di says that the ayah contains "a promise and good news of Allah's support for His religion, His Messenger and His believing servants, which is plain to see."
 
-(There are other views among the scholars of tafsir on the meaning of the ayah, among them that the pronoun refers to the one who thinks this himself: an editorial note that needs review.)
-
 ## Prostrates to Him
 
 {{22:17|Indeed, those who have believed and those who were Jews and the Sabeans and the Christians and the Magians and those who associated with Allah - Allah will judge between them on the Day of Resurrection. Indeed Allah is, over all things, Witness}}
@@ -234,7 +232,7 @@ And al-Sa'di says: "So if all creatures are prostrating to their Lord, humbled b
 
 And here there's a story. Ibn Kathir reports that it is established in the two Sahihs (Sahih al-Bukhari and Sahih Muslim) that Abu Dharr (may Allah be pleased with him) "used to swear an oath that this ayah" came down about "Hamzah and his two companions, and 'Utbah and his two companions, on the day they came out to duel at Badr."
 
-On the day of Badr, before the battle, three men of Quraysh, the tribe that ruled Makkah, came out to duel. And three of the Muslims came out to meet them: Hamzah, the Prophet's ﷺ uncle, and 'Ali, and 'Ubaydah ibn al-Harith. (The names of the two companions are from the books of the Prophet's biography (sirah): an editorial note that needs review.)
+On the day of Badr, before the battle, three men of Quraysh, the tribe that ruled Makkah, came out to duel. And three of the Muslims came out to meet them: Hamzah, the Prophet's ﷺ uncle, and 'Ali, and 'Ubaydah ibn al-Harith.
 
 But the ayah is more general than this story. And al-Sa'di says that each side "claims that it is the one in the right."
 
@@ -244,7 +242,7 @@ The disbelievers: {{22:19-21|those who disbelieved will have cut out for them ga
 
 And the believers: {{22:23|They will be adorned therein with bracelets of gold and pearl, and their garments therein will be silk}}.
 
-Notice the contrast. The disbelievers are wearing garments. Garments of fire. And the believers are wearing garments. Garments of silk. And in this world, the pilgrim takes off his clothes and puts on the *ihram*, the simple white garments of the pilgrim. (This is a reflection on the contrast: an editorial note that needs review.)
+Notice the contrast. The disbelievers are wearing garments. Garments of fire. And the believers are wearing garments. Garments of silk. And in this world, the pilgrim takes off his clothes and puts on the *ihram*, the simple white garments of the pilgrim.
 
 And why did the believers reach this?
 
@@ -264,7 +262,7 @@ In the next episode, we go to Makkah. To the first House. And we'll see Abraham 
 - "It was named Al-Hajj...": al-Tafsir al-Muyassar.
 - "Urging God-consciousness" and "and the most fitting thing in it for that is the Hajj": al-Biqa'i, Nazm al-Durar.
 - The report from Ibn 'Abbas on "on an edge," and Abu Dharr's oath about "These are two adversaries" (in the two Sahihs): as quoted in Ibn Kathir's tafsir.
+- "The people of knowledge differed: is it Makkan or Madinan?": al-Shawkani, Fath al-Qadir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the link between Hajj and the Resurrection; the other views on the meaning of "let him extend a rope to the sky"; the names of the two companions of Hamzah and of 'Utbah; the contrast between the garments of fire, the garments of silk, and the ihram.
 
 </details>

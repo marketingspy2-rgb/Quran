@@ -130,8 +130,6 @@ And he says: "That is why, if he had been able to do it, he would have guided th
 
 And this ayah brings comfort to everyone who has someone they love who is far from Allah. A father, or a brother, or a son, or a friend. Your job is to make things clear, to advise, and to be good to them. But the heart is in Allah's hand.
 
-(Note: on the matter of Abu Talib some sects hold a different view, and what is here is what is in the two Sahihs as Ibn Kathir reported it, and it needs careful wording. An editorial note that needs review.)
-
 ## We would be swept from our land
 
 {{28:57|And they say, "If we were to follow the guidance with you, we would be swept from our land." Have we not established for them a safe sanctuary to which are brought the fruits of all things as provision from Us? But most of them do not know}}
@@ -220,8 +218,6 @@ Remember Abu Talib a moment ago? Here is the same idea. Allah is the One who cho
 
 But pay attention: Allah chooses with His knowledge and His wisdom, {{28:56|And He is most knowing of the [rightly] guided}}. Al-Sa'di says: "And He knows best who is fit for guidance, so He guides him, from the one who is not fit for it, so He leaves him in his misguidance." And this doesn't cancel the fact that a human being has a will and a choice that he is held to account for; but his will is beneath Allah's will. And Abu Talib himself refused the word so that Quraysh wouldn't shame him.
 
-(Note: the link between ayah 68 and ayah 56 comes from reflection. An editorial note that needs review.)
-
 ## If the night lasted forever
 
 {{28:71|Say, "Have you considered: if Allah should make for you the night continuous until the Day of Resurrection, what deity other than Allah could bring you light? Then will you not hear}}
@@ -281,6 +277,5 @@ And you'll hear one of the most beautiful lessons about wealth in the Qur'an: {{
 
 - "You do not guide whom you like" coming down about Abu Talib, and the hadith of Abu Hurayrah about his death: Ibn Kathir, Tafsir al-Qur'an al-'Azim (its origin is in the two Sahihs).
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the wording of the matter of Abu Talib; the link between ayah 68 and ayah 56.
 
 </details>

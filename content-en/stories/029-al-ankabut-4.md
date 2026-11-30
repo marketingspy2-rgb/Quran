@@ -114,8 +114,6 @@ And straight after it: {{29:57|Every soul will taste death. Then to Us will you 
 
 Why is this ayah here? Maybe because whoever is afraid of emigrating is afraid he'll die far from home. So the ayah tells him: death is coming, in your own land or somewhere else. What matters is where you'll return to.
 
-(Note: linking emigration with the mention of death here comes from reflection. An editorial note that needs review.)
-
 And then a promise: {{29:58|We will surely assign to them of Paradise [elevated] chambers beneath which rivers flow}}.
 
 And who are they? {{29:59|Who have been patient and upon their Lord rely}}.
@@ -171,8 +169,6 @@ And about this world al-Sa'di says: "Hearts are diverted by it, and bodies play 
 And do you remember the spider's house? This world is a spider's house too. It looks nice, but it doesn't last.
 
 And notice: {{29:64|if only they knew}}. The same ending as the ayah of the spider: {{29:41|And indeed, the weakest of homes is the home of the spider, if they only knew}}.
-
-(Note: linking the endings of ayahs 41 and 64 comes from reflection. An editorial note that needs review.)
 
 ## On the ship
 
@@ -238,8 +234,6 @@ The surah began with the test. And it ended with the answer: if you strive in th
 
 The trial (*fitnah*) isn't the end of the road. The trial is the road. And whoever is patient in it finds "Our ways."
 
-(Note: linking the places where *jahada* appears at the start of the surah and at its end comes from reflection. An editorial note that needs review.)
-
 And do you remember al-Biqa'i at the start of Ar-Rum? He said Ar-Rum begins "since He, glory be to Him, ended the one before it with the statement that He is with the doers of good." This is it: {{29:69|And indeed, Allah is with the doers of good}}.
 
 ## The twenty-first juz': patience and certainty
@@ -279,6 +273,5 @@ And you'll see how our Lord puts into the heart of Moses' mother: {{28:7|and do 
 - "Since He, glory be to Him, ended the one before it with the statement that He is with the doers of good": al-Biqa'i, Nazm al-Durar (the beginning of Surah Ar-Rum).
 - "Through patience and certainty, leadership in the religion is attained": al-Sa'di, and Ibn Kathir reporting it from some scholars, at ayah 24 of As-Sajdah.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: linking emigration with the mention of death; linking the endings of ayahs 41 and 64; linking the places where *jahada* appears at the start of the surah and at its end.
 
 </details>

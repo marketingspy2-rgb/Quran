@@ -10,7 +10,7 @@ Seven times, the word "light." And in the middle of them is one of the most famo
 
 But why is a surah with rulings about zina (unlawful sexual intercourse), false accusation, houses and asking permission called The Light?
 
-Think about it this way. Light is what lets you see. And this surah gives you a light to see your private life by: your home, your relationships, your gaze, and the way you talk about people. The things that happen away from people's eyes. (This is a reflection on the name, an editorial note that needs review.)
+Think about it this way. Light is what lets you see. And this surah gives you a light to see your private life by: your home, your relationships, your gaze, and the way you talk about people. The things that happen away from people's eyes.
 
 Al-Biqa'i says the purpose of the surah is that Allah is "all-encompassing in knowledge," and from this follows the honor of the Prophet ﷺ and the honor of his Companions, and from it follows "the utmost purity, honor and cleanness of the Mother of the Believers, 'A'ishah (may Allah be pleased with her)." And he says: "And this is the purpose in itself."
 
@@ -36,7 +36,7 @@ Ibn Kathir says this opening "contains a call to give it special attention." In 
 
 Al-Sa'di makes it clear: "This ruling is for the man and woman who commit zina while never having been married (*bikr*)." In other words, those who have never been married before. "As for the one who has been married (*thayyib*), the authentic, well-known Sunnah has shown that his fixed punishment (*hadd*) is stoning."
 
-And before we go on, there's something important you need to know. These rulings are not for just anyone to carry out with his own hand. The fixed punishments are carried out by the legitimate authority and the courts, after the crime has been proven under its strict conditions in the Shari'ah. (This is a clarification for the reader that is not in al-Sa'di's text here, and it is a matter of consensus, an editorial note that needs review.)
+And before we go on, there's something important you need to know. These rulings are not for just anyone to carry out with his own hand. The fixed punishments are carried out by the legitimate authority and the courts, after the crime has been proven under its strict conditions in the Shari'ah.
 
 And we'll see in a moment just how hard it is to prove this crime.
 
@@ -52,7 +52,7 @@ The real mercy, to society and to the person himself, is that the ruling is appl
 
 Al-Sa'di says this ayah is "an explanation of the vileness of zina, and that it stains the honor of the one who does it and the honor of whoever is joined with him." And he says it is "a clear proof that marrying a woman who commits zina is forbidden until she repents, and likewise marrying a man who commits zina until he repents."
 
-Notice: "until she repents." The door isn't shut. Repentance changes the ruling. (There are details of fiqh, Islamic law, on this question, an editorial note that needs review.)
+Notice: "until she repents." The door isn't shut. Repentance changes the ruling. And this view is the position of Imam Ahmad, as Ibn Kathir mentions, and Ibn Kathir also reports from Ibn 'Abbas that "marrying" in the ayah means intercourse, that is, zina itself.
 
 ## Four witnesses
 
@@ -110,7 +110,7 @@ And the wife? She can defend herself: {{24:8|But it will prevent punishment from
 
 And the fifth time: {{24:9|that the wrath of Allah be upon her if he was of the truthful}}.
 
-And notice the difference: the husband calls the curse down on himself. And the wife, the wrath. (Some scholars of tafsir mention a wisdom behind this difference, and al-Sa'di does not touch on it here, an editorial note that needs review.)
+And notice the difference: the husband calls the curse down on himself. And the wife, the wrath.
 
 And after the li'an? Al-Sa'di says that "the two of them are separated," and says: forever.
 
@@ -150,7 +150,7 @@ In the next episode: the story of the slander (*al-ifk*). How for a whole month 
 - "It was named An-Nur because the word light is repeated in it seven times, and because it contains the example given of the light of Allah": al-Tafsir al-Muyassar.
 - "All-encompassing in knowledge," "the utmost purity, honor and cleanness of the Mother of the Believers, 'A'ishah (may Allah be pleased with her)," and "and this is the purpose in itself": al-Biqa'i, Nazm al-Durar.
 - "Contains a call to give it special attention": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- The hadith "You have no way to her" about the couple who swore the li'an oaths: Sahih al-Bukhari (5312); and the words of Sahl ibn Sa'd "The Sunnah was established ... that they be separated and never come together again": Sunan Abi Dawud (2250).
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: a reflection on the name of the surah; that the fixed punishments are carried out by the legitimate authority (a clarification for the reader); marrying a man or woman who commits zina (details of fiqh); the difference between the curse and the wrath in li'an.
 
 </details>

@@ -50,8 +50,6 @@ And Ibn Kathir mentions a hadith (a report of the Prophet's words) reported by a
 
 And Ibn Kathir says that the way of the Salaf, the early generations of Muslims, with the ayahs and hadiths about Allah's attributes like this one is "to pass them on as they came, without asking how and without distorting them." In other words, we believe in them just as they came, without imagining how, and without changing their meaning.
 
-(A passage on attributes: the grip, the right hand, and the fingers. A delicate passage. Editorial note that needs review.)
-
 ## The two blasts
 
 {{39:68|And the Horn will be blown, and whoever is in the heavens and whoever is on the earth will fall dead except whom Allah wills. Then it will be blown again, and at once they will be standing, looking on}}
@@ -60,7 +58,7 @@ And Ibn Kathir says that the way of the Salaf, the early generations of Muslims,
 
 The first blast: {{39:68|will fall dead}}. Everyone in the heavens and the earth. Al-Sa'di says: "They faint or die, according to the two views."
 
-{{39:68|except whom Allah wills}}. Who? Al-Sa'di says: "Those whom Allah keeps firm at the blast, so they do not fall, such as the martyrs, or some of them, and others." (There are several views on who exactly is excepted, and the matter needs review.)
+{{39:68|except whom Allah wills}}. Who? Al-Sa'di says: "Those whom Allah keeps firm at the blast, so they do not fall, such as the martyrs, or some of them, and others."
 
 And the second blast: {{39:68|and at once they will be standing, looking on}}. Everyone on their feet. Staring. Waiting.
 
@@ -76,7 +74,7 @@ Imagine it. The sun has gone out. The moon has been eclipsed. The stars have sca
 
 And suddenly: {{39:69|And the earth will shine with the light of its Lord}}.
 
-Al-Sa'di says that the lights we know "will go away on the Day of Resurrection and fade," and the earth will shine with the light of its Lord when He comes down to judge between His servants. (A passage on attributes: the light, and the coming to judge. Needs review.)
+Al-Sa'di says that the lights we know "will go away on the Day of Resurrection and fade," and the earth will shine with the light of its Lord when He comes down to judge between His servants.
 
 {{39:69|and the record [of deeds] will be placed}}. The book of your deeds. Open in front of you.
 
@@ -166,8 +164,6 @@ The same angels. The same Throne. The same glorification.
 
 At the end of Az-Zumar, they glorify Allah and the reckoning is over. And at the start of Ghafir, they glorify Him and ask forgiveness for those still in this world. It's as if the two surahs were joined: the angels around the Throne, in this world, pray for you to come through the door, and in the Hereafter, they bear witness that you came through.
 
-(The link between the end of Az-Zumar and the start of Ghafir is an editorial note that needs review.)
-
 ## The whole twenty-fourth juz'
 
 Let me sum up for you the juz' we've walked through. Three surahs: the end of Az-Zumar, Ghafir, and the beginning of Fussilat (which we covered in full with the twenty-fifth juz').
@@ -179,8 +175,6 @@ Ghafir said: {{40:3|The forgiver of sin, acceptor of repentance}}. And it showed
 And Az-Zumar said: {{39:53|O My servants who have transgressed against themselves [by sinning], do not despair}}. The widest door of all. And after it, "before": {{39:54|before the punishment comes upon you}}. And after that, the gates of Paradise that open to its people with honor, and the gates of the Fire that fly open suddenly.
 
 And Fussilat said: {{41:30|Indeed, those who have said, "Our Lord is Allah " and then remained on a right course}}. In other words, once you've gone in through the door, stand firm.
-
-(The summary of the juz' thread is an editorial note that needs review.)
 
 ## What next?
 
@@ -197,6 +191,5 @@ In other words, we're going to see how one of the greatest of people goes in thr
 - The hadith of the rabbi and the recitation of "They have not appraised Allah with true appraisal" (al-Bukhari), "to pass them on as they came, without asking how and without distorting them," and the hadith "Between the two blasts is forty" (al-Bukhari): Ibn Kathir.
 - The hadith "I will come to the gate of Paradise on the Day of Resurrection and ask for it to be opened...": Muslim.
 - The ayah "and he asked forgiveness of his Lord and fell down bowing [in prostration] and turned in repentance": Surah Sad 24.
-- Editorial notes that need review: the picture of the earth from space; the passages on attributes (the grip, the right hand, the fingers, the light); who is excepted from falling dead; the repetition of "yes" in the juz'; the comparison between the start of Az-Zumar and its end; the link between the end of Az-Zumar and the start of Ghafir; the summary of the thread of juz' 24; the pointer to Surah Sad.
 
 </details>

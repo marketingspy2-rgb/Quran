@@ -26,8 +26,6 @@ Remember the beginning of the surah? {{41:4|so they do not hear}}. And now it ha
 
 And this still happens today. Sometimes the one who keeps you away from the truth doesn't argue with you at all. He just fills your time with noise until you have no time left to listen.
 
-(Applying "speak noisily during it" to the reality of today is an editorial note that needs review.)
-
 {{41:27|But We will surely cause those who disbelieve to taste a severe punishment, and We will surely recompense them for the worst of what they had been doing}}
 
 {{41:28|That is the recompense of the enemies of Allah - the Fire. For them therein is the home of eternity as recompense for what they, of Our verses, were rejecting}}
@@ -102,8 +100,6 @@ And now, for the one who stands firm, there are angels who make good look attrac
 
 Everyone has a companion. The question is: who is yours?
 
-(The contrast between the "companions" and the angels as allies is an editorial note that needs review.)
-
 And {{41:32|As accommodation}}. The Arabic word, *nuzul*, is what you offer a guest the moment he arrives. Al-Sa'di says: "An accommodation and hospitality from One who is Forgiving, who has forgiven you your bad deeds, and Merciful, in that He enabled you to do good deeds."
 
 Paradise, all of it, in all its greatness, is hospitality. The first thing set before you.
@@ -144,8 +140,6 @@ And Ibn Kathir reports from Ibn 'Abbas: "Allah commanded the believers to be pat
 
 But be careful. This doesn't contradict what we heard in Ash-Shura: {{42:39|And those who, when tyranny strikes them, they defend themselves}}. There, you take your right; here is the higher level. In Ash-Shura, al-Sa'di said: defending yourself is justice, and forgiving is generosity. And here Fussilat lifts you up to generosity.
 
-(Reconciling the ayahs on defending oneself with the ayahs on repelling evil with what is better is an editorial note that needs review.)
-
 {{41:35|But none is granted it except those who are patient, and none is granted it except one having a great portion [of good]}}
 
 This is hard. And the ayah admits that it's hard: {{41:35|But none is granted it except those who are patient}}.
@@ -175,8 +169,6 @@ And the cure: {{41:36|then seek refuge in Allah}}. Say: I seek refuge with Allah
 {{41:38|But if they are arrogant - then those who are near your Lord exalt Him by night and by day, and they do not become weary}}
 
 At this point there is a prostration of recitation. That means when you recite this passage, you prostrate.
-
-(There is a difference of opinion over exactly where the prostration falls, at the first ayah or the second. Editorial note that needs review.)
 
 And the sun and the moon? Some people worshipped them. Al-Sa'di says about them: "For they are both governed, subjected, and created."
 
@@ -227,6 +219,5 @@ And in it, almost at the very end, is an ayah with a huge promise: Allah will sh
 
 - "This is a testimony from the enemies, and the clearest truth is the one the enemies testify to," "What their words imply is that if they did not make noise during it...," "In this is a statement of their rage at one another, and of their disowning one another," "They acknowledged, declared and accepted the lordship of Allah the Exalted...," "They urge them in this world toward good and make it attractive to them...," "An accommodation and hospitality from One who is Forgiving...," "Part of calling to Allah is making Him beloved to His servants...," "If he cuts you off, keep in touch with him...," "Souls are made by nature to pay back the wrongdoer with his own wrong," "does him no good at all and only makes the enmity worse" and "does not lower his standing; rather, whoever humbles himself for Allah, Allah raises him," "For they are both governed, subjected, and created," "*Ilhad* in the verses of Allah...," and "then take the path of right guidance" and "then take the path of error": al-Sa'di.
 - 'Umar's words "By Allah, they remained firm for Allah in obeying Him, and did not dodge about the way foxes dodge," the hadith "Say: I believe in Allah, and then stand firm" (Sahih Muslim), "That is, at death," the explanation of "Do not fear" and "do not grieve," Ibn 'Abbas's words "Allah commanded the believers to be patient when angry...," and "That is: the human devil may be won over by kindness to him...": Ibn Kathir.
-- Editorial notes that need review: applying "speak noisily during it" to reality; the contrast between the "companions" and the angels as allies; reconciling the ayahs on defending oneself with the ayahs on repelling evil with what is better; where the prostration of recitation falls; the thread of the juz', "Who do you follow?", and the word *istiqamah*.
 
 </details>

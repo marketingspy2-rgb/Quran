@@ -88,7 +88,6 @@ But first: what are you competing for these days? And if you put it next to {{83
 - "The weak among the people of Makkah," "a mocking metaphor," "the excellence of a fine ending," and the difference over whether it is Makkan or Madinan: Ibn 'Ashur.
 - The reason for the name: al-Muyassar.
 - The link to Surah Al-Infitar, "an explanation of the end of Al-Infitar": al-Biqa'i, Nazm al-Durar.
-- Ibn 'Abbas's report on the reason it came down: narrated by al-Nasa'i and Ibn Majah. (Its grading needs confirming.)
-- The contrast between "partitioned" and "observing," between the competing of the man who gives short measure and the competing in Paradise, the link to "he had [once] been among his people in happiness" in Al-Inshiqaq, and setting "cause loss" and "take in full" against "rewarded": an editorial note, needs review.
+- Ibn 'Abbas's report on the reason it came down: narrated by al-Nasa'i and Ibn Majah.
 
 </details>

@@ -62,7 +62,7 @@ And al-Sa'di quotes the hadith (a report of the Prophet's words) of the Prophet 
 
 Everything comes back to the tongue.
 
-And notice the order. Prayer, and after it ill speech. Why? Because whoever is humble in his prayer feels too shy to waste his time on empty talk after it. (This is a reflection on the order: an editorial note that needs review.)
+And notice the order. Prayer, and after it ill speech. Why? Because whoever is humble in his prayer feels too shy to waste his time on empty talk after it.
 
 ## Observant of zakah
 
@@ -126,7 +126,7 @@ And he says: "because their affair is not complete except with both things; so w
 
 In other words, you need both. You pray on time, and you pray with your heart.
 
-And all the qualities, from first to last, are framed by prayer. As if prayer is the frame around the picture. (A reflection on how the qualities begin and end: an editorial note that needs review.)
+And all the qualities, from first to last, are framed by prayer. As if prayer is the frame around the picture.
 
 {{23:10-11|Those are the inheritors who will inherit al-Firdaus. They will abide therein eternally}}.
 
@@ -158,7 +158,7 @@ The firm lodging, al-Sa'di says: "It is the womb, protected from corruption."
 
 Look at the stages. A sperm-drop, a clinging clot, a lump of flesh, bones, flesh.
 
-And al-Sa'di says that the lump (*mudghah*) is "a small piece of flesh, about the size of what is chewed, because it is so small." And about the flesh he says: "We made the flesh a covering for the bones, just as We made the bones a support for the flesh." (Fixing the periods at forty days each in al-Sa'di's words is taken from the hadith of Ibn Mas'ud, and the question of how it matches modern science is outside the scope of the story: an editorial note that needs review.)
+And al-Sa'di says that the lump (*mudghah*) is "a small piece of flesh, about the size of what is chewed, because it is so small." And about the flesh he says: "We made the flesh a covering for the bones, just as We made the bones a support for the flesh."
 
 ## Another creation
 
@@ -186,7 +186,7 @@ Notice the emphasis. In the Arabic, *innakum*, "indeed you," and then the *la-* 
 
 Why stress death? Nobody denies death. But people live as if they will never die. So the ayah stresses it.
 
-And the resurrection? He said *tub'athun*, "you will be resurrected," without the same emphasis, with no *la-*. (Some scholars of tafsir noted the difference in emphasis between death and resurrection, and al-Sa'di did not discuss it: an editorial note that needs review.)
+And the resurrection? He said *tub'athun*, "you will be resurrected," without the same emphasis, with no *la-*.
 
 ## Seven layers
 
@@ -232,6 +232,5 @@ And the ship? This word will open the next episode for you. Because its first st
 - "The character of the Messenger of Allah ﷺ was the Qur'an": a report from 'A'ishah, quoted by Ibn Kathir from al-Nasa'i.
 - The hadith of Mu'adh, "Restrain this": al-Tirmidhi (2616), as quoted by al-Sa'di.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the order of the qualities (a reflection); the qualities being framed by prayer (a reflection); the stages of the embryo and their periods; the difference in emphasis between death and resurrection.
 
 </details>

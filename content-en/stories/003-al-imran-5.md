@@ -24,7 +24,7 @@ And he says: "And what shows what we have said is that Allah mentioned the word 
 
 Victory starts at home. In the marketplace. Not on the battlefield.
 
-(His words {{3:130|doubled and multiplied}} describe what they used to do; riba is forbidden, a little of it or a lot, as in the ayahs of Al-Baqarah. Editorial note that needs review.)
+(His words {{3:130|doubled and multiplied}} describe what they used to do; riba is forbidden, a little of it or a lot, as in the ayahs of Al-Baqarah.)
 
 ## And hasten
 
@@ -144,8 +144,6 @@ In the middle of the fighting, someone shouted: Muhammad has been killed!
 
 Imagine it. The Companions hear it. Some of them threw down their swords. Some of them sat down. What's the point of fighting if the Prophet is dead?
 
-(The shout of Satan, or of a man from the idol-worshippers, that the Prophet ﷺ had been killed on the day of Uhud is well known in the books of the Prophet's biography, and its wording is to be checked. Editorial note that needs review.)
-
 So this came down:
 
 {{3:144|Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]?}}
@@ -222,8 +220,6 @@ At the start of the battle, the Muslims were winning. The idol-worshippers were 
 
 And the Prophet ﷺ had placed fifty archers on a small hill. And he said to them: don't come down. Even if you see us winning. Even if you see us being killed.
 
-(The details of the order to the archers, their number, and what the Prophet ﷺ said to them are in Sahih al-Bukhari, and the wording is to be checked. Editorial note that needs review.)
-
 The archers saw the idol-worshippers running away. And the spoils of war lying on the ground.
 
 {{3:152|until [the time] when you lost courage and fell to disputing about the order [given by the Prophet] and disobeyed after He had shown you that which you love}}.
@@ -293,6 +289,5 @@ In the next episode, the gentlest ayah about how to treat people: {{3:159|So by 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Abu Bakr's speech and Ibn 'Abbas's words at the death of the Prophet ﷺ: Tafsir Ibn Kathir.
-- Editorial notes that need review: the meaning of "doubled and multiplied"; the shout that the Prophet ﷺ had been killed; the details of the archers.
 
 </details>

@@ -92,6 +92,5 @@ But first: the boy had no power and no army. He had one sentence: "My Lord and y
 - The story of the boy and the king: Sahih Muslim (3005); the wording quoted is from Ahmad's version as Ibn Kathir gives it, and Muslim narrated it with similar wording.
 - The reason for the name: al-Muyassar.
 - The aim of the surah and the link to Surah Al-Inshiqaq: al-Biqa'i, Nazm al-Durar.
-- The repetition of "witnesses" and "Witness," the contrast between the light of the great stars and the fire of the trench at the start and the Preserved Slate at the end, and "the great attainment" for the one who was burned: an editorial note, needs review.
 
 </details>

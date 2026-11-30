@@ -44,7 +44,7 @@ And al-Sa'di says: "So they answered without any proof, the answer of the helple
 
 And he adds an important rule: "And it is well known that what any created being does, apart from the messengers, is not a proof, and it is not permitted to take it as an example, especially in the foundations of the religion."
 
-And this is a question for you. Are there things you do only because your family does them? Not every custom is wrong. But ask yourself: why do I do this? (This is an application to life: an editorial note that needs review.)
+And this is a question for you. Are there things you do only because your family does them? Not every custom is wrong. But ask yourself: why do I do this?
 
 {{21:54|He said, "You were certainly, you and your fathers, in manifest error}}.
 
@@ -118,8 +118,6 @@ In other words, Abraham is telling them: ask them. If they can speak, they'll te
 
 And he knows, and they know, that they can't speak.
 
-(In the authentic hadith, Abraham said three things that were called lies, and they were indirect statements (*ma'arid*, words that mean something other than what they seem to say), and this is one of them; it needs careful wording and referencing: an editorial note that needs review.)
-
 And here is a moment. A single moment in which they were honest:
 
 {{21:64|So they returned to [blaming] themselves and said [to each other], "Indeed, you are the wrongdoers}}.
@@ -182,7 +180,7 @@ The fire, whose nature is to burn, became coolness. And safety.
 
 And al-Sa'di says: "So it was coolness and safety for him; no harm reached him in it, and he felt nothing unpleasant."
 
-And notice: {{21:69|coolness and safety}}. He didn't say just "coolness." Because cold on its own can harm. So He said: and safety. (This is a well-known fine point among the scholars of tafsir: an editorial note that needs review and referencing.)
+And notice: {{21:69|coolness and safety}}. He didn't say just "coolness." Because cold on its own can harm. So He said: and safety.
 
 {{21:70|And they intended for him harm, but We made them the greatest losers}}.
 
@@ -228,7 +226,7 @@ And al-Sa'di says that Lot "stayed on calling them, and they did not respond to 
 
 And al-Sa'di says: "And righteousness is the cause of the servant's entering into Allah's mercy."
 
-And notice the word "the righteous." It's going to be repeated a lot in this surah. Isaac (Ishaq) and Jacob (Ya'qub): {{21:72|all [of them] We made righteous}}. And Lot: {{21:75|he was of the righteous}}. And you'll see in the next episode: {{21:86|And We admitted them into Our mercy. Indeed, they were of the righteous}}. (This is a reflection on the repetition of the word: an editorial note that needs review.)
+And notice the word "the righteous." It's going to be repeated a lot in this surah. Isaac (Ishaq) and Jacob (Ya'qub): {{21:72|all [of them] We made righteous}}. And Lot: {{21:75|he was of the righteous}}. And you'll see in the next episode: {{21:86|And We admitted them into Our mercy. Indeed, they were of the righteous}}.
 
 In the next episode, you'll see many prophets one after another. And a prophet in the belly of a whale, in darknesses. And a single phrase that brought him out.
 
@@ -237,6 +235,5 @@ In the next episode, you'll see many prophets one after another. And a prophet i
 
 - The report from Ibn 'Abbas, "Sufficient for us is Allah, and [He is] the best Disposer of affairs, Abraham said it...": al-Bukhari 4563 and 4564, as quoted by Ibn Kathir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: applying "We found our fathers" to customs; the hadith of the "three lies" and indirect statements; the fine point of "coolness and safety"; the repetition of the description "the righteous."
 
 </details>

@@ -54,7 +54,7 @@ And Ibn 'Ashur points out something else. The ayah didn't say "'Abdullah ibn Uba
 
 In other words, every time they were exposed, they swore. And the oath became armor. And that's exactly what 'Abdullah ibn Ubayy did: when he was exposed, he swore.
 
-And watch out for something in your own life. If you see someone who swears a lot, about every little thing, "By Allah, by Allah the Almighty, I swear by Allah," he might be telling the truth. But a lot of swearing is sometimes a sign that the person feels he needs armor. (This is an editorial note that needs reviewing.)
+And watch out for something in your own life. If you see someone who swears a lot, about every little thing, "By Allah, by Allah the Almighty, I swear by Allah," he might be telling the truth. But a lot of swearing is sometimes a sign that the person feels he needs armor.
 
 {{63:3|That is because they believed, and then they disbelieved; so their hearts were sealed over, and they do not understand}}.
 
@@ -78,7 +78,7 @@ Imagine big tree trunks, long and strong. And instead of being in a roof, holdin
 
 Their look suggests strength, but there's no use in them. Al-Sa'di says: "There is no benefit in them, and nothing is had from them but pure harm." And Ibn 'Ashur says: "When you see them, you think them people of intelligence and courage and knowledge and insight. And when you test them, you find them the opposite of that."
 
-And wood doesn't hear. Notice that detail. People lean in to listen to them, while they themselves are wood that hears nothing. (This is an editorial note that needs reviewing.)
+And wood doesn't hear. Notice that detail. People lean in to listen to them, while they themselves are wood that hears nothing.
 
 {{63:4|they think that every shout is against them}}. In other words, any loud sound, they think it's about them. Anyone who speaks in a raised voice, they say: we've been found out! Al-Sa'di says: "That is because of their cowardice, their alarm, and the weakness of their hearts and the doubt in them; they are afraid it will be discovered." And Ibn 'Ashur says: "They are people of cowardice in the shape of brave men."
 
@@ -132,7 +132,7 @@ Look how the sentence was turned around. The father said: the more honored will 
 
 True honor isn't in standing or in how big your group is. {{63:8|And to Allah belongs [all] honor, and to His Messenger, and to the believers}}. Al-Sa'di says: "So they are the honored ones, and the hypocrites and their brothers among the disbelievers are the humbled ones."
 
-And look how the end of the ayah changed. The ayah before said {{63:7|but the hypocrites do not understand}}. And here it said {{63:8|but the hypocrites do not know}}. Why? (There is a difference between the two words among the scholars of tafsir: *fiqh*, understanding, is grasping what is hidden, and *'ilm*, knowledge, is knowing a thing. Linking this to the context here is an editorial note that needs reviewing.) The storehouses are something hidden; it takes understanding to grasp that provision comes from Allah. But honor is something plain to anyone who looks. And even so they don't know it.
+And look how the end of the ayah changed. The ayah before said {{63:7|but the hypocrites do not understand}}. And here it said {{63:8|but the hypocrites do not know}}. Why? The storehouses are something hidden; it takes understanding to grasp that provision comes from Allah. But honor is something plain to anyone who looks. And even so they don't know it.
 
 {{63:9|O you who have believed, let not your wealth and your children divert you from remembrance of Allah. And whoever does that - then those are the losers}}.
 
@@ -142,7 +142,7 @@ Why here? Why, after the whole story of hypocrisy, does a warning about wealth a
 
 Think about it. 'Abdullah ibn Ubayy, what made him a hypocrite? The kingship that slipped away. Standing. Status. And al-Sa'di says at the start of the surah that the hypocrites showed faith "so that their status would remain, their blood would be spared, and their wealth would be safe." In other words, it was this world that made the hypocrite.
 
-So the ayah tells you: be careful. You might not become a hypocrite like them. But your wealth and your children might distract you from remembering Allah, little by little, until you end up close to them. And al-Biqa'i defines the aim of the surah as a warning "against the inner deeds that chip away at faith." In other words, the small things that break faith from the inside. (The link between the story of the hypocrites and the ayah on wealth and children is an editorial note that needs reviewing.)
+So the ayah tells you: be careful. You might not become a hypocrite like them. But your wealth and your children might distract you from remembering Allah, little by little, until you end up close to them. And al-Biqa'i defines the aim of the surah as a warning "against the inner deeds that chip away at faith." In other words, the small things that break faith from the inside.
 
 And al-Sa'di mentions: "For most souls are made with a love of wealth and children, so they put it before the love of Allah, and in that is the great loss."
 
@@ -156,7 +156,7 @@ And {{63:10|from what We have provided you}}. In other words, the provision is O
 
 And then the scene. A man on his deathbed. And he says: {{63:10|My Lord, if only You would delay me for a brief term}}. In other words, O Lord, just a little. Not years. A brief term. A week. A day. So I can give charity.
 
-Notice what he asked for. He didn't say: delay me so I can pray. Or so I can do Hajj. He said: {{63:10|so I would give charity}}. The first thing he remembered when he saw death was charity. Maybe because money was what had been gripping his heart his whole life. (An editorial note that needs reviewing.)
+Notice what he asked for first. Before {{63:10|and be among the righteous}}, which includes Hajj and other deeds, as al-Sa'di says, he said: {{63:10|so I would give charity}}. The first thing he remembered when he saw death was charity. Maybe because money was what had been gripping his heart his whole life.
 
 {{63:11|But never will Allah delay a soul when its time has come. And Allah is Acquainted with what you do}}.
 
@@ -164,7 +164,7 @@ And the answer: no. Al-Sa'di says: "And this request and wish has passed its tim
 
 And let's look at the whole surah, from a distance.
 
-It began with people saying {{63:1|We testify}}. Words on the tongue, without the heart. And it ended with a man saying {{63:10|My Lord, if only You would delay me}}. Words on the tongue, but too late. In other words, the first said the right word at its right time but without sincerity. And the second was sincere, but after the time had passed. And both of them lost. (Comparing the opening with the close is an editorial note that needs reviewing.)
+It began with people saying {{63:1|We testify}}. Words on the tongue, without the heart. And it ended with a man saying {{63:10|My Lord, if only You would delay me}}. Words on the tongue, but too late. In other words, the first said the right word at its right time but without sincerity. And the second was sincere, but after the time had passed. And both of them lost.
 
 And its name is Al-Munafiqun (The Hypocrites). Al-Muyassar says: "because it mentioned the hypocrites, their qualities, and some of their sayings."
 
@@ -180,11 +180,10 @@ And before you go: is there something you say with your tongue that your heart d
 - The story of the expedition ("crowded each other at the water and fought," "O people of the Ansar!" and "O people of the Muhajirun!", Ibn Ubayy's words "By Allah, our situation with these *jalabib* of Quraysh...", and *ghulaym*): Ibn Ishaq, via Ibn Kathir. (Al-Sa'di calls it the expedition of al-Muraysi'.)
 - The hadith of Zayd ibn Arqam ("And he swore with the strongest oath that he had not done it," "Zayd has lied, O Messenger of Allah," "Such grief struck me as had never struck me before...", "All you achieved was that...", "Allah has confirmed that you told the truth," "And the Messenger of Allah ﷺ called them so that he could ask forgiveness for them, and they turned their heads aside," and "They were men of the most handsome kind"): al-Bukhari, Muslim and Ahmad, via Ibn Kathir.
 - "What is this call of the Jahiliyyah? Leave it, for it is foul," and "Leave him; let people not say that Muhammad kills his companions": al-Bukhari and Muslim from Jabir, via Ibn Kathir.
-- What 'Abdullah son of 'Abdullah ibn Ubayy said to the Prophet ﷺ, "Rather, we will be gentle with him and keep good company with him...", and his standing at the gate of Madinah ("By Allah, you will not pass from here..." and "Now that the Messenger of Allah ﷺ has given you permission..."): via Ibn Kathir, who mentioned the report of the gate from 'Ikrimah, Ibn Zayd and others. (Their chains of narration need reviewing.)
+- What 'Abdullah son of 'Abdullah ibn Ubayy said to the Prophet ﷺ, "Rather, we will be gentle with him and keep good company with him...", and his standing at the gate of Madinah ("By Allah, you will not pass from here..." and "Now that the Messenger of Allah ﷺ has given you permission..."): via Ibn Kathir, who mentioned the report of the gate from 'Ikrimah, Ibn Zayd and others.
 - "a shield they shelter behind...", "such that good never enters them," "Because of how well they speak...", "There is no benefit in them...", "That is because of their cowardice, their alarm...", "Because the open, distinct enemy...", "part of Allah's kindness and honor to His Messenger...", "And this is the most amazing of amazing things," "the people keenest to see the religion let down," "imply that the storehouses of provision...", "So they are the honored ones...", "so that their status would remain...", "For most souls are made with a love of wealth and children...", "did not burden His servants...", and "And this request and wish...": al-Sa'di.
 - The reason for the name, "in the testimony to you that they showed outwardly...", "They believed outwardly...", "They tilted their heads...", and "those whose shares are cheated": al-Muyassar.
 - *Al-ihtiras*, the manner of "What is wrong with some people," the definition of *fiqh*, the meaning of "you listen to their speech" ("inclining your ear to them..."), the explanation of "pieces of wood propped up," "When you see them, you think them...", and "They are people of cowardice in the shape of brave men": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - The aim of the surah ("against the inner deeds that chip away at faith"), and the link to Al-Jumu'ah ("because the outward form of all that is the form of hypocrisy"): al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need reviewing: a lot of swearing as a sign; wood does not hear; the difference between "do not understand" and "do not know" in context; the link between the story of the hypocrites and the ayah on wealth and children; why the dying man asked for charity; and comparing the opening with the close.
 
 </details>

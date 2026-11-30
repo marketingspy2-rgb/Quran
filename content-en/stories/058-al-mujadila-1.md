@@ -24,8 +24,6 @@ Al-Biqa'i notices something amazing in this surah. He says that one of the thing
 
 The name "Allah" is in every single ayah (verse) of it. Every one, without exception. Try reading it and counting for yourself. It's as if the surah is telling you: in every moment, in every gathering, in every whisper, Allah hears and is aware, and He is above His Throne, and nothing is hidden from Him.
 
-(Al-Biqa'i's remark about the Name of Majesty being repeated in every ayah: it would be good for the reviewer to confirm it by counting: an editorial note that needs review)
-
 ## Khawlah
 
 Let me tell you the story from the mouth of the woman it happened to. The hadith (a report of the Prophet's words and life) is reported by Imam Ahmad and Abu Dawud, al-Albani graded it hasan (good, acceptable), and Ibn Kathir quotes it and says it is the correct account of why the opening of the surah came down. Her name was Khawlah bint Tha'labah, and they used the affectionate little form of her name: Khuwaylah.
@@ -60,7 +58,7 @@ Khawlah came to the Prophet ﷺ. She sat in front of him. And she told him what 
 
 And the Prophet ﷺ, in this narration, kept saying to her: "O Khuwaylah, your cousin is a very old man, so fear Allah regarding him." In other words: be patient with him, he's old.
 
-In another narration that Ibn 'Ashur reports, the Prophet ﷺ told her that she had become forbidden to him. And she said words to him that break your heart. She said: "I have little children: if I leave them with him, they will be lost, and if I keep them with me, they will go hungry."
+In another narration that Ibn 'Ashur reports from the narrations of the scholars of tafsir, whose chains have gaps and weakness in them, the Prophet ﷺ told her that she had become forbidden to him. And she said words to him that break your heart. She said: "I have little children: if I leave them with him, they will be lost, and if I keep them with me, they will go hungry."
 
 Stay with that sentence for a moment. If the children went with their father, they'd be lost, because he was old and couldn't look after them. And if they stayed with her, they'd go hungry, because she had nothing to feed them. So where could she turn?
 
@@ -69,8 +67,6 @@ And she said: "O Messenger of Allah, he did not mention divorce. He is the fathe
 "The dearest of people to me." Even though his temper had turned bad. Even though he got angry. Even after the word he said. He was the dearest person in the world to her.
 
 In some narrations mentioned by some of the scholars of tafsir, whose chains contain gaps and weakness, the Prophet ﷺ kept saying to her: "I can only see that you have become forbidden to him," and every time he said it, she complained to Allah. Ibn 'Ashur reports: "So she said: I complain to Allah of my poverty and my grief. Every time the Messenger of Allah ﷺ said 'You have become forbidden to him,' she cried out and complained to Allah."
-
-(The narration "you have become forbidden to him" is reported by Ibn 'Ashur from the narrations of the scholars of tafsir and of the reasons for revelation, and the reviewer needs to check whether its details are established: an editorial note that needs review)
 
 And in a narration Ibn Kathir reports from 'A'ishah, Khawlah was saying: "O Messenger of Allah, he consumed my youth, and I scattered my womb for him, until, when I grew old and could no longer bear children, he declared thihar on me. O Allah, I complain to You."
 
@@ -120,8 +116,6 @@ And "Seeing": al-Sa'di says that He "sees the creeping of the black ant, on the 
 
 Then al-Sa'di says something beautiful: "Within that is a hint that Allah [the Exalted] would remove her complaint and lift her trial." In other words, the very fact that Allah said "Certainly has Allah heard" is good news in itself. Because the One who hears your complaint, and is able and merciful, will certainly not abandon you: He will bring you relief in the way and at the time He knows is best for you.
 
-(The explanation of the attributes of hearing and seeing is a matter of creed, and the reviewer needs to check the wording: an editorial note that needs review)
-
 ## {{58:2|they are not [consequently] their mothers}}
 
 {{58:2|Those who pronounce thihar among you [to separate] from their wives - they are not [consequently] their mothers. Their mothers are none but those who gave birth to them. And indeed, they are saying an objectionable statement and a falsehood. But indeed, Allah is Pardoning and Forgiving}}
@@ -137,8 +131,6 @@ Al-Sa'di says: "That is: how can they speak these words which they know have no 
 But notice the end of the ayah: {{58:2|But indeed, Allah is Pardoning and Forgiving}}. In other words, the word is ugly, but the door isn't shut. Ibn Kathir says: "That is: of what you did in the state of Jahiliyyah, and likewise of what slips out of the tongue without the speaker intending it."
 
 There's a lesson here for homes. How many times is a word said in a moment of anger that wrecks something big? The ayah calls this word what it is: objectionable and a falsehood. But right after that it opens a door: Pardoning and Forgiving.
-
-(Applying the ayah to angry words between spouses today: an editorial note that needs review)
 
 ## The expiation, and the basket
 
@@ -190,8 +182,6 @@ In other words, the expiation isn't only a punishment. It's a lesson. A man who 
 
 And then: {{58:4|That is for you to believe [completely] in Allah and His Messenger}}. In other words, applying this ruling is itself faith. Al-Sa'di says: "Holding to Allah's rulings and acting on them is part of faith." In other words, faith isn't only in the mosque. Faith is also in the way you talk to your wife, and in paying the price for your words.
 
-(The details of the rulings on thihar and its expiation: the reviewer needs to check the wording: an editorial note that needs review)
-
 ## {{58:6|Allah had enumerated it, while they forgot it}}
 
 {{58:5|Indeed, those who oppose Allah and His Messenger are abased as those before them were abased. And We have certainly sent down verses of clear evidence. And for the disbelievers is a humiliating punishment}}
@@ -225,8 +215,6 @@ Ibn Kathir explains: "That is: He is aware of them, hearing their speech, their 
 And this "being with," what exactly does it mean? Al-Sa'di says: "What is meant by this 'being with' (*ma'iyyah*) is being with them in knowledge, and in encompassing what they spoke of privately and kept secret among themselves. That is why He said: {{58:7|Indeed Allah is, of all things, Knowing}}."
 
 Allah is above His heavens, but His knowledge and His hearing are with you. Nothing escapes Him.
-
-(The meaning of "being with" (*ma'iyyah*) in the ayah is a matter of creed, and the reviewer needs to check the wording: an editorial note that needs review)
 
 And pay attention to the order of the ayahs. Khawlah's story was about one person speaking, another person who didn't hear, and Allah who heard. And this ayah is about a group talking in secret, thinking nobody can hear, and Allah hears. The same idea. Just from another angle.
 
@@ -315,7 +303,5 @@ After that you'll see people swearing false oaths. And they'll swear the very sa
 - The hadith "*Al-sam* be upon you" and the Prophet's ﷺ words to 'A'ishah: in the Sahih, from Ibn Kathir.
 - The hadith "If you are three, two should not talk privately...": al-Bukhari and Muslim, from Ibn Kathir.
 - The hadith of the private conversation on the Day of Resurrection ("Allah will bring the believer close..."): al-Bukhari and Muslim, from Ibn Kathir.
-- Editorial notes that need review: counting the Name of Majesty in every ayah; whether the details of the narration "you have become forbidden to him" are established; the explanation of hearing and seeing; applying the ayah to angry words; the rulings on thihar and its expiation; the meaning of *ma'iyyah*; the link to At-Tahrim and At-Taghabun (the verb *naba'a*); the link to Al-Hashr; the summary of hearing across the juz'.
-- Sensitive point: the attributes of hearing, seeing and *ma'iyyah*; for these only al-Sa'di and Ibn Kathir were relied on. The rulings on thihar and its expiation are matters of fiqh that need the reviewer's confirmation.
 
 </details>

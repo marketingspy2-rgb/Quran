@@ -138,8 +138,6 @@ The Lord who holds up this huge sky can, with one call, bring people out of thei
 
 And notice that the six signs began with creation from dust, and ended with coming out of the dust. From the earth you came, to the earth you return, and from the earth you will come out.
 
-(Note: linking the first of the six signs to the last comes from reflection, and is not quoted from a particular scholar of tafsir. An editorial note that needs review.)
-
 ## All are devoutly obedient to Him
 
 {{30:26|And to Him belongs whoever is in the heavens and earth. All are to Him devoutly obedient}}
@@ -256,8 +254,6 @@ Think about the whole episode: it began with spouses {{30:21|from yourselves}}, 
 
 A single home is held together by affection and mercy. And a single Ummah, the Muslim community, needs the same thing too.
 
-(Note: linking the affection within the home to the unity of the Ummah comes from reflection. An editorial note that needs review.)
-
 ## What's next
 
 At the end of what he says here, al-Sa'di says that after Allah commanded the chosen turning back to Him, the kind that happens in ease and in hardship, He will mention another kind: "The forced turning back, which a person only has at the time of his distress and anguish; then when the distress leaves him, he throws it behind his back."
@@ -271,6 +267,5 @@ In the next and final episode of Ar-Rum, we'll see these people. And we'll see {
 
 - "That is: He created for you, from your own kind, females who would be wives for you," "*Mawaddah*: that is love; and *rahmah*: that is tender compassion," "For a man keeps a woman either because he loves her, or out of mercy toward her, because she has a child by him, or she needs him to provide for her, or because of the closeness between them," the hadith "Allah created Adam from a handful" and al-Tirmidhi's comment, Mujahid's saying on "easier," the hadith qudsi "The son of Adam denied Me," the hadith of Abu Hurayrah on the *fitrah*, the hadith qudsi "I created My servants all *hunafa'*" (Sahih Muslim), and the saying of those who said "do not change the creation of Allah": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: linking the first of the six signs to the last; linking the affection within the home to the unity of the Ummah.
 
 </details>

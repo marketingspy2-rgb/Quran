@@ -130,7 +130,7 @@ There was no model before it. No one had ever made a sky before.
 
 Al-Sa'di says: "Because they are callers to the religion they follow, claiming that it is the guidance."
 
-(This ayah is understood in its context, about being pleased with someone's religion, and it does not rule out kindness, justice and good dealings. Editorial note that needs review.)
+(This ayah is understood in its context, about being pleased with someone's religion, and it does not rule out kindness, justice and good dealings.)
 
 {{2:121|Those to whom We have given the Book recite it with its true recital}}.
 
@@ -222,7 +222,7 @@ Even Abraham says: {{2:128|and accept our repentance}}.
 
 {{2:129|Our Lord, and send among them a messenger from themselves who will recite to them Your verses and teach them the Book and wisdom and purify them}}.
 
-And this supplication was answered thousands of years later. Muhammad ﷺ, from the descendants of Ishmael. In the very same valley.
+And this supplication was answered long centuries later. Muhammad ﷺ, from the descendants of Ishmael. In the very same valley.
 
 Remember Ali 'Imran? {{3:164|Certainly did Allah confer [great] favor upon the believers when He sent among them a Messenger from themselves}}. That is the answer.
 
@@ -314,6 +314,5 @@ In the next episode, the second part begins. {{2:142|The foolish among the peopl
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Hagar's words "Did Allah command you to do this": Tafsir Ibn Kathir.
 - The call "O Children of Israel" being repeated for emphasis and to urge them to follow the Messenger: Tafsir Ibn Kathir.
-- Editorial notes that need review: understanding the ayah "And never will the Jews or the Christians approve of you" in its context.
 
 </details>

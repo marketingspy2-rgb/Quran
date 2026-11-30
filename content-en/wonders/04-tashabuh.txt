@@ -62,7 +62,7 @@ In Ibrahim the speaker is Moses (Musa, peace be upon him), and just before that 
 @@ fakulu-wakulu
 title: “Enter... then eat” and “Dwell... and eat”
 hook: With “enter” came fa, “then”: fa-kulu. With “dwell” came wa, “and”: wa-kulu. The joining letter changed with the verb.
-level: thabit
+level: istinbat
 v: 2:58 | وَإِذْ قُلْنَا [ادْخُلُوا] هَذِهِ الْقَرْيَةَ [فَكُلُوا] مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا
 v: 7:161 | وَإِذْ قِيلَ لَهُمُ [اسْكُنُوا] هَذِهِ الْقَرْيَةَ [وَكُلُوا] مِنْهَا حَيْثُ شِئْتُمْ
 src: al-Zamakhshari in "al-Kashshaf", al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Kirmani in "Asrar al-Tikrar".
@@ -77,9 +77,7 @@ In Al-Baqarah the verb is *udkhulu*, "enter." And entering is a moment: you go i
 
 In Al-A'raf the verb is *uskunu*, "dwell." And dwelling isn't a moment; dwelling is a long stay. And eating doesn't come "after" dwelling; eating happens while you are dwelling. So *wa* came: {{7:161|Dwell in this city and eat from it}}, the two together.
 
-If it had said "dwell, then eat," the meaning would be: dwell, and when you've finished dwelling, eat. And that makes no sense.
-
-The same precision appears in the story of Adam. In Al-Baqarah: {{2:35|dwell, you and your wife, in Paradise and eat}}, with *wa* alongside dwelling.
+And in the story of Adam both came: in Al-Baqarah {{2:35|dwell, you and your wife, in Paradise and eat}}, *wa-kula*, with *wa*, and in Al-A'raf {{7:19|dwell, you and your wife, in Paradise and eat}}, *fa-kula*, with *fa* (Saheeh International renders both as "and"). Ibn 'Ashur says *wa* is more general, and that the *fa* there showed that the permission to eat came right after the command to dwell. So the explanation is a fine one, but it isn't a rule that forbids *fa* with dwelling.
 
 And there's another difference between the two ayahs: Al-Baqarah has *raghadan*, {{2:58|in [ease and] abundance}}, and Al-A'raf doesn't. Because Al-Baqarah is a setting for listing blessings, so it gave them in full, while Al-A'raf is a setting for reminding them of their failings, so it kept it short.
 
@@ -89,7 +87,7 @@ hook: Abraham prayed for Makkah twice. Once he said baladan, “a city”, and o
 level: istinbat
 v: 2:126 | وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَذَا [بَلَدًا] آمِنًا
 v: 14:35 | وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَذَا [الْبَلَدَ] آمِنًا
-src: al-Zamakhshari in "al-Kashshaf", al-Khatib al-Iskafi in "Durrat al-Tanzil", and Ibn Kathir on the ayah of Ibrahim.
+src: Ibn Kathir on the ayah of Ibrahim, al-Khatib al-Iskafi in "Durrat al-Tanzil", and al-Zamakhshari in "al-Kashshaf" (who has a second explanation of the difference).
 quiz: When Abraham said “make this a secure city” with baladan, without “the”, the place was: | *A valley with no buildings | A big city | A small village with people in it
 ---
 In Al-Baqarah: {{2:126|My Lord, make this a secure city}}. *Baladan*, "a city," is indefinite.
@@ -179,7 +177,7 @@ With {{7:78|the earthquake}}, *al-rajfah*, it said: {{7:78|within their home}}, 
 
 With {{11:67|the shriek}}, *al-sayhah*, it said: {{11:67|within their homes}}, *fi diyarihim*. Plural. The shriek is a sound, and sound spreads through the air, goes into every house on its own, and reaches every person wherever he is. So the plural came.
 
-And this rule runs through the stories of the people of Salih and the people of Shu'ayb: in every place where their destruction is told with "the earthquake" you find "their home," and in every place where it is told with "the shriek" you find "their homes."
+And this rule runs through the stories of the people of Salih and the people of Shu'ayb: in every place where their destruction is told with "the earthquake" together with a mention of where they lived, you find "their home," and in every place where it is told with "the shriek" together with a mention of where they lived, you find "their homes."
 
 So whoever memorizes the Qur'an and knows this secret will never get it wrong.
 

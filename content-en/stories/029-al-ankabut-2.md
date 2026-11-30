@@ -26,8 +26,6 @@ Al-Sa'di says that through this whole stretch "he did not slacken in calling the
 
 And notice how the ayah put it. It didn't say nine hundred and fifty years. It said "a thousand years minus fifty." As if it wants you to feel the thousand first. The big number reaches you before anything else.
 
-(Note: this is a reflection on how the number is worded, and is not taken from the sources here. An editorial note that needs review.)
-
 Ibn Kathir reports from Mujahid that Ibn 'Umar (may Allah be pleased with him and his father) asked him: "How long did Noah stay among his people? He said: I said, a thousand years minus fifty years. He said: Then people have kept on declining in their lifespans, their minds and their character, right up to this day of yours."
 
 And in the end: {{29:14|and the flood seized them while they were wrongdoers}}.
@@ -134,8 +132,6 @@ The very same people the idols brought together will, on the Day of Resurrection
 
 And remember in Ar-Rum, the "affection and mercy" between husband and wife? This is a different affection. An affection built on falsehood, so it turns into enmity.
 
-(Note: the comparison between the affection in Ar-Rum and the affection in Al-'Ankabut comes from reflection. An editorial note that needs review.)
-
 ## I will emigrate to my Lord
 
 {{29:26|And Lot believed him. [Abraham] said, "Indeed, I will emigrate to [the service of] my Lord. Indeed, He is the Exalted in Might, the Wise}}
@@ -150,7 +146,7 @@ And Abraham said: {{29:26|Indeed, I will emigrate to [the service of] my Lord}}.
 
 Notice: he didn't say I'm emigrating to the Levant, or to another country. He said "to my Lord." In other words, the journey itself is worship. And al-Sa'di says: "That is, he left the land of evil, and was emigrating to the blessed land, which is the Levant (al-Sham)."
 
-And here al-Sa'di notices something subtle: Allah did not mention that He wiped out Abraham's people with a sweeping punishment, the way He mentioned it for Noah's people with the flood, and for Lot's people. He mentioned that they lost, and that Allah seized them, but He didn't mention a punishment that erased them all. And Allah knows best what happened.
+And here al-Sa'di notices something subtle: Allah did not mention that He wiped out Abraham's people with a sweeping punishment, the way He mentioned it for Noah's people with the flood, and for Lot's people. Rather, He mentioned that Abraham left them and emigrated from among them, and He didn't mention that He destroyed them with a punishment. And Allah knows best what happened.
 
 And he says about the stories that circulate: "As for what is mentioned in the Isra'iliyyat (reports taken from the People of the Book) that Allah, the Exalted, opened upon his people a gate of gnats, which drank their blood, ate their flesh and destroyed them to the last of them: being certain of this depends on evidence from the Shari'ah, and none has been found."
 
@@ -183,6 +179,5 @@ And we'll reach the parable the surah is named after: the house of the spider.
 
 - Ibn 'Umar's question to Mujahid about how long Noah stayed: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the reflection on the wording "a thousand years minus fifty"; the comparison between the affection in Ar-Rum and the affection in Al-'Ankabut.
 
 </details>

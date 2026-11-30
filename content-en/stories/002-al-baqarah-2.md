@@ -80,7 +80,7 @@ And how does this help you? Al-Sa'di says that among the lessons is: "that when 
 
 What was the tree? Al-Sa'di says: "One kind of the trees of Paradise; Allah knows best what it is."
 
-(In some reports the tree was named as wheat, or grapes, or something else, and there is no authentic evidence for naming it. Editorial note that needs review.)
+(In some reports the tree was named as wheat, or grapes, or something else, and there is no authentic evidence for naming it.)
 
 And think about it. Allah has given you thousands of permitted things. And forbidden you a few. And Satan? He makes you forget the thousands, and stare at the one thing that's forbidden.
 
@@ -210,6 +210,5 @@ And in the next episode, the favors begin one by one. The sea that split open. T
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: naming the tree.
 
 </details>

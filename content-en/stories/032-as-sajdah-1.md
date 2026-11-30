@@ -12,8 +12,6 @@ Every Friday, in the dawn prayer, the Prophet ﷺ would recite this surah in the
 
 And Ibn Kathir also mentions a hadith recorded by Imam Ahmad from Jabir: "The Prophet ﷺ would not sleep until he had recited" As-Sajdah and Tabarak (Surah Al-Mulk).
 
-(Note: the hadith of Jabir is reported by Ahmad alone, as Ibn Kathir said, and its chain includes Layth ibn Abi Sulaym, who has been criticized; it has supporting reports in al-Tirmidhi. Needs checking. An editorial note that needs review.)
-
 ## Why "The Prostration"?
 
 Al-Tafsir al-Muyassar, a concise modern tafsir, says: "It was named As-Sajdah because it contains the ayah of prostration, and because of the qualities it describes of the believers who prostrate to Allah the Exalted when they hear the ayahs of the Great Qur'an."
@@ -72,8 +70,6 @@ Allah teaches us that things come in order and step by step. Even He, glorified 
 
 {{32:4|then He established Himself above the Throne}}. Al-Sa'di says: "an *istiwa'* (establishing Himself) befitting His majesty." In other words, Allah is above His Throne, truly established above it, but not like the way created beings settle on something. And we don't ask "how."
 
-(Note: this is a point about Allah's attributes, and the wording follows the way of the Salaf, the early generations: affirming without asking how and without likening. An editorial note that needs review.)
-
 {{32:4|You have not besides Him any protector or any intercessor}}. In other words, there is no one besides Him who takes charge of your affairs, and no one who can intercede for you except by His permission.
 
 {{32:5|He arranges [each] matter from the heaven to the earth}}. Everything that happens on earth, its command comes down from the heaven. Al-Sa'di lists: "By it He makes happy and makes wretched, makes rich and makes poor, honors and humbles, ennobles and disgraces, raises some peoples and lowers others, and sends down provision."
@@ -82,7 +78,7 @@ Think about your day. The provision that came to you today, the person you happe
 
 {{32:5|then it will ascend to Him in a Day, the extent of which is a thousand years of those which you count}}. In other words, the command comes down and goes back up to Allah. And the distance? A thousand of our years. But al-Sa'di says: "and it ascends to Him and reaches Him in an instant."
 
-(Note: in Surah Al-Ma'arij it says {{70:4|fifty thousand years}}, and the scholars have several views on how to reconcile the two ayahs. An editorial note that needs review.)
+(in Surah Al-Ma'arij it says {{70:4|fifty thousand years}}, and the scholars have several views on how to reconcile the two ayahs.)
 
 ## Who perfected everything He created
 
@@ -151,8 +147,6 @@ Then the ayah reveals the real reason: {{32:10|Rather, they are, in [the matter 
 
 {{32:11|Say, "The angel of death will take you who has been entrusted with you}}. In other words, there is an angel put in charge of taking your souls. Al-Sa'di says: "Allah made him the one in charge of taking souls, and he has helpers."
 
-(Note: Ibn Kathir says that the name "'Azra'il" for the angel of death has come "in some reports," and we have not mentioned it in the story. An editorial note that needs review.)
-
 ## Hanging their heads
 
 {{32:12|If you could but see when the criminals are hanging their heads before their Lord, [saying], "Our Lord, we have seen and heard, so return us [to the world]; we will work righteousness. Indeed, we are [now] certain}}
@@ -173,8 +167,6 @@ Remember the thread of the juz'? Certainty. But this is a certainty that's of no
 
 The certainty that benefits you is the one that comes before you see. Not after.
 
-(Note: linking "hearing and vision" in ayah 9 with "we have seen and heard" in ayah 12 is the writer's reflection. An editorial note that needs review.)
-
 ## If We had willed
 
 {{32:13|And if We had willed, We could have given every soul its guidance, but the word from Me will come into effect [that] "I will surely fill Hell with jinn and people all together}}
@@ -184,8 +176,6 @@ The certainty that benefits you is the one that comes before you see. Not after.
 In other words, if Allah had willed, He would have granted guidance to all people, and His will is able to do that. But His wisdom called for something else. Al-Sa'di says: "But wisdom refuses that they should all be upon guidance."
 
 And Allah has wronged no one: He gave every human being a mind and a real choice, and made the path clear to him; guidance is a favor from Him that He gives to whom He wills, and everyone is held to account for his own choice. And with all that, your will falls under Allah's will, as He said in Surah At-Takwir: {{81:29|And you do not will except that Allah wills - Lord of the worlds}}.
-
-(Note: the question of divine will and human choice is one of the delicate questions of divine decree (*qadar*), and how it is presented needs review by a specialist. An editorial note that needs review.)
 
 ## You forgot, so We have forgotten you
 
@@ -219,6 +209,5 @@ Whoever didn't use them in this world will say on the Day of Resurrection {{32:1
 - The hadith "The Prophet ﷺ used to recite in the dawn prayer on Friday" the surah Alif Lam Mim Tanzil As-Sajdah and the surah Hal ata 'ala al-insan (al-Bukhari and Muslim), the hadith of Jabir "The Prophet ﷺ would not sleep until he had recited" As-Sajdah and Tabarak (Ahmad), "He is the One who made the creation of things excellent, mastered it and made it precise," the explanation of *al-af'idah* as "minds," "'Little are you grateful' means: for these faculties that Allah, the Mighty and Majestic, has provided you with. The happy one is he who uses them in obedience to his Lord, the Mighty and Majestic," and "in some reports" (the name of the angel of death): Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "nurtured them with His blessing, and among the greatest things He nurtured them with is this Book, which contains everything that sets their affairs right and perfects their character," "They were in dire need and want of a messenger being sent and a Book being revealed, since there was no warner; rather, they were wandering blindly in their ignorance, and going back and forth in the darkness of their misguidance," "Even though He was able to create them in an instant; but He, the Exalted, is Gentle and Wise," "an istiwa' befitting His majesty," "By it He makes happy and makes wretched, makes rich and makes poor, honors and humbles, ennobles and disgraces, raises some peoples and lowers others, and sends down provision," "and it ascends to Him and reaches Him in an instant," "He created it in a form that suits it and fits it," "It is the drop of fluid, regarded as filthy and weak," "with his flesh, his limbs, his nerves and his veins; He made his form excellent, and placed each of his organs in the one place where nothing else would suit it," "So by Allah's permission he becomes a living being after having been lifeless matter," "We have decayed, been torn apart, and scattered in places no one knows," "It should be enough for them that they know they were first brought into being from nothing; and bringing back is easier than beginning," "This talk of theirs is not a search for the truth; it is only wrongdoing and stubbornness," "Allah made him the one in charge of taking souls, and he has helpers," "a request that will not be answered, because the time of respite has passed," "But wisdom refuses that they should all be upon guidance," "This forgetting is the forgetting of leaving: that is, because you turned away from it and abandoned working for it," and "'We have forgotten you' means: We have left you in the punishment, a recompense in kind for what you did": al-Sa'di, Taysir al-Karim al-Rahman.
 - The ayah "when they were patient and [when] they were certain of Our signs": As-Sajdah 24.
-- Editorial notes that need checking: the chain of the hadith of Jabir; *istiwa'* (Allah establishing Himself above the Throne); reconciling "a thousand years" with "fifty thousand years"; the name of the angel of death; linking ayahs 9 and 12; presenting the question of divine will.
 
 </details>

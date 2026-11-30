@@ -54,7 +54,7 @@ But notice what comes straight after it: {{21:79|and to each [of them] We gave j
 
 David wasn't ignorant. Allah gave both of them knowledge. And al-Sa'di says: "And this is proof that a judge may arrive at the truth and what is right, and may miss it, and he is not to blame if he errs after doing his utmost to reach the right answer (*ijtihad*)."
 
-And there's a second lesson. David, the father, accepted his son's opinion. He didn't say: I'm older and I know better.
+And there's a second lesson. It is narrated from Ibn Mas'ud and Ibn 'Abbas that David, the father, listened to his son's opinion and asked him about it. He didn't say: I'm older and I know better.
 
 {{21:79|And We subjected the mountains to exalt [Us], along with David and [also] the birds}}.
 
@@ -64,7 +64,7 @@ Imagine. He glorifies Allah, and the mountains glorify along with him.
 
 {{21:80|And We taught him the fashioning of coats of armor to protect you from your [enemy in] battle. So will you then be grateful}}.
 
-Coats of armor. And al-Sa'di says that David "was the first to make them." And al-Sa'di prefers the view that he learned it by ordinary means, not as a supernatural miracle, and says: "And this is what is apparent, because Allah counted it as a favor to His servants." (This is a preference of al-Sa'di's that differs from what many scholars of tafsir mentioned: an editorial note that needs review.)
+Coats of armor. And al-Sa'di says that David "was the first to make them." And al-Sa'di prefers the view that he learned it by ordinary means, not as a supernatural miracle, and says: "And this is what is apparent, because Allah counted it as a favor to His servants." But most scholars of tafsir, as al-Sa'di himself reports, hold that Allah softened iron for him "so that he worked it like dough and clay, without melting it in the fire."
 
 {{21:81|And to Solomon [We subjected] the wind, blowing forcefully, proceeding by his command}}.
 
@@ -82,7 +82,7 @@ Once again: he called.
 
 Job (Ayyub). The prophet whose name became a byword for patience.
 
-And al-Sa'di says that he was tested "with a severe trial, and He found him patient and content with Him." And he says: "And he remained a long time, and the trial grew severe on him, his family died, and his wealth was gone." (Most of the details of Job's illness and how long it lasted come from reports that need careful checking: an editorial note that needs review.)
+And al-Sa'di says that he was tested "with a severe trial, and He found him patient and content with Him." And he says: "And he remained a long time, and the trial grew severe on him, his family died, and his wealth was gone."
 
 But pay attention to his supplication. He didn't say: O Lord, why? He didn't complain to anyone among people. He complained to Allah alone, and complaining to Allah doesn't take away from patience; Allah said about him: {{38:44|Indeed, We found him patient}}. And he didn't even make an explicit request.
 
@@ -112,8 +112,6 @@ This is good manners in supplication. You tell Allah your state, you mention His
 
 Three prophets: Ishmael (Isma'il), Idrees and Dhul-Kifl. And one description: the patient.
 
-(About Dhul-Kifl there is a difference of opinion over whether he was a prophet or a righteous man: an editorial note that needs review.)
-
 And al-Sa'di explains patience (*sabr*): "It is holding the self back and stopping it from what it naturally inclines to." And he says it has three kinds: "patience in obeying Allah, patience in staying away from disobeying Allah, and patience with Allah's painful decrees."
 
 When you get up for the dawn prayer (Fajr) while you're tired, that is patience in obedience. When you see something forbidden and lower your gaze, that is patience in staying away from disobedience. When someone you love dies and you say {{2:156|Indeed we belong to Allah, and indeed to Him we will return}}, that is patience with the decree.
@@ -140,7 +138,7 @@ And he boarded a ship. And the ship became too heavy. And they drew lots for who
 
 And imagine where he ended up. Al-Sa'di says the whale "took him into the darknesses of the seas."
 
-Darknesses. The darkness of the night, the darkness of the sea, and the darkness of the whale's belly. (Counting the darknesses as three is well known among the scholars of tafsir: an editorial note that needs review.)
+Darknesses. The darkness of the night, the darkness of the sea, and the darkness of the whale's belly.
 
 And in these darknesses, he called out:
 
@@ -220,7 +218,7 @@ Go back and look. Noah called, so We responded. Job called, so We responded. Jon
 
 Four times. As if the surah is telling you: this is the way. Call out. And you'll find the answer.
 
-Noah was in distress; the Arabic word in his ayah, *karb*, literally means "distress," and Saheeh International renders it as "the great flood." Job was in illness. Jonah in darkness. Zechariah in loneliness. Each one's problem was different. But the solution was one. (This is gathering the stories into the thread of calling and answering: an editorial note that needs review.)
+Noah was in distress; the Arabic word in his ayah, *karb*, literally means "distress," and Saheeh International renders it as "the great flood." Job was in illness. Jonah in darkness. Zechariah in loneliness. Each one's problem was different. But the solution was one.
 
 In the last episode, the surah gathers all these prophets into a single sentence: {{21:92|Indeed this, your religion, is one religion}}. And it closes with the greatest description of the Prophet ﷺ.
 
@@ -228,6 +226,5 @@ In the last episode, the surah gathers all these prophets into a single sentence
 <summary>Sources</summary>
 
 - All the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: al-Sa'di's preference on how iron was made soft for David; the details of Job's trial (reports that need careful checking); the difference of opinion over whether Dhul-Kifl was a prophet; counting the darknesses as three; the thread of calling and answering.
 
 </details>

@@ -14,7 +14,7 @@ The surah is Makkan. And Ibn Mas'ud (may Allah be pleased with him) said about i
 
 Remember this saying? We heard it in Al-Anbiya' (The Prophets) and Ta-Ha. Ibn Mas'ud grouped these five surahs together.
 
-And 'A'ishah (may Allah be pleased with her) said that the Prophet ﷺ used to "recite every night" Surah Bani Isra'il and Surah Az-Zumar (The Groups). (This is the narration of Imam Ahmad as reported by Ibn Kathir, and its grading needs checking. Editorial note, needs review.)
+And 'A'ishah (may Allah be pleased with her) said that the Prophet ﷺ used to "recite every night" Surah Bani Isra'il and Surah Az-Zumar (The Groups).
 
 ## Took His Servant by night
 
@@ -108,8 +108,6 @@ And al-Sa'di says: "And what is meant by the *masjid* is the mosque of Bayt al-M
 
 And al-Sa'di draws a lesson for us: "And in these ayahs is a warning to this nation against committing sins, lest what struck the Children of Israel strike them; for Allah's way is one, it is not replaced and it does not change."
 
-(Identifying the two times and linking them to present-day events has many views, and we have not committed to any of them. And in the printed text of al-Sa'di at ayah 5 it says "and they entered al-Masjid al-Haram," while the context points to Bayt al-Maqdis, as he says at ayah 7. Editorial note, needs review.)
-
 ## To that which is most suitable
 
 {{17:9|Indeed, this Qur'an guides to that which is most suitable and gives good tidings to the believers who do righteous deeds that they will have a great reward}}
@@ -176,7 +174,7 @@ And al-Sa'di says: "And this is the height of justice and fairness: that the ser
 
 And {{17:15|never would We punish until We sent a messenger}}. Al-Sa'di says that scholars took this ayah as evidence "that the people of the gaps between messengers, and the children of the polytheists, will not be punished by Allah until He sends a messenger to them."
 
-(The ruling on the people of the gaps between messengers (*ahl al-fatrah*) and the children of the polytheists is a matter of scholarly disagreement. Editorial note, needs review.)
+(The ruling on the people of the gaps between messengers (*ahl al-fatrah*) and the children of the polytheists is a matter of scholarly disagreement.)
 
 ## We command its affluent
 
@@ -189,8 +187,6 @@ And {{17:15|never would We punish until We sent a messenger}}. Al-Sa'di says tha
 You might read this and be puzzled: does Allah command them to disobey?
 
 No. Al-Sa'di says that Allah "commanded its affluent with a command of decree." In other words, not a command of the religious law, like "pray." Rather, it is His decree. Allah let them carry on along the path they had chosen.
-
-(The scholars of tafsir hold several views on the meaning of *amarna*, "We command," among them: We commanded them to obey, and they disobeyed; and among them: We made them many. Editorial note, needs review.)
 
 And the affluent are those living in excessive luxury. And they are often the first to spread corruption.
 
@@ -240,8 +236,6 @@ And this ayah is the start of a long series of commands. It begins with tawhid, 
 
 As if the surah is telling you: the Prophet ﷺ came back from above the heavens. And these are the commands people need in order to live by {{17:9|that which is most suitable}}.
 
-(Linking the Night Journey to the commands is a reflection. Editorial note, needs review.)
-
 In the next episode, the most tender ayah in the Qur'an about parents: {{17:23|say not to them [so much as], "uff,"}}.
 
 <details>
@@ -250,6 +244,5 @@ In the next episode, the most tender ayah in the Qur'an about parents: {{17:23|s
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and what its two names point to: al-Biqa'i, Nazm al-Durar.
 - Ibn Mas'ud's saying "among the first, finest ones" (al-Bukhari), and 'A'ishah's narration about reciting it every night (Ahmad): Tafsir Ibn Kathir.
-- Editorial notes needing review: 'A'ishah's narration; identifying the two times, and not linking them to present-day events; the wording "al-Masjid al-Haram" in al-Sa'di's text at ayah 5; the people of the gaps between messengers; the meaning of "We command its affluent"; the link between the Night Journey and the commands.
 
 </details>

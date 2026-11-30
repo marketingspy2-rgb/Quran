@@ -62,7 +62,7 @@ So how do you live, knowing this? Al-Sa'di says: "What befits you is to honor th
 
 {{82:13-16|Indeed, the righteous will be in pleasure. And indeed, the wicked will be in Hellfire. They will [enter to] burn therein on the Day of Recompense. And never therefrom will they be absent}}.
 
-Al-Sa'di says that "the righteous" (*al-abrar*) are "those who fulfilll the rights of Allah and the rights of His servants." And "the wicked" (*al-fujjar*) are "those whose hearts were wicked, so their deeds were wicked." In other words, wickedness starts in the heart, and then comes out through the hands.
+Al-Sa'di says that "the righteous" (*al-abrar*) are "those who fulfill the rights of Allah and the rights of His servants." And "the wicked" (*al-fujjar*) are "those whose hearts were wicked, so their deeds were wicked." In other words, wickedness starts in the heart, and then comes out through the hands.
 
 And al-Sa'di says something else: that the pleasure of the righteous isn't only in the Hereafter. He says: "Their reward is bliss in the heart, the soul and the body, in the abode of this world, in the abode of the *barzakh*, and in the Abode of Permanence." The *barzakh* is the stage between death and the Resurrection. In other words, even in this world, the heart of a righteous person is at rest.
 
@@ -94,7 +94,6 @@ But first: if someone gave to you and forgave you, time after time, what would y
 - The reason for the name: al-Muyassar.
 - Its being Makkan, "the end turned back onto the beginning," and the hadith "Whoever would be pleased to look at the Day of Resurrection": Ibn 'Ashur.
 - The hadith "Whoever intends a good deed": al-Bukhari (6491) and Muslim (131), in al-Bukhari's wording.
-- The hadith "Whoever would be pleased to look at the Day of Resurrection": narrated by al-Tirmidhi, who said: *hasan gharib* (good, but with a single chain). (Its grading needs confirming.)
-- The order of the scene from the sky down to the graves, the contrast between "the Generous" and "noble," and between the universe coming loose at the start of the surah and "a soul will not possess" at its end: an editorial note, needs review.
+- The hadith "Whoever would be pleased to look at the Day of Resurrection": narrated by al-Tirmidhi, who said: *hasan gharib* (good, but with a single chain).
 
 </details>

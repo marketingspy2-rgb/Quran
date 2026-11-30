@@ -69,6 +69,5 @@ But before that: what is the blessing you've gotten so used to that you forgot i
 - "Marvel at the familiarity of Quraysh": al-Muyassar.
 - The copy of Ubayy ibn Ka'b, the consensus that they are two surahs, and the closeness of *ilaf* to *ulfah*: Ibn 'Ashur.
 - The only surah that mentions Quraysh by name: a wording observation from the Qur'an.
-- The link to "the feeding of the poor" in Al-Ma'un: an editorial note that needs review.
 
 </details>

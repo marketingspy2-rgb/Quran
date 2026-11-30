@@ -42,7 +42,7 @@ And this ayah. One of the greatest ayahs ever said about a human being.
 
 And pay attention to the word *'ala*, "upon." It didn't say "you have a great character." It said *la-'ala*, "you are indeed upon" a great character. Al-Sa'di says: "That is, rising over it, high above with your character." In other words, as if great character were a mount, and you are on top of it, holding its reins. (And Allah knows best.)
 
-What is this character? Ibn Kathir reports from Ibn 'Abbas: "And indeed you are upon a great religion, and that is Islam." And from 'Atiyyah: "upon great manners."
+What is this character? Ibn Kathir reports from Ibn 'Abbas: "And indeed you are upon a religion, and that is Islam." And from 'Atiyyah: "upon great manners."
 
 And the best-known answer comes from our mother 'A'ishah (may Allah be pleased with her). Sa'd ibn Hisham asked her about the character of the Prophet ﷺ, and she said: "Don't you read the Qur'an?" He said: yes, I do. She said: "Then the character of the Prophet of Allah ﷺ was the Qur'an." (Narrated by Muslim.)
 
@@ -94,7 +94,7 @@ And after that, the surah paints a portrait of a person. A person the Prophet �
 
 {{68:14-15|Because he is a possessor of wealth and children When Our verses are recited to him, he says, "Legends of the former peoples}}.
 
-Why is he like this? Because he has money and children. And al-Sa'di says the ayahs "came down about one of the idol-worshippers, such as al-Walid ibn al-Mughirah or someone else." Remember al-Walid in Al-Muddaththir (The Cloaked One)? {{74:12-13|And to whom I granted extensive wealth And children present [with him]}}. And most of the scholars of tafsir, as Ibn 'Ashur says, say this is the same man, and there are other views.
+Why is he like this? Because he has money and children. And al-Sa'di says the ayahs "came down about one of the idol-worshippers, such as al-Walid ibn al-Mughirah or someone else." Remember al-Walid in Al-Muddaththir (The Cloaked One)? {{74:12-13|And to whom I granted extensive wealth And children present [with him]}}. And a number of the scholars of tafsir, as Ibn 'Ashur reports, say this is the same man, and there are other views: al-Akhnas ibn Shariq, or al-Aswad ibn 'Abd Yaghuth, or Abu Jahl.
 
 But al-Sa'di draws your attention to something important: "For they are general, covering everyone who has this description." In other words, don't say "this is al-Walid, he's dead, that's over." Anyone who has these qualities, these ayahs are about him.
 
@@ -102,7 +102,7 @@ And look at the two portraits side by side. The Prophet ﷺ is {{68:4|of a great
 
 {{68:16|We will brand him upon the snout}}.
 
-*Al-khurtum*, "the snout," is the nose. And branding is a mark, like the one put on camels. In other words, Allah will put a mark on his nose. And to the Arabs the nose is the symbol of pride and arrogance: they say of a proud man "he holds his nose up high." So the punishment came in the very place where he used to be arrogant. Al-Sa'di says: "on the thing hardest of all for him, which is his face." (Linking the nose with arrogance is an editorial note that needs review.)
+*Al-khurtum*, "the snout," is the nose. And branding is a mark, like the one put on camels. In other words, Allah will put a mark on his nose. And to the Arabs the nose is the symbol of pride and arrogance: they say of a proud man "he holds his nose up high." So the punishment came in the very place where he used to be arrogant. Al-Sa'di says: "on the thing hardest of all for him, which is his face."
 
 And now the surah tells you a story. A small story, but with a big lesson in it.
 
@@ -110,7 +110,7 @@ And now the surah tells you a story. A small story, but with a big lesson in it.
 
 *Al-jannah* here isn't the Paradise of the Hereafter. *Jannah* here means an orchard, a farm, "the garden." And al-Sa'di says Allah tried Quraysh "with good; We gave them respite and supplied them with what We willed of wealth and children," and "their being deluded by that is like the delusion of the companions of the garden."
 
-What's the story of the companions of the garden? Ibn Kathir mentions details from some of the early Muslims (the Salaf): that they were from Yemen, and Sa'id ibn Jubayr says they were "from a village called Darwan, six miles from San'a'." (These details are reported from some of the Salaf and need review.)
+What's the story of the companions of the garden? Ibn Kathir mentions details from some of the early Muslims (the Salaf): that they were from Yemen, and Sa'id ibn Jubayr says they were "from a village called Darwan, six miles from San'a'."
 
 And it is narrated from some of the Salaf, as Ibn Kathir tells it, that their father "had left them this garden." And the father "used to run it in a good way." How? He would take from the harvest what the farm needed, and store up for his children "their food for the year, and give the surplus in charity."
 
@@ -130,7 +130,7 @@ While they slept, dreaming of the harvest, something came in the night. {{68:19|
 
 And *ka-al-sarim*, "as though reaped." Ibn Kathir reports from Ibn 'Abbas: "That is, like the black night." In other words, the farm turned black. Burnt.
 
-And look at the irony in the word. They swore *la-yasrimunnaha*, to cut its fruit. And it became *ka-al-sarim*, "as though reaped." The same root. They wanted to cut off the fruit, and the whole farm was cut off. (This play between the two words is an editorial note that needs review.)
+And look at the irony in the word. They swore *la-yasrimunnaha*, to cut its fruit. And it became *ka-al-sarim*, "as though reaped." The same root. They wanted to cut off the fruit, and the whole farm was cut off.
 
 And see how the sin deprived them of a provision that was right in their hands.
 
@@ -156,7 +156,7 @@ And they arrived. And they saw. And their first reaction: no, we've taken the wr
 
 And then they made sure. This was it. Their farm. And they said: {{68:27|Rather, we have been deprived}}.
 
-And look at the irony. They wanted to deprive the poor. And they became "the deprived" themselves. And the deprived one, remember in Al-Ma'arij? {{70:25|For the petitioner and the deprived}}: the poor person who doesn't ask. They became deprived just like him. (An editorial note that needs review.)
+And look at the irony. They wanted to deprive the poor. And they became "the deprived" themselves. And the deprived one, remember in Al-Ma'arij? {{70:25|For the petitioner and the deprived}}: the poor person who doesn't ask. They became deprived just like him.
 
 {{68:28|The most moderate of them said, "Did I not say to you, 'Why do you not exalt [Allah]}}.
 
@@ -195,7 +195,6 @@ But before that: is there something in your life you say "definitely" about, wit
 
 - The reason for the name and "a tribute to the standing of the pen...," the separated letters, "and by what they write of good, benefit and knowledge," and "So Allah sent down on it a fire that burned it up at night": al-Muyassar.
 - "A generic noun covering all the pens...," "among His great signs...," "the best that pens have flowed with...," "graced him with a complete mind...," "Rather, it is lasting and continuous," "That is, rising over it, high above with your character," the description of his ﷺ character ("He was easygoing, gentle..." and "He would not frown..."), "And it has become clear that he was the most rightly guided of people...," the idol-worshippers asking for a compromise, the meaning of *tudhin*, "Rather, proclaim openly the command of Allah...," the explanation of the nine qualities, their coming down about al-Walid or someone else and "For they are general...," "on the thing hardest of all for him, which is his face," being tried with good and "their being deluded by that is like...," "were sure it was in their hands...," "a punishment that came down on it at night," "And from the intensity of their greed and stinginess...," "certain of their power over it," "out of confusion and alarm," "the most just of them and the best of them in conduct," "Declare Allah free...," "But perhaps this glorifying of theirs...," "then it appears that Allah gave them...," and the principle of "Such is the punishment": al-Sa'di.
-- The meanings of "great character" (Ibn 'Abbas and 'Atiyyah), 'A'ishah's words "Then the character of the Prophet of Allah ﷺ was the Qur'an" (Muslim), and Ibn Kathir's explanation of them, the hadith of Anas ("I served the Messenger of Allah ﷺ for ten years...," the two Sahihs), 'A'ishah's words ("The Messenger of Allah ﷺ never struck...," Ahmad), the report of the companions of the garden (Darwan, the father, and "Our father was a fool..."), and "like the black night" (Ibn 'Abbas): Ibn Kathir. (The details of the report of the companions of the garden are reported from some of the Salaf and need review.)
-- Editorial notes that need review: the link between the oath by the pen and "Read"; what "upon" signifies; linking the nose with arrogance; the play between *la-yasrimunnaha* and *ka-al-sarim*; the link between "deprived" and "the deprived" in Al-Ma'arij.
+- The meanings of "great character" (Ibn 'Abbas and 'Atiyyah), 'A'ishah's words "Then the character of the Prophet of Allah ﷺ was the Qur'an" (Muslim), and Ibn Kathir's explanation of them, the hadith of Anas ("I served the Messenger of Allah ﷺ for ten years...," the two Sahihs), 'A'ishah's words ("The Messenger of Allah ﷺ never struck...," Ahmad), the report of the companions of the garden (Darwan, the father, and "Our father was a fool..."), and "like the black night" (Ibn 'Abbas): Ibn Kathir.
 
 </details>

@@ -12,7 +12,7 @@ Now the surah is going to answer you. But in its own way.
 
 Three scenes you see with your own eyes almost every day. The moon. The night as it *adbara*, "departs," meaning it moves off and turns away. And the morning as it *asfara*, "brightens," meaning it lights up and is uncovered, the way a woman uncovers her face.
 
-Pay attention to that word: *adbara*. It's the very same word that was used about al-Walid a little earlier: {{74:23|Then he turned back and was arrogant}}. Only here it's the night that turns away, and the morning comes after it. It's as if the surah is telling you: darkness doesn't last. The night turns away, and the light comes up. And the question is: which of the two are you with? (This link between the two words is a reflection of my own, not from the books of tafsir, and it needs review.)
+Pay attention to that word: *adbara*. It's the very same word that was used about al-Walid a little earlier: {{74:23|Then he turned back and was arrogant}}. Only here it's the night that turns away, and the morning comes after it. It's as if the surah is telling you: darkness doesn't last. The night turns away, and the light comes up. And the question is: which of the two are you with?
 
 Why does Allah swear by these things in particular? Al-Sa'di says: because in them are "the tremendous signs of Allah that point to the perfection of Allah's power and wisdom." In other words, every night and every dawn is a small proof you see without noticing.
 
@@ -157,6 +157,5 @@ And before you go: of the four confessions the people of the Fire made, which on
 - "For whoever of you wants to draw closer to his Lord...," "confined, held in pledge for what it earned...," "those who freed their necks by obedience," and "Because intercession is only for the one Allah is pleased with...": al-Muyassar.
 - The aim of the surah, and its link to Al-Muzzammil ("ended with good tidings," and "the warning"): al-Biqa'i, Nazm al-Durar.
 - "*Al-muzzammil* and *al-muddaththir* have one meaning": al-Sa'di (at the start of his tafsir of Al-Muddaththir).
-- Editorial notes that need review: the link between *adbara* for the night and *adbara* for al-Walid; explaining *salakakum* by threading a thread through a needle; the link to Surah Al-Insan ("they give food"); and comparing the opening with the ending.
 
 </details>

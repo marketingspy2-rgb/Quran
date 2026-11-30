@@ -20,7 +20,7 @@ And Allah's reply: {{25:21|They have certainly become arrogant within themselves
 
 Al-Sa'di says: "So who are you, you poor and needy ones, to ask to see Allah?" And about their insolence (*'utuw*) he says that they "grew hard and rigid against the truth with a tremendous hardness; their hearts are harder than stones and tougher than iron."
 
-And notice how the ayah begins: {{25:21|And those who do not expect the meeting with Us}}. This is the root of the problem. They don't expect to meet Allah. Remember the last episode? {{25:11|But they have denied the Hour}}. The same root.
+And notice how the ayah begins: {{25:21|And those who do not expect the meeting with Us}}. This is the root of the problem. They don't expect to meet Allah. Remember the last episode? {{25:11|But they have denied the Hour}}. The same root of the problem.
 
 ## The day they see the angels
 
@@ -74,7 +74,7 @@ And al-Sa'di goes on: on that day the people are "waiting for what He will judge
 
 And he says: "And none is destroyed before Allah except the one who is truly doomed."
 
-Remember Ash-Shu'ara' (The Poets)? Every story there ends with {{26:9|the Exalted in Might, the Merciful}}. And Al-Furqan carries the same thread: the Most Merciful. You'll notice that the name "the Most Merciful" comes back again and again in this surah, strikingly so, until we reach its end: {{25:63|And the servants of the Most Merciful}}. (This is a reflection on the repetition of the name, an editorial note that needs review.)
+Remember Ash-Shu'ara' (The Poets)? Every story there ends with {{26:9|the Exalted in Might, the Merciful}}. And Al-Furqan carries the same thread: the Most Merciful. You'll notice that the name "the Most Merciful" comes back again and again in this surah, strikingly so, until we reach its end: {{25:63|And the servants of the Most Merciful}}.
 
 ## He bites on his hands
 
@@ -92,9 +92,9 @@ Imagine someone so full of regret that he bites his hand. Not a finger. Both his
 
 {{25:28|Oh, woe to me! I wish I had not taken that one as a friend}}.
 
-"That one": in the Arabic, *fulan*, the word you use for "so-and-so." The Qur'an didn't mention his name. Ibn Kathir mentions that the reason it came down was said to be about 'Uqbah ibn Abi Mu'ayt, but he says: "It is general, covering every wrongdoer." (The reports about the reason for its revelation need their chains of narration reviewed, an editorial note that needs review.)
+"That one": in the Arabic, *fulan*, the word you use for "so-and-so." The Qur'an didn't mention his name. Ibn Kathir mentions that the reason it came down was said to be about 'Uqbah ibn Abi Mu'ayt, but he says: "It is general, covering every wrongdoer."
 
-And why "so-and-so," with no name? So that each person can put in the name that fits. Everyone has a "so-and-so" who could pull them away from the path. A friend, a companion, someone who influences them. (A reflection on the namelessness, an editorial note that needs review.)
+And why "so-and-so," with no name? So that each person can put in the name that fits. Everyone has a "so-and-so" who could pull them away from the path. A friend, a companion, someone who influences them.
 
 {{25:29|He led me away from the remembrance after it had come to me}}.
 
@@ -235,6 +235,5 @@ In the next episode, the surah takes you on a journey through the universe: the 
 
 - "It is general, covering every wrongdoer," "would not listen attentively to the Qur'an and would not hear it," "made a lot of noise and talked about other things, so that they wouldn't hear it," "leaving off reflecting on it and understanding it is part of abandoning it," and "leaving off acting on it, following its commands and keeping away from what it forbids is part of abandoning it": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the repetition of the name "the Most Merciful" in the surah; the reason for the revelation of "the wrongdoer will bite" ('Uqbah ibn Abi Mu'ayt, its chain needs review); the wisdom of leaving "so-and-so" unnamed (a reflection).
 
 </details>

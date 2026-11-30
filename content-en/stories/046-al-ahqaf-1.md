@@ -196,7 +196,7 @@ And they say to him: {{46:17|Woe to you! Believe!}} Meaning: may Allah guide you
 
 And him? {{46:17|This is not but legends of the former people}}. Fairy tales.
 
-There were people who said this ayah came down about a particular person. But Ibn Kathir reports what 'A'ishah said when she heard that: "Allah did not send down anything of the Qur'an about us, except that Allah sent down my vindication." In other words, the ayah is general. It's about any son who is undutiful in this way. (The report of Marwan and 'A'ishah contains details concerning Companions; editorial note, needs review.)
+There were people who said this ayah came down about a particular person. But Ibn Kathir reports what 'A'ishah said when she heard that: "Allah did not send down anything of the Qur'an about us, except that Allah sent down my vindication." In other words, the ayah is general. It's about any son who is undutiful in this way.
 
 {{46:18|Those are the ones upon whom the word has come into effect, [who will be] among nations which had passed on before them of jinn and men. Indeed, they [all] were losers}}
 
@@ -234,6 +234,5 @@ And we'll also see beings of a different kind. Jinn. They heard the Qur'an once.
 - The naming of the surah: al-Tafsir al-Muyassar.
 - "And within that is guidance for the servants to be guided by its light...," "Not in play and not in vain...," "a home of deeds and a passageway for those who work...," the challenge ("Did they create mountains?...," "So this is a decisive rational proof" and "worship Allah; you have no deity other than Him"), "So how is it that He has not punished me for the invention...," "Then He invited them to repentance...," "I am only a human being...," "If it had been good" ("Are they purer of soul?!...," "like someone who could not manage a thing..." and "When they were not guided by this Qur'an..."), "they kept at it...," "And the things mentioned are not a short period...," the prayer at forty ("inspire me and grant me success," "And the blessings on the parents..." and "When he prayed for righteousness for himself..."), and "Uff to you" ("damn you both..." and "so much so that, out of their eagerness for him..."): al-Sa'di.
 - The views on "a witness from the Children of Israel" and "And this witness is a general term...," "regarding what lies ahead of them...," "When the Exalted mentioned in the previous ayah His oneness...," 'Ali's deduction of the shortest pregnancy ("And it is a strong, sound deduction..."), forty ("his reason has reached its peak...," "And it is said that a person mostly does not change..." and Masruq's saying), 'A'ishah's saying "Allah did not send down anything of the Qur'an about us...," 'Abd al-Rahman ibn Zayd's saying about the degrees, and 'Umar holding back from good things: Ibn Kathir.
-- Editorial notes that need review: the report of Marwan and 'A'ishah on the reason for the revelation of "But one who says to his parents"; treating "When you reach forty, be on your guard" as a general rule (it is Masruq's saying, not a hadith).
 
 </details>

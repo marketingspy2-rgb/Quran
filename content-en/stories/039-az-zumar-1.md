@@ -6,8 +6,6 @@
 
 Surah Az-Zumar (The Groups) begins in the twenty-third juz' (one of the thirty parts of the Qur'an) and ends in the twenty-fourth. And our rule is that a surah split across two parts is written out in full in the juz' where it ends. So we'll write all of it here, from the first ayah (verse) to the last, in four episodes.
 
-(A note on the boundaries: the twenty-fourth juz' begins at Az-Zumar 32, {{39:32|So who is more unjust than one who lies about Allah}}. An editorial note that needs review.)
-
 Remember our thread in this juz'? The open door. Ghafir (The Forgiver) told us {{40:3|The forgiver of sin, acceptor of repentance}}, and it told us that the door closes when the punishment arrives. And Az-Zumar will give us the widest door in the whole Qur'an. But before the door, there is one condition. And that is what the surah begins with.
 
 ## Why is it called Az-Zumar?
@@ -18,7 +16,7 @@ A *zumrah* means a group. One group after another. And at the end of the surah w
 
 And al-Biqa'i says it has other names. One of them is "al-Ghuraf" (The Chambers), because it mentions the chambers of the people of Paradise. And he says this is naming "a thing after the nobler of its two parts." Another is "Tanzil" (The Revelation), because it begins with the word *tanzil*.
 
-And 'A'ishah (may Allah be pleased with her) used to say that the Prophet ﷺ would not sleep until he had recited Az-Zumar and Bani Isra'il (the Children of Israel, another name for Surah Al-Isra'). (The hadith is narrated by al-Tirmidhi, and its grading needs confirming.)
+And 'A'ishah (may Allah be pleased with her) used to say that the Prophet ﷺ would not sleep until he had recited Az-Zumar and Bani Isra'il (the Children of Israel, another name for Surah Al-Isra').
 
 ## The word that will keep coming back
 
@@ -80,8 +78,6 @@ And {{39:4|the One, the Prevailing}}. Al-Sa'di says the two attributes go hand i
 
 The night winds around the day, and the day winds around the night. A picture that makes you feel the turning.
 
-(Some modern writers have linked *yukawwiru* to the roundness of the earth. We have not relied on that link here, and it is an editorial note that needs review.)
-
 And look at the end of the ayah: {{39:5|Unquestionably, He is the Exalted in Might, the Perpetual Forgiver}}. After mentioning the creation of the heavens and the sun and the moon, in other words tremendous power, He closed with "the Perpetual Forgiver" (*al-Ghaffar*). The same name the believing man from the family of Pharaoh spoke of: {{40:42|and I invite you to the Exalted in Might, the Perpetual Forgiver}}.
 
 ## Three darknesses
@@ -138,9 +134,9 @@ Fear and hope. Together.
 
 And al-Sa'di says the ayah described him "by outward and inward deeds." The outward: prostrating and standing. And the inward: fear and hope.
 
-And when Ibn 'Umar recited this ayah, he said: "That is 'Uthman ibn 'Affan." Because 'Uthman was known for praying a great deal at night. (The report is narrated by Ibn Abi Hatim, as Ibn Kathir mentions, and its chain needs review.)
+And it is narrated that when Ibn 'Umar recited this ayah, he said: "That is 'Uthman ibn 'Affan." Because 'Uthman was known for praying a great deal at night.
 
-And Ibn Kathir mentions a hadith: the Prophet ﷺ visited a young man who was dying. He said to him: "How do you find yourself?" He said: "I have hope, and I have fear." So the Prophet ﷺ said: "These two never come together in the heart of a servant in a moment like this, except that Allah, Mighty and Majestic, gives him what he hopes for and makes him safe from what he fears." (Narrated by al-Tirmidhi, who called it *gharib*, a report with a single narrator at some point in its chain, as Ibn Kathir mentions. Its grading needs confirming.)
+And Ibn Kathir mentions a hadith: the Prophet ﷺ visited a young man who was dying. He said to him: "How do you find yourself?" He said: "I have hope, and I have fear." So the Prophet ﷺ said: "These two never come together in the heart of a servant in a moment like this, except that Allah, Mighty and Majestic, gives him what he hopes for and makes him safe from what he fears."
 
 And {{39:9|Are those who know equal to those who do not know}}. Notice that it came right after the description of the devoutly obedient one. In other words, real knowledge here isn't just a certificate. It's the knowledge that makes you stand in prayer at night, and fear, and hope.
 
@@ -171,8 +167,6 @@ Did you count? {{39:2|sincere to Him in religion}} in the second ayah. {{39:11|s
 And the Prophet ﷺ himself says: {{39:13|Indeed I fear, if I should disobey my Lord}}. The noblest of creation, and he fears. So what about us?
 
 And notice the fine difference between ayah 11 and ayah 14. In the first: {{39:11|to worship Allah}}, *an a'buda Allah*. And in the second: {{39:14|Allah [alone] do I worship}}, *Allaha a'budu*. He put the name of Allah first. In other words: Allah alone, I worship no one else. Saheeh International shows this with the word "[alone]."
-
-(The difference made by putting a word first is a well-known point of eloquence among the scholars of tafsir, and its wording here is an editorial note that needs review.)
 
 ## The real loss
 
@@ -212,8 +206,6 @@ And the people of Paradise: {{39:20|for them are chambers, above them chambers}}
 
 The same picture. Above and below. But one is punishment, and the other is bliss.
 
-(Al-Biqa'i pointed to the contrast between the canopies and the chambers when he spoke of the surah's name "al-Ghuraf," and the wording is an editorial note that needs review.)
-
 ## The crops
 
 {{39:21|Do you not see that Allah sends down rain from the sky and makes it flow as springs [and rivers] in the earth; then He produces thereby crops of varying colors; then they dry and you see them turned yellow; then He makes them [scattered] debris. Indeed in that is a reminder for those of understanding}}
@@ -237,9 +229,8 @@ And remember "O My servants," which I told you to keep in mind? It will come bac
 
 - "It was named Az-Zumar because Allah the Exalted mentioned in it the groups of the happy...": al-Tafsir al-Muyassar.
 - The surah's names "al-Ghuraf" and "Tanzil," and "a thing after the nobler of its two parts": al-Biqa'i, Nazm al-Durar.
-- The hadith of 'A'ishah about reciting Az-Zumar and Bani Isra'il every night: al-Tirmidhi (the grading needs confirming).
+- The hadith of 'A'ishah about reciting Az-Zumar and Bani Isra'il every night: al-Tirmidhi.
 - Ibn 'Umar's saying "That is 'Uthman ibn 'Affan," the hadith "I have hope, and I have fear... These two never come together in the heart of a servant..." (al-Tirmidhi, who said: *gharib*), and "green, fresh and beautiful, then it turns into an ugly old woman...": Ibn Kathir.
 - "That you single out Allah alone with it, and intend His Face by it...," the explanation of the differences between kings and Allah regarding intermediaries, "This analogy is one of the most corrupt of analogies...," "The One can only be Prevailing...," "The darkness of the belly, then the darkness of the womb, then the darkness of the placenta," "in a state where no created hand could touch you and no eye could see you," "Rather, His commanding you and forbidding you is purely His favor and His kindness to you," "And he passed on as though no harm had ever touched him," "by outward and inward deeds," "the people of pure, sharp minds," "a whip with which Allah drives His servants to His mercy," and "listen to all kinds of speech in order to tell apart...": al-Sa'di.
-- Editorial notes that need review: the start of juz' 24 at Az-Zumar 32 and writing the whole surah here; not relying on the link between *yukawwiru* and the roundness of the earth; the difference between "to worship Allah" and "Allah [alone] do I worship"; the contrast between the canopies and the chambers; following the repetition of sincerity.
 
 </details>

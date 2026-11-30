@@ -54,7 +54,7 @@ Think about it: what are you leaning on that makes you feel safe, family or mone
 - The story of al-Safa and "May you perish, is this what you gathered us for": Sahih al-Bukhari (4801, 4972) and Sahih Muslim (208), from Ibn 'Abbas.
 - The meaning of "Ya sabahah," the order of revelation (sixth), and the surah being Makkan: Ibn 'Ashur.
 - Abu Lahab's name and the reason for his nickname, and "the first is a supplication and the second a statement": Ibn Kathir.
-- The story of Rabi'ah ibn 'Abbad in the market of Dhul-Majaz: Musnad Ahmad (4/341), as cited by Ibn Kathir. (Its grading needs confirming.)
+- The story of Rabi'ah ibn 'Abbad in the market of Dhul-Majaz: Musnad Ahmad (4/341), as cited by Ibn Kathir.
 - The hands being the tools of work, the nickname matching his end, and the groups of uncles: Ibn 'Uthaymeen.
 - "That which he gained" meaning his children: Ibn 'Abbas, as cited by Ibn Kathir.
 - Umm Jamil, and the two explanations of "the carrier of firewood": Ibn Kathir. Also al-Sa'di and al-Muyassar.

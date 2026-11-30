@@ -52,7 +52,7 @@ Now. Not later.
 
 Gog and Magog (Ya'juj and Ma'juj). Al-Sa'di says they are "two huge tribes of the children of Adam, whom Dhul-Qarnayn walled off." And at the end of time, the barrier will be opened.
 
-{{21:96|from every elevation, descend}}. The *hadab* is high ground. And *yansilun*, "descend," means they rush. And al-Sa'di says: "In this is a sign of their dazzling numbers." (The details of Gog and Magog and their descriptions come in many reports, some of them from the stories of the Israelites (*Isra'iliyyat*): an editorial note that needs review.)
+{{21:96|from every elevation, descend}}. The *hadab* is high ground. And *yansilun*, "descend," means they rush. And al-Sa'di says: "In this is a sign of their dazzling numbers."
 
 {{21:97|And [when] the true promise has approached; then suddenly the eyes of those who disbelieved will be staring [in horror, while they say], "O woe to us; we had been unmindful of this; rather, we were wrongdoers}}.
 
@@ -158,7 +158,7 @@ And al-Sa'di explains: "So he is His mercy gifted to His servants; those who bel
 
 The mercy came to everyone. But there are those who accepted it, and those who turned it away.
 
-And think about it like this. The whole surah is about the prophets. And every prophet came to his own people. Noah to his people, Lot to his town, and Jonah to the people of Nineveh. But Muhammad ﷺ came to the worlds. (This is a reflection on where this ayah sits, after the stories of the prophets: an editorial note that needs review.)
+And think about it like this. The whole surah is about the prophets. And every prophet came to his own people. Noah to his people, Lot to his town, and Jonah to the people of Nineveh. But Muhammad ﷺ came to the worlds.
 
 ## I have announced to you equally
 
@@ -246,6 +246,5 @@ And with it we begin the sixteenth juz'.
 - "Proving that the Hour is real and near..." and "Since Ta-Ha ended by warning them...": al-Biqa'i, Nazm al-Durar.
 - Ibn Mas'ud's words "Bani Isra'il, Al-Kahf..." (narrated by al-Bukhari): as quoted in Ibn Kathir's tafsir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the reports about Gog and Magog; where the ayah "a mercy to the worlds" sits after the stories of the prophets; the threads of the juz' (the Hour, Abraham, the call and the answer).
 
 </details>

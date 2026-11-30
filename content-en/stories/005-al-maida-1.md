@@ -10,7 +10,7 @@ Can you say afterwards: honestly, I forgot? No. You signed, which means you comm
 
 And Surah Al-Ma'idah (The Table Spread) begins with exactly that: {{5:1|O you who have believed, fulfill [all] contracts}}.
 
-And al-Biqa'i says its purpose is: "fulfillling what the Book guided to." And he says it is also called "Al-'Uqud" (The Contracts). And it is called "Al-Ahbar" (The Scholars).
+And al-Biqa'i says its purpose is: "fulfilling what the Book guided to." And he says it is also called "Al-'Uqud" (The Contracts). And it is called "Al-Ahbar" (The Scholars).
 
 The whole surah is about keeping faith. Have you kept your promise with Allah? And with people? And the surah will show you people who kept faith, and people who broke it.
 
@@ -27,8 +27,6 @@ If this clear sign came to you, and then you broke faith, the punishment would b
 And al-Biqa'i says that the story of the table is "the thing in it that points most clearly to that." Meaning, to keeping faith. Whoever receives a clear blessing and then breaks faith is the worst of all.
 
 And it is a Madinan surah. It came down after the Muslims had a state. That's why it has many rulings in it: food, ablution (*wudu'*), hunting, legal retribution, and testimony.
-
-(It is reported that Al-Ma'idah is among the last parts of the Qur'an to come down, and there are reports on this that need verifying. An editorial note that needs review.)
 
 ## Fulfill all contracts
 
@@ -140,8 +138,6 @@ And al-Sa'di says something beautiful: "That the purity of the outside with wate
 
 Next time you make ablution, think about it. The water cleans your face. And tawhid cleans your heart.
 
-(The detailed rulings of ablution and tayammum involve differences among the jurists, and what was taken from them is what al-Sa'di mentioned, in brief. An editorial note that needs review.)
-
 ## We hear and we obey
 
 {{5:7|And remember the favor of Allah upon you and His covenant with which He bound you when you said, "We hear and we obey"; and fear Allah. Indeed, Allah is Knowing of that within the breasts}}
@@ -196,6 +192,5 @@ In the next episode, the Children of Israel and the covenant. And the story of a
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The purpose of the surah and its names, and the story of the table: al-Biqa'i, Nazm al-Durar.
 - 'Umar's words on the revelation of "This day I have perfected for you your religion": Tafsir Ibn Kathir (and its origin is in the two Sahihs).
-- Editorial notes that need checking: Al-Ma'idah being among the last to come down; the detailed rulings of ablution and tayammum.
 
 </details>

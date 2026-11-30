@@ -20,7 +20,7 @@ And now, the exact opposite picture.
 
 {{23:57|Indeed, they who are apprehensive from fear of their Lord}}.
 
-"Apprehensive" (*mushfiqun*) means afraid. And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says their fear is of different kinds: "fear that He will apply His justice to them, so that no good deed of theirs remains; thinking ill of themselves, that they may not have fulfillled the right of Allah the Exalted; and fear for their faith, that it might disappear."
+"Apprehensive" (*mushfiqun*) means afraid. And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says their fear is of different kinds: "fear that He will apply His justice to them, so that no good deed of theirs remains; thinking ill of themselves, that they may not have fulfilled the right of Allah the Exalted; and fear for their faith, that it might disappear."
 
 They're afraid their deeds aren't enough. And they're afraid for their faith, that it might slip away.
 
@@ -38,7 +38,7 @@ She thought what was meant was: someone who commits sins and is afraid of the pu
 
 And the Prophet ﷺ said: "No, O daughter of Abu Bakr, O daughter of al-Siddiq. Rather, he is the one who prays, fasts and gives charity, while he fears Allah, the Mighty and Majestic."
 
-And in one narration: "And they are afraid that it will not be accepted from them." (The hadith was reported by al-Tirmidhi and others, and its grading needs to be stated, an editorial note that needs review.)
+And in one narration: "And they are afraid that it will not be accepted from them."
 
 Think about it. Someone prays, fasts and gives charity. And he's afraid. Why is he afraid? Not of his sins. He's afraid his good deeds won't be accepted.
 
@@ -46,7 +46,7 @@ And this is the exact opposite of what was in the last episode. There, people ha
 
 {{23:61|It is those who hasten to good deeds, and they outstrip [others] therein}}.
 
-And notice the phrase: {{23:61|hasten to good deeds}}. Remember the last episode? {{23:56|Is [because] We hasten for them good things? Rather, they do not perceive}}. The disbelievers thought Allah was hastening good things to them. And it's the believers who hasten to good. (A reflection on the repetition of the phrase in the two places, an editorial note that needs review.)
+And notice the phrase: {{23:61|hasten to good deeds}}. Remember the last episode? {{23:56|Is [because] We hasten for them good things? Rather, they do not perceive}}. The disbelievers thought Allah was hastening good things to them. And it's the believers who hasten to good.
 
 ## We charge no soul except with that within its capacity
 
@@ -170,7 +170,7 @@ If We lifted the affliction from them, they would go back.
 
 {{23:76|And We had gripped them with suffering [as a warning], but they did not yield to their Lord, nor did they humbly supplicate}}.
 
-Al-Sa'di says the scholars of tafsir said: "What is meant by that is the hunger that struck them for seven years." (Linking this to the years of hunger in Makkah is a view of the scholars of tafsir, an editorial note that needs review.)
+Al-Sa'di says the scholars of tafsir said: "What is meant by that is the hunger that struck them for seven years."
 
 {{23:76|but they did not yield}}. In other words, they didn't submit. Al-Sa'di says: "Rather, it passed over them and then went away as if it had never struck them."
 
@@ -232,7 +232,7 @@ Al-Sa'di mentions that this is an argument against them "with what they affirmed
 
 In other words, they admit that Allah is the Creator. But they don't worship Him alone. And that's the contradiction.
 
-And notice the build-up at the end of each question: {{23:85|Then will you not remember}}, then {{23:87|Then will you not fear Him}}, then {{23:89|Then how are you deluded}}. The last word, *tusharun*, literally means "bewitched." It's as if He's saying: remember. All right, then fear Him. All right, are you bewitched? How can you see all this and not believe? (This is a reflection on the build-up, an editorial note that needs review.)
+And notice the build-up at the end of each question: {{23:85|Then will you not remember}}, then {{23:87|Then will you not fear Him}}, then {{23:89|Then how are you deluded}}. The last word, *tusharun*, literally means "bewitched." It's as if He's saying: remember. All right, then fear Him. All right, are you bewitched? How can you see all this and not believe?
 
 {{23:90|Rather, We have brought them the truth, and indeed they are liars}}.
 
@@ -255,8 +255,7 @@ In the last episode, the surah takes you to the moment every human being will pa
 <details>
 <summary>Sources</summary>
 
-- The hadith of 'A'ishah, "is this the one who steals, commits zina and drinks wine...": reported by Ahmad and al-Tirmidhi, as quoted in the tafsir of Ibn Kathir.
+- The hadith of 'A'ishah, "is this the one who steals, commits zina and drinks wine...": reported by Ahmad, al-Tirmidhi (3175) and Ibn Majah (4198), graded sahih by al-Albani, as quoted in the tafsir of Ibn Kathir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the grading of the hadith of 'A'ishah; the repetition of "hasten for them / hasten to good things"; linking the punishment to the years of hunger; the build-up between "remember / fear Him / deluded."
 
 </details>

@@ -244,8 +244,6 @@ Prostration and weeping. The ayahs (verses) went into their hearts.
 
 And al-Sa'di notices the name once again: {{19:58|the verses of the Most Merciful}}. And he says that in this there is "an indication that His verses are part of His mercy to His servants."
 
-(This is an ayah of prostration, and it is Sunnah to prostrate when reciting it. An editorial note that needs review)
-
 ## They neglected prayer
 
 {{19:59|But there came after them successors who neglected prayer and pursued desires; so they are going to meet evil}}
@@ -342,6 +340,5 @@ In the next episode, the surah answers those who cast doubt on the resurrection,
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "What stops you from visiting us": Sahih al-Bukhari, as reported by Ibn Kathir.
 - The Prophet ﷺ passing by Idrees in the fourth heaven, and Ibn Kathir's judgment on the report of Ka'b: Tafsir Ibn Kathir.
-- Editorial notes that need review: the ruling on the prostration of recitation at ayah 58; the link between "peace" in Paradise and Abraham's "peace."
 
 </details>

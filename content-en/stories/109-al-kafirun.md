@@ -36,7 +36,7 @@ And notice how exactly this answers their offer. They said "a year and a year." 
 
 {{109:6|For you is your religion, and for me is my religion}}. This is the last ayah, and the most famous one.
 
-And some people understand it wrongly, as if it's saying "everyone does their own thing, and it's all fine." But al-Sa'di explains it with the words of another ayah: {{10:41|You are disassociated from what I do, and I am disassociated from what you do}}. In other words, it's a clear line between me and you. Not a polite nicety, and not "we're all the same." It's a parting of ways: this is my path, and that is your path, and they don't mix.
+And some people understand it wrongly, as if it's saying "everyone does their own thing, and it's all fine." But al-Sa'di says that in it Allah "distinguished between the two parties, and separated the two groups," and he explains it with an ayah from Surah Yunus: {{10:41|You are disassociated from what I do, and I am disassociated from what you do}}. In other words, it's a clear line between me and you. Not a polite nicety, and not "we're all the same." It's a parting of ways: this is my path, and that is your path, and they don't mix.
 
 And here you understand why it's called "Al-Muqashqishah," the one that clears: because it clears you of shirk, of associating partners with Allah, and cleans your heart of any mixture.
 
@@ -57,10 +57,10 @@ But before that, think: what is the thing they keep offering you to give up "jus
 
 - Quraysh's offer of "a year and a year" and their giving up hope after hearing it: Ibn 'Ashur, from Ibn Ishaq and al-Wahidi, and Ibn Kathir with the wording "and it was said." (It is narrated, not attributed to the Sahih collections.)
 - The surah being Makkan, its names, and the meaning of "Al-Muqashqishah": Ibn 'Ashur.
-- "Openly and declaring it," "has become a fixed description," and "You are disassociated from what I do" (the words of 10:41): al-Sa'di.
+- "Openly and declaring it," "has become a fixed description," "distinguished between the two parties," and citing the ayah of Yunus (41): al-Sa'di.
 - "Announces to them by calling out," the rule "nothing in it is repeated without a benefit," the saying of Ibn Taymiyyah, and the two surahs of sincerity: Ibn 'Uthaymeen.
 - Reciting it in the two units of prayer after tawaf: Sahih Muslim (1218), from Jabir. And in the two units before Fajr: Sahih Muslim (726), from Abu Hurayrah.
-- The hadith of Nawfal "then sleep at its end": Musnad Ahmad, as cited by Ibn Kathir. (Its grading needs confirming.)
+- The hadith of Nawfal "then sleep at its end": Musnad Ahmad as cited by Ibn Kathir, and Abu Dawud (5055), graded sahih by al-Albani.
 - Its link to Al-Kawthar: al-Biqa'i, Nazm al-Durar.
 
 </details>

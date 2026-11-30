@@ -79,8 +79,7 @@ But first: if your secrets were uncovered in front of people today, what is the 
 - "There is no soul but that an angel has been assigned to it," and the reason for the name: al-Muyassar.
 - "He disliked a man coming to his family *turuqan*": Sahih al-Bukhari (5243), and with the wording "he forbade": Sahih Muslim (715).
 - The report of Khalid al-'Adwani: narrated by Ahmad (al-Musnad 4/335), via Ibn Kathir and Ibn 'Ashur. Its chain includes 'Abd al-Rahman ibn Khalid ibn Abi Jabal, of whom al-Haythami said: Ibn Abi Hatim mentioned him and no one criticized him, and the rest of its narrators are trustworthy.
-- Reciting Al-Buruj and At-Tariq in the 'Isha' prayer: narrated by Ahmad from Abu Hurayrah. (Its grading needs confirming.)
+- Reciting Al-Buruj and At-Tariq in the 'Isha' prayer: narrated by Ahmad from Abu Hurayrah.
 - That Thaqif did not support him that day and later became Muslim: well known in the sirah (the Prophet's biography), needs documenting.
-- The contrast of the piercing light with the uncovering of secrets and the cracking of the earth, and the link to At-Tin: an editorial note, needs review.
 
 </details>

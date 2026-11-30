@@ -148,8 +148,6 @@ Four directions. From the front, from behind, from the right and from the left. 
 
 But notice what he didn't mention. He didn't say: from above them. Or from beneath them.
 
-(Some scholars of tafsir (explanation of the Qur'an) mention that Iblees didn't mention the direction of above because mercy comes down from it. This is a reflection mentioned in the books of tafsir, not part of al-Sa'di's text. An editorial note that needs review.)
-
 And the last thing he said: {{7:17|and You will not find most of them grateful [to You]}}.
 
 Remember a moment ago? {{7:10|Little are you grateful}}. And now Iblees says: {{7:17|and You will not find most of them grateful}}. Al-Sa'di says: "He supposed, and his supposition proved true."
@@ -247,6 +245,5 @@ In the next episode, Allah calls out to us: {{7:26|O children of Adam}}. Four ti
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the reason for its name, and how hard it is to warn people: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: Iblees leaving out the direction of above.
 
 </details>

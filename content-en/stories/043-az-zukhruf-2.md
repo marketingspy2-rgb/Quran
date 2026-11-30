@@ -34,8 +34,6 @@ In other words, *la ilaha illa Allah*, there is no deity except Allah. Abraham l
 
 And here's the irony. The idol-worshippers say: we follow our fathers. But if they truly followed their father Abraham, they would have said the same word he said.
 
-(This contrast between "we found our fathers" and Abraham disowning his father's worship is an editorial note that needs review.)
-
 ## What happened?
 
 {{43:29|However, I gave enjoyment to these [people of Makkah] and their fathers until there came to them the truth and a clear Messenger}}
@@ -184,8 +182,6 @@ Everyone is holding on to something. The question is: what are you holding on to
 
 And in the first episode we heard {{43:21|Or have We given them a book before the Qur'an to which they are adhering}}. And now: "adhere." The same word in the Arabic: *mustamsikun*, *fastamsik*. They have no book to hold on to. And you do.
 
-(Linking *mustamsikun* with *fastamsik* is an editorial note that needs review.)
-
 {{43:45|And ask those We sent before you of Our messengers; have We made besides the Most Merciful deities to be worshipped}}
 
 In other words, if you asked all the messengers before you, which one of them said: worship another god alongside Allah? Not a single one.
@@ -236,8 +232,6 @@ The same logic. Roughly two thousand years later.
 
 They measure the truth by gold. By *zukhruf*, glittering ornament.
 
-(The estimate of the time between the two eras is approximate. An editorial note that needs review)
-
 ## Three words
 
 {{43:54|So he bluffed his people, and they obeyed him. Indeed, they were [themselves] a people defiantly disobedient [of Allah]}}
@@ -264,8 +258,6 @@ And this is a lesson for you today. There are lots of people who, with advertise
 
 And the question: are you light, or do you have weight?
 
-(Applying "So he bluffed his people" to today's reality is an editorial note that needs review.)
-
 {{43:55|And when they angered Us, We took retribution from them and drowned them all}}
 
 {{43:56|And We made them a precedent and an example for the later peoples}}
@@ -288,6 +280,5 @@ And in it is an ayah about the people of this world, who loved one another and f
 - "to whom the People of the Book and the idol-worshippers trace their descent, and each of them claims to be on his way," "Just as He created me and managed me with what sets my body and my worldly life right, He will guide me to what sets my religion and my Hereafter right," "Making worship sincerely for Allah alone, and disowning the worship of anything besides Him," "until luxury and tyranny entered them," "with all kinds of desires, until they became their goal and the end of what they sought," "The love of it kept growing in their hearts...," "held in high regard and honored among them, from the people of Makkah or the people of Ta'if, like al-Walid ibn al-Mughirah and his like," "then His religious mercy...," "If people were equal in wealth...," "The Exalted informs us that this world is worth nothing to Him," "But what prevented Him from that was His mercy toward His servants...," "keeps close to him, accompanies him, makes him promises, fills him with false hopes, and drives him on to sins, driving hard," "There is no excuse for this one and those like him...," "As for the calamity of the Hereafter...," "truth, justice and honesty, you are building on a firm foundation...," "This is from his extreme ignorance...," "is not a defect in any way, as long as he makes clear what is in his heart," "neither nourishes nor avails against hunger, with no reality beneath them," "Because of their disobedience, Pharaoh was appointed over them...": al-Sa'di.
 - The aim "Making clear that this world is not a scale for Allah's love for a servant": al-Tafsir al-Muyassar.
 - The hadith "If this world weighed, with Allah, as much as the wing of a mosquito..." (al-Tirmidhi, who graded it sahih), the story of 'Umar and the straw mat, "here are Chosroes and Caesar..." and "Those are a people whose good things have been hastened for them..." and "Are you not pleased that this world should be theirs and the Hereafter ours?" (al-Bukhari and Muslim), "*'Asha* in the eye is weakness of its sight...," "That is, he made light of their minds...," and Ibn 'Abbas's saying on *asafuna*: Ibn Kathir.
-- Editorial notes that need review: the contrast between "we found our fathers" and Abraham disowning his father's worship; linking *mustamsikun* with *fastamsik*; the comparison between the logic of Quraysh and the logic of Pharaoh, and the estimate of the time between them; applying "So he bluffed his people" to today's reality.
 
 </details>

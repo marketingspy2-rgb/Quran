@@ -136,12 +136,13 @@ export function loadExtra(root) {
     const ixFile = path.join(root, 'content/extra', sec.id + '-index.json');
     let ayat = 0;
     if (fs.existsSync(ixFile)) {
+      // Every entry that explains each verse, in order; the index prefers one from the verse's own side (topic).
       const where = {};
-      for (const x of out) for (const v of x.v) { const [a, b = a] = v.a.split('-').map(Number); for (let k = a; k <= b; k++) where[v.s + ':' + k] ??= x.id; }
+      for (const x of out) for (const v of x.v) { const [a, b = a] = v.a.split('-').map(Number); for (let k = a; k <= b; k++) (where[v.s + ':' + k] ??= []).push(x); }
       const list = JSON.parse(fs.readFileSync(ixFile, 'utf8')).map(({ ref, side }) => {
         const r = parseRef(ref); if (!r || r.a !== r.b || !q[r.s] || !q[r.s][r.a - 1]) err(`index: bad ref ${ref}`);
         if (!groups.has(side)) err(`index: unknown side ${side} at ${ref}`);
-        return { s: r.s, a: r.a, g: side, t: q[r.s][r.a - 1], e: where[ref] || '' };
+        return { s: r.s, a: r.a, g: side, t: q[r.s][r.a - 1], e: ((where[ref] || []).find(x => x.g === side) || (where[ref] || [])[0] || {}).id || '' };
       });
       files[sec.id + '-ayat'] = { names: NAMES, items: list };
       ayat = list.length;
