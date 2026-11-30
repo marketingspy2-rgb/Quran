@@ -46,8 +46,8 @@ const SHELF = { amma: 'جزء عمّ، من الناس طالعين', tabarak: '
 const shuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 // The first words of a verse, to name it on a button.
 const short = (t, n = 4) => { const w = t.split(' '); return w.length > n + 1 ? w.slice(0, n).join(' ') + ' …' : t; };
-// The pieces of one long verse between its stop marks (آية الكرسي has nine).
-const pieces = t => t.split(/\s*[\u06D6-\u06DB]\s*/).map(x => x.trim()).filter(x => x.split(' ').length >= 2);
+// The pieces of one long verse between its stop marks (آية الكرسي has nine): b.st = words before each mark.
+const pieces = b => { const w = b.text.split(' '), cut = [0, ...(b.st || []), w.length]; return cut.slice(1).map((e, i) => w.slice(cut[i], e).join(' ')).filter(x => x.split(' ').length >= 2); };
 const sub = k => isP(k) ? (k.parts > 1 ? `${k.name} · الحلقة ${AR(k.part)} من ${AR(k.parts)}` : k.name)
   : k.parts > 1 ? `${k.name} · الجزء ${AR(k.part)} من ${AR(k.parts)}` : `سورة ${k.name}`;
 const ayat = k => isP(k) ? `${AR(k.cards)} آيات من القرآن` : k.parts > 1 ? `الآيات ${AR(k.a)} إلى ${AR(k.b)}` : `${AR(k.b - k.a + 1)} آيات`;
@@ -146,7 +146,7 @@ function orderSet(k) {
     const at = vs.length > 6 ? Math.floor(Math.random() * (vs.length - 5)) : 0;
     return { what: isP(k) && k.g !== 'daily' ? 'آيات الحكاية' : 'الآيات', items: vs.slice(at, at + 6).map(v => short(v.text)) };
   }
-  const ps = vs.flatMap(v => pieces(v.text));
+  const ps = vs.flatMap(pieces);
   return ps.length >= 3 ? { what: 'أجزاء الآية', items: ps.slice(0, 9).map(t => short(t, 5)) } : null;
 }
 function orderHTML(o) {
@@ -324,7 +324,7 @@ function reviewRound(el, mine) {
     const vs = k.blocks.filter(b => b.t === 'v');
     // one long verse: its pieces (no recitation for a piece); otherwise the verses with their recitation
     const byVerse = vs.length >= 2;
-    const units = byVerse ? vs.map((v, i) => ({ t: v.text, a: k.audio[i] })) : vs.flatMap(v => pieces(v.text)).map(t => ({ t }));
+    const units = byVerse ? vs.map((v, i) => ({ t: v.text, a: k.audio[i] })) : vs.flatMap(pieces).map(t => ({ t }));
     if (units.length < 3) { reviewRound(el, mine); return; }
     const i = Math.floor(Math.random() * (units.length - 1)), ans = short(units[i + 1].t);
     const others = shuffle([...new Set(units.map(u => short(u.t)).filter(x => x !== ans))]).slice(0, 2);

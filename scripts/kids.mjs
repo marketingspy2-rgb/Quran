@@ -27,6 +27,19 @@ const shelf = k => (k.p != null ? 2 : k.g === 'daily' ? 1 : k.g ? 3 : 0);
 // No faces, people or hands among the key-word pictures.
 const PEOPLE = /[\u{1F466}-\u{1F487}\u{1F574}-\u{1F575}\u{1F57A}\u{1F590}\u{1F595}\u{1F596}\u{1F600}-\u{1F64F}\u{1F645}-\u{1F64F}\u{1F6B4}-\u{1F6B6}\u{1F918}-\u{1F91F}\u{1F926}\u{1F930}-\u{1F93E}\u{1F9D1}-\u{1F9DF}\u{1F44A}-\u{1F450}\u{270A}-\u{270D}\u{261D}\u{1F446}-\u{1F449}\u{1F44D}\u{1F44E}\u{1F64C}\u{1F64F}\u{1F932}\u{1FAF0}-\u{1FAF8}]/u;
 
+// Where the stop marks (ۖ ۗ ۚ ...) fall in a verse: the number of words before each one. The app's text has them
+// cleaned out, so the card carries them to cut a long verse into pieces («رتّب أجزاء الآية», آية الكرسي).
+let RAW = null;
+function stops(s, n, text) {
+  RAW ||= JSON.parse(fs.readFileSync(path.join(root, 'data/quran-simple.json'), 'utf8'));
+  const out = [];
+  let w = 0;
+  for (const t of String((RAW[s] || [])[n - 1] || '').split(/\s+/).filter(Boolean)) {
+    if (/^[\u06D6-\u06DC]+$/.test(t)) { if (w) out.push(w); } else w++;
+  }
+  return w === text.split(' ').length ? out : [];
+}
+
 const inline = t => esc(t)
   .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
   .replace(/«([^»]+)»/g, '<q>$1</q>');
@@ -71,7 +84,7 @@ export function parseKids(md, file) {
       if (at < 0) err(`key word "${key.w}" is not in verse ${n}: ${fold(text)}`);
       if (key.i && PEOPLE.test(key.i)) err(`verse ${n}: the picture ${key.i} shows a person, a face or a hand`);
       if (!key.move || key.move.length < 6) err(`verse ${n} needs a "move" (a hand movement)`);
-      blocks.push({ t: 'v', n, text, k: [at, want.length], i: key.i || '', move: key.move });
+      blocks.push({ t: 'v', n, text, k: [at, want.length], i: key.i || '', move: key.move, st: stops(meta.s, n, text) });
       continue;
     }
     if (/\[\[/.test(t)) err(`a verse card must be alone on its line: ${t.slice(0, 60)}`);
@@ -110,7 +123,7 @@ function verseCard(s, n, key, err) {
   if (at < 0) err(`key word "${key.w}" is not in verse ${s}:${n}: ${fold(text)}`);
   if (key.i && PEOPLE.test(key.i)) err(`verse ${s}:${n}: the picture ${key.i} shows a person, a face or a hand`);
   if (!key.move || key.move.length < 6) err(`verse ${s}:${n} needs a "move" (a hand movement)`);
-  return { t: 'v', s, n, sn: `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move };
+  return { t: 'v', s, n, sn: `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move, st: stops(s, n, text) };
 }
 
 function parseProphet(md, file, meta, m, err) {
