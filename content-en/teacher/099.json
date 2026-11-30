@@ -1,0 +1,53 @@
+{
+ "s": 99,
+ "line": "A story about one ayah that is enough",
+ "about": "Eight ayahs: they begin with the whole earth shaking, and end with the weight of a tiny ant that is never lost.",
+ "hook": {
+  "q": "What's the smallest good thing you did today, so small you forgot about it?",
+  "tip": "They'll be shy at first. Start with an example yourself: I smiled at someone, I held a door for someone. Then say: today's surah says these things are never lost."
+ },
+ "story": {
+  "text": [
+   "A Day when the whole earth shakes with an earthquake like none before, and brings out everything in its belly: the dead and the treasures. And man stands there stunned, saying: what's wrong with it?",
+   "Then the earth speaks, bearing witness to everything that happened on its back. And people come out in groups, each one seeing his deeds with his own eyes, even if it was the weight of an ant."
+  ],
+  "moment": "It bears witness against those who did deeds, about the good and the evil they did on its back, for the earth is among the witnesses.",
+  "momentNote": "Al-Sa'di's words about {{99:4|it will report its news}}.",
+  "tip": "Ask them: if the ground under our classroom could speak, what would it say about us? Let them think without answering out loud."
+ },
+ "ayat": [1, 8],
+ "words": [
+  { "w": "زلزالها", "a": 1, "m": "the tremendous earthquake, the like of which has never been", "ex": "Not a tremor in one city: the whole earth." },
+  { "w": "أثقالها", "a": 2, "m": "what is in its belly of the dead and of treasures", "ex": "Everything the earth has buried over thousands of years." },
+  { "w": "أشتاتا", "a": 6, "m": "in different groups, unequal", "ex": "Not one single crowd: each one on a different path." },
+  { "w": "ذرة", "a": 7, "m": "the small ants", "ex": "Not the atom of physics. The tiny ant was the Arabs' example for something extremely small." }
+ ],
+ "wordsSrc": "Ibn 'Uthaymeen and al-Sa'di, as in the surah's story",
+ "latifa": {
+  "t": "Why \"is shaken\", without saying who shakes it?",
+  "body": "Al-Biqa'i says that leaving out who does it here shows how easy and simple the act is. The whole earth, with its mountains and seas, is shaken, as if it were a small thing. There's no need to say who; it's known. And He didn't describe how big the earthquake is, so that the mind may go to every length in imagining it.",
+  "ask": "Why does leaving out the details sometimes frighten you more than giving them?",
+  "answer": "Because it lets your imagination finish the picture, and your imagination goes to the biggest thing it can picture.",
+  "src": "al-Biqa'i, Nazm al-Durar"
+ },
+ "discuss": {
+  "q": "The Prophet ﷺ called the last two ayahs \"the unique, all-gathering\" ayah. Why does one ayah gather everything?",
+  "reveal": "Because it covers every possible deed, big or small, good or evil. Al-Sa'di says it encourages doing good even if it's little, and warns against doing evil even if it's slight.",
+  "kbar": "A question for adults: the Prophet ﷺ said: «Do not look down on any act of kindness, even meeting your brother with a cheerful face». What small kindness might we look down on that is actually heavy?",
+  "src": "al-Bukhari and Muslim, and al-Sa'di"
+ },
+ "events": ["The earth is shaken with its earthquake", "It brings out its burdens", "Man says: what is wrong with it?", "The earth reports its news", "People depart in groups to be shown their deeds", "An atom's weight of good or evil, he will see it"],
+ "close": {
+  "say": "The surah began with the biggest thing possible: the whole earth shaking. And it ended with the smallest thing possible: an atom.",
+  "why": "As if it's saying: on the Day the whole earth shakes, not even the weight of an ant will be lost.",
+  "ask": "What \"atom\" did you do today that you never imagined would be written down?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What are the \"burdens\" the earth brings out?", "o": ["The mountains", "The dead and the treasures", "The seas", "The trees"], "a": 1, "why": "Al-Sa'di: what is in its belly of the dead and of treasures." },
+  { "f": "fh", "q": "What does the earth do when it {{99:4|will report its news}}?", "o": ["It sings", "It bears witness to what people did on its back", "It cries", "It stays silent"], "a": 1, "why": "Al-Sa'di: the earth is among the witnesses." },
+  { "f": "fh", "q": "The \"atom\" (dharrah) in the surah means?", "o": ["The atom of physics", "Small ants", "A grain of wheat", "A drop of water"], "a": 1, "why": "Ibn 'Uthaymeen: Allah speaks to people in what they understand." },
+  { "f": "fh", "q": "How will people come out on that Day?", "o": ["In one line", "Separated: in different, unequal groups", "Asleep", "On horses"], "a": 1, "why": "{{99:6|That Day, the people will depart separated [into categories]}}." },
+  { "f": "td", "q": "The Prophet ﷺ said: \"Protect yourselves from the Fire, even with...\"?", "o": ["A thousand dinars", "Half a date", "A horse", "A house"], "a": 1, "why": "Sahih al-Bukhari: even with half a date, even with a good word." }
+ ],
+ "srcs": ["al-Bukhari (4962, 7512) and Muslim (987, 2626)", "al-Sa'di", "Ibn 'Uthaymeen", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

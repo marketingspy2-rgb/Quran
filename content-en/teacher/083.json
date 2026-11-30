@@ -1,0 +1,56 @@
+{
+ "s": 83,
+ "line": "A story about a small scale",
+ "about": "Thirty-six ayahs: people who cheat a handful on the scale, hearts covered over dot by dot, and two records: one in sijjeen, one in 'illiyyun. And a laugh that comes back to the one who laughed.",
+ "hook": {
+  "q": "If someone took one coin from you by mistake, would you ask for it back? And if you took one coin from them by mistake, would you give it back?",
+  "tip": "Let them notice the difference in how they feel about the two cases. Say: today's surah begins with exactly this difference."
+ },
+ "story": {
+  "text": [
+   "There are people who, when they buy from others, take their due in full. And when they sell, they hold back a small handful that no one notices. Al-Sa'di says what made them bold enough was that they didn't believe there's a Day when they will stand before the Lord of the worlds.",
+   "Every sin is a black dot on the heart, until it's covered over. Their record is in sijjeen, the narrowest place. And the record of the righteous is in 'illiyyun, the highest and widest place. In this world they used to laugh at the believers, and on the Day of Resurrection the believers are the ones laughing."
+  ],
+  "moment": "What made them bold enough to give short measure was their lack of faith in the Last Day.",
+  "momentNote": "Al-Sa'di's words.",
+  "tip": "This surah has two sessions in the term plan. First session: those who give less than due, sijjeen and the stain on the heart (ayahs 1 to 17). Second session: 'illiyyun, the competition, and the laugh (ayahs 18 to 36)."
+ },
+ "ayat": [1, 36],
+ "words": [
+  { "w": "للمطففين", "a": 1, "m": "what comes close to filling it without filling it completely", "ex": "Tifaf: like pouring a glass until it's nearly full and stopping just short of the brim." },
+  { "w": "سجين", "a": 7, "m": "the narrow, cramped place", "ex": "From sijn, prison, which means narrowness." },
+  { "w": "مرقوم", "a": 9, "m": "written and finished, no one will be added to it and no one taken from it", "ex": "The words of Muhammad ibn Ka'b al-Qurazi." },
+  { "w": "ران", "a": 14, "m": "it covered over", "ex": "Sins cover the heart little by little." },
+  { "w": "عليين", "a": 18, "m": "taken from 'uluw, height", "ex": "And the higher a thing rises, the greater and wider it becomes." },
+  { "w": "تسنيم", "a": 27, "m": "the very highest of the drinks of Paradise", "ex": "Those brought near drink it pure, and for the righteous it is mixed in." },
+  { "w": "فكهين", "a": 31, "m": "pleased and delighted", "ex": "They go back home laughing at what happened." }
+ ],
+ "wordsSrc": "the surah's story, from al-Biqa'i, al-Sa'di and Ibn Kathir",
+ "latifa": {
+  "t": "Giving short measure with words",
+  "body": "Al-Sa'di says the general meaning of the ayah includes arguments and opinions. When you argue with someone, you must make clear the arguments the other side has, and look at their evidence the way you look at your own. And he says: this is where a person's fairness is told apart from his bias.",
+  "ask": "What does giving short measure in a discussion mean? Give an example.",
+  "answer": "You blow up every point in your favour, and shrink or ignore the point in favour of the person in front of you. You want your due in full, and give them less.",
+  "src": "al-Sa'di"
+ },
+ "discuss": {
+  "q": "The Prophet ﷺ said a sin is a black dot on the heart: if he repents, his heart is polished clean, and if he does more, it grows. How does the mirror get clean?",
+  "reveal": "Through repentance. Al-Sa'di says sins cover the heart over little by little, until its light is blotted out, so it sees falsehood as truth and truth as falsehood. So the faster you repent, the sooner the mirror shines again.",
+  "kbar": "A question for adults: {{83:26|So for this let the competitors compete}}. The one who gave short measure was competing too, over a handful. What are you competing over these days? And next to \"wine which was sealed\", what is it worth?",
+  "src": "Ibn Kathir from al-Tirmidhi, and al-Sa'di"
+ },
+ "events": ["Woe to those who give less than due", "They take their due in full and give people less", "The record of the wicked is in sijjeen", "What they earned has stained their hearts", "The record of the righteous is in 'illiyyun", "The criminals laughed at the believers in this world", "Today the believers are laughing"],
+ "close": {
+  "say": "The surah began with {{83:1|Woe to those who give less [than due]}}: people cutting short what others are owed. And it ended with {{83:36|Have the disbelievers [not] been rewarded [this Day] for what they used to do}}.",
+  "why": "The small scale they cheated with in this world turned into a great scale they themselves were weighed on. And between the two, two records: one down below in narrowness, and one up above in wide space.",
+  "ask": "Think of the last dealing between you and someone. Did you give them their due in full, the way you took yours in full?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Who are \"those who give less than due\"?", "o": ["People who don't buy", "People who take their due in full and give others less", "People who give charity", "People who travel to trade"], "a": 1, "why": "{{83:2-3|Who, when they take a measure from people, take in full. But if they give by measure or by weight to them, they cause loss}}." },
+  { "f": "fh", "q": "Where is the record of the wicked?", "o": ["In 'illiyyun", "In sijjeen", "In the sky", "In the sea"], "a": 1, "why": "{{83:7|No! Indeed, the record of the wicked is in sijjeen}}." },
+  { "f": "fh", "q": "On the Day of Resurrection, how deep will people sink in their sweat?", "o": ["To their knees", "To halfway up their ears", "To their feet", "There is no sweat"], "a": 1, "why": "Al-Bukhari and Muslim." },
+  { "f": "fh", "q": "{{83:26|The last of it is musk}} means?", "o": ["Its beginning is musk", "Its end, even the dregs, is musk", "Its colour is black", "It has no scent"], "a": 1, "why": "Al-Sa'di mentions both meanings." },
+  { "f": "td", "q": "If the wicked are {{83:15|from their Lord, that Day, they will be partitioned}}, what do we understand about the believers?", "o": ["They are screened off too", "That they will see their Lord on the Day of Resurrection", "We understand nothing", "That they will sleep"], "a": 1, "why": "Al-Sa'di and al-Muyassar: the ayah implies that the believers will see their Lord." }
+ ],
+ "srcs": ["al-Sa'di", "Ibn Kathir", "al-Biqa'i, Nazm al-Durar", "al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (4938) and Muslim (2862)"]
+}

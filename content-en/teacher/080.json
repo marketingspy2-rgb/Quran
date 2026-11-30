@@ -1,0 +1,56 @@
+{
+ "s": 80,
+ "line": "A story about a blind man who came striving",
+ "about": "Forty-two ayahs: a gentle rebuke to the Prophet ﷺ when he was busy with the great men of Quraysh and turned from a blind man who came to learn. Then: where did you come from? Look at your plate. And a Day when you run from your own mother and father.",
+ "hook": {
+  "q": "If you were busy with something important, and someone came to ask you a question at what feels like the wrong time, what would you do?",
+  "tip": "Let them answer honestly: I'd tell him later, I'd get a bit annoyed. Don't judge. Say: something close to this happened with the Prophet ﷺ himself, and a surah came down about it."
+ },
+ "story": {
+  "text": [
+   "The Prophet ﷺ is in Makkah, talking to the great men of Quraysh about Islam. He hopes they will become Muslim, and many people under them will follow. Suddenly a blind man, Ibn Umm Maktum, comes and says: teach me from what Allah has taught you. And the blind man doesn't know the Prophet is busy.",
+   "The Prophet ﷺ frowned and turned away from him. So a gentle rebuke came down: what would make you know, perhaps this blind man is the one who will be purified? After that the Prophet ﷺ used to honour him, and Ibn Umm Maktum became his mu'adhdhin, the one who calls the adhan."
+  ],
+  "moment": "Hoping for the guidance of that rich man, and eager for him to be purified.",
+  "momentNote": "Al-Sa'di's words: the Prophet ﷺ did not look down on the blind man. He wanted guidance to spread.",
+  "tip": "Be careful as you tell it: the Prophet ﷺ did not do it out of pride. Al-Biqa'i says the frown went against his nature of mercy for the poor. And show how Allah honoured him in the rebuke by speaking of him in the third person: {{80:1|The Prophet frowned and turned away}}, not \"you frowned\"."
+ },
+ "ayat": [1, 42],
+ "words": [
+  { "w": "تصدى", "a": 6, "m": "you put yourself in his way and try to win him over", "ex": "The one who feels no need, because of his wealth and status." },
+  { "w": "يسعى", "a": 8, "m": "hurrying to seize the chance of attending the Prophet's gathering", "ex": "A blind man feeling his way, so he can get there in time to learn." },
+  { "w": "سفرة", "a": 15, "m": "the angels who are envoys between Allah and His servants", "ex": "A safir is an envoy: the one who carries a message between two sides." },
+  { "w": "فأقبره", "a": 21, "m": "He honored him by his burial", "ex": "The words of Ibn 'Abbas." },
+  { "w": "وأبا", "a": 31, "m": "whatever the earth grows that animals eat and people do not", "ex": "The words of Ibn 'Abbas. And 'Umar asked about it, then said: this is going too far." },
+  { "w": "الصاخة", "a": 33, "m": "the cry of the resurrection on the Day of Resurrection, which deafens the ears with its terror", "ex": "A sound that slams into your ears." },
+  { "w": "قترة", "a": 41, "m": "darkness", "ex": "Over faces that have dust upon them." }
+ ],
+ "wordsSrc": "the surah's story, from Ibn 'Uthaymeen, al-Sa'di, Ibn Kathir and al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "Something known is not abandoned for something imagined",
+  "body": "Al-Sa'di draws a rule from the story: «That something known is not abandoned for something imagined, nor a certain benefit for an imagined one». The blind man really had come wanting to learn; that was guaranteed. The great men might become Muslim, and might not. And he says one should turn to the student who needs knowledge and is eager for it more than to anyone else.",
+  "ask": "Who is the \"Ibn Umm Maktum\" in your life? The person who comes to you wanting something good, while you're distracted from him?",
+  "answer": "Like a little brother who wants to ask something, a friend who wants to learn from you, a mother who wants to chat with you while you're on your phone.",
+  "src": "al-Sa'di"
+ },
+ "discuss": {
+  "q": "{{80:34-36|On the Day a man will flee from his brother And his mother and his father And his wife and his children}}. Why does a person run from the people closest to him?",
+  "reveal": "Ibn 'Uthaymeen says: he runs from them so they won't demand from him what he fell short of in their rights. And Ibn 'Ashur says the order climbs: the brother, then the mother and father, then the wife and children, the closest and most attached of people.",
+  "kbar": "A question for adults: {{80:24|Then let mankind look at his food}}. Next time you eat, count: how many stages did your food pass through before it reached you? And how many of them were in your hands?",
+  "src": "Ibn 'Uthaymeen and Ibn 'Ashur"
+ },
+ "events": ["The Prophet ﷺ talks with the great men of Quraysh", "The blind man comes to him, striving and fearing", "The Prophet ﷺ frowns and turns away", "A rebuke: what would make you perceive that perhaps he might be purified", "Cursed is man; how disbelieving is he: from a sperm-drop He created him", "Then let mankind look at his food", "The Deafening Blast: a man will flee from his brother, his mother and his father"],
+ "close": {
+  "say": "The surah began with a face that \"frowned\", in a moment of this world. And it ended with the faces of the Day of Resurrection: laughing, rejoicing at good news, and faces with dust upon them.",
+  "why": "Al-Biqa'i says the greatest aim is the purifying of the one ready to fear. The blind man who came striving and fearing: which face will he have? And the great man who felt no need?",
+  "ask": "Who deserves your attention today, while you're busy with something else?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Who was the blind man who came to the Prophet ﷺ?", "o": ["Bilal", "Ibn Umm Maktum", "Abu Hurayrah", "Ibn 'Abbas"], "a": 1, "why": "'Abdullah, and it is also said 'Amr, Ibn Umm Maktum." },
+  { "f": "fh", "q": "Why was the Prophet ﷺ busy with the great men of Quraysh?", "o": ["For their money", "Hoping for their guidance, because their Islam would bring the Islam of those under them", "Because he loved them more", "Because they were his relatives"], "a": 1, "why": "Ibn 'Uthaymeen and al-Sa'di." },
+  { "f": "fh", "q": "What did Ibn Umm Maktum become later?", "o": ["A merchant", "The Prophet's mu'adhdhin ﷺ", "A poet", "A judge"], "a": 1, "why": "Al-Bukhari and Muslim: «until you hear the adhan of Ibn Umm Maktum»." },
+  { "f": "fh", "q": "What is the \"abb\" according to Ibn 'Abbas?", "o": ["A father", "What animals eat and people do not", "Water", "Palm trees"], "a": 1, "why": "Ibn Kathir reports it." },
+  { "f": "td", "q": "On the Day of Resurrection, the Prophet ﷺ said: the matter is too serious for...", "o": ["anyone to sleep", "them to look at one another", "anyone to eat", "anyone to speak"], "a": 1, "why": "Sahih Muslim: {{80:37|For every man, that Day, will be a matter adequate for him}}." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen", "al-Sa'di", "Ibn Kathir", "al-Biqa'i, Nazm al-Durar", "al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (617, 6527) and Muslim (1092, 2859)"]
+}
