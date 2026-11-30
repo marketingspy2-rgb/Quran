@@ -1,0 +1,23 @@
+/* English edition: the visitor journey (src/rihla.js): home question, welcome back, session, notebook, map, story end. */
+/* Arabic verses stay right to left */
+html[dir=ltr] #rihla [lang=ar]{direction:rtl;unicode-bidi:isolate;letter-spacing:0}
+html[dir=ltr] .rh-verse{text-align:right}
+html[dir=ltr] .rh-wmean b[lang=ar]{text-align:right;font-size:22px}
+/* the Saheeh International meaning under the session's verse (on the picture, so light text) */
+#rihla .v-en{display:block;direction:ltr;text-align:left;font-family:var(--body);font-weight:400;font-style:normal;font-size:15px;line-height:1.6;margin:10px 0 0;text-wrap:pretty}
+#rihla .v-en:empty{display:none}
+#rihla .v-en::before{content:"\201C"}
+#rihla .v-en::after{content:"\201D"}
+#rihla .rh-ven{color:rgba(255,255,255,.9);text-shadow:0 1px 10px rgba(0,0,0,.4)}
+/* English sentences are longer than the Arabic: a calmer size for the big lines */
+html[dir=ltr] .rh-ask-q, html[dir=ltr] .rh-deed{font-size:20px;line-height:1.55}
+html[dir=ltr] .rh-prose p{line-height:1.75}
+html[dir=ltr] .rh-sum{line-height:1.75}
+html[dir=ltr] .rh-need h2{font-size:24px}
+/* corner marks placed with a physical left in right to left */
+html[dir=ltr] .rh-x{left:auto;right:10px}
+html[dir=ltr] .rh-back-k{padding-right:36px}
+html[dir=ltr] .rh-surah.done::after{left:auto;right:6px}
+/* small spacing for the English line under the notebook search, and centred theme chips on the map */
+html[dir=ltr] #rihla .search + .rh-sub{margin-top:10px}
+html[dir=ltr] .rh-themes .chip{display:inline-flex;align-items:center}
