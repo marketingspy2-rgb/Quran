@@ -72,4 +72,6 @@
 ["'<p class=\"x-note\">غلطت فيها آخر مرة، وبتطلع لك في المراجعة.</p>'","'<p class=\"x-note\">You missed it last time, so it will come up in your review.</p>'"],
 ["${I.back}اللي قبلها</a>` : '<span></span>'}${next ? `<a class=\"btn ghost small\" href=\"#${s}/e/${next.id}\">اللي بعدها${I.next}</a>`","${I.back}Previous</a>` : '<span></span>'}${next ? `<a class=\"btn ghost small\" href=\"#${s}/e/${next.id}\">Next${I.next}</a>`"],
 ["const kit = { $, AR,","const kit = { SN, unitW, $, AR,"],
-["«${esc(x.q)}»","“${esc(x.q)}”"]]
+["«${esc(x.q)}»","“${esc(x.q)}”"],
+["link: `${s}/e/${id}`, src: [...new Set(e.src.map(x => x.n))].join('، '), id: 'x' + s + id,", "link: `${s}/e/${id}`, src: [...new Set(e.src.map(x => x.n))].join('; '), id: 'x' + s + id,"]
+]

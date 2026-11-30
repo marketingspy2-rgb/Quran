@@ -394,5 +394,18 @@
 [
 "  ['للمعلمين', ['teacher']],\n",
 ""
-]
+],
+["const storyCtx = s => ({ num: s.num, link: s.slug, label: 'من قصة سورة ' + s.name, src: 'قصة سورة ' + s.name });", "const storyCtx = s => ({ num: s.num, link: s.slug, label: 'From the story of Surah ' + s.name, src: 'The story of Surah ' + s.name });\n// English edition: a verse in a story is span.v with data-r (\"93:3\", \"2:1-2\"); its card shows the mushaf's Arabic and the Saheeh meaning.\nconst atOf = v => { const [S, A] = v.dataset.r.split(',')[0].split(':'); return { s: +S, a: A }; };"],
+["{ const v = n.matches && n.matches('.v[data-a]') ? n : n.querySelector && n.querySelector('.v[data-a]'); if (v) return v.dataset.a; }", "{ const v = n.matches && n.matches('.v[data-r]') ? n : n.querySelector && n.querySelector('.v[data-r]'); if (v) return atOf(v); }"],
+["cap: cap ? cap.textContent : '', a: verseNear(f.nextElementSibling),", "cap: cap ? cap.textContent : '', at: verseNear(f.nextElementSibling),"],
+["const ayahSpec = (s, v) => ({ k: 'verse', a: v.dataset.a, label: 'آية', num: s.num, link: s.slug, id: 'v' + v.dataset.a });", "const ayahSpec = (s, v) => ({ k: 'verse', at: atOf(v), label: 'Ayah', num: s.num, link: s.slug, id: 'v' + v.dataset.r });"],
+["chip.textContent = 'سلسلة جاهزة للنشر';", "chip.textContent = 'Ready-to-post series';"],
+["  const first = body.querySelector('.v[data-a]');", "  const first = body.querySelector('.v[data-r]');"],
+["frames.push({ k: 'title', label: 'قصة سورة ' + s.name, title: s.pg ? 'سورة ' + s.name + ' · صفحة ' + AR(s.pg) : s.title, text: s.sub, a: first ? first.dataset.a : null,", "frames.push({ k: 'title', label: 'The story of Surah ' + s.name, title: s.pg ? 'Surah ' + s.name + ' · page ' + s.pg : s.title, text: s.sub, at: first ? atOf(first) : null,"],
+["  body.querySelectorAll('p.ayah .v[data-a]').forEach(v => { if (v !== first && !mid.some(m => m.a === v.dataset.a)) mid.push({ ...ayahSpec(s, v), src: C.src }); });", "  body.querySelectorAll('.v[data-r]').forEach(v => { if (v.dataset.r !== first.dataset.r && !mid.some(m => m.id === 'v' + v.dataset.r)) mid.push({ ...ayahSpec(s, v), src: C.src }); });"],
+["frames.push({ k: 'end', label: 'آخر بطاقة', title: q && q.length <= 170 ? q : 'تبي القصة كاملة؟', text: 'القصة كاملة في «قصص السور». صوّر الرمز وكمّلها.',", "frames.push({ k: 'end', label: 'Last card', title: q && q.length <= 170 ? q : 'Want the whole story?', text: 'The whole story is in Surah Stories. Scan the code and keep reading.',"],
+["return { title: 'قصة ' + s.name + ' في ' + AR(frames.length) + ' ستوريات', frames,", "return { title: 'Surah ' + s.name + ' in ' + frames.length + ' cards', frames,"],
+["return { link: location.hash.slice(1), label: t ? 'من «' + t + '»' : 'من قصص السور', src: t ? '«' + t + '»، قصص السور' : 'قصص السور' };", "return { link: location.hash.slice(1), label: t ? 'From “' + t + '”' : 'From Surah Stories', src: t ? '“' + t + '”, Surah Stories' : 'Surah Stories' };"],
+["SHARE.open({ k: 'word', label: 'معنى كلمة', word, text, src,", "SHARE.open({ k: 'word', label: 'Word meaning', word, text, src,"],
+["    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;", "    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;\n    if ($('gCard')) { const s0 = bySlug[cur]; $('gCard').hidden = !HAS_SHARE; $('gCard').onclick = () => { closeGloss(); SHARE.open(s0 && s0.num === keys[0][0] ? ayahSpec(s0, el) : { k: 'verse', at: atOf(el), label: 'Ayah', num: keys[0][0], link: cur || location.hash.slice(1), id: 'v' + el.dataset.r }); }; }"]
 ]

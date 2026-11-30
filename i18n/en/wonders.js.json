@@ -34,4 +34,6 @@
 ["document.title = byId[rest].title + ' · عجائب القرآن'; }","document.title = byId[rest].title + ' · Wonders of the Qur\\'an'; }"],
 ["    const at = seq.indexOf(x), to = seq[at + (dx > 0 ? 1 : -1)];","    const at = seq.indexOf(x), to = seq[at + (dx < 0 ? 1 : -1)];"],
 ["to = e.key === 'ArrowLeft' ? seq[at + 1] : e.key === 'ArrowRight' ? seq[at - 1] : null;","to = e.key === 'ArrowRight' ? seq[at + 1] : e.key === 'ArrowLeft' ? seq[at - 1] : null;"],
-["<span class=\"wnh-k\">عجيبة اليوم</span>","<span class=\"wnh-k\">Today's wonder</span>"]]
+["<span class=\"wnh-k\">عجيبة اليوم</span>","<span class=\"wnh-k\">Today's wonder</span>"],
+["SHARE.open({ k: 'note', label: 'عجائب الإعجاز · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'عجائب الإعجاز، قصص السور',", "SHARE.open({ k: 'note', label: 'Wonders of the Qur\\'an · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'Wonders of the Qur\\'an, Surah Stories',"]
+]

@@ -1,0 +1,202 @@
+[
+[
+"const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);",
+"const AR = n => String(n);"
+],
+[
+"const FMT = { st: { w: 1080, h: 1920, n: 'ستوري', s: 'سناب · تيك توك · ستوري · واتساب' }, po: { w: 1080, h: 1350, n: 'بوست', s: 'انستغرام وإكس' }, sq: { w: 1080, h: 1080, n: 'مربع', s: 'أي مكان' } };\nconst APP_NAME = 'قصص السور';",
+"const FMT = { st: { w: 1080, h: 1920, n: 'Story', s: 'Snapchat · TikTok · Status · WhatsApp' }, po: { w: 1080, h: 1350, n: 'Post', s: 'Instagram and X' }, sq: { w: 1080, h: 1080, n: 'Square', s: 'Anywhere' } };\nconst APP_NAME = 'Surah Stories';"
+],
+[
+"let cfg = { name: n => 'سورة ' + n, toast: () => {} };",
+"let cfg = { name: n => 'Surah ' + n, toast: () => {} };"
+],
+[
+"const $ = id => document.getElementById(id);",
+"const $ = id => document.getElementById(id);\n// English edition: the card's own texts are English (left to right); a verse stays Arabic (right to left) with its\n// Saheeh International meaning under it. Verse tokens {{S:A|words}} and *transliterations* in the data become plain text.\nconst isAr = t => { const s = String(t || ''); return (s.match(/[\\u0600-\\u06FF]/g) || []).length > (s.match(/[A-Za-z]/g) || []).length; };\nconst clean = t => t == null ? t : String(t).replace(/\\{\\{[0-9:,\\-]+\\|([^{}]+)\\}\\}/g, '“$1”').replace(/\\*([^*\\s][^*\\n]{0,80}?)\\*/g, '$1').replace(/«/g, '“').replace(/»/g, '”');\nasync function meaning(s, a, b) {\n  try {\n    if (typeof SAHEEH === 'undefined') return '';\n    const v = await SAHEEH.surah(s); if (!v) return '';\n    const t = []; for (let k = a; k <= b; k++) if (v[k - 1]) t.push((b > a ? '(' + k + ') ' : '') + v[k - 1]);\n    const m = t.join(' ');\n    return m.length > 640 ? m.slice(0, 640).replace(/\\s\\S*$/, '') + ' …' : m;\n  } catch (e) { return ''; }\n}"
+],
+[
+"const refLabel = (s, a, b) => cfg.name(s) + ' ' + (a === b ? AR(a) : AR(a) + '–' + AR(b));",
+"const refLabel = (s, a, b) => 'Surah ' + cfg.name(s) + ' ' + s + ':' + (a === b ? a : a + '–' + b);"
+],
+[
+"  return { lines: out, ref: refLabel(V.s, ayat[0], ayat[ayat.length - 1]), flat };",
+"  return { lines: out, ref: refLabel(V.s, ayat[0], ayat[ayat.length - 1]), flat, from: ayat[0], to: ayat[ayat.length - 1] };"
+],
+[
+"  if (k) return loadImg('covers/' + k + '.webp');",
+"  if (k) return loadImg('../covers/' + k + '.webp');"
+],
+[
+"const linkOf = spec => location.origin + location.pathname + '#' + (spec.link || 'home');",
+"const linkOf = spec => location.origin + location.pathname + '#' + (spec.link || 'home');\nconst FONT = 'Vazirmatn, system-ui, sans-serif';"
+],
+[
+"      x.font = `${b.w} ${size}px Vazirmatn, system-ui, sans-serif`;",
+"      x.font = `${b.w} ${size}px ${FONT}`;\n      x.direction = b.rtl ? 'rtl' : 'ltr';"
+],
+[
+"  try { await Promise.all(['400', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Vazirmatn`, 'آب'))); } catch (e) {}",
+"  // both halves of the font: Latin for the card's English, Arabic for the verse\n  try { await Promise.all(['400', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Vazirmatn`, '\\u0622\\u0628 Ab'))); } catch (e) {}"
+],
+[
+"  x.direction = 'rtl'; x.textBaseline = 'alphabetic';",
+"  x.direction = 'ltr'; x.textBaseline = 'alphabetic';"
+],
+[
+"  // label + series counter\n  x.font = `700 ${Math.round(34 * u)}px Vazirmatn, sans-serif`;",
+"  // label (start side) + series counter (end side)\n  x.font = `700 ${Math.round(34 * u)}px ${FONT}`;"
+],
+[
+"    const lw = x.measureText(label).width + 44 * u, lh = 62 * u;\n    x.fillStyle = c3; rrect(x, R - lw, top - lh, lw, lh, lh / 2); x.fill();\n    x.fillStyle = '#141414'; x.textAlign = 'center'; x.fillText(label, R - lw / 2, top - lh / 2 + 12 * u);",
+"    x.direction = isAr(label) ? 'rtl' : 'ltr';\n    const lw = Math.min(inner * 0.72, x.measureText(label).width + 44 * u), lh = 62 * u;\n    x.fillStyle = c3; rrect(x, side, top - lh, lw, lh, lh / 2); x.fill();\n    x.fillStyle = '#141414'; x.textAlign = 'center'; x.fillText(label, side + lw / 2, top - lh / 2 + 12 * u, lw - 30 * u);\n    x.direction = 'ltr';"
+],
+[
+"  if (spec.ser) { x.textAlign = 'left'; x.fillStyle = 'rgba(255,255,255,.8)'; x.font = `700 ${Math.round(34 * u)}px Vazirmatn, sans-serif`; x.fillText(AR(spec.ser[0]) + ' من ' + AR(spec.ser[1]), side, top - 20 * u); }",
+"  if (spec.ser) { x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.8)'; x.font = `700 ${Math.round(34 * u)}px ${FONT}`; x.fillText(spec.ser[0] + ' of ' + spec.ser[1], R, top - 20 * u); }"
+],
+[
+"  // content blocks",
+"  // content blocks: English reads from the left, the verse (Arabic) from the right; the verse card centres both"
+],
+[
+"  if (spec.word) blocks.push({ text: spec.word, size: (sq ? 150 : 190) * u, w: 800, lh: 1.35, color: c3, gap: 26 * u });\n  if (spec.title) blocks.push({ text: spec.title, size: (spec.k === 'title' ? 96 : 66) * u, w: 800, lh: 1.42, color: '#fff', gap: 30 * u });\n  if (spec.k === 'verse' && V) blocks.push({ text: V.verseLines.join('\\n'), size: 78 * u, w: 700, lh: 1.85, color: c3, gap: 22 * u, center: true }, { text: V.ref, size: 34 * u, w: 600, lh: 1.5, color: 'rgba(255,255,255,.78)', gap: 40 * u, center: true });\n  if (spec.cap) blocks.push({ text: spec.cap, size: (sq ? 50 : 58) * u, w: 700, lh: 1.5, color: '#fff', gap: 28 * u });\n  if (spec.text) blocks.push({ text: spec.text, size: (sq ? 38 : 44) * u, w: 400, lh: 1.75, color: 'rgba(255,255,255,.9)', gap: 30 * u });\n  if (spec.k !== 'verse' && V) blocks.push({ text: V.verseLines.join('\\n'), size: 54 * u, w: 700, lh: 1.8, color: c3, gap: 10 * u }, { text: V.ref, size: 32 * u, w: 600, lh: 1.5, color: 'rgba(255,255,255,.72)', gap: 0 });",
+"  const T = (text, o) => ({ text, rtl: isAr(text), ...o });\n  if (spec.word) blocks.push(T(spec.word, { size: (sq ? 150 : 190) * u, w: 800, lh: 1.35, color: c3, gap: 26 * u }));\n  if (spec.title) blocks.push(T(spec.title, { size: (spec.k === 'title' ? 96 : 66) * u, w: 700, lh: 1.3, color: '#fff', gap: 30 * u }));\n  if (spec.k === 'verse' && V) {\n    blocks.push({ text: V.verseLines.join('\\n'), rtl: true, size: 78 * u, w: 700, lh: 1.85, color: c3, gap: 22 * u, center: true });\n    if (V.mean) blocks.push({ text: V.mean, size: 42 * u, w: 400, lh: 1.5, color: 'rgba(255,255,255,.92)', gap: 26 * u, center: true });\n    blocks.push({ text: V.ref, size: 34 * u, w: 600, lh: 1.5, color: 'rgba(255,255,255,.78)', gap: 40 * u, center: true });\n  }\n  if (spec.cap) blocks.push(T(spec.cap, { size: (sq ? 50 : 58) * u, w: 700, lh: 1.4, color: '#fff', gap: 28 * u }));\n  if (spec.text) blocks.push(T(spec.text, { size: (sq ? 38 : 44) * u, w: 400, lh: 1.55, color: 'rgba(255,255,255,.9)', gap: 30 * u }));\n  if (spec.k !== 'verse' && V) {\n    blocks.push({ text: V.verseLines.join('\\n'), rtl: true, size: 54 * u, w: 700, lh: 1.8, color: c3, gap: 10 * u });\n    if (V.mean) blocks.push({ text: V.mean, size: 34 * u, w: 400, lh: 1.5, color: 'rgba(255,255,255,.86)', gap: 12 * u });\n    blocks.push({ text: V.ref, size: 32 * u, w: 600, lh: 1.5, color: 'rgba(255,255,255,.72)', gap: 0 });\n  }"
+],
+[
+"    x.font = `${b.w} ${b.size}px Vazirmatn, system-ui, sans-serif`; x.fillStyle = b.color;\n    x.textAlign = b.center ? 'center' : 'right';\n    for (const l of b.lines) { y += b.size * b.lh; x.fillText(l, b.center ? W / 2 : R, y - b.size * (b.lh - 1) / 2 - b.size * 0.18); }",
+"    x.font = `${b.w} ${b.size}px ${FONT}`; x.fillStyle = b.color;\n    x.direction = b.rtl ? 'rtl' : 'ltr';\n    x.textAlign = b.center ? 'center' : b.rtl ? 'right' : 'left';\n    const X = b.center ? W / 2 : b.rtl ? R : side;\n    for (const l of b.lines) { y += b.size * b.lh; x.fillText(l, X, y - b.size * (b.lh - 1) / 2 - b.size * 0.18); }"
+],
+[
+"    y += b.gap;\n  }",
+"    y += b.gap;\n  }\n  x.direction = 'ltr';"
+],
+[
+"  // footer: source, app name, QR to the same place",
+"  // footer: source (start side), app name and QR to the same place (end side)"
+],
+[
+"  const hasQR = spec.qr !== false && drawQR(x, linkOf(spec), side, fy, qs);\n  x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = `800 ${Math.round(36 * u)}px Vazirmatn, sans-serif`;\n  const ax = side + (hasQR ? qs + 26 * u : 0);",
+"  const hasQR = spec.qr !== false && drawQR(x, linkOf(spec), R - qs, fy, qs);\n  x.textAlign = 'right'; x.fillStyle = '#fff'; x.font = `700 ${Math.round(36 * u)}px ${FONT}`;\n  const ax = R - (hasQR ? qs + 26 * u : 0);"
+],
+[
+"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`;\n  x.direction = 'ltr'; x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }\n  x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;\n  const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');",
+"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`;\n  x.fillText(location.host || 'qisas-app', ax, fy + 92 * u);\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`; x.fillText('Scan to keep reading', ax, fy + 128 * u); }\n  x.textAlign = 'left'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px ${FONT}`;\n  const src = spec.src ? (/^Source/.test(spec.src) ? spec.src : 'Source: ' + spec.src) : (V ? (V.mean ? 'Arabic: the mushaf · Meaning: Saheeh International' : 'Ayah text from the mushaf') : '');"
+],
+[
+"  srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));\n  if (spec.draft !== false) { x.fillStyle = 'rgba(255,255,255,.5)'; x.font = `400 ${Math.round(22 * u)}px Vazirmatn, sans-serif`; x.fillText('محتوى مسودة', R, fy + 44 * u + Math.min(3, srcLines.length) * 40 * u + 6 * u); }",
+"  srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, side, fy + 44 * u + i * 40 * u));\n  if (spec.draft !== false) { x.fillStyle = 'rgba(255,255,255,.5)'; x.font = `400 ${Math.round(22 * u)}px ${FONT}`; x.fillText('Draft content', side, fy + 44 * u + Math.min(3, srcLines.length) * 40 * u + 6 * u); }"
+],
+[
+"// Resolves the verse of a spec (mushaf text, chosen part) before drawing.",
+"// Resolves the verse of a spec (mushaf text, chosen part, its English meaning) before drawing."
+],
+[
+"  const s = { ...spec };",
+"  const s = { ...spec };\n  for (const k of ['label', 'title', 'text', 'cap', 'word', 'src']) if (s[k]) s[k] = clean(s[k]);"
+],
+[
+"      s.verseLines = t.lines; s.ref = t.ref; s.num = s.num || V.s; s.words = t.flat.length;",
+"      s.verseLines = t.lines; s.ref = t.ref; s.num = s.num || V.s; s.words = t.flat.length;\n      s.mean = await meaning(V.s, t.from, t.to);"
+],
+[
+"  const msg = specs.length > 1 ? `جهزنا ${AR(specs.length)} صور` : 'جهزنا الصورة';",
+"  const msg = specs.length > 1 ? `${specs.length} pictures ready` : 'Your picture is ready';"
+],
+[
+"      try { await navigator.share({ files: fs }); } catch (e) { if (e && e.name !== 'AbortError') cfg.toast('ما انفتحت المشاركة. جرّب «احفظ بالصور».'); }",
+"      try { await navigator.share({ files: fs }); } catch (e) { if (e && e.name !== 'AbortError') cfg.toast('Sharing didn’t open. Try “Save to photos”.'); }"
+],
+[
+"    cfg.toast(how === 'save' ? msg + ' ونزلت عندك' : msg + ' ونزلت عندك، انشرها من الصور');\n  } catch (e) { cfg.toast('ما قدرنا نجهز الصورة. جرّب مرة ثانية.'); }",
+"    cfg.toast(how === 'save' ? msg + ' and saved' : msg + ' and saved. Post from your photos');\n  } catch (e) { cfg.toast('We couldn’t make the picture. Try again.'); }"
+],
+[
+"  <button class=\"sh-sel\" id=\"shSel\" type=\"button\" hidden>${ICO}اعملها بطاقة</button>\n  <div class=\"sh-busy\" id=\"shBusy\" hidden><i></i>نجهز الصور…</div>`;",
+"  <button class=\"sh-sel\" id=\"shSel\" type=\"button\" hidden>${ICO}Make it a card</button>\n  <div class=\"sh-busy\" id=\"shBusy\" hidden><i></i>Making your pictures…</div>`;"
+],
+[
+"      wordChips = `<div class=\"sh-lbl\"><span>تبي جزء من الآية بس؟</span>${cur.part ? '<button class=\"sh-link\" type=\"button\" data-act=\"whole\">رجّع الآية كاملة</button>' : ''}</div>\n      <div class=\"sh-words\">${flat.map((z, i) => `${i && flat[i - 1].li !== z.li ? '<i class=\"sh-br\"></i>' : ''}<button type=\"button\" data-w=\"${i}\" aria-pressed=\"${i >= x && i <= y}\"${pend === i ? ' class=\"pend\"' : ''}>${esc(z.w)}</button>`).join('')}</div>\n      <p class=\"sh-help\">${pend !== null ? 'اضغط آخر كلمة تبيها.' : 'اضغط أول كلمة، بعدين آخر كلمة. اسم السورة ورقم الآية يبقون معها.'}</p>`;",
+"      wordChips = `<div class=\"sh-lbl\"><span>Just part of the ayah?</span>${cur.part ? '<button class=\"sh-link\" type=\"button\" data-act=\"whole\">Use the whole ayah</button>' : ''}</div>\n      <div class=\"sh-words\" lang=\"ar\" dir=\"rtl\">${flat.map((z, i) => `${i && flat[i - 1].li !== z.li ? '<i class=\"sh-br\"></i>' : ''}<button type=\"button\" data-w=\"${i}\" aria-pressed=\"${i >= x && i <= y}\"${pend === i ? ' class=\"pend\"' : ''}>${esc(z.w)}</button>`).join('')}</div>\n      <p class=\"sh-help\">${pend !== null ? 'Now tap the last word you want.' : 'Tap the first word, then the last. The surah name and ayah number stay with it, and the meaning shown is of the whole ayah.'}</p>`;"
+],
+[
+"  openSheet(`<h2 class=\"sh-h\" id=\"shH\">بطاقة جاهزة</h2>",
+"  openSheet(`<h2 class=\"sh-h\" id=\"shH\">Your card is ready</h2>"
+],
+[
+"    <div class=\"sh-lbl\"><span>وين بتنشرها؟</span></div>",
+"    <div class=\"sh-lbl\"><span>Where will you post it?</span></div>"
+],
+[
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share\">${ICO}شاركها</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add\"${inColl ? ' disabled' : ''}>${inColl ? 'في مجموعتك' : '＋ أضف لمجموعتي'}</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save\">احفظ بالصور</button>\n      ${cur.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"text\">شاركها كنص</button>' : ''}",
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share\">${ICO}Share it</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add\"${inColl ? ' disabled' : ''}>${inColl ? 'In your collection' : '＋ Add to my collection'}</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save\">Save to photos</button>\n      ${cur.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"text\">Share as text</button>' : ''}"
+],
+[
+"    <p class=\"sh-note\">نص الآية ورقمها والمصدر واسم التطبيق ثابتين في البطاقة. والرمز يفتح نفس المكان في التطبيق.</p>`);",
+"    <p class=\"sh-note\">The ayah text, its number, the source and the app name always stay on the card. The code opens the same place in the app.</p>`);"
+],
+[
+"  b.innerHTML = `${ICO}<span>مجموعتي (${AR(n)})</span>`;",
+"  b.innerHTML = `${ICO}<span>My collection (${n})</span>`;"
+],
+[
+"  openSheet(`<h2 class=\"sh-h\" id=\"shH\">مجموعتي</h2>\n    ${n ? `<p class=\"sh-sub\">${AR(n)} ${n > 10 || n < 3 ? 'بطاقة' : 'بطاقات'}. رتّبها مثل ما تبيها تطلع، وانشرها مرة وحدة.</p>\n    <div class=\"sh-grid\">${st.coll.map((s, i) => `<div class=\"sh-it\"><span class=\"sh-ord\">${AR(i + 1)}</span><div class=\"sh-th\" data-th=\"${i}\"></div>\n      <div class=\"sh-ctl\"><button type=\"button\" data-mv=\"${i}\" data-d=\"-1\" aria-label=\"قدّمها\">→</button><button type=\"button\" data-rm=\"${i}\">شيل</button><button type=\"button\" data-mv=\"${i}\" data-d=\"1\" aria-label=\"أخّرها\">←</button></div></div>`).join('')}</div>\n    <div class=\"sh-lbl\"><span>المقاس للكل</span></div>",
+"  openSheet(`<h2 class=\"sh-h\" id=\"shH\">My collection</h2>\n    ${n ? `<p class=\"sh-sub\">${n} ${n === 1 ? 'card' : 'cards'}. Put them in the order you want them to go out, then post them in one go.</p>\n    <div class=\"sh-grid\">${st.coll.map((s, i) => `<div class=\"sh-it\"><span class=\"sh-ord\">${i + 1}</span><div class=\"sh-th\" data-th=\"${i}\"></div>\n      <div class=\"sh-ctl\"><button type=\"button\" data-mv=\"${i}\" data-d=\"-1\" aria-label=\"Move earlier\">←</button><button type=\"button\" data-rm=\"${i}\">Remove</button><button type=\"button\" data-mv=\"${i}\" data-d=\"1\" aria-label=\"Move later\">→</button></div></div>`).join('')}</div>\n    <div class=\"sh-lbl\"><span>Size for all</span></div>"
+],
+[
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share-all\">${ICO}انشرها كلها (${AR(n)})</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-all\">احفظها بالصور</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"clear\">فضّ المجموعة</button>",
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share-all\">${ICO}Post them all (${n})</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-all\">Save to photos</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"clear\">Clear the collection</button>"
+],
+[
+"    <p class=\"sh-note\">في الستوري تنزل وحدة ورا الثانية بنفس الترتيب. المجموعة محفوظة في جهازك بس.</p>`\n    : `<p class=\"sh-empty\">ما فيه بطاقات للحين. اضغط «بطاقة» جنب أي آية أو صورة أو لطيفة، أو ظلّل أي كلام وبيطلع لك زر «اعملها بطاقة».</p>`}`);",
+"    <p class=\"sh-note\">As stories, they go up one after another in this order. Your collection is kept on this device only.</p>`\n    : `<p class=\"sh-empty\">No cards yet. Tap “Card” next to any ayah, picture or gem, or highlight any text and a “Make it a card” button shows up.</p>`}`);"
+],
+[
+"  openSheet(`<p class=\"sh-k\">سلسلة جاهزة من القصة</p><h2 class=\"sh-h\" id=\"shH\">${esc(S.title)}</h2>\n    <p class=\"sh-sub\">${AR(n)} بطاقات بالترتيب، من القصة نفسها. شيل اللي ما تبيه، وانشر الباقي مرة وحدة.</p>\n    <div class=\"sh-strip\">${S.frames.map((f, i) => `<div class=\"sh-fr${S.off.has(i) ? ' off' : ''}\"><span class=\"sh-ord\">${AR(i + 1)}</span><div class=\"sh-th\" data-sf=\"${i}\"></div><button class=\"sh-inc\" type=\"button\" data-inc=\"${i}\" aria-pressed=\"${!S.off.has(i)}\">${S.off.has(i) ? 'رجّعها' : '✓ معها'}</button></div>`).join('')}</div>\n    <div class=\"sh-lbl\"><span>تنشرها وين؟</span></div>\n    <div class=\"sh-chips\"><button class=\"sh-chip\" type=\"button\" data-sfmt=\"st\" aria-pressed=\"${S.fmt === 'st'}\">ستوريات ورا بعض<small>سناب · تيك توك · انستغرام · واتساب</small></button><button class=\"sh-chip\" type=\"button\" data-sfmt=\"po\" aria-pressed=\"${S.fmt === 'po'}\">بوست كاروسيل<small>انستغرام، تسحب يمين</small></button></div>",
+"  openSheet(`<p class=\"sh-k\">A ready series from the story</p><h2 class=\"sh-h\" id=\"shH\">${esc(clean(S.title))}</h2>\n    <p class=\"sh-sub\">${n} cards in order, from the story itself. Drop the ones you don't want and post the rest in one go.</p>\n    <div class=\"sh-strip\">${S.frames.map((f, i) => `<div class=\"sh-fr${S.off.has(i) ? ' off' : ''}\"><span class=\"sh-ord\">${i + 1}</span><div class=\"sh-th\" data-sf=\"${i}\"></div><button class=\"sh-inc\" type=\"button\" data-inc=\"${i}\" aria-pressed=\"${!S.off.has(i)}\">${S.off.has(i) ? 'Put back' : '✓ In'}</button></div>`).join('')}</div>\n    <div class=\"sh-lbl\"><span>Where will you post them?</span></div>\n    <div class=\"sh-chips\"><button class=\"sh-chip\" type=\"button\" data-sfmt=\"st\" aria-pressed=\"${S.fmt === 'st'}\">Stories, one after another<small>Snapchat · TikTok · Instagram · WhatsApp</small></button><button class=\"sh-chip\" type=\"button\" data-sfmt=\"po\" aria-pressed=\"${S.fmt === 'po'}\">Carousel post<small>Instagram, swipe through</small></button></div>"
+],
+[
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share-series\"${on.length ? '' : ' disabled'}>${ICO}انشر الـ${AR(on.length)} مرة وحدة</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add-series\"${on.length ? '' : ' disabled'}>أضفها لمجموعتي</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-series\"${on.length ? '' : ' disabled'}>احفظها بالصور</button>\n      ${S.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"link\">انسخ رابط القصة</button>' : ''}",
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share-series\"${on.length ? '' : ' disabled'}>${ICO}${on.length === 1 ? 'Post it' : `Post all ${on.length} in one go`}</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add-series\"${on.length ? '' : ' disabled'}>Add to my collection</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-series\"${on.length ? '' : ' disabled'}>Save to photos</button>\n      ${S.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"link\">Copy the story link</button>' : ''}"
+],
+[
+"  if (st.coll.length >= MAX) { cfg.toast(`المجموعة فيها ${AR(MAX)}، شارك أو شيل منها أول`); return false; }",
+"  if (st.coll.length >= MAX) { cfg.toast(`Your collection already has ${MAX} cards. Share or remove some first`); return false; }"
+],
+[
+"    case 'text': { const p = cur.plain; try { if (navigator.share) await navigator.share(p); else { await navigator.clipboard.writeText(p.text + (p.url ? '\\n' + p.url : '')); cfg.toast('نسخناه، الصقه وين ما تبي'); } } catch (err) {} break; }\n    case 'add': if (add({ ...cur, id: cur.id || 'c' + Date.now() })) { cfg.toast('انضافت لمجموعتك. كمّل وجمّع غيرها'); close(); } break;",
+"    case 'text': { const p = cur.plain; try { if (navigator.share) await navigator.share(p); else { await navigator.clipboard.writeText(p.text + (p.url ? '\\n' + p.url : '')); cfg.toast('Copied. Paste it wherever you like'); } } catch (err) {} break; }\n    case 'add': if (add({ ...cur, id: cur.id || 'c' + Date.now() })) { cfg.toast('Added to your collection. Keep collecting'); close(); } break;"
+],
+[
+"    case 'clear': if (t.dataset.sure) { st.coll = []; save(); pill(); openColl(); } else { t.dataset.sure = '1'; t.textContent = 'متأكد؟ اضغط مرة ثانية'; } break;",
+"    case 'clear': if (t.dataset.sure) { st.coll = []; save(); pill(); openColl(); } else { t.dataset.sure = '1'; t.textContent = 'Sure? Tap again'; } break;"
+],
+[
+"    case 'add-series': { let n = 0; for (const f of seriesSpecs()) if (add(f)) n++; cfg.toast(n ? `انضافت ${AR(n)} بطاقات لمجموعتك` : 'موجودة في مجموعتك'); break; }\n    case 'link': { const p = series.plain; try { if (navigator.share) await navigator.share(p); else { await navigator.clipboard.writeText(p.url); cfg.toast('انتسخ الرابط'); } } catch (err) {} break; }",
+"    case 'add-series': { let n = 0; for (const f of seriesSpecs()) if (add(f)) n++; cfg.toast(n ? `Added ${n} ${n === 1 ? 'card' : 'cards'} to your collection` : 'Already in your collection'); break; }\n    case 'link': { const p = series.plain; try { if (navigator.share) await navigator.share(p); else { await navigator.clipboard.writeText(p.url); cfg.toast('Link copied'); } } catch (err) {} break; }"
+],
+[
+"  }, 220);\n}",
+"  }, 220);\n}\n// English edition: a verse in English prose (span.v with data-r, e.g. \"93:3\" or \"2:1-2\") becomes a card of the whole\n// ayah(s): the mushaf's Arabic with the Saheeh International meaning."
+],
+[
+"  const v = node.closest('.v[data-a]');",
+"  const v = node.closest('.v[data-r]');"
+],
+[
+"    const all = v.textContent.split(/\\s+/).filter(Boolean), pick = txt.split(/\\s+/).filter(Boolean);\n    const key = w => w.replace(/[^ء-ي]/g, '');\n    let at = all.findIndex((w, i) => pick.every((p, k) => all[i + k] && key(all[i + k]) === key(p)));\n    if (at < 0) at = all.findIndex(w => key(w) === key(pick[0]));\n    const part = at >= 0 && pick.length < all.length ? [at, Math.min(all.length - 1, at + pick.length - 1)] : null;\n    return { k: 'verse', a: v.dataset.a, part, label: 'آية', num: ctx.num, link: ctx.link, id: 'v' + v.dataset.a + (part ? '-' + part : '') };",
+"    const [S, A] = v.dataset.r.split(',')[0].split(':');\n    return { k: 'verse', at: { s: +S, a: A }, label: 'Ayah', num: ctx.num || +S, link: ctx.link, id: 'v' + v.dataset.r };"
+],
+[
+"  return { k: 'quote', label: ctx.label || 'من التطبيق', text: txt.length > 420 ? txt.slice(0, 420).replace(/\\s\\S*$/, '') + '…' : txt, src: ctx.src || '', num: ctx.num, link: ctx.link || location.hash.slice(1) };",
+"  return { k: 'quote', label: ctx.label || 'From the app', text: txt.length > 420 ? txt.slice(0, 420).replace(/\\s\\S*$/, '') + '…' : txt, src: ctx.src || '', num: ctx.num, link: ctx.link || location.hash.slice(1) };"
+],
+[
+"  b.innerHTML = ICO + '<span>بطاقة</span>'; b._card = make;",
+"  b.innerHTML = ICO + '<span>Card</span>'; b._card = make;"
+],
+[
+"  const cut = t.slice(0, n), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('؟ '), cut.lastIndexOf('! '));",
+"  const cut = t.slice(0, n), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));"
+]
+]

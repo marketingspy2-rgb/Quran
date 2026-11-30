@@ -274,5 +274,6 @@
 [
 "  <div class=\"rh-jlinks\"><a href=\"#khareeta\"><b>خريطتك</b><small>١١٤ سورة، تتلوّن على قد ما عشت معها</small></a><a href=\"#daftar\"><b>دفتر تدبري</b><small>كل اللي كتبته في مكان واحد</small></a></div>\n",
 ""
-]
+],
+["<button class=\"btn ghost small\" id=\"gCard\" type=\"button\" hidden>اعملها بطاقة</button>", "<button class=\"btn ghost small\" id=\"gCard\" type=\"button\" hidden>Make it a card</button>"]
 ]
