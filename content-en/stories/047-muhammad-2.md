@@ -68,7 +68,7 @@ Read it again. Slowly.
 
 {{47:24|or are there locks upon [their] hearts}}. Or do their hearts have locks on them?
 
-Notice the word: *aqfaluha* (أقفالها), "their locks," not just *aqfal*, "locks." Saheeh International shows this with "[their]." Ibn 'Ashur says this attaching of the locks to the hearts shows that the locks belong to these hearts in particular and cling to them. In other words, each heart has a lock made to its own measure: its own turning away and heedlessness made it, and Allah locked it as a punishment.
+Notice the word: *aqfaluha* (أقفالها), "their locks," not just *aqfal*, "locks." Saheeh International shows this with "[their]." Ibn 'Ashur says this attaching of the locks to the hearts shows that the locks belong to these hearts in particular and cling to them. And he says this shows that these hearts are "hard." And the lock didn't come from nowhere: its cause was their turning away, and Allah locked them as a punishment.
 
 And al-Sa'di says what would have happened if they had reflected on it: "For if they had reflected on it, it would have guided them to every good, and warned them against every evil, and filled their hearts with faith and their inner selves with certainty."
 
@@ -84,7 +84,7 @@ And Ibn Kathir says about these hearts: "So they are sealed shut; nothing of its
 
 ## The young man from Yemen
 
-And there's a short story Ibn Kathir reports from al-Tabari, from 'Urwah ibn al-Zubayr.
+And there's a short story Ibn Kathir reports from al-Tabari, from 'Urwah ibn al-Zubayr, and it is a *mursal* narration ('Urwah was one of the Successors and was not present for the story).
 
 One day the Prophet ﷺ recited this ayah. And a young man from Yemen said: "Rather, they have their locks on them, until Allah, the Mighty and Majestic, opens them or releases them."
 
@@ -218,7 +218,7 @@ Think about it. Money exposes the heart. If you want to know what's in your hear
 
 And the last sentence: {{47:38|And if you turn away, He will replace you with another people}}.
 
-And who are they? Ibn Kathir reports a narration that the Companions asked the Prophet ﷺ, "and he struck his hand on the shoulder of Salman the Persian and then said: 'This man and his people. And if the religion were at the Pleiades, men from Persia would reach it.'"
+And who are they? Ibn Kathir reports a narration, whose chain the hadith scholars have criticized, that the Companions asked the Prophet ﷺ, "and he struck his hand on the shoulder of Salman the Persian and then said: 'This man and his people. And if the religion were at the Pleiades, men from Persia would reach it.'"
 
 The religion doesn't need you. You need it. And if you leave it, Allah will bring others in your place.
 

@@ -91,6 +91,8 @@ And this is a warning for us today. There are jokes that spread around, with moc
 
 But al-Sa'di goes on: "And that repentance is accepted for every sin, even if it is enormous."
 
+And this is a general ruling on the act. As for judging a specific person, that has conditions and preventing factors that the people of knowledge weigh up, not just anyone.
+
 ## Of one another
 
 {{9:67|The hypocrite men and hypocrite women are of one another. They enjoin what is wrong and forbid what is right and close their hands. They have forgotten Allah, so He has forgotten them [accordingly]. Indeed, the hypocrites - it is they who are the defiantly disobedient}}
@@ -255,5 +257,6 @@ In the next episode: people with a real excuse. They couldn't go out, and they w
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The words of Ibn 'Abbas on striving against the disbelievers and the hypocrites: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 
 </details>

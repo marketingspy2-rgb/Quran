@@ -14,7 +14,7 @@ And he says that the clearest thing that represents this meaning is the story of
 
 And so it was with Quraysh, the tribe that ruled Makkah. The Qur'an was clear to them; they knew it wasn't the words of a human being. And even so, they denied it.
 
-And al-Biqa'i also says that the word *al-hijr* itself carries the meaning of enclosing and gathering in. Like a stone wall that surrounds something and protects it. And the whole surah is about a Qur'an that is preserved, surrounded by protection on every side.
+And al-Biqa'i also says that the word *al-hijr* itself carries the meaning of enclosing and gathering in. And he says its spirit is "the enclosing that sets what is enclosed apart from everything else, with no confusion at all." In other words, like a wall that surrounds something and sets it apart from everything else. And that is exactly the aim of the surah: a Qur'an that gathers the truth, clear, never confused with anything else.
 
 ## A Book and a Qur'an
 

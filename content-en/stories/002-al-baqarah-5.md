@@ -222,7 +222,7 @@ Even Abraham says: {{2:128|and accept our repentance}}.
 
 {{2:129|Our Lord, and send among them a messenger from themselves who will recite to them Your verses and teach them the Book and wisdom and purify them}}.
 
-And this supplication was answered thousands of years later. Muhammad ﷺ, from the descendants of Ishmael. In the very same valley.
+And this supplication was answered long centuries later. Muhammad ﷺ, from the descendants of Ishmael. In the very same valley.
 
 Remember Ali 'Imran? {{3:164|Certainly did Allah confer [great] favor upon the believers when He sent among them a Messenger from themselves}}. That is the answer.
 

@@ -104,7 +104,7 @@ And here Pharaoh's wife comes in. Al-Sa'di names her: "Asiyah bint Muzahim." And
 
 And she said: {{28:9|[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son}}.
 
-And Ibn Kathir mentions that Pharaoh answered her: "For you, yes; but for me, no."
+And Ibn Kathir reports a narration (from the "Hadith of the Trials" (*hadith al-futun*), which he considers to stop at Ibn 'Abbas and to seem to come from the reports of the People of the Book) that Pharaoh answered her: "For you, yes; but for me, no."
 
 And Ibn Kathir says: "And so it was: Allah guided her through him, and Allah destroyed him at his hands."
 

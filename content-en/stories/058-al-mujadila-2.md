@@ -20,7 +20,7 @@ Ibn Kathir reports from Qatadah that this ayah "came down about the gatherings o
 
 "They would hold on tightly to their seats." In other words, they were stingy with their places. Everyone held on to his spot and didn't want to move. And you can't really blame them. The spot was close to the Prophet ﷺ, and who would want to give that up?
 
-There's also a report Ibn Kathir passes on from Muqatil ibn Hayyan, that the ayah came down on a Friday. Some of the people of Badr (the Companions who fought in the first great battle of Islam) arrived, stood there, greeted everyone, and waited for someone to make room for them. And nobody moved.
+There's also a report Ibn Kathir passes on from Muqatil ibn Hayyan, without a connected chain, that the ayah came down on a Friday. Some of the people of Badr (the Companions who fought in the first great battle of Islam) arrived, stood there, greeted everyone, and waited for someone to make room for them. And nobody moved.
 
 So the ayah came: when you are told to make space, make space.
 
@@ -30,7 +30,7 @@ Al-Sa'di says: "The reward is of the same kind as the deed: whoever makes space,
 
 You move over a single hand's width in a gathering. And Allah makes things roomy for you. Where? The ayah didn't say. Maybe in your provision. Maybe in your chest. Maybe in your grave. Maybe in Paradise. You gave a little bit of a seat, and Allah gives you a roominess whose limits you don't know.
 
-Al-Sa'di says something else important: "And that does not harm the one who makes space in the slightest." In other words, you haven't lost anything. You shifted a little, and that's it. But your brother found a place.
+Al-Sa'di says something else important: "And that does not harm the one sitting in the slightest." In other words, you haven't lost anything. You shifted a little, and that's it. But your brother found a place.
 
 The Prophet ﷺ said, in a hadith (a report of the Prophet's words) found in both Sahih al-Bukhari and Sahih Muslim and quoted by Ibn Kathir: "A man should not make another man get up from his seat and then sit in it; rather, make space and spread out."
 
@@ -84,7 +84,7 @@ So what happened after that? Ibn Kathir reports from Ibn 'Abbas: "When He said t
 
 Except one.
 
-'Ali ibn Abi Talib. Ibn Kathir reports from him, through the narration of Mujahid, that he said: "There is an ayah in the Book of Allah, the Mighty and Majestic, that no one acted on before me and no one will act on after me. I had a dinar (a gold coin), so I changed it for ten dirhams (silver coins), and whenever I consulted the Messenger of Allah ﷺ privately, I gave a dirham in charity."
+'Ali ibn Abi Talib. Ibn Kathir reports from him, through the narration of Mujahid (its chain is weak and broken, but the core of the report, that 'Ali alone acted on the ayah, is narrated through more than one route), that he said: "There is an ayah in the Book of Allah, the Mighty and Majestic, that no one acted on before me and no one will act on after me. I had a dinar (a gold coin), so I changed it for ten dirhams (silver coins), and whenever I consulted the Messenger of Allah ﷺ privately, I gave a dirham in charity."
 
 Imagine. 'Ali had one single dinar. He changed it for ten dirhams. And every time he wanted to speak to the Prophet ﷺ, he put down a dirham in charity. Because he didn't want to miss out on talking with the Prophet ﷺ.
 

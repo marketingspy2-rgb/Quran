@@ -290,5 +290,7 @@ In the next episode, we begin Surah At-Tawbah. The only surah that does not begi
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and its link with Surah At-Tawbah: al-Biqa'i, Nazm al-Durar.
+- The descendants who believed in Moses: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- The repentance of the people of Jonah before the punishment came down: al-Qurtubi, al-Jami' li-Ahkam al-Qur'an; and Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 
 </details>

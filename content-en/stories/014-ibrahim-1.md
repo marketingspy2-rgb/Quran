@@ -175,5 +175,6 @@ In the next episode, the disbelievers threaten the messengers with expulsion. An
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the reason for its name: al-Biqa'i, Nazm al-Durar.
+- The plural "darknesses" and the singular "light": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 
 </details>

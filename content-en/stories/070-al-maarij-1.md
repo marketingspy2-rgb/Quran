@@ -14,7 +14,7 @@ Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says the surah
 
 {{70:1|A supplicant asked for a punishment bound to happen}}.
 
-Who is this supplicant? Ibn Kathir reports from Ibn 'Abbas that he was "al-Nadr ibn al-Harith ibn Kaladah." And Ibn Kathir reports from Mujahid that "a supplicant asked" means "a caller called for a punishment bound to happen," and that this is what they said: {{8:32|O Allah, if this should be the truth from You, then rain down upon us stones from the sky or bring us a painful punishment}}. And al-Sa'di says it was "when al-Nadr ibn al-Harith of Quraysh, or another of those who denied, called for it." And in the two Sahihs (al-Bukhari and Muslim) it is reported that Abu Jahl said this prayer too.
+Who is this supplicant? Ibn Kathir reports from Ibn 'Abbas that he was "al-Nadr ibn al-Harith ibn Kaladah." And Ibn Kathir reports from Mujahid that "a supplicant asked" means "a caller called for a punishment bound to happen," and that this is what they said: {{8:32|O Allah, if this should be the truth from You, then rain down upon us stones from the sky or bring us a painful punishment}}. And al-Sa'di says it was "when al-Nadr ibn al-Harith of Quraysh, or another of the idol-worshippers, called for it." And in the two Sahihs (al-Bukhari and Muslim) it is reported that Abu Jahl said this prayer too.
 
 Stop at this prayer for a moment. A man says: O Lord, if this religion is the truth, kill me. He didn't say: if it's the truth, guide me to it. He said: punish me. As if he's so sure it isn't the truth that he's issuing a challenge.
 
@@ -32,7 +32,7 @@ And "owner of the ways of ascent," *dhi al-ma'arij*. Here the surah answers the 
 
 The angels and the Spirit ascend to Him. As for the Spirit, al-Muyassar says it is Gabriel (Jibril). And al-Sa'di mentions a second possibility: that it is "a general noun covering all souls, the righteous and the wicked, and this is at the time of death."
 
-And al-Sa'di describes something that makes your heart tremble. He says that when the believer dies, his soul ascends, "and permission is given to them from one heaven to the next," "and it greets its Lord and gives Him salaam, and is granted nearness to Him, and rejoices at coming close to Him." And "as for the souls of the wicked, they ascend, and when they reach the heaven they ask permission, but permission is not given to them, and they are returned to the earth."
+And al-Sa'di describes something that makes your heart tremble. He says that when the believer dies, his soul ascends, "and permission is given to it from one heaven to the next," "and it greets its Lord and gives Him salaam, and is granted nearness to Him, and rejoices at coming close to Him." And "as for the souls of the wicked, they ascend, and when they reach the heaven they ask permission, but permission is not given to them, and they are returned to the earth."
 
 Imagine a soul reaching the gate of heaven, and asking permission to enter, and being told: no. Go back.
 
@@ -60,7 +60,7 @@ And Noah (peace be upon him), in the previous surah, said: {{71:5|My Lord, indee
 
 And this ayah is the heart of our question. They see it as far off. And Allah sees it as near.
 
-Why do they see it as far off? Al-Sa'di says that "their state is the state of one who denies it, one who has been overcome by wretchedness and intoxication, until everything ahead of him, the Resurrection and the raising up, has grown distant." In other words, like a drunk man who can't see what's right in front of him.
+Why do they see it as far off? Al-Sa'di says that "their state is the state of one who denies it, or of one who has been overcome by wretchedness and intoxication, until everything ahead of him, the Resurrection and the raising up, has grown distant." In other words, like a drunk man who can't see what's right in front of him.
 
 And why does Allah see it as near? Al-Sa'di: "Because He is gentle, forbearing, He does not hasten, and He knows that it must come to be, and everything that is coming is near."
 

@@ -18,7 +18,7 @@ Like the student whose results come out, and he's got full marks, and he runs ar
 
 And al-Sa'di says he says it "out of joy and delight, and loving for creation to see the honor Allah has graced him with."
 
-And there's something lovely Ibn Kathir reports from Abu 'Uthman. He says the believer "is given his record under a covering from Allah, and he reads his bad deeds, and every time he reads a bad deed his color changes, until he passes on to his good deeds and reads them, and his color comes back to him. Then he looks, and his bad deeds have been changed into good deeds. He said: and at that point he says: {{69:19|Here, read my record}}."
+And there's something lovely Ibn Kathir reports from Abu 'Uthman, one of the Successors, through the chain of Ibn Abi Hatim. He says the believer "is given his record under a covering from Allah, and he reads his bad deeds, and every time he reads a bad deed his color changes, until he passes on to his good deeds and reads them, and his color comes back to him. Then he looks, and his bad deeds have been changed into good deeds. He said: and at that point he says: {{69:19|Here, read my record}}."
 
 Even the believer has bad deeds; he reads them, and he's afraid, and his color changes. And Abu 'Uthman says that afterwards he finds them changed into good deeds, and that is Allah's promise about the one who repents, believes and does righteous deeds: {{25:70|For them Allah will replace their evil deeds with good}}. And here he runs with joy.
 
@@ -86,7 +86,7 @@ The first: {{69:33|he did not used to believe in Allah, the Most Great}}.
 
 And the second: {{69:34|Nor did he encourage the feeding of the poor}}. And pay attention: it didn't say "he didn't feed the poor." It said "he did not encourage," meaning he didn't even urge anyone else to feed them. He didn't give charity, and he didn't tell anyone else to give charity either.
 
-And here al-Sa'di states a principle that sums up the whole religion: "That is because the axis of happiness and its material are two things: sincerity to Allah, whose root is faith in Allah, and kindness to creation in every form of kindness." And he says of this person: "And these have neither sincerity nor kindness."
+And here al-Sa'di states a principle that sums up the whole religion: "That is because the axis of happiness and its material are two things: sincerity to Allah, whose root is faith in Allah, and kindness to creation in the forms of kindness, among the greatest of which is relieving the dire need of the needy by feeding them." And he says of this person: "And these have neither sincerity nor kindness."
 
 And Ibn Kathir says the same thing: "For Allah has a right over His servants that they single Him out in worship and associate nothing with Him, and the servants have over one another the right of kindness."
 
@@ -94,7 +94,7 @@ And remember Al-Muddaththir? The people of the Fire said: {{74:43-44|We were not
 
 {{69:35-36|So there is not for him here this Day any devoted friend Nor any food except from the discharge of wounds}}.
 
-He has no relative and no friend to intercede for him. And here al-Sa'di mentions: {{40:18|For the wrongdoers there will be no devoted friend and no intercessor [who is] obeyed}}. And reflect: in this world he didn't even urge anyone to feed the poor, and today no one can help him. And his food is *ghislin*, "the discharge of wounds." Ibn Kathir reports from Qatadah: "It is the worst food of the people of the Fire." And al-Muyassar says: "of the pus of the people of the Fire."
+He has no relative and no friend to intercede for him. And here al-Sa'di cites the ayah from Ghafir: {{40:18|For the wrongdoers there will be no devoted friend and no intercessor [who is] obeyed}}. And reflect: in this world he didn't even urge anyone to feed the poor, and today no one can help him. And his food is *ghislin*, "the discharge of wounds." Ibn Kathir reports from Qatadah: "It is the worst food of the people of the Fire." And al-Muyassar says: "of the pus of the people of the Fire."
 
 {{69:37|None will eat it except the sinners}}.
 

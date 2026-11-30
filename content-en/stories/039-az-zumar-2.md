@@ -104,7 +104,7 @@ And Ibn Kathir mentions that this ayah is one of the ayahs that Abu Bakr al-Sidd
 
 And {{39:31|Then indeed you, on the Day of Resurrection, before your Lord, will dispute}}. In other words, every disagreement between you in this world will be settled there.
 
-And Ibn Kathir mentions the hadith of Abu Dharr: the Prophet ﷺ saw two sheep butting each other. He said: "Do you know what they are butting each other over, Abu Dharr?" He said: No. He said: "But Allah knows, and He will judge between them."
+And Ibn Kathir mentions, from the Musnad of Ahmad, a hadith narrated from Abu Dharr that the Prophet ﷺ saw two sheep butting each other. He said: "Do you know what they are butting each other over, Abu Dharr?" He said: No. He said: "But Allah knows, and He will judge between them."
 
 Even the animals. Even a butt of the head between two sheep. Allah knows about it, and He will judge it.
 
@@ -182,7 +182,7 @@ And we saw two people: one who lied and called the truth a lie, and one who was 
 
 And all of it comes back to the same word: sincerity. When your Lord is One, your heart opens wide, you are at rest, and you accept the truth from anyone at all.
 
-The next episode has an ayah about which 'Ali (may Allah be pleased with him) said: "There is no ayah in the Qur'an broader than this ayah." But before it, we'll see something that happens to you every night without your noticing. A little death.
+The next episode has an ayah about which 'Ali (may Allah be pleased with him) is reported to have said: "There is no ayah in the Qur'an broader than this ayah." But before it, we'll see something that happens to you every night without your noticing. A little death.
 
 <details>
 <summary>Sources</summary>
@@ -190,5 +190,6 @@ The next episode has an ayah about which 'Ali (may Allah be pleased with him) sa
 - "Grown wide enough to receive Allah's rulings and act on them, opened up, content and delighted, with clear insight into its affair," the distinction in the meaning of *mutashabih* and "in beauty, harmony and freedom from contradiction," the comparison of the meanings to "water for watering trees" and "to hearts what water is for watering trees," al-Sa'di's method in his tafsir, "because of the alarming warning and threat in it," "at the mention of hope and encouragement," "So what do you think the state of this man is with these quarreling partners?!", "He has come to know what his master wants, and complete rest has come to him," "He calls on this one, then he calls on that one, so you see him never settling down," "So he is in the most complete rest and the most perfect tranquility," "Because a person may bring the truth...", "His truthfulness shows his knowledge and his fairness, and his believing it shows his humility and his lack of arrogance," "So the One in whose hand alone sufficiency lies is my sufficiency...", and "You are only a conveyor, delivering to them what you were commanded": al-Sa'di.
 - Abu Bakr al-Siddiq (may Allah be pleased with him) reciting "Indeed, you are to die" as proof at the death of the Prophet ﷺ and "until the people were certain of his death," and the hadith of Abu Dharr about the two sheep: Ibn Kathir.
 - The ayah "Muhammad is not but a messenger": Surah Ali 'Imran 144.
+- The saying of 'Ali (may Allah be pleased with him) "There is no ayah in the Qur'an broader than this ayah": al-Qurtubi (without a chain).
 
 </details>

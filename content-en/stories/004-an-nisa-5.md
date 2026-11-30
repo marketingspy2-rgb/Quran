@@ -50,7 +50,7 @@ And then the warning:
 
 {{4:93|But whoever kills a believer intentionally - his recompense is Hell, wherein he will abide eternally, and Allah has become angry with him and has cursed him and has prepared for him a great punishment}}.
 
-And al-Sa'di mentions that this warning is one "that makes hearts tremble."
+And al-Sa'di mentions that this warning is one "that makes hearts tremble." And he explains that the imams agree "that the view of the Khawarij and the Mu'tazilah, who make them stay forever in the Fire even if they affirmed Allah's oneness, is false": in other words, this is the recompense of the sin if nothing prevents it, and "repentance prevents it by consensus, and tawhid prevents it."
 
 (The eternity in this ayah has several explanations among Ahl al-Sunnah (the people of the Sunnah), and al-Sa'di mentioned them, among them that this is his recompense if He recompenses him, or that the eternity means a long stay.)
 

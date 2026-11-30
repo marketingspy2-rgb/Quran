@@ -108,11 +108,11 @@ In other words: we want to come in, but we're afraid. We've done so many things.
 
 So this ayah came down. (Reported by al-Bukhari and Muslim, as Ibn Kathir mentions.)
 
-And Ibn Kathir mentions another hadith (a report of the Prophet's words). A very old man came to the Prophet ﷺ, leaning on a stick. He said: O Messenger of Allah, I have "acts of treachery and acts of wickedness." Will I be forgiven?
+And Ibn Kathir mentions, from the Musnad of Ahmad, another hadith (a report of the Prophet's words), which is narrated like this: a very old man came to the Prophet ﷺ, leaning on a stick. He said: O Messenger of Allah, I have "acts of treachery and acts of wickedness." Will I be forgiven?
 
 The Prophet ﷺ said to him: "Do you not bear witness that there is no deity but Allah?" He said: Yes, and I bear witness that you are the Messenger of Allah. So he said: "Your acts of treachery and your acts of wickedness have been forgiven you."
 
-And Thawban narrates that the Prophet ﷺ said: "I would not love to have the world and everything in it in exchange for this ayah."
+And in the Musnad of Ahmad there is a hadith narrated from Thawban that the Prophet ﷺ said: "I would not love to have the world and everything in it in exchange for this ayah."
 
 This ayah is worth more than the whole world.
 
@@ -188,7 +188,7 @@ We began with the lesser death every night. A reminder that your time isn't guar
 
 Then came the person who says {{39:49|I have only been given it because of [my] knowledge}}. Self-delusion.
 
-Then the ayah. {{39:53|O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah}}. The one about which 'Ali (may Allah be pleased with him) said: "There is no ayah in the Qur'an broader than this ayah."
+Then the ayah. {{39:53|O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah}}. The one about which 'Ali (may Allah be pleased with him) is reported to have said: "There is no ayah in the Qur'an broader than this ayah."
 
 And straight after it: "before." Twice in a row. And the regret.
 
@@ -203,5 +203,6 @@ And in the next episode, the last of Az-Zumar, we'll see the final scene. The da
 - The supplication "In Your name, my Lord, I lay down my side...," the supplication "O Allah, Creator of the heavens and the earth..." taught to Abu Bakr (al-Tirmidhi), the reason "Say, O My servants" came down, from Ibn 'Abbas (al-Bukhari and Muslim), the hadith of the old man with "acts of treachery and acts of wickedness" (Ahmad), the hadith of Thawban "I would not love to have the world and everything in it in exchange for this ayah" (Ahmad), "a call to all the disobedient, the disbelievers and others, to repentance and turning back to Allah," and "because *shirk* is not forgiven for the one who does not repent of it": Ibn Kathir.
 - The supplication opening the night prayer, "Creator of the heavens and the earth, Knower of the unseen and the witnessed...": Muslim.
 - Qarun's words "I was only given it because of knowledge I have": Surah Al-Qasas 78.
+- The saying of 'Ali (may Allah be pleased with him) "There is no ayah in the Qur'an broader than this ayah": al-Qurtubi (without a chain).
 
 </details>

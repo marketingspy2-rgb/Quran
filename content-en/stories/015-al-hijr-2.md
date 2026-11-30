@@ -211,5 +211,6 @@ In the next episode, the guests of Abraham (Ibrahim, peace be upon him): angels 
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith of the bridge (from Abu Sa'id al-Khudri): Tafsir Ibn Kathir.
+- The hadith of the bridge: al-Bukhari (6535).
 
 </details>

@@ -112,7 +112,7 @@ And here are the commandments.
 
 {{6:151|Come}} (*ta'alaw*). It's a word with a call in it. As if the Prophet ﷺ is saying: come closer. Let me recite to you what is really forbidden. Not these things you invented about the livestock.
 
-Ibn Kathir reports from Ibn Mas'ud: "Whoever wants to read the scroll of the Messenger of Allah ﷺ that bears his seal, let him read these ayahs."
+It is narrated from Ibn Mas'ud (by al-Tirmidhi, with weakness in its chain, and quoted by Ibn Kathir): "Whoever wants to read the scroll of the Messenger of Allah ﷺ that bears his seal, let him read these ayahs."
 
 Let's count them, one by one:
 

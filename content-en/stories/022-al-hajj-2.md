@@ -24,7 +24,7 @@ Pay attention to the word *yurid*, "intends." Not "does." Merely wanting to.
 
 And al-Sa'di explains: "So the mere intention of wrongdoing and deviation in the Sanctuary makes one deserve the punishment, whereas elsewhere the servant is only punished for actually doing wrong."
 
-Anywhere else, if you intend something wrong and don't do it, you aren't held to account for it. But in the Sanctuary (*al-Haram*), even the intention is held to account.
+Anywhere else, if you are about to do a bad deed and don't do it, it isn't written against you. But in the Sanctuary (*al-Haram*), merely intending wrongdoing and deviation there is held to account.
 
 If you go to Makkah one day, remember this ayah (verse). There, even resolving to do wrong is counted, so keep your heart clean.
 
@@ -60,7 +60,7 @@ Picture the scene. Abraham in a valley between mountains, far from the whole wor
 
 Call out to whom? The people are far away, and his voice won't reach them!
 
-And Ibn Kathir mentions that Abraham said: "O Lord, and how shall I reach the people when my voice will not carry to them? It was said: Call out, and the reaching is up to Us."
+And Ibn Kathir reports from Ibn 'Abbas, Mujahid and others of the early generations that it is narrated that Abraham said: "O Lord, and how shall I reach the people when my voice will not carry to them? It was said: Call out, and the reaching is up to Us."
 
 And he mentions that he called out: "O people, your Lord has taken a House, so make pilgrimage to it."
 

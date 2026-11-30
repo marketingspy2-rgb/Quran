@@ -80,7 +80,7 @@ hook: If the night lasted forever: “Then will you not hear?” And if the day 
 level: thabit
 v: 28:71 | قُلْ أَرَأَيْتُمْ إِنْ جَعَلَ اللَّهُ عَلَيْكُمُ [اللَّيْلَ] سَرْمَدًا إِلَى يَوْمِ الْقِيَامَةِ مَنْ إِلَهٌ غَيْرُ اللَّهِ يَأْتِيكُمْ بِضِيَاءٍ [أَفَلَا تَسْمَعُونَ]
 v: 28:72 | قُلْ أَرَأَيْتُمْ إِنْ جَعَلَ اللَّهُ عَلَيْكُمُ [النَّهَارَ] سَرْمَدًا إِلَى يَوْمِ الْقِيَامَةِ مَنْ إِلَهٌ غَيْرُ اللَّهِ يَأْتِيكُمْ بِلَيْلٍ تَسْكُنُونَ فِيهِ [أَفَلَا تُبْصِرُونَ]
-src: Al-Suyuti in al-Itqan (on verse endings), and al-Zamakhshari in al-Kashshaf on the two ayahs.
+src: Al-Suyuti in al-Itqan (on verse endings), al-Sa'di's tafsir on the two ayahs (the power of hearing is greater at night than the power of sight, and the reverse by day), and al-Biqa'i in Nazm al-Durar.
 quiz: With the endless night, the ending was “Then will you not hear” because: | *In the dark the eye doesn't work, and hearing is what works | The night has lots of sounds | Hearing is always more important than sight
 ---
 *Sarmadan* (سرمدًا), "continuous," means lasting without ever being cut off.
@@ -127,7 +127,7 @@ quiz: The name “the Acquainted” at the end of the ayah goes back to which se
 ---
 The ayah is built like a piece of engineering:
 
-The first sentence: {{6:103|Vision perceives Him not}}. Eyes cannot take Him in.
+The first sentence: {{6:103|Vision perceives Him not}}. Eyes cannot take Him in. (What is denied is taking Him in fully, not seeing Him: the believers will see their Lord on the Day of Resurrection, as the Qur'an and the Sunnah establish, but without encompassing Him.)
 
 The second sentence: {{6:103|but He perceives [all] vision}}. He takes in all eyes, and everything else.
 

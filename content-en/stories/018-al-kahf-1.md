@@ -14,7 +14,7 @@ And there are hadiths about its virtue. Ibn Kathir reports the hadith of Abu al-
 
 And there is a narration in Sahih Muslim with the wording "the end of Al-Kahf" instead of its beginning, and Ibn Kathir mentions it afterwards.
 
-As for reading it on Friday, Ibn Kathir reports several narrations about it, and says about one of them: "There is doubt about this hadith being traced back to the Prophet, and the best that can be said of it is that it is *mawquf*," meaning it stops at a Companion. In other words, the more likely view is that it is the words of a Companion, not the words of the Prophet ﷺ in this wording.
+As for reading it on Friday, Ibn Kathir reports several narrations about it, and says about one of them: "There is doubt about this hadith being traced back to the Prophet, and the best that can be said of it is that it is *mawquf*," meaning it stops at a Companion. This is about the narration of Ibn 'Umar. And the best-known hadith on the subject is that of Abu Sa'id al-Khudri: "Whoever recites Surah Al-Kahf on Friday, light will shine for him between the two Fridays." It is narrated from him as his own words, and al-Hakim narrated it from him as the words of the Prophet ﷺ and said: "Its chain is authentic," as Ibn Kathir reports.
 
 And al-Biqa'i defines the aim of the surah as "describing the Book as upright." In other words, the Qur'an is straight, with no crookedness in it at all.
 

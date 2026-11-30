@@ -156,7 +156,7 @@ And {{63:10|from what We have provided you}}. In other words, the provision is O
 
 And then the scene. A man on his deathbed. And he says: {{63:10|My Lord, if only You would delay me for a brief term}}. In other words, O Lord, just a little. Not years. A brief term. A week. A day. So I can give charity.
 
-Notice what he asked for. He didn't say: delay me so I can pray. Or so I can do Hajj. He said: {{63:10|so I would give charity}}. The first thing he remembered when he saw death was charity. Maybe because money was what had been gripping his heart his whole life.
+Notice what he asked for first. Before {{63:10|and be among the righteous}}, which includes Hajj and other deeds, as al-Sa'di says, he said: {{63:10|so I would give charity}}. The first thing he remembered when he saw death was charity. Maybe because money was what had been gripping his heart his whole life.
 
 {{63:11|But never will Allah delay a soul when its time has come. And Allah is Acquainted with what you do}}.
 

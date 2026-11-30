@@ -62,7 +62,7 @@ And Ibn Kathir says they are "in a worse state than donkeys, because a donkey ha
 
 And now let me ask you a question. Don't think this example is only for the Jews. Do you have a mushaf (a copy of the Qur'an) at home? Do you have a Qur'an app on your phone? Do you know surahs by heart? Good. But have those surahs changed anything in you? Or are they just being carried?
 
-And Ibn Kathir reports a hadith (report of the Prophet's words) from Imam Ahmad in which the Prophet ﷺ used the same example for a Muslim: "Whoever talks on Friday while the imam is giving the sermon, he {{62:5|is like that of a donkey who carries volumes [of books]}}."
+And Ibn Kathir reports a hadith (report of the Prophet's words) in Imam Ahmad's collection, with weakness in its chain (it includes Mujalid ibn Sa'id), in which it is narrated that the Prophet ﷺ used the same example for a Muslim: "Whoever talks on Friday while the imam is giving the sermon, he {{62:5|is like that of a donkey who carries volumes [of books]}}."
 
 And notice the link. The hadith says: the one who talks while the imam is giving the sermon. In other words, the one who doesn't listen. And that's our thread. The donkey carries the books, but doesn't read them. And the one who talks during the sermon is present, but doesn't listen.
 
@@ -116,7 +116,7 @@ And Jabir ibn 'Abdullah, who was there, tells it, and the hadith is in al-Bukhar
 
 Imagine. The mosque was full. And a few minutes later, just twelve people. And the Prophet ﷺ standing, carrying on with his sermon, while the people went running out to the caravan.
 
-Why did they go out? We need to understand their circumstances. Madinah was going through days of hunger and high prices, and the caravan meant food and goods. So they were afraid of missing out. But whatever the circumstances, Allah reproached them.
+Why did they go out? We need to understand their circumstances. Al-Hasan al-Basri mentions, and al-Tabari and al-Baghawi report it, that Madinah was going through days of hunger and high prices, and the caravan meant food and goods. So they were afraid of missing out. But whatever the circumstances, Allah reproached them.
 
 And who stayed? In the report of Muslim: "Among them were Abu Bakr and 'Umar."
 
@@ -151,7 +151,7 @@ And before you go: the last Friday prayer you attended, do you remember what the
 - The explanation of the four names, the description of the Arabs' state before the Prophet was sent, "They knew his lineage...", the explanation of purification, "among the most knowledgeable of creation...", "And it is better than His blessing on them...", the questions in the example of the donkey, "And this is an easy matter...", "of sins and disobedience...", the meaning of *sa'y*, "And what necessarily follows from that is listening quietly to both," "So this shows that every matter, even if it is originally permissible...", "has lost the real loss...", "to seek earnings and trade," "Since being busy with trade...", "out of hurrying toward something that should not be hurried toward...", and "And being patient in obeying Allah does not make one miss provision": al-Sa'di.
 - The explanation of "the unlettered," "the Qur'an and the Sunnah," "They were charged with acting on the Torah...", "So go to listen to the sermon...", and "And in the ayah there is evidence that attending Friday prayer... are obligatory": al-Muyassar.
 - The hadith of Salman ("Who are they, O Messenger of Allah?" and "If faith were at the Pleiades..."): al-Bukhari and Muslim from Abu Hurayrah, via Ibn Kathir. And Mujahid's saying "They are the non-Arabs...": via Ibn Kathir.
-- "in a worse state than donkeys...", the hadith "Whoever talks on Friday while the imam is giving the sermon...", the reason for the name and the virtues of Friday, the hadith of Jabir about the caravan ("so the people went out and only twelve men remained," and among them Abu Bakr and 'Umar), and "the valley would have flowed with fire upon you": Ibn Kathir.
+- "in a worse state than donkeys...", the hadith "Whoever talks on Friday while the imam is giving the sermon..." (Ahmad, with a weak chain that includes Mujalid ibn Sa'id), the reason for the name and the virtues of Friday, the hadith of Jabir about the caravan ("so the people went out and only twelve men remained," and among them Abu Bakr and 'Umar), and "the valley would have flowed with fire upon you": Ibn Kathir.
 - "storing the volumes of the Torah and moving them from house to house...": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 
 </details>

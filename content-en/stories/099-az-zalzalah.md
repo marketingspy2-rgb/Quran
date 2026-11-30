@@ -30,7 +30,7 @@ A short sentence. Imagine someone standing there, with the earth shaking under h
 
 The earth speaks. What does it say? Al-Sa'di answers: "It bears witness against those who did deeds, about the good and the evil they did on its back, for the earth is among the witnesses." In other words, every place you walked, and every corner where you did something, will bear witness.
 
-And there's a hadith, which Ibn Kathir passes on from Ahmad and al-Tirmidhi, that the Prophet recited this ayah and asked his Companions: "Do you know what its news is?" They said: Allah and His Messenger know best. He said: "Its news is that it will bear witness against every male and female servant about what they did on its back, saying: he did such-and-such, on such-and-such a day."
+And there's a hadith that is narrated, which Ibn Kathir passes on from Ahmad and al-Tirmidhi (al-Tirmidhi graded it authentic, and al-Albani graded its chain weak), that the Prophet recited this ayah and asked his Companions: "Do you know what its news is?" They said: Allah and His Messenger know best. He said: "Its news is that it will bear witness against every male and female servant about what they did on its back, saying: he did such-and-such, on such-and-such a day."
 
 Imagine: the earth gives the date, the day, and the place.
 
@@ -67,7 +67,7 @@ But first: what is the *dharrah* you did today, without it ever crossing your mi
 - The passive "shows how easy the act is," leaving the earthquake vague "so that the mind may go to every length," and the link to Surah Al-Bayyinah: al-Biqa'i, Nazm al-Durar.
 - "the tremendous earthquake, the like of which has never been," "intoxicated" from being stunned, and *al-dharrah* as "the small ants": Ibn 'Uthaymeen.
 - The buildings falling, the burdens as "the dead and treasures," "What has happened to it," the earth's witness, "in different groups, unequal," and "the most insignificant of things" with the encouragement and warning: al-Sa'di.
-- "Do you know what its news is?": Ibn Kathir from Ahmad and al-Tirmidhi (3353).
+- "Do you know what its news is?": Ibn Kathir from Ahmad and al-Tirmidhi (3353), who said *hasan sahih*; al-Albani graded its chain weak.
 - "Protect yourselves from the Fire, even with half a date": Sahih al-Bukhari (7512). "Do not look down on any act of kindness": Sahih Muslim (2626). "and pouring from your bucket...": al-Tirmidhi (1970).
 - Sa'sa'ah's saying "That is enough for me": Ibn Kathir from Ahmad.
 

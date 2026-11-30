@@ -12,7 +12,7 @@ Why?
 
 Ibn Kathir says: "Because the Companions did not write the basmalah at its beginning in the master copy of the mushaf (*al-mushaf al-imam*), and in that they followed the Commander of the Believers, 'Uthman ibn 'Affan."
 
-And al-Biqa'i mentions a report from Ibn 'Abbas that he asked 'Uthman about this. And 'Uthman said that Al-Anfal (The Spoils of War) was among the first of what came down in Madinah, and Bara'ah among the last of what came down, "and its story resembled its story." And the Prophet ﷺ passed away without making clear whether it was part of it. So they didn't write the basmalah between them.
+And al-Biqa'i mentions a report from Ibn 'Abbas that he asked 'Uthman about this. And 'Uthman said that Al-Anfal (The Spoils of War) was among the first of what came down in Madinah, and Bara'ah among the last of what came down, "and its story resembled its story." And the Prophet ﷺ passed away without making clear whether it was part of it. So they didn't write the basmalah between them. (The report is in al-Tirmidhi and Abu Dawud, and the hadith scholars have criticized its chain.)
 
 (The hadith of 'Uthman about leaving out the basmalah was narrated by al-Tirmidhi and others, and there is some criticism of its chain.)
 

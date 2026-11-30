@@ -110,7 +110,7 @@ In other words, instead of asking for mercy, they ask for punishment! And they s
 
 But read the end of the ayah: {{13:6|And indeed, your Lord is full of forgiveness for the people despite their wrongdoing, and indeed, your Lord is severe in penalty}}.
 
-{{13:6|despite their wrongdoing}}. In other words, Allah covers them and gives them time, and doesn't rush the punishment on them while they are wrongdoers, and He opens the door of repentance for them. Whoever repents, He forgives him, and whoever persists: {{13:6|and indeed, your Lord is severe in penalty}}. And al-Sa'di paints the picture: "His good, His kindness, His generosity and His pardon never stop coming down to the servants, while their shirk and their disobedience never stop going up to Him." (*Shirk* means associating partners with Allah.)
+{{13:6|despite their wrongdoing}}. In other words, Allah covers them and gives them time, and doesn't rush the punishment on them while they are wrongdoers, and He opens the door of repentance for them. Whoever repents, He forgives him, and whoever persists: {{13:6|and indeed, your Lord is severe in penalty}}. And al-Sa'di paints the picture: "His good, His kindness, His generosity and His pardon never stop coming down to the servants, while their evil and their disobedience never stop going up to Him."
 
 Imagine it. The good comes down from above. And the sins go up from below. And even so, the good doesn't stop.
 
@@ -171,5 +171,7 @@ In the next episode, the thunder itself glorifies Allah. And the lightning that 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - What the surah is about, and why it is named after the thunder: al-Biqa'i, Nazm al-Durar.
+- Whether the surah is Makkan or Madinan: Abu al-Su'ud, Irshad al-'Aql al-Salim.
+- "This is a parable Allah struck for the hearts of the children of Adam": al-Hasan al-Basri, narrated by al-Tabari in Jami' al-Bayan.
 
 </details>

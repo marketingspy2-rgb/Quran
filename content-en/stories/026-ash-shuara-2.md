@@ -252,7 +252,7 @@ In other words, a clean heart. No shirk in it. No doubt in it. It doesn't love e
 
 And al-Sa'di goes on to say that the sound heart isn't just empty of bad things. It has to be full of their opposites: "sincerity, knowledge, certainty and love of good."
 
-And notice the word "certainty." Do you remember the thread of the last juz (one of the thirty parts of the Qur'an)? The sound heart has certainty in it.
+And notice the word "certainty." Do you remember the thread of the twenty-first juz (one of the thirty parts of the Qur'an)? Patience and certainty. The sound heart has certainty in it.
 
 And look how the surah lines things up: money and children, the things people wear themselves out for their whole lives. And the heart, the thing most people forget. And the surah tells you: what will help you is the very thing you forgot.
 

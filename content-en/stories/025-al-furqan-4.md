@@ -118,7 +118,7 @@ And not only does He forgive them. He replaces their evil deeds with good ones.
 
 What does that mean? Ibn Kathir mentions two views. The first, from Ibn 'Abbas (may Allah be pleased with him and his father): that they "were, before their faith, upon evil deeds, so Allah turned them away from that and changed them over to good deeds." In other words, their lives themselves are changed. The one who used to do evil starts doing good.
 
-And al-Sa'di mentions the second meaning as well. That the very evil deeds they did, if they repent of them, "are replaced with good deeds, as is the apparent meaning of the ayah." And he mentions that a hadith came about this, about a man whom Allah takes to account and replaces every evil deed with a good one, and the man says: "O my Lord! I have evil deeds that I don't see here."
+And al-Sa'di mentions the second meaning as well. That the very evil deeds they did, if they repent of them, "are replaced with good deeds, as is the apparent meaning of the ayah." And he mentions that a hadith came about this, and it is in Sahih Muslim, about a man whose small sins are shown to him on the Day of Resurrection, then he is told: you have a good deed in place of every evil deed, and the man says: "My Lord, I did things that I don't see here."
 
 Imagine. A man who was afraid of his sins. And then, when he saw that they had become good deeds, he started looking for the rest!
 
@@ -230,7 +230,7 @@ And the whole surah lies between these two points. Between the one who says "Wha
 
 ## Summing up the nineteenth juz
 
-We've finished the nineteenth juz. All of Ash-Shu'ara', and all of Al-Furqan.
+We've finished the nineteenth juz. All of Ash-Shu'ara', and all of Al-Furqan. (In the mushaf, the nineteenth juz starts at Al-Furqan 21 and ends at An-Naml 55, but we write each surah in full with the juz where it ends.)
 
 Let me gather the thread for you.
 
@@ -250,7 +250,7 @@ We are reading backwards, so the surah before Al-Furqan in the mushaf (the writt
 
 And An-Nur ends with the ayah: {{24:64|Unquestionably, to Allah belongs whatever is in the heavens and earth. Already He knows that upon which you [stand]}}.
 
-And Al-Furqan begins: {{25:2|He to whom belongs the dominion of the heavens and the earth}}.
+And Al-Furqan, at its opening: {{25:2|He to whom belongs the dominion of the heavens and the earth}}.
 
 And al-Biqa'i says about this link: "When He, glory be to Him, closed that one with the vastness of dominion, the all-embracing reach of knowledge, the honoring of the Messenger, and the threat to whoever oversteps the limit, He opened this one with the like of that."
 

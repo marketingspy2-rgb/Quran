@@ -178,7 +178,7 @@ And do you remember the start of the surah? {{5:1|fulfill [all] contracts}}. And
 
 {{5:91|Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer}}.
 
-And al-Sa'di says that wine (*khamr*) brings "a turning upside down of the mind and the loss of its reason, which leads to hatred."
+And al-Sa'di says that wine (*khamr*) brings "the mind being overpowered and losing its reason, which leads to hatred."
 
 And then a question: {{5:91|So will you not desist}}?
 

@@ -88,7 +88,7 @@ Ibn Kathir tells that al-Aws and al-Khazraj, two tribes in Madinah, had between 
 
 Years of war. Blood. And revenge. Then Islam came, and "they became brothers who loved one another for the majesty of Allah."
 
-And one day, a man from among the Jews passed by them while they were sitting together, full of love for one another. And Ibn Kathir says: "And the unity and closeness they were in upset him."
+And Ibn Ishaq mentions that one day, a man from among the Jews passed by them while they were sitting together, full of love for one another. And Ibn Kathir says: "And the unity and closeness they were in upset him."
 
 So he sent someone to sit with them and remind them of the old wars. And he recited the poems of those wars. Until tempers flared, and they almost fought each other.
 
@@ -154,7 +154,7 @@ Being the best comes with conditions. If you drop the conditions, being the best
 
 And al-Sa'di mentions that they are the best of nations "by perfecting themselves with faith, which requires doing everything Allah has commanded, and by perfecting others by enjoining what is right and forbidding what is wrong."
 
-Notice: "the best of people for people." Not the best of people over people. In other words, you benefit them.
+And notice how Abu Hurayrah, may Allah be pleased with him, explained the ayah, in Sahih al-Bukhari: "the best of people for people." Not the best of people over people. In other words, you benefit them and guide them to what is good.
 
 {{3:110|Among them are believers, but most of them are defiantly disobedient}}.
 
@@ -218,9 +218,9 @@ And here the story of Uhud begins. And it is the heart of the surah.
 
 {{3:121|And [remember] when you, [O Muhammad], left your family in the morning to post the believers at their stations for the battle}}.
 
-Imagine it. The Prophet ﷺ leaves his house in the morning. And he arranges the Companions. Each one in his place.
+Imagine it. The Prophet ﷺ leaves his house for Uhud (and al-Sa'di points out that he set out after the Friday prayer, not at the start of the day). And he arranges the Companions. Each one in his place.
 
-And al-Sa'di says that he ﷺ "arranged them in a remarkable arrangement."
+And al-Sa'di says the ayah contains "the greatest praise of the Prophet ﷺ, since he is the one who personally directs them and sets them in their battle stations."
 
 {{3:122|When two parties among you were about to lose courage, but Allah was their ally}}.
 
@@ -244,7 +244,7 @@ And before telling what happened at Uhud, He reminds them of Badr:
 
 "Few in number." The Arabic word, *adhillah*, means few and weak. And al-Sa'di says: "The Prophet ﷺ went out from Madinah with three hundred and ten-odd of his Companions, and they had with them only seventy camels and two horses."
 
-Why remind them of Badr while talking about Uhud? So that "this would lighten that," as al-Sa'di puts it.
+Why remind them of Badr while talking about Uhud? Al-Sa'di says that part of the wisdom in putting the two stories together is "that Allah loves, when His servants are struck by what they dislike, that they remember what they love, so the trial becomes lighter for them."
 
 {{3:124|[Remember] when you said to the believers, "Is it not sufficient for you that your Lord should reinforce you with three thousand angels sent down}}?"
 

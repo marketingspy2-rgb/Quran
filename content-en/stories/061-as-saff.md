@@ -106,7 +106,7 @@ In other words, don't say: I'm a Muslim, so of course we'll win. Belonging alone
 
 {{61:10-11|O you who have believed, shall I guide you to a transaction that will save you from a painful punishment. [It is that] you believe in Allah and His Messenger and strive in the cause of Allah with your wealth and your lives. That is best for you, if you should know}}.
 
-{{61:10|shall I guide you}}. Look at the gentleness. He didn't say: do this. He said: would you like Me to show you? Al-Sa'di says that Allah "used the form of an offer, which shows that this is something every patient person desires and every wise person aspires to."
+{{61:10|shall I guide you}}. Look at the gentleness. He didn't say: do this. He said: would you like Me to show you? Al-Sa'di says that Allah "used the form of an offer, which shows that this is something every discerning person desires and every wise person aspires to."
 
 And *tijarah*, "trade" (Saheeh International renders it "transaction"). And we're back in the marketplace. In At-Taghabun, the bargain of the Day of Resurrection. In Al-Jumu'ah, people who went out to the trade and left the Prophet ﷺ. And now Allah says: do you want a trade? This is the real trade.
 
@@ -134,7 +134,7 @@ And how can you be one of the supporters of Allah today? Al-Sa'di says it is "by
 
 And Ibn 'Ashur points something out: Jesus and the disciples did not fight. "But he was patient, and they were patient." In other words, supporting isn't only with the sword. It can be patience and holding firm.
 
-And notice the word *ansar*, "supporters." This word became the name of the people of Madinah who supported the Prophet ﷺ: the Ansar, the Helpers. And it's the same word here. As if the ayah is telling the Ansar: be like the disciples.
+And notice the word *ansar*, "supporters." This word became the name of the people of Madinah who supported the Prophet ﷺ: the Ansar, the Helpers. And it's the same word here. And the ayah tells all the believers: be supporters of Allah like the disciples, just as the Ansar of Madinah were.
 
 And it's called As-Saff, "The Rank." Al-Muyassar says: "Because the word *al-saff* occurs in it, which is the believers fighting in the cause of Allah as though they were a solid, tightly packed structure." And Ibn 'Ashur mentions that the scholars differed over the reason it came down, and mentions the hadith of 'Abdullah ibn Salam and the view of Ibn 'Abbas, and says of Ibn 'Abbas's view that it is "clearer and more in keeping with the arrangement of the ayah."
 

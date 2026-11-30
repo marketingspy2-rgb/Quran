@@ -20,7 +20,7 @@ What's the difference? Al-Sa'di says: "the good kind, which is free of resentmen
 
 There are people who say "I forgave you," and then every time they see you, they remind you of your mistake. That's forgiveness, but it isn't beautiful. The beautiful kind is when you forgive and forget, and never throw it back in someone's face.
 
-And al-Sa'di adds something important. He says a better meaning became clear to him: gracious forgiveness is the kind that is in its right place. "So he does not forgive where the situation calls for punishment, like the punishment of the aggressors, the wrongdoers, for whom nothing works except punishment."
+And al-Sa'di adds something important. He says that forgiveness that is not gracious is "forgiveness in the wrong place." "So he does not forgive where the situation calls for punishment, like the punishment of the aggressors, the wrongdoers, for whom nothing works except punishment."
 
 Wisdom. You don't forgive every single time. Sometimes letting it go encourages the wrongdoer. The beautiful thing is knowing when to forgive.
 
@@ -198,5 +198,6 @@ In the next episode, we enter the thirteenth juz' from its end: Surah Ibrahim, a
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "The Mother of the Qur'an is the seven often repeated," the answer to those who explained the certainty as knowledge, and the hadith "Pray standing" (al-Bukhari): Tafsir Ibn Kathir.
 - The aim of the surah and its evidence, and the link with Surah Ibrahim: al-Biqa'i, Nazm al-Durar.
+- The hadith "The Mother of the Qur'an is the seven often repeated": al-Bukhari (4704); the hadith "Pray standing": al-Bukhari (1117); and the view that they are the seven long surahs: al-Sa'di.
 
 </details>

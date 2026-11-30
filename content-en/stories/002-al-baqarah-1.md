@@ -6,7 +6,7 @@
 
 We started from {{114:1|Say, "I seek refuge in the Lord of mankind}}. And we walked backwards. Surah by surah. Juz' by juz' (each of the thirty parts of the Qur'an).
 
-And now we've reached the longest surah in the Qur'an. Al-Baqarah (The Cow). And after it, only Al-Fatihah (The Opening) is left.
+And now we've reached the longest surah in the Qur'an. Al-Baqarah (The Cow). And it is the last stop on our journey, because we already stopped at Al-Fatihah (The Opening) after Juz 'Amma.
 
 Picture Al-Baqarah as a whole city. In it you'll find belief, stories, the rules of fasting, Hajj, marriage, divorce, buying and selling, and debts. Almost everything.
 
@@ -48,7 +48,7 @@ It's as if you asked: O Lord, where is the guidance? And Allah answered: here it
 
 {{2:2|about which there is no doubt}}. Not a single doubt. Al-Sa'di says: "And denying that there is any doubt about it requires its opposite, since the opposite of doubt and uncertainty is certainty."
 
-{{2:2|a guidance for those conscious of Allah}}. The Arabic word is *al-muttaqin*, the God-conscious. Why only for them? Al-Sa'di says: "Because in itself it is guidance for all people." But the God-conscious are the ones who benefit from it. Like rain. It falls on everyone. But only good soil makes things grow.
+{{2:2|a guidance for those conscious of Allah}}. The Arabic word is *al-muttaqin*, the God-conscious. Why only for them? Al-Sa'di says: "Because in itself it is guidance for all of creation." But the God-conscious are the ones who benefit from it. Like rain. It falls on everyone. But only good soil makes things grow.
 
 ## Who believe in the unseen
 
@@ -258,7 +258,7 @@ And notice: {{2:23|upon Our Servant [Muhammad]}}. Al-Sa'di says: "And describing
 
 {{2:25|Whenever they are provided with a provision of fruit therefrom, they will say, "This is what we were provided with before." And it is given to them in likeness}}.
 
-It has been said: it looks like what came before in shape and name, but the taste is different. Al-Sa'di mentions the views, and prefers this one: "Its parts resemble one another in beauty, delight and enjoyment, and perhaps this is the best [view]." In other words, all of it is delicious; nothing there is any less than anything else.
+It has been said: it looks like what came before in shape and name, but the taste is different. Al-Sa'di mentions the views, and prefers this one: "Its parts resemble one another in beauty, delight and enjoyment, and perhaps this is the correct [view]." In other words, all of it is delicious; nothing there is any less than anything else.
 
 ## A mosquito or what is smaller than it
 

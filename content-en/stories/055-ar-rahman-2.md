@@ -44,7 +44,7 @@ Of every kind of fruit, two varieties. Al-Sa'di says: "Each variety has a deligh
 
 There's a lovely pause here: {{55:54|beds whose linings are of silk brocade}}. The lining is the inside part of the bed, the part nobody sees. And *istabraq* (إستبرق), "silk brocade," is the most precious kind of silk.
 
-Al-Sa'di says: "Even their linings, the side that faces the ground, are of silk brocade, which is the finest and most splendid silk; so what about their outer sides, which they actually touch?"
+Al-Sa'di says: "Even their linings, the side that faces the ground, are of silk brocade, which is the finest and most splendid silk; so what about their outer sides, which lie against their skin?!"
 
 Think about it. If the hidden part is made of splendid silk, then what is the outside like? The ayah didn't describe the outside. It left you to imagine it. And maybe you can't.
 

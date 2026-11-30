@@ -14,7 +14,7 @@ Jacob and all his family got ready. And they traveled from Palestine to Egypt.
 
 {{12:99|And when they entered upon Joseph, he took his parents to himself}}.
 
-He held them close. And al-Sa'di says: "He drew them both to himself, singled them out to be near him, and showed them a tremendous amount of kindness, goodness, reverence and honor."
+He held them close. And al-Sa'di says: "He drew them both to himself, singled them out to be near him, and showed them a tremendous amount of kindness, generosity, reverence and honor."
 
 Picture the moment. Jacob, who wept until he went blind. Hugging his son after all these years.
 
@@ -102,7 +102,7 @@ And then the words turn to the Prophet ﷺ:
 
 In other words: the Prophet ﷺ wasn't there. He didn't see the brothers plotting. So how did he know? From revelation.
 
-And al-Sa'di explains: "This is the clearest proof that the one who brought it is truly the Messenger of Allah."
+And al-Sa'di explains: "This is the clearest proof that what the Messenger of Allah brought is the truth."
 
 ## Although you strive
 

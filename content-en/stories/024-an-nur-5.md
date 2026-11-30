@@ -153,6 +153,7 @@ In the last episode, the surah comes back to the house once more. But this time 
 <details>
 <summary>Sources</summary>
 
-- All the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
+- The second meaning of "known obedience" (obedience in what is right, without swearing oaths): Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- The rest of the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
 
 </details>

@@ -20,7 +20,7 @@ And Allah's reply: {{25:21|They have certainly become arrogant within themselves
 
 Al-Sa'di says: "So who are you, you poor and needy ones, to ask to see Allah?" And about their insolence (*'utuw*) he says that they "grew hard and rigid against the truth with a tremendous hardness; their hearts are harder than stones and tougher than iron."
 
-And notice how the ayah begins: {{25:21|And those who do not expect the meeting with Us}}. This is the root of the problem. They don't expect to meet Allah. Remember the last episode? {{25:11|But they have denied the Hour}}. The same root.
+And notice how the ayah begins: {{25:21|And those who do not expect the meeting with Us}}. This is the root of the problem. They don't expect to meet Allah. Remember the last episode? {{25:11|But they have denied the Hour}}. The same root of the problem.
 
 ## The day they see the angels
 

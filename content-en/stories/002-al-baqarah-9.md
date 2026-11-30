@@ -266,7 +266,7 @@ And al-Sa'di says of this provision (*mut'ah*) that it is "to mend their hearts.
 
 {{2:242|Thus does Allah make clear to you His verses that you might use reason}}.
 
-In the next episode, the story of thousands who died and whom Allah brought back to life. And Saul (Talut) and Goliath (Jalut). And young David (Dawud). And the greatest ayah in the Qur'an: the Ayat al-Kursi (the Verse of the Throne).
+In the next episode, the story of thousands who died and whom Allah brought back to life. And Saul (Talut) and Goliath (Jalut). And David (Dawud), peace be upon him. And the greatest ayah in the Qur'an: the Ayat al-Kursi (the Verse of the Throne).
 
 <details>
 <summary>Sources</summary>

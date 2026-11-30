@@ -4,13 +4,13 @@
 
 ## A letter from 'Umar
 
-Let me start you off with a little story.
+Let me start you off with a little story that Ibn Kathir narrates from Ibn Abi Hatim and Abu Nu'aym.
 
 There was a man from the Levant (al-Sham), a strong man of some standing, who used to visit 'Umar ibn al-Khattab (may Allah be pleased with him) all the time. Then suddenly he disappeared. 'Umar missed him and asked about him. They told him: O Commander of the Faithful, he has started drinking wine, and he keeps at it.
 
 What do you think 'Umar did? Sent the police after him? Wrote him a threatening letter?
 
-No. He called his scribe and told him: write. And he wrote a letter with nothing in it except an ayah (verse) from the beginning of Surah Ghafir (The Forgiver): {{40:3|The forgiver of sin, acceptor of repentance, severe in punishment, owner of abundance. There is no deity except Him; to Him is the destination}}.
+No. He called his scribe and told him: write. And he wrote a short letter with nothing in it, after the greeting of peace, except an ayah (verse) from the beginning of Surah Ghafir (The Forgiver): {{40:3|The forgiver of sin, acceptor of repentance, severe in punishment, owner of abundance. There is no deity except Him; to Him is the destination}}.
 
 Then he turned to his companions and said: "Pray to Allah for your brother, that he turns back with his heart, and that Allah accepts his repentance."
 

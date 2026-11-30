@@ -250,7 +250,7 @@ And then: {{3:27|And You give provision to whom You will without account}}.
 
 {{3:28|Let not believers take disbelievers as allies rather than believers}}.
 
-And al-Sa'di says that "allegiance to the disbelievers does not go together with faith, because faith commands allegiance to Allah and allegiance to His allies, the believers."
+And al-Sa'di says that "allegiance to the disbelievers does not go together with faith, because faith commands allegiance to Allah and allegiance to His allies, the believers." And he explains that the forbidden kind of allegiance is taking them as allies "with love, support, and seeking their help in any of the affairs of the Muslims." As for kindness and fairness toward those who have not fought us, we have not been forbidden that: {{60:8|Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them}}.
 
 {{3:28|And Allah warns you of Himself, and to Allah is the [final] destination}}.
 

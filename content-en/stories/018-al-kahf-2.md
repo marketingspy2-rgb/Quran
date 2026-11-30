@@ -160,7 +160,7 @@ Remember the word *rushd*, "right conduct"? The youths prayed: {{18:10|and prepa
 
 Why didn't it say three hundred and nine straight away?
 
-Ibn Kathir reports a view that the period is "three hundred and nine years by the lunar calendar, which is three hundred years by the solar calendar."
+Ibn Kathir says that the period is "three hundred and nine years by the lunar calendar, which is three hundred years by the solar calendar."
 
 By the solar count it's three hundred, and by the lunar count it's nine more.
 
@@ -200,7 +200,7 @@ Don't take your eyes off them to look at those who have money and finery.
 
 Remember the beginning of the surah? {{18:7|Indeed, We have made that which is on the earth adornment for it}}. And now: don't let the adornment pull your eyes away.
 
-And al-Sa'di says: "For the adornment of this world pleases the one who looks at it and bewitches the heart, so the heart becomes heedless of the remembrance of Allah."
+And al-Sa'di says: "For the adornment of this world pleases the one who looks at it and bewitches the mind, so the heart becomes heedless of the remembrance of Allah."
 
 {{18:28|and do not obey one whose heart We have made heedless of Our remembrance and who follows his desire and whose affair is ever [in] neglect}}.
 

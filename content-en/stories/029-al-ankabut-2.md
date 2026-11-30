@@ -146,7 +146,7 @@ And Abraham said: {{29:26|Indeed, I will emigrate to [the service of] my Lord}}.
 
 Notice: he didn't say I'm emigrating to the Levant, or to another country. He said "to my Lord." In other words, the journey itself is worship. And al-Sa'di says: "That is, he left the land of evil, and was emigrating to the blessed land, which is the Levant (al-Sham)."
 
-And here al-Sa'di notices something subtle: Allah did not mention that He wiped out Abraham's people with a sweeping punishment, the way He mentioned it for Noah's people with the flood, and for Lot's people. He mentioned that they lost, and that Allah seized them, but He didn't mention a punishment that erased them all. And Allah knows best what happened.
+And here al-Sa'di notices something subtle: Allah did not mention that He wiped out Abraham's people with a sweeping punishment, the way He mentioned it for Noah's people with the flood, and for Lot's people. Rather, He mentioned that Abraham left them and emigrated from among them, and He didn't mention that He destroyed them with a punishment. And Allah knows best what happened.
 
 And he says about the stories that circulate: "As for what is mentioned in the Isra'iliyyat (reports taken from the People of the Book) that Allah, the Exalted, opened upon his people a gate of gnats, which drank their blood, ate their flesh and destroyed them to the last of them: being certain of this depends on evidence from the Shari'ah, and none has been found."
 

@@ -82,7 +82,7 @@ Remember the owner of the two gardens in Al-Kahf? The same thing. They want a ga
 
 {{17:93|Or you have a house of gold or you ascend into the sky. And [even then], we will not believe in your ascension until you bring down to us a book we may read}}.
 
-Notice the last demand: {{17:93|or you ascend into the sky}}. That is exactly what happened in the Night Journey and the Ascension (al-Isra' and al-Mi'raj)! And the Prophet ﷺ told them about it. And they called him a liar.
+Notice the last demand: {{17:93|or you ascend into the sky}}. And the amazing thing is that the Prophet ﷺ really was taken up into the sky on the night of the Ascension (al-Mi'raj), but not in answer to their demand. And when he told them about the Night Journey (al-Isra'), they called him a liar.
 
 What's the reply?
 

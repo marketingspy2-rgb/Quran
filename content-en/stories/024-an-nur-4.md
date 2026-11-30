@@ -16,7 +16,7 @@ And now the surah pauses, and tells you the truth: these aren't chains. This is 
 
 Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says the light here is of two kinds: "the physical and the spiritual."
 
-The physical means the light you see with your eyes. And al-Sa'di says that Allah "is Himself light," and that by Him "the Throne, the Footstool (al-Kursi), the sun and the moon are lit up."
+And the physical: al-Sa'di says that Allah "is Himself light," a light befitting His majesty, not like the lights of created things, and that by Him "the Throne, the Footstool (al-Kursi), the sun and the moon are lit up."
 
 The spiritual means the light in the heart. Al-Sa'di says: "His Book is light, His law is light, and faith and knowledge in the hearts of His messengers and His believing servants are light."
 

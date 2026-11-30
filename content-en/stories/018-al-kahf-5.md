@@ -134,7 +134,7 @@ And compare him with the owner of the two gardens. That man said: {{18:34|I am g
 
 They couldn't climb over it. And they couldn't bore through it.
 
-And notice something in the words. In Arabic, "unable" in the first half is *fa-ma-sta'u* (اسطاعوا), and "able" in the second half is *wa-ma-stata'u* (استطاعوا), the same verb with one extra letter, the *t*. The first is lighter, and the second is heavier. Climbing over is easier than boring through, so the lighter word came for it.
+And notice something in the words. In Arabic, "unable" in the first half is *fa-ma-sta'u* (اسطاعوا), and "able" in the second half is *wa-ma-stata'u* (استطاعوا), the same verb with one extra letter, the *t*. The first is lighter, and the second is heavier. Many scholars of tafsir say the letter was dropped to make the word lighter, and some scholars reflected on it and said: climbing over is easier than boring through, so the lighter word came for it. And Allah knows best.
 
 ## This is a mercy from my Lord
 

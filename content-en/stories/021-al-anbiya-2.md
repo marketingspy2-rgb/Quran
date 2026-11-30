@@ -14,7 +14,7 @@ And now the surah tells you: lift your head. Look.
 
 *Ratqan*, "a joined entity," means stuck together. Closed up. And *fataqnahuma*, "We separated them," means We opened them up.
 
-Al-Sa'di explains it with something you can see with your own eyes: the sky used to have "no clouds in it and no rain," and the earth was "lifeless and dead, with no plants in it." Then Allah split open "the sky with rain, and the earth with plants."
+Al-Sa'di explains it with something you can see with your own eyes: the sky used to have "no clouds in it and no rain," and the earth was "lifeless and dead, with no plants in it." Then Allah split open "the sky with rain, and the earth with plants." And there is a second well-known view, chosen by Ibn Kathir: that at first they were "joined to one another," "and He split this from that."
 
 {{21:30|and made from water every living thing}}.
 
@@ -78,7 +78,7 @@ Al-Sa'di explains that Allah tested them "with good and evil, with wealth and po
 
 Every state you're in is a test. Rich? A test. Poor? A test.
 
-And al-Sa'di mentions a point drawn from this ayah: "And this ayah shows the falseness of the view of those who say that al-Khidr is still alive, and that he lives on forever in this world."
+And al-Sa'di mentions a point drawn from this ayah: "And this ayah shows the falseness of the view of those who say that al-Khidr is still alive, and that he lives on forever in this world." This is a question the scholars have differed on, and this is al-Sa'di's preferred view, shared by many careful scholars.
 
 ## Man was created of haste
 

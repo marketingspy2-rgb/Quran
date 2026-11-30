@@ -96,7 +96,7 @@ And now, an ayah (verse) for the believers. A very important one:
 
 He didn't say "to say what is good." He said *allati hiya ahsan*, {{17:53|that which is best}}. In other words, out of all the good words there are, choose the very best.
 
-Al-Sa'di says: "And that when the matter lies between two good things, one is commanded to prefer the better of the two."
+Al-Sa'di says: "And that when the matter lies between two good things, He commands preferring the better of the two, if it is not possible to combine them."
 
 Remember {{17:9|Indeed, this Qur'an guides to that which is most suitable}}? And remember {{17:34|And do not approach the property of an orphan, except in the way that is best}}? And now: {{17:53|to say that which is best}}. Each time the same Arabic phrase, *allati hiya*, "that which is," followed by a word meaning "the most." The Qur'an always raises your standard. Not just the good. The better.
 

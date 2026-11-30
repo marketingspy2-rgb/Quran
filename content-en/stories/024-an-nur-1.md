@@ -52,7 +52,7 @@ The real mercy, to society and to the person himself, is that the ruling is appl
 
 Al-Sa'di says this ayah is "an explanation of the vileness of zina, and that it stains the honor of the one who does it and the honor of whoever is joined with him." And he says it is "a clear proof that marrying a woman who commits zina is forbidden until she repents, and likewise marrying a man who commits zina until he repents."
 
-Notice: "until she repents." The door isn't shut. Repentance changes the ruling.
+Notice: "until she repents." The door isn't shut. Repentance changes the ruling. And this view is the position of Imam Ahmad, as Ibn Kathir mentions, and Ibn Kathir also reports from Ibn 'Abbas that "marrying" in the ayah means intercourse, that is, zina itself.
 
 ## Four witnesses
 
@@ -150,6 +150,7 @@ In the next episode: the story of the slander (*al-ifk*). How for a whole month 
 - "It was named An-Nur because the word light is repeated in it seven times, and because it contains the example given of the light of Allah": al-Tafsir al-Muyassar.
 - "All-encompassing in knowledge," "the utmost purity, honor and cleanness of the Mother of the Believers, 'A'ishah (may Allah be pleased with her)," and "and this is the purpose in itself": al-Biqa'i, Nazm al-Durar.
 - "Contains a call to give it special attention": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- The hadith "You have no way to her" about the couple who swore the li'an oaths: Sahih al-Bukhari (5312); and the words of Sahl ibn Sa'd "The Sunnah was established ... that they be separated and never come together again": Sunan Abi Dawud (2250).
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 
 </details>

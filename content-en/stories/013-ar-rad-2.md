@@ -187,5 +187,6 @@ In the next episode, the opposite qualities, and the ayah that everyone weighed 
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The report of Ibn al-Zubayr on hearing thunder (Malik, and al-Bukhari in al-Adab al-Mufrad): Tafsir Ibn Kathir.
+- The grading of Ibn al-Zubayr's report: a saying of his own (*mawquf*) with an authentic chain (al-Muwatta' 2/992, al-Adab al-Mufrad 723, graded authentic as his own saying by al-Albani).
 
 </details>

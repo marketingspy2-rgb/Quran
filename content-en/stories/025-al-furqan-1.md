@@ -212,6 +212,7 @@ In the next episode, Quraysh demand something bigger: why don't we see the angel
 - "It was named Al-Furqan because it opens by mentioning al-furqan, which is the Qur'an that separates truth from falsehood": al-Tafsir al-Muyassar.
 - "Clear in what it points to," and "for the Book came down only to separate the things that get confused, and to tell truth apart from falsehood": al-Biqa'i, Nazm al-Durar.
 - "Came down in portions, separated, set out ayah after ayah": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- "A month and two months would pass and no fire would be lit in his houses": the meaning of the hadith of 'A'ishah (may Allah be pleased with her) in Sahih al-Bukhari (6459).
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 
 </details>

@@ -104,7 +104,7 @@ It means that hunger and fear became like clothes that covered them on every sid
 
 {{16:114|Then eat of what Allah has provided for you [which is] lawful and good}}.
 
-And al-Sa'di explains that lawful and good means it is not "among what Allah has forbidden, or the product of something taken by force." In other words, even if the food itself is lawful, if you got it with unlawful money or by stealing, it isn't good.
+And al-Sa'di explains that lawful and good means it is not "among what Allah has forbidden, or the result of something taken by force and the like." In other words, even if the food itself is lawful, if you got it with unlawful money or by stealing, it isn't good.
 
 And gratitude? Al-Sa'di names three things: "acknowledging the blessings in the heart, praising Allah for them, and using them in obedience to Allah."
 

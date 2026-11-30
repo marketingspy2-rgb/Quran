@@ -207,5 +207,6 @@ In the last episode: {{7:187|They ask you, [O Muhammad], about the Hour}}. And {
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The hadiths about the taking of the covenant: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 
 </details>

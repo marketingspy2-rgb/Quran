@@ -18,7 +18,7 @@ And *Tur Sinin*, "Mount Sinai," is the mountain of al-Tur in Sinai. Al-Muyassar,
 
 And "this secure city" is Makkah. And Ibn Kathir says: "There is no disagreement about that." And why "this"? Ibn 'Uthaymeen says: "Because the surah is Makkan, so what is pointed to is near." In other words, the Prophet ﷺ is standing in Makkah as he recites, so he says "this." And *al-amin*, "secure," al-Muyassar explains as "safe from every fear."
 
-Now look at the whole picture. Al-Sa'di says that Allah swore "by these holy places that He chose, and from which He sent the best of the prophets." Three places, three messages: the land of Jesus, the mountain of Moses, and the city of Muhammad ﷺ. And Ibn Kathir says the order was "by the noble, then by what is nobler than it, then by what is noblest of them both." In other words, each place is nobler than the one before it, until you reach Makkah.
+Now look at the whole picture. Al-Sa'di says that Allah swore "by these holy places that He chose, and from which He sent the best and noblest of prophethoods." Three places, three messages: the land of Jesus, the mountain of Moses, and the city of Muhammad ﷺ. And Ibn Kathir reports from some of the imams that the order was "by the noble, then by what is nobler than it, then by what is noblest of them both." In other words, each place is nobler than the one before it, until you reach Makkah.
 
 And the surah is called At-Tin (The Fig), and al-Muyassar says: "because it opens with Allah swearing by the fig." And Ibn 'Ashur says that its name in most copies of the Qur'an is "Surah Wat-Tin," with the "wa," meaning by its first word. And it came down in Makkah according to most scholars.
 
@@ -75,7 +75,7 @@ But first: if you really were created in the finest form, what is it that's drag
 - "what is pointed to is near," "three emphasisers," "natural disposition and intention," and "changes for the worse": Ibn 'Uthaymeen.
 - Its name "Surah Wat-Tin," its being Makkan according to most, and "Islam is the fitrah": Ibn 'Ashur.
 - "the most perfect of His creation and what He perfected him with" on the link to Surah Ash-Sharh: al-Biqa'i, Nazm al-Durar.
-- The Prophet ﷺ reciting it on a journey: al-Bukhari (4952) and Muslim (464).
-- "let him say: Yes indeed, and I am one of those who bear witness to that": mentioned by Ibn Kathir from Abu Hurayrah.
+- The Prophet ﷺ reciting it on a journey: al-Bukhari (4952), and "I have never heard anyone with a more beautiful voice or recitation than him": al-Bukhari (769, 7546) and Muslim (464).
+- "let him say: Yes indeed, and I am one of those who bear witness to that": Abu Dawud (887) and al-Tirmidhi (3347) from Abu Hurayrah; its chain includes an unnamed Bedouin, and al-Albani graded it weak.
 
 </details>

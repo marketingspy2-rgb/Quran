@@ -42,7 +42,7 @@ And this ayah. One of the greatest ayahs ever said about a human being.
 
 And pay attention to the word *'ala*, "upon." It didn't say "you have a great character." It said *la-'ala*, "you are indeed upon" a great character. Al-Sa'di says: "That is, rising over it, high above with your character." In other words, as if great character were a mount, and you are on top of it, holding its reins. (And Allah knows best.)
 
-What is this character? Ibn Kathir reports from Ibn 'Abbas: "And indeed you are upon a great religion, and that is Islam." And from 'Atiyyah: "upon great manners."
+What is this character? Ibn Kathir reports from Ibn 'Abbas: "And indeed you are upon a religion, and that is Islam." And from 'Atiyyah: "upon great manners."
 
 And the best-known answer comes from our mother 'A'ishah (may Allah be pleased with her). Sa'd ibn Hisham asked her about the character of the Prophet ﷺ, and she said: "Don't you read the Qur'an?" He said: yes, I do. She said: "Then the character of the Prophet of Allah ﷺ was the Qur'an." (Narrated by Muslim.)
 
@@ -94,7 +94,7 @@ And after that, the surah paints a portrait of a person. A person the Prophet �
 
 {{68:14-15|Because he is a possessor of wealth and children When Our verses are recited to him, he says, "Legends of the former peoples}}.
 
-Why is he like this? Because he has money and children. And al-Sa'di says the ayahs "came down about one of the idol-worshippers, such as al-Walid ibn al-Mughirah or someone else." Remember al-Walid in Al-Muddaththir (The Cloaked One)? {{74:12-13|And to whom I granted extensive wealth And children present [with him]}}. And most of the scholars of tafsir, as Ibn 'Ashur says, say this is the same man, and there are other views.
+Why is he like this? Because he has money and children. And al-Sa'di says the ayahs "came down about one of the idol-worshippers, such as al-Walid ibn al-Mughirah or someone else." Remember al-Walid in Al-Muddaththir (The Cloaked One)? {{74:12-13|And to whom I granted extensive wealth And children present [with him]}}. And a number of the scholars of tafsir, as Ibn 'Ashur reports, say this is the same man, and there are other views: al-Akhnas ibn Shariq, or al-Aswad ibn 'Abd Yaghuth, or Abu Jahl.
 
 But al-Sa'di draws your attention to something important: "For they are general, covering everyone who has this description." In other words, don't say "this is al-Walid, he's dead, that's over." Anyone who has these qualities, these ayahs are about him.
 

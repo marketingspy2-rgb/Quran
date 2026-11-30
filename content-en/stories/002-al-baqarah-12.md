@@ -32,7 +32,7 @@ Let's understand the difference. First: it is Allah who made the distinction bet
 
 The door of repentance is open.
 
-And the one who goes back to it? {{2:275|those are the companions of the Fire; they will abide eternally therein}}. A severe threat. But al-Sa'di points out that eternity here is what it deserves "if nothing is found that prevents it," and "that *tawhid* (affirming Allah's oneness) and faith prevent eternity in the Fire," and that the texts are *mutawatir* (reported by so many that they cannot be doubted) that whoever has a mustard seed's weight of faith in his heart will come out of the Fire. In other words, it's a tremendous sin, but the Muslim who commits it doesn't become a disbeliever.
+And the one who goes back to it? {{2:275|those are the companions of the Fire; they will abide eternally therein}}. A severe threat. But al-Sa'di points out that eternity here is what it deserves "if nothing is found that prevents it," and "that *tawhid* (affirming Allah's oneness) and faith prevent eternity in the Fire," and that this is known "from the Book, the Sunnah and the consensus of the early generations of the Ummah." And in Sahih al-Bukhari, whoever has a mustard seed's weight of faith in his heart will come out of the Fire. In other words, it's a tremendous sin, but the Muslim who commits it doesn't become a disbeliever.
 
 ## Allah destroys interest
 
@@ -88,11 +88,11 @@ Compare it with *riba*. The lender who deals in interest: you haven't paid? We'l
 
 {{2:281|And fear a Day when you will be returned to Allah. Then every soul will be compensated for what it earned, and they will not be treated unjustly}}.
 
-And this ayah (verse), it has been reported, was the last ayah of the whole Qur'an to come down.
+And this ayah (verse), it has been reported from Ibn 'Abbas, may Allah be pleased with them both, was the last ayah of the whole Qur'an to come down, and the scholars have other views on the question too.
 
 (It is reported from Ibn 'Abbas (may Allah be pleased with them both) that it was the last thing revealed, narrated by al-Nasa'i and others, and there are other views on the question.)
 
-Imagine. Twenty-three years of revelation. And the last word: remember the Day you will go back to Allah.
+Imagine. Twenty-three years of revelation. And among the very last things to come down: remember the Day you will go back to Allah.
 
 ## When you contract a debt
 

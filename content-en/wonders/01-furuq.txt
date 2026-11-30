@@ -24,7 +24,7 @@ note: Lexicographers mention this distinction as something that holds most of th
 v: 29:14 | فَلَبِثَ فِيهِمْ أَلْفَ [سَنَةٍ] إِلَّا خَمْسِينَ [عَامًا]
 v: 12:47 | قَالَ تَزْرَعُونَ سَبْعَ [سِنِينَ] دَأَبًا
 v: 12:49 | ثُمَّ يَأْتِي مِنْ بَعْدِ ذَلِكَ [عَامٌ] فِيهِ يُغَاثُ النَّاسُ وَفِيهِ يَعْصِرُونَ
-src: al-Raghib al-Isfahani in "al-Mufradat" (the entries sanah and 'am), and al-Zamakhshari in "al-Kashshaf" on the ayah of Al-'Ankabut.
+src: al-Raghib al-Isfahani in "al-Mufradat" (the entries sanah and 'am), and al-Zamakhshari in "al-Kashshaf" on the ayah of Al-'Ankabut (he explains the change of word as avoiding repetition).
 quiz: In Surah Yusuf, the Qur'an calls the years of toil and hardship sinin (سنين). And the year in which the people are given rain, what does it call that? | *'Am (عام) | Sanah (سنة) | Hawl (حول)
 ---
 In a single ayah, in a single sentence, the Qur'an used both words: {{29:14|a thousand years minus fifty years}}. In Arabic it is *alfa sanatin illa khamsina 'aman*: "a thousand *sanah* (سنة) minus fifty *'am* (عام)." Saheeh International renders both words as "years." If the meaning were exactly the same, it would have been enough to say "minus fifty *sanah*."
@@ -168,7 +168,7 @@ And the result? It turned out to be a true vision indeed, and it saved Egypt fro
 title: Walidayn (والدين) and abawayn (أبوين): two words for parents
 hook: Kindness to parents and prayer for them use al-walidayn. Inheritance uses abawayhi. Both are “parents” in English. Why does the word change?
 level: istinbat
-note: A modern deduction built on tracing the places where each word occurs.
+note: A modern deduction built on tracing the places where each word occurs, and it holds most of the time: in inheritance itself the word *walidan* comes too, in {{4:7|what the parents and close relatives leave}}.
 v: 17:23 | وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِـ[الْوَالِدَيْنِ] إِحْسَانًا
 v: 4:11 | وَ[لِأَبَوَيْهِ] لِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسُ مِمَّا تَرَكَ
 src: Fadil al-Samarra'i in "Lamasat Bayaniyyah".
@@ -288,7 +288,7 @@ The ayah wasn't content with one of them: {{7:204|then listen to it and pay atte
 
 Why both? Because you can listen while you're talking or scrolling through your phone, and you can be silent while your mind is somewhere else. The ayah wants the two together: an ear turned toward it, and a silent tongue.
 
-And in Surah Al-Ahqaf, when the jinn passed by the Prophet ﷺ as he was reciting: {{46:29|And when they attended it, they said, "Listen quietly."}} The word is *ansitu*. The first thing they did was hush each other.
+And in Surah Al-Ahqaf, when Allah directed a group of the jinn to the Prophet ﷺ as he was reciting: {{46:29|And when they attended it, they said, "Listen quietly."}} The word is *ansitu*. The first thing they did was hush each other.
 
 @@ khati-mukhti
 title: Khati' (خاطئ) and mukhti' (مخطئ): the sinner and the one who errs
@@ -366,7 +366,7 @@ src: 'A'ishah 'Abd al-Rahman (Bint al-Shati') in "al-Qur'an wa Qadaya al-Insan",
 
 *Insan* (إنسان) comes when the talk is about this creature in terms of his mind, his responsibility and his nature.
 
-See it applied. In the creation from clay, the talk is about the body: {{38:71|Indeed, I am going to create a human being from clay}}, where "a human being" is *bashar*. The women, when they were dazzled by the looks of Joseph (Yusuf, peace be upon him): {{12:31|This is not a man}}, *ma hadha basharan*. It's all about what the eye sees. And the disbelievers, when they objected to the messengers, said: {{23:33|This is not but a man like yourselves. He eats of that from which you eat}}.
+See it applied. When Allah speaks to the angels about creating Adam, the talk is about the body (though the Qur'an also says {{55:14|He created man from clay like [that of] pottery}} with the word *insan*, so the rule holds most of the time): {{38:71|Indeed, I am going to create a human being from clay}}, where "a human being" is *bashar*. The women, when they were dazzled by the looks of Joseph (Yusuf, peace be upon him): {{12:31|This is not a man}}, *ma hadha basharan*. It's all about what the eye sees. And the disbelievers, when they objected to the messengers, said: {{23:33|This is not but a man like yourselves. He eats of that from which you eat}}.
 
 But when the talk is about responsibility, the Trust and human nature: {{33:72|but man [undertook to] bear it}}, {{21:37|Man was created of haste}}, {{103:2|Indeed, mankind is in loss}}. Here the word is *insan*.
 

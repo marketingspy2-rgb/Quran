@@ -162,7 +162,7 @@ And al-Sa'di mentions: "So when the matter came to its end and reached its heigh
 
 Notice the words {{12:89|when you were ignorant}}. And al-Sa'di says: "And this is a kind of excuse for them on account of their ignorance."
 
-Even while he is reproaching them, he gives them an excuse. He says: you were young, you didn't know. He didn't say: you were wrongdoers.
+Even while he is reproaching them, he gives them an excuse. It's as if he says: you didn't know what you were doing, or where it would lead. He didn't say: you were wrongdoers.
 
 ## I am Joseph
 

@@ -54,7 +54,7 @@ But notice what comes straight after it: {{21:79|and to each [of them] We gave j
 
 David wasn't ignorant. Allah gave both of them knowledge. And al-Sa'di says: "And this is proof that a judge may arrive at the truth and what is right, and may miss it, and he is not to blame if he errs after doing his utmost to reach the right answer (*ijtihad*)."
 
-And there's a second lesson. David, the father, accepted his son's opinion. He didn't say: I'm older and I know better.
+And there's a second lesson. It is narrated from Ibn Mas'ud and Ibn 'Abbas that David, the father, listened to his son's opinion and asked him about it. He didn't say: I'm older and I know better.
 
 {{21:79|And We subjected the mountains to exalt [Us], along with David and [also] the birds}}.
 
@@ -64,7 +64,7 @@ Imagine. He glorifies Allah, and the mountains glorify along with him.
 
 {{21:80|And We taught him the fashioning of coats of armor to protect you from your [enemy in] battle. So will you then be grateful}}.
 
-Coats of armor. And al-Sa'di says that David "was the first to make them." And al-Sa'di prefers the view that he learned it by ordinary means, not as a supernatural miracle, and says: "And this is what is apparent, because Allah counted it as a favor to His servants."
+Coats of armor. And al-Sa'di says that David "was the first to make them." And al-Sa'di prefers the view that he learned it by ordinary means, not as a supernatural miracle, and says: "And this is what is apparent, because Allah counted it as a favor to His servants." But most scholars of tafsir, as al-Sa'di himself reports, hold that Allah softened iron for him "so that he worked it like dough and clay, without melting it in the fire."
 
 {{21:81|And to Solomon [We subjected] the wind, blowing forcefully, proceeding by his command}}.
 

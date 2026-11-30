@@ -270,7 +270,7 @@ Juz' 7 (the seventh of the thirty parts of the Qur'an) contains the end of Al-Ma
 
 **Tears and hearts.** In Al-Ma'idah, there are people with {{5:83|their eyes overflowing with tears because of what they have recognized of the truth}}. And in Al-An'am, people with {{6:25|over their hearts coverings, lest they understand it}}. A heart that opens, and a heart that closes.
 
-In the next episode, we begin Juz' 6 with Surah An-Nisa'. A long surah, and it opens: {{4:1|O mankind, fear your Lord, who created you from one soul}}.
+In the next episode, we begin Surah An-Nisa'. A long surah, and it opens: {{4:1|O mankind, fear your Lord, who created you from one soul}}.
 
 <details>
 <summary>Sources</summary>

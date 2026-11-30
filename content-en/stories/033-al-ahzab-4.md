@@ -126,11 +126,11 @@ So there is a fatherhood of blood: this one Allah denied. And there is a fatherh
 
 Then: {{33:40|and last of the prophets}}. The Arabic is *khatam al-nabiyyin*, literally "the seal of the prophets," meaning the last of them. There is no prophet after him.
 
-Ibn Kathir says: "This ayah is an explicit text that there is no prophet after him." And he mentions a hadith in al-Bukhari and Muslim in which the Prophet ﷺ says: "My example and the example of the prophets is like a man who built a house, completed it and made it beautiful, except for the place of one brick. People started going in, marveling at it and saying: If only it weren't for the place of that brick!" And he ﷺ says: "I am the place of that brick; I came and sealed the prophets" (Muslim 2287).
+Ibn Kathir says: "This ayah is an explicit text that there is no prophet after him." And he mentions a hadith in al-Bukhari and Muslim in which the Prophet ﷺ says: "My example and the example of the prophets is like a man who built a house, finished it and perfected it, except for the place of one brick. People started going in, marveling at it and saying: If only it weren't for the place of that brick!" And he ﷺ says: "I am the place of that brick; I came and sealed the prophets" (Muslim 2287).
 
 Imagine a beautiful house, complete, except for one missing brick. And everyone who goes in says: If only that brick were there! The Prophet ﷺ is that brick. With him the house was complete.
 
-And notice how it all ties together: the ayah that cut off Zayd's lineage is the very same one that said he is the last of the prophets. It's as if Allah is saying: Muhammad ﷺ has no son to inherit prophethood, because prophethood ended with him.
+And notice how it all ties together: the ayah that cut off Zayd's lineage is the very same one that said he is the last of the prophets. And some scholars of tafsir mention that the meaning is: Muhammad ﷺ has no grown son to inherit prophethood, because prophethood ended with him.
 
 ## Remember Allah with much remembrance
 

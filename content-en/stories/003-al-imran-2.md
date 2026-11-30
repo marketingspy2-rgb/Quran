@@ -18,7 +18,7 @@ Four houses. And the last of them, the family of 'Imran.
 
 And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says: "So these houses that Allah mentioned are His chosen ones from the worlds, and righteousness and success from Allah ran on through their descendants."
 
-Notice: "and their women." Because the heroines of the story that's coming are two women.
+And notice that the heroines of the story that's coming are two women: the wife of 'Imran, and her daughter Maryam (Mary).
 
 ## I have pledged to You what is in my womb
 

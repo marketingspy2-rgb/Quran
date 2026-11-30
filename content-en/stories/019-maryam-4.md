@@ -148,7 +148,7 @@ Furniture falls apart. Gatherings break up. But the *subhan Allah*, "glory be to
 
 {{19:77|Then, have you seen he who disbelieved in Our verses and said, "I will surely be given wealth and children [in the next life]}}.
 
-And here is a true story. Ibn Kathir reports that Khabbab ibn al-Aratt (may Allah be pleased with him) said: "I was a smith." In other words, a blacksmith. And al-'As ibn Wa'il owed him a debt.
+And here is a true story, in the two Sahihs (al-Bukhari and Muslim). Khabbab ibn al-Aratt (may Allah be pleased with him) said: "I was a smith." In other words, a blacksmith. And al-'As ibn Wa'il owed him a debt.
 
 He went to ask him for it. And al-'As said: I won't give it to you until you disbelieve in Muhammad.
 

@@ -20,7 +20,7 @@
   { "w": "تصدى", "a": 6, "m": "you put yourself in his way and try to win him over", "ex": "The one who feels no need, because of his wealth and status." },
   { "w": "يسعى", "a": 8, "m": "hurrying to seize the chance of attending the Prophet's gathering", "ex": "A blind man feeling his way, so he can get there in time to learn." },
   { "w": "سفرة", "a": 15, "m": "the angels who are envoys between Allah and His servants", "ex": "A safir is an envoy: the one who carries a message between two sides." },
-  { "w": "فأقبره", "a": 21, "m": "He honored him by his burial", "ex": "The words of Ibn 'Abbas." },
+  { "w": "فأقبره", "a": 21, "m": "He honored him by his burial", "ex": "He did not leave him on the face of the earth like the other animals (al-Sa'di)." },
   { "w": "وأبا", "a": 31, "m": "whatever the earth grows that animals eat and people do not", "ex": "The words of Ibn 'Abbas. And 'Umar asked about it, then said: this is going too far." },
   { "w": "الصاخة", "a": 33, "m": "the cry of the resurrection on the Day of Resurrection, which deafens the ears with its terror", "ex": "A sound that slams into your ears." },
   { "w": "قترة", "a": 41, "m": "darkness", "ex": "Over faces that have dust upon them." }
@@ -50,7 +50,7 @@
   { "f": "fh", "q": "Why was the Prophet ﷺ busy with the great men of Quraysh?", "o": ["For their money", "Hoping for their guidance, because their Islam would bring the Islam of those under them", "Because he loved them more", "Because they were his relatives"], "a": 1, "why": "Ibn 'Uthaymeen and al-Sa'di." },
   { "f": "fh", "q": "What did Ibn Umm Maktum become later?", "o": ["A merchant", "The mu'adhdhin of the Prophet ﷺ", "A poet", "A judge"], "a": 1, "why": "Al-Bukhari and Muslim: «until you hear the adhan of Ibn Umm Maktum»." },
   { "f": "fh", "q": "What is the \"abb\" according to Ibn 'Abbas?", "o": ["A father", "What animals eat and people do not", "Water", "Palm trees"], "a": 1, "why": "Ibn Kathir reports it." },
-  { "f": "td", "q": "On the Day of Resurrection, the Prophet ﷺ said: the matter is too serious for...", "o": ["anyone to sleep", "them to look at one another", "anyone to eat", "anyone to speak"], "a": 1, "why": "Sahih Muslim: {{80:37|For every man, that Day, will be a matter adequate for him}}." }
+  { "f": "td", "q": "On the Day of Resurrection, the Prophet ﷺ said: the matter is too serious for...", "o": ["anyone to sleep", "them to look at one another", "anyone to eat", "anyone to speak"], "a": 1, "why": "Al-Bukhari and Muslim: \"O 'A'ishah, the matter is too serious for them to look at one another.\" And the ayah: {{80:37|For every man, that Day, will be a matter adequate for him}}." }
  ],
  "srcs": ["Ibn 'Uthaymeen", "al-Sa'di", "Ibn Kathir", "al-Biqa'i, Nazm al-Durar", "al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Bukhari (617, 6527) and Muslim (1092, 2859)"]
 }

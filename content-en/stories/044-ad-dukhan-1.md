@@ -148,7 +148,7 @@ They neither believed, nor left him alone.
 
 {{44:22|And [finally] he called to his Lord that these were a criminal people}}
 
-Look at the supplication. Moses (peace be upon him) didn't say out loud: O Lord, destroy them. He only said: O Lord, these are a criminal people. In other words, he described their state, and their state deserved punishment.
+Look at the wording of the supplication in this ayah. Moses (peace be upon him) didn't say here: O Lord, destroy them. He only said: O Lord, these are a criminal people. (In Surah Yunus he did pray against them openly: {{10:88|Our Lord, obliterate their wealth}}.) In other words, he described their state, and their state deserved punishment.
 
 And al-Sa'di says about this supplication: "This is a supplication by describing the state, which is more eloquent than words."
 

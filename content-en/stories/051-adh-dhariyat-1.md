@@ -152,7 +152,7 @@ As if they're saying: O Lord, forgive us for falling short in our worship. Even 
 
 And do you remember At-Tur? {{52:49|and after [the setting of] the stars}}. And Al-Qamar (The Moon): {{54:34|We saved them before dawn}}. And now: {{51:18|in the hours before dawn}}. The same time keeps coming back. The end of the night. The time of rescue, the time of glorifying Allah, and the time of asking forgiveness.
 
-**The third**: {{51:19|And from their properties was [given] the right of the [needy] petitioner and the deprived}}. The petitioner is the one who asks. And the deprived? Al-Sa'di says: "those who do not ask them." In other words, the person in need who is too shy to ask.
+**The third**: {{51:19|And from their properties was [given] the right of the [needy] petitioner and the deprived}}. The petitioner is the one who asks. And the deprived? Al-Sa'di says: "and those who do not ask anything of them." In other words, the person in need who is too shy to ask.
 
 Notice: "the right" (*haqq*). And al-Sa'di says: a right that is "obligatory and recommended." In other words, there is the zakah that Allah made obligatory, and there is the charity they give voluntarily. But they see the giving as a right owed by them, not a favor from them.
 
@@ -196,7 +196,7 @@ And now Adh-Dhariyat tells you: look within yourself.
 
 {{51:22|And in the heaven is your provision}}. Ibn Kathir says: "meaning, the rain." And {{51:22|and whatever you are promised}}, he says: "meaning, Paradise."
 
-And Ibn Kathir mentioned an amusing story. A man named Wasil al-Ahdab read this ayah and said: "Do I see my provision in the sky, while I seek it on the earth?" So he went into a ruin and sat there for three days without eating anything. And on the third day he found a basket of fresh dates in front of him.
+And Ibn Kathir mentioned an amusing story. A man named Wasil al-Ahdab read this ayah and said: "Do I see my provision in the sky, while I seek it on the earth?" So he went into a ruin and sat there for three days without eating anything. And on the third day he found a basket of fresh dates in front of him. And this is the tale of one man, not a way for us to copy: what is prescribed is that you rely on Allah and make the effort, and Allah said: {{67:15|so walk among its slopes and eat of His provision}}.
 
 And then the oath: {{51:23|Then by the Lord of the heaven and earth, indeed, it is truth - just as [sure as] it is that you are speaking}}.
 

@@ -76,7 +76,7 @@ In other words: that's the very place we're looking for! And they went back, ret
 
 This is al-Khidr.
 
-And al-Sa'di says that he "was a righteous servant, not a prophet, according to the correct view."
+And al-Sa'di says that he "was a righteous servant, not a prophet, according to the correct view." But the question is disputed, and al-Qurtubi says: "And al-Khidr is a prophet according to the majority."
 
 (Was al-Khidr a prophet or a righteous servant? The scholars disagree on this, and many of them held that he was a prophet.)
 

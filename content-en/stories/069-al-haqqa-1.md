@@ -30,7 +30,7 @@ And *al-qari'ah*, "the Striking Calamity," is another name for the Day of Resurr
 
 {{69:5|So as for Thamud, they were destroyed by the overpowering [blast]}}.
 
-*Al-taghiyah*, "the overpowering [blast]," means the Cry. A single sound. Al-Sa'di describes it: "The great, horrific Cry, which cut their hearts apart and made their souls depart, so they became dead, and nothing could be seen but their dwellings and their corpses."
+*Al-taghiyah*, "the overpowering [blast]," means the Cry. A single sound. Al-Sa'di describes it: "The great, horrific Cry, from which their hearts split apart and made their souls depart, so they became dead, and nothing could be seen but their dwellings and their corpses."
 
 Just one sound, and a whole tribe was finished. And it was called *al-taghiyah* because it transgressed, it went beyond every limit.
 
@@ -58,7 +58,7 @@ And the people of 'Aad were known for their height and their strength. And they 
 
 A question. But it isn't really a question. Al-Sa'di says: "This is a question with the meaning of a settled denial." In other words: no, not one of them is left.
 
-Not a single one of them remained. And when the Prophet ﷺ passed by the dwellings of Thamud, he said: "Do not enter upon these people who were punished unless you are weeping." In other words, even their dwellings aren't a place for an outing; they are a place for taking a lesson.
+Not a single one of them remained. And when the Prophet ﷺ passed by the dwellings of Thamud, he said, in a hadith in the two Sahihs: "Do not enter upon these people who were punished unless you are weeping." In other words, even their dwellings aren't a place for an outing; they are a place for taking a lesson.
 
 {{69:9|And there came Pharaoh and those before him and the overturned cities with sin}}.
 
@@ -94,7 +94,7 @@ There's an ear the sound goes into and comes out of. And there's an ear the soun
 
 And remember Surah Al-Jinn? {{72:1|a group of the jinn listened}}, and al-Sa'di said there: "When {{46:29|they attended it, they said, "Listen quietly}}; and when they listened quietly, they understood its meanings and its truths reached their hearts." And here, "a conscious ear." The same lesson from another angle.
 
-And now the surah moves you from the past to the future. From the stories that happened, to the Day that will happen. Al-Sa'di says that the mention of the punishments of this world "was an introduction to the recompense of the Hereafter."
+And now the surah moves you from the past to the future. From the stories that happened, to the Day that will happen. Al-Sa'di says that the mention of the punishments of this world "was an introduction to mentioning the recompense of the Hereafter."
 
 {{69:13|Then when the Horn is blown with one blast}}.
 
@@ -120,7 +120,7 @@ And "eight" carry the Throne. Al-Sa'di says: "angels of the utmost strength." Wh
 
 {{69:18|That Day, you will be exhibited [for judgement]; not hidden among you is anything concealed}}.
 
-And here is the heart of the episode. "You will be exhibited," meaning you will be presented before Allah. And nothing is hidden from Him. As for the believer, Allah covers him: He makes him admit his sins privately, between Him and him, and says to him: "I covered them for you in the world, and I forgive them for you today." But those who denied are exposed in front of the witnesses. And {{69:18|not hidden among you is anything concealed}}. Nothing at all.
+And here is the heart of the episode. "You will be exhibited," meaning you will be presented before Allah. And nothing is hidden from Him. As for the believer, as the hadith in the two Sahihs says, Allah covers him: He makes him admit his sins privately, between Him and him, and says to him: "I covered them for you in the world, and I forgive them for you today." But those who denied are exposed in front of the witnesses. And {{69:18|not hidden among you is anything concealed}}. Nothing at all.
 
 Al-Sa'di says: "Not of your bodies and your frames, nor of your deeds and your qualities." In other words, not a movement, not a word, not an intention in your heart.
 

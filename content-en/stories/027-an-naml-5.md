@@ -174,7 +174,7 @@ If you're in the right, put your trust in Allah. Because whoever is in the right
 
 {{27:80|Indeed, you will not make the dead hear, nor will you make the deaf hear the call when they have turned their backs retreating}}.
 
-And remember in Ar-Rum? Almost the same ayah. And remember in Al-Qasas (The Stories)? {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di links it here to the same idea himself.
+And remember in Ar-Rum? Almost the same ayah. And remember in Al-Qasas (The Stories)? {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di himself links this ayah here to the ayah in Al-Qasas.
 
 ## The creature
 

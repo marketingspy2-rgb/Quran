@@ -156,7 +156,7 @@ Then comes the command: {{31:14|Be grateful to Me and to your parents}}.
 
 Gratitude again! Al-Sa'di explains: be grateful to Me "by carrying out your servitude to Me, fulfilling My rights, and not using My favors to help you disobey Me." And be grateful to your parents "by being good to them with gentle words, kind speech, beautiful deeds and humility toward them."
 
-Gratitude to Allah and gratitude to parents came in a single sentence. As if Allah were saying: whoever isn't grateful to his mother won't be grateful to Me.
+Gratitude to Allah and gratitude to parents came in a single sentence. So your gratitude to Allah isn't complete while you neglect gratitude to your parents.
 
 ## But if they endeavor
 

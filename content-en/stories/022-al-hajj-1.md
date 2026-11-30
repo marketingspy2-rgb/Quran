@@ -262,6 +262,7 @@ In the next episode, we go to Makkah. To the first House. And we'll see Abraham 
 - "It was named Al-Hajj...": al-Tafsir al-Muyassar.
 - "Urging God-consciousness" and "and the most fitting thing in it for that is the Hajj": al-Biqa'i, Nazm al-Durar.
 - The report from Ibn 'Abbas on "on an edge," and Abu Dharr's oath about "These are two adversaries" (in the two Sahihs): as quoted in Ibn Kathir's tafsir.
+- "The people of knowledge differed: is it Makkan or Madinan?": al-Shawkani, Fath al-Qadir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 
 </details>

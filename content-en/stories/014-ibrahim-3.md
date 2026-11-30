@@ -48,7 +48,7 @@ So now is your time. And al-Sa'di says: "So let the servant send ahead for himse
 
 And then a list: the heavens and the earth. Rain. Fruits. Ships. Rivers. The sun and the moon, {{14:33|continuous [in orbit]}}. The night and the day.
 
-*Da'ibayn*, "continuous." In other words, they never stop. And al-Sa'di says: "They do not slacken and do not tire." The sun has been rising and setting for millions of years. It has never once broken down.
+*Da'ibayn*, "continuous." In other words, they never stop. And al-Sa'di says: "They do not slacken and do not tire." The sun rises and sets every day, in an order that never breaks down.
 
 {{14:34|And He gave you from all you asked of Him}}.
 
@@ -173,5 +173,6 @@ In the last episode, the Day {{14:42|when eyes will stare [in horror]}}, and the
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Hagar's words "Is it Allah who commanded you to do this?... Then He will not let us be lost" (al-Bukhari, from Ibn 'Abbas): Tafsir Ibn Kathir, at the ayah of Al-Baqarah 127.
+- The difference between the endings of the two ayahs in An-Nahl and Ibrahim: Ibn 'Ashur, al-Tahrir wa al-Tanwir (An-Nahl 18).
 
 </details>

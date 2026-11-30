@@ -257,7 +257,7 @@ In the next episode, the surah opens your eyes to the universe. A heaven and an 
 
 - "It was named Al-Anbiya'...": al-Tafsir al-Muyassar.
 - "Proving that the Hour is real and near..." and "And not one of their stories is free...": al-Biqa'i, Nazm al-Durar.
-- The hadith "I and the Hour have been sent like these two": mentioned by al-Sa'di.
+- The hadith "I and the Hour have been sent like these two": mentioned by al-Sa'di, and it is in the two Sahihs (al-Bukhari 6504, Muslim 2951).
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 
 </details>

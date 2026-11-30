@@ -48,7 +48,7 @@ Sometimes relief comes exactly when you feel it isn't going to come.
 
 {{42:31|And you will not cause failure [to Allah] upon the earth. And you have not besides Allah any protector or helper}}
 
-{{42:30|And whatever strikes you of disaster - it is for what your hands have earned}}. In other words, calamities have a cause in us.
+{{42:30|And whatever strikes you of disaster - it is for what your hands have earned}}. In other words, calamities have a cause in us. And al-Alusi points out that this address is to people who commit sins; as for the prophets, their calamities raise their rank, and the Prophet ﷺ said that the people most severely tested are "the prophets, then the next best, then the next best" (narrated by al-Tirmidhi).
 
 But notice the second part: {{42:30|but He pardons much}}.
 

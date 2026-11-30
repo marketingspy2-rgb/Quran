@@ -56,7 +56,7 @@ In this world, being busy is tiring. And there, being busy is bliss. Al-Sa'di sa
 
 And *fakihun*, "amused," means happy and enjoying themselves.
 
-{{36:56|They and their spouses - in shade, reclining on adorned couches}}. Al-Sa'di says the reclining here is "a sign of complete rest, peace and pleasure."
+{{36:56|They and their spouses - in shade, reclining on adorned couches}}. Al-Sa'di says they recline "a reclining that shows complete rest, peace and pleasure."
 
 And remember the sun in the last episode? The sun that {{36:38|runs [on course] toward its stopping point}}. In Paradise, there is {{36:56|shade}}.
 
@@ -220,7 +220,7 @@ Ibn Kathir reports from Mujahid, 'Ikrimah and others that a man from the idol-wo
 
 So the Prophet ﷺ said: "Yes. Allah the Exalted will cause you to die, then raise you up, then gather you to the Fire." (This is reported from a number of the Successors, the generation after the Companions, and in a report from Ibn 'Abbas it was al-'As ibn Wa'il. Ibn Kathir mentions the views and says the ayahs are "general, for everyone who denies the resurrection.": the chains of narration of this occasion of revelation.)
 
-And these ayahs came down:
+And about this, as they narrate, these ayahs came down:
 
 {{36:77|Does man not consider that We created him from a [mere] sperm-drop - then at once he is a clear adversary}}
 

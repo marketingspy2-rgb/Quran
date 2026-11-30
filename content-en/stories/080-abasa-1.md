@@ -58,7 +58,7 @@ Here the surah tells you the worth of the very thing Ibn Umm Maktum came asking 
 
 And "by the hands of messenger-angels" (*safarah*): al-Sa'di says they are "the angels who are envoys between Allah and His servants." A *safir* is an envoy, the one who carries a message between two sides. In other words, the blind man was asking for something that comes down from above, in the hands of noble angels. And the great men who "thought themselves without need" of it were turning their backs on the most precious thing there is.
 
-And after this story, the Prophet didn't forget. Ibn Kathir reports from Anas (may Allah be pleased with him): "After that, the Prophet ﷺ used to honor him." And in al-Bukhari and Muslim, Ibn Umm Maktum became the Prophet's caller to prayer (*mu'adhdhin*). The Prophet said: "Bilal calls the adhan (the call to prayer) while it is still night, so eat and drink until you hear the adhan of Ibn Umm Maktum." In other words, the voice people stopped eating at in Ramadan, before the fast began, was the voice of this blind man. And Anas says, as Ibn Kathir reports: "I saw him on the day of al-Qadisiyyah (a great battle fought years after the Prophet's death), wearing armor and carrying a black banner."
+And after this story, the Prophet didn't forget. Ibn Kathir reports from Qatadah: "After that, the Prophet ﷺ used to honor him." And in al-Bukhari and Muslim, Ibn Umm Maktum became the Prophet's caller to prayer (*mu'adhdhin*). The Prophet said: "Bilal calls the adhan (the call to prayer) while it is still night, so eat and drink until you hear the adhan of Ibn Umm Maktum." In other words, the voice people stopped eating at in Ramadan, before the fast began, was the voice of this blind man. And Anas says, as Ibn Kathir reports: "I saw him on the day of al-Qadisiyyah (a great battle fought years after the Prophet's death), wearing armor and carrying a black banner."
 
 The blind man who came "striving," wanting to learn, ended up carrying a banner.
 
@@ -76,9 +76,9 @@ But first: who is the "Ibn Umm Maktum" in your life? The person who comes to you
 - The reason the surah came down, "hoping... they would become Muslim," "when they become Muslim, that becomes a cause for those beneath them to become Muslim," "Teach me from what Allah has taught you," the meaning of *istaghna*, "your only duty is to convey the message," the meanings of *yas'a* and "fears," and *kalla* for deterrence: Ibn 'Uthaymeen.
 - "Hoping for the guidance of that rich man," "the gentle reproach," "cleanse himself of vile character," "something known is not abandoned for something imagined," "give more attention to the seeker of knowledge," and the description of the sheets and the *safarah*: al-Sa'di.
 - "Had found a certain softening in them," "honoring him ﷺ by speaking of him in the third person," "contrary to the nature He, glorified be He, had given him: mercy toward the poor," and "what lies within the breasts, only Allah knows": al-Biqa'i, Nazm al-Durar.
-- 'A'ishah's report "guide me," and Anas's sayings "After that, the Prophet ﷺ used to honor him" and "I saw him on the day of al-Qadisiyyah": Ibn Kathir.
+- 'A'ishah's report "guide me," Qatadah's saying "After that, the Prophet ﷺ used to honor him," and Anas's saying "I saw him on the day of al-Qadisiyyah": Ibn Kathir.
 - "Bilal calls the adhan while it is still night... until you hear the adhan of Ibn Umm Maktum": in meaning in al-Bukhari (617) and Muslim (1092), in the wording Ibn Kathir reports.
 - The hadith of 'A'ishah on its being revealed about Ibn Umm Maktum: narrated by al-Tirmidhi.
-- The report of Anas on his being honored and on al-Qadisiyyah: narrated by Abu Ya'la.
+- Qatadah's saying about his being honored, and the report of Anas on al-Qadisiyyah: narrated by Abu Ya'la.
 
 </details>

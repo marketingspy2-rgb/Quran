@@ -129,5 +129,7 @@ In the last episode, {{13:39|Allah eliminates what He wills or confirms}}, and t
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The reason for the revelation of the ayah of moving the mountains: Tafsir Ibn Kathir.
+- The supplication in times of distress: al-Bukhari (6346) and Muslim (2730).
+- The hadith of the tree in whose shade a rider travels for a hundred years: al-Bukhari and Muslim; its name "Tuba" and its chains: Tafsir Ibn Kathir.
 
 </details>

@@ -173,5 +173,6 @@ In the next episode, we begin the best of stories. Joseph (Yusuf), and the dream
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The link with Surah Yusuf: al-Biqa'i, Nazm al-Durar.
+- The example of keeping family ties and a long life: al-Bukhari (5986).
 
 </details>

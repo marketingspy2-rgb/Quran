@@ -11,7 +11,7 @@
    "groups": [
     {
      "t": "Names of Allah",
-     "d": "Names that introduce you to Allah's mercy from more than one side.",
+     "d": "Names that introduce you to Allah's mercy from more than one side. The number next to each word is how many times it occurs in the whole mushaf, including places where it is used for other than Allah, like *al-barr* meaning dry land, the opposite of the sea.",
      "nodes": [
       {
        "w": "الرحمن",
@@ -225,7 +225,12 @@
        "w": "أشرقت",
        "root": "شرق",
        "d": "*Ashraqat*, it shone: on the Day of Resurrection {{39:69|the earth will shine with the light of its Lord}}.",
-       "ref": "39:69"
+       "ref": "39:69",
+       "lem": [
+        "أَشْرَقَتِ",
+        "إِشْراق",
+        "مُشْرِق"
+       ]
       }
      ]
     },
@@ -670,7 +675,18 @@
        "w": "العجلة",
        "root": "عجل",
        "d": "*Al-'ajalah*, haste: {{21:37|Man was created of haste}}.",
-       "ref": "21:37"
+       "ref": "21:37",
+       "lem": [
+        "اسْتَعْجَلَ",
+        "عَجِلَ",
+        "عَجَّلَ",
+        "عاجِلَة",
+        "تَعَجَّلَ",
+        "اسْتِعْجال",
+        "عَجُول",
+        "أَعْجَلَ",
+        "عَجَل"
+       ]
       }
      ]
     }

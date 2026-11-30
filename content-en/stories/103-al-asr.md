@@ -50,7 +50,7 @@ The third: {{103:3|and advised each other to truth}}. *Tawasaw*, "advised each o
 
 The fourth: {{103:3|and advised each other to patience}}. And al-Sa'di divides patience into three: "patience in obeying Allah, patience in keeping away from disobeying Allah, and patience with Allah's painful decrees." Patience while you do the hard thing, like getting up for the Fajr (dawn) prayer. Patience while you leave something you want that is forbidden. And patience when something hurts you and changing it isn't in your hands.
 
-And al-Sa'di notices a lovely order: "With the first two matters the servant perfects himself, and with the last two he perfects others." So the first two are for you. And the last two are for the people around you. It isn't enough to save yourself alone.
+And al-Sa'di notices a lovely order: "With the first two matters a person perfects himself, and with the last two he perfects others." So the first two are for you. And the last two are for the people around you. It isn't enough to save yourself alone.
 
 Before we say goodbye to the surah, go back to its beginning and compare it with its end. It started with *al-'asr*, time, which moves on and runs out. And it ended with *al-sabr*, patience. It's as if it's telling you: time passes over you whether you like it or not, but patience is what lets you live it right.
 

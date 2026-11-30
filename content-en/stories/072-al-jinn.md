@@ -148,7 +148,7 @@ The Prophet ﷺ himself doesn't know when the Day of Resurrection will be. All o
 
 {{72:27|Except whom He has approved of messengers, and indeed, He sends before each messenger and behind him observers}}.
 
-Except the messengers. Allah gives them whatever of the unseen He wills. And He places guards for them, in front of them and behind them. Why? Al-Sa'di says: Allah "guarded what He revealed to them until they conveyed it as it truly is, without the devils coming near it and adding to it or taking away from it."
+Except the messengers. Allah gives them whatever of the unseen He wills. And He places guards for them, in front of them and behind them. Why? Al-Sa'di says: Allah "guarded what He revealed to them until they conveyed it as it truly is, without the devils confusing them, and without them adding to it or taking away from it."
 
 {{72:28|That he may know that they have conveyed the messages of their Lord; and He has encompassed whatever is with them and has enumerated all things in number}}.
 

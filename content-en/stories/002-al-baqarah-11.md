@@ -142,7 +142,7 @@ Al-Sa'di understands from the ayah that charity not followed by injury is the be
 
 And the lowest of them is charity followed by injury.
 
-And he says an important sentence: "For pure good, even if it is of lesser rank, is better than good mixed with evil, even if it is of higher rank."
+And he says an important sentence about kind words and forgiveness: "Both are a good deed with nothing to spoil them, so they are better than the good deed of charity followed by harm."
 
 In other words, a kind word, with no money, is better than money with humiliation.
 

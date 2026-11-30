@@ -158,7 +158,7 @@ Al-Sa'di marvels at this expression: "This is from the generosity of Allah the E
 
 The money is Allah's money to begin with. And you are His servant. And even so, He called it a loan, and promised to pay it back to you many times over.
 
-Ibn Kathir reports a story from Ibn Mas'ud. When this ayah came down, a Companion from the Ansar (the Helpers, the people of Madinah) named Abu al-Dahdah stood up. And he said: "O Messenger of Allah, does Allah really want a loan from us?" The Prophet ﷺ said: "Yes, O Abu al-Dahdah."
+Ibn Kathir reports a story narrated from Ibn Mas'ud, with weakness in its chain (Ibn Hajar graded it weak), but the basic virtue of Abu al-Dahdah is firmly established: in Sahih Muslim, the Prophet ﷺ said: "How many a hanging cluster of dates there is in Paradise for Ibn al-Dahdah!" The narration says: when this ayah came down, a Companion from the Ansar (the Helpers, the people of Madinah) named Abu al-Dahdah stood up. And he said: "O Messenger of Allah, does Allah really want a loan from us?" The Prophet ﷺ said: "Yes, O Abu al-Dahdah."
 
 So he said: "Show me your hand, O Messenger of Allah." He took hold of the Prophet's ﷺ hand and said: "Then I have loaned my Lord my *ha'it*." *Ha'it* here means an orchard. He had an orchard with six hundred palm trees in it. And his wife and children were living in it.
 

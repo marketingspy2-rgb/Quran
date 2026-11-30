@@ -247,7 +247,7 @@ And remember the Emigrants who tied stones on their stomachs? And the man from t
 
 {{59:24|He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise}}
 
-The Creator, the Inventor, the Fashioner (*al-Khaliq, al-Bari', al-Musawwir*). Three names one after another, as if they were stages. Creating, then bringing into being, then fashioning, meaning giving each thing its own particular form. And Ibn 'Ashur says that in these three there is "a pointer to how He deals with human beings, bringing them into being in their marvelous form, to stir up in them the motive to thank Him for that." In other words, Allah fashioned you, in this form of yours, so that you would thank Him.
+The Creator, the Inventor, the Fashioner (*al-Khaliq, al-Bari', al-Musawwir*). Three names one after another, as if they were stages. Determining (measuring out), then bringing into being, then fashioning, meaning giving each thing its own particular form. And Ibn 'Ashur says that in these three there is "a pointer to how He deals with human beings, bringing them into being in their marvelous form, to stir up in them the motive to thank Him for that." In other words, Allah fashioned you, in this form of yours, so that you would thank Him.
 
 {{59:24|to Him belong the best names}}. And Ibn Kathir mentions the hadith in the two Sahihs (al-Bukhari and Muslim): "Allah the Exalted has ninety-nine names, one hundred less one; whoever enumerates them will enter Paradise."
 

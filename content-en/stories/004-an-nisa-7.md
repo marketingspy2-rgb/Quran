@@ -254,7 +254,7 @@ The fifth juz' (the Qur'an is divided into thirty parts, each called a juz') is 
 
 **The weak.** In the fifth juz': the orphan, and the woman, and the oppressed in Makkah, and the Qur'an coming down to defend an innocent man who had been accused of theft. And in the sixth, the Qur'an defends Mary (Maryam), the innocent: {{4:156|and their saying against Mary a great slander}}, and it says: {{4:148|Allah does not like the public mention of evil except by one who has been wronged}}.
 
-In the next episode, we begin the fourth juz' with Surah Ali 'Imran. And its opening: {{3:1-2|Alif, Lam, Meem. Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence}}.
+In the next episode, we begin Surah Ali 'Imran. And its opening: {{3:1-2|Alif, Lam, Meem. Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence}}.
 
 <details>
 <summary>Sources</summary>

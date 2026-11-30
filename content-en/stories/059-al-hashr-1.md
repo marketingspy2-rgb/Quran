@@ -122,7 +122,7 @@ Taking warning, *i'tibar*: what exactly does it mean? The word comes from *'ubur
 
 And {{59:2|O people of vision}} means people with eyes. But not the eyes that see colors. Al-Sa'di says: "penetrating insight and complete minds." In other words, those who see what lies behind a thing.
 
-And here is an important point. This ayah isn't just a story about one particular tribe. Al-Sa'di says it clearly: "The lesson is in the generality of the meaning, not in the particular cause." In other words, don't read it and say: this happened to them. Read it and ask: what are the fortresses I feel safe behind? And what am I destroying with my own hands without knowing it?
+And here is an important point. This ayah isn't just a story about one particular tribe. Al-Sa'di says it clearly: "The lesson is in the generality of the wording, not in the particular cause." In other words, don't read it and say: this happened to them. Read it and ask: what are the fortresses I feel safe behind? And what am I destroying with my own hands without knowing it?
 
 {{59:3|And if not that Allah had decreed for them evacuation, He would have punished them in [this] world, and for them in the Hereafter is the punishment of the Fire}}
 
@@ -184,7 +184,7 @@ And this ayah, even though it came down about a particular kind of wealth, teach
 
 This sentence came in the context of wealth: whatever the Messenger ﷺ gives you of the *fay'*, take it, and whatever he holds back from you, don't ask for it. But the Companions understood it far more broadly than that.
 
-And there's a story Ibn Kathir tells, about 'Abdullah ibn Mas'ud, reported by Imam Ahmad. Ibn Mas'ud mentioned some things the Prophet ﷺ had forbidden that had to do with changing the shape of the body for adornment. And word of it reached a woman called Umm Ya'qub. So she came to him and said: I heard that you said such-and-such. And she said to him: "I read what is between its two covers, and I did not find it."
+And there's a story Ibn Kathir tells, about 'Abdullah ibn Mas'ud, reported by Imam Ahmad, and its basis is in the two Sahihs. Ibn Mas'ud mentioned some things the Prophet ﷺ had forbidden that had to do with changing the shape of the body for adornment. And word of it reached a woman called Umm Ya'qub. So she came to him and said: I heard that you said such-and-such. And she said to him: "I read what is between its two covers, and I did not find it."
 
 Meaning: I've read the mushaf (the written copy of the Qur'an) from beginning to end, and I didn't find this.
 
@@ -298,7 +298,7 @@ And then: {{59:10|put not in our hearts [any] resentment toward those who have b
 
 *Ghill*, "resentment," means hidden rancor. Something that is in the heart and doesn't show. And remember the description of the Ansar? {{59:9|and find not any want in their breasts}}. It's the same meaning. The Ansar's chests were clean toward the Emigrants. And those who came after them pray to Allah that their hearts will be clean toward everyone. In other words, the surah builds you a chain: a clean chest, handing on to a clean chest, handing on to a clean chest.
 
-And 'A'ishah, may Allah be pleased with her, used to read this ayah and be pained. Ibn Kathir reports that she said: "They were commanded to ask forgiveness for them, and they reviled them!" In other words, the ayah tells you: pray for them. And there are people who, instead of praying for them, started reviling them. The exact opposite of what they were commanded.
+And 'A'ishah, may Allah be pleased with her, said a painful word about people who went against this ayah. Ibn Kathir reports that she said: "They were commanded to ask forgiveness for them, and they reviled them!" In other words, the ayah tells you: pray for them. And there are people who, instead of praying for them, started reviling them. The exact opposite of what they were commanded.
 
 And 'Umar ibn al-Khattab, as he was dying, gave advice to the caliph who would come after him. Ibn Kathir reports that he advised him "concerning the first Emigrants, that he should recognize their right and preserve their honor." And he advised him concerning the Ansar.
 

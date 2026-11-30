@@ -156,5 +156,6 @@ In the next episode, we begin Surah Ar-Ra'd from its start. A surah named after 
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah, and the link with Surah Ar-Ra'd: al-Biqa'i, Nazm al-Durar.
+- The changing of the earth: al-Bukhari (6521) and Muslim (2791).
 
 </details>

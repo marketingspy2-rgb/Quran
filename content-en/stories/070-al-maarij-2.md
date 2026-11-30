@@ -54,7 +54,7 @@ And the third: "Those who, when they do a deed, keep it up and make it firm." An
 
 And al-Sa'di makes it clear by its opposite: "And they are not like the one who doesn't do it, or does it at one time and not another, or does it in a deficient way."
 
-And Ibn Kathir mentions something from Qatadah with an amazing link to Surah Nuh: "It was mentioned to us that Daniel (peace be upon him) described the Ummah of Muhammad ﷺ and said: they pray a prayer which, had the people of Noah (Nuh) prayed it, they would not have drowned."
+And Ibn Kathir mentions from Qatadah a report from the reports of the People of the Book, which we neither confirm nor deny, with a link to Surah Nuh: "It was mentioned to us that Daniel (peace be upon him) described the Ummah of Muhammad ﷺ and said: they pray a prayer which, had the people of Noah (Nuh) prayed it, they would not have drowned."
 
 {{70:24-25|And those within whose wealth is a known right For the petitioner and the deprived}}.
 

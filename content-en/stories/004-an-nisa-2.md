@@ -90,7 +90,7 @@ If you divorce her after the marriage has been consummated, the whole dowry (*ma
 
 {{4:21|a solemn covenant}}. In the Arabic, *mithaqan ghaliza*, literally a thick, heavy covenant. A weighty contract. And remember Al-Ma'idah (The Table Spread)? {{5:1|fulfill [all] contracts}}. And marriage is one of the weightiest contracts.
 
-And the same words, {{33:7|a solemn covenant}}, come in the Qur'an about the covenant of the prophets. In other words, marriage is a pledge, as heavy as the pledges of the prophets.
+And the same description, {{33:7|a solemn covenant}}, comes in the Qur'an twice more: about the covenant Allah took from the prophets (Al-Ahzab 7), and about the covenant of the Children of Israel (An-Nisa' 154). As if it points to how weighty the marriage contract is with Allah.
 
 ## Prohibited to you are your mothers
 

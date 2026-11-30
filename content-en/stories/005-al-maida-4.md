@@ -20,7 +20,7 @@ And now, a big question: who is with you? And who is your ally?
 
 Al-Sa'di explains it at an ayah further on: it means "they love them and take them as allies, and reveal to them the secrets of the believers, and help them in some of their affairs that harm Islam and the Muslims."
 
-Alliance (*wala'*) here means: you take their side against the Muslims. You love them for their religion. You hand them the secrets of your own people.
+Alliance (*wala'*) here means: you take their side against the Muslims. You love them for their religion. You hand them the secrets of your own people. As for being fair and good to those who are not fighting you, that is something else. Allah said: {{60:8|Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them}}.
 
 And he says of its danger: "And a little alliance invites a lot."
 

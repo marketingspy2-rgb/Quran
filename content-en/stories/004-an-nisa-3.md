@@ -33,7 +33,7 @@ And {{4:36|the companion at your side}}. Al-Sa'di says: "It was said: the compan
 
 Think about it. Your colleague at work. The person next to you on the plane. The one sitting beside you in class. They're all {{4:36|the companion at your side}}. And they have a right.
 
-And {{4:36|the traveler}}. Al-Sa'di says: "He is the stranger who is in need in a foreign land." And he says that his right is "to honor him and make him feel at home."
+And {{4:36|the traveler}}. Al-Sa'di says: "The stranger in a foreign land, whether he is in need or not." And he says that his right is "to honor him and make him feel at home."
 
 If you see a stranger in your country, lost, smile at him. Help him. That's a right he has.
 

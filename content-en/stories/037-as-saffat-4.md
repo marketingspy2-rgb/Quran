@@ -66,7 +66,7 @@ And the Qur'an doesn't only answer them here. It asks for the proof. And this is
 
 And here is an even stranger claim. Al-Sa'di says they "claimed that the angels are the daughters of Allah, and that their mothers are the noblewomen of the jinn." In other words, they made up a family tie between Allah and the jinn.
 
-But look at the answer: {{37:158|but the jinn have already known that they [who made such claims] will be brought to [punishment]}}. Saheeh International's brackets take "they" to mean those who made the claim; the story reads it here as the jinn themselves: the jinn know that they will stand before Allah for the reckoning. Al-Sa'di says: "So they are humbled servants; if there were a family tie between them and Him, they would not be like that."
+But look at the answer: {{37:158|but the jinn have already known that they [who made such claims] will be brought to [punishment]}}. Saheeh International's brackets take "they" to mean those who made the claim; the story reads it here as the jinn themselves: the jinn know that they will stand before Allah for the reckoning. Al-Sa'di says that they will be brought forward "as humbled servants; if there were a family tie between them and Him, they would not be like that."
 
 The very ones you say are Allah's relatives know that they themselves are servants.
 

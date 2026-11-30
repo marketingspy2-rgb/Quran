@@ -50,7 +50,7 @@ And the answer is simple: the Torah and the Gospel came down after him! How coul
 
 Remember Al-An'am? {{6:79|inclining toward truth, and I am not of those who associate others with Allah}}.
 
-And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says that the people most worthy of Abraham are "Muhammad ﷺ and his followers." Why? Because they are "the ones who followed him, and they are more worthy of him than others."
+And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says that the people most worthy of Abraham are "Muhammad ﷺ and those who believed with him." Why? Because they are "the ones who followed him, and they are more worthy of him than others."
 
 A Muslim believes in Moses, and in Jesus, and in Abraham, and in Muhammad. All of them.
 
@@ -186,6 +186,8 @@ Everything submits to Allah. The stars, the trees, the seas. {{3:83|willingly or
 
 {{3:85|And whoever desires other than Islam as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers}}.
 
+And al-Sa'di says that whoever worships Allah by a religion other than Islam, "his deeds are rejected, not accepted," and that "every religion other than it is false." And after the Prophet ﷺ was sent, Islam means following him, just as we saw in the covenant of the prophets: even Moses and Jesus, had they lived in his time, would have been obliged to follow him.
+
 ## How shall Allah guide a people
 
 {{3:86|How shall Allah guide a people who disbelieved after their belief and had witnessed that the Messenger is true and clear signs had come to them? And Allah does not guide the wrongdoing people}}
@@ -208,6 +210,8 @@ But the door of repentance doesn't close: {{3:89|Except for those who repent aft
 
 And al-Sa'di says: "Then the Exalted made an exception from this threat for those who repent of their disbelief and their sins, and set right their faults."
 
+And when you read the next ayah, {{3:90|never will their [claimed] repentance be accepted}}, don't think it's a contradiction. Ibn Kathir says it is about the one who "persisted in it until death," meaning he only repented when death came to him.
+
 And if you read the next ayah, {{3:90|never will their [claimed] repentance be accepted}}, don't think it's a contradiction. Ibn Kathir says it is about the one who "carried on in it until death," meaning he only repented when death came to him.
 
 ## Never will you attain the good
@@ -218,7 +222,7 @@ And here is the last ayah of the third part (*juz'*) of the Qur'an.
 
 {{3:92|Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love. And whatever you spend - indeed, Allah is Knowing of it}}.
 
-"The good." The Arabic word is *al-birr*, and al-Sa'di says it is "a name that gathers all good things."
+"The good." The Arabic word is *al-birr*, and al-Sa'di says it is "every good of the kinds of obedience and the kinds of reward that leads the one who has it to Paradise."
 
 And the condition for reaching complete *birr*: {{3:92|from that which you love}}. The old clothes and the leftover food are charity, and you get reward for them, but *birr* itself you only attain when you give from the thing you love.
 

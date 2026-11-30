@@ -192,7 +192,7 @@ Then the news turned out to be false. 'Uthman was alive. But the pledge had been
 
 And the ayah tells the Prophet ﷺ: this pledge isn't only with you. {{48:10|they are actually pledging allegiance to Allah}}.
 
-And {{48:10|The hand of Allah is over their hands}}. Al-Muyassar, a concise modern tafsir, says: "And in the ayah is the affirmation of the attribute of the hand for Allah the Exalted, in a way that befits Him, glory be to Him." And Ibn Kathir says about its meaning: "He is present with them, hearing their words and seeing their place, and He knows their inner and outer selves."
+And {{48:10|The hand of Allah is over their hands}}. Al-Muyassar, a concise modern tafsir, says: "And in the ayah is the affirmation of the attribute of the hand for Allah the Exalted, in a way that befits Him, glory be to Him." And while affirming the attribute, Ibn Kathir explains what the context points to: "He is present with them, hearing their words and seeing their place, and He knows their inner and outer selves."
 
 When they stretched out their hands to the Prophet ﷺ, Allah was witness. He knew what was in their hearts.
 
@@ -252,7 +252,7 @@ They should have understood that they were being kept out because of what they h
 
 But Allah didn't shut the door on them. He said: a second chance will come to you. You'll be called to fight a powerful people.
 
-Al-Sa'di says these people are: "Persia and Rome and those who followed their way."
+Al-Sa'di says these people are: "Persia and Rome and those who followed their way." And this is one of the views of the scholars of tafsir; Ibn Kathir mentions other views, among them Hawazin and Banu Hanifah, and Ibn Jarir (al-Tabari) did not specify them.
 
 In other words, if you want to prove you're sincere, the chance is coming.
 

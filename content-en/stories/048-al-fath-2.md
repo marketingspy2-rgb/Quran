@@ -176,7 +176,7 @@ And here you understand {{48:26|imposed upon them the word of righteousness}}. E
 
 So what is "the word of righteousness" (*kalimat al-taqwa*)?
 
-Ibn Kathir reports a hadith in al-Tirmidhi that the Prophet ﷺ said it is: "There is no deity except Allah (*la ilaha illa Allah*)."
+Ibn Kathir says it is "There is no deity except Allah" (*la ilaha illa Allah*), and he reports a hadith on it in al-Tirmidhi traced back to the Prophet ﷺ, and al-Tirmidhi himself called it *gharib* (reported through a single chain).
 
 And al-Sa'di says: "It is 'There is no deity except Allah' and its rights; He bound them to fulfill them."
 

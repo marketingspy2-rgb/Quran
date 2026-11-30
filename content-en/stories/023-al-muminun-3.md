@@ -255,7 +255,7 @@ In the last episode, the surah takes you to the moment every human being will pa
 <details>
 <summary>Sources</summary>
 
-- The hadith of 'A'ishah, "is this the one who steals, commits zina and drinks wine...": reported by Ahmad and al-Tirmidhi, as quoted in the tafsir of Ibn Kathir.
+- The hadith of 'A'ishah, "is this the one who steals, commits zina and drinks wine...": reported by Ahmad, al-Tirmidhi (3175) and Ibn Majah (4198), graded sahih by al-Albani, as quoted in the tafsir of Ibn Kathir.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 
 </details>

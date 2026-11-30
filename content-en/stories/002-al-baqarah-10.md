@@ -74,7 +74,7 @@ And al-Sa'di says that their assumption that kingship "requires a noble lineage 
 
 {{2:248|Indeed, a sign of his kingship is that the chest will come to you in which is assurance from your Lord and a remnant of what the family of Moses and the family of Aaron had left, carried by the angels}}.
 
-A chest (*al-tabut*). They used to have it, and their enemies had taken it. And it came back to them, carried by the angels.
+A chest (*al-tabut*). They had been without it for a long time. And it came back to them, carried by the angels.
 
 ## Except one who takes in the hollow of his hand
 
@@ -254,7 +254,7 @@ Remember Ali 'Imran? {{3:103|And hold firmly to the rope of Allah}}.
 
 And notice once again: "darknesses" is plural. And "the light" is singular. Ibn Kathir says: "Because the truth is one, while disbelief is of many kinds, and all of them are false." And the same thing at the start of Al-An'am (The Cattle): {{6:1|and made the darkness and the light}}, where the Arabic is again the plural, *al-zulumat*, though Saheeh International renders it there as "darkness."
 
-In the next episode, three stories about life and death. Nimrod saying: I give life and cause death. A man passing by a ruined town. And Abraham (Ibrahim), peace be upon him, and the birds.
+In the next episode, three stories about life and death. A tyrant king saying: I give life and cause death. A man passing by a ruined town. And Abraham (Ibrahim), peace be upon him, and the birds.
 
 <details>
 <summary>Sources</summary>

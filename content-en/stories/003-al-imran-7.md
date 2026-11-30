@@ -88,7 +88,7 @@ And here, the closing.
 
 Ibn Kathir relates it from 'A'ishah. Bilal came to call the adhan (the call to prayer) for Fajr. And he found the Prophet ﷺ weeping. He said: O Messenger of Allah, why are you weeping?
 
-The Prophet ﷺ said: "Should I not be a grateful servant? And why should I not do so, when tonight there has been revealed to me: {{3:190|Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding}}."
+The Prophet ﷺ said: "Woe to you, Bilal, what would stop me from weeping, when tonight there has been revealed to me: {{3:190|Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding}}." (Narrated by Ibn Hibban in his Sahih, and quoted by Ibn Kathir.)
 
 Then he said: "Woe to whoever recites it and does not reflect on it."
 
@@ -229,7 +229,7 @@ And al-Biqa'i says that the end of Al-Baqarah "is in reality Ayat al-Kursi (the 
 
 ## The threads of Juz' 4
 
-The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') has Ali 'Imran from ayah 93 to the end, and the beginning of An-Nisa' (which we wrote in full with the fifth and sixth juz'). And the threads:
+The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') has Ali 'Imran from ayah 92 to the end, and the beginning of An-Nisa' (which we wrote in full with the fifth and sixth juz'). And the threads:
 
 **Uhud and the orphans.** Ali 'Imran told the story of Uhud. Seventy martyrs. And the beginning of An-Nisa' (The Women)? It started with the orphans: {{4:2|And give to the orphans their properties}}. Remember? The orphans left behind by the martyrs of Uhud.
 
@@ -241,7 +241,7 @@ The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') ha
 
 **What you love.** {{3:92|Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love}}. And in An-Nisa': {{4:2|and do not substitute the defective [of your own] for the good [of theirs]}}. Don't take the good things from the orphan's wealth and give him the bad.
 
-In the next episode, we begin the third juz' with Surah Al-Baqarah. The longest surah in the Qur'an. And we start from its beginning: {{2:1-2|Alif, Lam, Meem. This is the Book about which there is no doubt}}.
+In the next episode, we begin Surah Al-Baqarah. The longest surah in the Qur'an. And we start from its beginning: {{2:1-2|Alif, Lam, Meem. This is the Book about which there is no doubt}}.
 
 <details>
 <summary>Sources</summary>

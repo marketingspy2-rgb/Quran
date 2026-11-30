@@ -62,7 +62,7 @@ The heart: "so he does not take in what is good."
 
 The sight: a veil "that stops him from looking at the truth."
 
-Remember our journey? The part of Tabarak was about hearing. The part after it was about sight. And the twenty-sixth was about the heart.
+Remember our journey? The part of Tabarak was about hearing. And the part of Qad Sami'a was about Allah hearing, and the twenty-seventh was about sight. And the twenty-sixth was about the heart.
 
 And here all three are sealed shut together. Because when desire rules, it locks every door.
 

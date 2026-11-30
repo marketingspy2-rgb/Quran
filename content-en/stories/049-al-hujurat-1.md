@@ -176,7 +176,7 @@ Do you love faith? Do you feel at ease when you pray? Do you feel that the truth
 
 And al-Sa'di says how: "by what He placed in your hearts of love for the truth and preferring it."
 
-And the opposite: {{49:7|and has made hateful to you disbelief, defiance and disobedience}}. And here al-Sa'di distinguishes the words. *Fusuq*, "defiance": "the major sins." And *'isyan*, "disobedience": "the minor sins."
+And the opposite: {{49:7|and has made hateful to you disbelief, defiance and disobedience}}. And here al-Sa'di distinguishes the words. *Fusuq*, "defiance": "the major sins." And *'isyan*, "disobedience": "the sins below that," meaning the minor ones.
 
 Even the small sin, a good heart hates.
 
@@ -190,7 +190,7 @@ In other words, if you love good, don't give yourself the credit. This is a gift
 
 Notice the word. {{49:9|two factions among the believers}}. Even while they're fighting each other, Allah called them believers.
 
-And al-Sa'di says: "and that faith and the brotherhood of faith do not disappear when there is fighting." In other words, it's a major sin, but it doesn't take you out of Islam.
+And al-Sa'di says: "and that faith, and the brotherhood of faith, do not disappear when there is fighting, as with other major sins that are below shirk." In other words, it's a major sin, but it doesn't take you out of Islam.
 
 And Ibn Kathir reports a story from al-Bukhari and Muslim, from Anas. The Prophet ﷺ went to 'Abdullah ibn Ubayy, riding a donkey. And 'Abdullah ibn Ubayy said, with total rudeness: "Get away from me, by Allah, the smell of your donkey has bothered me."
 

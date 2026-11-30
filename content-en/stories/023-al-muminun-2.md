@@ -114,7 +114,7 @@ And al-Sa'di mentions that Allah answered it: {{11:48|O Noah, disembark in secur
 
 {{23:31|Then We produced after them a generation of others}}.
 
-Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story."
+Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." And Ibn Kathir says: "What is meant by them is 'Ad."
 
 And the same call: {{23:32|Worship Allah; you have no deity other than Him; then will you not fear Him}}.
 

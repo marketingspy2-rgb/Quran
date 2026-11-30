@@ -94,7 +94,7 @@ Sweet water, and salt water. They meet. And they don't mix.
 
 The fresh one, al-Sa'di says: "And they are the rivers running over the face of the earth." And the barrier (*barzakh*): "A partition that prevents one of them from mixing with the other."
 
-And notice *hijran mahjura*, "prohibiting partition." You heard it a little while ago, in the last episode, as {{25:22|Prevented and inaccessible}}. The criminals say it when they see the angels; they want a barrier between themselves and the punishment. And they don't find one. And here Allah puts a barrier between the two seas, and the barrier holds.
+And notice *hijran mahjura*, "prohibiting partition." You heard it a little while ago, in the last episode, as {{25:22|Prevented and inaccessible}}. And according to al-Sa'di's choice, the criminals say it when they see the angels; they want a barrier between themselves and the punishment. And they don't find one. And here Allah puts a barrier between the two seas, and the barrier holds.
 
 ## Lineage and marriage
 

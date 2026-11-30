@@ -44,7 +44,7 @@ Allah swore by five things. Let me take them one at a time.
 
 **The Mount** (*al-Tur*): the mountain. And al-Sa'di says that on it "Allah spoke... to Moses son of 'Imran" "and revealed to him what He revealed of the rulings."
 
-**The Book inscribed** (*al-kitab al-mastur*): al-Sa'di mentioned two possibilities: "the Preserved Tablet, in which Allah wrote everything," or "the Noble Qur'an, which is the best of books."
+**The Book inscribed** (*al-kitab al-mastur*): al-Sa'di mentioned two possibilities: "the Preserved Tablet, in which Allah wrote everything," or "the Noble Qur'an, which is the best book Allah sent down."
 
 And {{52:3|In parchment spread open}}. The *raqq*, "parchment," is the leather they used to write on. And *manshur*, "spread open," means open. And al-Sa'di says: "apparent, not hidden; its state is not hidden from any intelligent person who sees (*basir*)."
 
@@ -84,9 +84,9 @@ Five oaths. And then the answer, in two short ayahs.
 
 {{52:8|Of it there is no preventer}}. No one can push it away and turn it back. And al-Sa'di says: "because the power of Allah cannot be overcome by anyone who tries, and no one who flees can escape it."
 
-And Ibn Kathir mentioned a story about 'Umar ibn al-Khattab. He was walking in Madinah at night, and he passed a house where someone was praying. He stopped to listen. The man was reciting At-Tur. And when he reached {{52:7-8|Indeed, the punishment of your Lord will occur. Of it there is no preventer}}, 'Umar said: "An oath, by the Lord of the Ka'bah, that is true." He got down from his donkey and leaned against a wall. Then he went back home, "and he stayed for a month, with people visiting him in his sickness, not knowing what his illness was."
+And Ibn Kathir mentioned a report that is narrated about 'Umar ibn al-Khattab, with weakness in its chain: that he was walking in Madinah at night, and he passed a house where someone was praying. He stopped to listen. The man was reciting At-Tur. And when he reached {{52:7-8|Indeed, the punishment of your Lord will occur. Of it there is no preventer}}, 'Umar said: "An oath, by the Lord of the Ka'bah, that is true." He got down from his donkey and leaned against a wall. Then he went back home, "and he stayed for a month, with people visiting him in his sickness, not knowing what his illness was."
 
-'Umar ibn al-Khattab, the man Satan runs away from, was sick for a month because of an ayah.
+'Umar ibn al-Khattab, the man Satan runs away from, is reported to have been sick for a month because of an ayah.
 
 ## The day the solid things move
 

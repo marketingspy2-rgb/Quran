@@ -170,7 +170,7 @@ This is the ayah the surah took its second name from: Al-Shari'ah. The word *sha
 
 And look at the order. Right before it is the story of a people who had knowledge, left it, and followed desire. And right after: {{45:18|Then We put you}}. Meaning the Prophet ﷺ, and his nation after him: this is your path.
 
-In Arabic, *shari'ah* originally means the path that goes down to water. The place you drink from.
+In Arabic, *shari'ah* originally means the path that goes down to water. The place you drink from. And al-Qurtubi says that the *mashra'ah* of water is "the place where the drinkers come down to drink."
 
 Imagine a man in the desert, thirsty. There's one path that will get him to water. And around him are lots of people pointing: go this way, go that way. And they themselves don't even know where the water is.
 

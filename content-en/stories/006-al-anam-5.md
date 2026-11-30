@@ -184,7 +184,7 @@ Al-Sa'di says: "What was for Allah, they did not care about or pay attention to.
 
 {{6:137|And likewise, to many of the polytheists their partners have made [to seem] pleasing the killing of their children}}.
 
-Al-Sa'di mentions: "It is *wa'd*, the burying alive: they used to bury their children for fear of poverty, and the girls for fear of shame."
+Al-Sa'di mentions: "It is *wa'd*, the burying alive: they used to bury their sons for fear of poverty, and the girls for fear of shame."
 
 Imagine it. A little girl. And her father buries her alive. And for them this was religion and custom!
 

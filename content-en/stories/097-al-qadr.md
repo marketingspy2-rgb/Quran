@@ -64,6 +64,6 @@ But first: if you knew you had one night worth your whole lifetime, what's the f
 - Its being Makkan according to most, and the view that it is Madinan: Ibn 'Ashur.
 - "Whoever stands in prayer on the Night of Decree out of faith and seeking reward": al-Bukhari (1901) and Muslim (760).
 - "I came out to tell you about the Night of Decree, but so-and-so and so-and-so quarrelled": Sahih al-Bukhari (2023).
-- "O Allah, You are Pardoning and You love to pardon, so pardon me": Ibn Kathir from Ahmad, and al-Tirmidhi.
+- "O Allah, You are Pardoning and You love to pardon, so pardon me": Ahmad, al-Tirmidhi (3513), who said *hasan sahih*, and Ibn Majah (3850), graded sahih by al-Albani, as cited by Ibn Kathir.
 
 </details>

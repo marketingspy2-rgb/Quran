@@ -323,5 +323,6 @@ In the next episode, questions. {{10:31|Say, "Who provides for you from the heav
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and why it is named after the people of Jonah: al-Biqa'i, Nazm al-Durar.
+- The difference between the sun and the moon: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 
 </details>

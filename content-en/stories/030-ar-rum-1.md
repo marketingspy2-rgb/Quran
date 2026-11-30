@@ -20,7 +20,7 @@ It's as if the idol-worshippers were saying to the Muslims: you see? The People 
 
 And Ibn Kathir mentions that these ayahs (verses) came down "when Sabur, the king of Persia, overran the Levant and the lands of al-Jazirah next to it and the farthest lands of the Romans, and drove Heraclius, the king of the Romans, until he forced him to take refuge in Constantinople, and besieged him there for a long time."
 
-The Romans didn't suffer a small defeat. They were beaten until their king was under siege in his own capital.
+(Ibn Kathir himself calls him "Kisra" (Chosroes) in the narrations he reports, and what is known among historians is that the king of Persia at that time was Khosrow Parviz.) The Romans didn't suffer a small defeat. They were beaten until their king was under siege in his own capital.
 
 And al-Tafsir al-Muyassar, a concise modern tafsir, says: "It was named Ar-Rum because it opens with the news of the Romans and the victory they would have in the future, and this word does not appear in the Noble Qur'an except at the opening of this surah."
 

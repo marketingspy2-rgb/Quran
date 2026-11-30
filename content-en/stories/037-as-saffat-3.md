@@ -8,7 +8,7 @@ In the last episode we saw Noah, Abraham and his son. And the story of Noah and 
 
 Now the row carries on. Four stories one after another, with five prophets in them: Moses and Aaron, Elias, Lot, and Jonah.
 
-But watch out from now on: not all of them will close with the same refrain. One of them in particular has a story that will end in a different way. And we'll see why.
+But watch out from now on: not all of them will close with the same refrain. Lot and Jonah won't receive the greeting of peace by name, and Jonah's story in particular will end in a different way. And we'll see why.
 
 ## Moses and Aaron
 
@@ -186,7 +186,7 @@ What rescued him was glorifying Allah.
 
 But when was he glorifying Him? Al-Sa'di says both: "in his earlier time, by his abundant worship of his Lord, glorifying Him and praising Him," in other words before any of this happened. "And in the belly of the fish," in other words when he said his famous words: {{21:87|There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers}}.
 
-And Ibn Kathir passes on a saying that explains this idea. It says: "Get to know Allah in times of ease, and He will know you in times of hardship."
+And Ibn Kathir mentions here, from the Prophet's ﷺ advice to Ibn 'Abbas: "Get to know Allah in times of ease, and He will know you in times of hardship."
 
 Jonah knew his Lord while he was well. So when he fell, his Lord knew him.
 

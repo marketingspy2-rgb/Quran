@@ -52,7 +52,7 @@ And Ibn Kathir reports from Abu Jabirah ibn al-Dahhak that the ayah came down ab
 
 So the Prophet ﷺ would call a man by one of these names, and they would say to him: "O Messenger of Allah, he gets angry at that." So the ayah came down.
 
-And al-Sa'di makes the limit clear: "Let none of you taunt his brother and give him a nickname he hates to be called." And: "As for nicknames that are not blameworthy, they are not included in this."
+And al-Sa'di makes the limit clear: "Let none of you taunt his brother, and give him a nickname of blame that he hates to be called by." And: "As for nicknames that are not blameworthy, they are not included in this."
 
 In other words, a nice nickname the person likes is fine. But one that bothers him, no.
 
@@ -94,7 +94,7 @@ The step after assumption.
 
 You've assumed something about him. And now you want to make sure. You search. You ask around. You go into his account. You read his messages.
 
-And al-Sa'di says: "Do not search out the private faults of the Muslims, and do not chase after them; leave the Muslim as he is, and make use of overlooking his slips."
+And al-Sa'di says: "Do not search out the private faults of the Muslims, and do not chase after them; leave the Muslim as he is, and make use of overlooking those of his affairs which, if searched into, would reveal what should not be seen."
 
 "Overlooking" (*taghaful*). That is, you see the mistake, and you act as if you didn't see it. That isn't stupidity. That's generosity.
 

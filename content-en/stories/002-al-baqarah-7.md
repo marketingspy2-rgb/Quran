@@ -128,6 +128,8 @@ And al-Sa'di mentions: "Otherwise, the one who made the bequest has his reward s
 
 You made your bequest properly, and they changed it after you? Your reward is safe. And the sin is on them.
 
+But take note: parents and relatives who inherit had their shares fixed by Allah later, in the ayahs of inheritance, and the Prophet ﷺ said: "No bequest for an heir" (narrated by Abu Dawud and al-Tirmidhi). Most scholars of tafsir say this ayah was abrogated by the ayahs of inheritance, and al-Sa'di says its ruling still stands for relatives who do not inherit.
+
 ## Fasting is decreed upon you
 
 {{2:183|O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous}}

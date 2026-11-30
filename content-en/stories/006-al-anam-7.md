@@ -102,7 +102,7 @@ And then comes what may be the most beautiful ayah in the surah:
 
 {{6:162|Say, "Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds}}.
 
-{{6:162|my rites of sacrifice}} (*nusuki*): that is, my slaughtering of animals. And pay attention. The whole surah has been about the polytheists who slaughter for their idols. And now: my sacrifice is for Allah.
+{{6:162|my rites of sacrifice}} (*nusuki*): that is, my slaughtering of animals. And pay attention. The surah has talked a lot about the polytheists who slaughter for their idols. And now: my sacrifice is for Allah.
 
 Al-Sa'di says about {{6:162|my living and my dying}}: "That is, what I do in my life, and what Allah brings about for me and decrees for me at my death."
 
@@ -132,7 +132,7 @@ Why is one person rich and another poor? One strong and another weak? {{6:165|th
 
 {{6:165|Indeed, your Lord is swift in penalty; but indeed, He is Forgiving and Merciful}}.
 
-Look. Punishment and mercy in one sentence. And al-Biqa'i notices something subtle. He says that {{6:165|but indeed, He is Forgiving and Merciful}} comes with emphasis (in the Arabic, with the emphatic words *inna* and *la-*), while {{6:165|swift in penalty}} doesn't. And this "looks back to His saying: {{6:12|He has decreed upon Himself mercy}}."
+Look. Punishment and mercy in one sentence. And al-Biqa'i notices something subtle. He says that {{6:165|but indeed, He is Forgiving and Merciful}} comes with extra emphasis (in the Arabic, with the emphatic words *inna* and *la-*), while {{6:165|swift in penalty}} doesn't get that extra emphasis. And this "looks back to His saying: {{6:12|He has decreed upon Himself mercy}}."
 
 Mercy is stronger. And do you remember Episode 1? {{6:12|He has decreed upon Himself mercy}}.
 

@@ -134,7 +134,7 @@ Fear and hope. Together.
 
 And al-Sa'di says the ayah described him "by outward and inward deeds." The outward: prostrating and standing. And the inward: fear and hope.
 
-And when Ibn 'Umar recited this ayah, he said: "That is 'Uthman ibn 'Affan." Because 'Uthman was known for praying a great deal at night.
+And it is narrated that when Ibn 'Umar recited this ayah, he said: "That is 'Uthman ibn 'Affan." Because 'Uthman was known for praying a great deal at night.
 
 And Ibn Kathir mentions a hadith: the Prophet ﷺ visited a young man who was dying. He said to him: "How do you find yourself?" He said: "I have hope, and I have fear." So the Prophet ﷺ said: "These two never come together in the heart of a servant in a moment like this, except that Allah, Mighty and Majestic, gives him what he hopes for and makes him safe from what he fears."
 

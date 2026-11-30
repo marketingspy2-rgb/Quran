@@ -58,7 +58,7 @@ Khawlah came to the Prophet ﷺ. She sat in front of him. And she told him what 
 
 And the Prophet ﷺ, in this narration, kept saying to her: "O Khuwaylah, your cousin is a very old man, so fear Allah regarding him." In other words: be patient with him, he's old.
 
-In another narration that Ibn 'Ashur reports, the Prophet ﷺ told her that she had become forbidden to him. And she said words to him that break your heart. She said: "I have little children: if I leave them with him, they will be lost, and if I keep them with me, they will go hungry."
+In another narration that Ibn 'Ashur reports from the narrations of the scholars of tafsir, whose chains have gaps and weakness in them, the Prophet ﷺ told her that she had become forbidden to him. And she said words to him that break your heart. She said: "I have little children: if I leave them with him, they will be lost, and if I keep them with me, they will go hungry."
 
 Stay with that sentence for a moment. If the children went with their father, they'd be lost, because he was old and couldn't look after them. And if they stayed with her, they'd go hungry, because she had nothing to feed them. So where could she turn?
 

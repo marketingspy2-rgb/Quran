@@ -38,12 +38,13 @@ And there's something else: the situation itself is unusual. A father weeping fo
 @@ ashab-alayka
 title: Shu'ayb without “their brother”
 hook: In Surah Ash-Shu'ara': “their brother Noah”, “their brother Hud”, “their brother Salih”, “their brother Lot”. Then we reach Shu'ayb... and it doesn't say “their brother”!
-level: thabit
+level: khilaf
+note: This is Ibn Kathir's explanation. Al-Zamakhshari and Ibn 'Ashur (and it is the view of Qatadah) say the companions of the thicket were a nation other than Madyan, and Shu'ayb was not one of them by descent, which is why it doesn't say “their brother”.
 v: 26:106 | إِذْ قَالَ لَهُمْ [أَخُوهُمْ] نُوحٌ أَلَا تَتَّقُونَ
 v: 26:176-177 | كَذَّبَ أَصْحَابُ الْأَيْكَةِ الْمُرْسَلِينَ إِذْ قَالَ لَهُمْ [شُعَيْبٌ] أَلَا تَتَّقُونَ
 v: 7:85 | وَإِلَى مَدْيَنَ [أَخَاهُمْ] شُعَيْبًا
 src: Ibn Kathir in his tafsir on the ayah of Ash-Shu'ara'.
-quiz: Why didn't the Qur'an say “their brother Shu'ayb” about the companions of the thicket? | *Because they were named after a thicket they worshipped, so he wasn't linked to them as a brother | Because Shu'ayb wasn't from their tribe at all | Only for the sake of the rhythm
+quiz: On Ibn Kathir's explanation, why didn't the Qur'an say “their brother Shu'ayb” about the companions of the thicket? | *Because they were named after a thicket they worshipped, so he wasn't linked to them as a brother | Because they denied him | Only for the sake of the rhythm
 ---
 Surah Ash-Shu'ara' (The Poets) follows one pattern. Each story begins with the same sentence: the people of so-and-so denied the messengers, when their brother so-and-so said to them... Noah (Nuh), Hud, Salih, Lot (Lut). Four times. For example: {{26:106|When their brother Noah said to them, "Will you not fear Allah}}.
 
@@ -117,7 +118,7 @@ title: “When He took me out of prison”
 hook: Joseph counts Allah's blessings on him in front of his brothers. He mentioned the prison... and said nothing about the well. Why?
 level: istinbat
 v: 12:100 | وَقَدْ أَحْسَنَ بِي إِذْ أَخْرَجَنِي مِنَ [السِّجْنِ] وَجَاءَ بِكُمْ مِنَ الْبَدْوِ مِنْ بَعْدِ أَنْ [نَزَغَ الشَّيْطَانُ] بَيْنِي وَبَيْنَ إِخْوَتِي
-src: al-Qurtubi in his tafsir, Ibn Kathir on the ayah, and al-Sa'di's tafsir (he didn't say "took me out of the well", out of the perfection of his generosity, so that his brothers wouldn't be embarrassed).
+src: al-Qurtubi in his tafsir, Ibn Kathir on the ayah, and al-Sa'di's tafsir (he mentioned his state in the prison and not his state in the well, out of his complete forgiveness of his brothers, and because he would not bring up that sin).
 quiz: Whom did Joseph hold responsible for what happened between him and his brothers? | *Satan | His brothers | Himself
 ---
 Picture the scene. Joseph (Yusuf, peace be upon him) has become the 'Aziz, the great minister of Egypt, and his brothers, who threw him into the well when he was small, are standing in front of him. He has just told them: {{12:92|No blame will there be upon you today}}. That is, no reproach at all.

@@ -26,7 +26,7 @@ Abraham understood that these guests hadn't come only for the good news. There w
 
 {{51:33|stones of clay}}. In other words, clay that had turned to stone.
 
-And {{51:34|Marked}} (*musawwamah*). That means labeled. And al-Sa'di says: "marked, on every stone the name of the one it was for." Imagine. Every stone with one person's name written on it. Not a single stone falls by mistake.
+And {{51:34|Marked}} (*musawwamah*). That means labeled. And al-Sa'di says: "marked, on every stone of them the sign of the one it was for." And Ibn Kathir says: "Every stone had its owner's name on it." Imagine. Every stone with one person's name written on it. Not a single stone falls by mistake.
 
 And do you remember Surah Al-Qamar (The Moon)? {{54:49|Indeed, all things We created with predestination}}. Even the stones have their measure. Each one has its owner.
 
@@ -44,7 +44,7 @@ A whole town. And in it only one house of believers. And al-Sa'di says: "They we
 
 Imagine. Lot living in a town that was entirely against him. Even his wife. And still he stood firm.
 
-And notice: {{51:36|of Muslims}}. Lot, peace be upon him, thousands of years before Muhammad ﷺ, is called a Muslim. Because Islam means submitting yourself to Allah. And all the prophets were upon it.
+And notice: {{51:36|of Muslims}}. Lot, peace be upon him, a long time before Muhammad ﷺ, is called a Muslim. Because Islam means submitting yourself to Allah. And all the prophets were upon it.
 
 {{51:37|And We left therein a sign}}. And who is the sign for? {{51:37|for those who fear the painful punishment}}. Only the one who fears benefits from the sign. And the one who doesn't fear walks past it and doesn't see it.
 
@@ -158,7 +158,7 @@ And the question, full of astonishment at them and rebuke: {{51:53|Did they sugg
 
 And the answer: {{51:53|Rather, they [themselves] are a transgressing people}}. And al-Sa'di says: "their hearts resembled each other in disbelief and transgression, so their words resembled each other."
 
-And do you remember At-Tur (The Mount)? {{52:32|or are they a transgressing people}}. Exactly the same phrase. In two surahs side by side.
+And do you remember At-Tur (The Mount)? {{52:32|or are they a transgressing people}}. Almost the same description. In two surahs side by side.
 
 They don't need to hand it down to each other. A heart that has transgression in it produces the same words in every age.
 
@@ -275,7 +275,7 @@ And Surah Qaf, which we'll reach on the next journey, also has an ayah about see
 <details>
 <summary>Sources</summary>
 
-- "Because he sensed that they were messengers...", the people of Lot ("by associating partners with Allah..."), "marked, on every stone the name of the one it was for", "arguing with them about the people of Lot...", "They were the household of Lot...", Pharaoh ("he turned his side away..." and "And they knew..."), "the barren wind" ("the one in which there is no good"), the she-camel "a visible sign", "looking at their punishment with their own eyes", "with mighty strength and power", "of its regions and sides", "with provision", "We have spread out", "prepared it in the best of ways...", "So flee to Allah" ("Allah called returning to Him 'fleeing'...", "Everyone you fear...", "fleeing from ignorance to knowledge...", "is the foundation of fleeing to Him"), "their hearts resembled each other...", "And likewise the believers...", "Your duty is only to convey...", the two kinds of reminder, "This is the purpose for which Allah created...", "that includes knowing Him, loving Him...", "Indeed, the more the servant grows in knowledge...", "the Provider", "*dhanuban*" ("a share and an allotment" and "For the way of Allah with the nations is one"): al-Sa'di.
+- "Because he sensed that they were messengers...", the people of Lot ("by associating partners with Allah..."), "marked, on every stone of them the sign of the one it was for", "arguing with them about the people of Lot...", "They were the household of Lot...", Pharaoh ("he turned his side away..." and "And they knew..."), "the barren wind" ("the one in which there is no good"), the she-camel "a visible sign", "looking at their punishment with their own eyes", "with mighty strength and power", "of its regions and sides", "with provision", "We have spread out", "prepared it in the best of ways...", "So flee to Allah" ("Allah called returning to Him 'fleeing'...", "Everyone you fear...", "fleeing from ignorance to knowledge...", "is the foundation of fleeing to Him"), "their hearts resembled each other...", "And likewise the believers...", "Your duty is only to convey...", the two kinds of reminder, "This is the purpose for which Allah created...", "that includes knowing Him, loving Him...", "Indeed, the more the servant grows in knowledge...", "the Provider", "*dhanuban*" ("a share and an allotment" and "For the way of Allah with the nations is one"): al-Sa'di.
 - "*Bi-aydin*" ("with strength," from Ibn 'Abbas, Mujahid, Qatadah and al-Thawri), the pairs, "so that you know that the Creator is One...", "I only created them to command them to worship Me...", and the hadith qudsi "O son of Adam, devote yourself to My worship..." (al-Tirmidhi: "hasan gharib"): Ibn Kathir.
 - "To show the truth of what Surah 'Qaf' warned of," and "since Adh-Dhariyat closed by confirming the threat" (from the aim of At-Tur): al-Biqa'i, Nazm al-Durar.
 

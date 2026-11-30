@@ -66,7 +66,7 @@ And that's the fourth time. And the last in this full form.
 
 The story of Pharaoh is the shortest story. Only two ayahs (verses).
 
-But look at the words "all of them": {{54:42|They denied Our signs, all of them}}. Al-Sa'di says that Allah supported Moses (Musa) "with clear signs and dazzling miracles, and made them witness lessons that no one else witnessed."
+But look at the words "all of them": {{54:42|They denied Our signs, all of them}}. Al-Sa'di says that Allah supported Moses (Musa) "with dazzling signs and overpowering miracles, and made them witness lessons that He made no one else witness."
 
 Pharaoh and his people saw more than anyone. The staff, and the hand, and the flood, and the locusts, and the sea splitting. And they denied all of it.
 
@@ -94,7 +94,7 @@ They have only one thing: we are many. We are a united group. We will win.
 
 And here there is a really lovely story.
 
-Ibn Kathir mentioned from 'Ikrimah that when this ayah came down in Makkah, 'Umar ibn al-Khattab (may Allah be pleased with him) wondered: "Which assembly will be defeated? Which assembly will be overcome?"
+Ibn Kathir mentioned a narration from 'Ikrimah (and 'Ikrimah never met 'Umar, so the narration is broken) that when this ayah came down in Makkah, 'Umar ibn al-Khattab (may Allah be pleased with him) wondered: "Which assembly will be defeated? Which assembly will be overcome?"
 
 Because the Muslims in Makkah were few. Weak. They had no army. How could {{54:45|[Their] assembly will be defeated}} be?
 

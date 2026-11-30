@@ -36,7 +36,7 @@ Notice that the ayah (verse) has tied two things together: the nearness of the D
 
 Why? Because the splitting of the moon is a sign. Al-Sa'di says that the Hour "has come near, its moment has arrived, and the time of its coming is at hand."
 
-And Ibn Kathir mentioned a hadith from Anas, that the Prophet ﷺ addressed his Companions when the sun was close to setting and only a little of it was left, and said: "By the One in whose hand is my soul, what remains of this world, compared with what has passed of it, is only like what remains of this day of yours compared with what has passed of it." (There is discussion of its chain, which Ibn Kathir mentioned.)
+And Ibn Kathir mentioned a hadith narrated from Anas (its chain has been criticized, and it has a supporting report in Ahmad from Ibn 'Umar with the same meaning), that the Prophet ﷺ addressed his Companions when the sun was close to setting and only a little of it was left, and said: "By the One in whose hand is my soul, what remains of this world, compared with what has passed of it, is only like what remains of this day of yours compared with what has passed of it." (There is discussion of its chain, which Ibn Kathir mentioned.)
 
 Imagine. If the whole of this world were a single day, we would now be in the last few minutes before sunset.
 
@@ -180,7 +180,7 @@ Notice that the story of 'Aad is very short. Just two ayahs about the punishment
 
 {{54:19|a screaming wind}}: al-Sa'di says: "extremely violent." And it went on, he says, {{69:7|for seven nights and eight days in succession}}.
 
-{{54:20|Extracting the people}}. It tears them out of the ground. Al-Sa'di says: "So it lifts them up into the air of the sky, then smashes them against the ground."
+{{54:20|Extracting the people}}. It tears them out of the ground. Al-Sa'di says: "So it lifts them up into the air of the sky, then hurls them to the ground and destroys them."
 
 And {{54:20|as if they were trunks of palm trees uprooted}}. Anyone who has lived in the Gulf knows this picture. When a palm tree falls and is torn out from its roots, the long trunk is left lying on the ground, hollow. And 'Aad were known for how tall their bodies were. So they became like fallen palm trunks.
 

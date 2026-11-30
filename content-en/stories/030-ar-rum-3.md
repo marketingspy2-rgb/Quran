@@ -256,7 +256,7 @@ And he says a sentence that sums up the whole juz': "This shows that every belie
 
 Certainty gives you weight. And whoever has no certainty is light; any wind carries him off.
 
-And Ibn Kathir mentions an amazing story about 'Ali ibn Abi Talib. From Qatadah: "A man from the Khawarij called out to 'Ali (may Allah be pleased with him) while he was in prayer, the dawn prayer, and said: {{39:65|And it was already revealed to you and to those before you that if you should associate [anything] with Allah, your work would surely become worthless, and you would surely be among the losers}}." The Khawarij were a group who broke away from 'Ali.
+And Ibn Kathir mentions a story that is narrated about 'Ali ibn Abi Talib. Qatadah narrates it: "A man from the Khawarij called out to 'Ali (may Allah be pleased with him) while he was in prayer, the dawn prayer, and said: {{39:65|And it was already revealed to you and to those before you that if you should associate [anything] with Allah, your work would surely become worthless, and you would surely be among the losers}}." The Khawarij were a group who broke away from 'Ali.
 
 In other words, this man was accusing 'Ali, while he was leading the people in the dawn prayer, by reciting at him the ayah about *shirk*, as if he were saying to him: you're a *mushrik*, someone who associates partners with Allah.
 
