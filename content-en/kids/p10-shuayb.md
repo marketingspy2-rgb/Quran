@@ -12,7 +12,7 @@
     "11:86": {"w": "What remains", "i": "", "move": "Say: O Allah, bless what You have given us"},
     "11:87": {"w": "your prayer", "i": "", "move": "Say: O my Lord, make my prayer keep me away from wrong"},
     "11:88": {"w": "my success", "i": "", "move": "Say: My success is only through Allah"},
-    "11:94": {"w": "We saved", "i": "", "move": "Say: Alhamdulillah, praise be to Allah who saves the believers"}
+    "11:94": {"soft": true, "w": "We saved", "i": "", "move": "Say: Alhamdulillah, praise be to Allah who saves the believers"}
   },
   "ask": "What wrong thing did the people of Shu'ayb, peace be upon him, do when they sold things? And what did Shu'ayb say about himself?",
   "mission": "Today, if you share something with your brothers and sisters or your friends, share it fairly, and leave them as much as you keep.",

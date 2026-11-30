@@ -23,7 +23,7 @@
     "30": {"w": "taste", "i": "", "move": "Say calmly: I seek refuge in Allah"},
     "31": {"w": "attainment", "i": "🏆", "move": "Raise your hands high, meaning: a win"},
     "32": {"w": "grapevines", "i": "🍇", "move": "Pretend you are picking a bunch of grapes"},
-    "33": {"w": "equal age", "i": "", "move": "Say: O Allah, I ask You for Paradise"},
+    "33": {"soft": true, "w": "equal age", "i": "", "move": "Say: O Allah, I ask You for Paradise"},
     "34": {"w": "full cup", "i": "", "move": "Pretend you are holding up a full cup"},
     "35": {"w": "ill speech", "i": "🕊️", "move": "Put your finger on your lips, meaning: no bad words there"},
     "36": {"w": "gift", "i": "🎁", "move": "Open your hands, meaning: a gift from Allah"},

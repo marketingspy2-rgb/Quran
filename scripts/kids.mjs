@@ -36,8 +36,10 @@ const inline0 = t => esc(t)
   .replace(/«([^»]+)»/g, '<q>$1</q>');
 // English prose also marks a transliterated Arabic word with *single stars*: it becomes <em>.
 const inline = t => EN() ? inline0(t).replace(/\*([^*\s][^*]*?)\*/g, '<em>$1</em>') : inline0(t);
-// English edition: a card also carries the verse's Arabic text ("ar"), shown small above the meaning.
-const withAr = (c, s, n) => EN() ? { ...c, ar: quranAr()[s][n - 1] } : c;
+// English edition: a card also carries the verse's Arabic text ("ar"), shown small above the meaning. A key marked
+// "soft" (a meaning too heavy for a child reading alone) gets soft: 1: the card shows the Arabic and asks the parent to
+// read the meaning together, and the guessing game leaves it out.
+const withAr = (c, s, n, key) => EN() ? { ...c, ar: quranAr()[s][n - 1], ...(key && key.soft ? { soft: 1 } : {}) } : c;
 // English edition: its folder has no audio/, it shares the Arabic edition's recitations one level up.
 const AUDIO = () => EN() ? '../audio/kids/' : 'audio/kids/';
 
@@ -81,7 +83,7 @@ export function parseKids(md, file) {
       if (at < 0) err(`key word "${key.w}" is not in verse ${n}: ${fold(text)}`);
       if (key.i && PEOPLE.test(key.i)) err(`verse ${n}: the picture ${key.i} shows a person, a face or a hand`);
       if (!key.move || key.move.length < 6) err(`verse ${n} needs a "move" (a hand movement)`);
-      blocks.push(withAr({ t: 'v', n, text, k: [at, want.length], i: key.i || '', move: key.move }, meta.s, n));
+      blocks.push(withAr({ t: 'v', n, text, k: [at, want.length], i: key.i || '', move: key.move }, meta.s, n, key));
       continue;
     }
     if (/\[\[/.test(t)) err(`a verse card must be alone on its line: ${t.slice(0, 60)}`);
@@ -120,7 +122,7 @@ function verseCard(s, n, key, err) {
   if (at < 0) err(`key word "${key.w}" is not in verse ${s}:${n}: ${fold(text)}`);
   if (key.i && PEOPLE.test(key.i)) err(`verse ${s}:${n}: the picture ${key.i} shows a person, a face or a hand`);
   if (!key.move || key.move.length < 6) err(`verse ${s}:${n} needs a "move" (a hand movement)`);
-  return withAr({ t: 'v', s, n, sn: EN() ? `Surah ${SURAH_NAMES[s]}` : `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move }, s, n);
+  return withAr({ t: 'v', s, n, sn: EN() ? `Surah ${SURAH_NAMES[s]}` : `سورة ${SURAH_NAMES[s]}`, text, k: [at, want.length], i: key.i || '', move: key.move }, s, n, key);
 }
 
 function parseProphet(md, file, meta, m, err) {

@@ -14,7 +14,7 @@
     "22": {"w": "pleasure", "i": "🌳", "move": "Open your hands and smile"},
     "23": {"w": "adorned couches", "i": "🛋️", "move": "Sit comfortably, as if on a lovely chair"},
     "24": {"w": "radiance", "i": "🌸", "move": "Put your hands beside your cheeks, meaning: happy and glowing"},
-    "25": {"w": "drink", "i": "🥤", "move": "Pretend you are holding a cup and drinking"},
+    "25": {"soft": true, "w": "drink", "i": "🥤", "move": "Pretend you are holding a cup and drinking"},
     "26": {"w": "musk", "i": "🌹", "move": "Bring your hand close to your nose as if you are smelling something lovely"},
     "27": {"w": "Tasneem", "i": "⛲", "move": "Move your hand from up high to down low, like a spring of water from high up"},
     "28": {"w": "near", "i": "", "move": "Raise your hands and say: O Allah, I ask You for al-Firdaws"},

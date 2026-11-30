@@ -11,7 +11,7 @@
     "26:149": {"w": "carve", "i": "⛰️", "move": "Say: Alhamdulillah for the home I live in."},
     "7:73": {"w": "she-camel", "i": "🐪", "move": "Stroke gently with your hand, as if you were stroking a camel."},
     "26:155": {"w": "drink", "i": "💧", "move": "Hold up one finger, then another finger. It means: a day for her, and a day for them."},
-    "7:77": {"w": "hamstrung", "i": "", "move": "Say calmly: La hawla wa la quwwata illa billah, there is no power and no strength except with Allah."},
+    "7:77": {"soft": true, "w": "hamstrung", "i": "", "move": "Say calmly: La hawla wa la quwwata illa billah, there is no power and no strength except with Allah."},
     "11:66": {"w": "We saved Salih", "i": "🛡️", "move": "Say: Alhamdulillah, praise be to Allah, who saves the believers."}
   },
   "ask": "What sign did Allah give the people of Thamud? And what was the water agreement?",

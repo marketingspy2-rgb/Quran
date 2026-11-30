@@ -8,7 +8,7 @@
   "hue": 225,
   "keys": {
     "12:22": {"w": "judgment", "i": "", "move": "Say: O Lord, teach me, and make me one of those who do good."},
-    "12:23": {"w": "the refuge of Allah", "i": "", "move": "Say: Ma'adhallah, I seek refuge in Allah from every wrong."},
+    "12:23": {"soft": true, "w": "the refuge of Allah", "i": "", "move": "Say: Ma'adhallah, I seek refuge in Allah from every wrong."},
     "12:33": {"w": "prison", "i": "", "move": "Raise your hands and say: O Lord, turn harm away from me."},
     "12:39": {"w": "the One", "i": "", "move": "Raise your finger and say: Allah, the One, the Prevailing."},
     "12:42": {"w": "Mention me", "i": "", "move": "Say: Alhamdulillah, Allah doesn't forget anyone."}

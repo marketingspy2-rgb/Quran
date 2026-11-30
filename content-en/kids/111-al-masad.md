@@ -9,7 +9,7 @@
   "keys": {
     "1": {"w": "ruined", "i": "🥀", "move": "Lower your hands slowly, like something that lost"},
     "2": {"w": "wealth", "i": "💰", "move": "Open your empty hand. It means: nothing helped him"},
-    "3": {"w": "flame", "i": "", "move": "Put your hand on your heart and say: Allah is just"},
+    "3": {"soft": true, "w": "flame", "i": "", "move": "Put your hand on your heart and say: Allah is just"},
     "4": {"w": "firewood", "i": "🪵", "move": "Bend down and pretend you are picking a thorn up off the path and throwing it far away"},
     "5": {"w": "fiber", "i": "🪢", "move": "Use your hands as if you are twisting a rope"}
   },

@@ -9,7 +9,7 @@
   "keys": {
     "17": {"w": "disbelieving", "i": "", "move": "Say: Praise be to Allah for the blessing of faith"},
     "18": {"w": "create", "i": "", "move": "Say: Glory be to the Creator"},
-    "19": {"w": "destined", "i": "🌱", "move": "Put your hand down low, then raise it little by little, like something growing"},
+    "19": {"soft": true, "w": "destined", "i": "🌱", "move": "Put your hand down low, then raise it little by little, like something growing"},
     "20": {"w": "way", "i": "🛤️", "move": "Point forward, meaning: Allah made the way easy for us"},
     "21": {"w": "grave", "i": "", "move": "Say calmly: To Allah we belong and to Him we will return"},
     "22": {"w": "resurrect", "i": "🌱", "move": "Close your hand, then open it, meaning: Allah raises us again"},

@@ -16,7 +16,7 @@
     "7": {"w": "witnesses", "i": "", "move": "Say: Allah sees everything"},
     "8": {"w": "Praiseworthy", "i": "", "move": "Put your hand on your heart and say: I believe in Allah"},
     "9": {"w": "Witness", "i": "🌌", "move": "Point up, meaning: Allah sees and knows"},
-    "10": {"w": "repented", "i": "🚪", "move": "Open your hands, meaning: the door of repentance is open"},
+    "10": {"soft": true, "w": "repented", "i": "🚪", "move": "Open your hands, meaning: the door of repentance is open"},
     "11": {"w": "great attainment", "i": "🏆", "move": "Raise your hands high, meaning: a great win"},
     "12": {"w": "severe", "i": "", "move": "Say: Allah is stronger than everyone"},
     "13": {"w": "repeats", "i": "🌱", "move": "Close your hand, then open it, meaning: Allah begins creation and brings it back"},

@@ -33,3 +33,7 @@ html[dir=ltr] .k-h1{font-size:34px;line-height:1.1}
 #kids .k-think:not(.open) .k-think-a{max-height:0}
 /* the "memorised" button's English is longer */
 #kids .k-mem{font-size:17.5px;padding:0 24px}
+/* A card whose meaning is for a grown-up to read with the child: the Arabic shows, the meaning folds away. */
+html[dir=ltr] .kv-ar.soft{font-size:1.35em;line-height:2}
+html[dir=ltr] .kv-soft{margin:.4em 0 .2em;font-size:.92em}
+html[dir=ltr] .kv-soft summary{cursor:pointer;color:var(--muted, #777);font-weight:600}

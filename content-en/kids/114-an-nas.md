@@ -11,7 +11,7 @@
     "2": {"w": "Sovereign", "i": "", "move": "Lift your head and look up, and say: Allah is greater than everything"},
     "3": {"w": "God", "i": "", "move": "Raise your index finger. It means: Allah is One, with no one alongside Him"},
     "4": {"w": "retreating whisperer", "i": "💭", "move": "Move your hand as if you are pushing something away, and say: A'udhu billah (I seek refuge in Allah)"},
-    "5": {"w": "breasts", "i": "❤️", "move": "Put your hand on your chest, where your heart is"},
+    "5": {"soft": true, "w": "breasts", "i": "❤️", "move": "Put your hand on your chest, where your heart is"},
     "6": {"w": "jinn and mankind", "i": "", "move": "Point two ways: right and left"}
   },
   "ask": "What happens to the whisperer when you remember Allah?",
