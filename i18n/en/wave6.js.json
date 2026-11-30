@@ -1,0 +1,230 @@
+[
+[
+"  ['ضاقت عليّ', 'faraj'], ['أبي رزق وبركة', 'rizq'], ['أذنبت وأبي أرجع', 'maghfira'], ['محتار وش الصح', 'hidaya'],\n  ['قلبي مو مرتاح', 'qalb'], ['أحس إني لحالي', 'hifz'], ['دعيت وأنتظر', 'ijaba'], ['تعبت وما أحد شاف', 'ajr'],\n  ['خايف من الآخرة', 'najat'], ['أشتاق للجنة', 'jannah'], ['أبي الله يحبني', 'hubb'], ['الحق مغلوب', 'nasr'],",
+"  ['Things feel tight', 'faraj'], ['I need provision and blessing', 'rizq'], ['I slipped and want to come back', 'maghfira'], [\"I'm not sure what's right\", 'hidaya'],\n  [\"My heart isn't at rest\", 'qalb'], ['I feel alone', 'hifz'], [\"I made du'a and I'm waiting\", 'ijaba'], ['I tried hard and no one saw', 'ajr'],\n  [\"I'm afraid of the Hereafter\", 'najat'], ['I long for Paradise', 'jannah'], ['I want Allah to love me', 'hubb'], ['The truth seems to be losing', 'nasr'],"
+],
+[
+"'من فضله، بلا شرط'",
+"'Out of His grace, no condition'"
+],
+[
+"<i aria-hidden=\"true\">←</i>",
+"<i aria-hidden=\"true\">→</i>"
+],
+[
+"aria-label=\"آية ${AR(f + i)}\"",
+"aria-label=\"Ayah ${AR(f + i)}\""
+],
+[
+"${AR(n)} موضع في القرآن</span>",
+"${n} ${n === 1 ? 'place' : 'places'} in the Qur'an</span>"
+],
+[
+"`قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(pool.length)} وعد مشروح`",
+"`Read ${read} of ${d.items.length}` : `${pool.length} ${pool.length === 1 ? 'promise' : 'promises'} explained`"
+],
+[
+"الله وعد في القرآن وعود كثيرة: لمن يتقيه، ولمن يصبر، ولمن يتوب، ولمن يدعوه. هنا جمعناها كلها من المصحف، آية آية، وشرحنا كل وعد: وش شرطه، ووش الموعود بالضبط، وكيف تعيش به في يومك.",
+"Allah made many promises in the Qur'an: to whoever fears Him, whoever is patient, whoever repents, whoever calls on Him. Here we gathered them all from the mushaf, ayah by ayah, and explained each promise: its condition, what exactly is promised, and how to live by it in your day."
+],
+[
+"<span class=\"wd-count-l\">موضع وعد في القرآن<small>في ${AR(S.v)} آية، من ${AR(S.surahs)} سورة. منها ${AR(S.lafz)} جات بلفظ الوعد نفسه</small></span>",
+"<span class=\"wd-count-l\">places in the Qur'an where Allah promises<small>In ${S.v} ${S.v === 1 ? 'ayah' : 'ayahs'} across ${S.surahs} ${S.surahs === 1 ? 'surah' : 'surahs'}. ${S.lafz} of them use the word “promise” itself</small></span>"
+],
+[
+"aria-label=\"توزيع الوعود على أنواعها\"",
+"aria-label=\"How the promises divide by kind\""
+],
+[
+"${ic.list}تصفّح كل المواضع</a>",
+"${ic.list}Browse every place</a>"
+],
+[
+"${ic.ruler}كيف عددناها؟</a>",
+"${ic.ruler}How did we count?</a>"
+],
+[
+"<span class=\"wd-env-k\">وعد اليوم</span><span class=\"wd-env-hint\">اضغط وافتحه</span>",
+"<span class=\"wd-env-k\">Today's promise</span><span class=\"wd-env-hint\">Tap to open it</span>"
+],
+[
+"<blockquote>${esc(day.v[0].q)}</blockquote><small>سورة ${d.names[day.v[0].s - 1]} · ${ayahLabel(day.v[0].a)}</small>",
+"<blockquote lang=\"ar\" dir=\"rtl\">${esc(day.v[0].q)}</blockquote><span class=\"v-en\" data-saheeh=\"${day.v[0].s}:${day.v[0].a}\"></span><small>Surah ${d.names[day.v[0].s - 1]} · ${ayahLabel(day.v[0].a)}</small>"
+],
+[
+"${AR(S.side[k])} موضع${I.chev}",
+"${S.side[k]} ${S.side[k] === 1 ? 'place' : 'places'}${I.chev}"
+],
+[
+"<span>${ic.you}عليك</span><b>${e.shart ? esc(e.shart) : 'ما فيه شرط: هذا من فضل الله'}</b>",
+"<span>${ic.you}Your part</span><b>${e.shart ? esc(e.shart) : 'No condition: this is from Allah\\'s grace'}</b>"
+],
+[
+"aria-label=\"افتح الوعد\">${ic.seal}<small>افتح الوعد</small>",
+"aria-label=\"Open the promise\">${ic.seal}<small>Open it</small>"
+],
+[
+"<span>${ic.gift}وعد الله</span>",
+"<span>${ic.gift}Allah's promise</span>"
+],
+[
+"<small>لمين الوعد؟</small>",
+"<small>Who is it for?</small>"
+],
+[
+"${ic.check}جرّبها اليوم</span><p class=\"wd-amal-sub\">الوعد على الله، والشرط علينا. هذي خطوات صغيرة تبدأ فيها:</p>",
+"${ic.check}Try it today</span><p class=\"wd-amal-sub\">The promise is Allah's to keep, the condition is ours. Here are small steps to start with:</p>"
+],
+[
+"${ic.list}كل مواضع هالوعد في القرآن (${AR(n)})${I.chev}",
+"${ic.list}Every place this promise comes in the Qur'an (${n})${I.chev}"
+],
+[
+"${ic.ruler}كيف عددنا الوعود؟${I.chev}",
+"${ic.ruler}How did we count the promises?${I.chev}"
+],
+[
+"K.ctx().toast('خطوة حلوة. والوعد على الله، والله ما يخلف الميعاد')",
+"K.ctx().toast('Beautiful step. The promise is with Allah, and Allah never fails His promise')"
+],
+[
+"<p>ما قدرنا نجيب القائمة. تأكد من النت وجرّب مرة ثانية.</p>",
+"<p>We couldn't load the list. Check your connection and try again.</p>"
+],
+[
+"const DARS = [['', 'الكل'], ['d', 'في الدنيا'], ['a', 'في الآخرة']];",
+"const DARS = [['', 'All'], ['d', 'In this life'], ['a', 'In the Hereafter']];"
+],
+[
+"aria-label=\"رجوع\"",
+"aria-label=\"Back\""
+],
+[
+"${ent ? 'مواضع هالوعد' : 'كل الوعود في القرآن'}</span><h1 class=\"x-h1\">${ent ? esc(ent.t) : 'كل مواضع الوعد، بترتيب المصحف'}</h1>",
+"${ent ? 'Where this promise comes' : 'Every promise in the Qur\\'an'}</span><h1 class=\"x-h1\">${ent ? esc(ent.t) : 'Every promise, in mushaf order'}</h1>"
+],
+[
+"${ent ? 'كل آية في القرآن جا فيها هالوعد، بترتيب المصحف، ومع كل موضع سطر يشرحه.' : 'كل موضع في المصحف وعد الله فيه بخير، ومعه: لمين الوعد، ووش الشرط، ووش الموعود. اختر نوع، أو دوّر بكلمة.'}",
+"${ent ? 'Every ayah in the Qur\\'an where this promise comes, in mushaf order, each with a line that explains it.' : 'Every place in the mushaf where Allah promises good, with who it is for, the condition, and what is promised. Pick a kind, or search for a word.'}"
+],
+[
+"aria-label=\"وش الموعود\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.side}\">الكل <small>",
+"aria-label=\"What is promised\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.side}\">All <small>"
+],
+[
+"aria-label=\"متى\"",
+"aria-label=\"When\""
+],
+[
+"<span>بلفظ «وعد» بس</span>",
+"<span>Only the word “promise”</span>"
+],
+[
+"placeholder=\"دوّر: الصبر، الرزق، المتقين...\"",
+"placeholder=\"Search: patience, provision, the righteous...\""
+],
+[
+"type=\"button\" hidden>اعرض أكثر</button>",
+"type=\"button\" hidden>Show more</button>"
+],
+[
+"${v.l ? '<em>بلفظ الوعد</em>' : ''}",
+"${v.l ? '<em>The word “promise”</em>' : ''}"
+],
+[
+"<blockquote>${passage(v)}</blockquote><figcaption>سورة ${all.names[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>",
+"<blockquote lang=\"ar\" dir=\"rtl\">${passage(v)}</blockquote><span class=\"v-en\" data-saheeh=\"${v.s}:${v.a}\"></span><figcaption>Surah ${K.SN[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>"
+],
+[
+"${v.sh ? esc(v.sh) : 'من فضله'}",
+"${v.sh ? esc(v.sh) : 'Out of His grace'}"
+],
+[
+"اقرأ شرح الوعد${I.chev}",
+"Read about this promise${I.chev}"
+],
+[
+"label: 'وعد من القرآن'",
+"label: 'A promise from the Qur\\'an'"
+],
+[
+"+ ' ' + all.names[v.s - 1]",
+"+ ' ' + K.SN[v.s - 1]"
+],
+[
+"<p>ما فيه مواضع بهالاختيار. جرّب غيره.</p>",
+"<p>Nothing here for this choice. Try another.</p>"
+],
+[
+"`${AR(list.length)} موضع`",
+"`${list.length} ${list.length === 1 ? 'place' : 'places'}`"
+],
+[
+"const FORM = { wad: ['بلفظ الوعد', '«وعد الله الذين آمنوا...»'], shart: ['شرط وجزاء', '«لئن شكرتم لأزيدنكم»'], khabar: ['خبر مؤكد', '«لنهدينهم سبلنا»'], bushra: ['بشارة', '«وبشر المؤمنين»'] };",
+"const FORM = { wad: ['In the word “promise”', '{{5:9|Allah has promised those who believe and do righteous deeds...}}'], shart: ['Condition and reward', '{{14:7|If you are grateful, I will surely increase you}}'], khabar: ['An assured statement', '{{29:69|We will surely guide them to Our ways}}'], bushra: ['Glad tidings', '{{33:47|And give good tidings to the believers}}'] };"
+],
+[
+"<small>${esc(ex)}</small>",
+"<small>${prose(ex)}</small>"
+],
+[
+"${ic.ruler}طريقتنا في العدّ</span><h1 class=\"x-h1\">كيف عددنا وعود الله؟</h1>",
+"${ic.ruler}How we counted</span><h1 class=\"x-h1\">How did we count Allah's promises?</h1>"
+],
+[
+"<p class=\"x-sub\">ما بحثنا عن كلمة «وعد» وبس. قرينا المصحف كله آية آية، وكل آية فيها خبر من الله بخير يعطيه عباده، أو صنف منهم، أو نبي من أنبيائه، حسبناها وعد. وكل ما شكّينا في آية رجعنا لكتب التفسير، وبعدها راجع الحصر كله مراجع ثاني مستقل.</p>",
+"<p class=\"x-sub\">We didn't just search for the word “promise”. We read the whole mushaf, ayah by ayah, and counted as a promise every ayah where Allah tells of a good He will give His servants, a group of them, or one of His prophets. Whenever we were unsure about an ayah we went back to the books of tafsir, and then a second, independent reviewer went over the whole count.</p>"
+],
+[
+"<h2 class=\"x-h2\">الوعد يجي بأربع صيغ</h2>",
+"<h2 class=\"x-h2\">A promise comes in four forms</h2>"
+],
+[
+"<h2 class=\"x-h2\">وحدة العدّ: «موضع الوعد»</h2>",
+"<h2 class=\"x-h2\">What we count: a “promise place”</h2>"
+],
+[
+"<p class=\"wd-mp\">كل موضع آية، أو آيات متصلة (خمس بالأكثر) فيها وعد واحد مع وصفه. لو الآية فيها وعدين (مثل المغفرة والرزق) حسبناها موضع واحد، وذكرنا الوعد الثاني معه. والوعد اللي يتكرر بنفس اللفظ في سور مختلفة حسبناه في كل سورة، لأن كل موضع له سياقه.</p>",
+"<p class=\"wd-mp\">Each place is one ayah, or a few ayahs in a row (five at most), holding one promise with its description. If an ayah holds two promises (like forgiveness and provision), we counted it once and noted the second promise with it. A promise repeated in the same words in different surahs was counted in each surah, because every place has its own context.</p>"
+],
+[
+"<span><b>${AR(S.n)}</b>موضع</span><span><b>${AR(S.v)}</b>آية</span><span><b>${AR(S.surahs)}</b>سورة</span>",
+"<span><b>${S.n}</b>${S.n === 1 ? 'place' : 'places'}</span><span><b>${S.v}</b>${S.v === 1 ? 'ayah' : 'ayahs'}</span><span><b>${S.surahs}</b>${S.surahs === 1 ? 'surah' : 'surahs'}</span>"
+],
+[
+"[['d', 'في الدنيا'], ['a', 'في الآخرة'], ['da', 'في الاثنين']]",
+"[['d', 'In this life'], ['a', 'In the Hereafter'], ['da', 'In both']]"
+],
+[
+"<h2 class=\"x-h2\">وش ما حسبناه؟</h2>",
+"<h2 class=\"x-h2\">What we left out</h2>"
+],
+[
+"<p class=\"wd-mp\">الوعيد، يعني التهديد بالعذاب، ما دخل في العدّ. إلا الآيات اللي سمّت العذاب نفسه «وعد»، حطيناها في نوع لحاله عشان يكون حصر الكلمة كامل. وما حسبنا الخبر عن شي صار وانتهى («فأنجيناه»)، إلا إذا جا كقاعدة مستمرة («وكذلك ننجي المؤمنين»). ولا وعود غير الله: وعد الشيطان، ووعود الناس لبعض.</p>",
+"<p class=\"wd-mp\">Warnings, meaning threats of punishment, are not in the count. The only exception is the ayahs that call the punishment itself a “promise”: we put those in a kind of their own, so the count of the word is complete. We also left out news of something that happened and ended ({{7:64|so We saved him}}), unless it comes as a lasting rule ({{21:88|And thus do We save the believers}}). And no promises other than Allah's: Satan's promise, or people's promises to each other.</p>"
+],
+[
+"<h2 class=\"x-h2\">وكلمة «وعد» نفسها؟</h2>",
+"<h2 class=\"x-h2\">And the word “promise” itself?</h2>"
+],
+[
+"<p class=\"wd-mp\">جذر «و ع د» ومشتقاته (وعد، يعد، موعد، ميعاد، توعدون...) جا في القرآن ${AR(R.occ)} مرة في ${AR(R.verses)} آية. منها ${AR(R.inJ)} آية فيها وعد من الله دخلت في العدّ، والباقي (${AR(R.other.length)}) فيه وعد من غير الله أو معنى ثاني:</p>",
+"<p class=\"wd-mp\">The root <span lang=\"ar\" dir=\"rtl\">و ع د</span> (w-ʿ-d) and its words (waʿd, yaʿidu, mawʿid, mīʿād, tūʿadūn...) come ${R.occ} times in the Qur'an, in ${R.verses} ayahs. ${R.inJ} of those ayahs hold a promise from Allah and are in the count. The rest (${R.other.length}) hold a promise from someone other than Allah, or another meaning:</p>"
+],
+[
+"<summary>كل الآيات اللي ما دخلت، وليش (${AR(R.other.length)})</summary>",
+"<summary>Every ayah left out, and why (${R.other.length})</summary>"
+],
+[
+"<p><b>سورة ${d.names[o.s - 1]} · ${ayahLabel(o.a)}</b>",
+"<p><b>Surah ${d.names[o.s - 1]} · ${ayahLabel(o.a)}</b>"
+],
+[
+"<p class=\"wd-mp\">العدّ اجتهاد بشري بمنهج واضح، ممكن عالم ثاني يعد بطريقة ثانية ويطلع له رقم ثاني. المهم إن كل موضع هنا تقدر تفتحه وتشوف آيته وشرحه، وتحكم بنفسك.</p>",
+"<p class=\"wd-mp\">This count is human effort with a clear method: another scholar could count another way and reach another number. What matters is that you can open every place here, see its ayah and its explanation, and judge for yourself.</p>"
+],
+[
+"${ic.list}افتح كل المواضع</a>",
+"${ic.list}Open every place</a>"
+]
+]

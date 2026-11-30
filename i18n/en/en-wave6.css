@@ -1,0 +1,18 @@
+/* English edition: Allah's Promises (src/wave6.js). */
+/* bars grow from the start side */
+html[dir=ltr] .wd-bar a, html[dir=ltr] .wd-mbar i{transform-origin:left}
+/* the faint seal on a card sits at the end side */
+html[dir=ltr] .wd-card-seal{left:auto;right:-14px}
+html[dir=ltr] .wd-card:hover .wd-card-seal{transform:rotate(18deg)}
+/* the Arabic ayah and its meaning */
+#extra .wd-env-in blockquote, #extra .wd-v blockquote{text-align:right}
+#extra .wd-env-in .v-en{margin-top:8px;font-size:15px;color:var(--text)}
+#extra .wd-v .v-en{margin-top:6px}
+/* English runs longer: a little less line height where the Arabic needed it */
+#extra .wd-count-l{line-height:1.3}
+#extra .wd-count-l small{line-height:1.5}
+#extra .wd-card b, #extra .wd-pact-side b{line-height:1.35}
+#extra .wd-card small, #extra .wd-card-pact, #extra .wd-amal-sub, #extra .wd-v-pact, #extra .wd-v-d, #extra .wd-pact-who{line-height:1.55}
+#extra .wd-amal label{line-height:1.55}
+#extra .wd-mp{line-height:1.65}
+#extra .wd-mlist small .x-v{font-weight:500}
