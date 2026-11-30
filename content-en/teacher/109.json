@@ -1,0 +1,51 @@
+{
+ "s": 109,
+ "line": "A story about a \"meet me halfway\" offer",
+ "about": "Six ayahs that shut the door on compromising the religion, with complete clarity.",
+ "hook": {
+  "q": "Someone tells you: \"Don't be so strict, just do it this once.\" How do you feel, and what do you say?",
+  "tip": "Let them give examples from their lives, without names. Then say: Quraysh came to the Prophet with an offer that looked fair and reasonable, and this surah was the answer."
+ },
+ "story": {
+  "text": [
+   "Quraysh had tried everything: they mocked, they hurt him, they called him a liar and a magician. And none of it worked. So it is reported that they came with a new idea: you worship our gods for a year, and we worship your God for a year. We meet in the middle.",
+   "Then this surah came down. And it is reported that the Prophet ﷺ recited it to them, and when they heard it they gave up hope, and knew that this door was shut."
+  ],
+  "moment": "There is nothing in the Qur'an repeated without a benefit.",
+  "momentNote": "Ibn 'Uthaymeen's rule: if you see repetition in the Qur'an, look for the difference, because there is definitely a difference.",
+  "tip": "Write {{109:2|I do not worship}} on the board with {{109:4|Nor will I be a worshipper}} under it, and let them hunt for the difference before you explain it."
+ },
+ "ayat": [1, 6],
+ "words": [
+  { "w": "الكافرون", "a": 1, "m": "those who refused to believe in Allah", "ex": "He calls them by their real name." },
+  { "w": "لكم دينكم ولي دين", "a": 6, "m": "You are disassociated from what I do, and I am disassociated from what you do", "ex": "A clear line between me and you, not \"we're all the same\"." }
+ ],
+ "wordsSrc": "al-Sa'di, as in the surah's story",
+ "latifa": {
+  "t": "\"I don't smoke\" and \"I'm not a smoker\"",
+  "body": "The first time it says {{109:2|I do not worship}}, which is a verb, an action. The second time it says {{109:4|Nor will I be a worshipper}}, which is a description. Al-Sa'di says the second shows that this «has become a fixed description». In other words, it's not only that I don't worship them now; this isn't part of me at all.",
+  "ask": "What's the difference between someone who says \"I don't smoke\" and someone who says \"I'm not a smoker\"?",
+  "answer": "The first is talking about what he does; the second is talking about who he is.",
+  "src": "al-Sa'di and Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "Some people understand {{109:6|For you is your religion, and for me is my religion}} as \"everyone does their own thing, and it's all fine\". Is that right?",
+  "reveal": "No. Al-Sa'di explains it with the words of another ayah: {{10:41|You are disassociated from what I do, and I am disassociated from what you do}}. It's a parting of ways: this is my path, and that is your path, and they don't mix.",
+  "kbar": "A question for adults: how do we combine this clear line in belief with treating people well in everyday life?",
+  "src": "al-Sa'di"
+ },
+ "events": ["Quraysh try mocking and hurting him", "Quraysh offer: a year for our gods and a year for your God", "Revealed: Say, \"O disbelievers\"", "The Prophet recites it to them", "Quraysh give up and know the door is shut"],
+ "close": {
+  "say": "Whatever they say, and whatever they offer, I know what my religion is.",
+  "why": "The Prophet used to recite it with {{112:1|Say, \"He is Allah, [who is] One}} in the Sunnah prayer before Fajr and in the two units of prayer after the tawaf. Ibn 'Uthaymeen: «because of the sincerity to Allah, the Mighty and Majestic, that they contain».",
+  "ask": "What are people asking you to give up \"just a little\", \"just this once\"?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What was Quraysh's offer, as it is reported?", "o": ["To give him money", "He worships their gods for a year and they worship his God for a year", "That he leave Makkah", "That he keep quiet about them"], "a": 1, "why": "An offer that looked like a middle ground: we meet halfway." },
+  { "f": "fh", "q": "One of the surah's names is \"al-Muqashqishah\". What does it mean?", "o": ["The short one", "The one that frees a person from associating partners with Allah", "The Makkan one", "The last one"], "a": 1, "why": "Ibn 'Ashur: it \"clears away\", meaning it frees you." },
+  { "f": "fh", "q": "When did the Prophet recite it together with Al-Ikhlas?", "o": ["In the Sunnah prayer before Fajr and the two units after the tawaf", "Only in the Friday prayer", "Only at Eid", "He never recited it"], "a": 0, "why": "Sahih Muslim." },
+  { "f": "td", "q": "Words repeat in this surah. What rule does Ibn 'Uthaymeen give?", "o": ["Repetition is only for memorising", "There is nothing in the Qur'an repeated without a benefit", "The repetition is by chance", "The repetition is for the rhythm"], "a": 1, "why": "Look for the difference, because there is definitely a difference." },
+  { "f": "td", "q": "The surah began with {{109:1|O disbelievers}} and ended with what?", "o": ["A word about them", "A word about you: \"and for me is my religion\"", "A supplication", "A story"], "a": 1, "why": "A journey from \"them\" to \"me\"." }
+ ],
+ "srcs": ["Ibn 'Ashur, from Ibn Ishaq and al-Wahidi, and Ibn Kathir (the offer of Quraysh, told as \"it is reported\")", "al-Sa'di", "Ibn 'Uthaymeen", "Sahih Muslim (1218, 726)", "al-Biqa'i, Nazm al-Durar"]
+}

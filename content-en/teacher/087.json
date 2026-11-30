@@ -1,0 +1,54 @@
+{
+ "s": 87,
+ "line": "A story about words you say every day",
+ "about": "Nineteen ayahs: exalt your Lord, the Most High, who created and guided. Remind where the reminder benefits. Success is for the one who purifies himself, remembers his Lord and prays, and this world is grass that dries up.",
+ "hook": {
+  "q": "What words do you say every day in your prayer, maybe twenty times, without thinking about their meaning?",
+  "tip": "Let them guess. Someone will say: Subhana Rabbiyal-A'la, \"Exalted is my Lord, the Most High\". Say: these words come from the first ayah of today's surah."
+ },
+ "story": {
+  "text": [
+   "{{87:1|Exalt the name of your Lord, the Most High}}. The words you say while prostrating, your face on the ground: you are below, and He is above. Your Lord who created and arranged, who destined and guided, so that even a baby knows how to nurse, and ants know where to build.",
+   "He brought out the green grass, and then it becomes dry and black. And at the end of the surah: people prefer this world, while the Hereafter is better and more enduring."
+  ],
+  "moment": "So the sensible believer does not choose the worse over the better, nor sell the pleasure of an hour for the sorrow of eternity.",
+  "momentNote": "Al-Sa'di's words.",
+  "tip": "If you can, bring a green leaf and a dry one. Show them both at the ayah {{87:5|And [then] makes it black stubble}}, and come back to them at {{87:16|But you prefer the worldly life}}."
+ },
+ "ayat": [1, 19],
+ "words": [
+  { "w": "سبح", "a": 1, "m": "declare the name of your Lord, the Most High, free of any partner and of all deficiencies", "ex": "You say it in every prostration: Exalted is my Lord, the Most High." },
+  { "w": "أحوى", "a": 5, "m": "dry, broken bits, turned dark after being green", "ex": "Green grass when it dries up." },
+  { "w": "ولا يحيى", "a": 13, "m": "he does not die in it and find rest, nor does he live a life that does him any good", "ex": "He is neither dead nor alive." },
+  { "w": "تزكى", "a": 14, "m": "one who purified his outward and his inward", "ex": "The words of Ibn 'Uthaymeen." },
+  { "w": "تؤثرون", "a": 16, "m": "you favour it", "ex": "Because it is immediate, and man was created of haste." }
+ ],
+ "wordsSrc": "the surah's story, from al-Muyassar and Ibn 'Uthaymeen",
+ "latifa": {
+  "t": "\"Destined and guided\": who taught the ant?",
+  "body": "Ibn 'Uthaymeen says: look at a baby when it comes out of its mother's womb and wants to nurse. Does anyone tell it: lift your head, nurse? No. And ants only build their homes on raised ground, because of floods. And when they store grain, they eat its tips so it won't sprout. And he says: Allah, the Mighty and Majestic, guided them.",
+  "ask": "Give a third example, from animals or your own body, of {{87:3|who destined and [then] guided}}.",
+  "answer": "Any correct example: birds know their migration route, bees build their homes, the heart beats without you telling it to.",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "{{87:9|So remind, if the reminder should benefit}}. How do you advise someone in a way that helps?",
+  "reveal": "Ibn Kathir says: remind where the reminder benefits, and from this we learn good manners in spreading knowledge. Choose the time and the way: not while he's angry, and not in front of people so you embarrass him. And al-Sa'di says: if reminding would only increase the harm, you weren't commanded to do it.",
+  "kbar": "A question for adults: the surah began with a command, \"Exalt the name of your Lord\", and ended by describing the winner: {{87:15|And mentions the name of his Lord and prays}}. What does this link tell you?",
+  "src": "Ibn Kathir and al-Sa'di"
+ },
+ "events": ["Exalt the name of your Lord, the Most High", "Who created and proportioned, destined and guided", "He brings out the pasture, then makes it black stubble", "We will make you recite, and you will not forget", "So remind, if the reminder should benefit", "He has succeeded who purifies himself, mentions his Lord's name and prays", "But you prefer the worldly life"],
+ "close": {
+  "say": "The surah began with \"the Most High\": Allah above everything. And it ended with \"the former scriptures\": the oldest message.",
+  "why": "From Abraham (Ibrahim) to Moses (Musa) to Muhammad ﷺ, the same words: purify yourself, remember your Lord, pray, and don't sell what lasts for what passes.",
+  "ask": "Next time you're prostrating and saying \"Exalted is my Lord, the Most High\", what worldly thing will you remember is going to turn into black stubble?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Where in the prayer do we say \"Exalted is my Lord, the Most High\"?", "o": ["In bowing", "In prostration", "Standing", "In the tashahhud"], "a": 1, "why": "Sahih Muslim: the Prophet ﷺ used to say it in his prostration." },
+  { "f": "fh", "q": "\"Black stubble\" (ghutha'an ahwa) means?", "o": ["Green grass", "Dry, broken bits turned dark after being green", "Water", "Roses"], "a": 1, "why": "Al-Muyassar." },
+  { "f": "fh", "q": "What did Allah promise His Prophet in {{87:6|We will make you recite, [O Muhammad], and you will not forget}}?", "o": ["That He would write for him", "That he would not forget the Qur'an, except what Allah wills", "That He would teach him poetry", "That he would travel"], "a": 1, "why": "Al-Sa'di: great good news from Allah." },
+  { "f": "fh", "q": "Why do people prefer this world?", "o": ["Because it is longer", "Because it is immediate, and man was created of haste", "Because it is better", "Because they don't know about the Hereafter"], "a": 1, "why": "Ibn 'Uthaymeen." },
+  { "f": "td", "q": "In which scriptures were these words before the Qur'an?", "o": ["The scriptures of Noah", "The scriptures of Abraham and Moses", "The scriptures of Jesus", "The scriptures of David"], "a": 1, "why": "{{87:19|The scriptures of Abraham and Moses}}." }
+ ],
+ "srcs": ["al-Tafsir al-Muyassar", "al-Sa'di", "Ibn 'Uthaymeen", "Ibn Kathir", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Sahih Muslim (772, 878)", "Sahih al-Bukhari (4941)", "al-Biqa'i, Nazm al-Durar"]
+}

@@ -1,0 +1,54 @@
+{
+ "s": 93,
+ "line": "A short story about a long wait",
+ "about": "Eleven ayahs that came down after revelation had gone quiet for days: your Lord hasn't left you, remember what He did for you, and give others the way He gave to you.",
+ "hook": {
+  "q": "When did you wait for a message from someone you love, and it took so long that you started to think they'd forgotten you?",
+  "tip": "Let them imagine the feeling without telling the details. Then say: the Prophet ﷺ lived through a feeling close to this, and this surah came down."
+ },
+ "story": {
+  "text": [
+   "The Prophet ﷺ fell ill, and for a night or two he didn't get up to pray at night. A woman from the idol-worshippers came and said to him: «I see your devil has finally left you». And revelation was silent; the sky wasn't answering.",
+   "Then this surah came down. It began with an oath by the morning brightness and the still night, and after it came the answer he had been waiting for: your Lord has not taken leave of you, nor has He come to hate you."
+  ],
+  "moment": "He has not hated you since He loved you.",
+  "momentNote": "Al-Sa'di's words about {{93:3|nor has He detested [you]}}.",
+  "tip": "Ask them: why did the surah begin with the morning brightness and the night in particular? Help them get there: the night is part of the day, not its end, and after it comes light."
+ },
+ "ayat": [1, 11],
+ "words": [
+  { "w": "سجى", "a": 2, "m": "it grew still and dark", "ex": "The night when everything goes quiet and the darkness is complete." },
+  { "w": "ودعك", "a": 3, "m": "parting from someone and leaving them", "ex": "The way you say goodbye to a person and walk away." },
+  { "w": "قلى", "a": 3, "m": "to hate", "ex": "Qila is intense hatred." },
+  { "w": "عائلا", "a": 8, "m": "poor, in need", "ex": "Not someone who provides for a household, as people use the word today." },
+  { "w": "تقهر", "a": 9, "m": "to overpower someone and humiliate them because they are weaker than you", "ex": "Eating up what's theirs, shouting at them, or making them feel like a burden." },
+  { "w": "تنهر", "a": 10, "m": "rebuking them, shouting at them or sending them away with harsh words", "ex": "Like when someone says to a person asking them something: Go away, don't bother me." }
+ ],
+ "wordsSrc": "the surah's story, from Ibn Kathir and al-Sa'di",
+ "latifa": {
+  "t": "The balance: three blessings, and three commands",
+  "body": "The surah reminds the Prophet ﷺ of three blessings: he was an orphan and Allah gave him refuge, he didn't know and Allah guided him, he was poor and Allah made him self-sufficient. Then come three commands, each one matching a blessing: {{93:9|So as for the orphan, do not oppress [him]}}, {{93:10|And as for the petitioner, do not repel [him]}}, and {{93:11|But as for the favor of your Lord, report [it]}}.",
+  "ask": "Why does He remind him of the blessings before giving him the commands?",
+  "answer": "So he turns them into something he gives to people. You knew what it is to be an orphan, so don't break an orphan. You once didn't know, so don't drive away the one who asks.",
+  "src": "Ibn Kathir"
+ },
+ "discuss": {
+  "q": "{{93:5|And your Lord is going to give you, and you will be satisfied}}. Why didn't He say what He would give him, or how much?",
+  "reveal": "Because the limit isn't a number; the limit is your own satisfaction. And that is the widest promise you could ever hear.",
+  "kbar": "A question for adults: the Prophet ﷺ said: «Richness is not having a great deal of goods; rather, richness is the richness of the soul». How can someone be rich without having much money?",
+  "src": "The surah's story, and al-Bukhari and Muslim"
+ },
+ "events": ["The Prophet ﷺ falls ill and revelation is delayed", "A woman from the idol-worshippers says a hurtful thing", "The surah comes down with an oath by the morning brightness and the night", "Your Lord has not taken leave of you, nor has He detested you", "A reminder of three blessings: orphanhood, guidance, and sufficiency", "Three commands that match them"],
+ "close": {
+  "say": "The surah began with a still night and a hurtful word, and ended with a person who is asked to be the light for others.",
+  "ask": "Think of one blessing that came to you when you needed it. Who needs it today, the way you once did?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What did the woman say to the Prophet ﷺ when revelation was delayed?", "o": ["Allah is with you", "I see your devil has finally left you", "Go back to Makkah", "She said nothing"], "a": 1, "why": "The reason for revelation, in al-Bukhari and Muslim." },
+  { "f": "fh", "q": "{{93:3|nor has He detested [you]}}: the Arabic word qala means?", "o": ["He didn't forget", "He didn't hate", "He didn't travel", "He didn't speak"], "a": 1, "why": "Qila: intense hatred." },
+  { "f": "fh", "q": "Who raised the Prophet ﷺ after his grandfather died?", "o": ["Abu Lahab", "His uncle Abu Talib", "His mother", "Khadijah"], "a": 1, "why": "Ibn Kathir." },
+  { "f": "fh", "q": "{{93:7|And He found you lost and guided [you]}} means?", "o": ["He had gone bad", "He didn't know what the Qur'an and the details of faith were, so Allah taught him", "He was lost in the desert", "He used to forget"], "a": 1, "why": "{{42:52|You did not know what is the Book or [what is] faith}}." },
+  { "f": "td", "q": "{{93:9|So as for the orphan, do not oppress [him]}} matches which blessing?", "o": ["Made you self-sufficient", "Gave you refuge", "Guided you", "You will be satisfied"], "a": 1, "why": "He was an orphan and Allah gave him refuge, so he must not oppress an orphan." }
+ ],
+ "srcs": ["al-Bukhari and Muslim, from Jundub al-Bajali", "Ibn Kathir", "al-Sa'di", "Surah Ash-Shura 52", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Biqa'i, Nazm al-Durar"]
+}

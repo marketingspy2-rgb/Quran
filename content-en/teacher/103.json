@@ -1,0 +1,54 @@
+{
+ "s": 103,
+ "line": "A story about three ayahs that are enough",
+ "about": "Three ayahs that say all people are in loss, except those who have four qualities.",
+ "hook": {
+  "q": "If you had a balance that went down every second, and you couldn't stop it, what would you do with it?",
+  "tip": "Let them answer quickly: spend it on something useful, not waste it. Then say: every one of us really has this balance. It's called time."
+ },
+ "story": {
+  "text": [
+   "One of the shortest surahs in the Qur'an, just three ayahs. Imam al-Shafi'i said about it: if nothing else had been revealed, it would have been enough for people.",
+   "Ibn 'Uthaymeen explains what he meant: it's enough for them as a reminder that wakes them up, not that it holds all the rulings. It begins with an oath by time, and then says: every human being is in loss, except for four kinds of deeds."
+  ],
+  "moment": "With the first two matters the servant perfects himself, and with the last two he perfects others.",
+  "momentNote": "Al-Sa'di's words: the first two qualities are for you, and the last two are for the people around you.",
+  "tip": "Draw two circles: a small one with \"me\" in it, and next to it: believed, and did righteous deeds. And a bigger one with \"the people around me\", and next to it: advised each other to truth, and advised each other to patience."
+ },
+ "ayat": [1, 3],
+ "words": [
+  { "w": "والعصر", "a": 1, "m": "the night and the day, the setting of the servants' actions and deeds", "ex": "Ibn 'Uthaymeen: the most correct view is that it is time, the time you're living." },
+  { "w": "خسر", "a": 2, "m": "the opposite of profit", "ex": "And it comes with \"in\": as if a person is drowning in loss, and it surrounds him on every side." },
+  { "w": "وتواصوا", "a": 3, "m": "they urge one another", "ex": "Not only doing what's right yourself: you urge others to it, and accept it when they urge you." },
+  { "w": "بالصبر", "a": 3, "m": "patience in obeying Allah, in keeping away from disobeying Him, and with His painful decrees", "ex": "Three kinds of patience." }
+ ],
+ "wordsSrc": "al-Sa'di and Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "Why \"in loss\", and not \"a loser\"?",
+  "body": "Ibn 'Uthaymeen says that \"in\" means being inside something. So it's as if a person is plunged into loss, and loss surrounds him on every side. Like someone drowning in the sea, with water all around him.",
+  "ask": "If loss surrounds you on every side, what gets you out of it?",
+  "answer": "The four qualities that come after it: faith, righteous deeds, advising each other to truth, and advising each other to patience.",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "Why isn't it enough to be good on your own? Why do you have to urge others too?",
+  "reveal": "Al-Sa'di says: with the first two matters the servant perfects himself, and with the last two he perfects others. Being saved in this surah isn't only a solo thing; it has people holding each other's hands.",
+  "kbar": "A question for adults: al-Biqa'i says al-'asr also carries the meaning of pressing, like pressing juice: it squeezes people and brings out the pure among them. What squeezes you in your life and brings out the best in you?",
+  "src": "al-Sa'di and al-Biqa'i"
+ },
+ "events": ["Allah swears by al-'asr, meaning time", "Every human being is in loss", "except those who have believed", "and done righteous deeds", "and advised each other to truth", "and advised each other to patience"],
+ "orderT": "Put the surah in order, from the oath to the last quality",
+ "close": {
+  "say": "The surah began with time, which passes and runs out, and ended with patience.",
+  "why": "As if it's saying: time moves on whether you like it or not, but patience is what lets you live it right.",
+  "ask": "What takes up your time every day that, if you thought about it, is no profit at all?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What does Allah swear by at the start of the surah?", "o": ["The sun", "Al-'asr, meaning time", "The moon", "The dawn"], "a": 1, "why": "Ibn 'Uthaymeen: the most correct view is that al-'asr is time." },
+  { "f": "fh", "q": "How many qualities save a person from loss?", "o": ["Two", "Three", "Four", "Five"], "a": 2, "why": "Believed, did righteous deeds, advised each other to truth, and advised each other to patience." },
+  { "f": "fh", "q": "\"Mankind\" in the surah means?", "o": ["One person", "Every human being", "Only the disbeliever", "The Prophet"], "a": 1, "why": "Ibn 'Uthaymeen: put \"every\" in place of \"the\"." },
+  { "f": "td", "q": "Al-Shafi'i said the surah would be enough for people. How is it enough?", "o": ["It holds all the rulings", "It is enough as a reminder and a wake-up call", "It has prayer and fasting in it", "It replaces the rest of the Qur'an"], "a": 1, "why": "Ibn 'Uthaymeen: enough as a reminder, not enough as law." },
+  { "f": "td", "q": "May a person swear by time, the way Allah swore by al-'asr?", "o": ["Yes", "No: a servant swears only by Allah", "If he is telling the truth", "In small matters"], "a": 1, "why": "Al-Muyassar: a servant may not swear by anything but Allah." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen", "al-Sa'di", "al-Tafsir al-Muyassar", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

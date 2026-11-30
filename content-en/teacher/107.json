@@ -1,0 +1,54 @@
+{
+ "s": 107,
+ "line": "A story about a bucket that was never lent",
+ "about": "Seven ayahs that begin with denying the Day of Recompense and end with a small bucket that was held back.",
+ "hook": {
+  "q": "How do you know if someone truly believes there's a Day of Reckoning? From what they say, or from something else?",
+  "tip": "Let them discuss it for two minutes. Then say: the surah didn't describe his thoughts. It said: look at what he does."
+ },
+ "story": {
+  "text": [
+   "The surah begins with a question, as if someone is pointing a person out to you: {{107:1|Have you seen the one who denies the Recompense}}, meaning have you seen the person who doesn't believe there's a Day of Reckoning?",
+   "And instead of describing his thoughts, it goes to his actions: he shoves the orphan away, he doesn't urge anyone to feed the poor, he neglects his prayer, he shows off, and he holds back even the small things."
+  ],
+  "moment": "neither hopes for reward nor fears punishment",
+  "momentNote": "Al-Sa'di's answer: why are these actions tied to denying the Day of Reckoning? The one who thinks no one will hold him to account, why should he bother? Why should he give?",
+  "tip": "Let them finish the sentence: belief in the Hereafter shows in... The answer: in your hand, in how you treat the orphan and the poor."
+ },
+ "ayat": [1, 7],
+ "words": [
+  { "w": "بالدين", "a": 1, "m": "the repayment and the reckoning on the Day of Resurrection", "ex": "The same word as {{1:4|Sovereign of the Day of Recompense}} in Al-Fatihah." },
+  { "w": "يدع", "a": 2, "m": "to push violently", "ex": "He looks down on the orphan and pushes him away harshly, and shows him no mercy." },
+  { "w": "يحض", "a": 3, "m": "to urge and push others on", "ex": "Even a word that wouldn't cost him anything, he doesn't say it." },
+  { "w": "الماعون", "a": 7, "m": "like the pot, the bucket and the axe", "ex": "The thing that does you no harm to give: a phone charger, a ladder, a big cooking pot." }
+ ],
+ "wordsSrc": "al-Sa'di and Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "One small word: \"of\", not \"in\"",
+  "body": "Ibn Kathir quotes 'Ata' ibn Dinar, who said: «Praise be to Allah, who said: heedless of their prayer, and did not say: heedless in their prayer». Because \"in their prayer\" would mean your mind wandered while you prayed, and that happens to everyone; even the Prophet forgot something in his prayer. But \"of their prayer\" means heedless of the prayer itself, neglecting it.",
+  "ask": "What's the difference between \"heedless in his prayer\" and \"heedless of his prayer\"?",
+  "answer": "The first is a mind that wandered inside the prayer. The second neglects the prayer itself: leaving it, praying it outside its time, or skipping its pillars.",
+  "src": "Ibn Kathir and al-Sa'di"
+ },
+ "discuss": {
+  "q": "Why did the surah name itself after the smallest word in it: al-ma'un?",
+  "reveal": "Because, as al-Sa'di says, if they hold back even these small things, «then how about what is more than that?!» What's in your heart about the Hereafter shows even in the smallest details of your day.",
+  "kbar": "A question for adults: Ibn Kathir says about the forms of this heedlessness: «Whoever has any of these qualities has a share of this ayah». Which forms might we fall into without noticing?",
+  "src": "al-Sa'di and Ibn Kathir"
+ },
+ "events": ["He denies the Day of Reckoning", "He shoves the orphan away violently", "He doesn't urge anyone to feed the poor", "He neglects his prayer", "He shows off to people", "He holds back even simple assistance"],
+ "orderT": "Put his traits in the order they come in the surah",
+ "close": {
+  "say": "Belief in the Hereafter isn't just an idea in your head. It shows in your hand.",
+  "why": "Al-Muyassar sums up the surah: «They neither worshipped their Lord well, nor did they treat His creation well».",
+  "ask": "What is your \"ma'un\"? The small thing that, if someone asked you for it tomorrow, you would give gladly?"
+ },
+ "qs": [
+  { "f": "fh", "q": "In {{107:1|the one who denies the Recompense}}, what does \"the Recompense\" (al-din) mean here?", "o": ["Islam", "The repayment and the reckoning on the Day of Resurrection", "A loan", "A habit"], "a": 1, "why": "Al-Sa'di and Ibn 'Uthaymeen." },
+  { "f": "fh", "q": "What does {{107:6|Those who make show [of their deeds]}} mean?", "o": ["They do things so people will see", "They see far away", "They lie", "They sleep"], "a": 0, "why": "Like someone who gives charity so people will say: how generous he is!" },
+  { "f": "fh", "q": "Al-Muyassar sums up the surah: they did not treat whom well?", "o": ["Only themselves", "Neither their Lord nor His creation", "Their families", "Their neighbours"], "a": 1, "why": "«They neither worshipped their Lord well, nor did they treat His creation well»." },
+  { "f": "td", "q": "Why did 'Ata' ibn Dinar praise Allah for \"of their prayer\"?", "o": ["Because it is shorter", "Because \"in their prayer\" would have included everyone", "Because it is easier", "For no reason"], "a": 1, "why": "A wandering mind inside the prayer happens to everyone, even the Prophet." },
+  { "f": "td", "q": "What does al-Biqa'i call denying the Day of Recompense?", "o": ["The father of all vices", "The root of good", "A small sin", "Something ordinary"], "a": 0, "why": "The root from which every bad trait grows." }
+ ],
+ "srcs": ["Ibn 'Ashur (the surah's names)", "al-Sa'di", "Ibn 'Uthaymeen", "Ibn Kathir (the words of 'Ata' ibn Dinar)", "al-Biqa'i, Nazm al-Durar", "Sahih al-Bukhari (6499) and Muslim (2986)", "al-Tafsir al-Muyassar"]
+}

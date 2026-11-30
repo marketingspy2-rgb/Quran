@@ -1,0 +1,54 @@
+{
+ "s": 105,
+ "line": "A story about an army that never arrived",
+ "about": "Five ayahs, a story students love, and unusual words that stick in the memory.",
+ "hook": {
+  "q": "If someone much stronger than you came to take the most precious thing you have, what would you do?",
+  "tip": "Let them answer for a minute, and don't correct anyone. Then say: 'Abd al-Muttalib, the grandfather of the Prophet ﷺ, lived through exactly this. Let's see what he did."
+ },
+ "story": {
+  "text": [
+   "Abrahah ruled Yemen, and it is reported that he built a huge church in San'a', which the Arabs called \"al-Qullays\", and he wanted the Arabs to make their pilgrimage to it instead of the Ka'bah. When it was insulted, he swore he would go and tear down the Ka'bah.",
+   "He prepared a huge army, and with it something the Arabs weren't used to seeing: a great elephant. When they came near Makkah, they took camels belonging to its people, among them the camels of 'Abd al-Muttalib, the chief of Quraysh at the time."
+  ],
+  "moment": "I am the lord of the camels, and the House has a Lord who will protect it.",
+  "momentNote": "\"Lord\" (rabb) here means owner. I am the owner of the camels, so I came to ask for them; and the House has an Owner, and He is the one who will protect it.",
+  "tip": "The story is from the Sirah (the Prophet's biography), so tell it as \"it is reported\". Pause before the birds and ask them: what do you think happened? Then tell how the elephant stopped at al-Mughammas: every time they turned it toward Makkah it knelt down, and when they turned it toward Yemen it set off at a trot."
+ },
+ "ayat": [1, 5],
+ "words": [
+  { "w": "تضليل", "a": 2, "m": "nullifying and wasting", "ex": "The whole plan, with the army and the elephant and the chains, went to waste." },
+  { "w": "أبابيل", "a": 3, "m": "in successive groups", "ex": "Not one bird: flock after flock." },
+  { "w": "سجيل", "a": 4, "m": "of clay turned to stone", "ex": "Small stones, but from Allah." },
+  { "w": "كعصف مأكول", "a": 5, "m": "like the dry leaves of crops that livestock have eaten and then thrown out", "ex": "Dried-up crop leaves that animals ate and threw out. There's nothing left." }
+ ],
+ "wordsSrc": "al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "\"Have you not considered\", when the Prophet didn't see it",
+  "body": "The Prophet ﷺ was born that year, so how can it say to him \"Have you not considered\", literally \"haven't you seen\"? Al-Biqa'i explains it: it means «you know it with a knowledge that, in its certainty, is like something present and perceived with the eyes». In other words, the story is so well known that it's as if you saw it with your own eyes.",
+  "ask": "Put the start of the surah next to its end: {{105:1|the companions of the elephant}} and {{105:5|like eaten straw}}. What do you notice?",
+  "answer": "The same people, from the strongest thing to the weakest.",
+  "src": "al-Biqa'i, Nazm al-Durar"
+ },
+ "discuss": {
+  "q": "Why does it say {{105:1|how your Lord dealt}}, and not \"how Allah dealt\"?",
+  "reveal": "It's like a personal message to the Prophet: the One who did this is your Lord.",
+  "kbar": "A question for adults: why did Allah protect the Ka'bah when Quraysh were worshipping idols at the time? Ibn Kathir answers: «We did not give you victory, O people of Quraysh, over the Abyssinians because you were better than them, but to protect the Ancient House».",
+  "src": "Ibn Kathir"
+ },
+ "events": ["Abrahah builds a huge church in San'a'", "Abrahah swears to tear down the Ka'bah", "'Abd al-Muttalib asks Abrahah for his camels", "The elephant kneels and refuses to walk to Makkah", "The birds pelt them with stones of hard clay", "The army becomes like eaten straw"],
+ "close": {
+  "say": "The One who protected His House will protect you too.",
+  "why": "Ibn 'Ashur says the surah came down while the Prophet was going through hard days in Makkah, so it was reassurance for him: «For the One who repelled the scheme of those who schemed against His House is all the more fit to repel the scheme of those who scheme against His Messenger».",
+  "ask": "What are you worried about that you need to remember has a Lord who protects it?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What did Abrahah want from the church he built?", "o": ["To live in it", "For the Arabs to make pilgrimage to it instead of the Ka'bah", "To store weapons in it", "To teach people in it"], "a": 1, "why": "He wanted the Arabs to leave the Ka'bah and make pilgrimage to his church." },
+  { "f": "fh", "q": "What did 'Abd al-Muttalib ask for when he met Abrahah?", "o": ["That he go back to Yemen", "His camels that they had taken", "A truce with Quraysh", "That he leave the elephant behind"], "a": 1, "why": "He said: I am the lord of the camels, and the House has a Lord who will protect it." },
+  { "f": "fh", "q": "What did the elephant do when they turned it toward Makkah?", "o": ["It ran to Makkah", "It knelt down and refused to walk", "It went back to San'a' on its own", "It ran off into the desert"], "a": 1, "why": "Every time they turned it toward Makkah it knelt, and when they turned it toward Yemen it set off at a trot." },
+  { "f": "fh", "q": "In which year did the story happen, according to the best-known view?", "o": ["The year of the Hijrah", "The year the Prophet was born", "The year of the conquest of Makkah", "The year of Badr"], "a": 1, "why": "Al-Sa'di and Ibn Kathir: the year of his birth ﷺ." },
+  { "f": "td", "q": "{{105:1|Have you not considered}}, yet the Prophet didn't see the story with his own eyes. What does it mean?", "o": ["That the Prophet was there", "That the story is so well known it's as if you saw it", "That he would see it in the future", "That he saw it in a dream"], "a": 1, "why": "Al-Biqa'i: a knowledge that, in its certainty, is like something seen with the eyes." },
+  { "f": "td", "q": "Why did Allah protect the Ka'bah when Quraysh worshipped idols at the time?", "o": ["Because Quraysh were better than the army", "To protect the Ancient House", "Because the elephant got tired", "By chance"], "a": 1, "why": "Ibn Kathir: not because you were better, but to protect the Ancient House." }
+ ],
+ "srcs": ["Ibn Kathir, from Ibn Ishaq (the story is from the Sirah, told as \"it is reported\")", "Ibn 'Uthaymeen", "al-Biqa'i, Nazm al-Durar", "al-Tafsir al-Muyassar", "Ibn 'Ashur", "al-Sa'di"]
+}

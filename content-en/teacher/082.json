@@ -1,0 +1,55 @@
+{
+ "s": 82,
+ "line": "A story about one question",
+ "about": "Nineteen ayahs: the universe comes apart, and every soul knows what it sent ahead. And a question: O mankind, what has deceived you about your Lord, the Generous? And with you are noble angels recording.",
+ "hook": {
+  "q": "If someone is generous with you, giving to you and forgiving you every time, does that make you hurt them more, or feel more shy before them?",
+  "tip": "Let them answer: we'd feel more shy. Say: today's surah has one question that turns this idea back on man."
+ },
+ "story": {
+  "text": [
+   "The sky splits open, the stars fall like the beads of a necklace whose thread has snapped, the seas become one sea, and the graves are overturned and bring out what is in them. And every soul knows what it put forth and what it kept back.",
+   "And suddenly the surah speaks to you: O mankind, what deceived you about your Lord, the Generous, who created you, proportioned you and balanced you? And know that over you are noble angels, recording, who know whatever you do."
+  ],
+  "moment": "to make clear that the Generous One should not be met with ugly deeds",
+  "momentNote": "Ibn Kathir's words on why it says \"the Generous\".",
+  "tip": "Draw an arrow coming down from top to bottom: sky, stars, seas, graves. Say: the camera comes down from above until it reaches you. And right after that: \"O mankind\"."
+ },
+ "ayat": [1, 19],
+ "words": [
+  { "w": "انفطرت", "a": 1, "m": "it splits open", "ex": "The sky splits open." },
+  { "w": "انتثرت", "a": 2, "m": "they fall down, separated, as pearls fall from a string when it snaps", "ex": "Like a pearl necklace whose thread has broken." },
+  { "w": "فجرت", "a": 3, "m": "so they become one single sea", "ex": "The barriers between the seas break." },
+  { "w": "بعثرت", "a": 4, "m": "the dead in them are brought out and gathered to the place of standing", "ex": "The graves are overturned." },
+  { "w": "غرك", "a": 6, "m": "tricked you, deluded you", "ex": "What made you so bold?" },
+  { "w": "فعدلك", "a": 7, "m": "He made you even and well balanced", "ex": "Standing on two legs, with every limb in its place." }
+ ],
+ "wordsSrc": "the surah's story, from al-Sa'di and al-Biqa'i",
+ "latifa": {
+  "t": "The \"Generous\" Lord, and the \"noble\" recorders",
+  "body": "Ibn 'Uthaymeen says the recording angels are noble, not base; they have a nobility that rules out wronging anyone by writing against him what he did not do, or dropping what he did. They won't write anything against you that you didn't do, and they won't leave out anything you did.",
+  "ask": "And in the hadith: whoever intends a good deed and does not do it, Allah writes it as a good deed. What does this teach you about your intention?",
+  "answer": "Even a good intention is written for you, and even a sin you thought about and left for Allah's sake is written for you as a good deed. So your intention is no small thing.",
+  "src": "Ibn 'Uthaymeen, and al-Bukhari and Muslim"
+ },
+ "discuss": {
+  "q": "{{82:6|O mankind, what has deceived you concerning your Lord, the Generous}}. Some people say \"Allah is Generous\" and carry on sinning. What do the scholars reply?",
+  "reveal": "Ibn 'Uthaymeen says: a person must not be deluded by that, for Allah gives the wrongdoer time until, when He seizes him, He does not let him go. And Ibn Kathir says: this is a threat. And Ibn 'Umar said: by Allah, it was his ignorance that deceived him.",
+  "kbar": "A question for adults: al-Sa'di says about the recorders: what befits you is to honour them and hold them in high regard. What would change in your day if you remembered you have never once been alone?",
+  "src": "Ibn 'Uthaymeen, Ibn Kathir and al-Sa'di"
+ },
+ "events": ["The sky breaks apart and the stars scatter", "The seas erupt and the graves are overturned", "A soul will know what it put forth and kept back", "O mankind, what has deceived you concerning your Lord, the Generous", "Over you are keepers, noble and recording", "The righteous in pleasure, and the wicked in Hellfire", "A Day when no soul can do a thing for another"],
+ "close": {
+  "say": "The surah began with the sky, the stars and the seas: everything that held itself together came loose. And it ended with people: not even a human being can hold on to anything for someone else.",
+  "why": "Ibn 'Ashur calls this bringing the end back round to the beginning. Everything slips out of everyone's hands, and what remains is {{82:19|the command, that Day, is [entirely] with Allah}}.",
+  "ask": "If someone gave to you and forgave you again and again, how would you feel toward them? And do you have that feeling with your Lord, the Generous?"
+ },
+ "qs": [
+  { "f": "fh", "q": "{{82:3|And when the seas are erupted}} means?", "o": ["They dry up", "They become one single sea", "They freeze", "They turn to honey"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "fh", "q": "\"Gharraka\" means?", "o": ["What made you happy", "What deceived you", "What made you rich", "What tired you out"], "a": 1, "why": "Gharraka: tricked you, deluded you." },
+  { "f": "fh", "q": "Who writes down your deeds?", "o": ["People", "Noble, recording angels", "You", "No one"], "a": 1, "why": "{{82:10-11|And indeed, [appointed] over you are keepers. Noble and recording}}." },
+  { "f": "fh", "q": "On the Day of Recompense, can your mother or your friend do anything for you on their own?", "o": ["Yes", "No, except by Allah's permission", "If they pay money", "If there are many of them"], "a": 1, "why": "{{82:19|It is the Day when a soul will not possess for another soul [power to do] a thing; and the command, that Day, is [entirely] with Allah}}." },
+  { "f": "td", "q": "If you intended a sin and left it for Allah's sake, what is written?", "o": ["A bad deed", "A complete good deed", "Nothing is written", "Half a bad deed"], "a": 1, "why": "Al-Bukhari and Muslim." }
+ ],
+ "srcs": ["al-Sa'di", "Ibn 'Uthaymeen", "Ibn Kathir", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Tafsir al-Muyassar", "al-Bukhari (6491) and Muslim (131)"]
+}

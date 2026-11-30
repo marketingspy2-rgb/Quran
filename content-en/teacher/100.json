@@ -1,0 +1,55 @@
+{
+ "s": 100,
+ "line": "A story about horses racing in the dark",
+ "about": "Eleven ayahs: horses that give their owner everything they have, and a human being who doesn't give his Lord, who gave him everything.",
+ "hook": {
+  "q": "Do you know someone who, when you ask how they are, lists all their problems and doesn't mention a single blessing?",
+  "tip": "Don't let them name anyone. Just let them raise their hands. Say: the surah has a word for this person, and we'll learn it today."
+ },
+ "story": {
+  "text": [
+   "The sound of hooves in the dark. Horses racing, panting, their hooves striking stone so sparks fly. They charge at dawn, stir up dust, and plunge into the middle of the enemy.",
+   "A horse gives its owner everything it has. And Allah swears by this scene, on something that turns the picture around: man, with his Lord who gave him everything, does not give."
+  ],
+  "moment": "He is the one who counts his misfortunes and forgets his Lord's blessings.",
+  "momentNote": "The words of al-Hasan al-Basri about the kanud, the ungrateful one, as Ibn Kathir reports.",
+  "tip": "Hand out the five shots to five students: racing, sparks, charging, dust, plunging in. Each one acts out their shot with a movement while you read the ayah."
+ },
+ "ayat": [1, 11],
+ "words": [
+  { "w": "ضبحا", "a": 1, "m": "what is heard from inside the horses when they run fast", "ex": "The sound that comes out of a horse's chest as it pants." },
+  { "w": "فالموريات", "a": 2, "m": "to strike fire", "ex": "Their hooves strike the rocks, and sparks fly." },
+  { "w": "نقعا", "a": 4, "m": "dust", "ex": "The horses stir up the dust until the whole place becomes one cloud." },
+  { "w": "لكنود", "a": 6, "m": "thankless", "ex": "The one who denies a blessing." },
+  { "w": "الخير", "a": 8, "m": "wealth", "ex": "As in the ayah about the bequest, {{2:180|if he leaves wealth}}, meaning money." }
+ ],
+ "wordsSrc": "Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "Why swear by horses in particular?",
+  "body": "Al-Biqa'i says horses are among the great blessings that call for thanks. So Allah swears by a great blessing, and says: man has blessings like this, and still he is ungrateful for them. And the horse, which is itself a blessing, gives its owner everything.",
+  "ask": "What's the difference between the horse and its owner in the surah?",
+  "answer": "The horse gives its owner everything and wears itself out for him. And man's Lord gave him everything, and he doesn't give thanks.",
+  "src": "al-Biqa'i, Nazm al-Durar"
+ },
+ "discuss": {
+  "q": "The surah says {{100:8|indeed he is, in love of wealth, intense}}. Does that mean loving money is wrong?",
+  "reveal": "Ibn 'Uthaymeen says: every person loves money; that's natural. But the intensity isn't in everyone. The problem is loving it so much it makes you forget what is above it.",
+  "kbar": "A question for adults: al-Sa'di says about the Day of Resurrection that what was secret becomes public and what was hidden becomes plain. If what's in your chest were uncovered today, what's the first thing you'd wish stayed hidden? (Think about it between you and yourself.)",
+  "src": "Ibn 'Uthaymeen and al-Sa'di"
+ },
+ "events": ["The horses race, panting", "Their hooves strike sparks", "They charge at dawn", "They stir up dust", "They plunge into the middle of the crowd", "Man, to his Lord, is ungrateful", "The graves are scattered, and what is in the breasts is laid bare"],
+ "orderT": "Put the shots in order, from the sound of hooves to the end of the surah",
+ "close": {
+  "say": "The surah began with horses stirring up dust and churning the ground. And it ended with graves scattered open, and the earth turned over to bring out what is in it.",
+  "why": "The same movement: something churned up and brought out. But the first time it's dust, and the second time it's secrets.",
+  "ask": "If you counted up what happened to you this week, which list would be longer: the misfortunes, or the blessings?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What are \"the racers\" according to most scholars of tafsir?", "o": ["Camels", "Horses", "Birds", "Winds"], "a": 1, "why": "Ibn 'Uthaymeen: most scholars say horses, and that is correct. 'Ali said camels." },
+  { "f": "fh", "q": "Why did the Prophet ﷺ only attack at dawn?", "o": ["Because the weather was cool", "So that if he heard a call to prayer he would hold back", "Because the horses were rested", "For no reason"], "a": 1, "why": "Sahih al-Bukhari." },
+  { "f": "fh", "q": "Al-Hasan al-Basri says the kanud (ungrateful one) is the one who?", "o": ["Talks a lot", "Counts his misfortunes and forgets his Lord's blessings", "Is often afraid", "Sleeps a lot"], "a": 1, "why": "Ibn Kathir reports it." },
+  { "f": "fh", "q": "In \"in love of al-khayr, intense\", what does al-khayr mean?", "o": ["Good deeds", "Wealth", "Knowledge", "Health"], "a": 1, "why": "Ibn 'Uthaymeen, citing the ayah about the bequest." },
+  { "f": "td", "q": "Why does it say {{100:11|their Lord with them, that Day, is [fully] Acquainted}}, when Allah is acquainted every day?", "o": ["Because He didn't know before", "Because the point is the recompense: His knowledge turns into a reckoning", "Because the Day is long", "Only for the rhyme"], "a": 1, "why": "Al-Sa'di: because what is meant here is the recompense." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen", "Ibn Kathir", "al-Sa'di", "Sahih al-Bukhari (610)", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

@@ -1,0 +1,56 @@
+{
+ "s": 89,
+ "line": "A story about true honour",
+ "about": "Thirty ayahs: three great powers that came to an end, and a man who thinks money means Allah has honoured him. True honour comes at the end of the surah.",
+ "hook": {
+  "q": "If someone suddenly became rich, does that mean Allah loves him more than others?",
+  "tip": "Let the opinions differ. Don't settle it. Say: today's surah will answer, and it will answer in a way you don't expect."
+ },
+ "story": {
+  "text": [
+   "Allah swears by the dawn and ten nights. Then He reminds you of three powers: 'Aad with their mighty bodies, Thamud who carved out the rocks, and Pharaoh with his soldiers. All of them oppressed, and all of them came to an end.",
+   "And after them, the ordinary man: when Allah gives to him he says, \"My Lord has honoured me\", and when He restricts him he says, \"My Lord has humiliated me\". So the reply comes: No! You don't honour the orphan, and you don't urge one another to feed the poor."
+  ],
+  "moment": "The matter is not as this man thinks; rather, honor is in obeying Allah, and humiliation is in disobeying Him.",
+  "momentNote": "Al-Muyassar's words about \"No!\" (kalla).",
+  "tip": "Write \"tries him\" twice on the board: once with \"is generous to him and favours him\" under it, and once with \"restricts his provision\" under it. Ask them: why is it the same word in both cases?"
+ },
+ "ayat": [1, 30],
+ "words": [
+  { "w": "حجر", "a": 5, "m": "the mind, the intellect", "ex": "Because it holds a person back from doing what isn't fitting for him." },
+  { "w": "جابوا", "a": 9, "m": "they would hew them and bore through them", "ex": "Thamud used to carve their houses into the mountains." },
+  { "w": "الأوتاد", "a": 10, "m": "possessor of the soldiers who held his kingdom firm, as stakes hold a tent firm", "ex": "A watad is the wooden peg you fix a tent with." },
+  { "w": "لبالمرصاد", "a": 14, "m": "He hears and He sees", "ex": "The words of Ibn 'Abbas. Al-mirsad is the place from which someone keeps watch." },
+  { "w": "لما", "a": 19, "m": "greedily, leaving nothing of it", "ex": "They eat up the whole inheritance." },
+  { "w": "جما", "a": 20, "m": "intense", "ex": "A love that fills the heart." },
+  { "w": "المطمئنة", "a": 27, "m": "at peace with the remembrance of Allah, settled in His love, whose joy is complete in Allah", "ex": "It is told: Return to your Lord, well-pleased and pleasing." }
+ ],
+ "wordsSrc": "the surah's story, from Ibn Kathir and al-Sa'di",
+ "latifa": {
+  "t": "\"My Lord has honoured me\": where's the mistake?",
+  "body": "The mistake isn't saying Allah honoured me. Ibn 'Uthaymeen says: if he said it to acknowledge Allah's favour and speak of His blessing, there would be nothing wrong with it. The mistake is meaning that he deserves to be honoured: I've earned it. And the opposite: when things are tight, he says my Lord has humiliated me, as if he's been wronged.",
+  "ask": "How do you say \"Alhamdulillah, Allah has honoured me\" the right way?",
+  "answer": "You say it as thanks, acknowledging that the blessing is from Allah, not that you deserve it. And you know it's a test: will you be grateful?",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "At the end of the surah, man wishes: {{89:24|Oh, I wish I had sent ahead [some good] for my life}}. Why does it say \"for my life\" and not \"for my Hereafter\"?",
+  "reveal": "Ibn 'Uthaymeen asks: do you think he means the life of this world? No, by Allah. And al-Sa'di says that the life worth striving for is the life in the lasting home. Real life is there, and this one is a chance.",
+  "kbar": "A question for adults: Ibn 'Uthaymeen says: a person is tested with good to see whether he will be grateful or ungrateful, and tested with hardship to see whether he will be patient or sin. Which of the two tests is harder for you?",
+  "src": "Ibn 'Uthaymeen and al-Sa'di"
+ },
+ "events": ["An oath by the dawn and ten nights", "'Aad, Thamud and Pharaoh oppressed and came to an end", "When his Lord is generous to him he says: My Lord has honoured me", "When He restricts him he says: My Lord has humiliated me", "No! You don't honour the orphan or urge feeding the poor", "The earth is pounded, and Hell is brought into view", "O reassured soul, return to your Lord"],
+ "close": {
+  "say": "The surah began with a dawn rising after the night, and ended with the soul returning to its Lord, well-pleased and pleasing.",
+  "why": "Man thought honour meant money. True honour came at the end: return to your Lord, pleased with how Allah has honoured you.",
+  "ask": "With the last blessing that came to you, did you say: Allah honoured me because I deserve it? Or did you say: this is a test, what will I do with it?"
+ },
+ "qs": [
+  { "f": "fh", "q": "According to many scholars of tafsir, the \"ten nights\" are?", "o": ["The ten of Muharram", "The first ten of Dhul-Hijjah", "The ten of Sha'ban", "The first ten of Ramadan"], "a": 1, "why": "Al-Muyassar, and Ibn Kathir from Ibn 'Abbas and Mujahid." },
+  { "f": "fh", "q": "Who {{89:9|carved out the rocks in the valley}}?", "o": ["'Aad", "Thamud", "Pharaoh's people", "The people of Lot"], "a": 1, "why": "They used to carve their houses into the mountains." },
+  { "f": "fh", "q": "What is Ibn Kathir's view of the stories about a city of Iram built of gold that moves from place to place?", "o": ["They are true", "They are among the myths from the Israelite reports", "They are in al-Bukhari", "He didn't discuss them"], "a": 1, "why": "Ibn Kathir." },
+  { "f": "fh", "q": "Wealth and poverty in the surah are both?", "o": ["A punishment", "A test", "Chance", "A reward"], "a": 1, "why": "The same word, \"tries him\", in both cases." },
+  { "f": "td", "q": "When is the reassured soul told \"Return to your Lord\"?", "o": ["Every morning", "At death, and on the Day of Resurrection", "In Ramadan", "In Hajj"], "a": 1, "why": "Al-Sa'di." }
+ ],
+ "srcs": ["al-Sa'di", "al-Tafsir al-Muyassar", "Ibn Kathir", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Sahih Muslim (2842)", "al-Biqa'i, Nazm al-Durar"]
+}

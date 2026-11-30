@@ -1,0 +1,54 @@
+{
+ "s": 94,
+ "line": "A story about a chest that opened wide",
+ "about": "Eight ayahs: three blessings on the Prophet ﷺ, a promise that with hardship comes ease, and a command: when you finish, get up for another work.",
+ "hook": {
+  "q": "Do you remember a day you were carrying a heavy worry, and suddenly it was lifted? How did it feel?",
+  "tip": "Let one or two of them tell it briefly. Then say: this whole surah is about that feeling: a heavy load lifted, and a chest that opens wide."
+ },
+ "story": {
+  "text": [
+   "Allah reminds His Prophet ﷺ of three blessings: a chest that was expanded and widened, a heavy load lifted off his back, and a name raised high, so that Allah is not mentioned without him being mentioned too.",
+   "Then the promise comes, twice: with hardship comes ease. And at the end, a command: when you've finished your work, get up for another, and turn all your longing to your Lord."
+  ],
+  "moment": "Making 'hardship' definite in the two ayahs shows that it is one, and making 'ease' indefinite shows that it is repeated.",
+  "momentNote": "Al-Sa'di's words: one hardship, and two eases.",
+  "tip": "Write the two ayahs on the board, one under the other, and colour \"the hardship\" (al-'usr) in one colour and \"ease\" (yusra) in another. Ask them: what's the difference between the two words? Let them discover the al-, \"the\"."
+ },
+ "ayat": [1, 8],
+ "words": [
+  { "w": "نشرح", "a": 1, "m": "We filled it with light and made it spacious, roomy and wide", "ex": "The opposite of a tight chest, when you can't bear anything." },
+  { "w": "وزرك", "a": 2, "m": "your sin", "ex": "Al-wizr originally means a heavy load." },
+  { "w": "أنقض", "a": 3, "m": "al-inqad is the sound", "ex": "The load was so heavy that the back let out a sound." },
+  { "w": "ذكرك", "a": 4, "m": "Allah is not mentioned without His Messenger being mentioned with Him", "ex": "In the adhan, the iqamah, sermons, and the tashahhud." },
+  { "w": "فانصب", "a": 7, "m": "tire yourself for another work", "ex": "When you've finished the work of this world, take up the work of the Hereafter." }
+ ],
+ "wordsSrc": "Ibn Kathir, al-Sa'di and Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "\"With\" hardship, not \"after\" hardship",
+  "body": "He didn't say \"after hardship\". He said \"with\". Al-Sa'di says: «For ease is joined with it and accompanies it». In other words, ease doesn't just come after the hard time is over; it's there with it from the very start. «Even if hardship went into a lizard's hole, ease would go in after it and bring it out».",
+  "ask": "Think of a hard time you went through. What was the \"ease\" that was with you then that you didn't notice?",
+  "answer": "For example: family who stood by you, health, a friend who checked on you, or patience you didn't expect you had.",
+  "src": "al-Sa'di"
+ },
+ "discuss": {
+  "q": "{{94:7|So when you have finished [your duties], then stand up [for worship]}}. You'd think that when you finish, you rest. The word fansab literally means \"tire yourself\". Why does the surah say: tire yourself?",
+  "reveal": "Ibn 'Uthaymeen says: when you have finished your work, exert yourself in another work, and don't let this world slip away from you. And al-Sa'di warns: «And do not be among those who, when they are free, play and turn away from their Lord».",
+  "kbar": "A question for adults: the start of the surah is all Allah's actions: We expanded, We removed, We raised. And its end is all your actions: stand up, direct your longing. What does this order tell you about gratitude?",
+  "src": "Ibn 'Uthaymeen, al-Sa'di and al-Biqa'i"
+ },
+ "events": ["Allah expanded His Prophet's chest", "and removed from him the burden that weighed upon his back", "and raised high his repute", "With hardship comes ease, twice", "When you have finished, stand up", "And to your Lord direct your longing"],
+ "close": {
+  "say": "The surah began with Allah's actions: We expanded, We removed, We raised. And it ended with your actions: stand up, and direct your longing.",
+  "why": "Al-Biqa'i says that thanking Allah for a blessing is done by exerting yourself in worshipping Him and turning your longing to Him.",
+  "ask": "What hardship are you in right now? And where is the ease that's with it, that you haven't noticed?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Is {{94:1|Did We not expand for you, [O Muhammad], your breast}} a question that needs an answer?", "o": ["Yes, it needs a yes or a no", "No: it reminds him of something known: surely We expanded your chest", "It's a question about a place", "It's a question about a time"], "a": 1, "why": "Ibn Kathir: it means, surely We expanded your chest for you." },
+  { "f": "fh", "q": "How did Allah raise the Prophet's repute ﷺ?", "o": ["With palaces", "Allah is not mentioned without him being mentioned with Him", "With wealth", "With armies"], "a": 1, "why": "Al-Sa'di, and the words of Mujahid and Qatadah." },
+  { "f": "fh", "q": "How many hardships and how many eases are in the two ayahs?", "o": ["Two hardships and one ease", "One hardship and two eases", "Two hardships and two eases", "One hardship and one ease"], "a": 1, "why": "\"The hardship\" being definite shows it is one, and \"ease\" being indefinite shows it is repeated." },
+  { "f": "fh", "q": "What does \"when you have finished, then fansab\" mean?", "o": ["When you finish, sleep", "When you finish, tire yourself for another work", "When you finish, travel", "When you finish, play"], "a": 1, "why": "Ibn 'Uthaymeen." },
+  { "f": "td", "q": "Why does the Arabic put \"to your Lord\" first in {{94:8|And to your Lord direct [your] longing}}?", "o": ["Only for the rhyme", "Putting \"to your Lord\" first means: to Him and to no one else", "There's no difference", "Because it's the last ayah"], "a": 1, "why": "Ibn 'Ashur: your longing is for Him, not for anyone else." }
+ ],
+ "srcs": ["Ibn Kathir", "al-Sa'di", "Ibn 'Uthaymeen", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Biqa'i, Nazm al-Durar", "al-Tafsir al-Muyassar"]
+}
