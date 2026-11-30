@@ -374,9 +374,11 @@ function storySeries(s, url) {
   frames.push(...pick);
   const end = body.querySelector('p.end');
   const q = end ? end.textContent.trim() : '';
-  frames.push({ k: 'end', label: 'آخر بطاقة', title: q && q.length <= 170 ? q : 'تبي القصة كاملة؟', text: 'القصة كاملة في «قصص السور». صوّر الرمز وكمّلها.', num: s.num, link: s.slug, src: C.src, id: 's' + s.slug + '-end' });
+  frames.push({ k: 'end', label: 'آخر بطاقة', title: q && q.length <= 170 ? q : 'تبي القصة كاملة؟', text: 'والقصة كاملة فيها أكثر من كذا.', num: s.num, link: s.slug, src: C.src, id: 's' + s.slug + '-end' });
   return { title: 'قصة ' + s.name + ' في ' + AR(frames.length) + ' ستوريات', frames, plain: { title: s.title, text: 'قصة سورة ' + s.name + ': ' + s.sub, url } };
 }
+// «احفظها صور» (src/carousel.js): the story's own colours for its carousel.
+if (typeof CAROUSEL !== 'undefined') CAROUSEL.init({ toast: m => toast(m), num: () => view === 'read' && cur && bySlug[cur] ? bySlug[cur].num : null });
 if (HAS_SHARE) SHARE.init({
   name: n => (SURAHS.find(g => g.num === n) || {}).name || String(n),
   toast: m => toast(m),

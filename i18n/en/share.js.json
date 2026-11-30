@@ -76,12 +76,12 @@
 "  // footer: source (start side), app name and QR to the same place (end side)"
 ],
 [
-"  const hasQR = spec.qr !== false && drawQR(x, linkOf(spec), side, fy, qs);\n  x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = `800 ${Math.round(36 * u)}px Vazirmatn, sans-serif`;\n  const ax = side + (hasQR ? qs + 26 * u : 0);",
-"  const hasQR = spec.qr !== false && drawQR(x, linkOf(spec), R - qs, fy, qs);\n  x.textAlign = 'right'; x.fillStyle = '#fff'; x.font = `700 ${Math.round(36 * u)}px ${FONT}`;\n  const ax = R - (hasQR ? qs + 26 * u : 0);"
+"  const hasQR = BRAND && spec.qr !== false && drawQR(x, linkOf(spec), side, fy, qs);\n  x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = `800 ${Math.round(36 * u)}px Vazirmatn, sans-serif`;\n  const ax = side + (hasQR ? qs + 26 * u : 0);",
+"  const hasQR = BRAND && spec.qr !== false && drawQR(x, linkOf(spec), R - qs, fy, qs);\n  x.textAlign = 'right'; x.fillStyle = '#fff'; x.font = `700 ${Math.round(36 * u)}px ${FONT}`;\n  const ax = R - (hasQR ? qs + 26 * u : 0);"
 ],
 [
-"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`;\n  x.direction = 'ltr'; x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }\n  x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;\n  const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');",
-"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`;\n  x.fillText(location.host || 'qisas-app', ax, fy + 92 * u);\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`; x.fillText('Scan to keep reading', ax, fy + 128 * u); }\n  x.textAlign = 'left'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px ${FONT}`;\n  const src = spec.src ? (/^Source/.test(spec.src) ? spec.src : 'Source: ' + spec.src) : (V ? (V.mean ? 'Arabic: the mushaf · Meaning: Saheeh International' : 'Ayah text from the mushaf') : '');"
+"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`;\n  x.direction = 'ltr'; if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }\n  x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;\n  const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');",
+"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`;\n  if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u);\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`; x.fillText('Scan to keep reading', ax, fy + 128 * u); }\n  x.textAlign = 'left'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px ${FONT}`;\n  const src = spec.src ? (/^Source/.test(spec.src) ? spec.src : 'Source: ' + spec.src) : (V ? (V.mean ? 'Arabic: the mushaf · Meaning: Saheeh International' : 'Ayah text from the mushaf') : '');"
 ],
 [
 "  srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));\n  if (spec.draft !== false) { x.fillStyle = 'rgba(255,255,255,.5)'; x.font = `400 ${Math.round(22 * u)}px Vazirmatn, sans-serif`; x.fillText('محتوى مسودة', R, fy + 44 * u + Math.min(3, srcLines.length) * 40 * u + 6 * u); }",
@@ -132,8 +132,8 @@
 "      <button class=\"btn primary\" type=\"button\" data-act=\"share\">${ICO}Share it</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add\"${inColl ? ' disabled' : ''}>${inColl ? 'In your collection' : '＋ Add to my collection'}</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save\">Save to photos</button>\n      ${cur.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"text\">Share as text</button>' : ''}"
 ],
 [
-"    <p class=\"sh-note\">نص الآية ورقمها والمصدر واسم التطبيق ثابتين في البطاقة. والرمز يفتح نفس المكان في التطبيق.</p>`);",
-"    <p class=\"sh-note\">The ayah text, its number, the source and the app name always stay on the card. The code opens the same place in the app.</p>`);"
+"    <p class=\"sh-note\">نص الآية ورقمها والمصدر ثابتين في البطاقة.</p>`);",
+"    <p class=\"sh-note\">The ayah text, its number and the source always stay on the card.</p>`);"
 ],
 [
 "  b.innerHTML = `${ICO}<span>مجموعتي (${AR(n)})</span>`;",

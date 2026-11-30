@@ -1,0 +1,18 @@
+[
+[
+"const T = {\n  btn: 'احفظها صور',\n  btnSub: 'كاروسيل جاهز للنشر',\n  head: 'صور جاهزة للنشر',\n  sub: n => `${AR(n)} ${n > 10 || n < 3 ? 'صورة' : 'صور'} بالترتيب، فيها المحتوى كامل. اسحب وشوفها قبل ما تحفظها.`,\n  fmt: 'المقاس',\n  fmts: { po: ['كاروسيل', 'انستغرام · لينكدإن · إكس'], st: ['ستوري', 'سناب · تيك توك · واتساب'], sq: ['مربع', 'أي مكان'] },\n  part: 'الجزء',\n  partHelp: 'انستغرام يقبل ٢٠ صورة بالمنشور، فقسمناها أجزاء.',\n  save: n => `احفظها كلها (${AR(n)})`,\n  share: 'شاركها',\n  zip: 'نزّلها ملف مضغوط',\n  making: (i, n) => `نجهز الصور… ${AR(i)} من ${AR(n)}`,\n  ready: 'جاهزة',\n  saved: 'نزلت عندك',\n  failed: 'ما قدرنا نجهز الصور. جرّب مرة ثانية.',\n  shareFail: 'ما انفتحت المشاركة، نزلناها لك ملف مضغوط.',\n  swipe: 'اسحب',\n  sources: 'المصادر',\n  draft: 'محتوى مسودة، لسه ما راجعه مختص شرعي.',\n  verseSrc: 'نص الآيات من المصحف.',\n  of: (i, n) => `${AR(i)} / ${AR(n)}`,\n  partOf: (i, n) => `الجزء ${AR(i)} من ${AR(n)}`,\n  note: 'الصور بدون شعار أو رابط. نص الآيات من المصحف كما هو.',\n  close: 'سكّر',\n};",
+"const T = {\n  btn: 'Save as pictures',\n  btnSub: 'A carousel ready to post',\n  head: 'Pictures ready to post',\n  sub: n => `${n} ${n === 1 ? 'picture' : 'pictures'} in order, with the whole content. Swipe through them before you save.`,\n  fmt: 'Size',\n  fmts: { po: ['Carousel', 'Instagram · LinkedIn · X'], st: ['Story', 'Snapchat · TikTok · WhatsApp'], sq: ['Square', 'Anywhere'] },\n  part: 'Part',\n  partHelp: 'Instagram takes 20 pictures per post, so we split it into parts.',\n  save: n => `Save them all (${n})`,\n  share: 'Share',\n  zip: 'Download as a zip file',\n  making: (i, n) => `Making the pictures… ${i} of ${n}`,\n  ready: 'Ready',\n  saved: 'Downloaded',\n  failed: 'We could not make the pictures. Try again.',\n  shareFail: 'Sharing did not open, so we downloaded a zip file.',\n  swipe: 'Swipe',\n  sources: 'Sources',\n  draft: 'Draft content, not yet reviewed by a scholar.',\n  verseSrc: 'Ayah text: the mushaf. Meanings: Saheeh International.',\n  of: (i, n) => `${i} / ${n}`,\n  partOf: (i, n) => `Part ${i} of ${n}`,\n  note: 'No logo or link on the pictures. The ayat are the mushaf text as it is.',\n  close: 'Close',\n};\n"
+],
+[
+"const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);",
+"const AR = n => String(n);"
+],
+[
+"x.fillText(T.swipe + ' ←', RTL ? side : F.w - side, y + 9)",
+"x.fillText(T.swipe + ' →', RTL ? side : F.w - side, y + 9)"
+],
+[
+"if (n > 1) x.fillText(T.swipe + ' ←', RTL ? side : R, F.h - B.bottom + 70);",
+"if (n > 1) x.fillText(T.swipe + ' →', RTL ? side : R, F.h - B.bottom + 70);"
+]
+]
