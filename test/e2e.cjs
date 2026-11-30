@@ -609,6 +609,15 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     }
   }
 
+  // «احفظها صور»: a story and a section entry become ordered carousels: cover first, every slide drawn, no app name on them
+  for (const r of ['al-fil', 'mawqif/e/huzn']) {
+    await page.goto(base + '#' + r); await page.waitForSelector('.cr-btn');
+    await page.click('.cr-btn'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    const n = await page.locator('#crStrip img').count();
+    assert.ok(n >= 3, r + ': carousel has its slides (' + n + ')');
+    await shot(page, '49-carousel-' + r.replace(/\W/g, '-'));
+    await page.click('[data-ca="close"]');
+  }
   // Visitor journey: today's session, the notebook and the map
   await page.goto(base + '#jalsa'); await page.waitForSelector('#rihla .rh-fig');
   await shot(page, '50-jalsa');

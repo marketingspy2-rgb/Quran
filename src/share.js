@@ -11,6 +11,8 @@ const FMT = { st: { w: 1080, h: 1920, n: 'ستوري', s: 'سناب · تيك ت
 const APP_NAME = 'قصص السور';
 const KEY = 'qisas-share';
 const MAX = 20;
+// No app name, link or QR code on the pictures for now (abdullah, 2026-11-30): the app's own identity comes later.
+const BRAND = false;
 let cfg = { name: n => 'سورة ' + n, toast: () => {} };
 let st = { fmt: 'st', coll: [] };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
@@ -173,12 +175,12 @@ async function render(spec, fmt = 'st', scale = 1) {
 
   // footer: source, app name, QR to the same place
   const qs = (fmt === 'st' ? 150 : 124) * u, fy = H - foot + 40 * u;
-  const hasQR = spec.qr !== false && drawQR(x, linkOf(spec), side, fy, qs);
+  const hasQR = BRAND && spec.qr !== false && drawQR(x, linkOf(spec), side, fy, qs);
   x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = `800 ${Math.round(36 * u)}px Vazirmatn, sans-serif`;
   const ax = side + (hasQR ? qs + 26 * u : 0);
-  x.fillText(APP_NAME, ax, fy + 52 * u);
+  if (BRAND) x.fillText(APP_NAME, ax, fy + 52 * u);
   x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`;
-  x.direction = 'ltr'; x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';
+  x.direction = 'ltr'; if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';
   if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }
   x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;
   const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');
@@ -284,7 +286,7 @@ async function draw() {
       <button class="btn ghost" type="button" data-act="save">احفظ بالصور</button>
       ${cur.plain ? '<button class="btn ghost" type="button" data-act="text">شاركها كنص</button>' : ''}
     </div>
-    <p class="sh-note">نص الآية ورقمها والمصدر واسم التطبيق ثابتين في البطاقة. والرمز يفتح نفس المكان في التطبيق.</p>`);
+    <p class="sh-note">نص الآية ورقمها والمصدر ثابتين في البطاقة.</p>`);
   preview($('shPrev'), cur, st.fmt, st.fmt === 'st' ? 190 : st.fmt === 'po' ? 230 : 250);
 }
 
