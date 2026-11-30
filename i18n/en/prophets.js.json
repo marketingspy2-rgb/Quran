@@ -80,5 +80,6 @@
 ["<button class=\"dua-t\" type=\"button\" data-r=\"${d.r}\" data-mark=\"${esc(d.text)}\">${esc(d.text)}</button>","<button class=\"dua-t\" type=\"button\" data-r=\"${d.r}\" data-mark=\"${esc(d.text)}\"${arAttr(d.text)}>${esc(d.text)}</button>${isAr(d.text) ? VEN(d.r) : ''}"],
 ["data-l=\"${esc(d.label)}\">انسخ</button>","data-l=\"${esc(d.label)}\">Copy</button>"],
 ["b.textContent = 'انتسخ'; setTimeout(() => { b.textContent = 'انسخ'; }, 1600);","b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 1600);"],
-["text-anchor=\"${p.a === 'end' ? 'end' : p.a === 'middle' ? 'middle' : 'start'}\"","text-anchor=\"${p.a === 'end' ? 'start' : p.a === 'middle' ? 'middle' : 'end'}\""]
+["text-anchor=\"${p.a === 'end' ? 'end' : p.a === 'middle' ? 'middle' : 'start'}\"","text-anchor=\"${p.a === 'end' ? 'start' : p.a === 'middle' ? 'middle' : 'end'}\""],
+["SHARE.open({ k: 'title', label: 'قصص الأنبياء', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'قصص الأنبياء، قصص السور',", "SHARE.open({ k: 'title', label: 'Stories of the Prophets', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'Stories of the Prophets, Surah Stories',"]
 ]

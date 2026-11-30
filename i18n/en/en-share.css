@@ -1,0 +1,5 @@
+/* English edition: share cards. The sheet reads left to right; the verse words you pick a part from stay Arabic, right to left. */
+html[dir=ltr] .sh-words{direction:rtl;justify-content:flex-start}
+html[dir=ltr] .sh-words button{font-size:18px;line-height:1.7;padding:2px 10px}
+html[dir=ltr] .sh-h,html[dir=ltr] .sh-sub,html[dir=ltr] .sh-note,html[dir=ltr] .sh-help,html[dir=ltr] .sh-empty{text-align:left}
+html[dir=ltr] .sh-chip small{letter-spacing:0}
