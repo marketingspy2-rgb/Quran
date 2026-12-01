@@ -20,7 +20,7 @@
 "<link rel=\"alternate\" hreflang=\"ar\" href=\"../\">"
 ],
 [
-"<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='en'&&!/edit/.test(location.hash))location.replace('en/index.html'+location.hash)}catch(e){}</script>",
+"<script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/[\"en\"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.hash)}catch(e){}</script>",
 "<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='ar')location.replace('../'+location.hash)}catch(e){}\n/* the English edition keeps its own saved progress and settings: every key it stores gets an \"en:\" prefix */\n(function(){try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,k=function(x){return x==='qisas-lang'?x:'en:'+x};S.getItem=function(x){return g.call(this,k(x))};S.setItem=function(x,v){return s.call(this,k(x),v)};S.removeItem=function(x){return r.call(this,k(x))}}catch(e){}})();</script>"
 ],
 [

@@ -1,0 +1,3 @@
+/* Bengali: no slanted type (the script has no italics); the system's Bengali font, a little more line height. */
+.prose em, .prose i, .prose p.ayah{font-style:normal}
+.prose{line-height:1.9}

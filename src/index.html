@@ -15,7 +15,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script>/* platform settings from the control panel, put here by the Worker as the page is served */var SITE_CFG=null;</script>
 <link rel="alternate" hreflang="en" href="en/index.html">
-<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='en'&&!/edit/.test(location.hash))location.replace('en/index.html'+location.hash)}catch(e){}</script>
+<script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/["en"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.hash)}catch(e){}</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
