@@ -252,7 +252,7 @@ a.as-pair{box-shadow:inset 0 0 0 1.5px var(--x-mid)}
 /* ---------- السيرة ---------- */
 .sr-line-box{margin:14px -16px 0;padding:0 16px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .sr-intro{margin-top:18px}
-.sr-line{position:relative;min-width:1100px;height:150px;margin:4px 0}
+.sr-line{position:relative;min-width:1100px;height:150px;margin:4px 44px}
 .sr-axis{position:absolute;inset-inline:0;top:92px;height:4px;border-radius:2px;background:linear-gradient(to left,hsl(30 60% 60%),hsl(150 40% 45%))}
 .sr-hijra{position:absolute;inset-inline-start:var(--at);top:70px;width:2px;height:48px;background:var(--x);opacity:.5}
 .sr-tick{position:absolute;inset-inline-start:var(--at);top:112px;transform:translateX(50%);font-size:12px;font-weight:700;color:var(--soft);white-space:nowrap}

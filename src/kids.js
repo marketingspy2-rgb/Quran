@@ -80,7 +80,7 @@ function renderHome(el) {
   let lastS = 0;
   el.innerHTML = `<div class="k-home">
     <header class="k-top">
-      <div class="k-top-in"><p class="k-hi">أهلًا يا بطل</p><h1 class="k-h1">ركن الصغار</h1>
+      <div class="k-top-in"><a class="sec-back k-back" href="#sections/sighar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>الأقسام</a><p class="k-hi">أهلًا يا بطل</p><h1 class="k-h1">ركن الصغار</h1>
         <p class="k-lead">حكايات السور وقصص الأنبياء، نسمعها ونفهمها ونحفظها مع بعض.</p></div>
       <div class="k-tree">${tree(mem, total)}<span>${mem ? `حفظت ${AR(mem)} من ${AR(total)}` : 'شجرتك تكبر مع كل سورة تحفظها'}</span></div>
     </header>

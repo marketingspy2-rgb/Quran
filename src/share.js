@@ -186,7 +186,7 @@ async function render(spec, fmt = 'st', scale = 1) {
   const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');
   const srcLines = wrap(x, src, W / 2 - side);
   srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));
-  if (spec.draft !== false) { x.fillStyle = 'rgba(255,255,255,.5)'; x.font = `400 ${Math.round(22 * u)}px Vazirmatn, sans-serif`; x.fillText('محتوى مسودة', R, fy + 44 * u + Math.min(3, srcLines.length) * 40 * u + 6 * u); }
+  // (no «draft» stamp on pictures: the source line is enough; the app itself says what is still under review)
   return c;
 }
 
@@ -329,7 +329,8 @@ function openSeries(s) {
 }
 function drawSeries() {
   const S = series, on = S.frames.filter((_, i) => !S.off.has(i)), n = S.frames.length;
-  openSheet(`<p class="sh-k">سلسلة جاهزة من القصة</p><h2 class="sh-h" id="shH">${esc(S.title)}</h2>
+  const title = S.fmt === 'po' ? S.title.replace(/ستوريات$/, 'صور كاروسيل') : S.title;
+  openSheet(`<p class="sh-k">سلسلة جاهزة من القصة</p><h2 class="sh-h" id="shH">${esc(title)}</h2>
     <p class="sh-sub">${AR(n)} بطاقات بالترتيب، من القصة نفسها. شيل اللي ما تبيه، وانشر الباقي مرة وحدة.</p>
     <div class="sh-strip">${S.frames.map((f, i) => `<div class="sh-fr${S.off.has(i) ? ' off' : ''}"><span class="sh-ord">${AR(i + 1)}</span><div class="sh-th" data-sf="${i}"></div><button class="sh-inc" type="button" data-inc="${i}" aria-pressed="${!S.off.has(i)}">${S.off.has(i) ? 'رجّعها' : '✓ معها'}</button></div>`).join('')}</div>
     <div class="sh-lbl"><span>تنشرها وين؟</span></div>
@@ -438,7 +439,7 @@ function excerpt(t, n = 300) {
 return {
   excerpt,
   init(o) { Object.assign(cfg, o); ui(); },
-  open, openSeries, openColl, button, add, render, prepare,
+  open, openSeries, openColl, button, add, render, prepare, close,
   FMT,
 };
 })();

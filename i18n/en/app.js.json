@@ -48,10 +48,6 @@
 "k: STORIES.some(x => isDone(x.slug)) ? 'Next on your journey' : 'Start here' };"
 ],
 [
-"AR(sk) + (sk === 1 ? ' يوم' : sk === 2 ? ' يومين' : sk <= 10 ? ' أيام' : ' يوم') : 'ابدأ اليوم');",
-"sk + (sk === 1 ? ' day' : ' days') : 'Start today');"
-],
-[
 "${pct > 3 ? 'كمّل' : 'ابدأ القصة'}</span><span class=\"hero-meta\">${minutes(s.min)}${s.audio ? ' · تقرأها أو تسمعها' : ''}",
 "${pct > 3 ? 'Continue' : 'Start the story'}</span><span class=\"hero-meta\">${minutes(s.min)}${s.audio ? ' · read it or listen' : ''}"
 ],
@@ -60,28 +56,8 @@
 "<span class=\"pill\">Masha'Allah</span><span class=\"hero-t\">You finished the whole mushaf</span><span class=\"hero-s\">From An-Nas all the way to Al-Fatihah. Come back to any story whenever you like.</span>"
 ],
 [
-"<b>${AR(Math.round(frac * 100))}٪</b>",
-"<b>${Math.round(frac * 100)}%</b>"
-],
-[
-"<span class=\"jm-t\">رحلتك في المصحف</span><span class=\"jm-s\">${doneS ? `خلصت ${AR(doneS)} من ${AR(SURAHS.length)} سورة` : `${AR(SURAHS.length)} سورة تنتظرك، من الناس لين الفاتحة`}</span>",
-"<span class=\"jm-t\">Your journey through the mushaf</span><span class=\"jm-s\">${doneS ? `You've finished ${doneS} of ${SURAHS.length} surahs` : `${SURAHS.length} surahs waiting for you, from An-Nas to Al-Fatihah`}</span>"
-],
-[
 "shelf('اللي بعدها', 'بالترتيب، سورة ورا سورة', ahead);",
 "shelf('Up next', 'In order, one surah after another', ahead);"
-],
-[
-"shelf('على السريع', 'قصص تخلصها في أقل من ٥ دقائق',",
-"shelf('Quick reads', 'Stories you can finish in under 5 minutes',"
-],
-[
-"shelf('السور الطويلة', 'كل سورة موسم كامل من الحلقات',",
-"shelf('The long surahs', 'Each surah is a whole season of episodes',"
-],
-[
-"shelf('خلصتها', 'ترجع لها متى ما بغيت',",
-"shelf('Finished', 'Come back to them whenever you like',"
 ],
 [
 "['all', 'الكل', () => true],",
@@ -112,16 +88,8 @@
 "['eps', 'In episodes',"
 ],
 [
-"const normAr = t => t.replace(/[ً-ْٰ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/^ال/, '').replace(/\\sال/g, ' ').trim();",
-"const normAr = t => t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/['’`-]/g, '').replace(/\\b(al|an|ar|as|ash|at|ad|adh|az)(?=[a-z])/g, '').replace(/\\s+/g, ' ').trim();"
-],
-[
 "(doneN ? `خلصت ${AR(doneN)} من ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'مع المصحف · ' : ''}",
 "(doneN ? `Finished ${doneN} of ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'With the mushaf · ' : ''}"
-],
-[
-"q ? 'ما لقينا سورة بهالاسم.' : 'ما فيه قصص هنا للحين.';",
-"q ? 'No surah by that name.' : 'No stories here yet.';"
 ],
 [
 "<span>سورة خلصتها</span>",
@@ -172,10 +140,6 @@
 "${ICON.wave}Audio</span>"
 ],
 [
-"<span class=\"pill\">مسودة</span>",
-"<span class=\"pill\">Draft</span>"
-],
-[
 "$('aDone').textContent = 'خلصت قصة ' + s.title;",
 "$('aDone').textContent = 'You finished the story of ' + s.title;"
 ],
@@ -204,14 +168,6 @@
 ".replace(/[.,:;!?“”\"\\s]/g, '')"
 ],
 [
-"AR(Math.round(f * 100)) + '٪';",
-"Math.round(f * 100) + '%';"
-],
-[
-"(s.pg ? 'صفحة ' + AR(s.pg) + ' · ' : '') + (isDone(s.slug) ? 'خلصتها' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left));",
-"(s.pg ? 'Page ' + s.pg + ' · ' : '') + (isDone(s.slug) ? 'Finished' : left <= 0 ? 'You reached the end' : minutes(left) + ' left');"
-],
-[
 "`أضفت ${minutes(s.min)} لرحلتك · ${AR(doneN)} من ${AR(STORIES.length)} قصة`;",
 "`You added ${minutes(s.min)} to your journey · ${doneN} of ${STORIES.length} stories`;"
 ],
@@ -238,10 +194,6 @@
 [
 "g.s + ': «' + g.q + '»'",
 "g.s + ': “' + g.q + '”'"
-],
-[
-"ref + ' · مسودة';",
-"ref + ' · draft';"
 ],
 [
 "toast('انقفل التعديل.');",
@@ -336,34 +288,6 @@
 "{ h: 'lataif', t: 'Subtle Gems of the Qur\\'an', s: 'Why this exact word? Meanings that open up the ayah', art: 36 },"
 ],
 [
-"['رافقك في التلاوة',",
-"['Your companion in recitation',"
-],
-[
-"['تدبّر وعِش مع الآية',",
-"['Reflect and live with the ayah',"
-],
-[
-"['اعرف ربك',",
-"['Know your Lord',"
-],
-[
-"['علوم القرآن', ['ulum']],",
-"['Sciences of the Qur\\'an', ['ulum']],"
-],
-[
-"['قصص وشخصيات',",
-"['Stories and people',"
-],
-[
-"['موضوعات من القرآن',",
-"['Themes of the Qur\\'an',"
-],
-[
-"['العب وتعلّم',",
-"['Play and learn',"
-],
-[
 "document.title = 'قصص السور'; }",
 "document.title = 'Surah Stories'; }"
 ],
@@ -380,32 +304,211 @@
 "'You can install it on your phone: from the Share button choose “Add to Home Screen”.'"
 ],
 [
-"  { h: 'kids', t: 'ركن الصغار', s: 'حكايات السور للأطفال، نسمعها ونفهمها ونحفظها', art: 105 },\n",
-""
+"const storyCtx = s => ({ num: s.num, link: s.slug, label: 'من قصة سورة ' + s.name, src: 'قصة سورة ' + s.name });",
+"const storyCtx = s => ({ num: s.num, link: s.slug, label: 'From the story of Surah ' + s.name, src: 'The story of Surah ' + s.name });\n// English edition: a verse in a story is span.v with data-r (\"93:3\", \"2:1-2\"); its card shows the mushaf's Arabic and the Saheeh meaning.\nconst atOf = v => { const [S, A] = v.dataset.r.split(',')[0].split(':'); return { s: +S, a: A }; };"
 ],
 [
-"  ['للصغار', ['kids']],\n",
-""
+"{ const v = n.matches && n.matches('.v[data-a]') ? n : n.querySelector && n.querySelector('.v[data-a]'); if (v) return v.dataset.a; }",
+"{ const v = n.matches && n.matches('.v[data-r]') ? n : n.querySelector && n.querySelector('.v[data-r]'); if (v) return atOf(v); }"
 ],
 [
-"  { h: 'teacher', t: 'وضع المعلم', s: 'دروس جاهزة، وعرض على الشاشة، وأسئلة، وأوراق تنطبع', art: 105 },\n",
-""
+"cap: cap ? cap.textContent : '', a: verseNear(f.nextElementSibling),",
+"cap: cap ? cap.textContent : '', at: verseNear(f.nextElementSibling),"
 ],
 [
-"  ['للمعلمين', ['teacher']],\n",
-""
+"const ayahSpec = (s, v) => ({ k: 'verse', a: v.dataset.a, label: 'آية', num: s.num, link: s.slug, id: 'v' + v.dataset.a });",
+"const ayahSpec = (s, v) => ({ k: 'verse', at: atOf(v), label: 'Ayah', num: s.num, link: s.slug, id: 'v' + v.dataset.r });"
 ],
-["const storyCtx = s => ({ num: s.num, link: s.slug, label: 'من قصة سورة ' + s.name, src: 'قصة سورة ' + s.name });", "const storyCtx = s => ({ num: s.num, link: s.slug, label: 'From the story of Surah ' + s.name, src: 'The story of Surah ' + s.name });\n// English edition: a verse in a story is span.v with data-r (\"93:3\", \"2:1-2\"); its card shows the mushaf's Arabic and the Saheeh meaning.\nconst atOf = v => { const [S, A] = v.dataset.r.split(',')[0].split(':'); return { s: +S, a: A }; };"],
-["{ const v = n.matches && n.matches('.v[data-a]') ? n : n.querySelector && n.querySelector('.v[data-a]'); if (v) return v.dataset.a; }", "{ const v = n.matches && n.matches('.v[data-r]') ? n : n.querySelector && n.querySelector('.v[data-r]'); if (v) return atOf(v); }"],
-["cap: cap ? cap.textContent : '', a: verseNear(f.nextElementSibling),", "cap: cap ? cap.textContent : '', at: verseNear(f.nextElementSibling),"],
-["const ayahSpec = (s, v) => ({ k: 'verse', a: v.dataset.a, label: 'آية', num: s.num, link: s.slug, id: 'v' + v.dataset.a });", "const ayahSpec = (s, v) => ({ k: 'verse', at: atOf(v), label: 'Ayah', num: s.num, link: s.slug, id: 'v' + v.dataset.r });"],
-["chip.textContent = 'سلسلة جاهزة للنشر';", "chip.textContent = 'Ready-to-post series';"],
-["  const first = body.querySelector('.v[data-a]');", "  const first = body.querySelector('.v[data-r]');"],
-["frames.push({ k: 'title', label: 'قصة سورة ' + s.name, title: s.pg ? 'سورة ' + s.name + ' · صفحة ' + AR(s.pg) : s.title, text: s.sub, a: first ? first.dataset.a : null,", "frames.push({ k: 'title', label: 'The story of Surah ' + s.name, title: s.pg ? 'Surah ' + s.name + ' · page ' + s.pg : s.title, text: s.sub, at: first ? atOf(first) : null,"],
-["  body.querySelectorAll('p.ayah .v[data-a]').forEach(v => { if (v !== first && !mid.some(m => m.a === v.dataset.a)) mid.push({ ...ayahSpec(s, v), src: C.src }); });", "  body.querySelectorAll('.v[data-r]').forEach(v => { if (v.dataset.r !== first.dataset.r && !mid.some(m => m.id === 'v' + v.dataset.r)) mid.push({ ...ayahSpec(s, v), src: C.src }); });"],
-["frames.push({ k: 'end', label: 'آخر بطاقة', title: q && q.length <= 170 ? q : 'تبي القصة كاملة؟', text: 'والقصة كاملة فيها أكثر من كذا.',", "frames.push({ k: 'end', label: 'Last card', title: q && q.length <= 170 ? q : 'Want the whole story?', text: 'The whole story holds much more.',"],
-["return { title: 'قصة ' + s.name + ' في ' + AR(frames.length) + ' ستوريات', frames,", "return { title: 'Surah ' + s.name + ' in ' + frames.length + ' cards', frames,"],
-["return { link: location.hash.slice(1), label: t ? 'من «' + t + '»' : 'من قصص السور', src: t ? '«' + t + '»، قصص السور' : 'قصص السور' };", "return { link: location.hash.slice(1), label: t ? 'From “' + t + '”' : 'From Surah Stories', src: t ? '“' + t + '”, Surah Stories' : 'Surah Stories' };"],
-["SHARE.open({ k: 'word', label: 'معنى كلمة', word, text, src,", "SHARE.open({ k: 'word', label: 'Word meaning', word, text, src,"],
-["    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;", "    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;\n    if ($('gCard')) { const s0 = bySlug[cur]; $('gCard').hidden = !HAS_SHARE; $('gCard').onclick = () => { closeGloss(); SHARE.open(s0 && s0.num === keys[0][0] ? ayahSpec(s0, el) : { k: 'verse', at: atOf(el), label: 'Ayah', num: keys[0][0], link: cur || location.hash.slice(1), id: 'v' + el.dataset.r }); }; }"]
+[
+"  const first = body.querySelector('.v[data-a]');",
+"  const first = body.querySelector('.v[data-r]');"
+],
+[
+"frames.push({ k: 'title', label: 'قصة سورة ' + s.name, title: s.pg ? 'سورة ' + s.name + ' · صفحة ' + AR(s.pg) : s.title, text: s.sub, a: first ? first.dataset.a : null,",
+"frames.push({ k: 'title', label: 'The story of Surah ' + s.name, title: s.pg ? 'Surah ' + s.name + ' · page ' + s.pg : s.title, text: s.sub, at: first ? atOf(first) : null,"
+],
+[
+"  body.querySelectorAll('.v[data-a]').forEach(v => { if (v !== first && !mid.some(m => m.a === v.dataset.a)) mid.push({ ...ayahSpec(s, v), src: C.src }); });",
+"  body.querySelectorAll('.v[data-r]').forEach(v => { if (v.dataset.r !== first.dataset.r && !mid.some(m => m.id === 'v' + v.dataset.r)) mid.push({ ...ayahSpec(s, v), src: C.src }); });"
+],
+[
+"frames.push({ k: 'end', label: 'آخر بطاقة', title: q && q.length <= 170 ? q : 'تبي القصة كاملة؟', text: 'والقصة كاملة فيها أكثر من كذا.',",
+"frames.push({ k: 'end', label: 'Last card', title: q && q.length <= 170 ? q : 'Want the whole story?', text: 'The whole story holds much more.',"
+],
+[
+"return { title: 'قصة ' + s.name + ' في ' + AR(frames.length) + ' ستوريات', frames,",
+"return { title: 'Surah ' + s.name + ' in ' + frames.length + ' cards', frames,"
+],
+[
+"return { link: location.hash.slice(1), label: t ? 'من «' + t + '»' : 'من قصص السور', src: t ? '«' + t + '»، قصص السور' : 'قصص السور' };",
+"return { link: location.hash.slice(1), label: t ? 'From “' + t + '”' : 'From Surah Stories', src: t ? '“' + t + '”, Surah Stories' : 'Surah Stories' };"
+],
+[
+"SHARE.open({ k: 'word', label: 'معنى كلمة', word, text, src,",
+"SHARE.open({ k: 'word', label: 'Word meaning', word, text, src,"
+],
+[
+"    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;",
+"    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;\n    if ($('gCard')) { const s0 = bySlug[cur]; $('gCard').hidden = !HAS_SHARE; $('gCard').onclick = () => { closeGloss(); SHARE.open(s0 && s0.num === keys[0][0] ? ayahSpec(s0, el) : { k: 'verse', at: atOf(el), label: 'Ayah', num: keys[0][0], link: cur || location.hash.slice(1), id: 'v' + el.dataset.r }); }; }"
+],
+[
+"AR(sk) + (sk === 1 ? ' يوم' : sk === 2 ? ' يومين' : sk <= 10 ? ' أيام' : ' يوم') : '');",
+"sk + (sk === 1 ? ' day' : ' days') : '');"
+],
+[
+"sk ? 'رحلتي، ' + AR(sk) + ' أيام ورا بعض' : 'رحلتي'",
+"sk ? 'My journey, ' + sk + (sk === 1 ? ' day' : ' days in a row') : 'My journey'"
+],
+[
+"['#an-nas', 'سورة الناس', 'أول قصة، ٦ دقائق'],",
+"['#an-nas', 'Surah An-Nas', 'Your first story, a few minutes'],"
+],
+[
+"['#al-falaq', 'سورة الفلق', 'أختها، وقصة الصبح'],",
+"['#al-falaq', 'Surah Al-Falaq', 'Its sister surah, and the story of daybreak'],"
+],
+[
+"['#al-ikhlas', 'سورة الإخلاص', 'أربع آيات، وسؤال كبير'],",
+"['#al-ikhlas', 'Surah Al-Ikhlas', 'Four ayahs, and one big question'],"
+],
+[
+"['#p/yunus/1', 'قصة يونس', 'الفصل الأول من قصص الأنبياء'],",
+"['#p/yunus/1', 'The story of Yunus', 'The first chapter from the Prophets section'],"
+],
+[
+"['#asma/e/a-alrahman', 'الرحمن الرحيم', 'اسم من أسماء الله الحسنى'],",
+"['#asma/e/a-alrahman', 'Ar-Rahman, Ar-Raheem', 'One of the Most Beautiful Names of Allah'],"
+],
+[
+"['#duas/e/ihdina-assirat', 'اهدنا الصراط المستقيم', 'دعاء تقوله كل يوم'],",
+"['#duas/e/ihdina-assirat', 'Guide us to the straight path', 'A du‘a you say every day'],"
+],
+[
+"['#tadabbur/d/1', 'تدبّر اليوم', 'آية، وعمل صغير تسويه'],",
+"['#tadabbur/d/1', 'Today’s Reflection', 'One ayah, and one small thing to do'],"
+],
+[
+"<h2>أول ٧ أيام معنا</h2><p>خطوة صغيرة كل يوم، وتتعرف على التطبيق كله على راحتك.</p></div><button class=\"link\" type=\"button\" id=\"pathOff\">مو الحين</button>",
+"<h2>Your first 7 days</h2><p>One small step a day, and you get to know the whole app at your own pace.</p></div><button class=\"link\" type=\"button\" id=\"pathOff\">Not now</button>"
+],
+[
+"ICON.check : AR(i + 1)}",
+"ICON.check : i + 1}"
+],
+[
+"const normAr = t => t.replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[ؤئ]/g, 'ء').replace(/^ال/, '').replace(/\\sال/g, ' ').trim();",
+"const normAr = t => t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/['’‘`ʿʾ-]/g, '').replace(/\\b(al|an|ar|as|ash|at|ad|adh|az)(?=[a-z]{3})/g, '').replace(/\\s+/g, ' ').trim();"
+],
+[
+"// A typo (يوسوف), a missing hamza, a ta marbuta, or a Latin spelling (Yusuf, Yousef) still finds it.",
+"// A typo or another spelling (Yusuf, Yousef, Yoosuf) still finds it."
+],
+[
+"// fold: plain letters; skel: the word's skeleton without long vowels, so يوسوف and يوسف meet, and Yousef and Yusuf too.",
+"// fold: plain letters; skel: the word's skeleton without vowels, so Yousef and Yusuf meet."
+],
+[
+"  : w[0] + w.slice(1).replace(/[اوي]/g, '').replace(/(.)\\1+/g, '$1')).join(' ');",
+"  : w).join(' ');"
+],
+[
+"lev1(w, q.f) || lev1(w.replace(/^ال/, ''), q.f)",
+"lev1(w, q.f)"
+],
+[
+"`<span class=\"chips-k\">مواضيع</span>`",
+"`<span class=\"chips-k\">Topics</span>`"
+],
+[
+"`<h2 class=\"grp\">السور</h2><div class=\"grid\">",
+"`<h2 class=\"grp\">Surahs</h2><div class=\"grid\">"
+],
+[
+"id=\"libMore\">اعرض كل السور (${AR(list.length)})</button>",
+"id=\"libMore\">Show all surahs (${list.length})</button>"
+],
+[
+"$('empty').textContent = 'ما فيه قصص هنا للحين.';",
+"$('empty').textContent = 'No stories here yet.';"
+],
+[
+"<small>قسم · ${esc(x.s)}</small>",
+"<small>Section · ${esc(x.s)}</small>"
+],
+[
+"`<h2 class=\"grp\">من الأقسام</h2><div class=\"qa-list\">",
+"`<h2 class=\"grp\">Sections</h2><div class=\"qa-list\">"
+],
+[
+"`<h2 class=\"grp\">داخل الأقسام <small>${AR(hits.length)}${hits.length > top.length ? '، أول ' + AR(top.length) : ''}</small></h2>",
+"`<h2 class=\"grp\">Inside the sections <small>${hits.length}${hits.length > top.length ? ', first ' + top.length : ''}</small></h2>"
+],
+[
+"`<p class=\"empty\">ما لقينا شي بـ«${esc(raw)}». جرّب كلمة ثانية، أو اسم السورة بس.</p>`",
+"`<p class=\"empty\">Nothing found for “${esc(raw)}”. Try another word, or just the surah’s name.</p>`"
+],
+[
+"`<p class=\"stats-new\">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p>`",
+"`<p class=\"stats-new\">Your journey starts with the first story you read. After that you’ll see here how many surahs you’ve finished, how many minutes you’ve read, and how many days in a row.</p>`"
+],
+[
+"nav.setAttribute('aria-label', 'محتوى القصة');",
+"nav.setAttribute('aria-label', 'Story contents');"
+],
+[
+"nav.innerHTML = '<p>في هالقصة</p>'",
+"nav.innerHTML = '<p>In this story</p>'"
+],
+[
+"$('dockPct').textContent = pct ? AR(pct) + '٪' : minutes(s.min);",
+"$('dockPct').textContent = pct ? pct + '%' : minutes(s.min);"
+],
+[
+"(s.pg ? 'صفحة ' + AR(s.pg) + ' · ' : '') + (!pct ? 'قراءة' : f >= 0.99 || left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left));",
+"(s.pg ? 'Page ' + s.pg + ' · ' : '') + (!pct ? 'read' : f >= 0.99 || left <= 0 ? 'You reached the end' : minutes(left) + ' left');"
+],
+[
+"{ h: 'kids', t: 'ركن الصغار', s: 'حكايات السور للأطفال، نسمعها ونفهمها ونحفظها', art: 105 },",
+"{ h: 'kids', t: 'Kids’ Corner', s: 'Surah stories for children, to listen to, understand and memorise', art: 105 },"
+],
+[
+"{ h: 'teacher', t: 'وضع المعلم', s: 'دروس جاهزة، وعرض على الشاشة، وأسئلة، وأوراق تنطبع', art: 105 },",
+"{ h: 'teacher', t: 'Teacher mode', s: 'Ready lessons, a screen to show, questions, and printable sheets', art: 105 },"
+],
+[
+"['qisas', 'قصص وشخصيات', 'الأنبياء، والسيرة، وناس وحيوانات وأماكن حكى عنها القرآن',",
+"['qisas', 'Stories and people', 'The prophets, the Seerah, and the people, animals and places the Qur’an tells of',"
+],
+[
+"['yawm', 'عِش مع الآية كل يوم', 'آية لليوم، وآية لموقفك، وأسئلة كبيرة، وختمتك',",
+"['yawm', 'Live with an ayah every day', 'An ayah for today, an ayah for your moment, big questions, and your khatmah',"
+],
+[
+"['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ واختبر مفرداتك',",
+"['asrar', 'Secrets of the word and the ayah', 'Why this word exactly? Why does the ayah end this way? And test your vocabulary',"
+],
+[
+"['rabb', 'اعرف ربك', 'أسماؤه الحسنى، ووعوده، ودعوات القرآن، والجنة والنار',",
+"['rabb', 'Know your Lord', 'His Most Beautiful Names, His promises, the du‘as of the Qur’an, Paradise and the Fire',"
+],
+[
+"['ulum', 'موضوعات وعلوم', 'موضوعات القرآن وأخلاقه، وكيف نزل ووصلنا',",
+"['ulum', 'Themes and sciences', 'The Qur’an’s themes and character, and how it was revealed and reached us',"
+],
+[
+"['sighar', 'للصغار والمعلمين', 'حكايات السور للأطفال، ودروس جاهزة للفصل',",
+"['sighar', 'For children and teachers', 'Surah stories for children, and ready lessons for the class',"
+],
+[
+"${ICON.back}كل الأقسام</a>",
+"${ICON.back}All sections</a>"
+],
+[
+"`<div><p class=\"hello\">${AR(HUB.length)} قسم في ستة أبواب. اختر باب وادخل</p><h1 class=\"h-title\">الأقسام</h1></div>`",
+"`<div><p class=\"hello\">${HUB.length} sections behind six doors. Pick one and step in</p><h1 class=\"h-title\">Sections</h1></div>`"
+],
+[
+"<span class=\"door-n\">${AR(d[3].length)}</span>",
+"<span class=\"door-n\">${d[3].length}</span>"
+]
 ]

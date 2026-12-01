@@ -1,85 +1,326 @@
 [
-["const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);","const AR = n => String(n);\n// English edition: the verse text from the builder is Arabic (a whole verse) or Saheeh International's English (a piece\n// of a verse, or every whole verse inside a chapter). Arabic is marked as such and gets the meaning under it, filled by en.js.\nconst isAr = t => !/[A-Za-z]/.test(t);\nconst arAttr = t => isAr(t) ? ' lang=\"ar\" dir=\"rtl\"' : '';\nconst VEN = r => `<span class=\"v-en\" data-saheeh=\"${r}\"></span>`;\nconst enChapter = b => b.querySelectorAll('.pv').forEach(v => {\n  if (!isAr(v.textContent)) return;\n  v.lang = 'ar'; v.dir = 'rtl';\n  const c = v.nextElementSibling;\n  if (c && c.classList.contains('vr')) c.insertAdjacentHTML('afterend', VEN(v.dataset.r));\n});"],
-["const esc = s => String(s == null ? '' : s).replace(/[&<>\"]/g, c => E[c]);","// An inline ayah inside a prose field, {{93:3|Saheeh words}}, becomes a verse span that opens the sheet.\nconst esc = s => String(s == null ? '' : s).replace(/[&<>\"]/g, c => E[c]).replace(/\\{\\{(\\d+:\\d+(?:-\\d+)?)\\|([^}]*)\\}\\}/g, '<span class=\"v v-in\" data-r=\"$1\">“$2”</span>');"],
-["  makkah:  { n: 'مكة', lon: 39.83, lat: 21.42, named: 1, dx: 8, dy: 4, note: 'مذكورة بالاسم في القرآن: «مكة» في سورة الفتح، و«بكة» في آل عمران.' },\n  madinah: { n: 'المدينة', lon: 39.61, lat: 24.47, named: 1, dx: 8, dy: 4, note: 'مذكورة بالاسم في القرآن: «المدينة» في التوبة، و«يثرب» في الأحزاب.' },\n  misr:    { n: 'مصر', lon: 31.2, lat: 29.9, named: 1, dx: 8, dy: 4, note: 'مذكورة بالاسم في القرآن، في يونس ويوسف والزخرف.' },\n  sina:    { n: 'الطور', lon: 33.97, lat: 28.54, named: 1, dx: 6, dy: 14, note: 'طور سيناء مذكور بالاسم في القرآن، في سورة المؤمنون والتين.' },\n  madyan:  { n: 'مدين', lon: 35.2, lat: 28.3, named: 1, dx: -8, dy: 7, a: 'end', note: 'مدين مذكورة بالاسم في القرآن. وموقعها شمال غرب الجزيرة على قول أهل التفسير والبلدان.' },\n  hijr:    { n: 'الحِجر', lon: 37.95, lat: 26.79, named: 1, dx: -8, dy: 5, a: 'end', note: 'الحِجر مذكور بالاسم في سورة الحجر، وهو ديار ثمود.' },\n  ahqaf:   { n: 'الأحقاف', lon: 51.2, lat: 18.4, named: 1, dx: 0, dy: -9, a: 'middle', note: 'الأحقاف مذكورة بالاسم في سورة الأحقاف. وتحديد مكانها على قول المفسرين.' },\n  saba:    { n: 'سبأ', lon: 45.33, lat: 15.46, named: 1, dx: 8, dy: 4, note: 'سبأ مذكورة بالاسم في القرآن، في النمل وسبأ.' },\n  quds:    { n: 'الأرض المقدسة', lon: 35.23, lat: 31.78, named: 1, dx: 8, dy: 2, note: 'القرآن ذكر «الأرض المقدسة» في المائدة و«المسجد الأقصى» في الإسراء.' },\n  iraq:    { n: 'بابل', lon: 44.42, lat: 32.54, named: 1, dx: 8, dy: 4, note: 'بابل مذكورة بالاسم في سورة البقرة. وأرض قوم إبراهيم عليه السلام هنا على قول المفسرين.' },\n  ninawa:  { n: 'نينوى', lon: 43.15, lat: 36.36, named: 0, dx: 8, dy: 4, note: 'القرآن ما سمّى المكان. نينوى على قول المفسرين.' },\n  sadum:   { n: 'قرى قوم لوط', lon: 35.5, lat: 30.95, named: 0, dx: -8, dy: 6, a: 'end', note: 'القرآن ما سمّى القرى. وموقعها عند البحر الميت على قول المفسرين.' },\n  judi:    { n: 'الجودي', lon: 42.4, lat: 37.35, named: 1, dx: -8, dy: 4, a: 'end', note: 'الجودي مذكور بالاسم في سورة هود. وتحديد مكانه على قول المفسرين.' },\n  sham:    { n: 'الشام', lon: 36.5, lat: 33.6, named: 0, dx: -8, dy: 4, a: 'end', note: 'القرآن قال «الأرض التي باركنا فيها»، وهي الشام على قول المفسرين.' },\n  yaman:   { n: 'اليمن', lon: 44.2, lat: 14.1, named: 0, dx: -8, dy: 6, a: 'end', note: 'القرآن ما سمّى المكان. اليمن على قول المفسرين.' },","  makkah:  { n: 'Makkah', lon: 39.83, lat: 21.42, named: 1, dx: 8, dy: 4, note: 'Named in the Qur\\'an: “Makkah” in Surah Al-Fath, and “Bakkah” in Ali \\'Imran.' },\n  madinah: { n: 'Madinah', lon: 39.61, lat: 24.47, named: 1, dx: 8, dy: 4, note: 'Named in the Qur\\'an: “al-Madinah” in At-Tawbah, and “Yathrib” in Al-Ahzab.' },\n  misr:    { n: 'Egypt', lon: 31.2, lat: 29.9, named: 1, dx: 8, dy: 4, note: 'Named in the Qur\\'an, in Yunus, Yusuf and Az-Zukhruf.' },\n  sina:    { n: 'Mount Tur', lon: 33.97, lat: 28.54, named: 1, dx: 6, dy: 14, note: 'Mount Sinai (Tur Sina\\') is named in the Qur\\'an, in Surah Al-Mu\\'minun and At-Tin.' },\n  madyan:  { n: 'Madyan', lon: 35.2, lat: 28.3, named: 1, dx: -8, dy: 7, a: 'end', note: 'Madyan is named in the Qur\\'an. It lies in the northwest of Arabia, according to the scholars of tafsir and geography.' },\n  hijr:    { n: 'Al-Hijr', lon: 37.95, lat: 26.79, named: 1, dx: -8, dy: 5, a: 'end', note: 'Al-Hijr is named in Surah Al-Hijr. It was the land of Thamud.' },\n  ahqaf:   { n: 'Al-Ahqaf', lon: 51.2, lat: 18.4, named: 1, dx: 0, dy: -9, a: 'middle', note: 'Al-Ahqaf is named in Surah Al-Ahqaf. Where exactly it was is what the mufassirin say.' },\n  saba:    { n: 'Saba\\'', lon: 45.33, lat: 15.46, named: 1, dx: 8, dy: 4, note: 'Saba\\' (Sheba) is named in the Qur\\'an, in An-Naml and Saba\\'.' },\n  quds:    { n: 'The Holy Land', lon: 35.23, lat: 31.78, named: 1, dx: 8, dy: 2, note: 'The Qur\\'an mentions “the Holy Land” in Al-Ma\\'idah and “al-Masjid al-Aqsa” in Al-Isra\\'.' },\n  iraq:    { n: 'Babylon', lon: 44.42, lat: 32.54, named: 1, dx: 8, dy: 4, note: 'Babylon (Babil) is named in Surah Al-Baqarah. The land of Ibrahim\\'s people was here, according to the mufassirin.' },\n  ninawa:  { n: 'Nineveh', lon: 43.15, lat: 36.36, named: 0, dx: 8, dy: 4, note: 'The Qur\\'an does not name the place. Nineveh, according to the mufassirin.' },\n  sadum:   { n: 'Towns of Lut', lon: 35.5, lat: 30.95, named: 0, dx: -8, dy: 6, a: 'end', note: 'The Qur\\'an does not name the towns. They were by the Dead Sea, according to the mufassirin.' },\n  judi:    { n: 'Al-Judi', lon: 42.4, lat: 37.35, named: 1, dx: -8, dy: 4, a: 'end', note: 'Al-Judi is named in Surah Hud. Where exactly it is is what the mufassirin say.' },\n  sham:    { n: 'Al-Sham', lon: 36.5, lat: 33.6, named: 0, dx: -8, dy: 4, a: 'end', note: 'The Qur\\'an says “the land which We blessed”, which is al-Sham (the Levant), according to the mufassirin.' },\n  yaman:   { n: 'Yemen', lon: 44.2, lat: 14.1, named: 0, dx: -8, dy: 6, a: 'end', note: 'The Qur\\'an does not name the place. Yemen, according to the mufassirin.' },"],
-["function minutes(n) {\n  if (n <= 1) return 'دقيقة';\n  if (n === 2) return 'دقيقتين';\n  if (n <= 10) return AR(n) + ' دقائق';\n  if (n < 60) return AR(n) + ' دقيقة';\n  const h = Math.floor(n / 60), m = Math.round((n % 60) / 5) * 5;\n  return (h === 1 ? 'ساعة' : h === 2 ? 'ساعتين' : AR(h) + ' ساعات') + (m ? ' و' + AR(m) + ' دقيقة' : '');\n}\nconst count = (n, one, two, few, many) => n === 1 ? one : n === 2 ? two : n <= 10 ? AR(n) + ' ' + few : AR(n) + ' ' + many;\nconst ORDW = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر', 'السادس عشر', 'السابع عشر', 'الثامن عشر', 'التاسع عشر', 'العشرون'];\nconst chName = n => 'الفصل ' + (ORDW[n] || AR(n));\nconst WLABEL = { main: 'قصة كاملة', scene: 'مشهد', mention: 'ذكر' };","function minutes(n) {\n  if (n <= 1) return '1 min';\n  if (n < 60) return n + ' min';\n  const h = Math.floor(n / 60), m = Math.round((n % 60) / 5) * 5;\n  return h + ' hr' + (m ? ' ' + m + ' min' : '');\n}\nconst count = (n, one, many) => n + ' ' + (n === 1 ? one : many);\nconst chName = n => 'Chapter ' + n;\nconst WLABEL = { main: 'Full story', scene: 'Scene', mention: 'Mention' };"],
-["<span>الأنبياء</span></a>');","<span>Prophets</span></a>');"],
-["<header class=\"top\"><div><p class=\"hello\">من آدم إلى محمد ﷺ</p><h1 class=\"h-title\">قصص الأنبياء</h1></div></header>","<header class=\"top\"><div><p class=\"hello\">From Adam to Muhammad ﷺ</p><h1 class=\"h-title\">Stories of the Prophets</h1></div></header>"],
-["<path d=\"M9 6l6 6-6 6\"/></svg>قصص الأنبياء</a>\n  <header class=\"top\"><div><p class=\"hello\">بنص القرآن، كلمة كلمة</p><h1 class=\"h-title\">أدعية الأنبياء</h1></div></header>","<path d=\"M9 6l6 6-6 6\"/></svg>Stories of the Prophets</a>\n  <header class=\"top\"><div><p class=\"hello\">In the Qur'an's own words</p><h1 class=\"h-title\">Duas of the Prophets</h1></div></header>"],
-["<p class=\"draft-note\">الشرح مسودة، ولسه ما راجعه مختص شرعي. نص الدعاء من المصحف مباشرة.</p>","<p class=\"draft-note\">The notes are a draft, not yet reviewed by a scholar. The words of each dua come straight from the mushaf.</p>"],
-["aria-label=\"رجوع\"","aria-label=\"Back\""],
-["aria-label=\"شارك\"","aria-label=\"Share\""],
-["aria-label=\"سكّر\"","aria-label=\"Close\""],
-["aria-label=\"إعدادات القراءة\"","aria-label=\"Reading settings\""],
-["<a class=\"btn primary\" id=\"prAll\" href=\"#\">كل الفصول</a><a class=\"btn ghost\" href=\"#prophets\">قصص الأنبياء</a></div>\n      <p class=\"p-draft\">مسودة، ولسه ما راجعها مختص شرعي. الآيات من نص المصحف مباشرة، اضغط على أي آية وتشوف مكانها.</p>","<a class=\"btn primary\" id=\"prAll\" href=\"#\">All chapters</a><a class=\"btn ghost\" href=\"#prophets\">Stories of the Prophets</a></div>\n      <p class=\"p-draft\">Draft, not yet reviewed by a scholar. The ayahs come straight from the mushaf: tap any ayah to see where it is.</p>"],
-["<span id=\"prPct\">٠٪</span>","<span id=\"prPct\">0%</span>"],
-["<span class=\"jm-in\"><b>جديد</b><span class=\"jm-t\">قصص الأنبياء</span><span class=\"jm-s\">كل نبي، من كل السور اللي حكت قصته</span></span>","<span class=\"jm-in\"><b>New</b><span class=\"jm-t\">Stories of the Prophets</span><span class=\"jm-s\">Every prophet, from every surah that tells his story</span></span>"],
-["    D = d; d.stories.forEach","    D = d; d.stories.forEach"],
-["'<p class=\"p-err\">ما قدرنا نفتح القسم. تأكد من الاتصال وجرّب مرة ثانية.</p>'","'<p class=\"p-err\">We couldn\\'t open this section. Check your connection and try again.</p>'"],
-["document.title = 'قصص الأنبياء · قصص السور';","document.title = 'Stories of the Prophets · Surah Stories';"],
-["'قصة', 'قصتين', 'قصص', 'قصة')","'story', 'stories')"],
-["'قصة وحدة', 'قصتين', 'قصص', 'قصة')","'story', 'stories')"],
-["'فصل', 'فصلين', 'فصول', 'فصل')","'chapter', 'chapters')"],
-["'سورة وحدة', 'سورتين', 'سور', 'سورة')","'surah', 'surahs')"],
-["'سورة', 'سورتين', 'سور', 'سورة')","'surah', 'surahs')"],
-["'مرة', 'مرتين', 'مرات', 'مرة')","'time', 'times')"],
-["return { s: ls, n, k: 'كمّل من مكانك' };","return { s: ls, n, k: 'Pick up where you left off' };"],
-["k: D.stories.some(x => doneCount(x)) ? 'اللي بعدها' : 'ابدأ من هنا' };","k: D.stories.some(x => doneCount(x)) ? 'Up next' : 'Start here' };"],
-["<span class=\"hero-s\">${chName(up.n)} من ${AR(s.ch.length)} · ${esc(c.t)}</span>","<span class=\"hero-s\">${chName(up.n)} of ${s.ch.length} · ${esc(c.t)}</span>"],
-["${PLAY}${pct > 3 ? 'كمّل' : 'ابدأ القصة'}</span>","${PLAY}${pct > 3 ? 'Continue' : 'Start the story'}</span>"],
-["<span class=\"pill\">ما شاء الله</span><span class=\"hero-t\">خلصت القصص كلها</span><span class=\"hero-s\">ترجع لأي قصة متى ما بغيت، أو مر على أدعية الأنبياء.</span>","<span class=\"pill\">Masha'Allah</span><span class=\"hero-t\">You finished every story</span><span class=\"hero-s\">Come back to any story whenever you like, or spend some time with the duas of the prophets.</span>"],
-["<p class=\"p-lead\">القرآن ما حكى قصة النبي في مكان واحد. وزّعها على سور كثيرة، وكل سورة تاخذ منها اللي يخدم موضوعها. هنا نجمع لك القصة من كل السور بترتيب أحداثها، ونوريك ليش كل سورة حكتها بطريقتها.</p>","<p class=\"p-lead\">The Qur'an doesn't tell a prophet's story in one place. It spreads it over many surahs, and each surah takes the part that serves its theme. Here we gather the story from every surah, in the order things happened, and show you why each surah told it its own way.</p>"],
-["<h2>الخط الزمني</h2><p class=\"p-d\">${count(D.prophets.length, 'story', 'stories')} من آدم إلى محمد ﷺ. اسحب واختر.</p>","<h2>Timeline</h2><p class=\"p-d\">${count(D.prophets.length, 'story', 'stories')} from Adam to Muhammad ﷺ. Swipe and pick one.</p>"],
-["<p class=\"tl-foot\">الترتيب تقريبي على المشهور عند أهل العلم (وهو قريب من ترتيب ابن كثير في «قصص الأنبياء»). القرآن ما رتب الأنبياء بالسنين، وبعضهم ما نعرف زمنه بالضبط.</p>","<p class=\"tl-foot\">The order is approximate, following what most scholars hold (close to Ibn Kathir's order in “Stories of the Prophets”). The Qur'an doesn't put the prophets in order by year, and for some of them we don't know exactly when they lived.</p>"],
-["<h2>على الخريطة</h2><p class=\"p-d\">وين صارت القصص. اضغط على أي نقطة.</p>","<h2>On the map</h2><p class=\"p-d\">Where the stories happened. Tap any point.</p>"],
-["<span><i></i>مذكور بالاسم في القرآن</span><span><i class=\"o\"></i>على قول المفسرين</span>","<span><i></i>Named in the Qur'an</span><span><i class=\"o\"></i>According to the mufassirin</span>"],
-["aria-label=\"سورة ${esc(D.surahNames[n])}${k ? '، ' + count(k,","aria-label=\"Surah ${esc(D.surahNames[n])}${k ? ', ' + count(k,"],
-["<h2>القصص في المصحف</h2><p class=\"p-d\">كل مربع سورة. كل ما غمق اللون، كثرت القصص اللي فيها. اضغط على السورة وتشوف وش حكت وليش.</p>","<h2>The stories in the mushaf</h2><p class=\"p-d\">Each square is a surah. The darker it is, the more stories it tells. Tap a surah to see what it tells, and why.</p>"],
-["<div class=\"mg-key\"><span>قصة</span>","<div class=\"mg-key\"><span>1 story</span>"],
-["<span>أكثر من سبع قصص</span></div>","<span>More than 7</span></div>"],
-["<span class=\"pill\">${AR(D.duas.length)} دعاء</span><h2>أدعية الأنبياء</h2><p>وش قالوا لربهم في أصعب لحظاتهم، بنص القرآن، ومتى قالوه.</p>","<span class=\"pill\">${D.duas.length} duas</span><h2>Duas of the Prophets</h2><p>What they said to their Lord in their hardest moments, in the Qur'an's own words, and when they said it.</p>"],
-["  html += row('قصص قرآنية', 'ناس وأقوام حكى القرآن قصتهم، غير الأنبياء', D.others);","  html += row('Stories in the Qur\\'an', 'People and nations whose story the Qur\\'an tells, besides the prophets', D.others);"],
-["  html += row('بديتها', 'كمّل من وين وقفت', going);\n  html += row('أطول القصص', 'القصص اللي أخذت أكبر مساحة في القرآن', D.stories.slice().sort((a, b) => b.min - a.min).slice(0, 8));\n  html += row('على السريع', 'قصص تخلصها في جلسة وحدة', D.stories.filter(s => s.min <= 15));\n  html += `<p class=\"draft-note\">القصص مسودات، ولسه ما راجعها مختص شرعي. الآيات منقولة من نص المصحف مباشرة، وكل نقل عن مفسر أو حديث متحقق منه آليًا، والمصادر في آخر كل قصة. القسم كله ${minutes(total)} قراءة.</p>`;","  html += row('You started these', 'Carry on from where you stopped', going);\n  html += row('The longest stories', 'The stories the Qur\\'an gives the most room', D.stories.slice().sort((a, b) => b.min - a.min).slice(0, 8));\n  html += row('Quick reads', 'Stories you can finish in one sitting', D.stories.filter(s => s.min <= 15));\n  html += `<p class=\"draft-note\">The stories are drafts, not yet reviewed by a scholar. The ayahs are taken straight from the mushaf, every quote from a mufassir or a hadith is checked automatically, and the sources are at the end of each story. The whole section is ${minutes(total)} of reading.</p>`;"],
-["<p class=\"tl-k\">${AR(idx)} من ${AR(D.prophets.length)}","<p class=\"tl-k\">${idx} of ${D.prophets.length}"],
-["${dn ? `<span>خلصت ${AR(dn)} من ${AR(n)}</span>` : ''}</div>\n    <a class=\"btn primary small\" href=\"#p/${s.id}\">${dn === n ? 'افتحها مرة ثانية' : dn ? 'كمّل القصة' : 'افتح القصة'}</a></div></div>`;","${dn ? `<span>${dn} of ${n} done</span>` : ''}</div>\n    <a class=\"btn primary small\" href=\"#p/${s.id}\">${dn === n ? 'Read it again' : dn ? 'Continue the story' : 'Open the story'}</a></div></div>`;"],
-["aria-label=\"خريطة تقريبية لأماكن القصص\"","aria-label=\"A rough map of where the stories took place\""],
-[" + ' في هالسورة · مسودة';\n  $('pssT').textContent = 'سورة ' + D.surahNames[n];"," + ' in this surah · Draft';\n  $('pssT').textContent = 'Surah ' + D.surahNames[n];"],
-["<p class=\"ps-src\">اعتمدنا على: ${esc(note.src)}</p>","<p class=\"ps-src\">Based on: ${esc(note.src)}</p>"],
-["${a.b !== a.a ? 'الآيات ' + AR(a.a) + '–' + AR(a.b) : 'الآية ' + AR(a.a)}</button>","${a.b !== a.a ? 'Ayahs ' + a.a + '–' + a.b : 'Ayah ' + a.a}</button>"],
-["اقرأ قصة سورة ${esc(D.surahNames[n])} كاملة</a>","Read the whole story of Surah ${esc(D.surahNames[n])}</a>"],
-["  $('pvK').textContent = 'من المصحف';\n  $('pvT').textContent = 'سورة ' + D.surahNames[s] + ' · ' + (b !== a ? 'الآيات ' + AR(a) + '–' + AR(b) : 'الآية ' + AR(a));","  $('pvK').textContent = 'From the mushaf';\n  $('pvT').textContent = 'Surah ' + D.surahNames[s] + ' · ' + (b !== a ? 'Ayahs ' + a + '–' + b : 'Ayah ' + a);"],
-["'<p>ما قدرنا نجيب الآيات. تأكد من الاتصال.</p>'","'<p>We couldn\\'t load the ayahs. Check your connection.</p>'"],
-["      html += `<span class=\"v\">${t}</span> <i class=\"an\">${AR(n)}</i> `;","      html += `<span class=\"v pv-v\" lang=\"ar\" dir=\"rtl\">${t} <i class=\"an\">${AR(n)}</i></span>${VEN(s + ':' + n)}`;"],
-["id=\"pvMore\">كمّل الآيات (باقي ${AR(b - upto)})</button>","id=\"pvMore\">More ayahs (${b - upto} left)</button>"],
-["<span>مصحف المدينة · ${p1 === p2 ? 'صفحة ' + AR(p1) : 'الصفحات ' + AR(p1) + '–' + AR(p2)}</span>","<span>Madinah mushaf · ${p1 === p2 ? 'page ' + p1 : 'pages ' + p1 + '–' + p2}</span>"],
-["href=\"#${D.surahSlug[s]}\">قصة سورة ${esc(D.surahNames[s])}</a>","href=\"#${D.surahSlug[s]}\">The story of ${esc(D.surahNames[s])}</a>"],
-["(idx ? 'قصص الأنبياء · ' + AR(idx) + ' من ' + AR(D.prophets.length) : 'قصص قرآنية')","(idx ? 'Stories of the Prophets · ' + idx + ' of ' + D.prophets.length : 'Stories in the Qur\\'an')"],
-["<span class=\"pill\">الاسم ورد ${count(s.count, 'time', 'times')}</span>` : ''}<span class=\"pill\">مسودة</span>`;\n  document.title = s.title + ' · قصص الأنبياء';","<span class=\"pill\">Named ${count(s.count, 'time', 'times')}</span>` : ''}<span class=\"pill\">Draft</span>`;\n  document.title = s.title + ' · Stories of the Prophets';"],
-["<span>موضع في القرآن</span></div><div class=\"stat\"><b>${AR(surahs)}</b><span>سورة</span></div><div class=\"stat\"><b>${AR(n)}</b><span>فصل</span></div><div class=\"stat\"><b>${AR(s.verses)}</b><span>استشهاد بآية</span></div></div>","<span>places in the Qur'an</span></div><div class=\"stat\"><b>${AR(surahs)}</b><span>${surahs === 1 ? 'surah' : 'surahs'}</span></div><div class=\"stat\"><b>${AR(n)}</b><span>${n === 1 ? 'chapter' : 'chapters'}</span></div><div class=\"stat\"><b>${AR(s.verses)}</b><span>ayahs quoted</span></div></div>"],
-["${dn === n ? 'اقرأها من جديد' : dn || (ps.p[pk(s.id, nx)] && ps.p[pk(s.id, nx)].max > 0.03) ? 'كمّل: ' + chName(nx) : 'ابدأ القصة'}</a>`;","${dn === n ? 'Read it again' : dn || (ps.p[pk(s.id, nx)] && ps.p[pk(s.id, nx)].max > 0.03) ? 'Continue: ' + chName(nx) : 'Start the story'}</a>`;"],
-["<h2 class=\"p-h\">الفصول</h2><p class=\"p-hd\">القصة بترتيب أحداثها، وكل فصل يجمع المشهد من كل السور اللي حكته.</p>","<h2 class=\"p-h\">Chapters</h2><p class=\"p-hd\">The story in the order things happened. Each chapter gathers the scene from every surah that tells it.</p>"],
-["<h2 class=\"p-h\">وين جت في المصحف، وليش</h2><p class=\"p-hd\">${surahs === 1 ? 'القصة جت في سورة وحدة.' : `القصة موزعة على ${count(surahs, 'surah', 'surahs')}، وكل سورة أخذت منها اللي يخدم موضوعها.`} اضغط على الموضع وتطلع لك آياته.</p>\n    <div class=\"fp\" aria-hidden=\"true\">${fp}</div><div class=\"fp-x\"><span>الفاتحة</span><span>بصمة القصة في المصحف</span><span>الناس</span></div>","<h2 class=\"p-h\">Where it comes in the mushaf, and why</h2><p class=\"p-hd\">${surahs === 1 ? 'The story comes in one surah.' : `The story is spread over ${count(surahs, 'surah', 'surahs')}, and each surah took the part that serves its theme.`} Tap a place to see its ayahs.</p>\n    <div class=\"fp\" aria-hidden=\"true\">${fp}</div><div class=\"fp-x\"><span>Al-Fatihah</span><span>The story's fingerprint in the mushaf</span><span>An-Nas</span></div>"],
-[" · صفحة ${AR(a.page)}</span>"," · page ${a.page}</span>"],
-["id=\"psMore\">اعرض كل المواضع (${AR(apps.length)})</button>","id=\"psMore\">Show all ${apps.length} places</button>"],
-["<h2 class=\"p-h\">نفس المشهد، بكلمات مختلفة</h2><p class=\"p-hd\">القرآن يعيد المشهد في سورة ثانية ويغيّر كلمة. والتغيير له سبب.</p>","<h2 class=\"p-h\">The same scene, in different words</h2><p class=\"p-hd\">The Qur'an tells a scene again in another surah and changes a word. And the change has a reason.</p>"],
-["<span class=\"cmp-l\">${esc(it.label)}</span><span class=\"v\">${esc(it.text)}</span></button>","<span class=\"cmp-l\">${esc(it.label)}</span><span class=\"v\"${arAttr(it.text)}>${esc(it.text)}</span>${isAr(it.text) ? VEN(it.r) : ''}</button>"],
-["<h2 class=\"p-h\">المكان</h2><div class=\"p-place\">${s.places.length ? `<b>${s.places.map(p => esc(PLACES[p].n)).join('، ')}</b><br>` : ''}${esc(s.placeNote || 'القرآن ما حدد المكان.')}</div>","<h2 class=\"p-h\">The place</h2><div class=\"p-place\">${s.places.length ? `<b>${s.places.map(p => esc(PLACES[p].n)).join(', ')}</b><br>` : ''}${esc(s.placeNote || 'The Qur\\'an does not say where it was.')}</div>"],
-["<h2 class=\"p-h\">قصص مرتبطة</h2>","<h2 class=\"p-h\">Related stories</h2>"],
-["<summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary>","<summary>Sources <span>· Draft, not yet reviewed by a scholar</span></summary>"],
-["<p class=\"p-draft\">الآيات منقولة من نص المصحف مباشرة. وكل كلام بين «» منقول بنصه من التفسير أو من الصحيحين ومتحقق منه آليًا.</p>","<p class=\"p-draft\">The ayahs are taken straight from the mushaf. Every quote from a tafsir or from the two Sahihs is checked automatically.</p>"],
-["  $('prKicker').textContent = s.name + ' · ' + chName(n) + ' من ' + AR(s.ch.length);","  $('prKicker').textContent = s.name + ' · ' + chName(n) + ' of ' + s.ch.length;"],
-["<span class=\"pill\">${minutes(c.min)}</span><span class=\"pill\">مسودة</span>`;","<span class=\"pill\">${minutes(c.min)}</span><span class=\"pill\">Draft</span>`;"],
-["  $('prDone').textContent = n === s.ch.length ? 'خلصت قصة ' + s.name : 'خلصت ' + chName(n);","  $('prDone').textContent = n === s.ch.length ? 'You finished the story of ' + s.name : 'You finished ' + chName(n);"],
-["$('prNextK').textContent = 'القصة اللي بعدها';","$('prNextK').textContent = 'Next story';"],
-["'<p>ما قدرنا نفتح الفصل. تأكد من الاتصال وجرّب مرة ثانية.</p>'","'<p>We couldn\\'t open the chapter. Check your connection and try again.</p>'"],
-["  body.innerHTML = html;\n  body.classList.remove('loading');","  body.innerHTML = html; enChapter(body);\n  body.classList.remove('loading');"],
-["  $('prPct').textContent = AR(Math.round(f * 100)) + '٪';","  $('prPct').textContent = Math.round(f * 100) + '%';"],
-["chDone(s.id, curCh) ? 'خلصته' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);","chDone(s.id, curCh) ? 'Finished' : left <= 0 ? 'You reached the end' : minutes(left) + ' left';"],
-["storyDone(s) ? `خلصت فصولها كلها · ${AR(D.stories.filter(storyDone).length)} من ${AR(D.stories.length)} قصة` : `${AR(doneCount(s))} من ${AR(s.ch.length)} فصول`;","storyDone(s) ? `Every chapter done · ${D.stories.filter(storyDone).length} of ${D.stories.length} stories` : `${doneCount(s)} of ${s.ch.length} chapters`;"],
-["aria-selected=\"${duaWho === 'all'}\">الكل</button>","aria-selected=\"${duaWho === 'all'}\">All</button>"],
-["<button class=\"dua-t\" type=\"button\" data-r=\"${d.r}\" data-mark=\"${esc(d.text)}\">${esc(d.text)}</button>","<button class=\"dua-t\" type=\"button\" data-r=\"${d.r}\" data-mark=\"${esc(d.text)}\"${arAttr(d.text)}>${esc(d.text)}</button>${isAr(d.text) ? VEN(d.r) : ''}"],
-["data-l=\"${esc(d.label)}\">انسخ</button>","data-l=\"${esc(d.label)}\">Copy</button>"],
-["b.textContent = 'انتسخ'; setTimeout(() => { b.textContent = 'انسخ'; }, 1600);","b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 1600);"],
-["text-anchor=\"${p.a === 'end' ? 'end' : p.a === 'middle' ? 'middle' : 'start'}\"","text-anchor=\"${p.a === 'end' ? 'start' : p.a === 'middle' ? 'middle' : 'end'}\""],
-["SHARE.open({ k: 'title', label: 'قصص الأنبياء', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'قصص الأنبياء، قصص السور',", "SHARE.open({ k: 'title', label: 'Stories of the Prophets', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'Stories of the Prophets, Surah Stories',"]
+[
+"const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);",
+"const AR = n => String(n);\n// English edition: the verse text from the builder is Arabic (a whole verse) or Saheeh International's English (a piece\n// of a verse, or every whole verse inside a chapter). Arabic is marked as such and gets the meaning under it, filled by en.js.\nconst isAr = t => !/[A-Za-z]/.test(t);\nconst arAttr = t => isAr(t) ? ' lang=\"ar\" dir=\"rtl\"' : '';\nconst VEN = r => `<span class=\"v-en\" data-saheeh=\"${r}\"></span>`;\nconst enChapter = b => b.querySelectorAll('.pv').forEach(v => {\n  if (!isAr(v.textContent)) return;\n  v.lang = 'ar'; v.dir = 'rtl';\n  const c = v.nextElementSibling;\n  if (c && c.classList.contains('vr')) c.insertAdjacentHTML('afterend', VEN(v.dataset.r));\n});"
+],
+[
+"const esc = s => String(s == null ? '' : s).replace(/[&<>\"]/g, c => E[c]);",
+"// An inline ayah inside a prose field, {{93:3|Saheeh words}}, becomes a verse span that opens the sheet.\nconst esc = s => String(s == null ? '' : s).replace(/[&<>\"]/g, c => E[c]).replace(/\\{\\{(\\d+:\\d+(?:-\\d+)?)\\|([^}]*)\\}\\}/g, '<span class=\"v v-in\" data-r=\"$1\">“$2”</span>');"
+],
+[
+"  makkah:  { n: 'مكة', lon: 39.83, lat: 21.42, named: 1, dx: 8, dy: 4, note: 'مذكورة بالاسم في القرآن: «مكة» في سورة الفتح، و«بكة» في آل عمران.' },\n  madinah: { n: 'المدينة', lon: 39.61, lat: 24.47, named: 1, dx: 8, dy: 4, note: 'مذكورة بالاسم في القرآن: «المدينة» في التوبة، و«يثرب» في الأحزاب.' },\n  misr:    { n: 'مصر', lon: 31.2, lat: 29.9, named: 1, dx: 8, dy: 4, note: 'مذكورة بالاسم في القرآن، في يونس ويوسف والزخرف.' },\n  sina:    { n: 'الطور', lon: 33.97, lat: 28.54, named: 1, dx: 6, dy: 14, note: 'طور سيناء مذكور بالاسم في القرآن، في سورة المؤمنون والتين.' },\n  madyan:  { n: 'مدين', lon: 35.2, lat: 28.3, named: 1, dx: -8, dy: 7, a: 'end', note: 'مدين مذكورة بالاسم في القرآن. وموقعها شمال غرب الجزيرة على قول أهل التفسير والبلدان.' },\n  hijr:    { n: 'الحِجر', lon: 37.95, lat: 26.79, named: 1, dx: -8, dy: 5, a: 'end', note: 'الحِجر مذكور بالاسم في سورة الحجر، وهو ديار ثمود.' },\n  ahqaf:   { n: 'الأحقاف', lon: 51.2, lat: 18.4, named: 1, dx: 0, dy: -9, a: 'middle', note: 'الأحقاف مذكورة بالاسم في سورة الأحقاف. وتحديد مكانها على قول المفسرين.' },\n  saba:    { n: 'سبأ', lon: 45.33, lat: 15.46, named: 1, dx: 8, dy: 4, note: 'سبأ مذكورة بالاسم في القرآن، في النمل وسبأ.' },\n  quds:    { n: 'الأرض المقدسة', lon: 35.23, lat: 31.78, named: 1, dx: 8, dy: 2, note: 'القرآن ذكر «الأرض المقدسة» في المائدة و«المسجد الأقصى» في الإسراء.' },\n  iraq:    { n: 'بابل', lon: 44.42, lat: 32.54, named: 1, dx: 8, dy: 4, note: 'بابل مذكورة بالاسم في سورة البقرة. وأرض قوم إبراهيم عليه السلام هنا على قول المفسرين.' },\n  ninawa:  { n: 'نينوى', lon: 43.15, lat: 36.36, named: 0, dx: 8, dy: 4, note: 'القرآن ما سمّى المكان. نينوى على قول المفسرين.' },\n  sadum:   { n: 'قرى قوم لوط', lon: 35.5, lat: 30.95, named: 0, dx: -8, dy: 6, a: 'end', note: 'القرآن ما سمّى القرى. وموقعها عند البحر الميت على قول المفسرين.' },\n  judi:    { n: 'الجودي', lon: 42.4, lat: 37.35, named: 1, dx: -8, dy: 4, a: 'end', note: 'الجودي مذكور بالاسم في سورة هود. وتحديد مكانه على قول المفسرين.' },\n  sham:    { n: 'الشام', lon: 36.5, lat: 33.6, named: 0, dx: -8, dy: 4, a: 'end', note: 'القرآن قال «الأرض التي باركنا فيها»، وهي الشام على قول المفسرين.' },\n  yaman:   { n: 'اليمن', lon: 44.2, lat: 14.1, named: 0, dx: -8, dy: 6, a: 'end', note: 'القرآن ما سمّى المكان. اليمن على قول المفسرين.' },",
+"  makkah:  { n: 'Makkah', lon: 39.83, lat: 21.42, named: 1, dx: 8, dy: 4, note: 'Named in the Qur\\'an: “Makkah” in Surah Al-Fath, and “Bakkah” in Ali \\'Imran.' },\n  madinah: { n: 'Madinah', lon: 39.61, lat: 24.47, named: 1, dx: 8, dy: 4, note: 'Named in the Qur\\'an: “al-Madinah” in At-Tawbah, and “Yathrib” in Al-Ahzab.' },\n  misr:    { n: 'Egypt', lon: 31.2, lat: 29.9, named: 1, dx: 8, dy: 4, note: 'Named in the Qur\\'an, in Yunus, Yusuf and Az-Zukhruf.' },\n  sina:    { n: 'Mount Tur', lon: 33.97, lat: 28.54, named: 1, dx: 6, dy: 14, note: 'Mount Sinai (Tur Sina\\') is named in the Qur\\'an, in Surah Al-Mu\\'minun and At-Tin.' },\n  madyan:  { n: 'Madyan', lon: 35.2, lat: 28.3, named: 1, dx: -8, dy: 7, a: 'end', note: 'Madyan is named in the Qur\\'an. It lies in the northwest of Arabia, according to the scholars of tafsir and geography.' },\n  hijr:    { n: 'Al-Hijr', lon: 37.95, lat: 26.79, named: 1, dx: -8, dy: 5, a: 'end', note: 'Al-Hijr is named in Surah Al-Hijr. It was the land of Thamud.' },\n  ahqaf:   { n: 'Al-Ahqaf', lon: 51.2, lat: 18.4, named: 1, dx: 0, dy: -9, a: 'middle', note: 'Al-Ahqaf is named in Surah Al-Ahqaf. Where exactly it was is what the mufassirin say.' },\n  saba:    { n: 'Saba\\'', lon: 45.33, lat: 15.46, named: 1, dx: 8, dy: 4, note: 'Saba\\' (Sheba) is named in the Qur\\'an, in An-Naml and Saba\\'.' },\n  quds:    { n: 'The Holy Land', lon: 35.23, lat: 31.78, named: 1, dx: 8, dy: 2, note: 'The Qur\\'an mentions “the Holy Land” in Al-Ma\\'idah and “al-Masjid al-Aqsa” in Al-Isra\\'.' },\n  iraq:    { n: 'Babylon', lon: 44.42, lat: 32.54, named: 1, dx: 8, dy: 4, note: 'Babylon (Babil) is named in Surah Al-Baqarah. The land of Ibrahim\\'s people was here, according to the mufassirin.' },\n  ninawa:  { n: 'Nineveh', lon: 43.15, lat: 36.36, named: 0, dx: 8, dy: 4, note: 'The Qur\\'an does not name the place. Nineveh, according to the mufassirin.' },\n  sadum:   { n: 'Towns of Lut', lon: 35.5, lat: 30.95, named: 0, dx: -8, dy: 6, a: 'end', note: 'The Qur\\'an does not name the towns. They were by the Dead Sea, according to the mufassirin.' },\n  judi:    { n: 'Al-Judi', lon: 42.4, lat: 37.35, named: 1, dx: -8, dy: 4, a: 'end', note: 'Al-Judi is named in Surah Hud. Where exactly it is is what the mufassirin say.' },\n  sham:    { n: 'Al-Sham', lon: 36.5, lat: 33.6, named: 0, dx: -8, dy: 4, a: 'end', note: 'The Qur\\'an says “the land which We blessed”, which is al-Sham (the Levant), according to the mufassirin.' },\n  yaman:   { n: 'Yemen', lon: 44.2, lat: 14.1, named: 0, dx: -8, dy: 6, a: 'end', note: 'The Qur\\'an does not name the place. Yemen, according to the mufassirin.' },"
+],
+[
+"function minutes(n) {\n  if (n <= 1) return 'دقيقة';\n  if (n === 2) return 'دقيقتين';\n  if (n <= 10) return AR(n) + ' دقائق';\n  if (n < 60) return AR(n) + ' دقيقة';\n  const h = Math.floor(n / 60), m = Math.round((n % 60) / 5) * 5;\n  return (h === 1 ? 'ساعة' : h === 2 ? 'ساعتين' : AR(h) + ' ساعات') + (m ? ' و' + AR(m) + ' دقيقة' : '');\n}\nconst count = (n, one, two, few, many) => n === 1 ? one : n === 2 ? two : n <= 10 ? AR(n) + ' ' + few : AR(n) + ' ' + many;\nconst ORDW = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر', 'السادس عشر', 'السابع عشر', 'الثامن عشر', 'التاسع عشر', 'العشرون'];\nconst chName = n => 'الفصل ' + (ORDW[n] || AR(n));\nconst WLABEL = { main: 'قصة كاملة', scene: 'مشهد', mention: 'ذكر' };",
+"function minutes(n) {\n  if (n <= 1) return '1 min';\n  if (n < 60) return n + ' min';\n  const h = Math.floor(n / 60), m = Math.round((n % 60) / 5) * 5;\n  return h + ' hr' + (m ? ' ' + m + ' min' : '');\n}\nconst count = (n, one, many) => n + ' ' + (n === 1 ? one : many);\nconst chName = n => 'Chapter ' + n;\nconst WLABEL = { main: 'Full story', scene: 'Scene', mention: 'Mention' };"
+],
+[
+"<span>الأنبياء</span></a>');",
+"<span>Prophets</span></a>');"
+],
+[
+"<header class=\"top\"><div><p class=\"hello\">من آدم إلى محمد ﷺ</p><h1 class=\"h-title\">قصص الأنبياء</h1></div></header>",
+"<header class=\"top\"><div><p class=\"hello\">From Adam to Muhammad ﷺ</p><h1 class=\"h-title\">Stories of the Prophets</h1></div></header>"
+],
+[
+"<path d=\"M9 6l6 6-6 6\"/></svg>قصص الأنبياء</a>\n  <header class=\"top\"><div><p class=\"hello\">بنص القرآن، كلمة كلمة</p><h1 class=\"h-title\">أدعية الأنبياء</h1></div></header>",
+"<path d=\"M9 6l6 6-6 6\"/></svg>Stories of the Prophets</a>\n  <header class=\"top\"><div><p class=\"hello\">In the Qur'an's own words</p><h1 class=\"h-title\">Duas of the Prophets</h1></div></header>"
+],
+[
+"<p class=\"draft-note\">الشرح مسودة، ولسه ما راجعه مختص شرعي. نص الدعاء من المصحف مباشرة.</p>",
+"<p class=\"draft-note\">The notes are a draft, not yet reviewed by a scholar. The words of each dua come straight from the mushaf.</p>"
+],
+[
+"aria-label=\"رجوع\"",
+"aria-label=\"Back\""
+],
+[
+"aria-label=\"شارك\"",
+"aria-label=\"Share\""
+],
+[
+"aria-label=\"سكّر\"",
+"aria-label=\"Close\""
+],
+[
+"aria-label=\"إعدادات القراءة\"",
+"aria-label=\"Reading settings\""
+],
+[
+"<a class=\"btn primary\" id=\"prAll\" href=\"#\">كل الفصول</a><a class=\"btn ghost\" href=\"#prophets\">قصص الأنبياء</a></div>\n      <p class=\"p-draft\">مسودة، ولسه ما راجعها مختص شرعي. الآيات من نص المصحف مباشرة، اضغط على أي آية وتشوف مكانها.</p>",
+"<a class=\"btn primary\" id=\"prAll\" href=\"#\">All chapters</a><a class=\"btn ghost\" href=\"#prophets\">Stories of the Prophets</a></div>\n      <p class=\"p-draft\">Draft, not yet reviewed by a scholar. The ayahs come straight from the mushaf: tap any ayah to see where it is.</p>"
+],
+[
+"<span id=\"prPct\">٠٪</span>",
+"<span id=\"prPct\">0%</span>"
+],
+[
+"    D = d; d.stories.forEach",
+"    D = d; d.stories.forEach"
+],
+[
+"'<p class=\"p-err\">ما قدرنا نفتح القسم. تأكد من الاتصال وجرّب مرة ثانية.</p>'",
+"'<p class=\"p-err\">We couldn\\'t open this section. Check your connection and try again.</p>'"
+],
+[
+"document.title = 'قصص الأنبياء · قصص السور';",
+"document.title = 'Stories of the Prophets · Surah Stories';"
+],
+[
+"'قصة', 'قصتين', 'قصص', 'قصة')",
+"'story', 'stories')"
+],
+[
+"'قصة وحدة', 'قصتين', 'قصص', 'قصة')",
+"'story', 'stories')"
+],
+[
+"'فصل', 'فصلين', 'فصول', 'فصل')",
+"'chapter', 'chapters')"
+],
+[
+"'سورة وحدة', 'سورتين', 'سور', 'سورة')",
+"'surah', 'surahs')"
+],
+[
+"'سورة', 'سورتين', 'سور', 'سورة')",
+"'surah', 'surahs')"
+],
+[
+"'مرة', 'مرتين', 'مرات', 'مرة')",
+"'time', 'times')"
+],
+[
+"return { s: ls, n, k: 'كمّل من مكانك' };",
+"return { s: ls, n, k: 'Pick up where you left off' };"
+],
+[
+"k: D.stories.some(x => doneCount(x)) ? 'اللي بعدها' : 'ابدأ من هنا' };",
+"k: D.stories.some(x => doneCount(x)) ? 'Up next' : 'Start here' };"
+],
+[
+"<span class=\"hero-s\">${chName(up.n)} من ${AR(s.ch.length)} · ${esc(c.t)}</span>",
+"<span class=\"hero-s\">${chName(up.n)} of ${s.ch.length} · ${esc(c.t)}</span>"
+],
+[
+"${PLAY}${pct > 3 ? 'كمّل' : 'ابدأ القصة'}</span>",
+"${PLAY}${pct > 3 ? 'Continue' : 'Start the story'}</span>"
+],
+[
+"<span class=\"pill\">ما شاء الله</span><span class=\"hero-t\">خلصت القصص كلها</span><span class=\"hero-s\">ترجع لأي قصة متى ما بغيت، أو مر على أدعية الأنبياء.</span>",
+"<span class=\"pill\">Masha'Allah</span><span class=\"hero-t\">You finished every story</span><span class=\"hero-s\">Come back to any story whenever you like, or spend some time with the duas of the prophets.</span>"
+],
+[
+"<p class=\"p-lead\">القرآن ما حكى قصة النبي في مكان واحد. وزّعها على سور كثيرة، وكل سورة تاخذ منها اللي يخدم موضوعها. هنا نجمع لك القصة من كل السور بترتيب أحداثها، ونوريك ليش كل سورة حكتها بطريقتها.</p>",
+"<p class=\"p-lead\">The Qur'an doesn't tell a prophet's story in one place. It spreads it over many surahs, and each surah takes the part that serves its theme. Here we gather the story from every surah, in the order things happened, and show you why each surah told it its own way.</p>"
+],
+[
+"<h2>الخط الزمني</h2><p class=\"p-d\">${count(D.prophets.length, 'story', 'stories')} من آدم إلى محمد ﷺ. اسحب واختر.</p>",
+"<h2>Timeline</h2><p class=\"p-d\">${count(D.prophets.length, 'story', 'stories')} from Adam to Muhammad ﷺ. Swipe and pick one.</p>"
+],
+[
+"<p class=\"tl-foot\">الترتيب تقريبي على المشهور عند أهل العلم (وهو قريب من ترتيب ابن كثير في «قصص الأنبياء»). القرآن ما رتب الأنبياء بالسنين، وبعضهم ما نعرف زمنه بالضبط.</p>",
+"<p class=\"tl-foot\">The order is approximate, following what most scholars hold (close to Ibn Kathir's order in “Stories of the Prophets”). The Qur'an doesn't put the prophets in order by year, and for some of them we don't know exactly when they lived.</p>"
+],
+[
+"<h2>على الخريطة</h2><p class=\"p-d\">وين صارت القصص. اضغط على أي نقطة.</p>",
+"<h2>On the map</h2><p class=\"p-d\">Where the stories happened. Tap any point.</p>"
+],
+[
+"<span><i></i>مذكور بالاسم في القرآن</span><span><i class=\"o\"></i>على قول المفسرين</span>",
+"<span><i></i>Named in the Qur'an</span><span><i class=\"o\"></i>According to the mufassirin</span>"
+],
+[
+"aria-label=\"سورة ${esc(D.surahNames[n])}${k ? '، ' + count(k,",
+"aria-label=\"Surah ${esc(D.surahNames[n])}${k ? ', ' + count(k,"
+],
+[
+"<h2>القصص في المصحف</h2><p class=\"p-d\">كل مربع سورة. كل ما غمق اللون، كثرت القصص اللي فيها. اضغط على السورة وتشوف وش حكت وليش.</p>",
+"<h2>The stories in the mushaf</h2><p class=\"p-d\">Each square is a surah. The darker it is, the more stories it tells. Tap a surah to see what it tells, and why.</p>"
+],
+[
+"<div class=\"mg-key\"><span>قصة</span>",
+"<div class=\"mg-key\"><span>1 story</span>"
+],
+[
+"<span>أكثر من سبع قصص</span></div>",
+"<span>More than 7</span></div>"
+],
+[
+"<span class=\"pill\">${AR(D.duas.length)} دعاء</span><h2>أدعية الأنبياء</h2><p>وش قالوا لربهم في أصعب لحظاتهم، بنص القرآن، ومتى قالوه.</p>",
+"<span class=\"pill\">${D.duas.length} duas</span><h2>Duas of the Prophets</h2><p>What they said to their Lord in their hardest moments, in the Qur'an's own words, and when they said it.</p>"
+],
+[
+"  html += row('قصص قرآنية', 'ناس وأقوام حكى القرآن قصتهم، غير الأنبياء', D.others);",
+"  html += row('Stories in the Qur\\'an', 'People and nations whose story the Qur\\'an tells, besides the prophets', D.others);"
+],
+[
+"  html += row('بديتها', 'كمّل من وين وقفت', going);\n  html += row('أطول القصص', 'القصص اللي أخذت أكبر مساحة في القرآن', D.stories.slice().sort((a, b) => b.min - a.min).slice(0, 8));\n  html += row('على السريع', 'قصص تخلصها في جلسة وحدة', D.stories.filter(s => s.min <= 15));\n  html += `<p class=\"draft-note\">القصص مسودات، ولسه ما راجعها مختص شرعي. الآيات منقولة من نص المصحف مباشرة، وكل نقل عن مفسر أو حديث متحقق منه آليًا، والمصادر في آخر كل قصة. القسم كله ${minutes(total)} قراءة.</p>`;",
+"  html += row('You started these', 'Carry on from where you stopped', going);\n  html += row('The longest stories', 'The stories the Qur\\'an gives the most room', D.stories.slice().sort((a, b) => b.min - a.min).slice(0, 8));\n  html += row('Quick reads', 'Stories you can finish in one sitting', D.stories.filter(s => s.min <= 15));\n  html += `<p class=\"draft-note\">The stories are drafts, not yet reviewed by a scholar. The ayahs are taken straight from the mushaf, every quote from a mufassir or a hadith is checked automatically, and the sources are at the end of each story. The whole section is ${minutes(total)} of reading.</p>`;"
+],
+[
+"<p class=\"tl-k\">${AR(idx)} من ${AR(D.prophets.length)}",
+"<p class=\"tl-k\">${idx} of ${D.prophets.length}"
+],
+[
+"${dn ? `<span>خلصت ${AR(dn)} من ${AR(n)}</span>` : ''}</div>\n    <a class=\"btn primary small\" href=\"#p/${s.id}\">${dn === n ? 'افتحها مرة ثانية' : dn ? 'كمّل القصة' : 'افتح القصة'}</a></div></div>`;",
+"${dn ? `<span>${dn} of ${n} done</span>` : ''}</div>\n    <a class=\"btn primary small\" href=\"#p/${s.id}\">${dn === n ? 'Read it again' : dn ? 'Continue the story' : 'Open the story'}</a></div></div>`;"
+],
+[
+"aria-label=\"خريطة تقريبية لأماكن القصص\"",
+"aria-label=\"A rough map of where the stories took place\""
+],
+[
+" + ' في هالسورة';\n  $('pssT').textContent = 'سورة ' + D.surahNames[n];",
+" + ' in this surah';\n  $('pssT').textContent = 'Surah ' + D.surahNames[n];"
+],
+[
+"<p class=\"ps-src\">اعتمدنا على: ${esc(note.src)}</p>",
+"<p class=\"ps-src\">Based on: ${esc(note.src)}</p>"
+],
+[
+"${a.b !== a.a ? 'الآيات ' + AR(a.a) + '–' + AR(a.b) : 'الآية ' + AR(a.a)}</button>",
+"${a.b !== a.a ? 'Ayahs ' + a.a + '–' + a.b : 'Ayah ' + a.a}</button>"
+],
+[
+"اقرأ قصة سورة ${esc(D.surahNames[n])} كاملة</a>",
+"Read the whole story of Surah ${esc(D.surahNames[n])}</a>"
+],
+[
+"  $('pvK').textContent = 'من المصحف';\n  $('pvT').textContent = 'سورة ' + D.surahNames[s] + ' · ' + (b !== a ? 'الآيات ' + AR(a) + '–' + AR(b) : 'الآية ' + AR(a));",
+"  $('pvK').textContent = 'From the mushaf';\n  $('pvT').textContent = 'Surah ' + D.surahNames[s] + ' · ' + (b !== a ? 'Ayahs ' + a + '–' + b : 'Ayah ' + a);"
+],
+[
+"'<p>ما قدرنا نجيب الآيات. تأكد من الاتصال.</p>'",
+"'<p>We couldn\\'t load the ayahs. Check your connection.</p>'"
+],
+[
+"      html += `<span class=\"v\">${t}</span> <i class=\"an\">${AR(n)}</i> `;",
+"      html += `<span class=\"v pv-v\" lang=\"ar\" dir=\"rtl\">${t} <i class=\"an\">${AR(n)}</i></span>${VEN(s + ':' + n)}`;"
+],
+[
+"id=\"pvMore\">كمّل الآيات (باقي ${AR(b - upto)})</button>",
+"id=\"pvMore\">More ayahs (${b - upto} left)</button>"
+],
+[
+"<span>مصحف المدينة · ${p1 === p2 ? 'صفحة ' + AR(p1) : 'الصفحات ' + AR(p1) + '–' + AR(p2)}</span>",
+"<span>Madinah mushaf · ${p1 === p2 ? 'page ' + p1 : 'pages ' + p1 + '–' + p2}</span>"
+],
+[
+"href=\"#${D.surahSlug[s]}\">قصة سورة ${esc(D.surahNames[s])}</a>",
+"href=\"#${D.surahSlug[s]}\">The story of ${esc(D.surahNames[s])}</a>"
+],
+[
+"(idx ? 'قصص الأنبياء · ' + AR(idx) + ' من ' + AR(D.prophets.length) : 'قصص قرآنية')",
+"(idx ? 'Stories of the Prophets · ' + idx + ' of ' + D.prophets.length : 'Stories in the Qur\\'an')"
+],
+[
+"<span class=\"pill\">الاسم ورد ${count(s.count, 'time', 'times')}</span>` : ''}`;\n  document.title = s.title + ' · قصص الأنبياء';",
+"<span class=\"pill\">Named ${count(s.count, 'time', 'times')}</span>` : ''}`;\n  document.title = s.title + ' · Stories of the Prophets';"
+],
+[
+"<span>موضع في القرآن</span></div><div class=\"stat\"><b>${AR(surahs)}</b><span>سورة</span></div><div class=\"stat\"><b>${AR(n)}</b><span>فصل</span></div><div class=\"stat\"><b>${AR(s.verses)}</b><span>استشهاد بآية</span></div></div>",
+"<span>places in the Qur'an</span></div><div class=\"stat\"><b>${AR(surahs)}</b><span>${surahs === 1 ? 'surah' : 'surahs'}</span></div><div class=\"stat\"><b>${AR(n)}</b><span>${n === 1 ? 'chapter' : 'chapters'}</span></div><div class=\"stat\"><b>${AR(s.verses)}</b><span>ayahs quoted</span></div></div>"
+],
+[
+"${dn === n ? 'اقرأها من جديد' : dn || (ps.p[pk(s.id, nx)] && ps.p[pk(s.id, nx)].max > 0.03) ? 'كمّل: ' + chName(nx) : 'ابدأ القصة'}</a>`;",
+"${dn === n ? 'Read it again' : dn || (ps.p[pk(s.id, nx)] && ps.p[pk(s.id, nx)].max > 0.03) ? 'Continue: ' + chName(nx) : 'Start the story'}</a>`;"
+],
+[
+"<h2 class=\"p-h\">الفصول</h2><p class=\"p-hd\">القصة بترتيب أحداثها، وكل فصل يجمع المشهد من كل السور اللي حكته.</p>",
+"<h2 class=\"p-h\">Chapters</h2><p class=\"p-hd\">The story in the order things happened. Each chapter gathers the scene from every surah that tells it.</p>"
+],
+[
+"<h2 class=\"p-h\">وين جت في المصحف، وليش</h2><p class=\"p-hd\">${surahs === 1 ? 'القصة جت في سورة وحدة.' : `القصة موزعة على ${count(surahs, 'surah', 'surahs')}، وكل سورة أخذت منها اللي يخدم موضوعها.`} اضغط على الموضع وتطلع لك آياته.</p>\n    <div class=\"fp\" aria-hidden=\"true\">${fp}</div><div class=\"fp-x\"><span>الفاتحة</span><span>بصمة القصة في المصحف</span><span>الناس</span></div>",
+"<h2 class=\"p-h\">Where it comes in the mushaf, and why</h2><p class=\"p-hd\">${surahs === 1 ? 'The story comes in one surah.' : `The story is spread over ${count(surahs, 'surah', 'surahs')}, and each surah took the part that serves its theme.`} Tap a place to see its ayahs.</p>\n    <div class=\"fp\" aria-hidden=\"true\">${fp}</div><div class=\"fp-x\"><span>Al-Fatihah</span><span>The story's fingerprint in the mushaf</span><span>An-Nas</span></div>"
+],
+[
+" · صفحة ${AR(a.page)}</span>",
+" · page ${a.page}</span>"
+],
+[
+"id=\"psMore\">اعرض كل المواضع (${AR(apps.length)})</button>",
+"id=\"psMore\">Show all ${apps.length} places</button>"
+],
+[
+"<h2 class=\"p-h\">نفس المشهد، بكلمات مختلفة</h2><p class=\"p-hd\">القرآن يعيد المشهد في سورة ثانية ويغيّر كلمة. والتغيير له سبب.</p>",
+"<h2 class=\"p-h\">The same scene, in different words</h2><p class=\"p-hd\">The Qur'an tells a scene again in another surah and changes a word. And the change has a reason.</p>"
+],
+[
+"<span class=\"cmp-l\">${esc(it.label)}</span><span class=\"v\">${esc(it.text)}</span></button>",
+"<span class=\"cmp-l\">${esc(it.label)}</span><span class=\"v\"${arAttr(it.text)}>${esc(it.text)}</span>${isAr(it.text) ? VEN(it.r) : ''}</button>"
+],
+[
+"<h2 class=\"p-h\">المكان</h2><div class=\"p-place\">${s.places.length ? `<b>${s.places.map(p => esc(PLACES[p].n)).join('، ')}</b><br>` : ''}${esc(s.placeNote || 'القرآن ما حدد المكان.')}</div>",
+"<h2 class=\"p-h\">The place</h2><div class=\"p-place\">${s.places.length ? `<b>${s.places.map(p => esc(PLACES[p].n)).join(', ')}</b><br>` : ''}${esc(s.placeNote || 'The Qur\\'an does not say where it was.')}</div>"
+],
+[
+"<h2 class=\"p-h\">قصص مرتبطة</h2>",
+"<h2 class=\"p-h\">Related stories</h2>"
+],
+[
+"<summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary>",
+"<summary>Sources <span>· Draft, not yet reviewed by a scholar</span></summary>"
+],
+[
+"<p class=\"p-draft\">الآيات منقولة من نص المصحف مباشرة. وكل كلام بين «» منقول بنصه من التفسير أو من الصحيحين ومتحقق منه آليًا.</p>",
+"<p class=\"p-draft\">The ayahs are taken straight from the mushaf. Every quote from a tafsir or from the two Sahihs is checked automatically.</p>"
+],
+[
+"  $('prKicker').textContent = s.name + ' · ' + chName(n) + ' من ' + AR(s.ch.length);",
+"  $('prKicker').textContent = s.name + ' · ' + chName(n) + ' of ' + s.ch.length;"
+],
+[
+"  $('prDone').textContent = n === s.ch.length ? 'خلصت قصة ' + s.name : 'خلصت ' + chName(n);",
+"  $('prDone').textContent = n === s.ch.length ? 'You finished the story of ' + s.name : 'You finished ' + chName(n);"
+],
+[
+"$('prNextK').textContent = 'القصة اللي بعدها';",
+"$('prNextK').textContent = 'Next story';"
+],
+[
+"'<p>ما قدرنا نفتح الفصل. تأكد من الاتصال وجرّب مرة ثانية.</p>'",
+"'<p>We couldn\\'t open the chapter. Check your connection and try again.</p>'"
+],
+[
+"  body.innerHTML = html;\n  body.classList.remove('loading');",
+"  body.innerHTML = html; enChapter(body);\n  body.classList.remove('loading');"
+],
+[
+"  $('prPct').textContent = AR(Math.round(f * 100)) + '٪';",
+"  $('prPct').textContent = Math.round(f * 100) + '%';"
+],
+[
+"chDone(s.id, curCh) ? 'خلصته' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);",
+"chDone(s.id, curCh) ? 'Finished' : left <= 0 ? 'You reached the end' : minutes(left) + ' left';"
+],
+[
+"storyDone(s) ? `خلصت فصولها كلها · ${AR(D.stories.filter(storyDone).length)} من ${AR(D.stories.length)} قصة` : `${AR(doneCount(s))} من ${AR(s.ch.length)} فصول`;",
+"storyDone(s) ? `Every chapter done · ${D.stories.filter(storyDone).length} of ${D.stories.length} stories` : `${doneCount(s)} of ${s.ch.length} chapters`;"
+],
+[
+"aria-selected=\"${duaWho === 'all'}\">الكل</button>",
+"aria-selected=\"${duaWho === 'all'}\">All</button>"
+],
+[
+"<button class=\"dua-t\" type=\"button\" data-r=\"${d.r}\" data-mark=\"${esc(d.text)}\">${esc(d.text)}</button>",
+"<button class=\"dua-t\" type=\"button\" data-r=\"${d.r}\" data-mark=\"${esc(d.text)}\"${arAttr(d.text)}>${esc(d.text)}</button>${isAr(d.text) ? VEN(d.r) : ''}"
+],
+[
+"data-l=\"${esc(d.label)}\">انسخ</button>",
+"data-l=\"${esc(d.label)}\">Copy</button>"
+],
+[
+"b.textContent = 'انتسخ'; setTimeout(() => { b.textContent = 'انسخ'; }, 1600);",
+"b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 1600);"
+],
+[
+"text-anchor=\"${p.a === 'end' ? 'end' : p.a === 'middle' ? 'middle' : 'start'}\"",
+"text-anchor=\"${p.a === 'end' ? 'start' : p.a === 'middle' ? 'middle' : 'end'}\""
+],
+[
+"SHARE.open({ k: 'title', label: 'قصص الأنبياء', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'قصص الأنبياء، قصص السور',",
+"SHARE.open({ k: 'title', label: 'Stories of the Prophets', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'Stories of the Prophets, Surah Stories',"
+]
 ]

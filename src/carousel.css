@@ -18,3 +18,10 @@
 .cr-sheet .sh-lbl small{font-weight:400;font-size:12px}
 .cr-sheet .sh-acts .btn.primary svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media (prefers-reduced-motion:reduce){.cr-fr::before,.cr-wait::before{animation:none}}
+
+/* «احفظها صور» and «شارك الرابط» side by side, the same on every content screen */
+.cr-row{display:flex;align-items:stretch;gap:8px;max-width:30rem;margin:16px 0 20px}
+.cr-row .cr-btn{flex:1;margin:0;max-width:none}
+.cr-link{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:76px;padding:8px 10px;border:0;border-radius:18px;background:var(--surface);color:var(--text);font:inherit;font-size:12px;font-weight:700;box-shadow:0 1px 0 var(--line),var(--shadow);cursor:pointer}
+.cr-link svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cr-link:active{transform:scale(.97)}

@@ -30,8 +30,8 @@
   <div class="onb" id="onb">
     <div class="onb-track" id="onbTrack">
       <div class="onb-slide"><div class="onb-art" data-art="93"></div><h1>كل سورة،<br>لها قصة.</h1><p>نحكي لك السورة من أولها لآخرها، كأننا جالسين نسولف. ما تحتاج تعرف شي قبل.</p></div>
-      <div class="onb-slide"><div class="onb-art" data-art="108"></div><h1>اقرأها<br>أو اسمعها.</h1><p>الآيات بصوت قارئ حقيقي، والكلام ينوّر قدامك كلمة كلمة وانت تسمع.</p></div>
-      <div class="onb-slide"><div class="onb-art" data-art="90"></div><h1>رحلة المصحف،<br>سورة سورة.</h1><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p></div>
+      <div class="onb-slide"><div class="onb-art" data-art="108"></div><h2>اقرأها<br>على راحتك.</h2><p>كلام بسيط كأنه سوالف، والكلمة الصعبة تضغطها ويطلع معناها. وسورة الضحى تقدر تسمعها كاملة، والآيات بصوت قارئ حقيقي.</p></div>
+      <div class="onb-slide"><div class="onb-art" data-art="90"></div><h2>رحلة المصحف،<br>سورة سورة.</h2><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p></div>
     </div>
     <div class="onb-foot">
       <div class="dots" id="onbDots"><i class="on"></i><i></i><i></i></div>
@@ -50,22 +50,25 @@
   </header>
   <div id="rhHome"></div>
   <a class="hero" id="hero" href="#"></a>
+  <div id="rhNeed"></div>
   <a class="kh-home" href="#khatma" id="khHome" hidden></a>
   <a class="td-home" href="#tadabbur" id="tdHome"></a>
-  <a class="lt-home" href="#lataif" id="ltHome"></a>
-  <a class="journey-mini" href="#journey" id="journeyMini"></a>
-  <a class="journey-mini" href="#wonders" id="wnWHomeCard"></a>
   <div id="shelves"></div>
-  <p class="draft-note">القصص مسودات، ولسه ما راجعها مختص شرعي. كل معلومة لها مصدر في آخر القصة.</p>
+  <nav class="home-more" aria-label="المزيد">
+    <a href="#library"><b>كل القصص</b><small>١١٤ سورة، بالبحث والمواضيع</small></a>
+    <a href="#sections"><b>اكتشف الأقسام</b><small>الأنبياء، التدبّر، الأسماء الحسنى، وأكثر</small></a>
+  </nav>
 </section>
 
 <!-- library -->
 <section class="view tabbed" id="library" hidden>
   <header class="top"><h1 class="h-title">المكتبة</h1></header>
-  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="دوّر على سورة" autocomplete="off"></label>
+  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="دوّر على سورة، نبي، اسم، دعاء…" autocomplete="off" aria-label="بحث في التطبيق كله"></label>
   <div class="chips" id="chips" role="tablist"></div>
+  <div class="chips topics" id="topics"></div>
   <div id="grid"></div>
-  <p class="empty" id="empty" hidden>ما لقينا سورة بهالاسم.</p>
+  <div id="qAll" aria-live="polite"></div>
+  <p class="empty" id="empty" hidden></p>
 </section>
 
 <!-- journey -->
@@ -139,11 +142,12 @@
       <a class="prev-link" id="aPrev" href="#" hidden></a>
       <p class="final" id="aFinal" hidden>وبهذا خلصت قصص المصحف كله، من الناس لين الفاتحة.</p>
       <div class="acts">
-        <button class="btn primary" id="share" type="button">شارك القصة</button>
-        <a class="btn ghost" href="#home">الرئيسية</a>
+        <button class="btn primary" id="saveImgs" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"/></svg>احفظها صور للنشر</button>
+        <button class="btn ghost" id="share" type="button">شارك القصة</button>
       </div>
+      <a class="home-link" href="#home">ارجع للرئيسية</a>
       <p class="toast-inline" id="copied" aria-live="polite"></p>
-      <details class="sources" id="rSourcesWrap"><summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary><div id="rSources"></div></details>
+      <details class="sources" id="rSourcesWrap"><summary>المصادر <span>· كل معلومة لها مصدر. والقصة مسودة لسه ما راجعها مختص شرعي</span></summary><div id="rSources"></div></details>
     </div>
   </div>
 
@@ -162,7 +166,7 @@
 </article>
 
 <!-- tab bar -->
-<nav class="tabs" id="tabs" aria-label="التنقل">
+<nav class="tabs" id="tabs" aria-label="التنقل" data-brand="قصص السور">
   <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>الرئيسية</span></a>
   <a href="#library" data-tab="library"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg><span>المكتبة</span></a>
   <a href="#journey" data-tab="journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 20c0-4 12-4 12-8s-12-4-12-8"/><circle cx="6" cy="20" r="1.6"/><circle cx="6" cy="4" r="1.6"/></svg><span>رحلتي</span></a>

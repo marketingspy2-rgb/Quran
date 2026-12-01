@@ -128,7 +128,7 @@ $('tabs').insertAdjacentHTML('beforebegin', `
   <p class="g-ref" id="pvK"></p><h2 class="pv-t" id="pvT"></h2><div class="pv-body" id="pvBody"></div><div class="pv-foot" id="pvFoot"></div>
 </div>`);
 // A door to the section from the home screen.
-$('journeyMini').insertAdjacentHTML('afterend', `<a class="p-new" href="#prophets"><span class="p-new-art">${art('musa')}</span><span class="jm-in"><b>جديد</b><span class="jm-t">قصص الأنبياء</span><span class="jm-s">كل نبي، من كل السور اللي حكت قصته</span></span>${CHEV}</a>`);
+// (Home no longer lists sections one by one; «قصص الأنبياء» is a door on the sections screen.)
 
 // ---------- data ----------
 let D = null, loading = null;
@@ -313,7 +313,7 @@ function openSurah(n) {
   for (const s of D.stories) for (const a of s.apps) if (a.s === n) rows.push({ s, a });
   rows.sort((x, y) => x.a.a - y.a.a);
   const note = D.surahNotes[n];
-  $('pssK').textContent = count(new Set(rows.map(r => r.s.id)).size, 'قصة وحدة', 'قصتين', 'قصص', 'قصة') + ' في هالسورة · مسودة';
+  $('pssK').textContent = count(new Set(rows.map(r => r.s.id)).size, 'قصة وحدة', 'قصتين', 'قصص', 'قصة') + ' في هالسورة';
   $('pssT').textContent = 'سورة ' + D.surahNames[n];
   $('pssBody').innerHTML = (note ? `<p class="ps-note">${esc(note.note)}</p>${note.src ? `<p class="ps-src">اعتمدنا على: ${esc(note.src)}</p>` : ''}` : '') +
     rows.map(({ s, a }) => `<div class="ps-row"><a href="#p/${s.id}">${esc(s.name)}</a><button type="button" data-r="${a.s}:${a.a}${a.b !== a.a ? '-' + a.b : ''}">${a.b !== a.a ? 'الآيات ' + AR(a.a) + '–' + AR(a.b) : 'الآية ' + AR(a.a)}</button><p>${esc(a.angle)}</p></div>`).join('') +
@@ -391,7 +391,7 @@ function renderStory(s) {
   $('psKicker').textContent = (idx ? 'قصص الأنبياء · ' + AR(idx) + ' من ' + AR(D.prophets.length) : 'قصص قرآنية') + (s.people ? ' · ' + s.people : '');
   $('psTitle').textContent = s.title; $('psTopT').textContent = s.name;
   $('psSub').textContent = s.tagline;
-  $('psChips').innerHTML = `<span class="pill">${minutes(s.min)}</span>${s.count ? `<span class="pill">الاسم ورد ${count(s.count, 'مرة', 'مرتين', 'مرات', 'مرة')}</span>` : ''}<span class="pill">مسودة</span>`;
+  $('psChips').innerHTML = `<span class="pill">${minutes(s.min)}</span>${s.count ? `<span class="pill">الاسم ورد ${count(s.count, 'مرة', 'مرتين', 'مرات', 'مرة')}</span>` : ''}`;
   document.title = s.title + ' · قصص الأنبياء';
 
   let html = `<div class="stats p-stats"><div class="stat"><b>${AR(s.apps.length)}</b><span>موضع في القرآن</span></div><div class="stat"><b>${AR(surahs)}</b><span>سورة</span></div><div class="stat"><b>${AR(n)}</b><span>فصل</span></div><div class="stat"><b>${AR(s.verses)}</b><span>استشهاد بآية</span></div></div>
@@ -442,7 +442,7 @@ async function openChapter(s, n) {
   $('prKicker').textContent = s.name + ' · ' + chName(n) + ' من ' + AR(s.ch.length);
   $('prTitle').textContent = c.t; $('prTopT').textContent = s.name + ' · ' + AR(n) + '/' + AR(s.ch.length);
   $('prSub').textContent = c.d || '';
-  $('prChips').innerHTML = `<span class="pill">${minutes(c.min)}</span><span class="pill">مسودة</span>`;
+  $('prChips').innerHTML = `<span class="pill">${minutes(c.min)}</span>`;
   $('prBack').href = '#p/' + s.id; $('prAll').href = '#p/' + s.id;
   document.title = c.t + ' · ' + s.name;
   const body = $('prBody');

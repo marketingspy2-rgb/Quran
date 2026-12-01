@@ -34,12 +34,16 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Home: starts with الناس
   await page.waitForSelector('#home:not([hidden])');
   await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الناس');
-  assert.ok(await page.$$eval('#shelves .card', l => l.length) > 20, 'shelves are filled');
+  // a new reader gets the seven-day path instead of shelves
+  assert.strictEqual(await page.$$eval('#shelves .path7-l li', l => l.length), 7, 'the seven-day path');
+  assert.ok(await page.$('#home .home-more a[href="#sections"]'), 'one link to the sections');
   await shot(page, '2-home');
 
   // Library lists every story, search works
   await page.click('#tabs a[data-tab="library"]');
   await page.waitForSelector('#library:not([hidden])');
+  assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 24, 'the library opens on the first surahs');
+  await page.click('#libMore');
   assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 114, 'every surah in the library');
   await page.fill('#q', 'فجر');
   assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 1, 'search finds الفجر');
@@ -63,7 +67,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
   await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الفلق');
-  assert.match(await page.textContent('#journeyMini'), /خلصت ١ من ١١٤/);
+  assert.strictEqual(await page.$$eval('#shelves .path7-l li.done', l => l.length), 2, 'الناس and الفلق are ticked on the path');
 
   // Journey shows every surah, الناس done
   await page.goto(base + '#journey');
@@ -176,7 +180,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await rp.click('#rBody .n');
   await rp.waitForSelector('#gSheet:not([hidden])');
   assert.strictEqual(await rp.textContent('#gText'), 'شرح تجريبي للعبارة.');
-  assert.strictEqual(await rp.textContent('#gRef'), 'شرح إضافي · مسودة');
+  assert.strictEqual(await rp.textContent('#gRef'), 'شرح إضافي');
   assert.strictEqual(await rp.textContent('#gSrc'), 'تجربة');
   assert.ok(await rp.isHidden('#gEdit'), 'readers cannot edit');
   const hacked = await rp.evaluate(() => fetch('api/notes/abcdefgh', { method: 'DELETE' }).then(r => r.status));
@@ -296,8 +300,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await reader.close();
 
   // Prophets section: its own tab, timeline, map, a story across the mushaf, verses pasted from the mushaf text
-  await page.goto(base + '#home'); await page.waitForSelector('.p-new');
-  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#prophets"]');
+  await page.goto(base + '#home'); await page.waitForSelector('#home:not([hidden])');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#sections/qisas"]'); await page.click('#sections a[href="#prophets"]');
   await page.waitForSelector('#pTlCard .tl-card');
   assert.ok(await page.locator('#pTl .tl-node').count() >= 20, 'timeline has the prophets');
   await page.click('#pTl .tl-node[data-id="nuh"]');
@@ -332,9 +336,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 
   // Offline: once the service worker is in, stories open without network
   // «عجائب القرآن»: the section, a category, one entry, the quiz
-  await page.goto(base + '#home');
-  await page.waitForSelector('#wnWHomeCard .jm-t');
-  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#wonders"]');
+  await page.goto(base + '#home'); await page.waitForSelector('#home:not([hidden])');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#sections/asrar"]'); await page.click('#sections a[href="#wonders"]');
   await page.waitForSelector('#wonders:not([hidden]) .wn-cat');
   assert.strictEqual(await page.$$eval('#wonders .wn-cat', l => l.length), 9, 'nine categories');
   assert.ok(await page.$eval('#tabs', el => !el.classList.contains('away')), 'tab bar stays on the section home');
@@ -422,7 +425,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Daily tadabbur: today's verse, the action, the private note, finishing the day, journeys, journal, year map
   await page.emulateMedia({ colorScheme: 'light' });
   await page.goto(base + '#home'); await page.waitForSelector('#tdHome .td-home-t');
-  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#tadabbur"]');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#sections/yawm"]'); await page.click('#sections a[href="#tadabbur"]');
   await page.waitForSelector('#tadabbur:not([hidden]) .td-hero');
   await shot(page, '7-tadabbur-today');
   await page.click('.td-hero');
@@ -460,17 +463,17 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#tadabbur/d/2'); await page.waitForSelector('#tdDone');
   await ctx.setOffline(false);
   // لطائف القرآن: home card, kinds, a note with its source, saving, a mushaf page, the link from a story cover
-  await page.goto(base + '#home');
-  await page.waitForSelector('#ltHome .lt-home-t');
-  await page.goto(base + '#sections'); await page.waitForSelector('#sections a[href="#lataif"]');
+  await page.goto(base + '#sections'); await page.waitForSelector('#secGrid .door');
   const ulumIds = [...fs.readFileSync(path.join(__dirname, '..', 'scripts', 'ulum.mjs'), 'utf8').matchAll(/\{ id: '([a-z]+)', t:/g)].map(m => m[1]);
   const newFiles = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).map(f => f.slice(0, -5));
   const ulumHave = newFiles.filter(x => ulumIds.includes(x));
   const hubNew = newFiles.length - ulumHave.length + (ulumHave.length ? 1 : 0);
-  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 7 + hubNew, 'the five first sections, teacher mode, ركن الصغار, and every new one on the hub (the sciences of the Quran as one card)');
-  assert.ok(await page.$$eval('#secGrid .sec-shelf', l => l.length) >= 3, 'the hub is split into shelves');
-  await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
-  await page.click('#ltHome');
+  assert.strictEqual(await page.$$eval('#secGrid .door', l => l.length), 6, 'six doors');
+  const doorNames = await page.$$eval('#secGrid .door-names', l => l.map(x => x.textContent.split(' · ')).flat());
+  assert.strictEqual(doorNames.length, 7 + hubNew, 'the five first sections, teacher mode, ركن الصغار, and every new one (the sciences of the Quran as one) each behind one door');
+  assert.strictEqual(new Set(doorNames).size, doorNames.length, 'no section behind two doors');
+  await page.click('#secGrid a[href="#sections/asrar"]'); await page.waitForSelector('#secGrid .sec-card');
+  await page.click('#secGrid a[href="#lataif"]');
   await page.waitForSelector('#lataif .lt-today');
   assert.ok(await page.$$eval('#lataif .lt-type', l => l.length) >= 8, 'at least the eight first kinds of notes');
   await shot(page, '20-lataif');
@@ -579,7 +582,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 
   // علوم القرآن: the hub of the sciences and the interactive pieces
   if (ulumHave.length) {
-    await page.goto(base + '#sections'); await page.click('#secGrid a[href="#ulum"]');
+    await page.goto(base + '#sections/ulum'); await page.click('#secGrid a[href="#ulum"]');
     await page.waitForSelector('#extra .u-tile');
     assert.strictEqual(await page.$$eval('#extra .u-tile', l => l.length), ulumHave.length, 'one tile per science with content');
     await shot(page, '40-ulum-hub');
