@@ -36,14 +36,6 @@
 "<h1>Every surah<br>has a story.</h1><p>We tell you each surah from beginning to end, as if we were sitting and chatting. You don't need to know anything beforehand.</p>"
 ],
 [
-"<h1>اقرأها<br>أو اسمعها.</h1><p>الآيات بصوت قارئ حقيقي، والكلام ينوّر قدامك كلمة كلمة وانت تسمع.</p>",
-"<h1>Ayah by ayah,<br>in plain words.</h1><p>Every ayah's meaning comes from the Saheeh International translation. Tap an ayah to see its Arabic text.</p>"
-],
-[
-"<h1>رحلة المصحف،<br>سورة سورة.</h1><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p>",
-"<h1>A journey through the mushaf,<br>surah by surah.</h1><p>From An-Nas all the way to Al-Fatihah. We remember where you stopped, and you watch your journey grow.</p>"
-],
-[
 "<button class=\"btn primary\" id=\"onbNext\" type=\"button\">التالي</button>",
 "<button class=\"btn primary\" id=\"onbNext\" type=\"button\">Next</button>"
 ],
@@ -64,20 +56,8 @@
 "<a class=\"lang-sw\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">العربية</a><a class=\"streak\" href=\"#journey\" id=\"streak\" aria-label=\"My journey\"></a>"
 ],
 [
-"<p class=\"draft-note\">القصص مسودات، ولسه ما راجعها مختص شرعي. كل معلومة لها مصدر في آخر القصة.</p>",
-"<p class=\"draft-note\">The stories are drafts and have not yet been reviewed by a scholar. Every piece of information has a source at the end of the story. The meanings of the ayahs are from Saheeh International; everything else is our translation.</p>"
-],
-[
 "<h1 class=\"h-title\">المكتبة</h1>",
 "<h1 class=\"h-title\">Library</h1>"
-],
-[
-"placeholder=\"دوّر على سورة\"",
-"placeholder=\"Search for a surah\""
-],
-[
-"<p class=\"empty\" id=\"empty\" hidden>ما لقينا سورة بهالاسم.</p>",
-"<p class=\"empty\" id=\"empty\" hidden>No surah by that name.</p>"
 ],
 [
 "<h1 class=\"h-title\">رحلتي</h1>",
@@ -110,18 +90,6 @@
 [
 "<p class=\"final\" id=\"aFinal\" hidden>وبهذا خلصت قصص المصحف كله، من الناس لين الفاتحة.</p>",
 "<p class=\"final\" id=\"aFinal\" hidden>And with that you have finished the stories of the whole mushaf, from An-Nas to Al-Fatihah.</p>"
-],
-[
-"<button class=\"btn primary\" id=\"share\" type=\"button\">شارك القصة</button>",
-"<button class=\"btn primary\" id=\"share\" type=\"button\">Share the story</button>"
-],
-[
-"<a class=\"btn ghost\" href=\"#home\">الرئيسية</a>",
-"<a class=\"btn ghost\" href=\"#home\">Home</a>"
-],
-[
-"<summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary>",
-"<summary>Sources <span>· draft, not yet reviewed by a scholar</span></summary>"
 ],
 [
 "<span>اسحب يمين للصفحة الجاية، ويسار للي قبلها</span>",
@@ -275,5 +243,52 @@
 "  <div class=\"rh-jlinks\"><a href=\"#khareeta\"><b>خريطتك</b><small>١١٤ سورة، تتلوّن على قد ما عشت معها</small></a><a href=\"#daftar\"><b>دفتر تدبري</b><small>كل اللي كتبته في مكان واحد</small></a></div>\n",
 "  <div class=\"rh-jlinks\"><a href=\"#khareeta\"><b>Your Map</b><small>114 surahs, coloured in as you spend time with them</small></a><a href=\"#daftar\"><b>My Notebook</b><small>Everything you've written, in one place</small></a></div>\n"
 ],
-["<button class=\"btn ghost small\" id=\"gCard\" type=\"button\" hidden>اعملها بطاقة</button>", "<button class=\"btn ghost small\" id=\"gCard\" type=\"button\" hidden>Make it a card</button>"]
+[
+"<button class=\"btn ghost small\" id=\"gCard\" type=\"button\" hidden>اعملها بطاقة</button>",
+"<button class=\"btn ghost small\" id=\"gCard\" type=\"button\" hidden>Make it a card</button>"
+],
+[
+"<h2>اقرأها<br>على راحتك.</h2><p>كلام بسيط كأنه سوالف، والكلمة الصعبة تضغطها ويطلع معناها. وسورة الضحى تقدر تسمعها كاملة، والآيات بصوت قارئ حقيقي.</p>",
+"<h2>Read it<br>at your own pace.</h2><p>Plain words, like a friend telling you a story. Every ayah’s meaning comes from the Saheeh International translation, and you can tap an ayah to see its Arabic text.</p>"
+],
+[
+"<h2>رحلة المصحف،<br>سورة سورة.</h2><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p>",
+"<h2>A journey through the mushaf,<br>surah by surah.</h2><p>From An-Nas all the way to Al-Fatihah. We remember where you stopped, and you watch your journey grow.</p>"
+],
+[
+"<nav class=\"home-more\" aria-label=\"المزيد\">",
+"<nav class=\"home-more\" aria-label=\"More\">"
+],
+[
+"<a href=\"#library\"><b>كل القصص</b><small>١١٤ سورة، بالبحث والمواضيع</small></a>",
+"<a href=\"#library\"><b>All stories</b><small>114 surahs, with search and topics</small></a>"
+],
+[
+"<a href=\"#sections\"><b>اكتشف الأقسام</b><small>الأنبياء، التدبّر، الأسماء الحسنى، وأكثر</small></a>",
+"<a href=\"#sections\"><b>Explore the sections</b><small>The prophets, reflection, the Most Beautiful Names, and more</small></a>"
+],
+[
+"placeholder=\"دوّر على سورة، نبي، اسم، دعاء…\" autocomplete=\"off\" aria-label=\"بحث في التطبيق كله\"",
+"placeholder=\"Search a surah, prophet, name, du‘a…\" autocomplete=\"off\" aria-label=\"Search the whole app\""
+],
+[
+"</svg>احفظها صور للنشر</button>",
+"</svg>Save as pictures to post</button>"
+],
+[
+"<button class=\"btn ghost\" id=\"share\" type=\"button\">شارك القصة</button>",
+"<button class=\"btn ghost\" id=\"share\" type=\"button\">Share the story</button>"
+],
+[
+"<a class=\"home-link\" href=\"#home\">ارجع للرئيسية</a>",
+"<a class=\"home-link\" href=\"#home\">Back to home</a>"
+],
+[
+"<summary>المصادر <span>· كل معلومة لها مصدر. والقصة مسودة لسه ما راجعها مختص شرعي</span></summary>",
+"<summary>Sources <span>· every piece of information has a source. The story is a draft, not yet reviewed by a scholar</span></summary>"
+],
+[
+"data-brand=\"قصص السور\"",
+"data-brand=\"Surah Stories\""
+]
 ]

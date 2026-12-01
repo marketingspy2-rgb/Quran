@@ -388,16 +388,12 @@
 "    ['#jalsa/n', I.spark, 'I want to learn something new', 'A subtle gem that opens up an ayah', 270],"
 ],
 [
-"  h += `<section class=\"rh-need\"><h2>وش تحتاج اليوم؟</h2><p>اختر وحدة، وحنا نرتّب لك الباقي.</p>",
-"  h += `<section class=\"rh-need\"><h2>What do you need today?</h2><p>Pick one, and we'll take care of the rest.</p>"
+"  let n = `<section class=\"rh-need\"><h2>وش تحتاج اليوم؟</h2><p>اختر وحدة، وحنا نرتّب لك الباقي.</p>",
+"  let n = `<section class=\"rh-need\"><h2>What do you need today?</h2><p>Pick one, and we'll take care of the rest.</p>"
 ],
 [
 "    ${last && last.k !== 'story' && !h.includes('rh-back-last') ? `<a class=\"rh-resume\" href=\"#${last.h}\"><span>${I.play}</span><span><b>كمّل من وين وقفت</b><small>${esc(last.t)}</small></span>${I.chev}</a>` : ''}",
 "    ${last && last.k !== 'story' && !h.includes('rh-back-last') ? `<a class=\"rh-resume\" href=\"#${last.h}\"><span>${I.play}</span><span><b>Pick up where you left off</b><small>${esc(last.t)}</small></span>${I.chev}</a>` : ''}"
-],
-[
-"    <div class=\"rh-links\"><a href=\"#jalsa\">${I.spark}جلسة اليوم</a><a href=\"#daftar\">${I.book}دفتر تدبري</a><a href=\"#khareeta\">${I.map}خريطتك</a></div></section>`;",
-"    <div class=\"rh-links\"><a href=\"#jalsa\">${I.spark}Today's session</a><a href=\"#daftar\">${I.book}My Notebook</a><a href=\"#khareeta\">${I.map}Your Map</a></div></section>`;"
 ],
 [
 "    dq.innerHTML = `<p class=\"rh-deed-ok\">${b.dataset.did === '1' ? 'الله يتقبّل منك.' : 'ولا يهمك، المهم النية. جرّبها اليوم.'}</p>`;",

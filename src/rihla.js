@@ -365,7 +365,8 @@ function renderMap() {
 }
 
 // ---------- the home: one question, and a welcome back ----------
-function home(el) {
+// el gets the «welcome back» card; needEl (when given) gets «وش تحتاج اليوم؟», so home can put the hero between them.
+function home(el, needEl) {
   if (!el) return;
   const last = lastPlace();
   const back = Date.now() - (st.seen || 0) > 4 * 3600e3 && st.seen;
@@ -388,11 +389,11 @@ function home(el) {
     ['#jalsa/m', I.heart, 'صدري ضايق', 'آيات تطمّن القلب', 330],
     ['#jalsa/n', I.spark, 'أبي أتعلّم شي جديد', 'لطيفة تفتح لك آية', 270],
   ];
-  h += `<section class="rh-need"><h2>وش تحتاج اليوم؟</h2><p>اختر وحدة، وحنا نرتّب لك الباقي.</p>
+  let n = `<section class="rh-need"><h2>وش تحتاج اليوم؟</h2><p>اختر وحدة، وحنا نرتّب لك الباقي.</p>
     <div class="rh-opts">${opts.map(([href, ic, t, s, hue], i) => `<a class="rh-opt" href="${href}" style="--h:${hue};--i:${i}"><span class="rh-opt-ic">${ic}</span><b>${t}</b><small>${s}</small></a>`).join('')}</div>
     ${last && last.k !== 'story' && !h.includes('rh-back-last') ? `<a class="rh-resume" href="#${last.h}"><span>${I.play}</span><span><b>كمّل من وين وقفت</b><small>${esc(last.t)}</small></span>${I.chev}</a>` : ''}
-    <div class="rh-links"><a href="#jalsa">${I.spark}جلسة اليوم</a><a href="#daftar">${I.book}دفتر تدبري</a><a href="#khareeta">${I.map}خريطتك</a></div></section>`;
-  el.innerHTML = h;
+    </section>`;
+  if (needEl) { el.innerHTML = h; needEl.innerHTML = n; } else el.innerHTML = h + n;
   st.seen = Date.now(); save();
   const hush = $('rhHush');
   if (hush) hush.onclick = () => { st.hush = today(); saveNow(); const b = $('rhBack'); if (still()) b.remove(); else b.animate([{ opacity: 1 }, { opacity: 0, transform: 'translateY(-6px)' }], { duration: 200 }).finished.then(() => b.remove()); };

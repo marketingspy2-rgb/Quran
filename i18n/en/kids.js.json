@@ -1,5 +1,9 @@
 [
 [
+"</svg>الأقسام</a><p class=\"k-hi\">",
+"</svg>Sections</a><p class=\"k-hi\">"
+],
+[
 "const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);",
 "const AR = n => String(n);"
 ],

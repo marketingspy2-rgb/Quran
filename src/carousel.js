@@ -27,7 +27,8 @@ const T = {
   shareFail: 'ما انفتحت المشاركة، نزلناها لك ملف مضغوط.',
   swipe: 'اسحب',
   sources: 'المصادر',
-  draft: 'محتوى مسودة، لسه ما راجعه مختص شرعي.',
+  link: 'شارك الرابط',
+  copied: 'انتسخ الرابط، أرسله لمن تحب.',
   verseSrc: 'نص الآيات من المصحف.',
   of: (i, n) => `${AR(i)} / ${AR(n)}`,
   partOf: (i, n) => `الجزء ${AR(i)} من ${AR(n)}`,
@@ -174,7 +175,8 @@ async function collect(P) {
 function current() {
   for (const p of PROFILES) if (p.when()) { const g = p.get(); return g.root ? { ...g, view: $('read') } : null; }
   const view = [...document.querySelectorAll('.view')].find(v => !v.hidden && v.offsetParent !== null);
-  if (!view) return null;
+  // The four tab screens are lists, not content: they never get the button.
+  if (!view || /^(home|library|journey|sections|start)$/.test(view.id)) return null;
   const h1 = [...view.querySelectorAll('h1')].find(h => !hiddenEl(h) && !h.closest('a'));
   if (!h1) return null;
   const textLen = el => [...el.querySelectorAll('p, li, blockquote')].filter(p => !p.closest('a, button, .x-src, details, nav')).reduce((n, p) => n + p.textContent.trim().length, 0);
@@ -441,7 +443,6 @@ function sourcesPieces(x, B, P) {
   const blocks = [{ t: 'h', text: T.sources }];
   P.src.forEach(s => blocks.push({ t: 'li', text: s.length > 260 ? s.slice(0, 258).replace(/\s\S*$/, '') + '…' : s }));
   if (P.hasVerse) blocks.push({ t: 'li', text: T.verseSrc });
-  blocks.push({ t: 'p', text: T.draft });
   return blocks;
 }
 
@@ -545,7 +546,7 @@ function sheet() {
     ${S.nParts > 1 ? `<div class="sh-lbl"><span>${T.part}</span><small>${T.partHelp}</small></div><div class="sh-chips">${Array.from({ length: S.nParts }, (_, k) => `<button class="sh-chip" type="button" data-cp="${k}" aria-pressed="${S.part === k}">${T.partOf(k + 1, S.nParts)}<small>${AR(S.parts[k] ? S.parts[k].length : 0)}</small></button>`).join('')}</div>` : ''}
     <div class="cr-strip" id="crStrip">${(S.parts[S.part] || []).map((c, i) => `<figure class="cr-fr" style="aspect-ratio:${FMT[fmt].w}/${FMT[fmt].h}"><span class="sh-ord">${AR(i + 1)}</span>${S.urls[S.part] && S.urls[S.part][i] ? `<img src="${S.urls[S.part][i]}" alt="">` : ''}</figure>`).join('')}${ready ? '' : '<figure class="cr-fr cr-wait" style="aspect-ratio:' + FMT[fmt].w + '/' + FMT[fmt].h + '"></figure>'}</div>
     <div class="sh-lbl"><span>${T.fmt}</span></div>
-    <div class="sh-chips">${chips()}</div>
+    <div class="sh-chips cr-fmt">${chips()}</div>
     <div class="sh-acts">
       <button class="btn primary" type="button" data-ca="save"${ready ? '' : ' disabled'}>${ICO}${ready ? T.save(n) : T.making(S.done, S.total || 1)}</button>
       <button class="btn ghost" type="button" data-ca="zip"${ready ? '' : ' disabled'}>${T.zip}</button>
@@ -650,19 +651,35 @@ function button() {
   b.onclick = e => { e.preventDefault(); e.stopPropagation(); open(); };
   return b;
 }
+// Beside it, on every content screen, the same «شارك الرابط» button: one place, one look, in every section.
+function linkButton() {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'cr-link';
+  b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M5 13v6h14v-6"/></svg><span>${T.link}</span>`;
+  b.onclick = async e => {
+    e.preventDefault(); e.stopPropagation();
+    const url = location.href, title = document.title;
+    if (navigator.share) { try { await navigator.share({ title, url }); return; } catch (er) { if (er && er.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(url); toast(T.copied); } catch (er) { toast(url); }
+  };
+  return b;
+}
 function place() {
   const P = current();
+  document.querySelectorAll('.cr-row').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   document.querySelectorAll('.cr-btn').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   if (!P || P.view.querySelector('.cr-btn')) return;
   if (P.slot) { const b = button(); b.classList.add('in-cover'); P.slot.prepend(b); return; }
+  const row = document.createElement('div'); row.className = 'cr-row';
+  row.append(button(), linkButton());
   const after = P.sub && P.sub.previousElementSibling === P.title ? P.sub : P.title;
-  after.insertAdjacentElement('afterend', button());
+  after.insertAdjacentElement('afterend', row);
 }
 let t = 0;
 const later = () => { clearTimeout(t); t = setTimeout(place, 160); };
-const mo = new MutationObserver(muts => { if (muts.some(m => !(host && host.contains(m.target)) && !(m.target.closest && m.target.closest('.cr-btn, .sh-sheet')) && ![...m.addedNodes].some(n => n.classList && n.classList.contains('cr-btn')))) later(); });
+const mo = new MutationObserver(muts => { if (muts.some(m => !(host && host.contains(m.target)) && !(m.target.closest && m.target.closest('.cr-btn, .cr-row, .sh-sheet')) && ![...m.addedNodes].some(n => n.classList && (n.classList.contains('cr-btn') || n.classList.contains('cr-row'))))) later(); });
 function start() { mo.observe(document.body, { childList: true, subtree: true }); addEventListener('hashchange', later); later(); }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 
-return { init(o) { Object.assign(cfg, o || {}); if (o && o.toast) toast = o.toast; }, open, current, collect, place };
+return { init(o) { Object.assign(cfg, o || {}); if (o && o.toast) toast = o.toast; }, open, close, current, collect, place };
 })();

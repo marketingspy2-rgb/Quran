@@ -86,7 +86,7 @@ function nav(on) {
 }
 function renderHome() {
   const next = BY[st.last] || D[0];
-  let h = head('وش بتدرّس اليوم؟', 'وضع المعلم') + nav('');
+  let h = head('وش بتدرّس اليوم؟', 'وضع المعلم', '#sections/sighar') + nav('');
   if (!next) { host.innerHTML = h + '<p class="empty">ما فيه دروس للحين.</p>'; return; }
   h += `<a class="tc-next" href="#teacher/l/${next.s}"><span class="tc-next-art">${artSVG(next.s)}</span><span class="tc-next-shade"></span>
     <span class="tc-next-in"><span class="pill">${st.last ? 'آخر درس فتحته' : 'ابدأ من هنا'}</span><b>${esc(NAME[next.s])}</b><span>${esc(next.about)}</span>

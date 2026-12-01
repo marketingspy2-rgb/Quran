@@ -61,8 +61,8 @@ const Wonders = (() => {
     const done = seenN(W.items), frac = done / W.items.length;
     const savedN = Object.keys(st.saved).filter(id => byId[id]).length;
     $('wonders').innerHTML = `<div class="tabbed wn-home">
-      <header class="top"><div><p class="hello">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class="h-title">عجائب القرآن</h1></div>
-        <span class="wn-ring" aria-label="اكتشفت ${AR(done)} من ${AR(W.items.length)}"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${AR(done)}</b></span></header>
+      <header class="top"><div><a class="sec-back" href="#sections/asrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>الأقسام</a><p class="hello">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class="h-title">عجائب القرآن</h1></div>
+        <span class="wn-ring" aria-label="اكتشفت ${AR(done)} من ${AR(W.items.length)}"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${done ? AR(done) : '<small>جديد</small>'}</b></span></header>
       <a class="hero wn-hero" href="#wonders/${t.id}">${artSVG(c.art)}<span class="hero-shade"></span><span class="hero-in">
         <span class="pill">عجيبة اليوم · ${esc(c.short)}</span>
         <span class="hero-t">${esc(t.title)}</span><span class="hero-s">${esc(t.hook)}</span>
