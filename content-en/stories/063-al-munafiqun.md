@@ -4,7 +4,9 @@
 
 The story of a young boy who heard something, and repeated it, and nobody believed him. Until news came down from the heavens saying: the boy is telling the truth.
 
-In At-Taghabun you saw the great market. A Day when it's revealed who won and who got cheated. And you saw that wealth and children can be a trial. Now we're entering a surah that ends with almost the same words: {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. But before you reach that sentence, you'll see people who were cheated while they thought they were the cleverest people around.
+This surah ends with the words {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. But before you reach them, you'll see people who were cheated while they thought they were the cleverest people around.
+
+If you've come here from the story of At-Taghabun, you saw the great market there. A Day when it's revealed who won and who got cheated. And you saw that wealth and children can be a trial. Here are almost the same words.
 
 Let me start you off with the story. Because the whole surah came down because of it.
 

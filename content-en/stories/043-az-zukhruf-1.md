@@ -4,9 +4,11 @@
 
 ## The surah of gold
 
-At the end of Ad-Dukhan (The Smoke) we asked: how did Pharaoh, one single man, manage to get a whole people to walk behind him?
+How did Pharaoh, one single man, manage to get a whole people to walk behind him? The answer to that question is in this surah.
 
-The answer is in this surah. But the surah doesn't start with Pharaoh. It starts with something closer to us.
+If you've come here from the story of Ad-Dukhan (The Smoke), this is the question we stopped at, at its end.
+
+But the surah doesn't start with Pharaoh. It starts with something closer to us.
 
 First of all, its name. Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named Az-Zukhruf because *zukhruf*, which is gold, is mentioned in it, in the course of describing some of the passing pleasures of this world and comparing them with the lasting bliss of the Hereafter."
 

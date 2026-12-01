@@ -4,7 +4,9 @@
 
 A story about a joy that holds a farewell.
 
-In the surah you read before this one, Al-Masad (The Palm Fiber), the Prophet ﷺ stood on al-Safa and called out to his people, and his uncle Abu Lahab got up and said to him: "Is this what you gathered us for?" Back then the Muslims were few, and whoever became Muslim would hide it, afraid that anyone would find out.
+Let me take you back to the early days of Islam in Makkah. The Prophet ﷺ stood on al-Safa, a small hill next to the Ka'bah, and called out to his people, and his uncle Abu Lahab got up and said to him: "Is this what you gathered us for?" Back then the Muslims were few, and whoever became Muslim would hide it, afraid that anyone would find out.
+
+If you've come here from the story of Al-Masad (The Palm Fiber), you know this scene in full.
 
 Now let's walk more than twenty years forward, and see what became of this call that Abu Lahab mocked.
 

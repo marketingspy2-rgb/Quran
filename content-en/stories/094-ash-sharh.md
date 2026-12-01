@@ -4,7 +4,9 @@
 
 A story about a chest that was opened up.
 
-In At-Tin you saw that man was created in the best of stature. And this surah takes you to the most perfect human being, the Prophet ﷺ. Al-Biqa'i says that in it Allah mentions "the most perfect of His creation and what He perfected him with."
+This surah takes you to the most perfect human being, the Prophet ﷺ. Al-Biqa'i says that in it Allah mentions "the most perfect of His creation and what He perfected him with."
+
+If you've come here from the story of At-Tin, you saw there that man was created in the best of stature. Here is the most perfect of them all.
 
 And before we begin, imagine you're carrying something heavy on your back. So heavy you can feel your back creaking. And suddenly someone lifts it off you. That feeling is the heart of this surah.
 

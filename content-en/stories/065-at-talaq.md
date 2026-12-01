@@ -4,7 +4,9 @@
 
 The story of a home coming apart, and in the middle of all that hurt your Lord tells you: don't rush, something may change.
 
-In At-Tahrim you saw the home of the Prophet ﷺ, with jealousy in it, and a secret that got out, and reproach. But the home stayed. The two wives came back and repented, and the home regained its peace. Now we're entering another home. A home that didn't come back. A husband and wife who have reached the words "I divorce you."
+This surah takes you into a home that didn't come back. A husband and wife who have reached the words "I divorce you."
+
+If you've come here from the story of At-Tahrim, you saw the home of the Prophet ﷺ there, with jealousy in it, and a secret that got out, and reproach. But the home stayed. The two wives came back and repented, and the home regained its peace. Here is another home.
 
 Most people expect that a surah called At-Talaq (Divorce) will be nothing but dry rulings. Numbers, days and conditions. And it does have rulings. But if you read it calmly, you'll notice something strange. Behind almost every ruling there's a sentence about *taqwa*, being mindful of Allah and fearing Him. {{65:1|and fear Allah, your Lord}}. {{65:2|And whoever fears Allah - He will make for him a way out}}. {{65:4|And whoever fears Allah - He will make for him of his matter ease}}. {{65:5|and whoever fears Allah - He will remove for him his misdeeds}}. {{65:10|so fear Allah, O you of understanding}}. Five times, in a surah that is only twelve ayahs (verses) long.
 

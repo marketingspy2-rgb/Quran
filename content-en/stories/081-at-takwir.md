@@ -4,7 +4,9 @@
 
 A story about a morning that breathes.
 
-In Al-Infitar (The Breaking Apart) you heard that on the Day of Resurrection {{82:19|a soul will not possess for another soul [power to do] a thing}}. And you heard a hadith (a report of the Prophet's words) saying that whoever wants to see the Day of Resurrection as if it were right in front of him should read three surahs. You've read Al-Inshiqaq (The Splitting Open) and Al-Infitar. Now comes the third, which is actually the first one named in the hadith: {{81:1|When the sun is wrapped up [in darkness]}}. And Ibn 'Ashur says it is among the very first parts of the whole Qur'an to be revealed: "the seventh in the count of the revelation of the surahs of the Qur'an."
+There is a hadith (a report of the Prophet's words) saying that whoever wants to see the Day of Resurrection as if it were right in front of him should read three surahs: At-Takwir, Al-Infitar and Al-Inshiqaq. This surah is the first of them: {{81:1|When the sun is wrapped up [in darkness]}}. And Ibn 'Ashur says it is among the very first parts of the whole Qur'an to be revealed: "the seventh in the count of the revelation of the surahs of the Qur'an."
+
+If you've come here from the story of Al-Infitar (The Breaking Apart), you heard there that on the Day of Resurrection {{82:19|a soul will not possess for another soul [power to do] a thing}}, and you read Al-Inshiqaq (The Splitting Open) before it. So this is the third one left for you.
 
 And it begins with something no mind can picture:
 

@@ -4,7 +4,9 @@
 
 A story about a Day on which nothing stays hidden, and about nations far, far stronger than you who ended up like fallen palm trunks.
 
-In Al-Ma'arij you saw man as *halu'*, "anxious," living in the moment and seeing the Day of Resurrection as far away. And al-Biqa'i says that Al-Ma'arij pointed to the Resurrection having to happen because it came after a surah that named this Day "al-Haqqah," "as a reminder that it must come and there is no escaping it." And now we're going into that surah.
+This surah gives the Day of Resurrection a heavy name: "al-Haqqah," the Inevitable Reality. The Day that has to come.
+
+If you've come here from the story of Al-Ma'arij, you saw man there as *halu'*, "anxious," living in the moment and seeing the Day of Resurrection as far away. And al-Biqa'i says that Al-Ma'arij pointed to the Resurrection having to happen because it came after a surah that named this Day "al-Haqqah," "as a reminder that it must come and there is no escaping it." This is that surah.
 
 And the question that will walk with us: if everything in you were laid bare, what would show?
 

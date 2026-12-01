@@ -4,7 +4,9 @@
 
 A story about two roads.
 
-In Ad-Duha (The Morning Brightness) you heard Allah say to His Prophet ﷺ: {{93:5|And your Lord is going to give you, and you will be satisfied}}. Ad-Duha began with the day, and then the night. This surah is the other way round: it begins with the night, and then the day. And it ends with almost the same word: {{92:21|And he is going to be satisfied}}. But this time the promise isn't only for the Prophet. It's for anyone who walks a particular road.
+This surah begins with the night, and then the day, and it ends with a promise: {{92:21|And he is going to be satisfied}}.
+
+Its neighbor in the mushaf, Surah Ad-Duha (The Morning Brightness), is the other way round: it begins with the day, and then the night, and in it Allah says to His Prophet ﷺ: {{93:5|And your Lord is going to give you, and you will be satisfied}}. Almost the same word. But here the promise isn't only for the Prophet. It's for anyone who walks a particular road. If you've come here from the story of Ad-Duha, you've just heard that promise.
 
 {{92:1-2|By the night when it covers. And [by] the day when it appears}}.
 

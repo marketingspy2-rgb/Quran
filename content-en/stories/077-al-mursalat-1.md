@@ -4,7 +4,9 @@
 
 A story about one sentence that is repeated ten times, and each time it comes after a new proof.
 
-In Al-Fatihah (The Opening) you asked Allah {{1:6|Guide us to the straight path}}. In other words, you asked for the road. Now we're entering a new part of the Qur'an, the part before Juz' 'Amma, which people call Juz' Tabarak (the twenty-ninth part). And the first surah we'll read in it is Al-Mursalat (Those Sent Forth). It's a surah that asks a strange question: if the road is clear, and the proofs are right in front of you, why do some people deny?
+This surah asks a strange question: if the road is clear, and the proofs are right in front of you, why do some people deny?
+
+If you're reading in order, you've just come from Al-Fatihah (The Opening), where you asked Allah {{1:6|Guide us to the straight path}}. In other words, you asked for the road. Now we're entering a new part of the Qur'an, the part before Juz' 'Amma, which people call Juz' Tabarak (the twenty-ninth part). And Al-Mursalat (Those Sent Forth) is the first surah we'll read in it.
 
 Let me start with the story of how it came down, because it's a lovely story.
 

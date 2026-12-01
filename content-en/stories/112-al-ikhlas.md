@@ -4,7 +4,9 @@
 
 A story about one question: who is your Lord?
 
-In the two surahs you've read, An-Nas (Mankind) and Al-Falaq (The Daybreak), you were saying "I seek refuge in the Lord of...". You run to Allah and take shelter in Him. All right, but who is the One you're running to? This surah is the answer.
+Who is your Lord? If someone asked you that out of nowhere, what would you say? This surah is the answer, and the answer came from Allah Himself.
+
+If you've come here from the stories of An-Nas (Mankind) and Al-Falaq (The Daybreak), you were saying "I seek refuge in the Lord of..." in them. You run to Allah and take shelter in Him. All right, but who is the One you're running to? Here you'll find out.
 
 It is narrated that the idol-worshippers (mushrikun) in Makkah came to the Prophet ﷺ and said to him: "Tell us the lineage of your Lord." In other words: introduce Him to us, where is He from, who is His father and who is His son. Because they were used to every god they worshipped having a story and a family tree. And the answer came down: just four ayahs (verses).
 

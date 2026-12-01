@@ -4,7 +4,9 @@
 
 A story about a knock at the door.
 
-In At-Takathur you heard a warning that repeats: {{102:3-4|No! You are going to know. Then no! You are going to know}}. So when will we know? And what is it we'll know? This surah opens the door for you onto that Day.
+This surah opens the door for you onto the Day of Resurrection, the Day when everything is laid bare.
+
+If you've come here from the story of At-Takathur, you heard a warning there that repeats: {{102:3-4|No! You are going to know. Then no! You are going to know}}. So when will we know? And what is it we'll know? Here is the answer.
 
 Imagine you're asleep at night, and suddenly someone pounds on the door. Not a light tap. A knock that makes you jump up in fright. That is the meaning of the word the surah starts with:
 

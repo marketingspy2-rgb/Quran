@@ -4,11 +4,11 @@
 
 A story about a conversation that happens between you and your Lord, every day, and maybe you never noticed.
 
-You've finished Juz' 'Amma (the thirtieth and last part of the Qur'an). You started from An-Nas (Mankind), the last surah in the mushaf (the written copy of the Qur'an), and climbed up surah by surah until An-Naba' (The Great News). And the last thing you saw in An-Naba' was the scene of {{78:40|the Day when a man will observe what his hands have put forth}}. Now, before we carry on, we're going to stop at a surah you know better than any other. You recite it at least seventeen times a day, in every rak'ah (unit of prayer) of your prayers. Maybe you've been reciting it since you were little, and maybe sometimes you recite it while you're thinking about something else.
+There is a surah you know better than any other. You recite it at least seventeen times a day, in every rak'ah (unit of prayer) of your prayers. Maybe you've been reciting it since you were little, and maybe sometimes you recite it while you're thinking about something else.
 
 Al-Fatihah.
 
-And do you know what's remarkable? Your journey began from the last surah in the Qur'an, and now you're arriving at the first one. Al-Biqa'i, speaking about Surah An-Nas, says about the end of the Qur'an and its beginning: "So the last has joined up with the first." In other words, the Qur'an is like a circle: its end brings you back to its beginning.
+If you're reading in order, you've just finished Juz' 'Amma (the thirtieth and last part of the Qur'an). You started from An-Nas (Mankind), the last surah in the mushaf (the written copy of the Qur'an), and climbed up surah by surah until An-Naba' (The Great News), and the last thing you saw there was the scene of {{78:40|the Day when a man will observe what his hands have put forth}}. And do you know what's remarkable? Your journey began from the last surah in the Qur'an, and now you're arriving at the first one. Al-Biqa'i, speaking about Surah An-Nas, says about the end of the Qur'an and its beginning: "So the last has joined up with the first." In other words, the Qur'an is like a circle: its end brings you back to its beginning.
 
 The first question: why is it called Al-Fatihah, "the Opening"? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was called Al-Fatihah because it comes at the start of the Noble Qur'an, so the mushaf is opened with it, in writing, and in recitation in the prayers and elsewhere." In other words, it's a door. Anyone who opens the mushaf, the first thing they see is this surah. And anyone who prays, the first thing they recite after the opening *takbir* (saying "Allahu akbar," Allah is the Greatest) is this surah.
 

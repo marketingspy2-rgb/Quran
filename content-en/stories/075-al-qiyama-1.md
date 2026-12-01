@@ -4,7 +4,9 @@
 
 A story about a voice inside you that won't go quiet, and about your fingertips.
 
-In Surah Al-Insan (Man) you saw man from his beginning to his end: he was nothing, then he became a drop of fluid, and then he chooses: grateful or ungrateful. Now in Al-Qiyamah (The Resurrection), you'll see the same man, but from another angle. You'll see him trying to convince himself that there's nothing after death. And you'll see how the surah takes that idea apart, piece by piece.
+This surah shows you man trying to convince himself that there's nothing after death. And it shows you how that idea gets taken apart, piece by piece.
+
+If you've come here from the story of Surah Al-Insan (Man), you saw man there from his beginning to his end: he was nothing, then he became a drop of fluid, and then he chooses: grateful or ungrateful. Here is the same man, from another angle.
 
 The surah is Makkan. Ibn Kathir and al-Sa'di say: "It is Makkan." As for its name, al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named Al-Qiyamah because it opens with Allah's oath by the Day of Resurrection, to show its greatness and that it will certainly come to pass."
 

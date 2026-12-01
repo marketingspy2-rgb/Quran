@@ -4,7 +4,9 @@
 
 A story about two faces that both toiled.
 
-At the end of Al-Fajr (The Dawn) you heard a calm voice say to the reassured soul: {{89:28|Return to your Lord}}. This surah ends with the same idea, but for everyone: {{88:25|Indeed, to Us is their return}}, meaning their coming back to Us. And between its beginning and its end, you'll see people's faces on the day they return.
+This surah ends with the words {{88:25|Indeed, to Us is their return}}, meaning their coming back to Us. And between its beginning and its end, you'll see people's faces on the day they return.
+
+If you've come here from the story of Al-Fajr (The Dawn), you heard a calm voice at its end say to the reassured soul: {{89:28|Return to your Lord}}. Here is the same idea, but for everyone.
 
 It begins with a question:
 

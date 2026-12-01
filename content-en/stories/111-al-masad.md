@@ -4,7 +4,9 @@
 
 A story about an uncle who chose the other side.
 
-In the surah you read before this one, Al-Ikhlas (Sincerity), there was a man who loved {{112:1|Say, "He is Allah, [who is] One}} so much that Allah came to love him. This surah is about another man, closer to the Prophet than most people, who heard the very same call and chose to fight it.
+This surah is about a man who was close to the Prophet ﷺ, closer than most people. He heard his call from the very beginning, and chose to fight it.
+
+If you've come here from the story of Al-Ikhlas (Sincerity), there was a man there who loved {{112:1|Say, "He is Allah, [who is] One}} so much that Allah came to love him. Here is another man, who heard the very same call and chose the opposite.
 
 Let me take you back to the early days of Islam in Makkah. The command came to the Prophet ﷺ to warn the people closest to him. So he climbed al-Safa, a small hill next to the Ka'bah, and called out: "Ya sabahah!"
 

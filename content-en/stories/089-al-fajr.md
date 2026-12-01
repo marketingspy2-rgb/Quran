@@ -4,7 +4,9 @@
 
 A story about what true honor is.
 
-In Al-Balad (The City) you saw the difficult pass: freeing a slave, and feeding an orphan and a needy person on a day of hunger. And you saw the man who boasts: {{90:6|I have spent wealth in abundance}}. This surah comes back to the same people, the same orphan and needy person, and the same love of money. But it asks you a different question: when Allah gives you something, does that mean He has honored you?
+When Allah gives you something, does that mean He has honored you? And when He makes things tight for you, does that mean He has humiliated you? This surah asks you that question, and answers it.
+
+If you've come here from the story of Al-Balad (The City), you saw the difficult pass there: freeing a slave, and feeding an orphan and a needy person on a day of hunger. And you saw the man who boasts: {{90:6|I have spent wealth in abundance}}. This surah comes back to the same people, the same orphan and needy person, and the same love of money.
 
 And it begins with four oaths:
 

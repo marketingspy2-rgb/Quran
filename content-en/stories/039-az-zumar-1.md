@@ -6,7 +6,7 @@
 
 Surah Az-Zumar (The Groups) begins in the twenty-third juz' (one of the thirty parts of the Qur'an) and ends in the twenty-fourth. And our rule is that a surah split across two parts is written out in full in the juz' where it ends. So we'll write all of it here, from the first ayah (verse) to the last, in four episodes.
 
-Remember our thread in this juz'? The open door. Ghafir (The Forgiver) told us {{40:3|The forgiver of sin, acceptor of repentance}}, and it told us that the door closes when the punishment arrives. And Az-Zumar will give us the widest door in the whole Qur'an. But before the door, there is one condition. And that is what the surah begins with.
+Our thread in this juz' is the open door, the door of repentance. Surah Ghafir (The Forgiver), which comes right after it in the mushaf, begins with {{40:3|The forgiver of sin, acceptor of repentance}}, and tells us that the door closes when the punishment arrives. If you've read its story, you know this thread. And Az-Zumar will give us the widest door in the whole Qur'an. But before the door, there is one condition. And that is what the surah begins with.
 
 ## Why is it called Az-Zumar?
 

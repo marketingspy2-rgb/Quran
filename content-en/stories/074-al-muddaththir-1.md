@@ -4,9 +4,11 @@
 
 A story about a single word that changed history: "Arise." And about a man who thought, and thought, and then turned his back.
 
-In Al-Qiyamah (The Resurrection) you saw the Prophet ﷺ moving his lips quickly after Gabriel (Jibril), afraid that a word of the Qur'an would slip past him. Now we're going to go back a little. To the beginning of the story. To the moment when he was told for the first time: arise, and convey the message.
+This surah takes you back to the beginning of the story. To the moment when the Prophet ﷺ was told for the first time: arise, and convey the message.
 
-Remember Surah Al-'Alaq in Juz' 'Amma (the last thirtieth of the Qur'an)? The Prophet was in the cave of Hira', and Gabriel came down to him and said *iqra'*, "Read" (Saheeh International renders it "Recite"). And he went back home trembling, saying "Wrap me up." After that, the revelation stopped for a while. The scholars call it "the pause in revelation." And the Prophet didn't know: would Gabriel come back? Or was that it?
+If you've come here from the story of Al-Qiyamah (The Resurrection), you saw the Prophet ﷺ there moving his lips quickly after Gabriel (Jibril), afraid that a word of the Qur'an would slip past him. Here we go back a little.
+
+Let me take you back to Surah Al-'Alaq in Juz' 'Amma (the last thirtieth of the Qur'an), the first of the Qur'an to come down. The Prophet was in the cave of Hira', and Gabriel came down to him and said *iqra'*, "Read" (Saheeh International renders it "Recite"). And he went back home trembling, saying "Wrap me up." After that, the revelation stopped for a while. The scholars call it "the pause in revelation." And the Prophet didn't know: would Gabriel come back? Or was that it?
 
 Then one day, while the Prophet was walking, this happened. Let me let him tell it himself, because the hadith is in Sahih al-Bukhari and Sahih Muslim, as Ibn Kathir reports it. The Prophet ﷺ says: "While I was walking, I suddenly heard a voice from the sky. I raised my eyes toward the sky, and there was the angel who had come to me at Hira', sitting on a chair between the sky and the earth." Imagine it: he raises his head, and sees the same angel he saw in the cave, sitting between the sky and the earth.
 

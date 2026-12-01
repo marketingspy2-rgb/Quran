@@ -4,7 +4,9 @@
 
 The story of a man standing on the minbar (pulpit) giving a sermon, who suddenly looks out in front of him and sees the mosque almost empty.
 
-In Al-Munafiqun you saw people who said: {{63:7|Do not spend on those who are with the Messenger of Allah until they disband}}. In other words, they wanted people to scatter away from the Prophet ﷺ. And they didn't succeed. But in this surah you'll see something stranger. People really did scatter. Not because of the hypocrites. Because of a caravan.
+In this surah you'll see people scatter away from the Prophet ﷺ and leave him. Not because of an enemy. Because of a caravan.
+
+If you've come here from the story of Al-Munafiqun, you saw people there who said: {{63:7|Do not spend on those who are with the Messenger of Allah until they disband}}. In other words, they wanted people to scatter away from the Prophet. And they didn't succeed. Here people really did scatter, and not because of the hypocrites.
 
 But before the caravan, let's start from the beginning.
 

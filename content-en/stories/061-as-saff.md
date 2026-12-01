@@ -4,7 +4,9 @@
 
 A story about people who had a question, and were too shy to go to the Prophet ﷺ and ask him. So the answer came to them from above: a whole surah.
 
-In Al-Jumu'ah (Friday) you saw people standing in rows in the mosque, and then suddenly they went out to the caravan and left the Prophet ﷺ "standing." Al-Biqa'i says that Al-Jumu'ah came after As-Saff in the mushaf (the written copy of the Qur'an) to show you, with the clearest possible example, what "the rank" (*al-saff*) means. And now we reach As-Saff (The Ranks) itself. It's a surah about something very hard: making what you say match what you do.
+This surah is about something very hard: making what you say match what you do.
+
+If you've come here from the story of Al-Jumu'ah (Friday), you saw people there standing in rows in the mosque, and then suddenly they went out to the caravan and left the Prophet ﷺ "standing." Al-Biqa'i says that Al-Jumu'ah came after As-Saff (The Ranks) in the mushaf (the written copy of the Qur'an) to show you, with the clearest possible example, what "the rank" (*al-saff*) means.
 
 Let me start with the story, because it's a lovely one.
 

@@ -4,7 +4,9 @@
 
 A story about a man who counts his money.
 
-In Al-Fil (The Elephant) you saw a whole army, with its elephant and its weapons and its plan, turned into dry leaves thrown away. This surah brings the camera in close. There's no army here and no elephant. There's one man, in his *majlis*, the room where people sit together, laughing at people, and when he goes back home he sits and counts his money.
+This surah brings the camera in close on one man. In his *majlis*, the room where people sit together, he laughs at people, and when he goes back home he sits and counts his money.
+
+If you've come here from the story of Al-Fil (The Elephant), you saw a whole army there, with its elephant and its weapons and its plan, turned into dry leaves thrown away. There's no army here and no elephant. Just one man.
 
 The surah came down in Makkah, and Ibn 'Ashur says it is Makkan by agreement. And it is narrated that it came down about some of the leading men of Quraysh, who used to make fun of the Muslims and attack their reputation, to get them to leave Islam. But Ibn 'Ashur points out that the ruling is general, for everyone who has this trait, in any time.
 
