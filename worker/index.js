@@ -206,7 +206,7 @@ async function serveFile(req, env, path) {
   const story = /^(?:[a-z]{2}\/)?stories\/([a-z0-9-]+)\./.exec(key);
   if (story && effective(site).slugs.includes(story[1])) return new Response('not found', { status: 404, headers: { ...SEC, 'Cache-Control': 'no-store' } });
   let { value, metadata } = await env.APP.getWithMetadata('f:' + key, 'arrayBuffer');
-  if (!value && !/\.[a-z0-9]+$/i.test(key)) {
+  if (!value && (!/\.[a-z0-9]+$/i.test(key) || /^[a-z]{2}\/index\.html$/.test(key))) {
     // A page of a language edition (/en/..., /id/...) opens that edition's shell when it exists, else the Arabic one.
     if (shellKey !== 'index.html') ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = shellKey), 'arrayBuffer'));
     if (!value) ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = 'index.html'), 'arrayBuffer'));
