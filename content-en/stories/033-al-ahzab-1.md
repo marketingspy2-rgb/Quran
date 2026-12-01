@@ -4,9 +4,9 @@
 
 ## A surah with a whole city in it
 
-At the end of Saba' we said that Al-Ahzab (The Confederates) is an unusual surah. Now we'll see why.
+Al-Ahzab (The Confederates) is a little unusual among the surahs around it. We'll see why. If you've come here from the story of Saba', this is what we promised you at its end.
 
-Most of the surahs we've gone through in these parts of the Qur'an are Makkan. They speak to people who haven't believed yet, and ask them: who created you? Who provides for you? What will happen after death?
+Most of the surahs around it in these parts of the Qur'an are Makkan. They speak to people who haven't believed yet, and ask them: who created you? Who provides for you? What will happen after death?
 
 Al-Ahzab is Madinan. That means it came down after the Hijrah, the Prophet's emigration from Makkah to Madinah, when the Muslims had a society of their own, a city, homes, neighbors, and enemies all around them. So the surah doesn't only talk about faith; it talks about daily life: what to call your son, who inherits from whom, how to enter the house of the Prophet ﷺ, and what to do when an enemy stronger than you besieges you.
 

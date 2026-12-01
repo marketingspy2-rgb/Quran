@@ -4,7 +4,9 @@
 
 A story about a man wrapped in his garment at night, who was told: before you carry the load, arise and stand before your Lord.
 
-In Al-Muddaththir (The Cloaked One) you saw the Prophet ﷺ covered up, and told {{74:2|Arise and warn}}. Arise, and go to the people. Now we're going back a step, to the surah that comes before it in the mushaf (the written copy of the Qur'an). The same man, almost the same covering, but a different command.
+This surah opens with the Prophet ﷺ wrapped in his garment, and a command comes to him: rise in the night.
+
+Its neighbor in the mushaf (the written copy of the Qur'an), Surah Al-Muddaththir (The Cloaked One), opens with the same man, almost the same covering, but a different command: {{74:2|Arise and warn}}. Arise, and go to the people. If you've come here from its story, you've just seen that scene.
 
 Al-Sa'di says at the start of his tafsir (explanation) of Al-Muddaththir that "*al-muzzammil* and *al-muddaththir* have one meaning." *Al-muzzammil* means the one wrapped in his garment, and *al-muddaththir* means the one covered with his garment. And al-Sa'di goes on: "There, earlier, came the command to him to do the excellent acts of worship that benefit only himself," meaning in Al-Muzzammil, "and here He commanded him to proclaim the call openly." In other words, Al-Muzzammil is the inner beginning, and Al-Muddaththir is the outer step.
 

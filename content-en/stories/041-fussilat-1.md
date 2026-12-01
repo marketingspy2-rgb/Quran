@@ -2,11 +2,11 @@
 
 # Fussilat: Episode 1: 'Utbah listens
 
-## The last stop in this juz'
+## A surah across two parts
 
-We've reached the last surah on our journey through the twenty-fifth *juz'* (the Qur'an is divided into thirty parts of equal length). Surah Fussilat (Explained in Detail).
+Surah Fussilat (Explained in Detail) begins in the twenty-fourth *juz'* (the Qur'an is divided into thirty parts of equal length) and ends in the twenty-fifth. And we're going to read the whole of it here, so the story doesn't get cut in half.
 
-In fact it begins in the twenty-fourth juz' and ends in the twenty-fifth. But we're going to read the whole of it here, so the story doesn't get cut in half.
+If you're reading in order, this is the last surah on our journey through the twenty-fifth juz'.
 
 And its name? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named Fussilat because it opens with the ayah that points out that this Qur'an's verses have been detailed (*fussilat*)."
 

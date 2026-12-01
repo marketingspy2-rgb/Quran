@@ -10,7 +10,7 @@ Imagine you're walking into a big house, and the owner of the house is holding y
 
 And al-Biqa'i, in Nazm al-Durar, sums up the surah's purpose: "to show that He (the Exalted) is complete in power and knowledge, acts by His own choice, and is free of every trace of imperfection." And he says that the clearest thing in the surah pointing to this meaning is the matter of the bee. A tiny bee, building geometric houses and bringing out a drink that contains healing. Who taught her? We'll get to her in the third episode.
 
-And remember Surah Al-Isra' (The Night Journey), a little while ago? It began with *Subhana*, "Exalted is." And this surah, in its very first ayah: *Subhanahu*, "Exalted is He." The two sit side by side in the mushaf, the written copy of the Qur'an, and both open by declaring Allah free of every imperfection.
+Its neighbor in the mushaf, Surah Al-Isra' (The Night Journey), begins with *Subhana*, "Exalted is." And this surah, in its very first ayah: *Subhanahu*, "Exalted is He." The two sit side by side in the mushaf, the written copy of the Qur'an, and both open by declaring Allah free of every imperfection.
 
 ## The command of Allah is coming
 

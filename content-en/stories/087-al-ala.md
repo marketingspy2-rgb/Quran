@@ -4,7 +4,9 @@
 
 A story about words you say every day.
 
-In Al-Ghashiyah (The Overwhelming Event) you saw the Hereafter: one face that toiled and was humbled, and one face that toiled and was pleased. And at its end, Allah said to His Prophet ﷺ: {{88:21|So remind, [O Muhammad]; you are only a reminder}}. This surah is its sister. Al-Nu'man ibn Bashir says, as reported in Sahih Muslim, that the Prophet used to recite the two of them together at the two Eids and at Friday prayer. And here you'll learn something closer to home: what makes a person one of the pleased faces?
+On the Day of Resurrection there is one face that toiled and was humbled, and one face that toiled and was pleased. What makes a person one of the pleased faces? This surah brings the answer close to you.
+
+It is the sister of Surah Al-Ghashiyah (The Overwhelming Event). Al-Nu'man ibn Bashir says, as reported in Sahih Muslim, that the Prophet ﷺ used to recite the two of them together at the two Eids and at Friday prayer. If you've come here from the story of Al-Ghashiyah, you saw those two faces there, and at its end you heard Allah say to His Prophet: {{88:21|So remind, [O Muhammad]; you are only a reminder}}.
 
 It begins with a command:
 

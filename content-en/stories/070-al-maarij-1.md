@@ -4,9 +4,9 @@
 
 A story about a man who hurries the punishment on as if he's daring it, about a Day fifty thousand years long, and about people who want to sell off the very closest people to them just to save themselves.
 
-In Surah Nuh you saw Allah's prophet Noah (Nuh, peace be upon him), patient with his people for centuries. And al-Biqa'i says that Surah Nuh came after Al-Ma'arij to show "the completeness of the power over what was warned of at the end of Sa'ala." *Sa'ala*, "asked," is the other name of this surah, taken from its first word. In other words, Al-Ma'arij warns, and Nuh brings the example.
+In Makkah, a man from Quraysh, the tribe that ruled Makkah, hears the Prophet ﷺ talking about the punishment, and he laughs and says: go on, bring it. That is where this surah begins.
 
-Now take a step back. In Makkah, a man from Quraysh, the tribe that ruled Makkah, hears the Prophet ﷺ talking about the punishment, and he laughs and says: go on, bring it.
+If you've come here from the story of Surah Nuh, you saw Allah's prophet Noah (Nuh, peace be upon him) there, patient with his people for centuries. And al-Biqa'i says that Surah Nuh came after Al-Ma'arij to show "the completeness of the power over what was warned of at the end of Sa'ala." *Sa'ala*, "asked," is the other name of this surah, taken from its first word. In other words, Al-Ma'arij warns, and Nuh brings the example.
 
 And the question that will walk with us: why does a person see something as far away when it's actually near?
 

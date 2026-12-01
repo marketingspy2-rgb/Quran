@@ -4,7 +4,7 @@
 
 ## A complete story
 
-This surah is different from everything we've read so far.
+This surah is different from most of the surahs of the Qur'an.
 
 Most of the stories of the prophets come in pieces, spread over many surahs. The story of Moses (Musa) here, and the story of Noah (Nuh) there. But Joseph (Yusuf)? One long story, from beginning to end, in a single surah. And it isn't repeated anywhere else in the Qur'an.
 

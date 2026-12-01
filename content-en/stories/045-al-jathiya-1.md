@@ -4,9 +4,9 @@
 
 ## The same opening
 
-Last time, at the end of Surah Al-Ahqaf (The Wind-Curved Sand Dunes), we stopped at a question: who rules your heart?
+With this surah we begin our journey through the twenty-fifth *juz'* (the Qur'an is divided into thirty parts of equal length). And we're going through it in reverse, from its end to its beginning. So the first surah we open is Al-Jathiyah (The Kneeling).
 
-This is a new part of the Qur'an, the twenty-fifth *juz'* (the Qur'an is divided into thirty parts of equal length). And we're going through it in reverse, from its end to its beginning. So the first surah we open is Al-Jathiyah (The Kneeling).
+If you're reading in order, you stopped at the end of Surah Al-Ahqaf (The Wind-Curved Sand Dunes) at a question: who rules your heart?
 
 Listen to how it begins:
 

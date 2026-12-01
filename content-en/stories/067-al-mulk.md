@@ -4,9 +4,9 @@
 
 A story about a King in whose hand is everything, even the glass of water you drink. And about a single question for which Allah created death and life.
 
-In Al-Qalam (The Pen) you saw Quraysh, the tribe that ruled Makkah, saying of the Prophet ﷺ: "mad." And al-Biqa'i says Al-Qalam came to reveal "what was left vague" in an ayah near the end of the surah we're going into now: {{67:29|And you will [come to] know who it is that is in clear error}}. In other words, Al-Mulk poses the question before it closes, and Al-Qalam answers it.
+This surah is the first in the Juz' of Tabarak (the 29th of the Qur'an's thirty parts) in the mushaf (the written copy of the Qur'an), and the juz' takes its name from the surah's first word.
 
-This surah is the first of the Juz' of Tabarak (the 29th of the Qur'an's thirty parts) in the mushaf (the written copy of the Qur'an), and the last stop on our journey through it. We started from Al-Mursalat, walked backwards surah by surah, and now we've reached the beginning.
+If you're reading in order, it's the last stop on our journey through this juz'. We started from Al-Mursalat, walked backwards surah by surah, and now we've reached the beginning. You've just come from Al-Qalam (The Pen), where you saw Quraysh, the tribe that ruled Makkah, saying of the Prophet ﷺ: "mad." And al-Biqa'i says Al-Qalam came to reveal "what was left vague" in an ayah near the end of this surah: {{67:29|And you will [come to] know who it is that is in clear error}}. In other words, Al-Mulk poses the question before it closes, and Al-Qalam answers it.
 
 And the question that will walk with us: why are you here at all?
 

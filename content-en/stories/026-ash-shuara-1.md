@@ -12,7 +12,7 @@ Al-Biqa'i says that the aim of the surah is "that this Book makes clear in itsel
 
 Quraysh (the tribe that ruled Makkah) used to say about the Qur'an: it's poetry. And the whole surah is an answer: no, this isn't poetry. And at its end it compares the two for you.
 
-And do you remember the end of An-Naml? {{27:92|And to recite the Qur'an}}. And Ash-Shu'ara' begins with the same thing: {{26:2|These are the verses of the clear Book}}.
+Near the end of An-Naml, the surah right after it in the mushaf, comes {{27:92|And to recite the Qur'an}}. And Ash-Shu'ara' begins with the same thing: {{26:2|These are the verses of the clear Book}}.
 
 ## Perhaps you would kill yourself with grief
 

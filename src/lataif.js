@@ -297,6 +297,6 @@ function home(el) {
   el.innerHTML = `<span class="lt-home-ic">${I.spark}</span><span class="lt-home-in"><span class="lt-home-k">لطائف القرآن</span><span class="lt-home-t">ليش هالكلمة بالذات؟</span><span class="lt-home-s">${count(D.total)} تفتح لك معاني الآيات</span></span>${I.chev}`;
 }
 // Link shown on a surah's story cover, when that surah has notes.
-const chip = s => D.surahs[s - 1] ? `<a class="pill lt-chip" href="#lataif/s/${s}">${I.spark}${count(D.surahs[s - 1])}</a>` : '';
+const chip = s => D.surahs[s - 1] ? `<a class="pill lt-chip" href="#lataif/s/${s}">${I.spark}لطائف السورة · ${AR(D.surahs[s - 1])}</a>` : '';
 return { owns, show, home, chip };
 })();

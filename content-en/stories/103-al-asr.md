@@ -4,9 +4,11 @@
 
 A story about three ayahs that are enough.
 
-In Al-Humazah (The Backbiter) you saw a man who was losing: he laughs at people, counts his money, and thinks it will make him live forever. This surah widens the picture and tells you something frightening: it's not just that man. All people are losing. Except for certain people.
+This surah tells you something frightening: all people are losing. Except for certain people.
 
-And this surah is very short. Ibn 'Ashur says it's one of the three shortest surahs in the Qur'an, along with Al-Kawthar and An-Nasr. Remember them? We read them just a little while ago. Only three ayahs (verses). But look at what has been said about it.
+If you've just read the story of Al-Humazah (The Backbiter), you saw a man there who was losing: he laughs at people, counts his money, and thinks it will make him live forever. This surah widens the picture: it's not just that man.
+
+And this surah is very short. Ibn 'Ashur says it's one of the three shortest surahs in the Qur'an, along with Al-Kawthar and An-Nasr. Only three ayahs (verses). But look at what has been said about it.
 
 It's reported that when one of the Companions, the people who lived alongside the Prophet ﷺ, met his friend, the two of them wouldn't part, as Ibn Kathir reports from al-Tabarani, "except after one of them had recited Surah Al-'Asr to the other," and then they would say salam, the greeting of peace, to each other and go on their way.
 

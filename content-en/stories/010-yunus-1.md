@@ -4,7 +4,7 @@
 
 ## A surah named after a people who were saved
 
-In all the surahs before this one, the peoples deny their messengers and are destroyed. Noah (Nuh), 'Aad, Thamud, the people of Lot (Lut), Madyan, and Pharaoh.
+In many surahs of the Qur'an, the peoples deny their messengers and are destroyed. Noah (Nuh), 'Aad, Thamud, the people of Lot (Lut), Madyan, and Pharaoh.
 
 But this surah is named after a prophet whose people were saved.
 
