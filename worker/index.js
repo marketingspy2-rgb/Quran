@@ -8,7 +8,10 @@
 //   POST /api/unlock hands out only for the right PIN (secret EDITOR_PIN). The PIN never reaches
 //   the browser's storage, only the token does.
 // - Teacher accounts, kits and the virtual class: worker/class.js (D1 binding DB, optional).
-// Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
+// - The «تواصل معنا» form: POST /api/contact keeps each message in KV ("msg:<time>-<id>", read by the admin Worker's
+//   /messages page) and, once RESEND_API_KEY + CONTACT_TO are set, also emails it. The address lives only in that
+//   secret: it never reaches the page.
+// Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional), RESEND_API_KEY + CONTACT_TO (optional).
 
 import { classApi } from './class.js';
 
@@ -107,7 +110,48 @@ async function api(req, env, url) {
     await env.APP.put('notes', JSON.stringify(doc));
     return json({ ok: true, note, v: doc.v });
   }
+  if (p === '/api/contact' && req.method === 'POST') return contact(req, env);
   return json({ error: 'not found' }, 404);
+}
+
+// ---------- contact form ----------
+const EMAIL = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[a-z]{2,24}$/i;
+const CONTACT_KINDS = ['note', 'error', 'idea', 'other'];
+export function cleanMessage(b) {
+  const s = (v, max) => typeof v === 'string' ? v.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max) : '';
+  const m = { name: s(b.name, 80), email: s(b.email, 200), kind: CONTACT_KINDS.includes(b.kind) ? b.kind : 'other', text: s(b.text, 4000), page: s(b.page, 200), lang: b.lang === 'en' ? 'en' : 'ar' };
+  if (m.text.length < 5) return { error: 'text' };
+  if (m.email && !EMAIL.test(m.email)) return { error: 'email' };
+  return { m };
+}
+async function contact(req, env) {
+  let b = {}; try { b = await req.json(); } catch (e) {}
+  // Bots fill the hidden field, or send faster than a person can type: pretend it worked and keep nothing.
+  if (b.website || (typeof b.ms === 'number' && b.ms < 2500)) return json({ ok: true });
+  const { m, error } = cleanMessage(b);
+  if (error) return json({ error }, 400);
+  const ip = req.headers.get('CF-Connecting-IP') || 'local';
+  const rk = 'rc:' + (await hmac('contact-ip', ip)).slice(0, 16);
+  const n = +(await env.APP.get(rk) || 0);
+  if (n >= 5) return json({ error: 'wait' }, 429);
+  await env.APP.put(rk, String(n + 1), { expirationTtl: 3600 });
+  const at = new Date().toISOString();
+  const id = at.replace(/[-:.TZ]/g, '') + '-' + crypto.randomUUID().slice(0, 8);
+  await env.APP.put('msg:' + id, JSON.stringify({ ...m, at }), { expirationTtl: 60 * 60 * 24 * 365 });
+  let mailed = false;
+  if (env.RESEND_API_KEY && env.CONTACT_TO) {
+    try {
+      const kinds = { note: 'ملاحظة على المحتوى', error: 'خطأ', idea: 'فكرة', other: 'رسالة' };
+      const text = `${kinds[m.kind]} من ${m.name || 'زائر'}${m.email ? ' <' + m.email + '>' : ''}\nالصفحة: ${m.page || '-'} · اللغة: ${m.lang}\n\n${m.text}`;
+      const r = await fetch('https://api.resend.com/emails', {
+        method: 'POST', headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ from: env.CONTACT_FROM || 'قصص السور <onboarding@resend.dev>', to: [env.CONTACT_TO], subject: `قصص السور: ${kinds[m.kind]}${m.name ? ' من ' + m.name : ''}`, text, ...(m.email ? { reply_to: m.email } : {}) }),
+      });
+      mailed = r.ok;
+      if (!r.ok) console.log(JSON.stringify({ contactMail: r.status }));
+    } catch (e) { console.log(JSON.stringify({ contactMail: 'error' })); }
+  }
+  return json({ ok: true, mailed });
 }
 // Compare without leaking length or content through timing.
 async function safeEqHash(a, b) { return safeEq(await hmac('pin-compare', a), await hmac('pin-compare', b)); }
