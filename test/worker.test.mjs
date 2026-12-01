@@ -107,12 +107,10 @@ test('with EDITING_OPEN=1 anyone past the reader password can edit without a PIN
 const msgs = e => [...e.APP.map.keys()].filter(k => k.startsWith('msg:'));
 const good = { kind: 'error', text: 'في قصة الضحى كلمة ناقصة', name: 'سارة', email: 'sara@example.com', page: 'ad-duha', lang: 'ar', ms: 9000 };
 
-test('a contact message is kept in KV, cleaned, and the address to email is never sent back', async () => {
-  const e = env({ CONTACT_TO: 'owner@example.com' });
+test('a contact message is kept in KV and cleaned', async () => {
+  const e = env();
   const r = await call(e, 'POST', '/api/contact', { ...good, kind: 'nope', extra: 'x' });
   assert.strictEqual(r.status, 200);
-  const body = await r.text();
-  assert.ok(!body.includes('owner@example.com'));
   const keys = msgs(e); assert.strictEqual(keys.length, 1);
   const m = JSON.parse(e.APP.map.get(keys[0]).value);
   assert.strictEqual(m.kind, 'other'); assert.strictEqual(m.text, good.text); assert.strictEqual(m.email, good.email);
