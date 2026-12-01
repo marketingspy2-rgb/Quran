@@ -16,12 +16,13 @@ export function memoryKV(dir) {
     const buf = fs.readFileSync(f);
     return { value: buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength), metadata: { t: TYPES[path.extname(f)] || 'application/octet-stream', h: String(fs.statSync(f).mtimeMs) } };
   };
-  const as = (v, type) => v == null ? null : type === 'json' ? JSON.parse(typeof v === 'string' ? v : new TextDecoder().decode(v)) : type === 'arrayBuffer' ? (typeof v === 'string' ? new TextEncoder().encode(v).buffer : v) : (typeof v === 'string' ? v : new TextDecoder().decode(v));
+  const as = (v, type) => (type = type && typeof type === 'object' ? type.type : type, v == null) ? null : type === 'json' ? JSON.parse(typeof v === 'string' ? v : new TextDecoder().decode(v)) : type === 'arrayBuffer' ? (typeof v === 'string' ? new TextEncoder().encode(v).buffer : v) : (typeof v === 'string' ? v : new TextDecoder().decode(v));
   return {
     map: m,
     async get(k, type) { const e = m.get(k) || file(k); return e ? as(e.value, type) : null; },
     async getWithMetadata(k, type) { const e = m.get(k) || file(k); return e ? { value: as(e.value, type), metadata: e.metadata || null } : { value: null, metadata: null }; },
     async put(k, value, opts = {}) { m.set(k, { value, metadata: opts.metadata || null }); },
+    async list({ prefix = '' } = {}) { return { keys: [...m.keys()].filter(k => k.startsWith(prefix)).sort().map(name => ({ name, metadata: m.get(name).metadata })), list_complete: true }; },
     async delete(k) { m.delete(k); },
   };
 }

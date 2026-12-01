@@ -1,0 +1,20 @@
+/* Platform settings from the control panel (src/platform.js): the home banner, the coming-soon badges and screen. */
+.site-banner{display:flex;align-items:flex-start;gap:10px;margin:0 0 16px;padding:14px 16px;border-radius:var(--r-md);background:color-mix(in srgb,var(--brand) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--brand) 22%,transparent);animation:siteIn .35s ease both}
+.site-banner.tone-calm{background:var(--surface);border-color:var(--line)}
+.site-banner.tone-warn{background:color-mix(in srgb,#E8A400 16%,var(--surface));border-color:color-mix(in srgb,#E8A400 34%,transparent)}
+.site-banner p{margin:0;flex:1;font-size:15px;line-height:1.8}
+.site-banner a{color:var(--brand-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.site-x{border:0;background:transparent;font-size:22px;line-height:1;padding:2px 6px;color:var(--soft);border-radius:8px}
+@keyframes siteIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.site-banner{animation:none}}
+
+.site-soon{display:inline-block;align-self:flex-start;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;margin-bottom:6px;backdrop-filter:blur(6px)}
+.sec-card.is-soon .sec-art{filter:grayscale(.65) opacity(.75)}
+.site-soonpage{text-align:center;max-width:28rem;margin:12vh auto 0;padding:0 8px}
+.site-soonpage h1{font-family:var(--display);font-size:28px;margin:10px 0 8px}
+.site-soonpage p{color:var(--soft);line-height:1.9;margin:0 0 24px}
+.site-soonpage .btn{margin:4px}
+.site-soonic{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:22px;background:var(--hl);color:var(--brand-ink);font-size:28px;animation:siteBreath 3.2s ease-in-out infinite}
+@keyframes siteBreath{50%{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.site-soonic{animation:none}}
+

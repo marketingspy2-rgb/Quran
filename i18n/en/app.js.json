@@ -504,8 +504,8 @@
 "${ICON.back}All sections</a>"
 ],
 [
-"`<div><p class=\"hello\">${AR(HUB.length)} قسم في ستة أبواب. اختر باب وادخل</p><h1 class=\"h-title\">الأقسام</h1></div>`",
-"`<div><p class=\"hello\">${HUB.length} sections behind six doors. Pick one and step in</p><h1 class=\"h-title\">Sections</h1></div>`"
+"`<div><p class=\"hello\">${AR(HUB.length)} قسم في ${AR(DOORS.filter(d => d[3].length).length)} أبواب. اختر باب وادخل</p><h1 class=\"h-title\">الأقسام</h1></div>`",
+"`<div><p class=\"hello\">${HUB.length} sections behind ${DOORS.filter(d => d[3].length).length} doors. Pick one and step in</p><h1 class=\"h-title\">Sections</h1></div>`"
 ],
 [
 "<span class=\"door-n\">${AR(d[3].length)}</span>",

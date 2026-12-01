@@ -130,6 +130,8 @@ const PATH = [
   ['#duas/e/ihdina-assirat', 'اهدنا الصراط المستقيم', 'دعاء تقوله كل يوم'],
   ['#tadabbur/d/1', 'تدبّر اليوم', 'آية، وعمل صغير تسويه'],
 ];
+// Steps that lead to a section or story the admin closed are left out.
+for (let i = PATH.length - 1; i >= 0; i--) if (PLATFORM.blocked(PATH[i][0])) PATH.splice(i, 1);
 const pathDone = () => PATH.filter(([u]) => st.path && st.path[u]).length;
 function trackPath(h) {
   const u = '#' + h;
@@ -150,6 +152,7 @@ function pathCard() {
 // ---------- home ----------
 function renderHome() {
   $('hello').textContent = hello();
+  PLATFORM.banner($('siteBanner'));
   const sk = streak();
   $('streak').className = 'streak' + (sk ? '' : ' off');
   $('streak').innerHTML = ICON.flame + (sk ? AR(sk) + (sk === 1 ? ' يوم' : sk === 2 ? ' يومين' : sk <= 10 ? ' أيام' : ' يوم') : '');
@@ -283,7 +286,7 @@ function renderLibrary() {
   loadAll().then(rows => {
     if (my !== searchTok) return;
     const name = Object.fromEntries([...EXTRA.hub.map(x => [x.id, x.t]), ...HUB.map(x => [x.h, x.t])]);
-    const hits = rows.map(r => [r, match(q, r.h)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+    const hits = rows.filter(r => !PLATFORM.blocked(r.u)).map(r => [r, match(q, r.h)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
     const top = hits.slice(0, 40);
     const rowsHtml = top.map(r => `<a class="qa-row" href="${esc(r.u)}"><span><b>${esc(r.t)}</b><small>${[name[r.sec], r.s].filter(Boolean).map(esc).join(' · ')}</small></span></a>`).join('');
     out.innerHTML = (secHits.length ? `<h2 class="grp">من الأقسام</h2><div class="qa-list">${secHits.join('')}</div>` : '')
@@ -1132,6 +1135,8 @@ const SECTIONS = [
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
   { views: ['site'], route: h => SITE.owns(h) && 'site', show: (v, h) => { if (v === 'site') SITE.show(h, { confetti }); }, deep: () => false },
   { views: ['extra'], route: h => EXTRA.owns(h) && 'extra', show: (v, h) => { if (v === 'extra') EXTRA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'extra' && EXTRA.deep(h) },
+  // «Coming soon» for a section or story the admin closed from the control panel (src/platform.js); route() sends them here.
+  { views: ['soon'], route: () => null, show: (v, h) => { if (v === 'soon') PLATFORM.soon($('soon'), h, nameOf[PLATFORM.secOf(h)]); }, deep: () => false },
 ].filter(Boolean);
 // The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
 const HUB = [
@@ -1144,6 +1149,10 @@ const HUB = [
   { h: 'lataif', t: 'لطائف القرآن', s: 'ليش هالكلمة بالذات؟ معاني تفتح لك الآية', art: 36 },
   ...EXTRA.hub.filter(x => !x.ulum).map(x => ({ h: x.id, t: x.t, s: x.s, art: x.art })),
 ];
+// Titles of every section, also the ones the admin hid (the «coming soon» screen names them).
+const nameOf = Object.fromEntries(HUB.map(x => [x.h, x.t]));
+// Sections the admin turned off leave the list (a «قريبًا» one stays, with its badge).
+for (let i = HUB.length - 1; i >= 0; i--) if (PLATFORM.state(HUB[i].h) === 'off') HUB.splice(i, 1);
 { const own = document.querySelector('#tabs a[data-tab="prophets"]'); if (own) own.remove(); }
 // The sections screen opens on six doors; each door holds a few sections. A section a door doesn't name (a new one)
 // lands in «موضوعات وعلوم». #sections/<door> shows one door.
@@ -1161,7 +1170,10 @@ const byH = Object.fromEntries(HUB.map(x => [x.h, x]));
   const rest = HUB.filter(x => !used.has(x.h)).map(x => x.h);
   DOORS.find(d => d[0] === 'ulum')[3].push(...rest);
   DOORS.forEach(d => { d[3] = d[3].filter(h => byH[h]); });
+  PLATFORM.arrange(DOORS);
 }
+// With every section closed, the «الأقسام» tab and the home link to it go too.
+if (!HUB.length) document.querySelectorAll('#tabs a[data-tab="sections"], .home-more a[href="#sections"]').forEach(a => a.remove());
 // A section's own «back to sections» link goes back to the door it lives in, not the top of the list.
 const doorOf = h => { const sec = h.split('/')[0]; const d = DOORS.find(x => x[3].includes(sec)); return d ? 'sections/' + d[0] : null; };
 document.addEventListener('click', e => {
@@ -1180,7 +1192,7 @@ function backToDoor(el, h) {
   };
   put(); requestAnimationFrame(put); setTimeout(put, 700); setTimeout(put, 1800);
 }
-const secCard = (x, big) => `<a class="sec-card${big ? '' : ' small'}" href="#${x.h}"><span class="sec-art">${artSVG(x.art, 'sec-' + x.h)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`;
+const secCard = (x, big) => `<a class="sec-card${big ? '' : ' small'}${PLATFORM.state(x.h) === 'soon' ? ' site-keep is-soon' : ''}" href="#${x.h}"><span class="sec-art">${artSVG(x.art, 'sec-' + x.h)}</span><span class="sec-in">${PLATFORM.badge(x.h)}<span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`;
 function renderSections(h) {
   const door = DOORS.find(d => 'sections/' + d[0] === h);
   const head = $('sections').querySelector('.top');
@@ -1189,7 +1201,7 @@ function renderSections(h) {
     $('secGrid').innerHTML = `<div class="sec-row">${door[3].map((k, i) => secCard(byH[k], i === 0)).join('')}</div>`;
     return;
   }
-  head.innerHTML = `<div><p class="hello">${AR(HUB.length)} قسم في ستة أبواب. اختر باب وادخل</p><h1 class="h-title">الأقسام</h1></div>`;
+  head.innerHTML = `<div><p class="hello">${AR(HUB.length)} قسم في ${AR(DOORS.filter(d => d[3].length).length)} أبواب. اختر باب وادخل</p><h1 class="h-title">الأقسام</h1></div>`;
   $('secGrid').innerHTML = `<div class="door-list">${DOORS.filter(d => d[3].length).map(d => {
     const lead = byH[d[3][0]];
     return `<a class="door" href="#sections/${d[0]}"><span class="door-art">${artSVG(lead.art, 'sec-' + lead.h)}</span><span class="door-in"><b>${d[1]}</b><small>${d[2]}</small><span class="door-names">${d[3].map(k => byH[k].t).join(' · ')}</span></span><span class="door-n">${AR(d[3].length)}</span></a>`;
@@ -1200,6 +1212,7 @@ const scrollMem = { home: 0, library: 0, journey: 0, sections: 0, prophets: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
+  if (PLATFORM.blocked(h)) return 'soon';
   if (h === 'home' || h === 'library' || h === 'journey' || h === 'sections') return h;
   if (h.startsWith('sections/')) return 'sections';
   for (const x of SECTIONS) { const v = x.route(h); if (v) return v; }
@@ -1239,7 +1252,7 @@ function show() {
   if (byH[h] && v !== 'read') backToDoor(el, h);
   RIHLA.track(h);
   trackPath(h);
-  { const tab = v === 'sections' || (v !== 'site' && SECTIONS.some(x => x.views.includes(v))) ? 'sections' : v;
+  { const tab = v === 'sections' || (v !== 'site' && v !== 'soon' && SECTIONS.some(x => x.views.includes(v))) ? 'sections' : v;
     document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab)); }
   if (SECTIONS.some(x => x.views.includes(v)) && !st.seen) { st.seen = true; save(); }
   applyEditing();

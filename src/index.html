@@ -13,6 +13,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="قصص السور">
 <link rel="manifest" href="manifest.webmanifest">
+<script>/* platform settings from the control panel, put here by the Worker as the page is served */var SITE_CFG=null;</script>
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='en'&&!/edit/.test(location.hash))location.replace('en/index.html'+location.hash)}catch(e){}</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
@@ -48,6 +49,7 @@
     <div><p class="hello" id="hello"></p><h1 class="h-title">قصص السور</h1></div>
     <div class="top-acts"><a class="lang-sw" href="en/index.html" lang="en" hreflang="en" data-lang="en">English</a><a class="streak" href="#journey" id="streak" aria-label="رحلتي"></a></div>
   </header>
+  <div id="siteBanner" hidden></div>
   <div id="rhHome"></div>
   <a class="hero" id="hero" href="#"></a>
   <div id="rhNeed"></div>
@@ -101,6 +103,9 @@
 
 <!-- the basic pages (من نحن، الخصوصية...): drawn by src/site.js -->
 <section class="view tabbed" id="site" hidden></section>
+
+<!-- «coming soon» for what the admin closed from the control panel: drawn by src/platform.js -->
+<section class="view tabbed" id="soon" hidden></section>
 
 <!-- ركن الصغار: drawn by src/kids.js -->
 <section class="view" id="kids" hidden></section>
