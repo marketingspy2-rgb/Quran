@@ -8,14 +8,13 @@
 //   POST /api/unlock hands out only for the right PIN (secret EDITOR_PIN). The PIN never reaches
 //   the browser's storage, only the token does.
 // - Teacher accounts, kits and the virtual class: worker/class.js (D1 binding DB, optional).
-// - The «تواصل معنا» form: POST /api/contact keeps each message in KV ("msg:<time>-<id>", read by the admin Worker's
-//   /messages page) and, once RESEND_API_KEY + CONTACT_TO are set, also emails it. The address lives only in that
-//   secret: it never reaches the page.
+// - The «تواصل معنا» form: POST /api/contact keeps each message in KV ("msg:<time>-<id>"); they are read only on the
+//   admin Worker's /messages page and the control panel (no email).
 // - Platform settings (KV key "site"), written by the admin control panel (qisas-admin /api/control): which sections
 //   show, hide or say «قريبًا», their order, hidden surahs, a home banner, and editing without the PIN. They are put into
 //   every index.html as it is served (var SITE_CFG=...), so the app opens already right. Story files of a hidden surah
 //   answer 404. A section or surah given an opening time opens by itself once it passes.
-// Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional), RESEND_API_KEY + CONTACT_TO (optional).
+// Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
 
 import { classApi } from './class.js';
 
@@ -173,20 +172,7 @@ async function contact(req, env) {
   const at = new Date().toISOString();
   const id = at.replace(/[-:.TZ]/g, '') + '-' + crypto.randomUUID().slice(0, 8);
   await env.APP.put('msg:' + id, JSON.stringify({ ...m, at }), { expirationTtl: 60 * 60 * 24 * 365 });
-  let mailed = false;
-  if (env.RESEND_API_KEY && env.CONTACT_TO) {
-    try {
-      const kinds = { note: 'ملاحظة على المحتوى', error: 'خطأ', idea: 'فكرة', other: 'رسالة' };
-      const text = `${kinds[m.kind]} من ${m.name || 'زائر'}${m.email ? ' <' + m.email + '>' : ''}\nالصفحة: ${m.page || '-'} · اللغة: ${m.lang}\n\n${m.text}`;
-      const r = await fetch('https://api.resend.com/emails', {
-        method: 'POST', headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ from: env.CONTACT_FROM || 'قصص السور <onboarding@resend.dev>', to: [env.CONTACT_TO], subject: `قصص السور: ${kinds[m.kind]}${m.name ? ' من ' + m.name : ''}`, text, ...(m.email ? { reply_to: m.email } : {}) }),
-      });
-      mailed = r.ok;
-      if (!r.ok) console.log(JSON.stringify({ contactMail: r.status }));
-    } catch (e) { console.log(JSON.stringify({ contactMail: 'error' })); }
-  }
-  return json({ ok: true, mailed });
+  return json({ ok: true });
 }
 // Compare without leaking length or content through timing.
 async function safeEqHash(a, b) { return safeEq(await hmac('pin-compare', a), await hmac('pin-compare', b)); }
