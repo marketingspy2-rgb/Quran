@@ -6,7 +6,7 @@ A story about horses running in the dark.
 
 This surah starts with a sound. The sound of horses' hooves, running.
 
-If you've come here from the story of Al-Qari'ah, you've just seen people like bewildered moths, and mountains like cotton blowing away. And you'd expect the surah after it to carry on with the same scene. But no. Al-'Adiyat starts with something completely different.
+If you've just read the story of Al-Qari'ah, you've just seen people like bewildered moths, and mountains like cotton blowing away. And you'd expect the surah after it to carry on with the same scene. But no. Al-'Adiyat starts with something completely different.
 
 Listen:
 

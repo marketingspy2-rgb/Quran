@@ -6,7 +6,7 @@ A story about a man they called mad, whom Allah answered for with an oath. And a
 
 Quraysh, the tribe that ruled Makkah, used to say about the Prophet ﷺ: a poet, a soothsayer. And the Qur'an answered them. This surah is entirely an answer to a third word they used to say about him: mad.
 
-If you've come here from the story of Al-Haqqah, you saw a story there narrated about 'Umar ibn al-Khattab (may Allah be pleased with him): that he heard the Prophet ﷺ reciting and said to himself: a poet, a soothsayer. And we said there that its chain is weak. But what is certain is that Quraysh used to say these words.
+Coming from the story of Al-Haqqah? You saw a story there narrated about 'Umar ibn al-Khattab (may Allah be pleased with him): that he heard the Prophet ﷺ reciting and said to himself: a poet, a soothsayer. And we said there that its chain is weak. But what is certain is that Quraysh used to say these words.
 
 And the question that will walk with us: who is really the mad one?
 

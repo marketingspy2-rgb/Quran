@@ -6,7 +6,7 @@ A story about a small scale.
 
 Where is the record of your deeds kept? And what gets written in it in the first place? This surah answers you.
 
-If you've come here from the story of Al-Inshiqaq (The Splitting Open), you saw that record there on the Day of Resurrection: one person takes it in his right hand, and another takes it from behind his back.
+If you've just read the story of Al-Inshiqaq (The Splitting Open), you saw that record there on the Day of Resurrection: one person takes it in his right hand, and another takes it from behind his back.
 
 And the surah begins with something you'd never expect. Not with disbelief, not with murder. It begins with a scale.
 

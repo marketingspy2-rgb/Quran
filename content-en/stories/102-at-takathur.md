@@ -6,7 +6,7 @@ A story about a race with no finish line.
 
 Why do most people know the right road, and still not walk it?
 
-If you've come here from the story of Al-'Asr, you saw there that time is your capital, and that all people are losing except those who have four qualities. In other words, the road is clear.
+Coming from the story of Al-'Asr? You saw there that time is your capital, and that all people are losing except those who have four qualities. In other words, the road is clear.
 
 This surah answers with one word, the very first word in it:
 

@@ -6,7 +6,7 @@ A story about a time when you were nothing, a time when you'll be in a bliss you
 
 This surah shows you the people the Qur'an calls *al-abrar*, the righteous: who they are, what they used to do in this world, and where they will end up.
 
-If you've come here from the story of Al-Mursalat (Those Sent Forth), you saw "the righteous" there among "shades and springs" in just two lines, and then the surah went back to the deniers. Here the picture opens up completely.
+If you've just read the story of Al-Mursalat (Those Sent Forth), you saw "the righteous" there among "shades and springs" in just two lines, and then the surah went back to the deniers. Here the picture opens up completely.
 
 But first, something you may already know: the Prophet ﷺ used to recite this surah every week. Ibn Kathir mentions that in Sahih Muslim, from Ibn 'Abbas, "the Messenger of Allah ﷺ used to recite in the dawn prayer on Friday *Alif Lam Mim Tanzil* (Surah As-Sajdah) and {{76:1|Has there [not] come upon man}}." In other words, every Friday, at Fajr (the dawn prayer), the Companions heard this surah. And maybe you've heard it in your own mosque on a Friday too, without noticing.
 

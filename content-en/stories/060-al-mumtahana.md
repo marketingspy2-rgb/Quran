@@ -6,7 +6,7 @@ A story about a secret letter, hidden in a woman's hair, on the back of a camel,
 
 This surah opens with a hard moment: a Companion, one of the best of the believers, shifts a little out of his place. And it asks you a question that stays with you to its end: whom do you disown, and whom do you stand with?
 
-If you've come here from the story of As-Saff (The Ranks), you saw the believers there {{61:4|as though they are a [single] structure joined firmly}}. Every brick pressed tight against the one next to it. Here you'll see what happens when one brick, one of the strongest bricks of all, shifts out of its place. Al-Biqa'i says that As-Saff came after Al-Mumtahanah (The Woman to Be Examined) in the mushaf (the written copy of the Qur'an) so that Al-Mumtahanah tells you whom to disown, and As-Saff tells you whom to stand with.
+If you've just read the story of As-Saff (The Ranks), you saw the believers there {{61:4|as though they are a [single] structure joined firmly}}. Every brick pressed tight against the one next to it. Here you'll see what happens when one brick, one of the strongest bricks of all, slips out of line. Al-Biqa'i says that As-Saff came after Al-Mumtahanah (The Woman to Be Examined) in the mushaf (the written copy of the Qur'an) so that Al-Mumtahanah tells you whom to disown, and As-Saff tells you whom to stand with.
 
 Let me start with the story. Al-Sa'di says: "Many of the scholars of tafsir, may Allah have mercy on them, mentioned that the reason these noble ayahs came down was the story of Hatib ibn Abi Balta'ah." (Tafsir means explanation of the Qur'an, and an ayah is a verse.)
 

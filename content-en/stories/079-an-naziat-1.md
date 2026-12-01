@@ -6,7 +6,7 @@ A story about two men who strive.
 
 In this surah you'll see a man who "strives," but strives away from the truth. And the question that will walk with you: what makes one person strive toward the truth, and another strive away from it?
 
-If you've come here from the story of 'Abasa (He Frowned), you saw a blind man there who came to the Prophet ﷺ {{80:8-9|striving [for knowledge] While he fears [Allah]}}. And al-Biqa'i says 'Abasa came to explain an ayah (verse) at the end of this surah: {{79:45|You are only a warner for those who fear it}}. So now we're going back to the root.
+Coming from the story of 'Abasa (He Frowned)? You saw a blind man there who came to the Prophet ﷺ {{80:8-9|striving [for knowledge] While he fears [Allah]}}. And al-Biqa'i says 'Abasa came to explain an ayah (verse) at the end of this surah: {{79:45|You are only a warner for those who fear it}}. So now we're going back to the root.
 
 The surah opens with a strange oath:
 

@@ -8,7 +8,7 @@ A simple question. But answer it honestly. If something big happened tomorrow, w
 
 This surah begins with a people whose answer was very clear: our fortresses. High walls, strong gates, and weapons. And they were sure that this was enough. And the surah tells you what happened to those fortresses.
 
-In Al-Mumtahanah (The Woman to Be Examined), the last thing we stopped at was the Ansar (the Helpers), the people of Madinah who opened their homes to the Emigrants (the Muhajirun, who had left Makkah for Madinah). And here, in Al-Hashr (The Gathering), you'll see the Ansar with your own eyes, and you'll see what they did with their homes. And opposite them, you'll see other people who did something completely different with their homes. And this whole surah, if you want to sum it up, is a story of houses: houses torn down by their owners' hands, and houses opened up by their owners' hands.
+Coming from the story of Al-Mumtahanah (The Woman to Be Examined)? The last thing we stopped at was the Ansar (the Helpers), the people of Madinah who opened their homes to the Emigrants (the Muhajirun, who had left Makkah for Madinah). And here, in Al-Hashr (The Gathering), you'll see the Ansar with your own eyes, and you'll see what they did with their homes. And opposite them, you'll see other people who did something completely different with their homes. And this whole surah, if you want to sum it up, is a story of houses: houses torn down by their owners' hands, and houses opened up by their owners' hands.
 
 ## Why is it called Al-Hashr?
 

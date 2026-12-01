@@ -6,7 +6,7 @@ A story about a single question.
 
 Who writes down your deeds? And when are they written? This surah tells you: they are being written now. And there is someone with you, at this very moment, writing.
 
-If you've come here from the story of Al-Mutaffifin (Those Who Give Short Measure), you saw {{83:9|a register inscribed}} there: the record of the wicked in *sijjeen*, and the record of the righteous in *'illiyyun*.
+Coming from the story of Al-Mutaffifin (Those Who Give Short Measure)? You saw {{83:9|a register inscribed}} there: the record of the wicked in *sijjeen*, and the record of the righteous in *'illiyyun*.
 
 It begins with a scene in which everything comes apart:
 

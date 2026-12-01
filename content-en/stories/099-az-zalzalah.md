@@ -6,7 +6,7 @@ A story about one ayah that is enough.
 
 Let me start you off with a hadith (a report of the Prophet's words). The Prophet ﷺ said that horses are of different kinds: for one man a reward, for one man a cover, and for one man a burden of sin. So they asked him: all right, and donkeys? And he said, and the hadith is in al-Bukhari and Muslim: "Allah has not sent down anything about them except this unique, all-encompassing ayah."
 
-If you've come here from the story of Al-'Adiyat, you stopped at this hadith at its end.
+Coming from the story of Al-'Adiyat? You stopped at this hadith at its end.
 
 *Al-fadhdhah*, "unique," means one of a kind, with nothing like it. And *al-jami'ah*, "all-encompassing," means that it gathers up everything. One single ayah (verse) that covers every question you could ever ask about any deed. And that ayah is at the end of this surah. But before we get to it, we have to pass through an earthquake.
 

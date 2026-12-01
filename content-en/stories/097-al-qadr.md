@@ -6,7 +6,7 @@ A story about a night longer than a lifetime.
 
 When did the Qur'an come down? And how did it begin?
 
-If you've come here from the story of Al-Bayyinah, you saw people there who were tied up in what they were in, who wouldn't move {{98:1|until there came to them clear evidence}}. And the clear evidence turned out to be a Qur'an, recited by a Messenger.
+If you've just read the story of Al-Bayyinah, you saw people there who were tied up in what they were in, who wouldn't move {{98:1|until there came to them clear evidence}}. And the clear evidence turned out to be a Qur'an, recited by a Messenger.
 
 This surah tells you about the night it came down.
 

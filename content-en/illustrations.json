@@ -178,7 +178,7 @@
   {
    "story": "at-tariq",
    "file": "086-at-tariq.webp",
-   "after": "If you've come here from the story of Al-A'la",
+   "after": "If you've just read the story of Al-A'la",
    "alt": "A single bright star piercing the darkness of the night above a silent desert.",
    "caption": "{{86:3|It is the piercing star}}"
   },
@@ -227,7 +227,7 @@
   {
    "story": "ad-duha",
    "file": "093-ad-duha.webp",
-   "after": "If you've come here from the story of Ash-Sharh",
+   "after": "Coming from the story of Ash-Sharh",
    "alt": "The warm light of late morning pouring over the old valley of Makkah and its mountains, while the still night withdraws from the horizon.",
    "caption": "{{93:1-2|By the morning brightness And [by] the night when it covers with darkness}}"
   },
@@ -276,7 +276,7 @@
   {
    "story": "al-adiyat",
    "file": "100-al-adiyat.webp",
-   "after": "If you've come here from the story of Al-Qari'ah",
+   "after": "If you've just read the story of Al-Qari'ah",
    "alt": "Horses running at dawn across a stony desert, sparks flying from their hooves and dust behind them.",
    "caption": "{{100:1-2|By the racers, panting And the producers of sparks [when] striking}}"
   },

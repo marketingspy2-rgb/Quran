@@ -8,7 +8,7 @@ Do you see?
 
 If you're reading in order, you've come from two juz' that had a different question. In the Juz' of Tabarak, the question was: do you hear? And in the Juz' of *Qad Sami'a*, the answer came from the other side: Allah hears. He hears even what goes on between you and your family.
 
-You'll notice it in every surah. In Al-Waqi'ah (The Inevitable Event), Allah asks you four times: "Have you seen?" Did you see? In At-Tur (The Mount): {{52:15|Then is this magic, or do you not see}}. In An-Najm (The Star), the Prophet ﷺ saw something tremendous, and Allah says: {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And at the last stop, in Adh-Dhariyat (The Winds That Scatter), comes the ayah (verse) we'll close the whole juz' with: {{51:21|And in yourselves. Then will you not see}}.
+You'll notice this question in every surah. In Al-Waqi'ah (The Inevitable Event), Allah asks you four times: "Have you seen?" Did you see? In At-Tur (The Mount): {{52:15|Then is this magic, or do you not see}}. In An-Najm (The Star), the Prophet ﷺ saw something tremendous, and Allah says: {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And at the last stop, in Adh-Dhariyat (The Winds That Scatter), comes the ayah (verse) we'll close the whole juz' with: {{51:21|And in yourselves. Then will you not see}}.
 
 It's as if this juz' takes your head in its hands, turns it, and says: look. See. The signs are all around you, everywhere.
 

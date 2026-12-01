@@ -6,7 +6,7 @@
 
 Surah Ash-Shura (The Consultation) begins with letters, like the surahs around it. But there's something a little different about it.
 
-If you've come here from the story of Az-Zukhruf (The Gold Adornments), you heard the Prophet ﷺ say at its end: {{43:88|O my Lord, indeed these are a people who do not believe}}. And the answer: {{43:89|So turn aside from them and say, "Peace."}}
+Coming from the story of Az-Zukhruf (The Gold Adornments)? You heard the Prophet ﷺ say at its end: {{43:88|O my Lord, indeed these are a people who do not believe}}. And the answer: {{43:89|So turn aside from them and say, "Peace."}}
 
 Listen to how Ash-Shura begins:
 

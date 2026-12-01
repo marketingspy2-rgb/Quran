@@ -6,7 +6,7 @@ A story about the first word.
 
 What was the first word of the Qur'an to come down? And where was the Prophet ﷺ when he heard it? This surah answers you, because, as Ibn 'Ashur says, it is "the first surah of the Qur'an to come down." And it is Makkan, revealed in Makkah, by agreement.
 
-If you've come here from the story of Al-Qadr, you learned there that the Qur'an came down on a night better than a thousand months. Here are its first words.
+Coming from the story of Al-Qadr? You learned there that the Qur'an came down on a night better than a thousand months. Here are its first words.
 
 The story is in Sahih al-Bukhari and Muslim, and 'A'ishah (may Allah be pleased with her) tells it. When revelation first began, the Prophet ﷺ used to see true dreams in his sleep, and "he would not see a dream except that it came true like the breaking of dawn." In other words, what he saw in his sleep came true, as clear as the light of morning. Then he came to love being alone. So he would go out to a cave in a mountain near Makkah called Hira', and stay in it for nights at a time, worshipping.
 

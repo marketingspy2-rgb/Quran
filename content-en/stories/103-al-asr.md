@@ -6,7 +6,7 @@ A story about three ayahs that are enough.
 
 This surah tells you something frightening: all people are losing. Except for certain people.
 
-If you've come here from the story of Al-Humazah (The Backbiter), you saw a man there who was losing: he laughs at people, counts his money, and thinks it will make him live forever. This surah widens the picture: it's not just that man.
+If you've just read the story of Al-Humazah (The Backbiter), you saw a man there who was losing: he laughs at people, counts his money, and thinks it will make him live forever. This surah widens the picture: it's not just that man.
 
 And this surah is very short. Ibn 'Ashur says it's one of the three shortest surahs in the Qur'an, along with Al-Kawthar and An-Nasr. Only three ayahs (verses). But look at what has been said about it.
 

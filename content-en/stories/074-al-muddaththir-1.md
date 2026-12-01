@@ -6,7 +6,7 @@ A story about a single word that changed history: "Arise." And about a man who t
 
 This surah takes you back to the beginning of the story. To the moment when the Prophet ﷺ was told for the first time: arise, and convey the message.
 
-If you've come here from the story of Al-Qiyamah (The Resurrection), you saw the Prophet ﷺ there moving his lips quickly after Gabriel (Jibril), afraid that a word of the Qur'an would slip past him. Here we go back a little.
+If you've come here from the story of Al-Qiyamah (The Resurrection), you saw the Prophet ﷺ there moving his lips quickly after Gabriel (Jibril), afraid that a word of the Qur'an would slip past him.
 
 Let me take you back to Surah Al-'Alaq in Juz' 'Amma (the last thirtieth of the Qur'an), the first of the Qur'an to come down. The Prophet was in the cave of Hira', and Gabriel came down to him and said *iqra'*, "Read" (Saheeh International renders it "Recite"). And he went back home trembling, saying "Wrap me up." After that, the revelation stopped for a while. The scholars call it "the pause in revelation." And the Prophet didn't know: would Gabriel come back? Or was that it?
 

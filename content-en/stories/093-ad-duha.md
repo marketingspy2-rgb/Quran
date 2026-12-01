@@ -6,7 +6,7 @@ A short story about a long wait.
 
 For a while, nothing came down to the Prophet ﷺ from his Lord. A long silence, and a wounding word from a woman gloating over it. That is where the story of Surah Ad-Duha begins.
 
-If you've come here from the story of Ash-Sharh, you saw there the blessings Allah counted out for His Prophet: a chest that was opened wide, a heavy load that was lifted, a name that was raised high. Ad-Duha came down just before Ash-Sharh. As Ibn 'Ashur puts it, Ash-Sharh "came down after Surah Ad-Duha, by agreement." So you've already read the details, and now you're going back to where it all started.
+Coming from the story of Ash-Sharh? You saw there the blessings Allah counted out for His Prophet: a chest that was opened wide, a heavy load that was lifted, a name that was raised high. Ad-Duha came down just before Ash-Sharh. As Ibn 'Ashur puts it, Ash-Sharh "came down after Surah Ad-Duha, by agreement." So you've already read the details, and now you're going back to where it all started.
 
 Let me tell you the story of this surah from the very beginning, and we'll walk through it one ayah (verse) at a time.
 

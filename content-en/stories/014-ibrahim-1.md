@@ -12,7 +12,7 @@ Why? Because Abraham (peace be upon him) is the father of tawhid. He smashed the
 
 The Qur'an in your hands is the answer to a prayer Abraham made thousands of years ago.
 
-And do you remember Surah Al-Hijr (The Rocky Tract)? The story of Abraham's guests. And the end of An-Nahl (The Bee): {{16:120|Indeed, Abraham was a [comprehensive] leader}}. And now, a whole surah named after him.
+Abraham appears in other surahs too: Al-Hijr (The Rocky Tract) tells the story of his guests, and the end of An-Nahl (The Bee) says {{16:120|Indeed, Abraham was a [comprehensive] leader}}. And now, a whole surah named after him.
 
 ## The darknesses and the light
 

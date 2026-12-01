@@ -6,7 +6,7 @@
 
 How did Pharaoh, one single man, manage to get a whole people to walk behind him? The answer to that question is in this surah.
 
-If you've come here from the story of Ad-Dukhan (The Smoke), this is the question we stopped at, at its end.
+If you've just read the story of Ad-Dukhan (The Smoke), this is the question we stopped at, at its end.
 
 But the surah doesn't start with Pharaoh. It starts with something closer to us.
 

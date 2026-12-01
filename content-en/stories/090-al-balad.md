@@ -6,7 +6,7 @@ A story about a road that climbs a mountain.
 
 How do you purify your soul? In other words, how do you clean it of evil and help it grow in good? What exactly is the road?
 
-If you've come here from the story of Ash-Shams (The Sun), you learned there that your soul has two roads in it, and that success belongs to the one who purifies it. And the question was left: how?
+If you've just read the story of Ash-Shams (The Sun), you learned there that your soul has two roads in it, and that success belongs to the one who purifies it. And the question was left: how?
 
 This surah shows you the road. And it tells you from its very first line: be warned, the road is hard.
 
