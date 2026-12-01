@@ -221,14 +221,14 @@ const hay = t => ({ f: fold(t), k: skel(t) });
 function match(q, h) {
   if (!q.f) return 1;
   if (h.f.includes(q.f)) return 3;
-  if (q.k.length >= 2 && h.k.includes(q.k)) return 2;
+  if (q.k.replace(/ /g, '').length >= 3 && h.k.includes(q.k)) return 2;
   if (q.f.length >= 4 && !q.f.includes(' ') && h.f.split(' ').some(w => lev1(w, q.f) || lev1(w.replace(/^ال/, ''), q.f))) return 1;
   return 0;
 }
 SURAHS.forEach(g => { g.hay = hay(g.name + ' ' + (g.eps[0].lat || '')); g.subHay = hay(g.eps.map(e => e.sub).join(' ')); });
 // Every entry of every section: fetched the first time the reader searches (search.json, built with the app).
 let ALL = null;
-const loadAll = () => ALL || (ALL = fetch('search.json?v=' + VERSION).then(r => r.json()).then(rows => rows.map(r => ({ t: r[0], s: r[1], u: r[2], sec: r[3], h: hay(r[0] + ' ' + r[1]) }))).catch(() => { ALL = null; return []; }));
+const loadAll = () => ALL || (ALL = fetch('search.json?v=' + VERSION).then(r => r.json()).then(rows => rows.map(r => ({ t: r[0], s: r[1], u: r[2], sec: r[3], h: hay(r[0] + ' ' + r[1] + ' ' + (r[4] || '')) }))).catch(() => { ALL = null; return []; }));
 function surahCard(g) {
   const doneN = g.eps.filter(e => isDone(e.slug)).length;
   const target = g.eps.find(e => !isDone(e.slug)) || g.eps[0];
@@ -252,7 +252,13 @@ function renderLibrary() {
   const fn = FILTERS.find(f => f[0] === filter)[2], tf = topic ? TOPICS.find(t => t[0] === topic)[2] : () => true;
   // One card per surah; a surah shows when any of its episodes passes the filter. Best matches first while searching.
   let list = SURAHS.filter(g => g.eps.some(e => fn(e) && tf(e)));
-  if (q.f) list = list.map(g => [g, Math.max(match(q, g.hay) * 2, match(q, g.subHay) === 3 ? 1 : 0)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  let best = 0;
+  if (q.f) {
+    const scored = list.map(g => [g, Math.max(match(q, g.hay) * 2, match(q, g.subHay) === 3 ? 1 : 0)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
+    best = scored.length ? scored[0][1] : 0;
+    // a near miss (one letter off) only shows when nothing closer is found
+    list = scored.filter(x => best < 4 || x[1] >= 4).map(x => x[0]);
+  }
   const narrowed = !!(q.f || topic || filter !== 'all');
   const shown = narrowed || libAll ? list : list.slice(0, LIB_FIRST);
   let html = '', lastJ = null;
@@ -270,18 +276,21 @@ function renderLibrary() {
   $('empty').textContent = 'ما فيه قصص هنا للحين.';
   // The rest of the app: sections by name, then entries inside them.
   const out = $('qAll');
-  if (!q.f) { out.innerHTML = ''; return; }
+  if (!q.f) { out.innerHTML = ''; $('library').insertBefore(out, $('grid').nextSibling); return; }
   const my = ++searchTok;
   const secHits = HUB.filter(x => match(q, hay(x.t + ' ' + x.s))).map(x => `<a class="qa-row" href="#${x.h}"><span class="qa-art">${artSVG(x.art)}</span><span><b>${esc(x.t)}</b><small>قسم · ${esc(x.s)}</small></span></a>`);
   out.innerHTML = secHits.length ? `<h2 class="grp">من الأقسام</h2><div class="qa-list">${secHits.join('')}</div>` : '';
   loadAll().then(rows => {
     if (my !== searchTok) return;
-    const name = Object.fromEntries(HUB.map(x => [x.h, x.t]));
+    const name = Object.fromEntries([...EXTRA.hub.map(x => [x.id, x.t]), ...HUB.map(x => [x.h, x.t])]);
     const hits = rows.map(r => [r, match(q, r.h)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
     const top = hits.slice(0, 40);
-    const rowsHtml = top.map(r => `<a class="qa-row" href="${esc(r.u)}"><span><b>${esc(r.t)}</b><small>${esc(name[r.sec] || '')}${r.s ? ' · ' + esc(r.s) : ''}</small></span></a>`).join('');
+    const rowsHtml = top.map(r => `<a class="qa-row" href="${esc(r.u)}"><span><b>${esc(r.t)}</b><small>${[name[r.sec], r.s].filter(Boolean).map(esc).join(' · ')}</small></span></a>`).join('');
     out.innerHTML = (secHits.length ? `<h2 class="grp">من الأقسام</h2><div class="qa-list">${secHits.join('')}</div>` : '')
       + (top.length ? `<h2 class="grp">داخل الأقسام <small>${AR(hits.length)}${hits.length > top.length ? '، أول ' + AR(top.length) : ''}</small></h2><div class="qa-list">${rowsHtml}</div>` : '');
+    // when the word is found exactly inside a section (موسى, دعاء) and no surah is called that, those results come first
+    const lib = $('library'), first = top.length && best < 6 && match(q, top[0].h) === 3;
+    lib.insertBefore(out, first ? $('grid') : $('grid').nextSibling);
     if (!list.length && !secHits.length && !top.length) out.innerHTML = `<p class="empty">ما لقينا شي بـ«${esc(raw)}». جرّب كلمة ثانية، أو اسم السورة بس.</p>`;
   });
 }
@@ -299,7 +308,7 @@ function renderJourney() {
   // A new reader sees one friendly line, not three zeros (the Arabic zero is a small dot that reads as "broken").
   $('stats').innerHTML = doneS || totalMin || streak()
     ? `<div class="stat"><b>${AR(doneS)}</b><span>سورة خلصتها</span></div><div class="stat"><b>${AR(totalMin)}</b><span>دقيقة قراءة</span></div><div class="stat"><b>${AR(streak())}</b><span>أيام ورا بعض</span></div>`
-    : `<p class="stats-new">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p>`;
+    : `<p class="stats-new">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p><a class="btn primary stats-go" href="#${STORIES[0].slug}">ابدأ بأول قصة: ${STORIES[0].name}</a>`;
   const up = nextUp();
   const curNum = up ? up.s.num : null;
   const W = $('path').clientWidth || 340, STEP = 112, TOP = 56;
@@ -427,23 +436,26 @@ async function openStory(s) {
 }
 
 // ---------- contents list (wide screens only, see .toc in style.css) ----------
-let tocObs = null;
 function buildToc(body) {
-  if (tocObs) { tocObs.disconnect(); tocObs = null; }
   const old = $('toc'); if (old) old.remove();
   const hs = [...body.querySelectorAll('h2, h3')].filter(h => h.textContent.trim());
-  if (hs.length < 3 || !('IntersectionObserver' in window)) return;
+  tocHs = [];
+  if (hs.length < 3) return;
   const nav = document.createElement('nav');
   nav.id = 'toc'; nav.className = 'toc'; nav.setAttribute('aria-label', 'محتوى القصة');
   nav.innerHTML = '<p>في هالقصة</p>' + hs.map((h, i) => { h.id = h.id || 'h-' + i; return `<a href="#${cur}" data-to="${h.id}">${esc(h.textContent.trim())}</a>`; }).join('');
   nav.onclick = e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); $(a.dataset.to).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); };
   $('read').appendChild(nav);
-  tocObs = new IntersectionObserver(es => {
-    for (const en of es) if (en.isIntersecting) nav.querySelectorAll('a').forEach(a => a.classList.toggle('on', a.dataset.to === en.target.id));
-  }, { rootMargin: '-15% 0px -70% 0px' });
-  hs.forEach(h => tocObs.observe(h));
+  tocHs = hs;
 }
-addEventListener('scroll', () => { const t = $('toc'); if (t) t.classList.toggle('on', view === 'read' && scrollY > coverH - 40); }, { passive: true });
+// The list lights the part being read: the last heading above the upper third of the screen (works after a jump too).
+let tocHs = [];
+addEventListener('scroll', () => {
+  const t = $('toc'); if (!t) return;
+  t.classList.toggle('on', view === 'read' && scrollY > coverH - 40);
+  let at = null; for (const h of tocHs) { if (h.getBoundingClientRect().top < innerHeight * 0.33) at = h; else break; }
+  t.querySelectorAll('a').forEach(a => a.classList.toggle('on', !!at && a.dataset.to === at.id));
+}, { passive: true });
 
 // ---------- share cards (src/share.js) ----------
 // Under every verse moment and on every picture of a story: a «بطاقة» button. The story's share button opens
@@ -1103,7 +1115,7 @@ function onbUI() {
 }
 track.addEventListener('scroll', onbUI, { passive: true });
 const finishOnb = () => { st.seen = true; saveNow(); location.hash = 'home'; };
-$('onbNext').onclick = () => { const i = slideIdx(); if (i >= 2) finishOnb(); else track.scrollBy({ left: -track.clientWidth, behavior: reduce ? 'auto' : 'smooth' }); };
+$('onbNext').onclick = () => { const i = slideIdx(); if (i >= 2) finishOnb(); else track.scrollBy({ left: (document.documentElement.dir === 'ltr' ? 1 : -1) * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' }); };
 $('onbSkip').onclick = finishOnb;
 
 // ---------- routing ----------
@@ -1157,6 +1169,16 @@ document.addEventListener('click', e => {
   const d = doorOf(decodeURIComponent(location.hash.slice(1)));
   if (d) { e.preventDefault(); location.hash = d; }
 });
+// Every section's own home gets a way back to its door, even the sections that draw their own header
+// (some fill in after a fetch, so it looks again a moment later).
+function backToDoor(el, h) {
+  const put = () => {
+    if (location.hash.slice(1) !== h || el.querySelector('.sec-back, a[href="#sections"], a[href^="#sections/"]')) return;
+    const d = doorOf(h); if (!d) return;
+    el.insertAdjacentHTML('afterbegin', `<a class="sec-back sec-back-auto" href="#${d}">${ICON.back}الأقسام</a>`);
+  };
+  put(); requestAnimationFrame(put); setTimeout(put, 700); setTimeout(put, 1800);
+}
 const secCard = (x, big) => `<a class="sec-card${big ? '' : ' small'}" href="#${x.h}"><span class="sec-art">${artSVG(x.art, 'sec-' + x.h)}</span><span class="sec-in"><span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`;
 function renderSections(h) {
   const door = DOORS.find(d => 'sections/' + d[0] === h);
@@ -1213,6 +1235,7 @@ function show() {
   scrollTo(0, v in scrollMem && !(v === 'sections' && h !== 'sections') ? scrollMem[v] : 0);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
   for (const x of SECTIONS) x.show(v, h);
+  if (byH[h] && v !== 'read') backToDoor(el, h);
   RIHLA.track(h);
   trackPath(h);
   { const tab = v === 'sections' || SECTIONS.some(x => x.views.includes(v)) ? 'sections' : v;
@@ -1234,7 +1257,13 @@ function go() {
     delete root.dataset.turn;
   }
 }
-addEventListener('hashchange', go);
+// The story's back arrow returns to the page the reader came from (library, a search, a section), not always home;
+// turning to the next story keeps it pointing there.
+addEventListener('hashchange', e => {
+  const old = decodeURIComponent((String(e.oldURL || '').split('#')[1]) || '');
+  if (old && !bySlug[old.split('/')[0]] && !bySlug[old] && !/^edit/.test(old)) $('backBtn').href = '#' + old;
+  go();
+});
 addEventListener('scroll', onScroll, { passive: true });
 addEventListener('pagehide', saveNow);
 addEventListener('visibilitychange', () => { if (document.hidden) saveNow(); else applyEditing(); });

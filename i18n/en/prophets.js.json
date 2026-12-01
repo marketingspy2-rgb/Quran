@@ -288,12 +288,12 @@
 "  body.innerHTML = html; enChapter(body);\n  body.classList.remove('loading');"
 ],
 [
-"  $('prPct').textContent = AR(Math.round(f * 100)) + '٪';",
-"  $('prPct').textContent = Math.round(f * 100) + '%';"
+"  $('prPct').textContent = pct ? AR(pct) + '٪' : minutes(c.min);",
+"  $('prPct').textContent = pct ? pct + '%' : minutes(c.min);"
 ],
 [
-"chDone(s.id, curCh) ? 'خلصته' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);",
-"chDone(s.id, curCh) ? 'Finished' : left <= 0 ? 'You reached the end' : minutes(left) + ' left';"
+"chDone(s.id, curCh) ? 'خلصته' : !pct ? 'قراءة' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);",
+"chDone(s.id, curCh) ? 'Finished' : !pct ? 'read' : left <= 0 ? 'You reached the end' : minutes(left) + ' left';"
 ],
 [
 "storyDone(s) ? `خلصت فصولها كلها · ${AR(D.stories.filter(storyDone).length)} من ${AR(D.stories.length)} قصة` : `${AR(doneCount(s))} من ${AR(s.ch.length)} فصول`;",

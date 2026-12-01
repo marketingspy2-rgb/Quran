@@ -546,7 +546,7 @@ function sheet() {
     ${S.nParts > 1 ? `<div class="sh-lbl"><span>${T.part}</span><small>${T.partHelp}</small></div><div class="sh-chips">${Array.from({ length: S.nParts }, (_, k) => `<button class="sh-chip" type="button" data-cp="${k}" aria-pressed="${S.part === k}">${T.partOf(k + 1, S.nParts)}<small>${AR(S.parts[k] ? S.parts[k].length : 0)}</small></button>`).join('')}</div>` : ''}
     <div class="cr-strip" id="crStrip">${(S.parts[S.part] || []).map((c, i) => `<figure class="cr-fr" style="aspect-ratio:${FMT[fmt].w}/${FMT[fmt].h}"><span class="sh-ord">${AR(i + 1)}</span>${S.urls[S.part] && S.urls[S.part][i] ? `<img src="${S.urls[S.part][i]}" alt="">` : ''}</figure>`).join('')}${ready ? '' : '<figure class="cr-fr cr-wait" style="aspect-ratio:' + FMT[fmt].w + '/' + FMT[fmt].h + '"></figure>'}</div>
     <div class="sh-lbl"><span>${T.fmt}</span></div>
-    <div class="sh-chips">${chips()}</div>
+    <div class="sh-chips cr-fmt">${chips()}</div>
     <div class="sh-acts">
       <button class="btn primary" type="button" data-ca="save"${ready ? '' : ' disabled'}>${ICO}${ready ? T.save(n) : T.making(S.done, S.total || 1)}</button>
       <button class="btn ghost" type="button" data-ca="zip"${ready ? '' : ' disabled'}>${T.zip}</button>

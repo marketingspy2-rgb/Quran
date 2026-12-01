@@ -448,8 +448,8 @@
 "`<p class=\"empty\">Nothing found for “${esc(raw)}”. Try another word, or just the surah’s name.</p>`"
 ],
 [
-"`<p class=\"stats-new\">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p>`",
-"`<p class=\"stats-new\">Your journey starts with the first story you read. After that you’ll see here how many surahs you’ve finished, how many minutes you’ve read, and how many days in a row.</p>`"
+"`<p class=\"stats-new\">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p><a class=\"btn primary stats-go\" href=\"#${STORIES[0].slug}\">ابدأ بأول قصة: ${STORIES[0].name}</a>`",
+"`<p class=\"stats-new\">Your journey starts with the first story you read. After that you’ll see here how many surahs you’ve finished, how many minutes you’ve read, and how many days in a row.</p><a class=\"btn primary stats-go\" href=\"#${STORIES[0].slug}\">Start with the first story: ${STORIES[0].name}</a>`"
 ],
 [
 "nav.setAttribute('aria-label', 'محتوى القصة');",
@@ -510,5 +510,9 @@
 [
 "<span class=\"door-n\">${AR(d[3].length)}</span>",
 "<span class=\"door-n\">${d[3].length}</span>"
+],
+[
+"${ICON.back}الأقسام</a>`);",
+"${ICON.back}Sections</a>`);"
 ]
 ]

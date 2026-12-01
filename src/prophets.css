@@ -135,7 +135,7 @@
 .p-draft{margin:30px 0 0;font-size:13px;line-height:1.9;color:var(--faint);text-align:center}
 
 /* chapter reading */
-#pread .cover{height:46vh;min-height:300px;max-height:460px}
+#pread .cover{min-height:clamp(300px,46vh,460px)}
 .p-ch-title{font-family:var(--display);font-weight:700;font-size:36px;line-height:1.25;margin:6px 0 6px;text-wrap:balance}
 .prose .pv{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .prose .pv:active{background:var(--hl)}

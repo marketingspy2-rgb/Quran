@@ -78,8 +78,8 @@ img.art{display:block;object-fit:cover}
 .top-acts{display:flex;align-items:center;gap:8px}
 .lang-sw{display:inline-flex;align-items:center;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-weight:600;font-size:14px;color:var(--text);text-decoration:none;white-space:nowrap}
 .set-row .lang-sw{box-shadow:none;background:var(--surface2)}
-.onb-lang{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);inset-inline-end:20px;z-index:3;box-shadow:none;background:rgba(255,255,255,.12);color:#F4F4F6;height:34px}
-.streak{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-family:var(--display);font-weight:700;font-size:15px}
+.onb-lang{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);inset-inline-end:20px;z-index:3;box-shadow:none;background:rgba(12,12,15,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;height:36px;font-weight:700}
+.streak{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-family:var(--display);font-weight:700;font-size:15px}
 .streak svg{width:18px;height:18px;fill:var(--brand)}
 .streak.off svg{fill:var(--faint)}
 
@@ -167,11 +167,11 @@ img.art{display:block;object-fit:cover}
 
 /* story */
 #read{position:relative}
-.cover{position:relative;height:62vh;min-height:380px;max-height:620px;overflow:hidden;color:#fff}
+.cover{position:relative;min-height:clamp(380px,62vh,620px);overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
 .cover-art{position:absolute;inset:-6% 0 0 0;will-change:transform}
 .cover-art .art{animation:drift 22s ease-in-out infinite alternate}
 .cover-shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.12) 55%,rgba(0,0,0,.25))}
-.cover-text{position:absolute;inset:auto 0 0 0;max-width:44rem;margin:0 auto;padding:0 max(22px,env(safe-area-inset-right,0px)) 54px max(22px,env(safe-area-inset-left,0px))}
+.cover-text{position:relative;width:100%;max-width:44rem;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 78px) max(22px,env(safe-area-inset-right,0px)) 54px max(22px,env(safe-area-inset-left,0px))}
 .cover-kicker{margin:0;font-size:14px;font-weight:600;opacity:.85}
 #rTitle{font-family:var(--display);font-weight:700;font-size:58px;line-height:1.1;margin:6px 0 6px;text-wrap:balance}
 .cover-sub{margin:0;font-size:18px;line-height:1.7;opacity:.9;max-width:26em}
@@ -374,7 +374,7 @@ img.art{display:block;object-fit:cover}
 .ed-del{display:block;margin:12px auto 0}
 
 /* ---------- reading with the mushaf, page by page ---------- */
-#read.pg .cover{height:40vh;min-height:280px;max-height:420px}
+#read.pg .cover{min-height:clamp(280px,40vh,420px)}
 #read.pg .cover-text h1{font-size:clamp(40px,11vw,60px);letter-spacing:0;line-height:1.15}
 .pgbar{max-width:38rem;margin:0 auto 26px;padding:0 max(22px,env(safe-area-inset-right,0px)) 0 max(22px,env(safe-area-inset-left,0px))}
 .pgbar-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
@@ -552,3 +552,6 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 .path7-l li.done .path7-n{background:color-mix(in srgb,var(--brand) 16%,transparent);color:var(--brand-ink)}
 .path7-l li.done b{color:var(--soft)}
 @media (min-width:1100px){.path7-l{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.path7-l a{flex-direction:column;align-items:flex-start;border:0;background:var(--bg);border-radius:16px;padding:12px;height:100%}}
+.stats-go{grid-column:1/-1;justify-self:start;margin-top:2px}
+.sec-back-auto{position:relative;z-index:5;margin:calc(env(safe-area-inset-top,0px) + 6px) max(18px,env(safe-area-inset-left,0px)) 0;padding:0 12px 0 8px;min-height:38px;border-radius:999px;background:var(--surface);box-shadow:0 1px 0 var(--line),var(--shadow)}
+#home .streak.off{display:none}

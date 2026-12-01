@@ -474,9 +474,10 @@ function updateDock() {
   const s = byId[cur]; if (!s || view !== 'pread') return;
   const c = s.ch[curCh - 1], f = Math.min(1, root.scrollTop / Math.max(1, root.scrollHeight - root.clientHeight));
   $('prRing').style.strokeDashoffset = (97.4 * (1 - f)).toFixed(1);
-  $('prPct').textContent = AR(Math.round(f * 100)) + '٪';
+  const pct = Math.round(f * 100);
+  $('prPct').textContent = pct ? AR(pct) + '٪' : minutes(c.min);
   const left = Math.ceil(c.min * (1 - f));
-  $('prLeft').textContent = chDone(s.id, curCh) ? 'خلصته' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);
+  $('prLeft').textContent = chDone(s.id, curCh) ? 'خلصته' : !pct ? 'قراءة' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);
 }
 function finish(s, n) {
   const p = prog(pk(s.id, n)); if (p.done) return;
@@ -486,6 +487,7 @@ function finish(s, n) {
   if (window.qisasConfetti && (storyDone(s) || n === 1)) window.qisasConfetti(LOOK[s.id].slice(1).concat(['#ffffff']));
   updateDock();
 }
+let lastY = 0;
 function onScroll() {
   if (view === 'pstory') { if (!coverH) coverH = $('pstory').querySelector('.cover').offsetHeight; $('psTop').classList.toggle('solid', scrollY > coverH - 70); return; }
   if (view !== 'pread') return;
@@ -493,6 +495,11 @@ function onScroll() {
   const y = scrollY;
   if (!reduce && y < coverH) $('prArt').style.transform = `translateY(${(y * 0.35).toFixed(1)}px)`;
   $('prTop').classList.toggle('solid', y > coverH - 70);
+  // like the surah stories: the dock steps aside while reading down, and comes back on the way up or at the end
+  const atEnd = y + innerHeight > root.scrollHeight - 40;
+  if (y > lastY + 6 && y > coverH && !atEnd) $('prDock').classList.add('tuck');
+  else if (y < lastY - 6 || atEnd || y < coverH) $('prDock').classList.remove('tuck');
+  lastY = y;
   updateDock();
   const s = byId[cur];
   if (!s || $('prBody').classList.contains('loading')) return;

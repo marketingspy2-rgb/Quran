@@ -209,12 +209,13 @@ function build() {
 
   // One search for the whole app: titles of every entry in every section, fetched the first time the reader searches.
   // Rows are [title, line, link, section id]; the app names the section from its own hub, so English gets English names.
-  const cut = t => { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > 110 ? t.slice(0, 108).replace(/\s\S*$/, '') + '…' : t; };
+  // plain text: the English entries quote ayahs as {{2:286|text}} and italicise with *word*
+  const cut = t => { t = String(t || '').replace(/\{\{[^|}]*\|([^}]*)\}\}/g, '“$1”').replace(/\{\{[^}]*\}\}/g, '').replace(/\*([^*]+)\*/g, '$1').replace(/\s+/g, ' ').trim(); return t.length > 110 ? t.slice(0, 108).replace(/\s\S*$/, '') + '…' : t; };
   const search = [];
-  for (const p of pro.stories) search.push([p.title || p.name, cut(p.tagline), '#p/' + p.id, 'prophets']);
-  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([e.t, cut(e.h), `#${x.id}/e/${e.id}`, x.id]); }
-  for (const w of won.data.items) search.push([w.title, cut(w.hook), '#wonders/' + w.id, 'wonders']);
-  for (const e of lataif.index) search.push([e[5], '', '#lataif/l/' + e[0], 'lataif']);
+  for (const p of pro.stories) search.push([cut(p.title || p.name), cut(p.tagline), '#p/' + p.id, 'prophets', p.id]); // the id (yusuf, musa) lets a Latin spelling find the prophet
+  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([cut(e.t), cut(e.h), `#${x.id}/e/${e.id}`, x.id]); }
+  for (const w of won.data.items) search.push([cut(w.title), cut(w.hook), '#wonders/' + w.id, 'wonders']);
+  for (const e of lataif.index) search.push([cut(e[5]), '', '#lataif/l/' + e[0], 'lataif']);
   fs.writeFileSync(path.join(out, 'search.json'), JSON.stringify(search));
   files.push('search.json');
   console.log(`  search: ${search.length} entries`);
