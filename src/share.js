@@ -217,10 +217,13 @@ async function deliver(specs, fmt, how) {
     const fs = await files(specs, fmt);
     if (how !== 'save' && navigator.canShare && navigator.canShare({ files: fs })) {
       busy(false);
-      try { await navigator.share({ files: fs }); } catch (e) { if (e && e.name !== 'AbortError') cfg.toast('ما انفتحت المشاركة. جرّب «احفظ بالصور».'); }
+      let ok = true;
+      try { await navigator.share({ files: fs }); } catch (e) { ok = false; if (e && e.name !== 'AbortError') cfg.toast('ما انفتحت المشاركة. جرّب «احفظ بالصور».'); }
+      if (ok && cfg.onShare) cfg.onShare();
       return;
     }
     for (const f of fs) { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 8000); await new Promise(r => setTimeout(r, 250)); }
+    if (cfg.onShare) cfg.onShare();
     cfg.toast(how === 'save' ? msg + ' ونزلت عندك' : msg + ' ونزلت عندك، انشرها من الصور');
   } catch (e) { cfg.toast('ما قدرنا نجهز الصورة. جرّب مرة ثانية.'); }
   busy(false);

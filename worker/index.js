@@ -17,6 +17,7 @@
 // Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
 
 import { classApi } from './class.js';
+import { giftApi } from './gift.js';
 
 const enc = new TextEncoder();
 const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
@@ -241,6 +242,7 @@ export default {
       }
     }
     if (/^\/api\/(t|c|kit)\//.test(p)) return classApi(req, env, url);
+    if (p.startsWith('/api/g/')) return giftApi(req, env, url);
     if (p.startsWith('/api/')) return api(req, env, url);
     if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('method', { status: 405 });
     return serveFile(req, env, decodeURIComponent(p));
