@@ -31,7 +31,10 @@ const pinDigits = v => asciiDigits(v).replace(/\D/g, '');
 function safeEq(a, b) { a = String(a); b = String(b); if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
 function cookie(req, name) { const m = (req.headers.get('Cookie') || '').match(new RegExp('(?:^|;\\s*)' + name + '=([^;]+)')); return m ? m[1] : ''; }
 const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
-const SEC = { 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer', 'X-Content-Type-Options': 'nosniff' };
+// The page may not be framed by another site, and no page may change the base URL or load plugins.
+// (A full script policy waits until the inline scripts move to their own files.)
+const SEC = { 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer', 'X-Content-Type-Options': 'nosniff',
+  'Content-Security-Policy': "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'", 'X-Frame-Options': 'DENY' };
 
 const TOKEN_HOURS = 12;
 const READER_COOKIE = 'qa_reader';
@@ -194,17 +197,20 @@ button{width:100%;height:50px;border:0;border-radius:999px;background:var(--bran
 }
 
 async function serveFile(req, env, path) {
-  let key = path === '/' ? 'index.html' : path.slice(1);
+  // A folder ("/", "/en/", "/id/") is its own index.html. Any other address without a file extension is a page of the
+  // app: its language edition's own shell (/en/..., /id/...), the Arabic one everywhere else.
+  let key = path.slice(1);
+  if (key === '' || key.endsWith('/')) key += 'index.html';
+  const lang = /^([a-z]{2})(\/|$)/.exec(key), shellKey = lang ? lang[1] + '/index.html' : 'index.html';
   const site = await getSite(env);
   const story = /^(?:[a-z]{2}\/)?stories\/([a-z0-9-]+)\./.exec(key);
   if (story && effective(site).slugs.includes(story[1])) return new Response('not found', { status: 404, headers: { ...SEC, 'Cache-Control': 'no-store' } });
   let { value, metadata } = await env.APP.getWithMetadata('f:' + key, 'arrayBuffer');
-  // A language's folder (/en/, /id/...) opens its own index.html, before falling back to the Arabic one.
-  if (!value && /^[a-z]{2}\/$/.test(key)) {
-    const own = await env.APP.getWithMetadata('f:' + key + 'index.html', 'arrayBuffer');
-    if (own.value) ({ value, metadata } = own), key += 'index.html';
+  if (!value && (!/\.[a-z0-9]+$/i.test(key) || /^[a-z]{2}\/index\.html$/.test(key))) {
+    // A page of a language edition (/en/..., /id/...) opens that edition's shell when it exists, else the Arabic one.
+    if (shellKey !== 'index.html') ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = shellKey), 'arrayBuffer'));
+    if (!value) ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = 'index.html'), 'arrayBuffer'));
   }
-  if (!value && !/\.[a-z0-9]+$/i.test(key)) ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = 'index.html'), 'arrayBuffer'));
   if (!value) return new Response('not found', { status: 404, headers: SEC });
   const type = (metadata && metadata.t) || 'application/octet-stream';
   let etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
@@ -215,8 +221,10 @@ async function serveFile(req, env, path) {
     value = new TextEncoder().encode(new TextDecoder().decode(value).replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';')).buffer;
     etag = '"' + ((metadata && metadata.h) || '') + '-' + fp(pub) + '"';
   }
-  const fresh = /(^|\/)index\.html$/.test(key) || key === 'sw.js' || key.endsWith('.webmanifest') || key.startsWith('stories/');
-  const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': fresh ? 'no-cache' : 'public, max-age=300', ...SEC };
+  const fresh = /(^|\/)(index\.html|sw\.js)$/.test(key) || key.endsWith('.webmanifest') || /^(en\/)?stories\//.test(key);
+  // Behind the reader password nothing may sit in a shared cache (a proxy or CDN would hand it to anyone).
+  const cache = env.APP_PASSWORD ? (fresh ? 'private, no-cache' : 'private, max-age=300') : fresh ? 'no-cache' : 'public, max-age=300';
+  const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': cache, ...SEC };
   if (req.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: head });
   const range = /bytes=(\d*)-(\d*)/.exec(req.headers.get('Range') || '');
   if (range) {
@@ -233,6 +241,8 @@ async function serveFile(req, env, path) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    // Older copies of a language edition asked for "/en/api/...": that is the same server API.
+    if (/^\/[a-z]{2}\/api\//.test(url.pathname)) url.pathname = url.pathname.slice(3);
     const p = url.pathname;
     if (env.APP_PASSWORD) {
       if (p === '/__login' && req.method === 'POST') {

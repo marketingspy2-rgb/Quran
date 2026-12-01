@@ -9,7 +9,7 @@
 
 /* Layout: phone-first app shell. Art-filled cards on a quiet neutral ground; reading is a sheet sliding over the surah's cover. */
 :root{
-  --bg:#F4F4F6;--surface:#FFFFFF;--surface2:#ECECF0;--text:#121216;--soft:#686A73;--faint:#9C9EA6;--line:rgba(18,18,22,.08);
+  --bg:#F4F4F6;--surface:#FFFFFF;--surface2:#ECECF0;--text:#121216;--soft:#686A73;--faint:#6D6F77;--line:rgba(18,18,22,.08);
   --brand:#E4572E;--brand-ink:#C2441F;--on-brand:#FFFFFF;--hl:rgba(228,87,46,.16);--glass:rgba(255,255,255,.72);--shadow:0 10px 30px -12px rgba(20,20,40,.28);
   --ink:var(--brand-ink);--fs:20px;
   --display:"Vazirmatn",system-ui,sans-serif;--body:"Vazirmatn",system-ui,sans-serif;
@@ -17,13 +17,13 @@
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]){
-  --bg:#0C0C0F;--surface:#17171C;--surface2:#212128;--text:#F2F2F5;--soft:#A0A2AC;--faint:#6C6E78;--line:rgba(255,255,255,.08);
+  --bg:#0C0C0F;--surface:#17171C;--surface2:#212128;--text:#F2F2F5;--soft:#A0A2AC;--faint:#8A8C96;--line:rgba(255,255,255,.08);
   --brand:#FF7A50;--brand-ink:#FF8A63;--on-brand:#140A06;--hl:rgba(255,122,80,.22);--glass:rgba(24,24,30,.72);--shadow:0 10px 30px -12px rgba(0,0,0,.7);color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0C0C0F;--surface:#17171C;--surface2:#212128;--text:#F2F2F5;--soft:#A0A2AC;--faint:#6C6E78;--line:rgba(255,255,255,.08);
+  --bg:#0C0C0F;--surface:#17171C;--surface2:#212128;--text:#F2F2F5;--soft:#A0A2AC;--faint:#8A8C96;--line:rgba(255,255,255,.08);
   --brand:#FF7A50;--brand-ink:#FF8A63;--on-brand:#140A06;--hl:rgba(255,122,80,.22);--glass:rgba(24,24,30,.72);--shadow:0 10px 30px -12px rgba(0,0,0,.7);color-scheme:dark}
 :root[data-theme="paper"]{
-  --bg:#F5EFE3;--surface:#FBF7EE;--surface2:#ECE3D2;--text:#2B241B;--soft:#76695A;--faint:#A3978A;--line:rgba(60,40,10,.1);
+  --bg:#F5EFE3;--surface:#FBF7EE;--surface2:#ECE3D2;--text:#2B241B;--soft:#76695A;--faint:#766A5C;--line:rgba(60,40,10,.1);
   --brand:#C9532B;--brand-ink:#A8431F;--hl:rgba(201,83,43,.16);--glass:rgba(251,247,238,.78);color-scheme:light}
 
 *{box-sizing:border-box}
@@ -45,7 +45,7 @@ img.art{display:block;object-fit:cover}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:999px;border:0;font-family:var(--display);font-weight:500;font-size:16px;transition:transform .15s,background-color .2s}
 .btn:active{transform:scale(.97)}
-.btn.primary{background:var(--brand);color:var(--on-brand)}
+.btn.primary{background:var(--brand-ink);color:var(--on-brand)}
 .btn.ghost{background:var(--surface2);color:var(--text)}
 .btn.small{height:40px;font-size:14px;padding:0 18px}
 .link{background:none;border:0;color:var(--brand-ink);padding:4px;font-weight:600}
@@ -130,6 +130,7 @@ img.art{display:block;object-fit:cover}
 .search{display:flex;align-items:center;gap:10px;height:48px;padding:0 16px;border-radius:16px;background:var(--surface);box-shadow:0 1px 0 var(--line)}
 .search svg{width:20px;height:20px;fill:none;stroke:var(--faint);stroke-width:2.2;stroke-linecap:round}
 .search input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--text);outline:none}
+.search:focus-within{box-shadow:0 0 0 2px var(--brand-ink)}
 .chips{display:flex;gap:8px;overflow-x:auto;margin:14px -18px 18px;padding:0 18px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;height:38px;padding:0 16px;border-radius:999px;border:0;background:var(--surface);color:var(--text);font-size:14px;font-weight:600;box-shadow:0 1px 0 var(--line);transition:background-color .2s,color .2s}
@@ -167,7 +168,7 @@ img.art{display:block;object-fit:cover}
 
 /* story */
 #read{position:relative}
-.cover{position:relative;min-height:clamp(380px,62vh,620px);overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.cover{position:relative;min-height:clamp(330px,52vh,620px);overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
 .cover-art{position:absolute;inset:-6% 0 0 0;will-change:transform}
 .cover-art .art{animation:drift 22s ease-in-out infinite alternate}
 .cover-shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.12) 55%,rgba(0,0,0,.25))}
@@ -555,6 +556,25 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 .stats-go{grid-column:1/-1;justify-self:start;margin-top:2px}
 .sec-back-auto{position:relative;z-index:5;margin:calc(env(safe-area-inset-top,0px) + 6px) max(18px,env(safe-area-inset-left,0px)) 0;padding:0 12px 0 8px;min-height:38px;border-radius:999px;background:var(--surface);box-shadow:0 1px 0 var(--line),var(--shadow)}
 #home .streak.off{display:none}
+
+/* settings sheet: its own close button, and it scrolls on short screens instead of starting off the top */
+.sheet#sheet{max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain}
+/* home: a way to pick any surah right under the main card */
+.hero-browse{display:block;margin:10px 4px 0;font-size:14.5px;font-weight:600;color:var(--soft);text-decoration:none}
+.hero-browse:hover{color:var(--text)}
+/* the listen pill on the story cover is a button */
+.pill-btn{border:0;color:inherit;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.pill-btn svg{width:13px;height:13px;fill:currentColor}
+/* phones: the story's contents, folded under the title */
+.toc-m{max-width:38rem;margin:0 auto 18px;padding:0 max(22px,env(safe-area-inset-right,0px)) 0 max(22px,env(safe-area-inset-left,0px))}
+.toc-m summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;background:var(--surface);box-shadow:0 1px 0 var(--line);font-size:14px;font-weight:700;color:var(--text);list-style:none}
+.toc-m summary::-webkit-details-marker{display:none}
+.toc-m summary small{color:var(--soft);font-weight:600}
+.toc-m[open]{background:var(--surface);border-radius:18px;padding-top:6px;padding-bottom:8px;margin-inline:max(14px,env(safe-area-inset-left,0px))}
+.toc-m[open] summary{box-shadow:none}
+.toc-m a{display:block;padding:9px 6px;font-size:15px;line-height:1.6;color:var(--soft);text-decoration:none;border-top:1px solid var(--line)}
+.toc-m a:hover{color:var(--text)}
+@media (min-width:1100px){.toc-m{display:none}}
 /* the language list (src/langs.js), once more than two languages are live */
 .lang-sw svg{margin-inline-end:6px;flex:none}
 .lang-sheet{position:fixed;inset:0;z-index:90;display:grid;place-items:end center;background:rgba(0,0,0,0);transition:background-color .18s}

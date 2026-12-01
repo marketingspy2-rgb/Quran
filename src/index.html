@@ -26,6 +26,7 @@
 </head>
 <body>
 
+<main id="main">
 <!-- first run -->
 <section class="view" id="start" hidden>
   <div class="onb" id="onb">
@@ -52,6 +53,7 @@
   <div id="siteBanner" hidden></div>
   <div id="rhHome"></div>
   <a class="hero" id="hero" href="#"></a>
+  <a class="hero-browse" href="#library">أو اختر سورة ثانية ←</a>
   <div id="rhNeed"></div>
   <a class="kh-home" href="#khatma" id="khHome" hidden></a>
   <a class="td-home" href="#tadabbur" id="tdHome"></a>
@@ -155,7 +157,7 @@
       </div>
       <a class="home-link" href="#home">ارجع للرئيسية</a>
       <p class="toast-inline" id="copied" aria-live="polite"></p>
-      <details class="sources" id="rSourcesWrap"><summary>المصادر <span>· كل معلومة لها مصدر. والقصة مسودة لسه ما راجعها مختص شرعي</span></summary><div id="rSources"></div></details>
+      <details class="sources" id="rSourcesWrap"><summary>المصادر وملاحظات التوثيق <span>· القصة مسودة لسه ما راجعها مختص شرعي، وبعض التأملات تحتاج توثيق</span></summary><div id="rSources"></div></details>
     </div>
   </div>
 
@@ -173,6 +175,8 @@
   </div>
 </article>
 
+</main>
+
 <!-- tab bar -->
 <nav class="tabs" id="tabs" aria-label="التنقل" data-brand="قصص السور">
   <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span>الرئيسية</span></a>
@@ -185,6 +189,7 @@
 <div class="scrim" id="scrim" hidden></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="إعدادات القراءة" hidden>
   <div class="grab"></div>
+  <button class="round g-x" id="sheetX" type="button" aria-label="سكّر"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <p class="sheet-t">حجم الخط</p>
   <div class="size-row"><button class="round" id="smaller" type="button" aria-label="صغّر الخط">ا</button><div class="size-track"><div class="size-fill" id="sizeFill"></div></div><button class="round big" id="bigger" type="button" aria-label="كبّر الخط">ا</button></div>
   <p class="sheet-t">لون الصفحة</p>

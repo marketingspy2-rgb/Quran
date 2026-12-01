@@ -24,7 +24,12 @@ const epLabel = s => s.pg ? 'صفحة ' + AR(s.pg) : 'الحلقة ' + ORD[s.ep]
 const unitsLabel = (g, n) => (g.eps[0].pg ? (n <= 10 ? AR(n) + ' صفحات' : AR(n) + ' صفحة') : AR(n) + ' حلقات');
 
 // The language switch remembers the choice, so the app opens in that language next time.
-document.addEventListener('click', e => { const a = e.target.closest('.lang-sw'); if (a) try { localStorage.setItem('qisas-lang', a.dataset.lang); } catch (x) {} });
+// It also keeps the reader where they are: the same story or screen opens in the other language.
+document.addEventListener('click', e => {
+  const a = e.target.closest('.lang-sw'); if (!a) return;
+  try { localStorage.setItem('qisas-lang', a.dataset.lang); } catch (x) {}
+  if (location.hash && !/^#edit/.test(location.hash)) a.href = a.getAttribute('href').split('#')[0] + location.hash;
+});
 
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-v2';
@@ -150,6 +155,8 @@ function pathCard() {
 }
 
 // ---------- home ----------
+// The big picture at the top of a screen is what the reader sees first: load it now, ahead of the rest.
+const eager = el => { const i = el && el.querySelector('img.art'); if (i) { i.loading = 'eager'; i.fetchPriority = 'high'; } };
 function renderHome() {
   $('hello').textContent = hello();
   PLATFORM.banner($('siteBanner'));
@@ -175,6 +182,7 @@ function renderHome() {
     hero.href = '#journey';
     hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت المصحف كامل</span><span class="hero-s">من الناس لين الفاتحة. تقدر ترجع لأي قصة متى ما بغيت.</span></span>`;
   }
+  eager(hero);
 
   // Home keeps five things: where you are (hero), what you need today, today's ayah, what's next, and the doors to more.
   if (typeof WAVE4 !== 'undefined') WAVE4.home($('khHome'));
@@ -231,7 +239,8 @@ function match(q, h) {
 SURAHS.forEach(g => { g.hay = hay(g.name + ' ' + (g.eps[0].lat || '')); g.subHay = hay(g.eps.map(e => e.sub).join(' ')); });
 // Every entry of every section: fetched the first time the reader searches (search.json, built with the app).
 let ALL = null;
-const loadAll = () => ALL || (ALL = fetch('search.json?v=' + VERSION).then(r => r.json()).then(rows => rows.map(r => ({ t: r[0], s: r[1], u: r[2], sec: r[3], h: hay(r[0] + ' ' + r[1] + ' ' + (r[4] || '')) }))).catch(() => { ALL = null; return []; }));
+// null (not an empty list) when the index could not load, so a failed download never reads as «nothing found».
+const loadAll = () => ALL || (ALL = fetch('search.json?v=' + VERSION).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(rows => rows.map(r => ({ t: r[0], s: r[1], u: r[2], sec: r[3], h: hay(r[0] + ' ' + r[1] + ' ' + (r[4] || '')) }))).catch(() => { ALL = null; return null; }));
 function surahCard(g) {
   const doneN = g.eps.filter(e => isDone(e.slug)).length;
   const target = g.eps.find(e => !isDone(e.slug)) || g.eps[0];
@@ -279,12 +288,13 @@ function renderLibrary() {
   $('empty').textContent = 'ما فيه قصص هنا للحين.';
   // The rest of the app: sections by name, then entries inside them.
   const out = $('qAll');
+  const my = ++searchTok; // a search still loading for an older query (or an emptied box) draws nothing
   if (!q.f) { out.innerHTML = ''; $('library').insertBefore(out, $('grid').nextSibling); return; }
-  const my = ++searchTok;
   const secHits = HUB.filter(x => match(q, hay(x.t + ' ' + x.s))).map(x => `<a class="qa-row" href="#${x.h}"><span class="qa-art">${artSVG(x.art)}</span><span><b>${esc(x.t)}</b><small>قسم · ${esc(x.s)}</small></span></a>`);
   out.innerHTML = secHits.length ? `<h2 class="grp">من الأقسام</h2><div class="qa-list">${secHits.join('')}</div>` : '';
   loadAll().then(rows => {
     if (my !== searchTok) return;
+    if (!rows) { out.insertAdjacentHTML('beforeend', `<p class="empty">ما قدرنا نبحث داخل الأقسام الحين، تحتاج نت أول مرة. البحث في أسماء السور شغّال.</p>`); return; }
     const name = Object.fromEntries([...EXTRA.hub.map(x => [x.id, x.t]), ...HUB.map(x => [x.h, x.t])]);
     const hits = rows.filter(r => !PLATFORM.blocked(r.u)).map(r => [r, match(q, r.h)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
     const top = hits.slice(0, 40);
@@ -297,8 +307,10 @@ function renderLibrary() {
     if (!list.length && !secHits.length && !top.length) out.innerHTML = `<p class="empty">ما لقينا شي بـ«${esc(raw)}». جرّب كلمة ثانية، أو اسم السورة بس.</p>`;
   });
 }
-$('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; filter = b.dataset.f; renderLibrary(); });
-$('topics').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; topic = topic === b.dataset.t ? '' : b.dataset.t; renderLibrary(); });
+// The chips are drawn again on every change: put the keyboard focus back on the one just pressed.
+const refocus = sel => { const b = document.querySelector(sel); if (b) b.focus({ preventScroll: true }); };
+$('chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; filter = b.dataset.f; renderLibrary(); refocus(`#chips [data-f="${filter}"]`); });
+$('topics').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const k = b.dataset.t; topic = topic === k ? '' : k; renderLibrary(); refocus(`#topics [data-t="${k}"]`); });
 $('grid').addEventListener('click', e => { if (e.target.closest('#libMore')) { libAll = true; renderLibrary(); } });
 $('q').addEventListener('input', renderLibrary);
 $('q').addEventListener('focus', () => { loadAll(); }, { once: true });
@@ -363,6 +375,7 @@ async function openStory(s) {
   const eps = epsOf(s);
   setInk(s);
   $('coverArt').innerHTML = artSVG(s.num);
+  eager($('coverArt'));
   const pg = !!s.pg, lastPg = pg && s === eps[eps.length - 1];
   $('read').classList.toggle('pg', pg);
   $('rKicker').textContent = pg ? 'سورة ' + s.name + ' · مع المصحف · ' + juzLabel(s.juz)
@@ -370,7 +383,8 @@ async function openStory(s) {
   $('rTitle').textContent = pg ? 'صفحة ' + AR(s.pg) : s.name;
   $('topTitle').textContent = pg ? s.name + ' · صفحة ' + AR(s.pg) : s.name;
   $('rSub').textContent = s.sub;
-  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<span class="pill">${ICON.wave}مسموعة</span>` : ''}${LATAIF.chip(s.num)}`;
+  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<button class="pill pill-btn" type="button" id="rListen">${ICON.wave}اسمعها</button>` : ''}${LATAIF.chip(s.num)}`;
+  if ($('rListen')) $('rListen').onclick = () => { const b = $('play'); if (!b.hidden) b.click(); else toast('الصوت يحمّل، لحظة.'); };
   renderPgBar(s, eps);
   const body = $('rBody');
   body.classList.add('loading');
@@ -441,9 +455,16 @@ async function openStory(s) {
 // ---------- contents list (wide screens only, see .toc in style.css) ----------
 function buildToc(body) {
   const old = $('toc'); if (old) old.remove();
+  const oldM = $('tocM'); if (oldM) oldM.remove();
   const hs = [...body.querySelectorAll('h2, h3')].filter(h => h.textContent.trim());
   tocHs = [];
   if (hs.length < 3) return;
+  // Phones: the same list folded under the title (the side list only fits wide screens).
+  const det = document.createElement('details');
+  det.id = 'tocM'; det.className = 'toc-m';
+  det.innerHTML = `<summary>${epsOf(bySlug[cur]).length > 1 ? 'في هالحلقة' : 'في هالقصة'} <small>${AR(hs.length)}</small></summary>` + hs.map((h, i) => `<a href="#${cur}" data-to="${h.id || 'h-' + i}">${esc(h.textContent.trim())}</a>`).join('');
+  det.onclick = e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); det.open = false; $(a.dataset.to).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); };
+  body.before(det);
   const nav = document.createElement('nav');
   nav.id = 'toc'; nav.className = 'toc'; nav.setAttribute('aria-label', 'محتوى القصة');
   nav.innerHTML = '<p>في هالقصة</p>' + hs.map((h, i) => { h.id = h.id || 'h-' + i; return `<a href="#${cur}" data-to="${h.id}">${esc(h.textContent.trim())}</a>`; }).join('');
@@ -742,8 +763,24 @@ addEventListener('keydown', e => {
 }
 
 // ---------- reading settings ----------
-function openSheet(on) { $('sheet').hidden = !on; $('scrim').hidden = !on; $('dock').classList.toggle('away', on); }
+// A real dialog: focus moves into it on open, Tab stays inside it, and goes back to «Aa» when it closes.
+let sheetFrom = null;
+function openSheet(on) {
+  const was = !$('sheet').hidden;
+  $('sheet').hidden = !on; $('scrim').hidden = !on; $('dock').classList.toggle('away', on);
+  if (on && !was) { sheetFrom = document.activeElement; $('sheetX').focus({ preventScroll: true }); }
+  if (!on && was && sheetFrom && sheetFrom.isConnected) { sheetFrom.focus({ preventScroll: true }); sheetFrom = null; }
+}
 $('aa').onclick = () => openSheet(true);
+$('sheetX').onclick = () => openSheet(false);
+$('sheet').addEventListener('keydown', e => {
+  if (e.key !== 'Tab') return;
+  const f = [...$('sheet').querySelectorAll('button, a[href], input, [tabindex]:not([tabindex="-1"])')].filter(x => !x.hidden && x.offsetParent !== null);
+  if (!f.length) return;
+  const first = f[0], last = f[f.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});
 $('scrim').onclick = () => openSheet(false);
 addEventListener('keydown', e => { if (e.key === 'Escape') { openSheet(false); closeGloss(); closeE(); } });
 $('smaller').onclick = () => { st.size--; applySize(); save(); };
@@ -865,7 +902,7 @@ function setNotes(doc) {
 async function loadNotes() {
   notesAt = Date.now();
   try {
-    const r = await fetch('api/notes', { cache: 'no-store' });
+    const r = await fetch('/api/notes', { cache: 'no-store' });
     if (!r.ok) return;
     const doc = await r.json();
     if (!!doc.open !== openMode) setOpenMode(!!doc.open);
@@ -969,7 +1006,7 @@ $('pinSheet').onsubmit = async e => {
   if (!pin) return;
   const go = $('pinGo'); go.disabled = true; $('pinErr').textContent = '';
   try {
-    const r = await fetch('api/unlock', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pin }) });
+    const r = await fetch('/api/unlock', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pin }) });
     if (r.ok) {
       const d = await r.json();
       tok = { t: d.token, exp: d.exp };
@@ -1051,7 +1088,7 @@ function openEditor(d, exists) {
 async function send(method, d, body, btn) {
   btn.disabled = true; $('edErr').textContent = '';
   try {
-    const r = await fetch('api/notes/' + d.id, {
+    const r = await fetch('/api/notes/' + d.id, {
       method, headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + (tok ? tok.t : '') },
       body: body ? JSON.stringify(body) : undefined
     });
@@ -1219,8 +1256,17 @@ function route() {
   return st.seen ? 'home' : 'start';
 }
 let lastHash = '', wantPin = false;
+// A story address from the other language (An-Naml is told page by page in Arabic, in episodes in English):
+// open the first part of the same surah instead of falling back to home.
+function sameSurah(h) {
+  if (!h || bySlug[h] || !/^[a-z-]+-(p?\d+)$/.test(h)) return null;
+  const base = h.replace(/-(p?\d+)$/, '');
+  const g = SURAHS.find(g => g.eps.some(e => e.slug.replace(/-(p?\d+)$/, '') === base));
+  return g ? g.eps[0].slug : null;
+}
 function show() {
   if (location.hash === '#edit') { history.replaceState(null, '', '#' + (lastHash || 'home')); wantPin = true; }
+  { const to = sameSurah(decodeURIComponent(location.hash.slice(1))); if (to) history.replaceState(null, '', '#' + to); }
   lastHash = location.hash.slice(1);
   const v = route();
   const h = decodeURIComponent(location.hash.slice(1));
@@ -1236,6 +1282,8 @@ function show() {
   cur = v === 'read' ? h : null;
   $('tabs').classList.toggle('away', v === 'read' || v === 'start' || SECTIONS.some(x => x.deep(v, h)));
   $('tabs').hidden = v === 'start';
+  // Slid away while reading: also out of the keyboard's and screen reader's way.
+  $('tabs').inert = $('tabs').classList.contains('away');
   // Wide screens: the tab bar becomes a side rail, and the page makes room for it only while it shows.
   root.dataset.rail = $('tabs').hidden || $('tabs').classList.contains('away') ? '0' : '1';
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === v));

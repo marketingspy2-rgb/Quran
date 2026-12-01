@@ -134,3 +134,27 @@ test('contact: more than five messages an hour from one address wait', async () 
   assert.strictEqual(msgs(e).length, 5);
   assert.ok(![...e.APP.map.keys()].some(k => k.includes('1.2.3.4')));
 });
+
+// From the Codex review (2026-12-01): the English edition's own shell, its API calls, framing and caching rules.
+const page = async (e, k, html) => e.APP.put('f:' + k, new TextEncoder().encode(html).buffer, { metadata: { t: 'text/html; charset=utf-8', h: k.length } });
+test('"/en/" and English app addresses get the English shell, never the Arabic one', async () => {
+  const e = env();
+  await page(e, 'index.html', '<html lang="ar">AR</html>'); await page(e, 'en/index.html', '<html lang="en">EN</html>');
+  assert.match(await (await call(e, 'GET', '/en/')).text(), /EN/);
+  assert.match(await (await call(e, 'GET', '/en/some-route')).text(), /EN/);
+  assert.match(await (await call(e, 'GET', '/')).text(), /AR/);
+  assert.match(await (await call(e, 'GET', '/some-route')).text(), /AR/);
+});
+test('"/en/api/..." reaches the same server API and answers JSON', async () => {
+  const r = await call(env(), 'GET', '/en/api/notes');
+  assert.strictEqual(r.status, 200);
+  assert.match(r.headers.get('Content-Type'), /json/);
+});
+test('pages cannot be framed by other sites; nothing is shared-cached behind the reader password', async () => {
+  const e = env(); await page(e, 'index.html', 'x'); await page(e, 'icons/a.png', 'x');
+  const r = await call(e, 'GET', '/');
+  assert.match(r.headers.get('Content-Security-Policy'), /frame-ancestors 'none'/);
+  assert.match((await call(e, 'GET', '/icons/a.png')).headers.get('Cache-Control'), /^public/);
+  const locked = env({ APP_PASSWORD: 'pw' }); await page(locked, 'icons/a.png', 'x');
+  assert.match((await call(locked, 'GET', '/icons/a.png')).headers.get('Cache-Control'), /^private/);
+});

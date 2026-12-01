@@ -284,11 +284,15 @@
 "<a class=\"home-link\" href=\"#home\">Back to home</a>"
 ],
 [
-"<summary>المصادر <span>· كل معلومة لها مصدر. والقصة مسودة لسه ما راجعها مختص شرعي</span></summary>",
-"<summary>Sources <span>· every piece of information has a source. The story is a draft, not yet reviewed by a scholar</span></summary>"
+"<summary>المصادر وملاحظات التوثيق <span>· القصة مسودة لسه ما راجعها مختص شرعي، وبعض التأملات تحتاج توثيق</span></summary>",
+"<summary>Sources and documentation notes <span>· this story is a draft, not yet reviewed by a scholar, and some reflections still need a source</span></summary>"
 ],
 [
 "data-brand=\"قصص السور\"",
 "data-brand=\"Surah Stories\""
+],
+[
+"<a class=\"hero-browse\" href=\"#library\">أو اختر سورة ثانية ←</a>",
+"<a class=\"hero-browse\" href=\"#library\">Or browse all surahs →</a>"
 ]
 ]
