@@ -9,7 +9,11 @@
 //   the browser's storage, only the token does.
 // - Teacher accounts, kits and the virtual class: worker/class.js (D1 binding DB, optional).
 // - The «تواصل معنا» form: POST /api/contact keeps each message in KV ("msg:<time>-<id>"); they are read only on the
-//   admin Worker's /messages page (no email).
+//   admin Worker's /messages page and the control panel (no email).
+// - Platform settings (KV key "site"), written by the admin control panel (qisas-admin /api/control): which sections
+//   show, hide or say «قريبًا», their order, hidden surahs, a home banner, and editing without the PIN. They are put into
+//   every index.html as it is served (var SITE_CFG=...), so the app opens already right. Story files of a hidden surah
+//   answer 404. A section or surah given an opening time opens by itself once it passes.
 // Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
 
 import { classApi } from './class.js';
@@ -38,9 +42,20 @@ const GLOSS_ID = /^[a-z0-9_-]{2,40}$/;
 async function readerToken(env) { return hmac(env.APP_PASSWORD, 'qisas-reader-v1'); }
 async function editorToken(env, exp) { return exp + '.' + await hmac(env.EDITOR_PIN, 'qisas-editor-v1:' + exp); }
 // EDITING_OPEN=1 (a plain variable) drops the PIN: anyone past the reader password can edit. For while the content is still being revised.
-const editingOpen = env => env.EDITING_OPEN === '1';
+// The control panel can also open editing (site.editOpen) without touching the Worker's variables.
+// Settings are read at most every few seconds per Worker instance (KV itself may take up to a minute to show a new value everywhere).
+const siteCache = new WeakMap();
+async function getSite(env) {
+  const c = siteCache.get(env.APP);
+  if (c && Date.now() - c.at < 5000) return c.s;
+  let s = null; try { s = await env.APP.get('site', { type: 'json', cacheTtl: 30 }); } catch (e) {}
+  s = s && typeof s === 'object' ? s : {};
+  siteCache.set(env.APP, { s, at: Date.now() });
+  return s;
+}
+const editingOpen = async env => env.EDITING_OPEN === '1' || !!(await getSite(env)).editOpen;
 async function editorOk(req, env) {
-  if (editingOpen(env)) return true;
+  if (await editingOpen(env)) return true;
   const t = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/, '');
   const [exp] = t.split('.');
   if (!env.EDITOR_PIN || !/^\d{10,}$/.test(exp || '') || +exp < Date.now()) return false;
@@ -72,9 +87,29 @@ function cleanNote(id, b) {
   return n;
 }
 
+// What the app may see of the settings (the panel keeps its own notes elsewhere).
+const due = (at, now) => typeof at === 'string' && !isNaN(Date.parse(at)) && Date.parse(at) <= now;
+function effective(s, now = Date.now()) {
+  s = s || {};
+  const sections = {};
+  for (const [id, x] of Object.entries(s.sections || {})) if (x && (x.s === 'off' || x.s === 'soon') && !due(x.at, now)) sections[id] = { s: x.s, ...(x.d ? { d: x.d } : {}) };
+  const su = s.surahs || {}, at = su.at || {};
+  const hidden = (su.hidden || []).filter(n => !due(at[n], now));
+  const slugs = hidden.flatMap(n => (su.slugs && su.slugs[n]) || []);
+  return { sections, hidden, slugs };
+}
+function publicSite(s) {
+  const { doors, order, banner, v } = s || {};
+  const e = effective(s);
+  return { v: v || 0, sections: e.sections, doors: doors || [], order: order || [], surahs: { hidden: e.hidden }, banner: banner || null };
+}
+// A short fingerprint of what the page will carry (it changes when a scheduled opening passes, not only on saves).
+const fp = t => { let h = 2166136261; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619); return (h >>> 0).toString(36); };
+
 async function api(req, env, url) {
   const p = url.pathname;
-  if (p === '/api/notes' && req.method === 'GET') return json(editingOpen(env) ? { ...(await getNotes(env)), open: true } : await getNotes(env));
+  if (p === '/api/notes' && req.method === 'GET') return json(await editingOpen(env) ? { ...(await getNotes(env)), open: true } : await getNotes(env));
+  if (p === '/api/site' && req.method === 'GET') return json(publicSite(await getSite(env)));
   if (p === '/api/unlock' && req.method === 'POST') {
     const ip = req.headers.get('CF-Connecting-IP') || 'local';
     if (await tooMany(env, ip, false)) return json({ error: 'wait' }, 429);
@@ -158,12 +193,22 @@ button{width:100%;height:50px;border:0;border-radius:999px;background:var(--bran
 
 async function serveFile(req, env, path) {
   let key = path === '/' ? 'index.html' : path.slice(1);
+  const site = await getSite(env);
+  const story = /^(?:en\/)?stories\/([a-z0-9-]+)\./.exec(key);
+  if (story && effective(site).slugs.includes(story[1])) return new Response('not found', { status: 404, headers: { ...SEC, 'Cache-Control': 'no-store' } });
   let { value, metadata } = await env.APP.getWithMetadata('f:' + key, 'arrayBuffer');
-  if (!value && !/\.[a-z0-9]+$/i.test(key)) ({ value, metadata } = await env.APP.getWithMetadata('f:index.html', 'arrayBuffer'));
+  if (!value && !/\.[a-z0-9]+$/i.test(key)) ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = 'index.html'), 'arrayBuffer'));
   if (!value) return new Response('not found', { status: 404, headers: SEC });
   const type = (metadata && metadata.t) || 'application/octet-stream';
-  const etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
-  const fresh = key === 'index.html' || key === 'sw.js' || key.endsWith('.webmanifest') || key.startsWith('stories/');
+  let etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
+  if (/(^|\/)index\.html$/.test(key)) {
+    // The settings go into the page itself; "<" is escaped so no text in them can close the script.
+    const pub = JSON.stringify(publicSite(site));
+    const cfg = pub.replace(/</g, '\\u003c').replace(/\u2028|\u2029/g, c => '\\u' + c.charCodeAt(0).toString(16));
+    value = new TextEncoder().encode(new TextDecoder().decode(value).replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';')).buffer;
+    etag = '"' + ((metadata && metadata.h) || '') + '-' + fp(pub) + '"';
+  }
+  const fresh = /(^|\/)index\.html$/.test(key) || key === 'sw.js' || key.endsWith('.webmanifest') || key.startsWith('stories/');
   const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': fresh ? 'no-cache' : 'public, max-age=300', ...SEC };
   if (req.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: head });
   const range = /bytes=(\d*)-(\d*)/.exec(req.headers.get('Range') || '');
@@ -189,7 +234,7 @@ export default {
         return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `${READER_COOKIE}=${await readerToken(env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=31536000`, ...SEC } });
       }
       const open = /^\/(fonts|icons)\//.test(p) || p === '/manifest.webmanifest';
-      const editorCall = !editingOpen(env) && (p === '/api/unlock' || (/^\/api\/notes\/[a-z0-9]+$/.test(p) && req.headers.has('Authorization')));
+      const editorCall = !(await editingOpen(env)) && (p === '/api/unlock' || (/^\/api\/notes\/[a-z0-9]+$/.test(p) && req.headers.has('Authorization')));
       if (!open && !editorCall && !safeEq(cookie(req, READER_COOKIE), await readerToken(env))) {
         if (p.startsWith('/api/')) { console.log(JSON.stringify({ api: p, blocked: 'reader-login' })); return json({ error: 'login' }, 401); }
         return (req.headers.get('Accept') || '').includes('text/html') || p === '/' ? loginPage(false) : new Response('login', { status: 401, headers: SEC });

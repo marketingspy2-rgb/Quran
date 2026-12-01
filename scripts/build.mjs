@@ -228,7 +228,7 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + ['wave6', 'kids', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['wave6', 'kids', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
@@ -238,7 +238,7 @@ function build() {
   if (pics.length) console.log(`  pictures: ${pics.length} scene pictures`);
   const artJs = rd('src/art.js').replace('/*COVERS*/[]', () => JSON.stringify(covers)).replace('/*PICS*/[]', () => JSON.stringify(pics))
     .replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/').replace('`pictures/${key}', () => EN ? '`../pictures/${key}' : '`pictures/${key}');
-  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/site.js') + '\n' + rd('src/app.js');
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/site.js') + '\n' + rd('src/platform.js') + '\n' + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.
@@ -271,7 +271,7 @@ function build() {
     .replace('__VERSION__', version);
   if (EN) {
     // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).
-    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'site.js', 'sw.js'].concat(OPT_MODS.filter(enOn).map(m => m + '.js'))
+    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'site.js', 'platform.js', 'sw.js'].concat(OPT_MODS.filter(enOn).map(m => m + '.js'))
       .flatMap(f => leftovers(root, f, rd('src/' + f)));
     if (left.length) {
       fs.writeFileSync(path.join(croot, 'ui-arabic-left.txt'), left.map(l => l.join(':')).join('\n'));
@@ -280,6 +280,9 @@ function build() {
     }
   }
   fs.writeFileSync(path.join(out, 'index.html'), shell);
+  // catalog.json: what the admin control panel (qisas-admin /control) lists: the doors and sections as the app shows
+  // them, and every surah with its story slugs. Arabic edition only; the panel reads it from the live files.
+  if (!EN) fs.writeFileSync(path.join(out, 'catalog.json'), JSON.stringify(catalog(rd('src/app.js'), extra.hub, stories)));
 
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
@@ -289,6 +292,33 @@ function build() {
 
   const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);
   console.log(`built ${stories.length} stories into ${path.relative(root, out) || out} (shell ${kb} KB, version ${version})`);
+}
+
+// The sections list and the doors are plain literals in src/app.js; they are read from there so the panel never
+// drifts from the app.
+export function catalog(appSrc, extraHub, stories) {
+  const lit = name => {
+    const a = appSrc.indexOf(`const ${name} = [`), b = appSrc.indexOf('\n];', a);
+    if (a < 0 || b < 0) throw new Error(`catalog: const ${name} not found in src/app.js`);
+    return appSrc.slice(a + `const ${name} = `.length, b + 2);
+  };
+  const hub = vm.runInNewContext(lit('HUB'), { EXTRA: { hub: extraHub } });
+  const doors = vm.runInNewContext(lit('DOORS'), {});
+  const used = new Set(doors.flatMap(d => d[3]));
+  const ulumDoor = doors.find(d => d[0] === 'ulum');
+  if (ulumDoor) ulumDoor[3].push(...hub.filter(x => !used.has(x.h)).map(x => x.h));
+  const surahs = [];
+  for (const s of stories) {
+    let g = surahs.find(x => x.num === s.num);
+    if (!g) surahs.push(g = { num: s.num, name: s.name, juz: s.juz, slugs: [], pages: !!s.pg });
+    g.slugs.push(s.slug);
+  }
+  return {
+    at: new Date().toISOString(),
+    doors: doors.map(([id, t, s, list]) => ({ id, t, s, sections: list.filter(h => hub.some(x => x.h === h)) })),
+    sections: hub.map(x => ({ id: x.h, t: x.t, s: x.s })),
+    surahs: surahs.sort((a, b) => a.num - b.num),
+  };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
