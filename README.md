@@ -59,9 +59,12 @@ npm run icons     # يرسم الأيقونات من جديد
 العامل `qisas-app` (`wrangler.jsonc`) يقدّم التطبيق من KV مشترك مع عامل لوحة المتابعة `qisas-admin`. الرفع يمر عبر اللوحة لأنها تحمل مفتاح الرفع:
 
 ```bash
-npm run build
+npm run build:all   # العربي والإنجليزي معًا
+node scripts/deploy-app.mjs --key-file /mnt/project-files/admin-dashboard/.deploy-key --dry   # راجع عدد «to remove»، المفروض قريب من صفر
 node scripts/deploy-app.mjs --key-file /mnt/project-files/admin-dashboard/.deploy-key
 ```
+
+انتبه: النشر يحذف من الموقع أي ملف مو موجود في `dist`. `npm run build` لحاله يبني العربي بس ويمسح `dist/en`، لذلك سكربت النشر يرفض يكمل إذا ناقصة وحدة من النسختين.
 
 أسرار العامل (تنحط مرة وحدة، وما تنكتب في أي ملف): `EDITOR_PIN` الرقم السري للتعديل، و`APP_PASSWORD` كلمة مرور القراء (اختيارية، ما دام المحتوى ما راجعه مختص شرعي). الشروح الإضافية محفوظة في KV تحت `notes`، وتطلع للإدارة في `/notes` في لوحة المتابعة.
 

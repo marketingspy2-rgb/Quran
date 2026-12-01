@@ -669,7 +669,8 @@ function place() {
   document.querySelectorAll('.cr-row').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   document.querySelectorAll('.cr-btn').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   if (!P || P.view.querySelector('.cr-btn')) return;
-  if (P.slot) { const b = button(); b.classList.add('in-cover'); P.slot.prepend(b); return; }
+  // A story keeps its cover for reading and listening; its «احفظها صور» button waits at the end, beside «شارك القصة».
+  if (P.slot) return;
   const row = document.createElement('div'); row.className = 'cr-row';
   row.append(button(), linkButton());
   const after = P.sub && P.sub.previousElementSibling === P.title ? P.sub : P.title;

@@ -614,8 +614,10 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 
   // «احفظها صور»: a story and a section entry become ordered carousels: cover first, every slide drawn, no app name on them
   for (const r of ['al-fil', 'mawqif/e/huzn']) {
-    await page.goto(base + '#' + r); await page.waitForSelector('.cr-btn');
-    await page.click('.cr-btn'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    // a story's button sits at its end (beside «شارك القصة»); other screens have it under the title
+    const btn = r === 'al-fil' ? '#saveImgs' : '.cr-btn';
+    await page.goto(base + '#' + r); await page.waitForSelector(r === 'al-fil' ? '#rBody p' : '.cr-btn');
+    await page.click(btn); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
     const n = await page.locator('#crStrip img').count();
     assert.ok(n >= 3, r + ': carousel has its slides (' + n + ')');
     await shot(page, '49-carousel-' + r.replace(/\W/g, '-'));
@@ -671,6 +673,44 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await lp.fill('input[name=password]', 'test-pass'); await lp.click('button');
   await lp.waitForSelector('#start:not([hidden])');
   await lc.close(); locked.close();
+
+  // From the Codex review (2026-12-01): keyboard, search and language fixes, on a desktop-sized screen too
+  {
+    const dc = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const dp = await dc.newPage();
+    dp.on('pageerror', e => errors.push(e.message));
+    await dp.goto(base + '#ad-duha'); await dp.waitForSelector('#rBody p');
+    // settings: focus goes in, Tab stays inside, Esc brings it back to «Aa»
+    await dp.focus('#aa'); await dp.keyboard.press('Enter');
+    await dp.waitForSelector('#sheet:not([hidden])');
+    assert.strictEqual(await dp.evaluate(() => document.activeElement.id), 'sheetX', 'focus moves into the settings');
+    for (let i = 0; i < 12; i++) await dp.keyboard.press('Tab');
+    assert.ok(await dp.evaluate(() => document.getElementById('sheet').contains(document.activeElement)), 'Tab stays inside the settings');
+    await dp.keyboard.press('Escape');
+    assert.strictEqual(await dp.evaluate(() => document.activeElement.id), 'aa', 'focus returns to Aa');
+    // the language switch keeps the story
+    await dp.click('#aa'); await dp.click('#sheet .lang-sw');
+    await dp.waitForURL(/\/en\/index\.html#ad-duha$/); await dp.waitForSelector('#rBody p');
+    assert.strictEqual(await dp.evaluate(() => document.documentElement.lang), 'en');
+    // "/en/" itself is the English edition
+    await dp.goto(base + '/en/'); await dp.waitForSelector('#home:not([hidden]), #start:not([hidden])');
+    assert.strictEqual(await dp.evaluate(() => document.documentElement.lang), 'en', '/en/ serves English');
+    // English API calls reach the server and get JSON
+    assert.strictEqual(await dp.evaluate(() => fetch('/api/notes').then(r => r.headers.get('Content-Type'))).then(t => /json/.test(t)), true);
+    // a filter chip keeps the keyboard focus; clearing the search leaves no old results behind
+    await dp.goto(base + '#library'); await dp.waitForSelector('#chips .chip');
+    await dp.focus('#chips .chip:nth-child(2)'); await dp.keyboard.press('Enter');
+    assert.ok(await dp.evaluate(() => document.activeElement.classList.contains('chip')), 'focus stays on the chip');
+    await dp.fill('#q', 'موسى'); await dp.fill('#q', ''); await dp.waitForTimeout(800);
+    assert.strictEqual(await dp.$$eval('#qAll .qa-row', l => l.length), 0, 'no results for an empty box');
+    await dc.close();
+  }
+  // Phones: a long episode has its contents folded under the title
+  await page.goto(base + '#al-baqarah-1'); await page.waitForSelector('#rBody p');
+  if (await page.$$eval('#rBody h2, #rBody h3', l => l.length) >= 3) {
+    await page.click('#tocM summary');
+    assert.ok(await page.$eval('#tocM a', a => a.offsetParent !== null), 'phone contents list opens');
+  }
 
   const real = errors.filter(e => !/net::ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e));
   assert.deepStrictEqual(real, [], 'no page errors');

@@ -84,7 +84,7 @@ const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>';
 
 // ---------- the screens (added to the page once) ----------
 $('tabs').insertAdjacentHTML('beforeend', '<a href="#prophets" data-tab="prophets"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2"/><circle cx="12" cy="8" r="2"/><circle cx="19" cy="15" r="2"/><path d="M6.2 16.4l4.6-6.8M13.8 9.2l3.6 4.4"/></svg><span>الأنبياء</span></a>');
-$('tabs').insertAdjacentHTML('beforebegin', `
+$('main').insertAdjacentHTML('beforeend', `
 <section class="view tabbed" id="prophets" hidden>
   <header class="top"><div><p class="hello">من آدم إلى محمد ﷺ</p><h1 class="h-title">قصص الأنبياء</h1></div></header>
   <div id="pHome"></div>

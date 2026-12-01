@@ -14,6 +14,11 @@ const keyFile = arg('--key-file');
 const KEY = (process.env.DEPLOY_KEY || (keyFile ? fs.readFileSync(keyFile, 'utf8') : '')).trim();
 const dry = process.argv.includes('--dry');
 if (!KEY) { console.error('DEPLOY_KEY (or --key-file) is required'); process.exit(1); }
+// Files missing from dist/ are DELETED from the live site. A plain "npm run build" makes only the Arabic edition (and
+// wipes dist/en), so refuse to go on unless both editions are there: build with "npm run build:all".
+for (const must of ['index.html', 'sw.js', 'en/index.html', 'en/sw.js']) {
+  if (!fs.existsSync(path.join(dir, must))) { console.error(`${path.join(dir, must)} is missing. Build both editions first: npm run build:all`); process.exit(1); }
+}
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.woff2': 'font/woff2', '.png': 'image/png', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain; charset=utf-8' };
