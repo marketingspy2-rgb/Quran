@@ -80,27 +80,31 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 export const SURAH_EN = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '../content-en/surahs.json'), 'utf8'));
-export function parseStoryEn(md, file) {
+// Translated editions (English, and the languages built on it): `lang` (from i18n/langs.json) gives the word for
+// "Episode", the "Ayahs X to Y" pattern of a heading, and the surah names (default: the English ones).
+const EN_LANG = { episode: 'Episode', ayahs: 'Ayahs? (\\d+) to (\\d+)', ayahsText: 'Ayahs $1 to $2' };
+export function parseStoryEn(md, file, lang = EN_LANG, names = SURAH_EN) {
+  const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const m = file.match(/^(\d{3})-([a-z-]+?)(?:-(\d{1,2}))?\.md$/);
   if (!m) throw new Error(`${file}: name must look like 093-ad-duha.md or 002-al-baqarah-12.md`);
   const num = +m[1], ep = m[3] ? +m[3] : 0;
-  if (!SURAH_EN[num]) throw new Error(`${file}: no surah ${num}`);
+  if (!names[num]) throw new Error(`${file}: no surah ${num}`);
   const slug = file.replace(/\.md$/, '').replace(/^\d{3}-/, '');
-  const name = SURAH_EN[num][0];
+  const name = names[num][0];
   const det = md.indexOf('<details>');
   const body = det < 0 ? md : md.slice(0, det), tail = det < 0 ? '' : md.slice(det);
   const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
   const h = blocks.shift();
   if (!h || !h.startsWith('# ')) throw new Error(`${file}: missing "# title"`);
   const heading = h.slice(2).trim();
-  const said = heading.match(/Episode (\d+)/);
-  if (ep && (!said || +said[1] !== ep)) throw new Error(`${file}: title must say "Episode ${ep}"`);
+  const said = heading.match(new RegExp(reEsc(lang.episode) + ' (\\d+)'));
+  if (ep && (!said || +said[1] !== ep)) throw new Error(`${file}: title must say "${lang.episode} ${ep}"`);
   if (!ep && said) throw new Error(`${file}: title names an episode but the file has no episode number`);
-  const title = ep ? `${name}: Episode ${ep}` : name;
-  let sub = heading.replace(/^[^:]*:?/, '').replace(/^\s*Episode \d+\s*:?/, '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  const title = ep ? `${name}: ${lang.episode} ${ep}` : name;
+  let sub = heading.replace(/^[^:]*:?/, '').replace(new RegExp('^\\s*' + reEsc(lang.episode) + ' \\d+\\s*:?'), '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
   if (!sub && blocks[0] && !/^[#\-(*]|\*\*|\{\{/.test(blocks[0]) && !blocks[0].includes('\n') && blocks[0].length <= 160) sub = blocks.shift();
-  const range = heading.match(/\(Ayahs? (\d+) to (\d+)\)/i);
-  if (!sub && range) sub = `Ayahs ${range[1]} to ${range[2]}`;
+  const range = heading.match(new RegExp('\\(' + lang.ayahs + '\\)', 'i'));
+  if (!sub && range) sub = lang.ayahsText.replace('$1', range[1]).replace('$2', range[2]);
   const { paras, sources, words } = parseBlocks(blocks, tail, file);
   return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words, en: true };
 }
@@ -348,10 +352,13 @@ export function placeFigures(story, list) {
   });
 }
 
+// lang: 'ar', or a translated edition's entry of i18n/langs.json (the English one by default for 'en').
+const EN_SOURCES = { sourcesLabel: 'Sources', sourcesNote: 'English meanings of the ayahs: Saheeh International. Every other quotation (scholars, hadith) is our own translation of the Arabic.' };
 export function renderSources(story, lang = 'ar') {
   if (!story.sources.length) return '';
   const md = s => esc(s).replace(/\{\{[0-9:,\-]+\|([^{}]+)\}\}/g, '“$1”').replace(/\*([^*]+)\*/g, '<em>$1</em>');
-  // The English edition says once, under every story, where the ayahs' English comes from.
-  const extra = lang === 'en' ? ['English meanings of the ayahs: Saheeh International. Every other quotation (scholars, hadith) is our own translation of the Arabic.'] : [];
-  return `<details class="sources"><summary>${lang === 'en' ? 'Sources' : 'المصادر'}</summary><ul>${story.sources.concat(extra).map(s => `<li>${lang === 'en' ? md(s) : esc(s)}</li>`).join('')}</ul></details>`;
+  const L = lang === 'en' ? EN_SOURCES : lang && typeof lang === 'object' ? lang : null;
+  // A translated edition says once, under every story, where the ayahs' meanings come from.
+  const extra = L ? [L.sourcesNote] : [];
+  return `<details class="sources"><summary>${L ? esc(L.sourcesLabel) : 'المصادر'}</summary><ul>${story.sources.concat(extra).map(s => `<li>${L ? md(s) : esc(s)}</li>`).join('')}</ul></details>`;
 }
