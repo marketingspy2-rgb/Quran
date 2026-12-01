@@ -228,7 +228,7 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + ['wave6', 'kids', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + ['wave6', 'kids', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
@@ -238,7 +238,7 @@ function build() {
   if (pics.length) console.log(`  pictures: ${pics.length} scene pictures`);
   const artJs = rd('src/art.js').replace('/*COVERS*/[]', () => JSON.stringify(covers)).replace('/*PICS*/[]', () => JSON.stringify(pics))
     .replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/').replace('`pictures/${key}', () => EN ? '`../pictures/${key}' : '`pictures/${key}');
-  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/app.js');
+  const js = (EN ? fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8') + '\n' : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/site.js') + '\n' + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   // English edition: display texts that come from the build scripts themselves (section names, book names...) are
   // swapped by exact match from i18n/en/data.json, in every data file and in the data inside the page.
@@ -252,8 +252,10 @@ function build() {
   }
   if (EN) { try { new vm.Script(js); } catch (e) { throw new Error(`English edition: the page script does not compile after the i18n swaps (check quotes in i18n/en/*.js.json): ${e.message}`); } }
   const data = JSON.stringify(index);
+  // The basic pages (about, sources, contact, privacy, terms): content/site.json, or content-en/site.json in English.
+  const siteData = JSON.stringify(JSON.parse(rc('content/site.json')));
   const glossData = JSON.stringify(gloss);
-  const version = crypto.createHash('sha256').update(css + js + data + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + teacherData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const version = crypto.createHash('sha256').update(css + js + data + siteData + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + teacherData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
   let shell = rd('src/index.html')
     .replace('/*CSS*/', () => css)
@@ -265,10 +267,11 @@ function build() {
     .replace('"__LATAIF__"', () => lataifDataX)
     .replace('"__EXTRA__"', () => extraDataX)
     .replace('"__TEACHER__"', () => teacherData)
+    .replace('"__SITE__"', () => siteData)
     .replace('__VERSION__', version);
   if (EN) {
     // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).
-    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'sw.js'].concat(OPT_MODS.filter(enOn).map(m => m + '.js'))
+    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'site.js', 'sw.js'].concat(OPT_MODS.filter(enOn).map(m => m + '.js'))
       .flatMap(f => leftovers(root, f, rd('src/' + f)));
     if (left.length) {
       fs.writeFileSync(path.join(croot, 'ui-arabic-left.txt'), left.map(l => l.join(':')).join('\n'));

@@ -1130,6 +1130,7 @@ const SECTIONS = [
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
+  { views: ['site'], route: h => SITE.owns(h) && 'site', show: (v, h) => { if (v === 'site') SITE.show(h, { confetti }); }, deep: () => false },
   { views: ['extra'], route: h => EXTRA.owns(h) && 'extra', show: (v, h) => { if (v === 'extra') EXTRA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'extra' && EXTRA.deep(h) },
 ].filter(Boolean);
 // The tab bar has one «الأقسام» tab for all of them; each section is a card on that screen.
@@ -1238,7 +1239,7 @@ function show() {
   if (byH[h] && v !== 'read') backToDoor(el, h);
   RIHLA.track(h);
   trackPath(h);
-  { const tab = v === 'sections' || SECTIONS.some(x => x.views.includes(v)) ? 'sections' : v;
+  { const tab = v === 'sections' || (v !== 'site' && SECTIONS.some(x => x.views.includes(v))) ? 'sections' : v;
     document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab)); }
   if (SECTIONS.some(x => x.views.includes(v)) && !st.seen) { st.seen = true; save(); }
   applyEditing();
