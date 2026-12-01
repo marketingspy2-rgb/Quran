@@ -7,10 +7,17 @@ import path from 'node:path';
 
 const ARABIC = /[؀-ۿ]/;
 
-export function translateSource(root, file, text) {
+// Other languages (i18n/<lang>/<file>.json) use the same pairs with their own "to"; a pair they have not
+// translated yet keeps the English one, so a language can be filled in gradually.
+export function translateSource(root, file, text, lang = 'en') {
   const f = path.join(root, 'i18n/en', file + '.json');
   if (!fs.existsSync(f)) return text;
-  const pairs = JSON.parse(fs.readFileSync(f, 'utf8'));
+  let pairs = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const fx = path.join(root, 'i18n', lang, file + '.json');
+  if (lang !== 'en' && fs.existsSync(fx)) {
+    const own = new Map(JSON.parse(fs.readFileSync(fx, 'utf8')));
+    pairs = pairs.map(([from, to]) => [from, own.has(from) ? own.get(from) : to]);
+  }
   const missing = [];
   for (const [from, to] of pairs) {
     if (!text.includes(from)) { missing.push(from); continue; }

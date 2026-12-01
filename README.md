@@ -69,3 +69,19 @@ node scripts/deploy-app.mjs --key-file /mnt/project-files/admin-dashboard/.deplo
 أسرار العامل (تنحط مرة وحدة، وما تنكتب في أي ملف): `EDITOR_PIN` الرقم السري للتعديل، و`APP_PASSWORD` كلمة مرور القراء (اختيارية، ما دام المحتوى ما راجعه مختص شرعي). الشروح الإضافية محفوظة في KV تحت `notes`، وتطلع للإدارة في `/notes` في لوحة المتابعة.
 
 العامل القديم `kalima` تطبيق ثاني، لا تنشر فوقه. هو مربوط بفرع `main` في Cloudflare ويبني مع كل دمج، فوقّفنا بناءه عمدًا: `scripts/build.mjs` يطلع بخطأ إذا اشتغل داخل بناء Cloudflare (`WORKERS_CI`). يعني التطبيق القديم يظل مثل ما هو على رابطه.
+
+## Languages
+
+Every edition is listed in `i18n/langs.json`. Arabic is the original. English (`dist/en`) swaps the UI texts
+(`i18n/en`) and reads `content-en`. Every other language (Indonesian, Urdu, Turkish, French, Bengali, Malay) is
+built on the English edition:
+
+- UI texts: `i18n/<lang>/<file>.json`, the same `[Arabic, text]` pairs as `i18n/en/<file>.json`; a pair not
+  translated yet stays English (`node scripts/langs.mjs gaps <lang>` lists them). Extra styles: `i18n/<lang>/*.css`.
+- Stories: `content-<lang>/stories/`, the same file names and paragraphs as `content-en/stories/`, with the
+  language's word for "Episode" in the title. Ayahs are tokens `{{S:A|text}}` copied exactly from the language's
+  published translation, `content-<lang>/verses.json` (made by `scripts/lang_verses.py`). Check every story with
+  `node scripts/langs.mjs check <lang>`. Pictures follow the English story by paragraph position.
+- A language goes live (in the language list, in `npm run build:all`, in `dist/<lang>`) once it has stories. Only the
+  sections named in its `sections` are shown; every other section is switched off and its files are left out.
+- `node scripts/langs.mjs status` shows every language. Browser check of a built language: `node test/langs-e2e.cjs dist <lang>`.

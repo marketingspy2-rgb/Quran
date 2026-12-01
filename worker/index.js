@@ -154,9 +154,11 @@ async function api(req, env, url) {
 // ---------- contact form ----------
 const EMAIL = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[a-z]{2,24}$/i;
 const CONTACT_KINDS = ['note', 'error', 'idea', 'other'];
+// The editions a contact message can come from (i18n/langs.json).
+const LANG_CODES = ['ar', 'en', 'id', 'ur', 'tr', 'fr', 'bn', 'ms'];
 export function cleanMessage(b) {
   const s = (v, max) => typeof v === 'string' ? v.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max) : '';
-  const m = { name: s(b.name, 80), email: s(b.email, 200), kind: CONTACT_KINDS.includes(b.kind) ? b.kind : 'other', text: s(b.text, 4000), page: s(b.page, 200), lang: b.lang === 'en' ? 'en' : 'ar' };
+  const m = { name: s(b.name, 80), email: s(b.email, 200), kind: CONTACT_KINDS.includes(b.kind) ? b.kind : 'other', text: s(b.text, 4000), page: s(b.page, 200), lang: LANG_CODES.includes(b.lang) ? b.lang : 'ar' };
   if (m.text.length < 5) return { error: 'text' };
   if (m.email && !EMAIL.test(m.email)) return { error: 'email' };
   return { m };
@@ -195,16 +197,20 @@ button{width:100%;height:50px;border:0;border-radius:999px;background:var(--bran
 }
 
 async function serveFile(req, env, path) {
-  // A folder ("/", "/en/") is its own index.html. Any other address without a file extension is a page of the app:
-  // the English edition's own shell under /en/, the Arabic one everywhere else.
+  // A folder ("/", "/en/", "/id/") is its own index.html. Any other address without a file extension is a page of the
+  // app: its language edition's own shell (/en/..., /id/...), the Arabic one everywhere else.
   let key = path.slice(1);
   if (key === '' || key.endsWith('/')) key += 'index.html';
-  const shellKey = /^en(\/|$)/.test(key) ? 'en/index.html' : 'index.html';
+  const lang = /^([a-z]{2})(\/|$)/.exec(key), shellKey = lang ? lang[1] + '/index.html' : 'index.html';
   const site = await getSite(env);
-  const story = /^(?:en\/)?stories\/([a-z0-9-]+)\./.exec(key);
+  const story = /^(?:[a-z]{2}\/)?stories\/([a-z0-9-]+)\./.exec(key);
   if (story && effective(site).slugs.includes(story[1])) return new Response('not found', { status: 404, headers: { ...SEC, 'Cache-Control': 'no-store' } });
   let { value, metadata } = await env.APP.getWithMetadata('f:' + key, 'arrayBuffer');
-  if (!value && !/\.[a-z0-9]+$/i.test(key)) ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = shellKey), 'arrayBuffer'));
+  if (!value && !/\.[a-z0-9]+$/i.test(key)) {
+    // A page of a language edition (/en/..., /id/...) opens that edition's shell when it exists, else the Arabic one.
+    if (shellKey !== 'index.html') ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = shellKey), 'arrayBuffer'));
+    if (!value) ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = 'index.html'), 'arrayBuffer'));
+  }
   if (!value) return new Response('not found', { status: 404, headers: SEC });
   const type = (metadata && metadata.t) || 'application/octet-stream';
   let etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
@@ -235,8 +241,8 @@ async function serveFile(req, env, path) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
-    // Older copies of the English edition asked for "/en/api/...": that is the same server API.
-    if (url.pathname.startsWith('/en/api/')) url.pathname = url.pathname.slice(3);
+    // Older copies of a language edition asked for "/en/api/...": that is the same server API.
+    if (/^\/[a-z]{2}\/api\//.test(url.pathname)) url.pathname = url.pathname.slice(3);
     const p = url.pathname;
     if (env.APP_PASSWORD) {
       if (p === '/__login' && req.method === 'POST') {
