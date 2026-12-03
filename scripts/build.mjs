@@ -238,7 +238,7 @@ function build() {
   for (const x of won.data.items) wFull[x.id] = { v: x.v, html: x.html, note: x.note, src: x.src, quiz: x.quiz };
   fs.writeFileSync(path.join(out, 'wonders.json'), JSON.stringify({ items: wFull }));
   files.push('wonders.json');
-  const wonData = JSON.stringify({ cats: won.data.cats, levels: won.data.levels,
+  const wonData = JSON.stringify({ cats: won.data.cats, levels: won.data.levels, film: won.data.film,
     items: won.data.items.map(x => ({ id: x.id, cat: x.cat, title: x.title, hook: x.hook, level: x.level, k: [...new Set(x.v.map(v => v.ref.replace(/ [^ ]+$/, '')))].join(' ') })) });
   console.log(`  wonders: ${won.data.items.length} entries in ${won.data.cats.length} categories`);
 

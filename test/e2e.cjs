@@ -329,7 +329,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   }
 
   // No horizontal scroll at phone width
-  for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth']) {
+  for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth', '#wonders/azwaj']) {
     await page.goto(base + h); await page.waitForTimeout(300);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
   }
@@ -342,6 +342,14 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.strictEqual(await page.$$eval('#wonders .wn-cat', l => l.length), 9, 'nine categories');
   assert.ok(await page.$eval('#tabs', el => !el.classList.contains('away')), 'tab bar stays on the section home');
   await shot(page, '11-wonders-home');
+  // the film «كل شيء زوجين»: opens from its card, plays by itself, pauses on tap
+  await page.click('#wonders .wn-fcard');
+  await page.waitForSelector('#wnFStage .wn-fcap.in');
+  const firstPair = await page.$eval('#wnFA', el => el.textContent);
+  await page.waitForFunction(a => document.getElementById('wnFA').textContent !== a, firstPair, { timeout: 8000 });
+  await page.click('#wnFStage'); assert.ok(await page.$eval('#wnFStage', el => el.classList.contains('paused')), 'tap pauses the film');
+  await shot(page, '11b-wonders-film');
+  await page.goto(base + '#wonders'); await page.waitForSelector('#wonders .wn-cat');
   await page.fill('#wnWq', 'غيث');
   await page.waitForSelector('#wnWFound .wn-row');
   await page.fill('#wnWq', '');
