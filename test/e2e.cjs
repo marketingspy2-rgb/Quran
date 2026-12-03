@@ -573,6 +573,24 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.ok(m > 0 && m <= n, 'the «وعد» switch filters the inventory'); await shot(page, '37-wuud-jard');
     await page.goto(base + '#wuud/m'); await page.waitForSelector('#extra .wd-m');
   }
+  // خطوات الشيطان: the enemy's file and the staircase, an entry with «وين تشوفها اليوم» and «سكّر الباب», the inventory filters
+  if (extraIds.includes('khutuwat')) {
+    await page.goto(base + '#khutuwat'); await page.waitForSelector('#extra .kh-file dl a');
+    assert.ok(await page.$('#extra .kh-stairs .kh-step'), 'his tools show as a staircase');
+    await shot(page, '38-khutuwat-home');
+    await page.click('#extra .kh-stairs a.kh-step'); await page.waitForSelector('#extra .kh-alan');
+    assert.ok(await page.$('#extra .kh-ilaj input'), 'an entry has small steps that close the door');
+    await shot(page, '39-khutuwat-entry');
+    if (await page.$('#extra a[href="#khutuwat/j"]')) {
+      await page.goto(base + '#khutuwat/j'); await page.waitForSelector('#extra .kh-v');
+      const n = await page.$$eval('#extra .kh-v', l => l.length);
+      await page.click('#extra .kh-tags button[data-side="khutuwat"]'); await page.waitForSelector('#extra .kh-chips button');
+      await page.click('#extra .kh-chips button'); await page.waitForTimeout(200);
+      const m = await page.$$eval('#extra .kh-v', l => l.length);
+      assert.ok(m > 0 && m <= n, 'a side and a tool filter the inventory'); await shot(page, '40-khutuwat-jard');
+      await page.goto(base + '#khutuwat/m'); await page.waitForSelector('#extra .kh-m');
+    }
+  }
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
   if (extraIds.includes('places')) {
     await page.goto(base + '#places'); await page.waitForSelector('#xMap .x-pin');
