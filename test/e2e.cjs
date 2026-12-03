@@ -649,6 +649,32 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     await shot(page, '49-carousel-' + r.replace(/\W/g, '-'));
     await page.click('[data-ca="close"]');
   }
+  // «هويتي»: a visitor's logo, name and colours go on the carousel and the cards, and stay on this device only
+  {
+    const LOGO = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAFB0lEQVR42u3dy1EsMRBE0WkFJrDGEYIlZmAdZrAkcIQ1PoADfAYYqT461wCCJ9WdzOp+wOkEAAAAAABScDiCdbw+3r5f6mvdPLy4O4LsLQF5CEIG0hCEEIQhCCnIQhBSkIUgpABZCEIMohCEFGQhCDGIQhBiEIUgxCAKQYhBlDIMcsD5b5AgxJAmBCEGUVQscqhdBCEHSVQsB43qlWuQA+6xgSDkIImKRQyVS4KQA3XueTg0uO9igpCDJHaQTeW4e7r+99d4vn+zk+woSCc5LiHCzuJkkeQgR10huguTQZKDHL2k6CZLtCQHOfpK0UWWSEkOcuwhRXVZoiQ5yLGnGBVFiZDkIMfeYlQTZbUkBzmIUU2UlZIc5CBGRVFWSTLIQY6K57Nqnq5cPM49q+7/xSUsQbKlBzl6nNuKuTp2koMYPXeTmfvIIAeqn+fMORsuE841oGJlSA9i7FW5ZlStQQ50Oe8ZczfIAZJstIOQw/mnFSQ6PchBkkvP4XApcB8LBIlMD3KQZNY8DnKAJE0rFjncU/qKFZUe5CDJivkcrg6YJIj0QPcUGQ4Z7m+CIBHpQQ6SrJ5XOwhwaUGkB3ZJkeEw4V5VLGCNIKvrlfSQIpE1azg8uOcLCeKPa6IDv5njtAkiPaSIJR3osqSvrFfSQ4pkqVkSBKgkiPSQIuUE8fQKHTlnrlMliPRAtjmwgwD/EUS9ws41K02CqFfIOA8qFkAQYIIgq/YP9QqRc/HdnEsQQMUCigqiXiHzfEgQ4C+CeEGInfhq3iUIkLVi2T+QfU4kCEAQgCAAQYBwQTzixY58NvdhCeIJFirMi4oFEAQgCEAQgCAAQQCCAAQBCAIQBABBAIIABAEIAhAEIAhAkLN4vn9z+kg/L58KcvPwcrgS7MZnc69iAXYQgCAAQYBtBPEkC9nnRIIAfxHEo17sxFfzLkGAzBXLHoLM8yFBAIIAEwRZtairWYici+/mXIIAKhZQXBA1Cxnn4UdBvDBEZ36abxULqCKImoVsc3CWIGoWdqxXKSuWFJEeKhbQbQdZWbOkiPTIUK8kCFBVECkiPcoJ4mkWOvCbOU5dsaSI9ChXsVanCEnIEZUelnSggyBSRHqUEiRiWScJOVbXKxULmCWIFEH39CiZICQhR5klPerFIUnIsWpO7SDATEGkCLqmR/kEIYl7Sp8gkSlCEnLMnsuR6ZshCTmyzeNwGXAfiwSJ/nkRkpDj0nM4XA6c/0JBMvzUIUn2PfdLz9+o8E2ShBxRczd1kF8fb98zXN7d07UJbv5BNOtDebhEONcgQTL9FhSS9D3PmXO2ZICzVC2Vq98HzewP4dHhHyFNyDGLq90vW5r4QEmxpGf9rYzSpOb5rJqn5UObbR+xm9T74Fj5YRvyqZ5Zkt1FyZ6oq5tIWO3JLsluolSomhE1PXQvqCBJd1Gq7GBRO2z44lxFkk6yVHswEfmAJ8WTpWqSVJSl6tO66KefaR69VpUksyzVH2FneDWQ6t1EdUmihen0TifLe7N0L+86STJLnO4vNzO9VE75dru7JKghx+mU9OdB/LFQchCEJChw38OhwT0X20HsJcSQINKEHAUYDhXusUHFUrmIIUGkCTkI4tDJUYc2A6ZyEYMgRCGGiuVynL8EkSbEIAhRiEEQohCDIETBnjve9gstWUhBEKIQgyBkIQVByEIKgpCFFAQhDCEIQhoyEAQB8pAAAAAAAPrxAdWywWjT3ZYDAAAAAElFTkSuQmCC', 'base64');
+    await page.goto(base + '#al-fil'); await page.waitForSelector('#rBody p');
+    await page.click('#saveImgs'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    await page.click('#crSheet .hw > summary');
+    await page.setInputFiles('#crSheet input[data-hw-file]', { name: 'logo.png', mimeType: 'image/png', buffer: LOGO });
+    await page.waitForSelector('#crSheet .hw-prev img');
+    await page.fill('#hwHandle', '@test.account'); await page.press('#hwHandle', 'Enter');
+    await page.waitForSelector('#crSheet [data-hw-pal="3"]'); await page.click('#crSheet [data-hw-pal="3"]');
+    await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    const hw = await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-hawiya')));
+    assert.ok(hw.on && hw.logo.startsWith('data:image/png') && hw.handle === '@test.account' && hw.pal, 'identity saved on the device');
+    assert.ok(await page.locator('#crStrip img').count() >= 3, 'carousel redrawn with the identity');
+    await shot(page, '49-hawiya-carousel');
+    await page.click('[data-ca="close"]');
+    await page.goto(base + '#ad-duha'); await page.waitForSelector('#rBody .sh-mk');
+    await page.click('#rBody .sh-mk'); await page.waitForSelector('#shPrev canvas', { timeout: 30000 });
+    await page.waitForSelector('#shSheet [data-hw-pos="tl"]', { state: 'attached' });
+    await page.evaluate(() => document.querySelector('#shSheet .hw').open = true);
+    await page.click('#shSheet [data-hw-pos="tl"]'); await page.waitForSelector('#shPrev canvas');
+    await shot(page, '49-hawiya-card');
+    await page.click('#shSheet [data-hw-on="0"]');
+    assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-hawiya')).on), false, 'identity can be turned off');
+    await page.keyboard.press('Escape');
+  }
   // Visitor journey: today's session, the notebook and the map
   await page.goto(base + '#jalsa'); await page.waitForSelector('#rihla .rh-fig');
   await shot(page, '50-jalsa');

@@ -32,7 +32,7 @@ const T = {
   verseSrc: 'نص الآيات من المصحف.',
   of: (i, n) => `${AR(i)} / ${AR(n)}`,
   partOf: (i, n) => `الجزء ${AR(i)} من ${AR(n)}`,
-  note: 'الصور بدون شعار أو رابط. نص الآيات من المصحف كما هو.',
+  note: 'نص الآيات من المصحف كما هو. تقدر تحط شعارك وألوانك من «هويتي».',
   close: 'سكّر',
 };
 const AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
@@ -308,8 +308,14 @@ function paginate(x, blocks, F, box) {
 function frame(F) { const c = document.createElement('canvas'); c.width = F.w; c.height = F.h; return c; }
 function box(fmtKey) {
   const F = FMT[fmtKey], side = 88;
-  const top = fmtKey === 'st' ? 250 : 150, bottom = fmtKey === 'st' ? 300 : 140;
-  return { F, side, top, w: F.w - side * 2, h: F.h - top - bottom, bottom };
+  const top0 = fmtKey === 'st' ? 250 : 150, bottom0 = fmtKey === 'st' ? 300 : 140;
+  let top = top0, bottom = bottom0, mark = null;
+  // «هويتي»: the visitor's logo and name get their own band at the top or bottom, so nothing sits under them
+  if (typeof HAWIYA !== 'undefined' && HAWIYA.active()) {
+    const h = HAWIYA.height(1), up = HAWIYA.pos[0] === 't';
+    if (up) { mark = { y: top0 - 100 }; top += h + 24; } else { mark = { y: F.h - bottom0 - h }; bottom += h + 24; }
+  }
+  return { F, side, top, w: F.w - side * 2, h: F.h - top - bottom, bottom, bottom0, mark };
 }
 function header(x, B, P, i, n, pal) {
   const { F, side } = B, R = F.w - side;
@@ -325,7 +331,7 @@ function header(x, B, P, i, n, pal) {
 }
 function footer(x, B, i, n, pal) {
   const { F, side } = B;
-  const y = F.h - B.bottom + 70;
+  const y = F.h - B.bottom0 + 70;
   // progress: one dot per slide (a bar when there are many)
   if (n <= 24) {
     const r = 6, gap = 10, w = n * (r * 2) + (n - 1) * gap;
@@ -425,9 +431,10 @@ async function drawCover(P, B, n, pal, art, partLbl) {
   // swipe hint and count at the very bottom
   x.font = `700 30px ${FONT}`; x.fillStyle = 'rgba(255,255,255,.85)';
   x.direction = RTL ? 'rtl' : 'ltr'; x.textAlign = RTL ? 'left' : 'right';
-  if (n > 1) x.fillText(T.swipe + ' ←', RTL ? side : R, F.h - B.bottom + 70);
+  if (n > 1) x.fillText(T.swipe + ' ←', RTL ? side : R, F.h - B.bottom0 + 70);
   x.textAlign = RTL ? 'right' : 'left'; x.fillStyle = 'rgba(255,255,255,.7)';
-  x.fillText(T.of(1, n), RTL ? R : side, F.h - B.bottom + 70);
+  x.fillText(T.of(1, n), RTL ? R : side, F.h - B.bottom0 + 70);
+  if (B.mark) HAWIYA.mark(x, { W: F.w, y: B.mark.y, side, ground: 'dark' });
   return c;
 }
 function drawSlide(P, B, list, i, n, pal) {
@@ -437,6 +444,7 @@ function drawSlide(P, B, list, i, n, pal) {
   // a short slide sits a little lower, not glued to the header
   for (const [p, y] of list) drawPiece(x, B, p, y, pal);
   footer(x, B, i, n, pal);
+  if (B.mark) HAWIYA.mark(x, { W: B.F.w, y: B.mark.y, side: B.side, ground: 'paper', colour: pal[1] });
   return c;
 }
 function sourcesPieces(x, B, P) {
@@ -449,7 +457,9 @@ function sourcesPieces(x, B, P) {
 // Builds every slide of the screen, part by part. Returns { parts: [[canvas...]...], total }.
 async function build(P, fmtKey, onEach) {
   const B = box(fmtKey);
-  const pal = accentOf(P);
+  const HW = typeof HAWIYA !== 'undefined';
+  const pal = HW ? HAWIYA.pal(accentOf(P)) : accentOf(P);
+  if (HW) await HAWIYA.ready();
   const meas = frame({ w: 10, h: 10 }).getContext('2d');
   try { await Promise.all(['400', '500', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Vazirmatn`, 'آب'))); } catch (e) {}
   const body = P.blocks.filter(b => b.t !== 'h1' || b.text !== P.titleText);
@@ -529,6 +539,7 @@ function ui() {
   document.body.appendChild(host);
   $('crScrim').onclick = close;
   $('crBody').addEventListener('click', onClick);
+  if (typeof HAWIYA !== 'undefined') HAWIYA.bind($('crBody'), () => { if (S) { S.urls.forEach(l => (l || []).forEach(u => URL.revokeObjectURL(u))); run(); } });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && host && !$('crSheet').hidden) close(); });
 }
 function close() {
@@ -547,6 +558,7 @@ function sheet() {
     <div class="cr-strip" id="crStrip">${(S.parts[S.part] || []).map((c, i) => `<figure class="cr-fr" style="aspect-ratio:${FMT[fmt].w}/${FMT[fmt].h}"><span class="sh-ord">${AR(i + 1)}</span>${S.urls[S.part] && S.urls[S.part][i] ? `<img src="${S.urls[S.part][i]}" alt="">` : ''}</figure>`).join('')}${ready ? '' : '<figure class="cr-fr cr-wait" style="aspect-ratio:' + FMT[fmt].w + '/' + FMT[fmt].h + '"></figure>'}</div>
     <div class="sh-lbl"><span>${T.fmt}</span></div>
     <div class="sh-chips cr-fmt">${chips()}</div>
+    ${typeof HAWIYA !== 'undefined' ? HAWIYA.html() : ''}
     <div class="sh-acts">
       <button class="btn primary" type="button" data-ca="save"${ready ? '' : ' disabled'}>${ICO}${ready ? T.save(n) : T.making(S.done, S.total || 1)}</button>
       <button class="btn ghost" type="button" data-ca="zip"${ready ? '' : ' disabled'}>${T.zip}</button>
