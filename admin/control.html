@@ -68,6 +68,7 @@ h2{font-size:18px;margin:0 0 4px}
 .sec-ctl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 .seg{display:inline-flex;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px}
 .seg button{border:0;background:transparent;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted)}
+.seg button:disabled{opacity:.35;cursor:not-allowed}
 .seg button[aria-pressed="true"].on{background:var(--on-soft);color:var(--on)}
 .seg button[aria-pressed="true"].soon{background:var(--soon-soft);color:var(--soon)}
 .seg button[aria-pressed="true"].off{background:var(--off-soft);color:var(--ink)}
@@ -98,6 +99,16 @@ td.num{color:var(--faint);font-variant-numeric:tabular-nums;width:44px}
 .sw input:checked+i::after{inset-inline-start:20px}
 .sw input:focus-visible+i{outline:2px solid var(--accent);outline-offset:2px}
 .ck{width:18px;height:18px;accent-color:var(--on)}
+/* review → publish */
+.appr{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--muted);border:1px solid var(--line);background:var(--card);border-radius:999px;padding:3px 12px 3px 10px;cursor:pointer}
+.appr input{width:16px;height:16px;margin:0;accent-color:var(--violet)}
+.appr:has(input:checked){background:color-mix(in srgb,var(--violet) 12%,var(--card));border-color:color-mix(in srgb,var(--violet) 45%,var(--line));color:var(--violet)}
+.gate{display:flex;gap:14px;align-items:flex-start}
+.gate .sw{margin-top:4px}
+.gate-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.confirm{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--soon-soft);font-size:14px}
+.confirm ul{margin:6px 0 10px;padding-inline-start:20px}
+.locked{font-size:12.5px;color:var(--violet)}
 /* forms */
 .f{display:grid;gap:6px;margin:0 0 14px}
 .f>span{font-size:13.5px;font-weight:600}
@@ -193,7 +204,30 @@ function norm(x) {
   x.editOpen = !!x.editOpen; delete x.v; delete x.surahs.slugs;
   return x;
 }
-function normAdmin(a) { a = clone(a || {}); a.approved ||= {}; a.reviewed ||= {}; a.note ||= ''; delete a.log; return a; }
+function normAdmin(a) { a = clone(a || {}); a.approved ||= {}; a.reviewed ||= {}; a.approvedSec ||= {}; a.gate = !!a.gate; a.note ||= ''; delete a.log; return a; }
+// ---------- review → publish ----------
+// With the gate on, what isn't approved can't reach visitors: a section shows «قريبًا» at most, a surah stays hidden,
+// and neither opens by itself on a date. The Worker applies the same rule when it saves, so this only mirrors it.
+const today = () => new Date().toISOString().slice(0, 10);
+const secOk = id => !adm.gate || !!adm.approvedSec[id];
+const surOk = n => !adm.gate || !!adm.approved[n];
+function gateEffect() {
+  const out = { soon: [], unsched: [], hide: [] }, hid = hiddenSet();
+  for (const s of S.catalog.sections) if (!adm.approvedSec[s.id]) {
+    if (stateOf(s.id) === 'on') out.soon.push(s.t); else if (site.sections[s.id].at) out.unsched.push(s.t);
+  }
+  for (const s of S.catalog.surahs) if (!adm.approved[s.num] && !hid.has(s.num)) out.hide.push(s.name);
+  return out;
+}
+function applyGate() {
+  if (!adm.gate) return;
+  for (const s of S.catalog.sections) if (!adm.approvedSec[s.id]) {
+    const e = site.sections[s.id] || { s: 'soon' }; delete e.at; site.sections[s.id] = e;
+  }
+  const hid = hiddenSet();
+  for (const s of S.catalog.surahs) if (!adm.approved[s.num]) { hid.add(s.num); delete site.surahs.at[s.num]; }
+  site.surahs.hidden = [...hid];
+}
 
 async function load() {
   S = await api('GET', '/api/control');
@@ -219,7 +253,7 @@ const counts = () => {
   S.catalog.sections.forEach(s => c[stateOf(s.id)]++);
   const hid = hiddenSet();
   return { ...c, total: S.catalog.sections.length, sOn: S.catalog.surahs.filter(s => !hid.has(s.num)).length, sAll: S.catalog.surahs.length,
-    approved: Object.keys(adm.approved).length, reviewed: Object.keys(adm.reviewed).length };
+    approved: Object.keys(adm.approved).length, reviewed: Object.keys(adm.reviewed).length, secAppr: S.catalog.sections.filter(s => adm.approvedSec[s.id]).length };
 };
 
 // ---------- tabs ----------
@@ -255,9 +289,11 @@ VIEWS.home = () => {
     <div class="stat"><b>${AR(c.on)}<small style="font-size:15px;color:var(--muted)"> / ${AR(c.total)}</small></b><span>قسم ظاهر للزوار</span>${bar([[c.on, 'var(--on)'], [c.soon, 'var(--soon)'], [c.off, 'var(--off)']])}</div>
     <div class="stat"><b>${AR(c.sOn)}<small style="font-size:15px;color:var(--muted)"> / ${AR(c.sAll)}</small></b><span>سورة منشورة</span>${bar([[c.sOn, 'var(--on)'], [c.sAll - c.sOn, 'var(--off)']])}</div>
     <div class="stat"><b>${AR(c.approved)}</b><span>سورة معتمدة شرعيًا</span>${bar([[c.approved, 'var(--violet)'], [c.sAll - c.approved, 'var(--off-soft)']])}</div>
+    <div class="stat"><b>${AR(c.secAppr)}<small style="font-size:15px;color:var(--muted)"> / ${AR(c.total)}</small></b><span>قسم معتمد</span>${bar([[c.secAppr, 'var(--violet)'], [c.total - c.secAppr, 'var(--off-soft)']])}</div>
     <div class="stat"><b>${AR(S.messages)}</b><span>رسالة من الزوار</span></div>
     <div class="stat"><b>${AR(S.notes)}</b><span>شرح أضفته من داخل التطبيق</span></div>
   </div>
+  ${gateCard()}
   <div class="card"><h2>بضغطة وحدة</h2><p class="sub">قوالب جاهزة تغيّر أكثر من شي مرة وحدة. بعدها تقدر تعدّل أي قسم لحاله، وما يتغير شي فعليًا إلا لما تحفظ.</p>
     <div class="grid">
       <button class="preset" type="button" data-preset="stories"><b>القصص بس</b><span>كل الأقسام تصير «قريبًا» وتبقى قصص السور. هذا اللي اخترته لخطة الإصدار.</span></button>
@@ -268,28 +304,62 @@ VIEWS.home = () => {
     ${sc.length ? `<table><tbody>${sc.map(([at, t, k]) => `<tr><td>${esc(t)}</td><td><span class="pill soon">${k}</span></td><td>${esc(fmt(at))}</td></tr>`).join('')}</tbody></table>` : '<p class="empty">ما فيه مواعيد. تقدر تحطها من «الأقسام» أو «السور».</p>'}</div>
   <div class="card"><h2>آخر التغييرات</h2>${logList(5)}</div>`;
 };
-WIRE.home = m => m.querySelectorAll('[data-preset]').forEach(b => b.onclick = () => {
+let gateAsk = false;
+function gateCard() {
+  const c = counts();
+  let ask = '';
+  if (gateAsk && !adm.gate) {
+    const e = gateEffect(), n3 = l => l.length <= 3 ? l.join('، ') : AR(l.length);
+    const items = [];
+    if (e.soon.length) items.push(`${n3(e.soon)} ${e.soon.length > 3 ? 'قسم ' : ''}تصير «قريبًا»`);
+    if (e.unsched.length) items.push(`${n3(e.unsched)} ${e.unsched.length > 3 ? 'قسم ' : ''}ينشال موعد فتحها`);
+    if (e.hide.length) items.push(`${n3(e.hide)} ${e.hide.length > 3 ? 'سورة ' : ''}تنخفي`);
+    ask = `<div class="confirm" role="alert"><b>${items.length ? 'لو شغّلته الحين:' : 'كل الظاهر الحين معتمد، فما بيتغير شي على الزوار.'}</b>${items.length ? `<ul>${items.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '<br>'}
+      <div class="row-acts"><button class="btn small dark" type="button" data-gate="yes">شغّله</button><button class="btn small ghost" type="button" data-gate="no">لا، خلّه</button></div></div>`;
+  }
+  return `<div class="card"><h2>المراجعة والنشر</h2><p class="sub">علّم على أي قسم أو سورة «معتمد» لما تخلص مراجعته. ${AR(c.secAppr)} من ${AR(c.total)} قسم معتمد، و${AR(c.approved)} من ${AR(c.sAll)} سورة.</p>
+    <label class="gate"><span class="sw"><input type="checkbox" id="gateOn"${adm.gate ? ' checked' : ''}><i></i></span>
+      <span><b>اللي ما اعتُمد يبقى مخفي</b><br><span style="color:var(--muted);font-size:13.5px">القسم غير المعتمد يطلع «قريبًا» بس، والسورة غير المعتمدة ما تنشر، وما ينفتح شي منها لحاله بموعد. أول ما تعتمد شي يظهر للزوار.</span></span></label>
+    ${ask}</div>`;
+}
+function wireGate(m) {
+  const g = m.querySelector('#gateOn');
+  if (g) g.onchange = () => {
+    if (!g.checked) { adm.gate = false; gateAsk = false; return change(); }
+    g.checked = false;
+    if (!S.catalog.surahs.some(s => adm.approved[s.num])) { toast('اعتمد سورة وحدة على الأقل أول، عشان يبقى شي منشور.'); return; }
+    gateAsk = true; render();
+  };
+  m.querySelectorAll('[data-gate]').forEach(b => b.onclick = () => {
+    gateAsk = false;
+    if (b.dataset.gate === 'yes') { adm.gate = true; applyGate(); toast('تم في المسودة. اضغط «احفظ وانشر» تحت.'); }
+    change();
+  });
+}
+WIRE.home = m => { wireGate(m); m.querySelectorAll('[data-preset]').forEach(b => b.onclick = () => {
   const p = b.dataset.preset;
   S.catalog.sections.forEach(s => {
     if (p === 'all') delete site.sections[s.id];
     else site.sections[s.id] = { ...(site.sections[s.id] || {}), s: p === 'stories' ? 'soon' : 'off' };
   });
   if (p === 'all') site.surahs.hidden = [];
-  dirty(); render(); toast('تم في المسودة. اضغط «احفظ وانشر» تحت.');
-});
+  applyGate();
+  dirty(); render(); toast(adm.gate && p === 'all' ? 'تم في المسودة، إلا اللي ما اعتُمد يبقى مخفي. اضغط «احفظ وانشر» تحت.' : 'تم في المسودة. اضغط «احفظ وانشر» تحت.');
+}); };
 
 // ---------- sections ----------
 VIEWS.sections = () => {
   const by = secById(), ds = doorsOrdered();
-  return `<h1>الأقسام</h1><p class="lead">لكل قسم ثلاث حالات: <span class="pill on">ظاهر</span> للكل، <span class="pill soon">قريبًا</span> بطاقته تبقى وعليها «قريبًا» ولما ينضغط يقول إنه جاي، <span class="pill off">مخفي</span> يختفي تمامًا مع كل الروابط له. الأبواب والأقسام ترتّبها بالأسهم.</p>
+  return `<h1>الأقسام</h1><p class="lead">لكل قسم ثلاث حالات: <span class="pill on">ظاهر</span> للكل، <span class="pill soon">قريبًا</span> بطاقته تبقى وعليها «قريبًا» ولما ينضغط يقول إنه جاي، <span class="pill off">مخفي</span> يختفي تمامًا مع كل الروابط له. الأبواب والأقسام ترتّبها بالأسهم.${adm.gate ? ' «اللي ما اعتُمد يبقى مخفي» شغّال: القسم يظهر للزوار بعد ما تعتمده.' : ''}</p>
   ${ds.map((d, i) => `<section class="door"><div class="door-h"><div><b>${esc(d.t)}</b><small>${esc(d.s)}</small></div>
     <div class="mv"><button type="button" data-door="${d.id}" data-dir="-1" aria-label="ارفع الباب"${i ? '' : ' disabled'}>▲</button><button type="button" data-door="${d.id}" data-dir="1" aria-label="نزّل الباب"${i < ds.length - 1 ? '' : ' disabled'}>▼</button></div></div>
     ${d.sections.map((id, j) => { const s = by[id] || { t: id, s: '' }, st = stateOf(id), x = site.sections[id] || {};
       return `<div class="sec"><div class="sec-name"><b>${esc(s.t)}</b><small>${esc(s.s)}</small></div>
-      <div class="sec-ctl"><div class="seg" role="group" aria-label="حالة ${esc(s.t)}">${['on', 'soon', 'off'].map(k => `<button type="button" class="${k}" data-sec="${id}" data-st="${k}" aria-pressed="${st === k}">${STATE_T[k]}</button>`).join('')}</div>
+      <div class="sec-ctl"><label class="appr"><input type="checkbox" data-sappr="${id}"${adm.approvedSec[id] ? ' checked' : ''}>معتمد</label>
+        <div class="seg" role="group" aria-label="حالة ${esc(s.t)}">${['on', 'soon', 'off'].map(k => `<button type="button" class="${k}" data-sec="${id}" data-st="${k}" aria-pressed="${st === k}"${k === 'on' && !secOk(id) ? ' disabled title="اعتمده أول"' : ''}>${STATE_T[k]}</button>`).join('')}</div>
         <div class="mv"><button type="button" data-sec-mv="${id}" data-door-of="${d.id}" data-dir="-1" aria-label="ارفع"${j ? '' : ' disabled'}>▲</button><button type="button" data-sec-mv="${id}" data-door-of="${d.id}" data-dir="1" aria-label="نزّل"${j < d.sections.length - 1 ? '' : ' disabled'}>▼</button></div></div>
       ${st !== 'on' ? `<div class="sec-more">${st === 'soon' ? `<label>يكتب للزوار: <input type="text" data-d="${id}" value="${esc(x.d || '')}" placeholder="مثلًا: ١٧ ديسمبر" maxlength="60" size="16"></label>` : ''}
-        <label>يفتح لحاله في: <input type="datetime-local" data-at="${id}" value="${toLocal(x.at)}"></label>${x.at ? `<button class="btn small ghost" type="button" data-at-clear="${id}">بدون موعد</button>` : ''}<span>بتوقيت مكة</span></div>` : ''}</div>`; }).join('')}
+        ${secOk(id) ? `<label>يفتح لحاله في: <input type="datetime-local" data-at="${id}" value="${toLocal(x.at)}"></label>${x.at ? `<button class="btn small ghost" type="button" data-at-clear="${id}">بدون موعد</button>` : ''}<span>بتوقيت مكة</span>` : '<span class="locked">يظهر للزوار بعد ما تعتمده.</span>'}</div>` : ''}</div>`; }).join('')}
   </section>`).join('')}`;
 };
 WIRE.sections = m => {
@@ -307,6 +377,15 @@ WIRE.sections = m => {
     const ac = e.target.closest('[data-at-clear]');
     if (ac) { delete site.sections[ac.dataset.atClear].at; return change(); }
   };
+  m.onchange = e => {
+    const t = e.target, id = t.dataset.sappr; if (!id) return;
+    if (t.checked) {
+      adm.approvedSec[id] = today();
+      // with the gate on, approving is what lets it out: show it now (it can be set back to «قريبًا» or a date)
+      if (adm.gate && stateOf(id) !== 'on') { delete site.sections[id]; toast('اعتمدته وصار ظاهر في المسودة.'); }
+    } else { delete adm.approvedSec[id]; applyGate(); }
+    change();
+  };
   m.oninput = e => {
     const t = e.target;
     if (t.dataset.d) { site.sections[t.dataset.d].d = t.value; dirty(); }
@@ -319,7 +398,7 @@ const juzName = j => j === 3 ? 'الأجزاء ١-٣' : j === 6 ? 'الجزءا�
 VIEWS.surahs = () => {
   const hid = hiddenSet(), all = S.catalog.surahs;
   const juzs = [...new Set(all.map(s => s.juz))].sort((a, b) => b - a);
-  return `<h1>السور</h1><p class="lead">السورة المنشورة يشوفها الكل. المخفية تختفي من التطبيق كله (المكتبة والبحث والرحلة)، ورابطها يقول «جاية قريب». «قرأتها» و«معتمدة» لمتابعتك أنت بس، ما يشوفها الزوار.</p>
+  return `<h1>السور</h1><p class="lead">السورة المنشورة يشوفها الكل. المخفية تختفي من التطبيق كله (المكتبة والبحث والرحلة)، ورابطها يقول «جاية قريب». «قرأتها» و«معتمدة» لمتابعتك أنت بس، ما يشوفها الزوار.${adm.gate ? ' «اللي ما اعتُمد يبقى مخفي» شغّال: السورة تنشر بعد ما تعتمدها، واعتمادها ينشرها.' : ''}</p>
   <div class="card">
     <div class="toolbar">
       <div class="chips">${[['all', 'الكل'], ['pub', 'منشورة'], ['hid', 'مخفية'], ['appr', 'معتمدة'], ['notappr', 'غير معتمدة']].map(([k, t]) => `<button class="chip" type="button" data-f="${k}" aria-pressed="${sFilter === k}">${t}</button>`).join('')}</div>
@@ -351,10 +430,10 @@ function surahRows(hid) {
   if (!list.length) return '<tr><td colspan="7" class="empty">ما فيه سور بهذا الاختيار.</td></tr>';
   return list.map(s => { const h = hid.has(s.num);
     return `<tr class="${h ? 'is-hidden' : ''}"><td class="num">${AR(s.num)}</td><td class="nm"><b>${esc(s.name)}</b>${s.slugs.length > 1 ? ` <small style="color:var(--muted)">${AR(s.slugs.length)} ${s.pages ? 'صفحة' : 'حلقة'}</small>` : ''}</td>
-    <td><label class="sw"><input type="checkbox" data-pub="${s.num}"${h ? '' : ' checked'} aria-label="نشر ${esc(s.name)}"><i></i></label></td>
+    <td><label class="sw"${surOk(s.num) ? '' : ' title="اعتمدها أول"'}><input type="checkbox" data-pub="${s.num}"${h ? '' : ' checked'}${surOk(s.num) ? '' : ' disabled'} aria-label="نشر ${esc(s.name)}"><i></i></label></td>
     <td><input class="ck" type="checkbox" data-rev="${s.num}"${adm.reviewed[s.num] ? ' checked' : ''} aria-label="قرأت ${esc(s.name)}"></td>
     <td><input class="ck" type="checkbox" data-appr="${s.num}"${adm.approved[s.num] ? ' checked' : ''} aria-label="${esc(s.name)} معتمدة"></td>
-    <td>${h ? `<input type="datetime-local" data-sat="${s.num}" value="${toLocal(site.surahs.at[s.num])}">` : '<span style="color:var(--faint)">منشورة</span>'}</td>
+    <td>${!h ? '<span style="color:var(--faint)">منشورة</span>' : surOk(s.num) ? `<input type="datetime-local" data-sat="${s.num}" value="${toLocal(site.surahs.at[s.num])}">` : '<span class="locked">بعد الاعتماد</span>'}</td>
     <td><a class="btn small ghost" href="${APP_URL}/#${esc(s.slugs[0])}" target="_blank" rel="noopener">افتح ↗</a></td></tr>`; }).join('');
 }
 WIRE.surahs = m => {
@@ -369,7 +448,7 @@ WIRE.surahs = m => {
         if (show) hid.delete(s.num); else hid.add(s.num);
       }
       if (hid.size >= S.catalog.surahs.length) { toast('لازم تبقى سورة وحدة منشورة على الأقل.'); return; }
-      site.surahs.hidden = [...hid]; dirty(); return refresh();
+      site.surahs.hidden = [...hid]; applyGate(); dirty(); return refresh();
     }
   };
   m.onchange = e => {
@@ -381,7 +460,16 @@ WIRE.surahs = m => {
       site.surahs.hidden = [...hid]; if (t.checked) delete site.surahs.at[n]; dirty(); return refresh();
     }
     if (t.dataset.rev) { if (t.checked) adm.reviewed[t.dataset.rev] = new Date().toISOString().slice(0, 10); else delete adm.reviewed[t.dataset.rev]; dirty(); }
-    if (t.dataset.appr) { if (t.checked) adm.approved[t.dataset.appr] = new Date().toISOString().slice(0, 10); else delete adm.approved[t.dataset.appr]; dirty(); if (sFilter.includes('appr')) refresh(); }
+    if (t.dataset.appr) {
+      const n = +t.dataset.appr;
+      if (t.checked) { adm.approved[n] = today(); if (adm.gate && hid.has(n)) { hid.delete(n); site.surahs.hidden = [...hid]; toast('اعتمدتها وصارت منشورة في المسودة.'); } }
+      else {
+        delete adm.approved[n];
+        if (adm.gate && !S.catalog.surahs.some(s => adm.approved[s.num])) { adm.approved[n] = today(); t.checked = true; toast('لازم تبقى سورة وحدة معتمدة ومنشورة على الأقل. طفّ «اللي ما اعتُمد يبقى مخفي» أول.'); return; }
+        applyGate();
+      }
+      dirty(); return refresh();
+    }
     if (t.dataset.sat) { if (t.value) site.surahs.at[t.dataset.sat] = fromLocal(t.value); else delete site.surahs.at[t.dataset.sat]; dirty(); }
     if (t.id === 'sJuz') { sJuz = t.value; refresh(); }
   };
@@ -545,6 +633,9 @@ function describe() {
   if (was.editOpen !== site.editOpen) out.push(site.editOpen ? 'فتح التعديل بدون رمز' : 'قفل التعديل بالرمز');
   const ap = Object.keys(adm.approved).filter(n => !wasA.approved[n]), unap = Object.keys(wasA.approved).filter(n => !adm.approved[n]);
   if (ap.length) out.push('اعتماد شرعي: ' + nm(ap)); if (unap.length) out.push('إلغاء اعتماد: ' + nm(unap));
+  const sAp = S.catalog.sections.filter(s => adm.approvedSec[s.id] && !(wasA.approvedSec || {})[s.id]).map(s => s.t), sUn = S.catalog.sections.filter(s => !adm.approvedSec[s.id] && (wasA.approvedSec || {})[s.id]).map(s => s.t);
+  if (sAp.length) out.push('اعتماد قسم: ' + names3(sAp)); if (sUn.length) out.push('إلغاء اعتماد قسم: ' + names3(sUn));
+  if (!!wasA.gate !== adm.gate) out.push(adm.gate ? 'تشغيل «اللي ما اعتُمد يبقى مخفي»' : 'إيقاف «اللي ما اعتُمد يبقى مخفي»');
   if (JSON.stringify(wasA.reviewed) !== JSON.stringify(adm.reviewed)) out.push('قرأتها');
   if (wasA.note !== adm.note) out.push('ملاحظة الإدارة');
   return out;
@@ -568,6 +659,7 @@ $('save').onclick = async () => {
   } catch (e) {
     if (e.status === 409) toast('أحد حفظ تغييرات من مكان ثاني قبلك. حدّث الصفحة وأعد تعديلك.');
     else if (e.message === 'all-hidden') toast('لازم تبقى سورة وحدة منشورة على الأقل.');
+    else if (e.message === 'gate-none') toast('ما فيه ولا سورة معتمدة، فـ«اللي ما اعتُمد يبقى مخفي» بيخفي كل شي. اعتمد سورة أول.');
     else toast('ما انحفظ: ' + e.message);
   } finally { btn.disabled = false; btn.textContent = 'احفظ وانشر'; }
 };

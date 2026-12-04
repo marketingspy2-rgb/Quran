@@ -69,17 +69,36 @@ function cleanSite(b, cat) {
 }
 function cleanAdmin(b, cat) {
   b = b && typeof b === 'object' ? b : {};
-  const nums = new Set((cat.surahs || []).map(x => x.num)), out = {};
-  for (const k of ['approved', 'reviewed']) {
+  const nums = new Set((cat.surahs || []).map(x => String(x.num))), secIds = new Set((cat.sections || []).map(x => x.id)), out = {};
+  for (const [k, ok] of [['approved', nums], ['reviewed', nums], ['approvedSec', secIds]]) {
     out[k] = {};
-    for (const [n, d] of Object.entries(b[k] || {})) if (nums.has(+n)) out[k][n] = str(d, 30) || new Date().toISOString().slice(0, 10);
+    for (const [n, d] of Object.entries(b[k] || {})) if (ok.has(n)) out[k][n] = str(d, 30) || new Date().toISOString().slice(0, 10);
   }
+  out.gate = !!b.gate;
   out.note = str(b.note, 2000);
   return out;
 }
+// «اللي ما اعتُمد يبقى مخفي»: with the gate on, a section that isn't approved can't be shown (it shows «قريبًا» instead),
+// a surah that isn't approved stays hidden, and neither can open by itself on a date.
+function gateSite(site, admin, cat) {
+  if (!admin.gate) return site;
+  for (const { id } of cat.sections || []) {
+    if (admin.approvedSec[id]) continue;
+    const e = site.sections[id] || { s: 'soon' };
+    delete e.at; site.sections[id] = e;
+  }
+  const hid = new Set(site.surahs.hidden);
+  for (const x of cat.surahs || []) {
+    if (admin.approved[x.num]) continue;
+    hid.add(x.num); site.surahs.slugs[x.num] = x.slugs || []; delete site.surahs.at[x.num];
+  }
+  if (hid.size >= (cat.surahs || []).length && hid.size) throw new Error('gate-none');
+  site.surahs.hidden = [...hid].sort((x, y) => y - x);
+  return site;
+}
 // ---------- backups ----------
 const HIST = 'site-history', KEEP = 30;
-const adminCore = a => ({ approved: (a && a.approved) || {}, reviewed: (a && a.reviewed) || {}, note: (a && a.note) || '' });
+const adminCore = a => ({ approved: (a && a.approved) || {}, reviewed: (a && a.reviewed) || {}, approvedSec: (a && a.approvedSec) || {}, gate: !!(a && a.gate), note: (a && a.note) || '' });
 const summary = x => { x = x || {}; const sec = Object.values(x.sections || {}); return { off: sec.filter(e => e.s === 'off').length, soon: sec.filter(e => e.s === 'soon').length, hidden: ((x.surahs && x.surahs.hidden) || []).length, banner: !!(x.banner && x.banner.on && x.banner.text) }; };
 // Keeps what was there before a save (the panel's settings and the admin's marks, not the log), newest first.
 async function remember(env, site, admin, what) {
@@ -144,11 +163,11 @@ async function controlApi(req, env, url) {
     const [cur, admin0, cat] = await Promise.all([env.APP.get('site', 'json'), env.APP.get('site-admin', 'json'), catalog()]);
     // Two tabs (or two people) saving over each other: the second one is told to reload first.
     if (((cur && cur.v) || 0) !== (+b.base || 0)) return jsonRes({ error: 'stale', site: cur }, 409);
-    let site;
-    try { site = cleanSite(b.site, cat); } catch (e) { return jsonRes({ error: e.message }, 400); }
+    let site; const ad = cleanAdmin(b.admin, cat);
+    try { site = gateSite(cleanSite(b.site, cat), ad, cat); } catch (e) { return jsonRes({ error: e.message }, 400); }
     site.v = Math.max(Date.now(), ((cur && cur.v) || 0) + 1); // always newer than the copy it replaces
     await remember(env, cur, admin0, str(b.what, 400) || 'تعديل الإعدادات');
-    const admin = { ...cleanAdmin(b.admin, cat), log: [{ at: new Date().toISOString(), what: str(b.what, 400) || 'تعديل الإعدادات' }, ...((admin0 && admin0.log) || [])].slice(0, 150) };
+    const admin = { ...ad, log: [{ at: new Date().toISOString(), what: str(b.what, 400) || 'تعديل الإعدادات' }, ...((admin0 && admin0.log) || [])].slice(0, 150) };
     await env.APP.put('site', JSON.stringify(site));
     await env.APP.put('site-admin', JSON.stringify(admin));
     return jsonRes({ ok: true, site, admin });
@@ -163,11 +182,11 @@ async function controlApi(req, env, url) {
     if (((cur && cur.v) || 0) !== (+b.base || 0)) return jsonRes({ error: 'stale', site: cur }, 409);
     const e = (h || []).find(x => x.id === b.id);
     if (!e) return jsonRes({ error: 'no-backup' }, 404);
-    let site;
-    try { site = cleanSite(e.site, cat); } catch (er) { return jsonRes({ error: er.message }, 400); }
+    let site; const ad = cleanAdmin(e.admin, cat);
+    try { site = gateSite(cleanSite(e.site, cat), ad, cat); } catch (er) { return jsonRes({ error: er.message }, 400); }
     site.v = Math.max(Date.now(), ((cur && cur.v) || 0) + 1); // always newer than the copy it replaces
     await remember(env, cur, admin0, `الرجوع لنسخة «${e.what || 'تعديل'}»`);
-    const admin = { ...cleanAdmin(e.admin, cat), log: [{ at: new Date().toISOString(), what: `رجّعت الإعدادات لما كانت قبل: ${e.what || 'تعديل'}` }, ...((admin0 && admin0.log) || [])].slice(0, 150) };
+    const admin = { ...ad, log: [{ at: new Date().toISOString(), what: `رجّعت الإعدادات لما كانت قبل: ${e.what || 'تعديل'}` }, ...((admin0 && admin0.log) || [])].slice(0, 150) };
     await env.APP.put('site', JSON.stringify(site));
     await env.APP.put('site-admin', JSON.stringify(admin));
     return jsonRes({ ok: true, site, admin });
