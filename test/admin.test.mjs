@@ -83,3 +83,37 @@ test('the control page is uploaded with the deploy key under its own name', asyn
   assert.strictEqual(await (await call('GET', '/control')).text(), html);
   assert.strictEqual(await env.DATA.get('index.html'), null, 'the dashboard page is untouched');
 });
+
+test('every save keeps the settings from before it, and any of them can be brought back (and that undone too)', async () => {
+  const { call } = await setup();
+  const a = await (await call('PUT', '/api/control', { base: 0, what: 'أخفيت الأنبياء', site: { sections: { prophets: { s: 'off' } } }, admin: { note: 'ملاحظة ١' } })).json();
+  const b = await (await call('PUT', '/api/control', { base: a.site.v, what: 'أخفيت الناس', site: { sections: { prophets: { s: 'off' } }, surahs: { hidden: [114] } }, admin: { note: 'ملاحظة ٢' } })).json();
+  const { list } = await (await call('GET', '/api/history')).json();
+  assert.deepStrictEqual(list.map(e => e.what), ['أخفيت الناس', 'أخفيت الأنبياء']);
+  assert.deepStrictEqual(list[0].sum, { off: 1, soon: 0, hidden: 0, banner: false });
+  // an old base is refused, like a save
+  assert.strictEqual((await call('POST', '/api/restore', { base: a.site.v, id: list[0].id })).status, 409);
+  assert.strictEqual((await call('POST', '/api/restore', { base: b.site.v, id: 'nope' })).status, 404);
+  assert.strictEqual((await call('POST', '/api/restore', { base: b.site.v, id: list[0].id }, { 'X-Qisas-Control': '' })).status, 403);
+  // back to before «أخفيت الناس»: الناس shows again, the note is the old one, the log says so
+  const r = await (await call('POST', '/api/restore', { base: b.site.v, id: list[0].id })).json();
+  assert.deepStrictEqual(r.site.surahs.hidden, []);
+  assert.strictEqual(r.site.sections.prophets.s, 'off');
+  assert.strictEqual(r.admin.note, 'ملاحظة ١');
+  assert.match(r.admin.log[0].what, /أخفيت الناس/);
+  // the state before the restore is kept too, so the restore itself can be undone
+  const h2 = (await (await call('GET', '/api/history')).json()).list;
+  assert.strictEqual(h2.length, 3);
+  assert.deepStrictEqual(h2[0].sum.hidden, 1);
+  const back = await (await call('POST', '/api/restore', { base: r.site.v, id: h2[0].id })).json();
+  assert.deepStrictEqual(back.site.surahs.hidden, [114]);
+});
+
+test('only the last 30 backups are kept', async () => {
+  const { call } = await setup();
+  let v = 0;
+  for (let i = 0; i < 33; i++) v = (await (await call('PUT', '/api/control', { base: v, what: 'حفظة ' + i, site: {} })).json()).site.v;
+  const { list } = await (await call('GET', '/api/history')).json();
+  assert.strictEqual(list.length, 30);
+  assert.strictEqual(list[0].what, 'حفظة 32');
+});
