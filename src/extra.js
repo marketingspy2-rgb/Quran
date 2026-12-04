@@ -244,7 +244,7 @@ function entryScreen(s, d, id) {
     ${e.hd && !U.hdFirst ? hadithBlock(e) : ''}
     ${U.after ? U.after(s, d, e) : ''}
     <details class="x-src"><summary>${I.book}<span>من وين أخذناه؟ <b>${[...new Set([...(e.hd || []), ...e.src].map(x => x.n.split('،')[0]))].map(esc).join('، و')}</b></span></summary>
-      ${(e.hd || []).map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>`).join('')}${e.src.map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}
+      ${(e.hd || []).map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}${x.g ? '، ' + esc(x.g) : ''}</b>«${esc(x.q)}»</p>`).join('')}${e.src.map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}
       <p class="x-src-note">هذا نص كلامهم كما هو في الكتاب، وفوق شرحناه بكلامنا. المحتوى مسودة وما راجعه مختص شرعي للحين.</p></details>
     <div class="x-after">
       ${next ? `<a class="x-next" href="#${s}/e/${next.id}"><span class="x-next-k">اللي بعده في «${esc(g.t)}»</span><span class="x-next-t">${esc(next.t)}</span>${I.chev}</a>` : ''}
@@ -264,12 +264,12 @@ function entryScreen(s, d, id) {
   };
   $('xShare').onclick = async () => {
     const text = `${e.t}\n\n${e.v.slice(0, 3).map(v => `«${v.q}» (${d.names[v.s - 1]} ${v.a})`).join('\n')}\n\n${e.b}\n\nالمصدر: ${[...new Set(e.src.map(x => x.n))].join('، ')}`;
-    if (typeof SHARE !== 'undefined') { const v = e.v[0]; return SHARE.open({ k: 'note', label: SEC[s].t, title: e.t, text: SHARE.excerpt(e.b), at: v ? { s: v.s, a: v.a, q: v.q } : null, num: v ? v.s : null, link: `${s}/e/${id}`, src: [...new Set(e.src.map(x => x.n))].join('، '), id: 'x' + s + id, plain: { title: e.t, text } }); }
+    if (typeof SHARE !== 'undefined') { const v = e.v[0]; return SHARE.open({ k: 'note', label: SEC[s].t, title: e.t, text: e.amal ? `${e.amal} ← ${e.ajr}\n\n${SHARE.excerpt(e.b)}` : SHARE.excerpt(e.b), at: v ? { s: v.s, a: v.a, q: v.q } : null, num: v ? v.s : null, link: `${s}/e/${id}`, src: [...new Set(e.src.map(x => x.n))].join('، '), id: 'x' + s + id, plain: { title: e.t, text } }); }
     try { if (navigator.share) await navigator.share({ title: e.t, text }); else { await navigator.clipboard.writeText(text); ctx.toast('نسخناه، الصقه وين ما تبي'); } } catch (err) {}
   };
 }
-// A hadith from the two Sahihs, as its own quiet card under the story.
-const hadithBlock = e => e.hd.map(x => `<figure class="x-hadith"><span class="x-hadith-k">${I.book}في ${esc(x.n)} · ${esc(x.k)}</span><blockquote>«${esc(x.q)}»</blockquote></figure>`).join('');
+// A hadith from the two Sahihs (or, in ذو الفضل العظيم, a Sunan hadith with its grade), as its own quiet card under the story.
+const hadithBlock = e => e.hd.map(x => `<figure class="x-hadith"><span class="x-hadith-k">${I.book}في ${esc(x.n)} · ${esc(x.k)}</span><blockquote>«${esc(x.q)}»</blockquote>${x.g ? `<small class="x-hadith-g">${esc(x.g)}</small>` : ''}</figure>`).join('');
 function savedScreen(s, d) {
   const list = st.saved.filter(k => k.startsWith(s + '/')).map(k => d.byId[k.slice(s.length + 1)]).filter(Boolean);
   root.innerHTML = head('محفوظاتك', SEC[s].t, '#' + s) + (list.length ? `<div class="x-list">${list.map(e => card(s, d, e)).join('')}</div>` : '<div class="x-empty"><p>ما حفظت شي للحين.</p></div>');

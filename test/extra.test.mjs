@@ -177,3 +177,20 @@ test('خُلِقَ الإنسان: every trait entry has its scene, cure, virtue
   assert.strictEqual(j.items.length, d.stats.n, 'stats count every row');
   for (const v of j.items) assert.ok(v.t.length && d.traits[v.tr] && d.kinds[v.k] && v.d && v.src.n && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
 });
+
+test('ذو الفضل العظيم: the measures carry deed and reward, films stand on bank hadith, and the inventory adds up', () => {
+  const d = files.fadl; if (!d) return;
+  const ids = new Set(d.items.map(e => e.id));
+  for (const e of d.items.filter(e => e.g === 'maqayees')) assert.ok(e.amal && e.ajr && e.takhayyal && e.hd && e.hd.length, `fadl/${e.id}: amal, ajr, takhayyal and a hadith`);
+  for (const e of d.items) assert.ok(!e.miqyas || e.g === 'maqayees', `fadl/${e.id}: only a measure has a miqyas`);
+  assert.strictEqual(d.films.length, 12, 'twelve films');
+  for (const F of d.films) {
+    assert.ok(F.s.length >= 5 && Array.isArray(F.hd) && F.end.v.length, `film ${F.id}: scenes, its hadith list and closing verses`);
+    if (F.e) assert.ok(ids.has(F.e), `film ${F.id} points at an entry`);
+  }
+  assert.ok(d.words.all > 0 && d.words.verses > 0, 'the root words are counted');
+  const j = files['fadl-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.stats.n, 'stats count every passage');
+  for (const v of j.items) assert.ok(v.t && v.t.length && v.g && v.tg && v.d && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
+  for (const [e, n] of Object.entries(d.je)) assert.strictEqual(j.items.filter(v => v.e === e).length, n, `passages of ${e}`);
+});
