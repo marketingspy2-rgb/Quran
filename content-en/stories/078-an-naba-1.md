@@ -4,7 +4,11 @@
 
 A story about news they whisper about.
 
-In An-Nazi'at (Those Who Pull Out) you heard the idol-worshippers asking {{79:42|about the Hour: when is its arrival}}? When? And you heard the answer: on the Day they see it, they'll feel their whole life was {{79:46|an afternoon or a morning thereof}}. Now, in the last surah we'll read in Juz' 'Amma (the thirtieth and last part of the Qur'an), you'll find the same people, but this time they aren't asking the Prophet ﷺ. They're asking one another. And the question that will walk with you: why does Allah, before He talks to you about the Day of Resurrection, show you your earth, your night and your sleep? What has your pillow got to do with the Day of Resurrection?
+This surah opens with people asking one another about a great piece of news, and disagreeing over it.
+
+If you've come here from the story of An-Nazi'at (Those Who Pull Out), you heard the idol-worshippers there asking {{79:42|about the Hour: when is its arrival}}? When? And you heard the answer: on the Day they see it, they'll feel their whole life was {{79:46|an afternoon or a morning thereof}}. Here are the same people, but this time they aren't asking the Prophet ﷺ. They're asking one another. And it's the last surah on our journey through Juz' 'Amma (the thirtieth and last part of the Qur'an).
+
+And the question that will walk with you: why does Allah, before He talks to you about the Day of Resurrection, show you your earth, your night and your sleep? What has your pillow got to do with the Day of Resurrection?
 
 {{78:1-3|About what are they asking one another About the great news That over which they are in disagreement}}.
 
@@ -80,6 +84,5 @@ But first: tonight, when you lay your head on the pillow and switch off, and the
 - The reason for the name, and "as a garment covers the one who wears it": al-Muyassar.
 - "Not so hard... nor so soft and loose," "like the stake for a tent," the airplane example, and "people live in it, seeking their provision": Ibn 'Uthaymeen.
 - The Prophet's ﷺ words on waking, "Praise be to Allah who gave us life after He had caused us to die, and to Him is the resurrection": Sahih al-Bukhari (6312), given in meaning.
-- The link between "they ask you about the Hour" in An-Nazi'at and "about what are they asking one another" here, the examples of the gathering and the tent, and counting the blessings across a person's day: editorial note, needs review.
 
 </details>

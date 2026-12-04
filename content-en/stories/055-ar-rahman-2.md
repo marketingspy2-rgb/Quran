@@ -20,7 +20,7 @@ And Ibn Kathir explains what this fear does in a person's life: that he "did not
 
 Notice: "did not transgress." It is the same word as at the start of the surah: {{55:8|That you not transgress within the balance}}. The one who didn't transgress within the balance in this world: this is his reward.
 
-And why {{55:46|two gardens}}? Two of them? Al-Sa'di says: "One of the two gardens is a reward for leaving what is forbidden, and the other for doing acts of obedience." A garden for what you left for Allah's sake, and a garden for what you did for Allah's sake. (This is one view among several; editorial note, needs review.)
+And why {{55:46|two gardens}}? Two of them? Al-Sa'di says: "One of the two gardens is a reward for leaving what is forbidden, and the other for doing acts of obedience." A garden for what you left for Allah's sake, and a garden for what you did for Allah's sake.
 
 And Ibn Kathir said something important: "This ayah is general, covering humans and jinn, so it is one of the clearest proofs that the jinn enter Paradise if they believe and are mindful of Allah." Because the question that comes straight after it is: {{55:47|So which of the favors of your Lord would you deny}}. Addressed to both of them.
 
@@ -44,7 +44,7 @@ Of every kind of fruit, two varieties. Al-Sa'di says: "Each variety has a deligh
 
 There's a lovely pause here: {{55:54|beds whose linings are of silk brocade}}. The lining is the inside part of the bed, the part nobody sees. And *istabraq* (إستبرق), "silk brocade," is the most precious kind of silk.
 
-Al-Sa'di says: "Even their linings, the side that faces the ground, are of silk brocade, which is the finest and most splendid silk; so what about their outer sides, which they actually touch?"
+Al-Sa'di says: "Even their linings, the side that faces the ground, are of silk brocade, which is the finest and most splendid silk; so what about their outer sides, which lie against their skin?!"
 
 Think about it. If the hidden part is made of splendid silk, then what is the outside like? The ayah didn't describe the outside. It left you to imagine it. And maybe you can't.
 
@@ -56,7 +56,7 @@ And {{55:54|the fruit of the two gardens is hanging low}}. The word *jana* is th
 
 Here is a description of the wives of the people of Paradise. *Qasirat al-tarf*, {{55:56|women limiting [their] glances}}: al-Muyassar says: "They limit their gazes to their husbands and do not look at anyone else." In other words, their eyes don't wander to anyone except their husbands.
 
-And {{55:58|As if they were rubies and coral}}. Al-Muyassar says: "in their purity and their beauty." (The description of the women of Paradise: editorial note, the way it is presented needs review.)
+And {{55:58|As if they were rubies and coral}}. Al-Muyassar says: "in their purity and their beauty."
 
 And notice: "coral" (*marjan*) already came once earlier in the surah: {{55:22|From both of them emerge pearl and coral}}. The same word. What is in the sea in this world became a likeness for what is in Paradise.
 
@@ -82,7 +82,7 @@ And notice the word *ihsan*. *Ihsan* is higher than simply doing the right thing
 
 Do you remember Al-Waqi'ah (The Inevitable Event)? There, there are "the forerunners" (*al-sabiqun*) and "the companions of the right" (*ashab al-yamin*). And here is the same division, but in gardens. The first two gardens are for those brought near. And the second two gardens are for the companions of the right.
 
-And there is a hadith in al-Bukhari and Muslim, which Ibn Kathir mentioned, from Abu Musa: "Two gardens of silver, their vessels and everything in them, and two gardens of gold, their vessels and everything in them; and nothing stands between the people and their looking at their Lord, the Mighty and Majestic, except the cloak of grandeur over His Face, in the Garden of 'Adn." (A hadith about Allah's attributes: editorial note, needs review.)
+And there is a hadith in al-Bukhari and Muslim, which Ibn Kathir mentioned, from Abu Musa: "Two gardens of silver, their vessels and everything in them, and two gardens of gold, their vessels and everything in them; and nothing stands between the people and their looking at their Lord, the Mighty and Majestic, except the cloak of grandeur over His Face, in the Garden of 'Adn."
 
 ## The difference between the two descriptions
 
@@ -171,7 +171,7 @@ And Ibn Kathir mentioned a hadith in Sahih Muslim from 'A'ishah: that the Prophe
 
 These words that the surah ended with are words you say yourself after every prayer. Five times a day.
 
-And there is another hadith Ibn Kathir mentioned: "Hold fast to 'O Owner of Majesty and Honor'." And Ibn Kathir explained the word *alizzu*, "hold fast," as: "persisting, clinging, and asking insistently." In other words, stick to this supplication. Repeat it. (There is one narration that al-Tirmidhi graded weak, and another narration in Ahmad and al-Nasa'i: editorial note, needs review.)
+And there is another hadith Ibn Kathir mentioned: "Hold fast to 'O Owner of Majesty and Honor'." And Ibn Kathir explained the word *alizzu*, "hold fast," as: "persisting, clinging, and asking insistently." In other words, stick to this supplication. Repeat it.
 
 ## The start of the surah and its end
 
@@ -201,6 +201,5 @@ And Al-Qamar has a repeated question too. Not "So which of the favors." A differ
 - "Did not transgress, and did not prefer this world...," the jinn entering Paradise, 'Ikrimah's saying about the *afnan*, the hadith of Abu Musa ("Two gardens of silver...," agreed upon by al-Bukhari and Muslim), Ibn 'Abbas's saying about "dark green," "Flowing is stronger than spouting," the nobility of palm trees and pomegranates, the difference between *qasirat* and *maqsurat*, the hadith of the tent (al-Bukhari), his prayer "to make us among the people of the first two," the hadith "O Allah, You are al-Salam..." (Muslim), and the hadith "Hold fast...": Ibn Kathir.
 - "An announcement that the speech is ending, and a *fadhlakah* of what the surah was built on": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - "To point to what Surah Al-Qamar ended with: the greatness of dominion and the completeness of power": al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the reason the gardens are two; the way the description of the women of Paradise is presented; the hadith of "the cloak of grandeur" in matters of Allah's attributes; the chain of "Hold fast"; the link between "that you not transgress" and "did not transgress," and between the coral and pearls at the start of the surah and at its end; the link to the divisions in Al-Waqi'ah.
 
 </details>

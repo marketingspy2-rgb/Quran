@@ -228,8 +228,6 @@ And this is a place for the prostration of recitation, where the reader prostrat
 
 And remember the first episode? It ended with {{16:23|Indeed, He does not like the arrogant}}. And now the angels {{16:49|are not arrogant}}. Arrogance is the difference.
 
-(The place of the prostration of recitation at ayah 50 needs confirming. Editorial note, needs review.)
-
 In the next episode, the most amazing ayahs in the surah: the milk that comes out from between waste and blood, and the bee that its Lord inspires.
 
 <details>
@@ -237,6 +235,5 @@ In the next episode, the most amazing ayahs in the surah: the milk that comes ou
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The possibility that the emigration ayah came down about those who emigrated to Abyssinia, and the names of some of the emigrants: Tafsir Ibn Kathir.
-- Editorial notes needing review: the place of the prostration of recitation; al-Sa'di's phrase "above them, in essence" (*fawqahum bi-l-dhat*) at ayah 50 needs the reviewer's attention if it is to be quoted.
 
 </details>

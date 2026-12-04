@@ -94,8 +94,6 @@ But Allah planned too. And Allah's plan, al-Sa'di explains, was "by giving victo
 
 The oppressor thinks he's in control. And he has no idea what's coming.
 
-(Note: tracing "while they perceived not" between Al-Qasas and An-Naml comes from reflection. An editorial note that needs review.)
-
 {{27:51|Then look how was the outcome of their plan - that We destroyed them and their people, all}}.
 
 {{27:52|So those are their houses, desolate because of the wrong they had done}}.
@@ -123,8 +121,6 @@ And remember the start of the surah? Pharaoh and his people: {{27:14|while their
 {{27:55|Rather, you are a people behaving ignorantly}}.
 
 How can they see and be ignorant at the same time? It means that ignorance here isn't not knowing. Ignorance is knowing and acting as if you don't know. The ignorance of foolishness.
-
-(Note: explaining ignorance here as foolishness despite knowing is a well-known view among the scholars of tafsir, but we have not quoted it word for word from the relied-upon sources here. An editorial note that needs review.)
 
 ## They are people who keep themselves pure
 
@@ -176,6 +172,5 @@ And among them is the question you might need in the hardest moment of your life
 <summary>Sources</summary>
 
 - All quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: tracing "while they perceived not"; explaining ignorance as foolishness.
 
 </details>

@@ -4,9 +4,11 @@
 
 A story about a soul with two roads in it.
 
-In Al-Layl (The Night) you saw that people's efforts are "diverse": one gives and fears Allah, and another is stingy and considers himself free of need. Well, where does this difference come from? This surah takes you inside the human being, to the soul itself.
+Why are people so different? One gives and fears Allah, and another is stingy and considers himself free of need. Where does this difference come from? This surah takes you inside the human being, to the soul itself.
 
-And there's something lovely before we begin. Al-Layl started with the night, and then the day. Ash-Shams (The Sun) is the other way round: the day first, and then the night. Ibn 'Ashur notices this, and says that here it is "the reverse of what is in Surah Al-Layl."
+If you've come here from the story of Al-Layl (The Night), you saw there that people's efforts are "diverse," scattered in different directions. Here is the root of that difference.
+
+And there's something lovely before we begin. Surah Al-Layl, which comes right after it in the mushaf, starts with the night, and then the day. Ash-Shams (The Sun) is the other way round: the day first, and then the night. Ibn 'Ashur notices this, and says that here it is "the reverse of what is in Surah Al-Layl."
 
 Now listen to how it begins:
 
@@ -79,6 +81,5 @@ But first: what is it that you keep burying in your soul, knowing that it puts o
 - *Fujur* as "what stands opposite *taqwa*," putting it first "out of regard for the endings of the ayahs," "he won what he sought," and the difference between the purifying here and "So do not claim yourselves to be pure": Ibn 'Uthaymeen.
 - "O Allah, give my soul its righteousness": Sahih Muslim (2722).
 - "A man rose up for her, fierce, mighty, well protected among his clan": al-Bukhari (4942) and Muslim (2855).
-- The contrast of building and tearing down in *sawwaha*, and explaining the inspiration as the feeling that lying and injustice are ugly: an editorial note, needs review.
 
 </details>

@@ -88,11 +88,9 @@ Ibn Kathir tells that al-Aws and al-Khazraj, two tribes in Madinah, had between 
 
 Years of war. Blood. And revenge. Then Islam came, and "they became brothers who loved one another for the majesty of Allah."
 
-And one day, a man from among the Jews passed by them while they were sitting together, full of love for one another. And Ibn Kathir says: "And the unity and closeness they were in upset him."
+And Ibn Ishaq mentions that one day, a man from among the Jews passed by them while they were sitting together, full of love for one another. And Ibn Kathir says: "And the unity and closeness they were in upset him."
 
 So he sent someone to sit with them and remind them of the old wars. And he recited the poems of those wars. Until tempers flared, and they almost fought each other.
-
-(This reason was mentioned by Ibn Ishaq, and there is criticism of its chain of narration, and it is to be checked. Editorial note that needs review.)
 
 So this came down:
 
@@ -156,7 +154,7 @@ Being the best comes with conditions. If you drop the conditions, being the best
 
 And al-Sa'di mentions that they are the best of nations "by perfecting themselves with faith, which requires doing everything Allah has commanded, and by perfecting others by enjoining what is right and forbidding what is wrong."
 
-Notice: "the best of people for people." Not the best of people over people. In other words, you benefit them.
+And notice how Abu Hurayrah, may Allah be pleased with him, explained the ayah, in Sahih al-Bukhari: "the best of people for people." Not the best of people over people. In other words, you benefit them and guide them to what is good.
 
 {{3:110|Among them are believers, but most of them are defiantly disobedient}}.
 
@@ -184,7 +182,7 @@ And al-Sa'di explains: "When Allah the Exalted had made clear the defiantly diso
 
 In other words, any good they do isn't lost, because they believed and followed the truth.
 
-(What the scholars of tafsir mean by this community is those of the People of the Scripture who believed, such as 'Abdullah ibn Salam. Editorial note that needs review.)
+(What the scholars of tafsir mean by this community is those of the People of the Scripture who believed, such as 'Abdullah ibn Salam.)
 
 ## Do not take as intimates
 
@@ -210,8 +208,6 @@ And this is the scale. The one who is upset when you're happy, and happy when yo
 
 {{3:120|And if you are patient and fear Allah, their plot will not harm you at all}}.
 
-(The prohibition in the ayah is against taking people of open enmity as intimates who are trusted with secrets, and it is to be presented together with what came before on the limits of allegiance. Editorial note that needs review.)
-
 ## And when you left your family in the morning
 
 {{3:121|And [remember] when you, [O Muhammad], left your family in the morning to post the believers at their stations for the battle [of Uhud] - and Allah is Hearing and Knowing}}
@@ -222,9 +218,9 @@ And here the story of Uhud begins. And it is the heart of the surah.
 
 {{3:121|And [remember] when you, [O Muhammad], left your family in the morning to post the believers at their stations for the battle}}.
 
-Imagine it. The Prophet ﷺ leaves his house in the morning. And he arranges the Companions. Each one in his place.
+Imagine it. The Prophet ﷺ leaves his house for Uhud (and al-Sa'di points out that he set out after the Friday prayer, not at the start of the day). And he arranges the Companions. Each one in his place.
 
-And al-Sa'di says that he ﷺ "arranged them in a remarkable arrangement."
+And al-Sa'di says the ayah contains "the greatest praise of the Prophet ﷺ, since he is the one who personally directs them and sets them in their battle stations."
 
 {{3:122|When two parties among you were about to lose courage, but Allah was their ally}}.
 
@@ -248,7 +244,7 @@ And before telling what happened at Uhud, He reminds them of Badr:
 
 "Few in number." The Arabic word, *adhillah*, means few and weak. And al-Sa'di says: "The Prophet ﷺ went out from Madinah with three hundred and ten-odd of his Companions, and they had with them only seventy camels and two horses."
 
-Why remind them of Badr while talking about Uhud? So that "this would lighten that," as al-Sa'di puts it.
+Why remind them of Badr while talking about Uhud? Al-Sa'di says that part of the wisdom in putting the two stories together is "that Allah loves, when His servants are struck by what they dislike, that they remember what they love, so the trial becomes lighter for them."
 
 {{3:124|[Remember] when you said to the believers, "Is it not sufficient for you that your Lord should reinforce you with three thousand angels sent down}}?"
 
@@ -289,6 +285,5 @@ In the next episode: {{3:133|And hasten to forgiveness from your Lord}}. And tho
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The story of al-Aws and al-Khazraj as the reason "And hold firmly" came down: Tafsir Ibn Kathir, from Ibn Ishaq.
-- Editorial notes that need review: the chain of narration for the reason behind "And hold firmly"; what is meant by the upright community; the limits of the prohibition on intimates.
 
 </details>

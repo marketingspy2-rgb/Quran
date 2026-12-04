@@ -1,37 +1,182 @@
-[["  const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);","  const AR = n => String(n);"],
-["    thabit: 'معنى منصوص عليه في كتب التفسير المعتمدة أو في حديث صحيح.',\n    istinbat: 'لفتة استنبطها أهل البلاغة والتفسير من النص. وجيهة ومقبولة، بس هي اجتهاد في الفهم.',\n    khilaf: 'فيها أكثر من قول عند أهل العلم. اقرأ التنبيه تحت.',","    thabit: 'A meaning stated in the trusted books of tafsir or in an authentic hadith.',\n    istinbat: 'An insight scholars of rhetoric and tafsir drew from the text. Sound and accepted, but it is a reading of the text.',\n    khilaf: 'Scholars hold more than one view on it. Read the note below.',"],
-["<p class=\"hello\">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class=\"h-title\">عجائب القرآن</h1></div>\n        <span class=\"wn-ring\" aria-label=\"اكتشفت ${AR(done)} من ${AR(W.items.length)}\">","<p class=\"hello\">${W.items.length} wonders in ${W.cats.length} themes</p><h1 class=\"h-title\">Wonders of the Qur'an</h1></div>\n        <span class=\"wn-ring\" aria-label=\"You've discovered ${done} of ${W.items.length}\">"],
-["        <span class=\"pill\">عجيبة اليوم · ${esc(c.short)}</span>","        <span class=\"pill\">Today's wonder · ${esc(c.short)}</span>"],
-["<span class=\"hero-go\">${st.seen[t.id] ? 'اقرأها مرة ثانية' : 'وش السر؟'}</span>","<span class=\"hero-go\">${st.seen[t.id] ? 'Read it again' : 'What\\'s the secret?'}</span>"],
-["        <button class=\"wn-act\" id=\"wnWRandom\" type=\"button\">${ICON.dice}<b>فاجئني</b><span>عجيبة ما قريتها</span></button>\n        <a class=\"wn-act\" href=\"#wonders/quiz\">${ICON.quiz}<b>اختبر نفسك</b><span>${st.best ? 'أحسن نتيجة ' + AR(st.best) + ' من ' + AR(QUIZ_LEN) : AR(QUIZ_LEN) + ' أسئلة سريعة'}</span></a>\n        <a class=\"wn-act\" href=\"#wonders/saved\">${ICON.mark}<b>المحفوظات</b><span>${savedN ? AR(savedN) + ' محفوظة' : 'احفظ اللي يعجبك'}</span></a>","        <button class=\"wn-act\" id=\"wnWRandom\" type=\"button\">${ICON.dice}<b>Surprise me</b><span>One you haven't read</span></button>\n        <a class=\"wn-act\" href=\"#wonders/quiz\">${ICON.quiz}<b>Test yourself</b><span>${st.best ? 'Best score ' + st.best + ' of ' + QUIZ_LEN : QUIZ_LEN + ' quick questions'}</span></a>\n        <a class=\"wn-act\" href=\"#wonders/saved\">${ICON.mark}<b>Saved</b><span>${savedN ? savedN + ' saved' : 'Save the ones you like'}</span></a>"],
-["placeholder=\"دوّر: مطر، يوسف، الفاتحة\" autocomplete=\"off\">","placeholder=\"Search: rain, Yusuf, Al-Fatihah\" autocomplete=\"off\">"],
-["<div id=\"wnWCats\"><h2 class=\"wn-h2\">الأبواب</h2>","<div id=\"wnWCats\"><h2 class=\"wn-h2\">Themes</h2>"],
-["<span class=\"wn-cat-n\">${AR(k.items.length)} عجيبة</span>","<span class=\"wn-cat-n\">${k.items.length === 1 ? '1 wonder' : k.items.length + ' wonders'}</span>"],
-["      <p class=\"draft-note\">هذا القسم مسودة، ولسه ما راجعه مختص شرعي. كل عجيبة مكتوب تحتها مصدرها ودرجتها: ثابتة عند المفسرين، أو استنباط بلاغي، أو فيها أكثر من قول.</p></div>`;","      <p class=\"draft-note\">This section is a draft and hasn't been reviewed by a scholar yet. Under each wonder you'll find its source and how settled it is: established by the mufassirun, a rhetorical insight, or a matter with more than one view. The English of the ayahs is Saheeh International.</p></div>`;"],
-["      const hits = W.items.filter(x => plain(x.title + ' ' + x.hook + ' ' + (x.k || '')).includes(s)).slice(0, 40);\n      box.innerHTML = hits.length ? hits.map(rowHtml).join('') : '<p class=\"empty\">ما لقينا شي بهالكلمة.</p>';","      const hits = W.items.filter(x => plain(x.title + ' ' + x.hook + ' ' + (x.k || '') + ' ' + (x.k || '').split(' ').map(n => (LATAIF_DATA.names.indexOf(n) + 1) ? UI1_SN(LATAIF_DATA.names.indexOf(n) + 1) : '').join(' ')).includes(s)).slice(0, 40);\n      box.innerHTML = hits.length ? hits.map(rowHtml).join('') : '<p class=\"empty\">Nothing found for that word.</p>';"],
-["  const plain = s => s.replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').trim();","  const plain = s => s.replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').trim().toLowerCase();"],
-["        <a class=\"round wn-back\" href=\"#wonders\" aria-label=\"رجوع\">${ICON.back}</a>\n        <div class=\"wn-cover-in\"><h1>${esc(title)}</h1><p>${esc(sub)}</p>${list.length ? `<span class=\"pill\">${AR(seenN(list))} من ${AR(list.length)}</span>` : ''}</div></div>","        <a class=\"round wn-back\" href=\"#wonders\" aria-label=\"Back\">${ICON.back}</a>\n        <div class=\"wn-cover-in\"><h1>${esc(title)}</h1><p>${esc(sub)}</p>${list.length ? `<span class=\"pill\">${seenN(list)} of ${list.length}</span>` : ''}</div></div>"],
-["aria-label=\"رجوع\">${ICON.back}</a>\n        <span class=\"wn-count\">","aria-label=\"Back\">${ICON.back}</a>\n        <span class=\"wn-count\">"],
-["id=\"wnWSave\" type=\"button\" aria-label=\"احفظ\" aria-pressed=\"${!!st.saved[x.id]}\">${ICON.mark}</button><button class=\"round\" id=\"wnWShare\" type=\"button\" aria-label=\"شارك\">","id=\"wnWSave\" type=\"button\" aria-label=\"Save\" aria-pressed=\"${!!st.saved[x.id]}\">${ICON.mark}</button><button class=\"round\" id=\"wnWShare\" type=\"button\" aria-label=\"Share\">"],
-["class=\"wn-nav-a\"><span>اللي قبلها</span>","class=\"wn-nav-a\"><span>Previous</span>"],
-["class=\"wn-nav-a next\"><span>اللي بعدها</span><b>${esc(seq[at + 1].title)}</b></a>` : `<a href=\"#wonders\" class=\"wn-nav-a next\"><span>خلصت هالباب</span><b>ارجع للأبواب</b></a>`}</nav></article>`;","class=\"wn-nav-a next\"><span>Next</span><b>${esc(seq[at + 1].title)}</b></a>` : `<a href=\"#wonders\" class=\"wn-nav-a next\"><span>You finished this theme</span><b>Back to the themes</b></a>`}</nav></article>`;"],
-["      toast(st.saved[x.id] ? 'انحفظت في المحفوظات.' : 'انشالت من المحفوظات.');","      toast(st.saved[x.id] ? 'Added to your saved wonders.' : 'Removed from your saved wonders.');"],
-[".then(() => toast('انسخ الرابط.'), () => toast('ما قدرنا ننسخ الرابط.'));",".then(() => toast('Link copied.'), () => toast('We couldn\\'t copy the link.'));"],
-["$('wnWBody').innerHTML = '<p class=\"empty\">ما قدرنا نحمّل النص. تأكد من النت وحاول مرة ثانية.</p>'; });","$('wnWBody').innerHTML = '<p class=\"empty\">We couldn\\'t load the text. Check your connection and try again.</p>'; });"],
-["    const verses = f.v.map((v, i) => `${i && f.v.length === 2 ? '<span class=\"wn-vs\" aria-hidden=\"true\">و</span>' : ''}<figure class=\"wn-verse\"><blockquote>${v.h}</blockquote>\n      <figcaption><span>${v.ref} · صفحة ${AR(v.pg)}</span>${v.story && typeof STORIES !== 'undefined' && STORIES.some(s => s.slug === v.story) ? `<a href=\"#${v.story}\">${ICON.book}قصة السورة</a>` : ''}</figcaption></figure>`).join('');\n    const quiz = f.quiz ? `<section class=\"wn-quiz\" id=\"wnWQuiz\"><p class=\"wn-quiz-k\">جرّب نفسك</p>","    const verses = f.v.map((v, i) => `${i && f.v.length === 2 ? '<span class=\"wn-vs\" aria-hidden=\"true\">&amp;</span>' : ''}<figure class=\"wn-verse\"><blockquote lang=\"ar\" dir=\"rtl\">${v.h}</blockquote>${UI1_VEN(v.s, v.b !== v.a ? v.a + '-' + v.b : v.a)}\n      <figcaption><span>${UI1_SN(v.s)} ${v.a}${v.b !== v.a ? '–' + v.b : ''} · Page ${v.pg}</span>${v.story && typeof STORIES !== 'undefined' && STORIES.some(s => s.slug === v.story) ? `<a href=\"#${v.story}\">${ICON.book}The surah's story</a>` : ''}</figcaption></figure>`).join('');\n    const quiz = f.quiz ? `<section class=\"wn-quiz\" id=\"wnWQuiz\"><p class=\"wn-quiz-k\">Test yourself</p>"],
-["      <button class=\"btn primary wn-reveal\" id=\"wnWReveal\" type=\"button\"${open ? ' hidden' : ''}>وش السر؟</button>","      <button class=\"btn primary wn-reveal\" id=\"wnWReveal\" type=\"button\"${open ? ' hidden' : ''}>What's the secret?</button>"],
-["        <div class=\"prose wn-prose\">${f.html}</div>\n        ${f.note ? `<aside class=\"wn-note\"><b>تنبيه</b><p>${f.note}</p></aside>` : ''}","        <div class=\"prose wn-prose\">${UI1_INLINE(f.html, 'wn-q')}</div>\n        ${f.note ? `<aside class=\"wn-note\"><b>Note</b><p>${UI1_INLINE(f.note, 'wn-q')}</p></aside>` : ''}"],
-["          <p class=\"wn-src\"><b>المصدر</b>${esc(f.src)}</p>\n          <p class=\"wn-draft\">مسودة، لسه ما راجعها مختص شرعي.</p></div></div>`;","          <p class=\"wn-src\"><b>Source</b>${esc(f.src)}</p>\n          <p class=\"wn-draft\">A draft, not yet reviewed by a scholar.</p></div></div>`;"],
-["        $('wnWQuizR').textContent = ok ? 'صح عليك.' : 'مو هذي. الجواب الصح باللون الأخضر.';","        $('wnWQuizR').textContent = ok ? 'Spot on.' : 'Not this one. The right answer is in green.';"],
-["<a class=\"round\" href=\"#wonders\" aria-label=\"سكّر\">${ICON.x}</a>","<a class=\"round\" href=\"#wonders\" aria-label=\"Close\">${ICON.x}</a>"],
-["$('wnGBody').innerHTML = '<p class=\"empty\">ما قدرنا نحمّل الأسئلة. تأكد من النت وحاول مرة ثانية.</p>'; });","$('wnGBody').innerHTML = '<p class=\"empty\">We couldn\\'t load the questions. Check your connection and try again.</p>'; });"],
-["<a class=\"link\" href=\"#wonders/${x.id}\">اقرأ العجيبة: ${esc(x.title)}</a><button class=\"btn primary\" id=\"wnGNext\" type=\"button\">${g.at === g.pool.length - 1 ? 'شوف النتيجة' : 'السؤال اللي بعده'}</button></div>`;","<a class=\"link\" href=\"#wonders/${x.id}\">Read the wonder: ${esc(x.title)}</a><button class=\"btn primary\" id=\"wnGNext\" type=\"button\">${g.at === g.pool.length - 1 ? 'See your score' : 'Next question'}</button></div>`;"],
-["        $('wnGSay').textContent = ok ? 'صح عليك.' : 'مو هذي. الجواب الصح باللون الأخضر.';","        $('wnGSay').textContent = ok ? 'Spot on.' : 'Not this one. The right answer is in green.';"],
-["    const say = g.score === n ? 'ما شاء الله، ولا غلطة.' : g.score >= n - 2 ? 'ممتاز، قريب من الكمال.' : g.score >= n / 2 ? 'زين. كل عجيبة تقراها تزيد نتيجتك.' : 'بداية. اقرأ كم عجيبة وارجع جرّب.';","    const say = g.score === n ? 'Masha\\'Allah, not a single mistake.' : g.score >= n - 2 ? 'Excellent, nearly perfect.' : g.score >= n / 2 ? 'Good. Every wonder you read raises your score.' : 'A start. Read a few wonders and come back to try again.';"],
-["<p class=\"wn-score\"><b>${AR(g.score)}</b><span>من ${AR(n)}</span></p><p class=\"wn-say\">${say}</p>\n      <div class=\"acts\"><button class=\"btn primary\" id=\"wnGAgain\" type=\"button\">جولة ثانية</button><a class=\"btn ghost\" href=\"#wonders\">ارجع للعجائب</a></div>\n      <h2 class=\"wn-h2\">أسئلة هالجولة</h2>","<p class=\"wn-score\"><b>${g.score}</b><span>of ${n}</span></p><p class=\"wn-say\">${say}</p>\n      <div class=\"acts\"><button class=\"btn primary\" id=\"wnGAgain\" type=\"button\">Another round</button><a class=\"btn ghost\" href=\"#wonders\">Back to the wonders</a></div>\n      <h2 class=\"wn-h2\">This round's questions</h2>"],
-["    document.title = 'عجائب القرآن';","    document.title = 'Wonders of the Qur\\'an';"],
-["    else if (rest === 'saved') listPage('المحفوظات', 'العجائب اللي حفظتها على هالجهاز.', W.items.filter(x => st.saved[x.id]), 0, 'ما حفظت شي لسه. افتح أي عجيبة واضغط علامة الحفظ فوق.');","    else if (rest === 'saved') listPage('Saved', 'The wonders you saved on this device.', W.items.filter(x => st.saved[x.id]), 0, 'Nothing saved yet. Open any wonder and tap the bookmark at the top.');"],
-["document.title = byId[rest].title + ' · عجائب القرآن'; }","document.title = byId[rest].title + ' · Wonders of the Qur\\'an'; }"],
-["    const at = seq.indexOf(x), to = seq[at + (dx > 0 ? 1 : -1)];","    const at = seq.indexOf(x), to = seq[at + (dx < 0 ? 1 : -1)];"],
-["to = e.key === 'ArrowLeft' ? seq[at + 1] : e.key === 'ArrowRight' ? seq[at - 1] : null;","to = e.key === 'ArrowRight' ? seq[at + 1] : e.key === 'ArrowLeft' ? seq[at - 1] : null;"],
-["<span class=\"wnh-k\">عجيبة اليوم</span>","<span class=\"wnh-k\">Today's wonder</span>"]]
+[
+[
+"</svg>الأقسام</a><p class=\"hello\">",
+"</svg>Sections</a><p class=\"hello\">"
+],
+[
+"'<small>جديد</small>'",
+"'<small>New</small>'"
+],
+[
+"  const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);",
+"  const AR = n => String(n);"
+],
+[
+"    thabit: 'معنى منصوص عليه في كتب التفسير المعتمدة أو في حديث صحيح.',\n    istinbat: 'لفتة استنبطها أهل البلاغة والتفسير من النص. وجيهة ومقبولة، بس هي اجتهاد في الفهم.',\n    khilaf: 'فيها أكثر من قول عند أهل العلم. اقرأ التنبيه تحت.',",
+"    thabit: 'A meaning stated in the trusted books of tafsir or in an authentic hadith.',\n    istinbat: 'An insight scholars of rhetoric and tafsir drew from the text. Sound and accepted, but it is a reading of the text.',\n    khilaf: 'Scholars hold more than one view on it. Read the note below.',"
+],
+[
+"<p class=\"hello\">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class=\"h-title\">عجائب القرآن</h1></div>\n        <span class=\"wn-ring\" aria-label=\"اكتشفت ${AR(done)} من ${AR(W.items.length)}\">",
+"<p class=\"hello\">${W.items.length} wonders in ${W.cats.length} themes</p><h1 class=\"h-title\">Wonders of the Qur'an</h1></div>\n        <span class=\"wn-ring\" aria-label=\"You've discovered ${done} of ${W.items.length}\">"
+],
+[
+"        <span class=\"pill\">عجيبة اليوم · ${esc(c.short)}</span>",
+"        <span class=\"pill\">Today's wonder · ${esc(c.short)}</span>"
+],
+[
+"<span class=\"hero-go\">${st.seen[t.id] ? 'اقرأها مرة ثانية' : 'وش السر؟'}</span>",
+"<span class=\"hero-go\">${st.seen[t.id] ? 'Read it again' : 'What\\'s the secret?'}</span>"
+],
+[
+"        <button class=\"wn-act\" id=\"wnWRandom\" type=\"button\">${ICON.dice}<b>فاجئني</b><span>عجيبة ما قريتها</span></button>\n        <a class=\"wn-act\" href=\"#wonders/quiz\">${ICON.quiz}<b>اختبر نفسك</b><span>${st.best ? 'أحسن نتيجة ' + AR(st.best) + ' من ' + AR(QUIZ_LEN) : AR(QUIZ_LEN) + ' أسئلة سريعة'}</span></a>\n        <a class=\"wn-act\" href=\"#wonders/saved\">${ICON.mark}<b>المحفوظات</b><span>${savedN ? AR(savedN) + ' محفوظة' : 'احفظ اللي يعجبك'}</span></a>",
+"        <button class=\"wn-act\" id=\"wnWRandom\" type=\"button\">${ICON.dice}<b>Surprise me</b><span>One you haven't read</span></button>\n        <a class=\"wn-act\" href=\"#wonders/quiz\">${ICON.quiz}<b>Test yourself</b><span>${st.best ? 'Best score ' + st.best + ' of ' + QUIZ_LEN : QUIZ_LEN + ' quick questions'}</span></a>\n        <a class=\"wn-act\" href=\"#wonders/saved\">${ICON.mark}<b>Saved</b><span>${savedN ? savedN + ' saved' : 'Save the ones you like'}</span></a>"
+],
+[
+"placeholder=\"دوّر: مطر، يوسف، الفاتحة\" autocomplete=\"off\">",
+"placeholder=\"Search: rain, Yusuf, Al-Fatihah\" autocomplete=\"off\">"
+],
+[
+"<div id=\"wnWCats\"><h2 class=\"wn-h2\">الأبواب</h2>",
+"<div id=\"wnWCats\"><h2 class=\"wn-h2\">Themes</h2>"
+],
+[
+"<span class=\"wn-cat-n\">${AR(k.items.length)} عجيبة</span>",
+"<span class=\"wn-cat-n\">${k.items.length === 1 ? '1 wonder' : k.items.length + ' wonders'}</span>"
+],
+[
+"      <p class=\"draft-note\">هذا القسم مسودة، ولسه ما راجعه مختص شرعي. كل عجيبة مكتوب تحتها مصدرها ودرجتها: ثابتة عند المفسرين، أو استنباط بلاغي، أو فيها أكثر من قول.</p></div>`;",
+"      <p class=\"draft-note\">This section is a draft and hasn't been reviewed by a scholar yet. Under each wonder you'll find its source and how settled it is: established by the mufassirun, a rhetorical insight, or a matter with more than one view. The English of the ayahs is Saheeh International.</p></div>`;"
+],
+[
+"      const hits = W.items.filter(x => plain(x.title + ' ' + x.hook + ' ' + (x.k || '')).includes(s)).slice(0, 40);\n      box.innerHTML = hits.length ? hits.map(rowHtml).join('') : '<p class=\"empty\">ما لقينا شي بهالكلمة.</p>';",
+"      const hits = W.items.filter(x => plain(x.title + ' ' + x.hook + ' ' + (x.k || '') + ' ' + (x.k || '').split(' ').map(n => (LATAIF_DATA.names.indexOf(n) + 1) ? UI1_SN(LATAIF_DATA.names.indexOf(n) + 1) : '').join(' ')).includes(s)).slice(0, 40);\n      box.innerHTML = hits.length ? hits.map(rowHtml).join('') : '<p class=\"empty\">Nothing found for that word.</p>';"
+],
+[
+"  const plain = s => s.replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').trim();",
+"  const plain = s => s.replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').trim().toLowerCase();"
+],
+[
+"        <a class=\"round wn-back\" href=\"#wonders\" aria-label=\"رجوع\">${ICON.back}</a>\n        <div class=\"wn-cover-in\"><h1>${esc(title)}</h1><p>${esc(sub)}</p>${list.length ? `<span class=\"pill\">${AR(seenN(list))} من ${AR(list.length)}</span>` : ''}</div></div>",
+"        <a class=\"round wn-back\" href=\"#wonders\" aria-label=\"Back\">${ICON.back}</a>\n        <div class=\"wn-cover-in\"><h1>${esc(title)}</h1><p>${esc(sub)}</p>${list.length ? `<span class=\"pill\">${seenN(list)} of ${list.length}</span>` : ''}</div></div>"
+],
+[
+"aria-label=\"رجوع\">${ICON.back}</a>\n        <span class=\"wn-count\">",
+"aria-label=\"Back\">${ICON.back}</a>\n        <span class=\"wn-count\">"
+],
+[
+"id=\"wnWSave\" type=\"button\" aria-label=\"احفظ\" aria-pressed=\"${!!st.saved[x.id]}\">${ICON.mark}</button><button class=\"round\" id=\"wnWShare\" type=\"button\" aria-label=\"شارك\">",
+"id=\"wnWSave\" type=\"button\" aria-label=\"Save\" aria-pressed=\"${!!st.saved[x.id]}\">${ICON.mark}</button><button class=\"round\" id=\"wnWShare\" type=\"button\" aria-label=\"Share\">"
+],
+[
+"class=\"wn-nav-a\"><span>اللي قبلها</span>",
+"class=\"wn-nav-a\"><span>Previous</span>"
+],
+[
+"class=\"wn-nav-a next\"><span>اللي بعدها</span><b>${esc(seq[at + 1].title)}</b></a>` : `<a href=\"#wonders\" class=\"wn-nav-a next\"><span>خلصت هالباب</span><b>ارجع للأبواب</b></a>`}</nav></article>`;",
+"class=\"wn-nav-a next\"><span>Next</span><b>${esc(seq[at + 1].title)}</b></a>` : `<a href=\"#wonders\" class=\"wn-nav-a next\"><span>You finished this theme</span><b>Back to the themes</b></a>`}</nav></article>`;"
+],
+[
+"      toast(st.saved[x.id] ? 'انحفظت في المحفوظات.' : 'انشالت من المحفوظات.');",
+"      toast(st.saved[x.id] ? 'Added to your saved wonders.' : 'Removed from your saved wonders.');"
+],
+[
+".then(() => toast('انسخ الرابط.'), () => toast('ما قدرنا ننسخ الرابط.'));",
+".then(() => toast('Link copied.'), () => toast('We couldn\\'t copy the link.'));"
+],
+[
+"$('wnWBody').innerHTML = '<p class=\"empty\">ما قدرنا نحمّل النص. تأكد من النت وحاول مرة ثانية.</p>'; });",
+"$('wnWBody').innerHTML = '<p class=\"empty\">We couldn\\'t load the text. Check your connection and try again.</p>'; });"
+],
+[
+"    const verses = f.v.map((v, i) => `${i && f.v.length === 2 ? '<span class=\"wn-vs\" aria-hidden=\"true\">و</span>' : ''}<figure class=\"wn-verse\"><blockquote>${v.h}</blockquote>\n      <figcaption><span>${v.ref} · صفحة ${AR(v.pg)}</span>${v.story && typeof STORIES !== 'undefined' && STORIES.some(s => s.slug === v.story) ? `<a href=\"#${v.story}\">${ICON.book}قصة السورة</a>` : ''}</figcaption></figure>`).join('');\n    const quiz = f.quiz ? `<section class=\"wn-quiz\" id=\"wnWQuiz\"><p class=\"wn-quiz-k\">جرّب نفسك</p>",
+"    const verses = f.v.map((v, i) => `${i && f.v.length === 2 ? '<span class=\"wn-vs\" aria-hidden=\"true\">&amp;</span>' : ''}<figure class=\"wn-verse\"><blockquote lang=\"ar\" dir=\"rtl\">${v.h}</blockquote>${UI1_VEN(v.s, v.b !== v.a ? v.a + '-' + v.b : v.a)}\n      <figcaption><span>${UI1_SN(v.s)} ${v.a}${v.b !== v.a ? '–' + v.b : ''} · Page ${v.pg}</span>${v.story && typeof STORIES !== 'undefined' && STORIES.some(s => s.slug === v.story) ? `<a href=\"#${v.story}\">${ICON.book}The surah's story</a>` : ''}</figcaption></figure>`).join('');\n    const quiz = f.quiz ? `<section class=\"wn-quiz\" id=\"wnWQuiz\"><p class=\"wn-quiz-k\">Test yourself</p>"
+],
+[
+"      <button class=\"btn primary wn-reveal\" id=\"wnWReveal\" type=\"button\"${open ? ' hidden' : ''}>وش السر؟</button>",
+"      <button class=\"btn primary wn-reveal\" id=\"wnWReveal\" type=\"button\"${open ? ' hidden' : ''}>What's the secret?</button>"
+],
+[
+"        <div class=\"prose wn-prose\">${f.html}</div>\n        ${f.note ? `<aside class=\"wn-note\"><b>تنبيه</b><p>${f.note}</p></aside>` : ''}",
+"        <div class=\"prose wn-prose\">${UI1_INLINE(f.html, 'wn-q')}</div>\n        ${f.note ? `<aside class=\"wn-note\"><b>Note</b><p>${UI1_INLINE(f.note, 'wn-q')}</p></aside>` : ''}"
+],
+[
+"          <p class=\"wn-src\"><b>المصدر</b>${esc(f.src)}</p>\n          <p class=\"wn-draft\">مسودة، لسه ما راجعها مختص شرعي.</p></div></div>`;",
+"          <p class=\"wn-src\"><b>Source</b>${esc(f.src)}</p>\n          <p class=\"wn-draft\">A draft, not yet reviewed by a scholar.</p></div></div>`;"
+],
+[
+"        $('wnWQuizR').textContent = ok ? 'صح عليك.' : 'مو هذي. الجواب الصح باللون الأخضر.';",
+"        $('wnWQuizR').textContent = ok ? 'Spot on.' : 'Not this one. The right answer is in green.';"
+],
+[
+"<a class=\"round\" href=\"#wonders\" aria-label=\"سكّر\">${ICON.x}</a>",
+"<a class=\"round\" href=\"#wonders\" aria-label=\"Close\">${ICON.x}</a>"
+],
+[
+"$('wnGBody').innerHTML = '<p class=\"empty\">ما قدرنا نحمّل الأسئلة. تأكد من النت وحاول مرة ثانية.</p>'; });",
+"$('wnGBody').innerHTML = '<p class=\"empty\">We couldn\\'t load the questions. Check your connection and try again.</p>'; });"
+],
+[
+"<a class=\"link\" href=\"#wonders/${x.id}\">اقرأ العجيبة: ${esc(x.title)}</a><button class=\"btn primary\" id=\"wnGNext\" type=\"button\">${g.at === g.pool.length - 1 ? 'شوف النتيجة' : 'السؤال اللي بعده'}</button></div>`;",
+"<a class=\"link\" href=\"#wonders/${x.id}\">Read the wonder: ${esc(x.title)}</a><button class=\"btn primary\" id=\"wnGNext\" type=\"button\">${g.at === g.pool.length - 1 ? 'See your score' : 'Next question'}</button></div>`;"
+],
+[
+"        $('wnGSay').textContent = ok ? 'صح عليك.' : 'مو هذي. الجواب الصح باللون الأخضر.';",
+"        $('wnGSay').textContent = ok ? 'Spot on.' : 'Not this one. The right answer is in green.';"
+],
+[
+"    const say = g.score === n ? 'ما شاء الله، ولا غلطة.' : g.score >= n - 2 ? 'ممتاز، قريب من الكمال.' : g.score >= n / 2 ? 'زين. كل عجيبة تقراها تزيد نتيجتك.' : 'بداية. اقرأ كم عجيبة وارجع جرّب.';",
+"    const say = g.score === n ? 'Masha\\'Allah, not a single mistake.' : g.score >= n - 2 ? 'Excellent, nearly perfect.' : g.score >= n / 2 ? 'Good. Every wonder you read raises your score.' : 'A start. Read a few wonders and come back to try again.';"
+],
+[
+"<p class=\"wn-score\"><b>${AR(g.score)}</b><span>من ${AR(n)}</span></p><p class=\"wn-say\">${say}</p>\n      <div class=\"acts\"><button class=\"btn primary\" id=\"wnGAgain\" type=\"button\">جولة ثانية</button><a class=\"btn ghost\" href=\"#wonders\">ارجع للعجائب</a></div>\n      <h2 class=\"wn-h2\">أسئلة هالجولة</h2>",
+"<p class=\"wn-score\"><b>${g.score}</b><span>of ${n}</span></p><p class=\"wn-say\">${say}</p>\n      <div class=\"acts\"><button class=\"btn primary\" id=\"wnGAgain\" type=\"button\">Another round</button><a class=\"btn ghost\" href=\"#wonders\">Back to the wonders</a></div>\n      <h2 class=\"wn-h2\">This round's questions</h2>"
+],
+[
+"    document.title = 'عجائب القرآن';",
+"    document.title = 'Wonders of the Qur\\'an';"
+],
+[
+"    else if (rest === 'saved') listPage('المحفوظات', 'العجائب اللي حفظتها على هالجهاز.', W.items.filter(x => st.saved[x.id]), 0, 'ما حفظت شي لسه. افتح أي عجيبة واضغط علامة الحفظ فوق.');",
+"    else if (rest === 'saved') listPage('Saved', 'The wonders you saved on this device.', W.items.filter(x => st.saved[x.id]), 0, 'Nothing saved yet. Open any wonder and tap the bookmark at the top.');"
+],
+[
+"document.title = byId[rest].title + ' · عجائب القرآن'; }",
+"document.title = byId[rest].title + ' · Wonders of the Qur\\'an'; }"
+],
+[
+"    const at = seq.indexOf(x), to = seq[at + (dx > 0 ? 1 : -1)];",
+"    const at = seq.indexOf(x), to = seq[at + (dx < 0 ? 1 : -1)];"
+],
+[
+"to = e.key === 'ArrowLeft' ? seq[at + 1] : e.key === 'ArrowRight' ? seq[at - 1] : null;",
+"to = e.key === 'ArrowRight' ? seq[at + 1] : e.key === 'ArrowLeft' ? seq[at - 1] : null;"
+],
+[
+"<span class=\"wnh-k\">عجيبة اليوم</span>",
+"<span class=\"wnh-k\">Today's wonder</span>"
+],
+[
+"SHARE.open({ k: 'note', label: 'عجائب الإعجاز · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'عجائب الإعجاز، قصص السور',",
+"SHARE.open({ k: 'note', label: 'Wonders of the Qur\\'an · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'Wonders of the Qur\\'an, Surah Stories',"
+],
+[
+"<span class=\"wn-fcard-k\">فيلم قصير</span>",
+"<span class=\"wn-fcard-k\">Short film</span>"
+],
+[
+"aria-label=\"إيقاف أو تشغيل\"",
+"aria-label=\"Pause or play\""
+],
+[
+">شغّله مرة ثانية</button><a class=\"btn ghost\" href=\"#wonders\">ارجع للعجائب</a>",
+">Play again</button><a class=\"btn ghost\" href=\"#wonders\">Back to Wonders</a>"
+],
+[
+"<summary>المصدر</summary>",
+"<summary>Source</summary>"
+],
+[
+"W.film.title + ' · عجائب القرآن'",
+"W.film.title + ' · Wonders of the Quran'"
+]
+]

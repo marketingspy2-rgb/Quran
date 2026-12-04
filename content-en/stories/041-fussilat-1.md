@@ -2,11 +2,11 @@
 
 # Fussilat: Episode 1: 'Utbah listens
 
-## The last stop in this juz'
+## A surah across two parts
 
-We've reached the last surah on our journey through the twenty-fifth *juz'* (the Qur'an is divided into thirty parts of equal length). Surah Fussilat (Explained in Detail).
+Surah Fussilat (Explained in Detail) begins in the twenty-fourth *juz'* (the Qur'an is divided into thirty parts of equal length) and ends in the twenty-fifth. And we're going to read the whole of it here, so the story doesn't get cut in half.
 
-In fact it begins in the twenty-fourth juz' and ends in the twenty-fifth. But we're going to read the whole of it here, so the story doesn't get cut in half.
+If you're reading in order, this is the last surah on our journey through the twenty-fifth juz'.
 
 And its name? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was named Fussilat because it opens with the ayah that points out that this Qur'an's verses have been detailed (*fussilat*)."
 
@@ -45,8 +45,6 @@ And when he sat down, he said to them: "I have heard words, by Allah, the like o
 And he advised them to leave the Prophet ﷺ alone.
 
 What did they say back to him? "By Allah, Abu al-Walid, he has bewitched you with his tongue!"
-
-(The story of 'Utbah has several narrations. Ibn Kathir mentions one of them that has a narrator who is "somewhat weak," and the chains of narration need checking. Editorial note that needs review.)
 
 'Utbah listened. And he was moved. And he knew these were different words. But in the end? He didn't become Muslim.
 
@@ -140,15 +138,11 @@ What did they say? {{41:11|We have come willingly}}.
 
 The heaven and the earth, lifeless things, obeyed. And the human being, who has a mind, says: {{41:5|Our hearts are within coverings}}.
 
-(The comparison between the obedience of the heaven and the earth and the turning away of the polytheists is an editorial note that needs review.)
-
 And there's another question that might come to you: in Surah An-Nazi'at, Allah mentioned the creation of the heaven, and then said: {{79:30|And after that He spread the earth}}. So the earth came after the heaven? And here the earth comes before the heaven?
 
 Al-Sa'di answers: "The creation of the earth and its form came before the creation of the heavens, as here. And the spreading out of the earth," by bringing out its water and its pasture, "came after the creation of the heavens."
 
 The earth was created first. Then the heavens. Then the earth was spread out, and water and plants came out of it.
-
-(The details of the order of creation and reconciling the ayahs. Editorial note that needs review.)
 
 ## 'Aad and Thamud
 
@@ -212,8 +206,6 @@ And the answer: {{41:21|We were made to speak by Allah, who has made everything 
 
 Remember the beginning of the surah? They said: {{41:5|Our hearts are within coverings from that to which you invite us, and in our ears is deafness}}. In other words, their ears were locked against the truth. And now those very same ears speak against them.
 
-(Linking {{41:5|in our ears is deafness}} to the testimony of hearing is an editorial note that needs review.)
-
 ## The assumption
 
 {{41:22|And you were not covering yourselves, lest your hearing testify against you or your sight or your skins, but you assumed that Allah does not know much of what you do}}
@@ -275,6 +267,5 @@ And in it is the ayah I promised you: {{41:30|Indeed, those who have said, "Our 
 - The story of 'Utbah ibn Rabi'ah, "Are you done?", "Abu al-Walid has come back to you with a different face from the one he left with," "I have heard words, by Allah, the like of which I have never heard...," "By Allah, Abu al-Walid, he has bewitched you with his tongue!", and the narration of putting his hand over the mouth and begging by kinship (al-Baghawi; its chain includes al-Ajlah, "somewhat weak"): Ibn Kathir.
 - The hadith of Ibn Mas'ud and the three men at the Ka'bah, "with much fat on their bellies and little understanding in their hearts" (the two Sahihs; the wording is that of Ahmad and al-Tirmidhi), and the saying of al-Hasan al-Basri "People's deeds are only in proportion to what they assume about their Lord...": Ibn Kathir.
 - "the sending down of this Book," "That is: He set out everything, each kind on its own," "So they do not hear it with a hearing of acceptance and response...," "Wrappings drawn over them," "The point of this is that they openly showed they were turning away from it in every way," "a pointer to sincerity," "Since the servant, however hard he tries to stand firm...," "Not cut off and not running out," "Even though Allah's power and will are capable of creating all of it in a single instant...," reconciling the ayah of Fussilat with the ayah of An-Nazi'at, "Had He not created them, they would not have existed," "It had a terrifying sound like crashing thunder," "a punishment that matched the strength they had been deluded by," "A guidance of explanation" and "a dazzling sign that young and old among them had seen," "Every limb says...," and "This world, they gilded it in their eyes" and "the Hereafter, they made it seem far away to them and made them forget to remember it": al-Sa'di.
-- Editorial notes that need review: the chains of the 'Utbah story; the comparison between the obedience of the heaven and the earth and the turning away of the polytheists; the order of creation and reconciling the ayahs; linking "in our ears is deafness" to the testimony of hearing; the thread of the juz', "Who do you follow?".
 
 </details>

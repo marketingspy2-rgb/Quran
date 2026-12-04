@@ -16,3 +16,7 @@ html[dir=ltr] #home .top-acts{position:absolute;top:0;right:0}
 html[dir=ltr] .streak{white-space:nowrap}
 /* ayah sheet: the close button sits at the right in left-to-right */
 html[dir=ltr] .g-x{left:auto;right:14px}
+
+/* an English ayah in a story: set apart, but calm enough to read three in a row (Latin bold at 1.25x shouts) */
+.prose p.ayah{font-weight:500;font-size:calc(var(--fs) * 1.1);line-height:1.65;font-style:italic}
+.prose p.ayah .v{font-weight:500}

@@ -18,7 +18,7 @@ Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), 
 
 They all died. And then Allah brought them back to life.
 
-(Who these people were, and whether a plague or fighting drove them out, is the subject of various reports, and the ayah does not name them. Editorial note that needs review.)
+(Who these people were, and whether a plague or fighting drove them out, is the subject of various reports, and the ayah does not name them.)
 
 Remember the aim of the surah? The resurrection. And this is the third time we see death and life with our own eyes. After the thunderbolt, and after the man killed in the story of the cow.
 
@@ -74,9 +74,7 @@ And al-Sa'di says that their assumption that kingship "requires a noble lineage 
 
 {{2:248|Indeed, a sign of his kingship is that the chest will come to you in which is assurance from your Lord and a remnant of what the family of Moses and the family of Aaron had left, carried by the angels}}.
 
-A chest (*al-tabut*). They used to have it, and their enemies had taken it. And it came back to them, carried by the angels.
-
-(There are many reports about what was in the chest, from the reports of the Children of Israel, so they were not mentioned. Editorial note that needs review.)
+A chest (*al-tabut*). They had been without it for a long time. And it came back to them, carried by the angels.
 
 ## Except one who takes in the hollow of his hand
 
@@ -130,7 +128,7 @@ And they prayed:
 
 David (Dawud), peace be upon him. He wasn't a king. Or a commander. Just one of the soldiers. And he was the one who killed the huge Goliath.
 
-(It is reported in the accounts of the People of the Book that David was a young boy and killed him with a sling, and the Qur'an does not mention how. Editorial note that needs review.)
+(It is reported in the accounts of the People of the Book that David was a young boy and killed him with a sling, and the Qur'an does not mention how.)
 
 {{2:251|and Allah gave him the kingship and prophethood and taught him from that which He willed}}.
 
@@ -174,7 +172,7 @@ And here is the ayah: Ayat al-Kursi, the Verse of the *Kursi*, which English spe
 
 Al-Sa'di says: "This noble ayah is the greatest of the ayahs of the Qur'an, the most excellent of them, and the most majestic."
 
-(The hadith is in Sahih Muslim from Ubayy ibn Ka'b, may Allah be pleased with him. Editorial note that needs review.)
+(The hadith is in Sahih Muslim from Ubayy ibn Ka'b, may Allah be pleased with him.)
 
 Let's read it one sentence at a time. Slowly.
 
@@ -214,8 +212,6 @@ All human knowledge. All the universities, and all the books. A drop. Of His kno
 
 The *Kursi* (often translated "the Footstool"). It extends over all the heavens and the earth.
 
-(The Kursi is a mighty created thing, and in its explanation it is reported from Ibn 'Abbas (may Allah be pleased with them both) that it is the place of the two Feet, and it is affirmed as it came, without asking how. Editorial note that needs review.)
-
 {{2:255|and their preservation tires Him not}}.
 
 In other words, it doesn't tire Him. He preserves the heavens and the earth, and it is no burden on Him.
@@ -225,8 +221,6 @@ In other words, it doesn't tire Him. He preserves the heavens and the earth, and
 And al-Sa'di says: "And He is the Most High in His Essence, above His Throne; the Most High in His dominance over all creatures; the Most High in His rank, through the perfection of His attributes." In other words: Allah is above everything, above His heavens, risen over His Throne, His attributes are the highest attributes, and everything is under His dominance.
 
 And this ayah has a special virtue. In Sahih al-Bukhari there is the story of Abu Hurayrah (may Allah be pleased with him) with the devil who said to him: "When you go to your bed, recite Ayat al-Kursi, and there will not cease to be a guardian over you from Allah, and no devil will come near you until morning." And the Prophet ﷺ said: "He told you the truth, though he is a great liar." And it is reported from Abu Umamah (may Allah be pleased with him) that the Prophet ﷺ said: "Whoever recites Ayat al-Kursi after every obligatory prayer, nothing will prevent him from entering Paradise except dying," narrated by al-Nasa'i in al-Kubra and by Ibn Hibban, and Ibn Kathir said its chain of narration meets al-Bukhari's conditions.
-
-(Reciting it after every prayer is in a hadith narrated by al-Nasa'i, and before sleep in the story of Abu Hurayrah with the devil in Sahih al-Bukhari; to be checked. Editorial note that needs review.)
 
 Learn it by heart if you don't know it. And recite it tonight before you sleep. And think about every sentence.
 
@@ -242,7 +236,7 @@ Why is there no compulsion? Al-Sa'di says: "Because there is no need for compuls
 
 The truth is clear. Like the sun. You don't need to force anyone to see it.
 
-(Al-Sa'di explained that there is no contradiction between this ayah and the ayahs of jihad. Editorial note that needs review.)
+(Al-Sa'di explained that there is no contradiction between this ayah and the ayahs of jihad.)
 
 {{2:256|So whoever disbelieves in Taghut and believes in Allah has grasped the most trustworthy handhold with no break in it}}.
 
@@ -260,12 +254,11 @@ Remember Ali 'Imran? {{3:103|And hold firmly to the rope of Allah}}.
 
 And notice once again: "darknesses" is plural. And "the light" is singular. Ibn Kathir says: "Because the truth is one, while disbelief is of many kinds, and all of them are false." And the same thing at the start of Al-An'am (The Cattle): {{6:1|and made the darkness and the light}}, where the Arabic is again the plural, *al-zulumat*, though Saheeh International renders it there as "darkness."
 
-In the next episode, three stories about life and death. Nimrod saying: I give life and cause death. A man passing by a ruined town. And Abraham (Ibrahim), peace be upon him, and the birds.
+In the next episode, three stories about life and death. A tyrant king saying: I give life and cause death. A man passing by a ruined town. And Abraham (Ibrahim), peace be upon him, and the birds.
 
 <details>
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: who the people of the thousands were; the chest; David and Goliath; the hadith of the greatest ayah; the Kursi; the hadiths on reciting Ayat al-Kursi; the ayah "no compulsion."
 
 </details>

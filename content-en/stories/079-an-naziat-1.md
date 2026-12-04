@@ -4,7 +4,9 @@
 
 A story about two men who strive.
 
-In 'Abasa (He Frowned) you saw a blind man who came to the Prophet ﷺ {{80:8-9|striving [for knowledge] While he fears [Allah]}}. And you saw that al-Biqa'i says 'Abasa came to explain an ayah (verse) at the end of this surah: {{79:45|You are only a warner for those who fear it}}. So now we're going back to the root. And you'll see another man who "strives," but in the opposite direction. And the question that will walk with you: what makes one person strive toward the truth, and another strive away from it?
+In this surah you'll see a man who "strives," but strives away from the truth. And the question that will walk with you: what makes one person strive toward the truth, and another strive away from it?
+
+Coming from the story of 'Abasa (He Frowned)? You saw a blind man there who came to the Prophet ﷺ {{80:8-9|striving [for knowledge] While he fears [Allah]}}. And al-Biqa'i says 'Abasa came to explain an ayah (verse) at the end of this surah: {{79:45|You are only a warner for those who fear it}}. So now we're going back to the root.
 
 The surah opens with a strange oath:
 
@@ -90,6 +92,5 @@ But first: if Moses came to you today and said to you {{79:18|'Would you [be wil
 - "No one is above me," and "Allah drowned him in the very water he used to boast of": Ibn 'Uthaymeen.
 - Its being Makkan, and its coming down after An-Naba': Ibn 'Ashur.
 - "Drawing out the souls of the disbelievers violently, and drawing out the souls of the believers gently and lightly": al-Shinqiti, Adwa' al-Bayan.
-- The contrast between "came to you striving" in 'Abasa and "turned his back, striving" here, the repetition of "purify" and "fear" between the two surahs, the link to "the Most High," and the contrast between Pharaoh who saw and the blind man who did not: editorial note, needs review.
 
 </details>

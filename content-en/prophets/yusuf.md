@@ -6,7 +6,7 @@
   "kind": "prophet",
   "name": "Joseph (Yusuf)",
   "title": "Joseph (peace be upon him)",
-  "tagline": "A little boy's dream, fulfillled after a whole lifetime",
+  "tagline": "A little boy's dream, fulfilled after a whole lifetime",
   "order": 11,
   "era": "After Abraham, Isaac and Jacob, and before Moses",
   "people": "His brothers, the sons of Jacob, and the people of Egypt",
@@ -1047,7 +1047,7 @@ And the surah ends with an ayah that takes you back to the first page:
 
 And now, after you've walked the whole story, what stays with you?
 
-A little boy's dream, which he told his father in the fourth ayah, and saw fulfillled in ayah 100. And everything that happened between them was walking toward it, even what looked as though it was walking away from it.
+A little boy's dream, which he told his father in the fourth ayah, and saw fulfilled in ayah 100. And everything that happened between them was walking toward it, even what looked as though it was walking away from it.
 
 Three shirts. One lied to the father, one told the truth about the son, and one brought them together.
 

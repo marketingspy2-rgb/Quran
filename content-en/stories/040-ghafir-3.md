@@ -14,11 +14,9 @@ Now the surah takes us over to the other side.
 
 Someone might ask: how can it say {{40:51|Indeed, We will support Our messengers and those who believe during the life of this world}}, when some messengers were killed?
 
-Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), explains that support in this world comes "through proof, evidence, and victory." In other words, it isn't only winning a battle. Their proof lives on, their words survive, and their enemies are forgotten.
+Al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), explains that support in this world comes "through proof, evidence, and victory." In other words, it isn't only winning a battle. Their proof lives on, and their words survive. And Ibn Kathir reports a second answer from Ibn Jarir (al-Tabari): that Allah takes revenge for them on those who harmed them, in their lifetime or after their death, just as He set against the killers of Yahya and Zakariyya those who humiliated them.
 
 Think of the believer from Pharaoh's family. We don't know his name. But his words are preserved in the Qur'an, and we still read them today. And Pharaoh? He became the very example of tyranny.
-
-(Explaining support as proof and a lasting memory, in the case of messengers who were killed. Editorial note that needs review.)
 
 {{40:53|And We had certainly given Moses guidance, and We caused the Children of Israel to inherit the Scripture}}
 
@@ -194,7 +192,7 @@ In other words, the faith asked of you is that you believe while you haven't see
 
 And Ibn Kathir links it to Pharaoh himself. When drowning overtook him he said: {{10:90|I believe that there is no deity except that in whom the Children of Israel believe, and I am of the Muslims}}. And the answer: {{10:91|Now? And you had disobeyed [Him] before and were of the corrupters}}.
 
-And Ibn Kathir mentions the hadith (a report of the Prophet's words): "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat." And he explains: that is, until the soul reaches the throat. After that, it's over. (The hadith is reported by al-Tirmidhi and others, and its grading needs confirming.)
+And Ibn Kathir mentions the hadith (a report of the Prophet's words): "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat." And he explains: that is, until the soul reaches the throat. After that, it's over.
 
 ## The start of the surah and its end
 
@@ -212,13 +210,11 @@ And between the first and the last? We saw the angels praying for those who repe
 
 And the word "dispute" that kept coming back? That's what makes people waste their time. They dispute, and dispute, until the punishment arrives.
 
-(The comparison between the start of the surah and its end is an editorial note that needs review.)
-
 ## What next?
 
 Before Ghafir in the mushaf (the written copy of the Qur'an) comes Surah Az-Zumar (The Groups). And the endings of Az-Zumar and Ghafir are remarkably close to each other.
 
-Ghafir begins with {{40:3|The forgiver of sin, acceptor of repentance}}. And Az-Zumar contains the ayah about which 'Ali (may Allah be pleased with him) said: "There is no ayah in the Qur'an broader than this ayah": {{39:53|Say, "O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah}}.
+Ghafir begins with {{40:3|The forgiver of sin, acceptor of repentance}}. And Az-Zumar contains the ayah about which 'Ali (may Allah be pleased with him) is reported to have said: "There is no ayah in the Qur'an broader than this ayah": {{39:53|Say, "O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah}}.
 
 And we'll see how Az-Zumar tells us about people who are "driven" (*yusaqun*) on the Last Day. Some to the Fire, and some to Paradise. Group after group (*zumar*).
 
@@ -226,9 +222,9 @@ And we'll see how Az-Zumar tells us about people who are "driven" (*yusaqun*) on
 <summary>Sources</summary>
 
 - "through proof, evidence, and victory," "He commanded him to be patient, through which the beloved thing is reached; to seek forgiveness, through which the feared thing is warded off; and to glorify Allah with His praise," "This is a clear text, and good news, that everyone who disputes against the truth will be defeated...," "because it is meant to be general," "all the more so, and with even greater reason," "Look at it limb by limb...," the distinction between blameworthy and praiseworthy joy and "rejoicing in beneficial knowledge and righteous deeds," "Because it is a faith of necessity, which they were forced into, and a faith of seeing with their own eyes," and "the faith of free choice, which is faith in the unseen, and that is before the signs of the punishment appear": al-Sa'di.
-- The hadith "Supplication is worship" from al-Nu'man ibn Bashir (Ahmad and the authors of the Sunan; al-Tirmidhi said: hasan sahih), the saying of Sufyan al-Thawri "O You whose most beloved servants to Him are those who ask of Him...," the line "Allah grows angry if you stop asking Him," linking the ayah to Pharaoh's faith as he drowned, and the hadith "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat": Ibn Kathir.
+- The hadith "Supplication is worship" from al-Nu'man ibn Bashir (Ahmad and the authors of the Sunan; al-Tirmidhi said: hasan sahih), the saying of Sufyan al-Thawri "O You whose most beloved servants to Him are those who ask of Him...," the line "Allah grows angry if you stop asking Him," Ibn Jarir's answer about the support of the messengers who were killed, linking the ayah to Pharaoh's faith as he drowned, and the hadith "Allah accepts the repentance of the servant as long as the death rattle has not reached his throat": Ibn Kathir.
 - The hadith "Any one of you will be answered as long as he is not hasty...": agreed upon (al-Bukhari and Muslim).
 - The two ayahs of Pharaoh as he drowned: Surah Yunus 90 to 91. The ayah "Say, In the bounty of Allah and in His mercy": Surah Yunus 58. The ayah "Say, O My servants": Surah Az-Zumar 53.
-- Editorial notes that need review: explaining support in the case of messengers who were killed; applying the prescription (patience, seeking forgiveness, glorification) to the reader; following the repetition of "dispute"; the comparison between the start of the surah and its end; the link between Ghafir and Az-Zumar.
+- The saying of 'Ali (may Allah be pleased with him) "There is no ayah in the Qur'an broader than this ayah": al-Qurtubi (without a chain).
 
 </details>

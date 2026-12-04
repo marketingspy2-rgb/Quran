@@ -46,7 +46,7 @@ In other words, Allah knows that this heart has chosen its path. And it doesn't 
 
 And al-Sa'di goes on: "And Allah did not wrong him; rather, he is the one who wronged himself."
 
-And there's a second view among the scholars of tafsir: that "due to knowledge" means this person himself has knowledge. He knows the truth, and he leaves it. (The two views, and weighing one against the other, are an editorial note that needs review.)
+And there's a second view among the scholars of tafsir: that "due to knowledge" means this person himself has knowledge. He knows the truth, and he leaves it.
 
 On both views, the lesson is the same: the going astray here isn't because nothing reached him. It reached him, and he chose his desire.
 
@@ -62,7 +62,7 @@ The heart: "so he does not take in what is good."
 
 The sight: a veil "that stops him from looking at the truth."
 
-Remember our journey? The part of Tabarak was about hearing. The part after it was about sight. And the twenty-sixth was about the heart.
+Remember our journey? The part of Tabarak was about hearing. And the part of Qad Sami'a was about Allah hearing, and the twenty-seventh was about sight. And the twenty-sixth was about the heart.
 
 And here all three are sealed shut together. Because when desire rules, it locks every door.
 
@@ -93,8 +93,6 @@ And this hadith needs to be understood properly. Ibn Kathir reports from al-Shaf
 But time itself does nothing. The One who turns the night and the day and decrees what happens is Allah. So whoever curses time is, in effect, cursing the One who runs it.
 
 And Ibn Kathir says that this is "the best that has been said in explaining it." And he says that whoever counted "al-Dahr" (time) among the beautiful names of Allah was mistaken.
-
-(This passage contains a hadith qudsi, words of Allah reported by the Prophet ﷺ, and a question concerning Allah's names and attributes. It is a delicate point; editorial note, needs review.)
 
 The practical lesson? When something you don't like happens to you, don't say: time has been unfair to me. Time is unfair to no one.
 
@@ -224,6 +222,5 @@ And you'll see Pharaoh. A man who didn't only follow his own desire, no. He made
 - "Allah created the heavens and the earth with wisdom, and so that He alone would be worshipped, with no partner," "Whatever he desired, he went after, whether it pleased Allah or angered Him," "that guidance does not suit him," "And Allah did not wrong him; rather, he is the one who wronged himself," "so he does not hear what benefits him," "so he does not take in what is good," "that stops him from looking at the truth," "No one guides him," "It is only habits, and things running along the pattern of night and day; some people die and some people live," "And this saying of theirs comes from no knowledge," "Rather, their aim was to push back the call of the messengers, not to make the truth clear," "For if knowledge of the Last Day had reached their hearts...," "out of fear and terror, and waiting for the judgment of the King, the Most Merciful," the two possibilities for "its book," "And they were the greatest blessing that reached you, had you been granted success to accept it," "We will leave you in the punishment," "For the recompense is of the same kind as the deed," "with its adornments, its pleasures and its desires, so you settled into it," and "And worship is built on two pillars: love of Allah and humbling oneself before Him": al-Sa'di.
 - "That is, he only takes orders from his desire...," Malik's saying "He does not desire anything but that he worships it," the hadith "The son of Adam hurts Me; he curses time..." (al-Bukhari and Muslim) and the explanation of al-Shafi'i and Abu 'Ubaydah, with "the best that has been said in explaining it," "That is, on its knees, from the severity and the immensity of it," "That is, We used to command the recording angels to write your deeds down against you," "And it is Paradise" and the hadith "You are My mercy...," and the hadith "Greatness is My lower garment and grandeur is My cloak..." (and Muslim with similar wording): Ibn Kathir.
 - The ayah of Ad-Dukhan "There is not but our first death, and we will not be resurrected": the text of the Qur'an.
-- Editorial notes that need review: the two views on "due to knowledge"; the explanation of the hadith about time and the question of the names and attributes; the link between the parts of the journey (hearing, sight, the heart); the link between the arrogant man at the start of the surah and at its end; the pointer to Surah Ad-Dukhan.
 
 </details>

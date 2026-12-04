@@ -1,0 +1,52 @@
+{
+ "s": 106,
+ "line": "A story about two caravans and a House",
+ "about": "Four ayahs about two blessings Quraysh got so used to that they forgot they were blessings: food and safety.",
+ "hook": {
+  "q": "What blessing are you so used to that you don't even feel it, until it's gone?",
+  "tip": "You'll hear: electricity, water, safety, family. Write them down and say: Quraysh were living with two blessings like that, and this surah opened their eyes to them."
+ },
+ "story": {
+  "text": [
+   "Makkah is a valley between mountains, and its land can't be farmed. So Quraysh lived from trade: a journey in winter to Yemen, and a journey in summer to the Levant (al-Sham).",
+   "The road was desert, tribes raided each other, and caravans were robbed. But the Arabs held the Sanctuary and its people in great honour, so if they said \"we're the people of the Sanctuary\", nobody would come near them."
+  ],
+  "moment": "so that they respected them, and did not get in their way on any journey they wished to make",
+  "momentNote": "Al-Sa'di's words: the people around them were being snatched away, and they were safe.",
+  "tip": "Draw a simple map: Makkah in the middle, an arrow to Yemen (winter) and an arrow to the Levant (summer). Let them guess why each journey was in its season."
+ },
+ "ayat": [1, 4],
+ "words": [
+  { "w": "لإيلاف", "a": 1, "m": "gathering and joining together", "ex": "And close to ulfah, familiarity: the thing you got used to." },
+  { "w": "فليعبدوا", "a": 3, "m": "humbling yourself before Allah, together with love and reverence", "ex": "You submit to Him, while you love Him, and while you hold Him in awe." },
+  { "w": "البيت", "a": 3, "m": "because of its virtue and honor", "ex": "He singled out His lordship over the House; otherwise, He is the Lord of everything." }
+ ],
+ "wordsSrc": "Ibn 'Uthaymeen and al-Sa'di, as in the surah's story",
+ "latifa": {
+  "t": "The \"For\" at the start of the surah: for what?",
+  "body": "The surah begins with li-, \"for\", as if a sentence began with \"So that...\". Al-Sa'di mentions that many scholars of tafsir tie it to Surah Al-Fil (The Elephant) before it: Allah destroyed the army that came to tear down the Ka'bah, so that Quraysh would stay safe. And al-Muyassar mentions another view: that the meaning is \"marvel at\".",
+  "ask": "If we read Al-Fil and Quraysh one after the other, what story comes out?",
+  "answer": "Allah protected the House from the army, so Quraysh stayed safe and their journeys kept going, and what is asked of them is to worship the Lord of this House.",
+  "src": "al-Sa'di, al-Tafsir al-Muyassar and Ibn 'Ashur"
+ },
+ "discuss": {
+  "q": "Why does it say {{106:3|the Lord of this House}}, when Allah is the Lord of everything?",
+  "reveal": "Quraysh were proud to be the Ka'bah's neighbours, and lived off its blessing. So the surah tells them: this House you're so proud of has a Lord. Worship Him.",
+  "kbar": "A question for adults: Ibn 'Uthaymeen says food is a blessing inside you, and safety is a blessing around you. Why are the two together everything a person needs?",
+  "src": "al-Sa'di and Ibn 'Uthaymeen"
+ },
+ "events": ["Makkah is a valley that can't be farmed", "Quraysh go on the winter journey to Yemen", "Quraysh go on the summer journey to the Levant", "The Arabs respect the people of the Sanctuary and leave them alone", "The surah tells them: worship the Lord of this House"],
+ "close": {
+  "say": "The surah opens your eyes to what's around you every day that you don't see.",
+  "why": "It began with ilaf, the thing they got used to. And it ended with \"hunger\" and \"fear\", what could have happened if the blessing were gone.",
+  "ask": "What blessing are you so used to that you forgot it's a blessing?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Where did the winter journey go?", "o": ["The Levant", "Yemen", "Egypt", "Iraq"], "a": 1, "why": "Yemen's weather suits winter, and it has the harvests." },
+  { "f": "fh", "q": "Where did the summer journey go?", "o": ["Yemen", "The Levant", "Abyssinia", "Persia"], "a": 1, "why": "The Levant is cool in summer." },
+  { "f": "fh", "q": "Why did no one get in the way of Quraysh's caravans?", "o": ["Because there were so many of them", "Because the Arabs honoured the Sanctuary and its people", "Because they had an army with them", "Because the road was short"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "fh", "q": "What are the two blessings at the end of the surah?", "o": ["Money and children", "Food and safety", "Rain and crops", "Knowledge and health"], "a": 1, "why": "{{106:4|Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear}}." },
+  { "f": "td", "q": "When reciting, Ibn 'Uthaymeen advises pausing after which word?", "o": ["After \"Quraysh\"", "After \"House\"", "After \"summer\"", "After \"hunger\""], "a": 1, "why": "Because \"Who has fed them\" is about the Lord, not the House." }
+ ],
+ "srcs": ["Surah Ibrahim (37) and Surah Al-'Ankabut (67)", "Ibn 'Uthaymeen", "al-Sa'di", "al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

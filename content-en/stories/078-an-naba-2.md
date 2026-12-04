@@ -70,7 +70,7 @@ And Ibn 'Ashur notices something painful: they used to say {{37:16|When we have 
 
 Now look at the start of the surah and its end. It began with people {{78:1|asking one another}}, whispering and disagreeing. And it ended with "a man" standing alone, {{78:40|a man will observe what his hands have put forth}}. In other words, no gathering, no argument. Just you, and your deeds. And Ibn 'Ashur says that this last ayah "gathers up what came in the surah about the states of the two groups," and he calls this ending "an artful close" (*bara'at maqta'*).
 
-And here the journey ends. We began it from the last surah, An-Nas (Mankind), with you seeking refuge "in the Lord of mankind" from the whisperer. And we've ended it with the first surah of this part of the Qur'an, with you looking at your own hands: what have I put forth? And between the two beginnings, you heard a blind man "striving," and Pharaoh "striving," and every human being, {{79:35|The Day when man will remember that for which he strove}}. And now it's your turn.
+And here our journey through Juz' 'Amma ends. We began it from the last surah, An-Nas (Mankind), with you seeking refuge "in the Lord of mankind" from the whisperer. And we've ended it with the first surah of this part of the Qur'an, with you looking at your own hands: what have I put forth? And between the two beginnings, you heard a blind man "striving," and Pharaoh "striving," and every human being, {{79:35|The Day when man will remember that for which he strove}}. And now it's your turn.
 
 But before you close this: the ayah says {{78:39|so he who wills may take to his Lord a [way of] return}}. If you wanted to begin your *ma'ab* today, with one small deed that you'll return to on the Day of Resurrection, what would it be?
 
@@ -83,6 +83,5 @@ But before you close this: the ayah says {{78:39|so he who wills may take to his
 - "A recompense that matches their deeds," "everything small and great," "the Qur'an is *mathani*" and fear and hope, and the three meanings of "Oh, I wish that I were dust": Ibn 'Uthaymeen.
 - "They did not believe in the resurrection" and "they neglected working for the Hereafter," "let them not think that anything of their deeds will be lost," "the severest of the ayahs about the severity of the punishment of the people of the Fire," the meanings of *mafaz*, *dihaq* and "ill speech," "out of His bounty and His generosity," the Spirit being Gabriel, "with these two conditions," *ma'ab*, and "everything that is coming [is] near": al-Sa'di.
 - The aim of the surah and "the Wise One does not leave His servants... without a reckoning": al-Biqa'i, Nazm al-Durar.
-- The link to "transgressed" in An-Nazi'at, "Noble and recording" in Al-Infitar, "a register inscribed" in Al-Mutaffifin, "And when the wild beasts are gathered" in At-Takwir, and "an afternoon or a morning thereof," the contrast between "an appropriate recompense" and "a gift," and between the transgressors' *ma'ab* and the *ma'ab* with the Lord, the examples of the house and the bird, and the close of the journey from An-Nas to An-Naba': editorial note, needs review.
 
 </details>

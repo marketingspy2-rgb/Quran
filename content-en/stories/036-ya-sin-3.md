@@ -56,7 +56,7 @@ In this world, being busy is tiring. And there, being busy is bliss. Al-Sa'di sa
 
 And *fakihun*, "amused," means happy and enjoying themselves.
 
-{{36:56|They and their spouses - in shade, reclining on adorned couches}}. Al-Sa'di says the reclining here is "a sign of complete rest, peace and pleasure."
+{{36:56|They and their spouses - in shade, reclining on adorned couches}}. Al-Sa'di says they recline "a reclining that shows complete rest, peace and pleasure."
 
 And remember the sun in the last episode? The sun that {{36:38|runs [on course] toward its stopping point}}. In Paradise, there is {{36:56|shade}}.
 
@@ -146,7 +146,7 @@ If We willed, We would wipe out their eyes. Then they would race toward "the pat
 
 And if We willed, We would transform them where they stand. So they couldn't move forward, and they couldn't go back.
 
-And al-Sa'di explains that "the path" here is the one over Hell, "because it is the way to reaching Paradise." And he says crossing it "is something only the people of faith can do, who walk in their light." (Editorial note that needs review: there are two well-known views on the meaning of these two ayahs, whether they are about the Hereafter or a threat in this world, and here we have followed al-Sa'di's explanation.)
+And al-Sa'di explains that "the path" here is the one over Hell, "because it is the way to reaching Paradise." And he says crossing it "is something only the people of faith can do, who walk in their light."
 
 And remember the shackles in the first episode? {{36:9|And We have put before them a barrier and behind them a barrier}}. And here: {{36:67|so they would not be able to proceed, nor could they return}}. As if the picture that was a parable in this world has become reality.
 
@@ -218,9 +218,9 @@ And now the last scene in the surah.
 
 Ibn Kathir reports from Mujahid, 'Ikrimah and others that a man from the idol-worshippers came to the Prophet ﷺ with an old bone in his hand, crumbling it and scattering it in the air, and saying: O Muhammad, do you claim that Allah will raise this up?
 
-So the Prophet ﷺ said: "Yes. Allah the Exalted will cause you to die, then raise you up, then gather you to the Fire." (This is reported from a number of the Successors, the generation after the Companions, and in a report from Ibn 'Abbas it was al-'As ibn Wa'il. Ibn Kathir mentions the views and says the ayahs are "general, for everyone who denies the resurrection." Editorial note that needs review: the chains of narration of this occasion of revelation.)
+So the Prophet ﷺ said: "Yes. Allah the Exalted will cause you to die, then raise you up, then gather you to the Fire." (This is reported from a number of the Successors, the generation after the Companions, and in a report from Ibn 'Abbas it was al-'As ibn Wa'il. Ibn Kathir mentions the views and says the ayahs are "general, for everyone who denies the resurrection.": the chains of narration of this occasion of revelation.)
 
-And these ayahs came down:
+And about this, as they narrate, these ayahs came down:
 
 {{36:77|Does man not consider that We created him from a [mere] sperm-drop - then at once he is a clear adversary}}
 
@@ -320,6 +320,5 @@ And Fatir begins with praise: {{35:1|[All] praise is [due] to Allah, Creator of 
 - The story of the bone and "Yes. Allah the Exalted will cause you to die, then raise you up, then gather you to the Fire" (from Mujahid, 'Ikrimah, 'Urwah, al-Suddi and Qatadah), and "general, for everyone who denies the resurrection": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "Establishing the message": al-Biqa'i, Nazm al-Durar.
 - The ayah "and [all] voices will be stilled before the Most Merciful": Ta-Ha 108. The ayahs "Peace upon..." and "And peace upon the messengers": As-Saffat. The ayah "fell down bowing [in prostration] and turned in repentance": Sad 24. "An excellent servant, indeed he was one repeatedly turning back": Sad 30 and 44. "O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah": Az-Zumar 53. "[All] praise is [due] to Allah, Creator of the heavens and the earth": Fatir 1.
-- Editorial notes that need review: the meaning of the two ayahs about wiping out the eyes and transforming them (the Hereafter or this world); the chains of narration of the occasion of revelation of the ayahs about the bone; the thread of the twenty-third juz' (the *awwab*).
 
 </details>

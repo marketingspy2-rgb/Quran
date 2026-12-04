@@ -118,8 +118,6 @@ And then the mercy: {{8:69|So consume what you have taken of war booty [as being
 
 And al-Sa'di mentions: "And this is part of His kindness, the Exalted, to this ummah: that He made the spoils of war lawful for it, and they were not lawful for any nation before it."
 
-(The rebuke about the captives, the place of the Prophet's ﷺ own reasoning (*ijtihad*) in it, and how it stands with his protection from error (*'ismah*), is a point that needs precise wording. And the hadith that al-Sa'di mentions, "If a punishment had come down on the day of Badr, no one would have been saved from it except 'Umar," has some criticism in its chain. An editorial note that needs review.)
-
 ## If Allah knows any good in your hearts
 
 {{8:70|O Prophet, say to whoever is in your hands of the captives, "If Allah knows [any] good in your hearts, He will give you [something] better than what was taken from you, and He will forgive you; and Allah is Forgiving and Merciful}}
@@ -188,7 +186,7 @@ And Al-Anfal begins: {{8:1|They ask you, [O Muhammad], about the bounties [of wa
 
 What's the link? Al-Biqa'i says that the end of Al-A'raf mentioned those who are near Allah, the angels, so it's as if the question were: fine, and what about those who are with the Prophet ﷺ? And the answer came in Al-Anfal.
 
-And al-Biqa'i says something subtle: the angels who are near Allah came down at Badr, and paid no attention to the spoils; their concern is worship. And the Companions, being human, disagreed over the spoils, so the guidance came to them: {{8:1|So fear Allah and amend that which is between you}}. And 'Ubadah ibn al-Samit (may Allah be pleased with him) himself says: "It came down about us, the people of Badr, when we disagreed over the spoils, and our manners became bad over it." And after that the people of Badr have a rank that no one else has. And victory, from first to last, is all from Allah.
+And al-Biqa'i says something subtle: the angels who are near Allah came down at Badr, and paid no attention to the spoils; their concern is worship. And the Companions, being human, disagreed over the spoils, so the guidance came to them: {{8:1|So fear Allah and amend that which is between you}}. And 'Ubadah ibn al-Samit (may Allah be pleased with him) himself says, in what Imam Ahmad narrated and Ibn Kathir quoted: "It came down about us, the people of Badr, when we disagreed over the spoils, and our manners became bad over it." And after that the people of Badr have a rank that no one else has. And victory, from first to last, is all from Allah.
 
 And he says the question was "a question of dispute, from which one should seek refuge in Allah, as the end of Al-A'raf pointed out." And near the end of Al-A'raf is: {{7:200|And if an evil suggestion comes to you from Satan, then seek refuge in Allah}}.
 
@@ -217,6 +215,6 @@ In the next episode, we begin the ninth juz' with Surah Al-A'raf. All the storie
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The link with Al-A'raf: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the rebuke about the captives and the Prophet's protection from error (*'ismah*); the hadith "If a punishment had come down on the day of Badr."
+- The words of 'Ubadah ibn al-Samit on the revelation of the surah's opening: the tafsir of Ibn Kathir (from the Musnad of Ahmad).
 
 </details>

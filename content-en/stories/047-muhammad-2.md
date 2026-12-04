@@ -68,7 +68,7 @@ Read it again. Slowly.
 
 {{47:24|or are there locks upon [their] hearts}}. Or do their hearts have locks on them?
 
-Notice the word: *aqfaluha* (أقفالها), "their locks," not just *aqfal*, "locks." Saheeh International shows this with "[their]." Ibn 'Ashur says this attaching of the locks to the hearts shows that the locks belong to these hearts in particular and cling to them. In other words, each heart has a lock made to its own measure: its own turning away and heedlessness made it, and Allah locked it as a punishment.
+Notice the word: *aqfaluha* (أقفالها), "their locks," not just *aqfal*, "locks." Saheeh International shows this with "[their]." Ibn 'Ashur says this attaching of the locks to the hearts shows that the locks belong to these hearts in particular and cling to them. And he says this shows that these hearts are "hard." And the lock didn't come from nowhere: its cause was their turning away, and Allah locked them as a punishment.
 
 And al-Sa'di says what would have happened if they had reflected on it: "For if they had reflected on it, it would have guided them to every good, and warned them against every evil, and filled their hearts with faith and their inner selves with certainty."
 
@@ -84,7 +84,7 @@ And Ibn Kathir says about these hearts: "So they are sealed shut; nothing of its
 
 ## The young man from Yemen
 
-And there's a short story Ibn Kathir reports from al-Tabari, from 'Urwah ibn al-Zubayr.
+And there's a short story Ibn Kathir reports from al-Tabari, from 'Urwah ibn al-Zubayr, and it is a *mursal* narration ('Urwah was one of the Successors and was not present for the story).
 
 One day the Prophet ﷺ recited this ayah. And a young man from Yemen said: "Rather, they have their locks on them, until Allah, the Mighty and Majestic, opens them or releases them."
 
@@ -92,7 +92,7 @@ In other words: yes, the hearts have locks on them. And Allah is the One who ope
 
 'Umar heard these words. And the report says: "And the young man stayed in 'Umar's mind, may Allah be pleased with him, until he became ruler, and then he sought his help."
 
-'Umar never forgot this young man. And when he became caliph, he asked him to work with him. Because he had understood. (The report is *mursal* from 'Urwah, a report missing the Companion in its chain; editorial note, needs review.)
+'Umar never forgot this young man. And when he became caliph, he asked him to work with him. Because he had understood.
 
 And this gives you hope. The lock isn't the end. Allah opens it. But you have to ask.
 
@@ -186,7 +186,7 @@ Ibn Kathir answers. He says the ayah is about a particular situation: "when you 
 
 But if the situation is different? Ibn Kathir says: "But if the disbelievers have strength and numbers compared to all the Muslims, and the leader sees a benefit in a treaty and a truce, then he may do that, as the Messenger of Allah ﷺ did when the disbelievers of Quraysh barred him from Makkah."
 
-That's al-Hudaybiyah itself. The two surahs don't contradict each other. Each is for its own situation. (Rulings on peace and war go back to those in authority; editorial note, needs review.)
+That's al-Hudaybiyah itself. The two surahs don't contradict each other. Each is for its own situation.
 
 And {{47:35|and Allah is with you}}. Ibn Kathir says: "In it is great good news of victory."
 
@@ -218,7 +218,7 @@ Think about it. Money exposes the heart. If you want to know what's in your hear
 
 And the last sentence: {{47:38|And if you turn away, He will replace you with another people}}.
 
-And who are they? Ibn Kathir reports a narration that the Companions asked the Prophet ﷺ, "and he struck his hand on the shoulder of Salman the Persian and then said: 'This man and his people. And if the religion were at the Pleiades, men from Persia would reach it.'" (Ibn Kathir himself mentions that some of the imams criticized one of its narrators; editorial note, needs review.)
+And who are they? Ibn Kathir reports a narration, whose chain the hadith scholars have criticized, that the Companions asked the Prophet ﷺ, "and he struck his hand on the shoulder of Salman the Persian and then said: 'This man and his people. And if the religion were at the Pleiades, men from Persia would reach it.'"
 
 The religion doesn't need you. You need it. And if you leave it, Allah will bring others in your place.
 
@@ -254,6 +254,5 @@ But what did they do with it?
 - "the thing that is hardest of all on souls," "So it would be more appropriate for them to carry out the present command...," "soul becomes attached to the future...," "What is fitting is that the servant gathers his concern...," "So there is nothing but corruption in the land...," "So they have ears, but they do not hear...," "And they have eyes...," reflection ("For if they had reflected on it...," "And it would have made them know their Lord..." and "It has been shut over the evil that is in it..."), "That was not from any evidence that guided them...," "So they had no desire for what would bring them near to Him," the disease ("whether doubt or desire..." and "This is an assumption that does not befit the wisdom of Allah..."), "For tongues are the ladles of the hearts...," "the greatest test...," "with what spoils it: reminding people of the favor...," "And what the noble ayah implies...," "So glory be to the One who opened the doors of mercy for His servants...," "*La'ib* in the bodies, and *lahw* in the hearts," and "So the servant never stops being distracted...": al-Sa'di.
 - The hadith of the ties of kinship "This is the place of the one who seeks refuge in You from being cut off..." (al-Bukhari), "So they are sealed shut; nothing of its meanings gets through to them," the story of the young man from Yemen (al-Tabari, from 'Urwah), 'Uthman's saying "No one hides a secret...," the explanation of "and call for peace" ("when you have the upper hand..." and "But if the disbelievers have strength..."), "In it is great good news of victory," "He has no need of you...," Qatadah's saying about the grudges, and the narration about Salman the Persian: Ibn Kathir.
 - The link between Al-Ahqaf and Surah Muhammad: al-Biqa'i, quoting Abu Ja'far Ibn al-Zubayr al-Gharnati (Nazm al-Durar).
-- Editorial notes that need review: the report of the young man from Yemen being *mursal*; the rulings on peace and war; the chain of the Salman narration "This man and his people."
 
 </details>

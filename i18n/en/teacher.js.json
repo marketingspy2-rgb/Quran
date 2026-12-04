@@ -1,0 +1,378 @@
+[
+[
+"const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);",
+"const AR = n => String(n);"
+],
+[
+"const esc = s => String(s).replace(/[&<>\"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;' }[c]));",
+"const escRaw = s => String(s).replace(/[&<>\"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;' }[c]));\n// English edition: a verse token {{S:A|Saheeh words}} in a field shown as plain text becomes the quoted words.\nconst TC_TOK = /\\{\\{([0-9:,\\-]+)\\|([^{}]*)\\}\\}/g;\nconst esc = s => escRaw(s).replace(TC_TOK, '\\u201C$2\\u201D');\nconst TC_PLAIN = t => String(t).replace(TC_TOK, '\\u201C$2\\u201D').replace(/«([^»]*)»/g, '\\u201C$1\\u201D');"
+],
+[
+"const q = t => esc(t).replace(/«([^»]*)»/g, (m, x) => `<span class=\"tc-q\">«${x}»</span>`);",
+"const q = t => escRaw(t).replace(TC_TOK, (m, r, x) => `<span class=\"tc-q x-v\" data-r=\"${r}\">\\u201C${x}\\u201D</span>`).replace(/«([^»]*)»/g, (m, x) => `<span class=\"tc-q\"${/[\\u0600-\\u06FF]/.test(x) && !/[A-Za-z]/.test(x) ? ' lang=\"ar\" dir=\"rtl\"' : ''}>\\u201C${x}\\u201D</span>`);"
+],
+[
+"const verseWord = n => n === 1 ? 'آية' : n === 2 ? 'آيتين' : n <= 10 ? AR(n) + ' آيات' : AR(n) + ' آية';",
+"const verseWord = n => n === 1 ? '1 ayah' : n + ' ayahs';"
+],
+[
+"teams: ['الصقور', 'النخيل']",
+"teams: ['Falcons', 'Palms']"
+],
+[
+"  back: '<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg>',",
+"  back: '<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M15 6l-6 6 6 6\"/></svg>',"
+],
+[
+"  next: '<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M15 6l-6 6 6 6\"/></svg>',",
+"  next: '<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg>',"
+],
+[
+"const LEVELS = [['kids', 'أطفال ٧ إلى ٩'], ['shabab', 'شباب'], ['kbar', 'كبار']];",
+"const LEVELS = [['kids', 'Kids 7 to 9'], ['shabab', 'Youth'], ['kbar', 'Adults']];"
+],
+[
+"    { id: 'hook', m: 5, k: 'افتتاحية', s: 'سؤال يشد قبل القصة', c: 'sun', html: `<div class=\"tc-say\"><small>قل للطلاب</small>«${esc(L.hook.q)}»</div>${L.hook.tip ? `<p class=\"tc-tip\">${q(L.hook.tip)}</p>` : ''}` },",
+"    { id: 'hook', m: 5, k: 'Opening', s: 'A question to grab them before the story', c: 'sun', html: `<div class=\"tc-say\"><small>Say to the students</small>\\u201C${esc(L.hook.q)}\\u201D</div>${L.hook.tip ? `<p class=\"tc-tip\">${q(L.hook.tip)}</p>` : ''}` },"
+],
+[
+"    { id: 'story', m: 12, k: 'القصة', s: L.line, c: 'sky', html: `${L.story.text.map(p => `<p>${q(p)}</p>`).join('')}<div class=\"tc-say\"><small>اللحظة المهمة</small>«${esc(L.story.moment)}»</div>${L.story.momentNote ? `<p>${q(L.story.momentNote)}</p>` : ''}${L.story.tip ? `<p class=\"tc-tip\">${q(L.story.tip)}</p>` : ''}` },",
+"    { id: 'story', m: 12, k: 'The story', s: L.line, c: 'sky', html: `${L.story.text.map(p => `<p>${q(p)}</p>`).join('')}<div class=\"tc-say\"><small>The key moment</small>\\u201C${esc(L.story.moment)}\\u201D</div>${L.story.momentNote ? `<p>${q(L.story.momentNote)}</p>` : ''}${L.story.tip ? `<p class=\"tc-tip\">${q(L.story.tip)}</p>` : ''}` },"
+],
+[
+"    { id: 'words', m: 8, k: 'الآيات والكلمات', s: `${verseWord(L.verses.length)} و${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'}`, c: 'brand', html: `<p>اقروا ${L.verses.length === L.nv ? 'السورة' : 'الآيات'} مع بعض، ووقفوا عند ${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'} (المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}):</p><ul class=\"tc-words\">${L.words.map(w => `<li><b>${esc(w.w)}</b>: ${esc(w.m)}</li>`).join('')}</ul><p class=\"tc-tip\">على الشاشة، البطاقات تنقلب بضغطة. خل كل طالب يخمّن قبل ما تقلبها.</p>` },",
+"    { id: 'words', m: 8, k: 'Ayahs and words', s: `${verseWord(L.verses.length)} and ${L.words.length === 1 ? '1 word' : L.words.length + ' words'}`, c: 'brand', html: `<p>Read ${L.verses.length === L.nv ? 'the surah' : 'the ayahs'} together, and stop at ${L.words.length === 1 ? '1 word' : L.words.length + ' words'} (meanings from ${esc(L.wordsSrc || 'al-Tafsir al-Muyassar')}):</p><ul class=\"tc-words\">${L.words.map(w => `<li><b lang=\"ar\" dir=\"rtl\">${esc(w.w)}</b>: ${esc(w.m)}</li>`).join('')}</ul><p class=\"tc-tip\">On the screen, the cards flip with a tap. Let every student guess before you flip one.</p>` },"
+],
+[
+"    L.latifa && { id: 'latifa', m: 5, k: 'لطيفة', s: L.latifa.t.replace(/«|»/g, ''), c: 'plum', html: `<p>${q(L.latifa.body)}</p>${L.latifa.ask ? `<div class=\"tc-say\"><small>واسألهم</small>${q(L.latifa.ask)}</div>` : ''}${L.latifa.answer ? `<p class=\"tc-tip\">الجواب اللي نوصله: ${q(L.latifa.answer)}</p>` : ''}` },",
+"    L.latifa && { id: 'latifa', m: 5, k: 'A subtle point', s: TC_PLAIN(L.latifa.t), c: 'plum', html: `<p>${q(L.latifa.body)}</p>${L.latifa.ask ? `<div class=\"tc-say\"><small>And ask them</small>${q(L.latifa.ask)}</div>` : ''}${L.latifa.answer ? `<p class=\"tc-tip\">The answer we're aiming for: ${q(L.latifa.answer)}</p>` : ''}` },"
+],
+[
+"    { id: 'discuss', m: 5, k: 'نقاش', s: L.discuss.q.replace(/«|»/g, ''), c: 'leaf', html: `<div class=\"tc-say\"><small>اسألهم</small>${q(L.discuss.q)}</div><p>اسمع منهم أول. بعدين: ${q(L.discuss.reveal)}</p>${L.discuss.kbar ? `<p class=\"tc-tip${kbar ? ' on' : ''}\">${kbar ? '' : '<b>للكبار:</b> '}${q(L.discuss.kbar)}</p>` : ''}` },",
+"    { id: 'discuss', m: 5, k: 'Discussion', s: TC_PLAIN(L.discuss.q), c: 'leaf', html: `<div class=\"tc-say\"><small>Ask them</small>${q(L.discuss.q)}</div><p>Hear from them first. Then: ${q(L.discuss.reveal)}</p>${L.discuss.kbar ? `<p class=\"tc-tip${kbar ? ' on' : ''}\">${kbar ? '' : '<b>For adults:</b> '}${q(L.discuss.kbar)}</p>` : ''}` },"
+],
+[
+"    { id: 'events', m: 3, k: 'نشاط', s: L.orderT || 'رتّب الأحداث', c: 'sun', html: `<p>${AR(L.events.length)} بطاقات ${L.orderT ? '' : 'للأحداث'}، والطلاب يرتبونها. موجودة في <a href=\"#teacher/print/${L.s}/work\">ورقة العمل</a>، أو على الشاشة لو عندكم جهاز.</p><ol class=\"tc-events\">${L.events.map(e => `<li>${esc(e)}</li>`).join('')}</ol>` },",
+"    { id: 'events', m: 3, k: 'Activity', s: L.orderT || 'Put the events in order', c: 'sun', html: `<p>${AR(L.events.length)} ${L.orderT ? 'cards' : 'event cards'}, and the students put them in order. They're on <a href=\"#teacher/print/${L.s}/work\">the worksheet</a>, or on the screen if you have a device.</p><ol class=\"tc-events\">${L.events.map(e => `<li>${esc(e)}</li>`).join('')}</ol>` },"
+],
+[
+"    { id: 'close', m: 2, k: 'خلاصة', s: 'فكرة يطلعون فيها', c: 'brand', html: `<div class=\"tc-say\"><small>آخر جملة</small>«${esc(L.close.say)}»</div>${L.close.why ? `<p>${q(L.close.why)}</p>` : ''}<p class=\"tc-tip\">وسؤالهم للأسبوع: ${q(L.close.ask)}</p>` },",
+"    { id: 'close', m: 2, k: 'Wrap-up', s: 'One idea to leave with', c: 'brand', html: `<div class=\"tc-say\"><small>The last line</small>${q(L.close.say)}</div>${L.close.why ? `<p>${q(L.close.why)}</p>` : ''}<p class=\"tc-tip\">And their question for the week: ${q(L.close.ask)}</p>` },"
+],
+[
+"const kitSegments = (L, kit) => arrange(segments(L), kit, c => ({ id: c.id, m: c.m || 5, k: 'من المعلم', s: c.t || 'فقرة من المعلم', c: 'own', own: true, html: ownHTML(c) }));",
+"const kitSegments = (L, kit) => arrange(segments(L), kit, c => ({ id: c.id, m: c.m || 5, k: 'From the teacher', s: c.t || 'A part from the teacher', c: 'own', own: true, html: ownHTML(c) }));"
+],
+[
+"aria-label=\"رجوع\"",
+"aria-label=\"Back\""
+],
+[
+"  const T = [['', 'الدروس', I.book], ['plan', 'خطة الترم', I.plan], ['me', 'حقائبي وفصولي', I.user]];",
+"  const T = [['', 'Lessons', I.book], ['plan', 'Term plan', I.plan], ['me', 'My kits and classes', I.user]];"
+],
+[
+"  let h = head('وش بتدرّس اليوم؟', 'وضع المعلم', '#sections/sighar') + nav('');",
+"  let h = head('What are you teaching today?', 'Teacher mode', '#sections/sighar') + nav('');"
+],
+[
+"  if (!next) { host.innerHTML = h + '<p class=\"empty\">ما فيه دروس للحين.</p>'; return; }",
+"  if (!next) { host.innerHTML = h + '<p class=\"empty\">No lessons yet.</p>'; return; }"
+],
+[
+"    <span class=\"tc-next-in\"><span class=\"pill\">${st.last ? 'آخر درس فتحته' : 'ابدأ من هنا'}</span><b>${esc(NAME[next.s])}</b><span>${esc(next.about)}</span>",
+"    <span class=\"tc-next-in\"><span class=\"pill\">${st.last ? 'The last lesson you opened' : 'Start here'}</span><b>${esc(NAME[next.s])}</b><span>${esc(next.about)}</span>"
+],
+[
+"    <span class=\"tc-next-meta\"><i>٤٠ دقيقة</i><i>${verseWord(next.nv)}</i><i>ورقة عمل جاهزة</i></span><span class=\"hero-go\">افتح الدرس</span></span></a>",
+"    <span class=\"tc-next-meta\"><i>40 minutes</i><i>${verseWord(next.nv)}</i><i>Worksheet ready</i></span><span class=\"hero-go\">Open the lesson</span></span></a>"
+],
+[
+"    <h2 class=\"tc-h2\">دروس جزء عمّ <small>كل سورة درس جاهز · ${AR(D.length)} ${D.length > 10 ? 'درس' : 'دروس'}</small></h2>",
+"    <h2 class=\"tc-h2\">Juz' 'Amma lessons <small>Every surah a ready lesson · ${AR(D.length)} lessons</small></h2>"
+],
+[
+"    <div class=\"tc-shelf\">${D.map((x, i) => `<a class=\"tc-les\" href=\"#teacher/l/${x.s}\" style=\"--i:${Math.min(i, 24)}\"><span class=\"tc-les-art\">${artSVG(x.s)}</span><b>${esc(NAME[x.s])}</b><small>${verseWord(x.nv)} · ${AR(x.nq)} سؤال</small></a>`).join('')}</div>",
+"    <div class=\"tc-shelf\">${D.map((x, i) => `<a class=\"tc-les\" href=\"#teacher/l/${x.s}\" style=\"--i:${Math.min(i, 24)}\"><span class=\"tc-les-art\">${artSVG(x.s)}</span><b>${esc(NAME[x.s])}</b><small>${verseWord(x.nv)} · ${AR(x.nq)} ${x.nq === 1 ? 'question' : 'questions'}</small></a>`).join('')}</div>"
+],
+[
+"    <h2 class=\"tc-h2\">أو ابنِ درسك من أقسام التطبيق</h2>",
+"    <h2 class=\"tc-h2\">Or build your lesson from the app's sections</h2>"
+],
+[
+"    <div class=\"tc-build\"><a href=\"#library\"><i>ق</i>قصة سورة</a><a href=\"#lataif\"><i>ل</i>لطيفة</a><a href=\"#asila\"><i>؟</i>سؤال تدبّري</a><a href=\"#words\"><i>ك</i>كلمات وجذور</a></div>",
+"    <div class=\"tc-build\"><a href=\"#library\"><i>S</i>A surah's story</a><a href=\"#lataif\"><i>L</i>A subtle point</a><a href=\"#asila\"><i>?</i>A reflection question</a><a href=\"#words\"><i>W</i>Words and roots</a></div>"
+],
+[
+"    <p class=\"draft-note\">الدروس مكتوبة من قصص السور في التطبيق، ومصادرها تحت كل درس. مسودة، لسه ما راجعها مختص شرعي.</p>`;",
+"    <p class=\"draft-note\">The lessons are written from the surah stories in the app, with their sources under each lesson. A draft, not yet reviewed by a scholar.</p>`;"
+],
+[
+"  host.innerHTML = `${head((kit && kit.title ? esc(kit.title) : NAME[L.s]) + ' · ' + AR(total) + ' دقيقة', kit ? (opt.by ? 'حقيبة شاركها ' + esc(opt.by) : 'حقيبتك') + ' · سورة ' + esc(NAME[L.s]) : 'درس جاهز · جزء عمّ', opt.back || '#teacher')}",
+"  host.innerHTML = `${head((kit && kit.title ? esc(kit.title) : NAME[L.s]) + ' · ' + AR(total) + ' minutes', kit ? (opt.by ? 'A kit shared by ' + esc(opt.by) : 'Your kit') + ' · Surah ' + esc(NAME[L.s]) : \"A ready lesson · Juz' 'Amma\", opt.back || '#teacher')}"
+],
+[
+"    <div class=\"tc-levels\" role=\"radiogroup\" aria-label=\"المستوى\">${LEVELS.map(([k, t]) => `<button type=\"button\" role=\"radio\" aria-checked=\"${st.level === k}\" data-lv=\"${k}\">${t}</button>`).join('')}</div>",
+"    <div class=\"tc-levels\" role=\"radiogroup\" aria-label=\"Level\">${LEVELS.map(([k, t]) => `<button type=\"button\" role=\"radio\" aria-checked=\"${st.level === k}\" data-lv=\"${k}\">${t}</button>`).join('')}</div>"
+],
+[
+"    ${st.level === 'kids' ? '<p class=\"tc-soon\">نسخة الأطفال نكتبها الحين مع قسم الأطفال، وتنضاف هنا أول ما تجهز. لين ذاك الوقت تشوف درس الشباب.</p>' : ''}",
+"    ${st.level === 'kids' ? '<p class=\"tc-soon\">We\\'re writing the kids\\' version now, together with the kids\\' section, and it will be added here as soon as it\\'s ready. Until then you\\'ll see the youth lesson.</p>' : ''}"
+],
+[
+"    <p class=\"rh-hint tc-press\">اضغط على أي فقرة وتشوف وش تقول بالضبط.</p>",
+"    <p class=\"rh-hint tc-press\">Tap any part to see exactly what to say.</p>"
+],
+[
+"    <div class=\"tc-segs\">${segs.map((x, i) => `<div class=\"tc-seg c-${x.c}${i === 0 ? ' open' : ''}\" style=\"--i:${i}\"><button type=\"button\" aria-expanded=\"${i === 0}\"><span class=\"tc-min\"><b>${AR(x.m)}</b><small>د</small></span><span class=\"tc-st\"><b>${x.k}</b><span>${esc(x.s)}</span></span>${I.chev}</button><div class=\"tc-in\">${x.html}${x.own ? '<p class=\"tc-own-note\">كتبها المعلم بنفسه، مو من محتوى التطبيق.</p>' : ''}</div></div>`).join('')}</div>",
+"    <div class=\"tc-segs\">${segs.map((x, i) => `<div class=\"tc-seg c-${x.c}${i === 0 ? ' open' : ''}\" style=\"--i:${i}\"><button type=\"button\" aria-expanded=\"${i === 0}\"><span class=\"tc-min\"><b>${AR(x.m)}</b><small>min</small></span><span class=\"tc-st\"><b>${x.k}</b><span>${esc(x.s)}</span></span>${I.chev}</button><div class=\"tc-in\">${x.html}${x.own ? '<p class=\"tc-own-note\">Written by the teacher, not from the app\\'s content.</p>' : ''}</div></div>`).join('')}</div>"
+],
+[
+"      <a class=\"btn primary\" href=\"${showHref}\">${I.screen}اعرضه على الشاشة</a>",
+"      <a class=\"btn primary\" href=\"${showHref}\">${I.screen}Show it on the screen</a>"
+],
+[
+"      ${qsOn ? `<a class=\"btn ghost\" href=\"#teacher/q/${L.s}\">${I.qs}الأسئلة والمسابقة</a>` : ''}",
+"      ${qsOn ? `<a class=\"btn ghost\" href=\"#teacher/q/${L.s}\">${I.qs}Questions and quiz</a>` : ''}"
+],
+[
+"      <a class=\"btn ghost\" href=\"#teacher/print/${L.s}/work\">${I.print}أوراق تنطبع</a>",
+"      <a class=\"btn ghost\" href=\"#teacher/print/${L.s}/work\">${I.print}Printable sheets</a>"
+],
+[
+"      ${opt.acts != null ? opt.acts : `<a class=\"btn ghost\" href=\"#teacher/kit/new/${L.s}\">${I.pen}خصّصه في حقيبتك</a><a class=\"btn ghost\" href=\"#teacher/class/new/${L.s}\">${I.people}درّسه في فصل افتراضي</a>`}",
+"      ${opt.acts != null ? opt.acts : `<a class=\"btn ghost\" href=\"#teacher/kit/new/${L.s}\">${I.pen}Customise it in your kit</a><a class=\"btn ghost\" href=\"#teacher/class/new/${L.s}\">${I.people}Teach it in a virtual class</a>`}"
+],
+[
+"    <details class=\"tc-src\"><summary>المصادر</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>الدرس مأخوذ من قصة السورة في التطبيق: <a href=\"#${STORIES.find(s => s.num === L.s).slug}\">اقرأ القصة كاملة</a>. مسودة، لسه ما راجعها مختص شرعي.</p></details>`;",
+"    <details class=\"tc-src\"><summary>Sources</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>The lesson is taken from the surah's story in the app: <a href=\"#${STORIES.find(s => s.num === L.s).slug}\">read the full story</a>. A draft, not yet reviewed by a scholar.</p></details>`;"
+],
+[
+"  S.push({ cls: 'title', note: `افتح الدرس بالعنوان بس. خل الطلاب يخمّنون: وش علاقة «${NAME[L.s]}» بالقصة اللي بنحكيها؟`, html: `<p class=\"tv-k\">درس اليوم</p><h1 class=\"tv-big\">${esc(NAME[L.s])}</h1><p class=\"tv-sub\">${esc(L.line)}</p>` });",
+"  S.push({ cls: 'title', note: `Open the lesson with the title only. Let the students guess: what does \"${NAME[L.s]}\" have to do with the story we're about to tell?`, html: `<p class=\"tv-k\">Today's lesson</p><h1 class=\"tv-big\">${esc(NAME[L.s])}</h1><p class=\"tv-sub\">${esc(L.line)}</p>` });"
+],
+[
+"  S.push({ id: 'hook', note: L.hook.tip || 'انتظر ٣ إلى ٤ إجابات قبل ما تكمّل. لا تصحح أحد هنا.', html: `<p class=\"tv-k\">قبل ما نبدأ · فكّروا</p><p class=\"tv-q\">${esc(L.hook.q)}</p>` });",
+"  S.push({ id: 'hook', note: L.hook.tip ? TC_PLAIN(L.hook.tip) : 'Wait for 3 or 4 answers before you go on. Don\\'t correct anyone here.', html: `<p class=\"tv-k\">Before we start · think</p><p class=\"tv-q\">${esc(L.hook.q)}</p>` });"
+],
+[
+"  S.push({ id: 'story', note: L.story.tip || 'احكِ القصة بصوتك، والشاشة تساعدك.', html: `<p class=\"tv-k\">من القصة</p><p class=\"tv-moment\">«${esc(L.story.moment)}»</p>${L.story.momentNote ? `<p class=\"tv-sub\">${q(L.story.momentNote)}</p>` : ''}` });",
+"  S.push({ id: 'story', note: L.story.tip ? TC_PLAIN(L.story.tip) : 'Tell the story in your own voice; the screen is there to help you.', html: `<p class=\"tv-k\">From the story</p><p class=\"tv-moment\">\\u201C${esc(L.story.moment)}\\u201D</p>${L.story.momentNote ? `<p class=\"tv-sub\">${q(L.story.momentNote)}</p>` : ''}` });"
+],
+[
+"  groups.forEach((gr, k) => S.push({ id: 'words', cls: 'verses', note: k === 0 ? 'اقروها مع بعض بصوت، وبعدين خل واحد يقراها لحاله.' : 'كمّلوا القراءة.', html: `<p class=\"tv-k\">سورة ${esc(NAME[L.s])}${groups.length > 1 ? `، الآيات ${AR(gr[0][0])} إلى ${AR(gr[gr.length - 1][0])}` : ''}</p><p class=\"tv-verse\">${gr.map(([n, v], i) => v.split(' ').map((w, j) => `<span class=\"w\" style=\"--d:${Math.min((i * 6 + j) * .07, 2.4)}s\">${esc(w)}</span>`).join(' ') + ` <span class=\"tv-n\">${AR(n)}</span>`).join(' ')}</p>` }));",
+"  groups.forEach((gr, k) => S.push({ id: 'words', cls: 'verses', note: k === 0 ? 'Read them aloud together, then let one student read them alone.' : 'Carry on reading.', html: `<p class=\"tv-k\">Surah ${esc(NAME[L.s])}${groups.length > 1 ? `, ayahs ${AR(gr[0][0])} to ${AR(gr[gr.length - 1][0])}` : ''}</p><p class=\"tv-verse\" lang=\"ar\" dir=\"rtl\">${gr.map(([n, v], i) => v.split(' ').map((w, j) => `<span class=\"w\" style=\"--d:${Math.min((i * 6 + j) * .07, 2.4)}s\">${esc(w)}</span>`).join(' ') + ` <span class=\"tv-n\">${AR(n)}</span>`).join(' ')}</p><span class=\"v-en tv-en\" data-saheeh=\"${L.s}:${gr[0][0]}${gr.length > 1 ? '-' + gr[gr.length - 1][0] : ''}\"></span>` }));"
+],
+[
+"  S.push({ id: 'words', cls: 'flips', note: 'اسأل عن كل كلمة قبل ما تقلبها. البطاقة الأخيرة غالبًا أصعب وحدة.', html: `<p class=\"tv-k\">${L.words.length === 2 ? 'كلمتين' : AR(L.words.length) + ' كلمات'} · اضغط على أي بطاقة</p><div class=\"tv-flips\">${L.words.map(w => `<button type=\"button\" class=\"tv-flip${w.w.length > 7 ? ' long' : ''}\"><span class=\"f\"><b>${esc(w.w)}</b><small>وش معناها؟</small></span><span class=\"b\"><b>${esc(w.w)}</b><span>${esc(w.m)}</span>${w.ex ? `<small>${esc(w.ex)}</small>` : ''}</span></button>`).join('')}</div><p class=\"tv-foot\">المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}</p>` });",
+"  S.push({ id: 'words', cls: 'flips', note: 'Ask about each word before you flip it. The last card is usually the hardest one.', html: `<p class=\"tv-k\">${L.words.length === 1 ? '1 word' : AR(L.words.length) + ' words'} · tap any card</p><div class=\"tv-flips\">${L.words.map(w => `<button type=\"button\" class=\"tv-flip${w.w.length > 7 ? ' long' : ''}\"><span class=\"f\"><b lang=\"ar\" dir=\"rtl\">${esc(w.w)}</b><small>What does it mean?</small></span><span class=\"b\"><b lang=\"ar\" dir=\"rtl\">${esc(w.w)}</b><span>${esc(w.m)}</span>${w.ex ? `<small>${esc(w.ex)}</small>` : ''}</span></button>`).join('')}</div><p class=\"tv-foot\">Meanings from ${esc(L.wordsSrc || 'al-Tafsir al-Muyassar')}</p>` });"
+],
+[
+"  if (L.latifa) S.push({ id: 'latifa', note: L.latifa.answer ? 'اسألهم قبل ما تكشف، وانتظر إجابتين على الأقل.' : 'اقرأها معهم، واسألهم وش لاحظوا.', html: `<p class=\"tv-k\">لطيفة</p><p class=\"tv-q\">${q(L.latifa.t)}</p>${L.latifa.ask ? `<p class=\"tv-sub\">${q(L.latifa.ask)}</p>` : ''}${L.latifa.answer ? `<button type=\"button\" class=\"tv-hide\"><span class=\"cta\">خلّهم يفكرون، وبعدين اضغط واكشف</span><span class=\"ans\">${q(L.latifa.answer)}</span></button>` : ''}<p class=\"tv-foot\">${esc(L.latifa.src || '')}</p>` });",
+"  if (L.latifa) S.push({ id: 'latifa', note: L.latifa.answer ? 'Ask them before you reveal it, and wait for at least two answers.' : 'Read it with them, and ask what they noticed.', html: `<p class=\"tv-k\">A subtle point</p><p class=\"tv-q\">${q(L.latifa.t)}</p>${L.latifa.ask ? `<p class=\"tv-sub\">${q(L.latifa.ask)}</p>` : ''}${L.latifa.answer ? `<button type=\"button\" class=\"tv-hide\"><span class=\"cta\">Let them think, then tap to reveal</span><span class=\"ans\">${q(L.latifa.answer)}</span></button>` : ''}<p class=\"tv-foot\">${esc(L.latifa.src || '')}</p>` });"
+],
+[
+"  S.push({ id: 'discuss', note: 'انتظر إجابتين على الأقل قبل ما تكشف.', html: `<p class=\"tv-k\">نقاش · ما فيه جواب غلط</p><p class=\"tv-q\">${q(L.discuss.q)}</p><button type=\"button\" class=\"tv-hide\"><span class=\"cta\">خلّهم يفكرون، وبعدين اضغط واكشف</span><span class=\"ans\">${q(L.discuss.reveal)}</span></button>` });",
+"  S.push({ id: 'discuss', note: 'Wait for at least two answers before you reveal it.', html: `<p class=\"tv-k\">Discussion · there are no wrong answers</p><p class=\"tv-q\">${q(L.discuss.q)}</p><button type=\"button\" class=\"tv-hide\"><span class=\"cta\">Let them think, then tap to reveal</span><span class=\"ans\">${q(L.discuss.reveal)}</span></button>` });"
+],
+[
+"  S.push({ id: 'close', cls: 'close', note: 'اختم بالسؤال، وقل لهم يكتبون جوابهم في دفترهم.', html: `<p class=\"tv-k\">خذها معك</p><p class=\"tv-moment\">${esc(L.close.say)}</p><p class=\"tv-sub\">${q(L.close.ask)}</p>` });",
+"  S.push({ id: 'close', cls: 'close', note: 'End with the question, and tell them to write their answer in their notebook.', html: `<p class=\"tv-k\">Take it with you</p><p class=\"tv-moment\">${esc(L.close.say)}</p><p class=\"tv-sub\">${q(L.close.ask)}</p>` });"
+],
+[
+"  const own = c => ({ id: c.id, list: [{ cls: 'own', note: 'فقرة كتبتها انت في حقيبتك.', html: `<p class=\"tv-k\">من المعلم</p><p class=\"tv-q\">${esc(c.t || '')}</p>${c.body ? `<div class=\"tv-sub\">${ownHTML(c)}</div>` : ''}` }] });",
+"  const own = c => ({ id: c.id, list: [{ cls: 'own', note: 'A part you wrote yourself in your kit.', html: `<p class=\"tv-k\">From the teacher</p><p class=\"tv-q\">${esc(c.t || '')}</p>${c.body ? `<div class=\"tv-sub\">${ownHTML(c)}</div>` : ''}` }] });"
+],
+[
+"    <div class=\"tv-top\"><a class=\"tv-btn\" href=\"${kit ? (kit.back || '#teacher/l/' + L.s) : '#teacher/l/' + L.s}\" aria-label=\"سكّر العرض\">${I.x}</a><span>${esc(NAME[L.s])}</span><span class=\"tv-clock\" id=\"tvClock\">٠٠:٠٠</span><button class=\"tv-btn\" type=\"button\" id=\"tvFull\" aria-label=\"ملء الشاشة\">${I.full}</button></div>",
+"    <div class=\"tv-top\"><a class=\"tv-btn\" href=\"${kit ? (kit.back || '#teacher/l/' + L.s) : '#teacher/l/' + L.s}\" aria-label=\"Close the show\">${I.x}</a><span>${esc(NAME[L.s])}</span><span class=\"tv-clock\" id=\"tvClock\">00:00</span><button class=\"tv-btn\" type=\"button\" id=\"tvFull\" aria-label=\"Full screen\">${I.full}</button></div>"
+],
+[
+"    <div class=\"tv-remote\"><button class=\"tv-btn\" type=\"button\" id=\"tvPrev\" aria-label=\"السابقة\">${I.back}</button><div class=\"tv-dots\">${S.map((_, i) => `<button type=\"button\" data-d=\"${i}\" aria-label=\"شريحة ${AR(i + 1)}\"></button>`).join('')}</div><button class=\"tv-btn\" type=\"button\" id=\"tvNext\" aria-label=\"التالية\">${I.next}</button></div>",
+"    <div class=\"tv-remote\"><button class=\"tv-btn\" type=\"button\" id=\"tvPrev\" aria-label=\"Previous\">${I.back}</button><div class=\"tv-dots\">${S.map((_, i) => `<button type=\"button\" data-d=\"${i}\" aria-label=\"Slide ${AR(i + 1)}\"></button>`).join('')}</div><button class=\"tv-btn\" type=\"button\" id=\"tvNext\" aria-label=\"Next\">${I.next}</button></div>"
+],
+[
+"    <details class=\"tv-note\" id=\"tvNote\"><summary>ملاحظة لك (ما تطلع للطلاب لو كبّرت الشاشة)</summary><p id=\"tvNoteT\"></p></details>",
+"    <details class=\"tv-note\" id=\"tvNote\"><summary>A note for you (hidden from the students in full screen)</summary><p id=\"tvNoteT\"></p></details>"
+],
+[
+"  keyHandler = ev => { if (ev.target.matches('input,textarea')) return; if (ev.key === 'ArrowLeft' || ev.key === ' ' || ev.key === 'PageDown') { ev.preventDefault(); go(at + 1); } if (ev.key === 'ArrowRight' || ev.key === 'PageUp') { ev.preventDefault(); go(at - 1); } };",
+"  keyHandler = ev => { if (ev.target.matches('input,textarea')) return; if (ev.key === 'ArrowRight' || ev.key === ' ' || ev.key === 'PageDown') { ev.preventDefault(); go(at + 1); } if (ev.key === 'ArrowLeft' || ev.key === 'PageUp') { ev.preventDefault(); go(at - 1); } };"
+],
+[
+"go(at + (dx > 0 ? 1 : -1))",
+"go(at + (dx > 0 ? -1 : 1))"
+],
+[
+"    return { f: 'kw', q: `وش معنى «${w.w}»؟`, o, a: o.indexOf(w.m), why: `${w.m} (المعنى من ${L.wordsSrc || 'التفسير الميسر'}).` };",
+"    return { f: 'kw', q: `What does \\u201C${w.w}\\u201D mean?`, o, a: o.indexOf(w.m), why: `${w.m} (meaning from ${L.wordsSrc || 'al-Tafsir al-Muyassar'}).` };"
+],
+[
+"const KIND = { kw: 'كلمات', fh: 'فهم', td: 'تدبّر' };",
+"const KIND = { kw: 'Words', fh: 'Understanding', td: 'Reflection' };"
+],
+[
+"  host.innerHTML = `${head('بنك الأسئلة · ' + esc(NAME[L.s]), AR(Q.length) + ' سؤال جاهز', '#teacher/l/' + L.s)}",
+"  host.innerHTML = `${head('Question bank · ' + esc(NAME[L.s]), AR(Q.length) + ' ready questions', '#teacher/l/' + L.s)}"
+],
+[
+"    <div class=\"chips\">${[['all', 'الكل'], ['kw', 'كلمات'], ['fh', 'فهم'], ['td', 'تدبّر']].map(([k, t]) => `<button class=\"chip\" type=\"button\" data-f=\"${k}\" aria-selected=\"${bankF === k}\">${t}</button>`).join('')}</div>",
+"    <div class=\"chips\">${[['all', 'All'], ['kw', 'Words'], ['fh', 'Understanding'], ['td', 'Reflection']].map(([k, t]) => `<button class=\"chip\" type=\"button\" data-f=\"${k}\" aria-selected=\"${bankF === k}\">${t}</button>`).join('')}</div>"
+],
+[
+"    <div class=\"tc-acts\"><a class=\"btn primary\" href=\"#teacher/quiz/${L.s}\">${I.screen}ابدأ مسابقة الفصل على الشاشة</a></div>`;",
+"    <div class=\"tc-acts\"><a class=\"btn primary\" href=\"#teacher/quiz/${L.s}\">${I.screen}Start a class quiz on the screen</a></div>`;"
+],
+[
+"    <div class=\"tv-top\"><a class=\"tv-btn\" href=\"#teacher/q/${L.s}\" aria-label=\"سكّر المسابقة\">${I.x}</a><span>مسابقة ${esc(NAME[L.s])}</span><span></span><button class=\"tv-btn\" type=\"button\" id=\"tvFull\" aria-label=\"ملء الشاشة\">${I.full}</button></div>",
+"    <div class=\"tv-top\"><a class=\"tv-btn\" href=\"#teacher/q/${L.s}\" aria-label=\"Close the quiz\">${I.x}</a><span>${esc(NAME[L.s])} quiz</span><span></span><button class=\"tv-btn\" type=\"button\" id=\"tvFull\" aria-label=\"Full screen\">${I.full}</button></div>"
+],
+[
+"    <div class=\"qz-teams\">${[0, 1].map(k => `<div class=\"qz-team t${k}\" id=\"qzT${k}\"><b contenteditable=\"true\" spellcheck=\"false\" data-team=\"${k}\">فريق ${esc(st.teams[k])}</b><span id=\"qzS${k}\">٠</span></div>`).join('<div class=\"qz-timer\" id=\"qzTime\">٢٠</div>')}</div>",
+"    <div class=\"qz-teams\">${[0, 1].map(k => `<div class=\"qz-team t${k}\" id=\"qzT${k}\"><b contenteditable=\"true\" spellcheck=\"false\" data-team=\"${k}\">Team ${esc(st.teams[k])}</b><span id=\"qzS${k}\">0</span></div>`).join('<div class=\"qz-timer\" id=\"qzTime\">20</div>')}</div>"
+],
+[
+"  host.querySelectorAll('[data-team]').forEach(el => el.onblur = () => { st.teams[+el.dataset.team] = el.textContent.replace(/^فريق\\s*/, '').trim().slice(0, 20) || st.teams[+el.dataset.team]; save(); });",
+"  host.querySelectorAll('[data-team]').forEach(el => el.onblur = () => { st.teams[+el.dataset.team] = el.textContent.replace(/^Team\\s*/i, '').trim().slice(0, 20) || st.teams[+el.dataset.team]; save(); });"
+],
+[
+"      $('qzBody').innerHTML = `<div class=\"qz-end\"><p class=\"tv-k\">خلصت المسابقة</p><p class=\"tv-moment\">${w < 0 ? 'تعادل! ما شاء الله على الفريقين' : 'فاز فريق ' + esc(st.teams[w])}</p><p class=\"tv-sub\">${AR(score[0])} مقابل ${AR(score[1])}</p><a class=\"btn primary\" href=\"#teacher/l/${L.s}\">رجوع للدرس</a></div>`;",
+"      $('qzBody').innerHTML = `<div class=\"qz-end\"><p class=\"tv-k\">The quiz is over</p><p class=\"tv-moment\">${w < 0 ? 'A draw! Well done, both teams' : 'Team ' + esc(st.teams[w]) + ' wins'}</p><p class=\"tv-sub\">${AR(score[0])} to ${AR(score[1])}</p><a class=\"btn primary\" href=\"#teacher/l/${L.s}\">Back to the lesson</a></div>`;"
+],
+[
+"    $('qzBody').innerHTML = `<p class=\"tv-k\">سؤال ${AR(at + 1)} من ${AR(Q.length)} · دور فريق ${esc(st.teams[turn])} · ${KIND[x.f]}</p><p class=\"tv-q\">${q(x.q)}</p>",
+"    $('qzBody').innerHTML = `<p class=\"tv-k\">Question ${AR(at + 1)} of ${AR(Q.length)} · Turn: Team ${esc(st.teams[turn])} · ${KIND[x.f]}</p><p class=\"tv-q\">${q(x.q)}</p>"
+],
+[
+"      <div class=\"qz-opts\">${x.o.map((o, k) => `<button type=\"button\" data-o=\"${k}\"><i>${'أبجد'[k]}</i>${esc(o)}</button>`).join('')}</div>",
+"      <div class=\"qz-opts\">${x.o.map((o, k) => `<button type=\"button\" data-o=\"${k}\"><i>${'ABCD'[k]}</i>${esc(o)}</button>`).join('')}</div>"
+],
+[
+"      <p class=\"qz-why\" id=\"qzWhy\" hidden></p><p class=\"tv-foot\">المعلم يضغط على جواب الفريق</p>`;",
+"      <p class=\"qz-why\" id=\"qzWhy\" hidden></p><p class=\"tv-foot\">The teacher taps the team's answer</p>`;"
+],
+[
+"    const why = $('qzWhy'); why.hidden = false; why.innerHTML = (ok ? 'صح! ' : k < 0 ? 'خلص الوقت. ' : 'الجواب: ') + q(x.why);",
+"    const why = $('qzWhy'); why.hidden = false; why.innerHTML = (ok ? 'Correct! ' : k < 0 ? 'Time\\'s up. ' : 'The answer: ') + q(x.why);"
+],
+[
+"    const b = document.createElement('button'); b.className = 'btn primary qz-go'; b.type = 'button'; b.textContent = at + 1 < Q.length ? 'السؤال اللي بعده' : 'النتيجة';",
+"    const b = document.createElement('button'); b.className = 'btn primary qz-go'; b.type = 'button'; b.textContent = at + 1 < Q.length ? 'Next question' : 'The result';"
+],
+[
+"const SHEETS = [['work', 'ورقة عمل'], ['cards', 'بطاقات الكلمات'], ['map', 'خريطة القصة']];",
+"const SHEETS = [['work', 'Worksheet'], ['cards', 'Word cards'], ['map', 'Story map']];"
+],
+[
+"  const foot = `<p class=\"pp-foot\">من تطبيق قصص السور · المعاني من ${esc(L.wordsSrc || 'التفسير الميسر')}${which === 'map' && !L.orderT ? ' · أحداث القصة ومصادرها في الدرس' : ''}</p>`;",
+"  const foot = `<p class=\"pp-foot\">From the Surah Stories app · Meanings from ${esc(L.wordsSrc || 'al-Tafsir al-Muyassar')}${which === 'map' && !L.orderT ? ' · The story\\'s events and sources are in the lesson' : ''}</p>`;"
+],
+[
+"    paper = `<div class=\"pp-head\"><b>كلمات سورة ${esc(NAME[L.s])}</b><span>قص على الخط ✂</span></div><div class=\"pp-cards\">${L.words.map(w => `<div class=\"pp-card\"><b>${esc(w.w)}</b><p>${esc(w.m)}</p>${w.ex ? `<small>${esc(w.ex)}</small>` : ''}<em>﴿${esc(verseOf(w))}﴾</em></div>`).join('')}</div>`;",
+"    paper = `<div class=\"pp-head\"><b>Words of Surah ${esc(NAME[L.s])}</b><span>Cut along the line ✂</span></div><div class=\"pp-cards\">${L.words.map(w => `<div class=\"pp-card\"><b lang=\"ar\" dir=\"rtl\">${esc(w.w)}</b><p>${esc(w.m)}</p>${w.ex ? `<small>${esc(w.ex)}</small>` : ''}<em lang=\"ar\" dir=\"rtl\">﴿${esc(verseOf(w))}﴾</em><span class=\"v-en\" data-saheeh=\"${L.s}:${w.a}\"></span></div>`).join('')}</div>`;"
+],
+[
+"    paper = `<div class=\"pp-head\"><b>${L.orderT ? 'خريطة السورة' : 'خريطة القصة'} · سورة ${esc(NAME[L.s])}</b><span>اكتب وش صار في كل مربع</span></div>",
+"    paper = `<div class=\"pp-head\"><b>${L.orderT ? 'Surah map' : 'Story map'} · Surah ${esc(NAME[L.s])}</b><span>Write what happened in each box</span></div>"
+],
+[
+"      <p class=\"pp-hint\">ساعدك: ${shuffle(L.events, L.s).map(esc).join(' · ')}</p>`;",
+"      <p class=\"pp-hint\">To help you: ${shuffle(L.events, L.s).map(esc).join(' · ')}</p>`;"
+],
+[
+"    paper = `<div class=\"pp-head\"><b>ورقة عمل · سورة ${esc(NAME[L.s])}</b><span>الاسم: ............................ &nbsp; التاريخ: ..............</span></div>",
+"    paper = `<div class=\"pp-head\"><b>Worksheet · Surah ${esc(NAME[L.s])}</b><span>Name: ............................ &nbsp; Date: ..............</span></div>"
+],
+[
+"      <h3>١ · صِل الكلمة بمعناها</h3><div class=\"pp-match\"><ul>${L.words.map(w => `<li>${esc(w.w)}<i></i></li>`).join('')}</ul><ul>${meanings.map(m => `<li><i></i>${esc(m)}</li>`).join('')}</ul></div>",
+"      <h3>1 · Match each word to its meaning</h3><div class=\"pp-match\"><ul>${L.words.map(w => `<li><span lang=\"ar\" dir=\"rtl\">${esc(w.w)}</span><i></i></li>`).join('')}</ul><ul>${meanings.map(m => `<li><i></i>${esc(m)}</li>`).join('')}</ul></div>"
+],
+[
+"      <h3>٢ · ${esc(L.orderT || 'رتّب الأحداث')} من ١ إلى ${AR(L.events.length)}</h3><ul class=\"pp-order\">${shuffle(L.events, L.s + 2).map(e => `<li><i></i>${esc(e)}</li>`).join('')}</ul>",
+"      <h3>2 · ${esc(L.orderT || 'Put the events in order')} from 1 to ${AR(L.events.length)}</h3><ul class=\"pp-order\">${shuffle(L.events, L.s + 2).map(e => `<li><i></i>${esc(e)}</li>`).join('')}</ul>"
+],
+[
+"      <h3>٣ · ${q(L.close.ask)}</h3><div class=\"pp-lines big\"><i></i><i></i><i></i><i></i></div>`;",
+"      <h3>3 · ${q(L.close.ask)}</h3><div class=\"pp-lines big\"><i></i><i></i><i></i><i></i></div>`;"
+],
+[
+"  host.innerHTML = `<div class=\"no-print\">${head(SHEETS.find(x => x[0] === which)[1], 'أوراق تنطبع · ' + esc(NAME[L.s]), '#teacher/l/' + L.s)}</div>${tabs}",
+"  host.innerHTML = `<div class=\"no-print\">${head(SHEETS.find(x => x[0] === which)[1], 'Printable sheets · ' + esc(NAME[L.s]), '#teacher/l/' + L.s)}</div>${tabs}"
+],
+[
+"    <div class=\"tc-acts no-print\"><button class=\"btn primary\" type=\"button\" id=\"ppGo\">${I.print}اطبعها أو احفظها PDF</button></div>",
+"    <div class=\"tc-acts no-print\"><button class=\"btn primary\" type=\"button\" id=\"ppGo\">${I.print}Print it or save as PDF</button></div>"
+],
+[
+"    <p class=\"rh-hint no-print tc-c\">مقاس A4، أبيض وأسود، تنطبع على أي طابعة. من نافذة الطباعة تقدر تختار «حفظ PDF».</p>`;",
+"    <p class=\"rh-hint no-print tc-c\">A4 size, black and white, prints on any printer. In the print window you can choose \"Save as PDF\".</p>`;"
+],
+[
+"  for (const x of lessons) { if (room <= 0) break; items.push({ t: NAME[x.s], s: x.s }); room--; if (longs.includes(x.s) && room > 0) { items.push({ t: NAME[x.s] + ' (تكملة)', s: x.s }); room--; } }",
+"  for (const x of lessons) { if (room <= 0) break; items.push({ t: NAME[x.s], s: x.s }); room--; if (longs.includes(x.s) && room > 0) { items.push({ t: NAME[x.s] + ' (continued)', s: x.s }); room--; } }"
+],
+[
+"      if (w === p.weeks && j === p.per - 1) row.push({ t: 'مسابقة ختامية', kind: 'quiz' });",
+"      if (w === p.weeks && j === p.per - 1) row.push({ t: 'Final quiz', kind: 'quiz' });"
+],
+[
+"      else if (w % 4 === 0 && j === p.per - 1) row.push({ t: 'مراجعة', kind: 'rev' });",
+"      else if (w % 4 === 0 && j === p.per - 1) row.push({ t: 'Review', kind: 'rev' });"
+],
+[
+"      else row.push({ t: 'حصة حرّة', kind: 'free' });",
+"      else row.push({ t: 'Free session', kind: 'free' });"
+],
+[
+"  host.innerHTML = `${head('خطة الفصل الدراسي', 'قل لنا المدة، ونوزّع لك', '')}${nav('plan')}",
+"  host.innerHTML = `${head('Term plan', 'Tell us how long, and we\\'ll spread the lessons out', '')}${nav('plan')}"
+],
+[
+"      <label>عدد الأسابيع <b id=\"pW\">${AR(p.weeks)}</b><input type=\"range\" min=\"4\" max=\"20\" value=\"${p.weeks}\" id=\"pWeeks\"></label>",
+"      <label>Number of weeks <b id=\"pW\">${AR(p.weeks)}</b><input type=\"range\" min=\"4\" max=\"20\" value=\"${p.weeks}\" id=\"pWeeks\"></label>"
+],
+[
+"      <label>حصص في الأسبوع <b id=\"pP\">${AR(p.per)}</b><input type=\"range\" min=\"1\" max=\"5\" value=\"${p.per}\" id=\"pPer\"></label>",
+"      <label>Sessions a week <b id=\"pP\">${AR(p.per)}</b><input type=\"range\" min=\"1\" max=\"5\" value=\"${p.per}\" id=\"pPer\"></label>"
+],
+[
+"    <p class=\"tc-sum\">${AR(n)} حصة: ${AR(items.length)} درس، و${AR(reviews)} مراجعة، ومسابقة ختامية. ${covered < D.length ? `تغطي ${AR(covered)} سورة من ${AR(D.length)}. زِد الأسابيع لو تبي تغطي الكل.` : 'تغطي كل دروس جزء عمّ الجاهزة.'}</p>",
+"    <p class=\"tc-sum\">${AR(n)} ${n === 1 ? 'session' : 'sessions'}: ${AR(items.length)} ${items.length === 1 ? 'lesson' : 'lessons'}, ${AR(reviews)} ${reviews === 1 ? 'review' : 'reviews'}, and a final quiz. ${covered < D.length ? `It covers ${AR(covered)} of ${AR(D.length)} surahs. Add weeks if you want to cover them all.` : \"It covers every ready lesson in Juz' 'Amma.\"}</p>"
+],
+[
+"    <div class=\"tc-weeks\" id=\"tcWeeks\">${weeks.map((row, i) => `<div class=\"tc-week\" style=\"--i:${Math.min(i, 20)}\"><span class=\"tc-wn\">الأسبوع ${AR(i + 1)}</span><div>${row.map(x => x.s ? `<a href=\"#teacher/l/${x.s}\">${esc(x.t)}</a>` : `<span class=\"k-${x.kind}\">${x.t}</span>`).join('')}</div></div>`).join('')}</div>",
+"    <div class=\"tc-weeks\" id=\"tcWeeks\">${weeks.map((row, i) => `<div class=\"tc-week\" style=\"--i:${Math.min(i, 20)}\"><span class=\"tc-wn\">Week ${AR(i + 1)}</span><div>${row.map(x => x.s ? `<a href=\"#teacher/l/${x.s}\">${esc(x.t)}</a>` : `<span class=\"k-${x.kind}\">${x.t}</span>`).join('')}</div></div>`).join('')}</div>"
+],
+[
+"    <div class=\"tc-acts\"><button class=\"btn ghost\" type=\"button\" id=\"pPrint\">${I.print}اطبع الخطة</button></div>",
+"    <div class=\"tc-acts\"><button class=\"btn ghost\" type=\"button\" id=\"pPrint\">${I.print}Print the plan</button></div>"
+],
+[
+"    <p class=\"draft-note\">الخطة تنحفظ على هالجهاز. الترتيب نفس ترتيب التطبيق: من الناس لين النبأ.</p>`;",
+"    <p class=\"draft-note\">The plan is saved on this device. The order is the app's order: from An-Nas to An-Naba'.</p>`;"
+],
+[
+"  if (CL_ROUTE.test(sub)) { host.classList.remove('tc-full', 'tc-printing'); document.title = 'وضع المعلم'; return CLASSROOM.show(sub, ctx); }",
+"  if (CL_ROUTE.test(sub)) { host.classList.remove('tc-full', 'tc-printing'); document.title = 'Teacher mode'; return CLASSROOM.show(sub, ctx); }"
+],
+[
+"  document.title = 'وضع المعلم';",
+"  document.title = 'Teacher mode';"
+],
+[
+"  host.innerHTML = '<p class=\"rh-loading\">لحظة...</p>';",
+"  host.innerHTML = '<p class=\"rh-loading\">One moment...</p>';"
+],
+[
+"    document.title = NAME[s] + ' · وضع المعلم';",
+"    document.title = NAME[s] + ' · Teacher mode';"
+],
+[
+"  }).catch(() => { host.innerHTML = '<p class=\"rh-loading\">ما قدرنا نحمّل الدرس. تأكد من النت وجرّب مرة ثانية.</p>'; });",
+"  }).catch(() => { host.innerHTML = '<p class=\"rh-loading\">We couldn\\'t load the lesson. Check your connection and try again.</p>'; });"
+],
+[
+"const ctx = { host: () => host, api: () => api, load, renderLesson, renderShow, segments, kitSegments, head, nav, I, esc, AR, NAME, BY, D, verseWord };",
+"const ctx = { host: () => host, api: () => api, load, renderLesson, renderShow, segments, kitSegments, head, nav, I, esc, AR, NAME, BY, D, verseWord, plain: TC_PLAIN };"
+]
+]

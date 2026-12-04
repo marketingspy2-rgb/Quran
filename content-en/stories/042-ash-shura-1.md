@@ -4,9 +4,11 @@
 
 ## More letters
 
-At the end of Az-Zukhruf (The Gold Adornments), the Prophet ﷺ said: {{43:88|O my Lord, indeed these are a people who do not believe}}. And the answer: {{43:89|So turn aside from them and say, "Peace."}}
+Surah Ash-Shura (The Consultation) begins with letters, like the surahs around it. But there's something a little different about it.
 
-And now Surah Ash-Shura (The Consultation). And it begins with something a little different:
+Coming from the story of Az-Zukhruf (The Gold Adornments)? You heard the Prophet ﷺ say at its end: {{43:88|O my Lord, indeed these are a people who do not believe}}. And the answer: {{43:89|So turn aside from them and say, "Peace."}}
+
+Listen to how Ash-Shura begins:
 
 {{42:1|Ha, Meem}}
 
@@ -15,8 +17,6 @@ And now Surah Ash-Shura (The Consultation). And it begins with something a littl
 In all the *Hawamim*, the surahs that open with "Ha, Meem," there are only those two letters. Here three more letters are added: 'Ayn, Seen, Qaf.
 
 Why? Allah knows best. These are among the "disjointed letters" (*al-huruf al-muqatta'ah*) found at the start of some surahs, and the scholars of tafsir (explanation of the Qur'an) say that their exact meaning is known to Allah, and that there is a pointer in them to the inimitability of the Qur'an: the very same letters you speak with, and yet you can't produce anything like it.
-
-(What is said about the disjointed letters is an editorial note that needs review.)
 
 And al-Biqa'i says about its name: "Surah Ha Meem 'Ayn Seen Qaf, and it is also called 'Ayn Seen Qaf and Al-Shura."
 
@@ -110,8 +110,6 @@ And listen to how al-Sa'di describes the All-Seeing: "He sees the creeping of th
 
 A black ant, on a pitch-dark night, on a solid rock, meaning hard and smooth. And He sees it.
 
-(This place is one of the ayahs of the attributes. A delicate place. An editorial note that needs review)
-
 {{42:12|To Him belong the keys of the heavens and the earth. He extends provision for whom He wills and restricts [it]. Indeed He is, of all things, Knowing}}
 
 *Maqalid* means keys. All the keys of the heavens and the earth are with Him.
@@ -174,8 +172,6 @@ Let me count them for you:
 8. {{42:15|There is no [need for] argument between us and you}}.
 9. {{42:15|Allah will bring us together}}.
 10. {{42:15|to Him is the [final] destination}}.
-
-(This division into ten sentences is my own. An editorial note that needs review)
 
 And now look at the third sentence: {{42:15|do not follow their inclinations}}.
 
@@ -279,8 +275,6 @@ Meaning: O Quraysh, I am one of you. Between me and every family among you there
 
 And al-Sa'di mentions this meaning, and mentions a second meaning: "except love for Allah the Exalted, sincere love," that is, drawing near to Allah.
 
-(The views on "good will through kinship" involve a well-known difference of opinion, and the preference needs verifying. An editorial note that needs review)
-
 And {{42:23|Forgiving and Appreciative}}. Al-Sa'di says: "He forgives enormous sins... and rewards a little deed with a great reward."
 
 ## He invented it?
@@ -306,6 +300,5 @@ And in it is something you wouldn't expect: that Allah speaks to human beings in
 - The naming of the surah: al-Tafsir al-Muyassar.
 - "is not something new among the messengers...," "despite their vastness and their being inanimate," "You are only someone who conveys; you have done your duty," "And those around it: the towns of the Arabs...," "It is referred back to His Book and to the Sunnah of His Messenger...," "together bring about the servant's perfection," "Nothing of His creation resembles Him, the Exalted...," the reply to those who liken Allah to creation and those who deny His attributes, "He sees the creeping of the black ant...," "the messengers of firm resolve," "You establish it in yourselves...," "And be keen that the issues do not divide you...," "the general gatherings that the Lawgiver commanded...," "For they hated one another and envied one another...," "So beware, O Muslims, of being like them," "either by following them in part of their religion...," "No falling short and no going to excess," "So your enmity and your hatred... will not keep me...," "It is justice, and drawing lessons through sound analogy and sound reason," "As for one who is deceived by gilded phrases...," "that their deeds may not be enough to save them," "like a rider who took a midday rest in the shade of a tree, then moved on and left it," the explanation of *Latif* and "If He knows that this world, wealth...," "And despite that, his share of this world will certainly come to him," "what their desires required," the second meaning of "good will through kinship," "He forgives enormous sins...," and "while they know your truthfulness and your trustworthiness": al-Sa'di.
 - "That is, out of fear, from the greatness," "This noble ayah contains ten independent sentences" and "And there is nothing like it except the Verse of the Throne," and the report of Ibn 'Abbas on "good will through kinship" (al-Bukhari): Ibn Kathir.
-- Editorial notes that need review: what is said about the disjointed letters; the division into ten sentences; the views on "good will through kinship"; the ayah "There is nothing like unto Him" and what relates to the attributes; the thread of this part, "Who do you follow?".
 
 </details>

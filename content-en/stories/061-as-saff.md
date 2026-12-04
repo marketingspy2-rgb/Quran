@@ -4,7 +4,9 @@
 
 A story about people who had a question, and were too shy to go to the Prophet ﷺ and ask him. So the answer came to them from above: a whole surah.
 
-In Al-Jumu'ah (Friday) you saw people standing in rows in the mosque, and then suddenly they went out to the caravan and left the Prophet ﷺ "standing." Al-Biqa'i says that Al-Jumu'ah came after As-Saff in the mushaf (the written copy of the Qur'an) to show you, with the clearest possible example, what "the rank" (*al-saff*) means. And now we reach As-Saff (The Ranks) itself. It's a surah about something very hard: making what you say match what you do.
+This surah is about something very hard: making what you say match what you do.
+
+If you've come here from the story of Al-Jumu'ah (Friday), you saw people there standing in rows in the mosque, and then suddenly they went out to the caravan and left the Prophet ﷺ "standing." Al-Biqa'i says that Al-Jumu'ah came after As-Saff (The Ranks) in the mushaf (the written copy of the Qur'an) to show you, with the clearest possible example, what "the rank" (*al-saff*) means.
 
 Let me start with the story, because it's a lovely one.
 
@@ -54,7 +56,7 @@ And here we need to understand something. The ayah is about fighting in the caus
 
 And look at this idea: no one relies on anyone else. Nobody says: let him do it. Everyone is in his place, and everyone does what is his to do. Al-Sa'di says: "In this way works are completed and perfection is attained."
 
-And this lesson stretches to everything. At home, at work, in any team. A firmly joined wall doesn't fall because every brick carries its share. And if a single brick said: it's not my job, there would be a gap. And the enemy gets in through the gap. Al-Muyassar says it is a structure "through which the enemy cannot get in." (Widening the meaning to every kind of group work is an editorial note that needs review; the ayah in its original sense is about the rank in battle.)
+And this lesson stretches to everything. At home, at work, in any team. A firmly joined wall doesn't fall because every brick carries its share. And if a single brick said: it's not my job, there would be a gap. And the enemy gets in through the gap. Al-Muyassar says it is a structure "through which the enemy cannot get in."
 
 {{61:5|And [mention, O Muhammad], when Moses said to his people, "O my people, why do you harm me while you certainly know that I am the messenger of Allah to you?" And when they deviated, Allah caused their hearts to deviate. And Allah does not guide the defiantly disobedient people}}.
 
@@ -70,7 +72,7 @@ And think about it from another angle too. The surah began with people who say o
 
 Allah did not wrong them. Al-Sa'di says it clearly: "This noble ayah shows that Allah's leading His servants astray is not injustice on His part, and they have no argument against Him; rather, it is because of something from them, for they are the ones who shut the door of guidance on themselves after they had known it."
 
-And do you remember {{66:4|your hearts have deviated}} in At-Tahrim? There the Arabic word is *saghat*: a heart can lean. And if it leans and then comes back, Allah accepts it: {{66:4|If you two [wives] repent to Allah}}. But if it leans, and persists, and keeps going, Allah makes it lean even more. (The link between *saghat* and *zaghu* is an editorial note that needs review.)
+And do you remember {{66:4|your hearts have deviated}} in At-Tahrim? There the Arabic word is *saghat*: a heart can lean. And if it leans and then comes back, Allah accepts it: {{66:4|If you two [wives] repent to Allah}}. But if it leans, and persists, and keeps going, Allah makes it lean even more.
 
 {{61:6|And [mention] when Jesus, the son of Mary, said, "O children of Israel, indeed I am the messenger of Allah to you confirming what came before me of the Torah and bringing good tidings of a messenger to come after me, whose name is Ahmad." But when he came to them with clear evidences, they said, "This is obvious magic}}.
 
@@ -82,7 +84,7 @@ The second: {{61:6|bringing good tidings of a messenger to come after me, whose 
 
 Ahmad. This is one of the names of the Prophet Muhammad ﷺ. Ibn Kathir reports from al-Bukhari and Muslim that the Prophet ﷺ said: "I have names: I am Muhammad, I am Ahmad, I am al-Mahi (the Eraser), through whom Allah erases disbelief, I am al-Hashir (the Gatherer), at whose feet people will be gathered, and I am al-'Aqib (the Last)."
 
-And al-Sa'di says something beautiful: "So Jesus, upon him be blessings and peace, is like all the other prophets: he confirms the prophet before him and gives good tidings of the prophet after him." In other words, the prophets are all one rank. Each one holds the hand of the one before him and points to the one after him. Like a firmly joined structure. (The link between the rank of the prophets and the firmly joined structure is an editorial note that needs review.)
+And al-Sa'di says something beautiful: "So Jesus, upon him be blessings and peace, is like all the other prophets: he confirms the prophet before him and gives good tidings of the prophet after him." In other words, the prophets are all one rank. Each one holds the hand of the one before him and points to the one after him. Like a firmly joined structure.
 
 And then: {{61:6|But when he came to them with clear evidences, they said, "This is obvious magic}}. Al-Sa'di says the "he" here refers to Muhammad ﷺ: when the Prophet whom Jesus had foretold came to them, they said: this is magic. And he says: "This is the strangest of strange things: the Messenger whose message had become clear, plainer than the midday sun, is made out to be a magician whose magic is plain."
 
@@ -94,7 +96,7 @@ Imagine a man standing in front of the sun. His cheeks puffed out. Trying to blo
 
 And "with their mouths" means with words. Al-Sa'di says: "With the corrupt sayings that come out of them, by which they reject the truth; they have no reality to them, but rather increase the one with insight in his knowledge of the falsehood they are on."
 
-And look at the link with the start of the surah. At the beginning: people who say things with their mouths and don't do them. And here: people trying to put out the light with their mouths. In other words, words without substance, whether from a believer who says and doesn't do, or from a disbeliever fighting the truth, achieve nothing. (An editorial note that needs review.)
+And look at the link with the start of the surah. At the beginning: people who say things with their mouths and don't do them. And here: people trying to put out the light with their mouths. In other words, words without substance, whether from a believer who says and doesn't do, or from a disbeliever fighting the truth, achieve nothing.
 
 {{61:9|It is He who sent His Messenger with guidance and the religion of truth to manifest it over all religion, although those who associate others with Allah dislike it}}.
 
@@ -106,9 +108,9 @@ In other words, don't say: I'm a Muslim, so of course we'll win. Belonging alone
 
 {{61:10-11|O you who have believed, shall I guide you to a transaction that will save you from a painful punishment. [It is that] you believe in Allah and His Messenger and strive in the cause of Allah with your wealth and your lives. That is best for you, if you should know}}.
 
-{{61:10|shall I guide you}}. Look at the gentleness. He didn't say: do this. He said: would you like Me to show you? Al-Sa'di says that Allah "used the form of an offer, which shows that this is something every patient person desires and every wise person aspires to."
+{{61:10|shall I guide you}}. Look at the gentleness. He didn't say: do this. He said: would you like Me to show you? Al-Sa'di says that Allah "used the form of an offer, which shows that this is something every discerning person desires and every wise person aspires to."
 
-And *tijarah*, "trade" (Saheeh International renders it "transaction"). And we're back in the marketplace. In At-Taghabun, the bargain of the Day of Resurrection. In Al-Jumu'ah, people who went out to the trade and left the Prophet ﷺ. And now Allah says: do you want a trade? This is the real trade. (Tracing the word "trade" across the surahs is an editorial note that needs review.)
+And *tijarah*, "trade" (Saheeh International renders it "transaction"). And we're back in the marketplace. In At-Taghabun, the bargain of the Day of Resurrection. In Al-Jumu'ah, people who went out to the trade and left the Prophet ﷺ. And now Allah says: do you want a trade? This is the real trade.
 
 What is it? Faith in Allah and His Messenger, and striving with your wealth and your lives. Al-Sa'di says that jihad, "even if it is disliked by the soul and hard on it, is {{61:11|best for you, if you should know}}."
 
@@ -128,13 +130,13 @@ Jesus asked: {{61:14|Who are my supporters for Allah}}? In other words, who is w
 
 And notice the difference. At the start of the surah, people said "if only we knew, we'd do it," and they didn't do it. And here, the disciples said {{61:14|We are supporters of Allah}}, and they did it. Ibn 'Ashur says: "The disciples were true to their promise, held firm to the religion, and were not shaken by trials and torture."
 
-The surah began with saying without doing, and ended with saying that came with doing. And this is the complete answer to {{61:2|why do you say what you do not do}}: be like the disciples. (Comparing the opening with the ending is an editorial note that needs review.)
+The surah began with saying without doing, and ended with saying that came with doing. And this is the complete answer to {{61:2|why do you say what you do not do}}: be like the disciples.
 
 And how can you be one of the supporters of Allah today? Al-Sa'di says it is "by words and by deeds," and he says: "Part of supporting Allah's religion is learning the Book of Allah and the Sunnah of His Messenger, teaching them, urging others to that, and commanding good and forbidding evil." In other words, when you learn the Qur'an and teach it to your child, you are supporting Allah.
 
 And Ibn 'Ashur points something out: Jesus and the disciples did not fight. "But he was patient, and they were patient." In other words, supporting isn't only with the sword. It can be patience and holding firm.
 
-And notice the word *ansar*, "supporters." This word became the name of the people of Madinah who supported the Prophet ﷺ: the Ansar, the Helpers. And it's the same word here. As if the ayah is telling the Ansar: be like the disciples. (An editorial note that needs review.)
+And notice the word *ansar*, "supporters." This word became the name of the people of Madinah who supported the Prophet ﷺ: the Ansar, the Helpers. And it's the same word here. And the ayah tells all the believers: be supporters of Allah like the disciples, just as the Ansar of Madinah were.
 
 And it's called As-Saff, "The Rank." Al-Muyassar says: "Because the word *al-saff* occurs in it, which is the believers fighting in the cause of Allah as though they were a solid, tightly packed structure." And Ibn 'Ashur mentions that the scholars differed over the reason it came down, and mentions the hadith of 'Abdullah ibn Salam and the view of Ibn 'Abbas, and says of Ibn 'Abbas's view that it is "clearer and more in keeping with the arrangement of the ayah."
 
@@ -155,7 +157,5 @@ And before you go: is there something you once said, "if such-and-such happened,
 - "Glorifies its Lord with His praise...," "Why do you speak of good and urge others to it...," "This is why the one who commands good...," "a teaching for them of how they should act," "in a rank packed tight and even...," the Prophet ﷺ arranging the ranks, "In this way works are completed...," "the height of insolence and audacity...," "They turned away from the truth by their own intent," "as a punishment for them for their deviation...," "This noble ayah shows that Allah's leading astray...," "If I were a false claimant to prophethood...," "So Jesus, upon him be blessings and peace, is like all the other prophets...," the "he" in "came to them" referring to Muhammad ﷺ, "This is the strangest of strange things...," the likeness of the one blowing at the sun, "With the corrupt sayings that come out of them...," his words on those who belong to the religion, "used the form of an offer...," "even if it is disliked by the soul...," "they would almost have died of joy," "As for the believers who are not among the people of jihad...," "by words and by deeds," and "Part of supporting Allah's religion is learning the Book of Allah...": al-Sa'di.
 - "It is great in hatefulness in the sight of Allah...," "through which the enemy cannot get in," and the reason for the name: al-Muyassar.
 - The definition of *saff*, "*Al-marsus*: that whose parts are pressed tightly against one another," "a comparison in steadfastness and not breaking away...," "of hidden connection" and his reading of the harm done by Moses' people as their sitting back from fighting, "The disciples were true to their promise...," and "But he was patient, and they were patient": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
-- Editorial notes that need review: widening the meaning of the rank to all group work; the link between *saghat* and *zaghu*; the rank of the prophets and the firmly joined structure; speaking with mouths at the start of the surah and in its middle; tracing the word "trade"; the word *ansar*; and comparing the opening with the ending.
-- Sensitive point: the ayahs on fighting; they are given in their context, together with al-Sa'di's words that supporting the religion is done through learning, teaching, and commanding good, and the reviewer needs to make sure the balance is right.
 
 </details>

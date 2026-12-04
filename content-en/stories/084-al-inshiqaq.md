@@ -4,7 +4,9 @@
 
 A story about a journey we are all on.
 
-In Al-Buruj (The Great Stars) you saw a boy who was killed in this world, and people who believed after him and were thrown into the fire of the trench, and the ayah (verse) called this {{85:11|the great attainment}}. But where is the win in that? The boy died, the believers were burned, and the king lived on. Al-Biqa'i says that Al-Buruj was evidence for something that would become clear here: "the blessing of the friend of Allah and the punishment of the wretched." In other words, here you'll see the second page of the story. Where the boy went, and where the king went.
+This surah tells you that you are walking toward your Lord, every day and every hour, and that you will meet Him. And it shows you where this journey ends: in one of two places, with no third.
+
+If you've come here from the story of Al-Buruj (The Great Stars), you saw a boy there who was killed in this world, and people who believed after him and were thrown into the fire of the trench, and the ayah (verse) called this {{85:11|the great attainment}}. But where is the win in that? The boy died, the believers were burned, and the king lived on. Al-Biqa'i says that Al-Buruj was evidence for something that would become clear here: "the blessing of the friend of Allah and the punishment of the wretched." In other words, here you'll see the second page of the story. Where the boy went, and where the king went.
 
 The surah begins with a huge scene:
 
@@ -117,6 +119,5 @@ But first: your labor today, the effort you've been putting in since morning, if
 - The hadith of the private conversation, "I covered them for you in the world, and I forgive them for you today": al-Bukhari (2441), and Muslim (2768) with similar wording.
 - Ibn 'Abbas's words "one state after another": Sahih al-Bukhari (4940).
 - Abu Hurayrah's prostration at it and "I will not stop prostrating at it until I meet him": al-Bukhari (766) and Muslim (578).
-- The contrast between "responded to its Lord" and "they do not prostrate," between the changing sky and the stages of man, and the link to the boy and the king in Al-Buruj: an editorial note, needs review.
 
 </details>

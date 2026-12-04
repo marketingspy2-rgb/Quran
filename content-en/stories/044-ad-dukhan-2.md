@@ -40,7 +40,7 @@ So the question to Quraysh, the tribe that ruled Makkah: are you better than the
 
 And there's a subtle point Ibn Kathir mentions: the ayah (verse) condemned the "people" of Tubba', not Tubba' himself. And he narrates that 'A'ishah used to say: "Do not curse Tubba', for he was a righteous man."
 
-(The reports about Tubba' becoming Muslim are mentioned by Ibn Kathir with several chains of narration. An editorial note that needs review)
+(The reports about Tubba' becoming Muslim are mentioned by Ibn Kathir with several chains of narration.)
 
 In other words, the king himself may have believed, and it was his people who didn't. Something to make you think: not everyone among a people that was destroyed is one of the destroyed.
 
@@ -136,8 +136,6 @@ Pharaoh's people had gardens and springs in this world, and they left them behin
 
 And look at the word *maqam*. Pharaoh had a *maqam karim*, {{44:26|noble sites}}, and it was gone. And the righteous are in a *maqam amin*, {{44:51|a secure place}}. (Saheeh International renders *maqam* once as "sites" and once as "place.") *Amin* means safe. There's no fear of it ever going away.
 
-(This contrast between the two episodes is an editorial note that needs review.)
-
 And {{44:53|facing each other}}. Al-Sa'di says: "in their hearts and their faces, in perfect ease, tranquillity, love and good companionship."
 
 Their faces turned toward one another. Nobody turns his back on anyone. And their hearts are pure.
@@ -207,6 +205,5 @@ And in it is an ayah that sums up the whole story in three words: {{43:54|So he 
 - Tubba' as the title of the kings of Himyar, 'A'ishah's saying "Do not curse Tubba', for he was a righteous man," "the sinful" and "There is no doubt that he is included in this ayah, but it is not specific to him," "an exception that confirms the negation" and the hadith of death being slaughtered (al-Bukhari and Muslim): Ibn Kathir.
 - "Its aim is warning of destruction...": al-Biqa'i, Nazm al-Durar.
 - The ayah of Az-Zukhruf, "So he bluffed his people, and they obeyed him": the text of the Qur'an.
-- Editorial notes that need review: the contrast between "gardens and springs" and "noble/secure *maqam*" across the two episodes; the link between "our first death" and "the first death"; the reports about Tubba' becoming Muslim; the pointer to Surah Az-Zukhruf.
 
 </details>

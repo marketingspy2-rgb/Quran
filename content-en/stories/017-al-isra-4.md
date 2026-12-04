@@ -108,8 +108,6 @@ Al-Sa'di says: "But Allah the Exalted protected you from the causes of evil and 
 
 And about this supposition he says: "And far be it from him to do that."
 
-(These ayahs concern the Prophet's ﷺ protection from error (*'ismah*), and their wording needs precision. Editorial note, needs review.)
-
 And the lesson for us? Al-Sa'di says: "In these ayahs there is evidence of how greatly the servant needs Allah to make him firm." And he says: if the Prophet ﷺ, "who is the most perfect of creation," was told by Allah {{17:74|And if We had not strengthened you}}, "then what about anyone else?!"
 
 So don't rely on your own strength. Ask Allah to make you firm. Every day.
@@ -220,6 +218,5 @@ In the next episode, the Jews ask the Prophet ﷺ about the soul. And the answer
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith of the angels of the night and the day gathering at the Fajr prayer, and the hadith of Ibn Mas'ud about striking the idols with the stick on the day of the Conquest (the two Sahihs): Tafsir Ibn Kathir.
 - Al-Shinqiti's words on "And if We had not strengthened you": Adwa' al-Bayan.
-- Editorial notes needing review: the wording of the ayahs of "If We had not strengthened you" that concern the Prophet's protection from error (*'ismah*).
 
 </details>

@@ -4,11 +4,13 @@
 
 A story about a joy that holds a farewell.
 
-In the surah you read before this one, Al-Masad (The Palm Fiber), the Prophet ﷺ stood on al-Safa and called out to his people, and his uncle Abu Lahab got up and said to him: "Is this what you gathered us for?" Back then the Muslims were few, and whoever became Muslim would hide it, afraid that anyone would find out.
+Let me take you back to the early days of Islam in Makkah. The Prophet ﷺ stood on al-Safa, a small hill next to the Ka'bah, and called out to his people, and his uncle Abu Lahab got up and said to him: "Is this what you gathered us for?" Back then the Muslims were few, and whoever became Muslim would hide it, afraid that anyone would find out.
+
+If you've come here from the story of Al-Masad (The Palm Fiber), you know this scene in full.
 
 Now let's walk more than twenty years forward, and see what became of this call that Abu Lahab mocked.
 
-This surah is only three ayahs (verses). And Ibn 'Abbas says about it: "the last surah of the Qur'an to come down complete." In other words, the last surah that came down whole. It came down in Madinah, years after the Hijrah, the Prophet's emigration from Makkah, and the Prophet was near the end of his life.
+This surah is only three ayahs (verses). And Ibn 'Abbas says about it: "the last surah of the Qur'an to come down complete." In other words, the last surah that came down whole. It is Madinan, and it came down years after the Hijrah, the Prophet's emigration from Makkah, near the end of the Prophet's life, and the scholars differ over exactly when it came down.
 
 Its name is An-Nasr, which means help and victory, because it begins with that word. But Ibn 'Ashur mentions that Ibn Mas'ud used to call it by another, slightly strange name: "Al-Tawdi'," the Farewell. Hold on to that name, because you'll understand it at the end of the story.
 

@@ -4,7 +4,9 @@
 
 A story about an uncle who chose the other side.
 
-In the surah you read before this one, Al-Ikhlas (Sincerity), there was a man who loved {{112:1|Say, "He is Allah, [who is] One}} so much that Allah came to love him. This surah is about another man, closer to the Prophet than most people, who heard the very same call and chose to fight it.
+This surah is about a man who was close to the Prophet ﷺ, closer than most people. He heard his call from the very beginning, and chose to fight it.
+
+Coming from the story of Al-Ikhlas (Sincerity)? There was a man there who loved {{112:1|Say, "He is Allah, [who is] One}} so much that Allah came to love him. Here is another man, who heard the very same call and chose the opposite.
 
 Let me take you back to the early days of Islam in Makkah. The command came to the Prophet ﷺ to warn the people closest to him. So he climbed al-Safa, a small hill next to the Ka'bah, and called out: "Ya sabahah!"
 
@@ -54,7 +56,7 @@ Think about it: what are you leaning on that makes you feel safe, family or mone
 - The story of al-Safa and "May you perish, is this what you gathered us for": Sahih al-Bukhari (4801, 4972) and Sahih Muslim (208), from Ibn 'Abbas.
 - The meaning of "Ya sabahah," the order of revelation (sixth), and the surah being Makkan: Ibn 'Ashur.
 - Abu Lahab's name and the reason for his nickname, and "the first is a supplication and the second a statement": Ibn Kathir.
-- The story of Rabi'ah ibn 'Abbad in the market of Dhul-Majaz: Musnad Ahmad (4/341), as cited by Ibn Kathir. (Its grading needs confirming.)
+- The story of Rabi'ah ibn 'Abbad in the market of Dhul-Majaz: Musnad Ahmad (4/341), as cited by Ibn Kathir.
 - The hands being the tools of work, the nickname matching his end, and the groups of uncles: Ibn 'Uthaymeen.
 - "That which he gained" meaning his children: Ibn 'Abbas, as cited by Ibn Kathir.
 - Umm Jamil, and the two explanations of "the carrier of firewood": Ibn Kathir. Also al-Sa'di and al-Muyassar.

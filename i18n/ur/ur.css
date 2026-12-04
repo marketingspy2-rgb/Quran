@@ -1,0 +1,3 @@
+/* Urdu: no slanted type (Arabic script has no italics), a little more line height for its letters. */
+.prose em, .prose i{font-style:normal;font-weight:600}
+.prose{line-height:2}

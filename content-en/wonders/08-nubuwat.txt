@@ -111,11 +111,11 @@ And the protection here is from being killed. As for harm, a great deal of it re
 
 @@ sayuhzam
 title: “[Their] assembly will be defeated”
-hook: An ayah that came down in Makkah when the Muslims were weak and had no army. 'Umar heard it and said: what assembly is this?
+hook: An ayah that came down in Makkah when the Muslims were weak and had no army. It is narrated that 'Umar heard it and said: what assembly is this?
 level: thabit
 v: 54:45 | [سَيُهْزَمُ الْجَمْعُ] وَيُوَلُّونَ الدُّبُرَ
 src: Ibn Kathir in his tafsir on the ayah (he reports 'Umar's words), and the hadith of Ibn 'Abbas in Sahih al-Bukhari: the Prophet came out on the day of Badr saying: "[Their] assembly will be defeated, and they will turn their backs."
-quiz: When did 'Umar (may Allah be pleased with him) understand the meaning of “[Their] assembly will be defeated”? | *On the day of Badr | On the day it came down in Makkah | On the day Makkah was opened
+quiz: In the report narrated from 'Umar (may Allah be pleased with him), when did he understand the meaning of “[Their] assembly will be defeated”? | *On the day of Badr | On the day it came down in Makkah | On the day Makkah was opened
 ---
 Surah Al-Qamar (The Moon) is Makkan. It came down when the Muslims were few and being tortured in Makkah, with no army, no weapons, and not even permission to fight.
 
@@ -127,7 +127,7 @@ The years went by. They emigrated to Madinah. And the day of Badr came. Three hu
 
 And in al-Bukhari it says that the Prophet ﷺ was in his shelter praying to his Lord, then he came out reciting: {{54:45|[Their] assembly will be defeated, and they will turn their backs}}.
 
-'Umar said: "Then I knew what it meant, that day."
+And in the report narrated from 'Umar, he said: "Then I knew what it meant, that day."
 
 And the assembly of Quraysh really was defeated, and they turned their backs and fled. Just as an ayah had said years before, at a time when no one could imagine such a thing.
 
@@ -198,7 +198,7 @@ And the emphasis is strong: *inna* ("indeed") at the start of the sentence, the 
 
 And the surah itself prepares for this promise from its very beginning. It opens with the story of Moses (Musa, peace be upon him), and in it there is a promise to his mother: {{28:7|Indeed, We will return him to you}}. The same word, *radd*. Moses left Egypt fleeing in fear, and came back to it a victorious prophet. So it's as if the surah is saying: just as We brought Moses back, We will bring you back.
 
-And eight years later, he returned to Makkah. Not in hiding this time. As a conqueror, with ten thousand men.
+And he really did return to Makkah. Not in hiding this time: he entered it safely as a pilgrim in the make-up 'Umrah ('Umrat al-Qada') in the year seven, and a year after that he entered it as a conqueror, with ten thousand men.
 
 @@ istikhlaf
 title: “And He will surely substitute for them, after their fear, security”
@@ -241,7 +241,7 @@ And the wording has restriction in it: *huwa al-abtar*, "he is the one cut off."
 
 Now look at what actually happened.
 
-The man who said the word: if he weren't mentioned in the books of the Prophet's biography because of this story, no one would know his name. He is not remembered except to be blamed.
+The man who said the word: he has no good remembrance left, and today he is mostly mentioned in connection with this story and with blame.
 
 And the man it was said about: his name is raised in the call to prayer five times every day, in every country on earth, for more than fourteen centuries. Hundreds of millions send blessings on him every day. And there is no human being in history whose life has been preserved in such detail.
 

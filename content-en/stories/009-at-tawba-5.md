@@ -166,7 +166,7 @@ In other words, if someone does something good, pray for him. Encourage him. Let
 
 {{9:104|Do they not know that it is Allah who accepts repentance from His servants and receives charities}}.
 
-And the Prophet ﷺ says, in a hadith (a report of the Prophet's words) in the two Sahihs (al-Bukhari and Muslim): "Whoever gives in charity the equal of a date from good, lawful earnings, and only the good ascends to Allah, then Allah accepts it with His right hand, then raises it for its owner as one of you raises his foal, until it becomes like a mountain."
+And the Prophet ﷺ says, in a hadith (a report of the Prophet's words) in the two Sahihs (al-Bukhari and Muslim): "Whoever gives in charity the equal of a date from good, lawful earnings, and Allah accepts only what is good, then Allah accepts it with His right hand, then raises it for its owner as one of you raises his foal, until it becomes like a mountain."
 
 A single date. From lawful earnings. It becomes a mountain.
 
@@ -237,5 +237,7 @@ In the last episode, a deal. Allah buys your life from you. And the story of the
 <summary>Sources</summary>
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman, including the benefits drawn from the ayahs about the mosque built to cause harm.
+- Al-Tabari, Jami' al-Bayan (the meaning of "perhaps" when it comes from Allah).
+- Ibn Kathir, Tafsir al-Qur'an al-'Azim (combining the Quba' mosque and the Prophet's mosque).
 
 </details>

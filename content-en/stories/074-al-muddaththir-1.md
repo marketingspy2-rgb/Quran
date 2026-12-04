@@ -4,9 +4,11 @@
 
 A story about a single word that changed history: "Arise." And about a man who thought, and thought, and then turned his back.
 
-In Al-Qiyamah (The Resurrection) you saw the Prophet ﷺ moving his lips quickly after Gabriel (Jibril), afraid that a word of the Qur'an would slip past him. Now we're going to go back a little. To the beginning of the story. To the moment when he was told for the first time: arise, and convey the message.
+This surah takes you back to the beginning of the story. To the moment when the Prophet ﷺ was told for the first time: arise, and convey the message.
 
-Remember Surah Al-'Alaq in Juz' 'Amma (the last thirtieth of the Qur'an)? The Prophet was in the cave of Hira', and Gabriel came down to him and said *iqra'*, "Read" (Saheeh International renders it "Recite"). And he went back home trembling, saying "Wrap me up." After that, the revelation stopped for a while. The scholars call it "the pause in revelation." And the Prophet didn't know: would Gabriel come back? Or was that it?
+If you've come here from the story of Al-Qiyamah (The Resurrection), you saw the Prophet ﷺ there moving his lips quickly after Gabriel (Jibril), afraid that a word of the Qur'an would slip past him.
+
+Let me take you back to Surah Al-'Alaq in Juz' 'Amma (the last thirtieth of the Qur'an), the first of the Qur'an to come down. The Prophet was in the cave of Hira', and Gabriel came down to him and said *iqra'*, "Read" (Saheeh International renders it "Recite"). And he went back home trembling, saying "Wrap me up." After that, the revelation stopped for a while. The scholars call it "the pause in revelation." And the Prophet didn't know: would Gabriel come back? Or was that it?
 
 Then one day, while the Prophet was walking, this happened. Let me let him tell it himself, because the hadith is in Sahih al-Bukhari and Sahih Muslim, as Ibn Kathir reports it. The Prophet ﷺ says: "While I was walking, I suddenly heard a voice from the sky. I raised my eyes toward the sky, and there was the angel who had come to me at Hira', sitting on a chair between the sky and the earth." Imagine it: he raises his head, and sees the same angel he saw in the cave, sitting between the sky and the earth.
 
@@ -60,7 +62,7 @@ The fifth and last: be patient, and for your Lord. Al-Sa'di says: "that is, seek
 
 And al-Sa'di tells what happened after that: "So the Messenger of Allah ﷺ obeyed his Lord's command, and hurried to carry it out," and "was patient for Allah with the most complete patience." In other words, the Prophet really did arise. And he didn't stop until the last day of his life.
 
-Now let me show you the whole picture. Seven words: arise, warn, magnify, purify, avoid, don't hold favors over people, be patient. The first is movement, and the last is patience. And between them: magnify your Lord, clean yourself outside and inside, keep away from evil, and give and forget. (Arranging the commands this way is an editorial reading that needs review.)
+Now let me show you the whole picture. Seven words: arise, warn, magnify, purify, avoid, don't hold favors over people, be patient. The first is movement, and the last is patience. And between them: magnify your Lord, clean yourself outside and inside, keep away from evil, and give and forget.
 
 {{74:8-10|And when the trumpet is blown That Day will be a difficult day For the disbelievers - not easy}}.
 
@@ -86,7 +88,7 @@ In other words, He will lay on him a hard punishment with no rest in it. Al-Muya
 
 And this is the important point. Al-Walid wasn't ignorant. He knew. And here is the story Ibn Kathir mentions. Al-Walid heard the Qur'an from the Prophet, and "it was as if he softened toward it," meaning he was moved. Abu Jahl heard about it, and came to him and said: your people want to collect money for you, because they think you went to Muhammad wanting something from him. Al-Walid was furious, because he was the richest man in Quraysh. So Abu Jahl said to him: say something by which your people will know that you're against him.
 
-So al-Walid said, as Ibn Kathir reports from al-Tabari: "So what shall I say about it? By Allah, there is no man among you who knows poetry better than I do," "By Allah, what he says resembles none of that. By Allah, the words he speaks have a sweetness, and they crush whatever is beneath them, and they rise high and nothing rises above them." (This is a report from 'Ikrimah in al-Tabari, and its grade needs confirming.)
+So al-Walid said, as Ibn Kathir reports from al-Tabari: "So what shall I say about it? By Allah, there is no man among you who knows poetry better than I do," "By Allah, what he says resembles none of that. By Allah, the words he speaks have a sweetness, and they crush whatever is beneath them, and they rise high and nothing rises above them."
 
 Imagine it: the greatest expert on poetry in Makkah admits that these words resemble nothing else. There's sweetness in them. They rise above every other speech. But Abu Jahl said: your people won't be satisfied until you say something against it.
 
@@ -139,12 +141,11 @@ But first: of the seven commands at the start of the surah, which one do you fee
 <details>
 <summary>Sources</summary>
 
-- The hadith of its coming down after the pause in revelation ("While I was walking, I suddenly heard a voice from the sky," and "Cover me. And pour cold water over me"), Jabir's view, and the majority view that the first thing to come down was "Read": al-Bukhari and Muslim, from Ibn Kathir. (The hadith numbers need confirming.)
+- The hadith of its coming down after the pause in revelation ("While I was walking, I suddenly heard a voice from the sky," and "Cover me. And pour cold water over me"), Jabir's view, and the majority view that the first thing to come down was "Read": al-Bukhari and Muslim, from Ibn Kathir.
 - "And *al-rujz* is the idols" (Abu Salamah), "So that no one imagines that they are only nineteen," and "It burns a person's skin" (Ibn 'Abbas): Ibn Kathir.
-- The story of al-Walid and Abu Jahl ("By Allah, the words he speaks have a sweetness," and "Then leave me until I think about it"): al-Tabari from 'Ikrimah, from Ibn Kathir. (Its grade needs confirming.)
+- The story of al-Walid and Abu Jahl ("By Allah, the words he speaks have a sweetness," and "Then leave me until I think about it"): al-Tabari from 'Ikrimah, from Ibn Kathir.
 - The hadith of al-Bayt al-Ma'mur ("seventy thousand angels enter it every day"): the two Sahihs, from Ibn Kathir.
 - The reason for the name, "So warn people," "For outward purity is part of the completeness of inward purity," "And do not give a gift," "the blast of resurrection and raising up," its coming down about al-Walid, "I will burden him with the hardship of punishment," "So he was cursed," "Then he reflected," "Then he knitted his brows," "Then he went back, turning away from the truth, and thought himself too great to admit it," "It leaves no flesh," and "nineteen angels from the stern guardians": al-Muyassar.
 - "With earnestness and energy," "with the words and deeds," "magnify Him by tawhid," the two meanings of the clothes, *al-rujz*, "and forget your kindness to them," "seek the reward for your patience," "So the Messenger of Allah obeyed," "because of how many its terrors are," "that for the believers it is easy," the description of al-Walid, "I created him on his own," "always present with him," "I gave him a firm hold on this world," "He knew them, and then denied them," "so as to say something that would cancel out the Qur'an," "so that We would know who believes from who denies," and "with submission": al-Sa'di.
-- The order of the seven commands, the contrast between "Arise" and "turned back," and linking "do not confer favor" to Surah Al-Insan: editorial notes that need review.
 
 </details>

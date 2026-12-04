@@ -14,9 +14,7 @@ And now the surah tells you: lift your head. Look.
 
 *Ratqan*, "a joined entity," means stuck together. Closed up. And *fataqnahuma*, "We separated them," means We opened them up.
 
-Al-Sa'di explains it with something you can see with your own eyes: the sky used to have "no clouds in it and no rain," and the earth was "lifeless and dead, with no plants in it." Then Allah split open "the sky with rain, and the earth with plants."
-
-(There is a second, well-known view on its meaning among the scholars of tafsir (explanation of the Qur'an): that the heavens and the earth were one single thing joined together, and Allah separated them. Editorial note that needs review, avoiding any link to scientific theories without documentation.)
+Al-Sa'di explains it with something you can see with your own eyes: the sky used to have "no clouds in it and no rain," and the earth was "lifeless and dead, with no plants in it." Then Allah split open "the sky with rain, and the earth with plants." And there is a second well-known view, chosen by Ibn Kathir: that at first they were "joined to one another," "and He split this from that."
 
 {{21:30|and made from water every living thing}}.
 
@@ -74,13 +72,13 @@ But notice the second half of the ayah: {{21:35|And We test you with evil and wi
 
 And the question: why is good a trial (*fitnah*)?
 
-Think about it. If an illness comes to you, you know it's a test. But if money comes to you, you feel it's a reward. You don't feel it's a test. And that's where the danger is. (This is a reflection on good being a trial, an editorial note that needs review.)
+Think about it. If an illness comes to you, you know it's a test. But if money comes to you, you feel it's a reward. You don't feel it's a test. And that's where the danger is.
 
 Al-Sa'di explains that Allah tested them "with good and evil, with wealth and poverty, with honor and humiliation, and with life and death."
 
 Every state you're in is a test. Rich? A test. Poor? A test.
 
-And al-Sa'di mentions a point drawn from this ayah: "And this ayah shows the falseness of the view of those who say that al-Khidr is still alive, and that he lives on forever in this world." (Al-Khidr is the righteous servant Moses met in Surah Al-Kahf. The question of whether al-Khidr is alive is one the scholars differ over, an editorial note that needs review.)
+And al-Sa'di mentions a point drawn from this ayah: "And this ayah shows the falseness of the view of those who say that al-Khidr is still alive, and that he lives on forever in this world." This is a question the scholars have differed on, and this is al-Sa'di's preferred view, shared by many careful scholars.
 
 ## Man was created of haste
 
@@ -208,6 +206,5 @@ And after Moses and Aaron comes the story of a young man who broke the idols wit
 <summary>Sources</summary>
 
 - All quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the other view on "a joined entity, and We separated them" and avoiding undocumented scientific links; good being a trial; the question of whether al-Khidr is alive (the scholars differ over it).
 
 </details>

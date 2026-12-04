@@ -4,7 +4,9 @@
 
 A story about a smile after a short doze.
 
-In Al-Kafirun (The Disbelievers) you saw the Prophet ﷺ standing firm before Quraysh, telling them as plainly as can be: {{109:6|For you is your religion, and for me is my religion}}. But standing firm doesn't mean he wasn't hurt. The Prophet was a human being; he felt happy and he felt sad, and words reached him and wounded him.
+The Prophet ﷺ was a human being; he felt happy and he felt sad, and words reached him and wounded him. Standing firm before Quraysh didn't mean their words never hurt him.
+
+Coming from the story of Al-Kafirun (The Disbelievers)? You saw him there standing firm before them, telling them as plainly as can be: {{109:6|For you is your religion, and for me is my religion}}.
 
 And it is narrated that this surah came down on a wound.
 

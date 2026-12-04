@@ -110,7 +110,7 @@ Do not grieve. And the *sari*, "a stream," al-Sa'di says, is "a river you can dr
 
 Shake the trunk of the palm tree. A woman who has just given birth. Weak. And she's to shake the trunk of a palm tree? A palm trunk doesn't move even if a strong man shakes it.
 
-But Allah said: shake it. In other words, do your part, take the means, even if it's small. And the rest is up to Allah. (This is a well-known reflection on taking the means; an editorial note that needs checking.)
+But Allah said: shake it. In other words, do your part, take the means, even if it's small. And the rest is up to Allah.
 
 {{19:26|So eat and drink and be contented}}.
 
@@ -140,7 +140,7 @@ She went back, carrying her son. Al-Sa'di says: "So she came, not caring and not
 
 {{19:28|O sister of Aaron, your father was not a man of evil, nor was your mother unchaste}}.
 
-O sister of Aaron (Harun). Al-Sa'di says: "What appears to be the case is that he was a real brother of hers," "and he is not Aaron son of 'Imran, the brother of Moses (Musa), because there were many centuries between them." (There are several views on this; an editorial note that needs checking.)
+O sister of Aaron (Harun). Al-Sa'di says: "What appears to be the case is that he was a real brother of hers," "and he is not Aaron son of 'Imran, the brother of Moses (Musa), because there were many centuries between them."
 
 They're saying: your family are good people. How could you do this?
 
@@ -184,7 +184,7 @@ And then the sentence I told you to watch out for:
 
 About John, Allah said: {{19:15|And peace be upon him}}. And Jesus said it himself, about himself: {{19:33|And peace is on me}}.
 
-And notice: {{19:33|and the day I will die}}. Jesus will die. So he is not a god. (And his death will come after his descent at the end of time, according to the view of Ahl al-Sunnah, the mainstream of Sunni Muslims; an editorial note that needs checking.)
+And notice: {{19:33|and the day I will die}}. Jesus will die. So he is not a god.
 
 ## The word of truth
 
@@ -244,6 +244,5 @@ In the next episode, you'll see a young man talking to his father. His father wo
 <summary>Sources</summary>
 
 - All quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: the reflection on "And shake toward you the trunk of the palm tree" and taking the means; the meaning of "O sister of Aaron" (several views); the death of Jesus after his descent.
 
 </details>

@@ -121,7 +121,7 @@ And the last ayah of the surah is a question: {{77:50|Then in what statement aft
 
 @@ muminun-open-close
 title: “The believers have succeeded”... “the disbelievers will not succeed”
-hook: The first ayah of Surah Al-Mu'minun and its last ayah answer each other.
+hook: The first ayah of Surah Al-Mu'minun and its close answer each other.
 level: thabit
 v: 23:1 | قَدْ [أَفْلَحَ الْمُؤْمِنُونَ]
 v: 23:117 | إِنَّهُ [لَا يُفْلِحُ الْكَافِرُونَ]
@@ -187,7 +187,7 @@ Even the three groups at the end of Al-Fatihah, you'll find them spelled out at 
 
 {{1:7|those upon whom You have bestowed favor}}: the God-conscious, in the first five ayahs.
 
-{{1:7|those who have evoked [Your] anger}} and {{1:7|those who are astray}}: the disbelievers and the hypocrites, in the ayahs after them. And then the surah goes into long detail about the Children of Israel, and how they knew the truth and left it.
+{{1:7|those who have evoked [Your] anger}} and {{1:7|those who are astray}}: the Prophet ﷺ explained them as the Jews and the Christians. And Al-Baqarah, after it mentions the disbelievers and the hypocrites, goes into long detail about the Children of Israel and how they knew the truth and left it, and it argues with the Christians too.
 
 So the order of the mushaf (the written Qur'an) isn't just surahs placed side by side. There is a thread linking the end of each surah to the beginning of the next. And the scholars called this "the science of connections" (*'ilm al-munasabat*).
 

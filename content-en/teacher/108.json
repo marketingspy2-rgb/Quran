@@ -1,0 +1,53 @@
+{
+ "s": 108,
+ "line": "A story about a smile after a short sleep",
+ "about": "The shortest surah in the Qur'an: ten words in reply to a remark that hurt the Prophet.",
+ "hook": {
+  "q": "Someone said something about you that broke your heart. What makes you feel better?",
+  "tip": "Don't ask for personal details. Then say: the Prophet ﷺ heard a hurtful remark about his son who had died, and this surah came down."
+ },
+ "story": {
+  "text": [
+   "The Prophet had sons who died when they were small. Ibn 'Uthaymeen says that when his son al-Qasim died, they said he had become \"abtar\". The abtar is the one who is cut off: he has no son to carry on his name, and when he dies his memory is cut off.",
+   "Anas ibn Malik tells how they were sitting with the Prophet in the mosque, and he dozed off lightly, then raised his head, smiling. So they asked him, and he said: «A surah has just now been sent down to me»."
+  ],
+  "moment": "dozed off for a moment",
+  "momentNote": "And then he \"raised his head, smiling\". The whole scene is in Sahih Muslim.",
+  "tip": "Pause on the word \"smiling\". Ask them: what makes the Prophet smile while he is grieving?"
+ },
+ "ayat": [1, 3],
+ "words": [
+  { "w": "الكوثر", "a": 1, "m": "abundant good", "ex": "And part of it is a river in Paradise, which pours into a pool his nation will come to on the Day of Resurrection." },
+  { "w": "وانحر", "a": 2, "m": "slaughtering an animal", "ex": "Giving up something you love, for Allah." },
+  { "w": "شانئك", "a": 3, "m": "the one who hates you", "ex": "The one who hates you, speaks badly of you, and tries to bring down your standing." },
+  { "w": "الأبتر", "a": 3, "m": "the one who is cut off", "ex": "Him, not you." }
+ ],
+ "wordsSrc": "al-Sa'di, Ibn 'Uthaymeen and al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "From al-Kawthar to al-abtar",
+  "body": "Ibn 'Uthaymeen notices that the surah begins with al-Kawthar and ends with al-abtar. The first word is abundant good, and the last word is the one cut off. One for the Prophet, and one for his enemy.",
+  "ask": "They called the Prophet \"cut off\". And what did Allah say to him?",
+  "answer": "We have given you al-Kawthar, good without limit. They saw what he had lost, and Allah showed him what he had.",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "The man they said would be forgotten: where is his name today?",
+  "reveal": "His name is said in the call to prayer every day, five times, everywhere in the world: I bear witness that Muhammad is the Messenger of Allah. And the people who said it, how many of us know their names?",
+  "kbar": "A question for adults: Ibn 'Ashur says: «Having no male child is not being cut off». So what is being truly cut off?",
+  "src": "Ibn 'Ashur"
+ },
+ "events": ["The Prophet's son al-Qasim dies young", "Quraysh say he is \"cut off\"", "The Prophet dozes off in the mosque and raises his head smiling", "He recites to them: Indeed, We have granted you al-Kawthar", "He explains that al-Kawthar is a river in Paradise, and it has a pool his nation will come to on the Day of Resurrection"],
+ "close": {
+  "say": "Thankfulness here isn't a word; it's an action: pray to your Lord and sacrifice.",
+  "why": "The Prophet carried out the ayah himself: in the Farewell Hajj he sacrificed sixty-three camels with his own hand. And you see it every year: the Eid prayer, and then the sacrifice.",
+  "ask": "If someone said something that broke your heart, what is your \"Kawthar\": the good Allah has given you that you haven't noticed?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What did they mean when they called the Prophet \"abtar\"?", "o": ["That he was poor", "That he had no son to carry his name, so his memory would be cut off", "That he was sick", "That he was alone"], "a": 1, "why": "They said it when his son al-Qasim died." },
+  { "f": "fh", "q": "What did the Prophet do before he said \"A surah has just now been sent down to me\"?", "o": ["He dozed off and raised his head smiling", "He cried", "He left the mosque", "He prayed two units"], "a": 0, "why": "Sahih Muslim, from Anas." },
+  { "f": "fh", "q": "How many drinking vessels does the pool of al-Kawthar have?", "o": ["A thousand", "As many as the stars", "As many as the people", "Seventy"], "a": 1, "why": "\"Its drinking vessels are as many as the stars.\"" },
+  { "f": "td", "q": "Why \"We\", in the plural, when Allah is One?", "o": ["Because there are many", "It's a style of majesty in Arabic", "A copying mistake", "For the rhythm"], "a": 1, "why": "Al-Biqa'i: \"by the majesty that is Ours\"." },
+  { "f": "td", "q": "Why did Allah single out prayer and sacrifice?", "o": ["Because they are easy", "Because they are among the best acts of worship", "Because they are only at Eid", "For no reason"], "a": 1, "why": "Al-Sa'di: prayer is the submission of the heart and the body, and sacrifice is giving up wealth that souls love." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen, and Ibn Ishaq (the words of al-'As ibn Wa'il, it is reported)", "Sahih Muslim (400, 1218)", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Biqa'i, Nazm al-Durar", "al-Sa'di", "al-Tafsir al-Muyassar"]
+}

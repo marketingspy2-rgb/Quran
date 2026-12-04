@@ -132,7 +132,7 @@ And here is something lovely from al-Sa'di. He says: "And it is not unlikely, fr
 
 Maybe losing the farm was what saved him.
 
-(The possibility that the owner of the two gardens repented is mentioned by al-Sa'di as a hope; an editorial note that needs checking.)
+(The possibility that the owner of the two gardens repented is mentioned by al-Sa'di as a hope.)
 
 {{18:44|There the authority is [completely] for Allah, the Truth. He is best in reward and best in outcome}}.
 
@@ -276,6 +276,5 @@ In the next episode, the most amazing journey in the surah. One of the greatest 
 <summary>Sources</summary>
 
 - All quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: the possibility that the owner of the two gardens repented (a hope mentioned by al-Sa'di); the link between "if Allah wills" and "what Allah willed."
 
 </details>

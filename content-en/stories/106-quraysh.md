@@ -4,7 +4,9 @@
 
 A story about two caravans and a House.
 
-In Al-Ma'un (Small Kindnesses) you saw a person who holds back even a bucket, and doesn't urge anyone to feed a poor person. This surah takes you to a whole tribe that Allah didn't give a bucket or a pot. He gave it the biggest things a human being could need: food, and safety.
+This surah takes you to a whole tribe that Allah gave the biggest things a human being could need: food, and safety.
+
+If you've just read the story of Al-Ma'un (Small Kindnesses), you saw a person there who holds back even a bucket, and doesn't urge anyone to feed a poor person. Here is a tribe that Allah didn't give a bucket or a pot. He gave it far more.
 
 And the tribe is Quraysh. The tribe of the Prophet ﷺ, living in Makkah around the Ka'bah. And this is the only surah in the Qur'an that mentions Quraysh by name.
 
@@ -69,6 +71,5 @@ But before that: what is the blessing you've gotten so used to that you forgot i
 - "Marvel at the familiarity of Quraysh": al-Muyassar.
 - The copy of Ubayy ibn Ka'b, the consensus that they are two surahs, and the closeness of *ilaf* to *ulfah*: Ibn 'Ashur.
 - The only surah that mentions Quraysh by name: a wording observation from the Qur'an.
-- The link to "the feeding of the poor" in Al-Ma'un: an editorial note that needs review.
 
 </details>

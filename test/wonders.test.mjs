@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseWonders, checkEntry, loadQuran, buildWonders, renderBody } from '../scripts/wonders.mjs';
+import { parseWonders, checkEntry, loadQuran, buildWonders, renderBody, buildFilm } from '../scripts/wonders.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const Q = loadQuran(root);
@@ -56,4 +57,17 @@ test('the whole section: over 100 entries, every verse matches the mushaf', () =
     assert.ok(x.v.every(v => v.pg >= 1 && v.pg <= 604), `${x.id}: page`);
     if (x.level === 'khilaf') assert.ok(x.note, `${x.id}: contested entries explain the disagreement`);
   }
+});
+
+test('the film «كل شيء زوجين»: every verse piece comes from the mushaf text, whole words, no stray pause marks', () => {
+  const f = buildFilm(root);
+  assert.ok(f && f.scenes.length >= 10, 'film has its scenes');
+  const all = [f.open, ...f.scenes, f.end].flatMap(x => x.v);
+  for (const v of all) {
+    assert.ok(v.t && v.ref, 'verse text and reference');
+    assert.ok(!/^[ۖ-ۭ]|[ۖ-ۭ]$/.test(v.t), 'no pause mark at an edge: ' + v.t);
+  }
+  const simple = JSON.parse(fs.readFileSync(path.join(root, 'data/quran-simple.json'), 'utf8'));
+  assert.strictEqual(f.end.v[0].t, simple[51][48], 'the film ends on all of الذاريات ٤٩');
+  assert.match(f.end.v[0].ref, /الذاريات/);
 });

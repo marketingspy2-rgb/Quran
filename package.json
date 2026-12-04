@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --no-warnings --test test/story.test.mjs test/worker.test.mjs test/wonders.test.mjs test/tadabbur.test.mjs test/prophets.test.mjs test/words.test.mjs test/lataif.test.mjs test/extra.test.mjs test/teacher.test.mjs test/class.test.mjs test/share.test.mjs",
+    "test": "node --no-warnings --test test/story.test.mjs test/worker.test.mjs test/wonders.test.mjs test/tadabbur.test.mjs test/prophets.test.mjs test/words.test.mjs test/lataif.test.mjs test/extra.test.mjs test/teacher.test.mjs test/class.test.mjs test/share.test.mjs test/platform.test.mjs test/admin.test.mjs test/langs.test.mjs",
     "e2e": "node scripts/build.mjs && node test/e2e.cjs dist",
     "icons": "node scripts/make-icons.cjs",
     "build:en": "node scripts/build.mjs --lang en",
-    "build:all": "node scripts/build.mjs && node scripts/build.mjs --lang en"
+    "build:all": "node scripts/build-all.mjs"
   }
 }

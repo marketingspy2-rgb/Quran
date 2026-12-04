@@ -42,11 +42,13 @@ export const KEEP6 = { wuud: ['shart', 'wad', 'who', 'amal'] };
 const FORMS = ['wad', 'shart', 'khabar', 'bushra'], DAR = ['d', 'a', 'da'];
 const SIDE = new Set(SIDES6.map(x => x[0]));
 const latin = t => process.env.QISAS_LANG !== 'en' && /[A-Za-z]/.test(t);
-const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= b;
+// English runs longer than Arabic: the English edition allows 1.75 times the length.
+const room = b => process.env.QISAS_LANG === 'en' ? Math.round(b * 1.75) : b;
+const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 
 export function checkWave6(id, e, q, all, err) {
   if (id !== 'wuud') return {};
-  if (typeof e.shart !== 'string' || e.shart.length > 90) err(`${e.id}: shart is the condition in 0-90 chars ("" when there is none)`);
+  if (typeof e.shart !== 'string' || e.shart.length > room(90)) err(`${e.id}: shart is the condition in 0-90 chars ("" when there is none)`);
   if (!len(e.wad, 4, 80)) err(`${e.id}: wad is the promise in 4-80 chars`);
   if (!len(e.who, 2, 60)) err(`${e.id}: who is who the promise is for, 2-60 chars`);
   if (e.group !== 'fahm' && !(Array.isArray(e.amal) && e.amal.length >= 2 && e.amal.length <= 3 && e.amal.every(x => len(x, 10, 160)))) err(`${e.id}: amal is 2-3 small things to do (10-160 chars each)`);

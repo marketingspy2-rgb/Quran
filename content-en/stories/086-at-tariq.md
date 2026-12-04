@@ -4,7 +4,9 @@
 
 A story about a light that pierces the darkness.
 
-In Al-A'la (The Most High) you heard that Allah {{87:7|knows what is declared and what is hidden}}. This surah takes "what is hidden" and shows you what will happen to it on the Day of Resurrection. Al-Biqa'i says that At-Tariq stated the meaning "in brief," and Al-A'la "explained it... in detail." In other words, you've read the explanation, and now you'll hear the root.
+This surah tells you that everything hidden in your chest will be laid bare on the Day of Resurrection.
+
+If you've just read the story of Al-A'la (The Most High), you heard there that Allah {{87:7|knows what is declared and what is hidden}}. This surah takes "what is hidden" and shows you what will happen to it. Al-Biqa'i says that At-Tariq stated the meaning "in brief," and Al-A'la "explained it... in detail." In other words, you've read the explanation, and now you'll hear the root.
 
 And before we begin, picture this scene. Ibn 'Ashur reports from the Musnad of Ahmad a narration from a man named Khalid al-'Adwani, who says he saw the Prophet ﷺ in Ta'if, among the tribe of Thaqif. The Prophet had gone to them to ask them to support him, after the people of Makkah had made life hard for him. He was standing, leaning on a staff, reciting {{86:1|By the sky and the night comer}} until he finished it. And Khalid says: "I took it in during the Jahiliyyah, then I recited it in Islam." The Jahiliyyah is the time of ignorance before Islam. In other words, he memorized it while he was a disbeliever, and later became Muslim. And Thaqif did not support the Prophet that day. So keep this picture in your mind as you read.
 
@@ -79,8 +81,7 @@ But first: if your secrets were uncovered in front of people today, what is the 
 - "There is no soul but that an angel has been assigned to it," and the reason for the name: al-Muyassar.
 - "He disliked a man coming to his family *turuqan*": Sahih al-Bukhari (5243), and with the wording "he forbade": Sahih Muslim (715).
 - The report of Khalid al-'Adwani: narrated by Ahmad (al-Musnad 4/335), via Ibn Kathir and Ibn 'Ashur. Its chain includes 'Abd al-Rahman ibn Khalid ibn Abi Jabal, of whom al-Haythami said: Ibn Abi Hatim mentioned him and no one criticized him, and the rest of its narrators are trustworthy.
-- Reciting Al-Buruj and At-Tariq in the 'Isha' prayer: narrated by Ahmad from Abu Hurayrah. (Its grading needs confirming.)
+- Reciting Al-Buruj and At-Tariq in the 'Isha' prayer: narrated by Ahmad from Abu Hurayrah.
 - That Thaqif did not support him that day and later became Muslim: well known in the sirah (the Prophet's biography), needs documenting.
-- The contrast of the piercing light with the uncovering of secrets and the cracking of the earth, and the link to At-Tin: an editorial note, needs review.
 
 </details>

@@ -24,8 +24,6 @@ And remember what we said at the start of the first episode? Al-Biqa'i says the 
 
 Compare: the criminal on the Day of Resurrection has his head hanging, against his will. And the believer in this world has his head on the ground, by his own will. Whoever truly prostrates to Allah today will not hang his head tomorrow. And in al-Bukhari it is reported that the believers will prostrate to Allah on the Day of Resurrection, and whoever used to prostrate in this world "for show and reputation" will want to prostrate with them, "and his back will become a single plate," meaning it won't bend.
 
-(Note: the contrast between "hanging their heads" and "fall down in prostration" is the writer's reflection. An editorial note that needs review.)
-
 ## The bed that can't hold them
 
 {{32:16|They arise from [their] beds; they supplicate their Lord in fear and aspiration, and from what We have provided them, they spend}}
@@ -122,7 +120,7 @@ But pay attention to the end of the ayah: {{32:21|that perhaps they will repent}
 
 The ayah is about those who deny: Allah makes them taste some punishment in this world before the greater punishment, so that perhaps they will come back. And the lesson is for all of us: a calamity is a message and a chance to come back, and for the believer it is an expiation. He ﷺ said: "No fatigue or illness befalls a Muslim... except that Allah expiates some of his sins by it" (al-Bukhari).
 
-(Note: the early generations (the Salaf) have several views about "the nearer punishment": the calamities of this world, the legal punishments, the punishment of the grave, and what befell Quraysh on the day of Badr. An editorial note that needs review.)
+(the early generations (the Salaf) have several views about "the nearer punishment": the calamities of this world, the legal punishments, the punishment of the grave, and what befell Quraysh on the day of Badr.)
 
 {{32:22|And who is more unjust than one who is reminded of the verses of his Lord; then he turns away from them? Indeed We, from the criminals, will take retribution}}
 
@@ -229,6 +227,5 @@ And Luqman, as we'll see, is a wise man teaching his son. And the first lesson o
 - The hadith of Mu'adh: "O Prophet of Allah, tell me of a deed that will enter me into Paradise and keep me far from the Fire," "You have asked about something great, and it is easy for the one for whom Allah makes it easy," "Shall I not guide you to the doors of good? Fasting is a shield, charity puts out sin, and a man's prayer in the depth of the night," "Shall I not tell you of the head of the matter, its pillar, and the peak of its hump?", "The head of the matter is Islam, its pillar is the prayer, and the peak of its hump is jihad in the way of Allah," "Restrain this," and "Is there anything that topples people into the Fire on their faces, or he said, on their noses, other than the harvest of their tongues?" (Ahmad and al-Tirmidhi, who said: hasan sahih): reported by Ibn Kathir.
 - The hadith qudsi "Allah the Exalted said: I have prepared for My righteous servants what no eye has seen, no ear has heard, and has never occurred to a human heart" and "So recite, if you wish" (al-Bukhari and Muslim), the saying of Ibn 'Abbas about the nearer punishment, the saying of 'Ali "Patience is to faith what the head is to the body," the saying of Sufyan "When they took hold of the head of the matter, they became heads," and his own explanation of the polytheists' question, "We see you and your companions only hiding, afraid and humiliated!": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - Ayahs from other surahs: "speak words of appropriate justice" (Al-Ahzab 70), "Indeed, Allah [alone] has knowledge of the Hour" (Luqman 34), "Be grateful to Allah" (Luqman 12), "and be patient over what befalls you" (Luqman 17).
-- Editorial notes that need checking: the contrast between hanging the head and prostrating; the views of the Salaf on the nearer punishment; the wording of the hadith of Mu'adh (some of it from al-Tabari's narration).
 
 </details>

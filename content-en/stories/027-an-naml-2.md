@@ -60,8 +60,6 @@ An ant. She knows the Prophet's name. And she thinks well of him. And this while
 
 And do you remember al-Biqa'i saying that the aim of the surah is knowledge and wisdom, and that the clearest thing pointing to it is "the fine management the ants have"? This is it.
 
-(Note: dividing the ant's speech into a call, an order, a reason and an excuse is a personal reflection, and some scholars of rhetoric (*balaghah*) mention it. An editorial note that needs review.)
-
 ## He smiled, amused
 
 {{27:19|So [Solomon] smiled, amused at her speech, and said, "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants}}
@@ -139,15 +137,11 @@ And the hoopoe didn't stop at the news. He was upset for the sake of *tawhid* (w
 
 And maybe this is why the hoopoe in particular said "what is hidden"? Because it's a bird that digs in the ground, searching for hidden things. So he described Allah by the thing he understood.
 
-(Note: linking the hoopoe's nature to his describing Allah as bringing forth what is hidden is a personal reflection, and some scholars of tafsir mention it. An editorial note that needs review.)
-
 {{27:26|Allah - there is no deity except Him, Lord of the Great Throne}}.
 
 And notice: the hoopoe said about Bilqis, the queen of Sheba, {{27:23|and she has a great throne}}. And straight after that he said about Allah {{27:26|Lord of the Great Throne}}.
 
 As if he's saying: her throne is great? Allah is the Lord of the truly Great Throne.
-
-(Note: the contrast between Bilqis's throne and the Great Throne is a personal reflection. An editorial note that needs review.)
 
 ## The letter
 
@@ -195,6 +189,5 @@ In the next episode you'll see a very clever queen. She'll consult her people, s
 - Explaining *muslimin* as "believing in the oneness of Allah": the view of Ibn 'Abbas.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
 - Al-Biqa'i's words on the aim of the surah were given in Episode 1.
-- Editorial notes that need review: dividing the ant's speech; linking the hoopoe's nature to "what is hidden"; the contrast between Bilqis's throne and the Great Throne.
 
 </details>

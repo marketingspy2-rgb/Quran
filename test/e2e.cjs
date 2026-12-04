@@ -34,12 +34,16 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Home: starts with الناس
   await page.waitForSelector('#home:not([hidden])');
   await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الناس');
-  assert.ok(await page.$$eval('#shelves .card', l => l.length) > 20, 'shelves are filled');
+  // a new reader gets the seven-day path instead of shelves
+  assert.strictEqual(await page.$$eval('#shelves .path7-l li', l => l.length), 7, 'the seven-day path');
+  assert.ok(await page.$('#home .home-more a[href="#sections"]'), 'one link to the sections');
   await shot(page, '2-home');
 
   // Library lists every story, search works
   await page.click('#tabs a[data-tab="library"]');
   await page.waitForSelector('#library:not([hidden])');
+  assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 24, 'the library opens on the first surahs');
+  await page.click('#libMore');
   assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 114, 'every surah in the library');
   await page.fill('#q', 'فجر');
   assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 1, 'search finds الفجر');
@@ -63,7 +67,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
   await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الفلق');
-  assert.match(await page.textContent('#journeyMini'), /خلصت ١ من ١١٤/);
+  assert.strictEqual(await page.$$eval('#shelves .path7-l li.done', l => l.length), 2, 'الناس and الفلق are ticked on the path');
 
   // Journey shows every surah, الناس done
   await page.goto(base + '#journey');
@@ -176,7 +180,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await rp.click('#rBody .n');
   await rp.waitForSelector('#gSheet:not([hidden])');
   assert.strictEqual(await rp.textContent('#gText'), 'شرح تجريبي للعبارة.');
-  assert.strictEqual(await rp.textContent('#gRef'), 'شرح إضافي · مسودة');
+  assert.strictEqual(await rp.textContent('#gRef'), 'شرح إضافي');
   assert.strictEqual(await rp.textContent('#gSrc'), 'تجربة');
   assert.ok(await rp.isHidden('#gEdit'), 'readers cannot edit');
   const hacked = await rp.evaluate(() => fetch('api/notes/abcdefgh', { method: 'DELETE' }).then(r => r.status));
@@ -296,8 +300,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await reader.close();
 
   // Prophets section: its own tab, timeline, map, a story across the mushaf, verses pasted from the mushaf text
-  await page.goto(base + '#home'); await page.waitForSelector('.p-new');
-  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#prophets"]');
+  await page.goto(base + '#home'); await page.waitForSelector('#home:not([hidden])');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#sections/qisas"]'); await page.click('#sections a[href="#prophets"]');
   await page.waitForSelector('#pTlCard .tl-card');
   assert.ok(await page.locator('#pTl .tl-node').count() >= 20, 'timeline has the prophets');
   await page.click('#pTl .tl-node[data-id="nuh"]');
@@ -325,20 +329,27 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   }
 
   // No horizontal scroll at phone width
-  for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth']) {
+  for (const h of ['#home', '#an-naba-2', '#wonders', '#wonders/c/furuq', '#wonders/matar-ghayth', '#wonders/azwaj']) {
     await page.goto(base + h); await page.waitForTimeout(300);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll on ' + h);
   }
 
   // Offline: once the service worker is in, stories open without network
   // «عجائب القرآن»: the section, a category, one entry, the quiz
-  await page.goto(base + '#home');
-  await page.waitForSelector('#wnWHomeCard .jm-t');
-  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#wonders"]');
+  await page.goto(base + '#home'); await page.waitForSelector('#home:not([hidden])');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#sections/asrar"]'); await page.click('#sections a[href="#wonders"]');
   await page.waitForSelector('#wonders:not([hidden]) .wn-cat');
   assert.strictEqual(await page.$$eval('#wonders .wn-cat', l => l.length), 9, 'nine categories');
   assert.ok(await page.$eval('#tabs', el => !el.classList.contains('away')), 'tab bar stays on the section home');
   await shot(page, '11-wonders-home');
+  // the film «كل شيء زوجين»: opens from its card, plays by itself, pauses on tap
+  await page.click('#wonders .wn-fcard');
+  await page.waitForSelector('#wnFStage .wn-fcap.in');
+  const firstPair = await page.$eval('#wnFA', el => el.textContent);
+  await page.waitForFunction(a => document.getElementById('wnFA').textContent !== a, firstPair, { timeout: 8000 });
+  await page.click('#wnFStage'); assert.ok(await page.$eval('#wnFStage', el => el.classList.contains('paused')), 'tap pauses the film');
+  await shot(page, '11b-wonders-film');
+  await page.goto(base + '#wonders'); await page.waitForSelector('#wonders .wn-cat');
   await page.fill('#wnWq', 'غيث');
   await page.waitForSelector('#wnWFound .wn-row');
   await page.fill('#wnWq', '');
@@ -422,7 +433,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // Daily tadabbur: today's verse, the action, the private note, finishing the day, journeys, journal, year map
   await page.emulateMedia({ colorScheme: 'light' });
   await page.goto(base + '#home'); await page.waitForSelector('#tdHome .td-home-t');
-  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#tadabbur"]');
+  await page.click('#tabs a[data-tab="sections"]'); await page.click('#sections a[href="#sections/yawm"]'); await page.click('#sections a[href="#tadabbur"]');
   await page.waitForSelector('#tadabbur:not([hidden]) .td-hero');
   await shot(page, '7-tadabbur-today');
   await page.click('.td-hero');
@@ -460,17 +471,17 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#tadabbur/d/2'); await page.waitForSelector('#tdDone');
   await ctx.setOffline(false);
   // لطائف القرآن: home card, kinds, a note with its source, saving, a mushaf page, the link from a story cover
-  await page.goto(base + '#home');
-  await page.waitForSelector('#ltHome .lt-home-t');
-  await page.goto(base + '#sections'); await page.waitForSelector('#sections a[href="#lataif"]');
+  await page.goto(base + '#sections'); await page.waitForSelector('#secGrid .door');
   const ulumIds = [...fs.readFileSync(path.join(__dirname, '..', 'scripts', 'ulum.mjs'), 'utf8').matchAll(/\{ id: '([a-z]+)', t:/g)].map(m => m[1]);
   const newFiles = fs.readdirSync(path.join(dir, 'extra')).filter(f => f.endsWith('.json') && !f.includes('-')).map(f => f.slice(0, -5));
   const ulumHave = newFiles.filter(x => ulumIds.includes(x));
   const hubNew = newFiles.length - ulumHave.length + (ulumHave.length ? 1 : 0);
-  assert.strictEqual(await page.$$eval('#secGrid .sec-card', l => l.length), 7 + hubNew, 'the five first sections, teacher mode, ركن الصغار, and every new one on the hub (the sciences of the Quran as one card)');
-  assert.ok(await page.$$eval('#secGrid .sec-shelf', l => l.length) >= 3, 'the hub is split into shelves');
-  await page.goto(base + '#home'); await page.waitForSelector('#ltHome .lt-home-t');
-  await page.click('#ltHome');
+  assert.strictEqual(await page.$$eval('#secGrid .door', l => l.length), 6, 'six doors');
+  const doorNames = await page.$$eval('#secGrid .door-names', l => l.map(x => x.textContent.split(' · ')).flat());
+  assert.strictEqual(doorNames.length, 7 + hubNew, 'the five first sections, teacher mode, ركن الصغار, and every new one (the sciences of the Quran as one) each behind one door');
+  assert.strictEqual(new Set(doorNames).size, doorNames.length, 'no section behind two doors');
+  await page.click('#secGrid a[href="#sections/asrar"]'); await page.waitForSelector('#secGrid .sec-card');
+  await page.click('#secGrid a[href="#lataif"]');
   await page.waitForSelector('#lataif .lt-today');
   assert.ok(await page.$$eval('#lataif .lt-type', l => l.length) >= 8, 'at least the eight first kinds of notes');
   await shot(page, '20-lataif');
@@ -562,6 +573,55 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.ok(m > 0 && m <= n, 'the «وعد» switch filters the inventory'); await shot(page, '37-wuud-jard');
     await page.goto(base + '#wuud/m'); await page.waitForSelector('#extra .wd-m');
   }
+  // خطوات الشيطان: the enemy's file and the staircase, an entry with «وين تشوفها اليوم» and «سكّر الباب», the inventory filters
+  if (extraIds.includes('khutuwat')) {
+    await page.goto(base + '#khutuwat'); await page.waitForSelector('#extra .kh-file dl a');
+    assert.ok(await page.$('#extra .kh-stairs .kh-step'), 'his tools show as a staircase');
+    await shot(page, '38-khutuwat-home');
+    await page.click('#extra .kh-stairs a.kh-step'); await page.waitForSelector('#extra .kh-alan');
+    assert.ok(await page.$('#extra .kh-ilaj input'), 'an entry has small steps that close the door');
+    await shot(page, '39-khutuwat-entry');
+    if (await page.$('#extra a[href="#khutuwat/j"]')) {
+      await page.goto(base + '#khutuwat/j'); await page.waitForSelector('#extra .kh-v');
+      const n = await page.$$eval('#extra .kh-v', l => l.length);
+      await page.click('#extra .kh-tags button[data-side="khutuwat"]'); await page.waitForSelector('#extra .kh-chips button');
+      await page.click('#extra .kh-chips button'); await page.waitForTimeout(200);
+      const m = await page.$$eval('#extra .kh-v', l => l.length);
+      assert.ok(m > 0 && m <= n, 'a side and a tool filter the inventory'); await shot(page, '40-khutuwat-jard');
+      await page.goto(base + '#khutuwat/m'); await page.waitForSelector('#extra .kh-m');
+    }
+  }
+  // الرد على الشبهات: the four steps, the questioner chips, an entry with the doubt, «فكّر» and «إذا سألك أحد», every doubt
+  if (extraIds.includes('shubuhat')) {
+    await page.goto(base + '#shubuhat'); await page.waitForSelector('#extra .sh-steps li');
+    const all = await page.$$eval('#extra .sh-card:not([hidden])', l => l.length);
+    if (await page.$('#extra .sh-pick button[data-w="nasrani"]')) { await page.click('#extra .sh-pick button[data-w="nasrani"]');
+      const some = await page.$$eval('#extra .sh-card:not([hidden])', l => l.length); assert.ok(some > 0 && some < all, 'a questioner chip narrows the shelves'); await page.click('#extra .sh-pick button[data-w=""]'); }
+    await shot(page, '41-shubuhat-home');
+    await page.click('#extra .sh-shelf[data-g="dakhil"] a.sh-card'); await page.waitForSelector('#extra .sh-qawl');
+    assert.ok(await page.$('#extra .sh-fakkir') && await page.$('#extra .sh-jawab'), 'an entry has «فكّر» and «إذا سألك أحد»');
+    await shot(page, '42-shubuhat-entry');
+    {
+      await page.goto(base + '#shubuhat/j'); await page.waitForSelector('#extra .sh-row');
+      await page.fill('#shQ', 'الصلاة'); await page.waitForTimeout(300);
+      assert.ok(await page.$$eval('#extra .sh-row', l => l.length) > 0, 'a word finds a doubt'); await shot(page, '43-shubuhat-jard');
+    }
+  }
+  // من كل مثل: the count and the elements on the home, an entry with «الصورة والمعنى», the inventory by element and by surah
+  if (extraIds.includes('mathal')) {
+    await page.goto(base + '#mathal'); await page.waitForSelector('#extra .mt-card');
+    if (await page.$('#extra .mt-els-grid a')) {
+      await shot(page, '44-mathal-home');
+      await page.click('#extra .mt-els-grid a'); await page.waitForSelector('#extra .mt-v');
+      assert.ok(await page.$$eval('#extra .mt-v', l => l.length) > 0, 'an element opens its parables');
+      await page.goto(base + '#mathal/s/2'); await page.waitForSelector('#extra .mt-v');
+      await page.goto(base + '#mathal/m'); await page.waitForSelector('#extra .mt-m');
+    }
+    await page.goto(base + '#mathal'); await page.waitForSelector('#extra .mt-card');
+    await page.click('#extra .mt-card'); await page.waitForSelector('#extra .x-body');
+    if (await page.$('#extra .mt-tab')) await shot(page, '45-mathal-entry');
+    if (await page.$('#mtGo')) { await page.click('#mtGo'); await page.waitForTimeout(1500); assert.ok(await page.$eval('#mtCap', c => c.classList.contains('on')), 'the film plays with its caption'); }
+  }
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
   if (extraIds.includes('places')) {
     await page.goto(base + '#places'); await page.waitForSelector('#xMap .x-pin');
@@ -579,7 +639,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 
   // علوم القرآن: the hub of the sciences and the interactive pieces
   if (ulumHave.length) {
-    await page.goto(base + '#sections'); await page.click('#secGrid a[href="#ulum"]');
+    await page.goto(base + '#sections/ulum'); await page.click('#secGrid a[href="#ulum"]');
     await page.waitForSelector('#extra .u-tile');
     assert.strictEqual(await page.$$eval('#extra .u-tile', l => l.length), ulumHave.length, 'one tile per science with content');
     await shot(page, '40-ulum-hub');
@@ -609,6 +669,43 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     }
   }
 
+  // «احفظها صور»: a story and a section entry become ordered carousels: cover first, every slide drawn, no app name on them
+  for (const r of ['al-fil', 'mawqif/e/huzn']) {
+    // a story's button sits at its end (beside «شارك القصة»); other screens have it under the title
+    const btn = r === 'al-fil' ? '#saveImgs' : '.cr-btn';
+    await page.goto(base + '#' + r); await page.waitForSelector(r === 'al-fil' ? '#rBody p' : '.cr-btn');
+    await page.click(btn); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    const n = await page.locator('#crStrip img').count();
+    assert.ok(n >= 3, r + ': carousel has its slides (' + n + ')');
+    await shot(page, '49-carousel-' + r.replace(/\W/g, '-'));
+    await page.click('[data-ca="close"]');
+  }
+  // «هويتي»: a visitor's logo, name and colours go on the carousel and the cards, and stay on this device only
+  {
+    const LOGO = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAFB0lEQVR42u3dy1EsMRBE0WkFJrDGEYIlZmAdZrAkcIQ1PoADfAYYqT461wCCJ9WdzOp+wOkEAAAAAABScDiCdbw+3r5f6mvdPLy4O4LsLQF5CEIG0hCEEIQhCCnIQhBSkIUgpABZCEIMohCEFGQhCDGIQhBiEIUgxCAKQYhBlDIMcsD5b5AgxJAmBCEGUVQscqhdBCEHSVQsB43qlWuQA+6xgSDkIImKRQyVS4KQA3XueTg0uO9igpCDJHaQTeW4e7r+99d4vn+zk+woSCc5LiHCzuJkkeQgR10huguTQZKDHL2k6CZLtCQHOfpK0UWWSEkOcuwhRXVZoiQ5yLGnGBVFiZDkIMfeYlQTZbUkBzmIUU2UlZIc5CBGRVFWSTLIQY6K57Nqnq5cPM49q+7/xSUsQbKlBzl6nNuKuTp2koMYPXeTmfvIIAeqn+fMORsuE841oGJlSA9i7FW5ZlStQQ50Oe8ZczfIAZJstIOQw/mnFSQ6PchBkkvP4XApcB8LBIlMD3KQZNY8DnKAJE0rFjncU/qKFZUe5CDJivkcrg6YJIj0QPcUGQ4Z7m+CIBHpQQ6SrJ5XOwhwaUGkB3ZJkeEw4V5VLGCNIKvrlfSQIpE1azg8uOcLCeKPa6IDv5njtAkiPaSIJR3osqSvrFfSQ4pkqVkSBKgkiPSQIuUE8fQKHTlnrlMliPRAtjmwgwD/EUS9ws41K02CqFfIOA8qFkAQYIIgq/YP9QqRc/HdnEsQQMUCigqiXiHzfEgQ4C+CeEGInfhq3iUIkLVi2T+QfU4kCEAQgCAAQYBwQTzixY58NvdhCeIJFirMi4oFEAQgCEAQgCAAQQCCAAQBCAIQBABBAIIABAEIAhAEIAhAkLN4vn9z+kg/L58KcvPwcrgS7MZnc69iAXYQgCAAQYBtBPEkC9nnRIIAfxHEo17sxFfzLkGAzBXLHoLM8yFBAIIAEwRZtairWYici+/mXIIAKhZQXBA1Cxnn4UdBvDBEZ36abxULqCKImoVsc3CWIGoWdqxXKSuWFJEeKhbQbQdZWbOkiPTIUK8kCFBVECkiPcoJ4mkWOvCbOU5dsaSI9ChXsVanCEnIEZUelnSggyBSRHqUEiRiWScJOVbXKxULmCWIFEH39CiZICQhR5klPerFIUnIsWpO7SDATEGkCLqmR/kEIYl7Sp8gkSlCEnLMnsuR6ZshCTmyzeNwGXAfiwSJ/nkRkpDj0nM4XA6c/0JBMvzUIUn2PfdLz9+o8E2ShBxRczd1kF8fb98zXN7d07UJbv5BNOtDebhEONcgQTL9FhSS9D3PmXO2ZICzVC2Vq98HzewP4dHhHyFNyDGLq90vW5r4QEmxpGf9rYzSpOb5rJqn5UObbR+xm9T74Fj5YRvyqZ5Zkt1FyZ6oq5tIWO3JLsluolSomhE1PXQvqCBJd1Gq7GBRO2z44lxFkk6yVHswEfmAJ8WTpWqSVJSl6tO66KefaR69VpUksyzVH2FneDWQ6t1EdUmihen0TifLe7N0L+86STJLnO4vNzO9VE75dru7JKghx+mU9OdB/LFQchCEJChw38OhwT0X20HsJcSQINKEHAUYDhXusUHFUrmIIUGkCTkI4tDJUYc2A6ZyEYMgRCGGiuVynL8EkSbEIAhRiEEQohCDIETBnjve9gstWUhBEKIQgyBkIQVByEIKgpCFFAQhDCEIQhoyEAQB8pAAAAAAAPrxAdWywWjT3ZYDAAAAAElFTkSuQmCC', 'base64');
+    await page.goto(base + '#al-fil'); await page.waitForSelector('#rBody p');
+    await page.click('#saveImgs'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    await page.click('#crSheet .hw > summary');
+    await page.setInputFiles('#crSheet input[data-hw-file]', { name: 'logo.png', mimeType: 'image/png', buffer: LOGO });
+    await page.waitForSelector('#crSheet .hw-prev img');
+    await page.fill('#hwHandle', '@test.account'); await page.press('#hwHandle', 'Enter');
+    await page.waitForSelector('#crSheet [data-hw-pal="3"]'); await page.click('#crSheet [data-hw-pal="3"]');
+    await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    const hw = await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-hawiya')));
+    assert.ok(hw.on && hw.logo.startsWith('data:image/png') && hw.handle === '@test.account' && hw.pal, 'identity saved on the device');
+    assert.ok(await page.locator('#crStrip img').count() >= 3, 'carousel redrawn with the identity');
+    await shot(page, '49-hawiya-carousel');
+    await page.click('[data-ca="close"]');
+    await page.goto(base + '#ad-duha'); await page.waitForSelector('#rBody .sh-mk');
+    await page.click('#rBody .sh-mk'); await page.waitForSelector('#shPrev canvas', { timeout: 30000 });
+    await page.waitForSelector('#shSheet [data-hw-pos="tl"]', { state: 'attached' });
+    await page.evaluate(() => document.querySelector('#shSheet .hw').open = true);
+    await page.click('#shSheet [data-hw-pos="tl"]'); await page.waitForSelector('#shPrev canvas');
+    await shot(page, '49-hawiya-card');
+    await page.click('#shSheet [data-hw-on="0"]');
+    assert.strictEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('qisas-hawiya')).on), false, 'identity can be turned off');
+    await page.keyboard.press('Escape');
+  }
   // Visitor journey: today's session, the notebook and the map
   await page.goto(base + '#jalsa'); await page.waitForSelector('#rihla .rh-fig');
   await shot(page, '50-jalsa');
@@ -659,6 +756,44 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await lp.fill('input[name=password]', 'test-pass'); await lp.click('button');
   await lp.waitForSelector('#start:not([hidden])');
   await lc.close(); locked.close();
+
+  // From the Codex review (2026-12-01): keyboard, search and language fixes, on a desktop-sized screen too
+  {
+    const dc = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const dp = await dc.newPage();
+    dp.on('pageerror', e => errors.push(e.message));
+    await dp.goto(base + '#ad-duha'); await dp.waitForSelector('#rBody p');
+    // settings: focus goes in, Tab stays inside, Esc brings it back to «Aa»
+    await dp.focus('#aa'); await dp.keyboard.press('Enter');
+    await dp.waitForSelector('#sheet:not([hidden])');
+    assert.strictEqual(await dp.evaluate(() => document.activeElement.id), 'sheetX', 'focus moves into the settings');
+    for (let i = 0; i < 12; i++) await dp.keyboard.press('Tab');
+    assert.ok(await dp.evaluate(() => document.getElementById('sheet').contains(document.activeElement)), 'Tab stays inside the settings');
+    await dp.keyboard.press('Escape');
+    assert.strictEqual(await dp.evaluate(() => document.activeElement.id), 'aa', 'focus returns to Aa');
+    // the language switch keeps the story
+    await dp.click('#aa'); await dp.click('#sheet .lang-sw');
+    await dp.waitForURL(/\/en\/index\.html#ad-duha$/); await dp.waitForSelector('#rBody p');
+    assert.strictEqual(await dp.evaluate(() => document.documentElement.lang), 'en');
+    // "/en/" itself is the English edition
+    await dp.goto(base + '/en/'); await dp.waitForSelector('#home:not([hidden]), #start:not([hidden])');
+    assert.strictEqual(await dp.evaluate(() => document.documentElement.lang), 'en', '/en/ serves English');
+    // English API calls reach the server and get JSON
+    assert.strictEqual(await dp.evaluate(() => fetch('/api/notes').then(r => r.headers.get('Content-Type'))).then(t => /json/.test(t)), true);
+    // a filter chip keeps the keyboard focus; clearing the search leaves no old results behind
+    await dp.goto(base + '#library'); await dp.waitForSelector('#chips .chip');
+    await dp.focus('#chips .chip:nth-child(2)'); await dp.keyboard.press('Enter');
+    assert.ok(await dp.evaluate(() => document.activeElement.classList.contains('chip')), 'focus stays on the chip');
+    await dp.fill('#q', 'موسى'); await dp.fill('#q', ''); await dp.waitForTimeout(800);
+    assert.strictEqual(await dp.$$eval('#qAll .qa-row', l => l.length), 0, 'no results for an empty box');
+    await dc.close();
+  }
+  // Phones: a long episode has its contents folded under the title
+  await page.goto(base + '#al-baqarah-1'); await page.waitForSelector('#rBody p');
+  if (await page.$$eval('#rBody h2, #rBody h3', l => l.length) >= 3) {
+    await page.click('#tocM summary');
+    assert.ok(await page.$eval('#tocM a', a => a.offsetParent !== null), 'phone contents list opens');
+  }
 
   const real = errors.filter(e => !/net::ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e));
   assert.deepStrictEqual(real, [], 'no page errors');

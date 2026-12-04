@@ -164,7 +164,7 @@ Notice how he repeated the word "ways" (*asbab*) twice. As if he were speaking i
 
 And he himself says: {{40:37|but indeed, I think he is a liar}}. In other words, Moses is a liar, but let me just make sure! A complete piece of theatre.
 
-Al-Sa'di says that Pharaoh understood from Moses that Allah is above the heavens, and that's why he wanted to build the tower. (This is one of the places the people of the Sunnah cite as proof of Allah's being above His creation, and the wording needs review.)
+Al-Sa'di says that Pharaoh understood from Moses that Allah is above the heavens, and that's why he wanted to build the tower.
 
 And {{40:37|And thus was made attractive to Pharaoh the evil of his deed}}. In other words, he began to see the ugly as beautiful. And al-Sa'di says Satan (Shaytan) kept making it attractive to him "until he saw it as good."
 
@@ -218,8 +218,6 @@ Al-Sa'di says: "I turn to Him for refuge, I hold fast to Him, and I lay all my a
 
 {{40:45|So Allah protected him}}. Remember the angels' prayer in the last episode? {{40:9|And protect them from the evil consequences}}. And now: {{40:45|So Allah protected him from the evils they plotted}}. The same word. This man was one of those the angels pray for.
 
-(The link between {{40:9|protect them from the evil consequences}} and {{40:45|So Allah protected him from the evils they plotted}} is an editorial note that needs review.)
-
 {{40:46|The Fire, they are exposed to it morning and evening. And the Day the Hour appears [it will be said], "Make the people of Pharaoh enter the severest punishment}}
 
 Look closely. {{40:46|they are exposed to it morning and evening}}. That is, in the morning and the evening. And then: {{40:46|And the Day the Hour appears}}. In other words, this exposure comes before the Day of Resurrection.
@@ -272,6 +270,5 @@ In the next episode, the last of Ghafir, we'll hear Allah say: {{40:60|Call upon
 - "with their hearts and their bodies, a traveling of looking, taking lessons, and reflecting on the ruins," the rule of tying a ruling to a general description in "But the plan of the disbelievers," "This is one of the most astonishing things there could be! That the worst of creation should be warning people against following the best of creation," linking Pharaoh's words to "So he bluffed his people," the comparison with Abu Talib, "This shows how sound his mind was, and how subtly he defended Moses...," "This shows how well he called them, since he made the matter something shared between himself and them," Pharaoh telling the truth in half of his sentence and lying in the other half, "without despairing of their guidance, as is the way of those who call to Allah the Exalted," the callings of the Day of Calling, "This is a description that always applies to everyone who disputes concerning the signs of Allah...," "until he saw it as good," "They are given their reward without limit and without counting," and "I turn to Him for refuge, I hold fast to Him, and I lay all my affairs before Him": al-Sa'di.
 - The hadith "The best jihad is a word of justice in front of an unjust ruler," and the story of Abu Bakr (may Allah be pleased with him) when the Prophet ﷺ was choked by the Ka'bah (reported by al-Bukhari): Ibn Kathir.
 - "This ayah is a foundation for affirming the punishment of the grave": al-Tafsir al-Muyassar.
-- Editorial notes that need review: the three (power, administration, and wealth); the significance of "some" in "there will strike you some of what he promises you"; throwing the phrase "the way of right conduct" back at Pharaoh; the link between "protect them from the evil consequences" and "So Allah protected him from the evils they plotted"; the place of Allah's being above in the ayah of the tower.
 
 </details>

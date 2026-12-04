@@ -20,7 +20,7 @@ People asked the Prophet ﷺ about him. And the answer: I will tell you *minhu*,
 
 Al-Sa'di says: "I will recite to you of his circumstances what will serve as a reminder and be a lesson; as for the rest of his circumstances, He did not recite them to them."
 
-And who exactly was he? There are many views. Ibn Kathir mentions that some people confused him with Alexander of Macedon, the Greek, whose minister was Aristotle, and he distinguishes between the two. (Identifying who Dhul-Qarnayn was is a matter of disagreement, and the more cautious course is not to be certain about it; an editorial note that needs checking.)
+And who exactly was he? There are many views. Ibn Kathir mentions that some people confused him with Alexander of Macedon, the Greek, whose minister was Aristotle, and he distinguishes between the two.
 
 It's the same lesson you saw with the number of the People of the Cave, and the name of the owner of the two gardens: take the lesson, and leave the details that won't benefit you.
 
@@ -134,9 +134,7 @@ And compare him with the owner of the two gardens. That man said: {{18:34|I am g
 
 They couldn't climb over it. And they couldn't bore through it.
 
-And notice something in the words. In Arabic, "unable" in the first half is *fa-ma-sta'u* (اسطاعوا), and "able" in the second half is *wa-ma-stata'u* (استطاعوا), the same verb with one extra letter, the *t*. The first is lighter, and the second is heavier. Climbing over is easier than boring through, so the lighter word came for it.
-
-(This is a well-known point of eloquence among the scholars of tafsir, explanation of the Qur'an, and it was not taken here from al-Sa'di; an editorial note that needs checking.)
+And notice something in the words. In Arabic, "unable" in the first half is *fa-ma-sta'u* (اسطاعوا), and "able" in the second half is *wa-ma-stata'u* (استطاعوا), the same verb with one extra letter, the *t*. The first is lighter, and the second is heavier. Many scholars of tafsir say the letter was dropped to make the word lighter, and some scholars reflected on it and said: climbing over is easier than boring through, so the lighter word came for it. And Allah knows best.
 
 ## This is a mercy from my Lord
 
@@ -285,7 +283,7 @@ And the four stories in the middle, each one is about a trial (*fitnah*):
 - Moses and al-Khidr: the trial of knowledge. Even the most knowledgeable of people has something he doesn't know.
 - Dhul-Qarnayn: the trial of power. He ruled the earth and said: {{18:98|This is a mercy from my Lord}}.
 
-(Dividing the four stories over four trials is a well-known view among contemporary writers, and it is not from al-Sa'di's text; an editorial note that needs checking.)
+(Dividing the four stories over four trials is a well-known view among contemporary writers, and it is not from al-Sa'di's text.)
 
 And al-Biqa'i said that the aim of the surah is "describing the Book as upright." And every story was explaining how this Book sets your life upright: in your religion, your wealth, your knowledge and your power.
 
@@ -317,8 +315,6 @@ Ta-Ha began: {{20:2|We have not sent down to you the Qur'an that you be distress
 
 So the Qur'an didn't come down to make you miserable. And it is made easy. And it is straight.
 
-(These threads between the surahs of the juz' are an editorial reflection; an editorial note that needs checking.)
-
 ## Before Al-Kahf
 
 We're reading the mushaf, the written copy of the Qur'an, from its end. So the surah before Al-Kahf is Al-Isra' (The Night Journey), and it is the start of the fifteenth juz'.
@@ -345,6 +341,5 @@ In the next episode, we begin Surah Al-Isra'. A journey in a single night, from 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and its link with Al-Isra': al-Biqa'i, Nazm al-Durar.
 - The hadith "Today an opening has been made in the barrier of Gog and Magog" (the two Sahihs), and distinguishing between Dhul-Qarnayn and Alexander of Macedon: Tafsir Ibn Kathir.
-- Editorial notes that need checking: who Dhul-Qarnayn was; the difference between *ista'u* and *istata'u*; dividing the stories over four trials; the threads of the sixteenth juz'.
 
 </details>

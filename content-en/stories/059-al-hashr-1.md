@@ -8,7 +8,7 @@ A simple question. But answer it honestly. If something big happened tomorrow, w
 
 This surah begins with a people whose answer was very clear: our fortresses. High walls, strong gates, and weapons. And they were sure that this was enough. And the surah tells you what happened to those fortresses.
 
-In Al-Mumtahanah (The Woman to Be Examined), the last thing we stopped at was the Ansar (the Helpers), the people of Madinah who opened their homes to the Emigrants (the Muhajirun, who had left Makkah for Madinah). And here, in Al-Hashr (The Gathering), you'll see the Ansar with your own eyes, and you'll see what they did with their homes. And opposite them, you'll see other people who did something completely different with their homes. And this whole surah, if you want to sum it up, is a story of houses: houses torn down by their owners' hands, and houses opened up by their owners' hands.
+Coming from the story of Al-Mumtahanah (The Woman to Be Examined)? The last thing we stopped at was the Ansar (the Helpers), the people of Madinah who opened their homes to the Emigrants (the Muhajirun, who had left Makkah for Madinah). And here, in Al-Hashr (The Gathering), you'll see the Ansar with your own eyes, and you'll see what they did with their homes. And opposite them, you'll see other people who did something completely different with their homes. And this whole surah, if you want to sum it up, is a story of houses: houses torn down by their owners' hands, and houses opened up by their owners' hands.
 
 ## Why is it called Al-Hashr?
 
@@ -122,9 +122,7 @@ Taking warning, *i'tibar*: what exactly does it mean? The word comes from *'ubur
 
 And {{59:2|O people of vision}} means people with eyes. But not the eyes that see colors. Al-Sa'di says: "penetrating insight and complete minds." In other words, those who see what lies behind a thing.
 
-And here is an important point. This ayah isn't just a story about one particular tribe. Al-Sa'di says it clearly: "The lesson is in the generality of the meaning, not in the particular cause." In other words, don't read it and say: this happened to them. Read it and ask: what are the fortresses I feel safe behind? And what am I destroying with my own hands without knowing it?
-
-(Linking "taking warning" to personal questions for the reader: an editorial note that needs review.)
+And here is an important point. This ayah isn't just a story about one particular tribe. Al-Sa'di says it clearly: "The lesson is in the generality of the wording, not in the particular cause." In other words, don't read it and say: this happened to them. Read it and ask: what are the fortresses I feel safe behind? And what am I destroying with my own hands without knowing it?
 
 {{59:3|And if not that Allah had decreed for them evacuation, He would have punished them in [this] world, and for them in the Hereafter is the punishment of the Fire}}
 
@@ -147,8 +145,6 @@ And some of the Companions themselves felt uneasy. Ibn Kathir reports from Mujah
 So the ayah came down telling both sides: the one who cut and the one who left, you are all in the right, {{59:5|it was by permission of Allah}}. None of you was wrong.
 
 And what is a *linah* (Saheeh International: "[their] palm trees")? Ibn 'Ashur says it is "the palm tree with good fruit." That's why the cutting was painful for them. And the aim, as the ayah says: {{59:5|and so He would disgrace the defiantly disobedient}}. In other words, to break their stubbornness, and show them that what they were holding on to would not help them.
-
-(The reason for the cutting and its limits are among the rulings of war, and the reviewer needs to check the wording: an editorial note that needs review.)
 
 ## Wealth that came to you without effort
 
@@ -182,15 +178,13 @@ And Ibn 'Ashur mentions that this was a cure for an old custom among the Arabs. 
 
 And this ayah, even though it came down about a particular kind of wealth, teaches you a big principle: Allah does not want wealth to pile up with one group, passing around among them, while everyone else looks on.
 
-(Applying the principle of {{59:7|so that it will not be a perpetual distribution among the rich}} to today's economy: an editorial note that needs review.)
-
 ## {{59:7|And whatever the Messenger has given you - take}}
 
 {{59:7|And whatever the Messenger has given you - take; and what he has forbidden you - refrain from. And fear Allah; indeed, Allah is severe in penalty}}
 
 This sentence came in the context of wealth: whatever the Messenger ﷺ gives you of the *fay'*, take it, and whatever he holds back from you, don't ask for it. But the Companions understood it far more broadly than that.
 
-And there's a story Ibn Kathir tells, about 'Abdullah ibn Mas'ud, reported by Imam Ahmad. Ibn Mas'ud mentioned some things the Prophet ﷺ had forbidden that had to do with changing the shape of the body for adornment. And word of it reached a woman called Umm Ya'qub. So she came to him and said: I heard that you said such-and-such. And she said to him: "I read what is between its two covers, and I did not find it."
+And there's a story Ibn Kathir tells, about 'Abdullah ibn Mas'ud, reported by Imam Ahmad, and its basis is in the two Sahihs. Ibn Mas'ud mentioned some things the Prophet ﷺ had forbidden that had to do with changing the shape of the body for adornment. And word of it reached a woman called Umm Ya'qub. So she came to him and said: I heard that you said such-and-such. And she said to him: "I read what is between its two covers, and I did not find it."
 
 Meaning: I've read the mushaf (the written copy of the Qur'an) from beginning to end, and I didn't find this.
 
@@ -199,8 +193,6 @@ So Ibn Mas'ud answered her: "If you had read it, you would have found it. Have y
 See how? Ibn Mas'ud didn't tell her the words were there in the Qur'an literally. He told her: the Qur'an itself told you to take from the Prophet ﷺ. So when you take from the Prophet ﷺ, you are putting the Qur'an into practice.
 
 And this is one of the most important ayahs showing why Muslims follow the Sunnah (the Prophet's teachings and practice), not only the Qur'an. Because the Qur'an itself commanded it.
-
-(The story is in the two Sahihs in a similar form, and the reviewer needs to check the wording of the narration and the reference: an editorial note that needs review.)
 
 ## {{59:8|Those are the truthful}}
 
@@ -272,8 +264,6 @@ What happened in the dark, at night, between a husband and wife, nobody saw. All
 
 And this is exactly the question of this juz': if Allah hears what goes on between you and your family, what changes in your home? In At-Tahrim, we saw a secret in the house of a prophet, and Allah revealed it to set it right. And here we saw a secret in the house of a man from the Ansar, and Allah revealed it to praise it. The same hearing. The same knowledge. But once to correct, and once to honor.
 
-(Linking the story of the guest to the question of the juz', and comparing it with At-Tahrim: an editorial note that needs review.)
-
 ## {{59:9|the stinginess of his soul}}
 
 {{59:9|And whoever is protected from the stinginess of his soul - it is those who will be the successful}}
@@ -308,11 +298,9 @@ And then: {{59:10|put not in our hearts [any] resentment toward those who have b
 
 *Ghill*, "resentment," means hidden rancor. Something that is in the heart and doesn't show. And remember the description of the Ansar? {{59:9|and find not any want in their breasts}}. It's the same meaning. The Ansar's chests were clean toward the Emigrants. And those who came after them pray to Allah that their hearts will be clean toward everyone. In other words, the surah builds you a chain: a clean chest, handing on to a clean chest, handing on to a clean chest.
 
-And 'A'ishah, may Allah be pleased with her, used to read this ayah and be pained. Ibn Kathir reports that she said: "They were commanded to ask forgiveness for them, and they reviled them!" In other words, the ayah tells you: pray for them. And there are people who, instead of praying for them, started reviling them. The exact opposite of what they were commanded.
+And 'A'ishah, may Allah be pleased with her, said a painful word about people who went against this ayah. Ibn Kathir reports that she said: "They were commanded to ask forgiveness for them, and they reviled them!" In other words, the ayah tells you: pray for them. And there are people who, instead of praying for them, started reviling them. The exact opposite of what they were commanded.
 
 And 'Umar ibn al-Khattab, as he was dying, gave advice to the caliph who would come after him. Ibn Kathir reports that he advised him "concerning the first Emigrants, that he should recognize their right and preserve their honor." And he advised him concerning the Ansar.
-
-(The topic of the Companions and the stance toward them: the reviewer needs to check the wording; an editorial note that needs review.)
 
 And notice how the ayah ended: {{59:10|Our Lord, indeed You are Kind and Merciful}}. *Ra'fah*, "kindness," is gentler than *rahmah*, "mercy." As if you were saying: O Lord, my heart can't clean itself by itself. You be gentle with it.
 
@@ -352,7 +340,5 @@ In the next episode, Allah will open up the hearts of the hypocrites for you, an
 - The story of the guest ("Is there not a man who will host this one tonight..." through "at so-and-so and so-and-so," and his being named Abu Talhah in Muslim's narration): al-Bukhari and Muslim, via Ibn Kathir.
 - The hadith "And beware of *shuhh*...": Muslim, via Ibn Kathir.
 - The saying of 'A'ishah ("They were commanded to ask forgiveness for them, and they reviled them!"): Ibn Kathir.
-- Editorial notes that need review: linking "taking warning" to personal questions; the limits of cutting the palm trees; applying "so that it will not be a perpetual distribution" today; the reference for the story of Ibn Mas'ud; the comparison between the story of the guest and At-Tahrim; the stance toward the Companions; the comparison between Allah "expelling" Banu al-Nadir and the Emigrants being "expelled"; the links to At-Taghabun and As-Saff.
-- Sensitive point: the account of Banu al-Nadir is a historical story caused by the breaking of a covenant; the focus in it is on the general lesson ("the lesson is in the generality of the meaning"), and the reviewer needs to make sure it is not read as a generalization.
 
 </details>

@@ -33,13 +33,13 @@ And {{4:36|the companion at your side}}. Al-Sa'di says: "It was said: the compan
 
 Think about it. Your colleague at work. The person next to you on the plane. The one sitting beside you in class. They're all {{4:36|the companion at your side}}. And they have a right.
 
-And {{4:36|the traveler}}. Al-Sa'di says: "He is the stranger who is in need in a foreign land." And he says that his right is "to honor him and make him feel at home."
+And {{4:36|the traveler}}. Al-Sa'di says: "The stranger in a foreign land, whether he is in need or not." And he says that his right is "to honor him and make him feel at home."
 
 If you see a stranger in your country, lost, smile at him. Help him. That's a right he has.
 
 And the end of the ayah (verse): {{4:36|Indeed, Allah does not like those who are self-deluding and boastful}}.
 
-Why does it come here? Al-Sa'di says that the self-deluding and boastful "are kept by their conceit and boasting from fulfillling the rights."
+Why does it come here? Al-Sa'di says that the self-deluding and boastful "are kept by their conceit and boasting from fulfilling the rights."
 
 In other words, the one who sees himself as above people won't visit his neighbor, and won't help the stranger. His arrogance holds him back.
 
@@ -189,8 +189,6 @@ Envy. They envied the Prophet ﷺ because the prophethood came to him.
 
 And envy blinds. It makes you say things you know are wrong.
 
-(The occasion of revelation of ayah 51, about a delegation of Jews who went to Quraysh after Uhud, is mentioned by the scholars of tafsir, and was not detailed. An editorial note that needs review.)
-
 ## Every time their skins are roasted through
 
 {{4:56|Indeed, those who disbelieve in Our verses - We will drive them into a Fire. Every time their skins are roasted through We will replace them with other skins so they may taste the punishment. Indeed, Allah is ever Exalted in Might and Wise}}
@@ -212,6 +210,5 @@ In the next episode: {{4:58|Indeed, Allah commands you to render trusts to whom 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith of Ibn Mas'ud "Recite to me": Tafsir Ibn Kathir (and its basis is in the two Sahihs, al-Bukhari and Muslim).
-- Editorial notes that need review: the occasion of revelation of ayah 51.
 
 </details>

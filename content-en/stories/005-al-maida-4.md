@@ -20,11 +20,9 @@ And now, a big question: who is with you? And who is your ally?
 
 Al-Sa'di explains it at an ayah further on: it means "they love them and take them as allies, and reveal to them the secrets of the believers, and help them in some of their affairs that harm Islam and the Muslims."
 
-Alliance (*wala'*) here means: you take their side against the Muslims. You love them for their religion. You hand them the secrets of your own people.
+Alliance (*wala'*) here means: you take their side against the Muslims. You love them for their religion. You hand them the secrets of your own people. As for being fair and good to those who are not fighting you, that is something else. Allah said: {{60:8|Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them}}.
 
 And he says of its danger: "And a little alliance invites a lot."
-
-(The prohibition on alliance does not prevent justice, kindness and good dealings with those who are not at war with us, as in Surah Al-Mumtahanah. This passage needs to be presented in a balanced way. An editorial note that needs review.)
 
 {{5:52|So you see those in whose hearts is disease hastening into [association with] them, saying, "We are afraid a misfortune may strike us}}.
 
@@ -123,7 +121,7 @@ And the Prophet ﷺ said: "The hand of Allah is full; no spending diminishes it,
 
 *Sahha'*, "pouring out generously." Like rain that comes down without stopping. Every night, and every day. A giving that never runs out.
 
-(The ayah affirms the attribute of the two hands for Allah the Exalted, in the way that befits Him, without asking how, and this is the position of Ahl al-Sunnah. An editorial note that needs review.)
+(The ayah affirms the attribute of the two hands for Allah the Exalted, in the way that befits Him, without asking how, and this is the position of Ahl al-Sunnah.)
 
 {{5:64|Every time they kindled the fire of war [against you], Allah extinguished it}}.
 
@@ -163,7 +161,7 @@ And then: {{5:67|And Allah will protect you from the people}}.
 
 And Ibn Kathir reports from 'A'ishah: "The Prophet ﷺ used to be guarded until this ayah came down." And after it he put his head out of the tent and said: "O people, go away, for Allah, Mighty and Majestic, has protected me."
 
-(The hadith of the guarding was narrated by al-Tirmidhi, who said it is *gharib* (reported through a single chain), and al-Hakim graded it sahih (authentic), as Ibn Kathir mentioned. An editorial note that needs review.)
+(The hadith of the guarding was narrated by al-Tirmidhi, who said it is *gharib* (reported through a single chain), and al-Hakim graded it sahih (authentic), as Ibn Kathir mentioned.)
 
 Imagine the trust. The guards had been around him every night. And now: go. Allah protects me.
 
@@ -183,8 +181,6 @@ Imagine the trust. The guards had been around him every night. And now: go. Alla
 
 In other words, the road to salvation is one in every age: faith in Allah and the Last Day, and righteous deeds. But faith in Allah includes faith in His messengers. And after Allah sent Muhammad ﷺ, no one's faith is valid unless he believes in him. And al-Sa'di says at the ayah before it that upholding the Torah and the Gospel includes "believing in what they both called to, of believing in Muhammad." And the Prophet ﷺ said: "No one of this nation, Jew or Christian, hears of me and then dies without believing in that with which I was sent, except that he will be among the people of the Fire." Narrated by Muslim.
 
-(Ayah 69 is a delicate place in the question of salvation, and al-Sa'di restricted it to sound faith, which includes faith in the Prophet ﷺ after he was sent. An editorial note that needs review.)
-
 {{5:70|We had already taken the covenant of the Children of Israel and had sent to them messengers. Whenever there came to them a messenger with what their souls did not desire, a party [of messengers] they denied, and another party they killed}}.
 
 {{5:70|with what their souls did not desire}}. That's the problem. Whatever agreed with their desires, they accepted. And whatever went against them, they rejected.
@@ -198,6 +194,5 @@ In the next episode, Jesus (Isa). {{5:73|They have certainly disbelieved who say
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - 'A'ishah's words on conveying the message, and the hadith of the guarding: Tafsir Ibn Kathir.
-- Editorial notes that need checking: the limits of alliance; the attribute of the two hands; the hadith of the guarding; the meaning of ayah 69.
 
 </details>

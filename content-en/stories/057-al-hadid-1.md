@@ -2,15 +2,13 @@
 
 # Al-Hadid: Episode 1 (Ayahs 1 to 15)
 
-In the Juz' of Tabarak, the question was: do you hear?
-
-And in the Juz' of *Qad Sami'a*, the answer came from the other side: Allah hears. He hears even what goes on between you and your family.
-
-Now we're starting a new juz' (one of the thirty parts the Qur'an is divided into). And this juz' has a different question. A question about the eye.
+This surah is the last one in the twenty-seventh juz' (one of the thirty parts the Qur'an is divided into), and it's where our journey through that juz' begins, from its end to its beginning. And this juz' has a question that walks with it through every surah. A question about the eye.
 
 Do you see?
 
-You'll notice it in every surah. In Al-Waqi'ah (The Inevitable Event), Allah asks you four times: "Have you seen?" Did you see? In At-Tur (The Mount): {{52:15|Then is this magic, or do you not see}}. In An-Najm (The Star), the Prophet ﷺ saw something tremendous, and Allah says: {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And at the last stop, in Adh-Dhariyat (The Winds That Scatter), comes the ayah (verse) we'll close the whole juz' with: {{51:21|And in yourselves. Then will you not see}}.
+If you're reading in order, you've come from two juz' that had a different question. In the Juz' of Tabarak, the question was: do you hear? And in the Juz' of *Qad Sami'a*, the answer came from the other side: Allah hears. He hears even what goes on between you and your family.
+
+You'll notice this question in every surah. In Al-Waqi'ah (The Inevitable Event), Allah asks you four times: "Have you seen?" Did you see? In At-Tur (The Mount): {{52:15|Then is this magic, or do you not see}}. In An-Najm (The Star), the Prophet ﷺ saw something tremendous, and Allah says: {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And at the last stop, in Adh-Dhariyat (The Winds That Scatter), comes the ayah (verse) we'll close the whole juz' with: {{51:21|And in yourselves. Then will you not see}}.
 
 It's as if this juz' takes your head in its hands, turns it, and says: look. See. The signs are all around you, everywhere.
 
@@ -63,8 +61,6 @@ And notice what the Prophet ﷺ asked for after mentioning these names: "Settle 
 
 And this is something practical you can do tonight. Before you sleep, say this supplication. And if you have a debt or a worry, ask for help with it afterwards.
 
-(The explanation of the four names is a matter of creed, and the reviewer needs to check the wording: an editorial note that needs review)
-
 ## {{57:4|and He is with you wherever you are}}
 
 {{57:4|It is He who created the heavens and earth in six days and then established Himself above the Throne. He knows what penetrates into the earth and what emerges from it and what descends from the heaven and what ascends therein; and He is with you wherever you are. And Allah, of what you do, is Seeing}}
@@ -81,8 +77,6 @@ In other words, the supplication you made last night went up. And Allah knows it
 And then: {{57:4|and He is with you wherever you are}}.
 
 Do you remember Al-Mujadilah? {{58:7|There is in no private conversation three but that He is the fourth of them}}. Al-Sa'di links the two ayahs and says: "This 'being with' (*ma'iyyah*) is being with in knowledge and awareness." In other words, the same meaning we saw at the end of the last juz'.
-
-(The meaning of *istiwa'* (Allah's establishing Himself above the Throne) and of *ma'iyyah* is a matter of creed, and the reviewer needs to check the wording: an editorial note that needs review)
 
 And pay attention to the end of the ayah: {{57:4|And Allah, of what you do, is Seeing}}. *Al-Basir*, the All-Seeing. The One who sees. And here the thread of the juz' begins. Before it asks you whether you see, it tells you: He sees you.
 
@@ -162,7 +156,7 @@ Al-Sa'di marvels at this expression: "This is from the generosity of Allah the E
 
 The money is Allah's money to begin with. And you are His servant. And even so, He called it a loan, and promised to pay it back to you many times over.
 
-Ibn Kathir reports a story from Ibn Mas'ud. When this ayah came down, a Companion from the Ansar (the Helpers, the people of Madinah) named Abu al-Dahdah stood up. And he said: "O Messenger of Allah, does Allah really want a loan from us?" The Prophet ﷺ said: "Yes, O Abu al-Dahdah."
+Ibn Kathir reports a story narrated from Ibn Mas'ud, with weakness in its chain (Ibn Hajar graded it weak), but the basic virtue of Abu al-Dahdah is firmly established: in Sahih Muslim, the Prophet ﷺ said: "How many a hanging cluster of dates there is in Paradise for Ibn al-Dahdah!" The narration says: when this ayah came down, a Companion from the Ansar (the Helpers, the people of Madinah) named Abu al-Dahdah stood up. And he said: "O Messenger of Allah, does Allah really want a loan from us?" The Prophet ﷺ said: "Yes, O Abu al-Dahdah."
 
 So he said: "Show me your hand, O Messenger of Allah." He took hold of the Prophet's ﷺ hand and said: "Then I have loaned my Lord my *ha'it*." *Ha'it* here means an orchard. He had an orchard with six hundred palm trees in it. And his wife and children were living in it.
 
@@ -171,8 +165,6 @@ He went to the orchard and called out: "O Umm al-Dahdah." She said: "Here I am."
 In one narration, she said: "Your sale has made a profit, O Abu al-Dahdah." And she moved her belongings and her children and left.
 
 And the Prophet ﷺ said: "How many heavy, laden date clusters there are in Paradise for Abu al-Dahdah." In other words, how many heavy bunches of dates, full of fruit, are waiting for him in Paradise.
-
-(The story of Abu al-Dahdah is reported by Ibn Abi Hatim, and the reviewer needs to check the grade of its chain: an editorial note that needs review)
 
 ## The light that runs ahead of them
 
@@ -215,8 +207,6 @@ And then comes the wall.
 And in the wall there's a door. {{57:13|its interior containing mercy}}, and al-Sa'di says: "and that is the side facing the believers." {{57:13|but on the outside of it is torment}}, "and that is the side facing the hypocrites."
 
 Stop here. Remember the start of the surah? {{57:3|He is the First and the Last, the Ascendant and the Intimate}}. And now the same two words come back: *batinuhu*, "its interior," and *zahiruhu*, "its outside," from the same roots as *al-Batin*, "the Intimate," and *al-Zahir*, "the Ascendant." In this world, the hypocrite's outside was with the believers, and his inside was with others. And now, on the Day of Resurrection, he himself ends up on the "outside" of the wall. Out there. And the mercy is on the "inside," within, with the people whose insides were true.
-
-(The link between "the Ascendant and the Intimate" (*al-Zahir*, *al-Batin*) at the start of the surah and "its interior... its outside" in the wall: an editorial note that needs review)
 
 ## {{57:14|Were we not with you?}}
 
@@ -268,7 +258,5 @@ Hasn't the time come?
 - The hadith "The son of Adam says: My wealth, my wealth!...": Muslim, from Ibn Kathir.
 - The hadith "Do not insult my Companions...": in the Sahih, from Ibn Kathir.
 - The story of Abu al-Dahdah ("does Allah really want a loan from us?" to "How many heavy, laden date clusters there are in Paradise for Abu al-Dahdah"): Ibn Abi Hatim from Ibn Mas'ud, from Ibn Kathir.
-- Editorial notes that need review: the thread of the juz' (sight and light); the explanation of the four names; *istiwa'* and *ma'iyyah*; the link between "the Ascendant and the Intimate" and "its interior... its outside"; the links to Al-Mujadilah, Al-Waqi'ah and the *Musabbihat*.
-- Sensitive point: the ayahs about Allah's attributes (the First, the Last, the Ascendant, the Intimate, *istiwa'*, and *ma'iyyah*); for these only al-Sa'di and the text of the hadith were relied on.
 
 </details>

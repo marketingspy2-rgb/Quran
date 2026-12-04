@@ -65,8 +65,8 @@ So the next time that voice comes to you and says "later," or "there's no good i
 - The saying of Ibn 'Abbas "Satan crouches on the heart of the son of Adam": Tafsir Ibn Kathir.
 - Satan running away at the call to prayer: al-Bukhari (608) and Muslim (389).
 - "Appears and then disappears": Ibn 'Ashur.
-- "Praise be to Allah, who reduced his scheming to mere whispering": Musnad Ahmad, and the wording given here is his; it is in Sunan Abu Dawud (5112) with the wording "that I should become charcoal," as cited by Ibn Kathir. (Its grading needs confirming.)
-- "In the name of Allah... he shrinks until he becomes like a fly": Musnad Ahmad (5/59); Ibn Kathir said: its chain of narration is good and strong.
+- "Praise be to Allah, who reduced his scheming to mere whispering": Musnad Ahmad, and the wording given here is his; it is in Sunan Abu Dawud (5112) with the wording "that I should become charcoal," graded sahih by al-Albani, as cited by Ibn Kathir.
+- "In the name of Allah... he shrinks until he becomes like a fly": Musnad Ahmad (5/59); Ibn Kathir said: its chain of narration is good and strong; and Abu Dawud (4982), graded sahih by al-Albani.
 - The whispering of humans: al-Sa'di, Ibn 'Uthaymeen, and Ibn 'Ashur.
 - Al-Falaq for the evil outside and An-Nas for the evil inside, and the end of the Qur'an being connected to its beginning: al-Biqa'i, Nazm al-Durar.
 - The recitation before sleep: Sahih al-Bukhari (5017), from 'A'ishah.

@@ -142,8 +142,6 @@ Al-Sa'di says: "That is because it is the home of the good, and nothing is in it
 
 And think about it a little. If you want to know whether you're close to the people of Paradise, look at your words. How much of what you said today was "ill speech" or "sin"? And how much was "peace"?
 
-(Linking the description of the speech of the people of Paradise to taking account of one's speech in this world: an editorial note that needs review)
-
 ## The companions of the right
 
 {{56:27|The companions of the right - what are the companions of the right}}
@@ -155,8 +153,6 @@ And think about it a little. If you want to know whether you're close to the peo
 But in Paradise? {{56:28|with thorns removed}} (*makhdud*). Al-Sa'di says: "That is: with its thorns and its bad, harmful branches cut away, and good fruit put in their place."
 
 Ibn Kathir reports a narration that a Bedouin asked the Prophet ﷺ: is there a tree in Paradise that causes harm? He said: what is it? He said: the lote tree; it has thorns. And he ﷺ said: "Does Allah not say: {{56:28|among lote trees with thorns removed}}? Allah has stripped away its thorns, and put a fruit in place of every thorn."
-
-(The reviewer needs to check the chain of the Bedouin's narration about the lote tree: an editorial note that needs review)
 
 Imagine. The same tree you know. But without the thing in it that hurts you. And every place where there was a thorn now has a fruit.
 
@@ -287,7 +283,5 @@ And the surah hasn't yet asked you its big question. Because in the next episode
 - The hadith "In Paradise there is a tree in whose shade a rider can travel for a hundred years...": al-Bukhari and Muslim, from Ibn Kathir.
 - The Bedouin's narration about the lote tree ("Does Allah not say: 'among lote trees with thorns removed'..."): from Ibn Kathir.
 - "That is: there is no doubt about it...," "That is: crushed to pieces," "That is: you are divided into three groups...," "to magnify their standing..." and "to make their condition sound terrifying," the explanation of "the forerunners, the forerunners," "in the highest of 'Illiyyin...," "This shows the virtue of the early part of this nation...," "whatever they choose, and whatever pleases their eyes...," "hidden from eyes...," "Just as their deeds were good...," "That is because it is the home of the good...," the explanation of "lote trees with thorns removed" and *talh*, the description of the women of Paradise, "a large number of the former peoples...," the explanation of *samum*, *hamim* and *yahmum*, and the explanation of affluence and persisting: al-Sa'di.
-- Editorial notes that need review: linking the speech of the people of Paradise to taking account of one's speech; the chain of the Bedouin's narration; the examples for "It will bring down [some] and raise up [others]"; the link to Al-Hadid.
-- Sensitive point: the description of the delights of Paradise and its women; limited to al-Sa'di's wording, without detail.
 
 </details>

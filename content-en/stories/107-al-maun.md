@@ -4,7 +4,9 @@
 
 A story about a bucket that wasn't lent.
 
-In Al-Kawthar (Abundance) you saw giving without limit: Allah gives His Prophet abundant good, and the Prophet ﷺ responds with prayer and sacrifice. This surah is about the exact opposite: about a person who gives nothing, not even the smallest thing.
+This surah is about a person who gives nothing, not even the smallest thing.
+
+If you've come here from the story of Al-Kawthar (Abundance), you saw giving without limit there: Allah gives His Prophet abundant good, and the Prophet ﷺ responds with prayer and sacrifice. Here is the exact opposite.
 
 And it starts with a question, as if someone were pointing out a person to you and saying: look at that one.
 
@@ -74,6 +76,5 @@ Think about it: what is the *ma'un* you have? The small thing that, if someone a
 - "Whoever seeks to be heard of, Allah will make him heard of...": al-Bukhari (6499) and Muslim (2986).
 - The meaning of *al-ma'un* and "then how about what is more than that," and the right of Allah and the right of His servants: al-Sa'di.
 - "They neither worshipped their Lord well...": al-Muyassar.
-- The link to "has fed them, [saving them] from hunger" in Surah Quraysh: an editorial note that needs review.
 
 </details>

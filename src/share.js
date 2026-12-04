@@ -11,6 +11,8 @@ const FMT = { st: { w: 1080, h: 1920, n: 'ستوري', s: 'سناب · تيك ت
 const APP_NAME = 'قصص السور';
 const KEY = 'qisas-share';
 const MAX = 20;
+// No app name, link or QR code on the pictures for now (abdullah, 2026-11-30): the app's own identity comes later.
+const BRAND = false;
 let cfg = { name: n => 'سورة ' + n, toast: () => {} };
 let st = { fmt: 'st', coll: [] };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
@@ -120,7 +122,9 @@ async function render(spec, fmt = 'st', scale = 1) {
   const F = FMT[fmt], W = Math.round(F.w * scale), H = Math.round(F.h * scale), u = W / 1080;
   const c = document.createElement('canvas'); c.width = W; c.height = H;
   const x = c.getContext('2d');
-  const [c1, c2, c3] = palette(spec.num);
+  const HW = typeof HAWIYA !== 'undefined';
+  if (HW) await HAWIYA.ready();
+  const [c1, c2, c3] = HW ? HAWIYA.pal(palette(spec.num)) : palette(spec.num);
   try { await Promise.all(['400', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Vazirmatn`, 'آب'))); } catch (e) {}
   // ground: the surah's own art, darkened so text always reads
   x.fillStyle = c1; x.fillRect(0, 0, W, H);
@@ -130,7 +134,11 @@ async function render(spec, fmt = 'st', scale = 1) {
   x.fillStyle = g; x.fillRect(0, 0, W, H);
 
   // safe margins: a story keeps text clear of the app's own bars at the top and bottom
-  const side = 92 * u, top = (fmt === 'st' ? 250 : 92) * u, foot = (fmt === 'st' ? 330 : 236) * u;
+  const side = 92 * u;
+  let top = (fmt === 'st' ? 250 : 92) * u, foot = (fmt === 'st' ? 330 : 236) * u;
+  // «هويتي»: the visitor's logo and name, above the label or above the source line, with room kept for them
+  let mk = null;
+  if (HW && HAWIYA.active()) { const h = HAWIYA.height(u); if (HAWIYA.pos[0] === 't') { mk = top - 62 * u; top += h + 24 * u; } else { mk = H - foot + 40 * u; foot += h + 60 * u; } }
   x.direction = 'rtl'; x.textBaseline = 'alphabetic';
   const R = W - side, inner = W - side * 2;
 
@@ -173,18 +181,19 @@ async function render(spec, fmt = 'st', scale = 1) {
 
   // footer: source, app name, QR to the same place
   const qs = (fmt === 'st' ? 150 : 124) * u, fy = H - foot + 40 * u;
-  const hasQR = spec.qr !== false && drawQR(x, linkOf(spec), side, fy, qs);
+  const hasQR = BRAND && spec.qr !== false && drawQR(x, linkOf(spec), side, fy, qs);
   x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = `800 ${Math.round(36 * u)}px Vazirmatn, sans-serif`;
   const ax = side + (hasQR ? qs + 26 * u : 0);
-  x.fillText(APP_NAME, ax, fy + 52 * u);
+  if (BRAND) x.fillText(APP_NAME, ax, fy + 52 * u);
   x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`;
-  x.direction = 'ltr'; x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';
+  x.direction = 'ltr'; if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';
   if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }
   x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;
   const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');
   const srcLines = wrap(x, src, W / 2 - side);
   srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));
-  if (spec.draft !== false) { x.fillStyle = 'rgba(255,255,255,.5)'; x.font = `400 ${Math.round(22 * u)}px Vazirmatn, sans-serif`; x.fillText('محتوى مسودة', R, fy + 44 * u + Math.min(3, srcLines.length) * 40 * u + 6 * u); }
+  if (mk != null) HAWIYA.mark(x, { W, y: mk, u, side, ground: 'dark' });
+  // (no «draft» stamp on pictures: the source line is enough; the app itself says what is still under review)
   return c;
 }
 
@@ -238,12 +247,19 @@ function ui() {
   $('shScrim').onclick = close;
   $('shPill').onclick = openColl;
   $('shBody').addEventListener('click', onClick);
+  if (typeof HAWIYA !== 'undefined') HAWIYA.bind($('shBody'), () => { if (cur) draw(); else if (series) drawSeries(); else if (!$('shSheet').hidden) openColl(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('shSheet').hidden) close(); });
   pill();
 }
+// «هويتي» settings under the size chips of every sheet that makes pictures
+function hawiya() {
+  if (typeof HAWIYA === 'undefined') return;
+  const ch = $('shBody').querySelectorAll('.sh-chips');
+  if (ch.length) ch[ch.length - 1].insertAdjacentHTML('afterend', HAWIYA.html());
+}
 const ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="12" height="18" rx="2.5"/><path d="M14 8h5v5M19 8l-7 7"/></svg>';
 function busy(on) { if (host) $('shBusy').hidden = !on; }
-function openSheet(html) { ui(); $('shBody').innerHTML = html; $('shSheet').hidden = false; $('shScrim').hidden = false; requestAnimationFrame(() => $('shSheet').classList.add('on')); $('shSel').hidden = true; }
+function openSheet(html) { ui(); $('shBody').innerHTML = html; hawiya(); $('shSheet').hidden = false; $('shScrim').hidden = false; requestAnimationFrame(() => $('shSheet').classList.add('on')); $('shSel').hidden = true; }
 function close() { if (!host) return; $('shSheet').classList.remove('on'); $('shScrim').hidden = true; setTimeout(() => { $('shSheet').hidden = true; }, 250); cur = null; series = null; }
 const chips = (on, attr) => Object.entries(FMT).map(([k, f]) => `<button class="sh-chip" type="button" data-${attr}="${k}" aria-pressed="${on === k}">${f.n}<small>${f.s}</small></button>`).join('');
 async function preview(el, spec, fmt, w) {
@@ -284,7 +300,7 @@ async function draw() {
       <button class="btn ghost" type="button" data-act="save">احفظ بالصور</button>
       ${cur.plain ? '<button class="btn ghost" type="button" data-act="text">شاركها كنص</button>' : ''}
     </div>
-    <p class="sh-note">نص الآية ورقمها والمصدر واسم التطبيق ثابتين في البطاقة. والرمز يفتح نفس المكان في التطبيق.</p>`);
+    <p class="sh-note">نص الآية ورقمها والمصدر ثابتين في البطاقة.</p>`);
   preview($('shPrev'), cur, st.fmt, st.fmt === 'st' ? 190 : st.fmt === 'po' ? 230 : 250);
 }
 
@@ -327,7 +343,8 @@ function openSeries(s) {
 }
 function drawSeries() {
   const S = series, on = S.frames.filter((_, i) => !S.off.has(i)), n = S.frames.length;
-  openSheet(`<p class="sh-k">سلسلة جاهزة من القصة</p><h2 class="sh-h" id="shH">${esc(S.title)}</h2>
+  const title = S.fmt === 'po' ? S.title.replace(/ستوريات$/, 'صور كاروسيل') : S.title;
+  openSheet(`<p class="sh-k">سلسلة جاهزة من القصة</p><h2 class="sh-h" id="shH">${esc(title)}</h2>
     <p class="sh-sub">${AR(n)} بطاقات بالترتيب، من القصة نفسها. شيل اللي ما تبيه، وانشر الباقي مرة وحدة.</p>
     <div class="sh-strip">${S.frames.map((f, i) => `<div class="sh-fr${S.off.has(i) ? ' off' : ''}"><span class="sh-ord">${AR(i + 1)}</span><div class="sh-th" data-sf="${i}"></div><button class="sh-inc" type="button" data-inc="${i}" aria-pressed="${!S.off.has(i)}">${S.off.has(i) ? 'رجّعها' : '✓ معها'}</button></div>`).join('')}</div>
     <div class="sh-lbl"><span>تنشرها وين؟</span></div>
@@ -436,7 +453,7 @@ function excerpt(t, n = 300) {
 return {
   excerpt,
   init(o) { Object.assign(cfg, o); ui(); },
-  open, openSeries, openColl, button, add, render, prepare,
+  open, openSeries, openColl, button, add, render, prepare, close,
   FMT,
 };
 })();

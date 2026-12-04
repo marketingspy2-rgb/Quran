@@ -134,7 +134,7 @@ People in Makkah. Trapped. Praying: O Lord, get us out.
 
 {{4:76|Indeed, the plot of Satan has ever been weak}}.
 
-(The ayahs about fighting in this surah have their context in the time of the Prophet ﷺ, and the rulings of jihad are determined by the scholars and those in authority. An editorial note that needs review.)
+(The ayahs about fighting in this surah have their context in the time of the Prophet ﷺ, and the rulings of jihad are determined by the scholars and those in authority.)
 
 ## Even if you should be within towers of lofty construction
 
@@ -240,6 +240,5 @@ In the next episode: {{4:93|But whoever kills a believer intentionally}}. And {{
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the context of the ayahs about fighting.
 
 </details>

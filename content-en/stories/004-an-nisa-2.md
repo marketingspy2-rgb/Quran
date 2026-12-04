@@ -90,9 +90,7 @@ If you divorce her after the marriage has been consummated, the whole dowry (*ma
 
 {{4:21|a solemn covenant}}. In the Arabic, *mithaqan ghaliza*, literally a thick, heavy covenant. A weighty contract. And remember Al-Ma'idah (The Table Spread)? {{5:1|fulfill [all] contracts}}. And marriage is one of the weightiest contracts.
 
-And the same words, {{33:7|a solemn covenant}}, come in the Qur'an about the covenant of the prophets. In other words, marriage is a pledge, as heavy as the pledges of the prophets.
-
-(The description {{4:21|a solemn covenant}} comes in An-Nisa' 21 and 154 and Al-Ahzab 7, and the link is editorial. An editorial note that needs review.)
+And the same description, {{33:7|a solemn covenant}}, comes in the Qur'an twice more: about the covenant Allah took from the prophets (Al-Ahzab 7), and about the covenant of the Children of Israel (An-Nisa' 154). As if it points to how weighty the marriage contract is with Allah.
 
 ## Prohibited to you are your mothers
 
@@ -208,8 +206,6 @@ And {{4:34|Exalted and Grand}}. A reminder to the man: if you feel you're strong
 
 And in Sahih Muslim, from 'A'ishah: the Prophet ﷺ never once struck a woman. And he is our example.
 
-(This ayah is one of the most delicate and sensitive places. The words of al-Sa'di and Ibn Kathir were quoted with their conditions, and the words of 'A'ishah in Sahih Muslim were given by meaning and their exact text is needed. The whole passage needs careful review for its presentation and balance. An editorial note that needs review.)
-
 ## An arbitrator from his people and an arbitrator from her people
 
 {{4:35|And if you fear dissension between the two, send an arbitrator from his people and an arbitrator from her people. If they both desire reconciliation, Allah will cause it between them. Indeed, Allah is ever Knowing and Acquainted [with all things]}}
@@ -231,6 +227,5 @@ In the next episode: {{4:36|Worship Allah and associate nothing with Him, and to
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadiths "The best of you are the best to their families" and "A believing man should not hate a believing woman", and the sermon of the Farewell Pilgrimage: Tafsir Ibn Kathir.
-- Editorial notes that need review: "a solemn covenant"; the ayah of being in charge and of *nushuz*, in full; the words of 'A'ishah.
 
 </details>

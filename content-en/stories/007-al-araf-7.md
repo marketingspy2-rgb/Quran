@@ -55,8 +55,6 @@ And this is an answer for you when you say: what's the use of advising so-and-so
 
 And the group that kept quiet? Al-Sa'di says: "And it appears that they were among those saved, because Allah singled out the wrongdoers for destruction."
 
-(The fate of the group that kept quiet is a matter of disagreement among the scholars of tafsir, and al-Sa'di's preferred view has been followed. An editorial note that needs review.)
-
 {{7:166|So when they were insolent about that which they had been forbidden, We said to them, "Be apes, despised}}.
 
 ## They inherited the Scripture
@@ -103,7 +101,7 @@ And he says: "For Allah the Exalted created His servants upon the upright, true 
 
 Inside every human being is something that knows he has a Lord. Even if he denies it with his tongue. And when the world closes in on him, he lifts his head to the sky.
 
-(There are two well-known views on the meaning of the covenant: that the descendants were actually brought out from the loins of Adam, or that it is the fitrah. Al-Sa'di explained it as the fitrah, and there are hadiths on the subject that Ibn Kathir mentions. An editorial note that needs review.)
+(There are two well-known views on the meaning of the covenant: that the descendants were actually brought out from the loins of Adam, or that it is the fitrah. Al-Sa'di explained it as the fitrah, and there are hadiths on the subject that Ibn Kathir mentions.)
 
 And why? {{7:172|lest you should say on the day of Resurrection, "Indeed, we were of this unaware}}. In other words, there is no excuse.
 
@@ -126,8 +124,6 @@ And here is the story of one man. The Qur'an didn't name him.
 {{7:175|to whom we gave [knowledge of] Our signs}}. In other words, he was a scholar. And al-Sa'di says: "So he became the great scholar and the masterly learned man."
 
 {{7:175|but he detached himself from them}}. The Arabic word, *insalakha*, is used of a snake when it sheds its skin. He came out of them completely.
-
-(Some scholars of tafsir named him Bal'am ibn Ba'ura', and some said someone else; the Qur'an did not name him, so he has not been identified here. An editorial note that needs review.)
 
 {{7:176|And if We had willed, we could have elevated him thereby, but he adhered [instead] to the earth and followed his own desire}}.
 
@@ -211,6 +207,6 @@ In the last episode: {{7:187|They ask you, [O Muhammad], about the Hour}}. And {
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: the fate of the group that kept quiet; the meaning of the covenant; leaving unnamed the man who detached himself from the signs.
+- The hadiths about the taking of the covenant: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 
 </details>

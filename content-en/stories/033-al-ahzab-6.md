@@ -86,8 +86,6 @@ And al-Sa'di widens the meaning: "And part of right speech is gentleness and kin
 
 And do you remember how many words have passed us in this surah? {{33:4|That is [merely] your saying by your mouths}} in the first episode. {{33:19|they lash you with sharp tongues}} at the Trench. {{33:32|but speak with appropriate speech}} to the wives of the Prophet ﷺ. And the alarming rumors and gossip. The whole surah was about speech: lying speech, wounding speech, and good speech.
 
-(A note: following the theme of "speech" across the surah is the writer's own reflection. An editorial note that needs review.)
-
 And the result? {{33:71|He will [then] amend for you your deeds and forgive you your sins}}.
 
 Notice the link: right speech, and your deeds are set right. In other words, your tongue is the key to the rest of your life. And al-Sa'di says: "For with taqwa (being mindful of Allah) matters are set straight, and every feared thing is warded off."
@@ -121,8 +119,6 @@ In other words, the mountain was afraid. It said: O Lord, this is something huge
 Small, weak man, who could die from the cold of a single night. He said: I'll carry it.
 
 {{33:72|Indeed, he was unjust and ignorant}}. Unjust to himself, and ignorant of the weight of what he carried.
-
-(A note: how the Trust was offered to the heavens, the earth and the mountains, and how they refused, belongs to the unseen, and the early generations (the Salaf) affirmed it according to its apparent meaning. And the view that "man" here is Adam, peace be upon him, is the view of some of the Salaf, as Ibn Kathir mentions. An editorial note that needs review.)
 
 ## The Trust in the whole surah
 
@@ -184,8 +180,6 @@ So the juz' taught us three levels of thankfulness:
 
 And whoever gives thanks, Allah is *shakur*, Appreciative. He returns the thanks many times over.
 
-(A note: dividing thankfulness into three levels in this order is the writer's own arrangement. An editorial note that needs review.)
-
 ## What's coming
 
 In the next juz', the twenty-first, we'll read four surahs with it: As-Sajdah (The Prostration), Luqman, Ar-Rum (The Romans), and Al-'Ankabut (The Spider).
@@ -204,6 +198,5 @@ The thread of thankfulness isn't finished. But we'll see it from another angle.
 - "The prohibition of obeying the opponents, whether they are open or concealed": al-Biqa'i, Nazm al-Durar (the start of Surah Al-Ahzab).
 - "The ones most deserving of it," "make a show of giving the Trust its due, falsely and deceitfully," and "threatened the opponents and the hypocrites whom, at its beginning, He forbade obeying": al-Biqa'i, Nazm al-Durar (ayah 73).
 - Ayahs from other surahs: "Praise to Allah, who has removed from us [all] sorrow. Indeed, our Lord is Forgiving and Appreciative" (Fatir 34), "Whatever Allah grants to people of mercy - none can withhold it" (Fatir 2), "Work, O family of David, in gratitude" (Saba' 13), "Indeed in that are signs for everyone patient and grateful" (Saba' 19), "So turn away from them and wait. Indeed, they are waiting" (As-Sajdah 30), "little are you grateful" (As-Sajdah 9), "Be grateful to Allah" (Luqman 12), "For each is double" (Al-A'raf 38).
-- Editorial notes that need review: following the theme of speech in the surah; following the theme of the Trust across the episodes; how the Trust was offered; the division of the levels of thankfulness in the summary of the juz'.
 
 </details>

@@ -4,7 +4,9 @@
 
 A story about what true honor is.
 
-In Al-Balad (The City) you saw the difficult pass: freeing a slave, and feeding an orphan and a needy person on a day of hunger. And you saw the man who boasts: {{90:6|I have spent wealth in abundance}}. This surah comes back to the same people, the same orphan and needy person, and the same love of money. But it asks you a different question: when Allah gives you something, does that mean He has honored you?
+When Allah gives you something, does that mean He has honored you? And when He makes things tight for you, does that mean He has humiliated you? This surah asks you that question, and answers it.
+
+Coming from the story of Al-Balad (The City)? You saw the difficult pass there: freeing a slave, and feeding an orphan and a needy person on a day of hunger. And you saw the man who boasts: {{90:6|I have spent wealth in abundance}}. This surah comes back to the same people, the same orphan and needy person, and the same love of money.
 
 And it begins with four oaths:
 
@@ -14,7 +16,7 @@ And it begins with four oaths:
 
 As for "ten nights," al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says they are "the first ten nights of Dhul-Hijjah," the month of Hajj, and Ibn Kathir reports this from Ibn 'Abbas, Mujahid and others. Al-Sa'di mentions a second view: the last ten nights of Ramadan. And about the merit of the ten days of Dhul-Hijjah, the Prophet ﷺ said (the hadith's origin is in al-Bukhari, and this is the wording of Abu Dawud and al-Tirmidhi): "There are no days in which righteous deeds are more beloved to Allah than these days." They said: "Not even jihad in the way of Allah?" He said: "Not even jihad in the way of Allah, except a man who went out with his life and his wealth and came back with nothing of that."
 
-"The even and the odd": *shaf'* means even, and *watr* means odd. Ibn Kathir mentions many views about them, among them a hadith from Jabir: "The odd is the day of 'Arafah, and the even is the day of sacrifice." Another is that it is the prayer: some prayers are even, like Fajr and Dhuhr, and some odd, like Maghrib. And "the night when it passes" means when it moves on and goes. Al-Sa'di says: "the time when it travels on and lets its darkness hang down over the servants."
+"The even and the odd": *shaf'* means even, and *watr* means odd. Ibn Kathir mentions many views about them, among them a hadith narrated from Jabir: "The odd is the day of 'Arafah, and the even is the day of sacrifice," and Ibn Kathir says that attributing it to the Prophet ﷺ is objectionable. Another is that it is the prayer: some prayers are even, like Fajr and Dhuhr, and some odd, like Maghrib. And "the night when it passes" means when it moves on and goes. Al-Sa'di says: "the time when it travels on and lets its darkness hang down over the servants."
 
 And then a question:
 
@@ -101,7 +103,6 @@ But first: the last blessing that came to you, did you say about it: Allah honor
 - The dawn as "the sleepers rising from the lesser death," and the link to Surah Al-Ghashiyah: al-Biqa'i, Nazm al-Durar.
 - "There are no days in which righteous deeds are more beloved to Allah than these days": its origin is in al-Bukhari (969), and the wording is that of Abu Dawud (2438) and al-Tirmidhi (757); graded sahih (authentic) by al-Albani.
 - "Hell will be brought on that Day with seventy thousand reins": Sahih Muslim (2842).
-- The hadith of Jabir, "The odd is the day of 'Arafah, and the even is the day of sacrifice": Ahmad and al-Nasa'i. (Its grading needs confirming.)
-- Linking the orphan and the needy person in Al-Balad, and the contrast between "My Lord has honored me" and the honor at the end of the surah: an editorial note, needs review.
+- The hadith of Jabir, "The odd is the day of 'Arafah, and the even is the day of sacrifice": Ahmad and al-Nasa'i in al-Kubra, and Ibn Kathir said: "Attributing it to the Prophet is objectionable."
 
 </details>

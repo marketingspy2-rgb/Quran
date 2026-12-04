@@ -76,9 +76,9 @@ In other words: that's the very place we're looking for! And they went back, ret
 
 This is al-Khidr.
 
-And al-Sa'di says that he "was a righteous servant, not a prophet, according to the correct view."
+And al-Sa'di says that he "was a righteous servant, not a prophet, according to the correct view." But the question is disputed, and al-Qurtubi says: "And al-Khidr is a prophet according to the majority."
 
-(Was al-Khidr a prophet or a righteous servant? The scholars disagree on this, and many of them held that he was a prophet; an editorial note that needs checking.)
+(Was al-Khidr a prophet or a righteous servant? The scholars disagree on this, and many of them held that he was a prophet.)
 
 And notice the order: {{18:65|to whom we had given mercy}}, and then {{18:65|and had taught him}}. Mercy before knowledge.
 
@@ -172,8 +172,6 @@ And from what he could see, Moses was right. A small boy who hadn't done anythin
 
 Notice the difference. The first time: {{18:72|Did I not say that}}. And now: {{18:75|Did I not tell you that}}. He added the word *laka*, "to you." As if he's saying: I said it to you, you in particular.
 
-(The difference between "Did I not say" and "Did I not tell you" is a point of eloquence that needs checking; an editorial note that needs checking.)
-
 {{18:76|[Moses] said, "If I should ask you about anything after this, then do not keep me as a companion. You have obtained from me an excuse}}.
 
 ## A wall about to collapse
@@ -229,8 +227,6 @@ The boy, if he had grown up, would have dragged his father and mother into disbe
 And Allah would give them a better child in his place. Al-Sa'di says: "A righteous, pure child who keeps the ties of kinship."
 
 And pay attention here. This is not something anyone can do. Al-Khidr didn't do it on his own initiative, and he said so at the end of the story: {{18:82|And I did it not of my own accord}}. In other words, it was by a command from Allah, and Allah was the One who let him see this hidden thing. As for us, there is no revelation after the Prophet ﷺ, and no one knows the unseen except Allah. And whoever says, "I have special knowledge like al-Khidr, so I'm entitled to go against the Shari'ah (the revealed law)," his words are false, because the law of Muhammad ﷺ is binding on all people until the Day of Resurrection.
-
-(The warning that what al-Khidr did was particular to him and cannot be taken as a precedent is an important principle that needs precise wording; an editorial note that needs checking.)
 
 And al-Sa'di draws a big rule from this situation: "That the greater evil is warded off by committing the lesser evil, and the greater of two benefits is secured by giving up the lesser of them."
 
@@ -291,6 +287,5 @@ In the next episode, the last story. A king who reached the setting of the sun a
 
 - The hadith of Ubayy ibn Ka'b on the story of Moses and al-Khidr (the question "Who is the most knowledgeable of people?", the fish in the basket, the sparrow's peck, and "We wish that Moses had been patient"): Sahih al-Bukhari, as reported by Ibn Kathir.
 - Most of the explanation and lessons: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: whether al-Khidr was a prophet (disagreement); the difference between "Did I not say" and "Did I not tell you"; the warning that what al-Khidr did was particular to him and cannot be taken as a precedent.
 
 </details>

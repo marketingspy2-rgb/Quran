@@ -94,8 +94,6 @@ In other words, Jesus (Isa, peace be upon him) was never killed, and never cruci
 
 Remember Al-Ma'idah (The Table Spread)? Jesus (peace be upon him) says there: {{5:117|but when You took me up, You were the Observer over them}}. And here is the explanation: Allah raised him up.
 
-(The details of {{4:157|but [another] was made to resemble him to them}}, and of who was given his likeness, come in reports that are mostly from the Isra'iliyyat (stories taken from the People of the Scripture), so they were not mentioned. And the descent of Jesus at the end of time is established in the Sunnah. An editorial note that needs review.)
-
 {{4:159|And there is none from the People of the Scripture but that he will surely believe in Jesus before his death}}.
 
 Al-Sa'di mentions that the pronoun in "his death" can carry two meanings. It may be the death of the person from the People of the Scripture: "Every one of the People of the Scripture, when death comes to him and he sees the matter as it truly is, believes in Jesus (peace be upon him)." Or the pronoun may go back to Jesus himself: in other words, before Jesus (peace be upon him) dies, and that will be when he descends at the end of time and all the People of the Scripture believe in him. Ibn Kathir says of this view: "And this view is the truth." And his descent is established in the two Sahihs (al-Bukhari and Muslim): "The son of Mary will soon descend among you as a just judge."
@@ -256,13 +254,12 @@ The fifth juz' (the Qur'an is divided into thirty parts, each called a juz') is 
 
 **The weak.** In the fifth juz': the orphan, and the woman, and the oppressed in Makkah, and the Qur'an coming down to defend an innocent man who had been accused of theft. And in the sixth, the Qur'an defends Mary (Maryam), the innocent: {{4:156|and their saying against Mary a great slander}}, and it says: {{4:148|Allah does not like the public mention of evil except by one who has been wronged}}.
 
-In the next episode, we begin the fourth juz' with Surah Ali 'Imran. And its opening: {{3:1-2|Alif, Lam, Meem. Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence}}.
+In the next episode, we begin Surah Ali 'Imran. And its opening: {{3:1-2|Alif, Lam, Meem. Allah - there is no deity except Him, the Ever-Living, the Sustainer of existence}}.
 
 <details>
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The end of the surah going back to its beginning, and the link with Ali 'Imran: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the reports about "made to resemble him to them."
 
 </details>

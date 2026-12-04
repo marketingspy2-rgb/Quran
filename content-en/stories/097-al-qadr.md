@@ -4,7 +4,11 @@
 
 A story about a night longer than a lifetime.
 
-In Al-Bayyinah you saw people who were tied up in what they were in, who wouldn't move {{98:1|until there came to them clear evidence}}. And the clear evidence turned out to be a Qur'an, recited by a Messenger. So when did this Qur'an come down? And how did it begin? This surah tells you about the night.
+When did the Qur'an come down? And how did it begin?
+
+If you've just read the story of Al-Bayyinah, you saw people there who were tied up in what they were in, who wouldn't move {{98:1|until there came to them clear evidence}}. And the clear evidence turned out to be a Qur'an, recited by a Messenger.
+
+This surah tells you about the night it came down.
 
 {{97:1|Indeed, We sent the Qur'an down during the Night of Decree}}.
 
@@ -46,7 +50,7 @@ But why don't we know it exactly? There's a story in Sahih al-Bukhari. The Proph
 
 Even what was lost turned out to hold good. Instead of standing in prayer for one night, you stand for ten nights. And every night you say: maybe this is it.
 
-And it's reported that 'A'ishah (may Allah be pleased with her) asked the Prophet: if I knew it was the Night of Decree, what should I say? And he taught her: "O Allah, You are Pardoning and You love to pardon, so pardon me." (The hadith is in Ahmad and al-Tirmidhi, and its grading needs confirming.)
+And it's reported that 'A'ishah (may Allah be pleased with her) asked the Prophet: if I knew it was the Night of Decree, what should I say? And he taught her: "O Allah, You are Pardoning and You love to pardon, so pardon me."
 
 Now look at where the surah started and where it ended. It started with something coming down: "We sent it down." The Qur'an coming down from above. And the angels coming down too. And it ended with something rising: "the emergence of dawn." The light rising. It's as if the whole night is a coming down from the heavens, until the morning rises.
 
@@ -64,7 +68,6 @@ But first: if you knew you had one night worth your whole lifetime, what's the f
 - Its being Makkan according to most, and the view that it is Madinan: Ibn 'Ashur.
 - "Whoever stands in prayer on the Night of Decree out of faith and seeking reward": al-Bukhari (1901) and Muslim (760).
 - "I came out to tell you about the Night of Decree, but so-and-so and so-and-so quarrelled": Sahih al-Bukhari (2023).
-- "O Allah, You are Pardoning and You love to pardon, so pardon me": Ibn Kathir from Ahmad, and al-Tirmidhi. (Its grading needs confirming.)
-- The explanation of "out of faith and seeking reward," and the parallel between "We sent it down" and "the emergence of dawn": editorial notes that need review.
+- "O Allah, You are Pardoning and You love to pardon, so pardon me": Ahmad, al-Tirmidhi (3513), who said *hasan sahih*, and Ibn Majah (3850), graded sahih by al-Albani, as cited by Ibn Kathir.
 
 </details>

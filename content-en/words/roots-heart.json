@@ -104,12 +104,12 @@
   {
    "root": "لبب",
    "group": "heart",
-   "title": "اللُّب",
+   "title": "The lubb (اللُّب): the mind's core",
    "short": "The pure mind",
    "hook": "The Qur'an never uses lubb (لب), the pure mind, in the singular. Every time it is ulu al-albab (أولو الألباب), \"those of understanding.\"",
    "core": [
     "The *lubb* of anything is its pure, unmixed part, like the kernel of a fruit inside its shell. And a person's *lubb* is his pure mind, which neither whims nor desires have covered over.",
-    "That's why al-Raghib said: every *lubb* is a mind (*'aql*), but not every mind is a *lubb*. In other words, the *lubb* is a higher level.",
+    "That's why al-Raghib quoted those who said: every *lubb* is a mind (*'aql*), but not every mind is a *lubb*. In other words, the *lubb* is a higher level.",
     "The word occurs {n:لبب} times, and always in one form: *ulu al-albab* or *uli al-albab*, \"those of understanding.\" And if you follow it, you find it comes after things that need deep thought: the creation of the heavens and the earth, the wisdom of legal retribution, the stories of the prophets."
    ],
    "senses": [
@@ -181,7 +181,7 @@
     },
     {
      "t": "Going back from a place",
-     "d": "The daughters of Shu'ayb wait {{28:23|until the shepherds dispatch [their flocks]}}: the Arabic verb is *yusdir*, meaning until the shepherds leave with their flocks.",
+     "d": "The two daughters in Madyan wait {{28:23|until the shepherds dispatch [their flocks]}}: the Arabic verb is *yusdir*, meaning until the shepherds leave with their flocks.",
      "ref": "28:23"
     }
    ]
@@ -329,7 +329,7 @@
   {
    "root": "ذكر",
    "group": "heart",
-   "title": "الذِّكر",
+   "title": "Dhikr (الذِّكر): remembrance",
    "short": "A thing being present in the heart",
    "hook": "Dhikr (ذكر), remembrance, is the opposite of forgetting. And the Qur'an itself is named al-Dhikr, \"the Reminder.\"",
    "core": [

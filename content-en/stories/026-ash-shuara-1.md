@@ -12,7 +12,7 @@ Al-Biqa'i says that the aim of the surah is "that this Book makes clear in itsel
 
 Quraysh (the tribe that ruled Makkah) used to say about the Qur'an: it's poetry. And the whole surah is an answer: no, this isn't poetry. And at its end it compares the two for you.
 
-And do you remember the end of An-Naml? {{27:92|And to recite the Qur'an}}. And Ash-Shu'ara' begins with the same thing: {{26:2|These are the verses of the clear Book}}.
+Near the end of An-Naml, the surah right after it in the mushaf, comes {{27:92|And to recite the Qur'an}}. And Ash-Shu'ara' begins with the same thing: {{26:2|These are the verses of the clear Book}}.
 
 ## Perhaps you would kill yourself with grief
 
@@ -69,8 +69,6 @@ After every prophet's story, you'll hear them. Like the refrain in a poem.
 Why "the Exalted in Might, the Merciful" (*al-'Aziz al-Rahim*) in particular? Al-Sa'di explains: "The Exalted in Might, who destroyed the wretched with all kinds of punishment; the Merciful to the blessed, in that He saved them from every evil and trial."
 
 In every story you'll see both: the might in the destruction of the deniers, and the mercy in the rescue of the believers.
-
-(Note: the refrain being repeated eight times in the surah is according to the well-known count, and needs checking. An editorial note that needs review.)
 
 ## The first story: Moses
 
@@ -182,8 +180,6 @@ And al-Sa'di explains: "And in it is a hint and a pointer that the madness you a
 
 And notice how Moses' answers build up: Lord of the heavens and the earth, then your Lord and the Lord of your forefathers, then Lord of the east and the west. And at first {{26:24|if you should be convinced}}, and at the last {{26:28|if you were to reason}}.
 
-(Note: noticing the build-up between the two endings "convinced" and "reason" is a personal reflection. An editorial note that needs review.)
-
 ## I will surely place you among those imprisoned
 
 {{26:29|[Pharaoh] said, "If you take a god other than me, I will surely place you among those imprisoned}}
@@ -272,8 +268,6 @@ And here is the moment: {{26:46|So the magicians fell down in prostration [to Al
 
 Notice the verb: *fa-ulqiya*, literally "they were thrown down." It's in the passive voice. As if someone threw them to the ground. It didn't say "so they prostrated." As if the prostration came over them in spite of themselves, from the force of what they saw.
 
-(Note: the point about *fa-ulqiya* being in the passive is mentioned by the scholars of rhetoric (*balaghah*), and we have not quoted it word for word from the sources relied on here. An editorial note that needs review.)
-
 And al-Sa'di says: "When the magicians saw this great sign, they became certain, through their knowledge, that this was not magic."
 
 They became certain. Because they were the people of the craft. They knew what magic is and what isn't.
@@ -328,6 +322,5 @@ And after it, the story of Abraham (Ibrahim). And one of the most beautiful desc
 - "It was named Ash-Shu'ara' because, among the surahs of the Noble Qur'an, it alone mentions the misguided poets and the believing poets, and describes their state": al-Tafsir al-Muyassar.
 - "That this Book makes clear in itself, by its inimitability, that it is from Allah," and "the strongest proof of that, through how the Qur'an differs from poetry in the loftiness of its standing and the straightness of its ways": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the number of times the refrain is repeated; the build-up between "convinced" and "reason"; *fa-ulqiya* being in the passive.
 
 </details>

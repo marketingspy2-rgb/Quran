@@ -84,7 +84,7 @@ const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>';
 
 // ---------- the screens (added to the page once) ----------
 $('tabs').insertAdjacentHTML('beforeend', '<a href="#prophets" data-tab="prophets"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2"/><circle cx="12" cy="8" r="2"/><circle cx="19" cy="15" r="2"/><path d="M6.2 16.4l4.6-6.8M13.8 9.2l3.6 4.4"/></svg><span>الأنبياء</span></a>');
-$('tabs').insertAdjacentHTML('beforebegin', `
+$('main').insertAdjacentHTML('beforeend', `
 <section class="view tabbed" id="prophets" hidden>
   <header class="top"><div><p class="hello">من آدم إلى محمد ﷺ</p><h1 class="h-title">قصص الأنبياء</h1></div></header>
   <div id="pHome"></div>
@@ -128,7 +128,7 @@ $('tabs').insertAdjacentHTML('beforebegin', `
   <p class="g-ref" id="pvK"></p><h2 class="pv-t" id="pvT"></h2><div class="pv-body" id="pvBody"></div><div class="pv-foot" id="pvFoot"></div>
 </div>`);
 // A door to the section from the home screen.
-$('journeyMini').insertAdjacentHTML('afterend', `<a class="p-new" href="#prophets"><span class="p-new-art">${art('musa')}</span><span class="jm-in"><b>جديد</b><span class="jm-t">قصص الأنبياء</span><span class="jm-s">كل نبي، من كل السور اللي حكت قصته</span></span>${CHEV}</a>`);
+// (Home no longer lists sections one by one; «قصص الأنبياء» is a door on the sections screen.)
 
 // ---------- data ----------
 let D = null, loading = null;
@@ -313,7 +313,7 @@ function openSurah(n) {
   for (const s of D.stories) for (const a of s.apps) if (a.s === n) rows.push({ s, a });
   rows.sort((x, y) => x.a.a - y.a.a);
   const note = D.surahNotes[n];
-  $('pssK').textContent = count(new Set(rows.map(r => r.s.id)).size, 'قصة وحدة', 'قصتين', 'قصص', 'قصة') + ' في هالسورة · مسودة';
+  $('pssK').textContent = count(new Set(rows.map(r => r.s.id)).size, 'قصة وحدة', 'قصتين', 'قصص', 'قصة') + ' في هالسورة';
   $('pssT').textContent = 'سورة ' + D.surahNames[n];
   $('pssBody').innerHTML = (note ? `<p class="ps-note">${esc(note.note)}</p>${note.src ? `<p class="ps-src">اعتمدنا على: ${esc(note.src)}</p>` : ''}` : '') +
     rows.map(({ s, a }) => `<div class="ps-row"><a href="#p/${s.id}">${esc(s.name)}</a><button type="button" data-r="${a.s}:${a.a}${a.b !== a.a ? '-' + a.b : ''}">${a.b !== a.a ? 'الآيات ' + AR(a.a) + '–' + AR(a.b) : 'الآية ' + AR(a.a)}</button><p>${esc(a.angle)}</p></div>`).join('') +
@@ -391,7 +391,7 @@ function renderStory(s) {
   $('psKicker').textContent = (idx ? 'قصص الأنبياء · ' + AR(idx) + ' من ' + AR(D.prophets.length) : 'قصص قرآنية') + (s.people ? ' · ' + s.people : '');
   $('psTitle').textContent = s.title; $('psTopT').textContent = s.name;
   $('psSub').textContent = s.tagline;
-  $('psChips').innerHTML = `<span class="pill">${minutes(s.min)}</span>${s.count ? `<span class="pill">الاسم ورد ${count(s.count, 'مرة', 'مرتين', 'مرات', 'مرة')}</span>` : ''}<span class="pill">مسودة</span>`;
+  $('psChips').innerHTML = `<span class="pill">${minutes(s.min)}</span>${s.count ? `<span class="pill">الاسم ورد ${count(s.count, 'مرة', 'مرتين', 'مرات', 'مرة')}</span>` : ''}`;
   document.title = s.title + ' · قصص الأنبياء';
 
   let html = `<div class="stats p-stats"><div class="stat"><b>${AR(s.apps.length)}</b><span>موضع في القرآن</span></div><div class="stat"><b>${AR(surahs)}</b><span>سورة</span></div><div class="stat"><b>${AR(n)}</b><span>فصل</span></div><div class="stat"><b>${AR(s.verses)}</b><span>استشهاد بآية</span></div></div>
@@ -442,7 +442,7 @@ async function openChapter(s, n) {
   $('prKicker').textContent = s.name + ' · ' + chName(n) + ' من ' + AR(s.ch.length);
   $('prTitle').textContent = c.t; $('prTopT').textContent = s.name + ' · ' + AR(n) + '/' + AR(s.ch.length);
   $('prSub').textContent = c.d || '';
-  $('prChips').innerHTML = `<span class="pill">${minutes(c.min)}</span><span class="pill">مسودة</span>`;
+  $('prChips').innerHTML = `<span class="pill">${minutes(c.min)}</span>`;
   $('prBack').href = '#p/' + s.id; $('prAll').href = '#p/' + s.id;
   document.title = c.t + ' · ' + s.name;
   const body = $('prBody');
@@ -474,9 +474,10 @@ function updateDock() {
   const s = byId[cur]; if (!s || view !== 'pread') return;
   const c = s.ch[curCh - 1], f = Math.min(1, root.scrollTop / Math.max(1, root.scrollHeight - root.clientHeight));
   $('prRing').style.strokeDashoffset = (97.4 * (1 - f)).toFixed(1);
-  $('prPct').textContent = AR(Math.round(f * 100)) + '٪';
+  const pct = Math.round(f * 100);
+  $('prPct').textContent = pct ? AR(pct) + '٪' : minutes(c.min);
   const left = Math.ceil(c.min * (1 - f));
-  $('prLeft').textContent = chDone(s.id, curCh) ? 'خلصته' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);
+  $('prLeft').textContent = chDone(s.id, curCh) ? 'خلصته' : !pct ? 'قراءة' : left <= 0 ? 'وصلت للنهاية' : 'باقي ' + minutes(left);
 }
 function finish(s, n) {
   const p = prog(pk(s.id, n)); if (p.done) return;
@@ -486,6 +487,7 @@ function finish(s, n) {
   if (window.qisasConfetti && (storyDone(s) || n === 1)) window.qisasConfetti(LOOK[s.id].slice(1).concat(['#ffffff']));
   updateDock();
 }
+let lastY = 0;
 function onScroll() {
   if (view === 'pstory') { if (!coverH) coverH = $('pstory').querySelector('.cover').offsetHeight; $('psTop').classList.toggle('solid', scrollY > coverH - 70); return; }
   if (view !== 'pread') return;
@@ -493,6 +495,11 @@ function onScroll() {
   const y = scrollY;
   if (!reduce && y < coverH) $('prArt').style.transform = `translateY(${(y * 0.35).toFixed(1)}px)`;
   $('prTop').classList.toggle('solid', y > coverH - 70);
+  // like the surah stories: the dock steps aside while reading down, and comes back on the way up or at the end
+  const atEnd = y + innerHeight > root.scrollHeight - 40;
+  if (y > lastY + 6 && y > coverH && !atEnd) $('prDock').classList.add('tuck');
+  else if (y < lastY - 6 || atEnd || y < coverH) $('prDock').classList.remove('tuck');
+  lastY = y;
   updateDock();
   const s = byId[cur];
   if (!s || $('prBody').classList.contains('loading')) return;

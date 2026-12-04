@@ -66,7 +66,7 @@ And that's the fourth time. And the last in this full form.
 
 The story of Pharaoh is the shortest story. Only two ayahs (verses).
 
-But look at the words "all of them": {{54:42|They denied Our signs, all of them}}. Al-Sa'di says that Allah supported Moses (Musa) "with clear signs and dazzling miracles, and made them witness lessons that no one else witnessed."
+But look at the words "all of them": {{54:42|They denied Our signs, all of them}}. Al-Sa'di says that Allah supported Moses (Musa) "with dazzling signs and overpowering miracles, and made them witness lessons that He made no one else witness."
 
 Pharaoh and his people saw more than anyone. The staff, and the hand, and the flood, and the locusts, and the sea splitting. And they denied all of it.
 
@@ -94,11 +94,11 @@ They have only one thing: we are many. We are a united group. We will win.
 
 And here there is a really lovely story.
 
-Ibn Kathir mentioned from 'Ikrimah that when this ayah came down in Makkah, 'Umar ibn al-Khattab (may Allah be pleased with him) wondered: "Which assembly will be defeated? Which assembly will be overcome?"
+Ibn Kathir mentioned a narration from 'Ikrimah (and 'Ikrimah never met 'Umar, so the narration is broken) that when this ayah came down in Makkah, 'Umar ibn al-Khattab (may Allah be pleased with him) wondered: "Which assembly will be defeated? Which assembly will be overcome?"
 
 Because the Muslims in Makkah were few. Weak. They had no army. How could {{54:45|[Their] assembly will be defeated}} be?
 
-And years later, on the day of Badr, 'Umar saw the Prophet ﷺ wearing his armor and reciting this ayah. 'Umar said: "Then I knew its interpretation that day." (The report of 'Ikrimah from 'Umar is in Ibn Abi Hatim, and the basis of the Prophet ﷺ reciting it on the day of Badr is in al-Bukhari; editorial note, needs review.)
+And years later, on the day of Badr, 'Umar saw the Prophet ﷺ wearing his armor and reciting this ayah. 'Umar said: "Then I knew its interpretation that day."
 
 The hadith is in al-Bukhari, from Ibn 'Abbas: the Prophet ﷺ was in a tent on the day of Badr, supplicating: "I implore You by Your covenant and Your promise. O Allah, if You will, You will never be worshipped after today." Then Abu Bakr (may Allah be pleased with him) took him by the hand and said: "Enough, O Messenger of Allah! You have pleaded insistently with your Lord." So the Prophet ﷺ came out "leaping forward in his armor," reciting: {{54:45|[Their] assembly will be defeated, and they will turn their backs [in retreat]}}.
 
@@ -136,7 +136,7 @@ In other words, they came to argue about destiny. And the answer: everything is 
 
 And al-Sa'di explains: Allah created everything "by a decree that His knowledge preceded and His Pen wrote, with its time and its measure."
 
-Think about it. Everything. The size of an atom. The place of a star. The day you were born. The color of your eyes. All of it is "with predestination." Not chance. (The matter of destiny is a question of belief; editorial note, needs review.)
+Think about it. Everything. The size of an atom. The place of a star. The day you were born. The color of your eyes. All of it is "with predestination." Not chance.
 
 And do you remember Surah Ar-Rahman? {{55:5|The sun and the moon [move] by precise calculation}}. The same idea. The whole universe is balanced, calculated, measured out.
 
@@ -194,7 +194,7 @@ And the end of the surah: {{54:55|In a seat of honor}}. Safety. Firmness. Nearne
 
 The surah began with something coming near to you while you are afraid. And it ended with you being the one who comes near to Allah, at peace. And the difference between the two: {{54:17|so is there any who will remember}}.
 
-And at the beginning, people who {{54:2|if they see a miracle, they turn away}}. And at the end, people {{54:55|near a Sovereign, Perfect in Ability}}. The first saw with their eyes and didn't believe. And the last believed, and now they see. (A reflective link; editorial note, needs review.)
+And at the beginning, people who {{54:2|if they see a miracle, they turn away}}. And at the end, people {{54:55|near a Sovereign, Perfect in Ability}}. The first saw with their eyes and didn't believe. And the last believed, and now they see.
 
 ## What's coming next
 
@@ -212,6 +212,5 @@ And An-Najm holds a wondrous journey. The journey of an eye. The eye of the Prop
 - The story of Lot ("and forbade them from associating partners with Him, and from the immorality...," "And He pursued them with stones...," "as a reward for their gratitude...," "they came hurrying...," "So Allah commanded Jibril...," and "Allah turned their homes upside down over them..."), Pharaoh ("with clear signs..."), "Are your disbelievers better" ("If they were better than them..." and "And this has not happened..."), "And it happened as He had told...," "more disastrous and more bitter," the criminals ("They are astray in this world..." and "the noblest of their limbs..."), destiny ("by a decree that His knowledge preceded...," "'Be,' and it is... like the glance of the eye...," "And this is the reality of the decree and destiny...," and "So whatever befalls a person..."), "your kinds," and the righteous ("of ripe trees...," "So after this, do not ask...," and the prayer): al-Sa'di.
 - 'Umar's words ("Which assembly will be defeated?..." and "Then I knew its interpretation that day," from 'Ikrimah in Ibn Abi Hatim), the hadith of Ibn 'Abbas on the day of Badr (al-Bukhari), 'A'ishah's words ("There came down to Muhammad ﷺ in Makkah...," al-Bukhari), and the hadith of Abu Hurayrah about Quraysh arguing over destiny (Muslim): Ibn Kathir.
 - "To explain the end of An-Najm concerning the matter of the Hour...": al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the chain of the report from 'Umar; the matter of destiny; the link between *muqtadir* in the two ayahs; the link between the beginning and the end.
 
 </details>

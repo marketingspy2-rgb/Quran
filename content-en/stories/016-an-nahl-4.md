@@ -106,7 +106,7 @@ A clarification of all things. And al-Sa'di says: "Since this Qur'an is a clarif
 
 {{16:90|Indeed, Allah orders justice and good conduct and giving to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded}}
 
-And here is the ayah about which Ibn Mas'ud said: "The most comprehensive ayah in the Qur'an is in Surah An-Nahl." (Reported by al-Tabari, as Ibn Kathir relates, and the chain needs checking. Editorial note, needs review.)
+And here is the ayah about which Ibn Mas'ud said: "The most comprehensive ayah in the Qur'an is in Surah An-Nahl."
 
 {{16:90|Indeed, Allah orders justice and good conduct and giving to relatives and forbids immorality and bad conduct and oppression. He admonishes you that perhaps you will be reminded}}.
 
@@ -182,8 +182,6 @@ And al-Sa'di points out: "So he is no wise man who prefers the worthless thing t
 
 Notice: {{16:97|whether male or female}}. The promise is for both, with no difference. And remember the third episode? The man whose face turned dark when a daughter was born to him. Here the Qur'an says: the girl and the boy, both have the same promise.
 
-(Linking "whether male or female" to the ayah about being given news of a daughter is a reflection. Editorial note, needs review.)
-
 And what is the good life? Does it mean lots of money?
 
 Al-Sa'di says: "That is through the tranquility of his heart and the calm of his soul, and his not turning to what would unsettle his heart, and Allah provides him with lawful, good provision from where he does not expect."
@@ -219,6 +217,5 @@ In the last episode, the end of the surah: Abraham (Ibrahim), who "was a nation,
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Ibn Mas'ud's saying "the most comprehensive ayah" (al-Tabari), and Qatadah's words on good character: Tafsir Ibn Kathir.
-- Editorial notes needing review: the chain of Ibn Mas'ud's saying; the link between "whether male or female" and the ayah about being given news of a daughter.
 
 </details>

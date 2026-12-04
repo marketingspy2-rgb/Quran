@@ -4,7 +4,9 @@
 
 A story about the first word.
 
-In Al-Qadr you learned that the Qur'an came down on a night better than a thousand months. So what was the first word of it to come down? And where was the Prophet ﷺ when he heard it? This surah answers you, because, as Ibn 'Ashur says, it is "the first surah of the Qur'an to come down." And it is Makkan, revealed in Makkah, by agreement.
+What was the first word of the Qur'an to come down? And where was the Prophet ﷺ when he heard it? This surah answers you, because, as Ibn 'Ashur says, it is "the first surah of the Qur'an to come down." And it is Makkan, revealed in Makkah, by agreement.
+
+Coming from the story of Al-Qadr? You learned there that the Qur'an came down on a night better than a thousand months. Here are its first words.
 
 The story is in Sahih al-Bukhari and Muslim, and 'A'ishah (may Allah be pleased with her) tells it. When revelation first began, the Prophet ﷺ used to see true dreams in his sleep, and "he would not see a dream except that it came true like the breaking of dawn." In other words, what he saw in his sleep came true, as clear as the light of morning. Then he came to love being alone. So he would go out to a cave in a mountain near Makkah called Hira', and stay in it for nights at a time, worshipping.
 
@@ -16,7 +18,7 @@ Imagine: the very first word of the whole Qur'an came down to a man who didn't k
 
 And "in the name of your Lord" means begin with the name of Allah, not with your own strength. And "who created": al-Sa'di says this is "creation in general." Everything. And then "He singled out man." And *al-'alaq*, "a clinging substance," al-Muyassar explains as "a piece of thick red blood." In other words, a human being's beginning is a small piece of blood worth nothing.
 
-So why does He mention creation straight after the command to read? Al-Sa'di answers: "The One who created man and took care of arranging his affairs must arrange them through command and prohibition, and that is by sending messengers and sending down books." In other words, the One who created you is surely not going to leave you without a message telling you what to do.
+So why does He mention creation straight after the command to read? Al-Sa'di answers: "The One who created man and took care of arranging his affairs must arrange them through command and prohibition, and that is by sending the Messenger to them and sending down the books to them." In other words, the One who created you is surely not going to leave you without a message telling you what to do.
 
 And here comes the name of the surah. Al-Muyassar says it was called Al-'Alaq (The Clinging Clot) "because the word al-'alaq occurs" at its beginning. And Ibn 'Ashur says that its well-known name in the days of the Companions was "Surah Iqra' bismi Rabbik," "Read in the name of your Lord." And al-Biqa'i notices something lovely in the two names: "Iqra'" points to the command, and "Al-'Alaq" points to creation. One name tells you what's asked of you, and one name reminds you where you came from.
 
@@ -84,7 +86,7 @@ But first: when was the last time you stayed long in your prostration, and made 
 <summary>Sources</summary>
 
 - "the first surah of the Qur'an to come down," its being Makkan by agreement, its name "Surah Iqra' bismi Rabbik," that what came down in the cave was five ayahs, and "his nation would come to know reading, writing and knowledge": Ibn 'Ashur.
-- The hadith of the beginning of revelation ("like the breaking of dawn," "I am not a reader," "Wrap me up," and Khadijah's words): al-Bukhari (3) and Muslim (160), via Ibn Kathir.
+- The hadith of the beginning of revelation ("like the breaking of dawn," "I am not a reader," "Wrap me up," and Khadijah's words): al-Bukhari (3, 4953, the wording is his) and Muslim (160), via Ibn Kathir.
 - "creation in general," "He singled out man," "must arrange them through command and prohibition," "the most Generous," the pen "by which knowledge is preserved and rights are recorded," "upon guidance" as "knowing the truth and acting on it" and "Is it right to forbid someone whose description is this," "We will surely seize him by his forelock," "lying in what it says," "the people of his gathering," "the keepers of Hell," and "general, for everyone who forbids good": al-Sa'di.
 - "a piece of thick red blood," the reason for the name, and "a servant of Ours": al-Muyassar.
 - "Iqra'" for the command and "Al-'Alaq" for creation, the end of the surah going back to its beginning, and "there is no prayer except with recitation": al-Biqa'i, Nazm al-Durar.
@@ -92,9 +94,8 @@ But first: when was the last time you stayed long in your prostration, and made 
 - "with his heart trembling," *kalla* meaning truly, "man" for the species, "self-sufficient through health, he forgets sickness," the explanation of "Do not obey him," and prostration as a pillar: Ibn 'Uthaymeen.
 - "If I see Muhammad praying at the Ka'bah": Sahih al-Bukhari (4958).
 - "a trench of fire, and terror, and wings": Sahih Muslim (2797), with the wording in al-Tabari as Ibn Kathir reports it.
-- "I have more people in my gathering than anyone in this valley": Ahmad and al-Tirmidhi (3349), and al-Tirmidhi said: *hasan gharib sahih*, and the wording is Ahmad's. (Needs confirming.)
+- "I have more people in my gathering than anyone in this valley": Ahmad and al-Tirmidhi (3349), and al-Tirmidhi said: *hasan gharib sahih*, and the wording is Ahmad's.
 - "The closest a servant is to his Lord is while he is prostrating": Sahih Muslim (482).
 - The Companions prostrating at it with the Prophet ﷺ: Sahih Muslim (578), from Abu Hurayrah.
-- The parallel between the cave and the prayer at the Ka'bah, and linking Al-'Alaq with "the best of stature": an editorial note that needs review.
 
 </details>

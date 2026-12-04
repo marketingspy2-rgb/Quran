@@ -130,8 +130,6 @@ The gold people scramble for in this world becomes, in Paradise, a plate you eat
 
 And remember the hadith (a report of the Prophet's words) of the Prophet ﷺ that Ibn Kathir mentions, which is in the two Sahihs (al-Bukhari and Muslim): "Do not drink from vessels of gold and silver, and do not eat from plates made of them, for they are theirs in this world and ours in the Hereafter."
 
-(Linking "plates of gold" to Pharaoh's bracelets and the disbelievers' gold ornament is an editorial note that needs review.)
-
 And {{43:71|therein is whatever the souls desire and [what] delights the eyes}}. Al-Sa'di says: "This wording is all-embracing; it takes in every bliss, every joy, every delight of the eye and every happiness of the heart."
 
 In other words, anything you wish for. And anything that is a pleasure for your eyes.
@@ -202,8 +200,6 @@ And al-Sa'di mentions a second possible meaning: "So I am the first of the worsh
 
 And right after it: {{43:82|Exalted is the Lord of the heavens and the earth, Lord of the Throne, above what they describe}}. Complete declaration of His being above all that.
 
-(This ayah involves a question of belief, and the ways of explaining it need verifying. A delicate place. An editorial note that needs review)
-
 ## A deity in the heaven, and a deity on the earth
 
 {{43:83|So leave them to converse vainly and amuse themselves until they meet their Day which they are promised}}
@@ -217,8 +213,6 @@ And then a tremendous ayah: {{43:84|And it is Allah who is [the only] deity in t
 What does it mean? That He is worshipped in the heaven, and worshipped on the earth. Al-Sa'di says: "For the people of the heavens, all of them, and the believers among the people of the earth worship Him and glorify Him."
 
 And al-Sa'di makes clear that what is meant is His divinity: "That is, His divinity and the love of Him are in both; as for Him, He is above His Throne, separate from His creation."
-
-(This place is one of the ayahs of the attributes. A delicate place. An editorial note that needs review)
 
 {{43:85|And blessed is He to whom belongs the dominion of the heavens and the earth and whatever is between them and with whom is knowledge of the Hour and to whom you will be returned}}
 
@@ -287,6 +281,5 @@ And not be divided. Remember {{43:65|But the denominations from among them diffe
 - Ibn 'Abbas's saying "they laugh," "It is the coming out of Jesus son of Mary before the Resurrection," "That is, every friendship and companionship for other than Allah...," and the hadith "for they are theirs in this world and ours in the Hereafter" (al-Bukhari and Muslim): Ibn Kathir.
 - "the good news of raising this nation high through reason and wisdom": al-Biqa'i, Nazm al-Durar.
 - The ayah of Al-Anbya', "Indeed, you [disbelievers] and what you worship other than Allah are the firewood of Hell," and the ayah of Ash-Shura, "to establish the religion and not be divided therein": the text of the Qur'an.
-- Editorial notes that need review: the ayah "I would be the first of [his] worshippers"; the ayah "deity in the heaven, and on the earth deity"; linking "plates of gold" to Pharaoh's bracelets and the gold ornament; the thread of this part, "Who do you follow?".
 
 </details>

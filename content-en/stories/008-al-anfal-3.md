@@ -118,7 +118,7 @@ In other words, when he saw the angels, he ran away.
 
 And al-Sa'di mentions a second possibility: that Satan "made it seem attractive to them, and whispered in their breasts," without taking on any shape.
 
-(The story of Iblees appearing in the form of Suraqah ibn Malik comes from reports of the sirah and the tafsir, and al-Sa'di himself mentioned the other possibility. An editorial note that needs review.)
+(The story of Iblees appearing in the form of Suraqah ibn Malik comes from reports of the sirah and the tafsir, and al-Sa'di himself mentioned the other possibility.)
 
 Either way, the lesson is the same. Satan encourages you to do wrong, and makes you promises. And when you fall, he disowns you. And do you remember Surah Ibrahim? Satan's speech on the Day of Resurrection: {{14:22|So do not blame me; but blame yourselves}}.
 
@@ -188,7 +188,7 @@ And al-Sa'di explains: "It is not lawful for you to act treacherously toward the
 
 Imagine. Even with an enemy you're afraid of, Islam says: don't betray. Make it clear to him first.
 
-(The rulings on treaties and war in these ayahs are set out in detail by the people of knowledge. An editorial note that needs review.)
+(The rulings on treaties and war in these ayahs are set out in detail by the people of knowledge.)
 
 In the last episode: {{8:60|And prepare against them whatever you are able of power}}. And {{8:61|And if they incline to peace, then incline to it [also]}}. And the story of the captives, and the rebuke.
 
@@ -196,6 +196,5 @@ In the last episode: {{8:60|And prepare against them whatever you are able of po
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need checking: Iblees appearing in the form of Suraqah; the rulings on treaties and war.
 
 </details>

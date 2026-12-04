@@ -138,7 +138,7 @@ And then he compares. He says that the Companions on the day of Badr said to the
 
 And they said: "And we do not say as the people of Moses said to Moses."
 
-(The Companions' words on the day of Badr were reported by al-Sa'di, and their origin is in the Sahih, from the words of al-Miqdad and the words of Sa'd ibn Mu'adh. An editorial note that needs review.)
+(The Companions' words on the day of Badr were reported by al-Sa'di, and their origin is in the Sahih, from the words of al-Miqdad and the words of Sa'd ibn Mu'adh.)
 
 And Moses? His heart broke: {{5:25|[Moses] said, "My Lord, indeed I do not possess except myself and my brother}}.
 
@@ -161,8 +161,6 @@ And here is the story of the first murder on earth.
 Two brothers. Each one offered something to Allah. One was accepted, and the other wasn't.
 
 And the Qur'an doesn't name them. And it doesn't say what exactly they offered.
-
-(They are commonly named Qabil and Habil (Cain and Abel), and reports are mentioned about the cause of the dispute, most of them from the Isra'iliyyat (reports from the People of the Book), so they were not mentioned. An editorial note that needs review.)
 
 And the other one was furious: {{5:27|I will surely kill you}}.
 
@@ -244,7 +242,7 @@ And straight after it: {{5:34|Except for those who return [repenting] before you
 
 Even here. The door of repentance is open.
 
-(The punishment for *hirabah* (armed robbery and spreading terror) and its details are judicial rulings on which the scholars disagree, and only the one in authority carries them out. An editorial note that needs review.)
+(The punishment for *hirabah* (armed robbery and spreading terror) and its details are judicial rulings on which the scholars disagree, and only the one in authority carries them out.)
 
 In the next episode: {{5:35|and seek the means [of nearness] to Him}}. And {{5:41|O Messenger, let them not grieve you}}. And the Torah and the Gospel and the Qur'an, and every Book {{5:46|in which was guidance and light}}.
 
@@ -253,6 +251,5 @@ In the next episode: {{5:35|and seek the means [of nearness] to Him}}. And {{5:4
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "the first son of Adam bears a share of its blood": Tafsir Ibn Kathir (and its origin is in the two Sahihs).
-- Editorial notes that need checking: the Companions' words on the day of Badr; the names of Adam's two sons and the cause of the dispute; the rulings on hirabah.
 
 </details>

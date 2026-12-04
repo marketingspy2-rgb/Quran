@@ -26,7 +26,7 @@ So what happened?
 
 {{37:76|The great affliction}}: the drowning, the harm, and the years of being called a liar. And the amazing thing is in the second ayah: {{37:77|And We made his descendants those remaining}}. Al-Sa'di says: "So all people are from the descendants of Noah (peace be upon him)."
 
-The ones who mocked him are gone. He is the one who remained. And everyone on earth today, you and me, is from his line. (This is the view of a number of scholars of tafsir, al-Sa'di among them here, and there is disagreement over the details. An editorial note that needs review.)
+The ones who mocked him are gone. He is the one who remained. And everyone on earth today, you and me, is from his line.
 
 ## The refrain
 
@@ -136,7 +136,7 @@ But Ibn Kathir explains what "lie" means here, and says: "This is not a real lie
 
 What does that mean? Abraham said words that could carry two meanings. The listener understands one meaning, and he means a different meaning that is true. This is called *al-ma'arid* (indirect speech). And Ibn Kathir says it was "an indirect way of speaking, for a lawful religious purpose."
 
-And Ibn Kathir reports from Sufyan that the meaning of "ill" here might be: struck by plague, that is, carrying a contagious disease. "And they used to flee from someone struck by plague, so he wanted to be left alone with their gods." There are other views on the meaning of "ill" and on the meaning of his look at the stars. (Editorial note that needs review: the reporting of the views on the meaning of {{37:89|Indeed, I am [about to be] ill}} and {{37:88|a look at the stars}} needs review by a specialist before publishing.)
+And Ibn Kathir reports from Sufyan that the meaning of "ill" here might be: struck by plague, that is, carrying a contagious disease. "And they used to flee from someone struck by plague, so he wanted to be left alone with their gods." There are other views on the meaning of "ill" and on the meaning of his look at the stars.
 
 What matters: why did he do this? So he could be alone with the idols. And that is what happened.
 
@@ -312,7 +312,7 @@ And the third way touches us. Every Eid al-Adha, when Muslims slaughter their sa
 
 {{37:111|Indeed, he was of Our believing servants}}
 
-The same refrain. But notice one small difference. With Noah it came as *inna kadhalika najzi al-muhsinin*, "Indeed, We thus reward the doers of good." Here it comes as *kadhalika najzi al-muhsinin*, without *inna*, "Indeed, We." (Saheeh International's English is the same in both places.) Why? Because {{37:105|Indeed, We thus reward the doers of good}} came a few ayahs earlier, in the middle of the story, with the call. So here that was enough. (This is the writer's own reflection on the difference, not reported from a scholar of tafsir. An editorial note that needs review.)
+The same refrain. But notice one small difference. With Noah it came as *inna kadhalika najzi al-muhsinin*, "Indeed, We thus reward the doers of good." Here it comes as *kadhalika najzi al-muhsinin*, without *inna*, "Indeed, We." (Saheeh International's English is the same in both places.) Why? Because {{37:105|Indeed, We thus reward the doers of good}} came a few ayahs earlier, in the middle of the story, with the call. So here that was enough.
 
 And al-Sa'di explains {{37:111|Indeed, he was of Our believing servants}} here: those "whose faith brought them to the level of certainty."
 
@@ -326,7 +326,7 @@ And here comes Ibn Kathir's and al-Sa'di's evidence that the one who was to be s
 
 And in Surah Hud, the good news of Isaac came like this: {{11:71|Then We gave her good tidings of Isaac and after Isaac, Jacob}}. In other words, Allah promised that Isaac would grow up and have a son called Jacob (Ya'qub). So how could Abraham be commanded to sacrifice him while he was still young, when the promise was that he would live and have a son? Al-Sa'di says: "So this shows that Isaac was not the one to be sacrificed."
 
-And Ibn Kathir mentions that "a group of the people of knowledge" said the one to be sacrificed was Isaac, but he says: "And that is not in the Book or the Sunnah, and I do not think it was taken from anyone but the rabbis of the People of the Book." (Editorial note that needs review: there is an old disagreement on this question, mentioned by Ibn Kathir, and the story here follows the view that Ibn Kathir and al-Sa'di judged stronger.)
+And Ibn Kathir mentions that "a group of the people of knowledge" said the one to be sacrificed was Isaac, but he says: "And that is not in the Book or the Sunnah, and I do not think it was taken from anyone but the rabbis of the People of the Book."
 
 ## Descendants with both kinds
 
@@ -364,6 +364,5 @@ In the next episode we'll carry on down the row: Moses and Aaron, and Elias, who
 - The hadith "Abraham (peace be upon him) never lied except three lies": in the two Sahihs (al-Bukhari and Muslim), and mentioned by al-Sa'di and Ibn Kathir.
 - "This is not a real lie of the kind whose doer is blamed, far from it, never; the word 'lie' was only used for this loosely," "an indirect way of speaking, for a lawful religious purpose," Sufyan's saying "And they used to flee from someone struck by plague, so he wanted to be left alone with their gods," 'Ubayd ibn 'Umayr's saying "The dreams of the prophets are revelation," "He only told his son about it so that it would be easier on him, and to test his patience, his endurance and his resolve, from a young age, in obeying Allah the Exalted and obeying his father," "a group of the people of knowledge," and "And that is not in the Book or the Sunnah, and I do not think it was taken from anyone but the rabbis of the People of the Book": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The ayah "Indeed, I am overpowered, so help": Al-Qamar 10. The ayah "The Day when there will not benefit [anyone] wealth or children. But only one who comes to Allah with a sound heart": Ash-Shu'ara' 88 to 89. The ayah "Then We gave her good tidings of Isaac and after Isaac, Jacob": Hud 71.
-- Editorial notes that need review: all people being descended from Noah; the views on "Indeed, I am ill" and "a look at the stars"; the difference between "Indeed, We thus" and "thus" (the writer's reflection); the question of who was to be sacrificed, and the view that it was Ishmael.
 
 </details>

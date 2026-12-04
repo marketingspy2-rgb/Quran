@@ -122,8 +122,6 @@ Maybe because what is meant is: the one who hears the words and understands them
 
 And al-Sa'di says: "And that the One who gave life to the earth after its death is able to give life to the dead."
 
-(Explaining why the ayah ends with "who listen" is a reflection. Editorial note, needs review.)
-
 ## The milk
 
 {{16:66|And indeed, for you in grazing livestock is a lesson. We give you drink from what is in their bellies - between excretion and blood - pure milk, palatable to drinkers}}
@@ -151,8 +149,6 @@ So next time you drink a glass of milk in the morning, stop for a second. This g
 *Sakar*, "intoxicant." Here is a word that needs explaining, and there are two views about it. Ibn Kathir and Ibn 'Ashur say: *sakar* is the intoxicating drink, and the ayah is Makkan, it came down before wine was forbidden, when it was still permitted, and later Allah abrogated its permission. The second view: *sakar* here means pleasant, permitted food and drink. And al-Sa'di is with the first view; he says that intoxicants "were lawful before that, then Allah abrogated the permission of intoxicants."
 
 And notice: the Qur'an separated {{16:67|intoxicant}} from {{16:67|good provision}}. As if it is hinting that the intoxicant is not part of the good provision. And the prohibition came later, in Madinah.
-
-(The explanation of *sakar* and the reference to the gradual prohibition need the reviewer's attention. Editorial note, needs review.)
 
 ## The bee
 
@@ -254,6 +250,5 @@ In the next episode, the ayah that Ibn Mas'ud (may Allah be pleased with him) sa
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The meaning of the *wahy* to the bee and the perfection of its houses, and the hadith "Allah has spoken the truth, and your brother's stomach has lied" (al-Bukhari and Muslim, from Abu Sa'id al-Khudri): Tafsir Ibn Kathir.
 - The view that *sakar* is the intoxicating drink before it was forbidden: Tafsir Ibn Kathir; and Ibn 'Ashur, al-Tahrir wa al-Tanwir.
-- Editorial notes needing review: explaining "a people who listen"; the explanation of *sakar* and the gradual prohibition.
 
 </details>

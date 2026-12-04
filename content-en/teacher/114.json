@@ -1,0 +1,63 @@
+{
+ "s": 114,
+ "line": "A story about the voice that talks inside you",
+ "about": "The last surah in the mushaf: three great descriptions of Allah, and an enemy whose whole power is a quiet voice.",
+ "hook": {
+  "q": "There's a voice inside you that sometimes says: \"Later. Leave it for later.\" When did you last hear it?",
+  "tip": "Let two or three of them share simple moments (prayer, studying, sleep). Then say: the last surah in the Qur'an talks about exactly this voice, and teaches you what to do with it."
+ },
+ "story": {
+  "text": [
+   "'Uqbah ibn 'Amir says the Prophet ﷺ once told him about ayahs revealed that night: there is nothing like them at all. And he named two surahs: Al-Falaq and An-Nas, which are called \"the two surahs of refuge\" (al-Mu'awwidhatayn).",
+   "The surah opens with three descriptions of Allah, one after another: the Lord of mankind, the Sovereign of mankind, the God of mankind. And then the enemy comes: not an army, but a quiet voice in the chest."
+  ],
+  "moment": "Satan crouches on the heart of the son of Adam; when he is absent-minded and heedless, he whispers, and when he remembers Allah, he retreats.",
+  "momentNote": "Ibn 'Abbas's words: he sits on your heart; when you're heedless he talks, and when you remember Allah he goes quiet and pulls back.",
+  "tip": "Tell them about the Companion who was riding behind the Prophet, and when the Prophet's donkey stumbled, said \"May Satan perish!\", and how the Prophet taught him to say \"Bismillah\" (in the name of Allah) instead, because it makes Satan shrink to the size of a fly."
+ },
+ "ayat": [1, 6],
+ "words": [
+  { "w": "أعوذ", "a": 1, "m": "I turn to someone and take shelter with them", "ex": "Like a small child scared of the dark who runs to his father and holds on tight." },
+  { "w": "الوسواس", "a": 4, "m": "the one who whispers", "ex": "Thoughts and illusions thrown into the heart that have no reality to them." },
+  { "w": "الخناس", "a": 4, "m": "the one who falls back, withdraws and disappears", "ex": "He pulls back the moment you remember Allah." },
+  { "w": "الجنة", "a": 6, "m": "the jinn", "ex": "The whispering comes from the jinn, and from people too." }
+ ],
+ "wordsSrc": "Ibn 'Uthaymeen and al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "Why does \"mankind\" come back every time?",
+  "body": "He didn't say \"the Lord of mankind, their King, their God\". He repeated the word \"mankind\" (al-nas) every time. Ibn 'Ashur says this repetition makes each description stand on its own. It's as if He's telling you: each one of these three is enough for you.",
+  "ask": "Put the three descriptions in order: Lord, Sovereign, God. Why did they come in this order?",
+  "answer": "It's the same road a person walks as they come to know their Lord: first they know He created them, then that He is the King who holds everything in His hand, then that He alone deserves to be worshipped.",
+  "src": "Ibn 'Ashur, al-Tahrir wa al-Tanwir"
+ },
+ "discuss": {
+  "q": "The whispering comes {{114:6|From among the jinn and mankind}}. How do people whisper?",
+  "reveal": "A friend who always tells you \"it's fine, there's nothing wrong with it\", or someone who, every time you sit with them, you get up further away from Allah.",
+  "kbar": "A question for adults: Ibn 'Ashur says «the whispering of people may be more dangerous, because they're closer to you»: you see them, you hear them, and you trust them. What do you do with this kind?",
+  "src": "Ibn 'Uthaymeen and Ibn 'Ashur"
+ },
+ "events": [
+  "Say: I seek refuge",
+  "in the Lord of mankind",
+  "the Sovereign of mankind",
+  "the God of mankind",
+  "from the evil of the retreating whisperer",
+  "who whispers into the breasts of mankind",
+  "from among the jinn and mankind"
+ ],
+ "orderT": "Put the ayahs in order",
+ "close": {
+  "say": "An enemy whose whole power is a quiet voice, and it disappears the moment you remember your Lord.",
+  "why": "When the Prophet ﷺ went to sleep, he would recite {{112:1|Say, \"He is Allah, [who is] One}} and the two surahs of refuge, blow lightly into his palms, and wipe his face and body with them.",
+  "ask": "Next time that voice comes and says \"later\", or \"you're no good\", what will you say back to it?"
+ },
+ "qs": [
+  { "f": "fh", "q": "How many times does the word \"mankind\" (al-nas) appear in the surah?", "o": ["Three times", "Four times", "Five times", "Six times"], "a": 2, "why": "Five times, and that's why it's called Surah An-Nas (Mankind)." },
+  { "f": "fh", "q": "What are the three descriptions of Allah at the start of the surah?", "o": ["Lord, Sovereign, God", "Most Merciful, Especially Merciful, King", "Creator, Provider, Lord", "Almighty, Wise, Lord"], "a": 0, "why": "The Lord of mankind, the Sovereign of mankind, the God of mankind." },
+  { "f": "fh", "q": "Where does the whisperer do its work?", "o": ["In the hand", "In the chest", "On the road", "At home"], "a": 1, "why": "{{114:5|Who whispers [evil] into the breasts of mankind}}: it can't force you; all it can do is talk." },
+  { "f": "fh", "q": "What did the Prophet teach the Companion to say when his donkey stumbled?", "o": ["May Satan perish", "Bismillah (in the name of Allah)", "O Gentle One", "Never mind"], "a": 1, "why": "When you say Bismillah, Satan shrinks until he is like a fly." },
+  { "f": "td", "q": "The surah before it, Al-Falaq, protects you from evil outside. What does An-Nas protect you from?", "o": ["Harmful animals", "The evil inside: the whispering", "Bad weather", "Bad neighbours"], "a": 1, "why": "Al-Biqa'i: Al-Falaq is for the calamities that come at you from outside, and An-Nas is for the faults within the self, whose root is the whispering." },
+  { "f": "td", "q": "The last surah in the Qur'an has Lord, King and God. Where do we find the same three?", "o": ["In Al-Fatihah", "In Al-Baqarah", "In Al-Kahf", "In Ya-Sin"], "a": 0, "why": "Al-Fatihah: Lord of the worlds, Sovereign of the Day of Recompense, It is You we worship. Al-Biqa'i: the end of the Qur'an is joined to its beginning." }
+ ],
+ "srcs": ["Sahih Muslim (814), from 'Uqbah ibn 'Amir", "Ibn 'Uthaymeen, and al-Tafsir al-Muyassar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Sa'di", "Ibn Kathir (the words of Ibn 'Abbas)", "Musnad Ahmad, and Ibn Kathir said: its chain is good and strong", "al-Biqa'i, Nazm al-Durar", "Sahih al-Bukhari (5017)"]
+}

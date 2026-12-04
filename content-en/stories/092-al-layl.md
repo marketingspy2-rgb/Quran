@@ -4,7 +4,9 @@
 
 A story about two roads.
 
-In Ad-Duha (The Morning Brightness) you heard Allah say to His Prophet ﷺ: {{93:5|And your Lord is going to give you, and you will be satisfied}}. Ad-Duha began with the day, and then the night. This surah is the other way round: it begins with the night, and then the day. And it ends with almost the same word: {{92:21|And he is going to be satisfied}}. But this time the promise isn't only for the Prophet. It's for anyone who walks a particular road.
+This surah begins with the night, and then the day, and it ends with a promise: {{92:21|And he is going to be satisfied}}.
+
+Its neighbor in the mushaf, Surah Ad-Duha (The Morning Brightness), is the other way round: it begins with the day, and then the night, and in it Allah says to His Prophet ﷺ: {{93:5|And your Lord is going to give you, and you will be satisfied}}. Almost the same word. But here the promise isn't only for the Prophet. It's for anyone who walks a particular road. If you've come here from the story of Ad-Duha, you've just heard that promise.
 
 {{92:1-2|By the night when it covers. And [by] the day when it appears}}.
 
@@ -84,7 +86,6 @@ But first: the last time you gave something, was it to someone who had done you 
 - The views on "the best [reward]," Ibn 'Abbas's words on "considers himself free of need," "part of the reward of a good deed is the good deed after it," Mujahid's words on *taradda* and *talazza*, the ayahs coming down about Abu Bakr and "the most deserving of the whole community to be covered by their general meaning," and the report of his freeing the weak, from al-Tabari: Ibn Kathir.
 - "Act, for each one is eased toward what he was created for": al-Bukhari (4945) and Muslim (2647).
 - The link to Ad-Duha, and "the state of the one who purified his soul and the state of the one who corrupted it" in the link to Ash-Shams: al-Biqa'i, Nazm al-Durar.
-- The report of Abu Bakr freeing the weak: narrated by al-Tabari with a chain that includes "some of my household." (Given as "it is narrated"; needs confirming.)
-- Linking "considers himself free of need" here with the same word in Al-'Alaq, and the contrast between "your efforts are diverse" and "the countenance of his Lord, Most High": an editorial note built on al-Sa'di's words, needs review.
+- The report of Abu Bakr freeing the weak: narrated by al-Tabari with a chain that includes "some of my household."
 
 </details>

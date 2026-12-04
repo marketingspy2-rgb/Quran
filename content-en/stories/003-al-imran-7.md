@@ -22,8 +22,6 @@ Imagine the nerve. When ayahs (verses) came down asking for charity, some of the
 
 And al-Sa'di says they said "the ugliest and most hideous of statements." And he says: "And among them they mentioned Finhas."
 
-(The occasion of revelation about Finhas the Jew is mentioned by the scholars of tafsir (explanation of the Qur'an), and its chain of narration should be checked. An editorial note that needs review.)
-
 {{3:181|We will record what they said}}.
 
 And then comfort for the Prophet ﷺ: {{3:184|Then if they deny you, [O Muhammad] - so were messengers denied before you}}.
@@ -90,15 +88,11 @@ And here, the closing.
 
 Ibn Kathir relates it from 'A'ishah. Bilal came to call the adhan (the call to prayer) for Fajr. And he found the Prophet ﷺ weeping. He said: O Messenger of Allah, why are you weeping?
 
-The Prophet ﷺ said: "Should I not be a grateful servant? And why should I not do so, when tonight there has been revealed to me: {{3:190|Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding}}."
+The Prophet ﷺ said: "Woe to you, Bilal, what would stop me from weeping, when tonight there has been revealed to me: {{3:190|Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding}}." (Narrated by Ibn Hibban in his Sahih, and quoted by Ibn Kathir.)
 
 Then he said: "Woe to whoever recites it and does not reflect on it."
 
-(The hadith was narrated by Ibn Hibban in his Sahih, as Ibn Kathir reports, and its chain of narration should be checked. An editorial note that needs review.)
-
 And when the Prophet ﷺ got up in the night, he would look up at the sky and recite these ayahs.
-
-(The Prophet's ﷺ reciting the end of Ali 'Imran when he got up in the night is established in the two Sahihs (al-Bukhari and Muslim) from the hadith of Ibn 'Abbas, and the wording should be checked. An editorial note that needs review.)
 
 Try it tonight. Go outside. And look up at the sky. The stars. And the darkness. And recite this ayah quietly.
 
@@ -184,8 +178,6 @@ You see them traveling, with their businesses, living it up. Don't be fooled. An
 
 Look. The surah began with the delegation of Najran. Christians who came to argue. And at its end: among the People of the Scripture there are people who believed. And humbled themselves.
 
-(The scholars of tafsir mention that the ayah came down about al-Najashi (the Negus, king of Abyssinia) and those of the People of the Scripture who believed; this should be checked. An editorial note that needs review.)
-
 ## Persevere and endure
 
 {{3:200|O you who have believed, persevere and endure and remain stationed and fear Allah that you may be successful}}
@@ -237,7 +229,7 @@ And al-Biqa'i says that the end of Al-Baqarah "is in reality Ayat al-Kursi (the 
 
 ## The threads of Juz' 4
 
-The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') has Ali 'Imran from ayah 93 to the end, and the beginning of An-Nisa' (which we wrote in full with the fifth and sixth juz'). And the threads:
+The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') has Ali 'Imran from ayah 92 to the end, and the beginning of An-Nisa' (which we wrote in full with the fifth and sixth juz'). And the threads:
 
 **Uhud and the orphans.** Ali 'Imran told the story of Uhud. Seventy martyrs. And the beginning of An-Nisa' (The Women)? It started with the orphans: {{4:2|And give to the orphans their properties}}. Remember? The orphans left behind by the martyrs of Uhud.
 
@@ -249,7 +241,7 @@ The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') ha
 
 **What you love.** {{3:92|Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love}}. And in An-Nisa': {{4:2|and do not substitute the defective [of your own] for the good [of theirs]}}. Don't take the good things from the orphan's wealth and give him the bad.
 
-In the next episode, we begin the third juz' with Surah Al-Baqarah. The longest surah in the Qur'an. And we start from its beginning: {{2:1-2|Alif, Lam, Meem. This is the Book about which there is no doubt}}.
+In the next episode, we begin Surah Al-Baqarah. The longest surah in the Qur'an. And we start from its beginning: {{2:1-2|Alif, Lam, Meem. This is the Book about which there is no doubt}}.
 
 <details>
 <summary>Sources</summary>
@@ -257,6 +249,5 @@ In the next episode, we begin the third juz' with Surah Al-Baqarah. The longest 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The end of the surah going back to its beginning, the link with Al-Baqarah, and the explanation of "endure and remain stationed": al-Biqa'i, Nazm al-Durar.
 - The hadith of Bilal and the Prophet's ﷺ weeping, and Umm Salamah's words: Tafsir Ibn Kathir.
-- Editorial notes that need review: the occasion of revelation of ayah 181; the chain of the hadith of Bilal; ayah 199 coming down about al-Najashi.
 
 </details>

@@ -4,7 +4,7 @@
 
 ## A complete story
 
-This surah is different from everything we've read so far.
+This surah is different from most of the surahs of the Qur'an.
 
 Most of the stories of the prophets come in pieces, spread over many surahs. The story of Moses (Musa) here, and the story of Noah (Nuh) there. But Joseph (Yusuf)? One long story, from beginning to end, in a single surah. And it isn't repeated anywhere else in the Qur'an.
 
@@ -140,8 +140,6 @@ Two reasons: being apart from him saddens me. And I fear the wolf for him.
 
 And some say that Jacob, without meaning to, handed them the excuse they would use. He said "the wolf," and they came back and said "a wolf ate him."
 
-(The observation that Jacob put the wolf excuse in their mouths is mentioned by some scholars of tafsir, and is not from al-Sa'di's text. Editorial note, needs review.)
-
 ## In the well
 
 {{12:15|So when they took him [out] and agreed to put him into the bottom of the well... But We inspired to him, "You will surely inform them [someday] about this affair of theirs while they do not perceive [your identity]}}
@@ -186,8 +184,6 @@ And Jacob didn't believe it: {{12:18|[Jacob] said, "Rather, your souls have enti
 
 And al-Sa'di mentions that he "saw, from the signs and circumstances and from Joseph's dream that he had told him, what pointed him to what he said." In other words, Jacob knew Joseph would have a great future. So how could he die now?
 
-(Some scholars of tafsir mention that the shirt was not torn, and that Jacob took this as proof of their lie; this is not from al-Sa'di's text here. Editorial note, needs review.)
-
 And then the greatest sentence in the episode: {{12:18|so patience is most fitting. And Allah is the one sought for help against that which you describe}}.
 
 What is this fitting, beautiful patience (*sabr jamil*)? Al-Sa'di says: "A beautiful patience, free of resentment and of complaining to the creation."
@@ -207,6 +203,5 @@ In the next episode, Joseph comes out of the well. And becomes a slave who is so
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah, why it is named so, and the comfort for the Prophet ﷺ: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: Jacob putting the wolf excuse in their mouths; the untorn shirt.
 
 </details>

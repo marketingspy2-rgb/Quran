@@ -4,7 +4,9 @@
 
 A story about an army that never arrived.
 
-In Quraysh you saw caravans traveling through the desert in safety, while people all around them were being snatched away. And a question was left over: why did the Arabs respect the Sanctuary (*al-Haram*, the sacred area around the Ka'bah) and its people that much?
+Why did the Arabs before Islam respect the Sanctuary (*al-Haram*, the sacred area around the Ka'bah) and its people that much? Quraysh's caravans traveled through the desert in safety, while people all around them were being snatched away, and no one touched them.
+
+Coming from the story of Surah Quraysh? This is the question it left you with.
 
 The answer is in this surah. And the story happened in the year the Prophet ﷺ was born. Al-Sa'di says this, and Ibn Kathir says it is "according to the best-known of the views."
 
@@ -56,9 +58,9 @@ The first scene is at al-Hudaybiyah. The Prophet was coming from Madinah to Makk
 
 And the second scene is on the day of the conquest of Makkah. The Prophet stood up and said: "Allah held back the elephant from Makkah, and gave His Messenger and the believers power over it."
 
-And do you remember the first surah we read in this collection? An-Nasr (The Help): {{110:1|When the victory of Allah has come and the conquest}}. This is that very conquest. The army that came to tear down the House was held back. And the Prophet who was born in the Year of the Elephant entered Makkah as a conqueror.
+And do you remember An-Nasr (The Help), which we read a few surahs ago? {{110:1|When the victory of Allah has come and the conquest}}. This is that very conquest. The army that came to tear down the House was held back. And the Prophet who was born in the Year of the Elephant entered Makkah as a conqueror.
 
-And it's as if we've read the Prophet's life backwards. We started with Surah An-Nasr, which came down near the end of his life. And we went back to the hard days of Makkah with Al-Kafirun (The Disbelievers) and Al-Kawthar (Abundance). And we've finished here, with a story that happened in the year he was born.
+And it's as if, from An-Nasr on, we've read the Prophet's life backwards. An-Nasr came down near the end of his life. And we went back to the hard days of Makkah with Al-Kafirun (The Disbelievers) and Al-Kawthar (Abundance). And we've arrived here, at a story that happened in the year he was born.
 
 And the surah that comes after it in our reading is Al-Humazah (The Backbiter). And al-Biqa'i says that Al-Humazah talks about a man who collects his money and counts it, and thinks his wealth will make him live forever. And Al-Fil came after it in the mushaf (the written copy of the Qur'an) to prove to you with a scene that "much wealth," and power, "may be followed by ruin." Abrahah had an army and an elephant, and he ended up as dry leaves.
 
@@ -75,6 +77,6 @@ Think about it: what is the thing you're afraid for, that you need to remember h
 - "We did not give you victory, O people of Quraysh... because you were better": Ibn Kathir.
 - Strengthening the Prophet ﷺ, the reason the story isn't repeated, and the surah being Makkan: Ibn 'Ashur.
 - "She was held back by the One who held back the elephant": Sahih al-Bukhari (2731).
-- "Allah held back the elephant from Makkah": al-Bukhari (112) and Muslim (1355).
+- "Allah held back the elephant from Makkah": al-Bukhari (2434) and Muslim (1355).
 
 </details>

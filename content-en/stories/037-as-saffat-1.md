@@ -232,8 +232,6 @@ Think about it. This man is in Paradise. And the first thing he feels isn't prid
 
 And think about the companion. How many companions do you have who bring you closer to Allah? And how many pull you away?
 
-(The picture of the companion and applying it to friendships today is an editorial note that needs review.)
-
 {{37:58|Then, are we not to die}}
 
 {{37:59|Except for our first death, and we will not be punished}}
@@ -308,6 +306,5 @@ In the next episode, we'll see the first of these chosen servants in the surah. 
 - The link between the name and the ayah "And indeed, we are those who line up [for prayer]. And indeed, we are those who exalt Allah": al-Biqa'i, Nazm al-Durar.
 - "In rows, in the service of their Lord," "they drive the clouds and other things by the command of Allah," "they recite the speech of Allah the Exalted," "devoted to their Lord, worshipping Him in His service, and they do not disobey Him for the blink of an eye," "for were it not for them, the sky would be a dark mass with no light in it," "So they must admit that the creation of the heavens and the earth is greater than the creation of people," "those who are of the same kind of deeds as them; each is joined to the one who is like him in his deeds," "with force and domination, and so you led us astray," "because they made their deeds sincerely for Allah, so He made them pure for Himself and singled them out for His mercy," "denied the resurrection and blamed me for believing in it," "And an evil soil points to an evil plant," and "they rush into misguidance": al-Sa'di.
 - The ayah "Indeed, the tree of zaqqum. Is food for the sinful": Ad-Dukhan 43 to 44. The ayah "Indeed, we found our fathers upon a religion": Az-Zukhruf 22.
-- Editorial notes that need review: tracking the repetition of "But not the chosen servants of Allah"; the meaning of "Lord of the sunrises"; the contrast between the people of the Fire blaming each other and the people of Paradise facing each other; applying the story of the companion to friendships today.
 
 </details>

@@ -54,7 +54,7 @@ And here is an ayah with great mercy in it.
 
 {{16:106|Whoever disbelieves in Allah after his belief... except for one who is forced [to renounce his religion] while his heart is secure in faith}}.
 
-Ibn Kathir reports from Ibn 'Abbas (may Allah be pleased with them both), through the chain of al-'Awfi, that it came down about 'Ammar ibn Yasir (may Allah be pleased with them both). The idol-worshippers tortured him until he said the words of disbelief, against his will. And he came to the Prophet ﷺ to apologize, broken-hearted. So the ayah came down. (The narration of al-'Awfi from Ibn 'Abbas has weakness in its chain, and Ibn Kathir mentions it along with the views of the Followers, the generation after the Companions. Editorial note, needs review.)
+Ibn Kathir reports from Ibn 'Abbas (may Allah be pleased with them both), through the chain of al-'Awfi, that it came down about 'Ammar ibn Yasir (may Allah be pleased with them both). The idol-worshippers tortured him until he said the words of disbelief, against his will. And he came to the Prophet ﷺ to apologize, broken-hearted. So the ayah came down. (The narration of al-'Awfi from Ibn 'Abbas has weakness in its chain, and Ibn Kathir mentions it along with the views of the Followers, the generation after the Companions.)
 
 Picture the situation. A man being tortured, who says a word with his tongue while his heart is full of faith. Allah says: there is nothing against him.
 
@@ -90,8 +90,6 @@ Stop at this expression. The Arabic says *adhaqaha libas*, literally "made it ta
 
 It means that hunger and fear became like clothes that covered them on every side. There was no place on their bodies that didn't feel it. And at the same time, they taste it, like a bitter taste in the mouth.
 
-(Explaining how tasting and clothing are joined is a reflection on the rhetoric. Editorial note, needs review.)
-
 ## Eat what is lawful
 
 {{16:114|Then eat of what Allah has provided for you [which is] lawful and good. And be grateful for the favor of Allah, if it is [indeed] Him that you worship}}
@@ -106,7 +104,7 @@ It means that hunger and fear became like clothes that covered them on every sid
 
 {{16:114|Then eat of what Allah has provided for you [which is] lawful and good}}.
 
-And al-Sa'di explains that lawful and good means it is not "among what Allah has forbidden, or the product of something taken by force." In other words, even if the food itself is lawful, if you got it with unlawful money or by stealing, it isn't good.
+And al-Sa'di explains that lawful and good means it is not "among what Allah has forbidden, or the result of something taken by force and the like." In other words, even if the food itself is lawful, if you got it with unlawful money or by stealing, it isn't good.
 
 And gratitude? Al-Sa'di names three things: "acknowledging the blessings in the heart, praising Allah for them, and using them in obedience to Allah."
 
@@ -156,8 +154,6 @@ And here is something worth noticing. A few ayahs earlier, the city {{16:112|den
 
 The whole surah is called "the Surah of Blessings" (*Surat al-Ni'am*). And at its end it sets two models in front of you: a city that denied the blessing and tasted hunger and fear. And a man who was grateful for it, and Allah chose him. And you choose.
 
-(The contrast between "it denied the favors of Allah" and "grateful for His favors" is a reflection. Editorial note, needs review.)
-
 And the result: {{16:121,16:122|Allah chose him and guided him to a straight path. And We gave him good in this world}}.
 
 And remember the second episode: {{16:30|For those who do good in this world is good}}? Abraham is the living example.
@@ -185,8 +181,6 @@ In other words, if you want to advise someone who doesn't pray, don't start with
 **Arguing in the way that is best.** If he has a doubt, or is convinced of something false, you discuss it with him. But in the best possible way. No shouting and no insults.
 
 And notice: the instruction is "good" (*hasanah*), and the arguing is "in a way that is best" (*ahsan*). In other words, arguing needs even more courtesy than instruction, because in an argument people's feelings run hotter.
-
-(The remark on the difference between "good" and "best" is a reflection. Editorial note, needs review.)
 
 ## And if you punish
 
@@ -240,8 +234,6 @@ And he notices a subtle difference. Al-Hijr ended with the word "your Lord" (*Ra
 
 And there is another thread. In Al-Hijr, Allah says to His Prophet: {{15:97|And We already know that your breast is constrained by what they say}}. And at the end of An-Nahl: {{16:127|and do not be in distress over what they conspire}}. As if An-Nahl completes the reassurance of Al-Hijr.
 
-(Linking "your breast is constrained" in Al-Hijr to "do not be in distress" in An-Nahl is a reflection. Editorial note, needs review.)
-
 In the next episode, we go back to Surah Al-Hijr from its beginning: {{15:2|Perhaps those who disbelieve will wish that they had been Muslims}}.
 
 <details>
@@ -250,6 +242,5 @@ In the next episode, we go back to Surah Al-Hijr from its beginning: {{15:2|Perh
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The narration of the coercion ayah coming down about 'Ammar ibn Yasir (al-'Awfi from Ibn 'Abbas): Tafsir Ibn Kathir.
 - The link between the end of Al-Hijr and the opening of An-Nahl: al-Biqa'i, Nazm al-Durar.
-- Editorial notes needing review: the chain of the 'Ammar narration; joining tasting and clothing; the contrast between "it denied the favors of Allah" and "grateful for His favors"; the difference between "good" and "best"; linking "your breast is constrained" to "do not be in distress."
 
 </details>

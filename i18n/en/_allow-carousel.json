@@ -1,0 +1,7 @@
+[
+"^const isAr = t => \\{ const s = String\\(t",
+"return tidy\\(b\\.textContent\\)\\.replace\\(/\\[",
+"^const isSrcDetails = el =>",
+"^const VERSE_REF = /",
+"document\\.fonts\\.load\\(`\\$\\{w\\} 40px Vazirmatn`, 'آب'\\)"
+]

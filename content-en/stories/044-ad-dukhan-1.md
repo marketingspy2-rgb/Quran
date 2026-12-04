@@ -2,9 +2,11 @@
 
 # Ad-Dukhan: Episode 1: A night, a smoke, and a still sea
 
-## From Al-Jathiyah to Ad-Dukhan
+## It begins with a night
 
-At the end of Al-Jathiyah (The Kneeling) we heard people saying: {{45:24|There is not but our worldly life; we die and live}}. And we said that Ad-Dukhan (The Smoke) would bring up the same idea, and would bring Pharaoh.
+This surah will bring Pharaoh, and it will bring people who say there is nothing after death.
+
+If you've come here from the story of Al-Jathiyah (The Kneeling), you heard people at its end saying: {{45:24|There is not but our worldly life; we die and live}}. Here is the same idea.
 
 But before all that, the surah begins with a night.
 
@@ -104,8 +106,6 @@ And {{44:16|the greatest assault}}, on this view, is the Battle of Badr.
 
 Al-Sa'di leans toward the first view, and then suggests combining them: that the first ayahs are about the Day of Resurrection, and that {{44:15|Indeed, We will remove the torment for a little}} is about what happened to Quraysh. And he says: "This is what appears to me and is preferred. And Allah knows best."
 
-(The views on the smoke, and the preference between them, are an editorial note that needs review.)
-
 But let me tell you something that brings all the views together. In every case, there are people asking: remove the torment from us, and we'll believe. And the reply: {{44:13|How will there be for them a reminder}}? Where would they get reminding from now? {{44:13|And there had come to them a clear Messenger}}. The Messenger was right there in front of them, and clear. And they said about him: {{44:14|[He was] taught [and is] a madman}}. Meaning someone taught by somebody else, and a madman.
 
 The problem isn't that the proof is lacking. The problem is that they don't want it.
@@ -150,7 +150,7 @@ They neither believed, nor left him alone.
 
 {{44:22|And [finally] he called to his Lord that these were a criminal people}}
 
-Look at the supplication. Moses (peace be upon him) didn't say out loud: O Lord, destroy them. He only said: O Lord, these are a criminal people. In other words, he described their state, and their state deserved punishment.
+Look at the wording of the supplication in this ayah. Moses (peace be upon him) didn't say here: O Lord, destroy them. He only said: O Lord, these are a criminal people. (In Surah Yunus he did pray against them openly: {{10:88|Our Lord, obliterate their wealth}}.) In other words, he described their state, and their state deserved punishment.
 
 And al-Sa'di says about this supplication: "This is a supplication by describing the state, which is more eloquent than words."
 
@@ -212,8 +212,6 @@ And his place of prayer on the earth, "where he used to pray and remember Allah,
 
 But Pharaoh's people? "They had no righteous traces on the earth, and no good used to rise up to Allah from them."
 
-(This report from Ibn 'Abbas is mentioned by Ibn Kathir, and its chain of narration needs verifying. An editorial note that needs review)
-
 Think about this question: if you died today, what place on the earth would miss you?
 
 ## The Children of Israel
@@ -242,6 +240,5 @@ And in Surah Az-Zukhruf (The Gold Adornments), which we'll reach soon, we'll see
 - "This is an oath by the Qur'an upon the Qur'an," "That is, abundant in good and blessing, and it is the Night of Decree, which is better than a thousand months," "So He sent down the best of speech, on the best of nights and days, to the best of mankind, in the language of the noble Arabs," "one of the writings that are written and set apart, and it matches the first Book," "Allah has not shown His servants any mercy greater than guiding them through the Books and the messengers," "Heedless of what they were created for...," the three views on the smoke and "which covers people and envelops them all when the Fire draws near to the criminals" and "This is what appears to me and is preferred. And Allah knows best," "We tested them and tried them by sending Our messenger Moses son of 'Imran to them," "of generosity and noble character what was not in others," "Send them off and release them from your torment," "by being too arrogant to worship Him and by rising high over the servants of Allah," "three levels" and "faith in me, and that is what I want from you" and "then leave me alone, neither against me nor for me; spare me your evil" and "Neither the first level nor the second came from them," "This is a supplication by describing the state, which is more eloquent than words," "That is, arrogant in the land without right": al-Sa'di.
 - The naming of the surah: al-Tafsir al-Muyassar.
 - The reply to the view that it is the night of the middle of Sha'ban, "He has gone far astray in his search, for the text of the Qur'an is that it is in Ramadan," "That is, on the Night of Decree the affairs of the year are separated out from the Preserved Tablet...," Ibn Mas'ud's words on the smoke, "years like the years of Joseph," "until they ate bones and dead animals" and "like smoke" (in the two Sahihs), the hadith of the ten signs (Muslim), "Moses wanted to strike it with his staff so that it would go back as it had been...," Ibn 'Abbas's saying "As it is, and go on," "noble, elegant dwellings and fine places," and the report from Ibn 'Abbas on the weeping of the sky and the earth: Ibn Kathir.
-- Editorial notes that need review: the views on the smoke and the preference between them; the chain of the report on the weeping of the sky and the earth; linking *ta'lu* and *'aliyan*; the thread of this part, "Who do you follow?".
 
 </details>

@@ -4,7 +4,9 @@
 
 A story about a time when you were nothing, a time when you'll be in a bliss you can't imagine, and the road in between.
 
-In Al-Mursalat (Those Sent Forth) you saw "the righteous" among "shades and springs" in just two lines, and then the surah went back to the deniers. Now, in Surah Al-Insan (Man), the picture opens up completely. You'll see who these people are, what they used to do in this world, and where they will end up.
+This surah shows you the people the Qur'an calls *al-abrar*, the righteous: who they are, what they used to do in this world, and where they will end up.
+
+If you've just read the story of Al-Mursalat (Those Sent Forth), you saw "the righteous" there among "shades and springs" in just two lines, and then the surah went back to the deniers. Here the picture opens up completely.
 
 But first, something you may already know: the Prophet ﷺ used to recite this surah every week. Ibn Kathir mentions that in Sahih Muslim, from Ibn 'Abbas, "the Messenger of Allah ﷺ used to recite in the dawn prayer on Friday *Alif Lam Mim Tanzil* (Surah As-Sajdah) and {{76:1|Has there [not] come upon man}}." In other words, every Friday, at Fajr (the dawn prayer), the Companions heard this surah. And maybe you've heard it in your own mosque on a Friday too, without noticing.
 
@@ -32,7 +34,7 @@ And so that the test would be fair, Allah gave you its tools: {{76:2|and We made
 
 And then you choose: {{76:3|be he grateful or be he ungrateful}}. There's no third choice. And al-Sa'di says people were divided "into the one grateful for Allah's blessing upon him, who carries out the rights of Allah that He has entrusted him with," "and the one ungrateful for the blessings." And Ibn Kathir mentions a hadith in Sahih Muslim in which the Prophet ﷺ says: "Every person goes out in the morning and sells himself: either he destroys himself or he sets himself free." In other words, everyone goes out in the morning and sells himself. Either he sells it for something that ruins him, or for something that frees him.
 
-Notice that the word is "grateful" (*shakir*), not "believer." Why? Because the surah began by reminding you of blessings: you were nothing, and you became a human being who hears and sees. So the natural question is: will you be grateful? Or will you be ungrateful for the blessing? (This is an editorial note and needs review.)
+Notice that the word is "grateful" (*shakir*), not "believer." Why? Because the surah began by reminding you of blessings: you were nothing, and you became a human being who hears and sees. So the natural question is: will you be grateful? Or will you be ungrateful for the blessing?
 
 {{76:4|Indeed, We have prepared for the disbelievers chains and shackles and a blaze}}.
 
@@ -50,7 +52,7 @@ All right: what did these people do to deserve all this? The surah pauses its de
 
 {{76:7|They [are those who] fulfill [their] vows and fear a Day whose evil will be widespread}}.
 
-The first: fulfillling vows. A *nadhr*, a "vow," means binding yourself to an act of obedience that wasn't obligatory on you. For example, you say: I owe it to Allah to fast three days. The Prophet ﷺ forbade people from rushing to make vows, but whoever vows an act of obedience must fulfilll it, and this is what the ayah praises. Al-Sa'di notices something clever: "If they fulfilll the vow, when it was not obligatory on them except by their making it obligatory on themselves, then their doing and carrying out the original obligations is all the more certain, and all the more fitting." In other words, someone who keeps a thing he bound himself to will surely keep what Allah has bound him to.
+The first: fulfilling vows. A *nadhr*, a "vow," means binding yourself to an act of obedience that wasn't obligatory on you. For example, you say: I owe it to Allah to fast three days. The Prophet ﷺ forbade people from rushing to make vows, but whoever vows an act of obedience must fulfill it, and this is what the ayah praises. Al-Sa'di notices something clever: "If they fulfill the vow, when it was not obligatory on them except by their making it obligatory on themselves, then their doing and carrying out the original obligations is all the more certain, and all the more fitting." In other words, someone who keeps a thing he bound himself to will surely keep what Allah has bound him to.
 
 And the second: fearing a Day "whose evil will be widespread." *Mustatir*, "widespread," comes from *tara*, "to fly": an evil that flies out and spreads everywhere. Al-Sa'di says: "that is, rampant and spreading." And this fear isn't a fear that paralyzes you. Al-Sa'di says: "So they feared that its evil would reach them, and they abandoned every cause that would bring that about." A fear that moves you.
 
@@ -94,7 +96,7 @@ And after that the surah opens Paradise up for you in detail. Let me go through 
 
 {{76:22|[And it will be said], "Indeed, this is for you a reward, and your effort has been appreciated}}.
 
-Pay attention to this word: *mashkur*, "appreciated," which literally means "thanked," from the same root as *shakir*, "grateful." At the start of the surah, man was choosing to be "grateful" or "ungrateful." And now, whoever chose gratitude, Allah thanks his effort. And al-Sa'di says: "that is, for even a little of it, Allah gives you lasting bliss beyond counting." You thanked Allah for His blessings, and Allah thanked you for your deeds, and gave you far more than what you did. (The link between *shakir*, "grateful," and *mashkur*, "appreciated," is an editorial note and needs review.)
+Pay attention to this word: *mashkur*, "appreciated," which literally means "thanked," from the same root as *shakir*, "grateful." At the start of the surah, man was choosing to be "grateful" or "ungrateful." And now, whoever chose gratitude, Allah thanks his effort. And al-Sa'di says: "that is, for even a little of it, Allah gives you lasting bliss beyond counting." You thanked Allah for His blessings, and Allah thanked you for your deeds, and gave you far more than what you did.
 
 And remember the righteous when they said {{76:9|We wish not from you reward or gratitude}}? They didn't ask people for thanks. So the thanks came to them from Allah.
 
@@ -133,13 +135,12 @@ But first: the righteous said {{76:9|We wish not from you reward or gratitude}}.
 <details>
 <summary>Sources</summary>
 
-- Its recitation in the dawn prayer on Friday: Sahih Muslim, via Ibn Kathir. (The hadith number needs confirming.)
+- Its recitation in the dawn prayer on Friday: Sahih Muslim, via Ibn Kathir.
 - "And it is Makkan": Ibn Kathir, al-Sa'di.
 - The reason for the name, "he was not anything worth mentioning," "We test him with the duties of the religion," "so that he may hear the ayahs, and see the proofs," the explanation of the needy, the orphan and the captive, "faces frown on it," and "they love this world and are taken up with it": al-Muyassar.
-- "The first state of man, his beginning, the one in between, and his last," "when he was nothing at all," "will he see his first state," the sending of messengers and scriptures, people's division into grateful and ungrateful, the explanation of the chains, shackles and blaze, the definition of the righteous, the *kafur*, "the defects found in this world in the names that Allah mentioned are in Paradise are absent in the Hereafter," "make it gush forth wherever they wish," fulfillling vows being "all the more certain, and all the more fitting," "rampant and spreading," "they put the love of Allah first," "neither a reward in money nor praise in words," "with the tongue of their state," "hard and tight," "bliss outside and inside," the three kinds of patience, the couches, "he reaches it standing or sitting," the silver glasses, "neither more nor less," "so that its taste and its fragrance are pleasant," the naming of Salsabil, "winning the sight of the Merciful Lord," "for even a little of it," "be patient with His decree of fate," "they command only what their own desires want," "patience is helped by carrying out the worship of Allah," "behind them, that is, ahead of them," "We made their build firm," "gives people the choice," and "Allah's will always comes to pass": al-Sa'di.
-- "That is, mixtures," Ibn 'Abbas's saying on the *amshaj*, "We made it clear to him and explained it," the hadith "Every person goes out in the morning" (Muslim), the story of Ibn 'Umar and the grapes (al-Bayhaqi), the hadith "The best charity is that you give while you are healthy and tight-fisted" (in the Sahih), and Ibn 'Abbas's saying about the captives: Ibn Kathir. (The grading of the story of Ibn 'Umar in al-Bayhaqi needs confirming.)
+- "The first state of man, his beginning, the one in between, and his last," "when he was nothing at all," "will he see his first state," the sending of messengers and scriptures, people's division into grateful and ungrateful, the explanation of the chains, shackles and blaze, the definition of the righteous, the *kafur*, "the defects found in this world in the names that Allah mentioned are in Paradise are absent in the Hereafter," "make it gush forth wherever they wish," fulfilling vows being "all the more certain, and all the more fitting," "rampant and spreading," "they put the love of Allah first," "neither a reward in money nor praise in words," "with the tongue of their state," "hard and tight," "bliss outside and inside," the three kinds of patience, the couches, "he reaches it standing or sitting," the silver glasses, "neither more nor less," "so that its taste and its fragrance are pleasant," the naming of Salsabil, "winning the sight of the Merciful Lord," "for even a little of it," "be patient with His decree of fate," "they command only what their own desires want," "patience is helped by carrying out the worship of Allah," "behind them, that is, ahead of them," "We made their build firm," "gives people the choice," and "Allah's will always comes to pass": al-Sa'di.
+- "That is, mixtures," Ibn 'Abbas's saying on the *amshaj*, "We made it clear to him and explained it," the hadith "Every person goes out in the morning" (Muslim), the story of Ibn 'Umar and the grapes (al-Bayhaqi), the hadith "The best charity is that you give while you are healthy and tight-fisted" (in the Sahih), and Ibn 'Abbas's saying about the captives: Ibn Kathir.
 - "And since, at the end of Al-Qiyamah, the threat against denial of every kind came before": al-Biqa'i, Nazm al-Durar.
-- The choice of the word "grateful," and the link between "grateful" and "appreciated," and between "nor gratitude" and Allah's thanks: editorial notes, need review.
 - We have not mentioned the famous report that the ayahs about feeding came down about 'Ali and Fatimah (may Allah be pleased with them), because the scholars of hadith have questioned its authenticity.
 
 </details>

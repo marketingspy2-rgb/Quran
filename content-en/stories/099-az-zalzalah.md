@@ -4,7 +4,9 @@
 
 A story about one ayah that is enough.
 
-In Al-'Adiyat we stopped at a hadith (a report of the Prophet's words). The Prophet ﷺ said that horses are of different kinds: for one man a reward, for one man a cover, and for one man a burden of sin. So they asked him: all right, and donkeys? And he said, and the hadith is in al-Bukhari and Muslim: "Allah has not sent down anything about them except this unique, all-encompassing ayah."
+Let me start you off with a hadith (a report of the Prophet's words). The Prophet ﷺ said that horses are of different kinds: for one man a reward, for one man a cover, and for one man a burden of sin. So they asked him: all right, and donkeys? And he said, and the hadith is in al-Bukhari and Muslim: "Allah has not sent down anything about them except this unique, all-encompassing ayah."
+
+Coming from the story of Al-'Adiyat? You stopped at this hadith at its end.
 
 *Al-fadhdhah*, "unique," means one of a kind, with nothing like it. And *al-jami'ah*, "all-encompassing," means that it gathers up everything. One single ayah (verse) that covers every question you could ever ask about any deed. And that ayah is at the end of this surah. But before we get to it, we have to pass through an earthquake.
 
@@ -30,7 +32,7 @@ A short sentence. Imagine someone standing there, with the earth shaking under h
 
 The earth speaks. What does it say? Al-Sa'di answers: "It bears witness against those who did deeds, about the good and the evil they did on its back, for the earth is among the witnesses." In other words, every place you walked, and every corner where you did something, will bear witness.
 
-And there's a hadith, which Ibn Kathir passes on from Ahmad and al-Tirmidhi, that the Prophet recited this ayah and asked his Companions: "Do you know what its news is?" They said: Allah and His Messenger know best. He said: "Its news is that it will bear witness against every male and female servant about what they did on its back, saying: he did such-and-such, on such-and-such a day." (The grading of this hadith needs confirming.)
+And there's a hadith that is narrated, which Ibn Kathir passes on from Ahmad and al-Tirmidhi (al-Tirmidhi graded it authentic, and al-Albani graded its chain weak), that the Prophet recited this ayah and asked his Companions: "Do you know what its news is?" They said: Allah and His Messenger know best. He said: "Its news is that it will bear witness against every male and female servant about what they did on its back, saying: he did such-and-such, on such-and-such a day."
 
 Imagine: the earth gives the date, the day, and the place.
 
@@ -52,7 +54,7 @@ Nothing is small. A smile is written down. A word you hurt someone with is writt
 
 And in Sahih al-Bukhari, the Prophet said: "Protect yourselves from the Fire, even with half a date, even with a good word." Half a date. A word. And in Sahih Muslim: "Do not look down on any act of kindness, even meeting your brother with a cheerful face." And in al-Tirmidhi (who said it is *hasan*, good): "Every act of kindness is charity, and among acts of kindness is meeting your brother with a cheerful face, and pouring from your bucket into your brother's vessel." In other words, even if you just poured water from your bucket for your brother. Even if you just met someone with a smiling face. That's an act of kindness, and it will be on your scale.
 
-And it's reported, and Ibn Kathir passes it on from Ahmad, that a man named Sa'sa'ah came to the Prophet, and the Prophet recited these two ayahs to him, and Sa'sa'ah said: "That is enough for me! I don't mind if I never hear anything else." In other words, these were enough for him. (The grading of this report needs confirming.)
+And it's reported, and Ibn Kathir passes it on from Ahmad, that a man named Sa'sa'ah came to the Prophet, and the Prophet recited these two ayahs to him, and Sa'sa'ah said: "That is enough for me! I don't mind if I never hear anything else." In other words, these were enough for him.
 
 Now look at the beginning of the surah and its end. It started with the biggest thing possible: the whole earth shaking. And it ended with the smallest thing possible: a *dharrah*. It's as if the surah is saying: on this Day when the whole earth shakes, not even the weight of an ant will be lost.
 
@@ -67,8 +69,8 @@ But first: what is the *dharrah* you did today, without it ever crossing your mi
 - The passive "shows how easy the act is," leaving the earthquake vague "so that the mind may go to every length," and the link to Surah Al-Bayyinah: al-Biqa'i, Nazm al-Durar.
 - "the tremendous earthquake, the like of which has never been," "intoxicated" from being stunned, and *al-dharrah* as "the small ants": Ibn 'Uthaymeen.
 - The buildings falling, the burdens as "the dead and treasures," "What has happened to it," the earth's witness, "in different groups, unequal," and "the most insignificant of things" with the encouragement and warning: al-Sa'di.
-- "Do you know what its news is?": Ibn Kathir from Ahmad and al-Tirmidhi (3353). (Its grading needs confirming.)
+- "Do you know what its news is?": Ibn Kathir from Ahmad and al-Tirmidhi (3353), who said *hasan sahih*; al-Albani graded its chain weak.
 - "Protect yourselves from the Fire, even with half a date": Sahih al-Bukhari (7512). "Do not look down on any act of kindness": Sahih Muslim (2626). "and pouring from your bucket...": al-Tirmidhi (1970).
-- Sa'sa'ah's saying "That is enough for me": Ibn Kathir from Ahmad. (Its grading needs confirming.)
+- Sa'sa'ah's saying "That is enough for me": Ibn Kathir from Ahmad.
 
 </details>

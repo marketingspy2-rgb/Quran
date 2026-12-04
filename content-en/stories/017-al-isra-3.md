@@ -96,7 +96,7 @@ And now, an ayah (verse) for the believers. A very important one:
 
 He didn't say "to say what is good." He said *allati hiya ahsan*, {{17:53|that which is best}}. In other words, out of all the good words there are, choose the very best.
 
-Al-Sa'di says: "And that when the matter lies between two good things, one is commanded to prefer the better of the two."
+Al-Sa'di says: "And that when the matter lies between two good things, He commands preferring the better of the two, if it is not possible to combine them."
 
 Remember {{17:9|Indeed, this Qur'an guides to that which is most suitable}}? And remember {{17:34|And do not approach the property of an orphan, except in the way that is best}}? And now: {{17:53|to say that which is best}}. Each time the same Arabic phrase, *allati hiya*, "that which is," followed by a word meaning "the most." The Qur'an always raises your standard. Not just the good. The better.
 
@@ -168,7 +168,7 @@ The *ru'ya*, which Saheeh International renders as "the sight," means what the P
 
 In other words, he saw it with his own eyes. It wasn't a dream.
 
-And the accursed tree? Ibn 'Abbas says: "The tree of Zaqqum," a tree of the Hellfire.
+And the accursed tree? Ibn 'Abbas (may Allah be pleased with them both) says: "The tree of Zaqqum," a tree of the Hellfire.
 
 And why did they become a trial? Al-Sa'di says: because the Night Journey "broke the ordinary course of things," and the news of a tree "that grows at the bottom of Hellfire is also one of the extraordinary things." So the disbelievers grew in disbelief, and "some whose faith was weak turned back from it."
 
@@ -237,6 +237,5 @@ In the next episode, the sea. When you're in the middle of a wave, and everyone 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Ibn 'Abbas's words on the vision and the accursed tree: Tafsir Ibn Kathir.
-- Editorial notes needing review: none beyond what is mentioned in the text.
 
 </details>

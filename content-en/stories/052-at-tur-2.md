@@ -176,7 +176,7 @@ And do you remember Surah Al-Qamar? Noah's ship: {{54:14|Sailing under Our obser
 
 And this is the answer to our journey's question, "Do you see?", from its sweetest side. Maybe people don't see you. Maybe they call you a liar. But Allah sees you. And you are {{52:48|in Our eyes}}.
 
-And any one of us, when he feels wronged, or that no one understands him, or that no one sees how hard he's trying, this ayah is for him too. (An application; editorial note, needs review.)
+And any one of us, when he feels wronged, or that no one understands him, or that no one sees how hard he's trying, this ayah is for him too.
 
 {{52:48|And exalt [Allah] with praise of your Lord when you arise}}. Al-Sa'di mentioned that what is meant may be getting up at night, or standing up for the prayers.
 
@@ -223,6 +223,5 @@ And Adh-Dhariyat holds the ayah with which the whole journey of "Do you see?" wi
 - "For you are within Our sight and under Our protection," "when you get up from any gathering," and the hadith of the expiation of the gathering (al-Tirmidhi: "*hasan sahih*"): Ibn Kathir.
 - "That is: for We see you with Our eyes, and watch over you...": Ibn 'Uthaymeen.
 - "Since Adh-Dhariyat ended by confirming the threat...": al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the count of *am* (from counting the text of ayahs 30 to 43); the link between "and if they see" here and in Al-Qamar; the link between "in Our eyes" here and in Al-Qamar; the link between "after [the setting of] the stars" and "By the star when it descends"; the personal application of "for indeed, you are in Our eyes."
 
 </details>

@@ -2,13 +2,13 @@
 
 # Al-Baqarah: Episode 1: Guidance for the God-conscious
 
-## The last stop
+## The opening of Al-Baqarah
 
-We started from {{114:1|Say, "I seek refuge in the Lord of mankind}}. And we walked backwards. Surah by surah. Juz' by juz' (each of the thirty parts of the Qur'an).
-
-And now we've reached the longest surah in the Qur'an. Al-Baqarah (The Cow). And after it, only Al-Fatihah (The Opening) is left.
+This is the longest surah in the Qur'an. Al-Baqarah (The Cow).
 
 Picture Al-Baqarah as a whole city. In it you'll find belief, stories, the rules of fasting, Hajj, marriage, divorce, buying and selling, and debts. Almost everything.
+
+If you're reading in order, we started from {{114:1|Say, "I seek refuge in the Lord of mankind}}. And we walked backwards. Surah by surah. Juz' by juz' (each of the thirty parts of the Qur'an). And Al-Baqarah is the last stop on our journey, because we already stopped at Al-Fatihah (The Opening) after Juz 'Amma.
 
 ## Why "The Cow"?
 
@@ -27,8 +27,6 @@ The meaning: an ordinary cow. Ordinary people. A piece of meat. And a dead man s
 The surah has other names too. Al-Biqa'i says: "And it was called al-Zahra' (the Radiant One) because it lights up the road of guidance." Remember Ali 'Imran (The Family of 'Imran)? It comes after al-Zahra'. And the two of them together are "al-Zahrawan," the Two Radiant Ones.
 
 Al-Biqa'i also mentions that it is called "al-Sanam," the Hump. You know a camel's hump? It's the highest point on it. (There is a hadith about this in al-Tirmidhi: "Everything has a hump, and the hump of the Qur'an is Surah Al-Baqarah," but its chain of narration is da'if (weak).)
-
-(Several hadiths have come about the virtue of Al-Baqarah, among them that Satan does not enter the house in which it is recited, in Sahih Muslim; its wording should be checked. An editorial note that needs review.)
 
 ## This is the Book
 
@@ -50,7 +48,7 @@ It's as if you asked: O Lord, where is the guidance? And Allah answered: here it
 
 {{2:2|about which there is no doubt}}. Not a single doubt. Al-Sa'di says: "And denying that there is any doubt about it requires its opposite, since the opposite of doubt and uncertainty is certainty."
 
-{{2:2|a guidance for those conscious of Allah}}. The Arabic word is *al-muttaqin*, the God-conscious. Why only for them? Al-Sa'di says: "Because in itself it is guidance for all people." But the God-conscious are the ones who benefit from it. Like rain. It falls on everyone. But only good soil makes things grow.
+{{2:2|a guidance for those conscious of Allah}}. The Arabic word is *al-muttaqin*, the God-conscious. Why only for them? Al-Sa'di says: "Because in itself it is guidance for all of creation." But the God-conscious are the ones who benefit from it. Like rain. It falls on everyone. But only good soil makes things grow.
 
 ## Who believe in the unseen
 
@@ -260,7 +258,7 @@ And notice: {{2:23|upon Our Servant [Muhammad]}}. Al-Sa'di says: "And describing
 
 {{2:25|Whenever they are provided with a provision of fruit therefrom, they will say, "This is what we were provided with before." And it is given to them in likeness}}.
 
-It has been said: it looks like what came before in shape and name, but the taste is different. Al-Sa'di mentions the views, and prefers this one: "Its parts resemble one another in beauty, delight and enjoyment, and perhaps this is the best [view]." In other words, all of it is delicious; nothing there is any less than anything else.
+It has been said: it looks like what came before in shape and name, but the taste is different. Al-Sa'di mentions the views, and prefers this one: "Its parts resemble one another in beauty, delight and enjoyment, and perhaps this is the correct [view]." In other words, all of it is delicious; nothing there is any less than anything else.
 
 ## A mosquito or what is smaller than it
 
@@ -311,6 +309,5 @@ In the next episode, the story of the beginning. {{2:30|Indeed, I will make upon
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and its names Al-Baqarah, al-Zahra' and al-Sanam: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the hadiths on the virtue of Al-Baqarah.
 
 </details>

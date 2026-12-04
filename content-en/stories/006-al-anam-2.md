@@ -219,8 +219,6 @@ Every morning is a reminder of the resurrection on the Day of Resurrection.
 
 And that's why the Prophet ﷺ taught us to say when we wake up: "Praise be to Allah, who gave us life after He had caused us to die, and to Him is the rising."
 
-(The supplication is in Sahih al-Bukhari, and its wording should be checked. An editorial note that needs review.)
-
 In the next episode, Abraham (Ibrahim, peace be upon him). And the stars, and the moon, and the sun. And how he debated his people with proof, step by step.
 
 <details>
@@ -228,6 +226,5 @@ In the next episode, Abraham (Ibrahim, peace be upon him). And the stars, and th
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Sa'd ibn Abi Waqqas's words on the revelation of "And do not send away": Tafsir Ibn Kathir.
-- Editorial notes that need checking: the wording of the supplication on waking.
 
 </details>

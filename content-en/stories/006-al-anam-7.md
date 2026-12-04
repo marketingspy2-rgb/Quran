@@ -54,7 +54,7 @@ Al-Sa'di mentions: "Faith only benefits when it is by choice, not by compulsion.
 
 The value of faith is that you choose it while you haven't seen everything. If you'd seen everything, what would the test be?
 
-(The ayah mentions Allah's coming, and al-Sa'di affirms in it the way of Ahl al-Sunnah of affirming the attributes without likening them to anything. An editorial note that needs review.)
+(The ayah mentions Allah's coming, and al-Sa'di affirms in it the way of Ahl al-Sunnah of affirming the attributes without likening them to anything.)
 
 ## They divided their religion
 
@@ -102,7 +102,7 @@ And then comes what may be the most beautiful ayah in the surah:
 
 {{6:162|Say, "Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds}}.
 
-{{6:162|my rites of sacrifice}} (*nusuki*): that is, my slaughtering of animals. And pay attention. The whole surah has been about the polytheists who slaughter for their idols. And now: my sacrifice is for Allah.
+{{6:162|my rites of sacrifice}} (*nusuki*): that is, my slaughtering of animals. And pay attention. The surah has talked a lot about the polytheists who slaughter for their idols. And now: my sacrifice is for Allah.
 
 Al-Sa'di says about {{6:162|my living and my dying}}: "That is, what I do in my life, and what Allah brings about for me and decrees for me at my death."
 
@@ -132,7 +132,7 @@ Why is one person rich and another poor? One strong and another weak? {{6:165|th
 
 {{6:165|Indeed, your Lord is swift in penalty; but indeed, He is Forgiving and Merciful}}.
 
-Look. Punishment and mercy in one sentence. And al-Biqa'i notices something subtle. He says that {{6:165|but indeed, He is Forgiving and Merciful}} comes with emphasis (in the Arabic, with the emphatic words *inna* and *la-*), while {{6:165|swift in penalty}} doesn't. And this "looks back to His saying: {{6:12|He has decreed upon Himself mercy}}."
+Look. Punishment and mercy in one sentence. And al-Biqa'i notices something subtle. He says that {{6:165|but indeed, He is Forgiving and Merciful}} comes with extra emphasis (in the Arabic, with the emphatic words *inna* and *la-*), while {{6:165|swift in penalty}} doesn't get that extra emphasis. And this "looks back to His saying: {{6:12|He has decreed upon Himself mercy}}."
 
 Mercy is stronger. And do you remember Episode 1? {{6:12|He has decreed upon Himself mercy}}.
 
@@ -183,6 +183,5 @@ In the next episode, we begin the seventh juz' with Surah Al-Ma'idah. The surah 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The end of the surah returning to its beginning, the emphasis on mercy, and the link with Al-Ma'idah: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the attribute of coming.
 
 </details>

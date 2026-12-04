@@ -231,6 +231,25 @@ export function renderBody(body) {
 const verseHtml = t => esc(t).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
 
 // stories: [{ num, slug, ep, text }] so each verse can open the story that tells it.
+// The film «كل شيء زوجين» (content/wonders/azwaj-film.json): verses are never typed there, only
+// [ref, first word, end word] over the words of data/quran-simple.json (pause marks count as words); a bad range fails the build.
+export function buildFilm(root) {
+  const file = path.join(root, 'content/wonders/azwaj-film.json');
+  if (!fs.existsSync(file)) return null;
+  const f = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const q = JSON.parse(fs.readFileSync(path.join(root, 'data/quran-simple.json'), 'utf8'));
+  const verse = ([ref, from, to]) => {
+    const [s, a] = ref.split(':').map(Number);
+    const words = (q[s] && q[s][a - 1] || '').split(' ');
+    if (!words[0] || !(from >= 0 && to > from && to <= words.length)) throw new Error(`azwaj-film.json: bad verse ${ref} [${from}, ${to}]`);
+    const t = words.slice(from, to).join(' ');
+    if (/^[\u06D6-\u06ED]|[\u06D6-\u06ED]$/.test(t)) throw new Error(`azwaj-film.json: ${ref} starts or ends on a pause mark`);
+    return { t, ref: `${SURAH_NAMES[s]} ${toAr(a)}` };
+  };
+  const scene = x => ({ a: x.a, b: x.b, v: x.v.map(verse) });
+  return { id: f.id, title: f.title, hook: f.hook, src: f.src, open: scene(f.open), scenes: f.scenes.map(scene), end: { v: f.end.v.map(verse), say: f.end.say } };
+}
+
 export function buildWonders(root, stories = []) {
   const Q = loadQuran(root);
   const dir = path.join(root, 'content/wonders');
@@ -265,6 +284,7 @@ export function buildWonders(root, stories = []) {
       })),
       html: renderBody(e.body), quiz: e.quiz || null,
     })),
+    film: buildFilm(root),
   };
   return { data, warnings };
 }

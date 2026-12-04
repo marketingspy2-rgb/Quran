@@ -206,7 +206,7 @@ And al-Sa'di explains {{17:33|but let him not exceed limits}}: "either by mutila
 
 Even in retribution (*qisas*), there is justice. It doesn't become a blood feud.
 
-(Rulings on retribution and carrying it out are a matter for the courts and the legitimate authorities, not for individuals. Editorial note, needs review.)
+(Rulings on retribution and carrying it out are a matter for the courts and the legitimate authorities, not for individuals.)
 
 ## The orphan's property, the commitment, and the measure
 
@@ -305,6 +305,5 @@ In the next episode, people say about the Prophet ﷺ: {{17:47|You follow not bu
 
 - All the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The practical examples of "uff," "the noble word" and "lowering the wing" are the writer's own wording, based on al-Sa'di's explanation.
-- Editorial notes needing review: rulings on retribution are a matter for the courts.
 
 </details>

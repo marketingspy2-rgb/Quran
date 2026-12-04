@@ -18,7 +18,7 @@ And the story that makes this surah special: Ibn Kathir mentioned a hadith in al
 
 Imagine. The Prophet ﷺ recites it, and everyone around him prostrates. Even the polytheists. Except one man, who took some dust and put it to his forehead. He couldn't bring himself to prostrate, but he couldn't resist completely either. (And in the same narration in al-Bukhari, Ibn Mas'ud named him: Umayyah ibn Khalaf, and said: "Afterwards I saw him killed as a disbeliever.")
 
-And do you remember At-Tur (The Mount), the surah we'll go back to after this one? Its last ayah (verse) is: {{52:49|And in a part of the night exalt Him and after [the setting of] the stars}}. In other words, the time when the stars are leaving. And An-Najm began with {{53:1|By the star when it descends}}. The same sight. At-Tur ended with it, and An-Najm began with it. (A link between the end of At-Tur and the opening of An-Najm; editorial note, needs review.)
+And do you remember At-Tur (The Mount), the surah we'll go back to after this one? Its last ayah (verse) is: {{52:49|And in a part of the night exalt Him and after [the setting of] the stars}}. In other words, the time when the stars are leaving. And An-Najm began with {{53:1|By the star when it descends}}. The same sight. At-Tur ended with it, and An-Najm began with it.
 
 ## Why swear by the star?
 
@@ -102,7 +102,7 @@ This is complete seeing. The eye and the heart in agreement.
 
 ## Who did he see?
 
-And here is a big question on which the scholars have differed since the time of the Companions: whom did the Prophet ﷺ see? (A delicate matter of belief; editorial note, needs review.)
+And here is a big question on which the scholars have differed since the time of the Companions: whom did the Prophet ﷺ see?
 
 Al-Sa'di says: "But the correct view is the first one: that what is meant is Jibril, peace be upon him, as the context shows." And that the Prophet ﷺ "saw Jibril in his original form, the form he truly has, twice."
 
@@ -168,7 +168,7 @@ And Ibn Kathir mentioned a beautiful line of poetry:
 
 If anyone else had seen what he saw, he would have lost his way and been carried away with himself.
 
-And a lesson for you: your eye is a trust. Don't let it swerve. Even if there are glittering things all around you. (An application; editorial note, needs review.)
+And a lesson for you: your eye is a trust. Don't let it swerve. Even if there are glittering things all around you.
 
 {{53:18|He certainly saw of the greatest signs of his Lord}}. Al-Sa'di says: "of Paradise and the Fire and other things."
 
@@ -275,6 +275,5 @@ And in the next episode, one question will come to you: {{53:33|Have you seen th
 - "*Al-najm* is a generic noun...," "its falling on the horizon...," "For Allah the Exalted made the stars an adornment...," "If it were not for the knowledge inherited...," "to declare the Messenger free...," "to draw their attention to what they knew of him...," "And this shows that the Sunnah is revelation...," Jibril ("the best of the noble angels...," "strong enough to deliver the revelation...," and "strength, a fine form..."), "the heart of the Messenger and his sight agreed...," the view that the one seen was Jibril, "many of the scholars" who held that he saw Him, "visions do not encompass Him, even though they see Him" (from his tafsir of Al-An'am 103), the Lote Tree ("a truly immense tree..." and "Because whatever ascends from the earth ends at it..."), "And this is proof that Paradise...," "something tremendous whose description only Allah knows," "And this is the perfection of good manners..." and the ways of going wrong, "of Paradise and the Fire...," the names of the idols, "unjust and oppressive," "For the matter does not follow their wishes...," the two conditions of intercession, "For in matters of truth, certainty is a must," "knowledge is the best of knowledge...," *al-lamam*, "If it were not for His forgiveness...," the hadith "The five prayers...," "the weakness and feebleness," and "For the place of *taqwa* is the heart...": al-Sa'di.
 - The hadith of Ibn Mas'ud on the prostration (al-Bukhari), Jibril "with six hundred wings" (al-Bukhari), the hadith of 'A'ishah "the immensity of his form filling..." (Muslim), the hadith of 'A'ishah ("Whoever tells you that Muhammad saw his Lord has lied..."), the hadith of Abu Dharr ("Light: how could I see Him?", Muslim), the saying of Ibn 'Abbas ("Muhammad saw his Lord with his heart, twice," Muslim), "Whoever narrates from him that it was with the eyes has said something strange...," "moths of gold" (Muslim), Ibn 'Abbas's explanation of "The sight did not swerve," and the line of poetry "He saw the Garden of Refuge...": Ibn Kathir.
 - "Condemning *hawa*, because it produces misguidance and blindness": al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: the question of the Prophet ﷺ seeing his Lord and how the views are presented; the link between the end of At-Tur and the opening of An-Najm; the link between "nor did it transgress" and "That you not transgress within the balance"; the application to guarding the eyes; the link between "the Lote Tree of the Utmost Boundary" and "their sum of knowledge."
 
 </details>

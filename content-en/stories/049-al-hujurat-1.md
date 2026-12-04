@@ -4,7 +4,7 @@
 
 ## Where did this surah come from?
 
-Surah Qaf was Makkan. It speaks to people who hadn't believed, and tells them: Allah is able to bring you back.
+Surah Qaf, which comes right after it in the mushaf (the written copy of the Qur'an), is Makkan. It speaks to people who hadn't believed, and tells them: Allah is able to bring you back.
 
 But Al-Hujurat is different. Al-Hujurat is Madinan. In other words, it came down to people who had already believed, and were living with the Prophet ﷺ in Madinah.
 
@@ -110,7 +110,7 @@ Ibn Kathir reports that 'Umar heard two men raising their voices in the Prophet'
 
 And Ibn Kathir says: "And the scholars said: it is disliked to raise the voice at his grave, just as it was disliked in his lifetime."
 
-And there's a wider meaning. When a hadith of the Prophet ﷺ is read, or his words are mentioned, don't raise your voice against it in argument. That is part of the same good manners. (Extending these manners after his death to his hadith; an editorial note that needs review.)
+And there's a wider meaning. When a hadith of the Prophet ﷺ is read, or his words are mentioned, don't raise your voice against it in argument. That is part of the same good manners.
 
 ## From behind the private rooms
 
@@ -152,7 +152,7 @@ And the story is narrated through many routes, and among the best of them is Ima
 
 And the Prophet ﷺ got some men ready to go to al-Harith. But al-Harith himself was on his way to Madinah, and they met on the road. And he said: "No, by the One who sent Muhammad with the truth, I never saw him."
 
-The whole report was wrong. And if they had believed it straight away, there would have been fighting between Muslims. (The story of al-Walid ibn 'Uqbah has questions about its chains, and it concerns a Companion, so how it is presented is an editorial note that needs review.)
+The whole report was wrong. And if they had believed it straight away, there would have been fighting between Muslims.
 
 And al-Sa'di draws a lovely rule from it: "So in it is proof that the report of the truthful is accepted, the report of the liar is rejected, and the report of the *fasiq* is held back until checked."
 
@@ -176,7 +176,7 @@ Do you love faith? Do you feel at ease when you pray? Do you feel that the truth
 
 And al-Sa'di says how: "by what He placed in your hearts of love for the truth and preferring it."
 
-And the opposite: {{49:7|and has made hateful to you disbelief, defiance and disobedience}}. And here al-Sa'di distinguishes the words. *Fusuq*, "defiance": "the major sins." And *'isyan*, "disobedience": "the minor sins."
+And the opposite: {{49:7|and has made hateful to you disbelief, defiance and disobedience}}. And here al-Sa'di distinguishes the words. *Fusuq*, "defiance": "the major sins." And *'isyan*, "disobedience": "the sins below that," meaning the minor ones.
 
 Even the small sin, a good heart hates.
 
@@ -190,7 +190,7 @@ In other words, if you love good, don't give yourself the credit. This is a gift
 
 Notice the word. {{49:9|two factions among the believers}}. Even while they're fighting each other, Allah called them believers.
 
-And al-Sa'di says: "and that faith and the brotherhood of faith do not disappear when there is fighting." In other words, it's a major sin, but it doesn't take you out of Islam.
+And al-Sa'di says: "and that faith, and the brotherhood of faith, do not disappear when there is fighting, as with other major sins that are below shirk." In other words, it's a major sin, but it doesn't take you out of Islam.
 
 And Ibn Kathir reports a story from al-Bukhari and Muslim, from Anas. The Prophet ﷺ went to 'Abdullah ibn Ubayy, riding a donkey. And 'Abdullah ibn Ubayy said, with total rudeness: "Get away from me, by Allah, the smell of your donkey has bothered me."
 
@@ -210,7 +210,7 @@ And if it comes back? {{49:9|then make settlement between them in justice}}.
 
 Notice that making peace is mentioned twice. And the second time comes with "in justice." Why? Al-Sa'di says: "For a settlement may come about, but not with justice; rather with injustice and unfairness to one of the two sides."
 
-There's a settlement that looks like peace, but someone is wronged in it. That isn't the settlement Allah wants. (The ruling on fighting rebels belongs to those in authority and the people of knowledge; an editorial note that needs review.)
+There's a settlement that looks like peace, but someone is wronged in it. That isn't the settlement Allah wants.
 
 ## Brothers
 
@@ -224,7 +224,7 @@ And any Muslim anywhere in the world who believes in Allah, His angels, His book
 
 And notice: {{49:10|between your brothers}}. The Arabic, *akhawaykum*, is a dual: "your two brothers"; Saheeh International renders it "your brothers." A moment ago it said "two factions." And now it says "your two brothers." In other words, when you make peace between people who are fighting, see them as two brothers. Not two groups.
 
-And the last thing: {{49:10|that you may receive mercy}}. And al-Sa'di draws something frightening from it: "And that shows that failing to fulfilll the rights of the believers is among the greatest things that block mercy."
+And the last thing: {{49:10|that you may receive mercy}}. And al-Sa'di draws something frightening from it: "And that shows that failing to fulfill the rights of the believers is among the greatest things that block mercy."
 
 If you neglect the rights of your brothers, that is one of the biggest things that blocks Allah's mercy from you.
 
@@ -243,8 +243,7 @@ And the next episode continues with good manners toward people. Ridicule, nickna
 
 - The naming of the surah: al-Tafsir al-Muyassar.
 - The aim of the surah: al-Biqa'i (Nazm al-Durar).
-- "So they should not speak until he speaks...", "Rather, one should lower the voice...", "just as good manners with him...", "tested" ("He tried them and examined them...", "And in this is proof that Allah tests hearts...", "it is purified and refined for righteousness..."), the bedouins ("They were not patient and did not show good manners..." and "For a servant's manners are the sign of his reason"), the report of a *fasiq* ("So in it is proof that the report of the truthful is accepted..."), "by what He placed in your hearts of love for the truth and preferring it", *fusuq* and *'isyan*, "not by their own might and power", "and that faith and the brotherhood of faith do not disappear...", "For a settlement may come about...", "This is a bond that Allah has tied between the believers", "requires the believers to love for him...", "And that shows that failing to fulfilll the rights of the believers...": al-Sa'di.
+- "So they should not speak until he speaks...", "Rather, one should lower the voice...", "just as good manners with him...", "tested" ("He tried them and examined them...", "And in this is proof that Allah tests hearts...", "it is purified and refined for righteousness..."), the bedouins ("They were not patient and did not show good manners..." and "For a servant's manners are the sign of his reason"), the report of a *fasiq* ("So in it is proof that the report of the truthful is accepted..."), "by what He placed in your hearts of love for the truth and preferring it", *fusuq* and *'isyan*, "not by their own might and power", "and that faith and the brotherhood of faith do not disappear...", "For a settlement may come about...", "This is a bond that Allah has tied between the believers", "requires the believers to love for him...", "And that shows that failing to fulfill the rights of the believers...": al-Sa'di.
 - The sayings of Ibn 'Abbas and Mujahid on "do not put [yourselves] before", the story of Abu Bakr and 'Umar (al-Bukhari), the story of Thabit ibn Qays (al-Bukhari and Ahmad), 'Umar's words to two men from Ta'if, "And the scholars said: it is disliked to raise the voice at his grave...", the story of al-Aqra' ibn Habis and "That is Allah, the Mighty and Majestic", the story of al-Walid ibn 'Uqbah and al-Harith ibn Dirar (Ahmad), the story of 'Abdullah ibn Ubayy and the donkey (al-Bukhari and Muslim): Ibn Kathir.
-- Editorial notes that need review: extending the manners of not raising the voice to the hadith of the Prophet ﷺ after his death; the story of al-Walid ibn 'Uqbah, its chains and how it is presented, since it concerns a Companion; that fighting rebels belongs to those in authority and the people of knowledge.
 
 </details>

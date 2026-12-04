@@ -4,7 +4,9 @@
 
 A story about a chest that was opened up.
 
-In At-Tin you saw that man was created in the best of stature. And this surah takes you to the most perfect human being, the Prophet ﷺ. Al-Biqa'i says that in it Allah mentions "the most perfect of His creation and what He perfected him with."
+This surah takes you to the most perfect human being, the Prophet ﷺ. Al-Biqa'i says that in it Allah mentions "the most perfect of His creation and what He perfected him with."
+
+If you've just read the story of At-Tin, you saw there that man was created in the best of stature. Here is the most perfect of them all.
 
 And before we begin, imagine you're carrying something heavy on your back. So heavy you can feel your back creaking. And suddenly someone lifts it off you. That feeling is the heart of this surah.
 
@@ -38,7 +40,7 @@ First: notice the word "with." He didn't say "after hardship." He said "with." A
 
 And second, and this is what many scholars of tafsir (explanation of the Qur'an) love: the ayah is repeated. But notice the difference between the two words. In Arabic, *al-'usr*, "the hardship," comes with *al-*, "the." And *yusra*, "ease," comes without it. And what's the difference? Al-Sa'di explains: "Making 'hardship' definite in the two ayahs shows that it is one, and making 'ease' indefinite shows that it is repeated." In other words, the hardship both times is the same one: one single hardship. But the ease each time is a new ease. So you end up with one hardship, and two eases. And Ibn 'Ashur looks at it from another angle: that the repetition itself is emphasis, meaning ease wins out over hardship.
 
-That's why it's reported from Ibn 'Abbas, as Ibn 'Uthaymeen passes on, that he said at this ayah: "One hardship will never overcome two eases." (It's also reported as the Prophet's own words, *mursal* (a report missing the Companion in its chain), through al-Hasan, as Ibn Kathir mentions, and its grading needs confirming.)
+That's why it's reported from Ibn 'Abbas, as Ibn 'Uthaymeen passes on, that he said at this ayah: "One hardship will never overcome two eases."
 
 And Ibn 'Ashur says this promise means that "whenever a hardship comes to him, he will find ease in his affair." In other words, this is a rule, not a one-off.
 
@@ -71,7 +73,6 @@ But first: what is the hardship you're in right now? And where is the ease that'
 - "One hardship will never overcome two eases" from Ibn 'Abbas, and "tire yourself for another work": Ibn 'Uthaymeen.
 - "whenever a hardship comes to him," putting "to your Lord" first to make it exclusive, the names of the surah, its being Makkan, its coming down after Ad-Duha, and the saying of Tawus and 'Umar ibn 'Abd al-'Aziz: Ibn 'Ashur.
 - The reason for the name: al-Muyassar.
-- "One hardship will never overcome two eases" as the Prophet's words: a *mursal* report of al-Hasan in al-Tabari. (Its grading needs confirming.)
-- The parallel between Allah's actions at its beginning and the servant's actions at its end, and the link to Al-Kawthar: an editorial note that needs review.
+- "One hardship will never overcome two eases" as the Prophet's words: a *mursal* report of al-Hasan in al-Tabari.
 
 </details>

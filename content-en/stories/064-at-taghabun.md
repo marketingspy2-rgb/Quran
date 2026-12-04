@@ -4,7 +4,9 @@
 
 The story of one huge deal. Every one of us is in it, and there's a Day when we'll find out who got cheated.
 
-In At-Talaq you saw a home coming apart, and you saw how the Qur'an puts taqwa (being mindful of Allah and fearing Him) behind every ruling, even in the moment of parting. Now we're entering the surah that comes before it in the mushaf (the written copy of the Qur'an), and it has a strange sentence saying that your wife or your child might be {{64:14|enemies to you}}. And this sentence is the one that al-Biqa'i says made Surah At-Talaq come after it. Because enmity inside the home, as he puts it, "drags toward separation."
+This surah has a strange sentence saying that your wife or your child might be {{64:14|enemies to you}}.
+
+And this sentence is the one that al-Biqa'i says made Surah At-Talaq (Divorce) come after it in the mushaf (the written copy of the Qur'an). Because enmity inside the home, as he puts it, "drags toward separation." If you've come here from the story of At-Talaq, you saw a home coming apart there, and you saw how the Qur'an puts taqwa (being mindful of Allah and fearing Him) behind every ruling, even in the moment of parting.
 
 But before we reach the home, the surah starts far away. In the sky.
 
@@ -90,9 +92,9 @@ What does it mean that He guides his heart? Let me explain it practically. Two p
 
 What's the difference between them? Not the disaster. The heart. Al-Sa'di says: "So if he believes that it is from Allah, and is content with that and submits to His command, Allah guides his heart, so it becomes calm and is not shaken when disasters come."
 
-And 'Alqamah, one of the great Tabi'un (the generation who learned from the Companions), had this ayah recited in front of him and was asked about it, and he said, as Ibn Kathir reports: "It is the man who is struck by a disaster, and knows that it is from Allah, so he is content and submits." And Sa'id ibn Jubayr says that guiding the heart here means: "he says *istirja'*," that is, he says: {{2:156|Indeed we belong to Allah, and indeed to Him we will return}}. And Ibn Kathir says Allah guides his heart "to certainty, so he knows that what struck him was never going to miss him, and what missed him was never going to strike him."
+And 'Alqamah, one of the great Tabi'un (the generation who learned from the Companions), had this ayah recited in front of him and was asked about it, and he said, as Ibn Kathir reports: "It is the man who is struck by a disaster, and knows that it is from Allah, so he is content and submits." And Sa'id ibn Jubayr says that guiding the heart here means: "he says *istirja'*," that is, he says: {{2:156|Indeed we belong to Allah, and indeed to Him we will return}}. And Ibn 'Abbas says, as Ibn Kathir reports, that Allah guides his heart "to certainty, so he knows that what struck him was never going to miss him, and what missed him was never going to strike him."
 
-And al-Sa'di says the reverse too: the one who doesn't believe when disaster strikes, and "stops at the mere means," "is forsaken, and Allah leaves him to himself; and when a servant is left to himself, the self has nothing but panic and impatience." And do you remember *hala'*, panic? In Al-Ma'arij, in the Juz' of Tabarak: {{70:19|Indeed, mankind was created anxious}}. Here the surah gives you the cure: faith guides the heart. (The link to Al-Ma'arij is an editorial note that needs reviewing.)
+And al-Sa'di says the reverse too: the one who doesn't believe when disaster strikes, and "stops at the mere means," "is forsaken, and Allah leaves him to himself; and when a servant is left to himself, the self has nothing but panic and impatience." And do you remember *hala'*, panic? In Al-Ma'arij, in the Juz' of Tabarak: {{70:19|Indeed, mankind was created anxious}}. Here the surah gives you the cure: faith guides the heart.
 
 {{64:12-13|And obey Allah and obey the Messenger; but if you turn away - then upon Our Messenger is only [the duty of] clear notification. Allah - there is no deity except Him. And upon Allah let the believers rely}}.
 
@@ -118,7 +120,7 @@ And then look what happened after these men emigrated. Ibn 'Abbas goes on: "When
 
 And here the end of the ayah came down: {{64:14|But if you pardon and overlook and forgive - then indeed, Allah is Forgiving and Merciful}}.
 
-Three words. *Ta'fu*, *tasfahu*, *taghfiru*: pardon, overlook, forgive. What's the difference between them? *'Afw*, pardoning, is that you don't punish. *Safh*, overlooking, is that you turn a new page (*safhah*), as if you don't remember. And *maghfirah*, forgiving, is that you cover it over and wipe it out. (This distinction between the three words is a simplified explanation and needs reviewing.) And al-Muyassar says: "And if you pass over their misdeeds and turn away from them, and cover them up for them."
+Three words. *Ta'fu*, *tasfahu*, *taghfiru*: pardon, overlook, forgive. What's the difference between them? Ibn 'Ashur tells them apart: *'afw*, pardoning, is that you don't punish, even if you reproach. *Safh*, overlooking, is that you turn away from the mistake: no punishment and no reproach. And *maghfirah*, forgiving, is that you cover the mistake and don't spread it. And al-Muyassar says: "And if you pass over their misdeeds and turn away from them, and cover them up for them."
 
 And al-Sa'di points out something important: that since the warning about one's family "might give the impression of harshness toward them and punishing them, He, the Exalted, commanded being wary of them, and overlooking and pardoning them." In other words, be wary of them, but don't be hard on them. And the reason: "Because the reward is of the same kind as the deed; so whoever pardons, Allah pardons him."
 
@@ -136,7 +138,7 @@ See? Even the greatest human being cut his sermon short for two small children. 
 
 In other words, if you can't pray standing, pray sitting. And if you can't give a thousand in charity, give ten. You don't say: I can't do everything, so I'll leave everything.
 
-And {{64:16|and listen}}. And this word, if you remember, is the thread of the whole Juz' of Tabarak. And now it comes back here as a command. Al-Muyassar explains: "And listen to the Messenger of Allah ﷺ with a listening of reflection and thought." In other words, not just listening with the ear. Listening with the heart. (Linking "and listen" to the thread of hearing is an editorial note that needs reviewing.)
+And {{64:16|and listen}}. And this word, if you remember, is the thread of the whole Juz' of Tabarak. And now it comes back here as a command. Al-Muyassar explains: "And listen to the Messenger of Allah ﷺ with a listening of reflection and thought." In other words, not just listening with the ear. Listening with the heart.
 
 And {{64:16|And whoever is protected from the stinginess of his soul}}. *Shuhh*, "stinginess," is worse than ordinary miserliness. Al-Sa'di says that *shuhh* is something "most souls are made with; for they are stingy with money, love having it, and hate it leaving their hands with the utmost hatred." In other words, all of us have *shuhh* in us. And the one whom Allah protects from it is the one who succeeds.
 
@@ -150,13 +152,13 @@ And {{64:17|And Allah is Most Appreciative}}. Al-Sa'di says: "He accepts from Hi
 
 And now look at the whole surah at once.
 
-It began with glorification, and with the fact that Allah {{64:4|knows what you conceal and what you declare}}. And it ended with Him being the {{64:18|Knower of the unseen and the witnessed}}. In other words, from start to finish: Allah sees what you hide and what you show. (Comparing the opening with the close is an editorial note that needs reviewing.)
+It began with glorification, and with the fact that Allah {{64:4|knows what you conceal and what you declare}}. And it ended with Him being the {{64:18|Knower of the unseen and the witnessed}}. In other words, from start to finish: Allah sees what you hide and what you show.
 
 And in its middle, the Day of *Taghabun*. The big deal. And after it, it's as if the surah tells you: do you want to be the winner? This is the way. Believe, so your heart is guided when disaster strikes. Watch that your family and your wealth don't become the cause of your loss. Have taqwa of Allah as much as you're able. Listen. And spend. And lend to Allah.
 
 And al-Biqa'i says the aim of the surah is to warn "of what Al-Munafiqun warned against," meaning of what Surah Al-Munafiqun (The Hypocrites) warned about. And that is the next surah on our journey.
 
-And there's a link that makes you see the two surahs as if they were one. At the end of Al-Munafiqun you'll read: {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. And here: {{64:15|Your wealth and your children are but a trial}}. And there: {{63:10|And spend [in the way of Allah] from what We have provided you}}. And here: {{64:16|spend [in the way of Allah]; it is better for your selves}}. As if At-Taghabun completes what Al-Munafiqun said. (This link is an editorial note that needs reviewing.)
+And there's a link that makes you see the two surahs as if they were one. At the end of Al-Munafiqun you'll read: {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. And here: {{64:15|Your wealth and your children are but a trial}}. And there: {{63:10|And spend [in the way of Allah] from what We have provided you}}. And here: {{64:16|spend [in the way of Allah]; it is better for your selves}}. As if At-Taghabun completes what Al-Munafiqun said.
 
 In Al-Munafiqun you'll see people whose words impress you. Their bodies look good. They swear they love the Prophet ﷺ. But Allah says something strange about them: {{63:4|as if they were pieces of wood propped up}}. And you'll understand why.
 
@@ -167,9 +169,8 @@ And before you go: if today were the Day of *Taghabun*, and the true prices of e
 
 - "praise for the attributes of perfection He has...", "ability and will through which they are able...", "Man is the most beautiful of creatures in form...", "about the blessings and delights He granted you...", "the good secrets and the wicked hidden things...", "So since He is Knowing of what is within the breasts...", "They have no merit over us...", "So He pays them no mind...", "So He commanded the noblest of His creation to swear...", "For if all their powers were gathered together...", "Because light is the opposite of darkness...", "Then the difference and the disparity... will appear," "that they were standing on nothing...", "general for all disasters...", "So if he believes that it is from Allah...", "stops at the mere means...", "And nothing of your guidance or your reckoning is in his hand," "And reliance on Allah is not complete...", "The soul is made with a natural love for spouses and children...", "might give the impression of harshness toward them...", "Because the reward is of the same kind as the deed...", "This ayah shows that every obligation...", the explanation of *shuhh*, the goodly loan, "He accepts from His servants a little of action...", and "And whoever leaves something for Allah's sake...": al-Sa'di.
 - The saying of Ibn 'Abbas on *taghabun*, the saying of Muqatil ibn Hayyan, the sayings of 'Alqamah and Sa'id ibn Jubayr and "to certainty, so he knows that what struck him...", the reason for the revelation of the ayah on spouses and children (Ibn 'Abbas, narrated by al-Tirmidhi, who said hasan sahih), the explanation of *fitnah*, and the hadith of al-Hasan and al-Husayn at the minbar (Ahmad and the authors of the Sunan, and al-Tirmidhi said "hasan gharib"): Ibn Kathir.
-- The definition of *ghabn*, and the comparison "the state of two people in a sale...": Ibn 'Ashur, al-Tahrir wa al-Tanwir. Ibn 'Ashur also mentioned the difference of opinion on whether the surah is Makkan or Madinan (al-Sa'di says Makkan).
+- The definition of *ghabn*, and the comparison "the state of two people in a sale...": Ibn 'Ashur, al-Tahrir wa al-Tanwir. Ibn 'Ashur also mentioned the difference of opinion on whether the surah is Makkan or Madinan (the majority say it is Madinan, and from al-Dahhak that it is Makkan).
 - The reason for the name and that "it is not mentioned in any surah other than this one," "turn you away from the path of Allah...", "And if you pass over their misdeeds...", and "with a listening of reflection and thought": al-Muyassar.
 - "brings about complete declaration of His perfection, with renewal and continuity," the aim of the surah ("of what Al-Munafiqun warned against"), and the link to At-Talaq ("drags toward separation"): al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need reviewing: the link to panic in Al-Ma'arij; the distinction between pardoning, overlooking and forgiving; linking "and listen" to the thread of hearing; comparing the opening with the close; and the link between the close of Al-Munafiqun and the ayahs of At-Taghabun.
 
 </details>

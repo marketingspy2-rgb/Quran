@@ -10,7 +10,7 @@ Imagine you're walking into a big house, and the owner of the house is holding y
 
 And al-Biqa'i, in Nazm al-Durar, sums up the surah's purpose: "to show that He (the Exalted) is complete in power and knowledge, acts by His own choice, and is free of every trace of imperfection." And he says that the clearest thing in the surah pointing to this meaning is the matter of the bee. A tiny bee, building geometric houses and bringing out a drink that contains healing. Who taught her? We'll get to her in the third episode.
 
-And remember Surah Al-Isra' (The Night Journey), a little while ago? It began with *Subhana*, "Exalted is." And this surah, in its very first ayah: *Subhanahu*, "Exalted is He." The two sit side by side in the mushaf, the written copy of the Qur'an, and both open by declaring Allah free of every imperfection.
+Its neighbor in the mushaf, Surah Al-Isra' (The Night Journey), begins with *Subhana*, "Exalted is." And this surah, in its very first ayah: *Subhanahu*, "Exalted is He." The two sit side by side in the mushaf, the written copy of the Qur'an, and both open by declaring Allah free of every imperfection.
 
 ## The command of Allah is coming
 
@@ -27,8 +27,6 @@ And al-Sa'di says: "For it is coming, and whatever is coming is near."
 And the disbelievers used to say to the Prophet ﷺ mockingly: if there's a punishment, bring it now. So the ayah replies: don't be impatient. It's coming. It's only a matter of time.
 
 And remember in Al-Isra': {{17:11|and man is ever hasty}}? The same nature. Man wants everything now, even the thing that harms him.
-
-(Linking the impatience here to "and man is ever hasty" in Al-Isra' is a reflection. Editorial note, needs review.)
 
 ## The whole message in one sentence
 
@@ -103,8 +101,6 @@ And al-Sa'di, who lived about a hundred years ago, understood from it: "of what 
 In other words, the car, the plane and the train. All of them fall under {{16:8|And He creates that which you do not know}}. Even if a human being assembled them, Allah is the One who created the iron, the fuel, and the mind that designed them.
 
 So next time you get into your car, remember: this is one of the blessings the Qur'an pointed to fourteen centuries ago.
-
-(Applying "And He creates that which you do not know" to modern vehicles is al-Sa'di's understanding, and the ayah is more general than that. Editorial note, needs review.)
 
 ## The other road
 
@@ -230,6 +226,5 @@ In the next episode, the disbelievers say about the Qur'an: {{16:24|Legends of t
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and the matter of the bee: al-Biqa'i, Nazm al-Durar.
 - Using the past tense in *ata* for a certain future: Tafsir Ibn Kathir.
-- Editorial notes needing review: linking the impatience to the ayah of Al-Isra'; applying "And He creates that which you do not know" to modern vehicles.
 
 </details>

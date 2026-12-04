@@ -78,7 +78,7 @@ And here the surah puts its finger on the thing that exposes the denier: prayer.
 
 Why "bow" in particular? Bowing (*ruku'*) means bending your back. And there's humility in it. And the arrogant person doesn't want to bend his back to anyone. So the ayah is saying: the problem isn't that they didn't know. The problem is that they don't want to bow.
 
-And here you may find the answer to our question: why does a person deny while he can see the proofs? Not always because he didn't understand. Sometimes because he doesn't want to change. He doesn't want to bow. (This is an editorial reading of the ayahs, and needs review.)
+And here you may find the answer to our question: why does a person deny while he can see the proofs? Not always because he didn't understand. Sometimes because he doesn't want to change. He doesn't want to bow.
 
 {{77:49|Woe, that Day, to the deniers}}.
 
@@ -94,7 +94,7 @@ And before we say goodbye to the surah, go back to its start and compare it with
 
 Do you want to know one last thing? Umm al-Fadl, the mother of the Companion 'Abdullah ibn 'Abbas, once heard her son reciting {{77:1|By those [winds] sent forth in gusts}}. And she said to him: "My son, by reciting this surah you have reminded me that it was the last thing I heard the Messenger of Allah ﷺ recite; he recited it in the Maghrib (sunset) prayer." And the hadith is in the two Sahihs, al-Bukhari and Muslim, as Ibn Kathir mentions. In other words, the last prayer in which she heard the Prophet's voice, he was reciting this surah. A surah that began in a cave at Mina, and the last time it was heard from his mouth was in the sunset prayer.
 
-And on our journey, the surah after this one is Al-Insan (Man). Al-Mursalat mentioned "the righteous" among shades and springs in two lines. And Al-Insan will open this scene up for you in full, in detail. (This is an editorial link, and needs review.)
+And on our journey, the surah after this one is Al-Insan (Man). Al-Mursalat mentioned "the righteous" among shades and springs in two lines. And Al-Insan will open this scene up for you in full, in detail.
 
 But first: the surah asked {{77:50|Then in what statement after the Qur'an will they believe}}? If the question were put to you personally, what would your answer be? And what shows your answer in your day, not just in your words?
 
@@ -104,7 +104,6 @@ But first: the surah asked {{77:50|Then in what statement after the Qur'an will 
 - "Part of the woe prepared for the criminals," "no rest in it and no ease," "the Fire is dark: its flame, its embers and its sparks," "out of fear and intense dread," "you have no power and no authority," "the tricks of the wrongdoers come to nothing," the description of the shades and springs, the definition of the righteous, "without anything to spoil it or cloud it," "it will not be cut off or come to an end," "so your deeds are the cause," "even if there were nothing to this woe but missing out on this bliss," "the pleasures are cut off from them, and the consequences remain upon them," "which is the noblest of acts of worship," "the doors of Allah's help are shut to them," "the highest level of truthfulness," and "the deepest darknesses": al-Sa'di.
 - "In the smoke of Hell, which branches out into three pieces," "like a lofty building," "black camels whose color leans toward yellow," "because they have no excuse," "if you have any trick," "its passing desires," "they do not humble themselves and do not pray," and "in what book and what speech after it will they believe": al-Muyassar.
 - "Nor does it shield them from the heat of the flame," and Ibn Mas'ud's saying "like fortresses": Ibn Kathir.
-- The hadith of Umm al-Fadl ("it was the last thing I heard the Messenger of Allah ﷺ recite, in the Maghrib prayer"): the two Sahihs, via Ibn Kathir. (The hadith number needs confirming.)
-- Explaining the denial as arrogance about bowing, the contrast between "eat" in the two places and between the shade and the shades, and the link to Surah Al-Insan: editorial notes, need review.
+- The hadith of Umm al-Fadl ("it was the last thing I heard the Messenger of Allah ﷺ recite, in the Maghrib prayer"): the two Sahihs, via Ibn Kathir.
 
 </details>

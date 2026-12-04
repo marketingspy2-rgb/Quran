@@ -16,8 +16,6 @@ The Qur'an is like the thunder. Its sound reaches everyone. But hearts are like 
 
 And Abu al-Su'ud says about the surah: "Madinan, and it has been said: Makkan." In other words, there is a difference of opinion about it.
 
-(There is a well-known difference of opinion about whether Surah Ar-Ra'd is Makkan or Madinan. Editorial note, needs review.)
-
 ## The truth
 
 {{13:1|Alif, Lam, Meem, Ra. These are the verses of the Book; and what has been revealed to you from your Lord is the truth, but most of the people do not believe}}
@@ -88,8 +86,6 @@ If it were only a matter of nature, they should all have come out the same. The 
 
 And remember what the surah is about? The Qur'an is like the rain. {{13:4|watered with one water}}. The same Qur'an comes down on everyone. But the hearts bring out different fruit.
 
-(The link between "watered with one water" and how hearts differ with the Qur'an is a reflection drawn from what al-Biqa'i says the surah is about. Editorial note, needs review.)
-
 ## The astonishing thing
 
 {{13:5|And if you are astonished, [O Muhammad] - then astonishing is their saying, "When we are dust, will we indeed be [brought] into a new creation?" Those are the ones who have disbelieved in their Lord, and those will have shackles upon their necks, and those are the companions of the Fire; they will abide therein eternally}}
@@ -114,7 +110,7 @@ In other words, instead of asking for mercy, they ask for punishment! And they s
 
 But read the end of the ayah: {{13:6|And indeed, your Lord is full of forgiveness for the people despite their wrongdoing, and indeed, your Lord is severe in penalty}}.
 
-{{13:6|despite their wrongdoing}}. In other words, Allah covers them and gives them time, and doesn't rush the punishment on them while they are wrongdoers, and He opens the door of repentance for them. Whoever repents, He forgives him, and whoever persists: {{13:6|and indeed, your Lord is severe in penalty}}. And al-Sa'di paints the picture: "His good, His kindness, His generosity and His pardon never stop coming down to the servants, while their shirk and their disobedience never stop going up to Him." (*Shirk* means associating partners with Allah.)
+{{13:6|despite their wrongdoing}}. In other words, Allah covers them and gives them time, and doesn't rush the punishment on them while they are wrongdoers, and He opens the door of repentance for them. Whoever repents, He forgives him, and whoever persists: {{13:6|and indeed, your Lord is severe in penalty}}. And al-Sa'di paints the picture: "His good, His kindness, His generosity and His pardon never stop coming down to the servants, while their evil and their disobedience never stop going up to Him."
 
 Imagine it. The good comes down from above. And the sins go up from below. And even so, the good doesn't stop.
 
@@ -175,6 +171,7 @@ In the next episode, the thunder itself glorifies Allah. And the lightning that 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - What the surah is about, and why it is named after the thunder: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need review: whether the surah is Makkan or Madinan; the link between "watered with one water" and how hearts differ.
+- Whether the surah is Makkan or Madinan: Abu al-Su'ud, Irshad al-'Aql al-Salim.
+- "This is a parable Allah struck for the hearts of the children of Adam": al-Hasan al-Basri, narrated by al-Tabari in Jami' al-Bayan.
 
 </details>

@@ -12,7 +12,7 @@ Why? Because Abraham (peace be upon him) is the father of tawhid. He smashed the
 
 The Qur'an in your hands is the answer to a prayer Abraham made thousands of years ago.
 
-And do you remember Surah Al-Hijr (The Rocky Tract)? The story of Abraham's guests. And the end of An-Nahl (The Bee): {{16:120|Indeed, Abraham was a [comprehensive] leader}}. And now, a whole surah named after him.
+Abraham appears in other surahs too: Al-Hijr (The Rocky Tract) tells the story of his guests, and the end of An-Nahl (The Bee) says {{16:120|Indeed, Abraham was a [comprehensive] leader}}. And now, a whole surah named after him.
 
 ## The darknesses and the light
 
@@ -27,8 +27,6 @@ Why? Because misguidance comes in many kinds. And the truth is one. And al-Sa'di
 Imagine a dark room. Things are scattered all over it, and you keep tripping over them. You switch on the light, and suddenly everything can be seen.
 
 That is the Qur'an. One light that uncovers all the darknesses.
-
-(The observation that the darknesses are plural and the light singular is well known among the scholars of tafsir (explanation of the Qur'an), and it is not from al-Sa'di's text here. An editorial note that needs checking.)
 
 And {{14:1|by permission of their Lord}}. And al-Sa'di says: "So in it there is an urging of the servants to seek their Lord's help." In other words, even guidance is something you can't reach by your own strength. You have to ask Allah for it.
 
@@ -177,6 +175,6 @@ In the next episode, the disbelievers threaten the messengers with expulsion. An
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the reason for its name: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: the darknesses being plural and the light singular.
+- The plural "darknesses" and the singular "light": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 
 </details>

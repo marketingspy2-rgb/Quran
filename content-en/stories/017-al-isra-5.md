@@ -20,8 +20,6 @@ And here is a question: the surah is Makkan, and this story happened in Madinah.
 
 Ibn Kathir says: "This may be answered by saying that it may have been revealed to him in Madinah a second time, just as it had been revealed to him in Makkah before that."
 
-(Where the ayah about the soul was revealed is a matter of disagreement; an editorial note that needs checking.)
-
 And the answer: {{17:85|Say, "The soul is of the affair of my Lord}}.
 
 It is something with Allah. Al-Sa'di says: "One of His creations which He commanded to be, and it was."
@@ -84,9 +82,7 @@ Remember the owner of the two gardens in Al-Kahf? The same thing. They want a ga
 
 {{17:93|Or you have a house of gold or you ascend into the sky. And [even then], we will not believe in your ascension until you bring down to us a book we may read}}.
 
-Notice the last demand: {{17:93|or you ascend into the sky}}. That is exactly what happened in the Night Journey and the Ascension (al-Isra' and al-Mi'raj)! And the Prophet ﷺ told them about it. And they called him a liar.
-
-(Linking the demand to ascend into the sky with the Ascension is a reflection; an editorial note that needs checking.)
+Notice the last demand: {{17:93|or you ascend into the sky}}. And the amazing thing is that the Prophet ﷺ really was taken up into the sky on the night of the Ascension (al-Mi'raj), but not in answer to their demand. And when he told them about the Night Journey (al-Isra'), they called him a liar.
 
 What's the reply?
 
@@ -168,8 +164,6 @@ Affected by magic! The same word they said about the Prophet ﷺ: {{17:47|You fo
 
 And al-Sa'di lists the nine: "Such as the snake, the staff, {{7:133|the flood and locusts and lice and frogs and blood}}, the plague, and the splitting of the sea."
 
-(Counting the nine signs is a matter on which the scholars of tafsir, explanation of the Qur'an, have several views; an editorial note that needs checking.)
-
 {{17:102|[Moses] said, "You have already known that none has sent down these [signs] except the Lord of the heavens and the earth as evidence, and indeed I think, O Pharaoh, that you are destroyed}}.
 
 Moses answered him: you know they're from Allah. And *mathbura*, "destroyed": al-Sa'di says it means "detested, thrown into punishment."
@@ -214,8 +208,6 @@ Remember in Maryam? {{19:58|When the verses of the Most Merciful were recited to
 
 And al-Sa'di says: "And these are like those of the believers among the People of the Book whom Allah favored, such as 'Abd Allah ibn Salam."
 
-(This is an ayah of prostration, where the reader prostrates; an editorial note that needs checking.)
-
 ## Call upon Allah or call upon the Most Merciful
 
 {{17:110|Say, "Call upon Allah or call upon the Most Merciful. Whichever [name] you call - to Him belong the best names." And do not recite [too] loudly in your prayer or [too] quietly but seek between that an [intermediate] way}}
@@ -254,8 +246,6 @@ It began: {{17:1|Exalted is He}} (*Subhana*). And it ended: {{17:111|And say, "P
 
 *Subhan Allah* (exalted is Allah), *al-hamdu lillah* (praise is to Allah), and *Allahu akbar* (Allah is the Greatest). The surah began by glorifying Allah as far above every imperfection, and ended by praising Him and declaring His greatness.
 
-(This link between glorifying, praising, and declaring His greatness is a reflection; an editorial note that needs checking.)
-
 And it began: {{17:1|who took His Servant by night}}. And it ended, a little before that: {{17:93|Was I ever but a human messenger}}. A servant, a human being, and a messenger.
 
 And it began with Moses and the Children of Israel, and {{17:7|Then when the final promise came}}. And it ended with Moses and the Children of Israel, and {{17:104|and when there comes the promise of the Hereafter}}. In Arabic it's exactly the same phrase, *fa-idha ja'a wa'du al-akhirah*, even though Saheeh International renders it differently in the two places.
@@ -283,8 +273,6 @@ Man without guidance. {{17:11|and man is ever hasty}}. {{17:67|And ever is man u
 The middle way. {{17:29|And do not make your hand [as] chained to your neck or extend it completely}}. And {{17:110|do not recite [too] loudly in your prayer or [too] quietly}}.
 
 And the link with the juz' after it, Al-Kahf, is praise. Al-Isra' ended: {{17:111|And say, "Praise to Allah, who has not taken a son}}. And Al-Kahf began: {{18:1|[All] praise is [due] to Allah, who has sent down upon His Servant the Book}}.
-
-(These threads are an editorial reflection; an editorial note that needs checking.)
 
 ## Before Al-Isra'
 
@@ -316,6 +304,5 @@ In the next episode, we begin Surah An-Nahl. A surah named after a tiny insect. 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith of Ibn Mas'ud on the question about the soul (al-Bukhari), and the explanation of where it was revealed: Tafsir Ibn Kathir.
 - The aim of the surah and its link with An-Nahl: al-Biqa'i, Nazm al-Durar.
-- Editorial notes that need checking: where the ayah about the soul was revealed; the link between the demand to ascend and the Ascension; the count of the nine signs; the prostration in ayahs 107 to 109; the link between glorifying, praising and declaring His greatness; the threads of the juz'.
 
 </details>

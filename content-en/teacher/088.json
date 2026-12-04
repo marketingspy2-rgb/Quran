@@ -1,0 +1,55 @@
+{
+ "s": 88,
+ "line": "A story about two tired faces",
+ "about": "Twenty-six ayahs: a Day that overwhelms people, and two faces: one worn out and humbled, one worn out and satisfied. Then: look around you, at the camels, the sky, the mountains and the earth.",
+ "hook": {
+  "q": "Do you know a kind of tiredness you came out of glad you'd worn yourself out? And another kind you wished you'd never got into?",
+  "tip": "For example: you studied and passed, versus wearing yourself out on something that turned out worthless. Say: today's surah has two faces, and both of them were tired."
+ },
+ "story": {
+  "text": [
+   "{{88:1|Has there reached you the report of the Overwhelming [event]}}? A Day that covers people with its terrors. And in it are two faces: a humbled face that worked and wore itself out, and burns in an intensely hot Fire.",
+   "And a face that shows pleasure, which also worked hard, but is satisfied with its effort, in an elevated garden where everything is ready. Then the surah says: look at the camels, the sky, the mountains and the earth. And remind; you are only a reminder."
+  ],
+  "moment": "alerted the Bedouin to draw proof from what he sees: his camel that he is riding on, the sky above his head, the mountain facing him, and the earth beneath him",
+  "momentNote": "Ibn Kathir's words on the order of the four.",
+  "tip": "Have them imagine they're riding a camel in the desert. Ask: what's under you? What's above you? What's in front of you? What's under it all? They'll come up with the four themselves."
+ },
+ "ayat": [1, 26],
+ "words": [
+  { "w": "الغاشية", "a": 1, "m": "overwhelms people with its terrors", "ex": "It covers them like a wave." },
+  { "w": "ناصبة", "a": 3, "m": "doing work that brings nasab, which is exhaustion", "ex": "They labour and wear themselves out." },
+  { "w": "ضريع", "a": 6, "m": "a tree with huge thorns", "ex": "But don't think it is like the one in this world." },
+  { "w": "لاغية", "a": 11, "m": "a word of idle talk and falsehood, let alone forbidden speech", "ex": "You never hear a word that hurts you, or empty talk." },
+  { "w": "ونمارق", "a": 15, "m": "pillows", "ex": "Lined up, so they don't have to set them out themselves." },
+  { "w": "بمصيطر", "a": 22, "m": "nothing but a reminder and a conveyor", "ex": "A musaytir is someone with power over people who forces them. Guidance is in Allah's hand." }
+ ],
+ "wordsSrc": "the surah's story, from al-Muyassar, Ibn 'Uthaymeen and al-Sa'di",
+ "latifa": {
+  "t": "Why the camels first?",
+  "body": "Ibn Kathir says they are an amazing creation, extremely strong and tough, and yet they yield to heavy loads and let a weak leader lead them. A huge animal, and a small child can lead it. And they were mentioned because most of the Arabs' animals were camels.",
+  "ask": "If this ayah came down today in your city, what around you might take the place of the camels?",
+  "answer": "Anything you see every day and have got used to: the sea, the palm trees, the rain, your own body. The idea: look at what's around you with new eyes.",
+  "src": "Ibn Kathir"
+ },
+ "discuss": {
+  "q": "{{88:21-22|So remind, [O Muhammad]; you are only a reminder. You are not over them a controller}}. When you advise someone you love and they don't listen, have you failed?",
+  "reveal": "No. Ibn 'Uthaymeen says: the Prophet ﷺ is nothing but a reminder and a conveyor, and guidance is in the hand of Allah. And al-Sa'di says: once you have done what is on you, there is no blame on you after that.",
+  "kbar": "A question for adults: both faces were tired. One humbled, and one satisfied. The tiredness you're in right now: on the Day of Resurrection will you say about it \"Alhamdulillah\", or \"if only\"?",
+  "src": "Ibn 'Uthaymeen and al-Sa'di"
+ },
+ "events": ["Has there reached you the report of the Overwhelming event", "Faces humbled, working hard and exhausted", "They burn in an intensely hot Fire, with thorny plants for food", "Faces showing pleasure, satisfied with their effort", "An elevated garden with couches, cups and cushions", "Do they not look at the camels, the sky, the mountains and the earth", "So remind: to Us is their return"],
+ "close": {
+  "say": "The surah began with news that reached you from far away: {{88:1|Has there reached you the report of the Overwhelming [event]}}? And it ended with {{88:25|Indeed, to Us is their return}}.",
+  "why": "In other words, the news isn't about other people. It's about you, and you're heading back to it. And Ibn 'Ashur says this return is like a traveller returning to his home.",
+  "ask": "The tiredness you're in right now: on the Day of Resurrection, will you say about it \"Alhamdulillah\"? Or \"if only\"?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Why is the Day of Resurrection called \"the Overwhelming\" (al-Ghashiyah)?", "o": ["Because it is at night", "Because it overwhelms people with its terrors", "Because it is far away", "Because it is short"], "a": 1, "why": "Al-Muyassar." },
+  { "f": "fh", "q": "{{88:9|With their effort [they are] satisfied}} means?", "o": ["They didn't work hard", "They worked hard in this world and are satisfied with their effort", "They are asleep", "They are upset"], "a": 1, "why": "Al-Sa'di: they found its reward stored up and multiplied." },
+  { "f": "fh", "q": "What are the \"namariq\"?", "o": ["Rivers", "Cushions", "Trees", "Cups"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "fh", "q": "What are the four things it tells us to look at?", "o": ["The sun, the moon, the stars and the sea", "The camels, the sky, the mountains and the earth", "Horses, birds, palm trees and water", "Night, day, rain and wind"], "a": 1, "why": "{{88:17|Then do they not look at the camels - how they are created}}..." },
+  { "f": "td", "q": "The Prophet ﷺ used to recite Al-Ghashiyah together with which surah at Eid and Friday prayers?", "o": ["Al-Fatihah", "Al-A'la", "Al-Ikhlas", "Al-Kahf"], "a": 1, "why": "Sahih Muslim: {{87:1|Exalt the name of your Lord, the Most High}}, and {{88:1|Has there reached you the report of the Overwhelming [event]}}." }
+ ],
+ "srcs": ["al-Tafsir al-Muyassar", "Ibn 'Uthaymeen", "al-Sa'di", "Ibn Kathir", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Sahih Muslim (878)", "al-Biqa'i, Nazm al-Durar"]
+}

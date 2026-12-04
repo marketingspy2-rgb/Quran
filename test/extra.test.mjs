@@ -125,3 +125,40 @@ test('الوعود الربانية: every passage is explained by an entry, cou
   for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(d.je[e.id] > 0, `wuud/${e.id} gathers at least one passage`);
   assert.strictEqual(d.root.inJ + d.root.other.length, d.root.verses, 'every verse with the root و ع د is in the inventory or explained');
 });
+
+test('من كل مثل: each entry shows the picture and its meaning, and the inventory adds up', () => {
+  const d = files.mathal; if (!d) return;
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.ant, `mathal/${e.id}: «وأنت؟»`);
+  for (const e of d.items.filter(e => !['fahm', 'kamina'].includes(e.g))) assert.ok(e.jadwal && e.jadwal.length >= 2, `mathal/${e.id}: the picture and its meaning`);
+  for (const e of d.items.filter(e => e.g === 'kamina')) assert.ok(e.kamin && e.kamin.m && e.kamin.n, `mathal/${e.id}: the saying and its book`);
+  for (const e of d.items.filter(e => e.g === 'mursala')) assert.ok(e.adab, `mathal/${e.id}: when quoting fits`);
+  const j = files['mathal-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.stats.n, 'stats count every parable');
+  assert.strictEqual(d.stats.A + d.stats.B, d.stats.n, 'every parable has its tier');
+  const ids = new Set(d.items.map(e => e.id));
+  for (const v of j.items) assert.ok(v.t.length && v.g && v.l && v.p && v.m && v.an.length && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
+  for (const e of d.items.filter(e => e.jard)) assert.ok(j.items.some(v => v.e === e.id), `${e.id} is linked from its parable`);
+});
+
+test('خطوات الشيطان: every entry but the opening has today and things to do, and the inventory adds up', () => {
+  const d = files.khutuwat; if (!d) return;
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.alan && e.ilaj && e.ilaj.length >= 2, `khutuwat/${e.id}: alan and ilaj`);
+  for (const e of d.items) for (const s of e.src.filter(s => / ص[٠-٩]/.test(s.n))) assert.ok(!/[{}]/.test(s.q), `khutuwat/${e.id}: a book quote keeps no braces`);
+  assert.strictEqual(d.words.shaytan + d.words.shayatin, 88, 'the word شيطان, one and many, 88 times');
+  assert.strictEqual(d.words.iblis, 11, 'the name إبليس 11 times');
+  const j = files['khutuwat-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.stats.n, 'stats count every passage');
+  const ids = new Set(d.items.map(e => e.id));
+  for (const v of j.items) assert.ok(v.t && v.t.length && v.g && v.tg && v.d && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
+  for (const [e, n] of Object.entries(d.je)) assert.strictEqual(j.items.filter(v => v.e === e).length, n, `passages of ${e}`);
+});
+
+test('الرد على الشبهات: every entry but the opening has the doubt, a question, the short answer and who asks; every doubt gathered is answered', () => {
+  const d = files.shubuhat; if (!d) return;
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.qawl && e.fakkir && e.jawab && e.who && e.who.length, `shubuhat/${e.id}: qawl, fakkir, jawab, who`);
+  for (const e of d.items) for (const r of e.rel || []) assert.ok(r.x && r.id && r.t, `shubuhat/${e.id}: a link with its title`);
+  const j = files['shubuhat-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.nj, 'the count is every row');
+  const ids = new Set(d.items.map(e => e.id));
+  for (const v of j.items) assert.ok(v.w && v.d && v.g && ((v.e && ids.has(v.e)) || (v.x && v.xid && v.xt)), `jard ${v.id} is answered somewhere`);
+});

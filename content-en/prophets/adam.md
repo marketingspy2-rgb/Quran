@@ -140,11 +140,11 @@ The angels heard [[2:30|Indeed, I know that which you do not know]] and fell sil
 
 [[2:31]]
 
-The first act mentioned for Adam after he was created isn't that he walked, or that he ate. The very first thing: he learned. [[2:31|And He taught Adam the names - all of them]]. And the teacher is Allah.
+The first act mentioned for Adam (peace be upon him) after he was created isn't that he walked, or that he ate. The very first thing: he learned. [[2:31|And He taught Adam the names - all of them]]. And the teacher is Allah.
 
 What are the names? Al-Sa'di says: "That is, the names of things and of what is named by them; so He taught him the name and the thing named." In other words, not a list of words for him to memorize and that's that. He taught him the word and the thing behind it. This is a mountain and this is its name; this is a tree and this is its name. And the words [[2:31|all of them]] shut out any exception. Ibn 'Ashur sees a wider meaning in this teaching: that Allah created in him the power of speech "and made him able to lay down language." In other words, the ability itself, to see something, give it a name and pass it on to someone else, is part of what your father learned that day. And Surah Ar-Rahman counts it among the very first blessings: [[55:3-4]].
 
-And if you go to the first ayahs revealed to the Prophet, you find the same meaning coming back: [[96:4-5]]. Your father's first lesson was being taught, and the first revelation to the last prophet was about teaching. It's one thread, from the first human being to the last of the messages.
+And if you go to the first ayahs revealed to the Prophet ﷺ, you find the same meaning coming back: [[96:4-5]]. Your father's first lesson was being taught, and the first revelation to the last prophet was about teaching. It's one thread, from the first human being to the last of the messages.
 
 Think about it for a moment. You're reading these lines right now and understanding them because you have names. Fear has a name, longing has a name, and your mother has a name. If we took the names out of your head, you'd have no way left to think, or to pray, or to apologize, or to tell someone you love them. All human knowledge begins with a name.
 
@@ -176,7 +176,7 @@ And the end of the ayah has a phrase you might pass over quickly, though it's he
 
 :: The command to prostrate, the one who refused, and the argument he made.
 
-The test was over, and Adam's virtue was clear. And now comes the command the angels had been waiting for ever since they were told [[38:72|then fall down to him in prostration]]:
+The test was over, and the virtue of Adam (peace be upon him) was clear. And now comes the command the angels had been waiting for ever since they were told [[38:72|then fall down to him in prostration]]:
 
 [[2:34]]
 
@@ -340,7 +340,7 @@ And Iblees went out. But he still had a score to settle with the one who, as he 
 
 :: Adam and his wife dwelling in Paradise, the one prohibition, and how the enemy got in to them.
 
-Iblees was expelled, and Adam was told something entirely different. Look how Al-A'raf sets the two speeches one after the other: one is told "get out," and the other is told "dwell":
+Iblees was expelled, and Adam (peace be upon him) was told something entirely different. Look how Al-A'raf sets the two speeches one after the other: one is told "get out," and the other is told "dwell":
 
 [[7:19]]
 
@@ -496,7 +496,7 @@ And the fourth call:
 
 [[7:35]]
 
-Compare it with the promise in Al-Baqarah on the day of the descent. The same beginning, [[7:35|if there come to you]], and the same ending, [[7:35|there will be no fear concerning them, nor will they grieve]]. The promise Adam heard as he was coming down, Al-A'raf repeats to his children by name: the guidance you were promised is the messengers. And all the stories of the prophets you'll read in this section, from Noah (Nuh) onwards, are the fulfilllment of this promise.
+Compare it with the promise in Al-Baqarah on the day of the descent. The same beginning, [[7:35|if there come to you]], and the same ending, [[7:35|there will be no fear concerning them, nor will they grieve]]. The promise Adam heard as he was coming down, Al-A'raf repeats to his children by name: the guidance you were promised is the messengers. And all the stories of the prophets you'll read in this section, from Noah (Nuh) onwards, are the fulfillment of this promise.
 
 And Al-A'raf didn't leave the children of Adam at this. Near its end it comes back to them with another scene:
 
@@ -581,7 +581,7 @@ The first return is in Ali 'Imran, and it begins the list of honor:
 
 [[3:33]]
 
-[[3:33|chose]] means selected. And Adam is the first name. The one you read about, [[20:121|And Adam disobeyed]], is himself the first of the chosen, because between the two ayahs stands [[20:122|Then his Lord chose him]]. Ibn Kathir lists what Adam's being chosen means: "He created him with His hand, {{32:9|breathed into him from His soul}}, made His angels prostrate to him, and taught him the names of all things." After him comes Noah (peace be upon him), and Ibn Kathir says he was the first messenger to the people of the earth when people worshipped idols. And after him the family of Abraham (Ibrahim) and the family of 'Imran. One chain, [[3:34|Descendants, some of them from others]], and the first link is this man made of clay.
+[[3:33|chose]] means selected. And Adam is the first name. The one you read about, [[20:121|And Adam disobeyed]], is himself the first of the chosen, because between the two ayahs stands [[20:122|Then his Lord chose him]]. Ibn Kathir lists what Adam's being chosen means: "He created him with His hand, {{32:9|breathed into him from His [created] soul}}, made His angels prostrate to him, and taught him the names of all things." After him comes Noah (peace be upon him), and Ibn Kathir says he was the first messenger to the people of the earth when people worshipped idols. And after him the family of Abraham (Ibrahim) and the family of 'Imran. One chain, [[3:34|Descendants, some of them from others]], and the first link is this man made of clay.
 
 And in the same surah, after the story of Mary (Maryam) and the birth of Jesus (Isa, peace be upon him) without a father, with the Christians saying about him what they say, the Qur'an comes back to Adam as an argument:
 

@@ -52,7 +52,7 @@ And Ibn Kathir reports from Abu Jabirah ibn al-Dahhak that the ayah came down ab
 
 So the Prophet ﷺ would call a man by one of these names, and they would say to him: "O Messenger of Allah, he gets angry at that." So the ayah came down.
 
-And al-Sa'di makes the limit clear: "Let none of you taunt his brother and give him a nickname he hates to be called." And: "As for nicknames that are not blameworthy, they are not included in this."
+And al-Sa'di makes the limit clear: "Let none of you taunt his brother, and give him a nickname of blame that he hates to be called by." And: "As for nicknames that are not blameworthy, they are not included in this."
 
 In other words, a nice nickname the person likes is fine. But one that bothers him, no.
 
@@ -94,7 +94,7 @@ The step after assumption.
 
 You've assumed something about him. And now you want to make sure. You search. You ask around. You go into his account. You read his messages.
 
-And al-Sa'di says: "Do not search out the private faults of the Muslims, and do not chase after them; leave the Muslim as he is, and make use of overlooking his slips."
+And al-Sa'di says: "Do not search out the private faults of the Muslims, and do not chase after them; leave the Muslim as he is, and make use of overlooking those of his affairs which, if searched into, would reveal what should not be seen."
 
 "Overlooking" (*taghaful*). That is, you see the mistake, and you act as if you didn't see it. That isn't stupidity. That's generosity.
 
@@ -251,7 +251,7 @@ And the surah didn't come to expose you. It came to teach you. How to speak to t
 
 And now we go to the surah before it in the mushaf (the written copy of the Qur'an). Al-Fath (The Victory).
 
-And al-Biqa'i reports from Abu Ja'far ibn al-Zubayr al-Gharnati, the Andalusian scholar who wrote on how the surahs connect, that Al-Fath ended by praising the Companions: {{48:29|Muhammad is the Messenger of Allah; and those with him are forceful against the disbelievers, merciful among themselves}}. So Al-Hujurat came after it. He says: "That fitted with asking them to fulfilll the branches of faith completely, in word and deed, outwardly and inwardly."
+And al-Biqa'i reports from Abu Ja'far ibn al-Zubayr al-Gharnati, the Andalusian scholar who wrote on how the surahs connect, that Al-Fath ended by praising the Companions: {{48:29|Muhammad is the Messenger of Allah; and those with him are forceful against the disbelievers, merciful among themselves}}. So Al-Hujurat came after it. He says: "That fitted with asking them to fulfill the branches of faith completely, in word and deed, outwardly and inwardly."
 
 Al-Fath praised them. And Al-Hujurat taught them how to complete it.
 
@@ -265,6 +265,5 @@ And it has the ayah that answers this boiling: {{48:4|It is He who sent down tra
 - Ridicule ("by any word, saying or deed...", "And perhaps the one ridiculed is better than the one ridiculing...", "For ridicule only comes from a heart..."), finding fault ("He called the Muslim brother his brother's 'self'..." and "And because if he finds fault with someone else..."), nicknames ("Let none of you taunt his brother...", "As for nicknames that are not blameworthy...", "free himself of his Muslim brother's right..."), "For when a bad assumption stays in the heart...", spying ("Do not search out the private faults of the Muslims..."), "Just as you hate eating his flesh...", knowing one another ("For if each of them were on his own..."), "not the one with the most relatives and people...", the bedouins ("That is why the delight of faith had not entered..." and "So there was in it a hint about their state after that..."), "because beneficial faith is firm certainty...", "For truthfulness is a big claim...", "what is in the hearts of faith and disbelief...", "He knows the drops of rain...": al-Sa'di.
 - The hadith of Abu Jabirah ibn al-Dahhak on nicknames (Ahmad and Abu Dawud), the hadith "Beware of assumption..." (al-Bukhari and Muslim), 'Umar's saying "Do not think anything but good of a word...", the hadith "What is backbiting?" (Abu Dawud and al-Tirmidhi), the hadith of 'A'ishah about Safiyyah (Abu Dawud), the Ascension hadith "I passed by people who had nails of copper..." (Abu Dawud and Ahmad), the hadith "Allah does not look at your forms..." (Muslim), and the saying of Banu Asad: Ibn Kathir.
 - The link between Al-Hujurat and the end of Al-Fath: al-Biqa'i, reporting from Abu Ja'far ibn al-Zubayr al-Gharnati (Nazm al-Durar).
-- Editorial notes that need review: the order of the six ills from the outward to the inward and then to absence, and tracing them all back to arrogance; the distinction between Islam and faith as presented here.
 
 </details>

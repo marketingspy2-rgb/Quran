@@ -41,8 +41,6 @@ And notice the two qualities. In Arabic they are two words, *hafiz 'alim*, which
 
 And this is a lesson for anyone who wants to take on a job. You need both. Trustworthiness without knowledge ruins the work. And knowledge without trustworthiness steals from the work.
 
-(The ruling on asking for a position of authority has details in fiqh (Islamic jurisprudence), and what is mentioned here is al-Sa'di's view of Joseph's case. Editorial note, needs review.)
-
 ## We established Joseph
 
 {{12:56|And thus We established Joseph in the land to settle therein wherever he willed. We touch with Our mercy whom We will, and We do not allow to be lost the reward of those who do good}}
@@ -246,7 +244,7 @@ And notice the precision. Allah didn't say "found it," and He didn't say "stole 
 
 Under the law of the king of Egypt, a thief didn't become a slave. His punishment was something else. So if they had judged by the law of Egypt, Joseph couldn't have kept his brother with him. But the brothers themselves gave judgment by their own law.
 
-(Whether this stratagem was permissible for Joseph, and the limits of which stratagems are allowed, is a question the scholars discuss. Editorial note, needs review.)
+(Whether this stratagem was permissible for Joseph, and the limits of which stratagems are allowed, is a question the scholars discuss.)
 
 {{12:76|We raise in degrees whom We will, but over every possessor of knowledge is one [more] knowing}}.
 
@@ -276,8 +274,6 @@ He didn't answer. He kept it in. And al-Sa'di says: "Rather, he swallowed his an
 
 And he only said within himself: {{12:77|You are worse in position, and Allah is most knowing of what you describe}}.
 
-(The books mention reports about what they meant by Joseph's "theft," and most of them have no established chain, so we have left them out. Editorial note, needs review.)
-
 ## Take one of us in his place
 
 {{12:78|They said, "O 'Azeez, indeed he has a father [who is] an old man, so take one of us in place of him. Indeed, we see you as a doer of good}}
@@ -302,6 +298,5 @@ In the next episode, the brothers go back to their father without Benjamin. And 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: asking for authority; whether the stratagem was permissible; the reports about "a brother of his has stolen before."
 
 </details>

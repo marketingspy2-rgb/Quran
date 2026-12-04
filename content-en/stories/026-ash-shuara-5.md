@@ -24,7 +24,7 @@ Everything that came before was an introduction. And now the talk is about you, 
 
 The Trustworthy Spirit, al-Sa'di says, "is Gabriel (Jibril, peace be upon him)." And why "trustworthy"? He says: "The trustworthy one, who is safe from adding anything to it or taking anything away."
 
-And do you remember the five prophets in the past episodes? Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb, each one of them said: {{26:107|Indeed, I am to you a trustworthy messenger}}. And now Gabriel himself is {{26:193|The Trustworthy Spirit}}. A chain of trust: from Allah, to the trustworthy Gabriel, to the trustworthy Prophet. (This is a link between the words of the surah, an editorial note that needs review.)
+And do you remember the five prophets in the past episodes? Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb, each one of them said: {{26:107|Indeed, I am to you a trustworthy messenger}}. And now Gabriel himself is {{26:193|The Trustworthy Spirit}}. A chain of trust: from Allah, to the trustworthy Gabriel, to the trustworthy Prophet.
 
 And al-Sa'di says something beautiful here. He says: "And reflect on how these splendid virtues came together in this noble Book."
 
@@ -254,7 +254,7 @@ And at the start: {{26:6|but there will come to them the news of that which they
 
 And at the end: {{26:227|And those who have wronged are going to know to what [kind of] return they will be returned}}. The same promise. *Fa-sa-ya'tihim*, "there will come to them," at the beginning, and *wa-sa-ya'lamu*, "are going to know," at the end. And the whole surah between them is the news of the nations who ridiculed.
 
-And remember the magicians' words in the first episode: {{26:50|Indeed, to our Lord we will return}}. And the last words of the surah: {{26:227|to what [kind of] return they will be returned}}. Everyone is going to return (the same Arabic root, *munqalibun* and *munqalab*). The only question is: to where. (These contrasts are a reflection on the words of the surah, an editorial note that needs review.)
+And remember the magicians' words in the first episode: {{26:50|Indeed, to our Lord we will return}}. And the last words of the surah: {{26:227|to what [kind of] return they will be returned}}. Everyone is going to return (the same Arabic root, *munqalibun* and *munqalab*). The only question is: to where.
 
 ## The one before it: Al-Furqan
 
@@ -273,6 +273,5 @@ We begin Al-Furqan in the next episode.
 
 - The hadith of the Prophet ﷺ climbing al-Safa: narrated by Ahmad, and Ibn Kathir said: "And al-Bukhari, Muslim, al-Nasa'i and al-Tirmidhi narrated it," quoted from Tafsir Ibn Kathir.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: the chain of "trustworthy" in the surah; the contrasts between the beginning and the end ("there will come to them" / "are going to know", "we will return" / "return"); the description of "Ya sabahah" (well known in the books of language and sirah).
 
 </details>

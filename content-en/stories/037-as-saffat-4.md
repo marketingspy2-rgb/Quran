@@ -66,7 +66,7 @@ And the Qur'an doesn't only answer them here. It asks for the proof. And this is
 
 And here is an even stranger claim. Al-Sa'di says they "claimed that the angels are the daughters of Allah, and that their mothers are the noblewomen of the jinn." In other words, they made up a family tie between Allah and the jinn.
 
-But look at the answer: {{37:158|but the jinn have already known that they [who made such claims] will be brought to [punishment]}}. Saheeh International's brackets take "they" to mean those who made the claim; the story reads it here as the jinn themselves: the jinn know that they will stand before Allah for the reckoning. Al-Sa'di says: "So they are humbled servants; if there were a family tie between them and Him, they would not be like that."
+But look at the answer: {{37:158|but the jinn have already known that they [who made such claims] will be brought to [punishment]}}. Saheeh International's brackets take "they" to mean those who made the claim; the story reads it here as the jinn themselves: the jinn know that they will stand before Allah for the reckoning. Al-Sa'di says that they will be brought forward "as humbled servants; if there were a family tie between them and Him, they would not be like that."
 
 The very ones you say are Allah's relatives know that they themselves are servants.
 
@@ -212,7 +212,7 @@ Three ayahs: declaring Allah far above every flaw, peace upon His messengers, an
 
 And al-Sa'di sums it up: "So He is the One held holy above every shortcoming, praised for every perfection, loved and exalted; and His messengers are safe and greeted with peace, and whoever follows them in that has safety in this world and the Hereafter."
 
-And there is a narration from al-Sha'bi that the Prophet ﷺ said that whoever would love to receive his reward in the fullest measure on the Day of Resurrection should say these three ayahs at the end of his gathering. But Ibn Kathir narrates it from al-Sha'bi, and al-Sha'bi was one of the Tabi'un, the generation after the Companions, who never saw the Prophet ﷺ, so it is *mursal*, meaning there is a break in its chain. And he mentions that it was also narrated as the words of 'Ali (may Allah be pleased with him) himself. (An editorial note that needs review: the chain of this narration needs review before publishing.)
+And there is a narration from al-Sha'bi that the Prophet ﷺ said that whoever would love to receive his reward in the fullest measure on the Day of Resurrection should say these three ayahs at the end of his gathering. But Ibn Kathir narrates it from al-Sha'bi, and al-Sha'bi was one of the Tabi'un, the generation after the Companions, who never saw the Prophet ﷺ, so it is *mursal*, meaning there is a break in its chain. And he mentions that it was also narrated as the words of 'Ali (may Allah be pleased with him) himself.
 
 ## The start of the surah and its end
 
@@ -234,7 +234,7 @@ Sad, which we read before, was about the *awwabin*, the ones who keep turning ba
 
 And As-Saffat carried on the same idea: Noah called out. Abraham {{37:84|came to his Lord with a sound heart}}. Ishmael said {{37:102|do as you are commanded}}. And Jonah glorified Allah in the belly of the whale.
 
-And the surah before it in the mushaf (the written copy of the Qur'an), Ya-Sin, is the one we'll read now. And notice something: the ending of As-Saffat began with glorification, {{37:180|Exalted is your Lord, the Lord of might, above what they describe}}. And Ya-Sin, too, will end with glorification: {{36:83|So exalted is He in whose hand is the realm of all things, and to Him you will be returned}}. (An editorial note that needs review: the link between the two endings is the writer's own reflection.)
+And the surah before it in the mushaf (the written copy of the Qur'an), Ya-Sin, is the one we'll read now. And notice something: the ending of As-Saffat began with glorification, {{37:180|Exalted is your Lord, the Lord of might, above what they describe}}. And Ya-Sin, too, will end with glorification: {{36:83|So exalted is He in whose hand is the realm of all things, and to Him you will be returned}}.
 
 And in the first story in Ya-Sin, messengers came to a town, and {{36:20|there came from the farthest end of the city a man, running}}. One man. He wasn't a prophet. But he was one of this row.
 
@@ -246,6 +246,5 @@ And in the first story in Ya-Sin, messengers came to a town, and {{36:20|there c
 - The hadith of Khaybar, "Muhammad, by Allah! Muhammad and the army!" and "Allahu akbar, Khaybar is ruined. Indeed, when we descend in the territory of a people, then evil is the morning of those who were warned": in the two Sahihs from Anas, and mentioned by Ibn Kathir. The narration of al-Sha'bi on closing a gathering: mentioned by Ibn Kathir as *mursal*, and as the words of 'Ali.
 - Linking the name of the surah to the ayah "And indeed, we are those who line up [for prayer]": al-Biqa'i, Nazm al-Durar.
 - The ayah "Then inquire of them, 'Are they a stronger [or more difficult] creation or those [others] We have created?'": As-Saffat 11. The ayah "Except, among them, Your chosen servants": Sad 83. The ayah "So exalted is He in whose hand is the realm of all things, and to Him you will be returned": Ya-Sin 83.
-- Editorial notes that need review: the chain of the narration on closing a gathering; the link between the endings of As-Saffat and Ya-Sin; counting the repetitions of "the chosen servants of Allah."
 
 </details>

@@ -4,11 +4,11 @@
 
 A story about a conversation that happens between you and your Lord, every day, and maybe you never noticed.
 
-You've finished Juz' 'Amma (the thirtieth and last part of the Qur'an). You started from An-Nas (Mankind), the last surah in the mushaf (the written copy of the Qur'an), and climbed up surah by surah until An-Naba' (The Great News). And the last thing you saw in An-Naba' was the scene of {{78:40|the Day when a man will observe what his hands have put forth}}. Now, before we carry on, we're going to stop at a surah you know better than any other. You recite it at least seventeen times a day, in every rak'ah (unit of prayer) of your prayers. Maybe you've been reciting it since you were little, and maybe sometimes you recite it while you're thinking about something else.
+There is a surah you know better than any other. You recite it at least seventeen times a day, in every rak'ah (unit of prayer) of your prayers. Maybe you've been reciting it since you were little, and maybe sometimes you recite it while you're thinking about something else.
 
 Al-Fatihah.
 
-And do you know what's remarkable? Your journey began from the last surah in the Qur'an, and now you're arriving at the first one. Al-Biqa'i, speaking about Surah An-Nas, says about the end of the Qur'an and its beginning: "So the last has joined up with the first." In other words, the Qur'an is like a circle: its end brings you back to its beginning.
+If you're reading in order, you've just finished Juz' 'Amma (the thirtieth and last part of the Qur'an). You started from An-Nas (Mankind), the last surah in the mushaf (the written copy of the Qur'an), and climbed up surah by surah until An-Naba' (The Great News), and the last thing you saw there was the scene of {{78:40|the Day when a man will observe what his hands have put forth}}. And do you know what's remarkable? Your journey began from the last surah in the Qur'an, and now you're arriving at the first one. Al-Biqa'i, speaking about Surah An-Nas, says about the end of the Qur'an and its beginning: "So the last has joined up with the first." In other words, the Qur'an is like a circle: its end brings you back to its beginning.
 
 The first question: why is it called Al-Fatihah, "the Opening"? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was called Al-Fatihah because it comes at the start of the Noble Qur'an, so the mushaf is opened with it, in writing, and in recitation in the prayers and elsewhere." In other words, it's a door. Anyone who opens the mushaf, the first thing they see is this surah. And anyone who prays, the first thing they recite after the opening *takbir* (saying "Allahu akbar," Allah is the Greatest) is this surah.
 
@@ -140,13 +140,11 @@ But first: in your next prayer, try reciting Al-Fatihah slowly, ayah by ayah. An
 - The reason for the name, "I begin reciting the Qur'an in the name of Allah, seeking His help," "the most particular of the names of Allah the Exalted," the difference between *al-Rahman* and *al-Rahim*, "within it is a command to His servants to praise Him," "the day of recompense for deeds," "a reminder for him of the Last Day," "a cure for hearts from the disease of attachment to other than Allah," "Show us and direct us," the explanation of "those who have evoked [Your] anger" and "those who are astray," and the meaning of "Amin": al-Muyassar.
 - "Contains what no other surah contains," "And it is Makkan," "I begin with every name of Allah the Exalted," the definition of praise, "the One who nurtures all the worlds," the two kinds of nurturing, the prophets' prayers using the word "Lord," "on that day kings and subjects will be equal," bringing *iyyaka* forward for restriction, the definitions of worship and seeking help, "if Allah does not help him," "guide us to the path, and guide us on the path," "one of the most comprehensive prayers," and "of the prophets, the steadfast affirmers of truth": al-Sa'di.
 - The names of the surah, "repeated in the prayer," "seven ayahs, without disagreement," the disagreement over its being Makkan, the difference between praise and thanks, "as if he has drawn near and come to stand," "worship is the goal," the plural in *na'budu*, and the explanation of "those who have evoked [Your] anger" and "those who are astray": Ibn Kathir.
-- The hadith of Abu Sa'id ibn al-Mu'alla ("I will teach you the greatest surah in the Qur'an"): Sahih al-Bukhari, via Ibn Kathir. (The hadith number needs confirming.)
-- The hadith "I have divided the prayer between Myself and My servant into two halves": Sahih Muslim, via Ibn Kathir. (The hadith number needs confirming.)
+- The hadith of Abu Sa'id ibn al-Mu'alla ("I will teach you the greatest surah in the Qur'an"): Sahih al-Bukhari (4474), via Ibn Kathir.
+- The hadith "I have divided the prayer between Myself and My servant into two halves": Sahih Muslim (395), via Ibn Kathir.
 - "There is no prayer for the one who does not recite the Opening of the Book": the two Sahihs, via Ibn Kathir.
 - *Al-iltifat*, and opening speech to the great "with praise and beautiful mention": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - "So the last has joined up with the first" (at the end of Surah An-Nas), and "It is the very essence of supplication": al-Biqa'i, Nazm al-Durar.
 - "Hears him, even if he is speaking quietly," and *nasta'in* as a present-tense verb indicating continuity: Ibn 'Uthaymeen.
-- The explanation of "those who have evoked [Your] anger" and "those who are astray" as the Jews and the Christians is quoted word for word, and applying it to our own lives: an editorial note that needs review.
-- The bridge to Al-Mursalat, likening the Qur'an to a circle, explaining the repetition of "the Entirely Merciful, the Especially Merciful" after "Lord of the worlds" as reassurance, and the examples of "whoever is like them" from our lives: editorial notes that need review.
 
 </details>

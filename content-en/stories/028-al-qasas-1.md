@@ -8,8 +8,6 @@ Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was 
 
 Moses (Musa, peace be upon him), after he had fled and was worn out, reached an old man in Madyan, and sat and told him his story. And that telling is what the surah is named after: {{28:25|So when he came to him and related to him the story}}. The word for "the story" there is *al-qasas*.
 
-(Note: al-Muyassar names the man "Shu'ayb," while al-Sa'di holds that he is not Shu'ayb the prophet, and we will mention his words in the second episode. An editorial note that needs review.)
-
 Al-Sa'di says the story of Moses and Pharaoh is repeated a lot in the Qur'an, but here it is told in detail: "For He began it and repeated it in several places, and laid it out at length in this place."
 
 If you want the story of Moses from the day he was born, this is the surah.
@@ -88,8 +86,6 @@ And al-Sa'di explains: "This good news was given to the mother of Moses first so
 
 And notice the difference between "do not fear" and "do not grieve." Fear is about what's coming. And grief is about what has gone. In other words, don't be afraid for his future, and don't grieve over parting from him now.
 
-(Note: distinguishing between fear and grief here is well known among the scholars of tafsir, but we have not quoted it word for word from the relied-upon sources in this place. An editorial note that needs review.)
-
 ## In the enemy's house
 
 {{28:8|And the family of Pharaoh picked him up [out of the river] so that he would become to them an enemy and a [cause of] grief. Indeed, Pharaoh and Haman and their soldiers were deliberate sinners}}
@@ -108,11 +104,9 @@ And here Pharaoh's wife comes in. Al-Sa'di names her: "Asiyah bint Muzahim." And
 
 And she said: {{28:9|[He will be] a comfort of the eye for me and for you. Do not kill him; perhaps he may benefit us, or we may adopt him as a son}}.
 
-And Ibn Kathir mentions that Pharaoh answered her: "For you, yes; but for me, no."
+And Ibn Kathir reports a narration (from the "Hadith of the Trials" (*hadith al-futun*), which he considers to stop at Ibn 'Abbas and to seem to come from the reports of the People of the Book) that Pharaoh answered her: "For you, yes; but for me, no."
 
 And Ibn Kathir says: "And so it was: Allah guided her through him, and Allah destroyed him at his hands."
-
-(Note: this reply of Pharaoh's is part of the long "Hadith of the Trials" (*hadith al-futun*) that Ibn Kathir refers to, and whether it goes back to the Prophet is questionable; it needs review. An editorial note that needs review.)
 
 {{28:9|And they perceived not}}. A small phrase at the end of the ayah. But the whole story is in it. They have no idea what's in their house.
 
@@ -279,6 +273,5 @@ And in the next episode, you'll see one of the most beautiful scenes in the Qur'
 - "Humility before Allah, which requires referring the whole matter back to Him": al-Biqa'i, Nazm al-Durar.
 - Pharaoh's reply "For you, yes; but for me, no," and Ibn Kathir's words after it, and the explanation of "empty": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
-- Editorial notes that need review: whether the old man is Shu'ayb the prophet; whether the Hadith of the Trials goes back to the Prophet; distinguishing between fear and grief.
 
 </details>

@@ -1,0 +1,54 @@
+{
+ "s": 98,
+ "line": "A story about proof everyone was waiting for",
+ "about": "Eight ayahs about people who were waiting for clear evidence, and when it came to them, they split apart.",
+ "hook": {
+  "q": "If you'd been waiting for something for years, and when it came exactly as it was described to you, you rejected it, what could the reason be?",
+  "tip": "Let them suggest reasons: pride, envy, fear of change. Write them down, and come back to them when you reach the fourth ayah."
+ },
+ "story": {
+  "text": [
+   "The Prophet ﷺ said to Ubayy ibn Ka'b: \"Allah has commanded me to recite to you: {{98:1|Those who disbelieved}}\", the opening words of this surah. Ubayy said: «And He named me to you?» He said: \"Yes.\" «So he wept».",
+   "The surah that was recited to him tells about the People of the Scripture and the polytheists: they were tied up in what they were in, waiting for a sign. Then a Messenger came to them with purified scriptures, and they split apart: some believed, and some denied."
+  ],
+  "moment": "Then when he was sent, they became divided: some of them believed in him, and some of them denied his prophethood out of transgression and envy.",
+  "momentNote": "Al-Muyassar's words: the evidence that should have brought them together divided them.",
+  "tip": "Go back to the reasons you wrote at the start. Ask them: which of these does the surah mention? The answer: transgression and envy."
+ },
+ "ayat": [1, 8],
+ "words": [
+  { "w": "منفكين", "a": 1, "m": "they remain in their error", "ex": "From infikak, untying: as if they were tied up and couldn't untie themselves." },
+  { "w": "البينة", "a": 1, "m": "the proof and the evidence, and what is meant here is the Qur'an", "ex": "Evidence so clear that it needs no evidence for it." },
+  { "w": "مطهرة", "a": 2, "m": "protected from the devils coming near them", "ex": "Nothing has been slipped into them, and no one has changed them." },
+  { "w": "قيمة", "a": 3, "m": "truthful reports and just commands", "ex": "Straight, with nothing crooked in it." },
+  { "w": "حنفاء", "a": 5, "m": "turning away from shirk (associating partners with Allah) towards faith", "ex": "Leaving every path other than tawhid, the oneness of Allah." }
+ ],
+ "wordsSrc": "al-Sa'di and al-Tafsir al-Muyassar, as in the surah's story",
+ "latifa": {
+  "t": "Qayyimah, twice",
+  "body": "The word qayyimah is repeated in the surah: first in {{98:3|correct writings}}, then in {{98:5|the correct religion}}. And one of the surah's names comes from it. It's as if the whole surah is about what is straight: a straight Book and a straight religion.",
+  "ask": "Al-Sa'di says all the scriptures came with one foundation and one religion. What is that foundation?",
+  "answer": "That a person worships Allah alone, making the religion sincerely His. This is what Moses (Musa), Jesus (Isa) and Muhammad, peace be upon them, came with.",
+  "src": "al-Sa'di, and Ibn 'Ashur on the names of the surah"
+ },
+ "discuss": {
+  "q": "Why are those who disbelieved {{98:6|the worst of creatures}}, and those who believed {{98:7|the best of creatures}}?",
+  "reveal": "Al-Sa'di says: the first are the worst of creation because they knew the truth and left it. And the others are the best of creation because they worshipped Allah and knew Him.",
+  "kbar": "A question for adults: al-Biqa'i says this Book is light and guidance for some people, and deafness and blindness for others. The same Qur'an. What makes the difference between the two readers?",
+  "src": "al-Sa'di and al-Biqa'i"
+ },
+ "events": ["The People of the Scripture and the polytheists wait for the clear evidence", "A Messenger from Allah comes, reciting purified scriptures", "Within them are correct writings", "They split apart after the clear evidence came to them", "What was asked of them: to worship Allah sincerely", "The worst of creatures and the best of creatures", "Paradise for whoever has feared his Lord"],
+ "close": {
+  "say": "The surah began with people who wouldn't move until the clear evidence came to them. It came, and some of them still didn't move. And it ended with {{98:8|That is for whoever has feared his Lord}}.",
+  "why": "As if it's saying: evidence alone isn't enough. What makes evidence work is a heart that fears its Lord.",
+  "ask": "Is there clear evidence in front of you today, that you know is right, and you haven't moved?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Why did Ubayy ibn Ka'b weep?", "o": ["Because he was ill", "Because Allah named him to the Prophet ﷺ", "Because he was afraid", "Because he forgot the surah"], "a": 1, "why": "Al-Bukhari and Muslim: \"And He named me to you?\" He said: \"Yes.\" So he wept." },
+  { "f": "fh", "q": "What is \"the clear evidence\" here?", "o": ["The miracle of the staff", "The proof and the evidence, and what is meant is the Qur'an", "The Ka'bah", "The Torah"], "a": 1, "why": "Al-Muyassar." },
+  { "f": "fh", "q": "What happened when the clear evidence came to them?", "o": ["They all believed", "They split apart: some believed and some denied", "They travelled", "They kept quiet"], "a": 1, "why": "{{98:4|Nor did those who were given the Scripture become divided until after there had come to them clear evidence}}." },
+  { "f": "fh", "q": "Why are prayer and zakah mentioned in particular?", "o": ["Because they are easy", "Because of their virtue and honour", "Because they were the last revealed", "For no reason"], "a": 1, "why": "Al-Sa'di." },
+  { "f": "td", "q": "At the end of the surah, who is pleased with whom?", "o": ["Only Allah", "Only people", "Both ways: Allah pleased with them and they with Him", "The angels"], "a": 2, "why": "{{98:8|Allah being pleased with them and they with Him}}." }
+ ],
+ "srcs": ["al-Bukhari (4959) and Muslim (799)", "al-Sa'di", "al-Tafsir al-Muyassar", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

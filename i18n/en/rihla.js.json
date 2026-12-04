@@ -1,0 +1,430 @@
+[
+[
+"const AR = n => String(n).replace(/\\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);",
+"const AR = n => String(n);"
+],
+[
+"const prose = t => esc(t).replace(/«([^»]*)»/g, (m, q) => TASHKEEL.test(q) ? `<span class=\"rh-v\">${q}</span>` : m);",
+"const prose = t => UI1_INLINE(esc(t).replace(/«([^»]*)»/g, (m, q) => TASHKEEL.test(q) ? `<span class=\"rh-v\" lang=\"ar\" dir=\"rtl\">${q}</span>` : m), 'rh-v');\n// English: a {{ref|words}} token as plain text (a suggestion chip, a title kept in the notebook)\nconst plainTok = t => String(t).replace(/\\{\\{[^|}]*\\|([^}]*)\\}\\}/g, '“$1”').replace(/\\*([^*\\s][^*\\n]*?)\\*/g, '$1');"
+],
+[
+"for (const s of STORIES) { if (!NAME[s.num]) NAME[s.num] = s.name; if (!FIRST[s.num] || s.ep < FIRST[s.num].ep) FIRST[s.num] = s; }",
+"for (const s of STORIES) { if (!NAME[s.num]) NAME[s.num] = s.name; if (!FIRST[s.num] || s.ep < FIRST[s.num].ep) FIRST[s.num] = s; }\nfor (let n = 1; n <= 114; n++) if (!NAME[n]) NAME[n] = UI1_SN(n);"
+],
+[
+"const dateLabel = iso => { const d = new Date(iso.length === 10 ? iso + 'T12:00' : iso); return d.toLocaleDateString('ar-SA-u-ca-gregory-nu-arab', { day: 'numeric', month: 'long' }); };",
+"const dateLabel = iso => { const d = new Date(iso.length === 10 ? iso + 'T12:00' : iso); return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }); };"
+],
+[
+"  return days <= 0 ? 'اليوم' : days === 1 ? 'أمس' : days < 7 ? ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'][d.getDay()] : dateLabel(iso);",
+"  return days <= 0 ? 'Today' : days === 1 ? 'Yesterday' : days < 7 ? ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][d.getDay()] : dateLabel(iso);"
+],
+[
+"const ideas = n => n === 1 ? 'فكرة وحدة' : n === 2 ? 'فكرتين' : n <= 10 ? AR(n) + ' أفكار' : AR(n) + ' فكرة';",
+"const ideas = n => n === 1 ? '1 thought' : n + ' thoughts';"
+],
+[
+"const minutes = n => n <= 1 ? 'دقيقة' : n === 2 ? 'دقيقتين' : n <= 10 ? AR(n) + ' دقايق' : AR(n) + ' دقيقة';",
+"const minutes = n => n <= 1 ? '1 min' : n + ' min';"
+],
+[
+"  back: '<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg>',",
+"  back: '<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M15 6l-6 6 6 6\"/></svg>',"
+],
+[
+"const SEC_NAME = { prophets: 'قصص الأنبياء', lataif: 'لطائف القرآن', wonders: 'عجائب القرآن', words: 'كلمات القرآن', tadabbur: 'تدبّر يومي' };",
+"const SEC_NAME = { prophets: 'Stories of the Prophets', lataif: 'Subtle Gems of the Qur\\'an', wonders: 'Wonders of the Qur\\'an', words: 'Words of the Qur\\'an', tadabbur: 'Daily Reflection' };"
+],
+[
+"  if (m) { const d = T().days[m[1] - 1]; return d && { k: 'jalsa', t: 'جلسة: ' + d.t, s: 'سورة ' + d.s, n: d.u }; }",
+"  if (m) { const d = T().days[m[1] - 1]; return d && { k: 'jalsa', t: 'Session: ' + plainTok(d.t), s: 'Surah ' + UI1_SN(d.u), n: d.u }; }"
+],
+[
+"  if (m) { const d = T().days[m[1] - 1]; return d && { k: 'day', t: d.t, s: 'تدبّر يومي · ' + d.j.name, n: d.u }; }",
+"  if (m) { const d = T().days[m[1] - 1]; return d && { k: 'day', t: plainTok(d.t), s: 'Daily Reflection · ' + d.j.name, n: d.u }; }"
+],
+[
+"    if (sec) return { k: 'sec', t: sec, s: document.title && document.title !== 'قصص السور' && document.title !== sec ? document.title : 'كمّل من نفس المكان' };",
+"    if (sec) return { k: 'sec', t: sec, s: document.title && document.title !== 'Surah Stories' && document.title !== sec ? document.title : 'Pick up right where you were' };"
+],
+[
+"    out.push({ id: 'td' + d.n, t: v.t, k: 'day', at: v.up || v.at, s: d.u, title: d.t, where: d.j.name + ' · اليوم ' + AR(d.k + 1), href: '#tadabbur/d/' + d.n, j: d.j.id });",
+"    out.push({ id: 'td' + d.n, t: v.t, k: 'day', at: v.up || v.at, s: d.u, title: d.t, where: d.j.name + ' · Day ' + (d.k + 1), href: '#tadabbur/d/' + d.n, j: d.j.id });"
+],
+[
+"  for (const [k, t] of Object.entries(tq)) if (t && t.trim()) out.push({ id: 'tq' + k, t, k: 'asila', at: '', title: 'جوابك قبل ما تقرأ', where: 'أسئلة تدبّرية', href: '#asila/e/' + k });",
+"  for (const [k, t] of Object.entries(tq)) if (t && t.trim()) out.push({ id: 'tq' + k, t, k: 'asila', at: '', title: 'Your answer before reading', where: 'Questions to Reflect On', href: '#asila/e/' + k });"
+],
+[
+"  host.innerHTML = `<div class=\"rh-ses\" style=\"--h:${d.j.hue}\"><p class=\"rh-loading\">نجهّز لك الجلسة...</p></div>`;",
+"  host.innerHTML = `<div class=\"rh-ses\" style=\"--h:${d.j.hue}\"><p class=\"rh-loading\">Getting your session ready...</p></div>`;"
+],
+[
+"    host.innerHTML = `<div class=\"rh-ses\"><p class=\"rh-loading\">ما قدرنا نحمّل الجلسة. تأكد من النت وجرّب مرة ثانية.</p><p class=\"rh-c\"><button class=\"btn ghost small\" type=\"button\" id=\"rhRetry\">جرّب مرة ثانية</button></p></div>`;",
+"    host.innerHTML = `<div class=\"rh-ses\"><p class=\"rh-loading\">We couldn't load the session. Check your connection and try again.</p><p class=\"rh-c\"><button class=\"btn ghost small\" type=\"button\" id=\"rhRetry\">Try again</button></p></div>`;"
+],
+[
+"    { k: 'الآية', html: `<figure class=\"rh-fig\">${artSVG(d.u)}<span class=\"rh-fig-shade\"></span><figcaption>",
+"    { k: 'The ayah', html: `<figure class=\"rh-fig\">${artSVG(d.u)}<span class=\"rh-fig-shade\"></span><figcaption>"
+],
+[
+"      <blockquote class=\"rh-verse${(e.q || e.v.join(' ')).length > 160 ? ' long' : ''}\">${verseHTML(d, e)}</blockquote>",
+"      <blockquote class=\"rh-verse${(e.q || e.v.join(' ')).length > 160 ? ' long' : ''}\" lang=\"ar\" dir=\"rtl\">${verseHTML(d, e)}</blockquote>\n      ${UI1_VEN(d.u, d.a).replace('v-en', 'v-en rh-ven')}"
+],
+[
+"      <p class=\"rh-fig-ref\">سورة ${esc(sName)} · ${T().ayahLabel(d.a)}${e.q ? ' · جزء من الآية' : ''}</p></figcaption></figure>",
+"      <p class=\"rh-fig-ref\">Surah ${esc(sName)} · ${T().ayahLabel(d.a)}${e.q ? ' · part of the ayah' : ''}</p></figcaption></figure>"
+],
+[
+"      ${e.w ? `<p class=\"rh-hint\">اضغط على الكلمة الملوّنة وشوف معناها.</p><p class=\"rh-wmean\" id=\"rhWMean\" hidden><b>${esc(e.w[0])}</b>${esc(e.w[1])}</p>` : '<p class=\"rh-hint\">اقرأها على مهلك، ولو تقدر بصوت.</p>'}` },",
+"      ${e.w ? `<p class=\"rh-hint\">Tap the highlighted Arabic word to see what it means.</p><p class=\"rh-wmean\" id=\"rhWMean\" hidden><b lang=\"ar\" dir=\"rtl\">${esc(e.w[0])}</b>${esc(e.w[1])}</p>` : '<p class=\"rh-hint\">Read it slowly, out loud if you can. An ayah is a verse of the Qur\\'an, and the English under it is its meaning.</p>'}` },"
+],
+[
+"    { k: 'معناها', html: `<h2 class=\"rh-h\">${esc(d.t)}</h2><div class=\"rh-prose\">${e.td.map(p => `<p>${prose(p)}</p>`).join('')}</div><p class=\"rh-src\">المعنى من ${esc(e.src)}</p>` },",
+"    { k: 'What it means', html: `<h2 class=\"rh-h\">${esc(d.t)}</h2><div class=\"rh-prose\">${e.td.map(p => `<p>${prose(p)}</p>`).join('')}</div><p class=\"rh-src\">Meaning from ${esc(e.src)}</p>` },"
+],
+[
+"  if (lt) steps.push({ k: 'لطيفة', html: `<p class=\"rh-step-k\">${lt.near ? `لطيفة من نفس السورة · ${T().ayahLabel(lt.a)}` : 'لطيفة على نفس الآية'}</p><h2 class=\"rh-h\">${prose(lt.title)}</h2>",
+"  if (lt) steps.push({ k: 'A subtle gem', html: `<p class=\"rh-step-k\">${lt.near ? `A gem from the same surah · ${T().ayahLabel(lt.a)}` : 'A gem on this very ayah'}</p><h2 class=\"rh-h\">${prose(lt.title)}</h2>"
+],
+[
+"      <p class=\"rh-src\">${(lt.src || []).map(x => esc(x.n)).join('، ')}</p>` });",
+"      <p class=\"rh-src\">${(lt.src || []).map(x => esc(x.n)).join(', ')}</p>` });"
+],
+[
+"  steps.push({ k: 'سؤال لك', html: `<div class=\"rh-ask\"><p class=\"rh-ask-q\">${words(e.su)}</p>",
+"  steps.push({ k: 'A question for you', html: `<div class=\"rh-ask\"><p class=\"rh-ask-q\">${words(e.su)}</p>"
+],
+[
+"      <p class=\"rh-hint\">ما فيه جواب صح وغلط. خذ نص دقيقة وفكّر.</p>",
+"      <p class=\"rh-hint\">There's no right or wrong answer. Take half a minute and think.</p>"
+],
+[
+"      <label class=\"rh-note\"><span>${I.pen}اكتب جوابك لو تحب (يبقى عندك بس)</span><textarea id=\"rhAns\" rows=\"3\" maxlength=\"4000\" placeholder=\"اللي في خاطري...\">${esc(mine)}</textarea></label></div>` });",
+"      <label class=\"rh-note\"><span>${I.pen}Write your answer if you like (it stays with you only)</span><textarea id=\"rhAns\" rows=\"3\" maxlength=\"4000\" placeholder=\"What's on my mind...\">${esc(mine)}</textarea></label></div>` });"
+],
+[
+"  steps.push({ k: 'عمل اليوم', html: `<p class=\"rh-step-k\">من الآية للفعل</p><p class=\"rh-deed\">${prose(e.am)}</p>",
+"  steps.push({ k: 'Today\\'s deed', html: `<p class=\"rh-step-k\">From the ayah to action</p><p class=\"rh-deed\">${prose(e.am)}</p>"
+],
+[
+"      <button type=\"button\" class=\"rh-commit\" id=\"rhCommit\" aria-pressed=\"${deedOn}\"><i>${I.check}</i><span>${deedOn ? 'بسويها اليوم إن شاء الله' : 'بسويها اليوم'}</span></button>",
+"      <button type=\"button\" class=\"rh-commit\" id=\"rhCommit\" aria-pressed=\"${deedOn}\"><i>${I.check}</i><span>${deedOn ? 'I\\'ll do it today, God willing' : 'I\\'ll do it today'}</span></button>"
+],
+[
+"      <p class=\"rh-hint\">بكرة نسألك: سويتها؟ بدون عدّاد، بس تذكير.</p>` });",
+"      <p class=\"rh-hint\">Tomorrow we'll ask if you did it. No counters, just a gentle reminder.</p>` });"
+],
+[
+"  const sugg = [d.t].concat(lt && !/[؟?]$/.test(lt.title) ? [lt.title.replace(/«|»/g, '')] : []).filter((x, i, a) => a.indexOf(x) === i);",
+"  const sugg = [plainTok(d.t)].concat(lt && !/\\?$/.test(plainTok(lt.title)) ? [plainTok(lt.title).replace(/«|»/g, '')] : []).filter((x, i, a) => a.indexOf(x) === i);"
+],
+[
+"  steps.push({ k: 'خذها معك', html: `<p class=\"rh-step-k\">آخر خطوة · قبل ما تطلع</p><h2 class=\"rh-h\">وش الفكرة اللي بتاخذها معك؟</h2>",
+"  steps.push({ k: 'Take it with you', html: `<p class=\"rh-step-k\">Last step · before you go</p><h2 class=\"rh-h\">What's the one thought you'll take with you?</h2>"
+],
+[
+"      <p class=\"rh-hint\">بكلماتك انت، ولو سطر واحد. بتنحفظ في دفترك.</p>",
+"      <p class=\"rh-hint\">In your own words, even just one line. It will be kept in your notebook.</p>"
+],
+[
+"      <textarea class=\"rh-keep\" id=\"rhKeep\" rows=\"3\" maxlength=\"600\" placeholder=\"الفكرة اللي بتبقى معي...\"></textarea>",
+"      <textarea class=\"rh-keep\" id=\"rhKeep\" rows=\"3\" maxlength=\"600\" placeholder=\"The thought I'll keep with me...\"></textarea>"
+],
+[
+"      <p class=\"rh-sugg-k\">ما جاك شي؟ خذ من هنا وعدّل عليه</p><div class=\"rh-sugg\">${sugg.map(x => `<button type=\"button\" class=\"chip\">${esc(x)}</button>`).join('')}</div>",
+"      <p class=\"rh-sugg-k\">Nothing coming to mind? Start from one of these and make it yours</p><div class=\"rh-sugg\">${sugg.map(x => `<button type=\"button\" class=\"chip\">${esc(x)}</button>`).join('')}</div>"
+],
+[
+"      <div class=\"rh-acts\"><button class=\"btn primary\" type=\"button\" id=\"rhSave\">احفظها في دفتري</button><button class=\"btn ghost\" type=\"button\" id=\"rhSkip\">بعدين</button></div>` });",
+"      <div class=\"rh-acts\"><button class=\"btn primary\" type=\"button\" id=\"rhSave\">Save it in my notebook</button><button class=\"btn ghost\" type=\"button\" id=\"rhSkip\">Later</button></div>` });"
+],
+[
+"    <div class=\"rh-ses-top\"><a class=\"round\" href=\"#home\" aria-label=\"سكّر الجلسة\">${I.x}</a>",
+"    <div class=\"rh-ses-top\"><a class=\"round\" href=\"#home\" aria-label=\"Close the session\">${I.x}</a>"
+],
+[
+"      <p>جلسة · ${esc(sName)} · ${minutes(mins)}</p><span></span></div>",
+"      <p>Session · ${esc(sName)} · ${minutes(mins)}</p><span></span></div>"
+],
+[
+"    <div class=\"rh-nav\" id=\"rhNav\"><button class=\"btn ghost\" type=\"button\" id=\"rhPrev\">${I.back}<span>رجوع</span></button><button class=\"btn primary\" type=\"button\" id=\"rhNext\"><span>كمّل</span></button></div>",
+"    <div class=\"rh-nav\" id=\"rhNav\"><button class=\"btn ghost\" type=\"button\" id=\"rhPrev\">${I.back}<span>Back</span></button><button class=\"btn primary\" type=\"button\" id=\"rhNext\"><span>Next</span></button></div>"
+],
+[
+"  document.title = 'جلسة · ' + sName;",
+"  document.title = 'Session · ' + sName;"
+],
+[
+"    if (anim && !still()) secs[at].animate([{ opacity: 0, transform: 'translateX(-18px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });",
+"    if (anim && !still()) secs[at].animate([{ opacity: 0, transform: 'translateX(18px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });"
+],
+[
+"    if (steps[at] && steps[at].k === 'سؤال لك') host.querySelector('.rh-ask').classList.add('go');",
+"    if (steps[at] && steps[at].k === 'A question for you') host.querySelector('.rh-ask').classList.add('go');"
+],
+[
+"  host.onkeydown = ev => { if (ev.target.matches('textarea,input')) return; if (ev.key === 'ArrowLeft') go(at + 1); if (ev.key === 'ArrowRight') go(at - 1); };",
+"  host.onkeydown = ev => { if (ev.target.matches('textarea,input')) return; if (ev.key === 'ArrowRight') go(at + 1); if (ev.key === 'ArrowLeft') go(at - 1); };"
+],
+[
+"    commit.querySelector('span').textContent = on ? 'بسويها اليوم إن شاء الله' : 'بسويها اليوم';",
+"    commit.querySelector('span').textContent = on ? 'I\\'ll do it today, God willing' : 'I\\'ll do it today';"
+],
+[
+"    endS.innerHTML = `<div class=\"rh-done\"><div class=\"tick\">${I.check}</div><p class=\"rh-done-t\">خلصت جلسة اليوم</p>",
+"    endS.innerHTML = `<div class=\"rh-done\"><div class=\"tick\">${I.check}</div><p class=\"rh-done-t\">You finished today's session</p>"
+],
+[
+"      <p class=\"rh-done-s\">${saved ? 'وفكرتك انحفظت في دفترك.' : 'وتقدر تكتب فكرتك في دفترك متى ما بغيت.'}</p>",
+"      <p class=\"rh-done-s\">${saved ? 'And your thought is saved in your notebook.' : 'You can write your thought in your notebook whenever you like.'}</p>"
+],
+[
+"      <p class=\"rh-more-k\">لو ودّك تكمّل</p>",
+"      <p class=\"rh-more-k\">If you'd like to keep going</p>"
+],
+[
+"      ${story ? `<a class=\"rh-row\" href=\"#${story.slug}\"><span class=\"rh-row-art\">${artSVG(d.u)}</span><span class=\"rh-row-in\"><b>قصة سورة ${esc(NAME[d.u])}</b><small>من أولها لآخرها · ${minutes(story.min)}</small></span>${I.chev}</a>` : ''}",
+"      ${story ? `<a class=\"rh-row\" href=\"#${story.slug}\"><span class=\"rh-row-art\">${artSVG(d.u)}</span><span class=\"rh-row-in\"><b>The story of Surah ${esc(NAME[d.u])}</b><small>From beginning to end · ${minutes(story.min)}</small></span>${I.chev}</a>` : ''}"
+],
+[
+"      <a class=\"rh-row\" href=\"#daftar\"><span class=\"rh-row-ic\">${I.book}</span><span class=\"rh-row-in\"><b>دفتر تدبري</b><small>كل اللي كتبته في مكان واحد</small></span>${I.chev}</a>",
+"      <a class=\"rh-row\" href=\"#daftar\"><span class=\"rh-row-ic\">${I.book}</span><span class=\"rh-row-in\"><b>My Notebook</b><small>Everything you've written, in one place</small></span>${I.chev}</a>"
+],
+[
+"      ${nextDay ? `<p class=\"rh-tomorrow\">جلسة بكرة: ${esc(nextDay.t)}</p>` : ''}",
+"      ${nextDay ? `<p class=\"rh-tomorrow\">Tomorrow's session: ${prose(nextDay.t)}</p>` : ''}"
+],
+[
+"      <div class=\"rh-acts\"><a class=\"btn primary\" href=\"#home\">الرئيسية</a></div>`;",
+"      <div class=\"rh-acts\"><a class=\"btn primary\" href=\"#home\">Home</a></div>`;"
+],
+[
+"    addNote({ t, k: 'jalsa', day: d.n, s: d.u, title: d.t, where: 'جلسة · سورة ' + (NAME[d.u] || d.s), href: '#jalsa/' + d.n });",
+"    addNote({ t, k: 'jalsa', day: d.n, s: d.u, title: plainTok(d.t), where: 'Session · Surah ' + (NAME[d.u] || d.s), href: '#jalsa/' + d.n });"
+],
+[
+"  host.innerHTML = `<div class=\"rh-page\"><header class=\"rh-head\"><a class=\"round\" href=\"#home\" aria-label=\"رجوع\">${I.back}</a><div><p class=\"hello\">جلسة ١٠ دقايق تقريبًا</p><h1 class=\"h-title\">أبي أفهم سورة</h1></div></header>",
+"  host.innerHTML = `<div class=\"rh-page\"><header class=\"rh-head\"><a class=\"round\" href=\"#home\" aria-label=\"Back\">${I.back}</a><div><p class=\"hello\">About a 10-minute session</p><h1 class=\"h-title\">I want to understand a surah</h1></div></header>"
+],
+[
+"    <p class=\"rh-sub\">اختر سورة، ونمشي معك في آية منها خطوة خطوة: معناها، ولطيفة فيها، وسؤال لك، وعمل تسويه اليوم.</p>",
+"    <p class=\"rh-sub\">A surah is a chapter of the Qur'an. Pick one, and we'll walk with you through one of its ayahs (verses), step by step: what it means, a subtle gem in it, a question for you, and one small thing to do today.</p>"
+],
+[
+"    <div class=\"rh-surahs\">${list.map((n, i) => `<a class=\"rh-surah${done(n) ? ' done' : ''}\" href=\"#jalsa/s/${n}\" style=\"--i:${i}\"><span class=\"rh-surah-art\">${artSVG(n)}</span><b>${esc(NAME[n])}</b><small>${AR(daysOfSurah(n).length)} ${daysOfSurah(n).length > 2 && daysOfSurah(n).length < 11 ? 'جلسات' : 'جلسة'}</small></a>`).join('')}</div>",
+"    <div class=\"rh-surahs\">${list.map((n, i) => `<a class=\"rh-surah${done(n) ? ' done' : ''}\" href=\"#jalsa/s/${n}\" style=\"--i:${i}\"><span class=\"rh-surah-art\">${artSVG(n)}</span><b>${esc(NAME[n])}</b><small>${daysOfSurah(n).length} ${daysOfSurah(n).length === 1 ? 'session' : 'sessions'}</small></a>`).join('')}</div>"
+],
+[
+"    <p class=\"draft-note\">الجلسات مبنية من أقسام «تدبّر يومي» و«لطائف القرآن»، وهي مسودة لسه ما راجعها مختص شرعي.</p></div>`;",
+"    <p class=\"draft-note\">The sessions are built from the Daily Reflection and Subtle Gems of the Qur'an sections. They are a draft, not yet reviewed by a qualified scholar. The English of the ayahs is Saheeh International.</p></div>`;"
+],
+[
+"  const F = [['all', 'الكل', () => true], ['surah', 'السور', n => n.s], ['days', 'الرحلات', n => n.k === 'day' || n.k === 'jalsa'], ['week', 'هالأسبوع', n => n.at && new Date(n.at.length === 10 ? n.at + 'T12:00' : n.at) > week]];",
+"  const F = [['all', 'All', () => true], ['surah', 'Surahs', n => n.s], ['days', 'Journeys', n => n.k === 'day' || n.k === 'jalsa'], ['week', 'This week', n => n.at && new Date(n.at.length === 10 ? n.at + 'T12:00' : n.at) > week]];"
+],
+[
+"  let h = `<div class=\"rh-page\"><header class=\"top\"><div><p class=\"hello\">أفكارك انت</p><h1 class=\"h-title\">دفتر تدبري</h1></div>",
+"  let h = `<div class=\"rh-page\"><header class=\"top\"><div><p class=\"hello\">Your own thoughts</p><h1 class=\"h-title\">My Notebook</h1></div>"
+],
+[
+"    <button class=\"btn primary small\" type=\"button\" id=\"dfNew\">${I.pen}اكتب فكرة</button></header>",
+"    <button class=\"btn primary small\" type=\"button\" id=\"dfNew\">${I.pen}Write a thought</button></header>"
+],
+[
+"    <form class=\"rh-new\" id=\"dfForm\" hidden><textarea id=\"dfText\" rows=\"3\" maxlength=\"1500\" placeholder=\"وش الفكرة اللي ودك تحفظها؟\" required></textarea>",
+"    <form class=\"rh-new\" id=\"dfForm\" hidden><textarea id=\"dfText\" rows=\"3\" maxlength=\"1500\" placeholder=\"What thought would you like to keep?\" required></textarea>"
+],
+[
+"      <div class=\"rh-acts\"><button class=\"btn primary small\">احفظ</button><button class=\"btn ghost small\" type=\"button\" id=\"dfCancel\">إلغاء</button></div></form>`;",
+"      <div class=\"rh-acts\"><button class=\"btn primary small\">Save</button><button class=\"btn ghost small\" type=\"button\" id=\"dfCancel\">Cancel</button></div></form>`;"
+],
+[
+"    h += `<div class=\"rh-empty\"><div class=\"rh-empty-art\">${I.book}</div><p class=\"rh-empty-t\">دفترك لسه فاضي</p>",
+"    h += `<div class=\"rh-empty\"><div class=\"rh-empty-art\">${I.book}</div><p class=\"rh-empty-t\">Your notebook is still empty</p>"
+],
+[
+"      <p>كل جلسة تخلصها، وكل قصة، وكل سؤال في التدبّر، تقدر تكتب تحته سطر. ويتجمع لك هنا كله.</p>",
+"      <p>After every session you finish, every story, and every reflection question, you can write a line of your own. It all gathers here.</p>"
+],
+[
+"      <a class=\"btn primary\" href=\"#jalsa\">ابدأ جلسة اليوم</a></div></div>`;",
+"      <a class=\"btn primary\" href=\"#jalsa\">Start today's session</a></div></div>`;"
+],
+[
+"    <label class=\"search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/></svg><input id=\"dfQ\" type=\"search\" placeholder=\"دوّر في دفترك\" autocomplete=\"off\"></label>",
+"    <label class=\"search\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/></svg><input id=\"dfQ\" type=\"search\" placeholder=\"Search your notebook\" autocomplete=\"off\"></label>"
+],
+[
+"    <p class=\"rh-sub\">${ideas(all.length)} · على هالجهاز بس، ما يشوفها أحد غيرك.</p>",
+"    <p class=\"rh-sub\">${ideas(all.length)} · on this device only. No one sees them but you.</p>"
+],
+[
+"    <div class=\"rh-notes\" id=\"dfList\">${list.map((n, i) => noteCard(n, i)).join('') || '<p class=\"empty\">ما فيه شي هنا للحين.</p>'}</div>",
+"    <div class=\"rh-notes\" id=\"dfList\">${list.map((n, i) => noteCard(n, i)).join('') || '<p class=\"empty\">Nothing here yet.</p>'}</div>"
+],
+[
+"    <p class=\"empty\" id=\"dfNoHit\" hidden>ما لقينا شي بهالكلمة.</p>",
+"    <p class=\"empty\" id=\"dfNoHit\" hidden>Nothing found for that word.</p>"
+],
+[
+"    <div class=\"rh-tools\"><button class=\"btn ghost small\" type=\"button\" id=\"dfExport\">نزّل دفتري كملف</button></div></div>`;",
+"    <div class=\"rh-tools\"><button class=\"btn ghost small\" type=\"button\" id=\"dfExport\">Download my notebook as a file</button></div></div>`;"
+],
+[
+"    host.querySelectorAll('.rh-n').forEach(el => { const ok = !q || el.dataset.text.includes(q); el.hidden = !ok; if (ok) hit++; });",
+"    host.querySelectorAll('.rh-n').forEach(el => { const ok = !q || el.dataset.text.toLowerCase().includes(q.toLowerCase()); el.hidden = !ok; if (ok) hit++; });"
+],
+[
+"    if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'متأكد؟ اضغط مرة ثانية'; return; }",
+"    if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'Sure? Tap again'; return; }"
+],
+[
+"    const txt = 'دفتر تدبري · قصص السور\\n\\n' + all.map(n => `${n.at ? dateLabel(n.at) : ''}${n.where ? ' · ' + n.where : ''}\\n${n.title ? n.title + '\\n' : ''}\\n${n.t}\\n`).join('\\n----------\\n\\n');",
+"    const txt = 'My Notebook · Surah Stories\\n\\n' + all.map(n => `${n.at ? dateLabel(n.at) : ''}${n.where ? ' · ' + n.where : ''}\\n${n.title ? n.title + '\\n' : ''}\\n${n.t}\\n`).join('\\n----------\\n\\n');"
+],
+[
+"    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain;charset=utf-8' })); a.download = 'daftar-tadabburi.txt'; a.click();",
+"    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain;charset=utf-8' })); a.download = 'my-notebook.txt'; a.click();"
+],
+[
+"    ${n.mine ? `<button class=\"link rh-n-del\" type=\"button\" data-del=\"${n.id}\">${I.trash}امسح</button>` : ''}</article>`;",
+"    ${n.mine ? `<button class=\"link rh-n-del\" type=\"button\" data-del=\"${n.id}\">${I.trash}Delete</button>` : ''}</article>`;"
+],
+[
+"  form.onsubmit = ev => { ev.preventDefault(); const t = $('dfText').value.trim(); if (!t) return; addNote({ t, k: 'free', where: 'فكرة حرّة' }); dfFilter = 'all'; renderDaftar(); if (api.toast) api.toast('انحفظت في دفترك'); };",
+"  form.onsubmit = ev => { ev.preventDefault(); const t = $('dfText').value.trim(); if (!t) return; addNote({ t, k: 'free', where: 'A thought of my own' }); dfFilter = 'all'; renderDaftar(); if (api.toast) api.toast('Saved in your notebook'); };"
+],
+[
+"  if (read) lines.push(`عشت مع <b>${read === 1 ? 'سورة وحدة' : read === 2 ? 'سورتين' : read <= 10 ? AR(read) + ' سور' : AR(read) + ' سورة'}</b>`);",
+"  if (read) lines.push(`spent time with <b>${read === 1 ? '1 surah' : read + ' surahs'}</b>`);"
+],
+[
+"  if (notes) lines.push(`وكتبت <b>${ideas(notes)}</b> في دفترك`);",
+"  if (notes) lines.push(`written <b>${ideas(notes)}</b> in your notebook`);"
+],
+[
+"  if (jDone[0]) lines.push(`ومشيت <b>${AR(jDone[0][1])} ${jDone[0][1] === 1 ? 'يوم' : jDone[0][1] === 2 ? 'يومين' : jDone[0][1] <= 10 ? 'أيام' : 'يوم'}</b> من رحلة ${esc(jDone[0][0].name)}`);",
+"  if (jDone[0]) lines.push(`walked <b>${jDone[0][1] === 1 ? '1 day' : jDone[0][1] + ' days'}</b> of the ${esc(jDone[0][0].name)} journey`);"
+],
+[
+"  host.innerHTML = `<div class=\"rh-page\"><header class=\"rh-head\"><a class=\"round\" href=\"#journey\" aria-label=\"رجوع\">${I.back}</a><div><p class=\"hello\">وش صار بينك وبين القرآن</p><h1 class=\"h-title\">خريطتك</h1></div></header>",
+"  host.innerHTML = `<div class=\"rh-page\"><header class=\"rh-head\"><a class=\"round\" href=\"#journey\" aria-label=\"Back\">${I.back}</a><div><p class=\"hello\">You and the Qur'an so far</p><h1 class=\"h-title\">Your Map</h1></div></header>"
+],
+[
+"    <p class=\"rh-sub\">كل مربع سورة، من الفاتحة إلى الناس. يتلوّن على قد ما عشت معها، مو على قد ما أسرعت.</p>",
+"    <p class=\"rh-sub\">Each square is a surah (a chapter of the Qur'an), from Al-Fatihah to An-Nas. It fills with colour as you spend time with it, not by how fast you go.</p>"
+],
+[
+"    <div class=\"rh-legend\"><span><i class=\"l0\"></i>للحين</span><span><i class=\"l1\"></i>قريت قصتها</span><span><i class=\"l2\"></i>تدبّرت فيها</span><span><i class=\"l3\"></i>كتبت فيها فكرة</span></div>",
+"    <div class=\"rh-legend\"><span><i class=\"l0\"></i>Not yet</span><span><i class=\"l1\"></i>Read its story</span><span><i class=\"l2\"></i>Reflected on it</span><span><i class=\"l3\"></i>Wrote a thought</span></div>"
+],
+[
+"    <div class=\"rh-grid\" id=\"rhGrid\">${Array.from({ length: 114 }, (_, i) => i + 1).map(n => `<button type=\"button\" class=\"rh-t l${lv[n] || 0}\" data-n=\"${n}\" style=\"--i:${n}\" aria-label=\"سورة ${esc(NAME[n] || '')}\"><span>${AR(n)}</span></button>`).join('')}</div>",
+"    <div class=\"rh-grid\" id=\"rhGrid\">${Array.from({ length: 114 }, (_, i) => i + 1).map(n => `<button type=\"button\" class=\"rh-t l${lv[n] || 0}\" data-n=\"${n}\" style=\"--i:${n}\" aria-label=\"Surah ${esc(NAME[n] || '')}\"><span>${AR(n)}</span></button>`).join('')}</div>"
+],
+[
+"    <div class=\"rh-tip\" id=\"rhTip\"><p class=\"rh-hint\">اضغط على أي مربع.</p></div>",
+"    <div class=\"rh-tip\" id=\"rhTip\"><p class=\"rh-hint\">Tap any square.</p></div>"
+],
+[
+"    <p class=\"rh-sum\">${lines.length ? lines.join('، ') + '.' : 'خريطتك تنتظر أول سورة. كل قصة تقرأها، وكل جلسة، وكل فكرة تكتبها، تلوّن مربع.'}</p>",
+"    <p class=\"rh-sum\">${lines.length ? 'You\\'ve ' + (lines.length > 1 ? lines.slice(0, -1).join(', ') + ' and ' + lines[lines.length - 1] : lines[0]) + '.' : 'Your map is waiting for its first surah. Every story you read, every session, and every thought you write colours in a square.'}</p>"
+],
+[
+"    ${jDone.length ? `<h2 class=\"rh-h2\">معاني تكررت معك</h2><div class=\"rh-themes\">${jDone.slice(0, 6).map(([j]) => `<a class=\"chip\" href=\"#tadabbur/j/${j.id}\" style=\"--h:${j.hue}\">${esc(j.name)}</a>`).join('')}</div>` : ''}",
+"    ${jDone.length ? `<h2 class=\"rh-h2\">Themes you keep coming back to</h2><div class=\"rh-themes\">${jDone.slice(0, 6).map(([j]) => `<a class=\"chip\" href=\"#tadabbur/j/${j.id}\" style=\"--h:${j.hue}\">${esc(j.name)}</a>`).join('')}</div>` : ''}"
+],
+[
+"    <p class=\"draft-note\">ما فيه نقاط ولا ترتيب بين الناس. الخريطة على جهازك بس.</p></div>`;",
+"    <p class=\"draft-note\">No points, and no ranking against anyone. Your map stays on your device.</p></div>`;"
+],
+[
+"    const what = ['لسه ما بدأت فيها', 'قريت قصتها', 'تدبّرت فيها', 'كتبت فيها فكرة'][l];",
+"    const what = ['You haven\\'t started it yet', 'You read its story', 'You reflected on it', 'You wrote a thought on it'][l];"
+],
+[
+"    $('rhTip').innerHTML = `<div class=\"rh-tip-in\"><span class=\"rh-tip-art\">${artSVG(n)}</span><div><b>سورة ${esc(NAME[n] || '')}</b><small>${what}</small></div></div>",
+"    $('rhTip').innerHTML = `<div class=\"rh-tip-in\"><span class=\"rh-tip-art\">${artSVG(n)}</span><div><b>Surah ${esc(NAME[n] || '')}</b><small>${what}</small></div></div>"
+],
+[
+"      <div class=\"rh-tip-acts\">${story ? `<a class=\"btn ghost small\" href=\"#${story.slug}\">قصتها</a>` : ''}${has ? `<a class=\"btn ghost small\" href=\"#jalsa/s/${n}\">جلسة فيها</a>` : ''}<a class=\"btn ghost small\" href=\"#lataif/s/${n}\">لطائفها</a></div>`;",
+"      <div class=\"rh-tip-acts\">${story ? `<a class=\"btn ghost small\" href=\"#${story.slug}\">Its story</a>` : ''}${has ? `<a class=\"btn ghost small\" href=\"#jalsa/s/${n}\">A session</a>` : ''}<a class=\"btn ghost small\" href=\"#lataif/s/${n}\">Its gems</a></div>`;"
+],
+[
+"    h += `<section class=\"rh-back\" id=\"rhBack\"><button class=\"rh-x\" type=\"button\" id=\"rhHush\" aria-label=\"سكّر\">${I.x}</button>",
+"    h += `<section class=\"rh-back\" id=\"rhBack\"><button class=\"rh-x\" type=\"button\" id=\"rhHush\" aria-label=\"Close\">${I.x}</button>"
+],
+[
+"      <p class=\"rh-back-k\">هلا فيك من جديد</p>",
+"      <p class=\"rh-back-k\">Welcome back</p>"
+],
+[
+"      ${last ? `<a class=\"rh-back-last\" href=\"#${last.h}\"><span class=\"rh-back-art\">${last.n ? artSVG(last.n) : I.spark}</span><span><small>آخر مرة وقفت عند</small><b>${esc(last.t)}</b><small>${left ? `باقي لك ${minutes(left)} تقريبًا` : esc(last.s || '')}</small></span><span class=\"rh-go\">${I.play}كمّل</span></a>` : ''}",
+"      ${last ? `<a class=\"rh-back-last\" href=\"#${last.h}\"><span class=\"rh-back-art\">${last.n ? artSVG(last.n) : I.spark}</span><span><small>Last time you stopped at</small><b>${esc(last.t)}</b><small>${left ? `About ${minutes(left)} left` : esc(last.s || '')}</small></span><span class=\"rh-go\">${I.play}Continue</span></a>` : ''}"
+],
+[
+"      ${deed ? `<div class=\"rh-deedq\" id=\"rhDeed\"><p><small>عمل ${ago(deed.at) === 'أمس' ? 'أمس' : ago(deed.at)}: سويته؟</small>${prose(deed.t)}</p><div><button class=\"chip\" type=\"button\" data-did=\"1\">إيه، الحمد لله</button><button class=\"chip\" type=\"button\" data-did=\"0\">لا، بحاول</button></div></div>` : ''}",
+"      ${deed ? `<div class=\"rh-deedq\" id=\"rhDeed\"><p><small>${ago(deed.at) === 'Yesterday' ? 'Yesterday\\'s deed' : 'Your deed from ' + ago(deed.at)}: did you do it?</small>${prose(deed.t)}</p><div><button class=\"chip\" type=\"button\" data-did=\"1\">Yes, thank God</button><button class=\"chip\" type=\"button\" data-did=\"0\">Not yet, I'll try</button></div></div>` : ''}"
+],
+[
+"      ${lastNote ? `<a class=\"rh-back-note\" href=\"#daftar\"><small>فكرتك آخر مرة${lastNote.where ? ' · ' + esc(lastNote.where) : ''}</small><span>${esc(lastNote.t.length > 120 ? lastNote.t.slice(0, 118) + '…' : lastNote.t)}</span></a>` : ''}",
+"      ${lastNote ? `<a class=\"rh-back-note\" href=\"#daftar\"><small>Your last thought${lastNote.where ? ' · ' + esc(lastNote.where) : ''}</small><span>${esc(lastNote.t.length > 120 ? lastNote.t.slice(0, 118) + '…' : lastNote.t)}</span></a>` : ''}"
+],
+[
+"    [td ? '#tadabbur/d/' + td.n : '#tadabbur', I.clock, 'عندي ٥ دقايق', 'آية وفكرة وتمشي', 40],",
+"    [td ? '#tadabbur/d/' + td.n : '#tadabbur', I.clock, 'I have 5 minutes', 'One ayah (verse), one thought', 40],"
+],
+[
+"    ['#jalsa/s', I.book, 'أبي أفهم سورة', 'جلسة ١٠ دقايق تقريبًا', 200],",
+"    ['#jalsa/s', I.book, 'I want to understand a surah', 'About a 10-minute session', 200],"
+],
+[
+"    ['#jalsa/m', I.heart, 'صدري ضايق', 'آيات تطمّن القلب', 330],",
+"    ['#jalsa/m', I.heart, 'My heart feels heavy', 'Ayahs that bring calm', 330],"
+],
+[
+"    ['#jalsa/n', I.spark, 'أبي أتعلّم شي جديد', 'لطيفة تفتح لك آية', 270],",
+"    ['#jalsa/n', I.spark, 'I want to learn something new', 'A subtle gem that opens up an ayah', 270],"
+],
+[
+"  let n = `<section class=\"rh-need\"><h2>وش تحتاج اليوم؟</h2><p>اختر وحدة، وحنا نرتّب لك الباقي.</p>",
+"  let n = `<section class=\"rh-need\"><h2>What do you need today?</h2><p>Pick one, and we'll take care of the rest.</p>"
+],
+[
+"    ${last && last.k !== 'story' && !h.includes('rh-back-last') ? `<a class=\"rh-resume\" href=\"#${last.h}\"><span>${I.play}</span><span><b>كمّل من وين وقفت</b><small>${esc(last.t)}</small></span>${I.chev}</a>` : ''}",
+"    ${last && last.k !== 'story' && !h.includes('rh-back-last') ? `<a class=\"rh-resume\" href=\"#${last.h}\"><span>${I.play}</span><span><b>Pick up where you left off</b><small>${esc(last.t)}</small></span>${I.chev}</a>` : ''}"
+],
+[
+"    dq.innerHTML = `<p class=\"rh-deed-ok\">${b.dataset.did === '1' ? 'الله يتقبّل منك.' : 'ولا يهمك، المهم النية. جرّبها اليوم.'}</p>`;",
+"    dq.innerHTML = `<p class=\"rh-deed-ok\">${b.dataset.did === '1' ? 'May Allah accept it from you.' : 'No worries, the intention counts. Give it a try today.'}</p>`;"
+],
+[
+"    host.innerHTML = '<div class=\"rh-ses\"><p class=\"rh-loading\">لحظة...</p></div>';",
+"    host.innerHTML = '<div class=\"rh-ses\"><p class=\"rh-loading\">One moment...</p></div>';"
+],
+[
+"  if (h === 'daftar') { document.title = 'دفتر تدبري'; return renderDaftar(); }",
+"  if (h === 'daftar') { document.title = 'My Notebook'; return renderDaftar(); }"
+],
+[
+"  if (h === 'khareeta') { document.title = 'خريطتك'; return renderMap(); }",
+"  if (h === 'khareeta') { document.title = 'Your Map'; return renderMap(); }"
+],
+[
+"  el.innerHTML = `<div class=\"rh-take\"><p class=\"rh-take-k\">${I.pen}قبل ما تطلع</p><p class=\"rh-take-t\">وش الفكرة اللي بتاخذها من ${esc(s.name)}؟</p>",
+"  el.innerHTML = `<div class=\"rh-take\"><p class=\"rh-take-k\">${I.pen}Before you go</p><p class=\"rh-take-t\">What's the one thought you'll take from the story of ${esc(s.name)}?</p>"
+],
+[
+"    ${mine ? `<p class=\"rh-take-mine\">${esc(mine.t)}</p><a class=\"link\" href=\"#daftar\">افتح دفترك</a>` : `<textarea id=\"rhTakeT\" rows=\"2\" maxlength=\"600\" placeholder=\"بكلماتك انت، ولو سطر\"></textarea><button class=\"btn ghost small\" type=\"button\" id=\"rhTakeSave\">احفظها في دفتري</button>`}</div>`;",
+"    ${mine ? `<p class=\"rh-take-mine\">${esc(mine.t)}</p><a class=\"link\" href=\"#daftar\">Open your notebook</a>` : `<textarea id=\"rhTakeT\" rows=\"2\" maxlength=\"600\" placeholder=\"In your own words, even one line\"></textarea><button class=\"btn ghost small\" type=\"button\" id=\"rhTakeSave\">Save it in my notebook</button>`}</div>`;"
+],
+[
+"    addNote({ t, k: 'story', slug: s.slug, s: s.num, title: 'قصة ' + s.name + (s.sub ? ': ' + s.sub : ''), where: 'سورة ' + s.name, href: '#' + s.slug });",
+"    addNote({ t, k: 'story', slug: s.slug, s: s.num, title: 'The story of ' + s.name + (s.sub ? ': ' + s.sub : ''), where: 'Surah ' + s.name, href: '#' + s.slug });"
+],
+[
+"    if (api.toast) api.toast('انحفظت في دفترك');",
+"    if (api.toast) api.toast('Saved in your notebook');"
+]
+]

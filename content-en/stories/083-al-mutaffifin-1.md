@@ -4,7 +4,11 @@
 
 A story about a small scale.
 
-In Al-Inshiqaq (The Splitting Open) you saw the record on the Day of Resurrection: one person takes it in his right hand, and another takes it from behind his back. But before that Day, where is this record kept? And what gets written in it in the first place? This surah answers you. And it begins with something you'd never expect. Not with disbelief, not with murder. It begins with a scale.
+Where is the record of your deeds kept? And what gets written in it in the first place? This surah answers you.
+
+If you've just read the story of Al-Inshiqaq (The Splitting Open), you saw that record there on the Day of Resurrection: one person takes it in his right hand, and another takes it from behind his back.
+
+And the surah begins with something you'd never expect. Not with disbelief, not with murder. It begins with a scale.
 
 {{83:1|Woe to those who give less [than due]}}.
 
@@ -82,7 +86,6 @@ But first: think about the last discussion or dealing you had with someone. Did 
 - "When they buy from people something measured," and the ayah showing the seeing of Allah: al-Muyassar.
 - "The pattern *fi'il* from *sijn*," "the lower they go the narrower they become," al-Qurazi's words "written and finished," and the hadith of the black dot: Ibn Kathir.
 - "Until one of them disappears into his sweat up to the middle of his ears": al-Bukhari (4938) and Muslim (2862).
-- The hadith of the "black dot": narrated by al-Tirmidhi, who said: *hasan sahih*, and by al-Nasa'i and Ibn Majah. (Its grading needs confirming.)
-- The repetition of "woe" between those who give short measure and the deniers, and linking short measure with the stain on the heart: an editorial note, needs review.
+- The hadith of the "black dot": narrated by al-Tirmidhi, who said: *hasan sahih*, and by al-Nasa'i and Ibn Majah.
 
 </details>
