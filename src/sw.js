@@ -19,6 +19,9 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   // Audio streams from the network; the extra explanations (api/) are always fetched fresh, the app keeps its own copy.
   if (url.origin !== location.origin || url.pathname.includes('/audio/') || url.pathname.includes('/api/')) return;
+  // The Arabic worker's scope ("/") also covers the language editions (/en/, /id/...): leave those to their own worker
+  // (or the network), so an English page is never kept as the Arabic shell and the other way round.
+  if (!/^qisas-[a-z]{2}-/.test(CACHE) && /^\/[a-z]{2}(\/|$)/.test(url.pathname)) return;
   if (req.mode === 'navigate') {
     // Network first so a new version shows up, cached shell when offline.
     e.respondWith(fetch(req).then(r => {

@@ -4,7 +4,9 @@
 
 A story about creatures you can't see, who heard the Qur'an once, and went back to their people saying: we've heard something amazing.
 
-In Al-Muzzammil (The Wrapped One) you saw that Allah told His Prophet ﷺ {{73:5|Indeed, We will cast upon you a heavy word}}, and that he was told {{73:4|recite the Qur'an with measured recitation}}. Take your time. Let every word reach its place. And now you'll see what happens when the Qur'an really does reach its place. But not with a human being. With creatures from a completely different world.
+This surah shows you what happens when the Qur'an really does reach its place. But not with a human being. With creatures from a completely different world.
+
+If you've just read the story of Al-Muzzammil (The Wrapped One), you saw there that Allah told His Prophet ﷺ {{73:5|Indeed, We will cast upon you a heavy word}}, and that he was told {{73:4|recite the Qur'an with measured recitation}}. Take your time. Let every word reach its place.
 
 And the question that will walk with us: what makes one person hear the Qur'an and change the very first time, and another hear it for years and not move?
 

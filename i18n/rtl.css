@@ -1,0 +1,5 @@
+/* A right-to-left language built on the English edition (Urdu): the English styles set some blocks left to right
+   without asking the page's direction; here they follow the page. */
+html[dir=rtl] .v-en, html[dir=rtl] #pstory .v-en, html[dir=rtl] #pread .v-en, html[dir=rtl] #pduas .v-en, html[dir=rtl] #pvSheet .v-en, html[dir=rtl] #words .v-en{direction:rtl;text-align:right}
+html[dir=rtl] .prose p.ayah{font-style:normal}
+html[dir=rtl] body{letter-spacing:0}

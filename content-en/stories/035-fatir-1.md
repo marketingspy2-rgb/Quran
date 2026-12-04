@@ -12,7 +12,7 @@ I'm the one who dug it first. I'm the one who started it from nothing.
 
 So Ibn 'Abbas understood that {{35:1|Creator of the heavens and the earth}}, *Fatir al-samawat wa al-ard*, means: the One who began them. The One who brought them into being with no model before them. And he said it means {{2:117|Originator of the heavens and the earth}}.
 
-Do you remember the last episode of Ya-Sin? The man who came running said: {{36:22|And why should I not worship He who created me}}. The Arabic word there for "created me" is *fatarani*, from the same root. And now we open a whole surah named "Fatir" (The Originator).
+In Surah Ya-Sin, the man who came running said: {{36:22|And why should I not worship He who created me}}. The Arabic word there for "created me" is *fatarani*, from the same root. And now we open a whole surah named "Fatir" (The Originator).
 
 ## Praise
 

@@ -4,7 +4,9 @@
 
 A story about a "meet me halfway" offer.
 
-In An-Nasr (The Help) you saw people entering the religion of Allah in crowds. Now let's go back in time, to Makkah, to the days when the Muslims were few, and the Prophet ﷺ was calling his people while they kept refusing.
+Let me take you to Makkah, to the days when the Muslims were few, and the Prophet ﷺ was calling his people while they kept refusing.
+
+If you've just read the story of An-Nasr (The Help), you've just seen people entering the religion of Allah in crowds. Here we go back in time, to years before that.
 
 Quraysh, the tribe that ruled Makkah, had tried everything. They mocked him, they hurt the people who were with him, and they called him a liar and a sorcerer. And none of it worked. So it is narrated that they came to him with a new idea, an idea that looked fair and reasonable: let's make a deal. You worship our gods for a year, and we'll worship your God for a year. In other words, we meet in the middle, each side gives a little, and we put an end to this quarrel.
 

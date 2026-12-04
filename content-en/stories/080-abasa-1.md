@@ -4,7 +4,9 @@
 
 A story about a blind man who came striving.
 
-In At-Takwir (The Wrapping) you heard that the Qur'an is {{81:27-28|a reminder to the worlds For whoever wills among you to take a right course}}. In other words, the Qur'an is for everyone, but the one who benefits from it is the one who wants to. Now you'll see those words happen right in front of you, in a real gathering in Makkah. And this surah will ask you a question that stays with you to its very end: who deserves your attention?
+This surah takes you to a real gathering in Makkah, and asks you a question that stays with you to its very end: who deserves your attention?
+
+If you've just read the story of At-Takwir (The Wrapping), you heard there that the Qur'an is {{81:27-28|a reminder to the worlds For whoever wills among you to take a right course}}. In other words, the Qur'an is for everyone, but the one who benefits from it is the one who wants to. Now you'll see those words happen right in front of you.
 
 {{80:1-2|The Prophet frowned and turned away Because there came to him the blind man, [interrupting]}}.
 

@@ -4,7 +4,7 @@
 
 ## The surah of the argument
 
-Al-A'raf (The Heights) was stories. Prophet after prophet.
+Al-A'raf (The Heights), the surah right after it in the mushaf, is full of stories. Prophet after prophet.
 
 And Al-An'am (The Cattle)? Hardly a single complete story. Just arguments. Proof after proof. Question after question.
 

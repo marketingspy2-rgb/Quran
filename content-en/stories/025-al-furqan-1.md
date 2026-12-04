@@ -12,7 +12,7 @@ Al-Biqa'i says that naming it Al-Furqan is "clear in what it points to" about it
 
 "The things that get confused" means the things that look alike to you, that leave you unsure. The Qur'an comes and separates them.
 
-Remember the end of Ash-Shu'ara' (The Poets)? {{26:192|And indeed, the Qur'an is the revelation of the Lord of the worlds}}. And Al-Furqan begins with exactly the same idea.
+Near the end of Ash-Shu'ara' (The Poets), the surah right after it in the mushaf, comes {{26:192|And indeed, the Qur'an is the revelation of the Lord of the worlds}}. And Al-Furqan begins with exactly the same idea.
 
 ## Blessed is He
 

@@ -12,7 +12,7 @@ The whole surah is saying: Allah is free of every imperfection, so worship no on
 
 The surah is Makkan. And Ibn Mas'ud (may Allah be pleased with him) said about it, and about Al-Kahf (The Cave) and Maryam (Mary): "They are among the first, finest ones, and they are among my oldest treasures." In other words, they were among the first things he memorized, and among the most precious things he had.
 
-Remember this saying? We heard it in Al-Anbiya' (The Prophets) and Ta-Ha. Ibn Mas'ud grouped these five surahs together.
+He said the same about Al-Anbiya' (The Prophets) and Ta-Ha as well. In other words, Ibn Mas'ud grouped these five surahs together.
 
 And 'A'ishah (may Allah be pleased with her) said that the Prophet ﷺ used to "recite every night" Surah Bani Isra'il and Surah Az-Zumar (The Groups).
 

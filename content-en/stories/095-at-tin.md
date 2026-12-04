@@ -4,7 +4,9 @@
 
 A story about the finest form.
 
-In Al-'Alaq you saw where man began: a piece of blood. And you saw how, when he felt he didn't need anyone, he transgressed. So is that really what a human being is? This surah tells you the whole story: how he was created, where he can fall, and who it is that doesn't fall.
+This surah tells you the whole story of the human being: how he was created, where he can fall, and who it is that doesn't fall.
+
+If you've come here from the story of Al-'Alaq, you saw there where man began: a piece of blood. And you saw how, when he felt he didn't need anyone, he transgressed. So is that really what a human being is? Here is the whole picture.
 
 And it starts with an oath, by four things:
 

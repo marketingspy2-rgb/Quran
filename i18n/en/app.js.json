@@ -136,8 +136,8 @@
 "`<span class=\"pill\">${s.ep} of ${unitsLabel("
 ],
 [
-"${ICON.wave}مسموعة</span>",
-"${ICON.wave}Audio</span>"
+"${ICON.wave}اسمعها</button>",
+"${ICON.wave}Listen</button>"
 ],
 [
 "$('aDone').textContent = 'خلصت قصة ' + s.title;",
@@ -514,5 +514,17 @@
 [
 "${ICON.back}الأقسام</a>`);",
 "${ICON.back}Sections</a>`);"
+],
+[
+"`<p class=\"empty\">ما قدرنا نبحث داخل الأقسام الحين، تحتاج نت أول مرة. البحث في أسماء السور شغّال.</p>`",
+"`<p class=\"empty\">We couldn't search inside the sections right now: the first search needs the internet. Searching surah names still works.</p>`"
+],
+[
+"'في هالحلقة' : 'في هالقصة'",
+"'In this episode' : 'In this story'"
+],
+[
+"toast('الصوت يحمّل، لحظة.')",
+"toast('The audio is loading, one moment.')"
 ]
 ]

@@ -4,7 +4,9 @@
 
 A story about a boy, a king, and a fire.
 
-In At-Tariq (The Night Comer) you heard: {{86:15-16|Indeed, they are planning a plan. But I am planning a plan}}. And it is narrated that the Prophet ﷺ recited it in Ta'if, while he was being rejected. This surah tells you about people who plotted against the believers the biggest plot imaginable: they dug pits for them, and lit fires in them. And Ibn 'Ashur says this surah came down to be "a strengthening for the Muslims and a help to their patience under the harm done by the idol-worshippers" in Makkah.
+This surah tells you about people who plotted against the believers the biggest plot imaginable: they dug pits for them, and lit fires in them. And Ibn 'Ashur says this surah came down to be "a strengthening for the Muslims and a help to their patience under the harm done by the idol-worshippers" in Makkah.
+
+Coming from the story of At-Tariq (The Night Comer)? You heard there: {{86:15-16|Indeed, they are planning a plan. But I am planning a plan}}. And it is narrated that the Prophet ﷺ recited it in Ta'if, while he was being rejected.
 
 {{85:1|By the sky containing great stars}}.
 

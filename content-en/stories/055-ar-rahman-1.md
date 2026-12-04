@@ -8,7 +8,7 @@ It doesn't ask you once. It asks you thirty-one times.
 
 This is Surah Ar-Rahman (The Most Merciful). It is the surah of the Qur'an in which a single ayah (verse) repeats, in exactly the same words, more than in any other: {{55:13|So which of the favors of your Lord would you deny}}. The word *ala'* (آلاء), "favors," means blessings. And the question is: which of the blessings of your Lord do you call a lie?
 
-Remember the question of our journey through this juz' (one of the thirty parts of the Qur'an)? "Do you see?" Al-Sa'di, when he reached the first time this question comes, said that Allah had mentioned "a great number of His blessings, which are witnessed with the eyes and with insight." In other words, with your eyes and with your heart. And the whole surah is a test of these two kinds of seeing.
+This juz' (one of the thirty parts of the Qur'an) has a question that walks with it: "Do you see?" Al-Sa'di, when he reached the first time this question comes, said that Allah had mentioned "a great number of His blessings, which are witnessed with the eyes and with insight." In other words, with your eyes and with your heart. And the whole surah is a test of these two kinds of seeing.
 
 ## Why "Ar-Rahman"?
 

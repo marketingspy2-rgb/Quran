@@ -158,5 +158,25 @@
 [
 "SHARE.open({ k: 'note', label: 'عجائب الإعجاز · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'عجائب الإعجاز، قصص السور',",
 "SHARE.open({ k: 'note', label: 'Wonders of the Qur\\'an · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'Wonders of the Qur\\'an, Surah Stories',"
+],
+[
+"<span class=\"wn-fcard-k\">فيلم قصير</span>",
+"<span class=\"wn-fcard-k\">Short film</span>"
+],
+[
+"aria-label=\"إيقاف أو تشغيل\"",
+"aria-label=\"Pause or play\""
+],
+[
+">شغّله مرة ثانية</button><a class=\"btn ghost\" href=\"#wonders\">ارجع للعجائب</a>",
+">Play again</button><a class=\"btn ghost\" href=\"#wonders\">Back to Wonders</a>"
+],
+[
+"<summary>المصدر</summary>",
+"<summary>Source</summary>"
+],
+[
+"W.film.title + ' · عجائب القرآن'",
+"W.film.title + ' · Wonders of the Quran'"
 ]
 ]

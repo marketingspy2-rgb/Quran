@@ -4,7 +4,9 @@
 
 The story of one huge deal. Every one of us is in it, and there's a Day when we'll find out who got cheated.
 
-In At-Talaq you saw a home coming apart, and you saw how the Qur'an puts taqwa (being mindful of Allah and fearing Him) behind every ruling, even in the moment of parting. Now we're entering the surah that comes before it in the mushaf (the written copy of the Qur'an), and it has a strange sentence saying that your wife or your child might be {{64:14|enemies to you}}. And this sentence is the one that al-Biqa'i says made Surah At-Talaq come after it. Because enmity inside the home, as he puts it, "drags toward separation."
+This surah has a strange sentence saying that your wife or your child might be {{64:14|enemies to you}}.
+
+And this sentence is the one that al-Biqa'i says made Surah At-Talaq (Divorce) come after it in the mushaf (the written copy of the Qur'an). Because enmity inside the home, as he puts it, "drags toward separation." If you've come here from the story of At-Talaq, you saw a home coming apart there, and you saw how the Qur'an puts taqwa (being mindful of Allah and fearing Him) behind every ruling, even in the moment of parting.
 
 But before we reach the home, the surah starts far away. In the sky.
 

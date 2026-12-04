@@ -4,7 +4,7 @@
 
 ## A man we don't know much about
 
-At the end of As-Sajdah (The Prostration) we said that the surah before it in the mushaf (the written copy of the Qur'an) is Surah Luqman. And that Luqman was a wise man teaching his son.
+This surah is named after a wise man teaching his son: Luqman. If you've come here from the story of As-Sajdah (The Prostration), you heard about him at its end.
 
 But who was Luqman?
 

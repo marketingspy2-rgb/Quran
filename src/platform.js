@@ -10,12 +10,14 @@
 const PLATFORM = (() => {
 'use strict';
 const cfg = typeof SITE_CFG !== 'undefined' && SITE_CFG && typeof SITE_CFG === 'object' ? SITE_CFG : {};
-const EN = document.documentElement.lang === 'en';
+const EN = document.documentElement.lang !== 'ar'; // every translated edition shows the English texts of the panel
 const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ID = /^[a-z0-9-]{1,40}$/;
 
 // ---------- sections ----------
-const secs = cfg.sections && typeof cfg.sections === 'object' ? cfg.sections : {};
+const secs = Object.assign({}, cfg.sections && typeof cfg.sections === 'object' ? cfg.sections : {});
+// A language whose sections are not translated yet (the build lists them in LANG_OFF): they stay off in it.
+if (typeof LANG_OFF !== 'undefined') for (const id of LANG_OFF) secs[id] = { s: 'off' };
 const ALIAS = { p: 'prophets', fasl: 'teacher' };
 const ULUM = new Set((typeof EXTRA !== 'undefined' ? EXTRA.hub : []).filter(x => x.ulum).map(x => x.id));
 function secOf(h) {

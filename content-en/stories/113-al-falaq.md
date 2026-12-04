@@ -4,11 +4,13 @@
 
 A story about the dawn that breaks out of the heart of the night.
 
-In the surah you read before this one, An-Nas (Mankind), the enemy was inside you: a voice whispering in your chest. This surah is its sister. It came down right before it, and it turns to the other side: the evils that come at you from outside.
+This surah is about the evils that come at you from outside: from the darkness of night, from sorcery, from the envier's eye. And about how you take shelter from all of them with a single phrase.
+
+If you've come here from the story of An-Nas (Mankind), the enemy there was inside you: a voice whispering in your chest. Al-Falaq is its sister. It came down right before it, and it turns to the other side.
 
 Let me start you off with a moment. 'Uqbah ibn 'Amir, the same Companion who heard from the Prophet ﷺ that nothing like these two surahs had ever come down, was once walking behind the Prophet while the Prophet was riding, and he put his hand on the Prophet's foot and said: O Messenger of Allah, teach me Surah Hud and Surah Yusuf. Two long surahs, with big stories in them. And the Prophet answered him, in a narration recorded by al-Nasa'i: "You will not recite anything more far-reaching with Allah than {{113:1|Say, "I seek refuge in the Lord of daybreak}}." Five short ayahs (verses), and the Prophet tells his companion: this one.
 
-{{113:1|Say, "I seek refuge in the Lord of daybreak}}. The same opening you already know from its sister. "Say" means these words were chosen for you by Allah, and Ibn 'Ashur says that this is why we keep to their wording exactly. And *a'udhu*, "I seek refuge," means I turn to someone and take shelter with them.
+{{113:1|Say, "I seek refuge in the Lord of daybreak}}. The same opening as its sister, Surah An-Nas. "Say" means these words were chosen for you by Allah, and Ibn 'Ashur says that this is why we keep to their wording exactly. And *a'udhu*, "I seek refuge," means I turn to someone and take shelter with them.
 
 But here the description is different: "the Lord of *al-falaq*." *Al-falaq* is the daybreak. The word comes from *falaqa*, to split, as if the morning splits the darkness of the night and comes out of it. And that's where the surah gets its name. Some scholars of tafsir (explanation of the Qur'an), like al-Sa'di and Ibn 'Uthaymeen, say the meaning is wider: everything that Allah splits open. The seed that splits and a plant comes out of it, the date stone that splits and a palm tree comes out of it, and the morning that splits out of the night.
 

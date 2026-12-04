@@ -136,7 +136,7 @@
   {
    "story": "at-takwir",
    "file": "081-at-takwir.webp",
-   "after": "In Al-Infitar (The Breaking Apart) you",
+   "after": "If you've come here from the story of Al-Infitar",
    "alt": "The sun dark and wrapped up, stars falling, seas on fire, mountains moving and wild animals gathered together.",
    "caption": "{{81:1-2|When the sun is wrapped up [in darkness] And when the stars fall, dispersing}}"
   },
@@ -178,7 +178,7 @@
   {
    "story": "at-tariq",
    "file": "086-at-tariq.webp",
-   "after": "In Al-A'la (The Most High) you",
+   "after": "If you've just read the story of Al-A'la",
    "alt": "A single bright star piercing the darkness of the night above a silent desert.",
    "caption": "{{86:3|It is the piercing star}}"
   },
@@ -227,7 +227,7 @@
   {
    "story": "ad-duha",
    "file": "093-ad-duha.webp",
-   "after": "In Ash-Sharh you saw the blessings",
+   "after": "Coming from the story of Ash-Sharh",
    "alt": "The warm light of late morning pouring over the old valley of Makkah and its mountains, while the still night withdraws from the horizon.",
    "caption": "{{93:1-2|By the morning brightness And [by] the night when it covers with darkness}}"
   },
@@ -276,7 +276,7 @@
   {
    "story": "al-adiyat",
    "file": "100-al-adiyat.webp",
-   "after": "In Al-Qari'ah you saw people like",
+   "after": "If you've just read the story of Al-Qari'ah",
    "alt": "Horses running at dawn across a stony desert, sparks flying from their hooves and dust behind them.",
    "caption": "{{100:1-2|By the racers, panting And the producers of sparks [when] striking}}"
   },
@@ -507,7 +507,7 @@
   {
    "story": "al-mursalat-1",
    "file": "077-al-mursalat-1.webp",
-   "after": "In Al-Fatihah (The Opening) you asked",
+   "after": "you've just come from Al-Fatihah (The Opening)",
    "alt": "Winds coming one after another over the sea, driving the clouds and scattering them, as the waves rise.",
    "caption": "{{77:1-2|By those [winds] sent forth in gusts And the winds that blow violently}}"
   },

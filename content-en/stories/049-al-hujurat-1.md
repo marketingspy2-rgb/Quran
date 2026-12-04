@@ -4,7 +4,7 @@
 
 ## Where did this surah come from?
 
-Surah Qaf was Makkan. It speaks to people who hadn't believed, and tells them: Allah is able to bring you back.
+Surah Qaf, which comes right after it in the mushaf (the written copy of the Qur'an), is Makkan. It speaks to people who hadn't believed, and tells them: Allah is able to bring you back.
 
 But Al-Hujurat is different. Al-Hujurat is Madinan. In other words, it came down to people who had already believed, and were living with the Prophet ﷺ in Madinah.
 

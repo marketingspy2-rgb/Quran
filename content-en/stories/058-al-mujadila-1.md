@@ -2,15 +2,9 @@
 
 # Al-Mujadilah: Episode 1 (Ayahs 1 to 10)
 
-We've arrived.
+This surah begins with three words: {{58:1|Certainly has Allah heard}}. And the story it opens with isn't about an army, or a plot, or a tribe. The story is about an elderly woman, her old husband, and a word he said when he was angry.
 
-Ever since the start of this juz' (one of the thirty parts the Qur'an is divided into), from Surah At-Tahrim (The Prohibition), I've been telling you that the journey would end at a surah that begins with three words: {{58:1|Certainly has Allah heard}}.
-
-And we saw Allah hearing at every stop. He heard a secret in the house of the Prophet ﷺ in At-Tahrim. He heard Ibn Ubayy's words in Al-Munafiqun (The Hypocrites). He heard Hatib's hidden letter in Al-Mumtahanah (The Woman to Be Examined). He heard the millstone plot, and saw the lamp that was put out, in Al-Hashr (The Gathering).
-
-And now comes the surah that calls this thing by its name.
-
-But pay attention. The story this surah opens with isn't about an army, or a plot, or a tribe. The story is about an elderly woman, her old husband, and a word he said when he was angry.
+If you're reading in order, this is the last stop in the Juz' of *Qad Sami'a* (one of the thirty parts the Qur'an is divided into). Ever since the start of this juz', from Surah At-Tahrim (The Prohibition), I've been telling you that the journey would end here. And we saw Allah hearing at every stop. He heard a secret in the house of the Prophet ﷺ in At-Tahrim. He heard Ibn Ubayy's words in Al-Munafiqun (The Hypocrites). He heard Hatib's hidden letter in Al-Mumtahanah (The Woman to Be Examined). He heard the millstone plot, and saw the lamp that was put out, in Al-Hashr (The Gathering). And now we've reached the surah that calls this thing by its name.
 
 Allah chose to open the surah called "Certainly has Allah heard" with a quarrel between a husband and his wife. And that is exactly the question of this whole juz': if Allah hears even what goes on between you and your family, what would change in your home?
 

@@ -4,7 +4,9 @@
 
 A story about a bucket that wasn't lent.
 
-In Al-Kawthar (Abundance) you saw giving without limit: Allah gives His Prophet abundant good, and the Prophet ﷺ responds with prayer and sacrifice. This surah is about the exact opposite: about a person who gives nothing, not even the smallest thing.
+This surah is about a person who gives nothing, not even the smallest thing.
+
+If you've come here from the story of Al-Kawthar (Abundance), you saw giving without limit there: Allah gives His Prophet abundant good, and the Prophet ﷺ responds with prayer and sacrifice. Here is the exact opposite.
 
 And it starts with a question, as if someone were pointing out a person to you and saying: look at that one.
 

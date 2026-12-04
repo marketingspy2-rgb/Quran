@@ -122,7 +122,9 @@ async function render(spec, fmt = 'st', scale = 1) {
   const F = FMT[fmt], W = Math.round(F.w * scale), H = Math.round(F.h * scale), u = W / 1080;
   const c = document.createElement('canvas'); c.width = W; c.height = H;
   const x = c.getContext('2d');
-  const [c1, c2, c3] = palette(spec.num);
+  const HW = typeof HAWIYA !== 'undefined';
+  if (HW) await HAWIYA.ready();
+  const [c1, c2, c3] = HW ? HAWIYA.pal(palette(spec.num)) : palette(spec.num);
   try { await Promise.all(['400', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Vazirmatn`, 'آب'))); } catch (e) {}
   // ground: the surah's own art, darkened so text always reads
   x.fillStyle = c1; x.fillRect(0, 0, W, H);
@@ -132,7 +134,11 @@ async function render(spec, fmt = 'st', scale = 1) {
   x.fillStyle = g; x.fillRect(0, 0, W, H);
 
   // safe margins: a story keeps text clear of the app's own bars at the top and bottom
-  const side = 92 * u, top = (fmt === 'st' ? 250 : 92) * u, foot = (fmt === 'st' ? 330 : 236) * u;
+  const side = 92 * u;
+  let top = (fmt === 'st' ? 250 : 92) * u, foot = (fmt === 'st' ? 330 : 236) * u;
+  // «هويتي»: the visitor's logo and name, above the label or above the source line, with room kept for them
+  let mk = null;
+  if (HW && HAWIYA.active()) { const h = HAWIYA.height(u); if (HAWIYA.pos[0] === 't') { mk = top - 62 * u; top += h + 24 * u; } else { mk = H - foot + 40 * u; foot += h + 60 * u; } }
   x.direction = 'rtl'; x.textBaseline = 'alphabetic';
   const R = W - side, inner = W - side * 2;
 
@@ -186,6 +192,7 @@ async function render(spec, fmt = 'st', scale = 1) {
   const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');
   const srcLines = wrap(x, src, W / 2 - side);
   srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));
+  if (mk != null) HAWIYA.mark(x, { W, y: mk, u, side, ground: 'dark' });
   // (no «draft» stamp on pictures: the source line is enough; the app itself says what is still under review)
   return c;
 }
@@ -243,12 +250,19 @@ function ui() {
   $('shScrim').onclick = close;
   $('shPill').onclick = openColl;
   $('shBody').addEventListener('click', onClick);
+  if (typeof HAWIYA !== 'undefined') HAWIYA.bind($('shBody'), () => { if (cur) draw(); else if (series) drawSeries(); else if (!$('shSheet').hidden) openColl(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('shSheet').hidden) close(); });
   pill();
 }
+// «هويتي» settings under the size chips of every sheet that makes pictures
+function hawiya() {
+  if (typeof HAWIYA === 'undefined') return;
+  const ch = $('shBody').querySelectorAll('.sh-chips');
+  if (ch.length) ch[ch.length - 1].insertAdjacentHTML('afterend', HAWIYA.html());
+}
 const ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="12" height="18" rx="2.5"/><path d="M14 8h5v5M19 8l-7 7"/></svg>';
 function busy(on) { if (host) $('shBusy').hidden = !on; }
-function openSheet(html) { ui(); $('shBody').innerHTML = html; $('shSheet').hidden = false; $('shScrim').hidden = false; requestAnimationFrame(() => $('shSheet').classList.add('on')); $('shSel').hidden = true; }
+function openSheet(html) { ui(); $('shBody').innerHTML = html; hawiya(); $('shSheet').hidden = false; $('shScrim').hidden = false; requestAnimationFrame(() => $('shSheet').classList.add('on')); $('shSel').hidden = true; }
 function close() { if (!host) return; $('shSheet').classList.remove('on'); $('shScrim').hidden = true; setTimeout(() => { $('shSheet').hidden = true; }, 250); cur = null; series = null; }
 const chips = (on, attr) => Object.entries(FMT).map(([k, f]) => `<button class="sh-chip" type="button" data-${attr}="${k}" aria-pressed="${on === k}">${f.n}<small>${f.s}</small></button>`).join('');
 async function preview(el, spec, fmt, w) {

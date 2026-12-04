@@ -20,7 +20,7 @@
 "<link rel=\"alternate\" hreflang=\"ar\" href=\"../\">"
 ],
 [
-"<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='en'&&!/edit/.test(location.hash))location.replace('en/index.html'+location.search+location.hash)}catch(e){}</script>",
+"<script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/[\"en\"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.search+location.hash)}catch(e){}</script>",
 "<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='ar')location.replace('../'+location.search+location.hash)}catch(e){}\n/* the English edition keeps its own saved progress and settings: every key it stores gets an \"en:\" prefix */\n(function(){try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,k=function(x){return x==='qisas-lang'?x:'en:'+x};S.getItem=function(x){return g.call(this,k(x))};S.setItem=function(x,v){return s.call(this,k(x),v)};S.removeItem=function(x){return r.call(this,k(x))}}catch(e){}})();</script>"
 ],
 [
@@ -284,11 +284,15 @@
 "<a class=\"home-link\" href=\"#home\">Back to home</a>"
 ],
 [
-"<summary>المصادر <span>· كل معلومة لها مصدر. والقصة مسودة لسه ما راجعها مختص شرعي</span></summary>",
-"<summary>Sources <span>· every piece of information has a source. The story is a draft, not yet reviewed by a scholar</span></summary>"
+"<summary>المصادر وملاحظات التوثيق <span>· القصة مسودة لسه ما راجعها مختص شرعي، وبعض التأملات تحتاج توثيق</span></summary>",
+"<summary>Sources and documentation notes <span>· this story is a draft, not yet reviewed by a scholar, and some reflections still need a source</span></summary>"
 ],
 [
 "data-brand=\"قصص السور\"",
 "data-brand=\"Surah Stories\""
+],
+[
+"<a class=\"hero-browse\" href=\"#library\">أو اختر سورة ثانية ←</a>",
+"<a class=\"hero-browse\" href=\"#library\">Or browse all surahs →</a>"
 ]
 ]

@@ -4,7 +4,9 @@
 
 A story about a proof everyone was waiting for.
 
-In Az-Zalzalah you saw the earth speak, and people come out in scattered groups, and each one see his deeds even if they weighed as much as an ant. This surah takes you back, to before all of that, and asks: the people who lived before Islam, Jews and Christians and idol-worshippers, why didn't they change? What were they waiting for?
+This surah asks about the people who lived before Islam, Jews and Christians and idol-worshippers: why didn't they change? What were they waiting for?
+
+If you've come here from the story of Az-Zalzalah, you saw the earth speak there, and people come out in scattered groups, and each one see his deeds even if they weighed as much as an ant. This surah takes you back, to before all of that.
 
 But let me start with a story that happened with this surah in particular.
 

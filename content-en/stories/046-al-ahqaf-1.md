@@ -6,7 +6,7 @@
 
 This surah begins with "Ha, Meem." It is the last of seven surahs that begin with the same two letters, which are called the *Hawamim*, the Ha-Meem surahs. They run from Ghafir to Al-Ahqaf.
 
-If you read the mushaf (the written copy of the Qur'an) from the beginning, this is where the Ha-Meems end. And since we're coming backwards, this is the last stop in this part.
+If you read the mushaf (the written copy of the Qur'an) from the beginning, this is where the Ha-Meems end. And if you're coming with us backwards, from the end of the mushaf, this is the last stop in this part.
 
 And its name? Al-Muyassar, a concise modern tafsir, says: "It was named Al-Ahqaf because it mentions the story of the people of al-Ahqaf, who are the people of 'Aad; they used to live in areas of winding sands in Yemen."
 

@@ -2,9 +2,11 @@
 
 # Ad-Dukhan: Episode 1: A night, a smoke, and a still sea
 
-## From Al-Jathiyah to Ad-Dukhan
+## It begins with a night
 
-At the end of Al-Jathiyah (The Kneeling) we heard people saying: {{45:24|There is not but our worldly life; we die and live}}. And we said that Ad-Dukhan (The Smoke) would bring up the same idea, and would bring Pharaoh.
+This surah will bring Pharaoh, and it will bring people who say there is nothing after death.
+
+If you've come here from the story of Al-Jathiyah (The Kneeling), you heard people at its end saying: {{45:24|There is not but our worldly life; we die and live}}. Here is the same idea.
 
 But before all that, the surah begins with a night.
 

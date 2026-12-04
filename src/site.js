@@ -53,7 +53,7 @@ const SITE = (() => {
       try {
         const r = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
           kind: f.kind.value, text, name: f.name.value.trim(), email, website: f.website.value,
-          page: from, lang: document.documentElement.lang === 'en' ? 'en' : 'ar', ms: Date.now() - opened }) });
+          page: from, lang: document.documentElement.lang || 'ar', ms: Date.now() - opened }) });
         if (r.ok) {
           f.hidden = true; el('sfOk').hidden = false; el('sfOk').focus();
           if (ctx && ctx.confetti) ctx.confetti();

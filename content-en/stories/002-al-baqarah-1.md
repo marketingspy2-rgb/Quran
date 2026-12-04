@@ -2,13 +2,13 @@
 
 # Al-Baqarah: Episode 1: Guidance for the God-conscious
 
-## The last stop
+## The opening of Al-Baqarah
 
-We started from {{114:1|Say, "I seek refuge in the Lord of mankind}}. And we walked backwards. Surah by surah. Juz' by juz' (each of the thirty parts of the Qur'an).
-
-And now we've reached the longest surah in the Qur'an. Al-Baqarah (The Cow). And it is the last stop on our journey, because we already stopped at Al-Fatihah (The Opening) after Juz 'Amma.
+This is the longest surah in the Qur'an. Al-Baqarah (The Cow).
 
 Picture Al-Baqarah as a whole city. In it you'll find belief, stories, the rules of fasting, Hajj, marriage, divorce, buying and selling, and debts. Almost everything.
+
+If you're reading in order, we started from {{114:1|Say, "I seek refuge in the Lord of mankind}}. And we walked backwards. Surah by surah. Juz' by juz' (each of the thirty parts of the Qur'an). And Al-Baqarah is the last stop on our journey, because we already stopped at Al-Fatihah (The Opening) after Juz 'Amma.
 
 ## Why "The Cow"?
 

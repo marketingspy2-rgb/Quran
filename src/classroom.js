@@ -9,7 +9,7 @@ const KEY = 'qisas-class-v1';
 const st = { t: '', me: null, stu: null };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
-let C = null, host = null, timer = null, gen = 0, cur = null;
+let C = null, host = null, timer = null, gen = 0, cur = null, stuDraft = '';
 const leave = () => { clearInterval(timer); timer = null; gen++; };
 const current = s => cur && cur.s === s ? cur : null;
 const toast = m => { const a = C.api(); if (a.toast) a.toast(m); };
@@ -23,8 +23,11 @@ const errText = e => ERR[e] || 'صار خطأ. جرّب مرة ثانية.';
 
 async function call(method, path, body, token) {
   try {
-    const r = await fetch('api/' + path, { method, cache: 'no-store', headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) }, body: body ? JSON.stringify(body) : undefined });
-    let d = {}; try { d = await r.json(); } catch (e) {}
+    // Always from the site root: the English edition lives under /en/, and a relative "api/" would miss the server.
+    const r = await fetch('/api/' + path, { method, cache: 'no-store', headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) }, body: body ? JSON.stringify(body) : undefined });
+    // Anything that is not the server's JSON (an HTML page, a cut-off answer) is a failure, never a quiet success.
+    if (!/json/.test(r.headers.get('Content-Type') || '')) return { ok: false, status: r.status, error: r.status === 404 || r.status === 503 ? 'no-db' : 'bad' };
+    let d = {}; try { d = await r.json(); } catch (e) { return { ok: false, status: r.status, error: 'bad' }; }
     // 503: no database yet. A 404 on a route that always exists means the server has not been updated yet: same message.
     if (r.status === 503 || (r.status === 404 && /^(t\/(signup|login|recover|me|kits|classes)|c\/(join|state|entry))$/.test(path))) d.error = 'no-db';
     return { ok: r.ok, status: r.status, ...d };
@@ -249,9 +252,9 @@ async function liveClass(id) {
       <h2 class="tc-h2">وش كتبوا <small>${C.AR(r.entries.length)} ${r.entries.length === 1 ? 'فكرة' : 'أفكار'} · تتحدث لحالها</small></h2>
       <div class="cl-feed" id="clFeed">${r.entries.slice().reverse().map(e => `<div class="cl-entry"><b>${C.esc(nick[e.student] || 'طالب')}</b><p>${C.esc(e.text)}</p><small>${stepName(steps, e.ref)}${ago(e.at)}</small></div>`).join('') || '<p class="empty">لسه ما كتب أحد. أرسل لهم سؤال.</p>'}</div>
       <div class="cl-out"><button class="btn ghost small" type="button" id="clOpen">${c.open ? 'سكّر الفصل' : 'افتح الفصل من جديد'}</button><button class="btn ghost small cl-danger" type="button" id="clDel">احذف الفصل ودفاتره</button></div>`);
-    const patch = async body => { const p = await T('PATCH', 'classes/' + id, body); if (!p.ok) return toast(errText(p.error)); r.class = { ...r.class, ...p.class }; paint(); };
+    const patch = async body => { const p = await T('PATCH', 'classes/' + id, body); if (!p.ok) { toast(errText(p.error)); return false; } r.class = { ...r.class, ...p.class }; paint(); return true; };
     host.querySelectorAll('[data-step]').forEach(b => b.onclick = () => patch({ step: +b.dataset.step }));
-    $('clAsk').onsubmit = ev => { ev.preventDefault(); patch({ ask: new FormData(ev.target).get('ask') }).then(() => toast('وصل السؤال للطلاب.')); };
+    $('clAsk').onsubmit = ev => { ev.preventDefault(); patch({ ask: new FormData(ev.target).get('ask') }).then(ok => { if (ok) toast('وصل السؤال للطلاب.'); }); };
     if ($('clSug')) $('clSug').onclick = () => { host.querySelector('#clAsk textarea').value = L.discuss.q.replace(/«|»/g, ''); };
     $('clOpen').onclick = () => patch({ open: !r.class.open });
     $('clDel').onclick = async () => {
@@ -308,15 +311,17 @@ async function notebook() {
   const list = () => r.entries.slice().reverse().map(e => `<div class="cl-entry mine"><p>${C.esc(e.text)}</p><small>${stepName(steps, e.ref)}${ago(e.at)}</small></div>`).join('') || '<p class="empty">دفترك لسه فاضي. اكتب أول فكرة.</p>';
   host.innerHTML = `<div class="cl-stu">${C.head(C.esc(r.class.name), surahName(r.class.s) + ' · أهلًا ' + C.esc(r.student.nick), '#home')}
     <div id="clTop">${top()}</div>
-    ${r.class.open ? `<form class="cl-ask" id="clWrite"><textarea name="text" rows="3" maxlength="1500" required placeholder="اكتب فكرتك أو جوابك"></textarea><button class="btn primary small">احفظ في دفتري</button></form>` : '<p class="cl-note">المعلم سكّر الفصل. دفترك محفوظ هنا تقدر تقراه.</p>'}
+    ${r.class.open ? `<form class="cl-ask" id="clWrite"><textarea name="text" rows="3" maxlength="1500" required placeholder="اكتب فكرتك أو جوابك">${C.esc(stuDraft)}</textarea><button class="btn primary small">احفظ في دفتري</button></form>` : '<p class="cl-note">المعلم سكّر الفصل. دفترك محفوظ هنا تقدر تقراه.</p>'}
     <h2 class="tc-h2">دفتري في هالفصل</h2><div class="cl-feed" id="clMine">${list()}</div>
     <div class="cl-out"><button class="btn ghost small" type="button" id="clLeave">اطلع من الفصل</button></div></div>`;
+  // What the student is writing survives the notebook being drawn again (the teacher opens or closes the class).
+  if ($('clWrite')) $('clWrite').querySelector('textarea').oninput = ev => { stuDraft = ev.target.value; };
   if ($('clWrite')) $('clWrite').onsubmit = async ev => {
     ev.preventDefault();
     const ta = ev.target.querySelector('textarea'), b = ev.target.querySelector('button');
     b.disabled = true; const p = await call('POST', 'c/entry', { text: ta.value, ref: 'step' + r.class.step }, st.stu.token); b.disabled = false;
     if (!p.ok) return toast(errText(p.error));
-    r.entries.push({ ...p.entry, at: Date.now() }); ta.value = ''; $('clMine').innerHTML = list(); toast('انحفظت في دفترك.');
+    r.entries.push({ ...p.entry, at: Date.now() }); ta.value = ''; stuDraft = ''; $('clMine').innerHTML = list(); toast('انحفظت في دفترك.');
   };
   $('clLeave').onclick = () => { st.stu = null; save(); joinForm(); };
   timer = setInterval(async () => {

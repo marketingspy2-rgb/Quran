@@ -4,13 +4,15 @@
 
 The story of a man standing on the minbar (pulpit) giving a sermon, who suddenly looks out in front of him and sees the mosque almost empty.
 
-In Al-Munafiqun you saw people who said: {{63:7|Do not spend on those who are with the Messenger of Allah until they disband}}. In other words, they wanted people to scatter away from the Prophet ﷺ. And they didn't succeed. But in this surah you'll see something stranger. People really did scatter. Not because of the hypocrites. Because of a caravan.
+In this surah you'll see people scatter away from the Prophet ﷺ and leave him. Not because of an enemy. Because of a caravan.
+
+Coming from the story of Al-Munafiqun? You saw people there who said: {{63:7|Do not spend on those who are with the Messenger of Allah until they disband}}. In other words, they wanted people to scatter away from the Prophet. And they didn't succeed. Here people really did scatter, and not because of the hypocrites.
 
 But before the caravan, let's start from the beginning.
 
 {{62:1|Whatever is in the heavens and whatever is on the earth is exalting Allah, the Sovereign, the Pure, the Exalted in Might, the Wise}}.
 
-*Yusabbihu*, "is exalting." The same opening as At-Taghabun, which we've just passed. And remember I told you there are surahs that begin with glorification (*tasbih*)? Al-Biqa'i points out something precise. He says Allah mentioned glorification "in the past tense three times, at the opening of three surahs": Al-Hadid (The Iron), Al-Hashr (The Gathering) and As-Saff (The Ranks), all of them *sabbaha*, "exalted." And then in Al-Jumu'ah and At-Taghabun it became *yusabbihu*, "is exalting," meaning "by way of renewal and continuity." (Saheeh International renders the past-tense *sabbaha* in those surahs as "exalts," so the difference doesn't show in English.) It's as if the past tense says: it glorified, and that's that, it's a fixed fact. And the present tense says: and it's still glorifying, every moment.
+*Yusabbihu*, "is exalting." The same opening as its neighbor At-Taghabun. And there are several surahs in the Qur'an that begin with glorification (*tasbih*). Al-Biqa'i points out something precise. He says Allah mentioned glorification "in the past tense three times, at the opening of three surahs": Al-Hadid (The Iron), Al-Hashr (The Gathering) and As-Saff (The Ranks), all of them *sabbaha*, "exalted." And then in Al-Jumu'ah and At-Taghabun it became *yusabbihu*, "is exalting," meaning "by way of renewal and continuity." (Saheeh International renders the past-tense *sabbaha* in those surahs as "exalts," so the difference doesn't show in English.) It's as if the past tense says: it glorified, and that's that, it's a fixed fact. And the present tense says: and it's still glorifying, every moment.
 
 And after it come four names: {{62:1|the Sovereign, the Pure, the Exalted in Might, the Wise}}. Al-Sa'di explains them: *al-Malik*, "the Sovereign," is the One "to whom belongs the dominion of the upper and the lower world." *Al-Quddus*, "the Pure," means "the One magnified, free of every defect and deficiency." *Al-'Aziz*, "the Exalted in Might," means "the One who overpowers all things." And *al-Hakim*, "the Wise in His creation and His command."
 
