@@ -1294,7 +1294,7 @@ for (let i = HUB.length - 1; i >= 0; i--) if (PLATFORM.state(HUB[i].h) === 'off'
 const DOORS = [
   ['qisas', 'قصص وشخصيات', 'الأنبياء، والسيرة، وناس وحيوانات وأماكن حكى عنها القرآن', ['prophets', 'sira', 'people', 'animals', 'places', 'names']],
   ['yawm', 'عِش مع الآية كل يوم', 'آية لليوم، وآية لموقفك، وأسئلة كبيرة، وختمتك', ['tadabbur', 'mawqif', 'asila', 'khatma']],
-  ['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ واختبر مفرداتك', ['lataif', 'wonders', 'khawatim', 'words', 'gharib']],
+  ['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ واختبر مفرداتك', ['lataif', 'wonders', 'ijaz', 'khawatim', 'words', 'gharib']],
   ['rabb', 'اعرف ربك', 'أسماؤه الحسنى، ووعوده، ودعوات القرآن، والجنة والنار', ['asma', 'wuud', 'fadl', 'duas', 'akhira']],
   ['ulum', 'موضوعات وعلوم', 'موضوعات القرآن وأخلاقه، وكيف نزل ووصلنا', ['mawdui', 'khutuwat', 'shubuhat', 'mathal', 'insan', 'akhlaq', 'ulum']],
   ['sighar', 'للصغار والمعلمين', 'حكايات السور للأطفال، ودروس جاهزة للفصل', ['kids', 'teacher']],
