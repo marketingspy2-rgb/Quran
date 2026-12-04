@@ -138,3 +138,13 @@ test('خطوات الشيطان: every entry but the opening has today and thing
   for (const v of j.items) assert.ok(v.t && v.t.length && v.g && v.tg && v.d && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
   for (const [e, n] of Object.entries(d.je)) assert.strictEqual(j.items.filter(v => v.e === e).length, n, `passages of ${e}`);
 });
+
+test('الرد على الشبهات: every entry but the opening has the doubt, a question, the short answer and who asks; every doubt gathered is answered', () => {
+  const d = files.shubuhat; if (!d) return;
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.qawl && e.fakkir && e.jawab && e.who && e.who.length, `shubuhat/${e.id}: qawl, fakkir, jawab, who`);
+  for (const e of d.items) for (const r of e.rel || []) assert.ok(r.x && r.id && r.t, `shubuhat/${e.id}: a link with its title`);
+  const j = files['shubuhat-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.nj, 'the count is every row');
+  const ids = new Set(d.items.map(e => e.id));
+  for (const v of j.items) assert.ok(v.w && v.d && v.g && ((v.e && ids.has(v.e)) || (v.x && v.xid && v.xt)), `jard ${v.id} is answered somewhere`);
+});
