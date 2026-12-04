@@ -383,7 +383,7 @@ async function openStory(s) {
   $('rTitle').textContent = pg ? 'صفحة ' + AR(s.pg) : s.name;
   $('topTitle').textContent = pg ? s.name + ' · صفحة ' + AR(s.pg) : s.name;
   $('rSub').textContent = s.sub;
-  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<button class="pill pill-btn" type="button" id="rListen">${ICON.wave}اسمعها</button>` : ''}${LATAIF.chip(s.num)}`;
+  $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<button class="pill pill-btn" type="button" id="rListen">${ICON.wave}اسمعها</button>` : ''}${LATAIF.chip(s.num)}${typeof MATHAL !== 'undefined' ? MATHAL.chip(s.num) : ''}`;
   if ($('rListen')) $('rListen').onclick = () => { const b = $('play'); if (!b.hidden) b.click(); else toast('الصوت يحمّل، لحظة.'); };
   renderPgBar(s, eps);
   const body = $('rBody');
@@ -1198,7 +1198,7 @@ const DOORS = [
   ['yawm', 'عِش مع الآية كل يوم', 'آية لليوم، وآية لموقفك، وأسئلة كبيرة، وختمتك', ['tadabbur', 'mawqif', 'asila', 'khatma']],
   ['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ واختبر مفرداتك', ['lataif', 'wonders', 'khawatim', 'words', 'gharib']],
   ['rabb', 'اعرف ربك', 'أسماؤه الحسنى، ووعوده، ودعوات القرآن، والجنة والنار', ['asma', 'wuud', 'duas', 'akhira']],
-  ['ulum', 'موضوعات وعلوم', 'موضوعات القرآن وأخلاقه، وكيف نزل ووصلنا', ['mawdui', 'khutuwat', 'shubuhat', 'akhlaq', 'ulum']],
+  ['ulum', 'موضوعات وعلوم', 'موضوعات القرآن وأخلاقه، وكيف نزل ووصلنا', ['mawdui', 'khutuwat', 'shubuhat', 'mathal', 'akhlaq', 'ulum']],
   ['sighar', 'للصغار والمعلمين', 'حكايات السور للأطفال، ودروس جاهزة للفصل', ['kids', 'teacher']],
 ];
 const byH = Object.fromEntries(HUB.map(x => [x.h, x]));

@@ -16,6 +16,8 @@ import { WAVE7, KEEP7, checkWave7, finishWave7 } from './wave7.mjs';
 const W7 = new Set(WAVE7.map(x => x.id));
 import { WAVE8, KEEP8, checkWave8, finishWave8 } from './wave8.mjs';
 const W8 = new Set(WAVE8.map(x => x.id));
+import { MATHAL, KEEPM, checkMathal, finishMathal } from './mathal.mjs';
+const WM = new Set(MATHAL.map(x => x.id));
 
 // What the hub and each section's home show. groups: [key, title, hue, line].
 export const EXTRA = [
@@ -48,6 +50,8 @@ export const EXTRA = [
   ...WAVE7,
   // The eighth wave (scripts/wave8.mjs).
   ...WAVE8,
+  // من كل مثل (scripts/mathal.mjs).
+  ...MATHAL,
 ];
 const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
@@ -62,12 +66,15 @@ const BOOK = {
   // Books written to answer doubts (الرد على الشبهات من القرآن).
   mushkil: 'ابن قتيبة، تأويل مشكل القرآن', jawabsahih: 'ابن تيمية، الجواب الصحيح لمن بدل دين المسيح', hidaya: 'ابن القيم، هداية الحيارى في أجوبة اليهود والنصارى',
   izhar: 'رحمت الله الهندي، إظهار الحق', shifa: 'ابن القيم، شفاء العليل في مسائل القضاء والقدر والحكمة والتعليل', mathoor: 'موسوعة التفسير المأثور', nashr: 'ابن الجزري، النشر في القراءات العشر', qiraat: 'الموسوعة القرآنية، القراءات',
+  // Books on the parables of the Quran (من كل مثل); a quote from them carries its page too.
+  amthalqayyim: 'ابن القيم، الأمثال في القرآن', ilam: 'ابن القيم، إعلام الموقعين', itqan: 'السيوطي، الإتقان في علوم القرآن', burhan: 'الزركشي، البرهان في علوم القرآن',
+  mawardi: 'الماوردي، الأمثال والحكم', jamhara: 'أبو هلال العسكري، جمهرة الأمثال', thaalibi: 'الثعالبي، التمثيل والمحاضرة',
 };
 const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم' };
 // The four Sunan are allowed only for the names of Allah that Ibn Uthaymeen gathered from the Sunna (أسماء الله الحسنى، من السنة).
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 // Fields each section may ship besides the common ones.
-const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, ...KEEP8, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, ...KEEP8, ...KEEPM, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
@@ -148,6 +155,7 @@ export function loadExtra(root) {
       if (W6.has(sec.id)) Object.assign(x, checkWave6(sec.id, e, q, all, err));
       if (W7.has(sec.id)) Object.assign(x, checkWave7(sec.id, e, q, all, err));
       if (W8.has(sec.id)) Object.assign(x, checkWave8(sec.id, e, q, all, err, root));
+      if (WM.has(sec.id)) Object.assign(x, checkMathal(sec.id, e, q, all, err, BOOK));
       return x; // e.flag (for the reviewer) is left out on purpose
     });
     // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
@@ -175,6 +183,9 @@ export function loadExtra(root) {
     if (W7.has(sec.id)) { const w = finishWave7(root, sec, out, q, err, NAMES); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
     // الرد على الشبهات: every doubt gathered, with the entry that answers it here or in another section.
     if (W8.has(sec.id)) { const w = finishWave8(root, sec, out, q, err, NAMES); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
+    // من كل مثل: the inventory of the stated parables in a file of its own, the count, and the surahs that hold them.
+    let hubMore = {};
+    if (WM.has(sec.id)) { const w = finishMathal(root, sec, out, q, err, NAMES, BOOK); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); hubMore = w.hub; }
     // المكي والمدني and رحلة النزول draw all 114 surahs (Meccan or Medinan, and the common revelation order);
     // الحروف المقطعة its 29 openings; مناهج المفسرين its «عدسات» (one verse through several books).
     if (sec.id === 'makki' || sec.id === 'nuzul') files[sec.id].meta = JSON.parse(fs.readFileSync(path.join(root, 'data/surah-meta.json'), 'utf8'));
@@ -196,7 +207,7 @@ export function loadExtra(root) {
     // أماكن القرآن ships its offline base map (made by the writing tools from Natural Earth, see places-map.json "src").
     const mapFile = path.join(root, 'content/extra', sec.id + '-map.json');
     if (fs.existsSync(mapFile)) files[sec.id].map = JSON.parse(fs.readFileSync(mapFile, 'utf8'));
-    hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, ask: sec.ask, n: out.length, ...(sec.ulum ? { ulum: 1 } : {}), ...(sec.kind ? { kind: sec.kind } : {}) });
+    hub.push({ id: sec.id, t: sec.t, s: sec.s, art: sec.art, hue: sec.hue, unit: sec.unit, ask: sec.ask, n: out.length, ...(sec.ulum ? { ulum: 1 } : {}), ...(sec.kind ? { kind: sec.kind } : {}), ...hubMore });
   }
   // The #ulum hub shows only the sciences that have content.
   const u = hub.find(x => x.id === 'ulum');
