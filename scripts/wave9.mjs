@@ -1,4 +1,4 @@
-// The eighth wave: «ذو الفضل العظيم». Allah's bounty as the Quran and the Sunna tell of it: what فضل means, the
+// The ninth wave: «ذو الفضل العظيم». Allah's bounty as the Quran and the Sunna tell of it: what فضل means, the
 // measures that make a small deed's reward easier to picture (with a short film for each), the multiplying, His
 // bounty in this life and in the hereafter, the guidance, the treasures that never lessen, and how people meet it.
 // The title is the Quran's own words, said again and again: «والله ذو الفضل العظيم».
@@ -27,13 +27,13 @@ const G = [
   ['khazain', 'خزائن لا تنفد', 262, 'يد الله ملأى، وما عنده ما ينقص'],
   ['mawqif', 'وش تسوي بالفضل؟', 330, 'الشكر، والسؤال، والفرح، وإياك والبخل والحسد'],
 ];
-export const WAVE8 = [
+export const WAVE9 = [
   { id: 'fadl', t: 'ذو الفضل العظيم', s: 'عطاء الله في القرآن والسنة: عمل صغير وأجر عظيم، ونعم ما تنعد', art: 36, hue: 38, unit: 'مدخل', groups: G, arOnly: true },
 ];
-export const KEEP8 = { fadl: ['amal', 'ajr', 'takhayyal', 'miqyas', 'film'] };
+export const KEEP9 = { fadl: ['amal', 'ajr', 'takhayyal', 'miqyas', 'film'] };
 // The sides of the inventory and the groups their passages open (sifa → khazain, lawla and tafdil → dunya / huda).
-export const SIDES8 = { sifa: 'صفة الله في الفضل', mudaafa: 'المضاعفة والزيادة', akhira: 'فضله في الآخرة', dunya: 'فضله في الدنيا', lawla: 'لولا فضل الله', huda: 'فضل الهداية والدين', tafdil: 'تفضيل من شاء من خلقه', mawqif: 'كيف يقابل الناس الفضل' };
-export const ROOTS8 = { 'فضل': 'ف ض ل', 'ضعف': 'ض ع ف', 'نعم': 'ن ع م', 'منن': 'م ن ن', 'عطو': 'ع ط و' };
+export const SIDES9 = { sifa: 'صفة الله في الفضل', mudaafa: 'المضاعفة والزيادة', akhira: 'فضله في الآخرة', dunya: 'فضله في الدنيا', lawla: 'لولا فضل الله', huda: 'فضل الهداية والدين', tafdil: 'تفضيل من شاء من خلقه', mawqif: 'كيف يقابل الناس الفضل' };
+export const ROOTS9 = { 'فضل': 'ف ض ل', 'ضعف': 'ض ع ف', 'نعم': 'ن ع م', 'منن': 'م ن ن', 'عطو': 'ع ط و' };
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 const BOOKS = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم', ...SUNAN };
 const latin = t => /[A-Za-z]/.test(t);
@@ -43,7 +43,7 @@ let BANK;
 const bank = root => BANK ||= Object.fromEntries(JSON.parse(fs.readFileSync(path.join(root, 'content/extra/fadl-hadith.json'), 'utf8')).map(h => [h.k, h]));
 
 // The hadith of an entry, from the bank: [{b, k (كتاب), q, g (grade), num}].
-export function hadith8(root, e, err) {
+export function hadith9(root, e, err) {
   const B = bank(root);
   return (e.h || []).map(h => {
     const x = h && B[h.bank];
@@ -53,9 +53,9 @@ export function hadith8(root, e, err) {
     return { b: x.b, k: x.kitab, q, g: x.g, ...(x.num ? { num: x.num } : {}) };
   }).filter(Boolean);
 }
-export const BOOKS8 = BOOKS;
+export const BOOKS9 = BOOKS;
 
-export function checkWave8(id, e, q, all, err) {
+export function checkWave9(id, e, q, all, err) {
   if (id !== 'fadl') return {};
   const maq = e.group === 'maqayees';
   if ((e.amal === undefined) !== (e.ajr === undefined)) err(`${e.id}: amal and ajr come together`);
@@ -104,7 +104,7 @@ function films(root, q, err, items, all) {
 }
 
 // After the items: the films, the inventory with the entry that explains each passage, the count, and the words.
-export function finishWave8(root, sec, out, q, err, NAMES, all) {
+export function finishWave9(root, sec, out, q, err, NAMES, all) {
   const files = {}, jf = path.join(root, 'content/extra', sec.id + '-jard.json'), lf = path.join(root, 'content/extra', sec.id + '-lex.json');
   const fl = films(root, q, err, out, all);
   for (const x of out) if (x.film && !fl.some(F => F.id === x.film)) err(`${x.id}: film "${x.film}" is not in fadl-films.json`);
@@ -112,7 +112,7 @@ export function finishWave8(root, sec, out, q, err, NAMES, all) {
   const roots = JSON.parse(fs.readFileSync(path.join(root, 'content/extra/fadl-root.json'), 'utf8'));
   const words = { all: roots.length, verses: new Set(roots.map(w => w.ref)).size, root: {} };
   for (const w of roots) words.root[w.root] = (words.root[w.root] || 0) + 1;
-  if (!fs.existsSync(jf)) return { files, extra: { films: fl, words, roots: ROOTS8 } };
+  if (!fs.existsSync(jf)) return { files, extra: { films: fl, words, roots: ROOTS9 } };
   const where = {};
   for (const x of out) for (const v of x.v) { const [a, b = a] = v.a.split('-').map(Number); for (let k = a; k <= b; k++) (where[v.s + ':' + k] ||= []).push(x); }
   const GROUP = { sifa: 'khazain', lawla: 'dunya', tafdil: 'huda' };
@@ -123,7 +123,7 @@ export function finishWave8(root, sec, out, q, err, NAMES, all) {
     if (!m || !q[s] || b > q[s].length || b < a || b - a > 4) err(`jard: bad ref ${j.ref}`);
     const hits = [];
     for (let k = a; k <= b; k++) { const r = s + ':' + k; if (covered.has(r)) err(`jard: verse ${r} is in two passages`); covered.add(r); hits.push(...(where[r] || [])); }
-    if (!SIDES8[j.side]) err(`jard: ${j.ref} has an unknown side ${j.side}`);
+    if (!SIDES9[j.side]) err(`jard: ${j.ref} has an unknown side ${j.side}`);
     if (!len(j.tag, 2, 24) || !len(j.note, 20, 240) || !len(j.who, 2, 50) || !len(j.fadl, 4, 80) || typeof j.amal !== 'string' || !['d', 'a', 'da'].includes(j.dar) || typeof j.lafz !== 'boolean') err(`jard: ${j.ref} needs tag, who, amal, fadl, note, dar and lafz`);
     if (latin(j.tag + j.note + j.who + j.amal + j.fadl)) err(`jard: ${j.ref} has Latin letters`);
     if (j.lafz && !roots.some(w => { const [ws, wa] = w.ref.split(':').map(Number); return ws === s && wa >= a && wa <= b; })) err(`jard: ${j.ref} says lafz but holds no root word`);
@@ -148,5 +148,5 @@ export function finishWave8(root, sec, out, q, err, NAMES, all) {
     return { s: +m[1], a: +m[2], d: k.why, w: roots.filter(w => w.ref === k.ref).map(w => w.word) };
   });
   files[sec.id + '-jard'] = { names: NAMES, items, skip };
-  return { files, extra: { films: fl, stats, je, words, roots: ROOTS8, sides: SIDES8 } };
+  return { files, extra: { films: fl, stats, je, words, roots: ROOTS9, sides: SIDES9 } };
 }

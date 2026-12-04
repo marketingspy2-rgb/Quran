@@ -1,4 +1,4 @@
-// The eighth wave (scripts/wave8.mjs), added to the second-wave engine (src/extra.js) through EXTRA.UI:
+// The ninth wave (scripts/wave9.mjs), added to the second-wave engine (src/extra.js) through EXTRA.UI:
 // ذو الفضل العظيم. A home with «مقاييس الفضل» (short films that play by themselves: a small deed, then the reward
 // the hadith names, then the worldly thing it is likened to, measured in today's numbers), the count (every passage
 // of the mushaf on His bounty, and every word of its five roots), and the groups as shelves. Each entry may end with
@@ -6,7 +6,7 @@
 // its film. #fadl/f/<film> plays a film, #fadl/j[/<side>] is the whole inventory, #fadl/x/<id> the passages one entry
 // explains, #fadl/m how we counted. Only the worldly side is ever measured; the reward itself is never given a size.
 // Motion is gentle and stops under prefers-reduced-motion: a film then shows each scene still, one tap at a time.
-const WAVE8 = (() => {
+const WAVE9 = (() => {
 'use strict';
 if (typeof EXTRA === 'undefined') return {};
 const { UI, kit: K } = EXTRA;
