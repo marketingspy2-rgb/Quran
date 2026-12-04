@@ -32,14 +32,6 @@
 "${st.read[nextUp.slug] ? 'Read it again' : 'Your next story'}"
 ],
 [
-"'<li class=\"k-sep\">قصص الأنبياء عليهم السلام</li>'",
-"'<li class=\"k-sep\">Stories of the Prophets, peace be upon them</li>'"
-],
-[
-"'<li class=\"k-sep\">جزء عمّ، من الناس طالعين</li>'",
-"'<li class=\"k-sep\">Juz \\'Amma, starting from An-Nas</li>'"
-],
-[
 "`<span class=\"k-badge\">${ic.star}حفظتها</span>` : st.read[k.slug] ? '<span class=\"k-badge soft\">قريتها</span>'",
 "`<span class=\"k-badge\">${ic.star}Memorised</span>` : st.read[k.slug] ? '<span class=\"k-badge soft\">Read</span>'"
 ],
@@ -82,10 +74,6 @@
 [
 "<h2 class=\"k-h2\">لعبة: وش الكلمة الجاية؟</h2><p class=\"k-sec-s\">اقرأ أول الآية، واختر الكلمة اللي تكمّلها.</p>",
 "<h2 class=\"k-h2\">Game: What comes next?</h2><p class=\"k-sec-s\">Read the start of the ayah's meaning, and pick the word that finishes it.</p>"
-],
-[
-"<h2 class=\"k-h2\">اسمع ${isP(k) ? 'آيات الحكاية' : k.parts > 1 ? 'المقطع' : 'السورة'} كاملة</h2><p class=\"k-sec-s\">بصوت القارئ مشاري العفاسي، آية آية. ردّد وراه.</p>",
-"<h2 class=\"k-h2\">Listen to ${isP(k) ? 'all the ayahs of the story' : k.parts > 1 ? 'the whole passage' : 'the whole surah'}</h2><p class=\"k-sec-s\">Recited in Arabic by Mishary Alafasy, ayah by ayah. Say it after him.</p>"
 ],
 [
 "${ic.play}<span>شغّل</span>",
@@ -148,10 +136,6 @@
 "on ? 'Stop' : 'Play'"
 ],
 [
-"toast('ممتاز! كمّلت كل الآيات')",
-"toast('Excellent! You finished every ayah')"
-],
-[
 "toast('ورقة جديدة في شجرتك')",
 "toast('A new leaf on your tree!')"
 ],
@@ -166,5 +150,81 @@
 [
 "'<p class=\"k-wait\">ما قدرنا نفتح ركن الصغار. تأكد من الاتصال وجرّب مرة ثانية.</p>'",
 "'<p class=\"k-wait\">We couldn\\'t open the Kids\\' Corner. Check your connection and try again.</p>'"
+],
+[
+"const SHELF = { amma: 'جزء عمّ، من الناس طالعين', tabarak: 'جزء تبارك', other: 'سور ثانية', daily: 'آيات كل يوم', p: 'قصص الأنبياء عليهم السلام', qisas: 'حكايات من القرآن' };",
+"const SHELF = { amma: 'Juz \\'Amma, starting from An-Nas', tabarak: 'Juz Tabarak', other: 'More surahs', daily: 'Ayahs for every day', p: 'Stories of the Prophets, peace be upon them', qisas: 'Stories from the Quran' };"
+],
+[
+"<b>راجع حفظك</b><small>نسمع آية من اللي حفظتها، وانت تختار الآية اللي بعدها</small>",
+"<b>Review what you memorised</b><small>Hear an ayah you memorised, then pick the ayah that comes next</small>"
+],
+[
+"'آيات الحكاية' : 'الآيات', items",
+"'the story\\'s ayahs' : 'the ayahs', items"
+],
+[
+"{ what: 'أجزاء الآية', items",
+"{ what: 'the parts of the ayah', items"
+],
+[
+"<span>مرة ثانية</span></button></div>`;",
+"<span>Again</span></button></div>`;"
+],
+[
+"aria-label=\"صورة\"",
+"aria-label=\"picture\""
+],
+[
+"<h2 class=\"k-h2\">لعبة: رتّب ${ord.what}</h2><p class=\"k-sec-s\">المس ${ord.what === 'أجزاء الآية' ? 'أجزاء الآية' : 'بدايات الآيات'} بالترتيب، من الأول للآخر.</p>",
+"<h2 class=\"k-h2\">Game: put ${ord.what} in order</h2><p class=\"k-sec-s\">Tap ${ord.what === 'the parts of the ayah' ? 'the parts of the ayah' : 'the beginnings of the ayahs'} in order, from first to last.</p>"
+],
+[
+"<h2 class=\"k-h2\">لعبة: طابق الكلمة بصورتها</h2><p class=\"k-sec-s\">المس كلمة، وبعدها المس الصورة اللي تناسبها.</p>",
+"<h2 class=\"k-h2\">Game: match the word to its picture</h2><p class=\"k-sec-s\">Tap a word, then tap the picture that goes with it.</p>"
+],
+[
+"<h2 class=\"k-h2\">اسمع ${isP(k) ? (verses.length > 1 ? 'آيات الحكاية' : 'الآية') : k.parts > 1 ? 'المقطع' : 'السورة'} ${verses.length > 1 ? 'كاملة' : ''}</h2><p class=\"k-sec-s\">بصوت القارئ مشاري العفاسي، آية آية. ردّد وراه.</p>",
+"<h2 class=\"k-h2\">Listen to ${isP(k) ? (verses.length > 1 ? 'all the ayahs of the story' : 'the ayah') : k.parts > 1 ? 'the whole passage' : 'the whole surah'}</h2><p class=\"k-sec-s\">Recited in Arabic by Mishary Alafasy, ayah by ayah. Say it after him.</p>"
+],
+[
+"cheer('رتّبتها كلها، ما شاء الله!')",
+"cheer('All in order, masha Allah!')"
+],
+[
+"cheer('طابقتها كلها!')",
+"cheer('You matched them all!')"
+],
+[
+"cheer('ممتاز! كمّلت كل الآيات')",
+"cheer('Excellent! You finished every ayah')"
+],
+[
+"<p class=\"k-cover-s\">راجع حفظك · ${esc(sub(k))}</p><h1 class=\"k-cover-t\">وش ${byVerse ? 'الآية' : 'اللي'} بعدها؟</h1>",
+"<p class=\"k-cover-s\">Review · ${esc(sub(k))}</p><h1 class=\"k-cover-t\">What comes next?</h1>"
+],
+[
+"<p class=\"k-sec-s\">وش ${units[i].a ? 'الآية' : 'الجزء'} اللي بعدها؟ اختر بدايتها.</p>",
+"<p class=\"k-sec-s\">Which ${units[i].a ? 'ayah' : 'part'} comes next? Pick its beginning.</p>"
+],
+[
+"<span>وحدة ثانية</span>",
+"<span>Another one</span>"
+],
+[
+"toast('قريب! جرّب مرة ثانية')",
+"toast('Close! Try again')"
+],
+[
+"cheer('صح! الله يحفظك')",
+"cheer('Right! May Allah keep you')"
+],
+[
+"'<p class=\"k-wait\">ما قدرنا نفتح المراجعة. تأكد من الاتصال وجرّب مرة ثانية.</p>'",
+"'<p class=\"k-wait\">We couldn\\'t open the review. Check your connection and try again.</p>'"
+],
+[
+"<p class=\"k-wait\">اقرأ حكاية سورة واحفظها، وبعدها تعال نراجع مع بعض.</p>",
+"<p class=\"k-wait\">Read a surah story and memorise it, then come back and we'll review together.</p>"
 ]
 ]
