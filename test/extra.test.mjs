@@ -126,6 +126,20 @@ test('الوعود الربانية: every passage is explained by an entry, cou
   assert.strictEqual(d.root.inJ + d.root.other.length, d.root.verses, 'every verse with the root و ع د is in the inventory or explained');
 });
 
+test('من كل مثل: each entry shows the picture and its meaning, and the inventory adds up', () => {
+  const d = files.mathal; if (!d) return;
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.ant, `mathal/${e.id}: «وأنت؟»`);
+  for (const e of d.items.filter(e => !['fahm', 'kamina'].includes(e.g))) assert.ok(e.jadwal && e.jadwal.length >= 2, `mathal/${e.id}: the picture and its meaning`);
+  for (const e of d.items.filter(e => e.g === 'kamina')) assert.ok(e.kamin && e.kamin.m && e.kamin.n, `mathal/${e.id}: the saying and its book`);
+  for (const e of d.items.filter(e => e.g === 'mursala')) assert.ok(e.adab, `mathal/${e.id}: when quoting fits`);
+  const j = files['mathal-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.stats.n, 'stats count every parable');
+  assert.strictEqual(d.stats.A + d.stats.B, d.stats.n, 'every parable has its tier');
+  const ids = new Set(d.items.map(e => e.id));
+  for (const v of j.items) assert.ok(v.t.length && v.g && v.l && v.p && v.m && v.an.length && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
+  for (const e of d.items.filter(e => e.jard)) assert.ok(j.items.some(v => v.e === e.id), `${e.id} is linked from its parable`);
+});
+
 test('خطوات الشيطان: every entry but the opening has today and things to do, and the inventory adds up', () => {
   const d = files.khutuwat; if (!d) return;
   for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.alan && e.ilaj && e.ilaj.length >= 2, `khutuwat/${e.id}: alan and ilaj`);
