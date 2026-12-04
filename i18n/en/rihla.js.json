@@ -376,12 +376,12 @@
 "    [td ? '#tadabbur/d/' + td.n : '#tadabbur', I.clock, 'I have 5 minutes', 'One ayah (verse), one thought', 40],"
 ],
 [
-"    ['#jalsa/s', I.book, 'أبي أفهم سورة', 'جلسة ١٠ دقايق تقريبًا', 200],",
-"    ['#jalsa/s', I.book, 'I want to understand a surah', 'About a 10-minute session', 200],"
+"    ['#library', I.book, 'أبي أفهم سورة', 'اختر سورة واقرأ قصتها', 200],",
+"    ['#library', I.book, 'I want to understand a surah', 'Pick a surah and read its story', 200],"
 ],
 [
-"    ['#jalsa/m', I.heart, 'صدري ضايق', 'آيات تطمّن القلب', 330],",
-"    ['#jalsa/m', I.heart, 'My heart feels heavy', 'Ayahs that bring calm', 330],"
+"I.heart, 'صدري ضايق', 'آيات تطمّن القلب', 330],",
+"I.heart, 'My heart feels heavy', 'Ayahs that bring calm', 330],"
 ],
 [
 "    ['#jalsa/n', I.spark, 'أبي أتعلّم شي جديد', 'لطيفة تفتح لك آية', 270],",

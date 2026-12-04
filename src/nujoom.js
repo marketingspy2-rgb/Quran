@@ -353,14 +353,15 @@ function finished(slug) {
   if (!h || st.sent[k]) return;
   post('/api/g/done', { g: h, slug, v: st.vid }).then(ok => { if (ok) { st.sent[k] = 1; save(); } });
 }
-const giftUrl = s => location.origin + location.pathname.replace(/[^/]*$/, '') + '?h=' + st.gid + '#' + s.slug;
+// The story's own address (so the link shows the story's picture and title when it is sent), with the giver's mark.
+const giftUrl = s => location.origin + location.pathname.replace(/[^/]*$/, '') + 's/' + s.slug + '?h=' + st.gid;
 async function gift(s, note) {
   if (!st.gid) { st.gid = rid(); save(); }
   const url = giftUrl(s), text = TX.giftText(s.name, s.sub);
   let ok = false;
   if (navigator.share) { try { await navigator.share({ title: s.title || s.name, text, url }); ok = true; } catch (e) { if (e && e.name === 'AbortError') return; } }
   if (!ok) { try { await navigator.clipboard.writeText(text + '\n' + url); ok = true; if (api.toast) api.toast(TX.giftCopied); } catch (e) { if (note) note.textContent = url; } }
-  if (ok) { st.gifted = (st.gifted || 0) + 1; shared(); }
+  if (ok) { st.gifted = (st.gifted || 0) + 1; shared(); if (typeof COUNT !== 'undefined') COUNT.ev('share', 'gift'); }
 }
 // The giver's numbers, for #sama.
 async function giftCounts(el) {

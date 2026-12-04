@@ -53,23 +53,7 @@ img.art{display:block;object-fit:cover}
 .round{width:42px;height:42px;border-radius:50%;border:0;display:grid;place-items:center;background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(1.6);backdrop-filter:blur(16px) saturate(1.6);color:var(--text)}
 .round svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
-/* onboarding */
-#start{display:flex;flex-direction:column;background:#0C0C0F;color:#F4F4F6}
-.onb{flex:1;display:flex;flex-direction:column;overflow:hidden}
-.onb-track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.onb-track::-webkit-scrollbar{display:none}
-.onb-slide{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(env(safe-area-inset-top,0px) + 24px) 28px 10px;position:relative}
-.onb-art{position:absolute;inset:0 0 34%;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
-.onb-art .art{animation:drift 18s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1.08) translateY(0)}to{transform:scale(1.18) translateY(-14px)}}
-.onb-slide h1,.onb-slide h2{position:relative;font-family:var(--display);font-weight:700;font-size:44px;line-height:1.2;margin:0 0 14px;text-wrap:balance}
-.onb-slide p{position:relative;font-size:18px;line-height:1.85;color:#B9BAC2;margin:0;max-width:26em}
-.onb-foot{display:flex;align-items:center;gap:12px;padding:22px 28px calc(env(safe-area-inset-bottom,0px) + 26px)}
-.onb-foot .btn.primary{flex:1;background:#F4F4F6;color:#0C0C0F}
-.onb-foot .btn.ghost{background:rgba(255,255,255,.1);color:#F4F4F6}
-.dots{display:flex;gap:6px}
-.dots i{width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,.3);transition:width .3s,background-color .3s}
-.dots i.on{width:22px;background:#fff}
 
 /* home */
 .top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:20px}
@@ -78,7 +62,6 @@ img.art{display:block;object-fit:cover}
 .top-acts{display:flex;align-items:center;gap:8px}
 .lang-sw{display:inline-flex;align-items:center;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-weight:600;font-size:14px;color:var(--text);text-decoration:none;white-space:nowrap}
 .set-row .lang-sw{box-shadow:none;background:var(--surface2)}
-.onb-lang{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);inset-inline-end:20px;z-index:3;box-shadow:none;background:rgba(12,12,15,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;height:36px;font-weight:700}
 .streak{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-family:var(--display);font-weight:700;font-size:15px}
 .streak svg{width:18px;height:18px;fill:var(--brand)}
 .streak.off svg{fill:var(--faint)}
@@ -344,7 +327,7 @@ img.art{display:block;object-fit:cover}
   .card{flex-basis:170px}
 }
 @media (max-width:360px){
-  .hero-t{font-size:38px}#rTitle{font-size:48px}.onb-slide h1,.onb-slide h2{font-size:38px}
+  .hero-t{font-size:38px}#rTitle{font-size:48px}
   .stat b{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -494,8 +477,6 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 .sh-mk::after,.sh-inc::after,.cover-chips .lt-chip::after,.switch::after{content:"";position:absolute;inset:-8px -4px}
 .round{width:44px;height:44px}
 
-/* onboarding: the button never stretches across a wide screen */
-.onb-foot{max-width:34rem;margin:0 auto;width:100%}
 
 /* ---------- desktop: a side rail instead of a floating bar, wider lists, a contents list while reading ---------- */
 @media (min-width:1100px){
@@ -584,3 +565,56 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 .lang-box ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .lang-pick{display:flex;align-items:center;justify-content:center;height:50px;border-radius:14px;background:var(--surface);color:var(--text);font-weight:600;font-size:17px;text-decoration:none}
 .lang-pick.on{outline:2px solid var(--text);outline-offset:-2px}
+
+/* ---------- the first paint ---------- */
+/* Before the app's script has arrived (data-boot is set in the page head and taken off by app.js): the story this
+   page opens on is already readable, because its cover, title and first lines are in the page itself; any other
+   address shows a quiet mark, so a slow line never looks like a broken page. */
+html[data-boot="story"] #read[hidden]{display:block!important}
+html[data-boot="story"] #after,html[data-boot="story"] .dock,html[data-boot="story"] #aa,html[data-boot="story"] #topLink,html[data-boot] .tabs{display:none!important}
+.boot-load{display:none}
+html[data-boot="load"] .boot-load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;gap:9px}
+.boot-load i{width:9px;height:9px;border-radius:50%;background:var(--faint);opacity:.6;animation:bootdot 1.1s ease-in-out infinite}
+.boot-load i:nth-child(2){animation-delay:.15s}
+.boot-load i:nth-child(3){animation-delay:.3s}
+@keyframes bootdot{0%,70%,100%{opacity:.25;transform:none}35%{opacity:1;transform:translateY(-5px)}}
+
+/* a first-ever visit opens on a story: one quiet line above it says where the visitor has landed */
+.hi{display:none}
+html[data-new] .hi{display:block;max-width:38rem;margin:0 auto 26px;padding:0 max(22px,env(safe-area-inset-right,0px)) 0 max(22px,env(safe-area-inset-left,0px))}
+.hi p{margin:0;font-size:15px;line-height:1.8;color:var(--soft)}
+.hi b{display:block;font-family:var(--display);font-weight:700;font-size:17px;color:var(--text)}
+.hi-acts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.hi-all,.hi .lang-sw{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;background:var(--surface2);box-shadow:none;font-weight:600;font-size:14px;color:var(--text)}
+
+/* reading: how far through the story, as a thin line under the top bar (the dock steps aside while the reader scrolls) */
+.rprog{position:absolute;inset-inline:0;bottom:0;height:3px;background:var(--ink);transform:scaleX(0);transform-origin:right;opacity:0;transition:opacity .25s;pointer-events:none}
+html[dir="ltr"] .rprog{transform-origin:left}
+.topbar.solid .rprog{opacity:1}
+
+/* story end: the story's link first (it is what brings a friend back to the story), then the pictures */
+.act-link{width:100%;margin-top:18px}
+.act-link svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.act-link + .acts{margin-top:10px}
+.finish #rhTake{margin-top:14px}
+
+/* story end: a way back to the app, shown after a story is finished (install, or a bookmark, or the phone) */
+.keep{position:relative;margin-top:14px;padding:16px 18px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line)}
+.keep-t{font-family:var(--display);font-weight:700;font-size:17px;line-height:1.5;margin:0 0 2px;padding-inline-end:34px}
+.keep-d{margin:0;color:var(--soft);font-size:15px;line-height:1.8}
+.keep ol{margin:8px 0 0;padding-inline-start:1.3em;font-size:15px;line-height:1.9}
+.keep ol svg{display:inline-block;vertical-align:-4px;width:18px;height:18px;margin:0 2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.keep-acts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px}
+.keep-x{position:absolute;top:8px;inset-inline-end:8px;width:36px;height:36px;border:0;border-radius:50%;background:none;color:var(--faint);font-size:22px;line-height:1}
+.keep-row{display:flex;align-items:center;gap:16px}
+.keep-qr{flex:none;width:112px;height:112px;padding:8px;border-radius:12px;background:#fff}
+.keep-qr svg{width:100%;height:100%}
+
+/* reading, on a computer: the story's link as a small card under the top bar (a code for the phone, and the link) */
+.link-pop{position:fixed;z-index:30;top:calc(env(safe-area-inset-top,0px) + 62px);inset-inline-end:14px;width:min(288px,calc(100vw - 28px));padding:16px;border-radius:var(--r-md);background:var(--surface);box-shadow:var(--shadow),0 0 0 1px var(--line);text-align:center}
+.link-pop .keep-qr{width:148px;height:148px;margin:0 auto 10px}
+.link-pop .keep-d{font-size:14px}
+.link-url{margin:10px 0 12px;padding:8px 10px;border-radius:10px;background:var(--surface2);color:var(--soft);font-size:12.5px;line-height:1.6;word-break:break-all;user-select:all}
+
+/* home: one more door, the full width of the two above it */
+.home-more a.wide{grid-column:1/-1;min-height:68px}

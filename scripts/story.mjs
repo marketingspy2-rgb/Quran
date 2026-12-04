@@ -247,6 +247,7 @@ export function findAyat(surah, text, after = 0) {
 }
 const ayahMark = n => `<span class="anum" aria-label="آية ${toAr(n)}">${toAr(n)}</span>`;
 
+const COND = /^(وللي جاي من قصة|ولو كنت ماشي معنا بالترتيب|Coming from the story of |If you['’]re reading in order,)/;
 export function renderStory(story, narration, glossary, figures = []) {
   let wmap = null, vmap = null, wi = 0;
   const report = { words: 0, matched: 0, verses: 0, versesMatched: 0, glossed: [] };
@@ -319,7 +320,10 @@ export function renderStory(story, narration, glossary, figures = []) {
     const ap = ayahPara(p);
     if (ap) return ap;
     if (p.k === 'ul' || p.k === 'ol') return `<${p.k}>${p.items.map(it => `<li>${segHTML(it)}</li>`).join('')}</${p.k}>`;
-    return `<p${p.k === 'note' ? ' class="note"' : ''}>${segHTML(p.segs)}</p>`;
+    // «وللي جاي من قصة…»: a paragraph written for the reader who has just come from the story before this one.
+    // The app shows it only to them (src/app.js); someone who opened this story from a link never sees it.
+    const cond = p.k === 'p' && p.segs[0] && p.segs[0].t === 'text' && COND.test(p.segs[0].s.trimStart());
+    return `<p${p.k === 'note' ? ' class="note"' : cond ? ' class="cond"' : ''}>${segHTML(p.segs)}</p>`;
   });
   // Illustrations (content/illustrations.json): each figure sits right after the paragraph it belongs to.
   for (const f of [...figures].sort((a, b) => b.at - a.at)) html.splice(f.at + 1, 0, figureHTML(f));
