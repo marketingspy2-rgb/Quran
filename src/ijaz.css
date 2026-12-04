@@ -124,3 +124,198 @@
 @keyframes ij-pulse{50%{stroke-opacity:.35}}
 .ij-stage .ij-beam{opacity:0;transition:opacity 2s}.ij-stage .ij-beam.on{opacity:.8}
 @media (prefers-reduced-motion:reduce){.ij-film-art i,.ij-doors li,.ij-card,.ij-sh-row a{animation:none}.ij-stage .ij-b.glow .ij-empty{animation:none}}
+
+/* معجزة باقية (wahy-awhah) */
+#extra .ij-stage .ij-wa-f{opacity:0;transition:opacity 1s,filter 1.6s}
+#extra .ij-stage .ij-wa-f.on{opacity:.92}
+#extra .ij-stage .ij-wa-f.gone{opacity:.16;filter:blur(1.5px)}
+#extra .ij-stage .ij-wa-fr{fill:rgba(255,255,255,.05);stroke:rgba(255,226,168,.35);stroke-width:1.2}
+#extra .ij-stage .ij-wa-glow{opacity:0;transition:opacity .8s;stroke:none}
+#extra .ij-stage .ij-wa-f.hi .ij-wa-glow{opacity:.9}
+#extra .ij-stage .ij-wa-f.hi .ij-wa-fr{stroke:#ffe2a8;stroke-width:2}
+#extra .ij-stage .ij-wa-ink{stroke:#f4ead8;stroke-linecap:round;stroke-linejoin:round}
+#extra .ij-stage .ij-wa-rock{fill:#8b7a66;stroke:none}
+#extra .ij-stage .ij-wa-water{fill:none;stroke:#9fd6f0;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset 1.4s}
+#extra .ij-stage .ij-wa-f.hi .ij-wa-water,#extra .ij-stage .ij-wa-f.gone .ij-wa-water{stroke-dashoffset:0;transition-delay:calc(var(--k) * 120ms)}
+#extra .ij-stage .ij-wa-lab{font-family:var(--display);font-weight:800;font-size:16px;fill:#ffe2a8;stroke:none;direction:rtl;letter-spacing:0}
+#extra .ij-stage .ij-wa-line{fill:none;stroke:rgba(255,226,168,.35);stroke-width:1.4;stroke-dasharray:4 6;opacity:0;transition:opacity 1s}
+#extra .ij-stage .ij-wa-dot{fill:#ffe2a8;stroke:none;opacity:0;transition:opacity .6s}
+#extra .ij-stage .ij-wa-road.on .ij-wa-line{opacity:1}
+#extra .ij-stage .ij-wa-road.on .ij-wa-dot{opacity:.75;transition-delay:calc(var(--k) * 260ms)}
+#extra .ij-stage .ij-wa-phone{opacity:0;transition:opacity 1s}
+#extra .ij-stage .ij-wa-phone.on{opacity:1}
+#extra .ij-stage .ij-wa-ph{fill:#222634;stroke:#9aa3bb;stroke-width:2}
+#extra .ij-stage .ij-wa-scr{fill:#0f1220;stroke:none}
+#extra .ij-stage .ij-wa-book{opacity:0;transition:transform 1.8s cubic-bezier(.4,.1,.3,1),opacity 1s}
+#extra .ij-stage .ij-wa-book.on{opacity:1}
+#extra .ij-stage .ij-wa-pg{fill:#f4ead8;stroke:none}
+#extra .ij-stage .ij-wa-ln{fill:#b9a986;stroke:none}
+#extra .ij-stage .ij-wa-halo{opacity:0;transition:opacity 1.2s;stroke:none}
+#extra .ij-stage .ij-wa-book.glow .ij-wa-halo{opacity:.85}
+
+/* يهز القلب (jubayr) */
+#extra .ij-stage .ij-jb-sky{transition:opacity 2s;stroke:none}
+#extra .ij-stage.ij-jb-dusk .ij-jb-sky{opacity:.75}
+#extra .ij-stage.ij-jb-night .ij-jb-sky{opacity:.35}
+#extra .ij-stage .ij-jb-sun{fill:#ffd08a;stroke:none;transition:transform 3s ease-in,opacity 3s}
+#extra .ij-stage.ij-jb-dusk .ij-jb-sun{opacity:.4}
+#extra .ij-stage .ij-jb-town{fill:#3a2b35;stroke:none}
+#extra .ij-stage .ij-jb-wall{fill:#7a5a45;stroke:none}
+#extra .ij-stage .ij-jb-roof{fill:#5b4433;stroke:none}
+#extra .ij-stage .ij-jb-pillar{fill:#4a3628;stroke:none}
+#extra .ij-stage .ij-jb-ground{fill:#2a2029;stroke:none}
+#extra .ij-stage .ij-jb-lamp{fill:#ffe2a8;stroke:none;opacity:0;transition:transform 4s linear,opacity 1s}
+#extra .ij-stage .ij-jb-lamp.on{opacity:.95}
+#extra .ij-stage .ij-jb-lamp.in{opacity:.5}
+#extra .ij-stage .ij-jb-wave{fill:none;stroke:#ffe2a8;stroke-width:1.6;opacity:0;transform-box:fill-box;transform-origin:center}
+#extra .ij-stage .ij-jb-waves.on .ij-jb-wave{animation:ij-jb-w 3.2s ease-out infinite;animation-delay:calc(var(--k) * .8s)}
+@keyframes ij-jb-w{0%{opacity:.5;transform:scale(1)}100%{opacity:0;transform:scale(4.2)}}
+#extra .ij-stage .ij-jb-d{opacity:0;transition:opacity .7s}
+#extra .ij-stage .ij-jb-d.on{opacity:1}
+#extra .ij-stage .ij-jb-dr{fill:rgba(255,255,255,.08);stroke:#ffe2a8;stroke-width:1.5;transition:fill .6s,stroke .6s}
+#extra .ij-stage .ij-jb-dt{font-family:var(--display);font-weight:800;font-size:15px;fill:#fff3dd;stroke:none;direction:rtl;letter-spacing:0;transition:opacity .6s}
+#extra .ij-stage .ij-jb-x{stroke:#ff9a8a;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:80;stroke-dashoffset:80;transition:stroke-dashoffset .6s}
+#extra .ij-stage .ij-jb-d.shut .ij-jb-x{stroke-dashoffset:0}
+#extra .ij-stage .ij-jb-d.shut .ij-jb-dt{opacity:.45}
+#extra .ij-stage .ij-jb-d.shut .ij-jb-dr{stroke:rgba(255,226,168,.3)}
+#extra .ij-stage .ij-jb-d.yes .ij-jb-dr{fill:rgba(255,226,168,.28);stroke-width:2.4}
+#extra .ij-stage .ij-jb-heart{opacity:0;transform:translate(200px,190px) scale(1.6);transition:opacity 1s,transform 2s cubic-bezier(.4,.1,.3,1)}
+#extra .ij-stage .ij-jb-heart.on{opacity:1}
+#extra .ij-stage .ij-jb-heart.on.dim{opacity:.3}
+#extra .ij-stage .ij-jb-heart.fly{transform:translate(200px,160px) scale(2)}
+#extra .ij-stage .ij-jb-hp{fill:#e4695d;stroke:#ffd2a0;stroke-width:1.2;transform-box:fill-box;transform-origin:center}
+#extra .ij-stage .ij-jb-heart.on .ij-jb-hp{animation:ij-jb-b var(--b,0ms) ease-out infinite}
+#extra .ij-stage .ij-jb-hg{stroke:none;opacity:.5;transform-box:fill-box;transform-origin:center}
+#extra .ij-stage .ij-jb-heart.on .ij-jb-hg{animation:ij-jb-b var(--b,0ms) ease-out infinite}
+@keyframes ij-jb-b{0%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}}
+#extra .ij-stage .ij-jb-seed{opacity:0;transform:translate(200px,214px) scale(1.6);transition:opacity 1s}
+#extra .ij-stage .ij-jb-seed.on{opacity:1}
+#extra .ij-stage .ij-jb-soil{fill:#5b4433;stroke:none}
+#extra .ij-stage .ij-jb-stem{stroke:#9ed68a;stroke-width:2.4;stroke-linecap:round;fill:none;stroke-dasharray:30;stroke-dashoffset:30;transition:stroke-dashoffset 1.6s}
+#extra .ij-stage .ij-jb-leaf{fill:#9ed68a;stroke:none;opacity:0;transform-box:fill-box;transform-origin:bottom center;transform:scale(.2);transition:opacity 1s 1s,transform 1.4s 1s}
+#extra .ij-stage .ij-jb-seed.on .ij-jb-stem{stroke-dashoffset:14}
+#extra .ij-stage .ij-jb-seed.grow .ij-jb-stem{stroke-dashoffset:0}
+#extra .ij-stage .ij-jb-seed.grow .ij-jb-leaf{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){#extra .ij-stage .ij-jb-waves.on .ij-jb-wave,#extra .ij-stage .ij-jb-heart.on .ij-jb-hp,#extra .ij-stage .ij-jb-heart.on .ij-jb-hg{animation:none}}
+
+/* شهادة صاحبه (labithtu-umura) */
+#extra .ij-stage.ij-lb-dawn{background:linear-gradient(180deg,#1e2846 0%,#56577a 55%,#c99a74 100%)}
+#extra .ij-stage .ij-lb-road{fill:none;stroke:rgba(255,255,255,.14);stroke-width:2;stroke-dasharray:3 5}
+#extra .ij-stage .ij-lb-y{fill:rgba(255,255,255,.18);stroke:none;transition:fill .4s}
+#extra .ij-stage .ij-lb-y.on{fill:#ffe2a8}
+#extra .ij-stage .ij-lb-dot{fill:#fff4d6;stroke:none;transition:cx .3s linear,cy .3s linear}
+#extra .ij-stage .ij-lb-glow{stroke:none;transition:cx .3s linear,cy .3s linear}
+#extra .ij-stage .ij-lb-n{font-family:var(--display);font-weight:800;font-size:44px;fill:#ffe2a8;stroke:none}
+#extra .ij-stage .ij-lb-nl{font-family:var(--display);font-weight:700;font-size:15px;fill:rgba(255,255,255,.7);stroke:none}
+#extra .ij-stage .ij-lb-count{opacity:0;transition:opacity .8s}
+#extra .ij-stage .ij-lb-count.on{opacity:1}#extra .ij-stage .ij-lb-count.off{opacity:0}
+#extra .ij-stage .ij-lb-tag{opacity:0;transition:opacity .8s}
+#extra .ij-stage .ij-lb-tag.on{opacity:1}
+#extra .ij-stage .ij-lb-tag rect{fill:rgba(255,226,168,.14);stroke:#ffe2a8;stroke-width:1.2}
+#extra .ij-stage .ij-lb-tag text,#extra .ij-stage .ij-lb-no text{font-family:var(--display);font-weight:800;font-size:15px;fill:#ffe2a8;stroke:none;direction:rtl;letter-spacing:0}
+#extra .ij-stage .ij-lb-no{opacity:0;transition:opacity .7s;transition-delay:calc(var(--k) * 350ms)}
+#extra .ij-stage .ij-lb-none.on .ij-lb-no.on{opacity:1}
+#extra .ij-stage .ij-lb-no rect{fill:rgba(255,255,255,.05);stroke:rgba(255,255,255,.35);stroke-width:1;stroke-dasharray:4 4}
+#extra .ij-stage .ij-lb-no text{fill:rgba(255,255,255,.75);font-size:13px}
+#extra .ij-stage .ij-lb-no line{stroke:rgba(255,160,140,.8);stroke-width:1.6}
+#extra .ij-stage .ij-lb-ray{stroke:#ffe2a8;stroke-width:2;stroke-linecap:round;opacity:0;transition:opacity 1s}
+#extra .ij-stage .ij-lb-burst.on .ij-lb-ray{opacity:.85}
+#extra .ij-stage .ij-lb-page{opacity:0;transform:translate(-90px,40px) scale(.3);transform-box:view-box;transform-origin:30px 236px;transition:opacity 1s,transform 1.6s cubic-bezier(.3,.6,.4,1)}
+#extra .ij-stage .ij-lb-page.on{opacity:1;transform:none}
+#extra .ij-stage .ij-lb-pg{fill:#f4ead8;stroke:none}
+#extra .ij-stage .ij-lb-ln{fill:#b9a986;stroke:none;opacity:0;transition:opacity .5s;transition-delay:calc(.8s + var(--k) * 150ms)}
+#extra .ij-stage .ij-lb-page.on .ij-lb-ln{opacity:1}
+#extra .ij-stage .ij-lb-page.down .ij-lb-ln{opacity:1;transition-delay:0s}
+#extra .ij-stage .ij-lb-page.down .ij-lb-pg{fill:#fff8e8}
+#extra .ij-stage svg.ij-lb-ask .ij-lb-tags,#extra .ij-stage svg.ij-lb-ask .ij-lb-years,#extra .ij-stage svg.ij-lb-ask .ij-lb-road{opacity:.25;transition:opacity .8s}
+#extra .ij-stage .ij-lb-tags,#extra .ij-stage .ij-lb-years,#extra .ij-stage .ij-lb-road{transition:opacity .8s}
+
+/* يعرف الغيب (mustaqbal) */
+#extra .ij-stage .ij-gb-win{transition:transform 1.2s cubic-bezier(.4,.1,.3,1),opacity .8s}
+#extra .ij-stage .ij-gb-win.focus{transform:scale(1.18)}
+#extra .ij-stage .ij-gb-win.dim{opacity:.4}
+#extra .ij-stage .ij-gb-bg{fill:#2a2c44;stroke:none}
+#extra .ij-stage .ij-gb-win.open .ij-gb-bg{fill:#3a3552}
+#extra .ij-stage .ij-gb-win.lit .ij-gb-bg{fill:#4b4362}
+#extra .ij-stage .ij-gb-frame{fill:none;stroke:#ffe2a8;stroke-width:2}
+#extra .ij-stage .ij-gb-sh{fill:#1b1e33;stroke:rgba(255,226,168,.4);stroke-width:1;transition:transform 1.3s cubic-bezier(.5,0,.3,1);transform-box:view-box}
+#extra .ij-stage .ij-gb-win.open .ij-gb-sh{transform:scaleX(0)}
+#extra .ij-stage .ij-gb-name{font-family:var(--display);font-weight:800;font-size:16px;fill:#ffe2a8;stroke:none;direction:rtl;letter-spacing:0}
+#extra .ij-stage .ij-gb-pen{fill:#f4ead8;stroke:none;opacity:0;transform:translateY(-90px) rotate(var(--r));transform-box:fill-box;transform-origin:center;transition:transform 1s cubic-bezier(.4,.1,.6,1),opacity .5s;transition-delay:calc(.6s + var(--k) * 220ms)}
+#extra .ij-stage .ij-gb-pen.in{opacity:1;transform:rotate(var(--r))}
+#extra .ij-stage .ij-gb-bowl{fill:none;stroke:#c9b48a;stroke-width:2.4;stroke-linecap:round}
+#extra .ij-stage .ij-gb-heart{fill:rgba(255,140,150,.22);stroke:#ffb3b8;stroke-width:1.6}
+#extra .ij-stage .ij-gb-wh{fill:none;stroke:#ffe2a8;stroke-width:1.6;stroke-linecap:round;opacity:0;transition:opacity .6s}
+#extra .ij-stage .ij-gb-win.talk .ij-gb-wh{opacity:.9;animation:ij-gb-wh 1.4s ease-in-out infinite;animation-delay:calc(var(--k) * .25s)}
+@keyframes ij-gb-wh{50%{opacity:.25}}
+#extra .ij-stage .ij-gb-bar{stroke:none;transition:transform 1.4s cubic-bezier(.4,.1,.3,1),fill 1s;transform-box:view-box}
+#extra .ij-stage .ij-gb-bar.rum{fill:#9fc3e6}#extra .ij-stage .ij-gb-bar.furs{fill:#e6b38f}
+#extra .ij-stage .ij-gb-bar.low{transform:scaleY(.25)}
+#extra .ij-stage .ij-gb-bar.up{transform:scaleY(1.15)}
+#extra .ij-stage .ij-gb-bn{font-family:var(--display);font-weight:700;font-size:12px;fill:#fff;stroke:none;direction:rtl;letter-spacing:0}
+#extra .ij-stage .ij-gb-yr{fill:rgba(255,255,255,.15);stroke:none;transition:fill .3s}
+#extra .ij-stage .ij-gb-yr.on{fill:#ffe2a8}
+@media (prefers-reduced-motion:reduce){#extra .ij-stage .ij-gb-wh{animation:none}}
+
+/* «فأتوا بسورة» scene: النظم (FILMS.nazm in src/ijaz.js). */
+#extra .ij-stage.ij-nz-bg{background:linear-gradient(180deg,#1d2a33 0%,#2b3a40 55%,#4a4036 100%)}
+#extra .ij-stage .ij-nz-hair,#extra .ij-stage .ij-nz-earth{opacity:0;transition:opacity 1s}
+#extra .ij-stage .ij-nz-hair.on,#extra .ij-stage .ij-nz-earth.on{opacity:1}
+#extra .ij-stage .ij-nz-s{stroke:#221c18;stroke-width:3;stroke-linecap:round;transition:stroke 1s}
+#extra .ij-stage .ij-nz-s.w{stroke:#fbf7ef}
+#extra .ij-stage .ij-nz-glow{opacity:0;transition:opacity 1.4s}
+#extra .ij-stage .ij-nz-glow.on{opacity:.55}
+#extra .ij-stage .ij-nz-sp{opacity:0;transition:opacity .6s}
+#extra .ij-stage .ij-nz-earth.few .ij-nz-sp[data-few="1"],#extra .ij-stage .ij-nz-earth.all .ij-nz-sp{opacity:1}
+#extra .ij-stage .ij-nz-earth.all .ij-nz-sp{transition-delay:calc(var(--k,0) * 1ms)}
+#extra .ij-stage .ij-nz-jet{transform-box:fill-box;transform-origin:50% 100%;animation:ij-nz-jet 1.1s ease-in-out infinite}
+@keyframes ij-nz-jet{50%{transform:scaleY(1.35)}}
+#extra .ij-stage .ij-nz-t{opacity:0;transition:transform 1s cubic-bezier(.4,.1,.3,1),opacity .6s}
+#extra .ij-stage .ij-nz-t.on{opacity:1}
+#extra .ij-stage .ij-nz-t.dim{opacity:.4}
+#extra .ij-stage .ij-nz-tr{fill:#f4ead8;stroke:none;transition:fill .5s}
+#extra .ij-stage .ij-nz-t.hl .ij-nz-tr{fill:#ffcf7a}
+#extra .ij-stage .ij-nz-tt{font-family:var(--display);font-weight:800;font-size:21px;fill:#2a2016;stroke:none}
+@media (prefers-reduced-motion:reduce){#extra .ij-stage .ij-nz-jet{animation:none}}
+/* the end verse: the app's global .v (verse highlight) must not colour it (applies to every ijaz scene) */
+#extra .ij-end .v{color:#fff;background:none}
+
+/* «فأتوا بسورة» scene: القرآن المفرّق (FILMS.mufarraq in src/ijaz.js). */
+#extra .ij-stage.ij-mf-bg{background:linear-gradient(180deg,#141a2c 0%,#1f2740 60%,#2e2a3c 100%)}
+#extra .ij-stage.ij-mf-bg.ij-mf-done{background:linear-gradient(180deg,#1a2544 0%,#4b4a6a 55%,#b78a68 100%)}
+#extra .ij-stage .ij-mf-t{opacity:0;transform:translate(var(--dx,0),-320px) rotate(14deg);transform-box:fill-box;transform-origin:center;transition:transform 1.2s cubic-bezier(.3,.7,.3,1),opacity .5s,filter 1s}
+#extra .ij-stage .ij-mf-t.in{opacity:1;transform:none;filter:saturate(.35) brightness(.8)}
+#extra .ij-stage .ij-mf-t.pair{filter:none;stroke:#fff;stroke-width:2}
+#extra .ij-stage.ij-mf-done .ij-mf-t.in{filter:none;transition-delay:calc(var(--i,0) * 1ms)}
+#extra .ij-stage .ij-mf-m{opacity:.18;transition:opacity .6s}
+#extra .ij-stage .ij-mf-m.on{opacity:.9}
+@media (prefers-reduced-motion:reduce){#extra .ij-stage .ij-mf-t{transition:none}}
+
+/* «فأتوا بسورة» scene: تحريم الخمر على خطوات (FILMS.khamr in src/ijaz.js). */
+#extra .ij-stage.ij-km-bg{background:linear-gradient(180deg,#121628 0%,#1f1d34 60%,#2c2133 100%)}
+#extra .ij-stage.ij-km-bg.ij-dawn{background:linear-gradient(180deg,#22305a 0%,#68688a 55%,#d8a77c 100%)}
+#extra .ij-stage .ij-km-j{transition:transform 1.4s cubic-bezier(.4,.1,.3,1),opacity 1.2s}
+#extra .ij-stage .ij-km-jb{transition:transform 1.2s cubic-bezier(.4,.1,.3,1);transform-box:fill-box;transform-origin:50% 100%}
+#extra .ij-stage .ij-km-j.pour .ij-km-jb{transform:rotate(var(--r))}
+#extra .ij-stage .ij-km-jars.out .ij-km-j{opacity:.35}
+#extra .ij-stage .ij-km-lt{transition:opacity 1.2s}
+#extra .ij-stage .ij-km-jars.out .ij-km-lt{opacity:0}
+#extra .ij-stage .ij-km-st{stroke:#7a2f4a;stroke-width:6;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;opacity:0;transition:stroke-dashoffset 3s ease-out,opacity .4s}
+#extra .ij-stage .ij-km-st.on{stroke-dashoffset:0;opacity:.95}
+#extra .ij-stage .ij-km-st.d{stroke-width:4;transition-duration:.9s,.3s}
+#extra .ij-stage .ij-km-st:not(.d).on{transition-delay:.7s}
+#extra .ij-stage .ij-km-scale,#extra .ij-stage .ij-km-pray,#extra .ij-stage .ij-km-steps{opacity:0;transition:opacity .9s}
+#extra .ij-stage .ij-km-scale.on,#extra .ij-stage .ij-km-pray.on,#extra .ij-stage .ij-km-steps.on{opacity:1}
+#extra .ij-stage .ij-km-beam{transition:transform 1.4s cubic-bezier(.4,.1,.3,1);transform-box:view-box;transform-origin:200px 60px}
+#extra .ij-stage .ij-km-pl,#extra .ij-stage .ij-km-pr{transition:transform 1.4s cubic-bezier(.4,.1,.3,1)}
+#extra .ij-stage .ij-km-scale.tip .ij-km-beam{transform:rotate(10deg)}
+#extra .ij-stage .ij-km-lab{font-family:var(--display);font-weight:800;font-size:15px;fill:#ffe2a8;stroke:none}
+#extra .ij-stage .ij-km-p{fill:#ffe2a8;stroke:none;transition:transform 1.6s,opacity .6s;transform-box:fill-box;transform-origin:center;opacity:.95}
+#extra .ij-stage .ij-km-pray.close .ij-km-p{transform:scale(1.7)}
+#extra .ij-stage .ij-km-arc{stroke:#ffe2a8;stroke-width:2;stroke-dasharray:3 5;opacity:.5}
+#extra .ij-stage .ij-km-s circle{fill:none;stroke:#e9dcc0;stroke-width:1.5;opacity:.5;transition:fill .5s,opacity .5s}
+#extra .ij-stage .ij-km-s text{font-family:var(--display);font-weight:800;font-size:15px;fill:#e9dcc0;stroke:none;opacity:.6}
+#extra .ij-stage .ij-km-s.on circle{opacity:1}
+#extra .ij-stage .ij-km-s.now circle{fill:#ffcf7a;stroke:#ffcf7a}
+#extra .ij-stage .ij-km-s.now text{fill:#2a2016;opacity:1}
+@media (prefers-reduced-motion:reduce){#extra .ij-stage .ij-km-st{transition:none}}

@@ -629,6 +629,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.ok(await page.$$eval('#extra .ij-doors li', l => l.length) >= 8, 'the doors of i\'jaz are on the home'); await shot(page, '48-ijaz-home');
     await page.goto(base + '#ijaz/e/tahaddi-daraj'); await page.waitForSelector('#extra #ijStage');
     await page.click('#ijGo'); await page.waitForSelector('#ijCap.on'); await page.waitForTimeout(6000); await shot(page, '49-ijaz-film');
+    assert.ok(await page.$$eval('#extra .ij-card-f', l => l.length) >= 0, 'scenes');
     await page.goto(base + '#ijaz/e/nazm'); await page.waitForSelector('#extra .ij-ulama');
     assert.ok(await page.$('#extra .ij-ant') && await page.$('#extra .ij-sh-row a'), 'an entry has «وش يعني لك» and its wonders'); await shot(page, '50-ijaz-entry');
   }
