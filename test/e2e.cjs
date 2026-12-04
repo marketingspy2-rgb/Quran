@@ -623,6 +623,21 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     await page.click('#extra .kh-tags button[data-k="ilaj"]'); await page.waitForTimeout(200);
     assert.ok(await page.$$eval('#extra .kh-v', l => l.length) > 0, 'a kind filters the inventory'); await shot(page, '47-insan-jard');
   }
+  // من كل مثل: the count and the elements on the home, an entry with «الصورة والمعنى», the inventory by element and by surah
+  if (extraIds.includes('mathal')) {
+    await page.goto(base + '#mathal'); await page.waitForSelector('#extra .mt-card');
+    if (await page.$('#extra .mt-els-grid a')) {
+      await shot(page, '44-mathal-home');
+      await page.click('#extra .mt-els-grid a'); await page.waitForSelector('#extra .mt-v');
+      assert.ok(await page.$$eval('#extra .mt-v', l => l.length) > 0, 'an element opens its parables');
+      await page.goto(base + '#mathal/s/2'); await page.waitForSelector('#extra .mt-v');
+      await page.goto(base + '#mathal/m'); await page.waitForSelector('#extra .mt-m');
+    }
+    await page.goto(base + '#mathal'); await page.waitForSelector('#extra .mt-card');
+    await page.click('#extra .mt-card'); await page.waitForSelector('#extra .x-body');
+    if (await page.$('#extra .mt-tab')) await shot(page, '45-mathal-entry');
+    if (await page.$('#mtGo')) { await page.click('#mtGo'); await page.waitForTimeout(1500); assert.ok(await page.$eval('#mtCap', c => c.classList.contains('on')), 'the film plays with its caption'); }
+  }
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
   if (extraIds.includes('places')) {
     await page.goto(base + '#places'); await page.waitForSelector('#xMap .x-pin');
