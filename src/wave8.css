@@ -1,0 +1,85 @@
+/* The eighth wave (src/wave8.js): الرد على الشبهات من القرآن. Inside #extra the engine's --x / --x-soft / --x-mid accents
+   apply (from --h). Motion is gentle and switched off under prefers-reduced-motion. */
+
+/* ---------- home ---------- */
+.sh-intro{margin-top:14px}
+.sh-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 0;padding:0;list-style:none;counter-reset:sh}
+.sh-steps li{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 6px 10px;border-radius:var(--r-md);background:var(--surface);box-shadow:inset 0 0 0 1px var(--x-mid);text-align:center;animation:x-up .45s ease-out backwards;animation-delay:calc(.1s + var(--n) * 90ms)}
+.sh-steps li:not(:last-child)::after{content:"";position:absolute;inset-inline-end:-7px;top:50%;width:6px;height:6px;border-top:2px solid var(--x-mid);border-inline-end:2px solid var(--x-mid);transform:translateY(-50%) rotate(-135deg)}
+:root[dir="ltr"] .sh-steps li:not(:last-child)::after{transform:translateY(-50%) rotate(45deg)}
+.sh-step-i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--x-soft);color:var(--x)}
+.sh-step-i svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sh-steps b{font-family:var(--display);font-size:14px;color:var(--x)}
+.sh-steps small{font-size:11.5px;line-height:1.6;color:var(--soft)}
+@media (max-width:520px){.sh-steps{grid-template-columns:repeat(2,1fr)}.sh-steps li:nth-child(2)::after{display:none}}
+
+.sh-pick{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:16px 0 0}
+.sh-pick>span{font-size:13px;font-weight:700;color:var(--soft);margin-inline-end:4px}
+.sh-pick button,.sh-tabs button{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border:0;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);font:inherit;font-size:13px;font-weight:700;color:var(--text);cursor:pointer;transition:background .2s,color .2s}
+.sh-pick button small,.sh-tabs button small{font-weight:600;color:var(--faint)}
+.sh-pick button[aria-pressed="true"],.sh-tabs button[aria-pressed="true"]{background:var(--x);color:var(--sh-on);box-shadow:none}
+.sh-pick button[aria-pressed="true"] small,.sh-tabs button[aria-pressed="true"] small{color:inherit;opacity:.8}
+
+.sh-all{display:flex;align-items:center;gap:14px;margin:16px 0 0;padding:16px 16px;border-radius:var(--r-lg);background:linear-gradient(160deg,var(--x-soft),var(--surface) 70%);box-shadow:inset 0 0 0 1.5px var(--x-mid)}
+.sh-all-n{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;color:var(--x);min-width:2.2ch;text-align:center}
+.sh-all>span:nth-child(2){display:flex;flex-direction:column;gap:2px;font-family:var(--display);font-weight:700;font-size:16.5px;line-height:1.5}
+.sh-all small{font-family:var(--body);font-weight:500;font-size:12.5px;color:var(--soft)}
+.sh-all .chev{margin-inline-start:auto;width:18px;height:18px;color:var(--x)}
+
+.sh-shelf[hidden]{display:none}
+.sh-shelf h2>i{width:10px;height:10px;border-radius:50%;background:var(--x)}
+.sh-shelf h2{flex-wrap:wrap;color:var(--x)}
+.sh-shelf h2 small{flex-basis:100%;margin-inline-start:0}
+.sh-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.sh-card{display:flex;flex-direction:column;gap:6px;padding:14px 14px 12px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line),inset 0 0 0 1px var(--x-mid);border-inline-start:4px solid var(--x);transition:transform .2s;animation:x-up .4s ease-out backwards;animation-delay:calc(var(--i) * 30ms)}
+.sh-card[hidden]{display:none}
+.sh-card:active{transform:scale(.98)}
+.sh-card b{font-family:var(--display);font-size:15.5px;line-height:1.7;color:var(--text)}
+.sh-card small{font-size:13px;line-height:1.8;color:var(--soft)}
+.sh-card.read{box-shadow:0 1px 0 var(--line),inset 0 0 0 1.5px var(--x)}
+.sh-card-who{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
+.sh-who{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--x-soft);font-size:11.5px;font-weight:700;color:var(--x)}
+
+/* ---------- an entry ---------- */
+.sh-k{display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-weight:800;font-size:14.5px;color:var(--x)}
+.sh-k svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sh-qawl{position:relative;margin:16px 0 0;padding:16px 16px 14px;border-radius:var(--r-lg);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.sh-qawl::before{content:"؟";position:absolute;inset-inline-end:14px;top:4px;font-family:var(--display);font-size:64px;font-weight:800;line-height:1;color:var(--x-mid);opacity:.55;pointer-events:none}
+.sh-qawl blockquote{margin:8px 0 0;padding:0 12px;border-inline-start:3px solid var(--x-mid);font-size:16px;line-height:2;color:var(--text)}
+.sh-qawl-who{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:10px;font-size:12.5px;color:var(--soft)}
+.sh-fakkir{margin:16px 0 0;padding:16px;border-radius:var(--r-lg);background:linear-gradient(160deg,var(--x-soft),transparent 80%);border:1.5px dashed var(--x-mid)}
+.sh-fakkir p{margin:8px 0 12px;font-family:var(--display);font-size:16.5px;font-weight:700;line-height:1.9}
+.sh-fakkir .btn{gap:4px}
+.sh-fakkir .sh-k svg{animation:sh-glow 2.4s ease-in-out infinite}
+@keyframes sh-glow{50%{filter:drop-shadow(0 0 4px var(--x));transform:scale(1.08)}}
+.sh-jawab{margin:18px 0 0;padding:16px;border-radius:var(--r-lg);background:var(--x);color:var(--sh-on)}
+.sh-jawab .sh-k{color:inherit}
+.sh-jawab p{margin:8px 0 12px;font-size:16px;line-height:2}
+.sh-jawab .btn{gap:6px;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor;background:transparent}
+.sh-jawab .btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8}
+.sh-rel{display:flex;flex-direction:column;gap:6px;margin:16px 0 0}
+.sh-rel a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 8px;padding:11px 14px;border-radius:var(--r-md);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.sh-rel a small{grid-column:1;font-size:12px;font-weight:700;color:var(--soft)}
+.sh-rel a b{grid-column:1;font-weight:700;line-height:1.7}
+.sh-rel a .chev{grid-row:1/3;grid-column:2;width:16px;height:16px;color:var(--faint)}
+
+/* ---------- every doubt ---------- */
+.sh-tabs{display:flex;gap:6px;overflow-x:auto;margin:14px -16px 12px;padding:2px 16px;scrollbar-width:none}
+.sh-tabs button{flex:none}
+.sh-countline{margin:8px 0;font-size:13px;font-weight:700;color:var(--soft)}
+.sh-rows{display:flex;flex-direction:column;gap:8px}
+.sh-row{padding:13px 14px 11px;border-radius:var(--r-md);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);border-inline-start:3px solid var(--x)}
+.sh-row-w{font-family:var(--display);font-weight:800;font-size:15.5px;color:var(--x)}
+.sh-row-w small{font-family:var(--body);font-weight:600;font-size:12px;color:var(--faint)}
+.sh-row p{margin:6px 0 8px;line-height:1.9}
+.sh-row-go{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12.5px}
+.sh-row-g{display:inline-flex;align-items:center;gap:5px;color:var(--soft)}
+.sh-row-g i{width:8px;height:8px;border-radius:50%;background:var(--x)}
+.sh-row-go a{display:inline-flex;align-items:center;gap:2px;font-weight:800;color:var(--x)}
+.sh-row-go a .chev{width:14px;height:14px}
+
+@media (prefers-reduced-motion:reduce){.sh-steps li,.sh-card{animation:none}.sh-fakkir .sh-k svg{animation:none}}
+/* text on a solid accent: white on the deep light-theme accent, near black on the light dark-theme accent */
+#extra{--sh-on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) #extra{--sh-on:hsl(220 30% 9%)}}
+:root[data-theme="dark"] #extra{--sh-on:hsl(220 30% 9%)}

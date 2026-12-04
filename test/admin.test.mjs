@@ -117,3 +117,100 @@ test('only the last 30 backups are kept', async () => {
   assert.strictEqual(list.length, 30);
   assert.strictEqual(list[0].what, 'حفظة 32');
 });
+
+test('with «اللي ما اعتُمد يبقى مخفي» on, only approved sections and surahs reach visitors', async () => {
+  const { env, call } = await setup();
+  // nothing approved yet: turning it on would hide every surah, so it's refused
+  let r = await call('PUT', '/api/control', { base: 0, site: {}, admin: { gate: true } });
+  assert.strictEqual(r.status, 400);
+  assert.strictEqual((await r.json()).error, 'gate-none');
+  r = await call('PUT', '/api/control', { base: 0, what: 'شغّلنا البوابة', site: {
+    sections: { tadabbur: { s: 'off', at: '2027-01-01T17:00:00+03:00' } }, surahs: { hidden: [], at: {} } },
+    admin: { gate: true, approved: { 114: '2026-12-04' }, approvedSec: { prophets: '2026-12-04', fake: 'x' } } });
+  assert.strictEqual(r.status, 200);
+  const { site, admin: ad } = await r.json();
+  assert.strictEqual(ad.gate, true);
+  assert.deepStrictEqual(Object.keys(ad.approvedSec), ['prophets']);
+  assert.strictEqual(site.sections.prophets, undefined);            // approved: shown
+  assert.deepStrictEqual(site.sections.tadabbur, { s: 'off' });     // not approved: stays off, its date is dropped
+  assert.deepStrictEqual(site.surahs.hidden, [113, 2]);             // not approved: hidden
+  assert.deepStrictEqual(site.surahs.slugs[2], ['al-baqarah-1', 'al-baqarah-2']);
+  const pub = await (await app.fetch(new Request('https://app.test/api/site'), { APP: env.APP })).json();
+  assert.deepStrictEqual(pub.surahs.hidden, [113, 2]);
+  assert.strictEqual(pub.gate, undefined); // the approvals stay in the admin's own key
+  // an unapproved section asked to show only gets «قريبًا»; approving a surah lets it out
+  r = await call('PUT', '/api/control', { base: site.v, site: { sections: {}, surahs: { hidden: [] } },
+    admin: { gate: true, approved: { 114: 'a', 2: 'b' }, approvedSec: { prophets: 'a' } } });
+  const s2 = (await r.json()).site;
+  assert.deepStrictEqual(s2.sections.tadabbur, { s: 'soon' });
+  assert.deepStrictEqual(s2.surahs.hidden, [113]);
+  // turning it off leaves things as they are asked
+  r = await call('PUT', '/api/control', { base: s2.v, site: { sections: {}, surahs: { hidden: [] } }, admin: { gate: false, approved: { 114: 'a' } } });
+  const s3 = (await r.json()).site;
+  assert.deepStrictEqual(s3.sections, {});
+  assert.deepStrictEqual(s3.surahs.hidden, []);
+  // a backup taken while it was on brings the rule back with it
+  const h = await (await call('GET', '/api/history')).json();
+  const before = h.list.find(e => e.what === 'تعديل الإعدادات');
+  r = await call('POST', '/api/restore', { id: before.id, base: s3.v });
+  const rr = await r.json();
+  assert.strictEqual(rr.admin.gate, true);
+  assert.deepStrictEqual(rr.site.surahs.hidden, [113]);
+});
+
+test('text corrections: kept apart from the file, served corrected, never inside a verse, and can be undone', async () => {
+  const { env, call } = await setup();
+  const story = '<p>قال <strong>النبي</strong> كلمة حلوه.</p>\n<p><span class="v">قُلْ هُوَ اللَّهُ أَحَدٌ</span> وهذي كلمة حلوه ثانية.</p>';
+  await env.APP.put('f:stories/al-ikhlas.html', story, { metadata: { t: 'text/html; charset=utf-8', h: 'h1' } });
+  await env.APP.put('f:extra/names.json', JSON.stringify({ items: [{ t: 'شرح فيه غلطه', v: ['قُلْ هُوَ اللَّهُ أَحَدٌ'] }] }), { metadata: { t: 'application/json', h: 'h2' } });
+  await env.APP.put('f:quran/112.json', '{"v":["x y"]}', { metadata: { t: 'application/json' } });
+  await env.APP.put('f:sw.js', "const CACHE = 'qisas-abc';", { metadata: { t: 'text/javascript', h: 'h3' } });
+  const files = await (await call('GET', '/api/text/files')).json();
+  assert.deepStrictEqual(files.files, ['extra/names.json', 'stories/al-ikhlas.html']); // never the mushaf or the shells
+  // the second «كلمة حلوه» (n = 1)
+  let r = await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'كلمة حلوه', to: 'كلمة حلوة', n: 1, was: 'كلمة حلوه ثانية', now: 'كلمة حلوة ثانية' });
+  assert.strictEqual(r.status, 200);
+  const e1 = (await r.json()).edit;
+  // inside the verse, into markup, a fully vowelled verse, outside the editable files: all refused
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'هُوَ اللَّهُ', to: 'هو الله' })).json()).error, 'verse');
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'قال', to: 'قال <b>x</b>' })).json()).error, 'markup');
+  assert.strictEqual((await call('POST', '/api/text/edits', { path: 'quran/112.json', from: 'x', to: 'z' })).status, 400);
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'extra/names.json', from: 'أَحَدٌ', to: 'احد' })).json()).error, 'verse');
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'extra/names.json', from: 'غلطه', to: 'غلطة\\' })).json()).error, 'json-broken');
+  assert.strictEqual((await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'مو موجود', to: 'x' })).status, 409);
+  r = await call('POST', '/api/text/edits', { path: 'extra/names.json', from: 'فيه غلطه', to: 'فيه \\"غلطة\\"' });
+  assert.strictEqual(r.status, 200);
+  // the app serves the corrected text; the file in KV is untouched
+  const get = p => app.fetch(new Request('https://app.test/' + p), { APP: env.APP });
+  const html = await (await get('stories/al-ikhlas.html')).text();
+  assert.ok(html.includes('كلمة حلوه.') && html.includes('كلمة حلوة ثانية'));
+  assert.strictEqual(JSON.parse(await (await get('extra/names.json')).text()).items[0].t, 'شرح فيه "غلطة"');
+  assert.strictEqual(await env.APP.get('f:stories/al-ikhlas.html'), story);
+  // offline copies get a new name, so phones fetch the corrected files
+  const sw = await (await get('sw.js')).text();
+  assert.match(sw, /const CACHE = 'qisas-abc-e[a-z0-9]+'/);
+  // the deploy key can read them (for scripts/pull-panel-edits.mjs)
+  const pulled = await (await admin.fetch(new Request('https://a.test/__edits', { headers: { 'X-Deploy-Key': 'k'.repeat(20) } }), env)).json();
+  assert.deepStrictEqual(Object.keys(pulled.files).sort(), ['extra/names.json', 'stories/al-ikhlas.html']);
+  // undo
+  assert.strictEqual((await call('DELETE', '/api/text/edits/' + e1.id)).status, 200);
+  await new Promise(res => setTimeout(res, 5100)); // the app keeps the corrections for 5 seconds
+  assert.ok(!(await (await get('stories/al-ikhlas.html')).text()).includes('حلوة'));
+  assert.strictEqual(admin.applyEdits('a b a', [{ from: 'a', to: 'c', n: 1 }]), 'a b c');
+});
+
+test('panel corrections are copied into the repo content when found once', async () => {
+  const { pull, plainOf } = await import('../scripts/pull-panel-edits.mjs');
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'pull-'));
+  fs.mkdirSync(path.join(d, 'stories')); fs.mkdirSync(path.join(d, 'extra'));
+  fs.writeFileSync(path.join(d, 'stories', '112.md'), 'قال النبي كلمة حلوه.\n\nكلمة حلوه ثانية. تكرار وتكرار.');
+  fs.writeFileSync(path.join(d, 'extra', 'names.json'), JSON.stringify({ t: 'شرح فيه غلطه' }));
+  const { out, text } = pull({
+    'stories/al-ikhlas.html': [{ from: 'كلمة حلوه ثانية', to: 'كلمة حلوة ثانية' }, { from: 'تكرار', to: 'مرة' }, { from: 'ما هو هنا', to: 'x' }],
+    'extra/names.json': [{ from: 'فيه غلطه', to: 'فيه \\"غلطة\\"' }] }, { ar: d });
+  assert.deepStrictEqual(out.map(x => x.status), ['applied', 'ambiguous', 'missing', 'applied']);
+  assert.ok(text.get(path.join(d, 'stories', '112.md')).includes('كلمة حلوه.\n\nكلمة حلوة ثانية.'));
+  assert.strictEqual(JSON.parse(text.get(path.join(d, 'extra', 'names.json'))).t, 'شرح فيه "غلطة"');
+  assert.strictEqual(plainOf('a &amp; b', false), 'a & b');
+});
