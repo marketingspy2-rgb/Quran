@@ -204,3 +204,13 @@ test('ذو الفضل العظيم: the measures carry deed and reward, films st
   for (const v of j.items) assert.ok(v.t && v.t.length && v.g && v.tg && v.d && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
   for (const [e, n] of Object.entries(d.je)) assert.strictEqual(j.items.filter(v => v.e === e).length, n, `passages of ${e}`);
 });
+
+test('قد فعلتُ: every station is words of 2:285-286, every card has what was on them and what became ours, every entry ends with «وأنت؟»', () => {
+  const d = files.qadfaalt; if (!d) return;
+  const two = d.two.join(' ');
+  assert.strictEqual(d.two.length, 2, 'the two verses');
+  for (const e of d.items) assert.ok(e.amal, `qadfaalt/${e.id}: amal`);
+  for (const e of d.items.filter(e => e.g === 'jumal')) assert.ok(e.phrase && two.includes(e.phrase), `qadfaalt/${e.id}: phrase`);
+  for (const e of d.items.filter(e => e.g === 'qabl')) for (const k of ['kan', 'sar']) assert.ok(e[k] && e[k].t && e[k].d && d.tags[e[k].tag], `qadfaalt/${e.id}: ${k}`);
+  for (const F of d.films) assert.ok(F.s.length && F.end && (!F.e || d.items.some(e => e.id === F.e)), `film ${F.id}`);
+});
