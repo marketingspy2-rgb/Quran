@@ -22,7 +22,8 @@ function post(list, then) {
       .then(r => { if (r.status === 204 && then) then(); }).catch(() => {});
   } catch (e) {}
 }
-// One thing that happened (a story started or finished, a share, an install). A few together go in one request.
+// One thing that happened (a story started or finished, a share, an install). Things that happen in the same moment
+// (a short story started and finished in one scroll) go in one request.
 let queue = [], timer = 0;
 function flush() {
   timer = 0;
@@ -33,9 +34,11 @@ function flush() {
 function ev(name, key) {
   if (off()) return;
   queue.push([name, String(key)]);
-  if (!timer) timer = setTimeout(flush, 700);
+  // Sent right away, while the page is open: a request that only starts as the page closes does not always get out
+  // (measured with the offline worker in place), so nothing waits for that moment.
+  if (!timer) timer = setTimeout(flush, 60);
 }
-// Leaving the page with something still waiting: send it now (the request outlives the page).
+// Leaving the page with something still waiting: try it now anyway.
 addEventListener('pagehide', () => { clearTimeout(timer); flush(); });
 // Once per page load. how: 'app' | 'story' | 'kids' | 'sec', the kind of address the visitor came in on.
 // known: this device had the app's saved progress before the count existed; lastDay: the last day it read, if known.

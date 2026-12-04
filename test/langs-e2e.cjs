@@ -17,11 +17,12 @@ const L = require(path.join(__dirname, '../i18n/langs.json'))[lang];
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) errors.push(m.text()); });
+  // a first visit opens on the edition's first story
   await page.goto(`${server.url}/${lang}/index.html`);
-  await page.waitForSelector('#start:not([hidden])');
+  await page.waitForSelector('#rBody p');
   assert.strictEqual(await page.evaluate(() => document.documentElement.lang), lang, 'page language');
   assert.strictEqual(await page.evaluate(() => document.documentElement.dir), L.dir, 'page direction');
-  await page.click('#onbSkip');
+  await page.goto(`${server.url}/${lang}/index.html#home`);
   await page.waitForSelector('#home:not([hidden])');
   // its own saved progress, apart from the Arabic and English editions
   const keys = await page.evaluate(() => Object.keys(localStorage));

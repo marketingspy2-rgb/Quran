@@ -209,8 +209,9 @@ function renderHome() {
   eager(hero);
 
   // A first-time visitor gets one start (the story above) and the doors at the bottom. The rest of home (what do you
-  // need today, today's ayah, the seven-day path) shows once a first story is finished or a second day is read.
-  const fresh = !STORIES.some(x => isDone(x.slug)) && st.days.length < 2 && !Object.keys(TADABBUR._state.done || {}).length && !pathDone();
+  // need today, today's ayah, the seven-day path) shows once a first story is finished, a second day is read, or a
+  // second step of the path is opened (the first one is the story a first visit lands on).
+  const fresh = !STORIES.some(x => isDone(x.slug)) && st.days.length < 2 && !Object.keys(TADABBUR._state.done || {}).length && pathDone() < 2;
   if (fresh) {
     $('rhHome').innerHTML = ''; $('rhNeed').innerHTML = ''; $('shelves').innerHTML = '';
     $('khHome').hidden = true; $('tdHome').hidden = true;
@@ -612,9 +613,11 @@ function onScroll() {
     if (!reduce && y < coverH) $('coverArt').style.transform = `translateY(${(y * 0.35).toFixed(1)}px)`;
     $('topbar').classList.toggle('solid', y > coverH - 70);
     // The dock never sits on the line being read: it steps aside while the reader scrolls down and comes back on the way up or at the end.
-    const atEnd = y + innerHeight > root.scrollHeight - 40;
-    if (y > lastY + 6 && y > coverH && !atEnd) $('dock').classList.add('tuck');
-    else if (y < lastY - 6 || atEnd || y < coverH) $('dock').classList.remove('tuck');
+    // While a story is narrated it stays put: the page follows the voice by itself (the word being read is kept well above
+    // the dock), and the pause button is on the dock.
+    const atEnd = y + innerHeight > root.scrollHeight - 40, narrating = $('play').classList.contains('on');
+    if (y > lastY + 6 && y > coverH && !atEnd && !narrating) $('dock').classList.add('tuck');
+    else if (y < lastY - 6 || atEnd || y < coverH || narrating) $('dock').classList.remove('tuck');
     updateDock();
     if (!$('rBody').classList.contains('loading')) {
       const s = bySlug[cur], p = prog(cur), h = root;
@@ -723,7 +726,7 @@ function makePlayer(story, T, rootEl) {
   narr.onended = () => { if (active === narr) next(); };
   rec.onended = () => { if (active === rec) setTimeout(next, 350); };
   rec.onerror = () => { if (active === rec) setTimeout(next, 1500); };
-  function setBtn(on) { btn.classList.toggle('on', on); $('playLbl').textContent = on ? 'وقّف' : si > 0 ? 'كمّل' : 'اسمعها'; btn.setAttribute('aria-label', on ? 'إيقاف مؤقت' : 'استمع'); }
+  function setBtn(on) { btn.classList.toggle('on', on); if (on) $('dock').classList.remove('tuck'); $('playLbl').textContent = on ? 'وقّف' : si > 0 ? 'كمّل' : 'اسمعها'; btn.setAttribute('aria-label', on ? 'إيقاف مؤقت' : 'استمع'); }
   function stop(done) {
     playing = false;
     if (active) active.pause();

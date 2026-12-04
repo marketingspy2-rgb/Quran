@@ -15,28 +15,35 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
 (async () => {
   // The app runs behind its own Worker, as it does online: built files from dist/, explanations kept in a test KV.
   const { startServer, memoryD1 } = await import('./worker-server.mjs');
-  const server = await startServer({ dir, env: { EDITOR_PIN: PIN, DB: await memoryD1() } });
+  const db = await memoryD1();
+  const server = await startServer({ dir, env: { EDITOR_PIN: PIN, DB: db } });
   const base = server.url;
   const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
-  const ctx = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 2 });
+  const ctx = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 2, permissions: ['clipboard-read', 'clipboard-write'] });
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 
-  // First run: onboarding
+  // First visit: no welcome slides. The app opens on the first story, and one quiet line says where the visitor is.
   await page.goto(base);
-  await page.waitForSelector('#start:not([hidden])');
+  await page.waitForSelector('#rBody p');
+  assert.ok(page.url().endsWith('#an-nas'), 'a first visit opens on the first story: ' + page.url());
+  assert.strictEqual(await page.textContent('#rTitle'), 'الناس');
+  assert.ok(await page.isVisible('#hi'), 'the welcome line sits above the story');
+  assert.ok(!(await page.$('#start')), 'the welcome slides are gone');
+  assert.strictEqual(await page.evaluate(() => document.documentElement.dataset.boot), undefined, 'the app has taken the page over');
   await page.evaluate(() => document.fonts.ready);
-  await shot(page, '1-welcome');
-  await page.click('#onbSkip');
+  await shot(page, '1-first-visit');
 
-  // Home: starts with الناس
+  // Home, before anything is read: one story to start with, a way to browse, and the doors. Nothing else yet.
+  await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
   await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الناس');
-  // a new reader gets the seven-day path instead of shelves
-  assert.strictEqual(await page.$$eval('#shelves .path7-l li', l => l.length), 7, 'the seven-day path');
+  assert.strictEqual(await page.$$eval('#shelves > *, #rhHome > *, #rhNeed > *', l => l.length), 0, 'a short home for a first visit');
+  assert.ok(await page.isHidden('#tdHome'), 'no daily reflection card yet');
   assert.ok(await page.$('#home .home-more a[href="#sections"]'), 'one link to the sections');
+  assert.ok(await page.isVisible('#home .home-more a[href="#kids"]'), 'and a door to ركن الصغار');
   await shot(page, '2-home');
 
   // Library lists every story, search works
@@ -47,6 +54,12 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 114, 'every surah in the library');
   await page.fill('#q', 'فجر');
   assert.strictEqual(await page.$$eval('#grid .card', l => l.length), 1, 'search finds الفجر');
+  // the word in front of a name, a surah's other name, and a famous passage
+  const firstHit = async q => { await page.fill('#q', q); return page.$eval('#grid .card', a => a.getAttribute('href')).catch(() => ''); };
+  assert.strictEqual(await firstHit('سورة الضحى'), '#ad-duha', '«سورة الضحى» finds الضحى');
+  assert.strictEqual(await firstHit('تبارك'), '#al-mulk', 'تبارك is الملك');
+  assert.match(await firstHit('عم يتساءلون'), /^#an-naba/, 'عمّ is النبأ');
+  assert.strictEqual(await firstHit('آية الكرسي'), '#al-baqarah-10', 'آية الكرسي opens the episode that tells it');
   await page.fill('#q', '');
 
   // Story
@@ -59,6 +72,13 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
   await page.waitForFunction(() => document.getElementById('after').classList.contains('done'));
   await shot(page, '4-story-end');
+  assert.ok(await page.isHidden('#hi'), 'the welcome line is only for the first screen');
+  // the end of a story leads with its link, and offers a way back to the app (on an iPhone: the two steps to the home screen)
+  await page.click('#copyLink');
+  assert.strictEqual(await page.evaluate(() => navigator.clipboard.readText()), base + 's/an-nas', 'the story\'s own address is copied');
+  assert.ok(await page.isVisible('#keep ol'), 'the way-back card shows after a finished story');
+  await page.click('#keep .keep-x');
+  assert.ok(await page.isHidden('#keep'), 'and it can be closed');
   assert.strictEqual(await page.textContent('#aNextTitle'), 'الفلق');
   await page.click('#aNext');
   await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'الفلق');
@@ -67,6 +87,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.goto(base + '#home');
   await page.waitForSelector('#home:not([hidden])');
   await page.waitForFunction(() => document.querySelector('#hero .hero-t').textContent === 'الفلق');
+  // once a story is finished the rest of the home appears: a new reader gets the seven-day path instead of shelves
+  assert.strictEqual(await page.$$eval('#shelves .path7-l li', l => l.length), 7, 'the seven-day path');
   assert.strictEqual(await page.$$eval('#shelves .path7-l li.done', l => l.length), 2, 'الناس and الفلق are ticked on the path');
 
   // Journey shows every surah, الناس done
@@ -699,6 +721,8 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     // a story's button sits at its end (beside «شارك القصة»); other screens have it under the title
     const btn = r === 'al-fil' ? '#saveImgs' : '.cr-btn';
     await page.goto(base + '#' + r); await page.waitForSelector(r === 'al-fil' ? '#rBody p' : '.cr-btn');
+    // (the paragraph written for readers coming from قريش stays out for someone who has not read it)
+    if (r === 'al-fil') assert.strictEqual(await page.$eval('#rBody p.cond', el => el.hidden), true, 'the paragraph for readers of the story before is hidden');
     await page.click(btn); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
     const n = await page.locator('#crStrip img').count();
     assert.ok(n >= 3, r + ': carousel has its slides (' + n + ')');
@@ -779,7 +803,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await lp.fill('input[name=password]', 'wrong'); await lp.click('button');
   await lp.waitForSelector('.err');
   await lp.fill('input[name=password]', 'test-pass'); await lp.click('button');
-  await lp.waitForSelector('#start:not([hidden])');
+  await lp.waitForSelector('#rBody p');
   await lc.close(); locked.close();
 
   // From the Codex review (2026-12-01): keyboard, search and language fixes, on a desktop-sized screen too
@@ -801,7 +825,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     await dp.waitForURL(/\/en\/index\.html#ad-duha$/); await dp.waitForSelector('#rBody p');
     assert.strictEqual(await dp.evaluate(() => document.documentElement.lang), 'en');
     // "/en/" itself is the English edition
-    await dp.goto(base + '/en/'); await dp.waitForSelector('#home:not([hidden]), #start:not([hidden])');
+    await dp.goto(base + '/en/'); await dp.waitForSelector('#home:not([hidden]), #rBody p');
     assert.strictEqual(await dp.evaluate(() => document.documentElement.lang), 'en', '/en/ serves English');
     // English API calls reach the server and get JSON
     assert.strictEqual(await dp.evaluate(() => fetch('/api/notes').then(r => r.headers.get('Content-Type'))).then(t => /json/.test(t)), true);
@@ -818,6 +842,45 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   if (await page.$$eval('#rBody h2, #rBody h3', l => l.length) >= 3) {
     await page.click('#tocM summary');
     assert.ok(await page.$eval('#tocM a', a => a.offsetParent !== null), 'phone contents list opens');
+  }
+
+  // A story's own address, as a visitor who was sent the link (a real browser, so it is counted: no automation flag)
+  {
+    const vc = await browser.newContext({ ...devices['iPhone 13'] });
+    await vc.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));
+    const vp = await vc.newPage();
+    vp.on('pageerror', e => errors.push(e.message));
+    await vp.goto(base + 's/quraysh');
+    await vp.waitForSelector('#rBody p');
+    assert.strictEqual(vp.url(), base + '#quraysh', 'inside, the app keeps its own kind of address');
+    assert.strictEqual(await vp.textContent('#rTitle'), 'قريش');
+    assert.ok(await vp.isVisible('#hi'));
+    // the page itself carries the story's preview for WhatsApp and the others
+    const head = await vp.evaluate(() => fetch('/s/quraysh').then(r => r.text()).then(t => t.slice(0, 6000)));
+    assert.match(head, /property="og:title" content="قصة سورة قريش"/);
+    assert.match(head, /property="og:image" content="[^"]+\/og\/106\.jpg"/);
+    const counted = vp.waitForResponse(r => r.url().endsWith('/api/count') && /"done"/.test(r.request().postData() || ''));
+    await vp.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+    await vp.waitForFunction(() => document.getElementById('after').classList.contains('done'));
+    assert.strictEqual((await counted).status(), 204, 'the start and the finish are counted while the page is open');
+    // the next story (الفيل) has a paragraph for exactly this reader, who has just come from قريش
+    await vp.click('#aNext');
+    await vp.waitForFunction(() => document.getElementById('rTitle').textContent === 'الفيل');
+    await vp.waitForSelector('#rBody p.cond');
+    assert.strictEqual(await vp.$eval('#rBody p.cond', el => el.hidden), false, 'the paragraph for readers of the story before shows');
+    // ركن الصغار has its own address too
+    await vp.goto(base + 'kids'); await vp.waitForSelector('#kids .k-home');
+    assert.strictEqual(vp.url(), base + '#kids');
+    // the anonymous count: one new visitor who came in on a story, started it and finished it. Nothing names the device.
+    await vp.waitForTimeout(1200);
+    const rows = db.raw.prepare('SELECT ev, k, n FROM counts ORDER BY ev, k').all().map(r => `${r.ev} ${r.k} ${r.n}`);
+    assert.deepStrictEqual(rows, ['day new:story 1', 'done quraysh 1', 'read quraysh 1'], 'counted: ' + rows.join(', '));
+    assert.deepStrictEqual(await vp.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('qisas-count'))).sort()), ['f', 'l']);
+    assert.strictEqual((await vc.cookies()).length, 0, 'no cookie');
+    // #nocount takes a device out of the count
+    await vp.goto(base + '#nocount'); await vp.waitForSelector('#home:not([hidden])');
+    assert.strictEqual(await vp.evaluate(() => localStorage.getItem('qisas-nocount')), '1');
+    await vc.close();
   }
 
   const real = errors.filter(e => !/net::ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e));
