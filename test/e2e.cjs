@@ -591,11 +591,27 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
       await page.goto(base + '#khutuwat/m'); await page.waitForSelector('#extra .kh-m');
     }
   }
+  // الرد على الشبهات: the four steps, the questioner chips, an entry with the doubt, «فكّر» and «إذا سألك أحد», every doubt
+  if (extraIds.includes('shubuhat')) {
+    await page.goto(base + '#shubuhat'); await page.waitForSelector('#extra .sh-steps li');
+    const all = await page.$$eval('#extra .sh-card:not([hidden])', l => l.length);
+    if (await page.$('#extra .sh-pick button[data-w="nasrani"]')) { await page.click('#extra .sh-pick button[data-w="nasrani"]');
+      const some = await page.$$eval('#extra .sh-card:not([hidden])', l => l.length); assert.ok(some > 0 && some < all, 'a questioner chip narrows the shelves'); await page.click('#extra .sh-pick button[data-w=""]'); }
+    await shot(page, '41-shubuhat-home');
+    await page.click('#extra .sh-shelf[data-g="dakhil"] a.sh-card'); await page.waitForSelector('#extra .sh-qawl');
+    assert.ok(await page.$('#extra .sh-fakkir') && await page.$('#extra .sh-jawab'), 'an entry has «فكّر» and «إذا سألك أحد»');
+    await shot(page, '42-shubuhat-entry');
+    {
+      await page.goto(base + '#shubuhat/j'); await page.waitForSelector('#extra .sh-row');
+      await page.fill('#shQ', 'الصلاة'); await page.waitForTimeout(300);
+      assert.ok(await page.$$eval('#extra .sh-row', l => l.length) > 0, 'a word finds a doubt'); await shot(page, '43-shubuhat-jard');
+    }
+  }
   // من كل مثل: the count and the elements on the home, an entry with «الصورة والمعنى», the inventory by element and by surah
   if (extraIds.includes('mathal')) {
     await page.goto(base + '#mathal'); await page.waitForSelector('#extra .mt-card');
     if (await page.$('#extra .mt-els-grid a')) {
-      await shot(page, '41-mathal-home');
+      await shot(page, '44-mathal-home');
       await page.click('#extra .mt-els-grid a'); await page.waitForSelector('#extra .mt-v');
       assert.ok(await page.$$eval('#extra .mt-v', l => l.length) > 0, 'an element opens its parables');
       await page.goto(base + '#mathal/s/2'); await page.waitForSelector('#extra .mt-v');
@@ -603,7 +619,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     }
     await page.goto(base + '#mathal'); await page.waitForSelector('#extra .mt-card');
     await page.click('#extra .mt-card'); await page.waitForSelector('#extra .x-body');
-    if (await page.$('#extra .mt-tab')) await shot(page, '42-mathal-entry');
+    if (await page.$('#extra .mt-tab')) await shot(page, '45-mathal-entry');
     if (await page.$('#mtGo')) { await page.click('#mtGo'); await page.waitForTimeout(1500); assert.ok(await page.$eval('#mtCap', c => c.classList.contains('on')), 'the film plays with its caption'); }
   }
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }

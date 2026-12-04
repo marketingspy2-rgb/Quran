@@ -14,6 +14,8 @@
 //   show, hide or say «قريبًا», their order, hidden surahs, a home banner, and editing without the PIN. They are put into
 //   every index.html as it is served (var SITE_CFG=...), so the app opens already right. Story files of a hidden surah
 //   answer 404. A section or surah given an opening time opens by itself once it passes.
+// - Text corrections from the control panel («تعديل النصوص», KV "text-edits") are applied to a story or section file as it
+//   is served; any correction also renames the offline cache in sw.js so phones fetch the corrected files.
 // Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
 
 import { classApi } from './class.js';
@@ -70,6 +72,23 @@ async function tooMany(env, ip, fail) {
   const k = 'rl:' + ip, n = +(await env.APP.get(k) || 0);
   if (fail) await env.APP.put(k, String(n + 1), { expirationTtl: 900 });
   return n >= 5;
+}
+
+// Text corrections from the control panel (KV "text-edits", written by the admin Worker's /api/text/edits): each one replaces
+// the n-th `from` with `to` in one file as it is served, so a later deploy can't wipe it. Same rule as admin/worker.js applyEdits.
+const editsCache = new WeakMap();
+async function getEdits(env) {
+  const c = editsCache.get(env.APP);
+  if (c && Date.now() - c.at < 5000) return c.d;
+  let d = null; try { d = await env.APP.get('text-edits', { type: 'json', cacheTtl: 30 }); } catch (e) {}
+  d = d && d.files ? d.files : {};
+  editsCache.set(env.APP, { d, at: Date.now() });
+  return d;
+}
+function nthIndex(text, from, n) { let i = -1; for (let k = 0; k <= n; k++) { i = text.indexOf(from, i + 1); if (i < 0) return -1; } return i; }
+export function applyEdits(text, list) {
+  for (const e of list || []) { const i = nthIndex(text, e.from, e.n || 0); if (i >= 0) text = text.slice(0, i) + e.to + text.slice(i + e.from.length); }
+  return text;
 }
 
 async function getNotes(env) { return (await env.APP.get('notes', 'json')) || { notes: [] }; }
@@ -214,6 +233,17 @@ async function serveFile(req, env, path) {
   if (!value) return new Response('not found', { status: 404, headers: SEC });
   const type = (metadata && metadata.t) || 'application/octet-stream';
   let etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
+  const edits = await getEdits(env);
+  if (edits[key]) {
+    value = new TextEncoder().encode(applyEdits(new TextDecoder().decode(value), edits[key])).buffer;
+    etag = '"' + ((metadata && metadata.h) || '') + '-e' + fp(JSON.stringify(edits[key])) + '"';
+  }
+  // Any correction gives the offline copy a new name, so phones that keep stories offline fetch the corrected ones.
+  if (/(^|\/)sw\.js$/.test(key) && Object.keys(edits).length) {
+    const tag = fp(JSON.stringify(edits));
+    value = new TextEncoder().encode(new TextDecoder().decode(value).replace(/const CACHE = '([^']+)'/, (m, c) => `const CACHE = '${c}-e${tag}'`)).buffer;
+    etag = '"' + ((metadata && metadata.h) || '') + '-e' + tag + '"';
+  }
   if (/(^|\/)index\.html$/.test(key)) {
     // The settings go into the page itself; "<" is escaped so no text in them can close the script.
     const pub = JSON.stringify(publicSite(site));
