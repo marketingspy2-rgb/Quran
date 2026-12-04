@@ -161,9 +161,11 @@ function renderHome() {
   $('hello').textContent = hello();
   PLATFORM.banner($('siteBanner'));
   const sk = streak();
+  if (typeof NUJOOM !== 'undefined' && NUJOOM.pill($('streak'))) {} else {
   $('streak').className = 'streak' + (sk ? '' : ' off');
   $('streak').innerHTML = ICON.flame + (sk ? AR(sk) + (sk === 1 ? ' يوم' : sk === 2 ? ' يومين' : sk <= 10 ? ' أيام' : ' يوم') : '');
   $('streak').setAttribute('aria-label', sk ? 'رحلتي، ' + AR(sk) + ' أيام ورا بعض' : 'رحلتي');
+  }
 
   const up = nextUp();
   const hero = $('hero');
@@ -324,6 +326,7 @@ function renderJourney() {
   $('stats').innerHTML = doneS || totalMin || streak()
     ? `<div class="stat"><b>${AR(doneS)}</b><span>سورة خلصتها</span></div><div class="stat"><b>${AR(totalMin)}</b><span>دقيقة قراءة</span></div><div class="stat"><b>${AR(streak())}</b><span>أيام ورا بعض</span></div>`
     : `<p class="stats-new">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p><a class="btn primary stats-go" href="#${STORIES[0].slug}">ابدأ بأول قصة: ${STORIES[0].name}</a>`;
+  if (typeof NUJOOM !== 'undefined') NUJOOM.journey($('njJourney'));
   const up = nextUp();
   const curNum = up ? up.s.num : null;
   const W = $('path').clientWidth || 340, STEP = 112, TOP = 56;
@@ -398,6 +401,7 @@ async function openStory(s) {
   $('finishCard').hidden = pg && !lastPg;
   $('rhTake').hidden = pg && !lastPg;
   RIHLA.storyEnd($('rhTake'), pg ? eps[0] : s);
+  if (typeof NUJOOM !== 'undefined') NUJOOM.storyEnd($('njGift'), s);
   const nx = STORIES[s.i + 1], pv = pg && s.ep > 1 ? STORIES[s.i - 1] : null;
   $('aNext').hidden = !nx; $('aFinal').hidden = !!nx;
   $('aNext').classList.toggle('turn', pg && !lastPg);
@@ -517,6 +521,7 @@ function storySeries(s, url) {
 // «احفظها صور» (src/carousel.js): the story's own colours for its carousel.
 if (typeof CAROUSEL !== 'undefined') CAROUSEL.init({ toast: m => toast(m), num: () => view === 'read' && cur && bySlug[cur] ? bySlug[cur].num : null });
 if (HAS_SHARE) SHARE.init({
+  onShare: () => { if (typeof NUJOOM !== 'undefined') NUJOOM.shared(); },
   name: n => (SURAHS.find(g => g.num === n) || {}).name || String(n),
   toast: m => toast(m),
   context: node => {
@@ -574,6 +579,7 @@ function finish(s) {
     pgDoneText(s, eps);
     $('after').classList.add('done');
     confetti((ART[s.num] || { p: ['#E4572E'] }).p.concat(['#ffffff']));
+    if (typeof NUJOOM !== 'undefined') NUJOOM.after(s.slug);
     updateDock(); return;
   }
   const doneN = STORIES.filter(x => isDone(x.slug)).length;
@@ -581,6 +587,7 @@ function finish(s) {
   $('after').classList.add('done');
   confetti((ART[s.num] || { p: ['#E4572E'] }).p.concat(['#ffffff']));
   if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) try { navigator.vibrate(18); } catch (e) {}
+  if (typeof NUJOOM !== 'undefined') NUJOOM.after(s.slug);
   updateDock();
 }
 
@@ -1164,6 +1171,7 @@ $('onbSkip').onclick = finishOnb;
 const SECTIONS = [
   typeof Prophets !== 'undefined' && Prophets,
   typeof Kids !== 'undefined' && { views: Kids.views, route: Kids.route, show: (v, h) => Kids.show(v, h, { toast }), deep: Kids.deep },
+  typeof NUJOOM !== 'undefined' && { views: ['nujoom'], route: h => NUJOOM.owns(h) && 'nujoom', show: (v, h) => { if (v === 'nujoom') NUJOOM.show(h, { confetti, toast }); }, deep: () => false },
   { views: ['rihla'], route: h => RIHLA.owns(h) && 'rihla', show: (v, h) => { if (v === 'rihla') RIHLA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'rihla' && RIHLA.deep(h) },
   { views: ['teacher'], route: h => TEACHER.owns(h) && 'teacher', show: (v, h) => { if (v === 'teacher') TEACHER.show(h, { confetti, toast }); }, deep: (v, h) => v === 'teacher' && TEACHER.deep(h) },
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },

@@ -162,3 +162,175 @@
 .mt-els .x-h2{display:block}
 .mt-go .btn{white-space:nowrap}
 .mt-go .btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* The other films (src/mathal.js, film()): each beat adds a class b1, b2… to the scene's svg, and these rules move it. */
+#extra .mt-stage svg.mf{fill:#000;stroke:none;stroke-width:1}
+.mf.nt *{transition:none!important}
+.mt-stage.paused .mf *{animation-play-state:paused!important}
+.mf text{font-weight:700;font-size:16px;text-anchor:middle}
+.mf .stars{transition:opacity 2s}.mf .stars circle{fill:#fff;animation:mfTw 3s ease-in-out infinite alternate}
+.mf .flash{fill:#fff;opacity:0;transition:opacity .08s}.mf .flash.on{opacity:.7}
+.mf .fl{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0);transition:transform 1.6s cubic-bezier(.3,1.3,.5,1),opacity .5s}
+.mf .fl path{transform-box:fill-box;transform-origin:50% 100%;animation:mfFlick .5s ease-in-out infinite alternate}.mf .fl path+path{animation-duration:.37s}
+.mf .rain{opacity:0;transition:opacity 1s}.mf .rain line{stroke:rgba(205,220,240,.55);stroke-width:1.2;animation:mfFall .7s linear infinite}
+.mf .wind path{fill:none;stroke:rgba(255,255,255,.4);stroke-width:1.4;stroke-linecap:round;opacity:0;transition:opacity 1s;animation:mfWind 1.4s linear infinite}
+.mf .lbl text{fill:rgba(255,255,255,.88);opacity:0;transition:opacity 1s,transform 3s ease-in}
+@keyframes mfTw{from{opacity:.2}to{opacity:.9}}
+@keyframes mfFlick{to{transform:scale(1.06,1.14) skewX(3deg)}}
+@keyframes mfFall{to{transform:translate(-30px,540px)}}
+@keyframes mfWind{to{transform:translateX(640px)}}
+@keyframes mfRise{from{transform:translate(0,0) scale(.6);opacity:.55}to{transform:translate(16px,-130px) scale(2.6);opacity:0}}
+@keyframes mfBolt{0%{opacity:0}8%{opacity:1}18%{opacity:.1}28%{opacity:1}60%,100%{opacity:0}}
+@keyframes mfBolt2{0%{opacity:0}8%{opacity:1}18%{opacity:.1}28%{opacity:1}60%,100%{opacity:0}}
+@keyframes mfBolt3{0%{opacity:0}8%{opacity:1}18%{opacity:.1}28%{opacity:1}60%,100%{opacity:0}}
+
+/* الذي استوقد نارا */
+.mf-mustawqid-nar .dark{fill:#000;opacity:0;transition:opacity 2.4s}.mf-mustawqid-nar.b5 .dark{opacity:.55}.mf-mustawqid-nar.b5 .stars{opacity:.2}
+.mf-mustawqid-nar .glow,.mf-mustawqid-nar .seen,.mf-mustawqid-nar .fig{opacity:0;transition:opacity 1.6s}
+.mf-mustawqid-nar.b3 .glow,.mf-mustawqid-nar.b3 .seen,.mf-mustawqid-nar.b3 .fig{opacity:1}
+.mf-mustawqid-nar.b4 .glow,.mf-mustawqid-nar.b4 .seen{opacity:0;transition-duration:.5s}.mf-mustawqid-nar.b5 .fig{opacity:0}
+.mf-mustawqid-nar .dune{fill:#151827;transition:fill 1.4s}.mf-mustawqid-nar.b3 .dune{fill:#4a3220}.mf-mustawqid-nar.b4 .dune{fill:#151827;transition-duration:.6s}
+.mf-mustawqid-nar .wood{opacity:0;transition:opacity 1s}.mf-mustawqid-nar.b1 .wood{opacity:1}
+.mf-mustawqid-nar.b2 .fl{transform:scale(.35)}.mf-mustawqid-nar.b3 .fl{transform:scale(1)}.mf-mustawqid-nar.b4 .fl{transform:scale(0);opacity:0;transition-duration:.5s}
+.mf-mustawqid-nar .smoke circle{fill:rgba(190,190,205,.4);transform-box:fill-box;transform-origin:center;animation:mfRise 3.2s ease-out infinite}
+.mf-mustawqid-nar .smoke circle:nth-child(2){animation-delay:-1.1s}.mf-mustawqid-nar .smoke circle:nth-child(3){animation-delay:-2.2s}
+.mf-mustawqid-nar .smoke,.mf-mustawqid-nar .emb{opacity:0;transition:opacity 1s}.mf-mustawqid-nar.b4 .smoke,.mf-mustawqid-nar.b4 .emb{opacity:1}
+.mf-mustawqid-nar.b5 .smoke,.mf-mustawqid-nar.b5 .emb{opacity:0;transition-duration:4s}
+.mf-mustawqid-nar .emb circle{fill:#ff6a1a;animation:mfTw .9s ease-in-out infinite alternate}
+.mf-mustawqid-nar.b6 .lbl text{opacity:1}.mf-mustawqid-nar .lbl text:nth-child(2){transition-delay:.9s}.mf-mustawqid-nar .lbl text:nth-child(3){transition-delay:1.8s}
+
+/* أو كصيب من السماء */
+.mf-sayyib-matar .lit{fill:#a9bede;opacity:0;transition:opacity .6s}.mf-sayyib-matar.b4 .lit{opacity:.22}.mf-sayyib-matar.b5 .lit{opacity:0;transition-duration:.3s}
+.mf-sayyib-matar .gr{fill:#161b26}.mf-sayyib-matar .road{fill:none;stroke:#2c3442;stroke-width:6;stroke-linecap:round}
+.mf-sayyib-matar .clouds{opacity:0;transform:translateY(-40px);transition:opacity 1.6s,transform 2s}.mf-sayyib-matar.b1 .clouds{opacity:1;transform:none}
+.mf-sayyib-matar .clouds ellipse{fill:#1d2331;animation:mfDrift 9s ease-in-out infinite alternate}.mf-sayyib-matar .clouds ellipse:nth-child(2n){animation-duration:12s}
+@keyframes mfDrift{to{transform:translateX(18px)}}
+.mf-sayyib-matar.b1 .rain{opacity:1}.mf-sayyib-matar.b8 .rain{opacity:0;transition-duration:3s}
+.mf-sayyib-matar .bolt{fill:#fff6d0;opacity:0}.mf-sayyib-matar.b2 .bolt{animation:mfBolt 1.2s}.mf-sayyib-matar.b6 .bolt{animation:mfBolt2 1.3s}.mf-sayyib-matar.b7 .bolt{animation:mfBolt3 1.4s}
+.mf-sayyib-matar .trv{opacity:0;transition:opacity 1.4s,transform 3.6s ease-in-out}.mf-sayyib-matar.b3 .trv{opacity:1}
+.mf-sayyib-matar.b4 .trv{transform:translateX(80px)}.mf-sayyib-matar.b7 .trv{transform:translateX(96px)}
+.mf-sayyib-matar .t{fill:#030409}.mf-sayyib-matar .arms path{stroke:#030409;stroke-width:3;stroke-linecap:round;opacity:0;transition:opacity .4s}.mf-sayyib-matar.b6 .arms path{opacity:1}
+.mf-sayyib-matar .ring{fill:none;stroke:rgba(255,236,190,.55);stroke-width:1.5;stroke-dasharray:1170;stroke-dashoffset:1170;transition:stroke-dashoffset 3.6s ease}.mf-sayyib-matar.b8 .ring{stroke-dashoffset:0}
+
+/* كمثل حبة */
+.mf-habba-sanabil .sun{fill:#fff7dc}.mf-habba-sanabil .soil{fill:#7a5232}
+.mf-habba-sanabil .halo{opacity:0;transition:opacity 2s}.mf-habba-sanabil.b7 .halo{opacity:1}
+.mf-habba-sanabil .drops{opacity:0;transition:opacity .8s}.mf-habba-sanabil.b3 .drops{opacity:1}.mf-habba-sanabil.b4 .drops{opacity:0}
+.mf-habba-sanabil .drops line{stroke:#5a8ab8;stroke-width:2;stroke-linecap:round;animation:mfDrop .9s linear infinite}
+@keyframes mfDrop{to{transform:translateY(360px)}}
+.mf-habba-sanabil .seed{fill:#c99a3a;opacity:0;transition:opacity .8s,transform 1.8s cubic-bezier(.5,0,.8,.6)}.mf-habba-sanabil.b1 .seed{opacity:1}.mf-habba-sanabil.b2 .seed{transform:translateY(292px)}.mf-habba-sanabil.b4 .seed{opacity:0}
+.mf-habba-sanabil .sp{opacity:0;transition:opacity 1s}.mf-habba-sanabil.b3 .sp{opacity:1}.mf-habba-sanabil.b4 .sp{opacity:0}
+.mf-habba-sanabil .stalk{fill:none;stroke:#7a9a3a;stroke-width:4;stroke-linecap:round;stroke-dasharray:150;stroke-dashoffset:150;transition:stroke-dashoffset 2.4s ease}.mf-habba-sanabil.b4 .stalk{stroke-dashoffset:0}
+.mf-habba-sanabil .br{fill:none;stroke:#8aa040;stroke-width:2.2;stroke-dasharray:140;stroke-dashoffset:140;transition:stroke-dashoffset 1.6s ease calc(.8s + var(--i) * .12s)}.mf-habba-sanabil.b4 .br{stroke-dashoffset:0}
+.mf-habba-sanabil .ear{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0);transition:transform .9s cubic-bezier(.3,1.4,.5,1) calc(var(--i) * .26s)}.mf-habba-sanabil.b5 .ear{transform:scale(1)}
+.mf-habba-sanabil .g{fill:#d9a43c;transition:fill 1.4s}.mf-habba-sanabil.b6 .g{fill:#f2c75a}.mf-habba-sanabil.b7 .g{fill:#ffe08a}
+.mf-habba-sanabil .cnt text{font-size:46px;font-weight:800;fill:#5a3a16;opacity:0;transition:opacity .8s}
+.mf-habba-sanabil.b1 .c1{opacity:1}.mf-habba-sanabil.b5 .c1{opacity:0}.mf-habba-sanabil.b5 .c2{opacity:1}.mf-habba-sanabil.b6 .c2{opacity:0}.mf-habba-sanabil.b6 .c3{opacity:1}
+
+/* صفوان عليه تراب */
+.mf-safwan-turab .dim{fill:#1a2230;opacity:0;transition:opacity 1.5s}.mf-safwan-turab.b3 .dim{opacity:.35}.mf-safwan-turab.b5 .dim{opacity:0}
+.mf-safwan-turab .gr{fill:#6a5a44}.mf-safwan-turab .rock{fill:#8e9298}
+.mf-safwan-turab .shine{fill:none;stroke:#eef3f8;stroke-width:3;stroke-linecap:round;opacity:0;transition:opacity 1.4s}.mf-safwan-turab.b5 .shine{opacity:.85}
+.mf-safwan-turab .soil path{fill:#8a6a44}.mf-safwan-turab .soil{opacity:0;transition:opacity 1.2s}.mf-safwan-turab.b1 .soil{opacity:1}
+.mf-safwan-turab .soil path:not(:first-child){opacity:0}
+.mf-safwan-turab.b4 .soil path:first-child{opacity:0;transition:opacity 2.2s .6s}.mf-safwan-turab.b4 .soil path:not(:first-child){animation:mfChunk 1.8s cubic-bezier(.5,0,.8,.6) both}
+@keyframes mfChunk{from{opacity:1;transform:none}to{opacity:0;transform:translate(var(--dx),var(--dy))}}
+.mf-safwan-turab .spr path{fill:none;stroke:#6aa040;stroke-width:1.6;stroke-linecap:round}.mf-safwan-turab .spr{opacity:0;transition:opacity 1s}.mf-safwan-turab.b2 .spr{opacity:1}.mf-safwan-turab.b4 .spr{opacity:0;transition-duration:.8s}
+.mf-safwan-turab.b3 .rain{opacity:1}.mf-safwan-turab.b5 .rain{opacity:0}
+
+/* كرماد اشتدت به الريح */
+.mf-ramad-asif .gr{fill:#2a1e1a}
+.mf-ramad-asif .heap{fill:#8a8580;transform-box:fill-box;transform-origin:50% 100%;transform:scale(.15,.1);opacity:0;transition:transform 4s ease,opacity 1s}
+.mf-ramad-asif.b2 .heap{transform:scale(.7,.6);opacity:1}.mf-ramad-asif.b3 .heap{transform:scale(1)}.mf-ramad-asif.b5 .heap{transform:scale(.4,.3);transition-duration:5s}.mf-ramad-asif.b6 .heap{transform:scale(0);opacity:0;transition-duration:3s}
+.mf-ramad-asif .ash circle{fill:#b0aba5;opacity:0;transition:transform 3.2s cubic-bezier(.4,0,.6,1),opacity 3.2s}.mf-ramad-asif.b3 .ash circle{opacity:.9}.mf-ramad-asif.b5 .ash circle{transform:translate(var(--dx),var(--dy));opacity:0}
+.mf-ramad-asif.b1 .fl{transform:scale(1)}.mf-ramad-asif.b4 .fl{transform:scale(0);opacity:0;transition-duration:1.4s}
+.mf-ramad-asif .wood{opacity:0;transition:opacity 1s}.mf-ramad-asif.b1 .wood{opacity:1}.mf-ramad-asif.b4 .wood{opacity:0;transition-duration:3s}
+.mf-ramad-asif .lbl text{fill:#ffe3c4}.mf-ramad-asif.b3 .lbl text{opacity:1}.mf-ramad-asif.b5 .lbl text{transform:translate(var(--dx),var(--dy));opacity:0}
+.mf-ramad-asif.b5 .wind path{opacity:1}.mf-ramad-asif.b7 .wind path{opacity:0}
+
+/* كسراب بقيعة */
+.mf-sarab-qia .sun{fill:#fff6d8;transform-box:fill-box;transform-origin:center}.mf-sarab-qia.b2 .sun{animation:mfPulse 2.4s ease-in-out infinite alternate}
+@keyframes mfPulse{to{transform:scale(1.12)}}
+.mf-sarab-qia .dim{fill:#3a1e20;opacity:0;transition:opacity 3s}.mf-sarab-qia.b7 .dim{opacity:.4}
+.mf-sarab-qia .gr{fill:#e2b070}.mf-sarab-qia .hz{stroke:#c99050;stroke-width:1}
+.mf-sarab-qia .mir ellipse{fill:#7fc0ea;transform-box:fill-box;transform-origin:center;animation:mfShim 1.6s ease-in-out infinite alternate}
+@keyframes mfShim{from{opacity:.35;transform:scaleX(.92)}to{opacity:.9;transform:scaleX(1.06)}}
+.mf-sarab-qia .mir{opacity:0;transition:opacity 1.6s,transform 5s ease}.mf-sarab-qia.b3 .mir{opacity:1}.mf-sarab-qia.b5 .mir{transform:translateX(-40px)}.mf-sarab-qia.b6 .mir{opacity:0;transition-duration:1.2s}
+.mf-sarab-qia .crk path{fill:none;stroke:#a06a36;stroke-width:1.5}.mf-sarab-qia .crk{opacity:0;transition:opacity 1s}.mf-sarab-qia.b6 .crk{opacity:1}
+.mf-sarab-qia .trv{transform:translate(370px,306px);transition:transform 4.8s linear}.mf-sarab-qia.b4 .trv{transform:translate(270px,300px)}.mf-sarab-qia.b5 .trv{transform:translate(170px,294px)}.mf-sarab-qia.b6 .trv{transform:translate(120px,292px);transition-duration:2.4s}
+
+/* مثل نوره كمشكاة */
+.mf-nur-mishkat .wall{fill:#3a2e2a;transition:fill 2s}.mf-nur-mishkat.b7 .wall{fill:#5a4434}.mf-nur-mishkat .bricks path{stroke:#2a201c;stroke-width:1.2;fill:none}
+.mf-nur-mishkat .hole{fill:#120e14;transition:fill 2s}.mf-nur-mishkat.b7 .hole{fill:#3a2a1c}
+.mf-nur-mishkat .niche{transition:opacity 1.4s}.mf-nur-mishkat.b4 .niche{opacity:0}.mf-nur-mishkat.b5 .niche{opacity:1}
+.mf-nur-mishkat .olv{opacity:0;transition:opacity 1.4s}.mf-nur-mishkat.b4 .olv{opacity:1}.mf-nur-mishkat.b5 .olv{opacity:0}
+.mf-nur-mishkat .arc{transform:translate(380px,330px)}.mf-nur-mishkat.b4 .arc{animation:mfArc 5.6s ease-in-out forwards}.mf-nur-mishkat .arc .sun{fill:#ffe9a8}
+@keyframes mfArc{0%{transform:translate(380px,330px)}25%{transform:translate(300px,120px)}50%{transform:translate(200px,70px)}75%{transform:translate(100px,120px)}100%{transform:translate(20px,330px)}}
+.mf-nur-mishkat .lamp{fill:#8a5a34}.mf-nur-mishkat .wick{stroke:#2a1a10;stroke-width:2}
+.mf-nur-mishkat .oil{opacity:.35;transition:opacity 2s}.mf-nur-mishkat.b5 .oil{opacity:1}
+.mf-nur-mishkat .glass{fill:rgba(220,235,255,.06);stroke:rgba(230,240,255,.55);stroke-width:1.5;stroke-dasharray:280;stroke-dashoffset:280;opacity:0;transition:stroke-dashoffset 2s,opacity .6s,fill 1.4s}
+.mf-nur-mishkat.b2 .glass{opacity:1;stroke-dashoffset:0}.mf-nur-mishkat.b3 .glass{fill:rgba(230,240,255,.16);stroke:#fff}
+.mf-nur-mishkat .glint{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;opacity:0;transition:opacity 1s}.mf-nur-mishkat.b3 .glint{opacity:.9}
+.mf-nur-mishkat .spark path{stroke:#fff;stroke-width:1.6;stroke-linecap:round;opacity:0}.mf-nur-mishkat.b3 .spark path{animation:mfTw 1.2s ease-in-out infinite alternate}
+.mf-nur-mishkat .fl{transform:scale(0)}.mf-nur-mishkat.b6 .fl{transform:scale(1)}
+.mf-nur-mishkat .g1,.mf-nur-mishkat .g2{opacity:0;transition:opacity 2.4s}.mf-nur-mishkat.b5 .g1{opacity:.25}.mf-nur-mishkat.b6 .g1{opacity:1}.mf-nur-mishkat.b7 .g2{opacity:1}
+
+/* كلمة طيبة كشجرة طيبة */
+.mf-m14-24 .nite{fill:#0c1630;opacity:0}.mf-m14-24.b5 .nite{animation:mfDay 2.6s ease-in-out 2 alternate}
+@keyframes mfDay{to{opacity:.55}}
+.mf-m14-24 .gr{fill:#8a6a44}.mf-m14-24 .grl{stroke:#6a4a2a;stroke-width:2}
+.mf-m14-24 .roots path{fill:none;stroke:#5a3a1e;stroke-width:3;stroke-linecap:round;stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 2.6s ease}.mf-m14-24.b2 .roots path{stroke-dashoffset:0}
+.mf-m14-24 .trunk{fill:none;stroke:#7a5a3a;stroke-width:12;stroke-linecap:round;stroke-dasharray:210;stroke-dashoffset:210;transition:stroke-dashoffset 3s ease}.mf-m14-24.b1 .trunk{stroke-dashoffset:190}.mf-m14-24.b3 .trunk{stroke-dashoffset:0}
+.mf-m14-24 .rings path{fill:none;stroke:#5a4028;stroke-width:1.4;opacity:0;transition:opacity 1s 2s}.mf-m14-24.b3 .rings path{opacity:.8}
+.mf-m14-24 .crown{transform:scale(0);transition:transform 1.6s cubic-bezier(.3,1.3,.5,1) 2.2s}.mf-m14-24.b3 .crown{transform:scale(1)}
+.mf-m14-24 .crown path{fill:#4a7a34}.mf-m14-24 .crown>g{animation:mfSway 3s ease-in-out infinite alternate}.mf-m14-24.b6 .crown>g{animation:mfSway2 .7s ease-in-out infinite alternate}.mf-m14-24.b7 .crown>g{animation:mfSway 3s ease-in-out infinite alternate}
+@keyframes mfSway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@keyframes mfSway2{from{transform:rotate(-7deg)}to{transform:rotate(6deg)}}
+.mf-m14-24 .dates circle{fill:#9a4a1a;opacity:0;transition:opacity .8s}.mf-m14-24.b5 .dates circle{opacity:1}
+.mf-m14-24 .dates circle:nth-child(2n){transition-delay:.6s}.mf-m14-24 .dates circle:nth-child(3n){transition-delay:1.2s}
+.mf-m14-24.b6 .wind path{opacity:1}.mf-m14-24.b7 .wind path{opacity:0}
+
+/* مثل الحياة الدنيا */
+.mf-m18-45 .dry{fill:#c9a050;opacity:0;transition:opacity 2s}.mf-m18-45.b4 .dry{opacity:.3}
+.mf-m18-45 .cloud ellipse{fill:#7f93a4}.mf-m18-45 .cloud{opacity:0;transition:opacity 1.2s}.mf-m18-45.b1 .cloud{opacity:1}.mf-m18-45.b2 .cloud{opacity:0;transition-duration:3s}
+.mf-m18-45.b1 .rain{opacity:1}.mf-m18-45.b2 .rain{opacity:0}
+.mf-m18-45 .gr{fill:#7a6040;transition:fill 2s}.mf-m18-45.b2 .gr{fill:#4a6a2a}.mf-m18-45.b4 .gr{fill:#9a7a48}
+.mf-m18-45 .pl path{fill:none;stroke:#5a9a3a;stroke-width:3;stroke-linecap:round;stroke-dasharray:80;stroke-dashoffset:80;transform-box:fill-box;transform-origin:center;transition:stroke-dashoffset 1.6s ease,stroke 2s,transform 3s cubic-bezier(.4,0,.6,1),opacity 3s}
+.mf-m18-45.b2 .pl path{stroke-dashoffset:0}.mf-m18-45.b3 .pl path{stroke:#3f8a2a}.mf-m18-45.b4 .pl path{stroke:#c9a35a}.mf-m18-45.b5 .pl path{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}
+.mf-m18-45 .flw circle{fill:#e86a8a;opacity:0;transition:opacity 1s,transform 3s,fill 2s}.mf-m18-45 .flw circle:nth-child(3n){fill:#f2c94a}.mf-m18-45 .flw circle:nth-child(3n+1){fill:#fff}
+.mf-m18-45.b3 .flw circle{opacity:1}.mf-m18-45.b4 .flw circle{fill:#8a6a3a;opacity:.7}.mf-m18-45.b5 .flw circle{transform:translate(var(--dx),var(--dy));opacity:0}
+.mf-m18-45 .baq circle{fill:#fff4c0;opacity:0;transition:opacity 1.2s calc(var(--i) * .3s),transform 3s ease}.mf-m18-45.b7 .baq circle{opacity:1;filter:drop-shadow(0 0 6px #ffe9a0)}.mf-m18-45.b8 .baq circle{transform:translateY(-60px)}
+.mf-m18-45.b5 .wind path{opacity:1}.mf-m18-45.b6 .wind path{opacity:0}
+
+/* لن يخلقوا ذبابا */
+.mf-dhubab .dim{fill:#000;opacity:0;transition:opacity 2s}.mf-dhubab.b6 .dim{opacity:.3}.mf-dhubab.b7 .dim{opacity:0}
+.mf-dhubab .gr{fill:#2a2430}
+.mf-dhubab .i rect{fill:#8a8478;transition:fill 2s}.mf-dhubab .i{opacity:0;transition:opacity 1.2s calc(var(--i) * .2s),transform 2.4s ease}.mf-dhubab.b1 .i{opacity:1}.mf-dhubab.b2 .i{transform:translateX(var(--x))}.mf-dhubab.b6 .i rect{fill:#5a5650}
+.mf-dhubab .tib{fill:#e8b84a;opacity:0;transform-box:fill-box;transform-origin:center;transition:opacity 1s,transform 1.6s}.mf-dhubab.b4 .tib{opacity:1}.mf-dhubab.b5 .tib{transform:scale(.3);opacity:.4}
+.mf-dhubab .out ellipse,.mf-dhubab .out circle{fill:none;stroke:rgba(255,255,255,.65);stroke-width:1.4;stroke-dasharray:4 4}
+.mf-dhubab .out{opacity:0;transition:opacity 1s}.mf-dhubab.b2 .out{opacity:1}.mf-dhubab.b3 .out{animation:mfFade 3s forwards}
+@keyframes mfFade{0%{opacity:1}20%{opacity:.3}30%{opacity:.9}100%{opacity:0}}
+.mf-dhubab .fly{transform:scale(1.5)}.mf-dhubab .fly ellipse,.mf-dhubab .fly circle{fill:#0d0d10}
+.mf-dhubab .fly .w{fill:rgba(225,232,255,.65);transform-box:fill-box;transform-origin:center;animation:mfWing .06s linear infinite alternate}
+@keyframes mfWing{to{transform:scaleY(.3)}}
+.mf-dhubab .flyA{transform:translate(200px,150px);animation:mfBuzz 4s ease-in-out infinite}
+@keyframes mfBuzz{0%,100%{transform:translate(130px,120px)}25%{transform:translate(260px,80px)}50%{transform:translate(300px,170px)}75%{transform:translate(170px,190px)}}
+.mf-dhubab.b4 .flyA{animation:none;transform:translate(200px,206px);transition:transform 2s ease}.mf-dhubab.b5 .flyA{transform:translate(470px,-40px);transition:transform 3s ease-in}
+
+/* كمثل الحمار يحمل أسفارا */
+.mf-himar-asfar .sun{fill:#fff1cc}.mf-himar-asfar .gr{fill:#b88a58}.mf-himar-asfar .road path{stroke:#e8c898;stroke-width:3;stroke-linecap:round}
+.mf-himar-asfar .road{animation:mfRoad 1.6s linear infinite;animation-play-state:paused}.mf-himar-asfar.b1 .road{animation-play-state:running}
+@keyframes mfRoad{to{transform:translateX(-60px)}}
+.mf-himar-asfar .body{fill:#6a5a50}.mf-himar-asfar .tail{fill:none;stroke:#6a5a50;stroke-width:3;stroke-linecap:round}
+.mf-himar-asfar .legs path{stroke:#5a4a40;stroke-width:7;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 0}
+.mf-himar-asfar.b1 .legs .l1{animation:mfLeg .8s ease-in-out infinite alternate}.mf-himar-asfar.b1 .legs .l2{animation:mfLeg .8s ease-in-out infinite alternate-reverse}
+.mf-himar-asfar.b3 .legs path{animation-duration:1.2s}
+@keyframes mfLeg{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.mf-himar-asfar.b1 .bob{animation:mfBob .4s ease-in-out infinite alternate}.mf-himar-asfar.b3 .bob{animation-duration:.6s}
+@keyframes mfBob{to{transform:translateY(-3px)}}
+.mf-himar-asfar .don{transition:transform 5s ease-in}.mf-himar-asfar.b6 .don{transform:translateX(320px)}
+.mf-himar-asfar .bk{opacity:0;transform:translateY(-30px);transition:opacity .5s calc(var(--i) * .42s + .3s),transform .5s calc(var(--i) * .42s + .3s)}.mf-himar-asfar.b2 .bk{opacity:1;transform:none}
+.mf-himar-asfar .open{opacity:0;transform:translateY(20px);transition:opacity 1s,transform 1.6s}.mf-himar-asfar.b4 .open{opacity:1;transform:none;filter:drop-shadow(0 0 8px #ffe7a0)}
+.mf-himar-asfar .open path{fill:#f6efd8;stroke:#c9b88a}.mf-himar-asfar .open .ln{fill:none;stroke:#d9a43c;stroke-width:1.4}
+
+@media (prefers-reduced-motion:reduce){.mf,.mf *{animation:none!important;transition:none!important}}

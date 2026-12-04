@@ -38,7 +38,7 @@ function hasStories(r, k) { const d = path.join(r, `content-${k}/stories`); retu
 // src files (code): the English edition gets them with their Arabic texts swapped.
 // Modules the English edition gets only once their UI is translated (i18n/en/<module>.js.json exists). Until then
 // rihla and teacher are replaced by the stand-ins in i18n/en/stub-<module>.js, and the others are left out.
-const OPT_MODS = ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'isr', 'rihla', 'teacher', 'classroom', 'kids', 'hawiya', 'share', 'carousel'];
+const OPT_MODS = ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'isr', 'rihla', 'nujoom', 'teacher', 'classroom', 'kids', 'hawiya', 'share', 'carousel'];
 const enOn = m => !EN || fs.existsSync(path.join(root, 'i18n/en', m + '.js.json'));
 const stub = m => { const f = path.join(root, 'i18n/en', `stub-${m}.js`); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') + '\n' : ''; };
 const rd = p => { const t = fs.readFileSync(path.join(root, p), 'utf8'); return EN && p.startsWith('src/') ? translateSource(root, p.slice(4), t, LANG) : t; };
@@ -279,7 +279,7 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'isr', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'isr', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];

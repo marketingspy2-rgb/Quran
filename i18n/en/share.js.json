@@ -104,8 +104,8 @@
 "  const msg = specs.length > 1 ? `${specs.length} pictures ready` : 'Your picture is ready';"
 ],
 [
-"      try { await navigator.share({ files: fs }); } catch (e) { if (e && e.name !== 'AbortError') cfg.toast('ما انفتحت المشاركة. جرّب «احفظ بالصور».'); }",
-"      try { await navigator.share({ files: fs }); } catch (e) { if (e && e.name !== 'AbortError') cfg.toast('Sharing didn’t open. Try “Save to photos”.'); }"
+"      try { await navigator.share({ files: fs }); } catch (e) { ok = false; if (e && e.name !== 'AbortError') cfg.toast('ما انفتحت المشاركة. جرّب «احفظ بالصور».'); }",
+"      try { await navigator.share({ files: fs }); } catch (e) { ok = false; if (e && e.name !== 'AbortError') cfg.toast('Sharing didn’t open. Try “Save to photos”.'); }"
 ],
 [
 "    cfg.toast(how === 'save' ? msg + ' ونزلت عندك' : msg + ' ونزلت عندك، انشرها من الصور');\n  } catch (e) { cfg.toast('ما قدرنا نجهز الصورة. جرّب مرة ثانية.'); }",
