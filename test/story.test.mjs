@@ -91,11 +91,10 @@ test('newer story format: tagline in the title, headings, lists, notes, bold lab
 
 test('all real stories parse, in reading order from الناس back to الفاتحة', () => {
   const all = loadStories();
-  // 291 stories, with النمل's 5 episodes replaced by its 9 mushaf pages (377 to 385).
-  assert.strictEqual(all.length, 295);
-  const naml = all.filter(s => s.num === 27);
-  assert.deepStrictEqual(naml.map(s => s.pg), [377, 378, 379, 380, 381, 382, 383, 384, 385]);
-  assert.deepStrictEqual(naml.map(s => s.ep), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  // 291 surah stories; the mushaf pages are a second way of reading beside them (loadPages), never in this list.
+  assert.strictEqual(all.length, 291);
+  assert.ok(all.every(s => !s.pg));
+  assert.deepStrictEqual(all.filter(s => s.num === 27).map(s => s.ep), [1, 2, 3, 4, 5]);
   assert.strictEqual(new Set(all.map(s => s.num)).size, 114);
   assert.strictEqual(all[0].name, 'الناس');
   assert.strictEqual(all.at(-2).title, 'البقرة: الحلقة الثانية عشرة');
@@ -105,6 +104,23 @@ test('all real stories parse, in reading order from الناس back to الفا�
     assert.ok(s.sub, s.file + ' has a subtitle');
     assert.ok(s.sources.length > 0, s.file + ' has sources');
   }
+});
+
+test('«مع المصحف»: every mushaf page from 1 to 604 once, in order, with its juz and the surahs inside it', async () => {
+  const { loadPages } = await import('../scripts/build.mjs');
+  const pages = loadPages();
+  assert.deepStrictEqual(pages.map(p => p.pg), Array.from({ length: 604 }, (_, i) => i + 1));
+  const stories = new Set(loadStories().map(s => s.slug));
+  assert.ok(pages.every(p => !stories.has(p.slug)), 'a page slug never clashes with a story slug');
+  // every surah begins on some page, or sits inside one opened by another surah
+  const nums = new Set(pages.flatMap(p => [p.num, ...(p.also || []).map(a => a.num)]));
+  assert.strictEqual(nums.size, 114);
+  const by = Object.fromEntries(pages.map(p => [p.pg, p]));
+  assert.deepStrictEqual(by[589].also.map(a => a.name), ['الانشقاق']);
+  assert.deepStrictEqual(by[604].also.map(a => a.name), ['الفلق', 'الناس']);
+  assert.strictEqual(by[604].name, 'الإخلاص');
+  // the juz is the page's own: البقرة runs over juz 1 to 3
+  assert.deepStrictEqual([by[21].pjuz, by[22].pjuz, by[42].pjuz, by[582].pjuz, by[604].pjuz], [1, 2, 3, 30, 30]);
 });
 
 test('glossary marks a hard verse word once, and skips words the story already explains', () => {
@@ -174,7 +190,8 @@ test('illustrations sit after the paragraph they name, and a wrong anchor fails 
 
 test('every illustration in content/illustrations.json finds its story, file and paragraph', async () => {
   const { loadIllustrations } = await import('../scripts/build.mjs');
-  const art = loadIllustrations(loadStories());
+  const { loadPages } = await import('../scripts/build.mjs');
+  const art = loadIllustrations(loadStories().concat(loadPages()));
   assert.ok(Object.values(art).flat().length >= 1);
 });
 

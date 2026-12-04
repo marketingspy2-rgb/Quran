@@ -270,12 +270,16 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.strictEqual(JSON.parse(server.kv.map.get('notes').value).notes.length, 0);
   await page.click('#edLock');
 
-  // النمل reads with the mushaf: one screen per page, turned by swiping, the arrow keys or the page strip
+  // «مع المصحف»: the whole Quran page by page, beside the surah stories. One screen per mushaf page, turned by swiping,
+  // the arrow keys or the page strip (the pages of its juz).
   await page.goto(base + '#an-naml-p377');
   await page.waitForSelector('#read.pg #rBody:not(.loading)');
   assert.strictEqual(await page.textContent('#rTitle'), 'صفحة ٣٧٧');
   assert.strictEqual(await page.textContent('#rSub'), 'من الآية ١ إلى الآية ١٣');
-  assert.strictEqual(await page.$$eval('#pgBar .pgp', l => l.length), 9);
+  assert.match(await page.textContent('#rKicker'), /^سورة النمل · مع المصحف · الجزء ١٩$/);
+  assert.strictEqual(await page.$$eval('#pgBar .pgp', l => l.length), 20, 'juz 19 is pages 362 to 381');
+  assert.match(await page.textContent('#pgBar .pgbar-h'), /صفحات الجزء ١٩/);
+  assert.strictEqual(await page.getAttribute('#rChips .ms-alt', 'href'), '#an-naml-1', 'the surah story is one tap away');
   assert.strictEqual(await page.textContent('#pgBar .pgp.on'), '٣٧٧');
   assert.ok(await page.isVisible('#pgHint'), 'first page shows the swipe hint');
   assert.strictEqual(await page.textContent('#aNextTitle'), 'صفحة ٣٧٨');
@@ -303,16 +307,23 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await swipe(-160, 0);
   await page.waitForFunction(() => location.hash === '#an-naml-p378');
   await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٧٨' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
-  await page.click('#pgBar .pgp >> text=٣٨٥');
-  await page.waitForFunction(() => location.hash === '#an-naml-p385');
-  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٨٥' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
-  assert.ok(await page.isVisible('#finishCard'), 'last page shows the surah finish card');
-  assert.strictEqual(await page.textContent('#aDone'), 'وصلت لآخر سورة النمل', 'pages were skipped, so the surah is reached, not finished');
+  await page.click('#pgBar .pgp >> text=٣٨١');
+  await page.waitForFunction(() => location.hash === '#an-naml-p381');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٨١' && !document.getElementById('rBody').classList.contains('loading') && document.getElementById('rBody').textContent.length > 200);
+  assert.ok(await page.isVisible('#finishCard'), 'the last page of a juz shows the finish card');
+  assert.strictEqual(await page.textContent('#aDone'), 'وصلت لآخر الجزء ١٩', 'pages were skipped, so the juz is reached, not finished');
   assert.match(await page.textContent('#aDoneSub'), /شريط الصفحات/);
-  assert.match(await page.textContent('#aPrev'), /٣٨٤/);
+  assert.match(await page.textContent('#aPrev'), /٣٨٠/);
+  assert.strictEqual(await page.textContent('#aNextTitle'), 'صفحة ٣٨٢', 'the next juz is a page turn away');
   await page.waitForTimeout(800);
   await page.evaluate(() => document.getElementById('finishCard').scrollIntoView({ block: 'center' }));
-  await shot(page, '9-page-385-end');
+  await shot(page, '9-page-381-end');
+  // Turning carries on across surahs: the last page of النمل opens القصص
+  await page.goto(base + '#an-naml-p385');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٣٨٥' && !document.getElementById('rBody').classList.contains('loading'));
+  await page.keyboard.press('ArrowLeft');
+  await page.waitForFunction(() => location.hash === '#al-qasas-p386');
+  await page.waitForFunction(() => /^سورة القصص · مع المصحف · الجزء ٢٠$/.test(document.getElementById('rKicker').textContent));
   // Every verse of the surah is on exactly one of its pages
   const verses = [];
   for (let p = 377; p <= 385; p++) {
@@ -320,10 +331,34 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     verses.push((html.match(/<span class="v"[ >]/g) || []).length);
   }
   assert.strictEqual(verses.reduce((a, b) => a + b, 0) >= 98, true, 'all 93 verses of النمل plus 5 of القصص');
+  // The surah story itself is still there, in its episodes, and links to its first mushaf page
+  await page.goto(base + '#an-naml-1');
+  await page.waitForSelector('#read:not(.pg) #rBody:not(.loading)');
+  assert.strictEqual(await page.getAttribute('#rChips .ms-alt', 'href'), '#an-naml-p377');
+  assert.ok(await page.isHidden('#pgBar'));
   await page.goto(base + '#library');
+  await page.waitForSelector('#msLib .ms-door');
   await page.fill('#q', 'النمل');
-  await page.waitForFunction(() => /صفحات/.test(document.querySelector('#grid').textContent));
+  await page.waitForFunction(() => /حلقات/.test(document.querySelector('#grid').textContent));
+  assert.ok(await page.isHidden('#msLib'), 'the mushaf door steps aside while searching');
   await page.waitForSelector('#edPill', { state: 'hidden' });
+  // The mushaf screen: where you are, open any page, the 30 juz and the 114 surahs with their first page
+  await page.goto(base + '#mushaf');
+  await page.waitForSelector('#mushaf:not([hidden]) .ms-go');
+  assert.match(await page.textContent('.ms-go'), /كمّل من مكانك|الصفحة اللي بعدها/);
+  assert.strictEqual(await page.$$eval('.ms-j', l => l.length), 30);
+  assert.strictEqual(await page.$$eval('.ms-surahs a', l => l.length), 114);
+  assert.strictEqual(await page.getAttribute('.ms-surahs a >> nth=10', 'href'), '#yunus-p221', 'هود begins on page 221, at the end of يونس');
+  assert.strictEqual(await page.getAttribute('.ms-surahs a >> nth=113', 'href'), '#al-ikhlas-p604', 'الناس sits inside page 604');
+  await page.fill('#msPg', '٩٩٩'); await page.click('.ms-jump button');
+  assert.match(await page.textContent('#msErr'), /١ إلى ٦٠٤/);
+  await page.fill('#msPg', '٦٠٤'); await page.click('.ms-jump button');
+  await page.waitForFunction(() => location.hash === '#al-ikhlas-p604');
+  await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٦٠٤' && !document.getElementById('rBody').classList.contains('loading'));
+  assert.match(await page.textContent('#rKicker'), /^سورة الإخلاص والفلق والناس · مع المصحف · الجزء ٣٠$/);
+  assert.ok(await page.isVisible('#aFinal'));
+  assert.match(await page.textContent('#aFinal'), /صفحة ١/);
+  await shot(page, '9-mushaf-604');
   await reader.close();
 
   // Prophets section: its own tab, timeline, map, a story across the mushaf, verses pasted from the mushaf text

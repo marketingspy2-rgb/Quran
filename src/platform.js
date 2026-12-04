@@ -34,6 +34,10 @@ const hidSlugs = new Set();
 if (hidNums.size && typeof STORIES !== 'undefined' && STORIES.some(s => !hidNums.has(s.num))) {
   for (let i = STORIES.length - 1; i >= 0; i--) if (hidNums.has(STORIES[i].num)) { hidSlugs.add(STORIES[i].slug); STORIES.splice(i, 1); }
 }
+// «مع المصحف»: the mushaf pages filed under a hidden surah go too.
+if (hidNums.size && typeof MUSHAF !== 'undefined' && Array.isArray(MUSHAF)) {
+  for (let i = MUSHAF.length - 1; i >= 0; i--) if (hidNums.has(MUSHAF[i].num)) { hidSlugs.add(MUSHAF[i].slug); MUSHAF.splice(i, 1); }
+}
 
 // What a link points at, if it is closed: { kind: 'sec', id } or { kind: 'story' } or null.
 function blocked(h) {

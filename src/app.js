@@ -18,7 +18,14 @@ for (const s of STORIES) {
   if (!g) SURAHS.push(g = { num: s.num, name: s.name, juz: s.juz, eps: [] });
   g.eps.push(s);
 }
-const epsOf = s => SURAHS.find(g => g.num === s.num).eps;
+// «مع المصحف» (src/mushaf.js): every mushaf page is a story of its own (pg, m), read in mushaf order, page 1 to 604.
+// Its pages are grouped by juz, and turning a page carries on across surahs.
+const MS = typeof MUSHAF_UI !== 'undefined' ? MUSHAF_UI : null;
+const PAGES = MS ? MUSHAF : [];
+PAGES.forEach((s, i) => { s.i = i; bySlug[s.slug] = s; });
+const seqOf = s => s.m ? PAGES : STORIES;
+const turnable = (s, t) => !!t && (s.m ? !!t.m : t.num === s.num);
+const epsOf = s => s.m ? MS.juzOf(s) : SURAHS.find(g => g.num === s.num).eps;
 // A surah told page by page with the mushaf: each entry is one Madinah mushaf page.
 const epLabel = s => s.pg ? 'صفحة ' + AR(s.pg) : 'الحلقة ' + ORD[s.ep];
 const unitsLabel = (g, n) => (g.eps[0].pg ? (n <= 10 ? AR(n) + ' صفحات' : AR(n) + ' صفحة') : AR(n) + ' حلقات');
@@ -144,6 +151,7 @@ function shelf(title, desc, list) {
   return `<section class="shelf"><div class="shelf-h"><h2>${title}</h2></div>${desc ? `<p class="shelf-d">${desc}</p>` : '<p class="shelf-d"></p>'}<div class="row">${list.map(card).join('')}</div></section>`;
 }
 const firstOf = num => STORIES.find(x => x.num === num);
+if (MS) MS.init({ isDone, last: () => st.mlast, storyOf: firstOf });
 
 // ---------- the first seven days ----------
 // A new reader doesn't get every section at once: one small step a day, from short surahs to a prophet, a name of
@@ -180,6 +188,7 @@ function pathCard() {
 // The big picture at the top of a screen is what the reader sees first: load it now, ahead of the rest.
 const eager = el => { const i = el && el.querySelector('img.art'); if (i) { i.loading = 'eager'; i.fetchPriority = 'high'; } };
 function renderHome() {
+  if (MS) MS.door($('msHome'), 'home');
   $('hello').textContent = hello();
   PLATFORM.banner($('siteBanner'));
   const sk = streak();
@@ -320,6 +329,7 @@ function renderLibrary() {
     eps = EP_HITS.filter(x => hit(x[1]) >= 2 && fn(x[0]) && tf(x[0])).map(x => x[0]);
     if (eps.length) best = 6;
   }
+  if (MS) { $('msLib').hidden = !!(q.f || topic || filter !== 'all'); if (!$('msLib').hidden) MS.door($('msLib'), 'lib'); }
   const narrowed = !!(q.f || topic || filter !== 'all');
   const shown = narrowed || libAll ? list : list.slice(0, LIB_FIRST);
   let html = '', lastJ = null;
@@ -414,6 +424,7 @@ let cur = null, view = null, player = null, coverH = 0;
 
 // Reaching the last page is not the same as reading them all: say which, and point at the strip for the rest.
 function pgDoneText(s, eps) {
+  if (s.m) return MS.doneText(s, eps);
   const read = eps.filter(e => isDone(e.slug)).length, all = unitsLabel(SURAHS.find(g => g.num === s.num), eps.length);
   $('aDone').textContent = read === eps.length ? 'خلصت سورة ' + s.name : 'وصلت لآخر سورة ' + s.name;
   $('aDoneSub').textContent = read === eps.length ? `قريت صفحاتها كلها مع المصحف، ${all}` : `خلصت ${AR(read)} من ${all}، والباقي تلقاه في شريط الصفحات فوق`;
@@ -427,7 +438,8 @@ function cameFrom(s) {
 }
 let hintTimer;
 async function openStory(s) {
-  st.last = s.slug; save();
+  if (s.m) st.mlast = s.slug; else st.last = s.slug;
+  save();
   const p = prog(s.slug), resumeAt = p.done ? 0 : p.pos;
   const eps = epsOf(s);
   setInk(s);
@@ -459,11 +471,11 @@ async function openStory(s) {
   $('rhTake').hidden = pg && !lastPg;
   RIHLA.storyEnd($('rhTake'), pg ? eps[0] : s);
   if (typeof NUJOOM !== 'undefined') NUJOOM.storyEnd($('njGift'), s);
-  const nx = STORIES[s.i + 1], pv = pg && s.ep > 1 ? STORIES[s.i - 1] : null;
+  const nx = seqOf(s)[s.i + 1], pv = pg && turnable(s, seqOf(s)[s.i - 1]) ? seqOf(s)[s.i - 1] : null;
   $('aNext').hidden = !nx; $('aFinal').hidden = !!nx;
-  $('aNext').classList.toggle('turn', pg && !lastPg);
+  $('aNext').classList.toggle('turn', pg && turnable(s, nx));
   if (nx) {
-    const inSurah = pg && nx.num === s.num;
+    const inSurah = pg && turnable(s, nx);
     $('aNext').href = '#' + nx.slug; $('aNextArt').innerHTML = inSurah ? `<span class="next-pg">${AR(nx.pg)}</span>` : artSVG(nx.num);
     $('aNextK').textContent = inSurah ? 'قلّب الصفحة' : 'اللي بعدها';
     $('aNextTitle').textContent = inSurah ? 'صفحة ' + AR(nx.pg) : nx.title;
@@ -472,6 +484,7 @@ async function openStory(s) {
   $('aPrev').hidden = !pv;
   if (pv) { $('aPrev').href = '#' + pv.slug; $('aPrev').textContent = 'ارجع لصفحة ' + AR(pv.pg); }
   // The swipe hint shows on a mushaf page until the reader turns one; it steps aside after a few seconds so it never sits on the text.
+  if (s.m) MS.reader(s, eps); else if (MS) $('rChips').insertAdjacentHTML('beforeend', MS.storyLink(s));
   clearTimeout(hintTimer);
   $('pgHint').hidden = !(pg && !st.turned);
   if (!$('pgHint').hidden) hintTimer = setTimeout(() => { $('pgHint').hidden = true; }, 6000);
@@ -772,6 +785,7 @@ function renderPgBar(s, eps) {
   if (!s.pg) { bar.innerHTML = ''; return; }
   bar.innerHTML = `<div class="pgbar-h"><b>صفحات سورة ${s.name} في المصحف</b><span>${AR(eps[0].pg)} إلى ${AR(eps[eps.length - 1].pg)}</span></div>`
     + `<div class="pgbar-row">${eps.map(e => `<a class="pgp${e === s ? ' on' : ''}${isDone(e.slug) ? ' done' : ''}" href="#${e.slug}" data-slug="${e.slug}"${e === s ? ' aria-current="page"' : ''} aria-label="صفحة ${AR(e.pg)}${isDone(e.slug) ? '، قريتها' : ''}"><span>${AR(e.pg)}</span></a>`).join('')}</div>`;
+  if (s.m) MS.barHead(bar, s, eps);
   const on = bar.querySelector('.pgp.on');
   if (on) requestAnimationFrame(() => { const row = on.parentNode; row.scrollLeft = on.offsetLeft - row.clientWidth / 2 + on.offsetWidth / 2; });
 }
@@ -783,8 +797,8 @@ function turnTo(target, dir) {
 }
 function pageTurn(dir) {
   const s = bySlug[cur]; if (!s || !s.pg) return;
-  const t = STORIES[s.i + (dir === 'next' ? 1 : -1)];
-  if (t && t.num === s.num) turnTo(t, dir);
+  const t = seqOf(s)[s.i + (dir === 'next' ? 1 : -1)];
+  if (turnable(s, t)) turnTo(t, dir);
   else if (dir === 'next' && t) { $('after').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
 }
 $('pgBar').addEventListener('click', e => {
@@ -794,12 +808,12 @@ $('pgBar').addEventListener('click', e => {
   e.preventDefault(); turnTo(t, t.pg > s.pg ? 'next' : 'prev');
 });
 $('aNext').addEventListener('click', e => {
-  const s = bySlug[cur], t = s && STORIES[s.i + 1];
-  if (s && s.pg && t && t.num === s.num) { e.preventDefault(); turnTo(t, 'next'); }
+  const s = bySlug[cur], t = s && seqOf(s)[s.i + 1];
+  if (s && s.pg && turnable(s, t)) { e.preventDefault(); turnTo(t, 'next'); }
 });
 $('aPrev').addEventListener('click', e => {
-  const s = bySlug[cur], t = s && STORIES[s.i - 1];
-  if (s && s.pg && t && t.num === s.num) { e.preventDefault(); turnTo(t, 'prev'); }
+  const s = bySlug[cur], t = s && seqOf(s)[s.i - 1];
+  if (s && s.pg && turnable(s, t)) { e.preventDefault(); turnTo(t, 'prev'); }
 });
 addEventListener('keydown', e => {
   if (view !== 'read' || e.altKey || e.ctrlKey || e.metaKey || /INPUT|TEXTAREA/.test((e.target.tagName || ''))) return;
@@ -820,7 +834,7 @@ addEventListener('keydown', e => {
     const mx = e.touches[0].clientX - x0, my = e.touches[0].clientY - y0;
     if (horiz == null && (Math.abs(mx) > 14 || Math.abs(my) > 14)) horiz = Math.abs(mx) > Math.abs(my) * 1.4;
     if (!horiz) return;
-    const s = bySlug[cur], t = STORIES[s.i + (mx > 0 ? 1 : -1)], can = t && t.num === s.num;
+    const s = bySlug[cur], t = seqOf(s)[s.i + (mx > 0 ? 1 : -1)], can = turnable(s, t);
     dx = mx;
     if (!reduce) $('sheetBody').style.transform = `translateX(${(can ? mx * 0.28 : mx * 0.08).toFixed(1)}px)`;
   }, { passive: true });
@@ -1270,6 +1284,7 @@ const SECTIONS = [
   { views: ['rihla'], route: h => RIHLA.owns(h) && 'rihla', show: (v, h) => { if (v === 'rihla') RIHLA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'rihla' && RIHLA.deep(h) },
   { views: ['teacher'], route: h => TEACHER.owns(h) && 'teacher', show: (v, h) => { if (v === 'teacher') TEACHER.show(h, { confetti, toast }); }, deep: (v, h) => v === 'teacher' && TEACHER.deep(h) },
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
+  MS && { views: ['mushaf'], route: h => MS.owns(h) && 'mushaf', show: (v, h) => { if (v === 'mushaf') MS.show($('mushaf')); }, deep: () => false },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
@@ -1422,7 +1437,8 @@ function show() {
   if (byH[h] && v !== 'read') backToDoor(el, h);
   RIHLA.track(h);
   trackPath(h);
-  { const tab = v === 'sections' || (v !== 'site' && v !== 'soon' && SECTIONS.some(x => x.views.includes(v))) ? 'sections' : v;
+  // («مع المصحف» is the surah stories read another way: it belongs to the library tab)
+  { const tab = v === 'mushaf' ? 'library' : v === 'sections' || (v !== 'site' && v !== 'soon' && SECTIONS.some(x => x.views.includes(v))) ? 'sections' : v;
     document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab)); }
   if (SECTIONS.some(x => x.views.includes(v)) && !st.seen) { st.seen = true; save(); }
   applyEditing();
@@ -1495,7 +1511,7 @@ function keepCard(s) {
     <div class="keep-acts"><button class="btn primary small" type="button" data-keep="install">ثبّت التطبيق</button></div>`;
   else if (IOS) h = `<p class="keep-t">خلّ القصص قريبة منك</p><p class="keep-d">حطّ التطبيق على شاشة جوالك في خطوتين:</p>
     <ol><li>اضغط زر المشاركة ${share} في المتصفح.</li><li>اختر «إضافة إلى الشاشة الرئيسية».</li></ol>`;
-  else if (DESK) { const qr = qrSvg(storyUrl(STORIES[s.i + 1] ? STORIES[s.i + 1].slug : s.slug));
+  else if (DESK) { const qr = qrSvg(storyUrl(seqOf(s)[s.i + 1] ? seqOf(s)[s.i + 1].slug : s.slug));
     h = `<div class="keep-row">${qr ? `<div class="keep-qr">${qr}</div>` : ''}<div><p class="keep-t">كمّل على جوالك</p><p class="keep-d">${qr ? 'صوّر الرمز بكاميرا الجوال، وتفتح لك القصة اللي بعدها هناك. أو ' : ''}احفظ الصفحة في المفضلة عشان ترجع لها.</p></div></div>`; }
   else h = `<p class="keep-t">خلّ القصص قريبة منك</p><p class="keep-d">من قائمة المتصفح اختر «إضافة إلى الشاشة الرئيسية»، أو احفظ الصفحة في المفضلة عشان ترجع لها.</p>`;
   el.className = 'keep';
