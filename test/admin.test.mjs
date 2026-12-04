@@ -157,3 +157,60 @@ test('with «اللي ما اعتُمد يبقى مخفي» on, only approved se
   assert.strictEqual(rr.admin.gate, true);
   assert.deepStrictEqual(rr.site.surahs.hidden, [113]);
 });
+
+test('text corrections: kept apart from the file, served corrected, never inside a verse, and can be undone', async () => {
+  const { env, call } = await setup();
+  const story = '<p>قال <strong>النبي</strong> كلمة حلوه.</p>\n<p><span class="v">قُلْ هُوَ اللَّهُ أَحَدٌ</span> وهذي كلمة حلوه ثانية.</p>';
+  await env.APP.put('f:stories/al-ikhlas.html', story, { metadata: { t: 'text/html; charset=utf-8', h: 'h1' } });
+  await env.APP.put('f:extra/names.json', JSON.stringify({ items: [{ t: 'شرح فيه غلطه', v: ['قُلْ هُوَ اللَّهُ أَحَدٌ'] }] }), { metadata: { t: 'application/json', h: 'h2' } });
+  await env.APP.put('f:quran/112.json', '{"v":["x y"]}', { metadata: { t: 'application/json' } });
+  await env.APP.put('f:sw.js', "const CACHE = 'qisas-abc';", { metadata: { t: 'text/javascript', h: 'h3' } });
+  const files = await (await call('GET', '/api/text/files')).json();
+  assert.deepStrictEqual(files.files, ['extra/names.json', 'stories/al-ikhlas.html']); // never the mushaf or the shells
+  // the second «كلمة حلوه» (n = 1)
+  let r = await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'كلمة حلوه', to: 'كلمة حلوة', n: 1, was: 'كلمة حلوه ثانية', now: 'كلمة حلوة ثانية' });
+  assert.strictEqual(r.status, 200);
+  const e1 = (await r.json()).edit;
+  // inside the verse, into markup, a fully vowelled verse, outside the editable files: all refused
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'هُوَ اللَّهُ', to: 'هو الله' })).json()).error, 'verse');
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'قال', to: 'قال <b>x</b>' })).json()).error, 'markup');
+  assert.strictEqual((await call('POST', '/api/text/edits', { path: 'quran/112.json', from: 'x', to: 'z' })).status, 400);
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'extra/names.json', from: 'أَحَدٌ', to: 'احد' })).json()).error, 'verse');
+  assert.strictEqual((await (await call('POST', '/api/text/edits', { path: 'extra/names.json', from: 'غلطه', to: 'غلطة\\' })).json()).error, 'json-broken');
+  assert.strictEqual((await call('POST', '/api/text/edits', { path: 'stories/al-ikhlas.html', from: 'مو موجود', to: 'x' })).status, 409);
+  r = await call('POST', '/api/text/edits', { path: 'extra/names.json', from: 'فيه غلطه', to: 'فيه \\"غلطة\\"' });
+  assert.strictEqual(r.status, 200);
+  // the app serves the corrected text; the file in KV is untouched
+  const get = p => app.fetch(new Request('https://app.test/' + p), { APP: env.APP });
+  const html = await (await get('stories/al-ikhlas.html')).text();
+  assert.ok(html.includes('كلمة حلوه.') && html.includes('كلمة حلوة ثانية'));
+  assert.strictEqual(JSON.parse(await (await get('extra/names.json')).text()).items[0].t, 'شرح فيه "غلطة"');
+  assert.strictEqual(await env.APP.get('f:stories/al-ikhlas.html'), story);
+  // offline copies get a new name, so phones fetch the corrected files
+  const sw = await (await get('sw.js')).text();
+  assert.match(sw, /const CACHE = 'qisas-abc-e[a-z0-9]+'/);
+  // the deploy key can read them (for scripts/pull-panel-edits.mjs)
+  const pulled = await (await admin.fetch(new Request('https://a.test/__edits', { headers: { 'X-Deploy-Key': 'k'.repeat(20) } }), env)).json();
+  assert.deepStrictEqual(Object.keys(pulled.files).sort(), ['extra/names.json', 'stories/al-ikhlas.html']);
+  // undo
+  assert.strictEqual((await call('DELETE', '/api/text/edits/' + e1.id)).status, 200);
+  await new Promise(res => setTimeout(res, 5100)); // the app keeps the corrections for 5 seconds
+  assert.ok(!(await (await get('stories/al-ikhlas.html')).text()).includes('حلوة'));
+  assert.strictEqual(admin.applyEdits('a b a', [{ from: 'a', to: 'c', n: 1 }]), 'a b c');
+});
+
+test('panel corrections are copied into the repo content when found once', async () => {
+  const { pull, plainOf } = await import('../scripts/pull-panel-edits.mjs');
+  const fs = await import('node:fs'), os = await import('node:os'), path = await import('node:path');
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), 'pull-'));
+  fs.mkdirSync(path.join(d, 'stories')); fs.mkdirSync(path.join(d, 'extra'));
+  fs.writeFileSync(path.join(d, 'stories', '112.md'), 'قال النبي كلمة حلوه.\n\nكلمة حلوه ثانية. تكرار وتكرار.');
+  fs.writeFileSync(path.join(d, 'extra', 'names.json'), JSON.stringify({ t: 'شرح فيه غلطه' }));
+  const { out, text } = pull({
+    'stories/al-ikhlas.html': [{ from: 'كلمة حلوه ثانية', to: 'كلمة حلوة ثانية' }, { from: 'تكرار', to: 'مرة' }, { from: 'ما هو هنا', to: 'x' }],
+    'extra/names.json': [{ from: 'فيه غلطه', to: 'فيه \\"غلطة\\"' }] }, { ar: d });
+  assert.deepStrictEqual(out.map(x => x.status), ['applied', 'ambiguous', 'missing', 'applied']);
+  assert.ok(text.get(path.join(d, 'stories', '112.md')).includes('كلمة حلوه.\n\nكلمة حلوة ثانية.'));
+  assert.strictEqual(JSON.parse(text.get(path.join(d, 'extra', 'names.json'))).t, 'شرح فيه "غلطة"');
+  assert.strictEqual(plainOf('a &amp; b', false), 'a & b');
+});

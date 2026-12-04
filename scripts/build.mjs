@@ -427,6 +427,8 @@ export function catalog(appSrc, extraHub, stories) {
     at: new Date().toISOString(),
     doors: doors.map(([id, t, s, list]) => ({ id, t, s, sections: list.filter(h => hub.some(x => x.h === h)) })),
     sections: hub.map(x => ({ id: x.h, t: x.t, s: x.s })),
+    // every section file's own title (extra/<id>.json), for the panel's «تعديل النصوص»
+    extra: Object.fromEntries((extraHub || []).map(x => [x.id, x.t])),
     surahs: surahs.sort((a, b) => a.num - b.num),
   };
 }
