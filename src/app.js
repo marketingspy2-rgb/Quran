@@ -1206,7 +1206,7 @@ const DOORS = [
   ['yawm', 'عِش مع الآية كل يوم', 'آية لليوم، وآية لموقفك، وأسئلة كبيرة، وختمتك', ['tadabbur', 'mawqif', 'asila', 'khatma']],
   ['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ واختبر مفرداتك', ['lataif', 'wonders', 'khawatim', 'words', 'gharib']],
   ['rabb', 'اعرف ربك', 'أسماؤه الحسنى، ووعوده، ودعوات القرآن، والجنة والنار', ['asma', 'wuud', 'fadl', 'duas', 'akhira']],
-  ['ulum', 'موضوعات وعلوم', 'موضوعات القرآن وأخلاقه، وكيف نزل ووصلنا', ['mawdui', 'khutuwat', 'shubuhat', 'mathal', 'akhlaq', 'ulum']],
+  ['ulum', 'موضوعات وعلوم', 'موضوعات القرآن وأخلاقه، وكيف نزل ووصلنا', ['mawdui', 'khutuwat', 'shubuhat', 'mathal', 'insan', 'akhlaq', 'ulum']],
   ['sighar', 'للصغار والمعلمين', 'حكايات السور للأطفال، ودروس جاهزة للفصل', ['kids', 'teacher']],
 ];
 const byH = Object.fromEntries(HUB.map(x => [x.h, x]));
