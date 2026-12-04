@@ -1,0 +1,10 @@
+- [attribute] paragraphs 7 to 9 (*al-Samad*): Saheeh's "the Eternal Refuge" is used for the token; the two meanings (perfect in His attributes; the One all creation needs) and Ibn 'Abbas's list (Master, Forbearing, Rich, Knowing, each "perfect in") rendered literally.
+- [attribute] paragraph 6 (*ahad* vs *wahid*): "oneness is firmly fixed in Him, part of who He is" for «ثابتة فيه، من ذاته»; worth a check that "part of who He is" is acceptable for «من ذاته».
+- [aqidah] paragraph 11 (why He does not beget): Ibn 'Uthaymeen's two reasons translated as given ("a child is a part of its father and resembles him, and Allah has nothing that resembles Him").
+- [aqidah] paragraph 13 (the three groups): "the Jews who said 'Uzayr (Ezra) was the son of Allah" and "the Christians who said the Messiah was the son of Allah": translated faithfully as in the Arabic.
+- [ruling] paragraph 16 (equal to a third of the Qur'an in reward, but reciting it three times in prayer instead of Al-Fatihah is not enough): translated as is.
+- [hadith] paragraph 17 (the expedition leader): "Because it is the description of the Most Merciful, and I love to recite it" / "Tell him that Allah loves him."
+- [hadith] paragraph 3 and sources: "Tell us the lineage of your Lord" (al-Tirmidhi judged it *mursal*); I added a short gloss of *mursal* in the source line.
+- [arabic] paragraph 15 (the surah begins and ends with *ahad*): Saheeh renders the last *ahad* as "any", so I added "the word translated 'any' in the last ayah" to keep the point.
+- [arabic] paragraph 14 (*kufu'*): the Gulf expression «فلان كفو» has no English equivalent; rendered "like when we say in Arabic that someone is *kufu'*, a match".
+- [other] paragraph 4 and 17: «قل هو الله أحد» appears without tashkeel as the surah's name and in the story; rendered with the Saheeh token for 112:1.

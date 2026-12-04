@@ -1,0 +1,10 @@
+- [arabic] 23:1 *aflaha* is past tense ("have succeeded"); Saheeh "Certainly will the believers have succeeded": the point about the past tense explained with the "Saheeh renders it as" pattern.
+- [arabic] 23:15-16 emphasis (*inna* + *la-* on *la-mayyitun* vs *tub'athun* without *la-*): Saheeh has "indeed" in both; I named the *la-* briefly so the point survives.
+- [arabic] 23:4 *zakah* has two meanings in al-Sa'di (alms and self-purification): one clause added that the word also means purification.
+- [hadith] Mu'adh "Restrain this" (al-Tirmidhi, hasan sahih; al-Albani sahih): grading terms glossed.
+- [hadith] 'A'ishah "His character was the Qur'an": a report (athar), quoted by Ibn Kathir from al-Nasa'i: translated as is.
+- [ruling] al-Sa'di: a prayer without khushu' is valid but the reward is by what the heart takes in: translated as is.
+- [ruling] 23:6 "those their right hands possess" (slaves): Saheeh wording kept, no comment added (the Arabic has none).
+- [other] Embryo stages: the Arabic's editorial note on the forty-day periods and modern science kept.
+- [term] *khushu'* rendered with Saheeh "humbly submissive" and kept as *khushu'* in prose.
+- [other] Unmarked ayahs made tokens: 25:72, 26:107 (repeated for five prophets), 26:193, 95:4, 67:30, 24:35. "Hayya 'ala al-falah" is the call to prayer, not an ayah.

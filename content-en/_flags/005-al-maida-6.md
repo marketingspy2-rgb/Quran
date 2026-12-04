@@ -1,0 +1,14 @@
+- [ruling] 5:97 the Ka'bah "standing for the people"; al-Sa'di "by it their Islam is made complete, and through it their burdens of sin are laid down". Translated as is.
+- [ruling] 5:100 "lots of money from a forbidden source... doesn't make it good": translated as is.
+- [ruling] 5:101-102 forbidden questions; al-Sa'di's example of Muslims asking about their fathers being in Paradise or the Fire. Translated as is.
+- [ruling] 5:103-104 bahirah, sa'ibah, wasilah, ham: the Arabic's short descriptions (ear slit, set loose for the idols, male camel not ridden) kept; Saheeh token keeps the Arabic names.
+- [ruling] 5:105 enjoining right and forbidding wrong is not dropped by this ayah (al-Sa'di, Abu Bakr via Ibn Kathir); closing line "if they don't listen, it won't harm you". Translated as is.
+- [hadith] 5:105 "When people see wrongdoing and do not change it, Allah... is about to cover them all with His punishment": Abu Dawud, al-Tirmidhi, Ibn Majah, "graded sahih by al-Albani" as the Arabic says.
+- [ruling] 5:106-108 testimony at the bequest, two just witnesses, or two from outside when travelling, oath after the prayer; story of Tamim al-Dari and 'Adiyy ibn Badda'; the Arabic's editorial note on disagreement over a non-Muslim's testimony kept.
+- [aqidah] 5:110 "with My permission" four times: "so that no one says: Jesus did it by himself... Allah is the One who did it. And Jesus is a servant." Translated as is.
+- [aqidah] 5:112-115 the table spread: al-Sa'di says the disciples did not doubt Allah's power; whether it came down: two views, Isra'iliyyat left out; note kept. "Isra'iliyyat" glossed "(reports from the People of the Book)".
+- [aqidah] 5:117 *tawaffaytani* "You took me up" (Saheeh); the Arabic's note that the majority of Ahl al-Sunnah take it as being raised to heaven, Jesus alive and will come down, kept. Consistent with prophets/isa.md.
+- [hadith] 5:118 Abu Dharr (Ahmad, via Ibn Kathir): the Prophet repeating the ayah all night; intercession "will reach, if Allah wills, whoever does not associate anything with Allah"; note on Jasrah bint Dajajah kept.
+- [attribute] "Mighty and Majestic" (عز وجل) and "exalted is He" rendered as such; 5:116 "You know what is within myself, and I do not know what is within Yourself" (Saheeh).
+- [term] *qiyaman* "standing" explained; *wasiyyah* "bequest, a will"; juz' glossed once.
+- [other] Unmarked «» quotes made tokens: 5:83, 5:94 (intro), 6:116, 6:138, 5:1 (three places), 5:72 (Jesus in this world, "Episode 5"), 4:155, 6:101, 6:118, 6:59, 6:22, 6:25, 4:1, and all prose repeats of 5:97-120.

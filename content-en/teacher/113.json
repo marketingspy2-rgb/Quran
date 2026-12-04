@@ -1,0 +1,55 @@
+{
+ "s": 113,
+ "line": "A story about the morning that breaks out of the night",
+ "about": "Five ayahs that protect you from the harm you can't see: the night, magic, and envy.",
+ "hook": {
+  "q": "What are you most afraid of that you can't see?",
+  "tip": "Hear them out (the dark, the evil eye, people talking behind your back). Then say: this surah came down for exactly this fear."
+ },
+ "story": {
+  "text": [
+   "This surah is the sister of Surah An-Nas. It came down just before it, and the two are called \"the two surahs of refuge\". In An-Nas the enemy was inside you: a voice whispering in your chest. Al-Falaq turns to the other side: the evils that come at you from outside.",
+   "Al-falaq is the daybreak. The word comes from falaqa, to split, as if the morning splits the darkness of the night and comes out of it. So you take refuge in the very thing that is the opposite of your fear: the Lord of light, from the evil of the dark."
+  ],
+  "moment": "because a lot of harm happens at night",
+  "momentNote": "Ibn 'Ashur: it's as if you're saying, O Lord, You are the One who brings the morning out of the night every single day, so rescue me from the evil of the night.",
+  "tip": "Draw three circles on the board: the night, magic, and envy. Ask them: what do they have in common? (They're all hidden.)"
+ },
+ "ayat": [1, 5],
+ "words": [
+  { "w": "الفلق", "a": 1, "m": "the daybreak", "ex": "As if the morning splits the darkness of the night and comes out of it." },
+  { "w": "غاسق", "a": 3, "m": "the night when its darkness gets intense", "ex": "The time when evil hides." },
+  { "w": "وقب", "a": 3, "m": "it has come in", "ex": "The night when it comes in and covers everything." },
+  { "w": "النفاثات في العقد", "a": 4, "m": "sorcerers", "ex": "They tie a knot in a thread and blow on it." }
+ ],
+ "wordsSrc": "al-Sa'di, Ibn 'Uthaymeen and al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "Why \"when he envies\"?",
+  "body": "Ibn 'Uthaymeen says envious people are of two kinds: one whose chest gets tight at your blessing and who suffers inside but doesn't harm you, and one who acts, talks about you and works to ruin things for you. The harm happens \"when he envies\", meaning when he brings out what's in his heart and acts on it.",
+  "ask": "What's the difference between envy and wishing for the same blessing?",
+  "answer": "Wishing (ghibtah) is hoping to have the same as someone else while they keep theirs, and there's nothing wrong with it. Envy is wanting it taken away from them.",
+  "src": "Ibn 'Uthaymeen and Ibn 'Ashur"
+ },
+ "discuss": {
+  "q": "Why did the surah name three things in particular: the night, magic, and envy?",
+  "reveal": "Because they are all hidden: the night covers, magic is done in secret, and the envier could be one of the people closest to you without you knowing. It's harm you can't fight with your own hands, so you have no one but Allah.",
+  "kbar": "A question for adults: Ibn 'Uthaymeen says the daily words of remembrance are a strong fortress, but many people recite them with their hearts absent. How do we recite them meaning every word?",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "events": ["You take refuge in the Lord of daybreak", "from the evil of everything Allah created", "from the evil of the night when it comes in", "from the evil of sorcerers", "from the evil of an envier when he envies"],
+ "orderT": "Put the surah's ideas in order",
+ "close": {
+  "say": "The Lord who brings the morning out of the heart of the night every day is able to bring you out of any harm.",
+  "why": "Al-Biqa'i says the surah ends with envy because it is the most harmful of troubles. It began with the light that splits the dark, and ended with the most hidden evil in it.",
+  "ask": "Have you ever said {{113:1|I seek refuge in the Lord of daybreak}} and truly meant it?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Where does the word \"al-falaq\" come from?", "o": ["From falaqa, to split", "From falak, the orbit", "From qalaq, worry", "From falah, success"], "a": 0, "why": "As if the morning splits the darkness of the night and comes out of it." },
+  { "f": "fh", "q": "Ibn 'Uthaymeen says {{113:2|From the evil of that which He created}} includes something you wouldn't expect. What is it?", "o": ["The evil of your own self", "The evil of rain", "The evil of books", "The evil of food"], "a": 0, "why": "Your own self is the first thing included in \"that which He created\"." },
+  { "f": "fh", "q": "What do the sorcerers mentioned in the surah do?", "o": ["Write on paper", "Tie knots and blow on them", "Draw on walls", "Shout in the night"], "a": 1, "why": "They tie a knot in a thread, recite over it and blow, aiming at one particular person." },
+  { "f": "fh", "q": "The first crime ever committed on earth was caused by what?", "o": ["Hunger", "Envy", "Greed for land", "Fear"], "a": 1, "why": "Ibn 'Ashur: when one of Adam's two sons killed his brother, because Allah accepted his brother's offering and not his." },
+  { "f": "td", "q": "Why do we take refuge in \"the Lord of daybreak\" from the evil of the night?", "o": ["Because the morning is the opposite of the night, and Allah brings it out every day", "Because the night is long", "Because al-falaq is the name of a place", "For no reason"], "a": 0, "why": "You take refuge in exactly the thing that is the opposite of your fear." },
+  { "f": "td", "q": "When does the envier become dangerous?", "o": ["When he thinks", "\"When he envies\", meaning when he acts", "When he sleeps", "Always"], "a": 1, "why": "Ibn 'Uthaymeen: the harm happens when he brings out what's in his heart and acts." }
+ ],
+ "srcs": ["Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Ibn 'Uthaymeen", "al-Sa'di", "al-Tafsir al-Muyassar", "Ibn Kathir", "al-Biqa'i, Nazm al-Durar"]
+}

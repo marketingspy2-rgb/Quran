@@ -1,0 +1,13 @@
+- [aqidah] 107.body: al-Kawthar as abundant good including a river in Paradise; "the true nature of what is in Paradise, Allah knows best" kept.
+- [attribute] 111.body / 111.src.*: al-Muyassar's explanation of Ahad and al-Samad (alone in divinity, lordship, names and attributes) rendered literally.
+- [other] 111.body: al-Razi's twenty names given without chains; Ibn 'Ashur's caveat that they vary kept.
+- [other] 99.body / 99.src.1.q: al-'adiyat as horses (Ibn 'Abbas) or camels ('Ali, Ibn Mas'ud) both kept; al-Muyassar's "horses in jihad" kept.
+- [prophet] 109.body / 109.src.2.q: Al-Tawdi' as a hint to the Prophet's ﷺ death, attributed to Ibn Mas'ud via al-Alusi, as in the source.
+- [arabic] 97.body: al-Muyassar's paraphrase of 98:1 ("not leaving their disbelief") given in English with the Saheeh piece "were not to be parted [from misbelief]" as token.
+- [arabic] 103.body / 103.src.2.q: "leaves nothing and spares nothing" echoes 74:28 inside al-Razi's words; left as plain English, not tokened.
+- [arabic] 102.body: al-Biqa'i's pun on 'asr (time / pressing out) explained with the orange image from the Arabic.
+- [arabic] 113.body / 113.src.2.q: al-Biqa'i's derivations of nas from uns and naws kept as his view.
+- [names] 108.names.3 Al-Ikhlas, 106.names.3 Al-Din, 112.names.3 Al-Mu'awwidhatayn translated in their canonical units (shared ids left to the tool).
+- [other] 108.src.3.q: the Arabic excerpt ends mid-sentence ("...and the surah"); translated as the same fragment.
+- [term] 101.src.1.q: narrator is Sa'd ibn Abi Hilal as in the Arabic.
+- [source] 104.src.1.q: al-Biqa'i's "bi-ta'ammuli suratihi" ("by reflecting on its surah") may be a misprint for "qissatihi" ("its story"), which the body paraphrase uses; rendered literally as "its surah" (review j9).

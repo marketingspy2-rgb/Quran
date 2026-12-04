@@ -1,0 +1,7 @@
+- [other] People of Lot: al-Sa'di's "the indecency with males" and Saheeh 29:28-29 ("approach men") translated faithfully, no comment added.
+- [hadith] "Whoever's prayer does not stop him from immorality and wrongdoing, it only increases him in distance from Allah": given as the words of Ibn Mas'ud and Ibn 'Abbas, with the Arabic's remark that the version attributed to the Prophet ﷺ is not authentic; the explanation that this is no reason to stop praying kept.
+- [aqidah] Destruction of the nations (turning the city over, stones of baked clay, the four punishments linked by al-Sa'di to 'Ad, Salih's people, Qarun, Pharaoh) translated as is.
+- [term] *wali* / *awliya'*: Saheeh 29:41 "allies"; prose "takes Allah as his ally" to match. *Shirk* glossed.
+- [arabic] 29:31 Saheeh "the people of that Lot's city" kept exactly as Saheeh has it.
+- [other] Note: the Arabic says "the twentieth juz' ... after it the twenty-first juz' begins" at 29:45; translated as is.
+- [other] Unmarked ayah tokens added: 29:56 and 29:69 (preview of next episode).

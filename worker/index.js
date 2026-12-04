@@ -7,9 +7,27 @@
 //   Reading them is open to anyone who can open the app. Writing needs a short-lived token that
 //   POST /api/unlock hands out only for the right PIN (secret EDITOR_PIN). The PIN never reaches
 //   the browser's storage, only the token does.
-// Bindings: APP (KV). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
+// - Teacher accounts, kits and the virtual class: worker/class.js (D1 binding DB, optional).
+// - The «تواصل معنا» form: POST /api/contact keeps each message in KV ("msg:<time>-<id>"); they are read only on the
+//   admin Worker's /messages page and the control panel (no email).
+// - Platform settings (KV key "site"), written by the admin control panel (qisas-admin /api/control): which sections
+//   show, hide or say «قريبًا», their order, hidden surahs, a home banner, and editing without the PIN. They are put into
+//   every index.html as it is served (var SITE_CFG=...), so the app opens already right. Story files of a hidden surah
+//   answer 404. A section or surah given an opening time opens by itself once it passes.
+// - Text corrections from the control panel («تعديل النصوص», KV "text-edits") are applied to a story or section file as it
+//   is served; any correction also renames the offline cache in sw.js so phones fetch the corrected files.
+// - A story's own address, /s/<slug> (and /en/s/<slug>): the same app, served with that story's title, picture and first
+//   lines in the page (worker/page.js), so the link shows a real preview when it is sent and opens on the story itself.
+//   /kids (and /en/kids) does the same for ركن الصغار: its own title and picture in the preview.
+// - The anonymous count (worker/count.js, POST /api/count): daily totals only, no cookie, no visitor id, no address kept.
+// Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
 
-const enc = new TextEncoder();
+import { classApi } from './class.js';
+import { giftApi } from './gift.js';
+import { countApi } from './count.js';
+import { findBlock, storyBlock, sectionBlock, bootOf, inScript } from './page.js';
+
+const enc = new TextEncoder(), dec = new TextDecoder();
 const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 async function hmac(secret, msg) {
   const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
@@ -22,7 +40,10 @@ const pinDigits = v => asciiDigits(v).replace(/\D/g, '');
 function safeEq(a, b) { a = String(a); b = String(b); if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
 function cookie(req, name) { const m = (req.headers.get('Cookie') || '').match(new RegExp('(?:^|;\\s*)' + name + '=([^;]+)')); return m ? m[1] : ''; }
 const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
-const SEC = { 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer', 'X-Content-Type-Options': 'nosniff' };
+// The page may not be framed by another site, and no page may change the base URL or load plugins.
+// (A full script policy waits until the inline scripts move to their own files.)
+const SEC = { 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer', 'X-Content-Type-Options': 'nosniff',
+  'Content-Security-Policy': "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'", 'X-Frame-Options': 'DENY' };
 
 const TOKEN_HOURS = 12;
 const READER_COOKIE = 'qa_reader';
@@ -33,9 +54,20 @@ const GLOSS_ID = /^[a-z0-9_-]{2,40}$/;
 async function readerToken(env) { return hmac(env.APP_PASSWORD, 'qisas-reader-v1'); }
 async function editorToken(env, exp) { return exp + '.' + await hmac(env.EDITOR_PIN, 'qisas-editor-v1:' + exp); }
 // EDITING_OPEN=1 (a plain variable) drops the PIN: anyone past the reader password can edit. For while the content is still being revised.
-const editingOpen = env => env.EDITING_OPEN === '1';
+// The control panel can also open editing (site.editOpen) without touching the Worker's variables.
+// Settings are read at most every few seconds per Worker instance (KV itself may take up to a minute to show a new value everywhere).
+const siteCache = new WeakMap();
+async function getSite(env) {
+  const c = siteCache.get(env.APP);
+  if (c && Date.now() - c.at < 5000) return c.s;
+  let s = null; try { s = await env.APP.get('site', { type: 'json', cacheTtl: 30 }); } catch (e) {}
+  s = s && typeof s === 'object' ? s : {};
+  siteCache.set(env.APP, { s, at: Date.now() });
+  return s;
+}
+const editingOpen = async env => env.EDITING_OPEN === '1' || !!(await getSite(env)).editOpen;
 async function editorOk(req, env) {
-  if (editingOpen(env)) return true;
+  if (await editingOpen(env)) return true;
   const t = (req.headers.get('Authorization') || '').replace(/^Bearer\s+/, '');
   const [exp] = t.split('.');
   if (!env.EDITOR_PIN || !/^\d{10,}$/.test(exp || '') || +exp < Date.now()) return false;
@@ -47,6 +79,23 @@ async function tooMany(env, ip, fail) {
   const k = 'rl:' + ip, n = +(await env.APP.get(k) || 0);
   if (fail) await env.APP.put(k, String(n + 1), { expirationTtl: 900 });
   return n >= 5;
+}
+
+// Text corrections from the control panel (KV "text-edits", written by the admin Worker's /api/text/edits): each one replaces
+// the n-th `from` with `to` in one file as it is served, so a later deploy can't wipe it. Same rule as admin/worker.js applyEdits.
+const editsCache = new WeakMap();
+async function getEdits(env) {
+  const c = editsCache.get(env.APP);
+  if (c && Date.now() - c.at < 5000) return c.d;
+  let d = null; try { d = await env.APP.get('text-edits', { type: 'json', cacheTtl: 30 }); } catch (e) {}
+  d = d && d.files ? d.files : {};
+  editsCache.set(env.APP, { d, at: Date.now() });
+  return d;
+}
+function nthIndex(text, from, n) { let i = -1; for (let k = 0; k <= n; k++) { i = text.indexOf(from, i + 1); if (i < 0) return -1; } return i; }
+export function applyEdits(text, list) {
+  for (const e of list || []) { const i = nthIndex(text, e.from, e.n || 0); if (i >= 0) text = text.slice(0, i) + e.to + text.slice(i + e.from.length); }
+  return text;
 }
 
 async function getNotes(env) { return (await env.APP.get('notes', 'json')) || { notes: [] }; }
@@ -67,9 +116,29 @@ function cleanNote(id, b) {
   return n;
 }
 
+// What the app may see of the settings (the panel keeps its own notes elsewhere).
+const due = (at, now) => typeof at === 'string' && !isNaN(Date.parse(at)) && Date.parse(at) <= now;
+function effective(s, now = Date.now()) {
+  s = s || {};
+  const sections = {};
+  for (const [id, x] of Object.entries(s.sections || {})) if (x && (x.s === 'off' || x.s === 'soon') && !due(x.at, now)) sections[id] = { s: x.s, ...(x.d ? { d: x.d } : {}) };
+  const su = s.surahs || {}, at = su.at || {};
+  const hidden = (su.hidden || []).filter(n => !due(at[n], now));
+  const slugs = hidden.flatMap(n => (su.slugs && su.slugs[n]) || []);
+  return { sections, hidden, slugs };
+}
+function publicSite(s) {
+  const { doors, order, banner, v } = s || {};
+  const e = effective(s);
+  return { v: v || 0, sections: e.sections, doors: doors || [], order: order || [], surahs: { hidden: e.hidden }, banner: banner || null };
+}
+// A short fingerprint of what the page will carry (it changes when a scheduled opening passes, not only on saves).
+const fp = t => { let h = 2166136261; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619); return (h >>> 0).toString(36); };
+
 async function api(req, env, url) {
   const p = url.pathname;
-  if (p === '/api/notes' && req.method === 'GET') return json(editingOpen(env) ? { ...(await getNotes(env)), open: true } : await getNotes(env));
+  if (p === '/api/notes' && req.method === 'GET') return json(await editingOpen(env) ? { ...(await getNotes(env)), open: true } : await getNotes(env));
+  if (p === '/api/site' && req.method === 'GET') return json(publicSite(await getSite(env)));
   if (p === '/api/unlock' && req.method === 'POST') {
     const ip = req.headers.get('CF-Connecting-IP') || 'local';
     if (await tooMany(env, ip, false)) return json({ error: 'wait' }, 429);
@@ -104,7 +173,37 @@ async function api(req, env, url) {
     await env.APP.put('notes', JSON.stringify(doc));
     return json({ ok: true, note, v: doc.v });
   }
+  if (p === '/api/contact' && req.method === 'POST') return contact(req, env);
   return json({ error: 'not found' }, 404);
+}
+
+// ---------- contact form ----------
+const EMAIL = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[a-z]{2,24}$/i;
+const CONTACT_KINDS = ['note', 'error', 'idea', 'other'];
+// The editions a contact message can come from (i18n/langs.json).
+const LANG_CODES = ['ar', 'en', 'id', 'ur', 'tr', 'fr', 'bn', 'ms'];
+export function cleanMessage(b) {
+  const s = (v, max) => typeof v === 'string' ? v.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max) : '';
+  const m = { name: s(b.name, 80), email: s(b.email, 200), kind: CONTACT_KINDS.includes(b.kind) ? b.kind : 'other', text: s(b.text, 4000), page: s(b.page, 200), lang: LANG_CODES.includes(b.lang) ? b.lang : 'ar' };
+  if (m.text.length < 5) return { error: 'text' };
+  if (m.email && !EMAIL.test(m.email)) return { error: 'email' };
+  return { m };
+}
+async function contact(req, env) {
+  let b = {}; try { b = await req.json(); } catch (e) {}
+  // Bots fill the hidden field, or send faster than a person can type: pretend it worked and keep nothing.
+  if (b.website || (typeof b.ms === 'number' && b.ms < 2500)) return json({ ok: true });
+  const { m, error } = cleanMessage(b);
+  if (error) return json({ error }, 400);
+  const ip = req.headers.get('CF-Connecting-IP') || 'local';
+  const rk = 'rc:' + (await hmac('contact-ip', ip)).slice(0, 16);
+  const n = +(await env.APP.get(rk) || 0);
+  if (n >= 5) return json({ error: 'wait' }, 429);
+  await env.APP.put(rk, String(n + 1), { expirationTtl: 3600 });
+  const at = new Date().toISOString();
+  const id = at.replace(/[-:.TZ]/g, '') + '-' + crypto.randomUUID().slice(0, 8);
+  await env.APP.put('msg:' + id, JSON.stringify({ ...m, at }), { expirationTtl: 60 * 60 * 24 * 365 });
+  return json({ ok: true });
 }
 // Compare without leaking length or content through timing.
 async function safeEqHash(a, b) { return safeEq(await hmac('pin-compare', a), await hmac('pin-compare', b)); }
@@ -124,14 +223,57 @@ button{width:100%;height:50px;border:0;border-radius:999px;background:var(--bran
 }
 
 async function serveFile(req, env, path) {
-  let key = path === '/' ? 'index.html' : path.slice(1);
+  // A folder ("/", "/en/", "/id/") is its own index.html. Any other address without a file extension is a page of the
+  // app: its language edition's own shell (/en/..., /id/...), the Arabic one everywhere else.
+  let key = path.slice(1);
+  if (key === '' || key.endsWith('/')) key += 'index.html';
+  const lang = /^([a-z]{2})(\/|$)/.exec(key), shellKey = lang ? lang[1] + '/index.html' : 'index.html';
+  const site = await getSite(env);
+  const story = /^(?:[a-z]{2}\/)?stories\/([a-z0-9-]+)\./.exec(key);
+  if (story && effective(site).slugs.includes(story[1])) return new Response('not found', { status: 404, headers: { ...SEC, 'Cache-Control': 'no-store' } });
   let { value, metadata } = await env.APP.getWithMetadata('f:' + key, 'arrayBuffer');
-  if (!value && !/\.[a-z0-9]+$/i.test(key)) ({ value, metadata } = await env.APP.getWithMetadata('f:index.html', 'arrayBuffer'));
+  if (!value && (!/\.[a-z0-9]+$/i.test(key) || /^[a-z]{2}\/index\.html$/.test(key))) {
+    // A page of a language edition (/en/..., /id/...) opens that edition's shell when it exists, else the Arabic one.
+    if (shellKey !== 'index.html') ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = shellKey), 'arrayBuffer'));
+    if (!value) ({ value, metadata } = await env.APP.getWithMetadata('f:' + (key = 'index.html'), 'arrayBuffer'));
+  }
   if (!value) return new Response('not found', { status: 404, headers: SEC });
   const type = (metadata && metadata.t) || 'application/octet-stream';
-  const etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
-  const fresh = key === 'index.html' || key === 'sw.js' || key.endsWith('.webmanifest') || key.startsWith('stories/');
-  const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': fresh ? 'no-cache' : 'public, max-age=300', ...SEC };
+  let etag = '"' + ((metadata && metadata.h) || value.byteLength) + '"';
+  const edits = await getEdits(env);
+  if (edits[key]) {
+    value = new TextEncoder().encode(applyEdits(new TextDecoder().decode(value), edits[key])).buffer;
+    etag = '"' + ((metadata && metadata.h) || '') + '-e' + fp(JSON.stringify(edits[key])) + '"';
+  }
+  // Any correction gives the offline copy a new name, so phones that keep stories offline fetch the corrected ones.
+  if (/(^|\/)sw\.js$/.test(key) && Object.keys(edits).length) {
+    const tag = fp(JSON.stringify(edits));
+    value = new TextEncoder().encode(new TextDecoder().decode(value).replace(/const CACHE = '([^']+)'/, (m, c) => `const CACHE = '${c}-e${tag}'`)).buffer;
+    etag = '"' + ((metadata && metadata.h) || '') + '-e' + tag + '"';
+  }
+  if (/(^|\/)index\.html$/.test(key)) {
+    // The settings go into the page itself; "<" is escaped so no text in them can close the script.
+    const pub = JSON.stringify(publicSite(site)), cfg = inScript(publicSite(site));
+    const origin = new URL(req.url).origin, dir = key.slice(0, -'index.html'.length);
+    // A correction to the first story also corrects its first lines kept in the page.
+    const info = await getInfo(env, dir), firstKey = info && dir + 'stories/' + info.first + '.html';
+    const boot = firstKey && edits[firstKey] ? bootOf(info, info.first, applyEdits((await env.APP.get('f:' + firstKey, 'text')) || '', edits[firstKey])) : null;
+    const done = patchShell(value, b => {
+      b = b.replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';').replace(/(property="og:image" content=")(?:\.\.\/)?og\//, (m, a) => a + origin + '/og/');
+      return boot ? b.replace(/var BOOT=[\s\S]*?;<\/script>/, () => 'var BOOT=' + inScript(boot) + ';</script>') : b;
+    });
+    // (a shell built before the page had its own block: the settings are swapped in the old way)
+    value = done ? done.value : enc.encode(dec.decode(value).replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';')).buffer;
+    etag = '"' + ((metadata && metadata.h) || '') + '-' + fp(pub) + (boot ? '-b' + fp(boot.html) : '') + '"';
+  }
+  const fresh = /(^|\/)(index\.html|sw\.js)$/.test(key) || key.endsWith('.webmanifest') || /^(en\/)?stories\//.test(key);
+  return respond(req, env, value, type, etag, fresh);
+}
+
+function respond(req, env, value, type, etag, fresh) {
+  // Behind the reader password nothing may sit in a shared cache (a proxy or CDN would hand it to anyone).
+  const cache = env.APP_PASSWORD ? (fresh ? 'private, no-cache' : 'private, max-age=300') : fresh ? 'no-cache' : 'public, max-age=300';
+  const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': cache, ...SEC };
   if (req.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: head });
   const range = /bytes=(\d*)-(\d*)/.exec(req.headers.get('Range') || '');
   if (range) {
@@ -145,9 +287,55 @@ async function serveFile(req, env, path) {
   return new Response(req.method === 'HEAD' ? null : value, { headers: head });
 }
 
+// The page's own block near the top of the shell (worker/page.js) is rewritten as bytes: `make` gets the block's text
+// and gives back the new one, and the megabyte after it goes out untouched. null: the shell has no block (an older build).
+function patchShell(buf, make) {
+  const u = new Uint8Array(buf), at = findBlock(u);
+  if (!at) return null;
+  const block = make(dec.decode(u.subarray(at.a, at.b))), head = enc.encode(block);
+  const out = new Uint8Array(at.a + head.length + u.length - at.b);
+  out.set(u.subarray(0, at.a)); out.set(head, at.a); out.set(u.subarray(at.b), at.a + head.length);
+  return { value: out.buffer, block };
+}
+
+// An edition's story list (og.json, written by the build): titles for link previews, and the real slugs for the count.
+// Read at most once a minute per Worker instance.
+const infoCache = new WeakMap();
+async function getInfo(env, dir) {
+  let m = infoCache.get(env.APP); if (!m) infoCache.set(env.APP, m = new Map());
+  const c = m.get(dir);
+  if (c && Date.now() - c.at < 60000) return c.d;
+  let d = null; try { d = await env.APP.get('f:' + dir + 'og.json', { type: 'json', cacheTtl: 60 }); } catch (e) {}
+  d = d && d.stories ? d : null;
+  m.set(dir, { d, at: Date.now() });
+  return d;
+}
+
+// A story's own address (slug), or a section's (page, e.g. "kids"). An address the edition does not know, a surah
+// hidden from the control panel, or a section that is closed goes to the app itself, which knows what to show for it.
+async function ownPage(req, env, url, lang, slug, page) {
+  let dir = lang ? lang + '/' : '';
+  let info = await getInfo(env, dir);
+  if (!info && dir) { dir = ''; lang = ''; info = await getInfo(env, ''); }
+  const site = await getSite(env), eff = effective(site);
+  const away = () => new Response(null, { status: 302, headers: { Location: '/' + dir + url.search + '#' + (slug || page), 'Cache-Control': 'no-store', ...SEC } });
+  if (!info || (slug ? !info.stories[slug] || eff.slugs.includes(slug) : !(info.pages && info.pages[page]) || eff.sections[page])) return away();
+  const sKey = slug && dir + 'stories/' + slug + '.html', shellKey = dir + 'index.html';
+  const [shell, story, edits] = await Promise.all([env.APP.getWithMetadata('f:' + shellKey, 'arrayBuffer'), slug ? env.APP.get('f:' + sKey, 'text') : '', getEdits(env)]);
+  if (!shell.value || story == null) return away();
+  let value = shell.value;
+  if (edits[shellKey]) value = enc.encode(applyEdits(dec.decode(value), edits[shellKey])).buffer;
+  const opt = { origin: url.origin, lang, cfg: inScript(publicSite(site)) };
+  const done = patchShell(value, () => slug ? storyBlock(info, slug, edits[sKey] ? applyEdits(story, edits[sKey]) : story, opt) : sectionBlock(info, page, opt));
+  if (!done) return away();
+  return respond(req, env, done.value, 'text/html; charset=utf-8', '"' + ((shell.metadata && shell.metadata.h) || '') + '-s' + fp(done.block) + '"', true);
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    // Older copies of a language edition asked for "/en/api/...": that is the same server API.
+    if (/^\/[a-z]{2}\/api\//.test(url.pathname)) url.pathname = url.pathname.slice(3);
     const p = url.pathname;
     if (env.APP_PASSWORD) {
       if (p === '/__login' && req.method === 'POST') {
@@ -156,14 +344,19 @@ export default {
         return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `${READER_COOKIE}=${await readerToken(env)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=31536000`, ...SEC } });
       }
       const open = /^\/(fonts|icons)\//.test(p) || p === '/manifest.webmanifest';
-      const editorCall = !editingOpen(env) && (p === '/api/unlock' || (/^\/api\/notes\/[a-z0-9]+$/.test(p) && req.headers.has('Authorization')));
+      const editorCall = !(await editingOpen(env)) && (p === '/api/unlock' || (/^\/api\/notes\/[a-z0-9]+$/.test(p) && req.headers.has('Authorization')));
       if (!open && !editorCall && !safeEq(cookie(req, READER_COOKIE), await readerToken(env))) {
         if (p.startsWith('/api/')) { console.log(JSON.stringify({ api: p, blocked: 'reader-login' })); return json({ error: 'login' }, 401); }
         return (req.headers.get('Accept') || '').includes('text/html') || p === '/' ? loginPage(false) : new Response('login', { status: 401, headers: SEC });
       }
     }
+    if (/^\/api\/(t|c|kit)\//.test(p)) return classApi(req, env, url);
+    if (p.startsWith('/api/g/')) return giftApi(req, env, url);
+    if (p === '/api/count') return countApi(req, env, async lang => { const i = await getInfo(env, lang === 'ar' ? '' : lang + '/'); return i && i.stories; });
     if (p.startsWith('/api/')) return api(req, env, url);
     if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('method', { status: 405 });
+    const sm = /^\/(?:([a-z]{2})\/)?(?:s\/([a-z0-9-]{2,60})|(kids))\/?$/.exec(p);
+    if (sm) return ownPage(req, env, url, sm[1] || '', sm[2], sm[3]);
     return serveFile(req, env, decodeURIComponent(p));
   }
 };

@@ -1,0 +1,52 @@
+{
+ "s": 110,
+ "line": "A story about a joy that holds a farewell",
+ "about": "The last surah revealed complete: victory and conquest, and a command you wouldn't expect after success.",
+ "hook": {
+  "q": "If you worked on something for more than twenty years and then it succeeded, what would you expect someone to tell you?",
+  "tip": "You'll hear: celebrate, rest, you deserve it. Write these on the board, then say: Allah commanded His Prophet to do something completely different. Let's see."
+ },
+ "story": {
+  "text": [
+   "Long years after the day Abu Lahab said \"Is this what you gathered us for?\", the Prophet ﷺ came back to Makkah, the city he had left as a hunted man, with thousands alongside him. This is \"the conquest\": the conquest of Makkah, in Ramadan, in the eighth year after the Hijrah (the emigration to Madinah).",
+   "After the conquest, whole tribes started coming at once to become Muslim, until the ninth year came to be called \"the Year of Delegations\"."
+  ],
+  "moment": "It is the end of the life of the Messenger of Allah ﷺ, which He made known to him.",
+  "momentNote": "'Umar asked the senior Companions about the surah, and they said: we were commanded to praise Allah and ask His forgiveness when He gives us victory. Ibn 'Abbas, a young man, said this sentence: the surah announced that the Prophet's life was nearly over. And 'Umar said: I know nothing more of it than what you have said.",
+  "tip": "Tell the story of 'Umar and Ibn 'Abbas as a question for the students: if you were in that gathering, what would you say? Then reveal Ibn 'Abbas's answer."
+ },
+ "ayat": [1, 3],
+ "words": [
+  { "w": "أفواجا", "a": 2, "m": "groups", "ex": "Before, a person became Muslim alone and in secret; after the conquest, whole tribes." },
+  { "w": "فسبح", "a": 3, "m": "say SubhanAllah, \"exalted is Allah\"", "ex": "Declaring Allah free of every flaw: this success didn't happen by my own strength." },
+  { "w": "توابا", "a": 3, "m": "He turns to His servants in forgiveness again and again", "ex": "Every time you come back to Him, He accepts you." }
+ ],
+ "wordsSrc": "Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "Why ask forgiveness after victory?",
+  "body": "Al-Sa'di answers with a clever observation: great deeds are sealed with asking forgiveness. As soon as you finish the prayer you say \"Astaghfirullah\" (I ask Allah's forgiveness) three times, not because you did something wrong, but because however much a person does, there's surely something they fell short in. And Hajj, too, is sealed with asking forgiveness.",
+  "ask": "What other deeds do we seal with asking forgiveness?",
+  "answer": "The prayer and Hajj, and Allah sealed the Prophet's whole life with the command to ask forgiveness.",
+  "src": "al-Sa'di"
+ },
+ "discuss": {
+  "q": "Why does it say {{110:1|the victory of Allah}}, and not \"your victory\"?",
+  "reveal": "Victory belongs to Allah. The army marches and the plan is made, but the One who gives victory is Allah.",
+  "kbar": "A question for adults: Ibn Mas'ud used to call this surah \"the Farewell\". How can the surah of victory be a farewell?",
+  "src": "Ibn 'Uthaymeen and Ibn 'Ashur"
+ },
+ "events": ["Abu Lahab says: Is this what you gathered us for?", "The Prophet leaves Makkah as a hunted man", "The conquest of Makkah in Ramadan", "People enter the religion in multitudes", "Ibn 'Abbas understands that the surah announces the end of the Prophet's life"],
+ "close": {
+  "say": "The surah that looks like a celebration is really a farewell.",
+  "why": "'A'ishah says that after it, the Prophet often said in his bowing and prostration: «Exalted are You, O Allah, our Lord, and with Your praise. O Allah, forgive me», carrying out the surah to the letter.",
+  "ask": "The last time you finished something you worked hard on, an exam, a job or a project, what was the first thing you said?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What is \"the conquest\" in the surah?", "o": ["The conquest of Andalusia", "The conquest of Makkah", "The conquest of Khaybar", "The conquest of the Levant"], "a": 1, "why": "Ibn 'Ashur: the scholars of tafsir did not differ that it is the conquest of Makkah." },
+  { "f": "fh", "q": "What did they call the ninth year after the Hijrah?", "o": ["The Year of Sorrow", "The Year of the Elephant", "The Year of Delegations", "The Year of the Conquest"], "a": 2, "why": "Delegations began arriving to the Prophet in Madinah from every direction." },
+  { "f": "fh", "q": "Who understood that the surah announced the end of the Prophet's life?", "o": ["Abu Bakr", "Ibn 'Abbas", "Khalid ibn al-Walid", "Abu Hurayrah"], "a": 1, "why": "Sahih al-Bukhari: the story of 'Umar and Ibn 'Abbas." },
+  { "f": "fh", "q": "What did the Prophet often say in his bowing and prostration after it was revealed?", "o": ["Only: Glory be to my Lord, the Most Great", "Exalted are You, O Allah, our Lord, and with Your praise. O Allah, forgive me", "Allahu akbar", "There is no might nor power except with Allah"], "a": 1, "why": "'A'ishah: \"He was acting on the Qur'an.\"" },
+  { "f": "td", "q": "Al-Sa'di says great deeds are sealed with what?", "o": ["A celebration", "Asking forgiveness", "Rest", "Gifts"], "a": 1, "why": "Like the prayer and Hajj." }
+ ],
+ "srcs": ["Ibn Kathir (its origin is in Sahih Muslim 3024)", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Ibn 'Uthaymeen", "al-Sa'di", "Sahih al-Bukhari (4970, 4968) and Sahih Muslim (484)", "al-Biqa'i, Nazm al-Durar"]
+}

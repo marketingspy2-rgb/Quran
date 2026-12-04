@@ -1,0 +1,1110 @@
+[
+ {
+  "id": "naskh-mana",
+  "group": "mafhum",
+  "title": "What does abrogation (naskh) mean?",
+  "hook": "You read an ayah with a ruling in it, and after it an ayah that lifts that ruling. Is this a contradiction? No. This is a field of knowledge called \"the abrogating and the abrogated.\"",
+  "verses": [
+   {
+    "ref": "2:106",
+    "quote": "مَا نَنْسَخْ مِنْ آيَةٍ أَوْ نُنْسِهَا نَأْتِ بِخَيْرٍ مِنْهَا أَوْ مِثْلِهَا"
+   },
+   {
+    "ref": "16:101",
+    "quote": "وَإِذَا بَدَّلْنَا آيَةً مَكَانَ آيَةٍ وَاللَّهُ أَعْلَمُ بِمَا يُنَزِّلُ"
+   }
+  ],
+  "body": "Imagine a doctor who prescribes a particular medicine for his patient for two weeks, and then, when the patient gets better, changes the dose or stops it. Nobody says the doctor contradicted himself; everyone understands that each stage has its own treatment. And in the Qur'an there is something close to this idea: a ruling comes down that suits a particular time, and then another ruling comes down that lifts it or lightens it. This is what the scholars call *naskh*, abrogation.\n\nIn the language of the Arabs, the word means removing something and putting something else in its place. Al-Qurtubi mentions that the Arabs say *nasakhat al-shamsu al-zill*, \"the sun abrogated the shade,\" when it drives it away and takes its place. As for the scholars' technical term, Ibn Kathir reports a short definition: the lifting of a ruling by a later proof from the Shari'ah (the revealed law). In other words, the first ruling was lawful and intended, and after it came a proof from the Shari'ah, revealed later than it, that lifted it. So the ruling that was lifted is called \"the abrogated\" (*al-mansukh*), and the one that lifted it is called \"the abrogating\" (*al-nasikh*).\n\nThe evidence for this from the Qur'an itself is two ayahs. The first is in Al-Baqarah: {{2:106|We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it}}. The second is in An-Nahl: {{16:101|And when We substitute a verse in place of a verse - and Allah is most knowing of what He sends down}}. Notice the end of the second ayah: {{16:101|Allah is most knowing of what He sends down}}. So this substitution is not chance or improvisation; it comes from Allah's knowledge and wisdom.\n\nWhat exactly gets abrogated? Al-Shinqiti mentions several kinds, and he says that most of what is abrogated in the Qur'an is one kind: the ruling is lifted and the ayah stays written in the mushaf (the written copy of the Qur'an), and we recite it and worship Allah by reciting it. So don't be surprised when you read an ayah in the mushaf and learn that its ruling was lifted; its remaining there reminds you of the stage the community went through, and of Allah's mercy in lightening things or in taking them step by step. And al-Shinqiti mentions a second, less common kind: an ayah whose recitation is lifted, so it isn't written in the mushaf, while its ruling remains, and he gives as an example the ayah of stoning. In Sahih Muslim, 'Umar ibn al-Khattab (may Allah be pleased with him) said, while on the pulpit of the Prophet ﷺ, that the ayah of stoning was among what Allah sent down, that they recited it and understood it, and that he feared that if a long time passed, someone would say: we don't find stoning in the Book of Allah. This is a delicate area, and we'll leave it at this brief mention.\n\nIn this section we'll walk with you step by step: first we'll understand the idea and why it is wisdom and not contradiction, then we'll look at rulings that came down gradually, like wine, after that famous examples of abrogation, and finally places where some scholars said there is abrogation and others said no, and we'll present the views faithfully.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "The nullifying of a thing and its removal, and the setting up of another in its place; and from it: \"the sun abrogated the shade,\" when it drives it away and takes its place.",
+    "r": "2:106",
+    "q_ar": "إِبْطَالُ الشَّيْءِ وَزَوَالُهُ وَإِقَامَةُ آخَرَ مَقَامَهُ، وَمِنْهُ نَسَخَتِ الشَّمْسُ الظِّلَّ إِذَا أَذْهَبَتْهُ وَحَلَّتْ مَحَلَّهُ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Some of them [said] that it is the lifting of a ruling by a later proof from the Shari'ah. So included in that is the abrogation of the lighter by the heavier, and the reverse.",
+    "r": "2:106",
+    "q_ar": "بَعْضُهُمْ أَنَّهُ رَفْعُ الْحُكْمِ بِدَلِيلٍ شَرْعِيٍّ مُتَأَخِّرٍ. فَانْدَرَجَ فِي ذَلِكَ نَسْخُ الْأَخَفِّ بِالْأَثْقَلِ، وَعَكْسِهِ"
+   },
+   {
+    "b": "adwa",
+    "q": "The third: abrogation of the ruling while the recitation remains, and this is most of what is abrogated in the Qur'an.",
+    "r": "16:101",
+    "q_ar": "الثّالِثُ: نَسْخُ الحُكْمِ وبَقاءُ التِّلاوَةِ، وهو غالِبٌ ما في القُرْآنِ مِنَ المَنسُوخِ"
+   },
+   {
+    "b": "adwa",
+    "q": "The second: abrogation of the recitation while the ruling remains, and its example is the ayah of stoning mentioned just before.",
+    "r": "16:101",
+    "q_ar": "الثاني: نسخ التلاوة وبقاء الحكم، ومثاله آية الرجم المذكورة آنفا"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 4288,
+    "q": "Allah sent Muhammad ﷺ with the truth and sent down the Book to him, and among what was sent down to him was the ayah of stoning. We recited it, took it to heart and understood it. The Messenger of Allah ﷺ stoned, and we stoned after him. So I fear that if a long time passes over the people, someone will say: we do not find stoning in the Book of Allah.",
+    "k": "Book of Prescribed Punishments (al-Hudud)",
+    "q_ar": "إِنَّ اللَّهَ قَدْ بَعَثَ مُحَمَّدًا صلى الله عليه وسلم بِالْحَقِّ وَأَنْزَلَ عَلَيْهِ الْكِتَابَ فَكَانَ مِمَّا أُنْزِلَ عَلَيْهِ آيَةُ الرَّجْمِ قَرَأْنَاهَا وَوَعَيْنَاهَا وَعَقَلْنَاهَا فَرَجَمَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَرَجَمْنَا بَعْدَهُ فَأَخْشَى إِنْ طَالَ بِالنَّاسِ زَمَانٌ أَنْ يَقُولَ قَائِلٌ مَا نَجِدُ الرَّجْمَ فِي كِتَابِ اللَّهِ"
+   }
+  ],
+  "flag": "المدخل ذكر نسخ التلاوة مع بقاء الحكم بإشارة قصيرة، ومثل له بآية الرجم كما مثل الشنقيطي في أضواء البيان عند النحل 101 (والقرطبي عند البقرة 106)، مع خطبة عمر رضي الله عنه في صحيح مسلم، بدون أي تفصيل في الحد. يحتاج نظر مختص في صياغة هالجزء."
+ },
+ {
+  "id": "la-bada",
+  "group": "mafhum",
+  "title": "Is abrogation a change of mind?",
+  "hook": "Someone asks you: if Allah knows everything, why would He send down a ruling and then lift it? Here is the answer, calmly.",
+  "verses": [
+   {
+    "ref": "16:101",
+    "quote": "وَإِذَا بَدَّلْنَا آيَةً مَكَانَ آيَةٍ وَاللَّهُ أَعْلَمُ بِمَا يُنَزِّلُ قَالُوا إِنَّمَا أَنْتَ مُفْتَرٍ"
+   },
+   {
+    "ref": "2:106",
+    "quote": "مَا نَنْسَخْ مِنْ آيَةٍ أَوْ نُنْسِهَا نَأْتِ بِخَيْرٍ مِنْهَا أَوْ مِثْلِهَا"
+   }
+  ],
+  "body": "The first time a person hears about abrogation, a natural question comes to mind: when we change our decision, we change it because we discovered something we didn't know before. So is abrogation like that? The answer is no, and this question itself is old. The Qur'an tells how the polytheists, when they saw an ayah substituted in place of an ayah, said to the Prophet ﷺ: {{16:101|You, [O Muhammad], are but an inventor [of lies]}}. And the reply came before it, in the same ayah: {{16:101|and Allah is most knowing of what He sends down}}.\n\nThe scholars call changing your mind after something new becomes clear to you *al-bada'*. Al-Qurtubi makes the difference clear with a lovely example: *bada'* would follow only if the one giving the commands did not know how things would turn out. But the One who knows that from the start, His commands change according to the change in what is beneficial, like the doctor who takes into account the patient's conditions. The doctor knows from the first day that this medicine is for a week, and that after the week he'll change it. The change is planned from the beginning; it is not a surprise. And al-Qurtubi sums it up in one clear sentence: it is Allah's address that changes, while His knowledge and His will do not change, because that is impossible in the case of Allah, glory be to Him.\n\nAl-Shinqiti says the same meaning in clearer words: Allah lays down the ruling while knowing that its benefit will end at a particular time, and that at that time He will abrogate it and replace it with a new ruling in which the benefit lies. In other words, the first ruling wasn't a mistake that was then corrected; it was the right one for its time, and the second ruling is the right one for its time. Just as winter clothes are right in winter and summer clothes are right in summer.\n\nAnd there is another wisdom that Ibn Kathir mentions: Allah tests His servants with abrogation. He commands them to do something for a benefit He knows, then forbids them from it for a benefit He knows. So it becomes clear who obeys the Messenger ﷺ because he is the Messenger, and who follows his own desires. One of the clearest examples is the people of Quba': when the news of the change of the qiblah (the direction of prayer) reached them, they turned around toward the Ka'bah in the middle of their prayer, and their story will come to you in the entry on the qiblah.\n\nSo when you read about a ruling that was abrogated, don't imagine it as a line crossed out on a sheet of paper. Imagine it as a plan of upbringing with stages, each stage written from the beginning in Allah's knowledge, and people live it step by step.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "*Bada'* would follow only if He did not know the outcome of matters; as for the One who knows that, His addresses only change according to the change in benefits, like the doctor who takes into account the conditions of the sick person.",
+    "r": "2:106",
+    "q_ar": "وَإِنَّمَا كَانَ يَلْزَمُ الْبَدَاءُ لَوْ لَمْ يَكُنْ عَالِمًا بِمَآلِ الْأُمُورِ، وَأَمَّا الْعَالِمُ بِذَلِكَ فَإِنَّمَا تَتَبَدَّلُ خِطَابَاتُهُ بِحَسَبِ تَبَدُّلِ الْمَصَالِحِ، كَالطَّبِيبِ الْمُرَاعِي أَحْوَالَ الْعَلِيلِ"
+   },
+   {
+    "b": "adwa",
+    "q": "He lays down the ruling while knowing that its benefit will end at the appointed time, and that at that time He will abrogate that ruling and replace it with the new ruling in which the benefit lies.",
+    "r": "16:101",
+    "q_ar": "يُشَرِّعُ الحُكْمَ وهو عالِمٌ بِأنَّ مَصْلَحَتَهُ سَتَنْقَضِي في الوَقْتِ المُعَيَّنِ، وأنَّهُ عِنْدَ ذَلِكَ الوَقْتِ يَنْسَخُ ذَلِكَ الحُكْمَ ويُبَدِّلُهُ بِالحُكْمِ الجَدِيدِ الَّذِي فِيهِ المَصْلَحَةُ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And He tests His servants and their obedience to His messengers through abrogation: He commands a thing because of the benefit in it which He, the Exalted, knows, and then He forbids it because of what He, the Exalted, knows.",
+    "r": "2:106",
+    "q_ar": "وَيَخْتَبِرُ عِبَادَهُ وَطَاعَتَهُمْ لِرُسُلِهِ بِالنَّسْخِ، فَيَأْمُرُ بِالشَّيْءِ لِمَا فِيهِ مِنَ الْمَصْلَحَةِ التِي يَعْلَمُهَا تَعَالَى، ثُمَّ يَنْهَى عَنْهُ لِمَا يَعْلَمُهُ تَعَالَى"
+   },
+   {
+    "b": "qurtubi",
+    "q": "So His address changes, while His knowledge and His will do not change, for that is impossible with regard to Allah the Exalted.",
+    "r": "2:106",
+    "q_ar": "فخطابه يتبدل، وعلمه وإرادته لا تتغير، فإن ذلك محال في جهة الله تعالى"
+   }
+  ]
+ },
+ {
+  "id": "ahkam-faqat",
+  "group": "mafhum",
+  "title": "Abrogation is in rulings, not in reports and beliefs",
+  "hook": "Can an ayah that tells you about the oneness of Allah, or about something that happened, be abrogated? No, and here you'll see why.",
+  "verses": [
+   {
+    "ref": "21:25",
+    "quote": "وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ"
+   },
+   {
+    "ref": "5:48",
+    "quote": "لِكُلٍّ جَعَلْنَا مِنْكُمْ شِرْعَةً وَمِنْهَاجًا"
+   },
+   {
+    "ref": "2:186",
+    "quote": "فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ"
+   },
+   {
+    "ref": "6:41",
+    "quote": "فَيَكْشِفُ مَا تَدْعُونَ إِلَيْهِ إِنْ شَاءَ"
+   }
+  ],
+  "body": "Take two ayahs: one tells you that Allah is One with no partner, and one tells you to pray toward a particular direction. The first is a report about a truth, and the second is a command to do something. Abrogation enters only into the second.\n\nWhy? Al-Tabari explains it simply: abrogation is when the lawful becomes forbidden and the forbidden becomes lawful, the permitted becomes prohibited and the prohibited becomes permitted. And this only happens in commands and prohibitions. As for reports, there is no abrogating or abrogated in them. Al-Qurtubi says this is the view of the majority, and the reason is that if a report were reversed, the first report would become a lie, and lying is impossible for Allah, glory be to Him. So if Allah tells you that something happened, no second report can come saying it didn't happen.\n\nAnd that's why beliefs never change. Look at the ayah of Al-Anbiya': {{21:25|And We sent not before you any messenger except that We revealed to him that, \"There is no deity except Me, so worship Me}}. All the messengers came with the same foundation. But the practical laws differ, and Allah says: {{5:48|To each of you We prescribed a law and a method}}. Ibn Kathir sums it up: laws that differ in their rulings and agree in *tawhid*, the oneness of Allah. And al-Sa'di adds that these laws that differ are the ones that change as times and conditions change, while the great foundations do not differ.\n\nAnd there's a subtle point al-Qurtubi draws attention to. Sometimes you read an ayah saying that Allah answers the call of the one who calls, {{2:186|I respond to the invocation of the supplicant when he calls upon Me}}, and another ayah saying {{6:41|He would remove that for which you invoked Him if He willed}}, and someone without insight thinks this is abrogation in reports. It isn't abrogation. It belongs to the category of the unrestricted and the restricted: one ayah came unrestricted and open, and another ayah restricted it by His will, and both are true together.\n\nAnd to be faithful: al-Qurtubi mentions a second view, introduced with \"it was said\": a report that contains a ruling can be abrogated, because it is really a ruling that came in the form of a report. But the basic position held by the majority is clear: truths and beliefs are fixed, and it is the practical rulings that can come in stages and be changed.",
+  "src": [
+   {
+    "b": "tabari",
+    "q": "That is, that the lawful be turned into the forbidden, and the forbidden into the lawful, the permitted into the prohibited, and the prohibited into the permitted. And that only happens in command and prohibition, in banning and allowing, in forbidding and permitting. As for reports, there is no abrogating or abrogated in them.",
+    "r": "2:106",
+    "q_ar": "وذلك أن يحول الحلال حراما، والحرام حلالا والمباح محظورا، والمحظور مباحا. ولا يكون ذلك إلا في الأمر والنهي، والحظر والإطلاق، والمنع والإباحة. فأما الأخبار، فلا يكون فيها ناسخ ولا منسوخ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The majority hold that abrogation is particular to commands and prohibitions, and that a report is not subject to abrogation, because lying is impossible for Allah the Exalted.",
+    "r": "2:106",
+    "q_ar": "فَالْجُمْهُورُ عَلَى أَنَّ النَّسْخَ إِنَّمَا هُوَ مُخْتَصٌّ بِالْأَوَامِرِ وَالنَّوَاهِي، وَالْخَبَرُ لَا يَدْخُلُهُ النَّسْخُ لِاسْتِحَالَةِ الْكَذِبِ عَلَى اللَّهِ تَعَالَى"
+   },
+   {
+    "b": "qurtubi",
+    "q": "So someone who has no insight may think that this belongs to abrogation in reports, and it is not so; rather, it belongs to the category of the unrestricted and the restricted.",
+    "r": "2:106",
+    "q_ar": "فَقَدْ يَظُنُّ مَنْ لَا بَصِيرَةَ عِنْدَهُ أَنَّ هَذَا مِنْ بَابِ النَّسْخِ فِي الْأَخْبَارِ وَلَيْسَ كَذَلِكَ، بَلْ هُوَ مِنْ بَابِ الْإِطْلَاقِ وَالتَّقْيِيدِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Of the laws that differ in rulings and agree in *tawhid*.",
+    "r": "5:48",
+    "q_ar": "مِنَ الشَّرَائِعِ الْمُخْتَلِفَةِ فِي الْأَحْكَامِ، الْمُتَّفِقَةِ فِي التَّوْحِيدِ"
+   },
+   {
+    "b": "saadi",
+    "q": "And these laws, which differ as the nations differ, are the ones that change according to the change of times and conditions, and all of them go back to justice at the time they were laid down. As for the great foundations, which are benefit and wisdom in every age, they do not differ.",
+    "r": "5:48",
+    "q_ar": "وهذه الشرائع التي تختلف باختلاف الأمم، هي التي تتغير بحسب تغير الأزمنة والأحوال، وكلها ترجع إلى العدل في وقت شرعتها، وأما الأصول الكبار التي هي مصلحة وحكمة في كل زمان، فإنها لا تختلف"
+   }
+  ]
+ },
+ {
+  "id": "kayf-arafu",
+  "group": "mafhum",
+  "title": "How did the scholars know that this ayah abrogates?",
+  "hook": "It isn't enough for two ayahs to differ on the surface for us to say \"abrogation.\" The scholars have methods and conditions, and these are the most important.",
+  "verses": [
+   {
+    "ref": "8:66",
+    "quote": "الْآنَ خَفَّفَ اللَّهُ عَنْكُمْ وَعَلِمَ أَنَّ فِيكُمْ ضَعْفًا"
+   },
+   {
+    "ref": "58:13",
+    "quote": "فَإِذْ لَمْ تَفْعَلُوا وَتَابَ اللَّهُ عَلَيْكُمْ"
+   }
+  ],
+  "body": "If you open the old books of tafsir (explanation of the Qur'an), you'll find the phrase \"it was abrogated by such-and-such an ayah\" next to many ayahs. So are all of these really abrogated? Here an important question comes up: how do we know what abrogates in the first place?\n\nAl-Qurtubi mentions methods, the first of which is that there is something in the wording itself that points to abrogation. One of the closest examples of this in the Qur'an is the ayah of Al-Anfal: {{8:66|Now, Allah has lightened [the hardship] for you, and He knows that among you is weakness}}. The word \"Now\" and the word \"lightened\" tell you plainly that there was a heavier ruling before, and it was lifted. And like it is the ayah of Al-Mujadilah: {{58:13|Then when you do not and Allah has forgiven you}}; the ayah itself announces that the ruling before it has ended. Other methods are that the narrator mentions the date, so you know what came down before and what came down after, or that the community agrees unanimously that this ruling is abrogated.\n\nAl-Tabari lays down an important rule: the abrogating and the abrogated are those whose rulings cannot be combined in one situation, or where proof has been established that one of them abrogates the other. In other words, if you can act on both ayahs together, there is no abrogation. And this rule makes many claims fall away.\n\nSo why was the phrase \"it was abrogated\" so common among the early generations (the salaf)? Because the word *naskh*, for them, was wider than its meaning for the later scholars. Al-Qurtubi says that the earlier scholars used to call specification \"abrogation,\" loosely and figuratively. Specification is when a general ayah is followed by an ayah that takes some of its cases out of it. And Ibn 'Ashur says the same thing about clarification, at the ayah {{3:102|as He should be feared}}: the truth is that it is clarification, not abrogation, as the careful scholars established, but it was common among the earlier scholars to use \"abrogation\" for something that includes clarification. So when you read that a Companion or a Successor (one of the generation after the Companions) said \"it was abrogated,\" he may mean \"it was specified\" or \"it was clarified.\"\n\nAnd that's why the later scholars greatly reduced the number of abrogated ayahs. Al-Qurtubi reports from Makki that what was abrogated of the Qur'an is a small amount. So don't imagine that the Qur'an is full of cancelled ayahs; the abrogated is little, and most of what was said to be abrogated allows the two ayahs to be reconciled.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "There are methods for knowing the abrogating, among them: that there be something in the wording that points to it.",
+    "r": "2:106",
+    "q_ar": "لِمَعْرِفَةِ النَّاسِخِ طُرُقٌ، مِنْهَا- أَنْ يَكُونَ فِي اللَّفْظِ مَا يَدُلُّ عَلَيْهِ"
+   },
+   {
+    "b": "tabari",
+    "q": "That it is whatever two rulings cannot be combined in one situation, or whatever has proof established that one of them abrogates the other.",
+    "r": "47:4",
+    "q_ar": "إنه ما لم يجز اجتماع حكميهما في حال واحدة، أو ما قامت الحجة بأن أحدهما ناسخ الآخر"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The earlier scholars used to call specification \"abrogation,\" loosely and figuratively.",
+    "r": "2:106",
+    "q_ar": "وَالْمُتَقَدِّمُونَ يُطْلِقُونَ عَلَى التَّخْصِيصِ نَسْخًا تَوَسُّعًا وَمَجَازًا"
+   },
+   {
+    "b": "tanwir",
+    "q": "The truth is that this is clarification, not abrogation, as the careful scholars have established; but it became common among the earlier scholars to use \"abrogation\" for what includes clarification.",
+    "r": "3:102",
+    "q_ar": "والحق أن هذا بيان لا نسخ، كما حققه المحققون، ولكن شاع عند المتقدمين إطلاق النسخ على ما يشمل البيان"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Because nothing of the Qur'an was abrogated except a small amount.",
+    "r": "2:106",
+    "q_ar": "لِأَنَّهُ لَمْ يُنْسَخْ إِلَّا الْيَسِيرُ مِنَ الْقُرْآنِ"
+   }
+  ]
+ },
+ {
+  "id": "khayr-mithl",
+  "group": "mafhum",
+  "title": "{{2:106|better than it or similar to it}}: sometimes lighter, sometimes heavier",
+  "hook": "Do you expect the abrogating ruling to always be lighter? Not necessarily. Sometimes it's heavier, and sometimes it's the same, and all of it is good for you.",
+  "verses": [
+   {
+    "ref": "2:106",
+    "quote": "مَا نَنْسَخْ مِنْ آيَةٍ أَوْ نُنْسِهَا نَأْتِ بِخَيْرٍ مِنْهَا أَوْ مِثْلِهَا"
+   },
+   {
+    "ref": "2:185",
+    "quote": "فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ"
+   },
+   {
+    "ref": "8:66",
+    "quote": "الْآنَ خَفَّفَ اللَّهُ عَنْكُمْ وَعَلِمَ أَنَّ فِيكُمْ ضَعْفًا"
+   },
+   {
+    "ref": "2:150",
+    "quote": "لِئَلَّا يَكُونَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ"
+   }
+  ],
+  "body": "Allah promised in the ayah of Al-Baqarah: {{2:106|except that We bring forth [one] better than it or similar to it}}. So what does \"better\" mean here? Is it always the easier one?\n\nIbn Kathir reports from Ibn 'Abbas (may Allah be pleased with them both) that it means better for you in benefit and gentler with you. And al-Qurtubi spells it out beautifully: the abrogating ruling is more beneficial for you in the near term if it is lighter, and in the long term (the Hereafter) if it is heavier, and it is \"similar\" if they are equal. So the good is sometimes in this world, because you got relief, and sometimes in the Hereafter, because your reward grew.\n\nAl-Shinqiti gives examples of both kinds. The heavier: when fasting was first made obligatory, a person had a choice, to fast or to feed a poor person, and then came {{2:185|So whoever sights [the new moon of] the month, let him fast it}}, and fasting became binding. This is heavier, but the reward in it is great and the hardship is bearable, so it became the better one. The lighter: al-Shinqiti says the good lies in the lighter one when the first ruling was very hard and difficult to carry out, and he gives the example of the ayah {{2:284|Whether you show what is within yourselves}}, on his view that it is abrogated, and the difference of opinion on it will come to you later. Another example of the lighter: in Al-Anfal, a Muslim was required to stand firm against ten, and then came {{8:66|Now, Allah has lightened [the hardship] for you}}, and he had to stand firm against two.\n\nThe third kind is \"similar,\" and al-Shinqiti gives the qiblah as its example. Praying toward Jerusalem (Bayt al-Maqdis) and praying toward the Ka'bah are, in themselves, alike: the same prayer and the same movements, and only the direction changed. And even so, there is a wisdom that Allah mentioned in the context of the change: {{2:150|in order that the people will not have any argument against you}}.\n\nThe idea you come away with: don't measure \"good\" by ease alone. A father who adds responsibilities to his son as he grows up isn't being unfair to him, and a father who eases things for him when he's worn out isn't spoiling him. Both are good, each in its time. And so it is with Allah's rulings: sometimes a lightening that is mercy, sometimes a tightening that holds reward, and sometimes an equal replacement in which there is wisdom and a test.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "And the meaning is: with what is more beneficial for you, O people, in the near term if the abrogating one is lighter, and in the long term if it is heavier, and with its like if they are equal.",
+    "r": "2:106",
+    "q_ar": "وَالْمَعْنَى بِأَنْفَعِ لَكُمْ أَيُّهَا النَّاسُ فِي عَاجِلٍ إِنْ كَانَتِ النَّاسِخَةُ أَخَفَّ، وَفِي آجِلٍ إن كانت أثقل، وبمثلها إن كانت مستوية"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "He says: better for you in benefit, and gentler with you.",
+    "r": "2:106",
+    "q_ar": "يَقُولُ: خَيْرٌ لَكُمْ فِي الْمَنْفَعَةِ، وَأَرْفُقُ بِكُمْ"
+   },
+   {
+    "b": "adwa",
+    "q": "The goodness is sometimes in the heavier, because of the abundance of reward, and that is when the reward is very great and carrying it out is not extremely difficult.",
+    "r": "16:101",
+    "q_ar": "الخيرية تارة تكون في الأثقل لكثرة الأجر، وذلك فيما إذا كان الأجر كثيرا جدا والامتثال غير شديد الصعوبة"
+   },
+   {
+    "b": "adwa",
+    "q": "For this abrogating and abrogated, in view of themselves, are alike.",
+    "r": "16:101",
+    "q_ar": "فَإنَّ هَذا النّاسِخَ والمَنسُوخَ بِالنَّظَرِ إلى ذاتِهِما مُتَماثِلانِ"
+   }
+  ]
+ },
+ {
+  "id": "khamr",
+  "group": "tadarruj",
+  "title": "Wine: four steps to leaving a deep-rooted habit",
+  "hook": "Wine was one of the things the Arabs loved most. How did they give it up in a single hour, until it flowed in the streets of Madinah?",
+  "verses": [
+   {
+    "ref": "16:67",
+    "quote": "وَمِنْ ثَمَرَاتِ النَّخِيلِ وَالْأَعْنَابِ تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا"
+   },
+   {
+    "ref": "2:219",
+    "quote": "قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ وَإِثْمُهُمَا أَكْبَرُ مِنْ نَفْعِهِمَا"
+   },
+   {
+    "ref": "4:43",
+    "quote": "لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَىٰ حَتَّىٰ تَعْلَمُوا مَا تَقُولُونَ"
+   },
+   {
+    "ref": "5:90",
+    "quote": "إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ"
+   },
+   {
+    "ref": "5:91",
+    "quote": "فَهَلْ أَنْتُمْ مُنْتَهُونَ"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "16:67",
+    "quote": "وَمِنْ ثَمَرَاتِ النَّخِيلِ وَالْأَعْنَابِ تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا",
+    "t": "Step one: a hint"
+   },
+   {
+    "ref": "2:219",
+    "quote": "قُلْ فِيهِمَا إِثْمٌ كَبِيرٌ وَمَنَافِعُ لِلنَّاسِ وَإِثْمُهُمَا أَكْبَرُ مِنْ نَفْعِهِمَا",
+    "t": "Step two: the harm is greater than the benefit"
+   },
+   {
+    "ref": "4:43",
+    "quote": "لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَىٰ حَتَّىٰ تَعْلَمُوا مَا تَقُولُونَ",
+    "t": "Step three: forbidden at prayer times"
+   },
+   {
+    "ref": "5:90",
+    "quote": "إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوهُ",
+    "t": "Step four: the decisive prohibition"
+   }
+  ],
+  "body": "Ibn 'Ashur reports from Anas ibn Malik (may Allah be pleased with him) that wine was forbidden when there was no pleasure in life more delightful to the Arabs than it, and nothing was forbidden to them that was harder on them than it. Imagine a habit woven into poetry, hospitality, trade and late-night gatherings. If the prohibition had come down on the first day, the matter would have been very heavy. So Islam came with the way of gradual steps, and on the steps in front of you there are four stations.\n\nThe first station is in Surah An-Nahl, which is Makkan: Allah lists His blessings, and mentions that people take from the fruits of the palm trees and the grapevines {{16:67|intoxicant and good provision}}. Ibn Kathir says this showed that it was lawful in the Shari'ah before it was forbidden. But al-Razi points out a subtle difference: the ayah separated intoxicant from good provision, so it's as if it hinted early on that intoxicant is not part of good provision.\n\nThe second station is in Al-Baqarah: people ask, and the answer is {{2:219|In them is great sin and [yet, some] benefit for people. But their sin is greater than their benefit}}. Ibn Kathir calls this ayah a preparation for forbidding wine completely: it didn't state the prohibition openly, but hinted at it. It planted in the heart that the heavier side of the scale is the side of harm.\n\nThe third station is in An-Nisa': {{4:43|do not approach prayer while you are intoxicated}}. Ibn 'Ashur mentions that they began to avoid it at the times of the prayers, and only drank after the night prayer ('Isha') and after the dawn prayer (Fajr), because of the long gap between these and the next prayer. And the fourth is in Al-Ma'idah, and it is the decisive one: wine, gambling, and the *ansab*, which were stones they used to slaughter at, and the *azlam*, which were arrows they used to draw lots with, are all {{5:90|defilement from the work of Satan, so avoid it}}. And after it comes a question that shakes the heart: {{5:91|So will you not desist}}.\n\nWhat was the answer? In Sahih al-Bukhari, Anas (may Allah be pleased with him) was pouring drinks for the people in the house of Abu Talhah, when the Prophet's ﷺ caller announced that wine had been forbidden. Abu Talhah said to him, \"Go out and pour it away,\" so he went out and poured it away, until it flowed in the streets of Madinah. And it is narrated that when 'Umar (may Allah be pleased with him) heard the ayah of Al-Ma'idah, he said: \"We have desisted, we have desisted.\"\n\nThe ruling today is clear and beyond discussion: wine is forbidden (haram). And the lesson that stays with you: Ibn 'Ashur says that delaying the prohibition was good in terms of being gentle with people, so that they could part with something their hearts were attached to. So He took them step by step, and when the decisive command came, they left it on the spot.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And from Anas ibn Malik: wine was forbidden when there was no pleasure in life for the Arabs that day more delightful than it, and nothing was forbidden to them that was harder on them than wine. So it is no wonder that Islam came, in forbidding it, by way of gradual steps.",
+    "r": "2:219",
+    "q_ar": "وعن أنس بن مالك: حرمت الخمر ولم يكن يومئذ للعرب عيش أعجب منها، وما حرم عليهم شيء أشد عليهم من الخمر. فلا جرم أن جاء الإسلام في تحريمها بطريقة التدريج"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "It indicated that it was lawful in the Shari'ah before it was forbidden.",
+    "r": "16:67",
+    "q_ar": "دَلَّ عَلَى إِبَاحَتِهِ شَرْعًا قَبْلَ تَحْرِيمِهِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And for this reason this ayah was a preparation for forbidding wine completely, and it was not explicit but rather hinting.",
+    "r": "2:219",
+    "q_ar": "وَلِهَذَا كَانَتْ هَذِهِ الْآيَةُ مُمَهِّدَةً لِتَحْرِيمِ الْخَمْرِ عَلَى الْبَتَاتِ، وَلَمْ تَكُنْ مُصَرِّحَةً بَلْ مُعَرِّضَةً"
+   },
+   {
+    "b": "razi",
+    "q": "Then the Exalted also pointed out in this ayah its prohibition, and that is because He distinguished between it and good provision.",
+    "r": "16:67",
+    "q_ar": "ثم إنه تعالى نبه في هذه الآية أيضا على تحريمها، وذلك لأنه ميز بينها وبين الرزق الحسن"
+   },
+   {
+    "b": "tanwir",
+    "q": "For what was brought is better than the prohibition in terms of gentleness with people, in bringing them to part with something they were captivated by loving.",
+    "r": "2:106",
+    "q_ar": "فإن المأتي به خير من التحريم من حيث الرفق بالناس في حملهم على مفارقة شيء افتتنوا بمحبته"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 2368,
+    "q": "So the Messenger of Allah ﷺ ordered a caller to call out: \"Indeed, wine has been forbidden.\" He said: Abu Talhah said to me, \"Go out and pour it away.\" So I went out and poured it away, and it flowed in the streets of Madinah.",
+    "k": "Book of Injustices",
+    "q_ar": "فَأَمَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم مُنَادِيًا يُنَادِي أَلاَ إِنَّ الْخَمْرَ قَدْ حُرِّمَتْ. قَالَ فَقَالَ لِي أَبُو طَلْحَةَ اخْرُجْ فَأَهْرِقْهَا، فَخَرَجْتُ فَهَرَقْتُهَا، فَجَرَتْ فِي سِكَكِ الْمَدِينَةِ"
+   }
+  ],
+  "flag": "أثر عمر رضي الله عنه (اللهم بين لنا في الخمر بيانا شافيا، ثم قوله انتهينا انتهينا) عند أحمد وأبي داود والترمذي والنسائي كما نقل ابن كثير عند البقرة 219: صححه الترمذي، وقال ابن المديني إسناده صالح، ونقل عن أبي زرعة إن أبا ميسرة لم يسمع من عمر؛ فذكر بصيغة يروى. وترتيب المراحل على قول جمهور المفسرين كما نقله ابن عاشور عند البقرة 219، والرازي يرى آية النحل تلميح للتحريم مو نسخ."
+ },
+ {
+  "id": "sabil",
+  "group": "tadarruj",
+  "title": "A ruling that announced from the first day that it was temporary",
+  "hook": "Imagine a ruling coming down with a sentence at its end that says: this is until the next ruling comes. There is an ayah in Surah An-Nisa' exactly like that.",
+  "verses": [
+   {
+    "ref": "4:15",
+    "quote": "فَأَمْسِكُوهُنَّ فِي الْبُيُوتِ حَتَّىٰ يَتَوَفَّاهُنَّ الْمَوْتُ أَوْ يَجْعَلَ اللَّهُ لَهُنَّ سَبِيلًا"
+   },
+   {
+    "ref": "24:2",
+    "quote": "الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِنْهُمَا مِائَةَ جَلْدَةٍ"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "4:15",
+    "quote": "فَأَمْسِكُوهُنَّ فِي الْبُيُوتِ حَتَّىٰ يَتَوَفَّاهُنَّ الْمَوْتُ أَوْ يَجْعَلَ اللَّهُ لَهُنَّ سَبِيلًا",
+    "t": "Stage one: a temporary ruling, waiting"
+   },
+   {
+    "ref": "24:2",
+    "quote": "الزَّانِيَةُ وَالزَّانِي فَاجْلِدُوا كُلَّ وَاحِدٍ مِنْهُمَا مِائَةَ جَلْدَةٍ",
+    "t": "Stage two: the \"way\" came"
+   }
+  ],
+  "body": "Most abrogated rulings came down in an ordinary form, and people didn't know they would change until the abrogating ruling came down. But there is a ruling in Surah An-Nisa' that came down saying from its very start that it was a temporary stage.\n\nIbn Kathir explains the first ruling: at the beginning of Islam, if a woman's unlawful sexual intercourse (*zina*) was proven by just evidence, she was confined to the house and did not go out of it until she died. But the ayah didn't stop at {{4:15|until death takes them}}; it went on: {{4:15|or Allah ordains for them [another] way}}. So from the day it came down, people knew that another ruling was coming.\n\nThe word *sabil* (سبيل), \"way,\" has a rhetorical touch here. Ibn 'Ashur says that *sabil*, whose root meaning is a road, is borrowed for the clear matter, meaning the fitting punishment, likening it to the wide, well-marked road. It's as if the first ruling were a pause at a crossroads, and the clear road would show itself later.\n\nThen the \"way\" came. Ibn Kathir says that the way Allah ordained is what abrogated the first ruling, and he reports from Ibn 'Abbas (may Allah be pleased with them both) that the ruling stayed like that until Surah An-Nur came down and abrogated it. And in Sahih Muslim, the Prophet ﷺ announced to the people that Allah had made for them the way that the ayah had promised, and he made the ruling clear. We won't go into the details here, because this entry isn't about the prescribed punishments (*hudud*); it is about the way the law itself was given.\n\nWhat is the benefit of this wording? Ibn 'Ashur says that the end point of the first ruling was left unspecified, so the Muslims kept waiting for another ruling to come after it, and they could not do without being told about it. In other words, people weren't surprised by the second ruling; they had been waiting for it from the first day.\n\nAnd the benefit for you as a reader: when you read an ayah with \"until\" in it, or a promise of something to come, pay attention. Sometimes the Qur'an itself gives you a sign that this ruling has a set time.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "The ruling at the beginning of Islam was that if a woman committed unlawful sexual intercourse and it was proven by just evidence, she was confined in a house and not allowed to go out of it until she died.",
+    "r": "4:15",
+    "q_ar": "كَانَ الْحُكْمُ فِي ابْتِدَاءِ الْإِسْلَامِ أَنَّ الْمَرْأَةَ إِذَا زَنَتْ فَثَبُتَ زِنَاهَا بِالْبَيِّنَةِ الْعَادِلَةِ، حُبست فِي بَيْتٍ فَلَا تُمكن مِنَ الْخُرُوجِ مِنْهُ إِلَى أَنْ تَمُوتَ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "So the way that Allah ordained is what abrogated that.",
+    "r": "4:15",
+    "q_ar": "فَالسَّبِيلُ الَّذِي جَعَلَهُ اللَّهُ هُوَ النَّاسِخُ لِذَلِكَ"
+   },
+   {
+    "b": "tanwir",
+    "q": "So \"the way\" is borrowed for the clear matter, meaning the fitting punishment, likening it to the well-trodden road.",
+    "r": "4:15",
+    "q_ar": "فالسَّبِيلُ مُسْتَعارٌ لِلْأمْرِ البَيِّنِ بِمَعْنى العِقابِ المُناسِبِ تَشْبِيهًا لَهُ بِالطَّرِيقِ الجادَّةِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Ibn 'Abbas said: the ruling was like that until Allah sent down Surah An-Nur, and it abrogated it.",
+    "r": "4:15",
+    "q_ar": "قال ابن عباس: كان الحكم كذلك، حتى أنزل الله سورة النور فنسخها"
+   },
+   {
+    "b": "tanwir",
+    "q": "Because the end point was made unspecified, so the Muslims were expecting another ruling to come after this, and they could not do without being told of it.",
+    "r": "4:15",
+    "q_ar": "لأن الغاية جعلت مبهمة، فالمسلمون يترقبون ورود حكم آخر بعد هذا، لا غنى لهم عن إعلامهم به"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 4284,
+    "q": "Take it from me, take it from me: Allah has made a way for them.",
+    "k": "Book of Prescribed Punishments (al-Hudud)",
+    "q_ar": "خُذُوا عَنِّي خُذُوا عَنِّي قَدْ جَعَلَ اللَّهُ لَهُنَّ سَبِيلاً"
+   }
+  ],
+  "flag": "المدخل فيه ذكر حد، واكتفى بإن السبيل جا (ابن عباس عند ابن كثير: نسختها سورة النور) وبطرف حديث عبادة بن الصامت في صحيح مسلم «خذوا عني» بدون ذكر العقوبات ولا تفصيل ولا فتوى. يحتاج نظر مختص في صياغته."
+ },
+ {
+  "id": "qibla-quba",
+  "group": "amthila",
+  "title": "The qiblah: a prayer that began toward one direction and ended toward another",
+  "hook": "People are praying the dawn prayer in Quba'. Someone comes in with news, and they turn around in the middle of the prayer. What happened?",
+  "verses": [
+   {
+    "ref": "2:144",
+    "quote": "فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ"
+   },
+   {
+    "ref": "2:143",
+    "quote": "وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "2:143",
+    "quote": "وَمَا جَعَلْنَا الْقِبْلَةَ الَّتِي كُنْتَ عَلَيْهَا",
+    "t": "Before: praying toward Jerusalem (Bayt al-Maqdis)"
+   },
+   {
+    "ref": "2:144",
+    "quote": "فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ",
+    "t": "After: facing the Ka'bah"
+   }
+  ],
+  "body": "In Sahih al-Bukhari, 'Abd Allah ibn 'Umar (may Allah be pleased with them both) tells it: the people in Quba' were praying the dawn prayer, and someone came to them and said that Qur'an had been sent down to the Prophet ﷺ that night, and that he had been commanded to face the Ka'bah, so they faced it. Their faces had been toward al-Sham (the Levant), so they turned around toward the Ka'bah. Imagine the scene: a whole row turning while in prayer, with no discussion and no putting it off until they finished.\n\nAl-Qurtubi reports that the scholars agree unanimously that the qiblah was the first thing in the Qur'an to be abrogated. And there's a subtle point in it: praying toward Jerusalem didn't come in an ayah commanding it explicitly; it was by the Sunnah, by the Prophet's ﷺ command. And its abrogation came by the Qur'an. Al-Qurtubi and al-Shinqiti mention it as an example of the Sunnah being abrogated by the Qur'an, meaning that the first ruling was established by the Sunnah and the ruling that lifted it came down in an ayah.\n\nAnd the story of Quba' holds a fine lesson that Ibn Kathir mentions: the ruling of the abrogating text is not binding on people until after they know of it, even if it came down earlier. People prayed the afternoon, sunset and night prayers toward Jerusalem while the new ruling had already come down, and they were not told to repeat them. And al-Qurtubi draws on the same story: the people of Quba' kept praying toward Jerusalem until the news of the abrogating ruling reached them, and then they turned toward the Ka'bah. Justice and mercy: no one is held to account for something that hasn't reached him.\n\nAnd the ayah before the change holds reassurance: {{2:143|And never would Allah have caused you to lose your faith}}. The earlier prayer was complete obedience in its time, and its reward is kept safe.\n\nThe qiblah today is the Ka'bah, without any disagreement. But the example teaches you that an abrogated ruling was not a mistake: it was real worship and people were rewarded for it, and that true obedience is the kind that turns with Allah's command the moment it reaches it.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "The scholars agree unanimously that the qiblah was the first thing of the Qur'an to be abrogated.",
+    "r": "2:144",
+    "q_ar": "وَأَجْمَعَ الْعُلَمَاءُ عَلَى أَنَّ الْقِبْلَةَ أَوَّلُ مَا نُسِخَ مِنَ الْقُرْآنِ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Because the people of Quba' kept praying toward Jerusalem until the one who came reached them and told them of the abrogating ruling, and they turned toward the Ka'bah.",
+    "r": "2:144",
+    "q_ar": "لِأَنَّ أَهْلَ قُبَاءٍ لَمْ يَزَالُوا يُصَلُّونَ إِلَى بَيْتِ الْمَقْدِسِ إِلَى أَنْ أَتَاهُمُ الْآتِي فَأَخْبَرَهُمْ بِالنَّاسِخِ فَمَالُوا نَحْوَ الْكَعْبَةِ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The skilled scholars also hold that the Sunnah is abrogated by the Qur'an, and that is found in the qiblah, for praying toward al-Sham was not in the Book of Allah the Exalted.",
+    "r": "2:106",
+    "q_ar": "وَالْحُذَّاقُ أَيْضًا عَلَى أَنَّ السُّنَّةَ تُنْسَخُ بِالْقُرْآنِ وَذَلِكَ مَوْجُودٌ فِي الْقِبْلَةِ، فَإِنَّ الصَّلَاةَ إِلَى الشَّامِ لَمْ تَكُنْ فِي كِتَابِ اللَّهِ تَعَالَى"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And in this is a proof that the ruling of the abrogating text is not binding until after it is known, even if its revelation and conveying came earlier, because they were not commanded to repeat the afternoon, sunset and night prayers.",
+    "r": "2:144",
+    "q_ar": "وَفِي هَذَا دَلِيلٌ عَلَى أَنَّ النَّاسِخَ لَا يَلْزَمُ حُكْمُهُ إِلَّا بَعْدَ الْعِلْمِ بِهِ، وَإِنْ تَقَدَّمَ نُزُولُهُ وَإِبْلَاغُهُ؛ لِأَنَّهُمْ لَمْ يُؤْمَرُوا بِإِعَادَةِ الْعَصْرِ وَالْمَغْرِبِ وَالْعِشَاءِ"
+   },
+   {
+    "b": "adwa",
+    "q": "An example of the Sunnah being abrogated by the Book: the abrogation of facing Jerusalem by facing the Sacred House of Allah; for facing Jerusalem at first only happened by the Sunnah, not by the Qur'an.",
+    "r": "16:101",
+    "q_ar": "فَمِثالُ نَسْخِ السُّنَّةِ بِالكِتابِ: نَسْخُ اسْتِقْبالِ بَيْتِ المَقْدِسِ بِاسْتِقْبالِ بَيْتِ اللَّهِ الحَرامِ؛ فَإنَّ اسْتِقْبالَ بَيْتِ المَقْدِسِ أوَّلًا إنَّما وقَعَ بِالسُّنَّةِ لا بِالقُرْآنِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 399,
+    "q": "While the people were at Quba' in the dawn prayer, someone came to them and said: \"Qur'an has been sent down to the Messenger of Allah ﷺ tonight, and he has been commanded to face the Ka'bah, so face it.\" Their faces were toward al-Sham, so they turned around toward the Ka'bah.",
+    "k": "Book of Prayer",
+    "q_ar": "بَيْنَا النَّاسُ بِقُبَاءٍ فِي صَلاَةِ الصُّبْحِ إِذْ جَاءَهُمْ آتٍ فَقَالَ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَدْ أُنْزِلَ عَلَيْهِ اللَّيْلَةَ قُرْآنٌ، وَقَدْ أُمِرَ أَنْ يَسْتَقْبِلَ الْكَعْبَةَ فَاسْتَقْبِلُوهَا، وَكَانَتْ وُجُوهُهُمْ إِلَى الشَّأْمِ، فَاسْتَدَارُوا إِلَى الْكَعْبَةِ"
+   }
+  ]
+ },
+ {
+  "id": "idda-hawl",
+  "group": "amthila",
+  "title": "The waiting period of a widow: the abrogating ayah comes before the abrogated one in the mushaf",
+  "hook": "In Al-Baqarah there is an abrogating ayah, and six ayahs after it the abrogated one! How can the order be like that? 'Uthman (may Allah be pleased with him) answered.",
+  "verses": [
+   {
+    "ref": "2:234",
+    "quote": "يَتَرَبَّصْنَ بِأَنْفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا"
+   },
+   {
+    "ref": "2:240",
+    "quote": "وَصِيَّةً لِأَزْوَاجِهِمْ مَتَاعًا إِلَى الْحَوْلِ غَيْرَ إِخْرَاجٍ"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "2:240",
+    "quote": "وَصِيَّةً لِأَزْوَاجِهِمْ مَتَاعًا إِلَى الْحَوْلِ غَيْرَ إِخْرَاجٍ",
+    "t": "First: a full year"
+   },
+   {
+    "ref": "2:234",
+    "quote": "يَتَرَبَّصْنَ بِأَنْفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا",
+    "t": "Then: four months and ten days"
+   }
+  ],
+  "body": "We usually expect the abrogating ayah to come after the abrogated one in the mushaf, since it came down after it. But in Surah Al-Baqarah there is a famous example the other way round: an ayah saying that the woman whose husband dies waits four months and ten days, and six ayahs after it, an ayah that mentions a bequest for her of maintenance for a year, that is, a full year in which she does not leave the house.\n\nIbn Kathir says that most scholars hold that the ayah of the year is abrogated by the one before it in the mushaf. And here came a clever question from 'Abd Allah ibn al-Zubayr (may Allah be pleased with them both). In Sahih al-Bukhari, he said to 'Uthman ibn 'Affan (may Allah be pleased with him): this ayah was abrogated by the other ayah, so why do you write it, or leave it in? And 'Uthman answered him: \"O son of my brother, I will not move anything of it from its place.\"\n\nIbn Kathir explains 'Uthman's answer: this is a *tawqifi* matter. *Tawqifi* means something that depends on the Prophet's ﷺ instruction and involves no personal reasoning, and 'Uthman found it fixed in the mushaf after the other, so he kept it in its place. So the order of the ayahs doesn't follow the time of revelation; it follows how the revelation arranged them. And that's why you sometimes find the abrogating before the abrogated.\n\nBut is the ayah of the year abrogated entirely? Here is the difference of opinion. In Sahih al-Bukhari, Mujahid holds that the four months and ten days are the obligatory waiting period, and that Allah gave her the rest of the year, seven months and twenty nights, as a bequest: if she wishes, she stays in the house, and if she wishes, she leaves. So, on his view, both ayahs are in force (*muhkam*), each about something different. Ibn Kathir says this view has a sound direction and the wording gives it some support, and a group of scholars chose it, among them Ibn Taymiyyah, while others rejected it.\n\nSo the summary: the waiting period became four months and ten days. And the difference is over the ayah of the year: was it lifted entirely, or does part of it remain, the right to housing, as an option for the woman? The detailed fiqh (Islamic law) belongs in the books of fiqh. What matters here is that you now know why you may find the abrogating before the abrogated as you read.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "Most scholars said: this ayah is abrogated by the one before it.",
+    "r": "2:240",
+    "q_ar": "قَالَ الْأَكْثَرُونَ: هَذِهِ الْآيَةُ مَنْسُوخَةٌ بِالَّتِي قَبْلَهَا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "So the Commander of the Believers answered him that this is a matter fixed by instruction (*tawqifi*), and: I found it fixed in the mushaf like that, after it, so I keep it where I found it.",
+    "r": "2:240",
+    "q_ar": "فَأَجَابَهُ أَمِيرُ الْمُؤْمِنِينَ بِأَنَّ هَذَا أَمْرٌ تَوْقِيفِيٌّ، وَأَنَا وَجَدْتُهَا مُثَبَّتَةً فِي الْمُصْحَفِ كَذَلِكَ بَعْدَهَا فَأُثْبِتُهَا حَيْثُ وَجَدْتُهَا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "This view has a sound direction, and there is support for it in the wording, and a group chose it, among them the Imam Abu al-'Abbas ibn Taymiyyah.",
+    "r": "2:240",
+    "q_ar": "وَهَذَا الْقَوْلُ لَهُ اتِّجَاهٌ، وَفِي اللَّفْظِ مُسَاعَدَةٌ لَهُ، وَقَدِ اخْتَارَهُ جَمَاعَةٌ مِنْهُمُ: الْإِمَامُ أبو العباس بن تَيْمِيَّةَ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4325,
+    "q": "I said to 'Uthman ibn 'Affan: {{2:240|And those who are taken in death among you and leave wives behind}}: the other ayah has abrogated it, so why do you write it (or: leave it)? He said: O son of my brother, I will not change anything of it from its place.",
+    "k": "Book of Tafsir",
+    "q_ar": "قُلْتُ لِعُثْمَانَ بْنِ عَفَّانَ وَالَّذِينَ يُتَوَفَّوْنَ مِنْكُمْ وَيَذَرُونَ أَزْوَاجًا قَالَ قَدْ نَسَخَتْهَا الآيَةُ الأُخْرَى فَلِمَ تَكْتُبُهَا أَوْ تَدَعُهَا قَالَ يَا ابْنَ أَخِي، لاَ أُغَيِّرُ شَيْئًا مِنْهُ مِنْ مَكَانِهِ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4326,
+    "q": "Allah gave her the completion of the year, seven months and twenty nights, as a bequest: if she wishes, she stays according to her bequest, and if she wishes, she leaves.",
+    "k": "Book of Tafsir",
+    "q_ar": "جَعَلَ اللَّهُ لَهَا تَمَامَ السَّنَةِ سَبْعَةَ أَشْهُرٍ وَعِشْرِينَ لَيْلَةً وَصِيَّةً، إِنْ شَاءَتْ سَكَنَتْ فِي وَصِيَّتِهَا، وَإِنْ شَاءَتْ خَرَجَتْ"
+   }
+  ],
+  "flag": "فيه خلاف: الأكثر على نسخ آية الحول، ومجاهد ومن معه يرونها محكمة في حق السكنى وصية، واختاره ابن تيمية حسب نقل ابن كثير، ورده ابن عبد البر وغيره. المدخل ما رجح."
+ },
+ {
+  "id": "fidya",
+  "group": "amthila",
+  "title": "The ransom in fasting: from choice to obligation",
+  "hook": "There was a time when you could choose: fast Ramadan, or not fast and feed a poor person. What happened after that?",
+  "verses": [
+   {
+    "ref": "2:184",
+    "quote": "وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ"
+   },
+   {
+    "ref": "2:185",
+    "quote": "فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ"
+   },
+   {
+    "ref": "2:187",
+    "quote": "أُحِلَّ لَكُمْ لَيْلَةَ الصِّيَامِ الرَّفَثُ إِلَىٰ نِسَائِكُمْ"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "2:184",
+    "quote": "وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ",
+    "t": "At first: fast or feed"
+   },
+   {
+    "ref": "2:185",
+    "quote": "فَمَنْ شَهِدَ مِنْكُمُ الشَّهْرَ فَلْيَصُمْهُ",
+    "t": "Then: {{2:185|whoever sights [the new moon of] the month, let him fast it}}"
+   }
+  ],
+  "body": "When the fast of Ramadan was first made obligatory, it was something new for people. So the ruling at the start came with some room in it: {{2:184|And upon those who are able ... a ransom [as substitute] of feeding a poor person}}. Whoever was able to fast could fast if he wished, or not fast if he wished and feed a poor person for each day.\n\nIn Sahih al-Bukhari, Salamah ibn al-Akwa' (may Allah be pleased with him) tells that when this ayah came down, whoever wanted to not fast would not fast and would pay the ransom, until the ayah after it came down and abrogated it. The ayah after it is: {{2:185|So whoever sights [the new moon of] the month, let him fast it}}. That was it: fasting became binding.\n\nAl-Shinqiti mentions this example as a model of the lighter being abrogated by the heavier: the choice between fasting and feeding was abrogated by making fasting obligatory. And this shows you that the stages don't always run from heavy to light; sometimes it starts light so people can get used to it, and then the full ruling comes.\n\nBut wait, there's another view. In Sahih al-Bukhari, Ibn 'Abbas (may Allah be pleased with them both) said that it is not abrogated, and that it is about the very old man and the very old woman who cannot fast, so they feed a poor person for each day. And Ibn Kathir brings the two statements together: the upshot is that abrogation is established for the healthy person who is not traveling, by making fasting obligatory for him, while the very old man who cannot fast may break the fast, and most scholars hold that he feeds a poor person for each day. So the two views don't clash the way they seem to at first.\n\nAnd in fasting itself there is another abrogation going the opposite way, which Ibn 'Ashur mentions: if a fasting person fell asleep after sunset before eating his evening meal, eating, drinking and going to his wife became forbidden for him. So the lightening came down: {{2:187|It has been made permissible for you the night preceding fasting to go to your wives [for sexual relations]}}. Ibn 'Ashur says the abrogating ruling here is better in gentleness.\n\nSo look at one surah and one act of worship: once the ruling gets stricter for the sake of reward, and once it gets lighter out of mercy for people, and each time at its right moment.",
+  "src": [
+   {
+    "b": "adwa",
+    "q": "An example of abrogating the lighter with the heavier: the abrogation of the choice between fasting and feeding.",
+    "r": "16:101",
+    "q_ar": "فَمِثالُ نَسْخِ الأخَفِّ بِالأثْقَلِ: نَسْخُ التَّخْيِيرِ بَيْنَ الصَّوْمِ والإطْعامِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "So the upshot of the matter is that abrogation is established for the healthy resident person, by making fasting obligatory upon him.",
+    "r": "2:184",
+    "q_ar": "فَحَاصِلُ الْأَمْرِ أَنَّ النَّسْخَ ثَابِتٌ فِي حَقِّ الصَّحِيحِ الْمُقِيمِ بِإِيجَابِ الصِّيَامِ عَلَيْهِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the abrogating ruling may be better in gentleness, like the abrogation of the prohibition of eating, drinking and going to women in the night of Ramadan after the time of breaking the fast at sunset, if the fasting person slept before having his evening meal.",
+    "r": "2:106",
+    "q_ar": "وقَدْ يَكُونُ النّاسِخُ خَيْرًا في الرِّفْقِ كَنَسْخِ تَحْرِيمِ الأكْلِ والشُّرْبِ وقُرْبانِ النِّساءِ في لَيْلِ رَمَضانَ بَعْدَ وقْتِ الإفْطارِ عِنْدَ الغُرُوبِ إذا نامَ الصّائِمُ قَبْلَ أنْ يَتَعَشّى"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4306,
+    "q": "When {{2:184|And upon those who are able ... a ransom [as substitute] of feeding a poor person}} came down, whoever wanted to not fast would not fast and would pay the ransom, until the ayah after it came down and abrogated it.",
+    "k": "Book of Tafsir",
+    "q_ar": "لَمَّا نَزَلَتْ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ كَانَ مَنْ أَرَادَ أَنْ يُفْطِرَ وَيَفْتَدِيَ حَتَّى نَزَلَتِ الآيَةُ الَّتِي بَعْدَهَا فَنَسَخَتْهَا"
+   },
+   {
+    "b": "bukhari",
+    "id": 4304,
+    "q": "It is not abrogated. It is about the very old man and the very old woman who are not able to fast, so they should feed a poor person in place of each day.",
+    "k": "Book of Tafsir",
+    "q_ar": "لَيْسَتْ بِمَنْسُوخَةٍ، هُوَ الشَّيْخُ الْكَبِيرُ وَالْمَرْأَةُ الْكَبِيرَةُ لاَ يَسْتَطِيعَانِ أَنْ يَصُومَا، فَلْيُطْعِمَانِ مَكَانَ كُلِّ يَوْمٍ مِسْكِينًا"
+   }
+  ],
+  "flag": "رواية ابن عباس في البخاري فيها قراءة غير متواترة للآية (يطوقونه)، والمدخل ما ذكرها. والجمع بين قول سلمة وقول ابن عباس من كلام ابن كثير، وما دخل المدخل في تفاصيل الفدية الفقهية."
+ },
+ {
+  "id": "musabara",
+  "group": "amthila",
+  "title": "One against ten, and then one against two",
+  "hook": "A Muslim was required to stand firm against ten. It was hard on them, so the lightening came down. But is this abrogation, or a lightening?",
+  "verses": [
+   {
+    "ref": "8:65",
+    "quote": "إِنْ يَكُنْ مِنْكُمْ عِشْرُونَ صَابِرُونَ يَغْلِبُوا مِائَتَيْنِ"
+   },
+   {
+    "ref": "8:66",
+    "quote": "الْآنَ خَفَّفَ اللَّهُ عَنْكُمْ وَعَلِمَ أَنَّ فِيكُمْ ضَعْفًا"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "8:65",
+    "quote": "إِنْ يَكُنْ مِنْكُمْ عِشْرُونَ صَابِرُونَ يَغْلِبُوا مِائَتَيْنِ",
+    "t": "First: one against ten"
+   },
+   {
+    "ref": "8:66",
+    "quote": "الْآنَ خَفَّفَ اللَّهُ عَنْكُمْ وَعَلِمَ أَنَّ فِيكُمْ ضَعْفًا",
+    "t": "Then: one against two"
+   }
+  ],
+  "body": "The first ayah of Al-Anfal says that twenty who are steadfast will overcome two hundred, and a hundred will overcome a thousand. And the Companions understood from it that it was a command: a Muslim does not flee from ten. In Sahih al-Bukhari, Ibn 'Abbas (may Allah be pleased with them both) tells that this was hard on the Muslims when it was made obligatory for them that one should not flee from ten, so the lightening came.\n\nAnd the lightening came in the ayah right after it: {{8:66|Now, Allah has lightened [the hardship] for you, and He knows that among you is weakness}}. So a hundred would overcome two hundred, and one would stand firm against two. Ibn Kathir counts this among the examples of abrogation: the abrogation of a Muslim's holding firm against ten of the disbelievers to holding firm against two.\n\nIbn 'Ashur notices something subtle in the numbers: the first ayah has twenty against two hundred, and the abrogating one has a hundred against two hundred. The number of the polytheists stayed the same, and what changed was the number of the Muslims, and for him this is a hint that the reason for the lightening was the growing number of the Muslims, not a smaller number of polytheists. It's as if the army that was counted in hundreds came to be counted in thousands.\n\nHere comes one of the questions of this field: is this really abrogation? Al-Qurtubi reports a view that it is a lightening, not an abrogation, and says about it: \"and this is good.\" Its reasoning is that the basis of the ruling was not lifted: the obligation to stand firm remains, and only the number changed. And in the same place he reports from al-Qadi Ibn al-Tayyib that if part of a ruling, or some of its features, is abrogated, or its number is changed, it is permissible to say that it was abrogated. In other words, the difference here, by their own words, is closer to being about the name: everyone agrees that the ruling got lighter, and the question is what to call it.\n\nAnd this is an important benefit for you: sometimes the scholars differ over the word \"abrogation\" while agreeing on the meaning. So don't take every difference in this field to be a big difference; some of it is a difference in terminology.\n\nAnd the whole ayah teaches you that Allah knows your weakness, doesn't burden you beyond your capacity, and that what is required takes into account the state of the community.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "And among that is the abrogation of the Muslim's holding firm against ten of the disbelievers to holding firm against two.",
+    "r": "2:106",
+    "q_ar": "وَمِنْ ذَلِكَ نَسْخُ مُصَابَرَةِ الْمُسْلِمِ لِعَشَرَةٍ مِنَ الْكَفَرَةِ إِلَى مُصَابَرَةِ الِاثْنَيْنِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "A hint that what required the lightening was the large number of the Muslims, not the small number of the polytheists.",
+    "r": "8:66",
+    "q_ar": "إيماءً إلى أنَّ مُوجِبَ التَّخْفِيفِ كَثْرَةُ المُسْلِمِينَ، لا قِلَّةُ المُشْرِكِينَ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "So on this view it is a lightening, not an abrogation. And this is good.",
+    "r": "8:66",
+    "q_ar": "فَهُوَ عَلَى هَذَا الْقَوْلِ تَخْفِيفٌ لَا نَسْخٌ. وَهَذَا حَسَنٌ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And al-Qadi Ibn al-Tayyib mentioned that if part of a ruling is abrogated, or some of its features, or its number is changed, it is permissible to say that it was abrogated.",
+    "r": "8:66",
+    "q_ar": "وقد ذكر القاضي ابن الطيب أن الحكم إذا نسخ بعضه أو بعض أوصافه، أو غير عدده فجائز أن يقال إنه نسخ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4447,
+    "q": "That was hard on the Muslims when it was made obligatory for them that one should not flee from ten, so the lightening came.",
+    "k": "Book of Tafsir",
+    "q_ar": "شَقَّ ذَلِكَ عَلَى الْمُسْلِمِينَ حِينَ فُرِضَ عَلَيْهِمْ أَنْ لاَ يَفِرَّ وَاحِدٌ مِنْ عَشَرَةٍ، فَجَاءَ التَّخْفِيفُ"
+   }
+  ],
+  "flag": "فيه خلاف في التسمية: هل هو نسخ أو تخفيف، كما نقل القرطبي القولين. المدخل ما رجح."
+ },
+ {
+  "id": "najwa",
+  "group": "amthila",
+  "title": "A charity before speaking with the Messenger: a ruling that lived a short time",
+  "hook": "A ruling in the Qur'an that only a few acted on, and it was lifted quickly. Why did it come down at all? And what remains of it?",
+  "verses": [
+   {
+    "ref": "58:12",
+    "quote": "إِذَا نَاجَيْتُمُ الرَّسُولَ فَقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً"
+   },
+   {
+    "ref": "58:13",
+    "quote": "فَإِذْ لَمْ تَفْعَلُوا وَتَابَ اللَّهُ عَلَيْكُمْ فَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "58:12",
+    "quote": "إِذَا نَاجَيْتُمُ الرَّسُولَ فَقَدِّمُوا بَيْنَ يَدَيْ نَجْوَاكُمْ صَدَقَةً",
+    "t": "First: present a charity"
+   },
+   {
+    "ref": "58:13",
+    "quote": "فَإِذْ لَمْ تَفْعَلُوا وَتَابَ اللَّهُ عَلَيْكُمْ فَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ",
+    "t": "Then: the obligation was lifted"
+   }
+  ],
+  "body": "Imagine that every time you wanted to talk privately with an important person, you had to give in charity first. This was a ruling that came down in Surah Al-Mujadilah: {{58:12|when you [wish to] privately consult the Messenger, present before your consultation a charity}}. *Munajah* is private talk, a confidential conversation between you and the Prophet ﷺ.\n\nWhy did it come down? Al-Qurtubi mentions views on its cause, among them the view of Ibn 'Abbas (may Allah be pleased with them both) that the Muslims used to ask the Messenger of Allah ﷺ so many questions that they made things hard for him, so Allah wanted to lighten things for His Prophet. So this ruling was like a filter: whoever had an important need would give charity and ask, and whoever's need could wait would wait.\n\nThen the lightening came in the ayah after it. It begins with the word *a-ashfaqtum*, {{58:13|Have you feared}}, and Ibn Kathir explains it: were you afraid that this ruling would continue on you, the obligation of charity before consulting the Messenger? And after it: {{58:13|Then when you do not and Allah has forgiven you, then [at least] establish prayer and give zakah}}. Ibn Kathir reports from Qatadah that it lasted only an hour of a day. And Ibn 'Ashur mentions that the reports differ about how long it lasted, and it was said ten days.\n\nBut did the virtue end? No. Al-Shinqiti says that when the obligation was abrogated, it remained recommended and encouraged to give the charity, in place of the abrogated obligation. And Ibn 'Ashur says something close to it: that its being recommended did not stop during the Prophet's ﷺ lifetime, so that the believer's soul would be purer.\n\nSo this example teaches you something important: abrogation sometimes doesn't erase the ruling completely; it lifts the obligation and leaves the virtue. And this short-lived ruling served its purpose in its time, and it remained in the mushaf to remind you of the value of the Prophet's ﷺ time and of good manners with him.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "It came down because the Muslims used to put many questions to the Messenger of Allah ﷺ, until they made things hard for him, so Allah, Mighty and Majestic, wanted to lighten things for His Prophet.",
+    "r": "58:12",
+    "q_ar": "نَزَلَتْ بِسَبَبِ أَنَّ الْمُسْلِمِينَ كَانُوا يُكْثِرُونَ الْمَسَائِلَ عَلَى رَسُولِ اللَّهِ ﷺ حتى شَقُّوا عَلَيْهِ، فَأَرَادَ اللَّهُ عَزَّ وَجَلَّ أَنْ يُخَفِّفَ عَنْ نَبِيِّهِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "That is: did you fear the continuation of this ruling upon you, the obligation of charity before consulting the Messenger?",
+    "r": "58:13",
+    "q_ar": "أَيْ: أَخِفْتُمْ مِنَ اسْتِمْرَارِ هَذَا الْحُكْمِ عَلَيْكُمْ مِنْ وُجُوبِ الصَّدَقَةِ قَبْلَ مُنَاجَاةِ الرَّسُولِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "Otherwise, its being recommended did not stop during the life of the Prophet ﷺ, so that the believer's soul would be purer.",
+    "r": "58:13",
+    "q_ar": "وإلّا فَإنَّ نَدْبَ ذَلِكَ لَمْ يَنْقَطِعْ في حَياةِ النَّبِيءِ ﷺ لِتَكُونَ نَفْسُ المُؤْمِنِ أزْكى"
+   },
+   {
+    "b": "adwa",
+    "q": "That when the obligation of presenting charity before the private consultation was abrogated, giving the charity remained recommended and encouraged, in place of the abrogated obligation.",
+    "r": "16:101",
+    "q_ar": "أنَّ وُجُوبَ تَقْدِيمِ الصَّدَقَةِ أمامَ المُناجاةِ لَمّا نُسِخَ بَقِيَ اسْتِحْبابُ الصَّدَقَةِ ونَدْبُها، بَدَلًا مِنَ الوُجُوبِ المَنسُوخِ"
+   }
+  ],
+  "flag": "مدة بقاء الحكم فيها اختلاف: قتادة قال ساعة من نهار كما نقل ابن كثير، وقيل عشرة أيام كما ذكر ابن عاشور. المدخل ما جزم."
+ },
+ {
+  "id": "qiyam-layl",
+  "group": "amthila",
+  "title": "The night prayer: from the start of Al-Muzzammil to its end",
+  "hook": "The start of Surah Al-Muzzammil commands standing in prayer for about half the night, and its end lightens it. And 'A'ishah (may Allah be pleased with her) tells what happened between them.",
+  "verses": [
+   {
+    "ref": "73:2-3",
+    "quote": "قُمِ اللَّيْلَ إِلَّا قَلِيلًا نِصْفَهُ أَوِ انْقُصْ مِنْهُ قَلِيلًا"
+   },
+   {
+    "ref": "73:20",
+    "quote": "عَلِمَ أَنْ لَنْ تُحْصُوهُ فَتَابَ عَلَيْكُمْ فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "73:2-3",
+    "quote": "قُمِ اللَّيْلَ إِلَّا قَلِيلًا نِصْفَهُ أَوِ انْقُصْ مِنْهُ قَلِيلًا",
+    "t": "At first: {{73:2|Arise [to pray] the night, except for a little}}"
+   },
+   {
+    "ref": "73:20",
+    "quote": "عَلِمَ أَنْ لَنْ تُحْصُوهُ فَتَابَ عَلَيْكُمْ فَاقْرَءُوا مَا تَيَسَّرَ مِنَ الْقُرْآنِ",
+    "t": "Then: {{73:20|so recite what is easy}}"
+   }
+  ],
+  "body": "Surah Al-Muzzammil is Makkan, and it begins with an address to the Prophet ﷺ: {{73:2|Arise [to pray] the night, except for a little}}, then {{73:3|Half of it - or subtract from it a little}}. Half the night, or a bit less than that, or more. Imagine this every night.\n\nIn Sahih Muslim, 'A'ishah (may Allah be pleased with her) was asked about the Prophet's ﷺ night prayer, and she mentioned that Allah made standing in prayer at night obligatory at the start of this surah, so the Prophet ﷺ and his Companions stood in prayer for a whole year, and Allah held back the ending of the surah in the heaven for twelve months, until the lightening came down at its end, and the night prayer became voluntary after it had been obligatory.\n\nThe lightening is in the last ayah of the surah: {{73:20|He has known that you [Muslims] will not be able to do it and has turned to you in forgiveness, so recite what is easy [for you] of the Qur'an}}. And Ibn Kathir reports from Ibn 'Abbas, 'Ikrimah, Mujahid, al-Hasan, Qatadah and others of the early generations that this ayah abrogated the night prayer that Allah had first made obligatory on the Muslims.\n\nAnd the ayah itself mentions people's circumstances: there are the sick, there are people traveling in search of provision, and there are people {{73:20|fighting for the cause of Allah}}. Ibn 'Ashur says that this is another wisdom behind abrogating the fixed length of time in the night prayer: taking into account circumstances that had arisen for the Muslims.\n\nAnd to be faithful, the scholars go into detail here. Ibn 'Ashur holds that the opening of the surah came down in Makkah and its last ayah came down in Madinah, and that the night prayer was obligatory on the Prophet ﷺ in particular, and he counts the words of 'A'ishah (may Allah be pleased with her) as her own understanding. And he says that what the ayah abrogated was fixing the length at half the night, or more or less, and that it became whatever amount is easy, without a fixed measure. Others, like those Ibn Kathir reported from, hold that the obligation was on all the Muslims and was then lifted.\n\nThe lesson: Allah raised the first generation with long nights with the Qur'an, and then the lightening came. The foundation was built, and after that the door was open for everyone according to his capacity.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "Ibn 'Abbas, 'Ikrimah, Mujahid, al-Hasan, Qatadah and more than one of the early generations said: this ayah abrogated the night prayer that Allah had first made obligatory on the Muslims.",
+    "r": "73:20",
+    "q_ar": "وقد قال ابن عباس، وعكرمة، ومجاهد، والحسن، وقتادة، وغير واحد من السلف: إن هذه الآية نسخت الذي كان الله قد أوجبه على المسلمين أولا من قيام الليل"
+   },
+   {
+    "b": "tanwir",
+    "q": "This ayah abrogated fixing the length of the night prayer at half of it, or more, or less, a third of it, and the fixing was replaced by the amount that is easy, without a set measure.",
+    "r": "73:20",
+    "q_ar": "وقد نسخت هذه الآية تحديد مدة قيام الليل بنصفه أو أزيد أو أقل ثلثه، وأصحب التحديد بالمقدار المتيسر من غير ضبط"
+   },
+   {
+    "b": "tanwir",
+    "q": "It was a standing in prayer obligatory on the Prophet ﷺ in particular.",
+    "r": "73:20",
+    "q_ar": "كانَ قِيامًا واجِبًا عَلى النَّبِيءِ ﷺ خاصَّةً"
+   },
+   {
+    "b": "tanwir",
+    "q": "And this is another wisdom for abrogating the fixed time in the night prayer: taking into account circumstances that had arisen for the Muslims.",
+    "r": "73:20",
+    "q_ar": "وهَذِهِ حِكْمَةٌ أُخْرى لِنَسْخِ تَحْدِيدِ الوَقْتِ في قِيامِ اللَّيْلِ وهي مُراعاةُ أحْوالٍ طَرَأتْ عَلى المُسْلِمِينَ"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 1632,
+    "q": "For Allah, Mighty and Majestic, made the night prayer obligatory at the beginning of this surah, so the Prophet of Allah ﷺ and his Companions stood in prayer for a year, and Allah held back its ending in the heaven for twelve months, until Allah sent down the lightening at the end of this surah, and the night prayer became voluntary after being obligatory.",
+    "k": "Book of the Prayer of Travellers and Its Shortening",
+    "q_ar": "فَإِنَّ اللَّهَ عَزَّ وَجَلَّ افْتَرَضَ قِيَامَ اللَّيْلِ فِي أَوَّلِ هَذِهِ السُّورَةِ فَقَامَ نَبِيُّ اللَّهِ صلى الله عليه وسلم وَأَصْحَابُهُ حَوْلاً وَأَمْسَكَ اللَّهُ خَاتِمَتَهَا اثْنَىْ عَشَرَ شَهْرًا فِي السَّمَاءِ حَتَّى أَنْزَلَ اللَّهُ فِي آخِرِ هَذِهِ السُّورَةِ التَّخْفِيفَ فَصَارَ قِيَامُ اللَّيْلِ تَطَوُّعًا بَعْدَ فَرِيضَةٍ"
+   }
+  ],
+  "flag": "فيه خلاف: هل القيام كان واجب على الأمة كلها ثم نسخ (قول من نقل عنهم ابن كثير وظاهر حديث عائشة في مسلم: حول كامل)، أو على النبي صلى الله عليه وسلم خاصة والمنسوخ تحديد المدة (قول ابن عاشور، ويرى آخر آية مدنية، ويسمي كلام عائشة تأويل). المدخل عرض القولين بدون ترجيح، والعنوان والخطاف ما يجزمون بمدة."
+ },
+ {
+  "id": "tubdu",
+  "group": "khilaf",
+  "title": "{{2:284|Whether you show what is within yourselves}}: abrogation or clarification?",
+  "hook": "It was hard on the Companions that they would be held to account for what was in their souls, so they submitted, and the lightening came down. Abrogation or clarification? The scholars differed.",
+  "verses": [
+   {
+    "ref": "2:284",
+    "quote": "وَإِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ"
+   },
+   {
+    "ref": "2:285",
+    "quote": "وَقَالُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ"
+   },
+   {
+    "ref": "2:286",
+    "quote": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا"
+   }
+  ],
+  "steps": [
+   {
+    "ref": "2:284",
+    "quote": "وَإِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ",
+    "t": "First: an ayah heavy on the hearts"
+   },
+   {
+    "ref": "2:285",
+    "quote": "وَقَالُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ",
+    "t": "Then: {{2:285|We hear and we obey}}"
+   },
+   {
+    "ref": "2:286",
+    "quote": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+    "t": "After that: no burden beyond capacity"
+   }
+  ],
+  "body": "At the end of Surah Al-Baqarah there's an ayah that weighs heavily on the heart: {{2:284|Whether you show what is within yourselves or conceal it, Allah will bring you to account for it}}. Every passing thought that crosses your mind, you'll be held to account for? In Sahih Muslim, Abu Hurayrah (may Allah be pleased with him) tells that when it came down, it was very hard on the Companions, so they came to the Prophet ﷺ and knelt down on their knees, and said: we were given deeds we can bear, prayer, fasting, jihad and charity, and this ayah we cannot bear. So he forbade them to say, like the people of the two scriptures before them, \"We hear and we disobey,\" and guided them to say \"We hear and we obey.\" Then, when they said it and their tongues became humbly used to it, there came down after it: {{2:285|And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination}}. And when they did that, Allah abrogated it and sent down: {{2:286|Allah does not charge a soul except [with that within] its capacity}}. Notice the order in the hadith: submission first, and lightening after it. And in Sahih al-Bukhari, from a Companion (the narrator says, I think it was Ibn 'Umar), he said: it was abrogated by the ayah after it.\n\nSo the matter is settled? Not quite. Al-Tabari says that the most fitting view is that it is in force (*muhkam*), not abrogated. His argument is that abrogation only happens if the second ruling negates the first in every respect, and here there is no such complete negation. And he makes clear that being brought to account does not require punishment, and doesn't mean being punished for everything a servant is brought to account for. So the reckoning is one thing, and being punished is another.\n\nThen how did it come in the hadith that it was abrogated? Here you go back to the idea you met before: the earlier scholars used to call clarification and specification \"abrogation.\" And Ibn 'Ashur says at this very ayah that the bringing to account in it is general and is clarified by the proofs of the Shari'ah, and that whoever of the early generations called that abrogation was following an old usage from before the technical terms were fixed, so he used \"abrogation\" in the sense of clarification. And he mentions that there is no disagreement that a mere passing thought, without resolve, is not punished.\n\nOn the other side, al-Shinqiti counts it as real abrogation, and uses it as an example of the lighter abrogating ruling being the better one: had the bringing to account for the passing thoughts of the heart not been abrogated, carrying it out would have been very difficult and hard on the soul.\n\nAnd the practical result that comes out of all their words, whether you call it abrogation or clarification: for a thought that passes through your mind against your will, Allah does not burden you beyond your capacity. The difference is in the naming and in the meaning of the bringing to account. And the details of the reckoning on the Day of Resurrection belong to the unseen, so we stop at the texts there.",
+  "src": [
+   {
+    "b": "tabari",
+    "q": "The most fitting of the views we mentioned for the interpretation of the ayah is the view of those who said: it is in force and not abrogated. That is because abrogation does not occur in a ruling except by its being negated by another that negates it in every respect.",
+    "r": "2:284",
+    "q_ar": "وأولى الأقوال التي ذكرناها بتأويل الآية قول من قال: إنها محكمة، وليست بمنسوخة. وذلك أن النسخ لا يكون في حكم إلا بنفيه بآخر، هو له ناف من كل وجوهه"
+   },
+   {
+    "b": "tabari",
+    "q": "Because being brought to account does not require punishment, nor being taken to task for the sins the servant is brought to account for.",
+    "r": "2:284",
+    "q_ar": "لأن المحاسبة ليست بموجبة عقوبة، ولا مؤاخذة بما حوسب عليه العبد من ذنوبه"
+   },
+   {
+    "b": "adwa",
+    "q": "So had the bringing to account for the passing thoughts of the hearts not been abrogated, carrying it out would have been very difficult and hard on the souls.",
+    "r": "16:101",
+    "q_ar": "فَلَوْ لَمْ تُنْسَخِ المُحاسَبَةُ بِخَطَراتِ القُلُوبِ لَكانَ الِامْتِثالُ صَعْبًا جِدًّا، شاقًّا عَلى النُّفُوسِ"
+   },
+   {
+    "b": "tanwir",
+    "q": "And whoever of the early generations called that abrogation was only following a naming that came before the terms of legal theory were fixed, so he used \"abrogation\" for the meaning of clarification.",
+    "r": "2:284",
+    "q_ar": "وإن من سمى ذلك نسخا من السلف فإنما جرى على تسمية سبقت ضبط المصطلحات الأصولية، فأطلق النسخ على معنى البيان"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 236,
+    "q": "They said: O Messenger of Allah, we were charged with deeds that we can bear: prayer, fasting, jihad and charity, and this ayah has been sent down to you, and we cannot bear it.",
+    "k": "Book of Faith",
+    "q_ar": "فَقَالُوا أَىْ رَسُولَ اللَّهِ كُلِّفْنَا مِنَ الأَعْمَالِ مَا نُطِيقُ الصَّلاَةُ وَالصِّيَامُ وَالْجِهَادُ وَالصَّدَقَةُ وَقَدْ أُنْزِلَتْ عَلَيْكَ هَذِهِ الآيَةُ وَلاَ نُطِيقُهَا"
+   },
+   {
+    "b": "muslim",
+    "id": 236,
+    "q": "When the people recited it and their tongues became humbly used to it, Allah sent down right after it: {{2:285|The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination}}. And when they did that, Allah the Exalted abrogated it, and Allah, Mighty and Majestic, sent down: {{2:286|Allah does not charge a soul except [with that within] its capacity}}.",
+    "k": "Book of Faith",
+    "q_ar": "فَلَمَّا اقْتَرَأَهَا الْقَوْمُ ذَلَّتْ بِهَا أَلْسِنَتُهُمْ فَأَنْزَلَ اللَّهُ فِي إِثْرِهَا آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ كُلٌّ آمَنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ وَقَالُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ فَلَمَّا فَعَلُوا ذَلِكَ نَسَخَهَا اللَّهُ تَعَالَى فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا"
+   },
+   {
+    "b": "bukhari",
+    "id": 4341,
+    "q": "{{2:284|Whether you show what is within yourselves or conceal it}}: he said, it was abrogated by the ayah after it.",
+    "k": "Book of Tafsir",
+    "q_ar": "إِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ قَالَ نَسَخَتْهَا الآيَةُ الَّتِي بَعْدَهَا"
+   }
+  ],
+  "flag": "خلاف: ظاهر حديث أبي هريرة في مسلم وأثر البخاري (أحسبه ابن عمر) إنها نسخت، والشنقيطي يعدها نسخ، والطبري يرى الآية محكمة وإن المحاسبة غير المؤاخذة، وابن عاشور عند الآية نفسها يحمل كلمة النسخ عند السلف على البيان. المدخل ما رجح، وما فصل في الحساب لأنه غيب."
+ },
+ {
+  "id": "qisma",
+  "group": "khilaf",
+  "title": "{{4:8|when [other] relatives and orphans and the needy are present at the [time of] division}}: Ibn 'Abbas swears it was not abrogated",
+  "hook": "Some people said this ayah is abrogated, and Ibn 'Abbas (may Allah be pleased with them both) swears by Allah that it was not abrogated, but people grew careless about it.",
+  "verses": [
+   {
+    "ref": "4:8",
+    "quote": "وَإِذَا حَضَرَ الْقِسْمَةَ أُولُو الْقُرْبَىٰ وَالْيَتَامَىٰ وَالْمَسَاكِينُ فَارْزُقُوهُمْ مِنْهُ وَقُولُوا لَهُمْ قَوْلًا مَعْرُوفًا"
+   },
+   {
+    "ref": "4:11",
+    "quote": "يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ"
+   }
+  ],
+  "body": "Imagine a family dividing up their father's inheritance, and present with them are a relative who has no share, some orphans, and a poor person they know. The Qur'an says: {{4:8|And when [other] relatives and orphans and the needy are present at the [time of] division, then provide for them [something] out of the estate and speak to them words of appropriate kindness}}. Give them something, and speak to them kindly.\n\nNow, the ayahs of inheritance fixed every heir's share exactly: {{4:11|Allah instructs you concerning your children: for the male, what is equal to the share of two females}}. So some scholars said: the ayah of the division was abrogated by the ayahs of inheritance. And Ibn Kathir reports this view from Sa'id ibn al-Musayyib: that it is abrogated, and that it came before the fixed shares of inheritance.\n\nBut in Sahih al-Bukhari there is a strong stance: Ibn 'Abbas (may Allah be pleased with them both) says that people claim this ayah was abrogated, and he swears by Allah that it was not abrogated, but that it is one of the things people have grown careless about. And he explains that those in charge of the estate are of two kinds: one who inherits, and he is the one who gives; and one who does not inherit, and he is the one who speaks with kindness, apologizing gently that he doesn't own anything he can give. And in another report in al-Bukhari from him, it is in force (*muhkam*), not abrogated.\n\nIbn Kathir sums up the subject: they differed over whether it is abrogated or not, on two views. And those who said it is in force differed further: is the giving obligatory or recommended? And he reports a practical story: 'Abidah was put in charge of carrying out a will, so he ordered a sheep to be slaughtered and fed the people this ayah speaks of, and said: were it not for this ayah, this would have been from my own wealth.\n\nNotice the word *muhkam*, \"in force\": it is the opposite of *mansukh*, \"abrogated,\" and it means that its ruling remains and was not lifted. And you also see that a new ruling coming down doesn't always cancel the old one. The ayahs of inheritance fixed the rights, and the ayah of the division adds a noble trait of character on top of the rights, and the two can be combined, which is what Ibn 'Abbas understood.\n\nAnd the lesson, without going into fiqh: don't forget those who are present at the moments of division while in need, even if only with a kind word.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "And they differed: is it abrogated or not? On two views.",
+    "r": "4:8",
+    "q_ar": "وَاخْتَلَفُوا: هَلْ هُوَ مَنْسُوخٌ أَمْ لَا؟ عَلَى قَوْلَيْنِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "From Sa'id ibn al-Musayyib, that he said: it is abrogated; it was before the fixed shares of inheritance.",
+    "r": "4:8",
+    "q_ar": "عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ أَنَّهُ قَالَ: إِنَّهَا مَنْسُوخَةٌ، كَانَتْ قَبْلَ الْفَرَائِضِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "'Abidah was put in charge of a will, so he ordered a sheep, and it was slaughtered, and he fed the people of this ayah, and said: were it not for this ayah, this would have been from my own wealth.",
+    "r": "4:8",
+    "q_ar": "وَلِيَ عُبَيْدَةُ وَصِيَّةً، فَأَمَرَ بِشَاةٍ فَذُبِحَتْ، فَأَطْعَمَ أَصْحَابَ هَذِهِ الْآيَةِ، وَقَالَ: لَوْلَا هَذِهِ الْآيَةُ لَكَانَ هَذَا مِنْ مَالِي"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 2647,
+    "q": "People claim that this ayah was abrogated. No, by Allah, it was not abrogated, but it is among the things people have grown careless about. They are two kinds of guardians: a guardian who inherits, and that is the one who provides; and a guardian who does not inherit, and that is the one who speaks with kindness, saying: I do not have the right to give you.",
+    "k": "Book of Wills",
+    "q_ar": "إِنَّ نَاسًا يَزْعُمُونَ أَنَّ هَذِهِ الآيَةَ نُسِخَتْ، وَلاَ وَاللَّهِ مَا نُسِخَتْ، وَلَكِنَّهَا مِمَّا تَهَاوَنَ النَّاسُ، هُمَا وَالِيَانِ وَالٍ يَرِثُ، وَذَاكَ الَّذِي يَرْزُقُ، وَوَالٍ لاَ يَرِثُ، فَذَاكَ الَّذِي يَقُولُ بِالْمَعْرُوفِ، يَقُولُ لاَ أَمْلِكُ لَكَ أَنْ أُعْطِيَكَ"
+   },
+   {
+    "b": "bukhari",
+    "id": 4370,
+    "q": "{{4:8|and orphans and the needy}}: he said, it is in force and not abrogated.",
+    "k": "Book of Tafsir",
+    "q_ar": "وَالْيَتَامَى وَالْمَسَاكِينُ قَالَ هِيَ مُحْكَمَةٌ وَلَيْسَتْ بِمَنْسُوخَةٍ"
+   }
+  ],
+  "flag": "خلاف: سعيد بن المسيب وغيره قالوا منسوخة، وابن عباس في البخاري قال محكمة، واللي قالوا محكمة اختلفوا في الوجوب والاستحباب كما نقل ابن كثير. المدخل ما رجح ولا أفتى."
+ },
+ {
+  "id": "ayat-al-sayf",
+  "group": "khilaf",
+  "title": "The \"ayah of the sword\": did it abrogate all the ayahs of patience and pardon?",
+  "hook": "You hear that one ayah abrogated many ayahs. This view exists, and there are other views alongside it. Here are the views and who held them.",
+  "verses": [
+   {
+    "ref": "9:5",
+    "quote": "فَإِذَا انْسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدْتُمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ"
+   },
+   {
+    "ref": "47:4",
+    "quote": "فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً"
+   },
+   {
+    "ref": "8:61",
+    "quote": "وَإِنْ جَنَحُوا لِلسَّلْمِ فَاجْنَحْ لَهَا"
+   }
+  ],
+  "body": "In Surah At-Tawbah there is an ayah that many scholars call \"the ayah of the sword\": {{9:5|And when the sacred months have passed, then kill the polytheists wherever you find them and capture them and besiege them}}. It came in the context of the declaration of disassociation at the start of the surah, with a respite of four months before it.\n\nAnd here the commentators differed a great deal. Al-Qurtubi reports from al-Husayn ibn al-Fadl that this ayah abrogated every ayah in the Qur'an that mentions turning away and patience with the harm done by enemies.\n\nBut there are other views in the same place. One of them is their difference over captives. The ayah of Surah Muhammad says: {{47:4|and either [confer] favor afterwards or ransom [them]}}. *Mann*, \"favor,\" is setting the captive free without anything in return, and *fida'*, \"ransom,\" is for something in return. Ibn Kathir reports that al-Dahhak and al-Suddi said that the ayah of the sword is the one abrogated, by the ayah of Muhammad, while Qatadah said the reverse, and al-Qurtubi attributes the reverse to Mujahid and Qatadah. Al-Qurtubi reports that Ibn Zayd said both ayahs are in force, and al-Qurtubi says: \"and that is the correct view,\" because setting free, killing and ransoming continued to be the Prophet's ﷺ rulings regarding them from the first war, the day of Badr. And al-Tabari also says that the correct view, in his opinion, is that the ayah of Muhammad is in force and not abrogated.\n\nThe same goes for the ayah of Al-Anfal: {{8:61|And if they incline to peace, then incline to it [also]}}. Ibn 'Ashur reports that those who said it is about the polytheists said this was at the start of the matter and was then abrogated by the ayah of At-Tawbah, and Qatadah and 'Ikrimah said that Bara'ah (Surah At-Tawbah) abrogated every truce. Ibn 'Ashur himself, though, says that the ayah of At-Tawbah specifies the generality in the ayah of Al-Anfal or clarifies what it left general, and that it is not abrogation in any way. And he reports from Ibn al-'Arabi that the claim of abrogation here is a mere claim, because the conditions of abrogation are not met in it, and that the matter of making peace goes according to the state of the Muslims and their interest.\n\nSo when you hear that the ayah of the sword abrogated this and that, know that this is one view among several, and that the commentators differed over each ayah individually: some said abrogated, some said in force, and some said specification or clarification. This entry only reports the views and who held them, and the weighing of them belongs to the people of knowledge.\n\nThe rulings on war, peace and treaties have their details with the people of knowledge, and we give no fatwa (legal ruling) on them here. The aim is for you to know that the picture is wider than a single sentence that spreads among people.",
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "Then they differed. Al-Husayn ibn al-Fadl said: this abrogated every ayah in the Qur'an in which there is mention of turning away and of patience with the harm of enemies.",
+    "r": "9:5",
+    "q_ar": "ثُمَّ اخْتَلَفُوا، فَقَالَ الْحُسَيْنُ بْنُ الْفَضْلِ: نَسَخَتْ هَذِهِ كُلَّ آيَةٍ فِي الْقُرْآنِ فِيهَا ذِكْرُ الْإِعْرَاضِ وَالصَّبْرِ عَلَى أَذَى الْأَعْدَاءِ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And Ibn Zayd said: the two ayahs are in force. And this is the correct view, because setting free, killing and ransoming never ceased to be among the rulings of the Messenger of Allah ﷺ regarding them, from the first war he fought against them, which was the day of Badr.",
+    "r": "9:5",
+    "q_ar": "وَقَالَ ابْنُ زَيْدٍ: الْآيَتَانِ مُحْكَمَتَانِ. وَهُوَ الصَّحِيحُ، لِأَنَّ الْمَنَّ وَالْقَتْلَ وَالْفِدَاءَ لَمْ يَزَلْ مِنْ حُكْمِ رَسُولِ اللَّهِ ﷺ فِيهِمْ مِنْ أَوَّلِ حَرْبٍ حَارَبَهُمْ، وَهُوَ يَوْمُ بَدْرٍ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Then the commentators differed over this ayah of the sword. Al-Dahhak and al-Suddi said: it is abrogated by the saying of the Exalted: {{47:4|and either [confer] favor afterwards or ransom [them]}}.",
+    "r": "9:5",
+    "q_ar": "ثُمَّ اخْتَلَفَ الْمُفَسِّرُونَ فِي آيَةِ السَّيْفِ هَذِهِ، فَقَالَ الضَّحَّاكُ وَالسُّدِّيُّ: هِيَ مَنْسُوخَةٌ بِقَوْلِهِ تَعَالَى: فَإِمَّا مَنًّا بَعْدُ وَإِمَّا فِدَاءً"
+   },
+   {
+    "b": "tabari",
+    "q": "The correct view on that, in our opinion, is that this ayah is in force and not abrogated.",
+    "r": "47:4",
+    "q_ar": "والصواب من القول عندنا في ذلك أن هذه الآية محكمة غير منسوخة"
+   },
+   {
+    "b": "tanwir",
+    "q": "So it specifies the generality that is in the pronoun of *janahu* (\"they incline\") or clarifies what it left general, and it is not abrogation in any way.",
+    "r": "8:61",
+    "q_ar": "فهي مخصصة العموم الذي في ضمير جنحوا أو مبينة إجماله، وليست من النسخ في شيء"
+   }
+  ],
+  "flag": "موضوع حساس وفيه خلاف كبير: عرضت أقوال الحسين بن الفضل والضحاك والسدي ومجاهد وقتادة وابن زيد كما نقلها القرطبي وابن كثير، وقول قتادة وعكرمة وكلام ابن عاشور وابن العربي في آية الأنفال كما نقلها ابن عاشور. الترجيحات المذكورة منسوبة لأصحابها (القرطبي والطبري في الأسرى، وابن عاشور وابن العربي في الأنفال)، والمدخل نفسه ما رجح ولا أفتى. يحتاج مراجعة مختص."
+ },
+ {
+  "id": "taqwa",
+  "group": "khilaf",
+  "title": "{{3:102|as He should be feared}} and {{64:16|as much as you are able}}: abrogation or explanation?",
+  "hook": "One ayah commands you to {{3:102|fear Allah as He should be feared}}, and another ayah says \"as much as you are able.\" Did the second abrogate the first?",
+  "verses": [
+   {
+    "ref": "3:102",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ"
+   },
+   {
+    "ref": "64:16",
+    "quote": "فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ"
+   }
+  ],
+  "body": "In Ali 'Imran: {{3:102|fear Allah as He should be feared}}. And in At-Taghabun: {{64:16|So fear Allah as much as you are able}}. If you read the first on its own, you might be afraid: who can manage perfect *taqwa* (God-consciousness, being mindful of Allah)? Ibn Kathir reports Ibn Mas'ud's (may Allah be pleased with him) explanation of the true fear of Allah: that Allah is obeyed and not disobeyed, remembered and not forgotten, thanked and not met with ingratitude. And Ibn Kathir says its chain is sound (*sahih*) and *mawquf*, meaning that it is the words of Ibn Mas'ud himself, not of the Prophet.\n\nSo did the ayah of At-Taghabun come to lighten it and abrogate it? Ibn Kathir reports that Sa'id ibn Jubayr, Abu al-'Aliyah, al-Rabi' ibn Anas, Qatadah, Muqatil ibn Hayyan, Zayd ibn Aslam, al-Suddi and others held that it is abrogated. And al-Shinqiti says that most scholars hold it is abrogated by the ayah of At-Taghabun.\n\nBut al-Shinqiti himself goes on: and some of them said it clarifies what is meant, so \"as He should be feared\" means: to the extent of one's ability. And Ibn Kathir reports from Ibn 'Abbas (may Allah be pleased with them both) that it was not abrogated, and that fearing Him as He should be feared is that people strive in His cause as striving is due to Him, and that the blame of any blamer does not hold them back where Allah is concerned.\n\nIbn 'Ashur sees them combined, and says the truth is that it is clarification, not abrogation: the true fear of Allah is that there be no shortcoming in it, and no putting on a show of something that isn't one's own deed, and that is the meaning of *ma istata'tum*, \"as much as you are able,\" because ability is capacity, and *taqwa* is something people are capable of. So, on his words, there is no clash between the two ayahs at all, and the second makes the first clear.\n\nAnd this is an example that shows you how the word \"abrogation\" among the early generations could be wider. Those who said abrogation and those who said clarification end up meeting on this: Allah doesn't ask of you more than you can bear, and you are required to give all your effort.\n\nSo don't despair when you read *haqqa tuqatihi*, \"as He should be feared.\" Give everything you can, and on the view of those who combined the two ayahs, that is the true fear of Allah in your case.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "Sa'id ibn Jubayr, Abu al-'Aliyah, al-Rabi' ibn Anas, Qatadah, Muqatil ibn Hayyan, Zayd ibn Aslam, al-Suddi and others held that this ayah is abrogated.",
+    "r": "3:102",
+    "q_ar": "وَقَدْ ذَهَبَ سَعِيدُ بْنُ جُبَيْرٍ، وَأَبُو الْعَالِيَةِ، وَالرَّبِيعُ بْنُ أَنَسٍ، وَقَتَادَةُ، وَمُقَاتِلُ بْنُ حَيَّانَ، وَزَيْدُ بْنُ أَسْلَمَ، وَالسُّدِّيُّ وَغَيْرُهُمْ إِلَى أَنَّ هَذِهِ الْآيَةَ مَنْسُوخَةٌ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "It was not abrogated; rather, fearing Him as He should be feared is that they strive in His cause as striving is due to Him, and that the blame of a blamer does not take hold of them where Allah is concerned.",
+    "r": "3:102",
+    "q_ar": "لم تنسخ، ولكن حق تقاته أن يجاهدوا في سبيله حق جهاده، ولا تأخذهم في الله لومة لائم"
+   },
+   {
+    "b": "adwa",
+    "q": "Most scholars hold that it is abrogated by His saying",
+    "r": "3:102",
+    "q_ar": "أكثر العلماء على أنها منسوخة بقوله"
+   },
+   {
+    "b": "adwa",
+    "q": "And some of them said: it clarifies what is meant by it, so His saying \"as He should be feared\" means: to the extent of one's ability.",
+    "r": "3:102",
+    "q_ar": "وقال بعضهم: هي مبينة للمراد منها فقوله: حق تقاته، أي: بقدر الطاقة"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the true fear of Allah is that there be no shortcoming in it, and no making a show of what is not one's own deed, and that is the meaning of the saying of the Exalted",
+    "r": "3:102",
+    "q_ar": "وحق التقوى هو أن لا يكون فيها تقصير، وتظاهر بما ليس من عمله، وذلك هو معنى قوله تعالى"
+   }
+  ],
+  "flag": "خلاف: أكثرهم على النسخ كما قال الشنقيطي ونقل ابن كثير، وابن عباس وابن عاشور على إنها غير منسوخة وإن الثانية مبينة. المدخل ما رجح."
+ },
+ {
+  "id": "wasiyya",
+  "group": "khilaf",
+  "title": "The {{2:180|bequest for the parents and near relatives}} after the ayahs of inheritance",
+  "hook": "An ayah in Al-Baqarah prescribed that a Muslim make a bequest for his parents and relatives. Then the inheritance ayahs came down. What happened to the bequest?",
+  "verses": [
+   {
+    "ref": "2:180",
+    "quote": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ الْمَوْتُ إِنْ تَرَكَ خَيْرًا الْوَصِيَّةُ لِلْوَالِدَيْنِ وَالْأَقْرَبِينَ بِالْمَعْرُوفِ"
+   },
+   {
+    "ref": "4:11",
+    "quote": "يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنْثَيَيْنِ"
+   }
+  ],
+  "body": "Before the ayahs of inheritance came down, there were no fixed shares for each relative. So this came down in Al-Baqarah: {{2:180|Prescribed for you when death approaches [any] one of you if he leaves wealth [is that he should make] a bequest for the parents and near relatives according to what is acceptable}}. The word for \"wealth\" here is *khayr*, literally \"good,\" and it means money. The meaning is: if you have money and death approaches you, make a bequest for your parents and relatives, fairly.\n\nIbn Kathir says this was obligatory, on the sounder of the two views, before the ayah of inheritance came down, and when the ayah of the fixed shares came down, it abrogated it. In other words, once Allah Himself fixed the share of the parents, the children and the spouses in Surah An-Nisa', it was no longer left to a person to decide for himself what to give his heirs. And in Sahih al-Bukhari, Ibn 'Abbas (may Allah be pleased with them both) tells that the wealth used to go to the child, and the bequest to the parents, so Allah abrogated of that what He wished and fixed the shares: {{4:11|for the male, what is equal to the share of two females}}, and for each of the two parents a sixth.\n\nBut Ibn Kathir mentions a second view: that the ayah is abrogated for those who inherit and remains established for those who do not inherit, and this is the position of Ibn 'Abbas, al-Hasan and Masruq. So parents who inherit took their right through the inheritance shares, and for the relative who doesn't inherit, the bequest remains lawful on this view.\n\nAnd there is a fine question among the scholars of legal theory (*usul*): what exactly abrogated the ayah? The ayahs of inheritance? Or a hadith? A hadith is narrated in the Sunan collections whose meaning is that Allah has given everyone with a right his right, so there is no bequest for an heir, and it is not in the two Sahihs (al-Bukhari and Muslim). Al-Qurtubi says it reached us as an *ahad* report (narrated through a limited number of chains), but the consensus of the Muslims on its meaning joined it. Al-Qurtubi mentions that the skilled imams hold that the Qur'an can be abrogated by the Sunnah, and mentions that al-Shafi'i disallowed this. And al-Shinqiti discusses the question and says there is no proof that the view of those who said the bequest for the parents and near relatives is abrogated by the hadith is false.\n\nDon't get lost in the details of legal theory. The general picture: there was a stage in which the bequest \"according to what is acceptable\" organized how wealth was distributed, and after it came the detailed division from Allah. The scholars differ over how it was abrogated and how far the abrogation reaches, and the fiqh rulings on bequests today belong in the books of fiqh.\n\nAnd the ayah teaches you that the law didn't move people suddenly from one state to another; it came to them with the fair bequest first, and after that it spelled out the rights for them in detail.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "That was obligatory, on the sounder of the two views, before the ayah of inheritance came down; then when the ayah of the fixed shares came down, it abrogated this.",
+    "r": "2:180",
+    "q_ar": "وَقَدْ كَانَ ذَلِكَ وَاجِبًا -عَلَى أَصَحِّ الْقَوْلَيْنِ -قَبْلَ نُزُولِ آيَةِ الْمَوَارِيثِ، فَلَمَّا نَزَلَتْ آيَةُ الْفَرَائِضِ نَسَخَتْ هَذِهِ"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And among them are those who said: it is abrogated regarding whoever inherits, and established regarding whoever does not inherit; and that is the position of Ibn 'Abbas, al-Hasan and Masruq.",
+    "r": "2:180",
+    "q_ar": "وَمِنْهُمْ مَنْ قَالَ: إِنَّهَا مَنْسُوخَةٌ فِيمَنْ يَرِثُ، ثَابِتَةٌ فِيمَنْ لَا يَرِثُ، وَهُوَ مَذْهَبُ ابْنِ عَبَّاسٍ، وَالْحَسَنِ، وَمَسْرُوقٍ"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And the skilled imams hold that the Qur'an is abrogated by the Sunnah.",
+    "r": "2:106",
+    "q_ar": "وَحُذَّاقُ الْأَئِمَّةِ عَلَى أَنَّ الْقُرْآنَ يُنْسَخُ بِالسُّنَّةِ"
+   },
+   {
+    "b": "adwa",
+    "q": "And from here you know that there is no proof that the view of whoever said that the {{2:180|bequest for the parents and near relatives}} is abrogated by the hadith is false.",
+    "r": "16:101",
+    "q_ar": "وَمِن هُنا تَعْلَمُ: أنَّهُ لا دَلِيلَ عَلى بُطْلانِ قَوْلِ مَن قالَ: إنَّ الوَصِيَّةَ لِلْوالِدَيْنِ والأقْرَبِينَ مَنسُوخَةٌ بِحَدِيثِ"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 2635,
+    "q": "The wealth used to be for the child, and the bequest was for the parents; so Allah abrogated of that what He wished, and made {{4:11|for the male, what is equal to the share of two females}}, and made for the parents, {{4:11|to each one of them is a sixth}}.",
+    "k": "Book of Wills",
+    "q_ar": "كَانَ الْمَالُ لِلْوَلَدِ، وَكَانَتِ الْوَصِيَّةُ لِلْوَالِدَيْنِ، فَنَسَخَ اللَّهُ مِنْ ذَلِكَ مَا أَحَبَّ، فَجَعَلَ لِلذَّكَرِ مِثْلَ حَظِّ الأُنْثَيَيْنِ، وَجَعَلَ لِلأَبَوَيْنِ لِكُلِّ وَاحِدٍ مِنْهُمَا السُّدُسَ"
+   }
+  ],
+  "flag": "حديث «لا وصية لوارث» مو في الصحيحين: عند أحمد والترمذي والنسائي وابن ماجه من حديث عمرو بن خارجة (قال الترمذي: حسن صحيح)، وعند أحمد وأبي داود والترمذي من حديث أبي أمامة (قال الترمذي: حسن)، حسب حواشي موسوعة التفسير المأثور عند البقرة 180، والقرطبي يقول آحاد انضم له الإجماع؛ فذكر بالمعنى بصيغة يروى. وفيه خلاف في الناسخ (آية المواريث أو الحديث) وفي مدى النسخ. المدخل ما رجح ولا أفتى."
+ }
+]

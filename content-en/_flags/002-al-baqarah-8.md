@@ -1,0 +1,13 @@
+- [ruling] 2:189 new moons as measurements of time for worship and Hajj; entering houses from the back in *ihram* (al-Sa'di). Translated as is.
+- [ruling] 2:190-193 fighting: al-Sa'di "after the emigration ... after they had been commanded to hold back their hands"; his list of forbidden transgressions (women, the insane, children, monks, mutilation, killing animals, cutting trees "for no benefit that comes back to the Muslims"). The editorial note asking for a balanced presentation of jihad rulings kept. *Fitnah* left untranslated as in Saheeh.
+- [ruling] 2:195 "destruction": Abu Ayyub's report (Ibn Kathir) that it means leaving spending and jihad; al-Sa'di's two things. Translated as is.
+- [ruling] 2:196 Hajj and 'umrah details (prevented, ill, *tamattu'*) only summarized in the Arabic; the hadith "Take your rites from me" (via al-Sa'di, no grading). 'Umrah glossed "the lesser pilgrimage".
+- [ruling] 2:197 the three "no"s: *rafath* = "no marital relations, and no talk about them"; *fusuq* = sins; *jidal* = no fighting or raised-voice arguments. Tokens used for the Saheeh words; list kept at 3 items. Editorial note on the Yemenis travelling without provisions (al-Bukhari) kept.
+- [ruling] 2:198-199 trading during Hajj allowed "as long as it doesn't distract you"; Quraysh at Muzdalifah (editorial note, two Sahihs from 'A'ishah). Translated as is.
+- [hadith] 2:201 the editorial note that it was the Prophet's most frequent prayer (two Sahihs, Anas): kept.
+- [ruling] 2:203 the days of *tashriq*, "people are guests of Allah during them" (al-Sa'di). Translated as is.
+- [hadith] Suhayb al-Rumi as the reason for 2:207: editorial note on its chain kept.
+- [attribute] 2:210 "that Allah should come to them in covers of clouds": Saheeh token only, no comment in the Arabic.
+- [aqidah] 2:213 Ibn 'Abbas "Between Noah and Adam there were ten generations, all of them following a law of truth"; "the original state of humanity was *tawhid*, and associating partners came later". *Qurun* rendered "generations".
+- [term] *taqwa* used in transliteration in two places with gloss "fearing Allah" (2:189, 2:197).
+- [other] Unmarked quotes made tokens: 2:177, 2:186, 2:187 (recap), 2:85, 3:142, 2:215 (preview), and all unvoweled repeats of 2:189-214.

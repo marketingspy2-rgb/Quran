@@ -33,12 +33,7 @@ export const ORD = ['', 'الأولى', 'الثانية', 'الثالثة', 'ا�
 // The juz a story is filed under: the juz where its surah ENDS (a surah that spans two juz is told whole there).
 const JUZ_END = [[1, 1], [2, 3], [3, 4], [4, 6], [5, 7], [6, 8], [7, 9], [8, 10], [10, 11], [11, 12], [14, 13], [16, 14], [17, 15], [20, 16],
   [22, 17], [24, 18], [26, 19], [28, 20], [32, 21], [35, 22], [38, 23], [40, 24], [45, 25], [50, 26], [57, 27], [66, 28], [77, 29], [114, 30]];
-// Madinah mushaf: juz 1 is pages 1-21, then every juz is 20 pages (juz 30 runs to 604).
-export const juzOfPage = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
 export const juzOf = num => JUZ_END.find(([last]) => num <= last)[1];
-// Surahs that begin and end inside a mushaf page opened by another surah, with that page (Madinah mushaf).
-// They have no page of their own, so the page that holds them stands for them too.
-export const INSIDE_PAGE = { 84: 589, 88: 592, 90: 594, 93: 596, 94: 596, 96: 597, 99: 599, 101: 600, 102: 600, 104: 601, 105: 601, 107: 602, 108: 602, 110: 603, 111: 603, 113: 604, 114: 604 };
 
 const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 const HARAKAT =/[ً-ْٰٓ]/; // tashkeel, maddah above (طسٓمٓ), dagger alef
@@ -77,6 +72,41 @@ export function parseStory(md, file) {
 
   const { paras, sources, words } = parseBlocks(blocks, tail, file);
   return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words };
+}
+
+// English edition (content-en/stories, same file names): "# Ad-Duha" or "# Al-Baqarah: Episode 3: tagline".
+// Ayahs are written as {{93:3|exact Saheeh International words}} (checked by the translation tools).
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+export const SURAH_EN = JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '../content-en/surahs.json'), 'utf8'));
+// Translated editions (English, and the languages built on it): `lang` (from i18n/langs.json) gives the word for
+// "Episode", the "Ayahs X to Y" pattern of a heading, and the surah names (default: the English ones).
+const EN_LANG = { episode: 'Episode', ayahs: 'Ayahs? (\\d+) to (\\d+)', ayahsText: 'Ayahs $1 to $2' };
+export function parseStoryEn(md, file, lang = EN_LANG, names = SURAH_EN) {
+  const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const m = file.match(/^(\d{3})-([a-z-]+?)(?:-(\d{1,2}))?\.md$/);
+  if (!m) throw new Error(`${file}: name must look like 093-ad-duha.md or 002-al-baqarah-12.md`);
+  const num = +m[1], ep = m[3] ? +m[3] : 0;
+  if (!names[num]) throw new Error(`${file}: no surah ${num}`);
+  const slug = file.replace(/\.md$/, '').replace(/^\d{3}-/, '');
+  const name = names[num][0];
+  const det = md.indexOf('<details>');
+  const body = det < 0 ? md : md.slice(0, det), tail = det < 0 ? '' : md.slice(det);
+  const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
+  const h = blocks.shift();
+  if (!h || !h.startsWith('# ')) throw new Error(`${file}: missing "# title"`);
+  const heading = h.slice(2).trim();
+  const said = heading.match(new RegExp(reEsc(lang.episode) + ' (\\d+)'));
+  if (ep && (!said || +said[1] !== ep)) throw new Error(`${file}: title must say "${lang.episode} ${ep}"`);
+  if (!ep && said) throw new Error(`${file}: title names an episode but the file has no episode number`);
+  const title = ep ? `${name}: ${lang.episode} ${ep}` : name;
+  let sub = heading.replace(/^[^:]*:?/, '').replace(new RegExp('^\\s*' + reEsc(lang.episode) + ' \\d+\\s*:?'), '').replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+  if (!sub && blocks[0] && !/^[#\-(*]|\*\*|\{\{/.test(blocks[0]) && !blocks[0].includes('\n') && blocks[0].length <= 160) sub = blocks.shift();
+  const range = heading.match(new RegExp('\\(' + lang.ayahs + '\\)', 'i'));
+  if (!sub && range) sub = lang.ayahsText.replace('$1', range[1]).replace('$2', range[2]);
+  const { paras, sources, words } = parseBlocks(blocks, tail, file);
+  return { file, slug, num, ep, juz: juzOf(num), title, name, sub, paras, sources, words, en: true };
 }
 
 // Paragraphs, lists, notes and the sources list of one story (or one mushaf page).
@@ -126,7 +156,7 @@ export function parsePages(md, file) {
     const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
     const { paras, sources, words } = parseBlocks(blocks, tail, `${file} page ${pg}`);
     const slug = `${m[2]}-p${pg}`;
-    return { file, slug, num, ep: i + 1, pg, pjuz: juzOfPage(pg), juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words, text: body };
+    return { file, slug, num, ep: i + 1, pg, juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words, text: body };
   });
   if (!pages.length) throw new Error(`${file}: no "## صفحة" sections`);
   pages.forEach((p, i) => { if (i && p.pg !== pages[i - 1].pg + 1) throw new Error(`${file}: page ${p.pg} does not follow page ${pages[i - 1].pg}`); });
@@ -134,16 +164,20 @@ export function parsePages(md, file) {
 }
 
 // Split one paragraph into text / verse (** with tashkeel) / bold (** without) / quote (*) segments.
+// English: {{ref|text}} is a verse, *italic* a transliterated word, **bold** emphasis.
 function inline(p, file) {
   const out = [];
-  const re = /\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*/g;
+  const re = /\{\{([0-9:,\-]+)\|([^{}]+)\}\}|\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*/g;
   let last = 0, x;
   while ((x = re.exec(p))) {
     if (x.index > last) out.push({ t: 'text', s: p.slice(last, x.index) });
-    if (x[1] != null) {
+    if (x[1] != null) out.push({ t: 'verse', s: x[2].trim(), r: x[1] });
+    else if (x[3] != null && !HARAKAT.test(x[3])) out.push({ t: 'bold', s: x[3].trim() });
+    else if (x[4] != null && /[A-Za-z]/.test(x[4])) out.push({ t: 'em', s: x[4].trim() });
+    else if ((x[1] = x[3]) != null) {
       // A lone " * " inside a verse run separates two verses; show it the way the other stories do.
       out.push(HARAKAT.test(x[1]) ? { t: 'verse', s: x[1].trim().replace(/\s+\*\s+/g, '، ') } : { t: 'bold', s: x[1].trim() });
-    } else out.push({ t: 'quote', s: x[2].trim() });
+    } else out.push({ t: 'quote', s: x[4].trim() });
     last = re.lastIndex;
   }
   if (last < p.length) out.push({ t: 'text', s: p.slice(last) });
@@ -180,7 +214,7 @@ function glossFor(story, glossary) {
   if (!glossary) return map;
   const prose = wordKey(story.paras.flatMap(p => p.items ? p.items.flat() : p.segs).filter(s => s.t === 'text').map(s => s.s).join(''));
   for (const g of glossary) {
-    if (g.surahs && !g.surahs.includes(story.num) && !(story.also || []).some(a => g.surahs.includes(a.num))) continue;
+    if (g.surahs && !g.surahs.includes(story.num)) continue;
     for (const m of g.match) { const k = wordKey(m); if (!prose.includes(stemKey(k))) map.set(k, g.id); }
   }
   return map;
@@ -189,7 +223,32 @@ function glossFor(story, glossary) {
 // Render the story body. With narration, every narrated word gets data-w (its index in
 // the narration timing) and every recited verse gets data-v, so the player can light them.
 // With a glossary, the first time a listed hard word appears in a verse it becomes tappable (data-g).
-export function renderStory(story, narration, glossary) {
+
+// Ayah numbers for a paragraph that is only a verse of the story's own surah: the verse is matched letter by letter
+// (no tashkeel, one hamza/alif form) against content/words/quran.json. A whole ayah, a run of ayat, or part of one ayah.
+let QK = null;
+const akey = s => norm(s).replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/ء/g, '');
+function quranKeys() {
+  if (!QK) QK = JSON.parse(fs.readFileSync(new URL('../content/words/quran.json', import.meta.url), 'utf8')).ayahs.map(a => a.map(akey));
+  return QK;
+}
+// Returns { from, to } (1-based ayah numbers) or null. `after` prefers the first match after the last one numbered,
+// so a repeated ayah (فبأي آلاء ربكما تكذبان) gets the number of the place the story has reached.
+export function findAyat(surah, text, after = 0) {
+  const A = quranKeys()[surah - 1], t = akey(text);
+  if (!A || t.length < 4) return null;
+  const hits = [];
+  for (let i = 0; i < A.length; i++) {
+    let c = '';
+    for (let j = i; j < A.length && c.length < t.length; j++) { c += A[j]; if (c === t) { hits.push({ from: i + 1, to: j + 1 }); break; } }
+  }
+  if (!hits.length) for (let i = 0; i < A.length; i++) if (t.length >= 8 && A[i].includes(t)) hits.push({ from: i + 1, to: i + 1, part: true });
+  return hits.find(h => h.from > after) || hits[0] || null;
+}
+const ayahMark = n => `<span class="anum" aria-label="آية ${toAr(n)}">${toAr(n)}</span>`;
+
+const COND = /^(وللي جاي من قصة|ولو كنت ماشي معنا بالترتيب|Coming from the story of |If you['’]re reading in order,)/;
+export function renderStory(story, narration, glossary, figures = []) {
   let wmap = null, vmap = null, wi = 0;
   const report = { words: 0, matched: 0, verses: 0, versesMatched: 0, glossed: [] };
   const gmap = glossFor(story, glossary), gused = new Set();
@@ -215,6 +274,8 @@ export function renderStory(story, narration, glossary) {
   }
   const segHTML = segs => segs.map(s => {
     if (s.t === 'bold') return `<strong>${esc(s.s)}</strong>`;
+    if (s.t === 'em') return `<em>${esc(s.s)}</em>`;
+    if (s.r) return `<span class="v" data-r="${s.r}" role="button" tabindex="0">${esc(s.s)}</span>`;
     if (s.t !== 'text') {
       const cls = s.t === 'verse' ? 'v' : 'v q';
       const k = vmap ? vmap(s.s) : -1;
@@ -228,19 +289,80 @@ export function renderStory(story, narration, glossary) {
       return j == null ? esc(tok) : `<span class="w" data-w="${j}">${esc(tok)}</span>`;
     }).join('');
   }).join('');
+  // A paragraph that is only a verse of this surah reads as one recited passage: its ayah number(s) follow the words,
+  // and consecutive verse paragraphs are joined below into one passage.
+  let lastAyah = 0;
+  const ayahPara = p => {
+    if (p.k !== 'p' || !p.segs || story.lang === 'en') return null;
+    const v = p.segs.filter(x => x.t === 'verse' && !x.r);
+    if (v.length !== 1 || p.segs.some(x => x.t !== 'verse' && (x.t !== 'text' || x.s.replace(/[.،:؛!؟«»"\s]/g, '')))) return null;
+    const hit = findAyat(story.num, v[0].s, lastAyah);
+    if (!hit) return null;
+    lastAyah = hit.to;
+    const seg = v[0];
+    let inner;
+    if (hit.to === hit.from) inner = segHTML([seg]) + '\u00A0' + ayahMark(hit.from);
+    else {
+      // Split the verse at each ayah's end so every number sits where its ayah ends.
+      const toks = seg.s.split(/\s+/).filter(Boolean), keys = quranKeys()[story.num - 1];
+      const parts = []; let cur = [], acc = '', a = hit.from, want = keys[a - 1];
+      for (const tok of toks) {
+        cur.push(tok); acc += akey(tok);
+        if (acc === want && a <= hit.to) { parts.push({ s: cur.join(' ').replace(/[،,]$/, ''), n: a }); cur = []; acc = ''; a++; want = keys[a - 1]; }
+      }
+      if (cur.length || parts.length !== hit.to - hit.from + 1) inner = segHTML([seg]) + '\u00A0' + ayahMark(hit.to);
+      else inner = parts.map(x => segHTML([{ ...seg, s: x.s }]) + '\u00A0' + ayahMark(x.n)).join(' ');
+    }
+    return `<p class="ayah">${inner}</p>`;
+  };
   const html = story.paras.map(p => {
     if (p.k === 'h') return `<h2>${segHTML(p.segs)}</h2>`;
+    const ap = ayahPara(p);
+    if (ap) return ap;
     if (p.k === 'ul' || p.k === 'ol') return `<${p.k}>${p.items.map(it => `<li>${segHTML(it)}</li>`).join('')}</${p.k}>`;
-    return `<p${p.k === 'note' ? ' class="note"' : ''}>${segHTML(p.segs)}</p>`;
+    // «وللي جاي من قصة…»: a paragraph written for the reader who has just come from the story before this one.
+    // The app shows it only to them (src/app.js); someone who opened this story from a link never sees it.
+    const cond = p.k === 'p' && p.segs[0] && p.segs[0].t === 'text' && COND.test(p.segs[0].s.trimStart());
+    return `<p${p.k === 'note' ? ' class="note"' : cond ? ' class="cond"' : ''}>${segHTML(p.segs)}</p>`;
   });
+  // Illustrations (content/illustrations.json): each figure sits right after the paragraph it belongs to.
+  for (const f of [...figures].sort((a, b) => b.at - a.at)) html.splice(f.at + 1, 0, figureHTML(f));
+  // Consecutive verse paragraphs become one passage (the ayah numbers keep them apart).
+  for (let i = html.length - 1; i > 0; i--)
+    if (html[i].startsWith('<p class="ayah">') && html[i - 1].startsWith('<p class="ayah">'))
+      html.splice(i - 1, 2, html[i - 1].slice(0, -4) + ' ' + html[i].slice('<p class="ayah">'.length));
   // The closing reflective question (last paragraph ending in "؟") reads as the story's last beat.
   for (let i = html.length - 1; i >= Math.max(0, html.length - 3); i--) {
-    if (/؟\s*<\/p>$|؟<\/span><\/p>$/.test(html[i])) { html[i] = html[i].replace(/^<p>/, '<p class="end">'); break; }
+    if (/[؟?]\s*<\/p>$|[؟?]<\/span><\/p>$/.test(html[i])) { html[i] = html[i].replace(/^<p>/, '<p class="end">'); break; }
   }
   return { html: html.join('\n'), report };
 }
 
-export function renderSources(story) {
+// One illustration. Width/height are given so the page never jumps while it loads.
+export function figureHTML(f) {
+  return `<figure class="art"><img src="${f.dir || 'illustrations/'}${esc(f.file)}" alt="${esc(f.alt)}" width="1280" height="720" loading="lazy" decoding="async">${f.caption ? `<figcaption>${esc(f.caption)}</figcaption>` : ''}</figure>`;
+}
+
+// Where each illustration of a story goes: "after" is a few words copied from the paragraph it follows
+// (tashkeel and punctuation ignored). It must match exactly one paragraph, so a story edit can't silently move a picture.
+export function placeFigures(story, list) {
+  const texts = story.paras.map(p => norm((p.items ? p.items.flat() : p.segs).map(s => s.s).join(' ')));
+  return list.map(f => {
+    // "heading": the picture opens that section (exact heading text); "after": a few words of a paragraph.
+    const key = norm(f.heading || f.after || '');
+    const hits = key ? texts.map((t, i) => (f.heading ? story.paras[i].k === 'h' && t === key : t.includes(key)) ? i : -1).filter(i => i >= 0) : [];
+    if (hits.length !== 1) throw new Error(`illustrations: ${f.file} in ${story.slug}: "${f.heading ? 'heading' : 'after'}" matches ${hits.length} paragraphs (needs exactly 1): ${f.heading || f.after}`);
+    return { ...f, at: hits[0] };
+  });
+}
+
+// lang: 'ar', or a translated edition's entry of i18n/langs.json (the English one by default for 'en').
+const EN_SOURCES = { sourcesLabel: 'Sources', sourcesNote: 'English meanings of the ayahs: Saheeh International. Every other quotation (scholars, hadith) is our own translation of the Arabic.' };
+export function renderSources(story, lang = 'ar') {
   if (!story.sources.length) return '';
-  return `<details class="sources"><summary>المصادر</summary><ul>${story.sources.map(s => `<li>${esc(s)}</li>`).join('')}</ul></details>`;
+  const md = s => esc(s).replace(/\{\{[0-9:,\-]+\|([^{}]+)\}\}/g, '“$1”').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  const L = lang === 'en' ? EN_SOURCES : lang && typeof lang === 'object' ? lang : null;
+  // A translated edition says once, under every story, where the ayahs' meanings come from.
+  const extra = L ? [L.sourcesNote] : [];
+  return `<details class="sources"><summary>${L ? esc(L.sourcesLabel) : 'المصادر'}</summary><ul>${story.sources.concat(extra).map(s => `<li>${L ? md(s) : esc(s)}</li>`).join('')}</ul></details>`;
 }

@@ -1,0 +1,11 @@
+- [attribute] "And your Lord has come" and Ibn 'Uthaymeen's "This coming is His own coming... how is this coming? That is what we have no knowledge of": Allah's coming rendered literally as Saheeh does; the "without asking how" point kept in the body and in the sources line.
+- [attribute] "Ibn 'Abbas says: 'He hears and He sees'" (on *al-mirsad*): translated literally.
+- [aqidah] "He didn't say 'for my Hereafter'... The life of this world is not, in reality, life" (Ibn 'Uthaymeen, with his oath "No, by Allah"): translated literally.
+- [aqidah] al-Sa'di "addressed with this on the Day of Resurrection, and... at the time of the death throes" (السياق rendered "death throes").
+- [ruling] "There are no days in which righteous deeds are more beloved to Allah" (ten days of Dhul-Hijjah, jihad exception): our own translation; "صححه الألباني" rendered "graded sahih (authentic) by al-Albani".
+- [hadith] "seventy thousand reins" (Muslim 2842): our own translation.
+- [hadith] Jabir "The odd is the day of 'Arafah, and the even is the day of sacrifice": the Arabic says its grading needs confirming; kept.
+- [arabic] "*Al-hijr*, here 'perception'": Saheeh renders حجر as "one of perception"; I explained that the word means a barrier/mind, as Ibn Kathir's point needs. The input's ⟨WORD 2:60⟩ marker was wrong (that is الحَجَر "the stone") and ignored; likewise the ⟨WORD 2:41⟩ etc. for *lamma*.
+- [arabic] "Notice that the very same word comes in both cases": Saheeh's "tries him" appears in 89:15 and the first part of 89:16 ("He tries him"), so the point carries.
+- [other] "the myths of the Israelites" (خرافات الإسرائيليين, Ibn Kathir on Iram): translated literally; reviewer may want a softer gloss such as "Isra'iliyyat, stories taken from the People of the Book", but I did not add one.
+- [term] جهاد kept as "jihad in the way of Allah", unglossed.

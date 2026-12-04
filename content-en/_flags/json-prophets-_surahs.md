@@ -1,0 +1,19 @@
+- [other] No «» quotes in the source; ayah phrases were found with an n-gram locate over every note and the clear verbatim or near-verbatim quotes (3+ words) were made into Saheeh tokens. Plain colloquial paraphrases (e.g. 10.note "ينجي الله بدنه...", 15.note "خلق الإنسان من طين", 105.note "كيدهم ضيعه الله") were kept as prose.
+- [other] 4.note and 6.note: the lists of prophets' names follow 4:163 and 6:84-86 but skip words of the ayahs (e.g. "the Descendants", "all [of them] We guided"), so they cannot be a contiguous Saheeh token; rendered as prose name lists with Saheeh's English names. 50.note's list is verbatim 50:12-14 and is a token.
+- [arabic] 69.note: حملناكم: the surah addresses the listeners as if they were on the ship; Saheeh renders "We carried your ancestors". Kept the token and explained: "*hamalnakum*, literally 'We carried you'; Saheeh International renders it as 'We carried your ancestors'."
+- [arabic] 69.note: the rhyming pattern الطاغية، عاتية، الخاطئة، رابية and طغى kept as transliterations with Saheeh's English glosses in brackets; the shared sound does not carry into English.
+- [arabic] 69.note: the note's explanation of صرصر عاتية as "cold, severe" (باردة شديدة) rendered as prose "a bitterly cold, violent wind", not as a token (Saheeh: "screaming, violent wind").
+- [arabic] 91.note: أشقاها and بطغواها (one word each) kept transliterated with Saheeh's wording in brackets.
+- [arabic] 38.note: أواب explained as *awwab* (أواب) "someone who keeps coming back to his Lord", alongside Saheeh 38:30 "one repeatedly turning back [to Allah]".
+- [arabic] 11.note: the refrain ألا بعدا rendered "away with" (*ala bu'dan*) as Saheeh does.
+- [arabic] 85.note: قتل أصحاب الأخدود given as Saheeh token 85:4 "Cursed were the companions of the trench" (literally "were killed"); not discussed since the note does not discuss the word.
+- [aqidah] 3.note: Jesus "a created human being", his creation without a father like Adam's: rendered literally.
+- [aqidah] 4.note: "they did not kill him, nor did they crucify him" (4:157) given as token; the note says the surah answers the claim "decisively".
+- [aqidah] 19.note: al-Biqa'i on Allah being far above having a son: rendered literally.
+- [other] 66.note: "خيانة في الدين مو في العرض" (the wives of Noah and Lot) rendered "a betrayal in religion, not in honor"; "وبلغت" rendered "reached the highest rank" (the Arabic only says "she reached/attained").
+- [other] 66.note: the opening incident in the Prophet's house with some of his wives is only alluded to; kept vague as in the Arabic.
+- [other] 79.note: Pharaoh's word ("I am your most exalted lord", 79:24) is only alluded to in the Arabic; left unquoted.
+- [source] 2.src (shared by 39 other notes): "Al-Biqa'i (Nazm al-Durar, the aim of the surah)"; 3.src Ibn 'Ashur (al-Tahrir wa al-Tanwir); 12.src al-Sa'di (Taysir al-Karim al-Rahman).
+- [source] 46.note: "as the scholars of tafsir say" al-Ahqaf = "high, winding sand"; no named source in the Arabic.
+- [term] 2.note "qiblah" glossed; tawhid glossed once in 4.note ("worshipping Allah alone"); 7.note "mushaf" glossed.
+- [other] 20.note: التابوت rendered "the chest", اليم "the river" (Saheeh 20:39 "the chest ... the river"); 28.note likewise.

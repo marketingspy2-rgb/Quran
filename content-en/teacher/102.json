@@ -1,0 +1,53 @@
+{
+ "s": 102,
+ "line": "A story about a race with no finish line",
+ "about": "Eight ayahs about the race of \"who has more\" that keeps people busy until the grave, and a question waiting for them about pleasure.",
+ "hook": {
+  "q": "What are people racing today to have more of than everyone else?",
+  "tip": "Write what they say: followers, money, phones, brands. Then say: the surah didn't say what the competition is in, so every generation can put in what it has."
+ },
+ "story": {
+  "text": [
+   "People racing: who has more money, more children, more status. And the race never stops; a person grows old and his greed is still like a young man's.",
+   "Until he reaches the graveyard. And here the surah picks an unusual word: \"you visit\". A visit, meaning it isn't the last stop."
+  ],
+  "moment": "Allah called them visitors, and did not call them residents",
+  "momentNote": "Al-Sa'di's words: a visitor goes back, and the grave is a visit, with a return after it.",
+  "tip": "Ask them: if you go to visit someone, do you stay with them forever? No, you go back home. Then read the second ayah and let them work out the meaning themselves."
+ },
+ "ayat": [1, 8],
+ "words": [
+  { "w": "ألهاكم", "a": 1, "m": "keeps you busy", "ex": "Something took your attention until you forgot what matters most." },
+  { "w": "التكاثر", "a": 1, "m": "wanting to have more than others", "ex": "Not just more: more than so-and-so." },
+  { "w": "زرتم", "a": 2, "m": "a visit is something temporary", "ex": "You visit someone and go back home. The grave is a visit, and after it comes the resurrection." },
+  { "w": "عين اليقين", "a": 7, "m": "seeing with the eyes", "ex": "What he wouldn't believe by hearing, he will see with his own eyes." }
+ ],
+ "wordsSrc": "Ibn 'Uthaymeen and al-Sa'di, as in the surah's story",
+ "latifa": {
+  "t": "Competing in what? The surah didn't say",
+  "body": "Al-Sa'di says Allah didn't mention the thing they compete in, so that it covers everything people compete in: wealth, children, supporters and status. The surah left a blank so that every generation can fill it in for itself.",
+  "ask": "If you filled the blank with something from your own time, what would you write?",
+  "answer": "Any honest answer works: followers, likes, brands, certificates. What matters is that they see themselves in the surah.",
+  "src": "al-Sa'di"
+ },
+ "discuss": {
+  "q": "The Prophet ﷺ, Abu Bakr and 'Umar ate dates and meat and drank water, and he said: «you will be asked about this pleasure». Does that mean good food is wrong?",
+  "reveal": "No. Al-Sa'di says the question is: did you thank Him for it? The blessing itself isn't the problem; the question is what you did with it.",
+  "kbar": "A question for adults: the Prophet ﷺ said that what is truly yours of your wealth is three things: what you ate and finished, what you wore and wore out, and charity you sent ahead. Of everything you have, how much is really yours?",
+  "src": "Sahih Muslim, and al-Sa'di"
+ },
+ "events": ["Competing for more keeps people busy", "It keeps them busy until they visit the graveyards", "{{102:3|No! You are going to know}}, twice", "They see the Hellfire with the eye of certainty", "They are asked about pleasure"],
+ "close": {
+  "say": "The surah began with competing for more: you want more. And it ended with pleasure: you'll be asked about what you have.",
+  "why": "As if it's saying: instead of running after what you don't have, ask yourself about what you do have.",
+  "ask": "What race are you in right now, without knowing where the finish line is?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What does \"diverts you\" (alhakum) mean?", "o": ["Made you happy", "Keeps you busy", "Tired you out", "Made you rich"], "a": 1, "why": "Ibn 'Uthaymeen: keeps you busy." },
+  { "f": "fh", "q": "Why does it say {{102:2|Until you visit the graveyards}}, and not \"live in\" them?", "o": ["Because the grave is close by", "Because a visitor goes back, which points to the resurrection", "Because they visited their families", "For no reason"], "a": 1, "why": "Al-Sa'di: He called them visitors, and did not call them residents." },
+  { "f": "fh", "q": "How many times is {{102:3|No! You are going to know}} repeated?", "o": ["Once", "Twice", "Three times", "Four times"], "a": 1, "why": "Al-Hasan al-Basri: a warning after a warning." },
+  { "f": "fh", "q": "What was the pleasure the Prophet ﷺ meant when he said \"you will be asked about this pleasure\"?", "o": ["A palace and gold", "Dates, water and meat", "New clothes", "Horses"], "a": 1, "why": "The story of the man from the Ansar in Sahih Muslim." },
+  { "f": "td", "q": "According to the hadith, of all your wealth, what is truly yours?", "o": ["What's in the bank", "What you ate, wore and gave in charity", "What you inherited", "What you hide away"], "a": 1, "why": "Sahih Muslim: what you ate and finished, or wore and wore out, or gave in charity and sent ahead." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen", "al-Sa'di", "Ibn Kathir", "Sahih Muslim (2038, 2958)", "al-Bukhari (6514) and Muslim (2960)", "al-Biqa'i, Nazm al-Durar"]
+}

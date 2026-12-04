@@ -1,0 +1,56 @@
+{
+ "s": 96,
+ "line": "A story about the first word",
+ "about": "The first part of the Qur'an revealed: \"Read\", in the cave of Hira'. Then the story of a man trying to stop a servant from praying, and the answer: prostrate and draw near.",
+ "hook": {
+  "q": "If you had to choose the first word of the most important book in the world, what would you choose?",
+  "tip": "Write down their suggestions. Then say: the first word of the Qur'an to come down was \"Iqra'\", \"Read\", and it came down to a man who didn't know how to read. What does that mean?"
+ },
+ "story": {
+  "text": [
+   "The Prophet ﷺ was in the cave of Hira', alone, worshipping for nights at a time. The angel came to him and said: \"Iqra'\", which means \"Read\" or \"Recite\". He replied: \"I am not a reader.\" Three times, and each time the angel squeezed him hard.",
+   "Then the first ayahs of the Qur'an came down. He went back home afraid, saying to Khadijah: \"Wrap me up, wrap me up!\" She calmed him and counted out his character for him: you keep ties with your relatives, you speak the truth, and you honour the guest."
+  ],
+  "moment": "Never! Be glad, for by Allah, Allah will never disgrace you.",
+  "momentNote": "The words of Khadijah (may Allah be pleased with her), in al-Bukhari and Muslim. She knew from his deeds that Allah would not let him be lost.",
+  "tip": "Ask them: Khadijah didn't just say \"don't be afraid\". She counted out his deeds for him. Why is that more comforting?"
+ },
+ "ayat": [1, 19],
+ "words": [
+  { "w": "علق", "a": 2, "m": "a piece of thick red blood", "ex": "A human being's beginning: a small piece of blood." },
+  { "w": "الأكرم", "a": 3, "m": "abundant in generosity and kindness, vast in giving", "ex": "And part of His generosity is that He taught you." },
+  { "w": "بالقلم", "a": 4, "m": "that by which knowledge is preserved and rights are recorded", "ex": "Every piece of knowledge that reached you, and every contract that keeps your rights safe, had a pen behind it." },
+  { "w": "ليطغى", "a": 6, "m": "he goes beyond his limits", "ex": "When he sees himself as having no need of his Lord." },
+  { "w": "لنسفعا", "a": 15, "m": "We will surely seize him by his forelock with a violent seizing", "ex": "The forelock is the front of the head." },
+  { "w": "الزبانية", "a": 18, "m": "the keepers of Hell", "ex": "He calls his gang, and Allah calls the angels of Hell." }
+ ],
+ "wordsSrc": "al-Sa'di, al-Tafsir al-Muyassar and Ibn 'Uthaymeen, as in the surah's story",
+ "latifa": {
+  "t": "{{96:7|Because he sees himself self-sufficient}}: not being self-sufficient, but seeing yourself that way",
+  "body": "It didn't say: when he becomes self-sufficient. It said: when he sees himself as self-sufficient. Ibn 'Uthaymeen explains it: when he sees himself as needing nothing because he is healthy, he forgets illness; when he sees himself as needing nothing because he is full, he forgets hunger. The same piece of blood from the start of the surah has started to feel it needs no one.",
+  "ask": "What's the difference between being rich and seeing yourself as having no need of your Lord?",
+  "answer": "Being rich is a blessing. The problem is feeling you don't need Allah, so you transgress. And however much a person becomes, he is still in need.",
+  "src": "Ibn 'Uthaymeen"
+ },
+ "discuss": {
+  "q": "Abu Jahl threatened to step on the neck of the Prophet ﷺ while he was prostrating. And the last ayah says: {{96:19|No! Do not obey him. But prostrate and draw near [to Allah]}}. Why is prostration in particular the answer?",
+  "reveal": "The Prophet ﷺ said: «The closest a servant is to his Lord is while he is prostrating, so make plenty of du'a». Abu Jahl wants to keep him away from prostration, and the answer is: prostrate more, and come closer.",
+  "kbar": "A question for adults: al-Sa'di says these words apply to everyone who forbids good and everyone who is forbidden from it. Who or what is trying to keep you away from good today?",
+  "src": "Sahih Muslim, and al-Sa'di"
+ },
+ "events": ["The Prophet ﷺ worships in the cave of Hira'", "The angel says: Read", "The first ayahs come down: Recite in the name of your Lord", "He goes back afraid, and Khadijah comforts him", "Abu Jahl forbids a servant when he prays", "The reply comes: Do not obey him. But prostrate and draw near"],
+ "orderT": "Put the story in order, from the cave to the last ayah",
+ "close": {
+  "say": "The surah began with \"Read\", and a man alone in a cave, afraid. And it ended with \"prostrate and draw near\", and the same man praying in front of everyone, paying no attention to the most powerful man in Makkah.",
+  "why": "Al-Biqa'i notices that the end of the surah went back to its beginning, because «there is no prayer except with recitation».",
+  "ask": "When did you last make your prostration long, and make du'a as if you were truly close?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Where did the first ayahs of the Qur'an come down?", "o": ["In the Sacred Mosque", "In the cave of Hira'", "In Madinah", "In Ta'if"], "a": 1, "why": "The hadith of the beginning of revelation in al-Bukhari and Muslim." },
+  { "f": "fh", "q": "What did the Prophet ﷺ reply when the angel said \"Read\"?", "o": ["I'm ready", "I am not a reader", "Who are you?", "He stayed silent"], "a": 1, "why": "Meaning: I don't know how to read." },
+  { "f": "fh", "q": "How did Khadijah comfort the Prophet ﷺ?", "o": ["She told him to forget about it", "She counted out his good character for him", "She took him to a doctor", "She told him to go back to the cave"], "a": 1, "why": "You keep ties with your relatives, you speak the truth, you carry the burden of the weak, you honour the guest." },
+  { "f": "fh", "q": "Who was forbidding the Prophet ﷺ from praying?", "o": ["Abu Lahab", "Abu Jahl", "Abu Talib", "Abu Sufyan"], "a": 1, "why": "Ibn Kathir: it came down about Abu Jahl." },
+  { "f": "td", "q": "What should you do when you recite the last ayah of the surah?", "o": ["Stop", "A prostration of recitation is prescribed for you", "Repeat the surah", "Recite Al-Fatihah"], "a": 1, "why": "It is a place of prostration in recitation, and the Companions prostrated at it with the Prophet ﷺ." }
+ ],
+ "srcs": ["al-Bukhari (3, 4958) and Muslim (160, 482, 578, 2797)", "al-Sa'di", "al-Tafsir al-Muyassar", "Ibn 'Uthaymeen", "Ibn Kathir", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

@@ -1,0 +1,2338 @@
+[
+ {
+  "id": "bahr-musa",
+  "group": "sham",
+  "title": "The sea that parted for Moses",
+  "hook": "A people on the run, an army behind them, and a sea in front of them. And suddenly there was a dry path through the sea",
+  "verses": [
+   {
+    "ref": "2:50",
+    "quote": "وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ فَأَنْجَيْنَاكُمْ وَأَغْرَقْنَا آلَ فِرْعَوْنَ وَأَنْتُمْ تَنْظُرُونَ"
+   },
+   {
+    "ref": "26:63",
+    "quote": "فَأَوْحَيْنَا إِلَىٰ مُوسَىٰ أَنِ اضْرِبْ بِعَصَاكَ الْبَحْرَ فَانْفَلَقَ فَكَانَ كُلُّ فِرْقٍ كَالطَّوْدِ الْعَظِيمِ"
+   },
+   {
+    "ref": "20:77",
+    "quote": "فَاضْرِبْ لَهُمْ طَرِيقًا فِي الْبَحْرِ يَبَسًا لَا تَخَافُ دَرَكًا وَلَا تَخْشَىٰ"
+   },
+   {
+    "ref": "44:24",
+    "quote": "وَاتْرُكِ الْبَحْرَ رَهْوًا إِنَّهُمْ جُنْدٌ مُغْرَقُونَ"
+   }
+  ],
+  "body": "Imagine a whole people leaving Egypt by night, with Pharaoh (Fir'awn) and his soldiers behind them, and a sea in front of them. This is the moment the ayah (verse) mentions: {{2:50|And [recall] when We parted the sea for you and saved you and drowned the people of Pharaoh while you were looking on}}. *Faraqna*, \"We parted,\" means We split and opened. Allah inspired Moses (Musa, peace be upon him) to strike the sea with his staff, and it split apart, and every part of the water became like a great mountain, and this is the meaning of \"like a great towering mountain\"; the *tawd* is a mountain.\n\nWhere was this sea? Ibn 'Ashur says it was the sea they knew, the Sea of al-Qulzum, which today they call the Red Sea. And al-Alusi says it was al-Qulzum according to the correct view, and Abu al-Su'ud mentions it and mentions with it the possibility that it was the Nile. So the best-known view among the scholars of tafsir is that it was the Red Sea between Egypt and Sinai, and the point on the map is approximate because the Qur'an didn't specify the exact place of the crossing.\n\nAnd in Surah Ta-Ha there is a description of the path itself: {{20:77|strike for them a dry path through the sea}}. *Yabasan* means dry, not mud or mire, {{20:77|you will not fear being overtaken [by Pharaoh] nor be afraid [of drowning]}}. *Darak* is being caught up with, and the meaning is: don't fear that Pharaoh and his soldiers will catch up with you and overtake you, and don't fear drowning in the sea.\n\nAnd after they crossed, what happened? Ibn Kathir mentions that when Moses and the Children of Israel had crossed the sea, Moses wanted to strike it with his staff a second time so it would go back to how it was and become a barrier between them and Pharaoh, and the command came to him: {{44:24|And leave the sea in stillness. Indeed, they are an army to be drowned}}. Leave it as it is, still and open, because Allah had decreed drowning for this army; so they went in after them and the water closed over them.\n\nAnd notice the last words of the ayah in Al-Baqarah: \"while you were looking on.\" Al-Sa'di points out that Allah blessed them with complete rescue and with the drowning of their enemy while they watched with their own eyes, so that they would be content. So the blessing wasn't just rescue; it was rescue while they watched with their own eyes the drowning of the one who used to slaughter their sons.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the (al-), \"the,\" in \"the sea\" refers to the sea they knew, I mean the Sea of al-Qulzum, which today is called the Red Sea.",
+    "r": "2:50",
+    "q_ar": "و(ال) في البحر وهو البحر الذي عهدوه أعني بحر القلزم المسمى اليوم بالبحر الأحمر"
+   },
+   {
+    "b": "alusi",
+    "q": "{{26:63|Then We inspired to Moses, \"Strike with your staff the sea}}: it is al-Qulzum according to the correct view.",
+    "r": "26:63",
+    "q_ar": "فأوحينا إلى موسى أن اضرب بعصاك البحر هو القلزم على الصحيح"
+   },
+   {
+    "b": "abusuud",
+    "q": "{{26:63|Then We inspired to Moses, \"Strike with your staff the sea}}: al-Qulzum or the Nile.",
+    "r": "26:63",
+    "q_ar": "فأوحينا إلى موسى أن اضرب بعصاك البحر القلزم أو النيل"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "When he and the Children of Israel had crossed the sea, Moses wanted to strike it with his staff so that it would return to how it had been.",
+    "r": "44:24",
+    "q_ar": "لما جاوز هو وبنو إسرائيل البحر أراد موسى أن يضربه بعصاه حتى يعود كما كان"
+   },
+   {
+    "b": "saadi",
+    "q": "Allah blessed them with complete rescue and the drowning of their enemy while they were looking on, so that they would be content.",
+    "r": "2:50",
+    "q_ar": "من الله عليهم بالنجاة التامة وإغراق عدوهم وهم ينظرون لتقر أعينهم"
+   }
+  ],
+  "lat": 29.9,
+  "lon": 32.55,
+  "cert": "taqribi",
+  "where": "The Red Sea between Egypt and Sinai; the exact place of the crossing is not known"
+ },
+ {
+  "id": "tur",
+  "group": "sham",
+  "title": "Al-Tur: the Mount of Sinai",
+  "hook": "A mountain where Allah called out to Moses, where He took the covenant from the Children of Israel, and by which He swore in two surahs",
+  "verses": [
+   {
+    "ref": "2:63",
+    "quote": "وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُمْ بِقُوَّةٍ"
+   },
+   {
+    "ref": "19:52",
+    "quote": "وَنَادَيْنَاهُ مِنْ جَانِبِ الطُّورِ الْأَيْمَنِ وَقَرَّبْنَاهُ نَجِيًّا"
+   },
+   {
+    "ref": "28:29",
+    "quote": "فَلَمَّا قَضَىٰ مُوسَى الْأَجَلَ وَسَارَ بِأَهْلِهِ آنَسَ مِنْ جَانِبِ الطُّورِ نَارًا"
+   },
+   {
+    "ref": "23:20",
+    "quote": "وَشَجَرَةً تَخْرُجُ مِنْ طُورِ سَيْنَاءَ تَنْبُتُ بِالدُّهْنِ وَصِبْغٍ لِلْآكِلِينَ"
+   },
+   {
+    "ref": "95:2",
+    "quote": "وَطُورِ سِينِينَ"
+   },
+   {
+    "ref": "52:1",
+    "quote": "وَالطُّورِ"
+   }
+  ],
+  "body": "One mountain whose name comes again and again in the Qur'an, and it has a whole surah that begins by swearing by it: \"By the mount\" (*wa al-Tur*). What is this mountain?\n\nIbn 'Ashur says that al-Tur is the proper name of a mountain in the wilderness of Sinai, and he mentions a view that the word *tur* was originally a name for any mountain in an ancient language and then became the proper name of this mountain. And al-Razi, in the first of the explanations he mentions, says it is a well-known mountain on which Allah spoke to Moses (Musa, peace be upon him), and he mentions a second explanation, that what is meant in Surah At-Tur is any great mountain. The Qur'an calls it once *Tur Sayna'* and once *Tur Sinin*, both rendered \"Mount Sinai.\" And Abu al-Su'ud says it is the mountain of Moses between Egypt and Aylah, and mentions, as something \"it was said,\" that it is in Palestine.\n\nWhat happened at this mountain? When Moses (peace be upon him) had finished the term he had agreed on in Madyan and set out with his family, he saw a fire in the direction of the mountain: {{28:29|he perceived from the direction of the mount a fire}}. *Anasa*, \"perceived,\" means saw. And from there his Lord called him: {{19:52|And We called him from the side of the mount at [his] right and brought him near, confiding [to him]}}. \"The right\" in one of the two explanations is the side of the mountain to Moses' right, and Ibn 'Ashur says \"the right\" is the western side of the mountain, according to the Arabs' way of naming directions, and *najiyya*, \"confiding,\" means Allah honored him with His intimate speech and His speaking to him.\n\nAnd at al-Tur, too, Allah took the covenant from the Children of Israel: {{2:63|and We raised over you the mount, [saying], \"Take what We have given you with determination}}. The meaning is that Allah raised Mount al-Tur above their heads, and said to them: take the Book We have given you seriously and with effort, and keep it.\n\nAnd in Surah Al-Mu'minun (The Believers), Allah mentions a tree that grows from Mount Sinai: {{23:20|which produces oil and food for those who eat}}. Ibn 'Ashur says it is the olive tree, and he describes al-Tur as a mountain in the desert of Sinai, between 'Aqabat Aylah and Egypt, where Moses spoke intimately with his Lord. The *duhn* is the oil, and the *sibgh*, \"food,\" is the relish you dip your mouthful of bread into.\n\nAnd why does Allah swear by it at the beginning of Surah At-Tur? Ibn 'Ashur says the oath by it is because of its honor, since the speech of Allah came down on it and the Tablets came down to Moses there. And al-Sa'di says it is the mountain on which Allah spoke to Moses and revealed the rulings to him, and in this there is a favor to Moses and to his nation.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And al-Tur is the proper name of a mountain in the wilderness of Sinai, and it is said that *al-tur* is a generic name for mountains in the language of the Canaanites, carried over into Arabic.",
+    "r": "2:63",
+    "q_ar": "والطور علم على جبل ببرية سينا ويقال إن الطور اسم جنس للجبال في لغة الكنعانيين نقل إلى العربية"
+   },
+   {
+    "b": "razi",
+    "q": "Al-Tur is a well-known mountain on which Allah the Exalted spoke to Moses (peace be upon him).",
+    "r": "52:1",
+    "q_ar": "الطور هو جبل معروف كلم الله تعالى موسى عليه السلام عليه"
+   },
+   {
+    "b": "abusuud",
+    "q": "{{23:20|issuing from Mount Sinai}}, which is the mountain of Moses (peace be upon him) between Egypt and Aylah, and it is said in Palestine.",
+    "r": "23:20",
+    "q_ar": "تخرج من طور سيناء وهو جبل موسى عليه السلام بين مصر وأيلة وقيل بفلسطين"
+   },
+   {
+    "b": "saadi",
+    "q": "So He swore by al-Tur, which is the mountain on which Allah spoke to His prophet Moses son of 'Imran.",
+    "r": "52:1",
+    "q_ar": "فأقسم بالطور الذي هو الجبل الذي كلم الله عليه نبيه موسى بن عمران"
+   },
+   {
+    "b": "tanwir",
+    "q": "So the oath by it is in view of its honor, through the coming down of the speech of Allah on it and the coming down of the Tablets to Moses.",
+    "r": "52:1",
+    "q_ar": "فالقسم به باعتبار شرفه بنزول كلام الله فيه ونزول الألواح على موسى"
+   }
+  ],
+  "lat": 28.539,
+  "lon": 33.975,
+  "cert": "taqribi",
+  "where": "In the wilderness of Sinai in Egypt; the best-known view is that it is the well-known mountain in the south of it; the point is approximate"
+ },
+ {
+  "id": "babil",
+  "group": "arab",
+  "title": "Babylon: a city named only once in the Qur'an",
+  "hook": "The name of a single city that comes only once in the Qur'an, in a long ayah about magic and trial",
+  "verses": [
+   {
+    "ref": "2:102",
+    "quote": "وَمَا كَفَرَ سُلَيْمَانُ وَلَٰكِنَّ الشَّيَاطِينَ كَفَرُوا يُعَلِّمُونَ النَّاسَ السِّحْرَ وَمَا أُنْزِلَ عَلَى الْمَلَكَيْنِ بِبَابِلَ هَارُوتَ وَمَارُوتَ وَمَا يُعَلِّمَانِ مِنْ أَحَدٍ حَتَّىٰ يَقُولَا إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ"
+   },
+   {
+    "ref": "2:102",
+    "quote": "وَمَا هُمْ بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ اللَّهِ وَيَتَعَلَّمُونَ مَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ"
+   }
+  ],
+  "body": "The name of a city that comes in the Qur'an just once, inside a long ayah (verse) in Surah Al-Baqarah: {{2:102|and that which was revealed to the two angels at Babylon, Harut and Marut}}.\n\nLet's understand the context first. The ayah before it talks about a group of the People of the Book who threw the Book of Allah behind their backs, and this ayah says they followed what the devils used to recite during the reign of Solomon (Sulayman, peace be upon him). And the Qur'an clears Solomon: {{2:102|It was not Solomon who disbelieved, but the devils disbelieved, teaching people magic}}. Then it mentions the two angels who were in Babylon (Babil), and that they didn't teach anyone without first warning him: {{2:102|We are a trial, so do not disbelieve [by practicing magic]}}. Al-Sa'di says this was a test and a trial from Allah for His servants.\n\nSo where is Babylon? Al-Sa'di says the two angels were in the land of Babylon, in the land of Iraq, and al-Baghawi says Babylon of Iraq. And Abu al-Su'ud and al-Baghawi report from Ibn Mas'ud (may Allah be pleased with him) that it was the land of Kufa, which is also in Iraq, and they mention, as something \"it was said,\" that it was Mount Damavand. And al-Qurtubi reports both views as \"it was said\": Babylon of Iraq, or Babylon of Nahavand. So most hold that it is the well-known Babylon in Iraq.\n\nAnd in some books of tafsir you'll find long stories about Harut and Marut, which we don't need here. What the ayah itself says is enough for us.\n\nAnd the ayah has a sentence that brings peace to the heart: {{2:102|But they do not harm anyone through it except by permission of Allah}}. Al-Sa'di says that causes, however strong their effect, are subject to Allah's decree and destiny; they have no independent effect. And it ends with a clear verdict on all magic: {{2:102|And the people learn what harms them and does not benefit them}}. Ibn 'Ashur points out that the ayah combines affirming harm and denying benefit, as if it were saying: nothing comes to you from it but harm. And that's in this world; as for the Hereafter, the ayah continues: {{2:102|But the Children of Israel certainly knew that whoever purchased the magic would not have in the Hereafter any share}}, and *khalaq* means a share.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "And likewise the Jews followed the magic that was sent down to the two angels who were in the land of Babylon, in the land of Iraq. Magic was sent down to them as a test and a trial from Allah for His servants.",
+    "r": "2:102",
+    "q_ar": "وكذلك اتبع اليهود السحر الذي أنزل على الملكين الكائنين بأرض بابل من أرض العراق أنزل عليهما السحر امتحانا وابتلاء من الله لعباده"
+   },
+   {
+    "b": "baghawi",
+    "q": "And Babylon is Babylon of Iraq; it was called Babil because of the confusion (*tabalbul*) of tongues there.",
+    "r": "2:102",
+    "q_ar": "وبابل هي بابل العراق سميت بابل لتبلبل الألسنة بها"
+   },
+   {
+    "b": "abusuud",
+    "q": "And it is Babylon of Iraq. And Ibn Mas'ud (may Allah be pleased with him) said: Babylon is the land of Kufa. And it was said: Mount Damavand.",
+    "r": "2:102",
+    "q_ar": "وهي بابل العراق وقال ابن مسعود رضي الله عنه بابل أرض الكوفة وقيل جبل دماوند"
+   },
+   {
+    "b": "qurtubi",
+    "q": "It was said Babylon of Iraq, and it was said Babylon of Nahavand.",
+    "r": "2:102",
+    "q_ar": "قيل بابل العراق وقيل بابل نهاوند"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the ayah, by combining the affirmation of harm with the denial of benefit, which is its opposite, gives the sense of exclusiveness.",
+    "r": "2:102",
+    "q_ar": "وقد أفادت الآية بجمعها بين إثبات الضر ونفي النفع الذي هو ضده مفاد الحصر"
+   }
+  ],
+  "flag": "فيه خلاف في الملكين: القراءة المعروفة بفتح اللام، وأبو السعود والبغوي يذكرون قراءة الكسر وقول إنهما رجلان. تركنا قصص هاروت وماروت المنقولة عن أهل الكتاب.",
+  "lat": 32.54,
+  "lon": 44.42,
+  "cert": "taqribi",
+  "where": "The land of Babylon in Iraq, south of Baghdad; the point is at the ruins of Babylon near the city of al-Hillah"
+ },
+ {
+  "id": "maqam-ibrahim",
+  "group": "haram",
+  "title": "The Station of Abraham: a stone that became a place of prayer",
+  "hook": "The ayah says: {{2:125|take, [O believers], from the standing place of Abraham a place of prayer}}. But what exactly is the \"standing place\"?",
+  "verses": [
+   {
+    "ref": "2:125",
+    "quote": "وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى"
+   },
+   {
+    "ref": "3:97",
+    "quote": "فِيهِ آيَاتٌ بَيِّنَاتٌ مَقَامُ إِبْرَاهِيمَ وَمَنْ دَخَلَهُ كَانَ آمِنًا"
+   }
+  ],
+  "body": "{{2:125|And take, [O believers], from the standing place of Abraham a place of prayer}}. A clear command, but what is meant by the *maqam*, the \"standing place\"?\n\nThe word itself comes from *qiyam*, standing, and al-Alusi explains that it is the place where Abraham (Ibrahim, peace be upon him) stood, which is the stone he climbed onto when he grew tired of lifting the stones that his son Ishmael (Isma'il) was handing him while they built the House. Imagine the wall rising little by little, until Abraham could no longer reach the top of it, so he started standing on this stone.\n\nAnd this is the view of most scholars of tafsir. Ibn Kathir lists the narrations and then says they all show that what is meant by the Station (*maqam*) is the stone Abraham used to stand on to build the Ka'bah when the wall rose. And al-Qurtubi says the scholars differed in identifying the Station, and the soundest of the views is that it is the stone people know today and pray beside.\n\nAnd there is a second view that Ibn Kathir reports: that the Station of Abraham is the whole Hajj. And al-Sa'di mentions both meanings, and says that the Station may include all of Abraham's stations in the Hajj: the Tawaf (circling the Ka'bah), the Sa'y (walking between Safa and Marwah), standing at 'Arafah and Muzdalifah, stoning the pillars, and the sacrifice, and then \"place of prayer\" here would mean a place of worship, that is, follow his example in the rites of Hajj. And he says perhaps this meaning is better, because the first meaning is included in it.\n\nAnd in Surah Ali 'Imran, Allah mentions the Station among the clear signs in the House: {{3:97|In it are clear signs [such as] the standing place of Abraham}}. And Ibn Kathir reports from Mujahid that the print of his feet on the Station is a clear sign. So the stone itself is a witness to the story of the building of the House.",
+  "src": [
+   {
+    "b": "alusi",
+    "q": "And *maqam* is a noun of place from *qiyam*, standing; what is meant by it is the place, that is, the place where he stood, and it is the stone on which Abraham (peace be upon him) climbed when he grew weak from lifting the stones that his son Ishmael was handing him in building the House.",
+    "r": "2:125",
+    "q_ar": "والمقام مفعل من القيام يراد به المكان أي مكان قيامه وهو الحجر الذي ارتفع عليه إبراهيم عليه السلام حين ضعف من رفع الحجارة التي كان ولده إسماعيل يناوله إياها في بناء البيت"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "All of this shows that what is meant by the Station is only the stone on which Abraham (peace be upon him) used to stand to build the Ka'bah when the wall rose.",
+    "r": "2:125",
+    "q_ar": "فهذا كله مما يدل على أن المراد بالمقام إنما هو الحجر الذي كان إبراهيم عليه السلام يقوم عليه لبناء الكعبة لما ارتفع الجدار"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And there is disagreement in identifying the Station, with several views, the soundest of which is that it is the stone people know today, beside which they pray.",
+    "r": "2:125",
+    "q_ar": "واختلف في تعيين المقام على أقوال أصحها أنه الحجر الذي تعرفه الناس اليوم الذي يصلون عنده"
+   },
+   {
+    "b": "saadi",
+    "q": "So the meaning of His words \"a place of prayer\" would be a place of worship, that is, follow his example in the rites of Hajj. And perhaps this meaning is better, because the first meaning is included in it.",
+    "r": "2:125",
+    "q_ar": "فيكون معنى قوله مصلى أي معبدا أي اقتدوا به في شعائر الحج ولعل هذا المعنى أولى لدخول المعنى الأول فيه"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And Mujahid said: the print of his feet on the Station is a clear sign.",
+    "r": "3:97",
+    "q_ar": "وقال مجاهد أثر قدميه في المقام آية بينة"
+   }
+  ],
+  "lat": 21.4227,
+  "lon": 39.8264,
+  "cert": "thabit",
+  "where": "In the courtyard of the Tawaf, near the door of the Ka'bah, inside al-Masjid al-Haram in Makkah"
+ },
+ {
+  "id": "makka",
+  "group": "haram",
+  "title": "Makkah: Bakkah, the Secure City, and the Mother of Cities",
+  "hook": "One city with more than one name in the Qur'an, and each name shows you a side of it",
+  "verses": [
+   {
+    "ref": "2:126",
+    "quote": "وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ"
+   },
+   {
+    "ref": "3:96",
+    "quote": "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ"
+   },
+   {
+    "ref": "6:92",
+    "quote": "وَلِتُنْذِرَ أُمَّ الْقُرَىٰ وَمَنْ حَوْلَهَا"
+   },
+   {
+    "ref": "95:3",
+    "quote": "وَهَٰذَا الْبَلَدِ الْأَمِينِ"
+   },
+   {
+    "ref": "90:1-2",
+    "quote": "لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ وَأَنْتَ حِلٌّ بِهَٰذَا الْبَلَدِ"
+   }
+  ],
+  "body": "Why does the Qur'an call one city by more than one name? Because each name shows you a side of it.\n\nThe first name: Bakkah. In Surah Ali 'Imran: {{3:96|Indeed, the first House [of worship] established for mankind was that at Makkah}}; the Arabic word here is *Bakkah*, which Saheeh International renders as \"Makkah.\" Ibn Kathir says Bakkah is one of the names of Makkah according to the well-known view. And al-Alusi says it is a dialect form of \"Makkah\" according to most scholars, and the Arabs often swap the letter *b* for *m* and *m* for *b*. And there is a second view that al-Alusi mentions as \"it was said,\" and Ibn 'Ashur reports from Imam Malik: that Bakkah is the name of the site of the House, and Makkah the name of the rest of the town.\n\nThe second name: the Secure City (*al-Balad al-Amin*). Our Lord swore by it: {{95:3|And [by] this secure city [Makkah]}}. Ibn 'Ashur says it was called \"secure\" because whoever enters it is safe. And this security is what Abraham (Ibrahim, peace be upon him) prayed for long ago: {{2:126|My Lord, make this a secure city and provide its people with fruits}}.\n\nThe third name: the Mother of Cities (*Umm al-Qura*). {{6:92|that you may warn the Mother of Cities and those around it}}. Ibn 'Ashur says it was called the Mother of Cities because it is the oldest and best known of the towns, and towns in the land of the Arabs only settled after it. And al-Zamakhshari mentions that it is the direction of prayer (*qiblah*) for the people of all the towns and the place of their pilgrimage.\n\nAnd in Surah Al-Balad (The City), Allah swore by it a second time: {{90:1|I swear by this city, Makkah}}, {{90:2|And you, [O Muhammad], are free of restriction in this city}}. And Ibn 'Ashur points out that the pointing word \"this\" in both surahs is for exalting it, and because the surah was revealed in Makkah, so the city was right there in front of those listening. And in \"you are free of restriction\" (*wa anta hillun*), the scholars of tafsir have two views: that Allah made fighting in it lawful for His Prophet ﷺ on the day of the Conquest, and so it carries good news of the Conquest; or that it means \"and you are dwelling and residing in it,\" so his dwelling in it added to its honor.\n\nToday it is Makkah al-Mukarramah (Makkah the Honored) in the west of Saudi Arabia, and there is no disagreement about where it is.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "{{3:96|that at Makkah}}: Bakkah is one of the names of Makkah according to the well-known view.",
+    "r": "3:96",
+    "q_ar": "للذي ببكة بكة من أسماء مكة على المشهور"
+   },
+   {
+    "b": "alusi",
+    "q": "Bakkah is a dialect form of Makkah according to most, and *b* and *m* often take each other's place.",
+    "r": "3:96",
+    "q_ar": "بكة لغة في مكة عند الأكثرين والباء والميم تعقب إحداهما الأخرى كثيرا"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the Secure City is Makkah; it was called \"secure\" because whoever entered it was safe.",
+    "r": "95:3",
+    "q_ar": "والبلد الأمين مكة سمي الأمين لأن من دخله كان آمنا"
+   },
+   {
+    "b": "tanwir",
+    "q": "And Makkah was only called the Mother of Cities because it is the oldest of the towns and the best known, and towns in the land of the Arabs did not settle except after it.",
+    "r": "6:92",
+    "q_ar": "وإنما سميت مكة أم القرى لأنها أقدم القرى وأشهرها وما تقرت القرى في بلاد العرب إلا بعدها"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And Makkah was called the Mother of Cities because it is the place of {{3:96|the first House [of worship] established for mankind}}, and because it is the qiblah of the people of all the towns and the place of their pilgrimage.",
+    "r": "6:92",
+    "q_ar": "وسميت مكة أم القرى لأنها مكان أول بيت وضع للناس ولأنها قبلة أهل القرى كلها ومحجهم"
+   }
+  ],
+  "lat": 21.42,
+  "lon": 39.83,
+  "cert": "thabit",
+  "where": "Makkah al-Mukarramah, in the west of Saudi Arabia"
+ },
+ {
+  "id": "masjid-haram",
+  "group": "haram",
+  "title": "Al-Masjid al-Haram: the new qiblah",
+  "hook": "A mosque towards which the qiblah was turned, from which the Night Journey began, and in which all people are equal",
+  "verses": [
+   {
+    "ref": "2:144",
+    "quote": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ"
+   },
+   {
+    "ref": "17:1",
+    "quote": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ"
+   },
+   {
+    "ref": "22:25",
+    "quote": "وَالْمَسْجِدِ الْحَرَامِ الَّذِي جَعَلْنَاهُ لِلنَّاسِ سَوَاءً الْعَاكِفُ فِيهِ وَالْبَادِ وَمَنْ يُرِدْ فِيهِ بِإِلْحَادٍ بِظُلْمٍ نُذِقْهُ مِنْ عَذَابٍ أَلِيمٍ"
+   }
+  ],
+  "body": "Before the qiblah (the direction of prayer) was changed, the Muslims used to pray towards Bayt al-Maqdis (Jerusalem). And the Prophet ﷺ used to lift his face to the sky, waiting for his Lord's command, and the ayah (verse) paints this scene: {{2:144|We have certainly seen the turning of your face, [O Muhammad], toward the heaven, and We will surely turn you to a qiblah with which you will be pleased. So turn your face toward al-Masjid al-Haram}}. Al-Muyassar (a concise modern tafsir) explains that the qiblah was changed from Bayt al-Maqdis to the Ka'bah in Makkah. And *shatrahu*, \"toward it,\" means in its direction, as Abu al-Su'ud explains.\n\nAnd al-Masjid al-Haram (the Sacred Mosque) is the place from which the Night Journey (*al-Isra'*) began: {{17:1|Exalted is He who took His Servant by night from al-Masjid al-Haram}}. And here there's a question: is the mosque itself meant, or the whole Sanctuary (*al-Haram*)? Al-Razi mentions that they differed: it was said it is al-Masjid al-Haram itself, which is what the apparent wording of the Qur'an indicates; and it was said he was taken by night from a house in Makkah, so al-Masjid al-Haram would mean the whole Sanctuary. And he reports from Ibn 'Abbas that the whole Sanctuary is a mosque, and says this is the view of most.\n\nWhat makes this mosque special? An ayah in Surah Al-Hajj says of it: {{22:25|which We made for the people - equal are the resident therein and one from outside}}. The *'akif*, \"resident,\" is the one who lives there, and the *bad*, \"one from outside,\" is the one who comes from elsewhere. Everyone is equal; no one can say this place is mine and you're a stranger to it.\n\nAnd the same ayah contains a severe warning: {{22:25|and [also] whoever intends [a deed] therein of deviation [in religion] or wrongdoing - We will make him taste of a painful punishment}}. Notice the word \"intends.\" Al-Sa'di points out that merely intending wrongdoing and deviation in the Sanctuary brings punishment, even though in other places a servant is only punished if he actually does the wrong. So the intention itself carries weight in this place.\n\nToday al-Masjid al-Haram is in the heart of Makkah al-Mukarramah, with the Ka'bah at its center.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "And We did not make, O Messenger, the qiblah of Bayt al-Maqdis which you were facing, and then turn you away from it to the Ka'bah...",
+    "r": "2:143",
+    "q_ar": "وما جعلنا أيها الرسول قبلة بيت المقدس التي كنت عليها ثم صرفناك عنها إلى الكعبة"
+   },
+   {
+    "b": "abusuud",
+    "q": "{{2:144|toward al-Masjid al-Haram}}, that is, in its direction; it is in the accusative as an adverb of place governed by \"turn.\"",
+    "r": "2:144",
+    "q_ar": "شطر المسجد الحرام أي نحوه وهو نصب على الظرفية من ول"
+   },
+   {
+    "b": "razi",
+    "q": "The whole Sanctuary is a mosque, and this is the view of most.",
+    "r": "17:1",
+    "q_ar": "الحرم كله مسجد وهذا قول الأكثرين"
+   },
+   {
+    "b": "saadi",
+    "q": "So merely intending wrongdoing and deviation in the Sanctuary brings punishment, even though elsewhere the servant is not punished for it except by actually doing the wrong.",
+    "r": "22:25",
+    "q_ar": "فمجرد إرادة الظلم والإلحاد في الحرم موجب للعذاب وإن كان غيره لا يعاقب العبد عليه إلا بعمل الظلم"
+   }
+  ],
+  "lat": 21.4229,
+  "lon": 39.8257,
+  "cert": "thabit",
+  "where": "In the middle of Makkah al-Mukarramah, with the Ka'bah at its heart"
+ },
+ {
+  "id": "safa-marwa",
+  "group": "haram",
+  "title": "Al-Safa and al-Marwah: two small hills",
+  "hook": "Why did some Muslims in the early days of Islam feel uneasy about walking between al-Safa and al-Marwah?",
+  "verses": [
+   {
+    "ref": "2:158",
+    "quote": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا"
+   }
+  ],
+  "body": "If you've gone for 'Umrah, you've surely walked between al-Safa and al-Marwah. But did you know that in the early days of Islam some Muslims felt uneasy about this walking (*sa'y*)?\n\nLet's get to know the place first. Al-Muyassar (a concise modern tafsir) says al-Safa and al-Marwah are two small hills near the Ka'bah on its east side. And Ibn 'Ashur pins them down further: al-Safa is the head at the end of Mount Abu Qubays, and al-Marwah is a head at the end of Mount Qu'ayqi'an. So they are the ends of two mountains facing each other, and the Mas'a (the walking course) is what lies between them.\n\nSo why the unease? Ibn 'Ashur mentions that in the days of ignorance (the Jahiliyyah) an idol was set up on al-Safa and an idol on al-Marwah, and the idol-worshippers started placing small idols between the two hills along the path of the walk, until some Arabs imagined that the walking was a circling of the two idols. So when Islam came, some people felt that walking between the two hills had something of the practice of the Jahiliyyah in it. So the ayah (verse) was revealed: {{2:158|Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'umrah - there is no blame upon him for walking between them}}.\n\n*Junah*, \"blame,\" is sin and unease. And Ibn 'Ashur points out that the words \"there is no blame\" came to remove what had stirred in their hearts after Islam, and he says that something sacred doesn't lose its sanctity because of bad things that were around it. In other words, the two hills were among the symbols of Allah from the start, and the idols that were there don't change this fact.\n\nAnd *sha'a'ir*, \"symbols,\" is the plural of *sha'irah*, and al-Muyassar explains them as the visible landmarks of Allah's religion, by walking between which Allah has His servants worship Him. Something you see with your own eyes and know is part of Allah's religion.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "{{2:158|Indeed, as-Safa and al-Marwah}}, which are two small hills near the Ka'bah on the east side, are among the visible landmarks of Allah's religion, by walking between which Allah has His servants worship Him.",
+    "r": "2:158",
+    "q_ar": "إن الصفا والمروة وهما جبلان صغيران قرب الكعبة من جهة الشرق من معالم دين الله الظاهرة التي تعبد الله عباده بالسعي بينهما"
+   },
+   {
+    "b": "tanwir",
+    "q": "Two names for two mountains facing each other. As for al-Safa, it is the head at the end of Mount Abu Qubays, and as for al-Marwah, it is a head that is the end of Mount Qu'ayqi'an.",
+    "r": "2:158",
+    "q_ar": "اسمان لجبلين متقابلين فأما الصفا فهو رأس نهاية جبل أبي قبيس وأما المروة فرأس هو منتهى جبل قعيقعان"
+   },
+   {
+    "b": "tanwir",
+    "q": "So he placed Isaf on al-Safa and Na'ilah on al-Marwah, and after that the idol-worshippers placed small idols and statues between the two mountains on the path of the Mas'a.",
+    "r": "2:158",
+    "q_ar": "فوضع إسافا على الصفا ونائلة على المروة وجعل المشركون بعد ذلك أصناما صغيرة وتماثيل بين الجبلين في طريق المسعى"
+   },
+   {
+    "b": "tanwir",
+    "q": "Because a sacred thing does not lose its sanctity through the bad incidents that surround it; and that is why He drew attention, with His words \"there is no blame,\" to the removal of what had stirred in their hearts after Islam.",
+    "r": "2:158",
+    "q_ar": "لأن الشيء المقدس لا يزيل تقديسه ما يحف به من سيئ العوارض ولذلك نبه بقوله فلا جناح على نفي ما اختلج في نفوسهم بعد الإسلام"
+   }
+  ],
+  "lat": 21.4235,
+  "lon": 39.8273,
+  "cert": "thabit",
+  "where": "Inside al-Masjid al-Haram in Makkah, east of the Ka'bah"
+ },
+ {
+  "id": "arafat",
+  "group": "haram",
+  "title": "'Arafat: the name that answered Quraysh",
+  "hook": "Why did the Qur'an mention the name 'Arafat outright? Because Quraysh didn't stand there",
+  "verses": [
+   {
+    "ref": "2:198",
+    "quote": "فَإِذَا أَفَضْتُمْ مِنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِنْدَ الْمَشْعَرِ الْحَرَامِ"
+   },
+   {
+    "ref": "2:199",
+    "quote": "ثُمَّ أَفِيضُوا مِنْ حَيْثُ أَفَاضَ النَّاسُ وَاسْتَغْفِرُوا اللَّهَ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ"
+   }
+  ],
+  "body": "On one day of the year, all the pilgrims gather in one place east of Makkah, called 'Arafat. The Qur'an mentioned it by name once: {{2:198|But when you depart from 'Arafat, remember Allah at al- Mash'ar al-Haram}}.\n\n*Afadtum*, \"you depart,\" means you surge out and leave as a crowd. And al-Muyassar (a concise modern tafsir) explains that 'Arafat is the place where the pilgrims stand on the ninth day of Dhul-Hijjah, and that they set off from it after sunset on their way back.\n\nSo why does the name 'Arafat come outright in the ayah (verse)? Ibn 'Ashur says naming it outright was an answer to Quraysh. In the Jahiliyyah (the days of ignorance), Quraysh used to stand at Muzdalifah, because they held that the standing should not be outside the Sanctuary (*al-Haram*), and Muzdalifah is part of the Sanctuary, while 'Arafah is outside it, beyond the boundaries of the Sanctuary. So they wouldn't agree to stand there with the rest of the Arabs.\n\nThat's why the command came after it: {{2:199|Then depart from the place from where [all] the people depart and ask forgiveness of Allah}}. Stand with the people, and leave from the place they leave from.\n\nAnd why is it called 'Arafat? Al-Qurtubi mentions views, as \"it was said,\" among them that people get to know one another (*yata'arafun*) there. And there are other views with stories attached to them that we don't rely on.\n\nAnd al-Sa'di draws out of the ayah that standing at 'Arafah was known to them as one of the pillars of Hajj, because departing from 'Arafat can only come after standing there.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "So when you set off after sunset on your way back from 'Arafat, which is the place where the pilgrims stand on the ninth day of Dhul-Hijjah...",
+    "r": "2:198",
+    "q_ar": "فإذا دفعتم بعد غروب الشمس راجعين من عرفات وهي المكان الذي يقف فيه الحجاج يوم التاسع من ذي الحجة"
+   },
+   {
+    "b": "tanwir",
+    "q": "Since in the Jahiliyyah they used to stand at Jam', which is Muzdalifah, because they were the Hums (the strict ones), so they held that the standing could not be outside the Sanctuary.",
+    "r": "2:198",
+    "q_ar": "إذ كانوا في الجاهلية يقفون في جمع وهو المزدلفة لأنهم حمس فيرون أن الوقوف لا يكون خارج الحرم"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And it was said that that spot was called 'Arafat because people get to know one another there.",
+    "r": "2:198",
+    "q_ar": "وقيل سميت تلك البقعة عرفات لأن الناس يتعارفون بها"
+   },
+   {
+    "b": "saadi",
+    "q": "The standing at 'Arafah, and that it was known to be one of the pillars of Hajj, for departing from 'Arafat can only be after standing there.",
+    "r": "2:198",
+    "q_ar": "الوقوف بعرفة وأنه كان معروفا أنه ركن من أركان الحج فالإفاضة من عرفات لا تكون إلا بعد الوقوف"
+   }
+  ],
+  "lat": 21.3549,
+  "lon": 39.9841,
+  "cert": "thabit",
+  "where": "A wide plain about twenty kilometers east of Makkah al-Mukarramah"
+ },
+ {
+  "id": "mashar-haram",
+  "group": "haram",
+  "title": "Al-Mash'ar al-Haram: the night at Muzdalifah",
+  "hook": "After 'Arafat, where do the pilgrims go? The ayah says: {{2:198|remember Allah at al- Mash'ar al-Haram}}",
+  "verses": [
+   {
+    "ref": "2:198",
+    "quote": "فَاذْكُرُوا اللَّهَ عِنْدَ الْمَشْعَرِ الْحَرَامِ وَاذْكُرُوهُ كَمَا هَدَاكُمْ وَإِنْ كُنْتُمْ مِنْ قَبْلِهِ لَمِنَ الضَّالِّينَ"
+   }
+  ],
+  "body": "After the pilgrims set off from 'Arafat after sunset, where do they go? The ayah (verse) answers: {{2:198|remember Allah at al- Mash'ar al-Haram}}.\n\nIbn 'Ashur says al-Mash'ar al-Haram (the Sacred Monument) is Muzdalifah, and it was called Muzdalifah because it *izdalafat*, drew close, to Mina, since the pilgrims spend the night there intending to be in Mina by morning.\n\nBut the scholars of tafsir differed about its boundaries. Al-Alusi mentions that the well-known view is that the Mash'ar is the whole of Muzdalifah, and that many scholars held it is a mountain in Muzdalifah on which the imam stands, called Quzah. And al-Zamakhshari mentions both views, and considers correct that it is the mountain Quzah on which the imam stands. So al-Alusi puts first that it is the whole of Muzdalifah, and al-Zamakhshari considers it the mountain.\n\nAnd why is it described as \"sacred\" (*haram*)? Because it is inside the boundaries of the Sanctuary. And Ibn 'Ashur mentions that Muzdalifah is part of the Sanctuary, and that this is what made Quraysh in the Jahiliyyah stand there and refuse to go out to 'Arafah, which is outside the Sanctuary.\n\nAnd the ayah didn't stop at the place; it went on: {{2:198|And remember Him, as He has guided you, for indeed, you were before that among those astray}}. Al-Muyassar (a concise modern tafsir) says: remember Allah in the correct way He has guided you to, for before this guidance you were in misguidance in which you didn't know the truth. So the remembrance here is tied to the blessing: remember Him because He is the one who taught you.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And al-Mash'ar al-Haram is Muzdalifah. It was called Muzdalifah because it drew close to Mina, that is, came near, since they spend the night there intending to reach Mina by morning.",
+    "r": "2:198",
+    "q_ar": "والمشعر الحرام هو المزدلفة سميت مزدلفة لأنها ازدلفت من منى أي اقتربت لأنهم يبيتون بها قاصدين التصبيح في منى"
+   },
+   {
+    "b": "alusi",
+    "q": "And many held that it is a mountain on which the imam stands in Muzdalifah.",
+    "r": "2:198",
+    "q_ar": "وذهب كثير إلى أنه جبل يقف عليه الإمام في المزدلفة"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And al-Mash'ar al-Haram is Quzah, which is the mountain on which the imam stands, and on it is the place where the fire is lit.",
+    "r": "2:198",
+    "q_ar": "والمشعر الحرام قزح وهو الجبل الذي يقف عليه الإمام وعليه الميقدة"
+   },
+   {
+    "b": "tanwir",
+    "q": "And since Muzdalifah was part of the Sanctuary, they used to stand there and would not agree to stand at 'Arafah, because 'Arafah is outside the Sanctuary.",
+    "r": "2:198",
+    "q_ar": "ولما كانت مزدلفة من الحرم كانوا يقفون بها ولا يرضون بالوقوف بعرفة لأن عرفة من الحل"
+   },
+   {
+    "b": "muyassar",
+    "q": "And remember Allah in the correct way to which He has guided you, for indeed before this guidance you were in misguidance in which you did not know the truth.",
+    "r": "2:198",
+    "q_ar": "واذكروا الله على الوجه الصحيح الذي هداكم إليه ولقد كنتم من قبل هذا الهدى في ضلال لا تعرفون معه الحق"
+   }
+  ],
+  "lat": 21.3836,
+  "lon": 39.9364,
+  "cert": "thabit",
+  "where": "Muzdalifah, between 'Arafat and Mina, east of Makkah al-Mukarramah"
+ },
+ {
+  "id": "kaaba",
+  "group": "haram",
+  "title": "The Ka'bah: the Ancient House",
+  "hook": "The House every person who prays turns towards has more than one name in the Qur'an, and behind each name there is a meaning",
+  "verses": [
+   {
+    "ref": "3:96",
+    "quote": "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا وَهُدًى لِلْعَالَمِينَ"
+   },
+   {
+    "ref": "2:127",
+    "quote": "وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا"
+   },
+   {
+    "ref": "22:26",
+    "quote": "وَإِذْ بَوَّأْنَا لِإِبْرَاهِيمَ مَكَانَ الْبَيْتِ أَنْ لَا تُشْرِكْ بِي شَيْئًا"
+   },
+   {
+    "ref": "2:125",
+    "quote": "وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِلنَّاسِ وَأَمْنًا"
+   },
+   {
+    "ref": "5:97",
+    "quote": "جَعَلَ اللَّهُ الْكَعْبَةَ الْبَيْتَ الْحَرَامَ قِيَامًا لِلنَّاسِ"
+   },
+   {
+    "ref": "22:29",
+    "quote": "وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ"
+   }
+  ],
+  "body": "{{3:96|Indeed, the first House [of worship] established for mankind was that at Makkah - blessed and a guidance for the worlds}}. This is the House you turn towards when you pray, and the Qur'an calls it by more than one name: the House, the Ka'bah, the Sacred House, and the Ancient House.\n\nWhy \"Ka'bah\"? Al-Baghawi reports from Mujahid that it was called the Ka'bah because it is square, and the Arabs call every square house a *ka'bah*, and after that he mentions other views, among them that it was called this because it stands apart from the buildings around it, or because of its height. And why \"Ancient\"? In the ayah (verse) of Al-Hajj: {{22:29|and perform Tawaf around the ancient House}}, and al-Zamakhshari reports from al-Hasan that *al-'atiq*, \"the ancient,\" means the old, because it is the first House established for mankind, and reports a second view from Qatadah: that Allah set it free (*a'taqahu*) from the tyrants who wanted to destroy it.\n\nWho built it? The Qur'an itself answers: {{2:127|And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us}}. The *qawa'id*, \"foundations,\" are the bases on which a building stands. Look at the scene: a father and his son lifting stones, with their tongues praying \"our Lord, accept from us.\" And Allah was the one who showed Abraham (Ibrahim) the place: {{22:26|when We designated for Abraham the site of the House, [saying], \"Do not associate anything with Me}}, and the first instruction that came with the place was the Oneness of Allah (*tawhid*).\n\nWhat is this House for? {{2:125|And [mention] when We made the House a place of return for the people and [a place of] security}}. *Mathabah*, \"a place of return,\" means a place people keep coming back to. Al-Sa'di says they keep returning to it for their benefits in religion and in this world, and they never have their fill of it, that is, every time they come back from it, they long for it.\n\nAnd in Al-Ma'idah: {{5:97|Allah has made the Ka'bah, the Sacred House, standing for the people}}. Al-Razi says the root of *qiyam*, \"standing,\" is *qawam*, which is the thing by which a matter is kept upright and set right. And al-Muyassar (a concise modern tafsir) says Allah reminded His servants of His favor in making it a means of setting right their religion and a security for their lives. So the Ka'bah in this ayah isn't just a building; it is something by which people's affairs are set right, in their religion and their worldly life.",
+  "src": [
+   {
+    "b": "baghawi",
+    "q": "It was called the Ka'bah because it is square, and the Arabs call every square house a *ka'bah*.",
+    "r": "5:97",
+    "q_ar": "سميت كعبة لتربيعها والعرب تسمي كل بيت مربع كعبة"
+   },
+   {
+    "b": "kashshaf",
+    "q": "*Al-'atiq* is the old, because it is {{3:96|the first House [of worship] established for mankind}}; this is from al-Hasan.",
+    "r": "22:29",
+    "q_ar": "العتيق القديم لأنه أول بيت وضع للناس عن الحسن"
+   },
+   {
+    "b": "saadi",
+    "q": "A place of return to which they come back to obtain their religious and worldly benefits; they keep returning to it and never have their fill of it.",
+    "r": "2:125",
+    "q_ar": "مرجعا يثوبون إليه لحصول منافعهم الدينية والدنيوية يترددون إليه ولا يقضون منه وطرا"
+   },
+   {
+    "b": "razi",
+    "q": "\"Standing for the people\": its root is *qawam*, because it is from *qama yaqumu*, and it is that by which a matter is kept upright and set right.",
+    "r": "5:97",
+    "q_ar": "قياما للناس أصله قوام لأنه من قام يقوم وهو ما يستقيم به الأمر ويصلح"
+   },
+   {
+    "b": "muyassar",
+    "q": "Allah reminded His servants of His favor in making the Ka'bah, the Sacred House, a means of setting right their religion and a security for their lives.",
+    "r": "5:97",
+    "q_ar": "امتن الله على عباده بأن جعل الكعبة البيت الحرام صلاحا لدينهم وأمنا لحياتهم"
+   }
+  ],
+  "lat": 21.4225,
+  "lon": 39.8262,
+  "cert": "thabit",
+  "where": "In the middle of al-Masjid al-Haram in Makkah al-Mukarramah"
+ },
+ {
+  "id": "uhud",
+  "group": "arab",
+  "title": "Uhud: the mountain that witnessed the hard lesson",
+  "hook": "Victory at the start of the battle, then dispute and disobedience, then wounds. And the ayahs of Ali 'Imran tell the story",
+  "verses": [
+   {
+    "ref": "3:121",
+    "quote": "وَإِذْ غَدَوْتَ مِنْ أَهْلِكَ تُبَوِّئُ الْمُؤْمِنِينَ مَقَاعِدَ لِلْقِتَالِ وَاللَّهُ سَمِيعٌ عَلِيمٌ"
+   },
+   {
+    "ref": "3:122",
+    "quote": "إِذْ هَمَّتْ طَائِفَتَانِ مِنْكُمْ أَنْ تَفْشَلَا وَاللَّهُ وَلِيُّهُمَا وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ"
+   },
+   {
+    "ref": "3:152",
+    "quote": "حَتَّىٰ إِذَا فَشِلْتُمْ وَتَنَازَعْتُمْ فِي الْأَمْرِ وَعَصَيْتُمْ مِنْ بَعْدِ مَا أَرَاكُمْ مَا تُحِبُّونَ"
+   },
+   {
+    "ref": "3:166",
+    "quote": "وَمَا أَصَابَكُمْ يَوْمَ الْتَقَى الْجَمْعَانِ فَبِإِذْنِ اللَّهِ وَلِيَعْلَمَ الْمُؤْمِنِينَ"
+   }
+  ],
+  "body": "The Qur'an doesn't mention the name Uhud outright, but long passages in Surah Ali 'Imran tell of a battle that took place there. Ibn Kathir says that the event meant here is the day of Uhud according to the majority, and this is the view of Ibn 'Abbas, al-Hasan, Qatadah, al-Suddi and others.\n\nWhere did it happen? Ibn 'Ashur says the idol-worshippers of Makkah, along with their allies, camped at the foot of Mount Uhud near Madinah, wanting revenge for their defeat at Badr. And the ayah (verse) begins with a morning scene: {{3:121|And [remember] when you, [O Muhammad], left your family in the morning to post the believers at their stations for the battle [of Uhud]}}. *Ghadawta*, \"left in the morning,\" means you went out at the start of the day, and *tubawwi'u*, \"to post,\" means placing each one in his position. And al-Muyassar (a concise modern tafsir) pictures the Prophet ﷺ coming out of his house wearing his armor, organizing the ranks of his Companions.\n\nAnd on the way something happened: {{3:122|When two parties among you were about to lose courage}}. Two groups of Muslims thought of turning back, but Allah kept them firm: {{3:122|but Allah was their ally}}. And al-Sa'di says the ayah contains a command to rely on Allah (*tawakkul*), which is the heart depending on Allah for bringing benefit and warding off harm.\n\nThe battle began with victory, and then everything changed: {{3:152|until [the time] when you lost courage and fell to disputing about the order [given by the Prophet] and disobeyed after He had shown you that which you love}}. Al-Muyassar explains that they disagreed: should they stay in their positions, or leave them to collect the spoils? And they disobeyed the command of their Messenger, who had told them not to leave their places, so defeat came after they had seen victory with their own eyes.\n\nAnd the Qur'an doesn't leave the wound open without meaning: {{3:166|And what struck you on the day the two armies met was by permission of Allah that He might make evident the [true] believers}}. Al-Sa'di and al-Muyassar explain it: everything that happened, the killing and the wounds, was by Allah's decree and destiny, and for a wisdom, part of which is that the sincere believer is shown and set apart from the hypocrite.\n\nToday Mount Uhud is well known, in the north of Madinah al-Munawwarah.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "What is meant by this event is the day of Uhud according to the majority; this was said by Ibn 'Abbas, al-Hasan, Qatadah, al-Suddi and more than one other.",
+    "r": "3:121",
+    "q_ar": "المراد بهذه الوقعة يوم أحد عند الجمهور قاله ابن عباس والحسن وقتادة والسدي وغير واحد"
+   },
+   {
+    "b": "tanwir",
+    "q": "When the idol-worshippers of Makkah and their allies with them camped at the foot of Mount Uhud near Madinah, to take revenge for the defeat they had suffered on the day of Badr.",
+    "r": "3:121",
+    "q_ar": "حين نزل مشركو مكة ومن معهم من أحلافهم سفح جبل أحد حول المدينة لأخذ الثأر بما نالهم يوم بدر من الهزيمة"
+   },
+   {
+    "b": "muyassar",
+    "q": "And remember, O Messenger, when you went out from your house wearing the gear of war, organizing the ranks of your Companions.",
+    "r": "3:121",
+    "q_ar": "واذكر أيها الرسول حين خرجت من بيتك لابسا عدة الحرب تنظم صفوف أصحابك"
+   },
+   {
+    "b": "saadi",
+    "q": "So it contains the command to rely on Allah (*tawakkul*), which is the heart's depending on Allah in bringing benefits and warding off harms.",
+    "r": "3:122",
+    "q_ar": "ففيها الأمر بالتوكل الذي هو اعتماد القلب على الله في جلب المنافع ودفع المضار"
+   },
+   {
+    "b": "muyassar",
+    "q": "And you disobeyed the command of your Messenger when he commanded you not to leave your places in any circumstance; defeat came upon you {{3:152|after He had shown you that which you love}} of victory.",
+    "r": "3:152",
+    "q_ar": "وعصيتم أمر رسولكم حين أمركم ألا تفارقوا أماكنكم بأي حال حلت بكم الهزيمة من بعد ما أراكم ما تحبون من النصر"
+   }
+  ],
+  "lat": 24.502,
+  "lon": 39.612,
+  "cert": "thabit",
+  "where": "At Mount Uhud, north of Madinah al-Munawwarah"
+ },
+ {
+  "id": "badr",
+  "group": "arab",
+  "title": "Badr: victory when they were few",
+  "hook": "A watering place between Makkah and Madinah whose name became tied to the first great victory of the Muslims",
+  "verses": [
+   {
+    "ref": "3:123",
+    "quote": "وَلَقَدْ نَصَرَكُمُ اللَّهُ بِبَدْرٍ وَأَنْتُمْ أَذِلَّةٌ فَاتَّقُوا اللَّهَ لَعَلَّكُمْ تَشْكُرُونَ"
+   },
+   {
+    "ref": "8:42",
+    "quote": "إِذْ أَنْتُمْ بِالْعُدْوَةِ الدُّنْيَا وَهُمْ بِالْعُدْوَةِ الْقُصْوَىٰ وَالرَّكْبُ أَسْفَلَ مِنْكُمْ وَلَوْ تَوَاعَدْتُمْ لَاخْتَلَفْتُمْ فِي الْمِيعَادِ وَلَٰكِنْ لِيَقْضِيَ اللَّهُ أَمْرًا كَانَ مَفْعُولًا"
+   }
+  ],
+  "body": "{{3:123|And already had Allah given you victory at [the battle of] Badr while you were few in number}}. The Arabic word here, *adhillah*, does not mean humiliation; al-Sa'di explains that they were few in number and equipment, while their enemy was many in number and weapons. Saheeh International renders it \"few in number.\"\n\nWhat is Badr? Abu al-Su'ud says Badr is the name of a watering place between Makkah and Madinah, which belonged to a man named Badr ibn Kaladah, so it was named after him, and after that he mentions, as \"it was said,\" that it was named this because its water was clear and round like the full moon (*badr*), or that Badr is the name of the place or the valley itself. And al-Sa'di mentions that the battle took place in the second year of the Hijrah, and that the Muslims went out from Madinah after a caravan of Quraysh coming from al-Sham (the Levant), so the idol-worshippers prepared in Makkah to protect their caravan, and the two sides met at this watering place.\n\nAnd Surah Al-Anfal draws you the map as if you were standing there: {{8:42|when you were on the near side of the valley, and they were on the farther side, and the caravan was lower [in position] than you}}. The *'udwah*, \"side,\" is the bank and edge of the valley, as al-Zamakhshari says. And al-Muyassar (a concise modern tafsir) explains: the Muslims were on the side of the valley nearer to Madinah, the enemy was camped on the farther side, and the trade caravan was in a place below them, towards the coast of the Red Sea.\n\nAnd then: {{8:42|If you had made an appointment [to meet], you would have missed the appointment}}. Al-Muyassar explains it: if you had tried to set a time for this meeting, you would have disagreed, but Allah brought you together without an appointment, {{8:42|so that Allah might accomplish a matter already destined}}.\n\nNotice that the ayah (verse) in Ali 'Imran tied the mention of Badr to fearing Allah (*taqwa*) and gratitude: {{3:123|Then fear Allah; perhaps you will be grateful}}. And al-Sa'di says that whoever fears his Lord has thanked Him, and whoever abandons fearing Him has not thanked Him.\n\nToday Badr is a well-known town between Makkah and Madinah, near the coast of the Red Sea.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "And a reminder to them of how He gave them victory on the day of Badr while they were *adhillah*, few in number and in equipment, with the great number and equipment of their enemy.",
+    "r": "3:123",
+    "q_ar": "وتذكير لهم بما نصرهم به يوم بدر وهم أذلة في قلة عددهم وعددهم مع كثرة عدد عدوهم وعددهم"
+   },
+   {
+    "b": "abusuud",
+    "q": "Badr is the name of a watering place between Makkah and Madinah which belonged to a man named Badr ibn Kaladah, so it was named after him.",
+    "r": "3:123",
+    "q_ar": "بدر اسم ماء بين مكة والمدينة كان لرجل اسمه بدر بن كلدة فسمي باسمه"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And the *'udwah* is the bank of the valley, with *kasrah*, *dammah* and *fathah* (*'idwah*, *'udwah*, *'adwah*).",
+    "r": "8:42",
+    "q_ar": "والعدوة شط الوادي بالكسر والضم والفتح"
+   },
+   {
+    "b": "muyassar",
+    "q": "And remember when you were on the side of the valley nearer to Madinah, and your enemy was camped on the farther side of the valley, and the trade caravan was in a place below you towards the coast of the Red Sea.",
+    "r": "8:42",
+    "q_ar": "واذكروا حينما كنتم على جانب الوادي الأقرب إلى المدينة وعدوكم نازل بجانب الوادي الأقصى وعير التجارة في مكان أسفل منكم إلى ساحل البحر الأحمر"
+   },
+   {
+    "b": "saadi",
+    "q": "Because whoever fears his Lord has thanked Him, and whoever abandons fearing Him has not thanked Him.",
+    "r": "3:123",
+    "q_ar": "لأن من اتقى ربه فقد شكره ومن ترك التقوى فلم يشكره"
+   }
+  ],
+  "lat": 23.78,
+  "lon": 38.79,
+  "cert": "thabit",
+  "where": "The town of Badr between Makkah and Madinah, near the coast of the Red Sea"
+ },
+ {
+  "id": "ard-muqaddasa",
+  "group": "sham",
+  "title": "The Holy Land they refused to enter",
+  "hook": "Moses tells his people: enter the land Allah has assigned to you. And they say: go, you and your Lord",
+  "verses": [
+   {
+    "ref": "5:21",
+    "quote": "يَا قَوْمِ ادْخُلُوا الْأَرْضَ الْمُقَدَّسَةَ الَّتِي كَتَبَ اللَّهُ لَكُمْ وَلَا تَرْتَدُّوا عَلَىٰ أَدْبَارِكُمْ فَتَنْقَلِبُوا خَاسِرِينَ"
+   },
+   {
+    "ref": "5:22",
+    "quote": "قَالُوا يَا مُوسَىٰ إِنَّ فِيهَا قَوْمًا جَبَّارِينَ"
+   },
+   {
+    "ref": "5:24",
+    "quote": "فَاذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلَا إِنَّا هَاهُنَا قَاعِدُونَ"
+   },
+   {
+    "ref": "21:71",
+    "quote": "وَنَجَّيْنَاهُ وَلُوطًا إِلَى الْأَرْضِ الَّتِي بَارَكْنَا فِيهَا لِلْعَالَمِينَ"
+   }
+  ],
+  "body": "{{5:21|O my people, enter the Holy Land which Allah has assigned to you}}. These were the words of Moses (Musa, peace be upon him) to his people after Allah had saved them from Pharaoh.\n\nWhat does \"holy\" mean? Ibn 'Ashur says it means purified and blessed, the land that Allah blessed. And the Qur'an described it with blessing in the story of Abraham (Ibrahim) and Lot (Lut), peace be upon them both: {{21:71|And We delivered him and Lot to the land which We had blessed for the worlds}}.\n\nAnd where exactly are its borders? Here the scholars of tafsir differed, and al-Baghawi gathers the views: Mujahid said it is al-Tur (Mount Sinai) and what is around it; al-Dahhak said Iliya' and Bayt al-Maqdis (Jerusalem); 'Ikrimah and al-Suddi said Jericho (Ariha'); al-Kalbi said Damascus, Palestine and part of Jordan; and Qatadah said it is the whole of al-Sham (the Levant). And al-Zamakhshari says it is the land of Bayt al-Maqdis. So most of the views place it in the lands of al-Sham and around them, and the disagreement is about how wide an area it covers, which is why the point on the map is approximate.\n\nSo what was the people's answer? {{5:22|They said, \"O Moses, indeed within it is a people of tyrannical strength}}. *Jabbarin* means powerful and domineering. And when two men among them urged them to go in, they went further: {{5:24|so go, you and your Lord, and fight. Indeed, we are remaining right here}}. Al-Zamakhshari explains {{5:21|and do not turn back}} as a prohibition against turning back on their heels out of fear of the tyrants, from cowardice and panic.\n\nAnd al-Zamakhshari mentions, at the ayah (verse) before it, that Allah had given them what He had given no one else in their time: the parting of the sea, the drowning of their enemy, the shading clouds, and the manna and quails. And even so they refused to enter the land Allah had assigned to them, and the result was what comes in the ayah after it: {{5:26|Then indeed, it is forbidden to them for forty years [in which] they will wander throughout the land}}, and this is the story of the Land of Wandering (al-Tih).",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the Holy Land in the sense of the purified and blessed, that is, the one Allah blessed.",
+    "r": "5:21",
+    "q_ar": "والأرض المقدسة بمعنى المطهرة المباركة أي التي بارك الله فيها"
+   },
+   {
+    "b": "baghawi",
+    "q": "They differed about the Holy Land. Mujahid said: it is al-Tur and what is around it. Al-Dahhak said: Iliya' and Bayt al-Maqdis. 'Ikrimah and al-Suddi said: it is Jericho. Al-Kalbi said: it is Damascus, Palestine and part of Jordan. And Qatadah said: it is the whole of al-Sham.",
+    "r": "5:21",
+    "q_ar": "اختلفوا في الأرض المقدسة قال مجاهد هي الطور وما حوله وقال الضحاك إيليا وبيت المقدس وقال عكرمة والسدي هي أريحاء وقال الكلبي هي دمشق وفلسطين وبعض الأردن وقال قتادة هي الشام كلها"
+   },
+   {
+    "b": "kashshaf",
+    "q": "The Holy Land means the land of Bayt al-Maqdis.",
+    "r": "5:21",
+    "q_ar": "الأرض المقدسة يعنى أرض بيت المقدس"
+   },
+   {
+    "b": "kashshaf",
+    "q": "{{5:21|and do not turn back}}: and do not retreat on your heels, turning your backs out of fear of the tyrants, from cowardice and panic.",
+    "r": "5:21",
+    "q_ar": "ولا ترتدوا على أدباركم ولا تنكصوا على أعقابكم مدبرين من خوف الجبابرة جبنا وهلعا"
+   }
+  ],
+  "lat": 31.85,
+  "lon": 35.3,
+  "cert": "taqribi",
+  "where": "The lands of al-Sham (the Levant); its borders are disputed, and the point is approximate, around Jerusalem and Jericho in Palestine"
+ },
+ {
+  "id": "tih",
+  "group": "sham",
+  "title": "The Land of Wandering: forty years without a way",
+  "hook": "People who refused to enter the land Allah had assigned to them, so they went round in circles in the wilderness for forty years",
+  "verses": [
+   {
+    "ref": "5:26",
+    "quote": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ أَرْبَعِينَ سَنَةً يَتِيهُونَ فِي الْأَرْضِ فَلَا تَأْسَ عَلَى الْقَوْمِ الْفَاسِقِينَ"
+   }
+  ],
+  "body": "After the Children of Israel refused to enter the Holy Land, the answer came from Allah: {{5:26|[Allah] said, \"Then indeed, it is forbidden to them for forty years [in which] they will wander throughout the land}}.\n\nWhat does \"wander\" (*yatihun*) mean? Abu al-Su'ud says they would be lost and confused in the wilderness. *Tih* is when you walk and walk and never arrive, not knowing any way out. And al-Sa'di says that during this time they would wander in the land, not finding their way to any road and never settling in peace.\n\nWhere is this land? The Qur'an didn't specify it; it only said \"in the land.\" Abu Hayyan reports, with the words \"according to what is told,\" that it was the wilderness between Egypt and al-Sham (the Levant), and many scholars of tafsir mention figures for its length and width that differ from one narration to another, so we don't rely on them. That's why the point on the map is approximate.\n\nWhy forty years in particular? Al-Sa'di has a lovely insight, and he says it with \"perhaps\": perhaps the wisdom was that most of those who said these words would die, because their hearts had no patience or steadfastness and had grown used to humiliation before their enemy, and in their place a new generation would come up, raised on dignity and refusal to accept being enslaved.\n\nAnd al-Sa'di also points out that this punishment was a worldly punishment, and perhaps Allah expiated their sins through it and warded off a greater punishment with it.\n\nAnd the end of the ayah (verse) is addressed to Moses himself: {{5:26|So do not grieve over the defiantly disobedient people}}. Don't be sad for them. And Ibn 'Ashur raises a question: Moses himself suffered this punishment along with his people, because he stayed with them in the wilderness until he died, so how is that? And he answers: this was easy for Moses (Musa), because his staying with them was to guide them and set them right, which is the very core of his mission, so the toil in it raised him in rank, while for them it was hardship.",
+  "src": [
+   {
+    "b": "abusuud",
+    "q": "Lost and confused in the wilderness: a new sentence explaining how they were deprived, or a circumstantial clause from the pronoun in \"to them.\"",
+    "r": "5:26",
+    "q_ar": "يتحيرون في البرية استئناف لبيان كيفية حرمانهم أو حال من ضمير عليهم"
+   },
+   {
+    "b": "saadi",
+    "q": "And during that period too they would wander in the land, not finding their way to a road and not remaining at peace. And this is a worldly punishment; perhaps Allah the Exalted expiated their sins through it.",
+    "r": "5:26",
+    "q_ar": "وتلك المدة أيضا يتيهون في الأرض لا يهتدون إلى طريق ولا يبقون مطمئنين وهذه عقوبة دنيوية لعل الله تعالى كفر بها عنهم"
+   },
+   {
+    "b": "bahr",
+    "q": "And the land in which they wandered, according to what is told, was thirty miles long and six farsakhs wide, and it is between Egypt and al-Sham.",
+    "r": "5:26",
+    "q_ar": "والأرض التي تاهوا فيها على ما حكي طولها ثلاثون ميلا في عرض ستة فراسخ وهو ما بين مصر والشام"
+   },
+   {
+    "b": "saadi",
+    "q": "And perhaps the wisdom in this period was that most of those who said these words would die, words that came from hearts with no patience or steadfastness in them.",
+    "r": "5:26",
+    "q_ar": "ولعل الحكمة في هذه المدة أن يموت أكثر هؤلاء الذين قالوا هذه المقالة الصادرة عن قلوب لا صبر فيها ولا ثبات"
+   },
+   {
+    "b": "tanwir",
+    "q": "That was easy for Moses, because his staying with them was to guide them and set them right, which is the special mark of his mission, so the toil in that only raised him in rank.",
+    "r": "5:26",
+    "q_ar": "كان ذلك هينا على موسى لأن بقاءه معهم لإرشادهم وصلاحهم وهو خصيصة رسالته فالتعب في ذلك يزيده رفع درجة"
+   }
+  ],
+  "flag": "تحديد أرض التيه بما بين مصر والشام منقول عند أبي حيان والآلوسي بصيغة الحكاية، ومساحتها بالأميال والفراسخ وعدد بني إسرائيل روايات بلا سند، فما ذكرنا الأرقام.",
+  "lat": 30,
+  "lon": 34,
+  "cert": "taqribi",
+  "where": "The wilderness between Egypt and al-Sham, in the Sinai desert and around it; the point is approximate"
+ },
+ {
+  "id": "ahqaf",
+  "group": "arab",
+  "title": "Al-Ahqaf: the land of 'Aad",
+  "hook": "Long, winding sand dunes where the people of Hud lived",
+  "verses": [
+   {
+    "ref": "7:65",
+    "quote": "وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ أَفَلَا تَتَّقُونَ"
+   },
+   {
+    "ref": "46:21",
+    "quote": "وَاذْكُرْ أَخَا عَادٍ إِذْ أَنْذَرَ قَوْمَهُ بِالْأَحْقَافِ وَقَدْ خَلَتِ النُّذُرُ مِنْ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ أَلَّا تَعْبُدُوا إِلَّا اللَّهَ إِنِّي أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ عَظِيمٍ"
+   },
+   {
+    "ref": "46:24",
+    "quote": "فَلَمَّا رَأَوْهُ عَارِضًا مُسْتَقْبِلَ أَوْدِيَتِهِمْ قَالُوا هَٰذَا عَارِضٌ مُمْطِرُنَا بَلْ هُوَ مَا اسْتَعْجَلْتُمْ بِهِ رِيحٌ فِيهَا عَذَابٌ أَلِيمٌ"
+   }
+  ],
+  "body": "{{46:21|And mention, [O Muhammad], the brother of 'Aad, when he warned his people in the [region of] al-Ahqaf}}. The brother of 'Aad is Hud (peace be upon him), and his people are 'Aad. Here the Qur'an doesn't mention the name of a city; it mentions the nature of the land they lived in, and the whole surah is named Surah Al-Ahqaf (The Wind-Curved Sandhills).\n\nWhat are al-Ahqaf? Ibn 'Ashur says it is the plural of *hiqf*, which is a great, long stretch of sand. And al-Razi reports from Abu 'Ubaydah that a *hiqf* is curved sand, and from al-Farra' that it is a broken dune with a bend in it. So imagine long, winding sand dunes stretching for great distances.\n\nAnd where are they? Ibn 'Ashur says the dwellings of 'Aad were in the land of the Arabs, in al-Shihr in the land of Yemen, in Hadramawt, Oman and al-Ahqaf, and that this land overlooked the sea between Oman and Aden. And al-Sa'di says they are the great sands in the land of Yemen. And al-Razi reports from Ibn 'Abbas that it is a valley between Oman and Mahrah. So all the views revolve around the same region: the south of the Arabian Peninsula, between Yemen and Oman, and the point on the map there is approximate.\n\nAnd notice the word the Qur'an chose: \"warned.\" Ibn 'Ashur says warning is mentioned here, rather than calling or sending, because the ayahs (verses) compare the situation of Hud's people with the situation of the Prophet's people ﷺ, of whom it said at the start of the surah that they turn away from what they are warned of.\n\nAnd what was the end? They saw a cloud coming towards their valleys and were delighted: {{46:24|they said, \"This is a cloud bringing us rain}}. They thought it was rain, and it was {{46:24|a wind, within it a painful punishment}}. The very thing they had been impatient for, and had used to challenge their prophet.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And al-Ahqaf is the plural of *hiqf*, with *kasrah* then *sukun* (*hiqf*), which is the great, long sand. And this land called al-Ahqaf was the dwelling place of 'Aad, and it overlooked the sea between Oman and Aden.",
+    "r": "46:21",
+    "q_ar": "والأحقاف جمع حقف بكسر فسكون وهو الرمل العظيم المستطيل وكانت هذه البلاد المسماة بالأحقاف منازل عاد وكانت مشرفة على البحر بين عمان وعدن"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the dwellings of 'Aad were in the land of the Arabs, in al-Shihr (with a dotted *shin* with *kasrah* and an undotted *ha'* with *sukun*), in the land of Yemen, Hadramawt, Oman and al-Ahqaf, which are the sands.",
+    "r": "7:65",
+    "q_ar": "وكانت منازل عاد ببلاد العرب بالشحر بكسر الشين المعجمة وسكون الحاء المهملة من أرض اليمن وحضرموت وعمان والأحقاف وهي الرمال"
+   },
+   {
+    "b": "tanwir",
+    "q": "And warning is mentioned here, rather than calling or sending, to suit the comparison of the state of Hud's people with the state of Muhammad's people.",
+    "r": "46:21",
+    "q_ar": "وذكر الإنذار هنا دون الدعوة أو الإرسال لمناسبة تمثيل حال قوم هود بحال قوم محمد"
+   },
+   {
+    "b": "saadi",
+    "q": "{{46:21|when he warned his people}}, who were 'Aad, {{46:21|in the [region of] al-Ahqaf}}, that is, in their dwellings known as al-Ahqaf, which are the great sands in the land of Yemen.",
+    "r": "46:21",
+    "q_ar": "إذ أنذر قومه وهم عاد بالأحقاف أي في منازلهم المعروفة بالأحقاف وهي الرمال الكثيرة في أرض اليمن"
+   },
+   {
+    "b": "razi",
+    "q": "Abu 'Ubaydah said: the *hiqf* is curved sand, and from it a crooked thing is called *mahquf*. And al-Farra' said: al-Ahqaf, whose singular is *hiqf*, is the broken dune, not a great one, with a bend in it. Ibn 'Abbas said: al-Ahqaf is a valley between Oman and Mahrah.",
+    "r": "46:21",
+    "q_ar": "قال أبو عبيدة الحقف الرمل المعوج ومنه قيل للمعوج محقوف وقال الفراء الأحقاف واحدها حقف وهو الكثيب المكسر غير العظيم وفيه اعوجاج قال ابن عباس الأحقاف واد بين عمان ومهرة"
+   }
+  ],
+  "lat": 17.8,
+  "lon": 50.5,
+  "cert": "taqribi",
+  "where": "The sands of the south of the Arabian Peninsula, between Hadramawt and Oman"
+ },
+ {
+  "id": "qura-lut",
+  "group": "sham",
+  "title": "The towns of Lot's people: al-Mu'tafikat",
+  "hook": "Towns that were turned upside down, and the caravans of Quraysh used to pass by their ruins on the road to al-Sham",
+  "verses": [
+   {
+    "ref": "7:80",
+    "quote": "وَلُوطًا إِذْ قَالَ لِقَوْمِهِ أَتَأْتُونَ الْفَاحِشَةَ مَا سَبَقَكُمْ بِهَا مِنْ أَحَدٍ مِنَ الْعَالَمِينَ"
+   },
+   {
+    "ref": "11:82",
+    "quote": "فَلَمَّا جَاءَ أَمْرُنَا جَعَلْنَا عَالِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهَا حِجَارَةً مِنْ سِجِّيلٍ مَنْضُودٍ"
+   },
+   {
+    "ref": "9:70",
+    "quote": "وَأَصْحَابِ مَدْيَنَ وَالْمُؤْتَفِكَاتِ"
+   },
+   {
+    "ref": "15:76",
+    "quote": "وَإِنَّهَا لَبِسَبِيلٍ مُقِيمٍ"
+   },
+   {
+    "ref": "37:137-138",
+    "quote": "وَإِنَّكُمْ لَتَمُرُّونَ عَلَيْهِمْ مُصْبِحِينَ وَبِاللَّيْلِ أَفَلَا تَعْقِلُونَ"
+   }
+  ],
+  "body": "The Qur'an calls the towns of Lot's people by a strange name: \"the overturned towns\" (*al-Mu'tafikat*). What does it mean? Ibn 'Ashur says it is the plural of *mu'tafikah*, from *i'tifak*, which is being overturned, that is, the towns that were turned upside down. And Abu al-Su'ud says al-Mu'tafikat are the towns of Lot's people.\n\nAnd the name itself tells what happened to them: {{11:82|So when Our command came, We made the highest part [of the city] its lowest and rained upon them stones of layered hard clay}}. Their top became their bottom, and stones came down on them one after another.\n\nWhat was their sin? Lot (Lut, peace be upon him) said to them: {{7:80|Do you commit such immorality as no one has preceded you with from among the worlds}}. An immorality that no people had ever done before them.\n\nWhere are these towns? The Qur'an tells the Arabs: {{15:76|And indeed, those cities are [situated] on an established road}}, that is, on a road that still exists. And Ibn 'Ashur explains that many of them saw their remains in the land of Palestine on their trade route to al-Sham (the Levant). And al-Razi says the traces of Allah's punishment there remain and haven't been wiped out, and those who travel from the Hijaz to al-Sham see them. And in Surah As-Saffat: {{37:137|And indeed, you pass by them in the morning}}, {{37:138|And at night. Then will you not use reason}}. You pass by them morning and night; where are your minds?\n\nAnd Ibn 'Ashur tries to picture what happened, as a possibility, and says perhaps the sea flooded over the place and its trace has remained until today, which is what is called the Lake of Lot, or the Dead Sea. This is a possibility he suggests, not definite information.\n\nSo the place was an open lesson on the caravan road, which they saw coming and going.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And it is the plural of *mu'tafikah*, an active participle from *i'tifak*, which is overturning, that is, the towns that were overturned.",
+    "r": "9:70",
+    "q_ar": "وهو جمع مؤتفكة اسم فاعل من الائتفاك وهو الانقلاب أي القرى التي انقلبت"
+   },
+   {
+    "b": "abusuud",
+    "q": "And al-Mu'tafikat are the towns of Lot's people, which were overturned with them.",
+    "r": "9:70",
+    "q_ar": "والمؤتفكات قريات قوم لوط ائتفكت بهم"
+   },
+   {
+    "b": "tanwir",
+    "q": "They are on a road that remains; many of you see their remains in the land of Palestine on your trade route to al-Sham and the lands around it.",
+    "r": "15:76",
+    "q_ar": "هي بطريق باق يشاهد كثير منكم آثارها في بلاد فلسطين في طريق تجارتكم إلى الشام وما حولها"
+   },
+   {
+    "b": "razi",
+    "q": "{{15:76|on an established road}}: established, not wiped out and not hidden, and those who travel from the Hijaz to al-Sham see them.",
+    "r": "15:76",
+    "q_ar": "لبسبيل مقيم ثابت لم يندرس ولم يخف والذين يمرون من الحجاز إلى الشام يشاهدونها"
+   },
+   {
+    "b": "tanwir",
+    "q": "Or the sea flooded over it and the trace of the sea has remained on it until now, and it is what is called the Lake of Lot, or the Dead Sea.",
+    "r": "11:82",
+    "q_ar": "أو طمى عليه البحر وبقي أثر البحر عليها حتى الآن وهو المسمى بحيرة لوط أو البحر الميت"
+   }
+  ],
+  "flag": "ربط القرى بالبحر الميت جاء عند ابن عاشور بصيغة الاحتمال (لعل)، وكتبته احتمال.",
+  "lat": 31.2,
+  "lon": 35.5,
+  "cert": "taqribi",
+  "where": "Around the south of the Dead Sea, between Jordan and Palestine; the point is approximate"
+ },
+ {
+  "id": "madyan",
+  "group": "arab",
+  "title": "Madyan: the land of Shu'ayb and of the measure",
+  "hook": "A people who used to cheat on the measure and the scale, and a well where Moses stopped while fleeing from Egypt",
+  "verses": [
+   {
+    "ref": "7:85",
+    "quote": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ قَدْ جَاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ فَأَوْفُوا الْكَيْلَ وَالْمِيزَانَ وَلَا تَبْخَسُوا النَّاسَ أَشْيَاءَهُمْ"
+   },
+   {
+    "ref": "28:22",
+    "quote": "وَلَمَّا تَوَجَّهَ تِلْقَاءَ مَدْيَنَ قَالَ عَسَىٰ رَبِّي أَنْ يَهْدِيَنِي سَوَاءَ السَّبِيلِ"
+   },
+   {
+    "ref": "28:23",
+    "quote": "وَلَمَّا وَرَدَ مَاءَ مَدْيَنَ وَجَدَ عَلَيْهِ أُمَّةً مِنَ النَّاسِ يَسْقُونَ"
+   }
+  ],
+  "body": "What's the link between a prophet warning his people against cheating on the scale, and a young man fleeing from Egypt looking for a safe place? Both of them passed through the same land: Madyan.\n\nThe first story: {{7:85|And to [the people of] Madyan [We sent] their brother Shu'ayb}}. Shu'ayb (peace be upon him) called them to worship Allah, and then stopped at their obvious sin: {{7:85|So fulfill the measure and weight and do not deprive people of their due}}. *Bakhs*, \"depriving,\" is shortchanging: giving people less than their due.\n\nWhere is Madyan? Ibn 'Ashur says their homeland was between the Hijaz and the Gulf of 'Aqabah, near the coast of the Red Sea, and their land stretched north as far as the borders of Ma'an in the lands of al-Sham (the Levant), and towards Tabuk in the Hijaz. And Ibn Kathir says Madyan is used for the tribe and for the city, which is the one near Ma'an on the road of the Hijaz. So the region is roughly known, and the point on the map is approximate.\n\nThe second story: Moses (Musa, peace be upon him), when he left Egypt in fear, {{28:22|And when he directed himself toward Madyan, he said, \"Perhaps my Lord will guide me to the sound way}}. He didn't know the way, but he had hope in his Lord. And Abu al-Su'ud mentions that Madyan was not under Pharaoh's rule, and between it and Egypt was a journey of eight days. In other words, a place far from Pharaoh's power.\n\nAnd he arrived: {{28:23|And when he came to the well of Madyan, he found there a crowd of people watering [their flocks]}}. And from that water a new story in his life began.\n\nThe best-known view today is that the region of Madyan is in the north-west of Saudi Arabia, east of the Gulf of 'Aqabah, and, according to Ibn Kathir and Ibn 'Ashur, their land stretched north as far as near Ma'an in what is today southern Jordan.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And their homeland was between the Hijaz and the Gulf of 'Aqabah, near the coast of the Red Sea.",
+    "r": "7:85",
+    "q_ar": "ومواطنهم بين الحجاز وخليج العقبة بقرب ساحل البحر الأحمر"
+   },
+   {
+    "b": "tanwir",
+    "q": "And their land ends, to the north, at the borders of Ma'an in the lands of al-Sham, and towards Tabuk in the Hijaz.",
+    "r": "7:85",
+    "q_ar": "وتنتهي أرضهم من الشمال إلى حدود معان من بلاد الشام وإلى نحو تبوك من الحجاز"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And Madyan is used for the tribe and for the city, which is the one near Ma'an on the road of the Hijaz.",
+    "r": "7:85",
+    "q_ar": "وتطلق مدين على القبيلة وعلى المدينة وهي التي بقرب معان من طريق الحجاز"
+   },
+   {
+    "b": "abusuud",
+    "q": "And it was not under Pharaoh's rule, and between it and Egypt was a journey of eight days.",
+    "r": "28:22",
+    "q_ar": "ولم تكن تحت سلطان فرعون وكان بينها وبين مصر مسيرة ثمانية أيام"
+   }
+  ],
+  "lat": 28.48,
+  "lon": 35.02,
+  "cert": "taqribi",
+  "where": "North-west Saudi Arabia, east of the Gulf of 'Aqabah; the point is approximate"
+ },
+ {
+  "id": "hadirat-bahr",
+  "group": "ghayb",
+  "title": "The town by the sea: the people of the Sabbath",
+  "hook": "A town on the seashore, and fish that came up on the Sabbath and vanished the rest of the week. Where was it?",
+  "verses": [
+   {
+    "ref": "7:163",
+    "quote": "وَاسْأَلْهُمْ عَنِ الْقَرْيَةِ الَّتِي كَانَتْ حَاضِرَةَ الْبَحْرِ إِذْ يَعْدُونَ فِي السَّبْتِ إِذْ تَأْتِيهِمْ حِيتَانُهُمْ يَوْمَ سَبْتِهِمْ شُرَّعًا وَيَوْمَ لَا يَسْبِتُونَ لَا تَأْتِيهِمْ كَذَٰلِكَ نَبْلُوهُمْ بِمَا كَانُوا يَفْسُقُونَ"
+   }
+  ],
+  "body": "{{7:163|And ask them about the town that was by the sea}}. *Hadirat al-bahr*, \"by the sea,\" means on its shore, and al-Sa'di says on its coast.\n\nWhat happened there? Its people were from the Children of Israel, and fishing on the Sabbath was forbidden to them. Then the test came: {{7:163|when their fish came to them openly on their sabbath day, and the day they had no sabbath they did not come to them}}. Al-Sa'di explains *shurra'an*, \"openly,\" as many of them, floating on the surface of the sea, and when the Sabbath was over they disappeared into the sea and they didn't see any of them. In other words, on the day fishing was forbidden the fish came in great numbers and floated in front of them, and on the other days they saw none of them. And the ayah (verse) gives the reason: {{7:163|Thus did We give them trial because they were defiantly disobedient}}. And al-Sa'di points out that it was their defiance that brought on this trial.\n\nSo where was this town? Here the scholars of tafsir differed. Al-Razi says most hold that it was Aylah, and it was said Madyan, and it was said Tiberias. And Ibn Kathir states firmly that it was Aylah, on the shore of the Sea of al-Qulzum. And Ibn 'Ashur says it was said to be Aylah, which today is called 'Aqabah, a city on the coast of the Red Sea near Sinai. And Abu Hayyan reports that Aylah is the view of Ibn Mas'ud, Ibn 'Abbas, al-Hasan, Ibn Jubayr, Qatadah, al-Suddi, 'Ikrimah and others, and after it he mentions the view that it was Madyan.\n\nSo the best-known view among the scholars of tafsir is Aylah, and the point on the map is there, but the disagreement stands, and Allah knows best.",
+  "src": [
+   {
+    "b": "bahr",
+    "q": "Aylah; this was said by Ibn Mas'ud, by Abu Salih from Ibn 'Abbas, and by al-Hasan, Ibn Jubayr, Qatadah, al-Suddi, 'Ikrimah, 'Abdullah ibn Kathir and al-Thawri. Or Madyan.",
+    "r": "7:163",
+    "q_ar": "إيلة قاله ابن مسعود وأبو صالح عن ابن عباس والحسن وابن جبير وقتادة والسدي وعكرمة وعبد الله بن كثير والثوري أو مدين"
+   },
+   {
+    "b": "saadi",
+    "q": "So the fish used to come to them on their Sabbath day *shurra'an*, that is, many of them, floating on the surface of the sea.",
+    "r": "7:163",
+    "q_ar": "فكانت الحيتان تأتيهم يوم سبتهم شرعا أي كثيرة طافية على وجه البحر"
+   },
+   {
+    "b": "razi",
+    "q": "Most hold that that town was Aylah; and it was said Madyan, and it was said Tiberias.",
+    "r": "7:163",
+    "q_ar": "الأكثرون على أن تلك القرية أيلة وقيل مدين وقيل طبرية"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And this town is Aylah, and it is on the shore of the Sea of al-Qulzum.",
+    "r": "7:163",
+    "q_ar": "وهذه القرية هي أيلة وهي على شاطئ بحر القلزم"
+   },
+   {
+    "b": "tanwir",
+    "q": "And this town, it was said, is Aylah, which today is called 'Aqabah, a city on the coast of the Red Sea near the Sinai Peninsula.",
+    "r": "7:163",
+    "q_ar": "وهذه القرية قيل أيلة وهي المسماة اليوم العقبة وهي مدينة على ساحل البحر الأحمر قرب شبه جزيرة طور سينا"
+   }
+  ],
+  "lat": 29.53,
+  "lon": 35,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: Aylah, today 'Aqabah on the Gulf of 'Aqabah"
+ },
+ {
+  "id": "hunayn",
+  "group": "haram",
+  "title": "Hunayn: the day their numbers impressed them",
+  "hook": "A great army deluded by its numbers, so the earth closed in on it in spite of its vastness. Then tranquillity came down",
+  "verses": [
+   {
+    "ref": "9:25",
+    "quote": "وَيَوْمَ حُنَيْنٍ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنْكُمْ شَيْئًا وَضَاقَتْ عَلَيْكُمُ الْأَرْضُ بِمَا رَحُبَتْ ثُمَّ وَلَّيْتُمْ مُدْبِرِينَ"
+   },
+   {
+    "ref": "9:26",
+    "quote": "ثُمَّ أَنْزَلَ اللَّهُ سَكِينَتَهُ عَلَىٰ رَسُولِهِ وَعَلَى الْمُؤْمِنِينَ وَأَنْزَلَ جُنُودًا لَمْ تَرَوْهَا"
+   }
+  ],
+  "body": "At Badr they won while they were few, and at Hunayn they were defeated at the start while they were many. And al-Biqa'i reads the ayah (verse) about Hunayn like this: Allah alone is the one who gave you victory, not your numbers and not your strength.\n\nWhat is Hunayn? Ibn 'Ashur says it is the name of a valley between Makkah and Ta'if near Dhul-Majaz, where a great battle took place after the conquest of Makkah between the Muslims and the tribes of Hawazin and Thaqif. And al-Biqa'i pins it down further: a valley between Makkah and Ta'if, closer to Makkah, beyond 'Arafat to the north.\n\nWhat happened? Al-Sa'di tells that when the Prophet ﷺ had conquered Makkah, he heard that Hawazin had gathered to fight him, so he went out to them with the Companions who had conquered Makkah, along with people from Makkah who had newly become Muslim, so they were twelve thousand, and the idol-worshippers were four thousand. So some of the Muslims were impressed by their great numbers, and some of them said they would not be defeated today for lack of numbers.\n\nAnd the ayah pictures what happened after that: {{9:25|when your great number pleased you, but it did not avail you at all, and the earth was confining for you with its vastness; then you turned back, fleeing}}. The earth is wide, but it became narrow for them out of fear and flight. Like when you're in a huge place and you feel it's choking you.\n\nAnd then relief came from Allah: {{9:26|Then Allah sent down His tranquillity upon His Messenger and upon the believers and sent down soldiers angels whom you did not see}}. *Sakinah*, tranquillity, is the calm that comes down on the heart so it holds firm. And the soldiers they didn't see were the angels, as al-Biqa'i says, and Ibn 'Ashur says the coming down of tranquillity and of the angels was greater than the first victory.\n\nAnd Ibn 'Ashur points out that the words {{9:25|when your great number pleased you}} draw attention to their mistake in manners with Allah: they shouldn't have relied on their great numbers.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And Hunayn is the name of a valley between Makkah and Ta'if near Dhul-Majaz, in which there was a great battle right after the conquest of Makkah.",
+    "r": "9:25",
+    "q_ar": "وحنين اسم واد بين مكة والطائف قرب ذي المجاز كانت فيه وقعة عظيمة عقب فتح مكة"
+   },
+   {
+    "b": "biqai",
+    "q": "And it is a valley between Makkah and Ta'if beside Dhul-Majaz, and it is closer to Makkah, beyond 'Arafat to the north.",
+    "r": "9:25",
+    "q_ar": "وهو واد بين مكة والطائف إلى جانب ذي المجاز وهو إلى مكة أقرب وراء عرفات إلى الشمال"
+   },
+   {
+    "b": "saadi",
+    "q": "So they were twelve thousand and the idol-worshippers four thousand, and some of the Muslims were impressed by their great numbers.",
+    "r": "9:25",
+    "q_ar": "فكانوا اثني عشر ألفا والمشركون أربعة آلاف فأعجب بعض المسلمين بكثرتهم"
+   },
+   {
+    "b": "saadi",
+    "q": "And they saw such abandoning of one another and flight that the earth closed in on them in spite of its breadth and vastness.",
+    "r": "9:25",
+    "q_ar": "ورأوا من التخاذل والفرار ما ضاقت عليهم به الأرض على رحبها وسعتها"
+   },
+   {
+    "b": "tanwir",
+    "q": "A drawing of attention to their mistake in the manners with Allah that befitted their standing; that is, you ought not to have relied on your great numbers.",
+    "r": "9:25",
+    "q_ar": "تنبيه على خطئهم في الأدب مع الله المناسب لمقامهم أي ما كان ينبغي لكم أن تعتمدوا على كثرتكم"
+   }
+  ],
+  "lat": 21.5,
+  "lon": 40.03,
+  "cert": "taqribi",
+  "where": "A valley between Makkah and Ta'if, east of Makkah; the point is approximate"
+ },
+ {
+  "id": "ghar-thawr",
+  "group": "haram",
+  "title": "The cave: {{9:40|Do not grieve; indeed Allah is with us}}",
+  "hook": "Two men in a small cave, with enemies searching for them everywhere. And one sentence calmed the fear",
+  "verses": [
+   {
+    "ref": "9:40",
+    "quote": "إِلَّا تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا فَأَنْزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ"
+   }
+  ],
+  "body": "{{9:40|when they were in the cave and he said to his companion, \"Do not grieve; indeed Allah is with us}}. Which cave is this?\n\nIbn 'Ashur says the definite article in \"the cave\" points to something known, that is, a cave the listeners knew, and it is the cave in which the Prophet ﷺ and Abu Bakr (may Allah be pleased with him) hid when they set out emigrating to Madinah. And he says it is a cave in Mount Thawr outside Makkah to the south, about five miles from Makkah along a mountain path. And Abu al-Su'ud says the cave is an opening near the top of Thawr, and that they stayed in it for three nights.\n\nLet's understand the situation. Al-Sa'di says the disbelievers set out to kill him and were as eager as could be, and forced him to leave Makkah. So when they left, they took refuge in the cave of Thawr, and stayed in it until the search for them cooled down. And the enemies were spread out in every direction looking for them.\n\n\"One of two\" (*thaniya ithnayn*), that is, one of only two. And even so the ayah (verse) begins by saying {{9:40|Allah has already aided him}}. The victory here wasn't in a battle; it was in a small cave.\n\nAnd the sentence the Prophet ﷺ said to his companion: {{9:40|Do not grieve; indeed Allah is with us}}. And Abu al-Su'ud explains {{9:40|indeed Allah is with us}} as Allah's being with them in help and protection. And then: {{9:40|And Allah sent down his tranquillity upon him}}. And on whom did the tranquillity come down? Abu al-Su'ud mentions both ways of reading it: on the Prophet ﷺ, or on his companion (may Allah be pleased with him), because he was the one who was troubled while the Prophet was at peace. And Ibn 'Ashur prefers that the pronoun refers to the Prophet ﷺ, because the context is about his steadfastness and Allah's support for him.\n\nToday Mount Thawr is well known, south of Makkah al-Mukarramah.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And it is a cave in Mount Thawr outside Makkah, to its south, about five miles from Makkah along a mountain path.",
+    "r": "9:40",
+    "q_ar": "وهو غار في جبل ثور خارج مكة إلى جنوبيها بينه وبين مكة نحو خمسة أميال في طريق جبلي"
+   },
+   {
+    "b": "abusuud",
+    "q": "And the cave is an opening near the top of Thawr, which is a mountain to the right of Makkah, an hour's walk away; they stayed in it for three nights.",
+    "r": "9:40",
+    "q_ar": "والغار ثقب في أعلى ثور وهو جبل في يمنى مكة على مسيرة ساعة مكثا فيه ثلاثا"
+   },
+   {
+    "b": "saadi",
+    "q": "When the two of them fled from Makkah they took refuge in the cave of Thawr in the lower part of Makkah, and stayed in it so that the search for them would cool down.",
+    "r": "9:40",
+    "q_ar": "لما هربا من مكة لجآ إلى غار ثور في أسفل مكة فمكثا فيه ليبرد عنهما الطلب"
+   }
+  ],
+  "lat": 21.3767,
+  "lon": 39.8495,
+  "cert": "thabit",
+  "where": "Mount Thawr, south of Makkah al-Mukarramah"
+ },
+ {
+  "id": "masjid-taqwa",
+  "group": "arab",
+  "title": "A mosque founded on righteousness, and the Mosque of Harm",
+  "hook": "Two mosques in almost the same place, one built for righteousness and one built to cause harm. The difference is the intention",
+  "verses": [
+   {
+    "ref": "9:107",
+    "quote": "وَالَّذِينَ اتَّخَذُوا مَسْجِدًا ضِرَارًا وَكُفْرًا وَتَفْرِيقًا بَيْنَ الْمُؤْمِنِينَ وَإِرْصَادًا لِمَنْ حَارَبَ اللَّهَ وَرَسُولَهُ مِنْ قَبْلُ"
+   },
+   {
+    "ref": "9:108",
+    "quote": "لَا تَقُمْ فِيهِ أَبَدًا لَمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَىٰ مِنْ أَوَّلِ يَوْمٍ أَحَقُّ أَنْ تَقُومَ فِيهِ فِيهِ رِجَالٌ يُحِبُّونَ أَنْ يَتَطَهَّرُوا"
+   },
+   {
+    "ref": "9:109",
+    "quote": "أَفَمَنْ أَسَّسَ بُنْيَانَهُ عَلَىٰ تَقْوَىٰ مِنَ اللَّهِ وَرِضْوَانٍ خَيْرٌ أَمْ مَنْ أَسَّسَ بُنْيَانَهُ عَلَىٰ شَفَا جُرُفٍ هَارٍ"
+   }
+  ],
+  "body": "Can you build a mosque out of stone and mud with evil intentions? The Qur'an says yes, and tells the story of a mosque built with that intention.\n\nAl-Sa'di mentions that some hypocrites from the people of Quba' set up a mosque next to the mosque of Quba', intending by it to cause harm and division among the believers, and preparing it for the enemies of Allah and His Messenger they were hoping for. And the ayah (verse) exposes them: {{9:107|those [hypocrites] who took for themselves a mosque for causing harm and disbelief and division among the believers}}. *Dirar* is intending harm, and *irsad*, \"a station,\" is preparing and making ready, that is, they got it ready as a place {{9:107|for whoever had warred against Allah and His Messenger before}}, and al-Sa'di says so it would be a fortress for them in time of need.\n\nSo the command came to the Prophet ﷺ: {{9:108|Do not stand [for prayer] within it - ever. A mosque founded on righteousness from the first day is more worthy for you to stand in}}.\n\nSo which mosque is the one founded on righteousness? Here the scholars of tafsir differed. Al-Alusi reports from Ibn 'Abbas and al-Dahhak that it is the mosque of Quba'. And al-Zamakhshari mentions it and says it is the more fitting view, because a comparison between two mosques in Quba' is more striking. And Ibn Kathir says the context is about the mosque of Quba', and mentions that the Sunnah states that the Prophet's mosque ﷺ in Madinah is the mosque founded on righteousness, and he says there's no contradiction between the two views, because if the mosque of Quba' was {{9:108|founded on righteousness from the first day}}, then the Prophet's mosque is even more so.\n\nAnd the ayah after it paints a powerful picture: {{9:109|Then is one who laid the foundation of his building on righteousness [with fear] from Allah and [seeking] His approval better or one who laid the foundation of his building on the edge of a bank about to collapse}}. \"The edge of a bank about to collapse\" is the edge of ground about to cave in. And al-Sa'di explains it: the building founded on righteousness is the one whose foundation is a good intention, sincerity and agreement with Allah's command, and the other is built on the edge of a crumbling bank that is already giving way. Imagine a house built on an edge that could collapse at any moment. And al-Sa'di says Allah here ranks mosques according to the intentions of their people.\n\nToday the mosque of Quba' is well known in the south of Madinah al-Munawwarah, and the point on the map is there, according to the first view, and both views place it in Madinah.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "Some people from among the hypocrites of the people of Quba' set up a mosque next to the mosque of Quba', intending by it harm and discord among the believers.",
+    "r": "9:107",
+    "q_ar": "كان أناس من المنافقين من أهل قباء اتخذوا مسجدا إلى جنب مسجد قباء يريدون به المضارة والمشاقة بين المؤمنين"
+   },
+   {
+    "b": "alusi",
+    "q": "And there is disagreement about what is meant by it. From Ibn 'Abbas (may Allah be pleased with them both) and al-Dahhak: it is the mosque of Quba'.",
+    "r": "9:108",
+    "q_ar": "واختلف في المراد منه فعن ابن عباس رضي الله تعالى عنهما والضحاك أنه مسجد قباء"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And he went out on Friday. And this is more fitting, because the comparison between the two mosques of Quba' is more striking.",
+    "r": "9:108",
+    "q_ar": "وخرج يوم الجمعة وهو أولى لأن الموازنة بين مسجدى قباء أوقع"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And the context is only concerned with the mosque of Quba'.",
+    "r": "9:108",
+    "q_ar": "والسياق إنما هو في معرض مسجد قباء"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And there is no contradiction between the ayah and this, because if the mosque of Quba' was {{9:108|founded on righteousness from the first day}}...",
+    "r": "9:108",
+    "q_ar": "ولا منافاة بين الآية وبين هذا لأنه إذا كان مسجد قباء قد أسس على التقوى من أول يوم"
+   }
+  ],
+  "flag": "أشرت إلى أن السنة جاءت بأن مسجد النبي صلى الله عليه وسلم هو المؤسس على التقوى، كما ذكره ابن كثير، بدون نص الحديث. وتركت أخبار فضل الصلاة في قباء.",
+  "lat": 24.4393,
+  "lon": 39.6173,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: the mosque of Quba' south of Madinah al-Munawwarah; it was also said the Prophet's Mosque"
+ },
+ {
+  "id": "madina",
+  "group": "arab",
+  "title": "Madinah: Yathrib and \"the Abode\"",
+  "hook": "Its old name was Yathrib, and the Qur'an calls it al-Madinah and al-Dar, \"the Abode.\" And each name has a story",
+  "verses": [
+   {
+    "ref": "9:120",
+    "quote": "مَا كَانَ لِأَهْلِ الْمَدِينَةِ وَمَنْ حَوْلَهُمْ مِنَ الْأَعْرَابِ أَنْ يَتَخَلَّفُوا عَنْ رَسُولِ اللَّهِ"
+   },
+   {
+    "ref": "33:13",
+    "quote": "وَإِذْ قَالَتْ طَائِفَةٌ مِنْهُمْ يَا أَهْلَ يَثْرِبَ لَا مُقَامَ لَكُمْ فَارْجِعُوا"
+   },
+   {
+    "ref": "59:9",
+    "quote": "وَالَّذِينَ تَبَوَّءُوا الدَّارَ وَالْإِيمَانَ مِنْ قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ"
+   },
+   {
+    "ref": "63:8",
+    "quote": "يَقُولُونَ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ"
+   }
+  ],
+  "body": "One city with three names in the Qur'an: al-Madinah, Yathrib, and al-Dar. And each name came in a context that tells you something.\n\nYathrib is the old name. Ibn 'Ashur reports from Abu 'Ubaydah that Yathrib is the name of a region, with the city in one part of it. And the Qur'an mentioned this name once, on the tongues of the hypocrites on the day of the Confederates (al-Ahzab): {{33:13|O people of Yathrib, there is no stability for you [here], so return [home]}}. Al-Biqa'i points out that they left the new name and called out with the old name it used to go by, as if they were declaring that they had turned away from Islam.\n\nAs for al-Dar, \"the Abode,\" it is in Surah Al-Hashr: {{59:9|those who were settled in al-Madinah and [adopted] the faith before them. They love those who emigrated to them}}. The Arabic word here is *al-dar*, \"the abode,\" which Saheeh International renders as \"al-Madinah.\" Ibn 'Ashur says those who settled in the Abode are the Ansar (the Helpers), and *dar* is used for a land, and its original meaning is the place of a tribe on the earth. And al-Muyassar (a concise modern tafsir) says they are those who made Madinah their home and believed before the emigration of the Muhajirun (the Emigrants). And al-Muyassar goes on: they love the Emigrants and support them with their wealth, and they find no envy of them in their hearts.\n\nAnd the best-known name: al-Madinah. It comes in more than one place, among them: {{9:120|It was not [proper] for the people of Madinah and those surrounding them of the bedouins that they remain behind after [the departure of] the Messenger of Allah}}. And it also comes on the tongues of the hypocrites: {{63:8|If we return to al-Madinah, the more honored [for power] will surely expel therefrom the more humble}}. They thought they were the more honored, so the answer came straight away: {{63:8|And to Allah belongs [all] honor, and to His Messenger, and to the believers}}.\n\nToday it is Madinah al-Munawwarah (Madinah the Radiant) in the west of Saudi Arabia, north of Makkah.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And Abu 'Ubaydah said: Yathrib is the name of a region, and al-Madinah...",
+    "r": "33:13",
+    "q_ar": "وقال أبو عبيدة يثرب اسم أرض والمدينة"
+   },
+   {
+    "b": "biqai",
+    "q": "...to the name it used to be called by in the old days, along with the possible ugliness of its derivation from *tharb*, which is blame and reproach, to show that they had turned away from Islam.",
+    "r": "33:13",
+    "q_ar": "إلى الاسم الذي كانت تدعى به قديما مع احتمال قبحه باشتقاقه من الثرب الذي هو اللوم والتعنيف إظهارا للعدول عن الإسلام"
+   },
+   {
+    "b": "tanwir",
+    "q": "And those who settled in the Abode are the Ansar, and *dar* is used for a land, and its origin is the place of a tribe on the earth.",
+    "r": "59:9",
+    "q_ar": "والذين تبوءوا الدار هم الأنصار والدار تطلق على البلاد وأصلها موضع القبيلة من الأرض"
+   },
+   {
+    "b": "muyassar",
+    "q": "And those who made Madinah their home and believed before the emigration of the Emigrants, and they are the Ansar, love the Emigrants.",
+    "r": "59:9",
+    "q_ar": "والذين استوطنوا المدينة وآمنوا من قبل هجرة المهاجرين وهم الأنصار يحبون المهاجرين"
+   }
+  ],
+  "flag": "كلام البقاعي عن ترك اسم المدينة إلى يثرب مبني عنده على تسمية النبي صلى الله عليه وسلم لها، وما ذكرت نص الحديث.",
+  "lat": 24.4672,
+  "lon": 39.6112,
+  "cert": "thabit",
+  "where": "Madinah al-Munawwarah, in the west of Saudi Arabia"
+ },
+ {
+  "id": "judi",
+  "group": "ghayb",
+  "title": "Al-Judi: where did Noah's ship come to rest?",
+  "hook": "After a flood that covered the earth, the ship settled on a mountain called al-Judi. But where is it?",
+  "verses": [
+   {
+    "ref": "11:44",
+    "quote": "وَقِيلَ يَا أَرْضُ ابْلَعِي مَاءَكِ وَيَا سَمَاءُ أَقْلِعِي وَغِيضَ الْمَاءُ وَقُضِيَ الْأَمْرُ وَاسْتَوَتْ عَلَى الْجُودِيِّ وَقِيلَ بُعْدًا لِلْقَوْمِ الظَّالِمِينَ"
+   }
+  ],
+  "body": "Read the ayah (verse) slowly, and feel the stillness after the storm: {{11:44|And it was said, \"O earth, swallow your water, and O sky, withhold [your rain].\" And the water subsided, and the matter was accomplished, and the ship came to rest on the [mountain of] Judiyy}}.\n\nLet's unpack the words. \"Swallow your water\": O earth, drink the water that's on you. \"Withhold\": O sky, stop the rain. \"The water subsided\": it went down and went away. \"The matter was accomplished\": what Allah willed was done, the wrongdoers were destroyed and Noah (Nuh) and those with him were saved. And *istawat*, \"came to rest,\" means the ship settled and anchored.\n\nSo what is al-Judi? All the scholars of tafsir say it is a mountain, but they differed about where. Al-Zamakhshari says it is a mountain in Mosul. And al-Sa'di says the ship anchored on that well-known mountain in the land of Mosul. And al-Baghawi says a mountain in al-Jazirah (Upper Mesopotamia) near Mosul. And Abu al-Su'ud mentions three possibilities: a mountain in Mosul, or in al-Sham (the Levant), or in Amul. And Ibn 'Ashur says it is a mountain between Iraq and Armenia which today is called Ararat.\n\nSo the best-known view among the scholars of tafsir is that it is a mountain in al-Jazirah near Mosul, and the point on the map is there; the disagreement exists, and Allah knows best its exact location.\n\nAnd notice the end of the ayah: {{11:44|And it was said, \"Away with the wrongdoing people}}. After this whole long story, two words close everything. Al-Baghawi explains *bu'dan*, \"away with,\" as destruction, and al-Sa'di says that after their destruction they were followed by a curse and a distance that never leaves them.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "{{11:44|and the ship came to rest on the [mountain of] Judiyy}}: and the ship settled on al-Judi, which is a mountain in Mosul.",
+    "r": "11:44",
+    "q_ar": "واستوت واستقرت السفينة على الجودي وهو جبل بالموصل"
+   },
+   {
+    "b": "saadi",
+    "q": "{{11:44|and the ship came to rest on the [mountain of] Judiyy}}, that is, it anchored on that well-known mountain in the land of Mosul.",
+    "r": "11:44",
+    "q_ar": "واستوت السفينة على الجودي أي أرست على ذلك الجبل المعروف في أرض الموصل"
+   },
+   {
+    "b": "baghawi",
+    "q": "\"Came to rest,\" meaning the ship settled on al-Judi, a mountain in al-Jazirah near Mosul.",
+    "r": "11:44",
+    "q_ar": "واستوت يعني السفينة استقرت على الجودي جبل بالجزيرة بقرب الموصل"
+   },
+   {
+    "b": "abusuud",
+    "q": "\"On al-Judi\": it is a mountain in Mosul, or in al-Sham, or in Amul.",
+    "r": "11:44",
+    "q_ar": "على الجودي هو جبل بالموصل أو بالشام أو بآمل"
+   },
+   {
+    "b": "tanwir",
+    "q": "And al-Judi is the name of a mountain between Iraq and Armenia which today is called Ararat.",
+    "r": "11:44",
+    "q_ar": "والجودي اسم جبل بين العراق وأرمينا يقال له اليوم أراراط"
+   }
+  ],
+  "flag": "تركت ما يروى عن يوم استواء السفينة وقصص الجبال، لأنها روايات. والنقطة على جبل الجودي المعروف قرب الموصل في الجزيرة.",
+  "lat": 37.37,
+  "lon": 42.35,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: a mountain in al-Jazirah near Mosul, at today's border between Iraq and Turkey"
+ },
+ {
+  "id": "misr",
+  "group": "sham",
+  "title": "Egypt: the land of Joseph, Moses and Pharaoh",
+  "hook": "Joseph entered it as an owned slave and became its 'Azeez, and Moses left it as a fugitive and came back to it as a messenger",
+  "verses": [
+   {
+    "ref": "12:21",
+    "quote": "وَقَالَ الَّذِي اشْتَرَاهُ مِنْ مِصْرَ لِامْرَأَتِهِ أَكْرِمِي مَثْوَاهُ"
+   },
+   {
+    "ref": "12:99",
+    "quote": "وَقَالَ ادْخُلُوا مِصْرَ إِنْ شَاءَ اللَّهُ آمِنِينَ"
+   },
+   {
+    "ref": "10:87",
+    "quote": "وَأَوْحَيْنَا إِلَىٰ مُوسَىٰ وَأَخِيهِ أَنْ تَبَوَّآ لِقَوْمِكُمَا بِمِصْرَ بُيُوتًا وَاجْعَلُوا بُيُوتَكُمْ قِبْلَةً وَأَقِيمُوا الصَّلَاةَ"
+   },
+   {
+    "ref": "43:51",
+    "quote": "وَنَادَىٰ فِرْعَوْنُ فِي قَوْمِهِ قَالَ يَا قَوْمِ أَلَيْسَ لِي مُلْكُ مِصْرَ وَهَٰذِهِ الْأَنْهَارُ تَجْرِي مِنْ تَحْتِي أَفَلَا تُبْصِرُونَ"
+   }
+  ],
+  "body": "One land that witnessed two of the longest stories in the Qur'an: the story of Joseph, and the story of Moses.\n\nJoseph (Yusuf, peace be upon him) entered it young, having been sold: {{12:21|And the one from Egypt who bought him said to his wife, \"Make his residence comfortable}}. And Ibn 'Ashur says that the city of Egypt in Joseph's time was Memphis, also called Manf, and it was the capital of Lower Egypt. And long years later Joseph became the one welcoming his family into it: {{12:99|Enter Egypt, Allah willing, safe [and secure]}}. The same land he had entered as a sold slave, and now he's the one telling his family: enter it in safety.\n\nAnd some time after that, Egypt became the place where the Children of Israel were oppressed under Pharaoh. And Allah inspired Moses (Musa) and Aaron (Harun): {{10:87|Settle your people in Egypt in houses and make your houses [facing the] qiblah and establish prayer}}. Al-Muyassar (a concise modern tafsir) explains it: take houses for your people in Egypt to be dwellings and shelters, and make your houses places where you pray in times of fear. When the outside world closed in on them, the house became the mosque.\n\nAnd Pharaoh used to boast about this land: {{43:51|does not the kingdom of Egypt belong to me, and these rivers flowing beneath me}}. Ibn 'Ashur says the rivers here are the branches and canals of the Nile; they were put in the plural because of their greatness, as if each branch were a river, and they all belong to one river, the Nile. And al-Sa'di says this came from his ignorance, because he boasted about something outside himself, and didn't boast of praiseworthy qualities or sound deeds.\n\nAnd in Al-Baqarah comes the word *ihbitu misran*, \"go down into a settlement,\" with *misr* in the indefinite form, and al-Biqa'i and Ibn 'Ashur say what is meant is any settlement among settlements, that is, any city, not the well-known Egypt itself, and some scholars of tafsir mention the possibility that it is Egypt itself.\n\nToday Egypt is a well-known country in north-east Africa, and ancient Memphis is near Cairo.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the city of Egypt is Memphis, also called Manf, and it was the capital of Lower Egypt.",
+    "r": "12:21",
+    "q_ar": "ومدينة مصر هي منفيس ويقال منف وهي قاعدة مصر السفلى"
+   },
+   {
+    "b": "muyassar",
+    "q": "{{10:87|And We inspired to Moses and his brother}} Aaron: take for your people houses in Egypt to be dwellings and shelters in which you take refuge, and make your houses places where you pray in times of fear.",
+    "r": "10:87",
+    "q_ar": "وأوحينا إلى موسى وأخيه هارون أن اتخذا لقومكما بيوتا في مصر تكون مساكن وملاجئ تعتصمون بها واجعلوا بيوتكم أماكن تصلون فيها عند الخوف"
+   },
+   {
+    "b": "tanwir",
+    "q": "The branches and canals of the Nile, because, owing to their greatness, each one of them was treated like a river, so they were put in the plural as \"rivers,\" while they all belong to one river, the Nile.",
+    "r": "43:51",
+    "q_ar": "فروع النيل وترعه لأنها لعظمها جعل كل واحد منها مثل نهر فجمعت على أنهار وإنما هي لنهر واحد هو النيل"
+   },
+   {
+    "b": "biqai",
+    "q": "\"Go down into a *misr*,\" that is, one of the settlements; al-Harali said this.",
+    "r": "2:61",
+    "q_ar": "قال اهبطوا مصرا أي من الأمصار قال الحرالي"
+   },
+   {
+    "b": "saadi",
+    "q": "And this came from his extreme ignorance, in that he boasted of something outside himself and did not boast of praiseworthy qualities or sound deeds.",
+    "r": "43:51",
+    "q_ar": "وهذا من جهله البليغ حيث افتخر بأمر خارج عن ذاته ولم يفخر بأوصاف حميدة ولا أفعال سديدة"
+   }
+  ],
+  "lat": 29.85,
+  "lon": 31.25,
+  "cert": "thabit",
+  "where": "Egypt; the point is at ancient Memphis, south of Cairo"
+ },
+ {
+  "id": "wadi-ghair-zar",
+  "group": "haram",
+  "title": "{{14:37|an uncultivated valley}}: the supplication of Abraham",
+  "hook": "A father settles his wife and his nursing baby in a valley with no crops and no people, and calls on his Lord",
+  "verses": [
+   {
+    "ref": "14:35",
+    "quote": "وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَنْ نَعْبُدَ الْأَصْنَامَ"
+   },
+   {
+    "ref": "14:37",
+    "quote": "رَبَّنَا إِنِّي أَسْكَنْتُ مِنْ ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِنْدَ بَيْتِكَ الْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا الصَّلَاةَ فَاجْعَلْ أَفْئِدَةً مِنَ النَّاسِ تَهْوِي إِلَيْهِمْ وَارْزُقْهُمْ مِنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ"
+   }
+  ],
+  "body": "{{14:37|Our Lord, I have settled some of my descendants in an uncultivated valley near Your sacred House}}. Which valley is this?\n\nAl-Zamakhshari says it is the valley of Makkah, and that the descendants meant are Ishmael (Isma'il) and those born from him. And he explains \"uncultivated\" (*ghayri dhi zar'*) as a valley where nothing at all ever grows. And al-Biqa'i says it was called a valley because Makkah lies in a low open space between mountains, where the floodwaters run.\n\nWhen did Abraham (Ibrahim, peace be upon him) make this supplication? There is more than one view here. Al-Sa'di says Abraham brought the mother of Ishmael and her nursing son from al-Sham (Greater Syria) until he set them down in Makkah, which at that time had no one living in it and no one to answer you if you called out. Once he had set them down, he made this supplication. Ibn Kathir holds that this is a second supplication, after the first one he made when he turned away from the mother of Ishmael and her son before the House was built, and that this one came after it was built, as emphasis and longing toward Allah. And al-Biqa'i too says it is as if this supplication came after he built the House.\n\nAnd look at what he asked for: {{14:37|that they may establish prayer}}. The purpose he gave for settling them by the House was establishing prayer. And after it: {{14:37|So make hearts among the people incline toward them}}. The Arabic word here, *tahwi*, means to lean toward something and long for it. He didn't only ask that people come with their bodies; he asked that their hearts lean toward this place.\n\nAnd the last request: {{14:37|and provide for them from the fruits that they might be grateful}}. A valley with no crops, and he asks fruits for it. And the supplication itself began by asking for safety and for distance from idols: {{14:35|My Lord, make this city [Makkah] secure and keep me and my sons away from worshipping idols}}.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "\"Some of my descendants\": some of my children, namely Ishmael and those born from him. \"In a valley\": the valley of Makkah. \"Uncultivated\": nothing of crops ever grows in it.",
+    "r": "14:37",
+    "q_ar": "من ذريتي بعض أولادى وهم إسماعيل ومن ولد منه بواد هو وادى مكة غير ذي زرع لا يكون فيه شيء من زرع قط"
+   },
+   {
+    "b": "biqai",
+    "q": "It is Makkah the Honoured, because it lies in a low open space between mountains through which the floodwaters run.",
+    "r": "14:37",
+    "q_ar": "هو مكة المشرفة لكونها في فضاء منخفض بين جبال تجري به السيول"
+   },
+   {
+    "b": "saadi",
+    "q": "The mother of Ishmael and her son Ishmael (peace and blessings be upon him), while he was still nursing, from al-Sham, until he set them down in Makkah.",
+    "r": "14:37",
+    "q_ar": "أم إسماعيل وبابنها إسماعيل عليه الصلاة والسلام وهو في الرضاع من الشام حتى وضعهما في مكة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "This indicates that this is a second supplication, after the first one he made when he turned away from Hagar (Hajar) and her son, and that was before the House was built, while this was after it was built.",
+    "r": "14:37",
+    "q_ar": "وهذا يدل على أن هذا دعاء ثان بعد الدعاء الأول الذي دعا به عندما ولى عن هاجر وولدها وذلك قبل بناء البيت وهذا كان بعد بنائه"
+   }
+  ],
+  "flag": "توقيت الدعاء فيه خلاف: السعدي يجعله عند إسكان هاجر وإسماعيل، وابن كثير يجعله دعاء ثانيا بعد بناء البيت، وذكرت القولين.",
+  "lat": 21.418,
+  "lon": 39.822,
+  "cert": "thabit",
+  "where": "The valley of Makkah al-Mukarramah, around al-Masjid al-Haram"
+ },
+ {
+  "id": "ayka",
+  "group": "ghayb",
+  "title": "Al-Aykah: the people of the dense trees",
+  "hook": "A people Shu'ayb was sent to, called the companions of the thicket (Ashab al-Aykah). Are they the people of Madyan themselves, or another people?",
+  "verses": [
+   {
+    "ref": "15:78-79",
+    "quote": "وَإِنْ كَانَ أَصْحَابُ الْأَيْكَةِ لَظَالِمِينَ فَانْتَقَمْنَا مِنْهُمْ"
+   },
+   {
+    "ref": "26:176-177",
+    "quote": "كَذَّبَ أَصْحَابُ الْأَيْكَةِ الْمُرْسَلِينَ إِذْ قَالَ لَهُمْ شُعَيْبٌ أَلَا تَتَّقُونَ"
+   },
+   {
+    "ref": "26:189",
+    "quote": "فَكَذَّبُوهُ فَأَخَذَهُمْ عَذَابُ يَوْمِ الظُّلَّةِ إِنَّهُ كَانَ عَذَابَ يَوْمٍ عَظِيمٍ"
+   }
+  ],
+  "body": "{{26:176|The companions of the thicket denied the messengers}}, {{26:177|When Shu'ayb said to them, \"Will you not fear Allah}}. We know Shu'ayb (peace be upon him) as the prophet of Madyan. So who are the companions of the thicket?\n\nFirst, the word. Ibn 'Ashur says *al-aykah* is a thicket of trees tangled into one another, that is, a place thick with trees, and that their homes were in a thicket of many trees.\n\nAnd here the scholars of tafsir (explanation of the Qur'an) differed. Ibn Kathir says the companions of the thicket are the people of Madyan, according to the correct view, and that Shu'ayb was one of them. And he explains why Shu'ayb isn't described here as their brother, as Allah said about Madyan, {{7:85|And to [the people of] Madyan [We sent] their brother Shu'ayb}}: because they were attributed to the worship of al-Aykah, which was a tree, so it wasn't fitting to say \"their brother\" in this place. Ibn 'Ashur says the more apparent view is that the people of al-Aykah were a tribe other than Madyan: when Madyan, according to what Ibn 'Ashur reports from the Torah, settled the place, he found it already inhabited by a people, so he and his sons built the town and left the open country to its people, the dwellers of the thicket, the companions of al-Aykah. And he draws on the same observation as Ibn Kathir, but reaches the opposite conclusion: the Qur'an described Shu'ayb as the brother of the people of Madyan, and did not describe him as the brother of the companions of the thicket because he was not one of them by lineage or by marriage. And in his tafsir of Surah Al-A'raf, Ibn 'Ashur says the land of Madyan is called al-Aykah, and this doesn't contradict what he says here, because for him the place is one and the difference is about the people who lived in it.\n\nSo the best-known view is that they were in the region of Madyan or near it, east of the Gulf of 'Aqabah, and the point on the map is there.\n\nAnd their punishment came after they denied him: {{26:189|the punishment of the day of the black cloud seized them}}. The Arabic word here, *al-zullah*, is the cloud that casts shade over people; Saheeh International renders it as \"the black cloud\". Al-Sa'di explains it: a cloud shaded them, so they gathered beneath it enjoying its shade, and it burned them with the punishment. And the Qur'an says of it: {{26:189|Indeed, it was the punishment of a terrible day}}.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And al-aykah is a thicket of trees tangled into one another.",
+    "r": "15:78",
+    "q_ar": "والأيكة الغيضة من الأشجار الملتف بعضها ببعض"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "They are the people of Madyan, according to the correct view, and the Prophet of Allah Shu'ayb was one of them. He did not say here \"their brother Shu'ayb\" only because they were attributed to the worship of al-Aykah, which was a tree.",
+    "r": "26:176",
+    "q_ar": "هم أهل مدين على الصحيح وكان نبي الله شعيب من أنفسهم وإنما لم يقل هنا أخوهم شعيب لأنهم نسبوا إلى عبادة الأيكة وهي شجرة"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the more apparent view is that the people of al-Aykah were a tribe other than Madyan.",
+    "r": "26:176",
+    "q_ar": "والأظهر أن أهل الأيكة قبيلة غير مدين"
+   },
+   {
+    "b": "tanwir",
+    "q": "And toward the area of Tabuk in the Hijaz, and their land is called al-Aykah.",
+    "r": "7:85",
+    "q_ar": "وإلى نحو تبوك من الحجاز وتسمى بلادهم الأيكة"
+   },
+   {
+    "b": "saadi",
+    "q": "A cloud shaded them, so they gathered beneath it, enjoying its shade, which was no true shade, and it burned them with the punishment.",
+    "r": "26:189",
+    "q_ar": "أظلتهم سحابة فاجتمعوا تحتها مستلذين لظلها غير الظليل فأحرقتهم بالعذاب"
+   }
+  ],
+  "flag": "خلاف معتبر في كون أصحاب الأيكة هم أهل مدين: ابن كثير يصحح إنهم هم، وابن عاشور يستظهر إنهم قبيلة ثانية سكنت نفس البلاد. ذكرنا القولين بلا ترجيح.",
+  "lat": 28.65,
+  "lon": 35.15,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: the region of Madyan in northwest Saudi Arabia, east of the Gulf of 'Aqabah"
+ },
+ {
+  "id": "hijr",
+  "group": "arab",
+  "title": "Al-Hijr: the homes of Thamud in the mountains",
+  "hook": "A people who carved their homes out of rock and felt secure, and then the rock did them no good",
+  "verses": [
+   {
+    "ref": "15:80",
+    "quote": "وَلَقَدْ كَذَّبَ أَصْحَابُ الْحِجْرِ الْمُرْسَلِينَ"
+   },
+   {
+    "ref": "15:82",
+    "quote": "وَكَانُوا يَنْحِتُونَ مِنَ الْجِبَالِ بُيُوتًا آمِنِينَ"
+   },
+   {
+    "ref": "7:74",
+    "quote": "تَتَّخِذُونَ مِنْ سُهُولِهَا قُصُورًا وَتَنْحِتُونَ الْجِبَالَ بُيُوتًا"
+   },
+   {
+    "ref": "89:9",
+    "quote": "وَثَمُودَ الَّذِينَ جَابُوا الصَّخْرَ بِالْوَادِ"
+   }
+  ],
+  "body": "Picture a rocky mountain, and people carving their homes into it and bringing palaces out of it. This is what the Qur'an tells about Thamud, the people of Salih (peace be upon him).\n\nThe Qur'an calls their land al-Hijr, and there is a whole surah named Surah Al-Hijr: {{15:80|And certainly did the companions of Thamud deny the messengers}}. The Arabic here says *ashab al-hijr*, \"the companions of al-Hijr\"; Saheeh International renders it as \"the companions of Thamud\", naming the people instead of the place. Al-Zamakhshari says the companions of al-Hijr are Thamud, and al-Hijr is their valley, between Madinah and al-Sham. Ibn 'Ashur says it is what is known today as Mada'in Salih, on the road from Khaybar to Tabuk. Al-Qurtubi relates from Qatadah that it lies between Makkah and Tabuk, and is the valley in which Thamud lived. And al-Sa'di says it is the well-known al-Hijr in the land of the Hijaz.\n\nWhat did they do? {{15:82|And they used to carve from the mountains, houses, feeling secure}}. And in Surah Al-A'raf: {{7:74|you take for yourselves palaces from its plains and carve from the mountains, homes}}. On the plain they built palaces, and in the mountain they carved homes. And in Surah Al-Fajr: {{89:9|Thamud, who carved out the rocks in the valley}}; *jabu* means they cut through the rock in the valley and made homes from it.\n\nAnd notice the word \"feeling secure\" (*aminin*). Al-Sa'di says they were safe from fears, at ease in their homes, and had they been grateful for the blessing and believed their prophet Salih, Allah would have poured provision upon them. But they denied him, and hamstrung the she-camel.\n\nAnd the ayahs (verses) after it complete the picture: {{15:83|But the shriek seized them at early morning}}, {{15:84|So nothing availed them [from] what they used to earn}}. The homes they carved in the rock, feeling secure, did nothing to protect them.\n\nAnd today the place is in northwest Saudi Arabia, near al-'Ula.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "The companions of al-Hijr are Thamud, and al-Hijr is their valley, which lies between Madinah and al-Sham.",
+    "r": "15:80",
+    "q_ar": "أصحاب الحجر ثمود والحجر واديهم وهو بين المدينة والشأم"
+   },
+   {
+    "b": "tanwir",
+    "q": "And it is what is known today as Mada'in Salih, on the road from Khaybar to Tabuk.",
+    "r": "15:80",
+    "q_ar": "وهو المعروف اليوم باسم مدائن صالح على الطريق من خيبر إلى تبوك"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And it lies between Makkah and Tabuk, and it is the valley in which Thamud lived.",
+    "r": "15:80",
+    "q_ar": "وهي ما بين مكة وتبوك وهو الوادي الذي فيه ثمود"
+   },
+   {
+    "b": "saadi",
+    "q": "Safe from fears, at ease in their homes. Had they been grateful for the blessing and believed their prophet Salih (peace be upon him), Allah would have poured provision upon them.",
+    "r": "15:82",
+    "q_ar": "من المخاوف مطمئنين في ديارهم فلو شكروا النعمة وصدقوا نبيهم صالحا عليه السلام لأدر الله عليهم الأرزاق"
+   }
+  ],
+  "lat": 26.79,
+  "lon": 37.95,
+  "cert": "taqribi",
+  "where": "Northwest Saudi Arabia, near al-'Ula"
+ },
+ {
+  "id": "masjid-aqsa",
+  "group": "sham",
+  "title": "Al-Masjid al-Aqsa: the end of the night journey",
+  "hook": "A journey in a single night, from al-Masjid al-Haram to a distant mosque whose surroundings Allah has blessed",
+  "verses": [
+   {
+    "ref": "17:1",
+    "quote": "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا"
+   }
+  ],
+  "body": "{{17:1|Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa}}. One ayah that begins by glorifying Allah. And Ibn 'Ashur says the word *subhan* here makes the listeners marvel at the news that follows, because it is news beyond the ordinary.\n\n*Asra* comes from traveling by night. And the word \"by night\" (*laylan*) stresses that the whole journey took place within part of one night. What is al-Masjid al-Aqsa? Ibn 'Ashur says it is the mosque known as Bayt al-Maqdis (Jerusalem) in Iliya', the mosque built by Solomon (Sulayman, peace be upon him), and Ibn 'Ashur himself mentions that the one who first founded it was Abraham (peace be upon him), so Solomon's building was a renewal of it. And al-Razi says they agreed that what is meant is Bayt al-Maqdis.\n\nAnd why is it called al-Aqsa? *Al-aqsa* means the farthest. Al-Razi says it was called al-Aqsa because of the great distance between it and al-Masjid al-Haram. Ibn 'Ashur says what is meant is its distance from Makkah, since it was made the end point of the night journey, and he points out that this description adds to the reminder that the journey was beyond the ordinary, because a long distance was covered in part of a night. And Abu al-Su'ud says it was a month's journey covered in a brief part of the night, and he mentions a second reason for the name: that at the time there was no mosque beyond it.\n\nAnd after it: {{17:1|whose surroundings We have blessed}}. Abu al-Su'ud says Allah blessed its surroundings with blessings of religion and of this world, because it is where revelation came down and where the prophets worshipped. And al-Razi mentions two views: He blessed its surroundings with fruits and flowers, or because it is the home of the prophets and the place where the angels descend.\n\nAnd the purpose of the journey: {{17:1|to show him of Our signs}}. That is, the journey was so that the Prophet ﷺ would see some of his Lord's signs, and Abu al-Su'ud counts among these signs the very fact of his traveling this distance in a brief part of the night.\n\nAnd today al-Masjid al-Aqsa is in the city of Jerusalem (al-Quds) in Palestine.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And al-Masjid al-Aqsa is the mosque known as Bayt al-Maqdis, located in Iliya', and it is the mosque that Solomon (peace and blessings be upon him) built.",
+    "r": "17:1",
+    "q_ar": "والمسجد الأقصى هو المسجد المعروف ببيت المقدس الكائن بإيلياء وهو المسجد الذي بناه سليمان عليه الصلاة والسلام"
+   },
+   {
+    "b": "razi",
+    "q": "They agreed that what is meant by it is Bayt al-Maqdis, and it was called al-Aqsa because of the great distance between it and al-Masjid al-Haram.",
+    "r": "17:1",
+    "q_ar": "اتفقوا على أن المراد منه بيت المقدس وسمي بالأقصى لبعد المسافة بينه وبين المسجد الحرام"
+   },
+   {
+    "b": "tanwir",
+    "q": "And al-aqsa means the farthest, and what is meant is its distance from Makkah, as shown by its being made the end point of the night journey from al-Masjid al-Haram.",
+    "r": "17:1",
+    "q_ar": "والأقصى أي الأبعد والمراد بعده عن مكة بقرينة جعله نهاية الإسراء من المسجد الحرام"
+   },
+   {
+    "b": "abusuud",
+    "q": "\"Whose surroundings We have blessed\" with blessings of religion and of this world, because it is where revelation came down and where the prophets (peace and blessings be upon them) worshipped.",
+    "r": "17:1",
+    "q_ar": "الذي باركنا حوله ببركات الدين والدنيا لأنه مهبط الوحي ومتعبد الأنبياء عليهم الصلاة والسلام"
+   }
+  ],
+  "lat": 31.7761,
+  "lon": 35.2358,
+  "cert": "thabit",
+  "where": "In the Old City of Jerusalem (al-Quds), in Palestine",
+  "flag": "نسبة بناء المسجد الأقصى لسليمان عليه السلام هي عبارة ابن عاشور، وفي المسألة كلام عند أهل العلم (هل هو أول من بناه أو جدد بناءه)، فتحتاج نظر. وما ذكرنا شي من فضائل الصلاة فيه."
+ },
+ {
+  "id": "kahf",
+  "group": "ghayb",
+  "title": "The cave and al-Raqim: a place the Qur'an did not pinpoint",
+  "hook": "Young men who fled to a cave to save their religion, and slept for years. The Qur'an didn't say where, and the scholars of tafsir differed",
+  "verses": [
+   {
+    "ref": "18:9-10",
+    "quote": "أَمْ حَسِبْتَ أَنَّ أَصْحَابَ الْكَهْفِ وَالرَّقِيمِ كَانُوا مِنْ آيَاتِنَا عَجَبًا إِذْ أَوَى الْفِتْيَةُ إِلَى الْكَهْفِ فَقَالُوا رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا"
+   },
+   {
+    "ref": "18:17",
+    "quote": "وَتَرَى الشَّمْسَ إِذَا طَلَعَتْ تَزَاوَرُ عَنْ كَهْفِهِمْ ذَاتَ الْيَمِينِ وَإِذَا غَرَبَتْ تَقْرِضُهُمْ ذَاتَ الشِّمَالِ وَهُمْ فِي فَجْوَةٍ مِنْهُ"
+   },
+   {
+    "ref": "18:22",
+    "quote": "قُلْ رَبِّي أَعْلَمُ بِعِدَّتِهِمْ مَا يَعْلَمُهُمْ إِلَّا قَلِيلٌ"
+   }
+  ],
+  "body": "{{18:10|when the youths retreated to the cave and said, \"Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance}}. The youths are young men, and al-Sa'di says they took refuge in the cave seeking protection from their people's persecution of them, and the first thing they did was call on their Lord.\n\nThe Qur'an calls them {{18:9|the companions of the cave and the inscription}}. The cave is clear: a cavern in the mountain. But what is *al-raqim*? Al-Sa'di says it is the written record in which their names and their story were inscribed, which matches Saheeh International's \"the inscription\". And Ibn Kathir relates from Ibn 'Abbas, by way of al-'Awfi, that al-Raqim is a valley near Aylah, and 'Atiyyah al-'Awfi and Qatadah said the same.\n\nAnd where is the cave? Here there is no certain answer. Ibn Kathir says some scholars of tafsir went to great lengths and mentioned several views about it: Ibn 'Abbas said near Aylah, Ibn Ishaq said near Nineveh, and it was said in the lands of the Romans, and it was said in the region of al-Balqa'. Then he says: Allah knows best in which of Allah's lands it is, and had there been any religious benefit for us in it, Allah and His Messenger would have guided us to it.\n\nAnd notice that the Qur'an described many details of the cave for you: {{18:17|you would see the sun when it rose, inclining away from their cave on the right, and when it set, passing away from them on the left}}. The sun leans away from them and passes them by; it doesn't strike them directly. A precise description of the cave itself, but with no name of a country. And even about their number it said: {{18:22|My Lord is most knowing of their number. None knows them except a few}}.\n\nThe point on the map is at the view related from Ibn 'Abbas, near Aylah, and the matter is widely disputed. And as Ibn Kathir said, had there been a benefit in religion in knowing its place, Allah would have made it clear to us.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "Al-Raqim, that is, the written record in which their names and their story were inscribed, because they stayed with it for a long age.",
+    "r": "18:9",
+    "q_ar": "الرقيم أي الكتاب الذي قد رقمت فيه أسماؤهم وقصتهم لملازمتهم له دهرا طويلا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Al-'Awfi related from Ibn 'Abbas: it is a valley near Aylah, and 'Atiyyah al-'Awfi and Qatadah said the same.",
+    "r": "18:9",
+    "q_ar": "فقال العوفي عن ابن عباس هو واد قريب من أيلة وكذا قال عطية العوفي وقتادة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Ibn Ishaq said it is near Nineveh, and it was said in the lands of the Romans, and it was said in the region of al-Balqa'. And Allah knows best in which of Allah's lands it is, and had there been any religious benefit for us in it, Allah and His Messenger would have guided us to it.",
+    "r": "18:17",
+    "q_ar": "وقال ابن إسحاق هو عند نينوى وقيل ببلاد الروم وقيل ببلاد البلقاء والله أعلم بأي بلاد الله هو ولو كان لنا فيه مصلحة دينية لأرشدنا الله ورسوله إليه"
+   }
+  ],
+  "flag": "مكان الكهف غير معروف، والنقطة على قول ابن عباس عند ابن كثير. تركت أسماء الفتية واسم الكلب وتفاصيل الملك لأنها من الإسرائيليات.",
+  "lat": 29.7,
+  "lon": 35.1,
+  "cert": "khilaf",
+  "where": "Widely disputed; the point follows a report from Ibn 'Abbas: a valley near Aylah, in what is today southern Jordan"
+ },
+ {
+  "id": "majma-bahrain",
+  "group": "ghayb",
+  "title": "The junction of the two seas: Moses' meeting with al-Khidr",
+  "hook": "Moses tells his young companion he won't stop until he reaches the junction of the two seas, even if he walks for years. Where is this place?",
+  "verses": [
+   {
+    "ref": "18:60",
+    "quote": "وَإِذْ قَالَ مُوسَىٰ لِفَتَاهُ لَا أَبْرَحُ حَتَّىٰ أَبْلُغَ مَجْمَعَ الْبَحْرَيْنِ أَوْ أَمْضِيَ حُقُبًا"
+   },
+   {
+    "ref": "18:61",
+    "quote": "فَلَمَّا بَلَغَا مَجْمَعَ بَيْنِهِمَا نَسِيَا حُوتَهُمَا فَاتَّخَذَ سَبِيلَهُ فِي الْبَحْرِ سَرَبًا"
+   }
+  ],
+  "body": "{{18:60|I will not cease [traveling] until I reach the junction of the two seas or continue for a long period}}. These are the words of Moses (Musa, peace be upon him) as he set out seeking knowledge. *La abrahu* means I will keep going. And *huqub* is a long stretch of time. Al-Sa'di explains it: I will keep traveling even if the journey grows long for me and hardship catches up with me, until I reach the junction of the two seas, the place where it was revealed to him that he would find one of Allah's servants who had knowledge.\n\nSo where is the junction of the two seas? *Majma'* means a meeting place, where the two seas meet. As for which two seas, there is a big difference of views here:\n\nMost, as Ibn Kathir relates from Qatadah and others, and al-Alusi from Mujahid and Qatadah, say they are the Sea of Persia on the eastern side and the Sea of the Romans on the western side. Al-Alusi notes that these two seas don't actually meet except in the Ocean, so he says perhaps what is meant is a place where they come close to meeting. And he mentions other views: at Tangier in the far west, from Muhammad ibn Ka'b al-Qurazi, and it was said in Ifriqiyah (North Africa), and other things were said.\n\nIbn 'Ashur has a different opinion: he says there should be no disagreement that it is a place in the land of Palestine, and the more apparent view for him is that it is where the Jordan River flows into Lake Tiberias.\n\nAnd al-Razi sums up the position: there is nothing in the wording of the ayah that identifies the two seas, so if something is established by an authentic report, then so be it; otherwise it is better to stay silent about it.\n\nSo the place is disputed, and the point on the map is an estimate in the area where the Sea of Persia comes close to the Sea of the Romans, on the best-known view. This point is an estimate; none of the scholars of tafsir fixed it. And al-Sa'di says the ayah shows how strongly Moses (peace be upon him) longed for good and for seeking knowledge, to the point that he firmly resolved to keep going however long the road.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "I will keep traveling even if the journey grows long for me and hardship catches up with me, until I reach the junction of the two seas, which is the place where it was revealed to him: you will find there one of the servants of Allah.",
+    "r": "18:60",
+    "q_ar": "لا أزال مسافرا وإن طالت علي الشقة ولحقتني المشقة حتى أصل إلى مجمع البحرين وهو المكان الذي أوحي إليه أنك ستجد فيه عبدا من عباد الله"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Qatadah and others said: they are the Sea of Persia on the side of the east and the Sea of the Romans on the side of the west.",
+    "r": "18:60",
+    "q_ar": "قال قتادة وغير واحد وهما بحر فارس مما يلي المشرق وبحر الروم مما يلي المغرب"
+   },
+   {
+    "b": "alusi",
+    "q": "And their meeting place is on the side of the east, and perhaps what is meant is a place where they come close to meeting; otherwise they do not meet except in the Ocean.",
+    "r": "18:60",
+    "q_ar": "وملتقاهما مما يلي المشرق ولعل المراد مكان يقرب فيه التقاؤهما وإلا فهما لا يلتقيان إلا في البحر المحيط"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the more apparent view is that it is where the Jordan River flows into Lake Tiberias.",
+    "r": "18:60",
+    "q_ar": "والأظهر أنه مصب نهر الأردن في بحيرة طبرية"
+   },
+   {
+    "b": "razi",
+    "q": "And there is nothing in the wording that identifies these two seas. If something is established by an authentic report, then so be it; otherwise it is better to stay silent about it.",
+    "r": "18:60",
+    "q_ar": "وليس في اللفظ ما يدل على تعيين هذين البحرين فإن صح بالخبر الصحيح شيء فذاك وإلا فالأولى السكوت عنه"
+   }
+  ],
+  "flag": "موضع النقطة تقدير من الكاتب لمكان يقرب فيه بحر فارس (من جهة القلزم) من بحر الروم على القول الأشهر، ولا يوجد نص يحدده، وقلنا هذا في المتن. ابن عاشور يستظهر طبرية. تركت اسم فتى موسى وتفاصيل الحوت من الروايات.",
+  "lat": 30.6,
+  "lon": 32.3,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: the meeting of the Sea of Persia and the Sea of the Romans; the point is an estimate near the Isthmus of Suez"
+ },
+ {
+  "id": "tuwa",
+  "group": "sham",
+  "title": "The sacred valley of Tuwa: {{20:12|remove your sandals}}",
+  "hook": "In a distant valley in the wilderness, Moses heard the call: {{20:12|Indeed, I am your Lord, so remove your sandals}}",
+  "verses": [
+   {
+    "ref": "20:12",
+    "quote": "إِنِّي أَنَا رَبُّكَ فَاخْلَعْ نَعْلَيْكَ إِنَّكَ بِالْوَادِ الْمُقَدَّسِ طُوًى"
+   },
+   {
+    "ref": "79:16",
+    "quote": "إِذْ نَادَاهُ رَبُّهُ بِالْوَادِ الْمُقَدَّسِ طُوًى"
+   },
+   {
+    "ref": "28:30",
+    "quote": "فَلَمَّا أَتَاهَا نُودِيَ مِنْ شَاطِئِ الْوَادِ الْأَيْمَنِ فِي الْبُقْعَةِ الْمُبَارَكَةِ مِنَ الشَّجَرَةِ أَنْ يَا مُوسَىٰ إِنِّي أَنَا اللَّهُ رَبُّ الْعَالَمِينَ"
+   }
+  ],
+  "body": "Moses (Musa, peace be upon him) is walking on a cold night. He sees a fire and tells his family to wait for him. And when he reaches it, the call comes: {{20:12|Indeed, I am your Lord, so remove your sandals. Indeed, you are in the sacred valley of Tuwa}}.\n\nWhat is Tuwa? Ibn Kathir relates from Ibn 'Abbas that it is a name for the valley, and says many others said the same. He mentions other views with \"it was said\", then says the first is more correct. And al-Qurtubi relates from al-Jawhari that Tuwa is the name of a place in al-Sham (Greater Syria).\n\nAnd this valley is the same one in Surah Al-Qasas: {{28:30|he was called from the right side of the valley in a blessed spot - from the tree}}. The Arabic word here, *shati'*, means the side or bank of the valley. And Ibn 'Ashur says this valley is at the foot of Mount al-Tur, and for him \"the right side\" is the western side of the mountain. So it is a valley by Mount al-Tur, and the point on the map is approximate.\n\nWhy remove your sandals? Al-Sa'di says Allah commanded him to prepare and make himself ready for speaking privately with Him, and to take off his sandals because he was in the sacred, purified, honored valley, and he says: had there been nothing to its sanctity except that Allah chose it for speaking with Moses, the one He spoke to, that would have been enough. And al-Sa'di mentions that many scholars of tafsir (explanation of the Qur'an) said the sandals were made of donkey hide, and he comments: Allah knows best about that. In other words, he doesn't rely on this detail.\n\nPicture the moment: a man who fled his country, worked for years in Madyan, is returning with his family in the dark, and suddenly the Lord of the worlds speaks to him. The place became sacred through this event.\n\nAnd in Surah An-Nazi'at the same description is repeated: {{79:16|When his Lord called to him in the sacred valley of Tuwa}}. And there the mission of Moses began, because the call itself carried his command: {{20:24|Go to Pharaoh. Indeed, he has transgressed}}.",
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "\"Tuwa\": 'Ali ibn Abi Talhah related from Ibn 'Abbas that it is a name for the valley, and many others said the same.",
+    "r": "20:12",
+    "q_ar": "طوى قال علي بن أبي طلحة عن ابن عباس هو اسم للوادي وكذا قال غير واحد"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Tuwa is the name of a place in al-Sham. Its letter ta' may be read with kasrah or dammah, and the word may be declined or left undeclined.",
+    "r": "20:12",
+    "q_ar": "طوى اسم موضع بالشام تكسر طاؤه وتضم ويصرف ولا يصرف"
+   },
+   {
+    "b": "saadi",
+    "q": "And to take off his sandals because he was in the sacred, purified, honored valley. Had there been nothing to its sanctity except that Allah chose it for His private speech with Moses, the one He spoke to, that would have been enough.",
+    "r": "20:12",
+    "q_ar": "ويلقي نعليه لأنه بالوادي المقدس المطهر المعظم ولو لم يكن من تقديسه إلا أن الله اختاره لمناجاته كليمه موسى لكفى"
+   },
+   {
+    "b": "saadi",
+    "q": "That Allah commanded him to take off his sandals because they were of donkey hide; and Allah knows best about that.",
+    "r": "20:12",
+    "q_ar": "إن الله أمره أن يلقي نعليه لأنهما من جلد حمار فالله أعلم بذلك"
+   },
+   {
+    "b": "tanwir",
+    "q": "{{28:30|from the right side of the valley in a blessed spot - from the tree}}, and this is a valley at the foot of al-Tur.",
+    "r": "28:30",
+    "q_ar": "من شاطئ الواد الأيمن في البقعة المباركة من الشجرة وهذا واد في سفح الطور"
+   }
+  ],
+  "lat": 28.556,
+  "lon": 33.976,
+  "cert": "taqribi",
+  "where": "A valley by Mount al-Tur in southern Sinai, Egypt; the point is approximate"
+ },
+ {
+  "id": "rabwa",
+  "group": "ghayb",
+  "title": "{{23:50|a high ground having level [areas] and flowing water}}",
+  "hook": "A raised place with room to settle and running water, where Allah sheltered Mary and her son. Where is it?",
+  "verses": [
+   {
+    "ref": "23:50",
+    "quote": "وَجَعَلْنَا ابْنَ مَرْيَمَ وَأُمَّهُ آيَةً وَآوَيْنَاهُمَا إِلَىٰ رَبْوَةٍ ذَاتِ قَرَارٍ وَمَعِينٍ"
+   }
+  ],
+  "body": "{{23:50|And We made the son of Mary and his mother a sign and sheltered them within a high ground having level [areas] and flowing water}}. There are three words we need to understand: *rabwah*, *qarar* and *ma'in*.\n\n*Al-rabwah*, as Ibn 'Ashur and al-Baghawi say, is a raised place in the land. *Al-qarar*, for Ibn 'Ashur, is staying in a place, meaning a place fit for you to settle in; Saheeh International renders it as \"level [areas]\". And *al-ma'in*, as Ibn Kathir relates from Ibn 'Abbas, is running water. So picture a raised hill, comfortable to live on, with water flowing below it.\n\nAnd what is meant by the sheltering here? Ibn 'Ashur says it is Allah's revelation to Mary (Maryam) that she should go off alone to a raised place when her labor drew near, so that she would give birth to Jesus (Isa) away from people, as protection for him from their harm.\n\nSo where is this raised place? Here the scholars of tafsir (explanation of the Qur'an) differed a great deal, and al-Baghawi gathers the views: 'Abdullah ibn Salam said Damascus, which is also the view of Sa'id ibn al-Musayyab and Muqatil; al-Dahhak said the Ghutah of Damascus; Abu Hurayrah said al-Ramlah; 'Ata' related from Ibn 'Abbas that it is Bayt al-Maqdis (Jerusalem), which is also the view of Qatadah; and Ibn Zayd said Egypt.\n\nIbn Kathir prefers the view of Bayt al-Maqdis, because it is the place mentioned in the other ayah (verse), in Surah Maryam: {{19:24|your Lord has provided beneath you a stream}}, and he says the Qur'an explains itself. And notice that the books differ even in how they report the views: al-Baghawi reports from al-Dahhak that it is the Ghutah of Damascus, while Ibn Kathir reports from al-Dahhak and Qatadah that it is Bayt al-Maqdis. And of the view that it is Egypt, he says it is very far-fetched.\n\nSo the view held by the most people is Damascus, and the point on the map is there, while Ibn Kathir's preference for Bayt al-Maqdis is strong, and Allah knows best where it is.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "What is meant by this sheltering is Allah's revelation to Mary that she should go off alone to a raised place when her labor drew near, so as to give birth to Jesus in seclusion from people, protecting Jesus from their harm.",
+    "r": "23:50",
+    "q_ar": "والمراد بهذا الإيواء وحي الله لمريم أن تنفرد بربوة حين اقترب مخاضها لتلد عيسى في منعزل من الناس حفظا لعيسى من أذاهم"
+   },
+   {
+    "b": "tanwir",
+    "q": "And al-qarar is staying in a place, that is, it is fit to be a place of settling.",
+    "r": "23:50",
+    "q_ar": "والقرار المكث في المكان أي هي صالحة لأن تكون قرارا"
+   },
+   {
+    "b": "baghawi",
+    "q": "Al-rabwah is a raised place in the land, and the views about it differed. 'Abdullah ibn Salam said it is Damascus, and that is the view of Sa'id ibn al-Musayyab and Muqatil. Al-Dahhak said the Ghutah of Damascus. Abu Hurayrah said it is al-Ramlah. And 'Ata' related from Ibn 'Abbas that it is Bayt al-Maqdis.",
+    "r": "23:50",
+    "q_ar": "الربوة المكان المرتفع من الأرض واختلفت الأقوال فيها فقال عبد الله بن سلام هي دمشق وهو قول سعيد بن المسيب ومقاتل وقال الضحاك غوطة دمشق وقال أبو هريرة هي الرملة وقال عطاء عن ابن عباس هي بيت المقدس"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And likewise al-Dahhak and Qatadah said: {{23:50|within a high ground having level [areas] and flowing water}} is Bayt al-Maqdis. And this, and Allah knows best, is the most apparent view, because it is what is mentioned in the other ayah, and the Qur'an explains itself.",
+    "r": "23:50",
+    "q_ar": "وكذا قال الضحاك وقتادة إلى ربوة ذات قرار ومعين هو بيت المقدس فهذا والله أعلم هو الأظهر لأنه المذكور في الآية الأخرى والقرآن يفسر بعضه بعضا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And something similar was related from Wahb ibn Munabbih, and it is very far-fetched.",
+    "r": "23:50",
+    "q_ar": "وروي عن وهب بن منبه نحو هذا وهو بعيد جدا"
+   }
+  ],
+  "flag": "النقطة عند دمشق لأنه أكثر الأقوال عددا في نقل البغوي، مع أن ابن كثير يرجح بيت المقدس. والقول البعيد عند ابن كثير هو قول مصر كما يدل عليه سياقه.",
+  "lat": 33.51,
+  "lon": 36.29,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: Damascus and its Ghutah in Syria, while Ibn Kathir prefers Bayt al-Maqdis (Jerusalem)"
+ },
+ {
+  "id": "rass",
+  "group": "ghayb",
+  "title": "The companions of al-Rass: the people of the well",
+  "hook": "A people the Qur'an mentions alongside 'Aad and Thamud, and says nothing about but their name. And al-Rass is a well",
+  "verses": [
+   {
+    "ref": "25:38",
+    "quote": "وَعَادًا وَثَمُودَ وَأَصْحَابَ الرَّسِّ وَقُرُونًا بَيْنَ ذَٰلِكَ كَثِيرًا"
+   },
+   {
+    "ref": "50:12",
+    "quote": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَأَصْحَابُ الرَّسِّ وَثَمُودُ"
+   }
+  ],
+  "body": "{{25:38|And [We destroyed] 'Aad and Thamud and the companions of the well and many generations between them}}. We know 'Aad and Thamud, but who are the companions of al-Rass?\n\nThe Qur'an mentions them twice, alongside the people of Noah (Nuh), 'Aad and Thamud: {{50:12|The people of Noah denied before them, and the companions of the well and Thamud}}. And it gives no details about them, only that they denied and were destroyed.\n\nFirst, the word. Ibn 'Ashur says the scholars of tafsir (explanation of the Qur'an) differed over who they were, but agreed that *al-rass* is a huge well or a large pit. And because it is a name for a kind of place, the Arabs used it for many places in their lands. And he says they were called the companions of al-Rass either because the earth swallowed them in a *rass*, or because they lived by a *rass*, or because they dug one.\n\nAnd where were they? Ibn 'Ashur says most hold that it is in the land of al-Yamamah and is called Falaj. And Ibn Kathir reports several views: from Ibn 'Abbas, that they were the people of one of the villages of Thamud; 'Ikrimah said the companions of al-Rass were at Falaj, and that they are the people of the town mentioned in Surah Ya-Sin; and Qatadah said Falaj is one of the villages of al-Yamamah. And Ibn Kathir mentions that Ibn Jarir (al-Tabari) chose the view that the companions of al-Rass are the companions of the trench (Ashab al-Ukhdud).\n\nSo the matter is clearly disputed, and the point on the map is at Falaj in al-Yamamah, because that is what most scholars of tafsir hold.\n\nAnd what stands out is that the Qur'an didn't give us their whole story; it only placed them in the list of nations that denied. It is enough for you to know that they denied their messenger and were destroyed, and that there were {{25:38|many generations between them}}, many nations whose names we don't even know.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "As for the companions of al-Rass, the scholars of tafsir differed over who they were, and agreed that al-rass is a huge well or a large pit.",
+    "r": "25:38",
+    "q_ar": "وأما أصحاب الرس فقد اختلف المفسرون في تعيينهم واتفقوا على أن الرس بئر عظيمة أو حفير كبير"
+   },
+   {
+    "b": "tanwir",
+    "q": "Either because the earth swallowed them in a rass, or because they lived by a rass, or because they dug a rass.",
+    "r": "25:38",
+    "q_ar": "إما لأنهم أصابهم الخسف في رس وإما لأنهم نازلون على رس وإما لأنهم احتفروا رسا"
+   },
+   {
+    "b": "tanwir",
+    "q": "And most hold that it is in the land of al-Yamamah and is called Falaj.",
+    "r": "25:38",
+    "q_ar": "والأكثر على أنه من بلاد اليمامة ويسمى فلجا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "They were the people of one of the villages of Thamud. And Ibn Jurayj said: 'Ikrimah said the companions of al-Rass were at Falaj, and they are the companions of Ya-Sin. And Qatadah said Falaj is one of the villages of al-Yamamah.",
+    "r": "25:38",
+    "q_ar": "هم أهل قرية من قرى ثمود وقال ابن جريج قال عكرمة أصحاب الرس بفلج وهم أصحاب يس وقال قتادة فلج من قرى اليمامة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And Ibn Jarir (al-Tabari) chose the view that what is meant by the companions of al-Rass is the companions of the trench, who are mentioned in Surah Al-Buruj.",
+    "r": "25:38",
+    "q_ar": "واختار ابن جرير أن المراد بأصحاب الرس هم أصحاب الأخدود الذين ذكروا في سورة البروج"
+   }
+  ],
+  "flag": "تركت قصة العنقاء وقصص الأنبياء المسمين لأصحاب الرس لأنها روايات بلا سند قرآني.",
+  "lat": 22.29,
+  "lon": 46.73,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: Falaj in the land of al-Yamamah, al-Aflaj in central Saudi Arabia today"
+ },
+ {
+  "id": "wadi-naml",
+  "group": "ghayb",
+  "title": "The valley of the ants: an ant warns her people",
+  "hook": "The army of Solomon passes by, and a small ant cries out: enter your dwellings. Where was this valley?",
+  "verses": [
+   {
+    "ref": "27:18",
+    "quote": "حَتَّىٰ إِذَا أَتَوْا عَلَىٰ وَادِ النَّمْلِ قَالَتْ نَمْلَةٌ يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ وَهُمْ لَا يَشْعُرُونَ"
+   }
+  ],
+  "body": "{{27:18|when they came upon the valley of the ants, an ant said, \"O ants, enter your dwellings}}. The army of Solomon (Sulayman, peace be upon him) is on the march, and on the way is a valley full of ants.\n\nNotice what the ant said. She didn't say Solomon is a tyrant who wants to trample us; she said: {{27:18|that you not be crushed by Solomon and his soldiers while they perceive not}}. Al-Sa'di points out that she excused them: if they crush you, it won't be on purpose or with their knowledge. And *al-hatm* is breaking into pieces.\n\nAnd al-Sa'di mentions two possibilities for how her voice reached the ants filling the valley: either Allah gave the ants hearing beyond the ordinary, or she told those around her and the news spread from one to another until it reached them all.\n\nSo where is this valley? The Qur'an didn't specify it, and the scholars of tafsir (explanation of the Qur'an) differed. Al-Alusi says it is a valley in the land of al-Sham (Greater Syria) full of ants, according to what was related from Qatadah and Muqatil. He reports from Ka'b that it is the valley of al-Sudayr in the land of al-Ta'if. And he mentions, with \"it was said\", that it is a valley in the far end of Yemen. And al-Biqa'i leans toward the view of al-Ta'if, and mentions that it is known among them by this name, and that he saw it himself when he visited that land.\n\nSo there is no agreed view. And the point on the map is near al-Ta'if because it is the place named specifically by those who held that view, although the disagreement remains.\n\nAnd understanding the story itself doesn't depend on the place. Al-Sa'di says the ant gave sincere advice to her people and excused Solomon and his soldiers, and Solomon (peace be upon him) heard her words and understood them, so he smiled in admiration of her eloquence and her sincere advice, and then thanked his Lord in the ayah (verse) that follows.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "And she excused them: that if they crush you, it is not with intent from them or with their knowledge.",
+    "r": "27:18",
+    "q_ar": "واعتذرت عنهم أنهم إن حطموكم فليس عن قصد منهم ولا شعور"
+   },
+   {
+    "b": "saadi",
+    "q": "And Allah would have given the ants hearing beyond the ordinary.",
+    "r": "27:18",
+    "q_ar": "ويكون الله قد أعطى النمل أسماعا خارقة للعادة"
+   },
+   {
+    "b": "alusi",
+    "q": "And the valley of the ants is a valley in the land of al-Sham with many ants, according to what was related from Qatadah and Muqatil. Ka'b said it is the valley of al-Sudayr in the land of al-Ta'if. And it was said it is a valley in the far end of Yemen.",
+    "r": "27:18",
+    "q_ar": "ووادي النمل واد بأرض الشام كثير النمل على ما روي عن قتادة ومقاتل وقال كعب هو وادي السدير من أرض الطائف وقيل واد بأقصى اليمن"
+   },
+   {
+    "b": "biqai",
+    "q": "And it is the one toward which the soul inclines, for it is still known among them by this name to this day.",
+    "r": "27:18",
+    "q_ar": "وهو الذي تميل إليه النفس فإنه معروف إلى الآن عندهم بهذا الاسم"
+   }
+  ],
+  "flag": "مكان الوادي غير محدد، والنقطة قرب الطائف اختيار تقريبي لأن قول الشام بلا موضع محدد، وقول الطائف من رواية كعب ويميل له البقاعي. ما ذكرت اسم النملة ولا قصص المطابخ والبساط لأنها إسرائيليات.",
+  "lat": 21.05,
+  "lon": 40.3,
+  "cert": "khilaf",
+  "where": "Disputed: it was said in al-Sham, and it was said near al-Ta'if; the point is approximate, near al-Ta'if"
+ },
+ {
+  "id": "saba",
+  "group": "arab",
+  "title": "Sheba and {{34:16|the flood of the dam}}",
+  "hook": "Two gardens on the right and the left, and a good land. Then they turned away, the flood came, and the gardens were gone",
+  "verses": [
+   {
+    "ref": "27:22",
+    "quote": "وَجِئْتُكَ مِنْ سَبَإٍ بِنَبَإٍ يَقِينٍ"
+   },
+   {
+    "ref": "34:15",
+    "quote": "لَقَدْ كَانَ لِسَبَإٍ فِي مَسْكَنِهِمْ آيَةٌ جَنَّتَانِ عَنْ يَمِينٍ وَشِمَالٍ كُلُوا مِنْ رِزْقِ رَبِّكُمْ وَاشْكُرُوا لَهُ بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ"
+   },
+   {
+    "ref": "34:16",
+    "quote": "فَأَعْرَضُوا فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ الْعَرِمِ وَبَدَّلْنَاهُمْ بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَيْ أُكُلٍ خَمْطٍ وَأَثْلٍ وَشَيْءٍ مِنْ سِدْرٍ قَلِيلٍ"
+   },
+   {
+    "ref": "34:18",
+    "quote": "وَجَعَلْنَا بَيْنَهُمْ وَبَيْنَ الْقُرَى الَّتِي بَارَكْنَا فِيهَا قُرًى ظَاهِرَةً وَقَدَّرْنَا فِيهَا السَّيْرَ سِيرُوا فِيهَا لَيَالِيَ وَأَيَّامًا آمِنِينَ"
+   }
+  ],
+  "body": "Sheba (Saba') is mentioned in two surahs: in Surah An-Naml, when the hoopoe came to Solomon and said {{27:22|I have come to you from Sheba with certain news}}, and in a whole surah named after them.\n\nWho were they, and where did they live? Al-Sa'di says Saba' is a well-known tribe in the lower parts of Yemen, and their home was a town called Ma'rib. And Ibn 'Ashur says their city was Ma'rib, which lies between San'a' and Hadramawt.\n\nWhat was the blessing? {{34:15|There was for [the tribe of] Saba' in their dwelling place a sign: two [fields of] gardens on the right and on the left}}. Al-Sa'di says they had a great valley that many floods poured into, and they built a dam to gather the water, which they then divided among their orchards to the right of the valley and to its left. And Ibn 'Ashur mentions several possible meanings: orchards to the right and left of the traveler, or two gardens for every man to the right and left of his house, or their city Ma'rib surrounded by orchards on both sides. And with the blessing came a simple command: {{34:15|Eat from the provisions of your Lord and be grateful to Him. A good land [have you], and a forgiving Lord}}.\n\nAnd on top of that came the blessing of a safe road: {{34:18|And We placed between them and the cities which We had blessed [many] visible cities}}. Towns in a chain, each in sight of the next, so you could travel between them by night and by day in safety. And al-Sa'di mentions two views about the blessed towns: the apparent one is that they are the towns of San'a', as more than one of the early generations (salaf) said, and it was said they are al-Sham (Greater Syria).\n\nBut {{34:16|they turned away [refusing]}}. Ibn 'Ashur explains that the flood water was held back by the dam at Ma'rib, and they used to release from it as much as they needed to water their orchards. When they disbelieved, Allah set in motion the causes of the dam's collapse, so the water burst out and destroyed the livestock and the trees, and after that drought came upon them. The Arabic phrase for this flood is *sayl al-'arim*; Saheeh International renders it as \"the flood of the dam\", which is one of the views on its meaning. Abu al-Su'ud gives several meanings for *al-'arim*: the hard and severe, or heavy rain, or piled-up stones, or the dam that holds the water back.\n\nAnd the result: {{34:16|We replaced their two [fields of] gardens with gardens of bitter fruit, tamarisks and something of sparse lote trees}}. Instead of fruit, trees with no benefit. And al-Sa'di says this was of the same kind as their deeds: they exchanged gratitude for disbelief, so the blessing was exchanged.",
+  "src": [
+   {
+    "b": "saadi",
+    "q": "Saba' is a well-known tribe in the lower parts of Yemen, and their home was a town called Ma'rib.",
+    "r": "34:15",
+    "q_ar": "سبأ قبيلة معروفة في أداني اليمن ومسكنهم بلدة يقال لها مأرب"
+   },
+   {
+    "b": "tanwir",
+    "q": "And their city was Ma'rib, with a hamzah carrying sukun after the mim, and it lies between San'a' and Hadramawt.",
+    "r": "34:15",
+    "q_ar": "وكانت مدينتهم مأرب بهمزة ساكنة بعد الميم وهي بين صنعاء وحضرموت"
+   },
+   {
+    "b": "tanwir",
+    "q": "For the flood of al-'arim was held back by the dam at Ma'rib, and they used to release from it as much as they needed to water their gardens. When they disbelieved in Allah after the call to tawhid (the oneness of Allah), Allah decreed a punishment for them by setting in motion the causes of the dam's collapse.",
+    "r": "34:16",
+    "q_ar": "فإن سيل العرم كان محبوسا بالسد في مأرب فكانوا يرسلون منه بمقدار ما يسقون جناتهم فلما كفروا بالله بعد الدعوة للتوحيد قدر الله لهم عقابا بأن قدر أسباب انهدام السد"
+   },
+   {
+    "b": "abusuud",
+    "q": "The flood of the 'arim matter, that is, the hard one, from 'arama al-rajul, so he is 'arim, said of a man whose character is fierce and difficult; or the heavy rain. And it was said al-'arim is the plural of 'aramah, which is piled-up stones; and it was said it is the dam that holds back the water.",
+    "r": "34:16",
+    "q_ar": "سيل الأمر العرم أي الصعب من عرم الرجل فهو عارم وعرم إذا شرس خلقه وصعب أو المطر الشديد وقيل العرم جمع عرمة وهي الحجارة المركومة وقيل هو السكر الذي يحبس الماء"
+   },
+   {
+    "b": "saadi",
+    "q": "And all of these are well-known trees. And this is of the same kind as their deeds: just as they exchanged fine gratitude for ugly disbelief, that blessing was exchanged for what was mentioned.",
+    "r": "34:16",
+    "q_ar": "وهذا كله شجر معروف وهذا من جنس عملهم فكما بدلوا الشكر الحسن بالكفر القبيح بدلوا تلك النعمة بما ذكر"
+   }
+  ],
+  "flag": "تركت قصة المكتل والفأر واسم ملكة سبأ والعدد في الأنبياء المرسلين إليهم لأنها روايات غير ثابتة. وأشرت لقولي السعدي في القرى المباركة دون اقتباس منفصل.",
+  "lat": 15.42,
+  "lon": 45.33,
+  "cert": "taqribi",
+  "where": "Ma'rib in Yemen, east of San'a'"
+ },
+ {
+  "id": "adna-ard",
+  "group": "ghayb",
+  "title": "The nearest land: where were the Romans defeated?",
+  "hook": "{{30:2|The Byzantines have been defeated}} {{30:3|In the nearest land}}, and the Qur'an promised they would overcome within a few years",
+  "verses": [
+   {
+    "ref": "30:2-4",
+    "quote": "غُلِبَتِ الرُّومُ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ فِي بِضْعِ سِنِينَ لِلَّهِ الْأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ وَيَوْمَئِذٍ يَفْرَحُ الْمُؤْمِنُونَ"
+   }
+  ],
+  "body": "{{30:2|The Byzantines have been defeated}}, {{30:3|In the nearest land}}. News of a war between the two great powers of that time, the Romans (al-Rum, the Byzantines) and the Persians, revealed in Makkah. And the Qur'an didn't stop at the news; it promised something to come: {{30:3|But they, after their defeat, will overcome}}, {{30:4|Within three to nine years}}.\n\nIbn 'Ashur tells the background: the king of Persia invaded the Romans in the lands of al-Sham (Greater Syria) and Palestine, which were under the rule of the Roman Caesar. He besieged Antioch and then Damascus, and the great defeat of the Romans came in the edges of al-Sham that border the land of the Arabs, between Busra and Adhri'at.\n\nSo what does \"the nearest land\" mean? *Adna* means nearest. But nearest to whom? Here the scholars of tafsir (explanation of the Qur'an) differed. Al-Zamakhshari and Abu al-Su'ud say: the nearest part of the Arabs' land to the Romans, which is the edges of al-Sham, because the land the Arabs knew was their own. And they report from Mujahid that it is the land of al-Jazirah (upper Mesopotamia), which is the nearest of the Romans' land to Persia. And from Ibn 'Abbas (may Allah be pleased with them both), that it is Jordan and Palestine.\n\nAnd al-Alusi mentions that it has come through many chains that the war took place between Adhri'at and Busra, and that Ibn Hajar judged this view authentic. And Ibn 'Ashur also goes with it, saying \"the nearest land\" means the nearest of the Romans' lands to the land of the Arabs. So the best-known view is that it is the edges of al-Sham near the land of the Arabs, and the point on the map is there.\n\nThe Arabic word here, *bid'*, according to al-Zamakhshari from al-Asma'i, is anywhere from three to ten; Saheeh International renders *bid' sinin* as \"three to nine years\". And notice the sentence that follows: {{30:4|To Allah belongs the command before and after}}. Before the defeat and after it, the whole matter belongs to Allah. And the promise of victory came down while the Romans were still defeated.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "And the great defeat of the Romans came in the edges of the lands of al-Sham bordering the land of the Arabs, between Busra and Adhri'at.",
+    "r": "30:3",
+    "q_ar": "وكانت الهزيمة العظيمة على الروم في أطراف بلاد الشام المحادة بلاد العرب بين بصرى وأذرعات"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And the meaning is: they were defeated in the nearest part of the Arabs' land to them, which is the edges of al-Sham.",
+    "r": "30:3",
+    "q_ar": "والمعنى غلبوا في أدنى أرض العرب منهم وهي أطراف الشام"
+   },
+   {
+    "b": "abusuud",
+    "q": "Mujahid said it is the land of al-Jazirah, which is the nearest of the Romans' land to Persia. And from Ibn 'Abbas (may Allah be pleased with them both): Jordan and Palestine.",
+    "r": "30:3",
+    "q_ar": "قال مجاهد هي أرض الجزيرة وهي أدنى أرض الروم إلى فارس وعن ابن عباس رضي الله عنهما الأردن وفلسطين"
+   },
+   {
+    "b": "alusi",
+    "q": "And it has come through numerous chains that the war took place between Adhri'at and Busra.",
+    "r": "30:3",
+    "q_ar": "وقد جاء من طرق عديدة أن الحرب وقع بين أذرعات وبصرى"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And al-bid' is anywhere between three and ten, from al-Asma'i.",
+    "r": "30:3",
+    "q_ar": "والبضع ما بين الثلاث إلى العشر عن الأصمعى"
+   }
+  ],
+  "flag": "تركت قصة الرهان بين أبي بكر والمشركين لأنها رواية حديثية بتفاصيل.",
+  "lat": 32.62,
+  "lon": 36.1,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: the edges of al-Sham between Busra and Adhri'at, southern Syria today"
+ },
+ {
+  "id": "ahzab",
+  "group": "arab",
+  "title": "Al-Ahzab: the day {{33:10|hearts reached the throats}}",
+  "hook": "Armies from above and from below, Madinah under siege, and hearts up in the throats",
+  "verses": [
+   {
+    "ref": "33:9",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ إِذْ جَاءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَمْ تَرَوْهَا"
+   },
+   {
+    "ref": "33:10",
+    "quote": "إِذْ جَاءُوكُمْ مِنْ فَوْقِكُمْ وَمِنْ أَسْفَلَ مِنْكُمْ وَإِذْ زَاغَتِ الْأَبْصَارُ وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ وَتَظُنُّونَ بِاللَّهِ الظُّنُونَا"
+   }
+  ],
+  "body": "In Surah Al-Ahzab there is a scene of a complete siege of Madinah: {{33:10|when they came at you from above you and from below you}}.\n\nWhat is meant by from above and from below? Al-Zamakhshari explains it on the ground of Madinah: {{33:10|from above you}} means from the upper part of the valley on the eastern side, and they were Banu Ghatafan. {{33:10|And from below you}} means from the lower part of the valley on the western side, and they were Quraysh. They formed factions (*ahzab*) and gathered together wanting to wipe out the Muslims, and that is why they are called al-Ahzab (the Confederates).\n\nWhere were the Muslims camped? Ibn 'Ashur says they went out of Madinah and camped beneath Mount Sal', with their backs to the mountain and the trench between them and the enemy, while their women and children were in the fortresses of Madinah. That is also why this battle is known as the Battle of the Trench (al-Khandaq).\n\nAnd the ayah (verse) describes the state of their hearts precisely: {{33:10|when eyes shifted [in fear], and hearts reached the throats}}. The eyes shifting means they swerved and were bewildered out of fear, and *al-hanjarah* is the throat. It is as if, from the intensity of terror, the heart rose up into the throat. And al-Sa'di mentions that the siege went on long and things grew hard, until people's thoughts went to every extreme, and some of them thought Allah would not give victory to His religion.\n\nAnd then relief came from where they didn't expect it: {{33:9|We sent upon them a wind and armies [of angels] you did not see}}. A wind, and armies they could not see, and al-Zamakhshari says they were the angels. And the ayah begins with the words {{33:9|remember the favor of Allah upon you}}, because being saved from this siege is a blessing worth remembering.\n\nAnd today the site of the trench and Mount Sal' is in the northwest of Madinah al-Munawwarah.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "{{33:10|from above you}}: from the upper part of the valley, on the side of the east, Banu Ghatafan. {{33:10|and from below you}}: from the lower part of the valley, on the side of the west, Quraysh. They formed factions.",
+    "r": "33:10",
+    "q_ar": "من فوقكم من أعلى الوادي من قبل المشرق بنو غطفان ومن أسفل منكم من أسفل الوادي من قبل المغرب قريش تحزبوا"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the Muslims went out of Madinah and camped beneath Mount Sal', putting their backs to the mountain, with the trench between them and the enemy.",
+    "r": "33:9",
+    "q_ar": "وخرج المسلمون إلى خارج المدينة فعسكروا تحت جبل سلع وجعلوا ظهورهم إلى الجبل والخندق بينهم وبين العدو"
+   },
+   {
+    "b": "kashshaf",
+    "q": "\"The eyes shifted\": they swerved from their usual course and level of sight, out of bewilderment and staring.",
+    "r": "33:10",
+    "q_ar": "زاغت الأبصار مالت عن سننها ومستوى نظرها حيرة وشخوصا"
+   },
+   {
+    "b": "saadi",
+    "q": "So they besieged Madinah, and things grew hard, {{33:10|and hearts reached the throats}}, until people's thoughts went to every extreme.",
+    "r": "33:10",
+    "q_ar": "فحصروا المدينة واشتد الأمر وبلغت القلوب الحناجر حتى بلغ الظن من كثير من الناس كل مبلغ"
+   }
+  ],
+  "lat": 24.48,
+  "lon": 39.6,
+  "cert": "thabit",
+  "where": "Northwest of Madinah al-Munawwarah, at Mount Sal'"
+ },
+ {
+  "id": "qarya-yasin",
+  "group": "ghayb",
+  "title": "The people of the town in Surah Ya-Sin",
+  "hook": "A town to which two messengers came and were denied, so Allah reinforced them with a third. Where was it?",
+  "verses": [
+   {
+    "ref": "36:13",
+    "quote": "وَاضْرِبْ لَهُمْ مَثَلًا أَصْحَابَ الْقَرْيَةِ إِذْ جَاءَهَا الْمُرْسَلُونَ"
+   },
+   {
+    "ref": "36:14",
+    "quote": "إِذْ أَرْسَلْنَا إِلَيْهِمُ اثْنَيْنِ فَكَذَّبُوهُمَا فَعَزَّزْنَا بِثَالِثٍ فَقَالُوا إِنَّا إِلَيْكُمْ مُرْسَلُونَ"
+   }
+  ],
+  "body": "{{36:13|And present to them an example: the people of the city, when the messengers came to it}}. Allah commands His Prophet ﷺ to give his people an example of a town that denied its messengers.\n\nWhat happened? {{36:14|When We sent to them two but they denied them, so We strengthened them with a third}}. Two messengers, they denied them, so Allah strengthened them with a third. *'Azzazna* means We strengthened.\n\nWhere is this town? Many scholars of tafsir (explanation of the Qur'an) said it is Antioch. Ibn 'Ashur says the scholars of tafsir said, from Ibn 'Abbas, that it is Antioch, a city in al-Sham (Greater Syria) bordering the land of the Greeks. And al-Zamakhshari says the same: the town is Antioch. And Ibn Kathir reports this view from a number of the early generations (salaf).\n\nBut Ibn Kathir himself finds this view problematic. He says the people of Antioch believed in the messengers of the Messiah, and it was the first city to believe in him, while the people of this town in the Qur'an denied their messengers and were destroyed. So how could it be the same town? He mentions other angles, then says: on this basis, it must be that the town mentioned in the Qur'an is a different town from Antioch, or that the Antioch mentioned in the reports is a different city from the well-known one, because the well-known one is not known to have been destroyed.\n\nAnd al-Sa'di takes a clearer position: he says that if naming the town had any benefit, Allah would have named it, and going into this is a kind of overreaching and speaking without knowledge; the right path is to stay with the facts and leave what has no benefit.\n\nSo the point on the map is at Antioch because it is the well-known view, though the disagreement about it is strong. And the example itself is clear: Ibn 'Ashur says the state of the idolaters of Makkah is like the state of the people of this town: messengers came to them, and they denied them.",
+  "src": [
+   {
+    "b": "tanwir",
+    "q": "As for the town, the scholars of tafsir said, from Ibn 'Abbas, that it is Antioch, a city in al-Sham bordering the land of the Greeks.",
+    "r": "36:13",
+    "q_ar": "والقرية قال المفسرون عن ابن عباس هي أنطاكية وهي مدينة بالشام متاخمة لبلاد اليونان"
+   },
+   {
+    "b": "kashshaf",
+    "q": "And \"when\" is in the accusative as a substitute for \"the people of the town\", and the town is Antioch.",
+    "r": "36:13",
+    "q_ar": "وانتصاب إذ بأنه بدل من أصحاب القرية والقرية أنطاكية"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Another town other than Antioch, as more than one of the salaf also stated.",
+    "r": "36:29",
+    "q_ar": "قرية أخرى غير أنطاكية كما أطلق ذلك غير واحد من السلف أيضا"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "That the people of Antioch believed in the messengers of the Messiah sent to them, and they were the first city to believe in the Messiah.",
+    "r": "36:29",
+    "q_ar": "أن أهل أنطاكية آمنوا برسل المسيح إليهم وكانوا أول مدينة آمنت بالمسيح"
+   },
+   {
+    "b": "saadi",
+    "q": "And naming that town, had there been any benefit in it, Allah would have named it. So going into that and the like is a kind of overreaching and speaking without knowledge.",
+    "r": "36:13",
+    "q_ar": "وتعيين تلك القرية لو كان فيه فائدة لعينها الله فالتعرض لذلك وما أشبهه من باب التكلف والتكلم بلا علم"
+   }
+  ],
+  "flag": "تركت أسماء الرسل الثلاثة واسم الرجل الذي جاء من أقصى المدينة واسم الملك، لأنها من أخبار أهل الكتاب.",
+  "lat": 36.2,
+  "lon": 36.16,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: Antioch, today Antakya in southern Turkey"
+ },
+ {
+  "id": "qaryatayn",
+  "group": "haram",
+  "title": "The two towns: Makkah and al-Ta'if",
+  "hook": "They said: why wasn't the Qur'an sent down on some great man from Makkah or al-Ta'if?",
+  "verses": [
+   {
+    "ref": "43:31",
+    "quote": "وَقَالُوا لَوْلَا نُزِّلَ هَٰذَا الْقُرْآنُ عَلَىٰ رَجُلٍ مِنَ الْقَرْيَتَيْنِ عَظِيمٍ"
+   },
+   {
+    "ref": "43:32",
+    "quote": "أَهُمْ يَقْسِمُونَ رَحْمَتَ رَبِّكَ نَحْنُ قَسَمْنَا بَيْنَهُمْ مَعِيشَتَهُمْ فِي الْحَيَاةِ الدُّنْيَا وَرَفَعْنَا بَعْضَهُمْ فَوْقَ بَعْضٍ دَرَجَاتٍ"
+   }
+  ],
+  "body": "{{43:31|And they said, \"Why was this Qur'an not sent down upon a great man from [one of] the two cities}}. This is the objection of the disbelievers of Quraysh. Their objection wasn't only to the words themselves; it was to the person they were revealed to. They thought there were men with more standing and wealth than him, and that prophethood had to go to one of them.\n\nSo what are the two towns? Al-Zamakhshari says: the two towns are Makkah and al-Ta'if. And Abu al-Su'ud says the same, explaining that \"from the two towns\" here means from one of the two towns: a man from Makkah or a man from al-Ta'if.\n\nAnd why these two in particular? Ibn 'Ashur answers: because they are the largest towns of Tihamah, the land of those who said these words. As for Yathrib, Tayma' and the like, they belong to the land of the Hijaz.\n\nAnd who were the men they had in mind? Al-Zamakhshari reports narrations: from Ibn 'Abbas, that they were al-Walid ibn al-Mughirah al-Makhzumi from Makkah and Habib ibn 'Amr al-Thaqafi from al-Ta'if; from Mujahid, 'Utbah ibn Rabi'ah and Kinanah ibn 'Abd Yalil; and from Qatadah, al-Walid ibn al-Mughirah and 'Urwah ibn Mas'ud al-Thaqafi. And Ibn 'Ashur thinks it possible that they said these words as they are and didn't name any particular person at all.\n\nAnd the answer came in the next ayah (verse): {{43:32|Do they distribute the mercy of your Lord}}. Al-Sa'di explains it with simple logic: if people's provision in this world is in the hand of Allah, and He is the one who apportions it among them, then His religious mercy, the highest of which is prophethood and the message, is all the more in His hand, glorified is He, and not in the hands of Quraysh to hand out to their great men.\n\nAnd the point on the map is at al-Ta'if, east of Makkah, because Makkah has its own place in this section.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "And the two towns are Makkah and al-Ta'if. And it was said: from the two men of the two towns, who are al-Walid ibn al-Mughirah al-Makhzumi and Habib ibn 'Amr ibn 'Umayr al-Thaqafi, from Ibn 'Abbas; and from Mujahid, 'Utbah ibn Rabi'ah and Kinanah ibn 'Abd Yalil; and from Qatadah, al-Walid ibn al-Mughirah and 'Urwah ibn Mas'ud al-Thaqafi.",
+    "r": "43:31",
+    "q_ar": "والقريتان مكة والطائف وقيل من رجلي القريتين وهما الوليد بن المغيرة المخزومي وحبيب بن عمرو بن عمير الثقفي عن ابن عباس وعن مجاهد عتبة بن ربيعة وكنانة بن عبد ياليل وعن قتادة الوليد بن المغيرة وعروة بن مسعود الثقفي"
+   },
+   {
+    "b": "abusuud",
+    "q": "That is, from one of the two towns, Makkah and al-Ta'if, in the manner of His saying, exalted is He.",
+    "r": "43:31",
+    "q_ar": "أي من إحدى القريتين مكة والطائف على نهج قوله تعالى"
+   },
+   {
+    "b": "tanwir",
+    "q": "And the two towns are Makkah and al-Ta'if, because they are the largest towns of Tihamah, the land of those who said it. As for Yathrib, Tayma' and the like, they belong to the land of the Hijaz.",
+    "r": "43:31",
+    "q_ar": "والقريتان هما مكة والطائف لأنهما أكبر قرى تهامة بلد القائلين وأما يثرب وتيماء ونحوهما فهي من بلد الحجاز"
+   },
+   {
+    "b": "tanwir",
+    "q": "Then it is possible that they said these words as related from them in the Qur'an without naming two particular persons.",
+    "r": "43:31",
+    "q_ar": "ثم يحتمل أنهم قالوا هذا اللفظ المحكي عنهم في القرآن ولم يسموا شخصين معينين"
+   },
+   {
+    "b": "saadi",
+    "q": "So if the livelihoods of the servants and their worldly provision are in the hand of Allah, exalted is He, and He is the one who apportions them among His servants.",
+    "r": "43:32",
+    "q_ar": "فإذا كانت معايش العباد وأرزاقهم الدنيوية بيد الله تعالى وهو الذي يقسمها بين عباده"
+   }
+  ],
+  "lat": 21.27,
+  "lon": 40.42,
+  "cert": "thabit",
+  "where": "Al-Ta'if, east of Makkah al-Mukarramah; the second town is Makkah itself"
+ },
+ {
+  "id": "hudaybiya",
+  "group": "haram",
+  "title": "Al-Hudaybiyah: the pledge under the tree",
+  "hook": "On the edge of the Haram, the Companions pledged allegiance under a tree, and Allah's pleasure with them was revealed",
+  "verses": [
+   {
+    "ref": "48:18",
+    "quote": "لَقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ فَأَنْزَلَ السَّكِينَةَ عَلَيْهِمْ وَأَثَابَهُمْ فَتْحًا قَرِيبًا"
+   },
+   {
+    "ref": "48:24",
+    "quote": "وَهُوَ الَّذِي كَفَّ أَيْدِيَهُمْ عَنْكُمْ وَأَيْدِيَكُمْ عَنْهُمْ بِبَطْنِ مَكَّةَ مِنْ بَعْدِ أَنْ أَظْفَرَكُمْ عَلَيْهِمْ"
+   },
+   {
+    "ref": "48:25",
+    "quote": "هُمُ الَّذِينَ كَفَرُوا وَصَدُّوكُمْ عَنِ الْمَسْجِدِ الْحَرَامِ وَالْهَدْيَ مَعْكُوفًا أَنْ يَبْلُغَ مَحِلَّهُ"
+   }
+  ],
+  "body": "{{48:18|Certainly was Allah pleased with the believers when they pledged allegiance to you, [O Muhammad], under the tree}}. One tree, and beneath it a gathering of the Companions pledging allegiance to the Prophet ﷺ. Where did this happen? Al-Muyassar (a concise modern tafsir) says this is the Pledge of Ridwan (Bay'at al-Ridwan) at al-Hudaybiyah.\n\nWhat is the story in brief? Al-Sa'di tells it: the Prophet ﷺ came to visit the House; he didn't come to fight anyone. He sent 'Uthman ibn 'Affan to Makkah to speak with them, and then an untrue report came that the idolaters had killed 'Uthman. So the Prophet ﷺ gathered the believers with him, who were about one thousand five hundred, and they pledged allegiance to him under the tree. And because Allah was pleased with them in it, it was called the Pledge of Ridwan (pleasure), and it is also called the pledge of the people of the tree.\n\nAnd the surah comes back to the place again with another description: {{48:24|And it is He who withheld their hands from you and your hands from them within [the area of] Makkah}}. The Arabic here says *bi-batni Makkah*, literally \"in the hollow of Makkah\"; Saheeh International renders it as \"within [the area of] Makkah\". Ibn 'Ashur says most scholars of tafsir (explanation of the Qur'an) took \"the hollow of Makkah\" here to mean al-Hudaybiyah, since *batn* is used for the lower part of a place. And Abu al-Su'ud mentions a second view, that the ayah (verse) is about the day of the conquest of Makkah.\n\nAnd where exactly is al-Hudaybiyah? Ibn 'Ashur describes it clearly: it is close to Makkah, it lies in al-Hill (the land outside the Haram, the sanctuary) though part of its land is within the Haram, on the road between Makkah and Jeddah, closer to Makkah, and today it is known as al-Shumaysi. In other words, it stands right on the boundary of the Haram.\n\nAnd the ayat (verses) mention why they stopped there: the idolaters {{48:25|obstructed you from al-Masjid al-Haram while the offering was prevented from reaching its place of sacrifice}}. They came wanting the House, and turned back at its boundary. And yet the first ayah of the story ended with tranquillity and a promise: {{48:18|so He sent down tranquillity upon them and rewarded them with an imminent conquest}}.",
+  "src": [
+   {
+    "b": "muyassar",
+    "q": "{{48:18|Certainly was Allah pleased with the believers}} when they pledged allegiance to you, O Prophet, under the tree, and this is the Pledge of Ridwan at al-Hudaybiyah.",
+    "r": "48:18",
+    "q_ar": "لقد رضي الله عن المؤمنين حين بايعوك أيها النبي تحت الشجرة وهذه هي بيعة الرضوان في الحديبية"
+   },
+   {
+    "b": "saadi",
+    "q": "And the reason for this pledge, which is called the Pledge of Ridwan because of Allah's pleasure with the believers in it, and is also called the pledge of the people of the tree.",
+    "r": "48:18",
+    "q_ar": "وكان سبب هذه البيعة التي يقال لها بيعة الرضوان لرضا الله عن المؤمنين فيها ويقال لها بيعة أهل الشجرة"
+   },
+   {
+    "b": "saadi",
+    "q": "So the Messenger of Allah ﷺ sent 'Uthman ibn 'Affan to Makkah about that, and then an untrue report came that the idolaters had killed 'Uthman. So the Messenger of Allah ﷺ gathered the believers who were with him, and they were about one thousand five hundred.",
+    "r": "48:18",
+    "q_ar": "فبعث رسول الله صلى الله عليه وسلم عثمان بن عفان لمكة في ذلك فجاء خبر غير صادق أن عثمان قتله المشركون فجمع رسول الله صلى الله عليه وسلم من معه من المؤمنين وكانوا نحوا من ألف وخمسمائة"
+   },
+   {
+    "b": "tanwir",
+    "q": "Most scholars of tafsir took \"the hollow of Makkah\" in the ayah to mean al-Hudaybiyah, using batn for the lower part of a place. Al-Hudaybiyah is close to Makkah; it lies outside the Haram, though part of its land is within the Haram. It is on the road between Makkah and Jeddah, closer to Makkah, and today it is known as al-Shumaysi.",
+    "r": "48:24",
+    "q_ar": "فجمهور المفسرين حملوا بطن مكة في الآية على الحديبية من إطلاق البطن على أسفل المكان والحديبية قريبة من مكة وهي من الحل وبعض أرضها من الحرم وهي على الطريق بين مكة وجدة وهي إلى مكة أقرب وتعرف اليوم باسم الشميسي"
+   },
+   {
+    "b": "abusuud",
+    "q": "Until he drove them within the walls of Makkah and then returned. And it was said this was on the day of the conquest.",
+    "r": "48:24",
+    "q_ar": "حتى أدخلهم حيطان مكة ثم عاد وقيل كان يوم الفتح"
+   }
+  ],
+  "lat": 21.44,
+  "lon": 39.62,
+  "cert": "taqribi",
+  "where": "Al-Shumaysi today, west of Makkah on the Jeddah road, at the boundary of the Haram"
+ },
+ {
+  "id": "ukhdud",
+  "group": "ghayb",
+  "title": "Al-Ukhdud: the trench that burned with fire",
+  "hook": "A people dug a trench in the ground and set it alight, and the victims' only crime was their faith in Allah",
+  "verses": [
+   {
+    "ref": "85:4",
+    "quote": "قُتِلَ أَصْحَابُ الْأُخْدُودِ"
+   },
+   {
+    "ref": "85:5",
+    "quote": "النَّارِ ذَاتِ الْوَقُودِ"
+   },
+   {
+    "ref": "85:6",
+    "quote": "إِذْ هُمْ عَلَيْهَا قُعُودٌ"
+   },
+   {
+    "ref": "85:7",
+    "quote": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِالْمُؤْمِنِينَ شُهُودٌ"
+   },
+   {
+    "ref": "85:8",
+    "quote": "وَمَا نَقَمُوا مِنْهُمْ إِلَّا أَنْ يُؤْمِنُوا بِاللَّهِ الْعَزِيزِ الْحَمِيدِ"
+   }
+  ],
+  "body": "{{85:4|Cursed were the companions of the trench}}, {{85:5|[Containing] the fire full of fuel}}. Surah Al-Buruj opens with an oath, and then tells of people who dug into the ground and lit a fire in it.\n\nFirst, the word. Al-Zamakhshari says *al-ukhdud* is a furrow in the ground, that is, a trench. And al-Sa'di says it is the pits dug in the earth. And the word *qutila* here, literally \"were killed\", is for al-Zamakhshari a supplication against them that they be destroyed, which is why Saheeh International renders it as \"Cursed were\", as in Allah's words: {{80:17|Cursed is man; how disbelieving is he}}.\n\nWhat did they do? Al-Sa'di sums up the story: a people who disbelieved had among them a people who believed. They tried to make them enter their religion, and they refused. So the disbelievers dug a trench, put fire in it and sat around it. And the Qur'an paints the scene: {{85:6|When they were sitting near it}}, {{85:7|And they, to what they were doing against the believers, were witnesses}}. Sitting around the fire, watching with their own eyes what was happening.\n\nAnd where did this happen? Here the reports differ. Ibn 'Ashur says all the reports require that those who were persecuted were a people who followed Christianity in the land of Yemen, according to most reports, or in the land of Abyssinia, according to some. And al-Alusi says the differing reports about the story led them to differ about the trench's location: it was said Najran, and it was said the land of Abyssinia. And al-Razi reports a view that it happened three times to three groups: once in Yemen, once in Iraq, and once in al-Sham (Greater Syria).\n\nSo the best-known view is that it was in Najran in the land of Yemen, and the point on the map is there, although the details of the story itself come in many different reports.\n\nAnd the ayat (verses) close with the reason for what was done to them: {{85:8|And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy}}. They had no crime at all, except that they believed in Allah.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "{{85:4|Cursed were the companions of the trench}}: *qutila* (literally \"were killed\") is a supplication against them, like His saying {{80:17|Cursed is man; how disbelieving is he}}. And it has also been read *quttila*, with the ta' doubled. And al-ukhdud is a furrow in the ground, which is a trench.",
+    "r": "85:4",
+    "q_ar": "قتل أصحاب الأخدود وقتل دعاء عليهم كقوله قتل الإنسان ما أكفره وقرئ قتل بالتشديد والأخدود الخد في الأرض وهو الشق"
+   },
+   {
+    "b": "saadi",
+    "q": "Al-ukhdud is the pits dug in the earth. These companions of the trench were a disbelieving people who had among them a believing people, and they tried to draw them into their religion, but the believers refused, so the disbelievers dug a trench.",
+    "r": "85:4",
+    "q_ar": "الأخدود الحفر التي تحفر في الأرض وكان أصحاب الأخدود هؤلاء قوما كافرين ولديهم قوم مؤمنون فراودوهم للدخول في دينهم فامتنع المؤمنون من ذلك فشق الكافرون أخدودا"
+   },
+   {
+    "b": "tanwir",
+    "q": "And all the reports require that those persecuted by the trench were a people who followed Christianity in the land of Yemen, according to most reports, or in the land of Abyssinia, according to some reports.",
+    "r": "85:4",
+    "q_ar": "والروايات كلها تقتضي أن المفتونين بالأخدود قوم اتبعوا النصرانية في بلاد اليمن على أكثر الروايات أو في بلاد الحبشة على بعض الروايات"
+   },
+   {
+    "b": "alusi",
+    "q": "And because of the differing reports about the story, they differed about the location of the trench: it was said Najran, because of this last report, and it was said the land of Abyssinia.",
+    "r": "85:4",
+    "q_ar": "ولاختلاف الأخبار في القصة اختلفوا في موضع الأخدود فقيل بنجران لهذا الخبر الأخير وقيل بأرض الحبشة"
+   },
+   {
+    "b": "razi",
+    "q": "And it was said that this happened among three groups, three times: once in Yemen, once in Iraq, and once in al-Sham.",
+    "r": "85:4",
+    "q_ar": "فقيل إن هذا كان في ثلاث طوائف ثلاث مرات مرة باليمن ومرة بالعراق ومرة بالشام"
+   }
+  ],
+  "lat": 17.49,
+  "lon": 44.13,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: Najran in the south of the Arabian Peninsula, and it was said the land of Abyssinia",
+  "flag": "تركت قصة الغلام والملك والساحر لأنها رواية حديثية مطولة، وتركت أعداد المحرقين وطول الأخدود وعرضه لأنها أخبار غير ثابتة. الآلوسي يذكر كذلك رواية عن علي أنه كان بمذارع اليمن، وهي داخلة في قول اليمن."
+ },
+ {
+  "id": "iram",
+  "group": "ghayb",
+  "title": "Iram of the pillars",
+  "hook": "A name better known than its place: a tribe or a city?",
+  "verses": [
+   {
+    "ref": "89:6",
+    "quote": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ"
+   },
+   {
+    "ref": "89:7",
+    "quote": "إِرَمَ ذَاتِ الْعِمَادِ"
+   },
+   {
+    "ref": "89:8",
+    "quote": "الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ"
+   }
+  ],
+  "body": "{{89:6|Have you not considered how your Lord dealt with 'Aad}}, {{89:7|[With] Iram - who had lofty pillars}}, {{89:8|The likes of whom had never been created in the land}}. Three short ayat (verses), and a lot has been said around them.\n\nThe first question: what is Iram? The name of a tribe or the name of a city? Al-Baghawi gathers the views: Sa'id ibn al-Musayyab said Iram of the pillars is Damascus, and 'Ikrimah held the same. Al-Qurazi said Alexandria. Mujahid said it is a nation. And Qatadah and Muqatil said it is a tribe of 'Aad.\n\nAnd Ibn Kathir clearly leans toward the view that it is a tribe. He reports from Mujahid that Iram is an ancient nation, meaning the first 'Aad, and from Qatadah and al-Suddi that Iram was the royal house of 'Aad, and he says of this view that it is good, sound and strong. And he stresses that what the ayat mean is to tell of the destruction of the tribe called 'Aad, not to tell of a city or a region. And al-Sa'di too says Iram is the well-known tribe in Yemen.\n\nAnd what about *dhat al-'imad*, \"of the pillars\"? Saheeh International renders it as \"who had lofty pillars\". Al-Sa'di explains it as great strength, insolence and tyranny. And Ibn Kathir reports from Mujahid, Qatadah and al-Kalbi that they were tent-dwellers who didn't settle in one place, and from Ibn 'Abbas that it refers to their height.\n\nAnd Ibn Kathir gives an important warning: he says he made this clear so that no one is taken in by much of what a group of scholars of tafsir (explanation of the Qur'an) mention at this ayah, about a city called Iram of the pillars built of bricks of gold and silver. Such stories are not to be relied on.\n\nSo the best-known view among the scholars of tafsir is that Iram is 'Aad themselves, whose homeland was al-Ahqaf in the south of the Peninsula, and the point on the map is there. And al-Baghawi says the ayah is a warning to the people of Makkah: see how Allah destroyed them, though they lived longer and were stronger than you.",
+  "src": [
+   {
+    "b": "baghawi",
+    "q": "And they differed about Iram of the pillars. Sa'id ibn al-Musayyab said Iram of the pillars is Damascus, and 'Ikrimah held the same. Al-Qurazi said it is Alexandria. And Mujahid said it is a nation.",
+    "r": "89:7",
+    "q_ar": "واختلفوا في إرم ذات العماد فقال سعيد بن المسيب إرم ذات العماد دمشق وبه قال عكرمة وقال القرظي هي الإسكندرية وقال مجاهد هي أمة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Mujahid said Iram is an ancient nation, meaning the first 'Aad, as Qatadah ibn Di'amah and al-Suddi said that Iram was the royal house of 'Aad. And this is a good, sound, strong view.",
+    "r": "89:7",
+    "q_ar": "قال مجاهد إرم أمة قديمة يعني عادا الأولى كما قال قتادة بن دعامة والسدي إن إرم بيت مملكة عاد وهذا قول حسن جيد قوي"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Not that what is meant is to tell of a city or a region. I have pointed this out only so that no one is taken in by much of what a group of the scholars of tafsir mention at this ayah, about a city called Iram of the pillars built of bricks of gold and silver.",
+    "r": "89:7",
+    "q_ar": "لا أن المراد الإخبار عن مدينة أو إقليم وإنما نبهت على ذلك لئلا يغتر بكثير مما ذكره جماعة من المفسرين عند هذه الآية من ذكر مدينة يقال لها إرم ذات العماد مبنية بلبن الذهب والفضة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And Mujahid, Qatadah and al-Kalbi said about His saying \"of the pillars\": they were people of tent-poles who did not stay in one place. And al-'Awfi related from Ibn 'Abbas: they were called \"of the pillars\" only because of their height.",
+    "r": "89:7",
+    "q_ar": "وقال مجاهد وقتادة والكلبي في قوله ذات العماد كانوا أهل عمود لا يقيمون وقال العوفي عن ابن عباس إنما قيل لهم ذات العماد لطولهم"
+   },
+   {
+    "b": "saadi",
+    "q": "Iram, the well-known tribe in Yemen; \"of the pillars\", that is, of great strength, insolence and tyranny.",
+    "r": "89:7",
+    "q_ar": "إرم القبيلة المعروفة في اليمن ذات العماد أي القوة الشديدة والعتو والتجبر"
+   }
+  ],
+  "lat": 17,
+  "lon": 49,
+  "cert": "khilaf",
+  "where": "Disputed; the best-known view: a name for the tribe of 'Aad in its homeland in the south of the Peninsula; it was also said Damascus, and it was said Alexandria",
+  "flag": "النقطة في ديار عاد بجنوب الجزيرة لأنه قول ابن كثير والسعدي ومن نقلوا عنهم، وهي تقريبية وبعيدة قليلا عن نقطة الأحقاف حتى لا تتطابق. تركت قصة شداد ومدينة الذهب لأنها من القصص التي حذر منها ابن كثير."
+ },
+ {
+  "id": "rihla",
+  "group": "haram",
+  "title": "The journey of winter and summer",
+  "hook": "Two caravans a year, one to Yemen and one to al-Sham, and the road was safe",
+  "verses": [
+   {
+    "ref": "106:1",
+    "quote": "لِإِيلَافِ قُرَيْشٍ"
+   },
+   {
+    "ref": "106:2",
+    "quote": "إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ"
+   },
+   {
+    "ref": "106:3",
+    "quote": "فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ"
+   },
+   {
+    "ref": "106:4",
+    "quote": "الَّذِي أَطْعَمَهُمْ مِنْ جُوعٍ وَآمَنَهُمْ مِنْ خَوْفٍ"
+   }
+  ],
+  "body": "{{106:1|For the accustomed security of the Quraysh}}, {{106:2|Their accustomed security [in] the caravan of winter and summer}}. A short surah, but behind it lies a whole map of Makkah's trade. The Arabic word here, *ilaf*, as al-Zamakhshari explains, comes from saying *alaftu al-makan* when you have grown used to a place and become accustomed to it; so the meaning is that Quraysh had grown used to these two journeys and become accustomed to them. Saheeh International renders it as \"accustomed security\".\n\nWhat are these two journeys? Al-Zamakhshari says: Quraysh had two journeys; in winter they traveled to Yemen, and in summer to al-Sham (Greater Syria), bringing back provisions and trading. And al-Razi mentions that this is the well-known view among the scholars of tafsir (explanation of the Qur'an), and explains the choice of Yemen for winter by Yemen being warmer. And al-Alusi reports from Ibn 'Abbas that the summer journey was to Busra in the land of al-Sham.\n\nAnd Ibn 'Ashur gives more detail: the winter journey went to the land of Abyssinia and then Yemen, reaching the land of Himyar, and the summer journey went to al-Sham, reaching the city of Busra. And he mentions that the one who established these two journeys for them was Hashim ibn 'Abd Manaf.\n\nSo what was the secret of their being safe on such a long road, while the tribes around them raided one another? Al-Zamakhshari answers: they were safe on their two journeys because they were the people of Allah's sanctuary and the guardians of His House, so no one would interfere with them, while other people were snatched away and raided. And al-Sa'di reports from many scholars of tafsir that the opening of the surah is tied to the surah before it, Surah Al-Fil: Allah did what He did to the companions of the elephant for the sake of Quraysh, their safety and the smooth running of their journeys.\n\nThat is why the command came after it: {{106:3|Let them worship the Lord of this House}}, {{106:4|Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear}}. Food and safety, and both from the Lord of this House.\n\nAnd the point on the map is at Makkah because it is the starting point, and from it the two roads set out: one south to Yemen, and one north to al-Sham.",
+  "src": [
+   {
+    "b": "kashshaf",
+    "q": "Quraysh had two journeys: in winter they traveled to Yemen and in summer to al-Sham, bringing back provisions and trading. And on their two journeys they were safe, because they were the people of Allah's sanctuary and the guardians of His House, so no one interfered with them, while other people were snatched away and raided.",
+    "r": "106:2",
+    "q_ar": "وكانت لقريش رحلتان يرحلون في الشتاء إلى اليمن وفي الصيف إلى الشام فيمتارون ويتجرون وكانوا في رحلتيهم آمنين لأنهم أهل حرم الله وولاة بيته فلا يتعرض لهم والناس غيرهم يتخطفون ويغار عليهم"
+   },
+   {
+    "b": "razi",
+    "q": "And it is the well-known view. The scholars of tafsir said: Quraysh had two journeys, a journey in winter to Yemen, because Yemen is warmer, and in summer to al-Sham.",
+    "r": "106:2",
+    "q_ar": "وهو المشهور قال المفسرون كانت لقريش رحلتان رحلة بالشتاء إلى اليمن لأن اليمن أدفأ وبالصيف إلى الشأم"
+   },
+   {
+    "b": "alusi",
+    "q": "A journey in winter to Yemen, and a journey in summer to Busra in the land of al-Sham, as was related from Ibn 'Abbas.",
+    "r": "106:2",
+    "q_ar": "رحلة في الشتاء إلى اليمن ورحلة في الصيف إلى بصرى من أرض الشام كما روي عن ابن عباس"
+   },
+   {
+    "b": "tanwir",
+    "q": "One of them in winter, to the land of Abyssinia and then Yemen, by which they reached the land of Himyar; and the other in summer, to al-Sham, by which they reached the city of Busra in the land of al-Sham. And the one who established these two journeys for them was Hashim ibn 'Abd Manaf.",
+    "r": "106:2",
+    "q_ar": "إحداهما في الشتاء إلى بلاد الحبشة ثم اليمن يبلغون بها بلاد حمير والأخرى في الصيف إلى الشام يبلغون بها مدينة بصرى من بلاد الشام وكان الذين سن لهم هاتين الرحلتين هاشم بن عبد مناف"
+   },
+   {
+    "b": "saadi",
+    "q": "Many scholars of tafsir said the preposition phrase is connected to the surah before it, that is: We did what We did to the companions of the elephant for the sake of Quraysh, their safety, the soundness of their interests and the smooth running of their journey.",
+    "r": "106:1",
+    "q_ar": "قال كثير من المفسرين إن الجار والمجرور متعلق بالسورة التي قبلها أي فعلنا ما فعلنا بأصحاب الفيل لأجل قريش وأمنهم واستقامة مصالحهم وانتظام رحلتهم"
+   }
+  ],
+  "lat": 21.47,
+  "lon": 39.84,
+  "cert": "taqribi",
+  "where": "It starts from Makkah: in winter south to Yemen, and in summer north to al-Sham"
+ }
+]

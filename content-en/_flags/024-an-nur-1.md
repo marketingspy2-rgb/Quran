@@ -1,0 +1,13 @@
+- [ruling] 24:2: a hundred lashes for the unmarried (*bikr*); al-Sa'di: for the previously married (*thayyib*) "the authentic, well-known Sunnah has shown that his hadd is stoning": translated faithfully, no softening.
+- [ruling] The Arabic's own clarification that hudud are carried out only by the legitimate authority and the courts after proof under strict Shari'ah conditions (with its editorial note): translated as is.
+- [ruling] "do not be taken by pity": al-Sa'di "real mercy toward him is in carrying out the punishment"; the doctor/injection analogy kept.
+- [ruling] public witnessing of the punishment "so that disgrace and deterrence come about": translated.
+- [ruling] 24:3: al-Sa'di: marrying a man or woman who commits zina is forbidden until they repent; the Arabic's note on fiqh details kept.
+- [ruling] 24:4-5: qadhf: four upright male witnesses testifying explicitly; eighty lashes, testimony never accepted, "defiantly disobedient"; *muhsanat* "free chaste women, and likewise men"; qadhf a major sin; repentance = the accuser declares himself a liar "even if he is certain it happened": translated literally.
+- [ruling] 24:6-9 li'an: four testimonies + fifth (curse for him, wrath for her); separation "forever"; the Arabic's sentence "view of the majority, there is a sahih hadith, and a fiqh difference" kept; grading term glossed.
+- [attribute] "the curse of Allah", "the wrath of Allah" (24:7, 24:9): Saheeh wording kept; "wrath/anger" not interpreted.
+- [arabic] 24:10: the omitted answer of *lawla*; I added a short bracketed sentence that Saheeh marks the omission with "...".
+- [arabic] *yarmuna* "accuse", literally "throw at": added the literal sense briefly.
+- [other] 24:2 token keeps Saheeh's "[unmarried]" brackets, which match al-Sa'di's explanation.
+- [other] Modern example (WhatsApp, Twitter) kept as in the Arabic.
+- [other] Unmarked 24:35 made a token.

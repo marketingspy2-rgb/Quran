@@ -1,0 +1,18 @@
+- [other] whole part: the prep marked no ayahs at all (empty "saheeh", no ⟨VERSE⟩ marks), although every body quotes many ayahs without tashkeel in «». All were looked up and written as {{s:a|...}} tokens, including 26.body's near-quote of 20:18 and the ayah-quoting titles 29, 39, 40, 41.
+- [arabic] 26.body: *hayyah*, *thu'ban*, *jann* all distinguished in prose; Saheeh renders both *hayyah* and *jann* as "snake" and *thu'ban* as "serpent".
+- [ruling] 27.body: David's and Solomon's rulings on the sheep and al-Sa'di's point that a judge who errs after *ijtihad* is not blamed, translated faithfully.
+- [source] 27.body, 27.src.4.q: Ibn Kathir's warning that the story told by the scholars of tafsir here is mostly from the *Isra'iliyyat*; kept, and the story itself is not told (as in the Arabic). "the infallible one" glossed as the Prophet.
+- [aqidah] 28.body: the mountains and birds glorifying with David; "how exactly the birds glorified, Allah knows best" kept.
+- [term] 29.body: *sha'a'ir* "symbols", *taqwa* "piety" (Saheeh 22:37), *qani'* / *mu'tarr* "the needy / the beggar" per al-Sa'di.
+- [ruling] 29.body, 29.src.3.q: eating from one's own sacrifice; Ibn 'Ashur's point that it cancels a Jahiliyyah prohibition translated as given.
+- [attribute] 29.body: "Allah is free of need; nothing of their meat and blood reaches Him" translated literally.
+- [other] 30.body: the two views on "the pursuer and pursued" (22:73) kept with their attributions; Ibn Jarir rendered as al-Tabari.
+- [aqidah] 31.body: how the ant knew Solomon's name (meaning-only report vs. created knowledge as a miracle): both views of Ibn 'Ashur kept.
+- [source] 32.body: the report of the hoopoe as a water-finder (Ibn Kathir from Ibn 'Abbas) kept together with al-Sa'di's strong rejection and al-Alusi's doubt.
+- [arabic] 35.body, 35.src.1.q: *dabbat al-ard* "a creature of the earth" = termite; added a short note that *ard* also means "eating away wood", since the naming point otherwise does not carry into English.
+- [source] 35.body: the termite "one year" report rendered as "in some books there is a report", with al-Alusi's comment that it is guesswork.
+- [aqidah] 36.body: the one to be sacrificed: al-Sa'di and Ibn 'Ashur say Ishmael; Ibn 'Ashur's point that the Qur'an left him unnamed on purpose kept. Reports of a white horned ram / from Paradise kept as "reports we don't state with certainty".
+- [arabic] 37.body: Saheeh 38:32 supplies "the sun" (the Arabic only says "it disappeared behind the curtain"), and 38:33 renders *mas-han* ("wiping") as "striking". Both tokens kept as Saheeh, with a prose note on the literal Arabic, because the paragraph gives two views (hamstringing / wiping with the hand) and Saheeh's wording sides with the first. Reviewer may want to check this.
+- [aqidah] 38.body: Resurrection-day pictures (locusts, moths); "this is from the unseen; we believe it as the Qur'an described it" kept.
+- [other] 41.body: 'Ali's view (camels) vs. Ibn 'Abbas's (horses) with all attributions; 'Ali given "(may Allah be pleased with him)" as in the Arabic.
+- [term] 41.body: *kanud* = Saheeh "ungrateful"; al-Sa'di's gloss "withholds the good he owes his Lord" given in prose.

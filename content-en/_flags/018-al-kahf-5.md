@@ -1,0 +1,12 @@
+- [arabic] "about him a report" (18:83): the point rests on *minhu* ("of him", i.e. part of his story); kept the token and explained.
+- [arabic] *sabab* (18:84-85, 89, 92): Saheeh "a way"; the commentary reads it as "means/causes"; explained in prose.
+- [arabic] "two mountains" (18:93): *al-saddayn* is literally "the two barriers"; explained, then al-Sa'di's "two barriers, which were mountain ranges".
+- [arabic] *istaa'u* / *istata'u* (18:97): Saheeh "unable ... nor were they able" hides the difference; explained in prose with the Arabic script once. The Arabic itself marks the point as an editorial note.
+- [arabic] *wazna* (18:105): literally "weight", Saheeh "importance"; explained so al-Sa'di's point about the weighing of deeds holds.
+- [arabic] *nuzul* (18:102, 107): explained as hospitality prepared for a guest, for Saheeh's "lodging".
+- [attribute] al-Sa'di's quote "the enjoyment of seeing His noble Face" and "purely for the Face of Allah the Exalted": rendered literally.
+- [aqidah] "I am not a god, and I have no share in the dominion, and no knowledge of the unseen" (al-Sa'di on 18:110): rendered faithfully.
+- [hadith] "Today an opening like this has been made in the barrier of Gog and Magog" (the two Sahihs, via Ibn Kathir): translated by meaning; "حلق بأصابعه" rendered "he made a ring with his fingers".
+- [other] Identity of Dhul-Qarnayn and Alexander of Macedon: kept the Arabic's caution and editorial note.
+- [other] The four-trials scheme and the juz' threads are editorial reflections, marked so in the Arabic; kept.
+- [term] *Isra'iliyyat* glossed as "the reports taken from the People of the Book"; *fitnah* as "trial"; juz' glossed once.

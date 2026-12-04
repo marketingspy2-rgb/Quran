@@ -1,0 +1,7 @@
+- [arabic] paragraph 11 (*qutila*, literally "is killed"): Saheeh renders "Cursed is man"; the Arabic's point "it doesn't mean he was killed" is kept by giving the literal meaning in prose.
+- [arabic] paragraph 61 (*yughnihi* and *istaghna*, same root): Saheeh's "adequate for him" and "thinks himself without need" hide the shared root, so I explained it in one sentence ("literally ... keeps him occupied enough to need nothing else"). Reviewer: check the gloss.
+- [hadith] paragraph 59 ("barefoot, naked, uncircumcised", al-Bukhari 6527, Muslim 2859): our translation; 'A'ishah's question rendered "men and women looking at one another?". The Arabic has no رضي الله عنها here, none added.
+- [other] paragraph 41 ('Umar and the *abb*, "this is overburdening yourself", التكلف): the sources say narrated by Ibn Jarir and needs checking; "Ibn Jarir" rendered al-Tabari per the brief. The lesson "what you don't know, don't speak about from your own opinion" kept as is.
+- [aqidah] paragraph 21 ("even after you die, Allah honors you. You aren't thrown away like the other animals"): translated literally.
+- [other] paragraphs 7 and 73: «يسعى وهو يخشى» (three words) given as a Saheeh token for 80:8-9.
+- [other] paragraph 17 (al-Sa'di's «ماء مهين»): echoes 77:20; kept inside his quote with Saheeh's wording "a disdained liquid", no token.

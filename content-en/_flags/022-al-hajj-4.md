@@ -1,0 +1,8 @@
+- [ruling] 22:60 retaliation with the like: the Arabic's bracketed note (retribution for blood and wounds goes through the courts and those in authority, not by one's own hand) kept as a bracketed note.
+- [ruling] "Hardship brings about ease" with examples (praying sitting, shortening prayer on travel, tayammum): translated as is; tayammum glossed.
+- [term] *jihad* (22:78): Saheeh "strive"; kept *jihad* in prose with al-Sa'di's wide definition (including fighting) translated in full.
+- [term] *taqwa*: "God-consciousness (*taqwa*)"; "اتق ربك" rendered "Be mindful of your Lord".
+- [attribute] al-Sa'di on Hearing ("hears the clamor of voices in all languages") and Seeing ("the creeping of the black ant beneath the solid rock on the dark night"), and al-Latif: translated literally.
+- [arabic] "يا أيها الناس" is the same in 22:1 and 22:73 but Saheeh has "O mankind" / "O people": one clause added in the beginning/end section.
+- [other] Carrion argument of Quraysh ("you eat what you killed and not what Allah killed"): translated in quotes, "carrion" glossed.
+- [other] Unmarked ayahs made tokens: 22:46, 22:1, 21:103, 21:104, 21:1.

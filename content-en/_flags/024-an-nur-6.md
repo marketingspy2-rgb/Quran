@@ -1,0 +1,12 @@
+- [ruling] 24:58: slaves and pre-pubescent children ask permission at three times only; "those whom your right hands possess" glossed as "the male and female slaves that existed in that time", as the Arabic does.
+- [ruling] The Arabic's own ruling on today's domestic workers and drivers: free, not slaves; an adult among them asks permission at all times and "the rulings of hijab and khalwah apply to him". Translated faithfully; hijab and khalwah glossed briefly.
+- [ruling] 24:59: children who reach puberty ask permission at all times.
+- [ruling] 24:60: older women (*al-qawa'id*) may lighten their hijab; al-Sa'di: "may uncover their faces", condition "not displaying adornment", covering is better. Translated literally; the Arabic's editorial note on this view kept.
+- [ruling] 24:61: eating from relatives' and a friend's houses without permission, based on custom; "if you know one of them wouldn't be pleased, eating is not permitted"; the fiqh principle "custom and habit narrow down (takhsis) the general meaning of words": rendered "narrow down the general meaning of words" for مخصص للألفاظ.
+- [ruling] eating together is better (al-Sa'di).
+- [ruling] greeting when entering an empty house: "Peace be upon us and upon the righteous servants of Allah" (Mujahid and Qatadah via Ibn Kathir): translated, no ayah token (not an ayah).
+- [ruling] 24:62-63: not leaving a "matter of common interest" ("jihad and consultation") without permission; not addressing the Prophet as "O Muhammad" but "O Messenger of Allah": translated as is.
+- [arabic] 24:61 *'ala anfusikum* "upon yourselves" vs Saheeh "upon each other", and 24:12 *bi-anfusihim* "of themselves" vs Saheeh "of one another": the point depends on the literal wording; explained with the "Saheeh renders it as" pattern.
+- [arabic] *'awrat* (24:58, "times of privacy"): one bracketed sentence added explaining the word means things to be kept covered.
+- [term] fitnah (24:63) left as Saheeh has it.
+- [other] Unmarked ayahs made tokens: 24:12, 24:53, 24:1, 24:51, 23:1, 23:5, and the repeated "Thus does Allah make clear to you the verses" (24:58).

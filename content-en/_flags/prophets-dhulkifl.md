@@ -1,0 +1,4 @@
+- [aqidah] paragraphs on "was he a prophet?" : the three positions (prophet: Ibn Kathir from the context, al-Sa'di, Ibn 'Ashur; a righteous man: Abu Musa al-Ash'ari via al-Tabari; withholding: Ibn Jarir) translated as given, with no preference beyond the Arabic's own "we follow the apparent meaning of the context".
+- [arabic] 37:102 : Ishmael's "of the steadfast" is *min al-sabirin*, the same word as "of the patient" in 21:85; Saheeh renders the two differently, so one bracketed sentence explains it. Tokens unchanged.
+- [arabic] the title *Dhul-Kifl* / *Dhun-Nun* : explained *dhu/dha/dhi* and the root *k-f-l* (guarantee, *kafil*); Saheeh renders *dha al-nun* in 21:87 as "the man of the fish".
+- [source] the long report from Mujahid and the Musnad hadith of "al-Kifl" are only pointed to, as in the Arabic, not told.

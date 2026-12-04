@@ -1,0 +1,10 @@
+- [aqidah] al-Sa'di on the prophets: "their laughter does not go beyond a smile" («وأن لا يبلغ بهم الضحك إلا إلى التبسم»): translated as is; the Arabic's «عليهم الصلاة والسلام» rendered "(blessings and peace be upon them)".
+- [other] the hoopoe seeing water under the ground: the Arabic says it is narrated from Ibn 'Abbas and others, and al-Sa'di rejects it ("there is no evidence pointing to it") and calls such stories passed on "from the Children of Israel". Translated faithfully; no source line in the Arabic names where Ibn 'Abbas's report is from.
+- [other] al-Sa'di's rule for weighing views from other than the Prophet ﷺ against the Qur'an: translated faithfully, including "in wording and meaning, or in wording, or in meaning".
+- [aqidah] 27:25-26 and al-Sa'di on Allah knowing "the hidden, concealed thing... the secrets of the hearts": translated literally.
+- [attribute] "Lord of the Great Throne" vs Bilqis's "great throne": the Arabic says "Allah is the Lord of the true Great Throne"; rendered "Allah is the Lord of the truly Great Throne".
+- [term] *tawhid*: glossed "worshipping Allah alone"; Ibn 'Abbas's «موحدين» rendered "believing in the oneness of Allah"; Saheeh 27:31 "in submission [as Muslims]".
+- [arabic] *'uluw* "haughtiness": the Arabic links «علوا» (27:14), «علا» (28:4), «علوا» (28:83) and «ألا تعلوا» (27:31) as one word; Saheeh renders them "haughtiness", "exalted himself", "exaltedness", "Be not haughty". Explained with "literally 'being high'".
+- [other] "the word that runs through the whole twentieth juz": kept, refers to the app's series structure. "Qarun exalted himself and the earth swallowed him" for «قارون علا وانخسف».
+- [ruling] al-Sa'di: "it is recommended to begin letters with the full basmalah": translated as is, basmalah glossed with the Saheeh wording of 27:30.
+- [other] "Bilqis" is named in the Arabic though not in the Qur'an; kept, with "the queen of Sheba" added at first mention.

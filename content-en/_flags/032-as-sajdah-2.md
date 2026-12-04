@@ -1,0 +1,10 @@
+- [arabic] 32:16 *tatajafa junubuhum 'an al-madaji'*: the Arabic explains each word ("sides draw away from beds"), but Saheeh renders "They arise from [their] beds"; token kept exact, literal meaning given in prose with the note on Saheeh's rendering.
+- [arabic] 32:21 *yarji'un*: Saheeh "perhaps they will repent"; the story's point is "return / come back"; literal meaning added in prose.
+- [arabic] 32:19 *nuzul* (Saheeh "accommodation") explained as hospitality for a guest, as the Arabic does; *al-fath* (Saheeh "conquest") given one short bracketed gloss (opening / judgment) since the Arabic paraphrases it as the day Allah judges between them.
+- [attribute] "Allah is the Host" (Paradise as a guest house) kept as in the Arabic.
+- [aqidah] punishment of the grave proven by 32:21 (al-Sa'di) and the views of the Salaf on "the nearer punishment": translated as is with the editorial note.
+- [aqidah] al-Bukhari report that the hypocrite's "back will become a single plate" on the Day of Resurrection: translated literally.
+- [hadith] hadith of Mu'adh (Ahmad, al-Tirmidhi "hasan sahih", glossed); the hadith qudsi "what no eye has seen" (al-Bukhari, Muslim; "hadith qudsi" glossed); "No fatigue or illness befalls a Muslim..." (al-Bukhari), ellipsis kept.
+- [ruling] "This is the ayah of prostration. When you read it, you prostrate": kept as in the Arabic.
+- [term] *taqwa* in al-Sa'di's "the best outcome belongs to taqwa"; *a'immah* "leaders".
+- [other] the editorial note's link of "hanging their heads" vs "fall down in prostration" kept. Unmarked quotes made into tokens: 32:12 (three times), 32:9, 32:2, 32:7, 32:17 inside Abu Hurayrah's words, 33:70, 31:34, 31:12, 31:17.

@@ -1,0 +1,10 @@
+- [attribute] "But I am planning a plan" (86:16) and al-Sa'di's "Allah plans 'to make the truth prevail'... 'the Strong, the All-Knowing in His planning'": الكيد attributed to Allah rendered literally as Saheeh does ("planning"), no interpretation added.
+- [ruling] "we are not allowed to swear by anything except Allah... Allah... may swear by whatever He wills of His creation" (Ibn 'Uthaymeen): translated as given.
+- [aqidah] "an angel has been assigned to it, a watcher" and "a guardian who protects it from harm": the two meanings of the guardian, translated literally.
+- [aqidah] *al-tara'ib*, "the woman's chest, or... all of it is from the man... perhaps this is more likely": translated as given.
+- [hadith] Khalid al-'Adwani in Ta'if (Ahmad 4/335): our translation of "فوعيتها في الجاهلية ثم قرأتها في الإسلام"; the chain remark from al-Haythami kept in Sources ("رجاله ثقات" rendered "its narrators are trustworthy"). *Jahiliyyah* glossed.
+- [hadith] "disliked a man coming to his family *turuqan*" (al-Bukhari 5243, Muslim 715): our translation; "authentic hadith" for حديث صحيح.
+- [hadith] Abu Hurayrah, Al-Buruj and At-Tariq in 'Isha' (Ahmad): grading needs confirming, kept.
+- [arabic] "*mahfuz* 'preserved' and *hafiz* 'protector'": al-Biqa'i's link (محفوظ / حافظ) is lost in Saheeh's "Preserved Slate" vs "protector"; added one sentence on the shared root.
+- [arabic] *al-tariq* and *turuqan*: the hadith's point depends on the root طرق (coming at night); transliterated so the link shows.
+- [other] Ibn 'Uthaymeen's "صلى الله عليه وعلى آله وسلم" rendered "(may Allah's blessings and peace be upon him and his family)".

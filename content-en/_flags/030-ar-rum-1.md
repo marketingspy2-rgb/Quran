@@ -1,0 +1,8 @@
+- [term] *al-Rum*: prose says "the Romans" (surah list: Ar-Rum, The Romans) while Saheeh 30:2 has "the Byzantines"; one bracketed sentence says so. Same choice used in Ar-Rum 2 and 3.
+- [arabic] 30:4 *bid'*: Saheeh already renders "within three to nine years"; prose gives the Arabic "within a few years" and explains, so the wager story (five years, "less than ten") still makes sense.
+- [arabic] 30:18 *'ashiyyan*: Saheeh "at night", while the five-prayer reading assigns it to 'Asr; prose says "'Asr in *'ashiyyan*, which Saheeh International renders 'at night'". Editorial note kept.
+- [hadith] Abu Bakr's wager (Ibn 'Abbas; Ahmad, al-Tirmidhi "hasan gharib", glossed), the editorial note that it was before gambling was forbidden kept; Abu Sa'id's report on the day of Badr.
+- [aqidah] al-Sa'di on means and "decree and predestination (*al-qada' wa al-qadar*)", "some evil is lighter than other evil" (both sides disbelievers) translated as is.
+- [source] the king of Persia "Sabur" in Ibn Kathir vs Khusraw Parviz: editorial note kept, "(Kisra Abarwiz)" added as the Arabic form.
+- [other] al-Sa'di "about a hundred years ago" on atoms, electricity and vehicles translated literally. "Certainty that becomes leadership (إمامة)" tied in prose to As-Sajdah 32:24 in a few words.
+- [other] Unmarked ayah tokens added: 32:24, 31:4, 30:21 (preview). Bold الم made a 30:1 token.

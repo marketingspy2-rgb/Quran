@@ -1,0 +1,9 @@
+- [ruling] 45:14 forgiving those who harm you, "This was at the beginning of Islam" and the later prescription of fighting (Ibn Kathir from Ibn 'Abbas and Qatadah) : translated faithfully; the Arabic's own editorial note on abrogation kept in brackets.
+- [hadith] Tamim al-Dari repeating 45:21 all night (al-Tabarani via Ibn Kathir) : translated as "he stood one night until morning came, repeating this ayah"; the Arabic's note that the chain needs verifying kept.
+- [arabic] 45:18 *shari'ah* : Saheeh renders "an ordained way"; added one sentence linking the surah's second name to that Saheeh wording; the Arabic's own unsourced note that the root meaning is "the path down to water" kept with its "needs review".
+- [arabic] *hawa* (desire) : the Arabic's key word; Saheeh renders *ahwa'* in 45:18 as "inclinations", so I added that "inclinations" translates the plural of *hawa*.
+- [arabic] 45:20 *basa'ir* : Saheeh "enlightenment"; explained in prose as the plural of *basirah*, inner sight.
+- [arabic] 45:11 "This is guidance" called "two words" : true of the Arabic only; rendered "Just two words in Arabic".
+- [term] *taqwa* in al-Sa'di's quote under 45:19 : kept *taqwa* with the gloss "mindfulness of Allah".
+- [aqidah] *dahriyyun* (those who say only time destroys) : transliterated and explained as in the Arabic.
+- [other] "*juz'* twenty-five" : added a short gloss that the Qur'an is divided into thirty parts.

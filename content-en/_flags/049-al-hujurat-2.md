@@ -1,0 +1,9 @@
+- [arabic] 49:11 *wa la talmizu anfusakum* : Saheeh "do not insult one another"; the Arabic's point rests on "yourselves", so I added the literal "do not find fault with yourselves" with the Saheeh-renders pattern.
+- [arabic] 49:14 *lamma* vs *lam* : explained as "not yet" vs "not"; Saheeh's "has not yet entered" already matches.
+- [arabic] 49:11 "the name of disobedience" : prose says the name becomes *fasiq* ("defiantly disobedient"); please check that this gloss is acceptable.
+- [aqidah] 49:14 Islam vs faith (iman) : translated as the Arabic presents it ("when the two are mentioned together..."); Ibn Kathir's view that these bedouins were Muslims, not hypocrites, kept. The Arabic flags this itself.
+- [hadith] "What is backbiting?" (Muslim, in Abu Dawud's wording), 'A'ishah about Safiyyah (Abu Dawud, al-Albani sahih), the Ascension hadith of nails of copper (Abu Dawud and Ahmad, al-Albani sahih), "Beware of assumption" (al-Bukhari and Muslim), "Allah does not look at your forms" (Muslim) : meanings translated, gradings kept as in the Arabic. 'A'ishah's remark is rendered "meaning that she was short", as the Arabic says.
+- [hadith] Abu Jabirah ibn al-Dahhak on nicknames : translated as reported by Ibn Kathir.
+- [term] *taqwa* : rendered "righteousness" in prose to match Saheeh 49:13 "the most righteous".
+- [other] "a nice nickname the person likes is fine" : al-Sa'di's ruling-like line translated as is.
+- [other] the "six ills" order and the link to arrogance are the Arabic's own editorial note (needs review), kept. The school-nickname examples ("Lanky", "Pot-belly") localise the Arabic «الطويل» and «أبو كرش».

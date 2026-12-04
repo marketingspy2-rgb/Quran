@@ -1,0 +1,9 @@
+- [hadith] paragraph 3 (the hadith of 'Uqbah in al-Nasa'i): «لن تقرأ شيئًا أبلغ عند الله من قل أعوذ برب الفلق» rendered "You will not recite anything more far-reaching with Allah than" + the Saheeh token for 113:1; «أبلغ» could also be "more effective/more eloquent". The source line already says the grading needs confirming.
+- [hadith] paragraph 7 ("We seek refuge in Allah from the evils of our own selves"): the opening sermon formula, translated in quotes.
+- [hadith] paragraph 9 (the moon and 'A'ishah): paraphrased in the Arabic without quote marks; rendered as reported speech with the ayah phrase "darkness when it settles" in Saheeh wording.
+- [aqidah] paragraph 10 ("magic has a reality, it isn't a myth"): al-Sa'di's statement translated as is.
+- [aqidah] paragraph 13 ("the evil eye only comes from an envious person"): al-Sa'di, translated as is.
+- [term] paragraph 12 (*ghibtah*): kept transliterated and explained as wishing for the same blessing without wanting it taken away; no clean English word.
+- [term] paragraph 16 (*adhkar*, the Sunnah): transliterated with a short explanation.
+- [arabic] paragraph 5 (*al-falaq* from *falaqa*, to split): the root point does not carry into "daybreak"; explained in English.
+- [arabic] paragraph 11 (feminine *al-naffathat*): English "blowers" has no gender; the feminine form is named and explained.

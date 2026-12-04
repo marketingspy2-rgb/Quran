@@ -1,0 +1,55 @@
+{
+ "s": 91,
+ "line": "A story about a soul with two roads",
+ "about": "Fifteen ayahs: seven oaths by the universe, that whoever purifies his soul succeeds and whoever buries it in sins fails. And an example: Thamud and the she-camel.",
+ "hook": {
+  "q": "Why do you feel that lying is wrong, even if no one taught you and no one saw you?",
+  "tip": "Let them think. They'll say: my conscience, my heart. Say: today's surah calls this by its name, and says it was Allah who inspired it in you."
+ },
+ "story": {
+  "text": [
+   "Allah swears by the sun and the moon, the day and the night, the sky and the earth. And after all of this vast universe, He swears by your own soul.",
+   "About what? Whoever purifies his soul succeeds, and whoever buries it in sins fails. And an example: the people of Thamud. One of them hamstrung the she-camel Allah had given them, and the rest were pleased with it, so Allah destroyed them all."
+  ],
+  "moment": "It is the thing without which the body would be nothing but a statue with no use in it.",
+  "momentNote": "Al-Sa'di's words about the soul.",
+  "tip": "Have them count the oaths on their fingers as you read: the sun, the moon, the day, the night, the sky, the earth, the soul. Seven. Then ask: what answer deserves all these oaths?"
+ },
+ "ayat": [1, 15],
+ "words": [
+  { "w": "وضحاها", "a": 1, "m": "its light and the benefit that comes from it", "ex": "The sun and its light." },
+  { "w": "طحاها", "a": 6, "m": "He stretched it out and made it wide", "ex": "So that you can walk on it and live." },
+  { "w": "فألهمها", "a": 8, "m": "He made clear to it good and evil", "ex": "The words of Ibn 'Abbas." },
+  { "w": "زكاها", "a": 9, "m": "He purified his soul of sins, cleansed it of faults, and raised it up through obedience to Allah", "ex": "Cleaning it, not praising it." },
+  { "w": "دساها", "a": 10, "m": "he has lost who hid his soul away in sins", "ex": "From dass: like when you bury something under the dirt." },
+  { "w": "فدمدم", "a": 14, "m": "He destroyed them, and covered them all with His punishment", "ex": "Not one of them was spared." }
+ ],
+ "wordsSrc": "al-Sa'di, Ibn Kathir and al-Tafsir al-Muyassar, as in the surah's story",
+ "latifa": {
+  "t": "One man hamstrung the camel, so why \"they hamstrung her\"?",
+  "body": "The one who hamstrung the she-camel was a single man, whom the Prophet ﷺ described as a fierce, powerful man, well protected among his clan. But the ayah says {{91:14|they denied him and hamstrung her}}: all of them. Al-Sa'di says they agreed on it and ordered him, and he obeyed them.",
+  "ask": "What does this teach us about someone who keeps quiet and is pleased with a wrong?",
+  "answer": "The one who was pleased, the one who encouraged it, and the one who kept quiet while approving are all partners in the wrong, even if they didn't do it with their own hands.",
+  "src": "al-Sa'di, and al-Bukhari and Muslim"
+ },
+ "discuss": {
+  "q": "Another ayah says {{53:32|So do not claim yourselves to be pure}}, and here {{91:9|He has succeeded who purifies it}}. How do we bring the two together?",
+  "reveal": "Ibn 'Uthaymeen makes it clear: purifying here means cleaning your soul of shirk and the stains of sins. What's forbidden there is praising yourself. One is action, the other is talk.",
+  "kbar": "A question for adults: the Prophet ﷺ used to pray: «O Allah, give my soul its righteousness, and purify it, for You are the best of those who purify it». Why do we ask Allah even for the purifying?",
+  "src": "Ibn 'Uthaymeen, and Sahih Muslim"
+ },
+ "events": ["Seven oaths: from the sun to the soul", "Allah inspired the soul with its wickedness and its righteousness", "He has succeeded who purifies it, and failed who buries it", "Thamud deny, and the most wretched of them is sent forth", "Salih says: the she-camel of Allah and her drink", "They hamstring her, and their Lord brings down destruction on them"],
+ "close": {
+  "say": "Near the start of the surah: {{91:7|And [by] the soul and He who proportioned it}}: Allah shaped the soul and made it complete. And it ended with {{91:14|made it equal [upon all of them]}}: He levelled Thamud to the ground. In Arabic both are the same word, sawwaha.",
+  "why": "Ibn 'Ashur calls this a perfect wordplay. The same word: once for building, once for tearing down. And all the difference between them is in the middle: did you purify, or did you bury?",
+  "ask": "What are you burying in your soul that you know is putting out its light?"
+ },
+ "qs": [
+  { "f": "fh", "q": "How many things does Allah swear by at the start of the surah?", "o": ["Three", "Five", "Seven", "Ten"], "a": 2, "why": "The sun, the moon, the day, the night, the sky, the earth, the soul." },
+  { "f": "fh", "q": "\"Dassaha\" means?", "o": ["He made it big", "He hid it away in sins", "He cleaned it", "He praised it"], "a": 1, "why": "Al-Muyassar: he hid his soul away in sins." },
+  { "f": "fh", "q": "Who was the prophet of the people of Thamud?", "o": ["Hud", "Salih", "Shu'ayb", "Lot (Lut)"], "a": 1, "why": "{{91:13|And the messenger of Allah [Salih] said to them, \"[Do not harm] the she-camel of Allah or [prevent her from] her drink}}." },
+  { "f": "fh", "q": "How was the water shared between the she-camel and Thamud?", "o": ["Every day together", "A day for her and a day for them", "A week each", "There was no sharing"], "a": 1, "why": "Al-Muyassar: she has a day to drink, and you have a known day to drink." },
+  { "f": "td", "q": "Why does it say \"they hamstrung her\", in the plural, when one man did it?", "o": ["A mistake in the telling", "Because they agreed and ordered him, so they were all pleased", "Because they were all with him with knives", "For the rhyme"], "a": 1, "why": "Al-Sa'di." }
+ ],
+ "srcs": ["al-Sa'di", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "Ibn 'Uthaymeen", "al-Tafsir al-Muyassar", "Ibn Kathir", "Sahih Muslim (2722)", "al-Bukhari (4942) and Muslim (2855)", "al-Biqa'i, Nazm al-Durar"]
+}

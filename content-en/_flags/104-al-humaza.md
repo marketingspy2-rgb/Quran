@@ -1,0 +1,8 @@
+- [arabic] paragraphs 7 to 9 (*humazah* vs *lumazah*): Saheeh's "scorner and mocker" does not carry al-Sa'di's distinction (gestures vs words); kept both words transliterated and explained.
+- [arabic] paragraphs 9 and 19 (the pattern *fu'alah*, *duhakah*, and *humazah / lumazah / hutamah* sharing one pattern): the sound-match is lost in English ("scorner, mocker, Crusher"); explained with transliteration.
+- [term] paragraph 7 (*ta'sis*): rendered "establishing a new meaning".
+- [aqidah] paragraph 13 (al-Sa'di: "stinginess cuts lives short and ruins homes, and that righteousness lengthens life"): translated as is.
+- [aqidah] paragraphs 21 to 24 (the Fire reaching the hearts, "the fire of Allah", the columns): translated literally from al-Sa'di and Ibn 'Uthaymeen.
+- [arabic] paragraph 26 (al-Biqa'i: «الذي ألهاه التكاثر»): an echo of Surah At-Takathur (102:1) inside a scholar's quote; rendered "the ones whom competing in increase distracted" without a token since it is al-Biqa'i's sentence, not a direct ayah quote.
+- [hadith] paragraph 3 (the report that it came down about leading men of Quraysh): marked "it is narrated"; kept.
+- [other] paragraph 2: «في مجلسه» rendered "in his *majlis*, the room where people sit together".

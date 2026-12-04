@@ -1,0 +1,10 @@
+- [aqidah] "everyone on earth today ... is from his line" (37:77, al-Sa'di): translated as is, with the Arabic's editorial note that the point is disputed in its details.
+- [hadith] "Abraham (peace be upon him) never lied except three lies" (al-Bukhari and Muslim), and Ibn Kathir's explanation that it is called a lie only loosely (*ma'arid*, indirect speech): translated faithfully; the Arabic's editorial note on the views about "I am ill" and "a look at the stars" kept.
+- [arabic] 37:97 *bunyan*: the story's contrast "tall building / the lowest" depends on *bunyan* ("building") and *al-asfalin* ("the lowest"); Saheeh has "furnace" and "the most debased", so both literal meanings are explained in prose with the tokens unchanged.
+- [arabic] 37:110 vs 37:80/105: the Arabic drops *inna* in 37:110 but Saheeh's English is identical; I added one sentence saying so. The point is marked in the Arabic as the writer's own reflection.
+- [aqidah] the identity of the one to be sacrificed (Ishmael, following Ibn Kathir and al-Sa'di; Ibn Kathir's remark that the Isaac view came from "the rabbis of the People of the Book"): translated as is, editorial note kept.
+- [term] *khullah* / *khalil* ("intimate friendship", "intimate friend of the Most Merciful") and *halim* ("forbearing"): short glosses.
+- [term] *al-mukhlasin* in 37:40 (Saheeh "the chosen servants"): the story reads it as "the sincere ones, purified for Allah"; one short gloss added after the token.
+- [term] "the thread of this juz': the *awwab*": rendered "the one who keeps turning back to his Lord", with a gloss for juz'.
+- [other] uncited quotes without tashkeel made into tokens: 54:10, 26:88-89, 11:71, 37:40, and many phrases of 37:75-113 discussed in «».
+- [other] al-Sa'di's phrase "فلم يزدهم دعاؤه إلا فرارا" echoes 71:6 but is not its exact wording, so it was translated as al-Sa'di's words, not as a token.

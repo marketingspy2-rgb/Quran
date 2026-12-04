@@ -1,0 +1,10 @@
+- [other] Saheeh data for 18:71, 18:74 and 18:77 has "al-Khidh r" (sic) unbracketed inside the ayah. To avoid showing the typo, each such quote is split into two tokens with "al-Khidr" in plain prose between them. Tokens of 18:72, 75, 78 start after "[Al-Khidh r] said". Please check the data source and whether this display is acceptable.
+- [hadith] Ubayy ibn Ka'b's hadith in al-Bukhari (Moses' sermon, "I have a servant at the junction of the two seas", the fish in the basket, "The first one, from Moses, was forgetfulness", the sparrow, "We wish that Moses had been patient"): translated by meaning.
+- [aqidah] "So Allah reproached him" (عتب الله عليه): rendered literally.
+- [aqidah] al-Khidr a righteous servant, not a prophet (al-Sa'di), with the Arabic's editorial note that many scholars held he was a prophet. Kept both.
+- [aqidah] Paragraph "And pay attention here. This is not something anyone can do": no revelation after the Prophet, no one knows the unseen but Allah, claiming al-Khidr-like knowledge to break the Shari'ah is false. Rendered faithfully; the Arabic marks it as needing precise wording.
+- [ruling] al-Sa'di's rule on destroying part of someone's property to save the rest (fire, flood), and "the greater evil is warded off by the lesser". Rendered faithfully.
+- [arabic] *rushd* (18:66, 18:10, 18:24): Saheeh renders it "sound judgement", "right guidance", "right conduct"; explained that it is the same Arabic word.
+- [arabic] "Did I not say" (18:72) / "Did I not tell you" (18:75): the added *laka* ("to you") is visible in Saheeh; explained with the transliteration.
+- [arabic] *fatahu* (18:60), literally "his young man", Saheeh "his servant": glossed briefly.
+- [term] *'ilm ladunni* rendered "knowledge from Allah's presence"; *Ulu al-'Azm* "the messengers of firm resolve".

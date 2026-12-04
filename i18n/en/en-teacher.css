@@ -1,0 +1,14 @@
+/* English edition: teacher mode (teacher.js, classroom.js) in left-to-right. */
+#teacher [lang=ar]{unicode-bidi:isolate;letter-spacing:0}
+#teacher .tc-tbar i{transform-origin:left}
+/* Saheeh International meaning under the Arabic verses on the screen. */
+#teacher .tv .tv-en{display:block;margin:18px auto 0;max-width:40em;font-size:clamp(15px,2.1vw,24px);line-height:1.6;font-weight:400;opacity:.86;text-wrap:pretty}
+#teacher .tv .tv-en:empty{display:none}
+/* Word cards: the Arabic word and verse stay right-to-left, the meaning under the verse is small. */
+#teacher .pp-card b[lang=ar]{text-align:left}
+#teacher .pp-card em[lang=ar]{margin-top:auto;text-align:right}
+#teacher .pp-card .v-en{display:block;font-size:11.5px;line-height:1.45;color:#444}
+#teacher .pp-card .v-en::before{content:"\201C"}
+#teacher .pp-card .v-en::after{content:"\201D"}
+#teacher .pp-card .v-en:empty{display:none}
+#teacher .pp-match li span[lang=ar]{font-size:17px}

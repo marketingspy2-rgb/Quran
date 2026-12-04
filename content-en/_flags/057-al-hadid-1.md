@@ -1,0 +1,12 @@
+- [attribute] 57:3 the four names: Saheeh's "the First, the Last, the Ascendant, the Intimate" used throughout, with *al-Awwal, al-Akhir, al-Zahir, al-Batin* in brackets. Hadith «وأنت الباطن فليس دونك شيء» and al-Sa'di's «الذي ليس دونه شيء» rendered "there is nothing below You / the One below whom there is nothing"; the story's own explanation ("nothing screens Him from anything... near through His knowledge and His encompassing") translated literally. The rendering of *dunaka* needs a reviewer's eye.
+- [attribute] "even Paradise, which never passes away, remains only because Allah keeps it in being" for «باقي لأن الله أبقاه»: literal.
+- [attribute] 57:4 *istiwa'*: only in Saheeh's token ("established Himself above the Throne") and in the editorial note, glossed "(Allah's establishing Himself above the Throne)". *Ma'iyyah*: al-Sa'di's «معية العلم والاطلاع» "being with in knowledge and awareness".
+- [aqidah] 57:4 "what descends ... of angels, decrees and provision" and "what ascends ... of angels, souls, supplications and deeds": literal from al-Sa'di.
+- [hadith] "Do not insult my Companions": *mudd* left transliterated, explained as the Arabic does ("a small double handful").
+- [hadith] Abu al-Dahdah (Ibn Abi Hatim): the Arabic's note on checking its chain kept; *ha'it* explained as "orchard" as in the Arabic; «كم من عذق رداح» rendered "How many heavy, laden date clusters".
+- [aqidah] 57:12-13 the scene of light and the Bridge: al-Sa'di's description literal; *al-sirat* glossed "the Bridge". Ibn Mas'ud's report "whose light is on his big toe" for «في إبهامه» (could also be the thumb; I followed the common reading of this report).
+- [arabic] *batinuhu* / *zahiruhu* in 57:13 linked to *al-Batin* / *al-Zahir* in 57:3: Saheeh's "interior/outside" hides the shared roots, so explained in prose.
+- [arabic] *mustakhlafin* (successors) and *'ariyah* (loan for use): explained in prose; *yulij* "causes to enter" explained.
+- [term] *al-Musabbihat* glossed "the surahs of exalting".
+- [other] "The riyal you give in hard times": the Arabic says «الريال», kept as "riyal".
+- [other] the four-item list of 57:14: the Arabic had each ayah phrase in bold; rendered as tokens without bold (tokens may not go inside **).

@@ -1,0 +1,10 @@
+- [hadith] "The story of 'Utbah": several narrations via Ibn Kathir (Ibn Ishaq; al-Baghawi with al-Ajlah, «ضعف بعض الشيء» rendered "somewhat weak"); the Arabic's own editorial note that the chains need checking is kept.
+- [hadith] "The assumption" section: Ibn Mas'ud and the three men at the Ka'bah; the Arabic says al-Bukhari (4817), Muslim (2775), wording of Ahmad and al-Tirmidhi (3249); numbers kept in Western digits. «كثير شحم بطونهم قليل فقه قلوبهم» rendered "with much fat on their bellies and little understanding in their hearts".
+- [aqidah] "Three locked doors": reconciling their own choice (41:5) with Allah's sealing (45:23) by 61:5; translated as is.
+- [attribute] 41:11 "Then He directed Himself to the heaven" (استوى إلى السماء): Saheeh token only, no prose interpretation added.
+- [aqidah] al-Sa'di on the six days ("He is Wise and Gentle", حكيم رفيق) and the story's line "Allah teaches us gentleness and going step by step, even in creation": translated as is.
+- [aqidah] order of creation (41:9-12 vs 79:30) per al-Sa'di; editorial note kept.
+- [term] *istiqamah* (41:6 "take a straight course" vs 42:15 "remain on a right course"): added a bracketed line that both are the same Arabic word.
+- [arabic] *zakhrafuha* / *zukhruf* ("gilded it", the same word as the surah name Az-Zukhruf): explained in prose.
+- [arabic] *istahabbu* (41:17, Saheeh "preferred"): the Arabic's point "they loved blindness more" explained with "Literally".
+- [other] «حم» written as the token {{41:1|Ha, Meem}}; uncited quotes without tashkeel made into tokens: 45:23, 61:5, 42:15, 79:30, 44:31, 43:51, 43:36, 41:30.

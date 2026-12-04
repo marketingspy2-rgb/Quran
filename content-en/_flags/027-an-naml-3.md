@@ -1,0 +1,7 @@
+- [other] "Asaf ibn Barkhiya" and Allah's greatest name (al-Sa'di's report from the scholars of tafsir): kept with al-Sa'di's "Allah knows best" and the editorial note (likely Isra'iliyyat); Isra'iliyyat glossed briefly.
+- [other] al-Sa'di's warning against Isra'ili stories, and the Arabic's line on Solomon marrying Bilqis and "her shins" having no evidence: translated as is.
+- [aqidah] al-Sa'di: "false beliefs take away the heart's insight"; thanking for blessings invites more, ingratitude invites their loss: translated as is.
+- [arabic] *'ifrit* (Saheeh "A powerful one from among the jinn"): one bracketed sentence explains the Arabic word; prose then uses *'ifrit*.
+- [arabic] "strong and trustworthy" link to 28:26 carries over in Saheeh wording; "submit with Solomon" point carries over.
+- [other] sun worship is mentioned as Bilqis's former religion (from the earlier episode); kept as in the Arabic.
+- [other] unmarked ayah quotes made into tokens: 27:31 (twice), 28:76, 28:26, 28:78, 29:2, 28:16, 27:23.

@@ -1,0 +1,10 @@
+- [ruling] 9:91 "There is not upon the doers of good any cause [for blame]": al-Sa'di's rule that one who does good and causes loss without negligence is not liable (not *damin*): translated faithfully, with the Arabic's everyday example.
+- [ruling] al-Sa'di: one who firmly intends good, strives, and is unable "is treated as one who did the deed completely": translated faithfully, with the Arabic's examples (Hajj, charity).
+- [ruling] 9:103 zakah: al-Sa'di "it is recommended for the imam or his deputy to supplicate for blessing for whoever has paid his zakah": "imam" glossed as "the ruler".
+- [ruling] Mosque of harm (9:107-110): al-Sa'di's principles ("a virtuous deed is changed by the intention... even building a mosque becomes forbidden"; division among believers is a sin; disobedience and obedience affect places): translated faithfully.
+- [attribute] Hadith (two Sahihs): "Allah accepts it with His right hand": kept literally.
+- [attribute] 9:100 "Allah is pleased with them": al-Sa'di "His pleasure is greater than the bliss of Paradise": kept as is.
+- [aqidah] 9:102 al-Tabari "'perhaps' (*'asa*) from Allah is binding", so "Allah will turn to them": translated faithfully.
+- [hadith] Sahih Muslim: the mosque founded on righteousness is "this mosque of yours" (the Prophet's mosque), with Ibn Kathir's reconciliation (both founded on righteousness): kept.
+- [other] 9:97 "The bedouins are stronger in disbelief and hypocrisy": the Arabic's balancing (al-Sa'di: bedouins are like town-dwellers, blamed for ignorance, not for desert life) kept in full.
+- [other] Unmarked ayahs made tokens: 9:65, 9:71 (marker offered several; context is the believers in this surah), 9:81, 9:118, plus repeated quotes of 9:90-110.

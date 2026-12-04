@@ -1,0 +1,8 @@
+- [hadith] "Whoever memorizes ten ayahs from the beginning of Surah Al-Kahf will be protected from the Dajjal" (Muslim, via Ibn Kathir), and the other Muslim narration "the end of Al-Kahf": rendered faithfully with the Arabic's editorial note.
+- [hadith] Ibn Kathir on a Friday-reading narration: "There is doubt about it being traced back to the Prophet, and the best that can be said of it is that it is *mawquf*", glossed "it stops at a Companion". Rendered faithfully; the Arabic flags the grading as needing checking.
+- [aqidah] "Allah praises Himself" / "Allah chose to praise Himself for this one": rendered literally.
+- [arabic] *fa-darabna 'ala adhanihim* (18:11, literally "We struck upon their ears") and *rabatna 'ala qulubihim* (18:14, literally "We tied upon their hearts"): Saheeh's "cast [a cover of sleep] over their ears" and "made firm their hearts" kept; the literal images explained because the Arabic plays on them.
+- [arabic] *i'tazaltumuhum* (18:16 "withdrawn") and *a'tazilukum* (19:48, Saheeh "I will leave you"): same verb in Arabic; explained.
+- [arabic] *fityah* as a plural of small number ("fewer than ten"): explained in prose.
+- [source] Last Sources line: the Ibn Ishaq narration with an unnamed narrator, not used; kept as in the Arabic.
+- [term] the Dajjal glossed "the False Messiah"; *rushd* "right guidance".

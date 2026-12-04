@@ -1,0 +1,9 @@
+- [other] the repeated ayahs: the prep marked the repeated lines (fear Allah and obey me, trustworthy messenger, no payment, the refrain) with the Noah refs 26:107-109 and 26:8-9; from context the tokens use 26:110, 26:121-122 (Noah), 26:125-127, 26:131, 26:140 (Hud), 26:143-145, 26:150, 26:159 (Salih). Same Saheeh wording.
+- [arabic] 26:118 *iftah*: the Arabic glosses "open" as "judge"; Saheeh "judge" kept, with "literally means 'open'".
+- [arabic] 26:129 *masani'*: the Arabic's point is that it does not mean modern "factories"; al-Sa'di "pools and reservoirs for water"; Saheeh "palaces and fortresses". All three kept with the "Saheeh renders it" pattern. Reviewer may want to check the wording.
+- [arabic] 26:128 *ri'*: Saheeh "elevation", al-Sa'di "a pass between mountains"; both kept.
+- [other] al-Sa'di on the she-camel coming "out of a solid, smooth rock", followed by his own words in Al-A'raf calling this Isra'iliyyat: translated faithfully, Isra'iliyyat glossed "reports taken from the Children of Israel".
+- [other] "the leaders of Quraysh used to say: drive the poor away... and the Qur'an said no": the Arabic's source line says this needs documenting (occasion of revelation in Al-An'am); kept as is.
+- [aqidah] al-Sa'di on al-'Aziz and al-Rahim ("subdued His enemies... toward His allies"): translated literally.
+- [other] «سخرها عليهم سبع ليال وثمانية أيام حسوما» quoted by al-Sa'di without tashkeel: token 69:7. «وكان في المدينة تسعة رهط...» token 27:48. «باخع نفسك» token 26:3 (context: the start of this surah, not 18:6).
+- [other] "Do you remember them from the last juz?": refers to the app's reverse reading order (An-Naml read before); kept.

@@ -1,0 +1,29 @@
+- [other] items.701.body/src: slavery parable (30:28) rendered literally as in the Arabic ("slaves", "masters").
+- [arabic] items.704.body: *'ala* ("upon") vs *li-* ("for") in 30:44; Saheeh shows "upon him" / "for themselves", explained in prose.
+- [arabic] items.705.body: plural *riyah* (mercy) vs singular *rih* (punishment); Saheeh adds "[bad]" to 30:51; explained with transliteration.
+- [arabic] items.706.body: *musfarr* (active participle, "becoming yellow"); Saheeh "turned yellow", and its "[their crops]" follows one of the two views; noted.
+- [arabic] items.707.body: *yastakhiffannaka* from "lightness"; Saheeh "disquiet you"; explained in prose.
+- [hadith] items.709.body: cause of revelation (al-Nadr ibn al-Harith) given as Ibn 'Ashur's preferred view; other views on *lahw al-hadith* (e.g. singing) left out as in the Arabic (source flag).
+- [other] items.712.body: interjection reading of 31:14-15 (Ibn 'Ashur builds it on Luqman being a sage, not a prophet; source flag).
+- [arabic] items.713.body: Saheeh renders the pronoun in 31:16 as "wrong", while the note (Ibn 'Ashur, reading of Hafs) takes it as the deed, good or bad; noted in brackets.
+- [arabic] items.716.body: *li-* (2:112) vs *ila* (31:22); Saheeh "to Allah" in both; explained in prose.
+- [arabic] items.717.body: *kalimat* as plural of small number; explained in prose.
+- [arabic] items.718.body: *mawlud* vs *walad*, and *huwa*; Saheeh "son" in both halves; explained.
+- [aqidah] items.718.body: "if he died associating partners with Allah", a believing son cannot benefit his disbelieving father in the Hereafter: rendered faithfully.
+- [arabic] items.719.body: singular *al-sam'* vs plural *al-absar*; Saheeh gives "vision" (singular), noted.
+- [arabic] items.720.body, 743.body: omitted "saying"; Saheeh's "[saying]" / "[We said]" brackets noted.
+- [arabic] items.739.body: intensive *zalum*/*jahul* (pattern *fa'ul*); Saheeh "unjust and ignorant"; explained.
+- [aqidah] items.724.body: rule that Allah addresses the Prophet by title and names him only when speaking about him (al-Biqa'i); rendered faithfully.
+- [other] items.725.body: *zihar* explained in a few words; Saheeh spells it *thihar* (58:2), noted.
+- [aqidah] items.726.body: preference of the Prophet ﷺ over the other four messengers (source flag); kept to the two sources' wording.
+- [other] items.727.body, 728.body: Companions at the Battle of the Confederates; the note limits itself to describing fear (source flag).
+- [arabic] items.729.body: same four Arabic words in 33:12 and 33:22 (*ma* = "not" vs "what"); I added one bracketed sentence explaining why Saheeh's English differs.
+- [other] items.731.body: wives of the Prophet ﷺ; "If you fear Allah" explained as urging more, not doubt (source flag asks for a scholar's look at the wording).
+- [hadith] items.732.body/src: cause of revelation of 33:35 reported with "it was said" (who asked differs); src quotes the women's words, translated faithfully.
+- [other] items.734.body: marriage to Zaynab bint Jahsh mentioned only as Ibn 'Ashur does (source flag).
+- [attribute] items.740.body: "Merciful in sending down, Forgiving at the ascending" (al-Razi); rendered literally.
+- [aqidah] items.748.body: unseen scene of the Day of Resurrection; kept to the ayahs (source flag).
+- [arabic] items.751.body: feminine *laha* vs masculine *lahu*; Saheeh "it" in both; explained (Arabic *rahmah* is feminine).
+- [arabic] items.753.body: past *arsala* vs present *tuthiru*; Saheeh puts 35:9 in the present ("sends"), so the tense switch is explained in prose.
+- [term] items.744.body: *al-hamdu lillah* glossed "praise be to Allah".
+- [arabic] items.728.body: the Arabic of 47:20 is *alladhina fi qulubihim marad* ("those in whose hearts is disease"), which Saheeh renders there as "hypocrisy"; token moved from 47:29 to 47:20 (the ayah the note means) and the literal wording explained in prose (review json-j25).

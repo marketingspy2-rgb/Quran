@@ -1,0 +1,9 @@
+- [aqidah] "Look at the word 'Allah had saved us'" paragraph: the Arabic's own bracketed remark "(And the prophets never worshipped anyone but Allah, ever, not even before their prophethood.)" kept inside brackets in the paragraph; the reading that "saved us" refers to the believers who were once on their people's religion is the Arabic's.
+- [attribute] 7:99 "the plan of Allah" (*makr Allah*): Saheeh wording kept; prose follows it, no interpretation added.
+- [attribute] "hearts are in the hand of Allah" («والقلوب بيد الله»): kept literally.
+- [hadith] the prayer "O Turner of hearts! Make my heart firm upon Your religion", quoted inside al-Sa'di, and "The Prophet ﷺ used to say this prayer often": translated as is; no source or grading in the Arabic.
+- [term] *taqwa* in 7:96: glossed once as "being mindful of Allah"; *barakah* explained as the Arabic does ("a little is enough").
+- [other] 7:91 (Shu'ayb's people): the prep tagged the bold block 7:78 (Thamud's identical wording); token given as 7:91.
+- [other] "Three of them began with the very same words": token given as 7:59 (Noah), one of the three identical openings (7:59, 7:65, 7:73).
+- [other] "Allah said it in the passage about calling on Him" for «قالها الله في الدعاء» (7:56, which comes in the ayahs about supplication); token 7:56 rather than 7:85.
+- [other] al-Sa'di's "sent the sky upon them in abundant rain" echoes Qur'anic wording (cf. 6:6, 71:11) but is his paraphrase, so it is translated, not tokenized.

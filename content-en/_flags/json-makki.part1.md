@@ -1,0 +1,12 @@
+- [hadith] 0.h.0.q, 1.h.0.q, 1.h.1.q, 2.h.0.q, 11.h.0.q, 12.h.0.q: Sahih al-Bukhari reports ('Umar on 5:3 at 'Arafah; Ibn Mas'ud's oath; 'A'ishah on 54:46 and Al-Baqarah/An-Nisa'; 'A'ishah on the first revealed; Ibn 'Abbas on Al-Anfal, Al-Hashr, At-Tawbah "the Exposer"); translated literally, quoted ayahs as tokens.
+- [ruling] 2.body / 2.src.2: Ibn 'Uthaymeen's statement that Madinan abrogates Makkan when reconciliation is impossible; naskh glossed "a new ruling lifts a ruling before it".
+- [ruling] 11.body / 11.src: fighting made obligatory only after the Hijrah; first ayah of fighting (22:39 vs 2:190) disagreement rendered as given.
+- [ruling] 10.body: hadd (prescribed punishment) for adultery in An-Nur mentioned without detail, as in the Arabic.
+- [aqidah] 13.body / 13.src.1: Christians' claim of sonship and divinity for Jesus, reported as their claim, rendered faithfully.
+- [arabic] 5.body: ya'dilun (27:60) explained as "make others equal to Allah in worship"; Saheeh "ascribe equals [to Him]" cited.
+- [arabic] 12.body: 29:11 "wa-la-ya'lamanna al-munafiqin" literally "He will surely know the hypocrites"; Saheeh "make evident" used in the token.
+- [term] 4.body / 9.body: the vocatives "O mankind", "O you who have believed", "O children of Adam", "O People of the Scripture" given as Saheeh tokens (refs 35:3, 2:183, 7:26, 3:64 chosen as representative).
+- [source] 4.body / 9.body: "Mawsu'at al-Tafsir al-Ma'thur" rendered "Encyclopedia of Transmitted Tafsir"; please confirm the preferred English title.
+- [source] 14.body: the Arabic says the mushaf marks Ar-Ra'd, Ar-Rahman and Al-Insan "Madinan"; kept as is (classification varies by printing).
+- [other] 1.body: "ما دخل بها إلا في المدينة" rendered "only began married life with her in Madinah".
+- [source] 9.src.0.q: al-Qurtubi's quote (made at 2:21) carries an editorial bracket "[النساء: ١٩]" after "يا أيها الذين آمنوا", which does not fit the Al-Baqarah context; kept as in the Arabic; token for "O mankind" set to 2:21 (the ayah al-Qurtubi is commenting on).

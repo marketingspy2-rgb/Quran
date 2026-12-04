@@ -1,0 +1,88 @@
+{
+ "groups": [
+  {
+   "id": "allah",
+   "t": "About Allah",
+   "d": "Words that introduce you to your Lord: His mercy, His forgiveness and His dominion"
+  },
+  {
+   "id": "heart",
+   "t": "The heart and the mind",
+   "d": "Where faith lives, and how the Qur'an names thinking"
+  },
+  {
+   "id": "path",
+   "t": "Guidance and the path",
+   "d": "Light and darkness, truth and falsehood"
+  },
+  {
+   "id": "worship",
+   "t": "Worship",
+   "d": "Prayer, zakah, fasting... where does each word come from?"
+  },
+  {
+   "id": "soul",
+   "t": "Deeds of the heart",
+   "d": "Taqwa (being mindful of Allah), patience, gratitude and reliance on Allah"
+  },
+  {
+   "id": "life",
+   "t": "This world and the Hereafter",
+   "d": "Life and death, success and loss"
+  },
+  {
+   "id": "book",
+   "t": "Revelation and the Book",
+   "d": "How the Qur'an names itself"
+  }
+ ],
+ "entries": [
+  {
+   "root": "رحم",
+   "group": "allah",
+   "title": "Mercy",
+   "short": "Tenderness and compassion",
+   "hook": "Mercy (rahmah, رحمة) and the womb (rahim, رحم) come from one single root, and the very first ayah of the Qur'an holds two of Allah's names taken from it.",
+   "core": [
+    "For the Arabs, the original meaning of the word is tenderness and compassion. You say *rahimtuhu* (رحمته), meaning your heart grew soft toward him and you felt for him. And from the very same root comes *al-rahim* (الرحم): a mother's womb, and also the ties of kinship that bind people together, because family is where tenderness and compassion are found.",
+    "This root, *r-h-m*, is one of the most frequent roots in the whole Qur'an: it occurs {n:رحم} times in {s:رحم} surahs. And from it come two of Allah's names that you read in every *basmalah*, the phrase \"In the name of Allah\" that opens the surahs: *al-Rahman* (the Entirely Merciful), which occurs {n:رحم/رَحْمٰن} times, and *al-Rahim* (the Especially Merciful), which occurs {n:رحم/رَحِيم} times, twice of them for other than Allah: describing the Prophet ﷺ at the end of At-Tawbah, and {{48:29|merciful among themselves}} in Al-Fath.",
+    "And Allah's mercy is not like the mercy of a created being. A created being's heart grows soft, and sometimes he can't do a thing about it. Allah's mercy is as befits Him, glory be to Him, and its effects reach you: blessings, provision, guidance and forgiveness. That's why you find the Qur'an calling many things \"mercy\" (*rahmah*): the rain, the Qur'an itself, and Paradise."
+   ],
+   "senses": [
+    {
+     "t": "Paradise",
+     "d": "The people whose faces turn white on the Day of Resurrection will be {{3:107|within the mercy of Allah}}, meaning in His Paradise and its bliss.",
+     "ref": "3:107",
+     "lem": [
+      "رَحْمَة"
+     ]
+    },
+    {
+     "t": "Rain",
+     "d": "The winds come ahead of the rain, bringing good news of it, and the rain here is called \"mercy.\"",
+     "ref": "7:57",
+     "lem": [
+      "رَحْمَة"
+     ]
+    },
+    {
+     "t": "Prophethood",
+     "d": "When the idol-worshippers objected to Allah's choice of the Prophet ﷺ, the answer came to them: is it they who hand out prophethood?",
+     "ref": "43:32",
+     "lem": [
+      "رَحْمَة"
+     ]
+    },
+    {
+     "t": "Affection between spouses",
+     "d": "The mercy that Allah places between a husband and his wife.",
+     "ref": "30:21",
+     "lem": [
+      "رَحْمَة"
+     ]
+    }
+   ],
+   "note": "Ibn Faris, the classical scholar of Arabic word roots, said the womb was called *rahim* because from it comes the child, the one who is shown mercy (*yurham*) and tenderness."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+- [other] json "sensitive" (all lines) : the author's notes for the reviewer translated in full and left as written (names of the man in 7:175, the safe city, al-Rass, Tubba', the betrayal of the two wives, Asiyah, the allusion to the Mothers of the Believers, 66:12, Abu Jahl hadith numbering 6891 vs sources 2797, the 'A'ishah report, Khawlah, the details of her words).
+- [arabic] chapter "A city that wore hunger", 16:112 : the point rests on *libas* (garment) being "tasted"; Saheeh renders *libas* as "envelopment". Token kept exactly, with one sentence saying the Arabic word means garment and Saheeh renders it "envelopment".
+- [arabic] chapter "Four women", 66:11 : the point that she said "near You" before "a house" holds in Saheeh's English only in part; added "in the Arabic" to the sentence.
+- [hadith] chapter "Have you seen the one who forbids" : Muslim's hadith on Abu Jahl and al-Bukhari's narration from Ibn 'Abbas translated literally, including the narrator's doubt.
+- [hadith] chapter "Allah has heard" : the report of 'A'ishah translated from Ibn Kathir's wording; "mu'allaq" glossed as "without a full chain". Attribution still needs confirming (as in the Arabic's sensitive list).
+- [ruling] chapter "Allah has heard" : thihar and its three-step expiation translated as is.
+- [attribute] chapter "Allah has heard" : al-Sa'di on Hearing and Seeing ("sees the crawling of the black ant...") rendered literally; "His hearing encompasses all voices" literal.
+- [term] *siddiqah* rendered "a woman of truth".

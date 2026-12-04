@@ -1,0 +1,8 @@
+- [other] entries.4.groups.0.t and entries.5.groups.0.t carry "same" ids that are data keys (entries.4.groups.0.nodes.5.w "الثبات", entries.5.groups.0.nodes.2.w "الطريق"); a merge would write the English group title into those .w keys. The .w keys must stay Arabic: handle at merge time.
+- [other] node descriptions (.d) start with the word in transliteration and its gloss (e.g. "*Al-Rahman*, the Most Merciful: ..."), because the card shows the Arabic word only.
+- [attribute] entries.0.groups.0.nodes.*: names of Allah (al-Rahman, al-Rahim, al-Ra'uf, al-Ghafur, al-'Afuww, al-Tawwab, al-Latif, al-Wadud, al-Barr, al-Halim) glossed with Saheeh-style renderings and the Arabic description translated literally.
+- [attribute] entries.6.groups.2.nodes.0.d: "feeling secure from the plan (makr) of Allah" rendered with Saheeh's "plan".
+- [attribute] entries.1.groups.0.nodes.3.d: "the parable of Allah's light" kept literally.
+- [arabic] entries.8.groups.1.nodes.6.d: ruh (42:52) is rendered by Saheeh as "an inspiration"; noted in brackets.
+- [arabic] entries.9.groups.1.nodes.5.d: ma'in linked to 'ayn (eye); the play on words explained in brackets.
+- [other] entries.8.groups.0.t is not a separate unit (shares "أسماؤه" with entries.2.groups.0.t), rendered "Its names" for both.

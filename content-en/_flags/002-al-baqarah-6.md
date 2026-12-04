@@ -1,0 +1,9 @@
+- [ruling] Change of qiblah (2:142-150): Jerusalem (Bayt al-Maqdis) "sixteen or seventeen months" (Ibn Kathir) translated as is; "five times a day" toward the same point kept.
+- [ruling] As-Safa and al-Marwah (2:158): "there is no blame" explained as removing the Companions' unease, not making it optional; "the sa'y is required in Hajj and 'umrah according to the majority of scholars" and 'A'ishah's reading ("for not walking between them", given in prose, not as a token since it is not the Qur'anic wording) translated as is.
+- [arabic] 2:143 *wasat*: Saheeh "a just community"; added that the word literally means "middle", since al-Sa'di's examples (between extremes) depend on it.
+- [other] Paragraph on ayah 143 being the middle of 286 (Kufan count) and its editorial note kept, with "not tafsir" and "needs review".
+- [hadith] Hadith qudsi "If he remembers Me within himself, I remember him within Myself..." (two Sahihs): translated as is; "hadith qudsi" glossed.
+- [aqidah] "Allah remembers you within Himself" (the story's own line after the hadith): translated literally.
+- [aqidah] Al-Sa'di's "between those who went to extremes about them, like the Christians, and those who treated them harshly, like the Jews" and "the severities of the Jews... the laxity of the Christians": translated as is.
+- [hadith] Editorial note: reason for "never would Allah have caused you to lose your faith" in al-Bara''s hadith in al-Bukhari, kept with "needs review".
+- [other] Unmarked quotes made tokens: 2:127, 2:133, 2:141 (end of the first juz', chosen over 2:134), 2:129, 3:169, 3:190, 2:177, 2:186, and all unvoweled repeats of 2:142-167.

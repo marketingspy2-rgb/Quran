@@ -1,0 +1,12 @@
+- [arabic] items.914, 913: Ar-Rahman refrain tokened as 55:13 (the first occurrence, and the one right after 55:12); the general discussion of the refrain in 914 also uses 55:13.
+- [arabic] items.916 (wardah "a rose" vs Saheeh "rose-colored"), 923 (tahruthun "you plough" vs Saheeh "you sow"), 932 (al-kuffar vs Saheeh "the tillers"; the double meaning is lost in Saheeh), 948 (maqt vs Saheeh "hatred"), 951 (hummilu / lam yahmiluha vs Saheeh "entrusted ... take it on"), 958 (al-nur "the light" vs Saheeh "the Qur'an"), 959 (taghabun vs Saheeh "Deprivation"): explained in prose next to the exact tokens.
+- [arabic] items.924, 927, 929, 941, 944, 950, 952, 957, 960, 961: particle, tense, word-order and definiteness points (la in la-ja'alnahu; wa between the Names; the unstated second side of "not equal"; mani'atuhum before husunuhum; nafsun/ghadin indefinite vs Saheeh "every soul"; sabbaha vs yusabbihu; la vs lan; lahu fronted; min dropped; the plural tallaqtum) explained in prose.
+- [attribute] items.936.body: hearing affirmed in its real meaning without asking how (Ibn 'Ashur), as in the Arabic; Abu al-Su'ud's "hears = knows" not used.
+- [attribute] items.937.body: Allah's being "with them" kept as with them in knowledge, as in the Arabic and Saheeh's bracket.
+- [aqidah] items.916, 918: unseen matters (the sky on the Day; the two gardens) kept to the listed views; the Bukhari hadith in 918 translated as cited.
+- [aqidah] items.940.body: forbidden affection limited to allying with those who oppose Allah, not kindness to parents (al-Alusi), as in the Arabic; worth a reviewer's look for balance.
+- [other] items.935, 946: causes of revelation (Khawlah and Aws ibn al-Samit; Hatib ibn Abi Balta'ah, a Companion of Badr) told briefly as in the Arabic; wording about Hatib kept respectful.
+- [other] items.942.body: the Ansari host story attributed to Sahih al-Bukhari as in the Arabic.
+- [other] items.925: the referent of "the positions of the stars" is differed over; both views kept, no scientific reading added.
+- [other] items.922: who the "former" and "later" peoples are is left open, as in the Arabic.
+- [other] items.926.src.0.q, 956.src.1.q, 925.src.1.q: the Arabic excerpts end mid-sentence; translated as cut.

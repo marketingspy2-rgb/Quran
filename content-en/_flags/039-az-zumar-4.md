@@ -1,0 +1,9 @@
+- [attribute] 39:67 "His grip ... folded in His right hand" and the rabbi's hadith (heavens on one finger, earths on one finger; the Prophet laughed confirming him): rendered literally; Ibn Kathir's "to pass them on as they came, without asking how and without distorting them" kept; the Arabic's editorial note kept.
+- [attribute] 39:69 "the light of its Lord" and al-Sa'di's "when He comes down to judge between His servants" (ينزل للفصل): rendered literally, no interpretation; the Arabic's note "needs review" kept.
+- [aqidah] 39:65 "if you should associate [anything] with Allah" addressed to the Prophet: translated as the Arabic explains it (to show how serious shirk is).
+- [aqidah] those excepted from falling dead at the Horn (martyrs or some of them, per al-Sa'di): the Arabic's "several views, needs review" kept. Israfil named as in the Arabic.
+- [hadith] Abu Hurayrah "Between the two blasts is forty ... I decline to say" (أبيت): al-Bukhari via Ibn Kathir.
+- [hadith] "I will come to the gate of Paradise ... For you I was commanded; I will not open it for anyone before you": Muslim; translated in full.
+- [arabic] *futihat* vs *wa futihat* (39:71 vs 39:73): Saheeh's "while its gates have been opened" carries the *wa*; the one-letter point explained in prose.
+- [arabic] *tibtum*: Saheeh "you have become pure"; added "literally 'you have become good'" so al-Sa'di's explanation ("your hearts became good") still reads.
+- [other] uncited quotes without tashkeel made into tokens: 39:53, 39:54, 39:59, 39:14, 40:17, 40:7, 40:3, 40:84, 41:30, 38:50, 38:24.

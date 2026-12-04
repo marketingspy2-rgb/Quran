@@ -1,0 +1,55 @@
+{
+ "s": 84,
+ "line": "A story about a journey we're all on",
+ "about": "Twenty-five ayahs: the sky and the earth listen to their Lord and obey, and man is labouring on a journey that brings him to his Lord. At the end of the journey, two kinds of happiness: one that ends, and one that never does.",
+ "hook": {
+  "q": "Since this morning, how many things have you worked hard at? And where is all that effort going?",
+  "tip": "Let them count quickly: I woke up, I came here, I studied. Then say: an ayah in today's surah tells you exactly where all this effort is going."
+ },
+ "story": {
+  "text": [
+   "On the Day of Resurrection, the sky splits open, and the earth is stretched out and casts out what is in it. And both of them {{84:2|responded to its Lord}}: they heard the command and obeyed at once.",
+   "Then you are spoken to: O mankind, you are labouring, working and striving, and all your effort is heading to your Lord, and you will meet it. And at the end of the journey: one takes his record in his right hand and returns to his people happy, and another takes it from behind his back, who used to be happy in this world."
+  ],
+  "moment": "you will find the difference between the two happinesses. The first happiness is a lasting happiness... and the second happiness is a passing happiness.",
+  "momentNote": "Ibn 'Uthaymeen's words: the same word, \"in happiness\", for the one on the right and the one on the left.",
+  "tip": "Write \"in happiness\" twice on the board. Under the first: {{84:9|return to his people}}. Under the second: {{84:13|had [once] been among his people}}. Ask them: what's the difference? \"Return\" comes after the journey, and \"had been\" comes before it."
+ },
+ "ayat": [1, 25],
+ "words": [
+  { "w": "وأذنت", "a": 2, "m": "it listened and obeyed", "ex": "Its Lord commanded it to split, so it split." },
+  { "w": "كادح", "a": 6, "m": "the one who strives seriously, with a kind of hardship", "ex": "Not just any work: the work that wears you out." },
+  { "w": "ثبورا", "a": 11, "m": "O my destruction! O woe is me!", "ex": "He cries out for ruin upon himself, but the time for deeds is over." },
+  { "w": "بالشفق", "a": 16, "m": "the remainder of the sun's light, which is the opening of the night", "ex": "The redness in the sky after sunset." },
+  { "w": "طبقا", "a": 19, "m": "one state after another", "ex": "The words of Ibn 'Abbas in al-Bukhari." },
+  { "w": "يوعون", "a": 23, "m": "what they gather up in their chests", "ex": "And Allah knows best the stubbornness they hide in their chests." }
+ ],
+ "wordsSrc": "the surah's story, from Ibn 'Uthaymeen, al-Sa'di and Sahih al-Bukhari",
+ "latifa": {
+  "t": "\"An easy account\": how can it be easy?",
+  "body": "The Prophet ﷺ said: «Whoever is questioned closely in the reckoning will be punished». So 'A'ishah said: but doesn't Allah say {{84:8|He will be judged with an easy account}}? He said: \"That is not the reckoning; that is the presentation.\" Your deeds are shown to you, and in the hadith of the private conversation Allah says: «I covered them for you in the world, and I forgive them for you today».",
+  "ask": "What's the difference between someone going over every mistake you made, and your deeds being shown to you and then you move on?",
+  "answer": "No one survives the first. The second is mercy: you see your sins, and you learn that Allah covered them and forgave them.",
+  "src": "al-Bukhari and Muslim"
+ },
+ "discuss": {
+  "q": "The sky {{84:2|responded to its Lord}}, and the earth {{84:5|responded to its Lord}}. And man? {{84:21|And when the Qur'an is recited to them, they do not prostrate [to Allah]}}. What does prostrating mean here?",
+  "reveal": "Ibn 'Uthaymeen says: it means submitting to Allah, even if you don't prostrate on the ground; your heart prostrates to Allah, humbled and submitting, when you hear His ayahs. And he says: test yourself. When the Qur'an is recited to you, does your heart prostrate and soften?",
+  "kbar": "A question for adults: Qatadah says: your labour, O son of Adam, is weak, so whoever can make his labour in obedience to Allah, let him do so. What labour of yours would you like to turn into obedience?",
+  "src": "Ibn 'Uthaymeen and Ibn Kathir"
+ },
+ "events": ["The sky splits open and listens to its Lord", "The earth is extended and casts out what is in it", "O mankind, you are labouring toward your Lord", "Whoever is given his record in his right hand: an easy account, and he returns happy", "Whoever is given his record behind his back: he cries out for destruction", "You will surely experience state after state", "When the Qur'an is recited to them, they do not prostrate"],
+ "close": {
+  "say": "The surah began with the sky and the earth, each of which \"responded to its Lord\". And it ended with people who hear the Qur'an and \"do not prostrate\".",
+  "why": "The huge sky obeyed, and weak man refused. And between the two, a journey: {{84:6|you are laboring toward your Lord with [great] exertion and will meet it}}.",
+  "ask": "The effort you made today: if it were shown to you on the Day of Resurrection, would it bring you a happiness that ends, or a happiness that never ends?"
+ },
+ "qs": [
+  { "f": "fh", "q": "{{84:2|And has responded to its Lord}} means?", "o": ["It called to prayer", "It listened and obeyed", "It refused", "It slept"], "a": 1, "why": "Ibn 'Uthaymeen." },
+  { "f": "fh", "q": "{{84:6|indeed you are laboring toward your Lord}}: even the one who disobeys?", "o": ["No, only the obedient", "Yes, even the disobedient is labouring, and his end is Allah", "No one", "Only the prophets"], "a": 1, "why": "Ibn 'Uthaymeen." },
+  { "f": "fh", "q": "How does the companion of the left take his record?", "o": ["In his right hand", "From behind his back", "With his mouth", "He doesn't take it"], "a": 1, "why": "Ibn Kathir: in his left hand, from behind his back." },
+  { "f": "fh", "q": "According to Ibn 'Abbas, {{84:19|you will surely experience state after state}} means?", "o": ["Journey after journey", "One state after another", "Sky above sky", "Meal after meal"], "a": 1, "why": "Sahih al-Bukhari." },
+  { "f": "td", "q": "What do you do when you recite {{84:21|And when the Qur'an is recited to them, they do not prostrate [to Allah]}}?", "o": ["Stop", "A prostration of recitation", "Repeat the ayah", "Nothing"], "a": 1, "why": "Abu Hurayrah prostrated at it behind the Prophet ﷺ, in al-Bukhari and Muslim." }
+ ],
+ "srcs": ["Ibn 'Uthaymeen", "al-Sa'di", "Ibn Kathir", "al-Tafsir al-Muyassar", "al-Bukhari (4939, 4940, 766) and Muslim (2876, 578)", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Biqa'i, Nazm al-Durar"]
+}

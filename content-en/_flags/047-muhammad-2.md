@@ -1,0 +1,11 @@
+- [arabic] 47:20 *marad* : Saheeh renders it "hypocrisy"; the Arabic builds on the word "disease" (explained later at 47:29, where Saheeh has "disease"), so I used the pattern "The Arabic here says *marad*, which literally means 'disease'; Saheeh International renders it as 'hypocrisy.'"
+- [arabic] 47:24 *aqfaluha* "their locks" : Ibn 'Ashur's point on the attached pronoun explained; noted that Saheeh's "[their]" reflects it.
+- [arabic] 47:29 and 47:37 *adghan* : Saheeh "their [feelings of] hatred" and "your unwillingness"; prose explains it as hidden grudges, and at 47:37 I added "Saheeh International renders it here as 'your unwillingness'" so Qatadah's "bringing out grudges" makes sense.
+- [arabic] 47:36 *la'ib* / *lahw* : Saheeh "amusement and diversion"; al-Sa'di's distinction rendered with the transliterations ("*La'ib* (play) in the bodies, *lahw* (diversion) in the hearts").
+- [hadith] The hadith of the *rahim* (al-Bukhari) : meaning translated; *rahim* glossed as "the womb, the Arabic word for the ties of kinship".
+- [hadith] The young man from Yemen (al-Tabari from 'Urwah) : *mursal* glossed; the Arabic's editorial note kept.
+- [hadith] Salman "This man and his people... at the Pleiades" : translated; Ibn Kathir's remark on a narrator and the editorial note kept.
+- [ruling] 47:35 "call for peace" vs the treaty : Ibn Kathir's ruling ("the leader sees a benefit in a treaty and a truce, then he may do that") translated; the Arabic's note that rulings on peace and war go back to those in authority kept.
+- [ruling] Al-Sa'di's list of what invalidates deeds (reminding of favors, self-admiration, boasting, seeking reputation) : translated as is.
+- [term] jihad : rendered "striving in the cause of Allah (jihad)" in al-Sa'di's "greatest test".
+- [other] "Fajr" example : glossed "the dawn prayer".

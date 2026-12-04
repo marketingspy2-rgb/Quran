@@ -1,0 +1,9 @@
+- [other] whether the old man of Madyan is Shu'ayb: al-Sa'di's denial and the editorial note (al-Muyassar names him Shu'ayb) translated in full; "the old man" used throughout, as in prophets/musa.md.
+- [hadith] Ibn 'Abbas "He completed the longer and the better of them" (al-Bukhari, via Ibn Kathir) and the al-Tabari wording "When the Prophet makes a promise...": translated by meaning.
+- [ruling] al-Sa'di: recommended to pray by describing one's state, and the rule on hiring the strong and trustworthy: translated as is.
+- [attribute] "the Face of Allah" (وجه الله) in al-Sa'di's "no aim but the Face of Allah": kept literal.
+- [aqidah] al-Sa'di's lessons: natural fear does not contradict faith; taking means despite knowing the decree: translated as is.
+- [arabic] *yamm*: Saheeh renders it "river" in 28:7 and "sea" in 28:40; one bracketed sentence says the Arabic word is the same.
+- [arabic] *al-qasas* in 28:25 "related to him the story": short addition that this is the surah's name word.
+- [other] the Arabic says "remember from the last episode?" about Moses' prayer (28:24), which is in this same episode; translated faithfully as written.
+- [other] unmarked ayah quotes made into tokens: 28:5, 32:24 (As-Sajdah), 28:24 repeated, 28:56.

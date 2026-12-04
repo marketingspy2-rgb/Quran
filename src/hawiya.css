@@ -1,0 +1,31 @@
+/* «هويتي»: the visitor's own logo, name and colours, inside the carousel and card sheets */
+.hw{margin:14px 0 0;border:1px solid var(--line);border-color:color-mix(in srgb,var(--text) 12%,transparent);border-radius:16px;background:var(--surface2)}
+.hw>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:12px 14px;font-weight:800}
+.hw>summary::-webkit-details-marker{display:none}
+.hw>summary::after{content:"";margin-inline-start:auto;width:9px;height:9px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}
+.hw[open]>summary::after{transform:rotate(-135deg)}
+.hw>summary small{font-weight:400;font-size:12.5px;color:var(--soft)}
+.hw>summary:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:16px}
+.hw-body{display:grid;gap:14px;padding:0 14px 14px}
+.hw-on{display:flex;gap:6px;background:var(--surface);border-radius:14px;padding:4px}
+.hw-on .sh-chip{flex:1;text-align:center;border:0}
+.hw-sec{display:grid;gap:8px}
+.hw-sec b{font-size:13.5px;color:var(--soft)}
+.hw-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hw-logo{display:flex;gap:12px;align-items:center}
+.hw-prev{width:60px;height:60px;flex:none;border-radius:14px;border:1px solid var(--line);display:grid;place-items:center;background:repeating-conic-gradient(var(--surface) 0 25%,transparent 0 50%) 0 0/12px 12px}
+.hw-prev img{max-width:50px;max-height:50px}
+.hw-file{position:relative;overflow:hidden;cursor:pointer}
+.hw-file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.hw-help,.hw-lock{margin:0;font-size:12.5px;color:var(--soft);line-height:1.7}
+.hw-lock{border-top:1px solid var(--line);padding-top:10px}
+.hw input[type=text]{font:inherit;font-size:15px;width:100%;border:1px solid var(--line);border-color:color-mix(in srgb,var(--text) 14%,transparent);border-radius:12px;padding:8px 12px;background:var(--surface);color:var(--text)}
+.hw-sws{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.hw-sw{border:2px solid transparent;border-radius:12px;height:40px;padding:0;display:flex;overflow:hidden;cursor:pointer;background:var(--surface)}
+.hw-sw span{flex:1}
+.hw-sw .hw-own{display:grid;place-items:center;font:inherit;font-size:12.5px;font-weight:700;color:var(--text)}
+.hw-sw[aria-pressed="true"]{border-color:var(--text)}
+.hw-col{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--soft)}
+.hw-col input{width:38px;height:30px;border:1px solid var(--line);border-radius:8px;padding:0;background:none}
+.hw-note{margin:0;font-size:12.5px;border-radius:10px;padding:7px 10px;background:var(--hl);color:var(--text)}
+.hw button:focus-visible,.hw input:focus-visible,.hw-file:focus-within{outline:2px solid var(--brand);outline-offset:2px}

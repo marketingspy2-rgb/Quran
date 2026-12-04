@@ -1,0 +1,6 @@
+- [arabic] 6:89 ha'ula' "these" : Saheeh renders it "the disbelievers"; token kept and the literal meaning given in prose before Ibn Kathir's "the people of Makkah".
+- [arabic] 38:45 uli al-aydi wa al-absar : Saheeh "those of strength and [religious] vision"; the literal "hands and sight" explained in prose, since al-Sa'di's point depends on it.
+- [aqidah] 6:88 "if they had associated others with Allah" said of the prophets : rendered as a supposition, as the Arabic says; al-Sa'di's "shirk wipes out deeds and brings about eternity in the Fire" translated literally.
+- [aqidah] Al-Sa'di's statement that the messengers whose stories are related are better than those not related : quoted word for word ("without doubt"), as in the Arabic's own sensitive[] note.
+- [hadith] Ibn 'Abbas's words in al-Bukhari ("Your Prophet ﷺ is one of those who were commanded to follow them") : attributed to Ibn 'Abbas, not to the Prophet.
+- [other] Elisha as Elias's successor : kept as the view of the scholars of tafsir, sourced to the People of the Scripture, as in the Arabic.

@@ -91,21 +91,14 @@ test('newer story format: tagline in the title, headings, lists, notes, bold lab
 
 test('all real stories parse, in reading order from الناس back to الفاتحة', () => {
   const all = loadStories();
-  // Every surah is now read page by page with the mushaf: one story per page, the 291 old stories are all replaced.
-  assert.strictEqual(all.length, 604);
-  // Every mushaf page once, 1 to 604.
-  assert.deepStrictEqual(all.map(s => s.pg).sort((a, b) => a - b), Array.from({ length: 604 }, (_, i) => i + 1));
+  // 291 stories, with النمل's 5 episodes replaced by its 9 mushaf pages (377 to 385).
+  assert.strictEqual(all.length, 295);
   const naml = all.filter(s => s.num === 27);
   assert.deepStrictEqual(naml.map(s => s.pg), [377, 378, 379, 380, 381, 382, 383, 384, 385]);
   assert.deepStrictEqual(naml.map(s => s.ep), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
-  // A surah wholly inside a page opened by another surah is listed on that page (الانشقاق on 589).
-  assert.strictEqual(new Set(all.flatMap(s => [s.num, ...(s.also || []).map(a => a.num)])).size, 114);
-  assert.deepStrictEqual(all.find(s => s.pg === 589).also.map(a => a.name), ['الانشقاق']);
-  assert.ok(!all.some(s => s.num === 84), 'the old الانشقاق story is replaced by page 589');
-  assert.strictEqual(all[0].name, 'الإخلاص');
-  assert.deepStrictEqual(all[0].also.map(a => a.name), ['الفلق', 'الناس']);
-  assert.strictEqual(all.at(-2).title, 'البقرة: صفحة ٤٩');
-  assert.deepStrictEqual(all.filter(s => s.num === 2).map(s => s.pjuz).filter((j, i, a) => a.indexOf(j) === i), [1, 2, 3]);
+  assert.strictEqual(new Set(all.map(s => s.num)).size, 114);
+  assert.strictEqual(all[0].name, 'الناس');
+  assert.strictEqual(all.at(-2).title, 'البقرة: الحلقة الثانية عشرة');
   assert.strictEqual(all.at(-1).name, 'الفاتحة');
   for (const s of all) {
     assert.ok(s.paras.length > 5, s.file + ' has a body');
@@ -159,7 +152,6 @@ test('a surah told page by page becomes one entry per mushaf page', () => {
   const pages = parsePages(pmd, '027-an-naml.md');
   assert.strictEqual(pages.length, 2);
   assert.deepStrictEqual(pages.map(p => [p.slug, p.pg, p.ep, p.num, p.juz]), [['an-naml-p377', 377, 1, 27, 20], ['an-naml-p378', 378, 2, 27, 20]]);
-  assert.deepStrictEqual(pages.map(p => p.pjuz), [19, 19]);
   assert.strictEqual(pages[0].title, 'النمل: صفحة ٣٧٧');
   assert.strictEqual(pages[0].sub, 'من الآية ١ إلى الآية ١٣');
   assert.deepStrictEqual(pages[0].sources, ['السعدي.']);
@@ -168,4 +160,28 @@ test('a surah told page by page becomes one entry per mushaf page', () => {
   assert.throws(() => parsePages(pmd.replace('صفحة ٣٧٨', 'صفحة ٣٨٠'), '027-an-naml.md'), /does not follow/);
   assert.throws(() => parsePages(pmd.replace('## صفحة ٣٧٧: ', '## صفحة ٣٧٧ '), '027-an-naml.md'), /page heading/);
   assert.throws(() => parsePages(pmd, '027-an-naml-1.md'), /name must look like/);
+});
+
+test('illustrations sit after the paragraph they name, and a wrong anchor fails the build', async () => {
+  const { placeFigures } = await import('../scripts/story.mjs');
+  const s = parseStory(md, '112-al-ikhlas.md');
+  const figs = placeFigures(s, [{ file: 'x.webp', after: 'أول فقرة فيها', alt: 'وصف', caption: 'تعليق' }]);
+  assert.strictEqual(figs[0].at, 0);
+  const html = renderStory(s, null, [], figs).html;
+  assert.match(html, /<\/p>\n<figure class="art"><img src="illustrations\/x\.webp" alt="وصف"[^>]*><figcaption>تعليق<\/figcaption><\/figure>\n<p/);
+  assert.throws(() => placeFigures(s, [{ file: 'y.webp', after: 'كلام مو موجود', alt: 'وصف' }]), /matches 0 paragraphs/);
+});
+
+test('every illustration in content/illustrations.json finds its story, file and paragraph', async () => {
+  const { loadIllustrations } = await import('../scripts/build.mjs');
+  const art = loadIllustrations(loadStories());
+  assert.ok(Object.values(art).flat().length >= 1);
+});
+
+test('an illustration can open a section by its exact heading', async () => {
+  const { placeFigures } = await import('../scripts/story.mjs');
+  const s = parseStory('# الإخلاص\n\nقصة.\n\n## البداية\n\nفقرة عن البداية.\n\n## النهاية\n\nفقرة.', '112-al-ikhlas.md');
+  const [f] = placeFigures(s, [{ file: 'x.webp', heading: 'البداية', alt: 'وصف' }]);
+  assert.strictEqual(s.paras[f.at].k, 'h');
+  assert.throws(() => placeFigures(s, [{ file: 'x.webp', heading: 'البدا', alt: 'وصف' }]), /matches 0/);
 });

@@ -1,0 +1,69 @@
+{
+ "brand": "Surah Stories",
+ "foot": "About this site",
+ "foot_note": "A draft still in testing, not yet reviewed by a scholar.",
+ "order": [
+  "about",
+  "method",
+  "contact",
+  "privacy",
+  "terms"
+ ],
+ "pages": [
+  {
+   "id": "about",
+   "t": "About us",
+   "s": "What Surah Stories is, and who it is for",
+   "body": "<p class=\"lead\">Surah Stories is a place to read the Quran in a new way: every surah told to you from beginning to end as one story, in plain words, like a friend talking you through it.</p>\n<h2>The idea</h2>\n<p>Many of us read a surah without knowing the story it tells, or how its verses connect. Here we walk through the surah with you, verse by verse: what happened, why a word was chosen, and what you can take from it into your life today.</p>\n<p>You don't need any background. Every story is written as if this is the first time you have ever read an explanation of the Quran.</p>\n<h2>What you will find</h2>\n<ul>\n<li><b>Surah stories:</b> the whole Quran, surah by surah, with long surahs split into connected episodes.</li>\n<li><b>Sections:</b> stories of the prophets, a daily reflection, subtle meanings, the Beautiful Names, the promises of Allah, and more.</li>\n<li><b>Kids' corner:</b> surah stories for children aged 7 to 9.</li>\n<li><b>Teacher mode:</b> ready-made lessons for the classroom and the big screen.</li>\n<li><b>Arabic:</b> the original edition, one tap away.</li>\n</ul>\n<h2>Who is it for?</h2>\n<p>Anyone who wants to see the Quran with fresh eyes: the daily reader who wants to understand more, the one who drifted away and wants to come back, and parents and teachers bringing the Quran closer to their children and students.</p>\n<h2>Still in testing</h2>\n<p>The app is still being tested, and the content is a draft that has not yet been reviewed by a qualified Islamic scholar. Review is under way, and your notes help a lot. Write to us from the <a href=\"#contact\">Contact us</a> page.</p>\n<p>The app is free, has no ads, and needs no account.</p>"
+  },
+  {
+   "id": "method",
+   "t": "Sources and method",
+   "s": "Where the information comes from, and how we write",
+   "body": "<p class=\"lead\">Every piece of information in the stories has a source, listed at the end of each story under \"Sources\". This page explains the method in general.</p>\n<h2>The Quran text</h2>\n<p>The Arabic verses come from a verified mushaf text (Tanzil, simple spelling with vowel marks). Verses quoted in the stories are checked automatically against the mushaf text on every update, to catch any missing or extra word.</p>\n<h2>English meanings of the verses</h2>\n<p>The English meanings of the verses are quoted as they are from the Saheeh International translation. We never translate the verses ourselves.</p>\n<h2>Books of tafsir</h2>\n<p>We rely first on the tafsir of as-Sa'di (Taysir al-Karim ar-Rahman) for its clarity, together with Ibn Kathir, and Ibn Ashur's at-Tahrir wa at-Tanwir for subtle meanings and eloquence. When needed we also turn to at-Tabari, al-Qurtubi, al-Baghawi and ash-Shinqiti's Adwa' al-Bayan.</p>\n<h2>Hadith</h2>\n<p>Hadith are taken first from Sahih al-Bukhari and Sahih Muslim, with the source of each one given.</p>\n<h2>The Beautiful Names</h2>\n<p>The list of the Beautiful Names in \"Know your Lord\" is the ninety-nine names compiled by Shaykh Muhammad ibn Salih al-Uthaymeen.</p>\n<h2>Audio</h2>\n<p>Recited verses are in the voice of the reciter Mishary Alafasy. We never use a generated voice for the Quran.</p>\n<h2>Pictures</h2>\n<p>The pictures in the stories are illustrations of the scene or the meaning. We never depict prophets, companions or angels, or their faces.</p>\n<h2>How we write</h2>\n<ul>\n<li>We tell the whole surah in order, without skipping verses.</li>\n<li>We keep apart the words of Allah, the explanations of the scholars, and our own words that connect and simplify.</li>\n<li>Where scholars differ on a meaning, we give the best-known view and mention the difference when it matters.</li>\n<li>We leave out Israelite tales and stories with no sound basis.</li>\n</ul>\n<h2>Why we write this way</h2>\n<p>The stories are written in plain, everyday language, the way a friend would tell you a story. We chose this so that someone reading an explanation of the Quran for the first time never feels they are facing a difficult book. The verses themselves are never reworded: the Arabic is the mushaf text, and the English meanings are quoted from Saheeh International as they are. The everyday language is only for our own words that explain and connect.</p>\n<h2>Scholarly review</h2>\n<p>All the content is still a <b>draft</b> and has not yet been reviewed by a qualified scholar. We have done many internal reviews and fixed hundreds of notes, but that does not replace a scholar's review. So please don't rely on the app for a fatwa or a ruling; ask people of knowledge.</p>\n<p>Found a mistake? We would be grateful if you wrote to us from <a href=\"#contact\">Contact us</a>. We will fix it as fast as we can.</p>"
+  },
+  {
+   "id": "contact",
+   "t": "Contact us",
+   "s": "A note, a mistake, an idea, or just salam",
+   "body": "<p class=\"lead\">We read every message. If you found a mistake in a verse or a fact, tell us the surah or page so we can find it quickly.</p>"
+  },
+  {
+   "id": "privacy",
+   "t": "Privacy policy",
+   "s": "What we keep about you, and what we don't",
+   "body": "<p class=\"lead\">In short: reading needs no account, we don't track you, and we never sell or share your data with anyone.</p>\n<h2>What stays on your own device</h2>\n<p>The app keeps a few things in your browser (local storage) so it remembers you: where you stopped reading, the stories you finished, your khatma, your font, colour and language settings, and what you write in your reflection notebook. This stays on your device only and never reaches us. You can delete it at any time by clearing this site's data in your browser settings.</p>\n<h2>No tracking</h2>\n<p>We use no ads, no tracking cookies and no analytics tools from any third party. Fonts, pictures and audio are all served from our own site.</p>\n<h2>An anonymous count of visits</h2>\n<p>To know whether the stories are reaching people, we count a few things without knowing who you are: how many devices opened the app each day and in which language, whether it was a first visit or a return (and roughly how many days later), whether they came in through the app's link or a story's link, how many times each story was started and finished, and how many times the share and install buttons were pressed.</p>\n<p>The count uses no cookie and no number that tells you apart from anyone else, and your IP address is not stored with it. Your own device remembers the dates of its first and last visit and tells us only \"one more\". What we keep is daily totals, such as \"40 devices started the story of Ad-Duha today\". And if your browser asks not to be tracked (Do Not Track or Global Privacy Control), we don't count you at all.</p>\n<h2>Hosting</h2>\n<p>The app is hosted on Cloudflare. Like any website, the server sees your IP address and browser type when you open a page, to deliver it and protect it from attacks. These are technical logs that Cloudflare keeps for a short time under its own policy, and we don't use them to identify you.</p>\n<h2>The contact form</h2>\n<p>When you send us a message, we keep what you wrote: your message, its type, your name and email if you gave them (both optional), and the page you sent it from. We use it only to read your note and to reply if you left an email, and it is deleted automatically after one year. Your IP address is used briefly, in hashed form and never stored with the message, to stop spam, and is deleted after one hour.</p>\n<h2>Gifting a story</h2>\n<p>If you gift a story to someone, the gift link carries a random code made by your device, so you can see how many people opened your gift and how many finished it. The device of whoever opens the link makes a second random code so it is not counted twice. Neither code is tied to a name or an email, and we cannot tell from them who gave or who opened.</p>\n<h2>Teacher mode</h2>\n<p>An account is only for a teacher who wants to save lesson kits or open a virtual class: we keep their email, their name if they gave one, and their password in a scrambled form we cannot read. A student joins a class with its code and a name of their own choosing, which need not be their real name, and what they write in their notebook is seen only by their teacher. When the teacher deletes the class, everything written in it is deleted with it.</p>\n<h2>Children</h2>\n<p>The kids' corner asks children for no information at all, and their progress stays on the device.</p>\n<h2>Your rights</h2>\n<p>Want us to delete a message you sent, or a teacher account? Write to us from <a href=\"#contact\">Contact us</a> with the same email and we will delete it.</p>\n<h2>Changes</h2>\n<p>If we change this policy, we will update the date below and explain what changed.</p>\n<p>Update of 4 December 2026: we added the anonymous count of visits, and spelled out what is kept when a story is gifted and in teacher mode.</p>\n<p class=\"dim\">Last updated: 4 December 2026</p>"
+  },
+  {
+   "id": "terms",
+   "t": "Terms of use",
+   "s": "A simple agreement between us",
+   "body": "<p class=\"lead\">By using Surah Stories you agree to these terms. We kept them short and clear.</p>\n<h2>What the content is</h2>\n<p>The stories and explanations are an effort to bring the meanings of the Quran closer and make them simpler, built on the books of tafsir listed in <a href=\"#method\">Sources and method</a>. The content is still a draft not yet reviewed by a scholar, so it is for reading and reflection, not for fatwas or deriving rulings. For religious questions, ask people of knowledge.</p>\n<h2>The Quran</h2>\n<p>The text of the Quran is the word of Allah, and we claim no rights over it. We take great care to quote it accurately; if you find a mistake in a verse, please tell us right away.</p>\n<h2>Using the app</h2>\n<ul>\n<li>The app is free for personal and educational use, at home, in the mosque and at school.</li>\n<li>You are welcome to share stories, cards and pictures with the share buttons. We'd love you to.</li>\n<li>Please don't copy the content wholesale and publish it under your name, sell it, or change it and attribute it to us, without our permission.</li>\n<li>Don't try to break or overload the app, or send spam through the contact form.</li>\n</ul>\n<h2>Translations and audio</h2>\n<p>English meanings of the verses are from Saheeh International, and recitation is by Mishary Alafasy. Their rights belong to their owners.</p>\n<h2>No warranty</h2>\n<p>We do our best to keep the content correct and the app working, but it is provided \"as is\", without warranty. Any part of it may change or stop.</p>\n<h2>Changes</h2>\n<p>We may update these terms. If you keep using the app after an update, you accept the new version.</p>\n<p class=\"dim\">Last updated: 1 December 2026</p>"
+  }
+ ],
+ "form": {
+  "kind": "What is your message about?",
+  "kinds": {
+   "note": "A note on the content",
+   "error": "A mistake in a verse or fact",
+   "idea": "An idea or suggestion",
+   "other": "Something else"
+  },
+  "text": "Your message",
+  "text_ph": "Write here… if it's about a story, mention the surah",
+  "name": "Your name",
+  "email": "Your email",
+  "opt": "(optional)",
+  "email_hint": "If you'd like a reply",
+  "send": "Send",
+  "sending": "Sending…",
+  "ok_t": "Message received",
+  "ok_s": "Thank you. We'll read it soon, and reply if you left an email.",
+  "again": "Send another message",
+  "err_text": "That's a bit short, tell us a little more.",
+  "err_email": "That email doesn't look right.",
+  "err_wait": "You've sent several messages. Please try again in an hour.",
+  "err_net": "We couldn't send it. Check your connection and try again.",
+  "privacy": "By sending, you agree to the <a href=\"#privacy\">privacy policy</a>."
+ }
+}

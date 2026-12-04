@@ -1,0 +1,7 @@
+- [aqidah] "And breathed into him of My soul" (15:29): the Arabic calls *min ruhi* a possessive of honor (the soul is created, attributed to Allah to honor Adam), with its own editorial note that this needs checking; Saheeh's token "of My [created] soul" kept, prose translated faithfully.
+- [aqidah] Iblees's refusal: "this arrogance was in reality arrogance toward Allah's command ... so he became a disbeliever", with 2:34: translated as is. "The first racism in history" kept as the Arabic says.
+- [aqidah] al-Sa'di: Allah answering Iblees's request was "not an honor for him", a test: translated literally.
+- [hadith] The hadith of the bridge (*qantarah*) from Abu Sa'id al-Khudri via Ibn Kathir, with the Arabic's own note that its wording needs confirming: translated faithfully, note kept.
+- [arabic] *hama'*, *masnun*, *salsal* explained as in the Arabic; Saheeh renders the whole as "clay from an altered black mud". *rajim* = "expelled" (15:34) linked to "every devil expelled" (15:17): Saheeh adds "[from the mercy of Allah]" in 15:17 only.
+- [term] *ghawi* ("deviator") vs "the one astray" (al-Sa'di's distinction) transliterated and explained.
+- [other] Unmarked ayahs made tokens: 2:34, 15:17, 16:99, and the repeated quotes of 15:26-50. "Allah is Forgiving, Merciful" in Satan's whisper and "the she-camel of Allah" as an example of the possessive left as plain prose (not quoted as ayahs).

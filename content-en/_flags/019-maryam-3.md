@@ -1,0 +1,9 @@
+- [aqidah] Abraham asking forgiveness for his father (19:47): al-Sa'di's explanation (he stopped and disowned him once it was clear he was an enemy of Allah) kept; "shirk" glossed.
+- [aqidah] "whoever worships other than Allah has worshipped Satan": literal.
+- [aqidah] Ibn Kathir's judgment on the Idrees and Angel of Death story ("from the reports of Ka'b al-Ahbar, the Isra'iliyyat... objectionable"): kept; Isra'iliyyat glossed.
+- [ruling] 19:58 is an ayah of prostration, "it is Sunnah to prostrate": kept as the Arabic's editorial note.
+- [hadith] "What stops you from visiting us more often...": Sahih al-Bukhari via Ibn Kathir, meaning translated.
+- [attribute] "And never is your Lord forgetful", al-Sa'di "Allah is the One who willed that, because of the wisdom He has in it": literal.
+- [arabic] *ya abati* (tender form of "O my father"); *siddiq* ("a man of truth"); *mukhlas/mukhlis* two readings (Saheeh "chosen"); *lisana sidqin* ("a tongue of truth", Saheeh "a reputation of high honor"); *ahl* (Saheeh "his people", the Arabic "his family"); *wastabir*: all explained in prose.
+- [term] al-Khalil glossed "the close friend of Allah"; "as You sent blessings upon Abraham" (salah formula) translated as is.
+- [other] unmarked quotes made tokens: 19:30, 25:63, 19:4, 37:102, 1:7, 20:29-30, 93:3, 19:90.

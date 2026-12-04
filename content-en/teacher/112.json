@@ -1,0 +1,52 @@
+{
+ "s": 112,
+ "line": "A story about one question: who is your Lord?",
+ "about": "Four ayahs that answer the biggest question, and a man who loved them, so Allah loved him.",
+ "hook": {
+  "q": "If someone came to you and said, \"Introduce me to your Lord in just four sentences,\" what would you say?",
+  "tip": "Have each of them write one sentence. Gather four sentences from them. Then say: Allah Himself answered this question in four ayahs. Let's compare."
+ },
+ "story": {
+  "text": [
+   "It is reported that the idol-worshippers of Makkah came to the Prophet ﷺ and said to him: \"Tell us the lineage of your Lord.\" They were used to every god they worshipped having a story and a family tree. So the answer came down: just four ayahs.",
+   "Its name is \"Al-Ikhlas\", and ikhlas means making your worship purely for Allah, without mixing anyone in with Him."
+  ],
+  "moment": "Because it is the description of the Most Merciful, and I love to recite it.",
+  "momentNote": "A Companion was leading a group on a mission, and every prayer he would finish his recitation with {{112:1|Say, \"He is Allah, [who is] One}}. When they asked him why, he said this sentence, and the Prophet said: «Tell him that Allah loves him».",
+  "tip": "Make this story the end of the story: a man loved a surah because it talks about Allah, so Allah loved him. Pause for two seconds before the Prophet's words."
+ },
+ "ayat": [1, 4],
+ "words": [
+  { "w": "الصمد", "a": 2, "m": "the One sought in all needs", "ex": "And perfect in His attributes, the One all creation needs." },
+  { "w": "كفوا", "a": 4, "m": "a match, an equal", "ex": "There is no one equal to Him, not in His names, not in His attributes, and not in His actions." },
+  { "w": "أحد", "a": 1, "m": "unique, with nothing like Him and no partner", "ex": "Not only one in number." }
+ ],
+ "wordsSrc": "al-Sa'di, Ibn 'Ashur and al-Tafsir al-Muyassar",
+ "latifa": {
+  "t": "Why ahad, and not wahid?",
+  "body": "Both words mean \"one\". Ibn 'Ashur explains a fine difference: wahid is a normal description that can be said about anything. But ahad is a form that shows that oneness is firmly fixed in Him, part of who He is, unchanging.",
+  "ask": "Look at the first word in the surah after \"He is Allah\", and at the last word. What do you notice?",
+  "answer": "It begins with ahad and ends with ahad. The first says He is unique; the last says there is no one equal to Him.",
+  "src": "Ibn 'Ashur, al-Tahrir wa al-Tanwir"
+ },
+ "discuss": {
+  "q": "Al-Samad is the One you turn to in your need. What's the first thing you do when things close in on you?",
+  "reveal": "All of creation, in the heavens and on earth, needs Him and asks Him for what they need. That is al-Samad: the One everyone needs, who needs no one.",
+  "kbar": "A question for adults: the Prophet said it is \"equal to a third of the Qur'an\". Ibn 'Uthaymeen points out that it equals it in reward, but does not take its place. What's the difference?",
+  "src": "al-Sa'di and Ibn 'Uthaymeen"
+ },
+ "events": ["The idol-worshippers say: Tell us the lineage of your Lord", "Revealed: Say, \"He is Allah, [who is] One\"", "Allah, the Eternal Refuge", "He neither begets nor is born", "Nor is there to Him any equivalent"],
+ "orderT": "Put the question and the answer in order",
+ "close": {
+  "say": "The One everyone needs needs no one.",
+  "ask": "If someone asked you \"Who is your Lord?\", what would you say? And what need did you take to a person today before taking it to Allah?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What does \"Al-Ikhlas\", the surah's name, mean?", "o": ["Making your worship purely for Allah", "Memorising the Qur'an", "Praying a lot", "Being honest in trade"], "a": 0, "why": "Not mixing anyone in with Allah, and the surah teaches exactly that." },
+  { "f": "fh", "q": "What did the Companion say when they asked why he ended every prayer with {{112:1|Say, \"He is Allah, [who is] One}}?", "o": ["Because it is short", "Because it is the description of the Most Merciful, and I love to recite it", "Because I don't know any other", "Because people love it"], "a": 1, "why": "And the Prophet said: Tell him that Allah loves him." },
+  { "f": "fh", "q": "{{112:3|He neither begets nor is born}} answers the idol-worshippers' question. What was their question?", "o": ["How old is He?", "Tell us the lineage of your Lord", "Where does He live?", "What does He love?"], "a": 1, "why": "They asked about His lineage, and the answer is: He has none." },
+  { "f": "td", "q": "Why does Allah not beget, as Ibn 'Uthaymeen explains?", "o": ["Because He needs no one, and nothing resembles Him", "Because He is far away", "Because He doesn't want to", "There is no reason"], "a": 0, "why": "People want children because they are in need, and Allah doesn't need anyone." },
+  { "f": "td", "q": "The surah equals a third of the Qur'an. Can it replace Al-Fatihah in the prayer?", "o": ["Yes, it can", "No: it equals it in reward but does not take its place", "Yes, if you recite it three times", "Only at night"], "a": 1, "why": "Ibn 'Uthaymeen: it equals it in reward, but does not take its place." }
+ ],
+ "srcs": ["Musnad Ahmad and Sunan al-Tirmidhi (the question \"Tell us the lineage of your Lord\"; al-Tirmidhi preferred that it is mursal, so it is told as \"it is reported\")", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Sa'di", "Ibn 'Uthaymeen", "al-Tafsir al-Muyassar", "Sahih al-Bukhari (5013, 7375) and Sahih Muslim (811, 813)"]
+}

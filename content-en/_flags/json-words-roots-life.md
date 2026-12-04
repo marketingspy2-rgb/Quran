@@ -1,0 +1,15 @@
+- [other] entries.9.core.3: the checker reports "7 Arabic words left"; all 7 come from the four {n:...} count tokens (kept unchanged as required), no other Arabic in the unit.
+- [other] all units: {n:...}/{s:...} tokens are kept; note the build (scripts/words.mjs AR()) renders them in Arabic-Indic digits, which will show inside English text.
+- [attribute] entries.1.core.1, entries.1.senses.1.d: Allah's name al-Akhir rendered "the Last: the One who remains after everything has passed away", as in the Arabic.
+- [attribute] entries.2.core.1: al-Hayy rendered "the Ever-Living: perfect life, not preceded by nonexistence and not followed by death".
+- [aqidah] entries.3.core.1: "Death isn't pure nothingness; it's something Allah created", translated as is.
+- [ruling] entries.3.senses.5.d: carrion (an animal that died without lawful slaughter) "eating it is forbidden", translated as is.
+- [term] entries.7.*: fitnah kept as *fitnah* and glossed (test, trial, burning, shirk, distraction); Saheeh "fitnah" kept in 2:191 token.
+- [term] entries.7.senses.2.d: "الشرك وفتنة المؤمن عن دينه" rendered "shirk, and pressuring a believer away from his religion".
+- [arabic] entries.0.senses.2.d, 0.senses.4.d, 0.senses.5.d, 5.senses.5.d, 12.senses.5.d: short Qur'anic phrases (2 words, or paraphrased in the Arabic without full quote) given in transliteration with a gloss instead of a token, e.g. *qutufuha daniyah*, *karratun khasirah*.
+- [arabic] entries.8.senses.3.d: *bala'an hasanan* explained as "a good test"; Saheeh 8:17 token "a good test" added in brackets.
+- [arabic] entries.2.core.3, 2.senses.6.d: *al-hayawan* (29:64) explained as an intensive form "true, complete life"; Saheeh renders it "the [eternal] life".
+- [arabic] entries.1.core.3: the kasra/fatha difference akhir/akhar explained in words.
+- [other] entries.6.senses.5.d: the ⟨VERSE⟩ marker guessed 58:16; the sense's example ref is 63:2, so the 63:2 token was used (same phrase).
+- [other] entries.10.senses.3.d: repeated phrase "إنه لا يفلح الظالمون"; the sense's example ref 6:21 used.
+- [source] entries.5.core.0, 10.core.0: "according to Ibn Faris" (two/more root meanings) kept as attributed.

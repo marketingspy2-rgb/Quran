@@ -1,0 +1,12 @@
+- [hadith] Shaddad ibn Aws "The first thing to be lifted from people is humility": the Arabic's «وفي إسناده كلام» rendered "there is criticism of its chain"; the 'Ubadah ibn al-Samit wording from al-Tirmidhi translated literally. *Khushu'* glossed "humility".
+- [arabic] *khashi'* in 59:21 ("humbled") and 57:16 ("humbly submissive"): the Arabic's "the same word" point explained in prose since Saheeh uses two renderings.
+- [arabic] 57:20 *al-kuffar* = farmers (Saheeh "the tillers"): explained that the word usually means "the disbelievers" and why Ibn Kathir reads it as farmers (*kafir* = one who covers).
+- [arabic] *al-gharur* (57:14, "the Deceiver") vs *al-ghurur* (57:20, "delusion"): vowel difference explained with "with an *a*" / "with a *u*"; tokens unchanged.
+- [arabic] *qaffayna* from *qafa* (back of the head), and *kiflayn* "two shares": explained in prose.
+- [aqidah] 57:22 the Preserved Tablet: al-Sa'di literal. 57:25 "Our Lord knows everything beforehand, but He wants to make clear and show people who supports Him": literal; Saheeh's "make evident" kept in the token.
+- [aqidah] "the Scripture ... is Allah's own speech, which came down from Him, not created": translated literally («مو مخلوق»).
+- [arabic] *anzala* for iron: Saheeh 39:6 has "produced" for the same verb; I added a short bracket "(where the Arabic verb is the same one, *anzala*, 'sent down')" so the comparison makes sense. The Arabic's editorial note on the differing views kept.
+- [ruling] 57:25 "great military might": al-Sa'di's "tools of war, such as weapons and armour" and "the force that protects justice" kept; the Arabic's sensitive-point note kept.
+- [term] 57:19 *siddiqun*: heading rendered "The truthful ones"; Saheeh has "supporters of truth" in the token. *Al-sirat* glossed "the Bridge over Hell" (gloss mine).
+- [other] 57:27 monasticism and the Christians: al-Sa'di's wording translated literally ("the Christians were softer of heart than others when they were following the law of Jesus").
+- [other] the five-words list: each item gives Saheeh's word in bold with the Arabic transliteration in brackets (no tokens inside bold).

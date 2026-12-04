@@ -1,0 +1,11 @@
+- [arabic] 8.tadabbur: «تتجافى جنوبهم عن المضاجع»: Saheeh "They arise from [their] beds" kept; prose adds the literal image "their sides draw away from their beds".
+- [arabic] 24.tadabbur: «يصلون على النبي»: prose explains the verb yusalluna shares the word salah (prayer), since Saheeh renders "confers blessing".
+- [arabic] 12.tadabbur: «في بيوت»: Saheeh "in mosques" kept; prose notes the Arabic says "houses".
+- [ruling] 5.tadabbur: distinction between sahw fi al-salah (forgetfulness in prayer, happened even to the Prophet ﷺ) and sahw 'an al-salah (neglecting prayer itself), translated as is.
+- [ruling] 4.tadabbur: prayer without presence of heart "is valid and has reward, but the reward is in line with what the heart took in" (al-Sa'di), literal.
+- [ruling] 2.tadabbur: the middle prayer = 'Asr, per the tafsir.
+- [ruling] 13.tadabbur: "fas'aw" not meaning running; leaving trade only for the time of the prayer (al-Sa'di), literal.
+- [aqidah] 6.tadabbur: Fajr attended by the angels of the night and of the day (al-Muyassar), literal.
+- [aqidah] 23.tadabbur: two views on "depressed life" (grave punishment / general hardship); al-Sa'di's preference for physical blindness; the note that sadness is not itself turning away, kept.
+- [term] 4.tadabbur: khushu' rendered "humility (khushu')"; 2.tadabbur qanit "obedient, humble and lowly".
+- [other] 18.tadabbur: Saqar kept as in Saheeh, glossed as Hell.

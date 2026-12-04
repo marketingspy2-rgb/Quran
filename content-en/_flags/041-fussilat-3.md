@@ -1,0 +1,9 @@
+- [arabic] "A mighty Book" section (*'aziz*): Saheeh "mighty"; the Arabic glosses it as منيع, rendered "unassailable, well guarded".
+- [other] paragraph on 41:46 (al-Sa'di «وأنه لا تزر وازرة وزر أخرى»): the ayah phrase inside his quote rendered as a Saheeh token from 6:164 (the phrase recurs in 6:164, 17:15, 35:18, 39:7, 53:38; ref chosen by me).
+- [other] "Knowledge of the Hour" (start of the 25th juz'): kept as the Arabic says, with its editorial note; *juz'* glossed as one of the thirty parts.
+- [arabic] "Man" section: «يدعي ويدعي ويدعي» rendered "He calls on Allah, and calls, and calls" to match Saheeh "supplication".
+- [other] Ibn Kathir's second meaning of 41:53 («المواد والأخلاط ... علم التشريح»): "substances, humors, and wondrous forms ... science of anatomy", translated literally.
+- [aqidah] "Every time people discover something new ... one of the signs of Allah": the Arabic links modern discoveries to 41:53; translated as is.
+- [arabic] "The circle": added a short note that *ayat* means both verses and signs, to keep the Arabic's link between "signs in the Book" and "signs in the universe".
+- [arabic] last paragraph (*istakhaffa*, «استخفهم ... ما انخف»): Saheeh 43:54 "bluffed"; the wordplay explained as "made them light, easy to push around ... wouldn't be pushed".
+- [other] uncited ayah quotes without tashkeel made into tokens: 41:26, 43:23, 45:25, 44:36, 41:14, 41:3, 41:5, 45:17, 43:65, 42:14, 42:49, 43:51, 42:33, 45:18, 45:23, 44:31, 43:22, 43:54, 42:13, 42:15, 41:30, 40:1-3. «إنا وجدنا آباءنا» used 43:23 where the Arabic says "the affluent in every town", 43:22 in the juz' summary.

@@ -1,0 +1,11 @@
+- [attribute] 68:42 «يكشف عن ساق» and the hadith «يكشف ربنا عن ساقه»: rendered literally "Our Lord will uncover His shin" (Saheeh 68:42 "the shin will be uncovered"); al-Sa'di/al-Muyassar "a shin that nothing resembles", "an attribute of Allah that befits His majesty ... we do not imagine it" kept as is. Both views (attribute / "a day of distress and severity") given as in the Arabic, and the Arabic's own "needs careful shar'i review before publishing" note kept. The Arab idiom "قامت الحرب على ساق" rendered literally "the war stood on a shin" with its meaning.
+- [arabic] 68:34 / 68:17 *jannat* vs *al-jannah*: the contrast relies on one Arabic word for both "garden" and "Paradise"; added "the same word".
+- [arabic] 68:44 *sanastadrijuhum* / *istidraj* from *daraj* (steps, staircase): Saheeh "We will progressively lead them [to punishment]"; transliterated and explained so the staircase image holds. "استدراج" rendered "being led on step by step".
+- [arabic] 68:48 *makzum*, linked to *kazm* (suppressing anger): transliterated with explanation.
+- [arabic] 68:51 *la-yuzliqunaka*: Ibn 'Abbas/Mujahid «ليعينونك» rendered "to strike you with the evil eye"; Ibn Kathir's statement that the evil eye is real "by Allah's command" kept.
+- [aqidah] "the evil eye, its striking and its effect, is real, by Allah's command": translated faithfully.
+- [other] Jonah's supplication, given by al-Sa'di without tashkeel, is 21:87; written as tokens. 73:11 (Al-Muzzammil), 67:29, 67:1, 67:10 quoted without tashkeel: written as tokens.
+- [other] al-Sa'di "the whale had closed over him" (قد كظمت عليه) and "ثلاث كلمات" rendered "three phrases".
+- [other] «كصياصي البقر» rendered literally "like the horns of cattle" (al-Sa'di's image); a reviewer may prefer a smoother rendering.
+- [other] "the last surah in the Juz' of Tabarak, and its first in the mushaf": rendered "the last surah of the Juz' of Tabarak (the 29th of the Qur'an's thirty parts) on our journey, though it comes first in the mushaf" to make the reading-order point clear.
+- [hadith] "It is not fitting for anyone to say: I am better than Jonah son of Matta" (two Sahihs): translated; the "hadith numbers need confirming" note kept.

@@ -1,0 +1,10 @@
+- [aqidah] "He left in anger" chapter, 21:87 *mughadiban* : "angry with his people / angry for the sake of his Lord, not with Allah" rendered in the scholars' words; "some of the Salaf said: angry with his Lord" kept as in the Arabic. Same point as the Arabic's sensitive[] list.
+- [aqidah] 21:87 "thought that We would not decree anything upon him" : Ibn 'Abbas's "from *qadr*, not from *qudrah*" kept with both Arabic words transliterated and glossed; I added one sentence quoting Saheeh's rendering so the reader links the token to the explanation. Please check.
+- [aqidah] *abaqa* ("ran away"), *mulim* ("blameworthy"), "of the wrongdoers" : rendered with the Saheeh tokens and the scholars' explanations; no words "sin" or "disobedience" added, as in the Arabic.
+- [ruling] "The lot fell on him" chapter : Ibn al-'Arabi "Drawing lots over throwing a human being into the sea is not permissible" translated faithfully.
+- [hadith] "It is not fitting for a servant..." (al-Bukhari 3416, 4630; Muslim 2377), "...has lied" (al-Bukhari 4604), and Muslim's hadith of Jonah saying the talbiyah : meanings translated faithfully; I glossed talbiyah briefly in brackets. The Arabic sources line lists Muslim "166" while its sensitive[] list says "325"; I kept both as they are. Please check the number.
+- [arabic] 21:87 Dhun-Nun : Saheeh has "the man of the fish"; I wrote the Saheeh token and then "in Arabic *Dha al-Nun*, Dhun-Nun". 68:48 "the companion of the fish" matches Saheeh.
+- [arabic] 21:84 / 21:88 *fa* vs *wa* ("so" vs "and") : in Saheeh both read "So We responded... and"; the difference is in the second joining, explained in prose.
+- [arabic] 37:142 / 37:145 / 68:49 *mulim*, *saqim*, *madhmum* : "three words on the same pattern" only shows with the transliteration; added in brackets.
+- [other] "An empty shore" chapter : the unmarked quote of 11:40 ("none had believed with him, except a few") in the Arabic prose was made a {{11:40|...}} token.
+- [source] Al-Qalam "one of the early Makkan surahs" : the Arabic's own sensitive[] note says this needs review; translated as is.

@@ -1,0 +1,22 @@
+- [aqidah] 4.body, 4.src.2-4: Allah's "being with" and nearness rendered as the tafsir explains it ("being with by knowledge and encompassing", "nearness by His knowledge... special nearness by answering"); 26:62 "with me is my Lord" as gentleness and care, per Ibn 'Ashur.
+- [aqidah] 0.body: 9:40 "Allah is with us" kept as "help, victory and support", as the Arabic says.
+- [attribute] 3.src.3: "their forelocks are in Allah's hand" kept literally.
+- [arabic] 7.hook/7.body: *tawwabin* point (the word carries repetition) explained in prose; Saheeh's "constantly repentant" kept in the token.
+- [arabic] 7.body: *ta'if* (7:201) given its literal sense "one who circles around" to carry Ibn 'Ashur's image; Saheeh has "impulse".
+- [arabic] 9.body: *alam ya'n* (57:16) glossed in prose.
+- [arabic] 10.body/10.src.1: al-Razi's point on *inna* and *jami'an* kept with transliteration; *ghaffar* as an intensive form, token keeps Saheeh "Perpetual Forgiver".
+- [arabic] 14.hook/14.body: *kazm* (waterskin tied shut) explained in prose; token keeps Saheeh "restrain anger".
+- [arabic] 17.body: *sabrun jamil* glossed "beautiful patience"; token keeps Saheeh "patience is most fitting".
+- [arabic] 18.body: *zahrah* (20:131) "literally a flower; Saheeh renders it 'splendor'".
+- [arabic] 25.body: *ta'saw* (57:23) "grieving intensely; Saheeh renders it 'despair'".
+- [term] 8.body: taqwa rendered "fearing Allah" with the word kept once; elsewhere "God-conscious" for al-muttaqin.
+- [ruling] 6.body/6.src.3: prayers expiate only minor sins, major sins need repentance (al-Sa'di), rendered as is.
+- [ruling] 11.body/11.src.2: repentance from wronging people includes clearing the right and praising him in place of the backbiting; the text's own advice to ask scholars about specific rights kept.
+- [ruling] 13.body/13.src.1/13.src.3: permission for the wronged to complain publicly within limits, and pardon not commanded when it would not reform; rendered faithfully.
+- [aqidah] 12.body/12.src.0: al-Sa'di's two views of evil deeds being "replaced" with good, kept with "this is the apparent meaning of the ayah".
+- [aqidah] 12.src.1-2: Abu al-Su'ud ('asa from Allah is a firm commitment) and Abu Hayyan (stays between hope and fear) kept side by side.
+- [other] 19.body: occasion of 24:22 (Abu Bakr and the relative in the incident of al-ifk) given as "the scholars of tafsir mention".
+- [other] 20.body/20.src.2: Ibn 'Ashur's remark that the guarantee may have been meant for the first emigrants kept as is.
+- [other] 21.body/21.src.2: Ibn 'Ashur's caveat that 65:7 is not a promise to every person in hardship kept.
+- [source] 23.src.3: the Arabic quote breaks off mid-sentence ("if he loves something"); rendered with a trailing "...".
+- [other] 24.src.2: *yastarji'* rendered by quoting 2:156 as a token, which is what the term means.

@@ -1,0 +1,55 @@
+{
+ "s": 97,
+ "line": "A story about a night longer than a lifetime",
+ "about": "Five ayahs about the night the Qur'an began to come down: one night better than a thousand months.",
+ "hook": {
+  "q": "If they told you: you have one night whose reward equals your whole life, what would you do with it?",
+  "tip": "Have them write their answer on a small piece of paper. Don't read them now. At the end of the lesson, come back to them."
+ },
+ "story": {
+  "text": [
+   "In Ramadan, on one night, the Qur'an began to come down. In Arabic the word is anzalnahu, \"We sent it down\", without naming the Qur'an (the English translation adds it to make the meaning clear), because it is present in every heart.",
+   "And this night is better than a thousand months, meaning a whole human lifetime and more. The angels and Gabriel (Jibril) come down on it in great numbers, with blessing and mercy, and it is peace from sunset until dawn rises."
+  ],
+  "moment": "Allah the Exalted began sending down the Qur'an in Ramadan, on the Night of Decree.",
+  "momentNote": "Al-Sa'di's words.",
+  "tip": "Let them work it out: a thousand months divided by 12 is how many years? About 83. Then ask them: how old is the oldest person you know?"
+ },
+ "ayat": [1, 5],
+ "words": [
+  { "w": "القدر", "a": 1, "m": "because of how great its standing and its virtue are with Allah", "ex": "The second reason: because in it is decreed what will happen in the year, of life spans and provision." },
+  { "w": "ألف شهر", "a": 3, "m": "the lifetime of a man granted a long life, eighty-odd years", "ex": "Good deeds on it are better than the deeds of a thousand months without a Night of Decree." },
+  { "w": "والروح", "a": 4, "m": "Gabriel (Jibril, peace be upon him)", "ex": "He comes down with the angels on this night." },
+  { "w": "سلام", "a": 5, "m": "safe from every harm and evil", "ex": "And al-Muyassar says: it is all security." },
+  { "w": "مطلع الفجر", "a": 5, "m": "it begins at sunset and ends at the break of dawn", "ex": "The whole night, from Maghrib to Fajr." }
+ ],
+ "wordsSrc": "al-Sa'di, as in the surah's story",
+ "latifa": {
+  "t": "Why don't we know exactly which night it is?",
+  "body": "In Sahih al-Bukhari, the Prophet ﷺ came out to tell his Companions about the Night of Decree, but found two men quarrelling, and the knowledge of which night it is was lifted. But he said afterwards: «And perhaps that is better for you, so seek it on the ninth, the seventh and the fifth».",
+  "ask": "How did losing the exact night turn out better for us?",
+  "answer": "Instead of standing in prayer on one night, we stand through all of the last ten nights, and every night we say: maybe this is it.",
+  "src": "Sahih al-Bukhari (2023)"
+ },
+ "discuss": {
+  "q": "\"And what can make you know\" came in Al-Qari'ah, and it comes here too. What's the difference between the two questions?",
+  "reveal": "In Al-Qari'ah the question was frightening. Here the question builds longing. Al-Sa'di says the meaning is: its matter is majestic, and its importance is great.",
+  "kbar": "A question for adults: the Prophet ﷺ said: «Whoever stands in prayer on the Night of Decree out of faith and seeking reward, his past sins are forgiven». What's the difference between standing in prayer that night, and standing in prayer out of faith and seeking reward?",
+  "src": "al-Sa'di, and al-Bukhari and Muslim"
+ },
+ "events": ["Allah sent the Qur'an down on the Night of Decree", "And what can make you know what is the Night of Decree", "Better than a thousand months", "The angels and the Spirit descend", "Peace it is until the emergence of dawn"],
+ "orderT": "Put the surah's ayahs in order",
+ "close": {
+  "say": "The surah began with something coming down, \"We sent it down\", and the angels coming down too. And it ended with something rising: {{97:5|the emergence of dawn}}.",
+  "why": "As if the whole night is a coming down from the heavens, until the morning rises.",
+  "ask": "Go back to the paper you wrote at the start of the lesson. After what you've learned, has your answer changed?"
+ },
+ "qs": [
+  { "f": "fh", "q": "Which month is the Night of Decree in?", "o": ["Sha'ban", "Ramadan", "Dhul-Hijjah", "Muharram"], "a": 1, "why": "Al-Sa'di: in Ramadan, in its last ten nights." },
+  { "f": "fh", "q": "A thousand months is about how many years?", "o": ["10 years", "83 years", "1000 years", "50 years"], "a": 1, "why": "Al-Sa'di: eighty-odd years." },
+  { "f": "fh", "q": "Who is \"the Spirit\" in the surah?", "o": ["The human soul", "Gabriel (Jibril), peace be upon him", "The wind", "The Qur'an"], "a": 1, "why": "The angels and the Spirit descend: Gabriel." },
+  { "f": "fh", "q": "Why don't we know the Night of Decree exactly?", "o": ["Because it is over", "Because two men quarrelled and the knowledge of it was lifted", "Because it is every night", "Because it is in another month"], "a": 1, "why": "Sahih al-Bukhari." },
+  { "f": "td", "q": "When does the Night of Decree end?", "o": ["At midnight", "At the emergence of dawn", "At noon", "At the night prayer"], "a": 1, "why": "{{97:5|Peace it is until the emergence of dawn}}." }
+ ],
+ "srcs": ["al-Sa'di", "al-Tafsir al-Muyassar", "Ibn 'Uthaymeen", "al-Bukhari (1901, 2023) and Muslim (760)", "al-Biqa'i, Nazm al-Durar", "Ibn 'Ashur, al-Tahrir wa al-Tanwir"]
+}

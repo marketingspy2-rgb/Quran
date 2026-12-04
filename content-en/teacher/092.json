@@ -1,0 +1,55 @@
+{
+ "s": 92,
+ "line": "A story about two roads",
+ "about": "Twenty-one ayahs: people running in every direction, and the surah divides them into two roads: one eased toward good, and one eased toward evil.",
+ "hook": {
+  "q": "Have you noticed that a good thing, once you've done it, gets easier the next time?",
+  "tip": "Let them give examples: the Fajr prayer, reading, charity. Say: today's surah says exactly this, and it says the opposite too."
+ },
+ "story": {
+  "text": [
+   "Allah swears by the night when it covers, the day when it appears, and the creation of male and female. Opposite things. And about what? That people's efforts are different.",
+   "One gives, fears Allah and believes, so good is made easy for him. Another withholds, thinks he needs no one, and denies, so evil is made easy for him. And at the end: a man who gives to someone who never did him a favour, wanting only his Lord's countenance."
+  ],
+  "moment": "So what is sworn by matches what is sworn about, and this is part of the eloquence of the Qur'an.",
+  "momentNote": "Ibn 'Uthaymeen's words: an oath by opposite things, about opposite deeds.",
+  "tip": "Draw two columns: \"gives, fears Allah, believes\" and across from them \"withholds, thinks himself free of need, denies\". Let them notice that each word faces another word."
+ },
+ "ayat": [1, 21],
+ "words": [
+  { "w": "يغشى", "a": 1, "m": "it covers over", "ex": "The night, when it comes and covers everything in its darkness." },
+  { "w": "تجلى", "a": 2, "m": "it comes out and shows itself", "ex": "The day, when it rises." },
+  { "w": "لشتى", "a": 4, "m": "scattered, varied", "ex": "Some people's work is all good, and some people's work is all evil." },
+  { "w": "تردى", "a": 11, "m": "when he dies", "ex": "The words of Mujahid. The word itself means he fell down." },
+  { "w": "تلظى", "a": 14, "m": "flaring up", "ex": "A fire that blazes." },
+  { "w": "يتزكى", "a": 18, "m": "he is cleansed by his giving", "ex": "Ibn 'Uthaymeen: he neither squanders nor is stingy." }
+ ],
+ "wordsSrc": "the surah's story, from Mujahid and Ibn 'Uthaymeen",
+ "latifa": {
+  "t": "\"Shall we not, then, rely on that?\"",
+  "body": "The Prophet ﷺ said: «There is not one of you but his seat in Paradise and his seat in the Fire have been written». The Companions asked: «Shall we not, then, rely on that?» He said: «Act, for each one is eased toward what he was created for». And he recited these ayahs.",
+  "ask": "If Allah is the One who makes things easy, where is my own choice?",
+  "answer": "You don't know what was written for you. What you do know is that the road is in front of you, and the easing comes after the step: you give, and it's made easy for you.",
+  "src": "al-Bukhari (4945) and Muslim (2647)"
+ },
+ "discuss": {
+  "q": "{{92:19|And not [giving] for anyone who has [done him] a favor to be rewarded}}. How many times have you given to someone because they gave to you before? What's the difference between that and the one in the ayah?",
+  "reveal": "Al-Muyassar says: his spending is not a repayment to someone who did him a kindness; rather, he seeks by it the countenance of his Lord, Most High. Returning a favour is good, but this person gives to someone who has done nothing for him, only for Allah.",
+  "kbar": "A question for adults: Ibn Kathir reports that part of the reward of a good deed is a good deed after it, and part of the punishment of a bad deed is a bad deed after it. Have you seen this in your life?",
+  "src": "al-Muyassar and Ibn Kathir"
+ },
+ "events": ["An oath by the night, the day, and male and female", "Your efforts are diverse", "Whoever gives, fears Allah and believes: eased toward ease", "Whoever withholds, thinks himself free of need and denies: eased toward difficulty", "His wealth won't help him when he falls", "The righteous one gives, seeking the countenance of his Lord, Most High", "And he is going to be satisfied"],
+ "close": {
+  "say": "The surah began with {{92:4|Indeed, your efforts are diverse}}: people running in every direction. And it ended with {{92:20|seeking the countenance of his Lord, Most High}}.",
+  "why": "At the start it asked you: where are you running? And at the end it answered you: the running that lasts is the running done for Allah.",
+  "ask": "The last time you gave something, was it to someone who had done you a favour? Or to someone who will never pay you back?"
+ },
+ "qs": [
+  { "f": "fh", "q": "What do the things Allah swears by have in common?", "o": ["They are all in the sky", "They are all opposites", "They are all animals", "They are all in Makkah"], "a": 1, "why": "Ibn 'Uthaymeen: He swore by opposite things." },
+  { "f": "fh", "q": "\"Gives\" in the surah means?", "o": ["Only money", "Wealth, status or knowledge", "Only food", "Gifts"], "a": 1, "why": "Ibn 'Uthaymeen." },
+  { "f": "fh", "q": "Ibn 'Abbas explains \"considers himself free of need\" as?", "o": ["He became rich", "He was stingy with his wealth, and thought he had no need of his Lord", "He travelled", "He learned"], "a": 1, "why": "Ibn Kathir reports it." },
+  { "f": "fh", "q": "What did the Prophet ﷺ say when they asked \"Shall we not, then, rely on that?\"", "o": ["Yes", "Act, for each one is eased toward what he was created for", "Be quiet", "Come back tomorrow"], "a": 1, "why": "Al-Bukhari and Muslim." },
+  { "f": "td", "q": "According to many scholars of tafsir, about whom did the last ayahs come down?", "o": ["'Umar", "Abu Bakr al-Siddiq", "'Ali", "'Uthman"], "a": 1, "why": "Ibn Kathir: there's no doubt he is included in them, and he is the one in this nation most deserving of their general meaning." }
+ ],
+ "srcs": ["al-Sa'di", "Ibn 'Uthaymeen", "al-Tafsir al-Muyassar", "Ibn Kathir", "al-Bukhari (4945) and Muslim (2647)", "Ibn 'Ashur, al-Tahrir wa al-Tanwir", "al-Biqa'i, Nazm al-Durar"]
+}

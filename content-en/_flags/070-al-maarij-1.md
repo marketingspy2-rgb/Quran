@@ -1,0 +1,12 @@
+- [arabic] paragraph on "owner of the ways of ascent": the Arabic explains *al-ma'arij* as the plural of *ma'raj* "a lift or stairway"; Saheeh renders *dhi al-ma'arij* "owner of the ways of ascent". Kept Saheeh in the token and the Arabic's explanation in prose, with *dhi al-ma'arij* transliterated.
+- [attribute] "the One to whom the angels ascend", "greets its Lord ... is granted nearness to Him, and rejoices at coming close to Him" (al-Sa'di on the ascent of souls): rendered literally, no interpretation.
+- [attribute] al-Sa'di "Because He is gentle, forbearing, He does not hasten" (رفيق حليم لا يعجل): rendered literally.
+- [aqidah] al-Sa'di's description of the believer's soul being admitted from heaven to heaven and the wicked soul refused and returned to the earth: rendered faithfully as al-Sa'di's words.
+- [hadith] Abu Sa'id, "it will be made so light for the believer that it is lighter for him than an obligatory prayer": translated; Ibn Kathir's note that two narrators are "da'if" (weak) and the "grade needs confirming" note kept.
+- [arabic] 70:8 *al-muhl*: Saheeh "murky oil", al-Sa'di "molten lead", al-Muyassar "dregs of oil". Token kept exact; added "Saheeh International renders it 'murky oil'" before al-Sa'di's explanation.
+- [arabic] 70:5 *sabran jamilan*: Saheeh "gracious patience"; the Arabic's discussion is of "beautiful patience" (الصبر الجميل), so I added that the Arabic literally means "beautiful patience" and used that in the prose.
+- [arabic] 70:18 *aw'a* "hoarded": the Arabic's point "put it in a container (وعاء) and shut it" and Ibn Kathir's *iika'* (tying a bag's mouth) do not show in "hoarded"; added a short note that *aw'a* comes from *wi'a'*, a container.
+- [arabic] 74:23 vs 70:17 "the same word": Saheeh renders *adbara* "turned back" (74:23) and "turned his back" (70:17); added *adbara* so the "same word" point holds.
+- [other] 71:5 Noah's words, quoted in the Arabic without tashkeel or quote marks: written as a token.
+- [source] "in the two Sahihs ... Abu Jahl said this prayer too" (8:32): kept as in the Arabic; not listed in the Sources block of the Arabic.
+- [other] names kept consistent with episode 2: al-Nadr, "the supplicant", *halu'*.

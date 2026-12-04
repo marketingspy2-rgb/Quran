@@ -1,0 +1,10 @@
+- [hadith] bedtime supplication "In Your name, my Lord, I lay down my side...": al-Bukhari and Muslim "in similar words", wording from Ibn Kathir; translated in full.
+- [hadith] the night-prayer opening (Muslim) and Abu Bakr's morning/evening supplication (al-Tirmidhi, *hasan gharib*, glossed): the words shared with 39:46 written as 39:46 tokens inside the hadith; the rest translated ("the evil of Satan and his *shirk*", with a short gloss).
+- [hadith] the old man with "acts of treachery and acts of wickedness" and Thawban's "I would not love to have the world...": "Ahmad alone reported it", the Arabic's "chain needs review" kept.
+- [aqidah] 39:53 "Allah forgives all sins" with al-Sa'di's list (including shirk) and Ibn Kathir's qualification "shirk is not forgiven for the one who does not repent of it": both translated as is, in the Arabic's order.
+- [aqidah] 39:57 al-Sa'di: *law* is a wish, not an argument from the decree ("a false argument..."): translated as is.
+- [aqidah] "the lesser death" (sleep) and Allah taking the souls (39:42): rendered with Saheeh's wording, no addition.
+- [arabic] *'ibadi* / *'abd*: added one sentence that the "slave" of the Episode 2 parable and "servant" here are the same Arabic word, so the story's link holds.
+- [term] *taqwa* in al-Sa'di's "instrument of rescue": rendered "fear of Allah (*taqwa*)", matching Saheeh's "those who feared Him".
+- [other] 'Ali's saying "There is no ayah in the Qur'an broader than this ayah" matched to the wording in 039-az-zumar-2 and 040-ghafir-3.
+- [other] uncited quotes without tashkeel made into tokens: 40:12, 40:83, 28:78, 40:50, and 39:46 inside the two hadiths.

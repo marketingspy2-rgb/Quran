@@ -1,0 +1,8 @@
+- [ruling] 12:55 Joseph asking for the post: al-Sa'di's view that it was for the general good, and the Arabic's editorial note that the ruling on asking for authority has details in fiqh, kept.
+- [ruling] 12:76 the stratagem (*hilah*) of the bowl: the Arabic's editorial note on its permissibility kept; Saheeh "Thus did We plan for Joseph" (*kidna*) left in the token without comment, as the Arabic gives none.
+- [aqidah] 12:67 the evil eye: al-Sa'di that Jacob feared the eye for his sons, and the balance of taking means while relying on Allah, translated as is.
+- [aqidah] 12:76 "until knowledge ends at the Knower of the unseen and the witnessed": translated literally.
+- [other] 12:77 the reports about Joseph's "theft": the Arabic's note that they were left out kept; nothing added.
+- [arabic] 12:55 *hafiz 'alim*: the Arabic explains two words; Saheeh renders them together "a knowing guardian"; explained with the "Saheeh International renders" pattern and the two list items headed *Hafiz* "guardian" and *'Alim* "knowing".
+- [arabic] 12:54 *makin*, *amin* ("established", "trusted") named in transliteration.
+- [other] Repeated phrases resolved: «ائتوني به» before = 12:50; «وكذلك مكنا ليوسف في الأرض» in the second episode = 12:21; «إنا نراك من المحسنين» in prison = 12:36; «وإنا له لحافظون» about Joseph = 12:12; «معاذ الله» to the wife = 12:23.

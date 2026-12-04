@@ -1,0 +1,10 @@
+- [attribute] "*al-Karim*, 'the Generous'" and the two views on why it is mentioned (Ibn 'Uthaymeen's "a hint at the answer... yet it is not permissible to be deluded"; Ibn Kathir's "This is a threat"): both translated faithfully; Saheeh's "the Generous" used throughout.
+- [attribute] "Allah gives the wrongdoer respite until, when He seizes him, He does not let him go" and "His giving respite, and His forbearance": rendered literally.
+- [attribute] hadith qudsi "Allah writes it for him, with Himself (عنده), as a complete good deed" (al-Bukhari 6491, Muslim 131): عنده rendered literally "with Himself"; our own translation of the hadith.
+- [arabic] "The Lord is *al-Karim*... the scribes are *kiram*": the echo is lost between Saheeh's "the Generous" and "Noble"; added one sentence that both words share the same root.
+- [aqidah] "even the action of the heart, Allah lets them see it, and they write it" (Ibn 'Uthaymeen) and the recording angels: translated literally.
+- [aqidah] "even intercession only happens when Allah permits it": the Arabic's own explanation, kept.
+- [aqidah] al-Sa'di "bliss... in the abode of the *barzakh*": *barzakh* glossed "the stage between death and the Resurrection".
+- [hadith] Ibn 'Umar "What deluded him, by Allah, was his ignorance" and 'Umar "Ignorance" (via Ibn Kathir): our translations; no رضي الله عنه in the Arabic, none added.
+- [hadith] "Whoever would be pleased to look at the Day of Resurrection" (al-Tirmidhi, *hasan gharib*): grading term glossed "good, but with a single chain"; the three surah openings inside it written as tokens.
+- [other] "holding your phone, and thinking of opening something that doesn't please Allah": the Arabic's modern example, kept as is.

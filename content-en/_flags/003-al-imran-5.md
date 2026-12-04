@@ -1,0 +1,9 @@
+- [ruling] 3:130 riba: rendered "Usury, *riba* (interest charged on a loan)"; the editorial note "riba is forbidden, a little of it or a lot, as in the ayahs of Al-Baqarah ... needs review" translated as is.
+- [term] *taqwa* (al-Sa'di: "Allah mentioned the word *taqwa* in these ayahs three times") kept in transliteration and glossed "fearing Allah", since the count depends on the Arabic word.
+- [arabic] 3:134 *kazm* (waterskin image) explained in prose; Saheeh token "restrain anger" kept. 3:141 *yumahhis* (gold in fire) explained; Saheeh "purify" kept.
+- [arabic] 3:143 Saheeh "wished for martyrdom": a short added note that the Arabic word literally means "death", because the next line says "they saw death with their own eyes".
+- [aqidah] 3:145 al-Sa'di "whoever has been decreed by destiny to die will die, even without a cause": translated as is.
+- [hadith] Abu Bakr's words "Whoever used to worship Muhammad..." and Ibn 'Abbas's "it was as if the people did not know..." (Ibn Kathir): translated as is; no grading in the Arabic.
+- [other] al-Sa'di's praise of Abu Bakr as "the greatest *Siddiq*" and "his companions who fought the apostates": translated as is.
+- [other] Editorial notes on the shout that the Prophet ﷺ was killed and on the archers (fifty, "even if you see us being killed", Sahih al-Bukhari) kept with "needs review".
+- [other] Unmarked quotes made tokens: 3:103, 3:110, 3:128 (recap), 7:201, 8:11, 3:159, 3:169, 3:173 (preview), and all unvoweled repeats of 3:130-155.

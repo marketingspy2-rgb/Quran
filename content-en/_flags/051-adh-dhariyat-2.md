@@ -1,0 +1,10 @@
+- [attribute] 51:47 *bi-aydin* (بأيد) : the Arabic follows Ibn Kathir and al-Sa'di that it means "with strength" (and flags this itself); token kept as Saheeh "with strength", prose "with strength"/"with mighty strength and power". Please confirm the presentation, since *ayd* is sometimes confused with *yad* (hand).
+- [attribute] 54:14 and 52:48 "Our eyes" (بأعيننا) : 52:48 Saheeh "in Our eyes" kept literally; 54:14 Saheeh has "under Our observation", so I added that the Arabic literally says "before Our eyes". The Arabic's gloss "under His protection and care" for 52:48 is translated as is.
+- [hadith] hadith qudsi "O son of Adam, devote yourself to My worship..." : grading kept as in the Arabic (al-Tirmidhi "hasan gharib", al-Albani sahih); "gharib" glossed as "narrated through a single chain", please check the gloss.
+- [aqidah] "Lot... is called a Muslim... all the prophets were upon it" : translated faithfully.
+- [arabic] 51:59 *dhanub* (bucket) vs *dhunub* (sins) : Saheeh "a portion"; kept the token and explained the literal meaning "a big bucket" in prose.
+- [arabic] 51:39 *rukn* : Saheeh "with his supporters"; the Arabic explains it as "side" (turned his face away). Added one sentence saying Saheeh renders it "with his supporters".
+- [arabic] 51:53 *a-tawasaw bihi* : Saheeh "Did they suggest it to them?"; the Arabic's image is a bequest/will passed from nation to nation, so I added the literal sense "hand it down to one another as a bequest".
+- [term] "shirk" glossed once as associating partners with Allah (al-Sa'di's "ترك الشرك").
+- [other] al-Sa'di's line "no creature on the earth or in the sky but that its provision is upon Allah" echoes 11:6 with an addition ("or in the sky"); kept as al-Sa'di's words, no token.
+- [other] The whole-juz' summary and the links to Juz' Tabarak and Qad Sami'a are the Arabic's own editorial notes (needs review), kept.

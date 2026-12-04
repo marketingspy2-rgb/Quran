@@ -1,0 +1,10 @@
+- [other] items.1044, items.1045 (Surah 'Abasa, the reproach of the Prophet ﷺ over Ibn Umm Maktum): rendered faithfully as a gentle reproach, following Abu al-Su'ud and Ibn 'Ashur; noted that Saheeh's "The Prophet frowned" names him where the Arabic only says "he frowned".
+- [arabic] items.1020, 1021, 1028, 1033, 1043, 1049, 1056, 1058: word-form points (intensive sami'/basir and kafur, ordinary vs subjunctive fa-ya'tadhirun, subat vs "rest", "its morning", singular nafs, 'ala vs min, the saktah of Hafs on bal ran) that Saheeh's English cannot show: tokens kept exact, explained in prose.
+- [arabic] items.1040 (nakal al-akhirah wa al-ula): Saheeh reads it as "the last and the first [transgression]", the note follows Ibn 'Ashur/Abu al-Su'ud (punishment of the Hereafter and of this world); token kept exact and the difference stated in one bracketed sentence.
+- [arabic] items.1067 (dhat al-buruj): Saheeh "great stars", the note is about constellations; explained in prose.
+- [source] items.1036.src.0 (Ibn 'Ashur quotes "a-idha kunna turaban wa rufatan inna la-mab'uthun"): this is not an exact ayah (17:49 has 'izaman wa rufatan); translated as a quote in plain double quotes, no token.
+- [aqidah] items.1025 (the human will and Allah's will, 76:29-30): rendered faithfully with Abu al-Su'ud's wording that His will is built on knowledge and wisdom.
+- [attribute] items.1071 (al-Ghafur al-Wadud, "the One who loves whoever obeys"): rendered literally, love affirmed as in the Arabic.
+- [aqidah] items.1023, 1027, 1059 (descriptions of Paradise and Hell): kept the Arabic's closing lines that these only bring the picture closer and Allah knows their reality.
+- [other] items.1022 (Mujahid "By Allah, they did not say it with their tongues"): rendered faithfully.
+- [other] items.1026 (refrain "Woe, that Day, to the deniers", repeated ten times): tokened with 77:19, the ayah the item is about.

@@ -1,0 +1,14 @@
+- [other] whole part: the prep produced no ⟨VERSE⟩ marks and an empty "saheeh" list for akhlaq (no surah key), so every quoted ayah was found by hand from the entries' "verses"/"r" refs and tokened (e.g. 28:25, 33:53, 39:32-33, 9:119, 26:215, 5:54, 3:159, 11:74-76, 2:273, 24:33, 3:180, 4:37, 2:109, 4:54, 4:32, 113:5, 21:37, 75:16, 20:83-84 ...). Please spot-check refs.
+- [attribute] 0.body, 0.src.3.q: Ibn 'Uthaymeen's point that 33:53 shows Allah "is described with shyness (haya'), but His shyness is not like the shyness of creation" is translated literally, with "there is nothing like Allah" (42:11 paraphrased, no token).
+- [term] 0.role, 0.body: haya' rendered "modesty"; Saheeh's "shyness" kept in the 28:25 and 33:53 tokens and *istihya'* explained.
+- [term] 2.body: *mudahanah* glossed as "flattering people at the cost of the truth".
+- [arabic] 3.body: *fazz* (rendered "rude [in speech]" by Saheeh) and *awwah* ("grieving") are explained following Ibn 'Uthaymeen / Ibn 'Ashur; *awwah* literally "one who sighs often" (3.src.2.q).
+- [arabic] 8.body: *kafil* in 16:91 means "guarantor"; Saheeh renders "a witness". Token kept, the literal meaning explained in prose.
+- [aqidah] 7.body: "Allah gives time but does not neglect, and has set for everything a fixed term" translated as is.
+- [hadith] 4.body, 4.h.0.q: the Bukhari hadith on the true miskin translated faithfully; the prose paraphrase kept as a paraphrase.
+- [arabic] 17.body, 17.src.2.q: the point *basurat* vs *absarat* (both "she saw") kept in transliteration with a short gloss.
+- [arabic] 18.body: *azr* ("strength" in Saheeh 20:31) literally "back"; explained in prose.
+- [other] 19.body: 12:10 token extended to "but throw him into the bottom of the well" because the Arabic goes on to gloss *ghayabat al-jubb*.
+- [ruling] 20.body, 21.body, 22.body: fiqh of weaning, a father proposing his daughter / her consent, and the takhyir are translated as is, keeping the Arabic's "the details are with the scholars".
+- [hadith] 22.h.0.q: 'A'ishah's report "gave us the choice, and we chose Allah and His Messenger" translated faithfully.
+- [other] 23.src.3.q: the Arabic fragment starts mid-sentence ("قد يوهم..."); "[This]" added in brackets for readability.

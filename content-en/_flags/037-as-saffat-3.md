@@ -1,0 +1,9 @@
+- [aqidah] Jonah "ran away" (*abaqa*, used of a runaway slave), "blameworthy", "went off in anger": translated as in the Arabic with al-Sa'di's "did not mention ... the sin he committed"; the Arabic's notes (several views, needs a specialist) kept; the hadith "It is not fitting for any servant to say: I am better than Jonah son of Matta" kept.
+- [hadith] "Get to know Allah in times of ease, and He will know you in times of hardship": the story says Ibn Kathir "passes on a saying"; the sources line says Ibn Kathir mentions it as a hadith from Ibn 'Abbas; both translated as they are (the story's wording does not call it a hadith).
+- [other] Ibn Mas'ud's three darknesses and Abu Hurayrah's "the gourd plant": via Ibn Kathir, translated as is.
+- [arabic] 37:135 *'ajuz*: Saheeh "his wife" (in 26:171 "an old woman"); added "literally 'an old woman'; Saheeh renders it as 'his wife'".
+- [arabic] *Il Yasin* (37:130) for Ilyas: Saheeh has "Elias"; added a bracketed line saying Saheeh writes Elias in both places; Ibn Kathir's examples (Isma'in, Tur Sayna'/Tur Sinin) and the reading *Al Yasin* kept.
+- [arabic] Ba'l / Ba'labakk: transliterated, views translated as is.
+- [other] the missing refrain for Lot and Jonah: the Arabic's own note that no source states the reason kept.
+- [other] 37:127 "brought [for punishment]" and al-Sa'di's "no punishment in this world mentioned": translated as is.
+- [other] uncited quotes without tashkeel made into tokens: 37:80, 37:81, 37:95-96, 37:113, 21:87 (twice), 21:88, 38:24, 37:165-166. Yunus 98 is only paraphrased in the Arabic, so no token.

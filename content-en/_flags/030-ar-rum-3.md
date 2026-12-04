@@ -1,0 +1,8 @@
+- [arabic] 30:39 *riba*: Saheeh renders "interest", while al-Sa'di explains it here as a gift given to get back more; prose says "Saheeh International renders the Arabic word *riba* as 'interest'", editorial note kept. The *riba*/*yarbu* same-root wordplay explained in prose.
+- [arabic] 30:60 *yastakhiffannaka*: Saheeh "disquiet you", the Arabic point is "make you light"; explained with the standard pattern so the "weight/lightness" reflection and al-Sa'di's "kernel and husks" still work.
+- [arabic] 30:56 "in the Book of Allah" (Saheeh "the extent of Allah's decree"): one short sentence on the literal Arabic.
+- [attribute] al-Sa'di "when Allah loves a servant, He pours goodness upon him", "glory be to the One who blesses through His trials", and "Our care, Our mercy, Our kindness" translated literally.
+- [hadith] 'Ali and the man from the Khawarij in the dawn prayer (Qatadah via Ibn Kathir; 39:65 and 30:60 as tokens), editorial note on its chains kept; short gloss added: "The Khawarij were a group who broke away from 'Ali."
+- [aqidah] Abu al-'Aliyah "Whoever disobeys Allah on earth has spread corruption on earth", sins affecting the land (30:41) translated as is.
+- [term] *shirk* / *mushrik* glossed; *fitrah* glossed once.
+- [other] Unmarked ayah tokens added: 39:65 and 30:60 inside the 'Ali story, 30:6, 30:4, 30:7, 32:24, 31:31, 29:2.

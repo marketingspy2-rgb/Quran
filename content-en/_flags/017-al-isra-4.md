@@ -1,0 +1,8 @@
+- [aqidah] "If We had not strengthened you" section (17:73-75) and the editorial note: the Prophet's protection from error (*'ismah*); al-Sa'di's and al-Shinqiti's quotes translated literally ("even coming close to leaning did not happen, let alone the leaning itself"; "far be it from him to do that"); the Arabic's own editorial note kept in brackets.
+- [arabic] 17:71 *bi-imamihim*: Saheeh "with their record [of deeds]" while al-Sa'di explains it as the messengers; kept the token and added "literally means 'with their imam' ... Saheeh International renders it as 'with their record [of deeds]'".
+- [arabic] 17:83: Arabic *al-insan* "man", Saheeh "the disbeliever"; the story's prose does not depend on it, token kept as is.
+- [arabic] 17:62 "I will surely destroy his descendants" (*la-ahtanikanna*): Saheeh wording kept without comment, as the Arabic only recalls the previous episode.
+- [ruling] "Establish prayer" section: al-Sa'di's mapping of 17:78 to the five prayer times, and the longer recitation at Fajr; translated as is, prayer names glossed (Dhuhr, 'Asr, Maghrib, 'Isha', Fajr).
+- [aqidah] "A praised station": the Great Intercession quote from al-Sa'di translated as is.
+- [hadith] Abu Hurayrah: "And the angels of the night and the angels of the day gather at the Fajr prayer"; Ibn Mas'ud (two Sahihs): "around the House there were three hundred and sixty idols, and he began striking them with a stick in his hand" (*nusub* rendered "idols").
+- [other] Unmarked ayahs made tokens: 17:62, 17:65 (recap), 17:61 (Iblees), 17:14 "Read your record", 17:73 "then they would have taken you as a friend", 17:74 inside al-Sa'di's words, 17:78 pieces inside al-Sa'di's explanation, 17:81 "Truth has come...", 17:82 "for the believers", 17:85.

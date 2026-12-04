@@ -1,0 +1,10 @@
+- [attribute] 42:11 "There is nothing like unto Him, and He is the Hearing, the Seeing", al-Sa'di's "not in His essence, nor in His names, nor in His attributes, nor in His actions", the reply to those who liken and those who deny, and "His hearing isn't like your hearing" : translated literally; "Allah truly hears and sees" kept; the Arabic's note on the attributes kept.
+- [attribute] 42:19 *Latif* : Saheeh "Subtle"; heading rendered "Subtle and kind" and al-Sa'di's explanation kept.
+- [aqidah] the disjointed letters (42:1-2) "their exact meaning is known to Allah... a pointer to inimitability" : translated with the Arabic's editorial note.
+- [aqidah] 42:5 heavens splitting "out of fear, from the greatness" (Ibn 'Abbas via Ibn Kathir), al-Sa'di "even lifeless things feel the greatness of Allah" : translated as is.
+- [hadith] Ibn 'Abbas and Sa'id ibn Jubayr on 42:23 (al-Bukhari via Ibn Kathir) and al-Sa'di's second meaning : translated; the Arabic's note that the views differ kept. Saheeh's "good will through kinship" used for *al-mawaddah fi al-qurba*.
+- [hadith] "I am nothing in this world but like a rider who sought shade under a tree..." : the Arabic says "narrated by al-Tirmidhi and he graded it sahih"; rendered so.
+- [source] Ibn Kathir: "ten independent sentences" (*kalimat*) and "nothing like it except the Verse of the Throne" : rendered "sentences"; the ten items made Saheeh tokens from 42:15; the Arabic's note that the division is the writer's own kept.
+- [arabic] *muzakhrafah* in al-Sa'di's quote (42:17) : added that it shares the root of *zukhruf*, since the Arabic links it to Az-Zukhruf.
+- [arabic] 42:16 *dahidah* : Saheeh "invalid"; the Arabic's "slippery" image explained.
+- [term] *tawakkul* and *inabah* glossed as reliance and turning back (Saheeh "relied" / "turn back").

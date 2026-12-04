@@ -1,0 +1,10 @@
+- [arabic] "every ayah ends in *-ha*": the rhyme on ها does not carry into English; explained that *-ha* is an ending meaning "it/its" and listed the transliterated words.
+- [arabic] "*dassaha* comes from *dass*, meaning hiding": Saheeh renders دساها as "instills it [with corruption]", which hides the "burying/hiding" point; kept the token and added "Saheeh International renders it 'instills it [with corruption]'" in prose.
+- [arabic] "the beauty of perfect wordplay (*jinas*)": سواها/فسواها; Saheeh has "proportioned it" and "made it equal", so the identical word is lost in English. Explained with the transliteration *sawwa* and both senses. The input's ⟨WORD 20:58⟩ markers here were wrong and ignored.
+- [arabic] "So do not claim yourselves to be pure" (53:32): the point depends on the same root زكى; added "In Arabic it uses the same word, *tuzakku*".
+- [aqidah] "righteousness is what agrees with your *fitrah*": Ibn 'Uthaymeen; *fitrah* glossed as "the nature you were created with".
+- [aqidah] "whoever approved, and whoever stayed silent and egged him on, is a partner in it": shared guilt of Thamud; translated as given.
+- [attribute] "He does not fear the consequence thereof" and Ibn 'Ashur's "the Victor whose defeated one is unable to take revenge on Him": translated literally.
+- [term] *taqwa* glossed "righteousness, God-consciousness" (Saheeh 91:8 has "righteousness"); *fujur* "wickedness"; shirk glossed "associating partners with Allah".
+- [hadith] "O Allah, give my soul its righteousness" (Muslim 2722) and "A man rose up for her, fierce, mighty" (al-Bukhari 4942, Muslim 2855): our own translations. وليها ومولاها rendered "its Protector and its Master".
+- [other] Salih: the Arabic has عليه السلام, rendered "(peace be upon him)".

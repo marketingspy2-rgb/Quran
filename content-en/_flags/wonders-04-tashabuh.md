@@ -1,0 +1,18 @@
+- [arabic] infajarat-inbajasat paragraph 5: Saheeh renders both infajarat (2:60) and inbajasat (7:160) as "gushed forth"; the difference is explained in prose only.
+- [arabic] fakulu-wakulu paragraph 4: Saheeh renders the fa of 2:58 as "and" ("Enter this city and eat"), which hides the point; noted in prose.
+- [arabic] baladan-albalad: Saheeh adds "[Makkah]" in 14:35; indefinite/definite explained via "a city" / "this city". "Hagar (Hajar)" and the tribe of Jurhum kept as in the Arabic.
+- [arabic] azm-alumur paragraph 3: Saheeh renders min / la-min 'azm al-umur identically; the lam of emphasis explained in prose.
+- [term] taqilun-tadhakkarun paragraph 4: tattaqun / taqwa, Saheeh "become righteous"; glossed as "mindful of Allah".
+- [arabic] ashudda-istawa paragraph 2: Saheeh renders the identical phrase بلغ أشده as "reached maturity" (12:22) and "attained his full strength" (28:14); noted.
+- [aqidah] ashudda-istawa paragraph 4: Joseph received revelation in the well (12:15) used as the reason; translated as given.
+- [arabic] naf-darr paragraph 2: Saheeh's "much wealth" for الخير in 7:188; noted "literally much good" because the point rests on "gaining good".
+- [aqidah] yafalu-yakhluqu paragraph 6 ("an early answer to those who went to extremes about Jesus: he is created"): translated as given.
+- [arabic] ajib-ujab: the intensive pattern fu'al ('ujab, kubar, tuwal) explained; Saheeh's "amazing" / "curious" do not show the difference in strength.
+- [arabic] bighayr-alhaqq: Saheeh renders both bi-ghayri al-haqq (2:61) and bi-ghayri haqq (3:21) "without right"; explained in prose. The ruling-type remark ("the known right that permits killing under the law: legal retribution and the like") is [ruling], translated as given.
+- [hadith] taku-takun paragraph 4 (end of An-Nahl revealed after Uhud, Hamzah's mutilation): "the reports say" (جاء في الروايات), no grading in the Arabic; kept.
+- [arabic] taku-takun paragraph 3: Saheeh's wording of 16:127 and 27:70 differs slightly anyway; the dropped ن cannot be shown in English.
+- [arabic] salam-yahya-isa: indefinite salamun vs definite al-salam; Saheeh "peace be upon him" / "peace is on me" noted only through the tokens.
+- [aqidah] salam-yahya-isa paragraphs 5 to 6 (his birth sound; "whoever dies cannot be a god"): translated as given.
+- [arabic] uhilla paragraphs 3 to 4: Saheeh renders 2:173 and 5:3 identically ("dedicated to other than Allah"), with no word for bihi; word order shown through literal glosses.
+- [ruling] uhilla paragraph 1 (forbidding what is slaughtered with a name other than Allah's): translated as given.
+- [source] rajfa-sayha paragraph 5 ("in every place with the earthquake you find 'their home'..."): 7:155 has al-rajfah with no dar at all, and 15:73, 15:83 have al-sayhah with no diyar; the Arabic's "every place" is a generalization, translated as given.

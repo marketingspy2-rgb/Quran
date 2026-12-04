@@ -11,11 +11,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, SURAH_NAMES } from './story.mjs';
+import { esc, SURAH_NAMES as SURAH_AR, SURAH_EN } from './story.mjs';
+import { meaning, checkPiece } from './saheeh.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const WPM = 160;
-const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+// The English edition (QISAS_LANG=en, set by the build) reads content-en/prophets: the same files with English prose,
+// whole-verse tokens unchanged, and fragment tokens holding a Saheeh International piece: [[20:12|So remove your sandals]].
+const EN = () => process.env.QISAS_LANG === 'en';
+const WPMX = () => EN() ? 220 : 160;
+const toAr = n => EN() ? String(n) : String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const SURAH_NAMES = new Proxy(SURAH_AR, { get: (t, k) => EN() && /^\d+$/.test(String(k)) && SURAH_EN[+k] ? SURAH_EN[+k][0] : t[k] });
 
 // ---------- the Quran text ----------
 const MARKS = /[ۖ-ۜ۞۩]/g; // pause marks, hizb and sajda signs: left out of the reading text
@@ -64,6 +69,10 @@ export function resolve(ref, where) {
   const verses = [];
   for (let n = r.a; n <= r.b; n++) verses.push({ n, text: q[n - 1] });
   if (!r.frag) return { ...r, verses, text: verses.map(v => v.text).join(' ') };
+  if (EN() && /[A-Za-z]/.test(r.frag)) {
+    if (!checkPiece(r.s, r.a, r.b, r.frag)) throw new Error(`${where}: "${r.frag}" is not Saheeh International's wording of ${r.s}:${r.a}${r.b !== r.a ? '-' + r.b : ''}: ${meaning(r.s, r.a, r.b)}`);
+    return { ...r, verses, text: r.frag, en: true };
+  }
   const words = verses.flatMap(v => v.text.split(' '));
   const folded = words.map(fold);
   const want = fold(r.frag).split(' ').filter(Boolean);
@@ -100,7 +109,12 @@ function inline(text, where, used) {
     last = re.lastIndex;
   }
   if (last < text.length) out.push({ t: 'text', s: text.slice(last) });
-  for (const s of out) if (s.t === 'text' && /\[\[|\]\]|\*/.test(s.s)) throw new Error(`${where}: stray [[ ]] or * in: ${s.s.slice(0, 70)}`);
+  for (const s of out) if (s.t === 'text' && /\[\[|\]\]|\*/.test(EN() ? s.s.replace(EN_ITALIC, '') : s.s)) throw new Error(`${where}: stray [[ ]] or * in: ${s.s.slice(0, 70)}`);
+  // English: an ayah quoted inside the prose may be a {{S:A|Saheeh words}} token, as in the stories.
+  if (EN()) for (const s of out) if (s.t === 'text') for (const m of s.s.matchAll(EN_TOKEN)) {
+    const k = /^(\d+):(\d+)(?:-(\d+))?$/.exec(m[1]);
+    if (k && !checkPiece(+k[1], +k[2], +(k[3] || k[2]), m[2])) throw new Error(`${where}: {{${m[1]}|${m[2].slice(0, 50)}}} is not Saheeh International's wording`);
+  }
   return out;
 }
 
@@ -178,7 +192,7 @@ export function parseProphet(md, file) {
     if (!c.teaser) warnings.push(`chapter "${c.title}" has no ":: teaser" line`);
     const segs = c.paras.flatMap(p => p.items ? p.items.flat() : p.segs);
     c.words = segs.reduce((n, s) => n + (s.t === 'verse' ? s.r.text : s.s).split(/\s+/).filter(Boolean).length, 0);
-    c.min = Math.max(2, Math.round(c.words / WPM));
+    c.min = Math.max(2, Math.round(c.words / WPMX()));
   }
   // Every place the story is told at length should be quoted somewhere in the chapters.
   for (const x of apps) {
@@ -201,11 +215,17 @@ export function parseProphet(md, file) {
 }
 
 // ---------- HTML ----------
+// these notes are shown escaped (textContent-like), so English *italics* lose their asterisks
+const plainEn = t => EN() ? String(t).replace(/\*([^*\s][^*]*?)\*/g, '$1') : t;
+const EN_TOKEN = /\{\{([0-9:,\-]+)\|([^{}]+)\}\}/g, EN_ITALIC = /\*[^*\s][^*]*?\*/g;
+const enText = h => h.replace(EN_TOKEN, (_, r, t) => `<span class="v" data-r="${r}" tabindex="0" role="button">\u201C${t}\u201D</span>`).replace(EN_ITALIC, x => `<em>${x.slice(1, -1)}</em>`);
 function seg(s) {
-  if (s.t === 'text') return esc(s.s);
+  if (s.t === 'text') return EN() ? enText(esc(s.s)) : esc(s.s);
   if (s.t === 'bold') return `<strong>${esc(s.s)}</strong>`;
   const r = s.r, key = refKey(r);
-  const text = r.frag ? esc(r.text) : r.verses.map(v => esc(v.text) + (r.verses.length > 1 ? ` <i class="an">${toAr(v.n)}</i>` : '')).join(' ');
+  // English: a whole-verse token shows Saheeh International's meaning (a tap opens the Arabic).
+  const vt = v => EN() ? meaning(r.s, v.n) : v.text;
+  const text = r.frag ? esc(r.text) : r.verses.map(v => esc(vt(v)) + (r.verses.length > 1 ? ` <i class="an">${toAr(v.n)}</i>` : '')).join(' ');
   const chip = r.frag ? '' : ` <span class="vr" data-r="${key}">${esc(refLabel(r))}</span>`;
   return `<span class="v pv" data-r="${key}" tabindex="0" role="button">${text}</span>${chip}`;
 }
@@ -229,8 +249,8 @@ export function countName(forms) {
 }
 
 // ---------- the whole section ----------
-export function loadProphets() {
-  const dir = path.join(root, 'content/prophets');
+export function loadProphets(base = root) {
+  const dir = path.join(base, 'content/prophets');
   if (!fs.existsSync(dir)) return { stories: [], duas: [], surahNotes: {} };
   const stories = fs.readdirSync(dir).filter(f => f.endsWith('.md') && !f.startsWith('_'))
     .map(f => parseProphet(fs.readFileSync(path.join(dir, f), 'utf8'), f));
@@ -248,21 +268,27 @@ export function loadProphets() {
     if (!ids.has(d.who)) throw new Error(`${where}: no story "${d.who}"`);
     if (!d.when) throw new Error(`${where}: "when" is missing`);
     const r = resolve(d.r, where);
-    return { who: d.who, r: refKey(r), label: refLabel(r), text: r.text, when: d.when, note: d.note || '' };
+    return { who: d.who, r: refKey(r), label: refLabel(r), text: r.text, when: plainEn(d.when), note: plainEn(d.note || '') };
   });
   // Why a surah gathers the stories it gathers.
   const surahNotes = {};
   for (const [s, v] of Object.entries(readJson('_surahs.json', {}))) {
     if (!SURAH_NAMES[+s]) throw new Error(`_surahs.json: no surah ${s}`);
     if (typeof v.note !== 'string' || !v.note.trim()) throw new Error(`_surahs.json: surah ${s} has no "note"`);
-    surahNotes[s] = { note: v.note.trim(), src: v.src || '' };
+    surahNotes[s] = { note: plainEn(v.note.trim()), src: v.src || '' };
   }
+  // English edition: verse tokens in the du'a and surah notes must be Saheeh International's exact wording.
+  if (EN()) for (const [where, t] of [...duas.flatMap((d, i) => [[`_duas.json[${i}]`, d.when], [`_duas.json[${i}]`, d.note]]), ...Object.entries(surahNotes).map(([s, v]) => [`_surahs.json ${s}`, v.note])])
+    for (const m of String(t).matchAll(EN_TOKEN)) {
+      const k = m[1].match(/^(\d+):(\d+)(?:-(\d+))?$/);
+      if (!k || !checkPiece(+k[1], +k[2], +(k[3] || k[2]), m[2])) throw new Error(`${where}: {{${m[1]}|${m[2].slice(0, 50)}}} is not Saheeh International's wording`);
+    }
   return { stories, duas, surahNotes };
 }
 
 // Writes dist/prophets/* and dist/quran/*; returns the files it wrote (paths inside dist).
-export function buildProphets(out, storySlugs) {
-  const { stories, duas, surahNotes } = loadProphets();
+export function buildProphets(out, storySlugs, base = root) {
+  const { stories, duas, surahNotes } = loadProphets(base);
   const files = [];
   if (!stories.length) return { files, stories };
   fs.mkdirSync(path.join(out, 'prophets'), { recursive: true });
@@ -270,7 +296,10 @@ export function buildProphets(out, storySlugs) {
   const index = stories.map(s => {
     s.chapters.forEach((c, i) => {
       const f = `prophets/${s.id}-${i + 1}.html`;
-      fs.writeFileSync(path.join(out, f), renderChapter(c));
+      // A scene picture opens the chapter when public/pictures/pc-<id>-<n>.webp exists (no people are ever drawn).
+      const pic = `pc-${s.id}-${i + 1}.webp`;
+      const fig = fs.existsSync(path.join(root, 'public/pictures', pic)) ? `<figure class="art pc-pic"><img src="${EN() ? '../' : ''}pictures/${pic}" alt="${esc(c.title)}" width="1280" height="720" loading="lazy" decoding="async"></figure>\n` : '';
+      fs.writeFileSync(path.join(out, f), fig + renderChapter(c));
       files.push(f);
     });
     return {
@@ -282,7 +311,7 @@ export function buildProphets(out, storySlugs) {
     };
   });
   // Which surah story to open from a verse: the app's own stories, first episode of each surah.
-  const data = { stories: index, duas, surahNotes, surahNames: SURAH_NAMES, surahSlug: storySlugs || {} };
+  const data = { stories: index, duas, surahNotes, surahNames: EN() ? SURAH_EN.map(x => x && x[0]) : SURAH_AR, surahSlug: storySlugs || {} };
   fs.writeFileSync(path.join(out, 'prophets/index.json'), JSON.stringify(data));
   files.push('prophets/index.json');
   const q = quran();

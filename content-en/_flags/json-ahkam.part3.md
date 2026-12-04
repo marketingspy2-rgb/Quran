@@ -1,0 +1,11 @@
+- [ruling] 46.body, 47.body, 48.body, 50.body, 51.body: food, slaughter, Ahl al-Kitab meat, hijab and hunting rulings translated as stated, keeping every "ask the people of knowledge" line; no ruling added.
+- [ruling] 50.body, 50.do.3: the face-and-hands disagreement (Ibn 'Abbas via Ibn Kathir: covering the face; Ibn Mas'ud: clothes; Sa'id ibn Jubayr, 'Ata', al-Awza'i: face, hands and clothes) translated without weighting, as in the Arabic. 50.src.3.q keeps "and show one eye".
+- [attribute] 49.body, 49.h.0.q: "Allah is beautiful and loves beauty" translated literally.
+- [attribute] 44.do.3: "seeking the Face of Allah" (وجه الله) translated literally.
+- [term] 43.body, 51.body, 51.do.3: taqwa; Saheeh's "piety" kept in the 58:9 token, glossed in prose as *taqwa*, "being mindful of Allah". *Birr* glossed "righteousness".
+- [arabic] 51.body: *mukallibin* (مكلّبين) is absorbed into Saheeh's "which you train"; explained with transliteration and Arabic once.
+- [arabic] 43.body: "the ayah before it" (al-Baghawi's cause of revelation) is 58:8 in the Arabic's logic, while the quoted ayah 58:10 comes after 58:9; translated literally as the Arabic has it.
+- [hadith] 43.body, 44.body, 45.body, 46.body, 48.body, 49.body, 50.body, 51.body: hadiths paraphrased in the prose kept as paraphrase. 50.h.0.q contains the words of 24:31, written as a token.
+- [other] 49.title, 50.title: the Arabic titles quote an ayah, so they were written as Saheeh tokens ({{7:32|...}}, {{33:59|...}}). If the app cannot show a token inside a title, these need a plain wording.
+- [other] 46.body: the prep's ⟨VERSE 2:21 (or 2:168 ...)⟩ for «يَا أَيُّهَا النَّاسُ» is 2:168 by context; tokened as 2:168. 50.body's closing ⟨VERSE 33:5 (or ... 33:59)⟩ tokened as 33:59 (the ayah under discussion).
+- [other] 44.h.0.k: كتاب الصلح rendered "Book of Reconciliation"; 48.h.0.k "Book of Slaughtered Animals and Hunting".

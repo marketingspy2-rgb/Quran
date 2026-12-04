@@ -1,0 +1,10 @@
+- [hadith] Ibn Mas'ud's report in al-Bukhari about the Jews asking about the soul ("leaning on an *'asib*"): told by meaning as the Arabic does.
+- [other] Where 17:85 was revealed (Makkah or Madinah): Ibn Kathir's "revealed twice" answer, with the Arabic's editorial note.
+- [aqidah] The soul "one of His creations which He commanded to be, and it was" (al-Sa'di): rendered literally.
+- [attribute] al-Sa'di on 17:111: "He does not take any of His creation as an ally to gain strength through him... for He is the Free of All Need, the Praiseworthy... But He takes His allies out of His goodness to them"; and "He has no name that is not beautiful", calling on Him by the name that suits the need (ya Rahman, ya Razzaq, ya Ghafur). Rendered literally.
+- [aqidah] "Allah takes His believing allies under His care and loves them, not because He needs them": rendered faithfully.
+- [ruling] Note "(This is an ayah of prostration...)": added "where the reader prostrates" as a short gloss; the Arabic marks it as needing checking.
+- [arabic] *wa'd al-akhirah* (17:7 "the final promise", 17:104 "the promise of the Hereafter"): the Arabic says "exactly the same phrase"; Saheeh renders it differently, explained in prose.
+- [arabic] *wa kabbirhu takbira* (17:111, Saheeh "glorify Him with [great] glorification"): the point is *takbir* / *Allahu akbar*; explained in prose that it literally means "declare His greatness greatly".
+- [arabic] *yastafizzahum* (17:103 "drive them") / 17:76: same verb, named once.
+- [other] Linking 17:93 "ascend into the sky" with the Mi'raj, the nine signs list, the threads of the juz': editorial reflections marked so in the Arabic; kept.

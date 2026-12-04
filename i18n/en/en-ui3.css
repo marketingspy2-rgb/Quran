@@ -1,0 +1,48 @@
+/* English edition: the second-wave sections (src/extra.js, ulum.js, wave4.js, wave5.js). */
+/* the Saheeh International meaning under an Arabic ayah (filled by en.js) */
+#extra .v-en{display:block;direction:ltr;text-align:start;margin-top:6px;font-family:var(--body);font-weight:400;font-size:14.5px;line-height:1.55;color:var(--soft);font-style:normal}
+#extra .v-en:empty, #extra .v-en[hidden]{display:none}
+#extra .x-verse .v-en{margin-top:8px}
+#extra [lang=ar]{letter-spacing:0}
+#extra blockquote[dir=rtl], #extra div[dir=rtl], #extra p[dir=rtl]{text-align:right}
+/* back arrows and "next" arrows were drawn for right to left */
+html[dir=ltr] #extra a.round svg, html[dir=ltr] #extra .x-pager svg{transform:scaleX(-1)}
+/* chevrons placed at the end side with a physical left: move them to the right */
+html[dir=ltr] .x-map-card .chev, html[dir=ltr] .sr-peek-in .chev, html[dir=ltr] .tq-also .chev{left:auto;right:14px}
+html[dir=ltr] .md-next .chev{left:auto;right:18px}
+html[dir=ltr] .x-sura.read::after{left:auto;right:10px}
+/* time lines: labels centred on their point (translateX was set for right to left) */
+html[dir=ltr] .u-years>span{transform:translateX(-50%)}
+html[dir=ltr] .u-years>span:first-of-type{transform:none}
+html[dir=ltr] .u-years>span:last-of-type{transform:translateX(-100%)}
+html[dir=ltr] .sr-tick{transform:translateX(-50%)}
+html[dir=ltr] .u-when-bar{background:linear-gradient(to right,hsl(28 70% 62%) 54%,hsl(170 50% 50%) 54%)}
+html[dir=ltr] .sr-axis{background:linear-gradient(to right,hsl(30 60% 60%),hsl(150 40% 45%))}
+html[dir=ltr] .tq-bar i{transform-origin:left}
+/* big decorative question marks sit at the end side */
+html[dir=ltr] .tq-tile-q{left:auto;right:-4px}
+html[dir=ltr] .tq-q-mark{left:auto;right:4px}
+html[dir=ltr] .tq-think::after{content:"?";left:auto;right:10px}
+html[dir=ltr] .tq-day-qs i:nth-child(1){left:auto;right:14px}
+html[dir=ltr] .tq-day-qs i:nth-child(2){left:auto;right:86px}
+html[dir=ltr] .tq-day-qs i:nth-child(3){left:auto;right:58px}
+/* khatma: the page stays Arabic, each ayah's meaning under it; hidden while testing yourself */
+#extra .kh-text .kh-en{display:block;margin:4px 0 12px;font-size:14px}
+#extra .kh-read:has(#khTest[aria-pressed=true]) .kh-en{display:none}
+#extra .kh-sura b{display:block}
+/* guess the ending: the meaning shows once the guess is made */
+#extra .kw-guess:not(.solved) .kw-en{display:none}
+/* the quiz word in the English question */
+#extra .x-qask-w{font-family:var(--display);color:var(--x)}
+/* shelf headings: the English title is longer, so its line goes under it */
+#extra .u-shelf{flex-wrap:wrap;row-gap:2px}
+#extra .u-shelf small{flex-basis:100%;margin-inline-start:0}
+html[dir=ltr] .u-years>i.mk{border-radius:5px 0 0 5px}
+html[dir=ltr] .u-years>i.md{border-radius:0 5px 5px 0}
+/* the first year's label is not cut at the start of the time line */
+html[dir=ltr] .sr-line{margin-inline:22px}
+/* cards with a chevron at the end side: their room for it moves to the right */
+html[dir=ltr] .x-map-card a{padding:12px 40px 12px 16px}
+html[dir=ltr] .md-next{padding:18px 48px 18px 20px}
+html[dir=ltr] .sr-peek-in{padding:14px 42px 14px 16px}
+html[dir=ltr] .tq-also{padding:14px 44px 14px 18px}

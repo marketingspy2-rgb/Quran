@@ -1,0 +1,360 @@
+@@ fatiha-nisfayn
+title: Al-Fatihah in two halves
+hook: Seven ayahs. The first half is all about Allah, and the second half is all for you. And one ayah in the middle brings you together.
+level: thabit
+v: 1:5 | [إِيَّاكَ نَعْبُدُ] [وَإِيَّاكَ نَسْتَعِينُ]
+src: The hadith qudsi in Sahih Muslim from Abu Hurayrah: "I have divided the prayer between Myself and My servant into two halves, and My servant shall have what he asks for," and Ibn Kathir in his tafsir of Al-Fatihah.
+quiz: About which ayah of Al-Fatihah did Allah say: “This is between Me and My servant”? | *“It is You we worship and You we ask for help” | “[All] praise is [due] to Allah, Lord of the worlds” | “Guide us to the straight path”
+---
+In the authentic hadith qudsi (a hadith in which the Prophet ﷺ reports the words of Allah), Allah the Exalted says: "I have divided the prayer between Myself and My servant into two halves." And by "the prayer" here He means Al-Fatihah (The Opening).
+
+When the servant says {{1:2|[All] praise is [due] to Allah, Lord of the worlds}}, Allah says: "My servant has praised Me."
+
+And when he says {{1:3|The Entirely Merciful, the Especially Merciful}}, He says: "My servant has extolled Me."
+
+And when he says {{1:4|Sovereign of the Day of Recompense}}, He says: "My servant has glorified Me."
+
+These are three ayahs, all for Allah: praise, extolling, and glorifying.
+
+And when he says {{1:5|It is You we worship and You we ask for help}}, He says: "This is between Me and My servant, and My servant shall have what he asks for."
+
+This is the middle ayah, and it is itself split into two halves: "It is You we worship" is for Allah, and "You we ask for help" is for the servant.
+
+And when he says {{1:6|Guide us to the straight path}} to the end of the surah, He says: "This is for My servant, and My servant shall have what he asks for."
+
+These are three ayahs, all of them a request for you.
+
+So the surah is built like a pair of scales: three on top, three underneath (counting the way of those who don't count the *basmalah* as one of its ayahs, which is what the hadith apparently indicates), and one ayah in the middle linking the two sides. And every time you read it in a unit of prayer, with every ayah there is a reply coming back to you.
+
+@@ rahman-refrain
+title: “So which of the favors of your Lord would you deny?”
+hook: One ayah repeated 31 times in a single surah. And each time it comes after a new blessing.
+level: thabit
+v: 55:13 | [فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ]
+src: Ibn Kathir in his tafsir of Surah Ar-Rahman, the hadith of Jabir in al-Tirmidhi about the Prophet reciting the surah to the jinn and their reply (graded hasan, good, by al-Albani), and al-Kirmani in Asrar al-Takrar fi al-Qur'an.
+quiz: Who is being addressed in “your Lord would you deny,” where the Arabic “you” is for two? | *Mankind and the jinn | Men and women | The believer and the disbeliever
+---
+*Ala'* (آلاء) are blessings, favors. And *rabbikuma*, "your Lord," is addressed to two: mankind and the jinn. (Arabic has a special form for "you two" that English doesn't have.)
+
+Surah Ar-Rahman (The Most Merciful) counts out the blessings one after another: He taught the Qur'an, He created man, the sun and the moon, the earth and its fruit, the two seas with pearls and coral. And after every blessing comes the question: so which one of these will you deny?
+
+The repetition here isn't saying the same thing again. It's like someone who has been very good to you while you are ungrateful, and he keeps counting them out to you: didn't I do this for you? Didn't I give you that? Every question is about a different blessing from the one before.
+
+And even when the surah mentions the Fire and the punishment, the same question comes after it. The scholars said: because the warning itself is a blessing. Whoever alerts you to danger before you reach it has done you good.
+
+And in the hadith, the Prophet ﷺ recited the surah to the Companions and they stayed silent. So he said: "I recited it to the jinn and they responded better than you. Every time I came to His words {{55:13|So which of the favors of your Lord would you deny?}} they said: 'None of Your blessings, our Lord, do we deny, and to You belongs all praise.'"
+
+So the ayah is a question, and it has an answer.
+
+@@ qamar-refrain
+title: “So is there any who will remember?”
+hook: Surah Al-Qamar tells of the destruction of nations. And after the stories of four of them comes the same sentence: the Qur'an is easy, so is there anyone who will take the lesson?
+level: thabit
+v: 54:17 | وَلَقَدْ [يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ] فَهَلْ مِنْ مُدَّكِرٍ
+src: Ibn Kathir in his tafsir of Surah Al-Qamar, and al-Zamakhshari in al-Kashshaf (on the benefit of repeating the ayah after each story).
+---
+The surah passes by the people of Noah (Nuh), 'Aad, Thamud, and the people of Lot (Lut), and after them, briefly, the people of Pharaoh. Each story is short and quick, and ends with the same ayah: {{54:17|And We have certainly made the Qur'an easy for remembrance, so is there any who will remember}}.
+
+Four times, word for word.
+
+*Yassarna* (يسّرنا) means "We made easy." *Lil-dhikr*, "for remembrance," means for memorizing and for taking the lesson. And *muddakir* (مدّكر) means someone who remembers and learns from it.
+
+Al-Zamakhshari says about the benefit of this repetition: it is so that with every story the lesson is made fresh for them, and the stories don't pass them by while they are heedless. It's as if the surah stops you after every scene and asks: did you get it?
+
+And the repetition has a second meaning. The stories tell of people who were warned and didn't listen. And the ayah tells you: you have it easier than they did. You've been given a Book made easy, clear, that can be memorized and understood. What's your excuse?
+
+And the ease of the Qur'an is something you can see with your own eyes. A seven-year-old child memorizes the whole of it. Someone who doesn't speak Arabic memorizes it letter for letter. There is no other book of this size that is memorized like this.
+
+And the question {{54:17|so is there any who will remember}} is left open. As if it were waiting for someone to put up his hand.
+
+@@ shuara-refrain
+title: The refrain of Surah Ash-Shu'ara'
+hook: Seven stories of prophets. And every story ends with the same two ayahs: “the Exalted in Might, the Merciful.” Eight times in the surah.
+level: thabit
+v: 26:8-9 | إِنَّ فِي ذَلِكَ لَآيَةً وَمَا كَانَ أَكْثَرُهُمْ مُؤْمِنِينَ وَإِنَّ رَبَّكَ لَهُوَ [الْعَزِيزُ الرَّحِيمُ]
+src: Ibn Kathir in his tafsir of Surah Ash-Shu'ara', al-Zamakhshari in al-Kashshaf, and al-Biqa'i in Nazm al-Durar.
+quiz: Why does the refrain bring together “the Exalted in Might” and “the Merciful”? | *The Exalted in Might destroyed the deniers, and the Merciful saved the believers | Only for the rhyme | Because they mean the same thing
+---
+The surah begins with the Prophet ﷺ almost destroying himself with grief because his people would not believe: {{26:3|Perhaps, [O Muhammad], you would kill yourself with grief that they will not be believers}}.
+
+So the surah came to comfort him with seven stories: Moses (Musa), Abraham (Ibrahim), Noah (Nuh), Hud, Salih, Lot (Lut), and Shu'ayb. And every story ends with the same two ayahs. Together with the opening, that makes eight times in all.
+
+The refrain carries three messages:
+
+{{26:8|Indeed in that is a sign}}: every story holds a clear proof.
+
+{{26:8|but most of them were not to be believers}}: and even so, most of them didn't believe. In other words, O Muhammad, what is happening to you happened to every prophet before you. The problem isn't you, and it isn't your message.
+
+{{26:9|And indeed, your Lord, He is the Exalted in Might, the Merciful}}: and here are the two names. In every story two things happened: the deniers were destroyed, and that is from His might (*'izzah*). And the believers were saved, and that is from His mercy.
+
+So the two names are the summary of every story. And repeating them fixes the rule: this is a way of Allah that does not change.
+
+And the surah came down in Makkah, in a time of hardship. So the refrain was like someone patting you on the shoulder every little while.
+
+@@ mursalat-wayl
+title: “Woe, that Day, to the deniers”
+hook: Ten times in fifty ayahs. And each time it follows the denial of something different.
+level: thabit
+v: 77:15 | [وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ]
+src: Al-Qurtubi in his tafsir of Surah Al-Mursalat (He repeated it because He divided it among them according to their denial: for everyone who denies one thing there is a woe besides his denial of another thing), and Ibn Kathir.
+---
+Surah Al-Mursalat (Those Sent Forth) is fifty ayahs. And the ayah {{77:15|Woe, that Day, to the deniers}} is repeated ten times in it. That is, roughly every five ayahs.
+
+Al-Qurtubi explains: it is not a repetition of the same threat. Each "woe" concerns a particular denial.
+
+Follow the surah through:
+
+- After the mention of the Day of Judgment: woe to whoever denied it.
+- After the mention of the destruction of earlier peoples: woe to whoever didn't take the lesson.
+- After {{77:20|Did We not create you from a liquid disdained}}: woe to whoever denied his Creator.
+- After {{77:25|Have We not made the earth a container}}: woe to whoever was ungrateful for the blessing of the earth.
+- After the description of the Fire.
+- After the description of the bliss of the righteous.
+- After {{77:46|eat and enjoy yourselves a little}}.
+- After {{77:48|And when it is said to them, "Bow [in prayer]," they do not bow}}.
+
+Each section lays out a proof, a blessing or a scene, and after it comes the woe for whoever denied that thing in particular.
+
+And the rhythm has its effect. Like a bell ringing at regular intervals. It doesn't let you drift off.
+
+And the last ayah of the surah is a question: {{77:50|Then in what statement after the Qur'an will they believe}}. If they don't believe in this Qur'an after all this, what words will they believe in?
+
+@@ muminun-open-close
+title: “The believers have succeeded”... “the disbelievers will not succeed”
+hook: The first ayah of Surah Al-Mu'minun and its close answer each other.
+level: thabit
+v: 23:1 | قَدْ [أَفْلَحَ الْمُؤْمِنُونَ]
+v: 23:117 | إِنَّهُ [لَا يُفْلِحُ الْكَافِرُونَ]
+src: Al-Zamakhshari in al-Kashshaf at the end of the surah (He made the opening of the surah "Certainly will the believers have succeeded" and placed at its close "Indeed, the disbelievers will not succeed," so how far apart are the opening and the close!), and al-Suyuti in Marasid al-Matali'.
+quiz: Surah Al-Mu'minun begins with “Certainly will the believers have succeeded.” How does it end? | *By denying success to the disbelievers | With the story of Noah | With an ayah about prayer
+---
+Surah Al-Mu'minun (The Believers) opens with an announcement: {{23:1|Certainly will the believers have succeeded}}. In Arabic it is *qad aflaha al-mu'minun*, and *qad* with a past-tense verb signals certainty: success has come, and the matter is settled.
+
+The surah goes on for 118 ayahs. The qualities of the believers, the creation of man, the stories of the prophets, scenes of the Day of Resurrection.
+
+And just before the last ayah comes: {{23:117|Indeed, the disbelievers will not succeed}}, *innahu la yuflihu al-kafirun*.
+
+Al-Zamakhshari stopped here and said his piece: "How far apart are the opening and the close!"
+
+In other words, the surah is like an arch. Its beginning is success for those who earn it, and its end is denying success to everyone else. And everything in between is explanation: who the believers are and why they succeeded, and who the disbelievers are and why they lost.
+
+And this is something that recurs in the surahs of the Qur'an: the end of a surah comes back to its beginning. The scholars called this field "the fit between openings and endings," and al-Suyuti wrote a treatise on it.
+
+And after it, the very last ayah is a prayer: {{23:118|And, [O Muhammad], say, "My Lord, forgive and have mercy, and You are the best of the merciful}}. Now that you know the two groups, ask to be among the first.
+
+@@ baqara-open-close
+title: Al-Baqarah: from “believe in the unseen” to “the Messenger has believed”
+hook: The longest surah in the Qur'an. Its beginning describes the God-conscious, and its end says: here they are.
+level: istinbat
+v: 2:3 | الَّذِينَ [يُؤْمِنُونَ بِالْغَيْبِ] وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ
+v: 2:285 | [آمَنَ الرَّسُولُ] بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ
+src: Al-Biqa'i in Nazm al-Durar at the end of Al-Baqarah, and al-Suyuti in Marasid al-Matali' fi Tanasub al-Maqati' wa al-Matali'.
+---
+Surah Al-Baqarah (The Cow) is 286 ayahs. It has belief, rulings and stories in it: fasting, Hajj, divorce, debt and fighting. You might feel these are scattered subjects.
+
+But look at its beginning and its end.
+
+**Its beginning** describes the God-conscious who benefit from the Qur'an: they believe in the unseen, they believe in what was sent down to you and what was sent down before you, and of the Hereafter they are certain.
+
+**Its end**: {{2:285|The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers}}.
+
+The same elements. The "unseen" at the beginning is spelled out at the end: Allah and His angels. "What was sent down to you and what was sent down before you" has become: His books and His messengers.
+
+The beginning is a description in theory: these are the qualities of the God-conscious. And the end is a testimony: the Messenger and the believers really lived them.
+
+And between the two ends, the surah is full of commands. So at its end comes their answer: {{2:285|And they say, "We hear and we obey}}. And this is the opposite of what the Children of Israel said in the same surah: {{2:93|We hear and disobey}}.
+
+And the beginning of the surah said {{2:2|a guidance for those conscious of Allah}}, and its end is a prayer from people who know they need their Lord's help to keep going: {{2:286|Our Lord, do not impose blame upon us if we have forgotten or erred}}.
+
+@@ fatiha-baqara
+title: You asked for guidance, and the answer came
+hook: The end of Al-Fatihah is a prayer: “Guide us.” And the very first page after it: “This is the Book... a guidance.”
+level: istinbat
+v: 1:6 | [اهْدِنَا] الصِّرَاطَ الْمُسْتَقِيمَ
+v: 2:2 | ذَلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ [هُدًى] لِلْمُتَّقِينَ
+src: Al-Suyuti in Tanasuq al-Durar fi Tanasub al-Suwar, al-Biqa'i in Nazm al-Durar, and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+quiz: The beginning of Surah Al-Baqarah is taken as the answer to which request in Al-Fatihah? | *“Guide us to the straight path” | “You we ask for help” | “[All] praise is [due] to Allah”
+---
+Al-Fatihah has only one request in it: {{1:6|Guide us to the straight path}}. Everything before it leads up to it, and everything after it explains the path.
+
+You turn the page. And the first thing that meets you in Surah Al-Baqarah: {{2:2|This is the Book about which there is no doubt, a guidance for those conscious of Allah}}.
+
+You asked for guidance, and here is the answer: the guidance is in this Book.
+
+The scholars who studied the order of the surahs said: Al-Fatihah is like a table of contents, and the whole Qur'an is an explanation of it. And Al-Baqarah is the start of that explanation.
+
+Even the three groups at the end of Al-Fatihah, you'll find them spelled out at the start of Al-Baqarah:
+
+{{1:7|those upon whom You have bestowed favor}}: the God-conscious, in the first five ayahs.
+
+{{1:7|those who have evoked [Your] anger}} and {{1:7|those who are astray}}: the Prophet ﷺ explained them as the Jews and the Christians. And Al-Baqarah, after it mentions the disbelievers and the hypocrites, goes into long detail about the Children of Israel and how they knew the truth and left it, and it argues with the Christians too.
+
+So the order of the mushaf (the written Qur'an) isn't just surahs placed side by side. There is a thread linking the end of each surah to the beginning of the next. And the scholars called this "the science of connections" (*'ilm al-munasabat*).
+
+And the rule about it: it is a personal effort to understand, strong in some places and weak in others. And here is one of its strongest places.
+
+@@ fil-quraysh
+title: Al-Fil and Quraysh
+hook: Surah Quraysh begins with an “l”: li-ilafi Quraysh, “for the accustomed security of the Quraysh.” An “l” that gives a reason. So where is the thing it gives the reason for?
+level: khilaf
+note: The two surahs are separated in the mushaf by the Basmalah ("In the name of Allah...") by agreement, so they are two surahs. The disagreement is about what the "l" attaches to: some said to Surah Al-Fil before it, some said to what comes after it ("Let them worship"), and some said it is an "l" of wonder. Ibn Jarir al-Tabari preferred the view that it expresses wonder.
+v: 105:5 | فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ
+v: 106:1 | [لِإِيلَافِ] قُرَيْشٍ
+src: Ibn Kathir in his tafsir of Surah Quraysh (he mentions its link to what comes before it, from Muhammad ibn Ishaq and 'Abd al-Rahman ibn Zayd ibn Aslam), al-Tabari, and al-Zamakhshari.
+---
+Surah Al-Fil (The Elephant) tells how Allah destroyed the army of Abrahah when he came to tear down the Ka'bah, and it ends: {{105:5|And He made them like eaten straw}}. Like the leaves of crops that livestock have eaten.
+
+The surah after it begins: {{106:1|For the accustomed security of the Quraysh}}. *Ilaf* (إيلاف) comes from familiarity and growing used to something. And the *li-* (لِ) at its start means "for the sake of."
+
+For the sake of the accustomed security of Quraysh... what happened? The sentence needs something to attach to.
+
+Some scholars of tafsir said: it attaches to the surah before it. That is: We destroyed the companions of the elephant so that Quraysh would stay safe in their land and carry on with their journeys. If Abrahah had torn down the Ka'bah, Quraysh's standing would have gone, and they couldn't have traveled for trade in safety.
+
+A second view: the *li-* attaches to what comes after it: {{106:3|Let them worship the Lord of this House}}. That is: for the sake of this blessing, let them worship Him.
+
+And on either view, the meanings complete each other. Surah Al-Fil: I protected the House for you. Surah Quraysh: and because of it I gave you safety and provision. So what is asked of you: worship the Lord of this House.
+
+And it ends with the two blessings every human being is searching for: {{106:4|Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear}}.
+
+@@ hashr-tasbih
+title: A surah that begins with glorification and ends with it
+hook: Al-Hashr begins with “exalts Allah” and ends with “is exalting Him.” And the two names at the end are the same: the Exalted in Might, the Wise.
+level: thabit
+v: 59:1 | [سَبَّحَ] لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَهُوَ [الْعَزِيزُ الْحَكِيمُ]
+v: 59:24 | [يُسَبِّحُ] لَهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ وَهُوَ [الْعَزِيزُ الْحَكِيمُ]
+src: Al-Biqa'i in Nazm al-Durar at the end of Surah Al-Hashr, Ibn 'Ashur in al-Tahrir wa al-Tanwir, and al-Suyuti in Marasid al-Matali'.
+quiz: Al-Hashr begins with sabbaha (سبّح), in the past tense, and ends with yusabbihu (يسبّح), in the present. What does putting them together tell you? | *That the glorification has always been, and still goes on | That the glorification stopped | That there's a copying mistake
+---
+The first ayah of Surah Al-Hashr (The Gathering): {{59:1|Whatever is in the heavens and whatever is on the earth exalts Allah, and He is the Exalted in Might, the Wise}}.
+
+The last ayah: {{59:24|Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise}}.
+
+The surah closes on itself like a circle.
+
+And the difference between the two ends is in the form of the verb. The first is past: *sabbaha* (سبّح), "exalted." The last is present: *yusabbihu* (يسبّح), "is exalting." The past tells you the glorification has been happening for a long time. And the present tells you it is going on now and will go on. So all of time is brought together.
+
+And the two names, "the Exalted in Might, the Wise," sum up the surah. Its subject is the expulsion of the Jews of Banu al-Nadir from Madinah. They were in fortresses they thought would protect them. And Allah brought them out without a battle. That is might. And the way their property was divided afterwards came with wisdom and detail. And that is wisdom.
+
+And between the two ends, just before the close, comes the greatest group of Allah's names in a single place: the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior, the Creator, the Inventor, the Fashioner.
+
+So the surah began with the universe glorifying, told an event, and ended by introducing you to the One whom the universe glorifies.
+
+@@ huruf-muqattaa
+title: The disjointed letters
+hook: Alif Lam Meem, Ha Meem, Qaf, Nun. Letters at the start of 29 surahs. Allah knows best what they mean, but there are numbers in them that catch the eye.
+level: istinbat
+note: The meaning of these letters is among the unclear matters (*mutashabih*) about which the scholars have differed a great deal, and the safest view is: Allah knows best what He meant. What we mention here are observations about how they occur, made by the scholars of tafsir, not an explanation of their meaning.
+v: 2:1-2 | [الم] ذَلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ
+src: Al-Zamakhshari in al-Kashshaf at the start of Al-Baqarah (on counting the letters and that they are half the letters of the alphabet), and Ibn Kathir (he lists the views, and points out that every surah opened with them goes on to stand up for the Qur'an).
+quiz: How many different letters appear at the openings of the surahs, not counting repeats? | *14 letters, half the alphabet | 28 letters, all of them | 7 letters
+---
+29 surahs in the Qur'an begin with letters that are read out by their names: Alif Lam Meem, Ha Meem, Qaf, Nun.
+
+What do they mean? There are many views, and many scholars say: Allah knows best what He meant. But the scholars of tafsir noticed things about the way they occur:
+
+**The first**: if you gather the letters without the repeats, there are 14. And the Arabic letters are 28. Exactly half.
+
+**The second**, mentioned by al-Zamakhshari: these fourteen contain half of every type of letter according to the scholars of phonetics. Half of the whispered letters and half of the voiced, half of the hard and half of the soft, and so on.
+
+**The third**, pointed out by Ibn Kathir: the surahs that begin with these letters go straight on to mention the Qur'an and stand up for it. {{2:1-2|Alif, Lam, Meem. This is the Book}}. {{40:1-2|Ha, Meem. The revelation of the Book}}. {{50:1|Qaf. By the honored Qur'an}}. And this is almost always the case.
+
+And from this many scholars said: they point to the challenge. As if they were saying to the Arabs: this Qur'an is made of the very same letters you speak with. Alif and Lam and Meem. The raw material is in your hands. Bring something like it.
+
+@@ arqam-tanbih
+title: A word of caution about "numerical miracles"
+hook: “The word 'day' appears 365 times.” You've surely come across it. Why won't you find it in this section?
+level: khilaf
+note: There is a well-known disagreement on this topic among scholars of our time: some accept it with conditions, and many of them warn against it. We have chosen in this section not to build anything on it.
+v: 38:29 | كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ مُبَارَكٌ [لِيَدَّبَّرُوا آيَاتِهِ] وَلِيَتَذَكَّرَ أُولُو الْأَلْبَابِ
+src: The discussions of scholars of our time on "numerical miracles," and the words of al-Shatibi in al-Muwafaqat on the rules for understanding the Qur'an according to the way the Arabs understood their language.
+---
+Messages like this spread on phones: "day" (*yawm*) appears 365 times, "month" 12 times, "this world" and "the Hereafter" the same number of times.
+
+It sounds lovely when you hear it. But when you go to count for yourself, you run into problems:
+
+**The way of counting isn't fixed.** To get the number they want, sometimes they count only the singular form of the word, sometimes they include the dual and the plural, sometimes they drop *yawma'idhin* ("that Day") and sometimes they count it. The rule changes so the number comes out right.
+
+**Some of the numbers going round are simply wrong** when you check them.
+
+**The early generations (the Salaf) never spoke about it.** The Companions, their students and the great scholars of tafsir mentioned nothing of the sort, even though they counted the ayahs of the Qur'an, its words and its letters.
+
+**And the biggest danger**: if you tie your faith to a number, and the number turns out to be wrong, what happens then?
+
+There are sound numerical observations, without any forcing, that the scholars of tafsir have mentioned since early times, like the disjointed letters being half the letters of the alphabet. These can be said as a nice observation, and nothing is built on them.
+
+The Qur'an said about itself that it came down {{38:29|that they might reflect upon its verses}}. And its miracle lies in its eloquence, its guidance and the news it brings, and that is enough and more.
+
+@@ yusuf-ruya
+title: Joseph: from the dream to its fulfillment
+hook: The surah begins with a young boy telling a dream. And it ends with the same boy, now a ruler, saying: this is the explanation of my dream.
+level: istinbat
+note: The view that all the events of the surah unwind in the reverse order of how they happened (a complete ring structure) is a modern observation. What is established and clear is that the two ends match: the dream and its fulfillment.
+v: 12:4 | إِنِّي رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ [رَأَيْتُهُمْ لِي سَاجِدِينَ]
+v: 12:100 | وَقَالَ يَا أَبَتِ [هَذَا تَأْوِيلُ رُؤْيَايَ] مِنْ قَبْلُ قَدْ جَعَلَهَا رَبِّي حَقًّا
+src: Ibn Kathir in his tafsir of Surah Yusuf, Ibn 'Ashur in al-Tahrir wa al-Tanwir (on how the story is built), and al-Biqa'i in Nazm al-Durar.
+quiz: How many stars did Joseph see in his dream? | *Eleven, the number of his brothers | Seven | Twelve
+---
+The story of Joseph (Yusuf) is the longest story in the Qur'an that comes complete in one surah, from start to finish, without being spread out.
+
+**The beginning**: Joseph (Yusuf, peace be upon him), as a boy, says to his father: {{12:4|O my father, indeed I have seen [in a dream] eleven stars and the sun and the moon; I saw them prostrating to me}}.
+
+**The end**, decades later: his father, his mother and his eleven brothers come in to him while he is on the throne of Egypt, and fall down before him in prostration. And he says: {{12:100|O my father, this is the explanation of my vision of before}}.
+
+The same call: *ya abati* (يا أبتِ), "O my father." The same subject. The arc has closed.
+
+And between the two ends: the well, being sold, the house of al-'Aziz, the prison, the famine. Every stop seems to take him further from the dream, and in truth it brings him closer to it. Without the well, he would never have reached Egypt. Without the prison, the king would never have known him.
+
+And the surah has three dreams: Joseph's dream, the dream of his two prison companions, and the king's dream. And all of them came true. And three shirts: the shirt with the false blood, the shirt of innocence torn from behind, and the shirt of good news that brought back Jacob's (Ya'qub's) sight.
+
+And the surah said about itself at its beginning: {{12:3|We relate to you, [O Muhammad], the best of stories}}.
+
+@@ kahf-fitan
+title: Al-Kahf: four stories, four trials
+hook: Young men and a cave, a man and two gardens, Moses and al-Khidr, Dhul-Qarnayn. What brings these four stories together in one surah?
+level: istinbat
+note: Dividing the surah's stories into four trials (faith, wealth, knowledge, power) is a reflection that spread among modern preachers. It is a good reflection, not a tafsir handed down from the early generations.
+v: 18:13 | إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى
+src: The hadith in Muslim from Abu al-Darda': "Whoever memorizes ten ayahs from the beginning of Surah Al-Kahf will be protected from the Dajjal," Ibn Kathir in his tafsir of the surah, and Abu al-Hasan al-Nadwi in al-Sira' bayn al-Iman wa al-Maddiyyah: Ta'ammulat fi Surat al-Kahf.
+---
+In the authentic hadith, whoever memorizes ten ayahs from the beginning of Surah Al-Kahf (The Cave) is protected from the Dajjal, the false messiah. And the Dajjal is the greatest trial (*fitnah*) that will ever come upon mankind. So what is in this surah that protects from trials?
+
+Many who have reflected on it said: the surah has four stories, and each story deals with a trial.
+
+**The people of the cave: the trial of faith.** Young men in a disbelieving society that pressures them to give up their faith. And the cure: good company and holding firm.
+
+**The owner of the two gardens: the trial of wealth.** A man Allah gave two orchards, who was deluded and said: I don't think this will ever perish. And the cure: knowing what this world really is.
+
+**Moses and al-Khidr: the trial of knowledge.** Moses (Musa, peace be upon him), a prophet, learns that there is knowledge that hasn't reached him. And the cure: humility.
+
+**Dhul-Qarnayn: the trial of power.** A king who reached the east of the earth and its west, and did not become a tyrant. He said: {{18:98|This is a mercy from my Lord}}. And the cure: sincerity and justice.
+
+And the Dajjal comes with all four together: he tests people in their faith, he has wealth and treasures with him, he has wonders that dazzle, and he has power over the earth.
+
+And between the stories comes an ayah that reminds you of the one who drives all trials: Iblees.
+
+@@ falaq-nas
+title: The two surahs of refuge
+hook: In Al-Falaq you seek refuge by one description from four evils. In An-Nas you seek refuge by three descriptions from one evil. Why did the scales flip?
+level: istinbat
+v: 113:1-2 | قُلْ أَعُوذُ [بِرَبِّ الْفَلَقِ] مِنْ شَرِّ مَا خَلَقَ
+v: 114:1-4 | قُلْ أَعُوذُ [بِرَبِّ النَّاسِ] [مَلِكِ النَّاسِ] [إِلَهِ النَّاسِ] مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ
+src: Ibn al-Qayyim in Bada'i' al-Fawa'id (his tafsir of the two surahs of refuge), al-Biqa'i in Nazm al-Durar, and Ibn 'Ashur in al-Tahrir wa al-Tanwir.
+quiz: The evil in Surah An-Nas differs from the evils of Surah Al-Falaq because: | *It comes from inside and strikes your faith and heart | It is weaker than them | It only harms the body
+---
+Put the two surahs side by side:
+
+**Surah Al-Falaq (The Daybreak)**: you seek refuge by one description: {{113:1|in the Lord of daybreak}}. From four evils: the evil of what He created, the evil of the night when it grows dark, the evil of the women who practise magic, and the evil of the envier.
+
+**Surah An-Nas (Mankind)**: you seek refuge by three descriptions: {{114:1-3|in the Lord of mankind, the Sovereign of mankind, the God of mankind}}. From one evil: the whisperer.
+
+In the first: one against four. In the second: three against one.
+
+The scholars said: the evils of Surah Al-Falaq all come at you from outside, and strike your body and your worldly life. Magic, envy, harm in the dark. And these, dangerous as they are, leave you the one who has been wronged, and if you are patient you are rewarded.
+
+The evil of Surah An-Nas comes at you from inside. Whispering that slips into your chest and strikes your faith and your heart. And if this one beats you, you are the one who becomes a sinner. And losing your faith is worse than losing your body.
+
+So since the evil was more dangerous, the descriptions you seek refuge by increased.
+
+And the three descriptions are chosen in an order: the Lord (*Rabb*) who raised and cared for you when you were small, the Sovereign (*Malik*) who rules you when you are grown, and the God (*Ilah*) whom you worship. So you have sought refuge in Him through every bond between you and Him.
+
+And the mushaf closes with these two surahs: the last thing you read is a request for protection.

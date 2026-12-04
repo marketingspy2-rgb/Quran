@@ -6,4 +6,9 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
   "kv_namespaces": [{ "binding": "APP", "id": "e99ebf1380c54d799037a6682a374751" }]
+  // Teacher accounts and the virtual class (worker/class.js) need a D1 database. Until it exists those routes answer 503
+  // and the rest of the app is unaffected. To turn them on (needs Cloudflare access):
+  //   npx wrangler d1 create qisas-class
+  //   npx wrangler d1 execute qisas-class --remote --file worker/schema.sql
+  // then add: ,"d1_databases": [{ "binding": "DB", "database_name": "qisas-class", "database_id": "<id from the create step>" }]
 }

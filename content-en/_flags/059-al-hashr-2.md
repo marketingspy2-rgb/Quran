@@ -1,0 +1,15 @@
+- [other] headings that quote ayahs (e.g. «وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَاذِبُونَ») were written as verse tokens inside the `##` heading; the WORD heading «سبّح» و«يسبّح» became "*Sabbaha* and *yusabbihu*".
+- [term] 59:13 «لا يفقهون»: the Arabic's point that *fiqh* here is "deep understanding", not legal knowledge, explained in prose; Saheeh "do not understand" kept.
+- [hadith] the worshipper of the Children of Israel (Barsisa): kept as Ibn Kathir reports it, with "and Allah knows best" and the Arabic's note that the reviewer must decide whether to mention it.
+- [term] 59:18 «اتقوا الله»: Saheeh "fear Allah"; a short gloss added: "*taqwa*: being mindful of Allah and guarding yourself from His displeasure". Not in the Arabic; reviewer may remove.
+- [hadith] Jarir's hadith (Muslim): «مجتابي النمار» rendered "wearing woollen wraps with holes cut in them (*mujtabi al-nimar*)"; *sa'* glossed "a measure of about four double handfuls" (gloss not in the Arabic).
+- [hadith] Abu Bakr's sermon: «هذا إسناد جيد» rendered "This is a good chain"; the sources line attributes it to al-Tabarani via Ibn Kathir, as in the Arabic.
+- [hadith] the yearning trunk: «حديث متواتر» explained as in the Arabic; al-Hasan al-Basri's «صلى الله عليه وسلم» rendered "peace and blessings be upon him".
+- [arabic] *ghubinu* (al-Sa'di) linked to *yawm al-taghabun* (64:9), which Saheeh renders "the Day of Deprivation"; a short bracket explains the shared root.
+- [attribute] 59:22-24, the names: Saheeh's renderings kept in tokens and in brackets after each transliterated name (al-Quddus, al-Salam = the Pure, the Perfection; al-Mu'min = the Bestower of Faith; al-Muhaymin = the Overseer; al-'Aziz = the Exalted in Might; al-Jabbar = the Compeller; al-Mutakabbir = the Superior). Explanations translated only from al-Sa'di and Ibn Kathir as in the Arabic.
+- [attribute] al-Mu'min: Ibn 'Abbas «أمن خلقه من أن يظلمهم» rendered "made His creation safe from His wronging them"; prose adds that *mu'min* comes from *amn*, safety, as the Arabic says.
+- [attribute] al-Jabbar: both meanings kept ("subdued all servants" / "sets the broken"), and the Arabic's link to *jabr* (setting a bone).
+- [attribute] al-Mutakabbir: «لا تليق الجبرية إلا له، ولا التكبر إلا لعظمته» rendered "to whom alone compelling might is fitting, and to whom alone pride is fitting, because of His greatness"; "pride" for *takabbur* may need a better word (majesty/greatness) for a first-time reader.
+- [attribute] al-'Aziz: al-Sa'di «لا يغالب ولا يمانع» and the Arabic's link to *mani'atuhum* (59:2): Saheeh "would protect them" there, so the prose explains that the Arabic word means "would hold back".
+- [hadith] "Allah has ninety-nine names, one hundred less one; whoever enumerates them will enter Paradise": *ahsaha* rendered "enumerates".
+- [other] closing: «يغلب هو ورسله» (al-Biqa'i's paraphrase of 58:21) given in prose, not as a token, since its wording is not the ayah's.

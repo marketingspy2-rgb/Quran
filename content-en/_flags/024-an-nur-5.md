@@ -1,0 +1,11 @@
+- [other] 24:47: Saheeh's text begins "But the hypocrites say", words not in the Arabic ayah; the full-ayah token keeps them (required to quote exactly), the repeated partial quote starts at "We have believed".
+- [ruling] al-Sa'di: "it is forbidden to think ill of the rulings of the Shari'ah": translated literally ("forbidden").
+- [aqidah] al-Sa'di: the one who follows the law only when it suits his desire "is not truly a servant": translated as is.
+- [aqidah] al-Sa'di: obedience is shared between Allah and His Messenger, while fear and taqwa belong to Allah alone: translated as is.
+- [term] *taqwa* rendered "God-consciousness (taqwa)" in prose; Saheeh's "is conscious of Him" in the token.
+- [ruling] 24:53: "go out for jihad" kept as in the Arabic; two meanings of "obedience is known" (al-Sa'di; Ibn Kathir) both kept.
+- [aqidah] 24:55: the promise of succession, its condition (faith, righteous deeds, no shirk), and al-Sa'di's claim it continues until the Hour and that disbelievers gain power "because of the Muslims falling short": translated faithfully; the Arabic's editorial note on linking it to history kept.
+- [attribute] al-Sa'di: "Allah, even if He gives them respite, does not neglect them": literal.
+- [arabic] "*sami'na wa-ata'na*" ("two words" in the Arabic): I added the transliteration so "two words" makes sense in English.
+- [other] "Remember Al-Qasas?" («تتذكر القصص؟»): read as Surah Al-Qasas (The Stories), since 28:5 follows; the unmarked 28:5, 25:43, 24:35, 24:40 made tokens.
+- [source] Sources line says "all quotations are from al-Sa'di", but the paragraph on "obedience is known" also cites Ibn Kathir (a paraphrase, not a quote); kept as in the Arabic.

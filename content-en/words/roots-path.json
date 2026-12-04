@@ -1,0 +1,442 @@
+{
+ "entries": [
+  {
+   "root": "هدي",
+   "group": "path",
+   "title": "Guidance",
+   "short": "Showing the way, gently",
+   "hook": "Guidance (hidayah, هداية) and a gift (hadiyyah, هدية) come from one root. And in the Qur'an guidance is of two kinds: one the Prophet ﷺ is able to give, and one he is not.",
+   "core": [
+    "According to Ibn Faris, the root *h-d-y* has two original meanings: going ahead of someone in order to show him the way, and sending something gently, and from that comes *hadiyyah*, a gift. So guidance is showing the way with gentleness, not ordering and pushing.",
+    "Scholars divide it into two kinds. The first is the guidance of showing and explaining: making the road clear. This is what the prophets, the callers to Allah and the Qur'an do. The second is the guidance of *tawfiq*, enabling: the heart accepting and setting out on the road. And this is owned by none but Allah.",
+    "That's why you find two ayahs that seem to contradict each other, and they don't: {{42:52|And indeed, [O Muhammad], you guide to a straight path}}, meaning you show the way. And {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}, meaning you can't place faith in anyone's heart.",
+    "The root occurs {n:هدي} times in {s:هدي} surahs. And you ask for guidance in every unit (*rak'ah*) of your prayer: {{1:6|Guide us to the straight path}}."
+   ],
+   "senses": [
+    {
+     "t": "The most important prayer",
+     "d": "In it you ask for both kinds: show me the road, and keep me firm on it.",
+     "ref": "1:6"
+    },
+    {
+     "t": "The guidance of explaining",
+     "d": "The Prophet ﷺ guides, meaning he shows the way and makes it clear.",
+     "ref": "42:52"
+    },
+    {
+     "t": "The guidance of enabling",
+     "d": "It was revealed about how eager the Prophet ﷺ was for his uncle Abu Talib to accept Islam: enabling the heart is in Allah's hand alone.",
+     "ref": "28:56"
+    },
+    {
+     "t": "Guidance for every created thing",
+     "d": "Allah is the One {{20:50|who gave each thing its form and then guided [it]}} to what is good for it. A baby nurses without anyone teaching it.",
+     "ref": "20:50"
+    },
+    {
+     "t": "الهَدْي",
+     "d": "The *hady*: the livestock brought to the Sanctuary as an offering during Hajj.",
+     "ref": "2:196",
+     "lem": [
+      "هَدْي"
+     ]
+    },
+    {
+     "t": "The road of good and the road of evil",
+     "d": "{{90:10|And have shown him the two ways}}: We made the two roads clear to him. The Arabic verb here is *hadaynahu*, from the same root as guidance.",
+     "ref": "90:10"
+    }
+   ]
+  },
+  {
+   "root": "ضلل",
+   "group": "path",
+   "title": "Going astray",
+   "short": "Getting lost from the road",
+   "hook": "Dalal (ضلال), going astray, at its root means getting lost. And not every dall (\"astray\") in the Qur'an means a disbeliever.",
+   "core": [
+    "The root, *d-l-l*, at its origin means a thing getting lost and disappearing into somewhere it doesn't belong. You say *dalla al-tariq*, he lost the road, meaning he wandered. And *dallat al-ma' fil-laban*, the water got lost in the milk, meaning it vanished into it.",
+    "And from here you understand that the word is wider than its religious meaning. It comes to mean forgetting, a mistaken opinion, disappearing, and a deed going to waste. The context is what decides.",
+    "And the most important place you need to understand correctly is {{93:7|And He found you lost and guided [you]}}, about the Prophet ﷺ. It means: you didn't know what the Book was, nor the details of the Law (*shari'ah*), so He taught you. It does not mean going astray in belief, far be it from him ﷺ.",
+    "The root occurs {n:ضلل} times in {s:ضلل} surahs."
+   ],
+   "senses": [
+    {
+     "t": "Straying from the religion",
+     "d": "The end of Al-Fatihah: those who lost the road.",
+     "ref": "1:7",
+     "lem": [
+      "ضالّ"
+     ]
+    },
+    {
+     "t": "He did not know the Law",
+     "d": "Before the revelation, the Prophet ﷺ did not know what the Book was, so Allah guided him.",
+     "ref": "93:7",
+     "lem": [
+      "ضالّ"
+     ]
+    },
+    {
+     "t": "Forgetting",
+     "d": "In the ayah of debt, two women are named {{2:282|so that if one of the women errs, then the other can remind her}}. The Arabic verb here, *tadilla*, means \"forgets\" in this place.",
+     "ref": "2:282",
+     "lem": [
+      "ضَلَّ"
+     ]
+    },
+    {
+     "t": "A mistaken opinion",
+     "d": "Joseph's brothers say about their father that he is {{12:8|in clear error}}, meaning he is mistaken in favoring Joseph. They don't mean going astray in religion.",
+     "ref": "12:8",
+     "lem": [
+      "ضَلال"
+     ]
+    },
+    {
+     "t": "Disappearing into the dust",
+     "d": "Those who deny the resurrection say: {{32:10|When we are lost within the earth}} and have turned to dust, will we come back?",
+     "ref": "32:10",
+     "lem": [
+      "ضَلَّ"
+     ]
+    },
+    {
+     "t": "A deed going to waste",
+     "d": "*Adalla a'malahum* (أضل أعمالهم), {{47:1|He will waste their deeds}}: He makes them void, so they bring them no benefit.",
+     "ref": "47:1",
+     "lem": [
+      "أَضَلَّ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "نور",
+   "group": "path",
+   "title": "Light",
+   "short": "Brightness that reveals",
+   "hook": "In the Qur'an, light (nur, نور) is always singular, and darkness (zulumat, ظلمات, literally \"darknesses\") is always plural.",
+   "core": [
+    "*Nur* is the light that spreads and lets you see. The Qur'an uses it for physical light, like the light of the moon, and for light of meaning: the light of faith, of the Qur'an, and of guidance.",
+    "And notice something throughout the whole Qur'an: *al-nur*, \"the light,\" only ever comes in the singular, and *al-zulumat*, \"the darknesses,\" only ever comes in the plural. The scholars of tafsir said: because the road of truth is one, and the roads of falsehood are many.",
+    "The word *nur* occurs {n:نور/نُور} times, and *munir*, \"illuminating,\" {n:نور/مُنِير} times. And the Qur'an has a surah named An-Nur (The Light), and in it is the famous Ayah of Light.",
+    "A note on the count: in the Qur'an's word data the root *n-w-r* occurs {n:نور} times, because the word *nar* (نار), \"fire,\" is counted under it, and it occurs {n:نور/نار} times. Al-Raghib also listed fire under the same root, because both of them have light in them."
+   ],
+   "senses": [
+    {
+     "t": "The Ayah of Light",
+     "d": "{{24:35|Allah is the Light of the heavens and the earth}}. Al-Sa'di said: Allah, glorified is He, is Himself light, and by Him the heavens and the earth are lit, and from His light come guidance and faith in hearts; and Ibn 'Abbas explained it as: He is the One who guides their inhabitants. And after it comes the example of the niche and the lamp.",
+     "ref": "24:35",
+     "lem": [
+      "نُور"
+     ]
+    },
+    {
+     "t": "The Qur'an is light",
+     "d": "{{4:174|and We have sent down to you a clear light}}.",
+     "ref": "4:174",
+     "lem": [
+      "نُور"
+     ]
+    },
+    {
+     "t": "From the darknesses into the light",
+     "d": "Allah brings the believers out of many darknesses into a single light.",
+     "ref": "2:257",
+     "lem": [
+      "نُور"
+     ]
+    },
+    {
+     "t": "The light of the moon",
+     "d": "The sun is *diya'* and the moon is *nur*: the sun's light comes from itself, and the moon reflects. (Saheeh International renders them \"a shining light\" and \"a derived light.\")",
+     "ref": "10:5",
+     "lem": [
+      "نُور"
+     ]
+    },
+    {
+     "t": "The believers' light on the Day of Resurrection",
+     "d": "{{57:12|their light proceeding before them and on their right}}.",
+     "ref": "57:12",
+     "lem": [
+      "نُور"
+     ]
+    },
+    {
+     "t": "The illuminating lamp",
+     "d": "A description of the Prophet ﷺ: a lamp that gives light to others.",
+     "ref": "33:46",
+     "lem": [
+      "مُنِير"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "ظلم",
+   "group": "path",
+   "title": "Wrongdoing",
+   "short": "A thing put where it doesn't belong",
+   "hook": "Wrongdoing (zulm, ظلم) and darkness (zalam, ظلام) come from one root. And the biggest wrongdoing in the Qur'an isn't wronging people.",
+   "core": [
+    "The root, *z-l-m*, has two original meanings: darkness, the opposite of light, and putting a thing where it doesn't belong. So a wrongdoer (*zalim*) is someone who put a thing in a place that isn't its place: he took a right that isn't his, or gave worship to one who doesn't deserve it.",
+    "That's why the Qur'an calls associating partners with Allah (*shirk*) {{31:13|great injustice}} (*zulmun 'azim*): because it is the biggest thing ever put where it doesn't belong. And it calls disobedience *zulm al-nafs*, \"wronging yourself,\" because you put yourself in a place that harms it.",
+    "And there is a third, lighter meaning: falling short. {{18:33|and did not fall short thereof in anything}}: the Arabic is *lam tazlim*, meaning it didn't come up short.",
+    "The root occurs {n:ظلم} times in {s:ظلم} surahs. And the word *zulumat*, \"darknesses,\" with its related forms, occurs {n:ظلم/ظُلُمَة} times, all of them plural."
+   ],
+   "senses": [
+    {
+     "t": "Associating partners with Allah",
+     "d": "Luqman's advice to his son: {{31:13|Indeed, association [with him] is great injustice}}.",
+     "ref": "31:13",
+     "lem": [
+      "ظُلْم"
+     ]
+    },
+    {
+     "t": "Wronging yourself",
+     "d": "The prayer of Adam and Eve (Hawwa'): {{7:23|Our Lord, we have wronged ourselves}}.",
+     "ref": "7:23",
+     "lem": [
+      "ظَلَمَ"
+     ]
+    },
+    {
+     "t": "Falling short",
+     "d": "The two gardens gave their fruit in full, {{18:33|and did not fall short thereof in anything}}.",
+     "ref": "18:33",
+     "lem": [
+      "ظَلَمَ"
+     ]
+    },
+    {
+     "t": "The darknesses",
+     "d": "The example of the disbeliever: darknesses in a deep sea, {{24:40|darknesses, some of them upon others}}.",
+     "ref": "24:40",
+     "lem": [
+      "ظُلُمَة"
+     ]
+    },
+    {
+     "t": "Allah does no wrong",
+     "d": "{{41:46|And your Lord is not ever unjust to [His] servants}}: the Arabic uses the intensive form *zallam*, and negating it denies wrongdoing at its root, the little of it and the much of it.",
+     "ref": "41:46",
+     "lem": [
+      "ظَلّام"
+     ]
+    },
+    {
+     "t": "Entering darkness",
+     "d": "The day is stripped away from the night, {{36:37|so they are [left] in darkness}}.",
+     "ref": "36:37",
+     "lem": [
+      "مُظْلِم"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "سبل",
+   "group": "path",
+   "title": "The way",
+   "short": "An easy road stretching ahead",
+   "hook": "{{2:261|in the way of Allah}} (fi sabil Allah) is repeated dozens of times. So what exactly does sabil (سبيل) mean?",
+   "core": [
+    "According to Ibn Faris, the root *s-b-l* at its origin means sending a thing down from above and its stretching out. And a *sabil* is the long, easy road that people walk along.",
+    "The Qur'an uses it for a physical road, and even more for a road of meaning: the way of Allah is the road that leads to His pleasure. And there is the way of the believers, and the way of the criminals. It also comes with the meaning of an argument against someone, or holding them to account: {{9:91|There is not upon the doers of good any cause [for blame]}}, literally \"any way,\" meaning there is no way to hold them to account.",
+    "The word occurs {n:سبل} times in {s:سبل} surahs, and all of them are nouns: *sabil* and its plural *subul* (سبل). And notice that it is used in the plural, unlike *al-sirat*, the path, which only ever comes in the singular."
+   ],
+   "senses": [
+    {
+     "t": "{{2:261|in the way of Allah}}",
+     "d": "The example of the one who spends in the way of Allah is like a grain that brought forth seven ears.",
+     "ref": "2:261"
+    },
+    {
+     "t": "Ibn al-sabil",
+     "d": "The traveler stranded on the road. He is linked to the road as if he were its son: *ibn al-sabil* means literally \"son of the road.\"",
+     "ref": "2:177"
+    },
+    {
+     "t": "Roads on the earth",
+     "d": "Allah placed on the earth {{16:15|rivers and roads, that you may be guided}}. The Arabic word for roads here is *subul*.",
+     "ref": "16:15"
+    },
+    {
+     "t": "Being held to account",
+     "d": "{{9:91|There is not upon the doers of good any cause [for blame]}}: no blame on them and no punishment.",
+     "ref": "9:91"
+    },
+    {
+     "t": "The ways of peace",
+     "d": "The Qur'an guides whoever seeks Allah's pleasure to the roads of safety.",
+     "ref": "5:16"
+    },
+    {
+     "t": "Ways that scatter you",
+     "d": "The path is one, and the ways around it scatter you away from it.",
+     "ref": "6:153"
+    }
+   ]
+  },
+  {
+   "root": "صرط",
+   "group": "path",
+   "title": "The path",
+   "short": "A wide, clear road",
+   "hook": "The word al-sirat (الصراط), \"the path,\" only ever comes in the Qur'an in the singular. There is no plural, surut.",
+   "core": [
+    "The *sirat* is the clear, wide, straight road. Scholars of the language say it was originally spelled with the plain letter *s*, *sin* (س), instead of the heavy *s*, *sad* (ص): *sirat* (سراط), from *sarata*, meaning \"to swallow,\" as if the road were so wide that it swallowed up those walking along it.",
+    "The word occurs {n:صرط} times, all of them singular. Most of them are described as \"straight\" (*al-mustaqim*) or attached to Allah: \"My path,\" {{6:126|the path of your Lord}}, {{14:1|the path of the Exalted in Might, the Praiseworthy}}. In other words, it is one single road.",
+    "And in Al-Fatihah the Qur'an defines this path for you by its people: {{1:7|The path of those upon whom You have bestowed favor}}. So the road is known by the people who walked it before you."
+   ],
+   "senses": [
+    {
+     "t": "Asked for in every rak'ah",
+     "d": "{{1:6|Guide us to the straight path}}.",
+     "ref": "1:6"
+    },
+    {
+     "t": "One path",
+     "d": "{{6:153|And, [moreover], this is My path, which is straight, so follow it}}.",
+     "ref": "6:153"
+    },
+    {
+     "t": "Satan sits on it",
+     "d": "Iblees threatened: {{7:16|I will surely sit in wait for them on Your straight path}}. In other words, he will block the road for those walking it the right way.",
+     "ref": "7:16"
+    },
+    {
+     "t": "A physical road",
+     "d": "Shu'ayb (peace be upon him) forbids his people from sitting on every road, frightening people.",
+     "ref": "7:86"
+    },
+    {
+     "t": "The path of Hellfire",
+     "d": "The word is used even for the road to the Fire: {{37:23|and guide them to the path of Hellfire}}.",
+     "ref": "37:23"
+    }
+   ]
+  },
+  {
+   "root": "حقق",
+   "group": "path",
+   "title": "The truth",
+   "short": "Firm and unshakable",
+   "hook": "In the Qur'an, al-haqq (الحق) is a name of Allah, a description of the Qur'an, a name for the share that is due, and a name for the Day of Resurrection.",
+   "core": [
+    "The root, *h-q-q*, at its origin means a thing being firmly fixed and established. So *haqq*, the truth, is the firm thing that doesn't change, and its opposite is *batil*, falsehood, which goes away and fades out.",
+    "From here the meanings branched out. Allah *huwa al-haqq*, \"is the Truth,\" because His existence is firm and never ends. The Qur'an is *haqq* because what is in it matches reality. And {{28:63|upon whom the word will have come into effect}} (*haqqa 'alayhim al-qawl*) means it became fixed and binding. And {{70:24|within whose wealth is a known right}} means a fixed share that is due. And *al-Haqqah* (الحاقة), {{69:1|The Inevitable Reality}}, is the Resurrection, because it is when everything is established and made plain.",
+    "The root occurs {n:حقق} times in {s:حقق} surahs, and the word *haqq* on its own {n:حقق/حَقّ} times."
+   ],
+   "senses": [
+    {
+     "t": "Allah is the Truth",
+     "d": "{{22:62|That is because Allah is the Truth, and that which they call upon other than Him is falsehood}}.",
+     "ref": "22:62",
+     "lem": [
+      "حَقّ"
+     ]
+    },
+    {
+     "t": "Truth and falsehood face to face",
+     "d": "{{17:81|And say, \"Truth has come, and falsehood has departed}}.\"",
+     "ref": "17:81",
+     "lem": [
+      "حَقّ"
+     ]
+    },
+    {
+     "t": "The share that is due",
+     "d": "In the wealth of the righteous there is {{51:19|the right of the [needy] petitioner and the deprived}}.",
+     "ref": "51:19",
+     "lem": [
+      "حَقّ"
+     ]
+    },
+    {
+     "t": "Became fixed and binding",
+     "d": "{{36:7|Already the word has come into effect upon most of them}}: the punishment became binding on them.",
+     "ref": "36:7",
+     "lem": [
+      "حَقَّ"
+     ]
+    },
+    {
+     "t": "Al-Haqqah",
+     "d": "A name for the Day of Resurrection.",
+     "ref": "69:1",
+     "lem": [
+      "حاقَّة"
+     ]
+    },
+    {
+     "t": "More deserving",
+     "d": "{{9:13|But Allah has more right that you should fear Him}}: *ahaqq* means more worthy and more deserving.",
+     "ref": "9:13",
+     "lem": [
+      "أَحَقّ"
+     ]
+    }
+   ]
+  },
+  {
+   "root": "بطل",
+   "group": "path",
+   "title": "Falsehood",
+   "short": "Passing away, with nothing firm about it",
+   "hook": "It's in the nature of falsehood (batil, باطل) to pass away. The Qur'an calls it zahuq, \"ever bound to depart.\"",
+   "core": [
+    "The root, *b-t-l*, at its origin means a thing going away and not lasting long. So *batil* is the thing that has no reality that holds firm, even if it looks big and shiny.",
+    "From it comes *abtala al-'amal*, \"he made the deed void\": he let it go to waste with no benefit. And the Qur'an warns you that charity itself can be made void by reminders of your favor and by hurting the person.",
+    "The root occurs {n:بطل} times. Most of them are the word *al-batil*, set against *al-haqq*. And it comes with the meaning of something done for no purpose: {{3:191|Our Lord, You did not create this aimlessly}}, meaning You did not create it as play and without wisdom."
+   ],
+   "senses": [
+    {
+     "t": "Ever bound to depart",
+     "d": "{{17:81|Indeed is falsehood, [by nature], ever bound to depart}}: it is in its nature to fade away.",
+     "ref": "17:81",
+     "lem": [
+      "باطِل"
+     ]
+    },
+    {
+     "t": "Making charity void",
+     "d": "{{2:264|do not invalidate your charities with reminders or injury}}.",
+     "ref": "2:264"
+    },
+    {
+     "t": "Consuming wealth unjustly",
+     "d": "Taking people's money without right: cheating, bribery, theft.",
+     "ref": "2:188",
+     "lem": [
+      "باطِل"
+     ]
+    },
+    {
+     "t": "Purposelessness",
+     "d": "Those of understanding reflect and say: {{3:191|Our Lord, You did not create this aimlessly}}.",
+     "ref": "3:191",
+     "lem": [
+      "باطِل"
+     ]
+    },
+    {
+     "t": "Magic comes to nothing",
+     "d": "When Moses (peace be upon him) threw down his staff, {{7:118|abolished was what they were doing}}.",
+     "ref": "7:118"
+    },
+    {
+     "t": "The falsifiers",
+     "d": "The people of falsehood will lose on the Day the Hour comes.",
+     "ref": "45:27",
+     "lem": [
+      "مُبْطِل"
+     ]
+    }
+   ]
+  }
+ ]
+}

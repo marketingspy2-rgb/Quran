@@ -1,0 +1,7 @@
+- [arabic] 21:92 *ummah* "nation" vs Saheeh "religion": explained with the "Saheeh renders it as" pattern (same as in my Al-Mu'minun 2 for 23:52).
+- [arabic] 21:97 *ghaflah*: the link to 21:1 rests on the same word; Saheeh has "heedlessness" in 21:1 and "unmindful" in 21:97, so one bracket clause added.
+- [aqidah] Idols as firewood of Hell, and the righteous who were worshipped (the Messiah, 'Uzayr, the angels) not punished: translated as is from al-Sa'di.
+- [aqidah] Gog and Magog "two huge tribes of the children of Adam walled off by Dhul-Qarnayn": translated as is, with the Arabic's editorial note on Isra'iliyyat.
+- [other] al-Sa'di's "Whoever the Qur'an does not make rich, may Allah not make him rich": an imprecation, translated literally.
+- [hadith] Ibn Mas'ud, al-Bukhari 4739, "al-'itaq al-uwal... tilad": rendered "among the earliest and finest... among my oldest treasures".
+- [other] Unmarked ayahs made tokens: 23:53, 21:1, 21:75, 21:86, 21:72, 24:55, 21:76, 21:83, 21:87, 21:89, 22:1, 22:78, 21:52, 22:77, 23:1, 20:135, 20:2.

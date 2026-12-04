@@ -131,7 +131,7 @@ const hueStyle = j => `--h:${j.hue}`;
 
 function nav(on) {
   const tabs = [['', 'اليوم'], ['journeys', 'الرحلات'], ['journal', 'دفتري'], ['me', 'سنتي']];
-  return `<nav class="td-nav" aria-label="أقسام التدبّر">${tabs.map(([k, t]) => `<a href="#tadabbur${k ? '/' + k : ''}"${k === on ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
+  return `<nav class="td-nav" aria-label="أقسام التدبّر">${tabs.map(([k, t]) => `<a href="#${k === 'journal' ? 'daftar' : 'tadabbur' + (k ? '/' + k : '')}"${k === on ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>`;
 }
 function head(title, on) {
   const sk = streak();
@@ -178,7 +178,8 @@ function renderToday() {
     h += `<div class="td-allset" style="--h:18"><p class="td-allset-t">خلصت السنة كلها</p><p>٣٦٥ يوم مع القرآن. تقدر ترجع لأي يوم من الرحلات، أو تقرأ اللي كتبته في دفترك.</p><a class="btn primary" href="#tadabbur/journal">افتح دفتري</a></div>`;
   } else {
     const j = d.j;
-    const kick = `اليوم ${AR(d.k + 1)} من ${AR(j.days.length)} · ${j.name}`;
+    // (a first-time visitor is not told «day 1 of 30»: it reads like a programme they signed up for)
+    const kick = totalDone() ? `اليوم ${AR(d.k + 1)} من ${AR(j.days.length)} · ${j.name}` : j.name;
     h += heroCard(d, done ? 'تمّ تدبّر اليوم' : kick, done ? I.check + 'ارجع له' : 'ابدأ تدبّر اليوم');
     if (done) h += `<p class="td-tomorrow">آية بكرة تنتظرك. وإذا ودّك تزيد اليوم، افتح <a href="#tadabbur/j/${j.id}">رحلة ${j.name}</a> وكمّل.</p>`;
   }
@@ -188,7 +189,7 @@ function renderToday() {
   const aj = (d && d.j) || byId[st.active] || D.journeys[0];
   const n = doneIn(aj);
   h += `<section class="td-block"><h2 class="td-h">رحلتك الحالية</h2>
-    <a class="td-jrow" href="#tadabbur/j/${aj.id}" style="${hueStyle(aj)}"><span class="td-jrow-art">${artSVG(aj.art)}</span>
+    <a class="td-jrow" href="#tadabbur/j/${aj.id}" style="${hueStyle(aj)}"><span class="td-jrow-art">${artSVG(aj.art, 'j-' + aj.id)}</span>
     <span class="td-jrow-in"><span class="td-jrow-t">${aj.name}</span><span class="td-jrow-s">${aj.tag} · ${AR(n)} من ${AR(aj.days.length)}</span>
     <span class="td-bar"><i style="width:${Math.round(n / aj.days.length * 100)}%"></i></span></span>${I.chev}</a>
     <a class="td-more" href="#tadabbur/journeys">كل الرحلات ${I.chev}</a></section>`;
@@ -216,7 +217,7 @@ function renderJourneys() {
   const cur = (todayDay() || {}).j;
   for (const j of D.journeys) {
     const n = doneIn(j), all = n === j.days.length;
-    h += `<a class="td-jcard" href="#tadabbur/j/${j.id}" style="${hueStyle(j)}"><span class="td-jcard-art">${artSVG(j.art)}<span class="td-jcard-shade"></span>
+    h += `<a class="td-jcard" href="#tadabbur/j/${j.id}" style="${hueStyle(j)}"><span class="td-jcard-art">${artSVG(j.art, 'j-' + j.id)}<span class="td-jcard-shade"></span>
       ${all ? `<span class="card-badge">${I.check}</span>` : cur === j ? '<span class="td-now">رحلتك الحين</span>' : ''}
       <span class="td-jcard-in"><span class="td-jcard-t">${j.name}</span><span class="td-jcard-s">${j.tag}</span></span></span>
       <span class="td-jcard-meta"><span>${daysWord(j.days.length)}</span><span>${n ? AR(n) + ' من ' + AR(j.days.length) : 'ما بدأت'}</span></span>
@@ -229,7 +230,7 @@ function renderJourney(j) {
   const n = doneIn(j);
   const next = j.days.find(d => !isDone(d.n));
   const active = st.active === j.id;
-  let h = `<div class="td-cover" style="${hueStyle(j)}">${artSVG(j.art)}<span class="td-hero-shade"></span>
+  let h = `<div class="td-cover" style="${hueStyle(j)}">${artSVG(j.art, 'j-' + j.id)}<span class="td-hero-shade"></span>
     <a class="round td-back" href="#tadabbur/journeys" aria-label="رجوع">${I.back}</a>
     <div class="td-cover-in"><p class="td-cover-k">${daysWord(j.days.length)} · ${j.tag}</p><h1>${j.name}</h1><p class="td-cover-s">${j.about}</p></div></div>
     <div class="td-jtools" style="${hueStyle(j)}"><span class="td-bar big"><i style="width:${Math.round(n / j.days.length * 100)}%"></i></span>
@@ -264,7 +265,7 @@ function renderDay(d) {
   try { mood = JSON.parse(sessionStorage.getItem('td-mood') || 'null'); sessionStorage.removeItem('td-mood'); } catch (e) {}
   if (mood && mood.n !== d.n) mood = null;
   host.innerHTML = `<div class="td-daytop"><a class="round" href="#tadabbur/j/${j.id}" aria-label="رجوع للرحلة">${I.back}</a>
-    <p class="td-daytop-t">${j.name} · اليوم ${AR(d.k + 1)} من ${AR(j.days.length)}</p><span class="td-daytop-n">${AR(d.n)}/${AR(TOTAL)}</span></div>
+    <p class="td-daytop-t">${j.name}${totalDone() ? ` · اليوم ${AR(d.k + 1)} من ${AR(j.days.length)}` : ''}</p>${totalDone() ? `<span class="td-daytop-n">${AR(d.n)}/${AR(TOTAL)}</span>` : ''}</div>
     <div class="td-day" id="tdDay" style="${hueStyle(j)}"><p class="td-loading">لحظة...</p></div>`;
   entry(d).then(e => { if (sub === 'd/' + d.n) drawDay(d, e, mood); }).catch(() => {
     if (sub !== 'd/' + d.n) return;
@@ -283,6 +284,7 @@ function drawDay(d, e, mood) {
       <blockquote id="tdVerseText" class="${shown(e).length > 170 ? 'long' : ''}">${partial ? esc(e.q) : versesHTML(e, d)}</blockquote>
       <p class="td-verse-ref">${refLabel(d)}${partial ? ' · جزء من الآية' : ''}</p>
       ${partial ? '<button class="td-full" type="button" id="tdFull" aria-expanded="false">اقرأ الآية كاملة</button>' : ''}</figcaption></figure>
+    ${prev && prev.j === j && isDone(prev.n) ? `<p class="td-thread"><span>الخيط اللي يربط الأيام</span>أمس وقفت عند «${esc(prev.t)}». واليوم نكمّل من نفس الخيط.</p>` : ''}
     <h1 class="td-title">${esc(d.t)}</h1>
     <div class="td-prose">${e.td.map(p => `<p>${prose(p)}</p>`).join('')}</div>
     ${e.w ? `<div class="td-word"><span class="td-word-k">كلمة من الآية</span><b>${esc(e.w[0])}</b><span>${esc(e.w[1])}</span></div>` : ''}
@@ -359,6 +361,7 @@ function wrapLines(x, text, maxW) {
   return lines;
 }
 async function shareVerse(d, e) {
+  if (typeof SHARE !== 'undefined') return SHARE.open({ k: 'verse', label: 'تدبّر اليوم', title: d.t, at: { s: d.u, a: d.a, q: shown(e) }, num: d.u, link: 'tadabbur/d/' + d.n, id: 'td' + d.n });
   const msg = $('tdMsg');
   try {
     const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
@@ -480,5 +483,13 @@ function home(el) {
   el.innerHTML = `<span class="td-home-ic">${done ? I.check : I.star}</span><span class="td-home-in"><span class="td-home-k">${done ? 'تمّ تدبّر اليوم' : 'تدبّر اليوم · ٣ دقايق'}</span>
     <span class="td-home-t">${esc(d.t)}</span><span class="td-home-s">${refLabel(d)} · ${d.j.name}</span></span>${I.chev}`;
 }
-return { owns, show, home, _state: st, _streak: streak };
+// For the guided layer (src/rihla.js): the year's days, their texts, and marking a day done from a session.
+function markDone(n) {
+  if (isDone(n)) return;
+  st.done[n] = today(); st.last = n; st.lastDate = today(); st.best = Math.max(st.best, streak()); saveNow();
+}
+function setNote(n, t) { if (t && t.trim()) st.notes[n] = { t, at: (st.notes[n] && st.notes[n].at) || today(), up: today() }; else delete st.notes[n]; save(); }
+function setAct(n, on) { if (on) st.act[n] = today(); else delete st.act[n]; saveNow(); }
+const api2 = { days: DAYS, entry, shown, isDone, markDone, setNote, setAct, todayDay, doneToday, moods: D.moods, journeys: D.journeys, refLabel, ayahLabel, state: st };
+return { owns, show, home, api: api2, _state: st, _streak: streak };
 })();

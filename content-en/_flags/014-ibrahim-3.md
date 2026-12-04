@@ -1,0 +1,9 @@
+- [aqidah] 14:28: al-Sa'di "the favor of Allah is His sending Muhammad ﷺ to them"; the leaders of Quraysh "made going out on the day of Badr look attractive": translated faithfully.
+- [aqidah] 14:35 "keep me and my sons away from worshipping idols": the Arabic's reflection "Even Abraham feared for himself... Don't feel secure about your faith" kept as is.
+- [aqidah] 14:41 Abraham's prayer for his parents: al-Sa'di's note that his prayer for his father was only because of a promise, then he disassociated himself (matches the sensitive point already listed in work/prophets/ibrahim.md).
+- [hadith] Hagar's words from al-Bukhari via Ibn Kathir: "Is it Allah who commanded you to do this?... Then He will not let us be lost": wording matched to work/prophets/ibrahim.md.
+- [aqidah] al-Sa'di: Allah broke every wrongdoer who intended evil against Makkah "as He did to the companions of the elephant": translated literally.
+- [arabic] 14:31 *la bay'un fihi* "no exchange": Saheeh's "exchange" kept; the literal "selling" explained in prose so al-Sa'di's "selling and buying" makes sense. *da'ibayn* "continuous", *tahwi* "incline", *bawar* "ruin" glossed.
+- [term] al-Sa'di "with the tongue of your state or with the tongue of speech" rendered literally; "the Khalil (the intimate friend of Allah)" as in ibrahim.md.
+- [other] The Arabic's editorial note that the 14:34 / 16:18 comparison's explanation is "اجتهاد": rendered "our own judgment".
+- [other] Unmarked ayahs made tokens: 16:18 (twice), 15:54, 14:24, 14:42, 14:52, and the repeated pieces of 14:28-41.

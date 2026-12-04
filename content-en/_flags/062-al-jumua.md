@@ -1,0 +1,10 @@
+- [other] 62:5 the example of the donkey about the Jews, and 62:6-7 the challenge to "wish for death": translated faithfully; the Arabic itself flags this as sensitive and frames it as a general warning, which is kept.
+- [arabic] al-Biqa'i's past-tense *sabbaha* vs present *yusabbihu* point: Saheeh renders the past-tense openings (57:1, 59:1, 61:1) as "exalts", so the contrast is invisible in English; added one bracketed sentence saying so.
+- [arabic] 62:5 *hummilu al-tawrah thumma lam yahmiluha* ("made to carry ... did not carry it"): Saheeh "entrusted with ... did not take it on" hides the wordplay; kept the token and explained with transliteration.
+- [arabic] 62:9 *fas'aw*: Saheeh "proceed"; the Arabic discusses the misunderstanding "run"; explained *sa'y* in prose.
+- [arabic] 62:11 *infaddu* = 63:7 *yanfaddu*: Saheeh "rushed to it" vs "disband"; added that it is the same word. *lahw* "diversion" / 63:9 "divert" carries in Saheeh.
+- [attribute] 62:1 al-Malik, al-Quddus, al-'Aziz, al-Hakim with al-Sa'di's explanations ("the One who overpowers all things"); "By the One in whose hand is my soul" in the hadith: rendered literally.
+- [ruling] Friday prayer obligatory, closing the shop at the sermon's adhan "if you're one of those for whom Friday prayer is obligatory", al-Sa'di's principle that a permissible act becomes impermissible if it makes one miss an obligation: rendered faithfully.
+- [hadith] "Whoever talks on Friday while the imam is giving the sermon is like a donkey..." (Ahmad, Mujalid in the chain) and "the valley would have flowed with fire" (Abu Ya'la): caveats "needs reviewing" kept; Salman / Pleiades hadith and Jabir's caravan hadith translated by meaning.
+- [aqidah] Ibn Kathir's virtues of Friday (Adam created, admitted to and sent out of Paradise, the Hour on Friday, the hour of answered prayer): translated as Ibn Kathir's words.
+- [term] *tazkiyah* (purification), Sunnah, minbar, adhan / mu'adhdhin, *al-ummiyyin* (Saheeh "the unlettered"): glossed at first use.

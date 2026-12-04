@@ -1,0 +1,8 @@
+- [aqidah] 7:189-190: al-Sa'di's reading (start about Adam and Eve, then about their descendants; "a move from the individual to the kind"); the Arabic's note rejecting the weak 'Abd al-Harith report as not befitting prophethood kept. The added clause "(And the talk here is about the descendants, not about Adam and Eve.)" is the Arabic's own. Please check.
+- [aqidah] 7:188 the Prophet ﷺ holds no benefit or harm and does not know the unseen; the Arabic's application to fortune-tellers and coffee-cup reading. Translated as is.
+- [aqidah] 7:189-190 modern examples (amulets, crediting a child to other than Allah): translated as is.
+- [ruling] 7:206 prostration of recitation, "the first one in the mushaf"; editorial note kept.
+- [ruling] 7:204 listening and paying attention when the Qur'an is recited (al-Sa'di's distinction *insat* / *istima'*). Translated as is.
+- [arabic] 7:187 *mursaha* ("its anchoring"): Saheeh "its arrival" kept, the ship image explained with the Saheeh pattern. 7:55 *khufyah* vs 7:205 *khifah*: shown in Arabic script once; both Saheeh renderings ("privately", "in fear") happen to carry the point.
+- [other] 7:199 *al-'afw* (Saheeh "what is given freely") and *al-'urf* ("what is good") transliterated in the list.
+- [other] Unmarked ayahs made tokens: 7:172, 7:176, 7:4, 7:95, 7:23, 7:55, 7:11, 7:12, 7:2, 7:3, 6:155, 6:165, 7:123, 8:47, 7:97, 7:98, 7:137, 8:26, 8:12, 6:1, plus the «» prose quotes of 7:187-206. "a mercy that encompasses all things" (7:156) is paraphrased in the Arabic (no quote marks), so no token.

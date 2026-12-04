@@ -1,0 +1,6 @@
+- [hadith] paragraph 6 ("it's reported ... two clans of Quraysh"): weak report via Muqatil and al-Kalbi; the Arabic's own caveat ("isn't strong, mentioned only to paint the picture") kept.
+- [aqidah] paragraph 10 (al-Sa'di: the barzakh is "an abode whose purpose is passing on to the lasting abode", because Allah "called them visitors"; corrected in the Arabic review): translated literally, *barzakh* glossed.
+- [hadith] paragraph 18 (the Prophet, Abu Bakr, 'Umar and the man from the Ansar, Sahih Muslim 2038): the narrative part is the Arabic's paraphrase, translated as paraphrase; only the Prophet's closing words are in quotes. "ذبح لهم" rendered "slaughtered an animal for them".
+- [hadith] paragraph 21 ("My wealth, my wealth", Muslim 2958) and paragraph 22 ("Three things follow the dead person", al-Bukhari 6514, Muslim 2960): our own translations of the hadith wording.
+- [other] paragraph 11 ("Resurrection is today, by the Lord of the Ka'bah!"): the Bedouin's oath, translated literally.
+- [arabic] paragraph 9 (*zurtum*, "you visit"): the point rests on the word meaning a temporary visit; Saheeh's "visit" carries it well.

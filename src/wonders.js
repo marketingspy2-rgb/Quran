@@ -61,8 +61,8 @@ const Wonders = (() => {
     const done = seenN(W.items), frac = done / W.items.length;
     const savedN = Object.keys(st.saved).filter(id => byId[id]).length;
     $('wonders').innerHTML = `<div class="tabbed wn-home">
-      <header class="top"><div><p class="hello">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class="h-title">عجائب القرآن</h1></div>
-        <span class="wn-ring" aria-label="اكتشفت ${AR(done)} من ${AR(W.items.length)}"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${AR(done)}</b></span></header>
+      <header class="top"><div><a class="sec-back" href="#sections/asrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>الأقسام</a><p class="hello">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class="h-title">عجائب القرآن</h1></div>
+        <span class="wn-ring" aria-label="اكتشفت ${AR(done)} من ${AR(W.items.length)}"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${done ? AR(done) : '<small>جديد</small>'}</b></span></header>
       <a class="hero wn-hero" href="#wonders/${t.id}">${artSVG(c.art)}<span class="hero-shade"></span><span class="hero-in">
         <span class="pill">عجيبة اليوم · ${esc(c.short)}</span>
         <span class="hero-t">${esc(t.title)}</span><span class="hero-s">${esc(t.hook)}</span>
@@ -72,6 +72,7 @@ const Wonders = (() => {
         <a class="wn-act" href="#wonders/quiz">${ICON.quiz}<b>اختبر نفسك</b><span>${st.best ? 'أحسن نتيجة ' + AR(st.best) + ' من ' + AR(QUIZ_LEN) : AR(QUIZ_LEN) + ' أسئلة سريعة'}</span></a>
         <a class="wn-act" href="#wonders/saved">${ICON.mark}<b>المحفوظات</b><span>${savedN ? AR(savedN) + ' محفوظة' : 'احفظ اللي يعجبك'}</span></a>
       </div>
+      ${W.film ? `<a class="wn-fcard" href="#wonders/${W.film.id}"><span class="wn-fcard-art" aria-hidden="true"><i>${esc(W.film.open.a)}</i><i>${esc(W.film.open.b)}</i></span><span class="wn-fcard-in"><span class="wn-fcard-k">فيلم قصير</span><b>${esc(W.film.title)}</b><span>${esc(W.film.hook)}</span></span><span class="wn-fcard-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6v12l9-6z"/></svg></span></a>` : ''}
       <label class="search wn-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="wnWq" type="search" placeholder="دوّر: مطر، يوسف، الفاتحة" autocomplete="off"></label>
       <div id="wnWFound" hidden></div>
       <div id="wnWCats"><h2 class="wn-h2">الأبواب</h2><div class="wn-grid">${W.cats.map(k => {
@@ -121,6 +122,7 @@ const Wonders = (() => {
       <a class="wn-kicker" href="#wonders/c/${c.id}">${esc(c.short)}</a>
       <h1 class="wn-title">${esc(x.title)}</h1>
       <p class="wn-hook">${esc(x.hook)}</p>
+      ${picHTML('w-' + x.id, x.title, 'w-pic')}
       <div id="wnWBody"><div class="wn-skel"><i></i><i></i><i></i></div></div>
       <p class="toast-inline" id="wnWToast" aria-live="polite"></p>
       <nav class="wn-nav">${at > 0 ? `<a href="#wonders/${seq[at - 1].id}" class="wn-nav-a"><span>اللي قبلها</span><b>${esc(seq[at - 1].title)}</b></a>` : '<span></span>'}
@@ -134,6 +136,7 @@ const Wonders = (() => {
     $('wnWShare').onclick = () => {
       const url = location.href.split('#')[0] + '#wonders/' + x.id;
       const text = `${x.title}\n${x.hook}`;
+      if (typeof SHARE !== 'undefined') return SHARE.open({ k: 'note', label: 'عجائب الإعجاز · ' + c.short, title: x.title, text: x.hook, link: 'wonders/' + x.id, src: 'عجائب الإعجاز، قصص السور', id: 'w' + x.id, plain: { title: x.title, text, url } });
       if (navigator.share) navigator.share({ title: x.title, text, url }).catch(() => {});
       else if (navigator.clipboard) navigator.clipboard.writeText(text + '\n' + url).then(() => toast('انسخ الرابط.'), () => toast('ما قدرنا ننسخ الرابط.'));
     };
@@ -220,6 +223,58 @@ const Wonders = (() => {
     $('wnGAgain').onclick = quiz;
   }
 
+  // ---------- the film «كل شيء زوجين» ----------
+  // Plays by itself: two halves meet, the verse that pairs them shows inside the picture, then the next pair.
+  // At the end the halves become one turning circle with الذاريات ٤٩. Tap the picture to pause; that is the only control needed.
+  const film = { timer: 0, at: 0, paused: false };
+  function filmStop() { clearTimeout(film.timer); film.timer = 0; }
+  function filmScreen() {
+    const F = W.film, beats = [F.open, ...F.scenes, { end: 1 }];
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    $('wonders').innerHTML = `<div class="wn-film"><div class="wn-top"><a class="round" href="#wonders" aria-label="سكّر">${ICON.x}</a><span class="wn-count">${esc(F.title)}</span><span class="wn-top-acts"></span></div>
+      <div class="wn-fstage" id="wnFStage" role="button" tabindex="0" aria-label="إيقاف أو تشغيل">
+        <div class="wn-fhalf r" id="wnFA"></div><div class="wn-fhalf l" id="wnFB"></div>
+        <div class="wn-forb" id="wnFOrb"></div>
+        <div class="wn-fcap" id="wnFCap" aria-live="polite"></div>
+        <span class="wn-fpause" id="wnFPause" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></span>
+      </div>
+      <div class="wn-fbar" aria-hidden="true">${beats.map(() => '<i></i>').join('')}</div></div>`;
+    const st = $('wnFStage'), bars = [...document.querySelectorAll('.wn-fbar i')];
+    const cap = v => v.map(x => `﴿${esc(x.t)}﴾`).join(' … ') + `<small>${v.map(x => esc(x.ref)).join(' · ')}</small>`;
+    const gone = () => !st.isConnected || $('wonders').hidden;   // the reader left the film
+    function beat() {
+      if (gone()) return filmStop();
+      const b = beats[film.at];
+      bars.forEach((x, i) => x.classList.toggle('on', i <= film.at));
+      if (b.end) {
+        st.classList.add('merge'); $('wnFCap').classList.remove('in');
+        $('wnFOrb').innerHTML = `<div><span class="wn-fring" aria-hidden="true"></span><p class="wn-fv">﴿${esc(F.end.v[0].t)}﴾</p><small>${esc(F.end.v[0].ref)}</small>
+          <p class="wn-fv s">﴿${esc(F.end.v[1].t)}﴾</p><p class="wn-fsay">${esc(F.end.say)}</p>
+          <div class="wn-facts"><button class="btn primary" id="wnFAgain" type="button">شغّله مرة ثانية</button><a class="btn ghost" href="#wonders">ارجع للعجائب</a></div>
+          <details class="wn-fsrc"><summary>المصدر</summary><p>${esc(F.src)}</p></details></div>`;
+        $('wnFAgain').onclick = e => { e.stopPropagation(); film.at = 0; st.classList.remove('merge'); beat(); };
+        $('wnFOrb').onclick = e => e.stopPropagation();
+        filmStop(); return;
+      }
+      st.classList.remove('merge'); st.classList.add('out'); $('wnFCap').classList.remove('in');
+      setTimeout(() => {
+        if (gone()) return;
+        $('wnFA').textContent = b.a; $('wnFB').textContent = b.b; $('wnFCap').innerHTML = cap(b.v);
+        st.classList.remove('out'); $('wnFCap').classList.add('in');
+      }, reduce ? 0 : 500);
+      next(film.at === 0 ? 4200 : 3800);
+    }
+    function next(ms) { filmStop(); if (!film.paused) film.timer = setTimeout(() => { film.at++; beat(); }, ms); }
+    const toggle = () => {
+      if (beats[film.at].end) return;
+      film.paused = !film.paused; st.classList.toggle('paused', film.paused);
+      if (film.paused) filmStop(); else next(1200);
+    };
+    st.onclick = toggle;
+    st.onkeydown = e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); } };
+    film.at = 0; film.paused = false; beat();
+  }
+
   // ---------- routing inside the section ----------
   let cur = '', prev = '';
   const mem = {};          // scroll position of the list screens
@@ -227,22 +282,23 @@ const Wonders = (() => {
   const isHome = h => h === 'wonders';
   function show(h) {
     if (cur && !byId[cur.slice(8)] && cur !== 'wonders/quiz') mem[cur] = scrollY;
-    prev = cur; cur = h;
+    prev = cur; cur = h; filmStop();
     const rest = h.slice(8);       // after "wonders/"
     document.title = 'عجائب القرآن';
     if (h === 'wonders') home();
     else if (rest === 'quiz') quiz();
+    else if (W.film && rest === W.film.id) { filmScreen(); document.title = W.film.title + ' · عجائب القرآن'; }
     else if (rest === 'saved') listPage('المحفوظات', 'العجائب اللي حفظتها على هالجهاز.', W.items.filter(x => st.saved[x.id]), 0, 'ما حفظت شي لسه. افتح أي عجيبة واضغط علامة الحفظ فوق.');
     else if (rest.startsWith('c/')) { const c = catOf[rest.slice(2)]; listPage(c.name, c.d, c.items, c.art, ''); }
     else if (byId[rest]) { entry(byId[rest]); document.title = byId[rest].title + ' · عجائب القرآن'; }
-    requestAnimationFrame(() => scrollTo(0, byId[rest] || rest === 'quiz' ? 0 : mem[h] || 0));
+    requestAnimationFrame(() => scrollTo(0, byId[rest] || rest === 'quiz' || (W.film && rest === W.film.id) ? 0 : mem[h] || 0));
   }
   // An address this section doesn't know opens the app's home, like any other unknown address.
   const handles = h => {
     if (h === 'wonders') return true;
     if (!h.startsWith('wonders/')) return false;
     const rest = h.slice(8);
-    return rest === 'quiz' || rest === 'saved' || !!byId[rest] || (rest.startsWith('c/') && !!catOf[rest.slice(2)]);
+    return rest === 'quiz' || rest === 'saved' || (!!W.film && rest === W.film.id) || !!byId[rest] || (rest.startsWith('c/') && !!catOf[rest.slice(2)]);
   };
 
   // Swipe between entries: like the story pages, swiping right goes to the next one.

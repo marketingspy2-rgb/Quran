@@ -1,0 +1,7 @@
+- [attribute] 30:27 "that is [even] easier for Him" with Mujahid and al-Sa'di ("in relation to minds and understanding") translated as is; "the highest attribute" (المثل الأعلى) and al-Sa'di's "every attribute of perfection ... the Creator is more worthy of it" translated literally.
+- [hadith] Abu Musa "Allah created Adam from a handful" (al-Tirmidhi: hasan sahih, glossed), hadith qudsi "The son of Adam denied Me" (al-Bukhari), the *fitrah* hadith of Abu Hurayrah (his recitation of 30:30 made a token), hadith qudsi "I created My servants all *hunafa'*" (Muslim).
+- [aqidah] *fitrah* explained with al-Sa'di's "love of the truth and preferring the truth"; Saheeh keeps "fitrah", so the term stays transliterated.
+- [arabic] 30:22 Hafs reading *lil-'alimin* ("those of knowledge") explained by the vowel; Saheeh agrees, so it carries. *Idha* of surprise = Saheeh "suddenly". *Sukun* (tranquillity) and *qanitun* glossed.
+- [other] 30:28 example of slaves owned as partners translated faithfully ("in their time, a man owned slaves"), no comment added.
+- [other] al-Sa'di's warning against sectarian division and "the best kinds of jihad (striving)" translated literally; jihad glossed as "striving" only.
+- [other] Unmarked ayah tokens added: 30:7, 30:41 (preview of next episode), 30:21 "from yourselves" repeated.

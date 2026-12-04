@@ -1,0 +1,8 @@
+- [ruling] "Don't tell your brothers" paragraph: the Arabic's statement that a person doesn't control the love in his heart, but must be fair between children in gifts and treatment "as the Prophet ﷺ commanded": translated as is; no hadith wording added.
+- [aqidah] 12:8 "our father is in clear error": al-Sa'di's "a clear mistake, not error in religion" kept.
+- [other] Al-Sa'di's warning against the *Isra'iliyyat*: «فهو مستدرك على الله» rendered "is presuming to correct Allah"; the term glossed once.
+- [other] Editorial notes kept: Jacob "putting the wolf excuse in their mouths", and the untorn shirt, both marked as not from al-Sa'di.
+- [arabic] 12:12 vs 15:9: the Arabic says "the same word" (*wa inna lahu la-hafizun*); Saheeh renders 12:12 "we will be his guardians" and 15:9 "We will be its guardian", so I added that it is the same words in Arabic.
+- [arabic] 12:4 "I have seen" then "I saw them" (*ra'aytu*, *ra'aytuhum*): the point carries in Saheeh's wording.
+- [other] «يا أبت» in Surah Maryam made a token 19:42 (Abraham's first "O my father").
+- [term] *sabr jamil*: Saheeh "patience is most fitting" in tokens; prose "fitting, beautiful patience", as in episode 5.

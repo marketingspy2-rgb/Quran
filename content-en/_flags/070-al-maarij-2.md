@@ -1,0 +1,12 @@
+- [other] paragraph 2 (recap of episode 1): «سماء مثل الرصاص الذايب» is a paraphrase of 70:8 (Saheeh "murky oil"); kept as a paraphrase ("a sky like molten lead") with no token, as the Arabic has no quote. Episode 1 was not in this batch; names here (al-Nadr, the "supplicant") should be checked against its translation.
+- [arabic] 70:19 «هلوعا»: Saheeh "anxious"; the paragraph's point is that *hala'* is obscure and is explained by 70:20-21, so I kept *halu'* / *hala'* transliterated and noted Saheeh's rendering.
+- [hadith] «شر ما في رجل شح هالع، وجبن خالع» (Ahmad, Abu Dawud): rendered "The worst thing in a man is a greed that makes him anxious, and a cowardice that tears his heart out"; grade note kept.
+- [arabic] 70:22 «إلا المصلين»: Saheeh "Except the observers of prayer"; added "*illa al-musallin*, 'except those who pray'".
+- [arabic] 70:23 «دائمون» and Ibn Kathir's «الماء الدائم، أي: الساكن الراكد»: transliterated (*da'imun*, *al-ma' al-da'im*) so the link survives.
+- [hadith] «أحب الأعمال إلى الله أدومها وإن قل» rendered "The most beloved of deeds to Allah are the most constant of them, even if they are few".
+- [other] Qatadah on Daniel («ذكر لنا أن دانيال، عليه السلام، نعت أمة محمد ﷺ...»): translated faithfully with "(peace be upon him)" as in the Arabic, and the Arabic's note that it is a report from the earlier scriptures needing review.
+- [ruling] paragraph on 70:24-25: al-Sa'di «من زكاة وصدقة» and the Arabic's "the obligatory zakah and more" kept; no ruling added.
+- [arabic] 70:27 «مشفقون»: the Arabic's point that *ishfaq* carries tenderness, linked to *shafaqah* (pity), explained.
+- [ruling] 70:29-30 «أو ما ملكت أيمانهم»: Saheeh "those their right hands possess" kept in the token; the Arabic does not comment on it and neither do I. Reviewer may want to see whether a note is needed for first-time readers.
+- [other] paragraph on 70:43 (the two readings *nasb* / *nusub*): explained "readings" as "the different authentic ways the Qur'an has been recited" and noted that Saheeh's "an erected idol" follows the *nusub* reading of Hafs; the Arabic's "attribution needs confirming" kept. The input's ⟨WORD⟩ markers here pointed to unrelated ayahs (9:120, 15:48, 35:35) and were ignored.
+- [other] al-Biqa'i's sentence on Al-Haqqah («سابقا بما ختمه بتسميتها في السورة الماضية بالحاقة...») is awkward in the Arabic; translated as closely as possible.

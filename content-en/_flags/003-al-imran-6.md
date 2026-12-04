@@ -1,0 +1,14 @@
+- [aqidah] 3:156 "if" after a disaster: al-Sa'di "objecting to the decree (*qadar*)", "this is a lie on their part"; advice to say "Allah has decreed it, and He did what He willed" (*qaddar Allah wa ma sha'a fa'al*); editorial note on the Sahih Muslim hadith kept.
+- [other] 3:159 context: "Most of the archers came down and disobeyed the order of the Prophet ﷺ, and the people were exposed and fell back, and the Prophet ﷺ was wounded" and Allah's pardon via 3:152 "And He has already forgiven you" (the Arabic «ولقد عفا عنكم»; Saheeh renders *'afa* as "forgiven", same token as in muhammad-madinah.md).
+- [other] 3:159 consultation before Uhud (he wanted to stay in Madinah, most said go out): sirah report with editorial note kept; *sirah* glossed.
+- [ruling] 3:161 *ghulul*: al-Sa'di "concealing something from the spoils of war, and betrayal in any wealth a person is put in charge of"; applied to public money. Translated as is.
+- [aqidah] 3:165-166: "what happened was by Allah's decree, and the cause came from you. Both are true together ..." Translated as is; *qada'* and *qadar* named in al-Sa'di's quote.
+- [aqidah] 3:169: "He is alive with his Lord, with another kind of life whose nature we don't know. His soul is in Paradise, eating from its fruits and drinking from its rivers." Translated as is.
+- [hadith] Souls of the martyrs "inside green birds, which have lamps hanging from the Throne; they roam freely in Paradise wherever they wish" (Ibn Kathir; note says Sahih Muslim from Ibn Mas'ud). Hadith of Ibn 'Abbas (Abu Dawud, al-Albani: hasan) with Allah's words "I will convey it to them on your behalf". Translated as meaning.
+- [aqidah] al-Sa'di "affirmation of the bliss of the barzakh": *barzakh* glossed "the life between death and the Resurrection".
+- [hadith] Hamra' al-Asad (al-Sa'di's account); Ibn 'Abbas "said by Abraham when he was thrown into the fire, and said by Muhammad ﷺ" (as in muhammad-madinah.md).
+- [other] 3:173 Saheeh has "Those to whom hypocrites said", while the Arabic prose says «وجاهم واحد يخوفهم» ("someone came to them to frighten them"): both kept as they are.
+- [aqidah] 3:179 paragraph: "even the believers who slipped that day and fled, Allah pardoned them, in the plain words of the Qur'an". Translated as is.
+- [ruling] 3:180: wealth on which zakah was not paid becomes a collar (*tawq*) around the neck; al-Sa'di's reasons against stinginess. Translated as is.
+- [arabic] 3:165 "From where is this?" vs 3:37 "from where is this [coming] to you?": the echo survives in Saheeh's English.
+- [other] Unmarked «» quotes made tokens: 3:134, 3:144, 3:152, 2:129, 3:37, 3:154, 7:182, 3:185, 3:190, 3:200, and all prose repeats of 3:156-180. The ayah inside al-Sa'di's quote ("and consult them in the matter") made a 3:159 token. In Al-Imran 7, al-Sa'di's single-word {signs} left as a plain word.

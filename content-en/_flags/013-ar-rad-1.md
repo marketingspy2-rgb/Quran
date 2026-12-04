@@ -1,0 +1,7 @@
+- [attribute] 13:2 "then He established Himself above the Throne": al-Sa'di's «استواء يليق بجلاله ويناسب كماله» rendered literally "an establishment that befits His majesty and suits His perfection"; no interpretation added.
+- [other] Paragraph on Makkan/Madinan: Abu al-Su'ud's «مدنية، وقيل: مكية» and the Arabic's editorial note kept as is.
+- [other] "One gives Khalas dates... Barhi dates": the Arabic names two Gulf date varieties; kept the names and added a short bracketed gloss.
+- [aqidah] 13:6 "despite their wrongdoing": the Arabic's own explanation (Allah covers them, gives them time, opens the door of repentance) translated as is; added a short gloss of *shirk* in al-Sa'di's quote.
+- [aqidah] 13:11 the *mu'aqqibat*: al-Sa'di that they are angels who guard body and soul and record deeds; translated as is.
+- [other] Last section: unmarked quote of 14:7 («لئن شكرتم لأزيدنكم...») made a token; the Saheeh piece starts at "If you are grateful".
+- [arabic] *sinwan* explained with the Saheeh rendering "several from a root"; "or otherwise" for *ghayr sinwan*.
