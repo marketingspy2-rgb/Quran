@@ -148,3 +148,18 @@ test('الرد على الشبهات: every entry but the opening has the doubt,
   const ids = new Set(d.items.map(e => e.id));
   for (const v of j.items) assert.ok(v.w && v.d && v.g && ((v.e && ids.has(v.e)) || (v.x && v.xid && v.xt)), `jard ${v.id} is answered somewhere`);
 });
+
+test('خُلِقَ الإنسان: every trait entry has its scene, cure, virtue and مرآتي; the films and the inventory hold together', () => {
+  const d = files.insan; if (!d) return;
+  const ids = new Set(d.items.map(e => e.id));
+  for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.mawqif && e.imsak && e.imsak.length >= 2 && e.ghayrak && e.sual, `insan/${e.id}: mawqif, imsak, ghayrak and sual`);
+  for (const e of d.items.filter(e => e.g === 'sifat')) assert.ok(d.traits[e.trait] && e.dhidd && e.mir && e.mir.length === 3, `insan/${e.id}: trait, dhidd and three moments for مرآتي`);
+  for (const e of d.items) for (const r of e.rel || []) assert.ok(r.t, `insan/${e.id}: rel ${r.x}/${r.id} has its title`);
+  for (const F of d.films || []) {
+    assert.ok(F.s.length >= 5 && F.end.v.length && F.end.say, `film ${F.id}: scenes and its closing verses`);
+    if (F.e) assert.ok(ids.has(F.e), `film ${F.id} points at an entry`);
+  }
+  const j = files['insan-jard']; if (!j) return;
+  assert.strictEqual(j.items.length, d.stats.n, 'stats count every row');
+  for (const v of j.items) assert.ok(v.t.length && d.traits[v.tr] && d.kinds[v.k] && v.d && v.src.n && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
+});

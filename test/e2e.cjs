@@ -607,6 +607,22 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
       assert.ok(await page.$$eval('#extra .sh-row', l => l.length) > 0, 'a word finds a doubt'); await shot(page, '43-shubuhat-jard');
     }
   }
+  // خُلِقَ الإنسان: the films row and shelves, a trait entry with its scene, cure and مرآتي (kept on the device), the map, a film, the inventory
+  if (extraIds.includes('insan')) {
+    await page.goto(base + '#insan'); await page.waitForSelector('#extra .in-card');
+    await shot(page, '44-insan-home');
+    await page.click('#extra .in-cards.tr a.in-card'); await page.waitForSelector('#extra .in-mawqif');
+    assert.ok(await page.$('#extra .in-imsak li') && await page.$('#extra .in-ghayrak') && await page.$('#extra .in-tr'), 'a trait entry has its scene, its cure, and its virtue');
+    await page.click('#extra .in-mir-o button'); await page.waitForTimeout(200);
+    assert.ok(await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('qisas-insan-mir') || '{}')).length === 1), 'مرآتي is kept on the device');
+    await shot(page, '45-insan-entry');
+    await page.goto(base + '#insan/m'); await page.waitForSelector('#extra .in-map-r');
+    if (await page.$('#extra .in-fcard')) { await page.goto(base + '#insan/f/ajul'); await page.waitForSelector('#extra .in-cap.in'); await shot(page, '46-insan-film'); }
+    await page.goto(base + '#insan/j'); await page.waitForSelector('#extra .kh-v');
+    const n = await page.$$eval('#extra .kh-v', l => l.length);
+    await page.click('#extra .kh-tags button[data-k="ilaj"]'); await page.waitForTimeout(200);
+    assert.ok(await page.$$eval('#extra .kh-v', l => l.length) > 0, 'a kind filters the inventory'); await shot(page, '47-insan-jard');
+  }
   if (extraIds.includes('akhira')) { await page.goto(base + '#akhira/ayat'); await page.waitForSelector('#extra blockquote, #extra .x-ay'); }
   if (extraIds.includes('places')) {
     await page.goto(base + '#places'); await page.waitForSelector('#xMap .x-pin');
