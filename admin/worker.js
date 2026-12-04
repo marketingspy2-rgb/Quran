@@ -6,6 +6,8 @@
 // لوحة التحكم بالمنصة: /control (الصفحة محفوظة في DATA باسم control.html، تنرفع بـ PUT /__deploy مع X-Name: control.html)،
 // و /api/control (قراءة وحفظ إعدادات المنصة في APP: "site" يقرأه التطبيق، و "site-admin" للإدارة بس: الاعتمادات والسجل)،
 // و /api/messages (رسائل صفحة «تواصل معنا»: مفاتيح msg:). كلها بعد الدخول، والكتابة تحتاج الترويسة X-Qisas-Control.
+// النسخ الاحتياطية: قبل كل حفظة تنحفظ الإعدادات اللي كانت قبلها في "site-history" (آخر ٣٠)، و GET /api/history يعرضها،
+// و POST /api/restore يرجّع وحدة منها (ويحفظ اللي قبله بعد، فالرجوع نفسه يتراجع عنه).
 // المصدر في مستودع التطبيق: admin/worker.js و admin/control.html (مع اختبارات test/admin.test.mjs).
 const COOKIE = 'qa_session';
 const enc = new TextEncoder();
@@ -75,6 +77,17 @@ function cleanAdmin(b, cat) {
   out.note = str(b.note, 2000);
   return out;
 }
+// ---------- backups ----------
+const HIST = 'site-history', KEEP = 30;
+const adminCore = a => ({ approved: (a && a.approved) || {}, reviewed: (a && a.reviewed) || {}, note: (a && a.note) || '' });
+const summary = x => { x = x || {}; const sec = Object.values(x.sections || {}); return { off: sec.filter(e => e.s === 'off').length, soon: sec.filter(e => e.s === 'soon').length, hidden: ((x.surahs && x.surahs.hidden) || []).length, banner: !!(x.banner && x.banner.on && x.banner.text) }; };
+// Keeps what was there before a save (the panel's settings and the admin's marks, not the log), newest first.
+async function remember(env, site, admin, what) {
+  const h = (await env.APP.get(HIST, 'json')) || [];
+  const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  h.unshift({ id, at: new Date().toISOString(), what: str(what, 400), site: site || {}, admin: adminCore(admin) });
+  await env.APP.put(HIST, JSON.stringify(h.slice(0, KEEP)));
+}
 const jsonRes = (d, status = 200) => new Response(JSON.stringify(d), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
 async function appFiles(env) {
   const out = []; let cursor;
@@ -133,8 +146,28 @@ async function controlApi(req, env, url) {
     if (((cur && cur.v) || 0) !== (+b.base || 0)) return jsonRes({ error: 'stale', site: cur }, 409);
     let site;
     try { site = cleanSite(b.site, cat); } catch (e) { return jsonRes({ error: e.message }, 400); }
-    site.v = Date.now();
+    site.v = Math.max(Date.now(), ((cur && cur.v) || 0) + 1); // always newer than the copy it replaces
+    await remember(env, cur, admin0, str(b.what, 400) || 'تعديل الإعدادات');
     const admin = { ...cleanAdmin(b.admin, cat), log: [{ at: new Date().toISOString(), what: str(b.what, 400) || 'تعديل الإعدادات' }, ...((admin0 && admin0.log) || [])].slice(0, 150) };
+    await env.APP.put('site', JSON.stringify(site));
+    await env.APP.put('site-admin', JSON.stringify(admin));
+    return jsonRes({ ok: true, site, admin });
+  }
+  if (p === '/api/history' && m === 'GET') {
+    const h = (await env.APP.get(HIST, 'json')) || [];
+    return jsonRes({ list: h.map(e => ({ id: e.id, at: e.at, what: e.what, sum: summary(e.site) })), keep: KEEP });
+  }
+  if (p === '/api/restore' && m === 'POST') {
+    let b = {}; try { b = await req.json(); } catch (e) { return jsonRes({ error: 'json' }, 400); }
+    const [cur, admin0, cat, h] = await Promise.all([env.APP.get('site', 'json'), env.APP.get('site-admin', 'json'), catalog(), env.APP.get(HIST, 'json')]);
+    if (((cur && cur.v) || 0) !== (+b.base || 0)) return jsonRes({ error: 'stale', site: cur }, 409);
+    const e = (h || []).find(x => x.id === b.id);
+    if (!e) return jsonRes({ error: 'no-backup' }, 404);
+    let site;
+    try { site = cleanSite(e.site, cat); } catch (er) { return jsonRes({ error: er.message }, 400); }
+    site.v = Math.max(Date.now(), ((cur && cur.v) || 0) + 1); // always newer than the copy it replaces
+    await remember(env, cur, admin0, `الرجوع لنسخة «${e.what || 'تعديل'}»`);
+    const admin = { ...cleanAdmin(e.admin, cat), log: [{ at: new Date().toISOString(), what: `رجّعت الإعدادات لما كانت قبل: ${e.what || 'تعديل'}` }, ...((admin0 && admin0.log) || [])].slice(0, 150) };
     await env.APP.put('site', JSON.stringify(site));
     await env.APP.put('site-admin', JSON.stringify(admin));
     return jsonRes({ ok: true, site, admin });

@@ -223,7 +223,7 @@ const counts = () => {
 };
 
 // ---------- tabs ----------
-const TABS = [['home', 'نظرة عامة'], ['sections', 'الأقسام'], ['surahs', 'السور'], ['banner', 'شريط الإعلان'], ['contact', 'رسائل الزوار'], ['edit', 'التعديل داخل التطبيق'], ['log', 'سجل التغييرات']];
+const TABS = [['home', 'نظرة عامة'], ['sections', 'الأقسام'], ['surahs', 'السور'], ['banner', 'شريط الإعلان'], ['contact', 'رسائل الزوار'], ['edit', 'التعديل داخل التطبيق'], ['backup', 'النسخ الاحتياطية'], ['log', 'سجل التغييرات']];
 function renderTabs() {
   $('tabs').innerHTML = TABS.map(([k, t]) => `<button type="button" data-tab="${k}"${k === tab ? ' aria-current="page"' : ''}>${t}${k === 'contact' && S.messages ? `<span class="n">${AR(S.messages)}</span>` : ''}</button>`).join('');
 }
@@ -451,12 +451,75 @@ WIRE.edit = m => {
   m.oninput = e => { if (e.target.id === 'aNote') { adm.note = e.target.value; dirty(); } };
 };
 
+// ---------- backups ----------
+// Before every save the server keeps the settings that were there (last 30). Any of them comes back with one tap,
+// and bringing one back keeps the settings before it too, so that can be undone the same way.
+let backups = null;
+VIEWS.backup = () => `<h1>النسخ الاحتياطية</h1><p class="lead">قبل كل حفظة نحفظ نسخة من الإعدادات اللي كانت قبلها (آخر ٣٠ نسخة). تقدر ترجّع أي وحدة بضغطة، والرجوع نفسه ينحفظ قبله نسخة، فلو غيّرت رأيك ترجع مرة ثانية.</p>
+  <div class="note">النسخة تشمل: ظهور الأقسام والسور ومواعيدها، ترتيب الأبواب، شريط الإعلان، فتح التعديل، و«قرأتها» و«معتمدة» وملاحظتك. ما تشمل رسائل الزوار ولا نصوص القصص.</div>
+  <div class="card"><div id="bkList"><p class="empty">لحظة…</p></div></div>
+  <div class="card"><h2>نسخة في جهازك</h2><p class="sub">نزّل الإعدادات الحالية كملف تحتفظ فيه. ولو رفعت ملف نسخة، تطلع إعداداته هنا كتغييرات، وما تنتشر إلا لما تضغط «احفظ وانشر».</p>
+    <div class="row-acts"><button class="btn small" type="button" id="bkDown">نزّل نسخة من الإعدادات</button><label class="btn small ghost" style="position:relative;overflow:hidden">ارفع ملف نسخة<input type="file" id="bkUp" accept="application/json,.json" style="position:absolute;inset:0;opacity:0;cursor:pointer"></label></div></div>`;
+function bkSum(x) {
+  const parts = [];
+  if (x.off) parts.push(`${AR(x.off)} قسم مخفي`);
+  if (x.soon) parts.push(`${AR(x.soon)} «قريبًا»`);
+  if (x.hidden) parts.push(`${AR(x.hidden)} سورة مخفية`);
+  parts.push(x.banner ? 'الشريط ظاهر' : 'بدون شريط');
+  return parts.join(' · ');
+}
+async function loadBackups() {
+  try { backups = (await api('GET', '/api/history')).list; } catch (e) { const el = $('bkList'); if (el) el.innerHTML = '<p class="empty">ما قدرنا نجيب النسخ.</p>'; return; }
+  const el = $('bkList'); if (!el) return;
+  el.innerHTML = backups.length ? `<ul class="log" style="list-style:none;padding:0;margin:0">${backups.map((b, i) => `<li class="msg"><div class="m"><span>${esc(fmt(b.at))}</span>${i === 0 ? '<span class="pill off">آخر نسخة</span>' : ''}</div>
+    <p style="margin:6px 0 4px"><b>الإعدادات قبل:</b> ${esc(b.what || 'تعديل')}</p><p class="sub" style="margin:0 0 8px">${esc(bkSum(b.sum || {}))}</p>
+    <div class="row-acts"><button class="btn small" type="button" data-bk="${esc(b.id)}">رجّعها</button></div></li>`).join('')}</ul>`
+    : '<p class="empty">ما فيه نسخ للحين. أول ما تحفظ أي تغيير، تنحفظ هنا نسخة من اللي كان قبله.</p>';
+}
+WIRE.backup = m => {
+  loadBackups();
+  m.onclick = async e => {
+    const b = e.target.closest('[data-bk]');
+    if (b) {
+      if (describe().length) { toast('عندك تغييرات ما انحفظت. احفظها أو تراجع عنها أول.'); return; }
+      if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'متأكد؟ اضغط مرة ثانية'; return; }
+      b.disabled = true; b.textContent = 'نرجّعها…';
+      try {
+        const r = await api('POST', '/api/restore', { base: (S.site && S.site.v) || 0, id: b.dataset.bk });
+        S.site = r.site; S.admin = r.admin;
+        site = norm(r.site); adm = normAdmin(r.admin); base0 = JSON.stringify(site); admin0 = JSON.stringify(adm);
+        render(); dirty(); toast('رجعت الإعدادات وانتشرت. توصل للزوار خلال دقيقة تقريبًا.');
+      } catch (x) {
+        if (x.status === 409) toast('أحد حفظ تغييرات من مكان ثاني. حدّث الصفحة وجرّب مرة ثانية.');
+        else toast('ما قدرنا نرجّعها: ' + x.message);
+        b.disabled = false; b.textContent = 'رجّعها'; delete b.dataset.sure;
+      }
+      return;
+    }
+    if (e.target.id === 'bkDown') {
+      const blob = new Blob([JSON.stringify({ kind: 'qisas-control-backup', at: new Date().toISOString(), site: norm(S.site), admin: normAdmin(S.admin) }, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'qisas-settings-' + new Date().toISOString().slice(0, 10) + '.json';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 20000);
+    }
+  };
+  m.onchange = async e => {
+    if (e.target.id !== 'bkUp' || !e.target.files[0]) return;
+    try {
+      const j = JSON.parse(await e.target.files[0].text());
+      if (j.kind !== 'qisas-control-backup' || !j.site) throw new Error('kind');
+      site = norm(j.site); adm = normAdmin(j.admin);
+      dirty(); toast('حطّينا إعدادات الملف كتغييرات. راجعها واضغط «احفظ وانشر».');
+    } catch (x) { toast('هذا مو ملف نسخة من اللوحة.'); }
+    e.target.value = '';
+  };
+};
+
 // ---------- log ----------
 function logList(n) {
   const log = (S.admin.log || []).slice(0, n);
   return log.length ? `<ul class="log" style="padding-inline-start:18px;margin:0">${log.map(l => `<li>${esc(l.what)}<time>${esc(fmt(l.at))}</time></li>`).join('')}</ul>` : '<p class="empty">ما فيه تغييرات محفوظة للحين.</p>';
 }
-VIEWS.log = () => `<h1>سجل التغييرات</h1><p class="lead">كل حفظة من هذي اللوحة، الأحدث أول (آخر ١٥٠).</p><div class="card">${logList(150)}</div>`;
+VIEWS.log = () => `<h1>سجل التغييرات</h1><p class="lead">كل حفظة من هذي اللوحة، الأحدث أول (آخر ١٥٠). تبي ترجع لإعدادات قبل؟ من «النسخ الاحتياطية».</p><div class="card">${logList(150)}</div>`;
 
 // ---------- saving ----------
 function describe() {
