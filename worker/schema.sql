@@ -15,3 +15,5 @@ CREATE INDEX IF NOT EXISTS students_class ON students (class);
 CREATE TABLE IF NOT EXISTS entries (id TEXT PRIMARY KEY, class TEXT NOT NULL, student TEXT NOT NULL, ref TEXT NOT NULL DEFAULT '', text TEXT NOT NULL, at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS entries_class ON entries (class);
 CREATE INDEX IF NOT EXISTS entries_student ON entries (student);
+-- «أهدِ قصة» (worker/gift.js makes this table itself on first use; listed here so the schema is complete)
+CREATE TABLE IF NOT EXISTS gifts (g TEXT NOT NULL, slug TEXT NOT NULL, v TEXT NOT NULL, at INTEGER NOT NULL, done INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (g, slug, v));

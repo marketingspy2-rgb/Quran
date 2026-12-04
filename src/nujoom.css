@@ -1,0 +1,109 @@
+/* سمائي: the sky of surahs, the weekly goal and the أوسمة (src/nujoom.js) */
+.nj-page{padding-bottom:40px}
+.nj-skybox{position:relative;margin:14px 0 0;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);background:#0B1026}
+.nj-sky{display:block;width:100%;height:auto;max-height:70vh;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.nj-sky .nj-bg{fill:#0B1026}
+.nj-skybox::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 70% at 50% 0%,rgba(90,110,200,.28),transparent 60%),radial-gradient(90% 60% at 80% 100%,rgba(200,90,140,.18),transparent 60%)}
+.nj-s{transform-box:fill-box;transform-origin:center}
+.nj-s.lit{animation:nj-tw 4s ease-in-out infinite;animation-delay:var(--d)}
+.nj-s.sel circle:last-of-type{stroke:#fff;stroke-width:.35;stroke-dasharray:.8 .6}
+@keyframes nj-tw{0%,100%{opacity:1}50%{opacity:.7}}
+.nj-count{position:absolute;inset-inline-start:14px;top:10px;margin:0;color:#fff;font-weight:700;font-size:14px;opacity:.85;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.nj-tip{min-height:64px;margin:12px 0 4px}
+.nj-shsky{margin:2px 0 6px}
+
+/* weekly goal */
+.nj-goal{display:flex;gap:16px;align-items:center;margin:16px 0;padding:16px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line)}
+.nj-goal.ask{display:block}
+.nj-goal h2{margin:0 0 4px;font-family:var(--display);font-size:18px;line-height:1.5}
+.nj-goal p{margin:0;color:var(--soft);font-size:14px;line-height:1.8}
+.nj-goal-opts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nj-goal-opts .chip{min-height:40px;padding:0 18px}
+.nj-k{margin:0 0 2px;color:var(--brand-ink);font-weight:700;font-size:13px}
+.nj-ring{flex:none;width:76px;height:76px;transform:rotate(-90deg)}
+.nj-ring circle{fill:none;stroke:var(--surface2);stroke-width:6}
+.nj-ring circle.on{stroke:var(--brand);stroke-linecap:round;transition:stroke-dasharray .8s cubic-bezier(.2,.8,.2,1)}
+.nj-goal.done .nj-ring circle.on{stroke:#E0A82E}
+.nj-ring text{transform:rotate(90deg);transform-origin:28px 28px;fill:var(--text);font-family:var(--display);font-weight:800;font-size:17px}
+.nj-goal-in{min-width:0;flex:1}
+.nj-week{display:flex;gap:6px;margin-top:10px}
+.nj-week span{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--surface2);color:var(--faint)}
+.nj-week span.on{background:var(--brand);color:var(--on-brand)}
+.nj-week span.today{box-shadow:0 0 0 2px var(--brand)}
+.nj-foot{margin-top:8px!important;font-size:13px!important}
+
+/* small sky on the journey page */
+.nj-mini{display:flex;align-items:center;gap:14px;margin:0 0 6px;padding:10px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line);transition:transform .2s}
+.nj-mini:active{transform:scale(.98)}
+.nj-mini .nj-sky{width:84px;height:auto;flex:none;border-radius:14px;cursor:inherit}
+.nj-mini b{display:block;font-family:var(--display);font-size:16px}
+.nj-mini small{color:var(--soft);font-size:13px}
+
+/* constellations */
+.nj-consts{display:grid;grid-template-columns:1fr;gap:8px}
+@media (min-width:560px){.nj-consts{grid-template-columns:1fr 1fr}}
+.nj-const{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:12px 14px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line)}
+.nj-const b{font-family:var(--display);font-size:15px}
+.nj-const small{grid-column:1;color:var(--soft);font-size:12.5px}
+.nj-const .nj-n{grid-row:1/3;grid-column:2;align-self:center;font-size:13px;font-weight:700;color:var(--soft)}
+.nj-const.done .nj-n{color:#B7861C}
+.nj-dots{grid-column:1;display:flex;gap:5px;margin-top:6px}
+.nj-dots i{width:9px;height:9px;border-radius:50%;background:var(--surface2)}
+.nj-dots i.on{background:#E0A82E;box-shadow:0 0 0 3px rgba(224,168,46,.2)}
+
+/* badges */
+.nj-badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.nj-badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:14px 10px;border:0;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line);color:inherit;font:inherit;cursor:pointer}
+.nj-badge[aria-disabled="true"]{cursor:default}
+.nj-badge b{font-family:var(--display);font-size:14.5px}
+.nj-badge small{color:var(--soft);font-size:12px;line-height:1.6}
+.nj-badge:not(.on) b{color:var(--faint)}
+.nj-em{width:56px;height:56px}
+.nj-em polygon{fill:var(--surface2)}
+.nj-em circle{fill:var(--surface)}
+.nj-em path{fill:var(--faint)}
+.nj-em.on polygon{fill:var(--c)}
+.nj-em.on circle{fill:#fff}
+.nj-em.on path{fill:var(--c)}
+.nj-badge.on .nj-em{filter:drop-shadow(0 4px 10px rgba(0,0,0,.18))}
+
+/* «وسام جديد» */
+.nj-cele{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:16px;background:rgba(6,8,20,.55);opacity:0;transition:opacity .22s}
+.nj-cele.on{opacity:1}
+.nj-cele[hidden]{display:none}
+.nj-cele-card{width:min(380px,100%);padding:26px 22px 20px;border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--shadow);text-align:center;transform:translateY(16px) scale(.96);transition:transform .35s cubic-bezier(.2,.9,.25,1.2)}
+.nj-cele.on .nj-cele-card{transform:none}
+.nj-cele-card .nj-em{width:92px;height:92px;margin:6px auto 4px;display:block;animation:nj-pop .7s cubic-bezier(.2,.9,.25,1.3) both}
+@keyframes nj-pop{0%{transform:scale(.3) rotate(-40deg);opacity:0}100%{transform:none;opacity:1}}
+.nj-cele-card h2{margin:4px 0;font-family:var(--display);font-size:22px}
+.nj-cele-d{margin:0;color:var(--soft);font-size:14.5px}
+.nj-cele-v{margin:16px 0 2px;color:var(--ink);font-weight:700;font-size:19px;line-height:1.9;min-height:1.9em}
+.nj-cele-r{margin:0 0 16px;color:var(--faint);font-size:13px}
+.nj-cele-acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+
+/* the pill at the top of home with this week's ring */
+.nj-pill svg{width:18px;height:18px;transform:rotate(-90deg);fill:none!important}
+.nj-pill circle{fill:none;stroke:var(--surface2);stroke-width:2.6}
+.nj-pill circle.on{stroke:var(--brand);stroke-linecap:round}
+.nj-pill.done circle.on{stroke:#E0A82E}
+
+@media (prefers-reduced-motion:reduce){.nj-s.lit,.nj-cele-card .nj-em{animation:none}.nj-cele,.nj-cele-card{transition:none}}
+
+/* «أهدِ قصة» at the end of a story, and the giver's numbers on #sama */
+.nj-gift{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:start;margin:14px 0;padding:16px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line)}
+.nj-gift>svg{width:30px;height:30px;fill:none;stroke:var(--brand);stroke-width:1.6;stroke-linejoin:round;margin-top:2px}
+.nj-gift b{display:block;font-family:var(--display);font-size:16px}
+.nj-gift small{display:block;color:var(--soft);font-size:13px;line-height:1.8}
+.nj-gift .btn{grid-column:2;justify-self:start}
+.nj-gift-note{margin:4px 0 0;font-size:12px;color:var(--soft);word-break:break-all}
+.nj-gift-note:empty{display:none}
+.nj-gifts p{margin:0;padding:14px 16px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line);line-height:1.9}
+
+/* a new badge at the end of a story (inline, never covering the next story) */
+.nj-inline{display:grid;gap:8px;margin:14px 0}
+.nj-inline-b{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px;border-radius:var(--r-md);background:linear-gradient(135deg,rgba(224,168,46,.16),transparent 70%),var(--surface);box-shadow:0 1px 0 var(--line);animation:nj-in .6s cubic-bezier(.2,.9,.25,1.2) both}
+.nj-inline-b .nj-em{width:48px;height:48px}
+.nj-inline-b b{display:block;font-family:var(--display);font-size:16px}
+.nj-inline-b small{color:var(--soft);font-size:12.5px}
+@keyframes nj-in{0%{transform:translateY(10px);opacity:0}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.nj-inline-b{animation:none}}

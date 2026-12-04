@@ -15,7 +15,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script>/* platform settings from the control panel, put here by the Worker as the page is served */var SITE_CFG=null;</script>
 <link rel="alternate" hreflang="en" href="en/index.html">
-<script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/["en"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.hash)}catch(e){}</script>
+<script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/["en"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.search+location.hash)}catch(e){}</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
@@ -79,6 +79,7 @@
 <section class="view tabbed" id="journey" hidden>
   <header class="top"><h1 class="h-title">رحلتي</h1></header>
   <div class="stats" id="stats"></div>
+  <div id="njJourney"></div>
   <div class="rh-jlinks"><a href="#khareeta"><b>خريطتك</b><small>١١٤ سورة، تتلوّن على قد ما عشت معها</small></a><a href="#daftar"><b>دفتر تدبري</b><small>كل اللي كتبته في مكان واحد</small></a></div>
   <p class="j-hint">المصحف كله، من الناس لين الفاتحة. كل دائرة سورة، اضغط عليها وابدأ.</p>
   <div class="path" id="path"></div>
@@ -90,6 +91,8 @@
 
 <!-- the guided layer (جلسة، دفتر تدبري، خريطتك): drawn by src/rihla.js -->
 <section class="view tabbed" id="rihla" hidden></section>
+<!-- سمائي (stars, weekly goal, أوسمة): drawn by src/nujoom.js -->
+<section class="view tabbed" id="nujoom" hidden></section>
 <!-- وضع المعلم: drawn by src/teacher.js -->
 <section class="view tabbed" id="teacher" hidden></section>
 <!-- daily tadabbur: everything inside is drawn by src/tadabbur.js -->
@@ -144,6 +147,7 @@
         </div>
       </div>
       <div id="rhTake"></div>
+      <div id="njGift"></div>
       <a class="next-card" id="aNext" href="#">
         <div class="next-art" id="aNextArt"></div>
         <div class="next-in"><span class="kicker" id="aNextK">اللي بعدها</span><span class="t" id="aNextTitle"></span><span class="s" id="aNextSub"></span></div>
