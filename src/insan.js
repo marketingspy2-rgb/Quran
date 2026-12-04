@@ -57,6 +57,115 @@ const ART = {
     ${L('hot', 'fade', '<path d="M215 330 Q290 354 365 330" class="in-under"/>')}
     ${L('breath', 'fade', '<circle cx="500" cy="250" r="120" class="in-breath"/><circle cx="500" cy="250" r="70" class="in-breath b2"/>')}
     ${L('count', 'cells', cells(['١', '٢', '٣'].map((n, i) => `<text x="${700 - i * 120}" y="140" class="in-count">${n}</text>`), 3))}`,
+  // ---------- shared pieces for the other films ----------
+  ...(() => {
+    const strip = w => w.replace(/[ً-ٰٟۖ-ۭ]/g, '');
+    // A verse drawn word by word (right to left, rows centred); the trait word in gold, with its underline as layer «hot».
+    const ayah = (rows, hot, fs = 68, y0 = 250) => {
+      let under = '';
+      const wide = Math.max(...rows.map(row => row.reduce((a, w) => a + Math.max(4, strip(w).length) * .66 + .42, -.42)));
+      fs = Math.min(fs, 920 / wide);
+      const words = rows.flatMap((row, r) => {
+        const ws = row.map(w => Math.max(4, strip(w).length) * fs * .66), gap = fs * .42, tot = ws.reduce((a, b) => a + b, 0) + gap * (row.length - 1);
+        let x = 500 + tot / 2; const y = y0 + r * fs * 1.75;
+        return row.map((w, i) => { const cx = x - ws[i] / 2; x -= ws[i] + gap; const h = w === hot;
+          if (h) under = `<path d="M${(cx - ws[i] / 2).toFixed(0)} ${y + fs * .42} Q${cx.toFixed(0)} ${y + fs * .72} ${(cx + ws[i] / 2).toFixed(0)} ${y + fs * .42}" class="in-under"/>`;
+          return `<text x="${cx.toFixed(0)}" y="${y.toFixed(0)}" class="in-ayah${h ? ' hot' : ''}" style="font-size:${fs}px">${w}</text>`; });
+      });
+      return L('ayah', 'cells', cells(words, 2.6)) + L('hot', 'fade', under);
+    };
+    const sky = (night = true) => `<rect x="0" y="0" width="${W}" height="${H}" class="${night ? 'in-sky' : 'in-day'}"/>${night ? Array.from({ length: 26 }, (_, i) => `<circle cx="${(i * 389) % 1000}" cy="${(i * 137) % 330 + 10}" r="${1 + (i % 3) * .6}" class="in-star"/>`).join('') : ''}`;
+    const dim = () => L('dim', 'fade', `<rect x="0" y="0" width="${W}" height="${H}" class="in-dim"/>`);
+    const breath = (c = '') => L('breath', 'fade', `<circle cx="500" cy="300" r="120" class="in-breath${c}"/><circle cx="500" cy="300" r="70" class="in-breath b2"/>`);
+    const phone = (x, y, inner = '', s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="0" y="0" width="170" height="320" rx="28" class="in-phone"/><rect x="12" y="34" width="146" height="252" rx="10" class="in-screen"/><rect x="62" y="14" width="46" height="8" rx="4" class="in-lamp"/>${inner}</g>`;
+    const bub = (x, y, w, h, c = '', t = '', tail = 'r') => { if (t) { w = Math.max(w, t.length * 18 + 50); x = Math.min(x, 980 - w); } return `<g transform="translate(${x} ${y})"><rect x="0" y="0" width="${w}" height="${h}" rx="${Math.min(22, h / 2)}" class="in-bub ${c}"/><path d="${tail === 'r' ? `M${w - 26} ${h - 2} l16 18 l-2 -20` : `M26 ${h - 2} l-16 18 l2 -20`}" class="in-bub ${c}"/>${t ? `<text x="${w / 2}" y="${h / 2 + 12}" class="in-lab sm">${t}</text>` : ''}</g>`; };
+    const clock = (cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" class="in-clock"/><line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - r * .55}" class="in-hand"/><line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - r * .8}" class="in-hand in-spin" style="transform-origin:${cx}px ${cy}px"/><circle cx="${cx}" cy="${cy}" r="6" class="in-gold"/>`;
+    const coins = (x, y, n, c = '') => Array.from({ length: n }, (_, i) => `<g><ellipse cx="${x}" cy="${y - i * 16}" rx="44" ry="13" class="in-coin ${c}"/><ellipse cx="${x}" cy="${y - i * 16 - 4}" rx="44" ry="13" class="in-coin top ${c}"/></g>`);
+    const cloud = (x, y, s = 1, c = '') => `<g transform="translate(${x} ${y}) scale(${s})" class="in-cloud ${c}"><circle cx="0" cy="0" r="40"/><circle cx="46" cy="-18" r="52"/><circle cx="100" cy="0" r="40"/><rect x="0" y="0" width="100" height="40"/></g>`;
+    const lab = (x, y, t, c = '') => `<text x="${x}" y="${y}" class="in-lab ${c}">${t}</text>`;
+    const pills = (list, y = 470) => cells(list.map((t, i) => `<g><rect x="${830 - i * 230 - 100}" y="${y - 40}" width="200" height="60" rx="30" class="in-pill"/>${lab(830 - i * 230, y, t, 'sm')}</g>`), 2);
+    return {
+      halu: () => `${sky()}
+        ${L('phone', 'fade', phone(415, 90, `${bub(24, 70, 124, 70, 'g', 'بكرة')}${lab(85, 210, 'النتيجة', 'sm')}`))}
+        ${L('clock', 'fade', `${clock(760, 170, 70)}${lab(760, 290, '٣:٢٠ الفجر', 'sm')}`)}
+        ${L('check', 'cells', cells([0, 1, 2, 3, 4].map(i => `<circle cx="${250 - i * 34}" cy="${160 + (i % 2) * 40}" r="12" class="in-dot"/>`), 2.5))}
+        ${L('coins', 'cells', cells(coins(500, 430, 7), 2))}
+        ${L('lock', 'grow', `<rect x="590" y="300" width="110" height="90" rx="14" class="in-lockb"/><path d="M612 300 v-30 a33 33 0 0 1 66 0 v30" class="in-shackle"/>${lab(645, 360, '؟', '')}`)}
+        ${dim()}${ayah([['إِنَّ', 'الْإِنْسَانَ', 'خُلِقَ', 'هَلُوعًا'], ['جَزُوعًا', '…', 'مَنُوعًا']], 'هَلُوعًا', 64, 220)}
+        ${L('pillars', 'cells', cells(['صلاة دائمة', 'حق معلوم', 'تصديق بالآخرة'].map((t, i) => `<g><rect x="${672 - i * 305}" y="190" width="286" height="210" rx="18" class="in-pillar"/>${lab(815 - i * 305, 310, t)}</g>`), 2))}
+        ${L('give', 'cells', cells(coins(820, 470, 2, 'give').concat([lab(820, 545, 'جزء للعطاء', 'sm')]), 1))}`,
+      kufur: () => `${sky()}
+        ${L('photo', 'fade', `<rect x="380" y="80" width="240" height="180" rx="16" class="in-photo"/><circle cx="560" cy="130" r="22" class="in-gold"/><path d="M380 230 l70 -70 l60 50 l40 -30 l70 60 v20 h-240z" class="in-hill"/>`)}
+        ${L('good', 'cells', cells(Array.from({ length: 50 }, (_, i) => `<circle cx="${130 + (i % 10) * 82}" cy="${330 + Math.floor(i / 10) * 44}" r="14" class="in-heart"/>`), 2.6))}
+        ${L('bad', 'grow', `<circle cx="500" cy="420" r="34" class="in-badb"/>${lab(500, 432, '!', '')}`)}
+        ${L('badbig', 'grow', `<circle cx="500" cy="380" r="130" class="in-badb soft"/>${lab(500, 392, 'الإضاءة مو زينة', 'sm')}`)}
+        ${dim()}${ayah([['إِنَّ', 'الْإِنْسَانَ', 'لِرَبِّهِ', 'لَكَنُودٌ']], 'لَكَنُودٌ', 70, 270)}
+        ${L('count', 'cells', cells(['صحة', 'أهل', 'بيت', 'رزق', 'وقت', 'أمان'].map((t, i) => `<g><rect x="${760 - (i % 3) * 260}" y="${150 + Math.floor(i / 3) * 120}" width="200" height="80" rx="20" class="in-pill ok"/>${lab(860 - (i % 3) * 260, 202 + Math.floor(i / 3) * 120, '✓ ' + t, 'sm')}</g>`), 2.4))}`,
+      yaus: () => `${sky()}
+        ${L('paper', 'fade', `<rect x="400" y="70" width="200" height="260" rx="12" class="in-paper"/>${[0, 1, 2, 3].map(i => `<rect x="430" y="${110 + i * 46}" width="${i === 2 ? 70 : 140}" height="14" rx="7" class="in-line"/>`).join('')}<circle cx="560" cy="210" r="26" class="in-badb"/>`)}
+        ${L('door', 'grow', `<rect x="700" y="90" width="170" height="300" rx="8" class="in-door"/><circle cx="725" cy="250" r="9" class="in-gold"/>`)}
+        ${L('msg', 'fade', phone(150, 80, '') + bub(340, 120, 300, 90, 'r', 'ما فيني خير', 'l'))}
+        ${dim()}${ayah([['إِنَّهُ', 'لَيَئُوسٌ', 'كَفُورٌ']], 'لَيَئُوسٌ', 76, 270)}
+        ${L('dawn', 'rise', `<circle cx="500" cy="560" r="230" class="in-sun"/><rect x="0" y="540" width="${W}" height="${H - 540}" class="in-land"/>`)}
+        ${L('step', 'cells', cells(['رسالة للمعلم', 'جدول إعادة', 'دعاء'].map((t, i) => `<g><rect x="${650 - i * 0}" y="${110 + i * 90}" width="260" height="66" rx="18" class="in-pill ok"/>${lab(780, 154 + i * 90, '✓ ' + t, 'sm')}</g>`), 2))}`,
+      fakhur: () => `${sky()}
+        ${L('storm', 'fade', `${cloud(260, 150, 1.2, 'dark')}${cloud(560, 120, 1, 'dark')}${lab(500, 330, 'ديون، وقلق، وليالي حساب', 'sm')}`)}
+        ${L('coins', 'cells', cells(coins(360, 450, 6).concat(coins(640, 450, 8)), 2))}
+        ${L('talk', 'cells', cells([bub(560, 80, 300, 74, 'g', 'سيارتي الجديدة'), bub(300, 150, 280, 74, 'g', 'سفرتي الجاية'), bub(440, 230, 340, 74, 'r', 'سيارتك قديمة!')], 2.4))}
+        ${L('podium', 'cells', cells([`<rect x="200" y="360" width="160" height="140" rx="10" class="in-block"/>`, `<rect x="640" y="360" width="160" height="140" rx="10" class="in-block"/>`, `<rect x="420" y="180" width="160" height="320" rx="10" class="in-block hot"/>`], 1.6))}
+        ${dim()}${ayah([['إِنَّهُ', 'لَفَرِحٌ', 'فَخُورٌ']], 'فَخُورٌ', 76, 270)}
+        ${L('level', 'fade', `<rect x="200" y="400" width="600" height="100" rx="12" class="in-block"/>${lab(500, 465, 'الحمد لله', '')}`)}`,
+      shuh: () => `${sky()}
+        ${L('call', 'fade', phone(415, 70, `<circle cx="85" cy="120" r="36" class="in-greenf"/>${lab(85, 220, 'محتاج ٣ آلاف', 'sm')}`))}
+        ${L('bal', 'fade', `<rect x="680" y="160" width="240" height="60" rx="30" class="in-pill"/><rect x="690" y="170" width="200" height="40" rx="20" class="in-greenf"/>${lab(800, 260, 'الرصيد يكفي', 'sm')}`)}
+        ${L('think', 'cells', cells([0, 1, 2, 3, 4, 5].map(i => lab(120 + (i % 3) * 90, 150 + Math.floor(i / 3) * 90, '؟', 'big')), 2))}
+        ${L('chests', 'cells', cells(Array.from({ length: 7 }, (_, i) => `<g><rect x="${90 + i * 120}" y="300" width="100" height="80" rx="10" class="in-chest"/><rect x="${90 + i * 120}" y="290" width="100" height="26" rx="8" class="in-chest lid"/></g>`), 1.8))}
+        ${L('lock', 'grow', `<rect x="445" y="400" width="110" height="90" rx="14" class="in-lockb"/><path d="M467 400 v-30 a33 33 0 0 1 66 0 v30" class="in-shackle"/>`)}
+        ${dim()}${ayah([['وَكَانَ', 'الْإِنْسَانُ', 'قَتُورًا']], 'قَتُورًا', 76, 270)}
+        ${L('give', 'rise', `${coins(500, 470, 4).join('')}${lab(500, 560, 'وأنت حاسّه', 'sm')}`)}`,
+      jadal: () => `${sky()}
+        ${L('room', 'fade', `<rect x="80" y="420" width="840" height="60" rx="30" class="in-cushion"/><g transform="translate(470 300)"><path d="M0 0 h60 v50 a30 30 0 0 1 -60 0z" class="in-cup"/><path d="M60 12 q24 0 24 18 q0 18 -24 18" class="in-shackle"/></g>`)}
+        ${L('steam', 'fade', [0, 1, 2].map(i => `<path d="M${482 + i * 18} 280 q-10 -20 0 -40 q10 -20 0 -40" class="in-steam" style="--w:${i}"/>`).join(''))}
+        ${L('pong', 'cells', cells([bub(560, 60, 260, 70, 'g', 'غلط!'), bub(180, 100, 260, 70, 'r', 'لا، صح!', 'l'), bub(560, 140, 300, 70, 'g', 'قلت لك غلط'), bub(140, 180, 320, 70, 'r', 'أنت ما تفهم', 'l')], 3))}
+        ${dim()}${ayah([['وَكَانَ', 'الْإِنْسَانُ', 'أَكْثَرَ', 'شَيْءٍ', 'جَدَلًا']], 'جَدَلًا', 62, 270)}
+        ${L('calm', 'fade', `${bub(330, 120, 340, 90, 'g', 'يمكن معك حق')}`)}`,
+      irad: () => `${sky()}
+        ${L('clouds', 'fade', `${cloud(120, 330, 1.3, 'dark')}${cloud(700, 360, 1.1, 'dark')}`)}
+        ${L('plane', 'fade', `<g class="in-shake"><path d="M300 230 h360 q50 0 70 30 q-20 30 -70 30 h-360 q-20 -30 0 -60z" class="in-plane"/><path d="M460 230 l-60 -90 h50 l90 90z M460 290 l-60 90 h50 l90 -90z" class="in-wing"/>${[0, 1, 2, 3, 4, 5].map(i => `<circle cx="${560 - i * 40}" cy="258" r="8" class="in-win"/>`).join('')}</g>`)}
+        ${L('belt', 'fade', `<rect x="760" y="70" width="150" height="80" rx="14" class="in-box"/>${lab(835, 125, 'اربطوا', 'sm')}`)}
+        ${L('land', 'fade', `<rect x="0" y="470" width="${W}" height="155" class="in-road"/>${Array.from({ length: 8 }, (_, i) => `<rect x="${i * 140 + 20}" y="540" width="80" height="8" rx="4" class="in-lane"/>`).join('')}<g transform="translate(0 200)"><path d="M300 230 h360 q50 0 70 30 q-20 30 -70 30 h-360 q-20 -30 0 -60z" class="in-plane"/></g>`)}
+        ${L('fajr', 'fade', `<circle cx="160" cy="150" r="60" class="in-sun"/><rect x="60" y="210" width="200" height="40" class="in-sky"/><path d="M90 90 L230 230" class="in-cross"/>${lab(160, 290, 'الفجر', 'sm')}`)}
+        ${dim()}${ayah([['فَلَمَّا', 'كَشَفْنَا', 'عَنْهُ', 'ضُرَّهُ'], ['مَرَّ', 'كَأَنْ', 'لَمْ', 'يَدْعُنَا']], 'مَرَّ', 62, 220)}
+        ${L('note', 'fade', phone(415, 90, `${lab(85, 130, 'وعدي:', 'sm')}${lab(85, 190, 'الفجر في وقته', 'sm')}<circle cx="85" cy="240" r="16" class="in-greenf"/>`))}`,
+      taswif: () => `${sky()}
+        ${L('cal', 'cells', cells(['بعد الاختبارات', 'من أول رمضان', 'إذا تزوجت'].map((t, i) => `<g><rect x="${700 - i * 260}" y="110" width="200" height="220" rx="16" class="in-paper"/><rect x="${700 - i * 260}" y="110" width="200" height="54" rx="16" class="in-calt"/>${lab(800 - i * 260, 240, t, 'sm ink')}</g>`), 3))}
+        ${L('cross', 'cells', cells([0, 1, 2].map(i => `<path d="M${720 - i * 260} 150 L${880 - i * 260} 310" class="in-cross"/>`), 2.4))}
+        ${L('next', 'fade', `${lab(500, 430, '… وموعد جديد', '')}`)}
+        ${dim()}${ayah([['رَبِّ', 'لَوْلَا', 'أَخَّرْتَنِي'], ['إِلَىٰ', 'أَجَلٍ', 'قَرِيبٍ']], 'أَخَّرْتَنِي', 66, 220)}
+        ${L('today', 'grow', `${clock(500, 260, 110)}${lab(500, 440, 'خمس دقايق، اليوم', '')}`)}`,
+      ajila: () => `${sky()}
+        ${L('feed', 'fade', phone(415, 70, ''))}
+        ${L('cards', 'cells', cells([['جوال جديد', 'g'], ['سفرة', 'b'], ['ساعة', 'r']].map(([t, c], i) => `<g><rect x="390" y="${110 + i * 86}" width="220" height="76" rx="12" class="in-card ${c}"/>${lab(500, 162 + i * 86, t, 'sm')}</g>`), 2.4))}
+        ${L('race', 'fade', `${[0, 1, 2].map(i => `<rect x="60" y="${420 + i * 50}" width="880" height="6" rx="3" class="in-lane"/>`).join('')}<path d="M60 395 h40 M60 395 v150" class="in-shackle"/>`)}
+        ${L('arrows', 'slide', [0, 1, 2].map(i => `<path d="M${300 + i * 140} ${440 + i * 50} l-40 -14 v28z" class="in-arrow"/>`).join(''), ' style="--dx:-180px"')}
+        ${dim()}${ayah([['أَلْهَاكُمُ', 'التَّكَاثُرُ']], 'التَّكَاثُرُ', 84, 290)}
+        ${L('mine', 'cells', cells(['بيت', 'صحة', 'أهل', 'صلاة'].map((t, i) => `<g><rect x="${760 - i * 200}" y="200" width="160" height="80" rx="20" class="in-pill ok"/>${lab(840 - i * 200, 252, t, 'sm')}</g>`), 2))}`,
+      ghadab: () => `${sky()}
+        ${L('score', 'fade', `<rect x="370" y="60" width="260" height="110" rx="16" class="in-box"/>${lab(500, 135, '٢ : ٣', 'big')}`)}
+        ${L('small', 'fade', bub(560, 210, 300, 74, 'g', 'أنت ضيعتها'))}
+        ${L('huge', 'grow', bub(90, 200, 440, 230, 'r', 'وأنت… وأنت… ومن سنين…', 'l'))}
+        ${L('scale', 'fade', `<line x1="500" y1="250" x2="500" y2="500" class="in-pole2"/><g class="in-tilt"><line x1="300" y1="250" x2="700" y2="250" class="in-pole2"/><circle cx="300" cy="300" r="30" class="in-coin"/><rect x="620" y="280" width="160" height="120" rx="12" class="in-badb"/></g>`)}
+        ${dim()}${ayah([['وَجَزَاءُ', 'سَيِّئَةٍ', 'سَيِّئَةٌ', 'مِثْلُهَا']], 'مِثْلُهَا', 66, 270)}
+        ${L('even', 'fade', `<line x1="500" y1="250" x2="500" y2="500" class="in-pole2"/><line x1="300" y1="250" x2="700" y2="250" class="in-pole2"/><circle cx="300" cy="300" r="30" class="in-coin"/><circle cx="700" cy="300" r="30" class="in-coin"/>`)}
+        ${breath()}`,
+      maadhir: () => `${sky()}
+        ${L('late', 'fade', `${clock(220, 180, 90)}${lab(220, 320, '٨:١٥', 'big')}`)}
+        ${L('excuse', 'cells', cells([bub(440, 80, 300, 70, 'r', 'الزحمة!'), bub(500, 170, 300, 70, 'r', 'أمس: الزحمة'), bub(560, 260, 340, 70, 'r', 'الأسبوع اللي فات: الزحمة')], 2.6))}
+        ${L('mirror', 'grow', `<rect x="380" y="70" width="240" height="320" rx="120" class="in-mirror"/>${lab(500, 245, 'أنت', 'big ink')}${lab(500, 315, 'تعرف', 'big ink')}`)}
+        ${dim()}${ayah([['بَلِ', 'الْإِنْسَانُ', 'عَلَىٰ'], ['نَفْسِهِ', 'بَصِيرَةٌ'], ['وَلَوْ', 'أَلْقَىٰ', 'مَعَاذِيرَهُ']], 'مَعَاذِيرَهُ', 60, 160)}
+        ${L('own', 'fade', bub(300, 150, 400, 90, 'g', 'تأخرت، اسمحوا لي'))}`,
+    };
+  })(),
 };
 
 // ---------- the film player ----------
@@ -91,7 +200,7 @@ function filmScreen(s, d, id) {
     setTimeout(() => {
       if (gone()) return;
       cp.innerHTML = `<p>${cap(c.c)}</p>${c.sub ? `<small>${cap(c.sub)}</small>` : ''}`; cp.classList.add('in');
-      big.textContent = c.big || ''; if (c.big) big.classList.add('in');
+      big.textContent = c.big || ''; big.classList.toggle('long', (c.big || '').length > 14); if (c.big) big.classList.add('in');
     }, reduce ? 0 : 380);
     next(c.d * 1000);
   }

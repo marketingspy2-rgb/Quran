@@ -108,6 +108,7 @@
 .in-stage>svg{display:block;width:100%;aspect-ratio:16/10}
 .in-big{position:absolute;inset:6% 0 auto;margin:0;text-align:center;font-family:var(--display);font-weight:800;font-size:clamp(34px,10vw,64px);color:#ffcf7a;text-shadow:0 4px 24px rgba(0,0,0,.6);opacity:0;transform:scale(.85);transition:opacity .5s,transform .7s cubic-bezier(.2,1.4,.4,1);pointer-events:none}
 .in-big.in{opacity:1;transform:none}
+.in-big.long{font-size:clamp(26px,7.5vw,46px);padding:0 5%}
 .in-cap{display:flex;flex-direction:column;justify-content:center;min-height:9.2em;padding:14px 18px 18px;text-align:center;opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
 .in-cap.in{opacity:1;transform:none}
 .in-cap p{margin:0;font-size:clamp(17px,4.6vw,22px);line-height:1.7;font-weight:700}
@@ -167,9 +168,56 @@
 @keyframes in-breath{0%,100%{transform:scale(.8)}50%{transform:scale(1.08)}}
 .in-count{fill:#fff;font:800 92px var(--display,sans-serif);text-anchor:middle;opacity:.9}
 
+.in-art .fl.a-rise{transform:translateY(60px)}
+.in-art .fl.a-rise.on{transform:none}
+.in-art .fl.a-grow{transform-box:fill-box;transform-origin:center;transform:scale(.4)}
+.in-art .fl.a-grow.on{transform:none}
+.in-day{fill:#24305a}
+.in-star{fill:#fff;opacity:.35}
+.in-ayah{paint-order:stroke}
+.in-lab{fill:#fff;font:700 42px var(--display,sans-serif);text-anchor:middle;direction:rtl}
+.in-lab.sm{font-size:34px}.in-lab.xs{font-size:28px}.in-lab.big{font-size:60px;font-weight:800}.in-lab.ink{fill:#141a2e}
+.in-phone{fill:#0d1120;stroke:#59628a;stroke-width:4}
+.in-screen{fill:#26305a}
+.in-bub{fill:#3a4675}.in-bub.g{fill:#2e6f5e}.in-bub.r{fill:#8a3b3b}
+.in-clock{fill:#1f2745;stroke:#ffcf7a;stroke-width:6}
+.in-hand{stroke:#fff;stroke-width:7;stroke-linecap:round}
+.in-art .fl.on .in-spin{animation:in-spin 4s linear infinite}
+@keyframes in-spin{to{transform:rotate(360deg)}}
+.in-gold{fill:#ffcf7a}
+.in-dot{fill:#59628a}
+.in-coin{fill:#d9a441;stroke:#8a6420;stroke-width:3}.in-coin.top{fill:#ffcf7a}.in-coin.give{fill:#3fe08a;stroke:#1f7a4b}
+.in-lockb{fill:#59628a}.in-shackle{fill:none;stroke:#a6b0d6;stroke-width:12;stroke-linecap:round}
+.in-pillar{fill:#2e6f5e;stroke:#3fe08a;stroke-width:3}
+.in-photo{fill:#3a4675;stroke:#e9eef7;stroke-width:6}.in-hill{fill:#2ec4b6;opacity:.8}
+.in-heart{fill:#3fe08a;opacity:.85}
+.in-badb{fill:#e4572e}.in-badb.soft{opacity:.9}
+.in-paper{fill:#e9eef7}.in-line{fill:#a6b0d6}.in-calt{fill:#e4572e}
+.in-door{fill:#4a5378;stroke:#0d1120;stroke-width:4}
+.in-sun{fill:#ffcf7a;opacity:.9}.in-land{fill:#2e6f5e}
+.in-pill{fill:#3a4675}.in-pill.ok{fill:#2e6f5e}
+.in-cloud{fill:#59628a}.in-cloud.dark{fill:#3a4166}
+.in-block{fill:#3a4675}.in-block.hot{fill:#ffcf7a}
+.in-greenf{fill:#3fe08a}
+.in-chest{fill:#8a6420}.in-chest.lid{fill:#d9a441}
+.in-cushion{fill:#8a3b3b;opacity:.8}.in-cup{fill:#e9eef7}
+.in-steam{fill:none;stroke:#e9eef7;stroke-width:5;stroke-linecap:round;opacity:.6}
+.in-art .fl.on .in-steam{animation:in-steam 2.4s ease-out infinite;animation-delay:calc(var(--w) * .5s)}
+@keyframes in-steam{0%{opacity:0;transform:translateY(10px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-20px)}}
+.in-plane{fill:#e9eef7}.in-wing{fill:#a6b0d6}.in-win{fill:#5b8def}
+.in-art .fl.on .in-shake{animation:in-shake .45s ease-in-out infinite}
+@keyframes in-shake{0%,100%{transform:translate(0,0)}25%{transform:translate(3px,-5px)}75%{transform:translate(-3px,5px)}}
+.in-cross{stroke:#e4572e;stroke-width:12;stroke-linecap:round}
+.in-card.g{fill:#2ec4b6}.in-card.b{fill:#5b8def}.in-card.r{fill:#e4572e}
+.in-arrow{fill:#ffcf7a}
+.in-pole2{stroke:#a6b0d6;stroke-width:10;stroke-linecap:round}
+.in-tilt{transform-origin:500px 250px;transform:rotate(-12deg)}
+.in-mirror{fill:#c8d4f0;stroke:#ffcf7a;stroke-width:6}
+
 @media (prefers-reduced-motion:reduce){
   .in-art .fl,.in-art .fl.a-slide,.in-cap,.in-big,.in-end{transition:none}
   .in-art .fl.on .in-wave{animation:none;opacity:1}
-  .in-art .fl.on .in-breath{animation:none}
+  .in-art .fl.on .in-breath,.in-art .fl.on .in-spin,.in-art .fl.on .in-shake,.in-art .fl.on .in-steam{animation:none}
+  .in-art .fl.a-rise,.in-art .fl.a-grow{transform:none}
   .in-fcard,.in-card,.in-imsak li,.in-map-r{animation:none}
 }
