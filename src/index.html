@@ -14,6 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="قصص السور">
 <link rel="manifest" href="manifest.webmanifest">
 <script>/* platform settings from the control panel, put here by the Worker as the page is served */var SITE_CFG=null;</script>
+<script>/* /themes opens the brand-identity design proposals page */if(/^\/themes\/?$/.test(location.pathname))location.replace('/themes.html'+location.hash)</script>
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/["en"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.hash)}catch(e){}</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
