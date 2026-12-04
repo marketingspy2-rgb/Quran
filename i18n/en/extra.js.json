@@ -37,7 +37,7 @@
 ["aria-label=\"شارك\"","aria-label=\"Share\""],
 ["من وين أخذناه؟ <b>","Where is this from? <b>"],
 [".map(x => x.n.split('،')[0]))].map(esc).join('، و')",".map(x => x.n.split(', ')[0]))].map(esc).join(', ')"],
-["<b>${esc(x.n)}، ${esc(x.k)}</b>","<b>${esc(x.n)}, ${esc(x.k)}</b>"],
+["<b>${esc(x.n)}، ${esc(x.k)}${x.g ? '، ' + esc(x.g) : ''}</b>","<b>${esc(x.n)}, ${esc(x.k)}${x.g ? ', ' + esc(x.g) : ''}</b>"],
 ["هذا نص كلامهم كما هو في الكتاب، وفوق شرحناه بكلامنا. المحتوى مسودة وما راجعه مختص شرعي للحين.","These are their own words from the book, and above we explained them in ours. The content is a draft and hasn't been reviewed by a qualified scholar yet."],
 ["اللي بعده في «${esc(g.t)}»","Next in “${esc(g.t)}”"],
 ["${I.back}اللي قبله</a>` : '<span></span>'}<a class=\"btn ghost small\" href=\"#${s}\">كل المواضيع</a>","${I.back}Previous</a>` : '<span></span>'}<a class=\"btn ghost small\" href=\"#${s}\">All topics</a>"],
