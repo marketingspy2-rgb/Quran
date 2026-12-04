@@ -304,8 +304,9 @@ function renderLibrary() {
   $('chips').innerHTML = FILTERS.map(([k, t]) => `<button class="chip" type="button" role="tab" data-f="${k}" aria-selected="${k === filter}">${t}</button>`).join('');
   $('topics').innerHTML = `<span class="chips-k">مواضيع</span>` + TOPICS.map(([k, t]) => `<button class="chip soft" type="button" data-t="${k}" aria-pressed="${k === topic}">${t}</button>`).join('');
   const raw = $('q').value.trim(), q = query(raw), qb = bare(raw);
-  // the search as typed, or without the word in front of the name («سورة», «قصة»), whichever finds it better
-  const hit = h => Math.max(match(q, h), qb ? match(qb, h) : 0);
+  // the search as typed, or without the word in front of the name («سورة», «قصة»), whichever finds it better.
+  // Without its front word a search has to match well: «قصص اطفال» is not الأنفال, one letter away.
+  const hit = h => { const b = qb ? match(qb, h) : 0; return Math.max(match(q, h), b >= 2 ? b : 0); };
   const fn = FILTERS.find(f => f[0] === filter)[2], tf = topic ? TOPICS.find(t => t[0] === topic)[2] : () => true;
   // One card per surah; a surah shows when any of its episodes passes the filter. Best matches first while searching.
   let list = SURAHS.filter(g => g.eps.some(e => fn(e) && tf(e)));
@@ -856,7 +857,7 @@ $('sheet').addEventListener('keydown', e => {
   else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
 });
 $('scrim').onclick = () => openSheet(false);
-addEventListener('keydown', e => { if (e.key === 'Escape') { openSheet(false); closeGloss(); closeE(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape') { openSheet(false); closeGloss(); closeE(); closeLinkPop(true); } });
 $('smaller').onclick = () => { st.size--; applySize(); save(); };
 $('bigger').onclick = () => { st.size++; applySize(); save(); };
 $('themes').onclick = e => { const b = e.target.closest('button'); if (!b) return; st.theme = b.dataset.th; applyTheme(); save(); };
@@ -1227,7 +1228,8 @@ function qrSvg(text) {
   } catch (e) { return ''; }
 }
 // On a computer the top-bar button opens a small card: the code to scan with the phone, and the link to copy.
-function closeLinkPop() { const el = $('linkPop'); if (el) el.remove(); }
+// back: closed from the keyboard, so the keyboard goes back to the button that opened it
+function closeLinkPop(back) { const el = $('linkPop'); if (!el) return; el.remove(); if (back === true) $('topLink').focus({ preventScroll: true }); }
 function linkPop(s) {
   if ($('linkPop')) { closeLinkPop(); return; }
   const url = storyUrl(s.slug), qr = qrSvg(url);

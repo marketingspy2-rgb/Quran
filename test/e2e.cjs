@@ -60,6 +60,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.strictEqual(await firstHit('تبارك'), '#al-mulk', 'تبارك is الملك');
   assert.match(await firstHit('عم يتساءلون'), /^#an-naba/, 'عمّ is النبأ');
   assert.strictEqual(await firstHit('آية الكرسي'), '#al-baqarah-10', 'آية الكرسي opens the episode that tells it');
+  assert.strictEqual(await firstHit('قصص اطفال'), '', '«قصص اطفال» is not الأنفال (one letter away)');
   await page.fill('#q', '');
 
   // Story
@@ -76,6 +77,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // the end of a story leads with its link, and offers a way back to the app (on an iPhone: the two steps to the home screen)
   await page.click('#copyLink');
   assert.strictEqual(await page.evaluate(() => navigator.clipboard.readText()), base + 's/an-nas', 'the story\'s own address is copied');
+  assert.strictEqual(await page.$eval('#copyLink', e => getComputedStyle(e).opacity), '1', 'the buttons at the end of a story are not dimmed');
   assert.ok(await page.isVisible('#keep ol'), 'the way-back card shows after a finished story');
   await page.click('#keep .keep-x');
   assert.ok(await page.isHidden('#keep'), 'and it can be closed');
@@ -117,6 +119,9 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.click('#play');
   await page.waitForSelector('.w.now', { timeout: 8000 });
   await shot(page, '5-duha-playing');
+  // the page follows the voice by itself, and the dock (with the pause button) stays in reach
+  await page.waitForTimeout(700);
+  assert.ok(!(await page.$eval('#dock', d => d.classList.contains('tuck'))), 'the dock stays while a story is narrated');
   await page.click('#play');
 
   // Reading settings: text size and page colour
@@ -821,6 +826,12 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.ok(await dp.evaluate(() => document.getElementById('sheet').contains(document.activeElement)), 'Tab stays inside the settings');
     await dp.keyboard.press('Escape');
     assert.strictEqual(await dp.evaluate(() => document.activeElement.id), 'aa', 'focus returns to Aa');
+    // on a computer the share button opens a card: the story's own address and a code to scan with the phone
+    await dp.click('#topLink'); await dp.waitForSelector('#linkPop svg');
+    assert.strictEqual(await dp.textContent('#linkPop .link-url'), base + 's/ad-duha');
+    await dp.keyboard.press('Escape');
+    assert.ok(!(await dp.$('#linkPop')), 'Esc closes the link card');
+    assert.strictEqual(await dp.evaluate(() => document.activeElement.id), 'topLink', 'and the focus returns to its button');
     // the language switch keeps the story
     await dp.click('#aa'); await dp.click('#sheet .lang-sw');
     await dp.waitForURL(/\/en\/index\.html#ad-duha$/); await dp.waitForSelector('#rBody p');
@@ -878,9 +889,11 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.deepStrictEqual(rows, ['day new:story 1', 'done quraysh 1', 'read quraysh 1'], 'counted: ' + rows.join(', '));
     assert.deepStrictEqual(await vp.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('qisas-count'))).sort()), ['f', 'l']);
     assert.strictEqual((await vc.cookies()).length, 0, 'no cookie');
-    // #nocount takes a device out of the count
-    await vp.goto(base + '#nocount'); await vp.waitForSelector('#home:not([hidden])');
-    assert.strictEqual(await vp.evaluate(() => localStorage.getItem('qisas-nocount')), '1');
+    // #nocount takes a device out of the count, and leaves the reader on the page they were on
+    await vp.goto(base + '#nocount');
+    await vp.waitForFunction(() => localStorage.getItem('qisas-nocount') === '1');
+    assert.strictEqual(vp.url(), base + '#kids');
+    assert.ok(await vp.isVisible('#kids .k-home'));
     await vc.close();
   }
 

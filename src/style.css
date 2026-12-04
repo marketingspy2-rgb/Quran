@@ -603,6 +603,7 @@ html[dir="ltr"] .rprog{transform-origin:left}
 .keep-t{font-family:var(--display);font-weight:700;font-size:17px;line-height:1.5;margin:0 0 2px;padding-inline-end:34px}
 .keep-d{margin:0;color:var(--soft);font-size:15px;line-height:1.8}
 .keep ol{margin:8px 0 0;padding-inline-start:1.3em;font-size:15px;line-height:1.9}
+html[lang="ar"] .keep ol{list-style-type:arabic-indic}
 .keep ol svg{display:inline-block;vertical-align:-4px;width:18px;height:18px;margin:0 2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .keep-acts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px}
 .keep-x{position:absolute;top:8px;inset-inline-end:8px;width:36px;height:36px;border:0;border-radius:50%;background:none;color:var(--faint);font-size:22px;line-height:1}
