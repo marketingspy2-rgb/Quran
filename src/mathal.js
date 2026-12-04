@@ -106,7 +106,7 @@ UI[S_ID] = {
   wireEntry(s, d, e) {
     const f = FILMS[e.film || e.id]; if (f) wireFilm(e, f);
     const tab = K.root().querySelector('.mt-tab');
-    if (tab && !still() && 'IntersectionObserver' in window) { tab.classList.add('wait'); const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { tab.classList.remove('wait'); tab.classList.add('go'); io.disconnect(); } }, { threshold: .35 }); io.observe(tab); }
+    if (tab && !still() && 'IntersectionObserver' in window) { tab.classList.add('wait'); const show = () => { tab.classList.remove('wait'); tab.classList.add('go'); io.disconnect(); }; const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) show(); }, { threshold: .12 }); io.observe(tab); }
   },
 };
 const pageAr = p => { const d = n => String(n).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]); const [v, pg] = String(p).split('/'); return +v > 1 ? `ج${d(v)} ص${d(pg)}` : `ص${d(pg)}`; };
