@@ -117,3 +117,43 @@ test('only the last 30 backups are kept', async () => {
   assert.strictEqual(list.length, 30);
   assert.strictEqual(list[0].what, 'حفظة 32');
 });
+
+test('with «اللي ما اعتُمد يبقى مخفي» on, only approved sections and surahs reach visitors', async () => {
+  const { env, call } = await setup();
+  // nothing approved yet: turning it on would hide every surah, so it's refused
+  let r = await call('PUT', '/api/control', { base: 0, site: {}, admin: { gate: true } });
+  assert.strictEqual(r.status, 400);
+  assert.strictEqual((await r.json()).error, 'gate-none');
+  r = await call('PUT', '/api/control', { base: 0, what: 'شغّلنا البوابة', site: {
+    sections: { tadabbur: { s: 'off', at: '2027-01-01T17:00:00+03:00' } }, surahs: { hidden: [], at: {} } },
+    admin: { gate: true, approved: { 114: '2026-12-04' }, approvedSec: { prophets: '2026-12-04', fake: 'x' } } });
+  assert.strictEqual(r.status, 200);
+  const { site, admin: ad } = await r.json();
+  assert.strictEqual(ad.gate, true);
+  assert.deepStrictEqual(Object.keys(ad.approvedSec), ['prophets']);
+  assert.strictEqual(site.sections.prophets, undefined);            // approved: shown
+  assert.deepStrictEqual(site.sections.tadabbur, { s: 'off' });     // not approved: stays off, its date is dropped
+  assert.deepStrictEqual(site.surahs.hidden, [113, 2]);             // not approved: hidden
+  assert.deepStrictEqual(site.surahs.slugs[2], ['al-baqarah-1', 'al-baqarah-2']);
+  const pub = await (await app.fetch(new Request('https://app.test/api/site'), { APP: env.APP })).json();
+  assert.deepStrictEqual(pub.surahs.hidden, [113, 2]);
+  assert.strictEqual(pub.gate, undefined); // the approvals stay in the admin's own key
+  // an unapproved section asked to show only gets «قريبًا»; approving a surah lets it out
+  r = await call('PUT', '/api/control', { base: site.v, site: { sections: {}, surahs: { hidden: [] } },
+    admin: { gate: true, approved: { 114: 'a', 2: 'b' }, approvedSec: { prophets: 'a' } } });
+  const s2 = (await r.json()).site;
+  assert.deepStrictEqual(s2.sections.tadabbur, { s: 'soon' });
+  assert.deepStrictEqual(s2.surahs.hidden, [113]);
+  // turning it off leaves things as they are asked
+  r = await call('PUT', '/api/control', { base: s2.v, site: { sections: {}, surahs: { hidden: [] } }, admin: { gate: false, approved: { 114: 'a' } } });
+  const s3 = (await r.json()).site;
+  assert.deepStrictEqual(s3.sections, {});
+  assert.deepStrictEqual(s3.surahs.hidden, []);
+  // a backup taken while it was on brings the rule back with it
+  const h = await (await call('GET', '/api/history')).json();
+  const before = h.list.find(e => e.what === 'تعديل الإعدادات');
+  r = await call('POST', '/api/restore', { id: before.id, base: s3.v });
+  const rr = await r.json();
+  assert.strictEqual(rr.admin.gate, true);
+  assert.deepStrictEqual(rr.site.surahs.hidden, [113]);
+});
