@@ -22,6 +22,8 @@ self.addEventListener('fetch', e => {
   // The Arabic worker's scope ("/") also covers the language editions (/en/, /id/...): leave those to their own worker
   // (or the network), so an English page is never kept as the Arabic shell and the other way round.
   if (!/^qisas-[a-z]{2}-/.test(CACHE) && /^\/[a-z]{2}(\/|$)/.test(url.pathname)) return;
+  // The design proposals page (/themes) is not part of the app: never keep it as the app's offline shell.
+  if (/^\/themes(\.html|\/)?$/.test(url.pathname)) return;
   if (req.mode === 'navigate') {
     // Network first so a new version shows up, cached shell when offline.
     // A story's own address (/s/<slug>, or /kids) is served with that place's title and first lines in the page, so it
