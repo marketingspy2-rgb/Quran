@@ -14,6 +14,8 @@ import { WAVE6, KEEP6, checkWave6, finishWave6 } from './wave6.mjs';
 const W6 = new Set(WAVE6.map(x => x.id));
 import { WAVE7, KEEP7, checkWave7, finishWave7 } from './wave7.mjs';
 const W7 = new Set(WAVE7.map(x => x.id));
+import { WAVE8, KEEP8, checkWave8, finishWave8, hadith8, BOOKS8 } from './wave8.mjs';
+const W8 = new Set(WAVE8.map(x => x.id));
 
 // What the hub and each section's home show. groups: [key, title, hue, line].
 export const EXTRA = [
@@ -44,6 +46,8 @@ export const EXTRA = [
   ...WAVE6,
   // The seventh wave (scripts/wave7.mjs).
   ...WAVE7,
+  // The eighth wave (scripts/wave8.mjs).
+  ...WAVE8,
 ];
 const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
@@ -60,7 +64,7 @@ const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم'
 // The four Sunan are allowed only for the names of Allah that Ibn Uthaymeen gathered from the Sunna (أسماء الله الحسنى، من السنة).
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 // Fields each section may ship besides the common ones.
-const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, ...KEEP8, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
@@ -123,13 +127,13 @@ export function loadExtra(root) {
         return { s: r.s, a: r.a === r.b ? String(r.a) : `${r.a}-${r.b}`, q: v.quote };
       });
       for (const m of (e.body + ' ' + e.title).matchAll(/«([^»]*)»/g)) if (TASH.test(m[1]) && !all.includes(m[1].trim().normalize('NFC'))) err(`${e.id}: «${m[1].slice(0, 30)}» has tashkeel but is not mushaf text`);
-      const src = e.src || [], hd = e.h || [];
+      const src = e.src || [], hd = W8.has(sec.id) ? hadith8(root, e, err) : e.h || [];
       if (!Array.isArray(src) || src.some(s => !BOOK[s.b] || !s.q)) err(`${e.id}: a source without a known book or a quote`);
-      const HB = sec.id === 'asma' && e.group === 'sunna' ? { ...HADITH, ...SUNAN } : HADITH;
+      const HB = W8.has(sec.id) ? BOOKS8 : sec.id === 'asma' && e.group === 'sunna' ? { ...HADITH, ...SUNAN } : HADITH;
       if (hd.some(h => !HB[h.b] || !h.q || !h.k)) err(`${e.id}: a hadith needs its book (bukhari or muslim), its كتاب and its words`);
       if (!src.length && !hd.length) err(`${e.id}: every entry needs a source with a quote`);
       const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: src.map(s => ({ n: BOOK[s.b] + (s.p ? '، ' + pageAr(s.p) : ''), q: s.q })) };
-      if (hd.length) x.hd = hd.map(h => ({ n: HB[h.b], k: h.k, q: h.q }));
+      if (hd.length) x.hd = hd.map(h => ({ n: HB[h.b], k: h.k, q: h.q, ...(h.g && !HADITH[h.b] ? { g: h.g + (h.num ? `، رقم ${h.num}` : '') } : {}) }));
       for (const k of KEEP[sec.id] || []) if (e[k] !== undefined) x[k] = e[k];
       if (sec.ulum) {
         Object.assign(x, checkUlum(sec.id, e, q, err));
@@ -140,6 +144,7 @@ export function loadExtra(root) {
       if (W5.has(sec.id)) Object.assign(x, checkWave5(sec.id, e, q, all, err));
       if (W6.has(sec.id)) Object.assign(x, checkWave6(sec.id, e, q, all, err));
       if (W7.has(sec.id)) Object.assign(x, checkWave7(sec.id, e, q, all, err));
+      if (W8.has(sec.id)) Object.assign(x, checkWave8(sec.id, e, q, all, err));
       return x; // e.flag (for the reviewer) is left out on purpose
     });
     // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
@@ -165,6 +170,8 @@ export function loadExtra(root) {
     if (W6.has(sec.id)) { const w = finishWave6(root, sec, out, q, err, NAMES); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
     // خطوات الشيطان: every passage on him in a file of its own, the entry that explains each, and the count.
     if (W7.has(sec.id)) { const w = finishWave7(root, sec, out, q, err, NAMES); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
+    // ذو الفضل العظيم: the films, every passage on His bounty in a file of its own, the count, and the five roots accounted for.
+    if (W8.has(sec.id)) { const w = finishWave8(root, sec, out, q, err, NAMES, all); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
     // المكي والمدني and رحلة النزول draw all 114 surahs (Meccan or Medinan, and the common revelation order);
     // الحروف المقطعة its 29 openings; مناهج المفسرين its «عدسات» (one verse through several books).
     if (sec.id === 'makki' || sec.id === 'nuzul') files[sec.id].meta = JSON.parse(fs.readFileSync(path.join(root, 'data/surah-meta.json'), 'utf8'));
