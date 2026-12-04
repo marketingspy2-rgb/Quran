@@ -193,6 +193,8 @@ test('ذو الفضل العظيم: the measures carry deed and reward, films st
   assert.strictEqual(j.items.length, d.stats.n, 'stats count every passage');
   for (const v of j.items) assert.ok(v.t && v.t.length && v.g && v.tg && v.d && (!v.e || ids.has(v.e)), `jard ${v.s}:${v.a}`);
   for (const [e, n] of Object.entries(d.je)) assert.strictEqual(j.items.filter(v => v.e === e).length, n, `passages of ${e}`);
+});
+
 test('قد فعلتُ: every station is words of 2:285-286, every card has what was on them and what became ours, every entry ends with «وأنت؟»', () => {
   const d = files.qadfaalt; if (!d) return;
   const two = d.two.join(' ');
