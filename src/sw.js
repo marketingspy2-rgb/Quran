@@ -26,9 +26,12 @@ self.addEventListener('fetch', e => {
   if (/^\/themes(\.html|\/)?$/.test(url.pathname)) return;
   if (req.mode === 'navigate') {
     // Network first so a new version shows up, cached shell when offline.
+    // A story's own address (/s/<slug>, or /kids) is served with that place's title and first lines in the page, so it
+    // is not kept as the app's page; offline, the kept app opens on that place instead.
+    const own = /\/(?:s\/([a-z0-9-]+)|(kids))\/?$/.exec(url.pathname);
     e.respondWith(fetch(req).then(r => {
-      if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put('./', copy)); } return r;
-    }).catch(() => caches.match('./')));
+      if (r.ok && !own) { const copy = r.clone(); caches.open(CACHE).then(c => c.put('./', copy)); } return r;
+    }).catch(() => own ? Response.redirect(new URL('./', self.registration.scope).href + url.search + '#' + (own[1] || own[2])) : caches.match('./')));
     return;
   }
   e.respondWith(caches.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req).then(r => {

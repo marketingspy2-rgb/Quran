@@ -16,11 +16,18 @@
 //   answer 404. A section or surah given an opening time opens by itself once it passes.
 // - Text corrections from the control panel («تعديل النصوص», KV "text-edits") are applied to a story or section file as it
 //   is served; any correction also renames the offline cache in sw.js so phones fetch the corrected files.
+// - A story's own address, /s/<slug> (and /en/s/<slug>): the same app, served with that story's title, picture and first
+//   lines in the page (worker/page.js), so the link shows a real preview when it is sent and opens on the story itself.
+//   /kids (and /en/kids) does the same for ركن الصغار: its own title and picture in the preview.
+// - The anonymous count (worker/count.js, POST /api/count): daily totals only, no cookie, no visitor id, no address kept.
 // Bindings: APP (KV), DB (D1, optional). Secrets: EDITOR_PIN, APP_PASSWORD (optional).
 
 import { classApi } from './class.js';
+import { giftApi } from './gift.js';
+import { countApi } from './count.js';
+import { findBlock, storyBlock, sectionBlock, bootOf, inScript } from './page.js';
 
-const enc = new TextEncoder();
+const enc = new TextEncoder(), dec = new TextDecoder();
 const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 async function hmac(secret, msg) {
   const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
@@ -246,12 +253,24 @@ async function serveFile(req, env, path) {
   }
   if (/(^|\/)index\.html$/.test(key)) {
     // The settings go into the page itself; "<" is escaped so no text in them can close the script.
-    const pub = JSON.stringify(publicSite(site));
-    const cfg = pub.replace(/</g, '\\u003c').replace(/\u2028|\u2029/g, c => '\\u' + c.charCodeAt(0).toString(16));
-    value = new TextEncoder().encode(new TextDecoder().decode(value).replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';')).buffer;
-    etag = '"' + ((metadata && metadata.h) || '') + '-' + fp(pub) + '"';
+    const pub = JSON.stringify(publicSite(site)), cfg = inScript(publicSite(site));
+    const origin = new URL(req.url).origin, dir = key.slice(0, -'index.html'.length);
+    // A correction to the first story also corrects its first lines kept in the page.
+    const info = await getInfo(env, dir), firstKey = info && dir + 'stories/' + info.first + '.html';
+    const boot = firstKey && edits[firstKey] ? bootOf(info, info.first, applyEdits((await env.APP.get('f:' + firstKey, 'text')) || '', edits[firstKey])) : null;
+    const done = patchShell(value, b => {
+      b = b.replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';').replace(/(property="og:image" content=")(?:\.\.\/)?og\//, (m, a) => a + origin + '/og/');
+      return boot ? b.replace(/var BOOT=[\s\S]*?;<\/script>/, () => 'var BOOT=' + inScript(boot) + ';</script>') : b;
+    });
+    // (a shell built before the page had its own block: the settings are swapped in the old way)
+    value = done ? done.value : enc.encode(dec.decode(value).replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';')).buffer;
+    etag = '"' + ((metadata && metadata.h) || '') + '-' + fp(pub) + (boot ? '-b' + fp(boot.html) : '') + '"';
   }
   const fresh = /(^|\/)(index\.html|sw\.js)$/.test(key) || key.endsWith('.webmanifest') || /^(en\/)?stories\//.test(key);
+  return respond(req, env, value, type, etag, fresh);
+}
+
+function respond(req, env, value, type, etag, fresh) {
   // Behind the reader password nothing may sit in a shared cache (a proxy or CDN would hand it to anyone).
   const cache = env.APP_PASSWORD ? (fresh ? 'private, no-cache' : 'private, max-age=300') : fresh ? 'no-cache' : 'public, max-age=300';
   const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': cache, ...SEC };
@@ -266,6 +285,50 @@ async function serveFile(req, env, path) {
     return new Response(value.slice(a, b + 1), { status: 206, headers: { ...head, 'Content-Range': `bytes ${a}-${b}/${size}`, 'Content-Length': String(b - a + 1) } });
   }
   return new Response(req.method === 'HEAD' ? null : value, { headers: head });
+}
+
+// The page's own block near the top of the shell (worker/page.js) is rewritten as bytes: `make` gets the block's text
+// and gives back the new one, and the megabyte after it goes out untouched. null: the shell has no block (an older build).
+function patchShell(buf, make) {
+  const u = new Uint8Array(buf), at = findBlock(u);
+  if (!at) return null;
+  const block = make(dec.decode(u.subarray(at.a, at.b))), head = enc.encode(block);
+  const out = new Uint8Array(at.a + head.length + u.length - at.b);
+  out.set(u.subarray(0, at.a)); out.set(head, at.a); out.set(u.subarray(at.b), at.a + head.length);
+  return { value: out.buffer, block };
+}
+
+// An edition's story list (og.json, written by the build): titles for link previews, and the real slugs for the count.
+// Read at most once a minute per Worker instance.
+const infoCache = new WeakMap();
+async function getInfo(env, dir) {
+  let m = infoCache.get(env.APP); if (!m) infoCache.set(env.APP, m = new Map());
+  const c = m.get(dir);
+  if (c && Date.now() - c.at < 60000) return c.d;
+  let d = null; try { d = await env.APP.get('f:' + dir + 'og.json', { type: 'json', cacheTtl: 60 }); } catch (e) {}
+  d = d && d.stories ? d : null;
+  m.set(dir, { d, at: Date.now() });
+  return d;
+}
+
+// A story's own address (slug), or a section's (page, e.g. "kids"). An address the edition does not know, a surah
+// hidden from the control panel, or a section that is closed goes to the app itself, which knows what to show for it.
+async function ownPage(req, env, url, lang, slug, page) {
+  let dir = lang ? lang + '/' : '';
+  let info = await getInfo(env, dir);
+  if (!info && dir) { dir = ''; lang = ''; info = await getInfo(env, ''); }
+  const site = await getSite(env), eff = effective(site);
+  const away = () => new Response(null, { status: 302, headers: { Location: '/' + dir + url.search + '#' + (slug || page), 'Cache-Control': 'no-store', ...SEC } });
+  if (!info || (slug ? !info.stories[slug] || eff.slugs.includes(slug) : !(info.pages && info.pages[page]) || eff.sections[page])) return away();
+  const sKey = slug && dir + 'stories/' + slug + '.html', shellKey = dir + 'index.html';
+  const [shell, story, edits] = await Promise.all([env.APP.getWithMetadata('f:' + shellKey, 'arrayBuffer'), slug ? env.APP.get('f:' + sKey, 'text') : '', getEdits(env)]);
+  if (!shell.value || story == null) return away();
+  let value = shell.value;
+  if (edits[shellKey]) value = enc.encode(applyEdits(dec.decode(value), edits[shellKey])).buffer;
+  const opt = { origin: url.origin, lang, cfg: inScript(publicSite(site)) };
+  const done = patchShell(value, () => slug ? storyBlock(info, slug, edits[sKey] ? applyEdits(story, edits[sKey]) : story, opt) : sectionBlock(info, page, opt));
+  if (!done) return away();
+  return respond(req, env, done.value, 'text/html; charset=utf-8', '"' + ((shell.metadata && shell.metadata.h) || '') + '-s' + fp(done.block) + '"', true);
 }
 
 export default {
@@ -288,8 +351,12 @@ export default {
       }
     }
     if (/^\/api\/(t|c|kit)\//.test(p)) return classApi(req, env, url);
+    if (p.startsWith('/api/g/')) return giftApi(req, env, url);
+    if (p === '/api/count') return countApi(req, env, async lang => { const i = await getInfo(env, lang === 'ar' ? '' : lang + '/'); return i && i.stories; });
     if (p.startsWith('/api/')) return api(req, env, url);
     if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('method', { status: 405 });
+    const sm = /^\/(?:([a-z]{2})\/)?(?:s\/([a-z0-9-]{2,60})|(kids))\/?$/.exec(p);
+    if (sm) return ownPage(req, env, url, sm[1] || '', sm[2], sm[3]);
     return serveFile(req, env, decodeURIComponent(p));
   }
 };

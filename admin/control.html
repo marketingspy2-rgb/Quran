@@ -123,6 +123,49 @@ td.num{color:var(--faint);font-variant-numeric:tabular-nums;width:44px}
 .txl time{color:var(--faint);font-size:12px;margin-inline-start:8px}
 .txl .was{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--accent)}
 .txl .now{color:var(--on)}
+/* numbers (the anonymous count): two series only, blue = new visitors, orange = returning; values and labels stay in the text inks */
+.nm{--s1:#257de0;--s2:#f47230}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .nm{--s1:#338ced;--s2:#e76624}}
+:root[data-theme="dark"] .nm{--s1:#338ced;--s2:#e76624}
+.nm-filters{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 16px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:3px}
+.seg button{border:0;background:transparent;padding:5px 14px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--card)}
+.nm-wait{opacity:.5;transition:opacity .2s}
+.stat small.d{display:block;color:var(--muted);font-size:12.5px;margin-top:4px;line-height:1.6}
+.nm-chart{display:grid;grid-template-columns:auto 1fr;gap:0 10px;margin-top:14px}
+.nm-y{position:relative;height:200px;min-width:2ch;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.nm-y span{position:absolute;inset-inline-end:0;transform:translateY(50%);line-height:1}
+.nm-plot{position:relative;height:200px;display:flex;align-items:stretch;gap:2px;border-bottom:1px solid var(--line);outline:0;border-radius:4px}
+.nm-plot:focus-visible{box-shadow:0 0 0 2px var(--ink)}
+.nm-plot .g{position:absolute;inset-inline:0;height:1px;background:var(--line);pointer-events:none}
+.nm-col{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:2px}
+.nm-col i{display:block;width:100%;max-width:24px}
+.nm-col .n{background:var(--s1)}.nm-col .b{background:var(--s2)}
+.nm-col i:first-child{border-radius:4px 4px 0 0}
+.nm-col.on i{filter:brightness(1.15)}
+.nm-col.on::before{content:"";position:absolute;inset:0 -1px;background:var(--card2);border-radius:4px;z-index:-1}
+.nm-plot{isolation:isolate}
+.nm-x{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:6px;grid-column:2}
+.nm-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:12px}
+.nm-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.nm-tip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--card);border-radius:12px;padding:8px 12px;font-size:13px;line-height:1.75;box-shadow:var(--shadow);min-width:150px}
+.nm-tip b{font-size:15px}
+.nm-tip span{display:block}
+.nm-tip .k{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-inline-end:6px}
+.nm-rows{display:grid;gap:10px}
+.nm-row{display:grid;grid-template-columns:minmax(110px,190px) 1fr 4ch;gap:12px;align-items:center;font-size:14px}
+.nm-row .t{height:12px}
+.nm-row .t i{display:block;height:100%;min-width:2px;background:var(--s1);border-start-end-radius:4px;border-end-end-radius:4px}
+.nm-row b{font-variant-numeric:tabular-nums;text-align:end;font-weight:700}
+.nm-t{width:100%;border-collapse:collapse;font-size:14px}
+.nm-t th,.nm-t td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start}
+.nm-t tr:last-child td{border-bottom:0}
+.nm-t th{font-size:12.5px;color:var(--muted);font-weight:600}
+.nm-t .num{text-align:end;font-variant-numeric:tabular-nums}
+.nm details summary{cursor:pointer;color:var(--muted);font-size:13.5px;font-weight:600;margin-top:14px}
+.nm-scroll{overflow-x:auto}
+.nm code{background:var(--card2);border-radius:6px;padding:1px 6px;font-size:13px;direction:ltr;unicode-bidi:isolate}
 /* forms */
 .f{display:grid;gap:6px;margin:0 0 14px}
 .f>span{font-size:13.5px;font-weight:600}
@@ -271,7 +314,7 @@ const counts = () => {
 };
 
 // ---------- tabs ----------
-const TABS = [['home', 'نظرة عامة'], ['sections', 'الأقسام'], ['surahs', 'السور'], ['banner', 'شريط الإعلان'], ['contact', 'رسائل الزوار'], ['texts', 'تعديل النصوص'], ['edit', 'التعديل داخل التطبيق'], ['backup', 'النسخ الاحتياطية'], ['log', 'سجل التغييرات']];
+const TABS = [['home', 'نظرة عامة'], ['numbers', 'الأرقام'], ['sections', 'الأقسام'], ['surahs', 'السور'], ['banner', 'شريط الإعلان'], ['contact', 'رسائل الزوار'], ['texts', 'تعديل النصوص'], ['edit', 'التعديل داخل التطبيق'], ['backup', 'النسخ الاحتياطية'], ['log', 'سجل التغييرات']];
 function renderTabs() {
   $('tabs').innerHTML = TABS.map(([k, t]) => `<button type="button" data-tab="${k}"${k === tab ? ' aria-current="page"' : ''}>${t}${k === 'contact' && S.messages ? `<span class="n">${AR(S.messages)}</span>` : ''}</button>`).join('');
 }
@@ -513,6 +556,136 @@ WIRE.banner = m => {
     if (t.id === 'bOn') b.on = t.checked;
     else if (map[t.id]) { b[map[t.id]] = t.value; if (t.id === 'bText' || t.id === 'bTextEn') b.id = Date.now().toString(36); }
     dirty(); bPrev();
+  };
+};
+
+// ---------- numbers ----------
+// The anonymous count (the app's worker/count.js writes it, GET /api/stats reads it). A «زيارة» is a device that opened
+// the app on a day (once a day per device); nothing in the numbers can tell one visitor from another.
+const NM = { days: 30, lang: '', data: null, err: '', busy: false };
+const N = n => AR(Math.round(n).toLocaleString('en-US'));
+const pct = (a, b) => b ? AR(Math.round((a / b) * 100)) + '٪' : '–';
+const dayLabel = d => { try { return new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-arab', { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(d + 'T00:00:00Z')); } catch (e) { return d; } };
+const ENTRY = { app: 'رابط التطبيق', story: 'رابط قصة', kids: 'رابط ركن الصغار', sec: 'رابط قسم ثاني' };
+const BACK = { 1: 'رجعوا في اليوم اللي بعده', 7: 'رجعوا خلال أسبوع', 30: 'رجعوا خلال شهر', more: 'رجعوا بعد أكثر من شهر' };
+const SHARE = { link: 'نسخوا رابط قصة أو شاركوه', pics: 'حفظوا صور للنشر', gift: 'أهدوا قصة' };
+// Adds the rows up for the chosen edition: totals, one entry per day (every day of the period, empty ones too), and stories.
+function nmSum(d, lang) {
+  const days = [], at = {};
+  for (let t = Date.parse(d.from + 'T00:00:00Z'); t <= Date.parse(d.to + 'T00:00:00Z'); t += 864e5) { const k = new Date(t).toISOString().slice(0, 10); at[k] = { day: k, nw: 0, bk: 0, read: 0, done: 0, share: 0 }; days.push(at[k]); }
+  const T = { nw: 0, bk: 0, read: 0, done: 0, ret7: 0, pwa: 0, install: 0, entry: {}, back: {}, share: {} };
+  for (const r of d.daily) {
+    if (lang && r.lang !== lang) continue;
+    const n = +r.n || 0, x = at[r.day];
+    if (r.ev === 'day') { const [kind, how] = String(r.k).split(':'); if (kind === 'new') { T.nw += n; if (x) x.nw += n; } else { T.bk += n; if (x) x.bk += n; } T.entry[how] = (T.entry[how] || 0) + n; }
+    else if (r.ev === 'back') T.back[r.k] = (T.back[r.k] || 0) + n;
+    else if (r.ev === 'share') { T.share[r.k] = (T.share[r.k] || 0) + n; if (x) x.share += n; }
+    else if (r.ev === 'read' || r.ev === 'done') { T[r.ev] += n; if (x) x[r.ev] += n; }
+    else if (r.ev in T) T[r.ev] += n;
+  }
+  const st = {};
+  for (const r of d.stories) { if (lang && r.lang !== lang) continue; const e = st[r.k] || (st[r.k] = { k: r.k, read: 0, done: 0 }); e[r.ev] += +r.n || 0; }
+  return { T, days, stories: Object.values(st).sort((a, b) => b.read - a.read || b.done - a.done) };
+}
+// A round top for the scale and its steps: ones, twos or fives (times ten), about four of them.
+function nmScale(max) {
+  const raw = Math.max(1, max) / 4, pow = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / pow;
+  const step = Math.max(1, (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * pow);
+  const top = Math.max(step * 2, Math.ceil(max / step) * step);
+  const ticks = []; for (let v = 0; v <= top; v += step) ticks.push(v);
+  return { top, ticks };
+}
+const seg = (name, cur, opts) => `<span class="seg" role="group" data-seg="${name}">${opts.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${String(v) === String(cur)}">${t}</button>`).join('')}</span>`;
+function nmBody() {
+  const d = NM.data;
+  if (NM.err) return `<div class="card"><h2>ما قدرنا نجيب الأرقام</h2><p class="sub">${esc(NM.err)}</p><button class="btn" type="button" id="nmRetry">جرّب مرة ثانية</button></div>`;
+  if (!d) return '<div class="card"><p class="empty">لحظة، نجيب الأرقام…</p></div>';
+  if (!d.ok) return `<div class="card"><h2>العدّاد لسه ما ارتبط باللوحة</h2><p class="sub">${d.why === 'no-db' ? 'اللوحة ما تشوف قاعدة العدّ (الربط DB ناقص في إعدادات الخادم).' : 'قاعدة العدّ ما ردّت الحين. جرّب بعد شوي.'}</p></div>`;
+  const { T, days, stories } = nmSum(d, NM.lang), visits = T.nw + T.bk;
+  const tile = (v, label, note) => `<div class="stat"><b>${v}</b><span>${label}</span>${note ? `<small class="d">${note}</small>` : ''}</div>`;
+  const shareN = Object.values(T.share).reduce((a, b) => a + b, 0);
+  let h = `<div class="grid" style="margin-bottom:16px">
+    ${tile(N(visits), 'زيارة', 'جهاز فتح التطبيق في يومه، وينحسب مرة وحدة في اليوم')}
+    ${tile(N(T.nw), 'زائر جديد', 'أول مرة يفتحون فيها التطبيق')}
+    ${tile(N(T.read), 'بدأوا قصة', 'قرأوا أكثر من عُشرها')}
+    ${tile(N(T.done), 'خلّصوا قصة', T.read ? pct(T.done, T.read) + ' من اللي بدأوا' : '')}
+    ${tile(N(T.ret7), 'رجعوا خلال أسبوع', T.nw ? pct(T.ret7, T.nw) + ' من الزوار الجدد في الفترة' : 'من أول زيارة لهم')}
+    ${tile(N(shareN), 'مشاركة', 'نسخ رابط، أو حفظ صور، أو إهداء قصة')}
+    ${tile(N(T.install), 'ثبّتوا التطبيق', T.pwa ? N(T.pwa) + ' فتحة من أيقونة الشاشة' : 'على شاشة الجوال')}
+  </div>`;
+  if (!visits && !T.read && !T.done) return h + `<div class="card"><p class="empty">ما فيه أرقام في هذي الفترة للحين. العدّ يبدأ من يوم نشر هذي النسخة، والأرقام تطلع هنا أول ما يفتح الزوار التطبيق.</p></div>` + nmHelp();
+  // visits day by day: new at the baseline, returning on top
+  const sc = nmScale(Math.max(1, ...days.map(x => x.nw + x.bk))), px = v => Math.round((v / sc.top) * 200);
+  h += `<div class="card"><h2>الزيارات يوم بيوم</h2><p class="sub">من ${esc(dayLabel(d.from))} إلى ${esc(dayLabel(d.to))} (بتوقيت الرياض). مرّر على أي يوم وتشوف تفاصيله، أو استخدم الأسهم.</p>
+    <div class="nm-chart"><div class="nm-y" aria-hidden="true">${sc.ticks.map(v => `<span style="bottom:${px(v)}px">${N(v)}</span>`).join('')}</div>
+      <div class="nm-plot" id="nmPlot" tabindex="0" role="group" aria-label="الزيارات يوم بيوم، ${AR(days.length)} يوم. استخدم الأسهم للتنقل بين الأيام.">${sc.ticks.slice(1).map(v => `<span class="g" style="bottom:${px(v)}px"></span>`).join('')}
+        ${days.map((x, i) => `<div class="nm-col" data-i="${i}">${x.bk ? `<i class="b" style="height:${Math.max(2, px(x.bk))}px"></i>` : ''}${x.nw ? `<i class="n" style="height:${Math.max(2, px(x.nw))}px"></i>` : ''}</div>`).join('')}</div>
+      <div class="nm-x" aria-hidden="true"><span>${esc(dayLabel(days[0].day))}</span>${days.length > 6 ? `<span>${esc(dayLabel(days[Math.floor(days.length / 2)].day))}</span>` : ''}<span>${esc(dayLabel(days[days.length - 1].day))}</span></div></div>
+    <div class="nm-legend"><span><i style="background:var(--s1)"></i>زوار جدد</span><span><i style="background:var(--s2)"></i>زوار راجعين</span></div>
+    <details><summary>نفس الأرقام في جدول</summary><div class="nm-scroll"><table class="nm-t"><thead><tr><th>اليوم</th><th class="num">جدد</th><th class="num">راجعين</th><th class="num">بدأوا قصة</th><th class="num">خلّصوا قصة</th><th class="num">مشاركات</th></tr></thead>
+      <tbody>${days.slice().reverse().map(x => `<tr><td>${esc(dayLabel(x.day))}</td><td class="num">${N(x.nw)}</td><td class="num">${N(x.bk)}</td><td class="num">${N(x.read)}</td><td class="num">${N(x.done)}</td><td class="num">${N(x.share)}</td></tr>`).join('')}</tbody></table></div></details></div>`;
+  const rows = (map, names) => { const max = Math.max(1, ...Object.keys(names).map(k => map[k] || 0)); return `<div class="nm-rows">${Object.keys(names).map(k => `<div class="nm-row"><span>${names[k]}</span><span class="t">${map[k] ? `<i style="width:${(map[k] / max) * 100}%"></i>` : ''}</span><b>${N(map[k] || 0)}</b></div>`).join('')}</div>`; };
+  h += `<div class="two"><div class="card"><h2>من وين دخلوا</h2><p class="sub">أول رابط فتحوه في يومهم.</p>${rows(T.entry, ENTRY)}</div>
+    <div class="card"><h2>متى رجعوا</h2><p class="sub">كم يوم مرّ بين الزيارة واللي قبلها.</p>${rows(T.back, BACK)}</div></div>`;
+  h += `<div class="card"><h2>المشاركة</h2><p class="sub">كم مرة انضغط كل زر.</p>${rows(T.share, SHARE)}</div>`;
+  h += `<div class="card"><h2>أكثر القصص قراءة</h2><p class="sub">«بدأوها»: قرأوا أكثر من عُشرها. «خلّصوها»: وصلوا آخرها. كل قصة تنحسب مرة وحدة لكل جهاز.</p>
+    ${stories.length ? `<div class="nm-scroll"><table class="nm-t"><thead><tr><th>القصة</th><th class="num">بدأوها</th><th class="num">خلّصوها</th><th class="num">نسبة الإكمال</th></tr></thead>
+      <tbody>${stories.slice(0, 25).map(s => `<tr><td>${esc(d.titles[s.k] || s.k)}</td><td class="num">${N(s.read)}</td><td class="num">${N(s.done)}</td><td class="num">${pct(s.done, s.read)}</td></tr>`).join('')}</tbody></table></div>` : '<p class="empty">ما أحد بدأ قصة في هذي الفترة للحين.</p>'}</div>`;
+  return h + nmHelp();
+}
+const nmHelp = () => `<div class="card"><h2>كيف ينحسب، ومين ما ينحسب</h2>
+  <p class="sub">العدّ مجهول: ما فيه كوكيز ولا رقم يميّز زائر عن زائر، وعنوان الجهاز ما ينقرأ ولا ينحفظ. كل اللي ينحفظ هو مجموع اليوم. ونسبة الرجوع تقريبية في الفترات القصيرة، لأن اللي زار أمس ما كمّل أسبوعه بعد.</p>
+  <p class="sub">ما ينحسب: الروبوتات ومعاينات الروابط (واتساب وغيره)، والمتصفحات اللي تطلب عدم التتبع، والتعديل من داخل التطبيق.</p>
+  <p class="sub" style="margin:0"><b>عشان ما تنحسب أجهزتكم:</b> افتح التطبيق مرة وحدة من كل جهاز للفريق على <a href="${APP_URL}/#nocount" target="_blank" rel="noopener"><code>${APP_URL}/#nocount</code></a>، ومن <a href="${APP_URL}/en/#nocount" target="_blank" rel="noopener"><code>${APP_URL}/en/#nocount</code></a> للنسخة الإنجليزية. ولو بغيت ترجّعه ينحسب: <code>#count</code>.</p></div>`;
+VIEWS.numbers = () => `<h1>الأرقام</h1><p class="lead">كم جهاز فتح التطبيق، وكم واحد بدأ قصة وخلّصها ورجع لها. الأرقام تتحدّث لحالها، وما تحتاج تحفظ شي هنا.</p>
+  <div class="nm"><div class="nm-filters">${seg('days', NM.days, [[7, '٧ أيام'], [30, '٣٠ يوم'], [90, '٩٠ يوم']])}${seg('lang', NM.lang, [['', 'كل النسخ'], ['ar', 'العربية'], ['en', 'الإنجليزية']])}</div>
+  <div id="nmBody"${NM.busy ? ' class="nm-wait"' : ''}>${nmBody()}</div></div>`;
+async function nmLoad() {
+  NM.busy = true; NM.err = '';
+  const el = $('nmBody'); if (el) el.classList.add('nm-wait');
+  try { NM.data = await api('GET', '/api/stats?days=' + NM.days); } catch (e) { if (e.message === 'login') return; NM.err = 'تأكد من الاتصال وجرّب مرة ثانية.'; }
+  NM.busy = false;
+  if (tab === 'numbers') render();
+}
+function nmTip(col) {
+  let tip = $('nmTip');
+  document.querySelectorAll('.nm-col.on').forEach(c => c.classList.remove('on'));
+  if (!col) { if (tip) tip.remove(); return; }
+  const x = nmSum(NM.data, NM.lang).days[+col.dataset.i]; if (!x) return;
+  if (!tip) { tip = document.createElement('div'); tip.id = 'nmTip'; tip.className = 'nm-tip'; tip.setAttribute('role', 'status'); document.body.appendChild(tip); }
+  col.classList.add('on');
+  tip.textContent = '';
+  const line = (text, key) => { const s = document.createElement('span'); if (key) { const k = document.createElement('i'); k.className = 'k'; k.style.background = key; s.appendChild(k); } s.appendChild(document.createTextNode(text)); tip.appendChild(s); };
+  const b = document.createElement('b'); b.textContent = N(x.nw + x.bk) + ' زيارة'; tip.appendChild(b);
+  line(dayLabel(x.day));
+  line(N(x.nw) + ' جدد', 'var(--s1)'); line(N(x.bk) + ' راجعين', 'var(--s2)');
+  line(N(x.read) + ' بدأوا قصة · ' + N(x.done) + ' خلّصوها');
+  for (const v of ['--s1', '--s2']) tip.style.setProperty(v, getComputedStyle(document.querySelector('.nm')).getPropertyValue(v));
+  const r = col.getBoundingClientRect(), w = tip.offsetWidth, hgt = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
+  tip.style.top = Math.max(8, r.top - hgt - 8) + 'px';
+}
+WIRE.numbers = m => {
+  if (!NM.data && !NM.busy && !NM.err) nmLoad();
+  m.onclick = e => {
+    const b = e.target.closest('[data-seg] button');
+    if (b) { const k = b.parentNode.dataset.seg; if (k === 'days') { NM.days = +b.dataset.v; render(); nmLoad(); } else { NM.lang = b.dataset.v; render(); } return; }
+    if (e.target.id === 'nmRetry') { NM.err = ''; render(); }
+  };
+  const plot = $('nmPlot'); if (!plot) return;
+  // the readout hangs beside its day: once the page moves under it, it goes
+  window.onscroll = window.onresize = () => nmTip(null);
+  let cur = -1;
+  const cols = [...plot.querySelectorAll('.nm-col')];
+  plot.onpointermove = e => { const c = e.target.closest('.nm-col'); if (c) { cur = +c.dataset.i; nmTip(c); } };
+  plot.onpointerleave = () => nmTip(null);
+  plot.onblur = () => nmTip(null);
+  plot.onfocus = () => { if (cur < 0) cur = cols.length - 1; nmTip(cols[cur]); };
+  plot.onkeydown = e => {
+    // the days run in the page's direction, so «next» is the left arrow in Arabic
+    const step = e.key === 'ArrowLeft' ? 1 : e.key === 'ArrowRight' ? -1 : e.key === 'Home' ? -1e6 : e.key === 'End' ? 1e6 : 0;
+    if (!step) { if (e.key === 'Escape') nmTip(null); return; }
+    e.preventDefault(); cur = Math.max(0, Math.min(cols.length - 1, (cur < 0 ? cols.length - 1 : cur) + step)); nmTip(cols[cur]);
   };
 };
 

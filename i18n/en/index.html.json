@@ -4,14 +4,6 @@
 "<html lang=\"en\" dir=\"ltr\">"
 ],
 [
-"<title>قصص السور</title>",
-"<title>Surah Stories</title>"
-],
-[
-"<meta name=\"description\" content=\"كل سورة لها قصة. سور القرآن كلها محكية من أولها لآخرها، كأننا جالسين نسولف.\">",
-"<meta name=\"description\" content=\"Every surah has a story. The surahs of the Qur'an told from beginning to end, as if we were sitting and chatting.\">"
-],
-[
 "<meta name=\"apple-mobile-web-app-title\" content=\"قصص السور\">",
 "<meta name=\"apple-mobile-web-app-title\" content=\"Surah Stories\">"
 ],
@@ -20,8 +12,8 @@
 "<link rel=\"alternate\" hreflang=\"ar\" href=\"../\">"
 ],
 [
-"<script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/[\"en\"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.hash)}catch(e){}</script>",
-"<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='ar')location.replace('../'+location.hash)}catch(e){}\n/* the English edition keeps its own saved progress and settings: every key it stores gets an \"en:\" prefix */\n(function(){try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,k=function(x){return x==='qisas-lang'?x:'en:'+x};S.getItem=function(x){return g.call(this,k(x))};S.setItem=function(x,v){return s.call(this,k(x),v)};S.removeItem=function(x){return r.call(this,k(x))}}catch(e){}})();</script>"
+"<script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/[\"en\"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.search+location.hash)}catch(e){}</script>",
+"<script>/* the reader picked the other language last time: open it */try{if(localStorage.getItem('qisas-lang')==='ar')location.replace('../'+location.search+location.hash)}catch(e){}\n/* the English edition keeps its own saved progress and settings: every key it stores gets an \"en:\" prefix */\n(function(){try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,k=function(x){return x==='qisas-lang'?x:'en:'+x};S.getItem=function(x){return g.call(this,k(x))};S.setItem=function(x,v){return s.call(this,k(x),v)};S.removeItem=function(x){return r.call(this,k(x))}}catch(e){}})();</script>"
 ],
 [
 "<link rel=\"preload\" href=\"fonts/vazirmatn-arabic-700.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>",
@@ -30,22 +22,6 @@
 [
 "<link rel=\"preload\" href=\"fonts/vazirmatn-arabic-400.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>",
 "<link rel=\"preload\" href=\"fonts/vazirmatn-latin-400.woff2\" as=\"font\" type=\"font/woff2\" crossorigin>"
-],
-[
-"<h1>كل سورة،<br>لها قصة.</h1><p>نحكي لك السورة من أولها لآخرها، كأننا جالسين نسولف. ما تحتاج تعرف شي قبل.</p>",
-"<h1>Every surah<br>has a story.</h1><p>We tell you each surah from beginning to end, as if we were sitting and chatting. You don't need to know anything beforehand.</p>"
-],
-[
-"<button class=\"btn primary\" id=\"onbNext\" type=\"button\">التالي</button>",
-"<button class=\"btn primary\" id=\"onbNext\" type=\"button\">Next</button>"
-],
-[
-"<button class=\"btn ghost\" id=\"onbSkip\" type=\"button\">تخطّ</button>",
-"<button class=\"btn ghost\" id=\"onbSkip\" type=\"button\">Skip</button>"
-],
-[
-"<a class=\"lang-sw onb-lang\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" data-lang=\"en\">Read in English</a>",
-"<a class=\"lang-sw onb-lang\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">اقرأ بالعربي</a>"
 ],
 [
 "<h1 class=\"h-title\">قصص السور</h1>",
@@ -248,14 +224,6 @@
 "<button class=\"btn ghost small\" id=\"gCard\" type=\"button\" hidden>Make it a card</button>"
 ],
 [
-"<h2>اقرأها<br>على راحتك.</h2><p>كلام بسيط كأنه سوالف، والكلمة الصعبة تضغطها ويطلع معناها. وسورة الضحى تقدر تسمعها كاملة، والآيات بصوت قارئ حقيقي.</p>",
-"<h2>Read it<br>at your own pace.</h2><p>Plain words, like a friend telling you a story. Every ayah’s meaning comes from the Saheeh International translation, and you can tap an ayah to see its Arabic text.</p>"
-],
-[
-"<h2>رحلة المصحف،<br>سورة سورة.</h2><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p>",
-"<h2>A journey through the mushaf,<br>surah by surah.</h2><p>From An-Nas all the way to Al-Fatihah. We remember where you stopped, and you watch your journey grow.</p>"
-],
-[
 "<nav class=\"home-more\" aria-label=\"المزيد\">",
 "<nav class=\"home-more\" aria-label=\"More\">"
 ],
@@ -294,5 +262,21 @@
 [
 "<a class=\"hero-browse\" href=\"#library\">أو اختر سورة ثانية ←</a>",
 "<a class=\"hero-browse\" href=\"#library\">Or browse all surahs →</a>"
+],
+[
+"<aside class=\"hi\" id=\"hi\"><p><b>أهلًا بك في قصص السور</b><span>كل سورة في القرآن محكية لك قصة من أولها لآخرها، وهذي وحدة منها.</span></p><div class=\"hi-acts\"><a class=\"hi-all\" href=\"#library\">تصفّح كل السور</a><a class=\"lang-sw\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" data-lang=\"en\">English</a></div></aside>",
+"<aside class=\"hi\" id=\"hi\"><p><b>Welcome to Surah Stories</b><span>Every surah of the Qur'an, told to you as a story from beginning to end. This is one of them.</span></p><div class=\"hi-acts\"><a class=\"hi-all\" href=\"#library\">Browse all surahs</a><a class=\"lang-sw\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">العربية</a></div></aside>"
+],
+[
+"</svg>انسخ رابط القصة</button>",
+"</svg>Copy the story link</button>"
+],
+[
+"aria-label=\"شارك رابط القصة\"",
+"aria-label=\"Share the story link\""
+],
+[
+"<a class=\"wide\" href=\"#kids\"><b>ركن الصغار</b><small>حكايات السور للأطفال، تقرأها لهم أو يقرونها معك</small></a>",
+"<a class=\"wide\" href=\"#kids\"><b>Kids’ Corner</b><small>Surah stories for children, to read to them or with them</small></a>"
 ]
 ]

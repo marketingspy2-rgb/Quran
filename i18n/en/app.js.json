@@ -260,14 +260,6 @@
 "text: 'The story of Surah ' + s.name + ': ' + s.sub, url"
 ],
 [
-"'انتسخ الرابط، أرسله لمن تحب.'",
-"'Link copied. Send it to someone you love.'"
-],
-[
-"i === 2 ? 'يلا نبدأ' : 'التالي';",
-"i === 2 ? \"Let's begin\" : 'Next';"
-],
-[
 "{ h: 'tadabbur', t: 'تدبّر يومي', s: 'آية كل يوم، سنة كاملة', art: 93 },",
 "{ h: 'tadabbur', t: 'Daily Reflection', s: 'One ayah a day, for a whole year', art: 93 },"
 ],
@@ -526,5 +518,65 @@
 [
 "toast('الصوت يحمّل، لحظة.')",
 "toast('The audio is loading, one moment.')"
+],
+[
+"const LEAD = ['سوره', 'قصه', 'قصص', 'surah', 'sura', 'surat', 'story', 'stories', 'of', 'the'];",
+"const LEAD = ['surah', 'sura', 'surat', 'soorah', 'story', 'stories', 'of', 'the', 'chapter'];"
+],
+[
+"const ALSO = { 1: 'الحمد أم الكتاب أم القرآن السبع المثاني', 9: 'براءة baraah', 17: 'بني إسرائيل سبحان bani israil', 20: 'طاها taha', 32: 'الم السجدة', 35: 'الملائكة', 36: 'ياسين yasin yaseen', 38: 'صاد saad', 40: 'المؤمن mumin', 41: 'حم السجدة', 45: 'الشريعة', 47: 'القتال', 50: 'قاف', 58: 'قد سمع', 67: 'تبارك tabarak', 68: 'نون والقلم', 76: 'الدهر هل أتى dahr', 78: 'عم يتساءلون عمّ amma', 94: 'ألم نشرح الانشراح inshirah', 96: 'اقرأ iqra', 97: 'إنا أنزلناه', 98: 'لم يكن', 99: 'إذا زلزلت الزلزال', 102: 'ألهاكم', 107: 'أرأيت', 109: 'قل يا أيها الكافرون', 110: 'إذا جاء نصر الله', 111: 'تبت اللهب lahab', 112: 'قل هو الله أحد الصمد', 113: 'قل أعوذ برب الفلق المعوذتين', 114: 'قل أعوذ برب الناس المعوذتين' };",
+"const ALSO = { 1: 'hamd umm al kitab umm al quran seven oft repeated', 9: 'baraah baraa', 17: 'bani israil bani israel', 20: 'taha', 32: 'alif lam mim sajdah', 35: 'malaikah', 36: 'yasin yaseen', 38: 'saad', 40: 'mumin', 41: 'ha mim sajdah', 45: 'shariah', 47: 'qital', 50: 'qaaf', 67: 'tabarak', 68: 'nun noon', 76: 'dahr hal ata', 78: 'amma', 94: 'inshirah alam nashrah', 96: 'iqra', 99: 'zilzal', 111: 'lahab tabbat', 112: 'qul huwa allahu ahad samad', 113: 'muawwidhatayn', 114: 'muawwidhatayn' };"
+],
+[
+"const EP_ALSO = { 'al-baqarah-10': 'آية الكرسي ayat al kursi ayatul kursi' };",
+"const EP_ALSO = { 'al-baqarah-10': 'ayat al kursi ayatul kursi ayat ul kursi the throne verse verse of the throne' };"
+],
+[
+"const linkText = s => 'قصة سورة ' + s.name + ': ' + s.sub;",
+"const linkText = s => 'The story of Surah ' + s.name + ': ' + s.sub;"
+],
+[
+"toast('انتسخ رابط القصة. أرسله لمن تحب.');",
+"toast('Story link copied. Send it to someone you love.');"
+],
+[
+"el.setAttribute('aria-label', 'رابط القصة');",
+"el.setAttribute('aria-label', 'The story link');"
+],
+[
+"<p class=\"keep-d\">صوّر الرمز بكاميرا جوالك، وتفتح لك القصة هناك.</p>",
+"<p class=\"keep-d\">Point your phone’s camera at the code and the story opens there.</p>"
+],
+[
+"<button class=\"btn primary small\" type=\"button\">انسخ الرابط</button>",
+"<button class=\"btn primary small\" type=\"button\">Copy the link</button>"
+],
+[
+"countNote = off ? 'تمام، هالجهاز ما عاد ينحسب في أرقام الزوار.' : 'رجع هالجهاز ينحسب في أرقام الزوار.';",
+"countNote = off ? 'Done. This device is no longer counted in the visitor numbers.' : 'This device is counted in the visitor numbers again.';"
+],
+[
+"  if (INAPP) h = `<p class=\"keep-t\">تبي ترجع لها بعدين؟</p><p class=\"keep-d\">انت فاتحها من داخل تطبيق ثاني. انسخ الرابط وافتحه في متصفح جوالك، وهناك تقدر تحفظه وترجع له متى ما بغيت.</p>\n    <div class=\"keep-acts\"><button class=\"btn ghost small\" type=\"button\" data-keep=\"copy\">انسخ الرابط</button></div>`;",
+"  if (INAPP) h = `<p class=\"keep-t\">Want to come back to it later?</p><p class=\"keep-d\">You opened this inside another app. Copy the link and open it in your phone’s browser. There you can save it and come back whenever you like.</p>\n    <div class=\"keep-acts\"><button class=\"btn ghost small\" type=\"button\" data-keep=\"copy\">Copy the link</button></div>`;"
+],
+[
+"  else if (deferred) h = `<p class=\"keep-t\">خلّ القصص قريبة منك</p><p class=\"keep-d\">ثبّت التطبيق على جوالك، ويفتح لك من الشاشة الرئيسية حتى بدون نت.</p>\n    <div class=\"keep-acts\"><button class=\"btn primary small\" type=\"button\" data-keep=\"install\">ثبّت التطبيق</button></div>`;",
+"  else if (deferred) h = `<p class=\"keep-t\">Keep the stories close</p><p class=\"keep-d\">Install the app on your phone and it opens from your home screen, even offline.</p>\n    <div class=\"keep-acts\"><button class=\"btn primary small\" type=\"button\" data-keep=\"install\">Install the app</button></div>`;"
+],
+[
+"  else if (IOS) h = `<p class=\"keep-t\">خلّ القصص قريبة منك</p><p class=\"keep-d\">حطّ التطبيق على شاشة جوالك في خطوتين:</p>\n    <ol><li>اضغط زر المشاركة ${share} في المتصفح.</li><li>اختر «إضافة إلى الشاشة الرئيسية».</li></ol>`;",
+"  else if (IOS) h = `<p class=\"keep-t\">Keep the stories close</p><p class=\"keep-d\">Put the app on your home screen in two steps:</p>\n    <ol><li>Tap the Share button ${share} in your browser.</li><li>Choose “Add to Home Screen”.</li></ol>`;"
+],
+[
+"    h = `<div class=\"keep-row\">${qr ? `<div class=\"keep-qr\">${qr}</div>` : ''}<div><p class=\"keep-t\">كمّل على جوالك</p><p class=\"keep-d\">${qr ? 'صوّر الرمز بكاميرا الجوال، وتفتح لك القصة اللي بعدها هناك. أو ' : ''}احفظ الصفحة في المفضلة عشان ترجع لها.</p></div></div>`; }",
+"    h = `<div class=\"keep-row\">${qr ? `<div class=\"keep-qr\">${qr}</div>` : ''}<div><p class=\"keep-t\">Carry on from your phone</p><p class=\"keep-d\">${qr ? 'Point your phone’s camera at the code and the next story opens there. You can also bookmark this page to come back to it.' : 'Bookmark this page so you can come back to it.'}</p></div></div>`; }"
+],
+[
+"  else h = `<p class=\"keep-t\">خلّ القصص قريبة منك</p><p class=\"keep-d\">من قائمة المتصفح اختر «إضافة إلى الشاشة الرئيسية»، أو احفظ الصفحة في المفضلة عشان ترجع لها.</p>`;",
+"  else h = `<p class=\"keep-t\">Keep the stories close</p><p class=\"keep-d\">From your browser’s menu choose “Add to Home screen”, or bookmark this page so you can come back to it.</p>`;"
+],
+[
+"data-keep=\"off\" aria-label=\"سكّر\">",
+"data-keep=\"off\" aria-label=\"Close\">"
 ]
 ]

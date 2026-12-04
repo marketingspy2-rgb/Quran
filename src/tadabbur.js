@@ -178,7 +178,8 @@ function renderToday() {
     h += `<div class="td-allset" style="--h:18"><p class="td-allset-t">خلصت السنة كلها</p><p>٣٦٥ يوم مع القرآن. تقدر ترجع لأي يوم من الرحلات، أو تقرأ اللي كتبته في دفترك.</p><a class="btn primary" href="#tadabbur/journal">افتح دفتري</a></div>`;
   } else {
     const j = d.j;
-    const kick = `اليوم ${AR(d.k + 1)} من ${AR(j.days.length)} · ${j.name}`;
+    // (a first-time visitor is not told «day 1 of 30»: it reads like a programme they signed up for)
+    const kick = totalDone() ? `اليوم ${AR(d.k + 1)} من ${AR(j.days.length)} · ${j.name}` : j.name;
     h += heroCard(d, done ? 'تمّ تدبّر اليوم' : kick, done ? I.check + 'ارجع له' : 'ابدأ تدبّر اليوم');
     if (done) h += `<p class="td-tomorrow">آية بكرة تنتظرك. وإذا ودّك تزيد اليوم، افتح <a href="#tadabbur/j/${j.id}">رحلة ${j.name}</a> وكمّل.</p>`;
   }
@@ -264,7 +265,7 @@ function renderDay(d) {
   try { mood = JSON.parse(sessionStorage.getItem('td-mood') || 'null'); sessionStorage.removeItem('td-mood'); } catch (e) {}
   if (mood && mood.n !== d.n) mood = null;
   host.innerHTML = `<div class="td-daytop"><a class="round" href="#tadabbur/j/${j.id}" aria-label="رجوع للرحلة">${I.back}</a>
-    <p class="td-daytop-t">${j.name} · اليوم ${AR(d.k + 1)} من ${AR(j.days.length)}</p><span class="td-daytop-n">${AR(d.n)}/${AR(TOTAL)}</span></div>
+    <p class="td-daytop-t">${j.name}${totalDone() ? ` · اليوم ${AR(d.k + 1)} من ${AR(j.days.length)}` : ''}</p>${totalDone() ? `<span class="td-daytop-n">${AR(d.n)}/${AR(TOTAL)}</span>` : ''}</div>
     <div class="td-day" id="tdDay" style="${hueStyle(j)}"><p class="td-loading">لحظة...</p></div>`;
   entry(d).then(e => { if (sub === 'd/' + d.n) drawDay(d, e, mood); }).catch(() => {
     if (sub !== 'd/' + d.n) return;

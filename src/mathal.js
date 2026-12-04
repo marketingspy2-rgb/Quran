@@ -208,6 +208,9 @@ function wireFilm(e, f) {
     pluck(fr = 880, v = .05) { if (!ac || muted) return; const o = ac.createOscillator(), g = ac.createGain(); o.type = 'triangle'; o.frequency.value = fr; g.gain.setValueAtTime(v, ac.currentTime); g.gain.exponentialRampToValueAtTime(.0001, ac.currentTime + .5); o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + .55); },
     noise(on, freq = 500, vol = .16) { if (!ac) return; if (on && !snd.w && !muted) { const n = ac.createBufferSource(), b = ac.createBuffer(1, ac.sampleRate * 3, ac.sampleRate), dd = b.getChannelData(0); for (let i = 0; i < dd.length; i++) dd[i] = Math.random() * 2 - 1; n.buffer = b; n.loop = true; const fl = ac.createBiquadFilter(); fl.type = 'bandpass'; fl.frequency.value = freq; fl.Q.value = .6; const g = ac.createGain(); g.gain.value = 0; g.gain.linearRampToValueAtTime(vol, ac.currentTime + 1.2); n.connect(fl).connect(g).connect(ac.destination); n.start(); snd.w = { n, g }; }
       if (!on && snd.w) { const w = snd.w; snd.w = null; w.g.gain.linearRampToValueAtTime(0, ac.currentTime + 1); setTimeout(() => w.n.stop(), 1200); } },
+    boom() { if (!ac || muted) return; const n = ac.createBufferSource(), b = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate), dd = b.getChannelData(0); for (let i = 0; i < dd.length; i++) dd[i] = Math.random() * 2 - 1; n.buffer = b; const fl = ac.createBiquadFilter(); fl.type = 'lowpass'; fl.frequency.value = 140; const g = ac.createGain(); g.gain.setValueAtTime(.5, ac.currentTime); g.gain.exponentialRampToValueAtTime(.001, ac.currentTime + 1.9); n.connect(fl).connect(g).connect(ac.destination); n.start(); n.stop(ac.currentTime + 2); },
+    buzz(on) { if (!ac) return; if (on && !snd.z && !muted) { const o = ac.createOscillator(), l = ac.createOscillator(), lg = ac.createGain(), g = ac.createGain(); o.type = 'sawtooth'; o.frequency.value = 190; l.frequency.value = 23; lg.gain.value = 18; l.connect(lg).connect(o.frequency); g.gain.value = 0; g.gain.linearRampToValueAtTime(.012, ac.currentTime + .4); o.connect(g).connect(ac.destination); o.start(); l.start(); snd.z = { o, l, g }; }
+      if (!on && snd.z) { const z = snd.z; snd.z = null; z.g.gain.linearRampToValueAtTime(0, ac.currentTime + .5); setTimeout(() => { z.o.stop(); z.l.stop(); }, 600); } },
     hum(fs = [196, 247, 294]) { if (!ac || muted) return; fs.forEach((fr, i) => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = fr; g.gain.value = 0; g.gain.linearRampToValueAtTime(.025, ac.currentTime + 1.5 + i * .3); g.gain.linearRampToValueAtTime(0, ac.currentTime + 6); o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + 6.2); }); },
   };
   const say = (t, small) => { cap.classList.remove('on'); setTimeout(() => { cap.innerHTML = `${t.startsWith('﴿') ? `<span class="ayah">${esc(t)}</span>` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`; cap.classList.add('on'); }, 350); };
@@ -220,7 +223,7 @@ function wireFilm(e, f) {
     if (i === at) { b.style.transition = 'none'; b.style.width = '0'; requestAnimationFrame(() => { b.style.transition = `width ${B[at].ms}ms linear`; b.style.width = '100%'; }); }
     else if (i > at) { b.style.transition = 'none'; b.style.width = '0'; } });
   const step = () => { at++; if (at >= B.length) { st.classList.add('over'); cap.classList.remove('on'); return; } prog(); B[at].go(); left = B[at].ms; t0 = Date.now(); timer = setTimeout(step, left); };
-  const stop = () => { clearTimeout(timer); api.timers.forEach(clearTimeout); api.timers = []; snd.noise(false); };
+  const stop = () => { clearTimeout(timer); api.timers.forEach(clearTimeout); api.timers = []; snd.noise(false); snd.buzz(false); };
   const begin = () => { stop(); scene.reset(); st.classList.remove('over', 'paused'); paused = false; at = -1;
     if (still()) { at = B.length - 1; prog(); B.forEach(b => b.still && b.still()); say(scene.stillCap || f.end[0]); st.classList.add('over'); return; } step(); };
   $('mtGo').onclick = ev => { ev.stopPropagation(); try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); } catch (x) {} $('mtStart').remove(); begin(); };
@@ -230,7 +233,7 @@ function wireFilm(e, f) {
     if (paused) { clearTimeout(timer); left -= Date.now() - t0; if (cb) { cb.style.width = getComputedStyle(cb).width; cb.style.transition = 'none'; } if (ac) ac.suspend(); }
     else { t0 = Date.now(); timer = setTimeout(step, Math.max(300, left)); if (cb) { cb.style.transition = `width ${left}ms linear`; cb.style.width = '100%'; } if (ac) ac.resume(); } };
   st.onclick = toggle; st.onkeydown = ev => { if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); toggle(); } };
-  $('mtMute').onclick = ev => { ev.stopPropagation(); muted = !muted; $('mtMute').setAttribute('aria-pressed', String(muted)); if (muted) snd.noise(false); };
+  $('mtMute').onclick = ev => { ev.stopPropagation(); muted = !muted; $('mtMute').setAttribute('aria-pressed', String(muted)); if (muted) { snd.noise(false); snd.buzz(false); } };
   // Leaving the entry stops the film and its sound.
   const off = () => { stop(); if (ac) ac.close().catch(() => {}); window.removeEventListener('hashchange', off); };
   window.addEventListener('hashchange', off);
@@ -290,6 +293,332 @@ FILMS.ankabut = {
     };
   },
 };
+
+// The other films share one shape: an SVG scene, and beats that each add a class (the CSS in mathal.css moves the
+// scene), say a caption, and maybe make a sound. Without motion every class is added at once and the last picture shows.
+function film(id, o) {
+  FILMS[id] = { bg: o.bg, len: o.len || 'أقل من دقيقة · بصوت هادئ', end: o.end,
+    build(api) {
+      const { svg, say, later } = api;
+      svg.innerHTML = o.svg;
+      const fx = { flash(n = 2, gap = 260) { const r = svg.querySelector('.flash'); if (!r) return; for (let i = 0; i < n; i++) { later(() => r.classList.add('on'), i * gap); later(() => r.classList.remove('on'), i * gap + 110); } } };
+      const add = c => { if (c) svg.classList.add(...c.split(' ')); };
+      return {
+        stillCap: o.still,
+        reset() { svg.setAttribute('class', `mf mf-${id} nt`); svg.querySelectorAll('.on').forEach(x => x.classList.remove('on')); requestAnimationFrame(() => requestAnimationFrame(() => svg.classList.remove('nt'))); },
+        beats: o.beats.map(([ms, c, cap, small, f]) => ({ ms, go() { add(c); if (cap) say(cap, small); if (f) f(api.snd, fx, api); }, still() { add(c); } })),
+      };
+    } };
+}
+const rnd = (a, b) => a + Math.random() * (b - a);
+const stars = (n, h) => Array.from({ length: n }, () => `<circle cx="${rnd(0, 400).toFixed(0)}" cy="${rnd(0, h).toFixed(0)}" r="${rnd(.3, 1.3).toFixed(1)}" style="animation-delay:-${rnd(0, 3).toFixed(1)}s"/>`).join('');
+const rain = (n, slant = 6) => Array.from({ length: n }, () => { const x = rnd(-20, 440).toFixed(0), y = rnd(-60, -10).toFixed(0); return `<line x1="${x}" y1="${y}" x2="${x - slant}" y2="${+y + 22}" style="animation-delay:-${rnd(0, 1).toFixed(2)}s;animation-duration:${rnd(.55, .85).toFixed(2)}s"/>`; }).join('');
+const sky = (id, a, b) => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect class="sky" width="400" height="500" fill="url(#${id})"/>`;
+// A person seen from far, a dark shape with no face.
+const man = (x, y, s = 1) => `<g transform="translate(${x},${y}) scale(${s})"><circle cy="-36" r="6.5"/><path d="M-7 -28 C -9 -18, -9 -8, -8 0 L 8 0 C 9 -8, 9 -18, 7 -28Z"/></g>`;
+
+// الذي استوقد نارا (البقرة ١٧-١٨)
+film('mustawqid-nar', {
+  bg: ['#0b0f1c', '#1c1a24'],
+  end: ['﴿مَثَلُهُمْ كَمَثَلِ الَّذِي اسْتَوْقَدَ نَارًا فَلَمَّا أَضَاءَتْ مَا حَوْلَهُ ذَهَبَ اللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِي ظُلُمَاتٍ لَا يُبْصِرُونَ﴾', 'البقرة ١٧'],
+  still: '﴿ذَهَبَ اللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِي ظُلُمَاتٍ لَا يُبْصِرُونَ﴾',
+  svg: `${sky('nS', '#0b0f1c', '#1a1a26')}<rect class="dark" width="400" height="500"/>
+    <defs><radialGradient id="nG" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb04a" stop-opacity=".8"/><stop offset=".45" stop-color="#ff8a2a" stop-opacity=".28"/><stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/></radialGradient></defs>
+    <g class="stars">${stars(55, 240)}</g>
+    <circle class="glow" cx="200" cy="296" r="240" fill="url(#nG)"/>
+    <path class="dune" d="M0 302 C 80 288, 150 296, 220 302 C 290 308, 340 292, 400 298 L400 500 L0 500Z"/>
+    <g class="seen"><path d="M52 304 L102 232 L152 304Z" fill="#7a4f2c"/><path d="M102 232 L102 304" stroke="#4a2e18" stroke-width="2"/><path d="M90 304 L102 272 L114 304Z" fill="#2a1a10"/>
+      <path d="M326 304 C 322 262, 330 232, 324 198" stroke="#5a3a20" stroke-width="5" fill="none"/>
+      <g fill="#46602e"><path d="M324 198 C 304 188, 288 193, 278 210 C 295 200, 309 200, 324 202Z"/><path d="M324 198 C 344 186, 360 191, 370 207 C 354 198, 340 198, 324 202Z"/><path d="M324 198 C 316 180, 304 174, 292 176 C 306 182, 316 190, 324 201Z"/><path d="M324 198 C 334 180, 347 174, 360 177 C 346 183, 334 190, 324 201Z"/></g>
+      <g fill="#a07a50"><ellipse cx="172" cy="342" rx="8" ry="3"/><ellipse cx="150" cy="368" rx="9" ry="3.5"/><ellipse cx="126" cy="396" rx="10" ry="4"/></g></g>
+    <g class="fig" fill="#07070c">${man(250, 304)}</g>
+    <g class="wood" stroke="#6a4426" stroke-width="5" stroke-linecap="round"><path d="M178 308 L222 294"/><path d="M180 294 L222 308"/></g>
+    <g class="fl"><path fill="#ff7a1a" d="M200 302 C 174 292, 178 262, 191 245 C 193 262, 200 266, 204 255 C 208 243, 204 231, 210 220 C 226 246, 230 290, 200 302Z"/><path fill="#ffc94a" d="M200 302 C 185 294, 187 277, 195 266 C 197 276, 204 277, 206 268 C 215 281, 215 296, 200 302Z"/></g>
+    <g class="smoke"><circle cx="196" cy="292" r="6"/><circle cx="204" cy="292" r="8"/><circle cx="199" cy="292" r="7"/></g>
+    <g class="emb"><circle cx="192" cy="302" r="1.8"/><circle cx="204" cy="299" r="1.5"/><circle cx="211" cy="303" r="1.6"/></g>
+    <g class="lbl"><text x="86" y="160">ما يسمع</text><text x="200" y="128">ما ينطق</text><text x="314" y="160">ما يبصر</text></g>`,
+  beats: [
+    [3800, '', 'ليل في البر… ظلام ما تشوف فيه يدك'],
+    [4000, 'b1', 'واحد جمع حطب، وطلب نار'],
+    [3400, 'b2', 'وولّعها…', null, s => { s.pluck(1400, .03); s.pluck(1700, .02); }],
+    [5200, 'b3', '﴿فَلَمَّا أَضَاءَتْ مَا حَوْلَهُ﴾', 'شاف الطريق والخيمة والنخلة… وارتاح', s => s.noise(true, 2600, .05)],
+    [5400, '', 'هذا المنافق: قال كلمة الإسلام وصار محسوب مع المسلمين', 'وأمن على دمه وماله، وأخذ نصيبه معهم'],
+    [4600, 'b4', '﴿ذَهَبَ اللَّهُ بِنُورِهِمْ﴾', null, s => s.noise(false)],
+    [4800, '', 'راح الضوء… وبقي الدخان والحرارة', 'يروح النفع، ويبقى الخوف والهم'],
+    [5200, 'b5', '﴿وَتَرَكَهُمْ فِي ظُلُمَاتٍ لَا يُبْصِرُونَ﴾', 'ظلمة الكفر والنفاق، ثم القبر، ثم النار'],
+    [5600, 'b6', '﴿صُمٌّ بُكْمٌ عُمْيٌ فَهُمْ لَا يَرْجِعُونَ﴾', 'ما يسمع الحق، ولا ينطق به، ولا يبصره بقلبه'],
+    [5600, '', 'نوره ما كان من قلبه… كان مستعار ممن حوله', 'والنور اللي ما ينبت في القلب، ما يبقى'],
+  ],
+});
+
+// أو كصيب من السماء (البقرة ١٩-٢٠)
+film('sayyib-matar', {
+  bg: ['#10141f', '#232a33'],
+  end: ['﴿أَوْ كَصَيِّبٍ مِنَ السَّمَاءِ فِيهِ ظُلُمَاتٌ وَرَعْدٌ وَبَرْقٌ يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِ وَاللَّهُ مُحِيطٌ بِالْكَافِرِينَ﴾', 'البقرة ١٩'],
+  still: '﴿كُلَّمَا أَضَاءَ لَهُمْ مَشَوْا فِيهِ وَإِذَا أَظْلَمَ عَلَيْهِمْ قَامُوا﴾',
+  svg: `${sky('sS', '#10141f', '#262c36')}<rect class="lit" width="400" height="500"/>
+    <path class="gr" d="M0 330 C 100 322, 220 336, 400 326 L400 500 L0 500Z"/><path class="road" d="M40 352 C 140 340, 260 346, 380 336"/>
+    <g class="clouds"><ellipse cx="80" cy="40" rx="120" ry="50"/><ellipse cx="230" cy="30" rx="140" ry="55"/><ellipse cx="360" cy="50" rx="110" ry="48"/><ellipse cx="160" cy="80" rx="110" ry="36"/><ellipse cx="310" cy="88" rx="100" ry="34"/></g>
+    <path class="bolt" d="M250 70 L232 140 L252 140 L226 220 L268 128 L246 128 L262 70Z"/>
+    <g class="rain">${rain(70)}</g>
+    <g class="trv"><g class="t">${man(112, 346, 1.05)}${man(138, 343, 1)}${man(162, 340, .95)}</g><g class="arms"><path d="M106 318 L104 308"/><path d="M132 316 L130 306"/><path d="M156 314 L154 304"/></g></g>
+    <circle class="ring" cx="200" cy="230" r="186"/>
+    <rect class="flash" width="400" height="500"/>`,
+  beats: [
+    [4200, 'b1', 'سحابة سودا… ومطر غزير نازل من السما', null, s => s.noise(true, 1800, .12)],
+    [5000, '', 'المطر حياة للأرض… والقرآن حياة للقلوب', 'بس فيه قلوب ضعيفة ما تتحمله'],
+    [4200, 'b2', 'وفي هالمطر ظلمات، ورعد، وبرق', null, (s, f) => { f.flash(2); s.boom(); }],
+    [4800, 'b3', 'وناس ماشين في الليل وسط المطر'],
+    [5200, 'b4', '﴿كُلَّمَا أَضَاءَ لَهُمْ مَشَوْا فِيهِ﴾', 'يتبعون الحق إذا لاح لهم، أو جا معه نفع', (s, f) => f.flash(1)],
+    [5000, 'b5', '﴿وَإِذَا أَظْلَمَ عَلَيْهِمْ قَامُوا﴾', 'ويوقفون حايرين إذا جات الشكوك أو المصايب'],
+    [5400, 'b6', '﴿يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ﴾', 'يهربون من سماع الوعيد', (s, f) => { f.flash(3, 200); s.boom(); }],
+    [5000, 'b7', '﴿يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ﴾', 'نور الحق قوي… وقلوبهم ما تتحمله', (s, f) => f.flash(2, 320)],
+    [5800, 'b8', '﴿وَاللَّهُ مُحِيطٌ بِالْكَافِرِينَ﴾', 'سدّوا آذانهم… وهربهم ما ينجيهم من الله', s => s.noise(false)],
+  ],
+});
+
+// كمثل حبة أنبتت سبع سنابل (البقرة ٢٦١-٢٦٢)
+const EARS = [[118, 128, -52], [138, 98, -36], [166, 80, -18], [200, 72, 0], [234, 80, 18], [262, 98, 36], [282, 128, 52]];
+const ear = ([x, y, a], i) => `<path class="br" d="M200 206 Q ${(200 + x) / 2} ${y + 50} ${x} ${y + 26}" style="--i:${i}"/><g transform="translate(${x},${y + 26}) rotate(${a})"><g class="ear" style="--i:${i}"><path d="M0 0 L0 -44" stroke="#b9892e" stroke-width="1.6"/>${Array.from({ length: 10 }, (_, k) => `<ellipse class="g" cx="${k % 2 ? 3.6 : -3.6}" cy="${-6 - k * 3.8}" rx="3.4" ry="5.2" transform="rotate(${k % 2 ? 22 : -22} ${k % 2 ? 3.6 : -3.6} ${-6 - k * 3.8})"/>`).join('')}</g></g>`;
+film('habba-sanabil', {
+  bg: ['#f2d9a6', '#cf9a5a'],
+  end: ['﴿مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ﴾', 'البقرة ٢٦١'],
+  still: '﴿أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ﴾',
+  svg: `${sky('hS', '#f6e3b8', '#e8b977')}<circle class="sun" cx="330" cy="70" r="34"/>
+    <defs><radialGradient id="hH" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6d0" stop-opacity=".9"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></radialGradient></defs>
+    <circle class="halo" cx="200" cy="120" r="190" fill="url(#hH)"/>
+    <path class="soil" d="M0 340 C 120 332, 280 348, 400 338 L400 500 L0 500Z"/>
+    <g class="drops">${Array.from({ length: 18 }, () => { const x = rnd(120, 280).toFixed(0); return `<line x1="${x}" y1="-20" x2="${x}" y2="-8" style="animation-delay:-${rnd(0, 1).toFixed(2)}s"/>`; }).join('')}</g>
+    <ellipse class="seed" cx="200" cy="60" rx="5" ry="7.5"/>
+    <path class="stalk" d="M200 346 C 198 300, 203 250, 200 206"/>
+    <g class="sp"><path d="M200 346 C 199 330, 201 322, 200 314" stroke="#6a9a3a" stroke-width="3" fill="none"/><path d="M200 322 C 192 316, 186 316, 182 320 C 190 322, 196 324, 200 324Z" fill="#7aae44"/></g>
+    ${EARS.map(ear).join('')}
+    <g class="cnt"><text class="c1" x="345" y="250">١</text><text class="c2" x="345" y="250">٧</text><text class="c3" x="345" y="250">٧٠٠</text></g>`,
+  beats: [
+    [4000, 'b1', 'حبة وحدة… صغيرة، ما تملى الكف'],
+    [4400, 'b2', 'دفنتها في الأرض، وتركتها', null, s => s.pluck(220, .04)],
+    [4600, 'b3', 'وجاها الماي… وطلعت نبتة'],
+    [4400, 'b4', 'وكبرت… وتفرّعت'],
+    [5000, 'b5', '﴿أَنْبَتَتْ سَبْعَ سَنَابِلَ﴾', null, (s, f, a) => EARS.forEach((_, i) => a.later(() => s.pluck(520 + i * 70, .03), 300 + i * 260))],
+    [5400, 'b6', '﴿فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ﴾', 'الحبة الوحدة صارت سبع مية'],
+    [5200, '', 'هذا المال اللي تنفقه في سبيل الله', 'مهما كان قليل'],
+    [5400, 'b7', '﴿وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ﴾', 'وتزيد فوق السبع مية، على قدر حال المنفق ونيته', s => s.hum([262, 330, 392])],
+    [5800, '', 'بشرط: لا تنبش عليها بعدين', '﴿ثُمَّ لَا يُتْبِعُونَ مَا أَنْفَقُوا مَنًّا وَلَا أَذًى﴾'],
+  ],
+});
+
+// كمثل صفوان عليه تراب (البقرة ٢٦٤)
+const CHUNK = Array.from({ length: 14 }, (_, i) => { const x = 110 + i * 13; return `<path d="M${x} ${(258 - Math.sin(i / 13 * Math.PI) * 36).toFixed(0)} l12 -2 l2 9 l-13 2Z" style="--dx:${(i < 7 ? -1 : 1) * rnd(40, 110).toFixed(0)}px;--dy:${rnd(70, 140).toFixed(0)}px;animation-delay:${rnd(0, 1.2).toFixed(2)}s"/>`; }).join('');
+film('safwan-turab', {
+  bg: ['#5f6f80', '#a99b86'],
+  end: ['﴿فَمَثَلُهُ كَمَثَلِ صَفْوَانٍ عَلَيْهِ تُرَابٌ فَأَصَابَهُ وَابِلٌ فَتَرَكَهُ صَلْدًا لَا يَقْدِرُونَ عَلَىٰ شَيْءٍ مِمَّا كَسَبُوا﴾', 'البقرة ٢٦٤'],
+  still: '﴿فَأَصَابَهُ وَابِلٌ فَتَرَكَهُ صَلْدًا﴾',
+  svg: `${sky('fS', '#8aa0b4', '#d8c8a8')}<rect class="dim" width="400" height="500"/>
+    <path class="gr" d="M0 330 C 120 324, 280 336, 400 328 L400 500 L0 500Z"/>
+    <path class="rock" d="M70 330 C 70 268, 130 236, 200 234 C 276 232, 334 268, 334 330Z"/>
+    <path class="shine" d="M118 270 C 140 252, 176 244, 206 244"/>
+    <g class="soil"><path d="M104 262 C 130 238, 170 226, 204 226 C 246 226, 280 240, 300 262 C 270 250, 240 244, 204 244 C 168 244, 132 250, 104 262Z"/>${CHUNK}</g>
+    <g class="spr">${[130, 162, 200, 238, 270].map(x => `<path d="M${x} ${x < 150 || x > 250 ? 246 : 232} q-2 -10 -8 -12 q6 0 8 6 q2 -8 8 -9 q-6 4 -8 15" />`).join('')}</g>
+    <g class="rain">${rain(110, 10)}</g>`,
+  beats: [
+    [4200, '', 'صخرة ملسا صلبة… يسمونها الصفوان'],
+    [4200, 'b1', 'وفوقها طبقة تراب خفيفة'],
+    [4800, 'b2', 'اللي يشوفها يحسبها أرض تنبت', 'فيبذر فيها، ويستنى'],
+    [5600, '', 'كذا اللي ينفق ماله رياء الناس', 'الناس يشوفون صدقته ويمدحونه… وقلبه ما فيه إخلاص'],
+    [4400, 'b3', 'وجا وابل: مطر شديد', null, s => s.noise(true, 1500, .16)],
+    [4800, 'b4', 'وجرف التراب كله…'],
+    [5000, 'b5', '﴿فَتَرَكَهُ صَلْدًا﴾', 'صخرة ملسا، ما عليها شي', s => s.noise(false)],
+    [5400, '', '﴿لَا يَقْدِرُونَ عَلَىٰ شَيْءٍ مِمَّا كَسَبُوا﴾', 'يوم تنكشف الحقائق، يبان إن العمل ما له أصل'],
+    [6000, '', '﴿لَا تُبْطِلُوا صَدَقَاتِكُمْ بِالْمَنِّ وَالْأَذَىٰ﴾', 'والمنّ والأذى يسوون بصدقة المؤمن نفس الشي'],
+  ],
+});
+
+// كرماد اشتدت به الريح (إبراهيم ١٨)
+const ASH = Array.from({ length: 70 }, () => `<circle cx="${rnd(140, 260).toFixed(0)}" cy="${rnd(276, 312).toFixed(0)}" r="${rnd(1.2, 3.4).toFixed(1)}" style="--dx:${rnd(180, 420).toFixed(0)}px;--dy:${rnd(-260, -20).toFixed(0)}px;transition-delay:${rnd(0, 2.4).toFixed(2)}s"/>`).join('');
+film('ramad-asif', {
+  bg: ['#2a2230', '#6a4a3a'],
+  end: ['﴿مَثَلُ الَّذِينَ كَفَرُوا بِرَبِّهِمْ أَعْمَالُهُمْ كَرَمَادٍ اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ لَا يَقْدِرُونَ مِمَّا كَسَبُوا عَلَىٰ شَيْءٍ ذَٰلِكَ هُوَ الضَّلَالُ الْبَعِيدُ﴾', 'إبراهيم ١٨'],
+  still: '﴿كَرَمَادٍ اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ﴾',
+  svg: `${sky('rS', '#2a2230', '#6a4a3a')}<g class="stars">${stars(30, 200)}</g>
+    <path class="gr" d="M0 312 C 120 304, 280 318, 400 308 L400 500 L0 500Z"/>
+    <path class="heap" d="M118 314 C 148 282, 174 264, 200 262 C 228 264, 254 284, 284 314Z"/>
+    <g class="ash">${ASH}</g>
+    <g class="fl"><path fill="#ff7a1a" d="M200 300 C 172 290, 176 256, 190 238 C 192 256, 200 260, 204 248 C 208 236, 204 222, 211 210 C 228 238, 232 288, 200 300Z"/><path fill="#ffc94a" d="M200 300 C 184 292, 186 274, 195 262 C 197 273, 204 274, 206 265 C 216 278, 216 294, 200 300Z"/></g>
+    <g class="wood" stroke="#4a2e1a" stroke-width="5" stroke-linecap="round"><path d="M176 306 L224 292"/><path d="M178 292 L224 306"/></g>
+    <g class="lbl"><text x="96" y="210" style="--dx:300px;--dy:-120px">كرم</text><text x="200" y="168" style="--dx:260px;--dy:-160px">إطعام</text><text x="306" y="214" style="--dx:200px;--dy:-90px">فك أسرى</text></g>
+    <g class="wind">${Array.from({ length: 9 }, (_, i) => `<path d="M-120 ${70 + i * 30} q 60 -12 120 0 t 120 0" style="animation-delay:-${(i * .37).toFixed(2)}s"/>`).join('')}</g>`,
+  beats: [
+    [4200, 'b1', 'نار توقد سنين… كل ليلة حطب جديد', null, s => s.noise(true, 2600, .05)],
+    [4400, 'b2', 'والنار تخلّف وراها رماد', 'كوم يكبر مع الأيام'],
+    [5600, 'b3', 'كذا أعمال الكافر: كرم، وإطعام، وفك أسرى', 'أعمال كثيرة… بس ما انبنت على الإيمان'],
+    [4400, 'b4', 'وانطفت النار… وبقي الرماد', null, s => s.noise(false)],
+    [5400, 'b5', '﴿اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ﴾', null, (s, f, a) => a.later(() => s.noise(true, 420, .2), 200)],
+    [4800, 'b6', 'وطار الرماد كله… ما بقي منه شي'],
+    [5400, '', '﴿لَا يَقْدِرُونَ مِمَّا كَسَبُوا عَلَىٰ شَيْءٍ﴾', 'يطلبون ثوابها أحوج ما يكونون له… وما يلقونه'],
+    [5000, 'b7', '﴿ذَٰلِكَ هُوَ الضَّلَالُ الْبَعِيدُ﴾', null, s => s.noise(false)],
+  ],
+});
+
+// كسراب بقيعة (النور ٣٩)
+film('sarab-qia', {
+  bg: ['#f0c27a', '#d98a4a'],
+  end: ['﴿وَالَّذِينَ كَفَرُوا أَعْمَالُهُمْ كَسَرَابٍ بِقِيعَةٍ يَحْسَبُهُ الظَّمْآنُ مَاءً حَتَّىٰ إِذَا جَاءَهُ لَمْ يَجِدْهُ شَيْئًا وَوَجَدَ اللَّهَ عِنْدَهُ فَوَفَّاهُ حِسَابَهُ وَاللَّهُ سَرِيعُ الْحِسَابِ﴾', 'النور ٣٩'],
+  still: '﴿يَحْسَبُهُ الظَّمْآنُ مَاءً حَتَّىٰ إِذَا جَاءَهُ لَمْ يَجِدْهُ شَيْئًا﴾',
+  svg: `${sky('qS', '#f7d79a', '#f0a860')}<circle class="sun" cx="300" cy="80" r="46"/><rect class="dim" width="400" height="500"/>
+    <path class="gr" d="M0 262 L400 262 L400 500 L0 500Z"/><path class="hz" d="M0 262 L400 262"/>
+    <g class="mir"><ellipse cx="110" cy="266" rx="90" ry="9"/><ellipse cx="150" cy="274" rx="64" ry="5"/><ellipse cx="80" cy="272" rx="44" ry="4"/><ellipse cx="120" cy="257" rx="50" ry="3"/></g>
+    <g class="crk"><path d="M60 270 l18 6 l10 -4 l16 8 M96 280 l-6 10 M120 268 l14 10 l20 -2 l8 8 M150 286 l-8 6"/></g>
+    <g class="trv" fill="#3a2414">${man(0, 0, .9)}</g>`,
+  beats: [
+    [4200, 'b1', 'أرض قفر… ما فيها شجر ولا ظل', '﴿بِقِيعَةٍ﴾'],
+    [4200, 'b2', 'والشمس حامية، والعطش اشتد'],
+    [4600, 'b3', 'ومن بعيد… يلمع شي كأنه ماي', null, s => { s.pluck(1500, .02); s.pluck(1900, .015); }],
+    [5000, 'b4', '﴿يَحْسَبُهُ الظَّمْآنُ مَاءً﴾', 'ويمشي له بكل أمله'],
+    [4600, 'b5', 'يمشي… ويمشي'],
+    [5200, 'b6', '﴿حَتَّىٰ إِذَا جَاءَهُ لَمْ يَجِدْهُ شَيْئًا﴾'],
+    [5600, '', 'كذا أعمال الكافر: يحسبها تنفعه', 'ويوم يكون أحوج ما يكون لها، يلقاها ما لها حقيقة'],
+    [5800, 'b7', '﴿وَوَجَدَ اللَّهَ عِنْدَهُ فَوَفَّاهُ حِسَابَهُ﴾', 'بدل الماي اللي يرجوه… لقى الحساب'],
+    [4600, '', '﴿وَاللَّهُ سَرِيعُ الْحِسَابِ﴾'],
+  ],
+});
+
+// مثل نوره كمشكاة (النور ٣٥)
+film('nur-mishkat', {
+  bg: ['#14121c', '#2a2230'],
+  end: ['﴿اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ الْمِصْبَاحُ فِي زُجَاجَةٍ الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ … نُورٌ عَلَىٰ نُورٍ يَهْدِي اللَّهُ لِنُورِهِ مَنْ يَشَاءُ﴾', 'النور ٣٥'],
+  still: '﴿نُورٌ عَلَىٰ نُورٍ﴾',
+  svg: `${sky('mS', '#16131e', '#2c2433')}
+    <defs><radialGradient id="mG" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff1c4" stop-opacity=".95"/><stop offset=".4" stop-color="#ffd27a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="mO" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#f4d36a" stop-opacity=".9"/><stop offset="1" stop-color="#c79a2a" stop-opacity=".2"/></radialGradient></defs>
+    <g class="niche"><rect x="0" y="0" width="400" height="340" class="wall"/><g class="bricks">${Array.from({ length: 9 }, (_, r) => `<path d="M0 ${r * 38 + 18} H400"/>${Array.from({ length: 6 }, (_, c) => `<path d="M${c * 72 + (r % 2) * 36} ${r * 38 + 18} v38"/>`).join('')}`).join('')}</g>
+      <rect x="120" y="52" width="160" height="196" rx="6" class="hole"/>
+      <circle class="g1" cx="200" cy="160" r="150" fill="url(#mG)"/><circle class="g2" cx="200" cy="160" r="230" fill="url(#mG)"/>
+      <path class="lamp" d="M168 226 C 170 240, 230 240, 232 226 L 226 220 L 174 220Z"/>
+      <ellipse class="oil" cx="200" cy="214" rx="20" ry="9" fill="url(#mO)"/>
+      <circle class="glass" cx="200" cy="168" r="44"/><path class="glint" d="M176 150 C 180 136, 192 130, 204 130"/>
+      <path class="wick" d="M200 214 L200 194"/>
+      <g class="fl"><path fill="#ffb347" d="M200 196 C 190 190, 192 176, 199 164 C 202 174, 210 180, 200 196Z"/><path fill="#fff3c8" d="M200 196 C 196 192, 197 184, 200 178 C 203 184, 204 192, 200 196Z"/></g>
+      <g class="spark"><path d="M200 112 v-14 M200 224 v14 M146 168 h-14 M254 168 h14 M162 130 l-10 -10 M238 130 l10 -10"/></g></g>
+    <g class="olv"><path d="M0 330 C 120 290, 280 290, 400 330 L400 500 L0 500Z" fill="#4a5a34"/>
+      <path d="M200 312 C 196 280, 206 262, 200 236" stroke="#5a4028" stroke-width="7" fill="none"/>
+      <g fill="#7f9a58">${[[200, 214, 46], [170, 230, 30], [232, 228, 32], [186, 196, 28], [218, 198, 28]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>
+      <g fill="#2f3a22">${Array.from({ length: 14 }, () => `<circle cx="${rnd(160, 240).toFixed(0)}" cy="${rnd(190, 240).toFixed(0)}" r="2.6"/>`).join('')}</g>
+      <g class="arc"><circle class="sun" cx="0" cy="0" r="16"/></g></g>`,
+  beats: [
+    [4400, 'b1', 'طاقة صغيرة في جدار… المشكاة', '﴿كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ﴾'],
+    [4400, 'b2', '﴿الْمِصْبَاحُ فِي زُجَاجَةٍ﴾', 'زجاجة صافية، ما فيها كدر'],
+    [4800, 'b3', '﴿الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ﴾', null, s => { s.pluck(1760, .02); s.pluck(2350, .015); }],
+    [6000, 'b4', 'وزيته من زيتونة… ﴿لَا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ﴾', 'مكشوفة للشمس من طلوعها لين غروبها'],
+    [5000, 'b5', '﴿يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ﴾', 'زيت صافي، كأنه يضوي من نفسه'],
+    [4400, 'b6', 'ولمسته النار…', null, s => s.pluck(880, .04)],
+    [5400, 'b7', '﴿نُورٌ عَلَىٰ نُورٍ﴾', null, s => s.hum([220, 277, 330])],
+    [6000, '', 'هذا قلب المؤمن: فطرة صافية، وجاها نور الوحي', 'اجتمع النوران في قلب واحد'],
+    [5000, '', '﴿يَهْدِي اللَّهُ لِنُورِهِ مَنْ يَشَاءُ﴾'],
+  ],
+});
+
+// كلمة طيبة كشجرة طيبة (إبراهيم ٢٤-٢٥)
+const FROND = a => `<path d="M0 0 C 30 -10, 60 -4, 86 18 C 60 6, 30 2, 0 4Z" transform="rotate(${a})"/>`;
+film('m14-24', {
+  bg: ['#9fc6d9', '#e9d6a8'],
+  end: ['﴿أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ تُؤْتِي أُكُلَهَا كُلَّ حِينٍ بِإِذْنِ رَبِّهَا﴾', 'إبراهيم ٢٤-٢٥'],
+  still: '﴿أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ﴾',
+  svg: `${sky('pS', '#a9d0e2', '#f1e2b8')}<rect class="nite" width="400" height="500"/>
+    <path class="gr" d="M0 300 L400 300 L400 500 L0 500Z"/><path class="grl" d="M0 300 H400"/>
+    <g class="roots">${['M200 300 C 196 340, 180 370, 150 400', 'M200 300 C 204 350, 226 380, 260 410', 'M200 300 C 200 360, 196 410, 200 470', 'M200 300 C 190 330, 150 340, 110 352', 'M200 300 C 212 330, 252 336, 292 348', 'M150 400 C 140 420, 120 430, 100 440', 'M260 410 C 274 430, 296 440, 318 446'].map(d => `<path d="${d}"/>`).join('')}</g>
+    <path class="trunk" d="M200 300 C 198 240, 204 170, 200 96"/>
+    <g class="rings">${Array.from({ length: 12 }, (_, i) => `<path d="M193 ${290 - i * 16} q7 -5 14 0"/>`).join('')}</g>
+    <g transform="translate(200,98)"><g class="crown"><g transform="scale(1,1)">${[-50, -20, 10, 40, 70, 110, 140, 170, 200, 230].map(FROND).join('')}</g></g></g>
+    <g class="dates">${[[186, 112], [214, 112], [180, 118], [220, 118], [192, 118], [208, 118]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4"/>`).join('')}</g>
+    <g class="wind">${Array.from({ length: 7 }, (_, i) => `<path d="M-120 ${60 + i * 34} q 60 -12 120 0 t 120 0" style="animation-delay:-${(i * .41).toFixed(2)}s"/>`).join('')}</g>`,
+  beats: [
+    [4600, 'b1', '﴿أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا﴾', 'كلمة طيبة… كأنها شجرة طيبة'],
+    [5000, 'b2', '﴿أَصْلُهَا ثَابِتٌ﴾', 'عروقها ضاربة في الأرض'],
+    [5000, 'b3', '﴿وَفَرْعُهَا فِي السَّمَاءِ﴾', null, s => s.pluck(660, .03)],
+    [5400, 'b4', 'نخلة… وهي «لا إله إلا الله» في قلب المؤمن', 'راسخة فيه بعلم ويقين وإخلاص'],
+    [5600, 'b5', '﴿تُؤْتِي أُكُلَهَا كُلَّ حِينٍ﴾', 'وعمله الصالح يصعد، وخيره ما ينقطع'],
+    [4800, 'b6', 'وتجي الريح… وتهزها', null, s => s.noise(true, 500, .14)],
+    [4800, 'b7', 'وتبقى واقفة', 'ثبات المؤمن في كل أحواله', s => s.noise(false)],
+    [5600, '', '﴿وَيَضْرِبُ اللَّهُ الْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ﴾', null, s => s.hum([196, 247, 294])],
+  ],
+});
+
+// مثل الحياة الدنيا كماء (الكهف ٤٥-٤٦)
+const BLADES = Array.from({ length: 46 }, (_, i) => { let r; const x = 20 + i * 8 + rnd(-3, 3), h = rnd(30, 70), c = rnd(-8, 8); return `<path d="M${x.toFixed(0)} 322 q ${c.toFixed(0)} ${(-h / 2).toFixed(0)} ${(c * 1.6).toFixed(0)} ${(-h).toFixed(0)}" style="--dx:${rnd(220, 480).toFixed(0)}px;--dy:${rnd(-220, -40).toFixed(0)}px;--r:${rnd(-200, 200).toFixed(0)}deg;transition-delay:${(i * .02).toFixed(2)}s,0s,${r = rnd(0, 1.4).toFixed(2)}s,${r}s"/>`; }).join('');
+const FLOWERS = Array.from({ length: 12 }, () => `<circle cx="${rnd(30, 380).toFixed(0)}" cy="${rnd(262, 300).toFixed(0)}" r="${rnd(3, 5).toFixed(1)}" style="--dx:${rnd(220, 460).toFixed(0)}px;--dy:${rnd(-200, -40).toFixed(0)}px"/>`).join('');
+film('m18-45', {
+  bg: ['#a8c8d8', '#c9b98a'],
+  end: ['﴿وَاضْرِبْ لَهُمْ مَثَلَ الْحَيَاةِ الدُّنْيَا كَمَاءٍ أَنْزَلْنَاهُ مِنَ السَّمَاءِ فَاخْتَلَطَ بِهِ نَبَاتُ الْأَرْضِ فَأَصْبَحَ هَشِيمًا تَذْرُوهُ الرِّيَاحُ وَكَانَ اللَّهُ عَلَىٰ كُلِّ شَيْءٍ مُقْتَدِرًا﴾', 'الكهف ٤٥'],
+  still: '﴿فَأَصْبَحَ هَشِيمًا تَذْرُوهُ الرِّيَاحُ﴾',
+  svg: `${sky('dS', '#b4d2e0', '#e9dcb4')}<rect class="dry" width="400" height="500"/>
+    <g class="cloud"><ellipse cx="150" cy="50" rx="110" ry="36"/><ellipse cx="260" cy="40" rx="120" ry="40"/></g>
+    <g class="rain">${rain(50, 4)}</g>
+    <path class="gr" d="M0 320 C 120 314, 280 326, 400 318 L400 500 L0 500Z"/>
+    <g class="pl">${BLADES}</g><g class="flw">${FLOWERS}</g>
+    <g class="baq">${[[90, 300], [160, 290], [230, 304], [300, 292], [350, 306]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="4" style="--i:${i}"/>`).join('')}</g>
+    <g class="wind">${Array.from({ length: 8 }, (_, i) => `<path d="M-120 ${90 + i * 28} q 60 -12 120 0 t 120 0" style="animation-delay:-${(i * .33).toFixed(2)}s"/>`).join('')}</g>`,
+  beats: [
+    [4200, 'b1', 'ماي ينزل من السما', null, s => s.noise(true, 1800, .09)],
+    [4800, 'b2', '﴿فَاخْتَلَطَ بِهِ نَبَاتُ الْأَرْضِ﴾', 'ويخضرّ كل شي، ويلتف بعضه على بعض', s => s.noise(false)],
+    [5000, 'b3', 'كذا الدنيا لما تقبل عليك', 'شباب، ومال، وأولاد'],
+    [4800, 'b4', '﴿فَأَصْبَحَ هَشِيمًا﴾', 'يبس… وتكسّر'],
+    [5000, 'b5', '﴿تَذْرُوهُ الرِّيَاحُ﴾', null, s => s.noise(true, 480, .18)],
+    [5200, 'b6', 'وما بقي له أثر', 'وصاحب الجنتين كان يقول: ﴿مَا أَظُنُّ أَنْ تَبِيدَ هَٰذِهِ أَبَدًا﴾', s => s.noise(false)],
+    [5000, 'b7', 'بس فيه شي ما تشيله الريح…'],
+    [6000, 'b8', '﴿وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِنْدَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا﴾', null, s => s.hum([262, 330, 392])],
+  ],
+});
+
+// لن يخلقوا ذبابا (الحج ٧٣-٧٤)
+film('dhubab', {
+  bg: ['#3a3446', '#8a7a6a'],
+  end: ['﴿يَا أَيُّهَا النَّاسُ ضُرِبَ مَثَلٌ فَاسْتَمِعُوا لَهُ إِنَّ الَّذِينَ تَدْعُونَ مِنْ دُونِ اللَّهِ لَنْ يَخْلُقُوا ذُبَابًا وَلَوِ اجْتَمَعُوا لَهُ وَإِنْ يَسْلُبْهُمُ الذُّبَابُ شَيْئًا لَا يَسْتَنْقِذُوهُ مِنْهُ ضَعُفَ الطَّالِبُ وَالْمَطْلُوبُ﴾', 'الحج ٧٣'],
+  still: '﴿ضَعُفَ الطَّالِبُ وَالْمَطْلُوبُ﴾',
+  svg: `${sky('bS', '#3a3446', '#7a6c62')}<rect class="dim" width="400" height="500"/>
+    <path class="gr" d="M0 318 L400 318 L400 500 L0 500Z"/>
+    <g class="ido">${[[60, 60, 92], [118, 48, 120], [200, 56, 140], [282, 48, 116], [340, 58, 88]].map(([x, w, h], i) => `<g class="i" style="--x:${((200 - x) * .22).toFixed(0)}px;--i:${i}"><rect x="${x - w / 2}" y="${318 - h}" width="${w}" height="${h}" rx="${i % 2 ? 22 : 6}"/><rect x="${x - w / 2 - 6}" y="${318 - 12}" width="${w + 12}" height="12" rx="2"/></g>`).join('')}</g>
+    <ellipse class="tib" cx="200" cy="214" rx="11" ry="7"/>
+    <g class="out"><ellipse cx="200" cy="120" rx="10" ry="15"/><ellipse cx="186" cy="106" rx="12" ry="7"/><ellipse cx="214" cy="106" rx="12" ry="7"/><circle cx="200" cy="100" r="7"/></g>
+    <g class="flyA"><g class="fly"><ellipse class="w" cx="-6" cy="-6" rx="7" ry="4"/><ellipse class="w" cx="6" cy="-6" rx="7" ry="4"/><ellipse cx="0" cy="0" rx="4" ry="6.5"/><circle cx="0" cy="-7" r="3"/></g></g>`,
+  beats: [
+    [4200, '', 'ذبابة… من أصغر وأحقر شي تشوفه حولك', null, s => s.buzz(true)],
+    [4800, 'b1', '﴿يَا أَيُّهَا النَّاسُ ضُرِبَ مَثَلٌ فَاسْتَمِعُوا لَهُ﴾', null, s => s.buzz(false)],
+    [5400, 'b2', 'كل ما يُعبد من دون الله… لو اجتمعوا كلهم', 'على خلق ذبابة وحدة'],
+    [4800, 'b3', '﴿لَنْ يَخْلُقُوا ذُبَابًا وَلَوِ اجْتَمَعُوا لَهُ﴾'],
+    [5200, 'b4', 'وأكثر من كذا: الذبابة تنزل على طيبهم وتاخذ منه', null, s => s.buzz(true)],
+    [5000, 'b5', '﴿وَإِنْ يَسْلُبْهُمُ الذُّبَابُ شَيْئًا لَا يَسْتَنْقِذُوهُ مِنْهُ﴾'],
+    [5400, 'b6', '﴿ضَعُفَ الطَّالِبُ وَالْمَطْلُوبُ﴾', 'العابد والمعبود، والسالب والمسلوب… كلهم ضعاف', s => s.buzz(false)],
+    [5800, 'b7', '﴿مَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ إِنَّ اللَّهَ لَقَوِيٌّ عَزِيزٌ﴾', null, s => s.hum([196, 247, 294])],
+  ],
+});
+
+// كمثل الحمار يحمل أسفارا (الجمعة ٥)
+film('himar-asfar', {
+  bg: ['#e2c08e', '#8a6a4a'],
+  end: ['﴿مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا بِئْسَ مَثَلُ الْقَوْمِ الَّذِينَ كَذَّبُوا بِآيَاتِ اللَّهِ وَاللَّهُ لَا يَهْدِي الْقَوْمَ الظَّالِمِينَ﴾', 'الجمعة ٥'],
+  still: '﴿كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا﴾',
+  svg: `${sky('aS', '#f0d6a6', '#d9a56a')}<circle class="sun" cx="80" cy="90" r="30"/>
+    <path class="gr" d="M0 320 L400 320 L400 500 L0 500Z"/><g class="road">${Array.from({ length: 8 }, (_, i) => `<path d="M${i * 60} 352 h30"/>`).join('')}</g>
+    <g class="don"><g class="bob">
+      <g class="legs"><path class="l1" d="M162 268 L158 318"/><path class="l2" d="M176 270 L180 318"/><path class="l1" d="M232 270 L236 318"/><path class="l2" d="M246 268 L242 318"/></g>
+      <path class="body" d="M150 250 C 150 226, 180 220, 210 222 C 238 222, 258 228, 258 252 C 258 272, 230 276, 204 276 C 176 276, 150 274, 150 250Z"/>
+      <path class="body" d="M246 236 C 258 214, 268 196, 276 186 L 292 194 C 286 208, 276 228, 262 248Z"/>
+      <path class="body" d="M276 186 C 284 178, 300 180, 314 194 C 318 202, 312 208, 304 206 L 288 200Z"/>
+      <path class="body" d="M282 184 L 280 158 L 288 182Z M290 184 L 294 160 L 296 186Z"/>
+      <path class="tail" d="M150 244 C 140 252, 138 266, 140 278"/>
+      <g class="books">${[[0, '#7a3a2a'], [1, '#2a4a6a'], [2, '#5a6a2a'], [3, '#6a2a4a'], [4, '#8a6a2a']].map(([i, c]) => `<rect class="bk" x="${176 + (i % 2) * 6}" y="${208 - i * 13}" width="${66 - (i % 2) * 8}" height="12" rx="2" fill="${c}" style="--i:${i}"/>`).join('')}</g>
+      <g class="open"><path d="M180 100 L208 106 L208 136 L180 130Z"/><path d="M236 100 L208 106 L208 136 L236 130Z"/>${[112, 118, 124].map(y => `<path class="ln" d="M184 ${y - 2} L204 ${y + 3} M212 ${y + 3} L232 ${y - 2}"/>`).join('')}</g>
+    </g></g>`,
+  beats: [
+    [4200, 'b1', 'حمار يمشي في طريق طويل'],
+    [5000, 'b2', 'وعلى ظهره كتب… كتاب فوق كتاب', '﴿يَحْمِلُ أَسْفَارًا﴾', (s, f, a) => [0, 1, 2, 3, 4].forEach(i => a.later(() => s.pluck(330 + i * 40, .03), 300 + i * 420))],
+    [4600, 'b3', 'يتعب في حملها، ويقطع فيها المسافات'],
+    [5400, 'b4', 'فيها علم ونور… وهو ما يدري وش فيها', null, s => s.pluck(1320, .025)],
+    [5800, '', '﴿مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا﴾', 'حفظوها وقروها… وما عملوا بها'],
+    [5600, 'b5', 'وكذا كل من عنده كتاب الله وما ينتفع فيه', 'يحفظ ويقرأ ويتعب… وما يتدبر ولا يعمل'],
+    [5400, 'b6', '﴿بِئْسَ مَثَلُ الْقَوْمِ الَّذِينَ كَذَّبُوا بِآيَاتِ اللَّهِ﴾'],
+  ],
+});
 
 // The chip on a surah's story: «أمثال السورة · ٣» when the surah holds parables the section explains.
 const hubRow = (EXTRA.hub || []).find(x => x.id === S_ID);

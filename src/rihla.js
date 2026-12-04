@@ -385,8 +385,10 @@ function home(el, needEl) {
   }
   const opts = [
     [td ? '#tadabbur/d/' + td.n : '#tadabbur', I.clock, 'عندي ٥ دقايق', 'آية وفكرة وتمشي', 40],
-    ['#jalsa/s', I.book, 'أبي أفهم سورة', 'جلسة ١٠ دقايق تقريبًا', 200],
-    ['#jalsa/m', I.heart, 'صدري ضايق', 'آيات تطمّن القلب', 330],
+    // «أبي أفهم سورة» opens the library (pick any surah and read its story); «صدري ضايق» opens that very feeling in
+    // «آية لموقفك» (two minutes, and it starts from how the visitor feels), or the old session when that section is closed.
+    ['#library', I.book, 'أبي أفهم سورة', 'اختر سورة واقرأ قصتها', 200],
+    [typeof PLATFORM !== 'undefined' && PLATFORM.blocked('mawqif') ? '#jalsa/m' : '#mawqif/e/dhiq-sadr', I.heart, 'صدري ضايق', 'آيات تطمّن القلب', 330],
     ['#jalsa/n', I.spark, 'أبي أتعلّم شي جديد', 'لطيفة تفتح لك آية', 270],
   ];
   let n = `<section class="rh-need"><h2>وش تحتاج اليوم؟</h2><p>اختر وحدة، وحنا نرتّب لك الباقي.</p>

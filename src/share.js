@@ -210,11 +210,12 @@ async function prepare(spec) {
   } else if (s.verse) { s.verseLines = [s.verse]; s.ref = s.ref || ''; }
   return s;
 }
-const toBlob = c => new Promise(r => c.toBlob(r, 'image/png'));
+// JPEG: a painted card is a third of its PNG size, so several go out in one share without the app choking on them.
+const toBlob = c => new Promise(r => c.toBlob(r, 'image/jpeg', 0.92));
 async function files(specs, fmt) {
   const out = [];
   let i = 0;
-  for (const sp of specs) { i++; const c = await render(await prepare(sp), fmt); out.push(new File([await toBlob(c)], `qisas-${i}.png`, { type: 'image/png' })); }
+  for (const sp of specs) { i++; const c = await render(await prepare(sp), fmt); out.push(new File([await toBlob(c)], `qisas-${i}.jpg`, { type: 'image/jpeg' })); }
   return out;
 }
 async function deliver(specs, fmt, how) {
@@ -224,10 +225,13 @@ async function deliver(specs, fmt, how) {
     const fs = await files(specs, fmt);
     if (how !== 'save' && navigator.canShare && navigator.canShare({ files: fs })) {
       busy(false);
-      try { await navigator.share({ files: fs }); } catch (e) { if (e && e.name !== 'AbortError') cfg.toast('ما انفتحت المشاركة. جرّب «احفظ بالصور».'); }
+      let ok = true;
+      try { await navigator.share({ files: fs }); } catch (e) { ok = false; if (e && e.name !== 'AbortError') cfg.toast('ما انفتحت المشاركة. جرّب «احفظ بالصور».'); }
+      if (ok && cfg.onShare) cfg.onShare();
       return;
     }
     for (const f of fs) { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 8000); await new Promise(r => setTimeout(r, 250)); }
+    if (cfg.onShare) cfg.onShare();
     cfg.toast(how === 'save' ? msg + ' ونزلت عندك' : msg + ' ونزلت عندك، انشرها من الصور');
   } catch (e) { cfg.toast('ما قدرنا نجهز الصورة. جرّب مرة ثانية.'); }
   busy(false);
@@ -351,9 +355,9 @@ function drawSeries() {
     <div class="sh-chips"><button class="sh-chip" type="button" data-sfmt="st" aria-pressed="${S.fmt === 'st'}">ستوريات ورا بعض<small>سناب · تيك توك · انستغرام · واتساب</small></button><button class="sh-chip" type="button" data-sfmt="po" aria-pressed="${S.fmt === 'po'}">بوست كاروسيل<small>انستغرام، تسحب يمين</small></button></div>
     <div class="sh-acts">
       <button class="btn primary" type="button" data-act="share-series"${on.length ? '' : ' disabled'}>${ICO}انشر الـ${AR(on.length)} مرة وحدة</button>
-      <button class="btn ghost" type="button" data-act="add-series"${on.length ? '' : ' disabled'}>أضفها لمجموعتي</button>
-      <button class="btn ghost" type="button" data-act="save-series"${on.length ? '' : ' disabled'}>احفظها بالصور</button>
       ${S.plain ? '<button class="btn ghost" type="button" data-act="link">انسخ رابط القصة</button>' : ''}
+      <button class="btn ghost" type="button" data-act="save-series"${on.length ? '' : ' disabled'}>احفظها بالصور</button>
+      <button class="btn ghost" type="button" data-act="add-series"${on.length ? '' : ' disabled'}>أضفها لمجموعتي</button>
     </div>`);
   thumbs(seriesSpecs(true), 'sf', S.fmt);
 }
@@ -389,7 +393,8 @@ async function onClick(e) {
     case 'share-series': deliver(seriesSpecs(), series.fmt, 'share'); break;
     case 'save-series': deliver(seriesSpecs(), series.fmt, 'save'); break;
     case 'add-series': { let n = 0; for (const f of seriesSpecs()) if (add(f)) n++; cfg.toast(n ? `انضافت ${AR(n)} بطاقات لمجموعتك` : 'موجودة في مجموعتك'); break; }
-    case 'link': { const p = series.plain; try { if (navigator.share) await navigator.share(p); else { await navigator.clipboard.writeText(p.url); cfg.toast('انتسخ الرابط'); } } catch (err) {} break; }
+    // the pictures carry no address, so the story's link goes with them: this one copies it, ready to paste under the pictures
+    case 'link': { const p = series.plain; try { await navigator.clipboard.writeText(p.url); cfg.toast('انتسخ الرابط'); if (cfg.onLink) cfg.onLink(); } catch (err) { cfg.toast(p.url); } break; }
   }
 }
 
