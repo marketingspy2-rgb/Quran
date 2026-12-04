@@ -41,6 +41,9 @@
   background:radial-gradient(circle at 20% 15%,hsl(calc(var(--h) + 30) 90% 70% / .9),transparent 55%),linear-gradient(160deg,hsl(var(--h) 75% 55%),hsl(calc(var(--h) - 25) 70% 45%))}
 .k-back{position:absolute;top:calc(env(safe-area-inset-top) + 14px);right:14px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.25);color:#fff}
 .k-back svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+/* the corner's own home has no coloured cover: there the way back is a plain link above the greeting */
+.k-top-in .k-back{position:static;display:inline-flex;align-items:center;gap:4px;width:auto;height:auto;min-height:44px;border-radius:0;background:none;color:var(--k-soft);opacity:1}
+.k-top-in .k-back svg{width:18px;height:18px}
 .k-cover-pic{display:block;font-size:46px;letter-spacing:8px;line-height:1.2;margin-bottom:6px}
 .k-cover-pic{animation:k-bob 3.2s ease-in-out infinite}
 @keyframes k-bob{50%{transform:translateY(-6px)}}

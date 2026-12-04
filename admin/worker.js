@@ -8,6 +8,7 @@
 // و /api/messages (رسائل صفحة «تواصل معنا»: مفاتيح msg:). كلها بعد الدخول، والكتابة تحتاج الترويسة X-Qisas-Control.
 // النسخ الاحتياطية: قبل كل حفظة تنحفظ الإعدادات اللي كانت قبلها في "site-history" (آخر ٣٠)، و GET /api/history يعرضها،
 // و POST /api/restore يرجّع وحدة منها (ويحفظ اللي قبله بعد، فالرجوع نفسه يتراجع عنه).
+// الأرقام: GET /api/stats?days=N يقرأ جدول العدّ المجهول (counts) اللي يكتبه التطبيق (worker/count.js)، من قاعدة D1 نفسها (الربط: DB).
 // المصدر في مستودع التطبيق: admin/worker.js و admin/control.html (مع اختبارات test/admin.test.mjs).
 const COOKIE = 'qa_session';
 const enc = new TextEncoder();
@@ -218,6 +219,31 @@ form{margin:8px 0 0}button{font:inherit;font-size:13px;border:1px solid var(--li
 <body><main><p><a href="/">← لوحة المتابعة</a></p><h1>رسائل الزوار (${total})</h1><p class="lead">اللي وصل من صفحة «تواصل معنا» في التطبيق. الأحدث أول، وكل رسالة تنمسح تلقائيًا بعد سنة. القائمة حية، والرسالة الجديدة ممكن تتأخر دقيقة قبل ما تطلع.</p>${rows || '<p class="lead">ما وصلت رسائل للحين.</p>'}</main></body></html>`,
     { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', ...SEC } });
 }
+// «الأرقام»: the anonymous count the app keeps (worker/count.js writes it: one row per day, edition, event and key).
+// daily: every event by day, with a story's reads and finishes added up under one key; stories: the same two by story.
+// Days are Riyadh days, as the app files them. Nothing in the table belongs to a visitor, so there is nothing to hide.
+export async function stats(env, days) {
+  const n = Math.min(400, Math.max(1, parseInt(days, 10) || 30));
+  const day = t => new Date(t + 3 * 3600e3).toISOString().slice(0, 10);
+  const to = day(Date.now()), from = day(Date.now() - (n - 1) * 864e5);
+  const out = { ok: true, days: n, from, to, daily: [], stories: [], titles: {} };
+  if (!env.DB) return { ...out, ok: false, why: 'no-db' };
+  try {
+    const [d, s] = await Promise.all([
+      env.DB.prepare("SELECT day, lang, ev, CASE WHEN ev IN ('read','done') THEN '' ELSE k END AS k, SUM(n) AS n FROM counts WHERE day >= ? GROUP BY day, lang, ev, CASE WHEN ev IN ('read','done') THEN '' ELSE k END ORDER BY day").bind(from).all(),
+      env.DB.prepare("SELECT lang, ev, k, SUM(n) AS n FROM counts WHERE day >= ? AND ev IN ('read','done') GROUP BY lang, ev, k").bind(from).all(),
+    ]);
+    out.daily = d.results || []; out.stories = s.results || [];
+  } catch (e) {
+    // the app makes the table the first time it counts something: before that there is simply nothing yet
+    if (!/no such table/i.test(String(e && e.message || e))) return { ...out, ok: false, why: 'db' };
+  }
+  if (out.stories.length && env.APP) {
+    const info = await env.APP.get('f:og.json', 'json').catch(() => null);
+    for (const r of out.stories) { const e = info && info.stories && info.stories[r.k]; if (e) out.titles[r.k] = e.t; }
+  }
+  return out;
+}
 async function controlApi(req, env, url) {
   if (!env.APP) return jsonRes({ error: 'no-app' }, 500);
   const p = url.pathname, m = req.method;
@@ -244,6 +270,7 @@ async function controlApi(req, env, url) {
     await env.APP.put('site-admin', JSON.stringify(admin));
     return jsonRes({ ok: true, site, admin });
   }
+  if (p === '/api/stats' && m === 'GET') return jsonRes(await stats(env, url.searchParams.get('days')));
   if (p === '/api/history' && m === 'GET') {
     const h = (await env.APP.get(HIST, 'json')) || [];
     return jsonRes({ list: h.map(e => ({ id: e.id, at: e.at, what: e.what, sum: summary(e.site) })), keep: KEEP });

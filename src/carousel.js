@@ -613,6 +613,7 @@ async function saveZip() {
   const all = S.nParts > 1 ? S.blobs.flatMap((_, k) => filesOf(k).map(f => new File([f], `${T.part}-${k + 1}/${f.name}`.replace(/^[^/]*\//, `part-${k + 1}/`), { type: f.type }))) : filesOf(0);
   download(await zip(all), slug(S.P.titleText) + '.zip');
   toast(T.saved);
+  if (cfg.onSave) cfg.onSave();
 }
 async function onClick(e) {
   const b = e.target.closest('button'); if (!b || b.disabled) return;
@@ -624,7 +625,7 @@ async function onClick(e) {
   if (d.ca === 'save') {
     const fs = filesOf(S.part);
     if (navigator.canShare && navigator.canShare({ files: fs })) {
-      try { await navigator.share({ files: fs }); return; }
+      try { await navigator.share({ files: fs }); if (cfg.onSave) cfg.onSave(); return; }
       catch (er) { if (er && er.name === 'AbortError') return; toast(T.shareFail); }
     }
     return saveZip();
