@@ -160,8 +160,8 @@
 "  openSheet(`<p class=\"sh-k\">A ready series from the story</p><h2 class=\"sh-h\" id=\"shH\">${esc(clean(title))}</h2>\n    <p class=\"sh-sub\">${n} cards in order, from the story itself. Drop the ones you don't want and post the rest in one go.</p>\n    <div class=\"sh-strip\">${S.frames.map((f, i) => `<div class=\"sh-fr${S.off.has(i) ? ' off' : ''}\"><span class=\"sh-ord\">${i + 1}</span><div class=\"sh-th\" data-sf=\"${i}\"></div><button class=\"sh-inc\" type=\"button\" data-inc=\"${i}\" aria-pressed=\"${!S.off.has(i)}\">${S.off.has(i) ? 'Put back' : '✓ In'}</button></div>`).join('')}</div>\n    <div class=\"sh-lbl\"><span>Where will you post them?</span></div>\n    <div class=\"sh-chips\"><button class=\"sh-chip\" type=\"button\" data-sfmt=\"st\" aria-pressed=\"${S.fmt === 'st'}\">Stories, one after another<small>Snapchat · TikTok · Instagram · WhatsApp</small></button><button class=\"sh-chip\" type=\"button\" data-sfmt=\"po\" aria-pressed=\"${S.fmt === 'po'}\">Carousel post<small>Instagram, swipe through</small></button></div>"
 ],
 [
-"      <button class=\"btn primary\" type=\"button\" data-act=\"share-series\"${on.length ? '' : ' disabled'}>${ICO}انشر الـ${AR(on.length)} مرة وحدة</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add-series\"${on.length ? '' : ' disabled'}>أضفها لمجموعتي</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-series\"${on.length ? '' : ' disabled'}>احفظها بالصور</button>\n      ${S.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"link\">انسخ رابط القصة</button>' : ''}",
-"      <button class=\"btn primary\" type=\"button\" data-act=\"share-series\"${on.length ? '' : ' disabled'}>${ICO}${on.length === 1 ? 'Post it' : `Post all ${on.length} in one go`}</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add-series\"${on.length ? '' : ' disabled'}>Add to my collection</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-series\"${on.length ? '' : ' disabled'}>Save to photos</button>\n      ${S.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"link\">Copy the story link</button>' : ''}"
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share-series\"${on.length ? '' : ' disabled'}>${ICO}انشر الـ${AR(on.length)} مرة وحدة</button>\n      ${S.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"link\">انسخ رابط القصة</button>' : ''}\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-series\"${on.length ? '' : ' disabled'}>احفظها بالصور</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add-series\"${on.length ? '' : ' disabled'}>أضفها لمجموعتي</button>",
+"      <button class=\"btn primary\" type=\"button\" data-act=\"share-series\"${on.length ? '' : ' disabled'}>${ICO}${on.length === 1 ? 'Post it' : `Post all ${on.length} in one go`}</button>\n      ${S.plain ? '<button class=\"btn ghost\" type=\"button\" data-act=\"link\">Copy the story link</button>' : ''}\n      <button class=\"btn ghost\" type=\"button\" data-act=\"save-series\"${on.length ? '' : ' disabled'}>Save to photos</button>\n      <button class=\"btn ghost\" type=\"button\" data-act=\"add-series\"${on.length ? '' : ' disabled'}>Add to my collection</button>"
 ],
 [
 "  if (st.coll.length >= MAX) { cfg.toast(`المجموعة فيها ${AR(MAX)}، شارك أو شيل منها أول`); return false; }",
@@ -176,8 +176,12 @@
 "    case 'clear': if (t.dataset.sure) { st.coll = []; save(); pill(); openColl(); } else { t.dataset.sure = '1'; t.textContent = 'Sure? Tap again'; } break;"
 ],
 [
-"    case 'add-series': { let n = 0; for (const f of seriesSpecs()) if (add(f)) n++; cfg.toast(n ? `انضافت ${AR(n)} بطاقات لمجموعتك` : 'موجودة في مجموعتك'); break; }\n    case 'link': { const p = series.plain; try { if (navigator.share) await navigator.share(p); else { await navigator.clipboard.writeText(p.url); cfg.toast('انتسخ الرابط'); } } catch (err) {} break; }",
-"    case 'add-series': { let n = 0; for (const f of seriesSpecs()) if (add(f)) n++; cfg.toast(n ? `Added ${n} ${n === 1 ? 'card' : 'cards'} to your collection` : 'Already in your collection'); break; }\n    case 'link': { const p = series.plain; try { if (navigator.share) await navigator.share(p); else { await navigator.clipboard.writeText(p.url); cfg.toast('Link copied'); } } catch (err) {} break; }"
+"cfg.toast(n ? `انضافت ${AR(n)} بطاقات لمجموعتك` : 'موجودة في مجموعتك'); break; }",
+"cfg.toast(n ? `Added ${n} ${n === 1 ? 'card' : 'cards'} to your collection` : 'Already in your collection'); break; }"
+],
+[
+"cfg.toast('انتسخ الرابط'); if (cfg.onLink) cfg.onLink();",
+"cfg.toast('Link copied'); if (cfg.onLink) cfg.onLink();"
 ],
 [
 "  }, 220);\n}",

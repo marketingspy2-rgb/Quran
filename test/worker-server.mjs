@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import worker from '../worker/index.js';
 
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.css': 'text/css', '.woff2': 'font/woff2', '.png': 'image/png', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.css': 'text/css', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json' };
 
 export function memoryKV(dir) {
   const m = new Map();
@@ -45,7 +45,7 @@ export function startServer({ dir, env = {} } = {}) {
   return new Promise(ok => server.listen(0, () => ok({ url: `http://localhost:${server.address().port}/`, kv, close: () => server.close() })));
 }
 
-// A stand-in for Cloudflare D1 on node:sqlite, with worker/schema.sql applied. Only what worker/class.js uses.
+// A stand-in for Cloudflare D1 on node:sqlite, with worker/schema.sql applied. Only what the Worker's own modules use.
 export async function memoryD1() {
   const { DatabaseSync } = await import('node:sqlite');
   const db = new DatabaseSync(':memory:');
@@ -56,5 +56,5 @@ export async function memoryD1() {
     async all() { return { results: db.prepare(sql).all(...args) }; },
     async run() { const r = db.prepare(sql).run(...args); return { success: true, meta: { changes: Number(r.changes) } }; },
   });
-  return { raw: db, prepare: sql => stmt(sql) };
+  return { raw: db, prepare: sql => stmt(sql), async batch(list) { const out = []; for (const s of list) out.push(await s.run()); return out; } };
 }

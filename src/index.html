@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>قصص السور</title>
-<meta name="description" content="كل سورة لها قصة. سور القرآن كلها محكية من أولها لآخرها، كأننا جالسين نسولف.">
+<!--page--><!--/page-->
+<script>/* a story's own address (/s/<slug>, or /kids for ركن الصغار) is the app opened on that place: inside, the app finds its way by what follows the # */(function(){try{var m=/^(\/(?:[a-z]{2}\/)?)(?:s\/([a-z0-9-]+)|(kids))\/?$/.exec(location.pathname);if(m)history.replaceState(null,'',m[1]+location.search+'#'+(m[2]||m[3]))}catch(e){}})();</script>
 <meta name="theme-color" content="#F4F4F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C0C0F" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="noindex">
@@ -13,9 +13,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="قصص السور">
 <link rel="manifest" href="manifest.webmanifest">
-<script>/* platform settings from the control panel, put here by the Worker as the page is served */var SITE_CFG=null;</script>
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/["en"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.search+location.hash)}catch(e){}</script>
+<script>/* before the app's own script arrives (a megabyte on a slow line): the saved page colour and text size, and what shows meanwhile: the story this page opens on (BOOT has its first lines), or a quiet loading mark. data-new marks a first-ever visit. */(function(){try{var d=document.documentElement,B=window.BOOT||{},s={};try{s=JSON.parse(localStorage.getItem('qisas-v2')||'{}')||{}}catch(e){}if(s.theme&&s.theme!=='auto')d.setAttribute('data-theme',s.theme);var z=[17,19,21,23,25][s.size==null?1:s.size];if(z)d.style.setProperty('--fs',z+'px');var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(!s.seen)d.setAttribute('data-new','1');var hid=(window.SITE_CFG&&SITE_CFG.surahs&&SITE_CFG.surahs.hidden)||[];d.setAttribute('data-boot',B.slug&&(h||(s.seen?'':B.first))===B.slug&&hid.indexOf(B.num)<0?'story':'load')}catch(e){}})();</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
@@ -26,24 +26,10 @@
 </head>
 <body>
 
-<main id="main">
-<!-- first run -->
-<section class="view" id="start" hidden>
-  <div class="onb" id="onb">
-    <div class="onb-track" id="onbTrack">
-      <div class="onb-slide"><div class="onb-art" data-art="93"></div><h1>كل سورة،<br>لها قصة.</h1><p>نحكي لك السورة من أولها لآخرها، كأننا جالسين نسولف. ما تحتاج تعرف شي قبل.</p></div>
-      <div class="onb-slide"><div class="onb-art" data-art="108"></div><h2>اقرأها<br>على راحتك.</h2><p>كلام بسيط كأنه سوالف، والكلمة الصعبة تضغطها ويطلع معناها. وسورة الضحى تقدر تسمعها كاملة، والآيات بصوت قارئ حقيقي.</p></div>
-      <div class="onb-slide"><div class="onb-art" data-art="90"></div><h2>رحلة المصحف،<br>سورة سورة.</h2><p>من الناس لين الفاتحة. نحفظ لك وين وقفت، وتشوف رحلتك تكبر قدامك.</p></div>
-    </div>
-    <div class="onb-foot">
-      <div class="dots" id="onbDots"><i class="on"></i><i></i><i></i></div>
-      <button class="btn primary" id="onbNext" type="button">التالي</button>
-      <button class="btn ghost" id="onbSkip" type="button">تخطّ</button>
-      <a class="lang-sw onb-lang" href="en/index.html" lang="en" hreflang="en" data-lang="en">Read in English</a>
-    </div>
-  </div>
-</section>
+<!-- shows only until the app's script has arrived, when the page does not open on a story (see data-boot in the head) -->
+<div class="boot-load" aria-hidden="true"><i></i><i></i><i></i></div>
 
+<main id="main">
 <!-- home -->
 <section class="view tabbed" id="home" hidden>
   <header class="top">
@@ -61,6 +47,7 @@
   <nav class="home-more" aria-label="المزيد">
     <a href="#library"><b>كل القصص</b><small>١١٤ سورة، بالبحث والمواضيع</small></a>
     <a href="#sections"><b>اكتشف الأقسام</b><small>الأنبياء، التدبّر، الأسماء الحسنى، وأكثر</small></a>
+    <a class="wide" href="#kids"><b>ركن الصغار</b><small>حكايات السور للأطفال، تقرأها لهم أو يقرونها معك</small></a>
   </nav>
 </section>
 
@@ -134,6 +121,8 @@
     </div>
   </div>
   <div class="sheet-body" id="sheetBody">
+    <!-- a first-ever visit opens on a story, not on a welcome screen: one line says where the visitor is (shown by html[data-new]) -->
+    <aside class="hi" id="hi"><p><b>أهلًا بك في قصص السور</b><span>كل سورة في القرآن محكية لك قصة من أولها لآخرها، وهذي وحدة منها.</span></p><div class="hi-acts"><a class="hi-all" href="#library">تصفّح كل السور</a><a class="lang-sw" href="en/index.html" lang="en" hreflang="en" data-lang="en">English</a></div></aside>
     <div class="recap" id="recap" hidden></div>
     <nav class="pgbar" id="pgBar" aria-label="صفحات السورة" hidden></nav>
     <div id="rBody" class="prose"></div>
@@ -146,7 +135,7 @@
           <p class="finish-s" id="aDoneSub"></p>
         </div>
       </div>
-      <div id="rhTake"></div>
+      <div id="keep" hidden></div>
       <div id="njGift"></div>
       <a class="next-card" id="aNext" href="#">
         <div class="next-art" id="aNextArt"></div>
@@ -155,8 +144,10 @@
       </a>
       <a class="prev-link" id="aPrev" href="#" hidden></a>
       <p class="final" id="aFinal" hidden>وبهذا خلصت قصص المصحف كله، من الناس لين الفاتحة.</p>
+      <div id="rhTake"></div>
+      <button class="btn primary act-link" id="copyLink" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7L12 6.3M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7L12 17.7"/></svg>انسخ رابط القصة</button>
       <div class="acts">
-        <button class="btn primary" id="saveImgs" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"/></svg>احفظها صور للنشر</button>
+        <button class="btn ghost" id="saveImgs" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"/></svg>احفظها صور للنشر</button>
         <button class="btn ghost" id="share" type="button">شارك القصة</button>
       </div>
       <a class="home-link" href="#home">ارجع للرئيسية</a>
@@ -170,7 +161,9 @@
   <div class="topbar" id="topbar">
     <a class="round" href="#home" id="backBtn" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
     <p class="topbar-title" id="topTitle"></p>
+    <button class="round" id="topLink" type="button" aria-label="شارك رابط القصة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M5 13v6h14v-6"/></svg></button>
     <button class="round" id="aa" type="button" aria-label="إعدادات القراءة"><span class="aa">Aa</span></button>
+    <i class="rprog" id="rProg" aria-hidden="true"></i>
   </div>
   <div class="dock" id="dock">
     <div class="ring" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="ring-bg"/><circle cx="18" cy="18" r="15.5" class="ring-fg" id="ringFg"/></svg></div>
@@ -178,6 +171,7 @@
     <button class="play" id="play" type="button" aria-label="استمع" hidden><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><svg class="pz" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><span id="playLbl">اسمعها</span></button>
   </div>
 </article>
+<script>/* the story this page opens on can be read before the app's script arrives: its cover, title and first lines come from BOOT (in the head) */(function(){try{var B=window.BOOT,d=document;if(!B||d.documentElement.getAttribute('data-boot')!=='story')return;var $=function(i){return d.getElementById(i)};if(B.img)$('coverArt').innerHTML='<img class="art art-img" src="'+B.img+'" alt="" fetchpriority="high" decoding="async">';if(B.pg)$('read').className+=' pg';$('rKicker').innerHTML='&nbsp;';$('rTitle').textContent=B.h;$('rSub').textContent=B.s;$('rChips').innerHTML='<span class="pill" style="visibility:hidden">&nbsp;</span>';$('rBody').innerHTML=B.html+'<div class="skel" style="width:92%"></div><div class="skel" style="width:84%"></div><div class="skel" style="width:60%"></div>';if(B.toc){var t=d.createElement('details');t.id='tocM';t.className='toc-m';t.innerHTML='<summary>&nbsp;<small>&nbsp;</small></summary>';$('rBody').parentNode.insertBefore(t,$('rBody'))}}catch(e){}})();</script>
 
 </main>
 

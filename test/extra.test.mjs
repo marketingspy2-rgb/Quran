@@ -126,6 +126,16 @@ test('الوعود الربانية: every passage is explained by an entry, cou
   assert.strictEqual(d.root.inJ + d.root.other.length, d.root.verses, 'every verse with the root و ع د is in the inventory or explained');
 });
 
+test('فأتوا بسورة: every entry has the scholars and «وش يعني لك», and its wonders and links point to real entries', () => {
+  const d = files.ijaz; if (!d) return;
+  for (const e of d.items) assert.ok(e.ulama && e.ant && e.h, `ijaz/${e.id}: ulama, ant and hook`);
+  for (const k of d.groups.map(g => g[0])) assert.ok(d.items.some(e => e.g === k), `ijaz: the door ${k} has entries`);
+  for (const e of d.items) for (const w of e.sh || []) assert.ok(w.id && w.t, `ijaz/${e.id}: wonder ${w.id}`);
+  for (const e of d.items) for (const r of e.rel || []) assert.ok(r.x && r.id && r.t, `ijaz/${e.id}: rel ${r.x}/${r.id}`);
+  assert.ok(d.items.some(e => e.id === 'tahaddi-daraj'), 'the film of the challenge has its entry');
+  assert.ok(!d.items.some(e => 'flag' in e), 'reviewer flags are not shipped');
+});
+
 test('من كل مثل: each entry shows the picture and its meaning, and the inventory adds up', () => {
   const d = files.mathal; if (!d) return;
   for (const e of d.items.filter(e => e.g !== 'fahm')) assert.ok(e.ant, `mathal/${e.id}: «وأنت؟»`);

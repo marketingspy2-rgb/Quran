@@ -17,6 +17,7 @@ import { buildWords } from './words.mjs';
 import { loadLataif } from './lataif.mjs';
 import { loadExtra } from './extra.mjs';
 import { loadTeacher } from './teacher.mjs';
+import { pageBlock, bootOf } from '../worker/page.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argOut = process.argv.indexOf('--out');
@@ -38,7 +39,7 @@ function hasStories(r, k) { const d = path.join(r, `content-${k}/stories`); retu
 // src files (code): the English edition gets them with their Arabic texts swapped.
 // Modules the English edition gets only once their UI is translated (i18n/en/<module>.js.json exists). Until then
 // rihla and teacher are replaced by the stand-ins in i18n/en/stub-<module>.js, and the others are left out.
-const OPT_MODS = ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'isr', 'rihla', 'nujoom', 'teacher', 'classroom', 'kids', 'hawiya', 'share', 'carousel'];
+const OPT_MODS = ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'rihla', 'nujoom', 'teacher', 'classroom', 'kids', 'hawiya', 'share', 'carousel'];
 const enOn = m => !EN || fs.existsSync(path.join(root, 'i18n/en', m + '.js.json'));
 const stub = m => { const f = path.join(root, 'i18n/en', `stub-${m}.js`); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') + '\n' : ''; };
 const rd = p => { const t = fs.readFileSync(path.join(root, p), 'utf8'); return EN && p.startsWith('src/') ? translateSource(root, p.slice(4), t, LANG) : t; };
@@ -137,8 +138,9 @@ function build() {
   const stories = loadStories(croot, EN);
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
-  // The English edition has no narration, and shares the Arabic edition's picture files (../illustrations/): its copy of public/ leaves both out.
-  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations|covers|pictures)([\\/]|$)/.test(src)) });
+  // The English edition has no narration, and shares the Arabic edition's picture files (../illustrations/, and the
+  // link-preview pictures in /og/): its copy of public/ leaves them out.
+  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations|covers|pictures|og)([\\/]|$)/.test(src)) });
   if (EN) {
     // Another language: its own manifest, or the English one in its language and direction.
     const own = path.join(root, 'i18n', LANG, 'manifest.webmanifest');
@@ -264,7 +266,7 @@ function build() {
   const cut = t => { t = String(t || '').replace(/\{\{[^|}]*\|([^}]*)\}\}/g, '“$1”').replace(/\{\{[^}]*\}\}/g, '').replace(/\*([^*]+)\*/g, '$1').replace(/\s+/g, ' ').trim(); return t.length > 110 ? t.slice(0, 108).replace(/\s\S*$/, '') + '…' : t; };
   const search = [];
   for (const p of pro.stories) search.push([cut(p.title || p.name), cut(p.tagline), '#p/' + p.id, 'prophets', p.id]); // the id (yusuf, musa) lets a Latin spelling find the prophet
-  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([cut(e.t), cut(e.h), `#${x.id}/e/${e.id}`, x.id]); }
+  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([cut(e.t), cut(e.h), `#${x.id}/e/${e.id}`, x.id, ...(e.feel ? [cut(e.feel)] : [])]); } // feel: «آية لموقفك» is found by the feeling too (خايف من بكرة)
   for (const w of won.data.items) search.push([cut(w.title), cut(w.hook), '#wonders/' + w.id, 'wonders']);
   for (const e of lataif.index) search.push([cut(e[5]), '', '#lataif/l/' + e[0], 'lataif']);
   fs.writeFileSync(path.join(out, 'search.json'), JSON.stringify(search));
@@ -279,7 +281,7 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'isr', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
@@ -290,7 +292,7 @@ function build() {
   const artJs = rd('src/art.js').replace('/*COVERS*/[]', () => JSON.stringify(covers)).replace('/*PICS*/[]', () => JSON.stringify(pics))
     .replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/').replace('`pictures/${key}', () => EN ? '`../pictures/${key}' : '`pictures/${key}');
   const enJs = () => { const j = fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8'); return XL ? j.replace("'Saheeh International, '", () => JSON.stringify(L.verses.label + ', ')) : j; };
-  const js = (EN ? enJs() + '\n' : '') + (XL ? `const LANG_OFF = ${JSON.stringify(langOff(rd('src/app.js'), extra.hub))};\n` : '') + artJs + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/site.js') + '\n' + rd('src/platform.js') + '\n' + rd('src/langs.js').replace('/*LANGS*/[]', () => JSON.stringify(langList())) + '\n' + rd('src/app.js');
+  const js = (EN ? enJs() + '\n' : '') + (XL ? `const LANG_OFF = ${JSON.stringify(langOff(rd('src/app.js'), extra.hub))};\n` : '') + artJs + '\n' + rd('src/count.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/site.js') + '\n' + rd('src/platform.js') + '\n' + rd('src/langs.js').replace('/*LANGS*/[]', () => JSON.stringify(langList())) + '\n' + rd('src/app.js');
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   if (XL) {
     if (L.latinExt) css += '\n' + [400, 600, 700].map(w => `@font-face{font-family:"Vazirmatn";font-weight:${w};font-display:swap;src:url(fonts/vazirmatn-latinext-${w}.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}`).join('\n');
@@ -317,7 +319,21 @@ function build() {
   const glossData = JSON.stringify(gloss);
   const version = crypto.createHash('sha256').update(css + js + data + siteData + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + teacherData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
+  // og.json: what the Worker needs for a story's own address (/s/<slug>, see worker/page.js): its titles for the link
+  // preview and the cover shown before the script loads. It is also the list of real slugs for the anonymous count.
+  const P = L.page || LANGS.en.page;
+  const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+  const ogInfo = { site: P.site, storyOf: P.storyOf, first: index[0].slug, art: EN ? '../covers/' : 'covers/', covers: covers.filter(k => /^\d+$/.test(k)).map(Number),
+    stories: Object.fromEntries(index.map(s => [s.slug, { n: s.num, t: s.title, h: s.pg ? (EN ? 'Page ' + s.pg : 'صفحة ' + toAr(s.pg)) : s.name, s: s.sub, ...(s.pg ? { pg: 1 } : {}) }])),
+    // sections with an address of their own (/kids): the title, line and picture of their link preview
+    pages: { ...(kids.list.length && P.kids ? { kids: { ...P.kids, img: 'kids' } } : {}) } };
+  fs.writeFileSync(path.join(out, 'og.json'), JSON.stringify(ogInfo));
+  // The app's own address opens a new visitor on the first story: its first lines are in the page from the start.
+  const page = pageBlock({ title: P.site, desc: P.desc, site: P.site, image: (EN ? '../' : '') + 'og/app.jpg',
+    boot: bootOf(ogInfo, ogInfo.first, fs.readFileSync(path.join(out, 'stories', `${ogInfo.first}.html`), 'utf8')) });
+
   let shell = rd('src/index.html')
+    .replace('<!--page--><!--/page-->', () => page)
     .replace('/*CSS*/', () => css)
     .replace('/*JS*/', () => js)
     .replace('"__DATA__"', () => data)
@@ -332,7 +348,7 @@ function build() {
     .replace('/*LIVE*/["en"]', () => JSON.stringify(liveLangs().filter(k => k !== 'ar')));
   if (EN && !XL) {
     // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).
-    const left = ['index.html', 'art.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'site.js', 'platform.js', 'sw.js'].concat(OPT_MODS.filter(enOn).map(m => m + '.js'))
+    const left = ['index.html', 'art.js', 'count.js', 'tadabbur.js', 'wonders.js', 'prophets.js', 'words.js', 'lataif.js', 'extra.js', 'ulum.js', 'wave4.js', 'wave5.js', 'app.js', 'site.js', 'platform.js', 'sw.js'].concat(OPT_MODS.filter(enOn).map(m => m + '.js'))
       .flatMap(f => leftovers(root, f, rd('src/' + f)));
     if (left.length) {
       fs.writeFileSync(path.join(croot, 'ui-arabic-left.txt'), left.map(l => l.join(':')).join('\n'));

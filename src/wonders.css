@@ -92,8 +92,8 @@
 .wn-opts button:active{transform:scale(.985)}
 .wn-opts button.ok{border-color:#1E9E5A;background:color-mix(in srgb,#1E9E5A 16%,var(--surface))}
 .wn-opts button.no{border-color:#D23A3A;background:color-mix(in srgb,#D23A3A 14%,var(--surface))}
-.done button,.wn-opts.done button{cursor:default}
-.done button:not(.ok):not(.no){opacity:.55}
+.wn-quiz.done button,.wn-opts.done button{cursor:default}
+.wn-quiz.done button:not(.ok):not(.no),.wn-opts.done button:not(.ok):not(.no){opacity:.55}
 
 .wn-meta{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.9;color:var(--soft)}
 .wn-meta p{margin:0 0 8px}

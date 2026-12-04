@@ -1,7 +1,7 @@
 {
   "name": "Stories of the Surahs",
   "short_name": "Surah Stories",
-  "description": "Every surah has a story. The surahs of the Qur'an told from beginning to end, as if we were sitting and chatting.",
+  "description": "Every surah of the Qur'an, told to you as a story from beginning to end. Start with any surah you like.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "./index.html",
