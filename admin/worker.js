@@ -107,6 +107,77 @@ async function remember(env, site, admin, what) {
   h.unshift({ id, at: new Date().toISOString(), what: str(what, 400), site: site || {}, admin: adminCore(admin) });
   await env.APP.put(HIST, JSON.stringify(h.slice(0, KEEP)));
 }
+// ---------- text corrections (تعديل النصوص) ----------
+// A correction never rewrites the uploaded file: it is kept as a small «replace this with that» in KV "text-edits"
+// ({ files: { path: [{ id, from, to, n, at, was, now }] } }) and the app Worker applies it as it serves the file, so the next
+// deploy can't wipe it. `n` picks which occurrence of `from` (0 = first) in the text as the earlier edits left it.
+// scripts/pull-panel-edits.mjs copies them into the repo's own content so they become part of the source too.
+const EDITS = 'text-edits';
+// Only these text files can be corrected; never the mushaf (quran/), the shells, the search index or anything binary.
+const EDITABLE = /^(en\/)?(stories|prophets|kids|extra|tadabbur|lataif|words|teacher)\/[A-Za-z0-9._\/-]+\.(html|json)$|^(en\/)?wonders\.json$/;
+const okPath = p => typeof p === 'string' && p.length < 200 && !p.includes('..') && EDITABLE.test(p);
+// The Qur'an itself is never edited from here: inside <span class="v"> in a story, a verse field of a section file,
+// or text that carries the mushaf's full vowel marks.
+const VERSE_KEYS = new Set(['v', 'verses', 'ayah', 'aya', 'ayat', 'quran']);
+const marks = t => { const l = (t.match(/[ء-ي]/g) || []).length; return l ? (t.match(/[ً-ْٰۖ-ۭ]/g) || []).length / l : 0; };
+function nthIndex(text, from, n) { let i = -1; for (let k = 0; k <= n; k++) { i = text.indexOf(from, i + 1); if (i < 0) return -1; } return i; }
+function applyEdits(text, list) {
+  for (const e of list || []) { const i = nthIndex(text, e.from, e.n || 0); if (i >= 0) text = text.slice(0, i) + e.to + text.slice(i + e.from.length); }
+  return text;
+}
+function inVerse(raw, i, isJson) {
+  if (isJson) { // the key of the string this position sits in (or of the array it belongs to)
+    const before = raw.slice(0, i), q = before.lastIndexOf('":');
+    const k = q < 0 ? '' : before.slice(before.lastIndexOf('"', q - 1) + 1, q);
+    return VERSE_KEYS.has(k);
+  }
+  const open = raw.lastIndexOf('<span class="v"', i);
+  return open >= 0 && raw.indexOf('</span>', open) > i;
+}
+async function textEdits(env) { const d = await env.APP.get(EDITS, 'json'); return d && d.files ? d : { files: {} }; }
+async function textApi(req, env, url, p, m) {
+  if (p === '/api/text/files' && m === 'GET') {
+    const out = []; let cursor;
+    do { const r = await env.APP.list({ prefix: 'f:', cursor }); for (const k of r.keys) { const f = k.name.slice(2); if (okPath(f)) out.push(f); } cursor = r.list_complete ? null : r.cursor; } while (cursor);
+    return jsonRes({ files: out.sort() });
+  }
+  if (p === '/api/text/raw' && m === 'GET') {
+    const path = url.searchParams.get('path');
+    if (!okPath(path)) return jsonRes({ error: 'path' }, 400);
+    const raw = await env.APP.get('f:' + path, 'text');
+    return raw == null ? jsonRes({ error: 'missing' }, 404) : new Response(raw, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } });
+  }
+  if (p === '/api/text/edits' && m === 'GET') return jsonRes(await textEdits(env));
+  if (p === '/api/text/edits' && m === 'POST') {
+    let b = {}; try { b = await req.json(); } catch (e) { return jsonRes({ error: 'json' }, 400); }
+    const { path } = b, from = typeof b.from === 'string' ? b.from : '', to = typeof b.to === 'string' ? b.to : '', n = Math.max(0, Math.min(500, +b.n || 0));
+    if (!okPath(path)) return jsonRes({ error: 'path' }, 400);
+    if (!from || from.length > 1500 || to.length > 3000 || from === to) return jsonRes({ error: 'size' }, 400);
+    const raw = await env.APP.get('f:' + path, 'text');
+    if (raw == null) return jsonRes({ error: 'missing' }, 404);
+    const doc = await textEdits(env), list = doc.files[path] || [];
+    const cur = applyEdits(raw, list), i = nthIndex(cur, from, n), isJson = path.endsWith('.json');
+    if (i < 0) return jsonRes({ error: 'not-found' }, 409); // the file changed since the panel read it
+    // no markup goes in or out: the replaced text is plain text in both
+    if (/[<>]/.test(from) || /[<>]/.test(to) || (isJson && /(^|[^\\])"/.test(to))) return jsonRes({ error: 'markup' }, 400);
+    if (inVerse(cur, i, isJson) || marks(from) > 0.35 || marks(to) > 0.35) return jsonRes({ error: 'verse' }, 400);
+    const next = cur.slice(0, i) + to + cur.slice(i + from.length);
+    if (isJson) { try { JSON.parse(next); } catch (e) { return jsonRes({ error: 'json-broken' }, 400); } }
+    const e = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), from, to, n, at: new Date().toISOString(), was: str(b.was, 400), now: str(b.now, 400) };
+    doc.files[path] = [...list, e];
+    await env.APP.put(EDITS, JSON.stringify(doc));
+    return jsonRes({ ok: true, edit: e, files: doc.files });
+  }
+  const me = p.match(/^\/api\/text\/edits\/([a-z0-9]{6,20})$/);
+  if (me && m === 'DELETE') {
+    const doc = await textEdits(env); let hit = false;
+    for (const [f, l] of Object.entries(doc.files)) { const k = l.filter(e => e.id !== me[1]); if (k.length !== l.length) { hit = true; if (k.length) doc.files[f] = k; else delete doc.files[f]; } }
+    if (!hit) return jsonRes({ error: 'no-edit' }, 404);
+    await env.APP.put(EDITS, JSON.stringify(doc));
+    return jsonRes({ ok: true, files: doc.files });
+  }
+  return null;
+}
 const jsonRes = (d, status = 200) => new Response(JSON.stringify(d), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
 async function appFiles(env) {
   const out = []; let cursor;
@@ -153,6 +224,7 @@ async function controlApi(req, env, url) {
   // A custom header can't be sent from another site without asking first, so a stray form or link can't change anything.
   if (m !== 'GET' && req.headers.get('X-Qisas-Control') !== '1') return jsonRes({ error: 'header' }, 403);
   const catalog = async () => (await env.APP.get('f:catalog.json', 'json')) || { doors: [], sections: [], surahs: [] };
+  if (p.startsWith('/api/text/')) { const r = await textApi(req, env, url, p, m); if (r) return r; }
   if (p === '/api/control' && m === 'GET') {
     const [site, admin, cat, notes, msgs] = await Promise.all([env.APP.get('site', 'json'), env.APP.get('site-admin', 'json'), catalog(),
       env.APP.get('notes', 'json'), env.APP.list({ prefix: 'msg:', limit: 1000 })]);
@@ -203,13 +275,14 @@ async function controlApi(req, env, url) {
   return jsonRes({ error: 'not found' }, 404);
 }
 export default {
-  cleanSite, cleanAdmin, // for the tests (test/admin.test.mjs)
+  cleanSite, cleanAdmin, applyEdits, // for the tests (test/admin.test.mjs)
   async fetch(req, env) {
     const url = new URL(req.url);
     const deployOk = () => env.DEPLOY_KEY && safeEq(req.headers.get('X-Deploy-Key') || '', env.DEPLOY_KEY);
-    if (url.pathname === '/__app' || url.pathname === '/__notes') {
+    if (url.pathname === '/__app' || url.pathname === '/__notes' || url.pathname === '/__edits') {
       if (!deployOk() || !env.APP) return new Response('forbidden', { status: 403 });
       if (url.pathname === '/__notes') return jsonRes((await env.APP.get('notes', 'json')) || { notes: [] });
+      if (url.pathname === '/__edits') return jsonRes(await textEdits(env));
       if (req.method === 'GET') return jsonRes(await appFiles(env));
       const p = req.headers.get('X-Path') || '';
       if (!/^[A-Za-z0-9._\/-]{1,200}$/.test(p) || p.includes('..')) return new Response('bad path', { status: 400 });
