@@ -25,6 +25,8 @@ const WJ = new Set(IJAZ.map(x => x.id));
 import { WAVE9, KEEP9, checkWave9, finishWave9, hadith9, BOOKS9 } from './wave9.mjs';
 const W9 = new Set(WAVE9.map(x => x.id));
 import { ISR, KEEP_ISR, checkIsr, finishIsr } from './isr.mjs';
+import { SAWA, KEEP_SAWA, checkSawa, finishSawa } from './sawa.mjs';
+const WS = new Set(SAWA.map(x => x.id));
 const WQ = new Set(ISR.map(x => x.id));
 
 // What the hub and each section's home show. groups: [key, title, hue, line].
@@ -68,6 +70,8 @@ export const EXTRA = [
   ...IJAZ,
   // قد فعلتُ: خواتيم سورة البقرة (scripts/isr.mjs).
   ...ISR,
+  // ليست سواء: the near-synonyms of the Quran (scripts/sawa.mjs).
+  ...SAWA,
 ];
 const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
@@ -88,13 +92,15 @@ const BOOK = {
   khattabi: 'الخطابي، بيان إعجاز القرآن', rummani: 'الرماني، النكت في إعجاز القرآن', baqillani: 'الباقلاني، إعجاز القرآن',
   dalail: 'عبد القاهر الجرجاني، دلائل الإعجاز', shifaiyad: 'القاضي عياض، الشفا بتعريف حقوق المصطفى', tanwirmuq: 'ابن عاشور، مقدمات التحرير والتنوير',
   mutarak: 'السيوطي، معترك الأقران في إعجاز القرآن', muwafaqat: 'الشاطبي، الموافقات', rafii: 'الرافعي، إعجاز القرآن والبلاغة النبوية',
+  // The language books (ليست سواء): no page, the quote is checked against the whole book by the writing tools.
+  askari: 'أبو هلال العسكري، الفروق اللغوية', mufradat: 'الراغب الأصفهاني، المفردات في غريب القرآن', maqayis: 'ابن فارس، مقاييس اللغة',
   mawardi: 'الماوردي، الأمثال والحكم', jamhara: 'أبو هلال العسكري، جمهرة الأمثال', thaalibi: 'الثعالبي، التمثيل والمحاضرة',
 };
 const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم' };
 // The four Sunan are allowed only for the names of Allah that Ibn Uthaymeen gathered from the Sunna (أسماء الله الحسنى، من السنة).
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 // Fields each section may ship besides the common ones.
-const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, ...KEEP8, ...KEEPM, ...KEEP9, ...KEEP_INSAN, ...KEEP_IJAZ, ...KEEP_ISR, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, ...KEEP8, ...KEEPM, ...KEEP9, ...KEEP_INSAN, ...KEEP_IJAZ, ...KEEP_ISR, ...KEEP_SAWA, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
@@ -180,6 +186,7 @@ export function loadExtra(root) {
       if (W9.has(sec.id)) Object.assign(x, checkWave9(sec.id, e, q, all, err));
       if (WJ.has(sec.id)) Object.assign(x, checkIjaz(sec.id, e, q, all, err, root));
       if (WQ.has(sec.id)) Object.assign(x, checkIsr(sec.id, e, q, all, err));
+      if (WS.has(sec.id)) Object.assign(x, checkSawa(sec.id, e, q, all, err, parseRef));
       return x; // e.flag (for the reviewer) is left out on purpose
     });
     // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
@@ -217,6 +224,8 @@ export function loadExtra(root) {
     if (WJ.has(sec.id)) { const w = finishIjaz(root, sec, out); Object.assign(files[sec.id], w.extra); }
     if (W9.has(sec.id)) { const w = finishWave9(root, sec, out, q, err, NAMES, all); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
     // قد فعلتُ: the two verses as a path, and the moving scenes.
+    // ليست سواء: rel and kalimat checked, and the count of each grade.
+    if (WS.has(sec.id)) { const w = finishSawa(root, sec, out, err); Object.assign(files[sec.id], w.extra); }
     if (WQ.has(sec.id)) { const w = finishIsr(root, sec, out, q, err); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
     // المكي والمدني and رحلة النزول draw all 114 surahs (Meccan or Medinan, and the common revelation order);
     // الحروف المقطعة its 29 openings; مناهج المفسرين its «عدسات» (one verse through several books).

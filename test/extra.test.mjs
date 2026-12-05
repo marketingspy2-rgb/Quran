@@ -214,3 +214,15 @@ test('قد فعلتُ: every station is words of 2:285-286, every card has what 
   for (const e of d.items.filter(e => e.g === 'qabl')) for (const k of ['kan', 'sar']) assert.ok(e[k] && e[k].t && e[k].d && d.tags[e[k].tag], `qadfaalt/${e.id}: ${k}`);
   for (const F of d.films) assert.ok(F.s.length && F.end && (!F.e || d.items.some(e => e.id === F.e)), `film ${F.id}`);
 });
+
+test('ليست سواء: each group shows its words, its grade, whether it holds, and never an altered verse', () => {
+  const d = files.sawa; if (!d) return;
+  for (const e of d.items.filter(e => e.g !== 'fahm')) {
+    assert.ok(e.words && e.words.length >= 2 && new Set(e.words.map(w => w.w)).size === e.words.length, `sawa/${e.id}: its words, each once`);
+    assert.ok(['qawi', 'mashhur', 'khilaf'].includes(e.daraja) && e.tard, `sawa/${e.id}: grade and «هل يطّرد؟»`);
+    assert.ok(e.vw && e.vw.length === e.v.length && e.v.every((v, k) => v.q.includes(e.vw[k])), `sawa/${e.id}: the word lit in each verse`);
+    if (e.swap) assert.ok(e.swap.q.includes(e.swap.w) && !/[ً-ْ]/.test(e.swap.to), `sawa/${e.id}: swap keeps the real verse`);
+  }
+  assert.ok(d.items.filter(e => e.g === 'fahm').length >= 2, 'the two opening entries');
+  assert.ok(!d.items.some(e => 'flag' in e), 'reviewer flags are not shipped');
+});
