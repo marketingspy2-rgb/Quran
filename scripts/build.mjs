@@ -6,7 +6,7 @@ import crypto from 'node:crypto';
 import os from 'node:os';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
-import { parseStory, parsePages, parseStoryEn, renderStory, renderSources, placeFigures, SURAH_EN, SURAH_NAMES } from './story.mjs';
+import { parseStory, parsePages, parseStoryEn, renderStory, renderSources, placeFigures, SURAH_EN, SURAH_NAMES, INSIDE_PAGE, juzOf } from './story.mjs';
 import { translateSource, leftovers } from './i18n.mjs';
 import { buildWonders } from './wonders.mjs';
 import { loadTadabbur } from './tadabbur.mjs';
@@ -39,7 +39,7 @@ function hasStories(r, k) { const d = path.join(r, `content-${k}/stories`); retu
 // src files (code): the English edition gets them with their Arabic texts swapped.
 // Modules the English edition gets only once their UI is translated (i18n/en/<module>.js.json exists). Until then
 // rihla and teacher are replaced by the stand-ins in i18n/en/stub-<module>.js, and the others are left out.
-const OPT_MODS = ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'rihla', 'nujoom', 'teacher', 'classroom', 'kids', 'hawiya', 'share', 'carousel'];
+const OPT_MODS = ['mushaf', 'wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'rihla', 'nujoom', 'teacher', 'classroom', 'kids', 'hawiya', 'share', 'carousel'];
 const enOn = m => !EN || fs.existsSync(path.join(root, 'i18n/en', m + '.js.json'));
 const stub = m => { const f = path.join(root, 'i18n/en', `stub-${m}.js`); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') + '\n' : ''; };
 const rd = p => { const t = fs.readFileSync(path.join(root, p), 'utf8'); return EN && p.startsWith('src/') ? translateSource(root, p.slice(4), t, LANG) : t; };
@@ -80,16 +80,26 @@ const SURAH_X = !XL ? SURAH_EN : fs.existsSync(path.join(root, `content-${LANG}/
 export function loadStories(base = root, en = false) {
   const dir = path.join(base, 'content/stories');
   let stories = fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => en ? parseStoryEn(fs.readFileSync(path.join(dir, f), 'utf8'), f, XL ? L : undefined, XL ? SURAH_X : undefined) : parseStory(fs.readFileSync(path.join(dir, f), 'utf8'), f));
-  // A surah rewritten page by page (content/pages) replaces its old episodes.
-  const pdir = path.join(base, 'content/pages');
-  const paged = fs.existsSync(pdir) ? fs.readdirSync(pdir).filter(f => f.endsWith('.md')).flatMap(f => parsePages(fs.readFileSync(path.join(pdir, f), 'utf8'), f)) : [];
-  const pagedNums = new Set(paged.map(p => p.num));
-  stories = stories.filter(s => !pagedNums.has(s.num)).concat(paged);
   // Reading order chosen for the project: from الناس back to الفاتحة, episodes in order.
   stories.sort((a, b) => b.num - a.num || a.ep - b.ep);
   const seen = new Set();
   for (const s of stories) { if (seen.has(s.slug)) throw new Error(`duplicate slug ${s.slug}`); seen.add(s.slug); }
   return stories;
+}
+
+// «مع المصحف»: the whole Quran read page by page with the Madinah mushaf (content/pages), a second way of reading
+// beside the surah stories. One entry per mushaf page, in mushaf order (page 1 to 604). A surah that begins and ends
+// inside a page opened by another surah (INSIDE_PAGE) is listed on that page (also).
+export function loadPages(base = root) {
+  const pdir = path.join(base, 'content/pages');
+  const pages = fs.existsSync(pdir) ? fs.readdirSync(pdir).filter(f => f.endsWith('.md')).flatMap(f => parsePages(fs.readFileSync(path.join(pdir, f), 'utf8'), f)) : [];
+  for (const [num, pg] of Object.entries(INSIDE_PAGE)) {
+    const host = pages.find(p => p.pg === pg);
+    if (host) (host.also = host.also || []).push({ num: +num, name: SURAH_NAMES[num], juz: juzOf(+num) });
+  }
+  pages.sort((a, b) => a.pg - b.pg);
+  pages.forEach((p, i) => { if (i && p.pg === pages[i - 1].pg) throw new Error(`content/pages: page ${p.pg} is written twice`); });
+  return pages;
 }
 
 // content/illustrations.json: pictures inside the stories. Each must name a real story, a file in
@@ -136,6 +146,8 @@ function illustrationsByPosition(stories, base) {
 function build() {
   if (EN) { croot = stageEn(); process.env.QISAS_LANG = 'en'; }
   const stories = loadStories(croot, EN);
+  const pages = loadPages(croot);
+  for (const p of pages) if (stories.some(s => s.slug === p.slug)) throw new Error(`duplicate slug ${p.slug} (a story and a mushaf page)`);
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
   // The English edition has no narration, and shares the Arabic edition's picture files (../illustrations/, and the
@@ -153,14 +165,15 @@ function build() {
   }
 
   const glossary = JSON.parse(rc('content/glossary.json')).words;
-  const art = loadIllustrations(stories, croot);
+  const art = loadIllustrations(stories.concat(pages), croot);
   if (EN) for (const list of Object.values(art)) for (const f of list) f.dir = '../illustrations/';
   const glossUsed = {};
   const locate = EN ? null : makeLocator(JSON.parse(fs.readFileSync(path.join(root, 'content/words/quran.json'), 'utf8')).ayahs);
   let versesSeen = 0, versesFound = 0;
   const index = [];
   const files = [];
-  for (const s of stories) {
+  const mushaf = [];
+  for (const s of stories.concat(pages)) {
     const narrFile = path.join(croot, 'content/narration', s.file.replace(/\.md$/, '.json'));
     const narration = fs.existsSync(narrFile) ? JSON.parse(fs.readFileSync(narrFile, 'utf8')) : null;
     const r0 = renderStory(s, narration, glossary, art[s.slug] || []), report = r0.report;
@@ -187,7 +200,8 @@ function build() {
     }
     fs.writeFileSync(path.join(out, 'stories', `${s.slug}.html`), html + '\n' + renderSources(s, XL ? L : LANG));
     files.push(`stories/${s.slug}.html`);
-    index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, lat: SURAH_EN[s.num] ? SURAH_EN[s.num].join(' ') : '', ...(s.pg ? { pg: s.pg } : {}), juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
+    if (s.pg) mushaf.push({ slug: s.slug, name: s.name, sub: s.sub, num: s.num, pg: s.pg, juz: s.pjuz, ...(s.also ? { also: s.also } : {}), min: Math.max(2, Math.round(s.words / WPM)), m: 1 });
+    else index.push({ slug: s.slug, title: s.title, name: s.name, sub: s.sub, num: s.num, ep: s.ep, lat: SURAH_EN[s.num] ? SURAH_EN[s.num].join(' ') : '', juz: s.juz, min: Math.max(2, Math.round(s.words / WPM)), audio: !!narration });
   }
 
   if (locate) {
@@ -281,7 +295,7 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['mushaf', 'wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
@@ -314,17 +328,22 @@ function build() {
   }
   if (EN) { try { new vm.Script(js); } catch (e) { throw new Error(`${XL ? LANG : 'English'} edition: the page script does not compile after the i18n swaps (check quotes in i18n/${LANG}/*.js.json): ${e.message}`); } }
   const data = JSON.stringify(index);
+  const mushafData = JSON.stringify(mushaf);
+  // The page each surah begins on (Madinah mushaf), for the surah list of «مع المصحف».
+  const pmap = JSON.parse(fs.readFileSync(path.join(root, 'data/mushaf-pages-madinah.json'), 'utf8'));
+  const startData = JSON.stringify(mushaf.length ? Array.from({ length: 114 }, (_, i) => +Object.keys(pmap).find(pg => { const [[s1, a1], [s2]] = pmap[pg]; return (s1 === i + 1 && a1 === 1) || (s1 < i + 1 && s2 >= i + 1); })) : []);
+  if (mushaf.length) console.log(`  mushaf: ${mushaf.length} pages read with the Madinah mushaf`);
   // The basic pages (about, sources, contact, privacy, terms): content/site.json, or content-en/site.json in English.
   const siteData = JSON.stringify(JSON.parse(rc('content/site.json')));
   const glossData = JSON.stringify(gloss);
-  const version = crypto.createHash('sha256').update(css + js + data + siteData + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + teacherData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
+  const version = crypto.createHash('sha256').update(css + js + data + mushafData + siteData + glossData + tadabburDataX + wonDataX + lataifDataX + extraDataX + teacherData + files.map(f => fs.readFileSync(path.join(out, f))).join('')).digest('hex').slice(0, 10);
 
   // og.json: what the Worker needs for a story's own address (/s/<slug>, see worker/page.js): its titles for the link
   // preview and the cover shown before the script loads. It is also the list of real slugs for the anonymous count.
   const P = L.page || LANGS.en.page;
   const toAr = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
   const ogInfo = { site: P.site, storyOf: P.storyOf, first: index[0].slug, art: EN ? '../covers/' : 'covers/', covers: covers.filter(k => /^\d+$/.test(k)).map(Number),
-    stories: Object.fromEntries(index.map(s => [s.slug, { n: s.num, t: s.title, h: s.pg ? (EN ? 'Page ' + s.pg : 'صفحة ' + toAr(s.pg)) : s.name, s: s.sub, ...(s.pg ? { pg: 1 } : {}) }])),
+    stories: Object.fromEntries(index.concat(mushaf).map(s => [s.slug, { n: s.num, t: s.title || s.name + ': صفحة ' + toAr(s.pg), h: s.pg ? (EN ? 'Page ' + s.pg : 'صفحة ' + toAr(s.pg)) : s.name, s: s.sub, ...(s.pg ? { pg: 1 } : {}) }])),
     // sections with an address of their own (/kids): the title, line and picture of their link preview
     pages: { ...(kids.list.length && P.kids ? { kids: { ...P.kids, img: 'kids' } } : {}) } };
   fs.writeFileSync(path.join(out, 'og.json'), JSON.stringify(ogInfo));
@@ -337,6 +356,8 @@ function build() {
     .replace('/*CSS*/', () => css)
     .replace('/*JS*/', () => js)
     .replace('"__DATA__"', () => data)
+    .replace('"__MUSHAF__"', () => mushafData)
+    .replace('"__MUSHAF_START__"', () => startData)
     .replace('"__GLOSS__"', () => glossData)
     .replace('"__TADABBUR__"', () => tadabburDataX)
     .replace('"__WONDERS__"', () => wonDataX)
@@ -392,7 +413,7 @@ function build() {
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
   const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);
-  console.log(`built ${stories.length} stories into ${path.relative(root, out) || out} (shell ${kb} KB, version ${version})`);
+  console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb} KB, version ${version})`);
 }
 
 // The files each section owns (fetched only when it is opened), for an edition where the section is switched off.

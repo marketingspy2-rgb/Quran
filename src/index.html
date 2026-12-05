@@ -45,6 +45,7 @@
   <a class="kh-home" href="#khatma" id="khHome" hidden></a>
   <a class="td-home" href="#tadabbur" id="tdHome"></a>
   <div id="shelves"></div>
+  <div id="msHome"></div>
   <nav class="home-more" aria-label="المزيد">
     <a href="#library"><b>كل القصص</b><small>١١٤ سورة، بالبحث والمواضيع</small></a>
     <a href="#sections"><b>اكتشف الأقسام</b><small>الأنبياء، التدبّر، الأسماء الحسنى، وأكثر</small></a>
@@ -58,6 +59,7 @@
   <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="دوّر على سورة، نبي، اسم، دعاء…" autocomplete="off" aria-label="بحث في التطبيق كله"></label>
   <div class="chips" id="chips" role="tablist"></div>
   <div class="chips topics" id="topics"></div>
+  <div id="msLib" hidden></div>
   <div id="grid"></div>
   <div id="qAll" aria-live="polite"></div>
   <p class="empty" id="empty" hidden></p>
@@ -79,6 +81,7 @@
 
 <!-- the guided layer (جلسة، دفتر تدبري، خريطتك): drawn by src/rihla.js -->
 <section class="view tabbed" id="rihla" hidden></section>
+<section class="view tabbed" id="mushaf" hidden></section>
 <!-- سمائي (stars, weekly goal, أوسمة): drawn by src/nujoom.js -->
 <section class="view tabbed" id="nujoom" hidden></section>
 <!-- وضع المعلم: drawn by src/teacher.js -->
@@ -252,6 +255,8 @@
 <noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>
 <script>
 const STORIES = "__DATA__";
+const MUSHAF = "__MUSHAF__";
+const MUSHAF_START = "__MUSHAF_START__";
 const GLOSS = "__GLOSS__";
 const TADABBUR_DATA = "__TADABBUR__";
 const WONDERS = "__WONDERS__";
