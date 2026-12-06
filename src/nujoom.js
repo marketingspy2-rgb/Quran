@@ -357,7 +357,7 @@ function finished(slug) {
 const giftUrl = s => location.origin + location.pathname.replace(/[^/]*$/, '') + 's/' + s.slug + '?h=' + st.gid;
 async function gift(s, note) {
   if (!st.gid) { st.gid = rid(); save(); }
-  const url = giftUrl(s), text = TX.giftText(s.name, s.sub);
+  const url = giftUrl(s), text = s.giftText || TX.giftText(s.name, s.sub);
   let ok = false;
   if (navigator.share) { try { await navigator.share({ title: s.title || s.name, text, url }); ok = true; } catch (e) { if (e && e.name === 'AbortError') return; } }
   if (!ok) { try { await navigator.clipboard.writeText(text + '\n' + url); ok = true; if (api.toast) api.toast(TX.giftCopied); } catch (e) { if (note) note.textContent = url; } }
@@ -379,7 +379,7 @@ async function giftCounts(el) {
 function storyEnd(el, s) {
   if (!el || !s) return;
   el.innerHTML = `<div class="nj-gift"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1.5-3-5-3.5-5-1.2C7 7 9.5 7 12 7zm0 0c1.5-3 5-3.5 5-1.2C17 7 14.5 7 12 7z"/></svg>
-    <div><b>${esc(TX.giftH(s.name))}</b><small>${TX.giftSub}</small><p class="nj-gift-note" aria-live="polite"></p></div>
+    <div><b>${esc(s.giftHead || TX.giftH(s.name))}</b><small>${TX.giftSub}</small><p class="nj-gift-note" aria-live="polite"></p></div>
     <button class="btn ghost small" type="button">${TX.giftBtn}</button></div>`;
   el.querySelector('button').onclick = () => gift(s, el.querySelector('.nj-gift-note'));
 }

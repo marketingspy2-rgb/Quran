@@ -9,6 +9,7 @@ const WAVE8 = (() => {
 if (typeof EXTRA === 'undefined') return {};
 const { UI, kit: K } = EXTRA;
 const { $, AR, esc, prose, fold, I, hue, hero, searchBox, savedLink, ayahLabel, draftNote, isRead } = K;
+const DAKHIL_K = 'السؤال كما يحسّه صاحبه';
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ic = {
   say: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15v10h-8l-4.5 4v-4h-2.5z"/></svg>',
@@ -60,6 +61,8 @@ UI.shubuhat = {
   },
   head(s, d, e) {
     if (!e.qawl) return '';
+    // «أسئلة من داخلك»: a believer's own honest question, not a doubt someone throws at the Quran
+    if ((e.g || e.group) === 'dakhil') return `<div class="sh-qawl"><span class="sh-k">${ic.say}${DAKHIL_K}</span><blockquote>${prose(e.qawl)}</blockquote></div>`;
     return `<div class="sh-qawl"><span class="sh-k">${ic.say}الشبهة كما يقولونها</span><blockquote>${prose(e.qawl)}</blockquote>${e.who ? `<span class="sh-qawl-who">يطرحها غالبًا: ${whoTags(d, e)}</span>` : ''}</div>`;
   },
   mid(s, d, e) {

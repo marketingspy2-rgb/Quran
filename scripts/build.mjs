@@ -279,8 +279,22 @@ function build() {
   // plain text: the English entries quote ayahs as {{2:286|text}} and italicise with *word*
   const cut = t => { t = String(t || '').replace(/\{\{[^|}]*\|([^}]*)\}\}/g, '“$1”').replace(/\{\{[^}]*\}\}/g, '').replace(/\*([^*]+)\*/g, '$1').replace(/\s+/g, ' ').trim(); return t.length > 110 ? t.slice(0, 108).replace(/\s\S*$/, '') + '…' : t; };
   const search = [];
+  // The surah stories first, found by what they talk about (الحسد finds الفلق): the words that stand out in each story
+  // (frequent in it, rare in the others), up to 30, as plain folded words. The app skips a story whose surah is already
+  // in the results by its name.
+  {
+    const foldW = w => w.toLowerCase().replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[ؤئ]/g, 'ء').replace(/^(وال|فال|بال|كال|لل|ال)/, '');
+    const textOf = s => s.paras.flatMap(p => p.items ? p.items.flat() : p.segs).map(x => x.s).join(' ');
+    const docs = stories.map(s => { const tf = new Map(); for (const w of textOf(s).split(/[^\p{L}]+/u)) { const f = foldW(w); if (f.length >= 3) tf.set(f, (tf.get(f) || 0) + 1); } return tf; });
+    const df = new Map(); for (const tf of docs) for (const w of tf.keys()) df.set(w, (df.get(w) || 0) + 1);
+    const N = docs.length, maxDf = Math.max(3, Math.round(N * 0.12));
+    stories.forEach((s, i) => {
+      const keys = [...docs[i]].filter(([w]) => df.get(w) <= maxDf && docs[i].get(w) >= 2).map(([w, n]) => [w, n * Math.log(N / df.get(w))]).sort((a, b) => b[1] - a[1]).slice(0, 30).map(x => x[0]);
+      search.push([cut(s.title), cut(s.sub), '#' + s.slug, 'story', keys.join(' ')]);
+    });
+  }
   for (const p of pro.stories) search.push([cut(p.title || p.name), cut(p.tagline), '#p/' + p.id, 'prophets', p.id]); // the id (yusuf, musa) lets a Latin spelling find the prophet
-  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([cut(e.t), cut(e.h), `#${x.id}/e/${e.id}`, x.id, ...(e.feel ? [cut(e.feel)] : [])]); } // feel: «آية لموقفك» is found by the feeling too (خايف من بكرة)
+  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([cut(e.t), cut(e.h), `#${x.id}/e/${e.id}`, x.id === 'shubuhat' && e.g === 'dakhil' ? 'dakhil' : x.id, ...(e.feel ? [cut(e.feel)] : [])]); } // feel: «آية لموقفك» is found by the feeling too (خايف من بكرة)
   for (const w of won.data.items) search.push([cut(w.title), cut(w.hook), '#wonders/' + w.id, 'wonders']);
   for (const e of lataif.index) search.push([cut(e[5]), '', '#lataif/l/' + e[0], 'lataif']);
   fs.writeFileSync(path.join(out, 'search.json'), JSON.stringify(search));

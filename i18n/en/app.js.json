@@ -578,5 +578,13 @@
 [
 "data-keep=\"off\" aria-label=\"سكّر\">",
 "data-keep=\"off\" aria-label=\"Close\">"
+],
+[
+"const STORY_LABEL = 'قصة السورة';",
+"const STORY_LABEL = 'Surah story';"
+],
+[
+"    name.story = STORY_LABEL; name.dakhil = 'أسئلة من داخلك'; // «أسئلة من داخلك» is not filed under «الشبهات» in results",
+"    name.story = STORY_LABEL; name.dakhil = 'Questions from within';"
 ]
 ]
