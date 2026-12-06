@@ -14,5 +14,13 @@
 [
 "if (n > 1) x.fillText(T.swipe + ' ←', RTL ? side : R, F.h - B.bottom0 + 70);",
 "if (n > 1) x.fillText(T.swipe + ' →', RTL ? side : R, F.h - B.bottom0 + 70);"
+],
+[
+"const STATUS = { t: 'مسودة: ما راجعها مختص شرعي بعد، والمصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب' };",
+"const STATUS = { t: 'A draft: not yet reviewed by a scholar. Its sources are listed below it.', a: 'How we write and where it comes from' };"
+],
+[
+"const STATUS_PIC = 'مسودة: ما راجعها مختص شرعي بعد.';",
+"const STATUS_PIC = 'A draft: not yet reviewed by a scholar.';"
 ]
 ]

@@ -31,3 +31,9 @@
 .cr-sheet .cr-fmt .sh-chip{padding:8px 10px;font-size:14px}
 .cr-sheet .cr-fmt .sh-chip small{font-size:11px}
 .cr-sheet .sh-acts{position:sticky;bottom:0;z-index:2;margin:14px -18px 0;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));background:var(--surface);box-shadow:0 -12px 18px -16px rgba(0,0,0,.35)}
+
+/* the review status, before the reading starts */
+.cr-status{display:flex;gap:8px;align-items:flex-start;max-width:34rem;margin:0 0 18px;padding:10px 12px;border-radius:12px;background:var(--surface2);color:var(--soft);font-size:13.5px;line-height:1.7}
+.cr-status svg{flex:0 0 auto;width:18px;height:18px;margin-top:2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.cr-status a{color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+#read .cr-status{margin:18px 0 6px}

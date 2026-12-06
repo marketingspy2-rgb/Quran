@@ -420,7 +420,7 @@
 "    ${mine ? `<p class=\"rh-take-mine\">${esc(mine.t)}</p><a class=\"link\" href=\"#daftar\">Open your notebook</a>` : `<textarea id=\"rhTakeT\" rows=\"2\" maxlength=\"600\" placeholder=\"In your own words, even one line\"></textarea><button class=\"btn ghost small\" type=\"button\" id=\"rhTakeSave\">Save it in my notebook</button>`}</div>`;"
 ],
 [
-"    addNote({ t, k: 'story', slug: s.slug, s: s.num, title: 'قصة ' + s.name + (s.sub ? ': ' + s.sub : ''), where: 'سورة ' + s.name, href: '#' + s.slug });",
+"    addNote({ t, k: 'story', slug: s.slug, s: s.num, title: s.noteTitle || 'قصة ' + s.name + (s.sub ? ': ' + s.sub : ''), where: s.noteWhere || 'سورة ' + s.name, href: '#' + s.slug });",
 "    addNote({ t, k: 'story', slug: s.slug, s: s.num, title: 'The story of ' + s.name + (s.sub ? ': ' + s.sub : ''), where: 'Surah ' + s.name, href: '#' + s.slug });"
 ],
 [

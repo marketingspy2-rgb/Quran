@@ -57,7 +57,8 @@ UI.sawa = {
   head(s, d, e) {
     if (!e.words) return '';
     return `<section class="sw-vs" aria-label="الفرق في سطر"><div class="sw-vs-top"><span class="sw-k">${ic.words}الفرق في سطر</span>${badge(d, e.daraja)}</div>
-      <div class="sw-vs-grid" style="--n:${Math.min(e.words.length, 3)}">${e.words.map((w, k) => `<div class="sw-vs-w" style="--k:${k}"><b>${esc(w.w)}</b><p>${prose(w.m)}</p></div>`).join('')}</div></section>`;
+      <div class="sw-vs-grid" style="--n:${Math.min(e.words.length, 3)}">${e.words.map((w, k) => `<div class="sw-vs-w" style="--k:${k}"><b>${esc(w.w)}</b><p>${prose(w.m)}</p></div>`).join('')}</div>
+      ${e.daraja && GLINE[e.daraja] ? `<p class="sw-vs-g">${esc(d.daraja[e.daraja])}: ${GLINE[e.daraja]}${e.daraja !== 'qawi' && e.tard ? '. وتحت تلقى: هل يمشي في كل المواضع؟' : '.'}</p>` : ''}</section>`;
   },
   verses(s, d, e) {
     if (!e.v.length) return '';

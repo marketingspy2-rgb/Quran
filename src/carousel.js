@@ -451,6 +451,8 @@ function sourcesPieces(x, B, P) {
   const blocks = [{ t: 'h', text: T.sources }];
   P.src.forEach(s => blocks.push({ t: 'li', text: s.length > 260 ? s.slice(0, 258).replace(/\s\S*$/, '') + '…' : s }));
   if (P.hasVerse) blocks.push({ t: 'li', text: T.verseSrc });
+  // doubts, rulings and the Names of Allah: the pictures carry the review status too, since they travel without the app
+  if (SENSITIVE.test(location.hash)) blocks.push({ t: 'li', text: STATUS.pic });
   return blocks;
 }
 
@@ -677,21 +679,38 @@ function linkButton() {
   };
   return b;
 }
+// Every content screen says, before the reading starts, that it is a draft no scholar has reviewed yet (a reader who
+// arrives from a shared link has not seen the method page), with the way to the method and sources.
+const STATUS = { t: 'مسودة: ما راجعها مختص شرعي بعد، والمصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب' };
+const STATUS_PIC = 'مسودة: ما راجعها مختص شرعي بعد.';
+const SENSITIVE = /^#(shubuhat|ahkam|asma|naskh)\b/;
+STATUS.pic = STATUS_PIC;
+function status(P) {
+  if (P.view.querySelector('.cr-status')) return;
+  const s = document.createElement('p'); s.className = 'cr-status';
+  s.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>${STATUS.t} <a href="#method">${STATUS.a}</a></span>`;
+  // a story: above its first line, under the cover; anything else: under the buttons below the title
+  if (P.slot) P.root.insertAdjacentElement('beforebegin', s);
+  else { const row = P.view.querySelector('.cr-row'); (row || P.title).insertAdjacentElement('afterend', s); }
+}
 function place() {
   const P = current();
   document.querySelectorAll('.cr-row').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   document.querySelectorAll('.cr-btn').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
-  if (!P || P.view.querySelector('.cr-btn')) return;
+  document.querySelectorAll('.cr-status').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
+  if (!P) return;
+  if (P.view.querySelector('.cr-btn')) { status(P); return; }
   // A story keeps its cover for reading and listening; its «احفظها صور» button waits at the end, beside «شارك القصة».
-  if (P.slot) return;
+  if (P.slot) { status(P); return; }
   const row = document.createElement('div'); row.className = 'cr-row';
   row.append(button(), linkButton());
   const after = P.sub && P.sub.previousElementSibling === P.title ? P.sub : P.title;
   after.insertAdjacentElement('afterend', row);
+  status(P);
 }
 let t = 0;
 const later = () => { clearTimeout(t); t = setTimeout(place, 160); };
-const mo = new MutationObserver(muts => { if (muts.some(m => !(host && host.contains(m.target)) && !(m.target.closest && m.target.closest('.cr-btn, .cr-row, .sh-sheet')) && ![...m.addedNodes].some(n => n.classList && (n.classList.contains('cr-btn') || n.classList.contains('cr-row'))))) later(); });
+const mo = new MutationObserver(muts => { if (muts.some(m => !(host && host.contains(m.target)) && !(m.target.closest && m.target.closest('.cr-btn, .cr-row, .cr-status, .sh-sheet')) && ![...m.addedNodes].some(n => n.classList && (n.classList.contains('cr-btn') || n.classList.contains('cr-row') || n.classList.contains('cr-status'))))) later(); });
 function start() { mo.observe(document.body, { childList: true, subtree: true }); addEventListener('hashchange', later); later(); }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 

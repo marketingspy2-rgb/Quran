@@ -619,3 +619,5 @@ html[lang="ar"] .keep ol{list-style-type:arabic-indic}
 
 /* home: one more door, the full width of the two above it */
 .home-more a.wide{grid-column:1/-1;min-height:68px}
+/* the writers' notes on a mushaf page, as the reader sees them: «تأمّل منّا» (ours) or «من وين هذا؟» (a source detail) */
+.prose p.note.tm,.prose p.note.pv{border-inline-start-color:var(--brand,#C2441F)}

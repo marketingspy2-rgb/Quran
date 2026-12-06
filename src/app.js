@@ -309,6 +309,7 @@ function surahCard(g) {
 const LIB_FIRST = 24;
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 let searchTok = 0;
+const STORY_LABEL = 'قصة السورة';
 function renderLibrary() {
   $('chips').innerHTML = FILTERS.map(([k, t]) => `<button class="chip" type="button" role="tab" data-f="${k}" aria-selected="${k === filter}">${t}</button>`).join('');
   $('topics').innerHTML = `<span class="chips-k">مواضيع</span>` + TOPICS.map(([k, t]) => `<button class="chip soft" type="button" data-t="${k}" aria-pressed="${k === topic}">${t}</button>`).join('');
@@ -355,7 +356,10 @@ function renderLibrary() {
     if (my !== searchTok) return;
     if (!rows) { out.insertAdjacentHTML('beforeend', `<p class="empty">ما قدرنا نبحث داخل الأقسام الحين، تحتاج نت أول مرة. البحث في أسماء السور شغّال.</p>`); return; }
     const name = Object.fromEntries([...EXTRA.hub.map(x => [x.id, x.t]), ...HUB.map(x => [x.h, x.t])]);
-    const hits = rows.filter(r => !PLATFORM.blocked(r.u)).map(r => [r, hit(r.h)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+    name.story = STORY_LABEL; name.dakhil = 'أسئلة من داخلك'; // «أسئلة من داخلك» is not filed under «الشبهات» in results
+    // a surah story found by its subject, unless that surah is already among the results above by its name
+    const shownNums = new Set(list.map(g => g.num)), storyOf = r => r.sec === 'story' && bySlug[r.u.slice(1)];
+    const hits = rows.filter(r => !PLATFORM.blocked(r.u) && !(storyOf(r) && shownNums.has(storyOf(r).num))).map(r => [r, hit(r.h)]).filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
     const top = hits.slice(0, 40);
     const rowsHtml = top.map(r => `<a class="qa-row" href="${esc(r.u)}"><span><b>${esc(r.t)}</b><small>${[name[r.sec], r.s].filter(Boolean).map(esc).join(' · ')}</small></span></a>`).join('');
     out.innerHTML = (secHits.length ? `<h2 class="grp">من الأقسام</h2><div class="qa-list">${secHits.join('')}</div>` : '')
@@ -469,8 +473,8 @@ async function openStory(s) {
   if (pg) pgDoneText(s, eps);
   $('finishCard').hidden = pg && !lastPg;
   $('rhTake').hidden = pg && !lastPg;
-  RIHLA.storyEnd($('rhTake'), pg ? eps[0] : s);
-  if (typeof NUJOOM !== 'undefined') NUJOOM.storyEnd($('njGift'), s);
+  RIHLA.storyEnd($('rhTake'), s.m ? MS.take(s) : pg ? eps[0] : s);
+  if (typeof NUJOOM !== 'undefined') NUJOOM.storyEnd($('njGift'), s.m ? MS.giftOf(s) : s);
   const nx = seqOf(s)[s.i + 1], pv = pg && turnable(s, seqOf(s)[s.i - 1]) ? seqOf(s)[s.i - 1] : null;
   $('aNext').hidden = !nx; $('aFinal').hidden = !!nx;
   $('aNext').classList.toggle('turn', pg && turnable(s, nx));

@@ -54,9 +54,10 @@ function sceneScreen(s, d, id) {
     </div>
     <div class="qf-bar" aria-hidden="true">${F.s.map(() => '<i></i>').join('')}</div>
     ${reduce ? '<p class="qf-hint">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للي بعده.</p>' : '<p class="qf-hint">اضغط على المشهد عشان توقفه أو تكمله.</p>'}
-    <details class="x-src"><summary>${I.book}<span>الحديث اللي يحكيه المشهد <b>صحيح مسلم</b></span></summary>
+    <details class="x-src"><summary>${I.book}<span>الحديث اللي يحكيه المشهد <b>${esc(F.hdHead || 'صحيح مسلم')}</b></span></summary>
+      ${F.hdNote ? `<p class="x-src-note">${esc(F.hdNote)}</p>` : ''}
       ${F.hd.map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>`).join('')}
-      <p class="x-src-note">ما رسمنا وجه أحد، ولا النبي صلى الله عليه وسلم ولا أصحابه. الأشكال رموز بس.</p></details>
+      <p class="x-src-note">ما رسمنا وجه أحد، ولا النبي صلى الله عليه وسلم ولا أصحابه. الأشكال رموز تمثّل المعنى، مو صورة لما حدث.</p></details>
     ${F.e && d.byId[F.e] ? `<a class="qf-more" href="#${s}/e/${F.e}">اقرأ القصة كاملة: ${esc(d.byId[F.e].t)}${I.chev}</a>` : ''}${draftNote}</div>`;
   window.scrollTo(0, 0);
   const st0 = $('qfStage'), layers = [...st0.querySelectorAll('[data-l]')], bars = [...K.root().querySelectorAll('.qf-bar i')];
