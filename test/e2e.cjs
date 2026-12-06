@@ -358,6 +358,9 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.match(await page.textContent('#rKicker'), /^سورة الإخلاص والفلق والناس · مع المصحف · الجزء ٣٠$/);
   assert.ok(await page.isVisible('#aFinal'));
   assert.match(await page.textContent('#aFinal'), /صفحة ١/);
+  assert.doesNotMatch(await page.textContent('#aFinal'), /خلصت المصحف/, 'reaching page 604 is not finishing the mushaf');
+  assert.doesNotMatch(await page.textContent('#rhTake'), /النبأ/, 'the end-of-juz question is about this juz, not its first surah');
+  assert.ok(!(await page.textContent('#rBody')).includes('ملاحظة تحريرية'), 'no team wording in the page');
   await shot(page, '9-mushaf-604');
   await reader.close();
 

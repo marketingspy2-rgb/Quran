@@ -681,14 +681,21 @@ function linkButton() {
 }
 // Every content screen says, before the reading starts, that it is a draft no scholar has reviewed yet (a reader who
 // arrives from a shared link has not seen the method page), with the way to the method and sources.
-const STATUS = { t: 'مسودة: ما راجعها مختص شرعي بعد، والمصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب' };
+const STATUS = { t: 'مسودة: ما راجعها مختص شرعي بعد، والمصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };
 const STATUS_PIC = 'مسودة: ما راجعها مختص شرعي بعد.';
 const SENSITIVE = /^#(shubuhat|ahkam|asma|naskh)\b/;
 STATUS.pic = STATUS_PIC;
+const esc0 = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function status(P) {
-  if (P.view.querySelector('.cr-status')) return;
-  const s = document.createElement('p'); s.className = 'cr-status';
-  s.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>${STATUS.t} <a href="#method">${STATUS.a}</a></span>`;
+  const had = P.view.querySelector('.cr-status');
+  if (had && had.dataset.h === location.hash) return;
+  if (had) had.remove();
+  const s = document.createElement('p'); s.className = 'cr-status'; s.dataset.h = location.hash;
+  // content/site.json «reviewed»: { "<route without #>": { "by": "<reviewer>", "d": "<date>" } }, filled only after a
+  // scholar has reviewed that very screen (never a whole section from a sample)
+  const rv = typeof SITE_DATA !== 'undefined' && SITE_DATA && SITE_DATA.reviewed && SITE_DATA.reviewed[location.hash.slice(1)];
+  if (rv && rv.by) s.classList.add('ok');
+  s.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>${rv && rv.by ? esc0(STATUS.ok(rv.by, rv.d || '')) : STATUS.t} <a href="#method">${STATUS.a}</a></span>`;
   // a story: above its first line, under the cover; anything else: under the buttons below the title
   if (P.slot) P.root.insertAdjacentElement('beforebegin', s);
   else { const row = P.view.querySelector('.cr-row'); (row || P.title).insertAdjacentElement('afterend', s); }

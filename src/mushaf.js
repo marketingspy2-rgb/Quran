@@ -92,7 +92,7 @@ function reader(s, eps) {
   if (!MUSHAF[s.i + 1]) {
     const f = $('aFinal'), n = doneCount(MUSHAF);
     if (f) f.textContent = n >= MUSHAF.length ? 'وبهذا خلصت المصحف صفحة صفحة. افتحه من جديد على صفحة ١، واقرأ «الحمد لله رب العالمين» بعين ثانية.'
-      : `هذي آخر صفحة في المصحف. قريت ${AR(n)} من ${AR(MUSHAF.length)} صفحة، والباقي تلقاه في «مع المصحف» من حيث وقفت.`;
+      : `هذي آخر صفحة في المصحف. قريت ${AR(n)} من ${AR(MUSHAF.length)} صفحة: كمّل الباقي من «مع المصحف»، أو ابدأ من صفحة ١.`;
   }
 }
 // The page strip: the pages of this juz.
