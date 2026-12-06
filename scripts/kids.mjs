@@ -40,6 +40,12 @@ const PEOPLE = /[\u{1F466}-\u{1F487}\u{1F574}-\u{1F575}\u{1F57A}\u{1F590}\u{1F59
 // cleaned out, so the card carries them to cut a long verse into pieces («رتّب أجزاء الآية», آية الكرسي).
 let RAW = null;
 function stops(s, n, text) {
+  // English edition: the Saheeh meaning has no stop marks, so a long verse is cut after each sentence (. ; ? !).
+  if (EN()) {
+    const w = text.split(' '), out = [];
+    w.forEach((x, i) => { if (i && i < w.length - 1 && /[.;?!]["'”’)\]]*$/.test(x)) out.push(i + 1); });
+    return out;
+  }
   RAW ||= JSON.parse(fs.readFileSync(path.join(root, 'data/quran-simple.json'), 'utf8'));
   const out = [];
   let w = 0;
