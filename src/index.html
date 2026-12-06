@@ -21,9 +21,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/vazirmatn-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-/*CSS*/
-</style>
+<link rel="stylesheet" href="__ASSETS__app.__VERSION__.css">
 </head>
 <body>
 
@@ -253,19 +251,7 @@
 
 <canvas id="confetti" aria-hidden="true"></canvas>
 <noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>
-<script>
-const STORIES = "__DATA__";
-const MUSHAF = "__MUSHAF__";
-const MUSHAF_START = "__MUSHAF_START__";
-const GLOSS = "__GLOSS__";
-const TADABBUR_DATA = "__TADABBUR__";
-const WONDERS = "__WONDERS__";
-const LATAIF_DATA = "__LATAIF__";
-const EXTRA_DATA = "__EXTRA__";
-const TEACHER_DATA = "__TEACHER__";
-const SITE_DATA = "__SITE__";
-const VERSION = "__VERSION__";
-/*JS*/
-</script>
+<!-- the app itself, with its data: one file per version (scripts/build.mjs), kept by the browser until the next version -->
+<script src="__ASSETS__app.__VERSION__.js"></script>
 </body>
 </html>

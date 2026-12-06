@@ -103,7 +103,7 @@ function item(e, opts = {}) {
 const head = (title, sub, back = '#lataif') => `<div class="lt-top"><a class="round" href="${back}" aria-label="رجوع">${I.back}</a></div>
   <h1 class="lt-h1">${title}</h1>${sub ? `<p class="lt-sub">${sub}</p>` : ''}`;
 const loading = () => '<div class="lt-loading" aria-live="polite"><i></i><i></i><i></i></div>';
-const failed = () => `<div class="lt-empty"><p>ما قدرنا نجيب اللطائف. تأكد من النت وجرّب مرة ثانية.</p><button class="btn ghost small" type="button" onclick="location.reload()">جرّب مرة ثانية</button></div>`;
+const failed = () => `<div class="lt-empty"><p>ما قدرنا نجيب اللطائف. تأكد من النت وجرّب مرة ثانية.</p><button class="btn ghost small" type="button" data-reload>جرّب مرة ثانية</button></div>`;
 
 // The note of the day: the same for everyone on a given date, skipping ones you already read when possible.
 function todays() {

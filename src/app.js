@@ -30,6 +30,9 @@ const epsOf = s => s.m ? MS.juzOf(s) : SURAHS.find(g => g.num === s.num).eps;
 const epLabel = s => s.pg ? 'صفحة ' + AR(s.pg) : 'الحلقة ' + ORD[s.ep];
 const unitsLabel = (g, n) => (g.eps[0].pg ? (n <= 10 ? AR(n) + ' صفحات' : AR(n) + ' صفحة') : AR(n) + ' حلقات');
 
+// «جرّب مرة ثانية» buttons (data-reload) reload the page: no inline onclick, so the page's script policy can forbid them.
+document.addEventListener('click', e => { if (e.target.closest('[data-reload]')) location.reload(); });
+
 // The language switch remembers the choice, so the app opens in that language next time.
 // It also keeps the reader where they are: the same story or screen opens in the other language.
 document.addEventListener('click', e => {

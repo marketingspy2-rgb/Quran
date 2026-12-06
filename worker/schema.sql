@@ -20,3 +20,7 @@ CREATE TABLE IF NOT EXISTS gifts (g TEXT NOT NULL, slug TEXT NOT NULL, v TEXT NO
 -- The anonymous count (worker/count.js makes this table itself on first use; listed here so the schema is complete):
 -- one row per day, edition, event and key, and how many times it happened. Nothing in it belongs to a visitor.
 CREATE TABLE IF NOT EXISTS counts (day TEXT NOT NULL, lang TEXT NOT NULL, ev TEXT NOT NULL, k TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, lang, ev, k));
+-- worker/store.js (made on first use too): the editor's extra explanations, one row each, and "only N tries" counters.
+CREATE TABLE IF NOT EXISTS notes (id TEXT PRIMARY KEY, data TEXT NOT NULL, at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS rl (k TEXT PRIMARY KEY, n INTEGER NOT NULL, exp INTEGER NOT NULL);
