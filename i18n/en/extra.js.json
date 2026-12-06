@@ -6,7 +6,7 @@
 ["    d.byId = Object.fromEntries(","    d.names = SN;\n    d.byId = Object.fromEntries("],
 ["aria-label=\"محفوظ\"","aria-label=\"Saved\""],
 ["aria-label=\"رجوع\"","aria-label=\"Back\""],
-["<p>ما قدرنا نجيب المحتوى. تأكد من النت وجرّب مرة ثانية.</p><button class=\"btn ghost small\" type=\"button\" onclick=\"location.reload()\">جرّب مرة ثانية</button>","<p>We couldn't load this. Check your connection and try again.</p><button class=\"btn ghost small\" type=\"button\" onclick=\"location.reload()\">Try again</button>"],
+["<p>ما قدرنا نجيب المحتوى. تأكد من النت وجرّب مرة ثانية.</p><button class=\"btn ghost small\" type=\"button\" data-reload>جرّب مرة ثانية</button>","<p>We couldn't load this. Check your connection and try again.</p><button class=\"btn ghost small\" type=\"button\" data-reload>Try again</button>"],
 ["هذا القسم مسودة، ولسه ما راجعه مختص شرعي. تحت كل موضوع أسماء الكتب اللي أخذنا منها ونص كلامهم.","This section is a draft and hasn\\'t been reviewed by a qualified scholar yet. Under every topic you\\'ll find the books we drew on and their own words."],
 ["aria-label=\"${S.ulum ? 'علوم القرآن' : 'الأقسام'}\"","aria-label=\"${S.ulum ? 'Sciences of the Qur’an' : 'Sections'}\""],
 ["<span class=\"pill\">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} ${S.unit || 'موضوع'}`}</span>","<span class=\"pill\">${read ? `Read ${read} of ${d.items.length}` : `${d.items.length} ${unitW(s, d.items.length)}`}</span>"],

@@ -46,8 +46,10 @@ const files = walk(dir).map(p => {
   return { p, buf, h: crypto.createHash('sha256').update(buf).digest('hex').slice(0, 16), t: TYPES[path.extname(p)] || 'application/octet-stream' };
 });
 const live = new Map((await call('GET')).map(f => [f.path, f.h]));
-const LAST = ['sw.js', 'index.html'];
-const changed = files.filter(f => live.get(f.p) !== f.h).sort((a, b) => LAST.indexOf(a.p) - LAST.indexOf(b.p));
+// Every edition's shell (index.html, en/index.html...) and worker go after the files they name (app.<version>.js/.css).
+const last = p => /(^|\/)index\.html$/.test(p) ? 2 : /(^|\/)sw\.js$/.test(p) ? 1 : 0;
+const LAST = files.map(f => f.p).filter(last);
+const changed = files.filter(f => live.get(f.p) !== f.h).sort((a, b) => last(a.p) - last(b.p));
 const gone = [...live.keys()].filter(p => !files.some(f => f.p === p));
 console.log(`${files.length} files, ${changed.length} to upload, ${gone.length} to remove${dry ? ' (dry run)' : ''}`);
 if (dry) { changed.forEach(f => console.log('  +', f.p)); gone.forEach(p => console.log('  -', p)); process.exit(0); }

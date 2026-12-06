@@ -351,21 +351,17 @@ function build() {
   const page = pageBlock({ title: P.site, desc: P.desc, site: P.site, image: (EN ? '../' : '') + 'og/app.jpg',
     boot: bootOf(ogInfo, ogInfo.first, fs.readFileSync(path.join(out, 'stories', `${ogInfo.first}.html`), 'utf8')) });
 
+  // The app's script and styles are files of their own, named by version (app.<version>.js / .css): the browser keeps
+  // them until the next version, the page itself stays small, and the page's script policy (worker/csp.js) can allow
+  // only scripts from the app's own address plus the few small scripts written in the page.
+  const assets = EN ? `/${LANG}/` : '/';
+  let appJs = `const STORIES = ${data};\nconst MUSHAF = ${mushafData};\nconst MUSHAF_START = ${startData};\nconst GLOSS = ${glossData};\n` +
+    `const TADABBUR_DATA = ${tadabburDataX};\nconst WONDERS = ${wonDataX};\nconst LATAIF_DATA = ${lataifDataX};\nconst EXTRA_DATA = ${extraDataX};\n` +
+    `const TEACHER_DATA = ${teacherData};\nconst SITE_DATA = ${siteData};\nconst VERSION = ${JSON.stringify(version)};\n` + js;
   let shell = rd('src/index.html')
     .replace('<!--page--><!--/page-->', () => page)
-    .replace('/*CSS*/', () => css)
-    .replace('/*JS*/', () => js)
-    .replace('"__DATA__"', () => data)
-    .replace('"__MUSHAF__"', () => mushafData)
-    .replace('"__MUSHAF_START__"', () => startData)
-    .replace('"__GLOSS__"', () => glossData)
-    .replace('"__TADABBUR__"', () => tadabburDataX)
-    .replace('"__WONDERS__"', () => wonDataX)
-    .replace('"__LATAIF__"', () => lataifDataX)
-    .replace('"__EXTRA__"', () => extraDataX)
-    .replace('"__TEACHER__"', () => teacherData)
-    .replace('"__SITE__"', () => siteData)
-    .replace('__VERSION__', version)
+    .replaceAll('__ASSETS__', assets)
+    .replaceAll('__VERSION__', version)
     .replace('/*LIVE*/["en"]', () => JSON.stringify(liveLangs().filter(k => k !== 'ar')));
   if (EN && !XL) {
     // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).
@@ -384,7 +380,10 @@ function build() {
       ["$('gSrc').textContent = 'Saheeh International'", `$('gSrc').textContent = ${JSON.stringify(L.verses.label)}`]];
     // right to left: the ayah reference (93:1-2) after an Arabic-script surah name keeps its order
     if (L.dir === 'rtl') fix.push(["$('gRef').textContent = `${name(keys[0][0])} ${el.dataset.r}`", "$('gRef').textContent = `${name(keys[0][0])} \u2066${el.dataset.r}\u2069`"]);
-    for (const [a, b] of fix) { if (!shell.includes(a)) throw new Error(`${LANG} edition: "${a}" not found in the English shell; update the fix list in build.mjs`); shell = shell.split(a).join(b); }
+    for (const [a, b] of fix) {
+      if (!shell.includes(a) && !appJs.includes(a)) throw new Error(`${LANG} edition: "${a}" not found in the English shell; update the fix list in build.mjs`);
+      shell = shell.split(a).join(b); appJs = appJs.split(a).join(b);
+    }
     // Sections not translated yet: their files are left out (the page already switches them off, see LANG_OFF).
     const gone = new Set(langOff(rd('src/app.js'), extra.hub).flatMap(id => SECTION_FILES[id] || []));
     // extra/<id>.json and its parts (extra/<id>-*.json) belong to section <id>
@@ -399,6 +398,9 @@ function build() {
     const n = translationGaps(LANG);
     if (n) console.log(`  ${LANG}: ${n} UI texts not translated yet (shown in English); list: node scripts/langs.mjs gaps ${LANG}`);
   }
+  for (const f of fs.readdirSync(out)) if (/^app\.[0-9a-f]+\.(js|css)$/.test(f)) fs.rmSync(path.join(out, f));
+  fs.writeFileSync(path.join(out, `app.${version}.js`), appJs);
+  fs.writeFileSync(path.join(out, `app.${version}.css`), css);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
   // catalog.json: what the admin control panel (qisas-admin /control) lists: the doors and sections as the app shows
   // them, and every surah with its story slugs. Arabic edition only; the panel reads it from the live files.
@@ -406,14 +408,14 @@ function build() {
 
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
-  const precache = ['./', 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
+  const precache = ['./', `app.${version}.js`, `app.${version}.css`, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
     ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`, ...files.filter(f => f === 'prophets/index.json'), 'lataif/index.json'];
   // (a file a language left out is not precached)
   for (let i = precache.length - 1; i > 0; i--) if (!fs.existsSync(path.join(out, precache[i]))) precache.splice(i, 1);
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
-  const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);
-  console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb} KB, version ${version})`);
+  const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
+  console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb('index.html')} KB, script ${kb(`app.${version}.js`)} KB, styles ${kb(`app.${version}.css`)} KB, version ${version})`);
 }
 
 // The files each section owns (fetched only when it is opened), for an edition where the section is switched off.

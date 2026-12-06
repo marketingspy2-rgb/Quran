@@ -9,6 +9,8 @@
 // Kits: a teacher's arrangement of a ready lesson. Reviewed lesson cards are referenced by id and can be
 // hidden or reordered, never edited; the teacher's own cards are stored as text and marked «من المعلم».
 
+import { tries, addTry } from './store.js';
+
 const enc = new TextEncoder();
 const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 const rand = n => hex(crypto.getRandomValues(new Uint8Array(n)));
@@ -39,11 +41,11 @@ function recoveryCode() {
 }
 const normRecovery = v => String(v || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 
-// A few failures in a row from one address lock that action for 15 minutes (kept in KV like the PIN limit).
+// A few failures in a row from one address lock that action for 15 minutes (counted like the PIN limit: worker/store.js).
 async function limited(env, req, what, fail) {
-  if (!env.APP) return false;
-  const k = 'rl:' + what + ':' + (req.headers.get('CF-Connecting-IP') || 'local'), n = +(await env.APP.get(k) || 0);
-  if (fail) await env.APP.put(k, String(n + 1), { expirationTtl: 900 });
+  if (!env.APP && !env.DB) return false;
+  const k = 'rl:' + what + ':' + (req.headers.get('CF-Connecting-IP') || 'local');
+  const n = fail ? await addTry(env, k, 900) - 1 : await tries(env, k);
   return n >= (what === 'join' ? 20 : 8);
 }
 
