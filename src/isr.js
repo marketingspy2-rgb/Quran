@@ -36,6 +36,36 @@ const ART = {
     ${L('words', 'qf-rise', [0, 1, 2].map(i => `<rect x="${250 + i * 25}" y="${330 - i * 34}" width="${300 - i * 50}" height="10" rx="5" class="qf-word" style="--d:${i * .35}s"/>`).join(''))}
     ${L('dua', 'qf-rise', [0, 1, 2, 3].map(i => `<path d="M${250 + i * 100} 380 C${240 + i * 100} 300 ${280 + i * 100} 220 ${260 + i * 100} 120" class="qf-dua" style="--d:${i * .3}s"/>`).join(''))}
     ${L('answer', 'qf-fade', [0, 1, 2, 3].map(i => `<circle cx="${260 + i * 100}" cy="118" r="9" class="qf-ans" style="--d:${.4 + i * .35}s"/>`).join(''))}`,
+  // قد فعلت: four lines of the dua; each lights up and gets its seal.
+  qad: () => `${L('page', 'qf-sky', `<g class="qf-stars">${stars()}</g>${[200, 255, 310, 365].map(y => `<rect x="170" y="${y}" width="520" height="14" rx="7" class="qf-line"/>`).join('')}`)}
+    ${[200, 255, 310, 365].map((y, i) => L('r' + (i + 1), 'qf-fade', `<rect x="170" y="${y}" width="520" height="14" rx="7" class="qf-line on"/><g class="qf-seal" transform="translate(120 ${y + 7})"><circle r="26"/><path d="M-10 0l7 7 13-14"/></g>`)).join('')}
+    ${L('glow', 'qf-fade', `<rect width="${W}" height="${H}" fill="url(#qfGlowM)"/>`)}
+    <defs><radialGradient id="qfGlowM" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ffe3a3" stop-opacity=".35"/><stop offset="1" stop-color="#ffe3a3" stop-opacity="0"/></radialGradient></defs>`,
+  // الأغلال تنفك: a knotted rope holding a load; the knots go and the rope falls slack.
+  aghlal: () => `${L('rope', 'qf-fade', `<path d="M40 290 C200 260 300 330 400 300 S620 260 760 290" class="qf-rope"/>`)}
+    ${L('load', 'qf-fade', `<path d="M400 302 L400 370" class="qf-rope thin"/><rect x="335" y="370" width="130" height="90" rx="12" class="qf-block"/>`)}
+    ${L('knots', 'qf-fade', [[190, 280, 'قطع الجلد'], [400, 300, 'تحريم الغنائم'], [610, 278, 'طيبات حُرّمت']].map(([x, y, t]) => `<g transform="translate(${x} ${y})"><circle r="17" class="qf-knot"/><text y="-30" class="qf-lbl">${t}</text></g>`).join(''))}
+    ${L('book', 'qf-fade', `<g transform="translate(640 410)"><path d="M-70 -30 Q-35 -42 0 -28 Q35 -42 70 -30 V30 Q35 18 0 32 Q-35 18 -70 30Z" class="qf-book"/><path d="M0 -28 V32" class="qf-book-l"/></g>`)}
+    ${L('loose', 'qf-drop', `<path d="M40 420 C220 470 330 400 430 450 S640 470 760 430" class="qf-rope loose"/>`)}
+    ${L('light', 'qf-fade', `<rect width="${W}" height="${H}" fill="url(#qfGlowA)"/>`)}
+    <defs><radialGradient id="qfGlowA" cx="50%" cy="10%" r="80%"><stop offset="0" stop-color="#ffe3a3" stop-opacity=".45"/><stop offset="1" stop-color="#ffe3a3" stop-opacity="0"/></radialGradient></defs>`,
+  // كان عليهم وصار لنا: a grey card turns into a gold one, five times.
+  qablbad: () => `${L('stage', 'qf-sky', `<g class="qf-stars">${stars()}</g>`)}
+    ${[1, 2, 3, 4, 5].map(i => L('c' + i, 'qf-swap', `<rect x="490" y="230" width="230" height="230" rx="22" class="qf-card kan"/><text x="605" y="350" class="qf-num dim">${'١٢٣٤٥'[i - 1]}</text><text x="605" y="430" class="qf-lbl dim">كان عليهم</text>
+      <path d="M470 345 H330 M360 315 L330 345 L360 375" class="qf-arrow"/><rect x="80" y="230" width="230" height="230" rx="22" class="qf-card sar"/><text x="195" y="350" class="qf-num">${'١٢٣٤٥'[i - 1]}</text><text x="195" y="430" class="qf-lbl gold">وصار لنا</text>`)).join('')}
+    ${L('all', 'qf-fade', [0, 1, 2, 3, 4].map(i => `<circle cx="${200 + i * 100}" cy="340" r="30" class="qf-ans on" style="--d:${i * .25}s"/>`).join(''))}`,
+  // السبت والجمعة: the sea and its fish, the week, then a market that stops for the prayer and comes back to life.
+  sabt: () => `${L('sea', 'qf-fade', `<rect y="260" width="${W}" height="240" class="qf-water"/>${[280, 320, 370].map((y, i) => `<path d="M0 ${y} Q100 ${y - 12} 200 ${y} T400 ${y} T600 ${y} T800 ${y}" class="qf-wave" style="--d:${i * .6}s"/>`).join('')}`)}
+    ${L('fish', 'qf-rise', [...Array(14)].map((_, i) => `<path d="M${60 + i * 52} ${268 + (i % 3) * 10} q14 -9 28 0 q-14 9 -28 0 l-9 -6 v12z" class="qf-fish" style="--d:${(i % 5) * .2}s"/>`).join(''))}
+    ${L('week', 'qf-fade', ['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'].map((t, i) => `<g transform="translate(${700 - i * 100} 320)"><circle r="36" class="qf-day${i === 0 ? ' sat' : ''}"/><text y="74" class="qf-lbl small">${t}</text></g>`).join(''))}
+    ${L('friday', 'qf-fade', `<circle cx="100" cy="320" r="44" class="qf-day fri"/>`)}
+    ${L('market', 'qf-fade', [0, 1, 2, 3, 4].map(i => `<g transform="translate(${90 + i * 150} 300)"><path d="M-55 0 L-45 -40 H45 L55 0Z" class="qf-awn"/><rect x="-50" y="0" width="100" height="70" class="qf-stall"/></g>`).join(''))}
+    ${L('still', 'qf-fade', `<rect width="${W}" height="${H}" fill="#070b1d" opacity=".55"/><g transform="translate(400 440)"><circle r="40" class="qf-day fri"/><path d="M0 -22 V0 L14 10" class="qf-hand"/></g>`)}
+    ${L('busy', 'qf-fade', [...Array(18)].map((_, i) => `<circle cx="${60 + (i * 41) % 700}" cy="${410 + (i % 3) * 18}" r="7" class="qf-dot" style="--d:${(i % 6) * .3}s"/>`).join(''))}`,
+  // خمسون صارت خمسًا: one number in the sky, from fifty down to five.
+  khamsun: () => `${L('sky', 'qf-sky', `<g class="qf-stars">${stars()}</g>`)}
+    ${[['n50', '٥٠'], ['n40', '٤٠'], ['n30', '٣٠'], ['n20', '٢٠'], ['n10', '١٠'], ['n5', '٥']].map(([k, t]) => L(k, 'qf-swap', `<text x="400" y="400" class="qf-big-n">${t}</text>`)).join('')}
+    ${L('glow', 'qf-fade', `<circle cx="400" cy="330" r="140" class="qf-halo"/>`)}`,
 };
 
 // ---------- the scene player ----------
@@ -54,8 +84,8 @@ function sceneScreen(s, d, id) {
     </div>
     <div class="qf-bar" aria-hidden="true">${F.s.map(() => '<i></i>').join('')}</div>
     ${reduce ? '<p class="qf-hint">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للي بعده.</p>' : '<p class="qf-hint">اضغط على المشهد عشان توقفه أو تكمله.</p>'}
-    <details class="x-src"><summary>${I.book}<span>الحديث اللي يحكيه المشهد <b>صحيح مسلم</b></span></summary>
-      ${F.hd.map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>`).join('')}
+    <details class="x-src"><summary>${I.book}<span>من وين أخذنا كلام المشهد؟ <b>${[...new Set([...F.hd, ...(F.src || [])].map(x => x.n.split('،')[0]))].map(esc).join('، و')}</b></span></summary>
+      ${F.hd.map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>`).join('')}${(F.src || []).map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}
       <p class="x-src-note">ما رسمنا وجه أحد، ولا النبي صلى الله عليه وسلم ولا أصحابه. الأشكال رموز بس.</p></details>
     ${F.e && d.byId[F.e] ? `<a class="qf-more" href="#${s}/e/${F.e}">اقرأ القصة كاملة: ${esc(d.byId[F.e].t)}${I.chev}</a>` : ''}${draftNote}</div>`;
   window.scrollTo(0, 0);
@@ -72,7 +102,7 @@ function sceneScreen(s, d, id) {
     setTimeout(() => {
       if (gone()) return;
       cap.innerHTML = `<p>${esc(c.c)}</p>${c.sub ? `<small>${esc(c.sub)}</small>` : ''}`; cap.classList.add('in');
-      big.textContent = c.big || ''; big.classList.toggle('verse', /^﴿/.test(c.big || '')); if (c.big) big.classList.add('in');
+      big.textContent = c.big || ''; big.classList.toggle('verse', /^﴿/.test(c.big || '')); big.classList.toggle('long', !/^﴿/.test(c.big || '') && (c.big || '').length > 14); if (c.big) big.classList.add('in');
     }, reduce ? 0 : 420);
     next(c.d * 1000);
   }
@@ -96,6 +126,11 @@ function sceneScreen(s, d, id) {
   P.at = 0; P.paused = false; scene();
 }
 addEventListener('hashchange', () => { if (!/^#qadfaalt\/f\//.test(location.hash)) halt(); });
+
+// A still of a scene: its picture with the layers of its fullest scene on.
+const thumb = F => { const on = new Set(F.s.reduce((a, c) => (c.on || []).length > a.length ? c.on : a, [])); return ART[F.id]().replace(/data-l="(\w+)" class="qf-l /g, (m, l) => on.has(l) ? `data-l="${l}" class="qf-l on ` : m); };
+const fcard = (s, F, i) => `<a class="qf-fcard" href="#${s}/f/${F.id}" style="--i:${i}"><span class="qf-fcard-art"><svg class="qf-art" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${thumb(F)}</svg><span class="qf-fcard-go">${ic.play}</span></span>
+  <span class="qf-fcard-in"><small>${esc(F.k)}</small><b>${esc(F.t)}</b></span></a>`;
 
 // ---------- the two verses as a path of phrases ----------
 function path(s, d) {
@@ -127,12 +162,12 @@ function shelf(s, d, k) {
 
 UI.qadfaalt = {
   home(s, d) {
-    const F = (d.films || [])[0];
+    const films = (d.films || []).filter(F => ART[F.id]);
     return `${hero(s, d)}
       <p class="x-sub qf-intro">آخر آيتين في سورة البقرة. لما نزلت الآية اللي قبلها خاف الصحابة وقالوا «لا نطيقها»، فعلّمهم النبي صلى الله عليه وسلم يقولون «سمعنا وأطعنا»، فنزلت هالآيتين، ومع كل دعوة فيها جاء الجواب من الله: «قد فعلت». هنا نمشي معها جملة جملة، ونوقف عند «ولا تحمل علينا إصرا»: وش هو الإصر، ووش كان على اللي قبلنا، وكيف خفّف الله عنا.</p>
       <div class="qf-two"><span class="qf-two-k">الآيتين، اضغط على أي جملة</span>${path(s, d)}</div>
-      ${F && ART[F.id] ? `<a class="qf-fcard" href="#${s}/f/${F.id}"><span class="qf-fcard-art"><svg class="qf-art" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ART[F.id]().replace(/data-l="(sky|stand|light|dua|answer)" class="qf-l /g, 'data-l="$1" class="qf-l on ')}</svg><span class="qf-fcard-go">${ic.play}</span></span>
-        <span class="qf-fcard-in"><small>${esc(F.k)} · أقل من دقيقة</small><b>${esc(F.t)}</b><span>من «لا نطيقها» إلى «قد فعلت»، يشتغل لحاله</span></span></a>` : ''}
+      ${films.length ? `<h2 class="x-h2 qf-films-h">${ic.play}مشاهد متحركة<small>كل مشهد أقل من دقيقة، ويشتغل لحاله</small></h2>
+        <div class="qf-films">${films.map((F, i) => fcard(s, F, i)).join('')}</div>` : ''}
       ${searchBox()}<div id="xMain">${d.groups.map(([k]) => shelf(s, d, k)).join('')}${savedLink(s)}${draftNote}</div>`;
   },
   route(s, d, kind, id) {
@@ -148,11 +183,11 @@ UI.qadfaalt = {
     if (e.kan && e.sar) return `<div class="qf-cmp" id="qfCmp"><div class="qf-side kan"><small>كان عليهم</small><b>${esc(e.kan.t)}</b><p>${esc(e.kan.d)}</p>${tag(d, e.kan)}</div>
       <span class="qf-cmp-ar" aria-hidden="true">${ic.arrow}</span>
       <div class="qf-side sar"><small>وصار لنا</small><b>${esc(e.sar.t)}</b><p>${esc(e.sar.d)}</p>${tag(d, e.sar)}</div></div>`;
-    const F = e.g === 'layla' && (d.films || []).find(f => f.e === e.id);
-    return F ? `<a class="qf-more top" href="#${s}/f/${F.id}">${ic.play}شوف القصة مشهد متحرك (أقل من دقيقة)${I.chev}</a>` : '';
+    return '';
   },
   after(s, d, e) {
-    return e.amal ? `<div class="qf-you"><span class="qf-you-k">${ic.you}وأنت؟</span><p>${prose(e.amal)}</p></div>` : '';
+    const F = (d.films || []).find(f => f.e === e.id && ART[f.id]);
+    return (F ? `<a class="qf-more" href="#${s}/f/${F.id}">${ic.play}شوفه مشهد متحرك: ${esc(F.t)}${I.chev}</a>` : '') + (e.amal ? `<div class="qf-you"><span class="qf-you-k">${ic.you}وأنت؟</span><p>${prose(e.amal)}</p></div>` : '');
   },
   wireEntry(s, d, e) {
     const c = $('qfCmp'); if (!c || still()) return;
