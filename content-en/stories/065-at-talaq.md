@@ -152,7 +152,7 @@ And al-Sa'di says the command here is of two kinds: "the laws and religious ruli
 
 And the goal? {{65:12|so you may know that Allah is over all things competent and that Allah has encompassed all things in knowledge}}. Al-Sa'di says: "So when they know Him by His holy attributes and His Most Beautiful Names, and worship Him, love Him, and fulfill His right; this is the intended goal."
 
-And do you remember At-Tahrim, which we've already passed on our journey? There, a secret between two wives, and the Prophet ﷺ said: {{66:3|I was informed by the Knowing, the Acquainted}}. And here: {{65:12|Allah has encompassed all things in knowledge}}. Al-Biqa'i says that At-Tahrim came after At-Talaq in the mushaf (the written copy of the Qur'an) to give you a living example of this all-encompassing knowledge. In other words, the One whose knowledge encompasses everything knows even what happens in your room.
+In Surah At-Tahrim, the next one in the mushaf, there is a secret between two wives, and the Prophet ﷺ said: {{66:3|I was informed by the Knowing, the Acquainted}}. And here: {{65:12|Allah has encompassed all things in knowledge}}. Al-Biqa'i says that At-Tahrim came after At-Talaq in the mushaf (the written copy of the Qur'an) to give you a living example of this all-encompassing knowledge. In other words, the One whose knowledge encompasses everything knows even what happens in your room.
 
 And the surah's name is At-Talaq, "Divorce." Al-Muyassar says: "because it explained the rulings of divorce and how it is done, and the rulings on the waiting period, maintenance and housing that follow from it." But after you've read it, you'll feel that taqwa is the soul of the whole surah, because behind every ruling in it is taqwa.
 

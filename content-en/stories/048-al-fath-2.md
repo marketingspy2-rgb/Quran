@@ -46,7 +46,7 @@ Khaybar was only the beginning. Al-Sa'di says: "So do not think it is the only o
 
 Then {{48:21|And [He promises] other [victories] that you were [so far] unable to [realize]}}. Meaning there are things you still can't manage. But {{48:21|which Allah has already encompassed}}.
 
-Remember Surah Qaf? How Allah's power encompasses everything. It's the same idea here. The thing you can't manage, Allah already has it surrounded.
+Surah Qaf also speaks of how Allah's power encompasses everything. It's the same idea here. The thing you can't manage, Allah already has it surrounded.
 
 {{48:22|And if those [Makkans] who disbelieve had fought you, they would have turned their backs [in flight]. Then they would not find a protector or a helper}}
 

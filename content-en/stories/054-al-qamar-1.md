@@ -26,7 +26,7 @@ Remember the question of our journey through this juz' (one of the thirty parts 
 
 You'll see the answer now.
 
-And do you remember Ar-Rahman (The Most Merciful), which came before it in our journey? There, a single question was repeated thirty-one times. And here too there is a question that repeats. But a different question. You'll recognize it shortly.
+If you read the story of Ar-Rahman (The Most Merciful) before this one, there a single question was repeated thirty-one times. And here too there is a question that repeats. But a different question. You'll recognize it shortly.
 
 ## {{54:1|The Hour has come near}}
 

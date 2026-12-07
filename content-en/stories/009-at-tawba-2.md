@@ -125,7 +125,7 @@ And al-Sa'di explains tranquillity (*sakinah*): "what Allah places in the hearts
 
 The lesson? Don't rely on numbers. Or on your strength. Or on your money. Rely on Allah.
 
-And do you remember Qarun? {{28:78|I was only given it because of knowledge I have}}.
+And in Surah Qarun: {{28:78|I was only given it because of knowledge I have}}.
 
 {{9:27|Then Allah will accept repentance after that for whom He wills}}. And al-Sa'di says that many of Hawazin themselves became Muslim afterwards, and the Prophet ﷺ "gave them back their women and children."
 

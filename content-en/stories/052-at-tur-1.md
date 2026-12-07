@@ -22,7 +22,7 @@ Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was 
 
 A mountain. But not just any mountain. The mountain where Moses (Musa) heard the speech of Allah.
 
-And do you remember An-Najm (The Star), the surah before this one in our journey? Its last ayah: {{53:62|So prostrate to Allah and worship [Him]}}. And al-Biqa'i said that An-Najm urges you to follow the Prophet ﷺ in his warning, the warning that "(At-Tur) made certain to occur and spelled out." In other words, At-Tur is the surah that tells you: the punishment "will occur." Not a possibility.
+If you've come from the story of An-Najm (The Star), its last ayah is: {{53:62|So prostrate to Allah and worship [Him]}}. And al-Biqa'i said that An-Najm urges you to follow the Prophet ﷺ in his warning, the warning that "(At-Tur) made certain to occur and spelled out." In other words, At-Tur is the surah that tells you: the punishment "will occur." Not a possibility.
 
 And in our journey "Do you see?", At-Tur has an ayah that will shake you: {{52:15|Then is this magic, or do you not see}}.
 
@@ -58,7 +58,7 @@ And Ibn Kathir says the Frequented House "is the Ka'bah of the people of the sev
 
 Abraham built a house for Allah on earth, so Allah let him lean his back against Allah's house in the heavens.
 
-**The heaven raised high** (*al-saqf al-marfu'*, literally "the raised roof"): the sky. And al-Sa'di says Allah made it "a roof for the creatures." And do you remember Surah Ar-Rahman (The Most Merciful)? {{55:7|And the heaven He raised}}. The same word.
+**The heaven raised high** (*al-saqf al-marfu'*, literally "the raised roof"): the sky. And al-Sa'di says Allah made it "a roof for the creatures." And in Surah Ar-Rahman (The Most Merciful): {{55:7|And the heaven He raised}}. The same word.
 
 **The sea filled** (*al-bahr al-masjur*): al-Sa'di says: "filled with water; Allah has filled it and held it back from overflowing onto the face of the earth."
 
@@ -80,7 +80,7 @@ All these solid things you see can change. But what Allah swore about does not c
 
 Five oaths. And then the answer, in two short ayahs.
 
-*La-waqi'*, "will occur." And do you remember Surah Al-Waqi'ah (The Inevitable Event)? {{56:1|When the Occurrence occurs}}. The same word.
+*La-waqi'*, "will occur." And in Surah Al-Waqi'ah (The Inevitable Event): {{56:1|When the Occurrence occurs}}. The same word.
 
 {{52:8|Of it there is no preventer}}. No one can push it away and turn it back. And al-Sa'di says: "because the power of Allah cannot be overcome by anyone who tries, and no one who flees can escape it."
 
@@ -184,7 +184,7 @@ And after it: {{52:21|Every person, for what he earned, is retained}}. Why this 
 
 Paradise: grace. And grace widens to include the children. The Fire: justice. And with justice, each person answers for himself.
 
-And do you remember Surah An-Najm? {{53:38|That no bearer of burdens will bear the burden of another}}. The same rule.
+And in Surah An-Najm: {{53:38|That no bearer of burdens will bear the burden of another}}. The same rule.
 
 ## The gathering
 
@@ -222,7 +222,7 @@ And one of them says: do you know why we're here?
 
 Notice: "among our people," that is, among our families. Not only in the mosque. At home. In the middle of the family. In their time of rest. Even there they were afraid of Allah.
 
-And do you remember Surah Ar-Rahman? {{55:46|But for he who has feared the position of his Lord are two gardens}}. This is the fear that brought Paradise.
+And in Surah Ar-Rahman: {{55:46|But for he who has feared the position of his Lord are two gardens}}. This is the fear that brought Paradise.
 
 {{52:27|So Allah conferred favor upon us}}. They didn't say: we got here by our deeds. They said: Allah conferred His favor on us. And al-Sa'di says: "with guidance and success."
 

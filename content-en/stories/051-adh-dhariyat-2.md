@@ -28,7 +28,7 @@ Abraham understood that these guests hadn't come only for the good news. There w
 
 And {{51:34|Marked}} (*musawwamah*). That means labeled. And al-Sa'di says: "marked, on every stone of them the sign of the one it was for." And Ibn Kathir says: "Every stone had its owner's name on it." Imagine. Every stone with one person's name written on it. Not a single stone falls by mistake.
 
-And do you remember Surah Al-Qamar (The Moon)? {{54:49|Indeed, all things We created with predestination}}. Even the stones have their measure. Each one has its owner.
+And in Surah Al-Qamar (The Moon): {{54:49|Indeed, all things We created with predestination}}. Even the stones have their measure. Each one has its owner.
 
 And al-Sa'di says that after this Abraham began "arguing with them about the people of Lot, hoping Allah would turn the punishment away from them." Merciful Abraham. Even for a people of criminals, he wanted them to be saved. But he was told: {{11:76|O Abraham, give up this [plea]. Indeed, the command of your Lord has come}}.
 
@@ -98,7 +98,7 @@ The eye that didn't see the sign when seeing would have helped saw the punishmen
 
 And last of them, though first in time: the people of Noah (Nuh).
 
-And do you remember Surah Al-Qamar? The same nations. Noah, 'Aad, Thamud, Lot, and Pharaoh. There, in detail, with {{54:17|so is there any who will remember}}. And in An-Najm (The Star), in a few lines. And here in a few ayahs. It's as if the same stories repeat in more than one surah of this juz', because the lesson hasn't changed.
+Surah Al-Qamar tells of the same nations. Noah, 'Aad, Thamud, Lot, and Pharaoh. There, in detail, with {{54:17|so is there any who will remember}}. And in An-Najm (The Star), in a few lines. And here in a few ayahs. It's as if the same stories repeat in more than one surah of this juz', because the lesson hasn't changed.
 
 ## The sky, the earth, and the pairs
 
@@ -158,7 +158,7 @@ And the question, full of astonishment at them and rebuke: {{51:53|Did they sugg
 
 And the answer: {{51:53|Rather, they [themselves] are a transgressing people}}. And al-Sa'di says: "their hearts resembled each other in disbelief and transgression, so their words resembled each other."
 
-And do you remember At-Tur (The Mount)? {{52:32|or are they a transgressing people}}. Almost the same description. In two surahs side by side.
+And in Surah At-Tur (The Mount): {{52:32|or are they a transgressing people}}. Almost the same description. In two surahs side by side.
 
 They don't need to hand it down to each other. A heart that has transgression in it produces the same words in every age.
 
@@ -178,7 +178,7 @@ And al-Sa'di explains that reminding is of two kinds. One is about something you
 
 And this is exactly what you are doing right now. Maybe you know that Allah created you. You know there is a Paradise and a Fire. But heedlessness covers it. And the reminder brings it back.
 
-And do you remember At-Tur? {{52:29|So remind [O Muhammad], for you are not, by the favor of your Lord, a soothsayer or a madman}}. And here: {{51:55|And remind}}. The same command. The same mission.
+And in Surah At-Tur: {{52:29|So remind [O Muhammad], for you are not, by the favor of your Lord, a soothsayer or a madman}}. And here: {{51:55|And remind}}. The same command. The same mission.
 
 ## Why did Allah create you?
 
@@ -254,7 +254,7 @@ And in the middle of Adh-Dhariyat, the ayah that brings everything together:
 
 After this whole journey. After the sky and the sea and the moon and the stars and Paradise and the Fire. Allah tells you: go back to yourself. There are signs in you. Don't you see them?
 
-Do you remember the juz' before this one, Juz' Qad Sami'a? It was about Allah hearing. And Juz' Tabarak before it was asking you: do you hear?
+If you've been walking with us from the end of the Qur'an, the juz' before this one, Juz' Qad Sami'a, was about Allah hearing. And Juz' Tabarak before it was asking you: do you hear?
 
 And this juz' has been asking you another question: do you see?
 

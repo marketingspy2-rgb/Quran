@@ -22,7 +22,7 @@ The people said: "She has become stubborn." Meaning she's refusing.
 
 And the Prophet ﷺ said, in the hadith Ibn Kathir reports: "She has not become stubborn, and that is not her nature; rather, she was held back by the One who held back the elephant from Makkah."
 
-Remember the story of the elephant? Abrahah came to tear down the Ka'bah, and the elephant knelt and wouldn't move. And now the camel kneels in the same way. The same One who stopped the elephant stopped the camel.
+Everyone in Makkah knew the story of the elephant: Abrahah came to tear down the Ka'bah, and the elephant knelt and wouldn't move. And now the camel kneels in the same way. The same One who stopped the elephant stopped the camel.
 
 After that the Prophet ﷺ said a sentence that shows what was in his heart: "By Allah, Quraysh will not ask me today for any plan in which they ask me to honor the ties of kinship, except that I will give it to them."
 

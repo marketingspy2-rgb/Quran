@@ -102,7 +102,7 @@ And then he says something important: "And in this is proof that Allah tests hea
 
 Every command from Allah is a test of your heart. Every prohibition is a test. Every hardship is a test. And the one who passes? Al-Sa'di says: "it is purified and refined for righteousness, and his heart becomes fit for it."
 
-And do you remember Surah Qaf? It said the reminder is {{50:37|for whoever has a heart}}. And here Al-Hujurat says: and this heart is tested. It doesn't come ready-made.
+Surah Qaf says the reminder is {{50:37|for whoever has a heart}}. And here Al-Hujurat says: and this heart is tested. It doesn't come ready-made.
 
 Well, the Prophet ﷺ has died. What do we do with this ayah?
 

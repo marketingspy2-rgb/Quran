@@ -144,7 +144,7 @@ A ladle. Like the big spoon you scoop from the pot with. Your tongue scoops from
 
 And Ibn Kathir reports from 'Uthman ibn 'Affan: "No one hides a secret but that Allah shows it on the pages of his face and the slips of his tongue."
 
-And remember Al-Hujurat? We said the voice comes from the heart. And here it's the same thing. Your words give your heart away.
+Surah Al-Hujurat teaches that the voice comes from the heart. And here it's the same thing. Your words give your heart away.
 
 ## The test
 
