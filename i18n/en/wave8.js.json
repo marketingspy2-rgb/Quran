@@ -1,0 +1,122 @@
+[
+[
+"const DAKHIL_K = 'السؤال كما يحسّه صاحبه';",
+"const DAKHIL_K = 'The question as it feels from inside';"
+],
+[
+"const STEPS = [['say', 'الشبهة', 'كما يقولها أصحابها، بإنصاف'], ['think', 'فكّر', 'سؤال قبل ما تقرأ الجواب'], ['answer', 'الجواب', 'من الآية وسياقها ولغتها'], ['pass', 'إذا سألك أحد', 'الخلاصة اللي تقولها لغيرك']];",
+"const STEPS = [['say', 'The doubt', 'As its people put it, fairly'], ['think', 'Think', 'A question before you read the answer'], ['answer', 'The answer', 'From the ayah, its context and its language'], ['pass', 'If someone asks you', 'The short version to pass on']];"
+],
+[
+"`قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`",
+"`Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`"
+],
+[
+"سمعت أحد يستدل بآية على إن القرآن فيه خطأ، أو تناقض، أو ظلم؟ أو مر في صدرك أنت سؤال عن آية وما لقيت له جواب؟ هنا كل شبهة نعرضها بإنصاف مثل ما يقولها أصحابها، وبعدها نرجع للآية نفسها: وين نزلت، ووش قبلها وبعدها، ووش معنى كلماتها عند العرب، ووش قال العلماء. وكثير من الشبهات تنحل بمجرد إنك تقرأ الآية كاملة.",
+"Heard someone use an ayah to claim the Qur'an has a mistake, a contradiction or an injustice? Or has a question about an ayah crossed your own heart and you found no answer? Here we lay out each doubt fairly, the way its people put it, and then go back to the ayah itself: where it was revealed, what comes before and after it, what its words meant to the Arabs, and what the scholars said. Many doubts fall apart the moment you read the whole ayah."
+],
+[
+"aria-label=\"كيف تقرأ كل مدخل\"",
+"aria-label=\"How to read each entry\""
+],
+[
+"aria-label=\"مين يسأل؟\"><span>مين يسأل؟</span>",
+"aria-label=\"Who is asking?\"><span>Who is asking?</span>"
+],
+[
+"aria-pressed=\"${!pick}\">الكل</button>",
+"aria-pressed=\"${!pick}\">All</button>"
+],
+[
+"<span>شبهة جمعناها من القرآن<small>كلها في قائمة وحدة، وكل وحدة توديك لجوابها</small></span>",
+"<span>${d.nj === 1 ? 'doubt' : 'doubts'} we gathered from the Qur'an<small>All in one list, each one takes you to its answer</small></span>"
+],
+[
+"${ic.say}الشبهة كما يقولونها</span>",
+"${ic.say}The doubt as they put it</span>"
+],
+[
+"<span class=\"sh-qawl-who\">يطرحها غالبًا: ${whoTags(d, e)}</span>",
+"<span class=\"sh-qawl-who\">Usually raised by: ${whoTags(d, e)}</span>"
+],
+[
+"${ic.think}فكّر قبل ما تكمل</span>",
+"${ic.think}Think before you read on</span>"
+],
+[
+"id=\"shGo\">فكّرت، خلنا نشوف الجواب${I.chev}</button>",
+"id=\"shGo\">I've thought, show me the answer${I.chev}</button>"
+],
+[
+"${ic.pass}إذا سألك أحد</span>",
+"${ic.pass}If someone asks you</span>"
+],
+[
+"${ic.copy}انسخ الجواب</button>",
+"${ic.copy}Copy the answer</button>"
+],
+[
+"${ic.link}يكمّل الموضوع</span>",
+"${ic.link}Goes with this topic</span>"
+],
+[
+"const text = `${e.t}\\n\\n${e.jawab}\\n\\n${location.origin}${location.pathname}#${s}/e/${e.id}`;",
+"const plain = t => String(t).replace(/\\{\\{[^|}]*\\|([^}]*)\\}\\}/g, '“$1”'); // verse tokens as quoted words\n      const text = `${plain(e.t)}\\n\\n${plain(e.jawab)}\\n\\n${location.origin}${location.pathname}#${s}/e/${e.id}`;"
+],
+[
+"K.ctx().toast('نسخناه، أرسله لمن سألك')",
+"K.ctx().toast('Copied. Send it to whoever asked you')"
+],
+[
+"K.ctx().toast('ما قدرنا ننسخ، جرّب مرة ثانية')",
+"K.ctx().toast(\"Couldn't copy it, please try again\")"
+],
+[
+"<p>ما قدرنا نجيب القائمة. تأكد من النت وجرّب مرة ثانية.</p>",
+"<p>We couldn't load the list. Check your connection and try again.</p>"
+],
+[
+"<a class=\"round\" href=\"#${s}\" aria-label=\"رجوع\">",
+"<a class=\"round\" href=\"#${s}\" aria-label=\"Back\">"
+],
+[
+"${ic.list}كل الشبهات</span><h1 class=\"x-h1\">كل شبهة جمعناها، بترتيب المصحف</h1>",
+"${ic.list}Every doubt</span><h1 class=\"x-h1\">Every doubt we gathered, in mushaf order</h1>"
+],
+[
+"<p class=\"x-sub\">جمعنا الشبهات اللي يطرحها الناس من آيات القرآن، من المصادر وكتب الردود. بعضها جاوبنا عليه هنا، وبعضها جوابه في قسم ثاني من التطبيق، وبعضها دمجناه مع شبهة قريبة منه. اختر رف، أو دوّر بكلمة.</p>",
+"<p class=\"x-sub\">We gathered the doubts people raise from ayahs of the Qur'an, from the sources and from books written to answer them. Some we answer here, some are answered in another section of the app, and some we merged with a close doubt. Pick a shelf, or search for a word.</p>"
+],
+[
+"aria-label=\"الرف\"><button type=\"button\" data-g=\"\" aria-pressed=\"true\">الكل <small>",
+"aria-label=\"Shelf\"><button type=\"button\" data-g=\"\" aria-pressed=\"true\">All <small>"
+],
+[
+"placeholder=\"دوّر: الصلاة، الشمس، مريم، الميراث...\"",
+"placeholder=\"Search: prayer, the sun, Maryam, inheritance...\""
+],
+[
+"`<a href=\"#${s}/e/${e.id}\">الجواب${I.chev}</a>`",
+"`<a href=\"#${s}/e/${e.id}\">The answer${I.chev}</a>`"
+],
+[
+"`<a href=\"#${v.x}/e/${v.xid}\">الجواب في «${esc(K.SEC[v.x].t)}»${I.chev}</a>`",
+"`<a href=\"#${v.x}/e/${v.xid}\">The answer, in “${esc(K.SEC[v.x].t)}”${I.chev}</a>`"
+],
+[
+"<span class=\"sh-row-w\">«${esc(v.w)}» <small>سورة ${all.names[v.s - 1]} · ${ayahLabel(String(v.a))}</small></span>",
+"<span class=\"sh-row-w\">${/[\\u0600-\\u06FF]/.test(v.w) ? `<span lang=\"ar\" dir=\"rtl\">${esc(v.w)}</span>` : `“${esc(v.w)}”`} <small>Surah ${d.names[v.s - 1]} · ${ayahLabel(String(v.a))}</small></span>"
+],
+[
+"$('shCount').textContent = `${AR(list.length)} شبهة`;",
+"$('shCount').textContent = `${list.length} ${list.length === 1 ? 'doubt' : 'doubts'}`;"
+],
+[
+"'<div class=\"x-empty\"><p>ما فيه شي بهالاختيار. جرّب غيره.</p></div>'",
+"'<div class=\"x-empty\"><p>Nothing matches that. Try something else.</p></div>'"
+],
+[
+"fold(v.w + ' ' + v.d + ' ' + all.names[v.s - 1])",
+"fold(v.w + ' ' + v.d + ' ' + d.names[v.s - 1])"
+]
+]

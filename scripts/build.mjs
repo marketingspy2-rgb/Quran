@@ -335,7 +335,11 @@ function build() {
     const dicts = dir => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /^data.*\.json$/.test(f)).sort().map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) : [];
     // another language: its own texts over the English ones (a text it has not translated yet stays English)
     const dict = Object.assign({}, ...dicts(path.join(root, 'i18n/en')), ...(XL ? dicts(path.join(root, 'i18n', LANG)) : []));
-    const tr = v => typeof v === 'string' ? (Object.hasOwn(dict, v) ? dict[v] : v) : Array.isArray(v) ? v.map(tr) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tr(x)])) : v;
+    // a scholar's book with its page ("ابن القيم، الفوائد، ج١ ص٣٠", see pageAr in scripts/extra.mjs): the book by the
+    // dictionary, the page in Western digits
+    const bookPage = v => { const m = /^(.+)، (?:ج([٠-٩]+) )?ص([٠-٩]+)$/.exec(v); if (!m || !Object.hasOwn(dict, m[1])) return v;
+      const n = t => t.replace(/[٠-٩]/g, c => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)); return `${dict[m[1]]}, ${m[2] ? `vol. ${n(m[2])}, ` : ''}p. ${n(m[3])}`; };
+    const tr = v => typeof v === 'string' ? (Object.hasOwn(dict, v) ? dict[v] : bookPage(v)) : Array.isArray(v) ? v.map(tr) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tr(x)])) : v;
     const trJSON = t => JSON.stringify(tr(JSON.parse(t)));
     for (const f of files) if (f.endsWith('.json') && !/^(words|quran|saheeh)\//.test(f)) { const p = path.join(out, f); fs.writeFileSync(p, trJSON(fs.readFileSync(p, 'utf8'))); }
     tadabburDataX = trJSON(tadabburData); wonDataX = trJSON(wonData); lataifDataX = trJSON(lataifData); extraDataX = trJSON(extraData);
