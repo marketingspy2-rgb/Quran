@@ -15,7 +15,7 @@
   "forms": [],
   "mentions": 3,
   "related": [
-    {"id": "ashab-al-kahf", "why": "They and Dhul-Qarnayn are the two questions with which Quraysh tested the Prophet ﷺ; the surah began its stories with them and closed them with him"},
+    {"id": "ashab-al-kahf", "why": "They and Dhul-Qarnayn are among the questions with which Quraysh tested the Prophet ﷺ; the surah began its stories with them and closed them with him"},
     {"id": "musa-khidr", "why": "The story right before it: a journey through the earth in search of knowledge, and after it a journey through the earth with kingship"},
     {"id": "sahib-al-jannatayn", "why": "In the same surah, a man Allah gave two gardens said, I don't think this will ever perish, and a king Allah gave the earth said, this is a mercy from my Lord"},
     {"id": "sulayman", "why": "Another king who was grateful: Solomon (peace be upon him) turned back the wealth and said words like those of Dhul-Qarnayn"},
