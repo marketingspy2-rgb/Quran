@@ -508,7 +508,7 @@ Ibn 'Ashur says about this address: "And Allah put first in His address informin
 
 The first: [[3:55|indeed I will take you]]. And with this word we have to walk calmly, because the scholars of tafsir differed over it, and I'll pass on their words to you as they are. The Arabic word is *mutawaffika*. Ibn Kathir says: "The scholars of tafsir differed over His saying," then he mentioned the views and said: "And the majority said: what is meant by *wafat* (taking) here is sleep." In other words, He cast sleep over him and raised him up. And they drew evidence from the Qur'an calling sleep a "taking" in the ayah of Al-An'am (The Cattle): [[6:60|And it is He who takes your souls by night]]. And al-Baghawi reported from al-Hasan and others a second meaning: "I am taking you and raising you to Myself from this world without death." Because the root meaning of *tawaffi* in the language is taking something in full; you say *tawaffaytu haqqi*, meaning I received what I was owed in full. And Ibn 'Ashur says: "Its apparent meaning is: I will cause you to die," and he mentions that Ibn 'Abbas and Malik didn't go into defining how it happened, and he says: "And they were guided aright and hit the mark."
 
-So these are views among the people of knowledge about the meaning of the word. But pay attention: Ibn 'Ashur takes it to mean real death and interprets the hadiths that show he is alive in another way, and this is a weaker view, contrary to what the people of the Sunnah (Ahl al-Sunnah) hold. And the relied-upon view is that Jesus was raised up alive and will descend at the end of time. Ibn Kathir says: "Then He raised him up to Himself, and he remains alive, and he will descend before the Day of Resurrection, as the mass-transmitted (*mutawatir*) hadiths show." And what there is no disagreement about is what the ayah states right after it.
+So these are views among the people of knowledge about the meaning of the word. But pay attention: Ibn 'Ashur takes it to mean real death, though he mentions that his descent at the end of time is established in the authentic hadiths. And taking the word to mean a death before the raising is a weaker view, contrary to what the majority of the people of the Sunnah (Ahl al-Sunnah) hold. And the relied-upon view is that Jesus was raised up alive and will descend at the end of time. Ibn Kathir says: "Then He raised him up to Himself, and he remains alive, and he will descend before the Day of Resurrection, as the mass-transmitted (*mutawatir*) hadiths show." And what there is no disagreement about is what the ayah states right after it.
 
 The second: [[3:55|and raise you to Myself]]. Allah raised him up to Himself. This is a text.
 
@@ -802,7 +802,7 @@ In Al-Ahzab (The Confederates), the ayah of the covenant:
 
 [[33:7]]
 
-The covenant was taken from all the prophets. But five were mentioned by name: Muhammad, Noah, Abraham, Moses and Jesus, peace and blessings be upon them all. Ibn Kathir says that the ayah is "telling about the five of firm resolve (*ulu al-'azm*), and the rest of the prophets." And Jesus is the fifth of them. And the same five are in Ash-Shura (The Consultation):
+The covenant was taken from all the prophets. But five were mentioned by name: Muhammad, Noah, Abraham, Moses and Jesus, peace and blessings be upon them all. Ibn Kathir says that in the ayah Allah is "telling about the five of firm resolve (*ulu al-'azm*), and the rest of the prophets." And Jesus is the fifth of them. And the same five are in Ash-Shura (The Consultation):
 
 [[42:13]]
 

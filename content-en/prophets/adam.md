@@ -17,7 +17,7 @@
     {"id": "isa", "why": "Ali 'Imran likens the creation of Jesus to the creation of Adam: both came by the word 'Be,' and Adam is the more wondrous, because he had neither father nor mother"},
     {"id": "nuh", "why": "Ali 'Imran puts Adam and Noah together in the ayah of choosing, and in the hadith of intercession Adam sends the people on to Noah"},
     {"id": "ibrahim", "why": "The ayah of choosing in Ali 'Imran and the ayah of prostration in Maryam both run the chain from Adam to Noah to Abraham"},
-    {"id": "musa", "why": "The story of Adam in Ta-Ha comes straight after the story of Moses, and the Sahih has the hadith of Adam and Moses arguing with each other"},
+    {"id": "musa", "why": "The story of Adam in Ta-Ha comes after the story of Moses in the same surah, and the Sahih has the hadith of Adam and Moses arguing with each other"},
     {"id": "bani-israil", "why": "The story of Adam's two sons in Al-Ma'idah comes after the Children of Israel refused to enter the Holy Land, and a ruling decreed upon them is built on it"},
     {"id": "sahib-al-jannatayn", "why": "The ayah of prostration in Al-Kahf comes after the story of the owner of the two gardens, and the sickness is the same: arrogance and self-admiration"},
     {"id": "muhammad-makkah", "why": "Most of the places the story is told are Makkan: it comforts the Prophet ﷺ and tells Quraysh that envy and arrogance are the oldest sickness there is"}

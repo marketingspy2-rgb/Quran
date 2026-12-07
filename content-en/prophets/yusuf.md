@@ -11,7 +11,7 @@
   "era": "After Abraham, Isaac and Jacob, and before Moses",
   "people": "His brothers, the sons of Jacob, and the people of Egypt",
   "places": ["sham", "misr"],
-  "placeNote": "Egypt is mentioned by name in Surah Yusuf in ayah 21 and ayah 99, and the Qur'an calls Jacob's land *al-badw*, the desert life of the bedouins, in ayah 100. According to the scholars of tafsir it is Palestine, in the land of the Levant (al-Sham), as al-Sa'di mentions.",
+  "placeNote": "Egypt is mentioned by name in Surah Yusuf in ayah 21 and ayah 99, and the Qur'an describes Jacob's land as *al-badw*, meaning the desert life of the bedouins, in ayah 100. According to the scholars of tafsir it is Palestine, in the land of the Levant (al-Sham), as al-Sa'di mentions.",
   "forms": ["يوسف"],
   "related": [
     {"id": "ishaq-yaqub", "why": "Jacob is his father, and the second half of the story is all about his patience and his knowledge of his Lord"},
@@ -463,7 +463,7 @@ And then a short scene, a single ayah:
 
 He said to the one who would get out: [[12:42|Mention me before your master]]. The Arabic says *rabbika*, literally "your lord," and here it means your master, the king. Al-Sa'di explains the request: "Tell him about my situation and my story; perhaps he will feel for me and bring me out of what I am in." A wronged prisoner, and in front of him a man who will reach the king, so he asked him to pass on his news. And this is taking a means, and al-Sa'di states clearly that there's nothing wrong in it: "And this is not complaining to a created being."
 
-But: [[12:42|But Satan made him forget the mention to his master]]. The man got out, went back to his work in the palace, and forgot. Al-Sa'di says that the one who forgot was the cupbearer who was saved; he forgot to mention Joseph to his master. And he comments on the forgetting: "And that was so that Allah would complete His command and His decree."
+But: [[12:42|But Satan made him forget the mention to his master]]. The man got out, went back to his work in the palace, and forgot. Al-Sa'di says that Satan made the cupbearer who was saved forget the remembrance of Allah, and part of that was forgetting to mention Joseph to his master. And he comments on the forgetting: "And that was so that Allah would complete His command and His decree."
 
 And the result: [[12:42|and Joseph remained in prison several years]]. The Arabic word, *bid'*, "several," doesn't fix a number. Al-Sa'di says: "*Bid'* is from three to nine." The Qur'an didn't count them; it said "several" and fell silent. So what we know is that they were years, not months, and that's all.
 
@@ -485,7 +485,7 @@ The palace has a problem. The king saw something in his sleep and couldn't forge
 
 Seven fat cows, eaten by seven weak ones. [[12:43|lean]], *'ijaf*, means scrawny, skin and bone. And seven green ears of grain, and seven dry ones. The weak eating the strong. Something frightening. So he gathered the great men of his state: [[12:43|O eminent ones, explain to me my vision]].
 
-And this is the third and last dream. Put the three side by side and see how the circle grows wider. Joseph's dream was about one household: a father, a mother and brothers. The prisoners' dream was about two men. And the king's dream is about a whole country and everything around it. Al-Sa'di says of it: "Allah showed the king this amazing dream whose interpretation covers the whole nation, so that its interpretation would come at the hands of Joseph." And the first waited a lifetime for its fulfillment, the second came true in days, and the third will rule over years.
+And this is the third and last dream. Put the three side by side and see how the circle grows wider. Joseph's dream was about one household: a father, a mother and brothers. The prisoners' dream was about two men. And the king's dream is about a whole country and everything around it. Al-Sa'di says of it: "Allah showed the king this amazing dream whose interpretation covers the whole nation, so that its interpretation would come at the hands of Joseph." And the first waited a lifetime for its fulfillment, the second came true for its two owners, and the third will rule over years.
 
 And what did the eminent ones say?
 
@@ -1017,7 +1017,7 @@ And put this ayah next to the prison scene. Joseph, a slave in prison, told the 
 
 [[12:109]]
 
-[[12:109|except men to whom We revealed from among the people of cities]]. In other words, those before you were human beings like you, from the people of the towns, known to their people. Jacob and Joseph, whose story you've just heard, were among them. So why are your people surprised?
+[[12:109|except men to whom We revealed from among the people of cities]]. In other words, those before you were human beings like you, from the people of the towns, known to their people. So why are your people surprised?
 
 And then the ayah that gathers the whole story in a single line, and puts it in the hands of the Prophet ﷺ:
 
