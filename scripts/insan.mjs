@@ -12,21 +12,35 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const G = [
+const EN = () => process.env.QISAS_LANG === 'en'; // read at call time: build.mjs sets the language after imports
+const G_AR = [
   ['fahm', 'افهم نفسك', 38, 'ليش ربك يخبرك بعيوبك، وكيف تقرأ هالقسم'],
   ['sifat', 'الصفات', 12, 'صفة صفة: موقف تعرفه، وليش هي فيك، وكيف تمسكها'],
   ['illa', '«إلّا»: العلاج', 160, 'بعد كل داء في القرآن استثناء، وهنا الدواء'],
   ['nas', 'مع الناس', 205, 'نفس الطباع في غيرك: كيف تعذر وتحسن'],
   ['khatm', 'الختام', 265, 'الطريق كله في ثلاث آيات'],
 ];
+// The English edition: the same shelves, names and labels in English (the Arabic output is unchanged).
+const G_EN = [
+  ['fahm', 'Know yourself', 38, 'Why your Lord tells you your flaws, and how to read this section'],
+  ['sifat', 'The traits', 12, 'Trait by trait: a moment you know, why it is in you, and how to hold it'],
+  ['illa', '“Except”: the cure', 160, 'After every ailment in the Qur\'an comes an exception, and here is the remedy'],
+  ['nas', 'With people', 205, 'The same traits in others: how to excuse them and be kind'],
+  ['khatm', 'The close', 265, 'The whole path in three ayahs'],
+];
+const SEC_AR = { t: 'خُلِقَ الإنسان', s: 'اعرف نفسك كما وصفها القرآن: ليش تستعجل وتقلق وتنسى، وكيف تمسك طبعك وترحم غيرك', unit: 'مدخل' };
+const SEC_EN = { t: 'Man Was Created', s: 'Know yourself as the Qur\'an describes you: why you rush, worry and forget, and how to hold your nature and be gentle with others', unit: 'entry' };
 export const INSAN = [
-  { id: 'insan', t: 'خُلِقَ الإنسان', s: 'اعرف نفسك كما وصفها القرآن: ليش تستعجل وتقلق وتنسى، وكيف تمسك طبعك وترحم غيرك', art: 70, hue: 12, unit: 'مدخل', groups: G, arOnly: true },
+  { id: 'insan', get t() { return (EN() ? SEC_EN : SEC_AR).t; }, get s() { return (EN() ? SEC_EN : SEC_AR).s; }, art: 70, hue: 12, get unit() { return (EN() ? SEC_EN : SEC_AR).unit; }, get groups() { return EN() ? G_EN : G_AR; }, arOnly: true },
 ];
 export const KEEP_INSAN = { insan: ['trait', 'traits', 'mawqif', 'imsak', 'ghayrak', 'sual', 'dhidd', 'mir', 'rel', 'film'] };
 export const TRAITS = { ajul: 'عجول', halu: 'هلوع', daif: 'ضعيف', zalum: 'ظلوم جهول', kufur: 'كفور', yaus: 'يئوس قنوط', fakhur: 'فرح فخور', shuh: 'قتور وشحيح', jadal: 'جدِل', tughyan: 'يطغى إذا استغنى', irad: 'يدعو في الشدة وينسى', nisba: '«على علم عندي»', mizan: 'الميزان المقلوب', taswif: 'التسويف', ajila: 'حب العاجلة', amani: 'الأماني', nisyan: 'النسيان والغفلة', tazkiya: 'تزكية النفس', hawa: 'الهوى', maadhir: 'المعاذير', kabad: 'الكبد والكدح', ghadab: 'الغضب', hasad: 'الحسد', khusr: 'الخسر', wajh: 'الوجه الثاني' };
 export const KINDS = { tab: 'طبع عام', yakbur: 'يكبر إذا أُهمل', mukadhdhib: 'حال المكذّب', ilaj: 'علاج', wajh: 'الوجه الثاني' };
-const latin = t => /[A-Za-z]/.test(t);
-const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= b;
+const TRAITS_EN = { ajul: 'Hasty', halu: 'Anxious', daif: 'Weak', zalum: 'Unjust and ignorant', kufur: 'Ungrateful', yaus: 'Despairing', fakhur: 'Exultant and boastful', shuh: 'Stingy and tight-fisted', jadal: 'Argumentative', tughyan: 'Transgresses when self-sufficient', irad: 'Calls in hardship, then forgets', nisba: '“Because of knowledge I have”', mizan: 'The upside-down scale', taswif: 'Putting it off', ajila: 'Love of the immediate', amani: 'Wishful thinking', nisyan: 'Forgetting and heedlessness', tazkiya: 'Claiming purity', hawa: 'Whims', maadhir: 'Excuses', kabad: 'Toil and striving', ghadab: 'Anger', hasad: 'Envy', khusr: 'Loss', wajh: 'The other side' };
+const KINDS_EN = { tab: 'A common trait', yakbur: 'Grows if neglected', mukadhdhib: 'The denier\'s state', ilaj: 'A cure', wajh: 'The other side' };
+// English reads longer than the Arabic: its upper limits are about 1.75 times the Arabic ones, and Latin letters are its text.
+const latin = t => !EN() && /[A-Za-z]/.test(t);
+const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= (EN() ? Math.round(b * 1.75) : b);
 const titles = {};
 function titleOf(root, x, id) {
   if (!/^[a-z0-9-]+$/.test(x || '')) return null;
@@ -89,7 +103,7 @@ export function finishInsan(root, sec, out, q, err, NAMES, all) {
   const files = {}, fl = films(root, q, err, out, all);
   for (const x of out) if (x.film && !fl.some(F => F.id === x.film)) err(`${x.id}: film "${x.film}" is not in insan-films.json`);
   const byTrait = {}; for (const e of out) if (e.trait) { if (byTrait[e.trait]) err(`${e.id}: trait ${e.trait} already has ${byTrait[e.trait]}`); byTrait[e.trait] = e.id; }
-  const extra = { films: fl, traits: TRAITS, kinds: KINDS };
+  const extra = { films: fl, traits: EN() ? TRAITS_EN : TRAITS, kinds: EN() ? KINDS_EN : KINDS };
   const jf = path.join(root, 'content/extra', sec.id + '-jard.json');
   if (!fs.existsSync(jf)) return { files, extra };
   const items = JSON.parse(fs.readFileSync(jf, 'utf8')).map((j, i) => {
@@ -99,7 +113,7 @@ export function finishInsan(root, sec, out, q, err, NAMES, all) {
     if (!KINDS[j.k]) err(`jard ${j.ref}: unknown kind ${j.k}`);
     if (!len(j.note, 8, 240) || !len(j.who, 2, 60) || latin(j.note + j.who)) err(`jard ${j.ref}: needs its who and its line`);
     if (!j.src || !j.src.n || !len(j.src.q, 10, 400)) err(`jard ${j.ref}: needs its source with its words`);
-    const x = { s, a: a === b ? String(a) : `${a}-${b}`, t: Array.from({ length: b - a + 1 }, (_, k) => q[s][a - 1 + k]), tr: j.t, k: j.k, w: j.who, d: j.note, src: j.src };
+    const x = { s, a: a === b ? String(a) : `${a}-${b}`, t: Array.from({ length: b - a + 1 }, (_, k) => q[s][a - 1 + k]), tr: j.t, k: j.k, w: j.who, d: j.note, src: { n: j.src.n, q: j.src.q } }; // (an English src keeps its Arabic in q_ar, not shipped)
     if (byTrait[j.t]) x.e = byTrait[j.t];
     return x;
   }).filter(Boolean);

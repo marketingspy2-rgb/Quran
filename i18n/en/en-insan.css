@@ -1,0 +1,14 @@
+/* English edition: Man Was Created (src/insan.js). */
+/* the labels drawn inside the films read left to right (the Quran words keep their own .in-ayah rtl) */
+html[dir=ltr] .in-lab{direction:ltr}
+/* the closing verses of a film: the Arabic, then its meaning, on the dark stage */
+.in-end .in-v{direction:rtl}
+.in-end .v-en{display:block;max-width:34em;margin:2px auto 10px;font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.82);text-align:center}
+.in-end .v-en:empty{display:none}
+/* the inventory: the Arabic passage, then its meaning */
+#extra .in-v-row blockquote{text-align:right}
+#extra .in-v-row .v-en{display:block;margin:8px 0 4px;font-size:14.5px;line-height:1.6;color:var(--soft);text-align:left}
+#extra .in-v-row .v-en:empty{display:none}
+/* English labels run longer: the trait and its opposite wrap instead of crowding */
+#extra .in-card-tr{flex-wrap:wrap}
+#extra .in-tr-a, #extra .in-tr-b{line-height:1.25}
