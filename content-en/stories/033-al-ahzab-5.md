@@ -102,7 +102,7 @@ And why the partition? The ayah says: {{33:53|That is purer for your hearts and 
 
 Notice "your hearts and their hearts." Not just the men's hearts. Both. And al-Sa'di says: "The further a person stays from the causes that call to evil, the safer it is for him and the purer for his heart."
 
-And if this was said to the Companions, the purest-hearted of people, and to the wives of the Prophet ﷺ, the purest of women, then what about others?
+And if this was said to the Companions, the purest-hearted of people, and to the wives of the Prophet ﷺ, the purest of women, then what about others? And Ibn 'Uthaymeen says at this ayah: "So what do you think of those other than them," and he establishes that the reason {{33:53|purer for your hearts}} is general. And al-Sa'di draws a rule from it: "That all the means of evil, its causes and its preliminaries, are forbidden, and that it is prescribed to stay far from them, by every way."
 
 And after it: {{33:53|or to marry his wives after him, ever}}. In other words, his wives would not marry anyone after his death. And al-Sa'di says: "For they are his wives in this world and the Hereafter."
 

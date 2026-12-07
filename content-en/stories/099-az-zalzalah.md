@@ -54,7 +54,7 @@ Nothing is small. A smile is written down. A word you hurt someone with is writt
 
 And in Sahih al-Bukhari, the Prophet said: "Protect yourselves from the Fire, even with half a date, even with a good word." Half a date. A word. And in Sahih Muslim: "Do not look down on any act of kindness, even meeting your brother with a cheerful face." And in al-Tirmidhi (who said it is *hasan*, good): "Every act of kindness is charity, and among acts of kindness is meeting your brother with a cheerful face, and pouring from your bucket into your brother's vessel." In other words, even if you just poured water from your bucket for your brother. Even if you just met someone with a smiling face. That's an act of kindness, and it will be on your scale.
 
-And it's reported, and Ibn Kathir passes it on from Ahmad, that a man named Sa'sa'ah came to the Prophet, and the Prophet recited these two ayahs to him, and Sa'sa'ah said: "That is enough for me! I don't mind if I never hear anything else." In other words, these were enough for him.
+And it's reported, and Ibn Kathir passes it on from Ahmad, that a man named Sa'sa'ah came to the Prophet ﷺ, and the Prophet recited these two ayahs to him, and Sa'sa'ah said: "That is enough for me! I don't mind if I never hear anything else." In other words, these were enough for him.
 
 Now look at the beginning of the surah and its end. It started with the biggest thing possible: the whole earth shaking. And it ended with the smallest thing possible: a *dharrah*. It's as if the surah is saying: on this Day when the whole earth shakes, not even the weight of an ant will be lost.
 
