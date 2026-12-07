@@ -315,6 +315,28 @@ UI.ahkam = {
   },
 };
 
+// ---------- من باب أولى: the said thing and the unsaid one, joined by an arrow that grows (أولى), stays level (مثله),
+// or is cut (a qualifier that does not make the rest allowed) ----------
+const SCALE = { awla: ['المذكور في الآية', 'المسكوت عنه، أولى بالحكم', 'من باب أولى'], musawi: ['المذكور في الآية', 'المسكوت عنه، مثله تمامًا', 'بالمساواة'],
+  qayd: ['قيد في الآية', 'ما يعني إنه خارج الحكم', 'ليس له مفهوم'] };
+UI.awla = {
+  mid(s, d, e) {
+    const sc = e.scale; if (!sc) return '';
+    const [a, b, link] = SCALE[sc.k] || SCALE.awla;
+    return `<div class="u-awla u-awla-${sc.k}" id="uAwla" role="group" aria-label="${esc(`${sc.from}، ${link}: ${sc.to}`)}">
+      <span class="u-aw-a"><small>${a}</small><b>${esc(sc.from)}</b></span>
+      <span class="u-aw-arrow" aria-hidden="true"><i></i><em>${link}</em></span>
+      <span class="u-aw-b"><small>${b}</small><b>${esc(sc.to)}</b></span></div>`;
+  },
+  after: (s, d, e) => UI.ahkam.after(s, d, e),
+  wireEntry(s, d, e) {
+    UI.ahkam.wireEntry(s, d, e);
+    const el = $('uAwla'); if (!el || still()) return;
+    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { el.classList.add('go'); io.disconnect(); } }), { threshold: .5 });
+    io.observe(el);
+  },
+};
+
 // ---------- الوجوه والنظائر: the word in the middle, its meanings around it as petals ----------
 UI.wujuh = {
   mid(s, d, e) {
