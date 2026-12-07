@@ -1,0 +1,194 @@
+[
+[
+"const DOSSIER = [\n  ['اسمه', 'إبليس، والشيطان، والرجيم، والمريد', 'asmauh'],\n  ['أصله', 'من الجن، مخلوق من نار', 'asl'],\n  ['أول ذنب', 'الكبر: «أبى واستكبر»', 'iba'],\n  ['خطته', 'معلنة: من بين يديك ومن خلفك وعن يمينك وعن شمالك', 'khitta'],\n  ['يشوفك؟', 'يراك هو وقبيله من حيث لا تراه', 'yarakum'],\n  ['معه', 'ذريته وقبيله، وشياطين من الإنس، وقرين', 'junud'],\n  ['مهلته', 'إلى يوم الوقت المعلوم', 'la-yataqaad'],\n  ['أسلوبه', 'خطوة خطوة: إذا ما قدر عليك بشي نزل لاللي أصغر منه', 'daraj'],\n  ['سلاحه', 'الدعوة بس: «ما كان لي عليكم من سلطان»', 'khutba'],\n  ['ضعفه', 'ما له سلطان على المخلصين', 'ikhlas'],\n];",
+"const DOSSIER = [\n  ['Name', 'Iblees, Satan, the accursed, the rebellious', 'asmauh'],\n  ['Origin', 'One of the jinn, created from fire', 'asl'],\n  ['First sin', 'Arrogance: {{2:34|He refused and was arrogant}}', 'iba'],\n  ['His plan', 'Out in the open: from before you, from behind you, on your right and on your left', 'khitta'],\n  ['Sees you?', 'He and his tribe see you from where you do not see them', 'yarakum'],\n  ['With him', 'His offspring and his tribe, devils among people, and a companion', 'junud'],\n  ['His respite', 'Until the Day of the time well-known', 'la-yataqaad'],\n  ['His method', 'Step by step: if he can\\'t get you with one thing, he drops to something smaller', 'daraj'],\n  ['His weapon', 'Only an invitation: {{14:22|I had no authority over you}}', 'khutba'],\n  ['His weakness', 'He has no authority over the sincere', 'ikhlas'],\n];"
+],
+[
+"<dd>${esc(v)}</dd>",
+"<dd>${prose(v)}</dd>"
+],
+[
+"aria-label=\"آية ${AR(f + i)}\"",
+"aria-label=\"Ayah ${AR(f + i)}\""
+],
+[
+"${AR(n)} موضع</span>",
+"${n} ${n === 1 ? 'place' : 'places'}</span>"
+],
+[
+"${AR(S.side[k])} موضع${I.chev}",
+"${S.side[k]} ${S.side[k] === 1 ? 'place' : 'places'}${I.chev}"
+],
+[
+"`قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`",
+"`Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`"
+],
+[
+"الله ما تركنا نتعرف على عدونا من الخسارة. عرّفنا عليه في القرآن من أول يوم: من هو، ووش سوى مع أبونا آدم، ووش سوى مع الأمم من بعده، وكيف يشتغل خطوة خطوة، وكيف نغلبه. هنا جمعنا كل هذا، من القرآن وكلام العلماء.",
+"Allah didn't leave us to learn about our enemy the hard way. He introduced him to us in the Qur'an from day one: who he is, what he did to our father Adam, what he did to the nations after him, how he works step by step, and how to beat him. We gathered all of it here, from the Qur'an and the words of the scholars."
+],
+[
+"aria-label=\"ملف العدو\"><div class=\"kh-file-top\"><span class=\"kh-file-k\">${ic.file}ملف العدو</span><span class=\"kh-stamp\" aria-hidden=\"true\">من القرآن</span>",
+"aria-label=\"The enemy's file\"><div class=\"kh-file-top\"><span class=\"kh-file-k\">${ic.file}The enemy's file</span><span class=\"kh-stamp\" aria-hidden=\"true\">From the Qur'an</span>"
+],
+[
+"<span class=\"kh-count-l\">موضع في القرآن يكلمك عن عدوك<small>في ${AR(S.v)} آية من ${AR(S.surahs)} سورة. كلمة «الشيطان» جت ${AR(W.shaytan || 0)} مرة، و«الشياطين» ${AR(W.shayatin || 0)} مرة، و«إبليس» ${AR(W.iblis || 0)} مرة</small></span>",
+"<span class=\"kh-count-l\">places in the Qur'an that tell you about your enemy<small>In ${S.v} ${S.v === 1 ? 'ayah' : 'ayahs'} across ${S.surahs} ${S.surahs === 1 ? 'surah' : 'surahs'}. The word “Satan” comes ${W.shaytan || 0} times, “devils” ${W.shayatin || 0} times, and “Iblees” ${W.iblis || 0} times</small></span>"
+],
+[
+"aria-label=\"توزيع المواضع على أبواب القسم\"",
+"aria-label=\"How the places divide across the parts of this section\""
+],
+[
+"${ic.list}تصفّح كل المواضع</a>",
+"${ic.list}Browse every place</a>"
+],
+[
+"${ic.ruler}كيف عددناها؟</a>",
+"${ic.ruler}How did we count?</a>"
+],
+[
+"aria-label=\"الشيطان والنفس\"><div class=\"kh-qarn-h\" role=\"row\"><span role=\"columnheader\"></span><span role=\"columnheader\">${ic.vs}الشيطان</span><span role=\"columnheader\">النفس</span>",
+"aria-label=\"Satan and the self\"><div class=\"kh-qarn-h\" role=\"row\"><span role=\"columnheader\"></span><span role=\"columnheader\">${ic.vs}Satan</span><span role=\"columnheader\">The self</span>"
+],
+[
+"${ic.eye}وين تشوفها اليوم؟</span>",
+"${ic.eye}Where you see it today</span>"
+],
+[
+"${ic.door}سكّر الباب</span><p class=\"kh-ilaj-sub\">خطوات صغيرة تقدر تبدأ فيها اليوم:</p>",
+"${ic.door}Close the door</span><p class=\"kh-ilaj-sub\">Small steps you can start on today:</p>"
+],
+[
+"${ic.list}المواضع اللي يشرحها هالمدخل في القرآن (${AR(n)})${I.chev}",
+"${ic.list}The places in the Qur'an this entry explains (${n})${I.chev}"
+],
+[
+"${ic.ruler}كيف عددنا المواضع؟${I.chev}",
+"${ic.ruler}How did we count the places?${I.chev}"
+],
+[
+"K.ctx().toast('سكّرت الباب. والله معك')",
+"K.ctx().toast('You closed the door. Allah is with you')"
+],
+[
+"<p>ما قدرنا نجيب القائمة. تأكد من النت وجرّب مرة ثانية.</p>",
+"<p>We couldn't load the list. Check your connection and try again.</p>"
+],
+[
+"aria-label=\"رجوع\"",
+"aria-label=\"Back\""
+],
+[
+"${ent ? 'مواضع هالمدخل' : 'كل مواضع العدو في القرآن'}</span><h1 class=\"x-h1\">${ent ? esc(ent.t) : 'كل موضع تكلم عن الشيطان، بترتيب المصحف'}</h1>",
+"${ent ? 'The places of this entry' : 'Every place on the enemy in the Qur\\'an'}</span><h1 class=\"x-h1\">${ent ? esc(ent.t) : 'Every place that speaks of Satan, in mushaf order'}</h1>"
+],
+[
+"${ent ? 'المواضع اللي يشرحها هالمدخل، بترتيب المصحف، ومع كل موضع سطر يشرحه.' : 'كل موضع في المصحف ذكر الشيطان أو إبليس أو الشياطين أو القرين، ومعها مواضع وسوسة النفس وهواها. اختر باب، أو أداة، أو دوّر بكلمة.'}",
+"${ent ? 'The places this entry explains, in mushaf order, each with a line that explains it.' : 'Every place in the mushaf that mentions Satan, Iblees, the devils or the companion devil, along with the places on the whisper of the self and its desires. Pick a part, a tool, or search for a word.'}"
+],
+[
+"aria-label=\"الباب\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.side}\">الكل <small>",
+"aria-label=\"Part\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.side}\">All <small>"
+],
+[
+"<span>مين الفاعل؟</span><select id=\"khWho\"><option value=\"\">الكل</option>",
+"<span>Who acts?</span><select id=\"khWho\"><option value=\"\">Everyone</option>"
+],
+[
+"placeholder=\"دوّر: يوسوس، يزين، آدم، الصلاة...\"",
+"placeholder=\"Search: whispers, adorns, Adam, prayer...\""
+],
+[
+"type=\"button\" hidden>اعرض أكثر</button>",
+"type=\"button\" hidden>Show more</button>"
+],
+[
+"aria-label=\"الأداة أو الموضوع\"",
+"aria-label=\"Tool or topic\""
+],
+[
+"<blockquote>${passage(v)}</blockquote><figcaption>سورة ${all.names[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>",
+"<blockquote lang=\"ar\" dir=\"rtl\">${passage(v)}</blockquote><span class=\"v-en\" data-saheeh=\"${v.s}:${v.a}\"></span><figcaption>Surah ${K.SN[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>"
+],
+[
+"اقرأ الشرح${I.chev}",
+"Read the explanation${I.chev}"
+],
+[
+"+ ' ' + all.names[v.s - 1]",
+"+ ' ' + K.SN[v.s - 1]"
+],
+[
+"<p>ما فيه مواضع بهالاختيار. جرّب غيره.</p>",
+"<p>Nothing here for this choice. Try another.</p>"
+],
+[
+"`${AR(list.length)} موضع`",
+"`${list.length} ${list.length === 1 ? 'place' : 'places'}`"
+],
+[
+"${ic.ruler}طريقتنا في العدّ</span><h1 class=\"x-h1\">كيف جمعنا مواضع العدو؟</h1>",
+"${ic.ruler}How we counted</span><h1 class=\"x-h1\">How did we gather the places on the enemy?</h1>"
+],
+[
+"<p class=\"x-sub\">بدأنا من كل آية فيها كلمة تخصه: الشيطان، والشياطين، وإبليس، والوسوسة، والنزغ، والخناس، والرجيم، والمارد، والقرين، والغَرور. وبعدين قرينا كل آية مع اللي قبلها واللي بعدها، لأن الحوار بين الله وإبليس مثلًا يمتد آيات وما يتكرر فيه الاسم. وأضفنا مواضع وسوسة النفس وهواها، لأن القسم يقارن بينها وبين وسوسة الشيطان.</p>",
+"<p class=\"x-sub\">We started from every ayah holding a word that belongs to him: Satan, the devils, Iblees, whispering (waswasa), inciting (nazgh), the retreating whisperer (al-khannas), the accursed (al-rajim), the rebellious (al-marid), the companion (al-qarin), and the Deceiver (al-gharur). Then we read each ayah with the ones before and after it, because the dialogue between Allah and Iblees, for example, runs over several ayahs without repeating his name. We also added the places on the whisper of the self and its desires, because this section compares it with the whisper of Satan.</p>"
+],
+[
+"<span><b>${AR(S.n)}</b>موضع</span><span><b>${AR(S.v)}</b>آية</span><span><b>${AR(S.surahs)}</b>سورة</span>",
+"<span><b>${S.n}</b>${S.n === 1 ? 'place' : 'places'}</span><span><b>${S.v}</b>${S.v === 1 ? 'ayah' : 'ayahs'}</span><span><b>${S.surahs}</b>${S.surahs === 1 ? 'surah' : 'surahs'}</span>"
+],
+[
+"<h2 class=\"x-h2\">كم مرة سمّاه القرآن؟</h2>",
+"<h2 class=\"x-h2\">How many times does the Qur'an name him?</h2>"
+],
+[
+"<b>«الشيطان»</b>",
+"<b>Satan <small>(al-shaytan)</small></b>"
+],
+[
+"<b>«الشياطين»</b>",
+"<b>The devils <small>(al-shayatin)</small></b>"
+],
+[
+"<b>«إبليس»</b>",
+"<b>Iblees</b>"
+],
+[
+"<p class=\"kh-mp\">«إبليس» اسمه في قصة السجود لآدم وما حولها. و«الشيطان» وصفه في أغلب القرآن: في كلامه مع الناس، وأدواته، وتحذير الله منه.</p>",
+"<p class=\"kh-mp\">“Iblees” is his name in the story of the prostration to Adam and what surrounds it. “Satan” is how most of the Qur'an describes him: in his words to people, his tools, and Allah's warnings about him.</p>"
+],
+[
+"<h2 class=\"x-h2\">وحدة العدّ: «الموضع»</h2>",
+"<h2 class=\"x-h2\">What we count: a “place”</h2>"
+],
+[
+"<p class=\"kh-mp\">الموضع آية، أو آيات متصلة (عشر بالأكثر) تحكي مشهد واحد أو فكرة وحدة عنه. والآية الوحدة ما تنحسب في موضعين. وكل موضع حطيناه في باب من أبواب القسم، وسمينا الأداة أو الموضوع اللي فيه، ومين الفاعل.</p>",
+"<p class=\"kh-mp\">A place is one ayah, or a few ayahs in a row (ten at most), telling one scene or one idea about him. No ayah is counted in two places. We put each place in one part of the section, and named its tool or topic and who acts in it.</p>"
+],
+[
+"<h2 class=\"x-h2\">ووش ما حسبناه؟</h2><p class=\"kh-mp\">بعض الآيات فيها نفس الكلمات بمعنى ثاني: «القرين» اللي هو صاحب الإنسان، أو «الهوى» في سياق ما هو عن هوى النفس. هذي ما دخلت، وهنا كل وحدة وليش.</p>",
+"<h2 class=\"x-h2\">What we left out</h2><p class=\"kh-mp\">Some ayahs use the same words with another meaning: a “companion” (qarin) who is a person's human friend, or “desire” (hawa) where it is not about the self's desire. These are not in the count, and here is each one and why.</p>"
+],
+[
+"<summary>الآيات اللي ما دخلت (${AR(skip.length)})</summary>",
+"<summary>The ayahs left out (${skip.length})</summary>"
+],
+[
+"<p><b>سورة ${d.names[o.s - 1]} · ${ayahLabel(String(o.a))}</b>${esc(o.d)}</p>",
+"<p><b>Surah ${d.names[o.s - 1]} · ${ayahLabel(String(o.a))}</b>${prose(o.d)}</p>"
+],
+[
+"<p class=\"kh-mp\">الحصر اجتهاد بمنهج واضح، وممكن غيرنا يقسم المواضع بطريقة ثانية. المهم إن كل موضع هنا تقدر تفتحه وتقرأ آياته وشرحه.</p>",
+"<p class=\"kh-mp\">This count is human effort with a clear method, and others could divide the places another way. What matters is that you can open every place here and read its ayahs and its explanation.</p>"
+],
+[
+"${ic.list}افتح كل المواضع</a>",
+"${ic.list}Open every place</a>"
+],
+[
+"<span role=\"cell\">${esc(r[1])}</span><span role=\"cell\">${esc(r[2])}</span>",
+"<span role=\"cell\">${prose(r[1])}</span><span role=\"cell\">${prose(r[2])}</span>"
+]
+]

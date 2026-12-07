@@ -36,21 +36,13 @@
     {"title": "The last word in each scene", "refs": ["2:56|لعلكم تشكرون", "2:73|لعلكم تعقلون", "2:243|ولكن أكثر الناس لا يشكرون"], "note": "The revival of the seventy was a favor, so gratitude came with it; the man killed in the story of the cow was a proof, so reason came with it; and the thousands were a bounty from Allah, so with it came the warning that most people are not grateful. The ending goes with the purpose of each story."},
     {"title": "I know, and know", "refs": ["2:259|قال أعلم أن الله على كل شيء قدير", "2:260|واعلم أن الله عزيز حكيم"], "note": "The man of the township is the one who spoke the conclusion after he saw, while Abraham received the command to know from his Lord. The first one's story closed with power, because his question was about the bringing to life itself, and the second with might and wisdom."}
   ],
-  "sensitive": [
-    "The man of the township in ayah 259: the Qur'an doesn't name him. Ibn Kathir reports that he was 'Uzayr and says this is the well-known view, and reports others (Jeremiah, Ezekiel, a man of the Children of Israel), and Ibn 'Ashur leans toward Ezekiel (Hizqiyal). We chose not to name him, and say that the names are reports.",
-    "Was the man of the township in doubt about the resurrection, or a believer amazed? Al-Sa'di prefers that he was a man in doubt about the resurrection and answers the second view, while many scholars of tafsir hold that he was a believer or a prophet. We presented both views in al-Sa'di's words and did not prefer one ourselves; it needs the reviewer's look.",
-    "His food and drink: Ibn Kathir mentions that it was grapes, figs and juice, in the form 'as was mentioned', and al-Sa'di says 'what the scholars of tafsir mentioned, that it was fruit and juice'. We mentioned it attributed to the scholars of tafsir, not as certain fact.",
-    "Those who left their homes: their number, the name of their land, the reason they left (a plague or fear of an enemy), and the name of the prophet who prayed for them (Ezekiel, Hizqil) are all reports in Ibn Kathir. We were content with al-Sa'di's statement of the two possibilities, and didn't tell the details of the valley and the two angels.",
-    "The seventy: linking ayah 55 of Al-Baqarah to the seventy in Al-A'raf 155 is reported from al-Rabi' ibn Anas and al-Suddi in Ibn Kathir, and is not stated in the text. And al-Sa'di mentions the possibility that the thunderbolt was death or a swoon, although ayah 56 states death explicitly.",
-    "The name of the king who argued with Abraham (Nimrod) is from the words of the scholars of tafsir; the Qur'an didn't name him. We mentioned it attributed to them.",
-    "Abraham's (peace be upon him) request: we kept to it being a request to see and witness, not doubt, in the words of Ibn Kathir, al-Sa'di and Ibn 'Ashur, and we quoted the hadith of the two Sahihs in its wording with Ibn Kathir's explanation of it. The way it is presented should be reviewed.",
-    "The number of the hadith 'We have more right to doubt than Abraham': al-Bukhari 4537 and Muslim 151, the same numbering Ibn Kathir cites it with."
-  ],
+  "sensitive": ["Was the man of the township in doubt about the resurrection, or a believer amazed? Al-Sa'di prefers that he was a man in doubt about the resurrection and answers the second view, while many scholars of tafsir hold that he was a believer or a prophet. We presented both views in al-Sa'di's words and did not prefer one ourselves; it needs the reviewer's look."],
   "sources": [
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-Baqarah 55 and 56, 72 and 73 (where he counts the five places), 243, 258 to 260",
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-Baqarah 55 and 56, 243, 258 to 260",
     "Ibn 'Ashur, al-Tahrir wa al-Tanwir: Al-Baqarah 243, 258 to 260",
     "Al-Biqa'i, Nazm al-Durar: Al-Baqarah 258 and 259",
+    "Al-Razi, Mafatih al-Ghayb: Al-Baqarah 260",
     "Sahih al-Bukhari, hadith number 4537, and Sahih Muslim, hadith number 151"
   ]
 }
@@ -116,7 +108,7 @@ One ayah, and a whole story in it. Let's walk through it word by word.
 
 [[2:243|in many thousands]]. Not one family or two. Thousands. And the Qur'an didn't say how many thousand. Ibn Kathir reports many narrations about their number, one says four thousand, one eight, one more, and there isn't a single one of them you can be sure of. The Qur'an said thousands and that was enough, because what matters is that they were many, and their numbers didn't help them.
 
-[[2:243|fearing death]]. This is the reason. They were afraid of dying. Of what exactly? The Qur'an didn't say. Al-Sa'di says what drove them out was "fear of death, from an epidemic or something else," and says the important sentence: "But caution is of no avail against decree." And Ibn 'Ashur prefers that they were "a people who went out afraid of their enemies, and abandoned their homes out of cowardice," and his evidence for it is the phrase {{2:243|in many thousands}}, because their great number would only be a cause for wonder if the fear was of an enemy. And al-Sa'di says Allah mentioned the story as "a preparation" for the command to fight that comes after it. In other words, whether they fled from a disease or from an enemy, the lesson is one.
+[[2:243|fearing death]]. This is the reason. They were afraid of dying. Of what exactly? The Qur'an didn't say. Al-Sa'di says what drove them out was "fear of death, from an epidemic or something else," and says the important sentence: "But caution is of no avail against decree." And Ibn 'Ashur prefers that they were "a people who went out afraid of their enemies, and abandoned their homes out of cowardice," and his evidence for it is the phrase [[2:243|in many thousands]], because their great number would only be a cause for wonder if the fear was of an enemy. And al-Sa'di says Allah mentioned the story as "a preparation" for the command to fight that comes after it. In other words, whether they fled from a disease or from an enemy, the lesson is one.
 
 [[2:243|Allah said to them, "Die"]]. One word. They were running from death, and death came to them with a word, in the very place they thought was safe. Ibn Kathir says: "So they were treated with the opposite of what they intended, and death came to them quickly, all at once." Treated with the opposite of what they intended means the exact reverse of what they wanted. They wanted life, and death came to them through the very door they ran away from.
 

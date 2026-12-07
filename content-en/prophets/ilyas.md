@@ -27,7 +27,7 @@
   ],
   "appearances": [
     {"s": 37, "a": "123-132", "w": "main", "angle": "As-Saffat is a surah of the oneness of Allah and of consolation; it presents six short stories and closes most of them with peace upon the one they are about. From Elias it took the substance of his call against the idol and his people's denial, mentioned no punishment for them in this world, and closed with peace upon him."},
-    {"s": 6, "a": "85", "w": "mention", "angle": "Al-An'am lists eighteen prophets after Abraham's argument against his people, all of them on the oneness of Allah. Elias comes in the second group, with Zechariah, John and Jesus, and the word for them is righteousness."}
+    {"s": 6, "a": "85", "w": "mention", "angle": "Al-An'am lists seventeen prophets after Abraham's argument against his people, all of them on the oneness of Allah. Elias comes in the second group, with Zechariah, John and Jesus, and the word for them is righteousness."}
   ],
   "compare": [
     {"title": "Peace upon four", "refs": ["37:79|سلام على نوح في العالمين", "37:109|سلام على إبراهيم", "37:120|سلام على موسى وهارون", "37:130|سلام على إل ياسين"], "note": "The same closing repeats in As-Saffat. All the prophets in it are given their well-known names, except Elias, whose name comes in another form; Ibn Kathir says it is a dialect form of the name, like Isma'il and Isma'in, and al-Farra' says it is a plural that includes his followers."},
@@ -36,14 +36,7 @@
     {"title": "The Lord of the first forefathers", "refs": ["37:126|الله ربكم ورب آبائكم الأولين", "26:26|ربكم ورب آبائكم الأولين"], "note": "Elias said it to his people, and Moses said it to Pharaoh in Ash-Shu'ara'. The same argument: what you worship today was not the Lord of your ancestors."},
     {"title": "A description that came twice", "refs": ["37:125|وتذرون أحسن الخالقين", "23:14|فتبارك الله أحسن الخالقين"], "note": "The description comes twice in the Qur'an: once on the tongue of Elias, rebuking his people, and once in Al-Mu'minun after mentioning the stages of the creation of man."}
   ],
-  "sensitive": [
-    "The form of his name in the ayah of peace (As-Saffat 130): I reported Ibn Kathir's view that it is a dialect form of Ilyas, al-Farra''s view (in al-Baghawi) that it is a plural for Elias and his followers, and the reading of Nafi' and Ibn 'Amir \"Al Yasin,\" meaning the family of Elias, and al-Baghawi's rejection of the view of those who said it meant the family of Muhammad ﷺ. I did not prefer the first or the second.",
-    "The meaning of Ba'l: I mentioned both views (the name of an idol, or meaning \"lord\" in the language of the people of Yemen) from Ibn Kathir. Its being in Baalbek is the view of 'Abd al-Rahman ibn Zayd ibn Aslam and al-Biqa'i, and not a text.",
-    "His being from the Children of Israel: the view of the scholars of tafsir in general (al-Muyassar, Ibn 'Ashur, al-Biqa'i); the Qur'an doesn't state it. And Ibn Mas'ud's view that Elias is Idrees I mentioned as a view.",
-    "The report of Wahb ibn Munabbih (the withholding of the rain, his being raised up, and Elisha growing up under his care): I did not tell it, and I reported Ibn Kathir's statement that Wahb told it from the People of the Scripture and Allah knows best whether it is true. Ibn 'Ashur's details about the kings and the books of the Jews I did not use.",
-    "My saying that some of his people believed: taken from the exception in the ayah and from Ibn Kathir's words (\"the monotheists among them\") and al-Sa'di, even though Ibn Kathir said the exception is disconnected (*munqati'*). It needs confirmation by the reviewer.",
-    "The difference between *tadharun* and *tada'un*: reported from Ibn 'Ashur, and it is a linguistic judgement of his own."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: As-Saffat 123 to 132, and Al-An'am 85",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: As-Saffat 123 to 132",

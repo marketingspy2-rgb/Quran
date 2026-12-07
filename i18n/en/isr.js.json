@@ -1,0 +1,102 @@
+[
+[
+"<a class=\"round\" href=\"#${s}\" aria-label=\"سكّر\">",
+"<a class=\"round\" href=\"#${s}\" aria-label=\"Close\">"
+],
+[
+"aria-label=\"إيقاف أو تشغيل\"",
+"aria-label=\"Pause or play\""
+],
+[
+"'<p class=\"qf-hint\">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للي بعده.</p>' : '<p class=\"qf-hint\">اضغط على المشهد عشان توقفه أو تكمله.</p>'",
+"'<p class=\"qf-hint\">Motion is off on your device: tap the picture to go to the next scene.</p>' : '<p class=\"qf-hint\">Tap the scene to pause or carry on.</p>'"
+],
+[
+"<span>الحديث اللي يحكيه المشهد <b>${esc(F.hdHead || 'صحيح مسلم')}</b></span>",
+"<span>The hadith this scene tells <b>${esc(F.hdHead || 'Sahih Muslim')}</b></span>"
+],
+[
+"<p class=\"x-src-q\"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>",
+"<p class=\"x-src-q\"><b>${esc(x.n)}, ${esc(x.k)}</b>“${esc(x.q)}”</p>"
+],
+[
+"<p class=\"x-src-note\">ما رسمنا وجه أحد، ولا النبي صلى الله عليه وسلم ولا أصحابه. الأشكال رموز تمثّل المعنى، مو صورة لما حدث.</p>",
+"<p class=\"x-src-note\">We drew no one's face, not the Prophet ﷺ and not his Companions. The shapes are symbols of the meaning, not a picture of what happened.</p>"
+],
+[
+"اقرأ القصة كاملة: ${esc(d.byId[F.e].t)}",
+"Read the whole story: ${esc(d.byId[F.e].t)}"
+],
+[
+"big.textContent = c.big || ''; big.classList.toggle('verse', /^﴿/.test(c.big || ''));",
+"big.textContent = c.big || ''; big.classList.toggle('verse', /^\\uFD3F/.test(c.big || ''));\n      big.classList.toggle('long', !/^\\uFD3F/.test(c.big || '') && (c.big || '').length > 24); if (/^\\uFD3F/.test(c.big || '')) { big.lang = 'ar'; big.dir = 'rtl'; } else { big.removeAttribute('lang'); big.removeAttribute('dir'); }"
+],
+[
+"<p class=\"qf-v\">﴿${esc(v.q)}﴾</p><small>سورة ${d.names[+v.n.split(':')[0] - 1]} · ${AR(v.n.split(':')[1])}</small>",
+"<p class=\"qf-v\" lang=\"ar\" dir=\"rtl\">\\uFD3F${esc(v.q)}\\uFD3E</p><small>Surah ${d.names[+v.n.split(':')[0] - 1]} · ${v.n}</small>"
+],
+[
+"id=\"qfAgain\" type=\"button\">شغّله مرة ثانية</button>",
+"id=\"qfAgain\" type=\"button\">Play it again</button>"
+],
+[
+"return `<p class=\"qf-verse\">${o}${esc(t.slice(at))} <span class=\"qf-n\">﴿${AR(285 + k)}﴾</span></p>`;",
+"return `<p class=\"qf-verse\" lang=\"ar\" dir=\"rtl\">${o}${esc(t.slice(at))} <span class=\"qf-n\">\\uFD3F${285 + k}\\uFD3E</span></p><span class=\"v-en\" data-saheeh=\"2:${285 + k}\"></span>`;"
+],
+[
+"<span class=\"qf-mini-k\"><small>كان عليهم</small>",
+"<span class=\"qf-mini-k\"><small>On them</small>"
+],
+[
+"<span class=\"qf-mini-s\"><small>وصار لنا</small>",
+"<span class=\"qf-mini-s\"><small>Now ours</small>"
+],
+[
+"<span class=\"qf-st-n\">${AR(i + 1)}</span><span><b>${esc(e.t)}</b><small>${esc(e.h)}</small></span>",
+"<span class=\"qf-st-n\">${i + 1}</span><span><b>${esc(e.t)}</b><small>${esc(e.h)}</small></span>"
+],
+[
+"<p class=\"x-sub qf-intro\">آخر آيتين في سورة البقرة. لما نزلت الآية اللي قبلها خاف الصحابة وقالوا «لا نطيقها»، فعلّمهم النبي صلى الله عليه وسلم يقولون «سمعنا وأطعنا»، فنزلت هالآيتين، ومع كل دعوة فيها جاء الجواب من الله: «قد فعلت». هنا نمشي معها جملة جملة، ونوقف عند «ولا تحمل علينا إصرا»: وش هو الإصر، ووش كان على اللي قبلنا، وكيف خفّف الله عنا.</p>",
+"<p class=\"x-sub qf-intro\">The last two ayahs of Surah al-Baqarah. When the ayah before them came down, the Companions were afraid and said, “We cannot bear it.” The Prophet ﷺ taught them to say “We hear and we obey,” and then these two ayahs came down, and with every du'a in them came Allah's answer: “I have done so.” Here we walk through them phrase by phrase, and stop at “and lay not upon us a burden”: what the isr is, what was on those before us, and how Allah made it lighter for us.</p>"
+],
+[
+"<span class=\"qf-two-k\">الآيتين، اضغط على أي جملة</span>",
+"<span class=\"qf-two-k\">The two ayahs: tap any phrase</span>"
+],
+[
+"<small>${esc(F.k)} · أقل من دقيقة</small>",
+"<small>${esc(F.k)} · under a minute</small>"
+],
+[
+"<span>من «لا نطيقها» إلى «قد فعلت»، يشتغل لحاله</span>",
+"<span>From “We cannot bear it” to “I have done so”, it plays by itself</span>"
+],
+[
+"<span class=\"qf-station-k\">المحطة ${AR(n + 1)} من ${AR(st.length)}</span><p>${esc(e.phrase)}</p>",
+"<span class=\"qf-station-k\">Stop ${n + 1} of ${st.length}</span><p lang=\"ar\" dir=\"rtl\">${esc(e.phrase)}</p>"
+],
+[
+"<div class=\"qf-side kan\"><small>كان عليهم</small>",
+"<div class=\"qf-side kan\"><small>On them</small>"
+],
+[
+"<div class=\"qf-side sar\"><small>وصار لنا</small>",
+"<div class=\"qf-side sar\"><small>Now ours</small>"
+],
+[
+"${ic.play}شوف القصة مشهد متحرك (أقل من دقيقة)${I.chev}",
+"${ic.play}Watch the story as a moving scene (under a minute)${I.chev}"
+],
+[
+"<span class=\"qf-you-k\">${ic.you}وأنت؟</span>",
+"<span class=\"qf-you-k\">${ic.you}And you?</span>"
+],
+[
+"<details class=\"x-src\"><summary>${I.book}<span>The hadith this scene tells",
+"${ayatFold(F, d)}<details class=\"x-src\"><summary>${I.book}<span>The hadith this scene tells"
+],
+[
+"function sceneScreen(s, d, id) {",
+"// English edition: the ayahs a scene shows (a part of each), gathered under it with their meaning by ayah.\nfunction ayatFold(F, d) {\n  const by = new Map();\n  for (const v of [...F.s.filter(c => c.r).map(c => ({ r: c.r, q: c.big.slice(1, -1) })), ...(F.end.v || []).map(v => ({ r: v.n, q: v.q }))]) { if (!by.has(v.r)) by.set(v.r, []); if (!by.get(v.r).includes(v.q)) by.get(v.r).push(v.q); }\n  if (!by.size) return '';\n  return `<details class=\"x-src qf-ayat\"><summary>${I.book}<span>The ayahs in this scene, with their meaning</span></summary>${[...by].map(([r, qs]) => `<div class=\"qf-ayat-v\">${qs.map(q => `<p lang=\"ar\" dir=\"rtl\">\\uFD3F${esc(q)}\\uFD3E</p>`).join('')}<span class=\"v-en\" data-saheeh=\"${r}\"></span><small>Surah ${d.names[+r.split(':')[0] - 1]} · ${r}</small></div>`).join('')}</details>`;\n}\nfunction sceneScreen(s, d, id) {"
+]
+]

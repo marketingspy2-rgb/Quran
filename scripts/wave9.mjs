@@ -13,10 +13,26 @@
 // receives, the deed, the bounty, a line on it, this life or the next, and whether the passage names it in a word
 // of the roots ف ض ل، ض ع ف، ن ع م، م ن ن، ع ط و (content/extra/fadl-root.json, every such word of the mushaf).
 // content/extra/fadl-lex.json: the root words that are not about His bounty, with why.
-// Arabic only: the English build leaves the section out until it is translated.
+// The English build reads content-en/extra/fadl.json and leaves the section out until it exists (arOnly, see
+// extra.mjs); the films and the inventory join it once fadl-films.json, fadl-jard.json and fadl-lex.json are
+// translated too, and fadl-hadith.json must come with fadl.json. The labels below have English twins; the English
+// limits are wider (English runs about 2.2 times the length). The Arabic output is unchanged.
 import fs from 'node:fs';
 import path from 'node:path';
 
+// Read when the build runs (build.mjs sets QISAS_LANG after the modules are loaded).
+const EN = () => process.env.QISAS_LANG === 'en';
+const enFile = f => fs.existsSync(new URL(`../content-en/extra/${f}.json`, import.meta.url));
+const G_EN = [
+  ['fahm', 'Before you start', 42, 'What does “bounty” mean? And why is it great?'],
+  ['maqayees', 'Measuring His bounty', 28, 'A small deed, a reward the size of mountains: pictured in worldly numbers'],
+  ['mudaafa', 'He multiplies for whom He wills', 140, 'A good deed for ten, a grain for seven hundred, and without account'],
+  ['dunya', 'His bounty on you today', 190, 'Provision, blessings past counting, and “if not for the bounty of Allah”'],
+  ['huda', 'The greatest bounty', 215, 'Guidance, the Qur\'an, and the Messenger ﷺ'],
+  ['akhira', 'His bounty in the Hereafter', 160, 'What no eye has seen, and the increase beyond Paradise'],
+  ['khazain', 'Treasures that never run out', 262, 'The hand of Allah is full, and what is with Him never lessens'],
+  ['mawqif', 'What do you do with His bounty?', 330, 'Gratitude, asking, and joy, and beware of stinginess and envy'],
+];
 const G = [
   ['fahm', 'قبل ما تبدأ', 42, 'وش يعني «فضل»؟ وليش هو عظيم؟'],
   ['maqayees', 'مقاييس الفضل', 28, 'عمل صغير، وأجر بحجم الجبال: نقرّبه بأرقام الدنيا'],
@@ -28,19 +44,27 @@ const G = [
   ['mawqif', 'وش تسوي بالفضل؟', 330, 'الشكر، والسؤال، والفرح، وإياك والبخل والحسد'],
 ];
 export const WAVE9 = [
-  { id: 'fadl', t: 'ذو الفضل العظيم', s: 'عطاء الله في القرآن والسنة: عمل صغير وأجر عظيم، ونعم ما تنعد', art: 36, hue: 38, unit: 'مدخل', groups: G, arOnly: true },
+  { id: 'fadl', get t() { return EN() ? 'Possessor of Great Bounty' : 'ذو الفضل العظيم'; },
+    get s() { return EN() ? 'Allah\'s giving in the Qur\'an and Sunnah: a small deed, a great reward, and blessings past counting' : 'عطاء الله في القرآن والسنة: عمل صغير وأجر عظيم، ونعم ما تنعد'; },
+    art: 36, hue: 38, get unit() { return EN() ? 'entry' : 'مدخل'; }, get groups() { return EN() ? G_EN : G; }, arOnly: true },
 ];
 export const KEEP9 = { fadl: ['amal', 'ajr', 'takhayyal', 'miqyas', 'film'] };
 // The sides of the inventory and the groups their passages open (sifa → khazain, lawla and tafdil → dunya / huda).
 export const SIDES9 = { sifa: 'صفة الله في الفضل', mudaafa: 'المضاعفة والزيادة', akhira: 'فضله في الآخرة', dunya: 'فضله في الدنيا', lawla: 'لولا فضل الله', huda: 'فضل الهداية والدين', tafdil: 'تفضيل من شاء من خلقه', mawqif: 'كيف يقابل الناس الفضل' };
+const SIDES9_EN = { sifa: 'Allah, Owner of great bounty', mudaafa: 'Multiplied and increased', akhira: 'His bounty in the Hereafter', dunya: 'His bounty in this world', lawla: 'If not for the bounty of Allah', huda: 'The bounty of guidance and faith', tafdil: 'Whom He favoured over others', mawqif: 'How people meet His bounty' };
 export const ROOTS9 = { 'فضل': 'ف ض ل', 'ضعف': 'ض ع ف', 'نعم': 'ن ع م', 'منن': 'م ن ن', 'عطو': 'ع ط و' };
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 const BOOKS = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم', ...SUNAN };
-const latin = t => /[A-Za-z]/.test(t);
-const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= b;
+const latin = t => !EN() && /[A-Za-z]/.test(t);
+const room = b => EN() ? Math.round(b * 2.2) : b;
+const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 const bare = t => String(t).replace(/[ً-ٰٟۖ-ۭـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^ء-ي ]+/g, ' ').replace(/\s+/g, ' ').trim();
 let BANK;
-const bank = root => BANK ||= Object.fromEntries(JSON.parse(fs.readFileSync(path.join(root, 'content/extra/fadl-hadith.json'), 'utf8')).map(h => [h.k, h]));
+const bank = root => {
+  if (BANK) return BANK;
+  if (EN() && !enFile('fadl-hadith')) throw new Error('content-en/extra/fadl-hadith.json: the English edition needs the hadith bank translated with fadl.json');
+  return BANK = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(root, 'content/extra/fadl-hadith.json'), 'utf8')).map(h => [h.k, h]));
+};
 
 // The hadith of an entry, from the bank: [{b, k (كتاب), q, g (grade), num}].
 export function hadith9(root, e, err) {
@@ -49,7 +73,10 @@ export function hadith9(root, e, err) {
     const x = h && B[h.bank];
     if (!x || !BOOKS[x.b]) { err(`${e.id}: hadith "${h && h.bank}" is not in the bank`); return null; }
     const q = h.q === undefined ? x.q : h.q;
-    if (bare(q).split(' ').length < 4 || !bare(x.q).includes(bare(q))) err(`${e.id}: hadith words are not a piece of bank "${h.bank}"`);
+    // English: the words are checked in Arabic (q_ar, kept by the translation tools); the number goes into the grade.
+    const qa = EN() ? (h.q === undefined ? x.q_ar || x.q : h.q_ar || h.q) : q, xa = EN() ? x.q_ar || x.q : x.q;
+    if (bare(qa).split(' ').length < 4 || !bare(xa).includes(bare(qa))) err(`${e.id}: hadith words are not a piece of bank "${h.bank}"`);
+    if (EN()) return { b: x.b, k: x.kitab, q, g: x.num ? `${x.g}, no. ${x.num}` : x.g };
     return { b: x.b, k: x.kitab, q, g: x.g, ...(x.num ? { num: x.num } : {}) };
   }).filter(Boolean);
 }
@@ -69,7 +96,7 @@ export function checkWave9(id, e, q, all, err) {
 
 // The films: checked here, shipped inside the section's file.
 function films(root, q, err, items, all) {
-  const f = path.join(root, 'content/extra/fadl-films.json'); if (!fs.existsSync(f)) return [];
+  const f = path.join(root, 'content/extra/fadl-films.json'); if (!fs.existsSync(f) || EN() && !enFile('fadl-films')) return [];
   const B = bank(root), ids = new Set(), text = (s, a) => q[s] && q[s][a - 1] || '';
   const list = JSON.parse(fs.readFileSync(f, 'utf8'));
   for (const F of list) {
@@ -85,12 +112,15 @@ function films(root, q, err, items, all) {
       if (s.on !== undefined && !(Array.isArray(s.on) && s.on.every(x => /^[a-z0-9]+$/.test(x)))) E(`scene ${i + 1}: on is a list of layer names`);
       for (const m of t.matchAll(/«([^»]+)»/g)) {
         const h = s.bank && B[s.bank];
-        if (!h) E(`scene ${i + 1}: «${m[1].slice(0, 20)}» needs the scene's bank hadith`);
+        if (!h) { if (!EN()) E(`scene ${i + 1}: «${m[1].slice(0, 20)}» needs the scene's bank hadith`); }
         else if (/[ًٌٍَُِّْ]/.test(m[1]) && !bare(h.q).includes(bare(m[1]))) E(`scene ${i + 1}: «${m[1].slice(0, 30)}» is not words of bank "${s.bank}"`);
         else if (/[ًٌٍَُِّْ]/.test(m[1]) && !h.q.normalize('NFC').includes(m[1].normalize('NFC').replace(/ـ/g, ''))) E(`scene ${i + 1}: «${m[1].slice(0, 30)}» must keep the bank's exact letters and marks`);
       }
       if (s.bank && !B[s.bank]) E(`scene ${i + 1}: bank "${s.bank}" is unknown`);
       for (const m of t.matchAll(/﴿([^﴾]+)﴾/g)) if (!all.includes(m[1].trim().normalize('NFC'))) E(`scene ${i + 1}: ﴿${m[1].slice(0, 20)}﴾ is not mushaf text`);
+      // English: a caption that is only an ayah (kept in Arabic) gets its ref, for the meaning shown under it.
+      const only = EN() && /^﴿([^﴾]+)﴾$/.exec(s.c.trim());
+      if (only) { const w = only[1].trim().normalize('NFC'); for (const k in q) { const a = q[k].findIndex(t => t.includes(w)); if (a >= 0) { s.r = `${k}:${a + 1}`; break; } } }
     });
     const end = F.end || {};
     if (!Array.isArray(end.v) || !end.v.length || end.v.some(v => { const m = /^(\d+):(\d+)$/.exec(v.ref || ''); return !m || !text(+m[1], +m[2]).includes(String(v.q).normalize('NFC')); })) E('end.v: verses with ref "s:a" and exact words');
@@ -107,12 +137,14 @@ function films(root, q, err, items, all) {
 export function finishWave9(root, sec, out, q, err, NAMES, all) {
   const files = {}, jf = path.join(root, 'content/extra', sec.id + '-jard.json'), lf = path.join(root, 'content/extra', sec.id + '-lex.json');
   const fl = films(root, q, err, out, all);
+  if (EN() && !enFile('fadl-films')) for (const x of out) delete x.film; // English: no films until they are translated
   for (const x of out) if (x.film && !fl.some(F => F.id === x.film)) err(`${x.id}: film "${x.film}" is not in fadl-films.json`);
   // Every word of the five roots in the mushaf (the writing tools made the list from the mushaf's morphology).
-  const roots = JSON.parse(fs.readFileSync(path.join(root, 'content/extra/fadl-root.json'), 'utf8'));
+  // (Data, not prose: the English edition reads the Arabic file even if a translated copy exists.)
+  const roots = JSON.parse(fs.readFileSync(EN() ? new URL('../content/extra/fadl-root.json', import.meta.url) : path.join(root, 'content/extra/fadl-root.json'), 'utf8'));
   const words = { all: roots.length, verses: new Set(roots.map(w => w.ref)).size, root: {} };
   for (const w of roots) words.root[w.root] = (words.root[w.root] || 0) + 1;
-  if (!fs.existsSync(jf)) return { files, extra: { films: fl, words, roots: ROOTS9 } };
+  if (!fs.existsSync(jf) || EN() && !enFile('fadl-jard')) return { files, extra: { films: fl, words, roots: ROOTS9 } };
   const where = {};
   for (const x of out) for (const v of x.v) { const [a, b = a] = v.a.split('-').map(Number); for (let k = a; k <= b; k++) (where[v.s + ':' + k] ||= []).push(x); }
   const GROUP = { sifa: 'khazain', lawla: 'dunya', tafdil: 'huda' };
@@ -142,11 +174,12 @@ export function finishWave9(root, sec, out, q, err, NAMES, all) {
   const lex = fs.existsSync(lf) ? JSON.parse(fs.readFileSync(lf, 'utf8')) : [];
   const lexed = new Set(lex.map(l => l.ref));
   for (const w of roots) if (!lexed.has(w.ref) && !items.some(x => x.l && x.s === +w.ref.split(':')[0] && (() => { const [a, b = a] = x.a.split('-').map(Number), v = +w.ref.split(':')[1]; return v >= a && v <= b; })())) err(`lex: root word ${w.word} at ${w.ref} is not accounted for`);
+  const skipEn = EN() && !enFile('fadl-lex'); // the English edition ships the lex list once it is translated
   const skip = lex.map(k => {
     const m = /^(\d{1,3}):(\d{1,3})$/.exec(k.ref || ''); if (!m || !q[+m[1]] || !q[+m[1]][+m[2] - 1] || !len(k.why, 4, 260) || latin(k.why)) err(`lex: ${k.ref} needs a verse and why`);
     if (covered.has(k.ref)) err(`lex: ${k.ref} is also in a passage`);
     return { s: +m[1], a: +m[2], d: k.why, w: roots.filter(w => w.ref === k.ref).map(w => w.word) };
   });
-  files[sec.id + '-jard'] = { names: NAMES, items, skip };
-  return { files, extra: { films: fl, stats, je, words, roots: ROOTS9, sides: SIDES9 } };
+  files[sec.id + '-jard'] = { names: NAMES, items, skip: skipEn ? [] : skip };
+  return { files, extra: { films: fl, stats, je, words, roots: ROOTS9, sides: EN() ? SIDES9_EN : SIDES9 } };
 }

@@ -98,7 +98,7 @@ And al-Sa'di says the reverse too: the one who doesn't believe when disaster str
 
 {{64:12-13|And obey Allah and obey the Messenger; but if you turn away - then upon Our Messenger is only [the duty of] clear notification. Allah - there is no deity except Him. And upon Allah let the believers rely}}.
 
-{{64:12|then upon Our Messenger is only [the duty of] clear notification}}. In other words, the Prophet ﷺ only has to deliver the message. Al-Sa'di says: "And nothing of your guidance or your reckoning is in his hand." And do you remember Noah (Nuh, peace be upon him)? The same lesson: you're responsible for delivering the message, not for the result.
+{{64:12|then upon Our Messenger is only [the duty of] clear notification}}. In other words, the Prophet ﷺ only has to deliver the message. Al-Sa'di says: "And nothing of your guidance or your reckoning is in his hand." And the story of Noah (Nuh, peace be upon him) carries the same lesson: you're responsible for delivering the message, not for the result.
 
 And {{64:13|And upon Allah let the believers rely}}. Al-Sa'di says something precise: "And reliance on Allah is not complete until the servant thinks well of his Lord." In other words, reliance isn't just a word. It's that you expect good from Allah.
 

@@ -1,0 +1,670 @@
+[
+[
+"${v ? `سورة ${d.names[v.s - 1]} · ${ayahLabel(v.a)}` : ''}${FILMS[e.id] ? ` <i class=\"ij-card-f\">${ic.play}مشهد متحرك</i>` : ''}${e.sh ? ` <i class=\"ij-card-w\">${AR(e.sh.length)} شاهد</i>` : ''}",
+"${v ? `Surah ${d.names[v.s - 1]} · ${ayahLabel(v.a)}` : ''}${FILMS[e.id] ? ` <i class=\"ij-card-f\">${ic.play}Animated scene</i>` : ''}${e.sh ? ` <i class=\"ij-card-w\">${e.sh.length} ${e.sh.length === 1 ? 'example' : 'examples'}</i>` : ''}"
+],
+[
+"`قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`",
+"`Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`"
+],
+[
+"<figure class=\"ij-ayah\"><blockquote>وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ</blockquote><figcaption>سورة البقرة · ${ayahLabel('23')}</figcaption></figure>",
+"<figure class=\"ij-ayah\"><blockquote lang=\"ar\" dir=\"rtl\">وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ</blockquote><span class=\"v-en\" data-saheeh=\"2:23\"></span><figcaption>Surah ${d.names[1]} · ${ayahLabel('23')}</figcaption></figure>"
+],
+[
+"<p class=\"x-sub ij-intro\">«معجزة» يعني شي يعجز الناس إنهم يسوون مثله، يشهد إن اللي جاب به صادق. والقرآن ما صار معجزة من باب واحد: من كلماته، ومن أثره في القلوب، ومن حال النبي ﷺ اللي جاب به، ومن أخبار ما كان يعرفها أحد، ومن أحكامه. وكل باب هنا تقدر تقراه لحاله.</p>",
+"<p class=\"x-sub ij-intro\">A “miracle” is something people are unable to match, and it bears witness that the one who brought it is telling the truth. The Qur'an is not a miracle through one door only: through its words, its effect on hearts, the life of the Prophet ﷺ who brought it, news nobody knew, and its rulings. You can read each door here on its own.</p>"
+],
+[
+"<small>مشهد متحرك · أقل من دقيقة</small>",
+"<small>Animated scene · under a minute</small>"
+],
+[
+"<section class=\"ij-doors\" aria-label=\"خريطة الأبواب\"><h2 class=\"x-h2\">من كم باب صار القرآن معجز؟<small>اختر باب وابدأ منه</small></h2>",
+"<section class=\"ij-doors\" aria-label=\"Map of the doors\"><h2 class=\"x-h2\">Through how many doors is the Qur'an a miracle?<small>Pick a door and start there</small></h2>"
+],
+[
+"<small>${AR(S.g[k])} ${S.g[k] > 2 && S.g[k] < 11 ? 'مداخل' : 'مدخل'}</small>",
+"<small>${S.g[k]} ${S.g[k] === 1 ? 'entry' : 'entries'}</small>"
+],
+[
+"<b>${AR(S.sh)} شاهد من «عجائب القرآن»</b><small>الأمثلة على كل باب موجودة هناك، وتلقاها مربوطة تحت كل مدخل هنا</small>",
+"<b>${S.sh} examples in “Wonders of the Qur'an”</b><small>The examples of each door live there, and you'll find them linked under every entry here</small>"
+],
+[
+"${ic.scholar}وش قال العلماء</span>",
+"${ic.scholar}What the scholars said</span>"
+],
+[
+"${ic.you}وش يعني لك</span>",
+"${ic.you}What it means for you</span>"
+],
+[
+"${ic.spark}شواهد من «عجائب القرآن»</span><p class=\"ij-sh-l\">أمثلة على نفس الباب، كل واحد بقصته:</p>",
+"${ic.spark}Examples from “Wonders of the Qur'an”</span><p class=\"ij-sh-l\">Examples of the same door, each with its own story:</p>"
+],
+[
+"${ic.link}يكمّل الموضوع</span>",
+"${ic.link}More on this</span>"
+],
+[
+"aria-label=\"${esc(f.label || 'مشهد متحرك')}: اضغط للإيقاف المؤقت\"",
+"aria-label=\"${esc(f.label || 'Animated scene')}: tap to pause\""
+],
+[
+"aria-label=\"الصوت\"",
+"aria-label=\"Sound\""
+],
+[
+"${ic.play}شغّل المشهد</button><p>${esc(f.len || 'أقل من دقيقة · بصوت هادئ')}</p>",
+"${ic.play}Play the scene</button><p>${esc(f.len || 'Under a minute · soft sound')}</p>"
+],
+[
+"<p class=\"v\">${esc(f.end[0])}</p><p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"ijAgain\">شاهد مرة ثانية</button>",
+"<p class=\"v\" lang=\"ar\" dir=\"rtl\">${esc(f.end[0])}</p><span class=\"v-en\" data-saheeh=\"${(/\\d+:\\d+(-\\d+)?/.exec(f.end[1]) || [''])[0]}\"></span><p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"ijAgain\">Watch again</button>"
+],
+[
+"cap.innerHTML = `${t.startsWith('﴿') ? `<span class=\"ayah\">${esc(t)}</span>` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`;",
+"const r = t.startsWith('\\uFD3F') && small && /(\\d+:\\d+(?:-\\d+)?)$/.exec(small); cap.innerHTML = `${t.startsWith('\\uFD3F') ? `<span class=\"ayah\" lang=\"ar\" dir=\"rtl\">${esc(t)}</span>${r ? `<span class=\"v-en\" data-saheeh=\"${r[1]}\"></span>` : ''}` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`;"
+],
+[
+"'مشهد التحدي'",
+"'Scene: the challenge'"
+],
+[
+"'البقرة ٢٣'",
+"'Al-Baqarah 2:23'"
+],
+[
+"const WORDS = ['شاعر', 'ساحر', 'كاهن', 'ألّفه', 'أساطير', 'افتراه'];",
+"const WORDS = ['Poet', 'Sorcerer', 'Soothsayer', 'He wrote it', 'Old tales', 'Made it up'];"
+],
+[
+"}, 'كلام مثله');",
+"}, 'A speech like it');"
+],
+[
+"}, 'عشر سور');",
+"}, 'Ten surahs');"
+],
+[
+"}, 'سورة وحدة');",
+"}, 'One surah');"
+],
+[
+"const SPOT = { mid: [200, 228, 0.82], s1: [330, 92, 0.36], s2: [250, 124, 0.36], s3: [180, 150, 0.55], s4: [112, 182, 0.55] };",
+"const SPOT = { mid: [200, 228, 0.82], s1: [70, 92, 0.36], s2: [150, 124, 0.36], s3: [220, 150, 0.55], s4: [288, 182, 0.55] };"
+],
+[
+"<rect class=\"ij-beam\" x=\"82\" y=\"-20\"",
+"<rect class=\"ij-beam\" x=\"258\" y=\"-20\""
+],
+[
+"'مكة. رجل منهم يتلو عليهم كلام، ويقول: هذا من عند الله.'",
+"'Makkah. A man from among them recites words to them and says: this is from Allah.'"
+],
+[
+"'قالوا: هو اللي ألّفه · الطور ٣٣'",
+"'They said: he made it up himself · At-Tur 52:33'"
+],
+[
+"'إذا بشر ألّفه، فأنتم بشر: هاتوا مثله · الطور ٣٤'",
+"'If a man wrote it, you are men too: bring one like it · At-Tur 52:34'"
+],
+[
+"'ما جابوا شي.'",
+"'They brought nothing.'"
+],
+[
+"'عشر بس، وحتى لو مكذوبة · هود ١٣'",
+"'Just ten, even made-up ones · Hud 11:13'"
+],
+[
+"'ولا عشر.'",
+"'Not even ten.'"
+],
+[
+"'سورة وحدة · يونس ٣٨'",
+"'One surah · Yunus 10:38'"
+],
+[
+"'سورة وحدة بس. وأقصر سورة في القرآن ثلاث آيات.'",
+"'Just one surah. And the shortest surah in the Qur\\'an is three ayahs.'"
+],
+[
+"'وقالها لهم مقدمًا: ولن تقدرون · البقرة ٢٤'",
+"'And He told them in advance: you never will · Al-Baqarah 2:24'"
+],
+[
+"'وهم أهل الكلام وفرسانه. وما جابوا ولا سورة.'",
+"'And they were the masters of speech. Yet they did not bring a single surah.'"
+],
+[
+"'هالترتيب للدرجات على قول كثير من العلماء، وفيه خلاف'",
+"'This order of the steps follows many scholars; others see it differently'"
+],
+[
+"'والتحدي مفتوح لين اليوم، لكل من يسمع.'",
+"'And the challenge is still open today, to everyone who hears it.'"
+],
+[
+"'مشهد المعجزة الباقية'",
+"'Scene: the miracle that stays'"
+],
+[
+"'العنكبوت ٥١'",
+"'Al-\\'Ankabut 29:51'"
+],
+[
+"const staff = frame(330, g =>",
+"const staff = frame(70, g =>"
+],
+[
+"}, 'العصا');",
+"}, 'The staff');"
+],
+[
+"}, 'الناقة');",
+"}, 'The she-camel');"
+],
+[
+"const rock = frame(70, g =>",
+"const rock = frame(330, g =>"
+],
+[
+"}, 'الماء من الحجر');",
+"}, 'Water from rock');"
+],
+[
+"el('circle', { cx: 360 - k * 53, cy: 292 - Math.sin(k / 2) * 6",
+"el('circle', { cx: 40 + k * 53, cy: 292 - Math.sin(k / 2) * 6"
+],
+[
+"d: 'M370 292 C 300 286, 120 300, 30 290'",
+"d: 'M30 292 C 100 286, 280 300, 370 290'"
+],
+[
+"at(book, 200, 160, .2); at(phone, 72, 170, 1);",
+"at(book, 200, 160, .2); at(phone, 328, 170, 1);"
+],
+[
+"at(book, 360, 278, .6)",
+"at(book, 40, 278, .6)"
+],
+[
+"at(book, 110, 282, .6)",
+"at(book, 290, 282, .6)"
+],
+[
+"at(book, 72, 170, .62)",
+"at(book, 328, 170, .62)"
+],
+[
+"'كل نبي قبل، أعطاه الله آية يشوفها الناس بعيونهم.'",
+"'To every prophet before, Allah gave a sign that people could see with their own eyes.'"
+],
+[
+"'عصا موسى عليه السلام، قدام فرعون وسحرته.'",
+"'The staff of Moses (peace be upon him), before Pharaoh and his magicians.'"
+],
+[
+"'قالها صالح عليه السلام لقومه · الأعراف ٧٣'",
+"'Salih (peace be upon him) said it to his people · Al-A\\'raf 7:73'"
+],
+[
+"'وماء ينفجر من الحجر. آيات قوية، تشوفها بعين الراس.'",
+"'And water bursting from the rock. Mighty signs, seen with the eyes.'"
+],
+[
+"'بس اللي شافها هو اللي كان حاضر وقتها. ومع الزمن صارت خبر.'",
+"'But only those present at the time saw them. With time they became reports.'"
+],
+[
+"'«ولم يشاهدها إلا الحاضر لها» · القاضي عياض'",
+"'“None saw them but those who were present” · Qadi \\'Iyad'"
+],
+[
+"'وأما نبينا ﷺ فقال: «وإنما كان الذي أوتيت وحيا أوحاه الله إلي».'",
+"'But our Prophet ﷺ said: “What I was given is revelation that Allah revealed to me.”'"
+],
+[
+"'صحيح البخاري'",
+"'Sahih al-Bukhari'"
+],
+[
+"'كلام يُتلى. ما ينتهي بموت اللي شافوه أول مرة.'",
+"'Words that are recited. They do not end when those who first heard them die.'"
+],
+[
+"'ينتقل من جيل لجيل، قرن بعد قرن.'",
+"'Passed from generation to generation, century after century.'"
+],
+[
+"'لين وصل لجوالك الحين. نفس الكلام اللي تحدى الله به قريش.'",
+"'Until it reached your phone today. The very words Allah challenged Quraysh with.'"
+],
+[
+"'«ومعجزة القرآن يقف عليها قرن بعد قرن عيانا لا خبرا»'",
+"'“The miracle of the Qur\\'an is witnessed century after century, seen, not reported”'"
+],
+[
+"'القاضي عياض، الشفا'",
+"'Qadi \\'Iyad, al-Shifa'"
+],
+[
+"'مشهد صلاة المغرب'",
+"'Scene: the Maghrib prayer'"
+],
+[
+"'الطور ٣٥'",
+"'At-Tur 52:35'"
+],
+[
+"const d1 = door(320, 'من غير شي؟'), d2 = door(200, 'خلقوا أنفسهم؟'), d3 = door(80, 'خالق خلقهم');",
+"const d1 = door(80, 'From nothing?'), d2 = door(200, 'Self-made?'), d3 = door(320, 'A Creator');"
+],
+[
+"'بعد بدر. رجل من قريش جاي المدينة يتفاوض على الأسرى.'",
+"'After Badr. A man of Quraysh comes to Madinah to bargain over the captives.'"
+],
+[
+"'جبير بن مطعم، وكان يومها مشرك'",
+"'Jubayr ibn Mut\\'im, still an idolater that day'"
+],
+[
+"'حان وقت المغرب، والمغرب صلاة يُجهر فيها بالقراءة.'",
+"'It is time for Maghrib, a prayer recited aloud.'"
+],
+[
+"'والنبي ﷺ يصلي بالناس، ويقرأ سورة الطور.'",
+"'The Prophet ﷺ leads the people in prayer, reciting Surah At-Tur.'"
+],
+[
+"'من غير شي؟ مستحيل. خلقوا أنفسهم؟ مستحيل.'",
+"'From nothing? Impossible. Did they create themselves? Impossible.'"
+],
+[
+"'وما بقي إلا جواب واحد، والآية خلّتك توصل له بنفسك'",
+"'Only one answer is left, and the ayah lets you reach it yourself'"
+],
+[
+"'الطور ٣٦'",
+"'At-Tur 52:36'"
+],
+[
+"'الطور ٣٧'",
+"'At-Tur 52:37'"
+],
+[
+"'«كاد قلبي أن يطير»'",
+"'“My heart almost flew”'"
+],
+[
+"'جبير يحكي بنفسه · صحيح البخاري'",
+"'Jubayr telling it himself · Sahih al-Bukhari'"
+],
+[
+"'ما أسلم يومها. لكنه قال: «وذلك أول ما وقر الإيمان في قلبي».'",
+"'He did not accept Islam that day. But he said: “That was when faith first settled in my heart.”'"
+],
+[
+"'ثلاث أسئلة قصيرة، دخلت قلب ما فتح لها الباب.'",
+"'Three short questions entered a heart that had not opened its door to them.'"
+],
+[
+"'مشهد أربعين سنة'",
+"'Scene: forty years'"
+],
+[
+"'يونس ١٦'",
+"'Yunus 10:16'"
+],
+[
+"<text class=\"ij-lb-nl\" x=\"200\" y=\"98\" text-anchor=\"middle\">سنة</text>",
+"<text class=\"ij-lb-nl\" x=\"200\" y=\"98\" text-anchor=\"middle\">years</text>"
+],
+[
+"<path class=\"ij-lb-road\" d=\"M370 236 C 300 236, 280 150, 200 150 S 100 236, 30 236\"/>",
+"<path class=\"ij-lb-road\" d=\"M30 236 C 100 236, 120 150, 200 150 S 300 236, 370 236\"/>"
+],
+[
+"<circle class=\"ij-lb-glow\" cx=\"370\" cy=\"236\" r=\"26\" fill=\"url(#ijLbG)\"/><circle class=\"ij-lb-dot\" cx=\"370\" cy=\"236\" r=\"6\"/>",
+"<circle class=\"ij-lb-glow\" cx=\"30\" cy=\"236\" r=\"26\" fill=\"url(#ijLbG)\"/><circle class=\"ij-lb-dot\" cx=\"30\" cy=\"236\" r=\"6\"/>"
+],
+[
+"return [370 - 340 * t, 236];",
+"return [30 + 340 * t, 236];"
+],
+[
+"const t1 = tag(318, 118, 'صادق', 't1'), t2 = tag(82, 118, 'أمين', 't2');",
+"const t1 = tag(82, 118, 'Truthful', 't1'), t2 = tag(318, 118, 'Trustworthy', 't2');"
+],
+[
+"['لا شعر', 'لا خطب', 'لا مجالس بلاغة'].map((t, k) => { const g = el('g', { class: 'ij-lb-no', style: `--k:${k}`, transform: `translate(${310 - k * 110} 278)` }",
+"['No poems', 'No speeches', 'No contests'].map((t, k) => { const g = el('g', { class: 'ij-lb-no', style: `--k:${k}`, transform: `translate(${90 + k * 110} 278)` }"
+],
+[
+"x1: 30 + Math.cos(a) * 12, y1: 236 + Math.sin(a) * 12, x2: 30 + Math.cos(a) * 44,",
+"x1: 370 + Math.cos(a) * 12, y1: 236 + Math.sin(a) * 12, x2: 370 + Math.cos(a) * 44,"
+],
+[
+"num.textContent = String(k).replace(/\\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]);",
+"num.textContent = String(k);"
+],
+[
+"'رجل من قريش. عاش بينهم من صغره، والكل يعرفه.'",
+"'A man of Quraysh. He lived among them from childhood, and everyone knew him.'"
+],
+[
+"'ما جرّبوا عليه كذبة وحدة.'",
+"'They never caught him in a single lie.'"
+],
+[
+"'حتى أشد خصومه شهد بهذا'",
+"'Even his fiercest enemies bore witness to this'"
+],
+[
+"'ويسمّونه الأمين. يحطون عنده أماناتهم.'",
+"'They called him al-Amin, the trustworthy, and left their valuables with him.'"
+],
+[
+"'بس ما سمعوا منه شعر، ولا خطبة مشهورة، ولا تبارى مع البلغاء.'",
+"'Yet they never heard a poem from him, or a famous speech, and he never vied with the orators.'"
+],
+[
+"'والموهبة عادة يبان أثرها من بدري'",
+"'And a talent usually shows itself early'"
+],
+[
+"'وفي الأربعين، جاه الوحي.'",
+"'And at forty, the revelation came to him.'"
+],
+[
+"'وجا بكلام عجز أفصح الناس حوله إنهم يجيبون مثله.'",
+"'And he brought words that the most eloquent people around him could not match.'"
+],
+[
+"'قالوا: هو كلامك، فغيّره · يونس ١٥'",
+"'They said: these are your words, so change them · Yunus 10:15'"
+],
+[
+"'يونس ١٥'",
+"'Yunus 10:15'"
+],
+[
+"'أربعين سنة ما كذب على الناس. معقول أول كذبة تكون على الله؟'",
+"'Forty years without lying to people. Would his first lie be about Allah?'"
+],
+[
+"'مشهد أخبار الغيب'",
+"'Scene: news of the unseen'"
+],
+[
+"'آل عمران ٤٤'",
+"'Ali \\'Imran 3:44'"
+],
+[
+"const past = win(322, 'ماضي', 'p'), now = win(200, 'حاضر', 'n'), fut = win(78, 'مستقبل', 'f');",
+"const past = win(78, 'Past', 'p'), now = win(200, 'Present', 'n'), fut = win(322, 'Future', 'f');"
+],
+[
+"const rum = bar(fut.cx + 18, 'الروم'), furs = bar(fut.cx - 18, 'فارس');",
+"const rum = bar(fut.cx - 21, 'Rome'), furs = bar(fut.cx + 21, 'Persia');"
+],
+[
+"'ثلاث شبابيك على أشياء ما يشوفها أحد: ماضي ما حضرته، وسر في صدر غيرك، وبكرة.'",
+"'Three windows onto things no one can see: a past you weren\\'t there for, a secret in someone\\'s heart, and tomorrow.'"
+],
+[
+"'قرعة على مين يكفل مريم، صارت قبله بقرون · آل عمران ٤٤'",
+"'Lots cast over who would care for Maryam, centuries before him · Ali \\'Imran 3:44'"
+],
+[
+"'ما كان هناك، ولا قرأ كتبهم. فمين حكى له؟'",
+"'He was not there, and he did not read their books. So who told him?'"
+],
+[
+"'الإنسان يعرف هالشي بمشاهدة أو خبر · ابن تيمية'",
+"'A person knows such things only by seeing them or being told · Ibn Taymiyyah'"
+],
+[
+"'كلام ما طلع من صدورهم، وطلع آية تنقرأ · المجادلة ٨'",
+"'Words that never left their hearts came out as an ayah to be recited · Al-Mujadilah 58:8'"
+],
+[
+"'الفرس هزموهم هزيمة كبيرة · الروم ٢'",
+"'The Persians had crushed them · Ar-Rum 30:2'"
+],
+[
+"'قالها في عز الهزيمة · الروم ٣'",
+"'Said at the depth of the defeat · Ar-Rum 30:3'"
+],
+[
+"'و«البضع» عدد قليل ما يتجاوز العشر · الروم ٤'",
+"'And “a few” (bid\\') is a small number, no more than ten · Ar-Rum 30:4'"
+],
+[
+"'وغلبت الروم فارس في بضع سنين.'",
+"'And Rome defeated Persia within a few years.'"
+],
+[
+"'القاضي عياض في «الشفا»'",
+"'Qadi \\'Iyad in al-Shifa'"
+],
+[
+"'خبر واحد ممكن يصيب صدفة. أما أخبار فيها مين ومتى، وتتحقق وحدة ورا الثانية؟'",
+"'One prediction might come true by chance. But news that names who and when, coming true one after another?'"
+],
+[
+"'مشهد النظم'",
+"'Scene: the order of words'"
+],
+[
+"'مريم ٤'",
+"'Maryam 19:4'"
+],
+[
+"'الكلمات كانت عند العرب كلهم. السر مو فيها.'",
+"'All the Arabs had the same words. The secret is not in them.'"
+],
+[
+"'السر وين تحطها'",
+"'The secret is where you put them'"
+],
+[
+"'«خالد جا»، «جا خالد»، «اللي جا خالد».'",
+"'“Khalid came”, “came Khalid”, “the one who came is Khalid”.'"
+],
+[
+"'نفس الكلمات، وكل ترتيب يقول شي ثاني. الجرجاني سمّى هذا «النظم»'",
+"'The same words, and each order says something else. Al-Jurjani called this nazm, the arrangement'"
+],
+[
+"'«اشتعل شيب الرأس».'",
+"'“The grey of the head blazed.”'"
+],
+[
+"'كلام صحيح. بس الشيب ممكن يكون في جزء من الرأس'",
+"'Correct speech. But the grey could be in just part of the head'"
+],
+[
+"'الفعل صار للرأس، و«شيبًا» تبيّن وش اللي اشتعل · مريم ٤'",
+"'The verb is given to the head, and “with grey” says what blazed · Maryam 19:4'"
+],
+[
+"'يعني الشيب أخذ الرأس كله، «حتى لم يبق من السواد شيء».'",
+"'So the grey took the whole head, “until nothing of the black was left”.'"
+],
+[
+"'الجرجاني، دلائل الإعجاز'",
+"'al-Jurjani, Dala\\'il al-I\\'jaz'"
+],
+[
+"'ولو قال «واشتعل رأسي»؟'",
+"'What if he had said “and my head blazed”?'"
+],
+[
+"'يقول الجرجاني: «لذهب بعض الحسن»'",
+"'Al-Jurjani says: “some of the beauty would be gone”'"
+],
+[
+"'ولو قيل «فجرنا عيون الأرض»؟'",
+"'What if it said “We caused the springs of the earth to burst”?'"
+],
+[
+"'يفهم منه إن الماء فار من عيون متفرقة'",
+"'You would understand water gushing from springs here and there'"
+],
+[
+"'الأرض كلها صارت عيون · القمر ١٢'",
+"'The whole earth became springs · Al-Qamar 54:12'"
+],
+[
+"'الكلمات كانت بيدهم كلها. اللي ما قدروا عليه: هالاختيار في كل جملة.'",
+"'Every word was in their hands. What they could not match: this choice in every sentence.'"
+],
+[
+"'مشهد القرآن المفرّق'",
+"'Scene: sent down in parts'"
+],
+[
+"'الإسراء ١٠٦'",
+"'Al-Isra\\' 17:106'"
+],
+[
+"transform: `translate(${370 - k * 31} 272)` }, moons)",
+"transform: `translate(${30 + k * 31} 272)` }, moons)"
+],
+[
+"'تخيّل كتاب ينكتب قطعة قطعة: فقرة اليوم، وفقرة بعد شهور، على حسب اللي يصير.'",
+"'Imagine a book written piece by piece: a passage today, another months later, as events unfold.'"
+],
+[
+"'وكل قطعة تنحط في مكانها من أول مرة.'",
+"'And every piece is set in its place the first time.'"
+],
+[
+"'ومكانها يحدده الوحي، مو وقت نزولها'",
+"'Its place is set by revelation, not by when it came down'"
+],
+[
+"'قالوا: ليش ما نزل كامل مرة وحدة؟ · الفرقان ٣٢'",
+"'They said: why was it not sent down all at once? · Al-Furqan 25:32'"
+],
+[
+"'تنزل الآية وقت ما يصير الشي، فتثبّت القلب · الفرقان ٣٢'",
+"'The ayah comes as things happen, and steadies the heart · Al-Furqan 25:32'"
+],
+[
+"'آية تنزل بعد سنين، وتنحط جنب آية نزلت قبلها.'",
+"'An ayah comes down years later and is set beside one that came long before.'"
+],
+[
+"'ترتيب المصحف مو ترتيب النزول'",
+"'The order of the mushaf is not the order of revelation'"
+],
+[
+"'وعثمان رضي الله عنه يقول: «يا ابن أخي، لا أغير شيئا منه من مكانه».'",
+"'\\'Uthman (may Allah be pleased with him) said: “Son of my brother, I will not move anything of it from its place.”'"
+],
+[
+"'مكان الآية جزء من القرآن، مثل كلماتها'",
+"'Where an ayah stands is part of the Qur\\'an, like its words'"
+],
+[
+"'النزول مشى مع الأحداث...'",
+"'The revelation followed the events...'"
+],
+[
+"'«على حسب الوقائع تنزيلا وعلى حسب الحكمة ترتيبا».'",
+"'“Sent down as events required, arranged as wisdom required.”'"
+],
+[
+"'الزركشي ينقلها عن شيخه، في البرهان'",
+"'al-Zarkashi, quoting his teacher, in al-Burhan'"
+],
+[
+"'بناء واحد، من قطع نزلت في ظروف ما لها علاقة ببعض.'",
+"'One building, from pieces that came down in unrelated moments.'"
+],
+[
+"'وهذا شي ما يقدر عليه كاتب يعيش يومه بيومه'",
+"'No writer living from one day to the next could do this'"
+],
+[
+"'مشهد تحريم الخمر'",
+"'Scene: how wine was forbidden'"
+],
+[
+"'المائدة ٩٠'",
+"'Al-Ma\\'idah 5:90'"
+],
+[
+"[[130, 'منافع', 'ij-km-pl'], [270, 'إثم', 'ij-km-pr']]",
+"[[130, 'Benefit', 'ij-km-pl'], [270, 'Sin', 'ij-km-pr']]"
+],
+[
+"['١', '٢', '٣'].forEach((t, k) => { const g = el('g', { class: 'ij-km-s', transform: `translate(${352 - k * 34} 46)` }",
+"['1', '2', '3'].forEach((t, k) => { const g = el('g', { class: 'ij-km-s', transform: `translate(${284 + k * 34} 46)` }"
+],
+[
+"'عند العرب، الخمر كانت في مجالسهم وشعرهم وفخرهم.'",
+"'For the Arabs, wine was in their gatherings, their poetry and their pride.'"
+],
+[
+"'ما كان فيه عادة أصعب منها تنقلع'",
+"'No habit was harder to uproot'"
+],
+[
+"'عائشة رضي الله عنها تقول: لو أول شي نزل «لا تشربوا الخمر» لقالوا «لا ندع الخمر أبدا».'",
+"'\\'A\\'isha (may Allah be pleased with her) said: had the first thing revealed been “Do not drink wine”, they would have said “We will never leave wine”.'"
+],
+[
+"'فنزل الإيمان أول. وبعدين جا الحكم على خطوات.'",
+"'So faith came down first. Then the ruling came, step by step.'"
+],
+[
+"'الخطوة الأولى: الميزان قدامك · البقرة ٢١٩'",
+"'Step one: the scale is in front of you · Al-Baqarah 2:219'"
+],
+[
+"'الخطوة الثانية: صار فيه وقت ممنوع · النساء ٤٣'",
+"'Step two: now there are times it is not allowed · An-Nisa\\' 4:43'"
+],
+[
+"'الخطوة الأخيرة: حاسمة · المائدة ٩٠'",
+"'The last step: decisive · Al-Ma\\'idah 5:90'"
+],
+[
+"'المائدة ٩١'",
+"'Al-Ma\\'idah 5:91'"
+],
+[
+"'وصبّوها. يقول أنس: «فجرت في سكك المدينة».'",
+"'And they poured it out. Anas said: “It ran in the streets of Madinah.”'"
+],
+[
+"'ما فيه نقاش ولا مهلة. القلوب كانت جاهزة.'",
+"'No arguing, no delay. The hearts were ready.'"
+],
+[
+"'لأن الطريق انمهد قبلها بسنين'",
+"'Because the way had been prepared for years'"
+],
+[
+"'وانتبه: مو كل حكم نزل بالتدرج.'",
+"'But note: not every ruling came in steps.'"
+],
+[
+"'التوحيد وترك الأصنام جا حاسم من أول يوم'",
+"'Tawhid and leaving the idols were decisive from day one'"
+],
+[
+"WORDS.forEach((w, k) => { const t = el('text', { x: 60 + (k % 3) * 140,",
+"WORDS.forEach((w, k) => { const t = el('text', { x: 70 + (k % 3) * 130,"
+],
+[
+"el('rect', { x: -38, y: -17, width: 76, height: 30, rx: 15 }, g);",
+"el('rect', { x: -48, y: -17, width: 96, height: 30, rx: 15 }, g);"
+]
+]

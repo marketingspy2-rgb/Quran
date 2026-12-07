@@ -53,7 +53,7 @@ Think about it: what are you leaning on that makes you feel safe, family or mone
 <details>
 <summary>Sources</summary>
 
-- The story of al-Safa and "May you perish, is this what you gathered us for": Sahih al-Bukhari (4801, 4972) and Sahih Muslim (208), from Ibn 'Abbas.
+- The story of al-Safa and "May you perish, is this what you gathered us for": Sahih al-Bukhari (4801, 4972) and Sahih Muslim (208), from Ibn 'Abbas. And "shaking the dust off his hands" is in a narration Ibn Kathir mentions with the words "and in a narration," not in the wording of the two Sahihs.
 - The meaning of "Ya sabahah," the order of revelation (sixth), and the surah being Makkan: Ibn 'Ashur.
 - Abu Lahab's name and the reason for his nickname, and "the first is a supplication and the second a statement": Ibn Kathir.
 - The story of Rabi'ah ibn 'Abbad in the market of Dhul-Majaz: Musnad Ahmad (4/341), as cited by Ibn Kathir.

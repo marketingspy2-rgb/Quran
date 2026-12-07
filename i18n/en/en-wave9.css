@@ -1,0 +1,33 @@
+/* English edition: Possessor of Great Bounty (src/wave9.js), with the kh-… pieces it borrows from src/wave7.css. */
+/* bars grow from the start side */
+html[dir=ltr] #extra .kh-bar a, html[dir=ltr] #extra .kh-mbar i{transform-origin:left}
+/* the deed → reward arrow points forward */
+html[dir=ltr] #extra .fd-card-aj svg, html[dir=ltr] #extra .fd-aj-x svg{transform:scaleX(-1)}
+html[dir=ltr] #extra .fd-tk{background:radial-gradient(120% 140% at 0 0,var(--x-soft),var(--surface) 70%)}
+html[dir=ltr] #extra .fd-card-f{padding:2px 7px 2px 9px}
+/* Arabic ayahs and their meaning */
+#extra .kh-v.fd-v blockquote{text-align:right}
+#extra .kh-v.fd-v .v-en{margin:6px 0 2px}
+#extra .fd-end .v-en{color:rgba(255,255,255,.86);font-size:14px;line-height:1.5;text-align:center;margin:2px 0 10px}
+#extra .fd-cap .v-en{color:#f6dca8;font-size:clamp(14px,3.8vw,16px);line-height:1.5;text-align:center;margin:4px 0 0}
+#extra .fd-cap p[lang=ar], #extra .fd-end .fd-v{text-align:center}
+#extra .kh-mskip span[lang=ar]{font-weight:700}
+/* English runs longer: a little less line height where the Arabic needed it */
+#extra .fd-cap{min-height:10.5em}
+#extra .fd-cap p{line-height:1.45}
+#extra .fd-cap small{line-height:1.5}
+#extra .fd-big{font-size:clamp(30px,9vw,56px)}
+#extra .fd-tk p{line-height:1.7}
+#extra .fd-card b{line-height:1.35}
+#extra .fd-card small,#extra .fd-mq-n,#extra .fd-mq-g span{line-height:1.5}
+#extra .fd-aj>span:not(.fd-aj-x){line-height:1.4}
+#extra .fd-play-in b,#extra .fd-fcard-in b{line-height:1.3}
+/* the labels inside the films */
+.fl-lab{font-size:38px}
+.fl-lab.small{font-size:30px}
+/* who / deed / bounty of a place (the Arabic page leaves this list with the browser's own spacing) */
+#extra .fd-v-dl{display:grid;gap:6px;margin:12px 0 0}
+#extra .fd-v-dl div{display:grid;grid-template-columns:6.2em 1fr;gap:8px;align-items:baseline}
+#extra .fd-v-dl dt{font-size:12.5px;font-weight:800;color:var(--x)}
+#extra .fd-v-dl dd{margin:0;font-size:14.5px;line-height:1.5;font-weight:600}
+#extra .fd-v-dl dd small{display:block;font-weight:400;color:var(--soft);font-size:12.5px}

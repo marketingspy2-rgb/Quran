@@ -1,0 +1,154 @@
+[
+[
+"const GLINE = { qawi: 'يشهد له السياق، وتوافقه المواضع', mashhur: 'قاله علماء معتبرين، وأغلب المواضع توافقه', khilaf: 'العلماء مختلفين فيه، ونعرض الأقوال' };",
+"const GLINE = { qawi: 'The context bears it out, and the places agree', mashhur: 'Trusted scholars hold it, and most places agree', khilaf: 'Scholars differ on it, and we show their views' };"
+],
+[
+"const wordsLine = e => (e.words || []).map(w => `<b>${esc(w.w)}</b>`)",
+"const wordsLine = e => (e.words || []).map(w => `<b lang=\"ar\">${esc(w.w)}</b>`)"
+],
+[
+"${ic.swap}جرّب تبدّلها",
+"${ic.swap}Try a swap"
+],
+[
+"aria-label=\"جرّب تبدّلها\"",
+"aria-label=\"Try a swap\""
+],
+[
+"return `${hero(s, d)}",
+"return `${hero(s, d).replace(/>(\\d+) topics?</, (m, n) => `>${n} ${+n === 1 ? 'difference' : 'differences'}<`)}"
+],
+[
+"<p class=\"x-sub sw-intro\">نقول «سنة» و«عام» كأنها وحدة، و«جاء» و«أتى»، و«أب» و«والد». لكن لما تجي في آيات القرآن، كل كلمة تجي في مكانها. هنا جمعنا هالكلمات، وفي كل وحدة: وش الفرق، ومن وين عرفناه، وهل الفرق ماشي في كل المواضع ولا فيه خلاف.</p>",
+"<p class=\"x-sub sw-intro\">We say <span lang=\"ar\">سنة</span> and <span lang=\"ar\">عام</span> as if they were one word, and the same with <span lang=\"ar\">جاء</span> and <span lang=\"ar\">أتى</span>, or <span lang=\"ar\">أب</span> and <span lang=\"ar\">والد</span>. But in the ayahs of the Qur'an, each word comes in its own place. Here we gathered these words, and with each group: what the difference is, how we know it, and whether it holds in every place or scholars differ on it.</p>"
+],
+[
+"${k ? 'وبعدها' : 'ابدأ من هنا'}",
+"${k ? 'Then' : 'Start here'}"
+],
+[
+"<small>العب</small><b>أي كلمة تناسب؟</b>",
+"<small>Play</small><b>Which word fits?</b>"
+],
+[
+"aria-label=\"درجة الفرق\"><h2 class=\"x-h2\">كل فرق وله درجة<small>عشان تعرف وش اللي ثابت ووش اللي فيه خلاف</small></h2>",
+"aria-label=\"How strong each difference is\"><h2 class=\"x-h2\">Every difference has a grade<small>So you know what is settled and what scholars differ on</small></h2>"
+],
+[
+"aria-label=\"الفرق في سطر\"><div class=\"sw-vs-top\"><span class=\"sw-k\">${ic.words}الفرق في سطر</span>",
+"aria-label=\"The difference in a line\"><div class=\"sw-vs-top\"><span class=\"sw-k\">${ic.words}The difference in a line</span>"
+],
+[
+"<div class=\"sw-vs-w\" style=\"--k:${k}\"><b>${esc(w.w)}</b>",
+"<div class=\"sw-vs-w\" style=\"--k:${k}\"><b lang=\"ar\">${esc(w.w)}</b>"
+],
+[
+"'. وتحت تلقى: هل يمشي في كل المواضع؟'",
+"'. Below: does it hold in every place?'"
+],
+[
+"const one = (v, k) => `<figure class=\"x-verse\"><blockquote>${e.vw ? mark(v.q, e.vw[k]) : esc(v.q)}</blockquote><figcaption>سورة ${d.names[v.s - 1]} · ${ayahLabel(v.a)}</figcaption></figure>`;",
+"const one = (v, k) => `<figure class=\"x-verse\"><blockquote lang=\"ar\" dir=\"rtl\">${e.vw ? mark(v.q, e.vw[k]) : esc(v.q)}</blockquote><span class=\"v-en\" data-saheeh=\"${v.s}:${v.a}\"></span><figcaption>Surah ${d.names[v.s - 1]} · ${ayahLabel(v.a)}</figcaption></figure>`;"
+],
+[
+"<summary>كل الآيات (${AR(e.v.length)})</summary>",
+"<summary>All the ayahs (${e.v.length})</summary>"
+],
+[
+"<figure class=\"x-verse\"><blockquote>${mark(sw.q, sw.w, 'sw-w sw-target')}</blockquote><figcaption>سورة ${d.names[sw.s - 1]} · ${ayahLabel(sw.a)}</figcaption></figure>",
+"<figure class=\"x-verse\"><blockquote lang=\"ar\" dir=\"rtl\">${mark(sw.q, sw.w, 'sw-w sw-target')}</blockquote><span class=\"v-en\" data-saheeh=\"${sw.s}:${sw.a}\"></span><figcaption>Surah ${d.names[sw.s - 1]} · ${ayahLabel(sw.a)}</figcaption></figure>"
+],
+[
+"aria-controls=\"swWhy\">لو جت «${esc(sw.to)}» مكان «${esc(sw.w)}»؟</button>",
+"aria-controls=\"swWhy\"><span>What if <span lang=\"ar\">${esc(sw.to)}</span> came in place of <span lang=\"ar\">${esc(sw.w)}</span>?</span></button>"
+],
+[
+"<small>هذا تمرين على الفهم بس. الآية ثابتة كما نزلت، ما يتغير منها حرف.</small>",
+"<small>This is only an exercise in understanding. The ayah stays exactly as it was revealed; not a letter of it changes.</small>"
+],
+[
+"${ic.check}هل الفرق ماشي في كل المواضع؟",
+"${ic.check}Does the difference hold in every place?"
+],
+[
+"<small>بنسخة قصيرة في «كلمات القرآن»</small>",
+"<small>A short version in Words of the Qur'an</small>"
+],
+[
+"<span class=\"sw-k\">قريبة منها</span>",
+"<span class=\"sw-k\">Related differences</span>"
+],
+[
+"<small>جرّب نفسك</small>أي كلمة تناسب الآية؟",
+"<small>Test yourself</small>Which word fits the ayah?"
+],
+[
+"aria-label=\"رجوع\"",
+"aria-label=\"Back\""
+],
+[
+"<h1 class=\"x-h1\">${esc(d.daraja[k])}: ${AR(list.length)}</h1>",
+"<h1 class=\"x-h1\">${esc(d.daraja[k])}: ${list.length}</h1>"
+],
+[
+"<span class=\"sw-blank\" aria-label=\"كلمة ناقصة\">؟</span>",
+"<span class=\"sw-blank\" aria-label=\"Missing word\">?</span>"
+],
+[
+"<span class=\"x-qcount\">${AR(P.i + 1)} من ${AR(P.qs.length)}</span>",
+"<span class=\"x-qcount\">${P.i + 1} of ${P.qs.length}</span>"
+],
+[
+"<h2 class=\"x-qask\">أي كلمة جت في الآية؟</h2>",
+"<h2 class=\"x-qask\">Which word is in the ayah?</h2>"
+],
+[
+"<figure class=\"x-qverse sw-qverse\"><blockquote>${blank}</blockquote><figcaption>سورة ${d.names[sw.s - 1]} · ${ayahLabel(sw.a)}</figcaption></figure>",
+"<figure class=\"x-qverse sw-qverse\"><blockquote lang=\"ar\" dir=\"rtl\">${blank}</blockquote><span class=\"v-en\" data-saheeh=\"${sw.s}:${sw.a}\" hidden></span><figcaption>Surah ${d.names[sw.s - 1]} · ${ayahLabel(sw.a)}</figcaption></figure>"
+],
+[
+"<button class=\"x-opt\" type=\"button\" data-k=\"${k}\">${esc(bare(o.w))}</button>",
+"<button class=\"x-opt\" type=\"button\" data-k=\"${k}\" lang=\"ar\">${esc(bare(o.w))}</button>"
+],
+[
+"if (bl) { bl.outerHTML = `<mark class=\"sw-w on\">${esc(sw.w)}</mark>`; }",
+"if (bl) { bl.outerHTML = `<mark class=\"sw-w on\">${esc(sw.w)}</mark>`; }\n    { const en = K.root().querySelector('.sw-qverse .v-en'); if (en) en.hidden = false; }"
+],
+[
+"${Q.ok ? 'صح، ما شاء الله' : `لا، الآية قالت «${esc(sw.w)}»`}",
+"${Q.ok ? \"Right, masha'Allah\" : `No, the ayah says <span lang=\"ar\">${esc(sw.w)}</span>`}"
+],
+[
+"<p>لو جت «${esc(sw.to)}» مكانها: ${prose(sw.why)}</p>",
+"<p>If <span lang=\"ar\">${esc(sw.to)}</span> came in its place: ${prose(sw.why)}</p>"
+],
+[
+"الفرق كامل: ${wordsLine(e)}",
+"The full difference: ${wordsLine(e)}"
+],
+[
+"${last ? 'شوف نتيجتك' : 'اللي بعدها'}",
+"${last ? 'See your score' : 'Next'}"
+],
+[
+"const line = score === n ? 'كاملة! عينك صارت تلقط الفرق' : score >= n * 0.7 ? 'ممتاز، قريب من الكمال' : score >= n * 0.4 ? 'بداية حلوة، وكل جولة تفتح لك فروق جديدة' : 'عادي، هالفروق دقيقة فعلًا. اقرأها وارجع جرّب';",
+"const line = score === n ? 'A perfect round! Your eye now catches the difference' : score >= n * 0.7 ? 'Excellent, nearly perfect' : score >= n * 0.4 ? 'A good start, and every round opens new differences' : \"That's fine, these differences really are fine ones. Read them and try again\";"
+],
+[
+"<p class=\"x-qend-n\">${AR(score)}<span>/${AR(n)}</span></p>",
+"<p class=\"x-qend-n\">${score}<span>/${n}</span></p>"
+],
+[
+"<h3 class=\"x-h3\">اقرأ فرقها</h3>",
+"<h3 class=\"x-h3\">Read the ones you missed</h3>"
+],
+[
+">جولة ثانية</a>",
+">Another round</a>"
+],
+[
+">رجوع للفروق</a>",
+">Back to the differences</a>"
+]
+]

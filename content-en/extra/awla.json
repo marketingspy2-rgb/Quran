@@ -1,0 +1,944 @@
+[
+ {
+  "id": "wesh-yaani-min-bab-awla",
+  "group": "mafhum",
+  "title": "\"All the more so\": how do you understand what an ayah leaves unsaid?",
+  "hook": "There's no ayah that says, word for word: don't hit your father. And yet every Muslim knows it's one of the biggest sins. And one of the clearest proofs of it is a single word in the Qur'an: \"uff.\"",
+  "verses": [
+   {
+    "ref": "17:23",
+    "quote": "فَلَا تَقُلْ لَهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلًا كَرِيمًا"
+   },
+   {
+    "ref": "99:7-8",
+    "quote": "فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ"
+   }
+  ],
+  "body": "Maybe you've heard someone say: where's the ayah (verse) that forbids this? There's no ayah! And sometimes he's right: there's no ayah that says it in so many words. But the Qur'an doesn't speak to you only through the words it said; it also speaks to you through the meaning anyone who knows Arabic understands.\n\nTake the most famous example. Allah said about parents when they grow old: {{17:23|say not to them [so much as], \"uff,\"}}. And \"uff\" is a little sound that comes out of you when you're annoyed, the lightest word you could possibly say. So if this little word is forbidden, what do you think about shouting at them? Insulting them? Raising your hand against them? You don't need anyone to explain it to you. Your mind tells you straight away: that's forbidden, and even more forbidden. Al-Sa'di says that \"uff\" is the lowest level of harm, and that Allah used it to point to everything above it.\n\nThat's the whole idea. The ayah mentions something, and we call it the *mantuq* (المنطوق), \"what is spoken,\" meaning what the ayah actually says out loud. And it is silent about something else, and we call it the *maskut 'anhu* (المسكوت عنه), \"what is left unsaid.\" So if what is left unsaid deserves the ruling even more than what is mentioned, we say: its ruling holds *min bab awla* (من باب أولى), \"all the more so.\" And you use this phrase in your everyday speech without noticing: if a little child can't carry it, then a baby all the more so.\n\nThe scholars called this *mafhum al-muwafaqah*, \"the implied meaning in agreement,\" and some call it *fahwa al-khitab*, \"the gist of the speech.\" \"In agreement\" because the ruling of what is left unsaid agrees with the ruling of what is mentioned: both are forbidden, or both are required. And al-Shinqiti, in Adwa' al-Bayan, describes it in a single sentence: it is when what is left unsaid is more deserving of the ruling than what is spoken. And he adds that \"the equal\" is like it, according to the sound view, meaning when what is left unsaid is equal to what is spoken, neither bigger nor smaller.\n\nIt comes in two forms, and you'll see both in this card:\nThe first: what is left unsaid is bigger and more deserving, like \"uff\" and hitting. And like {{99:7|So whoever does an atom's weight of good will see it}}: if the *dharrah* (the \"atom,\" the smallest thing you can imagine) is something you'll see on the Day of Resurrection, then whatever is bigger than it you'll see all the more so.\nThe second: what is left unsaid is exactly like what is mentioned, neither bigger nor smaller. Like the ayah about consuming an orphan's wealth: Allah said \"devour,\" but whoever burns his wealth or drowns it is the same. And al-Shinqiti calls this \"the equal.\"\n\nAnd here's a nice question: is this analogy (*qiyas*)? The scholars differed over what to call it. Al-Shinqiti mentions that most scholars of usul (the principles of Islamic law) count it as something the wording itself indicates, meaning the word points to it directly, while al-Shafi'i and a group of scholars count it as analogy. But pay attention: this is a difference over the route of the indication, meaning where the ruling came to us from: from the wording itself, or from analogy. As for acting on these examples themselves, al-Shinqiti says: there is no dispute about it among the great majority of scholars; only some of the Zahiris (a school that held to the literal wording) disagreed, and in his view their disagreement in something like this carries no weight.\n\nThere's another side you need to know so you don't make the opposite mistake: sometimes the ayah mentions a condition or a description, and that doesn't mean that whatever lacks this description is lawful. Like {{3:130|do not consume usury, doubled and multiplied}}: a little usury (*riba*) is forbidden too. And this has its own group at the end of the card.\n\nAnd a last thing, an important one: the rule is clear when the \"all the more so\" is clear and everyone can see it, like \"uff\" and hitting. But if you hear someone say \"all the more so\" about a question the scholars differ on, know that the \"all the more so\" itself is what they differ over. Here you don't judge on your own; you go back to the people of knowledge. All the examples in this card are taken from the words of the scholars of tafsir (explanation of the Qur'an), and wherever there's a difference among scholars, we'll tell you.",
+  "do": [
+   "When you read a prohibition of something small, ask yourself: what is bigger than it and included all the more so?",
+   "Don't say \"there's no ayah that forbids it\" before thinking about the meaning of the ayahs, not just their words",
+   "If the question is one scholars differ on, go back to the people of knowledge and don't reason by analogy on your own"
+  ],
+  "src": [
+   {
+    "b": "adwa",
+    "q": "Most scholars of usul hold that *fahwa al-khitab*, I mean *mafhum al-muwafaqah*, in which what is left unsaid is more deserving of the ruling than what is spoken, belongs to the indication of the wording, not to analogy, contrary to al-Shafi'i and a group.",
+    "r": "4:176",
+    "q_ar": "وأكثر علماء الأصول على أن فحوى الخطاب، أعني: مفهوم الموافقة، الذي المسكوت فيه أولى بالحكم من المنطوق، من قبيل دلالة اللفظ، لا من قبيل القياس، خلافا للشافعي وقوم"
+   },
+   {
+    "b": "saadi",
+    "q": "This is the lowest level of harm; by it He pointed to everything else, and the meaning is: do not harm them with even the least harm.",
+    "r": "17:23",
+    "q_ar": "وهذا أدنى مراتب الأذى نبه به على ما سواه، والمعنى لا تؤذهما أدنى أذية"
+   },
+   {
+    "b": "adwa",
+    "q": "From it is understood, all the more so, that hitting them is forbidden.",
+    "r": "4:176",
+    "q_ar": "يفهم منه من باب أولى حرمة ضربهما"
+   },
+   {
+    "b": "adwa",
+    "q": "There is no dispute about this among the great majority of scholars; only some of the Zahiris disagreed about it. And it is known that their disagreement in something like this has no weight.",
+    "r": "4:176",
+    "q_ar": "ولا نزاع في هذا عند جماهير العلماء، وإنما خالف فيه بعض الظاهرية. ومعلوم أن خلافهم في مثل هذا، لا أثر له"
+   }
+  ],
+  "scale": {
+   "from": "Uff",
+   "to": "Hitting and insults",
+   "k": "awla"
+  },
+  "flag": "عبارة «لا نزاع عند جماهير العلماء… خالف بعض الظاهرية» منقولة من الشنقيطي كما هي؛ هل يُبقى ذكر الظاهرية للقارئ المبتدئ؟ ونسبة القول بالقياس للشافعي هي حكاية الشنقيطي («خلافا للشافعي وقوم») فيراجعها مختص في الأصول."
+ },
+ {
+  "id": "uff-wal-darb",
+  "group": "awla",
+  "title": "Just \"uff\"? No, everything above it",
+  "hook": "The ayah named the smallest word of annoyance and forbade it. And by doing so it forbade everything bigger than it, without listing them one by one.",
+  "verses": [
+   {
+    "ref": "17:23",
+    "quote": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا إِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلًا كَرِيمًا"
+   }
+  ],
+  "body": "Imagine if the ayah had said: don't hit them. Someone could have said: fine, I'll shout at them but I won't hit them. And if it had said: don't shout at them, he could have said: fine, I'll sigh in front of them and roll my eyes. But the ayah didn't leave a door open. It went down to the smallest thing that could come out of you: {{17:23|say not to them [so much as], \"uff,\"}}.\n\nAnd \"uff\" is a word that is said, as al-Qurtubi reports, about anything that annoys you and weighs on you. There's no insult or swearing in it, just annoyance. And still Allah forbade it. Al-Qurtubi explains the prohibition: don't say anything to them that has even the slightest sign of irritation. Ibn Kathir explains it: don't let them hear a bad word, not even \"uff,\" which is the lowest level of bad speech.\n\nAnd here the rule goes to work. If the lowest level is forbidden, then every level above it is forbidden all the more so: raising your voice, the hurtful word, belittling, insulting, and raising your hand. Al-Sa'di says that \"uff\" is the lowest level of harm, and Allah used it to point to everything else, and the meaning is: don't harm them, not even with the least harm. And al-Shinqiti, when he explained *mafhum al-muwafaqah* at the last ayah of Surah An-Nisa', began his examples with this ayah, and said: from it is understood, all the more so, that hitting them is forbidden.\n\nSo you don't need another ayah that says \"don't hit your father.\" The ayah you have is stronger than that, because it forbade hitting, and along with it forbade everything smaller, all the way down to \"uff.\"\n\nAnd the ayah didn't stop at forbidding. Look at what comes after it: {{17:23|and do not repel them but speak to them a noble word}}. That is, what's asked of you isn't just to stay quiet and swallow your annoyance; what's asked is that you choose the sweetest word. Ibn Kathir reports from 'Ata' ibn Abi Rabah about {{17:23|do not repel them}}: don't shake your hand at them. That is, even a movement of the hand that shows annoyance is included.\n\nAnd notice the time the ayah mentioned: {{17:23|Whether one or both of them reach old age [while] with you}}. Al-Qurtubi says the ayah singled out old age because it's the time when they need your kindness most, since their condition has changed with weakness. And he adds that their staying with you a long time brings weariness and makes annoyance grow, and the least that comes out of you then is a breath that goes in and out with annoyance, meaning a sigh. So the ayah came to guard you at the hardest moment. This doesn't mean that kindness before old age matters less: al-Qurtubi himself says that in this state one was obliged to look after them more than one was obliged before, meaning kindness is always required, and in old age it's even more binding.\n\nThis idea has wider details on kindness to parents, which you'll find in the section on the ayahs of rulings.",
+  "do": [
+   "If you feel fed up with a request from your father or mother, hold back even the sigh",
+   "Instead of \"uff,\" choose a word that makes them happy: the ayah asked for {{17:23|a noble word}}",
+   "Remember that every harm above \"uff\" is forbidden all the more so, small or big"
+  ],
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "Do not let them hear a bad word, not even \"uff,\" which is the lowest level of bad speech.",
+    "r": "17:23",
+    "q_ar": "لا تسمعهما قولا سيئا، حتى ولا التأفيف الذي هو أدنى مراتب القول السيئ"
+   },
+   {
+    "b": "saadi",
+    "q": "This is the lowest level of harm; by it He pointed to everything else, and the meaning is: do not harm them with even the least harm.",
+    "r": "17:23",
+    "q_ar": "وهذا أدنى مراتب الأذى نبه به على ما سواه، والمعنى لا تؤذهما أدنى أذية"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "As 'Ata' ibn Abi Rabah said about His words {{17:23|and do not repel them}}: that is, do not shake your hand at your parents.",
+    "r": "17:23",
+    "q_ar": "كما قال عطاء بن أبي رباح في قوله: ولا تنهرهما أي: لا تنفض يدك على والديك"
+   },
+   {
+    "b": "adwa",
+    "q": "From it is understood, all the more so, that hitting them is forbidden.",
+    "r": "4:176",
+    "q_ar": "يفهم منه من باب أولى حرمة ضربهما"
+   },
+   {
+    "b": "qurtubi",
+    "q": "That is, do not say to them anything that has the least irritation in it.",
+    "r": "17:23",
+    "q_ar": "أي لا تقل لهما ما يكون فيه أدنى تبرم"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And of everything that annoys and is found burdensome, it is said: \"uff to it.\"",
+    "r": "17:23",
+    "q_ar": "ويقال لكل ما يضجر ويستثقل: أف له"
+   },
+   {
+    "b": "qurtubi",
+    "q": "He singled out the state of old age because it is the state in which they need his kindness, since their condition has changed through weakness and old age; so in this state he was obliged to look after their circumstances more than he was obliged before.",
+    "r": "17:23",
+    "q_ar": "خص حالة الكبر لأنها الحالة التي يحتاجان فيها إلى بره لتغير الحال عليهما بالضعف والكبر، فألزم في هذه الحالة من مراعاة أحوالهما أكثر مما ألزمه من قبل"
+   },
+   {
+    "b": "qurtubi",
+    "q": "A long stay usually makes a person find the other a burden, brings weariness and increases annoyance, so his anger toward his parents shows and the veins of his neck swell at them, and he lords it over them with the boldness of a son and little religion; and the least of the hateful things is what he shows with his breath going in and out from annoyance.",
+    "r": "17:23",
+    "q_ar": "فطول المكث للمرء يوجب الاستثقال للمرء عادة ويحصل الملل ويكثر الضجر فيظهر غضبه على أبويه وتنتفخ لهما أوداجه، ويستطيل عليهما بدالة البنوة وقلة الديانة، وأقل المكروه ما يظهره بتنفسه المتردد من الضجر"
+   }
+  ],
+  "scale": {
+   "from": "Uff",
+   "to": "Shouting, insults and hitting",
+   "k": "awla"
+  }
+ },
+ {
+  "id": "mithqal-dharra",
+  "group": "awla",
+  "title": "\"An atom's weight\": if the atom counts, what about the mountain?",
+  "hook": "The smallest thing you can imagine, the weight of a *dharrah*. The ayah says you will see it on the Day of Resurrection. Think about what that means for everything bigger than it.",
+  "verses": [
+   {
+    "ref": "99:7-8",
+    "quote": "فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ"
+   }
+  ],
+  "body": "*Mithqal* (مثقال) means weight. And *dharrah* (ذرة), which Saheeh International renders as \"atom,\" al-Qurtubi reports, at the ayah of Surah An-Nisa' that has the same word, from Ibn 'Abbas (may Allah be pleased with him and his father) and others, that it is the red ant, the smallest of ants, and also from him: the head of an ant. That is, the ayah chose the smallest weight a person could imagine.\n\nAnd the ayah didn't say: whoever does a big good deed will see it. It said: even the *dharrah* you will see. So what about anything bigger? Here's the rule: if the *dharrah* is counted, then a kilo is counted all the more so, and a mountain even more so. Al-Sa'di says: if he sees an atom's weight, which is the most insignificant of things, and is recompensed for it, then whatever is above that is all the more so, and more fitting. And al-Shinqiti puts it beautifully: from it is understood, all the more so, that whoever does a mountain's weight of good or evil will see it.\n\nAnd notice that the ayah has two sentences, one for good and one for evil. That is, the rule works in both directions. The smile nobody noticed, the kind word, giving a thirsty one water: they're all written down. And at the same time the small hurtful word and the contemptuous look are written down too. Al-Sa'di says that the ayah holds the utmost encouragement to do good, even a little, and the utmost warning against doing evil, even if it's trivial.\n\nAnd in Sahih al-Bukhari there's a scene that shows you how the Prophet ﷺ used this ayah himself. In a longer narration there, the Prophet ﷺ mentioned that horses are \"a reward for one man, a cover for another, and a burden on another,\" according to their owner's intention with them. So they asked him about donkeys: is there anything like that about them? He said nothing had been revealed to him about them except this ayah, \"the comprehensive, unique one.\" \"Comprehensive\" (*al-jami'ah*) means it gathers everything, and \"unique\" (*al-fadhdhah*) means one of a kind, with nothing like it. That is, no specific text was revealed about donkeys, and the ayah in its generality is enough: any good you do with your donkey or because of it you'll see, and any evil you'll see.\n\nAnd notice that the hadith speaks about the generality of the ayah: every deed, of any kind, is included in it. And the rule we're explaining adds something else for you: the ayah mentioned the smallest weight, so every weight above it is included all the more so. So you don't need a list of every deed.",
+  "do": [
+   "Don't look down on a small good deed: the *dharrah* itself is counted",
+   "Don't take a bad word or look lightly because it's \"small\"",
+   "If the small is counted, take the big into account even more"
+  ],
+  "src": [
+   {
+    "b": "saadi",
+    "q": "Because if he sees an atom's weight, which is the most insignificant of things, [and is recompensed for it,] then whatever is above that is all the more so, and more fitting.",
+    "r": "99:7",
+    "q_ar": "لأنه إذا رأى مثقال الذرة، التي هي أحقر الأشياء، [وجوزي عليها] فما فوق ذلك من باب أولى وأحرى"
+   },
+   {
+    "b": "adwa",
+    "q": "From it is understood, all the more so, that whoever does a mountain's weight will see it, whether good or evil.",
+    "r": "4:176",
+    "q_ar": "يفهم منه من باب أولى أن من عمل مثقال جبل يراه من خير وشر"
+   },
+   {
+    "b": "saadi",
+    "q": "This ayah holds the utmost encouragement to do good, even a little, and the utmost warning against doing evil, even if it is trivial.",
+    "r": "99:7",
+    "q_ar": "وهذه الآية فيها غاية الترغيب في فعل الخير ولو قليلا، والترهيب من فعل الشر ولو حقيرا"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And the *dharrah* is the red ant, according to Ibn 'Abbas and others, and it is the smallest of ants.",
+    "r": "4:40",
+    "q_ar": "والذرة: النملة الحمراء، عن ابن عباس وغيره، وهي أصغر النمل"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And from him also: the head of an ant.",
+    "r": "4:40",
+    "q_ar": "وعنه أيضا رأس النملة"
+   }
+  ],
+  "h": [
+   {
+    "b": "bukhari",
+    "id": 4757,
+    "q": "The Prophet ﷺ was asked about donkeys, and he said: \"Nothing has been revealed to me about them except this comprehensive, unique ayah: {{99:7-8|So whoever does an atom's weight of good will see it, And whoever does an atom's weight of evil will see it}}.\"",
+    "k": "Book of Tafsir",
+    "q_ar": "سُئِلَ النَّبِيُّ صلى الله عليه وسلم عَنِ الْحُمُرِ فَقَالَ ‏\"‏ لَمْ يُنْزَلْ عَلَىَّ فِيهَا شَىْءٌ إِلاَّ هَذِهِ الآيَةُ الْجَامِعَةُ الْفَاذَّةُ ‏{‏فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ * وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ‏}‏‏\""
+   }
+  ],
+  "scale": {
+   "from": "An atom's weight",
+   "to": "Every deed bigger than it",
+   "k": "awla"
+  },
+  "flag": "الرواية الأطول التي فيها ذكر الخيل قبل سؤال الحمير هي حديث البخاري رقم 4756 في الداتا (كتاب التفسير)؛ الحديث المعروض في h هو 4757 المختصر. نص h أعيد نسخه حرفيًا من الداتا (كان مطابقًا في المعنى ومختلفًا في ترتيب الشدة والحركة فقط)."
+ },
+ {
+  "id": "la-yazlim-mithqal-dharra",
+  "group": "awla",
+  "title": "\"Does not do injustice, [even] as much as an atom's weight\": nor anything bigger, all the more so",
+  "hook": "If someone told you: I won't take a single riyal from you, you don't need to ask him: okay, and a thousand? The ayah speaks to you the same way about Allah's justice.",
+  "verses": [
+   {
+    "ref": "4:40",
+    "quote": "إِنَّ اللَّهَ لَا يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِنْ تَكُ حَسَنَةً يُضَاعِفْهَا وَيُؤْتِ مِنْ لَدُنْهُ أَجْرًا عَظِيمًا"
+   },
+   {
+    "ref": "4:49",
+    "quote": "بَلِ اللَّهُ يُزَكِّي مَنْ يَشَاءُ وَلَا يُظْلَمُونَ فَتِيلًا"
+   }
+  ],
+  "body": "In the previous example, the *dharrah* (the \"atom\") was about your own deeds: even the smallest of them is counted. Here the *dharrah* is about Allah's justice: not an atom's weight of injustice.\n\n{{4:40|Indeed, Allah does not do injustice, [even] as much as an atom's weight}}. The ayah denied the smallest thing that could be injustice. Not an atom is taken off your good deeds, and not an atom is added to your bad deeds. And the same rule goes to work: if there isn't an atom's weight of injustice, then there's no injustice bigger than it, all the more so. Al-Sa'di says the ayah tells of the perfection of Allah's justice and that He is far above injustice, little or much. And al-Qurtubi says it plainly: what is meant is that Allah does no injustice, neither little nor much.\n\nAnd look at the beautiful difference between the two halves of the ayah. The first half is about justice: not an atom taken away. And the second half is about bounty: {{4:40|while if there is a good deed, He multiplies it}}. That is, not an atom is added to a bad deed, while a good deed is multiplied. Al-Sa'di says: up to ten times its like, and to more than that, according to its state, its benefit and the state of the one who did it.\n\nAnd in the same surah there's another word of the same kind: {{4:49|and injustice is not done to them, [even] as much as a thread [inside a date seed]}}. Al-Sa'di explains the *fatil* (\"thread\"): the thin thread in the slit of a date stone, or what is rolled out of the dirt on your hand. Something of no value at all. And al-Sa'di says that mentioning the *fatil* here is \"to make the generality certain,\" meaning to shut the whole door: they are not wronged in anything at all.\n\nWhat does this mean for you? That you deal with your Lord with your heart at peace. No effort is lost, no tear is lost, no patience is lost. And at the same time you don't say: my sin is small, it won't be counted. The same justice that doesn't let your good deed be lost is the one that writes down your bad deed.",
+  "do": [
+   "Do good with your heart at peace that none of it will be lost",
+   "If you feel nobody saw your effort, remember that with Allah not an atom's weight is lost"
+  ],
+  "src": [
+   {
+    "b": "saadi",
+    "q": "The Exalted tells of the perfection of His justice and bounty, and that He is far above what opposes that, of injustice little or much.",
+    "r": "4:40",
+    "q_ar": "يخبر تعالى عن كمال عدله وفضله وتنزهه عما يضاد ذلك من الظلم القليل والكثير"
+   },
+   {
+    "b": "saadi",
+    "q": "That is: reducing it from His servant's good deeds or adding it to his bad deeds.",
+    "r": "4:40",
+    "q_ar": "أي: ينقصها من حسنات عبده أو يزيدها في سيئاته"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And what is meant by the words is that Allah the Exalted does no injustice, little or much.",
+    "r": "4:40",
+    "q_ar": "والمراد من الكلام أن الله تعالى لا يظلم قليلا ولا كثيرا"
+   },
+   {
+    "b": "saadi",
+    "q": "That is: up to ten times its like, up to more than that, according to its state, its benefit and the state of the one who did it.",
+    "r": "4:40",
+    "q_ar": "أي: إلى عشرة أمثالها، إلى أكثر من ذلك، بحسب حالها ونفعها وحال صاحبها"
+   },
+   {
+    "b": "saadi",
+    "q": "This is to make the generality certain, that is: they are not wronged in anything, not even the amount of the thread in the slit of a date stone, or what is rolled out of the dirt on the hand and the like.",
+    "r": "4:49",
+    "q_ar": "وهذا لتحقيق العموم أي: لا يظلمون شيئا ولا مقدار الفتيل الذي في شق النواة أو الذي يفتل من وسخ اليد وغيرها"
+   }
+  ],
+  "scale": {
+   "from": "An atom's weight of injustice",
+   "to": "Any bigger injustice",
+   "k": "awla"
+  }
+ },
+ {
+  "id": "qintar-wa-dinar",
+  "group": "awla",
+  "title": "The qintar and the dinar: trust in the big reveals the small",
+  "hook": "One ayah with two men in it: one returns a lot of money to you, and one won't return even a dinar. And each of them tells you what he's like in everything else.",
+  "verses": [
+   {
+    "ref": "3:75",
+    "quote": "وَمِنْ أَهْلِ الْكِتَابِ مَنْ إِنْ تَأْمَنْهُ بِقِنْطَارٍ يُؤَدِّهِ إِلَيْكَ وَمِنْهُمْ مَنْ إِنْ تَأْمَنْهُ بِدِينَارٍ لَا يُؤَدِّهِ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَائِمًا"
+   }
+  ],
+  "body": "The ayah talks about the People of the Book, and it is fair to them: they're not all the same. Among them are the trustworthy and among them are the treacherous. And the way it describes the two is what matters to us here.\n\nThe *qintar* (قنطار) is a very large amount of money. And the ayah says: among them is one who, if you entrusted him with a *qintar*, would return it to you in full. Okay, and if you entrusted him with a dinar? You don't need to ask. Whoever returns a lot returns a little, all the more so.\n\nAnd after that, the opposite picture: {{3:75|And among them is he who, if you entrust him with a [single] silver coin, he will not return it to you}}. (The Arabic word here, *dinar*, is the coin Saheeh International renders as \"silver coin.\") He won't return a single dinar. Okay, and if you gave him a *qintar*? Again, you don't need to ask. Whoever betrays in a little betrays in a lot, all the more so.\n\nSo the ayah has the rule in both directions in the same sentence. Al-Sa'di says about the first that he would return what is less than it all the more so, and about the second that he would not return what is more than it all the more so, and more fittingly. And al-Shawkani puts them together: whoever is trustworthy with a lot is all the more trustworthy with a little, and whoever is treacherous with a little is all the more treacherous with a lot. And al-Qurtubi says this ayah is the strongest proof for holding to *mafhum al-khitab* (the implied meaning of speech), meaning this rule we're explaining, and mentions that there is much disagreement among scholars about it, recorded in the books of the principles of fiqh.\n\nAnd {{3:75|unless you are constantly standing over him [demanding it]}} means he won't give you your right unless you stand over him demanding it and pressing him. Al-Shawkani explains it: demanding it from him, pressing him, claiming its return.\n\nAnd the lesson that comes out for your life: trustworthiness can't be split into pieces. Whoever is careless in the small thing, like a few riyals the seller gave back by mistake or a pen from work, that's a measure of himself in the big thing. And the reverse is true: if you want to know how trustworthy someone is, look at how he deals with the small things.",
+  "do": [
+   "Return a small trust exactly as you would a big one",
+   "Don't be careless with a little, because the little is the measure of the much",
+   "If you're going to trust someone with something, first see how he is with small things"
+  ],
+  "src": [
+   {
+    "b": "saadi",
+    "q": "And he would return what is less than it, all the more so. {{3:75|And among them is he who, if you entrust him with a [single] silver coin, he will not return it to you}}, and he would not return what is above it, all the more so, and more fittingly.",
+    "r": "3:75",
+    "q_ar": "وهو على أداء ما دونه من باب أولى، ومنهم من إن تأمنه بدينار لا يؤده إليك وهو على عدم أداء ما فوقه من باب أولى وأحرى"
+   },
+   {
+    "b": "shawkani",
+    "q": "Whoever is trustworthy with a lot is all the more trustworthy with a little, and whoever is treacherous with a little is all the more treacherous with a lot.",
+    "r": "3:75",
+    "q_ar": "ومن كان أمينا في الكثير فهو في القليل أمين بالأولى، ومن كان خائنا في القليل فهو في الكثير خائن بالأولى"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Whoever keeps a lot safe and returns it, then a little is all the more so; and whoever betrays in a small amount or withholds it, then in a lot it is more so. And this is the strongest proof for holding to *mafhum al-khitab*.",
+    "r": "3:75",
+    "q_ar": "ومن حفظ الكثير وأداه فالقليل أولى، ومن خان في اليسير أو منعه فذلك في الكثير أكثر. وهذا أدل دليل على القول بمفهوم الخطاب"
+   },
+   {
+    "b": "shawkani",
+    "q": "{{3:75|unless you are constantly standing over him}}, demanding it from him, pressing him, claiming its return.",
+    "r": "3:75",
+    "q_ar": "إلا ما دمت عليه قائما مطالبا له مضيقا عليه متقاضيا لرده"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And about it there is [much] disagreement among the scholars, recorded in the principles of fiqh.",
+    "r": "3:75",
+    "q_ar": "وفيه بين العلماء خلاف [كثير] مذكور في أصول الفقه"
+   }
+  ],
+  "scale": {
+   "from": "Returns the qintar",
+   "to": "Returns the dinar",
+   "k": "awla"
+  }
+ },
+ {
+  "id": "mirath-al-akhawat",
+  "group": "awla",
+  "title": "Inheritance: daughters are closer, so sisters all the more so",
+  "hook": "An ayah said that daughters' share doesn't go above two thirds, however many they are. And it was silent about sisters if they're three or more. How did the scholars know their ruling?",
+  "verses": [
+   {
+    "ref": "4:11",
+    "quote": "فَإِنْ كُنَّ نِسَاءً فَوْقَ اثْنَتَيْنِ فَلَهُنَّ ثُلُثَا مَا تَرَكَ"
+   },
+   {
+    "ref": "4:176",
+    "quote": "فَإِنْ كَانَتَا اثْنَتَيْنِ فَلَهُمَا الثُّلُثَانِ مِمَّا تَرَكَ"
+   }
+  ],
+  "body": "This example shows you that the rule isn't only about manners; it works even in precise calculations like inheritance.\n\nAt the start of Surah An-Nisa', about the daughters of the deceased: {{4:11|But if there are [only] daughters, two or more, for them is two thirds of one's estate}}. The Arabic here says literally \"more than two\" (Saheeh International renders it \"two or more\"). That is, if there are more than two daughters, three or ten, all of them together get two thirds, no more.\n\nAnd at the end of the surah, about the sisters of a deceased man who has no child (meaning full sisters or sisters through the father, not those through the mother, and al-Shinqiti says this is by consensus of the scholars): {{4:176|But if there are two sisters, they will have two-thirds of what he left}}. The ayah mentioned two sisters. Okay, and if there are three sisters or more? Does their share go up? The ayah was silent.\n\nHere al-Shinqiti draws the answer out of the first ayah. He says: it's known that daughters are closer in kinship to the deceased and have a stronger claim to inheritance than sisters. So if daughters, who are closer, don't get more than two thirds however many they are, then sisters likewise, all the more so. That is, the more distant doesn't take more than the closer.\n\nAnd notice how the two ayahs complete each other. Each ayah mentioned something and was silent about something, and what one is silent about becomes clear from what the other mentions. And this is the Qur'an's way: it explains itself, and this is exactly the subject of al-Shinqiti's book, whose name is \"Adwa' al-Bayan fi Idah al-Qur'an bil-Qur'an\" (The Lights of Clarity in Explaining the Qur'an by the Qur'an).\n\nInheritance has many details we can't summarize here. What matters to us is the idea: even with numbers, scholars understand from the ayah the ruling of what it didn't mention, when that is more deserving of the ruling than what it did mention. And if you have a real inheritance question, that's for the people of knowledge to calculate, not an app or an article.",
+  "do": [
+   "If you have an inheritance, ask the people of knowledge to calculate it; don't work it out on your own",
+   "Notice how the ayahs of the Qur'an explain one another"
+  ],
+  "src": [
+   {
+    "b": "adwa",
+    "q": "What is meant by them is two sisters not through the mother, that is, full sisters or sisters through the father, by consensus of the scholars.",
+    "r": "4:176",
+    "q_ar": "والمراد بهما الأختان لغير أم، بأن تكونا شقيقتين أو لأب بإجماع العلماء"
+   },
+   {
+    "b": "adwa",
+    "q": "And it is known that daughters are closer in kinship and stronger in their claim to inheritance than sisters; so if they do not get more than two thirds, however many they are, then likewise sisters, all the more so.",
+    "r": "4:176",
+    "q_ar": "ومعلوم أن البنات أمس رحما، وأقوى سببا في الميراث من الأخوات، فإذا كن لا يزدن على الثلثين ولو كثرن فكذلك الأخوات من باب أولى"
+   }
+  ],
+  "scale": {
+   "from": "Daughters (the closer)",
+   "to": "Sisters (the more distant)",
+   "k": "awla"
+  },
+  "flag": "حكم الأخوات الثلاث فأكثر بالثلثين متفق عليه. ولم أذكر مسألة البنتين (يُروى عن ابن عباس فيها قول آخر). المدخل لا يدخل في تفاصيل الحساب."
+ },
+ {
+  "id": "ashhidu-dhaway-adl",
+  "group": "awla",
+  "title": "\"Two just men\": two, and what if there are four?",
+  "hook": "The ayah asked for two just witnesses. It didn't say three or four. Does that mean the testimony of four isn't accepted?",
+  "verses": [
+   {
+    "ref": "65:2",
+    "quote": "وَأَشْهِدُوا ذَوَيْ عَدْلٍ مِنْكُمْ وَأَقِيمُوا الشَّهَادَةَ لِلَّهِ"
+   }
+  ],
+  "body": "This is a small example, but it makes the idea clear to anyone.\n\nIn Surah At-Talaq, the ayah talks about the divorced woman when her waiting period (*'iddah*) is close to its end: the husband either keeps her on good terms or parts with her on good terms. (\"They have fulfilled their term\" here means: they have come close to the end of the waiting period, which is why Saheeh International adds \"[nearly].\" Al-Qurtubi explains the same phrase in Surah Al-Baqarah this way and reports consensus on it, because once the waiting period is over, the husband no longer has the choice to keep her.) After that Allah said: {{65:2|And bring to witness two just men from among you}}. *Dhaway 'adl*, \"two just men,\" means two upright men; the just witness is one known for honesty and right conduct.\n\nOkay, and if he brought four just witnesses? Do we say: the ayah said two, so four aren't accepted? No sensible person would say that. If the testimony of two is enough and accepted, then the testimony of three or four of the same kind is accepted all the more so, because it is more reliable and stronger.\n\nAnd al-Shinqiti mentions this very example among the examples of *mafhum al-muwafaqah*, and says: from it is understood, all the more so, that the testimony of three or four just witnesses is accepted.\n\nAnd here you notice an important condition: the \"all the more so\" came from the very quality the ayah asked for, which is being just. That is, four just witnesses are more fitting than two just witnesses. But four who aren't just are not included, because the quality the ruling was built on is missing. The rule doesn't mean \"more is better, and that's that\"; it means: the same meaning that's in the ayah, only stronger.\n\nAnd this is a general benefit for your reading: \"all the more so\" works when what is left unsaid has the same reason for which the ruling came, and more strongly. But if the reason changes, then it's no longer \"all the more so.\"",
+  "do": [
+   "When you say \"all the more so,\" make sure the same meaning is there and stronger, not just the number"
+  ],
+  "src": [
+   {
+    "b": "adwa",
+    "q": "From it is understood, all the more so, that the testimony of three or four just witnesses, for example, is accepted.",
+    "r": "4:176",
+    "q_ar": "يفهم منه من باب أولى قبول شهادة الثلاثة والأربعة مثلا من العدول"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The meaning of \"have fulfilled\" is \"have come close to,\" by consensus of the scholars, and because the meaning requires it, since after the term is reached he has no choice to keep her.",
+    "r": "2:231",
+    "q_ar": "معنى \"بلغن\" قاربن، بإجماع من العلماء، ولأن المعنى يضطر إلى ذلك، لأنه بعد بلوغ الأجل لا خيار له في الإمساك"
+   }
+  ],
+  "scale": {
+   "from": "Two just witnesses",
+   "to": "Three or four just witnesses",
+   "k": "awla"
+  },
+  "flag": "سورة الطلاق غير منزّلة في الأدوات؛ تفسير «بلغن أجلهن» بالمقاربة أخذته من القرطبي عند 2:231 (العبارة نفسها). يتأكد المراجع منه عند 65:2. لم نتعرض لحكم الإشهاد (واجب أو مستحب) ولا لكونه على الرجعة أو الفراق أو كليهما، وفيه خلاف."
+ },
+ {
+  "id": "la-taqrabu",
+  "group": "awla",
+  "title": "\"Do not approach\": if approaching is forbidden, what about the act?",
+  "hook": "In this ayah Allah didn't say: don't commit unlawful sexual intercourse. He said: don't approach it. And for an orphan's wealth, He wasn't content with forbidding consuming it, which came in other ayahs; He also said: don't approach it. Why this word in particular?",
+  "verses": [
+   {
+    "ref": "17:32",
+    "quote": "وَلَا تَقْرَبُوا الزِّنَا إِنَّهُ كَانَ فَاحِشَةً وَسَاءَ سَبِيلًا"
+   },
+   {
+    "ref": "6:152",
+    "quote": "وَلَا تَقْرَبُوا مَالَ الْيَتِيمِ إِلَّا بِالَّتِي هِيَ أَحْسَنُ حَتَّىٰ يَبْلُغَ أَشُدَّهُ"
+   }
+  ],
+  "body": "This example is close to the rule, and works with it in a clever way.\n\n{{17:32|And do not approach unlawful sexual intercourse}}. The ayah didn't only forbid the act; it forbade getting close to it. And the question: if getting close is forbidden, what's the ruling on the act itself? Certainly forbidden, all the more so. So with one word the ayah covered two things: the act, and the whole road that leads to it.\n\nAl-Sa'di explains it: forbidding approaching it is more forceful than forbidding just doing it, because this includes forbidding all its preliminaries and the things that lead to it. And he cites the words of the Prophet ﷺ: whoever wanders around the protected pasture is about to fall into it. The protected pasture (*hima*) is a guarded place where grazing is forbidden, and the shepherd who grazes his sheep along its edges is very close to having his sheep wander in. And Ibn Kathir says: He forbade unlawful sexual intercourse and coming near it, which means getting involved with its causes and the things that lead to it.\n\nThat is, if the ayah had only said \"don't commit unlawful sexual intercourse,\" someone could have said: I'm not committing it, I'm just looking, messaging and being alone with her. But \"do not approach\" shut all these doors.\n\nAnd the same with an orphan's wealth: {{17:34|And do not approach the property of an orphan, except in the way that is best}}. Al-Sa'di says: don't approach it by consuming it, or by an exchange that favors yourselves, or by taking it without cause. And the ayah shows that it isn't allowed to handle it in a way that harms the orphan, nor even in a way that has neither harm nor benefit. That is, if merely approaching it without benefit to the orphan is forbidden, then consuming and taking it is forbidden all the more so.\n\nAnd the practical lesson: some sins don't start with the sin itself; they start with steps before it. And the Qur'an taught you to stop at the first step.",
+  "do": [
+   "Keep away from the road that leads to the forbidden, not just the forbidden itself",
+   "If you hold an orphan's wealth, only handle it in the way most beneficial to him"
+  ],
+  "src": [
+   {
+    "b": "saadi",
+    "q": "Forbidding approaching it is more forceful than forbidding merely doing it, because that includes forbidding all its preliminaries and the things that lead to it.",
+    "r": "17:32",
+    "q_ar": "والنهي عن قربانه أبلغ من النهي عن مجرد فعله لأن ذلك يشمل النهي عن جميع مقدماته ودواعيه"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "The Exalted says, forbidding His servants unlawful sexual intercourse and coming near it, which is getting involved with its causes and the things that lead to it.",
+    "r": "17:32",
+    "q_ar": "يقول تعالى ناهيا عباده عن الزنا وعن مقاربته، وهو مخالطة أسبابه ودواعيه"
+   },
+   {
+    "b": "saadi",
+    "q": "By consuming it, or by an exchange that favors yourselves, or by taking it without cause.",
+    "r": "6:152",
+    "q_ar": "بأكل، أو معاوضة على وجه المحاباة لأنفسكم، أو أخذ من غير سبب"
+   },
+   {
+    "b": "saadi",
+    "q": "This shows that it is not allowed to approach it and handle it in a way that harms the orphans, or in a way that has neither harm nor benefit.",
+    "r": "6:152",
+    "q_ar": "فدل هذا على أنه لا يجوز قربانها، والتصرف بها على وجه يضر اليتامى، أو على وجه لا مضرة فيه ولا مصلحة"
+   }
+  ],
+  "scale": {
+   "from": "Getting close",
+   "to": "The act itself",
+   "k": "awla"
+  },
+  "flag": "هذا المثال من أخوات الباب (سد الذرائع مع دلالة الأولى)، ذكرته في المدخل بأنه «قريب من القاعدة». حديث «من حام حول الحمى» ذكره السعدي بلفظه، ولم أضعه في حقل h."
+ },
+ {
+  "id": "akl-mal-alyatim",
+  "group": "musawi",
+  "title": "\"Devour the property of orphans\": and whoever burns it?",
+  "hook": "The ayah said \"devour.\" Okay, so someone who didn't consume the orphan's wealth, but threw it in the sea or destroyed it: did he get away with it?",
+  "verses": [
+   {
+    "ref": "4:10",
+    "quote": "إِنَّ الَّذِينَ يَأْكُلُونَ أَمْوَالَ الْيَتَامَىٰ ظُلْمًا إِنَّمَا يَأْكُلُونَ فِي بُطُونِهِمْ نَارًا وَسَيَصْلَوْنَ سَعِيرًا"
+   }
+  ],
+  "body": "In the earlier examples, what was left unsaid was bigger than what was mentioned. Here is a second kind: what is left unsaid is exactly like what is mentioned, neither bigger nor smaller.\n\n{{4:10|Indeed, those who devour the property of orphans unjustly are only consuming into their bellies fire}}. A severe threat. Al-Sa'di says: what they consumed is a fire blazing in their bellies, and this is the greatest threat that came about any sin, and it shows that consuming an orphan's wealth is one of the major sins.\n\nOkay, the ayah said \"devour\" (literally \"eat\"). What about someone who didn't eat the money but burned it? Or wasted it? Or threw it away? Do we say: the ayah didn't mention him? No. The orphan lost his wealth either way, and the same injustice happened. And al-Shinqiti mentions this very example for the second kind of the rule, and says that from the prohibition of consuming an orphan's wealth one understands, by equality, the prohibition of burning it and drowning it. That is, the ruling is one, because the meaning is one.\n\nAnd why did He say \"eat\" if what's meant is every kind of taking? Al-Qurtubi answers: taking wealth in all its forms was called \"eating,\" because the main purpose of wealth is eating, and most of the using up of things happens through it. That is, \"eat\" in the ayah covers every way someone takes the wealth for himself, not just eating with the mouth.\n\nAnd notice the word {{4:10|unjustly}} (*zulman*). Al-Sa'di points out that it excludes permitted cases mentioned earlier: the poor guardian who looks after an orphan's wealth may eat from it in a fair way, and it's permitted to mix their food with the orphans' food. That is, what's forbidden is taking without right, not every dealing with his wealth.\n\nSo the bottom line: \"all the more so\" has a sister called \"by equality.\" If what is left unsaid has the same meaning with the same strength, it takes the same ruling.",
+  "do": [
+   "If you're responsible for an orphan's wealth, guard it from being wasted just as you guard it from being consumed",
+   "Don't think the forbidden is only the word in the ayah; think about the meaning"
+  ],
+  "src": [
+   {
+    "b": "adwa",
+    "q": "So from the prohibition of consuming an orphan's wealth is understood, by equality, the prohibition of burning it and drowning it.",
+    "r": "4:176",
+    "q_ar": "فتحريم أكل مال اليتيم يفهم منه بالمساواة منع إحراقه وإغراقه"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And taking wealth in all its forms was called \"eating,\" since what is intended is eating, and through it most of the using up of things happens.",
+    "r": "4:10",
+    "q_ar": "وسمي أخذ المال على كل وجوهه أكلا، لما كان المقصود هو الأكل وبه أكثر إتلاف الأشياء"
+   },
+   {
+    "b": "saadi",
+    "q": "And by this restriction what preceded is excluded: that the poor may eat in a fair way, and that it is permitted to mix their food with the food of the orphans.",
+    "r": "4:10",
+    "q_ar": "وهذا القيد يخرج به ما تقدم، من جواز الأكل للفقير بالمعروف، ومن جواز خلط طعامهم بطعام اليتامى"
+   },
+   {
+    "b": "saadi",
+    "q": "For what they consumed is a fire blazing in their insides.",
+    "r": "4:10",
+    "q_ar": "فإن الذي أكلوه نار تتأجج في أجوافهم"
+   },
+   {
+    "b": "saadi",
+    "q": "This is the greatest threat that came about sins; it shows how hideous and ugly consuming the wealth of orphans is, and that it requires entry into the Fire, which shows it is one of the major sins.",
+    "r": "4:10",
+    "q_ar": "وهذا أعظم وعيد ورد في الذنوب، يدل على شناعة أكل أموال اليتامى وقبحها، وأنها موجبة لدخول النار، فدل ذلك أنها من أكبر الكبائر"
+   }
+  ],
+  "scale": {
+   "from": "Consuming an orphan's wealth",
+   "to": "Burning or destroying it",
+   "k": "musawi"
+  },
+  "flag": "معنى «نارا»: السعدي يجعلها نارًا تتأجج في أجوافهم، والقرطبي يذكر أنها تسمية للمأكول بما يؤول إليه، أو بمعنى الحرام. نقلنا كلام السعدي منسوبًا إليه فقط. وملاحظة أصولية: القرطبي يقول إن الأكل يشمل الأخذ على كل وجوهه، فالأخذ داخل في اللفظ؛ أما الإحراق والإغراق (إتلاف بلا أخذ) فهو مثال الشنقيطي للمساوي."
+ },
+ {
+  "id": "qadhf-arrijal",
+  "group": "musawi",
+  "title": "{{24:4|And those who accuse chaste women}}: and if the accused is a man?",
+  "hook": "The ayah mentioned someone who accuses chaste women of immorality. And al-Qurtubi reports the consensus of the Ummah that accusing a chaste man has the same ruling. Why did it mention only women?",
+  "verses": [
+   {
+    "ref": "24:4",
+    "quote": "وَالَّذِينَ يَرْمُونَ الْمُحْصَنَاتِ ثُمَّ لَمْ يَأْتُوا بِأَرْبَعَةِ شُهَدَاءَ فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً وَلَا تَقْبَلُوا لَهُمْ شَهَادَةً أَبَدًا وَأُولَٰئِكَ هُمُ الْفَاسِقُونَ"
+   }
+  ],
+  "body": "*Yarmun* here means \"accuse.\" And *al-muhsanat* means chaste women. That is, the ayah is about someone who accuses a chaste woman of unlawful sexual intercourse and doesn't bring four witnesses. And al-Qurtubi makes clear that what needs four witnesses, unlike all other claims, is unlawful sexual intercourse. And the punishment of the accuser in this world is three things: eighty lashes, his testimony is never accepted, and Allah calls him defiantly disobedient.\n\nAnd straight after that, Allah made an exception: {{24:5|Except for those who repent thereafter and reform}}. Al-Sa'di says: if the accuser repents and reforms, the label of disobedience is lifted from him, and likewise his testimony is accepted, \"according to the sound view.\" And the words \"according to the sound view\" mean the scholars differed over whether his testimony is restored.\n\nOkay, and if he accused a chaste man? The ayah didn't mention him. Does that mean a man's honor is fair game? Not at all. Al-Qurtubi says that accusing men is included in the ruling of the ayah by its meaning, and reports the consensus of the Ummah on that. And he mentions a second explanation, related by al-Zahrawi: that *al-muhsanat* means \"the chaste souls,\" so by its very wording it covers men and women. That is, the ruling is one, and the difference is in the route by which we reached it.\n\nWhy did the ayah mention women in particular? Al-Qurtubi answers: because their case is more important, and accusing them of immorality is uglier and more painful to people's hearts. That is, the ayah mentioned the most hurtful form, and the meaning in it, which is protecting honor from lies, is present in the man to the same degree.\n\nAnd this is the \"equal\" kind: what is left unsaid is neither bigger nor smaller; it is just the same meaning. And al-Qurtubi himself compares it with another example: Allah forbade \"the flesh of swine,\" and its fat and cartilage entered into the prohibition by meaning and consensus. And this has its own topic in this card.\n\nAnd mind the limits of the ayah: it is about accusing someone of unlawful sexual intercourse specifically. And this accusation doesn't become lighter because it was written in a group message or a tweet instead of said in a gathering. As for the details of the prescribed punishment and when it is carried out, that is for the courts and the people of knowledge. And the rest of speaking falsely about people has its own rulings, and all of it is forbidden too, but it isn't the subject of this ayah.",
+  "do": [
+   "Don't speak about anyone's honor without proof, man or woman",
+   "If a message with an accusation reaches you, don't pass it on"
+  ],
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "What needs four witnesses, unlike all other claims, is unlawful sexual intercourse.",
+    "r": "24:4",
+    "q_ar": "الذي يفتقر إلى أربعة شهداء دون سائر الحقوق هو الزنى"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And accusing men is included in the ruling of the ayah by meaning, and the Ummah is agreed on that.",
+    "r": "24:4",
+    "q_ar": "وقذف الرجال داخل في حكم الآية بالمعنى، وإجماع الأمة على ذلك"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Allah the Exalted mentioned women in the ayah because they are more important, and accusing them of immorality is uglier and more wounding to souls.",
+    "r": "24:4",
+    "q_ar": "ذكر الله تعالى في الآية النساء من حيث هن أهم، ورميهن بالفاحشة أشنع وأنكى للنفوس"
+   },
+   {
+    "b": "saadi",
+    "q": "So if the accuser repents, reforms his conduct and replaces his wrong with good, the label of disobedience is lifted from him, and likewise his testimony is accepted, according to the sound view.",
+    "r": "24:5",
+    "q_ar": "فإذا تاب القاذف وأصلح عمله وبدل إساءته إحسانا، زال عنه الفسق، وكذلك تقبل شهادته على الصحيح"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And al-Zahrawi related that the meaning is: \"and the chaste souls,\" so by its wording it covers men and women.",
+    "r": "24:4",
+    "q_ar": "وحكى الزهراوي أن المعنى: والأنفس المحصنات، فهي بلفظها تعم الرجال والنساء"
+   }
+  ],
+  "scale": {
+   "from": "Accusing a chaste woman",
+   "to": "Accusing a chaste man",
+   "k": "musawi"
+  },
+  "flag": "أُزيلت عبارة «ما في عالم واحد قال غير كذا» لأنها فوق عبارة القرطبي، وأُزيل تعميم الآية على كل كلام في الأعراض (الآية في القذف بالزنا). هل الكتابة (رسالة/تغريدة) تأخذ حكم القذف الموجب للحد؟ لم نحكم بذلك؛ كتبنا فقط أن الاتهام لا يخف بكونه مكتوبًا. يراجعها مختص."
+ },
+ {
+  "id": "lahm-alkhinzir",
+  "group": "musawi",
+  "title": "\"The flesh of swine\": and its fat?",
+  "hook": "The ayah said \"flesh.\" And some people ask: okay, what about the fat? The ayah didn't mention it. And the answer is very close to the rule we're explaining.",
+  "verses": [
+   {
+    "ref": "2:173",
+    "quote": "إِنَّمَا حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنْزِيرِ وَمَا أُهِلَّ بِهِ لِغَيْرِ اللَّهِ"
+   }
+  ],
+  "body": "{{2:173|He has only forbidden to you dead animals, blood, the flesh of swine}}. The ayah mentioned the flesh. And some people ask: okay, what about the fat? The cartilage? The ayah didn't mention them.\n\nAl-Qurtubi, when he explained this ayah in Surah Al-Baqarah, said that Allah singled out the flesh for mention to show that the pig is forbidden in itself, whether slaughtered or not, and so that it would cover the fat, the cartilage and the rest. And after that he said: the Ummah is agreed that pig fat is forbidden.\n\nAnd in Surah An-Nur, while explaining the ayah on false accusation, al-Qurtubi came back to the same example and said that Allah stated explicitly that the flesh of swine is forbidden, and its fat, cartilage and the like entered in by meaning and by consensus. That is, he made it like accusing men: what is left unsaid is included in the ruling because the meaning is one. And notice how al-Qurtubi brings this example while explaining a completely different ayah, meaning the scholars see this as one single way of understanding the Qur'an.\n\nAnd Ibn Kathir mentions that the fat's inclusion in the ruling has more than one explanation: either by way of *taghlib* (letting the main part stand for the whole), or because the word \"flesh\" itself includes fat, or by analogy, according to one view. That is, some scholars see the fat as included in the very wording of the ayah, not only in its meaning. But the ruling itself has no disagreement: the fat is forbidden, and al-Qurtubi reports consensus on it.\n\nAnd this answers a way of thinking that sometimes spreads: \"The ayah said such-and-such, word for word, and I didn't do that word.\" The Qur'an came down in the language of the Arabs, and the meaning in it includes whatever falls under the ruling of what is mentioned. That's why al-Qurtubi wasn't content to say \"by meaning\"; he said after it \"and by consensus,\" meaning the scholars are agreed on this.",
+  "do": [
+   "Don't cling to the letter of the ayah and leave its meaning"
+  ],
+  "src": [
+   {
+    "b": "qurtubi",
+    "q": "Allah the Exalted singled out the mention of the flesh of the pig to show that it is forbidden in itself, slaughtered or not, and so that it covers the fat and the cartilage there and the rest.",
+    "r": "2:173",
+    "q_ar": "خص الله تعالى ذكر اللحم من الخنزير ليدل على تحريم عينه ذكي أو لم يذك، وليعم الشحم وما هنالك من الغضاريف وغيرها"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The Ummah is agreed that pig fat is forbidden.",
+    "r": "2:173",
+    "q_ar": "أجمعت الأمة على تحريم شحم الخنزير"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And this is like His stating explicitly that the flesh of swine is forbidden, while its fat, cartilage and the like entered in by meaning and consensus.",
+    "r": "24:4",
+    "q_ar": "وهذا نحو نصه على تحريم لحم الخنزير ودخل شحمه وغضاريفه، ونحو ذلك بالمعنى والإجماع"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And its fat enters into the ruling of its flesh, either by *taghlib*, or because \"flesh\" includes that, or by way of analogy according to one view.",
+    "r": "2:173",
+    "q_ar": "ويدخل شحمه في حكم لحمه إما تغليبا أو أن اللحم يشمل ذلك، أو بطريق القياس على رأي"
+   }
+  ],
+  "scale": {
+   "from": "The flesh of swine",
+   "to": "Its fat and cartilage",
+   "k": "musawi"
+  },
+  "flag": "تركتُ عمدًا مسائل المنتجات المعاصرة (الجلاتين والاستحالة) لأنها خلافية. | تصنيف المثال «مساويًا» هو تعبير القرطبي عند 24:4؛ ابن كثير عند 2:173 يذكر أوجهًا منها دخول الشحم في لفظ اللحم نفسه، فذكرناها. حُذفت عبارة الكاتب «ذكرت اللحم لأنه الذي يُقصد بالأكل عادة» لعدم وجودها في المصادر."
+ },
+ {
+  "id": "la-yadribna-bi-arjulihinna",
+  "group": "musawi",
+  "title": "\"Let them not stamp their feet\": the anklet, and everything like it",
+  "hook": "The ayah forbade one movement: striking the foot on the ground so the anklet's sound is heard. And the scholars of tafsir understood from it much more than the anklet.",
+  "verses": [
+   {
+    "ref": "24:31",
+    "quote": "وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِنْ زِينَتِهِنَّ وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَ الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ"
+   }
+  ],
+  "body": "Ibn Kathir mentions what some women used to do in the time of ignorance before Islam: a woman would walk along the road with an anklet on her foot that made no sound, so she would strike the ground with her foot so the men would hear its jingle. So Allah forbade the believing women from that.\n\nNotice that the ayah didn't forbid the anklet itself, or walking. It forbade a deliberate movement with one aim: {{24:31|to make known what they conceal of their adornment}}, meaning so people would know of the hidden adornment. And al-Sa'di says that striking the foot on the ground is in itself permitted, but when it became a means of showing hidden adornment, it was forbidden.\n\nAnd here the rule goes to work. The ayah described one movement, and al-Sa'di explains it: they strike the ground with their feet so the jewelry on them, like anklets and the like, makes a sound. But the meaning for which the prohibition came, which is drawing attention to hidden adornment by a deliberate movement, is found in many things. Ibn Kathir says: if some of her adornment is covered, and she makes a movement to show what is hidden, it falls under this prohibition. And he adds: also part of this is that she is forbidden from wearing perfume and scent when she goes out of her house so that men can smell her scent.\n\nThat is, what carries the meaning of the anklet: any movement whose aim is to make people notice covered adornment, and with it wearing perfume when going out, which Ibn Kathir stated explicitly. It's all the same meaning.\n\nAnd al-Sa'di draws from the ayah a wider principle he calls *sadd al-wasa'il*, \"blocking the means\": if something is permitted in itself but leads to something forbidden, or is feared to lead to it, it is forbidden.\n\nAnd take note: this ayah has other questions about hijab, and their place isn't here. What we've mentioned here is what the scholars of tafsir stated about the meaning of this sentence itself: {{24:31|And let them not stamp their feet}}.",
+  "do": [
+   "The aim of the ayah: don't draw attention to your hidden adornment by any means, not just with an anklet",
+   "If something is permitted but leads to the forbidden, leave it"
+  ],
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "In the time of ignorance, when a woman was walking along the road with a silent anklet on her foot, one whose sound could not be heard, she would strike the ground with her foot so the men would know its jingle; so Allah forbade the believing women from the like of that.",
+    "r": "24:31",
+    "q_ar": "كانت المرأة في الجاهلية إذا كانت تمشي في الطريق وفي رجلها خلخال صامت -لا يسمع صوته -ضربت برجلها الأرض، فيعلم الرجال طنينه، فنهى الله المؤمنات عن مثل ذلك"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Likewise, if something of her adornment is covered, and she makes a movement to show what is hidden, it falls under this prohibition.",
+    "r": "24:31",
+    "q_ar": "وكذلك إذا كان شيء من زينتها مستورا، فتحركت بحركة لتظهر ما هو خفي، دخل في هذا النهي"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "Also part of this is that she is forbidden from wearing perfume and scent when she goes out of her house so that the men smell her scent.",
+    "r": "24:31",
+    "q_ar": "ومن ذلك أيضا أنها تنهى عن التعطر والتطيب عند خروجها من بيتها ليشتم الرجال طيبها"
+   },
+   {
+    "b": "saadi",
+    "q": "From this and the like is taken the principle of blocking the means: that if a matter is permitted but leads to something forbidden, or its happening is feared, it is forbidden.",
+    "r": "24:31",
+    "q_ar": "ويؤخذ من هذا ونحوه، قاعدة سد الوسائل، وأن الأمر إذا كان مباحا، ولكنه يفضي إلى محرم، أو يخاف من وقوعه، فإنه يمنع منه"
+   },
+   {
+    "b": "saadi",
+    "q": "Striking the foot on the ground is in principle permitted, but since it was a means of making the adornment known, it was forbidden.",
+    "r": "24:31",
+    "q_ar": "فالضرب بالرجل في الأرض، الأصل أنه مباح، ولكن لما كان وسيلة لعلم الزينة، منع منه"
+   },
+   {
+    "b": "saadi",
+    "q": "That is: let them not strike the ground with their feet so that the jewelry on them, like anklets and others, makes a sound, and her adornment becomes known because of it, so it becomes a means to temptation.",
+    "r": "24:31",
+    "q_ar": "أي: لا يضربن الأرض بأرجلهن، ليصوت ما عليهن من حلي، كخلاخل وغيرها، فتعلم زينتها بسببه، فيكون وسيلة إلى الفتنة"
+   }
+  ],
+  "scale": {
+   "from": "The sound of the anklet",
+   "to": "Any movement or perfume that shows hidden adornment",
+   "k": "musawi"
+  },
+  "flag": "حُذف من المتن «صوت مقصود» (مسألة صوت المرأة خلافية ومستبعدة من القسم) و«عطر قوي» (ابن كثير أطلق التعطر عند الخروج ليشتم الرجال ريحها، فالتقييد بالقوي تغيير لكلامه). وحُذف وصف المسائل الأخرى بأنها «خلافية» حتى لا يُفهم ترجيح في أي اتجاه."
+ },
+ {
+  "id": "wa-dharu-albay",
+  "group": "musawi",
+  "title": "\"Leave trade\": and what about someone who isn't selling?",
+  "hook": "It's Friday, the call to prayer has been made, and the ayah said: leave trade. Someone has no shop, but he's sitting at a game or a work meeting. Does the ayah not concern him?",
+  "verses": [
+   {
+    "ref": "62:9",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ"
+   }
+  ],
+  "body": "{{62:9|when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade}}. *Dharu* means \"leave.\" And *fas'aw*, \"proceed,\" al-Sa'di explains: hurry to it, give it attention and make it the most important of your tasks; it doesn't mean run.\n\nOkay, why did the ayah mention trade (literally \"selling\") in particular? Al-Qurtubi answers: because it's what people in the markets are most busy with. That is, the ayah came down to people whose day was spent in the market, so it mentioned the thing that actually kept them busy.\n\nBut what was the reason selling was forbidden? Selling is lawful in itself. It was forbidden here because it distracts from Friday prayer. And al-Qurtubi reports from Ibn al-'Arabi: selling was only forbidden because of being busy with it, so every contract of any kind that distracts from the Friday prayer is forbidden. That is, other contracts that distract in the same way carry the same meaning. (This is Ibn al-'Arabi's preferred view, and al-Qurtubi mentions that in the Maliki school there is a view that contracts like marriage and freeing a slave are not annulled, because people aren't usually busy with them the way they are with selling.)\n\nAnd don't forget the start of the ayah: {{62:9|then proceed to the remembrance of Allah}}. Al-Sa'di says: Allah commands His believing servants to attend the Friday prayer and hurry to it from the moment the call is made. So whoever isn't buying or selling, but is sitting at his device, or in a meeting, or asleep while he hears the call, doesn't get to say: the ayah said selling and I'm not selling. The command to proceed itself speaks to him: the call has come, and what's required is that you leave what's in your hand and go.\n\nAnd take note: this address is to whoever the Friday prayer is obligatory on. Al-Qurtubi says: whoever is not obliged to attend the Friday prayer is not forbidden from buying and selling.\n\nAnd the ayah ends with a sentence that speaks to your heart, not only your mind: {{62:9|That is better for you, if you only knew}}. Al-Sa'di says: better for you than being busy with selling and missing the prayer. That is, what you lose of a deal or time is much less than what you gain.\n\nThere are fiqh details here the scholars differ on, such as: a sale made at the time of the call, is it annulled, or is it valid with sin? Al-Qurtubi mentions that al-Shafi'i holds that it is concluded and not annulled. These are details for the people of knowledge. What matters to you: when you hear the call, leave every distraction.",
+  "do": [
+   "If you hear the Friday call and you're among those it's obligatory on, leave anything that distracts you, not just selling",
+   "Plan your Friday so you don't have work at the time of the call"
+  ],
+  "src": [
+   {
+    "b": "saadi",
+    "q": "What is meant by \"proceeding\" here is hurrying to it, giving it attention and making it the most important task, not running, which has been forbidden when going to prayer.",
+    "r": "62:9",
+    "q_ar": "والمراد بالسعي هنا: المبادرة إليها والاهتمام لها، وجعلها أهم الأشغال، لا العدو الذي قد نهي عنه عند المضي إلى الصلاة"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And He singled out selling because it is what people of the markets are most busy with.",
+    "r": "62:9",
+    "q_ar": "وخص البيع لأنه أكثر ما يشتغل به أصحاب الأسواق"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Because selling was only forbidden on account of being busy with it. So every matter of all contracts that distracts from the Friday prayer is forbidden by the Law and annulled as a deterrent.",
+    "r": "62:9",
+    "q_ar": "لأن البيع إنما منع منه للاشتغال به. فكل أمر يشغل عن الجمعة من العقود كلها فهو حرام شرعا مفسوخ ردعا"
+   },
+   {
+    "b": "saadi",
+    "q": "Than your being busy with selling and your missing the obligatory prayer, which is one of the most emphasized obligations.",
+    "r": "62:9",
+    "q_ar": "من اشتغالكم بالبيع، وتفويتكم الصلاة الفريضة، التي هي من آكد الفروض"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And whoever is not obliged to attend the Friday prayer is not forbidden from buying and selling.",
+    "r": "62:9",
+    "q_ar": "ومن لا يجب عليه حضور الجمعة فلا ينهى عن البيع والشراء"
+   },
+   {
+    "b": "qurtubi",
+    "q": "And freeing a slave, marriage, divorce and the like are not annulled, since it is not people's habit to be busy with it as they are busy with selling.",
+    "r": "62:9",
+    "q_ar": "ولا يفسخ العتق والنكاح والطلاق وغيره، إذ ليس من عادة الناس الاشتغال به كاشتغالهم بالبيع"
+   },
+   {
+    "b": "saadi",
+    "q": "The Exalted commands His believing servants to attend the Friday prayer and hurry to it from the moment the call to it is made, and to proceed to it.",
+    "r": "62:9",
+    "q_ar": "يأمر تعالى عباده المؤمنين بالحضور لصلاة الجمعة والمبادرة إليها، من حين ينادى لها والسعي إليها"
+   }
+  ],
+  "scale": {
+   "from": "Selling at the time of the call",
+   "to": "Other contracts that distract from Friday prayer",
+   "k": "musawi"
+  },
+  "flag": "تعدية المنع بالمساواة نقلها القرطبي عن ابن العربي في «العقود» فقط؛ أما ترك ما ليس عقدًا (النوم، الجهاز…) فأسندناه إلى الأمر بالسعي لا إلى مفهوم «وذروا البيع». أُضيف أن الخطاب لمن تجب عليه الجمعة بنص القرطبي."
+ },
+ {
+  "id": "adafan-mudaafa",
+  "group": "qayd",
+  "title": "\"Doubled and multiplied\": so a little usury is lawful?",
+  "hook": "The most dangerous mistake you could make with this rule is the reverse: you see a description in the ayah and say that whatever lacks that description is allowed. And this is one of the clearest examples of it.",
+  "verses": [
+   {
+    "ref": "3:130",
+    "quote": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَأْكُلُوا الرِّبَا أَضْعَافًا مُضَاعَفَةً وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ"
+   }
+  ],
+  "body": "In the earlier topics, the ayah is silent about something, and we understand that it's included in the ruling. Here is the opposite picture: the ayah mentions a description, and some people understand that whatever lacks the description is outside the ruling. And this can be a big mistake.\n\n{{3:130|do not consume usury, doubled and multiplied}}. Someone reads it and says: the ayah forbade usury (*riba*) when it's doubled and multiplied, so simple interest, 3 or 5 percent, is allowed. Is that right? No.\n\nIbn Kathir explains what used to happen in the time of ignorance before Islam: when a debt fell due, the lender would say to the borrower: either you pay, or I increase it on you. So if he didn't pay, the one increased the term and the other increased the amount, and so on every year, until the little became doubled and became a great deal, multiplied. That is, {{3:130|doubled and multiplied}} was a description of what was actually happening at the time.\n\nAnd Ibn 'Uthaymeen puts it as a principle: {{3:130|doubled and multiplied}} has no implied opposite meaning (*mafhum*), because it came in line with what usually happened, and whatever comes in line with what usually happens has no implied opposite meaning, and this is one of the principles of usul al-fiqh (the principles of Islamic law). That is, the restriction here describes the reality; it doesn't set the limits of the ruling.\n\nAnd how do we know a little usury is forbidden too? From other clear ayahs, like the ayah in Al-Baqarah that tells those who repent from usury: {{2:279|But if you repent, you may have your principal}}. That is, you get your capital only, and not one riyal more.\n\nAnd the lesson here: \"all the more so\" extends the ruling when what is left unsaid is stronger. But you can't flip it and say: the ayah gave a description, so whatever lacks the description is lawful. That needs careful study, and sometimes it's a clear mistake, as in this example.",
+  "do": [
+   "If you read a description in an ayah of prohibition, don't rush to say that anything else is lawful",
+   "Usury, little or much, is forbidden: ask before any financing or loan"
+  ],
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "When the debt fell due: either he pays or he increases; if he paid, fine, otherwise he increased the term for him and the other increased the amount, and so on every year, so that the little might be doubled until it became a great deal, multiplied.",
+    "r": "3:130",
+    "q_ar": "إذا حل أجل الدين: إما أن يقضي وإما أن يربي، فإن قضاه وإلا زاده في المدة وزاده الآخر في القدر، وهكذا كل عام، فربما تضاعف القليل حتى يصير كثيرا مضاعفا"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "It has no implied meaning, because it came in line with what usually happens, and whatever comes in line with what usually happens has no implied meaning; this is one of the principles of usul al-fiqh.",
+    "r": "3:130",
+    "q_ar": "ليس له مفهوم؛ لأنه جاء على وفق العادة الغالبة، وما جاء على وفق العادة الغالبة فإنه لا مفهوم له، هذه قاعدة من قواعد أصول الفقه"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And when what is spoken comes in line with what usually happens, or about a particular incident, it has no implied meaning.",
+    "r": "4:101",
+    "q_ar": "والمنطوق إذا خرج مخرج الغالب أو على حادثة فلا مفهوم له"
+   }
+  ],
+  "scale": {
+   "from": "Doubled and multiplied",
+   "to": "A little usury",
+   "k": "qayd"
+  },
+  "flag": "مثال «٣ أو ٥ بالمية» في المتن تطبيق معاصر على قرض بفائدة؛ تحريم الربا قليله وكثيره متفق عليه، لكن يتأكد المراجع أن صياغة المثال لا تُفهم حكمًا على معاملات مصرفية بعينها فيها خلاف (كالتورق ونحوه). الاستدلال بـ«فلكم رؤوس أموالكم» من الكاتب لا من المفسرين المذكورين عند 3:130."
+ },
+ {
+  "id": "in-khiftum",
+  "group": "qayd",
+  "title": "\"If you fear\": a question a Companion asked 'Umar",
+  "hook": "The ayah says: there's no blame on you for shortening the prayer if you fear. And people came to live in safety. So is shortening over? A Companion found this puzzling, so he asked 'Umar, and 'Umar (may Allah be pleased with him) had found it puzzling before him and asked the Prophet ﷺ.",
+  "verses": [
+   {
+    "ref": "4:101",
+    "quote": "وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ إِنْ خِفْتُمْ أَنْ يَفْتِنَكُمُ الَّذِينَ كَفَرُوا"
+   }
+  ],
+  "body": "{{4:101|And when you travel throughout the land}}: that is, when you travel. {{4:101|there is no blame upon you for shortening the prayer}}: that is, there's no sin on you for praying the four-unit prayers as two. And after that a condition: {{4:101|if you fear that those who disbelieve may disrupt [or attack] you}}.\n\nIf you applied the method \"whatever the ayah didn't mention is the opposite,\" you would say: shortening is only when there's fear; in safety, no. And this is exactly what occurred to a Companion named Ya'la ibn Umayyah (may Allah be pleased with him).\n\nIn Sahih Muslim, Ya'la said to 'Umar ibn al-Khattab (may Allah be pleased with him): Allah says \"if you fear,\" and the people have become safe! 'Umar said: I wondered about what you wonder about, so I asked the Messenger of Allah ﷺ about it, and he said: \"It is a charity Allah has given you, so accept His charity.\"\n\nLook at the scene. A Companion is puzzled, and 'Umar himself was puzzled before him and asked, and they were the masters of the language. And the answer came from the Prophet ﷺ: shortening is a charity from Allah, so accept it, even in safety.\n\nSo what does \"if you fear\" mean, then? Ibn Kathir says: this may have come in line with what usually happened at the time the ayah came down, because most of their journeys at the start of Islam after the Hijrah were dangerous. And he says: when what is spoken comes in line with what usually happens, or about a particular incident, it has no implied opposite meaning. And al-Sa'di mentions the same explanation, and adds a benefit: the ayah mentioned the hardest state that suits the concession, which is travel with fear, and this doesn't mean that a traveler who is safe doesn't shorten.\n\nBut pay attention: al-Sa'di reports that the scholars of tafsir differed over this condition. There's a second view that \"shortening\" covers two kinds: shortening the number of units, and shortening the form of the prayer (like what happens in the prayer of fear). On this view the condition holds as it stands: if travel and fear come together, shortening both the number and the form is allowed, and if there's only travel, only shortening the number is allowed. And on both views, the safe traveler may shorten the four-unit prayers.\n\nAnd this teaches you two things. The first: some restrictions in the ayahs describe the usual situation, and it's the Sunnah that makes this clear to you. And the second: the right way, when something puzzles you, is what 'Umar did: you ask the people of knowledge; you don't build a ruling on your own.",
+  "do": [
+   "When you travel, accept Allah's charity and shorten the four-unit prayers",
+   "If an ayah puzzles you, ask, as 'Umar asked"
+  ],
+  "src": [
+   {
+    "b": "ibnkathir",
+    "q": "This may have come in line with what usually happened at the time this ayah came down, for at the start of Islam after the Hijrah most of their journeys were dangerous.",
+    "r": "4:101",
+    "q_ar": "فقد يكون هذا خرج مخرج الغالب حال نزول هذه الآية، فإن في مبدأ الإسلام بعد الهجرة كان غالب أسفارهم مخوفة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And when what is spoken comes in line with what usually happens, or about a particular incident, it has no implied meaning.",
+    "r": "4:101",
+    "q_ar": "والمنطوق إذا خرج مخرج الغالب أو على حادثة فلا مفهوم له"
+   },
+   {
+    "b": "saadi",
+    "q": "Know that the scholars of tafsir differed over this condition.",
+    "r": "4:101",
+    "q_ar": "فاعلم أن المفسرين قد اختلفوا في هذا القيد"
+   },
+   {
+    "b": "saadi",
+    "q": "On this view, this condition was brought in view of the usual state the Prophet ﷺ and his Companions were in, for most of his journeys were journeys of jihad.",
+    "r": "4:101",
+    "q_ar": "فعلى هذا يكون هذا القيد أتى به نظرا لغالب الحال التي كان النبي صلى الله عليه وسلم وأصحابه عليها، فإن غالب أسفاره أسفار جهاد"
+   },
+   {
+    "b": "saadi",
+    "q": "As for the second view, which is that what is meant by shortening is shortening the number and the form, then the condition holds as it stands: if travel and fear are present, shortening the number and shortening the form are allowed, and if travel alone is present, only shortening the number is allowed.",
+    "r": "4:101",
+    "q_ar": "وأما على الوجه الثاني، وهو أن المراد بالقصر: قصر العدد والصفة فإن القيد على بابه، فإذا وجد السفر والخوف، جاز قصر العدد، وقصر الصفة، وإذا وجد السفر وحده جاز قصر العدد فقط"
+   }
+  ],
+  "h": [
+   {
+    "b": "muslim",
+    "id": 8745,
+    "q": "I said to 'Umar ibn al-Khattab: {{4:101|there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you}}, and the people have become safe! He said: \"I wondered about what you wonder about, so I asked the Messenger of Allah ﷺ about that, and he said: 'It is a charity that Allah has given you, so accept His charity.'\"",
+    "k": "Book of the Prayer of Travelers and Shortening It",
+    "q_ar": "قُلْتُ لِعُمَرَ بْنِ الْخَطَّابِ ‏{‏ لَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا، مِنَ الصَّلاَةِ إِنْ خِفْتُمْ أَنْ يَفْتِنَكُمُ الَّذِينَ كَفَرُوا‏}‏ فَقَدْ أَمِنَ النَّاسُ فَقَالَ عَجِبْتُ مِمَّا عَجِبْتَ مِنْهُ فَسَأَلْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنْ ذَلِكَ ‏.‏ فَقَالَ ‏\"‏ صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ فَاقْبَلُوا صَدَقَتَهُ ‏\""
+   }
+  ],
+  "scale": {
+   "from": "If you fear",
+   "to": "Travel in safety",
+   "k": "qayd"
+  },
+  "flag": "كان src فارغًا والفلاغ يشير إلى «تخريج ابن كثير» غير موجود؛ أضفنا نص ابن كثير والسعدي عند 4:101. حُذف وصف يعلى بن أمية بأنه «من كبار الصحابة» لعدم وروده. مسافة القصر ومدته وسفر المعصية فيها خلاف ولم ندخل فيها."
+ },
+ {
+  "id": "in-aradna-tahassunan",
+  "group": "qayd",
+  "title": "\"If they desire chastity\": the condition that doesn't flip the ruling",
+  "hook": "If you understood the condition in reverse, you'd come out with a meaning that couldn't possibly be intended. And the ayah itself shows you why.",
+  "verses": [
+   {
+    "ref": "24:33",
+    "quote": "وَلَا تُكْرِهُوا فَتَيَاتِكُمْ عَلَى الْبِغَاءِ إِنْ أَرَدْنَ تَحَصُّنًا لِتَبْتَغُوا عَرَضَ الْحَيَاةِ الدُّنْيَا"
+   }
+  ],
+  "body": "In the time of ignorance before Islam, some masters forced their slave girls into prostitution so they could take the payment. So the ayah came down: {{24:33|And do not compel your slave girls to prostitution, if they desire chastity, to seek [thereby] the temporary interests of worldly life}}. *Fatayatikum* means the slave women, *al-bigha'* is prostitution, and *tahassunan* means chastity.\n\nOkay, the condition is {{24:33|if they desire chastity}}. If you flipped it, the meaning would become: if she doesn't want chastity, then you may force her. And that makes no sense at all. Al-Sa'di explains why the condition was mentioned: because forcing her can only be imagined in this situation. That is, forcing in the first place means you make her do something she doesn't want. And if she doesn't want chastity, she is committing adultery, and her master's duty is to stop her, not to leave her or encourage her.\n\nAnd Ibn 'Uthaymeen mentions this ayah together with the ayah of {{3:130|doubled and multiplied}} as examples of the same principle: a restriction that came in line with what usually happens has no implied opposite meaning. And Ibn Kathir also mentions it as an example that when speech comes in line with what usually happens, it has no implied opposite meaning.\n\nAnd the benefit of this example is that it shows you that some restrictions, if you flip them, give you a meaning that is clearly false. And that in itself is proof that the restriction didn't come to set the limits of the ruling; it came to describe the situation and to condemn the act: how can you force her into the forbidden when she herself wants to stay chaste? And al-Sa'di says it plainly: it isn't fitting that your slave women be chaster than you while you force them into adultery for a little worldly gain.\n\nAnd the end of the ayah has mercy in it: {{24:33|And if someone should compel them, then indeed, Allah is [to them], after their compulsion, Forgiving and Merciful}}. And the scholars of tafsir have two understandings of it. Al-Qurtubi explains it as: Forgiving to them, Merciful to them, meaning to the women who were forced, and mentions that Ibn Mas'ud (may Allah be pleased with him) and others recited it with the added word \"to them\" (which is why Saheeh International adds \"[to them]\"). And al-Sa'di understands it as a call to the one who forced them to repent: if he repents and gives it up, Allah forgives him.",
+  "do": [
+   "Don't flip any condition in an ayah until you're sure of its meaning according to the scholars of tafsir"
+  ],
+  "src": [
+   {
+    "b": "saadi",
+    "q": "Because forcing her can only be imagined in this situation; as for when she does not desire chastity, then she is a prostitute, and her master must stop her from that.",
+    "r": "24:33",
+    "q_ar": "لأنه لا يتصور إكراهها إلا بهذه الحال، وأما إذا لم ترد تحصنا فإنها تكون بغيا، يجب على سيدها منعها من ذلك"
+   },
+   {
+    "b": "saadi",
+    "q": "This is only a prohibition of what they used to practice in the time of ignorance, a master forcing his slave woman into prostitution in order to take payment for that from her.",
+    "r": "24:33",
+    "q_ar": "وإنما هذا نهى لما كانوا يستعملونه في الجاهلية، من كون السيد يجبر أمته على البغاء، ليأخذ منها أجرة ذلك"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "And of this kind are His words, the Exalted: {{24:33|And do not compel your slave girls to prostitution, if they desire chastity}}.",
+    "r": "3:130",
+    "q_ar": "ومنه قوله تعالى: ولا تكرهوا فتياتكم على البغاء إن أردن تحصنا"
+   },
+   {
+    "b": "saadi",
+    "q": "So it is not fitting for you that your slave women be better than you and chaster in avoiding adultery, while you do that to them for the sake of the gains of this life.",
+    "r": "24:33",
+    "q_ar": "فلا يليق بكم أن تكون إماؤكم خيرا منكم، وأعف عن الزنا، وأنتم تفعلون بهن ذلك، لأجل عرض الحياة"
+   },
+   {
+    "b": "qurtubi",
+    "q": "Then Allah, after their compulsion, is Forgiving to them, Merciful to them. And Ibn Mas'ud, Jabir ibn 'Abdullah and Ibn Jubayr recited it \"Forgiving to them,\" adding \"to them.\"",
+    "r": "24:33",
+    "q_ar": "فإن الله من بعد إكراههن غفور لهن رحيم بهن. وقرأ ابن مسعود وجابر بن عبد الله وابن جبير لهن غفور بزيادة لهن"
+   },
+   {
+    "b": "saadi",
+    "q": "Then He called the one who did the forcing to repent.",
+    "r": "24:33",
+    "q_ar": "ثم دعا من جرى منه الإكراه إلى التوبة"
+   },
+   {
+    "b": "ibnkathir",
+    "q": "And when what is spoken comes in line with what usually happens, or about a particular incident, it has no implied meaning, as in His words",
+    "r": "4:101",
+    "q_ar": "والمنطوق إذا خرج مخرج الغالب أو على حادثة فلا مفهوم له، كقوله"
+   }
+  ],
+  "scale": {
+   "from": "If they desire chastity",
+   "to": "If she does not want chastity",
+   "k": "qayd"
+  },
+  "flag": "كان المتن يجزم بأن المغفرة للمكرَهة وحدها، والسعدي (أحد مصادر البطاقة) يجعلها دعوة للمكرِه إلى التوبة؛ عرضنا القولين منسوبين. موضوع الرق يحتاج حساسية في العرض."
+ },
+ {
+  "id": "rabaibukum-fi-hujurikum",
+  "group": "qayd",
+  "title": "{{4:23|your step-daughters under your guardianship}}: and if she wasn't raised in your home?",
+  "hook": "The ayah forbade a wife's daughter who is in your *hijr*, meaning raised in your home. Okay, and if she lived with her own family and not in your home?",
+  "verses": [
+   {
+    "ref": "4:23",
+    "quote": "وَرَبَائِبُكُمُ اللَّاتِي فِي حُجُورِكُمْ مِنْ نِسَائِكُمُ اللَّاتِي دَخَلْتُمْ بِهِنَّ فَإِنْ لَمْ تَكُونُوا دَخَلْتُمْ بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ"
+   }
+  ],
+  "body": "The ayah of forbidden women in Surah An-Nisa' lists the women a man is forbidden to marry. And among them: {{4:23|and your step-daughters under your guardianship [born] of your wives unto whom you have gone in}}. The *rabibah*, \"step-daughter,\" is your wife's daughter from a husband before you. And *fi hujurikum*, literally \"in your laps,\" which Saheeh International renders as \"under your guardianship,\" means the one raised in your care and your home.\n\nThe ayah has two restrictions. The first: {{4:23|unto whom you have gone in}}, meaning if he consummated the marriage with her mother. And this restriction does have an implied opposite meaning, and the ayah itself stated it outright: {{4:23|But if you have not gone in unto them, there is no sin upon you}}. That is, if he made the marriage contract with the mother and parted from her before consummation, her daughter is lawful for him.\n\nAnd the second restriction: {{4:23|under your guardianship}}. Does it mean that a step-daughter who wasn't raised in his home is lawful for him? Al-Sa'di says that the majority said: this restriction came in line with what usually happens and has no implied opposite meaning, so the step-daughter is forbidden even if she wasn't in his care. Because usually a wife's daughter lives with her mother in her husband's home. And Ibn 'Uthaymeen says the same: a restriction in line with custom and what usually happens. And al-Qurtubi says: the jurists agreed that the step-daughter is forbidden if he consummated the marriage with her mother, even if she wasn't in his care, and some of the early scholars and the Zahiris held an odd view and said she is forbidden only if she was in his care.\n\nOkay, so why was it mentioned if it doesn't change the ruling? Al-Sa'di mentions a benefit: it points to the wisdom behind forbidding her, that she was like a daughter, so it would be repugnant to make her lawful. That is, the restriction explains to you why, not when.\n\nAnd look at the big lesson: in a single ayah, there's a restriction that has an implied opposite meaning, which the ayah stated outright, and a restriction that doesn't. So how do you tell them apart? You don't tell them apart on your own. That's the work of the scholars who bring together the ayahs and the Sunnah and know the language of the Arabs. That's why we've given every example in this group with the words of the scholars of tafsir, not by our own reasoning.",
+  "do": [
+   "If you see a restriction in an ayah, ask: does it have an implied opposite meaning, or did it come in line with what usually happens? And go back to the people of knowledge for the answer"
+  ],
+  "src": [
+   {
+    "b": "saadi",
+    "q": "The majority said that His words {{4:23|under your guardianship}} are a restriction that came in line with what usually happens and has no implied meaning, for the step-daughter is forbidden even if she was not in his care.",
+    "r": "4:23",
+    "q_ar": "وقد قال الجمهور: إن قوله: اللاتي في حجوركم قيد خرج مخرج الغالب لا مفهوم له، فإن الربيبة تحرم ولو لم تكن في حجره"
+   },
+   {
+    "b": "saadi",
+    "q": "In it is a pointer to the wisdom in forbidding the step-daughter, and that she was like a daughter, so it would be repugnant to make her lawful.",
+    "r": "4:23",
+    "q_ar": "فيه التنبيه على الحكمة في تحريم الربيبة وأنها كانت بمنزلة البنت فمن المستقبح إباحتها"
+   },
+   {
+    "b": "uthaymeen",
+    "q": "For His words {{4:23|under your guardianship}} are a restriction in line with custom and what usually happens, and that is why the step-daughter is forbidden even if she was not in his care.",
+    "r": "3:130",
+    "q_ar": "فإن قوله: اللاتي في حجوركم قيد على وفق العادة والغالب، ولهذا تحرم الربيبة وإن لم تكن في حجره"
+   },
+   {
+    "b": "qurtubi",
+    "q": "The jurists agreed that the step-daughter is forbidden to her mother's husband if he consummated the marriage with the mother, even if the step-daughter was not in his care. Some of the early scholars and the Zahiris held an odd view and said: the step-daughter is not forbidden to him unless she is in the care of the man married to her mother.",
+    "r": "4:23",
+    "q_ar": "واتفق الفقهاء على أن الربيبة تحرم على زوج أمها إذا دخل بالأم، وإن لم تكن الربيبة في حجره. وشذ بعض المتقدمين وأهل الظاهر فقالوا: لا تحرم عليه الربيبة إلا أن تكون في حجر المتزوج بأمها"
+   }
+  ],
+  "scale": {
+   "from": "Under your guardianship",
+   "to": "A step-daughter not raised with you",
+   "k": "qayd"
+  },
+  "flag": "أضفنا القول المخالف بسطر واحد بنص القرطبي («وشذ بعض المتقدمين وأهل الظاهر»)، ولم نذكر الرواية عن علي رضي الله عنه لأن القرطبي ينقل عن ابن المنذر والطحاوي أنها لا تثبت. يقرر المراجع إبقاء السطر."
+ }
+]

@@ -1,0 +1,19 @@
+/* English edition: The Footsteps of Satan (src/wave7.js). */
+/* bars grow from the start side */
+html[dir=ltr] .kh-bar a, html[dir=ltr] .kh-mbar i{transform-origin:left}
+html[dir=ltr] .kh-stamp{transform:rotate(8deg)}
+@keyframes kh-stamp-en{from{transform:rotate(8deg) scale(2.2);opacity:0}}
+html[dir=ltr] .kh-stamp{animation-name:kh-stamp-en}
+/* the Arabic ayahs and their meaning */
+#extra .kh-v blockquote{text-align:right}
+#extra .kh-v .v-en{margin-top:6px}
+#extra .kh-qarn .x-v{display:inline-block}
+/* English runs longer: a little less line height where the Arabic needed it */
+#extra .kh-file dl a{grid-template-columns:6.4em 1fr auto}
+#extra .kh-file dd{line-height:1.5}
+#extra .kh-count-l{line-height:1.3}
+#extra .kh-count-l small{line-height:1.5}
+#extra .kh-card b, #extra .kh-step-in b{line-height:1.35}
+#extra .kh-card small, #extra .kh-step-in small, #extra .kh-v-d, #extra .kh-ilaj label, #extra .kh-qarn-r>*{line-height:1.55}
+#extra .kh-alan p, #extra .kh-mp, #extra .kh-mskip p{line-height:1.65}
+#extra .kh-mlist>div{grid-template-columns:8.5em 1fr 2.6em}

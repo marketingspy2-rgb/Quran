@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "ajul",
+  "t": "Why do I honk the second it turns green?",
+  "k": "Hasty (عجول)",
+  "s": [
+   {
+    "d": 5,
+    "c": "A red light, a line of stopped cars",
+    "sub": "An ordinary day, an ordinary road",
+    "on": [
+     "red",
+     "cars"
+    ]
+   },
+   {
+    "d": 4,
+    "c": "The light turns green…",
+    "on": [
+     "green",
+     "cars"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And that same second, a horn from the back of the line",
+    "big": "Beeeeep!",
+    "on": [
+     "green",
+     "cars",
+     "honk"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "There was nothing behind it… just hurry",
+    "sub": "No appointment, no emergency. Just standing still feels heavy",
+    "on": [
+     "green",
+     "cars",
+     "dim"
+    ]
+   },
+   {
+    "d": 6.5,
+    "c": "The Qur'an named it before you felt it",
+    "sub": "Surah Al-Anbiya', ayah 37",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "Haste is in how you were made",
+    "sub": "But you're not forced into it. Your nature explains why you rush; it doesn't excuse it",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "One word teaches you to pause",
+    "big": "{{49:6|investigate}}",
+    "sub": "Put one second between you and the act",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 7,
+    "c": "Same light, same line",
+    "sub": "One, two, three… the cars move, and you've lost nothing",
+    "on": [
+     "green",
+     "carsgo",
+     "count"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "21:37",
+     "q": "خُلِقَ الْإِنْسَانُ مِنْ عَجَلٍ"
+    },
+    {
+     "n": "17:11",
+     "q": "وَكَانَ الْإِنْسَانُ عَجُولًا"
+    }
+   ],
+   "say": "The haste is in you, and the pause is in your hands"
+  }
+ },
+ {
+  "id": "halu",
+  "t": "Why do I fall apart in hard times and clutch tight in good ones?",
+  "k": "Anxious (هلوع)",
+  "s": [
+   {
+    "d": 5,
+    "c": "The doctor said: results tomorrow",
+    "on": [
+     "phone"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And all night you turn over the possibilities",
+    "sub": "And check your phone every few minutes",
+    "on": [
+     "phone",
+     "clock",
+     "check"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "A few months later, a pay raise",
+    "on": [
+     "coins"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And now you count every riyal",
+    "sub": "Even a small charity needs thinking about",
+    "on": [
+     "coins",
+     "lock"
+    ]
+   },
+   {
+    "d": 6.5,
+    "c": "The Qur'an described both states in one word",
+    "sub": "Surah Al-Ma'arij, ayahs 19 to 21",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "A soul that comes loose in hardship and clenches in ease",
+    "sub": "Nature explains; it doesn't excuse",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Then came the exception",
+    "sub": "Constant prayer, a known share for giving, and belief in the Day of Judgment",
+    "big": "{{70:22|Except the observers of prayer}}",
+    "on": [
+     "dim",
+     "pillars"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "Today's step",
+    "sub": "When new income comes your way, set part of it aside for giving from day one",
+    "on": [
+     "coins",
+     "give"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "70:19",
+     "q": "إِنَّ الْإِنْسَانَ خُلِقَ هَلُوعًا"
+    },
+    {
+     "n": "70:22",
+     "q": "إِلَّا الْمُصَلِّينَ"
+    }
+   ],
+   "say": "Anxiety is in you; prayer and giving hold you steady"
+  }
+ },
+ {
+  "id": "kufur",
+  "t": "One comment makes you forget fifty",
+  "k": "Ungrateful (كنود)",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "You posted a photo in the family group",
+    "on": [
+     "photo"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And it got fifty lovely comments",
+    "on": [
+     "photo",
+     "good"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "And one comment…",
+    "on": [
+     "photo",
+     "good",
+     "bad"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "All day long you think about it",
+    "sub": "And the fifty? Not one of them on your mind",
+    "on": [
+     "photo",
+     "badbig"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Qur'an named it",
+    "sub": "Surah Al-'Adiyat, ayah 6",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The one who counts the misfortunes and forgets the blessings",
+    "sub": "That's how al-Hasan al-Basri defined *kanud*, as Ibn Kathir reports",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "And the cure: gratitude",
+    "big": "{{14:7|If you are grateful, I will surely increase you}}",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Today's step",
+    "sub": "Before you complain, count your day's blessings by name",
+    "on": [
+     "count"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "100:6",
+     "q": "إِنَّ الْإِنْسَانَ لِرَبِّهِ لَكَنُودٌ"
+    },
+    {
+     "n": "14:7",
+     "q": "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ"
+    }
+   ],
+   "say": "A blessing you count doesn't vanish from your sight"
+  }
+ },
+ {
+  "id": "yaus",
+  "t": "When you say: there's no good in me",
+  "k": "Despairing (يئوس)",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "The results came out, and you failed a subject",
+    "on": [
+     "paper"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "You went home and shut your bedroom door",
+    "on": [
+     "paper",
+     "door"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And texted your friend: there's no good in me",
+    "sub": "Only yesterday you were planning your major",
+    "on": [
+     "door",
+     "msg"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Qur'an described this moment",
+    "sub": "Surah Hud, ayah 9",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "*Ya'us* (يئوس): utterly despairing, sure the door has shut",
+    "sub": "One hard moment that the mind stretches over all the days to come",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "But the last word isn't despair's",
+    "big": "{{39:53|do not despair of the mercy of Allah}}",
+    "on": [
+     "dim",
+     "dawn"
+    ]
+   },
+   {
+    "d": 6.5,
+    "c": "A small step, today",
+    "sub": "A message to the teacher, or a revision timetable, and a prayer while thinking well of your Lord",
+    "on": [
+     "dawn",
+     "step"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "11:9",
+     "q": "إِنَّهُ لَيَئُوسٌ كَفُورٌ"
+    },
+    {
+     "n": "39:53",
+     "q": "لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ"
+    }
+   ],
+   "say": "Hard times don't last, and hope is a step you start today"
+  }
+ },
+ {
+  "id": "fakhur",
+  "t": "When joy climbs over people",
+  "k": "Exultant and boastful (فرح فخور)",
+  "s": [
+   {
+    "d": 5,
+    "c": "A tight year",
+    "on": [
+     "storm"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "Then things opened up, and a big sum came your way",
+    "on": [
+     "coins"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "And at the weekend hangout, all the talk was about you",
+    "sub": "The new car, the next trip, and a laugh at your cousin's car",
+    "on": [
+     "coins",
+     "talk"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Little by little, you were up on top",
+    "on": [
+     "podium"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Qur'an told the moment",
+    "sub": "Surah Hud, ayah 10",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "He says: the hard times have left me, and they won't be back",
+    "sub": "And forgets who brought him out of them",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "Except…",
+    "sub": "Patience in hardship, and good deeds in ease",
+    "big": "{{11:11|Except for those who are patient}}",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Today's step",
+    "sub": "Make your first words with any good news: alhamdulillah, praise be to Allah",
+    "on": [
+     "level"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "11:10",
+     "q": "إِنَّهُ لَفَرِحٌ فَخُورٌ"
+    },
+    {
+     "n": "11:11",
+     "q": "إِلَّا الَّذِينَ صَبَرُوا وَعَمِلُوا الصَّالِحَاتِ"
+    }
+   ],
+   "say": "Rejoice in your Lord's bounty, and don't climb over people"
+  }
+ },
+ {
+  "id": "shuh",
+  "t": "If you had treasuries that never ran out",
+  "k": "Stingy (قتور)",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "Your friend calls: I need three thousand",
+    "on": [
+     "call"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "The money's there, and you don't need it this month",
+    "on": [
+     "call",
+     "bal"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And still: let me see and get back to you",
+    "sub": "And you weigh every possible scenario",
+    "on": [
+     "bal",
+     "think"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "Imagine having treasuries that never shrink",
+    "on": [
+     "chests"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "The ayah says: you'd still hold back",
+    "sub": "{{17:100|out of fear of spending}}",
+    "on": [
+     "chests",
+     "lock"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Qur'an named it",
+    "sub": "Surah Al-Isra', ayah 100",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "And protection from it is a gift you ask for",
+    "big": "{{59:9|And whoever is protected from the stinginess of his soul}}",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Today's step",
+    "sub": "Call the feeling by its name: this is fear of poverty, and give while you feel it",
+    "on": [
+     "give"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "17:100",
+     "q": "وَكَانَ الْإِنْسَانُ قَتُورًا"
+    },
+    {
+     "n": "59:9",
+     "q": "وَمَنْ يُوقَ شُحَّ نَفْسِهِ فَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ"
+    }
+   ],
+   "say": "Fear of running out is nature; ask your Lord to protect you from it"
+  }
+ },
+ {
+  "id": "jadal",
+  "t": "Do you want the truth, or do you want to win?",
+  "k": "Argument (جدل)",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "An Eid gathering, and a debate about some news",
+    "on": [
+     "room",
+     "steam"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "You replied, he replied, and you replied again",
+    "on": [
+     "room",
+     "pong"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And the coffee went cold",
+    "sub": "And the whole room fell silent, watching",
+    "on": [
+     "room",
+     "pong"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And halfway through, you noticed",
+    "sub": "The topic no longer matters to you; what matters is having the last word",
+    "on": [
+     "room"
+    ]
+   },
+   {
+    "d": 6.5,
+    "c": "The Qur'an said it before you",
+    "sub": "Surah Al-Kahf, ayah 54",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Nothing argues more than man",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "And praiseworthy argument has a condition",
+    "big": "{{16:125|in a way that is best}}",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "A question before you reply",
+    "sub": "If what he says turns out right, will I accept it?",
+    "on": [
+     "room",
+     "calm"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "18:54",
+     "q": "وَكَانَ الْإِنْسَانُ أَكْثَرَ شَيْءٍ جَدَلًا"
+    },
+    {
+     "n": "16:125",
+     "q": "وَجَادِلْهُمْ بِالَّتِي هِيَ أَحْسَنُ"
+    }
+   ],
+   "say": "Debate is for the truth, not for the last word"
+  }
+ },
+ {
+  "id": "irad",
+  "t": "The turbulence prayer",
+  "k": "Prays, then forgets",
+  "s": [
+   {
+    "d": 5,
+    "c": "The plane shakes above the clouds",
+    "on": [
+     "clouds",
+     "plane",
+     "belt"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "O Lord, keep us safe",
+    "sub": "And I promise You I'll pray Fajr on time",
+    "on": [
+     "clouds",
+     "plane"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "And you landed safely",
+    "on": [
+     "land"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And the next day, Fajr was missed",
+    "on": [
+     "fajr"
+    ]
+   },
+   {
+    "d": 6.5,
+    "c": "The Qur'an described the scene",
+    "sub": "Surah Yunus, ayah 12",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "He went on as if he had never prayed",
+    "sub": "Ibn 'Ashur: his state changed, and he forgot his need and his desperation",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Today's step",
+    "sub": "The promise you made in the hard moment: write it down as soon as you arrive, and start on it the same day",
+    "on": [
+     "note"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "10:12",
+     "q": "فَلَمَّا كَشَفْنَا عَنْهُ ضُرَّهُ مَرَّ كَأَنْ لَمْ يَدْعُنَا إِلَىٰ ضُرٍّ مَسَّهُ"
+    }
+   ],
+   "say": "The One you called on above the clouds is with you on the ground too"
+  }
+ },
+ {
+  "id": "taswif",
+  "t": "I'll start after Ramadan",
+  "k": "Procrastination",
+  "s": [
+   {
+    "d": 6,
+    "c": "You've meant to for ages",
+    "sub": "To get organized, or memorize, or cut down on your phone",
+    "on": [
+     "cal"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And every time the date comes…",
+    "sub": "A new excuse turns up",
+    "on": [
+     "cal",
+     "cross"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "And you move the intention to another date",
+    "sub": "Feeling comfortable that you intend to",
+    "on": [
+     "next"
+    ]
+   },
+   {
+    "d": 6.5,
+    "c": "The Qur'an tells where this road ends",
+    "sub": "Surah Al-Munafiqun, ayah 10",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "A wish for more time, that never comes",
+    "sub": "Sa'id ibn Jubayr explained \"sinning ahead\" in two words: \"I'll repent later\"",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Today's step",
+    "sub": "The smallest step of what you're putting off, even five minutes",
+    "on": [
+     "today"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "63:10",
+     "q": "رَبِّ لَوْلَا أَخَّرْتَنِي إِلَىٰ أَجَلٍ قَرِيبٍ"
+    },
+    {
+     "n": "75:5",
+     "q": "بَلْ يُرِيدُ الْإِنْسَانُ لِيَفْجُرَ أَمَامَهُ"
+    }
+   ],
+   "say": "Today is truer than \"later\""
+  }
+ },
+ {
+  "id": "ajila",
+  "t": "A race you never signed up for",
+  "k": "Competition in increase (التكاثر)",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "Morning, before you get out of bed",
+    "on": [
+     "feed"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "The first three swipes",
+    "sub": "A new phone, a trip, a watch",
+    "on": [
+     "feed",
+     "cards"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Nothing happened to you…",
+    "sub": "But you got up feeling behind everyone",
+    "on": [
+     "race",
+     "arrows"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Qur'an named the race",
+    "sub": "Surah At-Takathur, ayah 1",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Not having more itself, but more compared with others",
+    "sub": "That's how Ibn 'Ashur explained *takathur*: competing in having more",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "Change the racetrack",
+    "big": "{{87:17|the Hereafter is better and more enduring}}",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Today's step",
+    "sub": "Put the phone away, and count specific blessings on your fingers",
+    "on": [
+     "mine"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "102:1",
+     "q": "أَلْهَاكُمُ التَّكَاثُرُ"
+    },
+    {
+     "n": "87:17",
+     "q": "وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ"
+    }
+   ],
+   "say": "The real race is with yourself, in doing good"
+  }
+ },
+ {
+  "id": "ghadab",
+  "t": "The reply that came out bigger than the remark",
+  "k": "Anger",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "A match with the guys, and you lost",
+    "on": [
+     "score"
+    ]
+   },
+   {
+    "d": 4.5,
+    "c": "And someone said, in front of everyone…",
+    "on": [
+     "score",
+     "small"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And you hit back with everything you'd been holding in",
+    "on": [
+     "small",
+     "huge"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "The scale tipped",
+    "sub": "Your reply was far bigger than his remark",
+    "on": [
+     "scale"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Qur'an set the scale",
+    "sub": "Surah Ash-Shura, ayah 40",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Justice: one like it, nothing more",
+    "sub": "And al-Sa'di says: going beyond is wrongdoing, and pardoning is generosity",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "And better still",
+    "big": "{{42:37|and when they are angry, they forgive}}",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Today's step",
+    "sub": "Before you hit send while angry, delete everything extra",
+    "on": [
+     "even"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "42:40",
+     "q": "وَجَزَاءُ سَيِّئَةٍ سَيِّئَةٌ مِثْلُهَا"
+    },
+    {
+     "n": "42:37",
+     "q": "وَإِذَا مَا غَضِبُوا هُمْ يَغْفِرُونَ"
+    }
+   ],
+   "say": "Replying in kind is justice, and pardoning is above it"
+  }
+ },
+ {
+  "id": "maadhir",
+  "t": "The traffic that makes me late every day",
+  "k": "Excuses (المعاذير)",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "A quarter of an hour late",
+    "on": [
+     "late"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And the line is ready",
+    "sub": "The traffic hasn't changed, and the time you leave hasn't changed",
+    "on": [
+     "late",
+     "excuse"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "But inside…",
+    "sub": "You know",
+    "on": [
+     "mirror"
+    ]
+   },
+   {
+    "d": 6.5,
+    "c": "The Qur'an said it",
+    "sub": "Surah Al-Qiyamah, ayahs 14 and 15",
+    "on": [
+     "dim",
+     "ayah"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Even if you brought every excuse",
+    "sub": "Man is a witness against himself",
+    "on": [
+     "dim",
+     "ayah",
+     "hot"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And the other road: owning up",
+    "sub": "The words of Adam and Eve (peace be upon them)",
+    "big": "{{7:23|Our Lord, we have wronged ourselves}}",
+    "on": [
+     "dim",
+     "breath"
+    ]
+   },
+   {
+    "d": 5.5,
+    "c": "Today's step",
+    "sub": "Your first words after a mistake: I got it wrong, and the reason after, if they need it",
+    "on": [
+     "own"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "75:14",
+     "q": "بَلِ الْإِنْسَانُ عَلَىٰ نَفْسِهِ بَصِيرَةٌ"
+    },
+    {
+     "n": "75:15",
+     "q": "وَلَوْ أَلْقَىٰ مَعَاذِيرَهُ"
+    },
+    {
+     "n": "7:23",
+     "q": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا"
+    }
+   ],
+   "say": "Owning up is lighter than a thousand excuses"
+  }
+ }
+]

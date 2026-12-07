@@ -52,17 +52,7 @@
     {"title": "The palm trunks", "refs": ["54:20|كأنهم أعجاز نخل منقعر", "69:7|كأنهم أعجاز نخل خاوية"], "note": "The same comparison with two descriptions. In Al-Qamar the picture is the moment of uprooting, and munqa'ir according to Ibn 'Ashur is the one whose inside has been hollowed out. And in Al-Haqqah the picture is after it's all over: empty trunks thrown down."},
     {"title": "Rescue once or twice?", "refs": ["7:72|فأنجيناه والذين معه برحمة منا", "11:58|نجينا هودا والذين آمنوا معه برحمة منا ونجيناهم من عذاب غليظ"], "note": "Al-A'raf mentioned the rescue once. And Surah Hud repeated the verb, and Ibn 'Ashur says the first is rescue from the punishment of this world and the second from the punishment of the Hereafter, and it is matched by 'Aad having a curse in this world and on the Day of Resurrection put together for them in the ayah after it."}
   ],
-  "sensitive": [
-    "The ayahs of Surah Al-Mu'minun from thirty-one to forty-one: the generation is not named. We mentioned both views ('Aad or Thamud) and attributed each view to the one who holds it, and classed the place as a mention, not a scene. Al-Tabari, al-Sa'di and Ibn 'Ashur hold that they are Thamud. It needs the reviewer's decision: does it stay in Hud's list or move to Salih's?",
-    "Iram of the pillars: we went with Iram being a name for the tribe or its ancestor (Ibn Kathir and Ibn 'Ashur), and we rejected the story of the golden city with the words of Ibn Kathir and Ibn 'Ashur. The view that it is a city is attributed by Ibn Kathir to some of the early generations (the salaf), and he said it is questionable; we didn't mention it to the reader.",
-    "We didn't mention any height or lifespan for 'Aad. Ibn 'Ashur said \"it is narrated that they were tall\" in the form that signals weakness, so we left it out.",
-    "The grave of Hud and the place of his rescue: the reports contradict each other (Hadramawt or Makkah) and Ibn 'Ashur did not confirm them, so we told the reader they are not established.",
-    "The speaker of the sentence that answers their joy at the cloud in Al-Ahqaf twenty-four: the Qur'an did not name him. We reported that al-Biqa'i considers it most likely to be Hud, and that Ibn 'Ashur allows it to be someone else, without deciding.",
-    "The rain being held back from 'Aad before the punishment: an inference by Ibn 'Ashur at Hud fifty-two and Al-Ahqaf twenty-four, not an explicit text. We attributed it to him. And we did not report the story of the delegation of 'Aad to Makkah.",
-    "The direction of the saba and dabur winds: we did not specify the directions because they are not mentioned in the library, and we were content with the text of the hadith and with Mujahid's view, in Ibn Kathir, that the wind of the Confederates was the saba.",
-    "Ibn 'Ashur's description of the landmarks and reservoirs as beneficial in themselves, and that the objection is to idle play and showing off, not to building: an interpretation of his in explaining the ayah, and al-Sa'di explained the elevations and the reservoirs more briefly. We mentioned both views.",
-    "The hadith numbers in the sources follow the well-known numbering (the hadith of the saba and the dabur is number 1035 in al-Bukhari and 900 in Muslim, as in Ibn Kathir)."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-A'raf 65 to 72, Hud 50 to 60, Ash-Shu'ara' 123 to 140, Fussilat 13 to 16, Al-Ahqaf 21 to 28, Adh-Dhariyat 41 and 42, Al-Qamar 18 to 21, Al-Haqqah 4 to 8, Al-Fajr 6 to 14, Al-Mu'minun 31",
     "Ibn 'Ashur, al-Tahrir wa al-Tanwir: Al-A'raf 59, 65, 69 and 72, Hud 50 to 60, Al-Mu'minun 31, Ash-Shu'ara' 123 to 131, Al-'Ankabut 38, Fussilat 13 to 16, Al-Ahqaf 21 to 26, Adh-Dhariyat 41, An-Najm 50, Al-Qamar 18 to 21, Al-Haqqah 6 to 8, Al-Fajr 6 to 14",
@@ -225,7 +215,7 @@ And he ended with a sentence that has no threat in it, only fear for them:
 
 [[26:135]]
 
-[[26:135|Indeed, I fear for you]]. He didn't say a punishment will come to you and you deserve it. He said I'm afraid for you. And al-Sa'di explains it on his tongue: "Out of my compassion for you and my goodness to you, I fear that a great punishment will come down on you." And this same sentence, in its very letters, is the last of his words in the ayah of Al-Ahqaf that we read at the start of the story. In other words, in both surahs, the last thing they hear from him is that he is afraid for them.
+[[26:135|Indeed, I fear for you]]. He didn't say a punishment will come to you and you deserve it. He said I'm afraid for you. And al-Sa'di explains it on his tongue: "Out of my compassion for you and my goodness to you, I fear that the punishment of a great day will come down on you." And this same sentence, in its very letters, is the last of his words in the ayah of Al-Ahqaf that we read at the start of the story. In other words, in both surahs, the last thing they hear from him is that he is afraid for them.
 
 Now listen to what they answered someone who tells them, I'm afraid for you:
 
@@ -313,7 +303,7 @@ And in Al-Ahqaf:
 
 Look at the difference and look at the likeness. In Al-A'raf their argument is their fathers: [[7:70|and leave what our fathers have worshipped]]. *Nadhar* means we leave. And in Al-Ahqaf their argument is the gods: [[46:22|to delude us away from our gods]]. *Ta'fikana*, "delude us away," means turn us aside and take us away. And both are two faces of the same attachment: this is what we found our families on and we won't leave it. And Hud answered both arguments with one sentence in Al-A'raf: [[7:71|Do you dispute with me concerning mere names you have named them, you and your fathers]]. In other words, these gods you defend are only names. You're the ones who named them, and there's nothing behind them.
 
-As for the end of the two ayahs, it's the same, letter for letter: [[46:22|Then bring us what you promise us, if you should be of the truthful]]. They asked for the punishment with their own tongues. In other words, if you're truthful, bring it. And al-Sa'di comments on this demand: "And this was their asking for a judgement against themselves." *Istiftah* is asking for a ruling and a decision. They asked for it, but on their own heads.
+As for the end of the two ayahs, it's the same, letter for letter: [[46:22|Then bring us what you promise us, if you should be of the truthful]]. They asked for the punishment with their own tongues. In other words, if you're truthful, bring it. And al-Sa'di comments on this demand in Al-A'raf: "And this was their asking for a judgement against themselves." *Istiftah* is asking for a ruling and a decision. They asked for it, but on their own heads.
 
 And Hud didn't tell them tomorrow or the day after. He said in Al-Ahqaf:
 
