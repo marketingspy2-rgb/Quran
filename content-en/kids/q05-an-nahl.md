@@ -19,8 +19,8 @@
     "Al-Tafsir al-Muyassar (An-Nahl 68 and 69): \"and your Lord inspired\"; that which they construct: \"and in the houses and roofs that people build\"; easy paths \"so you do not get lost coming back to them, however far\"; and the ayah is a strong sign of its Creator's power.",
     "Al-Sa'di (An-Nahl 68 and 69): the bee \"which Allah guided with this amazing guidance\"; its homes \"it put right by Allah's teaching it and guiding it\"; and honey \"has healing for people from many illnesses\".",
     "Ibn 'Ashur (An-Nahl 68 and 69): ya'rishun is \"the plural of 'arish (a trellis or raised shelter)\"; the fruits here are the flowers; honey gets sweeter in their bellies; it is called a drink because it is a liquid that is drunk; the ayah \"does not require that it is a healing for every illness\"; and the bee stings \"the animals it fears\".",
-    "Sahih al-Bukhari (5464): from Abu Hurayrah, from the Prophet ﷺ: \"Allah has not sent down any illness without sending down a cure for it.\"",
-    "Sahih al-Bukhari (5401): from 'A'ishah: \"The Prophet ﷺ used to love sweets and honey.\""
+    "Sahih al-Bukhari (5678): from Abu Hurayrah, from the Prophet ﷺ: \"Allah has not sent down any illness without sending down a cure for it.\"",
+    "Sahih al-Bukhari (5614): from 'A'ishah: \"The Prophet ﷺ used to love sweets and honey.\""
   ],
   "sensitive": [
     "«Inspired» (awha) we explained as inspiration, from Ibn Kathir, al-Muyassar and Ibn 'Ashur, and told the child plainly that it is not like the revelation that comes to prophets.",
