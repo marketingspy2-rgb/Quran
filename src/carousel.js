@@ -693,7 +693,9 @@ function status(P) {
   const s = document.createElement('p'); s.className = 'cr-status'; s.dataset.h = location.hash;
   // content/site.json «reviewed»: { "<route without #>": { "by": "<reviewer>", "d": "<date>" } }, filled only after a
   // scholar has reviewed that very screen (never a whole section from a sample)
-  const rv = typeof SITE_DATA !== 'undefined' && SITE_DATA && SITE_DATA.reviewed && SITE_DATA.reviewed[location.hash.slice(1)];
+  // a key ending in «*» covers every screen under it (abdullah's own decision for a whole section, e.g. «tadabbur*»)
+  const RV = typeof SITE_DATA !== 'undefined' && SITE_DATA && SITE_DATA.reviewed || {}, h0 = location.hash.slice(1);
+  const rv = RV[h0] || Object.entries(RV).filter(([k]) => k.endsWith('*') && h0.startsWith(k.slice(0, -1))).map(([, v]) => v)[0];
   if (rv && rv.by) s.classList.add('ok');
   s.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>${rv && rv.by ? esc0(STATUS.ok(rv.by, rv.d || '')) : STATUS.t} <a href="#method">${STATUS.a}</a></span>`;
   // a story: above its first line, under the cover; anything else: under the buttons below the title
