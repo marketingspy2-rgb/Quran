@@ -58,7 +58,7 @@ The first scene is at al-Hudaybiyah. The Prophet was coming from Madinah to Makk
 
 And the second scene is on the day of the conquest of Makkah. The Prophet stood up and said: "Allah held back the elephant from Makkah, and gave His Messenger and the believers power over it."
 
-And do you remember An-Nasr (The Help), which we read a few surahs ago? {{110:1|When the victory of Allah has come and the conquest}}. This is that very conquest. The army that came to tear down the House was held back. And the Prophet who was born in the Year of the Elephant entered Makkah as a conqueror.
+In Surah An-Nasr (The Help): {{110:1|When the victory of Allah has come and the conquest}}. And the conquest there is the conquest of Makkah itself. The army that came to tear down the House was held back. And the Prophet who was born in the Year of the Elephant entered Makkah as a conqueror.
 
 And it's as if, from An-Nasr on, we've read the Prophet's life backwards. An-Nasr came down near the end of his life. And we went back to the hard days of Makkah with Al-Kafirun (The Disbelievers) and Al-Kawthar (Abundance). And we've arrived here, at a story that happened in the year he was born.
 

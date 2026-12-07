@@ -52,7 +52,7 @@ You may have seen this yourself. Someone prays in a public place, or refuses som
 
 *Fakihin*, "jesting": al-Sa'di says, "pleased and delighted, and this is the very worst of self-delusion." They go back home in high spirits, laughing at what happened.
 
-And stop here. Remember Al-Inshiqaq (The Splitting Open)? {{84:13|Indeed, he had [once] been among his people in happiness}}. The same picture: he went back to his family happy, and forgot that there is a meeting.
+And stop here. In Al-Inshiqaq (The Splitting Open), the very next surah, the same picture is drawn of the one given his record behind his back: {{84:13|Indeed, he had [once] been among his people in happiness}}. In other words, he went back to his family happy, and forgot that there is a meeting.
 
 {{83:32-33|And when they saw them, they would say, "Indeed, those are truly lost. But they had not been sent as guardians over them}}.
 

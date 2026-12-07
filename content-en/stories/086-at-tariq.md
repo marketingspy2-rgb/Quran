@@ -32,7 +32,7 @@ Well, why does He tell you: look at what you were created from? Ibn Kathir says:
 
 {{86:8|Indeed, Allah, to return him [to life], is Able}}.
 
-And this is the goal. Ibn 'Uthaymeen says: "So the One who was able to create man from this ejected, lowly fluid is able to bring him back on the Day of Resurrection." Remember At-Tin (The Fig)? The same logic: the One who began you can bring you back.
+And this is the goal. Ibn 'Uthaymeen says: "So the One who was able to create man from this ejected, lowly fluid is able to bring him back on the Day of Resurrection." It is the same logic as the end of At-Tin (The Fig): {{95:7|So what yet causes you to deny the Recompense}}. In other words, the One who began you can bring you back.
 
 {{86:9-10|The Day when secrets will be put on trial. Then man will have no power or any helper}}.
 

@@ -32,7 +32,7 @@ Ibn 'Uthaymeen notices that this sentence is "emphasized with three emphasisers:
 
 And what does "the best of stature" (*ahsan taqwim*) mean? Al-Sa'di says: "complete in creation, well proportioned in limbs, upright in stature." In other words, you walk upright, and every limb is in its place. But Ibn 'Uthaymeen adds something else: "in the best of stature in shape and make, and in the best of stature in natural disposition and intention." In other words, it's not just that you look good. Even your heart was created knowing its Lord. And Ibn 'Ashur says that Allah created man "upon the upright natural disposition (*fitrah*), so that they would know that Islam is the *fitrah*."
 
-Remember Al-'Alaq? There you saw man as a piece of blood. And here you see him in the finest form. And it's the same human being.
+In the very next surah, Al-'Alaq, man is created from a clinging clot, a piece of blood. And here you see him in the finest form. And it's the same human being.
 
 {{95:5|Then We return him to the lowest of the low}}.
 
@@ -46,7 +46,7 @@ But Ibn Kathir favors the first view, and his argument is a lovely one. He says:
 
 {{95:6|Except for those who believe and do righteous deeds, for they will have a reward uninterrupted}}.
 
-Remember this sentence? You read it in Al-'Asr: {{103:3|Except for those who have believed and done righteous deeds}}. And Ibn Kathir himself links them, saying that the meaning of this ayah is like the meaning of Al-'Asr. Everyone is going down, except whoever believed and did good.
+This same sentence comes in Surah Al-'Asr: {{103:3|Except for those who have believed and done righteous deeds}}. And Ibn Kathir himself links them, saying that the meaning of this ayah is like the meaning of Al-'Asr. Everyone is going down, except whoever believed and did good.
 
 And *ghayr mamnun*, "uninterrupted," means, as al-Muyassar says: "not cut off and not reduced." A reward that never runs out.
 

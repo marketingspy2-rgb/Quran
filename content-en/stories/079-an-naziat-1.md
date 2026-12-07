@@ -58,7 +58,7 @@ Stop here, and look at the way it's said. Pharaoh, the greatest tyrant of men, w
 
 How do you apply it? If Allah ordered His prophet to speak to Pharaoh with such gentleness, then what about your brother, or your friend, or your child, when you want to advise them?
 
-And notice the two words: "purify" and "fear." Remember 'Abasa? {{80:3|perhaps he might be purified}}, and "while he fears." The blind man had fear of Allah, so he was closer to purification. And Pharaoh? Moses was offering him the very same thing.
+And notice the two words: "purify" and "fear." In the very next surah, 'Abasa (He Frowned), the same two words are used of a blind man who came to the Prophet ﷺ: {{80:3|perhaps he might be purified}}, and "while he fears." The blind man had fear of Allah, so he was closer to purification. And Pharaoh? Moses was offering him the very same thing.
 
 {{79:20-21|And he showed him the greatest sign But Pharaoh denied and disobeyed}}.
 
@@ -68,7 +68,7 @@ And notice the two words: "purify" and "fear." Remember 'Abasa? {{80:3|perhaps h
 
 "He turned his back, striving." Al-Sa'di says: "He exerted himself in fighting the truth and waging war on it." In other words, Pharaoh too was "striving." But striving away. The blind man in 'Abasa "came to you striving" toward the truth. And Pharaoh "turned his back, striving" against it.
 
-Then he gathered the people, and told the biggest lie: {{79:24|I am your most exalted lord}}. Ibn 'Uthaymeen says: "Meaning: no one is above me." Remember Surah Al-A'la (The Most High)? {{87:1|Exalt the name of your Lord, the Most High}}. The Arabic word is the same, *al-a'la*: the word you say in every prostration, Pharaoh claimed it for himself.
+Then he gathered the people, and told the biggest lie: {{79:24|I am your most exalted lord}}. Ibn 'Uthaymeen says: "Meaning: no one is above me." In Surah Al-A'la (The Most High): {{87:1|Exalt the name of your Lord, the Most High}}. The Arabic word is the same, *al-a'la*, and it is the word you say in every prostration: *Subhana Rabbiya al-A'la*. A description that belongs to Allah alone, and Pharaoh claimed it for himself.
 
 And Ibn 'Uthaymeen says that Pharaoh used to boast of the rivers flowing beneath him. And he says: "Allah, Mighty and Majestic, drowned him in the very water he used to boast of."
 

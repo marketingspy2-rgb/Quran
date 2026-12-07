@@ -14,7 +14,7 @@ This surah shows you the road. And it tells you from its very first line: be war
 
 The first word in Arabic is *la*, "no": *la uqsimu*, literally "No, I swear." It feels like a denial, as if He were saying: I do not swear. But Ibn 'Uthaymeen says that *la* here is "for opening... and is not a denial, because what is meant is to affirm the oath." In other words, it is a call to attention and a way of making the oath stronger. As if to say: pay attention, I am swearing.
 
-And "this city" is Makkah. Remember At-Tin (The Fig)? There He said: {{95:3|And [by] this secure city [Makkah]}}. Here He just said "this city," without "secure." Why? Al-Biqa'i answers: "He did not describe it with security, because that does not suit the context of hardship, unlike what is in At-Tin." In other words, this whole surah is about toil, so it didn't fit to mention safety here.
+And "this city" is Makkah. In Surah At-Tin (The Fig), Allah says of Makkah: {{95:3|And [by] this secure city [Makkah]}}. Here He just said "this city," without "secure." Why? Al-Biqa'i answers: "He did not describe it with security, because that does not suit the context of hardship, unlike what is in At-Tin." In other words, this whole surah is about toil, so it didn't fit to mention safety here.
 
 And al-Biqa'i says something lovely about Makkah: that it is the city "which those who head for it reach only with great hardship to themselves, and yet that only makes them love it more." In other words, you wear yourself out getting there, and the more tired you get, the more you love it.
 
@@ -34,7 +34,7 @@ And what is this oath about?
 
 *Kabad* means toil and hardship. Al-Muyassar says: "in strain and weariness from struggling with this world." And Ibn 'Uthaymeen says that man "suffers hardship in the affairs of this world: in seeking his provision, in tending his crops." You wake up early for work, you wear yourself out with your children, you get sick, you worry. That is *kabad*. And no one is spared it.
 
-And notice something: Ibn 'Uthaymeen says this sentence is "made firm with three means of emphasis": the oath, the *la-* (indeed), and *qad* (certainly). The same emphasis you saw in At-Tin: {{95:4|We have certainly created man in the best of stature}}. There He assured you that you are the finest of creations. And here He assures you that your life is toil.
+And notice something: Ibn 'Uthaymeen says this sentence is "made firm with three means of emphasis": the oath, the *la-* (indeed), and *qad* (certainly). You find the same emphasis in Surah At-Tin: {{95:4|We have certainly created man in the best of stature}}. There He assured you that you are the finest of creations. And here He assures you that your life is toil.
 
 So after all this toil, what does man do?
 
@@ -56,7 +56,7 @@ And then, instead of threatening him, He reminds him:
 
 Two eyes to see with. A tongue to speak with. And two lips: Ibn Kathir says, "he uses them to help him speak and eat food, and as a beauty for his face and his mouth." And al-Sa'di says: "These are the blessings of this world. Then He said, of the blessings of religion: And have shown him the two ways."
 
-A *najd* is a high road, a road that climbs. And Ibn Mas'ud says the two *najds*, "the two ways," are "good and evil." In other words, Allah showed you both roads. The same thing you saw in Ash-Shams: {{91:8|And inspired it [with discernment of] its wickedness and its righteousness}}.
+A *najd* is a high road, a road that climbs. And Ibn Mas'ud says the two *najds*, "the two ways," are "good and evil." In other words, Allah showed you both roads. The same meaning is in Surah Ash-Shams: {{91:8|And inspired it [with discernment of] its wickedness and its righteousness}}.
 
 {{90:11|But he has not broken through the difficult pass}}.
 
@@ -64,7 +64,7 @@ A *najd* is a high road, a road that climbs. And Ibn Mas'ud says the two *najds*
 
 {{90:12|And what can make you know what is [breaking through] the difficult pass}}.
 
-The same question you saw in Al-Qari'ah (The Striking Calamity) and Al-Qadr (The Night of Decree). Ibn 'Uthaymeen says it is "to build anticipation and to show its greatness." And then the answer comes, and it's a surprise. The difficult pass isn't a real mountain. The difficult pass is deeds:
+It is a question the Qur'an repeats, as in Al-Qari'ah (The Striking Calamity) and Al-Qadr (The Night of Decree). Ibn 'Uthaymeen says it is "to build anticipation and to show its greatness." And then the answer comes, and it's a surprise. The difficult pass isn't a real mountain. The difficult pass is deeds:
 
 {{90:13|It is the freeing of a slave}}.
 
@@ -80,7 +80,7 @@ An orphan from among your relatives. And al-Muyassar says that in him "the merit
 
 {{90:17|And then being among those who believed and advised one another to patience and advised one another to compassion}}.
 
-Remember Al-'Asr (Time)? {{103:3|and advised each other to truth and advised each other to patience}}. And here: {{90:17|advised one another to patience and advised one another to compassion}}. That is, you urge others to show mercy to people. Al-Sa'di explains *marhamah*, "compassion": "giving to those of them in need, and teaching those of them who do not know," and he says: "and that he loves for them what he loves for himself."
+In Surah Al-'Asr (Time): {{103:3|and advised each other to truth and advised each other to patience}}. And here: {{90:17|advised one another to patience and advised one another to compassion}}. That is, you urge others to show mercy to people. Al-Sa'di explains *marhamah*, "compassion": "giving to those of them in need, and teaching those of them who do not know," and he says: "and that he loves for them what he loves for himself."
 
 {{90:18-20|Those are the companions of the right. But they who disbelieved in Our signs - those are the companions of the left. Over them will be fire closed in}}.
 

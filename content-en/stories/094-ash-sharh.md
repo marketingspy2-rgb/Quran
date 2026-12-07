@@ -30,7 +30,7 @@ And here's a pause. Mujahid explains it as if Allah were saying: "I am not menti
 
 Think about it. Every day, five times, in every city that has a mosque, there is a mu'adhdhin, a caller to prayer, saying: I bear witness that Muhammad is the Messenger of Allah. And the earth turns, so the call to prayer never stops. And al-Sa'di says: "Allah is not mentioned without His Messenger being mentioned with Him." In the adhan (call to prayer), in the iqamah (the call that starts the prayer), in sermons, and in the tashahhud (the testimony of faith) that you yourself say in every prayer.
 
-Remember Surah Al-Kawthar? They called him *abtar*, "cut off," meaning nothing would remain of his name. And here is the answer: his name is raised high forever.
+In Surah Al-Kawthar you learn that his enemies called him *abtar*, "cut off," meaning nothing would remain of his name. And here is the answer: his name is raised high forever.
 
 And then, the two most famous ayahs (verses) in the surah:
 

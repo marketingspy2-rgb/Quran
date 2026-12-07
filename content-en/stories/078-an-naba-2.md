@@ -18,7 +18,7 @@ And Ibn 'Ashur notices how the surah moved you here. The last blessing was {{78:
 
 {{78:21-23|Indeed, Hell has been lying in wait For the transgressors, a place of return In which they will remain for ages [unending]}}.
 
-*Mirsad*, "lying in wait": Ibn Kathir says, "watching, made ready." In other words, it's waiting. And "for the transgressors" (*al-taghin*). Remember Pharaoh in An-Nazi'at (Those Who Pull Out): "Indeed, he has transgressed"? And {{79:37|So as for he who transgressed}}? The same word.
+*Mirsad*, "lying in wait": Ibn Kathir says, "watching, made ready." In other words, it's waiting. And "for the transgressors" (*al-taghin*). In Surah An-Nazi'at (Those Who Pull Out), the same word is used of Pharaoh: {{79:17|Indeed, he has transgressed}}, and then {{79:37|So as for he who transgressed}}. The same transgression, and here you see the place that is waiting for it.
 
 And *ahqab*, "ages": Ibn 'Ashur says a *huqb* is "a long time, around eighty years," and that the plural here is "a figure of speech for permanence without end."
 
@@ -30,7 +30,7 @@ And *ahqab*, "ages": Ibn 'Ashur says a *huqb* is "a long time, around eighty yea
 
 {{78:27|they were not expecting an account}}: al-Sa'di says, "they did not believe in the resurrection," "and so they neglected working for the Hereafter." In other words, the problem started with an idea. Whoever thinks there's no reckoning lives as if there's no one watching.
 
-And {{78:29|But all things We have enumerated in writing}}. Ibn 'Uthaymeen says it covers "what the servants do of words and deeds, and covers everything small and great." And al-Sa'di says: "So let them not think that anything of their deeds will be lost." Remember Al-Infitar (The Breaking Apart)? "Noble and recording." And remember Al-Mutaffifin (Those Who Give Short Measure)? "A register inscribed." Here they all come together.
+And {{78:29|But all things We have enumerated in writing}}. Ibn 'Uthaymeen says it covers "what the servants do of words and deeds, and covers everything small and great." And al-Sa'di says: "So let them not think that anything of their deeds will be lost." This idea runs through the surahs of this part of the Qur'an: in Al-Infitar (The Breaking Apart) the angels are "noble and recording," and in Al-Mutaffifin (Those Who Give Short Measure) there is "a register inscribed." Here they all come together in one sentence.
 
 And {{78:30|never will We increase you except in torment}}: al-Sa'di says, "This ayah is the severest of the ayahs about the severity of the punishment of the people of the Fire."
 
@@ -62,7 +62,7 @@ Think about it like this. Someone built you a well-made house, furnished it, and
 
 {{78:40|Indeed, We have warned you of a near punishment on the Day when a man will observe what his hands have put forth and the disbeliever will say, "Oh, I wish that I were dust}}.
 
-"Near": al-Sa'di says, "And everything that is coming is near." Remember An-Nazi'at? {{79:46|an afternoon or a morning thereof}}.
+"Near": al-Sa'di says, "And everything that is coming is near." You find the same feeling at the end of Surah An-Nazi'at: on the Day people see the Resurrection, it is as if they had lived only {{79:46|an afternoon or a morning thereof}}.
 
 And {{78:40|Oh, I wish that I were dust}}. Ibn 'Uthaymeen says it can carry three meanings: "I wish I had not been created," "or I wish I had not been resurrected," or that "when he sees the animals, which Allah judges between and then says to them: Be dust, and they become dust, he wishes he were like the animals." And Ibn Kathir says that Allah settles scores between the animals, "so much so that He settles the score for the hornless sheep against the horned one." Remember At-Takwir (The Wrapping)? {{81:5|And when the wild beasts are gathered}}. This is it.
 
@@ -70,7 +70,7 @@ And Ibn 'Ashur notices something painful: they used to say {{37:16|When we have 
 
 Now look at the start of the surah and its end. It began with people {{78:1|asking one another}}, whispering and disagreeing. And it ended with "a man" standing alone, {{78:40|a man will observe what his hands have put forth}}. In other words, no gathering, no argument. Just you, and your deeds. And Ibn 'Ashur says that this last ayah "gathers up what came in the surah about the states of the two groups," and he calls this ending "an artful close" (*bara'at maqta'*).
 
-And here our journey through Juz' 'Amma ends. We began it from the last surah, An-Nas (Mankind), with you seeking refuge "in the Lord of mankind" from the whisperer. And we've ended it with the first surah of this part of the Qur'an, with you looking at your own hands: what have I put forth? And between the two beginnings, you heard a blind man "striving," and Pharaoh "striving," and every human being, {{79:35|The Day when man will remember that for which he strove}}. And now it's your turn.
+And here Juz' 'Amma ends. If you've been walking through it with us from its end, you began with the last surah, An-Nas (Mankind), with you seeking refuge "in the Lord of mankind" from the whisperer. And we've ended it with the first surah of this part of the Qur'an, with you looking at your own hands: what have I put forth? And between the two beginnings, you heard a blind man "striving," and Pharaoh "striving," and every human being, {{79:35|The Day when man will remember that for which he strove}}. And now it's your turn.
 
 But before you close this: the ayah says {{78:39|so he who wills may take to his Lord a [way of] return}}. If you wanted to begin your *ma'ab* today, with one small deed that you'll return to on the Day of Resurrection, what would it be?
 
