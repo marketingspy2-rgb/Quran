@@ -1,0 +1,13 @@
+/* English edition: Not Alike (src/sawa.js). The words compared stay Arabic (lang=ar). */
+/* the grades heading: its line goes under it, as in the Arabic */
+#extra .sw-grades .x-h2{flex-wrap:wrap;row-gap:2px}
+#extra .sw-grades .x-h2 small{flex-basis:100%;margin-inline-start:0}
+/* the swap button: one line of text with the two Arabic words inside it */
+#extra .sw-try>span{display:inline;text-align:center;line-height:1.6}
+#extra .sw-try [lang=ar], #extra .x-fb [lang=ar], #extra .sw-intro [lang=ar]{font-family:var(--display);font-weight:800;color:var(--x)}
+#extra .sw-intro [lang=ar]{font-weight:700}
+/* English lines run longer than the Arabic */
+#extra .sw-start-a b, #extra .sw-card-t{line-height:1.35}
+#extra .sw-card small, #extra .sw-vs-w p{line-height:1.6}
+#extra .sw-grades-row span{line-height:1.3}
+#extra .sw-why p, #extra .sw-tard p{line-height:1.7}

@@ -7,7 +7,10 @@
 // The two opening entries (group fahm) have none of these. Occurrence counts are left out on purpose: the corpus lemmas
 // mix senses (حميم the friend and the hot water, أيد the noun and the verb), so a typed or a counted number would mislead.
 // Drawn by the second-wave engine (scripts/extra.mjs, src/extra.js) with its own home and screens in src/sawa.js.
-// Arabic only: the English build leaves the section out until it is translated.
+// The English edition (QISAS_LANG=en, set by the build after imports, so read at call time) gets its labels from
+// the English tables below and its prose from content-en/extra/sawa.json; the words compared (words[].w, swap.w/to,
+// verses[].w) stay Arabic, taken from the Arabic file. Until content-en/extra/sawa.json exists the English build
+// leaves the section out.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -29,18 +32,57 @@ const G = [
   ['quwwa', 'القوة والغلبة', 300, 'قوة وبطش، عز وسلطان، كبير وعظيم'],
   ['siyagh', 'صيغتان من كلمة وحدة', 110, 'استطاع واسطاع، أنجى ونجّى، شاهد وشهيد'],
 ];
+const EN = () => process.env.QISAS_LANG === 'en';
+// English: [title, line]; the Arabic words in a line stay Arabic, a left-to-right mark after each one keeps the
+// list in order inside the English line.
+const G_EN = {
+  fahm: ['Before you start', 'Does the Qur\'an have two words with exactly the same meaning?'],
+  allah: ['Allah and His acts', 'خلق and جعل, أنزل and نزّل, شاء and أراد'],
+  zaman: ['Time', 'سنة and عام, دهر and عصر, حين and وقت'],
+  nas: ['People and family', 'أب and والد, امرأة and زوج, إخوة and إخوان'],
+  jasad: ['Body and soul', 'قلب and فؤاد, نفس and روح, عين and بصر'],
+  haraka: ['Movement and deeds', 'جاء and أتى, رأى and نظر, رجع and عاد'],
+  kalam: ['Speech and knowledge', 'قال and تكلّم, علم and عرف, نبأ and خبر'],
+  mashair: ['Feelings', 'خوف and خشية, حزن and بث, حب and ود'],
+  ibada: ['Faith and worship', 'إسلام and إيمان, حمد and شكر, توبة and إنابة'],
+  dhunub: ['Sins and going astray', 'ذنب and إثم, كفر and شرك, مكر and كيد'],
+  akhira: ['The Hereafter and reward', 'بعث and حشر, جنة and فردوس, ثواب and أجر'],
+  kawn: ['The universe and nature', 'ريح and رياح, مطر and غيث, بحر and يمّ'],
+  ashya: ['Homes and things', 'بيت and دار, قصر and صرح, كأس and كوب'],
+  hal: ['Hardship and need', 'فقير and مسكين, مرض and سقم, ضر and بأساء'],
+  quwwa: ['Strength and might', 'قوة and بطش, عز and سلطان, كبير and عظيم'],
+  siyagh: ['Two forms of one word', 'استطاع and اسطاع, أنجى and نجّى, شاهد and شهيد'],
+};
+const ltr = t => t.replace(/([\u0600-\u06FF])(?=[ ,])/g, '$1\u200E');
+const GE = G.map(([k, t, h, line]) => [k, G_EN[k][0], h, ltr(G_EN[k][1])]);
 export const SAWA = [
-  { id: 'sawa', t: 'ليست سواء', s: 'كلمات نحسبها بمعنى واحد، والقرآن يفرّق بينها', art: 96, hue: 170, unit: 'فرق', groups: G, arOnly: true },
+  { id: 'sawa', get t() { return EN() ? 'Not Alike' : 'ليست سواء'; }, get s() { return EN() ? 'Words we take as one meaning, and the Qur\'an keeps apart' : 'كلمات نحسبها بمعنى واحد، والقرآن يفرّق بينها'; },
+    art: 96, hue: 170, get unit() { return EN() ? 'difference' : 'فرق'; }, get groups() { return EN() ? GE : G; }, arOnly: true },
 ];
 export const KEEP_SAWA = { sawa: ['words', 'swap', 'tard', 'daraja', 'rel', 'kalimat'] };
 const DARAJA = { qawi: 'فرق قوي', mashhur: 'فرق مشهور', khilaf: 'فيه خلاف' };
+const DARAJA_EN = { qawi: 'Strong difference', mashhur: 'Well-known difference', khilaf: 'Debated' };
 const TASH = /[ً-ْٰ]/;
-const latin = t => /[A-Za-z]/.test(t);
-const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= b;
+const latin = t => !EN() && /[A-Za-z]/.test(t);
+// English runs longer than Arabic: its length limits are about 1.75 times the Arabic ones.
+const len = (v, a, b) => { const r = EN() ? 1.75 : 1; return typeof v === 'string' && v.trim().length >= a && v.trim().length <= Math.round(b * r); };
+// The Arabic entries by id (English edition: the words compared are taken from them).
+let AR_BY_ID;
+const arById = () => AR_BY_ID ||= new Map(JSON.parse(fs.readFileSync(new URL('../content/extra/sawa.json', import.meta.url), 'utf8')).map(e => [e.id, e]));
 
 export function checkSawa(id, e, q, all, err, parseRef) {
   if (id !== 'sawa') return {};
   const x = {};
+  if (EN() && e.group !== 'fahm') {
+    // the words compared are Arabic in every edition: whatever the translation holds, they come from the Arabic file
+    const a = arById().get(e.id);
+    if (!a || (a.words || []).length !== (e.words || []).length || !a.swap !== !e.swap) err(`${e.id}: not the same words and swap as the Arabic entry`);
+    else {
+      e.words.forEach((w, k) => { w.w = a.words[k].w; });
+      if (e.swap) { e.swap.w = a.swap.w; e.swap.to = a.swap.to; }
+      (e.verses || []).forEach((v, k) => { const av = (a.verses || [])[k]; if (av && av.ref === v.ref && av.w) v.w = av.w; });
+    }
+  }
   if (e.group === 'fahm') {
     for (const k of ['words', 'swap', 'tard', 'daraja']) if (e[k] !== undefined) err(`${e.id}: an opening entry has no ${k}`);
     return x;
@@ -77,5 +119,5 @@ export function finishSawa(root, sec, out, err) {
     if (x.daraja) stats[x.daraja]++;
     if (x.swap) stats.swap++;
   }
-  return { extra: { stats, daraja: DARAJA } };
+  return { extra: { stats, daraja: EN() ? DARAJA_EN : DARAJA } };
 }
