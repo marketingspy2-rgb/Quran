@@ -178,7 +178,7 @@ This is the sentence the whole of Al-Hashr was proving. Remember? Al-Biqa'i said
 
 "Cannot be resisted" (*la yumana'*). The word again. Banu al-Nadir thought their fortresses were *mani'atuhum*, would "protect them" and hold Allah back. And Allah is saying: I am the One whom nothing can hold back.
 
-So, since we're reading in reverse order, we saw the proof before the promise. We saw in Al-Hashr how Allah overcame, and then we reached the ayah that says: {{58:21|Allah has written, "I will surely overcome, I and My messengers."}}
+So if you're reading with us in reverse order, from the end of the Qur'an, you saw the proof before the promise: Surah Al-Hashr tells how Allah overcame, and then we reached the ayah that says: {{58:21|Allah has written, "I will surely overcome, I and My messengers."}}
 
 ## The hardest test
 
