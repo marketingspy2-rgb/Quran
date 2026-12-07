@@ -110,7 +110,7 @@ Meanwhile Moses is away. Forty nights.
 
 Gold. They shaped it into a calf. And it made a sound.
 
-Al-Sa'di explains: "The Samiri fashioned it." Do you remember Surah Ta-Ha? The full story is there.
+Al-Sa'di explains: "The Samiri fashioned it." The full story is in Surah Ta-Ha.
 
 {{7:148|Did they not see that it could neither speak to them nor guide them to a way}}.
 

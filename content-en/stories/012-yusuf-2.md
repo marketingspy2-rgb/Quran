@@ -140,7 +140,7 @@ In other words, on al-Sa'di's words: the proof was the light of faith and knowle
 
 {{12:24|And thus [it was] that We should avert from him evil and immorality. Indeed, he was of Our chosen servants}}.
 
-And remember Al-Hijr? Iblees said: {{15:39-40|and I will mislead them all. Except, among them, Your chosen servants}}. And Joseph is one of the {{12:24|chosen servants}}. Satan himself admitted he had no power over them.
+And in Surah Al-Hijr, Iblees said: {{15:39-40|and I will mislead them all. Except, among them, Your chosen servants}}. And Joseph is one of the {{12:24|chosen servants}}. Satan himself admitted he had no power over them.
 
 ## The shirt
 

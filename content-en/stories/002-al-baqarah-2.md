@@ -62,7 +62,7 @@ In other words, Adam wasn't raised above them by his strength. Or by his looks. 
 
 {{2:34|And [mention] when We said to the angels, "Prostrate before Adam"; so they prostrated, except for Iblees. He refused and was arrogant and became of the disbelievers}}.
 
-Remember Al-A'raf (The Heights)? There the story came with more details. Iblees said: {{7:12|I am better than him}}. And here it's three phrases: {{2:34|He refused and was arrogant and became of the disbelievers}}.
+In Surah Al-A'raf (The Heights) the story comes with more details. Iblees said: {{7:12|I am better than him}}. And here it's three phrases: {{2:34|He refused and was arrogant and became of the disbelievers}}.
 
 And al-Sa'di mentions: "And the arrogance was the result of the disbelief he was hiding within." In other words, the arrogance had been buried in his heart before. The command to prostrate only uncovered it.
 

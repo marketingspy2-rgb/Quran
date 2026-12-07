@@ -204,7 +204,7 @@ Even the Qur'an didn't come down all at once. And it's the same for you. Don't r
 
 {{17:109|And they fall upon their faces weeping, and the Qur'an increases them in humble submission}}.
 
-Remember in Maryam? {{19:58|When the verses of the Most Merciful were recited to them, they fell in prostration and weeping}}. And the same picture here.
+In Surah Maryam: {{19:58|When the verses of the Most Merciful were recited to them, they fell in prostration and weeping}}. And the same picture here.
 
 And al-Sa'di says: "And these are like those of the believers among the People of the Book whom Allah favored, such as 'Abd Allah ibn Salam."
 

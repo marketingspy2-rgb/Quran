@@ -58,7 +58,7 @@ You used to swear that you would never pass from this world to the Hereafter. No
 
 You were living in the very places where the nations before you were destroyed. And you saw their remains. And you didn't take the lesson.
 
-And do you remember Al-Hijr (The Rocky Tract)? The homes of Lot's people, {{15:76|on an established road}}. And the companions of al-Hijr in their rock houses. These are the dwellings.
+And in Surah Al-Hijr (The Rocky Tract), the homes of Lot's people, {{15:76|on an established road}}. And the companions of al-Hijr in their rock houses. These are the dwellings.
 
 ## A plan to do away with the mountains
 

@@ -68,7 +68,7 @@ A blunt question. If a great disaster came upon you, would you call on the idols
 
 In a time of hardship, you forget your idols. And you raise your hands to Allah. And al-Sa'di says: "You forget them because you know that they have no power to harm you or benefit you."
 
-And do you remember Surah Yunus (Jonah)? The people on the ship, when the storm wind and the waves came at them, were {{10:22|supplicating Allah, sincere to Him in religion}}. The same natural instinct (*fitrah*).
+And in Surah Yunus (Jonah), the people on the ship, when the storm wind and the waves came at them, were {{10:22|supplicating Allah, sincere to Him in religion}}. The same natural instinct (*fitrah*).
 
 ## We opened to them the doors of every thing
 

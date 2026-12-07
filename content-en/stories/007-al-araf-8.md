@@ -116,7 +116,7 @@ Your wife, or your husband, or your children, or your friends. Nobody is perfect
 
 In other words, if you feel anger, or a whispering, say: *a'udhu billahi min al-shaytan al-rajim* (I seek refuge in Allah from Satan, the accursed).
 
-And do you remember Al-Anfal? Al-Biqa'i said that the dispute over the spoils was "a question of dispute, from which one should seek refuge in Allah, as the end of Al-A'raf pointed out." This is that ayah.
+And about Al-Anfal, the very next surah, al-Biqa'i said that the dispute over the spoils was "a question of dispute, from which one should seek refuge in Allah, as the end of Al-A'raf pointed out." This is that ayah.
 
 {{7:201|Indeed, those who fear Allah - when an impulse touches them from Satan, they remember [Him] and at once they have insight}}.
 

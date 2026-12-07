@@ -14,7 +14,7 @@ Now comes the last prophet before Moses (Musa, peace be upon him) in this series
 
 The same words. But Shu'ayb (peace be upon him) added something: {{7:85|So fulfill the measure and weight and do not deprive people of their due}}.
 
-His people used to cheat when they sold. They gave short measure. Do you remember Surah Al-Mutaffifin in Juz' 'Amma (the last thirtieth of the Qur'an)? {{83:1|Woe to those who give less [than due]}}. The same disease.
+His people used to cheat when they sold. They gave short measure. In Surah Al-Mutaffifin in Juz' 'Amma (the last thirtieth of the Qur'an): {{83:1|Woe to those who give less [than due]}}. The same disease.
 
 {{7:85|and cause not corruption upon the earth after its reformation. That is better for you, if you should be believers}}.
 

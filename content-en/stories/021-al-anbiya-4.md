@@ -210,7 +210,7 @@ Mary (Maryam). The only woman the surah gives a whole passage of her own, in the
 
 And al-Sa'di says that she "guarded it from what is forbidden and from coming near it."
 
-Do you remember in Surah Al-Mu'minun: {{23:5|And they who guard their private parts}}? And in Surah An-Nur (The Light), all the rulings about chastity? Here is Mary, the highest example.
+In Surah Al-Mu'minun: {{23:5|And they who guard their private parts}}. And in Surah An-Nur (The Light), all the rulings about chastity? Here is Mary, the highest example.
 
 {{21:91|and We made her and her son a sign for the worlds}}. A child without a father. And al-Sa'di says: "people speak of it generation after generation."
 

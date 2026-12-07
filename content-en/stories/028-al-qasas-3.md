@@ -30,7 +30,7 @@ So where did you get all these details from?
 
 Al-Sa'di explains: whoever tells a story this precisely has either witnessed it or learned it from someone. And the Prophet ﷺ did neither, and his people knew it. Al-Sa'di says: "So the second matter is settled: that this came to you from Allah, by His revelation and His sending."
 
-And remember in Al-'Ankabut (The Spider)? {{29:48|And you did not recite before it any scripture, nor did you inscribe one with your right hand}}. The same argument.
+And in Surah Al-'Ankabut (The Spider): {{29:48|And you did not recite before it any scripture, nor did you inscribe one with your right hand}}. The same argument.
 
 {{28:46|but [were sent] as a mercy from your Lord to warn a people to whom no warner had come before you}}. Meaning the Arabs.
 
@@ -190,7 +190,7 @@ What happens? The leaders, the ones who used to call people to shirk (associatin
 
 The meaning: we went astray, and we led them astray. But we have nothing to do with them.
 
-Remember in Al-'Ankabut? {{29:25|Then on the Day of Resurrection you will deny one another}}. The same scene.
+In Surah Al-'Ankabut: {{29:25|Then on the Day of Resurrection you will deny one another}}. The same scene.
 
 {{28:64|And it will be said, "Invoke your 'partners' " and they will invoke them; but they will not respond to them}}.
 

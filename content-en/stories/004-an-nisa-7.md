@@ -92,7 +92,7 @@ And the reply:
 
 In other words, Jesus (Isa, peace be upon him) was never killed, and never crucified at all. The one they crucified was someone else, whom Allah made to look like him to them. And Allah raised Jesus up to Himself, alive.
 
-Remember Al-Ma'idah (The Table Spread)? Jesus (peace be upon him) says there: {{5:117|but when You took me up, You were the Observer over them}}. And here is the explanation: Allah raised him up.
+In Surah Al-Ma'idah (The Table Spread), Jesus (peace be upon him) says: {{5:117|but when You took me up, You were the Observer over them}}. And here is the explanation: Allah raised him up.
 
 {{4:159|And there is none from the People of the Scripture but that he will surely believe in Jesus before his death}}.
 

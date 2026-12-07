@@ -64,7 +64,7 @@ The same rain. It falls on good soil, and crops come up. And it falls on salty, 
 
 Al-Sa'di mentions: "And this is an example of hearts when revelation comes down upon them." The good heart accepts it. And the bad heart? "It is like rain that passes over salt flats, sand and rocks."
 
-And do you remember Surah Ar-Ra'd? The water and the foam. And the valleys each take according to their size. The same idea: the Qur'an is one, and hearts differ.
+And in Surah Ar-Ra'd there is the parable of the water and the foam. And the valleys each take according to their size. The same idea: the Qur'an is one, and hearts differ.
 
 Now the surah is going to tell you stories. And in every story you'll see: a good heart, a bad heart, and the same message.
 
@@ -110,7 +110,7 @@ Look at how calm he is. They told him: you're astray. And he didn't say: no, you
 
 {{7:64|But they denied him, so We saved him and those who were with him in the ship. And We drowned those who denied Our signs. Indeed, they were a blind people}}.
 
-And do you remember Surah Hud? There the story of Noah is told in full, with the ship, the flood and his son. Here it's short. Because here the surah wants to show you the whole picture: one prophet after another.
+And in Surah Hud the story of Noah is told in full, with the ship, the flood and his son. Here it's short. Because here the surah wants to show you the whole picture: one prophet after another.
 
 ## Hud: in foolishness
 

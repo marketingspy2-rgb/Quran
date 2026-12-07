@@ -197,7 +197,7 @@ Al-Sa'di explains: "You are not able to do that, and it is not within your power
 
 And this is a comfort for every father and mother. For everyone who calls others to Allah. Your job is to call, to advise, to raise. But faith can't be imposed.
 
-Remember Surah Hud? Noah (Nuh) said: {{11:28|should we force it upon you while you are averse to it}}.
+In Surah Hud, Noah (Nuh) said: {{11:28|should we force it upon you while you are averse to it}}.
 
 ## Observe
 
@@ -265,7 +265,7 @@ And at the beginning: {{10:2|Have the people been amazed that We revealed [revel
 
 In other words: don't be amazed. This is the truth. Follow it.
 
-And remember Surah Hud? It begins straight after Yunus: {{11:1|a Book whose verses are perfected}}. And we said that al-Biqa'i links it to the end of Yunus.
+And Surah Hud comes straight after Yunus: {{11:1|a Book whose verses are perfected}}. And we said that al-Biqa'i links it to the end of Yunus.
 
 ## Before it: Surah At-Tawbah
 

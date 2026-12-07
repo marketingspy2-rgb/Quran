@@ -90,7 +90,7 @@ This is the one who leaves guidance after he has known it.
 
 {{6:74|And [mention, O Muhammad], when Abraham said to his father Azar, "Do you take idols as deities? Indeed, I see you and your people to be in manifest error}}.
 
-Do you remember Surah Maryam (Mary)? "O my father." There, Abraham (peace be upon him) spoke to his father gently. And here the words are plain: {{6:74|in manifest error}}.
+In Surah Maryam (Mary): "O my father." There, Abraham (peace be upon him) spoke to his father gently. And here the words are plain: {{6:74|in manifest error}}.
 
 {{6:75|And thus did We show Abraham the realm of the heavens and the earth that he would be among the certain [in faith]}}.
 

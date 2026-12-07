@@ -214,7 +214,7 @@ But notice: {{17:18|what We will to whom We intend}}. In other words, even the o
 
 Three conditions: he desires it, he strives for it, and he is a believer.
 
-And {{17:19|ever appreciated}}, *mashkura*. Remember Noah, {{17:3|a grateful servant}}, *'abdan shakura*? The same root. Allah appreciates His servant.
+And {{17:19|ever appreciated}}, *mashkura*. Earlier in this surah Noah is called {{17:3|a grateful servant}}, *'abdan shakura*. The same root. Allah appreciates His servant.
 
 {{17:20|To each [category] We extend - to these and to those - from the gift of your Lord. And never has the gift of your Lord been restricted}}.
 

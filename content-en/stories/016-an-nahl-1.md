@@ -26,7 +26,7 @@ And al-Sa'di says: "For it is coming, and whatever is coming is near."
 
 And the disbelievers used to say to the Prophet ﷺ mockingly: if there's a punishment, bring it now. So the ayah replies: don't be impatient. It's coming. It's only a matter of time.
 
-And remember in Al-Isra': {{17:11|and man is ever hasty}}? The same nature. Man wants everything now, even the thing that harms him.
+And in Surah Al-Isra': {{17:11|and man is ever hasty}}. The same nature. Man wants everything now, even the thing that harms him.
 
 ## The whole message in one sentence
 

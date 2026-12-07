@@ -125,13 +125,13 @@ Al-Sa'di mentions three proofs:
 
 {{10:71|And recite to them the news of Noah, when he said to his people, "O my people, if my residence and my reminding of the signs of Allah has become burdensome upon you - then I have relied upon Allah}}.
 
-Remember Surah Hud? The story of Noah (Nuh) was told in detail there. The ship, the son, the Flood. Here it is short. But it has something new. The challenge:
+In Surah Hud, the next one in the mushaf, the story of Noah (Nuh) is told in detail. The ship, the son, the Flood. Here it is short. But it has something new. The challenge:
 
 {{10:71|So resolve upon your plan and [call upon] your associates. Then let not your plan be obscure to you. Then carry it out upon me and do not give me respite}}.
 
 In other words: gather, all of you. You and your idols. And plan it out clearly. And do to me whatever you want. And don't give me any delay.
 
-And remember Surah Hud? Hud said the same thing: {{11:55|So plot against me all together; then do not give me respite}}.
+And in Surah Hud, Hud said the same thing: {{11:55|So plot against me all together; then do not give me respite}}.
 
 Al-Sa'di says this stand is "a decisive proof and a tremendous sign of the truth of his message." Why? "Since he was alone, with no clan to protect him and no soldiers to shelter him."
 
@@ -202,11 +202,11 @@ Al-Sa'di explains: "And so it is with every corrupter who does a deed, devises a
 
 And the opposite: "As for those who set things right, whose aim in their deeds is the Face of Allah, exalted is He," he says: "Allah sets their deeds right, raises them and makes them grow, always."
 
-Remember Surah Ar-Ra'd (The Thunder)? Like the foam. {{13:17|As for the foam, it vanishes, [being] cast off}}. And now: {{10:81|Indeed, Allah will expose its worthlessness}}.
+In Surah Ar-Ra'd (The Thunder) there is the parable of the foam. {{13:17|As for the foam, it vanishes, [being] cast off}}. And now: {{10:81|Indeed, Allah will expose its worthlessness}}.
 
 {{10:82|And Allah will establish the truth by His words, even if the criminals dislike it}}.
 
-And remember Surah Hud? Shu'ayb said: {{11:88|I only intend reform}}. And now: {{10:81|Indeed, Allah does not amend the work of corrupters}}. Allah is with the one who sets things right. (In Arabic, "reform" (*islah*) and "does not amend" (*la yuslihu*) come from the same root, *s-l-h*, "to set right.")
+And in Surah Hud, Shu'ayb said: {{11:88|I only intend reform}}. And now: {{10:81|Indeed, Allah does not amend the work of corrupters}}. Allah is with the one who sets things right. (In Arabic, "reform" (*islah*) and "does not amend" (*la yuslihu*) come from the same root, *s-l-h*, "to set right.")
 
 In the last episode, Pharaoh drowns. And says "I believe." But too late. And the people of Jonah (Yunus), who believed when they saw the punishment coming, and Allah lifted it from them.
 

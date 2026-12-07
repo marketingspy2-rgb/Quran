@@ -222,7 +222,7 @@ In this world they said: {{6:29|There is none but our worldly life, and we will 
 
 {{6:31|Those will have lost who deny the meeting with Allah, until when the Hour [of resurrection] comes upon them unexpectedly, they will say, "Oh, [how great is] our regret over what we neglected concerning it}}.
 
-{{6:31|Oh, [how great is] our regret}}. Imagine the remorse. And do you remember Al-A'raf? The Hour {{7:187|will not come upon you except unexpectedly}}.
+{{6:31|Oh, [how great is] our regret}}. Imagine the remorse. And in Surah Al-A'raf, the Hour {{7:187|will not come upon you except unexpectedly}}.
 
 ## Amusement and diversion
 

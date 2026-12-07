@@ -34,7 +34,7 @@ His plan:
 
 - {{4:119|And I will mislead them}}. He leads them off the road.
 - {{4:119|and I will arouse in them [sinful] desires}}. He feeds them wishful hopes. Tomorrow you'll repent. Tomorrow you'll pray.
-- {{4:119|so they will slit the ears of cattle}}. And al-Sa'di says: "And that is like the *bahirah*, the *sa'ibah*, the *wasilah* and the *ham*," the camels the idol-worshippers marked and set free in honor of their idols. Remember Al-Ma'idah and Al-An'am?
+- {{4:119|so they will slit the ears of cattle}}. And al-Sa'di says: "And that is like the *bahirah*, the *sa'ibah*, the *wasilah* and the *ham*," the camels the idol-worshippers marked and set free in honor of their idols. Surahs Al-Ma'idah and Al-An'am speak about them.
 - {{4:119|so they will change the creation of Allah}}.
 
 {{4:120|Satan promises them and arouses desire in them. But Satan does not promise them except delusion}}.

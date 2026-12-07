@@ -72,7 +72,7 @@ Solomon knew they would come. So he said: {{27:38|O assembly [of jinn], which of
 
 {{27:39|A powerful one from among the jinn said, "I will bring it to you before you rise from your place, and indeed, I am for this [task] strong and trustworthy}}. (The Arabic word here is *'ifrit*, a mighty, rebellious jinn.)
 
-Remember in Al-Qasas (The Stories)? {{28:26|Indeed, the best one you can hire is the strong and the trustworthy}}. Here the *'ifrit* says the same two things about himself: strong and trustworthy.
+In Surah Al-Qasas (The Stories): {{28:26|Indeed, the best one you can hire is the strong and the trustworthy}}. Here the *'ifrit* says the same two things about himself: strong and trustworthy.
 
 And al-Sa'di works out the distance: "It seems that Solomon at that time was in the Levant (al-Sham), so between him and Sheba would be about four months' journey."
 

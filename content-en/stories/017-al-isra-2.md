@@ -220,7 +220,7 @@ Once again: "do not approach." Just like with unlawful intercourse.
 
 And {{17:34|except in the way that is best}}. Al-Sa'di says: "such as trading with it, not exposing it to risks, and being keen to make it grow."
 
-Remember Al-Kahf (The Cave)? The wall, and the treasure that belonged to the two orphan boys. Allah protected their wealth. And here He commands you to protect it yourself.
+In Surah Al-Kahf (The Cave), the wall, and the treasure that belonged to the two orphan boys. Allah protected their wealth. And here He commands you to protect it yourself.
 
 {{17:35|And give full measure when you measure, and weigh with an even balance. That is the best [way] and best in result}}.
 
@@ -278,7 +278,7 @@ In other words, tawhid, the belief in Allah's oneness, is the frame. And good ch
 
 Some of them used to say: the angels are the daughters of Allah. And al-Sa'di says that this is "the greatest audacity against Allah, since you have attributed to Him a child, which implies that He is in need."
 
-Remember Maryam (Mary) and Al-Kahf? The same issue: denying that Allah has a child.
+The same issue is in Surahs Maryam (Mary) and Al-Kahf: denying that Allah has a child.
 
 {{17:41|And We have certainly diversified [the contents] in this Qur'an that mankind may be reminded, but it does not increase the disbelievers except in aversion}}.
 

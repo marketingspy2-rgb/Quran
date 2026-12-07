@@ -56,7 +56,7 @@ The meaning: I don't think there's going to be a Resurrection. And even if there
 
 And al-Sa'di asks: "What necessary link is there between being given in this world and being given in the Hereafter, that in his ignorance he thinks that whoever is given in this world will be given in the Hereafter?!"
 
-Remember in Surah Maryam? The disbelievers said: {{19:73|Which of [our] two parties is best in position and best in association}}. The same logic here. And al-Sa'di said there: "Using the good of this world as evidence for the good of the Hereafter is one of the most corrupt of arguments."
+In Surah Maryam, the disbelievers said: {{19:73|Which of [our] two parties is best in position and best in association}}. The same logic here. And al-Sa'di said there: "Using the good of this world as evidence for the good of the Hereafter is one of the most corrupt of arguments."
 
 ## Have you disbelieved in He who created you?
 
