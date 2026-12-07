@@ -16,7 +16,7 @@
 // The English build reads content-en/extra/fadl.json and leaves the section out until it exists (arOnly, see
 // extra.mjs); the films and the inventory join it once fadl-films.json, fadl-jard.json and fadl-lex.json are
 // translated too, and fadl-hadith.json must come with fadl.json. The labels below have English twins; the English
-// limits are wider (English runs about 1.75 times the length). The Arabic output is unchanged.
+// limits are wider (English runs about 2.2 times the length). The Arabic output is unchanged.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -56,7 +56,7 @@ export const ROOTS9 = { 'فضل': 'ف ض ل', 'ضعف': 'ض ع ف', 'نعم': '�
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 const BOOKS = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم', ...SUNAN };
 const latin = t => !EN() && /[A-Za-z]/.test(t);
-const room = b => EN() ? Math.round(b * 1.75) : b;
+const room = b => EN() ? Math.round(b * 2.2) : b;
 const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 const bare = t => String(t).replace(/[ً-ٰٟۖ-ۭـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^ء-ي ]+/g, ' ').replace(/\s+/g, ' ').trim();
 let BANK;

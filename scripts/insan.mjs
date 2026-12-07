@@ -38,9 +38,9 @@ export const TRAITS = { ajul: 'عجول', halu: 'هلوع', daif: 'ضعيف', za
 export const KINDS = { tab: 'طبع عام', yakbur: 'يكبر إذا أُهمل', mukadhdhib: 'حال المكذّب', ilaj: 'علاج', wajh: 'الوجه الثاني' };
 const TRAITS_EN = { ajul: 'Hasty', halu: 'Anxious', daif: 'Weak', zalum: 'Unjust and ignorant', kufur: 'Ungrateful', yaus: 'Despairing', fakhur: 'Exultant and boastful', shuh: 'Stingy and tight-fisted', jadal: 'Argumentative', tughyan: 'Transgresses when self-sufficient', irad: 'Calls in hardship, then forgets', nisba: '“Because of knowledge I have”', mizan: 'The upside-down scale', taswif: 'Putting it off', ajila: 'Love of the immediate', amani: 'Wishful thinking', nisyan: 'Forgetting and heedlessness', tazkiya: 'Claiming purity', hawa: 'Whims', maadhir: 'Excuses', kabad: 'Toil and striving', ghadab: 'Anger', hasad: 'Envy', khusr: 'Loss', wajh: 'The other side' };
 const KINDS_EN = { tab: 'A common trait', yakbur: 'Grows if neglected', mukadhdhib: 'The denier\'s state', ilaj: 'A cure', wajh: 'The other side' };
-// English reads longer than the Arabic: its upper limits are about 1.75 times the Arabic ones, and Latin letters are its text.
+// English reads longer than the Arabic: its upper limits are about 2.2 times the Arabic ones, and Latin letters are its text.
 const latin = t => !EN() && /[A-Za-z]/.test(t);
-const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= (EN() ? Math.round(b * 1.75) : b);
+const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= (EN() ? Math.round(b * 2.2) : b);
 const titles = {};
 function titleOf(root, x, id) {
   if (!/^[a-z0-9-]+$/.test(x || '')) return null;

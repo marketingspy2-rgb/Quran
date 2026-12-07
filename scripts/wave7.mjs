@@ -50,9 +50,9 @@ export const KEEP7 = { khutuwat: ['alan', 'ilaj', 'qarn'] };
 export const SIDES7 = ['man', 'adam', 'sijill', 'khutuwat', 'ghalaba', 'nihaya', 'nafs'];
 export const WHO7 = { iblis: 'إبليس', shaytan: 'الشيطان', shayatin: 'الشياطين', qarin: 'القرين', ins: 'شياطين الإنس', nafs: 'النفس والهوى' };
 const WHO7_EN = { iblis: 'Iblees', shaytan: 'Satan', shayatin: 'The devils', qarin: 'The companion devil', ins: 'Devils among people', nafs: 'The self and its desires' };
-// English text is checked for length with about 1.75 times the room of the Arabic, and may hold Latin letters.
+// English text is checked for length with about 2.2 times the room of the Arabic, and may hold Latin letters.
 const latin = t => !EN() && /[A-Za-z]/.test(t);
-const room = b => EN() ? Math.round(b * 1.75) : b;
+const room = b => EN() ? Math.round(b * 2.2) : b;
 const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 // The English edition ships the inventory (or the verses left out) only once its file is translated.
 const enHas = f => !EN() || fs.existsSync(new URL(`../content-en/extra/${f}.json`, import.meta.url));

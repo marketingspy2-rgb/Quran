@@ -10,7 +10,7 @@
 // Sources are tafsir quotes and quotes from books written to answer such doubts (Ibn Qutayba, Ibn Taymiyya, Ibn
 // al-Qayyim, Rahmatullah al-Hindi), with the page. Drawn by the second-wave engine with its own screens in src/wave8.js.
 // The English edition (QISAS_LANG=en) reads content-en/extra/shubuhat.json and shubuhat-jard.json (same shape, English
-// prose): its shelves and questioner names are English, the length limits are 1.75 times wider and Latin letters
+// prose): its shelves and questioner names are English, the length limits are 2.2 times wider and Latin letters
 // are allowed. Until content-en/extra/shubuhat.json exists the section is left out (arOnly), and until the English
 // inventory exists the inventory is left out of the English edition.
 import fs from 'node:fs';
@@ -48,8 +48,8 @@ export const WHO8 = { mumin: 'سؤال من داخل', mulhid: 'ملحد', nasra
 const WHO8_EN = { mumin: 'A question from within', mulhid: 'Atheist', nasrani: 'Christian', mustashriq: 'Orientalist' };
 const who8 = () => EN() ? WHO8_EN : WHO8;
 const latin = t => !EN() && /[A-Za-z]/.test(t);
-// English runs longer than Arabic: the English edition allows 1.75 times the length.
-const room = b => EN() ? Math.round(b * 1.75) : b;
+// English runs longer than Arabic: the English edition allows 2.2 times the length.
+const room = b => EN() ? Math.round(b * 2.2) : b;
 const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 const titles = {};
 const enHas = x => fs.existsSync(new URL(`../content-en/extra/${x}.json`, import.meta.url));

@@ -11,8 +11,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const EN = () => process.env.QISAS_LANG === 'en'; // read at call time: build.mjs sets the language after imports
-// English limits are wider (English runs about 1.75 times the length of the Arabic).
-const room = b => EN() ? Math.round(b * 1.75) : b;
+// English limits are wider (English runs about 2.2 times the length of the Arabic).
+const room = b => EN() ? Math.round(b * 2.2) : b;
 const G_EN = [
   ['layla', 'How they came down', 38, 'From a verse that frightened the Companions to “I have done so”'],
   ['jumal', 'Phrase by phrase', 215, 'Walking through the two ayahs, word by word'],

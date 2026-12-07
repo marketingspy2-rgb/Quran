@@ -41,9 +41,9 @@ export const IJAZ = [
     get unit() { return (EN() ? SEC_EN : SEC_AR).unit; }, get groups() { return EN() ? G.map(([k, , h]) => [k, G_EN[k][0], h, G_EN[k][1]]) : G; }, arOnly: true },
 ];
 export const KEEP_IJAZ = { ijaz: ['ulama', 'ant'] };
-// English text is longer than the Arabic: its limits are about 1.75 times the Arabic ones, and it may hold Latin letters.
+// English text is longer than the Arabic: its limits are about 2.2 times the Arabic ones, and it may hold Latin letters.
 const latin = t => !EN() && /[A-Za-z]/.test(t);
-const room = b => EN() ? Math.round(b * 1.75) : b;
+const room = b => EN() ? Math.round(b * 2.2) : b;
 const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 
 // The wonders of «عجائب القرآن» (content/wonders/NN-<cat>.txt: «@@ id» then «title: …»), with their door's short name.

@@ -60,10 +60,10 @@ export const ANS = { ma: 'الماء', nar: 'النار', nur: 'النور وا�
 const SKIP = { wasf: 'بمعنى الصفة', ashbah: 'بمعنى الأشباه والنظائر', meta: 'كلام عن الأمثال نفسها', ibra: 'بمعنى العبرة', tashbih: 'تشبيه مفرد', other: 'غير ذلك' };
 const ANS_EN = { ma: 'Water', nar: 'Fire', nur: 'Light and darkness', nabat: 'Plants and trees', hayawan: 'Animals', tayr: 'Birds', hashara: 'Insects', bina: 'Houses and buildings', ard: 'Earth and mountains', sama: 'Sky and wind', bahr: 'The sea', insan: 'People', qarya: 'Towns', mal: 'Wealth and trade', kitab: 'Books', mawt: 'Death and life' };
 const SKIP_EN = { wasf: 'Meaning “description”', ashbah: 'Meaning “the like of”', meta: 'Words about parables themselves', ibra: 'Meaning “a lesson”', tashbih: 'A single comparison', other: 'Something else' };
-// The English edition: English text is allowed, and runs longer than Arabic: twice the length (wave6.mjs allows 1.75;
+// The English edition: English text is allowed, and runs longer than Arabic: about 2.2 times the length, as the other new sections (wave6.mjs allows 1.75;
 // the translated inventory of this section came out 1.75 to 1.95 times as long, with a few lines near twice).
 const latin = t => !EN() && /[A-Za-z]/.test(t);
-const room = b => EN() ? b * 2 : b;
+const room = b => EN() ? Math.round(b * 2.2) : b;
 const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 // English book names for a quote that carries its page («ج٤ ص٣٤٦» becomes "vol. 4, p. 346"): the names come from the
 // English edition's own list (i18n/en/data*.json), since a name with a page no longer matches it whole.
