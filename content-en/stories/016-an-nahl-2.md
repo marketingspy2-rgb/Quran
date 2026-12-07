@@ -106,6 +106,8 @@ And this is an argument some people still make today. "If Allah wanted me to pra
 
 And al-Sa'di replies: "This is a false argument; for if it were true, Allah would not have punished those before them." In other words, if Allah were pleased with their associating partners with Him, why did He punish the nations before them for the very same thing?
 
+And be careful: it's true that nothing happens in the universe except by Allah's will, but His will is one thing and His love and pleasure are another. Shirk happened by His will, but He does not love it, He forbade it, and He gave you a will and a choice that you act by. So decree is no excuse for sin.
+
 And the short answer: Allah gave you a mind and a choice. And He sent you a messenger. And the messenger conveyed the message. {{16:35|So is there upon the messengers except [the duty of] clear notification}}.
 
 ## A messenger for every nation

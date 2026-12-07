@@ -242,7 +242,7 @@ Then Al-Mumtahanah. A letter hidden in a woman's hair, and Allah saw it.
 
 Then Al-Hashr. Fortresses torn down by the hands of their own people, a lamp put out in the house of a man from the Ansar, and a mountain splitting apart.
 
-And now Al-Mujadilah. An old woman in a corner of a house, complaining in a low voice. 'A'ishah was close by, and didn't hear. And Allah heard.
+And now Al-Mujadilah. An old woman complaining in a low voice, and 'A'ishah in a corner of the house not hearing all of her words. And Allah heard.
 
 At every stop, the same truth: {{58:1|Certainly has Allah heard}}.
 

@@ -4,7 +4,7 @@
 
 A story about the last question in the surah, and about a mother who heard her son reciting a surah and remembered that it was the last surah she had heard from the Prophet of Allah ﷺ.
 
-In the last episode we counted together four times {{77:15|Woe, that Day, to the deniers}}. And each time it came after a proof closer to you: the Day of Resurrection, history, your own body, and the earth beneath you. The question was: if all the proofs are clear, why do some people deny? Now the surah takes you to that Day itself.
+In the last episode we counted together four times {{77:15|Woe, that Day, to the deniers}}. And each time it came after a new proof: the Day of Resurrection, history, your own body, and the earth beneath you. The question was: if all the proofs are clear, why do some people deny? Now the surah takes you to that Day itself.
 
 {{77:29|[They will be told], "Proceed to that which you used to deny}}.
 

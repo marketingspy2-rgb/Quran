@@ -38,7 +38,7 @@ And why "often repeated" (*mathani*)? Al-Sa'di says: on the view that they are A
 
 Think about it. The surah you recite in every prayer, rak'ah after rak'ah, is the very thing Allah reminds His Prophet of as a favor. He says: We gave you this.
 
-(Al-Sa'di preferred the view that the seven often repeated are the seven long surahs, and mentioned Al-Fatihah as a second view, while Ibn Kathir put Al-Fatihah first because of the hadith.)
+And there is a second view, that they are the seven long surahs, from Al-Baqarah to Al-Anfal together with At-Tawbah, and al-Sa'di preferred it. But the sahih hadith states plainly that it is Al-Fatihah, and Ibn Kathir says: this doesn't prevent others from also being described as *mathani*.
 
 ## Do not extend your eyes
 
@@ -166,7 +166,7 @@ And there are threads that tie them together:
 
 **The thread of the preserved Book.** Al-Hijr says: {{15:9|Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian}}. And An-Nahl says: {{16:89|And We have sent down to you the Book as clarification for all things}}. And both answer those who called it {{16:24|legends of the former peoples}}, or "portions," or said {{16:103|It is only a human being who teaches the Prophet}}.
 
-**The thread of arrogance.** Iblees in Al-Hijr refused to prostrate out of arrogance. And An-Nahl says: {{16:23|Indeed, He does not like the arrogant}}, and the angels {{16:49|they are not arrogant}}. Arrogance is the very first sin, and it's what shuts the heart off from the truth.
+**The thread of arrogance.** Iblees in Al-Hijr refused to prostrate out of arrogance. And An-Nahl says: {{16:23|Indeed, He does not like the arrogant}}, and the angels {{16:49|they are not arrogant}}. And arrogance is one of the first sins by which Allah was disobeyed, and it's what shuts the heart off from the truth.
 
 **The thread of Abraham.** In Al-Hijr, Abraham (peace be upon him) is with his guests, the angels, and he's the one who said: {{15:56|And who despairs of the mercy of his Lord except for those astray}}. And in An-Nahl, Abraham is {{16:120|a [comprehensive] leader}}, the Arabic word being *ummah*, "a nation," the example whose religion Allah commanded His Prophet to follow.
 

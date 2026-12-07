@@ -96,7 +96,7 @@ And al-Sa'di notes that when the servant "is pleased by something of his wealth 
 
 And he says that this keeps him thankful to Allah, and makes him "a cause of his blessing remaining with him."
 
-Remember the last episode? {{18:24|Except [when adding], "If Allah wills}}. Before you do something, say *in sha' Allah*, "if Allah wills." And after it's done, say *ma sha' Allah*, "what Allah willed." The matter is in Allah's hand both times.
+Remember the last episode? {{18:24|Except [when adding], "If Allah wills}}. Before you do something, say *in sha' Allah*, "if Allah wills." And when you see a blessing you have and it pleases you, say *ma sha' Allah, la quwwata illa billah*, "what Allah willed; there is no power except in Allah." The matter is in Allah's hand both times.
 
 {{18:40|It may be that my Lord will give me [something] better than your garden and will send upon it a calamity from the sky, and it will become a smooth, dusty ground}}.
 

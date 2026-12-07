@@ -102,7 +102,7 @@ And he says: "For the humble one is nearer to good than the arrogant one."
 
 And this is a lesson for you. Arrogance blocks the heart. And humility opens it.
 
-(The description of nearness and enmity in the ayah explains the prevailing state at the time of revelation, and the scholars of tafsir restricted it to those who have the qualities mentioned.)
+And this nearness is tied to these qualities: knowledge together with renunciation of the world, humility, and accepting the truth when they hear it. And Ibn Kathir reports that Ibn Jarir chose that the ayah is about any people who have these qualities.
 
 ## You see their eyes overflowing with tears
 

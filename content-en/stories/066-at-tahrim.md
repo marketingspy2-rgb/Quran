@@ -174,7 +174,7 @@ It began with the home of the Prophet ﷺ. The best of men, and the Mothers of t
 
 And it ended with four other homes. Two homes of two prophets, with two wives in them who didn't believe. And Pharaoh's home, with a wife in it who did believe. And Mary, with no husband's home at all.
 
-From beginning to end, the surah is telling you: your home doesn't save you, and your home doesn't drown you. What saves you is your heart and your deeds. Even the wives of the Prophet ﷺ: Allah reproached them and said to them {{66:4|If you two [wives] repent}}. And al-Muyassar says about the aims of the surah: "That no one will avail anyone else in the Hereafter, and neither noble standing nor lineage will benefit if a person's deeds were not righteous."
+From beginning to end, the surah is telling you: your home doesn't save you, and your home doesn't drown you. What saves you is your heart and your deeds. Even two of the wives of the Prophet ﷺ: Allah reproached them and said to them {{66:4|If you two [wives] repent}}. And al-Muyassar says about the aims of the surah: "That no one will avail anyone else in the Hereafter, and neither noble standing nor lineage will benefit if a person's deeds were not righteous."
 
 And its name is At-Tahrim, "The Prohibition." Al-Muyassar says: "because it mentions the Prophet ﷺ prohibiting to himself something Allah had made lawful for him, and because it opens with the reproach for that prohibition." In other words, every time, the name reminds you: don't make narrow for yourself what Allah has made wide.
 

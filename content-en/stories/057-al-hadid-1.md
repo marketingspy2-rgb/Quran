@@ -50,7 +50,7 @@ What do they mean? The Prophet ﷺ himself explained them, in a supplication he 
 
 In other words:
 
-- **The First** (*al-Awwal*): before anything. Before time itself.
+- **The First** (*al-Awwal*): before everything. Nothing is before Him, and He has no beginning.
 - **The Last** (*al-Akhir*): after everything. He has no end, and however long time goes on, He remains. And everything other than Him, even Paradise, which never passes away, remains only because Allah keeps it in being.
 - **The Ascendant** (*al-Zahir*): above everything. There is nothing higher than Him.
 - **The Intimate** (*al-Batin*): there is nothing below Him. In other words, nothing screens Him from anything, and nothing is hidden from Him: no wall, no darkness, no secret in your chest. And even though He is above everything, He is near through His knowledge and His encompassing of all things.
@@ -206,7 +206,7 @@ And then comes the wall.
 
 And in the wall there's a door. {{57:13|its interior containing mercy}}, and al-Sa'di says: "and that is the side facing the believers." {{57:13|but on the outside of it is torment}}, "and that is the side facing the hypocrites."
 
-Stop here. Remember the start of the surah? {{57:3|He is the First and the Last, the Ascendant and the Intimate}}. And now the same two words come back: *batinuhu*, "its interior," and *zahiruhu*, "its outside," from the same roots as *al-Batin*, "the Intimate," and *al-Zahir*, "the Ascendant." In this world, the hypocrite's outside was with the believers, and his inside was with others. And now, on the Day of Resurrection, he himself ends up on the "outside" of the wall. Out there. And the mercy is on the "inside," within, with the people whose insides were true.
+Stop here. Remember the start of the surah? {{57:3|He is the First and the Last, the Ascendant and the Intimate}}. And now the same two words come back: *batinuhu*, "its interior," and *zahiruhu*, "its outside," from the same roots as *al-Batin*, "the Intimate," and *al-Zahir*, "the Ascendant." The same two words, but the meaning is different: among Allah's names, *al-Zahir* means the One above all things, and *al-Batin* the One from whom nothing is hidden. And here the outside and inside of the wall mean its side facing out and its side facing in. And this is a subtle point to reflect on: in this world, the hypocrite's outside was with the believers, and his inside was with others. And now, on the Day of Resurrection, he himself ends up on the "outside" of the wall. Out there. And the mercy is on the "inside," within, with the people whose insides were true.
 
 ## {{57:14|Were we not with you?}}
 

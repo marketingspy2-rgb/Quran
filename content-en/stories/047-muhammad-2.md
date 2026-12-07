@@ -186,7 +186,7 @@ Ibn Kathir answers. He says the ayah is about a particular situation: "when you 
 
 But if the situation is different? Ibn Kathir says: "But if the disbelievers have strength and numbers compared to all the Muslims, and the leader sees a benefit in a treaty and a truce, then he may do that, as the Messenger of Allah ﷺ did when the disbelievers of Quraysh barred him from Makkah."
 
-That's al-Hudaybiyah itself. The two surahs don't contradict each other. Each is for its own situation.
+That's al-Hudaybiyah itself. The two surahs don't contradict each other. Each is for its own situation. And "the leader" (*al-imam*) in Ibn Kathir's words means the ruler: he is the one who decides on war and truce, weighing the interest together with the people of knowledge.
 
 And {{47:35|and Allah is with you}}. Ibn Kathir says: "In it is great good news of victory."
 

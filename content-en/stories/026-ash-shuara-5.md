@@ -232,7 +232,7 @@ But the surah is fair. It didn't say all poets are bad.
 
 And al-Sa'di mentions that for these poets "their poetry became part of their righteous deeds and a fruit of their faith." Because their poetry contains "the defense of Allah's religion, the explanation of beneficial knowledge, and encouragement toward virtuous character."
 
-The problem isn't poetry itself. The problem is the poet who lies and wanders aimlessly. As for the believing poet who defends the truth, his poetry is worship.
+The problem isn't poetry itself. The problem is the poet who lies and wanders aimlessly. As for the believing poet who defends the truth, his poetry is among his righteous deeds.
 
 ## To what return they will be returned
 

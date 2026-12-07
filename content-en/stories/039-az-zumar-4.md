@@ -48,7 +48,7 @@ After this, can you still say: I need a go-between? Someone else to turn to?
 
 And Ibn Kathir mentions a hadith (a report of the Prophet's words) reported by al-Bukhari: one of the Jewish rabbis came to the Prophet ﷺ and said that they find in their books that Allah places the heavens on one finger and the earths on one finger. The Prophet ﷺ laughed, confirming what he said, and recited this ayah. (The hadith is in al-Bukhari; the wording here is shortened.)
 
-And Ibn Kathir says that the way of the Salaf, the early generations of Muslims, with the ayahs and hadiths about Allah's attributes like this one is "to pass them on as they came, without asking how and without distorting them." In other words, we believe in them just as they came, without imagining how, and without changing their meaning.
+And Ibn Kathir says that the way of the Salaf, the early generations of Muslims, with the ayahs and hadiths about Allah's attributes like this one is "to pass them on as they came, without asking how and without distorting them." In other words, we believe in them just as they came, without imagining how, and without changing their meaning. So we affirm for Allah a Grip, a Right Hand and Fingers, real attributes befitting His majesty, not resembling anything of His creation: {{42:11|There is nothing like unto Him, and He is the Hearing, the Seeing}}.
 
 ## The two blasts
 

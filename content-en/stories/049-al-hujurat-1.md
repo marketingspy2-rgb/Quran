@@ -110,7 +110,7 @@ Ibn Kathir reports that 'Umar heard two men raising their voices in the Prophet'
 
 And Ibn Kathir says: "And the scholars said: it is disliked to raise the voice at his grave, just as it was disliked in his lifetime."
 
-And there's a wider meaning. When a hadith of the Prophet ﷺ is read, or his words are mentioned, don't raise your voice against it in argument. That is part of the same good manners.
+And there's a wider meaning. Al-Qurtubi reports from Ibn al-'Arabi: "The sanctity of the Prophet ﷺ when dead is like his sanctity when alive... so when his words are read, everyone present must not raise his voice over them, nor turn away from them." In other words, when a hadith of the Prophet ﷺ is read, don't raise your voice against it in argument. That is part of the same good manners.
 
 ## From behind the private rooms
 
@@ -148,7 +148,7 @@ And why? The ayah says: {{49:6|lest you harm a people out of ignorance}}. In oth
 
 And Ibn Kathir says: "Many of the scholars of tafsir mentioned that this ayah came down about al-Walid ibn 'Uqbah ibn Abi Mu'ayt, when the Messenger of Allah ﷺ sent him to collect the charity of Banu al-Mustaliq."
 
-And the story is narrated through many routes, and among the best of them is Imam Ahmad's narration from al-Harith ibn Dirar, and its chain has been questioned: al-Walid set out to collect the zakah. And on the way he grew afraid. The narration says: "He was afraid, and went back." And he returned to the Prophet ﷺ and said that al-Harith "refused me the zakah and wanted to kill me."
+And the story is narrated through many routes, and among the best of them is Imam Ahmad's narration from al-Harith ibn Dirar, and its chain has been questioned: al-Walid set out to collect the zakah. And on the way he grew afraid. The narration says: "He was afraid, and went back." And he returned to the Prophet ﷺ and said that al-Harith "refused me the zakah and wanted to kill me." And in another narration in Ibn Kathir, the people came out to welcome him, and he thought they were coming to fight him, so he turned back. We pass no judgment on him; Allah knows best about his state. But the lesson is for all of us: don't build a judgment on a suspicion.
 
 And the Prophet ﷺ got some men ready to go to al-Harith. But al-Harith himself was on his way to Madinah, and they met on the road. And he said: "No, by the One who sent Muhammad with the truth, I never saw him."
 
@@ -204,7 +204,7 @@ And the ayah gives you the steps:
 
 First, {{49:9|then make settlement between the two}}. Don't just stand and watch.
 
-What if one of them won't accept and does wrong? {{49:9|then fight against the one that oppresses}}. In other words, you stop it by force. Until {{49:9|it returns to the ordinance of Allah}}. It comes back.
+What if one of them won't accept and does wrong? {{49:9|then fight against the one that oppresses}}. In other words, the ruler stops it by force, not just anyone. Ibn 'Ashur says: "No one may undertake fighting the transgressors except the imams and caliphs." Until {{49:9|it returns to the ordinance of Allah}}. It comes back.
 
 And if it comes back? {{49:9|then make settlement between them in justice}}.
 
@@ -244,6 +244,10 @@ And the next episode continues with good manners toward people. Ridicule, nickna
 - The naming of the surah: al-Tafsir al-Muyassar.
 - The aim of the surah: al-Biqa'i (Nazm al-Durar).
 - "So they should not speak until he speaks...", "Rather, one should lower the voice...", "just as good manners with him...", "tested" ("He tried them and examined them...", "And in this is proof that Allah tests hearts...", "it is purified and refined for righteousness..."), the bedouins ("They were not patient and did not show good manners..." and "For a servant's manners are the sign of his reason"), the report of a *fasiq* ("So in it is proof that the report of the truthful is accepted..."), "by what He placed in your hearts of love for the truth and preferring it", *fusuq* and *'isyan*, "not by their own might and power", "and that faith and the brotherhood of faith do not disappear...", "For a settlement may come about...", "This is a bond that Allah has tied between the believers", "requires the believers to love for him...", "And that shows that failing to fulfill the rights of the believers...": al-Sa'di.
-- The sayings of Ibn 'Abbas and Mujahid on "do not put [yourselves] before", the story of Abu Bakr and 'Umar (al-Bukhari), the story of Thabit ibn Qays (al-Bukhari and Ahmad), 'Umar's words to two men from Ta'if, "And the scholars said: it is disliked to raise the voice at his grave...", the story of al-Aqra' ibn Habis and "That is Allah, the Mighty and Majestic", the story of al-Walid ibn 'Uqbah and al-Harith ibn Dirar (Ahmad), the story of 'Abdullah ibn Ubayy and the donkey (al-Bukhari and Muslim): Ibn Kathir.
+- The sayings of Ibn 'Abbas and Mujahid on "do not put [yourselves] before", the story of Abu Bakr and 'Umar (al-Bukhari), the story of Thabit ibn Qays (al-Bukhari and Ahmad), 'Umar's words to two men from Ta'if, "And the scholars said: it is disliked to raise the voice at his grave...", the story of al-Aqra' ibn Habis and "That is Allah, the Mighty and Majestic", the story of al-Walid ibn 'Uqbah and al-Harith ibn Dirar (Ahmad), the narration of Umm Salamah "so they went out to meet him, honouring the command of the Messenger of Allah ﷺ..." (al-Tabari), the story of 'Abdullah ibn Ubayy and the donkey (al-Bukhari and Muslim): Ibn Kathir.
+- "The sanctity of the Prophet ﷺ when dead is like his sanctity when alive...": al-Qurtubi, quoting Ibn al-'Arabi.
+- "No one may undertake fighting the transgressors except the imams and caliphs": Ibn 'Ashur (al-Tahrir wa al-Tanwir).
+
+
 
 </details>

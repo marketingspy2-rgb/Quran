@@ -290,6 +290,8 @@ Al-Sa'di has a deep explanation. He says Abraham was "the intimate friend (*khal
 
 And Ishmael came after a long wait, so his father "loved him intensely." So al-Sa'di says: "When one branch of the branches of his heart became attached to his son Ishmael, Allah the Exalted wanted to purify his love and test his intimate friendship."
 
+But be careful: loving one's child is no fault and no sin, and the Prophet's ﷺ eyes shed tears over his son Ibrahim. But *khullah*, intimate friendship with Allah, is a special station that doesn't accept anything crowding out the love of Allah in the heart. And what is asked of all of us is that we don't put the love of anyone before the love of Allah.
+
 And once Abraham had put the love of Allah before his own longing, al-Sa'di says: "the slaughter remained with no purpose in it."
 
 The test wasn't about the slaughter. It was about the heart. And Abraham's heart passed. And it became clear that it really was sound, just as Allah described him at the start of the story: {{37:84|When he came to his Lord with a sound heart}}.

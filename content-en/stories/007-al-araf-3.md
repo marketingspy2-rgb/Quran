@@ -16,6 +16,8 @@ Al-Sa'di says: "He established Himself (*istawa*) in a manner that befits His ma
 
 We don't liken it to anything. And we don't deny it. We affirm it just as Allah said it, without asking how.
 
+That is: He rose above the Throne, in a way befitting His majesty. And when Imam Malik was asked: how did He rise? he said: "The rising (istiwa') is not unknown, the how of it is not comprehensible, believing in it is obligatory, and asking about it is an innovation." The meaning we know, and the how of it only Allah knows.
+
 {{7:54|He covers the night with the day, [another night] chasing it rapidly}}. Picture the night running after the day. Every day. And it never stops.
 
 {{7:54|Unquestionably, His is the creation and the command}}. The creating is His, and the commanding is His. He is the One who created, and He is the One who decides.
@@ -244,5 +246,7 @@ In the next episode: Shu'ayb. And the scales. And {{7:96|And if only the people 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- Imam Malik's words "The rising is not unknown, the how of it is not comprehensible...": Tafsir al-Baghawi (Al-A'raf 54).
+
 
 </details>

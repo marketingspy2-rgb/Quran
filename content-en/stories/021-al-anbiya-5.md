@@ -190,7 +190,7 @@ A supplication. The Prophet ﷺ asks Allah to judge between him and them.
 
 And al-Sa'di says: "So Allah answered this supplication, and judged between them in this world before the Hereafter, by the punishment He brought on the disbelievers at the Battle of Badr and elsewhere."
 
-In other words, even the last ayah of the surah is a call and an answer. Like all the prophets.
+In other words, even the last ayah of the surah is a call and an answer. Like these prophets.
 
 ## The surah's beginning and its end
 
@@ -214,7 +214,7 @@ The first thread: the Hour. Al-Anbiya' begins with {{21:1|their account has appr
 
 The second thread: Abraham. In Al-Anbiya', Abraham is the young man who broke the idols and was thrown into the fire. And in Al-Hajj, Abraham is the one who built the House and called out to the people. And at the end of Al-Hajj: {{22:78|the religion of your father, Abraham}}. In other words, the young man who said {{21:52|What are these statues}} became the father of a whole nation.
 
-The third thread: the call and the answer. In Al-Anbiya', every prophet called out, and Allah answered. And in Al-Hajj, Abraham proclaimed the Hajj to the people, and the people answered, and to this day they say: *Labbayk*, "Here I am at Your service."
+The third thread: the call and the answer. In Al-Anbiya', four prophets called out, and Allah answered them all. And in Al-Hajj, Abraham proclaimed the Hajj to the people, and the people answered, and Ibn Kathir reports from Ibn 'Abbas and Mujahid that whoever Allah had written Hajj for answered: *Labbayk Allahumma labbayk*, "Here I am at Your service, O Allah, here I am."
 
 And the fourth thread links you to the juz's you've already read: the righteous, and success. In Al-Anbiya': {{21:105|is inherited by My righteous servants}}. And in Al-Hajj: {{22:77|and do good - that you may succeed}}. And in the eighteenth juz': {{23:1|Certainly will the believers have succeeded}}.
 
@@ -245,6 +245,7 @@ And with it we begin the sixteenth juz'.
 
 - "Proving that the Hour is real and near..." and "Since Ta-Ha ended by warning them...": al-Biqa'i, Nazm al-Durar.
 - Ibn Mas'ud's words "Bani Isra'il, Al-Kahf..." (narrated by al-Bukhari): as quoted in Ibn Kathir's tafsir.
+- The answering of Abraham's call with the Talbiyah (from Ibn 'Abbas, Mujahid and others): Tafsir Ibn Kathir (Al-Hajj 27).
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 
 </details>

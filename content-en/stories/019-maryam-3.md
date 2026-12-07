@@ -118,7 +118,7 @@ And {{19:47|I will ask forgiveness for you of my Lord}}. In other words, I'll pr
 
 And here something needs clarifying. Al-Sa'di says that Abraham "kept asking Allah to forgive him, hoping that Allah would guide him, and {{9:114|when it became apparent to Abraham that his father was an enemy to Allah}}, and that it would do him no good, he stopped asking forgiveness for him and disowned him."
 
-In other words, the asking for forgiveness here was a prayer for guidance while his father was alive. And when it became clear that he would die upon shirk (associating partners with Allah), he stopped.
+In other words, the asking for forgiveness here was a prayer for guidance while his father was alive. And when he died upon shirk (associating partners with Allah), and it became clear to him that he was an enemy of Allah, he disassociated himself from him. And that's why it isn't allowed to ask forgiveness for someone who died upon shirk: {{9:113|It is not for the Prophet and those who have believed to ask forgiveness for the polytheists}} (At-Tawbah 113); you only pray for the living to be guided.
 
 And al-Sa'di draws a lesson from the story for us: part of following the way of Abraham is "following his path in calling to Allah through knowledge, wisdom, gentleness and ease."
 

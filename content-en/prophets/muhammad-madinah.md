@@ -392,7 +392,7 @@ And at the height of the battle, a word spread that knocked down what was left o
 
 [[3:144]]
 
-This is the first of four places where the name **Muhammad** ﷺ is mentioned plainly in the Qur'an. And why did the name come here in particular, when usually He calls him "the Prophet" and "the Messenger"? Because the subject here is his being human. The name people are called by came in the ayah that says he will die as people die. [[3:144|Muhammad is not but a messenger]]: his message remains, and he is walking a road that those before him walked, [[3:144|Other messengers have passed on before him]].
+This is the first of four places where the name **Muhammad** ﷺ is mentioned plainly in the Qur'an. And why did the name come here in particular, when usually He calls him "the Prophet" and "the Messenger"? We can't be sure of the reason, but notice that the subject here is his being human. The name people are called by came in the ayah that says he will die as people die. [[3:144|Muhammad is not but a messenger]]: his message remains, and he is walking a road that those before him walked, [[3:144|Other messengers have passed on before him]].
 
 Al-Sa'di explains that the messengers "are not immortal, and their remaining alive is not a condition for obeying Allah's commands." The religion isn't hanging on the life of one person, even if that person is the most beloved of creation. And [[3:144|would you turn back on your heels]] means going backwards, to what you were on before.
 
@@ -1112,7 +1112,7 @@ And the seventh is something said of no one else:
 
 {{33:56|Allah confers blessing upon the Prophet, and His angels}}. Al-Sa'di explains Allah's conferring of blessing on him: "Allah praises him among the angels and in the highest assembly." And then the command to you: [[33:56|ask Allah to confer blessing upon him and ask Allah to grant him peace]]. Every time you say "O Allah, send blessings upon Muhammad," you are carrying out this ayah.
 
-And now his name. We said the Qur'an never once called him by his name. And the name **Muhammad** came in only four places, all of them Madinan, and each one has a reason you saw in its place. In Ali 'Imran, on the day of Uhud: [[3:144|Muhammad is not but a messenger]], because the subject is his death and his being human. In Al-Ahzab: [[33:40|Muhammad is not the father of any one of your men]], because people used to attribute Zayd to him as a son. At the end of Al-Fath: [[48:29|Muhammad is the Messenger of Allah]], after a treaty in which the opponent refused those two words. And the fourth is in the surah named after him:
+And now his name. We said the Qur'an never once called him by his name. And the name **Muhammad** came in only four places, all of them Madinan, and each one has a reason you saw in its place. In Ali 'Imran, on the day of Uhud: [[3:144|Muhammad is not but a messenger]], and the subject there is his death and his being human. In Al-Ahzab: [[33:40|Muhammad is not the father of any one of your men]], because people used to attribute Zayd to him as a son. At the end of Al-Fath: [[48:29|Muhammad is the Messenger of Allah]], after a treaty in which the opponent refused those two words. And the fourth is in the surah named after him:
 
 [[47:2]]
 

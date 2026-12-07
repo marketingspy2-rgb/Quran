@@ -90,7 +90,7 @@ They plotted in secret. Al-Sa'di says they planned it "in hiding, even from thei
 
 But Allah planned too. And Allah's plan, al-Sa'di explains, was "by giving victory to our prophet Salih (peace be upon him), making his affair easy, and destroying his people who denied."
 
-{{27:50|while they perceived not}}. The same words as in Al-Qasas (The Stories): Pharaoh's family picked up Moses {{28:9|And they perceived not}}. And the same words in what the ant said: {{27:18|while they perceive not}}.
+{{27:50|while they perceived not}}. The same words as in Al-Qasas (The Stories): Pharaoh's family picked up Moses {{28:9|And they perceived not}}. And in what the ant said, the same words came, {{27:18|while they perceive not}}, but as an excuse for Solomon's soldiers: if they crushed the ants, it would be without intending to. As for Pharaoh and Thamud, that's another matter:
 
 The oppressor thinks he's in control. And he has no idea what's coming.
 
@@ -120,7 +120,7 @@ And remember the start of the surah? Pharaoh and his people: {{27:14|while their
 
 {{27:55|Rather, you are a people behaving ignorantly}}.
 
-How can they see and be ignorant at the same time? It means that ignorance here isn't not knowing. Ignorance is knowing and acting as if you don't know. The ignorance of foolishness.
+How can they see and be ignorant at the same time? Ibn 'Uthaymeen says this desire is "from foolishness in a person." It means that ignorance here isn't only not knowing. Ignorance is knowing and acting as if you don't know. The ignorance of foolishness.
 
 ## They are people who keep themselves pure
 
@@ -171,6 +171,7 @@ And among them is the question you might need in the hardest moment of your life
 <details>
 <summary>Sources</summary>
 
-- All quotes: al-Sa'di, Taysir al-Karim al-Rahman.
+- "From foolishness in a person": Ibn 'Uthaymeen, Tafsir Surat al-Naml.
+- The rest of the quotes: al-Sa'di, Taysir al-Karim al-Rahman.
 
 </details>

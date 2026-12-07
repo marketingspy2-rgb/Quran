@@ -138,6 +138,8 @@ And al-Sa'di explains: Allah created everything "by a decree that His knowledge 
 
 Think about it. Everything. The size of an atom. The place of a star. The day you were born. The color of your eyes. All of it is "with predestination." Not chance.
 
+And this doesn't mean you are forced. Allah knew and wrote, and you choose and are held accountable for your choice: {{81:28-29|For whoever wills among you to take a right course And you do not will except that Allah wills - Lord of the worlds}}. And predestination is no excuse for the one who disobeys.
+
 And do you remember Surah Ar-Rahman? {{55:5|The sun and the moon [move] by precise calculation}}. The same idea. The whole universe is balanced, calculated, measured out.
 
 {{54:50|And Our command is but one, like a glance of the eye}}

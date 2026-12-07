@@ -176,7 +176,7 @@ And do you remember Surah Al-Qamar? Noah's ship: {{54:14|Sailing under Our obser
 
 And this is the answer to our journey's question, "Do you see?", from its sweetest side. Maybe people don't see you. Maybe they call you a liar. But Allah sees you. And you are {{52:48|in Our eyes}}.
 
-And any one of us, when he feels wronged, or that no one understands him, or that no one sees how hard he's trying, this ayah is for him too.
+And any one of us who is patient on the path of truth while he feels wronged, or that no one understands him, or that no one sees how hard he's trying, has a share of this meaning. And Allah said: {{2:153|Indeed, Allah is with the patient}}.
 
 {{52:48|And exalt [Allah] with praise of your Lord when you arise}}. Al-Sa'di mentioned that what is meant may be getting up at night, or standing up for the prayers.
 

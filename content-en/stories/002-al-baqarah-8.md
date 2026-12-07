@@ -48,6 +48,8 @@ Even in war, there are morals. No woman. No child. No monk in his hermitage. And
 
 {{2:191|and fitnah is worse than killing}}.
 
+And fitnah here? Al-Sa'di says it is "by shirk, and turning people away from His religion." In other words, whoever torments people to make them leave their religion, that is worse than killing. And the fighting here is with people who fought the Muslims and drove them out of Makkah. And al-Sa'di says of fighting: "The aim of it is not shedding the blood of the disbelievers and taking their wealth"; the aim is "that the religion be for Allah." And the decision to fight goes back to the Muslims' ruler, not to individuals deciding on their own.
+
 ## Do not throw yourselves with your own hands into destruction
 
 {{2:194|[Fighting in] the sacred month is for [aggression committed in] the sacred month, and for [all] violations is legal retribution. So whoever has assaulted you, then assault him in the same way that he has assaulted you. And fear Allah and know that Allah is with those who fear Him}}
@@ -267,5 +269,6 @@ In the next episode: {{2:215|They ask you, [O Muhammad], what they should spend}
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The story of Abu Ayyub (may Allah be pleased with him) in explaining "destruction": Tafsir Ibn Kathir.
+- "And the expeditions do not go out except with the permission of the imam" (the matter of fighting belongs to the ruler): al-Qurtubi, al-Jami' li-Ahkam al-Qur'an, on An-Nisa' 71.
 
 </details>

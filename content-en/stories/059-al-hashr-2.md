@@ -209,7 +209,7 @@ The trunk of a palm tree. Dry wood. It started crying like a child, because it l
 
 And when al-Hasan al-Basri told this hadith, he used to say: "You are more deserving of longing for the Messenger of Allah, peace and blessings be upon him, than the trunk."
 
-And do you remember Surah Al-Jumu'ah (Friday)? The sermon that people left to go to the caravan? {{62:11|and left you standing}}. The trunk didn't leave. The trunk wept when the words moved away from it. And some people got up and left the words themselves while they were listening to them.
+And do you remember Surah Al-Jumu'ah (Friday)? The sermon that some people got up from to go to the caravan, and Allah rebuked them: {{62:11|and left you standing}}. (And Ibn Kathir mentions that it was said this happened when the Friday prayer used to come before the sermon.) And the trunk yearned when the remembrance moved away from it. And the lesson is for you and me: let the wood not be more eager for remembrance than we are.
 
 And the end of the ayah: {{59:21|And these examples We present to the people that perhaps they will give thought}}. Al-Sa'di says: "Nothing is more beneficial for the servant than thinking about the Qur'an and reflecting on its meanings."
 
@@ -233,7 +233,7 @@ Let me take a few of these names for you, and explain them:
 
 **Al-Quddus, al-Salam (the Pure, the Perfection).** Al-Sa'di says: "That is: the Holy One, free of every fault, [defect] and deficiency, the Magnified, the Glorified." In other words, there is no deficiency in Him at all. Never. Not an atom's worth.
 
-**Al-Mu'min (the Bestower of Faith).** This one is a little surprising. We call a person a *mu'min*, a believer. So how is Allah "al-Mu'min"? Ibn Kathir reports from Ibn 'Abbas that its meaning is that He "made His creation safe from His wronging them." In other words, He is the One who gives you safety. The word *mu'min* comes from *amn*, safety. And al-Sa'di gives a second meaning: "the One who confirms the truth of His messengers and prophets."
+**Al-Mu'min (the Bestower of Faith).** You may find this Name surprising at first. We call a person a *mu'min*, a believer. So how is Allah "al-Mu'min"? Ibn Kathir reports from Ibn 'Abbas that its meaning is that He "made His creation safe from His wronging them." In other words, He is the One who gives you safety. The word *mu'min* comes from *amn*, safety. And al-Sa'di gives a second meaning: "the One who confirms the truth of His messengers and prophets."
 
 **Al-Muhaymin (the Overseer).** Ibn Kathir reports from Ibn 'Abbas: "That is: the Witness over His creation and their deeds, meaning: He watches over them." And this is a name that holds the question of this whole juz'. Allah is a witness. He sees and He hears.
 
@@ -269,7 +269,7 @@ What's the difference? Al-Biqa'i says that the present tense here means: "That i
 
 At the start of the surah, the exalting was a fact established long ago: everything exalted Allah. Then came the story. Fortresses that were torn down, hypocrites who were exposed, Ansar who put others first, a mountain that split, and Allah's names laid out in front of you. And at the end? The exalting didn't stop. It became continuous. Renewed every moment. Now, as you read.
 
-It's as if the surah is telling you: everything you saw in the story is itself an exalting of Allah. The fall of the fortresses is exalting Him, because it shows you that might belongs to Allah. The truthfulness of the Emigrants is exalting Him. The lamp the man from the Ansar put out is exalting Him. And everything around you right now is exalting Him.
+It's as if the surah is telling you: everything you saw in the story bears witness to the first ayah. When al-Sa'di explained {{59:1|the Exalted in Might, the Wise}} at its start, he said after it: "And among that is Allah's support of His Messenger." In other words, the fall of the fortresses shows you the might of Allah, and the truthfulness of the Emigrants and the self-sacrifice of the Ansar are worship and glorification of Him. And everything around you right now truly is exalting Him, but as Allah said: {{17:44|but you do not understand their [way of] exalting}}.
 
 And the question is: what about you?
 
@@ -291,7 +291,7 @@ We said at the start of this juz' that the journey would end at a surah that beg
 
 Al-Biqa'i reports from Abu Ja'far ibn al-Zubayr (Ibn al-Zubayr al-Gharnati) that Al-Hashr is tied to the end of Surah Al-Mujadilah (The Woman Who Disputes). He says: "There is no hiding how its ayahs connect to the last ayahs of Surah Al-Mujadilah." And al-Biqa'i says that the purpose of Al-Hashr is "to make clear what the end of Al-Mujadilah pointed to," namely that Allah "will overcome, He and His messengers."
 
-In other words, Al-Hashr was like the story that proves something that was said at the end of Al-Mujadilah. And Al-Mujadilah itself will begin with a very small scene. No fortresses, no armies, no tribes. Just one woman. In a corner of a house. Complaining about her husband, in a low voice. And 'A'ishah was in the same room, and didn't hear all of what she said.
+In other words, Al-Hashr was like the story that proves something that was said at the end of Al-Mujadilah. And Al-Mujadilah itself will begin with a very small scene. No fortresses, no armies, no tribes. Just one woman, who came to the Prophet ﷺ complaining about her husband, in a low voice. And 'A'ishah was in a corner of the house, hearing some of what she said, while some of it was hidden from her.
 
 But there was Someone who heard it.
 
@@ -309,6 +309,7 @@ But there was Someone who heard it.
 - The sermon of Abu Bakr ("Where are the tyrants of old...") and "This is a good chain": al-Tabarani, via Ibn Kathir.
 - The meaning of the ayah of the mountain ("If the mountain, in its thickness and hardness..."), the hadith of the yearning trunk ("At that, the trunk yearned..."), and the saying of al-Hasan al-Basri: Ibn Kathir.
 - "Nothing is more beneficial for the servant than thinking about the Qur'an and reflecting on its meanings": al-Sa'di.
+- "And among that is Allah's support of His Messenger": al-Sa'di. And the view of whoever said the story of the caravan was when the prayer used to come before the sermon: Ibn Kathir (from the Marasil of Abu Dawud).
 - Linking the names to the themes of the surah ("referring these beautiful attributes back..."), and "a pointer to how He deals with human beings, bringing them into being...": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - The explanation of the names: al-Sa'di ("the Holy One, free of every fault...," "the One who confirms the truth of His messengers and prophets," "The One who cannot be overcome or resisted," "The One who has subdued all servants...," and "All of them are most beautiful..."); and Ibn Kathir (the saying of Ibn 'Abbas on al-Mu'min and al-Muhaymin, the explanation of al-Mutakabbir, and the hadith "Allah the Exalted has ninety-nine names..." in the two Sahihs).
 - "That is: it repeats the supreme declaration...," and the link to Al-Mujadilah (the saying of Abu Ja'far ibn al-Zubayr, and the purpose of the surah): al-Biqa'i, Nazm al-Durar.

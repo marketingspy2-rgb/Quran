@@ -36,7 +36,7 @@ And then: {{15:27|And the jinn We created before from scorching fire}}. And al-S
 
 {{15:29|of My [created] soul}}, *min ruhi*. This is a possessive of honor. Just as people say "the House of Allah" and "the she-camel of Allah." In other words, the soul is created, and Allah attributed it to Himself to honor Adam.
 
-A body of clay, and a soul by the command of Allah. And this is what makes the human being different. His body is from the earth, but there's something in him from the heavens.
+A body of clay, and a soul that Allah created and honoured by attributing it to Himself. The soul is created, not a part of Allah; exalted is Allah above that. And this is what makes the human being different: his body is from the earth, and his soul is a noble creation among Allah's creations.
 
 ## All of them entirely
 
@@ -174,7 +174,7 @@ And here is a beautiful ayah: {{15:47|And We will remove whatever is in their br
 
 Resentment, *ghill*. The grudge that stays in the heart. Even believers, in this world, can have hurt feelings and disagreements between them. And Allah says: in Paradise, We will pull it out of their hearts.
 
-And Ibn Kathir reports a hadith from Abu Sa'id al-Khudri that when the believers have come safely past the Fire, "they will be held back on a bridge between Paradise and the Fire, and they will be made to settle with one another for wrongs that were between them in this world, until, when they have been refined and purified, they will be given permission to enter Paradise."
+And in Sahih al-Bukhari, from Abu Sa'id al-Khudri (may Allah be pleased with him), the Prophet ﷺ said: "The believers will be saved from the Fire, then they will be held back on a bridge between Paradise and the Fire, and they will be made to settle with one another for wrongs that were between them in this world, until, when they have been refined and purified, they will be given permission to enter Paradise." That is, after they are saved from the Fire and have crossed the Sirat.
 
 No one enters Paradise with something in his heart against his brother.
 

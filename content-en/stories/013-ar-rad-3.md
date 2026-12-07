@@ -84,6 +84,8 @@ And he says: "And part of that is the tree of Tuba in Paradise, in whose shade a
 
 Imagine a tree. You ride a horse and travel under its shade for a hundred years, and you never come out of it.
 
+And in al-Bukhari and Muslim the Prophet ﷺ said: "In Paradise there is a tree in whose shade a rider travels for a hundred years without crossing it." As for its name being "Tuba," that came in a hadith whose chain has been criticised, and it was said by a number of the Salaf (the early generations).
+
 ## They disbelieve in the Most Merciful
 
 {{13:30|Thus have We sent you to a community before which [other] communities have passed on so you might recite to them that which We revealed to you, while they disbelieve in the Most Merciful. Say, "He is my Lord; there is no deity except Him. Upon Him I rely, and to Him is my return}}
@@ -106,13 +108,13 @@ One sentence with the whole religion in it. He is my Lord. There is no god besid
 
 {{13:31|And if there was any qur'an by which the mountains would be removed or the earth would be broken apart or the dead would be made to speak}}.
 
-Ibn Kathir mentions that the disbelievers demanded: move the mountains of Makkah for us so the land opens out and we can farm it. Split the earth for us. Bring our dead back to us.
+Ibn Kathir and others mention, from a number of the Tabi'in (the generation after the Companions), that the disbelievers of Quraysh demanded: move the mountains of Makkah for us so the land opens out and we can farm it. Split the earth for us. Bring our dead back to us.
 
 And the ayah says: if there were any book that did that, it would be this Qur'an. And al-Sa'di says the ayah is "making clear the excellence of the noble Qur'an over all the other revealed Books."
 
 But {{13:31|but to Allah belongs the affair entirely}}. In other words, Allah is the One who decides which signs are sent down.
 
-(This reason for the revelation was mentioned by Ibn Kathir from the narration of 'Atiyyah al-'Awfi and others, and 'Atiyyah is weak (da'if).)
+(This reason is narrated from a number of the Tabi'in with mursal chains (missing the Companion), and the connected chain of it, from 'Atiyyah al-'Awfi, is weak.)
 
 And then: {{13:31|Then have those who believed not accepted that had Allah willed, He would have guided the people, all of them}}.
 

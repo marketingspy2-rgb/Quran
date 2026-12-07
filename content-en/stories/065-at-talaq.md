@@ -30,7 +30,7 @@ You don't divorce her while she is menstruating. And you don't divorce her in a 
 
 And there's a story from the Prophet's ﷺ time that makes this clear. 'Abdullah ibn 'Umar divorced his wife while she was menstruating. So his father 'Umar went and told the Prophet ﷺ. Ibn Kathir reports from al-Bukhari: "The Messenger of Allah ﷺ became angry." In other words, he was upset. And he said: "Let him take her back, then keep her until she becomes pure, then menstruates, then becomes pure. Then if he still wants to divorce her, let him divorce her while she is pure, before he touches her. That is the waiting period that Allah has commanded."
 
-See? Even divorce has a way it's done. And there's something hidden in that way: delay. If you're angry today, you can't divorce right now because she's menstruating, for example. You have to wait. And during the wait, you might calm down.
+See? Even divorce has a way it's done. And there's something hidden in that way: delay. If you're angry today, and she's menstruating, for example, it isn't permissible for you to divorce her right now. You have to wait until she is pure, and only divorce her in a state of purity in which you have not been intimate with her. And during the wait, you might calm down.
 
 {{65:1|and keep count of the waiting period}}. In other words, count it properly. Why? Al-Sa'di says that counting the waiting period involves many rights: "fulfilling the right of Allah, the right of the divorcing husband, the right of whoever will marry her later, and her right to maintenance and the like."
 
@@ -146,7 +146,7 @@ And here is the big shift. The whole surah has been inside a house. Menstruation
 
 Why?
 
-Because the One who governs the seven heavens is the very One who told you: divorce her in a time of purity, don't put her out of her house, and provide for her as far as your means allow. In other words, the small details of your home are not far from Allah. The same command that governs the universe came down to your room.
+Because the One who governs the seven heavens is the very One who told you: divorce her in a time of purity, don't put her out of her house, and provide for her as far as your means allow. In other words, the small details of your home are not far from Allah. The same Lord who governs the universe by His command is the One who sent down His command and His law all the way to your room.
 
 And al-Sa'di says the command here is of two kinds: "the laws and religious rulings," and "the commands of creation and decree by which He governs the creation." In other words, the command that told you to divorce for the waiting period, and the command that turns the earth, come from the same source.
 
