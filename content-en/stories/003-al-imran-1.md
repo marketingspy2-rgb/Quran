@@ -278,7 +278,7 @@ And al-Sa'di says: "And by this ayah all creation is weighed: according to their
 
 And notice the prize. He didn't say: follow me and you will love Allah. He said: {{3:31|[so] Allah will love you}}. In other words, you start by loving, and Allah answers you with a greater love.
 
-And remember Al-Ma'idah? {{5:54|He will love and who will love Him}}.
+And in Surah Al-Ma'idah: {{5:54|He will love and who will love Him}}.
 
 {{3:32|Say, "Obey Allah and the Messenger." But if they turn away - then indeed, Allah does not like the disbelievers}}.
 

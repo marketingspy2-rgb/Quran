@@ -100,7 +100,7 @@ And then an ayah (verse) you'll love:
 
 Imagine it. You, an ordinary person. If you obey, you'll be in Paradise with the prophets. With the *siddiqin*, the steadfast affirmers of truth. In their company.
 
-Remember Al-Fatihah (The Opening)? {{1:7|The path of those upon whom You have bestowed favor}}. And here is the explanation: who they are.
+In Surah Al-Fatihah (The Opening): {{1:7|The path of those upon whom You have bestowed favor}}. And here is the explanation: who they are.
 
 And al-Sa'di says of the *siddiqin*: "They are those whose belief in what the messengers brought was complete."
 

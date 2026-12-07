@@ -142,7 +142,7 @@ And the end of the ayah: {{42:13|and guides to Himself whoever turns back [to Hi
 
 {{42:14|And they did not become divided until after knowledge had come to them - out of jealous animosity between themselves. And if not for a word that preceded from your Lord [postponing the penalty] until a specified time, it would have been concluded between them. And indeed, those who were granted inheritance of the Scripture after them are, concerning it, in disquieting doubt}}
 
-Remember Al-Jathiyah (The Kneeling)? {{45:17|And they did not differ except after knowledge had come to them - out of jealous animosity between themselves}}.
+In Surah Al-Jathiyah (The Kneeling): {{45:17|And they did not differ except after knowledge had come to them - out of jealous animosity between themselves}}.
 
 Almost the same words. And the same cause: *baghy*, jealous animosity.
 

@@ -80,7 +80,7 @@ And al-Sa'di compares: "The state of the Hereafter is not like the state of this
 
 In this world, if you're worn out, your brother helps you. On the Day of Resurrection, everyone is looking out for himself.
 
-And then: {{35:18|You can only warn those who fear their Lord unseen and have established prayer}}. And remember Ya-Sin? {{36:11|You can only warn one who follows the message and fears the Most Merciful unseen}}. The same quality. Fearing Him unseen.
+And then: {{35:18|You can only warn those who fear their Lord unseen and have established prayer}}. And in Surah Ya-Sin: {{36:11|You can only warn one who follows the message and fears the Most Merciful unseen}}. The same quality. Fearing Him unseen.
 
 And al-Sa'di says they are "those who fear Him in private and in public, when seen and when unseen."
 

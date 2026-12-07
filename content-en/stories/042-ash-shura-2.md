@@ -188,7 +188,7 @@ Al-Sa'di says: "They look at the Fire stealthily and sidelong, out of awe and fe
 
 You know when you're afraid of something and can't look at it directly, so you look at it out of the corner of your eye? That's it.
 
-And remember Al-Jathiyah (The Kneeling)? {{45:28|And you will see every nation kneeling [from fear]}}. And here: {{42:45|And you will see them being exposed to the Fire, humbled from humiliation}}.
+And in Surah Al-Jathiyah (The Kneeling): {{45:28|And you will see every nation kneeling [from fear]}}. And here: {{42:45|And you will see them being exposed to the Fire, humbled from humiliation}}.
 
 ## Respond
 

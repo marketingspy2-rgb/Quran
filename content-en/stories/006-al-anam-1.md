@@ -136,7 +136,7 @@ And the idols? People bring food to them!
 
 {{6:17|And if Allah should touch you with adversity, there is no remover of it except Him. And if He touches you with good - then He is over all things competent}}.
 
-And do you remember Surah Yunus (Jonah)? {{10:107|And if Allah should touch you with adversity, there is no remover of it except Him}}. Almost the same sentence.
+And in Surah Yunus (Jonah): {{10:107|And if Allah should touch you with adversity, there is no remover of it except Him}}. Almost the same sentence.
 
 So if an illness comes to you, or a worry, or poverty, who lifts it? Not the doctor in himself. Not the money in itself. They are means. The One who removes it is Allah.
 

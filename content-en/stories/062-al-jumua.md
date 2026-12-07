@@ -100,7 +100,7 @@ See? Listening again. The whole of Friday is built on you coming and listening.
 
 In real life: if you're one of those for whom Friday prayer is obligatory, and you have a shop, and the call for the sermon is made (the one given while the imam is on the minbar), you close. Even if there's a customer. And if you're in a work meeting, you get up. Even if the meeting is important.
 
-{{62:9|That is better for you, if you only knew}}. And al-Sa'di says that the one who puts this world before the religion "has lost the real loss, in the very place where he thinks he is profiting." And remember At-Taghabun? *Ghabn*, being cheated? This is it. You feel you've won a customer, and you've lost the greatest thing.
+{{62:9|That is better for you, if you only knew}}. And al-Sa'di says that the one who puts this world before the religion "has lost the real loss, in the very place where he thinks he is profiting." This is the *ghabn*, being cheated, that gives Surah At-Taghabun its name. You feel you've won a customer, and you've lost the greatest thing.
 
 {{62:10|And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often that you may succeed}}.
 
@@ -126,7 +126,7 @@ And it is reported, in another report that Ibn Kathir gives from the Musnad of A
 
 {{62:11|and left you standing}}. These words sting. And al-Sa'di says they did this "out of hurrying toward something that should not be hurried toward, and a lapse of manners."
 
-And look at the words. Remember Al-Munafiqun? They said: {{63:7|until they disband}}. They wanted people to scatter away from the Prophet ﷺ. And they couldn't. And now here: {{62:11|they rushed to it}}. The Arabic word is *infaddu*, the same word as "disband" there; Saheeh International renders it here as "rushed to it." People scattered. But not because of the hypocrites. Because of trade. And al-Biqa'i says this ayah warns against turning away from the Prophet ﷺ "in any state at all, even while in agreement." In other words, even if you're a believer, and agree with him, if you left him during his sermon for something of this world, that is "the form of hypocrisy." Not hypocrisy, but its form.
+And look at the words. In Surah Al-Munafiqun they said: {{63:7|until they disband}}. They wanted people to scatter away from the Prophet ﷺ. And they couldn't. And now here: {{62:11|they rushed to it}}. The Arabic word is *infaddu*, the same word as "disband" there; Saheeh International renders it here as "rushed to it." People scattered. But not because of the hypocrites. Because of trade. And al-Biqa'i says this ayah warns against turning away from the Prophet ﷺ "in any state at all, even while in agreement." In other words, even if you're a believer, and agree with him, if you left him during his sermon for something of this world, that is "the form of hypocrisy." Not hypocrisy, but its form.
 
 And the surah after it in the mushaf, Al-Munafiqun, closes with {{63:9|let not your wealth and your children divert you from remembrance of Allah}}. And here: {{62:11|a diversion}}. The same root. As if Al-Jumu'ah gives you the scene, and Al-Munafiqun gives you the lesson.
 

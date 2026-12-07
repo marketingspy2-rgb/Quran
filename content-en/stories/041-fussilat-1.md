@@ -100,7 +100,7 @@ But the difference: {{41:6|to whom it has been revealed}}.
 
 And then a very important word for this juz': {{41:6|so take a straight course to Him}}.
 
-Remember Ash-Shura? {{42:15|remain on a right course as you are commanded}}. And here: {{41:6|so take a straight course to Him}}. (In Arabic both come from the same word, *istiqamah*: standing straight, keeping to the right course.)
+In Surah Ash-Shura: {{42:15|remain on a right course as you are commanded}}. And here: {{41:6|so take a straight course to Him}}. (In Arabic both come from the same word, *istiqamah*: standing straight, keeping to the right course.)
 
 Al-Sa'di says that the words "to Him" contain "a pointer to sincerity." In other words, standing straight isn't only about walking correctly. It's about walking correctly "to Allah." He is the goal.
 

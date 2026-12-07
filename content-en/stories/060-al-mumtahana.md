@@ -38,7 +38,7 @@ And now the most important sentence in the ayah, the one that ties us to the thr
 
 *Tusirruna*, "you confide," means in secret. Hatib wrote the letter in secret, and gave it to the woman in secret, and she hid it in her hair. And nobody on earth knew. And Allah says: {{60:1|I am most knowing}}. Al-Sa'di says: "Even if it is hidden from the believers, it is not hidden from Allah the Exalted."
 
-Do you remember At-Tahrim (The Prohibition)? A secret between two wives, and {{66:3|I was informed by the Knowing, the Acquainted}}. And do you remember Al-Munafiqun (The Hypocrites)? A remark that Ibn Ubayy made in his gathering, and Allah sent down Qur'an about it. And now a letter in a woman's braid, out in the desert. They are all the same truth: there is no secret that can hide from Allah.
+In Surah At-Tahrim (The Prohibition), a secret between two wives, and {{66:3|I was informed by the Knowing, the Acquainted}}. And in Al-Munafiqun (The Hypocrites), a remark that Ibn Ubayy made in his gathering, and Allah sent down Qur'an about it. And now a letter in a woman's braid, out in the desert. They are all the same truth: there is no secret that can hide from Allah.
 
 {{60:2|If they gain dominance over you, they would be to you as enemies and extend against you their hands and their tongues with evil, and they wish you would disbelieve}}.
 
@@ -56,7 +56,7 @@ Hatib did it for his family. His children and relatives who were still in Makkah
 
 And here you understand why the ayah came: {{60:3|Never will your relatives or your children benefit you}}. Al-Sa'di says: "If you argue and say: we ally ourselves with the disbelievers for the sake of kinship and wealth, then your wealth and your children will be of no use to you at all against Allah."
 
-Do you remember At-Taghabun (Mutual Loss and Gain)? {{64:14|indeed, among your wives and your children are enemies to you}}. And here is the living example. Hatib didn't hate Islam. He loved his children. And his love for his children made him do something badly wrong.
+In Surah At-Taghabun (Mutual Loss and Gain): {{64:14|indeed, among your wives and your children are enemies to you}}. And here is the living example. Hatib didn't hate Islam. He loved his children. And his love for his children made him do something badly wrong.
 
 What happened next? The Prophet ﷺ said: "He has told you the truth." And in one narration: "He has told the truth; say nothing but good about him."
 

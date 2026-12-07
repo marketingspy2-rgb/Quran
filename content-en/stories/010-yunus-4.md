@@ -70,7 +70,7 @@ Al-Sa'di says: "This is proof that Moses was supplicating and Aaron (Harun) was 
 
 When the imam makes a supplication and you say "Amin," you are a partner in the supplication.
 
-{{10:89|So remain on a right course}}. Remember Surah Hud? {{11:112|So remain on a right course as you have been commanded}}. Staying on the right course (*istiqamah*) is everywhere.
+{{10:89|So remain on a right course}}. In Surah Hud: {{11:112|So remain on a right course as you have been commanded}}. Staying on the right course (*istiqamah*) is everywhere.
 
 ## I believe
 

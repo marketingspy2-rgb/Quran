@@ -146,7 +146,7 @@ And al-Sa'di points out: "This is a report about them before the sending of Muha
 
 {{2:63|And [recall] when We took your covenant, [O Children of Israel, to abide by the Torah] and We raised over you the mount, [saying], "Take what We have given you with determination}}.
 
-The mountain over their heads. Remember Al-A'raf? {{7:171|as if it was a dark cloud}}.
+The mountain over their heads. In Surah Al-A'raf: {{7:171|as if it was a dark cloud}}.
 
 {{2:63|with determination}}. Al-Sa'di says: "Meaning: with seriousness and effort." In other words, don't take the religion lazily.
 

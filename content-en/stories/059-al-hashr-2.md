@@ -173,7 +173,7 @@ Picture a man who looks after his car every day. He washes it, polishes it, give
 
 And al-Sa'di describes the result: "So they came back with the loss of both abodes, and were cheated (*ghubinu*) with a loss that cannot be made up."
 
-*Ghubinu*, "they were cheated." Do you remember this word? It's the very one we saw in At-Taghabun (Mutual Loss and Gain): {{64:9|that is the Day of Deprivation}}. (The Arabic there is *yawm al-taghabun*, from the same root, the Day when people discover who was cheated.) The Day a person discovers he was cheated. He sold the precious for the cheap. And here al-Sa'di uses the same word to describe those who forgot Allah.
+*Ghubinu*, "they were cheated." Do you remember this word? It's the very one that gives Surah At-Taghabun (Mutual Loss and Gain) its name: {{64:9|that is the Day of Deprivation}}. (The Arabic there is *yawm al-taghabun*, from the same root, the Day when people discover who was cheated.) The Day a person discovers he was cheated. He sold the precious for the cheap. And here al-Sa'di uses the same word to describe those who forgot Allah.
 
 And Ibn Kathir reports a sermon of Abu Bakr al-Siddiq, and says of its chain: "This is a good chain." Abu Bakr recited this ayah, and then said: "Where are the tyrants of old who built cities and fortified them with walls? They have come to be under the rocks and in the wells."
 
@@ -209,7 +209,7 @@ The trunk of a palm tree. Dry wood. It started crying like a child, because it l
 
 And when al-Hasan al-Basri told this hadith, he used to say: "You are more deserving of longing for the Messenger of Allah, peace and blessings be upon him, than the trunk."
 
-And do you remember Surah Al-Jumu'ah (Friday)? The sermon that some people got up from to go to the caravan, and Allah rebuked them: {{62:11|and left you standing}}. (And Ibn Kathir mentions that it was said this happened when the Friday prayer used to come before the sermon.) And the trunk yearned when the remembrance moved away from it. And the lesson is for you and me: let the wood not be more eager for remembrance than we are.
+And in Surah Al-Jumu'ah (Friday), the sermon that some people got up from to go to the caravan, and Allah rebuked them: {{62:11|and left you standing}}. (And Ibn Kathir mentions that it was said this happened when the Friday prayer used to come before the sermon.) And the trunk yearned when the remembrance moved away from it. And the lesson is for you and me: let the wood not be more eager for remembrance than we are.
 
 And the end of the ayah: {{59:21|And these examples We present to the people that perhaps they will give thought}}. Al-Sa'di says: "Nothing is more beneficial for the servant than thinking about the Qur'an and reflecting on its meanings."
 

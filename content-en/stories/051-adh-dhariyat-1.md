@@ -24,7 +24,7 @@ And al-Biqa'i has an amazing observation about the name. He says people denied t
 
 The surah named itself after something that can't be seen, to tell you: not everything you can't see doesn't exist.
 
-And do you remember At-Tur (The Mount), the surah before it in our journey? Al-Biqa'i said about it: "Since Adh-Dhariyat closed by confirming the threat, this one opened by affirming the punishment." In other words, Adh-Dhariyat says: the promise is true. And At-Tur says: and the punishment will occur.
+If you read the story of At-Tur (The Mount) before this one, al-Biqa'i says about it: "Since Adh-Dhariyat closed by confirming the threat, this one opened by affirming the punishment." In other words, Adh-Dhariyat says: the promise is true. And At-Tur says: and the punishment will occur.
 
 ## Four things that move
 
@@ -130,7 +130,7 @@ Look. Even in the definition of *ihsan* there is "seeing." That you worship Alla
 
 And with people: "by giving benefit and kindness, whether of wealth, knowledge, standing, or advice." And al-Sa'di says it even includes "kindness in word, gentle speech, and kindness to slaves and animals."
 
-And do you remember Ar-Rahman (The Most Merciful)? {{55:60|Is the reward for good [anything] but good}}. Here you see what that good is, in detail.
+And in Surah Ar-Rahman (The Most Merciful): {{55:60|Is the reward for good [anything] but good}}. Here you see what that good is, in detail.
 
 ## Three qualities
 
@@ -150,7 +150,7 @@ And here's something strange. They stood in prayer most of the night. And at the
 
 As if they're saying: O Lord, forgive us for falling short in our worship. Even in their worship they feel they fell short.
 
-And do you remember At-Tur? {{52:49|and after [the setting of] the stars}}. And Al-Qamar (The Moon): {{54:34|We saved them before dawn}}. And now: {{51:18|in the hours before dawn}}. The same time keeps coming back. The end of the night. The time of rescue, the time of glorifying Allah, and the time of asking forgiveness.
+And in Surah At-Tur: {{52:49|and after [the setting of] the stars}}. And Al-Qamar (The Moon): {{54:34|We saved them before dawn}}. And now: {{51:18|in the hours before dawn}}. The same time keeps coming back. The end of the night. The time of rescue, the time of glorifying Allah, and the time of asking forgiveness.
 
 **The third**: {{51:19|And from their properties was [given] the right of the [needy] petitioner and the deprived}}. The petitioner is the one who asks. And the deprived? Al-Sa'di says: "and those who do not ask anything of them." In other words, the person in need who is too shy to ask.
 
@@ -204,7 +204,7 @@ What does {{51:23|just as [sure as] it is that you are speaking}} mean? Al-Sa'di
 
 Right now, if you're talking, do you doubt that you're talking? No. It's obvious. With the same clarity, the promise is true.
 
-And do you remember Ar-Rahman? {{55:4|[And] taught him eloquence}}. Speech is a blessing. And here, speech has become a proof.
+And in Surah Ar-Rahman: {{55:4|[And] taught him eloquence}}. Speech is a blessing. And here, speech has become a proof.
 
 ## Abraham's guests
 
@@ -214,7 +214,7 @@ And now a story. And al-Sa'di says Allah began it with the question "Has there r
 
 {{51:24|the honored guests of Abraham}}. Who were they? Al-Sa'di says: "They were the angels Allah sent to destroy the people of Lot, and He commanded them to pass by Abraham, so they came to him in the form of guests."
 
-And do you remember Surah Al-Qamar? The story of the people of Lot. {{54:37|And they had demanded from him his guests}}. The same guests! They came to Abraham first, then they went on to Lot. With Abraham (Ibrahim) they were "honored." And the people of Lot (Lut) went after them with evil intent.
+Surah Al-Qamar tells the story of the people of Lot: {{54:37|And they had demanded from him his guests}}. The same guests! They came to Abraham first, then they went on to Lot. With Abraham (Ibrahim) they were "honored." And the people of Lot (Lut) went after them with evil intent.
 
 {{51:25|When they entered upon him and said, "[We greet you with] peace." He answered, "[And upon you] peace, [you are] a people unknown}}
 

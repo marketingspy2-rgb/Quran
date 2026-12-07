@@ -92,7 +92,7 @@ And then, suddenly.
 
 And al-Sa'di mentions: "And this is the severest that punishment can be: that they are seized off guard, heedless and at ease."
 
-And do you remember Al-A'raf (The Heights)? {{7:95|Then We exchanged in place of the bad [condition], good, until they increased [and prospered]}}. The same law of Allah (*sunnah*).
+And in Surah Al-A'raf (The Heights): {{7:95|Then We exchanged in place of the bad [condition], good, until they increased [and prospered]}}. The same law of Allah (*sunnah*).
 
 {{6:45|So the people that committed wrong were eliminated. And praise to Allah, Lord of the worlds}}.
 

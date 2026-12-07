@@ -204,7 +204,7 @@ And every new sign was greater than the one before it. In other words, it wasn't
 
 {{43:50|But when We removed from them the affliction, at once they broke their word}}
 
-Remember Ad-Dukhan? {{44:12|Our Lord, remove from us the torment; indeed, we are believers}}. And then {{44:15|Indeed, you [disbelievers] will return}}.
+In Surah Ad-Dukhan: {{44:12|Our Lord, remove from us the torment; indeed, we are believers}}. And then {{44:15|Indeed, you [disbelievers] will return}}.
 
 The same story here. They asked Moses to pray. And they promised they would be guided. And when the punishment was lifted? {{43:50|they broke their word}}. In other words, they broke the covenant.
 

@@ -102,7 +102,7 @@ And the scholars have two views on the replacing: a change of its attributes, wh
 
 Tied with chains. And their clothing is made of pitch. And pitch, *qatiran*, is a black, sticky substance that catches fire quickly. And al-Sa'di says it is "because of how fiercely the fire burns in them, its heat, and the stench of its smell."
 
-And do you remember An-Nahl (The Bee)? {{16:81|garments which protect you from the heat}}. In this world Allah gave you clothing that protects you from the heat. And the criminal on the Day of Resurrection: his clothing is the very thing that burns him.
+And in Surah An-Nahl (The Bee): {{16:81|garments which protect you from the heat}}. In this world Allah gave you clothing that protects you from the heat. And the criminal on the Day of Resurrection: his clothing is the very thing that burns him.
 
 {{14:51|So that Allah will recompense every soul for what it earned. Indeed, Allah is swift in account}}.
 

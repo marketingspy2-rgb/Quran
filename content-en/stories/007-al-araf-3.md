@@ -144,7 +144,7 @@ And how did he answer? {{7:67-68|O my people, there is not foolishness in me, bu
 
 That's a lesson for you. When someone insults you while you're giving them sincere advice, don't sink to their level. Say the truth, calmly.
 
-{{7:69|Then do you wonder that there has come to you a reminder from your Lord through a man from among you}}. And do you remember Surah Yunus? {{10:2|Have the people been amazed that We revealed [revelation] to a man from among them}}. The same amazement, in every age.
+{{7:69|Then do you wonder that there has come to you a reminder from your Lord through a man from among you}}. And in Surah Yunus: {{10:2|Have the people been amazed that We revealed [revelation] to a man from among them}}. The same amazement, in every age.
 
 {{7:69|And remember when He made you successors after the people of Noah and increased you in stature extensively}}.
 

@@ -32,7 +32,7 @@ And now tie it to our thread. The open door. Every night you go to sleep, you do
 
 Imagine it. When Allah alone is mentioned, they recoil. When their gods are mentioned, they light up with joy.
 
-Remember Ghafir? {{40:12|when Allah was called upon alone, you disbelieved}}. The same word: "alone." The problem is always with "alone."
+In Surah Ghafir: {{40:12|when Allah was called upon alone, you disbelieved}}. The same word: "alone." The problem is always with "alone."
 
 {{39:46|Say, "O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ}}
 

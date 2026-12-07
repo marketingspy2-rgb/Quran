@@ -148,7 +148,7 @@ And al-Sa'di gives an example of the unintentional oath: "like a man saying in t
 
 The man who swears he won't go near his wife. Four months at the most. And then he either comes back to her or divorces her. He doesn't leave her hanging.
 
-Remember An-Nisa'? {{4:129|and leave another hanging}}.
+In Surah An-Nisa': {{4:129|and leave another hanging}}.
 
 {{2:228|Divorced women remain in waiting for three periods}}.
 

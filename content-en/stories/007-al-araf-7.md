@@ -155,7 +155,7 @@ They have all the tools. A heart, an eye, an ear. But they don't use them.
 
 {{7:179|rather, they are more astray}}. Why? Because an animal has no mind. They do.
 
-And do you remember Al-Anfal? {{8:22|Indeed, the worst of living creatures in the sight of Allah are the deaf and dumb who do not use reason}}. The same idea.
+And in Surah Al-Anfal: {{8:22|Indeed, the worst of living creatures in the sight of Allah are the deaf and dumb who do not use reason}}. The same idea.
 
 ## The best names
 

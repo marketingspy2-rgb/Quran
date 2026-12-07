@@ -216,7 +216,7 @@ In other words, the water under the ground, the wells: Allah settled it there. A
 
 {{23:20|And [We brought forth] a tree issuing from Mount Sinai which produces oil and food for those who eat}}.
 
-The olive again. Do you remember Surah An-Nur? {{24:35|a blessed olive tree}}. There the oil was for light. And here it's for eating. And al-Sa'di says it was singled out for mention "because its place is special, in the land of the Levant (al-Sham), and because of its benefits."
+The olive again. In Surah An-Nur: {{24:35|a blessed olive tree}}. There the oil was for light. And here it's for eating. And al-Sa'di says it was singled out for mention "because its place is special, in the land of the Levant (al-Sham), and because of its benefits."
 
 {{23:21|And indeed, for you in livestock is a lesson}}. Milk, and wool, and meat.
 

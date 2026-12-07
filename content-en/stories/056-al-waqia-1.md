@@ -20,7 +20,7 @@ And in Ibn Kathir there is a hadith (a report of the Prophet's words), from Ibn 
 
 This surah is one of the surahs that made the Prophet's ﷺ hair turn gray. From the weight of what's in it.
 
-And do you remember Al-Hadid (The Iron), which came before it on our journey? Al-Hadid began with {{57:1|Whatever is in the heavens and earth exalts Allah}}. And Al-Waqi'ah, as you'll see, ends with {{56:96|So exalt the name of your Lord, the Most Great}}. Since we're reading in reverse order, we've stepped back one step and found the command whose answer came in Al-Hadid.
+For anyone coming from the story of Al-Hadid (The Iron): Al-Hadid began with {{57:1|Whatever is in the heavens and earth exalts Allah}}. And Al-Waqi'ah, as you'll see, ends with {{56:96|So exalt the name of your Lord, the Most Great}}. Since we're reading in reverse order, we've stepped back one step and found the command whose answer came in Al-Hadid.
 
 ## {{56:1|When the Occurrence occurs}}
 
@@ -76,7 +76,7 @@ Why? Al-Sa'di answers: "That is: those who were foremost in this world in hasten
 
 The people who used to get ahead of others in doing good in this world are the very same ones who get ahead to Paradise. The first to arrive at the mosque. The first to hold out a hand when someone needs it. The first to apologize when he's wrong. These are the forerunners.
 
-And do you remember Al-Hadid? {{57:21|Race toward forgiveness from your Lord}}. And now you see where the ones who raced end up.
+And in Surah Al-Hadid: {{57:21|Race toward forgiveness from your Lord}}. And now you see where the ones who raced end up.
 
 Ibn Kathir notices something in the order of the surah: "And likewise He divided them into these three kinds at the end of the surah, at the time of their death throes." In other words, the surah begins with three groups on the Day of Resurrection, and ends with the same three groups at the moment of death. Hold on to this. We'll come back to it in the second episode.
 

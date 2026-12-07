@@ -48,7 +48,7 @@ And the answer is simple: the Torah and the Gospel came down after him! How coul
 
 {{3:67|Abraham was neither a Jew nor a Christian, but he was one inclining toward truth, a Muslim [submitting to Allah]}}.
 
-Remember Al-An'am? {{6:79|inclining toward truth, and I am not of those who associate others with Allah}}.
+In Surah Al-An'am: {{6:79|inclining toward truth, and I am not of those who associate others with Allah}}.
 
 And al-Sa'di, one of the well-known scholars of tafsir (explanation of the Qur'an), says that the people most worthy of Abraham are "Muhammad ﷺ and those who believed with him." Why? Because they are "the ones who followed him, and they are more worthy of him than others."
 
