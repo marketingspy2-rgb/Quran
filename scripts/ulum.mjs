@@ -46,6 +46,20 @@ export const ULUM = [
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['kutub', 'كتاب كتاب', 15, ''], ['kayf', 'كيف تختار', 140, '']] },
 ].map(x => ({ ...x, ulum: true }));
 
+// English edition: من باب أولى keeps its labels here (the other sciences get theirs from i18n/en/data-ui3.json). They
+// are read when the section is built, since build.mjs sets QISAS_LANG after this file is loaded. The section stays out
+// of the English edition until its content is translated (content-en/extra/awla.json, see arOnly in extra.mjs).
+const ULUM_EN = {
+  awla: { t: 'All the More So', s: 'The ayah forbids the small thing, so the bigger one is forbidden all the more', unit: 'topic',
+    groups: [['mafhum', 'Get the Idea', 200, 'Start here'], ['awla', 'The Unsaid, All the More', 75, 'If the lesser is forbidden, so is the greater'],
+      ['musawi', 'The Unsaid, Just the Same', 175, 'Same meaning, same ruling'], ['qayd', 'The Other Side', 330, 'A limit in the ayah does not make the rest allowed']] },
+};
+for (const x of ULUM) {
+  const en = ULUM_EN[x.id]; if (!en) continue;
+  x.arOnly = true;
+  for (const k of Object.keys(en)) { const ar = x[k]; Object.defineProperty(x, k, { enumerable: true, get: () => process.env.QISAS_LANG === 'en' ? en[k] : ar }); }
+}
+
 // Fields each section ships besides the common ones.
 export const KEEP3 = {
   asbab: ['scene'], nuzul: ['yr', 'when'], naskh: ['steps'], mutashabih: ['da', 'db', 'ask'], muhkam: ['pair'], jam: ['when'],
