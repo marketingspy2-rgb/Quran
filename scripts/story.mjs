@@ -168,6 +168,17 @@ export function parsePages(md, file) {
   return pages;
 }
 
+// An English ayah quoted alone often opens a speech that a later ayah closes (Saheeh International: Say, "He is
+// Allah, [who is] One,): close what this part opens, and open what it closes, so no quotation mark is left hanging.
+export function closeQuotes(s) {
+  const n = (s.match(/"/g) || []).length;
+  if (n % 2 === 0) return s;
+  // the first mark opens a speech when words lead into it (Say, "… / he said, "…), else the part began inside one
+  const before = s.slice(0, s.indexOf('"')).trim();
+  const opens = !before || /[,:]$/.test(before) || /\b(say|said|says|saying|ask|asked|call|called|cried|replied|answered)$/i.test(before);
+  return opens ? s.replace(/\s*$/, '"') : '"' + s;
+}
+
 // Split one paragraph into text / verse (** with tashkeel) / bold (** without) / quote (*) segments.
 // English: {{ref|text}} is a verse, *italic* a transliterated word, **bold** emphasis.
 function inline(p, file) {
@@ -176,7 +187,7 @@ function inline(p, file) {
   let last = 0, x;
   while ((x = re.exec(p))) {
     if (x.index > last) out.push({ t: 'text', s: p.slice(last, x.index) });
-    if (x[1] != null) out.push({ t: 'verse', s: x[2].trim(), r: x[1] });
+    if (x[1] != null) out.push({ t: 'verse', s: closeQuotes(x[2].trim()), r: x[1] });
     else if (x[3] != null && !HARAKAT.test(x[3])) out.push({ t: 'bold', s: x[3].trim() });
     else if (x[4] != null && /[A-Za-z]/.test(x[4])) out.push({ t: 'em', s: x[4].trim() });
     else if ((x[1] = x[3]) != null) {
@@ -253,6 +264,31 @@ export function findAyat(surah, text, after = 0) {
 const ayahMark = n => `<span class="anum" aria-label="آية ${toAr(n)}">${toAr(n)}</span>`;
 
 const COND = /^(وللي جاي من قصة|ولو كنت ماشي معنا بالترتيب|Coming from the story of |If you['’]re reading in order,)/;
+// The writers' notes on the mushaf pages say, after each link or explanation that is not from the three tafsirs,
+// where it comes from, and end with «ملاحظة تحريرية تحتاج مراجعة» (team words). The reader sees the note with a plain
+// label instead: «تأمّل منّا» for a reflection or a link of ours, «من وين هذا؟» for the rest (a source detail).
+const ED_TAIL = /\.?\s*ملاحظة تحريرية تحتاج مراجعة\s*\)/;
+const TADABBUR = /من التدبر|تدبر|من الكاتب|تقريب|تمثيل|مثال|من عندنا|استنباط|ربط|تأمل/;
+export function readerNote(p) {
+  const fix = segs => {
+    const all = segs.map(s => s.s).join('');
+    if (!ED_TAIL.test(all)) return null;
+    const out = segs.map(s => ({ ...s }));
+    const first = out.find(s => s.t === 'text'), last = [...out].reverse().find(s => s.t === 'text');
+    const head = first && first.s.match(/\(ملاحظة([^:]{0,60}):\s*/);
+    if (!head || !last || !ED_TAIL.test(last.s)) return null;
+    // «(ملاحظة تحذيرية: …» or «(ملاحظة، ملاحظة علمية حديثة…: …»: a warning to the reader
+    const kind = head[1].trim() ? 'pv' : TADABBUR.test(all) ? 'tm' : 'pv';
+    const label = head[1].trim() ? 'تنبيه: ' : kind === 'tm' ? 'تأمّل منّا: ' : 'من وين هذا؟ ';
+    first.s = first.s.replace(head[0], p.k === 'note' ? label : '(' + label);
+    last.s = last.s.replace(ED_TAIL, p.k === 'note' ? '.' : ')');
+    return { segs: out, kind };
+  };
+  if (p.k !== 'note' && p.k !== 'p') return p;
+  const r = fix(p.segs);
+  return r ? { ...p, segs: r.segs, tm: p.k === 'note' ? r.kind : undefined } : p;
+}
+
 export function renderStory(story, narration, glossary, figures = []) {
   let wmap = null, vmap = null, wi = 0;
   const report = { words: 0, matched: 0, verses: 0, versesMatched: 0, glossed: [] };
@@ -320,7 +356,8 @@ export function renderStory(story, narration, glossary, figures = []) {
     }
     return `<p class="ayah">${inner}</p>`;
   };
-  const html = story.paras.map(p => {
+  const html = story.paras.map(p0 => {
+    const p = readerNote(p0);
     if (p.k === 'h') return `<h2>${segHTML(p.segs)}</h2>`;
     const ap = ayahPara(p);
     if (ap) return ap;
@@ -328,7 +365,7 @@ export function renderStory(story, narration, glossary, figures = []) {
     // «وللي جاي من قصة…»: a paragraph written for the reader who has just come from the story before this one.
     // The app shows it only to them (src/app.js); someone who opened this story from a link never sees it.
     const cond = p.k === 'p' && p.segs[0] && p.segs[0].t === 'text' && COND.test(p.segs[0].s.trimStart());
-    return `<p${p.k === 'note' ? ' class="note"' : cond ? ' class="cond"' : ''}>${segHTML(p.segs)}</p>`;
+    return `<p${p.k === 'note' ? ` class="note${p.tm ? ' ' + p.tm : ''}"` : cond ? ' class="cond"' : ''}>${segHTML(p.segs)}</p>`;
   });
   // Illustrations (content/illustrations.json): each figure sits right after the paragraph it belongs to.
   for (const f of [...figures].sort((a, b) => b.at - a.at)) html.splice(f.at + 1, 0, figureHTML(f));

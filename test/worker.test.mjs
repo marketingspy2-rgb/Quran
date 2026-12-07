@@ -158,3 +158,73 @@ test('pages cannot be framed by other sites; nothing is shared-cached behind the
   const locked = env({ APP_PASSWORD: 'pw' }); await page(locked, 'icons/a.png', 'x');
   assert.match((await call(locked, 'GET', '/icons/a.png')).headers.get('Cache-Control'), /^private/);
 });
+
+// ---------- with D1: notes one row each, counters added in one statement (worker/store.js) ----------
+import { memoryD1 } from './worker-server.mjs';
+const envD1 = async (extra = {}) => ({ APP: memoryKV(), DB: await memoryD1(), EDITOR_PIN: PIN, ...extra });
+
+test('with D1, notes saved at the same moment are all kept, and the KV copy follows', async () => {
+  const e = await envD1();
+  const auth = { Authorization: 'Bearer ' + (await (await unlock(e)).json()).token };
+  const ids = ['aaa111', 'bbb222', 'ccc333', 'ddd444', 'eee555', 'fff666'];
+  const rs = await Promise.all(ids.map(id => call(e, 'PUT', '/api/notes/' + id, { ...note, text: 'شرح ' + id }, auth)));
+  assert.deepStrictEqual(rs.map(r => r.status), ids.map(() => 200));
+  const doc = await (await call(e, 'GET', '/api/notes')).json();
+  assert.deepStrictEqual(doc.notes.map(n => n.id).sort(), ids);
+  assert.ok(doc.v > 0);
+  assert.strictEqual((await call(e, 'DELETE', '/api/notes/ccc333', null, auth)).status, 200);
+  const after = await (await call(e, 'GET', '/api/notes')).json();
+  assert.strictEqual(after.notes.length, 5);
+  assert.ok(after.v >= doc.v);
+  assert.strictEqual((await e.APP.get('notes', 'json')).notes.length, 5, 'admin pages still read KV "notes"');
+});
+
+test('with D1, notes already in KV are copied in once, and a deleted one does not come back', async () => {
+  const e = await envD1();
+  await e.APP.put('notes', JSON.stringify({ v: 5, notes: [{ id: 'old111', slug: 'al-ikhlas', quote: 'أحد', text: 'قديم', at: '2026-11-20T10:00:00Z' }] }));
+  const doc = await (await call(e, 'GET', '/api/notes')).json();
+  assert.deepStrictEqual(doc.notes.map(n => n.id), ['old111']);
+  assert.strictEqual(doc.v, 5);
+  const auth = { Authorization: 'Bearer ' + (await (await unlock(e)).json()).token };
+  await call(e, 'DELETE', '/api/notes/old111', null, auth);
+  assert.strictEqual((await (await call(e, 'GET', '/api/notes')).json()).notes.length, 0);
+});
+
+test('with D1, wrong PINs sent all at once still stop at the limit', async () => {
+  const e = await envD1();
+  const rs = await Promise.all(Array.from({ length: 12 }, () => unlock(e, '000000')));
+  assert.strictEqual(rs.filter(r => r.status === 401).length, 5, 'only 5 are checked');
+  assert.strictEqual((await unlock(e)).status, 429, 'then even the right PIN waits');
+  const ok = await envD1();
+  for (let i = 0; i < 3; i++) assert.strictEqual((await unlock(ok)).status, 200, 'a right PIN does not use up tries');
+  for (let i = 0; i < 4; i++) await unlock(ok, '000000');
+  assert.strictEqual((await unlock(ok)).status, 200);
+});
+
+test('with D1, the contact form takes 5 messages an hour from one address, even sent together', async () => {
+  const e = await envD1();
+  const msg = { name: 'س', text: 'رسالة تجربة طويلة', kind: 'note', ms: 9000 };
+  const rs = await Promise.all(Array.from({ length: 8 }, () => call(e, 'POST', '/api/contact', msg)));
+  assert.strictEqual(rs.filter(r => r.status === 200).length, 5);
+  assert.strictEqual(rs.filter(r => r.status === 429).length, 3);
+});
+
+// ---------- the page's script policy (worker/csp.js) and the app's versioned files ----------
+import { createHash } from 'node:crypto';
+test('an HTML page allows only its own scripts: the app file and the exact scripts written in the page as sent', async () => {
+  const e = env();
+  const shell = '<html><head><!--page--><script>var SITE_CFG=null;</script><!--/page--><script>var a=1;</script></head><body><script src="/app.abc123.js"></script></body></html>';
+  e.APP.map.set('f:index.html', { value: new TextEncoder().encode(shell).buffer, metadata: { t: 'text/html; charset=utf-8', h: 'x' } });
+  e.APP.map.set('f:app.abc123.js', { value: new TextEncoder().encode('1').buffer, metadata: { t: 'text/javascript', h: 'y' } });
+  const r = await worker.fetch(new Request('https://app.test/'), e);
+  const html = await r.text(), csp = r.headers.get('Content-Security-Policy');
+  assert.match(csp, /frame-ancestors 'none'/);
+  assert.match(csp, /script-src 'self' /);
+  assert.doesNotMatch(csp, /unsafe-inline|unsafe-eval/);
+  const inline = [...html.matchAll(/<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/g)].map(m => m[1]);
+  assert.ok(inline.length >= 2);
+  for (const t of inline) assert.ok(csp.includes("'sha256-" + createHash('sha256').update(t).digest('base64') + "'"), 'allowed: ' + t.slice(0, 40));
+  const js = await worker.fetch(new Request('https://app.test/app.abc123.js'), e);
+  assert.match(js.headers.get('Cache-Control'), /immutable/);
+  assert.doesNotMatch(js.headers.get('Content-Security-Policy'), /script-src/, 'only pages carry the script list');
+});

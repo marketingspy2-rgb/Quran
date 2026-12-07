@@ -3,7 +3,7 @@
 //   Files are uploaded through the admin Worker (qisas-admin /__app), which shares the same KV.
 // - Optional reader password (secret APP_PASSWORD): while the stories await religious review the
 //   whole app can sit behind it. Fonts, icons and the manifest stay open so the login page looks right.
-// - Extra explanations ("notes") that the editor adds from inside the app: KV key "notes".
+// - Extra explanations ("notes") that the editor adds from inside the app: one D1 row each (worker/store.js), copied to KV "notes".
 //   Reading them is open to anyone who can open the app. Writing needs a short-lived token that
 //   POST /api/unlock hands out only for the right PIN (secret EDITOR_PIN). The PIN never reaches
 //   the browser's storage, only the token does.
@@ -26,6 +26,8 @@ import { classApi } from './class.js';
 import { giftApi } from './gift.js';
 import { countApi } from './count.js';
 import { findBlock, storyBlock, sectionBlock, bootOf, inScript } from './page.js';
+import { getNotes, saveNote, tries, addTry, undoTry } from './store.js';
+import { scriptPolicy, basePolicy } from './csp.js';
 
 const enc = new TextEncoder(), dec = new TextDecoder();
 const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
@@ -40,10 +42,10 @@ const pinDigits = v => asciiDigits(v).replace(/\D/g, '');
 function safeEq(a, b) { a = String(a); b = String(b); if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; }
 function cookie(req, name) { const m = (req.headers.get('Cookie') || '').match(new RegExp('(?:^|;\\s*)' + name + '=([^;]+)')); return m ? m[1] : ''; }
 const json = (data, status = 200, extra = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...extra } });
-// The page may not be framed by another site, and no page may change the base URL or load plugins.
-// (A full script policy waits until the inline scripts move to their own files.)
+// The page may not be framed by another site, and no page may change the base URL or load plugins. An HTML page of the
+// app also gets a script policy made from the page as it is sent (worker/csp.js).
 const SEC = { 'X-Robots-Tag': 'noindex, nofollow', 'Referrer-Policy': 'no-referrer', 'X-Content-Type-Options': 'nosniff',
-  'Content-Security-Policy': "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'", 'X-Frame-Options': 'DENY' };
+  'Content-Security-Policy': basePolicy, 'X-Frame-Options': 'DENY' };
 
 const TOKEN_HOURS = 12;
 const READER_COOKIE = 'qa_reader';
@@ -74,12 +76,8 @@ async function editorOk(req, env) {
   return safeEq(t, await editorToken(env, exp));
 }
 
-// A few wrong PINs in a row lock unlocking for that address for a while.
-async function tooMany(env, ip, fail) {
-  const k = 'rl:' + ip, n = +(await env.APP.get(k) || 0);
-  if (fail) await env.APP.put(k, String(n + 1), { expirationTtl: 900 });
-  return n >= 5;
-}
+// A few wrong PINs in a row lock unlocking for that address for 15 minutes (counters: worker/store.js).
+const PIN_TRIES = 5;
 
 // Text corrections from the control panel (KV "text-edits", written by the admin Worker's /api/text/edits): each one replaces
 // the n-th `from` with `to` in one file as it is served, so a later deploy can't wipe it. Same rule as admin/worker.js applyEdits.
@@ -97,8 +95,6 @@ export function applyEdits(text, list) {
   for (const e of list || []) { const i = nthIndex(text, e.from, e.n || 0); if (i >= 0) text = text.slice(0, i) + e.to + text.slice(i + e.from.length); }
   return text;
 }
-
-async function getNotes(env) { return (await env.APP.get('notes', 'json')) || { notes: [] }; }
 
 function cleanNote(id, b) {
   const s = (v, max) => typeof v === 'string' ? v.trim().slice(0, max) : '';
@@ -141,14 +137,16 @@ async function api(req, env, url) {
   if (p === '/api/site' && req.method === 'GET') return json(publicSite(await getSite(env)));
   if (p === '/api/unlock' && req.method === 'POST') {
     const ip = req.headers.get('CF-Connecting-IP') || 'local';
-    if (await tooMany(env, ip, false)) return json({ error: 'wait' }, 429);
+    // Each try is counted before the PIN is checked, so tries sent all at once can't slip past the limit; a right PIN gives its try back.
+    const rk = 'rl:' + ip;
+    if (await tries(env, rk) >= PIN_TRIES || await addTry(env, rk, 900) > PIN_TRIES) return json({ error: 'wait' }, 429);
     let raw = '', pin = '';
     try { raw = String((await req.json()).pin || ''); pin = pinDigits(raw); } catch (e) {}
     const ok = !!env.EDITOR_PIN && await safeEqHash(pin, pinDigits(env.EDITOR_PIN));
     // For Workers Logs: why an unlock failed, never the PIN itself.
     console.log(JSON.stringify({ unlock: ok ? 'ok' : env.EDITOR_PIN ? 'wrong' : 'no-pin-set', typed: raw.length, digits: pin.length, nonAscii: /[^\x20-\x7e]/.test(raw), letters: /[^0-9\u0660-\u0669\u06F0-\u06F9\s]/.test(raw) }));
-    if (!ok) {
-      await tooMany(env, ip, true);
+    if (ok) await undoTry(env, rk);
+    else {
       await new Promise(r => setTimeout(r, 700));
       return json({ error: 'pin' }, 401);
     }
@@ -159,19 +157,15 @@ async function api(req, env, url) {
   if (m && (req.method === 'PUT' || req.method === 'DELETE')) {
     if (!(await editorOk(req, env))) return json({ error: 'locked' }, 401);
     if (!NOTE_ID.test(m[1])) return json({ error: 'id' }, 400);
-    const doc = await getNotes(env);
-    doc.notes = doc.notes.filter(n => n.id !== m[1]);
     let note = null;
     if (req.method === 'PUT') {
       let b = {}; try { b = await req.json(); } catch (e) {}
       note = cleanNote(m[1], b);
       if (!note) return json({ error: 'invalid' }, 400);
-      if (doc.notes.length >= 5000) return json({ error: 'full' }, 400);
-      doc.notes.push(note);
     }
-    doc.v = Date.now();
-    await env.APP.put('notes', JSON.stringify(doc));
-    return json({ ok: true, note, v: doc.v });
+    const r = await saveNote(env, m[1], note, 5000);
+    if (r.error) return json({ error: r.error }, 400);
+    return json({ ok: true, note, v: r.v });
   }
   if (p === '/api/contact' && req.method === 'POST') return contact(req, env);
   return json({ error: 'not found' }, 404);
@@ -197,9 +191,7 @@ async function contact(req, env) {
   if (error) return json({ error }, 400);
   const ip = req.headers.get('CF-Connecting-IP') || 'local';
   const rk = 'rc:' + (await hmac('contact-ip', ip)).slice(0, 16);
-  const n = +(await env.APP.get(rk) || 0);
-  if (n >= 5) return json({ error: 'wait' }, 429);
-  await env.APP.put(rk, String(n + 1), { expirationTtl: 3600 });
+  if (await addTry(env, rk, 3600) > 5) return json({ error: 'wait' }, 429);
   const at = new Date().toISOString();
   const id = at.replace(/[-:.TZ]/g, '') + '-' + crypto.randomUUID().slice(0, 8);
   await env.APP.put('msg:' + id, JSON.stringify({ ...m, at }), { expirationTtl: 60 * 60 * 24 * 365 });
@@ -267,13 +259,16 @@ async function serveFile(req, env, path) {
     etag = '"' + ((metadata && metadata.h) || '') + '-' + fp(pub) + (boot ? '-b' + fp(boot.html) : '') + '"';
   }
   const fresh = /(^|\/)(index\.html|sw\.js)$/.test(key) || key.endsWith('.webmanifest') || /^(en\/)?stories\//.test(key);
-  return respond(req, env, value, type, etag, fresh);
+  // app.<version>.js / .css never change under their name: kept for a year (a new version has a new name).
+  return respond(req, env, value, type, etag, /(^|\/)app\.[0-9a-f]+\.(js|css)$/.test(key) && !edits[key] ? 'immutable' : fresh);
 }
 
-function respond(req, env, value, type, etag, fresh) {
+async function respond(req, env, value, type, etag, fresh) {
   // Behind the reader password nothing may sit in a shared cache (a proxy or CDN would hand it to anyone).
-  const cache = env.APP_PASSWORD ? (fresh ? 'private, no-cache' : 'private, max-age=300') : fresh ? 'no-cache' : 'public, max-age=300';
+  const cache = fresh === 'immutable' ? (env.APP_PASSWORD ? 'private' : 'public') + ', max-age=31536000, immutable'
+    : env.APP_PASSWORD ? (fresh ? 'private, no-cache' : 'private, max-age=300') : fresh ? 'no-cache' : 'public, max-age=300';
   const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': cache, ...SEC };
+  if (type.startsWith('text/html')) head['Content-Security-Policy'] = await scriptPolicy(dec.decode(value));
   if (req.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: head });
   const range = /bytes=(\d*)-(\d*)/.exec(req.headers.get('Range') || '');
   if (range) {

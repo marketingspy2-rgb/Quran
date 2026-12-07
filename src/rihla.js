@@ -446,7 +446,7 @@ function storyEnd(el, s) {
   const b = $('rhTakeSave');
   if (b) b.onclick = () => {
     const t = $('rhTakeT').value.trim(); if (!t) { $('rhTakeT').focus(); return; }
-    addNote({ t, k: 'story', slug: s.slug, s: s.num, title: 'قصة ' + s.name + (s.sub ? ': ' + s.sub : ''), where: 'سورة ' + s.name, href: '#' + s.slug });
+    addNote({ t, k: 'story', slug: s.slug, s: s.num, title: s.noteTitle || 'قصة ' + s.name + (s.sub ? ': ' + s.sub : ''), where: s.noteWhere || 'سورة ' + s.name, href: '#' + s.slug });
     storyEnd(el, s);
     if (api.toast) api.toast('انحفظت في دفترك');
   };

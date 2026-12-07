@@ -52,7 +52,7 @@
   "ask": "Next time that voice comes and says \"later\", or \"you're no good\", what will you say back to it?"
  },
  "qs": [
-  { "f": "fh", "q": "How many times does the word \"mankind\" (al-nas) appear in the surah?", "o": ["Three times", "Four times", "Five times", "Six times"], "a": 2, "why": "Five times, and that's why it's called Surah An-Nas (Mankind)." },
+  { "f": "fh", "q": "How many times does the word \"mankind\" (al-nas) appear in the surah?", "o": ["Three times", "Four times", "Five times", "Six times"], "a": 2, "why": "Five times, and the surah itself is called Surah An-Nas (Mankind)." },
   { "f": "fh", "q": "What are the three descriptions of Allah at the start of the surah?", "o": ["Lord, Sovereign, God", "Most Merciful, Especially Merciful, King", "Creator, Provider, Lord", "Almighty, Wise, Lord"], "a": 0, "why": "The Lord of mankind, the Sovereign of mankind, the God of mankind." },
   { "f": "fh", "q": "Where does the whisperer do its work?", "o": ["In the hand", "In the chest", "On the road", "At home"], "a": 1, "why": "{{114:5|Who whispers [evil] into the breasts of mankind}}: it can't force you; all it can do is talk." },
   { "f": "fh", "q": "What did the Prophet teach the Companion to say when his donkey stumbled?", "o": ["May Satan perish", "Bismillah (in the name of Allah)", "O Gentle One", "Never mind"], "a": 1, "why": "When you say Bismillah, Satan shrinks until he is like a fly." },
