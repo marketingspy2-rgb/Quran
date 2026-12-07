@@ -76,7 +76,7 @@ A small phrase in the middle of the ayah. As if Allah is saying: who but Me forg
 
 And al-Sa'di says that they "hurried to repentance and seeking forgiveness." And along with that: "while giving it up and regretting it."
 
-Remember Al-A'raf? {{7:201|when an impulse touches them from Satan, they remember [Him]}}. The same idea.
+In Surah Al-A'raf: {{7:201|when an impulse touches them from Satan, they remember [Him]}}. The same idea.
 
 ## Do not weaken and do not grieve
 

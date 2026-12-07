@@ -72,7 +72,7 @@ In other words: is the one who guides you more worthy of being followed? Or the 
 
 {{10:38|Or do they say [about the Prophet], "He invented it?" Say, "Then bring forth a surah like it and call upon [for assistance] whomever you can besides Allah, if you should be truthful}}.
 
-Remember Surah Hud? {{11:13|Then bring ten surahs like it}}. And now: {{10:38|a surah like it}}. A single surah!
+In Surah Hud: {{11:13|Then bring ten surahs like it}}. And now: {{10:38|a surah like it}}. A single surah!
 
 And they couldn't.
 
@@ -216,7 +216,7 @@ Al-Sa'di says: "In the bounty of Allah: which is the Qur'an." And "in His mercy:
 
 And al-Sa'di explains that this joy "is a praiseworthy joy, unlike joy in the desires and pleasures of this world, or joy in falsehood; for that is blameworthy."
 
-Remember Surah Ar-Ra'd (The Thunder)? {{13:26|And they rejoice in the worldly life}}. That is the blameworthy joy. And now, the praiseworthy joy.
+In Surah Ar-Ra'd (The Thunder): {{13:26|And they rejoice in the worldly life}}. That is the blameworthy joy. And now, the praiseworthy joy.
 
 Try it. When you finish memorizing an ayah, or understanding an ayah, or a prayer in which your heart was humble and present. Rejoice. This is a joy Allah has commanded you to have.
 
@@ -234,7 +234,7 @@ And al-Sa'di draws out an important rule of fiqh (Islamic law): "This ayah is us
 
 Don't forbid anything on your own. What is lawful is lawful until evidence comes that forbids it.
 
-And remember Surah Hud? {{11:18|And who is more unjust than he who invents a lie about Allah}}. Whoever says "this is forbidden" without evidence is inventing a lie about Allah.
+And in Surah Hud: {{11:18|And who is more unjust than he who invents a lie about Allah}}. Whoever says "this is forbidden" without evidence is inventing a lie about Allah.
 
 {{10:60|Indeed, Allah is full of bounty to the people, but most of them are not grateful}}.
 

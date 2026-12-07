@@ -250,7 +250,7 @@ And remember the fifth ayah? {{28:5|and make them leaders}}. The oppressed becam
 
 Al-Sa'di says: "Among the greatest of punishments is for a person to be a leader in evil," and "just as among the greatest blessings Allah grants His servant is to make him a leader in good, guiding and guided."
 
-And remember As-Sajdah (The Prostration)? {{32:24|And We made from among them leaders guiding by Our command when they were patient}}. Leadership in good comes through patience and certainty.
+And in Surah As-Sajdah (The Prostration): {{32:24|And We made from among them leaders guiding by Our command when they were patient}}. Leadership in good comes through patience and certainty.
 
 ## What did the story teach us?
 

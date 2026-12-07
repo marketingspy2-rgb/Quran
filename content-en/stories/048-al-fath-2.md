@@ -224,7 +224,7 @@ The words that were wiped off the treaty paper, Allah placed in a Book that will
 
 Then comes the description of the Companions: {{48:29|forceful against the disbelievers, merciful among themselves}}. About the mercy among them, al-Sa'di says: "loving one another, merciful to one another, tender to one another, like a single body."
 
-Remember Al-Hujurat? {{49:10|The believers are but brothers}}. The same idea.
+In Surah Al-Hujurat: {{49:10|The believers are but brothers}}. The same idea.
 
 And {{48:29|Their mark is on their faces from the trace of prostration}}. Al-Sa'di has a beautiful line here: "When their inner selves were lit up by prayer, their outer selves were lit up too."
 

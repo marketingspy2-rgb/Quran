@@ -60,7 +60,7 @@ He said: {{12:37|That is from what my Lord has taught me}}. In other words, this
 
 And notice: "I have left" doesn't mean he was once on it and then left it. Joseph never worshipped anyone but Allah. It means: I didn't go along with them; I refused their way.
 
-{{12:38|And I have followed the religion of my fathers, Abraham, Isaac and Jacob}}. And remember Surah Ibrahim (Abraham)? {{14:40|My Lord, make me an establisher of prayer, and [many] from my descendants}}. And Joseph is one of Abraham's descendants. Abraham's prayer reaches his great-grandson, Joseph, while he sits in a prison in Egypt.
+{{12:38|And I have followed the religion of my fathers, Abraham, Isaac and Jacob}}. And in Surah Ibrahim (Abraham): {{14:40|My Lord, make me an establisher of prayer, and [many] from my descendants}}. And Joseph is one of Abraham's descendants. Abraham's prayer reaches his great-grandson, Joseph, while he sits in a prison in Egypt.
 
 {{12:38|That is from the favor of Allah upon us and upon the people, but most of the people are not grateful}}.
 
@@ -84,7 +84,7 @@ And al-Sa'di explains "separate": "Scattered among trees, stones, angels and the
 
 {{12:40|You worship not besides Him except [mere] names you have named them, you and your fathers}}. In other words, mere names. There is no power in them.
 
-And remember Surah Ar-Ra'd (The Thunder)? {{13:33|Say, "Name them}}. The same argument. Names without any reality.
+And in Surah Ar-Ra'd (The Thunder): {{13:33|Say, "Name them}}. The same argument. Names without any reality.
 
 {{12:40|Legislation is not but for Allah. He has commanded that you worship not except Him. That is the correct religion}}.
 

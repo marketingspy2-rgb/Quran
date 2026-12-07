@@ -104,7 +104,7 @@ In other words, they have work. They have shops. But when the muezzin calls to p
 
 And how were they able to? {{24:37|They fear a Day in which the hearts and eyes will [fearfully] turn about}}. Al-Sa'di says: "So because they feared that day, acting became easy for them, and so did leaving what distracts from it."
 
-Remember Ash-Shu'ara' (The Poets)? {{26:88|The Day when there will not benefit [anyone] wealth or children}}. Trade won't help on that day.
+In Surah Ash-Shu'ara' (The Poets): {{26:88|The Day when there will not benefit [anyone] wealth or children}}. Trade won't help on that day.
 
 ## The mirage
 
@@ -128,7 +128,7 @@ And these are the deeds of the disbeliever. He thinks they amount to something. 
 
 {{24:39|but finds Allah before Him, and He will pay him in full his due}}.
 
-Remember Al-Furqan (The Criterion)? {{25:23|and make them as dust dispersed}}. The same idea, in another picture.
+In Surah Al-Furqan (The Criterion): {{25:23|and make them as dust dispersed}}. The same idea, in another picture.
 
 ## Darknesses, some of them upon others
 

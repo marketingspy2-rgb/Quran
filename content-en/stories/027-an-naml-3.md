@@ -56,7 +56,7 @@ You think I want money? What Allah has given me is better than everything you ha
 
 Al-Sa'di explains: "It means nothing to me, and I do not rejoice in it; Allah has made me free of need of it."
 
-And notice: {{27:36|Rather, it is you who rejoice in your gift}}. Remember Qarun? {{28:76|Do not exult. Indeed, Allah does not like the exultant}}. Here is the same joy in wealth. Solomon didn't rejoice in it. They're the ones who rejoice.
+And notice: {{27:36|Rather, it is you who rejoice in your gift}}. In Surah Qarun: {{28:76|Do not exult. Indeed, Allah does not like the exultant}}. Here is the same joy in wealth. Solomon didn't rejoice in it. They're the ones who rejoice.
 
 {{27:37|Return to them, for we will surely come to them with soldiers that they will be powerless to encounter}}.
 

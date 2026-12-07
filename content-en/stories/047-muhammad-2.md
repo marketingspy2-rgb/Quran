@@ -112,7 +112,7 @@ Why? Al-Sa'di says: "That was not from any evidence that guided them or any proo
 
 And look at what they used to say to the disbelievers in secret: {{47:26|We will obey you in part of the matter}}. Not everything. Part. And that is the hypocrite's way: one foot here and one foot there.
 
-But {{47:26|And Allah knows what they conceal}}. Remember Al-Hujurat? {{49:18|Indeed, Allah knows the unseen [aspects] of the heavens and the earth}}. The same idea.
+But {{47:26|And Allah knows what they conceal}}. In Surah Al-Hujurat: {{49:18|Indeed, Allah knows the unseen [aspects] of the heavens and the earth}}. The same idea.
 
 {{47:27|Then how [will it be] when the angels take them in death, striking their faces and their backs}}
 
@@ -166,7 +166,7 @@ Al-Sa'di says it includes ruining the deed after you've done it "with what spoil
 
 You give charity, and then you remind the poor person that you gave to him. Or you pray, and then you're impressed with yourself. Or you do something good and spread it around so people will praise you. All of this invalidates the deed.
 
-And remember Al-Hujurat? {{49:2|lest your deeds become worthless while you perceive not}}. There it was because of raising the voice. Here it's because of reminding people of favors and admiring yourself.
+And in Surah Al-Hujurat: {{49:2|lest your deeds become worthless while you perceive not}}. There it was because of raising the voice. Here it's because of reminding people of favors and admiring yourself.
 
 {{47:34|Indeed, those who disbelieved and averted [people] from the path of Allah and then died while they were disbelievers - never will Allah forgive them}}
 

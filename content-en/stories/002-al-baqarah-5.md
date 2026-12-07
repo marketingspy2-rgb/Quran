@@ -188,7 +188,7 @@ Imagine. You see your father's killer right in front of you. And you don't touch
 
 {{2:126|And [mention] when Abraham said, "My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allah}}.
 
-Remember Surah Ibrahim (Abraham)? {{14:35|My Lord, make this city [Makkah] secure}}. And when he left Hagar (Hajar) and Ishmael (Isma'il), peace be upon him, in the valley, Hagar asked him: "Did Allah command you to do this? He said: Yes. She said: Then He will not let us be lost."
+In Surah Ibrahim (Abraham): {{14:35|My Lord, make this city [Makkah] secure}}. And when he left Hagar (Hajar) and Ishmael (Isma'il), peace be upon him, in the valley, Hagar asked him: "Did Allah command you to do this? He said: Yes. She said: Then He will not let us be lost."
 
 ## Our Lord, accept [this] from us
 

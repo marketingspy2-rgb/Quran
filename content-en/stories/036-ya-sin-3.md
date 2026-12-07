@@ -74,7 +74,7 @@ And why "a word"? Al-Sa'di says it is for emphasis. In other words, this greetin
 
 And he says: "So what do you think of the greeting of the King of kings, the Mighty Lord, the Kind, the Merciful, to the people of the home of His honor?"
 
-And remember As-Saffat? {{37:79|Peace upon Noah}}. {{37:109|Peace upon Abraham}}. {{37:120|Peace upon Moses and Aaron}}. {{37:130|Peace upon Elias}}. And at its very end: {{37:181|And peace upon the messengers}}.
+And in Surah As-Saffat: {{37:79|Peace upon Noah}}. {{37:109|Peace upon Abraham}}. {{37:120|Peace upon Moses and Aaron}}. {{37:130|Peace upon Elias}}. And at its very end: {{37:181|And peace upon the messengers}}.
 
 The peace that was for the prophets has become, here, for all the people of Paradise. {{36:58|[And] "Peace," a word from a Merciful Lord}}.
 

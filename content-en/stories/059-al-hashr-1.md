@@ -212,7 +212,7 @@ And Allah described them with a single description: {{59:8|Those are the truthfu
 
 What does "the truthful" mean here? Ibn Kathir says: "That is: these are the ones who proved their words true by their deeds." In other words, they said "we believe," and then they did something that proved that word. It wasn't just a word on the tongue.
 
-And remember Surah As-Saff? {{61:2|why do you say what you do not do}}. These people are its exact opposite. They said, and they did.
+And in Surah As-Saff: {{61:2|why do you say what you do not do}}. These people are its exact opposite. They said, and they did.
 
 ## {{59:9|They love those who emigrated to them}}
 

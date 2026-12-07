@@ -148,7 +148,7 @@ The same event. But some people came out of it headed for Paradise, and some cam
 
 And what's the difference? {{48:6|those who assume about Allah an assumption of evil nature}}.
 
-Remember Al-Hujurat? {{49:12|Indeed, some assumption is sin}}. There, it was assumptions about people. Here, it's assumptions about Allah. And that is more dangerous.
+In Surah Al-Hujurat: {{49:12|Indeed, some assumption is sin}}. There, it was assumptions about people. Here, it's assumptions about Allah. And that is more dangerous.
 
 Al-Sa'di says what they assumed: that Allah "will not support His religion nor raise His word high."
 
@@ -218,7 +218,7 @@ And the end of the ayah is an answer to them, which Ibn Kathir explains: "No one
 
 They assumed that the Prophet ﷺ and the Companions would go to Makkah and never come back. Quraysh would kill them all.
 
-And notice: {{48:12|and that was made pleasing in your hearts}}. Remember Al-Hujurat? {{49:7|but Allah has endeared to you the faith and has made it pleasing in your hearts}}.
+And notice: {{48:12|and that was made pleasing in your hearts}}. In Surah Al-Hujurat: {{49:7|but Allah has endeared to you the faith and has made it pleasing in your hearts}}.
 
 The same word. Once, faith is made pleasing in the heart. And once, an evil assumption is made pleasing in the heart.
 

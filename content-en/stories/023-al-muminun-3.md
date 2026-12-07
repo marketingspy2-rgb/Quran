@@ -144,7 +144,7 @@ All right, why doesn't the truth go along with their desires, so they'd be satis
 
 Al-Sa'di answers: "Their desires are bound up with wrongdoing, disbelief and corruption." So if the truth went along with their desires, everything would be ruined. "For the heavens and the earth only stand upright through truth and justice."
 
-Remember An-Nur (The Light)? {{24:49|But if the right is theirs, they come to him in prompt obedience}}. Whoever wants the truth to follow his desires would ruin the world.
+In Surah An-Nur (The Light): {{24:49|But if the right is theirs, they come to him in prompt obedience}}. Whoever wants the truth to follow his desires would ruin the world.
 
 {{23:71|Rather, We have brought them their message, but they, from their message, are turning away}}.
 

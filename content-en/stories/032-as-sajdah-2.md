@@ -62,7 +62,7 @@ The hadith was narrated by Ahmad and al-Tirmidhi, and al-Tirmidhi said: "hasan s
 
 Look at the journey in this hadith: from the pillars, to praying at night, to jihad, and it ended at the tongue, which he ﷺ called "what holds all of that together." In other words, the tongue is what protects these great deeds, or wastes them.
 
-And remember Al-Ahzab (The Confederates)? {{33:70|speak words of appropriate justice}}.
+And in Surah Al-Ahzab (The Confederates): {{33:70|speak words of appropriate justice}}.
 
 ## What no soul knows
 
