@@ -1,0 +1,4 @@
+[
+ "^      <p class=\"x-sub sw-intro\">We say <span lang=\"ar\">",
+ "^const bare = w => String\\(w\\)\\.replace\\(/\\["
+]
