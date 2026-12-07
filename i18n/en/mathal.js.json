@@ -1,0 +1,810 @@
+[
+[
+"<p class=\"kh-mp\">قرينا القرآن كله آية آية، ووقفنا عند كل كلمة «مثل» (جت ${AR(d.words || 0)} مرة في ${AR(d.wordVerses || 0)} آية). وبعضها مو مثل مضروب: مرة تعني الصفة، ومرة تعني الشبيه. وبعدين دورنا على الصور اللي ما فيها كلمة «مثل» بس شبّهت حال بحال (مثل السراب، وباسط كفيه إلى الماء)، وما أدخلناها إلا إذا نص مفسر معتبر إنها مثل. واللي قال بها مفسر واحد بس أو فيها خلاف، تلقاها في الجرد بعلامة «قول بعض المفسرين».</p>",
+"<p class=\"kh-mp\">We read the whole Qur'an ayah by ayah and stopped at every <i>mathal</i>, the word for a parable (it comes ${d.words || 0} times, in ${d.wordVerses || 0} ayahs). Some of them are not a parable being struck: sometimes the word means a description, sometimes “the like of”. Then we looked for the pictures that don't use the word but liken one state to another (like the mirage, or the one stretching his hands toward water), and we only took them in when a trusted mufassir says plainly that they are a parable. The ones only one mufassir names, or that scholars differ on, are marked in the list as “Some mufassirs' view”.</p>"
+],
+[
+"<span class=\"md-k\">${ic.ruler}طريقتنا في الجمع</span><h1 class=\"x-h1\">كيف جمعنا أمثال القرآن؟</h1>\n    <p class=\"x-sub\">العلماء يقسمون أمثال القرآن ثلاثة أنواع، وكل نوع جمعناه بطريقة.</p>\n    <div class=\"kh-mbig\"><span><b>${AR(S.A)}</b>مثل واضح</span><span><b>${AR(S.B)}</b>قال به بعضهم</span><span><b>${AR(S.kamina + S.mursala)}</b>كامن ومرسل</span></div>\n    <h2 class=\"x-h2\">الأمثال المصرّحة</h2>",
+"<span class=\"md-k\">${ic.ruler}How we gathered them</span><h1 class=\"x-h1\">How did we gather the parables of the Qur'an?</h1>\n    <p class=\"x-sub\">Scholars divide the parables of the Qur'an into three kinds, and we gathered each kind in its own way.</p>\n    <div class=\"kh-mbig\"><span><b>${S.A}</b>clear ${S.A === 1 ? 'parable' : 'parables'}</span><span><b>${S.B}</b>named by some</span><span><b>${S.kamina + S.mursala}</b>hidden and proverbs</span></div>\n    <h2 class=\"x-h2\">The stated parables</h2>"
+],
+[
+"<h2 class=\"x-h2\">الكامنة والمرسلة</h2>\n    <p class=\"kh-mp\">الكامنة: سأل رجل العالم الحسين بن الفضل: تطلّع أمثال العرب من القرآن؟ قال نعم، وذكر أمثال يقولها الناس ووين معناها في القرآن. والمرسلة: جمل من القرآن صارت الناس تقولها مثل الأمثال. القائمتين نقلها السيوطي في الإتقان، وأخذناها منه.</p>",
+"<h2 class=\"x-h2\">The hidden parables and the proverbs</h2>\n    <p class=\"kh-mp\">The hidden ones: a man asked the scholar al-Husayn ibn al-Fadl, “Can you find the proverbs of the Arabs in the Qur'an?” He said yes, and named sayings people use and where their meaning is in the Qur'an. The proverbs: lines of the Qur'an that people started saying the way they say proverbs. Al-Suyuti gives both lists in al-Itqan, and we took them from him.</p>"
+],
+[
+"<p class=\"x-sub mt-intro\">الله يقول: «وَلَقَدْ صَرَّفْنَا فِي هَٰذَا الْقُرْآنِ لِلنَّاسِ مِنْ كُلِّ مَثَلٍ». المثل صورة تشوفها بعينك، تفهم منها معنى ما تشوفه. هنا جمعنا كل مثل استخرجه العلماء من القرآن: الصورة، ووش تعني، ووين أنت منها.</p>",
+"<p class=\"x-sub mt-intro\">Allah says: <span class=\"x-v\" data-r=\"18:54\">“And We have certainly diversified in this Qur'an for the people from every [kind of] example”</span>. A parable is a picture you can see, that helps you grasp a meaning you can't see. Here we gathered every parable the scholars drew from the Qur'an: the picture, what it means, and where you stand in it.</p>"
+],
+[
+"${o.surah ? 'كل مثل في هالسورة: الصورة، ولمين انضربت، ووش معناها. واللي له شرح كامل تقدر تفتحه.' : 'كل مثل مصرّح في القرآن: الآية سمّته مثل، أو نص مفسر إنه مثل مضروب. لكل مثل: لمين انضرب، والصورة، والمعنى، وكلام المفسر.'}",
+"${o.surah ? 'Every parable in this surah: the picture, who it was struck for, and what it means. The ones with a full explanation, you can open.' : 'Every parable the Qur\\'an states: the ayah calls it a parable, or a mufassir says plainly that it is one. For each: who it was struck for, the picture, the meaning, and the mufassir\\'s words.'}"
+],
+[
+"<p class=\"kh-mp\">الجمع اجتهاد بمنهج واضح، وممكن غيرنا يعدّها بطريقة ثانية. المهم إن كل مثل هنا تقدر تفتحه وتقرأ آيته وكلام المفسر فيه.</p>\n    <a class=\"btn primary kh-mgo\" href=\"#${s}/j\">${ic.list}افتح كل الأمثال</a>",
+"<p class=\"kh-mp\">This count is our own careful effort with a clear method, and others may count them another way. What matters is that every parable here can be opened, with its ayah and the mufassir's words on it.</p>\n    <a class=\"btn primary kh-mgo\" href=\"#${s}/j\">${ic.list}Open every parable</a>"
+],
+[
+"<text x=\"96\" y=\"210\" style=\"--dx:300px;--dy:-120px\">كرم</text><text x=\"200\" y=\"168\" style=\"--dx:260px;--dy:-160px\">إطعام</text><text x=\"306\" y=\"214\" style=\"--dx:200px;--dy:-90px\">فك أسرى</text>",
+"<text x=\"96\" y=\"210\" style=\"--dx:300px;--dy:-120px\">giving</text><text x=\"200\" y=\"168\" style=\"--dx:260px;--dy:-160px\">feeding</text><text x=\"306\" y=\"214\" style=\"--dx:200px;--dy:-90px\">freeing</text>"
+],
+[
+"const pageAr = p => { const d = n => String(n).replace(/\\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]); const [v, pg] = String(p).split('/'); return +v > 1 ? `ج${d(v)} ص${d(pg)}` : `ص${d(pg)}`; };",
+"const pageAr = p => { const [v, pg] = String(p).split('/'); return +v > 1 ? `vol. ${v}, p. ${pg}` : `p. ${pg}`; };"
+],
+[
+"<span class=\"mt-count-l\">مثل مصرّح في القرآن<small>في ${AR(S.surahs)} سورة. وكلمة «مَثَل» بصيغها جت ${AR(d.words || 0)} مرة في ${AR(d.wordVerses || 0)} آية</small></span>",
+"<span class=\"mt-count-l\">${S.n === 1 ? 'parable' : 'parables'} the Qur'an states<small>In ${S.surahs} ${S.surahs === 1 ? 'surah' : 'surahs'}. The word <i>mathal</i> (parable) comes ${d.words || 0} times, in ${d.wordVerses || 0} ayahs</small></span>"
+],
+[
+"${v ? `<span class=\"mt-card-s\">سورة ${d.names[v.s - 1]} · ${ayahLabel(v.a)}${FILMS[e.film || e.id] ? ` <i class=\"mt-card-f\">${ic.play}فيلم</i>` : ''}</span>` : ''}",
+"${v ? `<span class=\"mt-card-s\">Surah ${d.names[v.s - 1]} · ${ayahLabel(v.a)}${FILMS[e.film || e.id] ? ` <i class=\"mt-card-f\">${ic.play}Film</i>` : ''}</span>` : ''}"
+],
+[
+"<div class=\"mt-end\" id=\"mtEnd\"><p class=\"v\">${esc(f.end[0])}</p><p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"mtAgain\">شاهد مرة ثانية</button></div>",
+"<div class=\"mt-end\" id=\"mtEnd\"><p class=\"v\" lang=\"ar\" dir=\"rtl\">${esc(f.end[0])}</p>${f.end[2] ? `<span class=\"v-en\" data-saheeh=\"${f.end[2]}\"></span>` : ''}<p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"mtAgain\">Watch again</button></div>"
+],
+[
+"<section class=\"mt-els\" aria-label=\"من وين أخذ القرآن صوره؟\"><h2 class=\"x-h2\">من وين أخذ القرآن صوره؟<small>اختر عنصر، وشوف كل الأمثال اللي فيه</small></h2>",
+"<section class=\"mt-els\" aria-label=\"Where does the Qur'an take its pictures from?\"><h2 class=\"x-h2\">Where does the Qur'an take its pictures from?<small>Pick one and see every parable it appears in</small></h2>"
+],
+[
+"<figcaption>هذا من كلام الناس، مو من القرآن. والعلماء لقوا معناه في الآية اللي تحت. <small>${esc(e.kamin.n)}، ${esc(pageAr(e.kamin.p))}</small></figcaption>",
+"<figcaption>These are people's words, not the Qur'an's. The scholars found their meaning in the ayah below. <small>${esc(e.kamin.n)}, ${esc(pageAr(e.kamin.p))}</small></figcaption>"
+],
+[
+"const title = o.surah ? `أمثال سورة ${all.names[o.surah - 1]}` : f.an ? `أمثال فيها ${(d.an || {})[f.an] || ''}` : 'كل أمثال القرآن، بترتيب المصحف';",
+"const title = o.surah ? `The parables of Surah ${K.SN[o.surah - 1]}` : f.an ? `Parables with ${((d.an || {})[f.an] || '').toLowerCase()}` : 'Every parable in the Qur\\'an, in mushaf order';"
+],
+[
+"cap.innerHTML = `${t.startsWith('﴿') ? `<span class=\"ayah\">${esc(t)}</span>` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`;",
+"cap.innerHTML = `${esc(t).replace(/﴿[^﴾]*﴾/g, a => `<span class=\"ayah\" lang=\"ar\" dir=\"rtl\">${a}</span>`)}${small ? `<small>${esc(small)}</small>` : ''}`;"
+],
+[
+"<g class=\"lbl\"><text x=\"86\" y=\"160\">ما يسمع</text><text x=\"200\" y=\"128\">ما ينطق</text><text x=\"314\" y=\"160\">ما يبصر</text></g>",
+"<g class=\"lbl\"><text x=\"86\" y=\"160\">deaf</text><text x=\"200\" y=\"128\">dumb</text><text x=\"314\" y=\"160\">blind</text></g>"
+],
+[
+"<text class=\"c1\" x=\"345\" y=\"250\">١</text><text class=\"c2\" x=\"345\" y=\"250\">٧</text><text class=\"c3\" x=\"345\" y=\"250\">٧٠٠</text>",
+"<text class=\"c1\" x=\"345\" y=\"250\">1</text><text class=\"c2\" x=\"345\" y=\"250\">7</text><text class=\"c3\" x=\"345\" y=\"250\">700</text>"
+],
+[
+"<h2 class=\"x-h2\">ووش ما حسبناه؟</h2><p class=\"kh-mp\">هذي الآيات فيها كلمة «مثل» بس ما هي مثل مضروب، وقدام كل وحدة ليش.</p>",
+"<h2 class=\"x-h2\">And what didn't we count?</h2><p class=\"kh-mp\">These ayahs have the word <i>mathal</i> but are not a parable being struck, each with why.</p>"
+],
+[
+"<span>${e.g === 'khusum' ? 'مثلهم' : 'في الصورة'}</span><span>${e.g === 'khusum' ? 'ورد القرآن' : 'في الحقيقة'}</span>",
+"<span>${e.g === 'khusum' ? 'Their parable' : 'In the picture'}</span><span>${e.g === 'khusum' ? \"The Qur'an's answer\" : 'In reality'}</span>"
+],
+[
+"`<span class=\"pill\">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`}</span>`",
+"`<span class=\"pill\">${read ? `Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`}</span>`"
+],
+[
+"<span class=\"mt-tab-a\">${esc(r[0])}</span><i aria-hidden=\"true\"></i><span class=\"mt-tab-b\">${esc(r[1])}</span>",
+"<span class=\"mt-tab-a\">${prose(r[0])}</span><i aria-hidden=\"true\"></i><span class=\"mt-tab-b\">${prose(r[1])}</span>"
+],
+[
+"<blockquote>${passage(v)}</blockquote><figcaption>سورة ${all.names[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>",
+"<blockquote lang=\"ar\" dir=\"rtl\">${passage(v)}</blockquote><span class=\"v-en\" data-saheeh=\"${v.s}:${v.a}\"></span><figcaption>Surah ${K.SN[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>"
+],
+[
+"${ic.list}كل أمثال القرآن بترتيب المصحف</a><a class=\"btn ghost\" href=\"#${s}/m\">${ic.ruler}كيف جمعناها؟</a>",
+"${ic.list}Every parable, in mushaf order</a><a class=\"btn ghost\" href=\"#${s}/m\">${ic.ruler}How did we gather them?</a>"
+],
+[
+"<span class=\"mt-k\">${ic.quote}مثل يقوله الناس</span><blockquote>«${esc(e.kamin.m)}»</blockquote>",
+"<span class=\"mt-k\">${ic.quote}A saying people use</span><blockquote>“${esc(e.kamin.m)}”</blockquote>"
+],
+[
+"aria-label=\"الموضوع\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.side}\">الكل <small>",
+"aria-label=\"Topic\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.side}\">All <small>"
+],
+[
+"'<div class=\"x-empty\"><p>ما قدرنا نجيب القائمة. تأكد من النت وجرّب مرة ثانية.</p></div>'",
+"'<div class=\"x-empty\"><p>We couldn\\'t load the list. Check your connection and try again.</p></div>'"
+],
+[
+"'بشرط: لا تنبش عليها بعدين', '﴿ثُمَّ لَا يُتْبِعُونَ مَا أَنْفَقُوا مَنًّا وَلَا أَذًى﴾'",
+"'One condition: never dig it up afterwards', '“…then do not follow up what they have spent with reminders [of it] or [other] injury”'"
+],
+[
+"<input type=\"checkbox\" id=\"mtB\"> اعرض كمان الأمثال اللي قال بها بعض المفسرين بس</label>",
+"<input type=\"checkbox\" id=\"mtB\"> Also show parables only some mufassirs name</label>"
+],
+[
+"'﴿وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِنْدَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا﴾', null",
+"'﴿وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِنْدَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا﴾', '“But the enduring good deeds are better to your Lord for reward and better for [one\\'s] hope”'"
+],
+[
+"${v.r === 'B' ? '<em>قول بعض المفسرين</em>' : v.k ? '<em>الآية سمّته مثل</em>' : ''}",
+"${v.r === 'B' ? '<em>Some mufassirs\\' view</em>' : v.k ? '<em>The ayah calls it a parable</em>' : ''}"
+],
+[
+"<b>${AR(S.mursala)}</b>آية صارت مثل<small>جمل من القرآن على ألسنة الناس</small>",
+"<b>${S.mursala}</b>${S.mursala === 1 ? 'ayah that became a proverb' : 'ayahs that became proverbs'}<small>Lines of the Qur'an on people's tongues</small>"
+],
+[
+"'﴿وَيَضْرِبُ اللَّهُ الْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ﴾', null",
+"'﴿وَيَضْرِبُ اللَّهُ الْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ﴾', '“And Allah presents examples for the people that perhaps they will be reminded”'"
+],
+[
+"'﴿مَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ إِنَّ اللَّهَ لَقَوِيٌّ عَزِيزٌ﴾', null",
+"'﴿مَا قَدَرُوا اللَّهَ حَقَّ قَدْرِهِ إِنَّ اللَّهَ لَقَوِيٌّ عَزِيزٌ﴾', '“They have not appraised Allah with true appraisal. Indeed, Allah is Powerful and Exalted in Might”'"
+],
+[
+"aria-label=\"الصورة والمعنى\"><span class=\"mt-k\">${ic.eq}الصورة والمعنى</span>",
+"aria-label=\"The picture and its meaning\"><span class=\"mt-k\">${ic.eq}The picture and its meaning</span>"
+],
+[
+"<b>${AR(S.kamina)}</b>مثل كامن<small>مثل يقوله الناس، ومعناه في آية</small>",
+"<b>${S.kamina}</b>${S.kamina === 1 ? 'hidden parable' : 'hidden parables'}<small>A saying people use, its meaning in an ayah</small>"
+],
+[
+"<b>${AR(S.khusum)}</b>أمثال الخصوم<small>مثل ضربوه، والقرآن رد عليه</small>",
+"<b>${S.khusum}</b>${S.khusum === 1 ? \"opponents' parable\" : \"opponents' parables\"}<small>A parable they struck, and the Qur'an answered it</small>"
+],
+[
+"<p><b>سورة ${all.names[o.s - 1]} · ${ayahLabel(o.a)}</b>${esc(o.d)}</p>",
+"<p><b>Surah ${K.SN[o.s - 1]} · ${ayahLabel(o.a)}</b>${esc(o.d)}</p>"
+],
+[
+"${ic.list}كل أمثال سورة ${d.names[+e.jard.split(':')[0] - 1]}${I.chev}",
+"${ic.list}Every parable in Surah ${d.names[+e.jard.split(':')[0] - 1]}${I.chev}"
+],
+[
+"'﴿وَإِنْ يَسْلُبْهُمُ الذُّبَابُ شَيْئًا لَا يَسْتَنْقِذُوهُ مِنْهُ﴾']",
+"'﴿وَإِنْ يَسْلُبْهُمُ الذُّبَابُ شَيْئًا لَا يَسْتَنْقِذُوهُ مِنْهُ﴾', '“And if the fly should steal away from them a [tiny] thing, they could not recover it from him”']"
+],
+[
+"'وصاحب الجنتين كان يقول: ﴿مَا أَظُنُّ أَنْ تَبِيدَ هَٰذِهِ أَبَدًا﴾'",
+"'And the man with two gardens used to say: “I do not think that this will perish - ever”'"
+],
+[
+"'﴿بِئْسَ مَثَلُ الْقَوْمِ الَّذِينَ كَذَّبُوا بِآيَاتِ اللَّهِ﴾']",
+"'﴿بِئْسَ مَثَلُ الْقَوْمِ الَّذِينَ كَذَّبُوا بِآيَاتِ اللَّهِ﴾', '“Wretched is the example of the people who deny the signs of Allah”']"
+],
+[
+"'﴿يَا أَيُّهَا النَّاسُ ضُرِبَ مَثَلٌ فَاسْتَمِعُوا لَهُ﴾', null",
+"'﴿يَا أَيُّهَا النَّاسُ ضُرِبَ مَثَلٌ فَاسْتَمِعُوا لَهُ﴾', '“O people, an example is presented, so listen to it”'"
+],
+[
+"'طاقة صغيرة في جدار… المشكاة', '﴿كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ﴾'",
+"'A small hollow in a wall… a niche', '“like a niche within which is a lamp”'"
+],
+[
+"say('﴿وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ﴾');",
+"say('﴿وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ﴾', '“And indeed, the weakest of homes is the home of the spider”');"
+],
+[
+"'<div class=\"x-empty\"><p>ما فيه أمثال بهالاختيار.</p></div>'",
+"'<div class=\"x-empty\"><p>No parables for this choice.</p></div>'"
+],
+[
+"`<a href=\"#${s}/j/${k}\">${AR(S.side[k])} مثل${I.chev}</a>`",
+"`<a href=\"#${s}/j/${k}\">${S.side[k]} ${S.side[k] === 1 ? 'parable' : 'parables'}${I.chev}</a>`"
+],
+[
+"'وعلى ظهره كتب… كتاب فوق كتاب', '﴿يَحْمِلُ أَسْفَارًا﴾'",
+"'With books on its back… book upon book', '“a donkey who carries volumes [of books]”'"
+],
+[
+"'هم يعرفون إن بيت العنكبوت ضعيف… بس ما شافوا نفسهم فيه'",
+"'They know a spider\\'s house is weak… but never saw themselves in it'"
+],
+[
+"'وزيته من زيتونة… ﴿لَا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ﴾'",
+"'Its oil from an olive tree… “neither of the east nor of the west”'"
+],
+[
+"'هذا المنافق: قال كلمة الإسلام وصار محسوب مع المسلمين'",
+"'This is the hypocrite: he said the word of Islam and was counted with the Muslims'"
+],
+[
+"${ic.list}كل أمثال القرآن (${AR(d.stats.n)})${I.chev}",
+"${ic.list}Every parable in the Qur'an (${d.stats.n})${I.chev}"
+],
+[
+"'﴿اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ﴾', null",
+"'﴿اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ﴾', '“like ashes which the wind blows forcefully on a stormy day”'"
+],
+[
+"'﴿لَنْ يَخْلُقُوا ذُبَابًا وَلَوِ اجْتَمَعُوا لَهُ﴾']",
+"'﴿لَنْ يَخْلُقُوا ذُبَابًا وَلَوِ اجْتَمَعُوا لَهُ﴾', '“will never create [as much as] a fly, even if they gathered together for that purpose”']"
+],
+[
+"'﴿الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ﴾', null",
+"'﴿الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ﴾', '“the glass as if it were a pearly [white] star”'"
+],
+[
+"<span class=\"mt-card-k\">«${esc(e.kamin.m)}»</span>",
+"<span class=\"mt-card-k\">“${esc(e.kamin.m)}”</span>"
+],
+[
+"'«مستمسك بالعروة الوثقى لا انفصام لها» · ابن كثير'",
+"'“Holding the firmest handhold, which never breaks” · Ibn Kathir'"
+],
+[
+"'الناس يشوفون صدقته ويمدحونه… وقلبه ما فيه إخلاص'",
+"'People see his charity and praise him… but his heart is not sincere'"
+],
+[
+"'ويوم يكون أحوج ما يكون لها، يلقاها ما لها حقيقة'",
+"'And when he needs them most, he finds there was nothing there'"
+],
+[
+"'﴿حَتَّىٰ إِذَا جَاءَهُ لَمْ يَجِدْهُ شَيْئًا﴾']",
+"'﴿حَتَّىٰ إِذَا جَاءَهُ لَمْ يَجِدْهُ شَيْئًا﴾', '“until, when he comes to it, he finds it is nothing”']"
+],
+[
+"'وأكثر من كذا: الذبابة تنزل على طيبهم وتاخذ منه'",
+"'More than that: the fly lands on their perfume and takes some'"
+],
+[
+"${o.surah ? 'من كل مثل' : 'جرد الأمثال'}</span>",
+"${o.surah ? 'Every Kind of Parable' : 'All the parables'}</span>"
+],
+[
+"'وتزيد فوق السبع مية، على قدر حال المنفق ونيته'",
+"'And more than seven hundred, by the giver\\'s state and intention'"
+],
+[
+"'العابد والمعبود، والسالب والمسلوب… كلهم ضعاف'",
+"'The worshipper and the worshipped, the thief and the robbed… all weak'"
+],
+[
+"aria-label=\"فيلم المثل: اضغط للإيقاف المؤقت\">",
+"aria-label=\"The parable's film: tap to pause\">"
+],
+[
+"'يطلبون ثوابها أحوج ما يكونون له… وما يلقونه'",
+"'They seek its reward when they need it most… and don\\'t find it'"
+],
+[
+"'هذا قلب المؤمن: فطرة صافية، وجاها نور الوحي'",
+"'This is the believer\\'s heart: a pure nature, and the light of revelation reached it'"
+],
+[
+"placeholder=\"دوّر: نار، شجرة، المنافقين...\" ",
+"placeholder=\"Search: fire, tree, hypocrites...\" "
+],
+[
+"'أرض قفر… ما فيها شجر ولا ظل', '﴿بِقِيعَةٍ﴾'",
+"'Barren land… no tree, no shade', '“a mirage in a lowland”'"
+],
+[
+"'﴿ذَٰلِكَ هُوَ الضَّلَالُ الْبَعِيدُ﴾', null",
+"'﴿ذَٰلِكَ هُوَ الضَّلَالُ الْبَعِيدُ﴾', '“That is what is extreme error”'"
+],
+[
+"'ما يسمع الحق، ولا ينطق به، ولا يبصره بقلبه'",
+"'He doesn\\'t hear the truth, speak it, or see it with his heart'"
+],
+[
+"'يوم تنكشف الحقائق، يبان إن العمل ما له أصل'",
+"'On the day the truth comes out, the deed has nothing under it'"
+],
+[
+"'﴿يَهْدِي اللَّهُ لِنُورِهِ مَنْ يَشَاءُ﴾']",
+"'﴿يَهْدِي اللَّهُ لِنُورِهِ مَنْ يَشَاءُ﴾', '“Allah guides to His light whom He wills”']"
+],
+[
+"'والمنّ والأذى يسوون بصدقة المؤمن نفس الشي'",
+"'And reminders and hurt do the same to a believer\\'s charity'"
+],
+[
+"'نخلة… وهي «لا إله إلا الله» في قلب المؤمن'",
+"'A palm tree… and it is “la ilaha illa Allah” in the believer\\'s heart'"
+],
+[
+"'نوره ما كان من قلبه… كان مستعار ممن حوله'",
+"'His light never came from his heart… it was borrowed from those around him'"
+],
+[
+"'ويوقفون حايرين إذا جات الشكوك أو المصايب'",
+"'And stand lost when doubts or troubles come'"
+],
+[
+"'كل ما يُعبد من دون الله… لو اجتمعوا كلهم'",
+"'Everything worshipped besides Allah… if they all came together'"
+],
+[
+"<p class=\"mt-v-d\">«${esc(v.d.q)}» <small>",
+"<p class=\"mt-v-d\">“${esc(v.d.q)}” <small>"
+],
+[
+"'كذا أعمال الكافر: كرم، وإطعام، وفك أسرى'",
+"'So are the disbeliever\\'s deeds: generosity, feeding, freeing captives'"
+],
+[
+"'وكذا كل من عنده كتاب الله وما ينتفع فيه'",
+"'And so is anyone who has Allah\\'s Book and gets no benefit from it'"
+],
+[
+"aria-label=\"الصوت\" aria-pressed=\"false\">",
+"aria-label=\"Sound\" aria-pressed=\"false\">"
+],
+[
+"'«فما ازدادت باتخاذه إلا ضعفا» · السعدي'",
+"'“Taking it only made her weaker” · al-Sa\\'di'"
+],
+[
+"'ظلمة الكفر والنفاق، ثم القبر، ثم النار'",
+"'The darkness of disbelief and hypocrisy, then the grave, then the Fire'"
+],
+[
+"'يتبعون الحق إذا لاح لهم، أو جا معه نفع'",
+"'They follow the truth when it shines for them, or brings them gain'"
+],
+[
+"'سدّوا آذانهم… وهربهم ما ينجيهم من الله'",
+"'They blocked their ears… but running won\\'t save them from Allah'"
+],
+[
+"'والنور اللي ما ينبت في القلب، ما يبقى'",
+"'And light that doesn\\'t grow in the heart doesn\\'t last'"
+],
+[
+"'المطر حياة للأرض… والقرآن حياة للقلوب'",
+"'Rain is life for the earth… and the Qur\\'an is life for hearts'"
+],
+[
+"<h2 class=\"x-h2\">ومن هالسورة كمان</h2>",
+"<h2 class=\"x-h2\">Also from this surah</h2>"
+],
+[
+"'أعمال كثيرة… بس ما انبنت على الإيمان'",
+"'Many deeds… but not built on faith'"
+],
+[
+"'يحفظ ويقرأ ويتعب… وما يتدبر ولا يعمل'",
+"'He memorises, reads, works hard… but doesn\\'t reflect or act'"
+],
+[
+"' ' + all.names[v.s - 1]).includes(w)",
+"' ' + K.SN[v.s - 1]).includes(w)"
+],
+[
+"'﴿أَنْبَتَتْ سَبْعَ سَنَابِلَ﴾', null",
+"'﴿أَنْبَتَتْ سَبْعَ سَنَابِلَ﴾', '“a seed [of grain] which grows seven spikes”'"
+],
+[
+"'وأمن على دمه وماله، وأخذ نصيبه معهم'",
+"'His life and wealth were safe, and he took his share with them'"
+],
+[
+"'سحابة سودا… ومطر غزير نازل من السما'",
+"'A dark cloud… and heavy rain pouring from the sky'"
+],
+[
+"${I.spark}أمثال السورة · ${AR(n)}</a>",
+"${I.spark}${n === 1 ? 'Parable' : 'Parables'} · ${n}</a>"
+],
+[
+"'﴿ذَهَبَ اللَّهُ بِنُورِهِمْ﴾', null",
+"'﴿ذَهَبَ اللَّهُ بِنُورِهِمْ﴾', '“Allah took away their light”'"
+],
+[
+"'﴿وَفَرْعُهَا فِي السَّمَاءِ﴾', null",
+"'﴿وَفَرْعُهَا فِي السَّمَاءِ﴾', '“and its branches [high] in the sky”'"
+],
+[
+"'وكذلك اللي يتخذ من دون الله أولياء'",
+"'So is whoever takes allies other than Allah'"
+],
+[
+"'شاف الطريق والخيمة والنخلة… وارتاح'",
+"'He saw the path, the tent, the palm tree… and felt at ease'"
+],
+[
+"'ذبابة… من أصغر وأحقر شي تشوفه حولك'",
+"'A fly… one of the smallest, lowliest things around you'"
+],
+[
+"'يتعب في حملها، ويقطع فيها المسافات'",
+"'It tires under them, and carries them for miles'"
+],
+[
+"'فيها علم ونور… وهو ما يدري وش فيها'",
+"'They hold knowledge and light… and it has no idea what\\'s in them'"
+],
+[
+"'ليل في البر… ظلام ما تشوف فيه يدك'",
+"'Night in the desert… so dark you can\\'t see your hand'"
+],
+[
+"'هذا المال اللي تنفقه في سبيل الله'",
+"'This is the money you spend in the way of Allah'"
+],
+[
+"'مكشوفة للشمس من طلوعها لين غروبها'",
+"'In the sun from its rising to its setting'"
+],
+[
+"'وعمله الصالح يصعد، وخيره ما ينقطع'",
+"'His good deeds rise, and his good never stops'"
+],
+[
+"'بدل الماي اللي يرجوه… لقى الحساب'",
+"'Instead of the water he hoped for… he found the reckoning'"
+],
+[
+"'ويخضرّ كل شي، ويلتف بعضه على بعض'",
+"'Everything turns green, all tangled together'"
+],
+[
+"'﴿وَاللَّهُ سَرِيعُ الْحِسَابِ﴾']",
+"'﴿وَاللَّهُ سَرِيعُ الْحِسَابِ﴾', '“and Allah is swift in account”']"
+],
+[
+"'راح الضوء… وبقي الدخان والحرارة'",
+"'The light is gone… only smoke and heat remain'"
+],
+[
+"'نور الحق قوي… وقلوبهم ما تتحمله'",
+"'The light of truth is strong… and their hearts can\\'t bear it'"
+],
+[
+"'صخرة ملسا صلبة… يسمونها الصفوان'",
+"'A hard, smooth rock… called safwan'"
+],
+[
+"'نار توقد سنين… كل ليلة حطب جديد'",
+"'A fire burning for years… new wood every night'"
+],
+[
+"${ic.hand}متى تستشهد بها؟</span>",
+"${ic.hand}When to quote it</span>"
+],
+[
+"'وطلع البيت جميل… يلمع مع الندى'",
+"'And the house came out lovely… shining with dew'"
+],
+[
+"'وظنت إنه يحميها من الحر والبرد'",
+"'She thought it would shelter her from heat and cold'"
+],
+[
+"'وطار الرماد كله… ما بقي منه شي'",
+"'And all the ash flew off… nothing left'"
+],
+[
+"'كذا أعمال الكافر: يحسبها تنفعه'",
+"'So are the disbeliever\\'s deeds: he thinks they will help him'"
+],
+[
+"'يروح النفع، ويبقى الخوف والهم'",
+"'The benefit goes, the fear and worry stay'"
+],
+[
+"'وناس ماشين في الليل وسط المطر'",
+"'And people walking at night in the rain'"
+],
+[
+"'حبة وحدة… صغيرة، ما تملى الكف'",
+"'One seed… tiny, it doesn\\'t fill your palm'"
+],
+[
+"'كذا اللي ينفق ماله رياء الناس'",
+"'So is the one who spends his wealth to be seen'"
+],
+[
+"aria-label=\"آية ${AR(f + i)}\">",
+"aria-label=\"Ayah ${AR(f + i)}\">"
+],
+[
+"aria-label=\"الأمثال بالأرقام\">",
+"aria-label=\"The parables in numbers\">"
+],
+[
+"${ic.play}شغّل الفيلم</button>",
+"${ic.play}Play the film</button>"
+],
+[
+"'﴿تَذْرُوهُ الرِّيَاحُ﴾', null",
+"'﴿تَذْرُوهُ الرِّيَاحُ﴾', '“scattered by the winds”'"
+],
+[
+"'وجات نسمة… مو عاصفة، نسمة بس'",
+"'Then a breeze came… not a storm, just a breeze'"
+],
+[
+"'وفي هالمطر ظلمات، ورعد، وبرق'",
+"'And in this rain: darkness, thunder and lightning'"
+],
+[
+"'حفظوها وقروها… وما عملوا بها'",
+"'They memorised it and read it… and didn\\'t act on it'"
+],
+[
+"'بس فيه قلوب ضعيفة ما تتحمله'",
+"'But some hearts are too weak to bear it'"
+],
+[
+"'اللي يشوفها يحسبها أرض تنبت'",
+"'Whoever sees it thinks it\\'s land that grows'"
+],
+[
+"'زيت صافي، كأنه يضوي من نفسه'",
+"'Pure oil, as if it glows by itself'"
+],
+[
+"'راسخة فيه بعلم ويقين وإخلاص'",
+"'Firm in it with knowledge, certainty and sincerity'"
+],
+[
+"'﴿نُورٌ عَلَىٰ نُورٍ﴾', null",
+"'﴿نُورٌ عَلَىٰ نُورٍ﴾', '“Light upon light”'"
+],
+[
+"'في زاوية شجرة، وقت المغرب…'",
+"'In the fork of a tree, at sunset…'"
+],
+[
+"'والمؤمن ماسك بحبل ما ينقطع'",
+"'And the believer holds a rope that never breaks'"
+],
+[
+"'ومن بعيد… يلمع شي كأنه ماي'",
+"'And far off… something shines like water'"
+],
+[
+"'كلمة طيبة… كأنها شجرة طيبة'",
+"'A good word… like a good tree'"
+],
+[
+"'الحبة الوحدة صارت سبع مية'",
+"'One seed became seven hundred'"
+],
+[
+"'وانطفت النار… وبقي الرماد'",
+"'The fire went out… and the ash remained'"
+],
+[
+"'والشمس حامية، والعطش اشتد'",
+"'The sun is hot, the thirst is growing'"
+],
+[
+"'اجتمع النوران في قلب واحد'",
+"'Two lights met in one heart'"
+],
+[
+"'بس فيه شي ما تشيله الريح…'",
+"'But there\\'s something the wind can\\'t carry off…'"
+],
+[
+"'أقل من دقيقة · بصوت هادئ'",
+"'Under a minute · soft sound'"
+],
+[
+"'عنكبوت صغيرة تبي لها بيت'",
+"'A little spider wants a home'"
+],
+[
+"'تنسج خيط… وورا الخيط خيط'",
+"'She spins a thread… and another after it'"
+],
+[
+"'ولما يحتاجهم… ما يلقى شي'",
+"'And when he needs them… he finds nothing'"
+],
+[
+"'دفنتها في الأرض، وتركتها'",
+"'You bury it in the ground and leave it'"
+],
+[
+"'زجاجة صافية، ما فيها كدر'",
+"'Clear glass, not a speck in it'"
+],
+[
+"'ثبات المؤمن في كل أحواله'",
+"'The believer stays firm, whatever comes'"
+],
+[
+"'كذا الدنيا لما تقبل عليك'",
+"'So is this world when it smiles at you'"
+],
+[
+"اقرأ القصة كاملة${I.chev}",
+"Read it in full${I.chev}"
+],
+[
+"'وجاها الماي… وطلعت نبتة'",
+"'Water reaches it… and a shoot comes up'"
+],
+[
+"'والنار تخلّف وراها رماد'",
+"'And the fire leaves ash behind'"
+],
+[
+"`${AR(list.length)} مثل`",
+"`${list.length} ${list.length === 1 ? 'parable' : 'parables'}`"
+],
+[
+"'يرجو منهم النصر والرزق'",
+"'hoping they will bring help and provision'"
+],
+[
+"'واحد جمع حطب، وطلب نار'",
+"'A man gathered firewood and wanted a fire'"
+],
+[
+"'وفوقها طبقة تراب خفيفة'",
+"'And on it, a thin layer of soil'"
+],
+[
+"'صخرة ملسا، ما عليها شي'",
+"'A smooth rock, nothing on it'"
+],
+[
+"'حمار يمشي في طريق طويل'",
+"'A donkey walking a long road'"
+],
+[
+"'يهربون من سماع الوعيد'",
+"'They run from hearing the warning'"
+],
+[
+"'عروقها ضاربة في الأرض'",
+"'Its roots reach deep into the earth'"
+],
+[
+"const S_ID = 'mathal';",
+"const S_ID = 'mathal';\n// English: what this section counts, for the tiles of «Sciences of the Qur'an» (K.unitW knows only the older sections).\nif (K.unitW) { const u0 = K.unitW; K.unitW = (id, n) => id === S_ID ? (n === 1 ? 'parable' : 'parables') : u0(id, n); }"
+],
+[
+"${ic.you}وأنت؟</span>",
+"${ic.you}And you?</span>"
+],
+[
+"'تلف وتلف، بصبر وتعب'",
+"'Round and round, patient and tired'"
+],
+[
+"<dt>لمين انضرب؟</dt>",
+"<dt>Struck for</dt>"
+],
+[
+"'فيبذر فيها، ويستنى'",
+"'So he sows it, and waits'"
+],
+[
+"'وجا وابل: مطر شديد'",
+"'Then came a downpour'"
+],
+[
+"'كوم يكبر مع الأيام'",
+"'a heap that grows day by day'"
+],
+[
+"'وتجي الريح… وتهزها'",
+"'The wind comes… and shakes it'"
+],
+[
+"'شباب، ومال، وأولاد'",
+"'youth, money, children'"
+],
+[
+"'على خلق ذبابة وحدة'",
+"'to create one single fly'"
+],
+[
+"'ويمشي له بكل أمله'",
+"'He walks toward it with all his hope'"
+],
+[
+"'ماي ينزل من السما'",
+"'Water comes down from the sky'"
+],
+[
+"aria-label=\"رجوع\">",
+"aria-label=\"Back\">"
+],
+[
+"'وجرف التراب كله…'",
+"'And swept all the soil away…'"
+],
+[
+"'إبراهيم ٢٤-٢٥'],",
+"\"Ibrahim 14:24-25\", '14:24-25'],"
+],
+[
+"'وكبرت… وتفرّعت'",
+"'It grows… and branches out'"
+],
+[
+"'وما بقي له أثر'",
+"'And no trace of it remained'"
+],
+[
+"<dt>الصورة</dt>",
+"<dt>The picture</dt>"
+],
+[
+"<dt>المعنى</dt>",
+"<dt>The meaning</dt>"
+],
+[
+"'العنكبوت ٤١'],",
+"\"Al-'Ankabut 29:41\", '29:41'],"
+],
+[
+"'مهما كان قليل'",
+"'however little it is'"
+],
+[
+"'ولمسته النار…'",
+"'Then fire touched it…'"
+],
+[
+"'البقرة ٢٦١'],",
+"\"Al-Baqarah 2:261\", '2:261'],"
+],
+[
+"'البقرة ٢٦٤'],",
+"\"Al-Baqarah 2:264\", '2:264'],"
+],
+[
+"'إبراهيم ١٨'],",
+"\"Ibrahim 14:18\", '14:18'],"
+],
+[
+"'ويتمسكون بهم'",
+"'holding on to them'"
+],
+[
+"'البقرة ١٧'],",
+"\"Al-Baqarah 2:17\", '2:17'],"
+],
+[
+"'البقرة ١٩'],",
+"\"Al-Baqarah 2:19\", '2:19'],"
+],
+[
+"'يرجون نصرهم'",
+"'hoping for help'"
+],
+[
+"'يمشي… ويمشي'",
+"'He walks… and walks'"
+],
+[
+"'وتبقى واقفة'",
+"'And it stays standing'"
+],
+[
+"'يبس… وتكسّر'",
+"'It dried… and broke apart'"
+],
+[
+"'النور ٣٩'],",
+"\"An-Nur 24:39\", '24:39'],"
+],
+[
+"'النور ٣٥'],",
+"\"An-Nur 24:35\", '24:35'],"
+],
+[
+"'الكهف ٤٥'],",
+"\"Al-Kahf 18:45\", '18:45'],"
+],
+[
+"'الجمعة ٥'],",
+"\"Al-Jumu'ah 62:5\", '62:5'],"
+],
+[
+"'في الشدائد'",
+"'in hard times'"
+],
+[
+"'الحج ٧٣'],",
+"\"Al-Hajj 22:73\", '22:73'],"
+],
+[
+"'وولّعها…'",
+"'And lit it…'"
+],
+[
+"'ورزقهم'",
+"'and provision'"
+]
+]
