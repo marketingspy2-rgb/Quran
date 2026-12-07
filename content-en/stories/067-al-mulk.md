@@ -66,7 +66,7 @@ And there's a lovely link here with the test. Allah created the sky without a fl
 
 *Masabih*, literally "lamps," means the stars; Saheeh International renders it "stars." Al-Sa'di says: "For were it not for the stars in it, it would be a dark ceiling with no beauty and no loveliness in it." In other words, the night without stars is a black ceiling. And the stars are what make it beautiful.
 
-And {{67:5|what is thrown at the devils}}. Remember Surah Al-Jinn (The Jinn)? {{72:9|whoever listens now will find a burning flame lying in wait for him}}. The same thing. The stars are an adornment, and a guard.
+And {{67:5|what is thrown at the devils}}. In Surah Al-Jinn (The Jinn), the jinn say: {{72:9|whoever listens now will find a burning flame lying in wait for him}}. The same thing. The stars are an adornment, and a guard.
 
 And then {{67:5|and have prepared for them the punishment of the Blaze}}. In other words, shooting stars for the devils in this world, and in the Hereafter the punishment of the Blaze awaits them. Al-Sa'di says: "Because they rebelled against Allah and led His servants astray."
 
@@ -206,7 +206,7 @@ The same question as in Al-Ma'arij: {{70:1|A supplicant asked}}. When? And al-Sa
 
 {{67:27|But when they see it approaching, the faces of those who disbelieve will be distressed, and it will be said, "This is that for which you used to call}}.
 
-*Zulfah*, "approaching," means near. And now, when they see it near, their faces change. Remember Al-Ma'arij? {{70:6-7|Indeed, they see it [as] distant But We see it [as] near}}. And now it has truly become near.
+*Zulfah*, "approaching," means near. And now, when they see it near, their faces change. In Surah Al-Ma'arij, Allah says of that Day: {{70:6-7|Indeed, they see it [as] distant But We see it [as] near}}. And now it has truly become near.
 
 {{67:28|Say, [O Muhammad], "Have you considered: whether Allah should cause my death and those with me or have mercy upon us, who can protect the disbelievers from a painful punishment}}.
 

@@ -66,7 +66,7 @@ The second: we didn't feed the poor. There was no connection between us and the 
 
 See how the first is with Allah, and the second is with people. Ibn Kathir puts them together: "We did not worship our Lord, nor were we good to His creation, our own kind." And al-Sa'di says: "So there was no sincerity toward the One worshipped, and no kindness or benefit to the creatures in need." In other words, they lost in both directions: neither upward nor sideways.
 
-And remember Surah Al-Insan, which came before? The righteous there were the ones who {{76:8|give food in spite of love for it to the needy, the orphan, and the captive}}. And here the people of the Fire say {{74:44|Nor did we used to feed the poor}}. The same subject, but from the other side.
+In Surah Al-Insan, the righteous are the ones who {{76:8|give food in spite of love for it to the needy, the orphan, and the captive}}. And here the people of the Fire say {{74:44|Nor did we used to feed the poor}}. The same subject, but from the other side.
 
 {{74:45|And we used to enter into vain discourse with those who engaged [in it]}}.
 

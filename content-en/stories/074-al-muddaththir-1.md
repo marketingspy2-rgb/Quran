@@ -52,7 +52,7 @@ The third: keep away from *al-rujz*, "uncleanliness." Ibn Kathir reports from Ab
 
 The fourth, and this one needs some thought. *La tamnun* means don't hold your favors over people, don't keep reminding them of what you did for them. Al-Sa'di explains it: "Do not remind people of the favors you have done them, in religion or in worldly things, so that you think much of that favor and see yourself as having the upper hand over them." And he says: "Rather, do good to people as much as you can, and forget your kindness to them."
 
-"And forget your kindness to them." Imagine if you actually lived by that. You help someone, and you forget. You don't remind them, and you don't make them feel they owe you. Remember the righteous in Surah Al-Insan (Man)? {{76:9|We wish not from you reward or gratitude}}. The same spirit.
+"And forget your kindness to them." Imagine if you actually lived by that. You help someone, and you forget. You don't remind them, and you don't make them feel they owe you. In Surah Al-Insan (Man), the righteous say: {{76:9|We wish not from you reward or gratitude}}. The same spirit.
 
 And al-Muyassar mentions a second meaning: "And do not give a gift in order to seek more than it in return." In other words, don't give a present while you're waiting for a bigger present back.
 

@@ -46,7 +46,7 @@ Then the surah shows you what will happen on that Day:
 
 {{77:8-11|So when the stars are obliterated And when the heaven is opened And when the mountains are blown away And when the messengers' time has come}}.
 
-Al-Muyassar explains it: "{{77:8|So when the stars are obliterated}} and their light is gone, and when the sky cracks apart, and when the mountains fly about and scatter and become dust that the winds carry off." Remember At-Takwir (The Wrapping) and Al-Infitar (The Breaking Apart)? The same images. The stars you find your way by at night go out. The sky that has been above you since the day you were born splits open. And the mountains, the heaviest things on earth, fly off like dust.
+Al-Muyassar explains it: "{{77:8|So when the stars are obliterated}} and their light is gone, and when the sky cracks apart, and when the mountains fly about and scatter and become dust that the winds carry off." The same images come in At-Takwir (The Wrapping) and Al-Infitar (The Breaking Apart). The stars you find your way by at night go out. The sky that has been above you since the day you were born splits open. And the mountains, the heaviest things on earth, fly off like dust.
 
 {{77:11|And when the messengers' time has come}}: al-Muyassar says, "a time and a term were set for them, for judging between them and their nations." In other words, every messenger has an appointment, on which he stands with his people before Allah.
 
