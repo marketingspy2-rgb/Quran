@@ -270,3 +270,27 @@ mark.u-qw{color:inherit;background:hsl(var(--h) 80% 60% / .25);border-radius:5px
 
 @media (min-width:640px){.u-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.u-pair{flex-direction:row;align-items:stretch}.u-pair .x-verse{flex:1}.u-pair-vs{margin:0 -16px}}
 @media (prefers-reduced-motion:reduce){.u-tile,.u-m,.u-reveal,.u-gap,.u-stop,.u-star i,.u-orbit,.u-petal,.u-core,mark.u-diff,.u-when-bar i{animation:none!important}.u-st{opacity:1;transform:none;transition:none}.u-morph-k>*,.u-morph-w>*{transition:none}}
+
+/* من باب أولى: two cards and the arrow between them */
+.u-awla{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:18px 0 6px}
+.u-awla>span:not(.u-aw-arrow){display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:var(--r-lg);background:var(--surface);box-shadow:0 1px 0 var(--line);line-height:1.6}
+.u-awla small{color:var(--muted);font-size:.78rem}
+.u-awla b{font-size:1.02rem}
+.u-aw-a b{font-size:.92rem}
+.u-aw-arrow{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:64px}
+.u-aw-arrow em{font-style:normal;font-size:.74rem;color:var(--x);white-space:nowrap}
+.u-aw-arrow i{position:relative;display:block;width:56px;height:3px;border-radius:3px;background:var(--x);transform-origin:right center}
+.u-aw-arrow i::after{content:'';position:absolute;left:-2px;top:50%;width:10px;height:10px;border-left:3px solid var(--x);border-bottom:3px solid var(--x);transform:translateY(-50%) rotate(45deg)}
+.u-awla-awla .u-aw-b{box-shadow:inset 0 0 0 2px var(--x)!important}
+.u-awla-awla .u-aw-b b{font-size:1.15rem}
+.u-awla-musawi .u-aw-arrow i{height:9px;background:none;border-top:3px solid var(--x);border-bottom:3px solid var(--x);border-radius:0}
+.u-awla-musawi .u-aw-arrow i::after{display:none}
+.u-awla-qayd .u-aw-arrow i{background:repeating-linear-gradient(90deg,var(--x) 0 6px,transparent 6px 11px)}
+.u-awla-qayd .u-aw-arrow i::before{content:'';position:absolute;left:50%;top:50%;width:22px;height:3px;background:var(--x);transform:translate(-50%,-50%) rotate(-55deg)}
+.u-awla-qayd .u-aw-b{opacity:.85}
+.u-awla.go .u-aw-arrow i{animation:uAwGrow .7s cubic-bezier(.2,.8,.2,1) both}
+.u-awla-awla.go .u-aw-b{animation:uAwPop .6s .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes uAwGrow{from{scale:.1 1;opacity:.3}to{scale:1;opacity:1}}
+@keyframes uAwPop{from{transform:scale(.92)}60%{transform:scale(1.04)}to{transform:none}}
+@media (max-width:420px){.u-awla{grid-template-columns:1fr;justify-items:stretch}.u-aw-arrow{flex-direction:row;justify-content:center}.u-aw-arrow i{transform:rotate(-90deg);width:34px;margin:12px 0}}
+@media (prefers-reduced-motion:reduce){.u-awla .u-aw-arrow i,.u-awla .u-aw-b{animation:none!important}}
