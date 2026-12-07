@@ -1168,11 +1168,11 @@ And what no one had reckoned on happened:
 
 And they said: [[7:121-122]]. {{7:121|We have believed in the Lord of the worlds}}. And why did they add {{7:122|the Lord of Moses and Aaron}}? Because Pharaoh called himself a lord. So if they'd stopped at "the Lord of the worlds," someone might have said they meant Pharaoh. So they made it specific: the Lord these two are calling to.
 
-And Ash-Shu'ara' has the same words: [[26:46-48]]. And Ta-Ha said it like this:
+And Ash-Shu'ara' has almost the same words, only with "so" (fa) at the start: [[26:46-48]]. And Ta-Ha said it like this:
 
 [[20:70]]
 
-[[20:70|in the Lord of Aaron and Moses]]. Here Aaron comes first. Al-A'raf and Ash-Shu'ara': Moses and Aaron. Ta-Ha: Aaron and Moses. The meaning is the same. But most of Ta-Ha's ayahs, from its start, end in a long "a" sound: tashqa, yakhsha, al-'ula, istawa, Tuwa, yuha. So Musa came at the end, in keeping with the pattern of the surah.
+[[20:70|in the Lord of Aaron and Moses]]. Here Aaron comes first. Al-A'raf and Ash-Shu'ara': Moses and Aaron. Ta-Ha: Aaron and Moses. The meaning is the same, and Ibn 'Ashur says that putting Aaron first here keeps the rhyme at the ends of the ayahs. Most of Ta-Ha's ayahs, from its start, end in a long "a" sound: tashqa, yakhsha, al-'ula, istawa, Tuwa, yuha. So Moses came at the end, in keeping with the pattern of the surah.
 
 And Pharaoh? In front of his whole nation, his magicians, whom he'd gathered from every city, were prostrating to Moses' Lord. People were watching. He had to do something, fast:
 
@@ -1478,7 +1478,7 @@ And Az-Zukhruf has the same final words: [[43:50]].
 
 This cycle repeated: punishment, {{7:134|O Moses, invoke for us}}, a promise, relief, breaking the promise. And each time {{43:48|greater than its sister}}.
 
-How many signs were there? The Qur'an said nine, and didn't count them in one place. Al-Sa'di counted them in his tafsir of Al-Isra': the serpent and the staff, and the flood, the locusts, the lice, the frogs and the blood, and he added to them the plague (al-rijz) and the parting of the sea. The scholars of tafsir have more than one view about which the nine are, and what's clear from the ayahs themselves is the first seven, which came with their names.
+How many signs were there? The Qur'an said nine, and didn't count them in one place. Al-Sa'di, in his tafsir of Al-Isra', gave examples of them: the serpent and the staff, and the flood, the locusts, the lice, the frogs and the blood, and the plague (al-rijz) and the parting of the sea. The scholars of tafsir have more than one view about which the nine are, and what's clear from the ayahs themselves is seven that came with their names: the staff and the hand, and the five in Al-A'raf.
 
 And Surah Al-Qamar (The Moon), which passes quickly over the nations, condensed all this into two ayahs:
 
@@ -1568,7 +1568,7 @@ And here Moses says one of the greatest things ever said in the Qur'an:
 
 [[26:62|No]]. Kalla: absolutely not. They won't overtake us. Do you remember where we heard this word before? In the same surah, at the Mount, when Moses said {{26:14|I fear that they will kill me}}, the answer came to him: "No." The word that was said to him while he was afraid, he said to his people while they were afraid. What you learn alone with your Lord is what you give people in times of hardship.
 
-[[26:62|Indeed, with me is my Lord]]. Notice the order. He didn't say "my Lord is with me." He put "with me" first. As if the most important thing in the sentence were the being-with itself. And he said "my Lord," and he said "with me," in the singular. He was the one who was sure at that moment.
+[[26:62|Indeed, with me is my Lord]]. Notice the order. He didn't say "my Lord is with me." He put "with me" first. As if the most important thing in the sentence were the being-with itself: the special being-with of support, protection and aid that Allah gives His prophets and His friends. And he said "my Lord," and he said "with me," in the singular. He was the one who was sure at that moment.
 
 [[26:62|He will guide me]]. He'll show me the way. He didn't say "He'll save me." He said "He'll guide me." Moses didn't know how. With his own eyes he saw no way out, just like them. But he was sure there was a road, and that his Lord would show it to him. Al-Sa'di says: "So Moses spoke, making them firm and telling them of his Lord's true promise."
 
@@ -1634,7 +1634,7 @@ Al-Qasas and Adh-Dhariyat, with the same verb:
 
 [[28:40|and threw them into the sea]]. The Arabic word, nabadhnahum, is used for throwing away something worthless. Like throwing away a date stone. Pharaoh, who {{28:4|exalted himself in the land}}, and his soldiers, who filled the cities, were tossed away. And Adh-Dhariyat added two words: [[51:40|and he was blameworthy]]. A mulim is someone who has done something that deserves blame. He didn't go down wronged.
 
-And do you remember where the story began? In the yamm, the river, the same word used here for the sea. Moses' mother was told: {{28:7|cast him into the river}}. The baby was thrown into the yamm and was saved, and the king was thrown into the yamm and drowned. The same water. And Al-Qasas is the one that told of both, with the same word.
+And do you remember where the story began? In the yamm, the river, the same word used here for the sea. Moses' mother was told: {{28:7|cast him into the river}}. The baby was thrown into the yamm and was saved, and the king was thrown into the yamm and drowned. The same word. And Al-Qasas is the one that told of both, with the same word.
 
 And An-Nazi'at, in its brief way: [[79:25]]. Nakal, "exemplary punishment," means a punishment that makes others take warning. "The last and the first": two punishments.
 

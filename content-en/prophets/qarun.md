@@ -260,7 +260,7 @@ And after it, an ayah that divides the punishment into kinds:
 
 [[29:40]]
 
-Four kinds, and each one took its share. And [[29:40|and among them were those whom We caused the earth to swallow]], that is Qarun, and [[29:40|and among them were those whom We drowned]], that is Pharaoh and his soldiers, along with the people of Noah. And the ayah closes with a sentence that puts the heart at rest: [[29:40|And Allah would not have wronged them]]. No one was seized except for his own sin.
+Four kinds, and each one took its share. And [[29:40|and among them were those whom We caused the earth to swallow]], that is Qarun, and [[29:40|and among them were those whom We drowned]], that is Pharaoh, Haman and their soldiers. And the ayah closes with a sentence that puts the heart at rest: [[29:40|And Allah would not have wronged them]]. No one was seized except for his own sin.
 
 And why does Al-'Ankabut take only this line from Qarun's story? Because the very next ayah is the example of the whole surah:
 

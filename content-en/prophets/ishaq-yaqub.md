@@ -352,7 +352,7 @@ And they answered:
 
 They didn't say "we will worship Allah" and stop. They said your God and the God of your fathers, and they named them. And Ibn 'Ashur says that in this way of putting it there is "a hint that they follow the example of their forebears." As if they were telling him: what you taught us, and what your father and grandfather taught you, we won't change. And they counted Ishmael among the fathers even though he was their father's uncle, and the Arabs call an uncle a father, and this is mentioned in Ishmael's section. And they closed with two phrases that shut every door: [[2:133|one God]], and after it [[2:133|And we are Muslims in submission to Him]]. And al-Sa'di says: "So they combined tawhid and action."
 
-This is the last thing the Qur'an tells about Jacob. The last thing he heard in this world was his sons' answer that they were on tawhid.
+This is the last thing the Qur'an tells about Jacob: his sons' answer, as death approached him, that they were on tawhid.
 
 But why does Al-Baqarah tell this scene? Look at the first words of the ayah: [[2:133|Or were you witnesses]]. Meaning, were you there? The words are addressed to people in Madinah who said they were on Jacob's religion, and who were telling the Muslims: become Jews or Christians and you'll be guided. Ibn 'Ashur says the ayah came as "a refutation of their claim that Jacob was on Judaism and that he instructed his sons with it." So the Qur'an says to them: your father whom you trace yourselves to, this is his instruction, and this is the answer of your twelve forefathers. And the Torah came down long after them.
 

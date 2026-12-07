@@ -89,9 +89,9 @@ And Zechariah would go in to her to check on her. And the ayah says [[3:37|Every
 
 So he asked her: [[3:37|O Mary, from where is this coming to you]]. The word *anna*, [[3:37|from where]], means just that: from where. The question of someone amazed, not the question of someone interrogating her. And she answered him with a short sentence: [[3:37|It is from Allah]], and added [[3:37|Indeed, Allah provides for whom He wills without account]]. In other words, without counting and without limit, and without reckoning by the means.
 
-Now imagine the situation. An old man, a prophet, who knows his Lord far better than this girl does. And a little girl he raised himself comes and tells him a sentence he surely knows. But there's a difference between knowing something and seeing it in front of your eyes. Now he has seen with his own eyes fruit out of its season. He has seen that the custom people go by doesn't bind his Lord. And in his chest, for years, there's been a need he never said this clearly: he wants a son. And he has grown old, and his wife doesn't give birth. The season is over, in people's language.
+Now imagine the situation. An old man, a prophet, who knows his Lord far better than this girl does. And a little girl he raised himself comes and tells him a sentence he surely knows. But there's a difference between knowing something and seeing it in front of your eyes. Now he has seen with his own eyes provision that no one brought, and the scholars of tafsir mention it was fruit out of its season. He has seen that the custom people go by doesn't bind his Lord. And in his chest, for years, there's been a need he never said this clearly: he wants a son. And he has grown old, and his wife doesn't give birth. The season is over, in people's language.
 
-But the One who brings out fruit out of its season can bring out a child out of its season.
+But the One who provides without any means can bring out a child out of its season.
 
 [[3:38]]
 
@@ -406,7 +406,7 @@ And if you want to take one thing from the whole story, take this: Zechariah did
 
 And take the second with it: he didn't ask only for himself. He was afraid for the religion after him, so a son came to him who took the Scripture with strength. Whoever asks for something while his concern in it is bigger than himself, the thing comes to him with blessing on top of it.
 
-And the third: mercy doesn't always come at the time you've set for it. Mary's provision came to her out of its season. And Zechariah's son came to him out of his season. And the surah that told his story named all of this from its first line: [[19:2]]
+And the third: mercy doesn't always come at the time you've set for it. Mary's provision came to her without any means. And Zechariah's son came to him out of his season. And the surah that told his story named all of this from its first line: [[19:2]]
 
 From here the story continues along two paths. Mary, who grew up in his care, you'll find in her story. And Jesus, whom John confirmed, you'll find in his story. And when al-Sa'di finished explaining the ayahs about John in Surah Maryam, he prayed, and we pray with him: "So may the blessings and peace of Allah be upon him, upon his father, and upon all the messengers."
 

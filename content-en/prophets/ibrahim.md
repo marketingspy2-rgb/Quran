@@ -999,7 +999,7 @@ And then he stops asking, and praises:
 
 [[14:39]]
 
-[[14:39|in old age]], meaning even though I had grown old. Al-Sa'di counts it as three blessings: that they were given to him, that they came in old age, at a time when hope is usually cut off, and that they were righteous prophets. And Ibn 'Ashur says that when Abraham had prayed for what mattered most to him, he remembered his Lord's favor on him in what he had asked for before, so he praised Him. And [[14:39|Indeed, my Lord is the Hearer of supplication]]: these are the words of someone who has tried it. He prayed for one child while he was an emigrant with no one by his side, and he was given two.
+[[14:39|in old age]], meaning even though I had grown old. Al-Sa'di counts it as three blessings: that they were given to him, that they came in old age, at a time when hope is usually cut off, and that they were righteous prophets. And Ibn 'Ashur says that when Abraham had prayed for what mattered most to him, he remembered his Lord's favor on him in what he had asked for before, so he praised Him. And [[14:39|Indeed, my Lord is the Hearer of supplication]]: these are the words of someone who has tried it. He prayed for one child while he was an emigrant with no child, and he was given two.
 
 And the last two requests:
 
