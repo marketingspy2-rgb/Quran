@@ -76,6 +76,8 @@ And Ibn Kathir reports from Imam Ahmad that when Hafsah (may Allah be pleased wi
 
 {{19:72|Then We will save those who feared Allah and leave the wrongdoers within it, on their knees}}.
 
+And many scholars, among them al-Tabari, preferred the third view: that the coming is passing over the Sirat. And the hadith of Ibn Mas'ud in al-Tirmidhi supports it: "The people will come to the Fire, then they will leave it according to their deeds."
+
 In other words, everyone will pass. But not everyone will stay.
 
 And notice that the word *jithiyyan*, "on their knees," has come back. The same word. Those who weren't saved stayed down on their knees.
@@ -148,11 +150,11 @@ Furniture falls apart. Gatherings break up. But the *subhan Allah*, "glory be to
 
 {{19:77|Then, have you seen he who disbelieved in Our verses and said, "I will surely be given wealth and children [in the next life]}}.
 
-And here is a true story, in the two Sahihs (al-Bukhari and Muslim). Khabbab ibn al-Aratt (may Allah be pleased with him) said: "I was a smith." In other words, a blacksmith. And al-'As ibn Wa'il owed him a debt.
+And here is the occasion of the ayah's revelation, and the story is in the two Sahihs (al-Bukhari and Muslim). Khabbab ibn al-Aratt (may Allah be pleased with him) said: "I was a smith." In other words, a blacksmith. And al-'As ibn Wa'il owed him a debt.
 
 He went to ask him for it. And al-'As said: I won't give it to you until you disbelieve in Muhammad.
 
-Khabbab said: I will not disbelieve, "until you die and are then resurrected."
+Khabbab said: I will not disbelieve, "until you die and are then resurrected." In other words: I will never disbelieve.
 
 So al-'As answered mockingly: when I die and am resurrected, come to me there; I'll have wealth and children, and I'll pay you.
 
@@ -364,6 +366,8 @@ In the next episode, we begin Surah Al-Kahf. A surah you read every Friday. It h
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the link with Al-Kahf: al-Biqa'i, Nazm al-Durar.
 - Hafsah's question about the coming (the report of Imam Ahmad), and the story of Khabbab and al-'As ibn Wa'il: Tafsir Ibn Kathir.
+- The story of Khabbab: Sahih al-Bukhari (4735), and Sahih Muslim (2795).
+- Al-Tabari's preference on the coming: Jami' al-Bayan; and the hadith "The people will come to the Fire": al-Tirmidhi (3159), graded sahih by al-Albani.
 - The hadith "No one is more patient with hurtful words he hears than Allah": Sahih al-Bukhari (6099), and Sahih Muslim (2804).
 
 </details>

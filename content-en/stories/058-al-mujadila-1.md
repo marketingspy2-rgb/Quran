@@ -4,7 +4,7 @@
 
 This surah begins with three words: {{58:1|Certainly has Allah heard}}. And the story it opens with isn't about an army, or a plot, or a tribe. The story is about an elderly woman, her old husband, and a word he said when he was angry.
 
-If you're reading in order, this is the last stop in the Juz' of *Qad Sami'a* (one of the thirty parts the Qur'an is divided into). Ever since the start of this juz', from Surah At-Tahrim (The Prohibition), I've been telling you that the journey would end here. And we saw Allah hearing at every stop. He heard a secret in the house of the Prophet ﷺ in At-Tahrim. He heard Ibn Ubayy's words in Al-Munafiqun (The Hypocrites). He heard Hatib's hidden letter in Al-Mumtahanah (The Woman to Be Examined). He heard the millstone plot, and saw the lamp that was put out, in Al-Hashr (The Gathering). And now we've reached the surah that calls this thing by its name.
+If you're reading in order, this is the last stop in the Juz' of *Qad Sami'a* (one of the thirty parts the Qur'an is divided into). Ever since the start of this juz', from Surah At-Tahrim (The Prohibition), I've been telling you that the journey would end here. And we saw Allah hearing at every stop. He heard a secret in the house of the Prophet ﷺ in At-Tahrim. He heard Ibn Ubayy's words in Al-Munafiqun (The Hypocrites). He knew of Hatib's hidden letter in Al-Mumtahanah (The Woman to Be Examined). He heard the millstone plot, and saw the lamp that was put out, in Al-Hashr (The Gathering). And now we've reached the surah that calls this thing by its name.
 
 Allah chose to open the surah called "Certainly has Allah heard" with a quarrel between a husband and his wife. And that is exactly the question of this whole juz': if Allah hears even what goes on between you and your family, what would change in your home?
 
@@ -125,6 +125,8 @@ Al-Sa'di says: "That is: how can they speak these words which they know have no 
 But notice the end of the ayah: {{58:2|But indeed, Allah is Pardoning and Forgiving}}. In other words, the word is ugly, but the door isn't shut. Ibn Kathir says: "That is: of what you did in the state of Jahiliyyah, and likewise of what slips out of the tongue without the speaker intending it."
 
 There's a lesson here for homes. How many times is a word said in a moment of anger that wrecks something big? The ayah calls this word what it is: objectionable and a falsehood. But right after that it opens a door: Pardoning and Forgiving.
+
+But be careful: "Pardoning and Forgiving" means Allah forgives whoever repents, not that the word goes away without any effect. Aws said it while he was angry, and even so he had to make the expiation before going back to his wife.
 
 ## The expiation, and the basket
 
@@ -274,7 +276,7 @@ Imagine that moment. You think you're finished. Everything you did in secret, Al
 
 The same hearing that exposed the hypocrites is the very same one that covered the believer.
 
-And this is what we've seen through the whole juz'. Allah heard the secret in At-Tahrim, and exposed it in order to set things right. He heard Ibn Ubayy, and exposed him in order to show up the lie. He heard Khawlah, and heard her in order to bring her relief. And He hears the believer's sins, and covers them.
+And this is what we've seen through the whole juz'. Allah heard the secret in At-Tahrim, and exposed it in order to set things right. He heard Ibn Ubayy, and exposed him in order to show up the lie. He heard Khawlah, and heard her in order to bring her relief. And He knows all the believer's sins, and covers them.
 
 And the question here is: which kind do you want to be?
 

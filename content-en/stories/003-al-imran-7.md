@@ -86,9 +86,9 @@ If you're happy that someone praised you for something good you really did, that
 
 And here, the closing.
 
-Ibn Kathir relates it from 'A'ishah. Bilal came to call the adhan (the call to prayer) for Fajr. And he found the Prophet ﷺ weeping. He said: O Messenger of Allah, why are you weeping?
+Ibn Kathir relates it from 'A'ishah (may Allah be pleased with her). The Prophet ﷺ stood the night in prayer, weeping, until Bilal came to call him to the prayer. And she asked him: O Messenger of Allah, why are you weeping, when Allah has forgiven you your past and future sins?
 
-The Prophet ﷺ said: "Woe to you, Bilal, what would stop me from weeping, when tonight there has been revealed to me: {{3:190|Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding}}." (Narrated by Ibn Hibban in his Sahih, and quoted by Ibn Kathir.)
+The Prophet ﷺ said: "Should I not be a grateful servant? And why should I not do so, when tonight there has been revealed to me: {{3:190|Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding}}." (Narrated by Ibn Hibban in his Sahih, and al-Albani judged its chain good.)
 
 Then he said: "Woe to whoever recites it and does not reflect on it."
 
@@ -248,6 +248,6 @@ In the next episode, we begin Surah Al-Baqarah. The longest surah in the Qur'an.
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The end of the surah going back to its beginning, the link with Al-Baqarah, and the explanation of "endure and remain stationed": al-Biqa'i, Nazm al-Durar.
-- The hadith of Bilal and the Prophet's ﷺ weeping, and Umm Salamah's words: Tafsir Ibn Kathir.
+- The hadith of 'A'ishah and the Prophet's ﷺ weeping ("Should I not be a grateful servant?"): Sahih Ibn Hibban (620), and al-Albani said in al-Sahihah (68): its chain is good; via Mawsu'at al-Tafsir al-Ma'thur and Ibn Kathir. And Umm Salamah's words: Tafsir Ibn Kathir.
 
 </details>

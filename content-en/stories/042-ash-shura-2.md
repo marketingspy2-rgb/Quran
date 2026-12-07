@@ -216,7 +216,7 @@ And in the first two the word is *yahabu*, "He gives": it means to give as a gif
 
 And notice something about the order: the ayah began with females: {{42:49|He gives to whom He wills female [children]}}. Before males.
 
-Remember Az-Zukhruf? When one of the idol-worshippers was given the news of a daughter, {{43:17|his face becomes dark}}. And now the Qur'an starts with daughters, and calls them a "gift."
+Remember Az-Zukhruf? When one of the idol-worshippers was given the news of a daughter, {{43:17|his face becomes dark}}. And now the Qur'an starts with daughters, and says of them: {{42:49|He gives}}. In other words, a gift from Allah.
 
 ## How does Allah speak to human beings?
 

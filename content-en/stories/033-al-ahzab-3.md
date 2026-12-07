@@ -64,7 +64,7 @@ He recited the two ayahs to her. And what did she say?
 
 Do I need to ask anyone about this? This doesn't need any thinking over.
 
-In Muslim's narration, she made a small request of him: "And I ask you not to tell any of your wives what I chose." In other words, don't tell the others what I chose. Perhaps she was hoping that one of the others would choose this world, and she would remain!
+In Muslim's narration, she made a small request of him: "And I ask you not to tell any of your wives what I chose." In other words, don't tell the others what I chose. And perhaps this was from the jealousy that is natural in every wife: she loved that he ﷺ remain hers.
 
 And the Prophet ﷺ gave her an amazing reply: "None of them will ask me without my telling her. Allah did not send me to make things hard or to seek out people's faults, but He sent me as a teacher who makes things easy." (Narrated by Muslim, 1478)
 

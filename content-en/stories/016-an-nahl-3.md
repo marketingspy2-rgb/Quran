@@ -148,7 +148,7 @@ So next time you drink a glass of milk in the morning, stop for a second. This g
 
 *Sakar*, "intoxicant." Here is a word that needs explaining, and there are two views about it. Ibn Kathir and Ibn 'Ashur say: *sakar* is the intoxicating drink, and the ayah is Makkan, it came down before wine was forbidden, when it was still permitted, and later Allah abrogated its permission. The second view: *sakar* here means pleasant, permitted food and drink. And al-Sa'di is with the first view; he says that intoxicants "were lawful before that, then Allah abrogated the permission of intoxicants."
 
-And notice: the Qur'an separated {{16:67|intoxicant}} from {{16:67|good provision}}. As if it is hinting that the intoxicant is not part of the good provision. And the prohibition came later, in Madinah.
+And notice: the Qur'an separated {{16:67|intoxicant}} from {{16:67|good provision}}. And Ibn 'Abbas says: "The intoxicant is what is forbidden of their two fruits, and the good provision is what is lawful of their two fruits." And the prohibition came later, in Madinah.
 
 ## The bee
 
@@ -250,5 +250,7 @@ In the next episode, the ayah that Ibn Mas'ud (may Allah be pleased with him) sa
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The meaning of the *wahy* to the bee and the perfection of its houses, and the hadith "Allah has spoken the truth, and your brother's stomach has lied" (al-Bukhari and Muslim, from Abu Sa'id al-Khudri): Tafsir Ibn Kathir.
 - The view that *sakar* is the intoxicating drink before it was forbidden: Tafsir Ibn Kathir; and Ibn 'Ashur, al-Tahrir wa al-Tanwir.
+- Ibn 'Abbas's words on "intoxicant and good provision": Tafsir Ibn Kathir.
+
 
 </details>

@@ -54,7 +54,7 @@ And here is an ayah with great mercy in it.
 
 {{16:106|Whoever disbelieves in Allah after his belief... except for one who is forced [to renounce his religion] while his heart is secure in faith}}.
 
-Ibn Kathir reports from Ibn 'Abbas (may Allah be pleased with them both), through the chain of al-'Awfi, that it came down about 'Ammar ibn Yasir (may Allah be pleased with them both). The idol-worshippers tortured him until he said the words of disbelief, against his will. And he came to the Prophet ﷺ to apologize, broken-hearted. So the ayah came down. (The narration of al-'Awfi from Ibn 'Abbas has weakness in its chain, and Ibn Kathir mentions it along with the views of the Followers, the generation after the Companions.)
+It is reported from Ibn 'Abbas (may Allah be pleased with them both), and from a number of the Followers (the generation after the Companions), that it came down about 'Ammar ibn Yasir (may Allah be pleased with them both). The idol-worshippers tortured him until he said the words of disbelief, against his will. And he came to the Prophet ﷺ broken-hearted, and the Prophet ﷺ asked him: "How do you find your heart?" He said: at rest in faith. (The narrations about this are many, and each one has something said about its chain, but taken together they are well known among the scholars of tafsir.)
 
 Picture the situation. A man being tortured, who says a word with his tongue while his heart is full of faith. Allah says: there is nothing against him.
 
@@ -240,7 +240,7 @@ In the next episode, we go back to Surah Al-Hijr from its beginning: {{15:2|Perh
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- The narration of the coercion ayah coming down about 'Ammar ibn Yasir (al-'Awfi from Ibn 'Abbas): Tafsir Ibn Kathir.
+- The narration of the coercion ayah coming down about 'Ammar ibn Yasir (al-'Awfi from Ibn 'Abbas, the mursal report of Abu 'Ubaydah ibn Muhammad ibn 'Ammar, and the words of al-Sha'bi, Qatadah and Abu Malik): Tafsir Ibn Kathir.
 - The link between the end of Al-Hijr and the opening of An-Nahl: al-Biqa'i, Nazm al-Durar.
 
 </details>

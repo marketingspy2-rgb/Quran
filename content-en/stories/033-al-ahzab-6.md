@@ -84,7 +84,7 @@ And this is the cure.
 
 And al-Sa'di widens the meaning: "And part of right speech is gentleness and kindness of words in addressing people, and speech that carries sincere advice."
 
-And do you remember how many words have passed us in this surah? {{33:4|That is [merely] your saying by your mouths}} in the first episode. {{33:19|they lash you with sharp tongues}} at the Trench. {{33:32|but speak with appropriate speech}} to the wives of the Prophet ﷺ. And the alarming rumors and gossip. The whole surah was about speech: lying speech, wounding speech, and good speech.
+And do you remember how many words have passed us in this surah? {{33:4|That is [merely] your saying by your mouths}} in the first episode. {{33:19|they lash you with sharp tongues}} at the Trench. {{33:32|but speak with appropriate speech}} to the wives of the Prophet ﷺ. And the alarming rumors and gossip. Much of the surah was about speech: lying speech, wounding speech, and good speech.
 
 And the result? {{33:71|He will [then] amend for you your deeds and forgive you your sins}}.
 
@@ -122,7 +122,7 @@ Small, weak man, who could die from the cold of a single night. He said: I'll ca
 
 ## The Trust in the whole surah
 
-Now go back over the whole surah, and see how it was about the Trust from the very beginning:
+Now go back over the whole surah, and see how the Trust is present in it from the very beginning. This is a link of my own, and the words of al-Qurtubi support it: "When the Exalted had made clear in this surah the rulings He made clear, He commanded holding fast to His commands."
 
 - **In the first episode:** the solemn covenant. The prophets carried the Trust of the message.
 - **At the Trench:** the hypocrites {{33:15|had already promised Allah before not to turn their backs and flee}}, and they broke the promise. And the believers were {{33:23|true to what they promised Allah}}.
@@ -131,7 +131,7 @@ Now go back over the whole surah, and see how it was about the Trust from the ve
 - **In the story of Zayd:** the Prophet ﷺ carried the Trust of conveying an ayah that held a reproach to him.
 - **And in the manners:** the Trust of the home, the Trust of speech, and the Trust of the eyes.
 
-And do you remember when we said at the end of Saba' that all of Al-Ahzab is about the Trust: who carries it, and who wastes it? This is it.
+And do you remember when we said at the end of Saba' that the Trust is a thread that ties Al-Ahzab together: who carries it, and who wastes it? This is it.
 
 ## Three kinds
 
@@ -173,10 +173,10 @@ In this juz' we read three surahs: Fatir (The Originator), Saba', and Al-Ahzab (
 
 **In Al-Ahzab:** thankfulness became a whole life. {{33:1|fear Allah}}, and al-Sa'di explained it as "be thankful for your Lord's blessing upon you by practicing taqwa of Him." And {{33:9|remember the favor of Allah upon you}} at the Trench. And Allah Himself "thanked" the wives of the Prophet ﷺ when they chose him, by limiting him to them. And Allah sends blessings upon the believers, and the believers remember Him much.
 
-So the juz' taught us three levels of thankfulness:
+So the juz' showed us three forms of thankfulness (this arrangement is my own, for reflection):
 1. **Knowing that the blessing is from Allah** (Fatir: {{35:2|Whatever Allah grants to people of mercy - none can withhold it}}).
 2. **Using the blessing in obeying Him** (Saba': {{34:13|Work, O family of David, in gratitude}}, meaning thankfulness is action, not just words).
-3. **Carrying the Trust truthfully** (Al-Ahzab: because the greatest blessing is that Allah chose you to carry His religion).
+3. **Carrying the Trust truthfully** (Al-Ahzab: because among the greatest blessings is that Allah guided you to His religion).
 
 And whoever gives thanks, Allah is *shakur*, Appreciative. He returns the thanks many times over.
 
@@ -193,6 +193,7 @@ The thread of thankfulness isn't finished. But we'll see it from another angle.
 <details>
 <summary>Sources</summary>
 
+- "When the Exalted had made clear in this surah the rulings He made clear, He commanded holding fast to His commands": al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (Al-Ahzab 72).
 - "Wanting to hurry it on, and some of them denying that it would happen," "The mere coming of the Hour, whether near or far, carries no outcome or benefit in itself. The outcome, the loss and the gain, the misery and the happiness, is only this: does the servant deserve punishment, or does he deserve reward?", "But it is a wish whose time has passed, so it brought them nothing but grief and regret," "They wanted to get satisfaction from those who had led them astray," "All of you shared in disbelief and sins, so you share in the punishment," "speech that agrees with what is right, or comes close to it when certainty is not possible," "And part of right speech is gentleness and kindness of words in addressing people, and speech that carries sincere advice," "For with taqwa matters are set straight, and every feared thing is warded off," "carrying out the commands and avoiding what is forbidden, in private and in secret just as in public," "an offer of choice, not of compulsion," "out of fear that they would not fulfill what they were made to carry, not out of disobedience to their Lord nor out of lack of interest in His reward," the groups of people in relation to the Trust, "Hypocrites, who made it look as if they carried it outwardly but not inwardly," "And idol-worshippers, who abandoned it outwardly and inwardly," "And believers, who carry it out outwardly and inwardly," "So to Him, the Exalted, belongs praise, for He closed this ayah with these two noble names, which point to the completeness of Allah's forgiveness and the vastness of His mercy," and "be thankful for your Lord's blessing upon you by practicing taqwa of Him" (ayah 1): al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "Moses, peace be upon him, was a shy man who kept himself covered; nothing of his skin could be seen, out of his shyness" and "and they saw him unclothed, in the finest form Allah had created" (al-Bukhari), the hadith "May Allah have mercy on Moses; he was hurt with more than this, and he was patient" (the two Sahihs), the views of the early generations on the Trust, "There is no contradiction between any of these views; rather, they agree and come back to this: that it is moral responsibility, accepting the commands and prohibitions with their condition, which is that if one carries them out he is rewarded, and if he abandons them he is punished," and Ibn 'Abbas's saying "They disliked it and feared it, without any disobedience, but out of reverence for the religion of Allah, lest they fail to fulfill it": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - "The prohibition of obeying the opponents, whether they are open or concealed": al-Biqa'i, Nazm al-Durar (the start of Surah Al-Ahzab).

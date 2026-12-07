@@ -126,6 +126,8 @@ Joseph's inclination, which he left for Allah's sake, became a good deed for him
 
 And Ibn Kathir mentions other views on the meaning of *hamm*. And he mentions that some of the scholars of tafsir said the meaning is: had it not been for the proof, he would have inclined to her. In other words, he never had an inclination at all. And Ibn Kathir says: "And this view is questionable from the point of view of the Arabic language."
 
+But al-Shinqiti, in Adwa' al-Bayan, sees the opposite, and says this view is "the most consistent of the views with the rules of the Arabic language." And on both views, Joseph (peace be upon him) did nothing that brings blame on him, and Allah Himself testified that he was of {{12:24|Our chosen servants}}.
+
 What was the proof?
 
 There are many reports in the books. Some said he saw an image of his father. And some said he saw writing on the wall. And others besides.
@@ -249,5 +251,7 @@ In the next episode, Joseph is in prison. Innocent, and wronged. But even there,
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadith "And if he intends a bad deed and does not do it" (the two Sahihs), the views on the inclination and the proof, and al-Tabari's words on leaving the proof unspecified: Tafsir Ibn Kathir.
+- Al-Shinqiti's words on the meaning of *hamm*: Adwa' al-Bayan.
+
 
 </details>

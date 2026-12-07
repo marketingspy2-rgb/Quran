@@ -238,7 +238,7 @@ Remember Bilqis (the Queen of Sheba) and her throne? And Pharaoh and his soldier
 
 And al-Sa'di explains it as being on the Day of Resurrection: you see the mountains as firm, but they "have crumbled, then fade away and become scattered dust."
 
-(some modern writers take ayah 88 as referring to the movement of the earth in this world, while the context and most scholars of tafsir hold that it is about the Day of Resurrection, as al-Sa'di said.)
+And Ibn 'Ashur holds that it is about the movement of the earth in this world, but most scholars of tafsir hold that it is about the Day of Resurrection, and the context is with them.
 
 And remember the palace? Bilqis {{27:44|thought it was a body of water}}. And here: {{27:88|thinking them rigid}}. In both cases, what your eye sees isn't the whole truth.
 
@@ -321,5 +321,7 @@ And you'll hear Moses, with the sea in front of him and Pharaoh behind him, and 
 
 - All quotes: al-Sa'di, Taysir al-Karim al-Rahman.
 - Al-Biqa'i's saying on the aim of the surah was given in the first episode.
+- Taking the ayah of the mountains as the movement of the earth: Ibn 'Ashur, al-Tahrir wa al-Tanwir (and he reports that the majority hold it is about the day the Horn is blown).
+
 
 </details>

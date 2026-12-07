@@ -78,7 +78,7 @@ And here is a question to reflect on. Why do they reject you? Did you ask them f
 
 {{68:47|Or have they [knowledge of] the unseen, so they write [it] down}}.
 
-Nor do they have knowledge of the unseen. And notice {{68:47|so they write [it] down}}. It takes us back to the start of the surah: {{68:1|By the pen and what they inscribe}}. They have nothing of the unseen to write down. And the one that wrote the truth is the pen Allah swore by.
+Nor do they have knowledge of the unseen. And notice {{68:47|so they write [it] down}}. It takes us back to the start of the surah: {{68:1|By the pen and what they inscribe}}. They have nothing of the unseen to write down. So the writing worthy of the oath is the writing of knowledge and truth, not their wishes.
 
 And here, after all these questions, comes the last command to the Prophet ﷺ. And al-Sa'di says: "So nothing remained but patience with their harm."
 

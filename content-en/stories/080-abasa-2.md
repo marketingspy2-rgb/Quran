@@ -70,7 +70,7 @@ Now answer the question: who deserves your attention? Al-Biqa'i says the aim of 
 
 The surah is called 'Abasa (He Frowned), and al-Muyassar says this is "because it opens with this human description, the change of expression and the frowning, in reproach of the noble Prophet ﷺ." And Ibn 'Ashur says it is Makkan by agreement, and that some called it "Surah al-A'ma" (The Blind Man).
 
-Let's compare the start of the surah with its end. It began with a face that "frowned," in a moment of this world, because of a man who came wanting to learn. And it ended with the faces of the Day of Resurrection: faces "laughing, rejoicing at good news," and faces that "have upon them dust." The blind man who {{80:8-9|came to you striving [for knowledge] While he fears [Allah]}}: which kind of face will he have? And the great man who "thinks himself without need"?
+Let's compare the start of the surah with its end, and al-Biqa'i says its end comes back around to its beginning. It began with two men in one gathering: a blind man who came wanting to learn, and a great man who thought himself without need. And it ended with the faces of the Day of Resurrection: faces "laughing, rejoicing at good news," and faces that "have upon them dust." The blind man who {{80:8-9|came to you striving [for knowledge] While he fears [Allah]}}: which kind of face will he have? And the great man who "thinks himself without need"?
 
 The surah we'll read after this one is An-Nazi'at (Those Who Pull Out). Al-Biqa'i says that 'Abasa came to explain the last ayah of An-Nazi'at: {{79:45|You are only a warner for those who fear it}}. In other words, there you'll hear that the Prophet warns those who fear. And here you've seen who it is that fears: a blind man, who came striving.
 

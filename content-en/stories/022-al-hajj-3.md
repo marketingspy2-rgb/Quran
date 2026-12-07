@@ -66,6 +66,8 @@ And al-Sa'di says: "So this shows that jihad is prescribed to repel the aggresso
 
 In other words, fighting in Islam isn't a goal in itself; it's a means to something else. And al-Sa'di says its aim is "establishing the religion of Allah," and repelling the disbelievers who started the aggression against the believers, "from their wrongdoing and their aggression," so that people can worship Allah in safety.
 
+And jihad has detailed rulings and conditions in fiqh, and declaring and organising it belongs to the ruler of the Muslims, not to anyone who decides it by himself. And the Prophet ﷺ said: "The imam is only a shield; fighting is done behind him and protection is sought by him" (al-Bukhari and Muslim).
+
 {{22:40|And Allah will surely support those who support Him. Indeed, Allah is Powerful and Exalted in Might}}.
 
 And how do you support Allah? Allah doesn't need your support. But you support His religion. And al-Sa'di says: "So take up the means you have been commanded to take, then ask Him for your victory; He will certainly give you victory."
@@ -200,7 +202,7 @@ And the third group:
 
 The same doubt. For the first it is a disease, for the second an argument for falsehood, and for the third an increase in faith.
 
-And this is something you see today. Someone posts a doubt about Islam online. One person reads it and starts to doubt. Another takes it and attacks the religion with it. And another researches and learns, and comes out with stronger faith.
+And this is something you see today. Someone posts a doubt about Islam online. One person reads it and starts to doubt. Another takes it and attacks the religion with it. And another asks the people of knowledge and learns, and comes out with stronger faith.
 
 And al-Sa'di says that Allah "brings about some kinds of trial so that by them the hidden depths of good and evil souls may be revealed."
 
@@ -231,5 +233,7 @@ In the last episode, you'll see the fly. A single fly. And from it you'll learn 
 
 - Ibn Kathir's words on the story of the cranes, "But it comes through chains that are all mursal...": Tafsir al-Qur'an al-'Azim.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The hadith "The imam is only a shield": al-Bukhari (2957) and Muslim (1841).
+
 
 </details>

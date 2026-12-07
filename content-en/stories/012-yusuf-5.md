@@ -106,7 +106,7 @@ And all of this is {{12:86|to Allah}}. And al-Sa'di says: "To Him alone, not to 
 
 And remember the first episode? We said that beautiful patience doesn't rule out complaining to Allah. And this is the example.
 
-Try it. When your chest feels tight, before you call anyone, before you write to anyone, get up and pray two rak'ahs (units of prayer). And tell your Lord everything. In detail. In your own words. This isn't weakness. It's the strongest thing you can do.
+And this is what the Prophet ﷺ used to do: "When something distressed him, he prayed" (narrated by Abu Dawud, and al-Albani graded it hasan). So try it. When your chest feels tight, before you call anyone, before you write to anyone, get up and pray two rak'ahs (units of prayer). And tell your Lord everything. In detail. In your own words. This isn't weakness. It's the strongest thing you can do.
 
 {{12:86|and I know from Allah that which you do not know}}. And al-Sa'di says: "That He will return them to me and delight me by gathering me with them."
 
@@ -295,5 +295,7 @@ In the last episode, the reunion. And the prostration. And the dream Joseph saw 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The hadith "When something distressed him, he prayed": Abu Dawud (1319), graded hasan by al-Albani.
+
 
 </details>

@@ -98,7 +98,7 @@ And "lofty, firmly set mountains" means mountains that are firm and high. Al-Muy
 
 The fourth. And al-Sa'di says something painful about it: "Despite the blessings Allah showed them, which He alone gives, and with which He favored them, they met them with denial." In other words, they didn't deny only after seeing history and creation. They denied while eating and drinking from Allah's blessings.
 
-Let me gather up for you what has happened. Four times {{77:15|Woe, that Day, to the deniers}}. And each time after a proof closer to you than the one before. The first was the Day of Resurrection, something far away you haven't seen. The second was history, people before you. The third was you, your body. And the fourth was the earth beneath you and the water in your glass. The surah keeps bringing the proof closer to you, step by step, until you have no excuse left.
+Let me gather up for you what has happened. Four times {{77:15|Woe, that Day, to the deniers}}. And each time after a proof you can see with your own eyes more than the one before. The first was the Day of Resurrection, something far away you haven't seen. The second was history, people before you. The third was you, your body. And the fourth was the earth beneath you and the water in your glass. The surah keeps bringing the proof closer to you, step by step, until you have no excuse left.
 
 And remember al-Sa'di's words at the start of the surah? The revelation came down and "cuts off their excuses." That's what is happening in front of you right now: every proof cuts off an excuse.
 

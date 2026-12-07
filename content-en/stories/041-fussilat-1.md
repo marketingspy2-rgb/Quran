@@ -14,7 +14,7 @@ And its name? Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), 
 
 Before we read the first ayah (verse), let me tell you a story.
 
-Ibn Kathir mentions it in several different narrations. One day Quraysh, the tribe that ruled Makkah, got together and said: Muhammad has split our community and found fault with our religion. We want someone to go to him, talk to him, and see what he wants.
+Ibn Kathir mentions it in several different narrations, and it is well known in the books of sirah and tafsir, though its chains have been criticised and its details differ from one narration to another. One day Quraysh, the tribe that ruled Makkah, got together and said: Muhammad has split our community and found fault with our religion. We want someone to go to him, talk to him, and see what he wants.
 
 And they chose 'Utbah ibn Rabi'ah. A senior man among them, wise, and good with words.
 
@@ -136,7 +136,7 @@ And look at this amazing scene: Allah said to the heaven and the earth: {{41:11|
 
 What did they say? {{41:11|We have come willingly}}.
 
-The heaven and the earth, lifeless things, obeyed. And the human being, who has a mind, says: {{41:5|Our hearts are within coverings}}.
+The heaven and the earth, lifeless things, obeyed. And these idolaters, who have minds, say: {{41:5|Our hearts are within coverings}}.
 
 And there's another question that might come to you: in Surah An-Nazi'at, Allah mentioned the creation of the heaven, and then said: {{79:30|And after that He spread the earth}}. So the earth came after the heaven? And here the earth comes before the heaven?
 

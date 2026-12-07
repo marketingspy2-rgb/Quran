@@ -74,7 +74,7 @@ Picture the scene. The bones in front of him. Fitting together. Bone onto bone. 
 
 And notice the amazing thing: the food that goes bad in a day didn't go bad in a hundred years. And the donkey, which was alive, turned to bones. The same stretch of time: one thing kept safe and one thing perished. Allah does what He wills.
 
-(There are reports naming the man and the town: it has been said he was 'Uzayr, and it has been said someone else, and the ayah does not name him.)
+And who was this man? The Qur'an didn't name him. Al-Sa'di favours that he was a man who denied the resurrection. And many of the scholars of tafsir said he was 'Uzayr, and Ibn Kathir says this "is the well-known view"; on this view his words were amazement and a sense of how great the matter is, not doubt, and al-Qurtubi reports: "And the correct thing is that doubt should not be read into the ayah."
 
 ## But only that my heart may be satisfied
 
@@ -270,5 +270,6 @@ In the next episode, the last episode of Al-Baqarah. *Riba* (interest): {{2:279|
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The disagreement over the one who passed by a township, and "is the well-known view" (that he was 'Uzayr): Ibn Kathir. And "And the correct thing is that doubt should not be read into the ayah" (from Ibn 'Atiyyah): al-Qurtubi.
 
 </details>

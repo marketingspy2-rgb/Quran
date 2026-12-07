@@ -169,6 +169,8 @@ In other words, when you make supplication, call on Him by a name that suits wha
 
 And al-Sa'di says, on the criterion for a "best name": "every name that points to an attribute of great perfection."
 
+But be careful: we don't invent names for Allah ourselves. We call Him only by what He named Himself in the Qur'an, or what the Prophet ﷺ named Him. And Ibn 'Uthaymeen says: "Because the names of Allah are tawqifi (fixed by revelation)."
+
 {{7:180|And leave [the company of] those who practice deviation concerning His names}}.
 
 {{7:181|And among those We created is a community which guides by truth and thereby establishes justice}}.
@@ -208,5 +210,7 @@ In the last episode: {{7:187|They ask you, [O Muhammad], about the Hour}}. And {
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadiths about the taking of the covenant: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- "Because the names of Allah are tawqifi": Ibn 'Uthaymeen, Tafsir Surat al-Qasas (77).
+
 
 </details>

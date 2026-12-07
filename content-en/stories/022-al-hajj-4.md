@@ -192,7 +192,7 @@ And al-Sa'di says that Allah said this sentence because "someone might imagine t
 
 And al-Sa'di says that from this ayah a rule is taken: "Hardship brings about ease."
 
-In other words, if you're ill, you pray sitting. If you travel, you shorten the prayers. If you can't find water, you do *tayammum* (purifying yourself with clean earth instead of water). The religion is easy.
+In other words, if you're ill and can't stand, you pray sitting. If you travel, you shorten the prayers. If you can't find water, you do *tayammum* (purifying yourself with clean earth instead of water). The religion is easy.
 
 {{22:78|[It is] the religion of your father, Abraham. Allah named you "Muslims" before [in former scriptures] and in this [revelation]}}.
 
@@ -241,5 +241,7 @@ We'll see it in the next episode.
 
 - "Urging God-consciousness" and "Since the one before it ended by warning of the greatest terror...": al-Biqa'i, Nazm al-Durar.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The hadith "Pray standing, and if you cannot, then sitting": al-Bukhari (1117).
+
 
 </details>

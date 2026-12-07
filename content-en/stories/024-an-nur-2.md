@@ -28,6 +28,8 @@ And here the hypocrites saw the scene. 'A'ishah arriving with a man, the two of 
 
 Al-Sa'di says: "He spread what he spread, and the talk was embroidered, and tongues snatched it up, until some of the believers were taken in by it."
 
+And those of the believers who were drawn in later repented; al-Sa'di says they "repented from it, and were purified after that."
+
 And the head of the hypocrites in this talk was 'Abdullah ibn Ubayy ibn Salul.
 
 And the revelation? It was silent. Al-Sa'di says: "And the revelation was held back for a long time from the Messenger of Allah ﷺ."
@@ -156,7 +158,7 @@ Footsteps. Satan doesn't tell you: commit zina (unlawful sexual intercourse). He
 
 And here comes a small story inside the big story. And it's one of the most beautiful moments in the Prophet's biography (the *sirah*).
 
-Al-Sa'di says that among the people who talked in the slander was "Mistah ibn Uthathah, a relative of Abu Bakr al-Siddiq." Mistah was poor, and Abu Bakr used to provide for him.
+Al-Sa'di says that among the people who talked in the slander was "Mistah ibn Uthathah, a relative of Abu Bakr al-Siddiq." Mistah was poor, and one of those who had emigrated in the cause of Allah, and Abu Bakr (may Allah be pleased with him) used to provide for him.
 
 Imagine. Someone you support with your own money. And then he talks about your daughter's honor.
 

@@ -52,13 +52,13 @@ And their answer: {{26:167|If you do not desist, O Lot, you will surely be of th
 
 We'll throw you out of the town.
 
-And notice how the threats progress. Noah's people said: we'll stone you. Lot's people said: we'll throw you out. And Pharaoh, at the beginning of the surah, said: I'll imprison you. Each one threatens in his own way, but the idea is the same: be quiet, or we'll get rid of you.
+And notice how varied the threats are. Noah's people said: we'll stone you. Lot's people said: we'll throw you out. And Pharaoh, at the beginning of the surah, said: I'll imprison you. Each one threatens in his own way, but the idea is the same: be quiet, or we'll get rid of you.
 
 And what did Lot answer? {{26:168|Indeed, I am, toward your deed, of those who detest [it]}}.
 
 *Al-qalin*, "those who detest," al-Sa'di says: "those who hate it," meaning they loathe it, and "those who forbid it and warn against it."
 
-And notice the precision. Lot didn't say: I hate you. He said: I hate what you do. {{26:168|toward your deed}}. The hatred is for the act, and the sincere advice is for the person.
+And notice the precision. Lot didn't say: I hate you. He said: I hate what you do. {{26:168|toward your deed}}. And even though they threatened him with expulsion, he kept censuring them and advising them until the very last moment.
 
 And he prayed: {{26:169|My Lord, save me and my family from [the consequence of] what they do}}.
 

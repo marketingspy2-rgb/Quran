@@ -122,7 +122,7 @@ And then he says: "When I reached this place in my writing, a meaning became cle
 
 And what is this meaning? He says Allah knows that the greatest kinds of vessels would come later, in the time of the descendants. And al-Sa'di mentions "the making of vessels: sea vessels, the sailing ones among them and the fire-driven ones, and air vessels that swim through the sky like birds." In other words, sailing ships, ships that run on engines, and airplanes.
 
-And notice: al-Sa'di wrote these words about a hundred years ago. And he says that {{36:42|And We created for them from the likes of it that which they ride}} could include all these vehicles.
+And al-Sa'di wrote these words about a hundred years ago, when ships driven by engines and aircraft were something new to people. And he says that {{36:42|And We created for them from the likes of it that which they ride}} could include all these vehicles.
 
 ## "Nor would they be saved"
 

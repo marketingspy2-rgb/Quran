@@ -12,7 +12,7 @@ Al-Tafsir al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says
 
 And what do they mean? They are among the separate letters that many surahs begin with, like *Alif Lam Meem*, *Ha Meem* and *Sad*. And the basic position on them is that Allah knows best what they mean. Ibn Kathir reports from Ibn 'Abbas and others that "Ya-Sin" means "O human being." And he mentions other views.
 
-And you often hear that Ya-Sin is "the heart of the Qur'an." There is a hadith with this meaning narrated by al-Tirmidhi, but many of the scholars of hadith judged it da'if (weak). So let's not build on it.
+And you often hear that Ya-Sin is "the heart of the Qur'an." There is a hadith with this meaning narrated by al-Tirmidhi, but al-Tirmidhi himself said it is gharib (with a single, unusual chain) and that its chain has an unknown narrator, and al-Albani judged it fabricated. So let's not build on it.
 
 But al-Biqa'i has a beautiful idea about the aim of the surah. He says its aim is "establishing the message, which is the spirit of existence and the heart of all realities." In other words, the surah is about the message. About the messengers, and how people receive them.
 
@@ -265,6 +265,7 @@ In the next episode, the surah will leave the town behind. And it will tell you:
 <details>
 <summary>Sources</summary>
 
+- The hadith "Everything has a heart, and the heart of the Qur'an is Ya-Sin": al-Tirmidhi (2887), who said: gharib, and in it is Harun Abu Muhammad, who is unknown; al-Albani: fabricated.
 - The ayahs: Surah Ya-Sin 1 to 32 (the Hafs reading).
 - "It was named Ya-Sin because Allah the Exalted opened it with this word, and this surah alone has this combination," "the Exalted in Might in His vengeance on the people of disbelief and sin, the Merciful to those of His servants who repent and do righteous deeds," "And every nation that is cut off from warning falls into heedlessness," "in this there is evidence that calling people to Allah and reminding them is obligatory," and "on the Day of Resurrection, when they see the punishment with their own eyes": al-Tafsir al-Muyassar.
 - "Establishing the message, which is the spirit of existence and the heart of all realities": al-Biqa'i, Nazm al-Durar.

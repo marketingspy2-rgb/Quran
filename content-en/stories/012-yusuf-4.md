@@ -34,6 +34,8 @@ Al-Sa'di answers: "And this was not out of eagerness on Joseph's part for author
 
 Joseph knew a famine was coming. Seven years. And people would die if there was no one to manage things properly. And he was the only one who knew the plan. So he asked for it to save the people, not for the seat.
 
+And be careful: the basic rule is that a person doesn't ask for a position. The Prophet ﷺ said: "Do not ask for leadership" (in the two Sahihs). But al-Qurtubi says that Joseph asked for it "because he knew that no one else could take his place in justice and setting things right." So what is blameworthy is asking for it when you aren't fit for it, or when there is someone else as good as you or better.
+
 And notice the two qualities. In Arabic they are two words, *hafiz 'alim*, which Saheeh International renders together as "a knowing guardian."
 
 - **Hafiz, "guardian."** It means trustworthy. He doesn't lose anything. And al-Sa'di says: "So nothing is lost by him in the wrong place."
@@ -244,7 +246,7 @@ And notice the precision. Allah didn't say "found it," and He didn't say "stole 
 
 Under the law of the king of Egypt, a thief didn't become a slave. His punishment was something else. So if they had judged by the law of Egypt, Joseph couldn't have kept his brother with him. But the brothers themselves gave judgment by their own law.
 
-(Whether this stratagem was permissible for Joseph, and the limits of which stratagems are allowed, is a question the scholars discuss.)
+And al-Sa'di explains "We plan": "We made this plan easy for him, by which he reached something not blameworthy." And his brother knew, because Joseph "told him what he intended to do," as al-Sa'di says. And al-Qurtubi says it shows "the permissibility of reaching one's aims through stratagems, as long as they do not go against a law of the Shari'ah or demolish a principle." As for a stratagem that drops a duty or makes the unlawful lawful, that is forbidden.
 
 {{12:76|We raise in degrees whom We will, but over every possessor of knowledge is one [more] knowing}}.
 
@@ -298,5 +300,9 @@ In the next episode, the brothers go back to their father without Benjamin. And 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The hadith "Do not ask for leadership": al-Bukhari (7146) and Muslim (1652).
+- Al-Qurtubi's words on Joseph asking for office and on stratagems: al-Jami' li-Ahkam al-Qur'an (12:55, 12:76).
+
+
 
 </details>

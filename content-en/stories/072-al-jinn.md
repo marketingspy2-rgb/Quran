@@ -34,7 +34,7 @@ And notice the speed. They heard, and they believed. Straight away. No "let's th
 
 He says their faith was the faith "built on the guidance of the Qur'an, unlike the faith of habits, upbringing, familiarity and the like; for that is a faith of imitation, in danger from doubts."
 
-What does he mean? There are two kinds of faith. One person believed because he understood the Qur'an and it reached his heart. The other believed because his family are Muslims, because that's how he was raised, because he's used to it. The second isn't wrong, but it's weak. The first doubt that comes to him, he's shaken. And the first is firm, because it's built on something he understood for himself.
+What does he mean? There are two kinds of faith. One person believed because he understood the Qur'an and it reached his heart. The other believed because his family are Muslims, because that's how he was raised, because he's used to it. The second is valid and accepted, but it's at risk: if a strong doubt comes to him, he might be shaken. And the first is firmer, because it's built on something he understood and that reached his heart.
 
 And this might be the reason you're reading these stories now. To move from the faith you inherited to the faith you understand.
 
@@ -126,7 +126,7 @@ The masjids, the places of prostration, are for Allah. There is no calling on an
 
 And the third view, which Ibn Kathir says is "the most apparent": that humans and jinn ganged up against him to put out his call. Qatadah says: "Humans and jinn massed together against this matter to put it out, but Allah refused anything but to give it victory." And al-Sa'di follows the view of crowding: the jinn crowded in "out of eagerness to hear the guidance he had brought."
 
-And notice that Allah called him here "the Servant of Allah." Not "the Messenger of Allah" and not "the Prophet." A servant. And this prepares for what comes next.
+And notice that Allah called him here "the Servant of Allah." Not "the Messenger of Allah" and not "the Prophet." And Ibn 'Ashur says this description carries "honouring" and "ennobling" of him ﷺ, like {{17:1|Exalted is He who took His Servant by night}}. And it also prepares for what comes next: a servant of Allah, who has no power over the matter at all.
 
 {{72:20-21|Say, [O Muhammad], "I only invoke my Lord and do not associate with Him anyone Say, "Indeed, I do not possess for you [the power of] harm or right direction}}.
 
@@ -176,6 +176,7 @@ And before you go: the last time you heard the Qur'an, were you "hearing," or we
 - "Almost climbed on top of him out of eagerness" (Ibn 'Abbas, in the narration of al-'Awfi), "bowing when he bowed..." and "were amazed at how his Companions obeyed him" (Ibn 'Abbas, in the narration of Sa'id ibn Jubayr), "Exalted are His majesty, His greatness and His command" (Qatadah), "They mean: Iblees," al-Suddi's words ("I seek refuge with the master of this valley..."), 'Ikrimah's words ("The jinn used to be afraid of humans..."), "He will find a flame lying in wait for him...," and "And this is from their good manners in speech...": Ibn Kathir.
 - Ibn 'Abbas's words "and what was revealed to him was only the words of the jinn": Sahih al-Bukhari.
 - The supplication "And evil is not to be ascribed to You": mentioned by Ibn Kathir, who said it came in the Sahih.
+- The description "Servant of Allah" as honouring and ennobling: Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - The aim of the surah, and the link to Surah Nuh: al-Biqa'i, Nazm al-Durar.
 
 </details>
