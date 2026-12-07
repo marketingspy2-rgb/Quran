@@ -6,7 +6,7 @@
 // لك») and optionally shawahid (wonders of «عجائب القرآن» that show the same door: the examples live there, this section
 // only links them) and rel (entries of other sections). The film of the challenge (التحدي) is in src/ijaz.js.
 // Drawn by the second-wave engine (scripts/extra.mjs, src/extra.js) with its own home and boxes in src/ijaz.js.
-// Arabic only: the English build leaves the section out until it is translated.
+// Arabic only until translated: the English build leaves the section out until content-en/extra/ijaz.json exists.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -21,12 +21,30 @@ const G = [
   ['tashri', 'الهداية والتشريع', 140, 'أحكام ومعاني تصلح لكل زمان ومكان'],
   ['hadhar', 'قبل ما تصدّق كل ما يقال', 0, 'الإعجاز العلمي والعددي: وش لهم ووش عليهم'],
 ];
+// The English edition (QISAS_LANG=en, set by build.mjs after the imports, so read when the section is drawn).
+const EN = () => process.env.QISAS_LANG === 'en';
+const G_EN = {
+  fahm: ['Before you start', 'What does “miracle” mean? And through how many doors is the Qur\'an a miracle?'],
+  tahaddi: ['The challenge', 'They said: he made it up. The answer came: then bring one like it'],
+  tathir: ['Its effect on hearts', 'Words that shake the heart, even the heart of one who came to oppose it'],
+  shahid: ['A witness from the Prophet ﷺ himself', 'Had it come from him, he would not have said this, or kept silent on that'],
+  ghayb: ['News of the unseen', 'A past he never saw, secrets in people\'s hearts, and a future that came as it said'],
+  bayan: ['The word and its order', 'Why this word here? And why in this order?'],
+  ihkam: ['Perfect from start to end', 'Sent down in pieces over years, and it reads as one breath'],
+  tashri: ['Guidance and law', 'Rulings and meanings fit for every time and place'],
+  hadhar: ['Before you believe all you hear', 'Scientific and numerical miracles: what holds and what doesn\'t'],
+};
+const SEC_AR = { t: 'فأتوا بسورة', s: 'كيف صار القرآن معجزة؟ من كم باب، وبكلام تفهمه', unit: 'باب' };
+const SEC_EN = { t: 'Produce a Surah Like It', s: 'How is the Qur\'an a miracle? Door by door, in words you can follow', unit: 'door' };
 export const IJAZ = [
-  { id: 'ijaz', t: 'فأتوا بسورة', s: 'كيف صار القرآن معجزة؟ من كم باب، وبكلام تفهمه', art: 96, hue: 12, unit: 'باب', groups: G, arOnly: true },
+  { id: 'ijaz', get t() { return (EN() ? SEC_EN : SEC_AR).t; }, get s() { return (EN() ? SEC_EN : SEC_AR).s; }, art: 96, hue: 12,
+    get unit() { return (EN() ? SEC_EN : SEC_AR).unit; }, get groups() { return EN() ? G.map(([k, , h]) => [k, G_EN[k][0], h, G_EN[k][1]]) : G; }, arOnly: true },
 ];
 export const KEEP_IJAZ = { ijaz: ['ulama', 'ant'] };
-const latin = t => /[A-Za-z]/.test(t);
-const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= b;
+// English text is longer than the Arabic: its limits are about 1.75 times the Arabic ones, and it may hold Latin letters.
+const latin = t => !EN() && /[A-Za-z]/.test(t);
+const room = b => EN() ? Math.round(b * 1.75) : b;
+const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
 
 // The wonders of «عجائب القرآن» (content/wonders/NN-<cat>.txt: «@@ id» then «title: …»), with their door's short name.
 let W = null;
@@ -54,8 +72,8 @@ function titleOf(root, x, id) {
 
 export function checkIjaz(id, e, q, all, err, root) {
   if (id !== 'ijaz') return {};
-  if (!len(e.ulama, 30, 320)) err(`${e.id}: ulama is «وش قال العلماء» in 30-320 chars`);
-  if (!len(e.ant, 30, 300)) err(`${e.id}: ant is «وش يعني لك» in 30-300 chars`);
+  if (!len(e.ulama, 30, 320)) err(`${e.id}: ulama is «وش قال العلماء» in 30-${room(320)} chars`);
+  if (!len(e.ant, 30, 300)) err(`${e.id}: ant is «وش يعني لك» in 30-${room(300)} chars`);
   if (!e.hook) err(`${e.id}: needs a hook`);
   if (latin([e.title, e.hook, e.body, e.ulama, e.ant].join(' '))) err(`${e.id}: Latin letters in reader text`);
   const x = {};
