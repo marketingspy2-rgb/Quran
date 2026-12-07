@@ -140,7 +140,7 @@ This ayah completes the same argument. {{43:18|brought up in ornaments}} means r
 
 And most of the scholars of tafsir, like Ibn Kathir and al-Sa'di, said it means the girl: she is raised on adornment and jewelry from childhood, and in an argument she doesn't make her case clear the way a man does. And all their words fall within the same argument: how can you attribute to Allah the kind that you yourselves see as weaker?
 
-But pay attention to the context of the ayah. It comes in the middle of an argument against the idol-worshippers. Meaning: you are the ones who see the girl this way, and you are the ones whose faces turn dark when one is born to you. So how can you attribute her to Allah?
+But pay attention to the context of the ayah. It comes in the middle of an argument against the idol-worshippers, and Ibn 'Ashur says the argument here is "built on what they themselves took for granted." Meaning: you are the ones who see the girl this way, and you are the ones whose faces turn dark when one is born to you. So how can you attribute her to Allah?
 
 {{43:19|And they have made the angels, who are servants of the Most Merciful, females. Did they witness their creation? Their testimony will be recorded, and they will be questioned}}
 

@@ -182,7 +182,7 @@ And al-Sa'di himself noticed this. At the end of his tafsir (explanation) of the
 
 And there's another thread. At the beginning: {{12:1|the clear Book}}. And at the end: {{12:111|Never was the Qur'an a narration invented}}. In other words, this story isn't just one tale among others. It is from the Book that makes the truth clear.
 
-And al-Sa'di says this story is the best of stories "because of the kinds of turns in it: from one state to another, from trial to trial, from trial to gift and favor, from humiliation to honor, from slavery to kingship, from separation and scattering to gathering and harmony, and from grief to joy."
+And al-Sa'di says this story is the best of stories because of the kinds of turns in it: from one state to another, from trial to trial, from trial to gift and favor, from humiliation to honor, from slavery to kingship, from separation and scattering to gathering and harmony, and from grief to joy.
 
 Go back to the story of your own life. Maybe right now you're in the well. Or in the prison. But the story isn't over.
 

@@ -26,7 +26,7 @@ But what happened?
 
 They split apart. Al-Sa'di says: "The factions claiming to belong to the followers of the prophets split into sects and scattered, each one claiming that the truth is with it."
 
-And remember, in Surah Al-Mu'minun (The Believers), almost the same words: {{23:53|But the people divided their religion among them into sects - each faction, in what it has, rejoicing}}.
+And in Surah Al-Mu'minun (The Believers), almost the same words: {{23:53|But the people divided their religion among them into sects - each faction, in what it has, rejoicing}}.
 
 {{21:94|So whoever does righteous deeds while he is a believer - no denial will there be for his effort, and indeed We, of it, are recorders}}.
 
