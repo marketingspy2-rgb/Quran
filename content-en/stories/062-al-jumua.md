@@ -122,7 +122,7 @@ Why did they go out? We need to understand their circumstances. Al-Hasan al-Basr
 
 And who stayed? In the report of Muslim: "Among them were Abu Bakr and 'Umar."
 
-And in another report that Ibn Kathir gives from Abu Ya'la, the Prophet ﷺ said: "By the One in whose hand is my soul, if you had all followed one another out until not one of you was left, the valley would have flowed with fire upon you."
+And it is reported, in another report that Ibn Kathir gives from the Musnad of Abu Ya'la, which is not in al-Bukhari's or Muslim's version of the story, and something similar is reported from al-Hasan al-Basri as mursal (without naming the Companion), that the Prophet ﷺ said: "By the One in whose hand is my soul, if you had all followed one another out until not one of you was left, the valley would have flowed with fire upon you."
 
 {{62:11|and left you standing}}. These words sting. And al-Sa'di says they did this "out of hurrying toward something that should not be hurried toward, and a lapse of manners."
 
@@ -153,7 +153,7 @@ And before you go: the last Friday prayer you attended, do you remember what the
 - The explanation of the four names, the description of the Arabs' state before the Prophet was sent, "They knew his lineage...", the explanation of purification, "among the most knowledgeable of creation...", "And it is better than His blessing on them...", the questions in the example of the donkey, "And this is an easy matter...", "of sins and disobedience...", the meaning of *sa'y*, "And what necessarily follows from that is listening quietly to both," "So this shows that every matter, even if it is originally permissible...", "has lost the real loss...", "to seek earnings and trade," "Since being busy with trade...", "out of hurrying toward something that should not be hurried toward...", and "And being patient in obeying Allah does not make one miss provision": al-Sa'di.
 - The explanation of "the unlettered," "the Qur'an and the Sunnah," "They were charged with acting on the Torah...", "So go to listen to the sermon...", and "And in the ayah there is evidence that attending Friday prayer... are obligatory": al-Muyassar.
 - The hadith of Salman ("Who are they, O Messenger of Allah?" and "If faith were at the Pleiades..."): al-Bukhari and Muslim from Abu Hurayrah, via Ibn Kathir. And Mujahid's saying "They are the non-Arabs...": via Ibn Kathir.
-- "in a worse state than donkeys...", the hadith "Whoever talks on Friday while the imam is giving the sermon..." (Ahmad, with a weak chain that includes Mujalid ibn Sa'id), the reason for the name and the virtues of Friday, the hadith of Jabir about the caravan ("so the people went out and only twelve men remained," and among them Abu Bakr and 'Umar), and "the valley would have flowed with fire upon you": Ibn Kathir.
+- "in a worse state than donkeys...", the hadith "Whoever talks on Friday while the imam is giving the sermon..." (Ahmad, with a weak chain that includes Mujalid ibn Sa'id), the reason for the name and the virtues of Friday, the hadith of Jabir about the caravan ("so the people went out and only twelve men remained," and among them Abu Bakr and 'Umar), and "the valley would have flowed with fire upon you" (Musnad Abu Ya'la 3/468 via Ibn Kathir, and not in Muslim 863 or al-Bukhari; the mursal of al-Hasan is in 'Abd al-Razzaq and Ibn Jarir, as in Mawsu'at al-Tafsir al-Ma'thur): Ibn Kathir.
 - "storing the volumes of the Torah and moving them from house to house...": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 
 </details>

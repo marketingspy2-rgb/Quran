@@ -198,9 +198,9 @@ The Arabic word for "intimates" is *bitanah* (بطانة). It's like the lining 
 
 And al-Sa'di says: "Allah the Exalted forbids His believing servants from taking as intimates hypocrites from among the People of the Scripture and others, letting them in on their secrets or putting them in charge of some of the affairs of Islam."
 
-But which disbelievers? The ayah describes them: {{3:118|They wish you would have hardship. Hatred has already appeared from their mouths, and what their breasts conceal is greater}}.
+And the ayah describes them: {{3:118|They wish you would have hardship. Hatred has already appeared from their mouths, and what their breasts conceal is greater}}.
 
-The one whose enmity is plain from what he says.
+And here the scholars have two understandings. Al-Sa'di and Ibn Kathir make these descriptions the reason for the prohibition: al-Sa'di says it concerns the hypocrites among the People of the Scripture and others, and Ibn Kathir extends it to non-Muslims generally, saying they are not to be let in on "the inner matters that it is feared they would disclose to the enemies." And Ibn 'Ashur sees the descriptions as a restriction, so the prohibition is about intimates "whose way and mark this is," meaning those whose enmity has shown in their words and deeds.
 
 {{3:120|If good touches you, it distresses them; but if harm strikes you, they rejoice at it}}.
 
@@ -285,6 +285,7 @@ In the next episode: {{3:133|And hasten to forgiveness from your Lord}}. And tho
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The story of al-Aws and al-Khazraj as the reason "And hold firmly" came down: Tafsir Ibn Kathir, from Ibn Ishaq (it is mursal from Zayd ibn Aslam, and its chain has an unnamed narrator: Mawsu'at al-Tafsir al-Ma'thur 3:98).
+- The two understandings of the intimates' descriptions: Ibn Kathir 3:118 ("the inner matters"), and Ibn 'Ashur 3:118 ("whose way and mark this is").
 - Khalid on the right wing of the cavalry at Uhud: Ibn Kathir 3:121. And "a sword from among the swords of Allah": Sahih al-Bukhari (4262).
 
 </details>

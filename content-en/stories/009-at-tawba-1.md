@@ -86,7 +86,7 @@ And He closed it with: {{9:4|Indeed, Allah loves the righteous [who fear Him]}}.
 
 This ayah needs to be read in its context. Not on its own.
 
-Who is it about? About the idol-worshippers the ayahs before it talked about. Those who broke the treaties and fought the Muslims. And after the period of grace had ended.
+Who is it about? About the idol-worshippers the disavowal was declared against in the ayahs before it, after their period of grace had ended. Al-Sa'di says the months meant are "the four months of free movement, and the completion of the term for whoever had a term longer than that." And al-Tabari says: it is about those who had no treaty, and those who had a treaty "but broke their treaty by backing the enemies against the Messenger of Allah and his Companions." In other words, there was no treachery and no surprise: the news was announced, and they were given time.
 
 The ayah before it made an exception for those who kept faith. And the ayah after it, which we'll see now, protects the one who asks for safety.
 
@@ -196,5 +196,6 @@ In the next episode: who are the ones who maintain the mosques? And an ayah that
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The reason the basmalah was left out: Tafsir Ibn Kathir, and al-Biqa'i in Nazm al-Durar (the report of Ibn 'Abbas from 'Uthman).
 - The purpose of the surah and the reason for its name: al-Biqa'i, Nazm al-Durar.
+- "But broke their treaty by backing the enemies" (ayah 5): al-Tabari, Jami' al-Bayan.
 
 </details>

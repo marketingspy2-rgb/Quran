@@ -52,7 +52,9 @@
     "Ibn 'Ashur, al-Tahrir wa al-Tanwir: Ali 'Imran 37 to 41, Maryam 2 to 15 and 33, Al-Anbiya' 89 and 90, Al-An'am 84 to 87",
     "Al-Biqa'i, Nazm al-Durar: the opening of Surah Maryam and ayahs 2 and 3, Al-Anbiya' 89 and 90, Al-An'am 85, Ali 'Imran 38",
     "Sahih Muslim: the hadith \"Zechariah was a carpenter\" (number 2379), and the hadith of the Night Journey from Anas (number 162)",
-    "Sahih al-Bukhari: the hadith \"We are not inherited from; what we leave is charity\" (number 3092), and the hadith of the Ascension from Malik ibn Sa'sa'ah (number 3887)"
+    "Sahih al-Bukhari: the hadith \"We are not inherited from; what we leave is charity\" (number 3092), and the hadith of the Ascension from Malik ibn Sa'sa'ah (number 3887)",
+    "Al-Tabari, Jami' al-Bayan: Maryam 6",
+    "Sunan al-Tirmidhi: the hadith \"The prophets did not leave dinars or dirhams as inheritance\" (number 2682, graded authentic by al-Albani and Ahmad Shakir)"
   ]
 }
 ```
@@ -143,7 +145,7 @@ Here is the real reason, and here is a word you need to understand correctly: [[
 
 Of **the successors** (*al-mawali*) Ibn 'Ashur says: "*Al-mawali*: the male relatives on the father's side and the closest kin." In other words, his relatives on his father's side, his cousins and the like, who would take his place if he died. And [[19:5|after me]] (*min wara'i*) means after I'm gone.
 
-So what did he fear from them? The first thing that comes to your mind: the inheritance, his money. And this is what you need to stop at. Ibn Kathir answers this understanding forcefully: "For a prophet is too great in rank and too lofty in worth to be anxious about his wealth." And remember he's a carpenter who eats from the work of his hands, not a man of fortune afraid for his riches. And on top of that, the Prophet ﷺ said: "We are not inherited from; what we leave is charity." Al-Bukhari reported it. And the hadith is about the money of the prophets: it isn't divided among the heirs, it becomes charity.
+So what did he fear from them? The first thing that comes to your mind: the inheritance, his money. And this is what you need to stop at. Ibn Kathir answers this understanding forcefully: "For a prophet is too great in rank and too lofty in worth to be anxious about his wealth." And remember he's a carpenter who eats from the work of his hands, not a man of fortune afraid for his riches. And on top of that, the Prophet ﷺ said: "We are not inherited from; what we leave is charity." Al-Bukhari reported it. And the hadith is about the money of the prophets: it isn't divided among the heirs, it becomes charity. And in another hadith, reported by al-Tirmidhi and graded authentic by al-Albani and Ahmad Shakir, while al-Tirmidhi himself questioned whether its chain is connected: "The prophets did not leave dinars or dirhams as inheritance; they left only knowledge." And the view that Zechariah did not mean wealth is that of Ibn Kathir and al-Sa'di, and there is a second view: Ibn 'Ashur sees the hadith as specific to our Prophet ﷺ, and al-Tabari holds that he would inherit his wealth and inherit prophethood from the family of Jacob.
 
 So what was he afraid for? Al-Sa'di says: he feared that those who would take charge of the affairs of the Children of Israel after him would not uphold the religion as they should. And he goes on: "His aim was only the good of the religion and fear of its being lost." An old man feeling his days drawing near, looking around him and seeing no one to carry the trust after him. This is the worry that made him raise his hands.
 

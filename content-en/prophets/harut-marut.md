@@ -40,6 +40,7 @@
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-Baqarah 101 to 103",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-Baqarah 102",
+    "Al-Tabari, Jami' al-Bayan: Al-Baqarah 102 (via Ibn Kathir)",
     "Ibn 'Ashur, al-Tahrir wa al-Tanwir: Al-Baqarah 102",
     "Al-Biqa'i, Nazm al-Durar: Al-Baqarah 102",
     "Al-Tafsir al-Muyassar: Al-Baqarah 101 to 103",
@@ -121,7 +122,7 @@ The second view is that *ma* here is a negation. So the meaning becomes: Solomon
 
 So if the meaning is that magic was sent down to two angels, the question that pops into your head straight away is: how could angels have magic sent down to them and teach it? Angels don't disobey. The Qur'an itself says of them in Surah At-Tahrim (The Prohibition): [[66:6|they do not disobey Allah in what He commands them but do what they are commanded]].
 
-And the answer is in one word that al-Sa'di says: a test. His exact words: "Magic was sent down to them as a test and a trial from Allah for His servants." In other words, the two angels didn't do anything of their own accord. They were under command. And Allah tests His servants with good and with evil, as He said in Surah Al-Anbiya' (The Prophets): [[21:35|And We test you with evil and with good as trial]]. Allah created wine and forbade it, and created unlawful wealth and decreed that it be close to your hand, and forbade you from it. And magic is of this kind: something that exists, the road to it is open, and the test is: do you go in or not?
+And the answer is in one word that al-Sa'di says: a test. His exact words: "Magic was sent down to them as a test and a trial from Allah for His servants." In other words, the two angels didn't do anything of their own accord. They were under command. And this is also the view of al-Tabari and al-Muyassar, and Ibn Kathir found al-Tabari's view that the two of them were permitted to teach magic strange, and said: "And this path he took is very strange." And Allah tests His servants with good and with evil, as He said in Surah Al-Anbiya' (The Prophets): [[21:35|And We test you with evil and with good as trial]]. Allah created wine and forbade it, and created unlawful wealth and decreed that it be close to your hand, and forbade you from it. And magic is of this kind: something that exists, the road to it is open, and the test is: do you go in or not?
 
 And the ayah itself shows you that the two angels didn't invite anyone to magic. On the contrary:
 
