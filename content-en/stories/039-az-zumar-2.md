@@ -24,7 +24,7 @@ This is one of the most beautiful ayahs that describe the Qur'an.
 
 "The best statement" (*ahsan al-hadith*). That is, the best speech. Not just the best book: the best speech there is.
 
-And *mutashabih*, which Saheeh International renders as "consistent." What does it mean? Remember how in Ali 'Imran there are ayahs that are *mutashabihat*, meaning their sense can be unclear to the understanding? Here it has a different meaning. Al-Sa'di draws the distinction: *mutashabih* here means alike "in beauty, harmony and freedom from contradiction." In other words, all of it resembles the rest in its beauty. There isn't a weak part and a strong part.
+And *mutashabih*, which Saheeh International renders as "consistent." What does it mean? In Surah Ali 'Imran there are ayahs that are *mutashabihat*, meaning their sense can be unclear to the understanding. Here it has a different meaning. Al-Sa'di draws the distinction: *mutashabih* here means alike "in beauty, harmony and freedom from contradiction." In other words, all of it resembles the rest in its beauty. There isn't a weak part and a strong part.
 
 And *mathani*, "reiteration." That is, it repeats. The stories repeat. The promise and the warning repeat.
 

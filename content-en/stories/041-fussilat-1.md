@@ -78,7 +78,7 @@ Our ears have *waqr*, {{41:5|deafness}}.
 
 And between us and you is a *hijab*, {{41:5|a partition}}. In other words, we don't see you.
 
-The heart, the ear, and the eye. The same three we saw in Al-Jathiyah: {{45:23|and has set a seal upon his hearing and his heart and put over his vision a veil}}.
+The heart, the ear, and the eye. The same three come in Surah Al-Jathiyah: {{45:23|and has set a seal upon his hearing and his heart and put over his vision a veil}}.
 
 But the difference? In Al-Jathiyah, it was Allah who set the seal. Here, they're the ones saying: we're locked. By our own choice.
 

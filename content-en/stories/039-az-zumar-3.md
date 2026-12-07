@@ -164,7 +164,7 @@ And the answer:
 
 {{39:59|But yes, there had come to you My verses}}. In other words, the chance did come to you. The words reached you. The door was open.
 
-And remember Ghafir? The people of the Fire said "Yes" (*bala*) when they were asked: {{40:50|Did there not come to you your messengers with clear proofs?}} And here Allah says "Yes" to them. The same word. The same truth.
+In Surah Ghafir, the people of the Fire said "Yes" (*bala*) when they were asked: {{40:50|Did there not come to you your messengers with clear proofs?}} And here Allah says "Yes" to them. The same word. The same truth.
 
 And notice the striking order. First {{39:53|O My servants}} and {{39:53|do not despair}}. And a few verses later: {{39:56|Oh [how great is] my regret}}. The open door, and shortly after it, the picture of the closed door. So that you understand: the door is open now, but not forever.
 
