@@ -1,0 +1,26 @@
+/* English edition: Every Kind of Parable (src/mathal.js). */
+/* the Arabic ayah and its meaning in the inventory */
+#extra .mt-v blockquote[lang=ar]{text-align:right}
+#extra .mt-v .v-en{margin:4px 0 8px}
+/* a cell of the table that quotes an ayah */
+#extra .mt-tab .x-v[lang=ar]{display:inline-block;direction:rtl;font-size:1.08em;line-height:1.8}
+/* the film: an ayah in a caption, and the last screen (the global .v verse highlight must not colour it) */
+#extra .mt-cap .ayah[lang=ar]{display:block;direction:rtl;unicode-bidi:isolate;letter-spacing:0}
+#extra .mt-cap small{font-size:13px;line-height:1.5;opacity:.85;margin-top:6px}
+#extra .mt-end{overflow-y:auto;justify-content:safe center;padding:18px;gap:10px}
+#extra .mt-end .v{color:#fff;background:none;letter-spacing:0;font-size:16px;line-height:1.75}
+#extra .mt-end .v-en{color:rgba(255,255,255,.88);font-size:12.5px;line-height:1.45;margin:0;text-align:center;max-width:34em}
+/* the counting screen borrows these from «Satan's footsteps» (wave7.css), which may not be in the page */
+#extra .mt-m .kh-mbig{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+#extra .mt-m .kh-mbig span{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 6px;border-radius:var(--r-md);background:var(--x-soft);font-size:12.5px;color:var(--soft);text-align:center;line-height:1.35}
+#extra .mt-m .kh-mbig b{font-family:var(--display);font-size:26px;color:var(--x)}
+#extra .mt-m .kh-mp{line-height:1.75}
+#extra .mt-m .kh-mskip p{margin:8px 0;line-height:1.65;font-size:14px}
+#extra .mt-m .kh-mskip b{display:block;font-size:12.5px;color:var(--soft)}
+#extra .mt-m .kh-mgo{margin-top:12px;gap:6px}
+#extra .mt-m .kh-mgo svg{width:17px;height:17px}
+#extra .mt-j .kh-countline{margin:12px 0 6px;font-size:13px;font-weight:700;color:var(--soft)}
+/* English runs longer: a little less line height where the Arabic needed it */
+#extra .mt-count-l{line-height:1.3}
+#extra .mt-count-l small{line-height:1.5}
+#extra .mt-count-row small, #extra .mt-v-dl dd{line-height:1.5}
