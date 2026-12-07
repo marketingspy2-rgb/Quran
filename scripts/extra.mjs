@@ -121,6 +121,12 @@ export function parseRef(r) {
 const TASH = /[ً-ْٰ]/;
 // A page of a scholar's book, "2/267", as readers see it: «ج٢ ص٢٦٧».
 const pageAr = p => { const d = n => String(n).replace(/\d/g, c => '٠١٢٣٤٥٦٧٨٩'[c]); const [v, pg] = String(p).split('/'); return +v ? `ج${d(v)} ص${d(pg)}` : `ص${d(pg)}`; };
+// The English edition: a book with a page is named in English here («Ibn Taymiyya, al-Jawab al-Sahih, vol. 5, p. 428»),
+// since the build's exact-text swap (i18n/en/data*.json) only knows the book's name alone.
+let BOOK_EN = null;
+const bookEn = n => { if (!BOOK_EN) { const dir = new URL('../i18n/en/', import.meta.url); BOOK_EN = Object.assign({}, ...fs.readdirSync(dir).filter(f => /^data.*\.json$/.test(f)).sort().map(f => JSON.parse(fs.readFileSync(new URL(f, dir), 'utf8')))); } return BOOK_EN[n] || n; };
+const pageEn = p => { const [v, pg] = String(p).split('/'); return +v ? `vol. ${v}, p. ${pg}` : `p. ${pg}`; };
+const bookPage = s => process.env.QISAS_LANG === 'en' && s.p ? bookEn(BOOK[s.b]) + ', ' + pageEn(s.p) : BOOK[s.b] + (s.p ? '، ' + pageAr(s.p) : '');
 
 // Returns { hub: [...], files: { id: data } } and throws on anything malformed.
 export function loadExtra(root) {
@@ -168,7 +174,7 @@ export function loadExtra(root) {
       const HB = W9.has(sec.id) ? BOOKS9 : sec.id === 'asma' && e.group === 'sunna' ? { ...HADITH, ...SUNAN } : HADITH;
       if (hd.some(h => !HB[h.b] || !h.q || !h.k)) err(`${e.id}: a hadith needs its book (bukhari or muslim), its كتاب and its words`);
       if (!src.length && !hd.length) err(`${e.id}: every entry needs a source with a quote`);
-      const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: src.map(s => ({ n: BOOK[s.b] + (s.p ? '، ' + pageAr(s.p) : ''), q: s.q })) };
+      const x = { id: e.id, g: e.group, t: e.title, h: e.hook || '', v: verses, b: e.body, src: src.map(s => ({ n: bookPage(s), q: s.q })) };
       if (hd.length) x.hd = hd.map(h => ({ n: HB[h.b], k: h.k, q: h.q, ...(h.g && !HADITH[h.b] ? { g: h.g + (h.num ? `، رقم ${h.num}` : '') } : {}) }));
       for (const k of KEEP[sec.id] || []) if (e[k] !== undefined) x[k] = e[k];
       if (sec.ulum) {
