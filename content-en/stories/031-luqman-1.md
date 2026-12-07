@@ -40,7 +40,7 @@ And al-Biqa'i pins down the aim of the surah: "Establishing wisdom for the Book.
 
 {{31:3|As guidance and mercy for the doers of good}}. And who are the doers of good, the *muhsinun*? {{31:4|Who establish prayer and give zakah, and they, of the Hereafter, are certain [in faith]}}.
 
-Notice: "are certain," *yuqinun*. Right from the start of the surah. Do you remember in As-Sajdah: {{32:24|they were certain of Our signs}}? The thread carries on.
+Notice: "are certain," *yuqinun*. Right from the start of the surah. In Surah As-Sajdah: {{32:24|they were certain of Our signs}}. The thread carries on.
 
 Al-Sa'di says Allah described the doers of good "with complete knowledge, which is the certainty that requires action."
 

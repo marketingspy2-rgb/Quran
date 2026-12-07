@@ -22,7 +22,7 @@ They all died. And then Allah brought them back to life.
 
 Remember the aim of the surah? The resurrection. And this is the third time we see death and life with our own eyes. After the thunderbolt, and after the man killed in the story of the cow.
 
-And the lesson? Running away from death doesn't help. Remember Ali 'Imran (The Family of 'Imran)? {{3:154|Say, "Even if you had been inside your houses, those decreed to be killed would have come out to their death beds."}}
+And the lesson? Running away from death doesn't help. In Surah Ali 'Imran (The Family of 'Imran): {{3:154|Say, "Even if you had been inside your houses, those decreed to be killed would have come out to their death beds."}}
 
 ## Who is it that would loan Allah?
 
@@ -132,7 +132,7 @@ David (Dawud), peace be upon him. He wasn't a king. Or a commander. Just one of 
 
 {{2:251|and Allah gave him the kingship and prophethood and taught him from that which He willed}}.
 
-Remember Surah Sad and Surah Saba' (Sheba)? David later became a king and a prophet. And the mountains glorified Allah along with him.
+Surah Sad and Surah Saba' (Sheba) tell how David later became a king and a prophet. And the mountains glorified Allah along with him.
 
 {{2:251|And if it were not for Allah checking [some] people by means of others, the earth would have been corrupted}}.
 
@@ -242,7 +242,7 @@ The truth is clear. Like the sun. You don't need to force anyone to see it.
 
 *Taghut* means false objects of worship. And {{2:256|the most trustworthy handhold}}. Picture a strong rope. You're holding on to it. And it never snaps.
 
-Remember Ali 'Imran? {{3:103|And hold firmly to the rope of Allah}}.
+In Surah Ali 'Imran: {{3:103|And hold firmly to the rope of Allah}}.
 
 ## From darknesses into the light
 

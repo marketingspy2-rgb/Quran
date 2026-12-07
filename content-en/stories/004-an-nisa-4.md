@@ -190,7 +190,7 @@ And he says: "For in reflecting on the Book of Allah is a key to all kinds of kn
 
 And he says something we've seen in every episode: "So you see the rulings, the stories and the reports repeated in the Qur'an in several places, all of them agreeing with and confirming one another."
 
-Remember how many times I've told you: remember this ayah? Remember Al-An'am? Remember Al-A'raf? This is it. The Qur'an confirms itself. From its beginning to its end. If it had come from a human being, you would have found contradictions in it.
+Every time we've linked an ayah to one in another surah, like Al-An'am or Al-A'raf, this is why. The Qur'an confirms itself. From its beginning to its end. If it had come from a human being, you would have found contradictions in it.
 
 ## They spread it around
 

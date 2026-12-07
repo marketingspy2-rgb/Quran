@@ -44,7 +44,7 @@ And al-Sa'di says: "So this shows that abrogation is never to something less ben
 
 Every change is for your own good.
 
-Remember Ali 'Imran (The Family of 'Imran)? {{3:93|All food was lawful to the Children of Israel}}. The same reply to the same doubt.
+In Surah Ali 'Imran (The Family of 'Imran): {{3:93|All food was lawful to the Children of Israel}}. The same reply to the same doubt.
 
 ## To ask your Messenger
 
@@ -224,7 +224,7 @@ Even Abraham says: {{2:128|and accept our repentance}}.
 
 And this supplication was answered long centuries later. Muhammad ﷺ, from the descendants of Ishmael. In the very same valley.
 
-Remember Ali 'Imran? {{3:164|Certainly did Allah confer [great] favor upon the believers when He sent among them a Messenger from themselves}}. That is the answer.
+In Surah Ali 'Imran: {{3:164|Certainly did Allah confer [great] favor upon the believers when He sent among them a Messenger from themselves}}. That is the answer.
 
 ## Who would be averse to the religion of Abraham
 

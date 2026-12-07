@@ -84,7 +84,7 @@ And here al-Sa'di says a phrase that is exactly the thread of our juz' (one of t
 
 "Be certain." Certainty.
 
-Do you remember in As-Sajdah: {{32:24|they were certain of Our signs}}? And in Luqman: {{31:4|and they, of the Hereafter, are certain [in faith]}}? And now certainty is applied to something concrete: news about a war between two empires.
+In Surah As-Sajdah: {{32:24|they were certain of Our signs}}. And in Luqman: {{31:4|and they, of the Hereafter, are certain [in faith]}}? And now certainty is applied to something concrete: news about a war between two empires.
 
 The believers at the time saw no logical reason why the Romans would win. Their king was under siege, and their army was broken. But Allah had said it. So they were certain.
 

@@ -148,7 +148,7 @@ Forty years. Walking in the desert. And never arriving.
 
 And think about it. They were afraid of fighting, and they sat back. And the result? They were lost for forty years. In other words, what you run away from today, you may pay more for tomorrow.
 
-And do you remember Al-Anfal (The Spoils of War)? There was a group of the Muslims who disliked fighting on the day of Badr, because they had set out for the caravan, not for war. But when Allah's command came, they went in. And they won.
+Surah Al-Anfal (The Spoils of War) tells of a group of the Muslims who disliked fighting on the day of Badr, because they had set out for the caravan, not for war. But when Allah's command came, they went in. And they won.
 
 ## Adam's two sons
 

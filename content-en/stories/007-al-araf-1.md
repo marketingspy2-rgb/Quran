@@ -90,7 +90,7 @@ Look at who is being spoken to. {{7:11|We have certainly created you}}. Not "We 
 
 And Allah commanded the angels to prostrate to Adam. {{7:11|so they prostrated, except for Iblees. He was not of those who prostrated}}.
 
-Do you remember Surah Al-Hijr? And Ta-Ha? And Sad? The story of Adam and Iblees is repeated many times in the Qur'an. And every time, there's something new in it. And here, one of the new things is that Iblees lays out his plan in detail: {{7:16|I will surely sit in wait for them on Your straight path}}, and he'll come at them from four directions.
+The story of Adam and Iblees is repeated many times in the Qur'an: in Al-Hijr, Ta-Ha and Sad. And every time, there's something new in it. And here, one of the new things is that Iblees lays out his plan in detail: {{7:16|I will surely sit in wait for them on Your straight path}}, and he'll come at them from four directions.
 
 ## I am better than him
 

@@ -120,7 +120,7 @@ And al-Sa'di mentions a second possibility: that Satan "made it seem attractive 
 
 (The story of Iblees appearing in the form of Suraqah ibn Malik comes from reports of the sirah and the tafsir, and al-Sa'di himself mentioned the other possibility.)
 
-Either way, the lesson is the same. Satan encourages you to do wrong, and makes you promises. And when you fall, he disowns you. And do you remember Surah Ibrahim? Satan's speech on the Day of Resurrection: {{14:22|So do not blame me; but blame yourselves}}.
+Either way, the lesson is the same. Satan encourages you to do wrong, and makes you promises. And when you fall, he disowns you. And in Surah Ibrahim, Satan's speech on the Day of Resurrection: {{14:22|So do not blame me; but blame yourselves}}.
 
 ## Their religion has deluded them
 

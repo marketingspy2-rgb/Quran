@@ -52,7 +52,7 @@ Look at the wisdom. It didn't say: there's no benefit in them. It said: there is
 
 And al-Sa'di says: "So Allah the Exalted commanded His Prophet to make clear to them their benefits and their harms, so that this would be a step toward forbidding them."
 
-Step by step. And remember Al-Ma'idah? There the final prohibition came: {{5:90|so avoid it}}. And 'Umar said: "We have stopped."
+Step by step. And in Surah Al-Ma'idah the final prohibition came: {{5:90|so avoid it}}. And 'Umar said: "We have stopped."
 
 {{2:219|And they ask you what they should spend. Say, "The excess [beyond needs]}}."
 
@@ -156,7 +156,7 @@ In Surah An-Nisa': {{4:129|and leave another hanging}}.
 
 Stop at {{2:228|And due to the wives is similar to what is expected of them}}. And al-Sa'di says: "And the rights between husband and wife go back to what is customary, which is the prevailing custom in that land and that time."
 
-In other words, she has rights just like the duties she has. And the degree? The responsibility of being in charge (*qiwamah*), as we saw in An-Nisa'.
+In other words, she has rights just like the duties she has. And the degree? The responsibility of being in charge (*qiwamah*), as Surah An-Nisa' explains.
 
 {{2:229|Divorce is twice. Then, either keep [her] in an acceptable manner or release [her] with good treatment}}.
 

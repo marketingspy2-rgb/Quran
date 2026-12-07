@@ -58,7 +58,7 @@ One time they say he's a magician. Another time, bewitched. Another time, a poet
 
 *Rufat*, "crumbled particles," means bodies that have decayed. Dust.
 
-Remember in Maryam (Mary)? The same question: when I die, will I really come back to life? And this question comes up many times in the Qur'an: in Ar-Ra'd (The Thunder), Al-Mu'minun (The Believers), As-Saffat (Those Lined Up in Rows), Qaf, and An-Nazi'at (Those Who Pull Out).
+In Surah Maryam (Mary), the same question: when I die, will I really come back to life? And this question comes up many times in the Qur'an: in Ar-Ra'd (The Thunder), Al-Mu'minun (The Believers), As-Saffat (Those Lined Up in Rows), Qaf, and An-Nazi'at (Those Who Pull Out).
 
 Al-Sa'di says about them: "And they measured the power of the Creator of the heavens and the earth by their own weak, helpless power."
 

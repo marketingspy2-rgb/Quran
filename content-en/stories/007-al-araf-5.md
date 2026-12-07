@@ -10,7 +10,7 @@ Now comes the longest story in the surah: the story of Moses (Musa, peace be upo
 
 Five prophets, a few ayahs (verses) each. And Moses (peace be upon him)? Almost a third of the surah.
 
-Do you remember Surah Al-Qasas? And Ta-Ha? Moses is the prophet the Qur'an mentions more than any other. And in every surah there's a different angle.
+Moses's story comes in Al-Qasas, Ta-Ha and elsewhere. He is the prophet the Qur'an mentions more than any other. And in every surah there's a different angle.
 
 Here in Al-A'raf, the angle is: Moses with Pharaoh, and then Moses with his own people. So it wasn't only with the enemy. Even with the people who believed with him, there was hardship.
 

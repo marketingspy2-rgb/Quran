@@ -47,7 +47,7 @@ Let's count them:
 
 They're all contracts. And you have to keep faith with all of them.
 
-And look at what came straight after it: {{5:1|Lawful for you are the animals of grazing livestock}}. And do you remember Al-An'am (The Cattle)? The idol-worshippers forbade things from the livestock however they pleased. And now Allah says: they are lawful for you.
+And look at what came straight after it: {{5:1|Lawful for you are the animals of grazing livestock}}. Surah Al-An'am (The Cattle) tells how the idol-worshippers forbade things from the livestock however they pleased. And now Allah says: they are lawful for you.
 
 ## And cooperate in righteousness and piety
 

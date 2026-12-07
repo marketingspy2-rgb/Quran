@@ -114,7 +114,7 @@ And al-Sa'di says that even the believers "want Allah's punishment of the disbel
 
 But Allah? Al-Sa'di says: "And Allah the Exalted gives respite, but He does not neglect."
 
-And do you remember in Surah Al-Hajj (The Pilgrimage): {{22:48|And for how many a city did I prolong enjoyment while it was committing wrong. Then I seized it}}? The same meaning.
+And in Surah Al-Hajj (The Pilgrimage): {{22:48|And for how many a city did I prolong enjoyment while it was committing wrong. Then I seized it}}. The same meaning.
 
 {{21:38|And they say, "When is this promise, if you should be truthful}}.
 

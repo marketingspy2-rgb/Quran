@@ -60,7 +60,7 @@ In other words, not just hard. Impossible. The water won't come up by itself. An
 
 {{13:15|And to Allah prostrates whoever is within the heavens and the earth, willingly or by compulsion, and their shadows [as well] in the mornings and the afternoons}}.
 
-Do you remember An-Nahl (The Bee)? The shadows prostrating. The same picture here.
+In Surah An-Nahl (The Bee) the shadows prostrate. The same picture here.
 
 And {{13:15|willingly or by compulsion}}. And al-Sa'di says: "Willingly is for whoever comes to prostration and submission by choice, like the believers; and by compulsion is for whoever is too arrogant to worship his Lord, while his state and his natural disposition (fitrah) give him the lie."
 

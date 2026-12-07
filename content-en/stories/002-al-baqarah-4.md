@@ -52,7 +52,7 @@ Why? {{2:79|in order to exchange it for a small price}}. And al-Sa'di says: "And
 
 {{2:80|And they say, "Never will the Fire touch us, except for a few days."}}
 
-Remember Ali 'Imran (The Family of 'Imran)? The same claim. But there it came as {{3:24|[a few] numbered days}}, *ayyaman ma'dudat*, and here as {{2:80|a few days}}, *ayyaman ma'dudah*: in Arabic the same two words, with a slightly different ending.
+The same claim comes in Surah Ali 'Imran (The Family of 'Imran). But there it came as {{3:24|[a few] numbered days}}, *ayyaman ma'dudat*, and here as {{2:80|a few days}}, *ayyaman ma'dudah*: in Arabic the same two words, with a slightly different ending.
 
 And the reply: {{2:81|Yes, whoever earns evil and his sin has encompassed him - those are the companions of the Fire}}.
 

@@ -258,7 +258,7 @@ Until the messenger himself says: when?
 
 {{2:214|Unquestionably, the help of Allah is near}}.
 
-And remember Ali 'Imran? {{3:142|Or do you think that you will enter Paradise while Allah has not yet made evident those of you who fight in His cause}}. The same question.
+And in Surah Ali 'Imran: {{3:142|Or do you think that you will enter Paradise while Allah has not yet made evident those of you who fight in His cause}}. The same question.
 
 If you're going through hard times and you're saying: when? Know that the prophets said it too. And the answer: near.
 

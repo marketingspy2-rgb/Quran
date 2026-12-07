@@ -66,7 +66,7 @@ And the ayah (verse) asks: who answers at that moment? Who removes the evil?
 
 And al-Sa'di says something important: even the polytheists know the answer. "That is why, when harm touched them, they would call on Allah, sincere to Him in religion; because they knew that He alone has the power to repel it and remove it."
 
-And remember in Al-'Ankabut (The Spider)? {{29:65|And when they board a ship, they supplicate Allah, sincere to Him in religion}}. And in Luqman: {{31:32|And when waves come over them like canopies, they supplicate Allah, sincere to Him in religion}}. And in Ar-Rum (The Romans): {{30:33|And when adversity touches the people, they call upon their Lord, turning in repentance to Him}}. The same idea. In hardship, everyone knows who Allah is.
+And in Surah Al-'Ankabut (The Spider): {{29:65|And when they board a ship, they supplicate Allah, sincere to Him in religion}}. And in Luqman: {{31:32|And when waves come over them like canopies, they supplicate Allah, sincere to Him in religion}}. And in Ar-Rum (The Romans): {{30:33|And when adversity touches the people, they call upon their Lord, turning in repentance to Him}}. The same idea. In hardship, everyone knows who Allah is.
 
 {{27:62|Is there a deity with Allah? Little do you remember}}.
 
@@ -174,7 +174,7 @@ If you're in the right, put your trust in Allah. Because whoever is in the right
 
 {{27:80|Indeed, you will not make the dead hear, nor will you make the deaf hear the call when they have turned their backs retreating}}.
 
-And remember in Ar-Rum? Almost the same ayah. And remember in Al-Qasas (The Stories)? {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di himself links this ayah here to the ayah in Al-Qasas.
+And remember in Ar-Rum? Almost the same ayah. And in Surah Al-Qasas (The Stories): {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di himself links this ayah here to the ayah in Al-Qasas.
 
 ## The creature
 
@@ -254,7 +254,7 @@ All people are terrified. But these people are safe.
 
 And al-Sa'di explains: "Safe from the thing for whose sake creation is terrified, even if they feel terror along with them."
 
-And remember in Al-Qasas? {{28:84|Whoever comes [on the Day of Judgement] with a good deed will have better than it}}. And the same thing here, with something extra: safety from the terror.
+And in Surah Al-Qasas: {{28:84|Whoever comes [on the Day of Judgement] with a good deed will have better than it}}. And the same thing here, with something extra: safety from the terror.
 
 ## The Lord of this city
 

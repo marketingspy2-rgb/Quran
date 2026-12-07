@@ -168,7 +168,7 @@ The eighth juz' (the eighth of the Qur'an's thirty parts) holds the end of Al-An
 
 **Who makes things lawful and unlawful?** In Al-An'am, the polytheists said: {{6:138|These animals and crops are forbidden}}. And in Al-A'raf: {{7:32|Say, "Who has forbidden the adornment of Allah which He has produced for His servants and the good [lawful] things of provision}}. The same issue. Halal and haram are in Allah's hands alone.
 
-**Our fathers.** In Al-An'am: {{6:148|If Allah had willed, we would not have associated [anything] and neither would our fathers}}. And in Al-A'raf: {{7:28|We found our fathers doing it, and Allah has ordered us to do it}}. And the same argument from the people of Hud in Al-A'raf: {{7:70|and leave what our fathers have worshipped}}. And do you remember Surah Hud? There the people of Salih said it, and the people of Shu'ayb said it.
+**Our fathers.** In Al-An'am: {{6:148|If Allah had willed, we would not have associated [anything] and neither would our fathers}}. And in Al-A'raf: {{7:28|We found our fathers doing it, and Allah has ordered us to do it}}. And the same argument from the people of Hud in Al-A'raf: {{7:70|and leave what our fathers have worshipped}}. In Surah Hud, the people of Salih said it, and the people of Shu'ayb said it.
 
 **Mercy before anger.** Al-An'am: {{6:147|So if they deny you, [O Muhammad], say, "Your Lord is the possessor of vast mercy}}. And Al-A'raf: {{7:56|Indeed, the mercy of Allah is near to the doers of good}}.
 

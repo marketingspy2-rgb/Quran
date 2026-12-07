@@ -162,7 +162,7 @@ This is mockery. Al-Sa'di says: "So it was said to them by way of mocking them."
 
 {{21:16|And We did not create the heaven and earth and that between them in play}}.
 
-Do you remember in Surah Al-Mu'minun (The Believers): {{23:115|Then did you think that We created you uselessly}}? It's the same idea here. But on the scale of the whole universe.
+In Surah Al-Mu'minun (The Believers): {{23:115|Then did you think that We created you uselessly}}. It's the same idea here. But on the scale of the whole universe.
 
 And al-Sa'di mentions that Allah created it "with the truth and for the truth."
 
@@ -206,7 +206,7 @@ Think of a company with several bosses. Each one wants something different. What
 
 And al-Sa'di says: "For they would block and oppose each other." In other words, if one wanted something and the other wanted the opposite, both couldn't happen.
 
-And do you remember in Al-Mu'minun: {{23:91|then each deity would have taken what it created}}? This is the same proof. And al-Sa'di links the two.
+And in Surah Al-Mu'minun: {{23:91|then each deity would have taken what it created}}. This is the same proof. And al-Sa'di links the two.
 
 {{21:23|He is not questioned about what He does, but they will be questioned}}.
 
@@ -248,7 +248,7 @@ Al-Sa'di explains: "And this ayah is one of the proofs establishing intercession
 
 And the angels, for all their nearness to Allah, {{21:28|from fear of Him, are apprehensive}}. Afraid.
 
-And this is the same thing you saw in Surah Al-Mu'minun: {{23:57|Indeed, they who are apprehensive from fear of their Lord}}. The angels and the believers, the same description.
+And this is the same thing as in Surah Al-Mu'minun: {{23:57|Indeed, they who are apprehensive from fear of their Lord}}. The angels and the believers, the same description.
 
 In the next episode, the surah opens your eyes to the universe. A heaven and an earth that were one piece. And water, from which every living thing was made.
 

@@ -84,7 +84,7 @@ And from that day on, every Muslim on earth, wherever they are, faces the same p
 
 {{2:146|Those to whom We gave the Scripture know him as they know their own sons}}.
 
-Remember Al-An'am (The Cattle)? The same sentence.
+The same sentence is in Surah Al-An'am (The Cattle).
 
 And al-Sa'di says: "And they were certain of that just as they were certain of their sons, so that they could not mistake them." You know your own child from far away. From the way he walks. That's how they know the truth.
 
@@ -144,7 +144,7 @@ And al-Sa'di divides patience into three kinds: "its patience in obeying Allah u
 
 {{2:154|And do not say about those who are killed in the way of Allah, "They are dead." Rather, they are alive, but you perceive [it] not}}.
 
-And remember Ali 'Imran (The Family of 'Imran)? {{3:169|Rather, they are alive with their Lord, receiving provision}}.
+And in Surah Ali 'Imran (The Family of 'Imran): {{3:169|Rather, they are alive with their Lord, receiving provision}}.
 
 ## We will surely test you
 

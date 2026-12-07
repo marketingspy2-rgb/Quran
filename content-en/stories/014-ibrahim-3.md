@@ -78,7 +78,7 @@ And here comes the story the surah was named after.
 
 The first prayer: security for Makkah. And al-Sa'di says that Allah answered it: "so much so that no wrongdoer ever intended evil against it except that Allah broke him, as He did to the companions of the elephant."
 
-And do you remember Surah Al-Fil (The Elephant) in Juz' 'Amma, the last of the thirty parts of the Qur'an? That was the fulfillment of Abraham's prayer.
+And the story of Surah Al-Fil (The Elephant) in Juz' 'Amma, the last of the thirty parts of the Qur'an, Allah protecting Makkah, was the fulfillment of Abraham's prayer.
 
 The second prayer: {{14:35|and keep me and my sons away from worshipping idols}}.
 
@@ -144,7 +144,7 @@ A valley with no crops. And all the fruits of the world are found in it.
 
 {{14:39|Praise to Allah, who has granted to me in old age Ishmael and Isaac. Indeed, my Lord is the Hearer of supplication}}.
 
-Do you remember Al-Hijr? Abraham was amazed at the good news: {{15:54|Have you given me good tidings although old age has come upon me}}. And now he praises Allah: {{14:39|who has granted to me in old age}}.
+In Surah Al-Hijr, Abraham was amazed at the good news: {{15:54|Have you given me good tidings although old age has come upon me}}. And now he praises Allah: {{14:39|who has granted to me in old age}}.
 
 And al-Sa'di counts three favors: a child is a favor. Having him in old age, at a time of despair, is a second favor. "And their being righteous prophets is greater and more excellent."
 

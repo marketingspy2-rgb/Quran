@@ -260,7 +260,7 @@ Drowsiness! In the middle of the battle!
 
 And al-Sa'di explains: "Because drowsiness does not come to the one who is afraid, because of the fear in his heart. So when the fear leaves the heart, drowsiness can come to it."
 
-Allah sent tranquility down into their hearts, until they dozed off. And remember Al-Anfal? At Badr: {{8:11|when He overwhelmed you with drowsiness [giving] security from Him}}. The same mercy.
+Allah sent tranquility down into their hearts, until they dozed off. And in Surah Al-Anfal, at Badr: {{8:11|when He overwhelmed you with drowsiness [giving] security from Him}}. The same mercy.
 
 {{3:154|while another faction worried about themselves, thinking of Allah other than the truth - the thought of ignorance}}.
 

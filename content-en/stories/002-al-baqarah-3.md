@@ -20,7 +20,7 @@ Imagine. Every boy who is born gets slaughtered. And the girls? They let them li
 
 {{2:50|while you were looking on}}. In other words, you saw it with your own eyes. The sea split open. And your enemy drowned in front of you.
 
-Remember Al-A'raf (The Heights), Ta-Ha, and Ash-Shu'ara' (The Poets)? The same story. And here it's mentioned as a favor, in a single sentence.
+The same story comes in Al-A'raf (The Heights), Ta-Ha, and Ash-Shu'ara' (The Poets). And here it's mentioned as a favor, in a single sentence.
 
 ## Then you took the calf
 
@@ -88,7 +88,7 @@ Al-Sa'di mentions: "So instead of *hittah* they said *habbah fi hintah*, 'a grai
 
 Instead of saying: forgive us, they said a word that sounded like it, but in mockery. And they went in crawling, instead of going in bowing down.
 
-Remember Al-A'raf? The same story.
+The same story is in Surah Al-A'raf.
 
 ## Twelve springs
 

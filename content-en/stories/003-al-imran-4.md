@@ -250,7 +250,7 @@ Why remind them of Badr while talking about Uhud? Al-Sa'di says that part of the
 
 {{3:126|And Allah made it not except as [a sign of] good tidings for you and to reassure your hearts thereby. And victory is not except from Allah, the Exalted in Might, the Wise}}.
 
-And remember Al-Anfal? Almost the same sentence: {{8:10|And victory is not but from Allah}}.
+And in Surah Al-Anfal, almost the same sentence: {{8:10|And victory is not but from Allah}}.
 
 And al-Sa'di explains: "So do not rely on the means you have; rather, the means are there to give your hearts reassurance."
 

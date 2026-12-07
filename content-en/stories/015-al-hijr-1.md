@@ -132,7 +132,7 @@ Even if they saw it with their own eyes, they would deny it. And al-Sa'di says: 
 
 The problem isn't the evidence. The problem is the heart that has decided not to believe.
 
-And do you remember Surah Al-Isra' (The Night Journey)? The Prophet ﷺ was taken by night from Makkah to Jerusalem (Bayt al-Maqdis), and raised up to the heavens, as is in the two Sahihs, al-Bukhari and Muslim. And when he told Quraysh about the Night Journey, they called him a liar. The same thing.
+Surah Al-Isra' (The Night Journey) tells how the Prophet ﷺ was taken by night from Makkah to Jerusalem (Bayt al-Maqdis), and raised up to the heavens, as is in the two Sahihs, al-Bukhari and Muslim. And when he told Quraysh about the Night Journey, they called him a liar. The same thing.
 
 ## The guarded sky
 

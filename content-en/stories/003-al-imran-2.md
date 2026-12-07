@@ -124,7 +124,7 @@ And the sign? {{3:41|He Said, "Your sign is that you will not [be able to] speak
 
 His tongue couldn't speak to people. But it could remember Allah. And al-Sa'di says: "And this is a great sign, that you are not able to speak," and even so, "Allah commanded him to thank Him and to remember Him much in the evening and the morning."
 
-And remember Surah Maryam? The same story, but there it says {{19:10|three nights, [being] sound}}. And here {{3:41|three days}}. In other words, three days with their nights.
+And the same story is in Surah Maryam, but there it says {{19:10|three nights, [being] sound}}. And here {{3:41|three days}}. In other words, three days with their nights.
 
 ## And chosen you above the women of the worlds
 

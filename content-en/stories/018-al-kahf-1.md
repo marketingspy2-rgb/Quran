@@ -194,7 +194,7 @@ And then they decided:
 
 {{18:16|[The youths said to one another], "And when you have withdrawn from them and that which they worship other than Allah, retreat to the cave. Your Lord will spread out for you of His mercy and will prepare for you from your affair facility}}.
 
-Notice the word {{18:16|you have withdrawn from them}}, *i'tazaltumuhum*. Remember Abraham (Ibrahim, peace be upon him) in Surah Maryam? {{19:48|And I will leave you and those you invoke other than Allah}}. In Arabic it's the same verb, *a'tazilukum*, "I will withdraw from you." And the same thing happened: he withdrew, so Allah gave to him.
+Notice the word {{18:16|you have withdrawn from them}}, *i'tazaltumuhum*. In Surah Maryam, Abraham (Ibrahim, peace be upon him) says: {{19:48|And I will leave you and those you invoke other than Allah}}. In Arabic it's the same verb, *a'tazilukum*, "I will withdraw from you." And the same thing happened: he withdrew, so Allah gave to him.
 
 And here the youths withdrew, and the promise was: {{18:16|Your Lord will spread out for you of His mercy}}.
 

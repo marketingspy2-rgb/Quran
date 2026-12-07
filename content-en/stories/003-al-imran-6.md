@@ -112,7 +112,7 @@ In the middle of the talk about defeat, Allah reminds them: you have the greates
 
 {{3:164|reciting to them His verses and purifying them and teaching them the Book and wisdom}}.
 
-And remember Al-Baqarah (The Cow)? The supplication of Abraham (Ibrahim): {{2:129|Our Lord, and send among them a messenger from themselves who will recite to them Your verses}}. And here is the answer.
+And in Surah Al-Baqarah (The Cow), the supplication of Abraham (Ibrahim): {{2:129|Our Lord, and send among them a messenger from themselves who will recite to them Your verses}}. And here is the answer.
 
 ## From where is this?
 
