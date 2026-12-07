@@ -1,0 +1,346 @@
+[
+[
+"aria-label=\"آية ${AR(f + i)}\"",
+"aria-label=\"Ayah ${AR(f + i)}\""
+],
+[
+"const DAR = { d: 'في الدنيا', a: 'في الآخرة', da: 'في الدنيا والآخرة' };",
+"const DAR = { d: 'in this world', a: 'in the Hereafter', da: 'in this world and the Hereafter' };"
+],
+[
+"'٥ د', 'fl-num'",
+"'5 min', 'fl-num'"
+],
+[
+"'قرابة ٧ كم', 'fl-lab'",
+"'about 7 km', 'fl-lab'"
+],
+[
+"'قرابة ٤٥٠ م', 'fl-lab'",
+"'about 450 m', 'fl-lab'"
+],
+[
+"'هرم خوفو', 'fl-lab small'",
+"'Pyramid of Khufu', 'fl-lab small'"
+],
+[
+"'الارتفاع مكبّر ٣ مرات عشان يبان'",
+"'Height drawn 3 times larger so you can see it'"
+],
+[
+"'تمرة', 'fl-lab small'",
+"'a date', 'fl-lab small'"
+],
+[
+"'+١٠', 'fl-lab'",
+"'+10', 'fl-lab'"
+],
+[
+"'= ٣٠', 'fl-num big'",
+"'= 30', 'fl-num big'"
+],
+[
+"'١٠', 'fl-tiny'",
+"'10', 'fl-tiny'"
+],
+[
+"'وحدك', 'fl-lab small'",
+"'Alone', 'fl-lab small'"
+],
+[
+"'مع الجماعة', 'fl-lab small'",
+"'In congregation', 'fl-lab small'"
+],
+[
+"'١٨٢٥ صلاة × ٢٧', 'fl-num'",
+"'1,825 prayers × 27', 'fl-num'"
+],
+[
+"'٥٥ سنة من الصلوات الخمس', 'fl-lab'",
+"'55 years of the five daily prayers', 'fl-lab'"
+],
+[
+"'ألف صلاة ≈ ٢٠٠ يوم', 'fl-lab small'",
+"'1,000 prayers ≈ 200 days', 'fl-lab small'"
+],
+[
+"'رمضان', 'fl-lab small'",
+"'Ramadan', 'fl-lab small'"
+],
+[
+"'ست من شوال', 'fl-lab small'",
+"'Six days of Shawwal', 'fl-lab small'"
+],
+[
+"'٣٦٠ يوم', 'fl-lab'",
+"'360 days', 'fl-lab'"
+],
+[
+"'وكل سنة كذا', 'fl-lab small'",
+"'And every year, the same', 'fl-lab small'"
+],
+[
+"'ألف شهر = ٨٣ سنة و٤ أشهر', 'fl-lab small'",
+"'1,000 months = 83 years and 4 months', 'fl-lab small'"
+],
+[
+"'متوسط عمر الإنسان: ٧٣ سنة', 'fl-lab small'",
+"'Average human lifespan: 73 years', 'fl-lab small'"
+],
+[
+"x0 + (cols - 1 - i % cols) * step",
+"x0 + (i % cols) * step"
+],
+[
+"<rect x=\"${290 + 9 * 44}\" y=\"95\"",
+"<rect x=\"290\" y=\"95\""
+],
+[
+"aria-label=\"سكّر\">${ic.x}</a>",
+"aria-label=\"Close\">${ic.x}</a>"
+],
+[
+"aria-label=\"إيقاف أو تشغيل\"",
+"aria-label=\"Pause or play\""
+],
+[
+"'<p class=\"fd-hint\">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للمشهد اللي بعده.</p>'",
+"'<p class=\"fd-hint\">Motion is off on your device: tap the picture to go to the next scene.</p>'"
+],
+[
+"<span>الأحاديث في هالفيلم <b>${AR(F.hd.length)}</b></span>",
+"<span>${F.hd.length === 1 ? 'The hadith' : 'The hadiths'} in this film <b>${AR(F.hd.length)}</b></span>"
+],
+[
+"<b>${esc(x.n)}، ${esc(x.k)}${x.g && !/^رواه/.test(x.g) ? `، ${esc(x.g)}` : ''}</b>«${esc(x.q)}»</p>",
+"<b>${esc(x.n)}, ${esc(x.k)}${x.g && !/^(narrated|reported|recorded|related) by|(narrated|reported|recorded) it/i.test(x.g) ? `, ${esc(x.g)}` : ''}</b>“${esc(x.q)}”</p>"
+],
+[
+"<p class=\"x-src-note\">قسنا الأشياء الدنيوية فقط (الجبل، والأيام، والبحر)، والأجر نفسه غيب ما نعطيه رقم.</p>",
+"<p class=\"x-src-note\">We measured only the worldly things (the mountain, the days, the sea). The reward itself is from the unseen, and we give it no number.</p>"
+],
+[
+"${ic.eye}اقرأ الشرح: ${esc(d.byId[F.e].t)}${I.chev}",
+"${ic.eye}Read the explanation: ${esc(d.byId[F.e].t)}${I.chev}"
+],
+[
+"${F.end.v.map(v => `<p class=\"fd-v\">﴿${esc(v.q)}﴾</p>`).join('')}",
+"${F.end.v.map(v => `<p class=\"fd-v\" lang=\"ar\" dir=\"rtl\">﴿${esc(v.q)}﴾</p><span class=\"v-en\" data-saheeh=\"${v.n}\"></span>`).join('')}"
+],
+[
+"return `${d.names[a - 1]} ${AR(b)}`;",
+"return `${K.SN[a - 1]} ${a}:${b}`;"
+],
+[
+"id=\"fdAgain\" type=\"button\">شغّله مرة ثانية</button>",
+"id=\"fdAgain\" type=\"button\">Play it again</button>"
+],
+[
+"id=\"fdShare\" type=\"button\">شارك</button>",
+"id=\"fdShare\" type=\"button\">Share</button>"
+],
+[
+".join('، ')",
+".join(', ')"
+],
+[
+"cap.innerHTML = `<p>${esc(c.c)}</p>${c.sub ? `<small>${esc(c.sub)}</small>` : ''}`;",
+"cap.innerHTML = `<p${c.r ? ' lang=\"ar\" dir=\"rtl\"' : ''}>${esc(c.c)}</p>${c.r ? `<span class=\"v-en\" data-saheeh=\"${c.r}\"></span>` : ''}${c.sub ? `<small>${esc(c.sub)}</small>` : ''}`;"
+],
+[
+"${AR(n)} موضع${I.chev}</a>",
+"${n} ${n === 1 ? 'place' : 'places'}${I.chev}</a>"
+],
+[
+"${ic.play}فيلم</span>",
+"${ic.play}Film</span>"
+],
+[
+"<p class=\"x-sub fd-intro\">«فضل» يعني عطاء فوق اللي تستحقه. الله يعطيك على العمل الصغير شي كبير، ويعطيك بدون ما تسأل، ويضاعف لك. هنا جمعنا كل موضع في القرآن تكلم عن فضله، وأحاديث صحيحة تقرّب لك حجمه بأشياء تعرفها: جبل، وتمرة، وسنين من عمرك.</p>",
+"<p class=\"x-sub fd-intro\">Allah's “bounty” (fadl) is giving beyond what you deserve. He gives you something big for a small deed, gives without being asked, and multiplies it for you. Here we gathered every place in the Qur'an that speaks of His bounty, with authentic hadith that help you feel its size through things you know: a mountain, a date, years of your life.</p>"
+],
+[
+"${ic.play}مقاييس الفضل<small>أفلام قصيرة تشتغل لحالها، قرابة دقيقة لكل واحد</small></h2>",
+"${ic.play}Measuring His bounty<small>Short films that play by themselves, about a minute each</small></h2>"
+],
+[
+"<span class=\"kh-count-l\">موضع في القرآن يكلمك عن فضل الله<small>في ${AR(S.v)} آية من ${AR(S.surahs)} سورة. وكلمات «الفضل» و«النعمة» و«المنّ» و«العطاء» و«المضاعفة» جت ${AR(Wd.all)} مرة</small></span>",
+"<span class=\"kh-count-l\">places in the Qur'an that tell you of Allah's bounty<small>In ${S.v} ${S.v === 1 ? 'ayah' : 'ayahs'} across ${S.surahs} ${S.surahs === 1 ? 'surah' : 'surahs'}. The words for bounty, blessing, favour, giving and multiplying come ${Wd.all} times</small></span>"
+],
+[
+"aria-label=\"توزيع المواضع\"",
+"aria-label=\"How the places divide\""
+],
+[
+"${ic.list}تصفّح كل المواضع</a>",
+"${ic.list}Browse every place</a>"
+],
+[
+"${ic.ruler}كيف عددناها؟</a>",
+"${ic.ruler}How did we count?</a>"
+],
+[
+"aria-label=\"العمل والعطاء\"><span class=\"fd-aj-a\"><small>العمل</small>${esc(e.amal)}</span><span class=\"fd-aj-x\" aria-hidden=\"true\">${ic.arrow}</span><span class=\"fd-aj-b\"><small>العطاء</small>",
+"aria-label=\"The deed and the reward\"><span class=\"fd-aj-a\"><small>The deed</small>${esc(e.amal)}</span><span class=\"fd-aj-x\" aria-hidden=\"true\">${ic.arrow}</span><span class=\"fd-aj-b\"><small>The reward</small>"
+],
+[
+"${ic.eye}تخيّل</span>",
+"${ic.eye}Picture it</span>"
+],
+[
+"${ic.ruler}المقياس بأرقام الدنيا</span>",
+"${ic.ruler}The measure in worldly numbers</span>"
+],
+[
+"<p class=\"fd-mq-n\">هذي أرقام الشي الدنيوي اللي جا في الحديث. أما الأجر نفسه فغيب، نؤمن به كما أخبر النبي صلى الله عليه وسلم، وما نعطيه رقم.</p>",
+"<p class=\"fd-mq-n\">These are the numbers of the worldly thing named in the hadith. The reward itself is from the unseen: we believe in it as the Prophet ﷺ told us, and we give it no number.</p>"
+],
+[
+"<small>شوف الفيلم</small>",
+"<small>Watch the film</small>"
+],
+[
+"${ic.list}المواضع اللي يشرحها هالمدخل في القرآن (${AR(n)})${I.chev}",
+"${ic.list}The places in the Qur'an this entry explains (${n})${I.chev}"
+],
+[
+"${ic.ruler}كيف عددنا المواضع؟${I.chev}",
+"${ic.ruler}How did we count the places?${I.chev}"
+],
+[
+"<p>ما قدرنا نجيب القائمة. تأكد من النت وجرّب مرة ثانية.</p>",
+"<p>We could not load the list. Check your connection and try again.</p>"
+],
+[
+"aria-label=\"رجوع\">${I.back}</a>",
+"aria-label=\"Back\">${I.back}</a>"
+],
+[
+"${ent ? 'مواضع هالمدخل' : 'كل مواضع الفضل في القرآن'}",
+"${ent ? 'The places of this entry' : 'Every place of His bounty in the Qur\\'an'}"
+],
+[
+"${ent ? esc(ent.t) : 'كل موضع تكلم عن فضل الله، بترتيب المصحف'}",
+"${ent ? esc(ent.t) : 'Every place that speaks of Allah\\'s bounty, in mushaf order'}"
+],
+[
+"${ent ? 'المواضع اللي يشرحها هالمدخل، بترتيب المصحف.' : 'مع كل موضع: مين اللي يناله، ووش العمل، ووش العطاء، وسطر يشرحه. اختر باب، أو دوّر بكلمة.'}",
+"${ent ? 'The places this entry explains, in mushaf order.' : 'With each place: who receives it, the deed, the bounty, and a line on it. Pick a door, or search for a word.'}"
+],
+[
+"aria-label=\"الباب\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.sides.length}\">الكل <small>",
+"aria-label=\"Door\"><button type=\"button\" data-side=\"\" aria-pressed=\"${!f.sides.length}\">All <small>"
+],
+[
+"aria-label=\"متى؟\">${[['', 'الدنيا والآخرة'], ['d', 'في الدنيا'], ['a', 'في الآخرة']]",
+"aria-label=\"When?\">${[['', 'This world and the next'], ['d', 'In this world'], ['a', 'In the Hereafter']]"
+],
+[
+"placeholder=\"دوّر: رزق، صدقة، يضاعف، الصبر...\"",
+"placeholder=\"Search: provision, charity, multiply, patience...\""
+],
+[
+"hidden>اعرض أكثر</button>",
+"hidden>Show more</button>"
+],
+[
+"aria-label=\"الموضوع\">",
+"aria-label=\"Topic\">"
+],
+[
+"<blockquote>${passage(v)}</blockquote><figcaption>سورة ${all.names[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>",
+"<blockquote lang=\"ar\" dir=\"rtl\">${passage(v)}</blockquote><span class=\"v-en\" data-saheeh=\"${v.s}:${v.a}\"></span><figcaption>Surah ${K.SN[v.s - 1]} · ${ayahLabel(v.a)}</figcaption>"
+],
+[
+"<dt>لمن؟</dt>",
+"<dt>For whom?</dt>"
+],
+[
+"<div><dt>العمل</dt>",
+"<div><dt>The deed</dt>"
+],
+[
+"<div><dt>العطاء</dt>",
+"<div><dt>The bounty</dt>"
+],
+[
+"<a href=\"#${s}/e/${e.id}\">اقرأ الشرح${I.chev}</a>",
+"<a href=\"#${s}/e/${e.id}\">Read the explanation${I.chev}</a>"
+],
+[
+"+ ' ' + all.names[v.s - 1]",
+"+ ' ' + K.SN[v.s - 1]"
+],
+[
+"'<div class=\"x-empty\"><p>ما فيه مواضع بهالاختيار. جرّب غيره.</p></div>'",
+"'<div class=\"x-empty\"><p>No places match this choice. Try another.</p></div>'"
+],
+[
+"`${AR(list.length)} موضع`",
+"`${list.length} ${list.length === 1 ? 'place' : 'places'}`"
+],
+[
+"const NAME = { 'فضل': '«الفضل» وما تصرّف منه', 'نعم': '«النعمة» و«أنعم»', 'ضعف': '«يضاعف» و«أضعاف»', 'منن': '«منّ» و«ممنون»', 'عطو': '«أعطى» و«عطاء»' };",
+"const NAME = { 'فضل': 'f-ḍ-l: bounty', 'نعم': 'n-ʿ-m: blessing', 'ضعف': 'ḍ-ʿ-f: multiplying', 'منن': 'm-n-n: favour', 'عطو': 'ʿ-ṭ-w: giving' };"
+],
+[
+"${ic.ruler}طريقتنا في العدّ</span><h1 class=\"x-h1\">كيف جمعنا مواضع الفضل؟</h1>",
+"${ic.ruler}How we counted</span><h1 class=\"x-h1\">How did we gather the places of His bounty?</h1>"
+],
+[
+"<p class=\"x-sub\">بدأنا من كل كلمة في المصحف من خمسة جذور: ف ض ل، ون ع م، وض ع ف، وم ن ن، وع ط و. وبعدين قرينا المصحف كله آية آية، لأن الفضل كثير يجي بغير هالكلمات: «بغير حساب»، و«عشر أمثالها»، و«ولدينا مزيد»، و«وإن تعدوا نعمة الله لا تحصوها».</p>",
+"<p class=\"x-sub\">We started from every word in the mushaf from five Arabic roots: f-ḍ-l (bounty), n-ʿ-m (blessing), ḍ-ʿ-f (multiplying), m-n-n (favour) and ʿ-ṭ-w (giving). Then we read the whole mushaf ayah by ayah, because His bounty often comes without these words: <span class=\"x-v\" data-r=\"2:212\">“without account”</span>, <span class=\"x-v\" data-r=\"6:160\">“ten times the like thereof”</span>, <span class=\"x-v\" data-r=\"50:35\">“with Us is more”</span>, <span class=\"x-v\" data-r=\"14:34\">“if you should count the favor of Allah, you could not enumerate them”</span>.</p>"
+],
+[
+"<span><b>${AR(S.n)}</b>موضع</span><span><b>${AR(S.v)}</b>آية</span><span><b>${AR(S.surahs)}</b>سورة</span>",
+"<span><b>${AR(S.n)}</b>${S.n === 1 ? 'place' : 'places'}</span><span><b>${AR(S.v)}</b>${S.v === 1 ? 'ayah' : 'ayahs'}</span><span><b>${AR(S.surahs)}</b>${S.surahs === 1 ? 'surah' : 'surahs'}</span>"
+],
+[
+"<h2 class=\"x-h2\">كلمات الجذور الخمسة</h2>",
+"<h2 class=\"x-h2\">The words of the five roots</h2>"
+],
+[
+"<p class=\"kh-mp\">${AR(Wd.all)} كلمة في ${AR(Wd.verses)} آية. ${AR(S.lafz)} موضع من المواضع فيه وحدة من هالكلمات، والباقي جا فيه الفضل بغير لفظه.</p>",
+"<p class=\"kh-mp\">${Wd.all} words in ${Wd.verses} ayahs. ${S.lafz} of the places hold one of these words; in the rest, His bounty comes without them.</p>"
+],
+[
+"<h2 class=\"x-h2\">وحدة العدّ: «الموضع»</h2>",
+"<h2 class=\"x-h2\">What we count: the “place”</h2>"
+],
+[
+"<p class=\"kh-mp\">الموضع آية، أو آيات متصلة (خمس بالأكثر) فيها عطاء واحد من الله. والآية الوحدة ما تنحسب في موضعين. ومع كل موضع كتبنا: مين اللي يناله، ووش العمل المذكور معه (إذا فيه عمل)، ووش العطاء، وهل هو في الدنيا ولا الآخرة.</p>",
+"<p class=\"kh-mp\">A place is one ayah, or a few ayahs in a row (five at most), about one gift from Allah. No ayah is counted in two places. With each place we wrote who receives it, the deed it mentions (if any), what the gift is, and whether it is in this world or the Hereafter.</p>"
+],
+[
+"<span><b>${AR(S.dar.d)}</b>في الدنيا</span><span><b>${AR(S.dar.a)}</b>في الآخرة</span><span><b>${AR(S.dar.da)}</b>في الاثنين</span>",
+"<span><b>${AR(S.dar.d)}</b>in this world</span><span><b>${AR(S.dar.a)}</b>in the Hereafter</span><span><b>${AR(S.dar.da)}</b>in both</span>"
+],
+[
+"<h2 class=\"x-h2\">ووش ما حسبناه؟</h2><p class=\"kh-mp\">بعض الكلمات من نفس الجذور معناها ثاني: «يضاعف لها العذاب»، و«خلقكم من ضعف»، والنعمة اللي بين الناس، و«يتفضل عليكم» بمعنى يترفع. هذي ما دخلت، وهنا كل وحدة وليش.</p>",
+"<h2 class=\"x-h2\">And what we left out</h2><p class=\"kh-mp\">Some words of the same roots mean something else: <span class=\"x-v\" data-r=\"33:30\">“for her the punishment would be doubled”</span>, <span class=\"x-v\" data-r=\"30:54\">“created you from weakness”</span>, a favour between people, and <span class=\"x-v\" data-r=\"23:24\">“to take precedence over you”</span>. These are not counted; here is each one, and why.</p>"
+],
+[
+"<summary>الآيات اللي ما دخلت (${AR(skip.length)})</summary>",
+"<summary>The ayahs left out (${skip.length})</summary>"
+],
+[
+"<p><b>سورة ${d.names[o.s - 1]} · ${ayahLabel(String(o.a))}${o.w && o.w.length ? ` · «${esc(o.w.join(', '))}»` : ''}</b>",
+"<p><b>Surah ${K.SN[o.s - 1]} · ${ayahLabel(String(o.a))}${o.w && o.w.length ? ` · <span lang=\"ar\" dir=\"rtl\">${esc(o.w.join(' '))}</span>` : ''}</b>"
+],
+[
+"<h2 class=\"x-h2\">والأرقام اللي في الأفلام؟</h2>",
+"<h2 class=\"x-h2\">And the numbers in the films?</h2>"
+],
+[
+"<p class=\"kh-mp\">نقيس الشي الدنيوي اللي جا في الحديث فقط: الجبل، والتمرة، والأيام، والبحر. وزن جبل أحد حسبناه من خرائط الارتفاع الرقمية بافتراض إنه صخر جرانيت، فهو تقريب. أما الأجر نفسه فغيب، وما نعطيه وزن ولا رقم.</p>",
+"<p class=\"kh-mp\">We measure only the worldly thing named in the hadith: the mountain, the date, the days, the sea. We worked out the weight of Mount Uhud from digital elevation maps, taking it to be granite, so it is an estimate. The reward itself is from the unseen, and we give it no weight and no number.</p>"
+],
+[
+"<p class=\"kh-mp\">الحصر اجتهاد بمنهج واضح، وممكن غيرنا يقسم المواضع بطريقة ثانية. المهم إن كل موضع هنا تقدر تفتحه وتقرأ آياته وشرحه.</p>",
+"<p class=\"kh-mp\">The count is our best effort with a clear method, and others might divide the places differently. What matters is that you can open every place here and read its ayahs and its explanation.</p>"
+],
+[
+"${ic.list}افتح كل المواضع</a>",
+"${ic.list}Open every place</a>"
+]
+]
