@@ -46,7 +46,7 @@ And Salih's answer was strong: {{27:47|Your omen is with Allah. Rather, you are 
 
 In other words: your fortune isn't from me. Your fortune is with Allah, because of your deeds. Al-Sa'di says: "That is, nothing befell you except because of your sins."
 
-And "being tested" (*tuftanun*). Testing (*fitnah*) again! Remember Al-'Ankabut (The Spider)? {{29:2|Do the people think that they will be left to say, "We believe" and they will not be tried}}. And here al-Sa'di says: "With ease and hardship, good and evil; to see whether you will give it up and repent or not."
+And "being tested" (*tuftanun*). Testing (*fitnah*) again! In Surah Al-'Ankabut (The Spider): {{29:2|Do the people think that they will be left to say, "We believe" and they will not be tried}}. And here al-Sa'di says: "With ease and hardship, good and evil; to see whether you will give it up and repent or not."
 
 What happened to you isn't bad luck. It's a test.
 

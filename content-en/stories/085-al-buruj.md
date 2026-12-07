@@ -72,7 +72,7 @@ And {{85:16|Effecter of what He intends}}: al-Sa'di says, "For created beings, e
 
 {{85:17-20|Has there reached you the story of the soldiers. [Those of] Pharaoh and Thamud. But they who disbelieve are in [persistent] denial. While Allah encompasses them from behind}}.
 
-Pharaoh and Thamud, whom you saw in Al-Fajr (The Dawn). Soldiers, and power, and they came to an end.
+Pharaoh and Thamud, whose end Surah Al-Fajr (The Dawn) tells in detail. Soldiers, and power, and they came to an end.
 
 {{85:21-22|But this is an honored Qur'an. [Inscribed] in a Preserved Slate}}.
 

@@ -44,7 +44,7 @@ And al-Sa'di says: "A clear proof that they were two servants, poor and in need,
 
 Think about it. Whoever eats gets hungry. And whoever gets hungry is in need. And God is not in need.
 
-And do you remember Al-An'am (The Cattle)? {{6:14|while it is He who feeds and is not fed}}.
+And in Surah Al-An'am (The Cattle): {{6:14|while it is He who feeds and is not fed}}.
 
 And {{5:75|a supporter of truth}}. Mary (Maryam). The Arabic word is *siddiqah*, a woman of complete truthfulness and belief. And al-Sa'di says she "was one of the *siddiqin*, who are the highest of creation in rank after the prophets."
 

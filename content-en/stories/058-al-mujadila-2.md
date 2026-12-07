@@ -118,7 +118,7 @@ Picture a man standing on the line between two houses. One foot here and one foo
 
 Swearing became their shield. Every time they're exposed, they raise the shield: By Allah, we never said it! By Allah, we're with you!
 
-Do you remember Al-Munafiqun (The Hypocrites)? There's almost the same ayah there: {{63:2|They have taken their oaths as a cover, so they averted [people] from the way of Allah}}. The same picture. The same people. And Ibn Kathir explains how their swearing became a way of turning people from the way of Allah: "Many of those who did not know the truth of their affair thought they were truthful, and were taken in by them."
+In Surah Al-Munafiqun (The Hypocrites) there's almost the same ayah: {{63:2|They have taken their oaths as a cover, so they averted [people] from the way of Allah}}. The same picture. The same people. And Ibn Kathir explains how their swearing became a way of turning people from the way of Allah: "Many of those who did not know the truth of their affair thought they were truthful, and were taken in by them."
 
 {{58:17|Never will their wealth or their children avail them against Allah at all. Those are the companions of the Fire; they will abide therein eternally}}
 
@@ -158,7 +158,7 @@ And al-Sa'di says something frightening: that "their disbelief, their hypocrisy 
 
 And what did Satan do to them? {{58:19|and made them forget the remembrance of Allah}}.
 
-Do you remember Al-Hashr? {{59:19|those who forgot Allah, so He made them forget themselves}}. Now you see where the chain begins. Satan makes you forget the remembrance of Allah. And then, when you forget Allah, you forget yourself. One link after another.
+In Surah Al-Hashr: {{59:19|those who forgot Allah, so He made them forget themselves}}. Now you see where the chain begins. Satan makes you forget the remembrance of Allah. And then, when you forget Allah, you forget yourself. One link after another.
 
 Al-Sa'di describes them: "those who lost their religion, their worldly life, themselves and their families."
 

@@ -116,7 +116,7 @@ Imagine a bird pecking grain off the ground, one grain at a time. That's how the
 
 And who does it call? Two kinds:
 
-{{70:17|he who turned his back [on truth] and went away [from obedience]}}. Ibn Kathir says: "He denied with his heart, and abandoned action with his limbs." And remember al-Walid in Al-Muddaththir (The Cloaked One)? {{74:23|Then he turned back and was arrogant}}. The same word, *adbara*, "turned his back."
+{{70:17|he who turned his back [on truth] and went away [from obedience]}}. Ibn Kathir says: "He denied with his heart, and abandoned action with his limbs." And in Surah Al-Muddaththir (The Cloaked One), about al-Walid ibn al-Mughirah: {{74:23|Then he turned back and was arrogant}}. The same word, *adbara*, "turned his back."
 
 And {{70:18|collected [wealth] and hoarded}}. He gathered money, put it in a container, and shut it tight. The Arabic word *aw'a*, "hoarded," comes from *wi'a'*, a container. Ibn Kathir says: "He piled up money on top of money and stored it away, that is, he tied it shut and withheld Allah's right from it." Tying shut, *iika'*, is tying the mouth of a bag.
 

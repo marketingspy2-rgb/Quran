@@ -80,7 +80,7 @@ Al-Sa'di says that the lights we know "will go away on the Day of Resurrection a
 
 {{39:69|and the prophets and the witnesses will be brought}}. The prophets bear witness that they delivered the message.
 
-{{39:69|and they will not be wronged}}. Remember Ghafir? {{40:17|No injustice today!}}
+{{39:69|and they will not be wronged}}. In Surah Ghafir: {{40:17|No injustice today!}}
 
 ## Driven
 

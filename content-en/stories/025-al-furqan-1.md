@@ -180,7 +180,7 @@ And here al-Sa'di says something important. He says that the enjoyment of this w
 
 They didn't say: You gave them poverty. They said: You gave them enjoyment. And it was the enjoyment that made them forget.
 
-Remember Ash-Shu'ara'? {{26:205|Then have you considered if We gave them enjoyment for years}}. The same word: in the Arabic, "You provided comforts for them" here and "We gave them enjoyment" there come from the same root, *m-t-'*, enjoyment. Long enjoyment makes people forget.
+In Surah Ash-Shu'ara': {{26:205|Then have you considered if We gave them enjoyment for years}}. The same word: in the Arabic, "You provided comforts for them" here and "We gave them enjoyment" there come from the same root, *m-t-'*, enjoyment. Long enjoyment makes people forget.
 
 ## Will you have patience?
 

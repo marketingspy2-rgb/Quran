@@ -56,7 +56,7 @@ And al-Sa'di says Jacob (Ya'qub) understood the dream: "that the sun is his moth
 
 And al-Sa'di says something lovely: "And so it is: when Allah wants one of the great matters, He sends ahead of it something to prepare the way for it." In other words, the dream was a preparation for Joseph. So that when the trial came to him, he would have hope.
 
-And remember Surah Maryam (Mary)? {{19:42|O my father}} was repeated on the tongue of Abraham (Ibrahim) to his father. And now Joseph says {{12:4|O my father}} to his father. But the difference is huge. Abraham's father was a disbeliever who rejected his son. And Jacob is a prophet who loves his son.
+And in Surah Maryam (Mary): {{19:42|O my father}} was repeated on the tongue of Abraham (Ibrahim) to his father. And now Joseph says {{12:4|O my father}} to his father. But the difference is huge. Abraham's father was a disbeliever who rejected his son. And Jacob is a prophet who loves his son.
 
 ## Don't tell your brothers
 
@@ -132,7 +132,7 @@ And al-Sa'di notices something: "And this shows that Jacob (peace be upon him) w
 
 {{12:12|Send him with us tomorrow that he may eat well and play. And indeed, we will be his guardians}}.
 
-Look at the word: {{12:12|we will be his guardians}}. And remember Al-Hijr? {{15:9|and indeed, We will be its guardian}}, about the Qur'an. The same words in Arabic, *wa inna lahu la-hafizun*. But here it was a lie, and there it is the truth.
+Look at the word: {{12:12|we will be his guardians}}. And in Surah Al-Hijr: {{15:9|and indeed, We will be its guardian}}, about the Qur'an. The same words in Arabic, *wa inna lahu la-hafizun*. But here it was a lie, and there it is the truth.
 
 And Jacob replies: {{12:13|[Jacob] said, "Indeed, it saddens me that you should take him, and I fear that a wolf would eat him while you are of him unaware}}.
 

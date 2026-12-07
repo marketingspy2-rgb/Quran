@@ -230,7 +230,7 @@ And al-Sa'di says: "The Prophet ﷺ was eager for people's good and worked hard 
 
 {{3:178|And let not those who disbelieve ever think that [because] We extend their time [of enjoyment] it is better for them. We only extend it for them so that they may increase in sin}}.
 
-And remember Al-A'raf (The Heights)? {{7:182|We will progressively lead them [to destruction] from where they do not know}}. The same idea. Being given more time isn't always a good thing.
+And in Surah Al-A'raf (The Heights): {{7:182|We will progressively lead them [to destruction] from where they do not know}}. The same idea. Being given more time isn't always a good thing.
 
 {{3:179|Allah would not leave the believers in that [state] you are in [presently] until He separates the evil from the good}}.
 

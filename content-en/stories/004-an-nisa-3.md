@@ -115,7 +115,7 @@ They'll wish they could turn into dust.
 
 This came before the full prohibition of wine. And al-Sa'di says: "And this noble ayah is abrogated by the absolute prohibition of wine."
 
-Remember Al-Ma'idah (The Table Spread)? {{5:91|So will you not desist}}. That's where the final prohibition is.
+In Surah Al-Ma'idah (The Table Spread): {{5:91|So will you not desist}}. That's where the final prohibition is.
 
 But there's a lesson in it to this day. {{4:43|until you know what you are saying}}.
 

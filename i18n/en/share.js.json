@@ -206,5 +206,9 @@
 [
 "  const cut = t.slice(0, n), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('؟ '), cut.lastIndexOf('! '));",
 "  const cut = t.slice(0, n), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));"
+],
+[
+"b.setAttribute('aria-label', 'اصنع بطاقة للمشاركة');",
+"b.setAttribute('aria-label', 'Make a share card');"
 ]
 ]

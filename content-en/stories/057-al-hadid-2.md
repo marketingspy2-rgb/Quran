@@ -34,7 +34,7 @@ This is a very subtle point. Hardness doesn't come suddenly. Nobody wakes up one
 
 Ibn Kathir describes what happened to the People of the Scripture: "When a long period passed over them, they altered the Book of Allah that was in their hands, sold it for a small price, and threw it behind their backs."
 
-Do you remember Al-Hashr (The Gathering)? The mountain that, if the Qur'an had been sent down upon it, {{59:21|you would have seen it humbled and coming apart}}. The same word: *khashi'*, "humbled," which here in Al-Hadid Saheeh International renders as "humbly submissive." The mountain would have been humbled. And the question here is: what about your heart?
+In Surah Al-Hashr (The Gathering), the mountain that, if the Qur'an had been sent down upon it, {{59:21|you would have seen it humbled and coming apart}}. The same word: *khashi'*, "humbled," which here in Al-Hadid Saheeh International renders as "humbly submissive." The mountain would have been humbled. And the question here is: what about your heart?
 
 Ibn Kathir reports from Qatadah that he had heard that Shaddad ibn Aws used to narrate from the Prophet ﷺ: "The first thing to be lifted from people is humility (*khushu'*)," and there is criticism of its chain. But the meaning is established from the Companion 'Ubadah ibn al-Samit, in al-Tirmidhi: "The first knowledge to be lifted from people is humility. Soon you will enter a congregational mosque and not see a single humble man in it."
 

@@ -22,7 +22,7 @@ And al-Sa'di describes the scene: the earth "quakes, trembles and shudders until
 
 {{99:2|And the earth discharges its burdens}}.
 
-What are "its burdens"? Al-Sa'di says: "what is in its belly of the dead and of treasures." Everything the earth has buried over thousands of years, people and gold, it brings out. Remember At-Takathur? The people who competed with each other in money, and "visited" the graveyards. Here the graveyards open, the treasures come out, and nobody even turns to look at them.
+What are "its burdens"? Al-Sa'di says: "what is in its belly of the dead and of treasures." Everything the earth has buried over thousands of years, people and gold, it brings out. In Surah At-Takathur there are people busy competing in wealth and numbers {{102:2|Until you visit the graveyards}}. Here the graveyards open, the treasures come out, and nobody even turns to look at them.
 
 {{99:3|And man says, "What is [wrong] with it}}.
 

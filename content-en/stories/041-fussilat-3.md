@@ -100,7 +100,7 @@ Think about that: every date on every palm tree in the world. Every grape. Every
 
 And {{41:47|nor does a female conceive or give birth except with His knowledge}}. Every pregnancy. Every birth. Human or animal.
 
-Remember Ash-Shura? {{42:49|He gives to whom He wills female [children], and He gives to whom He wills males}}. The same knowledge.
+In Surah Ash-Shura: {{42:49|He gives to whom He wills female [children], and He gives to whom He wills males}}. The same knowledge.
 
 ## Man
 
@@ -124,7 +124,7 @@ Meaning: I deserve it. I worked for it. I'm the one who got it.
 
 Al-Sa'di explains: "That is: it came to me because I am worthy of it, and I have earned it."
 
-Remember Pharaoh? {{43:51|does not the kingdom of Egypt belong to me}}. The same kind of soul.
+In Surah Pharaoh: {{43:51|does not the kingdom of Egypt belong to me}}. The same kind of soul.
 
 And he goes on: {{41:50|and [even] if I should be returned to my Lord, indeed, for me there will be with Him the best}}. In other words, even if there is a Hereafter, I'm sure to be comfortable there too.
 
@@ -138,7 +138,7 @@ So in good times he forgets. In hard times he remembers.
 
 Al-Sa'di sums it up: "No patience in adversity and no gratitude in ease, except for the one whom Allah guides and favors."
 
-Remember Ash-Shura? {{42:33|for everyone patient and grateful}}. This is the exact opposite. Ash-Shura described the believer: patient in hardship, grateful in ease. Fussilat describes the human being who hasn't been guided: neither patient nor grateful.
+In Surah Ash-Shura: {{42:33|for everyone patient and grateful}}. This is the exact opposite. Ash-Shura described the believer: patient in hardship, grateful in ease. Fussilat describes the human being who hasn't been guided: neither patient nor grateful.
 
 ## One last question
 

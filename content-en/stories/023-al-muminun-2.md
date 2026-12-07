@@ -32,7 +32,7 @@ Al-Sa'di says this objection "is still found among those who deny the messengers
 
 {{23:24|and if Allah had willed [to send a messenger], He would have sent down angels. We have not heard of this among our forefathers}}.
 
-Do you remember Al-Furqan (The Criterion)? {{25:21|Why were not angels sent down to us}}. The same demand, from the time of Noah to the time of Quraysh, the tribe that ruled Makkah.
+In Surah Al-Furqan (The Criterion): {{25:21|Why were not angels sent down to us}}. The same demand, from the time of Noah to the time of Quraysh, the tribe that ruled Makkah.
 
 {{23:25|He is not but a man possessed with madness, so wait concerning him for a time}}.
 
@@ -62,7 +62,7 @@ And Allah answered: {{23:27|So We inspired to him, "Construct the ship under Our
 
 Picture Noah building a ship on dry land. And the people laughing at him. But he knows that Allah sees him.
 
-Do you remember Ash-Shu'ara'? {{26:218|Who sees you when you arise}}. The same meaning.
+In Surah Ash-Shu'ara': {{26:218|Who sees you when you arise}}. The same meaning.
 
 {{23:27|and when Our command comes and the oven overflows}}. The *tannur*, "the oven," is the place where the fire is. Al-Sa'di says: "the earth gushed and burst out in springs, even the place of fire, which is normally kept far from water."
 
@@ -124,7 +124,7 @@ And the same answer, but with something extra. Notice how the eminent ones are d
 
 And they said: {{23:33|This is not but a man like yourselves. He eats of that from which you eat and drinks of what you drink}}.
 
-Do you remember Al-Furqan? {{25:7|What is this messenger that eats food}}. The same objection.
+In Surah Al-Furqan: {{25:7|What is this messenger that eats food}}. The same objection.
 
 Then they denied the resurrection: {{23:35-36|Does he promise you that when you have died and become dust and bones that you will be brought forth [once more]? How far, how far, is that which you are promised}}.
 
@@ -248,7 +248,7 @@ But what happened afterwards?
 
 And al-Sa'di says: "They claim that they are the ones in the right, and that others are not on the truth." And he says that the one truly in the right is "whoever is on the path of the messengers: eating good foods and doing righteous deeds."
 
-Do you remember Ar-Rum (The Romans)? {{30:32|of those who have divided their religion and become sects, every faction rejoicing in what it has}}. Exactly the same sentence.
+In Surah Ar-Rum (The Romans): {{30:32|of those who have divided their religion and become sects, every faction rejoicing in what it has}}. Exactly the same sentence.
 
 {{23:54|So leave them in their confusion for a time}}.
 

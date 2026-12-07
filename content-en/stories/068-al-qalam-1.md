@@ -96,7 +96,7 @@ And after that, the surah paints a portrait of a person. A person the Prophet ï·
 
 {{68:14-15|Because he is a possessor of wealth and children When Our verses are recited to him, he says, "Legends of the former peoples}}.
 
-Why is he like this? Because he has money and children. And al-Sa'di says the ayahs "came down about one of the idol-worshippers, such as al-Walid ibn al-Mughirah or someone else." Remember al-Walid in Al-Muddaththir (The Cloaked One)? {{74:12-13|And to whom I granted extensive wealth And children present [with him]}}. And a number of the scholars of tafsir, as Ibn 'Ashur reports, say this is the same man, and there are other views: al-Akhnas ibn Shariq, or al-Aswad ibn 'Abd Yaghuth, or Abu Jahl.
+Why is he like this? Because he has money and children. And al-Sa'di says the ayahs "came down about one of the idol-worshippers, such as al-Walid ibn al-Mughirah or someone else." Surah Al-Muddaththir (The Cloaked One) speaks about this al-Walid: {{74:12-13|And to whom I granted extensive wealth And children present [with him]}}. And a number of the scholars of tafsir, as Ibn 'Ashur reports, say this is the same man, and there are other views: al-Akhnas ibn Shariq, or al-Aswad ibn 'Abd Yaghuth, or Abu Jahl.
 
 But al-Sa'di draws your attention to something important: "For they are general, covering everyone who has this description." In other words, don't say "this is al-Walid, he's dead, that's over." Anyone who has these qualities, these ayahs are about him.
 
@@ -158,7 +158,7 @@ And they arrived. And they saw. And their first reaction: no, we've taken the wr
 
 And then they made sure. This was it. Their farm. And they said: {{68:27|Rather, we have been deprived}}.
 
-And look at the irony. They wanted to deprive the poor. And they became "the deprived" themselves. And the deprived one, remember in Al-Ma'arij? {{70:25|For the petitioner and the deprived}}: the poor person who doesn't ask. They became deprived just like him.
+And look at the irony. They wanted to deprive the poor. And they became "the deprived" themselves. And "the deprived" is a word from Surah Al-Ma'arij: {{70:25|For the petitioner and the deprived}}: the poor person who doesn't ask. They became deprived just like him.
 
 {{68:28|The most moderate of them said, "Did I not say to you, 'Why do you not exalt [Allah]}}.
 

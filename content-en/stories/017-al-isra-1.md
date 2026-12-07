@@ -44,7 +44,7 @@ He didn't say "His Messenger." He didn't say "His Prophet." He said "His Servant
 
 And al-Sa'di explains that Allah mentioned him here, and when He sent the Qur'an down to him, and when He challenged people with it, "with the description of servanthood, because he attained these great stations by perfecting his servanthood to his Lord."
 
-Remember Al-Kahf? {{18:1|[All] praise is [due] to Allah, who has sent down upon His Servant the Book}}. The same word. In other words, the highest station the Prophet ﷺ reached came because he was the most complete servant.
+In Surah Al-Kahf: {{18:1|[All] praise is [due] to Allah, who has sent down upon His Servant the Book}}. The same word. In other words, the highest station the Prophet ﷺ reached came because he was the most complete servant.
 
 And {{17:1|whose surroundings We have blessed}}. Al-Sa'di says: "That is, with its many trees and rivers and its lasting fertility," and "that Allah chose it as the place of many of His prophets and His chosen ones."
 
@@ -122,7 +122,7 @@ Al-Sa'di points out: "That is, the most just and the highest, in beliefs, deeds 
 
 And he says: "So whoever is guided by what the Qur'an calls to will be the most complete of people, the most upright of them, and the best guided of them in all matters."
 
-And remember Al-Kahf? {{18:2|[He has made it] straight}}, *qayyiman*. And now: *aqwam*. The same root.
+And in Surah Al-Kahf: {{18:2|[He has made it] straight}}, *qayyiman*. And now: *aqwam*. The same root.
 
 {{17:9|and gives good tidings to the believers who do righteous deeds that they will have a great reward}}.
 

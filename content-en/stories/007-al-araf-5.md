@@ -270,7 +270,7 @@ Remember what Moses (peace be upon him) said? {{7:128|Indeed, the earth belongs 
 
 {{7:137|And the good word of your Lord was fulfilled for the Children of Israel because of what they had patiently endured}}.
 
-{{7:137|because of what they had patiently endured}}. And do you remember Surah Ar-Ra'd? {{13:24|Peace be upon you for what you patiently endured}}.
+{{7:137|because of what they had patiently endured}}. And in Surah Ar-Ra'd: {{13:24|Peace be upon you for what you patiently endured}}.
 
 {{7:137|And We destroyed [all] that Pharaoh and his people were producing and what they had been building}}.
 

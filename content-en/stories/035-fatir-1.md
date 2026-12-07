@@ -142,7 +142,7 @@ The wind stirs up the clouds. The clouds are driven to a dead land. The rain com
 
 Al-Sa'di explains: the One who gave life to the earth "will raise the dead from their graves after decay has torn them apart." And he says that He "will drive rain to them just as He drove it to the dead land, and send it down upon them, and the bodies and souls will come to life from the graves."
 
-And do you remember Ya-Sin? {{36:33|And a sign for them is the dead earth. We have brought it to life}}. The same proof keeps coming back. Because it's a proof you see with your own eyes every year.
+And in Surah Ya-Sin: {{36:33|And a sign for them is the dead earth. We have brought it to life}}. The same proof keeps coming back. Because it's a proof you see with your own eyes every year.
 
 ## Honor
 

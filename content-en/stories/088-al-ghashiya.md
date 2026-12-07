@@ -36,7 +36,7 @@ And now the second kind of face:
 
 And here's the surprise. These faces worked hard too. "With their effort" means with their toil and their work. Al-Sa'di says: "what it sent ahead in this world of righteous deeds and kindness to the servants of Allah." But these are pleased with their toil, because "they found its reward stored up and multiplied."
 
-Think about it: both faces worked. One says: I wish I hadn't worn myself out. And the other says: praise be to Allah that I did. Remember Al-Balad (The City)? {{90:4|We have certainly created man into hardship}}. The toil is coming either way. The only question is: toil that will please you on the Day of Resurrection, or toil that will humiliate you.
+Think about it: both faces worked. One says: I wish I hadn't worn myself out. And the other says: praise be to Allah that I did. Surah Al-Balad (The City) sums this up in one sentence: {{90:4|We have certainly created man into hardship}}. The toil is coming either way. The only question is: toil that will please you on the Day of Resurrection, or toil that will humiliate you.
 
 {{88:10-11|In an elevated garden. Wherein they will hear no unsuitable speech}}.
 

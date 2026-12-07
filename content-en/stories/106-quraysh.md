@@ -54,7 +54,7 @@ And Ibn 'Uthaymeen divides them in a nice way: food is a blessing inside you, wi
 
 And let's compare the start of the surah with its end. It began with *ilaf*, the thing they had gotten so used to that they no longer felt it. And it ended with "hunger" and "fear," what could have happened if this blessing had gone. As if the surah is opening their eyes to the thing around them every day that they don't see.
 
-And remember Al-Ma'un? There, a person who doesn't urge {{107:3|the feeding of the poor}}. And here Allah Himself says about Himself: {{106:4|Who has fed them}}. The One who feeds a whole tribe deserves to be worshipped. And the one who won't feed a poor person, how far is he from this quality?
+And in the very next surah, Al-Ma'un, there is a person who doesn't urge {{107:3|the feeding of the poor}}. And here Allah Himself says about Himself: {{106:4|Who has fed them}}. The One who feeds a whole tribe deserves to be worshipped. And the one who won't feed a poor person, how far is he from this quality?
 
 But one question remains: why did the Arabs respect the Sanctuary that much? Why did no one go near the caravans of Quraysh?
 

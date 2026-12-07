@@ -78,7 +78,7 @@ All right: Allah is able to defeat them without any war. So why war at all?
 
 If the Muslims always won without any effort, everyone would join Islam because it's the winning team. But that's a weak faith. And al-Sa'di says of it: "it hardly lasts for its owner in times of trials and afflictions."
 
-And remember Al-Hujurat? {{49:3|they are the ones whose hearts Allah has tested}}. The same idea. The heart is tested.
+And in Surah Al-Hujurat: {{49:3|they are the ones whose hearts Allah has tested}}. The same idea. The heart is tested.
 
 ## He made it known to them
 

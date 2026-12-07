@@ -40,13 +40,13 @@ And stop here for a moment. Sallam ibn Mishkam knew something they had forgotten
 
 And that is exactly what happened. Al-Sa'di says: "And the revelation came to him at once from his Lord, telling him what they intended." So the Prophet ﷺ suddenly got up and went back to Madinah. His Companions caught up with him and said: you got up and we didn't even notice! So he told them.
 
-And remember the question of this whole part of the Qur'an (this *juz'*)? {{58:1|Certainly has Allah heard}}. We saw in At-Tahrim (The Prohibition) how Allah heard a secret between the Prophet ﷺ and his wife and told him of it. And we saw in Al-Munafiqun (The Hypocrites) how Allah heard the words of Ibn Ubayy and confirmed what Zayd ibn Arqam said. And here Allah heard a plot that was spoken in whispers, while they were alone together, and He saved His Prophet ﷺ from it. The same idea, but this time the price was a life.
+This whole part of the Qur'an (this *juz'*) turns around one sentence: {{58:1|Certainly has Allah heard}}. In Surah At-Tahrim (The Prohibition), Allah heard a secret between the Prophet ﷺ and his wife and told him of it. And in Al-Munafiqun (The Hypocrites), Allah heard the words of Ibn Ubayy and confirmed what Zayd ibn Arqam said. And here Allah heard a plot that was spoken in whispers, while they were alone together, and He saved His Prophet ﷺ from it. The same idea, but this time the price was a life.
 
 ## "Then do whatever you like!"
 
 After that, the Prophet ﷺ sent them word: "Leave Madinah and do not live alongside me in it; I have given you ten days." In other words, you have ten days, then leave. Because you broke the covenant, and you tried to kill me.
 
-And they began packing their things. And here someone entered the story. Someone you'll see a lot in this juz': 'Abdullah ibn Ubayy ibn Salul, the head of the hypocrites. The one we saw in Surah Al-Munafiqun saying: {{63:8|the more honored [for power] will surely expel therefrom the more humble}}.
+And they began packing their things. And here someone entered the story. Someone you'll see a lot in this juz': 'Abdullah ibn Ubayy ibn Salul, the head of the hypocrites. The one Surah Al-Munafiqun quotes saying: {{63:8|the more honored [for power] will surely expel therefrom the more humble}}.
 
 Ibn Ubayy sent them a message. He said: don't leave. "For I have two thousand men with me who will enter your fortress with you and die defending you." And he told them that Qurayzah (Banu Qurayzah, another Jewish tribe of Madinah) and their allies from Ghatafan would stand with them too.
 
@@ -212,7 +212,7 @@ And Allah described them with a single description: {{59:8|Those are the truthfu
 
 What does "the truthful" mean here? Ibn Kathir says: "That is: these are the ones who proved their words true by their deeds." In other words, they said "we believe," and then they did something that proved that word. It wasn't just a word on the tongue.
 
-And remember Surah As-Saff? {{61:2|why do you say what you do not do}}. These people are its exact opposite. They said, and they did.
+And in Surah As-Saff: {{61:2|why do you say what you do not do}}. These people are its exact opposite. They said, and they did.
 
 ## {{59:9|They love those who emigrated to them}}
 

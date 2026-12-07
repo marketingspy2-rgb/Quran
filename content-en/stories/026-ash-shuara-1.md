@@ -38,7 +38,7 @@ Imagine you love someone, and you see him heading for ruin, and he won't listen 
 
 And Allah tells him: don't destroy yourself. And al-Sa'di says: "So do not do it, and do not let your soul go out in sorrows over them; for guidance is in the hand of Allah."
 
-And do you remember Al-Qasas? {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. The same message.
+And in Surah Al-Qasas: {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. The same message.
 
 {{26:4|If We willed, We could send down to them from the sky a sign for which their necks would remain humbled}}.
 
@@ -156,7 +156,7 @@ And do you remember Al-Qasas? Moses' mother cast him into the river out of fear 
 
 And al-Sa'di mentions: "And this was his denial of his Lord, out of injustice and haughtiness, while he was certain that what Moses called him to was true."
 
-Do you remember An-Naml? {{27:14|while their [inner] selves were convinced thereof, out of injustice and haughtiness}}. Exactly the same words.
+In Surah An-Naml: {{27:14|while their [inner] selves were convinced thereof, out of injustice and haughtiness}}. Exactly the same words.
 
 And Moses answered: {{26:24|The Lord of the heavens and earth and that between them, if you should be convinced}}.
 

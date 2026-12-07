@@ -62,7 +62,7 @@ And al-Sa'di says: "So he mentioned the reason that requires it, then mentioned 
 
 In other words, Noah closed every door. You have a reason to obey me, and you have no reason to resist me.
 
-And why did he repeat {{26:110|So fear Allah and obey me}} twice? Al-Sa'di says: "Because he repeated his call to his people and stayed so long at it." Do you remember Al-'Ankabut? {{29:14|and he remained among them a thousand years minus fifty years}}.
+And why did he repeat {{26:110|So fear Allah and obey me}} twice? Al-Sa'di says: "Because he repeated his call to his people and stayed so long at it." In Surah Al-'Ankabut: {{29:14|and he remained among them a thousand years minus fifty years}}.
 
 ## The lowest
 

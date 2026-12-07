@@ -18,7 +18,7 @@ Fear. And al-Sa'di says: "Thunderbolts, destruction and all kinds of harm are fe
 
 And aspiration, hope. "And its good and its benefit are hoped for." In other words, the rain.
 
-The same lightning stirs two feelings in you. And so does the Qur'an. There are ayahs in it that make you afraid, and ayahs that make you hope. And do you remember Al-Hijr (The Rocky Tract)? {{15:49-50|inform My servants that it is I who am the Forgiving, the Merciful And that it is My punishment which is the painful punishment}}. The same two wings.
+The same lightning stirs two feelings in you. And so does the Qur'an. There are ayahs in it that make you afraid, and ayahs that make you hope. And in Surah Al-Hijr (The Rocky Tract): {{15:49-50|inform My servants that it is I who am the Forgiving, the Merciful And that it is My punishment which is the painful punishment}}. The same two wings.
 
 {{13:12|the heavy clouds}}. In other words, full of water. Imagine a single cloud holding millions of liters, hanging in the air. And al-Sa'di says: "with the abundant rain by which the servants and the lands benefit."
 
@@ -76,7 +76,7 @@ And this is a place of the prostration of recitation (sajdat al-tilawah), where 
 
 And then: {{13:16|Say, "Is the blind equivalent to the seeing? Or is darkness equivalent to light}}.
 
-And do you remember Surah Ibrahim (Abraham)? {{14:1|that you might bring mankind out of darknesses into the light}}. The same two words.
+And in Surah Ibrahim (Abraham): {{14:1|that you might bring mankind out of darknesses into the light}}. The same two words.
 
 {{13:16|Say, "Allah is the Creator of all things, and He is the One, the Prevailing}}.
 

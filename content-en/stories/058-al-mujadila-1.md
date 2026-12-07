@@ -190,7 +190,7 @@ After Khawlah's story, the surah widens the picture.
 
 Think about that sentence. How many things have you done and forgotten? A word you said to someone ten years ago. A look. Something you did. You forgot. But Allah didn't forget. Everything is counted.
 
-And do you remember {{58:6|inform them}}? It's the same word we saw in At-Tahrim: {{66:3|I was informed by the Knowing, the Acquainted}}. And the same in At-Taghabun (Mutual Loss and Gain): {{64:7|then you will surely be informed of what you did}}. In Arabic all of these come from *naba'*, and *inba'* means telling someone about something important. On the Day of Resurrection, Allah will tell you about things you have forgotten.
+And do you remember {{58:6|inform them}}? It's the same word that comes in Surah At-Tahrim: {{66:3|I was informed by the Knowing, the Acquainted}}. And the same in At-Taghabun (Mutual Loss and Gain): {{64:7|then you will surely be informed of what you did}}. In Arabic all of these come from *naba'*, and *inba'* means telling someone about something important. On the Day of Resurrection, Allah will tell you about things you have forgotten.
 
 And {{58:6|and Allah is, over all things, Witness}}. Al-Sa'di says: "Over what is outward and what is secret, what is hidden and what is concealed."
 
