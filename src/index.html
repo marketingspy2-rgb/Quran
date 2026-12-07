@@ -16,7 +16,7 @@
 <script>/* /themes opens the brand-identity design proposals page */if(/^\/themes\/?$/.test(location.pathname))location.replace('/themes.html'+location.hash)</script>
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/["en"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.search+location.hash)}catch(e){}</script>
-<script>/* before the app's own script arrives (a megabyte on a slow line): the saved page colour and text size, and what shows meanwhile: the story this page opens on (BOOT has its first lines), or a quiet loading mark. data-new marks a first-ever visit. */(function(){try{var d=document.documentElement,B=window.BOOT||{},s={};try{s=JSON.parse(localStorage.getItem('qisas-v2')||'{}')||{}}catch(e){}if(s.theme&&s.theme!=='auto')d.setAttribute('data-theme',s.theme);var z=[17,19,21,23,25][s.size==null?1:s.size];if(z)d.style.setProperty('--fs',z+'px');var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(!s.seen)d.setAttribute('data-new','1');var hid=(window.SITE_CFG&&SITE_CFG.surahs&&SITE_CFG.surahs.hidden)||[];d.setAttribute('data-boot',B.slug&&(h||(s.seen?'':B.first))===B.slug&&hid.indexOf(B.num)<0?'story':'load')}catch(e){}})();</script>
+<script>/* before the app's own script arrives (a megabyte on a slow line): (and the cover of that story asked for first) the saved page colour and text size, and what shows meanwhile: the story this page opens on (BOOT has its first lines), or a quiet loading mark. data-new marks a first-ever visit. */(function(){try{var d=document.documentElement,B=window.BOOT||{},s={};try{s=JSON.parse(localStorage.getItem('qisas-v2')||'{}')||{}}catch(e){}if(s.theme&&s.theme!=='auto')d.setAttribute('data-theme',s.theme);var z=[17,19,21,23,25][s.size==null?1:s.size];if(z)d.style.setProperty('--fs',z+'px');var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(!s.seen)d.setAttribute('data-new','1');var hid=(window.SITE_CFG&&SITE_CFG.surahs&&SITE_CFG.surahs.hidden)||[];d.setAttribute('data-boot',B.slug&&(h||(s.seen?'':B.first))===B.slug&&hid.indexOf(B.num)<0?'story':'load');if(B.img&&d.getAttribute('data-boot')==='story'){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=B.img;l.setAttribute('fetchpriority','high');document.head.appendChild(l)}}catch(e){}})();</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
@@ -252,6 +252,8 @@
 <canvas id="confetti" aria-hidden="true"></canvas>
 <noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>
 <!-- the app itself, with its data: one file per version (scripts/build.mjs), kept by the browser until the next version -->
-<script src="__ASSETS__app.__VERSION__.js"></script>
+<!-- the rest of the styles (sections, languages): the story above shows without waiting for them; the deferred script runs once they are in -->
+<link rel="stylesheet" href="__ASSETS____LATECSS__">
+<script src="__ASSETS__app.__VERSION__.js" defer></script>
 </body>
 </html>
