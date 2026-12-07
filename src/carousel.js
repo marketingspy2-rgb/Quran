@@ -719,7 +719,8 @@ let t = 0;
 const later = () => { clearTimeout(t); t = setTimeout(place, 160); };
 const mo = new MutationObserver(muts => { if (muts.some(m => !(host && host.contains(m.target)) && !(m.target.closest && m.target.closest('.cr-btn, .cr-row, .cr-status, .sh-sheet')) && ![...m.addedNodes].some(n => n.classList && (n.classList.contains('cr-btn') || n.classList.contains('cr-row') || n.classList.contains('cr-status'))))) later(); });
 function start() { mo.observe(document.body, { childList: true, subtree: true }); addEventListener('hashchange', later); later(); }
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+// the app's script is deferred: it runs before DOMContentLoaded, and start() waits for the whole of it (app.js comes last)
+if (document.readyState === 'complete') start(); else document.addEventListener('DOMContentLoaded', start);
 
 return { init(o) { Object.assign(cfg, o || {}); if (o && o.toast) toast = o.toast; }, open, close, current, collect, place };
 })();

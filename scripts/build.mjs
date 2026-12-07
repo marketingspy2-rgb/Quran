@@ -309,6 +309,11 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
+  // The styles come in two files. The first (app.<version>.css, in the head) is what the first screen needs: the story
+  // a visitor opens on is drawn with it alone. The rest (sections, languages...) is a second file named by its own
+  // hash, linked at the end of the page just before the app's script: the story shows without waiting for it, and the
+  // script (deferred) runs only once both are in, so the app itself never sees half its styles. Same order as one file.
+  const cssHeadLen = rd('src/style.css').length;
   let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['mushaf', 'wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'sawa', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
@@ -321,6 +326,7 @@ function build() {
     .replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/').replace('`pictures/${key}', () => EN ? '`../pictures/${key}' : '`pictures/${key}');
   const enJs = () => { const j = fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8'); return XL ? j.replace("'Saheeh International, '", () => JSON.stringify(L.verses.label + ', ')) : j; };
   const js = (EN ? enJs() + '\n' : '') + (XL ? `const LANG_OFF = ${JSON.stringify(langOff(rd('src/app.js'), extra.hub))};\n` : '') + artJs + '\n' + rd('src/count.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/site.js') + '\n' + rd('src/platform.js') + '\n' + rd('src/langs.js').replace('/*LANGS*/[]', () => JSON.stringify(langList())) + '\n' + rd('src/app.js');
+  const cssLangAt = css.length; // what follows is the language's own styles (English and the others)
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   if (XL) {
     if (L.latinExt) css += '\n' + [400, 600, 700].map(w => `@font-face{font-family:"Vazirmatn";font-weight:${w};font-display:swap;src:url(fonts/vazirmatn-latinext-${w}.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}`).join('\n');
@@ -372,9 +378,14 @@ function build() {
   let appJs = `const STORIES = ${data};\nconst MUSHAF = ${mushafData};\nconst MUSHAF_START = ${startData};\nconst GLOSS = ${glossData};\n` +
     `const TADABBUR_DATA = ${tadabburDataX};\nconst WONDERS = ${wonDataX};\nconst LATAIF_DATA = ${lataifDataX};\nconst EXTRA_DATA = ${extraDataX};\n` +
     `const TEACHER_DATA = ${teacherData};\nconst SITE_DATA = ${siteData};\nconst VERSION = ${JSON.stringify(version)};\n` + js;
+  // the language's own styles are in both: in the head for the first screen (a back arrow turned the other way...),
+  // and again at their place in the second file, so that they still come after the sections' styles as before
+  const cssHead = css.slice(0, cssHeadLen) + css.slice(cssLangAt), cssLate = css.slice(cssHeadLen);
+  const lateName = `app.${crypto.createHash('sha256').update(cssLate).digest('hex').slice(0, 10)}.css`;
   let shell = rd('src/index.html')
     .replace('<!--page--><!--/page-->', () => page)
     .replaceAll('__ASSETS__', assets)
+    .replace('__LATECSS__', () => lateName)
     .replaceAll('__VERSION__', version)
     .replace('/*LIVE*/["en"]', () => JSON.stringify(liveLangs().filter(k => k !== 'ar')));
   if (EN && !XL) {
@@ -414,7 +425,8 @@ function build() {
   }
   for (const f of fs.readdirSync(out)) if (/^app\.[0-9a-f]+\.(js|css)$/.test(f)) fs.rmSync(path.join(out, f));
   fs.writeFileSync(path.join(out, `app.${version}.js`), appJs);
-  fs.writeFileSync(path.join(out, `app.${version}.css`), css);
+  fs.writeFileSync(path.join(out, `app.${version}.css`), cssHead);
+  fs.writeFileSync(path.join(out, lateName), cssLate);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
   // catalog.json: what the admin control panel (qisas-admin /control) lists: the doors and sections as the app shows
   // them, and every surah with its story slugs. Arabic edition only; the panel reads it from the live files.
@@ -422,14 +434,14 @@ function build() {
 
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
-  const precache = ['./', `app.${version}.js`, `app.${version}.css`, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
+  const precache = ['./', `app.${version}.js`, `app.${version}.css`, lateName, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
     ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`, ...files.filter(f => f === 'prophets/index.json'), 'lataif/index.json'];
   // (a file a language left out is not precached)
   for (let i = precache.length - 1; i > 0; i--) if (!fs.existsSync(path.join(out, precache[i]))) precache.splice(i, 1);
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
   const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
-  console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb('index.html')} KB, script ${kb(`app.${version}.js`)} KB, styles ${kb(`app.${version}.css`)} KB, version ${version})`);
+  console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb('index.html')} KB, script ${kb(`app.${version}.js`)} KB, styles ${kb(`app.${version}.css`)} + ${kb(lateName)} KB, version ${version})`);
 }
 
 // The files each section owns (fetched only when it is opened), for an edition where the section is switched off.
