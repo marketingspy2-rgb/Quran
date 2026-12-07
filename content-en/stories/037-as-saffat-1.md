@@ -140,7 +140,7 @@ And nobody answers. {{37:26|But they, that Day, are in surrender}}.
 
 {{37:34|Indeed, that is how We deal with the criminals}}
 
-The same scene we saw in Sad and Ghafir. The followers blame the leaders.
+The same scene comes again in Surahs Sad and Ghafir. The followers blame the leaders.
 
 {{37:28|Indeed, you used to come at us from the right}}. Al-Sa'di says it means "with force and domination, and so you led us astray."
 

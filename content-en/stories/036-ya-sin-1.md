@@ -30,7 +30,7 @@ But al-Biqa'i has a beautiful idea about the aim of the surah. He says its aim i
 
 And what is the oath about? {{36:3|Indeed you, [O Muhammad], are from among the messengers}}. The words are addressed to the Prophet ﷺ. In other words: by the Qur'an, you are a messenger.
 
-And remember As-Saffat? Near its end: {{37:181|And peace upon the messengers}}. And Ya-Sin begins: {{36:3|Indeed you, [O Muhammad], are from among the messengers}}. In other words, the Prophet ﷺ is one of that row on whom Allah sent peace.
+Surah As-Saffat, the next one in the mushaf, says near its end: {{37:181|And peace upon the messengers}}. And Ya-Sin begins: {{36:3|Indeed you, [O Muhammad], are from among the messengers}}. In other words, the Prophet ﷺ is one of that row on whom Allah sent peace.
 
 {{36:5|[This is] a revelation of the Exalted in Might, the Merciful}}: and al-Muyassar explains it: "the Exalted in Might in His vengeance on the people of disbelief and sin, the Merciful to those of His servants who repent and do righteous deeds." In other words, two names: one for the one who stubbornly resists, and one for the one who turns back.
 
