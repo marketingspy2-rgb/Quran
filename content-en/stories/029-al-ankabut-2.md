@@ -94,7 +94,7 @@ And then they wake up in the morning: "So they awoke from their slumber, and wer
 
 Every day, you live through a small rehearsal of the resurrection. You sleep, as if you were dead. And you wake up, as if you had been raised.
 
-Remember in Ar-Rum (The Romans)? Sleep was one of the "among His signs." The same thing here.
+In Surah Ar-Rum (The Romans), sleep is one of the "among His signs." The same thing here.
 
 {{29:23|And the ones who disbelieve in the signs of Allah and the meeting with Him - those have despaired of My mercy}}.
 
@@ -130,7 +130,7 @@ Al-Sa'di says: "That is, the most it amounts to is affection in this world, whic
 
 The very same people the idols brought together will, on the Day of Resurrection, disown one another.
 
-And remember in Ar-Rum, the "affection and mercy" between husband and wife? This is a different affection. An affection built on falsehood, so it turns into enmity.
+Surah Ar-Rum speaks of "affection and mercy" between husband and wife. This is a different affection. An affection built on falsehood, so it turns into enmity.
 
 ## I will emigrate to my Lord
 

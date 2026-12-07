@@ -44,7 +44,7 @@ And al-Sa'di says: "But it is a wish whose time has passed, so it brought them n
 
 And then they blame others: {{33:67|indeed we obeyed our masters and our dignitaries, and they led us astray from the [right] way}}.
 
-Do you remember Saba' (Sheba), the second episode? The same scene: the followers blaming the big men. And here it comes again. It's as if the Qur'an is telling you: don't hand your mind over to anyone who goes against the command of Allah and His Messenger ﷺ, however big he is. Ask the people of knowledge, but your scale is the word of Allah and His Messenger. And on the Day of Resurrection, "he's the one who told me" won't help you if you followed him into falsehood.
+In Surah Saba' (Sheba), the next one in the mushaf, there's the same scene: the followers blaming the big men. And here it comes again. It's as if the Qur'an is telling you: don't hand your mind over to anyone who goes against the command of Allah and His Messenger ﷺ, however big he is. Ask the people of knowledge, but your scale is the word of Allah and His Messenger. And on the Day of Resurrection, "he's the one who told me" won't help you if you followed him into falsehood.
 
 And they asked: {{33:68|Our Lord, give them double the punishment}}. And al-Sa'di says: "They wanted to get satisfaction from those who had led them astray." But al-Sa'di mentions the answer from another ayah, in Surah Al-A'raf (The Heights): {{7:38|For each is double}}. In other words: "All of you shared in disbelief and sins, so you share in the punishment," and each one's punishment is in proportion to his crime.
 

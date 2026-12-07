@@ -90,7 +90,7 @@ In every story you'll see both: the might in the destruction of the deniers, and
 
 And al-Sa'di says why the story of Moses (Musa) is repeated in the Qur'an more than any other story: "The Creator, the Exalted, repeated the story of Moses and went over it again in the Qur'an as He did not with any other, because it contains great wisdom and lessons."
 
-And do you remember Al-Qasas and An-Naml? The story of Moses is in all three surahs one after another. But each surah focuses on one side of it. Al-Qasas on his childhood and his flight. An-Naml on the fire and the signs. And Ash-Shu'ara' on the confrontation with Pharaoh.
+The story of Moses comes in three surahs one after another: Ash-Shu'ara', An-Naml and Al-Qasas. But each surah focuses on one side of it. Al-Qasas on his childhood and his flight. An-Naml on the fire and the signs. And Ash-Shu'ara' on the confrontation with Pharaoh.
 
 {{26:10-11|And [mention] when your Lord called Moses, [saying], "Go to the wrongdoing people The people of Pharaoh. Will they not fear Allah}}.
 
@@ -136,7 +136,7 @@ You remind me that you raised me as a favor? Why was I raised in your house in t
 
 And al-Sa'di says: "When you picture it, it becomes clear that the truth is that you oppressed this virtuous people, tormented them and forced them into your labor."
 
-And do you remember Al-Qasas? Moses' mother cast him into the river out of fear of Pharaoh. So the favor Pharaoh is talking about came about because of his own oppression.
+Surah Al-Qasas tells how Moses' mother cast him into the river out of fear of Pharaoh. So the favor Pharaoh is talking about came about because of his own oppression.
 
 ## And what is the Lord of the worlds?
 

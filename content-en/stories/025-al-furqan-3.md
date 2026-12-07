@@ -126,7 +126,7 @@ Imagine. A man fighting the one who feeds him. And the one who feeds him hasn't 
 
 {{25:56-57|And We have not sent you, [O Muhammad], except as a bringer of good tidings and a warner Say, "I do not ask of you for it any payment}}.
 
-Do you remember the prophets in Ash-Shu'ara'? Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb (peace be upon them), each one of them said: {{26:109|And I do not ask you for it any payment}}. And the same words are here, for the Prophet ﷺ.
+In Surah Ash-Shu'ara', Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb (peace be upon them), each one of them said: {{26:109|And I do not ask you for it any payment}}. And the same words are here, for the Prophet ﷺ.
 
 {{25:58|And rely upon the Ever-Living who does not die}}.
 

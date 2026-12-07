@@ -112,7 +112,7 @@ And al-Sa'di says: "So just as it is settled with you, beyond any doubt, that th
 
 In other words: if you know the blind aren't like the seeing, then know that "the believer and the disbeliever" are not equal. Nor "the guided and the astray." Nor "those whose hearts are alive and those whose hearts are dead."
 
-And remember in Surah Qaf and Al-Ahqaf, we said the heart can be alive or dead? Here the Qur'an says it outright: {{35:22|And not equal are the living and the dead}}.
+The heart can be alive or dead, a meaning that comes in Surahs Qaf and Al-Ahqaf. Here the Qur'an says it outright: {{35:22|And not equal are the living and the dead}}.
 
 {{35:22|but you cannot make hear those in the graves}}. Al-Sa'di says the meaning is: "those whose hearts are dead." In other words, there are people whose hearts are dead, like those in the graves. Your words don't reach them.
 
