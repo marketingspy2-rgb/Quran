@@ -60,7 +60,7 @@ Think about it. Your back bends now. Your knees fold. You can prostrate. And All
 
 {{68:44|So leave Me, [O Muhammad], with [the matter of] whoever denies the Qur'an. We will progressively lead them [to punishment] from where they do not know}}.
 
-"Leave Me." Leave Me to deal with them. Remember Al-Muzzammil? {{73:11|And leave Me with [the matter of] the deniers, those of ease [in life]}}. The same word. The same promise.
+"Leave Me." Leave Me to deal with them. The same word comes in Surah Al-Muzzammil: {{73:11|And leave Me with [the matter of] the deniers, those of ease [in life]}}. The same promise.
 
 And {{68:44|We will progressively lead them}}, *sanastadrijuhum*. What does *istidraj* mean? It comes from *daraj*, steps, a staircase. Step by step. Al-Sa'di says: "So We supply them with wealth and children, and extend to them provision and deeds, so that they are deluded and carry on in what harms them."
 

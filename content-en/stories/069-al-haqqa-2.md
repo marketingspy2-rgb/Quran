@@ -90,7 +90,7 @@ And here al-Sa'di states a principle that sums up the whole religion: "That is b
 
 And Ibn Kathir says the same thing: "For Allah has a right over His servants that they single Him out in worship and associate nothing with Him, and the servants have over one another the right of kindness."
 
-And remember Al-Muddaththir? The people of the Fire said: {{74:43-44|We were not of those who prayed Nor did we used to feed the poor}}. And Al-Ma'arij: {{70:24-25|within whose wealth is a known right For the petitioner and the deprived}}. And here: {{69:33-34|he did not used to believe in Allah, the Most Great Nor did he encourage the feeding of the poor}}. The same pair repeats surah after surah: your duty to Allah, and your duty to people.
+In Surah Al-Muddaththir, the people of the Fire say: {{74:43-44|We were not of those who prayed Nor did we used to feed the poor}}. And in Al-Ma'arij: {{70:24-25|within whose wealth is a known right For the petitioner and the deprived}}. And here: {{69:33-34|he did not used to believe in Allah, the Most Great Nor did he encourage the feeding of the poor}}. The same pair repeats surah after surah: your duty to Allah, and your duty to people.
 
 {{69:35-36|So there is not for him here this Day any devoted friend Nor any food except from the discharge of wounds}}.
 

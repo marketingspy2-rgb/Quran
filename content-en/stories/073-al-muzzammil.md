@@ -90,7 +90,7 @@ And "gracious avoidance," *hajran jamilan*, literally "a beautiful leaving." The
 
 "Leave Me" means leave Me to deal with them. Don't carry worry for them. I'll take care of them. Al-Sa'di says: "Leave Me and them, for I will take vengeance on them, and even if I give them respite, I do not neglect them." Notice the difference between the two words in Arabic: *amhala* and *ahmala*, to give respite and to neglect. Respite means giving time. Neglect means forgetting. Allah gives respite, but He does not neglect.
 
-And "those of ease [in life]" means the people of luxury and wealth. Remember al-Walid ibn al-Mughirah in Al-Muddaththir? {{74:12|And to whom I granted extensive wealth}}. The same type.
+And "those of ease [in life]" means the people of luxury and wealth. Among them was al-Walid ibn al-Mughirah, of whom Surah Al-Muddaththir says: {{74:12|And to whom I granted extensive wealth}}. The same type.
 
 And then the surah shows something frightening:
 
