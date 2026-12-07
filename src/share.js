@@ -444,7 +444,7 @@ document.addEventListener('click', e => {
 // A small «بطاقة» button that opens a card (used under verses, on pictures, in sections).
 function button(make, cls = '') {
   const b = document.createElement('button');
-  b.type = 'button'; b.className = 'sh-mk ' + cls; b.dataset.card = '1';
+  b.type = 'button'; b.className = 'sh-mk ' + cls; b.dataset.card = '1'; b.setAttribute('aria-label', 'اصنع بطاقة للمشاركة');
   b.innerHTML = ICO + '<span>بطاقة</span>'; b._card = make;
   return b;
 }

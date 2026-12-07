@@ -10,7 +10,7 @@
 /* Layout: phone-first app shell. Art-filled cards on a quiet neutral ground; reading is a sheet sliding over the surah's cover. */
 :root{
   --bg:#F4F4F6;--surface:#FFFFFF;--surface2:#ECECF0;--text:#121216;--soft:#686A73;--faint:#6D6F77;--line:rgba(18,18,22,.08);
-  --brand:#E4572E;--brand-ink:#C2441F;--on-brand:#FFFFFF;--hl:rgba(228,87,46,.16);--glass:rgba(255,255,255,.72);--shadow:0 10px 30px -12px rgba(20,20,40,.28);
+  --brand:#CC4820;--brand-ink:#C2441F;--on-brand:#FFFFFF;--hl:rgba(228,87,46,.16);--glass:rgba(255,255,255,.72);--shadow:0 10px 30px -12px rgba(20,20,40,.28);
   --ink:var(--brand-ink);--fs:20px;
   --display:"Vazirmatn",system-ui,sans-serif;--body:"Vazirmatn",system-ui,sans-serif;
   --r-lg:26px;--r-md:18px;--tabh:64px;
@@ -24,7 +24,7 @@
   --brand:#FF7A50;--brand-ink:#FF8A63;--on-brand:#140A06;--hl:rgba(255,122,80,.22);--glass:rgba(24,24,30,.72);--shadow:0 10px 30px -12px rgba(0,0,0,.7);color-scheme:dark}
 :root[data-theme="paper"]{
   --bg:#F5EFE3;--surface:#FBF7EE;--surface2:#ECE3D2;--text:#2B241B;--soft:#76695A;--faint:#766A5C;--line:rgba(60,40,10,.1);
-  --brand:#C9532B;--brand-ink:#A8431F;--hl:rgba(201,83,43,.16);--glass:rgba(251,247,238,.78);color-scheme:light}
+  --brand:#C04B25;--brand-ink:#A8431F;--hl:rgba(201,83,43,.16);--glass:rgba(251,247,238,.78);color-scheme:light}
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg)}
@@ -235,8 +235,8 @@ img.art{display:block;object-fit:cover}
 .next-in .t{display:block;font-family:var(--display);font-weight:700;font-size:22px;line-height:1.3}
 .next-in .s{display:block;font-size:14px;color:var(--soft);line-height:1.6;margin-top:2px}
 .final{font-size:17px;line-height:1.9;margin:18px 0 0}
-.acts{display:flex;gap:10px;margin-top:18px}
-.acts .btn{flex:1}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.acts .btn{flex:1 1 auto;padding:0 16px;white-space:nowrap}
 .toast-inline{min-height:1.5em;text-align:center;color:var(--soft);font-size:14px;margin:10px 0 0}
 .sources{margin-top:26px;color:var(--soft);font-size:14px;line-height:1.9;background:var(--surface);border-radius:var(--r-md);padding:4px 18px}
 .sources summary{cursor:pointer;list-style:none;padding:12px 0;font-family:var(--display);font-weight:500;color:var(--text)}
@@ -541,7 +541,7 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 /* settings sheet: its own close button, and it scrolls on short screens instead of starting off the top */
 .sheet#sheet{max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain}
 /* home: a way to pick any surah right under the main card */
-.hero-browse{display:block;margin:10px 4px 0;font-size:14.5px;font-weight:600;color:var(--soft);text-decoration:none}
+.hero-browse{display:flex;align-items:center;min-height:44px;margin:2px 4px 0;font-size:14.5px;font-weight:600;color:var(--soft);text-decoration:none}
 .hero-browse:hover{color:var(--text)}
 /* the listen pill on the story cover is a button */
 .pill-btn{border:0;color:inherit;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
