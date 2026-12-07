@@ -35,26 +35,14 @@
     {"title": "Of all things, with Solomon and with the queen of Sheba", "refs": ["27:16|وأوتينا من كل شيء", "27:23|وأوتيت من كل شيء"], "note": "The same description was said of Solomon's kingdom and of the kingdom of Sheba. The difference is in what comes after it: Solomon said this is a bounty, and the hoopoe found them prostrating to the sun."},
     {"title": "Satan in the first Sheba and the second", "refs": ["27:24|وزين لهم الشيطان أعمالهم فصدهم عن السبيل", "34:20|فاتبعوه إلا فريقا من المؤمنين"], "note": "In An-Naml the hoopoe describes Sheba before its queen became Muslim, with Satan making the worship of the sun pleasing to them, and in Surah Saba' they went back and followed him after the blessing. The name changed from Satan to Iblees, and the result is the same."}
   ],
-  "sensitive": [
-    "Placing their homeland at Ma'rib and the existence of the dam: the Qur'an mentions the flood and *al-'arim*, and doesn't mention the word \"dam\" or Ma'rib. I transmitted it from al-Sa'di and Ibn 'Ashur in their own words and attributed it to them, and didn't mention the measurements of the dam, the number of valleys or the names of the mountains that are in Ibn 'Ashur.",
-    "The meaning of *al-'arim*: I mentioned the three views in Ibn 'Ashur (a description of the flood as violent, or a name of the flood, or a name for what is built to hold back water) along with al-Sa'di's wording, and didn't choose between them.",
-    "The cause of the dam's ruin: I didn't tell the story of the rat or the story of the soothsayer that are in Ibn Kathir from 'Ikrimah, and transmitted Ibn 'Ashur's statement that the time and causes of the collapse are not known and that the story of the rats is one of the myths.",
-    "The scattering of the tribes (al-Azd, Ghassan, Lakhm, al-Aws, al-Khazraj...) and the hadith that Saba' was a man who fathered ten: the hadith is in the Musnad and elsewhere, not in the two Sahihs, so I didn't use it, and didn't mention any tribe names or where they went, and kept to the wording of the ayah and the Arab proverb that al-Sa'di and Ibn Kathir transmitted.",
-    "Whether Sheba had messengers: Ibn Kathir says Allah sent messengers to them, and Ibn 'Ashur infers from the word \"turned away\" that a call had come before. I transmitted this, and didn't mention the number of prophets that al-Baghawi reports from Wahb.",
-    "The time link between Sheba of the queen in An-Naml and Sheba of the two gardens: the Qur'an doesn't put them in order explicitly. I went with the queen's story coming first, following Ibn 'Ashur and al-Biqa'i (their uprightness was through Solomon and fell apart after him), and Ibn 'Ashur's statement that they went back to worshipping the sun after Bilqis came from him with the wording \"perhaps,\" so I mentioned it as a possibility attributed to him. And the name Bilqis is not in the Qur'an; I mentioned it once, attributed to the scholars of tafsir.",
-    "\"The cities which We had blessed\": I mentioned both views (the towns of the Levant, according to most of those Ibn Kathir transmits from and according to Ibn 'Ashur, and the towns of San'a', which al-Sa'di considered the apparent meaning) without choosing.",
-    "Their request \"lengthen the distance between our journeys\": was it a real prayer (the view of the scholars of tafsir in Ibn 'Ashur and Ibn Kathir) or a stubborn answer to whoever admonished them (which Ibn 'Ashur considered the apparent meaning)? I mentioned both views.",
-    "The pronoun \"them\" in the ayah of Iblees's assumption: al-Sa'di and the scholars of tafsir take it as referring to Sheba, with the possibility that it is general, and Ibn 'Ashur considers it apparent that it refers to the polytheists being addressed. I went with the first and pointed to the second.",
-    "The town in An-Nahl 112: al-Sa'di states firmly that it is Makkah, and I mentioned it attributed to him.",
-    "The description in al-Baghawi and Ibn 'Ashur of the woman and the basket and the air so pure it killed insects: I didn't mention it."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Saba' 10 to 21, and An-Nahl 112 to 113",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Saba' 15 to 19",
     "Ibn 'Ashur, al-Tahrir wa al-Tanwir: Saba' 10 and 15 to 21, and An-Naml 22",
     "Al-Biqa'i, Nazm al-Durar: the introduction to Surah Saba', and Saba' 15",
     "Al-Baghawi, Ma'alim al-Tanzil: Saba' 15 to 16",
-    "Al-Tafsir al-Muyassar: Saba' 16"
+    "Al-Tafsir al-Muyassar: Saba' 16, 19 and 20"
   ]
 }
 ```
@@ -218,7 +206,7 @@ Two descriptions, both in intensive form: very patient, and very grateful. Al-Mu
 
 And this very ending comes in the Qur'an four times, one of them in Surah Luqman: [[31:31|Indeed in that are signs for everyone patient and grateful]]. And Luqman, if you remember from his entry, the first thing he was told when he was given wisdom was: be grateful.
 
-And al-Sa'di counts what the patient and grateful person comes away with when he hears their story, and among them is a sentence worth memorizing: "And that gratitude to Allah the Exalted preserves the blessing and repels the punishment." Gratitude isn't just good manners with your Lord. It's what keeps the blessing firm in your hand.
+And al-Sa'di counts what the patient and grateful person comes away with when he hears their story, and among them is a rule worth memorizing: that gratitude to Allah the Exalted preserves the blessing and repels the punishment. Gratitude isn't just good manners with your Lord. It's what keeps the blessing firm in your hand.
 
 And after that come two ayahs that take you back to the beginning of creation:
 
@@ -228,7 +216,7 @@ Iblees? What brought him here?
 
 Go back to the hoopoe. It said about the first Sheba: [[27:24|and Satan has made their deeds pleasing to them]]. Satan was present at the beginning of the story, and he came back at its end.
 
-And what was his "assumption"? Al-Sa'di takes you back to what Iblees said when he was expelled: [[38:82|By your might, I will surely mislead them all]]. And in Surah Al-A'raf (The Heights) he said it in words specific to our subject: [[7:17|and You will not find most of them grateful]]. Iblees bet from the first day that most people wouldn't be grateful. And al-Sa'di points out: "And this was an assumption on Iblees's part, not certainty, because he does not know the unseen." He didn't know. He only expected. And Sheba came along and proved his expectation right. [[34:20|had already confirmed through them]]: they were the ones who proved him right with their deeds.
+And what was his "assumption"? Al-Sa'di takes you back to what Iblees said when he was expelled: [[38:82|By your might, I will surely mislead them all]]. And in Surah Al-A'raf (The Heights) he said it in words specific to our subject: [[7:17|and You will not find most of them grateful]]. Iblees bet from the first day that most people wouldn't be grateful. And al-Sa'di points out that this was an assumption on Iblees's part, not certainty, because he does not know the unseen. And al-Muyassar: "Iblees assumed an assumption that was not certain." He didn't know. He only expected. And Sheba came along and proved his expectation right. [[34:20|had already confirmed through them]]: they were the ones who proved him right with their deeds.
 
 And the scholars of tafsir hold that the pronoun in "them" refers to Sheba. Al-Sa'di mentions the possibility that their story ended at the ayah before, and that this ayah is general, about humankind as a whole. And Ibn 'Ashur considers it apparent that it refers to the polytheists the surah is speaking to. And the meaning is wide enough for all of them: everyone who turned away after the blessing has entered into Iblees's assumption.
 

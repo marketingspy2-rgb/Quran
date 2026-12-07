@@ -115,26 +115,7 @@
     {"title": "Allah's being with them, at the sea and in the cave", "refs": ["26:62|كلا إن معي ربي سيهدين", "9:40|لا تحزن إن الله معنا"], "note": "Moses (peace be upon him) said 'with me', and our Prophet ﷺ said 'with us', so his companion was included in the being-with. We mention the difference as it is in the wording and add nothing to it."},
     {"title": "The accusation of madness and its denial", "refs": ["15:6|إنك لمجنون", "68:2|ما أنت بنعمة ربك بمجنون", "52:29|بكاهن ولا مجنون"], "note": "In Al-Hijr the word is on their tongues, and in Al-Qalam and At-Tur the denial is from Allah Himself, linked to the favor of his Lord upon him."}
   ],
-  "sensitive": [
-    "The rebuke in Surah 'Abasa: we kept to the wording of the Qur'an and quoted the words of al-Sa'di (the gentle rebuke), Ibn Kathir and Ibn 'Ashur as they are. The name of Ibn Umm Maktum and the name of the man he was talking to did not come in the two Sahihs, so we said: the scholars of tafsir mention.",
-    "The ayah of Al-Isra' 74 (you would have almost inclined to them a little): we quoted al-Sa'di's explanation as it is, and did not mention any narration about the reason it came down. The story of the 'gharaniq' was not mentioned at all.",
-    "The words of the Exalted (And He found you lost and guided you): we limited ourselves to al-Sa'di's words as they are and linked them to the ayah of Ash-Shura 52.",
-    "The hadith of the beginning of revelation and Waraqah: from Sahih al-Bukhari only (numbers 3 and 4). We did not mention the mursal report about throwing himself from the mountain tops.",
-    "The reason the ayah of the soul came down: in al-Bukhari the question was from the Jews in Madinah, while the surah is Makkan. We quoted Ibn Kathir's words reconciling the two, and did not quote word for word the narration of Ahmad, mentioned by Ibn Kathir, about Quraysh's question.",
-    "The reason Al-Kahf 23 to 24 came down (the three questions and the delay of the revelation): from the narration of Ibn Ishaq from an unnamed shaykh, as Ibn Kathir reports, and we pointed out in the text that its chain has an unknown narrator and that it is not in the two Sahihs.",
-    "Ja'far's recitation of the opening of Surah Maryam to the Negus: Ibn Kathir reports it from the sirah and the Musnad of Ahmad, not from the two Sahihs, and we pointed that out.",
-    "Linking An-Nahl 41 and Az-Zumar 10 to the emigration to Abyssinia: a possibility mentioned by Ibn Kathir and Ibn 'Ashur, and we said it as a possibility.",
-    "An-Nahl 106 coming down about 'Ammar ibn Yasir: from the narration of al-'Awfi from Ibn 'Abbas as in Ibn Kathir, not in the two Sahihs, and we said: the scholars of tafsir mention.",
-    "The ayahs of Al-Muddaththir 11 to 26 being about al-Walid ibn al-Mughirah: from the words of the scholars of tafsir (al-Sa'di and Ibn Kathir), not in the two Sahihs.",
-    "The hadith of 'A'ishah about the day of al-'Aqabah and the angel of the mountains (al-Bukhari): the hadith does not name Ta'if, and we said that the books of sirah link it to the journey to Ta'if, without details.",
-    "The name 'the Year of Sorrow': from the books of sirah, it has no mention in the two Sahihs, and we pointed that out. The death of Abu Talib is from the two Sahihs, and the death of Khadijah before the marriage to 'A'ishah is from al-Bukhari.",
-    "The Mi'raj: we limited ourselves to the narration of Anas in Sahih Muslim (number 162), briefly. Explaining the ayahs of An-Najm as meaning that the one seen was Gabriel is the view of Ibn Mas'ud in al-Bukhari, and al-Sa'di holds it; there is a well-known difference of opinion on the question that we did not go into.",
-    "Yusuf 110: we quoted the explanation of 'A'ishah (may Allah be pleased with her) from al-Bukhari as it is, and left out al-Sa'di's words on the ayah.",
-    "Al-Qalam 48: we kept to the wording of the ayah and did not explain the state of Jonah (peace be upon him) in words of our own, and referred to his story.",
-    "Al-Qasas 85: we mentioned the view of Ibn 'Abbas in al-Bukhari that the place of return is Makkah, and the view of al-Sa'di that it is the return on the Day of Resurrection.",
-    "The splitting of the moon and the news of the Byzantines: we did not go into fixing the years nor into Abu Bakr's wager, because that is outside the two Sahihs.",
-    "The hadith numbers in the sources follow the well-known numbering (al-Bukhari as numbered in Fath al-Bari, and Muslim as numbered by Muhammad Fu'ad 'Abd al-Baqi)."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Ad-Duha, Ash-Sharh, Al-'Alaq, Al-Muzzammil, Al-Muddaththir, 'Abasa, Al-Fil, Quraysh, Al-Kafirun, and the ayahs: Al-A'raf 157, Yunus 16, Hud 120, Al-Hijr 6 and 94 to 95, Al-Isra' 1 and 60 and 73 to 75, Al-Kahf 6 and 23 and 28, Ash-Shu'ara' 214, Al-Qasas 56 and 85, Al-'Ankabut 48, Ar-Rum 1 to 5, Sad 4, Ash-Shura 52, Al-Ahqaf 29 and 35, Muhammad 13, At-Tur 29 and 48, An-Najm 13, Al-Qamar 1, Al-Qalam 9, Al-An'am 33 to 35 and 52 and 90, Al-Anfal 30, At-Tawbah 40",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: An-Nahl 41 and 106, Al-Isra' 85, the opening of Al-Kahf and ayah 23, the opening of Maryam, Al-Muddaththir 11, the opening of 'Abasa, Yusuf 110",
@@ -391,7 +372,7 @@ This time they sat down with him to negotiate. And the first thing they put on t
 
 Count them with me. Six demands. A **spring** gushing out of the ground, and a spring (yanbu') is a source of water that never runs dry, while Makkah is a valley with no crops. Or a **garden**, an orchard of palm trees and grapes with rivers running through it. Or the sky falling on them in **fragments** (kisafan), meaning pieces. Or bringing Allah and the angels **before us** (qabilan), meaning face to face in front of them. Or him having a house of **gold** (zukhruf). Or climbing up into the sky. And even that isn't enough: [[17:93|we will not believe in your ascension until you bring down to us a book we may read]].
 
-Notice that the demands have no end. Every time you imagine they're going to stop, they add another condition. And al-Sa'di calls it by its name; he says that they began "making obstinate demands of him for signs other than his signs, which they invented of their own accord." Making obstinate demands (ta'annut) means asking in order to defeat someone, not in order to be convinced. Someone who wants to be convinced is satisfied with one proof.
+Notice that the demands have no end. Every time you imagine they're going to stop, they add another condition. And al-Sa'di calls it by its name; he says that they began "making obstinate demands of him by proposing signs other than his signs, which they invented of their own accord." Making obstinate demands (ta'annut) means asking in order to defeat someone, not in order to be convinced. Someone who wants to be convinced is satisfied with one proof.
 
 And his answer? He didn't promise them or threaten them. A sentence his Lord taught him: [[17:93|Say, Exalted is my Lord! Was I ever but a human messenger]]. Exalted is my Lord: my Lord is far above your setting conditions for Him. And me? A human being, and a messenger. A human being doesn't make springs gush forth on his own, and a messenger conveys what he was sent with, and that's all. A couple of words put everything in its place.
 

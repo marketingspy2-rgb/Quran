@@ -31,13 +31,7 @@
     {"title": "Always beside Ishmael", "refs": ["21:85|وإسماعيل وإدريس وذا الكفل", "38:48|إسماعيل واليسع وذا الكفل"], "note": "In both places the first name is Ishmael and the last is Dhul-Kifl, and what changes is the name in the middle. Ibn 'Ashur explains his being paired with Ishmael by his being like him in the quality of patience."},
     {"title": "Two titles one after the other", "refs": ["21:85|وذا الكفل", "21:87|وذا النون"], "note": "Two ayahs with a single ayah between them, and each one names a prophet by his title, not by his name. We know the story of Dhun-Nun from the Qur'an, so we know he is Jonah; Dhul-Kifl's story did not come, so the title stayed on its own."}
   ],
-  "sensitive": [
-    "Whether Dhul-Kifl was a prophet: I quoted Ibn Kathir's words as they are (the apparent meaning of the context is that he was a prophet, others said he was a righteous man, and Ibn Jarir withheld judgment), al-Sa'di's and Ibn 'Ashur's statement that he was a prophet, and the statement of Abu Musa al-Ash'ari and Mujahid that he was not a prophet. I did not prefer a view, and the title of the entry has \"peace be upon him\" following the apparent meaning of the context.",
-    "The reason for the name: I relied on al-Tabari's text and Mujahid's short report in Ibn Kathir (he took on a responsibility for his people's prophet). The long report from Mujahid (the three conditions and Iblees coming to him) I pointed out exists and did not tell, because it is not traced back to the Prophet ﷺ.",
-    "Ibn 'Ashur identifying him with a name from the books of the People of the Scripture, and the view that he is Elias: I did not mention the names, and only said that the scholars of tafsir disagreed about who he was.",
-    "The hadith of \"al-Kifl\" in the Musnad (outside the two Sahihs): I did not use it, and only mentioned Ibn Kathir's statement that it is perhaps another man, so the reader does not confuse them.",
-    "The explanation of his pairing with Ishmael by the quality of patience is quoted from Ibn 'Ashur (Sad 48)."
-  ],
+  "sensitive": [],
   "sources": [
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-Anbiya' 85 to 86, and Sad 48",
     "Al-Tabari, Jami' al-Bayan: Al-Anbiya' 85 to 86",

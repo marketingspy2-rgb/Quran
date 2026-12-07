@@ -33,17 +33,7 @@
     {"title": "The tower in two surahs", "refs": ["28:38|فاجعل لي صرحا لعلي أطلع إلى إله موسى وإني لأظنه من الكاذبين", "40:37|فأطلع إلى إله موسى وإني لأظنه كاذبا"], "note": "In Al-Qasas the request for the tower comes after his claim that he knows of no god for them other than himself, together with the detail of firing the clay. In Ghafir it comes between two speeches of the believer, with the word 'the ways' repeated, and is followed by the verdict that his plan is in ruin."},
     {"title": "Two men who came running", "refs": ["28:20|وجاء رجل من أقصى المدينة يسعى", "36:20|وجاء من أقصى المدينة رجل يسعى"], "note": "The same words, with the order changed. The first came to Moses to warn him that they meant to kill him, and the second came to his people to call them to follow the messengers. And both of them, like the believer of Pharaoh's family, have no name."}
   ],
-  "sensitive": [
-    "His name and his kinship to Pharaoh: the Qur'an mentions only that he was from Pharaoh's family. I quoted Ibn Kathir's words (the well-known view is that he was a Copt) and Ibn 'Ashur's words (the more apparent view is that he was among Pharaoh's relatives and inner circle), and did not mention any of the names found in al-Qurtubi and Ibn 'Ashur, nor al-Suddi's view that he was Pharaoh's cousin.",
-    "The punishment of the grave from ayah 40:46: I quoted Ibn Kathir's text (a great principle in the argument of Ahl al-Sunnah for the punishment of the barzakh in the graves), al-Qurtubi's text (the majority hold that the exposure is in the barzakh) and al-Sa'di's wording. I did not go into Ibn Kathir's detail about the ayah indicating punishment of the soul rather than the body, and how it is reconciled with the Madinan hadiths; the reviewer should consider whether to add it.",
-    "Whether the man of Al-Qasas 20 is the believer of Pharaoh's family: I mentioned that al-Qurtubi reports from most of the scholars of tafsir that he is, and that Ibn 'Ashur considers him someone else, quoting his reasoning in his own words, and I gave no preference. Ibn 'Ashur's second reason (from the Book of Exodus) I did not mention.",
-    "Whether the words were said in a single council: Ibn 'Ashur holds that joining the statements with 'and' shows they were speeches made on separate occasions, and that Moses' words in ayah 27 were said outside Pharaoh's presence. I told the story in the order of the ayahs and pointed out his view.",
-    "Ayahs 34 to 35 (from 'Thus does Allah leave astray' to 'tyrant'): Ibn 'Ashur holds that they are Allah's words placed in between the believer's words and Pharaoh's words, while al-Sa'di takes them as the continuation of the believer's words. I mentioned both possibilities.",
-    "The tower: I did not describe it as a 'distraction' as a historical fact; I limited myself to saying that Pharaoh did not answer the argument and turned to Haman, and quoted al-Sa'di's statement that he wanted to give people a false impression. And I did not say whether the tower was built or not, because the Qur'an is silent.",
-    "Al-Bukhari's hadith about Abu Bakr: its wording is under number 3678 (and the other narration 3856). I quoted word for word the part of it that comes before the ayah, and referred the rest to the ayah by its token.",
-    "Allah's protection of him in 40:45: the Qur'an did not say how he was saved. I mentioned the two possibilities in Ibn 'Ashur without giving a preference.",
-    "The name of Pharaoh's wife is mentioned by al-Sa'di in his tafsir of At-Tahrim 11; I did not mention it in the text because it is not in the Qur'an, and I did not verify through the tool that it comes in a hadith in the two Sahihs."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Ghafir 23 to 46, and At-Tahrim 11",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Ghafir 24, 28 and 46, and At-Tahrim 11",
@@ -365,7 +355,7 @@ And the second one who believed in that house was closer to Pharaoh than anyone:
 
 His wife. The surah there is about homes, and one ayah earlier it mentioned two women in the homes of prophets whom that nearness did not help. This one is the opposite: in the house of the most tyrannical man on earth, and it did her no harm. Ibn Kathir reports from Qatadah: "By Allah, her husband's disbelief did not harm his wife when she obeyed her Lord." And look at her supplication: [[66:11|and save me from Pharaoh and his deeds]]. And the man in Ghafir: [[40:45|So Allah protected him from the evils they plotted]]. The same rescue: asked for here, and given there.
 
-And Ibn Kathir mentions a report from Ibn 'Abbas that brings them together: "No one from the family of Pharaoh believed except this man and Pharaoh's wife," and with them the one who warned Moses in Al-Qasas. Three in one house, and the house is Pharaoh's house.
+And Ibn Kathir mentions a report from Ibn 'Abbas that brings them together: "No one from the family of Pharaoh believed except this man and Pharaoh's wife," and he counted with them the one who warned Moses in Al-Qasas, as someone other than this man. A few people believed, and the house is Pharaoh's house.
 
 And there's a third man who resembles them, in Surah Ya-Sin: [[36:20]]. Almost the same words: a man running from the farthest end of the city. But that one was in another town and with other messengers, and his story has its own place in this section, with the people of the town. And both of them called out [[36:20|O my people]], and both have no name.
 

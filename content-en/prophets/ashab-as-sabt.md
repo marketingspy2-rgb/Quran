@@ -33,18 +33,7 @@
     {"title": "People who forbid, and people who don't forbid one another", "refs": ["7:165|أنجينا الذين ينهون عن السوء", "5:79|كانوا لا يتناهون عن منكر فعلوه"], "note": "Al-A'raf says who was saved: those who forbade. And Al-Ma'idah says why those who were cursed were cursed: they didn't forbid one another. The two ayahs are two faces of one rule, and al-Sa'di said that Allah's way, when punishment comes down, is that those who command what is right and forbid what is wrong are saved from it."},
     {"title": "Defiant disobedience as the cause, twice", "refs": ["7:163|كذلك نبلوهم بما كانوا يفسقون", "7:165|بعذاب بئيس بما كانوا يفسقون"], "note": "The same ending in two ayahs with one ayah between them. The first says their earlier disobedience is what brought the hard trial on them, and the second says their disobedience in the trial is what brought the punishment. Al-Sa'di said: had they not disobeyed, Allah would have spared them."}
   ],
-  "sensitive": [
-    "The reality of the transformation: I went with its being real, in their bodily form, as is the apparent meaning of the ayahs and the view of the majority, and I quoted, in his own words, Ibn Kathir's judgement on Mujahid's view (that their hearts were transformed) that it is a strange view contrary to the apparent meaning. To be reviewed.",
-    "The hadith of Muslim ('Allah did not give anything transformed offspring or descendants'): I quoted it in its wording from Sahih Muslim no. 2663, and built on it that the apes that exist are not their descendants. The reasoning is to be reviewed.",
-    "The fate of the silent group: I quoted Ibn Kathir's words that the text is silent about them, the report of 'Ikrimah with Ibn 'Abbas that ended with their being saved, and al-Sa'di's preference. And I mentioned that there is a second view that they were destroyed, without detail. I did not settle it.",
-    "The name of the town (Aylah) and the time of the story (the time of David): views of scholars of tafsir; I mentioned them with attribution and without certainty.",
-    "The details of the trick (the pits and the nets): the Qur'an didn't mention how it was done. I passed them on from al-Sa'di and Ibn Kathir as the explanation of the scholars of tafsir.",
-    "The reports about the apes recognizing their relatives and weeping, about the young becoming apes and the old becoming pigs, and about their living only three days: reports (athar) in Ibn Kathir; I left them all out.",
-    "The ayah of Al-Ma'idah 78 and linking it to the people of the Sabbath: it is a report Ibn Kathir brings at the ayah of Al-Baqarah, and the ayah is more general. I recorded it as a passing mention and said 'on one view.'",
-    "The ayah of An-Nahl 124: I went with the explanation of al-Sa'di, Ibn Kathir and Mujahid that the difference was over the day itself (they left Friday). Ibn 'Ashur holds that the pronoun goes back to the religion of Abraham. I didn't mention his view in the text.",
-    "I took care not to apply the story generally to people today, and said plainly that the Qur'an itself mentioned righteous people in the town who were saved. The wording is to be reviewed.",
-    "Ibn 'Ashur's view that the wretched punishment may be something other than the transformation (two punishments): I mentioned it briefly as a possibility."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-A'raf 163 to 166, Al-Baqarah 65 and 66, An-Nahl 124, and An-Nisa' 47 and 154",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-A'raf 163 to 166, Al-Baqarah 65 and 66, and An-Nahl 124",

@@ -36,23 +36,7 @@
     {"title": "We gave them enjoyment for a time", "refs": ["37:148|فآمنوا فمتعناهم إلى حين", "10:98|ومتعناهم إلى حين"], "note": "The end of his people comes in the same words in the two surahs. As-Saffat sums up their faith in one word, and Surah Yunus adds that what was removed from them was the punishment of disgrace in worldly life."},
     {"title": "Job's answer and Jonah's answer", "refs": ["21:84|فاستجبنا له فكشفنا ما به من ضر", "21:88|فاستجبنا له ونجيناه من الغم"], "note": "The same word for answering, in the same surah, with three ayahs between them. With Job the removal came after it with \"so\" (*fa*), and with Jonah the rescue came with \"and\" (*wa*), and Ibn 'Ashur pointed out this difference in the joining."}
   ],
-  "sensitive": [
-    "\"When he went off in anger\": I followed the view that his anger was with his people and for the sake of his Lord, with the text of Ibn Kathir (\"angry with them\") and al-Qurtubi from al-Nahhas (\"angry for the sake of his Lord; he was not angry with Allah, but angry for Allah\"). Al-Sa'di, in his tafsir of Al-Qalam and As-Saffat, said \"angry with his Lord,\" and I didn't quote his wording. To be reviewed.",
-    "\"And thought that We would not decree anything upon him\": I explained it as restricting, with the text of Ibn Kathir and Ibn 'Ashur (the report of Ibn 'Abbas with Mu'awiyah: \"this is from *qadr* (restricting), not from *qudrah* (power)\"). I didn't mention al-Sa'di's second view (or he thought he would escape Allah, in a way that did not settle in him) nor Ibn 'Ashur's other interpretations. To be reviewed.",
-    "What is he blamed for? I reported al-Sa'di's text that Allah didn't mention it and there is no need to specify it, and that what is apparent is his leaving before permission; al-Qurtubi's text (\"it was his duty not to go except with a specific permission\"); and Ibn 'Ashur's view that it was his own *ijtihad* (independent judgement). I didn't use the words \"sin\" or \"disobedience\" of my own. And I didn't quote the expressions of al-Sa'di (\"he sinned,\" \"He punished him\"), Ibn 'Ashur in As-Saffat (\"he fled to free himself of delivering the message\") or al-Biqa'i (\"out of weakness in carrying it\"). To be reviewed whether this is enough.",
-    "\"Ran away,\" \"blameworthy\" and \"of the wrongdoers\": I explained them with the text of Ibn 'Ashur and al-Sa'di, and said that \"of the wrongdoers\" is Jonah's word about himself in his prayer and we add nothing to it.",
-    "The order of events (whether he was sent to his people before the fish or after it, and when they believed): the Qur'an doesn't order them explicitly. I reported al-Qurtubi's statement that there is disagreement about it, and Ibn Kathir's reconciliation (he was sent to them first, then commanded to go back). And I told of his leaving briefly, following Ibn Kathir's account. To be reviewed.",
-    "How long he stayed in the belly of the fish, and the kind of fish: I didn't assert anything. I mentioned that the scholars of tafsir disagreed about the length, and reported Ibn Kathir's words (\"and Allah knows best how long that was\") and Ibn 'Ashur's statement that calling a species \"Jonah's fish\" is guessing at the unseen. I didn't report the views with their numbers.",
-    "The lots being drawn three times, his throwing himself in, his people going out into the desert, Allah's revelation to the fish, and the pebbles glorifying Allah: all of these are reports in Ibn Kathir and others that I didn't mention.",
-    "The three darknesses: I reported them from Ibn Mas'ud in Ibn Kathir's text (the belly of the fish, the sea and the night), and didn't mention the other view (a fish inside the belly of a fish).",
-    "The hadith of the prayer of Dhun-Nun (\"no Muslim ever prays with it for anything without His answering him\"): I searched for it in the hadith tool and didn't find it in al-Bukhari or Muslim (it is in al-Tirmidhi and Ahmad, as Ibn Kathir mentioned), so I didn't use it, as instructed.",
-    "Jonah's people: did they actually see the punishment and then it was removed (al-Sa'di), or did they believe at its signs before it came down (Ibn 'Ashur and al-Biqa'i)? I presented both views in their own words. And Ibn 'Ashur's view that the ayah hints at the people of Makkah on the day of the Conquest I reported as his.",
-    "The hadith \"It is not fitting for a servant\": I reported the wording of al-Bukhari no. 3416 (from Abu Hurayrah), the wording of Ibn 'Abbas agreed on by al-Bukhari and Muslim (\"It is not fitting for a servant,\" al-Bukhari 4630 and Muslim 2377), and the wording \"has lied,\" al-Bukhari 4604. I explained it with Ibn 'Ashur's text. The numbers follow the well-known numbering.",
-    "The hadith of Muslim no. 166 (\"It is as if I am looking at Jonah son of Matta, saying the talbiyah\"): I reported it in its wording in the conclusion. Whether it is fitting to cite it here should be reviewed.",
-    "Al-Qalam being among the first things revealed in Makkah: this is stated in the assignment, and I didn't find an explicit text in the library other than that it is Makkan (al-Qurtubi) and that Ibn 'Ashur linked \"the decision of your Lord\" to the first commands of the call in Al-Muddaththir. I said \"one of the early Makkan surahs\" and cited what is in the surah itself. To be reviewed.",
-    "Nineveh being mentioned in the reports of the sirah: I pointed to it in placeNote only, and didn't report the sirah account because it is not in the two Sahihs.",
-    "Explaining *khulbah* in Muslim's hadith as palm fibre: this is from the words of the narrator in the hadith itself."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: As-Saffat 139 to 148, Al-Anbiya' 87 and 88, Yunus 98, Al-Qalam 48 to 52",
     "Ibn 'Ashur, al-Tahrir wa al-Tanwir: As-Saffat 139, 145 and 147, Al-Anbiya' 87 and 88, Yunus 98, Al-Qalam 48 to 50",
@@ -376,7 +360,7 @@ Makkah. Our Prophet ﷺ calls his people, and his people answer him with the har
 
 The letter *Nun*. Then straight after it: [[68:2|You are not, O Muhammad, by the favor of your Lord, a madman]]. In other words, they used to say he was mad, and the surah begins by answering them. And it ends with the same thing: [[68:51|and they say, "Indeed, he is mad]]. From its beginning to its end, a man hearing this word about himself from his own family and community.
 
-And three ayahs before the end of the surah comes the command:
+And near the end of the surah, four ayahs before it closes, comes the command:
 
 [[68:48]]
 
@@ -402,7 +386,7 @@ Ibn 'Ashur links the hadith directly to the story. He says that what happened to
 
 The one who was told [[68:48|and be not like the companion of the fish]] is the very one who says: let no one say I am better than him. Allah has the right to reproach His servant and prophet. And you don't.
 
-And in Sahih Muslim there is a scene that completes the picture. The Prophet ﷺ passed by a place on the road of the Hajj, and said: "It is as if I am looking at Jonah son of Matta (peace be upon him), on a red, sturdy she-camel, wearing a woollen cloak, the halter of his camel made of *khulbah*, and he is saying the talbiyah (the pilgrim's call, 'Here I am, O Allah')." Narrated by Muslim. And *khulbah* is palm fibre, as it comes in the hadith itself. Look at how our Prophet ﷺ remembers him: not in the belly of the fish, and not on the shore. He remembers him riding his camel, wearing wool, answering his Lord's call.
+And in Sahih Muslim there is a scene that completes the picture. The Prophet ﷺ, while traveling between Makkah and Madinah, passed by the mountain pass of Harsha, and said: "It is as if I am looking at Jonah son of Matta (peace be upon him), on a red, sturdy she-camel, wearing a woollen cloak, the halter of his camel made of *khulbah*, and he is saying the talbiyah (the pilgrim's call, 'Here I am, O Allah')." Narrated by Muslim. And *khulbah* is palm fibre, as it comes in the hadith itself. Look at how our Prophet ﷺ remembers him: not in the belly of the fish, and not on the shore. He remembers him riding his camel, wearing wool, answering his Lord's call.
 
 And now put the four surahs in front of you.
 

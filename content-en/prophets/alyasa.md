@@ -36,15 +36,7 @@
     {"title": "How he is described in the two surahs", "refs": ["6:86|وكلا فضلنا على العالمين", "38:48|وكل من الأخيار"], "note": "In Al-An'am the talk is of guidance and preference, because the setting is an argument against the idol-worshippers, and in Sad the talk is of being chosen and selected, because the setting is giving the Prophet ﷺ strength."},
     {"title": "'Remember,' three times in a row", "refs": ["38:41|واذكر عبدنا أيوب", "38:45|واذكر عبادنا إبراهيم وإسحاق ويعقوب", "38:48|واذكر إسماعيل واليسع وذا الكفل"], "note": "Job, and Abraham, Isaac and Jacob, came with the word of servanthood ('Our servant,' 'Our servants') and a special description, while the last three came by their names, with one description that gathers them together."}
   ],
-  "sensitive": [
-    "Elisha being the successor of Elias among the Children of Israel: reported from al-Biqa'i and Ibn 'Ashur, and in Ibn Kathir in a report of Wahb ibn Munabbih from the People of the Scripture. I mentioned it as attributed to the scholars of tafsir, with a note that it is not in the Qur'an or in an authentic hadith.",
-    "Ibn 'Ashur's details about his lineage, his town and the year of his death are taken from the books of the People of the Scripture: I did not use them.",
-    "The reading al-Laysa': I reported it from Ibn 'Ashur (Hamzah, al-Kisa'i and Khalaf) together with his statement that they are two forms of the name.",
-    "The number of prophets in Al-An'am 83 to 86 (eighteen): I counted them myself from the text of the ayahs.",
-    "The order of the names in Al-An'am is not chronological: I described only what is apparent and did not report an explanation.",
-    "Ibn 'Abbas's statement in al-Bukhari ('Your Prophet is one of those commanded to follow them'): it is Ibn 'Abbas's own statement and not attributed to the Prophet, and I attributed it to him.",
-    "Al-Sa'di's statement that the messengers mentioned in the Qur'an are better than those not mentioned: I quoted it word for word, and it needs the reviewer's attention."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-An'am 84 to 90, and Sad 45 to 49",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-An'am 89 to 90, and Sad 45 to 49",
