@@ -84,7 +84,7 @@ Before you can blink!
 
 Who was this person? Al-Sa'di reports: "The scholars of tafsir said: he was a learned, righteous man in Solomon's court, called Asaf ibn Barkhiya," and that he knew Allah's greatest name, and called on Allah by it, and the throne appeared. Then al-Sa'di says: "And Allah knows best whether this is what is meant, or whether he had knowledge from the Scripture by which he was able to bring what is far and achieve what is hard?!"
 
-(naming the one who had knowledge from the Scripture as "Asaf ibn Barkhiya" is a reported saying, most likely from the Isra'iliyyat (reports taken from the People of the Book), and al-Sa'di himself held back on it.)
+And the name didn't come in the Qur'an or in an authentic hadith; what matters is that he was a man who had knowledge from the Scripture.
 
 And notice something important: the *'ifrit* had strength. And this person had "knowledge." And knowledge got there before strength.
 

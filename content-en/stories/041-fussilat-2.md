@@ -70,7 +70,7 @@ Two phrases. The whole religion is in them.
 
 And remember Surah Ash-Shura? {{42:15|So to that [religion of Allah] invite, [O Muhammad], and remain on a right course as you are commanded}}. And at the beginning of Fussilat: {{41:6|so take a straight course to Him and seek His forgiveness}}. And now: {{41:30|then remained on a right course}}. In Arabic all three come from the same word, *istiqamah*: standing straight and keeping to the right course.
 
-So the whole juz' revolves around this one word. Will you follow the revelation and stand straight on it, or follow your desires and twist about like the fox?
+So this word keeps recurring with us on the journey: in Ash-Shura, and twice in Fussilat. And the question is one: will you follow the revelation and stand straight on it, or follow your desires and twist about like the fox?
 
 ## The angels come down
 

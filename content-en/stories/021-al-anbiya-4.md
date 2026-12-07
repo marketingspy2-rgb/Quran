@@ -110,7 +110,9 @@ This is good manners in supplication. You tell Allah your state, you mention His
 
 {{21:85|And [mention] Ishmael and Idrees and Dhul-Kifl; all were of the patient}}.
 
-Three prophets: Ishmael (Isma'il), Idrees and Dhul-Kifl. And one description: the patient.
+Three: Ishmael (Isma'il), Idrees and Dhul-Kifl. And one description: the patient.
+
+And Dhul-Kifl: the apparent view is that he was a prophet, because Allah mentioned him along with the prophets, and this is what Ibn Kathir and al-Sa'di say. And some scholars said: a righteous man, and Ibn Jarir (al-Tabari) withheld judgment. And Allah knows best.
 
 And al-Sa'di explains patience (*sabr*): "It is holding the self back and stopping it from what it naturally inclines to." And he says it has three kinds: "patience in obeying Allah, patience in staying away from disobeying Allah, and patience with Allah's painful decrees."
 
@@ -226,5 +228,7 @@ In the last episode, the surah gathers all these prophets into a single sentence
 <summary>Sources</summary>
 
 - All the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The disagreement over the prophethood of Dhul-Kifl: Tafsir Ibn Kathir.
+
 
 </details>

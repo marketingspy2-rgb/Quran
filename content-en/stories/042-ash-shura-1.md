@@ -16,7 +16,7 @@ Listen to how Ash-Shura begins:
 
 In all the *Hawamim*, the surahs that open with "Ha, Meem," there are only those two letters. Here three more letters are added: 'Ayn, Seen, Qaf.
 
-Why? Allah knows best. These are among the "disjointed letters" (*al-huruf al-muqatta'ah*) found at the start of some surahs, and the scholars of tafsir (explanation of the Qur'an) say that their exact meaning is known to Allah, and that there is a pointer in them to the inimitability of the Qur'an: the very same letters you speak with, and yet you can't produce anything like it.
+Why? Allah knows best. These are among the "disjointed letters" (*al-huruf al-muqatta'ah*) found at the start of some surahs, and many of the scholars of tafsir (explanation of the Qur'an) say that their exact meaning is known to Allah, and some of them say there is a pointer in them to the inimitability of the Qur'an: the very same letters you speak with, and yet you can't produce anything like it.
 
 And al-Biqa'i says about its name: "Surah Ha Meem 'Ayn Seen Qaf, and it is also called 'Ayn Seen Qaf and Al-Shura."
 
@@ -273,6 +273,8 @@ Ibn Kathir mentions a story in Sahih al-Bukhari. Ibn 'Abbas was asked about this
 
 Meaning: O Quraysh, I am one of you. Between me and every family among you there is kinship. If you don't want to follow me, at least honor the kinship. Don't harm me.
 
+And Ibn Kathir prefers Ibn 'Abbas's explanation. But he points out: this doesn't mean that love for the household of the Prophet ﷺ isn't required. On the contrary, he says: "And the instruction to take care of the people of the household, and the command to treat them well, respect them and honour them, is not to be denied." And the Prophet ﷺ said: "I remind you of Allah regarding the people of my household" (narrated by Muslim).
+
 And al-Sa'di mentions this meaning, and mentions a second meaning: "except love for Allah the Exalted, sincere love," that is, drawing near to Allah.
 
 And {{42:23|Forgiving and Appreciative}}. Al-Sa'di says: "He forgives enormous sins... and rewards a little deed with a great reward."
@@ -299,6 +301,7 @@ And in it is something you wouldn't expect: that Allah speaks to human beings in
 - "Surah Ha Meem 'Ayn Seen Qaf, and it is also called 'Ayn Seen Qaf and Al-Shura," and "coming together on the religion whose foundation is faith": al-Biqa'i, Nazm al-Durar.
 - The naming of the surah: al-Tafsir al-Muyassar.
 - "is not something new among the messengers...," "despite their vastness and their being inanimate," "You are only someone who conveys; you have done your duty," "And those around it: the towns of the Arabs...," "It is referred back to His Book and to the Sunnah of His Messenger...," "together bring about the servant's perfection," "Nothing of His creation resembles Him, the Exalted...," the reply to those who liken Allah to creation and those who deny His attributes, "He sees the creeping of the black ant...," "the messengers of firm resolve," "You establish it in yourselves...," "And be keen that the issues do not divide you...," "the general gatherings that the Lawgiver commanded...," "For they hated one another and envied one another...," "So beware, O Muslims, of being like them," "either by following them in part of their religion...," "No falling short and no going to excess," "So your enmity and your hatred... will not keep me...," "It is justice, and drawing lessons through sound analogy and sound reason," "As for one who is deceived by gilded phrases...," "that their deeds may not be enough to save them," "like a rider who took a midday rest in the shade of a tree, then moved on and left it," the explanation of *Latif* and "If He knows that this world, wealth...," "And despite that, his share of this world will certainly come to him," "what their desires required," the second meaning of "good will through kinship," "He forgives enormous sins...," and "while they know your truthfulness and your trustworthiness": al-Sa'di.
-- "That is, out of fear, from the greatness," "This noble ayah contains ten independent sentences" and "And there is nothing like it except the Verse of the Throne," and the report of Ibn 'Abbas on "good will through kinship" (al-Bukhari): Ibn Kathir.
+- "That is, out of fear, from the greatness," "This noble ayah contains ten independent sentences" and "And there is nothing like it except the Verse of the Throne," the report of Ibn 'Abbas on "good will through kinship" (al-Bukhari), and "And the instruction to take care of the people of the household, and the command to treat them well, respect them and honour them, is not to be denied": Ibn Kathir.
+- The hadith "I remind you of Allah regarding the people of my household": Sahih Muslim (2408).
 
 </details>

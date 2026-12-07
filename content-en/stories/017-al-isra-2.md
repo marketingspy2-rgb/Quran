@@ -206,7 +206,7 @@ And al-Sa'di explains {{17:33|but let him not exceed limits}}: "either by mutila
 
 Even in retribution (*qisas*), there is justice. It doesn't become a blood feud.
 
-(Rulings on retribution and carrying it out are a matter for the courts and the legitimate authorities, not for individuals.)
+And the authority given to the heir means the right: to demand retribution, or to take the blood money, or to forgive. And al-Sa'di says: "So retribution is not carried out except with his permission, and if he forgives, the retribution falls away." But carrying it out is only done through the courts and the ruler, not by each person taking his right with his own hand.
 
 ## The orphan's property, the commitment, and the measure
 
@@ -304,6 +304,7 @@ In the next episode, people say about the Prophet ﷺ: {{17:47|You follow not bu
 <summary>Sources</summary>
 
 - All the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- That retribution is carried out only by the ruler: al-Qurtubi, al-Jami' li-Ahkam al-Qur'an (2:178).
 - The practical examples of "uff," "the noble word" and "lowering the wing" are the writer's own wording, based on al-Sa'di's explanation.
 
 </details>

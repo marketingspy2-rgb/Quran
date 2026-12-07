@@ -134,7 +134,7 @@ People in Makkah. Trapped. Praying: O Lord, get us out.
 
 {{4:76|Indeed, the plot of Satan has ever been weak}}.
 
-(The ayahs about fighting in this surah have their context in the time of the Prophet ﷺ, and the rulings of jihad are determined by the scholars and those in authority.)
+And these ayahs came down while the Muslims were at war with Quraysh, who had driven them out of their homes and held the weak back in Makkah. And the rulings of jihad remain in the Shari'ah, but when it happens, how, and against whom goes back to the ruler and the people of knowledge, not to the personal judgment of individuals.
 
 ## Even if you should be within towers of lofty construction
 

@@ -64,7 +64,7 @@ And then three commands:
 - **And ask forgiveness for them.** For the right of Allah.
 - **And consult them.** Even after they made a mistake, take their opinion.
 
-And this is amazing. Because the consultation itself happened before Uhud! The Prophet ﷺ consulted them, and he had wanted to stay in Madinah. And most of them said: let's go out. And he went out. And what happened, happened.
+And this is amazing. Because the consultation itself happened before Uhud! The Prophet ﷺ consulted them, and he had wanted to stay in Madinah. And most of them said: let's go out. And he went out. And then what happened, happened, when the archers disobeyed the order.
 
 And even so, Allah says: and consult them.
 

@@ -114,7 +114,7 @@ And al-Sa'di mentions that Allah answered it: {{11:48|O Noah, disembark in secur
 
 {{23:31|Then We produced after them a generation of others}}.
 
-Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." And Ibn Kathir says: "What is meant by them is 'Ad."
+Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." And Ibn Kathir mentions two views: it was said 'Ad, because they came after the people of Noah, and it was said Thamud, because the ayah mentions {{23:41|the shriek}}. And Allah knows best.
 
 And the same call: {{23:32|Worship Allah; you have no deity other than Him; then will you not fear Him}}.
 
@@ -163,6 +163,8 @@ If you see a valley after a flash flood, you'll see leftovers along its sides. D
 And right now you are reading their stories.
 
 And here al-Sa'di mentions a fine idea. He says that long ago he read the words of a scholar, whose name he doesn't remember, saying that after Allah sent down the Torah to Moses, He lifted the punishment of total destruction from the nations. In other words, there were no longer whole peoples wiped out by a shriek or a flood. And al-Sa'di says that when he reflected on the ayahs here and in Al-Qasas (The Stories), "its reasoning became clear to me."
+
+And Ibn Kathir also mentions this view, in his tafsir of Surah Al-Qasas, reporting it from the Companion Abu Sa'id al-Khudri (may Allah be pleased with him), and he made an exception of the town whose people Allah turned into apes. And instead of total destruction, Allah legislated jihad.
 
 ## Moses and Aaron
 
@@ -264,5 +266,7 @@ In the next episode, the surah shows you the opposite picture: people who do goo
 <summary>Sources</summary>
 
 - All the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
+- The two views on the generation after Noah, and Abu Sa'id al-Khudri's words on the lifting of the punishment of total destruction after the Torah: Tafsir Ibn Kathir (Al-Mu'minun 31, Al-Qasas 43).
+
 
 </details>

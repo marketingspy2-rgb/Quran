@@ -6,7 +6,7 @@
 
 Let me start with a question for you: how do you line up for the prayer?
 
-One day the Prophet ﷺ said to his Companions: "Will you not line up the way the angels line up before their Lord?" They said: and how do the angels line up before their Lord? He said: "They complete the front rows first, and they stand close together in the row." (Narrated by Muslim and others, as Ibn Kathir mentions.)
+One day the Prophet ﷺ said to his Companions: "Will you not line up the way the angels line up before their Lord?" They said: and how do the angels line up before their Lord? He said: "They complete the front rows first, and they stand close together in the row." (Narrated by Muslim and Abu Dawud; this is Abu Dawud's wording, and Ibn Kathir mentions it.)
 
 The angels have rows. In order. The first row is completed before the second. And they stand shoulder to shoulder, with no gaps.
 

@@ -21,7 +21,8 @@
     "Tafsir al-Sa'di: \"He is exalted and high, His good is abundant and His kindness is all-encompassing\"; best in deed \"the most sincere and the most correct\"; in layers \"each one above the other\"; inconsistency \"defect and deficiency\"; twice again \"what is meant is repeating it many times\"; and the lamps are the stars, \"an adornment for the sky, beauty, light and guidance by which people find their way in the darkness of land and sea\".",
     "Tafsir Ibn Kathir: in whose hand is dominion \"He disposes of all created things as He wills\"; best in deed \"and He did not say: the most in deed\"; breaks, from Ibn 'Abbas and others, \"that is: cracks\"; fatigued \"one worn out from exhaustion\".",
     "Al-Tafsir al-Muyassar: to test you; the Exalted in Might, whom nothing can defeat; the Forgiving, to whoever repents; and burning shooting stars against the devils who try to eavesdrop.",
-    "Tafsir al-Qurtubi (the start of Surah Al-Mulk): the hadith of Abu Hurayrah about the surah of thirty ayahs that interceded for a man, and he said: \"al-Tirmidhi reported it with this meaning, and said of it: a hasan hadith\"."
+    "Tafsir al-Qurtubi (the start of Surah Al-Mulk): the hadith of Abu Hurayrah about the surah of thirty ayahs that interceded for a man, and he said: \"al-Tirmidhi reported it with this meaning, and said of it: a hasan hadith\".",
+    "Sunan al-Tirmidhi (2891), from Abu Hurayrah: \"A surah of the Qur'an of thirty ayahs interceded for a man until he was forgiven, and it is Tabarak alladhi biyadihi al-mulk.\" Al-Tirmidhi said: this is a hasan hadith, and al-Albani graded it hasan."
   ],
   "sensitive": [
     "The virtue of the surah (interceding for the one who reads it) is not in al-Bukhari or Muslim. Ibn Kathir in our library starts the surah incomplete (it has only two narrations he weakened: \"a strange hadith, and Ibrahim is weak\", and \"a very munkar (rejected) hadith\"), so we took nothing from it. We took the hadith from al-Qurtubi, who said: al-Tirmidhi reported it with this meaning and called it hasan. We told it to the child without quotation marks and by its meaning (al-Qurtubi says al-Tirmidhi reported it with this meaning, so al-Tirmidhi's wording may differ), and in the form \"we hope\", without mentioning the Fire or the grave. The grading needs confirming.",
@@ -37,7 +38,7 @@
 
 You have finished the whole of Juz 'Amma, from Surah An-Nas all the way to Surah An-Naba'! Masha'Allah, well done. Today we start a new juz, called Juz Tabarak. And the first surah in it is Surah Al-Mulk. It has thirty ayahs, and we will learn them in four episodes.
 
-And do you know? In his tafsir, al-Qurtubi mentioned a hadith that al-Tirmidhi reported with this meaning: the Prophet ﷺ told about a surah of the Qur'an, thirty ayahs long, that interceded for a man until he entered Paradise. That means it asked Allah to give him good. And it is Surah Tabarak. Al-Qurtubi reported that al-Tirmidhi called it a hasan (good, acceptable) hadith. So we hope that Allah makes it intercede for us too.
+And do you know? There is a hadith reported by al-Tirmidhi: the Prophet ﷺ told about a surah of the Qur'an, thirty ayahs long, that interceded for a man until Allah forgave him. That means it asked Allah to give him good. And it is Surah Tabarak. Al-Tirmidhi called it a hasan (good, acceptable) hadith. So we hope that Allah makes it intercede for us too.
 
 And the idea we will learn: **Everything is in Allah's hand, His creation is perfect with no flaw in it, and He wants us to do the best deeds.**
 

@@ -26,8 +26,8 @@
     "Ibn 'Ashur (Luqman 13): the diminutive \"O my little son\" is \"an expression of tenderness toward him and showing him love\".",
     "Ibn Kathir (Luqman 16): Subtle \"subtle in knowledge, so nothing is hidden from Him, however fine\".",
     "Al-Biqa'i (Luqman 19): raising the voice, \"but when it is needed, like the adhan, it is commanded\".",
-    "Sahih al-Bukhari (3287): when the ayah of Al-An'am was revealed, the Prophet ﷺ said: \"It is not that; it is only shirk. Have you not heard what Luqman said to his son while he was advising him?\"",
-    "Sahih Muslim (6527): from Abu Dharr, he said: the Prophet ﷺ said to me: \"Do not look down on any good deed, even meeting your brother with a cheerful face.\"", "Al-Sa'di (Luqman 12): \"The scholars of tafsir differed over whether Luqman was a prophet or a righteous servant.\"", "Ibn 'Ashur (Luqman 14): if Luqman was not a prophet, the ayah is \"an aside between two parts of Luqman's words\", and if he was a prophet, it is part of what he passed on to his son, \"and this possibility fits the context of the words better\"."
+    "Sahih al-Bukhari (3429): when the ayah of Al-An'am was revealed, the Prophet ﷺ said: \"It is not that; it is only shirk. Have you not heard what Luqman said to his son while he was advising him?\"",
+    "Sahih Muslim (2626): from Abu Dharr, he said: the Prophet ﷺ said to me: \"Do not look down on any good deed, even meeting your brother with a cheerful face.\"", "Al-Sa'di (Luqman 12): \"The scholars of tafsir differed over whether Luqman was a prophet or a righteous servant.\"", "Ibn 'Ashur (Luqman 14): if Luqman was not a prophet, the ayah is \"an aside between two parts of Luqman's words\", and if he was a prophet, it is part of what he passed on to his son, \"and this possibility fits the context of the words better\"."
   ],
   "sensitive": [
     "We left out the card for ayah 15 (parents striving to make their child commit shirk), following the lesson of Azar: we do not put the child's family in the place of the one being advised. We mentioned it in parents with its meaning from al-Sa'di. Is this enough, or is it better to add it with a calm explanation?",

@@ -174,7 +174,7 @@ And al-Sa'di says: "And this is the height of justice and fairness: that the ser
 
 And {{17:15|never would We punish until We sent a messenger}}. Al-Sa'di says that scholars took this ayah as evidence "that the people of the gaps between messengers, and the children of the polytheists, will not be punished by Allah until He sends a messenger to them."
 
-(The ruling on the people of the gaps between messengers (*ahl al-fatrah*) and the children of the polytheists is a matter of scholarly disagreement.)
+And the matter is one of disagreement among the scholars. And Ibn Kathir mentions that among their views is that they will be tested on the Day of Resurrection: whoever obeys will enter Paradise, and whoever disobeys will enter the Fire, and he said this view "brings all the evidence together." And Allah wrongs no one.
 
 ## We command its affluent
 
@@ -187,6 +187,8 @@ And {{17:15|never would We punish until We sent a messenger}}. Al-Sa'di says tha
 You might read this and be puzzled: does Allah command them to disobey?
 
 No. Al-Sa'di says that Allah "commanded its affluent with a command of decree." In other words, not a command of the religious law, like "pray." Rather, it is His decree. Allah let them carry on along the path they had chosen.
+
+And some scholars of tafsir gave another meaning: We commanded them to obey, and they disobeyed and defiantly sinned. And it was said: We made their numbers many. And all the views agree on one thing: Allah does not command indecency.
 
 And the affluent are those living in excessive luxury. And they are often the first to spread corruption.
 
@@ -234,7 +236,7 @@ And al-Sa'di says: "So whoever attaches himself to other than Him is forsaken, l
 
 And this ayah is the start of a long series of commands. It begins with tawhid, the belief in Allah's oneness. And then: parents, relatives, wealth, killing, unlawful intercourse, the orphan's property, the measure, and arrogance.
 
-As if the surah is telling you: the Prophet ﷺ came back from above the heavens. And these are the commands people need in order to live by {{17:9|that which is most suitable}}.
+As if the order of the surah is telling you: after it mentioned the Prophet's ﷺ journey above the heavens, the commands came that people need in order to live by {{17:9|that which is most suitable}}. (This is a reflection on the order of the ayahs; it doesn't mean they were revealed on the night of the Ascension.)
 
 In the next episode, the most tender ayah in the Qur'an about parents: {{17:23|say not to them [so much as], "uff,"}}.
 
@@ -244,5 +246,7 @@ In the next episode, the most tender ayah in the Qur'an about parents: {{17:23|s
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and what its two names point to: al-Biqa'i, Nazm al-Durar.
 - Ibn Mas'ud's saying "among the first, finest ones" (al-Bukhari), and 'A'ishah's narration about reciting it every night (Ahmad): Tafsir Ibn Kathir.
+- The testing of the people of the gaps between messengers on the Day of Resurrection, and the views on "We command": Tafsir Ibn Kathir.
+
 
 </details>

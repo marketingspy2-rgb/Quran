@@ -138,7 +138,7 @@ And then he compares. He says that the Companions on the day of Badr said to the
 
 And they said: "And we do not say as the people of Moses said to Moses."
 
-(The Companions' words on the day of Badr were reported by al-Sa'di, and their origin is in the Sahih, from the words of al-Miqdad and the words of Sa'd ibn Mu'adh.)
+(The Companions' words on the day of Badr were reported by al-Sa'di: the words of al-Miqdad (may Allah be pleased with him) are in Sahih al-Bukhari, the words of Sa'd ibn 'Ubadah (may Allah be pleased with him) about plunging into the sea are in Sahih Muslim, and something similar came from Sa'd ibn Mu'adh (may Allah be pleased with him) in the Sirah.)
 
 And Moses? His heart broke: {{5:25|[Moses] said, "My Lord, indeed I do not possess except myself and my brother}}.
 

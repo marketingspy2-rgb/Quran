@@ -104,7 +104,7 @@ Now? After all these years? After you slaughtered the children? After you tortur
 
 Al-Sa'di notes: "Because their faith had become a faith of seeing with their own eyes, like the faith of someone who has arrived at the Resurrection, and the faith that benefits is only faith in the unseen."
 
-In other words, when you see the punishment with your own eyes, faith no longer has any value. Everyone would believe if they saw.
+In other words, when you see the punishment with your own eyes, faith no longer benefits you. Everyone would believe if they saw.
 
 So don't put it off. Repentance has a time. And no one knows when their time runs out.
 

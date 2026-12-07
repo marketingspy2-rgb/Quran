@@ -155,7 +155,7 @@ And remember the first episode of Al-Ma'idah? The believers said: {{5:7|We hear 
 
 This is an ayah that gives you fear and hope together.
 
-Shirk (associating partners with Allah): it isn't forgiven. And everything else: it can be.
+Shirk (associating partners with Allah): whoever dies upon it is not forgiven. And every sin below it, small or great: it is under Allah's will; if He wills He forgives it, and if He wills He punishes for it.
 
 But pay attention. Al-Sa'di says: "And this noble ayah concerns the one who does not repent. As for the one who repents, shirk is forgiven him, and whatever is less than it."
 

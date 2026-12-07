@@ -186,7 +186,7 @@ Notice the emphasis. In the Arabic, *innakum*, "indeed you," and then the *la-* 
 
 Why stress death? Nobody denies death. But people live as if they will never die. So the ayah stresses it.
 
-And the resurrection? He said *tub'athun*, "you will be resurrected," without the same emphasis, with no *la-*.
+And the resurrection? He said *innakum... tub'athun*, "indeed you... will be resurrected," with only one emphasis, with no *la-*. And Ibn 'Ashur says: because the ayahs before it, about your first creation, are themselves proof of the resurrection, so it didn't need extra emphasis.
 
 ## Seven layers
 
@@ -232,5 +232,7 @@ And the ship? This word will open the next episode for you. Because its first st
 - "The character of the Messenger of Allah ﷺ was the Qur'an": a report from 'A'ishah, quoted by Ibn Kathir from al-Nasa'i.
 - The hadith of Mu'adh, "Restrain this": al-Tirmidhi (2616), as quoted by al-Sa'di.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The difference in emphasis between death and resurrection: Ibn 'Ashur, al-Tahrir wa al-Tanwir.
+
 
 </details>

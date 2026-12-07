@@ -110,7 +110,7 @@ Al-Sa'di says this comparison is "one of the most corrupt of comparisons." And h
 
 Think about it. Clay: calm, steady, and trees and crops come out of it. And fire: light, reckless, it burns.
 
-And how often do you see these words today? I'm better than him. Because I'm richer. Because my family is bigger. Because my color is this. Because my country is that. They're all the same words as Iblees.
+And how often do you see these words today? I'm better than him. Because I'm richer. Because my family is bigger. Because my color is this. Because my country is that. They're all of the same kind as the word of Iblees. And the Prophet ﷺ said: "Allah has revealed to me that you should be humble, so that no one boasts over another and no one transgresses against another" (narrated by Muslim).
 
 ## Descend from it
 
@@ -245,5 +245,7 @@ In the next episode, Allah calls out to us: {{7:26|O children of Adam}}. Four ti
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the reason for its name, and how hard it is to warn people: al-Biqa'i, Nazm al-Durar.
+- "Allah has revealed to me that you should be humble...": Sahih Muslim (2865).
+
 
 </details>

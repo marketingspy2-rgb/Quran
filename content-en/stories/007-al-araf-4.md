@@ -148,6 +148,8 @@ Remember the start of the surah? {{7:4|at night or while they were sleeping at n
 
 {{7:99|Then did they feel secure from the plan of Allah? But no one feels secure from the plan of Allah except the losing people}}.
 
+And the plan of Allah here, as al-Sa'di says, is that "He draws them on gradually from where they do not know." He gives them respite while they are in sin, until the punishment comes to them while they feel safe. And this is justice from Him, a recompense for whoever deserves it, not like the scheming of people out of injustice.
+
 And here al-Sa'di says something meant for you, not only for the disbelievers:
 
 "This noble ayah contains a powerful warning that the servant should not feel secure about the faith he has."

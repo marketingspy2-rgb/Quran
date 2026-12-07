@@ -210,7 +210,7 @@ Ad-Dukhan: this is what happens to the one who sets himself up high. Pharaoh {{4
 
 Az-Zukhruf: some people follow their fathers: {{43:22|Indeed, we found our fathers}}. Some people follow gold. And some people let themselves be fooled: {{43:54|So he bluffed his people, and they obeyed him}}.
 
-Ash-Shura: the religion is one, from Noah (Nuh) to Muhammad. {{42:13|not be divided therein}}. {{42:15|remain on a right course as you are commanded and do not follow their inclinations}}. And the qualities of those who followed: they rely on Allah, they forgive, and they consult one another.
+Ash-Shura: the religion is one, from Noah (Nuh, peace be upon him) to Muhammad ﷺ. {{42:13|not be divided therein}}. {{42:15|remain on a right course as you are commanded and do not follow their inclinations}}. And the qualities of those who followed: they rely on Allah, they forgive, and they consult one another.
 
 Fussilat: 'Utbah listened, but didn't follow. Quraysh said: don't listen. And the final answer: {{41:30|Indeed, those who have said, "Our Lord is Allah " and then remained on a right course}}.
 
@@ -224,7 +224,7 @@ And Ghafir begins with something that carries on what we've been saying about re
 
 {{40:3|The forgiver of sin}}. In other words, if you haven't stood as firm as you should, the door is open.
 
-And in it is the story of a man from Pharaoh's people. A man who was in Pharaoh's own palace, among the very people Pharaoh had "bluffed" (the Arabic word *istakhaffa* literally means he made them light, easy to push around). But this man wouldn't be pushed. He stood up and spoke the word of truth.
+And in it is the story of a believing man from Pharaoh's people, who concealed his faith. He lived among the very people whose minds Pharaoh had "bluffed" (the Arabic word *istakhaffa* literally means he made them light, easy to push around). But this man wouldn't be pushed. He stood up and spoke the word of truth.
 
 <details>
 <summary>Sources</summary>

@@ -68,7 +68,7 @@ And al-Sa'di makes clear that this ruling is tied to the time of war only: "unti
 
 And he also says: "So if at some times there is no war, for one reason or another, then there is no killing and no taking of captives."
 
-In other words, the ayah isn't a general command for every time and place. These are rulings of battle.
+In other words, the ayah isn't permission for anyone to kill any disbeliever at any time. These are rulings for an actual battle between two armies, and the decision in it belongs to the ruler, not to individuals acting on their own.
 
 {{47:4|That [is the command]. And if Allah had willed, He could have taken vengeance upon them [Himself], but [He ordered armed struggle] to test some of you by means of others. And those who are killed in the cause of Allah - never will He waste their deeds}}
 

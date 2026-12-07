@@ -200,7 +200,7 @@ And here the youths withdrew, and the promise was: {{18:16|Your Lord will spread
 
 And al-Sa'di says that they combined "disowning their own power and strength and turning to Allah for their affairs to be set right, and calling on Him for that, with trusting in Allah that He would do it."
 
-Think about the word: cave. A narrow, dark, cold place. No one wishes to live in one. But when Allah's mercy is in it, it becomes wider than palaces.
+Think about the word: cave. A desolate place, far from people. No one wishes to live in one. But when Allah spreads His mercy in it, it becomes wider than palaces.
 
 In the next episode, you'll see how the sun passes over the cave, and the dog at the entrance. And after three hundred years, one of them goes out to buy food.
 

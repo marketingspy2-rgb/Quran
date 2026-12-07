@@ -86,7 +86,7 @@ The earth you know will be changed. And al-Sa'di says: "For the earth on the Day
 
 "So it becomes {{20:106-107|a level plain. You will not see therein a depression or an elevation}}." No mountains and no valleys.
 
-(Al-Sa'di holds that the replacing is a change of its attributes, and there is another view in the matter, that it is a change of the thing itself, with hadiths about that.)
+And the scholars have two views on the replacing: a change of its attributes, which is what al-Sa'di chose, and a change of the thing itself, and they cite as evidence the hadith of 'A'ishah (may Allah be pleased with her) in Sahih Muslim: she asked the Prophet ﷺ: Where will the people be on that Day? He said: "On the Sirat."
 
 {{14:48|Allah, the One, the Prevailing}}. Do you remember the first episode? {{14:1|to the path of the Exalted in Might, the Praiseworthy}}. And now: {{14:48|the One, the Prevailing}}. In this world you came to know His might and His praiseworthiness. And on the Day of Resurrection, His prevailing power over all becomes plain.
 

@@ -100,6 +100,8 @@ And among them is a clever answer: "That those who use divine decree and destiny
 
 Try it. If someone stole your phone and said to you: Allah wrote it! Would you accept that? No. So why do you accept it for yourself?
 
+But be careful: it's true that Allah has written everything, and belief in qadar (divine decree) is one of the pillars of faith. The mistake isn't in believing in what is written; the mistake is using it as an excuse for your sin. And al-Sa'di says that Allah "did not force the servants into their actions; rather, He made their actions follow their own choice," and everything is under His will.
+
 {{6:149|Say, "With Allah is the far-reaching argument}}.
 
 ## Say, "Come"

@@ -178,7 +178,7 @@ Then the question: {{40:16|To whom belongs [all] sovereignty this Day?}}
 
 Some reports say that no one answers, and Allah answers Himself: {{40:16|To Allah, the One, the Prevailing}}. And what is established in the Sahih is that Allah will say on that day: "I am the King; where are the kings of the earth?"
 
-And Ibn Kathir mentions the hadith (a report of the Prophet's words) of Ibn 'Umar that Allah folds up the heavens and the earth with His hand, "then He says: I am the King, I am the Compeller, I am the Supreme in Greatness. Where are the kings of the earth? Where are the tyrants? Where are the arrogant?"
+And the Prophet ﷺ said: "Allah, the Mighty and Majestic, will fold up the heavens on the Day of Resurrection, then He will take them in His right hand, then He will say: I am the King. Where are the tyrants? Where are the arrogant?" (Narrated by Muslim from Ibn 'Umar, and mentioned by Ibn Kathir. And it affirms the attribute of the Hand for Allah; we believe in it in the way of Ahl al-Sunnah, without asking how and without likening.)
 
 {{40:17|This Day every soul will be recompensed for what it earned. No injustice today! Indeed, Allah is swift in account}}
 
@@ -231,7 +231,7 @@ In the next episode, we'll see a man who chose to walk through the door in the m
 - "was named Ghafir because Allah, glorified and exalted is He, mentioned at its opening...": al-Tafsir al-Muyassar.
 - "the significance of naming it al-Mu'min": al-Biqa'i, Nazm al-Durar.
 - "The family of Ha Meem is the brocade of the Qur'an" from Ibn Mas'ud, and "Everything has a core, and the core of the Qur'an is the family of Ha Meem" from Ibn 'Abbas: Ibn Kathir, from Abu 'Ubayd in Fada'il al-Qur'an.
-- The hadith "I am the King, I am the Compeller..." from Ibn 'Umar: Ibn Kathir.
+- The hadith of Ibn 'Umar "Allah, the Mighty and Majestic, will fold up the heavens on the Day of Resurrection, then He will take them in His right hand, then He will say: I am the King...": Sahih Muslim (2788), and mentioned by Ibn Kathir.
 - "That is: generous favor and all-embracing goodness," "a call to sinners to repent, turn back, and seek forgiveness," "This is everything the Qur'an contains of lofty aims," "what is meant by disputing here...," "Rather, what the servant must do is judge people by the truth...," "The angels, who have no sins, ask forgiveness...," "The one close to you, whether a spouse, a child, or a companion, is made happy through his companion," "a gentle pointer to how His Book should be reflected on," "confined to the bare meaning of the word on its own," "what lies between the two blasts of the Horn, according to what has been said," "So it was of no use and no avail," "making one's intention purely for Allah the Exalted in all acts of worship," "is to souls and hearts what souls are to bodies," "Because on it the Creator and the created meet...," "One level plain, with no crookedness and no rise in it," "The one that has drawn close and come near," and "It is the look that the servant hides from the person sitting with him and beside him, the stolen glance": al-Sa'di.
 - The meaning of the two deaths and the two lives: al-Tafsir al-Muyassar.
 

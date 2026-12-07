@@ -100,7 +100,7 @@ Religion, life and honor. The three things that, if they collapse, society colla
 
 {{25:68-69|And whoever should do that will meet a penalty Multiplied for him is the punishment on the Day of Resurrection, and he will abide therein humiliated}}.
 
-And here al-Sa'di points out an important question of belief: abiding forever in the Fire is for the one who associates partners with Allah. As for the believer who kills or commits fornication, he says that "the texts of the Qur'an and the Prophet's Sunnah" have shown "that all the believers will come out of the Fire."
+And here al-Sa'di points out an important question of belief: abiding forever in the Fire is for the one who associates partners with Allah. As for the believer who kills or commits fornication, he says that "the texts of the Qur'an and the Prophet's Sunnah" have shown "that all the believers will come out of the Fire." In other words, the believer who falls into a major sin like this, his matter is with Allah: if He wills, He forgives him, and if He wills, He punishes him according to his sin and then brings him out. And Allah says: {{4:48|Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills}}. But don't take it lightly: killing and fornication are among the greatest of the major sins.
 
 ## Allah will replace their evil deeds with good
 

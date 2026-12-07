@@ -130,7 +130,7 @@ There was no model before it. No one had ever made a sky before.
 
 Al-Sa'di says: "Because they are callers to the religion they follow, claiming that it is the guidance."
 
-(This ayah is understood in its context, about being pleased with someone's religion, and it does not rule out kindness, justice and good dealings.)
+And the approval here is approval of your religion. And this doesn't stop you from being just and kind to those who haven't fought you. Allah says: {{60:8|Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them}}.
 
 {{2:121|Those to whom We have given the Book recite it with its true recital}}.
 

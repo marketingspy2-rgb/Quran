@@ -162,7 +162,7 @@ And now, like the beginning of the surah, Moses (Musa, peace be upon him) and th
 
 Affected by magic! The same word they said about the Prophet ﷺ: {{17:47|You follow not but a man affected by magic}}.
 
-And al-Sa'di lists the nine: "Such as the snake, the staff, {{7:133|the flood and locusts and lice and frogs and blood}}, the plague, and the splitting of the sea."
+And the nine, as Ibn 'Abbas (may Allah be pleased with them both) counts them: the staff, the hand, the years of drought, the sea, the flood, the locusts, the lice, the frogs and the blood. (And the scholars of tafsir count them in ways close to this.)
 
 {{17:102|[Moses] said, "You have already known that none has sent down these [signs] except the Lord of the heavens and the earth as evidence, and indeed I think, O Pharaoh, that you are destroyed}}.
 
@@ -302,7 +302,7 @@ In the next episode, we begin Surah An-Nahl. A surah named after a tiny insect. 
 <summary>Sources</summary>
 
 - Most quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- The hadith of Ibn Mas'ud on the question about the soul (al-Bukhari), and the explanation of where it was revealed: Tafsir Ibn Kathir.
+- The hadith of Ibn Mas'ud on the question about the soul (al-Bukhari), the explanation of where it was revealed, and Ibn 'Abbas's count of the nine signs: Tafsir Ibn Kathir.
 - The aim of the surah and its link with An-Nahl: al-Biqa'i, Nazm al-Durar.
 
 </details>

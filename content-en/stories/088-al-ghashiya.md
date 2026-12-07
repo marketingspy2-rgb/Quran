@@ -22,7 +22,7 @@ Then the surah divides people into two kinds of faces. Pay attention to the desc
 
 *Khashi'ah*, "humbled": Ibn 'Uthaymeen says, "that is, abased." And *'amilah nasibah*, "working [hard] and exhausted," means they labor and wear themselves out. *Nasab* is exhaustion. Ibn 'Uthaymeen explains it: "doing work that brings *nasab*, which is exhaustion."
 
-And al-Sa'di mentions a second possibility: that it means people who in this world were "people of acts of worship and work," but without faith, so that their work became, "on the Day of Resurrection, scattered dust." He says this meaning is true in itself, but "the context of the words does not point to it," and that the correct view is that this exhaustion happens on the Day of Resurrection. And Ibn Kathir reports a story: that 'Umar ibn al-Khattab passed by a monk in his monastery, and began looking at him and weeping. They asked him why. He said: "I remembered the words of Allah, the Mighty and Majestic, in His Book: {{88:3-4|Working [hard] and exhausted. They will [enter to] burn in an intensely hot Fire}}." In other words, he wore himself out his whole life, on the wrong road.
+And al-Sa'di mentions a second possibility: that it means people who in this world were "people of acts of worship and work," but without faith, so that their work became, "on the Day of Resurrection, scattered dust." He says this meaning is true in itself, but "the context of the words does not point to it," and that the correct view is that this exhaustion happens on the Day of Resurrection. And Ibn Kathir reports a story that is narrated about 'Umar ibn al-Khattab (may Allah be pleased with him): that he passed by a monk in his monastery, and began looking at him and weeping. They asked him why. He said: "I remembered the words of Allah, the Mighty and Majestic, in His Book: {{88:3-4|Working [hard] and exhausted. They will [enter to] burn in an intensely hot Fire}}." In other words, he wore himself out his whole life, on the wrong road.
 
 {{88:4-7|They will [enter to] burn in an intensely hot Fire. They will be given drink from a boiling spring. For them there will be no food except from a poisonous, thorny plant. Which neither nourishes nor avails against hunger}}.
 
@@ -86,6 +86,6 @@ But first: the toil you're in right now, on the Day of Resurrection will you say
 - The possibility of "people of acts of worship and work" and that "the context of the words does not point to it," the two benefits of food, "what it sent ahead in this world," "stored up and multiplied," "in its place and its dwellings," "a word of idle talk and falsehood," the explanation of the couches, cushions and carpets, the earth spread flat and "does not contradict its being a sphere," and "there is no blame on you after that": al-Sa'di.
 - The story of 'Umar and the monk, the description of the camels, "alerted the Bedouin," and the words of Shurayh: Ibn Kathir.
 - The Prophet ﷺ reciting "Exalt the name" and "Al-Ghashiyah" at the two Eids and at Friday prayer: Sahih Muslim (878).
-- The story of 'Umar and the monk: reported by Ibn Kathir with his chain from Abu 'Imran al-Jawni.
+- The story of 'Umar and the monk: reported by Ibn Kathir with his chain from Abu 'Imran al-Jawni, and its chain is broken; al-Hakim said: Abu 'Imran did not live in the time of 'Umar.
 
 </details>
