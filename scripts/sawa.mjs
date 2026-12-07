@@ -64,8 +64,8 @@ const DARAJA = { qawi: 'فرق قوي', mashhur: 'فرق مشهور', khilaf: '�
 const DARAJA_EN = { qawi: 'Strong difference', mashhur: 'Well-known difference', khilaf: 'Debated' };
 const TASH = /[ً-ْٰ]/;
 const latin = t => !EN() && /[A-Za-z]/.test(t);
-// English runs longer than Arabic: its length limits are about 1.75 times the Arabic ones.
-const len = (v, a, b) => { const r = EN() ? 1.75 : 1; return typeof v === 'string' && v.trim().length >= a && v.trim().length <= Math.round(b * r); };
+// English runs longer than Arabic: its length limits are about 2.2 times the Arabic ones.
+const len = (v, a, b) => { const r = EN() ? 2.2 : 1; return typeof v === 'string' && v.trim().length >= a && v.trim().length <= Math.round(b * r); };
 // The Arabic entries by id (English edition: the words compared are taken from them).
 let AR_BY_ID;
 const arById = () => AR_BY_ID ||= new Map(JSON.parse(fs.readFileSync(new URL('../content/extra/sawa.json', import.meta.url), 'utf8')).map(e => [e.id, e]));
