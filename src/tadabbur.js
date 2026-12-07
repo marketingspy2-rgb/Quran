@@ -138,7 +138,7 @@ function head(title, on) {
   return `<header class="top"><div><p class="hello">آية كل يوم، سنة كاملة</p><h1 class="h-title">${title}</h1></div>
     <a class="streak${sk ? '' : ' off'}" href="#tadabbur/me" aria-label="سلسلتك">${I.flame}${sk ? daysWord(sk) : 'ابدأ اليوم'}</a></header>${nav(on)}`;
 }
-const draftNote = '<p class="draft-note">التدبّرات مسودة، ولسه ما راجعها مختص شرعي. نص الآيات من المصحف، والمعاني من التفسير الميسر وتفسير السعدي.</p>';
+const draftNote = '<p class="draft-note">راجع التدبّرات عبدالله. نص الآيات من المصحف، والمعاني من التفسير الميسر وتفسير السعدي.</p>';
 
 // ---------- today ----------
 function weekStrip() {
@@ -297,7 +297,7 @@ function drawDay(d, e, mood) {
     <div class="td-acts"><button class="btn ghost" type="button" id="tdShare">${I.share}شارك الآية</button></div>
     <p class="toast-inline" id="tdMsg" aria-live="polite"></p>
     <nav class="td-pn" aria-label="اليوم السابق والتالي">${prev ? `<a href="#tadabbur/d/${prev.n}"><span>اليوم اللي قبل</span><b>${esc(prev.t)}</b></a>` : '<span></span>'}${next ? `<a href="#tadabbur/d/${next.n}" class="n"><span>اليوم اللي بعد</span><b>${esc(next.t)}</b></a>` : '<span></span>'}</nav>
-    <p class="td-src">المعنى من: ${e.src}. مسودة، لسه ما راجعها مختص شرعي.</p>`;
+    <p class="td-src">المعنى من: ${e.src}.</p>`;
 
   const full = $('tdFull');
   if (full) full.onclick = () => {

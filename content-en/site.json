@@ -66,5 +66,10 @@
   "err_net": "We couldn't send it. Check your connection and try again.",
   "privacy": "By sending, you agree to the <a href=\"#privacy\">privacy policy</a>."
  },
- "reviewed": {}
+ "reviewed": {
+  "tadabbur*": {
+   "by": "Abdullah",
+   "d": "7 December 2026"
+  }
+ }
 }
