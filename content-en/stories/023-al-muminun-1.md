@@ -88,7 +88,7 @@ Prayer is doing well in the worship of Allah, and zakah is also worship of Allah
 
 And al-Sa'di says that guarding them completely includes: "avoiding what leads to that, such as looking, touching and the like."
 
-Do you remember Surah An-Nur (The Light)? All of it is a detailed explanation of this ayah. Asking permission, lowering the gaze, and covering. All of them are ways of guarding.
+Surah An-Nur (The Light), the next one in the mushaf, is all a detailed explanation of this ayah. Asking permission, lowering the gaze, and covering. All of them are ways of guarding.
 
 {{23:7|But whoever seeks beyond that, then those are the transgressors}}.
 
@@ -106,7 +106,7 @@ If someone tells you a secret, that's a trust. If someone gives you money to kee
 
 And the promise (*'ahd*), al-Sa'di says, is "commitments and contracts." In other words, when you promise, you keep it.
 
-Do you remember Ash-Shu'ara' (The Poets)? Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb, each one of them said: {{26:107|Indeed, I am to you a trustworthy messenger}}. And the Qur'an was brought down by {{26:193|The Trustworthy Spirit}}. And the believers are attentive to their "trusts." The whole chain.
+In Surah Ash-Shu'ara' (The Poets), Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb, each one of them said: {{26:107|Indeed, I am to you a trustworthy messenger}}. And the Qur'an was brought down by {{26:193|The Trustworthy Spirit}}. And the believers are attentive to their "trusts." The whole chain.
 
 ## Carefully maintaining their prayers
 

@@ -32,7 +32,7 @@ Why start with walking? Because the way you walk gives you away. The arrogant pe
 
 And al-Sa'di says: "Calm, humble toward Allah and toward people." And he says that this "describes them with dignity, tranquility and humility toward Allah and toward His servants."
 
-And do you remember Qarun in the last juz (one of the thirty parts of the Qur'an)? {{28:79|So he came out before his people in his adornment}}. And Pharaoh {{28:4|exalted himself in the land}}. And the servants of the Most Merciful walk *hawnan*, "easily," gently. The same earth, and two completely different ways.
+And Surah Al-Qasas, in the next juz (one of the thirty parts of the Qur'an), says of Qarun: {{28:79|So he came out before his people in his adornment}}. And Pharaoh {{28:4|exalted himself in the land}}. And the servants of the Most Merciful walk *hawnan*, "easily," gently. The same earth, and two completely different ways.
 
 {{25:63|and when the ignorant address them [harshly], they say [words of] peace}}.
 
@@ -66,7 +66,7 @@ And notice the order. By day, they walk among people humbly. And by night, they 
 
 And look at something important. These people pray a great deal at night, and even so they're afraid. They didn't say: we're guaranteed Paradise. They said: O Lord, avert it from us.
 
-And do you remember Abraham (Ibrahim, peace be upon him) in Ash-Shu'ara'? {{26:82|And who I aspire that He will forgive me my sin on the Day of Recompense}}. The same spirit. A lot of good deeds, and along with them fear and hope.
+And in Surah Ash-Shu'ara', Abraham (Ibrahim, peace be upon him) says: {{26:82|And who I aspire that He will forgive me my sin on the Day of Recompense}}. The same spirit. A lot of good deeds, and along with them fear and hope.
 
 ## Neither excessive nor stingy
 

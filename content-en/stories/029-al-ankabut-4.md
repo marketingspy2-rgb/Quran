@@ -182,7 +182,7 @@ And notice: {{29:64|if only they knew}}. The same ending as the ayah of the spid
 
 {{29:65|And when they board a ship, they supplicate Allah, sincere to Him in religion. But when He delivers them to the land, at once they associate others with Him}}.
 
-The same picture we saw in Ar-Rum (The Romans). People who only remember Allah in hard times.
+The same picture is in Surah Ar-Rum (The Romans), the next one in the mushaf. People who only remember Allah in hard times.
 
 And al-Sa'di mentions: "Why did they not make their supplication sincerely for Allah in ease and hardship, in comfort and difficulty?"
 

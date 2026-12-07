@@ -108,7 +108,7 @@ And {{37:19|only one shout}}. One cry. And everyone is standing.
 
 {{37:24|And stop them; indeed, they are to be questioned}}
 
-{{37:22|Their kinds}}. The Arabic word here, *azwajahum*, usually means "their spouses"; Saheeh International renders it as "their kinds." And it isn't only wives. Al-Sa'di says: "those who are of the same kind of deeds as them; each is joined to the one who is like him in his deeds." Remember Az-Zumar? "In groups." Each person with the ones who resemble him.
+{{37:22|Their kinds}}. The Arabic word here, *azwajahum*, usually means "their spouses"; Saheeh International renders it as "their kinds." And it isn't only wives. Al-Sa'di says: "those who are of the same kind of deeds as them; each is joined to the one who is like him in his deeds." Surah Az-Zumar says they are driven "in groups." Each person with the ones who resemble him.
 
 And {{37:23|guide them to the path of Hellfire}}. The "guiding" here is bitter mockery. They weren't guided to the truth, so they are "guided" to the Fire.
 
@@ -154,7 +154,7 @@ And the result: {{37:33|sharing in the punishment}}.
 
 {{37:37|Rather, the Prophet has come with the truth and confirmed the [previous] messengers}}
 
-{{37:35|when it was said to them, "There is no deity but Allah," were arrogant}}. Remember Abu Jahl at the start of Sad? "Ask us for something other than this." The same thing. The word is one, and the refusal is one.
+{{37:35|when it was said to them, "There is no deity but Allah," were arrogant}}. At the start of the story of Surah Sad, Abu Jahl says: "Ask us for something other than this." The same thing. The word is one, and the refusal is one.
 
 {{37:38|Indeed, you [disbelievers] will be tasters of the painful punishment}}
 

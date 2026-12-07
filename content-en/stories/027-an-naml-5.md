@@ -110,7 +110,7 @@ And notice how the questions move step by step: from the far-off heavens and ear
 
 Al-Sa'di says that these unseen matters are ones "whose knowledge Allah has kept to Himself, so neither an angel brought near nor a prophet sent knows them."
 
-And remember in Luqman? The five keys of the unseen: {{31:34|Indeed, Allah [alone] has knowledge of the Hour}}. The same thing here.
+In Surah Luqman there are the five keys of the unseen: {{31:34|Indeed, Allah [alone] has knowledge of the Hour}}. The same thing here.
 
 Then comes a precise description of the state of those who deny the Hereafter, stage by stage: {{27:66|Rather, their knowledge is arrested concerning the Hereafter. Rather, they are in doubt about it. Rather, they are, concerning it, blind}}.
 
@@ -174,7 +174,7 @@ If you're in the right, put your trust in Allah. Because whoever is in the right
 
 {{27:80|Indeed, you will not make the dead hear, nor will you make the deaf hear the call when they have turned their backs retreating}}.
 
-And remember in Ar-Rum? Almost the same ayah. And in Surah Al-Qasas (The Stories): {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di himself links this ayah here to the ayah in Al-Qasas.
+In Surah Ar-Rum there is almost the same ayah. And in Surah Al-Qasas (The Stories): {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di himself links this ayah here to the ayah in Al-Qasas.
 
 ## The creature
 

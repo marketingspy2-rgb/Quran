@@ -148,7 +148,7 @@ With their own words, they testified against themselves.
 
 And al-Sa'di explains: "Evil was their rain, and evil was their punishment; because they were warned and made to fear, yet they did not stop or hold back."
 
-And remember in Al-'Ankabut? The same story, and we said that the angels passed by Abraham (Ibrahim) first. Here the story is brief, because the aim is the lesson.
+Surah Al-'Ankabut has the same story, and in it the angels pass by Abraham (Ibrahim) first. Here the story is brief, because the aim is the lesson.
 
 ## What ties the two stories together?
 

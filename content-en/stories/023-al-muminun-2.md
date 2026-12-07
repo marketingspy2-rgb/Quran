@@ -186,7 +186,7 @@ And they said: {{23:47|Should we believe two men like ourselves while their peop
 
 In other words: how can we follow two men from a people who are our slaves? Al-Sa'di says: "So how could we be followers after we were the ones followed?!"
 
-Do you remember Noah's people in Ash-Shu'ara'? {{26:111|Should we believe you while you are followed by the lowest [class of people]}}. The same arrogance.
+In Surah Ash-Shu'ara', Noah's people say: {{26:111|Should we believe you while you are followed by the lowest [class of people]}}. The same arrogance.
 
 And al-Sa'di gathers it all in a sentence you've heard before: "Their hearts resembled each other in disbelief, so their words and their deeds resembled each other."
 
@@ -226,7 +226,7 @@ Al-Sa'di says this ayah shows "that the messengers all agree on making good food
 
 The Arabic word here, *ummah*, literally means "nation" or "community"; Saheeh International renders it as "religion." "One nation." Al-Sa'di says: "Your community, O messengers, is one: agreed on one religion, and your Lord is one."
 
-Do you remember Ash-Shu'ara'? Five prophets: Noah, Hud, Salih, Lot (Lut) and Shu'ayb, all of them said to their peoples: {{26:106|Will you not fear Allah}}. Here you see why. Because they are one nation.
+In Surah Ash-Shu'ara' there are five prophets: Noah, Hud, Salih, Lot (Lut) and Shu'ayb, all of them said to their peoples: {{26:106|Will you not fear Allah}}. Here you see why. Because they are one nation.
 
 ## Each faction, in what it has, rejoicing
 

@@ -94,7 +94,7 @@ To put it another way: you, and the things you worship, can't lead anyone astray
 
 Al-Sa'di says the point is "to show their helplessness, and the helplessness of their gods, to lead anyone astray." And he adds: "So do not hope to lead astray the chosen servants of Allah."
 
-Remember Iblees in Surah Sad? He said: {{38:83|Except, among them, Your chosen servants}}. In other words, even Iblees admitted he had no power over them. And here it's the same thing said about the polytheists and their gods.
+In Surah Sad, Iblees said: {{38:83|Except, among them, Your chosen servants}}. In other words, even Iblees admitted he had no power over them. And here it's the same thing said about the polytheists and their gods.
 
 ## The angels speak
 

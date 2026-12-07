@@ -110,7 +110,7 @@ It didn't say: leave them, or cut them off, or treat them harshly. It said: don'
 
 And al-Sa'di says: "So be dutiful to your parents, and put obeying them first, except over obeying Allah and His Messenger; for that comes before everything."
 
-And do you remember the same meaning in Luqman? The same ban on obeying them in shirk, and it added: {{31:15|but accompany them in [this] world with appropriate kindness}}. The same test, repeated in two surahs close to each other: Al-'Ankabut and Luqman.
+Surah Luqman has the same meaning: the same ban on obeying them in shirk, and it added: {{31:15|but accompany them in [this] world with appropriate kindness}}. The same test, repeated in two surahs close to each other: Al-'Ankabut and Luqman.
 
 ## Faith as far as it pays
 
