@@ -11,7 +11,7 @@
   "era": "A long time after Moses, and before his son Solomon",
   "people": "The Children of Israel",
   "places": ["quds"],
-  "placeNote": "The Qur'an doesn't name a land for David; we placed him in Jerusalem (Bayt al-Maqdis) following the scholars of tafsir: al-Sa'di says in his tafsir of Surah Al-Anbiya' that the seat of his son Solomon was the land of the Levant (al-Sham).",
+  "placeNote": "The Qur'an doesn't name a land for David; we placed him in Jerusalem (Bayt al-Maqdis), taking a cue from al-Sa'di's statement in his tafsir of Surah Al-Anbiya' that the seat of his son Solomon was the land of the Levant (al-Sham), and this is an inference from the words of the scholars of tafsir, not a text.",
   "forms": ["داوود"],
   "related": [
     {"id": "sulayman", "why": "His son and the heir of his knowledge and his kingship; the Qur'an mentions the two of them together in most places, and Solomon's story carries on from here"},
@@ -24,7 +24,7 @@
     {"s": 2, "a": "246-252", "w": "main", "angle": "Al-Baqarah tells the beginning: how David came out of a small, patient army and killed Goliath. It comes in the middle of ayahs commanding fighting in the way of Allah, so it takes from the story the lesson of standing firm, and that Allah gives His sovereignty to whom He wills."},
     {"s": 4, "a": "163", "w": "mention", "angle": "An-Nisa' counts the prophets who received revelation before our Prophet, and gives David a sentence of his own about his book, the Zabur (the Psalms), so that the People of the Scripture know that revelation to Muhammad is nothing new."},
     {"s": 5, "a": "78", "w": "mention", "angle": "Al-Ma'idah holds the Children of Israel to account, and mentions that the curse on their disbelievers came on the tongue of two prophets from among them: David at the start and Jesus at the end. In other words, misguidance among them is old and ongoing."},
-    {"s": 6, "a": "84", "w": "mention", "angle": "Al-An'am lists the descendants of guidance from Noah and Abraham, and David is the first name on the list, and a few ayahs later comes the command to our Prophet to follow their guidance."},
+    {"s": 6, "a": "84", "w": "mention", "angle": "Al-An'am lists the descendants of guidance from Noah and Abraham, and David is the first name after the words \"and among his descendants,\" and a few ayahs later comes the command to our Prophet to follow their guidance."},
     {"s": 17, "a": "55", "w": "mention", "angle": "Al-Isra' speaks about some prophets being favored over others, and singles David out with the Zabur. And the surah is in any case tied to the Children of Israel and to al-Masjid al-Aqsa."},
     {"s": 21, "a": "78-80", "w": "scene", "angle": "Al-Anbiya' presents the prophets one after another, each with the favor he was given, so it takes from David the picture of the judge beside his son Solomon in the case of the field, and with it the mountains, the birds, and the craft of coats of mail."},
     {"s": 21, "a": "105", "w": "mention", "angle": "At the end of Al-Anbiya' there is a promise written in the Zabur that the earth will be inherited by the righteous servants, and according to Ibn 'Abbas and others, the Zabur here is David's book."},
@@ -41,19 +41,7 @@
     {"title": "The same sentence about the Zabur", "refs": ["4:163|وآتينا داوود زبورا", "17:55|وآتينا داوود زبورا"], "note": "The very same sentence, letter for letter, in two surahs. In An-Nisa' it comes after the list of the prophets who received revelation, and in Al-Isra' it comes after the mention of some prophets being made to exceed others. Ibn Kathir says at the place in Al-Isra' that it is a pointer to his virtue and honor."},
     {"title": "Awwab: the father and the son", "refs": ["38:17|إنه أواب", "38:30|نعم العبد إنه أواب", "38:19|كل له أواب"], "note": "The word repeats in Sad: David is awwab (one who turns back often), the mountains and the birds are awwab, and Solomon is awwab. Al-Sa'di explains it as turning back to Allah in all matters. The description with which Allah praised the father is the very one with which He praised the son."}
   ],
-  "sensitive": [
-    "The story of the two adversaries (Sad 21 to 25): we did not tell the Isra'iliyyat narration, nor hint at its content. We confined ourselves to Ibn Kathir's statement that most of it is taken from the Isra'iliyyat, and al-Sa'di's statement that Allah did not mention what came from David because there is no need to. For review: is this much enough?",
-    "Ibn 'Ashur, in his tafsir of Sad 21 to 24, mentions a softened version of that narration and builds his explanation of the trial (fitnah) on it. We left all of these words of his out, and quoted from him only his statement that what is in the books of the Jews is false errors that contradict the station of prophethood, and that what happened deserves reproach and does not call for punishment. For review: is this excerpting faithful?",
-    "Did David judge before hearing the second adversary? We quoted al-Biqa'i's view that he hastened, and opposite it al-Sa'di's view that he did not need the other man's words, and Ibn al-'Arabi's view, in al-Qurtubi, that this is not possible for the prophets. We did not prefer one. For review.",
-    "The word na'jah (ewe) in the ayah: we explained it by its apparent meaning (a female sheep) and did not mention the view of those who took it as a figure of speech, even though al-Sa'di explained it as the wife in the dispute of the two men. For review.",
-    "Al-Sa'di used the words 'sin' and 'fault' about David (peace be upon him); we quoted his phrase word for word between quotation marks and added nothing of our own.",
-    "The name of the prophet in Al-Baqarah 246: the Qur'an does not name him. We mentioned that Ibn Kathir reported from Mujahid that he was Samuel (Shamwil), without asserting it.",
-    "The number of those who crossed the river: we took it only from the hadith of al-Bara' in Sahih al-Bukhari, and left out al-Suddi's figures for the size of the army.",
-    "How David killed Goliath: we left out the details because Ibn Kathir attributed them to the Isra'iliyyat. And we did not mention David's age or the length of his reign.",
-    "Making iron soft: we quoted both views (something that broke the normal course of things, according to al-Hasan and Qatadah in Ibn Kathir, or through means Allah taught him, which al-Sa'di considered more likely) without preferring one.",
-    "The details of the judgement of David and Solomon about the field are taken from the report of Ibn Mas'ud in Ibn Kathir and from al-Sa'di's explanation, and are not in the text of the ayah.",
-    "The hadith numbers of al-Bukhari and Muslim in the sources follow the well-known numbering (al-Bukhari as numbered in Fath al-Bari, and Muslim as numbered by Muhammad Fu'ad 'Abd al-Baqi)."
-  ],
+  "sensitive": ["Did David judge before hearing the second adversary? We quoted al-Biqa'i's view that he hastened, and opposite it al-Sa'di's view that he did not need the other man's words, and Ibn al-'Arabi's view, in al-Qurtubi, that this is not possible for the prophets. We did not prefer one. For review."],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-Baqarah 246 to 252, Al-Ma'idah 78, Al-Anbiya' 78 to 80, An-Naml 15 and 16, Saba' 10 to 13, Sad 17 to 26",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-Baqarah 246 to 251, Al-Ma'idah 78 and 79, Al-Isra' 55, Al-Anbiya' 78, 79 and 105, An-Naml 16, Saba' 10 to 13, Sad 17 to 26",
@@ -106,7 +94,7 @@ And the prophet didn't stop at convincing them with words. He gave them a sign t
 
 And here there's a link with the story of Moses and Aaron (Harun) in this section: the people who wore their prophet out in the desert, their children, long years later, were still attached to a remnant of his traces, and found reassurance when they saw it.
 
-And look at how the ayah ends: [[2:248|if you are believers]]. The sign is clear, but only a heart ready to believe benefits from it. Al-Sa'di says that after it they submitted and complied.
+And look at how the ayah ends: [[2:248|if you are believers]]. The sign is clear, but only a heart ready to believe benefits from it. And al-Sa'di says that after it the king took his place among them, his kingship became settled, and they prepared to fight their enemy.
 
 Now they had a king Allah had chosen, a sign from the sky, and an army about to move. But remember the word "few." Saul knew that those with him weren't all of one heart, and that the enthusiasm of the gatherings had to be weighed before they reached the enemy. And the scale was going to be something very simple: a river.
 
@@ -356,7 +344,7 @@ And the Qur'an commented on the case with two sentences, and you have to read th
 
 [[21:79|And We gave understanding of the case to Solomon]]
 
-It didn't say "Solomon understood it." It said *fahhamnaha*, **We gave understanding** of it. Understanding is a gift, and Allah gave it to the boy in this case. And straight away, before your mind wanders off anywhere: [[21:79|and to each of them We gave judgement and knowledge]]. The father and the son, both of them. Al-Sa'di guards the meaning: "And that does not show that Allah did not give David understanding in other cases." And Ibn Kathir reports a lovely remark from al-Hasan al-Basri: "So Allah praised Solomon and did not blame David." And al-Sa'di draws from it a principle for every judge and everyone who works out a ruling by his own reasoning: the one who rules may be right and may be wrong, "and he is not to blame if he errs after doing his utmost."
+It didn't say "Solomon understood it." It said *fahhamnaha*, **We gave understanding** of it. Understanding is a gift, and Allah gave it to the boy in this case. And straight away, before your mind wanders off anywhere: [[21:79|and to each of them We gave judgement and knowledge]]. The father and the son, both of them. Al-Sa'di guards the meaning: "And that does not show that Allah did not give David understanding in other cases." And Ibn Kathir reports a lovely remark from al-Hasan al-Basri: "So Allah praised Solomon and did not blame David." And al-Sa'di draws from it a principle for every judge and everyone who works out a ruling by his own reasoning: the one who rules may be right and may be wrong, and he is not to blame if he errs after doing his utmost.
 
 And the close of the first ayah carries awe: [[21:78|and We were witness to their judgement]]. This court session, with a shepherd and a farmer in it, had Allah as its witness.
 

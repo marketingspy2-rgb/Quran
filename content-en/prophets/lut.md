@@ -50,24 +50,13 @@
     {"title": "His wife: the same exception in three forms", "refs": ["7:83|إلا امرأته كانت من الغابرين", "27:57|إلا امرأته قدرناها من الغابرين", "26:171|إلا عجوزا في الغابرين"], "note": "Once a report about her state, once a plain statement that her staying behind with those destroyed was by Allah's decree, and once she isn't even called his wife. In Al-Qamar she isn't mentioned at all, and Ibn 'Ashur says this points out that whoever doesn't believe in the messenger isn't counted among his family."},
     {"title": "The punishment itself, under different names", "refs": ["11:82|حجارة من سجيل منضود", "51:33|حجارة من طين", "54:34|حاصبا", "26:173|وأمطرنا عليهم مطرا", "29:34|رجزا من السماء"], "note": "Al-A'raf, Ash-Shu'ara' and An-Naml sum it up with the word rain; Hud, Al-Hijr and Adh-Dhariyat explain the rain as stones; Al-Qamar calls it the wind that pelts with pebbles; and Al-'Ankabut calls it a punishment (rijz) from the sky. Each surah gives you one angle on the same morning."}
   ],
-  "sensitive": [
-    "The meaning of 'these are my daughters': we passed on the view of Mujahid, Ibn Jurayj, Ibn Kathir, Ibn 'Ashur and al-Qurtubi that he was directing them to marriage, and that what is meant is the women of his people, because a prophet is like a father to his nation; Ibn 'Ashur preferred it, saying 'and this is the best of the readings.' We mentioned the second view, that he meant his own daughters, with al-Sa'di's explanation of it. Ibn 'Ashur mentioned other legal possibilities in the law of Lot that we deliberately left out. Needs review.",
-    "Lot's (peace be upon him) words to his people in Hud 80 (his wish for power or a strong support) together with the hadith of the two Sahihs: we explained it only in the words of al-Sa'di, al-Tabari and al-Qurtubi (he wished for a clan to protect him, as far as outward means go, while he was in fact taking refuge with Allah), and we added no explanation of our own for the meaning of the Prophet ﷺ asking mercy for him. The wording is to be reviewed.",
-    "We quoted from al-Baghawi his words 'Abu Hurayrah said: After him, Allah sent no prophet except with the protection of his clan.' In al-Baghawi it is mawquf (stopping at the Companion), and it came as marfu' (attributed to the Prophet) in al-Tirmidhi, as Ibn Kathir and al-Qurtubi mentioned, and it is not in the two Sahihs with this addition. To be considered whether it stays.",
-    "The betrayal of Lot's wife: we kept to the text of Ibn Kathir and al-Sa'di that it was a betrayal in religion, not in the marriage bed, and we quoted the report from Ibn 'Abbas, from Ibn Kathir's tafsir, that she used to point her people to his guests.",
-    "Did his wife leave with them and then turn to look, or did she stay in the town? Ibn Kathir mentioned both views and said 'the more apparent is that she did not leave the town,' so we took his preference and pointed out the disagreement without narrating the details.",
-    "The order of the night's events between Hud and Al-Hijr: we relied on the view of Ibn Kathir and Ibn 'Ashur that what actually happened follows Hud's order and that the 'and' does not convey order, and we added al-Biqa'i's explanation of why Al-Hijr puts the angels' words first. Linking that to Quraysh's demand, at the start of Al-Hijr, that the angels come down is taken from the words of al-Biqa'i and Ibn 'Ashur, and the wording is our own.",
-    "The name of the towns (Sodom and those around it) and their location by the lake: we mentioned it once, attributed to the scholars of tafsir and not as Qur'anic text, and we left out the numbers of the towns and of their inhabitants, the names of the daughters and of the wife, and the lifting of the towns up to the sky, because these are reports we cannot be certain of.",
-    "For the tafsir of 'We obliterated their eyes' we were content with Ibn 'Ashur's words, and we left out the report of Gabriel striking them with his wing.",
-    "Describing the immoral act: we kept to the Qur'an's words, and quoted from al-Sa'di and Ibn 'Ashur only the general sentences, leaving out al-Sa'di's detailed phrases."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: Al-A'raf 80 to 84, Hud 69 to 83, Al-Hijr 57 to 77, Al-Anbiya' 74 and 75, At-Tahrim 10",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-A'raf 83, Hud 78 to 82, Al-Hijr 65 to 76, Al-Anbiya' 71, Al-'Ankabut 26 and 29, As-Saffat 137, Al-Qamar 34, At-Tahrim 10, At-Tawbah 70",
     "Ibn 'Ashur, al-Tahrir wa al-Tanwir: Al-A'raf 80 to 83, At-Tawbah 70, Hud 69 and 77 to 83 and 89, Al-Hijr 51 to 77, Al-Anbiya' 74, Ash-Shu'ara' 105 and 160 to 171, An-Naml 54 and 55, Al-'Ankabut 26 to 35, As-Saffat 137, Al-Qamar 33 to 37, Al-Furqan 40",
     "Al-Biqa'i, Nazm al-Durar: Hud 69 and 77, Al-Hijr 61 and 67, An-Naml 54, Al-'Ankabut 28 and 33, Al-Qamar 33",
     "Al-Tabari, Jami' al-Bayan: Hud 80",
-    "Al-Baghawi, Ma'alim al-Tanzil: Hud 80",
     "Al-Qurtubi, al-Jami' li-Ahkam al-Qur'an: Hud 77 to 80, Al-Hijr 67 to 71",
     "Sahih al-Bukhari, hadith no. 3387 and 4694; Sahih Muslim, hadith no. 151"
   ]
@@ -230,7 +219,7 @@ Al-Hijr comes in through a third door:
 
 [[15:61-62]]
 
-[[15:62|Indeed, you are people unknown]]. Al-Sa'di explains it: "I don't know you, and I don't know who you are." And if you go back to Abraham's scene, you'll find almost the same word, when he saw their hands not reaching for the food: [[11:70|he distrusted them]] (the Arabic *nakirahum* comes from the same root as *munkarun*, "unknown"). Both prophets found them strange. Angels in human form, and neither the Friend of Allah nor his nephew recognized them until they spoke.
+[[15:62|Indeed, you are people unknown]]. Al-Sa'di explains it: "I don't know you, and I don't know who you are." And if you go back to Abraham's scene, you'll find almost the same word, when he saw their hands not reaching for the food: [[11:70|he distrusted them]] (the Arabic *nakirahum* comes from the same root as *munkarun*, "unknown"). Both prophets found them strange. Angels in human form, and neither the Friend of Allah nor Lot recognized them until they spoke.
 
 And here's a quiet lesson that doesn't need much comment: the prophets don't know the unseen, except what their Lord teaches them. Lot was carrying the worry of his guests and was distressed for them, while relief was standing right beside him and he didn't know it.
 
@@ -250,11 +239,11 @@ The guests are inside, and Lot is distressed and doesn't know who they are. And 
 
 Lot went out to them. And the first words he said were: [[11:78|O my people]]. At the worst moment, with them coming for his guests, he called out to them by their tie to him. Ibn 'Ashur says: "Opening the words with a call, and with their being his people, is to soften their hearts toward him."
 
-Then comes the sentence we have to stop at calmly: [[11:78|these are my daughters; they are purer for you]]. What did he mean, peace be upon him? The scholars of tafsir agree that he was pointing them to what is lawful, to marriage. Ibn Kathir passes on from Ibn Jurayj: "He told them to marry the women, and he did not offer them anything unlawful." And al-Qurtubi says on the ayah in Al-Hijr: "Meaning: so marry them, and do not incline toward what is forbidden."
+Then comes the sentence we have to stop at calmly: [[11:78|these are my daughters; they are purer for you]]. What did he mean, peace be upon him? Most of the scholars of tafsir hold that he was pointing them to what is lawful, to marriage. Ibn Kathir passes on from Ibn Jurayj: "He told them to marry the women, and he did not offer them anything unlawful." And al-Qurtubi says on the ayah in Al-Hijr: "Meaning: so marry them, and do not incline toward what is forbidden."
 
 And who were the daughters? There are two views. The first is that they were the women of his people. Ibn Kathir says: "He was guiding them to their own women, for a prophet is to his nation like a father." And he passes on from Mujahid: "They were not his daughters, but they were from his nation, and every prophet is the father of his nation." Ibn 'Ashur prefers this view, and says the meaning is: "These women, so marry them. And this is the best of the readings." And this is the same as his earlier words to them in Ash-Shu'ara', when he told them they were leaving what their Lord had created for them as mates. The same call, only now at the door.
 
-The second view is that he meant his own daughters, to give them to them in marriage. Ibn 'Ashur mentions it and says it is reported from Qatadah. And al-Sa'di, when he came to this meaning, said: "And because he knew that his daughters were out of their reach and that they had no right to them; and the greatest aim was to fend off this enormous immorality."
+The second view is that he meant his own daughters, to give them to them in marriage. Ibn 'Ashur mentions it and says it is reported from Qatadah. And al-Sa'di sees that he offered them the way Solomon (peace be upon him) offered to cut the child in two, to bring the truth out, and said: "And because he knew that his daughters were out of their reach and that they had no right to them; and the greatest aim was to fend off this enormous immorality."
 
 Then he spoke to them through two doors: [[11:78|So fear Allah and do not disgrace me concerning my guests]]. Al-Sa'di says: "Either you have regard for the fear of Allah, or you have regard for me in the matter of my guests." If you don't fear Allah, then at least be ashamed before me. When a guest is humiliated in your house, the disgrace falls on you. And in Al-Hijr he added a word: [[15:68]].
 
@@ -270,7 +259,7 @@ Here every way out was used up. He had said everything there was to say. And her
 
 Remember the being a stranger we told you to keep hold of? This is it. A man standing at his door alone, with no tribe behind him, no brothers and no cousins, wishing he had men to stand with him.
 
-The Prophet ﷺ mentioned these words. He said: "May Allah have mercy on Lot; he used to {{11:80|take refuge in a strong support}}." It is agreed upon (reported by both al-Bukhari and Muslim). And al-Sa'di explains Lot's words in a way that agrees with the hadith: he says Lot meant a tribe to protect him, and then says: "And this is in terms of the means that can be perceived; otherwise, he was taking refuge in the strongest of supports, Allah, whose power no one can withstand." In other words, Lot was speaking of the means the eye can see, while in reality he was leaning on a support stronger than any other. And al-Baghawi passes on here: "Abu Hurayrah said: After him, Allah sent no prophet except with the protection of his clan."
+The Prophet ﷺ mentioned these words. He said: "May Allah have mercy on Lot; he used to {{11:80|take refuge in a strong support}}." It is agreed upon (reported by both al-Bukhari and Muslim). And al-Sa'di explains Lot's words in a way that agrees with the hadith: he says Lot meant a tribe to protect him, and then says: "And this is in terms of the means that can be perceived; otherwise, he was taking refuge in the strongest of supports, Allah, whose power no one can withstand." In other words, Lot was speaking of the means the eye can see, while in reality he was leaning on a support stronger than any other.
 
 And he had barely finished his words when the answer came to him, from inside his own house:
 
@@ -382,7 +371,7 @@ The town fell silent that morning. And usually what is gone is forgotten. But li
 
 [[37:133-138]]
 
-See where the story went. Five ayahs, four of which you've already met: a messenger, a rescue, an old woman, and destruction. Then suddenly the speech turns to you, the listener: [[37:137|And indeed, you pass by them in the morning]] [[37:138|And at night]]. Ibn 'Ashur says: "The address is to Quraysh, for whose admonition these stories were brought." Quraysh were traders, their caravans went back and forth to the Levant, and their route passed by there. Ibn Kathir says of the place: "Travelers pass by it night and day."
+See where the story went. Six ayahs, four of which you've already met: a messenger, a rescue, an old woman, and destruction. Then suddenly the speech turns to you, the listener: [[37:137|And indeed, you pass by them in the morning]] [[37:138|And at night]]. Ibn 'Ashur says: "The address is to Quraysh, for whose admonition these stories were brought." Quraysh were traders, their caravans went back and forth to the Levant, and their route passed by there. Ibn Kathir says of the place: "Travelers pass by it night and day."
 
 So for them the story wasn't a tale out of a book. It was something they passed by on their camels. Once in the morning and once at night. And then the question: [[37:138|Then will you not use reason]].
 
