@@ -52,7 +52,7 @@ How do you apply it? Think about your own life. Maybe you have a friend who alwa
 
 {{80:11-12|No! Indeed, these verses are a reminder So whoever wills may remember it}}.
 
-*Kalla*, "No!": Ibn 'Uthaymeen says, "a particle of deterrence and rebuke, meaning: do not do the like of what you did." And "indeed, these verses are a reminder" means these ayahs are a reminder. And {{80:12|So whoever wills may remember it}}. Remember At-Takwir? {{81:28|For whoever wills among you to take a right course}}. The same idea: the Qur'an is there, and whoever wants it, takes it.
+*Kalla*, "No!": Ibn 'Uthaymeen says, "a particle of deterrence and rebuke, meaning: do not do the like of what you did." And "indeed, these verses are a reminder" means these ayahs are a reminder. And {{80:12|So whoever wills may remember it}}. At the end of At-Takwir, the very next surah, comes the same idea: {{81:28|For whoever wills among you to take a right course}}. In other words, the Qur'an is there, and whoever wants it, takes it.
 
 {{80:13-16|[It is recorded] in honored sheets Exalted and purified [Carried] by the hands of messenger-angels Noble and dutiful}}.
 

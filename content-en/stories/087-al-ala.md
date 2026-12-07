@@ -34,11 +34,11 @@ This is a promise to the Prophet. Ibn 'Uthaymeen says that the Prophet "used to.
 
 {{87:8|And We will ease you toward ease}}.
 
-Remember Al-Layl (The Night)? {{92:7|We will ease him toward ease}}. The same words. And al-Sa'di says that Allah eases His Prophet "toward ease in all his affairs, and makes His law and His religion easy."
+The same words come in Surah Al-Layl (The Night): {{92:7|We will ease him toward ease}}. And al-Sa'di says that Allah eases His Prophet "toward ease in all his affairs, and makes His law and His religion easy."
 
 {{87:9|So remind, if the reminder should benefit}}.
 
-And here is the same command you heard at the end of Al-Ghashiyah: remind. But here there's a condition: "if [it] should benefit." Ibn Kathir says: "That is: remind where the reminder benefits. And from this is taken the etiquette of spreading knowledge: one does not place it with those who are not fit for it." And he mentions the saying of 'Ali: "Speak to people of what they know."
+And here is a command repeated in the next surah, Al-Ghashiyah: {{88:21|So remind, [O Muhammad]; you are only a reminder}}. But here there's a condition: "if [it] should benefit." Ibn Kathir says: "That is: remind where the reminder benefits. And from this is taken the etiquette of spreading knowledge: one does not place it with those who are not fit for it." And he mentions the saying of 'Ali: "Speak to people of what they know."
 
 How do you put this into practice? When you want to advise someone, choose the time and the way. Not while they're angry, and not in front of people where it embarrasses them. And al-Sa'di says that if the reminding "increases evil or decreases good, the reminder is not something you are commanded to do." And Ibn 'Uthaymeen mentions that there is a second view: remind in every case, whether it benefits or not.
 
@@ -48,7 +48,7 @@ The one who benefits from the reminder is the one who fears. And {{87:13|neither
 
 {{87:14-15|He has certainly succeeded who purifies himself. And mentions the name of his Lord and prays}}.
 
-Remember Ash-Shams (The Sun)? {{91:9|He has succeeded who purifies it}}. The same opening: *qad aflaha*, "has succeeded." There you learned that success belongs to the one who purifies his soul. And here you learn how: he purifies himself, remembers Allah, and prays.
+Surah Ash-Shams (The Sun) has the same opening: {{91:9|He has succeeded who purifies it}}, *qad aflaha*, "has succeeded." There you learn that success belongs to the one who purifies his soul. And here you learn how: he purifies himself, remembers Allah, and prays.
 
 Ibn 'Uthaymeen says that *tazakka*, "purifies himself," means "one who purified his outward and his inward." And al-Sa'di says {{87:15|and mentions the name of his Lord}} means "he took on the remembrance of Allah as his quality, and his heart was dyed with it," and he says of prayer: "which is the scale of faith." And there is a view, which Ibn 'Ashur mentions from Ibn 'Umar and Ibn 'Abbas, that these two ayahs are about *zakat al-fitr* (the charity given at the end of Ramadan) and the Eid prayer. Al-Sa'di says this is "included in the wording," but "it is not the only meaning."
 
@@ -68,7 +68,7 @@ These words are nothing new. Al-Muyassar says: "among the things whose meaning i
 
 And before we say goodbye to the surah, go back to its beginning and compare it with its end. It began with "the Most High": Allah, above everything. And it ended with "the former scriptures," the oldest message. As if the surah is telling you: this truth is lofty, and it is ancient. From Abraham (Ibrahim) to Moses (Musa) to Muhammad, the same words: purify yourself, remember your Lord, pray, and don't sell what lasts for what passes away.
 
-In al-Bukhari and Muslim, Mu'adh used to lead people in prayer and make it very long, so the Prophet ﷺ said to him: "Why did you not pray with {{87:1|Exalt the name of your Lord}}, {{91:1|By the sun and its brightness}}, and {{92:1|By the night when it covers}}?" The three surahs you've just read. As if they were one set.
+In al-Bukhari and Muslim, Mu'adh used to lead people in prayer and make it very long, so the Prophet ﷺ said to him: "Why did you not pray with {{87:1|Exalt the name of your Lord}}, {{91:1|By the sun and its brightness}}, and {{92:1|By the night when it covers}}?" Three surahs from the end of the Qur'an: Al-A'la, Ash-Shams and Al-Layl. As if they were one set.
 
 The surah we'll read after this one is At-Tariq (The Night Comer). Al-Biqa'i says that At-Tariq stated this meaning "in brief," and Al-A'la "explained it... in detail." In other words, you've read the details first. And now you're going back to the root, to a star that comes knocking in the night.
 

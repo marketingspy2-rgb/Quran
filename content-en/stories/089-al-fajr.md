@@ -58,7 +58,7 @@ Al-Sa'di says that man "thinks that Allah's honoring him in this world and bless
 
 *Kalla*, "No!", means: no, it isn't like that. Al-Muyassar says: "The matter is not as this man thinks; rather, honor is in obeying Allah, and humiliation is in disobeying Him." And then He turned the question back on them. You're asking: has Allah honored me or not? Well, have you honored the orphan?
 
-Remember the orphan and the needy person in Al-Balad? There they were the difficult pass he never climbed. And here they come back, this time as evidence against him.
+The orphan and the needy person have a big place in the next surah, Al-Balad: there, feeding them is the "difficult pass" that man never broke through. And here they come, this time as evidence against him.
 
 *La tahaddun*, "you do not encourage one another," means you don't urge each other on. In other words, it's not only that you don't feed them; you don't even tell anyone else to feed them.
 

@@ -36,11 +36,11 @@ And on the Day of Resurrection, in the middle of everything, Allah asks her, her
 
 Why ask her, and not her father? Al-Sa'di says: "It is well known that she has no sin, but in this there is rebuke and reproach for those who killed her." And Ibn Kathir says a sentence that stops you in your tracks: "If the one who was wronged is questioned, then what should the wrongdoer expect?!"
 
-This girl had no voice in this world, and nobody stood up for her. On that Day, the whole universe stops to hear her story. Remember Al-Infitar? {{82:19|a soul will not possess for another soul [power to do] a thing}}. She had no power over anything, not even for herself. But Allah didn't forget her.
+This girl had no voice in this world, and nobody stood up for her. On that Day, the whole universe stops to hear her story. The next surah, Al-Infitar, describes that Day: {{82:19|a soul will not possess for another soul [power to do] a thing}}. She had no power over anything, not even for herself. But Allah didn't forget her.
 
 {{81:10-13|And when the pages are made public And when the sky is stripped away And when Hellfire is set ablaze And when Paradise is brought near}}.
 
-"The pages are made public": the records you saw in Al-Mutaffifin (Those Who Give Short Measure) and Al-Infitar are opened up. *Kushitat*, "is stripped away," means it is lifted off. And *uzlifat*, "is brought near," means it is brought close. Al-Sa'di says: "brought close for the God-conscious."
+"The pages are made public": the records of deeds, which Al-Mutaffifin (Those Who Give Short Measure) and Al-Infitar speak about, are opened up. *Kushitat*, "is stripped away," means it is lifted off. And *uzlifat*, "is brought near," means it is brought close. Al-Sa'di says: "brought close for the God-conscious."
 
 Twelve "when"s. And Ibn 'Ashur says the repetition of "when" (*idha*) here is deliberate: "This lengthening was called for by the aim of filling the listener with dread." In other words, every "when" makes you hold your breath a little more, while you wait: all right, so what happens?
 

@@ -36,7 +36,7 @@ And the reward: "We will ease him toward ease." In other words, Allah makes the 
 
 {{92:8-10|But as for he who withholds and considers himself free of need. And denies the best [reward]. We will ease him toward difficulty}}.
 
-The same three, but turned upside down. "Gives" became "withholds." "Fears Allah" became "considers himself free of need." And "believes" became "denies." Ibn 'Abbas explains "considers himself free of need": "He was stingy with his wealth, and considered himself free of need of his Lord." Remember Al-'Alaq (The Clinging Clot)? {{96:7|Because he sees himself self-sufficient}}. The same disease.
+The same three, but turned upside down. "Gives" became "withholds." "Fears Allah" became "considers himself free of need." And "believes" became "denies." Ibn 'Abbas explains "considers himself free of need": "He was stingy with his wealth, and considered himself free of need of his Lord." Surah Al-'Alaq (The Clinging Clot) names the same disease: {{96:6-7|No! [But] indeed, man transgresses Because he sees himself self-sufficient}}.
 
 And the reward: "We will ease him toward difficulty." Al-Sa'di says it means "that he is eased toward evil wherever it is." In other words, evil becomes easy for him, and good becomes heavy.
 

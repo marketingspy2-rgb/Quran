@@ -22,7 +22,7 @@ And the surah itself is called Al-Qadr, and al-Muyassar says it was named that "
 
 {{97:2|And what can make you know what is the Night of Decree}}.
 
-It's the same question we saw in Al-Qari'ah: "And what can make you know." In other words: do you know what it is? And al-Sa'di says this question means "its matter is lofty, and its importance is great." But here's the difference: in Al-Qari'ah the question was frightening. Here the question makes you long for it.
+It's a question the Qur'an repeats, as in Surah Al-Qari'ah: {{101:3|And what can make you know what is the Striking Calamity}}. In other words: do you know what it is? And al-Sa'di says this question means "its matter is lofty, and its importance is great." But here's the difference: in Al-Qari'ah the question was frightening. Here the question makes you long for it.
 
 {{97:3|The Night of Decree is better than a thousand months}}.
 

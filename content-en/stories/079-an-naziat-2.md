@@ -26,7 +26,7 @@ On *dahaha*, "He spread it," al-Sa'di says: "He placed its benefits in it," and 
 
 {{79:35-36|The Day when man will remember that for which he strove And Hellfire will be exposed for [all] those who see}}.
 
-And here is the word that has been following us since 'Abasa (He Frowned): *sa'a*, "strove." The blind man "came to you striving." Pharaoh "turned his back, striving." And now every human being {{79:35|will remember that for which he strove}}.
+And here is a word that walks between two surahs: *sa'a*, "strove." In Surah 'Abasa (He Frowned), the blind man "came to you striving." In the last episode, Pharaoh "turned his back, striving." And now every human being {{79:35|will remember that for which he strove}}.
 
 And al-Sa'di says that on that Day a person "wishes for even an atom's weight more in his good deeds, and grieves and is pained at even an atom's weight more in his bad deeds, and he knows then that what makes his profit or his loss is what he strove for in this world." In other words, every step you took, where was it heading? You'll remember them all.
 
