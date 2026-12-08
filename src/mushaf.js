@@ -42,7 +42,7 @@ function door(el, where) {
   const r = resume(), n = doneCount(MUSHAF);
   el.innerHTML = `<a class="ms-door${where === 'lib' ? ' lib' : ''}" href="#mushaf">
     <span class="ms-door-pages" aria-hidden="true"><i></i><i></i><i><b>${AR(r.p.pg)}</b></i></span>
-    <span class="ms-door-in"><span class="ms-door-k">طريقة ثانية للقراءة</span><b>اقرأ مع مصحفك، صفحة صفحة</b>
+    <span class="ms-door-in"><b>اقرأ مع مصحفك، صفحة صفحة</b>
     <small>${r.fresh ? 'افتح مصحف المدينة، وكل صفحة فيه لها قصة هنا: من أي آية لأي آية، بالترتيب.' : `${r.k}: صفحة ${AR(r.p.pg)}، ${esc(namesOf(r.p).join(' و'))}${n ? ` · قريت ${AR(n)} من ٦٠٤` : ''}`}</small></span></a>`;
 }
 
