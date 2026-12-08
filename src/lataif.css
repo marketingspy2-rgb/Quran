@@ -54,7 +54,9 @@
 .lt-today-t{display:block;font-family:var(--display);font-weight:700;font-size:20px;line-height:1.5;text-wrap:balance}
 .lt-today-s{display:block;font-size:14px;opacity:.8;margin-top:6px}
 .lt-search{display:flex;align-items:center;gap:10px;height:52px;margin-top:18px;padding:0 16px;border-radius:999px;background:var(--surface);box-shadow:0 1px 0 var(--line);color:var(--soft)}
+.lt-search:focus-within{box-shadow:0 0 0 2px var(--brand)}
 .lt-search svg{width:20px;height:20px;flex:0 0 auto}
+/* unslop-anything-ignore focus-removed */ /* the ring is on the whole box: .lt-search:focus-within */
 .lt-search input{flex:1;min-width:0;height:100%;border:0;background:none;font:inherit;font-size:16px;color:var(--text);outline:none}
 .lt-progress{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 16px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line)}
 .lt-progress>span:nth-child(2){flex:1;min-width:0}
