@@ -581,7 +581,7 @@ function decorateStory(s, body) {
   if (!HAS_SHARE) return;
   // A passage of several ayat gets one card for the whole passage (the sheet lets the reader pick a part of it).
   const passageCode = vs => { const f = vs[0].dataset.a.split(':'), l = vs[vs.length - 1].dataset.a.split(':'); return f[0] === l[0] && +l[1] >= +f[1] ? [f[0], f[1], f[2], l[3], l[4]].join(':') : vs[0].dataset.a; };
-  body.querySelectorAll('p.ayah').forEach(p => { const vs = [...p.querySelectorAll('.v[data-a]')]; if (vs.length) p.appendChild(SHARE.button(() => ({ ...ayahSpec(s, vs[0]), a: passageCode(vs), id: 'v' + passageCode(vs) }))); });
+  body.querySelectorAll('p.ayah').forEach(p => { const vs = [...p.querySelectorAll('.v[data-a]')]; if (vs.length) p.appendChild(SHARE.button(() => ({ ...ayahSpec(s, vs[0]), a: passageCode(vs), id: 'v' + passageCode(vs) }), '', vs[0].textContent.trim().split(/\s+/).slice(0, 4).join(' '))); });
   body.querySelectorAll('figure.art').forEach(f => f.appendChild(SHARE.button(() => figSpec(s, f), 'on-img')));
 }
 function storySeries(s, url) {

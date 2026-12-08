@@ -688,7 +688,8 @@ STATUS.pic = STATUS_PIC;
 const esc0 = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function status(P) {
   const had = P.view.querySelector('.cr-status');
-  if (had && had.dataset.h === location.hash) return;
+  // a story's note belongs right above its first line: one put elsewhere while the story was still loading moves there
+  if (had && had.dataset.h === location.hash && (!P.slot || had.nextElementSibling === P.root)) return;
   if (had) had.remove();
   const s = document.createElement('p'); s.className = 'cr-status'; s.dataset.h = location.hash;
   // content/site.json «reviewed»: { "<route without #>": { "by": "<reviewer>", "d": "<date>" } }, filled only after a
@@ -708,9 +709,10 @@ function place() {
   document.querySelectorAll('.cr-btn').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   document.querySelectorAll('.cr-status').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   if (!P) return;
-  if (P.view.querySelector('.cr-btn')) { status(P); return; }
   // A story keeps its cover for reading and listening; its «احفظها صور» button waits at the end, beside «شارك القصة».
-  if (P.slot) { status(P); return; }
+  // (a row put on the cover while the story was still loading goes)
+  if (P.slot) { P.view.querySelectorAll('.cr-row').forEach(r => r.remove()); status(P); return; }
+  if (P.view.querySelector('.cr-btn')) { status(P); return; }
   const row = document.createElement('div'); row.className = 'cr-row';
   row.append(button(), linkButton());
   const after = P.sub && P.sub.previousElementSibling === P.title ? P.sub : P.title;
