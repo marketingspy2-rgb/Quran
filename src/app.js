@@ -192,7 +192,14 @@ function pathCard() {
 const eager = el => { const i = el && el.querySelector('img.art'); if (i) { i.loading = 'eager'; i.fetchPriority = 'high'; } };
 function renderHome() {
   if (MS) MS.door($('msHome'), 'home');
-  $('hello').textContent = hello();
+  // no greeting above the title: the screen opens on the story (the line stays empty, and hidden)
+  // the ways onward each carry a picture from the place they open
+  // (another language lives one folder down, /en/, and the pictures stay at the top)
+  const top = /^\/[a-z]{2}\//.test(location.pathname) ? '../' : '';
+  [['#library', 'covers/18.webp'], ['#sections', 'covers/12.webp'], ['#kids', 'pictures/k-001-al-fatiha.webp']].forEach(([h, src]) => {
+    const a = document.querySelector(`.home-more a[href="${h}"]`);
+    if (a && !a.querySelector('.hm-th')) a.insertAdjacentHTML('afterbegin', `<img class="hm-th" src="${top + src}" alt="" width="56" height="56" loading="lazy" decoding="async">`);
+  });
   PLATFORM.banner($('siteBanner'));
   const sk = streak();
   if (typeof NUJOOM !== 'undefined' && NUJOOM.pill($('streak'))) {} else {
