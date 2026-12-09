@@ -8,12 +8,12 @@
 "aria-label=\"Pause or play\""
 ],
 [
-"'<p class=\"qf-hint\">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للي بعده.</p>' : '<p class=\"qf-hint\">اضغط على المشهد عشان توقفه أو تكمله.</p>'",
-"'<p class=\"qf-hint\">Motion is off on your device: tap the picture to go to the next scene.</p>' : '<p class=\"qf-hint\">Tap the scene to pause or carry on.</p>'"
+"<p class=\"qf-hint\">اضغط يسار المشهد أو اسحب عشان تروح للي بعده، ويمينه عشان ترجع، ووسطه عشان توقفه${reduce ? '' : '، وإذا تركته يكمل لحاله'}.</p>",
+"<p class=\"qf-hint\">Tap the right side or swipe to go forward, the left side to go back, the middle to pause${reduce ? '' : ', or just watch and it plays by itself'}.</p>"
 ],
 [
-"<span>الحديث اللي يحكيه المشهد <b>${esc(F.hdHead || 'صحيح مسلم')}</b></span>",
-"<span>The hadith this scene tells <b>${esc(F.hdHead || 'Sahih Muslim')}</b></span>"
+"<span>من وين أخذنا كلام المشهد؟ <b>${esc(F.hdHead || [...new Set([...F.hd, ...(F.src || [])].map(x => x.n.split('،')[0]))].join('، و'))}</b></span>",
+"<span>Where the scene's words come from <b>${esc(F.hdHead || [...new Set([...F.hd, ...(F.src || [])].map(x => x.n.split(/[\\u060C,]/)[0]))].join(', '))}</b></span>"
 ],
 [
 "<p class=\"x-src-q\"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>",
@@ -64,12 +64,12 @@
 "<span class=\"qf-two-k\">The two ayahs: tap any phrase</span>"
 ],
 [
-"<small>${esc(F.k)} · أقل من دقيقة</small>",
-"<small>${esc(F.k)} · under a minute</small>"
+"${ic.play}مشاهد متحركة<small>كل مشهد أقل من دقيقة، ويشتغل لحاله</small>",
+"${ic.play}Moving scenes<small>Each under a minute, and it plays by itself</small>"
 ],
 [
-"<span>من «لا نطيقها» إلى «قد فعلت»، يشتغل لحاله</span>",
-"<span>From “We cannot bear it” to “I have done so”, it plays by itself</span>"
+"<a class=\"qf-more\" href=\"#${s}/f/${F.id}\">${ic.play}شوفه مشهد متحرك: ${esc(F.t)}${I.chev}</a>",
+"<a class=\"qf-more\" href=\"#${s}/f/${F.id}\">${ic.play}Watch it as a moving scene: ${esc(F.t)}${I.chev}</a>"
 ],
 [
 "<span class=\"qf-station-k\">المحطة ${AR(n + 1)} من ${AR(st.length)}</span><p>${esc(e.phrase)}</p>",
@@ -84,19 +84,63 @@
 "<div class=\"qf-side sar\"><small>Now ours</small>"
 ],
 [
-"${ic.play}شوف القصة مشهد متحرك (أقل من دقيقة)${I.chev}",
-"${ic.play}Watch the story as a moving scene (under a minute)${I.chev}"
+"aria-label=\"المقطع السابق\"",
+"aria-label=\"Previous part\""
 ],
 [
 "<span class=\"qf-you-k\">${ic.you}وأنت؟</span>",
 "<span class=\"qf-you-k\">${ic.you}And you?</span>"
 ],
 [
-"<details class=\"x-src\"><summary>${I.book}<span>The hadith this scene tells",
-"${ayatFold(F, d)}<details class=\"x-src\"><summary>${I.book}<span>The hadith this scene tells"
+"<details class=\"x-src\"><summary>${I.book}<span>Where the scene's words come from",
+"${ayatFold(F, d)}<details class=\"x-src\"><summary>${I.book}<span>Where the scene's words come from"
 ],
 [
 "function sceneScreen(s, d, id) {",
 "// English edition: the ayahs a scene shows (a part of each), gathered under it with their meaning by ayah.\nfunction ayatFold(F, d) {\n  const by = new Map();\n  for (const v of [...F.s.filter(c => c.r).map(c => ({ r: c.r, q: c.big.slice(1, -1) })), ...(F.end.v || []).map(v => ({ r: v.n, q: v.q }))]) { if (!by.has(v.r)) by.set(v.r, []); if (!by.get(v.r).includes(v.q)) by.get(v.r).push(v.q); }\n  if (!by.size) return '';\n  return `<details class=\"x-src qf-ayat\"><summary>${I.book}<span>The ayahs in this scene, with their meaning</span></summary>${[...by].map(([r, qs]) => `<div class=\"qf-ayat-v\">${qs.map(q => `<p lang=\"ar\" dir=\"rtl\">\\uFD3F${esc(q)}\\uFD3E</p>`).join('')}<span class=\"v-en\" data-saheeh=\"${r}\"></span><small>Surah ${d.names[+r.split(':')[0] - 1]} · ${r}</small></div>`).join('')}</details>`;\n}\nfunction sceneScreen(s, d, id) {"
+],
+[
+"aria-label=\"المقطع التالي\"",
+"aria-label=\"Next part\""
+],
+[
+"[[190, 280, 'قطع الجلد'], [400, 300, 'تحريم الغنائم'], [610, 278, 'طيبات حُرّمت']]",
+"[[190, 280, 'Skin cut away'], [400, 300, 'Spoils forbidden'], [610, 278, 'Good things barred']]"
+],
+[
+"${'١٢٣٤٥'[i - 1]}</text><text x=\"605\" y=\"430\" class=\"qf-lbl dim\">كان عليهم<",
+"${i}</text><text x=\"605\" y=\"430\" class=\"qf-lbl dim\">On them<"
+],
+[
+"${'١٢٣٤٥'[i - 1]}</text><text x=\"195\" y=\"430\" class=\"qf-lbl gold\">وصار لنا<",
+"${i}</text><text x=\"195\" y=\"430\" class=\"qf-lbl gold\">Now ours<"
+],
+[
+"['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة']",
+"['Sat', 'Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri']"
+],
+[
+"[['n50', '٥٠'], ['n40', '٤٠'], ['n30', '٣٠'], ['n20', '٢٠'], ['n10', '١٠'], ['n5', '٥']]",
+"[['n50', '50'], ['n40', '40'], ['n30', '30'], ['n20', '20'], ['n10', '10'], ['n5', '5']]"
+],
+[
+"class=\"qf-lbl small dim\">كان عليهم</text>",
+"class=\"qf-lbl small dim\">On them</text>"
+],
+[
+"class=\"qf-lbl small gold\">وصار لنا</text>",
+"class=\"qf-lbl small gold\">Now ours</text>"
+],
+[
+"${t(0, 92, 'قصاص', 'dim')}",
+"${t(0, 92, 'Retaliation', 'dim')}"
+],
+[
+"${t(-62, -58, 'دية')}${t(0, -66, 'عفو')}${t(64, -58, 'قصاص')}",
+"${t(-62, -58, 'Blood-money')}${t(0, -66, 'Pardon')}${t(64, -58, 'Retaliation')}"
+],
+[
+"class=\"qf-ask\" style=\"--d:${i * .3}s\">؟</text>",
+"class=\"qf-ask\" style=\"--d:${i * .3}s\">?</text>"
 ]
 ]
