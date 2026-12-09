@@ -278,5 +278,9 @@
 [
 "<a class=\"wide\" href=\"#kids\"><b>ركن الصغار</b><small>حكايات السور للأطفال، تقرأها لهم أو يقرونها معك</small></a>",
 "<a class=\"wide\" href=\"#kids\"><b>Kids’ Corner</b><small>Surah stories for children, to read to them or with them</small></a>"
+],
+[
+"aria-label=\"الصفحات والحلقات\"",
+"aria-label=\"Pages and parts\""
 ]
 ]

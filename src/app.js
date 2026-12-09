@@ -470,6 +470,7 @@ async function openStory(s) {
   $('rChips').innerHTML = `<span class="pill">${ICON.clock}${minutes(s.min)}</span>${pg ? `<span class="pill">${AR(s.ep)} من ${unitsLabel(SURAHS.find(g => g.num === s.num), eps.length)}</span>` : ''}${s.audio ? `<button class="pill pill-btn" type="button" id="rListen">${ICON.wave}اسمعها</button>` : ''}${LATAIF.chip(s.num)}${typeof MATHAL !== 'undefined' ? MATHAL.chip(s.num) : ''}`;
   if ($('rListen')) $('rListen').onclick = () => { const b = $('play'); if (!b.hidden) b.click(); else toast('الصوت يحمّل، لحظة.'); };
   renderPgBar(s, eps);
+  renderNav(s, eps);
   const body = $('rBody');
   body.classList.add('loading');
   if (!booted) body.innerHTML = Array.from({ length: 7 }, (_, i) => `<div class="skel" style="width:${[96, 88, 92, 70, 94, 84, 60][i]}%"></div>`).join('');
@@ -561,7 +562,7 @@ function buildToc(body) {
   nav.id = 'toc'; nav.className = 'toc'; nav.setAttribute('aria-label', 'محتوى القصة');
   nav.innerHTML = '<p>في هالقصة</p>' + hs.map((h, i) => { h.id = h.id || 'h-' + i; return `<a href="#${cur}" data-to="${h.id}">${esc(h.textContent.trim())}</a>`; }).join('');
   nav.onclick = e => { const a = e.target.closest('a'); if (!a) return; e.preventDefault(); $(a.dataset.to).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); };
-  $('read').appendChild(nav);
+  ($('rSide') || $('read')).appendChild(nav);
   tocHs = hs;
 }
 // The list lights the part being read: the last heading above the upper third of the screen (works after a jump too).
@@ -803,6 +804,21 @@ function renderPgBar(s, eps) {
   const on = bar.querySelector('.pgp.on');
   if (on) requestAnimationFrame(() => { const row = on.parentNode; row.scrollLeft = on.offsetLeft - row.clientWidth / 2 + on.offsetWidth / 2; });
 }
+// Wide screens (see desk.js): beside the text, the page or part before and after; a story in parts lists all its parts.
+function renderNav(s, eps) {
+  const nav = $('rNav'); if (!nav) return;
+  const seq = s.pg ? seqOf(s) : eps, i = s.pg ? s.i : eps.indexOf(s);
+  const pv = s.pg ? (turnable(s, seq[i - 1]) ? seq[i - 1] : null) : eps[i - 1], nx = s.pg ? (turnable(s, seq[i + 1]) ? seq[i + 1] : null) : eps[i + 1];
+  const btn = (t, dir) => t ? `<a class="rn-b ${dir}" href="#${t.slug}" data-dir="${dir}"><small>${dir === 'next' ? NAV_T.next : NAV_T.prev}</small><b>${epLabel(t)}</b></a>` : '<span class="rn-b off"></span>';
+  const list = !s.pg && eps.length > 1 ? `<p class="rn-k">${NAV_T.parts}</p><ol class="rn-eps">${eps.map(e => `<li><a href="#${e.slug}"${e === s ? ' aria-current="page"' : ''}${isDone(e.slug) ? ' class="done"' : ''}><b>${epLabel(e)}</b><small>${esc(e.sub)}</small></a></li>`).join('')}</ol>` : '';
+  nav.innerHTML = (pv || nx ? `<p class="rn-k">${s.pg ? NAV_T.pages : NAV_T.turn}</p><div class="rn-btns">${btn(nx, 'next')}${btn(pv, 'prev')}</div>${s.pg ? `<p class="rn-keys"><kbd>&rarr;</kbd><kbd>&larr;</kbd>${NAV_T.keys}</p>` : ''}` : '') + list;
+}
+const NAV_T = { next: 'التالية', prev: 'السابقة', pages: 'قلّب الصفحة', turn: 'الحلقات', parts: 'حلقات السورة', keys: 'تقدر تقلّب بالأسهم كمان' };
+$('rNav').addEventListener('click', e => {
+  const a = e.target.closest('a[data-dir]'), s = bySlug[cur]; if (!a || !s || !s.pg) return;
+  const t = bySlug[a.getAttribute('href').slice(1)]; if (!t) return;
+  e.preventDefault(); turnTo(t, a.dataset.dir);
+});
 function turnTo(target, dir) {
   if (!target) return;
   if (!st.turned) { st.turned = true; save(); }

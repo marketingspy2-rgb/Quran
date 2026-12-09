@@ -1,0 +1,63 @@
+/* ---------- wide screens: the sections, laid out across the screen (phones are not touched; see src/desk.js) ---------- */
+@media (min-width:1100px){
+  /* every section page gets the width the four main tabs already had */
+  .tabbed{max-width:76rem}
+  #site{max-width:60rem}
+  /* a line of text stays a comfortable length even on a wide page */
+  .tabbed .x-sub,.tabbed .x-note,.tabbed .sr-intro,.tabbed .rh-hint,.tabbed .cr-status{max-width:52rem}
+
+  /* section heroes: a wide banner with its words kept to a readable block */
+  .x-hero{min-height:360px}
+  .x-hero-in{max-width:46rem}
+  .x-hero h1{font-size:40px}
+  .x-hero p{font-size:17px}
+
+  /* lists of entries: cards side by side instead of one tall stack */
+  .x-list,.lt-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .k-home{max-width:76rem;padding-inline:32px}
+  .k-path{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .k-path > .k-sep,.k-path > li:has(> .k-sep){grid-column:1 / -1}
+  .k-next{max-width:46rem}
+  .k-lead{max-width:44ch}
+  .w-senses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .wd-vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+  .wd-vs > *{margin:0!important}
+  .sr-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+  .sr-list::before{display:none}
+  .site-more{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+
+  /* an entry: title across the top, then the text and, beside it, the picture, details, sharing and sources */
+  .dk-split{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(300px,360px);column-gap:clamp(32px,4vw,64px);align-items:start}
+  .dk-split > .dk-head{grid-column:1 / -1;min-width:0}
+  .dk-split > .dk-main{grid-column:1;min-width:0;max-width:46rem}
+  .dk-split > .dk-side{grid-column:2;grid-row:2;min-width:0;position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto;scrollbar-width:thin;display:flex;flex-direction:column;gap:14px;padding-bottom:8px}
+  .dk-side > *{margin-block:0!important;max-width:none}
+  .dk-side .cr-row{width:100%}
+  .dk-side .cr-row .cr-btn{flex:1;min-width:0}
+  .dk-side .x-pic,.dk-side .k-pic{margin:0;border-radius:var(--r-lg);overflow:hidden}
+  .dk-side .x-pic img,.dk-side .k-pic img{width:100%;height:auto;display:block}
+  .dk-side .x-meta{grid-template-columns:1fr}
+  .dk-side .md-go{align-self:flex-start}
+
+  /* a children's story: the cover across, the picture held beside the story */
+  .k-story.dk-split{max-width:min(1240px,calc(100% - 64px));margin-inline:auto;column-gap:48px}
+  .k-story.dk-split > .dk-head{margin-inline:calc((min(1240px,100vw - 64px) - 100vw) / 2)}
+  .k-story.dk-split > .dk-main{max-width:none}
+  .k-story.dk-split > .dk-main > *{max-width:none;margin-inline:0}
+  .k-story.dk-split > .dk-side{top:24px;padding-top:24px}
+
+  /* a prophet's story: its chapters, the places it comes in the mushaf and the related stories, side by side */
+  #psBody{max-width:72rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;align-content:start}
+  #psBody > *{grid-column:1 / -1}
+  #psBody > .ch,#psBody > .ap,#psBody > .rel{grid-column:auto;min-width:0}
+  #pstory .cover-text{max-width:72rem}
+  .wn-entry{max-width:72rem}
+
+  /* the films and games keep a stage that fits the screen's height */
+  .fd-film,.in-film,.qf-film,.wn-film{max-width:min(64rem,calc((100vh - 220px) * 1.25));margin-inline:auto}
+}
+@media (min-width:1600px){
+  .tabbed{max-width:84rem}
+  .x-list,.lt-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .k-path{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
