@@ -110,9 +110,9 @@ Ibn Kathir says: "This is by way of drawing attention, through the journey of th
 
 Every time you ride and travel, remember there's another, bigger journey. Your journey to Allah.
 
-And Ibn Kathir mentions that 'Ali ibn Abi Talib mounted a riding animal, said the supplication, praised Allah three times, declared Allah's greatness three times, and said: "Glory be to You, there is no deity except You. I have wronged myself, so forgive me." And then he laughed. So they asked him why he laughed. He said he had seen the Prophet ﷺ do the same thing and laugh. And he asked him, and the Prophet ﷺ said: "The Lord marvels at His servant when he says: My Lord, forgive me. And He says: My servant knows that no one forgives sins but Me."
+And Ibn Kathir mentions that 'Ali ibn Abi Talib (may Allah be pleased with him) mounted a riding animal, said the supplication, praised Allah three times, declared Allah's greatness three times, and said: "Glory be to You, there is no deity except You. I have wronged myself, so forgive me." And then he laughed. So they asked him why he laughed. He said he had seen the Prophet ﷺ do the same thing and laugh. And he asked him, and the Prophet ﷺ said: "The Lord marvels at His servant when he says: My Lord, forgive me. And He says: My servant knows that no one forgives sins but Me."
 
-(This hadith, a report of the Prophet's words, is in Ahmad, Abu Dawud, al-Tirmidhi and al-Nasa'i.)
+(This hadith, a report of the Prophet's words, was narrated by Ahmad in this wording, and by Abu Dawud (2602) and al-Tirmidhi (3446) in similar wording; al-Tirmidhi said: hasan sahih, and al-Albani graded it sahih.)
 
 ## The daughters
 
@@ -140,7 +140,7 @@ This ayah completes the same argument. {{43:18|brought up in ornaments}} means r
 
 And most of the scholars of tafsir, like Ibn Kathir and al-Sa'di, said it means the girl: she is raised on adornment and jewelry from childhood, and in an argument she doesn't make her case clear the way a man does. And all their words fall within the same argument: how can you attribute to Allah the kind that you yourselves see as weaker?
 
-But pay attention to the context of the ayah. It comes in the middle of an argument against the idol-worshippers. Meaning: you are the ones who see the girl this way, and you are the ones whose faces turn dark when one is born to you. So how can you attribute her to Allah?
+But pay attention to the context of the ayah. It comes in the middle of an argument against the idol-worshippers, and Ibn 'Ashur says the argument here is "built on what they themselves took for granted." Meaning: you are the ones who see the girl this way, and you are the ones whose faces turn dark when one is born to you. So how can you attribute her to Allah?
 
 {{43:19|And they have made the angels, who are servants of the Most Merciful, females. Did they witness their creation? Their testimony will be recorded, and they will be questioned}}
 
@@ -225,6 +225,6 @@ That's in the next episode.
 
 - The naming of the surah, and the aim about the idol-worshippers acknowledging Allah's lordship, "and despite that they took helpless partners": al-Tafsir al-Muyassar.
 - "This is an oath by the Qur'an upon the Qur'an," "was made in the most eloquent of languages, the clearest and the most plain," "require that He not leave His servants neglected...," "So if they acknowledge that...," "openings between the connected chains of mountains," "It does not increase and does not decrease," "that all of creation are His servants, and servitude is incompatible with being born of Him," "So how can they assign to Allah what they themselves dislike?!," "So how can they speak about a matter that everyone knows they have no knowledge of?!," "an argument false in itself, by reason and by revelation," "For no one of sound mind accepts using destiny as an argument...," "They guess wildly with no proof for it, and stumble about like a blind camel at night," "a doubt among the flimsiest of doubts, and it is imitating their misguided fathers," "its people of luxury and its chiefs, whom this world made tyrants and whom wealth deceived," "It is nothing but pure partisanship...," "So it was known by this that they did not want to follow truth and guidance; their aim was only to follow falsehood and desire": al-Sa'di.
-- "That is, the Preserved Tablet; Ibn 'Abbas and Mujahid said this," "possessing a great standing, honor and excellence," "That is, able to manage it," "This is by way of drawing attention, through the journey of this world, to the journey of the Hereafter," and the hadith of 'Ali on the supplication for riding and "The Lord marvels at His servant..." (Ahmad, Abu Dawud, al-Tirmidhi and al-Nasa'i): Ibn Kathir.
+- "That is, the Preserved Tablet; Ibn 'Abbas and Mujahid said this," "possessing a great standing, honor and excellence," "That is, able to manage it," "This is by way of drawing attention, through the journey of this world, to the journey of the Hereafter," and the hadith of 'Ali on the supplication for riding and "The Lord marvels at His servant..." (Ahmad, Abu Dawud 2602, and al-Tirmidhi 3446, who said: hasan sahih, and al-Nasa'i): Ibn Kathir.
 
 </details>

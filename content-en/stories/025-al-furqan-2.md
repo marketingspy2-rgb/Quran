@@ -74,7 +74,7 @@ And al-Sa'di goes on: on that day the people are "waiting for what He will judge
 
 And he says: "And none is destroyed before Allah except the one who is truly doomed."
 
-Remember Ash-Shu'ara' (The Poets)? Every story there ends with {{26:9|the Exalted in Might, the Merciful}}. And Al-Furqan carries the same thread: the Most Merciful. You'll notice that the name "the Most Merciful" comes back again and again in this surah, strikingly so, until we reach its end: {{25:63|And the servants of the Most Merciful}}.
+In Surah Ash-Shu'ara' (The Poets), the next one in the mushaf, every story ends with {{26:9|the Exalted in Might, the Merciful}}. And Al-Furqan carries the same thread: the Most Merciful. You'll notice that the name "the Most Merciful" comes back again and again in this surah, strikingly so, until we reach its end: {{25:63|And the servants of the Most Merciful}}.
 
 ## He bites on his hands
 

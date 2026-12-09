@@ -52,7 +52,7 @@ That is, someone who died upon associating partners with Allah (*shirk*), or for
 
 But Abraham (Ibrahim) asked forgiveness for his father, didn't he?
 
-Remember Surah Maryam? Abraham said to his father: {{19:47|I will ask forgiveness for you of my Lord. Indeed, He is ever gracious to me}}.
+In Surah Maryam, Abraham said to his father: {{19:47|I will ask forgiveness for you of my Lord. Indeed, He is ever gracious to me}}.
 
 And the ayah explains: {{9:114|And the request of forgiveness of Abraham for his father was only because of a promise he had made to him. But when it became apparent to Abraham that his father was an enemy to Allah, he disassociated himself from him}}.
 

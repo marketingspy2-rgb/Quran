@@ -46,7 +46,7 @@ Then the surah shows you what will happen on that Day:
 
 {{77:8-11|So when the stars are obliterated And when the heaven is opened And when the mountains are blown away And when the messengers' time has come}}.
 
-Al-Muyassar explains it: "{{77:8|So when the stars are obliterated}} and their light is gone, and when the sky cracks apart, and when the mountains fly about and scatter and become dust that the winds carry off." Remember At-Takwir (The Wrapping) and Al-Infitar (The Breaking Apart)? The same images. The stars you find your way by at night go out. The sky that has been above you since the day you were born splits open. And the mountains, the heaviest things on earth, fly off like dust.
+Al-Muyassar explains it: "{{77:8|So when the stars are obliterated}} and their light is gone, and when the sky cracks apart, and when the mountains fly about and scatter and become dust that the winds carry off." The same images come in At-Takwir (The Wrapping) and Al-Infitar (The Breaking Apart). The stars you find your way by at night go out. The sky that has been above you since the day you were born splits open. And the mountains, the heaviest things on earth, fly off like dust.
 
 {{77:11|And when the messengers' time has come}}: al-Muyassar says, "a time and a term were set for them, for judging between them and their nations." In other words, every messenger has an appointment, on which he stands with his people before Allah.
 
@@ -98,7 +98,7 @@ And "lofty, firmly set mountains" means mountains that are firm and high. Al-Muy
 
 The fourth. And al-Sa'di says something painful about it: "Despite the blessings Allah showed them, which He alone gives, and with which He favored them, they met them with denial." In other words, they didn't deny only after seeing history and creation. They denied while eating and drinking from Allah's blessings.
 
-Let me gather up for you what has happened. Four times {{77:15|Woe, that Day, to the deniers}}. And each time after a proof closer to you than the one before. The first was the Day of Resurrection, something far away you haven't seen. The second was history, people before you. The third was you, your body. And the fourth was the earth beneath you and the water in your glass. The surah keeps bringing the proof closer to you, step by step, until you have no excuse left.
+Let me gather up for you what has happened. Four times {{77:15|Woe, that Day, to the deniers}}. And each time after a proof you can see with your own eyes more than the one before. The first was the Day of Resurrection, something far away you haven't seen. The second was history, people before you. The third was you, your body. And the fourth was the earth beneath you and the water in your glass. The surah keeps bringing the proof closer to you, step by step, until you have no excuse left.
 
 And remember al-Sa'di's words at the start of the surah? The revelation came down and "cuts off their excuses." That's what is happening in front of you right now: every proof cuts off an excuse.
 

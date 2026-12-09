@@ -155,7 +155,7 @@ They have all the tools. A heart, an eye, an ear. But they don't use them.
 
 {{7:179|rather, they are more astray}}. Why? Because an animal has no mind. They do.
 
-And do you remember Al-Anfal? {{8:22|Indeed, the worst of living creatures in the sight of Allah are the deaf and dumb who do not use reason}}. The same idea.
+And in Surah Al-Anfal: {{8:22|Indeed, the worst of living creatures in the sight of Allah are the deaf and dumb who do not use reason}}. The same idea.
 
 ## The best names
 
@@ -168,6 +168,8 @@ And do you remember Al-Anfal? {{8:22|Indeed, the worst of living creatures in th
 In other words, when you make supplication, call on Him by a name that suits what you're asking for. You want provision? *Ya Razzaq* (O Provider). You want forgiveness? *Ya Ghafur* (O Forgiving). You want healing? *Ya Shafi* (O Healer).
 
 And al-Sa'di says, on the criterion for a "best name": "every name that points to an attribute of great perfection."
+
+But be careful: we don't invent names for Allah ourselves. We call Him only by what He named Himself in the Qur'an, or what the Prophet ﷺ named Him. And Ibn 'Uthaymeen says: "Because the names of Allah are tawqifi (fixed by revelation)."
 
 {{7:180|And leave [the company of] those who practice deviation concerning His names}}.
 
@@ -208,5 +210,7 @@ In the last episode: {{7:187|They ask you, [O Muhammad], about the Hour}}. And {
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The hadiths about the taking of the covenant: Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- "Because the names of Allah are tawqifi": Ibn 'Uthaymeen, Tafsir Surat al-Qasas (77).
+
 
 </details>

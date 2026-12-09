@@ -35,15 +35,7 @@
     {"title": "Abraham's prayer twice", "refs": ["2:126|رب اجعل هذا بلدا آمنا", "14:35|رب اجعل هذا البلد آمنا"], "note": "In Al-Baqarah it is *baladan*, \"a city,\" without \"the,\" and in Surah Ibrahim it is *al-balad*, \"the city,\" with \"the.\" The difference in the text is clear: once he asks for the place to become a safe city, and once he asks for safety for a city that already exists. And in both, asking for safety comes first."},
     {"title": "Hunger and fear: once they go, once they come", "refs": ["106:4|أطعمهم من جوع وآمنهم من خوف", "16:112|فأذاقها الله لباس الجوع والخوف"], "note": "Quraysh has the two blessings, and An-Nahl has their opposite, in the same two words, for a town that denied the blessing. Ibn Kathir cited the ayah of An-Nahl at the end of his tafsir of Surah Quraysh."}
   ],
-  "sensitive": [
-    "The name of the army's commander (Abrahah), that he was an Abyssinian ruling Yemen, and the reason he came: all of it is from the books of the sirah that Ibn Kathir and Ibn 'Ashur transmitted, not from the Qur'an or the two Sahihs. I mentioned the name once with the phrase \"in the books of the sirah,\" and left out the church, the elephant's name, 'Abd al-Muttalib's words and the numbers.",
-    "The event being in the year the Prophet ﷺ was born: I transmitted it from al-Sa'di and from Ibn Kathir with his words \"according to the best-known of the views,\" and didn't state it as certain.",
-    "The description of the birds and the stones: I didn't describe them myself. I transmitted Ibn 'Ashur's statement that the storytellers disagreed about them in imaginative ways, the meaning of *ababil* from Ibn Kathir, and the meaning of *sijjil* from Ibn 'Abbas as transmitted by Ibn 'Ashur.",
-    "The connection of the start of Surah Quraysh to Surah Al-Fil: I presented it as the view of many scholars of tafsir, as al-Sa'di and Ibn Kathir said, and mentioned that Ibn 'Ashur prefers connecting it to the command to worship inside the surah itself. I didn't choose.",
-    "Ibn Kathir's statement that the religion of the companions of the elephant was closer at that time than the religion of Quraysh: I transmitted it in his words because it explains why the victory was for the House and not for Quraysh. To be reviewed as to whether it should stay.",
-    "My linking of the ayahs on the safe sanctuary (Al-'Ankabut and Al-Qasas) with the event of the elephant: the ayahs are about the safety of the sanctuary in general, and are not a text about the elephant. I recorded them as a passing mention and said in the angle that they don't mention the elephant.",
-    "The hadith of al-Hudaybiyah: I kept to the part about al-Qaswa' and the One who held back the elephant from al-Bukhari's long hadith."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: the tafsir of Surah Al-Fil, Surah Quraysh, Ibrahim 35, and Al-Qasas 57",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Surah Al-Fil, and Surah Quraysh",
@@ -261,7 +253,7 @@ Look at the two phrases side by side. Held back, and gave power. The army that c
 
 In other words, the sanctity of the House that was protected on the day of the elephant went back to how it was. And what changed is that the idols that were around it were gone.
 
-And here the circle closes. Abraham (peace be upon him) prayed two prayers in a single ayah: [[14:35|My Lord, make this city secure and keep me and my sons away from worshipping idols]]. Safety, and being kept away from idols. The first appeared on the day of the elephant, while the people of the town were worshipping idols. And the second appeared on the day of the conquest.
+And here the circle closes. Abraham (peace be upon him) prayed two prayers in a single ayah: [[14:35|My Lord, make this city secure and keep me and my sons away from worshipping idols]]. Safety, and being kept away from idols. Safety appeared on the day of the elephant, while the people of the town were worshipping idols. And on the day of the conquest, the House itself went back to being empty of the idols that had stood around it.
 
 And Surah Quraysh stands between the two days, saying to whoever lives in the blessing and forgets its Giver: [[106:3|Let them worship the Lord of this House]].
 

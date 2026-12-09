@@ -68,7 +68,7 @@ And al-Sa'di makes clear that this ruling is tied to the time of war only: "unti
 
 And he also says: "So if at some times there is no war, for one reason or another, then there is no killing and no taking of captives."
 
-In other words, the ayah isn't a general command for every time and place. These are rulings of battle.
+In other words, the ayah isn't permission for anyone to kill any disbeliever at any time. These are rulings for an actual battle between two armies, and the decision in it belongs to the ruler, not to individuals acting on their own.
 
 {{47:4|That [is the command]. And if Allah had willed, He could have taken vengeance upon them [Himself], but [He ordered armed struggle] to test some of you by means of others. And those who are killed in the cause of Allah - never will He waste their deeds}}
 
@@ -78,7 +78,7 @@ All right: Allah is able to defeat them without any war. So why war at all?
 
 If the Muslims always won without any effort, everyone would join Islam because it's the winning team. But that's a weak faith. And al-Sa'di says of it: "it hardly lasts for its owner in times of trials and afflictions."
 
-And remember Al-Hujurat? {{49:3|they are the ones whose hearts Allah has tested}}. The same idea. The heart is tested.
+And in Surah Al-Hujurat: {{49:3|they are the ones whose hearts Allah has tested}}. The same idea. The heart is tested.
 
 ## He made it known to them
 

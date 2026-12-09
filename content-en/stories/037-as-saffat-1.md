@@ -6,7 +6,7 @@
 
 Let me start with a question for you: how do you line up for the prayer?
 
-One day the Prophet ﷺ said to his Companions: "Will you not line up the way the angels line up before their Lord?" They said: and how do the angels line up before their Lord? He said: "They complete the front rows first, and they stand close together in the row." (Narrated by Muslim and others, as Ibn Kathir mentions.)
+One day the Prophet ﷺ said to his Companions: "Will you not line up the way the angels line up before their Lord?" They said: and how do the angels line up before their Lord? He said: "They complete the front rows first, and they stand close together in the row." (Narrated by Muslim and Abu Dawud; this is Abu Dawud's wording, and Ibn Kathir mentions it.)
 
 The angels have rows. In order. The first row is completed before the second. And they stand shoulder to shoulder, with no gaps.
 
@@ -78,7 +78,7 @@ And the shooting stars you see at night? The Qur'an says they are thrown at the 
 
 {{37:11|Then inquire of them}}. Meaning ask them. Are you harder to create, or the heavens and the stars and the angels?
 
-The heavens, of course. And al-Sa'di says: "So they must admit that {{40:57|the creation of the heavens and earth is greater than the creation of mankind}}." Remember Ghafir? {{40:57|The creation of the heavens and earth is greater than the creation of mankind}}. The same argument.
+The heavens, of course. And al-Sa'di says: "So they must admit that {{40:57|the creation of the heavens and earth is greater than the creation of mankind}}." In Surah Ghafir: {{40:57|The creation of the heavens and earth is greater than the creation of mankind}}. The same argument.
 
 And {{37:12|But you wonder, while they mock}}. O Muhammad, you are astonished at them calling it a lie. And they are laughing.
 
@@ -108,7 +108,7 @@ And {{37:19|only one shout}}. One cry. And everyone is standing.
 
 {{37:24|And stop them; indeed, they are to be questioned}}
 
-{{37:22|Their kinds}}. The Arabic word here, *azwajahum*, usually means "their spouses"; Saheeh International renders it as "their kinds." And it isn't only wives. Al-Sa'di says: "those who are of the same kind of deeds as them; each is joined to the one who is like him in his deeds." Remember Az-Zumar? "In groups." Each person with the ones who resemble him.
+{{37:22|Their kinds}}. The Arabic word here, *azwajahum*, usually means "their spouses"; Saheeh International renders it as "their kinds." And it isn't only wives. Al-Sa'di says: "those who are of the same kind of deeds as them; each is joined to the one who is like him in his deeds." Surah Az-Zumar says they are driven "in groups." Each person with the ones who resemble him.
 
 And {{37:23|guide them to the path of Hellfire}}. The "guiding" here is bitter mockery. They weren't guided to the truth, so they are "guided" to the Fire.
 
@@ -140,7 +140,7 @@ And nobody answers. {{37:26|But they, that Day, are in surrender}}.
 
 {{37:34|Indeed, that is how We deal with the criminals}}
 
-The same scene we saw in Sad and Ghafir. The followers blame the leaders.
+The same scene comes again in Surahs Sad and Ghafir. The followers blame the leaders.
 
 {{37:28|Indeed, you used to come at us from the right}}. Al-Sa'di says it means "with force and domination, and so you led us astray."
 
@@ -154,7 +154,7 @@ And the result: {{37:33|sharing in the punishment}}.
 
 {{37:37|Rather, the Prophet has come with the truth and confirmed the [previous] messengers}}
 
-{{37:35|when it was said to them, "There is no deity but Allah," were arrogant}}. Remember Abu Jahl at the start of Sad? "Ask us for something other than this." The same thing. The word is one, and the refusal is one.
+{{37:35|when it was said to them, "There is no deity but Allah," were arrogant}}. At the start of the story of Surah Sad, Abu Jahl says: "Ask us for something other than this." The same thing. The word is one, and the refusal is one.
 
 {{37:38|Indeed, you [disbelievers] will be tasters of the painful punishment}}
 
@@ -258,7 +258,7 @@ And think about the companion. How many companions do you have who bring you clo
 
 {{37:68|Then indeed, their return will be to the Hellfire}}
 
-Remember Ad-Dukhan? {{44:43-44|Indeed, the tree of zaqqum. Is food for the sinful}}. Here it is the same tree. {{37:64|issuing from the bottom of the Hellfire}}. Meaning its roots are at the very floor of the Fire.
+In Surah Ad-Dukhan: {{44:43-44|Indeed, the tree of zaqqum. Is food for the sinful}}. Here it is the same tree. {{37:64|issuing from the bottom of the Hellfire}}. Meaning its roots are at the very floor of the Fire.
 
 And al-Sa'di has a line here: "And an evil soil points to an evil plant." In other words, a tree that grows in the Fire: imagine its fruit.
 
@@ -274,7 +274,7 @@ Why did they end up here?
 
 *Yuhra'un*, "they hastened." Not walking. Running. And al-Sa'di says: "they rush into misguidance."
 
-Remember Az-Zukhruf? {{43:22|Indeed, we found our fathers upon a religion}}. The same disease.
+In Surah Az-Zukhruf: {{43:22|Indeed, we found our fathers upon a religion}}. The same disease.
 
 {{37:71|And there had already strayed before them most of the former peoples}}
 

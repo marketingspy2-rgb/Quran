@@ -88,7 +88,7 @@ Prayer is doing well in the worship of Allah, and zakah is also worship of Allah
 
 And al-Sa'di says that guarding them completely includes: "avoiding what leads to that, such as looking, touching and the like."
 
-Do you remember Surah An-Nur (The Light)? All of it is a detailed explanation of this ayah. Asking permission, lowering the gaze, and covering. All of them are ways of guarding.
+Surah An-Nur (The Light), the next one in the mushaf, is all a detailed explanation of this ayah. Asking permission, lowering the gaze, and covering. All of them are ways of guarding.
 
 {{23:7|But whoever seeks beyond that, then those are the transgressors}}.
 
@@ -106,7 +106,7 @@ If someone tells you a secret, that's a trust. If someone gives you money to kee
 
 And the promise (*'ahd*), al-Sa'di says, is "commitments and contracts." In other words, when you promise, you keep it.
 
-Do you remember Ash-Shu'ara' (The Poets)? Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb, each one of them said: {{26:107|Indeed, I am to you a trustworthy messenger}}. And the Qur'an was brought down by {{26:193|The Trustworthy Spirit}}. And the believers are attentive to their "trusts." The whole chain.
+In Surah Ash-Shu'ara' (The Poets), Noah (Nuh), Hud, Salih, Lot (Lut) and Shu'ayb, each one of them said: {{26:107|Indeed, I am to you a trustworthy messenger}}. And the Qur'an was brought down by {{26:193|The Trustworthy Spirit}}. And the believers are attentive to their "trusts." The whole chain.
 
 ## Carefully maintaining their prayers
 
@@ -186,7 +186,7 @@ Notice the emphasis. In the Arabic, *innakum*, "indeed you," and then the *la-* 
 
 Why stress death? Nobody denies death. But people live as if they will never die. So the ayah stresses it.
 
-And the resurrection? He said *tub'athun*, "you will be resurrected," without the same emphasis, with no *la-*.
+And the resurrection? He said *innakum... tub'athun*, "indeed you... will be resurrected," with only one emphasis, with no *la-*. And Ibn 'Ashur says: because the ayahs before it, about your first creation, are themselves proof of the resurrection, so it didn't need extra emphasis.
 
 ## Seven layers
 
@@ -216,7 +216,7 @@ In other words, the water under the ground, the wells: Allah settled it there. A
 
 {{23:20|And [We brought forth] a tree issuing from Mount Sinai which produces oil and food for those who eat}}.
 
-The olive again. Do you remember Surah An-Nur? {{24:35|a blessed olive tree}}. There the oil was for light. And here it's for eating. And al-Sa'di says it was singled out for mention "because its place is special, in the land of the Levant (al-Sham), and because of its benefits."
+The olive again. In Surah An-Nur: {{24:35|a blessed olive tree}}. There the oil was for light. And here it's for eating. And al-Sa'di says it was singled out for mention "because its place is special, in the land of the Levant (al-Sham), and because of its benefits."
 
 {{23:21|And indeed, for you in livestock is a lesson}}. Milk, and wool, and meat.
 
@@ -232,5 +232,7 @@ And the ship? This word will open the next episode for you. Because its first st
 - "The character of the Messenger of Allah ﷺ was the Qur'an": a report from 'A'ishah, quoted by Ibn Kathir from al-Nasa'i.
 - The hadith of Mu'adh, "Restrain this": al-Tirmidhi (2616), as quoted by al-Sa'di.
 - The rest of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The difference in emphasis between death and resurrection: Ibn 'Ashur, al-Tahrir wa al-Tanwir.
+
 
 </details>

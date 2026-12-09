@@ -236,6 +236,8 @@ const verseHtml = t => esc(t).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
 export function buildFilm(root) {
   const file = path.join(root, 'content/wonders/azwaj-film.json');
   if (!fs.existsSync(file)) return null;
+  // the English edition shows the film only once it is translated (content-en/wonders/azwaj-film.json)
+  if (EN() && !fs.existsSync(new URL('../content-en/wonders/azwaj-film.json', import.meta.url))) return null;
   const f = JSON.parse(fs.readFileSync(file, 'utf8'));
   const q = JSON.parse(fs.readFileSync(path.join(root, 'data/quran-simple.json'), 'utf8'));
   const verse = ([ref, from, to]) => {
@@ -244,7 +246,8 @@ export function buildFilm(root) {
     if (!words[0] || !(from >= 0 && to > from && to <= words.length)) throw new Error(`azwaj-film.json: bad verse ${ref} [${from}, ${to}]`);
     const t = words.slice(from, to).join(' ');
     if (/^[\u06D6-\u06ED]|[\u06D6-\u06ED]$/.test(t)) throw new Error(`azwaj-film.json: ${ref} starts or ends on a pause mark`);
-    return { t, ref: `${SURAH_NAMES[s]} ${toAr(a)}` };
+    // (English: the surah and ayah too, for the meaning shown under the verse)
+    return { t, ref: `${SURAH_NAMES[s]} ${toAr(a)}`, ...(EN() ? { s, a } : {}) };
   };
   const scene = x => ({ a: x.a, b: x.b, v: x.v.map(verse) });
   return { id: f.id, title: f.title, hook: f.hook, src: f.src, open: scene(f.open), scenes: f.scenes.map(scene), end: { v: f.end.v.map(verse), say: f.end.say } };

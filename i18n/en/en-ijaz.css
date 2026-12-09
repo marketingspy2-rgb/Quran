@@ -1,0 +1,21 @@
+/* English edition of «فأتوا بسورة» (src/ijaz.css): left to right, Western numbers, verse meanings under the Arabic. */
+html[dir=ltr] #extra .ij-doors a::before{content:counter(ij)}
+html[dir=ltr] #extra .ij-ayah .v-en{text-align:center;margin-top:8px}
+html[dir=ltr] #extra .ij-ayah blockquote[lang=ar]{direction:rtl}
+/* the scenes: English labels read left to right; the word tiles of the order scene stay Arabic */
+html[dir=ltr] #extra .ij-stage svg text{direction:ltr;letter-spacing:0}
+html[dir=ltr] #extra .ij-stage .ij-nz-tt{direction:rtl}
+html[dir=ltr] #extra .ij-stage .ij-w{font-size:19px}
+html[dir=ltr] #extra .ij-stage .ij-lab{font-size:20px}
+html[dir=ltr] #extra .ij-stage .ij-wa-lab{font-size:14px}
+html[dir=ltr] #extra .ij-stage .ij-jb-dt,html[dir=ltr] #extra .ij-stage .ij-lb-tag text,html[dir=ltr] #extra .ij-stage .ij-lb-no text{font-size:13.5px}
+html[dir=ltr] #extra .ij-cap{font-size:17px;line-height:1.5;padding:48px 18px 20px}
+html[dir=ltr] #extra .ij-cap .ayah{display:block;direction:rtl;font-size:20px;line-height:1.8}
+html[dir=ltr] #extra .ij-cap .v-en,html[dir=ltr] #extra .ij-end .v-en{text-align:center;color:rgba(255,255,255,.88);font-size:13.5px;line-height:1.5;margin-top:4px}
+html[dir=ltr] #extra .ij-end .v{direction:rtl}
+html[dir=ltr] #extra .ij-end .v-en{margin-top:-4px}
+/* the film card's stairs go down from left to right, as in the scene */
+html[dir=ltr] #extra .ij-film-art i{inset-inline-end:auto;inset-inline-start:calc(8px + var(--k) * 17px)}
+/* in a caption the meaning is of the whole ayah, often longer than the words shown: three lines at most */
+html[dir=ltr] #extra .ij-cap .v-en{font-size:12.5px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+html[dir=ltr] #extra .ij-stage .ij-gb-bn{font-size:10.5px}

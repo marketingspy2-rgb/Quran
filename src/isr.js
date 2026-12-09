@@ -128,9 +128,10 @@ function sceneScreen(s, d, id) {
     </div>
     <div class="qf-bar" aria-hidden="true">${F.s.map(() => '<i></i>').join('')}</div>
     <p class="qf-hint">اضغط يسار المشهد أو اسحب عشان تروح للي بعده، ويمينه عشان ترجع، ووسطه عشان توقفه${reduce ? '' : '، وإذا تركته يكمل لحاله'}.</p>
-    <details class="x-src"><summary>${I.book}<span>من وين أخذنا كلام المشهد؟ <b>${[...new Set([...F.hd, ...(F.src || [])].map(x => x.n.split('،')[0]))].map(esc).join('، و')}</b></span></summary>
+    <details class="x-src"><summary>${I.book}<span>من وين أخذنا كلام المشهد؟ <b>${esc(F.hdHead || [...new Set([...F.hd, ...(F.src || [])].map(x => x.n.split('،')[0]))].join('، و'))}</b></span></summary>
+      ${F.hdNote ? `<p class="x-src-note">${esc(F.hdNote)}</p>` : ''}
       ${F.hd.map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>`).join('')}${(F.src || []).map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}
-      <p class="x-src-note">ما رسمنا وجه أحد، ولا النبي صلى الله عليه وسلم ولا أصحابه. الأشكال رموز بس.</p></details>
+      <p class="x-src-note">ما رسمنا وجه أحد، ولا النبي صلى الله عليه وسلم ولا أصحابه. الأشكال رموز تمثّل المعنى، مو صورة لما حدث.</p></details>
     ${F.e && d.byId[F.e] ? `<a class="qf-more" href="#${s}/e/${F.e}">اقرأ القصة كاملة: ${esc(d.byId[F.e].t)}${I.chev}</a>` : ''}${draftNote}</div>`;
   window.scrollTo(0, 0);
   const st0 = $('qfStage'), layers = [...st0.querySelectorAll('[data-l]')], bars = [...K.root().querySelectorAll('.qf-bar i')];
@@ -159,8 +160,8 @@ function sceneScreen(s, d, id) {
     $('qfEnd').onclick = ev => ev.stopPropagation();
   }
   function next(ms) { halt(); if (!P.paused && !reduce) P.timer = setTimeout(() => { P.at++; scene(); }, ms); }
-  // You move through the scene yourself: the left side (or a swipe to the right) goes forward, as a page turns in
-  // Arabic; the right side goes back; the middle pauses. It still moves on by itself if you just watch.
+  // You move through the scene yourself: the reading-end side (left in Arabic, right in English) or a swipe goes
+  // forward, as a page turns; the other side goes back; the middle pauses. It still moves on by itself if you just watch.
   const go = k => { const to = Math.max(0, Math.min(N, P.at + k)); if (to === P.at && P.at < N) return; $('qfEnd').innerHTML = ''; P.at = to; scene(); };
   const pause = () => {
     if (P.at >= N) return;
@@ -168,20 +169,20 @@ function sceneScreen(s, d, id) {
     P.paused = !P.paused; st0.classList.toggle('paused', P.paused);
     if (P.paused) halt(); else next(1200);
   };
+  const rtl = getComputedStyle(st0).direction === 'rtl', fwd = x => rtl ? x < .3 : x > .7, back = x => rtl ? x > .7 : x < .3;
   let sx = null, sy = 0, swiped = false;
   st0.addEventListener('touchstart', ev => { const t = ev.touches[0]; sx = t.clientX; sy = t.clientY; swiped = false; }, { passive: true });
   st0.addEventListener('touchend', ev => { if (sx === null) return; const t = ev.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
-    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; go(dx > 0 ? 1 : -1); } }, { passive: true });
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; go((dx > 0) === rtl ? 1 : -1); } }, { passive: true });
   st0.onclick = ev => {
     if (swiped) { swiped = false; return; }
     const r = st0.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width;
-    if (P.at >= N) { if (x > .7) go(-1); return; }
-    if (x < .3) go(1); else if (x > .7) go(-1); else pause();
+    if (P.at >= N) { if (back(x)) go(-1); return; }
+    if (fwd(x)) go(1); else if (back(x)) go(-1); else pause();
   };
   st0.onkeydown = ev => {
     if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); pause(); }
-    else if (ev.key === 'ArrowLeft') { ev.preventDefault(); go(1); }
-    else if (ev.key === 'ArrowRight') { ev.preventDefault(); go(-1); }
+    else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { ev.preventDefault(); go((ev.key === 'ArrowLeft') === rtl ? 1 : -1); }
   };
   K.root().querySelector('.qf-nav-n').onclick = ev => { ev.stopPropagation(); go(1); };
   K.root().querySelector('.qf-nav-p').onclick = ev => { ev.stopPropagation(); go(-1); };

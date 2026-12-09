@@ -70,7 +70,7 @@ Al-Sa'di says: "This is proof that Moses was supplicating and Aaron (Harun) was 
 
 When the imam makes a supplication and you say "Amin," you are a partner in the supplication.
 
-{{10:89|So remain on a right course}}. Remember Surah Hud? {{11:112|So remain on a right course as you have been commanded}}. Staying on the right course (*istiqamah*) is everywhere.
+{{10:89|So remain on a right course}}. In Surah Hud: {{11:112|So remain on a right course as you have been commanded}}. Staying on the right course (*istiqamah*) is everywhere.
 
 ## I believe
 
@@ -104,7 +104,7 @@ Now? After all these years? After you slaughtered the children? After you tortur
 
 Al-Sa'di notes: "Because their faith had become a faith of seeing with their own eyes, like the faith of someone who has arrived at the Resurrection, and the faith that benefits is only faith in the unseen."
 
-In other words, when you see the punishment with your own eyes, faith no longer has any value. Everyone would believe if they saw.
+In other words, when you see the punishment with your own eyes, faith no longer benefits you. Everyone would believe if they saw.
 
 So don't put it off. Repentance has a time. And no one knows when their time runs out.
 
@@ -197,7 +197,7 @@ Al-Sa'di explains: "You are not able to do that, and it is not within your power
 
 And this is a comfort for every father and mother. For everyone who calls others to Allah. Your job is to call, to advise, to raise. But faith can't be imposed.
 
-Remember Surah Hud? Noah (Nuh) said: {{11:28|should we force it upon you while you are averse to it}}.
+In Surah Hud, Noah (Nuh) said: {{11:28|should we force it upon you while you are averse to it}}.
 
 ## Observe
 
@@ -265,7 +265,7 @@ And at the beginning: {{10:2|Have the people been amazed that We revealed [revel
 
 In other words: don't be amazed. This is the truth. Follow it.
 
-And remember Surah Hud? It begins straight after Yunus: {{11:1|a Book whose verses are perfected}}. And we said that al-Biqa'i links it to the end of Yunus.
+And Surah Hud comes straight after Yunus: {{11:1|a Book whose verses are perfected}}. And we said that al-Biqa'i links it to the end of Yunus.
 
 ## Before it: Surah At-Tawbah
 

@@ -194,13 +194,13 @@ And then they decided:
 
 {{18:16|[The youths said to one another], "And when you have withdrawn from them and that which they worship other than Allah, retreat to the cave. Your Lord will spread out for you of His mercy and will prepare for you from your affair facility}}.
 
-Notice the word {{18:16|you have withdrawn from them}}, *i'tazaltumuhum*. Remember Abraham (Ibrahim, peace be upon him) in Surah Maryam? {{19:48|And I will leave you and those you invoke other than Allah}}. In Arabic it's the same verb, *a'tazilukum*, "I will withdraw from you." And the same thing happened: he withdrew, so Allah gave to him.
+Notice the word {{18:16|you have withdrawn from them}}, *i'tazaltumuhum*. In Surah Maryam, Abraham (Ibrahim, peace be upon him) says: {{19:48|And I will leave you and those you invoke other than Allah}}. In Arabic it's the same verb, *a'tazilukum*, "I will withdraw from you." And the same thing happened: he withdrew, so Allah gave to him.
 
 And here the youths withdrew, and the promise was: {{18:16|Your Lord will spread out for you of His mercy}}.
 
 And al-Sa'di says that they combined "disowning their own power and strength and turning to Allah for their affairs to be set right, and calling on Him for that, with trusting in Allah that He would do it."
 
-Think about the word: cave. A narrow, dark, cold place. No one wishes to live in one. But when Allah's mercy is in it, it becomes wider than palaces.
+Think about the word: cave. A desolate place, far from people. No one wishes to live in one. But when Allah spreads His mercy in it, it becomes wider than palaces.
 
 In the next episode, you'll see how the sun passes over the cave, and the dog at the entrance. And after three hundred years, one of them goes out to buy food.
 

@@ -40,13 +40,13 @@ And stop here for a moment. Sallam ibn Mishkam knew something they had forgotten
 
 And that is exactly what happened. Al-Sa'di says: "And the revelation came to him at once from his Lord, telling him what they intended." So the Prophet ﷺ suddenly got up and went back to Madinah. His Companions caught up with him and said: you got up and we didn't even notice! So he told them.
 
-And remember the question of this whole part of the Qur'an (this *juz'*)? {{58:1|Certainly has Allah heard}}. We saw in At-Tahrim (The Prohibition) how Allah heard a secret between the Prophet ﷺ and his wife and told him of it. And we saw in Al-Munafiqun (The Hypocrites) how Allah heard the words of Ibn Ubayy and confirmed what Zayd ibn Arqam said. And here Allah heard a plot that was spoken in whispers, while they were alone together, and He saved His Prophet ﷺ from it. The same idea, but this time the price was a life.
+This whole part of the Qur'an (this *juz'*) turns around one sentence: {{58:1|Certainly has Allah heard}}. In Surah At-Tahrim (The Prohibition), Allah heard a secret between the Prophet ﷺ and his wife and told him of it. And in Al-Munafiqun (The Hypocrites), Allah heard the words of Ibn Ubayy and confirmed what Zayd ibn Arqam said. And here Allah heard a plot that was spoken in whispers, while they were alone together, and He saved His Prophet ﷺ from it. The same idea, but this time the price was a life.
 
 ## "Then do whatever you like!"
 
 After that, the Prophet ﷺ sent them word: "Leave Madinah and do not live alongside me in it; I have given you ten days." In other words, you have ten days, then leave. Because you broke the covenant, and you tried to kill me.
 
-And they began packing their things. And here someone entered the story. Someone you'll see a lot in this juz': 'Abdullah ibn Ubayy ibn Salul, the head of the hypocrites. The one we saw in Surah Al-Munafiqun saying: {{63:8|the more honored [for power] will surely expel therefrom the more humble}}.
+And they began packing their things. And here someone entered the story. Someone you'll see a lot in this juz': 'Abdullah ibn Ubayy ibn Salul, the head of the hypocrites. The one Surah Al-Munafiqun quotes saying: {{63:8|the more honored [for power] will surely expel therefrom the more humble}}.
 
 Ibn Ubayy sent them a message. He said: don't leave. "For I have two thousand men with me who will enter your fortress with you and die defending you." And he told them that Qurayzah (Banu Qurayzah, another Jewish tribe of Madinah) and their allies from Ghatafan would stand with them too.
 
@@ -146,6 +146,8 @@ So the ayah came down telling both sides: the one who cut and the one who left, 
 
 And what is a *linah* (Saheeh International: "[their] palm trees")? Ibn 'Ashur says it is "the palm tree with good fruit." That's why the cutting was painful for them. And the aim, as the ayah says: {{59:5|and so He would disgrace the defiantly disobedient}}. In other words, to break their stubbornness, and show them that what they were holding on to would not help them.
 
+And be careful: this was in a declared war after they had broken the treaty, and it was by the Prophet's ﷺ order and for a military aim, so that they would come down from their fortresses. In other words, it is not an open permission to destroy, and the jurists have detailed when it is allowed to destroy the enemy's property in war and when it is not.
+
 ## Wealth that came to you without effort
 
 {{59:6|And what Allah restored [of property] to His Messenger from them - you did not spur for it [in an expedition] any horses or camels, but Allah gives His messengers power over whom He wills, and Allah is over all things competent}}
@@ -176,7 +178,7 @@ Picture it like this. There's a ball. And the ball is thrown among just five peo
 
 And Ibn 'Ashur mentions that this was a cure for an old custom among the Arabs. The commander of an army used to take special things for himself from the spoils. So the ayah came intending "to abolish what had been customary among the Arabs before Islam, of the army commander keeping certain things of the spoils for himself."
 
-And this ayah, even though it came down about a particular kind of wealth, teaches you a big principle: Allah does not want wealth to pile up with one group, passing around among them, while everyone else looks on.
+And this ayah, even though it came down about a particular kind of wealth, teaches you a big principle. Ibn 'Ashur says that among the aims of the Shari'ah is that wealth circulates in the community "by a firm system": by zakah, inheritance, expiations and *fay'*. In other words, the Shari'ah gets wealth to those in need by its own ways; it doesn't blame lawful wealth or permit taking anyone's property without right.
 
 ## {{59:7|And whatever the Messenger has given you - take}}
 
@@ -210,7 +212,7 @@ And Allah described them with a single description: {{59:8|Those are the truthfu
 
 What does "the truthful" mean here? Ibn Kathir says: "That is: these are the ones who proved their words true by their deeds." In other words, they said "we believe," and then they did something that proved that word. It wasn't just a word on the tongue.
 
-And remember Surah As-Saff? {{61:2|why do you say what you do not do}}. These people are its exact opposite. They said, and they did.
+And in Surah As-Saff: {{61:2|why do you say what you do not do}}. These people are its exact opposite. They said, and they did.
 
 ## {{59:9|They love those who emigrated to them}}
 
@@ -262,7 +264,7 @@ In the morning the man went to the Prophet ﷺ, and the Prophet ﷺ said to him:
 
 What happened in the dark, at night, between a husband and wife, nobody saw. Allah saw it. And heard it. And sent down Qur'an about it that people will recite until the Day of Resurrection.
 
-And this is exactly the question of this juz': if Allah hears what goes on between you and your family, what changes in your home? In At-Tahrim, we saw a secret in the house of a prophet, and Allah revealed it to set it right. And here we saw a secret in the house of a man from the Ansar, and Allah revealed it to praise it. The same hearing. The same knowledge. But once to correct, and once to honor.
+And this is exactly the question of this juz': if Allah hears what goes on between you and your family, what changes in your home? In At-Tahrim, we saw a secret in the house of the Prophet ﷺ, and Allah informed him of it to correct the mistake that had happened. And here we saw a secret in the house of a man from the Ansar, and Allah revealed it to praise it. The same hearing. The same knowledge. But once to correct, and once to honor.
 
 ## {{59:9|the stinginess of his soul}}
 
@@ -331,7 +333,7 @@ In the next episode, Allah will open up the hearts of the hypocrites for you, an
 - The story of Banu al-Nadir (the blood money, "We will, O Abu al-Qasim!...," "And they went apart with one another," "Which of you will take this millstone...," the words of Sallam ibn Mishkam, "And the revelation came to him at once from his Lord, telling him what they intended," "Leave Madinah...," Ibn Ubayy's message, the words of Huyayy, "Qurayzah kept away from them...," "that they could have whatever their camels could carry, except weapons," and "This is the gist of their story as the writers of the sirah mentioned it"): al-Sa'di.
 - The explanation of ayahs 1 and 2 ("because He is the Exalted in Might, who has subdued all things...," "Because of how fortified and impregnable [their fortresses] were...," "And the noble ayah shows that they would have another gathering and banishment besides this one," "Allah's greatest soldier...," "was the very fortresses in which they had fortified themselves...," "Whoever trusts in other than Allah is let down," "So for that reason they pulled down many of their roofs, which they had admired," "So they are the ones who brought harm on themselves...," the definition of *i'tibar*, "penetrating insight and complete minds," and "The lesson is in the generality of the meaning, not in the particular cause"): al-Sa'di.
 - The explanation of ayahs 3 and 4 ("they would have had another fate, of punishment and exemplary penalty in this world," and "they showed hostility to them, fought against them, and strove to disobey them"): al-Sa'di.
-- "That is, they assumed it strongly, relying on their fortresses," "So they began destroying their houses so as to carry away with them...," the meaning of *linah*, "That is: so that the rich do not pass it around among themselves...," and "to abolish what had been customary among the Arabs before Islam...": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
+- "That is, they assumed it strongly, relying on their fortresses," "So they began destroying their houses so as to carry away with them...," the meaning of *linah*, "That is: so that the rich do not pass it around among themselves...," "by a firm system," and "to abolish what had been customary among the Arabs before Islam...": Ibn 'Ashur, al-Tahrir wa al-Tanwir.
 - The burning of the palm trees (the hadith of Ibn 'Umar in al-Bukhari), the objection of Banu al-Nadir (the narration of Ibn Ishaq and others), and the saying of Mujahid: Ibn Kathir.
 - The *fay'* ("You did not tire yourselves in getting it...," "clear and freely," the definition, the reason for the name, and "Circulating and being kept to themselves"): al-Sa'di.
 - The story of Ibn Mas'ud and Umm Ya'qub (the narration of Ahmad): Ibn Kathir.

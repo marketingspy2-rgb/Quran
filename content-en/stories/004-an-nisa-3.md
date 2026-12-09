@@ -115,7 +115,7 @@ They'll wish they could turn into dust.
 
 This came before the full prohibition of wine. And al-Sa'di says: "And this noble ayah is abrogated by the absolute prohibition of wine."
 
-Remember Al-Ma'idah (The Table Spread)? {{5:91|So will you not desist}}. That's where the final prohibition is.
+In Surah Al-Ma'idah (The Table Spread): {{5:91|So will you not desist}}. That's where the final prohibition is.
 
 But there's a lesson in it to this day. {{4:43|until you know what you are saying}}.
 
@@ -155,7 +155,7 @@ And remember the first episode of Al-Ma'idah? The believers said: {{5:7|We hear 
 
 This is an ayah that gives you fear and hope together.
 
-Shirk (associating partners with Allah): it isn't forgiven. And everything else: it can be.
+Shirk (associating partners with Allah): whoever dies upon it is not forgiven. And every sin below it, small or great: it is under Allah's will; if He wills He forgives it, and if He wills He punishes for it.
 
 But pay attention. Al-Sa'di says: "And this noble ayah concerns the one who does not repent. As for the one who repents, shirk is forgiven him, and whatever is less than it."
 

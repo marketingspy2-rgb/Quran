@@ -215,5 +215,6 @@
 .qf-nav{position:absolute;top:calc(31.25cqw - 22px);z-index:6;width:44px;height:44px;border:0;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.35);color:#fff;cursor:pointer;opacity:.75;transition:opacity .2s}
 .qf-nav:hover,.qf-nav:focus-visible{opacity:1}
 .qf-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.qf-nav-n{left:8px}.qf-nav-p{right:8px}
+.qf-nav-n{inset-inline-end:8px}.qf-nav-p{inset-inline-start:8px}
+.qf-nav:dir(ltr) svg{transform:scaleX(-1)}
 .qf-stage.done .qf-nav-n{display:none}

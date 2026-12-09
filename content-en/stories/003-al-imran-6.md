@@ -64,7 +64,7 @@ And then three commands:
 - **And ask forgiveness for them.** For the right of Allah.
 - **And consult them.** Even after they made a mistake, take their opinion.
 
-And this is amazing. Because the consultation itself happened before Uhud! The Prophet ﷺ consulted them, and he had wanted to stay in Madinah. And most of them said: let's go out. And he went out. And what happened, happened.
+And this is amazing. Because the consultation itself happened before Uhud! The Prophet ﷺ consulted them, and he had wanted to stay in Madinah. And most of them said: let's go out. And he went out. And then what happened, happened, when the archers disobeyed the order.
 
 And even so, Allah says: and consult them.
 
@@ -112,7 +112,7 @@ In the middle of the talk about defeat, Allah reminds them: you have the greates
 
 {{3:164|reciting to them His verses and purifying them and teaching them the Book and wisdom}}.
 
-And remember Al-Baqarah (The Cow)? The supplication of Abraham (Ibrahim): {{2:129|Our Lord, and send among them a messenger from themselves who will recite to them Your verses}}. And here is the answer.
+And in Surah Al-Baqarah (The Cow), the supplication of Abraham (Ibrahim): {{2:129|Our Lord, and send among them a messenger from themselves who will recite to them Your verses}}. And here is the answer.
 
 ## From where is this?
 
@@ -230,7 +230,7 @@ And al-Sa'di says: "The Prophet ﷺ was eager for people's good and worked hard 
 
 {{3:178|And let not those who disbelieve ever think that [because] We extend their time [of enjoyment] it is better for them. We only extend it for them so that they may increase in sin}}.
 
-And remember Al-A'raf (The Heights)? {{7:182|We will progressively lead them [to destruction] from where they do not know}}. The same idea. Being given more time isn't always a good thing.
+And in Surah Al-A'raf (The Heights): {{7:182|We will progressively lead them [to destruction] from where they do not know}}. The same idea. Being given more time isn't always a good thing.
 
 {{3:179|Allah would not leave the believers in that [state] you are in [presently] until He separates the evil from the good}}.
 

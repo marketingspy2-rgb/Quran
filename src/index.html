@@ -16,14 +16,12 @@
 <script>/* /themes opens the brand-identity design proposals page */if(/^\/themes\/?$/.test(location.pathname))location.replace('/themes.html'+location.hash)</script>
 <link rel="alternate" hreflang="en" href="en/index.html">
 <script>/* the reader picked another language last time: open it (only the languages that are live) */try{var ql=localStorage.getItem('qisas-lang');if(/*LIVE*/["en"].indexOf(ql)>=0&&!/edit/.test(location.hash))location.replace(ql+'/index.html'+location.search+location.hash)}catch(e){}</script>
-<script>/* before the app's own script arrives (a megabyte on a slow line): the saved page colour and text size, and what shows meanwhile: the story this page opens on (BOOT has its first lines), or a quiet loading mark. data-new marks a first-ever visit. */(function(){try{var d=document.documentElement,B=window.BOOT||{},s={};try{s=JSON.parse(localStorage.getItem('qisas-v2')||'{}')||{}}catch(e){}if(s.theme&&s.theme!=='auto')d.setAttribute('data-theme',s.theme);var z=[17,19,21,23,25][s.size==null?1:s.size];if(z)d.style.setProperty('--fs',z+'px');var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(!s.seen)d.setAttribute('data-new','1');var hid=(window.SITE_CFG&&SITE_CFG.surahs&&SITE_CFG.surahs.hidden)||[];d.setAttribute('data-boot',B.slug&&(h||(s.seen?'':B.first))===B.slug&&hid.indexOf(B.num)<0?'story':'load')}catch(e){}})();</script>
+<script>/* before the app's own script arrives (a megabyte on a slow line): (and the cover of that story asked for first) the saved page colour and text size, and what shows meanwhile: the story this page opens on (BOOT has its first lines), or a quiet loading mark. data-new marks a first-ever visit. */(function(){try{var d=document.documentElement,B=window.BOOT||{},s={};try{s=JSON.parse(localStorage.getItem('qisas-v2')||'{}')||{}}catch(e){}if(s.theme&&s.theme!=='auto')d.setAttribute('data-theme',s.theme);var z=[17,19,21,23,25][s.size==null?1:s.size];if(z)d.style.setProperty('--fs',z+'px');var h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(!s.seen)d.setAttribute('data-new','1');var hid=(window.SITE_CFG&&SITE_CFG.surahs&&SITE_CFG.surahs.hidden)||[];d.setAttribute('data-boot',B.slug&&(h||(s.seen?'':B.first))===B.slug&&hid.indexOf(B.num)<0?'story':'load');if(B.img&&d.getAttribute('data-boot')==='story'){var l=document.createElement('link');l.rel='preload';l.as='image';l.href=B.img;l.setAttribute('fetchpriority','high');document.head.appendChild(l)}}catch(e){}})();</script>
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preload" href="fonts/vazirmatn-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/vazirmatn-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-/*CSS*/
-</style>
+<link rel="stylesheet" href="__ASSETS__app.__VERSION__.css">
 </head>
 <body>
 
@@ -114,6 +112,13 @@
 
 <!-- story -->
 <article class="view" id="read" hidden>
+  <div class="topbar" id="topbar">
+    <a class="round" href="#home" id="backBtn" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <p class="topbar-title" id="topTitle"></p>
+    <button class="round" id="topLink" type="button" aria-label="شارك رابط القصة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M5 13v6h14v-6"/></svg></button>
+    <button class="round" id="aa" type="button" aria-label="إعدادات القراءة"><span class="aa">Aa</span></button>
+    <i class="rprog" id="rProg" aria-hidden="true"></i>
+  </div>
   <div class="cover" id="cover">
     <div class="cover-art" id="coverArt"></div>
     <div class="cover-shade"></div>
@@ -125,11 +130,11 @@
     </div>
   </div>
   <div class="sheet-body" id="sheetBody">
-    <!-- a first-ever visit opens on a story, not on a welcome screen: one line says where the visitor is (shown by html[data-new]) -->
-    <aside class="hi" id="hi"><p><b>أهلًا بك في قصص السور</b><span>كل سورة في القرآن محكية لك قصة من أولها لآخرها، وهذي وحدة منها.</span></p><div class="hi-acts"><a class="hi-all" href="#library">تصفّح كل السور</a><a class="lang-sw" href="en/index.html" lang="en" hreflang="en" data-lang="en">English</a></div></aside>
     <div class="recap" id="recap" hidden></div>
     <nav class="pgbar" id="pgBar" aria-label="صفحات السورة" hidden></nav>
     <div id="rBody" class="prose"></div>
+    <!-- a first-ever visit opens on a story, not on a welcome screen: after the story, one line says where the visitor is and the way to the rest (shown by html[data-new]); nothing stands between the cover and the first line -->
+    <aside class="hi" id="hi"><p><b>أهلًا بك في قصص السور</b><span>كل سورة في القرآن محكية لك قصة من أولها لآخرها، وهذي وحدة منها.</span></p><div class="hi-acts"><a class="hi-all" href="#library">تصفّح كل السور</a><a class="lang-sw" href="en/index.html" lang="en" hreflang="en" data-lang="en">English</a></div></aside>
     <div class="finish" id="after">
       <div class="finish-card" id="finishCard">
         <div class="finish-art" id="finishArt"></div>
@@ -162,13 +167,6 @@
 
   <div class="pg-hint" id="pgHint" hidden aria-hidden="true"><span class="pg-hand"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-1.5a1.5 1.5 0 013 0V11m0-1a1.5 1.5 0 013 0v4.5a6 6 0 01-6 6h-1a6 6 0 01-4.7-2.3L4.2 15a1.6 1.6 0 012.4-2.1L9 15"/></svg></span><span>اسحب يمين للصفحة الجاية، ويسار للي قبلها</span></div>
 
-  <div class="topbar" id="topbar">
-    <a class="round" href="#home" id="backBtn" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-    <p class="topbar-title" id="topTitle"></p>
-    <button class="round" id="topLink" type="button" aria-label="شارك رابط القصة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M5 13v6h14v-6"/></svg></button>
-    <button class="round" id="aa" type="button" aria-label="إعدادات القراءة"><span class="aa">Aa</span></button>
-    <i class="rprog" id="rProg" aria-hidden="true"></i>
-  </div>
   <div class="dock" id="dock">
     <div class="ring" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="ring-bg"/><circle cx="18" cy="18" r="15.5" class="ring-fg" id="ringFg"/></svg></div>
     <div class="dock-text"><span id="dockPct">٠٪</span><span class="dock-left" id="dockLeft"></span></div>
@@ -253,19 +251,9 @@
 
 <canvas id="confetti" aria-hidden="true"></canvas>
 <noscript><p style="padding:2rem">التطبيق يحتاج تفعيل JavaScript.</p></noscript>
-<script>
-const STORIES = "__DATA__";
-const MUSHAF = "__MUSHAF__";
-const MUSHAF_START = "__MUSHAF_START__";
-const GLOSS = "__GLOSS__";
-const TADABBUR_DATA = "__TADABBUR__";
-const WONDERS = "__WONDERS__";
-const LATAIF_DATA = "__LATAIF__";
-const EXTRA_DATA = "__EXTRA__";
-const TEACHER_DATA = "__TEACHER__";
-const SITE_DATA = "__SITE__";
-const VERSION = "__VERSION__";
-/*JS*/
-</script>
+<!-- the app itself, with its data: one file per version (scripts/build.mjs), kept by the browser until the next version -->
+<!-- the rest of the styles (sections, languages): the story above shows without waiting for them; the deferred script runs once they are in -->
+<link rel="stylesheet" href="__ASSETS____LATECSS__">
+<script src="__ASSETS__app.__VERSION__.js" defer></script>
 </body>
 </html>

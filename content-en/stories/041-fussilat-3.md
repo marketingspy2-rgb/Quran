@@ -100,7 +100,7 @@ Think about that: every date on every palm tree in the world. Every grape. Every
 
 And {{41:47|nor does a female conceive or give birth except with His knowledge}}. Every pregnancy. Every birth. Human or animal.
 
-Remember Ash-Shura? {{42:49|He gives to whom He wills female [children], and He gives to whom He wills males}}. The same knowledge.
+In Surah Ash-Shura: {{42:49|He gives to whom He wills female [children], and He gives to whom He wills males}}. The same knowledge.
 
 ## Man
 
@@ -124,7 +124,7 @@ Meaning: I deserve it. I worked for it. I'm the one who got it.
 
 Al-Sa'di explains: "That is: it came to me because I am worthy of it, and I have earned it."
 
-Remember Pharaoh? {{43:51|does not the kingdom of Egypt belong to me}}. The same kind of soul.
+In Surah Pharaoh: {{43:51|does not the kingdom of Egypt belong to me}}. The same kind of soul.
 
 And he goes on: {{41:50|and [even] if I should be returned to my Lord, indeed, for me there will be with Him the best}}. In other words, even if there is a Hereafter, I'm sure to be comfortable there too.
 
@@ -138,7 +138,7 @@ So in good times he forgets. In hard times he remembers.
 
 Al-Sa'di sums it up: "No patience in adversity and no gratitude in ease, except for the one whom Allah guides and favors."
 
-Remember Ash-Shura? {{42:33|for everyone patient and grateful}}. This is the exact opposite. Ash-Shura described the believer: patient in hardship, grateful in ease. Fussilat describes the human being who hasn't been guided: neither patient nor grateful.
+In Surah Ash-Shura: {{42:33|for everyone patient and grateful}}. This is the exact opposite. Ash-Shura described the believer: patient in hardship, grateful in ease. Fussilat describes the human being who hasn't been guided: neither patient nor grateful.
 
 ## One last question
 
@@ -210,7 +210,7 @@ Ad-Dukhan: this is what happens to the one who sets himself up high. Pharaoh {{4
 
 Az-Zukhruf: some people follow their fathers: {{43:22|Indeed, we found our fathers}}. Some people follow gold. And some people let themselves be fooled: {{43:54|So he bluffed his people, and they obeyed him}}.
 
-Ash-Shura: the religion is one, from Noah (Nuh) to Muhammad. {{42:13|not be divided therein}}. {{42:15|remain on a right course as you are commanded and do not follow their inclinations}}. And the qualities of those who followed: they rely on Allah, they forgive, and they consult one another.
+Ash-Shura: the religion is one, from Noah (Nuh, peace be upon him) to Muhammad ﷺ. {{42:13|not be divided therein}}. {{42:15|remain on a right course as you are commanded and do not follow their inclinations}}. And the qualities of those who followed: they rely on Allah, they forgive, and they consult one another.
 
 Fussilat: 'Utbah listened, but didn't follow. Quraysh said: don't listen. And the final answer: {{41:30|Indeed, those who have said, "Our Lord is Allah " and then remained on a right course}}.
 
@@ -224,7 +224,7 @@ And Ghafir begins with something that carries on what we've been saying about re
 
 {{40:3|The forgiver of sin}}. In other words, if you haven't stood as firm as you should, the door is open.
 
-And in it is the story of a man from Pharaoh's people. A man who was in Pharaoh's own palace, among the very people Pharaoh had "bluffed" (the Arabic word *istakhaffa* literally means he made them light, easy to push around). But this man wouldn't be pushed. He stood up and spoke the word of truth.
+And in it is the story of a believing man from Pharaoh's people, who concealed his faith. He lived among the very people whose minds Pharaoh had "bluffed" (the Arabic word *istakhaffa* literally means he made them light, easy to push around). But this man wouldn't be pushed. He stood up and spoke the word of truth.
 
 <details>
 <summary>Sources</summary>

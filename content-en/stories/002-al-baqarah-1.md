@@ -24,7 +24,7 @@ Al-Biqa'i also says that the bringing back to life in the story of the cow came 
 
 The meaning: an ordinary cow. Ordinary people. A piece of meat. And a dead man stands up. So that you know that all the power belongs to Allah, not to the cause.
 
-The surah has other names too. Al-Biqa'i says: "And it was called al-Zahra' (the Radiant One) because it lights up the road of guidance." Remember Ali 'Imran (The Family of 'Imran)? It comes after al-Zahra'. And the two of them together are "al-Zahrawan," the Two Radiant Ones.
+The surah has other names too. Al-Biqa'i says: "And it was called al-Zahra' (the Radiant One) because it lights up the road of guidance." And Surah Ali 'Imran (The Family of 'Imran) is the second radiant one. And the two of them together are "al-Zahrawan," the Two Radiant Ones.
 
 Al-Biqa'i also mentions that it is called "al-Sanam," the Hump. You know a camel's hump? It's the highest point on it. (There is a hadith about this in al-Tirmidhi: "Everything has a hump, and the hump of the Qur'an is Surah Al-Baqarah," but its chain of narration is da'if (weak).)
 
@@ -40,7 +40,7 @@ These are three separate letters of the Arabic alphabet. Al-Sa'di, one of the we
 
 {{2:2|This is the Book about which there is no doubt, a guidance for those conscious of Allah}}.
 
-Remember Al-Fatihah? It ends with a prayer: {{1:6|Guide us to the straight path}}. O Lord, guide us.
+Al-Fatihah, just before it in the mushaf, ends with a prayer: {{1:6|Guide us to the straight path}}. O Lord, guide us.
 
 And the beginning of Al-Baqarah? The answer: {{2:2|This is the Book about which there is no doubt, a guidance}}.
 
@@ -220,7 +220,7 @@ After describing the three kinds of people, a call to everyone:
 
 This is the first call in the mushaf (the written copy of the Qur'an): {{2:21|O mankind}}.
 
-Remember An-Nisa' (The Women)? It begins: {{4:1|O mankind, fear your Lord}}. And al-Biqa'i said that Ali 'Imran came "to establish the all-embracing call" in this very ayah.
+Surah An-Nisa' (The Women) begins: {{4:1|O mankind, fear your Lord}}. And al-Biqa'i said that Ali 'Imran came "to establish the all-embracing call" in this very ayah.
 
 {{2:22|[He] who made for you the earth a bed [spread out] and the sky a ceiling}}.
 

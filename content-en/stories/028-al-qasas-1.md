@@ -254,7 +254,7 @@ The news spread. And the eminent ones, the chiefs of Pharaoh's people, conferred
 
 {{28:20|O Moses, indeed the eminent ones are conferring over you [intending] to kill you, so leave [the city]; indeed, I am to you of the sincere advisors}}.
 
-And remember in Surah Ya-Sin? {{36:20|And there came from the farthest end of the city a man, running}}. The same picture. A man from the far end of the city, running to give advice.
+And in Surah Ya-Sin: {{36:20|And there came from the farthest end of the city a man, running}}. The same picture. A man from the far end of the city, running to give advice.
 
 {{28:21|So he left it, fearful and anticipating [apprehension]. He said, "My Lord, save me from the wrongdoing people}}.
 

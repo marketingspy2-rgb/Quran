@@ -206,7 +206,7 @@ And al-Sa'di says about the Levant: "And part of the blessing of the Levant is t
 
 Leaders (*a'immah*). And al-Sa'di says: "And that was because they were patient, and they were certain of Allah's signs."
 
-Do you remember this sentence? Patience and certainty. You saw it in Surah Al-Furqan (The Criterion) and As-Sajdah (The Prostration). Here it comes back.
+Patience and certainty, the two together, come in Surah Al-Furqan (The Criterion) and As-Sajdah (The Prostration). Here they come back.
 
 And al-Sa'di says: "And a servant does not become a leader until he calls to the command of Allah."
 

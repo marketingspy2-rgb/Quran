@@ -80,8 +80,8 @@
 "  const hasQR = BRAND && spec.qr !== false && drawQR(x, linkOf(spec), R - qs, fy, qs);\n  x.textAlign = 'right'; x.fillStyle = '#fff'; x.font = `700 ${Math.round(36 * u)}px ${FONT}`;\n  const ax = R - (hasQR ? qs + 26 * u : 0);"
 ],
 [
-"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`;\n  x.direction = 'ltr'; if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }\n  x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;\n  const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');",
-"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`;\n  if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u);\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`; x.fillText('Scan to keep reading', ax, fy + 128 * u); }\n  x.textAlign = 'left'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px ${FONT}`;\n  const src = spec.src ? (/^Source/.test(spec.src) ? spec.src : 'Source: ' + spec.src) : (V ? (V.mean ? 'Arabic: the mushaf · Meaning: Saheeh International' : 'Ayah text from the mushaf') : '');"
+"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`;\n  x.direction = 'ltr'; if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }\n  x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;\n  let src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');\n  // doubts, rulings and the Names of Allah: the card says it is a draft not yet reviewed by a scholar\n  if (/^#(shubuhat|ahkam|asma|naskh)\\b/.test(location.hash)) src += (src ? ' · ' : '') + 'مسودة لم يراجعها مختص شرعي';",
+"  x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`;\n  if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u);\n  if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px ${FONT}`; x.fillText('Scan to keep reading', ax, fy + 128 * u); }\n  x.textAlign = 'left'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px ${FONT}`;\n  let src = spec.src ? (/^Source/.test(spec.src) ? spec.src : 'Source: ' + spec.src) : (V ? (V.mean ? 'Arabic: the mushaf · Meaning: Saheeh International' : 'Ayah text from the mushaf') : '');\n  if (/^#(shubuhat|ahkam|asma|naskh)\\b/.test(location.hash)) src += (src ? ' · ' : '') + 'A draft, not yet reviewed by a scholar';"
 ],
 [
 "srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));",
@@ -206,5 +206,9 @@
 [
 "  const cut = t.slice(0, n), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('؟ '), cut.lastIndexOf('! '));",
 "  const cut = t.slice(0, n), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));"
+],
+[
+"b.setAttribute('aria-label', 'اصنع بطاقة للمشاركة');",
+"b.setAttribute('aria-label', 'Make a share card');"
 ]
 ]

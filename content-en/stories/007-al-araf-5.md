@@ -10,7 +10,7 @@ Now comes the longest story in the surah: the story of Moses (Musa, peace be upo
 
 Five prophets, a few ayahs (verses) each. And Moses (peace be upon him)? Almost a third of the surah.
 
-Do you remember Surah Al-Qasas? And Ta-Ha? Moses is the prophet the Qur'an mentions more than any other. And in every surah there's a different angle.
+Moses's story comes in Al-Qasas, Ta-Ha and elsewhere. He is the prophet the Qur'an mentions more than any other. And in every surah there's a different angle.
 
 Here in Al-A'raf, the angle is: Moses with Pharaoh, and then Moses with his own people. So it wasn't only with the enemy. Even with the people who believed with him, there was hardship.
 
@@ -270,7 +270,7 @@ Remember what Moses (peace be upon him) said? {{7:128|Indeed, the earth belongs 
 
 {{7:137|And the good word of your Lord was fulfilled for the Children of Israel because of what they had patiently endured}}.
 
-{{7:137|because of what they had patiently endured}}. And do you remember Surah Ar-Ra'd? {{13:24|Peace be upon you for what you patiently endured}}.
+{{7:137|because of what they had patiently endured}}. And in Surah Ar-Ra'd: {{13:24|Peace be upon you for what you patiently endured}}.
 
 {{7:137|And We destroyed [all] that Pharaoh and his people were producing and what they had been building}}.
 

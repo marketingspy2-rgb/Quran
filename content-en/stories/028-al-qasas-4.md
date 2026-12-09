@@ -32,7 +32,7 @@ His people gave him advice. And this advice is some of the most beautiful words 
 
 It doesn't mean never be happy. It means don't rejoice with a joy that makes you forget. Al-Sa'di says: "That is, do not rejoice in this great worldly wealth, and boast of it, and let it distract you from the Hereafter."
 
-Remember in Ar-Rum (The Romans)? {{30:36|they rejoice therein}}. The joy of arrogance, not the joy of gratitude.
+In Surah Ar-Rum (The Romans): {{30:36|they rejoice therein}}. The joy of arrogance, not the joy of gratitude.
 
 {{28:77|But seek, through that which Allah has given you, the home of the Hereafter}}.
 
@@ -94,7 +94,7 @@ And the second group: {{28:80|But those who had been given knowledge said, "Woe 
 
 Al-Sa'di explains that these people "looked at the inner reality of the world while those others looked at its outward appearance."
 
-Remember in Ar-Rum? {{30:7|They know what is apparent of the worldly life}}. The same thing. Some people see the outside, and some people see what's inside.
+In Surah Ar-Rum: {{30:7|They know what is apparent of the worldly life}}. The same thing. Some people see the outside, and some people see what's inside.
 
 And look at the last words: {{28:80|And none are granted it except the patient}}.
 
@@ -118,7 +118,7 @@ He raised himself up, so he went down under the earth.
 
 {{28:81|And there was for him no company to aid him other than Allah}}. All the servants, all the guards, all the people around him. No one could do a thing.
 
-And remember in Al-'Ankabut (The Spider)? {{29:40|and among them were those whom We caused the earth to swallow}}, and al-Sa'di said: "like Qarun." This is his whole story.
+And in Surah Al-'Ankabut (The Spider): {{29:40|and among them were those whom We caused the earth to swallow}}, and al-Sa'di said: "like Qarun." This is his whole story.
 
 And the next day: {{28:82|And those who had wished for his position the previous day began to say, "Oh, how Allah extends provision to whom He wills of His servants and restricts it! If not that Allah had conferred favor on us, He would have caused it to swallow us}}.
 

@@ -162,7 +162,7 @@ Let's understand it properly. Al-Sa'di explains it in both directions:
 
 In other words, the key to change is in your hand. If you want your condition to change for the better, start with yourself. And if you're living in blessing, be careful not to change what is in your heart.
 
-And remember Surah Ibrahim (Abraham)? {{14:7|If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe}}. The same rule.
+And in Surah Ibrahim (Abraham): {{14:7|If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe}}. The same rule.
 
 In the next episode, the thunder itself glorifies Allah. And the lightning that brings fear and hope. And the parable of the water and the foam.
 

@@ -72,7 +72,7 @@ And think about it from another angle too. The surah began with people who say o
 
 Allah did not wrong them. Al-Sa'di says it clearly: "This noble ayah shows that Allah's leading His servants astray is not injustice on His part, and they have no argument against Him; rather, it is because of something from them, for they are the ones who shut the door of guidance on themselves after they had known it."
 
-And do you remember {{66:4|your hearts have deviated}} in At-Tahrim? There the Arabic word is *saghat*: a heart can lean. And if it leans and then comes back, Allah accepts it: {{66:4|If you two [wives] repent to Allah}}. But if it leans, and persists, and keeps going, Allah makes it lean even more.
+And do you remember {{66:4|your hearts have deviated}} in At-Tahrim? There the Arabic word is *saghat*: a slight leaning away from the most perfect manners with the Prophet ﷺ, and Allah offered 'A'ishah and Hafsah (may Allah be pleased with them) repentance: {{66:4|If you two [wives] repent to Allah}}. As for the people of Moses, they swerved from the truth while knowing it, and persisted, so Allah made them swerve even more.
 
 {{61:6|And [mention] when Jesus, the son of Mary, said, "O children of Israel, indeed I am the messenger of Allah to you confirming what came before me of the Torah and bringing good tidings of a messenger to come after me, whose name is Ahmad." But when he came to them with clear evidences, they said, "This is obvious magic}}.
 

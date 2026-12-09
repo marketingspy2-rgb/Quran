@@ -34,7 +34,7 @@ This is a very subtle point. Hardness doesn't come suddenly. Nobody wakes up one
 
 Ibn Kathir describes what happened to the People of the Scripture: "When a long period passed over them, they altered the Book of Allah that was in their hands, sold it for a small price, and threw it behind their backs."
 
-Do you remember Al-Hashr (The Gathering)? The mountain that, if the Qur'an had been sent down upon it, {{59:21|you would have seen it humbled and coming apart}}. The same word: *khashi'*, "humbled," which here in Al-Hadid Saheeh International renders as "humbly submissive." The mountain would have been humbled. And the question here is: what about your heart?
+In Surah Al-Hashr (The Gathering), the mountain that, if the Qur'an had been sent down upon it, {{59:21|you would have seen it humbled and coming apart}}. The same word: *khashi'*, "humbled," which here in Al-Hadid Saheeh International renders as "humbly submissive." The mountain would have been humbled. And the question here is: what about your heart?
 
 Ibn Kathir reports from Qatadah that he had heard that Shaddad ibn Aws used to narrate from the Prophet ﷺ: "The first thing to be lifted from people is humility (*khushu'*)," and there is criticism of its chain. But the meaning is established from the Companion 'Ubadah ibn al-Samit, in al-Tirmidhi: "The first knowledge to be lifted from people is humility. Soon you will enter a congregational mosque and not see a single humble man in it."
 
@@ -148,6 +148,8 @@ Why iron here? Because the Scripture and the balance are enough for a person who
 
 {{57:25|wherein is great military might}}. Al-Sa'di says: "of the tools of war, such as weapons and armor." In other words, the force that protects justice.
 
+And Ibn Kathir says that Allah made iron "a deterrent for whoever rejects the truth and stubbornly opposes it after the proof has been established against him." In other words, first comes clarification and proof, and force after it, and it is by the rulings of the Shari'ah and in the hands of the ruler, not for everyone to use as he likes.
+
 {{57:25|and benefits for the people}}. Al-Sa'di says: "That is what is seen of its benefit in all kinds of industries, crafts, vessels and ploughing tools, so much so that hardly anything exists that does not need iron."
 
 Think about it today. Your car, your phone, your house, bridges, hospitals. All of them need iron. Allah sent it down, and in it there is strength, and in it there is benefit.
@@ -222,6 +224,7 @@ Al-Waqi'ah begins with a Day about which there is no doubt: {{56:1|When the Occu
 - "When a long period passed over them, they altered the Book of Allah...," Qatadah's report from Shaddad ibn Aws ("The first thing to be lifted from people is humility"), the explanation of the ayah about giving life to the earth ("In it is a hint that He, the Exalted, softens hearts after their hardness..."), "Having mentioned the happy ones and where they end up, He went on to mention the wretched ones...," the explanation of "pleases the tillers" and the stages of a person's life, and 'Ikrimah's saying ("There is no one who does not rejoice and grieve..."): Ibn Kathir.
 - The explanation of "amusement and diversion and adornment and boasting and competition in increase," "the enjoyment of delusion," the racing, "All of it has been written in the Preserved Tablet...," "the joy of arrogance and insolence...," the balance, the iron ("of the tools of war...," "That is what is seen of its benefit...," "So that He, the Exalted, may set up the market of testing...," and "in the state of the unseen..."), monasticism ("That is why the Christians were softer...," "Monasticism is worship...," and "So they fell short in two ways..."), and *kiflayn*: al-Sa'di.
 - The hadith "Three people will be given their reward twice...": al-Bukhari and Muslim, from Ibn Kathir.
+- Iron as "a deterrent for whoever rejects the truth and stubbornly opposes it after the proof has been established against him": Ibn Kathir.
 - The meaning of "We sent down iron" as creating and bestowing: Ibn 'Ashur, al-Tahrir wa al-Tanwir; and al-Qurtubi.
 
 </details>

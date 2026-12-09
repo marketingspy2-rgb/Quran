@@ -80,7 +80,7 @@ And notice the word *ihsan*. *Ihsan* is higher than simply doing the right thing
 
 {{55:62|And below them both}}: in other words, lower than those two. And al-Sa'di says that these two are "for the companions of the right."
 
-Do you remember Al-Waqi'ah (The Inevitable Event)? There, there are "the forerunners" (*al-sabiqun*) and "the companions of the right" (*ashab al-yamin*). And here is the same division, but in gardens. The first two gardens are for those brought near. And the second two gardens are for the companions of the right.
+In Surah Al-Waqi'ah (The Inevitable Event) there are "the forerunners" (*al-sabiqun*) and "the companions of the right" (*ashab al-yamin*). And here is the same division, but in gardens. The first two gardens are for those brought near. And the second two gardens are for the companions of the right.
 
 And there is a hadith in al-Bukhari and Muslim, which Ibn Kathir mentioned, from Abu Musa: "Two gardens of silver, their vessels and everything in them, and two gardens of gold, their vessels and everything in them; and nothing stands between the people and their looking at their Lord, the Mighty and Majestic, except the cloak of grandeur over His Face, in the Garden of 'Adn."
 

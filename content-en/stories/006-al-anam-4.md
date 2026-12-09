@@ -104,7 +104,7 @@ And {{6:96|for calculation}} (*husban*). The sun and the moon run by precise cal
 
 {{6:97|And it is He who placed for you the stars that you may be guided by them through the darknesses of the land and sea}}.
 
-Do you remember Abraham? His people worshipped the stars. And here Allah says: the stars aren't gods. The stars are signposts that guide you on your way.
+Abraham's people worshipped the stars. And here Allah says: the stars aren't gods. The stars are signposts that guide you on your way.
 
 {{6:98|And it is He who produced you from one soul and [gave you] a place of dwelling and of storage}}.
 

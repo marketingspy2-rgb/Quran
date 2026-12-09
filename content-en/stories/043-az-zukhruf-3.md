@@ -206,7 +206,7 @@ And right after it: {{43:82|Exalted is the Lord of the heavens and the earth, Lo
 
 {{43:84|And it is Allah who is [the only] deity in the heaven, and on the earth [the only] deity. And He is the Wise, the Knowing}}
 
-{{43:83|converse vainly and amuse themselves}}. The Arabic is *yakhudu wa yal'abu*, "wade in and play": the same playing we saw in Ad-Dukhan: {{44:9|But they are in doubt, amusing themselves}}.
+{{43:83|converse vainly and amuse themselves}}. The Arabic is *yakhudu wa yal'abu*, "wade in and play": the same playing that Surah Ad-Dukhan mentions: {{44:9|But they are in doubt, amusing themselves}}.
 
 And then a tremendous ayah: {{43:84|And it is Allah who is [the only] deity in the heaven, and on the earth [the only] deity}}.
 

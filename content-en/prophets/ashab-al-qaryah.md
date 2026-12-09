@@ -29,16 +29,7 @@
     {"title": "One shout puts out, and one shout gathers", "refs": ["36:29|إن كانت إلا صيحة واحدة فإذا هم خامدون", "36:53|إن كانت إلا صيحة واحدة فإذا هم جميع لدينا محضرون"], "note": "The same sentence twice in the same surah. The first is about the destruction of the people of the town in this world, and the second is about all people rising on the Day of Resurrection. The One who put them out with a shout gathers them with a shout."},
     {"title": "Human beings like us: the old answer", "refs": ["36:15|ما أنتم إلا بشر مثلنا", "14:10|إن أنتم إلا بشر مثلنا", "26:154|ما أنت إلا بشر مثلنا"], "note": "The same objection repeats itself, town after town. Al-Sa'di calls it the answer that has always been well known among everyone who rejected the call of the messengers, and Ibn Kathir counts it as the doubt of many of the nations that denied."}
   ],
-  "sensitive": [
-    "Who were the messengers? The apparent meaning of the ayah is that Allah is the One who sent them, and this is what we went with, following Ibn Kathir and al-Sa'di. Qatadah said they were messengers of the Messiah (peace be upon him), and Ibn 'Ashur and al-Biqa'i went with this view. We mentioned the disagreement briefly and transmitted Ibn Kathir's objection in his own words. The reviewer needs to look at the way it is presented.",
-    "The name of the town: we didn't name it. We reported that some of the early generations said Antioch and that Ibn Kathir found it problematic. Ibn 'Ashur built his tafsir on Antioch and on the Book of Acts, and we deliberately left all of that out because it comes from the reports of the People of the Scripture.",
-    "The man's name (Habib, and that he was a carpenter, his illness, and his charity): reports Ibn Kathir mentioned from Ibn Ishaq and others. We didn't mention them in the telling, and said the Qur'an doesn't name him.",
-    "The killing of the man: the Qur'an doesn't state the killing explicitly, and the scholars of tafsir (al-Sa'di, Ibn Kathir and Ibn 'Ashur) understood it from the command to enter Paradise coming directly after his words. We transmitted al-Sa'di's wording exactly and left out the reports about how he was killed.",
-    "His saying \"so listen to me\": is it addressed to his people or to the messengers? We mentioned both views as found in Ibn Kathir, without any preference of our own.",
-    "The shout: the view of Ibn Kathir and al-Biqa'i that it was Gabriel (peace be upon him) who shouted at them is transmitted from the scholars of tafsir without a hadith traced to the Prophet, so we kept to al-Sa'di's wording that it was a sound spoken by one of Allah's angels, and attributed it to him.",
-    "Ibn Kathir's statement that after the Torah was revealed, Allah did not destroy a nation with a general punishment: he used it in rejecting the view of Antioch, and we did not build on it any dating of the story.",
-    "The hadith of 'Urwah ibn Mas'ud (\"His example is like the example of the man of Ya-Sin\") was mentioned by Ibn Kathir from the narration of Ibn Abi Hatim, and it is outside the two Sahihs, so we didn't mention it."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: the tafsir of Surah Ya-Sin 13 to 32",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Surah Ya-Sin 13 to 32, including his discussion of the view of Antioch and the messengers of the Messiah",

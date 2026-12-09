@@ -4,7 +4,7 @@
 
 This surah begins with three words: {{58:1|Certainly has Allah heard}}. And the story it opens with isn't about an army, or a plot, or a tribe. The story is about an elderly woman, her old husband, and a word he said when he was angry.
 
-If you're reading in order, this is the last stop in the Juz' of *Qad Sami'a* (one of the thirty parts the Qur'an is divided into). Ever since the start of this juz', from Surah At-Tahrim (The Prohibition), I've been telling you that the journey would end here. And we saw Allah hearing at every stop. He heard a secret in the house of the Prophet ﷺ in At-Tahrim. He heard Ibn Ubayy's words in Al-Munafiqun (The Hypocrites). He heard Hatib's hidden letter in Al-Mumtahanah (The Woman to Be Examined). He heard the millstone plot, and saw the lamp that was put out, in Al-Hashr (The Gathering). And now we've reached the surah that calls this thing by its name.
+If you're reading in order, this is the last stop in the Juz' of *Qad Sami'a* (one of the thirty parts the Qur'an is divided into). Ever since the start of this juz', from Surah At-Tahrim (The Prohibition), I've been telling you that the journey would end here. And we saw Allah hearing at every stop. He heard a secret in the house of the Prophet ﷺ in At-Tahrim. He heard Ibn Ubayy's words in Al-Munafiqun (The Hypocrites). He knew of Hatib's hidden letter in Al-Mumtahanah (The Woman to Be Examined). He heard the millstone plot, and saw the lamp that was put out, in Al-Hashr (The Gathering). And now we've reached the surah that calls this thing by its name.
 
 Allah chose to open the surah called "Certainly has Allah heard" with a quarrel between a husband and his wife. And that is exactly the question of this whole juz': if Allah hears even what goes on between you and your family, what would change in your home?
 
@@ -126,6 +126,8 @@ But notice the end of the ayah: {{58:2|But indeed, Allah is Pardoning and Forgiv
 
 There's a lesson here for homes. How many times is a word said in a moment of anger that wrecks something big? The ayah calls this word what it is: objectionable and a falsehood. But right after that it opens a door: Pardoning and Forgiving.
 
+But be careful: "Pardoning and Forgiving" means Allah forgives whoever repents, not that the word goes away without any effect. Aws said it while he was angry, and even so he had to make the expiation before going back to his wife.
+
 ## The expiation, and the basket
 
 {{58:3|And those who pronounce thihar from their wives and then [wish to] go back on what they said - then [there must be] the freeing of a slave before they touch one another. That is what you are admonished thereby; and Allah is Acquainted with what you do}}
@@ -188,7 +190,7 @@ After Khawlah's story, the surah widens the picture.
 
 Think about that sentence. How many things have you done and forgotten? A word you said to someone ten years ago. A look. Something you did. You forgot. But Allah didn't forget. Everything is counted.
 
-And do you remember {{58:6|inform them}}? It's the same word we saw in At-Tahrim: {{66:3|I was informed by the Knowing, the Acquainted}}. And the same in At-Taghabun (Mutual Loss and Gain): {{64:7|then you will surely be informed of what you did}}. In Arabic all of these come from *naba'*, and *inba'* means telling someone about something important. On the Day of Resurrection, Allah will tell you about things you have forgotten.
+And do you remember {{58:6|inform them}}? It's the same word that comes in Surah At-Tahrim: {{66:3|I was informed by the Knowing, the Acquainted}}. And the same in At-Taghabun (Mutual Loss and Gain): {{64:7|then you will surely be informed of what you did}}. In Arabic all of these come from *naba'*, and *inba'* means telling someone about something important. On the Day of Resurrection, Allah will tell you about things you have forgotten.
 
 And {{58:6|and Allah is, over all things, Witness}}. Al-Sa'di says: "Over what is outward and what is secret, what is hidden and what is concealed."
 
@@ -274,7 +276,7 @@ Imagine that moment. You think you're finished. Everything you did in secret, Al
 
 The same hearing that exposed the hypocrites is the very same one that covered the believer.
 
-And this is what we've seen through the whole juz'. Allah heard the secret in At-Tahrim, and exposed it in order to set things right. He heard Ibn Ubayy, and exposed him in order to show up the lie. He heard Khawlah, and heard her in order to bring her relief. And He hears the believer's sins, and covers them.
+And this is what we've seen through the whole juz'. Allah heard the secret in At-Tahrim, and exposed it in order to set things right. He heard Ibn Ubayy, and exposed him in order to show up the lie. He heard Khawlah, and heard her in order to bring her relief. And He knows all the believer's sins, and covers them.
 
 And the question here is: which kind do you want to be?
 

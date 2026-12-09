@@ -14,7 +14,7 @@ Now comes the last prophet before Moses (Musa, peace be upon him) in this series
 
 The same words. But Shu'ayb (peace be upon him) added something: {{7:85|So fulfill the measure and weight and do not deprive people of their due}}.
 
-His people used to cheat when they sold. They gave short measure. Do you remember Surah Al-Mutaffifin in Juz' 'Amma (the last thirtieth of the Qur'an)? {{83:1|Woe to those who give less [than due]}}. The same disease.
+His people used to cheat when they sold. They gave short measure. In Surah Al-Mutaffifin in Juz' 'Amma (the last thirtieth of the Qur'an): {{83:1|Woe to those who give less [than due]}}. The same disease.
 
 {{7:85|and cause not corruption upon the earth after its reformation. That is better for you, if you should be believers}}.
 
@@ -147,6 +147,8 @@ And "blessings" (*barakat*). Not just plenty. *Barakah* means that a little is e
 Remember the start of the surah? {{7:4|at night or while they were sleeping at noon}}. And now: asleep, or at play. At the times when they feel most at ease.
 
 {{7:99|Then did they feel secure from the plan of Allah? But no one feels secure from the plan of Allah except the losing people}}.
+
+And the plan of Allah here, as al-Sa'di says, is that "He draws them on gradually from where they do not know." He gives them respite while they are in sin, until the punishment comes to them while they feel safe. And this is justice from Him, a recompense for whoever deserves it, not like the scheming of people out of injustice.
 
 And here al-Sa'di says something meant for you, not only for the disbelievers:
 

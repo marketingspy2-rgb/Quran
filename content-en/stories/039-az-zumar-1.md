@@ -118,7 +118,7 @@ And then? The harm goes away. And you forget.
 
 And al-Sa'di says: "And he passed on as though no harm had ever touched him."
 
-Remember Fussilat (Explained in Detail)? The same picture: {{41:51|but when evil touches him, then he is full of extensive supplication}}. Man is man.
+Surah Fussilat (Explained in Detail) has the same picture: {{41:51|but when evil touches him, then he is full of extensive supplication}}. Man is man.
 
 ## The devoutly obedient one
 
@@ -194,7 +194,7 @@ He didn't say they listen to nothing but the Qur'an. He said {{39:18|listen to s
 
 And al-Sa'di explains that they "listen to all kinds of speech in order to tell apart what deserves to be preferred from what deserves to be avoided." And he says the best speech of all, without exception, is the speech of Allah and His Messenger.
 
-And this is the opposite of what we saw in Fussilat: {{41:26|Do not listen to this Qur'an and speak noisily during [the recitation of] it}}. Those people shut their ears. And the people of understanding opened theirs, and sorted things out.
+And this is the opposite of what Surah Fussilat reports the idol-worshippers saying: {{41:26|Do not listen to this Qur'an and speak noisily during [the recitation of] it}}. Those people shut their ears. And the people of understanding opened theirs, and sorted things out.
 
 {{39:19|Then, is one who has deserved the decree of punishment [to be guided]? Then, can you save one who is in the Fire}}
 

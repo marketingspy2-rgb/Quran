@@ -20,7 +20,7 @@ Al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "It was 
 
 Iron is mentioned here as a blessing. Something Allah sent down for people, with strength in it and benefits in it. We'll get to it in the second episode.
 
-And do you remember the end of the Juz' of *Qad Sami'a*? Al-Biqa'i said that the purpose of Al-Mujadilah (The Woman Who Disputes) is tied to "the severe might that Al-Hadid pointed to." In other words, the chain hasn't been broken. We've carried on from the very same point.
+If you've come from the Juz' of *Qad Sami'a*, al-Biqa'i says that the purpose of Al-Mujadilah (The Woman Who Disputes) is tied to "the severe might that Al-Hadid pointed to." In other words, the chain hasn't been broken. We've carried on from the very same point.
 
 And there's another link, a more beautiful one. The surah before Al-Hadid in the mushaf (the written copy of the Qur'an) is Al-Waqi'ah. And Al-Waqi'ah ends with the sentence: {{56:96|So exalt the name of your Lord, the Most Great}}. And Al-Hadid begins with *sabbaha lillah*, "exalts Allah." Al-Biqa'i notices this, and says that declaring Allah's perfection is "what this surah begins with and what the one before it ends with."
 
@@ -50,7 +50,7 @@ What do they mean? The Prophet ﷺ himself explained them, in a supplication he 
 
 In other words:
 
-- **The First** (*al-Awwal*): before anything. Before time itself.
+- **The First** (*al-Awwal*): before everything. Nothing is before Him, and He has no beginning.
 - **The Last** (*al-Akhir*): after everything. He has no end, and however long time goes on, He remains. And everything other than Him, even Paradise, which never passes away, remains only because Allah keeps it in being.
 - **The Ascendant** (*al-Zahir*): above everything. There is nothing higher than Him.
 - **The Intimate** (*al-Batin*): there is nothing below Him. In other words, nothing screens Him from anything, and nothing is hidden from Him: no wall, no darkness, no secret in your chest. And even though He is above everything, He is near through His knowledge and His encompassing of all things.
@@ -76,7 +76,7 @@ In other words, the supplication you made last night went up. And Allah knows it
 
 And then: {{57:4|and He is with you wherever you are}}.
 
-Do you remember Al-Mujadilah? {{58:7|There is in no private conversation three but that He is the fourth of them}}. Al-Sa'di links the two ayahs and says: "This 'being with' (*ma'iyyah*) is being with in knowledge and awareness." In other words, the same meaning we saw at the end of the last juz'.
+In Surah Al-Mujadilah: {{58:7|There is in no private conversation three but that He is the fourth of them}}. Al-Sa'di links the two ayahs and says: "This 'being with' (*ma'iyyah*) is being with in knowledge and awareness." In other words, the same meaning we saw at the end of the last juz'.
 
 And pay attention to the end of the ayah: {{57:4|And Allah, of what you do, is Seeing}}. *Al-Basir*, the All-Seeing. The One who sees. And here the thread of the juz' begins. Before it asks you whether you see, it tells you: He sees you.
 
@@ -206,7 +206,7 @@ And then comes the wall.
 
 And in the wall there's a door. {{57:13|its interior containing mercy}}, and al-Sa'di says: "and that is the side facing the believers." {{57:13|but on the outside of it is torment}}, "and that is the side facing the hypocrites."
 
-Stop here. Remember the start of the surah? {{57:3|He is the First and the Last, the Ascendant and the Intimate}}. And now the same two words come back: *batinuhu*, "its interior," and *zahiruhu*, "its outside," from the same roots as *al-Batin*, "the Intimate," and *al-Zahir*, "the Ascendant." In this world, the hypocrite's outside was with the believers, and his inside was with others. And now, on the Day of Resurrection, he himself ends up on the "outside" of the wall. Out there. And the mercy is on the "inside," within, with the people whose insides were true.
+Stop here. Remember the start of the surah? {{57:3|He is the First and the Last, the Ascendant and the Intimate}}. And now the same two words come back: *batinuhu*, "its interior," and *zahiruhu*, "its outside," from the same roots as *al-Batin*, "the Intimate," and *al-Zahir*, "the Ascendant." The same two words, but the meaning is different: among Allah's names, *al-Zahir* means the One above all things, and *al-Batin* the One from whom nothing is hidden. And here the outside and inside of the wall mean its side facing out and its side facing in. And this is a subtle point to reflect on: in this world, the hypocrite's outside was with the believers, and his inside was with others. And now, on the Day of Resurrection, he himself ends up on the "outside" of the wall. Out there. And the mercy is on the "inside," within, with the people whose insides were true.
 
 ## {{57:14|Were we not with you?}}
 

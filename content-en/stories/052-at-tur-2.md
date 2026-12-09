@@ -48,7 +48,7 @@ If your minds told you that Muhammad ﷺ is mad, then it's your minds that are m
 
 {{52:32|or are they a transgressing people}}. And al-Sa'di says: "And that is what is really the case." In other words, the problem isn't in the mind. The problem is in the transgression.
 
-And do you remember Ar-Rahman (The Most Merciful)? {{55:8|That you not transgress within the balance}}. And An-Najm (The Star): {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And now: {{52:32|a transgressing people}}. Transgression is what ruins both the eye and the mind.
+And in Surah Ar-Rahman (The Most Merciful): {{55:8|That you not transgress within the balance}}. And An-Najm (The Star): {{53:17|The sight [of the Prophet] did not swerve, nor did it transgress [its limit]}}. And now: {{52:32|a transgressing people}}. Transgression is what ruins both the eye and the mind.
 
 ## {{52:34|Then let them produce a statement like it}}
 
@@ -100,7 +100,7 @@ And imagine Jubayr. A polytheist, standing there listening. And the question com
 
 Do they have a ladder that they climb up to the sky on and listen? Al-Sa'di says: "Do they have access to the unseen, and do they listen to it among the Highest Assembly?" If they have one, let them bring a proof.
 
-And do you remember Surah An-Najm? The Prophet ﷺ really did go up. He reached the Lote Tree of the Utmost Boundary. He saw the greatest signs of his Lord. And they call him a liar and claim that they know!
+Surah An-Najm tells that the Prophet ﷺ really did go up. He reached the Lote Tree of the Utmost Boundary. He saw the greatest signs of his Lord. And they call him a liar and claim that they know!
 
 {{52:39|Or has He daughters while you have sons}}
 
@@ -138,7 +138,7 @@ And here the question of our journey comes back with force.
 
 And al-Sa'di says: "If there fell upon them from the sky, of the dazzling signs, a *kisf*, that is, huge pieces of punishment," "they would not care about the signs they had seen."
 
-And do you remember Surah Al-Qamar (The Moon)? {{54:2|And if they see a miracle, they turn away}}. The same opening: "and if they see." In Al-Qamar they said: magic (*sihr*). And here they said: clouds (*sahab*).
+And in Surah Al-Qamar (The Moon): {{54:2|And if they see a miracle, they turn away}}. The same opening: "and if they see." In Al-Qamar they said: magic (*sihr*). And here they said: clouds (*sahab*).
 
 The eye sees. But the heart explains it however it likes.
 
@@ -172,11 +172,11 @@ And Ibn 'Uthaymeen says: "That is: for We see you with Our eyes, and watch over 
 
 And al-Sa'di says: "within Our sight, with protection and care for your affair."
 
-And do you remember Surah Al-Qamar? Noah's ship: {{54:14|Sailing under Our observation}}, where the Arabic is the same word, *bi-a'yunina*, "by Our eyes." Noah in the middle of the flood, under Allah's eye. And now Muhammad ﷺ in the middle of Quraysh, under Allah's eye.
+And in Surah Al-Qamar, Noah's ship: {{54:14|Sailing under Our observation}}, where the Arabic is the same word, *bi-a'yunina*, "by Our eyes." Noah in the middle of the flood, under Allah's eye. And now Muhammad ﷺ in the middle of Quraysh, under Allah's eye.
 
 And this is the answer to our journey's question, "Do you see?", from its sweetest side. Maybe people don't see you. Maybe they call you a liar. But Allah sees you. And you are {{52:48|in Our eyes}}.
 
-And any one of us, when he feels wronged, or that no one understands him, or that no one sees how hard he's trying, this ayah is for him too.
+And any one of us who is patient on the path of truth while he feels wronged, or that no one understands him, or that no one sees how hard he's trying, has a share of this meaning. And Allah said: {{2:153|Indeed, Allah is with the patient}}.
 
 {{52:48|And exalt [Allah] with praise of your Lord when you arise}}. Al-Sa'di mentioned that what is meant may be getting up at night, or standing up for the prayers.
 

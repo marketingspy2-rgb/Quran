@@ -78,7 +78,7 @@ This is belief.
 
 {{2:177|and gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves}}.
 
-{{2:177|in spite of love for it}}. In other words, while he loves the money. And remember Ali 'Imran? {{3:92|until you spend [in the way of Allah] from that which you love}}.
+{{2:177|in spite of love for it}}. In other words, while he loves the money. And in Surah Ali 'Imran: {{3:92|until you spend [in the way of Allah] from that which you love}}.
 
 {{2:177|[and who] establishes prayer and gives zakah; [those who] fulfill their promise when they promise}}.
 

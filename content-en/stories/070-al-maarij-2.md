@@ -130,7 +130,7 @@ And the message: don't be arrogant. You started as a drop.
 
 "Risings and settings," *al-mashariq wal-magharib*, in the plural. Why? Because every day the sun rises from a point slightly different from yesterday's. There are many risings, and many settings. Al-Muyassar says: risings and settings "of the sun, the moon and all the heavenly bodies."
 
-And what is the oath about? That Allah is able to replace them with a people better than them. And al-Biqa'i says this is exactly what you saw in Surah Nuh: "destroying those who were warned and replacing them with better than them." Noah's people were destroyed, and other generations came after them.
+And what is the oath about? That Allah is able to replace them with a people better than them. And al-Biqa'i says this is exactly what Surah Nuh, the very next surah, tells: "destroying those who were warned and replacing them with better than them." Noah's people were destroyed, and other generations came after them.
 
 {{70:42|So leave them to converse vainly and amuse themselves until they meet their Day which they are promised}}.
 

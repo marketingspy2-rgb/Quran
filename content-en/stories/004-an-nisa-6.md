@@ -34,7 +34,7 @@ His plan:
 
 - {{4:119|And I will mislead them}}. He leads them off the road.
 - {{4:119|and I will arouse in them [sinful] desires}}. He feeds them wishful hopes. Tomorrow you'll repent. Tomorrow you'll pray.
-- {{4:119|so they will slit the ears of cattle}}. And al-Sa'di says: "And that is like the *bahirah*, the *sa'ibah*, the *wasilah* and the *ham*," the camels the idol-worshippers marked and set free in honor of their idols. Remember Al-Ma'idah and Al-An'am?
+- {{4:119|so they will slit the ears of cattle}}. And al-Sa'di says: "And that is like the *bahirah*, the *sa'ibah*, the *wasilah* and the *ham*," the camels the idol-worshippers marked and set free in honor of their idols. Surahs Al-Ma'idah and Al-An'am speak about them.
 - {{4:119|so they will change the creation of Allah}}.
 
 {{4:120|Satan promises them and arouses desire in them. But Satan does not promise them except delusion}}.
@@ -163,7 +163,7 @@ In other words, not just once. Always. In every situation.
 
 Don't lean toward the rich man because of his money. Or toward the poor man because you feel sorry for him. Justice.
 
-And remember Al-Ma'idah? {{5:8|be persistently standing firm for Allah, witnesses in justice}}. The same words, but turned around. Here it's {{4:135|standing firm in justice, witnesses for Allah}}. And there it's {{5:8|standing firm for Allah, witnesses in justice}}.
+And in Surah Al-Ma'idah: {{5:8|be persistently standing firm for Allah, witnesses in justice}}. The same words, but turned around. Here it's {{4:135|standing firm in justice, witnesses for Allah}}. And there it's {{5:8|standing firm for Allah, witnesses in justice}}.
 
 ## O you who have believed, believe
 
@@ -197,7 +197,7 @@ Even if you slipped a thousand times, and repented a thousand times. Allah accep
 
 {{4:140|And it has already come down to you in the Book that when you hear the verses of Allah [recited], they are denied [by them] and ridiculed; so do not sit with them until they enter into another conversation}}.
 
-Remember Al-An'am? {{6:68|And when you see those who engage in [offensive] discourse concerning Our verses, then turn away from them}}. Al-An'am came down earlier. And here He says: {{4:140|And it has already come down to you in the Book}}. In other words: We've already told you.
+In Surah Al-An'am: {{6:68|And when you see those who engage in [offensive] discourse concerning Our verses, then turn away from them}}. Al-An'am came down earlier. And here He says: {{4:140|And it has already come down to you in the Book}}. In other words: We've already told you.
 
 {{4:140|Indeed, you would then be like them}}.
 

@@ -44,7 +44,7 @@ If you had agreed with Quraysh: we'll meet at Badr on such-and-such a day, you w
 
 But Allah brought you together, with no appointment. {{8:42|so that Allah might accomplish a matter already destined}}.
 
-And do you remember Surah Yusuf? {{12:21|And Allah is predominant over His affair}}. The same idea. People's plans get muddled, and Allah's plan goes ahead.
+And in Surah Yusuf: {{12:21|And Allah is predominant over His affair}}. The same idea. People's plans get muddled, and Allah's plan goes ahead.
 
 ## The dream
 
@@ -120,7 +120,7 @@ And al-Sa'di mentions a second possibility: that Satan "made it seem attractive 
 
 (The story of Iblees appearing in the form of Suraqah ibn Malik comes from reports of the sirah and the tafsir, and al-Sa'di himself mentioned the other possibility.)
 
-Either way, the lesson is the same. Satan encourages you to do wrong, and makes you promises. And when you fall, he disowns you. And do you remember Surah Ibrahim? Satan's speech on the Day of Resurrection: {{14:22|So do not blame me; but blame yourselves}}.
+Either way, the lesson is the same. Satan encourages you to do wrong, and makes you promises. And when you fall, he disowns you. And in Surah Ibrahim, Satan's speech on the Day of Resurrection: {{14:22|So do not blame me; but blame yourselves}}.
 
 ## Their religion has deluded them
 
@@ -156,7 +156,7 @@ And al-Sa'di describes it: the angels say to them: "Bring out your souls! And th
 
 {{8:53|That is because Allah would not change a favor which He had bestowed upon a people until they change what is within themselves}}.
 
-And do you remember Surah Ar-Ra'd (The Thunder)? {{13:11|Indeed, Allah will not change the condition of a people until they change what is in themselves}}. The same rule, but from the other side.
+And in Surah Ar-Ra'd (The Thunder): {{13:11|Indeed, Allah will not change the condition of a people until they change what is in themselves}}. The same rule, but from the other side.
 
 In Ar-Ra'd, the rule is general. And here, it's about blessings in particular. And al-Sa'di says that Allah keeps the blessing "and gives them more of it if they increase in gratitude to Him," until they {{8:53|change what is within themselves}}: "from obedience to disobedience."
 

@@ -1,0 +1,1168 @@
+[
+ {
+  "id": "d01",
+  "ref": "29:45",
+  "phrase": "{{29:45|prayer prohibits immorality}}",
+  "doubt": "I pray and I still sin, so either the ayah is wrong or my prayer is worthless",
+  "g": "dakhil",
+  "e": "d01"
+ },
+ {
+  "id": "d02",
+  "ref": "40:60",
+  "phrase": "{{40:60|Call upon Me; I will respond to you}}",
+  "doubt": "I've prayed so much, and what I asked for never happened",
+  "g": "dakhil",
+  "e": "d02"
+ },
+ {
+  "id": "d03",
+  "ref": "2:186",
+  "phrase": "{{2:186|I respond to the invocation of the supplicant}}",
+  "doubt": "The same question about supplication: where is the answer?",
+  "g": "dakhil",
+  "e": "d02"
+ },
+ {
+  "id": "d04",
+  "ref": "65:2",
+  "phrase": "{{65:2|And whoever fears Allah - He will make for him a way out}}",
+  "doubt": "I fear Allah, and my affairs are still tight",
+  "g": "dakhil",
+  "e": "d04"
+ },
+ {
+  "id": "d05",
+  "ref": "14:7",
+  "phrase": "{{14:7|If you are grateful, I will surely increase you}}",
+  "doubt": "I'm grateful, and nothing has increased",
+  "g": "dakhil",
+  "e": "d05"
+ },
+ {
+  "id": "d06",
+  "ref": "24:26",
+  "phrase": "{{24:26|good men are [an object] of good words}}",
+  "doubt": "Why were the wives of Noah and Lot disbelievers, while Asiyah was the wife of Pharaoh?",
+  "g": "dakhil",
+  "e": "d06"
+ },
+ {
+  "id": "d07",
+  "ref": "35:8",
+  "phrase": "{{35:8|Allah sends astray whom He wills}}",
+  "doubt": "If Allah sends astray whom He wills, why does He hold me to account?",
+  "g": "dakhil",
+  "e": "d07"
+ },
+ {
+  "id": "d08",
+  "ref": "4:141",
+  "phrase": "{{4:141|never will Allah give the disbelievers over the believers a way}}",
+  "doubt": "In reality, the disbelievers have power over the Muslims",
+  "g": "dakhil",
+  "e": "d08"
+ },
+ {
+  "id": "d09",
+  "ref": "47:7",
+  "phrase": "{{47:7|if you support Allah, He will support you}}",
+  "doubt": "Why are the Muslims defeated today?",
+  "g": "dakhil",
+  "e": "d09"
+ },
+ {
+  "id": "d10",
+  "ref": "2:216",
+  "phrase": "{{2:216|But perhaps you hate a thing and it is good for you}}",
+  "doubt": "How can a disaster be good for me?",
+  "g": "dakhil",
+  "e": "d10"
+ },
+ {
+  "id": "d11",
+  "ref": "2:286",
+  "phrase": "{{2:286|Allah does not charge a soul except [with that within] its capacity}}",
+  "doubt": "I feel things are beyond what I can bear",
+  "g": "dakhil",
+  "e": "d11"
+ },
+ {
+  "id": "d12",
+  "ref": "13:28",
+  "phrase": "{{13:28|by the remembrance of Allah hearts are assured}}",
+  "doubt": "I remember Allah and I don't feel at peace",
+  "g": "dakhil",
+  "e": "d12"
+ },
+ {
+  "id": "d13",
+  "ref": "20:124",
+  "phrase": "{{20:124|he will have a depressed life}}",
+  "doubt": "I see people far from religion living the best life",
+  "g": "dakhil",
+  "e": "d13"
+ },
+ {
+  "id": "d14",
+  "ref": "16:97",
+  "phrase": "{{16:97|We will surely cause him to live a good life}}",
+  "doubt": "I'm a believer and my life is exhausting",
+  "g": "dakhil",
+  "e": "d14"
+ },
+ {
+  "id": "d15",
+  "ref": "29:2",
+  "phrase": "{{29:2|Do the people think that they will be left to say, \"We believe\" and they will not be tried}}",
+  "doubt": "Why is the believer tested more?",
+  "g": "dakhil",
+  "e": "d15"
+ },
+ {
+  "id": "d16",
+  "ref": "42:30",
+  "phrase": "{{42:30|And whatever strikes you of disaster - it is for what your hands have earned}}",
+  "doubt": "Is every disaster a punishment? What about the prophets and children?",
+  "g": "dakhil",
+  "e": "d16"
+ },
+ {
+  "id": "d17",
+  "ref": "3:139",
+  "phrase": "{{3:139|and you will be superior if you are [true] believers}}",
+  "doubt": "Where is this superiority, when the Muslims are weak?",
+  "g": "dakhil",
+  "e": "d17"
+ },
+ {
+  "id": "d18",
+  "ref": "2:155",
+  "phrase": "{{2:155|And We will surely test you with something of fear and hunger}}",
+  "doubt": "Why does Allah test when He already knows?",
+  "g": "dakhil",
+  "e": "d18"
+ },
+ {
+  "id": "d19",
+  "ref": "39:53",
+  "phrase": "{{39:53|Indeed, Allah forgives all sins}}",
+  "doubt": "If He forgives everything, why should I repent or be afraid?",
+  "g": "dakhil",
+  "e": "d19"
+ },
+ {
+  "id": "d20",
+  "ref": "4:48",
+  "phrase": "{{4:48|Indeed, Allah does not forgive association with Him}}",
+  "doubt": "How can He not forgive shirk (associating partners with Him), when in Az-Zumar He forgives all sins?",
+  "g": "dakhil",
+  "e": "d19"
+ },
+ {
+  "id": "d21",
+  "ref": "5:101",
+  "phrase": "{{5:101|do not ask about things which, if they are shown to you, will distress you}}",
+  "doubt": "Does Islam forbid asking questions and thinking?",
+  "g": "dakhil",
+  "e": "d21"
+ },
+ {
+  "id": "d22",
+  "ref": "3:7",
+  "phrase": "{{3:7|And no one knows its [true] interpretation except Allah}}",
+  "doubt": "If no one knows what it means, why was it revealed?",
+  "g": "dakhil",
+  "x": "muhkam",
+  "xid": "waqf-wama-yalamu-tawilahu"
+ },
+ {
+  "id": "d24",
+  "ref": "35:15",
+  "phrase": "{{35:15|you are those in need of Allah, while Allah is the Free of need, the Praiseworthy}}",
+  "doubt": "If Allah is free of need, why does He ask for our worship?",
+  "g": "dakhil",
+  "e": "d24"
+ },
+ {
+  "id": "d25",
+  "ref": "7:156",
+  "phrase": "{{7:156|but My mercy encompasses all things}}",
+  "doubt": "If His mercy encompasses all things, how can there be a Fire?",
+  "g": "dakhil",
+  "e": "d25"
+ },
+ {
+  "id": "d26",
+  "ref": "57:22",
+  "phrase": "{{57:22|No disaster strikes upon the earth or among yourselves except that it is in a register}}",
+  "doubt": "If everything is written, why should I do anything?",
+  "g": "dakhil",
+  "e": "d26"
+ },
+ {
+  "id": "d27",
+  "ref": "9:51",
+  "phrase": "{{9:51|Say, \"Never will we be struck except by what Allah has decreed for us}}",
+  "doubt": "Why take the means if everything is written?",
+  "g": "dakhil",
+  "e": "d26"
+ },
+ {
+  "id": "d28",
+  "ref": "2:45",
+  "phrase": "{{2:45|And seek help through patience and prayer}}",
+  "doubt": "Prayer feels heavy on me: is something wrong with my faith?",
+  "g": "dakhil",
+  "e": "d28"
+ },
+ {
+  "id": "d29",
+  "ref": "2:268",
+  "phrase": "{{2:268|Satan threatens you with poverty}}",
+  "doubt": "I give in charity and my wealth hasn't grown",
+  "g": "dakhil",
+  "e": "d29"
+ },
+ {
+  "id": "d30",
+  "ref": "65:3",
+  "phrase": "{{65:3|And whoever relies upon Allah - then He is sufficient for him}}",
+  "doubt": "I relied on Allah and the result didn't come",
+  "g": "dakhil",
+  "e": "d04"
+ },
+ {
+  "id": "t01",
+  "ref": "55:39",
+  "phrase": "{{55:39|none will be asked about his sin among men or jinn}}",
+  "doubt": "Here they are not asked, but in Al-Hijr 92: {{15:92|We will surely question them all}}",
+  "g": "tanaqud",
+  "e": "t01"
+ },
+ {
+  "id": "t02",
+  "ref": "77:35",
+  "phrase": "{{77:35|This is a Day they will not speak}}",
+  "doubt": "Yet in Az-Zumar 31: {{39:31|before your Lord, will dispute}}",
+  "g": "tanaqud",
+  "e": "t02"
+ },
+ {
+  "id": "t03",
+  "ref": "23:101",
+  "phrase": "{{23:101|no relationship will there be among them that Day, nor will they ask about one another}}",
+  "doubt": "Yet in As-Saffat 27: {{37:27|And they will approach one another blaming each other}} (literally \"questioning one another\")",
+  "g": "tanaqud",
+  "x": "muhkam",
+  "xid": "la-ansaba-wala-yatasaalun"
+ },
+ {
+  "id": "t04",
+  "ref": "41:9-12",
+  "phrase": "{{41:9|created the earth in two days}}",
+  "doubt": "In Fussilat it adds up to 2+4+2=8 days, while Al-A'raf 54 says six",
+  "g": "tanaqud",
+  "e": "t04"
+ },
+ {
+  "id": "t05",
+  "ref": "79:30",
+  "phrase": "{{79:30|And after that He spread the earth}}",
+  "doubt": "Fussilat: the earth before the heaven; An-Nazi'at: the heaven before the earth",
+  "g": "tanaqud",
+  "e": "t05"
+ },
+ {
+  "id": "t06",
+  "ref": "32:5",
+  "phrase": "{{32:5|the extent of which is a thousand years}}",
+  "doubt": "Yet in Al-Ma'arij 4: {{70:4|fifty thousand years}}",
+  "g": "tanaqud",
+  "e": "t06"
+ },
+ {
+  "id": "t07",
+  "ref": "88:6",
+  "phrase": "{{88:6|For them there will be no food except from a poisonous, thorny plant}}",
+  "doubt": "Yet in Al-Haqqah 36: {{69:36|Nor any food except from the discharge of wounds}}",
+  "g": "tanaqud",
+  "e": "t07"
+ },
+ {
+  "id": "t08",
+  "ref": "4:82",
+  "phrase": "{{4:82|If it had been from [any] other than Allah, they would have found within it much contradiction}}",
+  "doubt": "The ayah is a challenge, so if we find any \"contradiction,\" the challenge falls",
+  "g": "tanaqud",
+  "e": "t08"
+ },
+ {
+  "id": "t09",
+  "ref": "2:256",
+  "phrase": "{{2:256|There shall be no compulsion in [acceptance of] the religion}}",
+  "doubt": "Yet the ayahs of fighting command fighting the disbelievers",
+  "g": "tanaqud",
+  "e": "t09"
+ },
+ {
+  "id": "t10",
+  "ref": "4:78",
+  "phrase": "{{4:78|Say, \"All [things] are from Allah.\"}}",
+  "doubt": "And right after it: {{4:79|but what comes to you of evil, [O man], is from yourself}}",
+  "g": "tanaqud",
+  "x": "muhkam",
+  "xid": "famin-nafsik"
+ },
+ {
+  "id": "t11",
+  "ref": "6:23",
+  "phrase": "{{6:23|By Allah, our Lord, we were not those who associated}}",
+  "doubt": "Yet in An-Nisa' 42: {{4:42|And they will not conceal from Allah a [single] statement}}",
+  "g": "tanaqud",
+  "x": "muhkam",
+  "xid": "wala-yaktumuna-allaha-hadithan"
+ },
+ {
+  "id": "t12",
+  "ref": "2:62",
+  "phrase": "{{2:62|Indeed, those who believed and those who were Jews or Christians or Sabeans}}",
+  "doubt": "How can Jews and Christians enter Paradise, when the Qur'an says {{3:85|And whoever desires other than Islam as religion - never will it be accepted from him}}?",
+  "g": "tanaqud",
+  "e": "t12"
+ },
+ {
+  "id": "t13",
+  "ref": "7:54",
+  "phrase": "{{7:54|in six days}}",
+  "doubt": "Allah can create with the word \"Be,\" so why six days?",
+  "g": "tanaqud",
+  "e": "t13"
+ },
+ {
+  "id": "t14",
+  "ref": "50:38",
+  "phrase": "{{50:38|and there touched Us no weariness}}",
+  "doubt": "And linked to it: did Allah get tired and rest on the seventh day, as in the Torah?",
+  "g": "tanaqud",
+  "e": "t14"
+ },
+ {
+  "id": "t15",
+  "ref": "8:33",
+  "phrase": "{{8:33|But Allah would not punish them while you, [O Muhammad], are among them}}",
+  "doubt": "Yet after it: {{8:34|But why should Allah not punish them}}",
+  "g": "tanaqud",
+  "e": "t15"
+ },
+ {
+  "id": "t16",
+  "ref": "11:107",
+  "phrase": "{{11:107|except what your Lord should will}}",
+  "doubt": "The exception shows that eternity in the Fire or in Paradise comes to an end",
+  "g": "tanaqud",
+  "e": "t16"
+ },
+ {
+  "id": "t17",
+  "ref": "44:56",
+  "phrase": "{{44:56|They will not taste death therein except the first death}}",
+  "doubt": "How can a death that happened in this world be made an exception from Paradise?",
+  "g": "tanaqud",
+  "e": "t17"
+ },
+ {
+  "id": "t18",
+  "ref": "2:106",
+  "phrase": "{{2:106|We do not abrogate a verse or cause it to be forgotten}}",
+  "doubt": "If Allah knows everything, why does He change His ruling?",
+  "g": "tanaqud",
+  "x": "naskh",
+  "xid": "naskh-mana"
+ },
+ {
+  "id": "t19",
+  "ref": "37:147",
+  "phrase": "{{37:147|And We sent him to [his people of] a hundred thousand or more}}",
+  "doubt": "Doesn't Allah know the exact number?",
+  "g": "tanaqud",
+  "e": "t19"
+ },
+ {
+  "id": "t20",
+  "ref": "2:74",
+  "phrase": "{{2:74|being like stones or even harder}}",
+  "doubt": "The same question about \"or\": is Allah hesitating?",
+  "g": "tanaqud",
+  "e": "t19"
+ },
+ {
+  "id": "t21",
+  "ref": "16:103",
+  "phrase": "{{16:103|The tongue of the one they refer to is foreign}}",
+  "doubt": "There are non-Arabic words in the Qur'an, yet the Qur'an says it is clear Arabic",
+  "g": "tanaqud",
+  "e": "t21"
+ },
+ {
+  "id": "t22",
+  "ref": "6:103",
+  "phrase": "{{6:103|Vision perceives Him not}}",
+  "doubt": "Yet in Al-Qiyamah 23: {{75:23|Looking at their Lord}}",
+  "g": "tanaqud",
+  "e": "t22"
+ },
+ {
+  "id": "t23",
+  "ref": "59:19",
+  "phrase": "{{59:19|those who forgot Allah, so He made them forget themselves}}",
+  "doubt": "Yet in Maryam 64: {{19:64|And never is your Lord forgetful}}",
+  "g": "tanaqud",
+  "e": "t23"
+ },
+ {
+  "id": "t24",
+  "ref": "2:29",
+  "phrase": "{{2:29|Then He directed Himself to the heaven, [His being above all creation], and made them seven heavens}}",
+  "doubt": "\"Then\" means the heaven came after the earth, and An-Nazi'at says the opposite",
+  "g": "tanaqud",
+  "e": "t05"
+ },
+ {
+  "id": "t25",
+  "ref": "42:11",
+  "phrase": "{{42:11|There is nothing like unto Him}}",
+  "doubt": "Yet other ayahs mention Allah's hand and His eye: isn't that likening Him to creation?",
+  "g": "tanaqud",
+  "e": "t25"
+ },
+ {
+  "id": "t26",
+  "ref": "15:9",
+  "phrase": "{{15:9|Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian}}",
+  "doubt": "The Torah and the Gospel were corrupted, so what guarantees that the Qur'an wasn't?",
+  "g": "tanaqud",
+  "e": "t26"
+ },
+ {
+  "id": "i01",
+  "ref": "18:86",
+  "phrase": "{{18:86|he found it [as if] setting in a spring of dark mud}}",
+  "doubt": "The Qur'an says the sun sets in a spring of mud",
+  "g": "ilm",
+  "e": "i01"
+ },
+ {
+  "id": "i02",
+  "ref": "86:6-7",
+  "phrase": "{{86:7|Emerging from between the backbone and the ribs}}",
+  "doubt": "Semen forms in the testicles, not between the backbone and the ribs",
+  "g": "ilm",
+  "e": "i02"
+ },
+ {
+  "id": "i03",
+  "ref": "88:20",
+  "phrase": "{{88:20|And at the earth - how it is spread out}}",
+  "doubt": "The Qur'an says the earth is flat",
+  "g": "ilm",
+  "e": "i03"
+ },
+ {
+  "id": "i04",
+  "ref": "67:5",
+  "phrase": "{{67:5|and have made [from] them what is thrown at the devils}}",
+  "doubt": "Shooting stars are space rocks, not stars thrown at devils",
+  "g": "ilm",
+  "e": "i04"
+ },
+ {
+  "id": "i05",
+  "ref": "23:12-14",
+  "phrase": "{{23:14|and We made the clot into a lump [of flesh], and We made [from] the lump, bones, and We covered the bones with flesh}}",
+  "doubt": "Science says bone and muscle form together",
+  "g": "ilm",
+  "e": "i05"
+ },
+ {
+  "id": "i06",
+  "ref": "2:29",
+  "phrase": "{{2:29|and made them seven heavens}}",
+  "doubt": "Science knows nothing of seven heavens",
+  "g": "ilm",
+  "e": "i06"
+ },
+ {
+  "id": "i07",
+  "ref": "21:30",
+  "phrase": "{{21:30|and made from water every living thing}}",
+  "doubt": "Aren't there creatures that don't depend on water?",
+  "g": "ilm",
+  "e": "i07"
+ },
+ {
+  "id": "i08",
+  "ref": "31:34",
+  "phrase": "{{31:34|and knows what is in the wombs}}",
+  "doubt": "Today doctors know whether it's a boy or a girl by ultrasound",
+  "g": "ilm",
+  "e": "i08"
+ },
+ {
+  "id": "i09",
+  "ref": "6:125",
+  "phrase": "{{6:125|as though he were climbing into the sky}}",
+  "doubt": "Before you believe any \"scientific miracle\": when is linking the Qur'an to science sound, and when is it far-fetched? (Covers: {{6:125|climbing into the sky}}, {{21:33|in an orbit are swimming}}, {{51:47|We are [its] expander}})",
+  "g": "ilm",
+  "e": "i09"
+ },
+ {
+  "id": "i10",
+  "ref": "17:85",
+  "phrase": "{{17:85|Say, \"The soul is of the affair of my Lord.}}",
+  "doubt": "The Qur'an dodges the question about the soul",
+  "g": "ilm",
+  "e": "i10"
+ },
+ {
+  "id": "i11",
+  "ref": "13:3",
+  "phrase": "{{13:3|And it is He who spread the earth}}",
+  "doubt": "{{13:3|spread the earth}} means it is flat",
+  "g": "ilm",
+  "e": "i03"
+ },
+ {
+  "id": "i12",
+  "ref": "36:38",
+  "phrase": "{{36:38|And the sun runs [on course] toward its stopping point}}",
+  "doubt": "The sun doesn't go around the earth, and it doesn't prostrate beneath the Throne",
+  "g": "ilm",
+  "e": "i12"
+ },
+ {
+  "id": "i13",
+  "ref": "22:5",
+  "phrase": "{{22:5|O People, if you should be in doubt about the Resurrection}}",
+  "doubt": "There's no proof of the resurrection: how can decayed bones come back?",
+  "g": "ilm",
+  "e": "i13"
+ },
+ {
+  "id": "i14",
+  "ref": "21:33",
+  "phrase": "{{21:33|all [heavenly bodies] in an orbit are swimming}}",
+  "doubt": "Presented as a scientific miracle:",
+  "g": "ilm",
+  "e": "i09"
+ },
+ {
+  "id": "i15",
+  "ref": "16:66",
+  "phrase": "{{16:66|between excretion and blood - pure milk}}",
+  "doubt": "Milk doesn't come out from between excretion and blood",
+  "g": "ilm",
+  "e": "i15"
+ },
+ {
+  "id": "i16",
+  "ref": "27:18",
+  "phrase": "{{27:18|an ant said}}",
+  "doubt": "Ants don't talk",
+  "g": "ilm",
+  "e": "i16"
+ },
+ {
+  "id": "i17",
+  "ref": "7:11",
+  "phrase": "{{7:11|And We have certainly created you, [O Mankind], and given you [human] form. Then We said to the angels, \"Prostrate to Adam\"}}",
+  "doubt": "Evolution says humans evolved from a common ancestor",
+  "g": "ilm",
+  "e": "i17"
+ },
+ {
+  "id": "i18",
+  "ref": "51:47",
+  "phrase": "{{51:47|And the heaven We constructed with strength, and indeed, We are [its] expander}}",
+  "doubt": "Presented as the miracle of the expanding universe:",
+  "g": "ilm",
+  "e": "i09"
+ },
+ {
+  "id": "i19",
+  "ref": "78:6-7",
+  "phrase": "{{78:7|And the mountains as stakes}}",
+  "doubt": "Mountains don't hold the earth steady",
+  "g": "ilm",
+  "e": "i19"
+ },
+ {
+  "id": "i20",
+  "ref": "18:9",
+  "phrase": "{{18:9|Or have you thought that the companions of the cave and the inscription}}",
+  "doubt": "309 years asleep without food? That's a myth",
+  "g": "ilm",
+  "e": "i20"
+ },
+ {
+  "id": "i21",
+  "ref": "54:1",
+  "phrase": "{{54:1|The Hour has come near, and the moon has split [in two]}}",
+  "doubt": "There's no historical evidence that the moon split",
+  "g": "ilm",
+  "e": "i21"
+ },
+ {
+  "id": "i22",
+  "ref": "17:1",
+  "phrase": "{{17:1|Exalted is He who took His Servant by night}}",
+  "doubt": "A journey from Makkah to Jerusalem in one night is impossible",
+  "g": "ilm",
+  "e": "i22"
+ },
+ {
+  "id": "a01",
+  "ref": "51:56",
+  "phrase": "{{51:56|And I did not create the jinn and mankind except to worship Me}}",
+  "doubt": "Does Allah need our worship, that He created us for it?",
+  "g": "adl",
+  "e": "a01"
+ },
+ {
+  "id": "a02",
+  "ref": "18:74-81",
+  "phrase": "{{18:74|Have you killed a pure soul}}",
+  "doubt": "Al-Khidr killed an innocent child: how is that just?",
+  "g": "adl",
+  "e": "a02"
+ },
+ {
+  "id": "a03",
+  "ref": "4:56",
+  "phrase": "{{4:56|Every time their skins are roasted through We will replace them with other skins}}",
+  "doubt": "Eternal punishment for a limited sin is unjust",
+  "g": "adl",
+  "e": "a03"
+ },
+ {
+  "id": "a04",
+  "ref": "6:28",
+  "phrase": "{{6:28|And even if they were returned, they would return to that which they were forbidden}}",
+  "doubt": "If they went back to the world and got a second chance, they might repent, so why doesn't Allah give them a chance instead of everlasting punishment?",
+  "g": "adl",
+  "e": "a03"
+ },
+ {
+  "id": "a05",
+  "ref": "17:15",
+  "phrase": "{{17:15|And never would We punish until We sent a messenger}}",
+  "doubt": "Then what about those the message never reached?",
+  "g": "adl",
+  "e": "a05"
+ },
+ {
+  "id": "a06",
+  "ref": "7:179",
+  "phrase": "{{7:179|And We have certainly created for Hell many}}",
+  "doubt": "Allah created people so they would go to the Fire?",
+  "g": "adl",
+  "e": "a06"
+ },
+ {
+  "id": "a07",
+  "ref": "2:7",
+  "phrase": "{{2:7|Allah has set a seal upon their hearts}}",
+  "doubt": "If He sealed their hearts, why does He punish them?",
+  "g": "adl",
+  "e": "d07"
+ },
+ {
+  "id": "a08",
+  "ref": "76:3",
+  "phrase": "{{76:3|Indeed, We guided him to the way, be he grateful or be he ungrateful}}",
+  "doubt": "An ayah used in answering the claim that people are compelled:",
+  "g": "adl",
+  "e": "a08"
+ },
+ {
+  "id": "a09",
+  "ref": "2:30",
+  "phrase": "{{2:30|Will You place upon it one who causes corruption therein}}",
+  "doubt": "Why did Allah create man when He knew he would cause corruption?",
+  "g": "adl",
+  "e": "a09"
+ },
+ {
+  "id": "a10",
+  "ref": "21:23",
+  "phrase": "{{21:23|He is not questioned about what He does, but they will be questioned}}",
+  "doubt": "This is dodging the question of justice",
+  "g": "adl",
+  "e": "a10"
+ },
+ {
+  "id": "a11",
+  "ref": "4:79",
+  "phrase": "{{4:79|What comes to you of good is from Allah}}",
+  "doubt": "Why does Allah allow evil at all? (The problem of evil)",
+  "g": "adl",
+  "e": "a11"
+ },
+ {
+  "id": "a12",
+  "ref": "90:4",
+  "phrase": "{{90:4|We have certainly created man into hardship}}",
+  "doubt": "If Allah is merciful, why did He create us into toil?",
+  "g": "adl",
+  "e": "a12"
+ },
+ {
+  "id": "a13",
+  "ref": "9:5",
+  "phrase": "{{9:5|then kill the polytheists wherever you find them}}",
+  "doubt": "The Qur'an commands killing every non-Muslim",
+  "g": "adl",
+  "e": "a13"
+ },
+ {
+  "id": "a14",
+  "ref": "9:29",
+  "phrase": "{{9:29|Fight those who do not believe in Allah or in the Last Day}}",
+  "doubt": "The jizyah (a tax on non-Muslims under Muslim rule) is humiliation and coercion",
+  "g": "adl",
+  "e": "a14"
+ },
+ {
+  "id": "a15",
+  "ref": "5:33",
+  "phrase": "{{5:33|Indeed, the penalty for those who wage war against Allah and His Messenger}}",
+  "doubt": "Brutal punishments (amputation, crucifixion)",
+  "g": "adl",
+  "e": "a15"
+ },
+ {
+  "id": "a16",
+  "ref": "5:38",
+  "phrase": "{{5:38|[As for] the thief, the male and the female, amputate their hands}}",
+  "doubt": "Cutting off the hand is cruel",
+  "g": "adl",
+  "e": "a16"
+ },
+ {
+  "id": "a17",
+  "ref": "2:191",
+  "phrase": "{{2:191|And kill them wherever you overtake them}}",
+  "doubt": "The Qur'an incites killing",
+  "g": "adl",
+  "e": "a13"
+ },
+ {
+  "id": "a18",
+  "ref": "8:12",
+  "phrase": "{{8:12|I will cast terror into the hearts of those who disbelieved}}",
+  "doubt": "The Qur'an calls for terrorism",
+  "g": "adl",
+  "e": "a18"
+ },
+ {
+  "id": "a19",
+  "ref": "33:72",
+  "phrase": "{{33:72|Indeed, we offered the Trust}}",
+  "doubt": "Why did man take on the Trust? And what's my fault in it?",
+  "g": "adl",
+  "e": "a19"
+ },
+ {
+  "id": "k01",
+  "ref": "19:28",
+  "phrase": "{{19:28|O sister of Aaron}}",
+  "doubt": "The Qur'an confused Mary (Maryam) with the sister of Moses and Aaron",
+  "g": "kitabi",
+  "e": "k01"
+ },
+ {
+  "id": "k02",
+  "ref": "28:38",
+  "phrase": "{{28:38|Then ignite for me, O Haman, [a fire] upon the clay}}",
+  "doubt": "Haman was a minister of a Persian king in the Book of Esther, not Pharaoh's",
+  "g": "kitabi",
+  "e": "k02"
+ },
+ {
+  "id": "k03",
+  "ref": "20:85",
+  "phrase": "{{20:85|and the Samiri has led them astray}}",
+  "doubt": "\"The Samiri\" refers to Samaria, which appeared centuries after Moses",
+  "g": "kitabi",
+  "e": "k03"
+ },
+ {
+  "id": "k04",
+  "ref": "5:116",
+  "phrase": "{{5:116|did you say to the people, 'Take me and my mother as deities besides Allah?'}}",
+  "doubt": "Christians don't worship Mary, so the Qur'an got the Trinity wrong",
+  "g": "kitabi",
+  "e": "k04"
+ },
+ {
+  "id": "k05",
+  "ref": "4:157",
+  "phrase": "{{4:157|And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them}}",
+  "doubt": "The crucifixion is a confirmed historical fact",
+  "g": "kitabi",
+  "e": "k05"
+ },
+ {
+  "id": "k06",
+  "ref": "4:171",
+  "phrase": "{{4:171|The Messiah, Jesus, the son of Mary, was but a messenger of Allah and His word}}",
+  "doubt": "{{4:171|His word}} and {{4:171|a soul [created at a command] from Him}} are proof of the Messiah's divinity",
+  "g": "kitabi",
+  "x": "muhkam",
+  "xid": "kalimatuhu-wa-ruhun-minhu"
+ },
+ {
+  "id": "k07",
+  "ref": "10:94",
+  "phrase": "{{10:94|So if you are in doubt, [O Muhammad], about that which We have revealed to you, then ask those who have been reading the Scripture}}",
+  "doubt": "Muhammad himself was in doubt, and the Qur'an refers him to the Torah and the Gospel",
+  "g": "kitabi",
+  "e": "k07"
+ },
+ {
+  "id": "k08",
+  "ref": "5:47",
+  "phrase": "{{5:47|And let the People of the Gospel judge by what Allah has revealed therein}}",
+  "doubt": "The Qur'an acknowledges that the existing Gospel is authentic",
+  "g": "kitabi",
+  "e": "k08"
+ },
+ {
+  "id": "k09",
+  "ref": "5:48",
+  "phrase": "{{5:48|confirming that which preceded it of the Scripture and as a criterion over it}}",
+  "doubt": "If the Qur'an confirms the Torah and the Gospel, how can you say they were corrupted?",
+  "g": "kitabi",
+  "e": "k09"
+ },
+ {
+  "id": "k10",
+  "ref": "6:115",
+  "phrase": "{{6:115|None can alter His words}}",
+  "doubt": "If none can alter His words, then the Torah and the Gospel weren't corrupted",
+  "g": "kitabi",
+  "e": "k10"
+ },
+ {
+  "id": "k11",
+  "ref": "16:103",
+  "phrase": "{{16:103|It is only a human being who teaches the Prophet}}",
+  "doubt": "Muhammad learned the Qur'an from a monk or a Christian slave boy",
+  "g": "kitabi",
+  "e": "k11"
+ },
+ {
+  "id": "k12",
+  "ref": "25:5",
+  "phrase": "{{25:5|Legends of the former peoples which he has written down}}",
+  "doubt": "The Qur'an is stories taken from earlier books",
+  "g": "kitabi",
+  "e": "k11"
+ },
+ {
+  "id": "k13",
+  "ref": "61:6",
+  "phrase": "{{61:6|bringing good tidings of a messenger to come after me, whose name is Ahmad}}",
+  "doubt": "There is no name \"Ahmad\" in the Gospel",
+  "g": "kitabi",
+  "e": "k13"
+ },
+ {
+  "id": "k14",
+  "ref": "7:157",
+  "phrase": "{{7:157|whom they find written in what they have of the Torah and the Gospel}}",
+  "doubt": "Where is the good news of him in the Torah and the Gospel today?",
+  "g": "kitabi",
+  "e": "k13"
+ },
+ {
+  "id": "k15",
+  "ref": "19:30",
+  "phrase": "{{19:30|Indeed, I am the servant of Allah. He has given me the Scripture}}",
+  "doubt": "Jesus speaking in the cradle: it's not in the Gospels",
+  "g": "kitabi",
+  "e": "k15"
+ },
+ {
+  "id": "k16",
+  "ref": "3:49",
+  "phrase": "{{3:49|I design for you from clay [that which is] like the form of a bird}}",
+  "doubt": "The story is taken from the Infancy Gospel",
+  "g": "kitabi",
+  "e": "k11"
+ },
+ {
+  "id": "k17",
+  "ref": "9:30",
+  "phrase": "{{9:30|The Jews say, \"Ezra is the son of Allah}}",
+  "doubt": "The Jews don't say that Ezra is the son of Allah",
+  "g": "kitabi",
+  "e": "k17"
+ },
+ {
+  "id": "k18",
+  "ref": "3:67",
+  "phrase": "{{3:67|Abraham was neither a Jew nor a Christian}}",
+  "doubt": "The reverse question: how was Abraham (Ibrahim) a Muslim before Islam?",
+  "g": "kitabi",
+  "e": "k18"
+ },
+ {
+  "id": "k19",
+  "ref": "2:136",
+  "phrase": "{{2:136|We make no distinction between any of them}}",
+  "doubt": "Muslims prefer Muhammad over the other prophets",
+  "g": "kitabi",
+  "e": "k19"
+ },
+ {
+  "id": "k20",
+  "ref": "5:73",
+  "phrase": "{{5:73|They have certainly disbelieved who say, \"Allah is the third of three.}}",
+  "doubt": "Christians don't say that Allah is the third of three, but one God in three persons",
+  "g": "kitabi",
+  "e": "k04"
+ },
+ {
+  "id": "k21",
+  "ref": "4:82",
+  "phrase": "{{4:82|Then do they not reflect upon the Qur'an}}",
+  "doubt": "The Orientalist: the Qur'an is disorganized and jumps between topics",
+  "g": "kitabi",
+  "e": "k21"
+ },
+ {
+  "id": "m01",
+  "ref": "4:34",
+  "phrase": "{{4:34|strike them}}",
+  "doubt": "The Qur'an permits hitting one's wife",
+  "g": "marah",
+  "e": "m01"
+ },
+ {
+  "id": "m02",
+  "ref": "4:34",
+  "phrase": "{{4:34|Men are in charge of women}}",
+  "doubt": "Being \"in charge\" (*qiwamah*) means the woman is inferior",
+  "g": "marah",
+  "e": "m02"
+ },
+ {
+  "id": "m03",
+  "ref": "4:11",
+  "phrase": "{{4:11|for the male, what is equal to the share of two females}}",
+  "doubt": "A woman inherits half of what a man does: unjust",
+  "g": "marah",
+  "e": "m03"
+ },
+ {
+  "id": "m04",
+  "ref": "2:282",
+  "phrase": "{{2:282|then a man and two women}}",
+  "doubt": "A woman's testimony is half a man's",
+  "g": "marah",
+  "e": "m04"
+ },
+ {
+  "id": "m05",
+  "ref": "4:3",
+  "phrase": "{{4:3|two or three or four}}",
+  "doubt": "Polygamy is unjust to women",
+  "g": "marah",
+  "e": "m05"
+ },
+ {
+  "id": "m06",
+  "ref": "4:129",
+  "phrase": "{{4:129|And you will never be able to be equal [in feeling] between wives}}",
+  "doubt": "One ayah says be just, and another says you will never be able to: a contradiction",
+  "g": "marah",
+  "e": "m06"
+ },
+ {
+  "id": "m07",
+  "ref": "2:223",
+  "phrase": "{{2:223|Your wives are a place of sowing of seed for you}}",
+  "doubt": "The Qur'an likens women to land and to objects",
+  "g": "marah",
+  "e": "m07"
+ },
+ {
+  "id": "m08",
+  "ref": "4:24",
+  "phrase": "{{4:24|except those your right hands possess}}",
+  "doubt": "The Qur'an permits taking captives and having relations with captive women",
+  "g": "marah",
+  "e": "m08"
+ },
+ {
+  "id": "m09",
+  "ref": "65:4",
+  "phrase": "{{65:4|and [also for] those who have not menstruated}}",
+  "doubt": "The Qur'an permits marrying young girls",
+  "g": "marah",
+  "e": "m09"
+ },
+ {
+  "id": "m10",
+  "ref": "33:59",
+  "phrase": "{{33:59|to bring down over themselves [part] of their outer garments}}",
+  "doubt": "The hijab is a restriction on women",
+  "g": "marah",
+  "e": "m10"
+ },
+ {
+  "id": "m11",
+  "ref": "33:33",
+  "phrase": "{{33:33|And abide in your houses}}",
+  "doubt": "Islam locks women up in the house",
+  "g": "marah",
+  "e": "m11"
+ },
+ {
+  "id": "m12",
+  "ref": "4:1",
+  "phrase": "{{4:1|who created you from one soul and created from it its mate}}",
+  "doubt": "Eve was created from a rib, so she is a follower",
+  "g": "marah",
+  "e": "m12"
+ },
+ {
+  "id": "m13",
+  "ref": "2:228",
+  "phrase": "{{2:228|But the men have a degree over them}}",
+  "doubt": "The \"degree\" means superiority in dignity",
+  "g": "marah",
+  "e": "m13"
+ },
+ {
+  "id": "m14",
+  "ref": "2:230",
+  "phrase": "{{2:230|until [after] she marries a husband other than him}}",
+  "doubt": "*Tahlil* (a sham marriage to make a divorced wife lawful again) is degrading to women",
+  "g": "marah",
+  "e": "m14"
+ },
+ {
+  "id": "m15",
+  "ref": "3:36",
+  "phrase": "{{3:36|And the male is not like the female}}",
+  "doubt": "The Qur'an says a woman is less than a man",
+  "g": "marah",
+  "e": "m15"
+ },
+ {
+  "id": "m16",
+  "ref": "24:2",
+  "phrase": "{{24:2|lash each one of them}}",
+  "doubt": "Flogging is cruel",
+  "g": "marah",
+  "e": "m16"
+ },
+ {
+  "id": "m17",
+  "ref": "4:15",
+  "phrase": "{{4:15|Those who commit unlawful sexual intercourse of your women}}",
+  "doubt": "Confinement in houses until death",
+  "g": "marah",
+  "e": "m17"
+ },
+ {
+  "id": "m18",
+  "ref": "4:89",
+  "phrase": "{{4:89|then seize them and kill them wherever you find them}}",
+  "doubt": "The punishment for apostasy goes against freedom of belief",
+  "g": "marah",
+  "e": "m18"
+ },
+ {
+  "id": "l01",
+  "ref": "20:63",
+  "phrase": "{{20:63|Indeed, these are two magicians}} (*inna hadhani la-sahiran*)",
+  "doubt": "A grammar mistake: it should be *inna hadhayni*",
+  "g": "lugha",
+  "e": "l01"
+ },
+ {
+  "id": "l02",
+  "ref": "5:69",
+  "phrase": "{{5:69|or Sabeans}} (*wal-Sabi'un*)",
+  "doubt": "It should be *wal-Sabi'in*, after *inna*",
+  "g": "lugha",
+  "e": "l02"
+ },
+ {
+  "id": "l03",
+  "ref": "4:162",
+  "phrase": "{{4:162|And the establishers of prayer}} (*wal-muqimin al-salah*)",
+  "doubt": "It should be *wal-muqimun*",
+  "g": "lugha",
+  "e": "l03"
+ },
+ {
+  "id": "l04",
+  "ref": "15:9",
+  "phrase": "{{15:9|and indeed, We will be its guardian}}",
+  "doubt": "The report from 'A'ishah, \"an error of the scribe,\" and the report from 'Uthman, \"I see some grammatical error in it\"",
+  "g": "lugha",
+  "e": "l04"
+ },
+ {
+  "id": "l05",
+  "ref": "2:23",
+  "phrase": "{{2:23|then produce a surah the like thereof}}",
+  "doubt": "The challenge has no standard, and many people have written something like it",
+  "g": "lugha",
+  "e": "l05"
+ },
+ {
+  "id": "l06",
+  "ref": "75:16",
+  "phrase": "{{75:16|Move not your tongue with it, [O Muhammad], to hasten with recitation of the Qur'an}}",
+  "doubt": "The Orientalist: the ayah is \"inserted\" in the middle of the ayahs about the Day of Resurrection",
+  "g": "lugha",
+  "e": "l06"
+ },
+ {
+  "id": "l07",
+  "ref": "33:6",
+  "phrase": "{{33:6|The Prophet is more worthy of the believers than themselves}}",
+  "doubt": "Ubayy's codex has the extra words \"and he is a father to them\": is that corruption?",
+  "g": "lugha",
+  "e": "l07"
+ },
+ {
+  "id": "l08",
+  "ref": "2:106",
+  "phrase": "{{2:106|We do not abrogate a verse or cause it to be forgotten}}",
+  "doubt": "Abrogation of recitation: ayahs disappeared from the Qur'an, so the Qur'an is incomplete",
+  "g": "lugha",
+  "e": "l08"
+ },
+ {
+  "id": "l09",
+  "ref": "73:4",
+  "phrase": "{{73:4|and recite the Qur'an with measured recitation}}",
+  "doubt": "Multiple recitations (qira'at) mean multiple texts",
+  "g": "lugha",
+  "e": "l09"
+ },
+ {
+  "id": "l10",
+  "ref": "26:195",
+  "phrase": "{{26:195|In a clear Arabic language}}",
+  "doubt": "The Qur'an says of itself {{26:195|In a clear Arabic language}}, yet it has words of foreign origin, so how can it be pure Arabic?",
+  "g": "lugha",
+  "e": "t21"
+ }
+]

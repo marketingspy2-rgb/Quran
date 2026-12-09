@@ -100,7 +100,7 @@ And then an ayah (verse) you'll love:
 
 Imagine it. You, an ordinary person. If you obey, you'll be in Paradise with the prophets. With the *siddiqin*, the steadfast affirmers of truth. In their company.
 
-Remember Al-Fatihah (The Opening)? {{1:7|The path of those upon whom You have bestowed favor}}. And here is the explanation: who they are.
+In Surah Al-Fatihah (The Opening): {{1:7|The path of those upon whom You have bestowed favor}}. And here is the explanation: who they are.
 
 And al-Sa'di says of the *siddiqin*: "They are those whose belief in what the messengers brought was complete."
 
@@ -134,7 +134,7 @@ People in Makkah. Trapped. Praying: O Lord, get us out.
 
 {{4:76|Indeed, the plot of Satan has ever been weak}}.
 
-(The ayahs about fighting in this surah have their context in the time of the Prophet ﷺ, and the rulings of jihad are determined by the scholars and those in authority.)
+And these ayahs came down while the Muslims were at war with Quraysh, who had driven them out of their homes and held the weak back in Makkah. And the rulings of jihad remain in the Shari'ah, but when it happens, how, and against whom goes back to the ruler and the people of knowledge, not to the personal judgment of individuals.
 
 ## Even if you should be within towers of lofty construction
 
@@ -190,7 +190,7 @@ And he says: "For in reflecting on the Book of Allah is a key to all kinds of kn
 
 And he says something we've seen in every episode: "So you see the rulings, the stories and the reports repeated in the Qur'an in several places, all of them agreeing with and confirming one another."
 
-Remember how many times I've told you: remember this ayah? Remember Al-An'am? Remember Al-A'raf? This is it. The Qur'an confirms itself. From its beginning to its end. If it had come from a human being, you would have found contradictions in it.
+Every time we've linked an ayah to one in another surah, like Al-An'am or Al-A'raf, this is why. The Qur'an confirms itself. From its beginning to its end. If it had come from a human being, you would have found contradictions in it.
 
 ## They spread it around
 

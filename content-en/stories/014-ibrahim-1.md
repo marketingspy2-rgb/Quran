@@ -106,7 +106,7 @@ And if He gives you health, gratitude is using it in obedience.
 
 And denying the favor? Al-Sa'di says that part of its punishment is "that He removes from them the favor He had bestowed on them."
 
-And do you remember Surah An-Nahl? "The surah of favors." And the city that {{16:112|denied the favors of Allah}}, so Allah made it taste hunger. This ayah is the rule.
+Surah An-Nahl is called "the surah of favors," and in it is the city that {{16:112|denied the favors of Allah}}, so Allah made it taste hunger. This ayah is the rule.
 
 ## Allah is Free of need
 

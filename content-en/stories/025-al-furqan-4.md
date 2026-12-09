@@ -32,7 +32,7 @@ Why start with walking? Because the way you walk gives you away. The arrogant pe
 
 And al-Sa'di says: "Calm, humble toward Allah and toward people." And he says that this "describes them with dignity, tranquility and humility toward Allah and toward His servants."
 
-And do you remember Qarun in the last juz (one of the thirty parts of the Qur'an)? {{28:79|So he came out before his people in his adornment}}. And Pharaoh {{28:4|exalted himself in the land}}. And the servants of the Most Merciful walk *hawnan*, "easily," gently. The same earth, and two completely different ways.
+And Surah Al-Qasas, in the next juz (one of the thirty parts of the Qur'an), says of Qarun: {{28:79|So he came out before his people in his adornment}}. And Pharaoh {{28:4|exalted himself in the land}}. And the servants of the Most Merciful walk *hawnan*, "easily," gently. The same earth, and two completely different ways.
 
 {{25:63|and when the ignorant address them [harshly], they say [words of] peace}}.
 
@@ -66,7 +66,7 @@ And notice the order. By day, they walk among people humbly. And by night, they 
 
 And look at something important. These people pray a great deal at night, and even so they're afraid. They didn't say: we're guaranteed Paradise. They said: O Lord, avert it from us.
 
-And do you remember Abraham (Ibrahim, peace be upon him) in Ash-Shu'ara'? {{26:82|And who I aspire that He will forgive me my sin on the Day of Recompense}}. The same spirit. A lot of good deeds, and along with them fear and hope.
+And in Surah Ash-Shu'ara', Abraham (Ibrahim, peace be upon him) says: {{26:82|And who I aspire that He will forgive me my sin on the Day of Recompense}}. The same spirit. A lot of good deeds, and along with them fear and hope.
 
 ## Neither excessive nor stingy
 
@@ -100,7 +100,7 @@ Religion, life and honor. The three things that, if they collapse, society colla
 
 {{25:68-69|And whoever should do that will meet a penalty Multiplied for him is the punishment on the Day of Resurrection, and he will abide therein humiliated}}.
 
-And here al-Sa'di points out an important question of belief: abiding forever in the Fire is for the one who associates partners with Allah. As for the believer who kills or commits fornication, he says that "the texts of the Qur'an and the Prophet's Sunnah" have shown "that all the believers will come out of the Fire."
+And here al-Sa'di points out an important question of belief: abiding forever in the Fire is for the one who associates partners with Allah. As for the believer who kills or commits fornication, he says that "the texts of the Qur'an and the Prophet's Sunnah" have shown "that all the believers will come out of the Fire." In other words, the believer who falls into a major sin like this, his matter is with Allah: if He wills, He forgives him, and if He wills, He punishes him according to his sin and then brings him out. And Allah says: {{4:48|Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills}}. But don't take it lightly: killing and fornication are among the greatest of the major sins.
 
 ## Allah will replace their evil deeds with good
 

@@ -58,7 +58,7 @@ You used to swear that you would never pass from this world to the Hereafter. No
 
 You were living in the very places where the nations before you were destroyed. And you saw their remains. And you didn't take the lesson.
 
-And do you remember Al-Hijr (The Rocky Tract)? The homes of Lot's people, {{15:76|on an established road}}. And the companions of al-Hijr in their rock houses. These are the dwellings.
+And in Surah Al-Hijr (The Rocky Tract), the homes of Lot's people, {{15:76|on an established road}}. And the companions of al-Hijr in their rock houses. These are the dwellings.
 
 ## A plan to do away with the mountains
 
@@ -86,7 +86,7 @@ The earth you know will be changed. And al-Sa'di says: "For the earth on the Day
 
 "So it becomes {{20:106-107|a level plain. You will not see therein a depression or an elevation}}." No mountains and no valleys.
 
-(Al-Sa'di holds that the replacing is a change of its attributes, and there is another view in the matter, that it is a change of the thing itself, with hadiths about that.)
+And the scholars have two views on the replacing: a change of its attributes, which is what al-Sa'di chose, and a change of the thing itself, and they cite as evidence the hadith of 'A'ishah (may Allah be pleased with her) in Sahih Muslim: she asked the Prophet ﷺ: Where will the people be on that Day? He said: "On the Sirat."
 
 {{14:48|Allah, the One, the Prevailing}}. Do you remember the first episode? {{14:1|to the path of the Exalted in Might, the Praiseworthy}}. And now: {{14:48|the One, the Prevailing}}. In this world you came to know His might and His praiseworthiness. And on the Day of Resurrection, His prevailing power over all becomes plain.
 
@@ -102,7 +102,7 @@ The earth you know will be changed. And al-Sa'di says: "For the earth on the Day
 
 Tied with chains. And their clothing is made of pitch. And pitch, *qatiran*, is a black, sticky substance that catches fire quickly. And al-Sa'di says it is "because of how fiercely the fire burns in them, its heat, and the stench of its smell."
 
-And do you remember An-Nahl (The Bee)? {{16:81|garments which protect you from the heat}}. In this world Allah gave you clothing that protects you from the heat. And the criminal on the Day of Resurrection: his clothing is the very thing that burns him.
+And in Surah An-Nahl (The Bee): {{16:81|garments which protect you from the heat}}. In this world Allah gave you clothing that protects you from the heat. And the criminal on the Day of Resurrection: his clothing is the very thing that burns him.
 
 {{14:51|So that Allah will recompense every soul for what it earned. Indeed, Allah is swift in account}}.
 

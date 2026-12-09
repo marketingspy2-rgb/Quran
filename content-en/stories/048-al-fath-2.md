@@ -46,7 +46,7 @@ Khaybar was only the beginning. Al-Sa'di says: "So do not think it is the only o
 
 Then {{48:21|And [He promises] other [victories] that you were [so far] unable to [realize]}}. Meaning there are things you still can't manage. But {{48:21|which Allah has already encompassed}}.
 
-Remember Surah Qaf? How Allah's power encompasses everything. It's the same idea here. The thing you can't manage, Allah already has it surrounded.
+Surah Qaf also speaks of how Allah's power encompasses everything. It's the same idea here. The thing you can't manage, Allah already has it surrounded.
 
 {{48:22|And if those [Makkans] who disbelieve had fought you, they would have turned their backs [in flight]. Then they would not find a protector or a helper}}
 
@@ -224,7 +224,7 @@ The words that were wiped off the treaty paper, Allah placed in a Book that will
 
 Then comes the description of the Companions: {{48:29|forceful against the disbelievers, merciful among themselves}}. About the mercy among them, al-Sa'di says: "loving one another, merciful to one another, tender to one another, like a single body."
 
-Remember Al-Hujurat? {{49:10|The believers are but brothers}}. The same idea.
+In Surah Al-Hujurat: {{49:10|The believers are but brothers}}. The same idea.
 
 And {{48:29|Their mark is on their faces from the trace of prostration}}. Al-Sa'di has a beautiful line here: "When their inner selves were lit up by prayer, their outer selves were lit up too."
 

@@ -28,7 +28,7 @@ And al-Biqa'i says: "If they had been punished like the others, it would have be
 
 "Wise" (*al-Hakim*). Al-Sa'di says: "containing wisdom and rulings."
 
-Remember Surah Hud? {{11:1|a Book whose verses are perfected}}. And Yunus: {{10:1|the wise Book}}. The same root. (In Arabic, *uhkimat*, "perfected," and *al-hakim*, "wise," both come from the root *h-k-m*.)
+In Surah Hud: {{11:1|a Book whose verses are perfected}}. And Yunus: {{10:1|the wise Book}}. The same root. (In Arabic, *uhkimat*, "perfected," and *al-hakim*, "wise," both come from the root *h-k-m*.)
 
 {{10:2|Have the people been amazed that We revealed [revelation] to a man from among them}}.
 
@@ -114,7 +114,7 @@ Al-Sa'di says it is "more delicious to them than delicious food, and that is the
 
 They glorify Allah the way they breathe. Without effort.
 
-Remember Surah Ar-Ra'd (The Thunder)? {{13:28|Unquestionably, by the remembrance of Allah hearts are assured}}.
+In Surah Ar-Ra'd (The Thunder): {{13:28|Unquestionably, by the remembrance of Allah hearts are assured}}.
 
 ## If Allah were to hasten the evil
 
@@ -144,7 +144,7 @@ And after he recovers? "He continues" (*marra*, literally "he passes on"). As if
 
 Al-Sa'di explains: "So what wrong is greater than this wrong?"
 
-Remember Hud? {{11:9|indeed, he is despairing and ungrateful}}. The same picture of the human being.
+In Surah Hud: {{11:9|indeed, he is despairing and ungrateful}}. The same picture of the human being.
 
 ## Bring us a Qur'an other than this
 
@@ -184,7 +184,7 @@ Al-Sa'di says: "This is something they said on their own authority, words they t
 
 {{10:18|Say, "Do you inform Allah of something He does not know in the heavens or on the earth}}.
 
-Remember Ar-Ra'd? {{13:33|Or do you inform Him of that which He knows not upon the earth}}. The same argument.
+In Surah Ar-Ra'd: {{13:33|Or do you inform Him of that which He knows not upon the earth}}. The same argument.
 
 ## Allah is swifter in strategy
 
@@ -254,7 +254,7 @@ One night. And everything is gone. {{10:24|As if it had not flourished yesterday
 
 Al-Sa'di says: "This is the state of this world, exactly the same."
 
-Remember Hud? {{11:68|As if they had never prospered therein}}. The same word. (In Arabic it is the same verb in both: *taghna* here and *yaghnaw* in Hud.) The peoples who were destroyed, as if they had never lived. The crops that were wiped out, as if they had never been. And this whole world is like that.
+In Surah Hud: {{11:68|As if they had never prospered therein}}. The same word. (In Arabic it is the same verb in both: *taghna* here and *yaghnaw* in Hud.) The peoples who were destroyed, as if they had never lived. The crops that were wiped out, as if they had never been. And this whole world is like that.
 
 ## The Home of Peace
 

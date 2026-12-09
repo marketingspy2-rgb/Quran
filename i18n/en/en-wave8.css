@@ -1,0 +1,9 @@
+/* English edition: الرد على الشبهات (src/wave8.js), left to right. */
+html[dir=ltr] .sh-qawl::before{content:"?"}
+html[dir=ltr] .sh-row-w span[lang=ar]{font-family:var(--quran,var(--display));font-weight:600}
+html[dir=ltr] .sh-steps b{line-height:1.3}
+html[dir=ltr] .sh-steps small{line-height:1.45}
+html[dir=ltr] .sh-qawl blockquote,html[dir=ltr] .sh-jawab p,html[dir=ltr] .sh-row p{line-height:1.7}
+html[dir=ltr] .sh-fakkir p{line-height:1.6}
+html[dir=ltr] .sh-card b{line-height:1.45}
+html[dir=ltr] .sh-card small{line-height:1.55}

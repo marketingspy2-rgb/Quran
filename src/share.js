@@ -189,11 +189,13 @@ async function render(spec, fmt = 'st', scale = 1) {
   x.direction = 'ltr'; if (BRAND) x.fillText(location.host || 'qisas-app', ax, fy + 92 * u); x.direction = 'rtl';
   if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }
   x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;
-  const src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');
+  let src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');
+  // doubts, rulings and the Names of Allah: the card says it is a draft not yet reviewed by a scholar
+  if (/^#(shubuhat|ahkam|asma|naskh)\b/.test(location.hash)) src += (src ? ' · ' : '') + 'مسودة لم يراجعها مختص شرعي';
   const srcLines = wrap(x, src, W / 2 - side);
   srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));
   if (mk != null) HAWIYA.mark(x, { W, y: mk, u, side, ground: 'dark' });
-  // (no «draft» stamp on pictures: the source line is enough; the app itself says what is still under review)
+  // (other sections: no «draft» stamp on pictures; the source line is enough, and the app says what is under review)
   return c;
 }
 
@@ -440,9 +442,11 @@ document.addEventListener('click', e => {
 }, true);
 
 // A small «بطاقة» button that opens a card (used under verses, on pictures, in sections).
-function button(make, cls = '') {
+function button(make, cls = '', what = '') {
   const b = document.createElement('button');
-  b.type = 'button'; b.className = 'sh-mk ' + cls; b.dataset.card = '1';
+  b.type = 'button'; b.className = 'sh-mk ' + cls; b.dataset.card = '1'; b.setAttribute('aria-label', 'اصنع بطاقة للمشاركة');
+  // many of these sit on one screen: the words they are for tell them apart for a screen reader
+  if (what) b.setAttribute('aria-label', b.getAttribute('aria-label') + ': ' + what);
   b.innerHTML = ICO + '<span>بطاقة</span>'; b._card = make;
   return b;
 }

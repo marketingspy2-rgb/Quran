@@ -42,7 +42,7 @@ function door(el, where) {
   const r = resume(), n = doneCount(MUSHAF);
   el.innerHTML = `<a class="ms-door${where === 'lib' ? ' lib' : ''}" href="#mushaf">
     <span class="ms-door-pages" aria-hidden="true"><i></i><i></i><i><b>${AR(r.p.pg)}</b></i></span>
-    <span class="ms-door-in"><span class="ms-door-k">طريقة ثانية للقراءة</span><b>اقرأ مع مصحفك، صفحة صفحة</b>
+    <span class="ms-door-in"><b>اقرأ مع مصحفك، صفحة صفحة</b>
     <small>${r.fresh ? 'افتح مصحف المدينة، وكل صفحة فيه لها قصة هنا: من أي آية لأي آية، بالترتيب.' : `${r.k}: صفحة ${AR(r.p.pg)}، ${esc(namesOf(r.p).join(' و'))}${n ? ` · قريت ${AR(n)} من ٦٠٤` : ''}`}</small></span></a>`;
 }
 
@@ -88,7 +88,12 @@ function reader(s, eps) {
   // the surah story (the other way of reading) is one tap away
   const st = api.storyOf(s.num);
   if (st) chips.insertAdjacentHTML('beforeend', `<a class="pill ms-alt" href="#${st.slug}">قصة سورة ${esc(s.name)}</a>`);
-  if (!MUSHAF[s.i + 1]) { const f = $('aFinal'); if (f) f.textContent = 'وبهذا خلصت المصحف صفحة صفحة. افتحه من جديد على صفحة ١، واقرأ «الحمد لله رب العالمين» بعين ثانية.'; }
+  // the last page of the mushaf: say «you finished» only when every page was read
+  if (!MUSHAF[s.i + 1]) {
+    const f = $('aFinal'), n = doneCount(MUSHAF);
+    if (f) f.textContent = n >= MUSHAF.length ? 'وبهذا خلصت المصحف صفحة صفحة. افتحه من جديد على صفحة ١، واقرأ «الحمد لله رب العالمين» بعين ثانية.'
+      : `هذي آخر صفحة في المصحف. قريت ${AR(n)} من ${AR(MUSHAF.length)} صفحة: كمّل الباقي من «مع المصحف»، أو ابدأ من صفحة ١.`;
+  }
 }
 // The page strip: the pages of this juz.
 function barHead(bar, s, eps) {
@@ -101,11 +106,21 @@ function doneText(s, eps) {
   $('aDone').textContent = read === eps.length ? 'خلصت الجزء ' + AR(s.juz) : 'وصلت لآخر الجزء ' + AR(s.juz);
   $('aDoneSub').textContent = read === eps.length ? `قريته كله مع المصحف، ${pagesLabel(eps.length)}` : `قريت ${AR(read)} من ${pagesLabel(eps.length)}، والباقي تلقاه في شريط الصفحات فوق`;
 }
+// The end-of-juz box and the gift box on a mushaf page: they speak of this juz and this page, not of the first surah
+// of the juz (the page's own surahs are all named).
+function take(s) {
+  const juz = 'الجزء ' + AR(s.juz), names = namesOf(s).join(' و');
+  return Object.assign({}, s, { name: juz, noteTitle: juz + ' مع المصحف', noteWhere: 'صفحة ' + AR(s.pg) + ' · ' + names });
+}
+const giftOf = s => {
+  const lb = 'صفحة ' + AR(s.pg) + ' (' + namesOf(s).join(' و') + ')';
+  return Object.assign({}, s, { name: 'صفحة ' + AR(s.pg) + ' مع المصحف', giftHead: 'أهدِ ' + lb + ' لأحد تحبه', giftText: 'أهديتك ' + lb + ' مع المصحف. اقرأها على راحتك.' });
+};
 // On a surah story: the same surah, page by page.
 function storyLink(s) {
   const p = pageOfSurah(s.num);
   return p ? `<a class="pill ms-alt" href="#${p.slug}">مع المصحف · صفحة ${AR(p.pg)}</a>` : '';
 }
 
-return { init: a => { api = Object.assign(api, a); index(); }, owns: h => h === 'mushaf', show, door, reader, barHead, doneText, storyLink, juzOf: s => JUZ[s.juz] };
+return { init: a => { api = Object.assign(api, a); index(); }, owns: h => h === 'mushaf', show, door, reader, barHead, doneText, take, giftOf, storyLink, juzOf: s => JUZ[s.juz] };
 })();

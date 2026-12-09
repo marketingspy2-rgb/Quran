@@ -60,7 +60,7 @@ Think about it. Your back bends now. Your knees fold. You can prostrate. And All
 
 {{68:44|So leave Me, [O Muhammad], with [the matter of] whoever denies the Qur'an. We will progressively lead them [to punishment] from where they do not know}}.
 
-"Leave Me." Leave Me to deal with them. Remember Al-Muzzammil? {{73:11|And leave Me with [the matter of] the deniers, those of ease [in life]}}. The same word. The same promise.
+"Leave Me." Leave Me to deal with them. The same word comes in Surah Al-Muzzammil: {{73:11|And leave Me with [the matter of] the deniers, those of ease [in life]}}. The same promise.
 
 And {{68:44|We will progressively lead them}}, *sanastadrijuhum*. What does *istidraj* mean? It comes from *daraj*, steps, a staircase. Step by step. Al-Sa'di says: "So We supply them with wealth and children, and extend to them provision and deeds, so that they are deluded and carry on in what harms them."
 
@@ -78,7 +78,7 @@ And here is a question to reflect on. Why do they reject you? Did you ask them f
 
 {{68:47|Or have they [knowledge of] the unseen, so they write [it] down}}.
 
-Nor do they have knowledge of the unseen. And notice {{68:47|so they write [it] down}}. It takes us back to the start of the surah: {{68:1|By the pen and what they inscribe}}. They have nothing of the unseen to write down. And the one that wrote the truth is the pen Allah swore by.
+Nor do they have knowledge of the unseen. And notice {{68:47|so they write [it] down}}. It takes us back to the start of the surah: {{68:1|By the pen and what they inscribe}}. They have nothing of the unseen to write down. So the writing worthy of the oath is the writing of knowledge and truth, not their wishes.
 
 And here, after all these questions, comes the last command to the Prophet ﷺ. And al-Sa'di says: "So nothing remained but patience with their harm."
 

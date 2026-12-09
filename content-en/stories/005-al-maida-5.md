@@ -44,7 +44,7 @@ And al-Sa'di says: "A clear proof that they were two servants, poor and in need,
 
 Think about it. Whoever eats gets hungry. And whoever gets hungry is in need. And God is not in need.
 
-And do you remember Al-An'am (The Cattle)? {{6:14|while it is He who feeds and is not fed}}.
+And in Surah Al-An'am (The Cattle): {{6:14|while it is He who feeds and is not fed}}.
 
 And {{5:75|a supporter of truth}}. Mary (Maryam). The Arabic word is *siddiqah*, a woman of complete truthfulness and belief. And al-Sa'di says she "was one of the *siddiqin*, who are the highest of creation in rank after the prophets."
 
@@ -102,7 +102,7 @@ And he says: "For the humble one is nearer to good than the arrogant one."
 
 And this is a lesson for you. Arrogance blocks the heart. And humility opens it.
 
-(The description of nearness and enmity in the ayah explains the prevailing state at the time of revelation, and the scholars of tafsir restricted it to those who have the qualities mentioned.)
+And this nearness is tied to these qualities: knowledge together with renunciation of the world, humility, and accepting the truth when they hear it. And Ibn Kathir reports that Ibn Jarir chose that the ayah is about any people who have these qualities.
 
 ## You see their eyes overflowing with tears
 

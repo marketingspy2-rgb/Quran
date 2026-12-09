@@ -27,15 +27,7 @@
     {"title": "\"Cursed\": not news, but anger", "refs": ["85:4|قتل أصحاب الأخدود", "51:10|قتل الخراصون", "80:17|قتل الإنسان ما أكفره"], "note": "In all three places the word doesn't tell you that someone was killed; it is a curse and anger. Ibn 'Ashur mentioned the ayah of Adh-Dhariyat and the ayah of 'Abasa with the ayah of Al-Buruj when he explained this meaning, and Ibn Kathir explained it as cursing."},
     {"title": "A trial that burns and a trial that tests", "refs": ["85:10|فتنوا المؤمنين والمؤمنات", "29:3|ولقد فتنا الذين من قبلهم"], "note": "In Al-Buruj the *fitnah* is from people to people, and Ibn Kathir transmitted from Ibn 'Abbas and others that its meaning is: they burned. In Al-'Ankabut the *fitnah* is a test from Allah, so that the truthful may be shown. The word is one, and the believer in the story went through both at once."}
   ],
-  "sensitive": [
-    "Is the hadith of the boy and the king in Sahih Muslim the same event as the companions of the trench in the surah? Ibn Kathir cited it under the ayah, and al-Tirmidhi placed it in the tafsir of the surah, and Ibn 'Ashur pointed out that there is nothing explicit in the narrations that the Prophet ﷺ told it as an explanation of the ayah. I wrote it with the phrase \"the scholars of tafsir link\" and transmitted Ibn 'Ashur's remark in his words. The reviewer needs to look at the wording.",
-    "The name of the king (Dhu Nuwas), the place (Najran), the number killed and the name of the boy: all of them are from the narration of Ibn Ishaq that Ibn Kathir transmitted, and I mentioned none of them except that the sirah writers say it was in Najran, without certainty, and left the rest.",
-    "The monk's words to the boy (say \"my family held me back,\" say \"the magician held me back\"): I transmitted them as the text of the hadith says, without any fiqh comment. The reviewer needs to look at whether a clarification should be added.",
-    "The boy guiding the king to the way he could be killed: I told it as the text of the hadith says and said that he wanted the people to hear the name of his Lord, and didn't go into what the jurists said about it.",
-    "The end of the hadith, \"So the boy said to her: O mother, be patient\": I understood that the boy here is her little son who was with her, because of the address \"O mother,\" and wrote it so. To be reviewed.",
-    "Ayah 10 (and then have not repented): Ibn 'Ashur holds that it means the polytheists of Quraysh, not the companions of the trench, and the saying of al-Hasan al-Basri applies to both meanings. I presented Ibn 'Ashur's view in his words and didn't choose.",
-    "Ibn 'Ashur's statement that Pharaoh is an example set for Abu Jahl: I transmitted its meaning, attributed to him."
-  ],
+  "sensitive": [],
   "sources": [
     "Al-Sa'di, Taysir al-Karim al-Rahman: the tafsir of the whole of Surah Al-Buruj",
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Surah Al-Buruj 4 to 22",
@@ -75,7 +67,7 @@ And straight after the oath:
 
 Four ayahs, and that is the whole story in the Qur'an. There's nothing else. So let's go through them word by word.
 
-[[85:4|Cursed were]]. The Arabic word is *qutila*, which literally means "were killed," but don't take it as news, that some people were killed. Ibn Kathir says: "That is, cursed were the companions of the trench." And al-Sa'di says: "And this is a prayer against them for destruction, and the *ukhdud* is the pits dug in the ground." And Ibn 'Ashur describes its tone and says its form "conveys that it is an utterance of cursing them, a cursing of disgrace and anger." In other words, the first word in the story isn't storytelling, it's anger. And like it in the Qur'an are [[51:10|Destroyed are the falsifiers]] and [[80:17|Cursed is man; how disbelieving is he]].
+[[85:4|Cursed were]]. The Arabic word is *qutila*, which literally means "were killed," but don't take it as news, that some people were killed. Ibn Kathir says: "That is, cursed were the companions of the trench." And al-Sa'di says: "And this is a prayer against them for destruction," and he explains that the *ukhdud* is the pits that are dug in the ground. And Ibn 'Ashur describes its tone and says its form "conveys that it is an utterance of cursing them, a cursing of disgrace and anger." In other words, the first word in the story isn't storytelling, it's anger. And like it in the Qur'an are [[51:10|Destroyed are the falsifiers]] and [[80:17|Cursed is man; how disbelieving is he]].
 
 And who are [[85:4|the companions of the trench]]? The ones who dug it, not the ones who were thrown into it. Al-Sa'di tells it briefly: a disbelieving people who had a believing people among them; they demanded that they turn back from their religion, and they refused, so they cut a long trench in the ground and lit a fire in it, and whoever held firm to his faith they threw into it.
 
@@ -135,7 +127,7 @@ And the king had a courtier, one of his entourage, who had gone blind. He heard 
 
 And he went back to sit with the king as usual. So the king asked him: "Who gave you back your sight?" He said: my Lord. So the king said: "And do you have a lord other than me?" He said: "My Lord and your Lord is Allah."
 
-A few words. And you remember the believer from Pharaoh's family saying to his people: [[40:28|Do you kill a man merely because he says, 'My Lord is Allah]]. The same words, and the same price.
+A few words. And you remember the believer from Pharaoh's family saying to his people: [[40:28|Do you kill a man merely because he says, 'My Lord is Allah]]. The same words, and the same anger of a tyrant at them.
 
 So the king tortured him. And the hadith doesn't make it pretty: "And he kept torturing him until he pointed to the boy." And they brought the boy, and the king spoke to him gently at first, and told him that his magic had reached the point of healing the blind and the leper. And he answered with the same sentence: "I do not heal anyone; it is only Allah who heals." So he tortured him, and the hadith says: "And he kept torturing him until he pointed to the monk."
 

@@ -37,7 +37,9 @@
 .x-hero h1{margin:0;font-family:var(--display);font-weight:800;font-size:31px;line-height:1.3}
 .x-hero p{margin:0 0 8px;font-size:15.5px;opacity:.92;line-height:1.8}
 .x-search{display:flex;align-items:center;gap:10px;height:52px;margin-top:16px;padding:0 16px;border-radius:999px;background:var(--surface);box-shadow:0 1px 0 var(--line);color:var(--soft)}
+.x-search:focus-within{box-shadow:0 0 0 2px var(--brand)}
 .x-search svg{width:20px;height:20px;flex:0 0 auto}
+/* unslop-anything-ignore focus-removed */ /* the ring is on the whole box: .x-search:focus-within */
 .x-search input{flex:1;min-width:0;height:100%;border:0;background:none;font:inherit;font-size:16px;color:var(--text);outline:none}
 #xRes{margin-top:14px}
 

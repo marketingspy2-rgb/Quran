@@ -538,7 +538,7 @@ The first view is that he stroked them with his hand. Al-Tabari narrates it from
 
 The second view is that the *mash* here means striking with the sword, meaning he slaughtered them for Allah after they had distracted him. This is what al-Sa'di followed, and Ibn Kathir strengthened it and said Allah compensated him for them with the wind.
 
-We follow the first, because it is the view of Ibn 'Abbas and was preferred by the master of the scholars of tafsir, and the second view was held by a group of the early generations, and Ibn Kathir answered al-Tabari that this might have been permitted in their law, out of anger for Allah's sake. And Allah knows best.
+Both views carry weight: the first is the view of Ibn 'Abbas and was preferred by al-Tabari, and the second was held by a group of the early generations, and Ibn Kathir answered al-Tabari's preference, saying: "This argument by which Ibn Jarir preferred his view is questionable, because such a thing may have been permitted in their law, especially if it was out of anger for Allah's sake." So we don't state either of them as certain, and Allah knows best.
 
 And on both views, the lesson is the same and doesn't change, and al-Sa'di sums it up: "Solomon's putting the love of Allah the Exalted before the love of everything." He had something he truly loved, something lawful, with benefit in it for jihad. And even so, when he felt it had taken him away from his Lord, he stopped and said it.
 

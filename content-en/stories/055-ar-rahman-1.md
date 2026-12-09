@@ -20,7 +20,7 @@ And al-Sa'di says that Allah opened it "with His name Al-Rahman, which points to
 
 And al-Biqa'i mentions that it is called "the Bride of the Qur'an." (The name came in a weak hadith, but the meaning al-Biqa'i mentioned is beautiful.) And he explains why: because it is "the one that holds what the Qur'an has of ornaments and fine garments, of jewels and crowns." Like a bride on her wedding day, with all the finery on her. And the surah is like that: pearls, coral, rubies, silk and gardens.
 
-And do you remember Al-Waqi'ah (The Inevitable Event), which came before it in our journey? Al-Waqi'ah divided people into three groups. And al-Biqa'i said that Al-Waqi'ah came to explain "the states of the three groups mentioned in Ar-Rahman." In other words, the root is here. And the details are there.
+If you've come from the story of Al-Waqi'ah (The Inevitable Event), Al-Waqi'ah divided people into three groups. And al-Biqa'i said that Al-Waqi'ah came to explain "the states of the three groups mentioned in Ar-Rahman." In other words, the root is here. And the details are there.
 
 ## The first word
 
@@ -84,7 +84,7 @@ And al-Sa'di says something powerful here: "For if the matter were left to your 
 
 And notice: the word "balance" (*al-mizan*) is repeated three times in three ayahs. He didn't say "and do not make it deficient." He said {{55:9|do not make deficient the balance}}. As if the surah wants the word carved into your head.
 
-And do you remember Al-Hadid (The Iron)? There He said: {{57:25|and sent down with them the Scripture and the balance}}. And here: {{55:2|Taught the Qur'an}}, then {{55:7|and imposed the balance}}. The Book and the balance, side by side once again.
+In Surah Al-Hadid (The Iron) He says: {{57:25|and sent down with them the Scripture and the balance}}. And here: {{55:2|Taught the Qur'an}}, then {{55:7|and imposed the balance}}. The Book and the balance, side by side once again.
 
 ## The earth
 

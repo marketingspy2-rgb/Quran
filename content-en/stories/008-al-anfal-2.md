@@ -56,7 +56,7 @@ And then a warning: {{8:24|And know that Allah intervenes between a man and his 
 
 What does it mean? Al-Sa'di says: "So beware of turning away Allah's command the first time it comes to you, lest you be kept from it when you want it after that."
 
-In other words, if good comes to you and your heart is moved toward it, don't put it off. Because the heart turns. Today you want it, and tomorrow maybe you won't.
+In other words, if good comes to you and your heart is moved toward it, don't put it off. Because hearts are in Allah's hand; He turns them as He wills. Today you want it, and tomorrow maybe you won't. And that's why al-Sa'di advises you to say often: "O Turner of hearts, make my heart firm upon Your religion."
 
 How many times have you said: tomorrow I'll start praying Fajr. Tomorrow I'll start reading the Qur'an. And tomorrow came, and the desire was gone. That's {{8:24|Allah intervenes between a man and his heart}}.
 

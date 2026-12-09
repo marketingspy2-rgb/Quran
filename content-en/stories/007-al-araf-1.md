@@ -90,7 +90,7 @@ Look at who is being spoken to. {{7:11|We have certainly created you}}. Not "We 
 
 And Allah commanded the angels to prostrate to Adam. {{7:11|so they prostrated, except for Iblees. He was not of those who prostrated}}.
 
-Do you remember Surah Al-Hijr? And Ta-Ha? And Sad? The story of Adam and Iblees is repeated many times in the Qur'an. And every time, there's something new in it. And here, one of the new things is that Iblees lays out his plan in detail: {{7:16|I will surely sit in wait for them on Your straight path}}, and he'll come at them from four directions.
+The story of Adam and Iblees is repeated many times in the Qur'an: in Al-Hijr, Ta-Ha and Sad. And every time, there's something new in it. And here, one of the new things is that Iblees lays out his plan in detail: {{7:16|I will surely sit in wait for them on Your straight path}}, and he'll come at them from four directions.
 
 ## I am better than him
 
@@ -110,7 +110,7 @@ Al-Sa'di says this comparison is "one of the most corrupt of comparisons." And h
 
 Think about it. Clay: calm, steady, and trees and crops come out of it. And fire: light, reckless, it burns.
 
-And how often do you see these words today? I'm better than him. Because I'm richer. Because my family is bigger. Because my color is this. Because my country is that. They're all the same words as Iblees.
+And how often do you see these words today? I'm better than him. Because I'm richer. Because my family is bigger. Because my color is this. Because my country is that. They're all of the same kind as the word of Iblees. And the Prophet ﷺ said: "Allah has revealed to me that you should be humble, so that no one boasts over another and no one transgresses against another" (narrated by Muslim).
 
 ## Descend from it
 
@@ -245,5 +245,7 @@ In the next episode, Allah calls out to us: {{7:26|O children of Adam}}. Four ti
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The aim of the surah and the reason for its name, and how hard it is to warn people: al-Biqa'i, Nazm al-Durar.
+- "Allah has revealed to me that you should be humble...": Sahih Muslim (2865).
+
 
 </details>

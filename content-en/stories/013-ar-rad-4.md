@@ -14,7 +14,7 @@ And now, the end of the surah. Comfort for the Prophet ﷺ, and the case settled
 
 {{13:32|I extended the time}}, *amlaytu*. In other words, I gave them respite. I left them for a while. And al-Sa'di says: "I gave them respite for a time, until they thought they would not be punished." And then: {{13:32|then I seized them}}.
 
-And do you remember Surah Ibrahim (Abraham)? {{14:42|And never think that Allah is unaware of what the wrongdoers do}}. The same idea. Giving respite isn't neglecting.
+And in Surah Ibrahim (Abraham): {{14:42|And never think that Allah is unaware of what the wrongdoers do}}. The same idea. Giving respite isn't neglecting.
 
 ## Name them
 
@@ -118,7 +118,7 @@ In other words, Islam was spreading around Makkah. Tribe after tribe. And the la
 
 {{13:41|And Allah decides; there is no adjuster of His decision}}. No one can object.
 
-{{13:42|And those before them had plotted, but to Allah belongs the plan entirely}}. And do you remember Ibrahim? {{14:46|even if their plan had been [sufficient] to do away with the mountains}}. However big their plotting, Allah is above it.
+{{13:42|And those before them had plotted, but to Allah belongs the plan entirely}}. And in Surah Ibrahim: {{14:46|even if their plan had been [sufficient] to do away with the mountains}}. However big their plotting, Allah is above it.
 
 ## The witness
 

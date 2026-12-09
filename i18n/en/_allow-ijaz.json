@@ -1,0 +1,5 @@
+[
+  "^(?=.*(?:say\\('\\uFD3F|end: \\['\\uFD3F|set\\('[a-d]', '))(?:[^\\u0600-\\u06FF\\uFD3Fs]|s(?!et\\('[a-d]', ')|set\\('[a-d]', '[^']*'\\)|\\uFD3F[^\\uFD3E]*\\uFD3E)*$",
+  "^\\s*<figure class=\"ij-ayah\"><blockquote lang=\"ar\" dir=\"rtl\">[^<]*</blockquote>[^\\u0600-\\u06FF]*$",
+  "^\\s*const set = \\(k, t\\) => \\{ const o = T\\[k\\]; o\\.x\\.textContent = t; const w = Math\\.max\\(64, 26 \\+ \\[\\.\\.\\.t\\.replace\\(/\\[ً-ْٰ\\]/g, ''\\)\\]"
+]

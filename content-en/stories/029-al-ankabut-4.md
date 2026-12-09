@@ -22,7 +22,7 @@ If you go into a discussion and all you want is to win, that's not what's asked 
 
 And then the ayah (verse) teaches you what to say: {{29:46|and say, "We believe in that which has been revealed to us and revealed to you. And our God and your God is one; and we are Muslims [in submission] to Him}}.
 
-Start from what brings you together, not from what divides you.
+Start from what brings you together: belief in the One God, and in every Book and Prophet Allah sent down, without attacking any of them. Then explain the truth calmly. And the ayah itself ends: {{29:46|and we are Muslims [in submission] to Him}}.
 
 And here al-Sa'di gives a golden rule for any discussion: "What is required is to reject whatever falsehood your opponent has, and accept whatever truth he has, and not reject the truth because he said it, even if he is a disbeliever."
 
@@ -182,7 +182,7 @@ And notice: {{29:64|if only they knew}}. The same ending as the ayah of the spid
 
 {{29:65|And when they board a ship, they supplicate Allah, sincere to Him in religion. But when He delivers them to the land, at once they associate others with Him}}.
 
-The same picture we saw in Ar-Rum (The Romans). People who only remember Allah in hard times.
+The same picture is in Surah Ar-Rum (The Romans), the next one in the mushaf. People who only remember Allah in hard times.
 
 And al-Sa'di mentions: "Why did they not make their supplication sincerely for Allah in ease and hardship, in comfort and difficulty?"
 

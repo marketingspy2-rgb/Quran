@@ -10,7 +10,9 @@
 // content/extra/khutuwat-skip.json: the verses the word search found that are not about him, with why.
 // Sources are tafsir quotes, and quotes from the books of Ibn al-Qayyim, Ibn Taymiyya and Ibn al-Jawzi (with the page).
 // Drawn by the second-wave engine (scripts/extra.mjs, src/extra.js) with its own home and screens in src/wave7.js.
-// Arabic only: the English build leaves the section out until it is translated.
+// Arabic only: the English build leaves the section out until content-en/extra/khutuwat.json exists, and leaves
+// the inventory (and the verses left out) out until content-en/extra/khutuwat-jard.json (and -skip.json) exist.
+// The English labels below are read at call time (getters): build.mjs sets QISAS_LANG after the imports.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -25,15 +27,35 @@ const G = [
   ['ghalaba', 'كيف تغلبه', 150, 'أسلحتك من القرآن، وكيف تستعملها صح'],
   ['nihaya', 'آخر القصة', 0, 'يوم يتبرأ من كل اللي تبعوه'],
 ];
+const EN = () => process.env.QISAS_LANG === 'en';
+const G_EN = {
+  fahm: ['Before you start', 'Why the Qur\'an introduces you to your enemy, and how to read this section'],
+  man: ['Who is your enemy?', 'His name, his origin, his soldiers, and what he cannot do'],
+  adam: ['Round one: Adam', 'From the first refusal to the first repentance'],
+  sijill: ['His record with people', 'With nations, with prophets, and with believers'],
+  khutuwat: ['His steps and his tools', 'Each tool by the name the Qur\'an gave it'],
+  zaman: ['The same game, today and tomorrow', 'His ways don\'t change, because people haven\'t changed'],
+  nafs: ['Satan, or your own self?', 'The enemy\'s whisper, the self\'s whisper, and the difference'],
+  ghalaba: ['How to beat him', 'Your weapons from the Qur\'an, and how to use them well'],
+  nihaya: ['The end of the story', 'The day he disowns everyone who followed him'],
+};
 export const WAVE7 = [
-  { id: 'khutuwat', t: 'خطوات الشيطان', s: 'عدوك كما عرّفك به القرآن: من هو، وكيف يشتغل، وكيف تغلبه', art: 114, hue: 350, unit: 'مدخل', groups: G, arOnly: true },
+  { id: 'khutuwat', get t() { return EN() ? 'The Footsteps of Satan' : 'خطوات الشيطان'; },
+    get s() { return EN() ? 'Your enemy as the Qur\'an describes him: who he is, how he works, and how to beat him' : 'عدوك كما عرّفك به القرآن: من هو، وكيف يشتغل، وكيف تغلبه'; },
+    art: 114, hue: 350, get unit() { return EN() ? 'entry' : 'مدخل'; },
+    get groups() { return EN() ? G.map(([k, , h]) => [k, G_EN[k][0], h, G_EN[k][1]]) : G; }, arOnly: true },
 ];
 export const KEEP7 = { khutuwat: ['alan', 'ilaj', 'qarn'] };
 // The sides of the inventory (the groups a passage can belong to) and who acts in it.
 export const SIDES7 = ['man', 'adam', 'sijill', 'khutuwat', 'ghalaba', 'nihaya', 'nafs'];
 export const WHO7 = { iblis: 'إبليس', shaytan: 'الشيطان', shayatin: 'الشياطين', qarin: 'القرين', ins: 'شياطين الإنس', nafs: 'النفس والهوى' };
-const latin = t => /[A-Za-z]/.test(t);
-const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= b;
+const WHO7_EN = { iblis: 'Iblees', shaytan: 'Satan', shayatin: 'The devils', qarin: 'The companion devil', ins: 'Devils among people', nafs: 'The self and its desires' };
+// English text is checked for length with about 2.2 times the room of the Arabic, and may hold Latin letters.
+const latin = t => !EN() && /[A-Za-z]/.test(t);
+const room = b => EN() ? Math.round(b * 2.2) : b;
+const len = (v, a, b) => typeof v === 'string' && v.trim().length >= a && v.trim().length <= room(b);
+// The English edition ships the inventory (or the verses left out) only once its file is translated.
+const enHas = f => !EN() || fs.existsSync(new URL(`../content-en/extra/${f}.json`, import.meta.url));
 
 export function checkWave7(id, e, q, all, err) {
   if (id !== 'khutuwat') return {};
@@ -58,7 +80,7 @@ export function finishWave7(root, sec, out, q, err, NAMES) {
     else if (/^(?:[وف]?(?:ب|ل|ك)?)(?:ال|ل)?شياطين/.test(w)) words.shayatin++;
     if (/إبليس/.test(w)) words.iblis++;
   }
-  if (!fs.existsSync(jf)) return { files, extra: { words } };
+  if (!fs.existsSync(jf) || !enHas(sec.id + '-jard')) return { files, extra: { words } };
   // Which entry explains a verse: the first entry (in reading order) that quotes it, preferring the passage's own side.
   const where = {};
   for (const x of out) for (const v of x.v) { const [a, b = a] = v.a.split('-').map(Number); for (let k = a; k <= b; k++) (where[v.s + ':' + k] ||= []).push(x); }
@@ -81,11 +103,11 @@ export function finishWave7(root, sec, out, q, err, NAMES) {
   });
   items.sort((x, y) => x.s - y.s || parseInt(x.a) - parseInt(y.a));
   stats.v = covered.size; stats.surahs = new Set(items.map(x => x.s)).size;
-  const skip = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, 'utf8')).map(k => {
+  const skip = fs.existsSync(sf) && enHas(sec.id + '-skip') ? JSON.parse(fs.readFileSync(sf, 'utf8')).map(k => {
     const m = /^(\d{1,3}):(\d{1,3})$/.exec(k.ref || ''); if (!m || !q[+m[1]] || !q[+m[1]][+m[2] - 1] || !len(k.why, 8, 260) || latin(k.why)) err(`skip: ${k.ref} needs a verse and why`);
     if (covered.has(k.ref)) err(`skip: ${k.ref} is also in a passage`);
     return { s: +m[1], a: +m[2], d: k.why };
   }) : [];
   files[sec.id + '-jard'] = { names: NAMES, items, skip };
-  return { files, extra: { stats, je, words, who: WHO7 } };
+  return { files, extra: { stats, je, words, who: EN() ? WHO7_EN : WHO7 } };
 }

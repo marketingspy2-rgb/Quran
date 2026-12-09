@@ -14,7 +14,7 @@ The first question: why is it called Al-Fatihah, "the Opening"? Al-Muyassar, a c
 
 But that isn't its only name. Ibn Kathir mentions many names for it: "Umm al-Qur'an" (the Mother of the Qur'an), "al-Sab' al-Mathani" (the Seven Oft-Repeated), "al-Hamd" (the Praise), "al-Salah" (the Prayer), and "al-Ruqyah" (the Healing Recitation). And every name opens a door for you.
 
-"The Mother of the Qur'an," because a mother is the origin that everything goes back to. And you'll see in a little while how the whole Qur'an, with everything in it, is there in this surah in summary. Al-Sa'di, one of the well-known scholars of tafsir, says: "This surah, for all its brevity, contains what no other surah of the Qur'an contains."
+"The Mother of the Qur'an," because a mother is the origin that everything goes back to. And you'll see in a little while how the whole Qur'an, with everything in it, is there in this surah in summary. And al-Sa'di, one of the well-known scholars of tafsir, says after he finishes explaining it that this surah, for all its brevity, contains what no other surah of the Qur'an contains.
 
 And "the Seven Oft-Repeated." Seven because it is seven ayahs (verses), and Ibn Kathir says: "seven ayahs, without disagreement." And "Oft-Repeated" (*al-mathani*): Ibn Kathir says it is "because it is repeated in the prayer, so it is recited in every rak'ah." In other words, it comes back again and again. There is no surah in the Qur'an that comes round in your life as often as this one.
 
@@ -22,7 +22,7 @@ And there's a little story that shows how great it is. A Companion named Abu Sa'
 
 Imagine: the greatest surah in the Qur'an, and the Prophet ﷺ promised his Companion that he wouldn't leave the mosque without knowing it, and took him by the hand, and when they reached the door he kept his promise. And the lovely thing is that Abu Sa'id (may Allah be pleased with him) already knew Al-Fatihah. All the Companions knew it. But knowing something is one thing, and knowing how great it is is something else.
 
-And it is a Makkan surah. Al-Sa'di says: "And it is Makkan," and Ibn Kathir mentions that this is the view of Ibn 'Abbas and others, "and it has been said: Madinan," and he prefers the first view.
+And it is a Makkan surah according to al-Sa'di, and Ibn Kathir mentions that this is the view of Ibn 'Abbas and others, "and it has been said: Madinan," and he prefers the first view.
 
 Before we walk through the ayahs, there's one thing you need to know. Because it will change the way you read Al-Fatihah completely.
 
@@ -138,7 +138,7 @@ But first: in your next prayer, try reciting Al-Fatihah slowly, ayah by ayah. An
 <summary>Sources</summary>
 
 - The reason for the name, "I begin reciting the Qur'an in the name of Allah, seeking His help," "the most particular of the names of Allah the Exalted," the difference between *al-Rahman* and *al-Rahim*, "within it is a command to His servants to praise Him," "the day of recompense for deeds," "a reminder for him of the Last Day," "a cure for hearts from the disease of attachment to other than Allah," "Show us and direct us," the explanation of "those who have evoked [Your] anger" and "those who are astray," and the meaning of "Amin": al-Muyassar.
-- "Contains what no other surah contains," "And it is Makkan," "I begin with every name of Allah the Exalted," the definition of praise, "the One who nurtures all the worlds," the two kinds of nurturing, the prophets' prayers using the word "Lord," "on that day kings and subjects will be equal," bringing *iyyaka* forward for restriction, the definitions of worship and seeking help, "if Allah does not help him," "guide us to the path, and guide us on the path," "one of the most comprehensive prayers," and "of the prophets, the steadfast affirmers of truth": al-Sa'di.
+- That it contains what no other surah contains, and that it is Makkan (in meaning), "I begin with every name of Allah the Exalted," the definition of praise, "the One who nurtures all the worlds," the two kinds of nurturing, the prophets' prayers using the word "Lord," "on that day kings and subjects will be equal," bringing *iyyaka* forward for restriction, the definitions of worship and seeking help, "if Allah does not help him," "guide us to the path, and guide us on the path," "one of the most comprehensive prayers," and "of the prophets, the steadfast affirmers of truth": al-Sa'di.
 - The names of the surah, "repeated in the prayer," "seven ayahs, without disagreement," the disagreement over its being Makkan, the difference between praise and thanks, "as if he has drawn near and come to stand," "worship is the goal," the plural in *na'budu*, and the explanation of "those who have evoked [Your] anger" and "those who are astray": Ibn Kathir.
 - The hadith of Abu Sa'id ibn al-Mu'alla ("I will teach you the greatest surah in the Qur'an"): Sahih al-Bukhari (4474), via Ibn Kathir.
 - The hadith "I have divided the prayer between Myself and My servant into two halves": Sahih Muslim (395), via Ibn Kathir.

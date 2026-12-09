@@ -68,7 +68,7 @@ A blunt question. If a great disaster came upon you, would you call on the idols
 
 In a time of hardship, you forget your idols. And you raise your hands to Allah. And al-Sa'di says: "You forget them because you know that they have no power to harm you or benefit you."
 
-And do you remember Surah Yunus (Jonah)? The people on the ship, when the storm wind and the waves came at them, were {{10:22|supplicating Allah, sincere to Him in religion}}. The same natural instinct (*fitrah*).
+And in Surah Yunus (Jonah), the people on the ship, when the storm wind and the waves came at them, were {{10:22|supplicating Allah, sincere to Him in religion}}. The same natural instinct (*fitrah*).
 
 ## We opened to them the doors of every thing
 
@@ -92,7 +92,7 @@ And then, suddenly.
 
 And al-Sa'di mentions: "And this is the severest that punishment can be: that they are seized off guard, heedless and at ease."
 
-And do you remember Al-A'raf (The Heights)? {{7:95|Then We exchanged in place of the bad [condition], good, until they increased [and prospered]}}. The same law of Allah (*sunnah*).
+And in Surah Al-A'raf (The Heights): {{7:95|Then We exchanged in place of the bad [condition], good, until they increased [and prospered]}}. The same law of Allah (*sunnah*).
 
 {{6:45|So the people that committed wrong were eliminated. And praise to Allah, Lord of the worlds}}.
 

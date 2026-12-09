@@ -1,0 +1,1005 @@
+[
+ {
+  "id": "qirat",
+  "t": "A qirat as big as Uhud",
+  "k": "Praying over the dead",
+  "h": "qirat",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "You prayed over someone who died",
+    "sub": "About five minutes of your time",
+    "on": [
+     "clock"
+    ]
+   },
+   {
+    "d": 4,
+    "c": "Its reward?",
+    "big": "A qirat"
+   },
+   {
+    "d": 5,
+    "c": "They asked the Prophet ﷺ: what are the two qirats?",
+    "sub": "He said: \"Like two huge mountains\"",
+    "bank": "jabalayn"
+   },
+   {
+    "d": 5,
+    "c": "Another narration says: \"The qirat is like Uhud\"",
+    "bank": "qirat-th"
+   },
+   {
+    "d": 5,
+    "c": "This is Mount Uhud, north of Madinah",
+    "sub": "About seven kilometers long",
+    "on": [
+     "uhud",
+     "len",
+     "scale"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And it rises about 450 meters above the land around it",
+    "on": [
+     "uhud",
+     "len",
+     "hgt",
+     "scale"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Its weight? Between 6 and 7 billion tons of rock",
+    "sub": "We worked it out from elevation maps, roughly",
+    "on": [
+     "uhud",
+     "hgt",
+     "scale"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And this is the Pyramid of Khufu, at the same scale",
+    "sub": "You'd need over a thousand pyramids like it to weigh as much as Uhud",
+    "on": [
+     "uhud",
+     "pyr",
+     "scale"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And if you walk with the funeral until the burial",
+    "big": "A second qirat",
+    "on": [
+     "uhud",
+     "uhud2",
+     "scale"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "A little of your time, and two mountains",
+    "on": [
+     "uhud",
+     "uhud2",
+     "scale"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "When Ibn 'Umar (may Allah be pleased with him and his father) heard the hadith, he said:",
+    "sub": "\"We have let many qirats slip away\"",
+    "bank": "qararit",
+    "on": [
+     "uhud",
+     "uhud2"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "We measured the mountain in worldly numbers",
+    "sub": "The reward itself is unseen: we believe in it as the Prophet ﷺ told us"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "2:261",
+     "q": "وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ"
+    }
+   ],
+   "say": "Next time you see a funeral, remember the two mountains."
+  }
+ },
+ {
+  "id": "tamra",
+  "t": "A date that becomes a mountain",
+  "k": "Giving a date in charity",
+  "h": "tamra",
+  "s": [
+   {
+    "d": 4.5,
+    "c": "One single date",
+    "sub": "From lawful earnings",
+    "on": [
+     "date"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "You give it in charity, and think it's nothing",
+    "on": [
+     "date"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Prophet ﷺ said:",
+    "sub": "\"And Allah accepts it with His right hand\"",
+    "bank": "tamra",
+    "on": [
+     "date",
+     "glow"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"Then He raises it for its owner, as one of you raises his foal\"",
+    "sub": "Foal (*faluww*): a young colt its owner raises day by day",
+    "bank": "tamra",
+    "on": [
+     "date",
+     "glow",
+     "grow1"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"Until it becomes like a mountain\"",
+    "bank": "tamra",
+    "on": [
+     "mount"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And in al-Tirmidhi's narration:",
+    "sub": "\"Until the morsel becomes like Uhud\"",
+    "bank": "luqma",
+    "on": [
+     "mount"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "A date weighs about ten grams",
+    "sub": "And Mount Uhud about 6 to 7 billion tons",
+    "on": [
+     "mount",
+     "date2"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "The mountain is hundreds of thousands of billions of times heavier than the date",
+    "on": [
+     "mount",
+     "date2"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And it doesn't have to be a lot",
+    "sub": "\"Protect yourselves from the Fire, even with half a date\"",
+    "bank": "shiqq",
+    "on": [
+     "half"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "We measured the date and the mountain in worldly numbers",
+    "sub": "And charity, with Allah, He raises however He wills"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "2:276",
+     "q": "يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ"
+    }
+   ],
+   "say": "Today, give in charity, even a little."
+  }
+ },
+ {
+  "id": "hasana",
+  "t": "From one to seven hundred",
+  "k": "Intending good",
+  "h": "hasana",
+  "s": [
+   {
+    "d": 5,
+    "c": "You meant to do something good, and couldn't",
+    "sub": "You got busy, or forgot, or it didn't work out",
+    "on": [
+     "one"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "A full good deed is written for you",
+    "big": "1",
+    "bank": "hasana",
+    "on": [
+     "one"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "You did it?",
+    "big": "10",
+    "on": [
+     "ten"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"Ten good deeds, up to seven hundred times\"",
+    "bank": "hasana",
+    "on": [
+     "all"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Every dot here is a good deed",
+    "sub": "Seven hundred, from one deed",
+    "on": [
+     "all"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"Up to many times more\"",
+    "sub": "The hadith didn't stop at a number",
+    "bank": "hasana",
+    "on": [
+     "all",
+     "more"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And if you were about to do a bad deed and left it for Allah?",
+    "sub": "A full good deed is written for you",
+    "bank": "hasana",
+    "on": [
+     "one"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And if you did it?",
+    "big": "One bad deed",
+    "sub": "Not multiplied",
+    "bank": "hasana",
+    "on": [
+     "bad"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "This is the scale of the Most Generous",
+    "sub": "Good is multiplied, and a bad deed counts as just one"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "6:160",
+     "q": "مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا"
+    }
+   ],
+   "say": "Always intend good, even when you can't do it."
+  }
+ },
+ {
+  "id": "harf",
+  "t": "Every letter counts as ten",
+  "k": "Reading the Qur'an",
+  "h": "harf",
+  "s": [
+   {
+    "d": 5,
+    "c": "You open the mushaf and read",
+    "sub": "Alif Lam Meem",
+    "on": [
+     "page"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Prophet ﷺ said:",
+    "sub": "\"Whoever reads a letter of the Book of Allah gets a good deed for it\"",
+    "bank": "harf",
+    "on": [
+     "page"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "\"And a good deed counts as ten like it\"",
+    "bank": "harf",
+    "on": [
+     "l1"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"I don't say Alif-Lam-Meem is one letter\"",
+    "sub": "\"But Alif is a letter, Lam is a letter, and Meem is a letter\"",
+    "bank": "harf",
+    "on": [
+     "l1",
+     "l2",
+     "l3"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Three letters",
+    "big": "30 good deeds",
+    "on": [
+     "l1",
+     "l2",
+     "l3",
+     "sum"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "In two seconds of your time",
+    "on": [
+     "l1",
+     "l2",
+     "l3",
+     "sum"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And a single page has hundreds of letters",
+    "sub": "Every one of them counts as ten",
+    "on": [
+     "rain"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And Allah multiplies for whom He wills",
+    "sub": "This is the least He promised us, and Allah's bounty is wider"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "35:29",
+     "q": "إِنَّ الَّذِينَ يَتْلُونَ كِتَابَ اللَّهِ"
+    },
+    {
+     "ref": "35:29",
+     "q": "يَرْجُونَ تِجَارَةً لَنْ تَبُورَ"
+    }
+   ],
+   "say": "Read today, even one page."
+  }
+ },
+ {
+  "id": "jamaa",
+  "t": "Twenty-seven degrees",
+  "k": "Praying in congregation",
+  "h": "jamaa",
+  "s": [
+   {
+    "d": 5,
+    "c": "The same prayer, the same units",
+    "sub": "Alone at home",
+    "on": [
+     "one"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Or with the congregation in the mosque",
+    "on": [
+     "one"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"Prayer in congregation is better than the prayer of one alone by twenty-seven degrees\"",
+    "sub": "\"One alone\" (*al-fadhdh*): someone who prays by himself",
+    "bank": "jamaa",
+    "on": [
+     "stairs"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Every prayer in congregation: twenty-seven degrees",
+    "big": "×27",
+    "on": [
+     "stairs"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Five prayers a day",
+    "sub": "That's 1825 prayers a year",
+    "on": [
+     "stairs",
+     "year"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And 'Isha and Fajr have a special standing:",
+    "sub": "\"Whoever prays 'Isha in congregation, it is as if he stood half the night in prayer\"",
+    "bank": "isha-fajr",
+    "on": [
+     "night"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"And whoever prays Fajr in congregation, it is as if he prayed the whole night\"",
+    "bank": "isha-fajr",
+    "on": [
+     "night",
+     "dawn"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Almost the same time",
+    "sub": "The difference is a few steps to the mosque"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "2:43",
+     "q": "وَارْكَعُوا مَعَ الرَّاكِعِينَ"
+    }
+   ],
+   "say": "Your next prayer: make it with the congregation."
+  }
+ },
+ {
+  "id": "haram",
+  "t": "One prayer worth a hundred thousand",
+  "k": "Praying in al-Masjid al-Haram",
+  "h": "haram",
+  "s": [
+   {
+    "d": 5,
+    "c": "One prayer in al-Masjid al-Haram",
+    "on": [
+     "one"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Prophet ﷺ said:",
+    "sub": "\"And a prayer in al-Masjid al-Haram is better than a hundred thousand prayers elsewhere\"",
+    "bank": "haram",
+    "on": [
+     "one"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "A hundred thousand prayers",
+    "big": "100,000",
+    "on": [
+     "count"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Praying them five a day",
+    "sub": "You'd need twenty thousand days",
+    "on": [
+     "years"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "That's about 55 years",
+    "sub": "Each line here is a whole year of prayers",
+    "on": [
+     "years"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And in the Prophet's Mosque ﷺ",
+    "sub": "\"Better than a thousand prayers elsewhere\"",
+    "bank": "nabawi",
+    "on": [
+     "years",
+     "nabawi"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "We measured the days and years",
+    "sub": "Scholars have discussed the limits of this multiplying, and the reward is with Allah"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "3:96",
+     "q": "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا"
+    }
+   ],
+   "say": "If Allah makes the Haram easy for you, don't waste a minute."
+  }
+ },
+ {
+  "id": "shawwal",
+  "t": "As if you fasted the whole year",
+  "k": "Six days of Shawwal",
+  "h": "shawwal",
+  "s": [
+   {
+    "d": 5,
+    "c": "You fasted Ramadan",
+    "sub": "Thirty days",
+    "on": [
+     "ram"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "And added six days of Shawwal",
+    "on": [
+     "ram",
+     "six"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Prophet ﷺ said:",
+    "sub": "\"Whoever fasts Ramadan, then follows it with six of Shawwal, it is like fasting for a lifetime\"",
+    "bank": "shawwal",
+    "on": [
+     "ram",
+     "six"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "How? A good deed counts as ten like it",
+    "big": "36 × 10",
+    "on": [
+     "ram",
+     "six"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "360 days",
+    "sub": "About a whole year",
+    "on": [
+     "year"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And if you do it every year",
+    "sub": "It's as if you fasted your whole life",
+    "on": [
+     "year",
+     "life"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "Six days, and a whole lifetime"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "6:160",
+     "q": "مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا"
+    }
+   ],
+   "say": "Next Ramadan, don't forget the six."
+  }
+ },
+ {
+  "id": "qadr",
+  "t": "A night longer than a lifetime",
+  "k": "Praying on Laylat al-Qadr",
+  "h": "qadr",
+  "s": [
+   {
+    "d": 5,
+    "c": "One single night",
+    "sub": "One of the last ten nights",
+    "on": [
+     "moon"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "﴿لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ﴾",
+    "sub": "Al-Qadr 3",
+    "on": [
+     "moon"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "A thousand months",
+    "big": "83 years and 4 months",
+    "on": [
+     "moon",
+     "bar"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And the average human life today",
+    "sub": "About 73 years, according to the United Nations",
+    "on": [
+     "moon",
+     "bar",
+     "life"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "One night, longer than a whole human life",
+    "on": [
+     "moon",
+     "bar",
+     "life"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And the Prophet ﷺ said:",
+    "sub": "\"Whoever stands in prayer on Laylat al-Qadr out of faith and hoping for the reward, his past sins are forgiven\"",
+    "bank": "qadr",
+    "on": [
+     "moon"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And the ayah didn't say it equals a thousand months",
+    "sub": "It said better, and Allah set no limit to that good"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "97:3",
+     "q": "لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ"
+    }
+   ],
+   "say": "Next last ten nights, seek it every night."
+  }
+ },
+ {
+  "id": "habba",
+  "t": "A seed that becomes seven hundred",
+  "k": "Spending in the cause of Allah",
+  "h": "habba",
+  "s": [
+   {
+    "d": 5,
+    "c": "One grain of wheat",
+    "sub": "In a farmer's palm",
+    "on": [
+     "seed"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "He buries it in the ground",
+    "on": [
+     "seed",
+     "soil"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "﴿أَنْبَتَتْ سَبْعَ سَنَابِلَ﴾",
+    "sub": "Al-Baqarah 261",
+    "on": [
+     "soil",
+     "stalks"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "﴿فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ﴾",
+    "on": [
+     "soil",
+     "stalks",
+     "grains"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "From one single grain",
+    "big": "700",
+    "on": [
+     "soil",
+     "stalks",
+     "grains"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "That's like the riyal you spend in the cause of Allah",
+    "on": [
+     "grains"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "﴿وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ﴾",
+    "sub": "And beyond seven hundred, as He wills",
+    "on": [
+     "grains",
+     "more"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "2:261",
+     "q": "مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ"
+    }
+   ],
+   "say": "What you spend isn't lost: it's planted."
+  }
+ },
+ {
+  "id": "akhir",
+  "t": "The last one to enter Paradise",
+  "k": "Allah's mercy to the last of people",
+  "h": "akhir",
+  "s": [
+   {
+    "d": 6,
+    "c": "A man comes out of the Fire",
+    "sub": "The very last one, crawling",
+    "bank": "akhir"
+   },
+   {
+    "d": 5,
+    "c": "Allah tells him: go and enter Paradise",
+    "bank": "akhir"
+   },
+   {
+    "d": 6,
+    "c": "He comes back and says: my Lord, I found it full",
+    "sub": "Time after time",
+    "bank": "akhir"
+   },
+   {
+    "d": 6,
+    "c": "So Allah tells him:",
+    "sub": "\"You have the like of the world, and ten times as much\"",
+    "bank": "akhir",
+    "on": [
+     "earth"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Take the world you know",
+    "sub": "Its continents, its seas, and all that's in it",
+    "on": [
+     "earth"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And ten times as much",
+    "on": [
+     "earth",
+     "ten"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "That's for the last one to enter",
+    "sub": "So what about those before him?",
+    "on": [
+     "earth",
+     "ten"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The world, we can measure",
+    "sub": "Paradise is unseen: we know of it only what Allah and His Messenger told us"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "32:17",
+     "q": "فَلَا تَعْلَمُ نَفْسٌ مَا أُخْفِيَ لَهُمْ مِنْ قُرَّةِ أَعْيُنٍ"
+    }
+   ],
+   "say": "Never think anything is too much for Allah's generosity."
+  }
+ },
+ {
+  "id": "mikhyat",
+  "t": "A needle in the sea",
+  "k": "The treasuries of Allah",
+  "h": "mikhyat",
+  "s": [
+   {
+    "d": 6,
+    "c": "Imagine all people",
+    "sub": "From Adam to the very last, humans and jinn",
+    "on": [
+     "crowd"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Standing on one plain",
+    "sub": "Each asking Allah for everything he wishes",
+    "bank": "mikhyat",
+    "on": [
+     "crowd"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "And Allah gives each one what he asked",
+    "bank": "mikhyat",
+    "on": [
+     "crowd"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "How much does it take from what He has?",
+    "sub": "\"No more than a needle takes when it is dipped into the sea\"",
+    "bank": "mikhyat",
+    "on": [
+     "sea",
+     "needle"
+    ]
+   },
+   {
+    "d": 5,
+    "c": "*Al-mikhyat*: the needle",
+    "sub": "You dip it in the sea and pull it out",
+    "on": [
+     "sea",
+     "needle",
+     "dip"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The oceans hold about 1.3 billion cubic kilometers of water",
+    "sub": "And the needle carries only an invisible wetness",
+    "on": [
+     "sea",
+     "dip",
+     "drop"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The comparison is only to help us picture it",
+    "sub": "The sea loses at least a needle's wetness; what Allah has never decreases at all"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "15:21",
+     "q": "وَإِنْ مِنْ شَيْءٍ إِلَّا عِنْدَنَا خَزَائِنُهُ"
+    }
+   ],
+   "say": "Ask Allah for big things, and don't be shy."
+  }
+ },
+ {
+  "id": "rahma",
+  "t": "One mercy out of a hundred",
+  "k": "Allah's mercy",
+  "h": "rahma",
+  "s": [
+   {
+    "d": 6,
+    "c": "A mother hugging her child",
+    "sub": "And an animal lifting its hoof off its young, afraid of hurting it",
+    "bank": "rahma",
+    "on": [
+     "grid"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "Every mercy you've seen among creation",
+    "sub": "From the start of the world to its end",
+    "on": [
+     "grid",
+     "one"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "The Prophet ﷺ said:",
+    "sub": "\"Allah made mercy into a hundred parts\"",
+    "bank": "rahma",
+    "on": [
+     "grid",
+     "one"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"And He sent down one single part to the earth\"",
+    "sub": "All of this, from one part",
+    "bank": "rahma",
+    "on": [
+     "grid",
+     "one"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"And He kept ninety-nine with Himself\"",
+    "bank": "rahma",
+    "on": [
+     "grid",
+     "one",
+     "rest"
+    ]
+   },
+   {
+    "d": 6,
+    "c": "\"With which He will have mercy on His servants on the Day of Resurrection\"",
+    "sub": "So says another narration in Sahih Muslim",
+    "bank": "rahma2",
+    "on": [
+     "grid",
+     "one",
+     "rest"
+    ]
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "ref": "7:156",
+     "q": "وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ"
+    }
+   ],
+   "say": "Don't despair of a mercy whose one part filled the whole world."
+  }
+ }
+]

@@ -54,7 +54,8 @@
     "Ibn Kathir, Tafsir al-Qur'an al-'Azim: Al-Anbiya' 83 and 84, Sad 41 to 44",
     "Al-Qurtubi, al-Jami' li-Ahkam al-Qur'an: Sad 41 to 44 (with the words of Ibn al-'Arabi in it)",
     "Al-Tafsir al-Muyassar: Sad 44",
-    "Sahih al-Bukhari, hadith number 3391"
+    "Sahih al-Bukhari, hadith number 3391",
+    "The hadith of Anas on the length of the trial and the hadith scholars' gradings of it: Mawsu'at al-Tafsir al-Ma'thur (Al-Anbiya' 83, Sad 41)"
   ]
 }
 ```
@@ -95,7 +96,7 @@ Now read it again and count what wasn't mentioned. The Qur'an didn't say where h
 
 And you've surely heard many details about his illness. How many years, what happened to his body, where he was staying, who left him and who stayed. These details are in many books, but where did they come from? Ibn 'Ashur says the detailed story is in a book devoted to Job among the books of the People of the Scripture, and then he says an important sentence: "And the storytellers have exaggerations in it that do not befit the station of prophethood." In other words, those who tell stories added things to it that don't suit a prophet. And Ibn Kathir, when he came to the long story narrated about this, said: "And there is strangeness in it, which we have left out because of its length." And even the hadith that sets the length of time at a certain number of years, which its narrators attribute to the Prophet ﷺ, Ibn Kathir said of it: "Attributing this hadith to the Prophet is very strange (gharib)."
 
-And the clearest of those who spoke about this is Ibn al-'Arabi, and al-Qurtubi passed on his words. He said: "And nothing is authentic about Job in his affair except what Allah told us about him in His Book, in two ayahs." He means the ayah of Al-Anbiya' and the ayah of Sad. And he said that nothing is authentic from the Prophet ﷺ about Job except one hadith, which will come to us in its place. Then he asked a question that's right on the mark: if there's no Qur'an and no Sunnah beyond this, then who brought us the rest of the news?
+And the clearest of those who spoke about this is Ibn al-'Arabi, and al-Qurtubi passed on his words. He said: "And nothing is authentic about Job in his affair except what Allah told us about him in His Book, in two ayahs." He means the ayah of Al-Anbiya' and the ayah of Sad. And he said that nothing is authentic from the Prophet ﷺ about Job except one hadith, which will come to us in its place. And this is his own judgment: there is another hadith, from Anas ibn Malik, about how long his trial lasted (eighteen years), which Ibn Hibban reported in his Sahih, and al-Hakim and al-Albani graded authentic, while Ibn Kathir said that tracing it to the Prophet ﷺ is very strange and that it is more likely the words of a Companion. Then he asked a question that's right on the mark: if there's no Qur'an and no Sunnah beyond this, then who brought us the rest of the news?
 
 So in this story we'll go by this. What the Qur'an said, we say. And what it kept silent about, we keep silent about. There are reports from the stories of the Children of Israel that we can't be sure of, and we don't attribute to a noble prophet a picture that Allah and His Messenger didn't give.
 

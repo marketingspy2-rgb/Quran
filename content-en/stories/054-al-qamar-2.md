@@ -24,7 +24,7 @@ And {{54:35|As favor from us. Thus do We reward he who is grateful}}.
 
 Notice the word: "grateful" (*shakara*). Not "believed" or "was patient." Was grateful. Al-Sa'di says that Allah saved them "as a reward for their gratitude to their Lord, and their worship of Him alone, with no partner."
 
-Gratitude is rescue. And remember Surah Ar-Rahman, which asked you thirty-one times: which blessing do you deny? The right answer to that question is gratitude. And gratitude here is what saved Lot.
+Gratitude is rescue. And Surah Ar-Rahman asks you thirty-one times: which blessing do you deny? The right answer to that question is gratitude. And gratitude here is what saved Lot.
 
 {{54:36|And he had already warned them of Our assault, but they disputed the warning}}
 
@@ -138,7 +138,9 @@ And al-Sa'di explains: Allah created everything "by a decree that His knowledge 
 
 Think about it. Everything. The size of an atom. The place of a star. The day you were born. The color of your eyes. All of it is "with predestination." Not chance.
 
-And do you remember Surah Ar-Rahman? {{55:5|The sun and the moon [move] by precise calculation}}. The same idea. The whole universe is balanced, calculated, measured out.
+And this doesn't mean you are forced. Allah knew and wrote, and you choose and are held accountable for your choice: {{81:28-29|For whoever wills among you to take a right course And you do not will except that Allah wills - Lord of the worlds}}. And predestination is no excuse for the one who disobeys.
+
+And in Surah Ar-Rahman: {{55:5|The sun and the moon [move] by precise calculation}}. The same idea. The whole universe is balanced, calculated, measured out.
 
 {{54:50|And Our command is but one, like a glance of the eye}}
 

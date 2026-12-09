@@ -38,7 +38,7 @@ And now the most important sentence in the ayah, the one that ties us to the thr
 
 *Tusirruna*, "you confide," means in secret. Hatib wrote the letter in secret, and gave it to the woman in secret, and she hid it in her hair. And nobody on earth knew. And Allah says: {{60:1|I am most knowing}}. Al-Sa'di says: "Even if it is hidden from the believers, it is not hidden from Allah the Exalted."
 
-Do you remember At-Tahrim (The Prohibition)? A secret between two wives, and {{66:3|I was informed by the Knowing, the Acquainted}}. And do you remember Al-Munafiqun (The Hypocrites)? A remark that Ibn Ubayy made in his gathering, and Allah sent down Qur'an about it. And now a letter in a woman's braid, out in the desert. They are all the same truth: there is no secret that can hide from Allah.
+In Surah At-Tahrim (The Prohibition), a secret between two wives, and {{66:3|I was informed by the Knowing, the Acquainted}}. And in Al-Munafiqun (The Hypocrites), a remark that Ibn Ubayy made in his gathering, and Allah sent down Qur'an about it. And now a letter in a woman's braid, out in the desert. They are all the same truth: there is no secret that can hide from Allah.
 
 {{60:2|If they gain dominance over you, they would be to you as enemies and extend against you their hands and their tongues with evil, and they wish you would disbelieve}}.
 
@@ -56,7 +56,7 @@ Hatib did it for his family. His children and relatives who were still in Makkah
 
 And here you understand why the ayah came: {{60:3|Never will your relatives or your children benefit you}}. Al-Sa'di says: "If you argue and say: we ally ourselves with the disbelievers for the sake of kinship and wealth, then your wealth and your children will be of no use to you at all against Allah."
 
-Do you remember At-Taghabun (Mutual Loss and Gain)? {{64:14|indeed, among your wives and your children are enemies to you}}. And here is the living example. Hatib didn't hate Islam. He loved his children. And his love for his children made him do something badly wrong.
+In Surah At-Taghabun (Mutual Loss and Gain): {{64:14|indeed, among your wives and your children are enemies to you}}. And here is the living example. Hatib didn't hate Islam. He loved his children. And his love for his children made him do something badly wrong.
 
 What happened next? The Prophet ﷺ said: "He has told you the truth." And in one narration: "He has told the truth; say nothing but good about him."
 
@@ -130,7 +130,7 @@ Disowning disbelief doesn't mean cutting off your mother. Al-Sa'di says: "Allah 
 
 The prohibition is only about those who fought you over your religion and drove you out. And what is forbidden is to {{60:9|make allies of them}}: to support them, love them, and stand with them against the Muslims. Al-Sa'di says: "As for your kindness and good treatment that is not taking the idol-worshippers as allies, Allah has not forbidden you from it."
 
-There is a big difference between kindness (*birr*) and allegiance (*wala'*). Kindness: you treat your non-Muslim neighbor well, you deal with him fairly, you visit your relative. Allegiance: you stand with him against your religion. The first is allowed and loved. The second is forbidden.
+There is a big difference between kindness (*birr*) and allegiance (*wala'*). Kindness: you treat your non-Muslim neighbor well, you deal with him fairly, you visit your relative. Allegiance: you stand with him against your religion. The first is allowed and loved. The second is forbidden. And be careful: allegiance is forbidden with all disbelievers, whether they fight us or not, and the surah began with it and ended with it. The difference in these two ayahs is about kindness and doing good: it is allowed with those who haven't fought us.
 
 {{60:10|O you who have believed, when the believing women come to you as emigrants, examine them. Allah is most knowing as to their faith. And if you know them to be believers, then do not return them to the disbelievers; they are not lawful [wives] for them, nor are they lawful [husbands] for them. But give the disbelievers what they have spent. And there is no blame upon you if you marry them when you have given them their due compensation. And hold not to marriage bonds with disbelieving women, but ask for what you have spent and let them ask for what they have spent. That is the judgement of Allah; He judges between you. And Allah is Knowing and Wise}}.
 

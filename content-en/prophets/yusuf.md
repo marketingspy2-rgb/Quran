@@ -11,7 +11,7 @@
   "era": "After Abraham, Isaac and Jacob, and before Moses",
   "people": "His brothers, the sons of Jacob, and the people of Egypt",
   "places": ["sham", "misr"],
-  "placeNote": "Egypt is mentioned by name in Surah Yusuf in ayah 21 and ayah 99, and the Qur'an calls Jacob's land *al-badw*, the desert life of the bedouins, in ayah 100. According to the scholars of tafsir it is Palestine, in the land of the Levant (al-Sham), as al-Sa'di mentions.",
+  "placeNote": "Egypt is mentioned by name in Surah Yusuf in ayah 21 and ayah 99, and the Qur'an describes Jacob's land as *al-badw*, meaning the desert life of the bedouins, in ayah 100. According to the scholars of tafsir it is Palestine, in the land of the Levant (al-Sham), as al-Sa'di mentions.",
   "forms": ["يوسف"],
   "related": [
     {"id": "ishaq-yaqub", "why": "Jacob is his father, and the second half of the story is all about his patience and his knowledge of his Lord"},
@@ -87,7 +87,7 @@ And this is the meaning of the end of the third ayah: [[12:3|although you were, 
 
 Al-Biqa'i adds a second reason, from a completely different angle. He says the story has things in it that came from great people, brothers who envy their brother and throw him into a well, and that repeating this in many surahs might make someone take envy lightly, or think less of them. His words: "Repeating it was avoided, unlike the other stories, to protect the great ones from the mention of what might lead to believing them deficient." It was told once for the lesson, and it wasn't repeated, to cover them. This is his own reasoning in understanding the wisdom, but keep it in mind as you read, because you'll see the Qur'an really does cover people in this surah more than once: it doesn't name the wife of al-'Azeez, and it doesn't name a single one of the brothers.
 
-And al-Sa'di sees it from a third side: the story itself is built on turnings, and they only show when you see it unbroken. He says it is one of the best and clearest of stories "because of the kinds of changes in it: from one state to another, from trial to trial, from trial to gift and favor, from humiliation to honor, and from slavery to kingship." And he goes on: "and from separation and scattering to gathering and harmony, and from sadness to joy." If you cut it up, this line would be lost. You need to see the well to understand the seat of power, and you need to see the seat of power to understand why the well happened.
+And al-Sa'di sees it from a third side: the story itself is built on turnings, and they only show when you see it unbroken. He says it is one of the best and clearest of stories because of the kinds of changes in it: from one state to another, from trial to trial, from trial to gift and favor, from humiliation to honor, and from slavery to kingship. And he goes on: and from separation and scattering to gathering and harmony, and from sadness to joy. If you cut it up, this line would be lost. You need to see the well to understand the seat of power, and you need to see the seat of power to understand why the well happened.
 
 Now to the words [[12:3|the best of stories]]. First, the word "We relate," *naqussu*, itself. Ibn 'Ashur says its root comes from following tracks: "It is taken from *qassa al-athar*, when someone follows the places where the feet have stepped." The tracker who walks behind the footprints in the sand, step by step, until he reaches the person who made them. So a story in the Qur'an isn't a tale for entertainment; it's following the steps of people who walked before you, until you know where they ended up.
 
@@ -119,7 +119,7 @@ Eleven stars, and the sun, and the moon. And all of them prostrating to him, to 
 
 This is the first of three dreams the whole story walks on. The first is his own dream, the second is the dream of two men imprisoned with him, and the third is the dream of a king. And each one of them opens a door that wouldn't have opened without it. But this first one is different: it's the only one that isn't interpreted in its place. It's told in the fourth ayah, and its fulfillment comes in ayah 100. Everything in between, the well, the sale, the prison and the famine, is the road from the dream to its fulfillment. The whole surah is one long sentence, beginning with a dream and ending with [[12:100|this is the explanation of my vision of before]].
 
-Jacob (peace be upon him) heard, and understood from the first moment. Al-Sa'di explains how a dream like this is understood, and says that dreams are built on resemblance: "These lights are the adornment of the sky and its beauty, and through them come its benefits; in the same way the prophets and the scholars are an adornment for the earth and a beauty." And the prostration? He says: "The one who prostrates honors and respects the one he prostrates to." So the meaning is that this boy will reach a place where his whole family honors him: his father, his mother, and his eleven brothers.
+Jacob (peace be upon him) heard, and understood from the first moment. Al-Sa'di explains how a dream like this is understood, and says that dreams are built on resemblance: these lights are the adornment of the sky and its beauty, and through them come its benefits; in the same way the prophets and the scholars are an adornment for the earth and a beauty. And the prostration? He says that the one who prostrates honors and respects the one he prostrates to. So the meaning is that this boy will reach a place where his whole family honors him: his father, his mother, and his eleven brothers.
 
 And the father's first reply wasn't congratulations. It was a warning:
 
@@ -127,7 +127,7 @@ And the father's first reply wasn't congratulations. It was a warning:
 
 The words [[12:5|do not relate]], *la taqsus*, come from the same root as "stories," *qasas*, at the start of the surah. Don't tell it. And the reason: [[12:5|or they will contrive against you a plan]]. Jacob knows his children. And he knows that a dream like this, if it reached brothers who feel their little brother is put ahead of them, would stir something in them. But look at how he ended: [[12:5|Indeed Satan, to man, is a manifest enemy]]. He didn't tell his son that his brothers were evil people. He sent the evil back to its source. And this very word will come back at the end of the story on the tongue of Joseph himself, after a whole lifetime, on the day he says [[12:100|after Satan had induced estrangement between me and my brothers]]. The boy kept his father's lesson, and didn't forget it, even when he was able to take revenge.
 
-And al-Sa'di draws a rule for you from this warning: "One should stay far from the causes of evil, and keep hidden what one fears may cause harm." Not every blessing is to be talked about, and not every dream is to be told to everyone.
+And al-Sa'di draws a rule for you from this warning: one should stay far from the causes of evil, and keep hidden what one fears may cause harm. Not every blessing is to be talked about, and not every dream is to be told to everyone.
 
 Then the father goes on, and gives his son three pieces of good news in a single ayah:
 
@@ -155,7 +155,7 @@ And from the complaint to the decision:
 
 Murder, or throwing him into a faraway land. And the goal is written in the ayah: [[12:9|the countenance of your father will then be only for you]]. They want their father's face to be free for them alone. The whole matter is about a father's love. And the end of the ayah is the strangest thing in it: [[12:9|and you will be after that a righteous people]]. They planned the repentance before the sin. Al-Biqa'i stops at this scene and says that among the lessons of the story is the warning "that envy is a great disease, deeply rooted in souls." People from a house of prophethood, whose father is a prophet, and envy brought them to this.
 
-And were they prophets? This is a question the scholars disagreed about. Ibn Kathir says: "And know that no evidence has been established for the prophethood of Joseph's brothers." And other scholars of tafsir hold otherwise. The Qur'an didn't state it plainly, so we don't state it as certain. What we know for sure is that the Qur'an told their beginning and told their end, and al-Sa'di says about them: "What counts in the state of a servant is the perfection of the end, not the shortcoming of the beginning." And we'll walk with their journey until we see its end.
+And were they prophets? This is a question the scholars disagreed about. Ibn Kathir says: "And know that no evidence has been established for the prophethood of Joseph's brothers." And other scholars of tafsir hold otherwise. The Qur'an didn't state it plainly, so we don't state it as certain. What we know for sure is that the Qur'an told their beginning and told their end, and al-Sa'di says about them that what counts in the state of a servant is the perfection of the end, not the shortcoming of the beginning. And we'll walk with their journey until we see its end.
 
 One of them couldn't bring his heart to agree to murder:
 
@@ -199,7 +199,7 @@ Back to the brothers. They have to go back to their father with a story:
 
 They came [[12:16|at night]], in the dark. And weeping. And they said they'd gone off racing each other and left him by their things, and the wolf ate him. The very wolf their father had been afraid of. And they ended with a sentence that gives them away: [[12:17|But you would not believe us, even if we were truthful]]. Someone telling the truth doesn't begin by apologizing that he won't be believed.
 
-Al-Sa'di stops at how much lying there is in this scene, and draws a rule from it: "A single sin brings many sins after it." They wanted one thing, to get their brother out of the way. So they needed to lie to their father when they set out, lie when they came back, weep false tears, and bring false evidence.
+Al-Sa'di stops at how much lying there is in this scene, and draws a rule from it: a single sin brings many sins after it. They wanted one thing, to get their brother out of the way. So they needed to lie to their father when they set out, lie when they came back, weep false tears, and bring false evidence.
 
 And the evidence is the first shirt in the story:
 
@@ -295,7 +295,7 @@ The scholars of tafsir in front of us have two views on this sentence.
 
 The first view is that the "had he not" clause (*lawla*) is the key to the meaning, and that the order of the words is: had it not been for the proof, there would have been an inclination; so when the proof was there, no inclination happened at all. This is what Ibn 'Ashur chose, and his words are: "By this it becomes clear that Joseph (peace be upon him) was not touched by any inclination toward the wife of al-'Azeez, because Allah protected him from inclining to the sin through the proof He showed him."
 
-The second view is that a passing thought from human nature went through his soul, didn't settle, and he left it for Allah's sake at once. This is the view al-Sa'di followed, and his words are: "Because he had an inclination concerning her, which he left for the sake of Allah, and he put what Allah wants before what the soul that commands evil wants." And al-Sa'di distinguishes between two kinds of inclination, saying: "The inclination a servant is blamed for is only the one he settles into, which becomes a resolve that may be joined by the act." And according to this view of his, the leaving itself was an elevation for Joseph, because he left, for Allah's sake, something that every cause was calling him toward.
+The second view is that a passing thought from human nature went through his soul, didn't settle, and he left it for Allah's sake at once. This is the view al-Sa'di followed, and his words are: "Because he had an inclination concerning her, which he left for the sake of Allah, and he put what Allah wants before what the soul that commands evil wants." And al-Sa'di distinguishes between two kinds of inclination, saying that the inclination a servant is blamed for is only the one he settles into, which becomes a resolve that may be joined by the act. And according to this view of his, the leaving itself was an elevation for Joseph, because he left, for Allah's sake, something that every cause was calling him toward.
 
 And on both views the result is the same, and the ayah itself says it a few words later: [[12:24|And thus it was that We should avert from him evil and immorality]]. Evil and immorality were turned away from him; they didn't come near him. And Allah's testimony for him at the end of the ayah: [[12:24|Indeed, he was of Our chosen servants]].
 
@@ -363,7 +363,7 @@ And she understood, and answered scheming with scheming. She invited them, [[12:
 
 And about Joseph's beauty there is an authentic (sahih) hadith. The Prophet ﷺ, in the hadith of the Night Journey (al-Isra'), when he reached the third heaven, said about Joseph: "And there he was: he had been given half of all beauty." Muslim narrated it. *Shatr* means half.
 
-But stop at something. This beauty that made the women cut their hands, what did it bring Joseph? It brought him the attempted seduction, and the accusation, and it will bring him prison. Al-Sa'di says it outright at the end of his tafsir of the surah, comparing beauty and knowledge: "For Joseph, because of his beauty, that trial and prison came upon him, and because of his knowledge, honor, elevation and establishment in the land came to him." The thing people envy him for is the thing that wore him out. And the thing nobody saw, his knowledge of interpretation, is the thing that will get him out.
+But stop at something. This beauty that made the women cut their hands, what did it bring Joseph? It brought him the attempted seduction, and the accusation, and it will bring him prison. Al-Sa'di says it outright at the end of his tafsir of the surah, comparing beauty and knowledge: because of his beauty, that trial and prison came upon Joseph, and because of his knowledge, honor, elevation and establishment in the land came to him. The thing people envy him for is the thing that wore him out. And the thing nobody saw, his knowledge of interpretation, is the thing that will get him out.
 
 And the wife of al-'Azeez has now won in front of them:
 
@@ -379,7 +379,7 @@ And here Joseph didn't speak to any of them. He raised his words upward:
 
 [[12:33]]
 
-[[12:33|My Lord, prison is more to my liking than that to which they invite me]]. He said "they invite me" in the plural, and from this al-Sa'di understood that all of them had started inviting him. And "more to my liking," *ahabbu*, literally "more beloved," doesn't mean prison is pleasant. It means that between two bitter things, this one is easier. Al-Sa'di says: "Joseph (peace be upon him) chose prison over sin," and draws a rule from it: if a person is put between a sin and a punishment in this world, he chooses the punishment of this world.
+[[12:33|My Lord, prison is more to my liking than that to which they invite me]]. He said "they invite me" in the plural, and from this al-Sa'di understood that all of them had started inviting him. And "more to my liking," *ahabbu*, literally "more beloved," doesn't mean prison is pleasant. It means that between two bitter things, this one is easier. Al-Sa'di says that Joseph (peace be upon him) chose prison over sin, and draws a rule from it: if a person is put between a sin and a punishment in this world, he chooses the punishment of this world.
 
 Then comes the sentence that teaches you how the prophets see themselves: [[12:33|And if You do not avert from me their plan, I might incline toward them and thus be of the ignorant]]. *Asbu*, "I might incline," means I'll lean toward them. This is Joseph, who said "the refuge of Allah" with the doors shut, and whose Lord testified that he was one of His chosen servants, saying to his Lord: if You don't turn their plan away from me Yourself, I can't do it. Al-Sa'di explains his words: "For I am weak and helpless if You do not push evil away from me." He didn't rely on having succeeded the first time. Every time, he goes back and asks all over again.
 
@@ -433,7 +433,7 @@ And Joseph goes on:
 
 [[12:38|And I have followed the religion of my fathers, Abraham, Isaac and Jacob]]. A young man in prison, a stranger, sold years ago, far from his family since he was a boy. And the first thing he does when he introduces himself is say: I'm a son of this house. The same names his father told him on the day of the dream, he says them again himself in prison. He hadn't forgotten who he was. And the story of his great-grandfather Abraham with tawhid (the belief in Allah's oneness), and the story of his father Jacob, each has its place in this section, and here you see their fruit in a grandson standing alone in a foreign land.
 
-And al-Sa'di notices Joseph's way of calling people to Allah, and how he made the most of the moment: "He saw that as an opportunity and seized it, and called the two of them to Allah the Exalted before interpreting their dream." And he says he started with himself, showing them that what they admired in him was the fruit of his faith: "And this was calling them by his state, and then he called them by his words."
+And al-Sa'di notices Joseph's way of calling people to Allah, and how he made the most of the moment: he saw that as an opportunity and seized it, and called the two of them to Allah the Exalted before interpreting their dream. And he says he started with himself, showing them that what they admired in him was the fruit of his faith: this was calling them by his state, and then he called them by his words.
 
 And after laying the ground, he said it openly:
 
@@ -447,13 +447,13 @@ And after laying the ground, he said it openly:
 
 And the ayah ends with a sentence you've heard before: [[12:40|but most of the people do not know]]. The same ending as the ayah of establishment, the day he entered the house of al-'Azeez.
 
-And did they believe? The Qur'an didn't say. Al-Sa'di leaves both possibilities open: "It is possible that the two of them responded and submitted, and the favor upon them was completed, and it is possible that they remained on their polytheism." Joseph did what was his to do. And the lesson al-Sa'di takes from the whole scene: "Just as the servant owes Allah worship in times of ease, he owes Him worship in times of hardship." Prison didn't stop Joseph from his work.
+And did they believe? The Qur'an didn't say. Al-Sa'di leaves both possibilities open: "It is possible that the two of them responded and submitted, and the favor upon them was completed, and it is possible that they remained on their polytheism." Joseph did what was his to do. And the lesson al-Sa'di takes from the whole scene: just as the servant owes Allah worship in times of ease, he owes Him worship in times of hardship. Prison didn't stop Joseph from his work.
 
 And then he kept his promise and interpreted:
 
 [[12:41]]
 
-He called them again with the same call, and answered each of them. The one who saw himself pressing: he'll get out and go back to pouring drink for his master. And al-Sa'di explains the reasoning of the interpretation: "The one who presses wine is usually a servant of someone else." And the one who saw birds eating from the top of his head: he'll be killed and crucified. And notice that Joseph said [[12:41|as for one of you]] and [[12:41|but as for the other]], and didn't point at one of them and say you're the one who'll die. Heavy news, and he said it in the lightest way it could be said.
+He called them again with the same call, and answered each of them. The one who saw himself pressing: he'll get out and go back to pouring drink for his master. And al-Sa'di explains the reasoning of the interpretation: the one who presses wine is usually a servant of someone else. And the one who saw birds eating from the top of his head: he'll be killed and crucified. And notice that Joseph said [[12:41|as for one of you]] and [[12:41|but as for the other]], and didn't point at one of them and say you're the one who'll die. Heavy news, and he said it in the lightest way it could be said.
 
 And he ended: [[12:41|The matter has been decreed about which you both inquire]]. It's settled; this is what will happen.
 
@@ -463,7 +463,7 @@ And then a short scene, a single ayah:
 
 He said to the one who would get out: [[12:42|Mention me before your master]]. The Arabic says *rabbika*, literally "your lord," and here it means your master, the king. Al-Sa'di explains the request: "Tell him about my situation and my story; perhaps he will feel for me and bring me out of what I am in." A wronged prisoner, and in front of him a man who will reach the king, so he asked him to pass on his news. And this is taking a means, and al-Sa'di states clearly that there's nothing wrong in it: "And this is not complaining to a created being."
 
-But: [[12:42|But Satan made him forget the mention to his master]]. The man got out, went back to his work in the palace, and forgot. Al-Sa'di says that the one who forgot was the cupbearer who was saved; he forgot to mention Joseph to his master. And he comments on the forgetting: "And that was so that Allah would complete His command and His decree."
+But: [[12:42|But Satan made him forget the mention to his master]]. The man got out, went back to his work in the palace, and forgot. Al-Sa'di says that Satan made the cupbearer who was saved forget the remembrance of Allah, and part of that was forgetting to mention Joseph to his master. And he comments on the forgetting: "And that was so that Allah would complete His command and His decree."
 
 And the result: [[12:42|and Joseph remained in prison several years]]. The Arabic word, *bid'*, "several," doesn't fix a number. Al-Sa'di says: "*Bid'* is from three to nine." The Qur'an didn't count them; it said "several" and fell silent. So what we know is that they were years, not months, and that's all.
 
@@ -485,7 +485,7 @@ The palace has a problem. The king saw something in his sleep and couldn't forge
 
 Seven fat cows, eaten by seven weak ones. [[12:43|lean]], *'ijaf*, means scrawny, skin and bone. And seven green ears of grain, and seven dry ones. The weak eating the strong. Something frightening. So he gathered the great men of his state: [[12:43|O eminent ones, explain to me my vision]].
 
-And this is the third and last dream. Put the three side by side and see how the circle grows wider. Joseph's dream was about one household: a father, a mother and brothers. The prisoners' dream was about two men. And the king's dream is about a whole country and everything around it. Al-Sa'di says of it: "Allah showed the king this amazing dream whose interpretation covers the whole nation, so that its interpretation would come at the hands of Joseph." And the first waited a lifetime for its fulfillment, the second came true in days, and the third will rule over years.
+And this is the third and last dream. Put the three side by side and see how the circle grows wider. Joseph's dream was about one household: a father, a mother and brothers. The prisoners' dream was about two men. And the king's dream is about a whole country and everything around it. Al-Sa'di says of it: "Allah showed the king this amazing dream whose interpretation covers the whole nation, so that its interpretation would come at the hands of Joseph." And the first waited a lifetime for its fulfillment, the second came true for its two owners, and the third will rule over years.
 
 And what did the eminent ones say?
 
@@ -549,7 +549,7 @@ And her words continue over two ayahs:
 
 [[12:53|And I do not acquit myself. Indeed, the soul is a persistent enjoiner of evil, except those upon which my Lord has mercy]]. And the scholars of tafsir have two views about who is speaking here. Al-Sa'di prefers that it's her words, and says: "And this is what is correct: that this is the saying of the wife of al-'Azeez, not the saying of Joseph; for the context is her words, and Joseph at that time was in prison and not present." And on this view, the last thing you hear from her in the Qur'an is a confession, followed by a mention of Allah's mercy and forgiveness. And then she disappears from the story. And the Qur'an didn't say what happened to her afterwards, so we don't say.
 
-And now everything has come out. And al-Sa'di takes from Joseph's stand a rule for everyone who has been wronged: "A person is not to be blamed for striving to push an accusation away from himself and seeking to be cleared of it; rather, he is to be praised for it."
+And now everything has come out. And al-Sa'di takes from Joseph's stand a rule for everyone who has been wronged: a person is not to be blamed for striving to push an accusation away from himself and seeking to be cleared of it; rather, he is to be praised for it.
 
 Three dreams, and three doors. The first opened the story. The second introduced the cupbearer to Joseph. And the third opened the prison door. And the thread that joins them is the father's old promise: [[12:6|and teach you the interpretation of narratives]].
 
@@ -835,7 +835,7 @@ And the brothers' reply came:
 
 Stop here, and go back to the first words they said in the story: [[12:8|Joseph and his brother are more beloved to our father than we]]. Their whole problem was that someone was preferred over them. They couldn't bear it from their father, so they threw their brother into a well. And now they say it with their own tongues, and swear to it: Allah has preferred you over us. The words that began as envy ended as confession.
 
-And this is their journey from its beginning. They began by complaining about their father. Then the plan, the well, the false blood and the false tears. Then years of silence. Then the famine brought them to Egypt. Then you saw them offering one of themselves as ransom for their little brother, for the sake of their old father. Then their eldest speaking up for the first time and saying we failed Joseph. Then them standing asking for charity. And finally: [[12:91|and indeed, we have been sinners]]. No excuses, and no Satan to blame. We were the ones in the wrong. And this is what al-Sa'di said from the start: "What counts in the state of a servant is the perfection of the end, not the shortcoming of the beginning."
+And this is their journey from its beginning. They began by complaining about their father. Then the plan, the well, the false blood and the false tears. Then years of silence. Then the famine brought them to Egypt. Then you saw them offering one of themselves as ransom for their little brother, for the sake of their old father. Then their eldest speaking up for the first time and saying we failed Joseph. Then them standing asking for charity. And finally: [[12:91|and indeed, we have been sinners]]. No excuses, and no Satan to blame. We were the ones in the wrong. And this is what al-Sa'di said from the start: what counts in the state of a servant is the perfection of the end, not the shortcoming of the beginning.
 
 And now the word is with Joseph. The man whose life was lost far from his father, who was sold, and imprisoned. And they're in front of him, confessing, with no one on their side.
 
@@ -985,7 +985,7 @@ The story ended with Joseph's prayer (peace be upon him). And the first words af
 
 And look at how the end of the surah comes back to its beginning. In the third ayah it was said to him [[12:3|although you were, before it, among the unaware]]. In other words, you had no knowledge of it. And here: [[12:102|And you were not with them when they put together their plan while they conspired]]. You weren't standing with them on the day they agreed. And the word [[12:102|put together]], *ajma'u* in Arabic, is the very word that came at the well, [[12:15|and agreed to put him into the bottom of the well]], though Saheeh International renders it "agreed" there. That was a closed gathering, brothers whispering against their brother, which no one else attended. So how could a man in Makkah who could not read or write, after all these centuries, know what was said in it?
 
-Al-Sa'di answers: this is news "which, were it not for Our revealing it to you, this great news would not have reached you." And he says in the lessons of the surah that the Prophet ﷺ told this long story to his people "while he had not read the books of the earlier peoples, nor studied with anyone." And Ibn 'Ashur: "For this coming from the Prophet ﷺ, who could not read or write, is a great sign that it is revelation from Allah the Exalted." And remember what he said in the first chapter, that the story of Joseph wasn't known to the Arabs, neither in outline nor in detail. So the story itself, with its length and its precision, is the proof. And this is one of the reasons it came complete in one place: the proof shows when the story is told whole.
+Al-Sa'di answers: this is news "which, were it not for Our revealing it to you, this great news would not have reached you." And he says in the lessons of the surah that the Prophet ﷺ told this long story to his people while he had not read the books of the earlier peoples, nor studied with anyone. And Ibn 'Ashur: "For this coming from the Prophet ﷺ, who could not read or write, is a great sign that it is revelation from Allah the Exalted." And remember what he said in the first chapter, that the story of Joseph wasn't known to the Arabs, neither in outline nor in detail. So the story itself, with its length and its precision, is the proof. And this is one of the reasons it came complete in one place: the proof shows when the story is told whole.
 
 So, if the proof is this clear, Quraysh should believe. Right?
 
@@ -1017,7 +1017,7 @@ And put this ayah next to the prison scene. Joseph, a slave in prison, told the 
 
 [[12:109]]
 
-[[12:109|except men to whom We revealed from among the people of cities]]. In other words, those before you were human beings like you, from the people of the towns, known to their people. Jacob and Joseph, whose story you've just heard, were among them. So why are your people surprised?
+[[12:109|except men to whom We revealed from among the people of cities]]. In other words, those before you were human beings like you, from the people of the towns, known to their people. So why are your people surprised?
 
 And then the ayah that gathers the whole story in a single line, and puts it in the hands of the Prophet ﷺ:
 
@@ -1027,7 +1027,7 @@ And then the ayah that gathers the whole story in a single line, and puts it in 
 
 And [[12:110|and were certain that they had been denied]]: 'Urwah ibn al-Zubayr asked his maternal aunt 'A'ishah (may Allah be pleased with her) about it. And she explained to him that the words are about the followers of the messengers. She said: "They are the followers of the messengers, who believed in their Lord and believed them, and the trial went on long for them, and victory was delayed for them." Al-Bukhari narrated it. In other words, on her explanation: the messengers despaired of the faith of those of their people who denied them, and thought that their followers too had denied them because of how long the trial lasted. (The Arabic verb *zannu* can mean "thought" or "were certain"; Saheeh International renders it "were certain.") And at that moment: [[12:110|there came to them Our victory]].
 
-And this is exactly the shape of Joseph's story. Victory didn't come at the start of the well, or at the start of the prison. The cupbearer forgot, and the years went by. Jacob's eyes turned white. And the famine reached the house. And when everything reached its end, everything opened up at once. And al-Sa'di draws it as a rule from the surah: "that relief comes with distress, and that {{94:6|with hardship [will be] ease}}."
+And this is exactly the shape of Joseph's story. Victory didn't come at the start of the well, or at the start of the prison. The cupbearer forgot, and the years went by. Jacob's eyes turned white. And the famine reached the house. And when everything reached its end, everything opened up at once. And al-Sa'di draws it as a rule from the surah: that relief comes with distress, and that {{94:6|with hardship [will be] ease}}.
 
 So why this surah, and why in Makkah?
 

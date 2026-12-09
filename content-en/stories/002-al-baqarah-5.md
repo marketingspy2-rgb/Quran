@@ -44,7 +44,7 @@ And al-Sa'di says: "So this shows that abrogation is never to something less ben
 
 Every change is for your own good.
 
-Remember Ali 'Imran (The Family of 'Imran)? {{3:93|All food was lawful to the Children of Israel}}. The same reply to the same doubt.
+In Surah Ali 'Imran (The Family of 'Imran): {{3:93|All food was lawful to the Children of Israel}}. The same reply to the same doubt.
 
 ## To ask your Messenger
 
@@ -130,7 +130,7 @@ There was no model before it. No one had ever made a sky before.
 
 Al-Sa'di says: "Because they are callers to the religion they follow, claiming that it is the guidance."
 
-(This ayah is understood in its context, about being pleased with someone's religion, and it does not rule out kindness, justice and good dealings.)
+And the approval here is approval of your religion. And this doesn't stop you from being just and kind to those who haven't fought you. Allah says: {{60:8|Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them}}.
 
 {{2:121|Those to whom We have given the Book recite it with its true recital}}.
 
@@ -188,7 +188,7 @@ Imagine. You see your father's killer right in front of you. And you don't touch
 
 {{2:126|And [mention] when Abraham said, "My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allah}}.
 
-Remember Surah Ibrahim (Abraham)? {{14:35|My Lord, make this city [Makkah] secure}}. And when he left Hagar (Hajar) and Ishmael (Isma'il), peace be upon him, in the valley, Hagar asked him: "Did Allah command you to do this? He said: Yes. She said: Then He will not let us be lost."
+In Surah Ibrahim (Abraham): {{14:35|My Lord, make this city [Makkah] secure}}. And when he left Hagar (Hajar) and Ishmael (Isma'il), peace be upon him, in the valley, Hagar asked him: "Did Allah command you to do this? He said: Yes. She said: Then He will not let us be lost."
 
 ## Our Lord, accept [this] from us
 
@@ -224,7 +224,7 @@ Even Abraham says: {{2:128|and accept our repentance}}.
 
 And this supplication was answered long centuries later. Muhammad ﷺ, from the descendants of Ishmael. In the very same valley.
 
-Remember Ali 'Imran? {{3:164|Certainly did Allah confer [great] favor upon the believers when He sent among them a Messenger from themselves}}. That is the answer.
+In Surah Ali 'Imran: {{3:164|Certainly did Allah confer [great] favor upon the believers when He sent among them a Messenger from themselves}}. That is the answer.
 
 ## Who would be averse to the religion of Abraham
 

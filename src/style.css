@@ -10,7 +10,7 @@
 /* Layout: phone-first app shell. Art-filled cards on a quiet neutral ground; reading is a sheet sliding over the surah's cover. */
 :root{
   --bg:#F4F4F6;--surface:#FFFFFF;--surface2:#ECECF0;--text:#121216;--soft:#686A73;--faint:#6D6F77;--line:rgba(18,18,22,.08);
-  --brand:#E4572E;--brand-ink:#C2441F;--on-brand:#FFFFFF;--hl:rgba(228,87,46,.16);--glass:rgba(255,255,255,.72);--shadow:0 10px 30px -12px rgba(20,20,40,.28);
+  --brand:#CC4820;--brand-ink:#C2441F;--on-brand:#FFFFFF;--hl:rgba(228,87,46,.16);--glass:rgba(255,255,255,.72);--shadow:0 10px 30px -12px rgba(20,20,40,.28);
   --ink:var(--brand-ink);--fs:20px;
   --display:"Vazirmatn",system-ui,sans-serif;--body:"Vazirmatn",system-ui,sans-serif;
   --r-lg:26px;--r-md:18px;--tabh:64px;
@@ -24,7 +24,7 @@
   --brand:#FF7A50;--brand-ink:#FF8A63;--on-brand:#140A06;--hl:rgba(255,122,80,.22);--glass:rgba(24,24,30,.72);--shadow:0 10px 30px -12px rgba(0,0,0,.7);color-scheme:dark}
 :root[data-theme="paper"]{
   --bg:#F5EFE3;--surface:#FBF7EE;--surface2:#ECE3D2;--text:#2B241B;--soft:#76695A;--faint:#766A5C;--line:rgba(60,40,10,.1);
-  --brand:#C9532B;--brand-ink:#A8431F;--hl:rgba(201,83,43,.16);--glass:rgba(251,247,238,.78);color-scheme:light}
+  --brand:#C04B25;--brand-ink:#A8431F;--hl:rgba(201,83,43,.16);--glass:rgba(251,247,238,.78);color-scheme:light}
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg)}
@@ -58,6 +58,7 @@ img.art{display:block;object-fit:cover}
 /* home */
 .top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:20px}
 .hello{margin:0 0 2px;color:var(--soft);font-size:15px}
+.hello:empty{display:none}
 .h-title{font-family:var(--display);font-weight:700;font-size:32px;margin:0;line-height:1.25}
 .top-acts{display:flex;align-items:center;gap:8px}
 .lang-sw{display:inline-flex;align-items:center;height:38px;padding:0 14px;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);font-weight:600;font-size:14px;color:var(--text);text-decoration:none;white-space:nowrap}
@@ -144,6 +145,7 @@ img.art{display:block;object-fit:cover}
 .node-name{font-family:var(--display);font-weight:700;font-size:13px;white-space:nowrap;background:var(--bg);padding:0 6px;border-radius:8px}
 .node.todo .node-name{color:var(--faint)}
 .here{position:absolute;top:-28px;z-index:2;white-space:nowrap;background:var(--brand);color:var(--on-brand);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;animation:bob 2.2s ease-in-out infinite}
+/* unslop-anything-ignore rtl-physical */ /* centred: left 50% and its half-width margin are the same in both directions */
 .here::after{content:"";position:absolute;bottom:-4px;left:50%;margin-left:-4px;border:4px solid transparent;border-bottom:0;border-top-color:var(--brand)}
 @keyframes bob{50%{transform:translateY(-3px)}}
 .j-tools{text-align:center;margin-top:30px}
@@ -182,7 +184,7 @@ img.art{display:block;object-fit:cover}
 .v.q{font-weight:400;background:none}
 .prose p.ayah{font-family:var(--display);font-weight:700;font-size:calc(var(--fs) * 1.25);line-height:1.8;text-align:center;margin:.95em 0 1.05em;text-wrap:pretty;color:var(--ink)}
 /* Ayah number after each ayah of a passage: a small ring, in the verse colour, never part of the verse's words. */
-.anum{display:inline;padding:.12em .5em;margin:0 .1em;white-space:nowrap;border:1.5px solid currentColor;border-radius:999px;font-family:var(--body);font-size:.5em;font-weight:700;line-height:1;vertical-align:.4em;color:var(--ink);opacity:.72;font-variant-numeric:tabular-nums;user-select:none;-webkit-user-select:none}
+.anum{display:inline;padding:.12em .5em;margin:0 .1em;white-space:nowrap;border:1.5px solid currentColor;border-radius:999px;font-family:var(--body);font-size:.5em;font-weight:700;line-height:1;vertical-align:.4em;color:var(--ink);font-variant-numeric:tabular-nums;user-select:none;-webkit-user-select:none}
 .prose p.ayah .v{background:none;font-weight:700}
 .prose p.end{margin-top:2em;padding:22px 22px 22px;border-radius:var(--r-md);background:var(--surface);font-weight:600;box-shadow:0 1px 0 var(--line)}
 .prose p.end::before{content:"سؤال لك";display:block;font-family:var(--display);font-size:13px;font-weight:500;color:var(--ink);margin-bottom:6px}
@@ -211,7 +213,7 @@ img.art{display:block;object-fit:cover}
 .dock-text{display:flex;flex-direction:column;line-height:1.3;padding-inline-end:6px;min-width:0}
 .dock-text span:first-child{font-family:var(--display);font-weight:700;font-size:15px}
 .dock-left{font-size:12px;color:var(--soft);white-space:nowrap}
-.play{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px 0 16px;border-radius:999px;border:0;background:var(--ink);color:#fff;font-family:var(--display);font-weight:700;font-size:15px}
+.play{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px 0 16px;border-radius:999px;border:0;background:var(--ink);color:var(--on-brand);font-family:var(--display);font-weight:700;font-size:15px}
 .play svg{width:18px;height:18px;fill:currentColor}
 .play .pz,.play.on .pl{display:none}
 .play.on .pz{display:block}
@@ -235,8 +237,8 @@ img.art{display:block;object-fit:cover}
 .next-in .t{display:block;font-family:var(--display);font-weight:700;font-size:22px;line-height:1.3}
 .next-in .s{display:block;font-size:14px;color:var(--soft);line-height:1.6;margin-top:2px}
 .final{font-size:17px;line-height:1.9;margin:18px 0 0}
-.acts{display:flex;gap:10px;margin-top:18px}
-.acts .btn{flex:1}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.acts .btn{flex:1 1 auto;padding:0 16px;white-space:nowrap}
 .toast-inline{min-height:1.5em;text-align:center;color:var(--soft);font-size:14px;margin:10px 0 0}
 .sources{margin-top:26px;color:var(--soft);font-size:14px;line-height:1.9;background:var(--surface);border-radius:var(--r-md);padding:4px 18px}
 .sources summary{cursor:pointer;list-style:none;padding:12px 0;font-family:var(--display);font-weight:500;color:var(--text)}
@@ -351,6 +353,7 @@ img.art{display:block;object-fit:cover}
 .ed-l span{font-weight:400;color:var(--faint)}
 .ed-in{display:block;width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;background:var(--surface2);color:var(--text);font:inherit;font-size:16px;line-height:1.8;padding:10px 14px;resize:vertical}
 .ed-in:focus{outline:2px solid var(--brand);outline-offset:0}
+/* unslop-anything-ignore rtl-physical */ /* the PIN is Latin digits, typed left to right */
 .ed-in.pin{height:58px;text-align:center;direction:ltr;letter-spacing:.45em;font-size:24px;-webkit-text-security:disc;text-security:disc}
 .ed-err{min-height:1.5em;color:#D23A3A;font-size:14px;margin:8px 0}
 .ed-acts{display:flex;gap:10px}
@@ -434,8 +437,13 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 .top .h-title{white-space:nowrap}
 #rhNeed .rh-need{margin-top:26px}
 #home .hero{margin-top:4px}
-.home-more{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
-.home-more a{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:84px;padding:14px 16px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line);transition:transform .2s}
+/* the ways onward: one list, each row with a picture from the place it opens, not a grid of white cards */
+.home-more{display:block;margin-top:26px}
+.home-more a{display:grid;grid-template-columns:56px 1fr;grid-template-areas:"th b" "th s";column-gap:14px;row-gap:2px;align-items:center;min-height:80px;padding:12px 0;border-bottom:1px solid var(--line);transition:transform .2s}
+.home-more a:first-child{border-top:1px solid var(--line)}
+.home-more .hm-th{grid-area:th;width:56px;height:56px;border-radius:14px;object-fit:cover;background:var(--surface2)}
+.home-more b{grid-area:b;align-self:end}
+.home-more small{grid-area:s;align-self:start}
 .home-more a:active{transform:scale(.985)}
 .home-more b{font-family:var(--display);font-weight:700;font-size:16px}
 .home-more small{color:var(--soft);font-size:13px;line-height:1.6}
@@ -493,7 +501,8 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
   .top .h-title{font-size:38px}
   #home .hero{height:440px}
   #home > *{max-width:none}
-  .home-more{grid-template-columns:1fr 1fr}
+  .home-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+  .home-more a{border-top:1px solid var(--line)}
   .grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:22px 16px}
   .door-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   .door{min-height:170px}
@@ -541,7 +550,7 @@ figure.pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit
 /* settings sheet: its own close button, and it scrolls on short screens instead of starting off the top */
 .sheet#sheet{max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain}
 /* home: a way to pick any surah right under the main card */
-.hero-browse{display:block;margin:10px 4px 0;font-size:14.5px;font-weight:600;color:var(--soft);text-decoration:none}
+.hero-browse{display:flex;align-items:center;min-height:44px;margin:2px 4px 0;font-size:14.5px;font-weight:600;color:var(--soft);text-decoration:none}
 .hero-browse:hover{color:var(--text)}
 /* the listen pill on the story cover is a button */
 .pill-btn{border:0;color:inherit;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
@@ -581,7 +590,7 @@ html[data-boot="load"] .boot-load{position:fixed;inset:0;display:flex;align-item
 
 /* a first-ever visit opens on a story: one quiet line above it says where the visitor has landed */
 .hi{display:none}
-html[data-new] .hi{display:block;max-width:38rem;margin:0 auto 26px;padding:0 max(22px,env(safe-area-inset-right,0px)) 0 max(22px,env(safe-area-inset-left,0px))}
+html[data-new] .hi{display:block;max-width:38rem;margin:34px auto 8px;padding:0 max(22px,env(safe-area-inset-right,0px)) 0 max(22px,env(safe-area-inset-left,0px))}
 .hi p{margin:0;font-size:15px;line-height:1.8;color:var(--soft)}
 .hi b{display:block;font-family:var(--display);font-weight:700;font-size:17px;color:var(--text)}
 .hi-acts{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:12px;padding-bottom:20px;border-bottom:1px solid var(--line)}
@@ -618,4 +627,6 @@ html[lang="ar"] .keep ol{list-style-type:arabic-indic}
 .link-url{margin:10px 0 12px;padding:8px 10px;border-radius:10px;background:var(--surface2);color:var(--soft);font-size:12.5px;line-height:1.6;word-break:break-all;user-select:all}
 
 /* home: one more door, the full width of the two above it */
-.home-more a.wide{grid-column:1/-1;min-height:68px}
+.home-more a.wide{min-height:80px}
+/* the writers' notes on a mushaf page, as the reader sees them: «تأمّل منّا» (ours) or «من وين هذا؟» (a source detail) */
+.prose p.note.tm,.prose p.note.pv{border-inline-start-color:var(--brand,#C2441F)}

@@ -58,11 +58,11 @@ And last of all he said: "Shall I not tell you of what holds all of that togethe
 
 Mu'adh was surprised: "Will we really be held to account for what we say?" And he ﷺ said: "Is there anything that topples people into the Fire on their faces," or he said, "on their noses, other than the harvest of their tongues?"
 
-The hadith was narrated by al-Tirmidhi, who said: "hasan sahih" (good and authentic).
+The hadith was narrated by Ahmad and al-Tirmidhi, and al-Tirmidhi said: "hasan sahih" (good and authentic), and the wording is Ahmad's, as cited by Ibn Kathir.
 
 Look at the journey in this hadith: from the pillars, to praying at night, to jihad, and it ended at the tongue, which he ﷺ called "what holds all of that together." In other words, the tongue is what protects these great deeds, or wastes them.
 
-And remember Al-Ahzab (The Confederates)? {{33:70|speak words of appropriate justice}}.
+And in Surah Al-Ahzab (The Confederates): {{33:70|speak words of appropriate justice}}.
 
 ## What no soul knows
 

@@ -14,7 +14,7 @@
   "placeNote": "Al-Judiyy is mentioned by name in Surah Hud, ayah 44, and according to al-Baghawi and al-Sa'di it is a mountain in al-Jazirah (upper Mesopotamia), near Mosul. As for the place where Noah's people lived, the Qur'an doesn't name it.",
   "forms": ["نوح", "نوحا"],
   "related": [
-    {"id": "adam", "why": "Noah is the second name after Adam in the ayah about those Allah chose, and the people who were saved with him are the second beginning of Adam's descendants"},
+    {"id": "adam", "why": "Noah is the second name after Adam in the ayah about those Allah chose, and his descendants are the ones who remained after the Flood, as As-Saffat says, so they became the second beginning of Adam's descendants"},
     {"id": "hud", "why": "'Aad came as successors after Noah's people, and Hud reminded them of this in so many words"},
     {"id": "ibrahim", "why": "Surah As-Saffat says Abraham was of Noah's kind, meaning on his religion and his way"},
     {"id": "muhammad-makkah", "why": "Every time Noah's story is told in the Makkan surahs, it is reassurance for the Prophet ﷺ and a warning to Quraysh, who said the very same things Noah's people said"}
@@ -265,7 +265,7 @@ Back to the chiefs. After the demand for punishment came the direct threat, and 
 
 [[26:116]]
 
-[[26:116|If you do not desist]], meaning if you don't stop. And stoning is killing with stones. And al-Sa'di couldn't hold himself back here and said: "They meet the trustworthy, sincere adviser, who is more compassionate to them than they are to themselves, with the worst of treatment." And Surah Al-Qamar (The Moon) sums up all the harm in a few words: [[54:9|and said, A madman, and he was repelled]]. And al-Sa'di explains "repelled": "His people rebuked him and treated him harshly when he called them to Allah the Exalted." In other words, they started shouting at him and driving him off. And notice what Al-Qamar called him in the same ayah: [[54:9|and they denied Our servant]]. They say "madman," and the ayah says "Our servant."
+[[26:116|If you do not desist]], meaning if you don't stop. And stoning is killing with stones. And al-Sa'di comments here: "They meet the trustworthy, sincere adviser, who is more compassionate to them than they are to themselves, with the worst of treatment." And Surah Al-Qamar (The Moon) sums up all the harm in a few words: [[54:9|and said, A madman, and he was repelled]]. And al-Sa'di explains "repelled": "His people rebuked him and treated him harshly when he called them to Allah the Exalted." In other words, they started shouting at him and driving him off. And notice what Al-Qamar called him in the same ayah: [[54:9|and they denied Our servant]]. They say "madman," and the ayah says "Our servant."
 
 And Surah Ghafir (The Forgiver) says this is the habit of all the nations, and starts with Noah's people: [[40:5|and every nation intended a plot for their messenger to seize him]].
 
@@ -375,7 +375,7 @@ And the son's answer:
 
 And the dialogue didn't finish. [[11:43|And the waves came between them]]. A wave came between the father and his son while they were talking. Not a word of farewell. And the ending is three words in the Arabic: [[11:43|and he was among the drowned]].
 
-And why is it Hud in particular that tells this scene? Al-Biqa'i says about Hud: "The story of Noah was made longer in this surah than it was made in any other." It is the surah that walks with the story to its end, so it reaches what no other reached. And you'll see shortly that this scene has a sequel that can only be understood there.
+And why is it Hud in particular that tells this scene? Because it is the surah that tells the story at the greatest length. It is the surah that walks with the story to its end, so it reaches what no other reached. And you'll see shortly that this scene has a sequel that can only be understood there.
 
 And the rest of the people? Each surah said it with its own word. Al-A'raf: [[7:64|Indeed, they were a blind people]], and "blind," *'amin*, means blind in their hearts: they saw and didn't see. Ash-Shu'ara': [[26:120]], the remaining ones, meaning everyone who didn't board. Al-Anbiya': [[21:77|so We drowned them, all together]]. As-Saffat: [[37:82]]. Al-'Ankabut mentions the name of the event itself, and it is the only time it comes together with his story: [[29:14|and the flood seized them while they were wrongdoers]]. And Surah Nuh says the story didn't end with the drowning:
 
@@ -409,7 +409,7 @@ The water has subsided and the ship has come to rest on al-Judiyy. And Surah Hud
 
 Read his words word by word, because every word has good manners in it. He didn't say: why did my son drown? He said three sentences. The first, [[11:45|indeed my son is of my family]]: he states something he knows. The second, [[11:45|and indeed, Your promise is true]]: he recalls the promise he was given at the time of loading, that he would carry his family, and he testifies that Allah's promise never fails. And the third, [[11:45|and You are the most just of judges]]: he hands the judgement over to Allah before he hears the answer. He didn't ask for anything in explicit words. He laid out his state and fell silent.
 
-And Ibn Kathir describes these words: "This is a question from Noah (peace be upon him) seeking to know and to have uncovered the state of his son who drowned." In other words, he wanted to understand. And al-Sa'di explains where the question came from: that he (peace be upon him) was moved by compassion, and he had a promise that his family would be saved, so he "thought the promise was for all of them, those who believed and those who did not." And al-Sa'di goes on: "So he entrusted the matter to the far-reaching wisdom of Allah." As for Ibn 'Ashur, he sees that the position of the ayah, after the ship came to rest, shows that he asked for his son's benefit in the Hereafter after the hope of this world was gone. The ayah allows for both, and we don't decide.
+And Ibn Kathir describes these words: "This is a question from Noah (peace be upon him) seeking to know and to have uncovered the state of his son who drowned." In other words, he wanted to understand. And al-Sa'di explains where the question came from: that he (peace be upon him) was moved by compassion, and he had a promise that his family would be saved, so he "thought the promise was for all of them, those who believed and those who did not." And al-Sa'di goes on: "So he entrusted the matter to the far-reaching wisdom of Allah."
 
 And the answer:
 
@@ -521,7 +521,7 @@ So what stays with you from all of this?
 
 What stays is that a person isn't held to account for the result. Only a few believed with Noah, and he is one of those of firm resolve. What's on you is to convey and to counsel and to change your method, as he did by night and by day, in private and in public. And hearts aren't in your hand.
 
-And what stays is that kinship doesn't save. A prophet's son drowned, and a prophet's wife is in the Fire. And weak people with no names boarded the ship and became the origin of mankind.
+And what stays is that kinship doesn't save. A prophet's son drowned, and a prophet's wife is in the Fire. And weak people with no names boarded the ship and were saved, and blessings came to them from their Lord.
 
 And what stays is that good manners with Allah in the hardest moment are what raise you. A father was hurt in his son, so he asked with good manners, heard the admonition, and asked forgiveness right away. And after that he was told [[11:48|disembark in security]].
 

@@ -46,7 +46,7 @@ Compare. Allah created everything and determined it. And the gods they worship c
 
 You carve a stone with your own hand, and then you bow down in prostration to it. Al-Sa'di calls it "one of the strangest of strange things."
 
-Remember Abraham (Ibrahim), peace be upon him, in Ash-Shu'ara'? {{26:72-73|Do they hear you when you supplicate? Or do they benefit you, or do they harm}}. The same question.
+In Surah Ash-Shu'ara', Abraham (Ibrahim), peace be upon him, asks his people: {{26:72-73|Do they hear you when you supplicate? Or do they benefit you, or do they harm}}. The same question.
 
 ## A falsehood he invented
 
@@ -102,7 +102,7 @@ And Allah says: {{25:9|Look how they strike for you comparisons; but they have s
 
 Al-Sa'di mentions that their sayings are "contradictory, all of it ignorance and misguidance." One time they say: he should have an angel. Another time: he's under a spell. Another time: he copies from others. They never settled on anything.
 
-And remember the poets at the end of Surah Ash-Shu'ara'? {{26:225|In every valley they roam}}. The same thing. Whoever rejects the truth moves from one accusation to the next.
+And at the end of Surah Ash-Shu'ara', about the poets: {{26:225|In every valley they roam}}. The same thing. Whoever rejects the truth moves from one accusation to the next.
 
 ## Better than that
 
@@ -180,7 +180,7 @@ And here al-Sa'di says something important. He says that the enjoyment of this w
 
 They didn't say: You gave them poverty. They said: You gave them enjoyment. And it was the enjoyment that made them forget.
 
-Remember Ash-Shu'ara'? {{26:205|Then have you considered if We gave them enjoyment for years}}. The same word: in the Arabic, "You provided comforts for them" here and "We gave them enjoyment" there come from the same root, *m-t-'*, enjoyment. Long enjoyment makes people forget.
+In Surah Ash-Shu'ara': {{26:205|Then have you considered if We gave them enjoyment for years}}. The same word: in the Arabic, "You provided comforts for them" here and "We gave them enjoyment" there come from the same root, *m-t-'*, enjoyment. Long enjoyment makes people forget.
 
 ## Will you have patience?
 

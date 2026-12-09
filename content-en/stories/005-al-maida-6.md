@@ -36,7 +36,7 @@ The haram (the forbidden) can be plentiful. And look good in your eyes. Lots of 
 
 But there being a lot of it doesn't make it good.
 
-And do you remember Al-An'am (The Cattle)? {{6:116|And if you obey most of those upon the earth, they will mislead you from the way of Allah}}. The same rule.
+And in Surah Al-An'am (The Cattle): {{6:116|And if you obey most of those upon the earth, they will mislead you from the way of Allah}}. The same rule.
 
 ## Do not ask about things
 
@@ -66,7 +66,7 @@ Meaning people who asked out of stubbornness, not to learn. And when the answer 
 
 These are names of livestock that the polytheists used to declare forbidden. A she-camel whose ear they slit. A she-camel they set loose for the idols. And a male camel that could no longer be ridden.
 
-And do you remember Al-An'am? {{6:138|And there are those [camels] whose backs are forbidden [by them]}}. The same thing. And both surahs answer them.
+And in Surah Al-An'am: {{6:138|And there are those [camels] whose backs are forbidden [by them]}}. The same thing. And both surahs answer them.
 
 {{5:104|And when it is said to them, "Come to what Allah has revealed and to the Messenger," they say, "Sufficient for us is that upon which we found our fathers}}.
 

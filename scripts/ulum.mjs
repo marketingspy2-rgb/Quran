@@ -7,7 +7,7 @@ export const ULUM_SHELVES = [
   ['كيف نزل', 'الوحي مع الأحداث، يوم بيوم', ['nuzul', 'asbab', 'makki', 'naskh']],
   ['كيف وصلنا', 'من صدور الصحابة إلى مصحفك', ['jam', 'rasm', 'qiraat']],
   ['كيف نقرأه', 'التلاوة والحفظ', ['waqf', 'huruf', 'mutashabih', 'fadail']],
-  ['كيف نفهمه', 'أدوات تفتح لك المعنى', ['muhkam', 'wujuh', 'ahkam', 'manahij']],
+  ['كيف نفهمه', 'أدوات تفتح لك المعنى', ['muhkam', 'wujuh', 'ahkam', 'awla', 'manahij']],
 ];
 
 // Same shape as EXTRA in extra.mjs. ulum: true keeps them off the sections page (they live in the #ulum hub).
@@ -40,14 +40,30 @@ export const ULUM = [
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['kalimat', 'الكلمات', 175, '']] },
   { id: 'ahkam', t: 'آيات الأحكام', s: 'وش يطلب منك القرآن في يومك', art: 24, hue: 120, unit: 'موضوع',
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['ibadat', 'العبادات', 120, ''], ['usra', 'الأسرة', 330, ''], ['muamalat', 'المال والمعاملات', 40, ''], ['akhlaq', 'آداب المجتمع', 220, ''], ['hayat', 'الأكل واللباس والزينة', 75, '']] },
+  { id: 'awla', t: 'من باب أولى', s: 'الآية منعت الصغير، فالكبير ممنوع من باب أولى', art: 17, hue: 75, unit: 'موضوع',
+    groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['awla', 'المسكوت عنه أولى', 75, 'إذا مُنع الأصغر، فالأكبر'], ['musawi', 'المسكوت عنه مثله', 175, 'نفس المعنى، نفس الحكم'], ['qayd', 'الوجه الآخر', 330, 'قيد في الآية، ما يعني إن غيره حلال']] },
   { id: 'manahij', t: 'مناهج المفسرين', s: 'الطبري وابن كثير والسعدي: مين تقرأ له؟', art: 68, hue: 15, unit: 'موضوع',
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['kutub', 'كتاب كتاب', 15, ''], ['kayf', 'كيف تختار', 140, '']] },
 ].map(x => ({ ...x, ulum: true }));
 
+// English edition: من باب أولى keeps its labels here (the other sciences get theirs from i18n/en/data-ui3.json). They
+// are read when the section is built, since build.mjs sets QISAS_LANG after this file is loaded. The section stays out
+// of the English edition until its content is translated (content-en/extra/awla.json, see arOnly in extra.mjs).
+const ULUM_EN = {
+  awla: { t: 'All the More So', s: 'The ayah forbids the small thing, so the bigger one is forbidden all the more', unit: 'topic',
+    groups: [['mafhum', 'Get the Idea', 200, 'Start here'], ['awla', 'The Unsaid, All the More', 75, 'If the lesser is forbidden, so is the greater'],
+      ['musawi', 'The Unsaid, Just the Same', 175, 'Same meaning, same ruling'], ['qayd', 'The Other Side', 330, 'A limit in the ayah does not make the rest allowed']] },
+};
+for (const x of ULUM) {
+  const en = ULUM_EN[x.id]; if (!en) continue;
+  x.arOnly = true;
+  for (const k of Object.keys(en)) { const ar = x[k]; Object.defineProperty(x, k, { enumerable: true, get: () => process.env.QISAS_LANG === 'en' ? en[k] : ar }); }
+}
+
 // Fields each section ships besides the common ones.
 export const KEEP3 = {
   asbab: ['scene'], nuzul: ['yr', 'when'], naskh: ['steps'], mutashabih: ['da', 'db', 'ask'], muhkam: ['pair'], jam: ['when'],
-  rasm: ['rasm'], qiraat: ['qr'], waqf: ['cut'], ahkam: ['do'], wujuh: ['w', 'faces'], fadail: ['ss'], manahij: ['book', 'died', 'kind'],
+  rasm: ['rasm'], qiraat: ['qr'], waqf: ['cut'], ahkam: ['do'], awla: ['do', 'scale'], wujuh: ['w', 'faces'], fadail: ['ss'], manahij: ['book', 'died', 'kind'],
 };
 
 // The 29 surahs that open with separate letters, and the letters (a fixed fact of the mushaf).
@@ -73,6 +89,11 @@ export function checkUlum(id, e, q, err) {
     x.cut = { ...c, stops: e.cut.stops.map(st => ({ at: st.at, ok: !!st.ok, m: st.m })) };
   }
   if (e.faces) x.faces = e.faces.map((f, k) => ({ ...piece(f, `faces[${k}]`), m: f.m, d: f.d, src: f.s && { b: f.s.b, q: f.s.q } }));
+  if (id === 'awla') {
+    const sc = e.scale;
+    if (!sc || !sc.from || !sc.to || !['awla', 'musawi', 'qayd'].includes(sc.k)) err(`${e.id}: needs scale {from, to, k}`);
+    if ((sc.k === 'qayd') !== (e.group === 'qayd') || (sc.k === 'musawi') !== (e.group === 'musawi')) err(`${e.id}: scale kind does not match its group`);
+  }
   if (id === 'mutashabih') {
     if (!e.verses || e.verses.length !== 2) err(`${e.id}: needs two verses`);
     if (!String(e.verses[0].quote).includes(e.da) || !String(e.verses[1].quote).includes(e.db)) err(`${e.id}: da/db must be inside the two quotes`);

@@ -118,7 +118,7 @@ Picture a man standing on the line between two houses. One foot here and one foo
 
 Swearing became their shield. Every time they're exposed, they raise the shield: By Allah, we never said it! By Allah, we're with you!
 
-Do you remember Al-Munafiqun (The Hypocrites)? There's almost the same ayah there: {{63:2|They have taken their oaths as a cover, so they averted [people] from the way of Allah}}. The same picture. The same people. And Ibn Kathir explains how their swearing became a way of turning people from the way of Allah: "Many of those who did not know the truth of their affair thought they were truthful, and were taken in by them."
+In Surah Al-Munafiqun (The Hypocrites) there's almost the same ayah: {{63:2|They have taken their oaths as a cover, so they averted [people] from the way of Allah}}. The same picture. The same people. And Ibn Kathir explains how their swearing became a way of turning people from the way of Allah: "Many of those who did not know the truth of their affair thought they were truthful, and were taken in by them."
 
 {{58:17|Never will their wealth or their children avail them against Allah at all. Those are the companions of the Fire; they will abide therein eternally}}
 
@@ -158,7 +158,7 @@ And al-Sa'di says something frightening: that "their disbelief, their hypocrisy 
 
 And what did Satan do to them? {{58:19|and made them forget the remembrance of Allah}}.
 
-Do you remember Al-Hashr? {{59:19|those who forgot Allah, so He made them forget themselves}}. Now you see where the chain begins. Satan makes you forget the remembrance of Allah. And then, when you forget Allah, you forget yourself. One link after another.
+In Surah Al-Hashr: {{59:19|those who forgot Allah, so He made them forget themselves}}. Now you see where the chain begins. Satan makes you forget the remembrance of Allah. And then, when you forget Allah, you forget yourself. One link after another.
 
 Al-Sa'di describes them: "those who lost their religion, their worldly life, themselves and their families."
 
@@ -178,7 +178,7 @@ This is the sentence the whole of Al-Hashr was proving. Remember? Al-Biqa'i said
 
 "Cannot be resisted" (*la yumana'*). The word again. Banu al-Nadir thought their fortresses were *mani'atuhum*, would "protect them" and hold Allah back. And Allah is saying: I am the One whom nothing can hold back.
 
-So, since we're reading in reverse order, we saw the proof before the promise. We saw in Al-Hashr how Allah overcame, and then we reached the ayah that says: {{58:21|Allah has written, "I will surely overcome, I and My messengers."}}
+So if you're reading with us in reverse order, from the end of the Qur'an, you saw the proof before the promise: Surah Al-Hashr tells how Allah overcame, and then we reached the ayah that says: {{58:21|Allah has written, "I will surely overcome, I and My messengers."}}
 
 ## The hardest test
 
@@ -242,7 +242,7 @@ Then Al-Mumtahanah. A letter hidden in a woman's hair, and Allah saw it.
 
 Then Al-Hashr. Fortresses torn down by the hands of their own people, a lamp put out in the house of a man from the Ansar, and a mountain splitting apart.
 
-And now Al-Mujadilah. An old woman in a corner of a house, complaining in a low voice. 'A'ishah was close by, and didn't hear. And Allah heard.
+And now Al-Mujadilah. An old woman complaining in a low voice, and 'A'ishah in a corner of the house not hearing all of her words. And Allah heard.
 
 At every stop, the same truth: {{58:1|Certainly has Allah heard}}.
 

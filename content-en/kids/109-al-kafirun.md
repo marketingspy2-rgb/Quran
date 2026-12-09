@@ -68,7 +68,7 @@ And notice: this verse looks like the second verse, but it isn't the same. Some 
 
 [[109:5]]
 
-This verse is exactly the same as the third verse! Easy to memorize, right? And it makes sure we know that their worship and my worship never come together.
+This verse is exactly the same as the third verse! Easy to memorize, right? And here it means: their worship and my worship never come together, not now and not later.
 
 ?? How many times does the surah say "not" or "nor"? || Four times: «I do not worship», «Nor are you» (it says «nor... you» twice), and «Nor will I be». So the answer is clear: there is no deal on worship.
 

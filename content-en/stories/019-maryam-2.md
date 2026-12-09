@@ -184,7 +184,7 @@ And then the sentence I told you to watch out for:
 
 About John, Allah said: {{19:15|And peace be upon him}}. And Jesus said it himself, about himself: {{19:33|And peace is on me}}.
 
-And notice: {{19:33|and the day I will die}}. Jesus will die. So he is not a god.
+And notice: {{19:33|and the day I will die}}. Jesus will die. So he is not a god. But he hasn't died yet: Allah raised him up to Himself, and he will descend at the end of time, and after that he will die like all human beings, and the Muslims will pray over him.
 
 ## The word of truth
 
@@ -244,5 +244,7 @@ In the next episode, you'll see a young man talking to his father. His father wo
 <summary>Sources</summary>
 
 - All quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- The descent of Jesus (peace be upon him) at the end of time: al-Bukhari (3448) and Muslim (155); his death and the Muslims praying over him: Abu Dawud (4324), graded sahih by al-Albani.
+
 
 </details>

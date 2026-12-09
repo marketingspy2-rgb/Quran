@@ -34,7 +34,7 @@ The surah is called Ash-Shams, and al-Muyassar, a concise modern tafsir (explana
 
 Allah made your soul know both roads. Ibn 'Abbas says: "He made clear to it good and evil." As for *fujur*, "wickedness," Ibn 'Uthaymeen says it is "what stands opposite *taqwa* (righteousness, God-consciousness)," meaning every act of disobedience. And Ibn 'Uthaymeen asks a clever question: why did He put wickedness before righteousness, when righteousness is better? He reports from the scholars: "out of regard for the endings of the ayahs," meaning so that the ends of the ayahs stay in harmony, all ending in *-ha*. And he says that righteousness is what agrees with your *fitrah*, the nature you were created with, while wickedness is something outside it.
 
-Think about it: every one of us, without anyone teaching us, feels that lying is wrong, and that injustice is ugly. Even if we do it. That is the inspiration.
+Think about it: every one of us, without anyone teaching us, feels that lying is wrong, and that injustice is ugly. Even if we do it. And this is one form of that inspiration: Allah made both paths known to you.
 
 So, seven oaths. About what? The answer is just two sentences:
 

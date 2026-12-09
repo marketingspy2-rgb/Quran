@@ -38,7 +38,7 @@ And al-Sa'di says a sentence worth memorizing: "Because the true servant is the 
 
 And he goes on: "As for the one who follows the law when it agrees with his desire and throws it away when it goes against it, and puts desire ahead of the law, he is not truly a servant."
 
-Remember Al-Furqan (The Criterion)? {{25:43|Have you seen the one who takes as his god his own desire}}. The same sickness. If the religion agrees with your desire, you hold on to it. And if it goes against it, you leave it. In other words, desire is the one in charge.
+In Surah Al-Furqan (The Criterion): {{25:43|Have you seen the one who takes as his god his own desire}}. The same sickness. If the religion agrees with your desire, you hold on to it. And if it goes against it, you leave it. In other words, desire is the one in charge.
 
 And this is a test for you. There are rulings in the religion you love, and rulings that weigh on you. What do you do with the heavy ones?
 
@@ -116,7 +116,7 @@ And He will replace their fear with security.
 
 And what happened? Al-Sa'di says of this promise that "its fulfillment and what it foretold were witnessed." And he says: "So He gave them power over lands and people, the east and west of the earth were opened up, and complete security and complete establishment came about."
 
-And the stories you read in the earlier parts of the Qur'an? Remember Al-Qasas (The Stories)? {{28:5|And We wanted to confer favor upon those who were oppressed in the land}}. The Children of Israel were oppressed, and Allah established them. And the same promise is here for the Muslims: {{24:55|just as He granted it to those before them}}.
+And the stories you read in the earlier parts of the Qur'an? In Surah Al-Qasas (The Stories): {{28:5|And We wanted to confer favor upon those who were oppressed in the land}}. The Children of Israel were oppressed, and Allah established them. And the same promise is here for the Muslims: {{24:55|just as He granted it to those before them}}.
 
 ## The condition
 

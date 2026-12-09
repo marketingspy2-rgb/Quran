@@ -56,7 +56,7 @@ You think I want money? What Allah has given me is better than everything you ha
 
 Al-Sa'di explains: "It means nothing to me, and I do not rejoice in it; Allah has made me free of need of it."
 
-And notice: {{27:36|Rather, it is you who rejoice in your gift}}. Remember Qarun? {{28:76|Do not exult. Indeed, Allah does not like the exultant}}. Here is the same joy in wealth. Solomon didn't rejoice in it. They're the ones who rejoice.
+And notice: {{27:36|Rather, it is you who rejoice in your gift}}. In Surah Qarun: {{28:76|Do not exult. Indeed, Allah does not like the exultant}}. Here is the same joy in wealth. Solomon didn't rejoice in it. They're the ones who rejoice.
 
 {{27:37|Return to them, for we will surely come to them with soldiers that they will be powerless to encounter}}.
 
@@ -72,7 +72,7 @@ Solomon knew they would come. So he said: {{27:38|O assembly [of jinn], which of
 
 {{27:39|A powerful one from among the jinn said, "I will bring it to you before you rise from your place, and indeed, I am for this [task] strong and trustworthy}}. (The Arabic word here is *'ifrit*, a mighty, rebellious jinn.)
 
-Remember in Al-Qasas (The Stories)? {{28:26|Indeed, the best one you can hire is the strong and the trustworthy}}. Here the *'ifrit* says the same two things about himself: strong and trustworthy.
+In Surah Al-Qasas (The Stories): {{28:26|Indeed, the best one you can hire is the strong and the trustworthy}}. Here the *'ifrit* says the same two things about himself: strong and trustworthy.
 
 And al-Sa'di works out the distance: "It seems that Solomon at that time was in the Levant (al-Sham), so between him and Sheba would be about four months' journey."
 
@@ -84,7 +84,7 @@ Before you can blink!
 
 Who was this person? Al-Sa'di reports: "The scholars of tafsir said: he was a learned, righteous man in Solomon's court, called Asaf ibn Barkhiya," and that he knew Allah's greatest name, and called on Allah by it, and the throne appeared. Then al-Sa'di says: "And Allah knows best whether this is what is meant, or whether he had knowledge from the Scripture by which he was able to bring what is far and achieve what is hard?!"
 
-(naming the one who had knowledge from the Scripture as "Asaf ibn Barkhiya" is a reported saying, most likely from the Isra'iliyyat (reports taken from the People of the Book), and al-Sa'di himself held back on it.)
+And the name didn't come in the Qur'an or in an authentic hadith; what matters is that he was a man who had knowledge from the Scripture.
 
 And notice something important: the *'ifrit* had strength. And this person had "knowledge." And knowledge got there before strength.
 

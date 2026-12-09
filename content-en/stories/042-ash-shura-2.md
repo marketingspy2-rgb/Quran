@@ -24,7 +24,7 @@ Allah sees how sincere your repentance is. Not just your words.
 
 {{42:27|And if Allah had extended [excessively] provision for His servants, they would have committed tyranny throughout the earth. But He sends [it] down in an amount which He wills. Indeed He is, of His servants, Acquainted and Seeing}}
 
-Remember Az-Zukhruf (The Gold Adornments)? Were it not for the trial it would cause, Allah would have given the disbelievers houses of silver.
+Surah Az-Zukhruf (The Gold Adornments) says that were it not for the trial it would cause, Allah would have given the disbelievers houses of silver.
 
 And here is the same idea, but for everyone: if Allah had extended provision to all people, {{42:27|they would have committed tyranny throughout the earth}}.
 
@@ -188,7 +188,7 @@ Al-Sa'di says: "They look at the Fire stealthily and sidelong, out of awe and fe
 
 You know when you're afraid of something and can't look at it directly, so you look at it out of the corner of your eye? That's it.
 
-And remember Al-Jathiyah (The Kneeling)? {{45:28|And you will see every nation kneeling [from fear]}}. And here: {{42:45|And you will see them being exposed to the Fire, humbled from humiliation}}.
+And in Surah Al-Jathiyah (The Kneeling): {{45:28|And you will see every nation kneeling [from fear]}}. And here: {{42:45|And you will see them being exposed to the Fire, humbled from humiliation}}.
 
 ## Respond
 
@@ -216,7 +216,7 @@ And in the first two the word is *yahabu*, "He gives": it means to give as a gif
 
 And notice something about the order: the ayah began with females: {{42:49|He gives to whom He wills female [children]}}. Before males.
 
-Remember Az-Zukhruf? When one of the idol-worshippers was given the news of a daughter, {{43:17|his face becomes dark}}. And now the Qur'an starts with daughters, and calls them a "gift."
+In Surah Az-Zukhruf, when one of the idol-worshippers was given the news of a daughter, {{43:17|his face becomes dark}}. And now the Qur'an starts with daughters, and says of them: {{42:49|He gives}}. In other words, a gift from Allah.
 
 ## How does Allah speak to human beings?
 

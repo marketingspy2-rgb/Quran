@@ -64,7 +64,7 @@ Wise and Knowing. And this is exactly the aim of the surah that al-Biqa'i spoke 
 
 {{27:9|O Moses, indeed it is I - Allah, the Exalted in Might, the Wise}}
 
-And here is a story you know. We saw it in Al-Qasas.
+And here is a well-known story, which Surah Al-Qasas tells in detail.
 
 Moses (Musa) is on the road, on a cold night, and he has lost his way. And he sees a fire.
 
@@ -106,7 +106,7 @@ In other words, even someone who did wrong, if he comes back and replaces the ba
 
 And al-Sa'di explains: "So let no one despair of His mercy and His forgiveness; for He forgives all sins, and He is more merciful to His servants than a mother to her child."
 
-And do you remember Moses in Al-Qasas? He struck the Copt (one of Pharaoh's Egyptian people), and said: {{28:16|My Lord, indeed I have wronged myself, so forgive me}}. And it's as if the ayah here touches on this gently.
+In Surah Al-Qasas, Moses struck the Copt (one of Pharaoh's Egyptian people), and said: {{28:16|My Lord, indeed I have wronged myself, so forgive me}}. And it's as if the ayah here touches on this gently.
 
 ## Nine signs
 
@@ -150,7 +150,7 @@ Both of them have certainty! But the difference is huge. The believer's certaint
 
 Do you remember how al-Sa'di described certainty: "complete knowledge that reaches the heart and calls to action"? Pharaoh had the knowledge, but it didn't call him to action. So it did him no good.
 
-And do you remember in Al-Qasas? {{28:4|Indeed, Pharaoh exalted himself in the land}}. And {{28:83|That home of the Hereafter We assign to those who do not desire exaltedness upon the earth}}. Here it's the same word: {{27:14|out of injustice and haughtiness}}.
+And in Surah Al-Qasas: {{28:4|Indeed, Pharaoh exalted himself in the land}}. And {{28:83|That home of the Hereafter We assign to those who do not desire exaltedness upon the earth}}. Here it's the same word: {{27:14|out of injustice and haughtiness}}.
 
 {{27:14|So see how was the end of the corrupters}}.
 

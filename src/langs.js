@@ -34,5 +34,5 @@
     a.innerHTML = globe + `<span>${esc(cur.name)}</span>`;
   });
   document.addEventListener('click', e => { const a = e.target.closest('.lang-sw'); if (a) { e.preventDefault(); e.stopImmediatePropagation(); open(); } }, true);
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dress); else dress();
+  if (document.readyState === 'complete') dress(); else document.addEventListener('DOMContentLoaded', dress); // deferred script: after the whole of it
 })();

@@ -72,7 +72,7 @@ But pay attention. {{7:143|You will not see Me}} means in this world. Al-Sa'di s
 
 Created beings in this world can't bear it. But in Paradise, Allah will bring them into being "in a complete creation with which they are able to see Allah the Exalted."
 
-And do you remember Surah Yunus? {{10:26|For them who have done good is the best [reward] and extra}}. And the "extra" is looking at the Face of Allah.
+And in Surah Yunus: {{10:26|For them who have done good is the best [reward] and extra}}. And the "extra" is looking at the Face of Allah.
 
 {{7:143|And when he awoke, he said, "Exalted are You! I have repented to You, and I am the first of the believers}}.
 
@@ -110,7 +110,7 @@ Meanwhile Moses is away. Forty nights.
 
 Gold. They shaped it into a calf. And it made a sound.
 
-Al-Sa'di explains: "The Samiri fashioned it." Do you remember Surah Ta-Ha? The full story is there.
+Al-Sa'di explains: "The Samiri fashioned it." The full story is in Surah Ta-Ha.
 
 {{7:148|Did they not see that it could neither speak to them nor guide them to a way}}.
 

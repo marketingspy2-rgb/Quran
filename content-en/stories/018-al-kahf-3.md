@@ -56,7 +56,7 @@ The meaning: I don't think there's going to be a Resurrection. And even if there
 
 And al-Sa'di asks: "What necessary link is there between being given in this world and being given in the Hereafter, that in his ignorance he thinks that whoever is given in this world will be given in the Hereafter?!"
 
-Remember in Surah Maryam? The disbelievers said: {{19:73|Which of [our] two parties is best in position and best in association}}. The same logic here. And al-Sa'di said there: "Using the good of this world as evidence for the good of the Hereafter is one of the most corrupt of arguments."
+In Surah Maryam, the disbelievers said: {{19:73|Which of [our] two parties is best in position and best in association}}. The same logic here. And al-Sa'di said there: "Using the good of this world as evidence for the good of the Hereafter is one of the most corrupt of arguments."
 
 ## Have you disbelieved in He who created you?
 
@@ -96,7 +96,7 @@ And al-Sa'di notes that when the servant "is pleased by something of his wealth 
 
 And he says that this keeps him thankful to Allah, and makes him "a cause of his blessing remaining with him."
 
-Remember the last episode? {{18:24|Except [when adding], "If Allah wills}}. Before you do something, say *in sha' Allah*, "if Allah wills." And after it's done, say *ma sha' Allah*, "what Allah willed." The matter is in Allah's hand both times.
+Remember the last episode? {{18:24|Except [when adding], "If Allah wills}}. Before you do something, say *in sha' Allah*, "if Allah wills." And when you see a blessing you have and it pleases you, say *ma sha' Allah, la quwwata illa billah*, "what Allah willed; there is no power except in Allah." The matter is in Allah's hand both times.
 
 {{18:40|It may be that my Lord will give me [something] better than your garden and will send upon it a calamity from the sky, and it will become a smooth, dusty ground}}.
 

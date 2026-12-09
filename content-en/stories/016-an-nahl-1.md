@@ -26,7 +26,7 @@ And al-Sa'di says: "For it is coming, and whatever is coming is near."
 
 And the disbelievers used to say to the Prophet ﷺ mockingly: if there's a punishment, bring it now. So the ayah replies: don't be impatient. It's coming. It's only a matter of time.
 
-And remember in Al-Isra': {{17:11|and man is ever hasty}}? The same nature. Man wants everything now, even the thing that harms him.
+And in Surah Al-Isra': {{17:11|and man is ever hasty}}. The same nature. Man wants everything now, even the thing that harms him.
 
 ## The whole message in one sentence
 
@@ -100,7 +100,7 @@ And al-Sa'di, who lived about a hundred years ago, understood from it: "of what 
 
 In other words, the car, the plane and the train. All of them fall under {{16:8|And He creates that which you do not know}}. Even if a human being assembled them, Allah is the One who created the iron, the fuel, and the mind that designed them.
 
-So next time you get into your car, remember: this is one of the blessings the Qur'an pointed to fourteen centuries ago.
+So next time you get into your car, remember: this is included in the blessings the Qur'an mentioned in one comprehensive word fourteen centuries ago, as al-Sa'di and al-Shinqiti understood it. And the ayah is broader than vehicles: everything Allah creates that we don't know is included in it.
 
 ## The other road
 
@@ -226,5 +226,7 @@ In the next episode, the disbelievers say about the Qur'an: {{16:24|Legends of t
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - The surah's purpose and the matter of the bee: al-Biqa'i, Nazm al-Durar.
 - Using the past tense in *ata* for a certain future: Tafsir Ibn Kathir.
+- Modern vehicles being included in "and He creates that which you do not know": al-Shinqiti, Adwa' al-Bayan.
+
 
 </details>

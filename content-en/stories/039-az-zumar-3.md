@@ -32,13 +32,13 @@ And now tie it to our thread. The open door. Every night you go to sleep, you do
 
 Imagine it. When Allah alone is mentioned, they recoil. When their gods are mentioned, they light up with joy.
 
-Remember Ghafir? {{40:12|when Allah was called upon alone, you disbelieved}}. The same word: "alone." The problem is always with "alone."
+In Surah Ghafir: {{40:12|when Allah was called upon alone, you disbelieved}}. The same word: "alone." The problem is always with "alone."
 
 {{39:46|Say, "O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ}}
 
 Here the ayah (verse) teaches the Prophet ﷺ a supplication. After he has seen how they recoil from *tawhid*, from worshipping Allah alone, his Lord tells him: call on Me alone, and leave the judgement to Me. And the Prophet ﷺ used to open his night prayer with a supplication containing these same words: "{{39:46|Creator of the heavens and the earth, Knower of the unseen and the witnessed, You will judge between your servants concerning that over which they used to differ}}." (Reported by Muslim.)
 
-And Ibn Kathir mentions that Abu Bakr asked the Prophet ﷺ for a supplication to say in the morning and the evening, and he taught him: "{{39:46|O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed}}, there is no deity but You, Lord of everything and its Sovereign. I seek refuge in You from the evil of my own self, and from the evil of Satan and his *shirk* (his call to associate partners with Allah)." (Reported by al-Tirmidhi, who said: *hasan gharib* from this route, meaning good, acceptable, but with a single narrator at some point along this chain, as Ibn Kathir mentions.)
+And Ibn Kathir mentions that Abu Bakr asked the Prophet ﷺ for a supplication to say in the morning and the evening, and he taught him: "{{39:46|O Allah, Creator of the heavens and the earth, Knower of the unseen and the witnessed}}, there is no deity but You, Lord of everything and its Sovereign. I seek refuge in You from the evil of my own self, and from the evil of Satan and his *shirk* (his call to associate partners with Allah)." (Reported by al-Tirmidhi, who said: *hasan gharib* from this route, meaning good, acceptable, but with a single narrator at some point along this chain, as Ibn Kathir mentions; and al-Albani graded it sahih.)
 
 {{39:47|And if those who did wrong had all that is in the earth entirely and the like of it with it, they would [attempt to] ransom themselves thereby from the worst of the punishment on the Day of Resurrection. And there will appear to them from Allah that which they had not taken into account}}
 
@@ -164,9 +164,9 @@ And the answer:
 
 {{39:59|But yes, there had come to you My verses}}. In other words, the chance did come to you. The words reached you. The door was open.
 
-And remember Ghafir? The people of the Fire said "Yes" (*bala*) when they were asked: {{40:50|Did there not come to you your messengers with clear proofs?}} And here Allah says "Yes" to them. The same word. The same truth.
+In Surah Ghafir, the people of the Fire said "Yes" (*bala*) when they were asked: {{40:50|Did there not come to you your messengers with clear proofs?}} And here Allah says "Yes" to them. The same word. The same truth.
 
-And notice the striking order. First {{39:53|O My servants}} and {{39:53|do not despair}}. And right after it: {{39:56|Oh [how great is] my regret}}. The open door, and straight after it, the picture of the closed door. So that you understand: the door is open now, but not forever.
+And notice the striking order. First {{39:53|O My servants}} and {{39:53|do not despair}}. And a few verses later: {{39:56|Oh [how great is] my regret}}. The open door, and shortly after it, the picture of the closed door. So that you understand: the door is open now, but not forever.
 
 ## Faces
 

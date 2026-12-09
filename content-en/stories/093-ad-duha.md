@@ -111,8 +111,9 @@ And you: think of one blessing that came to you when you needed it. Who needs it
 - The meaning of *duha* and *saja*, the story of his being orphaned and Abu Talib's care of him, the explanation of "do not oppress," linking the three blessings to the three commands, and the first meaning of "the Hereafter" (the home of the Hereafter): Ibn Kathir.
 - "He has not hated you since He loved you," the meanings of *dall* ("lost") and *'a'il* ("poor"), the second meaning of "the Hereafter," "the petitioner" covering someone asking for money and someone asking for knowledge, and speaking about the blessing: al-Sa'di.
 - "You did not know what is the Book or [what is] faith": Surah Ash-Shura 52. The hadith "Richness is not having a great deal of goods": al-Bukhari and Muslim.
-- Explaining the favor as prophethood and the Qur'an: reported from Mujahid in al-Tabari. Needs checking against the source.
-- Need documenting: the dropped "you" in *qala* and in *awa, hada, aghna*; the reflection "the night is part of the day"; and the example "you don't even want to say to them 'I don't hate you'."
+- Explaining the favor as prophethood: from Mujahid in al-Tabari (93:11), in the wording "as prophethood."
+- The dropped "you" in *qala*, so that the Prophet ﷺ is not faced with any mention of hatred, even a denied one: al-Alusi, Ruh al-Ma'ani (93:3), and Abu al-Su'ud mentions its meaning. Dropping it in *awa, hada, aghna*: Ibn 'Ashur and al-Alusi (because the meaning is clear, and to keep the verse endings in rhyme), and al-Alusi mentions, as "it has been said," that it points to how wide the giving is.
+- The reflection "the night is part of the day" and the example "you don't even want to say to them 'I don't hate you'": the author's own way of bringing the meaning close.
 - The bridge from Ash-Sharh, "came down after Surah Ad-Duha, by agreement": Ibn 'Ashur. The link to Surah Al-Layl, "always in the eye of approval": al-Biqa'i, Nazm al-Durar. (Both added to tie the story to the reading order.)
 
 </details>

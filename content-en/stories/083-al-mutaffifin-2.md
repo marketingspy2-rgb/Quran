@@ -52,7 +52,7 @@ You may have seen this yourself. Someone prays in a public place, or refuses som
 
 *Fakihin*, "jesting": al-Sa'di says, "pleased and delighted, and this is the very worst of self-delusion." They go back home in high spirits, laughing at what happened.
 
-And stop here. Remember Al-Inshiqaq (The Splitting Open)? {{84:13|Indeed, he had [once] been among his people in happiness}}. The same picture: he went back to his family happy, and forgot that there is a meeting.
+And stop here. In Al-Inshiqaq (The Splitting Open), the very next surah, the same picture is drawn of the one given his record behind his back: {{84:13|Indeed, he had [once] been among his people in happiness}}. In other words, he went back to his family happy, and forgot that there is a meeting.
 
 {{83:32-33|And when they saw them, they would say, "Indeed, those are truly lost. But they had not been sent as guardians over them}}.
 
@@ -74,7 +74,7 @@ Now answer the question we started with. The man who gives short measure thought
 
 The surah is called Al-Mutaffifin (Those Who Give Short Measure), and al-Muyassar, a concise modern tafsir (explanation of the Qur'an), says: "because it opens with the threat against those who give short measure, who cut down on measures, weights and rights." Ibn 'Ashur says the scholars differed over whether it is Makkan or Madinan. And he says: "It is either the last thing revealed in Makkah or the first thing revealed in Madinah." And Ibn Kathir reports from Ibn 'Abbas that when the Prophet ﷺ came to the people of Madinah, "they were among the worst of people in measuring, so Allah sent down {{83:1|Woe to those who give less [than due]}}, and after that they measured well."
 
-Now look at the beginning of the surah and its end. It began with {{83:1|Woe to those who give less [than due]}}, people who cut down what others are owed. And it ended with {{83:36|Have the disbelievers [not] been rewarded}}. In other words, the little scale they cheated with in this world turned into a great scale on which they themselves were weighed. And between the two, two records: one down in the narrowness below, and one in the wide space above.
+Now look at the beginning of the surah and its end. It began with {{83:1|Woe to those who give less [than due]}}, people who cut down what others are owed. And it ended with {{83:36|Have the disbelievers [not] been rewarded}}. In other words, the rule is one from beginning to end: the recompense is of the same kind as the deed. Whoever cheats with the little scale in this world, a great Scale awaits him on the Day of Resurrection. And between the two, two records: one down in the narrowness below, and one in the wide space above.
 
 The surah we'll read after this one is Al-Infitar (The Breaking Apart). Al-Biqa'i says that Al-Mutaffifin came as "an explanation of the end of Al-Infitar: that the servants must be brought to account." In other words, here you saw where the record is kept. And there you'll learn who writes it, and they are with you right now, at this very moment.
 

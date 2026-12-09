@@ -18,7 +18,7 @@ And the story that makes this surah special: Ibn Kathir mentioned a hadith in al
 
 Imagine. The Prophet ﷺ recites it, and everyone around him prostrates. Even the polytheists. Except one man, who took some dust and put it to his forehead. He couldn't bring himself to prostrate, but he couldn't resist completely either. (And in the same narration in al-Bukhari, Ibn Mas'ud named him: Umayyah ibn Khalaf, and said: "Afterwards I saw him killed as a disbeliever.")
 
-And do you remember At-Tur (The Mount), the surah we'll go back to after this one? Its last ayah (verse) is: {{52:49|And in a part of the night exalt Him and after [the setting of] the stars}}. In other words, the time when the stars are leaving. And An-Najm began with {{53:1|By the star when it descends}}. The same sight. At-Tur ended with it, and An-Najm began with it.
+Surah At-Tur (The Mount), just before it in the mushaf, ends with this ayah (verse): {{52:49|And in a part of the night exalt Him and after [the setting of] the stars}}. In other words, the time when the stars are leaving. And An-Najm began with {{53:1|By the star when it descends}}. The same sight. At-Tur ended with it, and An-Najm began with it.
 
 ## Why swear by the star?
 
@@ -132,7 +132,7 @@ In short: the correct view according to al-Sa'di is that the ayahs here are abou
 
 Why is it called *al-Muntaha*, "the Utmost Boundary," literally "the place where things end"? Al-Sa'di says: "Because whatever ascends from the earth ends at it, and whatever comes down from Allah of revelation and other things comes down to it; or because the knowledge of created beings ends at it."
 
-In other words, it is the limit. The furthest point that the knowledge of created beings reaches.
+In other words, one of its meanings is that it is the limit: the furthest point that the knowledge of created beings reaches.
 
 And {{53:15|Near it is the Garden of Refuge}}. Paradise is beside the Lote Tree. And al-Sa'di says: "And this is proof that Paradise is in the highest of places, above the seventh heaven."
 
@@ -160,7 +160,7 @@ And Ibn Kathir reported from Ibn 'Abbas: "It did not go right or left, {{53:17|n
 
 And al-Sa'di mentions: "And this is the perfection of good manners from him, may Allah's blessings and peace be upon him." And he explains that going wrong happens in four ways: not doing what was asked of you, falling short in it, adding to it, or veering away from it to the right and the left. "And all of these things are absent from him ﷺ."
 
-And do you remember Surah Ar-Rahman (The Most Merciful)? {{55:8|That you not transgress within the balance}}. And here: {{53:17|nor did it transgress}}. Sight itself has a balance. And the Prophet ﷺ did not transgress in it.
+And in Surah Ar-Rahman (The Most Merciful): {{55:8|That you not transgress within the balance}}. And here: {{53:17|nor did it transgress}}. Sight itself has a balance. And the Prophet ﷺ did not transgress in it.
 
 And Ibn Kathir mentioned a beautiful line of poetry:
 
@@ -234,7 +234,7 @@ Think about it. Someone could have degrees, and a lot of knowledge about this wo
 
 And al-Sa'di says that the believers' "knowledge is the best and most exalted of knowledge, and it is the knowledge taken from the Book of Allah and the Sunnah of His Messenger."
 
-And do you remember {{53:14|the Lote Tree of the Utmost Boundary}}? The one that is the furthest limit of the knowledge of created beings. The Prophet ﷺ reached it. And for these people, {{53:30|their sum of knowledge}} is this world. Look at the difference between the two ceilings.
+And do you remember {{53:14|the Lote Tree of the Utmost Boundary}}? One of the meanings of its name, as al-Sa'di says, is that the knowledge of created beings ends at it. The Prophet ﷺ reached it. And for these people, {{53:30|their sum of knowledge}} is this world. Look at the difference between the two ceilings.
 
 ## Those who do good, and the slight sins
 

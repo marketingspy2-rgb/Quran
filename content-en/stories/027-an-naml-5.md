@@ -66,7 +66,7 @@ And the ayah (verse) asks: who answers at that moment? Who removes the evil?
 
 And al-Sa'di says something important: even the polytheists know the answer. "That is why, when harm touched them, they would call on Allah, sincere to Him in religion; because they knew that He alone has the power to repel it and remove it."
 
-And remember in Al-'Ankabut (The Spider)? {{29:65|And when they board a ship, they supplicate Allah, sincere to Him in religion}}. And in Luqman: {{31:32|And when waves come over them like canopies, they supplicate Allah, sincere to Him in religion}}. And in Ar-Rum (The Romans): {{30:33|And when adversity touches the people, they call upon their Lord, turning in repentance to Him}}. The same idea. In hardship, everyone knows who Allah is.
+And in Surah Al-'Ankabut (The Spider): {{29:65|And when they board a ship, they supplicate Allah, sincere to Him in religion}}. And in Luqman: {{31:32|And when waves come over them like canopies, they supplicate Allah, sincere to Him in religion}}. And in Ar-Rum (The Romans): {{30:33|And when adversity touches the people, they call upon their Lord, turning in repentance to Him}}. The same idea. In hardship, everyone knows who Allah is.
 
 {{27:62|Is there a deity with Allah? Little do you remember}}.
 
@@ -110,7 +110,7 @@ And notice how the questions move step by step: from the far-off heavens and ear
 
 Al-Sa'di says that these unseen matters are ones "whose knowledge Allah has kept to Himself, so neither an angel brought near nor a prophet sent knows them."
 
-And remember in Luqman? The five keys of the unseen: {{31:34|Indeed, Allah [alone] has knowledge of the Hour}}. The same thing here.
+In Surah Luqman there are the five keys of the unseen: {{31:34|Indeed, Allah [alone] has knowledge of the Hour}}. The same thing here.
 
 Then comes a precise description of the state of those who deny the Hereafter, stage by stage: {{27:66|Rather, their knowledge is arrested concerning the Hereafter. Rather, they are in doubt about it. Rather, they are, concerning it, blind}}.
 
@@ -174,7 +174,7 @@ If you're in the right, put your trust in Allah. Because whoever is in the right
 
 {{27:80|Indeed, you will not make the dead hear, nor will you make the deaf hear the call when they have turned their backs retreating}}.
 
-And remember in Ar-Rum? Almost the same ayah. And remember in Al-Qasas (The Stories)? {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di himself links this ayah here to the ayah in Al-Qasas.
+In Surah Ar-Rum there is almost the same ayah. And in Surah Al-Qasas (The Stories): {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. And al-Sa'di himself links this ayah here to the ayah in Al-Qasas.
 
 ## The creature
 
@@ -238,7 +238,7 @@ Remember Bilqis (the Queen of Sheba) and her throne? And Pharaoh and his soldier
 
 And al-Sa'di explains it as being on the Day of Resurrection: you see the mountains as firm, but they "have crumbled, then fade away and become scattered dust."
 
-(some modern writers take ayah 88 as referring to the movement of the earth in this world, while the context and most scholars of tafsir hold that it is about the Day of Resurrection, as al-Sa'di said.)
+And Ibn 'Ashur holds that it is about the movement of the earth in this world, but most scholars of tafsir hold that it is about the Day of Resurrection, and the context is with them.
 
 And remember the palace? Bilqis {{27:44|thought it was a body of water}}. And here: {{27:88|thinking them rigid}}. In both cases, what your eye sees isn't the whole truth.
 
@@ -254,7 +254,7 @@ All people are terrified. But these people are safe.
 
 And al-Sa'di explains: "Safe from the thing for whose sake creation is terrified, even if they feel terror along with them."
 
-And remember in Al-Qasas? {{28:84|Whoever comes [on the Day of Judgement] with a good deed will have better than it}}. And the same thing here, with something extra: safety from the terror.
+And in Surah Al-Qasas: {{28:84|Whoever comes [on the Day of Judgement] with a good deed will have better than it}}. And the same thing here, with something extra: safety from the terror.
 
 ## The Lord of this city
 
@@ -321,5 +321,7 @@ And you'll hear Moses, with the sea in front of him and Pharaoh behind him, and 
 
 - All quotes: al-Sa'di, Taysir al-Karim al-Rahman.
 - Al-Biqa'i's saying on the aim of the surah was given in the first episode.
+- Taking the ayah of the mountains as the movement of the earth: Ibn 'Ashur, al-Tahrir wa al-Tanwir (and he reports that the majority hold it is about the day the Horn is blown).
+
 
 </details>

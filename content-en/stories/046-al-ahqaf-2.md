@@ -190,7 +190,7 @@ The difference isn't in the hearing. Both of them hear. The difference is in the
 
 {{46:33|Do they not see that Allah, who created the heavens and earth and did not fail in their creation, is able to give life to the dead? Yes. Indeed, He is over all things competent}}
 
-Remember Surah Qaf? {{50:38|and there touched Us no weariness}}. And here: {{46:33|and did not fail in their creation}}. The Arabic *lam ya'ya* means He did not tire or grow weary.
+In Surah Qaf: {{50:38|and there touched Us no weariness}}. And here: {{46:33|and did not fail in their creation}}. The Arabic *lam ya'ya* means He did not tire or grow weary.
 
 Exactly the same idea. Allah created the heavens and did not tire. So how could He be unable to bring you back?
 
@@ -202,7 +202,7 @@ This part began with Surah Qaf saying "Allah is able," and it ends with Al-Ahqaf
 
 {{46:34|Yes, by our Lord}}. Now they believe it. Al-Sa'di says: "For you have come to it and witnessed it with your own eyes."
 
-But the time has passed. Remember Surah Muhammad? {{47:18|Then what good to them, when it has come, will be their remembrance}}.
+But the time has passed. In Surah Muhammad: {{47:18|Then what good to them, when it has come, will be their remembrance}}.
 
 ## Be patient
 

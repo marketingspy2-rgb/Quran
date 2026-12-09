@@ -94,7 +94,7 @@ And "a conscious ear." What's the difference between an ear that hears and an ea
 
 There's an ear the sound goes into and comes out of. And there's an ear the sound goes into and stays. It turns into understanding, and the understanding turns into action.
 
-And remember Surah Al-Jinn? {{72:1|a group of the jinn listened}}, and al-Sa'di said there: "When {{46:29|they attended it, they said, "Listen quietly}}; and when they listened quietly, they understood its meanings and its truths reached their hearts." And here, "a conscious ear." The same lesson from another angle.
+In Surah Al-Jinn: {{72:1|a group of the jinn listened}}, and al-Sa'di says in explaining it: "When {{46:29|they attended it, they said, "Listen quietly}}; and when they listened quietly, they understood its meanings and its truths reached their hearts." And here, "a conscious ear." The same lesson from another angle.
 
 And now the surah moves you from the past to the future. From the stories that happened, to the Day that will happen. Al-Sa'di says that the mention of the punishments of this world "was an introduction to mentioning the recompense of the Hereafter."
 

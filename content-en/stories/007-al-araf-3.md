@@ -16,6 +16,8 @@ Al-Sa'di says: "He established Himself (*istawa*) in a manner that befits His ma
 
 We don't liken it to anything. And we don't deny it. We affirm it just as Allah said it, without asking how.
 
+That is: He rose above the Throne, in a way befitting His majesty. And when Imam Malik was asked: how did He rise? he said: "The rising (istiwa') is not unknown, the how of it is not comprehensible, believing in it is obligatory, and asking about it is an innovation." The meaning we know, and the how of it only Allah knows.
+
 {{7:54|He covers the night with the day, [another night] chasing it rapidly}}. Picture the night running after the day. Every day. And it never stops.
 
 {{7:54|Unquestionably, His is the creation and the command}}. The creating is His, and the commanding is His. He is the One who created, and He is the One who decides.
@@ -62,7 +64,7 @@ The same rain. It falls on good soil, and crops come up. And it falls on salty, 
 
 Al-Sa'di mentions: "And this is an example of hearts when revelation comes down upon them." The good heart accepts it. And the bad heart? "It is like rain that passes over salt flats, sand and rocks."
 
-And do you remember Surah Ar-Ra'd? The water and the foam. And the valleys each take according to their size. The same idea: the Qur'an is one, and hearts differ.
+And in Surah Ar-Ra'd there is the parable of the water and the foam. And the valleys each take according to their size. The same idea: the Qur'an is one, and hearts differ.
 
 Now the surah is going to tell you stories. And in every story you'll see: a good heart, a bad heart, and the same message.
 
@@ -108,7 +110,7 @@ Look at how calm he is. They told him: you're astray. And he didn't say: no, you
 
 {{7:64|But they denied him, so We saved him and those who were with him in the ship. And We drowned those who denied Our signs. Indeed, they were a blind people}}.
 
-And do you remember Surah Hud? There the story of Noah is told in full, with the ship, the flood and his son. Here it's short. Because here the surah wants to show you the whole picture: one prophet after another.
+And in Surah Hud the story of Noah is told in full, with the ship, the flood and his son. Here it's short. Because here the surah wants to show you the whole picture: one prophet after another.
 
 ## Hud: in foolishness
 
@@ -142,7 +144,7 @@ And how did he answer? {{7:67-68|O my people, there is not foolishness in me, bu
 
 That's a lesson for you. When someone insults you while you're giving them sincere advice, don't sink to their level. Say the truth, calmly.
 
-{{7:69|Then do you wonder that there has come to you a reminder from your Lord through a man from among you}}. And do you remember Surah Yunus? {{10:2|Have the people been amazed that We revealed [revelation] to a man from among them}}. The same amazement, in every age.
+{{7:69|Then do you wonder that there has come to you a reminder from your Lord through a man from among you}}. And in Surah Yunus: {{10:2|Have the people been amazed that We revealed [revelation] to a man from among them}}. The same amazement, in every age.
 
 {{7:69|And remember when He made you successors after the people of Noah and increased you in stature extensively}}.
 
@@ -244,5 +246,7 @@ In the next episode: Shu'ayb. And the scales. And {{7:96|And if only the people 
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
+- Imam Malik's words "The rising is not unknown, the how of it is not comprehensible...": Tafsir al-Baghawi (Al-A'raf 54).
+
 
 </details>

@@ -124,9 +124,9 @@ Stop here. How many times have you wished for something easy, and Allah gave you
 
 {{8:10|And Allah made it not but good tidings and so that your hearts would be assured thereby. And victory is not but from Allah. Indeed, Allah is Exalted in Might and Wise}}
 
-The night of the battle.
+The day of Badr, before the fighting.
 
-Ibn Kathir reports from 'Umar ibn al-Khattab (may Allah be pleased with him): the Prophet ﷺ looked at his Companions, "and they were three hundred and some," and he looked at the idol-worshippers, "and they were a thousand and more." And he faced the qiblah (the direction of prayer), stretched out his hands, and said:
+Ibn Kathir reports from 'Umar ibn al-Khattab (may Allah be pleased with him), and the hadith's origin is in Sahih Muslim: the Prophet ﷺ looked at his Companions, "and they were three hundred and some," and he looked at the idol-worshippers, "and they were a thousand and more." And he faced the qiblah (the direction of prayer), stretched out his hands, and said:
 
 "O Allah, fulfill for me what You promised me. O Allah, if this little band of the people of Islam is destroyed, You will never be worshipped on earth."
 

@@ -451,6 +451,8 @@ function sourcesPieces(x, B, P) {
   const blocks = [{ t: 'h', text: T.sources }];
   P.src.forEach(s => blocks.push({ t: 'li', text: s.length > 260 ? s.slice(0, 258).replace(/\s\S*$/, '') + '…' : s }));
   if (P.hasVerse) blocks.push({ t: 'li', text: T.verseSrc });
+  // doubts, rulings and the Names of Allah: the pictures carry the review status too, since they travel without the app
+  if (SENSITIVE.test(location.hash)) blocks.push({ t: 'li', text: STATUS.pic });
   return blocks;
 }
 
@@ -677,23 +679,52 @@ function linkButton() {
   };
   return b;
 }
+// Every content screen says, before the reading starts, that it is a draft no scholar has reviewed yet (a reader who
+// arrives from a shared link has not seen the method page), with the way to the method and sources.
+const STATUS = { t: 'مسودة: ما راجعها مختص شرعي بعد، والمصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };
+const STATUS_PIC = 'مسودة: ما راجعها مختص شرعي بعد.';
+const SENSITIVE = /^#(shubuhat|ahkam|asma|naskh)\b/;
+STATUS.pic = STATUS_PIC;
+const esc0 = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function status(P) {
+  const had = P.view.querySelector('.cr-status');
+  // a story's note belongs right above its first line: one put elsewhere while the story was still loading moves there
+  if (had && had.dataset.h === location.hash && (!P.slot || had.nextElementSibling === P.root)) return;
+  if (had) had.remove();
+  const s = document.createElement('p'); s.className = 'cr-status'; s.dataset.h = location.hash;
+  // content/site.json «reviewed»: { "<route without #>": { "by": "<reviewer>", "d": "<date>" } }, filled only after a
+  // scholar has reviewed that very screen (never a whole section from a sample)
+  // a key ending in «*» covers every screen under it (abdullah's own decision for a whole section, e.g. «tadabbur*»)
+  const RV = typeof SITE_DATA !== 'undefined' && SITE_DATA && SITE_DATA.reviewed || {}, h0 = location.hash.slice(1);
+  const rv = RV[h0] || Object.entries(RV).filter(([k]) => k.endsWith('*') && h0.startsWith(k.slice(0, -1))).map(([, v]) => v)[0];
+  if (rv && rv.by) s.classList.add('ok');
+  s.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>${rv && rv.by ? esc0(STATUS.ok(rv.by, rv.d || '')) : STATUS.t} <a href="#method">${STATUS.a}</a></span>`;
+  // a story: above its first line, under the cover; anything else: under the buttons below the title
+  if (P.slot) P.root.insertAdjacentElement('beforebegin', s);
+  else { const row = P.view.querySelector('.cr-row'); (row || P.title).insertAdjacentElement('afterend', s); }
+}
 function place() {
   const P = current();
   document.querySelectorAll('.cr-row').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
   document.querySelectorAll('.cr-btn').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
-  if (!P || P.view.querySelector('.cr-btn')) return;
+  document.querySelectorAll('.cr-status').forEach(b => { if (!P || !P.view.contains(b)) b.remove(); });
+  if (!P) return;
   // A story keeps its cover for reading and listening; its «احفظها صور» button waits at the end, beside «شارك القصة».
-  if (P.slot) return;
+  // (a row put on the cover while the story was still loading goes)
+  if (P.slot) { P.view.querySelectorAll('.cr-row').forEach(r => r.remove()); status(P); return; }
+  if (P.view.querySelector('.cr-btn')) { status(P); return; }
   const row = document.createElement('div'); row.className = 'cr-row';
   row.append(button(), linkButton());
   const after = P.sub && P.sub.previousElementSibling === P.title ? P.sub : P.title;
   after.insertAdjacentElement('afterend', row);
+  status(P);
 }
 let t = 0;
 const later = () => { clearTimeout(t); t = setTimeout(place, 160); };
-const mo = new MutationObserver(muts => { if (muts.some(m => !(host && host.contains(m.target)) && !(m.target.closest && m.target.closest('.cr-btn, .cr-row, .sh-sheet')) && ![...m.addedNodes].some(n => n.classList && (n.classList.contains('cr-btn') || n.classList.contains('cr-row'))))) later(); });
+const mo = new MutationObserver(muts => { if (muts.some(m => !(host && host.contains(m.target)) && !(m.target.closest && m.target.closest('.cr-btn, .cr-row, .cr-status, .sh-sheet')) && ![...m.addedNodes].some(n => n.classList && (n.classList.contains('cr-btn') || n.classList.contains('cr-row') || n.classList.contains('cr-status'))))) later(); });
 function start() { mo.observe(document.body, { childList: true, subtree: true }); addEventListener('hashchange', later); later(); }
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+// the app's script is deferred: it runs before DOMContentLoaded, and start() waits for the whole of it (app.js comes last)
+if (document.readyState === 'complete') start(); else document.addEventListener('DOMContentLoaded', start);
 
 return { init(o) { Object.assign(cfg, o || {}); if (o && o.toast) toast = o.toast; }, open, close, current, collect, place };
 })();

@@ -38,7 +38,7 @@ Imagine you love someone, and you see him heading for ruin, and he won't listen 
 
 And Allah tells him: don't destroy yourself. And al-Sa'di says: "So do not do it, and do not let your soul go out in sorrows over them; for guidance is in the hand of Allah."
 
-And do you remember Al-Qasas? {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. The same message.
+And in Surah Al-Qasas: {{28:56|Indeed, [O Muhammad], you do not guide whom you like}}. The same message.
 
 {{26:4|If We willed, We could send down to them from the sky a sign for which their necks would remain humbled}}.
 
@@ -90,7 +90,7 @@ In every story you'll see both: the might in the destruction of the deniers, and
 
 And al-Sa'di says why the story of Moses (Musa) is repeated in the Qur'an more than any other story: "The Creator, the Exalted, repeated the story of Moses and went over it again in the Qur'an as He did not with any other, because it contains great wisdom and lessons."
 
-And do you remember Al-Qasas and An-Naml? The story of Moses is in all three surahs one after another. But each surah focuses on one side of it. Al-Qasas on his childhood and his flight. An-Naml on the fire and the signs. And Ash-Shu'ara' on the confrontation with Pharaoh.
+The story of Moses comes in three surahs one after another: Ash-Shu'ara', An-Naml and Al-Qasas. But each surah focuses on one side of it. Al-Qasas on his childhood and his flight. An-Naml on the fire and the signs. And Ash-Shu'ara' on the confrontation with Pharaoh.
 
 {{26:10-11|And [mention] when your Lord called Moses, [saying], "Go to the wrongdoing people The people of Pharaoh. Will they not fear Allah}}.
 
@@ -136,7 +136,7 @@ You remind me that you raised me as a favor? Why was I raised in your house in t
 
 And al-Sa'di says: "When you picture it, it becomes clear that the truth is that you oppressed this virtuous people, tormented them and forced them into your labor."
 
-And do you remember Al-Qasas? Moses' mother cast him into the river out of fear of Pharaoh. So the favor Pharaoh is talking about came about because of his own oppression.
+Surah Al-Qasas tells how Moses' mother cast him into the river out of fear of Pharaoh. So the favor Pharaoh is talking about came about because of his own oppression.
 
 ## And what is the Lord of the worlds?
 
@@ -156,7 +156,7 @@ And do you remember Al-Qasas? Moses' mother cast him into the river out of fear 
 
 And al-Sa'di mentions: "And this was his denial of his Lord, out of injustice and haughtiness, while he was certain that what Moses called him to was true."
 
-Do you remember An-Naml? {{27:14|while their [inner] selves were convinced thereof, out of injustice and haughtiness}}. Exactly the same words.
+In Surah An-Naml: {{27:14|while their [inner] selves were convinced thereof, out of injustice and haughtiness}}. Exactly the same words.
 
 And Moses answered: {{26:24|The Lord of the heavens and earth and that between them, if you should be convinced}}.
 

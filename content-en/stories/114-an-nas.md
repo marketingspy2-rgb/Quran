@@ -6,9 +6,9 @@ A story about the voice that talks inside you.
 
 This is the last surah in the Qur'an. If you open the mushaf (the written copy of the Qur'an) and turn to the very last page, you'll find it there: six short ayahs (verses).
 
-And before we start, try counting the word *al-nas*, "mankind" or "the people," in it. You'll find it repeated five times, and that's why it was named Surah An-Nas (Mankind). So the Qur'an closes with a word that talks about you, and about all people.
+And before we start, try counting the word *al-nas*, "mankind" or "the people," in it. You'll find it repeated five times, and the surah itself is called Surah An-Nas (Mankind). So the Qur'an closes with a word that talks about you, and about all people.
 
-Let me tell you how it came down. There's a Companion of the Prophet named 'Uqbah ibn 'Amir, and he says that the Prophet ﷺ once said to him: "Have you not seen ayahs that were sent down tonight, the like of which has never been seen?" In other words: did you see the ayahs that came down tonight? There's nothing like them at all. And he named two surahs: Al-Falaq and An-Nas. Imagine the Prophet himself, happy, telling his companion: look what came down tonight. The two surahs came down one after the other, and they're called *al-mu'awwidhatayn*, "the two surahs of seeking refuge," and you'll understand why in a little while.
+Let me tell you how it came down. There's a Companion of the Prophet named 'Uqbah ibn 'Amir, and he says that the Prophet ﷺ once said to him: "Have you not seen ayahs that were sent down tonight, the like of which has never been seen?" In other words: did you see the ayahs that came down tonight? There's nothing like them at all. And he named two surahs: Al-Falaq and An-Nas. So both surahs came down in one night, and the Prophet was praising them: nothing like them had ever been sent down. They're called *al-mu'awwidhatayn*, "the two surahs of seeking refuge," and you'll understand why in a little while.
 
 The surah starts with the word {{114:1|Say}}. Allah is telling the Prophet: say these words. And this command is for you too. Allah didn't tell you "ask for protection with any words you like." He is the One who chose the words for you, and told you: say them like this.
 

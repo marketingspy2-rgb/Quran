@@ -32,7 +32,7 @@ Al-Sa'di says this objection "is still found among those who deny the messengers
 
 {{23:24|and if Allah had willed [to send a messenger], He would have sent down angels. We have not heard of this among our forefathers}}.
 
-Do you remember Al-Furqan (The Criterion)? {{25:21|Why were not angels sent down to us}}. The same demand, from the time of Noah to the time of Quraysh, the tribe that ruled Makkah.
+In Surah Al-Furqan (The Criterion): {{25:21|Why were not angels sent down to us}}. The same demand, from the time of Noah to the time of Quraysh, the tribe that ruled Makkah.
 
 {{23:25|He is not but a man possessed with madness, so wait concerning him for a time}}.
 
@@ -62,7 +62,7 @@ And Allah answered: {{23:27|So We inspired to him, "Construct the ship under Our
 
 Picture Noah building a ship on dry land. And the people laughing at him. But he knows that Allah sees him.
 
-Do you remember Ash-Shu'ara'? {{26:218|Who sees you when you arise}}. The same meaning.
+In Surah Ash-Shu'ara': {{26:218|Who sees you when you arise}}. The same meaning.
 
 {{23:27|and when Our command comes and the oven overflows}}. The *tannur*, "the oven," is the place where the fire is. Al-Sa'di says: "the earth gushed and burst out in springs, even the place of fire, which is normally kept far from water."
 
@@ -114,7 +114,7 @@ And al-Sa'di mentions that Allah answered it: {{11:48|O Noah, disembark in secur
 
 {{23:31|Then We produced after them a generation of others}}.
 
-Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." And Ibn Kathir says: "What is meant by them is 'Ad."
+Who were they? The ayah doesn't name them. Al-Sa'di says: "It appears that they were Thamud, the people of Salih (peace be upon him), because this story resembles their story." And Ibn Kathir mentions two views: it was said 'Ad, because they came after the people of Noah, and it was said Thamud, because the ayah mentions {{23:41|the shriek}}. And Allah knows best.
 
 And the same call: {{23:32|Worship Allah; you have no deity other than Him; then will you not fear Him}}.
 
@@ -124,7 +124,7 @@ And the same answer, but with something extra. Notice how the eminent ones are d
 
 And they said: {{23:33|This is not but a man like yourselves. He eats of that from which you eat and drinks of what you drink}}.
 
-Do you remember Al-Furqan? {{25:7|What is this messenger that eats food}}. The same objection.
+In Surah Al-Furqan: {{25:7|What is this messenger that eats food}}. The same objection.
 
 Then they denied the resurrection: {{23:35-36|Does he promise you that when you have died and become dust and bones that you will be brought forth [once more]? How far, how far, is that which you are promised}}.
 
@@ -164,6 +164,8 @@ And right now you are reading their stories.
 
 And here al-Sa'di mentions a fine idea. He says that long ago he read the words of a scholar, whose name he doesn't remember, saying that after Allah sent down the Torah to Moses, He lifted the punishment of total destruction from the nations. In other words, there were no longer whole peoples wiped out by a shriek or a flood. And al-Sa'di says that when he reflected on the ayahs here and in Al-Qasas (The Stories), "its reasoning became clear to me."
 
+And Ibn Kathir also mentions this view, in his tafsir of Surah Al-Qasas, reporting it from the Companion Abu Sa'id al-Khudri (may Allah be pleased with him), and he made an exception of the town whose people Allah turned into apes. And instead of total destruction, Allah legislated jihad.
+
 ## Moses and Aaron
 
 {{23:45|Then We sent Moses and his brother Aaron with Our signs and a clear authority}}
@@ -184,7 +186,7 @@ And they said: {{23:47|Should we believe two men like ourselves while their peop
 
 In other words: how can we follow two men from a people who are our slaves? Al-Sa'di says: "So how could we be followers after we were the ones followed?!"
 
-Do you remember Noah's people in Ash-Shu'ara'? {{26:111|Should we believe you while you are followed by the lowest [class of people]}}. The same arrogance.
+In Surah Ash-Shu'ara', Noah's people say: {{26:111|Should we believe you while you are followed by the lowest [class of people]}}. The same arrogance.
 
 And al-Sa'di gathers it all in a sentence you've heard before: "Their hearts resembled each other in disbelief, so their words and their deeds resembled each other."
 
@@ -224,7 +226,7 @@ Al-Sa'di says this ayah shows "that the messengers all agree on making good food
 
 The Arabic word here, *ummah*, literally means "nation" or "community"; Saheeh International renders it as "religion." "One nation." Al-Sa'di says: "Your community, O messengers, is one: agreed on one religion, and your Lord is one."
 
-Do you remember Ash-Shu'ara'? Five prophets: Noah, Hud, Salih, Lot (Lut) and Shu'ayb, all of them said to their peoples: {{26:106|Will you not fear Allah}}. Here you see why. Because they are one nation.
+In Surah Ash-Shu'ara' there are five prophets: Noah, Hud, Salih, Lot (Lut) and Shu'ayb, all of them said to their peoples: {{26:106|Will you not fear Allah}}. Here you see why. Because they are one nation.
 
 ## Each faction, in what it has, rejoicing
 
@@ -246,7 +248,7 @@ But what happened afterwards?
 
 And al-Sa'di says: "They claim that they are the ones in the right, and that others are not on the truth." And he says that the one truly in the right is "whoever is on the path of the messengers: eating good foods and doing righteous deeds."
 
-Do you remember Ar-Rum (The Romans)? {{30:32|of those who have divided their religion and become sects, every faction rejoicing in what it has}}. Exactly the same sentence.
+In Surah Ar-Rum (The Romans): {{30:32|of those who have divided their religion and become sects, every faction rejoicing in what it has}}. Exactly the same sentence.
 
 {{23:54|So leave them in their confusion for a time}}.
 
@@ -264,5 +266,7 @@ In the next episode, the surah shows you the opposite picture: people who do goo
 <summary>Sources</summary>
 
 - All the quotations are from al-Sa'di, Taysir al-Karim al-Rahman, except the ayahs.
+- The two views on the generation after Noah, and Abu Sa'id al-Khudri's words on the lifting of the punishment of total destruction after the Torah: Tafsir Ibn Kathir (Al-Mu'minun 31, Al-Qasas 43).
+
 
 </details>

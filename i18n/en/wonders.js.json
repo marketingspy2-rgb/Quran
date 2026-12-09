@@ -177,6 +177,14 @@
 ],
 [
 "W.film.title + ' · عجائب القرآن'",
-"W.film.title + ' · Wonders of the Quran'"
+"W.film.title + ' · Wonders of the Qur\\'an'"
+],
+[
+"    const cap = v => v.map(x => `﴿${esc(x.t)}﴾`).join(' … ') + `<small>${v.map(x => esc(x.ref)).join(' · ')}</small>`;",
+"    const cap = v => `<span class=\"wn-fq\" lang=\"ar\" dir=\"rtl\">${v.map(x => `﴿${esc(x.t)}﴾`).join(' … ')}</span>` + v.map(x => UI1_VEN(x.s, x.a)).join('') + `<small>${v.map(x => esc(x.ref)).join(' · ')}</small>`;"
+],
+[
+"<p class=\"wn-fv\">﴿${esc(F.end.v[0].t)}﴾</p><small>${esc(F.end.v[0].ref)}</small>\n          <p class=\"wn-fv s\">﴿${esc(F.end.v[1].t)}﴾</p>",
+"<p class=\"wn-fv\" lang=\"ar\" dir=\"rtl\">﴿${esc(F.end.v[0].t)}﴾</p>${UI1_VEN(F.end.v[0].s, F.end.v[0].a)}<small>${esc(F.end.v[0].ref)}</small>\n          <p class=\"wn-fv s\" lang=\"ar\" dir=\"rtl\">﴿${esc(F.end.v[1].t)}﴾</p>${UI1_VEN(F.end.v[1].s, F.end.v[1].a)}"
 ]
 ]

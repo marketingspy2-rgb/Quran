@@ -12,7 +12,7 @@ The first ruling: a man marries a woman, and divorces her before the marriage is
 
 The ayah (verse) says: she has no waiting period (*'iddah*). She can remarry straight away.
 
-But the ayah didn't stop at the ruling. It said: {{33:49|So provide for them}}. In other words, give her something of money. And al-Sa'di says it is a provision "that mends their hurt feelings because of the separation."
+But the ayah didn't stop at the ruling. It said: {{33:49|So provide for them}}. In other words, give her something of money. And al-Sa'di says it is a provision "that mends their hurt feelings because of the separation." And al-Sa'di explains that this provision is when she had no specified dower; but if she had a specified dower, she gets half of it, and that suffices in place of the provision.
 
 Notice the phrase "mending hurt feelings," *jabr al-khatir*. The woman's heart was broken: she got married and was divorced so quickly. So the Qur'an says: don't leave her like that. Give her something to mend her heart.
 
@@ -34,7 +34,7 @@ And why? {{33:50|in order that there will be upon you no discomfort}}. And al-Sa
 
 {{33:51|You, [O Muhammad], may put aside whom you will of them or take to yourself whom you will. And any that you desire of those [wives] from whom you had [temporarily] separated - there is no blame upon you [in returning her]. That is more suitable that they should be content and not grieve and that they should be satisfied with what you have given them - all of them. And Allah knows what is in your hearts. And ever is Allah Knowing and Forbearing}}
 
-And this is another allowance: the Prophet ﷺ was not obliged to divide his time equally between his wives. He could put one ahead and another later.
+And this is another allowance, according to al-Sa'di and others: the Prophet ﷺ was not obliged to divide his time equally between his wives. He could put one ahead and another later. (And al-Sa'di himself mentions that many scholars of tafsir said: the ayah is specifically about the women who offered themselves to him, so if he wished he accepted, and if not, not.)
 
 But look at what he actually did. Al-Sa'di says that he ﷺ used to "strive to divide equally between them in everything." And it is narrated that he ﷺ used to divide his time fairly and say: "O Allah, this is my division in what I control, so do not blame me for what You control and I do not," meaning the heart. (Reported by Abu Dawud and al-Tirmidhi. Ibn Kathir graded its chain authentic, but al-Tirmidhi judged it more likely to be mursal (a report missing the Companion in its chain), and al-Albani graded it da'if (weak).)
 
@@ -102,7 +102,7 @@ And why the partition? The ayah says: {{33:53|That is purer for your hearts and 
 
 Notice "your hearts and their hearts." Not just the men's hearts. Both. And al-Sa'di says: "The further a person stays from the causes that call to evil, the safer it is for him and the purer for his heart."
 
-And if this was said to the Companions, the purest-hearted of people, and to the wives of the Prophet ﷺ, the purest of women, then what about others?
+And if this was said to the Companions, the purest-hearted of people, and to the wives of the Prophet ﷺ, the purest of women, then what about others? And Ibn 'Uthaymeen says at this ayah: "So what do you think of those other than them," and he establishes that the reason {{33:53|purer for your hearts}} is general. And al-Sa'di draws a rule from it: "That all the means of evil, its causes and its preliminaries, are forbidden, and that it is prescribed to stay far from them, by every way."
 
 And after it: {{33:53|or to marry his wives after him, ever}}. In other words, his wives would not marry anyone after his death. And al-Sa'di says: "For they are his wives in this world and the Hereafter."
 

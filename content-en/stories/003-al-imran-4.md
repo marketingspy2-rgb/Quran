@@ -88,11 +88,11 @@ Ibn Kathir tells that al-Aws and al-Khazraj, two tribes in Madinah, had between 
 
 Years of war. Blood. And revenge. Then Islam came, and "they became brothers who loved one another for the majesty of Allah."
 
-And Ibn Ishaq mentions that one day, a man from among the Jews passed by them while they were sitting together, full of love for one another. And Ibn Kathir says: "And the unity and closeness they were in upset him."
+And Ibn Ishaq mentions in the Sirah, in a report with some weakness, that one day, a man from among the Jews passed by them while they were sitting together, full of love for one another. And Ibn Kathir says: "And the unity and closeness they were in upset him."
 
 So he sent someone to sit with them and remind them of the old wars. And he recited the poems of those wars. Until tempers flared, and they almost fought each other.
 
-So this came down:
+And Ibn Ishaq and others mention that the ayahs came down about this incident:
 
 {{3:103|And hold firmly to the rope of Allah all together and do not become divided}}.
 
@@ -198,9 +198,9 @@ The Arabic word for "intimates" is *bitanah* (بطانة). It's like the lining 
 
 And al-Sa'di says: "Allah the Exalted forbids His believing servants from taking as intimates hypocrites from among the People of the Scripture and others, letting them in on their secrets or putting them in charge of some of the affairs of Islam."
 
-But which disbelievers? The ayah describes them: {{3:118|They wish you would have hardship. Hatred has already appeared from their mouths, and what their breasts conceal is greater}}.
+And the ayah describes them: {{3:118|They wish you would have hardship. Hatred has already appeared from their mouths, and what their breasts conceal is greater}}.
 
-The one whose enmity is plain from what he says.
+And here the scholars have two understandings. Al-Sa'di and Ibn Kathir make these descriptions the reason for the prohibition: al-Sa'di says it concerns the hypocrites among the People of the Scripture and others, and Ibn Kathir extends it to non-Muslims generally, saying they are not to be let in on "the inner matters that it is feared they would disclose to the enemies." And Ibn 'Ashur sees the descriptions as a restriction, so the prohibition is about intimates "whose way and mark this is," meaning those whose enmity has shown in their words and deeds.
 
 {{3:120|If good touches you, it distresses them; but if harm strikes you, they rejoice at it}}.
 
@@ -250,7 +250,7 @@ Why remind them of Badr while talking about Uhud? Al-Sa'di says that part of the
 
 {{3:126|And Allah made it not except as [a sign of] good tidings for you and to reassure your hearts thereby. And victory is not except from Allah, the Exalted in Might, the Wise}}.
 
-And remember Al-Anfal? Almost the same sentence: {{8:10|And victory is not but from Allah}}.
+And in Surah Al-Anfal, almost the same sentence: {{8:10|And victory is not but from Allah}}.
 
 And al-Sa'di explains: "So do not rely on the means you have; rather, the means are there to give your hearts reassurance."
 
@@ -270,7 +270,7 @@ So this came down: {{3:128|Not for you, [O Muhammad, but for Allah], is the deci
 
 Don't give up hope on them. The matter is Allah's.
 
-And that's exactly what happened. Many of those who fought him at Uhud became Muslims later. Khalid ibn al-Walid was the commander of the idol-worshippers' cavalry at Uhud. And he became "the Sword of Allah."
+And that's exactly what happened. Many of those who fought him at Uhud became Muslims later. Khalid ibn al-Walid (may Allah be pleased with him) was on the right wing of the idol-worshippers' cavalry at Uhud. Then he became Muslim, and the Prophet ﷺ called him "a sword from among the swords of Allah."
 
 And al-Sa'di says: "If His wisdom and His mercy called for Him to turn to them in forgiveness and favor them with Islam, He would do it," and "Allah did turn in forgiveness to those particular people and others, and guided them to Islam, may Allah be pleased with them."
 
@@ -284,6 +284,8 @@ In the next episode: {{3:133|And hasten to forgiveness from your Lord}}. And tho
 <summary>Sources</summary>
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
-- The story of al-Aws and al-Khazraj as the reason "And hold firmly" came down: Tafsir Ibn Kathir, from Ibn Ishaq.
+- The story of al-Aws and al-Khazraj as the reason "And hold firmly" came down: Tafsir Ibn Kathir, from Ibn Ishaq (it is mursal from Zayd ibn Aslam, and its chain has an unnamed narrator: Mawsu'at al-Tafsir al-Ma'thur 3:98).
+- The two understandings of the intimates' descriptions: Ibn Kathir 3:118 ("the inner matters"), and Ibn 'Ashur 3:118 ("whose way and mark this is").
+- Khalid on the right wing of the cavalry at Uhud: Ibn Kathir 3:121. And "a sword from among the swords of Allah": Sahih al-Bukhari (4262).
 
 </details>

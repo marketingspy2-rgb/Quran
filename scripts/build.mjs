@@ -279,8 +279,22 @@ function build() {
   // plain text: the English entries quote ayahs as {{2:286|text}} and italicise with *word*
   const cut = t => { t = String(t || '').replace(/\{\{[^|}]*\|([^}]*)\}\}/g, '“$1”').replace(/\{\{[^}]*\}\}/g, '').replace(/\*([^*]+)\*/g, '$1').replace(/\s+/g, ' ').trim(); return t.length > 110 ? t.slice(0, 108).replace(/\s\S*$/, '') + '…' : t; };
   const search = [];
+  // The surah stories first, found by what they talk about (الحسد finds الفلق): the words that stand out in each story
+  // (frequent in it, rare in the others), up to 30, as plain folded words. The app skips a story whose surah is already
+  // in the results by its name.
+  {
+    const foldW = w => w.toLowerCase().replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[ؤئ]/g, 'ء').replace(/^(وال|فال|بال|كال|لل|ال)/, '');
+    const textOf = s => s.paras.flatMap(p => p.items ? p.items.flat() : p.segs).map(x => x.s).join(' ');
+    const docs = stories.map(s => { const tf = new Map(); for (const w of textOf(s).split(/[^\p{L}]+/u)) { const f = foldW(w); if (f.length >= 3) tf.set(f, (tf.get(f) || 0) + 1); } return tf; });
+    const df = new Map(); for (const tf of docs) for (const w of tf.keys()) df.set(w, (df.get(w) || 0) + 1);
+    const N = docs.length, maxDf = Math.max(3, Math.round(N * 0.12));
+    stories.forEach((s, i) => {
+      const keys = [...docs[i]].filter(([w]) => df.get(w) <= maxDf && docs[i].get(w) >= 2).map(([w, n]) => [w, n * Math.log(N / df.get(w))]).sort((a, b) => b[1] - a[1]).slice(0, 30).map(x => x[0]);
+      search.push([cut(s.title), cut(s.sub), '#' + s.slug, 'story', keys.join(' ')]);
+    });
+  }
   for (const p of pro.stories) search.push([cut(p.title || p.name), cut(p.tagline), '#p/' + p.id, 'prophets', p.id]); // the id (yusuf, musa) lets a Latin spelling find the prophet
-  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([cut(e.t), cut(e.h), `#${x.id}/e/${e.id}`, x.id, ...(e.feel ? [cut(e.feel)] : [])]); } // feel: «آية لموقفك» is found by the feeling too (خايف من بكرة)
+  for (const x of extra.hub) { const d = extra.files[x.id]; if (d && Array.isArray(d.items)) for (const e of d.items) if (e.t) search.push([cut(e.t), cut(e.h), `#${x.id}/e/${e.id}`, x.id === 'shubuhat' && e.g === 'dakhil' ? 'dakhil' : x.id, ...(e.feel ? [cut(e.feel)] : [])]); } // feel: «آية لموقفك» is found by the feeling too (خايف من بكرة)
   for (const w of won.data.items) search.push([cut(w.title), cut(w.hook), '#wonders/' + w.id, 'wonders']);
   for (const e of lataif.index) search.push([cut(e[5]), '', '#lataif/l/' + e[0], 'lataif']);
   fs.writeFileSync(path.join(out, 'search.json'), JSON.stringify(search));
@@ -295,7 +309,12 @@ function build() {
   const teacherData = JSON.stringify(teacher.index);
   console.log(`  teacher: ${teacher.index.length} lessons`);
 
-  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['mushaf', 'wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'sawa', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(enOn).map(m => '\n' + rd(`src/${m}.css`)).join('');
+  // The styles come in two files. The first (app.<version>.css, in the head) is what the first screen needs: the story
+  // a visitor opens on is drawn with it alone. The rest (sections, languages...) is a second file named by its own
+  // hash, linked at the end of the page just before the app's script: the story shows without waiting for it, and the
+  // script (deferred) runs only once both are in, so the app itself never sees half its styles. Same order as one file.
+  const cssHeadLen = rd('src/style.css').length;
+  let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['mushaf', 'wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'sawa', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(m => enOn(m) || m === 'wave7' && enOn('wave9')).map(m => '\n' + rd(`src/${m}.css`)).join('');
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
@@ -307,6 +326,7 @@ function build() {
     .replace('src="covers/', () => EN ? 'src="../covers/' : 'src="covers/').replace('`pictures/${key}', () => EN ? '`../pictures/${key}' : '`pictures/${key}');
   const enJs = () => { const j = fs.readFileSync(path.join(root, 'i18n/en/en.js'), 'utf8'); return XL ? j.replace("'Saheeh International, '", () => JSON.stringify(L.verses.label + ', ')) : j; };
   const js = (EN ? enJs() + '\n' : '') + (XL ? `const LANG_OFF = ${JSON.stringify(langOff(rd('src/app.js'), extra.hub))};\n` : '') + artJs + '\n' + rd('src/count.js') + '\n' + rd('src/tadabbur.js') + '\n' + rd('src/wonders.js') + '\n' + rd('src/prophets.js') + '\n' + rd('src/words.js') + '\n' + rd('src/lataif.js') + '\n' + rd('src/extra.js') + '\n' + rd('src/ulum.js') + '\n' + rd('src/wave4.js') + '\n' + rd('src/wave5.js') + '\n' + OPT_MODS.map(m => enOn(m) ? (m === 'share' ? rd('src/vendor/qrcode.js') + '\n' : '') + rd(`src/${m}.js`) + '\n' : stub(m)).join('') + rd('src/site.js') + '\n' + rd('src/platform.js') + '\n' + rd('src/langs.js').replace('/*LANGS*/[]', () => JSON.stringify(langList())) + '\n' + rd('src/app.js');
+  const cssLangAt = css.length; // what follows is the language's own styles (English and the others)
   if (EN) for (const f of fs.readdirSync(path.join(root, 'i18n/en')).filter(f => /^en.*\.css$/.test(f)).sort()) css += '\n' + fs.readFileSync(path.join(root, 'i18n/en', f), 'utf8');
   if (XL) {
     if (L.latinExt) css += '\n' + [400, 600, 700].map(w => `@font-face{font-family:"Vazirmatn";font-weight:${w};font-display:swap;src:url(fonts/vazirmatn-latinext-${w}.woff2) format("woff2");unicode-range:U+0100-024F,U+1E00-1EFF}`).join('\n');
@@ -321,7 +341,11 @@ function build() {
     const dicts = dir => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /^data.*\.json$/.test(f)).sort().map(f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) : [];
     // another language: its own texts over the English ones (a text it has not translated yet stays English)
     const dict = Object.assign({}, ...dicts(path.join(root, 'i18n/en')), ...(XL ? dicts(path.join(root, 'i18n', LANG)) : []));
-    const tr = v => typeof v === 'string' ? (Object.hasOwn(dict, v) ? dict[v] : v) : Array.isArray(v) ? v.map(tr) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tr(x)])) : v;
+    // a scholar's book with its page ("ابن القيم، الفوائد، ج١ ص٣٠", see pageAr in scripts/extra.mjs): the book by the
+    // dictionary, the page in Western digits
+    const bookPage = v => { const m = /^(.+)، (?:ج([٠-٩]+) )?ص([٠-٩]+)$/.exec(v); if (!m || !Object.hasOwn(dict, m[1])) return v;
+      const n = t => t.replace(/[٠-٩]/g, c => '٠١٢٣٤٥٦٧٨٩'.indexOf(c)); return `${dict[m[1]]}, ${m[2] ? `vol. ${n(m[2])}, ` : ''}p. ${n(m[3])}`; };
+    const tr = v => typeof v === 'string' ? (Object.hasOwn(dict, v) ? dict[v] : bookPage(v)) : Array.isArray(v) ? v.map(tr) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tr(x)])) : v;
     const trJSON = t => JSON.stringify(tr(JSON.parse(t)));
     for (const f of files) if (f.endsWith('.json') && !/^(words|quran|saheeh)\//.test(f)) { const p = path.join(out, f); fs.writeFileSync(p, trJSON(fs.readFileSync(p, 'utf8'))); }
     tadabburDataX = trJSON(tadabburData); wonDataX = trJSON(wonData); lataifDataX = trJSON(lataifData); extraDataX = trJSON(extraData);
@@ -351,21 +375,22 @@ function build() {
   const page = pageBlock({ title: P.site, desc: P.desc, site: P.site, image: (EN ? '../' : '') + 'og/app.jpg',
     boot: bootOf(ogInfo, ogInfo.first, fs.readFileSync(path.join(out, 'stories', `${ogInfo.first}.html`), 'utf8')) });
 
+  // The app's script and styles are files of their own, named by version (app.<version>.js / .css): the browser keeps
+  // them until the next version, the page itself stays small, and the page's script policy (worker/csp.js) can allow
+  // only scripts from the app's own address plus the few small scripts written in the page.
+  const assets = EN ? `/${LANG}/` : '/';
+  let appJs = `const STORIES = ${data};\nconst MUSHAF = ${mushafData};\nconst MUSHAF_START = ${startData};\nconst GLOSS = ${glossData};\n` +
+    `const TADABBUR_DATA = ${tadabburDataX};\nconst WONDERS = ${wonDataX};\nconst LATAIF_DATA = ${lataifDataX};\nconst EXTRA_DATA = ${extraDataX};\n` +
+    `const TEACHER_DATA = ${teacherData};\nconst SITE_DATA = ${siteData};\nconst VERSION = ${JSON.stringify(version)};\n` + js;
+  // the language's own styles are in both: in the head for the first screen (a back arrow turned the other way...),
+  // and again at their place in the second file, so that they still come after the sections' styles as before
+  const cssHead = css.slice(0, cssHeadLen) + css.slice(cssLangAt), cssLate = css.slice(cssHeadLen);
+  const lateName = `app.${crypto.createHash('sha256').update(cssLate).digest('hex').slice(0, 10)}.css`;
   let shell = rd('src/index.html')
     .replace('<!--page--><!--/page-->', () => page)
-    .replace('/*CSS*/', () => css)
-    .replace('/*JS*/', () => js)
-    .replace('"__DATA__"', () => data)
-    .replace('"__MUSHAF__"', () => mushafData)
-    .replace('"__MUSHAF_START__"', () => startData)
-    .replace('"__GLOSS__"', () => glossData)
-    .replace('"__TADABBUR__"', () => tadabburDataX)
-    .replace('"__WONDERS__"', () => wonDataX)
-    .replace('"__LATAIF__"', () => lataifDataX)
-    .replace('"__EXTRA__"', () => extraDataX)
-    .replace('"__TEACHER__"', () => teacherData)
-    .replace('"__SITE__"', () => siteData)
-    .replace('__VERSION__', version)
+    .replaceAll('__ASSETS__', assets)
+    .replace('__LATECSS__', () => lateName)
+    .replaceAll('__VERSION__', version)
     .replace('/*LIVE*/["en"]', () => JSON.stringify(liveLangs().filter(k => k !== 'ar')));
   if (EN && !XL) {
     // Every UI text must be English: list what is left (code only; story and section data are checked by their own tools).
@@ -384,7 +409,10 @@ function build() {
       ["$('gSrc').textContent = 'Saheeh International'", `$('gSrc').textContent = ${JSON.stringify(L.verses.label)}`]];
     // right to left: the ayah reference (93:1-2) after an Arabic-script surah name keeps its order
     if (L.dir === 'rtl') fix.push(["$('gRef').textContent = `${name(keys[0][0])} ${el.dataset.r}`", "$('gRef').textContent = `${name(keys[0][0])} \u2066${el.dataset.r}\u2069`"]);
-    for (const [a, b] of fix) { if (!shell.includes(a)) throw new Error(`${LANG} edition: "${a}" not found in the English shell; update the fix list in build.mjs`); shell = shell.split(a).join(b); }
+    for (const [a, b] of fix) {
+      if (!shell.includes(a) && !appJs.includes(a)) throw new Error(`${LANG} edition: "${a}" not found in the English shell; update the fix list in build.mjs`);
+      shell = shell.split(a).join(b); appJs = appJs.split(a).join(b);
+    }
     // Sections not translated yet: their files are left out (the page already switches them off, see LANG_OFF).
     const gone = new Set(langOff(rd('src/app.js'), extra.hub).flatMap(id => SECTION_FILES[id] || []));
     // extra/<id>.json and its parts (extra/<id>-*.json) belong to section <id>
@@ -399,6 +427,10 @@ function build() {
     const n = translationGaps(LANG);
     if (n) console.log(`  ${LANG}: ${n} UI texts not translated yet (shown in English); list: node scripts/langs.mjs gaps ${LANG}`);
   }
+  for (const f of fs.readdirSync(out)) if (/^app\.[0-9a-f]+\.(js|css)$/.test(f)) fs.rmSync(path.join(out, f));
+  fs.writeFileSync(path.join(out, `app.${version}.js`), appJs);
+  fs.writeFileSync(path.join(out, `app.${version}.css`), cssHead);
+  fs.writeFileSync(path.join(out, lateName), cssLate);
   fs.writeFileSync(path.join(out, 'index.html'), shell);
   // catalog.json: what the admin control panel (qisas-admin /control) lists: the doors and sections as the app shows
   // them, and every surah with its story slugs. Arabic edition only; the panel reads it from the live files.
@@ -406,14 +438,14 @@ function build() {
 
   // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
-  const precache = ['./', 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
+  const precache = ['./', `app.${version}.js`, `app.${version}.css`, lateName, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
     ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`, ...files.filter(f => f === 'prophets/index.json'), 'lataif/index.json'];
   // (a file a language left out is not precached)
   for (let i = precache.length - 1; i > 0; i--) if (!fs.existsSync(path.join(out, precache[i]))) precache.splice(i, 1);
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
-  const kb = Math.round(fs.statSync(path.join(out, 'index.html')).size / 1024);
-  console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb} KB, version ${version})`);
+  const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
+  console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb('index.html')} KB, script ${kb(`app.${version}.js`)} KB, styles ${kb(`app.${version}.css`)} + ${kb(lateName)} KB, version ${version})`);
 }
 
 // The files each section owns (fetched only when it is opened), for an edition where the section is switched off.

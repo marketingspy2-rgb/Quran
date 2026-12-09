@@ -80,7 +80,7 @@ And al-Sa'di compares: "The state of the Hereafter is not like the state of this
 
 In this world, if you're worn out, your brother helps you. On the Day of Resurrection, everyone is looking out for himself.
 
-And then: {{35:18|You can only warn those who fear their Lord unseen and have established prayer}}. And remember Ya-Sin? {{36:11|You can only warn one who follows the message and fears the Most Merciful unseen}}. The same quality. Fearing Him unseen.
+And then: {{35:18|You can only warn those who fear their Lord unseen and have established prayer}}. And in Surah Ya-Sin: {{36:11|You can only warn one who follows the message and fears the Most Merciful unseen}}. The same quality. Fearing Him unseen.
 
 And al-Sa'di says they are "those who fear Him in private and in public, when seen and when unseen."
 
@@ -112,7 +112,7 @@ And al-Sa'di says: "So just as it is settled with you, beyond any doubt, that th
 
 In other words: if you know the blind aren't like the seeing, then know that "the believer and the disbeliever" are not equal. Nor "the guided and the astray." Nor "those whose hearts are alive and those whose hearts are dead."
 
-And remember in Surah Qaf and Al-Ahqaf, we said the heart can be alive or dead? Here the Qur'an says it outright: {{35:22|And not equal are the living and the dead}}.
+The heart can be alive or dead, a meaning that comes in Surahs Qaf and Al-Ahqaf. Here the Qur'an says it outright: {{35:22|And not equal are the living and the dead}}.
 
 {{35:22|but you cannot make hear those in the graves}}. Al-Sa'di says the meaning is: "those whose hearts are dead." In other words, there are people whose hearts are dead, like those in the graves. Your words don't reach them.
 
@@ -166,7 +166,7 @@ Al-Sa'di answers: "But the heedless person looks at these things and others with
 
 "Only the one who fears Allah the Exalted, and who knows by his sound thinking the wisdom in them, benefits from them."
 
-"Those who have knowledge," in Arabic *al-'ulama'*, the scholars, here doesn't only mean people who have memorized books. The person of knowledge is the one who sees the colors, and knows who colored them. And so he fears.
+"Those who have knowledge," in Arabic *al-'ulama'*, the scholars, here doesn't only mean people who have memorized books. Ibn Kathir says they are "the scholars who know Him," meaning those who know Allah by His names, His attributes and His greatness. And one of the doors to that knowledge is that you see the colors and know who colored them, and so you fear Him.
 
 And al-Sa'di says: "So whoever knows Allah better fears Him more."
 
@@ -225,7 +225,7 @@ In the next episode, the surah divides the people who inherited the Qur'an into 
 
 - The ayahs: Surah Fatir 15 to 30 (the Hafs reading).
 - "In need for their very existence; for were it not that He brought them into being, they would not exist," "In need for being equipped with strength, organs and limbs," "In need for being supplied with food and provision," "In need for having harms turned away from them, hardships pushed back, and distress and difficulties removed," "In need of Him in their devotion to Him, their love for Him and their worship of Him," "In need of Him to teach them what they do not know," "So they are in need of Him by their very nature, in every sense and in every respect, whether or not they feel some kinds of that need," "the one who keeps seeing his need in every state, in the matters of his religion and his worldly life, and humbly pleads with Him and asks Him not to leave him to himself for the blink of an eye," "the One who has complete richness in every respect, so He does not need what His creation needs," "And He is the Praiseworthy in His richness, the Rich in His praiseworthiness," "other people in your place, more obedient to Allah than you," "as a new creation," "not impossible for Him, and not beyond Him," "The state of the Hereafter is not like the state of this world, where a close friend helps his close friend and a companion his companion," "Rather, on the Day of Resurrection a servant will wish he had some right owed to him by someone, even by his parents and relatives," "those who fear Him in private and in public, when seen and when unseen," "So just as it is settled with you, beyond any doubt, that these things mentioned are not equal, then know that the inequality of opposites in meaning is all the more certain," "the believer and the disbeliever," "the guided and the astray," "those whose hearts are alive and those whose hearts are dead," "those whose hearts are dead," "at a time when there had been a gap in the messengers, the paths had been wiped out, and knowledge had worn away," "and the water is one, and the earth is one," "and all of them are from one origin and one material," "benefits and uses, knowing the roads, and people knowing one another," "But the heedless person looks at these things and others with a heedless look that brings him no reminder," "Only the one who fears Allah the Exalted, and who knows by his sound thinking the wisdom in them, benefits from them," "So whoever knows Allah better fears Him more," "And this is evidence of the virtue of knowledge, for it calls to the fear of Allah," "of the sins of those who repent," "they follow it: in its commands, so they carry them out; in its prohibitions, so they leave them; and in what it tells, so they believe it," "the pillar of the religion, the light of the Muslims, the scale of faith, and the sign that one's Islam is true," "the greatest, highest and best of trades, and that is the pleasure of their Lord," and "He forgave them their bad deeds, and accepted from them their few good deeds": al-Sa'di, Taysir al-Karim al-Rahman.
-- "The *judad* are the streaks" (from Ibn 'Abbas), "And when the Arabs describe something black as very black, they say: black *gharbib*" (from al-Tabari), and the saying narrated from Ibn Mas'ud "Knowledge is not a matter of narrating a lot; rather, knowledge is a matter of fearing a lot": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
+- "The *judad* are the streaks" (from Ibn 'Abbas), "And when the Arabs describe something black as very black, they say: black *gharbib*" (from al-Tabari), and the saying narrated from Ibn Mas'ud "Knowledge is not a matter of narrating a lot; rather, knowledge is a matter of fearing a lot," and "the scholars who know Him": Ibn Kathir, Tafsir al-Qur'an al-'Azim.
 - The ayah "You can only warn one who follows the message and fears the Most Merciful unseen": Ya-Sin 11. "Praise to Allah, who has removed from us [all] sorrow. Indeed, our Lord is Forgiving and Appreciative": Fatir 34.
 
 </details>

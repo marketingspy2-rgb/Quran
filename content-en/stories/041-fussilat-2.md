@@ -38,7 +38,7 @@ On the Day of Resurrection, the followers ask: our Lord, show us the ones who le
 
 Al-Sa'di says: "In this is a statement of their rage at one another, and of their disowning one another."
 
-Remember Az-Zukhruf? {{43:67|Close friends, that Day, will be enemies to each other}}. It's the same thing here.
+In Surah Az-Zukhruf: {{43:67|Close friends, that Day, will be enemies to each other}}. It's the same thing here.
 
 The ones you followed in this world, you'll want to trample in the Hereafter.
 
@@ -68,9 +68,9 @@ And there's a hadith (a report of the Prophet's words) in Sahih Muslim that Ibn 
 
 Two phrases. The whole religion is in them.
 
-And remember Surah Ash-Shura? {{42:15|So to that [religion of Allah] invite, [O Muhammad], and remain on a right course as you are commanded}}. And at the beginning of Fussilat: {{41:6|so take a straight course to Him and seek His forgiveness}}. And now: {{41:30|then remained on a right course}}. In Arabic all three come from the same word, *istiqamah*: standing straight and keeping to the right course.
+And in Surah Ash-Shura: {{42:15|So to that [religion of Allah] invite, [O Muhammad], and remain on a right course as you are commanded}}. And at the beginning of Fussilat: {{41:6|so take a straight course to Him and seek His forgiveness}}. And now: {{41:30|then remained on a right course}}. In Arabic all three come from the same word, *istiqamah*: standing straight and keeping to the right course.
 
-So the whole juz' revolves around this one word. Will you follow the revelation and stand straight on it, or follow your desires and twist about like the fox?
+So this word keeps recurring with us on the journey: in Ash-Shura, and twice in Fussilat. And the question is one: will you follow the revelation and stand straight on it, or follow your desires and twist about like the fox?
 
 ## The angels come down
 
@@ -84,7 +84,7 @@ Ibn Kathir reports from Mujahid and others that "Do not fear" means: "of the mat
 
 Picture that moment. You're in the last moments of your life. Afraid of what's coming, and sad about the people you're about to leave. And the angels come and say to you: don't be afraid of what's coming. And don't grieve over what's behind you. We'll take care of it.
 
-Remember Az-Zukhruf? {{43:68|O My servants, no fear will there be concerning you this Day, nor will you grieve}}. The same two words: fear and grief.
+In Surah Az-Zukhruf: {{43:68|O My servants, no fear will there be concerning you this Day, nor will you grieve}}. The same two words: fear and grief.
 
 {{41:31|We [angels] were your allies in worldly life and [are so] in the Hereafter. And you will have therein whatever your souls desire, and you will have therein whatever you request [or wish]}}
 

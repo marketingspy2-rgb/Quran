@@ -76,7 +76,7 @@ A small phrase in the middle of the ayah. As if Allah is saying: who but Me forg
 
 And al-Sa'di says that they "hurried to repentance and seeking forgiveness." And along with that: "while giving it up and regretting it."
 
-Remember Al-A'raf? {{7:201|when an impulse touches them from Satan, they remember [Him]}}. The same idea.
+In Surah Al-A'raf: {{7:201|when an impulse touches them from Satan, they remember [Him]}}. The same idea.
 
 ## Do not weaken and do not grieve
 
@@ -142,7 +142,7 @@ And here is the hardest moment of the battle.
 
 In the middle of the fighting, someone shouted: Muhammad has been killed!
 
-Imagine it. The Companions hear it. Some of them threw down their swords. Some of them sat down. What's the point of fighting if the Prophet is dead?
+Imagine it. The Companions hear it. Some of them, from the shock, lost heart and sat back from fighting. And Anas ibn al-Nadr (may Allah be pleased with him), when the Muslims fell back, said: "O Allah, I apologise to You for what these have done," meaning his companions, and he went forward and fought until he was martyred. The hadith is in Sahih al-Bukhari.
 
 So this came down:
 
@@ -234,7 +234,7 @@ And look at the mercy at the end of the ayah: {{3:152|And He has already forgive
 
 They disobeyed. And they were defeated. And Allah says: I have forgiven you.
 
-And this is a lesson for every one of us. One small mistake. One moment of greed. And it turns everything upside down.
+And this is a lesson for every one of us. One moment of rushing after something of this world can turn everything upside down. And Allah pardoned them, so let no one speak ill of them after Allah has pardoned them.
 
 ## When you climbed
 
@@ -260,7 +260,7 @@ Drowsiness! In the middle of the battle!
 
 And al-Sa'di explains: "Because drowsiness does not come to the one who is afraid, because of the fear in his heart. So when the fear leaves the heart, drowsiness can come to it."
 
-Allah sent tranquility down into their hearts, until they dozed off. And remember Al-Anfal? At Badr: {{8:11|when He overwhelmed you with drowsiness [giving] security from Him}}. The same mercy.
+Allah sent tranquility down into their hearts, until they dozed off. And in Surah Al-Anfal, at Badr: {{8:11|when He overwhelmed you with drowsiness [giving] security from Him}}. The same mercy.
 
 {{3:154|while another faction worried about themselves, thinking of Allah other than the truth - the thought of ignorance}}.
 
@@ -289,5 +289,6 @@ In the next episode, the gentlest ayah about how to treat people: {{3:159|So by 
 
 - Most of the quotations: al-Sa'di, Taysir al-Karim al-Rahman.
 - Abu Bakr's speech and Ibn 'Abbas's words at the death of the Prophet ﷺ: Tafsir Ibn Kathir.
+- The words of Anas ibn al-Nadr on the day of Uhud, "O Allah, I apologise to You for what these have done": Sahih al-Bukhari (2805).
 
 </details>
