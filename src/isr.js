@@ -117,8 +117,8 @@ const halt = () => { clearTimeout(P.timer); P.timer = 0; };
 function sceneScreen(s, d, id) {
   const F = (d.films || []).find(f => f.id === id); if (!F || !ART[F.id]) return K.notFound(s);
   const reduce = still(), N = F.s.length;
-  K.root().innerHTML = `<div class="qf-film"><div class="x-top"><a class="round" href="#${s}" aria-label="سكّر">${ic.x}</a><span class="qf-film-t">${esc(F.t)}</span><span></span></div>
-    <div class="qf-stage" id="qfStage" role="button" tabindex="0" aria-label="إيقاف أو تشغيل">
+  K.root().innerHTML = `<div class="qf-film"><div class="x-top"><a class="round" href="#${s}" aria-label="سكّر">${ic.x}</a><span class="qf-film-t">${esc(F.t)}</span><button class="round" id="qfTopShare" type="button" aria-label="شارك المشهد">${I.share}</button></div>
+    <div class="qf-stage" id="qfStage" role="button" tabindex="0" aria-label="المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف">
       <svg class="qf-art" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ART[F.id]()}</svg>
       <p class="qf-big" id="qfBig" aria-hidden="true"></p>
       <div class="qf-cap" id="qfCap" aria-live="polite"></div>
@@ -155,37 +155,24 @@ function sceneScreen(s, d, id) {
     halt(); $('qfCap').classList.remove('in'); $('qfBig').classList.remove('in');
     st0.classList.add('done');
     $('qfEnd').innerHTML = `<div>${F.end.v.map(v => `<p class="qf-v">﴿${esc(v.q)}﴾</p><small>سورة ${d.names[+v.n.split(':')[0] - 1]} · ${AR(v.n.split(':')[1])}</small>`).join('')}
-      <p class="qf-say">${esc(F.end.say)}</p><div class="qf-acts"><button class="btn primary" id="qfAgain" type="button">شغّله مرة ثانية</button></div></div>`;
+      <p class="qf-say">${esc(F.end.say)}</p><div class="qf-acts"><button class="btn primary" id="qfAgain" type="button">شغّله مرة ثانية</button><button class="btn ghost" id="qfShare" type="button">شارك</button></div></div>`;
     $('qfAgain').onclick = ev => { ev.stopPropagation(); P.at = 0; P.paused = false; st0.classList.remove('paused'); scene(); };
-    $('qfEnd').onclick = ev => ev.stopPropagation();
+    $('qfShare').onclick = ev => { ev.stopPropagation(); share(); };
   }
+  const share = () => { const v = F.end.v[0], [vs, va] = v.n.split(':'); K.stageShare({ k: 'note', label: K.SEC[s].t, title: F.t, text: `${F.s.map(x => x.c).slice(0, 4).join('، ')}.\n\n${F.end.say}`, at: { s: +vs, a: va, q: v.q }, num: +vs, link: `${s}/f/${F.id}`, src: F.hdHead || 'صحيح مسلم', id: 'qff' + F.id }); };
   function next(ms) { halt(); if (!P.paused && !reduce) P.timer = setTimeout(() => { P.at++; scene(); }, ms); }
-  // You move through the scene yourself: the reading-end side (left in Arabic, right in English) or a swipe goes
-  // forward, as a page turns; the other side goes back; the middle pauses. It still moves on by itself if you just watch.
-  const go = k => { const to = Math.max(0, Math.min(N, P.at + k)); if (to === P.at && P.at < N) return; $('qfEnd').innerHTML = ''; P.at = to; scene(); };
-  const pause = () => {
+  // Jump to a shot (N is the end screen): it shows at once, and its timer starts again unless the scene is paused.
+  const go = i => { if (gone() || i < 0 || i > N || i === P.at) return; halt(); P.at = i; $('qfEnd').innerHTML = ''; scene(); };
+  const toggle = () => {
     if (P.at >= N) return;
-    if (reduce) return go(1);
+    if (reduce) return go(P.at + 1);
     P.paused = !P.paused; st0.classList.toggle('paused', P.paused);
     if (P.paused) halt(); else next(1200);
   };
-  const rtl = getComputedStyle(st0).direction === 'rtl', fwd = x => rtl ? x < .35 : x > .65, back = x => rtl ? x > .65 : x < .35;
-  let sx = null, sy = 0, swiped = false;
-  st0.addEventListener('touchstart', ev => { const t = ev.touches[0]; sx = t.clientX; sy = t.clientY; swiped = false; }, { passive: true });
-  st0.addEventListener('touchend', ev => { if (sx === null) return; const t = ev.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
-    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; go(dx < 0 ? 1 : -1); } }, { passive: true });
-  st0.onclick = ev => {
-    if (swiped) { swiped = false; return; }
-    const r = st0.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width;
-    if (P.at >= N) { if (back(x)) go(-1); return; }
-    if (fwd(x)) go(1); else if (back(x)) go(-1); else pause();
-  };
-  st0.onkeydown = ev => {
-    if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); pause(); }
-    else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { ev.preventDefault(); go((ev.key === 'ArrowLeft') === rtl ? 1 : -1); }
-  };
-  K.root().querySelector('.qf-nav-n').onclick = ev => { ev.stopPropagation(); go(1); };
-  K.root().querySelector('.qf-nav-p').onclick = ev => { ev.stopPropagation(); go(-1); };
+  K.stageNav(st0, { next: () => go(P.at + 1), prev: () => go(P.at - 1), toggle });
+  $('qfTopShare').onclick = ev => { ev.stopPropagation(); share(); };
+  K.root().querySelector('.qf-nav-n').onclick = ev => { ev.stopPropagation(); go(P.at + 1); };
+  K.root().querySelector('.qf-nav-p').onclick = ev => { ev.stopPropagation(); go(P.at - 1); };
   P.at = 0; P.paused = false; scene();
 }
 addEventListener('hashchange', () => { if (!/^#qadfaalt\/f\//.test(location.hash)) halt(); });

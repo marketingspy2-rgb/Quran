@@ -390,7 +390,62 @@ async function show(h, c) {
   }
   document.title = SEC[s].t;
 }
+// ---------- the film stages (every animated scene of the app uses these) ----------
+// A stage reads like the app, right to left: a tap on its left side goes to the next shot, on its right side back to the
+// one before, in the middle it pauses. A sideways swipe and the arrow keys do the same. Two faint arrows at the edges
+// show it for a moment at the start (and on hover with a mouse).
+const CHEV = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+function stageNav(st, { next, prev, toggle }) {
+  if (!st) return;
+  // Arabic reads right to left, so the next shot is on the left; a left-to-right page (English) flips the taps and keys.
+  const ltr = getComputedStyle(st).direction === 'ltr', L = ltr ? prev : next, R = ltr ? next : prev;
+  let x0 = null, y0 = 0, swiped = false;
+  st.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; swiped = false; });
+  st.addEventListener('pointerup', e => {
+    if (x0 === null) return; const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; if (dx < 0) next(); else prev(); }
+  });
+  st.onclick = e => {
+    if (swiped) { swiped = false; return; }
+    if (e.target.closest && e.target.closest('button, a, input, details')) return;
+    const r = st.getBoundingClientRect(), f = r.width ? (e.clientX - r.left) / r.width : .5;
+    if (f < .35) L(); else if (f > .65) R(); else toggle();
+  };
+  st.onkeydown = e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); L(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); R(); }
+    else if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); }
+  };
+  st.classList.add('sn-on', 'sn-hint');
+  st.insertAdjacentHTML('beforeend', `<span class="sn-edge sn-l" aria-hidden="true">${CHEV('M15 6l-6 6 6 6')}</span><span class="sn-edge sn-r" aria-hidden="true">${CHEV('M9 6l6 6-6 6')}</span>`);
+  setTimeout(() => st.classList.remove('sn-hint'), 2600);
+}
+// Sharing a scene: the app's card maker when it is there, else the phone's own share sheet, else a copied link.
+// Beat films (mathal, ijaz) jump by replaying: reset, then run beats 0..upto-1 at once with sound and captions off,
+// their later() calls run in time order and their intervals are fast-forwarded through the beat's length, then cleared.
+function replayBeats(st, api, B, upto, quiet) {
+  const q = [], si = window.setInterval, ivs = [];
+  api.q = q; quiet(true); st.classList.add('sn-jump');
+  window.setInterval = (fn, dt, ...a) => { const id = si(fn, dt, ...a); ivs.push({ id, fn, dt: +dt || 16, a, done: false }); return id; };
+  const ci = window.clearInterval; window.clearInterval = id => { ivs.forEach(v => { if (v.id === id) v.done = true; }); ci(id); };
+  try {
+    for (let k = 0; k < upto; k++) {
+      const from = ivs.length;
+      try { B[k].go(); } catch (x) {}
+      while (q.length) { q.sort((a, b) => a[0] - b[0]); const f = q.shift()[1]; try { f(); } catch (x) {} }
+      ivs.slice(from).forEach(v => { for (let t = 0, n = Math.min(200, Math.floor((B[k].ms || 0) / v.dt)); t < n && !v.done; t++) { try { v.fn(...v.a); } catch (x) {} } });
+    }
+  } finally {
+    window.setInterval = si; window.clearInterval = ci; ivs.forEach(v => ci(v.id)); api.q = null; quiet(false);
+    void st.getBoundingClientRect(); st.classList.remove('sn-jump');
+  }
+}
+function stageShare(o) {
+  if (typeof SHARE !== 'undefined') return SHARE.open(o);
+  const url = location.origin + location.pathname + '#' + o.link, text = `${o.title}\n${o.text || ''}\n${url}`;
+  try { if (navigator.share) navigator.share({ title: o.title, text: o.text || '', url }).catch(() => {}); else navigator.clipboard.writeText(text).then(() => ctx.toast('نسخنا الرابط، الصقه وين ما تبي'), () => {}); } catch (err) {}
+}
 // src/ulum.js adds its sections' homes and pieces to UI, using these helpers.
-const kit = { $, AR, esc, prose, paras, fold, I, hue, card, head, hero, searchBox, wireSearch, savedLink, defaultHome, versesBlock, ayahLabel, draftNote, notFound, entryScreen, isRead, isSaved, st, save, SEC, HUB, root: () => root, ctx: () => ctx };
+const kit = { $, AR, esc, prose, paras, fold, I, hue, card, head, hero, searchBox, wireSearch, savedLink, defaultHome, versesBlock, ayahLabel, draftNote, notFound, entryScreen, isRead, isSaved, st, save, SEC, HUB, root: () => root, ctx: () => ctx, stageNav, stageShare, replayBeats };
 return { owns, deep, show, hub: HUB, UI, kit };
 })();

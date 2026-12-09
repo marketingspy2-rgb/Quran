@@ -74,7 +74,7 @@ UI[S_ID] = {
         <div class="ij-sh-row">${e.sh.map((w, k) => `<a href="#wonders/${w.id}" style="--k:${k}"><small>${esc(w.c)}</small><b>${esc(w.t)}</b></a>`).join('')}</div></section>` : ''}
       ${rel.length ? `<div class="ij-rel"><span class="ij-k">${ic.link}يكمّل الموضوع</span>${rel.map(r => `<a href="#${r.x}/e/${r.id}"><small>${esc(K.SEC[r.x].t)}</small><b>${prose(r.t)}</b>${I.chev}</a>`).join('')}</div>` : ''}`;
   },
-  wireEntry(s, d, e) { if (FILMS[e.id]) wireFilm(FILMS[e.id]); },
+  wireEntry(s, d, e) { if (FILMS[e.id]) wireFilm(FILMS[e.id], e); },
 };
 
 // ---------- the scenes ----------
@@ -84,17 +84,17 @@ UI[S_ID] = {
 // under reduced motion every beat's still() runs and the end shows at once. Sound is made here (Web Audio).
 const NS = 'http://www.w3.org/2000/svg';
 function filmHTML(f) {
-  return `<div class="ij-film"><div class="ij-stage" id="ijStage" role="button" tabindex="0" aria-label="${esc(f.label || 'مشهد متحرك')}: اضغط للإيقاف المؤقت">
+  return `<div class="ij-film"><div class="ij-stage" id="ijStage" role="button" tabindex="0" aria-label="${esc(f.label || 'مشهد متحرك')}: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها، ووسطها للإيقاف">
       <svg viewBox="0 0 400 500" aria-hidden="true" id="ijSvg"></svg>
       <div class="ij-bars" id="ijBars"></div>
-      <button class="ij-mute" id="ijMute" type="button" aria-label="الصوت" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 010 6"/></svg></button>
+      <button class="ij-mute" id="ijMute" type="button" aria-label="الصوت" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 010 6"/></svg></button><button class="ij-mute sn-shr" id="ijShr" type="button" aria-label="شارك المشهد">${K.I.share}</button>
       <div class="ij-pause" aria-hidden="true"><span>${ic.play}</span></div>
       <div class="ij-cap" id="ijCap" aria-live="polite"></div>
       <div class="ij-start" id="ijStart"><button type="button" id="ijGo">${ic.play}شغّل المشهد</button><p>${esc(f.len || 'أقل من دقيقة · بصوت هادئ')}</p></div>
-      <div class="ij-end" id="ijEnd"><p class="v">${esc(f.end[0])}</p><p class="r">${esc(f.end[1])}</p><button type="button" id="ijAgain">شاهد مرة ثانية</button></div>
+      <div class="ij-end" id="ijEnd"><p class="v">${esc(f.end[0])}</p><p class="r">${esc(f.end[1])}</p><button type="button" id="ijAgain">شاهد مرة ثانية</button><button type="button" id="ijShare" class="sn-end-shr">شارك</button></div>
     </div></div>`;
 }
-function wireFilm(f) {
+function wireFilm(f, e) {
   const st = $('ijStage'); if (!st) return;
   const svg = $('ijSvg'), cap = $('ijCap'), bars = $('ijBars');
   let ac = null, muted = false;
@@ -107,13 +107,14 @@ function wireFilm(f) {
     noise(on, freq = 600, vol = .08) { if (!ac) return; if (on && !snd.w && !muted) { const n = ac.createBufferSource(), b = ac.createBuffer(1, ac.sampleRate * 3, ac.sampleRate), dd = b.getChannelData(0); for (let i = 0; i < dd.length; i++) dd[i] = Math.random() * 2 - 1; n.buffer = b; n.loop = true; const fl = ac.createBiquadFilter(); fl.type = 'bandpass'; fl.frequency.value = freq; fl.Q.value = .7; const g = ac.createGain(); g.gain.value = 0; g.gain.linearRampToValueAtTime(vol, ac.currentTime + 1.2); n.connect(fl).connect(g).connect(ac.destination); n.start(); snd.w = { n, g }; }
       if (!on && snd.w) { const w = snd.w; snd.w = null; w.g.gain.linearRampToValueAtTime(0, ac.currentTime + 1); setTimeout(() => { try { w.n.stop(); } catch (x) {} }, 1200); } },
   };
-  const say = (t, small) => { cap.classList.remove('on'); setTimeout(() => { cap.innerHTML = `${t.startsWith('﴿') ? `<span class="ayah">${esc(t)}</span>` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`; cap.classList.add('on'); }, 350); };
-  const api = { svg, el, snd, say, st, timers: [], later(fn, ms) { api.timers.push(setTimeout(fn, ms)); } };
+  let hush = false, said = null;
+  const say = (t, small) => { if (hush) { said = [t, small]; return; } cap.classList.remove('on'); setTimeout(() => { cap.innerHTML = `${t.startsWith('﴿') ? `<span class="ayah">${esc(t)}</span>` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`; cap.classList.add('on'); }, 350); };
+  const api = { svg, el, snd, say, st, timers: [], later(fn, ms) { if (api.q) return void api.q.push([ms || 0, fn]); api.timers.push(setTimeout(fn, ms)); } };
   const scene = f.build(api), B = scene.beats;
   bars.innerHTML = B.map(() => '<i><b></b></i>').join('');
   let n = -1, timer = 0, paused = false, left = 0, t0 = 0;
   const prog = () => [...bars.children].forEach((x, i) => { x.classList.toggle('done', i < n); const b = x.firstChild;
-    if (i === n) { b.style.transition = 'none'; b.style.width = '0'; requestAnimationFrame(() => { b.style.transition = `width ${B[n].ms}ms linear`; b.style.width = '100%'; }); }
+    if (i === n) { const ms = B[n].ms; b.style.transition = 'none'; b.style.width = '0'; requestAnimationFrame(() => { b.style.transition = `width ${ms}ms linear`; b.style.width = '100%'; }); }
     else if (i > n) { b.style.transition = 'none'; b.style.width = '0'; } });
   const step = () => { n++; if (n >= B.length) { st.classList.add('over'); cap.classList.remove('on'); return; } prog(); B[n].go(); left = B[n].ms; t0 = Date.now(); timer = setTimeout(step, left); };
   const stop = () => { clearTimeout(timer); api.timers.forEach(clearTimeout); api.timers = []; snd.noise(false); };
@@ -125,7 +126,21 @@ function wireFilm(f) {
     const cb = bars.children[n] && bars.children[n].firstChild;
     if (paused) { clearTimeout(timer); left -= Date.now() - t0; if (cb) { cb.style.width = getComputedStyle(cb).width; cb.style.transition = 'none'; } if (ac) ac.suspend(); }
     else { t0 = Date.now(); timer = setTimeout(step, Math.max(300, left)); if (cb) { cb.style.transition = `width ${left}ms linear`; cb.style.width = '100%'; } if (ac) ac.resume(); } };
-  st.onclick = toggle; st.onkeydown = ev => { if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); toggle(); } };
+  // Tap left / swipe left = next beat, right = the one before: reset and replay the earlier beats at once, then play.
+  const jump = i => { if ($('ijStart') || i < 0 || i > B.length) return;
+    stop(); paused = false; st.classList.remove('paused', 'over'); if (ac && ac.state === 'suspended') ac.resume();
+    const m = muted; scene.reset(); said = null; cap.classList.remove('on');
+    K.replayBeats(st, api, B, i, on => { hush = on; muted = on ? true : m; if (!on) { snd.noise(false); } });
+    if (i >= B.length) { n = B.length - 1; prog(); n = B.length; [...bars.children].forEach(x => x.classList.add('done')); st.classList.add('over'); cap.classList.remove('on'); return; }
+    if (said) say(...said);
+    n = i - 1; step(); if (still()) clearTimeout(timer); };
+  const play = () => { if (!$('ijStart')) return false; $('ijGo').click(); return true; };
+  K.stageNav(st, { next: () => play() || jump(st.classList.contains('over') ? B.length + 1 : n + 1),
+    prev: () => play() || jump(st.classList.contains('over') ? B.length - 1 : n - 1),
+    toggle: () => play() || (still() ? jump(st.classList.contains('over') ? 0 : n + 1) : toggle()) });
+  const share = () => { K.stageShare({ k: 'note', label: K.SEC[S_ID] ? K.SEC[S_ID].t : '', title: e.t, text: `${f.end[0]}\n${f.end[1]}`, at: e.v && e.v[0] ? { s: e.v[0].s, a: e.v[0].a, q: e.v[0].q } : null, num: e.v && e.v[0] ? e.v[0].s : null, link: `${S_ID}/e/${e.id}`, src: [...new Set((e.src || []).map(x => x.n))].join('، '), id: 'ijf' + e.id }); };
+  $('ijShr').onclick = ev => { ev.stopPropagation(); share(); };
+  $('ijShare').onclick = ev => { ev.stopPropagation(); share(); };
   $('ijMute').onclick = ev => { ev.stopPropagation(); muted = !muted; $('ijMute').setAttribute('aria-pressed', String(muted)); if (muted) snd.noise(false); };
   // Leaving the entry stops the scene and its sound.
   const off = () => { stop(); if (ac) ac.close().catch(() => {}); window.removeEventListener('hashchange', off); };

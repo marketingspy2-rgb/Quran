@@ -128,8 +128,8 @@ function stop() { clearTimeout(film.timer); film.timer = 0; }
 function filmScreen(s, d, id) {
   const F = (d.films || []).find(f => f.id === id); if (!F) return K.notFound(s);
   const reduce = still(), N = F.s.length;
-  K.root().innerHTML = `<div class="fd-film"><div class="x-top"><a class="round" href="#${s}" aria-label="سكّر">${ic.x}</a><span class="fd-film-t">${esc(F.t)}</span><span></span></div>
-    <div class="fd-stage" id="fdStage" role="button" tabindex="0" aria-label="إيقاف أو تشغيل">
+  K.root().innerHTML = `<div class="fd-film"><div class="x-top"><a class="round" href="#${s}" aria-label="سكّر">${ic.x}</a><span class="fd-film-t">${esc(F.t)}</span><button class="round" id="fdTopShare" type="button" aria-label="شارك المشهد">${I.share}</button></div>
+    <div class="fd-stage" id="fdStage" role="button" tabindex="0" aria-label="المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف">
       <svg class="fd-art" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${ART[F.id] ? ART[F.id]() : stars()}</svg>
       <p class="fd-big" id="fdBig" aria-hidden="true"></p>
       <div class="fd-cap" id="fdCap" aria-live="polite"></div>
@@ -137,7 +137,7 @@ function filmScreen(s, d, id) {
       <span class="fd-pause" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></span>
     </div>
     <div class="fd-bar" aria-hidden="true">${F.s.map(() => '<i></i>').join('')}<i></i></div>
-    ${reduce ? '<p class="fd-hint">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للمشهد اللي بعده.</p>' : ''}
+    ${reduce ? '<p class="fd-hint">الحركة متوقفة في جهازك: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها.</p>' : '<p class="fd-hint">اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها، ووسطها للإيقاف.</p>'}
     <details class="x-src fd-src"><summary>${I.book}<span>الأحاديث في هالفيلم <b>${AR(F.hd.length)}</b></span></summary>
       ${F.hd.map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}${x.g && !/^رواه/.test(x.g) ? `، ${esc(x.g)}` : ''}</b>«${esc(x.q)}»</p>`).join('')}
       <p class="x-src-note">قسنا الأشياء الدنيوية فقط (الجبل، والأيام، والبحر)، والأجر نفسه غيب ما نعطيه رقم.</p></details>
@@ -167,18 +167,19 @@ function filmScreen(s, d, id) {
       <p class="fd-say">${esc(F.end.say)}</p><div class="fd-acts"><button class="btn primary" id="fdAgain" type="button">شغّله مرة ثانية</button>${share ? '<button class="btn ghost" id="fdShare" type="button">شارك</button>' : ''}</div></div>`;
     $('fdAgain').onclick = ev => { ev.stopPropagation(); film.at = 0; film.paused = false; st0.classList.remove('paused'); scene(); };
     if ($('fdShare')) $('fdShare').onclick = ev => { ev.stopPropagation(); share(); };
-    $('fdEnd').onclick = ev => ev.stopPropagation();
   }
-  const share = typeof SHARE !== 'undefined' ? () => { const v = F.end.v[0], [vs, va] = v.n.split(':'); SHARE.open({ k: 'note', label: K.SEC[s].t, title: F.t, text: `${F.k}: ${F.s.map(x => x.c).slice(0, 3).join('، ')}`, at: { s: +vs, a: va, q: v.q }, num: +vs, link: `${s}/f/${F.id}`, src: [...new Set(F.hd.map(x => x.n))].join('، '), id: 'fdf' + F.id }); } : null;
+  const share = () => { const v = F.end.v[0], [vs, va] = v.n.split(':'); K.stageShare({ k: 'note', label: K.SEC[s].t, title: F.t, text: `${F.k}: ${F.s.map(x => x.c).slice(0, 3).join('، ')}`, at: { s: +vs, a: va, q: v.q }, num: +vs, link: `${s}/f/${F.id}`, src: [...new Set(F.hd.map(x => x.n))].join('، '), id: 'fdf' + F.id }); };
   function next(ms) { stop(); if (!film.paused && !reduce) film.timer = setTimeout(() => { film.at++; scene(); }, ms); }
-  const tap = () => {
+  // Jump to a shot (N is the end screen): it shows at once, and its timer starts again unless the film is paused.
+  const go = i => { if (gone() || i < 0 || i > N || i === film.at) return; stop(); film.at = i; $('fdEnd').innerHTML = ''; scene(); };
+  const toggle = () => {
     if (film.at >= N) return;
-    if (reduce) { film.at++; return scene(); }
+    if (reduce) return go(film.at + 1);
     film.paused = !film.paused; st0.classList.toggle('paused', film.paused);
     if (film.paused) stop(); else next(1200);
   };
-  st0.onclick = tap;
-  st0.onkeydown = ev => { if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); tap(); } };
+  K.stageNav(st0, { next: () => go(film.at + 1), prev: () => go(film.at - 1), toggle });
+  $('fdTopShare').onclick = ev => { ev.stopPropagation(); share(); };
   film.at = 0; film.paused = false; scene();
 }
 addEventListener('hashchange', () => { if (!/^#fadl\/f\//.test(location.hash)) stop(); });

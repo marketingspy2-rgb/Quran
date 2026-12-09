@@ -267,3 +267,16 @@ mark.x-gw{background:none;color:var(--x);text-decoration:underline;text-decorati
 :root[data-theme="dark"] .x-word.ok,:root[data-theme="dark"] .x-opt.ok{background:hsl(150 30% 16%);color:hsl(150 50% 75%)}
 :root[data-theme="dark"] .x-word.no,:root[data-theme="dark"] .x-opt.no{background:hsl(8 35% 17%);color:hsl(8 70% 78%)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="paper"]) :is(.x-word.ok,.x-opt.ok){background:hsl(150 30% 16%);color:hsl(150 50% 75%)}:root:not([data-theme="light"]):not([data-theme="paper"]) :is(.x-word.no,.x-opt.no){background:hsl(8 35% 17%);color:hsl(8 70% 78%)}}
+
+/* Film stages: faint arrows at the edges (next on the left, back on the right) shown for a moment and on hover. */
+.sn-on{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.sn-edge{position:absolute;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.28);color:#fff;opacity:0;transition:opacity .5s;pointer-events:none;z-index:6}
+.sn-edge svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.sn-l{left:10px}.sn-r{right:10px}
+.sn-hint .sn-edge{opacity:.75}
+@media (hover:hover){.sn-on:hover .sn-edge{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.sn-edge{transition:none}}
+.sn-jump,.sn-jump *{transition:none!important;animation-play-state:paused!important}
+.sn-shr{left:56px!important}
+.sn-shr svg{fill:none!important;stroke:#fff;stroke-width:2!important;stroke-linecap:round;stroke-linejoin:round}
+.sn-end-shr{background:transparent!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)}

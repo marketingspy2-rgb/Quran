@@ -48,8 +48,8 @@
 "${ic.link}More on this</span>"
 ],
 [
-"aria-label=\"${esc(f.label || 'مشهد متحرك')}: اضغط للإيقاف المؤقت\"",
-"aria-label=\"${esc(f.label || 'Animated scene')}: tap to pause\""
+"aria-label=\"${esc(f.label || 'مشهد متحرك')}: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها، ووسطها للإيقاف\"",
+"aria-label=\"${esc(f.label || 'Animated scene')}: tap right for the next shot, left for the one before, the middle to pause\""
 ],
 [
 "aria-label=\"الصوت\"",
@@ -666,5 +666,8 @@
 [
 "el('rect', { x: -38, y: -17, width: 76, height: 30, rx: 15 }, g);",
 "el('rect', { x: -48, y: -17, width: 96, height: 30, rx: 15 }, g);"
-]
+],
+["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""],
+["id=\"ijShare\" class=\"sn-end-shr\">شارك</button>", "id=\"ijShare\" class=\"sn-end-shr\">Share</button>"],
+["map(x => x.n))].join('، '), id: 'ijf'", "map(x => x.n))].join(', '), id: 'ijf'"]
 ]
