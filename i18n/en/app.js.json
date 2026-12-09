@@ -586,5 +586,9 @@
 [
 "    name.story = STORY_LABEL; name.dakhil = 'أسئلة من داخلك'; // «أسئلة من داخلك» is not filed under «الشبهات» in results",
 "    name.story = STORY_LABEL; name.dakhil = 'Questions from within';"
+],
+[
+"const NAV_T = { next: 'التالية', prev: 'السابقة', pages: 'قلّب الصفحة', turn: 'الحلقات', parts: 'حلقات السورة', keys: 'تقدر تقلّب بالأسهم كمان' };",
+"const NAV_T = { next: 'Next', prev: 'Previous', pages: 'Turn the page', turn: 'Parts', parts: 'Parts of this surah', keys: 'The arrow keys turn pages too' };"
 ]
 ]

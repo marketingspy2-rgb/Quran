@@ -131,7 +131,9 @@
   </div>
   <div class="sheet-body" id="sheetBody">
     <div class="recap" id="recap" hidden></div>
-    <nav class="pgbar" id="pgBar" aria-label="صفحات السورة" hidden></nav>
+    <div class="r-side" id="rSide">
+      <nav class="pgbar" id="pgBar" aria-label="صفحات السورة" hidden></nav>
+    </div>
     <div id="rBody" class="prose"></div>
     <!-- a first-ever visit opens on a story, not on a welcome screen: after the story, one line says where the visitor is and the way to the rest (shown by html[data-new]); nothing stands between the cover and the first line -->
     <aside class="hi" id="hi"><p><b>أهلًا بك في قصص السور</b><span>كل سورة في القرآن محكية لك قصة من أولها لآخرها، وهذي وحدة منها.</span></p><div class="hi-acts"><a class="hi-all" href="#library">تصفّح كل السور</a><a class="lang-sw" href="en/index.html" lang="en" hreflang="en" data-lang="en">English</a></div></aside>
@@ -163,6 +165,7 @@
       <p class="toast-inline" id="copied" aria-live="polite"></p>
       <details class="sources" id="rSourcesWrap"><summary>المصادر وملاحظات التوثيق <span>· القصة مسودة لسه ما راجعها مختص شرعي، وبعض التأملات تحتاج توثيق</span></summary><div id="rSources"></div></details>
     </div>
+    <aside class="r-end" id="rEnd"><nav class="r-nav" id="rNav" aria-label="الصفحات والحلقات"></nav></aside>
   </div>
 
   <div class="pg-hint" id="pgHint" hidden aria-hidden="true"><span class="pg-hand"><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-1.5a1.5 1.5 0 013 0V11m0-1a1.5 1.5 0 013 0v4.5a6 6 0 01-6 6h-1a6 6 0 01-4.7-2.3L4.2 15a1.6 1.6 0 012.4-2.1L9 15"/></svg></span><span>اسحب يمين للصفحة الجاية، ويسار للي قبلها</span></div>
