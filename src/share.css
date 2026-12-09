@@ -57,3 +57,9 @@ figure.art>.sh-mk.on-img{position:absolute;top:10px;inset-inline-end:10px;backgr
 @keyframes sh-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.sh-sheet{transition:none}.sh-pill.bump,.sh-load,.sh-busy i{animation:none}}
 .pill.sh-series{border:0;cursor:pointer;color:inherit;height:auto}
+/* a verse's sheet: «الآية مع شرحها» (carousel) or «الآية بس» (one card) */
+.sh-tabs{display:flex;gap:4px;padding:4px;margin:0 0 14px;border-radius:14px;background:color-mix(in srgb,var(--text) 7%,transparent)}
+.sh-tabs button{flex:1;border:0;background:none;color:var(--soft);font:inherit;font-size:15px;font-weight:700;padding:10px 8px;border-radius:11px;cursor:pointer;min-height:44px}
+.sh-tabs button[aria-selected="true"]{background:var(--surface);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.sh-tabs button:focus-visible{outline:2px solid var(--accent,currentColor);outline-offset:2px}
+.cr-len{margin-top:8px}
