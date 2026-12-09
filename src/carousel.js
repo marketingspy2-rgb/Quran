@@ -457,13 +457,28 @@ function drawSlide(P, B, list, i, n, pal) {
   if (B.mark) HAWIYA.mark(x, { W: B.F.w, y: B.mark.y, side: B.side, ground: 'paper', colour: pal[1] });
   return c;
 }
+// the short version names the books only, without the quoted words
+const srcList = P => P.short ? [...new Set(P.src.map(x => x.split(/[:«]/)[0].trim()).filter(Boolean))] : P.src;
 function sourcesPieces(x, B, P) {
   const blocks = [{ t: 'h', text: T.sources }];
-  P.src.forEach(s => blocks.push({ t: 'li', text: s.length > 260 ? s.slice(0, 258).replace(/\s\S*$/, '') + '…' : s }));
+  srcList(P).forEach(s => blocks.push({ t: 'li', text: s.length > 260 ? s.slice(0, 258).replace(/\s\S*$/, '') + '…' : s }));
   if (P.hasVerse) blocks.push({ t: 'li', text: T.verseSrc });
   // doubts, rulings and the Names of Allah: the pictures carry the review status too, since they travel without the app
   if (SENSITIVE.test(location.hash)) blocks.push({ t: 'li', text: STATUS.pic });
   return blocks;
+}
+
+function shortBlocks(bs) {
+  const keep = new Set();
+  const v = bs.findIndex(b => b.t === 'verse');
+  if (v >= 0) keep.add(v);
+  let words = 0;
+  // a thought is a real paragraph: not the draft note, not a one-line label or a verse reference
+  for (let i = 0; i < bs.length && words < 60; i++) {
+    const b = bs[i], n = b.t === 'p' ? String(b.text).split(/\s+/).length : 0;
+    if (n >= 10 && !String(b.text).startsWith(STATUS.t.slice(0, 12))) { keep.add(i); words += n; }
+  }
+  return bs.filter((_, i) => keep.has(i));
 }
 
 // Builds every slide of the screen, part by part. Returns { parts: [[canvas...]...], total }.
@@ -474,11 +489,13 @@ async function build(P, fmtKey, onEach) {
   if (HW) await HAWIYA.ready();
   const meas = frame({ w: 10, h: 10 }).getContext('2d');
   try { await Promise.all(['400', '500', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Vazirmatn`, 'آب'))); } catch (e) {}
-  const body = P.blocks.filter(b => b.t !== 'h1' || b.text !== P.titleText);
-  let slides = paginate(meas, body, B.F, B, { whole: !!P.verseMode });
-  // X takes four pictures: the cover, the first two slides (the verse and the start of its explanation), and an end
-  // slide that says the rest is behind the link, with the sources
-  const short = P.short && slides.length > 2;
+  let body = P.blocks.filter(b => b.t !== 'h1' || b.text !== P.titleText);
+  // «مختصر»: the cover (title and its opening line), the first verse, and the first thought (whole paragraphs, about
+  // sixty words), then an end slide that says the rest is behind the link, with the sources. Four pictures at most,
+  // which is what X takes. Nothing is reworded: every line is the text as written and reviewed.
+  if (P.short) body = shortBlocks(body);
+  let slides = paginate(meas, body, B.F, B, { whole: !!(P.verseMode || P.short) });
+  const short = !!P.short;
   if (short) slides = slides.slice(0, 2);
   const tail = paginate(meas, [...(short ? [{ t: 'end', text: TV.more }] : []), ...sourcesPieces(meas, B, P)], B.F, B);
   // the sources go on the last slide if they fit, else on their own
@@ -574,15 +591,16 @@ function sheet() {
   $('crBody').innerHTML = `${V ? `<div class="sh-tabs" role="tablist">${TV.tabs.map((t, i) => `<button type="button" role="tab" data-ct="${i}" aria-selected="${i === 0}">${t}</button>`).join('')}</div>` : ''}<p class="sh-k">${esc(S.P.kickerText || '')}</p><h2 class="sh-h" id="crH">${esc(S.P.titleText)}</h2>
     <p class="sh-sub" id="crSub">${ready ? T.sub(S.count) : T.making(S.done, S.total || 1)}</p>
     ${S.nParts > 1 ? `<div class="sh-lbl"><span>${T.part}</span><small>${T.partHelp}</small></div><div class="sh-chips">${Array.from({ length: S.nParts }, (_, k) => `<button class="sh-chip" type="button" data-cp="${k}" aria-pressed="${S.part === k}">${T.partOf(k + 1, S.nParts)}<small>${AR(S.parts[k] ? S.parts[k].length : 0)}</small></button>`).join('')}</div>` : ''}
-    <div class="cr-strip" id="crStrip">${(S.parts[S.part] || []).map((c, i) => `<figure class="cr-fr" style="aspect-ratio:${FMT[fmt].w}/${FMT[fmt].h}"><span class="sh-ord">${AR(i + 1)}</span>${S.urls[S.part] && S.urls[S.part][i] ? `<img src="${S.urls[S.part][i]}" alt="">` : ''}</figure>`).join('')}${ready ? '' : '<figure class="cr-fr cr-wait" style="aspect-ratio:' + FMT[fmt].w + '/' + FMT[fmt].h + '"></figure>'}</div>
+    <div class="sh-chips cr-mode">${TV.modes.map(([m, t]) => `<button class="sh-chip" type="button" data-cm="${m}" aria-pressed="${S.mode === m}">${t}<small>${TV.modeSub[m](n)}</small></button>`).join('')}</div>
+    <div class="cr-strip${S.mode === 'pick' && ready ? ' picking' : ''}" id="crStrip">${(S.parts[S.part] || []).map((c, i) => `<figure class="cr-fr${S.off.has(S.part + ':' + i) ? ' off' : ''}" style="aspect-ratio:${FMT[fmt].w}/${FMT[fmt].h}"><span class="sh-ord">${AR(i + 1)}</span>${S.urls[S.part] && S.urls[S.part][i] ? `<img src="${S.urls[S.part][i]}" alt="">` : ''}${S.mode === 'pick' && ready && i ? `<button type="button" class="cr-pick" data-ci="${i}" aria-pressed="${!S.off.has(S.part + ':' + i)}" aria-label="${TV.pickLbl(i + 1)}"></button>` : ''}</figure>`).join('')}${ready ? '' : '<figure class="cr-fr cr-wait" style="aspect-ratio:' + FMT[fmt].w + '/' + FMT[fmt].h + '"></figure>'}</div>
     <div class="sh-lbl"><span>${T.fmt}</span></div>
     <div class="sh-chips cr-fmt">${chips()}</div>
-    ${V ? `<div class="sh-chips cr-len">${TV.len.map((t, i) => `<button class="sh-chip" type="button" data-cl="${i}" aria-pressed="${!!S.P.short === !!i}">${t}<small>${i ? TV.lenSub(0)[1] : (S.P.short ? '' : TV.lenSub(n)[0])}</small></button>`).join('')}</div>` : ''}
     ${typeof HAWIYA !== 'undefined' ? HAWIYA.html() : ''}
     <div class="sh-acts">
-      <button class="btn primary" type="button" data-ca="save"${ready ? '' : ' disabled'}>${ICO}${ready ? T.save(n) : T.making(S.done, S.total || 1)}</button>
+      <button class="btn primary" type="button" data-ca="save"${ready ? '' : ' disabled'}>${ICO}${ready ? T.save(picked(n)) : T.making(S.done, S.total || 1)}</button>
+      <button class="btn ghost" type="button" data-ca="text">${TV.text}</button>
       <button class="btn ghost" type="button" data-ca="zip"${ready ? '' : ' disabled'}>${T.zip}</button>
-      ${V ? `<button class="btn ghost" type="button" data-ca="link">${TV.link}</button>` : ''}
+      <button class="btn ghost" type="button" data-ca="link">${TV.link}</button>
       <button class="btn ghost" type="button" data-ca="close">${T.close}</button>
     </div>
     <p class="sh-note">${T.note}</p>`;
@@ -626,9 +644,29 @@ function addFrame(k, i) {
   if (S.urls[k] && S.urls[k][i]) { const im = new Image(); im.src = S.urls[k][i]; im.alt = ''; fr.appendChild(im); }
   st.insertBefore(fr, w);
 }
+// «أختار بنفسي»: the pictures the reader took off stay out of what is saved or shared (the cover always stays)
+const picked = n => S.mode === 'pick' ? n - [...S.off].filter(x => x.startsWith(S.part + ':')).length : n;
 function filesOf(k) {
   const base = slug(S.P.titleText), pre = S.nParts > 1 ? `-${k + 1}` : '';
-  return S.blobs[k].map((b, i) => new File([b], `${base}${pre}-${String(i + 1).padStart(2, '0')}.jpg`, { type: 'image/jpeg' }));
+  const keep = S.blobs[k].map((b, i) => [b, i]).filter(([, i]) => S.mode !== 'pick' || !S.off.has(k + ':' + i));
+  return keep.map(([b], j) => new File([b], `${base}${pre}-${String(j + 1).padStart(2, '0')}.jpg`, { type: 'image/jpeg' }));
+}
+// The same content as a text message (WhatsApp and the like): full or short, verses with their reference, the
+// sources, and the page's link at the end.
+function asText() {
+  const P = S.P, out = [P.titleText];
+  if (P.subText) out.push(P.subText);
+  const bs = S.mode === 'short' ? shortBlocks(P.blocks) : P.blocks;
+  for (const b of bs) {
+    if (b.t === 'verse') out.push(`\uFD3F${(b.lines || []).join(' ')}\uFD3E${b.ref ? ' [' + b.ref + ']' : ''}${b.mean ? '\n' + b.mean : ''}`);
+    else if (b.t === 'h' || b.t === 'h1') out.push('*' + b.text + '*');
+    else if (b.t === 'li') out.push('• ' + b.text);
+    else if (b.text) out.push(b.text);
+  }
+  if (S.mode === 'short') out.push(TV.more);
+  if (P.src && P.src.length) out.push(T.sources + ': ' + srcList({ ...P, short: true }).join(RTL ? '\u061B ' : '; '));
+  out.push(location.href);
+  return out.join('\n\n');
 }
 async function saveZip() {
   const all = S.nParts > 1 ? S.blobs.flatMap((_, k) => filesOf(k).map(f => new File([f], `${T.part}-${k + 1}/${f.name}`.replace(/^[^/]*\//, `part-${k + 1}/`), { type: f.type }))) : filesOf(0);
@@ -643,7 +681,21 @@ async function onClick(e) {
   if (d.cp !== undefined) { S.part = +d.cp; sheet(); return; }
   if (d.ca === 'close') return close();
   if (d.ct === '1') { const sp = S.P.spec; close(); if (sp) SHARE.open({ ...sp, single: true }); return; }
-  if (d.cl !== undefined) { if (!!+d.cl === !!S.P.short) return; S.P.short = !!+d.cl; S.urls.forEach(l => (l || []).forEach(u => URL.revokeObjectURL(u))); run(); return; }
+  if (d.cm) {
+    if (d.cm === S.mode) return;
+    const was = S.mode; S.mode = d.cm;
+    // «كامل» and «أختار بنفسي» share the same pictures; «مختصر» draws its own
+    if ((was === 'short') !== (d.cm === 'short')) { S.P.short = d.cm === 'short'; S.off.clear(); S.urls.forEach(l => (l || []).forEach(u => URL.revokeObjectURL(u))); run(); }
+    else sheet();
+    return;
+  }
+  if (d.ci !== undefined) { const k = S.part + ':' + d.ci; S.off.has(k) ? S.off.delete(k) : S.off.add(k); sheet(); return; }
+  if (d.ca === 'text') {
+    const text = asText();
+    if (navigator.share) { try { await navigator.share({ text }); if (cfg.onSave) cfg.onSave(); return; } catch (er) { if (er && er.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(text); toast(TV.textDone); } catch (er) { toast(T.failed); }
+    return;
+  }
   if (d.ca === 'link') { try { await navigator.clipboard.writeText(location.href); toast(T.copied); } catch (er) { toast(location.href); } return; }
   if (d.ca === 'zip') return saveZip();
   if (d.ca === 'save') {
@@ -676,7 +728,7 @@ async function open(given) {
   start1(P);
 }
 function start1(P) {
-  S = { P, parts: [], blobs: [], urls: [], part: 0, nParts: 1, done: 0, total: 0, ready: false };
+  S = { mode: P.short ? 'short' : 'full', off: new Set(), P, parts: [], blobs: [], urls: [], part: 0, nParts: 1, done: 0, total: 0, ready: false };
   $('crSheet').hidden = false; $('crScrim').hidden = false;
   requestAnimationFrame(() => $('crSheet').classList.add('on'));
   run();
@@ -690,12 +742,15 @@ function start1(P) {
 const TV = {
   kicker: 'الآية مع شرحها',
   tabs: ['الآية مع شرحها', 'الآية بس'],
-  len: ['كاملة', 'لإكس'],
-  lenSub: n => [`${AR(n)} ${n > 10 || n < 3 ? 'صورة' : 'صور'}`, '٤ صور، إكس ما يقبل أكثر'],
+  modes: [['full', 'كامل'], ['short', 'مختصر'], ['pick', 'أختار بنفسي']],
+  modeSub: { full: n => `${AR(n)} ${n > 10 || n < 3 ? 'صورة' : 'صور'}`, short: () => '٤ صور، تناسب إكس', pick: () => 'اضغط الصورة تشيلها' },
+  pickLbl: i => `الصورة ${AR(i)}: اضغط تشيلها أو ترجعها`,
   words: 'معاني الكلمات',
   lateefa: 'لطيفة',
   more: 'هذا أول الشرح، وتكملته في الصفحة نفسها.',
   link: 'انسخ رابط الصفحة',
+  text: 'شاركها نص',
+  textDone: 'نسخنا النص، الصقه في واتساب',
 };
 const lt = {};
 const ltGet = f => lt[f] || (lt[f] = fetch(`lataif/${f}.json?v=${typeof VERSION !== 'undefined' ? VERSION : ''}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete lt[f]; return null; }));
@@ -747,7 +802,6 @@ async function verse(el, spec) {
   // the cover asks the question a lateefa on these ayat asks, else it opens with the verse's own first words
   P.titleText = hook || (opening.length > 9 ? opening.slice(0, 8).join(' ') + ' …' : opening.join(' '));
   P.subText = ref; P.kickerText = TV.kicker; P.headText = ref ? `${ref} · ${TV.kicker}` : TV.kicker;
-  P.short = false;
   open(P);
 }
 
