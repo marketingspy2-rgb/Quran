@@ -68,6 +68,49 @@ const ART = {
     ${L('glow', 'qf-fade', `<circle cx="400" cy="330" r="140" class="qf-halo"/>`)}`,
 };
 
+// ---------- one scene per «كان عليهم، وصار لنا» card: the grey card (what was on them) on the right, the gold card (what
+// became ours) slides in on the left. Each motif is drawn around (0,0) inside a 200×200 card. ----------
+const duo = (kan, sar, more = '') => `${L('stage', 'qf-sky', `<g class="qf-stars">${stars()}</g>`)}
+    ${L('kan', 'qf-fade', `<g transform="translate(600 330)"><rect x="-100" y="-100" width="200" height="200" rx="22" class="qf-card kan"/><g class="qf-m kan">${kan}</g><text y="142" class="qf-lbl small dim">كان عليهم</text></g>`)}
+    ${L('arrow', 'qf-fade', `<path d="M480 330 H320 M350 300 L320 330 L350 360" class="qf-arrow"/>`)}
+    ${L('sar', 'qf-swap', `<g transform="translate(200 330)"><rect x="-100" y="-100" width="200" height="200" rx="22" class="qf-card sar"/><g class="qf-m sar">${sar}</g><text y="142" class="qf-lbl small gold">وصار لنا</text></g>`)}
+    ${more}${L('glow', 'qf-fade', `<circle cx="200" cy="330" r="128" class="qf-halo2"/>`)}`;
+const at = (x, y, b) => `<g transform="translate(${x} ${y})">${b}</g>`;
+const t = (x, y, w, cls = '') => `<text x="${x}" y="${y}" class="qf-mt ${cls}">${w}</text>`;
+const door = open => open
+  ? `<path d="M-40 70 V-60 H40 V70"/><path d="M-40 -60 L-10 -48 V82 L-40 70Z" class="f"/>${[-30, 0, 30].map(a => `<path d="M10 0 l${Math.round(60 * Math.cos(a * Math.PI / 180))} ${Math.round(60 * Math.sin(a * Math.PI / 180))}" class="ray"/>`).join('')}`
+  : `<path d="M-40 70 V-60 H40 V70Z" class="f"/><path d="M-55 0 H55" class="bar"/><circle cx="25" cy="10" r="5"/>`;
+const plate = (fruit, x = 0, y = 0) => at(x, y, `<ellipse rx="62" ry="22" cy="30"/>${fruit ? [-26, 0, 26].map((fx, i) => `<circle cx="${fx}" cy="${10 - (i % 2) * 14}" r="15" class="f"/>`).join('') : ''}`);
+const cloth = hole => `<path d="M-60 -55 Q0 -70 60 -55 L55 60 Q0 45 -55 60Z"/>${hole ? '<path d="M-12 -10 h30 v32 h-30z" class="cut"/>' : [[-20, -5], [10, 12], [28, -18]].map(([x, y]) => `<path d="M${x} ${y - 12} q9 13 0 18 q-9 -5 0 -18z" class="f"/>`).join('')}`;
+const page = ok => `<rect x="-50" y="-65" width="100" height="130" rx="8"/>${[-35, -15, 5].map(y => `<path d="M-30 ${y} H30"/>`).join('')}${ok ? '<g transform="translate(28 40)"><circle r="24" class="f"/><path d="M-10 0l7 7 13-14" class="ink"/></g>' : '<path d="M14 26 l26 26 M40 26 l-26 26" class="xx"/>'}`;
+const sun = (x, y) => at(x, y, `<circle r="13" class="f"/>${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path d="M${Math.round(19 * Math.cos(a * Math.PI / 180))} ${Math.round(19 * Math.sin(a * Math.PI / 180))} l${Math.round(7 * Math.cos(a * Math.PI / 180))} ${Math.round(7 * Math.sin(a * Math.PI / 180))}"/>`).join('')}`);
+const moon = (x, y) => at(x, y, `<circle r="16" class="f"/><circle cx="9" cy="-6" r="14" class="ink2"/>`);
+Object.assign(ART, {
+  'q-diya': () => duo(`<path d="M0 70 V-60"/><path d="M-14 -46 L0 -64 L14 -46"/>${t(0, 92, 'قصاص', 'dim')}`,
+    `<path d="M0 75 V20 M0 20 L-55 -45 M0 20 V-55 M0 20 L55 -45"/>${t(-62, -58, 'دية')}${t(0, -66, 'عفو')}${t(64, -58, 'قصاص')}`),
+  'q-tawba': () => duo(door(false), door(true)),
+  'q-tayyibat': () => duo(`${plate(true, 0, -10)}<path d="M-60 -60 L60 50" class="xx"/>`, plate(true, 0, -10)),
+  'q-masjid': () => duo(`<path d="M-30 50 V-10 L0 -40 L30 -10 V50Z" class="f"/><path d="M-80 52 H80" stroke-dasharray="6 10"/>`,
+    `<path d="M-85 40 Q0 20 85 40"/>${[-60, -25, 10, 45].map((x, i) => `<rect x="${x}" y="${-10 - (i % 2) * 34}" width="22" height="34" rx="5" class="f"/>`).join('')}`,
+    L('sand', 'qf-fade', at(200, 330, [...Array(16)].map((_, i) => `<circle cx="${-70 + (i * 37) % 140}" cy="${50 + (i % 3) * 9}" r="3.5" class="qf-sand"/>`).join('')))),
+  'q-ghanaim': () => duo(`${[[-40, 40], [0, 40], [40, 40], [-20, 5], [20, 5]].map(([x, y]) => `<rect x="${x - 18}" y="${y}" width="36" height="30" rx="4"/>`).join('')}`,
+    `<path d="M-60 0 H60 L45 70 H-45Z"/>${[-30, 0, 30].map(x => `<circle cx="${x}" cy="-8" r="16" class="f"/>`).join('')}`,
+    L('fire', 'qf-rise', at(600, 330, `<path d="M0 -80 C30 -45 45 -25 30 5 C55 -10 50 -40 45 -50 C70 -20 60 30 0 35 C-60 30 -65 -20 -40 -50 C-45 -30 -35 -10 -25 -5 C-40 -35 -20 -60 0 -80Z" class="qf-flame"/>`))),
+  'q-najasa': () => duo('<path d="M-60 -55 Q0 -70 60 -55 L55 60 Q0 45 -55 60Z"/>', cloth(false), L('cut', 'qf-fade', at(600, 330, `<path d="M-12 -10 h30 v32 h-30z" class="qf-cut"/><g transform="translate(40 -40) rotate(30)"><circle cx="-8" cy="22" r="8" class="qf-sc"/><circle cx="8" cy="22" r="8" class="qf-sc"/><path d="M-4 15 L6 -25 M4 15 L-6 -25" class="qf-sc"/></g>`))),
+  'q-haid': () => duo(`<circle r="48"/>${[[-20, -18], [22, -18], [0, 22]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="12" class="f"/>`).join('')}<circle cx="-78" cy="60" r="12" class="f"/>`,
+    `<circle r="48"/>${[[-22, -20], [22, -20], [-24, 20], [24, 20]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="12" class="f"/>`).join('')}`),
+  'q-nafs': () => duo(`<path d="M-60 20 C-80 -20 -40 -50 -15 -35 C0 -70 50 -60 50 -25 C85 -25 80 25 50 28 C40 50 -40 50 -60 20Z"/>${[...Array(9)].map((_, i) => `<circle cx="${-40 + (i % 3) * 30 + (i > 5 ? 10 : 0)}" cy="${-20 + Math.floor(i / 3) * 18}" r="6" class="f"/>`).join('')}`,
+    `<path d="M-60 20 C-80 -20 -40 -50 -15 -35 C0 -70 50 -60 50 -25 C85 -25 80 25 50 28 C40 50 -40 50 -60 20Z" opacity=".55"/><g transform="translate(5 0)"><circle r="24" class="f"/><path d="M-10 0l7 7 13-14" class="ink"/></g>`,
+    L('heavy', 'qf-drop', at(600, 330, `<path d="M-40 60 H40 L30 90 H-30Z" class="qf-block"/>`))),
+  'q-nisyan': () => duo(page(false), page(true)),
+  'q-baqara': () => duo(`<path d="M-80 -60 L-8 60 M80 -60 L8 60"/>`, `<path d="M-70 70 L-50 -60 M70 70 L50 -60"/><path d="M0 60 V-50" stroke-dasharray="10 12"/>`,
+    L('ask', 'qf-fade', [[560, 260], [600, 240], [640, 262], [600, 300]].map(([x, y], i) => `<text x="${x}" y="${y}" class="qf-ask" style="--d:${i * .3}s">؟</text>`).join(''))),
+  'q-rahbaniyya': () => duo(`<path d="M-22 70 V-50 L0 -70 L22 -50 V70Z" class="f"/><rect x="-6" y="-30" width="12" height="18" class="ink2"/><path d="M-80 72 H80"/>`,
+    `${sun(-40, -38)}${moon(42, -38)}${moon(-40, 40)}${sun(42, 40)}`),
+  'q-rukhas': () => duo(`<path d="M-70 70 C60 70 60 30 -40 25 S60 -20 40 -40 S-60 -60 70 -70"/><circle cx="70" cy="-70" r="8" class="f"/>`,
+    `<path d="M-70 60 L60 -50"/><circle cx="60" cy="-50" r="10" class="f"/><circle cx="-70" cy="60" r="6"/>`),
+});
+
 // ---------- the scene player ----------
 const P = { timer: 0, at: 0, paused: false };
 const halt = () => { clearTimeout(P.timer); P.timer = 0; };
