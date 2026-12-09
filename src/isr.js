@@ -44,8 +44,8 @@ const halt = () => { clearTimeout(P.timer); P.timer = 0; };
 function sceneScreen(s, d, id) {
   const F = (d.films || []).find(f => f.id === id); if (!F || !ART[F.id]) return K.notFound(s);
   const reduce = still(), N = F.s.length;
-  K.root().innerHTML = `<div class="qf-film"><div class="x-top"><a class="round" href="#${s}" aria-label="سكّر">${ic.x}</a><span class="qf-film-t">${esc(F.t)}</span><span></span></div>
-    <div class="qf-stage" id="qfStage" role="button" tabindex="0" aria-label="إيقاف أو تشغيل">
+  K.root().innerHTML = `<div class="qf-film"><div class="x-top"><a class="round" href="#${s}" aria-label="سكّر">${ic.x}</a><span class="qf-film-t">${esc(F.t)}</span><button class="round" id="qfTopShare" type="button" aria-label="شارك المشهد">${I.share}</button></div>
+    <div class="qf-stage" id="qfStage" role="button" tabindex="0" aria-label="المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف">
       <svg class="qf-art" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ART[F.id]()}</svg>
       <p class="qf-big" id="qfBig" aria-hidden="true"></p>
       <div class="qf-cap" id="qfCap" aria-live="polite"></div>
@@ -53,7 +53,7 @@ function sceneScreen(s, d, id) {
       <span class="qf-pause" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></span>
     </div>
     <div class="qf-bar" aria-hidden="true">${F.s.map(() => '<i></i>').join('')}</div>
-    ${reduce ? '<p class="qf-hint">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للي بعده.</p>' : '<p class="qf-hint">اضغط على المشهد عشان توقفه أو تكمله.</p>'}
+    ${reduce ? '<p class="qf-hint">الحركة متوقفة في جهازك: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها.</p>' : '<p class="qf-hint">اضغط يسار المشهد للقطة اللي بعدها، ويمينه للي قبلها، ووسطه للإيقاف.</p>'}
     <details class="x-src"><summary>${I.book}<span>الحديث اللي يحكيه المشهد <b>${esc(F.hdHead || 'صحيح مسلم')}</b></span></summary>
       ${F.hdNote ? `<p class="x-src-note">${esc(F.hdNote)}</p>` : ''}
       ${F.hd.map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}</b>«${esc(x.q)}»</p>`).join('')}
@@ -81,19 +81,22 @@ function sceneScreen(s, d, id) {
     halt(); $('qfCap').classList.remove('in'); $('qfBig').classList.remove('in');
     st0.classList.add('done');
     $('qfEnd').innerHTML = `<div>${F.end.v.map(v => `<p class="qf-v">﴿${esc(v.q)}﴾</p><small>سورة ${d.names[+v.n.split(':')[0] - 1]} · ${AR(v.n.split(':')[1])}</small>`).join('')}
-      <p class="qf-say">${esc(F.end.say)}</p><div class="qf-acts"><button class="btn primary" id="qfAgain" type="button">شغّله مرة ثانية</button></div></div>`;
+      <p class="qf-say">${esc(F.end.say)}</p><div class="qf-acts"><button class="btn primary" id="qfAgain" type="button">شغّله مرة ثانية</button><button class="btn ghost" id="qfShare" type="button">شارك</button></div></div>`;
     $('qfAgain').onclick = ev => { ev.stopPropagation(); P.at = 0; P.paused = false; st0.classList.remove('paused'); scene(); };
-    $('qfEnd').onclick = ev => ev.stopPropagation();
+    $('qfShare').onclick = ev => { ev.stopPropagation(); share(); };
   }
+  const share = () => { const v = F.end.v[0], [vs, va] = v.n.split(':'); K.stageShare({ k: 'note', label: K.SEC[s].t, title: F.t, text: `${F.s.map(x => x.c).slice(0, 4).join('، ')}.\n\n${F.end.say}`, at: { s: +vs, a: va, q: v.q }, num: +vs, link: `${s}/f/${F.id}`, src: F.hdHead || 'صحيح مسلم', id: 'qff' + F.id }); };
   function next(ms) { halt(); if (!P.paused && !reduce) P.timer = setTimeout(() => { P.at++; scene(); }, ms); }
-  const tap = () => {
+  // Jump to a shot (N is the end screen): it shows at once, and its timer starts again unless the scene is paused.
+  const go = i => { if (gone() || i < 0 || i > N || i === P.at) return; halt(); P.at = i; $('qfEnd').innerHTML = ''; scene(); };
+  const toggle = () => {
     if (P.at >= N) return;
-    if (reduce) { P.at++; return scene(); }
+    if (reduce) return go(P.at + 1);
     P.paused = !P.paused; st0.classList.toggle('paused', P.paused);
     if (P.paused) halt(); else next(1200);
   };
-  st0.onclick = tap;
-  st0.onkeydown = ev => { if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); tap(); } };
+  K.stageNav(st0, { next: () => go(P.at + 1), prev: () => go(P.at - 1), toggle });
+  $('qfTopShare').onclick = ev => { ev.stopPropagation(); share(); };
   P.at = 0; P.paused = false; scene();
 }
 addEventListener('hashchange', () => { if (!/^#qadfaalt\/f\//.test(location.hash)) halt(); });

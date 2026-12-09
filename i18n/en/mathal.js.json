@@ -40,8 +40,8 @@
 "${v ? `<span class=\"mt-card-s\">Surah ${d.names[v.s - 1]} · ${ayahLabel(v.a)}${FILMS[e.film || e.id] ? ` <i class=\"mt-card-f\">${ic.play}Film</i>` : ''}</span>` : ''}"
 ],
 [
-"<div class=\"mt-end\" id=\"mtEnd\"><p class=\"v\">${esc(f.end[0])}</p><p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"mtAgain\">شاهد مرة ثانية</button></div>",
-"<div class=\"mt-end\" id=\"mtEnd\"><p class=\"v\" lang=\"ar\" dir=\"rtl\">${esc(f.end[0])}</p>${f.end[2] ? `<span class=\"v-en\" data-saheeh=\"${f.end[2]}\"></span>` : ''}<p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"mtAgain\">Watch again</button></div>"
+"<div class=\"mt-end\" id=\"mtEnd\"><p class=\"v\">${esc(f.end[0])}</p><p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"mtAgain\">شاهد مرة ثانية</button><button type=\"button\" id=\"mtShare\" class=\"sn-end-shr\">شارك</button></div>",
+"<div class=\"mt-end\" id=\"mtEnd\"><p class=\"v\" lang=\"ar\" dir=\"rtl\">${esc(f.end[0])}</p>${f.end[2] ? `<span class=\"v-en\" data-saheeh=\"${f.end[2]}\"></span>` : ''}<p class=\"r\">${esc(f.end[1])}</p><button type=\"button\" id=\"mtAgain\">Watch again</button><button type=\"button\" id=\"mtShare\" class=\"sn-end-shr\">Share</button></div>"
 ],
 [
 "<section class=\"mt-els\" aria-label=\"من وين أخذ القرآن صوره؟\"><h2 class=\"x-h2\">من وين أخذ القرآن صوره؟<small>اختر عنصر، وشوف كل الأمثال اللي فيه</small></h2>",
@@ -252,8 +252,8 @@
 "'The worshipper and the worshipped, the thief and the robbed… all weak'"
 ],
 [
-"aria-label=\"فيلم المثل: اضغط للإيقاف المؤقت\">",
-"aria-label=\"The parable's film: tap to pause\">"
+"aria-label=\"فيلم المثل: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها، ووسطها للإيقاف\">",
+"aria-label=\"The parable's film: tap right for the next shot, left for the one before, the middle to pause\">"
 ],
 [
 "'يطلبون ثوابها أحوج ما يكونون له… وما يلقونه'",
@@ -806,5 +806,7 @@
 [
 "'ورزقهم'",
 "'and provision'"
-]
+],
+["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""],
+["map(x => x.n))].join('، '), id: 'mtf'", "map(x => x.n))].join(', '), id: 'mtf'"]
 ]

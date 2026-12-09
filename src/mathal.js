@@ -189,14 +189,14 @@ const NS = 'http://www.w3.org/2000/svg';
 const FILMS = {};
 function filmHTML(e, f) {
   return `<div class="mt-film" id="mtFilm" style="--bg:${f.bg[0]};--bg2:${f.bg[1]}">
-    <div class="mt-stage" id="mtStage" role="button" tabindex="0" aria-label="فيلم المثل: اضغط للإيقاف المؤقت">
+    <div class="mt-stage" id="mtStage" role="button" tabindex="0" aria-label="فيلم المثل: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها، ووسطها للإيقاف">
       <svg viewBox="0 0 400 500" aria-hidden="true" id="mtSvg"></svg>
       <div class="mt-bars" id="mtBars"></div>
-      <button class="mt-mute" id="mtMute" type="button" aria-label="الصوت" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 010 6"/></svg></button>
+      <button class="mt-mute" id="mtMute" type="button" aria-label="الصوت" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w" d="M16 9a4 4 0 010 6"/></svg></button><button class="mt-mute sn-shr" id="mtShr" type="button" aria-label="شارك المشهد">${K.I.share}</button>
       <div class="mt-pause" aria-hidden="true"><span>${ic.play}</span></div>
       <div class="mt-cap" id="mtCap" aria-live="polite"></div>
       <div class="mt-start" id="mtStart"><button type="button" id="mtGo">${ic.play}شغّل الفيلم</button><p>${esc(f.len)}</p></div>
-      <div class="mt-end" id="mtEnd"><p class="v">${esc(f.end[0])}</p><p class="r">${esc(f.end[1])}</p><button type="button" id="mtAgain">شاهد مرة ثانية</button></div>
+      <div class="mt-end" id="mtEnd"><p class="v">${esc(f.end[0])}</p><p class="r">${esc(f.end[1])}</p><button type="button" id="mtAgain">شاهد مرة ثانية</button><button type="button" id="mtShare" class="sn-end-shr">شارك</button></div>
     </div></div>`;
 }
 function wireFilm(e, f) {
@@ -213,14 +213,15 @@ function wireFilm(e, f) {
       if (!on && snd.z) { const z = snd.z; snd.z = null; z.g.gain.linearRampToValueAtTime(0, ac.currentTime + .5); setTimeout(() => { z.o.stop(); z.l.stop(); }, 600); } },
     hum(fs = [196, 247, 294]) { if (!ac || muted) return; fs.forEach((fr, i) => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = fr; g.gain.value = 0; g.gain.linearRampToValueAtTime(.025, ac.currentTime + 1.5 + i * .3); g.gain.linearRampToValueAtTime(0, ac.currentTime + 6); o.connect(g).connect(ac.destination); o.start(); o.stop(ac.currentTime + 6.2); }); },
   };
-  const say = (t, small) => { cap.classList.remove('on'); setTimeout(() => { cap.innerHTML = `${t.startsWith('﴿') ? `<span class="ayah">${esc(t)}</span>` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`; cap.classList.add('on'); }, 350); };
-  const api = { svg, el, snd, say, st, timers: [], later(fn, ms) { api.timers.push(setTimeout(fn, ms)); } };
+  let hush = false, said = null;
+  const say = (t, small) => { if (hush) { said = [t, small]; return; } cap.classList.remove('on'); setTimeout(() => { cap.innerHTML = `${t.startsWith('﴿') ? `<span class="ayah">${esc(t)}</span>` : esc(t)}${small ? `<small>${esc(small)}</small>` : ''}`; cap.classList.add('on'); }, 350); };
+  const api = { svg, el, snd, say, st, timers: [], later(fn, ms) { if (api.q) return void api.q.push([ms || 0, fn]); api.timers.push(setTimeout(fn, ms)); } };
   const scene = f.build(api);
   const B = scene.beats;
   bars.innerHTML = B.map(() => '<i><b></b></i>').join('');
   let at = -1, timer = 0, paused = false, left = 0, t0 = 0;
   const prog = () => [...bars.children].forEach((x, i) => { x.classList.toggle('done', i < at); const b = x.firstChild;
-    if (i === at) { b.style.transition = 'none'; b.style.width = '0'; requestAnimationFrame(() => { b.style.transition = `width ${B[at].ms}ms linear`; b.style.width = '100%'; }); }
+    if (i === at) { const ms = B[at].ms; b.style.transition = 'none'; b.style.width = '0'; requestAnimationFrame(() => { b.style.transition = `width ${ms}ms linear`; b.style.width = '100%'; }); }
     else if (i > at) { b.style.transition = 'none'; b.style.width = '0'; } });
   const step = () => { at++; if (at >= B.length) { st.classList.add('over'); cap.classList.remove('on'); return; } prog(); B[at].go(); left = B[at].ms; t0 = Date.now(); timer = setTimeout(step, left); };
   const stop = () => { clearTimeout(timer); api.timers.forEach(clearTimeout); api.timers = []; snd.noise(false); snd.buzz(false); };
@@ -232,7 +233,21 @@ function wireFilm(e, f) {
     const cb = bars.children[at] && bars.children[at].firstChild;
     if (paused) { clearTimeout(timer); left -= Date.now() - t0; if (cb) { cb.style.width = getComputedStyle(cb).width; cb.style.transition = 'none'; } if (ac) ac.suspend(); }
     else { t0 = Date.now(); timer = setTimeout(step, Math.max(300, left)); if (cb) { cb.style.transition = `width ${left}ms linear`; cb.style.width = '100%'; } if (ac) ac.resume(); } };
-  st.onclick = toggle; st.onkeydown = ev => { if (ev.key === ' ' || ev.key === 'Enter') { ev.preventDefault(); toggle(); } };
+  // Tap left / swipe left = next beat, right = the one before: reset and replay the earlier beats at once, then play.
+  const jump = i => { if ($('mtStart') || i < 0 || i > B.length) return;
+    stop(); paused = false; st.classList.remove('paused', 'over'); if (ac && ac.state === 'suspended') ac.resume();
+    const m = muted; scene.reset(); said = null; cap.classList.remove('on');
+    K.replayBeats(st, api, B, i, on => { hush = on; muted = on ? true : m; if (!on) { snd.noise(false); snd.buzz(false); } });
+    if (i >= B.length) { at = B.length - 1; prog(); at = B.length; [...bars.children].forEach(x => x.classList.add('done')); st.classList.add('over'); cap.classList.remove('on'); return; }
+    if (said) say(...said);
+    at = i - 1; step(); if (still()) clearTimeout(timer); };
+  const play = () => { if (!$('mtStart')) return false; $('mtGo').click(); return true; };
+  K.stageNav(st, { next: () => play() || jump(st.classList.contains('over') ? B.length + 1 : at + 1),
+    prev: () => play() || jump(st.classList.contains('over') ? B.length - 1 : at - 1),
+    toggle: () => play() || (still() ? jump(st.classList.contains('over') ? 0 : at + 1) : toggle()) });
+  const share = () => { K.stageShare({ k: 'note', label: K.SEC[S_ID] ? K.SEC[S_ID].t : '', title: e.t, text: `${f.end[0]}\n${f.end[1]}`, at: e.v && e.v[0] ? { s: e.v[0].s, a: e.v[0].a, q: e.v[0].q } : null, num: e.v && e.v[0] ? e.v[0].s : null, link: `${S_ID}/e/${e.id}`, src: [...new Set((e.src || []).map(x => x.n))].join('، '), id: 'mtf' + e.id }); };
+  $('mtShr').onclick = ev => { ev.stopPropagation(); share(); };
+  $('mtShare').onclick = ev => { ev.stopPropagation(); share(); };
   $('mtMute').onclick = ev => { ev.stopPropagation(); muted = !muted; $('mtMute').setAttribute('aria-pressed', String(muted)); if (muted) { snd.noise(false); snd.buzz(false); } };
   // Leaving the entry stops the film and its sound.
   const off = () => { stop(); if (ac) ac.close().catch(() => {}); window.removeEventListener('hashchange', off); };

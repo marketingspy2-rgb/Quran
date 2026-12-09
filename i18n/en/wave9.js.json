@@ -100,12 +100,12 @@
 "aria-label=\"Close\">${ic.x}</a>"
 ],
 [
-"aria-label=\"إيقاف أو تشغيل\"",
-"aria-label=\"Pause or play\""
+"aria-label=\"المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف\"",
+"aria-label=\"Scene: tap right for the next shot, left for the one before, the middle to pause\""
 ],
 [
-"'<p class=\"fd-hint\">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للمشهد اللي بعده.</p>'",
-"'<p class=\"fd-hint\">Motion is off on your device: tap the picture to go to the next scene.</p>'"
+"'<p class=\"fd-hint\">الحركة متوقفة في جهازك: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها.</p>' : '<p class=\"fd-hint\">اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها، ووسطها للإيقاف.</p>'",
+"'<p class=\"fd-hint\">Motion is off on your device: tap the right of the picture for the next shot, the left for the one before.</p>' : '<p class=\"fd-hint\">Tap the right of the picture for the next shot, the left for the one before, the middle to pause.</p>'"
 ],
 [
 "<span>الأحاديث في هالفيلم <b>${AR(F.hd.length)}</b></span>",
@@ -342,5 +342,6 @@
 [
 "${ic.list}افتح كل المواضع</a>",
 "${ic.list}Open every place</a>"
-]
+],
+["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""]
 ]

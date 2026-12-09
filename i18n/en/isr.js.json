@@ -4,12 +4,12 @@
 "<a class=\"round\" href=\"#${s}\" aria-label=\"Close\">"
 ],
 [
-"aria-label=\"إيقاف أو تشغيل\"",
-"aria-label=\"Pause or play\""
+"aria-label=\"المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف\"",
+"aria-label=\"Scene: tap right for the next shot, left for the one before, the middle to pause\""
 ],
 [
-"'<p class=\"qf-hint\">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للي بعده.</p>' : '<p class=\"qf-hint\">اضغط على المشهد عشان توقفه أو تكمله.</p>'",
-"'<p class=\"qf-hint\">Motion is off on your device: tap the picture to go to the next scene.</p>' : '<p class=\"qf-hint\">Tap the scene to pause or carry on.</p>'"
+"'<p class=\"qf-hint\">الحركة متوقفة في جهازك: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها.</p>' : '<p class=\"qf-hint\">اضغط يسار المشهد للقطة اللي بعدها، ويمينه للي قبلها، ووسطه للإيقاف.</p>'",
+"'<p class=\"qf-hint\">Motion is off on your device: tap the right of the picture for the next shot, the left for the one before.</p>' : '<p class=\"qf-hint\">Tap the right of the picture for the next shot, the left for the one before, the middle to pause.</p>'"
 ],
 [
 "<span>الحديث اللي يحكيه المشهد <b>${esc(F.hdHead || 'صحيح مسلم')}</b></span>",
@@ -98,5 +98,9 @@
 [
 "function sceneScreen(s, d, id) {",
 "// English edition: the ayahs a scene shows (a part of each), gathered under it with their meaning by ayah.\nfunction ayatFold(F, d) {\n  const by = new Map();\n  for (const v of [...F.s.filter(c => c.r).map(c => ({ r: c.r, q: c.big.slice(1, -1) })), ...(F.end.v || []).map(v => ({ r: v.n, q: v.q }))]) { if (!by.has(v.r)) by.set(v.r, []); if (!by.get(v.r).includes(v.q)) by.get(v.r).push(v.q); }\n  if (!by.size) return '';\n  return `<details class=\"x-src qf-ayat\"><summary>${I.book}<span>The ayahs in this scene, with their meaning</span></summary>${[...by].map(([r, qs]) => `<div class=\"qf-ayat-v\">${qs.map(q => `<p lang=\"ar\" dir=\"rtl\">\\uFD3F${esc(q)}\\uFD3E</p>`).join('')}<span class=\"v-en\" data-saheeh=\"${r}\"></span><small>Surah ${d.names[+r.split(':')[0] - 1]} · ${r}</small></div>`).join('')}</details>`;\n}\nfunction sceneScreen(s, d, id) {"
-]
+],
+["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""],
+[".slice(0, 4).join('، ')}", ".slice(0, 4).join(', ')}"],
+["src: F.hdHead || 'صحيح مسلم'", "src: F.hdHead || 'Sahih Muslim'"],
+["id=\"qfShare\" type=\"button\">شارك</button>", "id=\"qfShare\" type=\"button\">Share</button>"]
 ]

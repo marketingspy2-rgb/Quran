@@ -42,8 +42,8 @@
 ["lab(500, 245, 'أنت', 'big ink')}${lab(500, 315, 'تعرف', 'big ink')}", "lab(500, 245, 'You', 'big ink')}${lab(500, 315, 'know', 'big ink')}"],
 ["'تأخرت، اسمحوا لي'", "'I\\'m late, sorry'"],
 ["aria-label=\"سكّر\"", "aria-label=\"Close\""],
-["aria-label=\"إيقاف أو تشغيل\"", "aria-label=\"Pause or play\""],
-["'<p class=\"in-hint\">الحركة متوقفة في جهازك: اضغط على الصورة عشان تنتقل للمشهد اللي بعده.</p>' : '<p class=\"in-hint\">اضغط على الصورة لو تبي توقفه شوي.</p>'", "'<p class=\"in-hint\">Motion is off on your device: tap the picture to go to the next scene.</p>' : '<p class=\"in-hint\">Tap the picture if you want to pause it.</p>'"],
+["aria-label=\"المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف\"", "aria-label=\"Scene: tap right for the next shot, left for the one before, the middle to pause\""],
+["'<p class=\"in-hint\">الحركة متوقفة في جهازك: اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها.</p>' : '<p class=\"in-hint\">اضغط يسار الصورة للقطة اللي بعدها، ويمينها للي قبلها، ووسطها للإيقاف.</p>'", "'<p class=\"in-hint\">Motion is off on your device: tap the right of the picture for the next shot, the left for the one before.</p>' : '<p class=\"in-hint\">Tap the right of the picture for the next shot, the left for the one before, the middle to pause.</p>'"],
 ["${ic.list}اقرأ القصة كاملة: ${esc(d.byId[F.e].t)}", "${ic.list}Read the whole story: ${esc(d.byId[F.e].t)}"],
 ["return `${d.names[a - 1]} ${AR(b)}`;", "return `Surah ${d.names[a - 1]} ${a}:${b}`;"],
 ["${F.end.v.map(v => `<p class=\"in-v\">﴿${esc(v.q)}﴾</p>`).join('')}", "${F.end.v.map(v => `<p class=\"in-v\" lang=\"ar\" dir=\"rtl\">﴿${esc(v.q)}﴾</p><span class=\"v-en\" data-saheeh=\"${v.n}\"></span>`).join('')}"],
@@ -90,4 +90,6 @@
 ["اقرأ عن هالصفة${I.chev}", "Read about this trait${I.chev}"],
 ["+ ' ' + all.names[v.s - 1]", "+ ' ' + K.SN[v.s - 1]"],
 ["`${AR(list.length)} موضع`", "`${list.length} ${list.length === 1 ? 'place' : 'places'}`"],
-["<p>ما فيه شي بهالاختيار. جرّب غيره.</p>", "<p>Nothing here for this choice. Try another.</p>"]]
+["<p>ما فيه شي بهالاختيار. جرّب غيره.</p>", "<p>Nothing here for this choice. Try another.</p>"],
+["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""]
+]

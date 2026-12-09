@@ -164,12 +164,12 @@
 "<span class=\"wn-fcard-k\">Short film</span>"
 ],
 [
-"aria-label=\"إيقاف أو تشغيل\"",
-"aria-label=\"Pause or play\""
+"aria-label=\"المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف\"",
+"aria-label=\"Scene: tap right for the next shot, left for the one before, the middle to pause\""
 ],
 [
-">شغّله مرة ثانية</button><a class=\"btn ghost\" href=\"#wonders\">ارجع للعجائب</a>",
-">Play again</button><a class=\"btn ghost\" href=\"#wonders\">Back to Wonders</a>"
+">شغّله مرة ثانية</button><button class=\"btn ghost\" id=\"wnFShare\" type=\"button\">شارك</button><a class=\"btn ghost\" href=\"#wonders\">ارجع للعجائب</a>",
+">Play again</button><button class=\"btn ghost\" id=\"wnFShare\" type=\"button\">Share</button><a class=\"btn ghost\" href=\"#wonders\">Back to Wonders</a>"
 ],
 [
 "<summary>المصدر</summary>",
@@ -186,5 +186,8 @@
 [
 "<p class=\"wn-fv\">﴿${esc(F.end.v[0].t)}﴾</p><small>${esc(F.end.v[0].ref)}</small>\n          <p class=\"wn-fv s\">﴿${esc(F.end.v[1].t)}﴾</p>",
 "<p class=\"wn-fv\" lang=\"ar\" dir=\"rtl\">﴿${esc(F.end.v[0].t)}﴾</p>${UI1_VEN(F.end.v[0].s, F.end.v[0].a)}<small>${esc(F.end.v[0].ref)}</small>\n          <p class=\"wn-fv s\" lang=\"ar\" dir=\"rtl\">﴿${esc(F.end.v[1].t)}﴾</p>${UI1_VEN(F.end.v[1].s, F.end.v[1].a)}"
-]
+],
+["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""],
+["label: 'عجائب القرآن', title: F.title, text: `${F.scenes.map(b => `${b.a} و${b.b}`).join('، ')}", "label: 'Wonders of the Quran', title: F.title, text: `${F.scenes.map(b => `${b.a} and ${b.b}`).join(', ')}"],
+["src: F.src || 'عجائب القرآن، قصص السور'", "src: F.src || 'Wonders of the Quran'"]
 ]

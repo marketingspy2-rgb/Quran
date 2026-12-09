@@ -682,7 +682,12 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.ok(await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('qisas-insan-mir') || '{}')).length === 1), 'مرآتي is kept on the device');
     await shot(page, '45-insan-entry');
     await page.goto(base + '#insan/m'); await page.waitForSelector('#extra .in-map-r');
-    if (await page.$('#extra .in-fcard')) { await page.goto(base + '#insan/f/ajul'); await page.waitForSelector('#extra .in-cap.in'); await shot(page, '46-insan-film'); }
+    if (await page.$('#extra .in-fcard')) { await page.goto(base + '#insan/f/ajul'); await page.waitForSelector('#extra .in-cap.in'); await shot(page, '46-insan-film');
+      // A tap on the left of the picture goes to the next shot, on the right back to the one before; the scene has a share button.
+      const lit = () => page.$$eval('.in-bar i.on', l => l.length), tap = async f => { const b = await page.$eval('#inStage', e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height]; }); await page.mouse.click(b[0] + b[2] * f, b[1] + b[3] * .5); await page.waitForTimeout(150); };
+      const n0 = await lit(); await tap(.12); assert.strictEqual(await lit(), n0 + 1, 'a tap on the left moves to the next shot');
+      await tap(.12); await tap(.88); assert.strictEqual(await lit(), n0 + 1, 'a tap on the right goes back one shot');
+      assert.ok(await page.isVisible('#inTopShare'), 'the scene has a share button'); }
     await page.goto(base + '#insan/j'); await page.waitForSelector('#extra .kh-v');
     const n = await page.$$eval('#extra .kh-v', l => l.length);
     await page.click('#extra .kh-tags button[data-k="ilaj"]'); await page.waitForTimeout(200);
@@ -695,6 +700,11 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.ok(await page.$$eval('#extra .ij-doors li', l => l.length) >= 8, 'the doors of i\'jaz are on the home'); await shot(page, '48-ijaz-home');
     await page.goto(base + '#ijaz/e/tahaddi-daraj'); await page.waitForSelector('#extra #ijStage');
     await page.click('#ijGo'); await page.waitForSelector('#ijCap.on'); await page.waitForTimeout(6000); await shot(page, '49-ijaz-film');
+    // Beats: left jumps ahead, right replays back to the one before; a share button sits on the scene.
+    const done = () => page.$$eval('#ijBars i.done', l => l.length), tapI = async f => { const b = await page.$eval('#ijStage', e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height]; }); await page.mouse.click(b[0] + b[2] * f, b[1] + b[3] * .5); await page.waitForTimeout(200); };
+    const d0 = await done(); await tapI(.12); assert.strictEqual(await done(), d0 + 1, 'a tap on the left jumps to the next beat');
+    await tapI(.88); assert.strictEqual(await done(), d0, 'a tap on the right goes back one beat');
+    assert.ok(await page.isVisible('#ijShr') && await page.$('#ijShare'), 'the scene has a share button, and its end has «شارك»');
     await page.goto(base + '#ijaz/e/nazm'); await page.waitForSelector('#extra .ij-ulama');
     assert.ok(await page.$('#extra .ij-ant') && await page.$('#extra .ij-sh-row a'), 'an entry has «وش يعني لك» and its wonders'); await shot(page, '50-ijaz-entry');
   }

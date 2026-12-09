@@ -231,8 +231,8 @@ const Wonders = (() => {
   function filmScreen() {
     const F = W.film, beats = [F.open, ...F.scenes, { end: 1 }];
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    $('wonders').innerHTML = `<div class="wn-film"><div class="wn-top"><a class="round" href="#wonders" aria-label="سكّر">${ICON.x}</a><span class="wn-count">${esc(F.title)}</span><span class="wn-top-acts"></span></div>
-      <div class="wn-fstage" id="wnFStage" role="button" tabindex="0" aria-label="إيقاف أو تشغيل">
+    $('wonders').innerHTML = `<div class="wn-film"><div class="wn-top"><a class="round" href="#wonders" aria-label="سكّر">${ICON.x}</a><span class="wn-count">${esc(F.title)}</span><span class="wn-top-acts"><button class="round" id="wnFTopShare" type="button" aria-label="شارك المشهد">${ICON.share}</button></span></div>
+      <div class="wn-fstage" id="wnFStage" role="button" tabindex="0" aria-label="المشهد: اضغط يسار للي بعده، ويمين للي قبله، والوسط للإيقاف">
         <div class="wn-fhalf r" id="wnFA"></div><div class="wn-fhalf l" id="wnFB"></div>
         <div class="wn-forb" id="wnFOrb"></div>
         <div class="wn-fcap" id="wnFCap" aria-live="polite"></div>
@@ -250,10 +250,10 @@ const Wonders = (() => {
         st.classList.add('merge'); $('wnFCap').classList.remove('in');
         $('wnFOrb').innerHTML = `<div><span class="wn-fring" aria-hidden="true"></span><p class="wn-fv">﴿${esc(F.end.v[0].t)}﴾</p><small>${esc(F.end.v[0].ref)}</small>
           <p class="wn-fv s">﴿${esc(F.end.v[1].t)}﴾</p><p class="wn-fsay">${esc(F.end.say)}</p>
-          <div class="wn-facts"><button class="btn primary" id="wnFAgain" type="button">شغّله مرة ثانية</button><a class="btn ghost" href="#wonders">ارجع للعجائب</a></div>
+          <div class="wn-facts"><button class="btn primary" id="wnFAgain" type="button">شغّله مرة ثانية</button><button class="btn ghost" id="wnFShare" type="button">شارك</button><a class="btn ghost" href="#wonders">ارجع للعجائب</a></div>
           <details class="wn-fsrc"><summary>المصدر</summary><p>${esc(F.src)}</p></details></div>`;
         $('wnFAgain').onclick = e => { e.stopPropagation(); film.at = 0; st.classList.remove('merge'); beat(); };
-        $('wnFOrb').onclick = e => e.stopPropagation();
+        $('wnFShare').onclick = e => { e.stopPropagation(); share(); };
         filmStop(); return;
       }
       st.classList.remove('merge'); st.classList.add('out'); $('wnFCap').classList.remove('in');
@@ -265,13 +265,17 @@ const Wonders = (() => {
       next(film.at === 0 ? 4200 : 3800);
     }
     function next(ms) { filmStop(); if (!film.paused) film.timer = setTimeout(() => { film.at++; beat(); }, ms); }
+    // Jump to a beat (the last one is the end): it shows at once, and its timer starts again unless the film is paused.
+    const go = i => { if (gone() || i < 0 || i >= beats.length || i === film.at) return; filmStop(); film.at = i; $('wnFOrb').innerHTML = ''; beat(); };
     const toggle = () => {
       if (beats[film.at].end) return;
+      if (reduce) return go(film.at + 1);
       film.paused = !film.paused; st.classList.toggle('paused', film.paused);
       if (film.paused) filmStop(); else next(1200);
     };
-    st.onclick = toggle;
-    st.onkeydown = e => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); } };
+    const share = () => EXTRA.kit.stageShare({ k: 'note', label: 'عجائب القرآن', title: F.title, text: `${F.scenes.map(b => `${b.a} و${b.b}`).join('، ')}.\n\n﴿${F.end.v[0].t}﴾ ${F.end.v[0].ref}\n${F.end.say}`, link: 'wonders/' + F.id, src: F.src || 'عجائب القرآن، قصص السور', id: 'wf' + F.id });
+    EXTRA.kit.stageNav(st, { next: () => go(film.at + 1), prev: () => go(film.at - 1), toggle });
+    $('wnFTopShare').onclick = e => { e.stopPropagation(); share(); };
     film.at = 0; film.paused = false; beat();
   }
 
