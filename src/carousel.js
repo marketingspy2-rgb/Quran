@@ -177,6 +177,10 @@ function current() {
   const view = [...document.querySelectorAll('.view')].find(v => !v.hidden && v.offsetParent !== null);
   // The four tab screens are lists, not content: they never get the button.
   if (!view || /^(home|library|journey|sections|start|site|nujoom)$/.test(view.id)) return null;
+  // A story still loading is not a content screen yet: a row put on its cover then taken away made the page jump (CLS ~0.4).
+  if (view.id === 'read') return null;
+  // ركن الصغار's own home is a list of tales for children (7-9), with its own draft note: no «كاروسيل جاهز للنشر» card on top.
+  if (view.id === 'kids' && /^#kids\/?$/.test(location.hash)) return null;
   const h1 = [...view.querySelectorAll('h1')].find(h => !hiddenEl(h) && !h.closest('a'));
   if (!h1) return null;
   const textLen = el => [...el.querySelectorAll('p, li, blockquote')].filter(p => !p.closest('a, button, .x-src, details, nav')).reduce((n, p) => n + p.textContent.trim().length, 0);

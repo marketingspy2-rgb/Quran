@@ -436,10 +436,12 @@ function build() {
   // them, and every surah with its story slugs. Arabic edition only; the panel reads it from the live files.
   if (!EN) fs.writeFileSync(path.join(out, 'catalog.json'), JSON.stringify(catalog(rd('src/app.js'), extra.hub, stories)));
 
-  // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories are cached the first time they are opened.
+  // Offline from the first visit: the shell plus Juz Amma (where reading starts). Other stories, and each section's data
+  // (wonders, prophets, lataif, tadabbur: about 1.3 MB a reader who came for one story may never open), are cached the
+  // first time they are opened (src/sw.js).
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
   const precache = ['./', `app.${version}.js`, `app.${version}.css`, lateName, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
-    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => f === 'wonders.json' || first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, ''))), `tadabbur/${tadabbur.index.journeys[0].id}.json`, ...files.filter(f => f === 'prophets/index.json'), 'lataif/index.json'];
+    ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, '')))];
   // (a file a language left out is not precached)
   for (let i = precache.length - 1; i > 0; i--) if (!fs.existsSync(path.join(out, precache[i]))) precache.splice(i, 1);
   fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));

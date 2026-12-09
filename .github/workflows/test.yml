@@ -1,0 +1,29 @@
+# Every pull request and every push to main: build both editions, run the unit tests, then the full browser test.
+# Nothing here deploys; publishing stays a separate, deliberate step (see README «النشر»).
+name: test
+on:
+  pull_request:
+  push:
+    branches: [main]
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Browser for the e2e test
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Build (Arabic + English)
+        run: npm run build:all
+      - name: Unit tests
+        run: npm test
+      - name: Browser test
+        run: node test/e2e.cjs dist
