@@ -185,3 +185,14 @@
 :root[data-theme="dark"] .k-rev-i{background:hsl(110 30% 22%)}
 @media (prefers-reduced-motion:reduce){#kids *,#kids *::before,#kids *::after{animation:none!important;transition:none!important}}
 @media (max-width:380px){.k-tree{width:104px}.kt{width:96px;height:88px}.k-h1{font-size:32px}.kv-t{font-size:25px}}
+/* Contrast (team review 2026-12-09: 59 failures on /kids, white on a yellow «١» was 1.79:1). hsl() at one lightness is far
+   brighter on yellow and cyan than on blue; oklch keeps the same perceived lightness on every hue, so white text on these
+   colours and these colours as text on the cream page pass AA (about 6:1) for every tale. Browsers without oklch keep hsl. */
+@supports (color:oklch(0.5 0.1 0)){
+  #kids [style*="--h"]{--k-hue:oklch(0.5 0.13 calc(var(--h) + 30));--k-hue2:oklch(0.45 0.13 calc(var(--h) + 65))}
+  .k-num,.kv-btn,.k-big{background:var(--k-hue)}
+  .k-next,.k-nx{background:linear-gradient(135deg,var(--k-hue),var(--k-hue2))}
+  .k-next i svg{fill:var(--k-hue)}
+  .kv-btn+.kv-btn{background:#fff;color:var(--k-hue)}
+  .k-p b,.k-idea,.kv-w.key{color:var(--k-hue)}
+}

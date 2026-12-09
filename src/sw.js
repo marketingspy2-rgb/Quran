@@ -36,7 +36,7 @@ self.addEventListener('fetch', e => {
   }
   e.respondWith(caches.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req).then(r => {
     // (app.<version>.js/.css: a page fetched by an older worker still finds its script offline)
-    if (r.ok && (/\/app\.[0-9a-f]+\.(js|css)$/.test(url.pathname) || /\/(stories|tadabbur|prophets|quran|words|lataif|extra|saheeh|illustrations|covers|pictures|kids)\//.test(url.pathname))) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
+    if (r.ok && (/\/app\.[0-9a-f]+\.(js|css)$/.test(url.pathname) || /\/(stories|tadabbur|prophets|quran|words|lataif|extra|saheeh|illustrations|covers|pictures|kids)\//.test(url.pathname) || /\/wonders\.json$/.test(url.pathname))) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return r;
   })));
 });

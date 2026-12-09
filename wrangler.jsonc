@@ -1,14 +1,16 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // The app, served from KV by worker/index.js. Files are uploaded with scripts/deploy-app.mjs (through qisas-admin).
-  // Secrets: EDITOR_PIN, APP_PASSWORD (optional). Never deploy this as "kalima": that is a different, older app.
+  // Never deploy this as "kalima": that is a different, older app.
+  // This file matches the live Worker qisas-app (checked 2026-12-09): the same compatibility date and bindings.
+  // Secrets (set in Cloudflare, never here): EDITOR_PIN, APP_PASSWORD (optional, unset since 2026-11-24).
   "name": "qisas-app",
   "main": "worker/index.js",
-  "compatibility_date": "2026-10-01",
-  "kv_namespaces": [{ "binding": "APP", "id": "e99ebf1380c54d799037a6682a374751" }]
-  // Teacher accounts and the virtual class (worker/class.js) need a D1 database. Until it exists those routes answer 503
-  // and the rest of the app is unaffected. To turn them on (needs Cloudflare access):
-  //   npx wrangler d1 create qisas-class
-  //   npx wrangler d1 execute qisas-class --remote --file worker/schema.sql
-  // then add: ,"d1_databases": [{ "binding": "DB", "database_name": "qisas-class", "database_id": "<id from the create step>" }]
+  "compatibility_date": "2026-11-01",
+  "kv_namespaces": [{ "binding": "APP", "id": "e99ebf1380c54d799037a6682a374751" }],
+  // Teacher accounts, the virtual class, the anonymous count, gift links, notes and try limits. Tables: worker/schema.sql
+  // (the count, gift, notes, meta and rl tables are made on first use).
+  "d1_databases": [{ "binding": "DB", "database_name": "qisas-class", "database_id": "56c8f6bc-7866-42a1-89b9-09dcbdc4518b" }],
+  // "1" lets anyone edit without the PIN (also switchable from the control panel). Live value: "0".
+  "vars": { "EDITING_OPEN": "0" }
 }
