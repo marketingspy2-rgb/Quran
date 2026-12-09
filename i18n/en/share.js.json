@@ -210,5 +210,9 @@
 [
 "b.setAttribute('aria-label', 'اصنع بطاقة للمشاركة');",
 "b.setAttribute('aria-label', 'Make a share card');"
+],
+[
+"const VTABS = ['الآية مع شرحها', 'الآية بس'];",
+"const VTABS = ['Verse explained', 'Verse only'];"
 ]
 ]

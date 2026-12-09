@@ -789,8 +789,22 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     assert.ok(await page.locator('#crStrip img').count() >= 3, 'carousel redrawn with the identity');
     await shot(page, '49-hawiya-carousel');
     await page.click('[data-ca="close"]');
-    await page.goto(base + '#ad-duha'); await page.waitForSelector('#rBody .sh-mk');
-    await page.click('#rBody .sh-mk'); await page.waitForSelector('#shPrev canvas', { timeout: 30000 });
+    // A verse's «بطاقة» opens the verse with its explanation as a carousel; «الآية بس» gives the one-picture card
+    await page.goto(base + '#yunus-p221'); await page.waitForSelector('#rBody p.ayah .sh-mk');
+    await page.click('#rBody p.ayah .sh-mk'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    assert.strictEqual(await page.getAttribute('#crSheet [data-ct="0"]', 'aria-selected'), 'true');
+    assert.match(await page.textContent('#crSheet .sh-k'), /الآية مع شرحها/);
+    const vn = await page.locator('#crStrip img').count();
+    assert.ok(vn >= 3, 'verse + explanation carousel has its slides (' + vn + ')');
+    await shot(page, '49-verse-explained');
+    await page.click('#crSheet [data-cl="1"]'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    assert.ok(await page.locator('#crStrip img').count() <= 4, 'the X version has four pictures at most');
+    await page.click('#crSheet [data-ct="1"]'); await page.waitForSelector('#shPrev canvas', { timeout: 30000 });
+    assert.strictEqual(await page.getAttribute('#shSheet [data-tab="1"]', 'aria-selected'), 'true');
+    await page.keyboard.press('Escape');
+    await page.goto(base + '#ad-duha'); await page.waitForSelector('#rBody p.ayah .sh-mk');
+    await page.click('#rBody p.ayah .sh-mk'); await page.waitForSelector('#crSheet [data-ct="1"]', { timeout: 30000 });
+    await page.click('#crSheet [data-ct="1"]'); await page.waitForSelector('#shPrev canvas', { timeout: 30000 });
     await page.waitForSelector('#shSheet [data-hw-pos="tl"]', { state: 'attached' });
     await page.evaluate(() => document.querySelector('#shSheet .hw').open = true);
     await page.click('#shSheet [data-hw-pos="tl"]'); await page.waitForSelector('#shPrev canvas');

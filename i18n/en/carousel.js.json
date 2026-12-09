@@ -22,5 +22,9 @@
 [
 "const STATUS_PIC = 'مسودة: ما راجعها مختص شرعي بعد.';",
 "const STATUS_PIC = 'A draft: not yet reviewed by a scholar.';"
+],
+[
+"const TV = {\n  kicker: 'الآية مع شرحها',\n  tabs: ['الآية مع شرحها', 'الآية بس'],\n  len: ['كاملة', 'لإكس'],\n  lenSub: n => [`${AR(n)} ${n > 10 || n < 3 ? 'صورة' : 'صور'}`, '٤ صور، إكس ما يقبل أكثر'],\n  words: 'معاني الكلمات',\n  lateefa: 'لطيفة',\n  more: 'هذا أول الشرح، وتكملته في الصفحة نفسها.',\n  link: 'انسخ رابط الصفحة',\n};",
+"const TV = {\n  kicker: 'The verse explained',\n  tabs: ['Verse explained', 'Verse only'],\n  len: ['Full', 'For X'],\n  lenSub: n => [`${AR(n)} ${n === 1 ? 'picture' : 'pictures'}`, '4 pictures, the most X takes'],\n  words: 'Word meanings',\n  lateefa: 'A subtle point',\n  more: 'This is the start of the explanation; the rest is on the same page.',\n  link: 'Copy the page link',\n};"
 ]
 ]

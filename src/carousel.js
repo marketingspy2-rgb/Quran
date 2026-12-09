@@ -194,7 +194,7 @@ const PAPER = '#FBF8F3', INK = '#1B1A1F', SOFT = '#6B6772';
 function accentOf(P) {
   const num = P.num;
   if (num && typeof ART !== 'undefined' && ART[num]) return ART[num].p;
-  const h = parseFloat(getComputedStyle(P.root).getPropertyValue('--h'));
+  const h = parseFloat(getComputedStyle(P.styleEl || P.root).getPropertyValue('--h'));
   if (!isNaN(h)) return [`hsl(${h} 45% 16%)`, `hsl(${h} 62% 40%)`, `hsl(${h} 80% 72%)`];
   return ['#1C2541', '#C2441F', '#F6C177'];
 }
@@ -247,7 +247,7 @@ const font = (s, k = 1) => `${s.w} ${Math.round(s.size * k)}px ${FONT}`;
 
 // Turns blocks into slides: each slide is a list of [piece, y]. Pieces: lines of a paragraph, a whole verse card,
 // a picture. A paragraph may continue on the next slide; a verse card or picture moves whole.
-function paginate(x, blocks, F, box) {
+function paginate(x, blocks, F, box, opt = {}) {
   const inner = box.w;
   const pieces = [];
   for (const b of blocks) {
@@ -296,6 +296,15 @@ function paginate(x, blocks, F, box) {
     if (p.t === 'line' && (p.kind === 'h' || p.kind === 'h1') && p.last) { const nx = pieces.slice(i + 1, i + 3).reduce((n, q) => n + q.h, 0); need += Math.min(nx, box.h * 0.3); }
     // keep two lines of a paragraph together at the bottom of a slide
     if (p.t === 'line' && p.first && !p.last && pieces[i + 1]) need += pieces[i + 1].h;
+    // a verse's explanation: a paragraph (or a heading with the paragraph under it) is never cut between two slides
+    // when it fits on one, so each slide ends where a thought ends
+    if (opt.whole && p.t === 'line' && p.first) {
+      let j = i, h = 0;
+      const step = () => { for (; j < pieces.length; j++) { h += pieces[j].h + (pieces[j].last ? pieces[j].gap : 0); if (pieces[j].last) { j++; break; } } };
+      step();
+      if ((p.kind === 'h' || p.kind === 'h1') && pieces[j] && pieces[j].t === 'line') step();
+      if (h <= box.h) need = Math.max(need, h);
+    }
     if (y + need > box.h && cur.length) flush();
     cur.push([p, y + (cur.length ? before : 0)]);
     y += (cur.length > 1 ? before : 0) + p.h + p.gap;
@@ -322,7 +331,8 @@ function header(x, B, P, i, n, pal) {
   const y = B.top - 62;
   x.fillStyle = pal[1]; x.fillRect(0, 0, F.w, 10);
   x.font = `700 28px ${FONT}`; x.fillStyle = SOFT;
-  const t = P.titleText.length > 46 ? P.titleText.slice(0, 44).replace(/\s\S*$/, '') + '…' : P.titleText;
+  const t0 = P.headText || P.titleText;
+  const t = t0.length > 46 ? t0.slice(0, 44).replace(/\s\S*$/, '') + '…' : t0;
   x.direction = RTL ? 'rtl' : 'ltr'; x.textAlign = RTL ? 'right' : 'left';
   x.fillText(t, RTL ? R : side, y);
   x.textAlign = RTL ? 'left' : 'right'; x.fillStyle = pal[1];
@@ -465,10 +475,16 @@ async function build(P, fmtKey, onEach) {
   const meas = frame({ w: 10, h: 10 }).getContext('2d');
   try { await Promise.all(['400', '500', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px Vazirmatn`, 'آب'))); } catch (e) {}
   const body = P.blocks.filter(b => b.t !== 'h1' || b.text !== P.titleText);
-  let slides = paginate(meas, body, B.F, B);
-  const tail = paginate(meas, sourcesPieces(meas, B, P), B.F, B);
+  let slides = paginate(meas, body, B.F, B, { whole: !!P.verseMode });
+  // X takes four pictures: the cover, the first two slides (the verse and the start of its explanation), and an end
+  // slide that says the rest is behind the link, with the sources
+  const short = P.short && slides.length > 2;
+  if (short) slides = slides.slice(0, 2);
+  const tail = paginate(meas, [...(short ? [{ t: 'end', text: TV.more }] : []), ...sourcesPieces(meas, B, P)], B.F, B);
   // the sources go on the last slide if they fit, else on their own
-  const last = slides[slides.length - 1];
+  // (X: one end slide only, so a long list of the page's sources is cut where the slide ends)
+  if (short) tail.length = 1;
+  const last = short ? null : slides[slides.length - 1];
   if (last) {
     const used = last.reduce((m, [p, y]) => Math.max(m, y + p.h + p.gap), 0);
     const need = tail.length === 1 ? tail[0].reduce((m, [p, y]) => Math.max(m, y + p.h + p.gap), 0) : Infinity;
@@ -554,16 +570,19 @@ function close() {
 const chips = () => Object.entries(T.fmts).map(([k, [n, s]]) => `<button class="sh-chip" type="button" data-cf="${k}" aria-pressed="${fmt === k}">${n}<small>${s}</small></button>`).join('');
 function sheet() {
   const n = S.parts.length ? S.parts[S.part].length : 0, ready = S.ready;
-  $('crBody').innerHTML = `<p class="sh-k">${esc(S.P.kickerText || '')}</p><h2 class="sh-h" id="crH">${esc(S.P.titleText)}</h2>
+  const V = S.P.verseMode;
+  $('crBody').innerHTML = `${V ? `<div class="sh-tabs" role="tablist">${TV.tabs.map((t, i) => `<button type="button" role="tab" data-ct="${i}" aria-selected="${i === 0}">${t}</button>`).join('')}</div>` : ''}<p class="sh-k">${esc(S.P.kickerText || '')}</p><h2 class="sh-h" id="crH">${esc(S.P.titleText)}</h2>
     <p class="sh-sub" id="crSub">${ready ? T.sub(S.count) : T.making(S.done, S.total || 1)}</p>
     ${S.nParts > 1 ? `<div class="sh-lbl"><span>${T.part}</span><small>${T.partHelp}</small></div><div class="sh-chips">${Array.from({ length: S.nParts }, (_, k) => `<button class="sh-chip" type="button" data-cp="${k}" aria-pressed="${S.part === k}">${T.partOf(k + 1, S.nParts)}<small>${AR(S.parts[k] ? S.parts[k].length : 0)}</small></button>`).join('')}</div>` : ''}
     <div class="cr-strip" id="crStrip">${(S.parts[S.part] || []).map((c, i) => `<figure class="cr-fr" style="aspect-ratio:${FMT[fmt].w}/${FMT[fmt].h}"><span class="sh-ord">${AR(i + 1)}</span>${S.urls[S.part] && S.urls[S.part][i] ? `<img src="${S.urls[S.part][i]}" alt="">` : ''}</figure>`).join('')}${ready ? '' : '<figure class="cr-fr cr-wait" style="aspect-ratio:' + FMT[fmt].w + '/' + FMT[fmt].h + '"></figure>'}</div>
     <div class="sh-lbl"><span>${T.fmt}</span></div>
     <div class="sh-chips cr-fmt">${chips()}</div>
+    ${V ? `<div class="sh-chips cr-len">${TV.len.map((t, i) => `<button class="sh-chip" type="button" data-cl="${i}" aria-pressed="${!!S.P.short === !!i}">${t}<small>${i ? TV.lenSub(0)[1] : (S.P.short ? '' : TV.lenSub(n)[0])}</small></button>`).join('')}</div>` : ''}
     ${typeof HAWIYA !== 'undefined' ? HAWIYA.html() : ''}
     <div class="sh-acts">
       <button class="btn primary" type="button" data-ca="save"${ready ? '' : ' disabled'}>${ICO}${ready ? T.save(n) : T.making(S.done, S.total || 1)}</button>
       <button class="btn ghost" type="button" data-ca="zip"${ready ? '' : ' disabled'}>${T.zip}</button>
+      ${V ? `<button class="btn ghost" type="button" data-ca="link">${TV.link}</button>` : ''}
       <button class="btn ghost" type="button" data-ca="close">${T.close}</button>
     </div>
     <p class="sh-note">${T.note}</p>`;
@@ -623,6 +642,9 @@ async function onClick(e) {
   if (d.cf) { if (d.cf === fmt) return; fmt = d.cf; try { localStorage.setItem(KEY, JSON.stringify({ fmt })); } catch (er) {} S.urls.forEach(l => (l || []).forEach(u => URL.revokeObjectURL(u))); run(); return; }
   if (d.cp !== undefined) { S.part = +d.cp; sheet(); return; }
   if (d.ca === 'close') return close();
+  if (d.ct === '1') { const sp = S.P.spec; close(); if (sp) SHARE.open({ ...sp, single: true }); return; }
+  if (d.cl !== undefined) { if (!!+d.cl === !!S.P.short) return; S.P.short = !!+d.cl; S.urls.forEach(l => (l || []).forEach(u => URL.revokeObjectURL(u))); run(); return; }
+  if (d.ca === 'link') { try { await navigator.clipboard.writeText(location.href); toast(T.copied); } catch (er) { toast(location.href); } return; }
   if (d.ca === 'zip') return saveZip();
   if (d.ca === 'save') {
     const fs = filesOf(S.part);
@@ -640,6 +662,7 @@ async function open(given) {
   if (!P0) return;
   ui();
   const P = { ...P0 };
+  if (P.pre) return start1(P);
   P.titleText = textOf(P.title) || document.title;
   P.subText = P.sub ? textOf(P.sub) : '';
   P.kickerText = P.kicker ? textOf(P.kicker) : (P.label || '');
@@ -650,10 +673,82 @@ async function open(given) {
   P.src = [...got.src, ...(P.src && P.src !== P.root ? [...P.src.querySelectorAll('p, li')].map(srcText).filter(Boolean) : [])];
   P.src = [...new Set(P.src)];
   P.hasVerse = P.blocks.some(b => b.t === 'verse');
+  start1(P);
+}
+function start1(P) {
   S = { P, parts: [], blobs: [], urls: [], part: 0, nParts: 1, done: 0, total: 0, ready: false };
   $('crSheet').hidden = false; $('crScrim').hidden = false;
   requestAnimationFrame(() => $('crSheet').classList.add('on'));
   run();
+}
+
+// ---------- a verse with its explanation ----------
+// The «بطاقة» under a verse in a story or a mushaf page opens this: the verse (with the verses printed right beside it),
+// the meanings of its marked hard words, its explanation (everything after it up to the next verse or heading), and the
+// lataif written on those ayat, with their sources. Each slide's header names the surah and ayat, so a picture shared
+// alone still says which verse it explains. «الآية بس» goes back to the one-picture card.
+const TV = {
+  kicker: 'الآية مع شرحها',
+  tabs: ['الآية مع شرحها', 'الآية بس'],
+  len: ['كاملة', 'لإكس'],
+  lenSub: n => [`${AR(n)} ${n > 10 || n < 3 ? 'صورة' : 'صور'}`, '٤ صور، إكس ما يقبل أكثر'],
+  words: 'معاني الكلمات',
+  lateefa: 'لطيفة',
+  more: 'هذا أول الشرح، وتكملته في الصفحة نفسها.',
+  link: 'انسخ رابط الصفحة',
+};
+const lt = {};
+const ltGet = f => lt[f] || (lt[f] = fetch(`lataif/${f}.json?v=${typeof VERSION !== 'undefined' ? VERSION : ''}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete lt[f]; return null; }));
+async function verse(el, spec) {
+  if (!el || !el.isConnected || typeof SHARE === 'undefined') return;
+  const isV = n => !!n && n.matches('p.ayah');
+  let first = el;
+  while (isV(first.previousElementSibling)) first = first.previousElementSibling;
+  const vs = [];
+  let n = first;
+  for (; isV(n); n = n.nextElementSibling) vs.push(n);
+  const ex = [];
+  for (; n && !isV(n) && !/^H[1-3]$/.test(n.tagName) && !isSrcDetails(n); n = n.nextElementSibling) ex.push(n);
+  let srcEl = null;
+  for (let m = n; m; m = m.nextElementSibling) if (isSrcDetails(m)) { srcEl = m; break; } else if (/^H[1-2]$/.test(m.tagName)) break;
+  if (!srcEl) srcEl = $('rSources');
+  const codes = vs.flatMap(p => [...p.querySelectorAll('.v[data-a]')]).map(v => v.dataset.a.split(':').map(Number));
+  if (!codes.length) return;
+  const s = codes[0][0], a1 = codes[0][1], a2 = Math.max(...codes.filter(c => c[0] === s).map(c => c[3] || c[1]));
+  ui();
+  const P = { pre: true, root: el, styleEl: el, view: $('read'), title: null, art: $('coverArt'), num: s, verseMode: true, spec };
+  const got = await collect({ root: { children: [...vs, ...ex] }, title: null });
+  const blocks = got.blocks, src = [...got.src];
+  // the hard words of the verse, right after it
+  const gl = [];
+  vs.forEach(p => p.querySelectorAll('[data-g]').forEach(w => { const g = cfg.gloss && cfg.gloss(w.dataset.g); if (g && !gl.some(x => x.w === g.w)) gl.push(g); }));
+  let at = 0;
+  while (at < blocks.length && blocks[at].t === 'verse') at++;
+  if (gl.length) blocks.splice(at, 0, { t: 'h', text: TV.words }, ...gl.map(g => ({ t: 'li', text: `${g.w}: ${g.g}` })));
+  // the lataif on these ayat (two at most)
+  const idx = await ltGet('index');
+  const rows = (idx || []).filter(r => r[1] === s && +String(r[2]).split('-')[0] >= a1 && +String(r[2]).split('-')[0] <= a2).slice(0, 2);
+  const notes = rows.length ? await ltGet('s/' + s) : null;
+  let hook = '';
+  for (const r of rows) {
+    const x = notes && notes[r[0]];
+    if (!x) continue;
+    hook = hook || x.title;
+    blocks.push({ t: 'h', text: `${TV.lateefa}: ${x.title}` });
+    String(x.body).split(/\n\n+/).map(tidy).filter(Boolean).forEach(t => blocks.push({ t: 'p', text: t }));
+    (x.src || []).forEach(z => z && z.n && src.push(z.n));
+  }
+  if (srcEl) srcEl.querySelectorAll('p, li').forEach(p => { const t = srcText(p); if (t) src.push(t); });
+  let ref = '';
+  try { ref = (await SHARE.prepare({ at: { s, a: a2 > a1 ? `${a1}-${a2}` : String(a1), q: '' } })).ref || ''; } catch (e) {}
+  const v0 = blocks.find(b => b.t === 'verse');
+  const opening = v0 ? v0.lines.join(' ').split(/\s+/) : [];
+  P.blocks = blocks; P.src = [...new Set(src)]; P.hasVerse = true;
+  // the cover asks the question a lateefa on these ayat asks, else it opens with the verse's own first words
+  P.titleText = hook || (opening.length > 9 ? opening.slice(0, 8).join(' ') + ' …' : opening.join(' '));
+  P.subText = ref; P.kickerText = TV.kicker; P.headText = ref ? `${ref} · ${TV.kicker}` : TV.kicker;
+  P.short = false;
+  open(P);
 }
 
 // ---------- the button ----------
@@ -726,5 +821,5 @@ function start() { mo.observe(document.body, { childList: true, subtree: true })
 // the app's script is deferred: it runs before DOMContentLoaded, and start() waits for the whole of it (app.js comes last)
 if (document.readyState === 'complete') start(); else document.addEventListener('DOMContentLoaded', start);
 
-return { init(o) { Object.assign(cfg, o || {}); if (o && o.toast) toast = o.toast; }, open, close, current, collect, place };
+return { init(o) { Object.assign(cfg, o || {}); if (o && o.toast) toast = o.toast; }, open, close, current, collect, place, verse };
 })();
