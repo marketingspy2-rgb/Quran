@@ -27,6 +27,8 @@ const W9 = new Set(WAVE9.map(x => x.id));
 import { ISR, KEEP_ISR, checkIsr, finishIsr } from './isr.mjs';
 import { SAWA, KEEP_SAWA, checkSawa, finishSawa } from './sawa.mjs';
 const WS = new Set(SAWA.map(x => x.id));
+import { LIMADHA, KEEP_LIMADHA, checkLimadha, finishLimadha } from './limadha.mjs';
+const WL = new Set(LIMADHA.map(x => x.id));
 const WQ = new Set(ISR.map(x => x.id));
 
 // What the hub and each section's home show. groups: [key, title, hue, line].
@@ -72,6 +74,8 @@ export const EXTRA = [
   ...ISR,
   // ليست سواء: the near-synonyms of the Quran (scripts/sawa.mjs).
   ...SAWA,
+  // لماذا؟ أسئلة وأجوبتها: the «why this one?» questions (scripts/limadha.mjs).
+  ...LIMADHA,
 ];
 const BOOK = {
   tanwir: 'ابن عاشور، التحرير والتنوير', kashshaf: 'الزمخشري، الكشاف', razi: 'الرازي، مفاتيح الغيب', abusuud: 'أبو السعود، إرشاد العقل السليم',
@@ -79,6 +83,10 @@ const BOOK = {
   ibnkathir: 'ابن كثير، تفسير القرآن العظيم', baghawi: 'البغوي، معالم التنزيل', qurtubi: 'القرطبي، الجامع لأحكام القرآن', muyassar: 'التفسير الميسر',
   tabari: 'الطبري، جامع البيان', qawaid: 'ابن عثيمين، القواعد المثلى في صفات الله وأسمائه الحسنى', mukhtasar: 'المختصر في التفسير', adwa: 'الشنقيطي، أضواء البيان', uthaymeen: 'ابن عثيمين، تفسير القرآن الكريم',
   shawkani: 'الشوكاني، فتح القدير',
+  // Books for «لماذا؟ أسئلة وأجوبتها»; a quote from them carries its page.
+  fath: 'ابن حجر، فتح الباري شرح صحيح البخاري', miftah: 'ابن القيم، مفتاح دار السعادة', zad: 'ابن القيم، زاد المعاد',
+  umda: 'العيني، عمدة القاري شرح صحيح البخاري', rawd: 'السهيلي، الروض الأنف في شرح السيرة النبوية', bidaya: 'ابن كثير، البداية والنهاية',
+  tadhkira: 'القرطبي، التذكرة بأحوال الموتى وأمور الآخرة', halimi: 'الحليمي، المنهاج في شعب الإيمان',
   // Books of scholars besides tafsir (خطوات الشيطان): a quote from them carries its page (p: "volume/page").
   ighatha: 'ابن القيم، إغاثة اللهفان من مصايد الشيطان', jawab: 'ابن القيم، الجواب الكافي (الداء والدواء)', fawaid: 'ابن القيم، الفوائد',
   wabil: 'ابن القيم، الوابل الصيب', madarij: 'ابن القيم، مدارج السالكين', badai: 'ابن القيم، بدائع الفوائد',
@@ -100,7 +108,7 @@ const HADITH = { bukhari: 'صحيح البخاري', muslim: 'صحيح مسلم'
 // The four Sunan are allowed only for the names of Allah that Ibn Uthaymeen gathered from the Sunna (أسماء الله الحسنى، من السنة).
 const SUNAN = { abudawud: 'سنن أبي داود', tirmidhi: 'سنن الترمذي', nasai: 'سنن النسائي', ibnmajah: 'سنن ابن ماجه' };
 // Fields each section may ship besides the common ones.
-const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, ...KEEP8, ...KEEPM, ...KEEP9, ...KEEP_INSAN, ...KEEP_IJAZ, ...KEEP_ISR, ...KEEP_SAWA, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
+const KEEP = { ...KEEP3, ...KEEP4, ...KEEP5, ...KEEP6, ...KEEP7, ...KEEP8, ...KEEPM, ...KEEP9, ...KEEP_INSAN, ...KEEP_IJAZ, ...KEEP_ISR, ...KEEP_SAWA, ...KEEP_LIMADHA, mawqif: ['feel'], akhira: ['side', 'topic'], duas: ['who', 'when'], names: ['s', 'names'], people: ['known'], animals: ['animal'], places: ['lat', 'lon', 'cert', 'where'] };
 
 // Mushaf text as the writing tools see it (Tanzil simple, waqf marks dropped, NFC).
 let Q;
@@ -193,6 +201,7 @@ export function loadExtra(root) {
       if (WJ.has(sec.id)) Object.assign(x, checkIjaz(sec.id, e, q, all, err, root));
       if (WQ.has(sec.id)) Object.assign(x, checkIsr(sec.id, e, q, all, err));
       if (WS.has(sec.id)) Object.assign(x, checkSawa(sec.id, e, q, all, err, parseRef));
+      if (WL.has(sec.id)) Object.assign(x, checkLimadha(sec.id, e, q, all, err, root));
       return x; // e.flag (for the reviewer) is left out on purpose
     });
     // An optional verse index (content/extra/<id>-index.json: [{ref, side}]) ships as extra/<id>-ayat.json,
@@ -232,6 +241,8 @@ export function loadExtra(root) {
     // قد فعلتُ: the two verses as a path, and the moving scenes.
     // ليست سواء: rel and kalimat checked, and the count of each grade.
     if (WS.has(sec.id)) { const w = finishSawa(root, sec, out, err); Object.assign(files[sec.id], w.extra); }
+    // لماذا؟: the count of each grade.
+    if (WL.has(sec.id)) { const w = finishLimadha(root, sec, out); Object.assign(files[sec.id], w.extra); }
     if (WQ.has(sec.id)) { const w = finishIsr(root, sec, out, q, err); Object.assign(files, w.files); Object.assign(files[sec.id], w.extra); }
     // المكي والمدني and رحلة النزول draw all 114 surahs (Meccan or Medinan, and the common revelation order);
     // الحروف المقطعة its 29 openings; مناهج المفسرين its «عدسات» (one verse through several books).
