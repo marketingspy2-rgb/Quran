@@ -588,7 +588,7 @@ function decorateStory(s, body) {
   if (!HAS_SHARE) return;
   // A passage of several ayat gets one card for the whole passage (the sheet lets the reader pick a part of it).
   const passageCode = vs => { const f = vs[0].dataset.a.split(':'), l = vs[vs.length - 1].dataset.a.split(':'); return f[0] === l[0] && +l[1] >= +f[1] ? [f[0], f[1], f[2], l[3], l[4]].join(':') : vs[0].dataset.a; };
-  body.querySelectorAll('p.ayah').forEach(p => { const vs = [...p.querySelectorAll('.v[data-a]')]; if (vs.length) p.appendChild(SHARE.button(() => ({ ...ayahSpec(s, vs[0]), a: passageCode(vs), id: 'v' + passageCode(vs) }), '', vs[0].textContent.trim().split(/\s+/).slice(0, 4).join(' '))); });
+  body.querySelectorAll('p.ayah').forEach(p => { const vs = [...p.querySelectorAll('.v[data-a]')]; if (vs.length) p.appendChild(SHARE.button(() => ({ ...ayahSpec(s, vs[0]), a: passageCode(vs), id: 'v' + passageCode(vs), el: p }), '', vs[0].textContent.trim().split(/\s+/).slice(0, 4).join(' '))); });
   body.querySelectorAll('figure.art').forEach(f => f.appendChild(SHARE.button(() => figSpec(s, f), 'on-img')));
 }
 function storySeries(s, url) {
@@ -607,7 +607,7 @@ function storySeries(s, url) {
   return { title: 'قصة ' + s.name + ' في ' + AR(frames.length) + ' ستوريات', frames, plain: { title: s.title, text: 'قصة سورة ' + s.name + ': ' + s.sub, url } };
 }
 // «احفظها صور» (src/carousel.js): the story's own colours for its carousel.
-if (typeof CAROUSEL !== 'undefined') CAROUSEL.init({ toast: m => toast(m), num: () => view === 'read' && cur && bySlug[cur] ? bySlug[cur].num : null, onSave: () => count('share', 'pics') });
+if (typeof CAROUSEL !== 'undefined') CAROUSEL.init({ gloss: id => GLOSS[id], toast: m => toast(m), num: () => view === 'read' && cur && bySlug[cur] ? bySlug[cur].num : null, onSave: () => count('share', 'pics') });
 if (HAS_SHARE) SHARE.init({
   onShare: () => { if (typeof NUJOOM !== 'undefined') NUJOOM.shared(); count('share', 'pics'); },
   onLink: () => count('share', 'link'),

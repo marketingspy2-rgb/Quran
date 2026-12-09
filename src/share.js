@@ -277,7 +277,12 @@ async function preview(el, spec, fmt, w) {
 }
 
 // One card.
+// A verse in a story or a mushaf page (spec.el, its paragraph) opens with its explanation as a carousel first; the
+// sheet's «الآية بس» tab comes back here for the one-picture card.
+const VTABS = ['الآية مع شرحها', 'الآية بس'];
+const withExplanation = spec => !!spec.el && typeof CAROUSEL !== 'undefined' && !!CAROUSEL.verse;
 function open(spec) {
+  if (withExplanation(spec) && !spec.single) { CAROUSEL.verse(spec.el, spec); return; }
   cur = { ...spec }; pend = null;
   draw();
 }
@@ -307,6 +312,7 @@ async function draw() {
       ${cur.plain ? '<button class="btn ghost" type="button" data-act="text">شاركها كنص</button>' : ''}
     </div>
     <p class="sh-note">نص الآية ورقمها والمصدر ثابتين في البطاقة.</p>`);
+  if (withExplanation(cur)) $('shBody').insertAdjacentHTML('afterbegin', `<div class="sh-tabs" role="tablist">${VTABS.map((t, i) => `<button type="button" role="tab" data-tab="${i}" aria-selected="${i === 1}">${t}</button>`).join('')}</div>`);
   preview($('shPrev'), cur, st.fmt, st.fmt === 'st' ? 190 : st.fmt === 'po' ? 230 : 250);
 }
 
@@ -368,7 +374,7 @@ const seriesSpecs = all => { const S = series, list = all ? S.frames : S.frames.
 function add(spec) {
   if (spec.id && st.coll.some(s => s.id === spec.id)) return false;
   if (st.coll.length >= MAX) { cfg.toast(`المجموعة فيها ${AR(MAX)}، شارك أو شيل منها أول`); return false; }
-  const { ser, ...rest } = spec;
+  const { ser, el, single, ...rest } = spec;
   st.coll.push(rest); save(); ui(); pill();
   const b = $('shPill'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump');
   return true;
@@ -377,6 +383,7 @@ function add(spec) {
 async function onClick(e) {
   const t = e.target.closest('button'); if (!t || t.disabled) return;
   const d = t.dataset;
+  if (d.tab === '0' && cur && cur.el) { const sp = { ...cur, single: false }; close(); CAROUSEL.verse(sp.el, sp); return; }
   if (d.fmt) { st.fmt = d.fmt; save(); if (cur) draw(); else openColl(); return; }
   if (d.sfmt) { series.fmt = d.sfmt; drawSeries(); return; }
   if (d.inc !== undefined) { const i = +d.inc; series.off.has(i) ? series.off.delete(i) : series.off.add(i); drawSeries(); return; }
