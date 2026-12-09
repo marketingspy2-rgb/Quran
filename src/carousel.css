@@ -40,3 +40,10 @@
 /* a story: the note lines up with the column of text it stands above */
 #read .cr-status{max-width:none;margin-block-end:16px;margin-inline:max(22px,calc((100% - 38rem) / 2 + 22px))}
 .cr-status.ok{color:var(--text)}
+/* «أختار بنفسي»: tap a picture to drop it from what is saved (the cover stays) */
+.cr-pick{position:absolute;inset:0;border:0;background:none;cursor:pointer;border-radius:inherit}
+.cr-pick::after{content:"✓";position:absolute;top:8px;inset-inline-end:8px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:800;background:var(--accent,#C2441F);color:#fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.cr-pick[aria-pressed="false"]::after{content:"✕";background:rgba(20,20,20,.7)}
+.cr-pick:focus-visible{outline:3px solid var(--accent,#C2441F);outline-offset:-3px}
+.cr-fr.off img{opacity:.28;filter:grayscale(1)}
+.cr-mode{margin:4px 0 12px}

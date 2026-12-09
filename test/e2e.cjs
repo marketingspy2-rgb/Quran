@@ -781,6 +781,18 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     const n = await page.locator('#crStrip img').count();
     assert.ok(n >= 3, r + ': carousel has its slides (' + n + ')');
     await shot(page, '49-carousel-' + r.replace(/\W/g, '-'));
+    if (r !== 'al-fil') {
+      // «أختار بنفسي»: a picture taken off leaves the count; «مختصر»: four pictures at most; «شاركها نص»: the text with its link
+      await page.click('#crSheet [data-cm="pick"]'); await page.click('#crSheet .cr-pick >> nth=0');
+      assert.match(await page.textContent('#crSheet [data-ca="save"]'), new RegExp('\\(' + (n - 1).toLocaleString('ar-EG') + '\\)'), 'one picture left out');
+      await page.click('#crSheet [data-cm="short"]'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+      const ns = await page.locator('#crStrip img').count();
+      assert.ok(ns >= 2 && ns <= 4, 'short version: 2 to 4 pictures (' + ns + ')');
+      await page.evaluate(() => { navigator.share = undefined; });
+      await page.click('#crSheet [data-ca="text"]');
+      const txt = await page.evaluate(() => navigator.clipboard.readText()), here = page.url();
+      assert.ok(txt.includes(here) && txt.length > 80, 'text share has the content and the link');
+    }
     await page.click('[data-ca="close"]');
   }
   // «هويتي»: a visitor's logo, name and colours go on the carousel and the cards, and stay on this device only
@@ -807,7 +819,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     const vn = await page.locator('#crStrip img').count();
     assert.ok(vn >= 3, 'verse + explanation carousel has its slides (' + vn + ')');
     await shot(page, '49-verse-explained');
-    await page.click('#crSheet [data-cl="1"]'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
+    await page.click('#crSheet [data-cm="short"]'); await page.waitForSelector('#crSheet [data-ca="save"]:not([disabled])', { timeout: 60000 });
     assert.ok(await page.locator('#crStrip img').count() <= 4, 'the X version has four pictures at most');
     await page.click('#crSheet [data-ct="1"]'); await page.waitForSelector('#shPrev canvas', { timeout: 30000 });
     assert.strictEqual(await page.getAttribute('#shSheet [data-tab="1"]', 'aria-selected'), 'true');
