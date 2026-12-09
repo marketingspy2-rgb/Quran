@@ -169,11 +169,11 @@ function sceneScreen(s, d, id) {
     P.paused = !P.paused; st0.classList.toggle('paused', P.paused);
     if (P.paused) halt(); else next(1200);
   };
-  const rtl = getComputedStyle(st0).direction === 'rtl', fwd = x => rtl ? x < .3 : x > .7, back = x => rtl ? x > .7 : x < .3;
+  const rtl = getComputedStyle(st0).direction === 'rtl', fwd = x => rtl ? x < .35 : x > .65, back = x => rtl ? x > .65 : x < .35;
   let sx = null, sy = 0, swiped = false;
   st0.addEventListener('touchstart', ev => { const t = ev.touches[0]; sx = t.clientX; sy = t.clientY; swiped = false; }, { passive: true });
   st0.addEventListener('touchend', ev => { if (sx === null) return; const t = ev.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
-    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; go((dx > 0) === rtl ? 1 : -1); } }, { passive: true });
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) { swiped = true; go(dx < 0 ? 1 : -1); } }, { passive: true });
   st0.onclick = ev => {
     if (swiped) { swiped = false; return; }
     const r = st0.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width;
