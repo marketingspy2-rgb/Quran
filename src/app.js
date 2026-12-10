@@ -518,7 +518,8 @@ async function openStory(s) {
   if (cur !== s.slug) return;
   const cut = html.indexOf('<details');
   body.innerHTML = cut < 0 ? html : html.slice(0, cut);
-  const ul = cut < 0 ? '' : (html.slice(cut).match(/<ul>[\s\S]*<\/ul>/) || [''])[0];
+  // The sources list (or, on a smoothly narrated mushaf page, the numbered sources and their notes).
+  const ul = cut < 0 ? '' : (html.slice(cut).match(/<\/summary>([\s\S]*)<\/details>/) || ['', ''])[1].trim();
   $('rSources').innerHTML = ul;
   $('rSourcesWrap').hidden = !ul;
   // «وللي جاي من قصة…»: a paragraph written for the reader who has just come from the story before (p.cond, marked
@@ -984,6 +985,22 @@ function closeGloss() {
   if (gFrom) { gFrom.focus({ preventScroll: true }); gFrom = null; }
 }
 $('rBody').addEventListener('click', e => { const el = e.target.closest('.g, .v[data-r]'); if (el && getSelection().isCollapsed) openGloss(el); });
+// A coloured phrase of a smoothly narrated mushaf page opens «المصادر» at the source that supports it; the source's
+// ↩︎ goes back to the phrase. The page reads without names, and whoever wants to check finds it at the bottom.
+const flashEl = el => { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800); };
+$('rBody').addEventListener('click', e => {
+  const a = e.target.closest('a.sm'); if (!a) return;
+  e.preventDefault();
+  const li = $('rSources').querySelector(`#src-${a.dataset.s}`); if (!li) return;
+  $('rSourcesWrap').open = true;
+  li.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); flashEl(li);
+});
+$('rSources').addEventListener('click', e => {
+  const b = e.target.closest('a.src-back'); if (!b) return;
+  e.preventDefault();
+  const a = $('rBody').querySelector(`a.sm[data-s="${b.dataset.s}"]`); if (!a) return;
+  a.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }); flashEl(a);
+});
 $('rBody').addEventListener('keydown', e => {
   const el = e.target.closest && e.target.closest('.g, .v[data-r]');
   if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openGloss(el); }
