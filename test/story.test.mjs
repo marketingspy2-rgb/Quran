@@ -178,6 +178,37 @@ test('a surah told page by page becomes one entry per mushaf page', () => {
   assert.throws(() => parsePages(pmd, '027-an-naml-1.md'), /name must look like/);
 });
 
+test('smooth narration: a [phrase]{n} mark links to numbered source n at the bottom of the page', async () => {
+  const { renderSources } = await import('../scripts/story.mjs');
+  const pmd = `# سورة النمل مع المصحف
+
+## صفحة ٣٧٨: من الآية ١٤ إلى الآية ٢٢
+
+والجحود [إنك تنكر شي وأنت عارف إنه صح]{1}، و[الظلم صار طبع فيهم]{2}.
+
+<details>
+<summary>المصادر</summary>
+
+1. **جحدوا وهم متيقنين.** السعدي: «ليس جحدهم مستندا إلى الشك».
+2. **ظلما وعلوا.** ابن كثير: «سجية ملعونة».
+
+**مرّ عليك وبيجي:** الإسراء، صفحة ٢٩٢.
+
+</details>
+`;
+  const [pg] = parsePages(pmd, '027-an-naml.md');
+  assert.deepStrictEqual(pg.srcItems.map(x => x.n), [1, 2]);
+  assert.deepStrictEqual(pg.srcNotes, ['**مرّ عليك وبيجي:** الإسراء، صفحة ٢٩٢.']);
+  assert.ok(!pg.text.includes(']{'), 'the raw text other sections read has no mark syntax');
+  const { html } = renderStory(pg, null, null);
+  assert.match(html, /<a class="sm" href="#src-1" data-s="1">إنك تنكر شي وأنت عارف إنه صح<\/a>/);
+  const src = renderSources(pg);
+  assert.match(src, /<li id="src-2"><b>ظلما وعلوا\.<\/b>/);
+  assert.match(src, /<p class="src-x"><b>مرّ عليك وبيجي:<\/b>/);
+  assert.throws(() => parsePages(pmd.replace('صح]{1}', 'صح]{3}'), '027-an-naml.md'), /mark \{3\} has no source 3/);
+  assert.throws(() => parsePages(pmd.replace('2. **ظلما', '3. **ظلما'), '027-an-naml.md'), /should be number 2/);
+});
+
 test('illustrations sit after the paragraph they name, and a wrong anchor fails the build', async () => {
   const { placeFigures } = await import('../scripts/story.mjs');
   const s = parseStory(md, '112-al-ikhlas.md');

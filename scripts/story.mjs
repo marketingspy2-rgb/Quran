@@ -128,12 +128,18 @@ function parseBlocks(blocks, tail, file) {
   });
 
   const sources = [...tail.matchAll(/^- (.+)$/gm)].map(x => x[1].trim());
-  if (tail && !sources.length) throw new Error(`${file}: sources block is empty`);
+  // The smooth narration's sources: "1. **point.** who said it: «their words»", numbered in the order the marks
+  // appear, then plain paragraphs (pages it links to, the writer's own reflections, what was left out on purpose).
+  const srcItems = [...tail.matchAll(/^(\d{1,3})\. (.+)$/gm)].map(x => ({ n: +x[1], s: x[2].trim() }));
+  const srcNotes = srcItems.length ? tail.replace(/<\/?details>|<summary>.*?<\/summary>/g, '').split(/\n\s*\n/).map(b => b.trim()).filter(b => b && !/^\d{1,3}\. /.test(b)) : [];
+  if (tail && !sources.length && !srcItems.length) throw new Error(`${file}: sources block is empty`);
+  srcItems.forEach((it, i) => { if (it.n !== i + 1) throw new Error(`${file}: source ${it.n} should be number ${i + 1}`); });
 
   const segs = paras.flatMap(p => p.items ? p.items.flat() : p.segs);
   const words = segs.reduce((n, s) => n + s.s.split(/\s+/).filter(Boolean).length, 0);
+  for (const s of segs) if (s.m && !srcItems.some(it => it.n === s.m)) throw new Error(`${file}: mark {${s.m}} has no source ${s.m}`);
 
-  return { paras, sources, words };
+  return { paras, sources, words, srcItems, srcNotes };
 }
 
 const fromAr = t => +t.replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
@@ -159,9 +165,9 @@ export function parsePages(md, file) {
     const det = rest.indexOf('<details>');
     const body = det < 0 ? rest : rest.slice(0, det), tail = det < 0 ? '' : rest.slice(det);
     const blocks = body.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean).filter(b => !b.startsWith('>'));
-    const { paras, sources, words } = parseBlocks(blocks, tail, `${file} page ${pg}`);
+    const { paras, sources, words, srcItems, srcNotes } = parseBlocks(blocks, tail, `${file} page ${pg}`);
     const slug = `${m[2]}-p${pg}`;
-    return { file, slug, num, ep: i + 1, pg, pjuz: juzOfPage(pg), juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, words, text: body };
+    return { file, slug, num, ep: i + 1, pg, pjuz: juzOfPage(pg), juz: juzOf(num), title: `${name}: صفحة ${toAr(pg)}`, name, sub: hm[2].trim(), paras, sources, srcItems, srcNotes, words, text: body.replace(/\[([^\[\]{}*]+)\]\{\d{1,3}\}/g, '$1') };
   });
   if (!pages.length) throw new Error(`${file}: no "## صفحة" sections`);
   pages.forEach((p, i) => { if (i && p.pg !== pages[i - 1].pg + 1) throw new Error(`${file}: page ${p.pg} does not follow page ${pages[i - 1].pg}`); });
@@ -183,11 +189,13 @@ export function closeQuotes(s) {
 // English: {{ref|text}} is a verse, *italic* a transliterated word, **bold** emphasis.
 function inline(p, file) {
   const out = [];
-  const re = /\{\{([0-9:,\-]+)\|([^{}]+)\}\}|\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*/g;
+  // [phrase]{n}: a phrase of the smooth narration that source n (the page's numbered «المصادر» list) supports.
+  const re = /\{\{([0-9:,\-]+)\|([^{}]+)\}\}|\*\*(.+?)\*\*|\*([^*\s][^*]*?)\*|\[([^\[\]{}*]+)\]\{(\d{1,3})\}/g;
   let last = 0, x;
   while ((x = re.exec(p))) {
     if (x.index > last) out.push({ t: 'text', s: p.slice(last, x.index) });
-    if (x[1] != null) out.push({ t: 'verse', s: closeQuotes(x[2].trim()), r: x[1] });
+    if (x[5] != null) out.push({ t: 'text', s: x[5], m: +x[6] });
+    else if (x[1] != null) out.push({ t: 'verse', s: closeQuotes(x[2].trim()), r: x[1] });
     else if (x[3] != null && !HARAKAT.test(x[3])) out.push({ t: 'bold', s: x[3].trim() });
     else if (x[4] != null && /[A-Za-z]/.test(x[4])) out.push({ t: 'em', s: x[4].trim() });
     else if ((x[1] = x[3]) != null) {
@@ -323,6 +331,7 @@ export function renderStory(story, narration, glossary, figures = []) {
       if (vmap) { report.verses++; if (k >= 0) report.versesMatched++; }
       return `<span class="${cls}"${k >= 0 ? ` data-v="${k}"` : ''}>${s.t === 'verse' ? glossHTML(s.s) : esc(s.s)}</span>`;
     }
+    if (s.m) return `<a class="sm" href="#src-${s.m}" data-s="${s.m}">${esc(s.s)}</a>`;
     if (!wmap) return esc(s.s);
     return s.s.split(/(\s+)/).map(tok => {
       if (!tok || /^\s+$/.test(tok)) return tok;
@@ -401,6 +410,10 @@ export function placeFigures(story, list) {
 // lang: 'ar', or a translated edition's entry of i18n/langs.json (the English one by default for 'en').
 const EN_SOURCES = { sourcesLabel: 'Sources', sourcesNote: 'English meanings of the ayahs: Saheeh International. Every other quotation (scholars, hadith) is our own translation of the Arabic.' };
 export function renderSources(story, lang = 'ar') {
+  if (story.srcItems && story.srcItems.length) {
+    const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    return `<details class="sources"><summary>المصادر</summary><ol class="src-n">${story.srcItems.map(it => `<li id="src-${it.n}">${md(it.s)} <a class="src-back" href="#" data-s="${it.n}" aria-label="ارجع لمكانها في الصفحة">↩︎</a></li>`).join('')}</ol>${story.srcNotes.map(p => `<p class="src-x">${md(p)}</p>`).join('')}</details>`;
+  }
   if (!story.sources.length) return '';
   const md = s => esc(s).replace(/\{\{[0-9:,\-]+\|([^{}]+)\}\}/g, '“$1”').replace(/\*([^*]+)\*/g, '<em>$1</em>');
   const L = lang === 'en' ? EN_SOURCES : lang && typeof lang === 'object' ? lang : null;
