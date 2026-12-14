@@ -1515,19 +1515,23 @@ addEventListener('hashchange', e => {
 // A back link (the story's arrow, a section's way back to its door) whose target is the page just before this one steps back
 // in the history instead of adding a new entry, so the phone's own Back button doesn't then reopen the page just left.
 {
-  const trail = [];
-  const hashOf = u => decodeURIComponent(String(u || '').split('#')[1] || '');
-  addEventListener('hashchange', e => {
-    const old = hashOf(e.oldURL), now = hashOf(e.newURL);
-    if (trail[trail.length - 1] !== old) trail.splice(0, trail.length, old);
-    if (trail.length > 1 && trail[trail.length - 2] === now) trail.pop(); else trail.push(now);
+  // each page visit is tagged with its place in this tab's history (history.state.qi), so a real Back (a tagged entry
+  // coming back) is told apart from a link that happens to lead to the page before
+  const seen = [], tag = (i, h) => { cur = i; seen[i] = h; try { history.replaceState({ ...(history.state || {}), qi: i }, ''); } catch (e) {} };
+  let cur = 0;
+  const here = () => decodeURIComponent(location.hash.slice(1));
+  tag(0, here());
+  addEventListener('hashchange', () => {
+    const s = history.state;
+    if (s && typeof s.qi === 'number' && seen[s.qi] === here()) { cur = s.qi; return; }
+    seen.length = cur + 1; tag(cur + 1, here());
   });
   document.addEventListener('click', e => {
     const a = e.target.closest('a#backBtn, a.sec-back');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     let to = decodeURIComponent((a.getAttribute('href') || '').replace(/^#/, ''));
-    if (to === 'sections' && view !== 'sections') to = doorOf(decodeURIComponent(location.hash.slice(1))) || to;
-    if (trail.length > 1 && trail[trail.length - 1] === decodeURIComponent(location.hash.slice(1)) && trail[trail.length - 2] === to) {
+    if (to === 'sections' && view !== 'sections') to = doorOf(here()) || to;
+    if (cur > 0 && seen[cur] === here() && seen[cur - 1] === to && (history.state || {}).qi === cur) {
       e.preventDefault(); e.stopImmediatePropagation(); history.back();
     }
   }, true);
