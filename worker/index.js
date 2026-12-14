@@ -350,6 +350,11 @@ export default {
     if (p === '/api/count') return countApi(req, env, async lang => { const i = await getInfo(env, lang === 'ar' ? '' : lang + '/'); return i && i.stories; });
     if (p.startsWith('/api/')) return api(req, env, url);
     if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('method', { status: 405 });
+    // a story link typed with capitals, or carrying the full stop of the chat message it was pasted from: send it to its plain form
+    // (served as it is, the app would open at /s/… where its own files don't load)
+    let dp = p; try { dp = decodeURIComponent(p); } catch (e) {}
+    const loose = /^\/(?:([a-z]{2})\/)?s\/([A-Za-z0-9-]{2,60})[^A-Za-z0-9-\/]*\/?$/.exec(dp);
+    if (loose && !/^\/(?:[a-z]{2}\/)?s\/[a-z0-9-]{2,60}\/?$/.test(p)) return new Response(null, { status: 301, headers: { Location: `${loose[1] ? '/' + loose[1] : ''}/s/${loose[2].toLowerCase()}${url.search}`, ...SEC } });
     const sm = /^\/(?:([a-z]{2})\/)?(?:s\/([a-z0-9-]{2,60})|(kids))\/?$/.exec(p);
     if (sm) return ownPage(req, env, url, sm[1] || '', sm[2], sm[3]);
     return serveFile(req, env, decodeURIComponent(p));

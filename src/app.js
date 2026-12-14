@@ -1512,6 +1512,26 @@ addEventListener('hashchange', e => {
   if (old && !bySlug[old.split('/')[0]] && !bySlug[old] && !/^edit/.test(old)) $('backBtn').href = '#' + old;
   go();
 });
+// A back link (the story's arrow, a section's way back to its door) whose target is the page just before this one steps back
+// in the history instead of adding a new entry, so the phone's own Back button doesn't then reopen the page just left.
+{
+  const trail = [];
+  const hashOf = u => decodeURIComponent(String(u || '').split('#')[1] || '');
+  addEventListener('hashchange', e => {
+    const old = hashOf(e.oldURL), now = hashOf(e.newURL);
+    if (trail[trail.length - 1] !== old) trail.splice(0, trail.length, old);
+    if (trail.length > 1 && trail[trail.length - 2] === now) trail.pop(); else trail.push(now);
+  });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a#backBtn, a.sec-back');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    let to = decodeURIComponent((a.getAttribute('href') || '').replace(/^#/, ''));
+    if (to === 'sections' && view !== 'sections') to = doorOf(decodeURIComponent(location.hash.slice(1))) || to;
+    if (trail.length > 1 && trail[trail.length - 1] === decodeURIComponent(location.hash.slice(1)) && trail[trail.length - 2] === to) {
+      e.preventDefault(); e.stopImmediatePropagation(); history.back();
+    }
+  }, true);
+}
 addEventListener('scroll', onScroll, { passive: true });
 addEventListener('pagehide', saveNow);
 addEventListener('visibilitychange', () => { if (document.hidden) saveNow(); else applyEditing(); });

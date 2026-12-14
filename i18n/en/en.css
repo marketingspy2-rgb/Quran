@@ -20,3 +20,10 @@ html[dir=ltr] .g-x{left:auto;right:14px}
 /* an English ayah in a story: set apart, but calm enough to read three in a row (Latin bold at 1.25x shouts) */
 .prose p.ayah{font-weight:500;font-size:calc(var(--fs) * 1.1);line-height:1.65;font-style:italic}
 .prose p.ayah .v{font-weight:500}
+/* phone headers: English titles and the share row are wider than the Arabic ones, so the header wraps instead of pushing its pill off screen */
+html[dir=ltr] .top{flex-wrap:wrap}
+html[dir=ltr] .top>div{min-width:0}
+html[dir=ltr] .top .h-title{white-space:normal}
+html[dir=ltr] .top .cr-row{flex-wrap:wrap}
+/* every section's way back points left in left-to-right */
+html[dir=ltr] .sec-back svg{transform:scaleX(-1)}

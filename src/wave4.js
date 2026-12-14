@@ -514,6 +514,10 @@ UI.sira = {
     const peek = $('srPeek'), byId = d.byId;
     const show = e => { peek.innerHTML = `<a class="sr-peek-in" href="#${s}/e/${e.id}" style="${hue(d.group[e.g].h)}"><small>${esc(e.when)}${e.place && d.places[e.place] ? ' · ' + esc(d.places[e.place].t) : ''}</small><b>${esc(e.t)}</b><span>${esc(e.h)}</span>${I.chev}</a>`;
       K.root().querySelectorAll('.sr-dot').forEach(x => x.classList.toggle('on', x.dataset.id === e.id)); };
+    // the first events sit a quarter of the way along the line: open the line on the first one, not on empty years
+    requestAnimationFrame(() => { const line = K.root().querySelector('.sr-line-box'), first = K.root().querySelector('.sr-dot'); if (!line || !first) return;
+      const b = line.getBoundingClientRect(), r = first.getBoundingClientRect(), rtl = getComputedStyle(line).direction === 'rtl';
+      line.scrollLeft += rtl ? Math.min(0, r.right - (b.right - 28)) : Math.max(0, r.left - (b.left + 28)); });
     K.root().querySelectorAll('.sr-dot').forEach(a => { a.onclick = ev => { if (!a.classList.contains('on')) { ev.preventDefault(); show(byId[a.dataset.id]); } }; });
     const svg = $('srSvg');
     if (svg) { const z = hijazVB(d.map)[2] / (svg.clientWidth || 360) * 1.25; svg.querySelectorAll('.sr-pin').forEach(p => p.setAttribute('transform', p.getAttribute('transform') + ` scale(${z.toFixed(3)})`)); }
