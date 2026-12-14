@@ -23,7 +23,7 @@
   --bg:#0C0C0F;--surface:#17171C;--surface2:#212128;--text:#F2F2F5;--soft:#A0A2AC;--faint:#8A8C96;--line:rgba(255,255,255,.08);
   --brand:#FF7A50;--brand-ink:#FF8A63;--on-brand:#140A06;--hl:rgba(255,122,80,.22);--glass:rgba(24,24,30,.72);--shadow:0 10px 30px -12px rgba(0,0,0,.7);color-scheme:dark}
 :root[data-theme="paper"]{
-  --bg:#F5EFE3;--surface:#FBF7EE;--surface2:#ECE3D2;--text:#2B241B;--soft:#76695A;--faint:#766A5C;--line:rgba(60,40,10,.1);
+  --bg:#F5EFE3;--surface:#FBF7EE;--surface2:#ECE3D2;--text:#2B241B;--soft:#6E6153;--faint:#766A5C;--line:rgba(60,40,10,.1);
   --brand:#C04B25;--brand-ink:#A8431F;--hl:rgba(201,83,43,.16);--glass:rgba(251,247,238,.78);color-scheme:light}
 
 *{box-sizing:border-box}

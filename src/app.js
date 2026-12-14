@@ -1512,6 +1512,30 @@ addEventListener('hashchange', e => {
   if (old && !bySlug[old.split('/')[0]] && !bySlug[old] && !/^edit/.test(old)) $('backBtn').href = '#' + old;
   go();
 });
+// A back link (the story's arrow, a section's way back to its door) whose target is the page just before this one steps back
+// in the history instead of adding a new entry, so the phone's own Back button doesn't then reopen the page just left.
+{
+  // each page visit is tagged with its place in this tab's history (history.state.qi), so a real Back (a tagged entry
+  // coming back) is told apart from a link that happens to lead to the page before
+  const seen = [], tag = (i, h) => { cur = i; seen[i] = h; try { history.replaceState({ ...(history.state || {}), qi: i }, ''); } catch (e) {} };
+  let cur = 0;
+  const here = () => decodeURIComponent(location.hash.slice(1));
+  tag(0, here());
+  addEventListener('hashchange', () => {
+    const s = history.state;
+    if (s && typeof s.qi === 'number' && seen[s.qi] === here()) { cur = s.qi; return; }
+    seen.length = cur + 1; tag(cur + 1, here());
+  });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a#backBtn, a.sec-back');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    let to = decodeURIComponent((a.getAttribute('href') || '').replace(/^#/, ''));
+    if (to === 'sections' && view !== 'sections') to = doorOf(here()) || to;
+    if (cur > 0 && seen[cur] === here() && seen[cur - 1] === to && (history.state || {}).qi === cur) {
+      e.preventDefault(); e.stopImmediatePropagation(); history.back();
+    }
+  }, true);
+}
 addEventListener('scroll', onScroll, { passive: true });
 addEventListener('pagehide', saveNow);
 addEventListener('visibilitychange', () => { if (document.hidden) saveNow(); else applyEditing(); });
