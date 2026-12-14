@@ -121,6 +121,16 @@ test('/s/<slug> is the app, opened on that story, with the story\'s own preview'
   assert.strictEqual((await get(e, '/s/al-falaq/')).status, 200, 'a trailing slash is the same address');
 });
 
+test('a story link with capitals or a pasted full stop goes to its plain address', async () => {
+  const e = await app();
+  for (const [path, to] of [['/s/Al-Falaq', '/s/al-falaq'], ['/s/al-falaq.', '/s/al-falaq'], ['/s/al-falaq%C2%BB', '/s/al-falaq'], ['/en/s/An-Nas', '/en/s/an-nas'], ['/s/Al-Falaq?x=1', '/s/al-falaq?x=1']]) {
+    const r = await get(e, path);
+    assert.strictEqual(r.status, 301, path);
+    assert.strictEqual(r.headers.get('Location'), to, path);
+  }
+  assert.strictEqual((await get(e, '/s/al-falaq')).status, 200, 'the plain address is served as before');
+});
+
 test('/en/s/<slug> uses the English edition, and falls back to opening the app when it does not know the story', async () => {
   const e = await app();
   const html = await (await get(e, '/en/s/an-nas')).text();
