@@ -334,7 +334,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   // The surah story itself is still there, in its episodes, and links to its first mushaf page
   await page.goto(base + '#an-naml-1');
   await page.waitForSelector('#read:not(.pg) #rBody:not(.loading)');
-  assert.strictEqual(await page.getAttribute('#rChips .ms-alt', 'href'), '#an-naml-p377');
+  assert.strictEqual(await page.getAttribute('#rChips .ms-alt', 'href'), '#m377');
   assert.ok(await page.isHidden('#pgBar'));
   await page.goto(base + '#library');
   await page.waitForSelector('#msLib .ms-door');
@@ -348,12 +348,35 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   assert.match(await page.textContent('.ms-go'), /كمّل من مكانك|الصفحة اللي بعدها/);
   assert.strictEqual(await page.$$eval('.ms-j', l => l.length), 30);
   assert.strictEqual(await page.$$eval('.ms-surahs a', l => l.length), 114);
-  assert.strictEqual(await page.getAttribute('.ms-surahs a >> nth=10', 'href'), '#yunus-p221', 'هود begins on page 221, at the end of يونس');
-  assert.strictEqual(await page.getAttribute('.ms-surahs a >> nth=113', 'href'), '#al-ikhlas-p604', 'الناس sits inside page 604');
+  assert.strictEqual(await page.getAttribute('.ms-surahs a >> nth=10', 'href'), '#m221', 'هود begins on page 221, at the end of يونس');
+  assert.strictEqual(await page.getAttribute('.ms-surahs a >> nth=113', 'href'), '#m604', 'الناس sits inside page 604');
   await page.fill('#msPg', '٩٩٩'); await page.click('.ms-jump button');
   assert.match(await page.textContent('#msErr'), /١ إلى ٦٠٤/);
   await page.fill('#msPg', '٦٠٤'); await page.click('.ms-jump button');
-  await page.waitForFunction(() => location.hash === '#al-ikhlas-p604');
+  await page.waitForFunction(() => location.hash === '#m604');
+  await page.waitForSelector('#mpage:not([hidden]) #mpPg .w[data-k="112:1"]');
+  assert.strictEqual(await page.$$eval('#mpPg .mp-h', l => l.length), 3, 'page 604 opens three surahs');
+  // The clean page: a short tap does nothing, holding an ayah opens its explanation over the blurred page, and it stays
+  const w = await page.$('#mpPg .w[data-k="112:2"]'), bb = await w.boundingBox();
+  await page.mouse.click(bb.x + bb.width / 2, bb.y + bb.height / 2);
+  await page.waitForTimeout(500);
+  assert.ok(await page.isHidden('#mpPop'), 'a short tap opens nothing');
+  await page.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await page.mouse.down(); await page.waitForTimeout(500); await page.mouse.up();
+  await page.waitForSelector('#mpPop.on');
+  await page.waitForFunction(() => document.getElementById('mpTxt').textContent.length > 80);
+  assert.strictEqual(await page.textContent('#mpPn'), 'الآية ٢');
+  assert.ok(await page.$eval('#mpPg', e => e.classList.contains('peek')), 'the page is blurred behind it');
+  await page.click('#mpSave');
+  assert.strictEqual(await page.getAttribute('#mpSave', 'aria-pressed'), 'true');
+  await page.click('#mpX');
+  await page.waitForSelector('#mpPop', { state: 'hidden' });
+  await page.goto(base + '#mahfuzat');
+  await page.waitForSelector('#mahfuzat .sv-card');
+  assert.match(await page.textContent('#mahfuzat .sv-k'), /الإخلاص · الآية ٢ · صفحة ٦٠٤/);
+  await page.click('#mahfuzat .sv-card');
+  await page.waitForSelector('#mpPop.on');
+  assert.strictEqual(await page.evaluate(() => location.hash), '#m604/112:2');
+  await page.goto(base + '#al-ikhlas-p604');
   await page.waitForFunction(() => document.getElementById('rTitle').textContent === 'صفحة ٦٠٤' && !document.getElementById('rBody').classList.contains('loading'));
   assert.match(await page.textContent('#rKicker'), /^سورة الإخلاص والفلق والناس · مع المصحف · الجزء ٣٠$/);
   assert.ok(await page.isVisible('#aFinal'));

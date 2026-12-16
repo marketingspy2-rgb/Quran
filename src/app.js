@@ -154,7 +154,7 @@ function shelf(title, desc, list) {
   return `<section class="shelf"><div class="shelf-h"><h2>${title}</h2></div>${desc ? `<p class="shelf-d">${desc}</p>` : '<p class="shelf-d"></p>'}<div class="row">${list.map(card).join('')}</div></section>`;
 }
 const firstOf = num => STORIES.find(x => x.num === num);
-if (MS) MS.init({ isDone, last: () => st.mlast, storyOf: firstOf });
+if (MS) MS.init({ isDone, last: () => st.mlast, storyOf: firstOf, toast: m => toast(m) });
 
 // ---------- the first seven days ----------
 // A new reader doesn't get every section at once: one small step a day, from short surahs to a prophet, a name of
@@ -1331,7 +1331,7 @@ const SECTIONS = [
   { views: ['rihla'], route: h => RIHLA.owns(h) && 'rihla', show: (v, h) => { if (v === 'rihla') RIHLA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'rihla' && RIHLA.deep(h) },
   { views: ['teacher'], route: h => TEACHER.owns(h) && 'teacher', show: (v, h) => { if (v === 'teacher') TEACHER.show(h, { confetti, toast }); }, deep: (v, h) => v === 'teacher' && TEACHER.deep(h) },
   { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
-  MS && { views: ['mushaf'], route: h => MS.owns(h) && 'mushaf', show: (v, h) => { if (v === 'mushaf') MS.show($('mushaf')); }, deep: () => false },
+  MS && { views: MS.views, route: h => MS.route(h), show: (v, h) => MS.showView(v, h), deep: v => v === 'mpage' },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
   { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },

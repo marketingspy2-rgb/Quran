@@ -152,7 +152,7 @@ function build() {
   fs.mkdirSync(path.join(out, 'stories'), { recursive: true });
   // The English edition has no narration, and shares the Arabic edition's picture files (../illustrations/, and the
   // link-preview pictures in /og/): its copy of public/ leaves them out.
-  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations|covers|pictures|og)([\\/]|$)/.test(src)) });
+  fs.cpSync(path.join(root, 'public'), out, { recursive: true, filter: src => !(EN && /[\\/]public[\\/](audio|illustrations|covers|pictures|og|mushaf)([\\/]|$)/.test(src)) });
   if (EN) {
     // Another language: its own manifest, or the English one in its language and direction.
     const own = path.join(root, 'i18n', LANG, 'manifest.webmanifest');
