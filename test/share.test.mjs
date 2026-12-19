@@ -33,3 +33,9 @@ test('annotateVerses adds data-a only to found verses and keeps glossary words',
   assert.match(r.html, /<span class="v" data-v="5" data-a="105:5:0:5:2">فَجَعَلَهُمْ <span class="g" data-g="x">/);
   assert.match(r.html, /<span class="v">كلام/);
 });
+
+test('a mushaf page looks in its own surahs first (61:1 has the same words as 59:1)', () => {
+  const t = 'سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَهُوَ الْعَزِيزُ الْحَكِيمُ';
+  assert.equal(locate(t, 60), '59:1:0:1:10');
+  assert.equal(locate(t, [60, 61]), '61:1:0:1:10');
+});

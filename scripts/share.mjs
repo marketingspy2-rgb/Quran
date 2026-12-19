@@ -23,11 +23,14 @@ export function makeLocator(ayahsBySurah) {
     }
     return null;
   };
+  // surah: the story's surah, or a list of surahs to try first (a mushaf page: its own surahs, so 61:1 on page 551
+  // is found in الصف and not in الحشر, whose first ayah has the same words)
   return (text, surah) => {
     const keys = text.split(/\s+/).map(wordKey).filter(Boolean);
     if (keys.length < 2 && !(keys.length === 1 && keys[0].length >= 4)) return null;
-    if (surah) { const r = find(keys, surah); if (r) return r; }
-    for (let s = 1; s <= flats.length; s++) if (s !== surah) { const r = find(keys, s); if (r) return r; }
+    const first = [].concat(surah || []);
+    for (const s of first) { const r = find(keys, s); if (r) return r; }
+    for (let s = 1; s <= flats.length; s++) if (!first.includes(s)) { const r = find(keys, s); if (r) return r; }
     return null;
   };
 }

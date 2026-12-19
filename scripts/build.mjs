@@ -170,6 +170,9 @@ function build() {
   const glossUsed = {};
   const locate = EN ? null : makeLocator(JSON.parse(fs.readFileSync(path.join(root, 'content/words/quran.json'), 'utf8')).ayahs);
   let versesSeen = 0, versesFound = 0;
+  // a mushaf page's verses are looked for in the page's own surahs first (the story's surah, then the one beginning on it)
+  const pmapAll = JSON.parse(fs.readFileSync(path.join(root, 'data/mushaf-pages-madinah.json'), 'utf8'));
+  const pageSurahs = s => { const [[s1], [s2]] = pmapAll[s.pg] || [[s.num], [s.num]]; const o = [s.num]; for (let x = s1; x <= s2; x++) if (!o.includes(x)) o.push(x); return o; };
   const index = [];
   const files = [];
   const mushaf = [];
@@ -179,7 +182,7 @@ function build() {
     const r0 = renderStory(s, narration, glossary, art[s.slug] || []), report = r0.report;
     // Share cards: each quoted verse points to its place in the mushaf (data-a), so a card prints the mushaf text.
     let html = r0.html;
-    if (locate) { const a = annotateVerses(html, locate, s.num); html = a.html; versesSeen += a.seen; versesFound += a.found; }
+    if (locate) { const a = annotateVerses(html, locate, s.pg ? pageSurahs(s) : s.num); html = a.html; versesSeen += a.seen; versesFound += a.found; }
     for (const id of report.glossed) (glossUsed[id] = glossUsed[id] || []).push(s.slug);
     if (narration) {
       const ratio = report.matched / report.words;
