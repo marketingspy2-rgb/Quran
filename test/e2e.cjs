@@ -364,7 +364,17 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.mouse.move(bb.x + bb.width / 2, bb.y + bb.height / 2); await page.mouse.down(); await page.waitForTimeout(500); await page.mouse.up();
   await page.waitForSelector('#mpPop.on');
   await page.waitForFunction(() => document.getElementById('mpTxt').textContent.length > 80);
-  assert.strictEqual(await page.textContent('#mpPn'), 'الآية ٢');
+  assert.strictEqual(await page.textContent('#mpPn'), '٢');
+  assert.match(await page.textContent('#mpPw'), /^الآية ٢ · صفحة ٦٠٤$/);
+  assert.ok(await page.$$eval('#mpPg .mp-band', l => l.length) >= 1, 'the held ayah has its green band');
+  assert.strictEqual(await page.$$eval('#mpPg .mp-h b', l => l.length), 3, 'each surah title is drawn in the Complex frame');
+  assert.match(await page.textContent('#mpFtr'), /٦٠٤/);
+  await page.click('#mpShare');
+  await page.waitForSelector('#mpShr:not([hidden]) .mp-prev img');
+  await page.click('#mpShr [data-mode="car"]');
+  await page.waitForSelector('#mpShr .mp-strip img');
+  await page.click('#mpShr [data-x]');
+  await page.waitForSelector('#mpShr', { state: 'hidden' });
   assert.ok(await page.$eval('#mpPg', e => e.classList.contains('peek')), 'the page is blurred behind it');
   await page.click('#mpSave');
   assert.strictEqual(await page.getAttribute('#mpSave', 'aria-pressed'), 'true');

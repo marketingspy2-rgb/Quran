@@ -133,29 +133,47 @@ function storyLink(s) {
 }
 
 // ---------- the clean mushaf page (#m546, and #m546/59:5 opens that ayah) ----------
-// The page drawn in the official King Fahd Complex page fonts (public/mushaf/f, one per page; the line layout is in
-// public/mushaf/l, a file per juz). Holding an ayah for a moment opens its explanation over the blurred page; it stays open until ✕ or a
-// tap outside, and the reader can keep it in «محفوظاتي».
+// The page as the printed Madinah mushaf shows it, in the official King Fahd Complex page fonts (public/mushaf/f, one
+// per page; the line layout is in public/mushaf/l, a file per juz): cream paper, the juz and the surahs in the top
+// corners, 15 full-width lines, gold ayah numbers, the surah title in the Complex's own frame and calligraphy
+// (QCF2BSML, public/mushaf/bsml.woff2), and the page number in a cartouche with the hizb mark. Holding an ayah for a
+// moment lays a green band on it and opens its explanation in a large window over the blurred page; it stays open
+// until ✕ or a tap outside, can be kept in «محفوظاتي», and shared as a picture. A plain tap shows the bars.
 const pad = n => String(n).padStart(3, '0');
-const FONTS = {}, LAY = {}, HTML = {}, EXP = {};
+const FONTS = {}, LAY = {}, EXP = {};
 const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2)`, { display: 'block' }); document.fonts.add(f); return f.load(); })());
+const bsml = () => FONTS.bs || (FONTS.bs = (() => { const f = new FontFace('qbs', 'url(mushaf/bsml.woff2)', { display: 'block' }); document.fonts.add(f); return f.load(); })());
+// The surah name in the QCF2BSML font: surahs 1-37 from U+FB8D, 38-114 from U+FBD3; U+FB8C is «سورة», U+FC20 the frame.
+const SG = s => String.fromCharCode(s <= 37 ? 0xFB8D + s - 1 : 0xFBD3 + s - 38);
+const SURA = '\uFB8C', FRAME = '\uFC20';
+// The page each quarter of a hizb begins on (240 quarters, Hafs, Madinah mushaf; from quran-meta, MIT).
+const HIZB_PAGES = [1,5,7,9,11,14,17,19,22,24,27,29,32,34,37,39,42,44,46,49,51,54,56,59,62,64,67,69,72,74,77,79,82,84,87,89,92,94,97,100,102,104,106,109,112,114,117,119,121,124,126,129,132,134,137,140,142,144,146,148,151,154,156,158,162,164,167,170,173,175,177,179,182,184,187,189,192,194,196,199,201,204,206,209,212,214,217,219,222,224,226,228,231,233,236,238,242,244,247,249,252,254,256,259,262,264,267,270,272,275,277,280,282,284,287,289,292,295,297,299,302,304,306,309,312,315,317,319,322,324,326,329,332,334,336,339,342,344,347,350,352,354,356,359,362,364,367,369,371,374,377,379,382,384,386,389,392,394,396,399,402,404,407,410,413,415,418,420,422,425,426,429,431,433,436,439,442,444,446,449,451,454,456,459,462,464,467,469,472,474,477,479,482,484,486,488,491,493,496,499,502,505,507,510,513,515,517,519,522,524,526,529,531,534,536,539,542,544,547,550,553,554,558,560,562,564,566,569,572,575,577,579,582,585,587,589,591,594,596,599,602,604];
+const HIZB = {};
+HIZB_PAGES.forEach((pg, i) => { if (!HIZB[pg]) HIZB[pg] = ['', '١/٤ ', '١/٢ ', '٣/٤ '][i % 4] + 'الحزب ' + AR(Math.floor(i / 4) + 1); });
 // (the line layout comes one juz at a time: public/mushaf/l/j01.json … j30.json)
 const juzOfPg = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
 const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
 const BISM = 'ﱁﱂﱃﱄ';   // بسم الله الرحمن الرحيم: the first ayah of the Fatiha, in the page 1 font
 const keysOf = a => { const [su, a1, , a2] = a.split(':').map(Number); const out = []; for (let x = a1; x <= (a2 || a1); x++) out.push(su + ':' + x); return out; };
+const pageKeys = L => { const o = []; for (const l of L) for (const r of l.r || []) if (!o.includes(r[0])) o.push(r[0]); return o; };
 // Everything the page's story says about each ayah, in order (an ayah can be quoted in two parts); the lines before the
-// first ayah go with it. Links to the sources stay in the full page.
+// first ayah go with it. Links to the sources stay in the full page. A verse paragraph is one the build marked as an
+// ayah of the story's surah, or one that holds nothing but a verse of this page: on a page where a new surah begins,
+// that surah's ayat are quoted the same way but the build only knows the story's own surah.
 function explain(p) {
-  if (!p) return Promise.resolve({});
-  return EXP[p.pg] || (EXP[p.pg] = fetch(`stories/${p.slug}.html`).then(r => r.ok ? r.text() : '').then(html => {
+  if (!p) return Promise.resolve({ out: {}, verse: {} });
+  return EXP[p.pg] || (EXP[p.pg] = Promise.all([fetch(`stories/${p.slug}.html`).then(r => r.ok ? r.text() : ''), layout(p.pg).catch(() => null)]).then(([html, L]) => {
     const box = new DOMParser().parseFromString(`<div>${html}</div>`, 'text/html').body.firstChild;
+    const on = new Set(L ? pageKeys(L.l) : []);
     const out = {}, verse = {}, intro = [];
     let cur = null, first = null;
     for (const el of [...box.children]) {
       if (el.tagName !== 'P') continue;
-      if (el.classList.contains('ayah')) {
-        const ks = [...new Set([...el.querySelectorAll('.v[data-a]')].flatMap(v => keysOf(v.dataset.a)))];
+      const vs = [...el.querySelectorAll('.v[data-a]')];
+      let ks = [...new Set(vs.flatMap(v => keysOf(v.dataset.a)))];
+      const bare = vs.length && !el.classList.contains('cond') && vs.reduce((t, v) => t.replace(v.textContent, ''), el.textContent).replace(/[\s.،:؛!؟«»"()\d٠-٩]/g, '') === '';
+      if (el.classList.contains('ayah') || (bare && ks.some(k => on.has(k)))) {
+        if (on.size && ks.some(k => on.has(k))) ks = ks.filter(k => on.has(k));
         if (ks.length) { cur = ks; first = first || ks[0]; ks.forEach(k => { verse[k] = verse[k] || el.querySelector('.v').textContent.trim(); }); }
         continue;
       }
@@ -166,13 +184,20 @@ function explain(p) {
     return { out, verse };
   }).catch(() => ({ out: {}, verse: {} })));
 }
+const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ICO = {
-  back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
-  prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
-  next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
-  save: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z"/></svg>',
+  back: svg('M9 5l7 7-7 7'), prev: svg('M9 5l7 7-7 7'), next: svg('M15 5l-7 7 7 7'),
+  list: svg('M4 7h16M4 12h16M4 17h10'),
+  save: svg('M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z'),
+  x: svg('M6 6l12 12M18 6L6 18'),
+  share: svg('M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5'),
+  dl: svg('M12 4v11M8 11l4 4 4-4M5 19h14'),
+  link: svg('M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1'),
+  down: svg('M6 9l6 6 6-6'),
 };
-let PG = 0, LINES = null, pageEl = null, want = null;
+// the page number cartouche (wider when it carries the hizb)
+const CART = w => `<svg viewBox="0 0 ${w} 38" preserveAspectRatio="none" aria-hidden="true"><path d="M18 2 H${w - 18} q8 0 14 8 l4 9 l-4 9 q-6 8 -14 8 H18 q-8 0 -14 -8 l-4 -9 l4 -9 q6 -8 14 -8z" fill="#EFE3C8" stroke="#A98C5F" stroke-width="1.4"/><path d="M22 7 H${w - 22} q6 0 10 6 l3 6 l-3 6 q-4 6 -10 6 H22 q-6 0 -10 -6 l-3 -6 l3 -6 q4 -6 10 -6z" fill="#FBF6EA" stroke="#C4AD84" stroke-width="1"/><circle cx="9" cy="19" r="2.4" fill="#A98C5F"/><circle cx="${w - 9}" cy="19" r="2.4" fill="#A98C5F"/></svg>`;
+let PG = 0, LINES = null, NEXTK = null, pageEl = null, want = null, turnDir = 0, chrome = false;
 function routeOf(h) {
   const m = /^m(\d{1,3})(?:\/(\d{1,3}:\d{1,3}))?$/.exec(h);
   return m && byPg[+m[1]] ? { pg: +m[1], k: m[2] || null } : null;
@@ -180,23 +205,31 @@ function routeOf(h) {
 async function showPage(el, h) {
   const r = routeOf(h); if (!r) return;
   const p = byPg[r.pg];
-  closePop(true);
+  closePop(true); closeShare();
   want = r.k;
-  if (PG !== r.pg || !el.querySelector('.mp-sheet')) {
-    PG = r.pg; LINES = null;
-    el.innerHTML = `<div class="mp-sheet" id="mpSheet"><p class="mp-wait">صفحة ${AR(r.pg)}</p></div>${popHTML}`;
-    wirePop(el);
+  if (PG !== r.pg || !el.querySelector('.mp-read')) {
+    const fresh = !el.querySelector('.mp-read');
+    PG = r.pg; LINES = null; NEXTK = null;
+    if (fresh) {
+      el.innerHTML = shellHTML;
+      wire(el);
+      chrome = !want;   // coming in: the bars show the way back until the first tap or turn
+    }
+    el.classList.toggle('chrome', chrome);
+    $('mpStage').innerHTML = `<p class="mp-wait">صفحة ${AR(r.pg)}</p>`;
     try {
-      const [L] = await Promise.all([layout(r.pg), font(r.pg), layoutNeedsBism(r.pg)]);
+      const [L] = await Promise.all([layout(r.pg), font(r.pg), layoutNeedsBism(r.pg), bsml().catch(() => null)]);
+      // is the page's last ayah finished here? (its number is drawn only then)
+      const nx = byPg[r.pg + 1] ? await layout(r.pg + 1).catch(() => null) : null;
       if (PG !== r.pg) return;
-      LINES = L.l;
+      LINES = L.l; NEXTK = nx ? pageKeys(nx.l)[0] : null;
     } catch (e) {
-      if (PG === r.pg) $('mpSheet').innerHTML = `<p class="mp-wait">ما قدرنا نفتح الصفحة الحين. <a href="#${p.slug}">اقرأ شرحها</a></p>`;
+      if (PG === r.pg) $('mpStage').innerHTML = `<p class="mp-wait">ما قدرنا نفتح الصفحة الحين. <a href="#${p.slug}">اقرأ شرحها</a></p>`;
       return;
     }
   }
   lsSet(PKEY, r.pg);
-  document.title = 'صفحة ' + AR(r.pg) + ' · ' + namesOf(p).join(' و');
+  document.title = 'صفحة ' + AR(r.pg) + ' · ' + pageNames(p).join(' و');
   draw();
   hint();
   explain(p);
@@ -206,12 +239,28 @@ async function showPage(el, h) {
 }
 // pages with a basmala line need the page 1 font too
 const layoutNeedsBism = pg => layout(pg).then(L => L.l.some(x => x.b) ? font(1) : null);
+const shellHTML = `<div class="mp-read" id="mpRead"><div class="mp-hdr" id="mpHdr"></div><div class="mp-stage" id="mpStage"></div><div class="mp-ftr" id="mpFtr"></div></div>
+  <div class="mp-bar t"><a class="mp-ib" href="#mushaf" aria-label="فهرس المصحف">${ICO.list}</a><span class="mp-tt" id="mpTt"></span><a class="mp-pill" href="#mahfuzat">${ICO.save}محفوظاتي</a></div>
+  <div class="mp-bar b"><button class="mp-ib" type="button" data-go="-1" aria-label="الصفحة اللي قبل">${ICO.prev}</button><a class="mp-tt" id="mpFull" href="#"></a><button class="mp-ib" type="button" data-go="1" aria-label="الصفحة اللي بعد">${ICO.next}</button></div>
+  <div class="mp-scrim" id="mpScrim"></div>
+  <div class="mp-pop" id="mpPop" role="dialog" aria-modal="true" aria-labelledby="mpPs" tabindex="-1" hidden>
+    <div class="mp-ph"><span class="mp-num" id="mpPn"></span><span class="mp-pt"><b id="mpPs"></b><small id="mpPw"></small></span><button class="mp-cb" id="mpShare" type="button" aria-label="شارك">${ICO.share}</button><button class="mp-cb mp-sv" id="mpSave" type="button" aria-pressed="false" aria-label="احفظ">${ICO.save}</button><button class="mp-cb" id="mpX" type="button" aria-label="إغلاق">${ICO.x}</button></div>
+    <div class="mp-prog"><i id="mpProg"></i></div>
+    <div class="mp-mid"><div class="mp-txt" id="mpTxt"></div><div class="mp-fade"></div><button class="mp-more" id="mpMore" type="button">كمّل القراءة${ICO.down}</button></div>
+    <div class="mp-pf"><button type="button" data-step="-1">${ICO.prev}الآية السابقة</button><button type="button" data-step="1">الآية التالية${ICO.next}</button></div></div>
+  <div class="mp-shr" id="mpShr" role="dialog" aria-modal="true" aria-label="شارك الآية" hidden></div>`;
+// every surah on the page: the page's own, those inside it, and one that begins on it and goes on to the next page
+const pageNames = p => { const o = namesOf(p); START.forEach((pg, i) => { if (pg === p.pg && NAMES[i + 1] && !o.includes(NAMES[i + 1])) o.push(NAMES[i + 1]); }); return o; };
 function draw() {
-  const host = $('mpSheet'); if (!host || !LINES) return;
-  const p = byPg[PG];
-  const vw = innerWidth, vh = innerHeight, wide = vw >= 700;
-  const H = wide ? vh - 40 : vh, W = wide ? Math.min(620, (H - 110) * .64) : vw;
-  const px = Math.max(10, W * .035), top = 44, bot = 52;
+  const host = $('mpStage'); if (!host || !LINES) return;
+  const p = byPg[PG], names = pageNames(p);
+  $('mpHdr').innerHTML = `<span>الجزء ${AR(p.juz)}</span><span>${esc(names.join(' و'))}</span>`;
+  $('mpTt').textContent = 'سورة ' + names.join(' و');
+  const full = $('mpFull'); full.href = '#' + p.slug; full.textContent = 'صفحة ' + AR(PG) + ' · شرحها كامل';
+  document.querySelectorAll('#mpage [data-go]').forEach(b => b.disabled = !byPg[PG + +b.dataset.go]);
+  const hz = HIZB[PG], cw = hz ? 196 : 70;
+  $('mpFtr').innerHTML = `<div class="mp-cart" style="width:${cw}px">${CART(cw)}<span>${hz ? `<i>${hz}</i>` : ''}<i>${AR(PG)}</i></span></div>`;
+  const W = host.clientWidth, H = host.clientHeight, px = W * .028;
   const fam = l => l.b ? 'qp1' : 'qp' + PG;
   const glyphs = l => l.b ? [[null, BISM.split('').join(' ')]] : l.r || [];
   // natural width of each line at 40px
@@ -220,21 +269,39 @@ function draw() {
   m.innerHTML = LINES.map(l => `<div style="display:inline-block;font:40px ${fam(l)}">${l.h ? '' : glyphs(l).map(r => r[1].replace(/ /g, '')).join('')}</div><br>`).join('');
   document.body.appendChild(m);
   const nat = [...m.querySelectorAll('div')].map(d => d.getBoundingClientRect().width); m.remove();
-  const max = Math.max(...nat.filter((x, i) => !LINES[i].h)) || 1;
-  const n = LINES.length, room = H - top - bot - (wide ? 28 : 18);
-  let fs = 40 * (W - 2 * px) / max; fs = Math.min(fs, room / (n * 1.5));
-  const lh = Math.min(room / n, fs * 2.3);
-  const pw = wide ? Math.min(W, max * fs / 40 + 2 * px + 2) : vw;
-  const names = namesOf(p);
-  host.innerHTML = `<div class="mp-pg" id="mpPg" style="--fs:${fs}px;--lh:${lh}px;--px:${px}px;width:${pw}px">
-    <div class="mp-top"><a class="mp-ic" href="#mushaf" aria-label="رجوع لمع المصحف">${ICO.back}</a><span>الجزء ${AR(p.juz)}</span><span class="mp-sp"></span><span>${esc(names.join(' و'))}</span><a class="mp-full" href="#${p.slug}">الشرح كامل</a></div>
-    <div class="mp-lines">${LINES.map((l, i) => l.h ? `<div class="mp-ln mp-h"><span>سورة ${esc(NAMES[l.h] || '')}</span></div>`
-      : `<div class="mp-ln${l.c || l.b ? ' c' : ''}" style="font-family:${fam(l)}">${glyphs(l).map(r => r[1].split(' ').map(g => `<span class="w"${r[0] ? ` data-k="${r[0]}"` : ''}>${g}</span>`).join('')).join('')}</div>`).join('')}</div>
-    <div class="mp-bot"><button class="mp-ic" type="button" data-go="-1" aria-label="الصفحة اللي قبل"${byPg[PG - 1] ? '' : ' disabled'}>${ICO.prev}</button><span class="mp-no">${AR(PG)}</span><button class="mp-ic" type="button" data-go="1" aria-label="الصفحة اللي بعد"${byPg[PG + 1] ? '' : ' disabled'}>${ICO.next}</button></div></div>`;
+  // each line must fit: a full line by its glyphs, a centred line with the gaps between its words too
+  const need = LINES.map((l, i) => l.h ? 0 : nat[i] / 40 + (l.c || l.b ? (glyphs(l).reduce((a, r) => a + r[1].split(' ').length, 0) - 1) * .22 : 0));
+  const max = Math.max(...need) || 1;
+  const n = Math.max(15, LINES.length);
+  let fs = (W - 2 * px) / max; fs = Math.min(fs, H / (n * 1.55));
+  const lh = H / n;
+  // the ayah number glyph: the last piece of each ayah that ends on this page
+  const ends = new Set(pageKeys(LINES).filter(k => k !== NEXTK)), lastTok = {};
+  LINES.forEach((l, li) => (l.r || []).forEach((r, ri) => { lastTok[r[0]] = li + '.' + ri + '.' + (r[1].split(' ').length - 1); }));
+  host.innerHTML = `<div class="mp-pg" id="mpPg" style="--fs:${fs}px;--lh:${lh}px;--pw:${W - 2 * px}px;width:${W - 2 * px}px">${LINES.map((l, li) => l.h
+    ? `<div class="mp-h" role="heading" aria-level="2" aria-label="سورة ${esc(NAMES[l.h] || '')}"><i></i><span class="mp-fr" aria-hidden="true">${FRAME}</span><b aria-hidden="true">${SURA} ${SG(l.h)}</b></div>`
+    : `<div class="mp-ln${l.c || l.b ? ' c' : ''}" style="font-family:${fam(l)}">${glyphs(l).map((r, ri) => r[1].split(' ').map((g, gi) => `<span class="w${r[0] && ends.has(r[0]) && lastTok[r[0]] === li + '.' + ri + '.' + gi ? ' mp-an' : ''}"${r[0] ? ` data-k="${r[0]}"` : ''}>${g}</span>`).join('')).join('')}</div>`).join('')}</div>`;
   pageEl = $('mpPg');
-  host.querySelectorAll('[data-go]').forEach(b => b.onclick = () => turn(+b.dataset.go));
+  if (turnDir) { const d = turnDir; turnDir = 0; pageEl.classList.add(d > 0 ? 'turn-l' : 'turn-r'); }
+  if (open) { band(open); pageEl.classList.add('peek'); }
 }
-function turn(d) { const n = PG + d; if (byPg[n]) location.replace('#m' + n); }
+// a soft green band behind the ayah on each of its lines, like a highlighter
+function band(k, pre) {
+  const pg = pageEl; if (!pg) return;
+  pg.querySelectorAll('.mp-band').forEach(b => b.remove());
+  if (!k) return;
+  const pr = pg.getBoundingClientRect();
+  pg.querySelectorAll('.mp-ln').forEach(ln => {
+    const ws = [...ln.querySelectorAll(`.w[data-k="${k}"]`)]; if (!ws.length) return;
+    const rs = ws.map(w => w.getBoundingClientRect()), lr = ln.getBoundingClientRect();
+    const x0 = Math.min(...rs.map(r => r.left)), x1 = Math.max(...rs.map(r => r.right)), pd = lr.height * .14;
+    const b = document.createElement('div'); b.className = 'mp-band' + (pre ? ' pre' : '');
+    b.style.cssText = `left:${x0 - pr.left - pd}px;width:${x1 - x0 + 2 * pd}px;top:${lr.top - pr.top + lr.height * .08}px;height:${lr.height * .84}px`;
+    pg.appendChild(b);
+  });
+}
+function turn(d) { const n = PG + d; if (!byPg[n]) return; turnDir = d; setChrome(false); location.replace('#m' + n); }
+function setChrome(on) { chrome = on; const v = $('mpage'); if (v) v.classList.toggle('chrome', on); }
 function hint() {
   if (lsGet('qisas-mhint')) return;
   lsSet('qisas-mhint', '1');
@@ -242,48 +309,47 @@ function hint() {
 }
 
 // the explanation over the page
-const popHTML = `<div class="mp-pop" id="mpPop" role="dialog" aria-modal="true" aria-labelledby="mpPn" tabindex="-1" hidden>
-  <div class="mp-ph"><span class="mp-pn" id="mpPn"></span><span class="mp-ps" id="mpPs"></span><button class="mp-sv" id="mpSave" type="button" aria-pressed="false">${ICO.save}<span>احفظ</span></button><button class="mp-x" id="mpX" type="button" aria-label="إغلاق">✕</button></div>
-  <div class="mp-pb" id="mpPb"><div class="mp-txt" id="mpTxt"></div><div class="mp-track"><i></i></div></div></div>`;
-let timer = 0, open = null, x0 = 0, y0 = 0, t0 = 0, fromHash = false;
-const marks = (k, cls) => pageEl && pageEl.querySelectorAll('.w[data-k]').forEach(w => w.classList.toggle(cls, w.dataset.k === k));
+let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, fromHash = false, at = null;
 async function openPop(k, viaHash) {
   const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl) return;
-  open = k; fromHash = !!viaHash; marks(k, 'on'); marks(null, 'pre');
+  open = k; fromHash = !!viaHash; band(k);
   const [su, a] = k.split(':');
-  $('mpPn').textContent = 'الآية ' + AR(a);
-  $('mpPs').textContent = NAMES[su] || '';
+  $('mpPn').innerHTML = `<span>${AR(a)}</span>`;
+  $('mpPs').textContent = SURA + ' ' + SG(+su); $('mpPs').setAttribute('aria-label', 'سورة ' + (NAMES[su] || ''));
+  $('mpPw').textContent = 'الآية ' + AR(a) + ' · صفحة ' + AR(PG);
+  const ks = pageKeys(LINES), i = ks.indexOf(k);
+  document.querySelectorAll('#mpPop [data-step]').forEach(b => b.disabled = !ks[i + +b.dataset.step]);
   saveBtn();
   const txt = $('mpTxt');
   txt.innerHTML = '<p class="mp-wait">لحظة…</p>';
-  pop.style.setProperty('--pw', Math.min(pageEl.getBoundingClientRect().width - 16, innerWidth - 20) + 'px');
-  pop.style.setProperty('--mh', Math.round(innerHeight * .74) + 'px');
   pop.hidden = false; void pop.offsetWidth; pop.classList.add('on');
-  pageEl.classList.add('peek');
+  setChrome(false);
+  $('mpage').classList.add('peek'); pageEl.classList.add('peek');
   try { navigator.vibrate && navigator.vibrate(8); } catch (e) {}
   // its own page first; an ayah that crosses pages may be told on the page before or after
-  let e = await explain(p), at = p;
+  let e = await explain(p); at = p;
   if (!e.out[k]) for (const q of [byPg[PG - 1], byPg[PG + 1]]) { const e2 = await explain(q); if (e2.out[k]) { e = e2; at = q; break; } }
   if (open !== k) return;
   const paras = e.out[k];
-  txt.innerHTML = paras ? paras.map(x => `<p>${x}</p>`).join('') + `<p class="mp-more"><a href="#${at.slug}">${at === p ? 'الشرح كامل والمصادر' : 'من شرح صفحة ' + AR(at.pg) + '، اقرأه كامل'}</a></p>`
-    : `<p>شرح هالآية في قصة الصفحة كاملة.</p><p class="mp-more"><a href="#${p.slug}">اقرأ شرح الصفحة</a></p>`;
-  txt.scrollTop = 0; requestAnimationFrame(paint);
+  txt.innerHTML = paras ? paras.map(x => `<p>${x}</p>`).join('') + `<div class="mp-end">انتهى شرح الآية</div><p class="mp-src"><a href="#${at.slug}">${at === p ? 'الشرح كامل والمصادر' : 'من شرح صفحة ' + AR(at.pg) + '، اقرأه كامل'}</a></p>`
+    : `<p>شرح هالآية في قصة الصفحة كاملة.</p><p class="mp-src"><a href="#${p.slug}">اقرأ شرح الصفحة</a></p>`;
+  $('mpShare').disabled = !paras;
+  txt.scrollTop = 0; requestAnimationFrame(cue);
   pop.focus({ preventScroll: true });
 }
-function paint() {
-  const t = $('mpTxt'), pb = $('mpPb'); if (!t) return;
-  const sh = t.scrollHeight, ch = t.clientHeight, y = t.scrollTop, r = ch / (sh || 1), maxS = Math.max(0, sh - ch);
-  pb.style.setProperty('--more', maxS && y < maxS - 4 ? 1 : 0); pb.style.setProperty('--up', y > 4 ? 1 : 0);
-  pb.style.setProperty('--th', Math.min(100, r * 100) + '%');
-  pb.style.setProperty('--tt', (maxS ? y / maxS : 0) * (pb.clientHeight - 20) * (1 - r) + 'px');
+// how much of the explanation is left: a gold line under the title, and «كمّل القراءة» over a fade until the end
+function cue() {
+  const t = $('mpTxt'); if (!t) return;
+  const max = t.scrollHeight - t.clientHeight;
+  $('mpProg').style.width = (max > 4 ? Math.min(1, t.scrollTop / max) * 100 : 100) + '%';
+  $('mpPop').classList.toggle('done', t.scrollTop >= max - 8);
 }
 function closePop(quiet) {
   clearTimeout(timer); timer = 0;
-  marks(null, 'pre'); marks(null, 'on');
+  const v = $('mpage'); if (v) v.classList.remove('peek');
   if (pageEl) pageEl.classList.remove('peek');
   const pop = $('mpPop');
-  if (pop && open) { pop.classList.remove('on'); setTimeout(() => { if (!open) pop.hidden = true; }, 200); }
+  if (pop && open) { pop.classList.remove('on'); setTimeout(() => { if (!open) { pop.hidden = true; band(null); } }, 260); }
   if (open && fromHash && !quiet && /^#m\d+\//.test(location.hash)) history.replaceState(null, '', '#m' + PG);
   open = null; fromHash = false;
 }
@@ -292,14 +358,14 @@ function saveBtn() {
   const b = $('mpSave'); if (!b) return;
   const on = saved().some(x => x.k === open);
   b.setAttribute('aria-pressed', String(on));
-  b.querySelector('span').textContent = on ? 'محفوظة' : 'احفظ';
+  b.setAttribute('aria-label', on ? 'محفوظة، اضغط لشيلها' : 'احفظ');
 }
+const plain = h => { const d = document.createElement('div'); d.innerHTML = h || ''; return d.textContent.replace(/\s+/g, ' ').trim(); };
 async function toggleSave() {
   const k = open; if (!k) return;
   let list = saved();
   if (list.some(x => x.k === k)) { list = list.filter(x => x.k !== k); lsSet(SKEY, JSON.stringify(list)); saveBtn(); api.toast('شلتها من محفوظاتي.'); return; }
-  const e = await explain(byPg[PG]);
-  const plain = h => { const d = document.createElement('div'); d.innerHTML = h || ''; return d.textContent.replace(/\s+/g, ' ').trim(); };
+  const e = await explain(at || byPg[PG]);
   const t = plain((e.out[k] || []).join(' '));
   const cut = (x, n) => x.length <= n ? x : x.slice(0, x.lastIndexOf(' ', n) > n * .6 ? x.lastIndexOf(' ', n) : n) + '…';
   list.unshift({ k, pg: PG, at: Date.now(), v: cut(e.verse[k] || '', 140), t: cut(t, 220) });
@@ -307,37 +373,260 @@ async function toggleSave() {
   saveBtn();
   api.toast('انحفظت في محفوظاتي. تلقاها في «رحلتي».');
 }
-function wirePop(el) {
-  const pop = $('mpPop');
+function wire(el) {
   $('mpX').onclick = () => closePop();
+  $('mpScrim').onclick = () => closePop();
   $('mpSave').onclick = toggleSave;
-  $('mpTxt').addEventListener('scroll', paint, { passive: true });
-  el.onpointerdown = e => {
-    if (open) { if (!pop.contains(e.target)) { closePop(); e.preventDefault(); } return; }
-    x0 = e.clientX; y0 = e.clientY; t0 = Date.now();
-    const w = e.target.closest && e.target.closest('.w[data-k]'); if (!w) return;
+  $('mpShare').onclick = () => { if (open) SHARE.open(open); };
+  $('mpMore').onclick = () => { const t = $('mpTxt'); t.scrollBy({ top: t.clientHeight * .8, behavior: 'smooth' }); };
+  $('mpTxt').addEventListener('scroll', cue, { passive: true });
+  el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => turn(+b.dataset.go));
+  el.querySelectorAll('[data-step]').forEach(b => b.onclick = () => { const ks = pageKeys(LINES), k = ks[ks.indexOf(open) + +b.dataset.step]; if (k) openPop(k); });
+  const st = $('mpStage');
+  // hold an ayah to open its explanation; a sideways swipe turns the page; a plain tap shows or hides the bars
+  st.onpointerdown = e => {
+    if (open) return;
+    x0 = e.clientX; y0 = e.clientY; t0 = Date.now(); held = false;
+    const w = e.target.closest && e.target.closest('.w[data-k]'); clearTimeout(timer); timer = 0;
+    if (!w) return;
     const k = w.dataset.k;
-    marks(k, 'pre');
-    timer = setTimeout(() => { timer = 0; openPop(k); }, 350);
+    timer = setTimeout(() => { timer = 0; held = true; band(k, true); setTimeout(() => openPop(k), 110); }, 350);
   };
-  el.onpointermove = e => { if (timer && Math.hypot(e.clientX - x0, e.clientY - y0) > 12) { clearTimeout(timer); timer = 0; marks(null, 'pre'); } };
-  el.onpointerup = e => {
-    if (timer) { clearTimeout(timer); timer = 0; marks(null, 'pre'); }
-    if (open || e.target.closest('button, a')) return;
-    const dx = e.clientX - x0, dy = e.clientY - y0;
+  st.onpointermove = e => { if (timer && x0 != null && Math.hypot(e.clientX - x0, e.clientY - y0) > 12) { clearTimeout(timer); timer = 0; } };
+  st.onpointerup = st.onpointercancel = e => {
+    if (timer) { clearTimeout(timer); timer = 0; }
+    if (x0 == null) return;
+    const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+    if (held || open) return;
     // a sideways swipe turns the page: to the right is the next page, as in a printed mushaf
-    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4 && Date.now() - t0 < 900) turn(dx > 0 ? 1 : -1);
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.3 && Date.now() - t0 < 900) turn(dx > 0 ? 1 : -1);
+    else if (e.type === 'pointerup' && Math.hypot(dx, dy) < 10) setChrome(!chrome);
   };
-  el.onpointercancel = () => { if (timer) { clearTimeout(timer); timer = 0; marks(null, 'pre'); } };
-  el.oncontextmenu = e => e.preventDefault();
+  st.oncontextmenu = e => e.preventDefault();
 }
 addEventListener('keydown', e => {
   if (!PG || !$('mpage') || $('mpage').hidden) return;
-  if (e.key === 'Escape' && open) { closePop(); return; }
+  if (e.key === 'Escape') { if ($('mpShr') && !$('mpShr').hidden) closeShare(); else if (open) closePop(); return; }
   if (open) return;
   if (e.key === 'ArrowLeft') turn(1); else if (e.key === 'ArrowRight') turn(-1);
 });
-addEventListener('resize', () => { if ($('mpage') && !$('mpage').hidden && LINES) { closePop(true); draw(); } });
+let rz = 0;
+addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if ($('mpage') && !$('mpage').hidden && LINES) draw(); }, 150); });
+
+// ---------- «شارك»: an ayah and its explanation as pictures for social media ----------
+// A picture of the ayah's own lines from the mushaf page (green band, the rest faded) with a line of the explanation,
+// a carousel of the whole explanation, or a sentence the reader picks. Drawn on a canvas in the page's own fonts, so
+// the picture matches what the reader sees; shared with the link that opens this ayah (#m546/59:5).
+const SHARE = (() => {
+  const C = { paper: '#FEFCF5', ink: '#1E1A15', soft: '#8C7C65', gold: '#A98C5F', beige: '#EEE2C6', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
+  const V = 'Vazirmatn';
+  let K = null, PGN = 0, L = null, paras = [], mode = 'pic', size = 'story', pick = 0, imgs = [];
+  const el = () => $('mpShr');
+  const link = () => `${location.origin}${location.pathname}#m${PGN}/${K}`;
+  const ref = () => { const [s, a] = K.split(':'); return `سورة ${NAMES[s] || ''} · الآية ${AR(a)}`; };
+  const META = /الصفحة|التفسير|المفسر|الآية الجاية|ذكرنا|سبق|[:：]$/;
+  const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x.length > 25 && x.length < 260 && !/[:：]$/.test(x));
+  const lead = (max = 230) => { const all = sentences(), ss = all.filter(x => !META.test(x)); const src = ss.length ? ss : all; let t = ''; for (const x of src) { if ((t + ' ' + x).length > max) break; t = (t + ' ' + x).trim(); } return t || (src[0] || ''); };
+  function wrap(ctx, text, w) {
+    const out = []; let line = '';
+    for (const word of text.split(/\s+/)) { const t = line ? line + ' ' + word : word; if (ctx.measureText(t).width > w && line) { out.push(line); line = word; } else line = t; }
+    if (line) out.push(line);
+    return out;
+  }
+  // a justified Arabic line: the gaps grow, the words keep their shape (the last line of a paragraph stays to the right)
+  function justify(ctx, line, xr, y, w, last) {
+    const ws = line.split(' ');
+    ctx.textAlign = 'right';
+    if (last || ws.length < 2) { ctx.fillText(line, xr, y); return; }
+    const widths = ws.map(t => ctx.measureText(t).width), gap = (w - widths.reduce((a, b) => a + b, 0)) / (ws.length - 1);
+    if (gap > ctx.measureText(' ').width * 3.2) { ctx.fillText(line, xr, y); return; }
+    let x = xr; ws.forEach((t, i) => { ctx.fillText(t, x, y); x -= widths[i] + gap; });
+  }
+  const rr = (ctx, x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
+  function frame(ctx, W, H) {
+    ctx.fillStyle = C.paper; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(169,140,95,.5)'; ctx.lineWidth = 3; rr(ctx, 34, 34, W - 68, H - 68, 34); ctx.stroke();
+    ctx.strokeStyle = 'rgba(169,140,95,.25)'; ctx.lineWidth = 1.5; rr(ctx, 48, 48, W - 96, H - 96, 26); ctx.stroke();
+  }
+  // the surah title, drawn like the page: the Complex's frame glyph over a beige band, the calligraphic name inside
+  function title(ctx, cx, cy, w) {
+    const bw = w / 8, s = +K.split(':')[0];
+    ctx.save();
+    ctx.fillStyle = C.beige; ctx.fillRect(cx - w / 2 + w * .006, cy - bw * .43, w * .988, bw * .86);
+    ctx.fillStyle = C.light; ctx.beginPath(); ctx.ellipse(cx, cy, w * .245, bw * .33, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.font = `${bw}px qbs`; ctx.fillStyle = C.gold; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    const fw = ctx.measureText(FRAME).width; ctx.save(); ctx.translate(cx, cy); ctx.scale(w / fw, 1); ctx.fillText(FRAME, 0, 0); ctx.restore();
+    ctx.font = `${bw * .62}px qbs`; ctx.fillStyle = '#3B2F20'; ctx.direction = 'rtl'; ctx.fillText(SURA + ' ' + SG(s), cx, cy);
+    ctx.restore();
+  }
+  // the ayah's own lines from the page, the ayah on a green band and the rest of each line faded
+  function mushaf(ctx, xr, y, w, maxH) {
+    const fam = 'qp' + PGN, rows = L.filter(l => l.r && l.r.some(r => r[0] === K));
+    const toks = rows.map(l => l.r.flatMap(r => r[1].split(' ').map(g => ({ g, k: r[0] }))));
+    const kt = toks[toks.length - 1].filter(t => t.k === K), numTok = K !== NEXTK && kt.length ? kt[kt.length - 1] : null;
+    ctx.font = `100px ${fam}`;
+    const nat = toks.map(r => r.reduce((a, t) => a + ctx.measureText(t.g).width, 0));
+    const fullW = Math.max(...L.filter(l => l.r && !l.c).map(l => l.r.reduce((a, r) => a + ctx.measureText(r[1].replace(/ /g, '')).width, 0))) || Math.max(...nat);
+    let fs = 100 * w / fullW;
+    if (rows.length * fs * 1.9 > maxH) fs = maxH / (rows.length * 1.9);
+    const lh = fs * 1.9;
+    ctx.font = `${fs}px ${fam}`; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.direction = 'ltr';
+    toks.forEach((r, i) => {
+      const cy = y + lh * i + lh / 2, ws = r.map(t => ctx.measureText(t.g).width), sum = ws.reduce((a, b) => a + b, 0);
+      const full = !rows[i].c, gap = full && r.length > 1 ? (w - sum) / (r.length - 1) : fs * .22;
+      let x = full ? xr : xr - (w - (sum + gap * (r.length - 1))) / 2;
+      const pos = r.map((t, j) => { x -= ws[j]; const p = x; x -= gap; return p; });
+      const on = r.map((t, j) => t.k === K ? j : -1).filter(j => j >= 0);
+      if (on.length) {
+        const a = Math.min(...on.map(j => pos[j])), b = Math.max(...on.map(j => pos[j] + ws[j])), pd = lh * .16;
+        ctx.fillStyle = C.band; rr(ctx, a - pd, cy - lh * .42, b - a + 2 * pd, lh * .84, lh * .28); ctx.fill();
+      }
+      r.forEach((t, j) => { ctx.fillStyle = t === numTok ? C.gold : t.k === K ? C.ink : 'rgba(30,26,21,.28)'; ctx.fillText(t.g, pos[j], cy); });
+    });
+    ctx.direction = 'rtl';
+    return rows.length * lh;
+  }
+  function refLine(ctx, cx, y, sz) {
+    ctx.font = `600 ${sz}px ${V}`; ctx.fillStyle = C.gold; ctx.textAlign = 'center'; ctx.direction = 'rtl'; ctx.textBaseline = 'middle';
+    ctx.fillText(ref() + ' · صفحة ' + AR(PGN), cx, y);
+  }
+  function divider(ctx, cx, y, w) {
+    const g = ctx.createLinearGradient(cx - w / 2, 0, cx + w / 2, 0);
+    g.addColorStop(0, 'rgba(169,140,95,0)'); g.addColorStop(.5, 'rgba(169,140,95,.8)'); g.addColorStop(1, 'rgba(169,140,95,0)');
+    ctx.fillStyle = g; ctx.fillRect(cx - w / 2, y, w, 2);
+    ctx.save(); ctx.translate(cx, y + 1); ctx.rotate(Math.PI / 4); ctx.fillStyle = C.gold; ctx.fillRect(-7, -7, 14, 14); ctx.restore();
+  }
+  function para(ctx, text, xr, y, w, fs, lhK, color, maxLines) {
+    ctx.font = `500 ${fs}px ${V}`; ctx.fillStyle = color; ctx.direction = 'rtl'; ctx.textBaseline = 'alphabetic';
+    let lines = wrap(ctx, text, w); if (maxLines && lines.length > maxLines) { lines = lines.slice(0, maxLines); lines[maxLines - 1] += '…'; }
+    lines.forEach((ln, i) => justify(ctx, ln, xr, y + fs * lhK * i + fs, w, i === lines.length - 1));
+    return lines.length * fs * lhK;
+  }
+  const canvas = (W, H) => { const c = document.createElement('canvas'); c.width = W; c.height = H; const ctx = c.getContext('2d'); ctx.direction = 'rtl'; return [c, ctx]; };
+  // 1: the picture (story 1080×1920 or post 1080×1350)
+  function picture() {
+    const W = 1080, story = size === 'story', H = story ? 1920 : 1350, [c, ctx] = canvas(W, H), pd = 96, w = W - 2 * pd;
+    frame(ctx, W, H);
+    // the block is drawn on a scratch canvas, then centred between the frame and the reference line
+    const [s, sx] = canvas(W, H); let y = 0;
+    title(sx, W / 2, y + w / 16, w); y += w / 8 + (story ? 60 : 36);
+    y += mushaf(sx, W - pd, y, w, story ? 560 : 400) + (story ? 60 : 36);
+    divider(sx, W / 2, y, 300); y += story ? 70 : 50;
+    y += para(sx, lead(story ? 420 : 230), W - pd - 10, y, w - 20, story ? 46 : 40, 1.95, '#2E271E', story ? 11 : 5);
+    const top = story ? 150 : 110, bot = H - (story ? 220 : 170), off = Math.max(top, top + (bot - top - y) / 2);
+    ctx.drawImage(s, 0, 0, W, y + 20, 0, off, W, y + 20);
+    refLine(ctx, W / 2, H - (story ? 150 : 110), story ? 34 : 30);
+    return [c];
+  }
+  // 2: the carousel: the ayah first, then the explanation in slides, then where to read the rest
+  function carousel() {
+    const W = 1080, H = 1350, out = [], pd = 100, w = W - 2 * pd;
+    let [c, ctx] = canvas(W, H); frame(ctx, W, H);
+    let y = 150; title(ctx, W / 2, y, w); y += w / 8 * .7 + 60;
+    y += mushaf(ctx, W - pd, y, w, 520) + 50;
+    divider(ctx, W / 2, y, 300);
+    ctx.font = `600 38px ${V}`; ctx.fillStyle = '#5E4B30'; ctx.textAlign = 'center'; ctx.fillText('شرحها في الصور الجاية ←', W / 2, y + 90);
+    refLine(ctx, W / 2, H - 110, 30); out.push(c);
+    const fs = 40, lhK = 1.95, top = 170, bottom = H - 150, mctx = canvas(10, 10)[1];
+    mctx.font = `500 ${fs}px ${V}`;
+    let slide = null, sy = 0;
+    const start = () => { [c, ctx] = canvas(W, H); frame(ctx, W, H); refLine(ctx, W / 2, 110, 28); slide = c; sy = top; out.push(c); };
+    for (const p of paras) {
+      let lines = wrap(mctx, p, w);
+      while (lines.length) {
+        if (!slide || sy + fs * lhK * 2 > bottom) start();
+        const fit = Math.max(1, Math.floor((bottom - sy) / (fs * lhK)));
+        const part = lines.slice(0, fit); lines = lines.slice(fit);
+        ctx.font = `500 ${fs}px ${V}`; ctx.fillStyle = '#2E271E'; ctx.direction = 'rtl'; ctx.textBaseline = 'alphabetic';
+        part.forEach((ln, i) => justify(ctx, ln, W - pd, sy + fs * lhK * i + fs, w, !lines.length && i === part.length - 1));
+        sy += part.length * fs * lhK + (lines.length ? 0 : fs * .9);
+        if (lines.length) slide = null;
+      }
+    }
+    [c, ctx] = canvas(W, H); frame(ctx, W, H);
+    title(ctx, W / 2, 470, w);
+    ctx.font = `700 52px ${V}`; ctx.fillStyle = '#3B2F20'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillText('اقرأ شرح الصفحة كامل', W / 2, 700);
+    ctx.font = `500 38px ${V}`; ctx.fillStyle = C.soft; ctx.fillText('مع المصحف صفحة صفحة', W / 2, 775);
+    refLine(ctx, W / 2, H - 110, 30); out.push(c);
+    const keep = out.length > 20 ? out.slice(0, 19).concat(out[out.length - 1]) : out;
+    keep.forEach((cv, i) => { if (!i) return; const x = cv.getContext('2d'); x.font = `600 28px ${V}`; x.fillStyle = C.soft; x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.fillText(AR(i + 1) + ' / ' + AR(keep.length), W / 2, H - 70); });
+    return keep;
+  }
+  // 3: a sentence the reader picks
+  function quote() {
+    const W = 1080, story = size === 'story', H = story ? 1920 : 1350, [c, ctx] = canvas(W, H), pd = 120, w = W - 2 * pd;
+    frame(ctx, W, H);
+    const t = sentences()[pick] || lead();
+    ctx.font = `700 160px ${V}`; ctx.fillStyle = 'rgba(169,140,95,.35)'; ctx.textAlign = 'right'; ctx.textBaseline = 'alphabetic'; ctx.fillText('«', W - pd + 20, story ? 520 : 330);
+    const fs = story ? 62 : 54;
+    ctx.font = `700 ${fs}px ${V}`;
+    const lines = wrap(ctx, t, w), h = lines.length * fs * 1.75;
+    let y = (story ? 860 : 600) - h / 2;
+    ctx.fillStyle = '#2E271E'; ctx.textAlign = 'center'; lines.forEach((ln, i) => ctx.fillText(ln, W / 2, y + fs * 1.75 * i + fs));
+    y += h + (story ? 90 : 60);
+    divider(ctx, W / 2, y, 300); y += story ? 70 : 50;
+    mushaf(ctx, W - pd - 40, y, w - 80, story ? 330 : 230);
+    refLine(ctx, W / 2, H - (story ? 150 : 110), story ? 34 : 30);
+    return [c];
+  }
+  function render() {
+    const e = el(); if (!e) return;
+    try { imgs = mode === 'car' ? carousel() : mode === 'quote' ? quote() : picture(); } catch (err) { imgs = []; }
+    const box = e.querySelector('.mp-prev');
+    if (!imgs.length) { box.innerHTML = '<p class="mp-wait">ما قدرنا نرسم الصورة.</p>'; return; }
+    const urls = imgs.map(cv => cv.toDataURL('image/jpeg', .88));
+    box.innerHTML = imgs.length > 1 ? `<div class="mp-strip">${urls.map((u, i) => `<img src="${u}" alt="صورة ${AR(i + 1)} من ${AR(urls.length)}">`).join('')}</div><span class="mp-cnt">${AR(imgs.length)} صور</span>` : `<img src="${urls[0]}" alt="صورة الآية للمشاركة">`;
+    e.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+    e.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.size === size)));
+    e.querySelector('.mp-opts').hidden = mode === 'car';
+    const pk = e.querySelector('.mp-picks');
+    pk.hidden = mode !== 'quote';
+    if (mode === 'quote') pk.innerHTML = sentences().map((x, i) => `<button type="button" data-pick="${i}" aria-pressed="${i === pick}">${esc(x)}</button>`).join('');
+  }
+  async function open(k) {
+    const e = el(); if (!e || !LINES) return;
+    K = k; PGN = PG; L = LINES;
+    const ex = await explain(at || byPg[PG]);
+    paras = (ex.out[k] || []).map(plain).filter(Boolean);
+    pick = Math.max(0, sentences().findIndex(x => !META.test(x)));
+    e.innerHTML = `<div class="mp-sh"><b>شارك الآية</b><button class="mp-cb" type="button" data-x aria-label="إغلاق">${ICO.x}</button></div>
+      <div class="mp-seg" role="group" aria-label="نوع المشاركة"><button type="button" data-mode="pic">صورة</button><button type="button" data-mode="car">كاروسيل</button><button type="button" data-mode="quote">جملة تختارها</button></div>
+      <div class="mp-prev"><p class="mp-wait">لحظة…</p></div>
+      <div class="mp-picks" hidden></div>
+      <div class="mp-opts" role="group" aria-label="المقاس"><button type="button" data-size="story">ستوري</button><button type="button" data-size="post">بوست</button></div>
+      <div class="mp-acts"><button class="sec" type="button" data-copy aria-label="انسخ الرابط">${ICO.link}</button><button class="sec" type="button" data-dl aria-label="احفظ الصور">${ICO.dl}</button><button class="go" type="button" data-share>${ICO.share}شارك</button></div>`;
+    e.hidden = false; void e.offsetWidth; e.classList.add('on');
+    await Promise.all(['500', '600', '700'].map(w => document.fonts.load(`${w} 40px ${V}`, 'ا')).concat(bsml().catch(() => null)));
+    render();
+  }
+  function close() { const e = el(); if (!e || e.hidden) return; e.classList.remove('on'); setTimeout(() => { if (!e.classList.contains('on')) e.hidden = true; }, 360); }
+  async function files() {
+    const blobs = await Promise.all(imgs.map(cv => new Promise(r => cv.toBlob(r, 'image/jpeg', .92))));
+    const [s, a] = K.split(':');
+    return blobs.map((b, i) => new File([b], `${NAMES[s] || s}-${a}${blobs.length > 1 ? '-' + (i + 1) : ''}.jpg`, { type: 'image/jpeg' }));
+  }
+  const copy = t => { try { navigator.clipboard.writeText(t).catch(() => {}); } catch (e) {} };
+  function download(fs) { fs.forEach((f, i) => setTimeout(() => { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, i * 250)); }
+  async function doShare() {
+    if (!imgs.length) return;
+    const fs = await files(), text = `${ref()}\n${link()}`;
+    if (navigator.canShare && navigator.canShare({ files: fs })) { try { await navigator.share({ files: fs, text }); } catch (e) {} return; }
+    download(fs); copy(text); api.toast('انحفظت الصور، والرابط انتسخ.');
+  }
+  document.addEventListener('click', e => {
+    const s = el(); if (!s || s.hidden || !s.contains(e.target)) return;
+    const t = e.target.closest('button'); if (!t) return;
+    if ('x' in t.dataset) return close();
+    if (t.dataset.mode) { mode = t.dataset.mode; return render(); }
+    if (t.dataset.size) { size = t.dataset.size; return render(); }
+    if (t.dataset.pick) { pick = +t.dataset.pick; const x = s.querySelector('.mp-picks').scrollLeft; render(); s.querySelector('.mp-picks').scrollLeft = x; return; }
+    if ('copy' in t.dataset) { copy(link()); return api.toast('انتسخ رابط الآية.'); }
+    if ('dl' in t.dataset) { files().then(download); return api.toast(imgs.length > 1 ? 'تنحفظ ' + AR(imgs.length) + ' صور.' : 'انحفظت الصورة.'); }
+    if ('share' in t.dataset) return doShare();
+  });
+  return { open, close };
+})();
+const closeShare = () => SHARE.close();
 
 // ---------- «محفوظاتي» (#mahfuzat) ----------
 function showSaved(el) {
@@ -361,7 +650,7 @@ function journeyLink() {
 }
 const route = h => h === 'mushaf' ? 'mushaf' : h === 'mahfuzat' ? 'mahfuzat' : routeOf(h) ? 'mpage' : null;
 function showView(v, h) {
-  if (v !== 'mpage') closePop(true);
+  if (v !== 'mpage') { closePop(true); closeShare(); }
   if (v === 'mushaf') show($('mushaf'));
   else if (v === 'mpage') showPage($('mpage'), h);
   else if (v === 'mahfuzat') showSaved($('mahfuzat'));
