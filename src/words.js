@@ -85,7 +85,7 @@ function top(title, extra = '') {
 }
 const skeleton = n => `<div class="w-skel">${Array.from({ length: n }, (_, i) => `<i style="width:${[92, 70, 86, 60, 80][i % 5]}%"></i>`).join('')}</div>`;
 const fail = () => `<p class="empty">ما قدرنا نحمّل البيانات. تأكد من الاتصال وجرّب مرة ثانية.</p><p style="text-align:center"><button class="btn ghost small" type="button" data-act="retry">جرّب</button></p>`;
-const draftNote = `<p class="draft-note">هذا القسم مسودة، ولسه ما راجعه مختص شرعي. العدّ من «المدونة القرآنية العربية»، والمعاني من المعاجم المذكورة. <a class="link" href="#words/about">المصادر والطريقة</a></p>`;
+const draftNote = `<p class="draft-note">العدّ من «المدونة القرآنية العربية»، والمعاني من المعاجم المذكورة. <a class="link" href="#words/about">المصادر والطريقة</a></p>`;
 
 function show(h) {
   const parts = h.split('/').map(decodeURIComponent);
@@ -532,7 +532,6 @@ async function about() {
   await get('index');
   const X = D.index;
   el().innerHTML = top('المصادر والطريقة') + `<div class="w-body"><div class="w-prose">
-    <p><b>هذا القسم مسودة.</b> لسه ما راجعه مختص شرعي ولا لغوي، وأي ملاحظة عليه نرحب بها.</p>
     <h2>من وين العدّ؟</h2>
     <p>جذور الكلمات وصيغها ومواضعها مأخوذة من «المدونة القرآنية العربية» (Quranic Arabic Corpus، الإصدار 0.4، corpus.quran.com) بنسختها المكتوبة بالحرف العربي (quran-morphology). فيها ${AR(X.roots.filter(r => r[0]).length)} جذر و${AR(X.lem.length)} صيغة.</p>
     <p>العدّ يحسب كل مرة تجي فيها الكلمة، حتى لو تكررت في نفس الآية. وبعض الكلمات يختلف أهل اللغة في جذرها، فقد تلقى عدد غير هذا في كتاب ثاني، وهذا طبيعي. والحروف والضمائر ما لها جذر، فما تدخل في العدّ.</p>

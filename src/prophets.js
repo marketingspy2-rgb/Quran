@@ -94,7 +94,7 @@ $('main').insertAdjacentHTML('beforeend', `
   <header class="top"><div><p class="hello">بنص القرآن، كلمة كلمة</p><h1 class="h-title">أدعية الأنبياء</h1></div></header>
   <div class="chips" id="pdChips"></div>
   <div id="pdList"></div>
-  <p class="draft-note">الشرح مسودة، ولسه ما راجعه مختص شرعي. نص الدعاء من المصحف مباشرة.</p>
+  <p class="draft-note">نص الدعاء من المصحف مباشرة.</p>
 </section>
 <article class="view" id="pstory" hidden>
   <div class="cover"><div class="cover-art" id="psArt"></div><div class="cover-shade"></div>
@@ -111,7 +111,7 @@ $('main').insertAdjacentHTML('beforeend', `
       <div class="finish-card"><div class="finish-art" id="prFinArt"></div><div class="finish-in"><div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><p class="finish-t" id="prDone"></p><p class="finish-s" id="prDoneSub"></p></div></div>
       <a class="next-card" id="prNext" href="#"><div class="next-art" id="prNextArt"></div><div class="next-in"><span class="kicker" id="prNextK"></span><span class="t" id="prNextT"></span><span class="s" id="prNextS"></span></div>${CHEV}</a>
       <div class="acts"><a class="btn primary" id="prAll" href="#">كل الفصول</a><a class="btn ghost" href="#prophets">قصص الأنبياء</a></div>
-      <p class="p-draft">مسودة، ولسه ما راجعها مختص شرعي. الآيات من نص المصحف مباشرة، اضغط على أي آية وتشوف مكانها.</p>
+      <p class="p-draft">الآيات من نص المصحف مباشرة، اضغط على أي آية وتشوف مكانها.</p>
     </div>
   </div>
   <div class="topbar" id="prTop"><a class="round" id="prBack" href="#prophets" aria-label="رجوع"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><p class="topbar-title" id="prTopT"></p><button class="round" id="prAa" type="button" aria-label="إعدادات القراءة"><span class="aa">Aa</span></button></div>
@@ -250,7 +250,7 @@ function renderHome() {
   html += row('بديتها', 'كمّل من وين وقفت', going);
   html += row('أطول القصص', 'القصص اللي أخذت أكبر مساحة في القرآن', D.stories.slice().sort((a, b) => b.min - a.min).slice(0, 8));
   html += row('على السريع', 'قصص تخلصها في جلسة وحدة', D.stories.filter(s => s.min <= 15));
-  html += `<p class="draft-note">القصص مسودات، ولسه ما راجعها مختص شرعي. الآيات منقولة من نص المصحف مباشرة، وكل نقل عن مفسر أو حديث متحقق منه آليًا، والمصادر في آخر كل قصة. القسم كله ${minutes(total)} قراءة.</p>`;
+  html += `<p class="draft-note">الآيات منقولة من نص المصحف مباشرة، وكل نقل عن مفسر أو حديث متحقق منه آليًا، والمصادر في آخر كل قصة. القسم كله ${minutes(total)} قراءة.</p>`;
   $('pHome').innerHTML = html;
 
   const sel = byId[ps.sel] && byId[ps.sel].kind === 'prophet' ? ps.sel : (up && up.s.kind === 'prophet' ? up.s.id : D.prophets[0].id);
@@ -420,7 +420,7 @@ function renderStory(s) {
 
   if (s.places.length || s.placeNote) html += `<h2 class="p-h">المكان</h2><div class="p-place">${s.places.length ? `<b>${s.places.map(p => esc(PLACES[p].n)).join('، ')}</b><br>` : ''}${esc(s.placeNote || 'القرآن ما حدد المكان.')}</div>`;
   if (s.related.length) html += `<h2 class="p-h">قصص مرتبطة</h2>` + s.related.map(r => { const o = byId[r.id]; return `<a class="rel" href="#p/${o.id}"><span class="rel-art">${art(o.id)}</span><span class="rel-in"><span class="rel-t">${esc(o.name)}</span><span class="rel-s">${esc(r.why)}</span></span>${CHEV}</a>`; }).join('');
-  html += `<details class="sources"><summary>المصادر <span>· مسودة، لسه ما راجعها مختص شرعي</span></summary><ul>${s.sources.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>
+  html += `<details class="sources"><summary>المصادر</summary><ul>${s.sources.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>
     <p class="p-draft">الآيات منقولة من نص المصحف مباشرة. وكل كلام بين «» منقول بنصه من التفسير أو من الصحيحين ومتحقق منه آليًا.</p>`;
   $('psBody').innerHTML = html;
   const more = $('psMore'); if (more) more.onclick = () => { showAllApps = true; const y = scrollY; renderStory(s); scrollTo(0, y); };

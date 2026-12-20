@@ -104,8 +104,8 @@
 "    <div class=\"tc-build\"><a href=\"#library\"><i>S</i>A surah's story</a><a href=\"#lataif\"><i>L</i>A subtle point</a><a href=\"#asila\"><i>?</i>A reflection question</a><a href=\"#words\"><i>W</i>Words and roots</a></div>"
 ],
 [
-"    <p class=\"draft-note\">الدروس مكتوبة من قصص السور في التطبيق، ومصادرها تحت كل درس. مسودة، لسه ما راجعها مختص شرعي.</p>`;",
-"    <p class=\"draft-note\">The lessons are written from the surah stories in the app, with their sources under each lesson. A draft, not yet reviewed by a scholar.</p>`;"
+"    <p class=\"draft-note\">الدروس مكتوبة من قصص السور في التطبيق، ومصادرها تحت كل درس.</p>`;",
+"    <p class=\"draft-note\">The lessons are written from the surah stories in the app, with their sources under each lesson.</p>`;"
 ],
 [
 "  host.innerHTML = `${head((kit && kit.title ? esc(kit.title) : NAME[L.s]) + ' · ' + AR(total) + ' دقيقة', kit ? (opt.by ? 'حقيبة شاركها ' + esc(opt.by) : 'حقيبتك') + ' · سورة ' + esc(NAME[L.s]) : 'درس جاهز · جزء عمّ', opt.back || '#teacher')}",
@@ -144,8 +144,8 @@
 "      ${opt.acts != null ? opt.acts : `<a class=\"btn ghost\" href=\"#teacher/kit/new/${L.s}\">${I.pen}Customise it in your kit</a><a class=\"btn ghost\" href=\"#teacher/class/new/${L.s}\">${I.people}Teach it in a virtual class</a>`}"
 ],
 [
-"    <details class=\"tc-src\"><summary>المصادر</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>الدرس مأخوذ من قصة السورة في التطبيق: <a href=\"#${STORIES.find(s => s.num === L.s).slug}\">اقرأ القصة كاملة</a>. مسودة، لسه ما راجعها مختص شرعي.</p></details>`;",
-"    <details class=\"tc-src\"><summary>Sources</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>The lesson is taken from the surah's story in the app: <a href=\"#${STORIES.find(s => s.num === L.s).slug}\">read the full story</a>. A draft, not yet reviewed by a scholar.</p></details>`;"
+"    <details class=\"tc-src\"><summary>المصادر</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>الدرس مأخوذ من قصة السورة في التطبيق: <a href=\"#${STORIES.find(s => s.num === L.s).slug}\">اقرأ القصة كاملة</a>.</p></details>`;",
+"    <details class=\"tc-src\"><summary>Sources</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>The lesson is taken from the surah's story in the app: <a href=\"#${STORIES.find(s => s.num === L.s).slug}\">read the full story</a>.</p></details>`;"
 ],
 [
 "  S.push({ cls: 'title', note: `افتح الدرس بالعنوان بس. خل الطلاب يخمّنون: وش علاقة «${NAME[L.s]}» بالقصة اللي بنحكيها؟`, html: `<p class=\"tv-k\">درس اليوم</p><h1 class=\"tv-big\">${esc(NAME[L.s])}</h1><p class=\"tv-sub\">${esc(L.line)}</p>` });",

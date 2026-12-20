@@ -36,8 +36,8 @@
 "`<span class=\"k-badge\">${ic.star}Memorised</span>` : st.read[k.slug] ? '<span class=\"k-badge soft\">Read</span>'"
 ],
 [
-"<p class=\"k-note\">كل الحكايات مسودة، ما راجعها مختص شرعي للحين. يا أهلنا: كل حكاية في آخرها قسم «للأهل» فيه سؤال للعشا والمصادر.</p>",
-"<p class=\"k-note\">All the stories are drafts and haven't been reviewed by a scholar yet. Dear parents: at the end of every story there's a “For parents” section with a dinner question and the sources. The meanings of the ayahs are from Saheeh International; the recitation is in Arabic.</p>"
+"<p class=\"k-note\">يا أهلنا: كل حكاية في آخرها قسم «للأهل» فيه سؤال للعشا والمصادر.</p>",
+"<p class=\"k-note\">Dear parents: at the end of every story there's a “For parents” section with a dinner question and the sources. The meanings of the ayahs are from Saheeh International; the recitation is in Arabic.</p>"
 ],
 [
 "${isP(k) ? `${esc(b.sn || '')} · الآية ${AR(b.n)}` : `الآية ${AR(b.n)}`}",
@@ -126,10 +126,6 @@
 [
 "<p class=\"k-src-h\">المصادر</p>",
 "<p class=\"k-src-h\">Sources</p>"
-],
-[
-"<p class=\"k-draft\">مسودة، ما راجعها مختص شرعي للحين.</p>",
-"<p class=\"k-draft\">Draft, not yet reviewed by a scholar.</p>"
 ],
 [
 "on ? 'وقّف' : 'شغّل'",

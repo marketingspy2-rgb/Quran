@@ -79,7 +79,7 @@ const Wonders = (() => {
         const n = seenN(k.items);
         return `<a class="wn-cat" href="#wonders/c/${k.id}"><span class="wn-cat-art">${artSVG(k.art)}</span><span class="wn-cat-in"><span class="wn-cat-n">${AR(k.items.length)} عجيبة</span><span class="wn-cat-t">${esc(k.name)}</span><span class="wn-cat-s">${esc(k.short)}</span><span class="bar"><i style="width:${Math.round(n / k.items.length * 100)}%"></i></span></span></a>`;
       }).join('')}</div></div>
-      <p class="draft-note">هذا القسم مسودة، ولسه ما راجعه مختص شرعي. كل عجيبة مكتوب تحتها مصدرها ودرجتها: ثابتة عند المفسرين، أو استنباط بلاغي، أو فيها أكثر من قول.</p></div>`;
+      <p class="draft-note">كل عجيبة مكتوب تحتها مصدرها ودرجتها: ثابتة عند المفسرين، أو استنباط بلاغي، أو فيها أكثر من قول.</p></div>`;
     $('wnWRandom').onclick = () => {
       const pool = W.items.filter(x => !st.seen[x.id]);
       const pick = (pool.length ? pool : W.items)[Math.floor(Math.random() * (pool.length || W.items.length))];
@@ -157,8 +157,7 @@ const Wonders = (() => {
         ${f.note ? `<aside class="wn-note"><b>تنبيه</b><p>${f.note}</p></aside>` : ''}
         ${quiz}
         <div class="wn-meta"><p class="wn-level ${x.level}"><b>${W.levels[x.level]}</b>${LEVEL_D[x.level]}</p>
-          <p class="wn-src"><b>المصدر</b>${esc(f.src)}</p>
-          <p class="wn-draft">مسودة، لسه ما راجعها مختص شرعي.</p></div></div>`;
+          <p class="wn-src"><b>المصدر</b>${esc(f.src)}</p></div></div>`;
     $('wnWReveal').onclick = () => {
       $('wnWReveal').hidden = true; const a = $('wnWAnswer'); a.hidden = false; a.classList.add('in');
       st.seen[x.id] = 1; save();

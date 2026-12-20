@@ -150,7 +150,7 @@ function homeScreen() {
         <form class="lt-way lt-jump" id="ltJump">${I.page}<span><b>صفحة كم؟</b><small>من ١ إلى ٦٠٤ في مصحف المدينة</small></span>
           <input id="ltPg" inputmode="numeric" maxlength="3" placeholder="٢٤٥" aria-label="رقم الصفحة"><button class="btn primary small" type="submit">روح</button></form>
       </div>
-      <p class="lt-note">هذي مسودة، ولسه ما راجعها مختص شرعي. تحت كل لطيفة اسم الكتاب اللي أخذناها منه ونص كلامه.</p>
+      <p class="lt-note">تحت كل لطيفة اسم الكتاب اللي أخذناها منه ونص كلامه.</p>
     </div>`;
   const q = $('ltQ');
   q.oninput = () => search(q.value);
@@ -244,7 +244,7 @@ async function noteScreen(id) {
     <div class="lt-body">${paras(x.body)}</div>
     <details class="lt-src"><summary>${I.book}<span>من وين أخذناها؟ <b>${[...new Set(x.src.map(s => s.n))].map(esc).join('، و')}</b></span></summary>
       ${x.src.map(s => `<p class="lt-src-q"><b>${esc(s.n)}</b>«${esc(s.q)}»</p>`).join('')}
-      <p class="lt-src-note">هذا نص كلامهم كما هو في الكتاب، وفوق شرحناه بكلامنا. المحتوى مسودة وما راجعه مختص شرعي للحين.</p></details>
+      <p class="lt-src-note">هذا نص كلامهم كما هو في الكتاب، وفوق شرحناه بكلامنا.</p></details>
     <div class="lt-after">
       ${next ? `<a class="lt-next" href="#lataif/l/${next.id}" style="${hue(next.t)}"><span class="lt-next-k">اللي بعدها في المصحف · ${TYPE[next.t].t}</span><span class="lt-next-t">${esc(next.title)}</span><span class="lt-next-s">${refShort(next)}</span>${I.chev}</a>` : '<p class="lt-sub">وهذي آخر لطيفة في المصحف.</p>'}
       <div class="lt-pager">${prev ? `<a class="btn ghost small" href="#lataif/l/${prev.id}">${I.back}اللي قبلها</a>` : '<span></span>'}${story ? `<a class="btn ghost small" href="#${story.slug}">قصة السورة</a>` : ''}</div>

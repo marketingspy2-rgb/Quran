@@ -190,12 +190,10 @@ async function render(spec, fmt = 'st', scale = 1) {
   if (hasQR) { x.fillStyle = 'rgba(255,255,255,.7)'; x.font = `400 ${Math.round(25 * u)}px Vazirmatn, sans-serif`; x.fillText('صوّر الرمز وكمّل', ax, fy + 128 * u); }
   x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.82)'; x.font = `600 ${Math.round(28 * u)}px Vazirmatn, sans-serif`;
   let src = spec.src ? (spec.src.startsWith('المصدر') ? spec.src : 'المصدر: ' + spec.src) : (V ? 'نص الآية من المصحف' : '');
-  // doubts, rulings and the Names of Allah: the card says it is a draft not yet reviewed by a scholar
-  if (/^#(shubuhat|ahkam|asma|naskh)\b/.test(location.hash)) src += (src ? ' · ' : '') + 'مسودة لم يراجعها مختص شرعي';
   const srcLines = wrap(x, src, W / 2 - side);
   srcLines.slice(0, 3).forEach((l, i) => x.fillText(l, R, fy + 44 * u + i * 40 * u));
   if (mk != null) HAWIYA.mark(x, { W, y: mk, u, side, ground: 'dark' });
-  // (other sections: no «draft» stamp on pictures; the source line is enough, and the app says what is under review)
+  // (no «draft» stamp on pictures: the source line is enough)
   return c;
 }
 

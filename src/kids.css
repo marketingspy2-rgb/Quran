@@ -147,7 +147,6 @@
 .k-parents p,.k-parents li{font-size:15.5px;line-height:1.85;color:var(--k-soft)}
 .k-parents ul{padding-inline-start:20px;margin:0}
 .k-src-h{margin:14px 0 4px;font-weight:800}
-.k-draft{font-size:13px!important}
 /* «راجع حفظك» on the home */
 .k-rev{display:flex;align-items:center;gap:14px;margin:4px 0 8px;padding:14px 18px;border-radius:24px;text-decoration:none;color:inherit;background:var(--k-card);
   box-shadow:0 0 0 2.5px #8BD86B,0 10px 22px -16px #2f7d43}

@@ -77,7 +77,7 @@ const head = (title, sub, back) => `<div class="x-top"><a class="round" href="${
   <h1 class="x-h1">${title}</h1>${sub ? `<p class="x-sub">${sub}</p>` : ''}`;
 const loading = () => '<div class="x-loading" aria-live="polite"><i></i><i></i><i></i></div>';
 const failed = () => `<div class="x-empty"><p>ما قدرنا نجيب المحتوى. تأكد من النت وجرّب مرة ثانية.</p><button class="btn ghost small" type="button" data-reload>جرّب مرة ثانية</button></div>`;
-const draftNote = '<p class="x-note">هذا القسم مسودة، ولسه ما راجعه مختص شرعي. تحت كل موضوع أسماء الكتب اللي أخذنا منها ونص كلامهم.</p>';
+const draftNote = '<p class="x-note">تحت كل موضوع أسماء الكتب اللي أخذنا منها ونص كلامهم.</p>';
 
 function hero(s, d) {
   const S = SEC[s];
@@ -245,7 +245,7 @@ function entryScreen(s, d, id) {
     ${U.after ? U.after(s, d, e) : ''}
     <details class="x-src"><summary>${I.book}<span>من وين أخذناه؟ <b>${[...new Set([...(e.hd || []), ...e.src].map(x => x.n.split('،')[0]))].map(esc).join('، و')}</b></span></summary>
       ${(e.hd || []).map(x => `<p class="x-src-q"><b>${esc(x.n)}، ${esc(x.k)}${x.g ? '، ' + esc(x.g) : ''}</b>«${esc(x.q)}»</p>`).join('')}${e.src.map(x => `<p class="x-src-q"><b>${esc(x.n)}</b>«${esc(x.q)}»</p>`).join('')}
-      <p class="x-src-note">هذا نص كلامهم كما هو في الكتاب، وفوق شرحناه بكلامنا. المحتوى مسودة وما راجعه مختص شرعي للحين.</p></details>
+      <p class="x-src-note">هذا نص كلامهم كما هو في الكتاب، وفوق شرحناه بكلامنا.</p></details>
     <div class="x-after">
       ${next ? `<a class="x-next" href="#${s}/e/${next.id}"><span class="x-next-k">اللي بعده في «${esc(g.t)}»</span><span class="x-next-t">${esc(next.t)}</span>${I.chev}</a>` : ''}
       <div class="x-pager">${prev ? `<a class="btn ghost small" href="#${s}/e/${prev.id}">${I.back}اللي قبله</a>` : '<span></span>'}<a class="btn ghost small" href="#${s}">كل المواضيع</a></div>

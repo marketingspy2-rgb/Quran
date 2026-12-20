@@ -264,7 +264,7 @@ function renderPick() {
   host.innerHTML = `<div class="rh-page"><header class="rh-head"><a class="round" href="#home" aria-label="رجوع">${I.back}</a><div><p class="hello">جلسة ١٠ دقايق تقريبًا</p><h1 class="h-title">أبي أفهم سورة</h1></div></header>
     <p class="rh-sub">اختر سورة، ونمشي معك في آية منها خطوة خطوة: معناها، ولطيفة فيها، وسؤال لك، وعمل تسويه اليوم.</p>
     <div class="rh-surahs">${list.map((n, i) => `<a class="rh-surah${done(n) ? ' done' : ''}" href="#jalsa/s/${n}" style="--i:${i}"><span class="rh-surah-art">${artSVG(n)}</span><b>${esc(NAME[n])}</b><small>${AR(daysOfSurah(n).length)} ${daysOfSurah(n).length > 2 && daysOfSurah(n).length < 11 ? 'جلسات' : 'جلسة'}</small></a>`).join('')}</div>
-    <p class="draft-note">الجلسات مبنية من أقسام «تدبّر يومي» و«لطائف القرآن»، وهي مسودة لسه ما راجعها مختص شرعي.</p></div>`;
+    <p class="draft-note">الجلسات مبنية من أقسام «تدبّر يومي» و«لطائف القرآن».</p></div>`;
 }
 
 // ---------- the notebook ----------

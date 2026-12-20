@@ -44,8 +44,8 @@
 "<span class=\"wn-cat-n\">${k.items.length === 1 ? '1 wonder' : k.items.length + ' wonders'}</span>"
 ],
 [
-"      <p class=\"draft-note\">هذا القسم مسودة، ولسه ما راجعه مختص شرعي. كل عجيبة مكتوب تحتها مصدرها ودرجتها: ثابتة عند المفسرين، أو استنباط بلاغي، أو فيها أكثر من قول.</p></div>`;",
-"      <p class=\"draft-note\">This section is a draft and hasn't been reviewed by a scholar yet. Under each wonder you'll find its source and how settled it is: established by the mufassirun, a rhetorical insight, or a matter with more than one view. The English of the ayahs is Saheeh International.</p></div>`;"
+"      <p class=\"draft-note\">كل عجيبة مكتوب تحتها مصدرها ودرجتها: ثابتة عند المفسرين، أو استنباط بلاغي، أو فيها أكثر من قول.</p></div>`;",
+"      <p class=\"draft-note\">Under each wonder you'll find its source and how settled it is: established by the mufassirun, a rhetorical insight, or a matter with more than one view. The English of the ayahs is Saheeh International.</p></div>`;"
 ],
 [
 "      const hits = W.items.filter(x => plain(x.title + ' ' + x.hook + ' ' + (x.k || '')).includes(s)).slice(0, 40);\n      box.innerHTML = hits.length ? hits.map(rowHtml).join('') : '<p class=\"empty\">ما لقينا شي بهالكلمة.</p>';",
@@ -100,8 +100,8 @@
 "        <div class=\"prose wn-prose\">${UI1_INLINE(f.html, 'wn-q')}</div>\n        ${f.note ? `<aside class=\"wn-note\"><b>Note</b><p>${UI1_INLINE(f.note, 'wn-q')}</p></aside>` : ''}"
 ],
 [
-"          <p class=\"wn-src\"><b>المصدر</b>${esc(f.src)}</p>\n          <p class=\"wn-draft\">مسودة، لسه ما راجعها مختص شرعي.</p></div></div>`;",
-"          <p class=\"wn-src\"><b>Source</b>${esc(f.src)}</p>\n          <p class=\"wn-draft\">A draft, not yet reviewed by a scholar.</p></div></div>`;"
+"          <p class=\"wn-src\"><b>المصدر</b>${esc(f.src)}</p></div></div>`;",
+"          <p class=\"wn-src\"><b>Source</b>${esc(f.src)}</p></div></div>`;"
 ],
 [
 "        $('wnWQuizR').textContent = ok ? 'صح عليك.' : 'مو هذي. الجواب الصح باللون الأخضر.';",

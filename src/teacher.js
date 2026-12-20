@@ -95,7 +95,7 @@ function renderHome() {
     <div class="tc-shelf">${D.map((x, i) => `<a class="tc-les" href="#teacher/l/${x.s}" style="--i:${Math.min(i, 24)}"><span class="tc-les-art">${artSVG(x.s)}</span><b>${esc(NAME[x.s])}</b><small>${verseWord(x.nv)} · ${AR(x.nq)} سؤال</small></a>`).join('')}</div>
     <h2 class="tc-h2">أو ابنِ درسك من أقسام التطبيق</h2>
     <div class="tc-build"><a href="#library"><i>ق</i>قصة سورة</a><a href="#lataif"><i>ل</i>لطيفة</a><a href="#asila"><i>؟</i>سؤال تدبّري</a><a href="#words"><i>ك</i>كلمات وجذور</a></div>
-    <p class="draft-note">الدروس مكتوبة من قصص السور في التطبيق، ومصادرها تحت كل درس. مسودة، لسه ما راجعها مختص شرعي.</p>`;
+    <p class="draft-note">الدروس مكتوبة من قصص السور في التطبيق، ومصادرها تحت كل درس.</p>`;
   host.innerHTML = h;
 }
 
@@ -119,7 +119,7 @@ function renderLesson(L, kit, opt = {}) {
       <a class="btn ghost" href="#teacher/print/${L.s}/work">${I.print}أوراق تنطبع</a>
       ${opt.acts != null ? opt.acts : `<a class="btn ghost" href="#teacher/kit/new/${L.s}">${I.pen}خصّصه في حقيبتك</a><a class="btn ghost" href="#teacher/class/new/${L.s}">${I.people}درّسه في فصل افتراضي</a>`}
     </div>
-    <details class="tc-src"><summary>المصادر</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>الدرس مأخوذ من قصة السورة في التطبيق: <a href="#${STORIES.find(s => s.num === L.s).slug}">اقرأ القصة كاملة</a>. مسودة، لسه ما راجعها مختص شرعي.</p></details>`;
+    <details class="tc-src"><summary>المصادر</summary><ul>${L.srcs.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p>الدرس مأخوذ من قصة السورة في التطبيق: <a href="#${STORIES.find(s => s.num === L.s).slug}">اقرأ القصة كاملة</a>.</p></details>`;
   host.querySelectorAll('.tc-seg>button').forEach(b => b.onclick = () => { const o = b.parentElement.classList.toggle('open'); b.setAttribute('aria-expanded', String(o)); });
   host.querySelectorAll('[data-lv]').forEach(b => b.onclick = () => { st.level = b.dataset.lv; save(); renderLesson(L, kit, opt); });
 }

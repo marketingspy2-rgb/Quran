@@ -463,7 +463,7 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
   await page.click('#wnWReveal');
   await page.waitForSelector('#wnWAnswer:not([hidden]) .wn-prose p');
   assert.ok((await page.textContent('#wnWAnswer .wn-src')).length > 10, 'the source is shown');
-  assert.ok((await page.textContent('#wnWAnswer .wn-draft')).includes('مسودة'), 'marked as a draft');
+  assert.ok(!(await page.$('#wnWAnswer .wn-draft')), 'no draft label under the answer');
   await page.evaluate(() => document.getElementById('wnWAnswer').scrollIntoView());
   await shot(page, '14-wonders-answer');
   await page.click('#wnWSave');
