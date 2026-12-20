@@ -418,12 +418,12 @@ addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if 
 
 // ---------- «شارك»: an ayah and its explanation as pictures for social media ----------
 // A picture of the ayah's own lines from the mushaf page (green band, the rest faded) with a line of the explanation,
-// a carousel of the whole explanation, or a sentence the reader picks. Drawn on a canvas in the page's own fonts, so
+// or a carousel of the whole explanation with its headings and coloured verses. Drawn on a canvas in the page's own fonts, so
 // the picture matches what the reader sees; shared with the link that opens this ayah (#m546/59:5).
 const SHARE = (() => {
   const C = { paper: '#FEFCF5', ink: '#1E1A15', soft: '#8C7C65', gold: '#A98C5F', beige: '#EEE2C6', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
-  const V = 'Vazirmatn';
-  let K = null, PGN = 0, L = null, paras = [], mode = 'pic', size = 'story', pick = 0, imgs = [];
+  const V = 'Vazirmatn', HEAD = '#2D5A8C', VERSE = '#1E7A55';
+  let K = null, PGN = 0, L = null, paras = [], rich = [], mode = 'pic', size = 'story', imgs = [];
   const el = () => $('mpShr');
   const link = () => `${location.origin}${location.pathname}#m${PGN}/${K}`;
   const ref = () => { const [s, a] = K.split(':'); return `سورة ${NAMES[s] || ''} · الآية ${AR(a)}`; };
@@ -444,6 +444,48 @@ const SHARE = (() => {
     const widths = ws.map(t => ctx.measureText(t).width), gap = (w - widths.reduce((a, b) => a + b, 0)) / (ws.length - 1);
     if (gap > ctx.measureText(' ').width * 3.2) { ctx.fillText(line, xr, y); return; }
     let x = xr; ws.forEach((t, i) => { ctx.fillText(t, x, y); x -= widths[i] + gap; });
+  }
+  // the explanation as the popup shows it: headings, and paragraphs as words whose pieces know if they are verse (.qv)
+  function toRich(html) {
+    if (isH(html)) return { h: plain(html) };
+    const d = document.createElement('div'); d.innerHTML = html;
+    const words = []; let glue = false;
+    const walk = n => {
+      if (n.nodeType === 3) {
+        const v = !!(n.parentElement && n.parentElement.closest('.qv'));
+        n.textContent.replace(/\s+/g, ' ').split(/( )/).forEach(t => {
+          if (t === ' ') { glue = false; return; }
+          if (!t) return;
+          if (glue && words.length) words[words.length - 1].push({ t, v }); else words.push([{ t, v }]);
+          glue = true;
+        });
+      } else n.childNodes.forEach(walk);
+    };
+    walk(d);
+    return words.length ? { w: words } : null;
+  }
+  const wW = (ctx, wd) => wd.reduce((a, p) => a + ctx.measureText(p.t).width, 0);
+  function wrapW(ctx, words, w) {
+    const out = []; let line = [], lw = 0; const sp = ctx.measureText(' ').width;
+    for (const wd of words) { const x = wW(ctx, wd); if (line.length && lw + sp + x > w) { out.push(line); line = [wd]; lw = x; } else { lw += (line.length ? sp : 0) + x; line.push(wd); } }
+    if (line.length) out.push(line);
+    return out;
+  }
+  function justifyW(ctx, line, xr, y, w, last, ink, verse) {
+    const ws = line.map(wd => wW(ctx, wd)), sp = ctx.measureText(' ').width;
+    let gap = line.length > 1 ? (w - ws.reduce((a, b) => a + b, 0)) / (line.length - 1) : 0;
+    if (last || line.length < 2 || gap > sp * 3.2) gap = sp;
+    ctx.textAlign = 'right'; let x = xr;
+    line.forEach((wd, i) => { let px = x; wd.forEach(p => { ctx.fillStyle = p.v ? verse : ink; ctx.fillText(p.t, px, y); px -= ctx.measureText(p.t).width; }); x -= ws[i] + gap; });
+  }
+  // a centred navy heading with a short line on each side, as in the popup
+  function heading(ctx, text, cx, y, w, fs) {
+    ctx.font = `700 ${fs}px ${V}`; ctx.fillStyle = HEAD; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.direction = 'rtl';
+    const lines = wrap(ctx, text, w - 2 * (fs * 1.6 + 24));
+    lines.forEach((ln, i) => ctx.fillText(ln, cx, y + fs * 1.5 * i + fs));
+    const tw = Math.max(...lines.map(l => ctx.measureText(l).width)), my = y + fs * .62, lw = fs * 1.6;
+    ctx.globalAlpha = .45; ctx.fillRect(cx - tw / 2 - 24 - lw, my, lw, 3); ctx.fillRect(cx + tw / 2 + 24, my, lw, 3); ctx.globalAlpha = 1;
+    return lines.length * fs * 1.5;
   }
   const rr = (ctx, x, y, w, h, r) => { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); };
   function frame(ctx, W, H) {
@@ -530,18 +572,28 @@ const SHARE = (() => {
     divider(ctx, W / 2, y, 300);
     ctx.font = `600 38px ${V}`; ctx.fillStyle = '#5E4B30'; ctx.textAlign = 'center'; ctx.fillText('شرحها في الصور الجاية ←', W / 2, y + 90);
     refLine(ctx, W / 2, H - 110, 30); out.push(c);
-    const fs = 40, lhK = 1.95, top = 170, bottom = H - 150, mctx = canvas(10, 10)[1];
-    mctx.font = `500 ${fs}px ${V}`;
+    const fs = 40, lhK = 1.95, hfs = 46, top = 170, bottom = H - 150, mctx = canvas(10, 10)[1];
     let slide = null, sy = 0;
     const start = () => { [c, ctx] = canvas(W, H); frame(ctx, W, H); refLine(ctx, W / 2, 110, 28); slide = c; sy = top; out.push(c); };
-    for (const p of paras) {
-      let lines = wrap(mctx, p, w);
+    const setF = x => { x.font = `500 ${fs}px ${V}`; x.direction = 'rtl'; x.textBaseline = 'alphabetic'; };
+    for (const it of rich) {
+      if (it.h) {
+        mctx.font = `700 ${hfs}px ${V}`;
+        const hh = wrap(mctx, it.h, w - 2 * (hfs * 1.6 + 24)).length * hfs * 1.5;
+        // a heading never ends a slide: it needs room for itself and two lines under it
+        if (!slide || sy + (sy > top ? hfs * .9 : 0) + hh + fs * lhK * 2.4 > bottom) start();
+        if (sy > top) sy += hfs * .9;
+        ctx.fillStyle = HEAD; sy += heading(ctx, it.h, W / 2, sy, w, hfs) + fs * .7;
+        continue;
+      }
+      setF(mctx);
+      let lines = wrapW(mctx, it.w, w);
       while (lines.length) {
         if (!slide || sy + fs * lhK * 2 > bottom) start();
         const fit = Math.max(1, Math.floor((bottom - sy) / (fs * lhK)));
         const part = lines.slice(0, fit); lines = lines.slice(fit);
-        ctx.font = `500 ${fs}px ${V}`; ctx.fillStyle = '#2E271E'; ctx.direction = 'rtl'; ctx.textBaseline = 'alphabetic';
-        part.forEach((ln, i) => justify(ctx, ln, W - pd, sy + fs * lhK * i + fs, w, !lines.length && i === part.length - 1));
+        setF(ctx);
+        part.forEach((ln, i) => justifyW(ctx, ln, W - pd, sy + fs * lhK * i + fs, w, !lines.length && i === part.length - 1, '#2E271E', VERSE));
         sy += part.length * fs * lhK + (lines.length ? 0 : fs * .9);
         if (lines.length) slide = null;
       }
@@ -555,26 +607,9 @@ const SHARE = (() => {
     keep.forEach((cv, i) => { if (!i) return; const x = cv.getContext('2d'); x.font = `600 28px ${V}`; x.fillStyle = C.soft; x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.fillText(AR(i + 1) + ' / ' + AR(keep.length), W / 2, H - 70); });
     return keep;
   }
-  // 3: a sentence the reader picks
-  function quote() {
-    const W = 1080, story = size === 'story', H = story ? 1920 : 1350, [c, ctx] = canvas(W, H), pd = 120, w = W - 2 * pd;
-    frame(ctx, W, H);
-    const t = sentences()[pick] || lead();
-    ctx.font = `700 160px ${V}`; ctx.fillStyle = 'rgba(169,140,95,.35)'; ctx.textAlign = 'right'; ctx.textBaseline = 'alphabetic'; ctx.fillText('«', W - pd + 20, story ? 520 : 330);
-    const fs = story ? 62 : 54;
-    ctx.font = `700 ${fs}px ${V}`;
-    const lines = wrap(ctx, t, w), h = lines.length * fs * 1.75;
-    let y = (story ? 860 : 600) - h / 2;
-    ctx.fillStyle = '#2E271E'; ctx.textAlign = 'center'; lines.forEach((ln, i) => ctx.fillText(ln, W / 2, y + fs * 1.75 * i + fs));
-    y += h + (story ? 90 : 60);
-    divider(ctx, W / 2, y, 300); y += story ? 70 : 50;
-    mushaf(ctx, W - pd - 40, y, w - 80, story ? 330 : 230);
-    refLine(ctx, W / 2, H - (story ? 150 : 110), story ? 34 : 30);
-    return [c];
-  }
   function render() {
     const e = el(); if (!e) return;
-    try { imgs = mode === 'car' ? carousel() : mode === 'quote' ? quote() : picture(); } catch (err) { imgs = []; }
+    try { imgs = mode === 'car' ? carousel() : picture(); } catch (err) { imgs = []; }
     const box = e.querySelector('.mp-prev');
     if (!imgs.length) { box.innerHTML = '<p class="mp-wait">ما قدرنا نرسم الصورة.</p>'; return; }
     const urls = imgs.map(cv => cv.toDataURL('image/jpeg', .88));
@@ -582,20 +617,17 @@ const SHARE = (() => {
     e.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
     e.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.size === size)));
     e.querySelector('.mp-opts').hidden = mode === 'car';
-    const pk = e.querySelector('.mp-picks');
-    pk.hidden = mode !== 'quote';
-    if (mode === 'quote') pk.innerHTML = sentences().map((x, i) => `<button type="button" data-pick="${i}" aria-pressed="${i === pick}">${esc(x)}</button>`).join('');
   }
   async function open(k) {
     const e = el(); if (!e || !LINES) return;
     K = k; PGN = PG; L = LINES;
     const ex = await explain(at || byPg[PG]);
-    paras = (ex.out[k] || []).filter(x => !isH(x)).map(plain).filter(Boolean);
-    pick = Math.max(0, sentences().findIndex(x => !META.test(x)));
+    const items = ex.out[k] || [];
+    paras = items.filter(x => !isH(x)).map(plain).filter(Boolean);
+    rich = items.map(toRich).filter(Boolean);
     e.innerHTML = `<div class="mp-sh"><b>شارك الآية</b><button class="mp-cb" type="button" data-x aria-label="إغلاق">${ICO.x}</button></div>
-      <div class="mp-seg" role="group" aria-label="نوع المشاركة"><button type="button" data-mode="pic">صورة</button><button type="button" data-mode="car">كاروسيل</button><button type="button" data-mode="quote">جملة تختارها</button></div>
+      <div class="mp-seg" role="group" aria-label="نوع المشاركة"><button type="button" data-mode="pic">صورة</button><button type="button" data-mode="car">كاروسيل</button></div>
       <div class="mp-prev"><p class="mp-wait">لحظة…</p></div>
-      <div class="mp-picks" hidden></div>
       <div class="mp-opts" role="group" aria-label="المقاس"><button type="button" data-size="story">ستوري</button><button type="button" data-size="post">بوست</button></div>
       <div class="mp-acts"><button class="sec" type="button" data-copy aria-label="انسخ الرابط">${ICO.link}</button><button class="sec" type="button" data-dl aria-label="احفظ الصور">${ICO.dl}</button><button class="go" type="button" data-share>${ICO.share}شارك</button></div>`;
     e.hidden = false; void e.offsetWidth; e.classList.add('on');
@@ -622,7 +654,6 @@ const SHARE = (() => {
     if ('x' in t.dataset) return close();
     if (t.dataset.mode) { mode = t.dataset.mode; return render(); }
     if (t.dataset.size) { size = t.dataset.size; return render(); }
-    if (t.dataset.pick) { pick = +t.dataset.pick; const x = s.querySelector('.mp-picks').scrollLeft; render(); s.querySelector('.mp-picks').scrollLeft = x; return; }
     if ('copy' in t.dataset) { copy(link()); return api.toast('انتسخ رابط الآية.'); }
     if ('dl' in t.dataset) { files().then(download); return api.toast(imgs.length > 1 ? 'تنحفظ ' + AR(imgs.length) + ' صور.' : 'انحفظت الصورة.'); }
     if ('share' in t.dataset) return doShare();
