@@ -256,6 +256,23 @@ function quranKeys() {
   if (!QK) QK = JSON.parse(fs.readFileSync(new URL('../content/words/quran.json', import.meta.url), 'utf8')).ayahs.map(a => a.map(akey));
   return QK;
 }
+// «مع المصحف»: a quote «…» in a page's explanation that is the Quran's own words gets class "qv" (its own colour in
+// the ayah popup). Two words or more: anywhere in the Quran; one word: only when the page's surah has it, so a
+// commentator's single word is not taken for a verse.
+let QW = null;
+function markQuran(html, surah) {
+  if (!QW) {
+    const A = JSON.parse(fs.readFileSync(new URL('../content/words/quran.json', import.meta.url), 'utf8')).ayahs;
+    const w = a => ' ' + a.split(/\s+/).map(akey).filter(Boolean).join(' ') + ' ';
+    QW = { all: A.map(s => s.map(w).join('|')).join('|'), by: A.map(s => s.map(w).join('|')) };
+  }
+  return html.replace(/«([^«»<>]+)»/g, (m, q) => {
+    const k = q.split(/\s+/).map(akey).filter(Boolean);
+    if (!k.length) return m;
+    const hit = (k.length > 1 ? QW.all : QW.by[surah - 1] || '').includes(' ' + k.join(' ') + ' ');
+    return hit ? `<span class="qv">«${q}»</span>` : m;
+  });
+}
 // Returns { from, to } (1-based ayah numbers) or null. `after` prefers the first match after the last one numbered,
 // so a repeated ayah (فبأي آلاء ربكما تكذبان) gets the number of the place the story has reached.
 export function findAyat(surah, text, after = 0) {
@@ -374,7 +391,8 @@ export function renderStory(story, narration, glossary, figures = []) {
     // «وللي جاي من قصة…»: a paragraph written for the reader who has just come from the story before this one.
     // The app shows it only to them (src/app.js); someone who opened this story from a link never sees it.
     const cond = p.k === 'p' && p.segs[0] && p.segs[0].t === 'text' && COND.test(p.segs[0].s.trimStart());
-    return `<p${p.k === 'note' ? ` class="note${p.tm ? ' ' + p.tm : ''}"` : cond ? ' class="cond"' : ''}>${segHTML(p.segs)}</p>`;
+    const body = story.pg ? markQuran(segHTML(p.segs), story.num) : segHTML(p.segs);
+    return `<p${p.k === 'note' ? ` class="note${p.tm ? ' ' + p.tm : ''}"` : cond ? ' class="cond"' : ''}>${body}</p>`;
   });
   // Illustrations (content/illustrations.json): each figure sits right after the paragraph it belongs to.
   for (const f of [...figures].sort((a, b) => b.at - a.at)) html.splice(f.at + 1, 0, figureHTML(f));

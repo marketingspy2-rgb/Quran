@@ -168,6 +168,8 @@ function explain(p) {
     const out = {}, verse = {}, intro = [];
     let cur = null, first = null;
     for (const el of [...box.children]) {
+      // a heading (### in content/pages) opens the next group of paragraphs of the ayah being told
+      if (el.tagName === 'H2') { const h = `<h4 class="mp-h">${el.innerHTML}</h4>`; if (cur) cur.forEach(k => (out[k] = out[k] || []).push(h)); else intro.push(h); continue; }
       if (el.tagName !== 'P') continue;
       const vs = [...el.querySelectorAll('.v[data-a]')];
       let ks = [...new Set(vs.flatMap(v => keysOf(v.dataset.a)))];
@@ -331,7 +333,7 @@ async function openPop(k, viaHash) {
   if (!e.out[k]) for (const q of [byPg[PG - 1], byPg[PG + 1]]) { const e2 = await explain(q); if (e2.out[k]) { e = e2; at = q; break; } }
   if (open !== k) return;
   const paras = e.out[k];
-  txt.innerHTML = paras ? paras.map(x => `<p>${x}</p>`).join('') + `<div class="mp-end">انتهى شرح الآية</div><p class="mp-src"><a href="#${at.slug}">${at === p ? 'الشرح كامل والمصادر' : 'من شرح صفحة ' + AR(at.pg) + '، اقرأه كامل'}</a></p>`
+  txt.innerHTML = paras ? paras.map(x => isH(x) ? x : `<p>${x}</p>`).join('') + `<div class="mp-end">انتهى شرح الآية</div><p class="mp-src"><a href="#${at.slug}">${at === p ? 'الشرح كامل والمصادر' : 'من شرح صفحة ' + AR(at.pg) + '، اقرأه كامل'}</a></p>`
     : `<p>شرح هالآية في قصة الصفحة كاملة.</p><p class="mp-src"><a href="#${p.slug}">اقرأ شرح الصفحة</a></p>`;
   $('mpShare').disabled = !paras;
   txt.scrollTop = 0; requestAnimationFrame(cue);
@@ -360,13 +362,14 @@ function saveBtn() {
   b.setAttribute('aria-pressed', String(on));
   b.setAttribute('aria-label', on ? 'محفوظة، اضغط لشيلها' : 'احفظ');
 }
+const isH = x => x.startsWith('<h4 class="mp-h">');
 const plain = h => { const d = document.createElement('div'); d.innerHTML = h || ''; return d.textContent.replace(/\s+/g, ' ').trim(); };
 async function toggleSave() {
   const k = open; if (!k) return;
   let list = saved();
   if (list.some(x => x.k === k)) { list = list.filter(x => x.k !== k); lsSet(SKEY, JSON.stringify(list)); saveBtn(); api.toast('شلتها من محفوظاتي.'); return; }
   const e = await explain(at || byPg[PG]);
-  const t = plain((e.out[k] || []).join(' '));
+  const t = plain((e.out[k] || []).filter(x => !isH(x)).join(' '));
   const cut = (x, n) => x.length <= n ? x : x.slice(0, x.lastIndexOf(' ', n) > n * .6 ? x.lastIndexOf(' ', n) : n) + '…';
   list.unshift({ k, pg: PG, at: Date.now(), v: cut(e.verse[k] || '', 140), t: cut(t, 220) });
   lsSet(SKEY, JSON.stringify(list.slice(0, 500)));
@@ -587,7 +590,7 @@ const SHARE = (() => {
     const e = el(); if (!e || !LINES) return;
     K = k; PGN = PG; L = LINES;
     const ex = await explain(at || byPg[PG]);
-    paras = (ex.out[k] || []).map(plain).filter(Boolean);
+    paras = (ex.out[k] || []).filter(x => !isH(x)).map(plain).filter(Boolean);
     pick = Math.max(0, sentences().findIndex(x => !META.test(x)));
     e.innerHTML = `<div class="mp-sh"><b>شارك الآية</b><button class="mp-cb" type="button" data-x aria-label="إغلاق">${ICO.x}</button></div>
       <div class="mp-seg" role="group" aria-label="نوع المشاركة"><button type="button" data-mode="pic">صورة</button><button type="button" data-mode="car">كاروسيل</button><button type="button" data-mode="quote">جملة تختارها</button></div>
