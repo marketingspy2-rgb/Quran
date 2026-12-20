@@ -832,7 +832,7 @@ function linkButton() {
 }
 // Every content screen opens with a line pointing to its sources and the method page (a reader who arrives from a
 // shared link has not seen the method page), or, once a screen has been reviewed, who reviewed it and when.
-const STATUS = { t: 'المصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };
+const STATUS = { t: 'المصادر مذكورة تحت.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };
 const esc0 = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function status(P) {
   const had = P.view.querySelector('.cr-status');

@@ -16,8 +16,8 @@
 "if (n > 1) x.fillText(T.swipe + ' →', RTL ? side : R, F.h - B.bottom0 + 70);"
 ],
 [
-"const STATUS = { t: 'المصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };",
-"const STATUS = { t: 'Its sources are listed below it.', a: 'How we write and where it comes from', ok: (by, d) => `Reviewed by ${by} on ${d}.` };"
+"const STATUS = { t: 'المصادر مذكورة تحت.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };",
+"const STATUS = { t: 'Sources are listed below.', a: 'How we write and where it comes from', ok: (by, d) => `Reviewed by ${by} on ${d}.` };"
 ],
 [
 "const TV = {\n  kicker: 'الآية مع شرحها',\n  tabs: ['الآية مع شرحها', 'الآية بس'],\n  modes: [['full', 'كامل'], ['short', 'شارك المحتوى المختصر'], ['pick', 'أختار بنفسي']],\n  modeSub: { full: n => `${AR(n)} ${n > 10 || n < 3 ? 'صورة' : 'صور'}`, short: () => '٤ صور، تناسب إكس', pick: () => 'اضغط الصورة تشيلها' },\n  pickLbl: i => `الصورة ${AR(i)}: اضغط تشيلها أو ترجعها`,\n  words: 'معاني الكلمات',\n  lateefa: 'لطيفة',\n  more: 'هذا أول الشرح، وتكملته في الصفحة نفسها.',\n  link: 'انسخ رابط الصفحة',\n  text: 'شاركها نص',\n  textDone: 'نسخنا النص، الصقه في واتساب',\n};",
