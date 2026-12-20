@@ -107,7 +107,7 @@ function renderHome(el) {
         <span class="k-num">${AR(i + 1)}</span><span class="k-card-in"><b>${esc(k.title)}</b><span>${esc(sub(k))} · ${ayat(k)}</span></span>
         ${st.mem[k.slug] ? `<span class="k-badge">${ic.star}حفظتها</span>` : st.read[k.slug] ? '<span class="k-badge soft">قريتها</span>' : ''}</a></li>`;
     }).join('')}</ol>
-    <p class="k-note">كل الحكايات مسودة، ما راجعها مختص شرعي للحين. يا أهلنا: كل حكاية في آخرها قسم «للأهل» فيه سؤال للعشا والمصادر.</p>
+    <p class="k-note">يا أهلنا: كل حكاية في آخرها قسم «للأهل» فيه سؤال للعشا والمصادر.</p>
   </div>`;
 }
 
@@ -198,8 +198,7 @@ function renderStory(el, k) {
     </section>
     <details class="k-parents"><summary>للأهل</summary>
       <p><b>سؤال العشا:</b> ${esc(k.dinner)}</p>${k.parents ? `<p>${esc(k.parents)}</p>` : ''}
-      <p class="k-src-h">المصادر</p><ul>${k.sources.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
-      <p class="k-draft">مسودة، ما راجعها مختص شرعي للحين.</p></details>
+      <p class="k-src-h">المصادر</p><ul>${k.sources.map(s => `<li>${esc(s)}</li>`).join('')}</ul></details>
   </div>`;
   if (!st.read[k.slug]) { st.read[k.slug] = Date.now(); save(); }
   wire(el, k, verses, ord);

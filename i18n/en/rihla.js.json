@@ -216,8 +216,8 @@
 "    <div class=\"rh-surahs\">${list.map((n, i) => `<a class=\"rh-surah${done(n) ? ' done' : ''}\" href=\"#jalsa/s/${n}\" style=\"--i:${i}\"><span class=\"rh-surah-art\">${artSVG(n)}</span><b>${esc(NAME[n])}</b><small>${daysOfSurah(n).length} ${daysOfSurah(n).length === 1 ? 'session' : 'sessions'}</small></a>`).join('')}</div>"
 ],
 [
-"    <p class=\"draft-note\">الجلسات مبنية من أقسام «تدبّر يومي» و«لطائف القرآن»، وهي مسودة لسه ما راجعها مختص شرعي.</p></div>`;",
-"    <p class=\"draft-note\">The sessions are built from the Daily Reflection and Subtle Gems of the Qur'an sections. They are a draft, not yet reviewed by a qualified scholar. The English of the ayahs is Saheeh International.</p></div>`;"
+"    <p class=\"draft-note\">الجلسات مبنية من أقسام «تدبّر يومي» و«لطائف القرآن».</p></div>`;",
+"    <p class=\"draft-note\">The sessions are built from the Daily Reflection and Subtle Gems of the Qur'an sections. The English of the ayahs is Saheeh International.</p></div>`;"
 ],
 [
 "  const F = [['all', 'الكل', () => true], ['surah', 'السور', n => n.s], ['days', 'الرحلات', n => n.k === 'day' || n.k === 'jalsa'], ['week', 'هالأسبوع', n => n.at && new Date(n.at.length === 10 ? n.at + 'T12:00' : n.at) > week]];",

@@ -467,8 +467,6 @@ function sourcesPieces(x, B, P) {
   const blocks = [{ t: 'h', text: T.sources }];
   srcList(P).forEach(s => blocks.push({ t: 'li', text: s.length > 260 ? s.slice(0, 258).replace(/\s\S*$/, '') + '…' : s }));
   if (P.hasVerse) blocks.push({ t: 'li', text: T.verseSrc });
-  // doubts, rulings and the Names of Allah: the pictures carry the review status too, since they travel without the app
-  if (SENSITIVE.test(location.hash)) blocks.push({ t: 'li', text: STATUS.pic });
   return blocks;
 }
 
@@ -832,12 +830,9 @@ function linkButton() {
   };
   return b;
 }
-// Every content screen says, before the reading starts, that it is a draft no scholar has reviewed yet (a reader who
-// arrives from a shared link has not seen the method page), with the way to the method and sources.
-const STATUS = { t: 'مسودة: ما راجعها مختص شرعي بعد، والمصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };
-const STATUS_PIC = 'مسودة: ما راجعها مختص شرعي بعد.';
-const SENSITIVE = /^#(shubuhat|ahkam|asma|naskh)\b/;
-STATUS.pic = STATUS_PIC;
+// Every content screen opens with a line pointing to its sources and the method page (a reader who arrives from a
+// shared link has not seen the method page), or, once a screen has been reviewed, who reviewed it and when.
+const STATUS = { t: 'المصادر مذكورة تحتها.', a: 'كيف نكتب ومن وين نجيب', ok: (by, d) => `راجعها ${by} بتاريخ ${d}.` };
 const esc0 = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function status(P) {
   const had = P.view.querySelector('.cr-status');
