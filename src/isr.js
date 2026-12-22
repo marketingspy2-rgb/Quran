@@ -123,7 +123,6 @@ function sceneScreen(s, d, id) {
       <p class="qf-big" id="qfBig" aria-hidden="true"></p>
       <div class="qf-cap" id="qfCap" aria-live="polite"></div>
       <div class="qf-end" id="qfEnd"></div>
-      <button class="qf-nav qf-nav-p" type="button" aria-label="المقطع السابق"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button><button class="qf-nav qf-nav-n" type="button" aria-label="المقطع التالي"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
       <span class="qf-pause" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></span>
     </div>
     <div class="qf-bar" aria-hidden="true">${F.s.map(() => '<i></i>').join('')}</div>
@@ -171,8 +170,6 @@ function sceneScreen(s, d, id) {
   };
   K.stageNav(st0, { next: () => go(P.at + 1), prev: () => go(P.at - 1), toggle });
   $('qfTopShare').onclick = ev => { ev.stopPropagation(); share(); };
-  K.root().querySelector('.qf-nav-n').onclick = ev => { ev.stopPropagation(); go(P.at + 1); };
-  K.root().querySelector('.qf-nav-p').onclick = ev => { ev.stopPropagation(); go(P.at - 1); };
   P.at = 0; P.paused = false; scene();
 }
 addEventListener('hashchange', () => { if (!/^#qadfaalt\/f\//.test(location.hash)) halt(); });

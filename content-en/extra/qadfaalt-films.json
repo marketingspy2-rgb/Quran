@@ -127,5 +127,1802 @@
   },
   "hdHead": "Sahih Muslim 125 and 126",
   "hdNote": "The scene joins two narrations: from the start up to \"We hear and we obey\" is Abu Hurayrah's narration, and \"I have done so\" after each prayer is from Ibn 'Abbas's narration."
+ },
+ {
+  "id": "qad",
+  "t": "I have done so",
+  "k": "Animated scene",
+  "e": "khatm-kayf",
+  "hd": [
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Faith",
+    "q": "He said: So Allah put faith into their hearts, and Allah the Exalted revealed: {{2:286|Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred}}. He said: \"I have done so.\" {{2:286|Our Lord, and lay not upon us a burden like that which You laid upon those before us}}. He said: \"I have done so.\" {{2:286|and forgive us; and have mercy upon us. You are our protector}}. He said: \"I have done so.\"",
+    "q_ar": "قَالَ فَأَلْقَى اللَّهُ الإِيمَانَ فِي قُلُوبِهِمْ فَأَنْزَلَ اللَّهُ تَعَالَى { لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا} قَالَ قَدْ فَعَلْتُ { رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا} - قَالَ قَدْ فَعَلْتُ { وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلاَنَا} قَالَ قَدْ فَعَلْتُ ."
+   },
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Faith",
+    "q": "And Allah, Mighty and Majestic, revealed: {{2:286|Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred}}. He said: \"Yes.\" {{2:286|Our Lord, and lay not upon us a burden like that which You laid upon those before us}}. He said: \"Yes.\" {{2:286|Our Lord, and burden us not with that which we have no ability to bear}}. He said: \"Yes.\" {{2:286|And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people}}. He said: \"Yes.\"",
+    "q_ar": "فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ { لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا} قَالَ نَعَمْ { رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا} قَالَ نَعَمْ { رَبَّنَا وَلاَ تُحَمِّلْنَا مَا لاَ طَاقَةَ لَنَا بِهِ} قَالَ نَعَمْ { وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلاَنَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ} قَالَ نَعَمْ"
+   }
+  ],
+  "src": [],
+  "s": [
+   {
+    "d": 6,
+    "on": [
+     "page"
+    ],
+    "c": "At the end of Surah Al-Baqarah are prayers Allah taught the believers",
+    "sub": "And every prayer came with an answer"
+   },
+   {
+    "d": 6,
+    "on": [
+     "page",
+     "r1"
+    ],
+    "c": "Allah said: I have done so",
+    "big": "﴿رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "page",
+     "r1",
+     "r2"
+    ],
+    "c": "Allah said: I have done so",
+    "big": "﴿رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا﴾"
+   },
+   {
+    "d": 6,
+    "on": [
+     "page",
+     "r1",
+     "r2",
+     "r3"
+    ],
+    "c": "Allah said: Yes",
+    "sub": "In the narration of Abu Hurayrah (may Allah be pleased with him)",
+    "big": "﴿رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "page",
+     "r1",
+     "r2",
+     "r3",
+     "r4"
+    ],
+    "c": "Allah said: I have done so",
+    "big": "﴿وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "page",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "glow"
+    ],
+    "c": "In Ibn 'Abbas's narration: \"I have done so\"; in Abu Hurayrah's: \"Yes\", after every prayer",
+    "sub": "Both narrations are in Sahih Muslim"
+   },
+   {
+    "d": 5,
+    "on": [
+     "page",
+     "r1",
+     "r2",
+     "r3",
+     "r4",
+     "glow"
+    ],
+    "c": "And they are the very prayers you recite",
+    "big": "I have done so"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:286",
+     "q": "وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا"
+    }
+   ],
+   "say": "إذا قرأتها الليلة، تذكّر إن أول من دعا بها سمع جوابها."
+  }
+ },
+ {
+  "id": "aghlal",
+  "t": "The shackles come off",
+  "k": "Animated scene",
+  "e": "isr-aghlal",
+  "hd": [],
+  "src": [
+   {
+    "n": "Al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, 2:286",
+    "q": "And the *isar* is the rope with which loads are tied.",
+    "q_ar": "وَالْإِصَارُ: الْحَبْلُ الَّذِي تُرْبَطُ بِهِ الْأَحْمَال"
+   },
+   {
+    "n": "Ibn 'Ashur, Al-Tahrir wa al-Tanwir, 2:286",
+    "q": "Then it was used figuratively for a binding covenant and pledge, in what is hard to fulfil.",
+    "q_ar": "ثُمَّ اسْتُعْمِلَ مَجازًا في العَهْدِ والمِيثاقِ المُؤَكَّدِ فِيما يَصْعُبُ الوَفاءُ بِه"
+   },
+   {
+    "n": "Al-Tabari, Jami' al-Bayan, 7:157",
+    "q": "Such as cutting away the skin [touched] by urine, the forbidding of spoils of war, and other such deeds that had been obligatory on them; then the ruling of the Qur'an abrogated them.",
+    "q_ar": "كقطع الجلد من البول، وتحريم الغنائم، ونحو ذلك من الأعمال التي كانت عليهم مفروضةً، فنسخها حُكْم القرآن"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 7:157",
+    "q": "And part of his description is that his religion is easy, tolerant and made simple, with no burden in it, no shackles, no hardships and no heavy obligations.",
+    "q_ar": "ومن وصفه أن دينه سهل سمح ميسر، لا إصر فيه، ولا أغلال، ولا مشقات ولا تكاليف ثقال"
+   }
+  ],
+  "s": [
+   {
+    "d": 6,
+    "on": [
+     "rope"
+    ],
+    "c": "The word isr first meant the rope that loads are tied with",
+    "sub": "Al-Qurtubi"
+   },
+   {
+    "d": 6,
+    "on": [
+     "rope",
+     "load"
+    ],
+    "c": "Then it came to mean a heavy covenant that is hard to keep",
+    "sub": "Ibn 'Ashur"
+   },
+   {
+    "d": 7,
+    "on": [
+     "rope",
+     "load",
+     "knots"
+    ],
+    "c": "The Children of Israel carried severe rulings",
+    "sub": "Al-Tabari names among them: cutting away skin touched by urine, and spoils being forbidden",
+    "big": "﴿فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا حَرَّمْنَا عَلَيْهِمْ طَيِّبَاتٍ أُحِلَّتْ لَهُمْ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "rope",
+     "load",
+     "knots",
+     "book"
+    ],
+    "c": "And their books describe a prophet to come after them",
+    "big": "﴿الَّذِي يَجِدُونَهُ مَكْتُوبًا عِنْدَهُمْ فِي التَّوْرَاةِ وَالْإِنْجِيلِ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "loose",
+     "book"
+    ],
+    "c": "Part of his description: he lifts these burdens off them",
+    "big": "﴿وَيَضَعُ عَنْهُمْ إِصْرَهُمْ وَالْأَغْلَالَ الَّتِي كَانَتْ عَلَيْهِمْ﴾"
+   },
+   {
+    "d": 6,
+    "on": [
+     "loose",
+     "light"
+    ],
+    "c": "His religion is easy and gentle, with no burden and no shackles",
+    "sub": "Al-Sa'di"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:286",
+     "q": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا"
+    }
+   ],
+   "say": "الدعوة اللي ندعو بها كل ليلة، هي نفسها الصفة اللي بُشّر بها في التوراة والإنجيل."
+  }
+ },
+ {
+  "id": "qablbad",
+  "t": "On them, and now ours",
+  "k": "Animated scene",
+  "e": "j-isr",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Tafsir",
+    "q": "Among the Children of Israel there was legal retribution, and there was no blood money among them. So Allah the Exalted said to this Ummah: {{2:178|prescribed for you is legal retribution for those murdered - the free for the free, the slave for the slave, and the female for the female. But whoever overlooks from his brother anything}}. The pardon is that he accepts blood money for deliberate killing. {{2:178|then there should be a suitable follow-up and payment to him with good conduct}}: he follows up in a suitable way and pays with good conduct. {{2:178|This is an alleviation from your Lord}} and a mercy, compared to what was prescribed for those before you.",
+    "q_ar": "كَانَ فِي بَنِي إِسْرَائِيلَ الْقِصَاصُ، وَلَمْ تَكُنْ فِيهِمُ الدِّيَةُ فَقَالَ اللَّهُ تَعَالَى لِهَذِهِ الأُمَّةِ {كُتِبَ عَلَيْكُمُ الْقِصَاصُ فِي الْقَتْلَى الْحُرُّ بِالْحُرِّ وَالْعَبْدُ بِالْعَبْدِ وَالأُنْثَى بِالأُنْثَى فَمَنْ عُفِيَ لَهُ مِنْ أَخِيهِ شَىْءٌ} فَالْعَفْوُ أَنْ يَقْبَلَ الدِّيَةَ فِي الْعَمْدِ {فَاتِّبَاعٌ بِالْمَعْرُوفِ وَأَدَاءٌ إِلَيْهِ بِإِحْسَانٍ} يَتَّبِعُ بِالْمَعْرُوفِ وَيُؤَدِّي بِإِحْسَانٍ، {ذَلِكَ تَخْفِيفٌ مِنْ رَبِّكُمْ} وَرَحْمَةٌ مِمَّا كُتِبَ عَلَى مَنْ كَانَ قَبْلَكُمْ"
+   },
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of the Obligatory Fifth (Khumus)",
+    "q": "One of the prophets went out on a military campaign and said to his people: \"No man should follow me who has married a woman and wants to consummate the marriage with her and has not yet done so; nor anyone who has built houses and has not raised their roofs; nor anyone who has bought sheep or pregnant she-camels and is waiting for them to give birth.\" So he went out on the campaign and drew near the town at the time of the 'Asr prayer or close to it, and he said to the sun: \"You are under command and I am under command. O Allah, hold it back for us.\" So it was held back until Allah gave him victory. Then he gathered the spoils, and it, meaning the fire, came to eat them, but it did not consume them. He said: \"Among you there is theft from the spoils, so let one man from each tribe pledge allegiance to me.\" A man's hand stuck to his hand, so he said: \"The theft is among you; so let your tribe pledge allegiance to me.\" The hands of two or three men stuck to his hand, and he said: \"The theft is among you.\" So they brought a head like the head of a cow, made of gold, and put it down. Then the fire came and ate it. Then Allah made the spoils lawful for us: He saw our weakness and our inability, so He made them lawful for us.",
+    "q_ar": "غَزَا نَبِيٌّ مِنَ الأَنْبِيَاءِ فَقَالَ لِقَوْمِهِ لاَ يَتْبَعْنِي رَجُلٌ مَلَكَ بُضْعَ امْرَأَةٍ وَهْوَ يُرِيدُ أَنْ يَبْنِيَ بِهَا وَلَمَّا يَبْنِ بِهَا، وَلاَ أَحَدٌ بَنَى بُيُوتًا وَلَمْ يَرْفَعْ سُقُوفَهَا، وَلاَ أَحَدٌ اشْتَرَى غَنَمًا أَوْ خَلِفَاتٍ وَهْوَ يَنْتَظِرُ وِلاَدَهَا. فَغَزَا فَدَنَا مِنَ الْقَرْيَةِ صَلاَةَ الْعَصْرِ أَوْ قَرِيبًا مِنْ ذَلِكَ فَقَالَ لِلشَّمْسِ إِنَّكِ مَأْمُورَةٌ وَأَنَا مَأْمُورٌ، اللَّهُمَّ احْبِسْهَا عَلَيْنَا. فَحُبِسَتْ، حَتَّى فَتَحَ اللَّهُ عَلَيْهِ، فَجَمَعَ الْغَنَائِمَ، فَجَاءَتْ ـ يَعْنِي النَّارَ ـ لِتَأْكُلَهَا، فَلَمْ تَطْعَمْهَا، فَقَالَ إِنَّ فِيكُمْ غُلُولاً، فَلْيُبَايِعْنِي مِنْ كُلِّ قَبِيلَةٍ رَجُلٌ. فَلَزِقَتْ يَدُ رَجُلٍ بِيَدِهِ فَقَالَ فِيكُمُ الْغُلُولُ. فَلْتُبَايِعْنِي قَبِيلَتُكَ، فَلَزِقَتْ يَدُ رَجُلَيْنِ أَوْ ثَلاَثَةٍ بِيَدِهِ فَقَالَ فِيكُمُ الْغُلُولُ، فَجَاءُوا بِرَأْسٍ مِثْلِ رَأْسِ بَقَرَةٍ مِنَ الذَّهَبِ فَوَضَعُوهَا، فَجَاءَتِ النَّارُ فَأَكَلَتْهَا، ثُمَّ أَحَلَّ اللَّهُ لَنَا الْغَنَائِمَ، رَأَى ضَعْفَنَا وَعَجْزَنَا فَأَحَلَّهَا لَنَا"
+   },
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Tayammum",
+    "q": "I have been given five things that were not given to anyone before me: I have been helped by terror [cast into my enemies' hearts] at a distance of a month's journey; the earth has been made for me a mosque and a means of purification, so any man of my nation whom the prayer reaches, let him pray; the spoils of war have been made lawful for me, and they were not lawful for anyone before me; I have been given the intercession; and a prophet used to be sent to his own people only, while I have been sent to all people.",
+    "q_ar": "أُعْطِيتُ خَمْسًا لَمْ يُعْطَهُنَّ أَحَدٌ قَبْلِي نُصِرْتُ بِالرُّعْبِ مَسِيرَةَ شَهْرٍ، وَجُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا وَطَهُورًا، فَأَيُّمَا رَجُلٍ مِنْ أُمَّتِي أَدْرَكَتْهُ الصَّلاَةُ فَلْيُصَلِّ، وَأُحِلَّتْ لِيَ الْمَغَانِمُ وَلَمْ تَحِلَّ لأَحَدٍ قَبْلِي، وَأُعْطِيتُ الشَّفَاعَةَ، وَكَانَ النَّبِيُّ يُبْعَثُ إِلَى قَوْمِهِ خَاصَّةً، وَبُعِثْتُ إِلَى النَّاسِ عَامَّةً"
+   },
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Divorce",
+    "q": "Allah has overlooked for my Ummah what their souls tell them, as long as they do not act on it or speak of it.",
+    "q_ar": "إِنَّ اللَّهَ تَجَاوَزَ عَنْ أُمَّتِي مَا حَدَّثَتْ بِهِ أَنْفُسَهَا، مَا لَمْ تَعْمَلْ أَوْ تَتَكَلَّمْ"
+   }
+  ],
+  "src": [],
+  "s": [
+   {
+    "d": 5,
+    "on": [
+     "stage"
+    ],
+    "c": "Things that were on the nations before us, and Allah eased for this nation",
+    "sub": "Five of them in a minute"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "c1"
+    ],
+    "c": "Among the Children of Israel there was retaliation, and no blood-money",
+    "sub": "Ibn 'Abbas (may Allah be pleased with him and his father), Sahih al-Bukhari",
+    "big": "﴿ذَٰلِكَ تَخْفِيفٌ مِنْ رَبِّكُمْ وَرَحْمَةٌ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "c2"
+    ],
+    "c": "Good things were forbidden to them for their wrongdoing, and the Prophet came to make them lawful",
+    "sub": "An-Nisa 4:160 and Al-A'raf 7:157",
+    "big": "﴿وَيُحِلُّ لَهُمُ الطَّيِّبَاتِ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "c3"
+    ],
+    "c": "A prophet gathered the spoils, and fire came down to consume them",
+    "sub": "Sahih al-Bukhari",
+    "big": "Then Allah made the spoils lawful for us"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "c4"
+    ],
+    "c": "The Prophet ﷺ was given five things no one before him was given, among them:",
+    "sub": "Sahih al-Bukhari",
+    "big": "The earth was made a place of prayer and purification for me"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "c5"
+    ],
+    "c": "The Companions feared being held to account for every thought in their hearts",
+    "sub": "Sahih al-Bukhari",
+    "big": "Allah has overlooked for my nation what their souls whisper"
+   },
+   {
+    "d": 5,
+    "on": [
+     "stage",
+     "all"
+    ],
+    "c": "And all of it answers one prayer at the end of Al-Baqarah"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:178",
+     "q": "ذَٰلِكَ تَخْفِيفٌ مِنْ رَبِّكُمْ وَرَحْمَةٌ"
+    }
+   ],
+   "say": "أربع عشرة بطاقة كاملة تنتظرك في رف «كان عليهم، وصار لنا»."
+  }
+ },
+ {
+  "id": "sabt",
+  "t": "The Sabbath and Friday",
+  "k": "Animated scene",
+  "e": "qabl-sabt",
+  "hd": [
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Friday",
+    "q": "Allah led those who were before us away from Friday. The Jews had Saturday and the Christians had Sunday. Then Allah brought us, and Allah guided us to Friday. So He made Friday, Saturday and Sunday; and in the same way they will follow us on the Day of Resurrection. We are the last of the people of this world and the first on the Day of Resurrection, those who will be judged before all of creation.",
+    "q_ar": "أَضَلَّ اللَّهُ عَنِ الْجُمُعَةِ مَنْ كَانَ قَبْلَنَا فَكَانَ لِلْيَهُودِ يَوْمُ السَّبْتِ وَكَانَ لِلنَّصَارَى يَوْمُ الأَحَدِ فَجَاءَ اللَّهُ بِنَا فَهَدَانَا اللَّهُ لِيَوْمِ الْجُمُعَةِ فَجَعَلَ الْجُمُعَةَ وَالسَّبْتَ وَالأَحَدَ وَكَذَلِكَ هُمْ تَبَعٌ لَنَا يَوْمَ الْقِيَامَةِ نَحْنُ الآخِرُونَ مِنْ أَهْلِ الدُّنْيَا وَالأَوَّلُونَ يَوْمَ الْقِيَامَةِ الْمَقْضِيُّ لَهُمْ قَبْلَ الْخَلاَئِقِ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 7:163",
+    "q": "And Allah the Exalted had commanded them to honor it and respect it, and not to hunt any game on it.",
+    "q_ar": "وكان اللّه تعالى قد أمرهم أن يعظموه ويحترموه ولا يصيدوا فيه صيدا"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 62:9",
+    "q": "And this command to leave trade is limited to the duration of the prayer.",
+    "q_ar": "وهذا الأمر بترك البيع مؤقت مدة الصلاة"
+   }
+  ],
+  "s": [
+   {
+    "d": 6,
+    "on": [
+     "sea"
+    ],
+    "c": "A town by the sea, commanded to honour the Sabbath and not to fish on it",
+    "sub": "Al-Sa'di"
+   },
+   {
+    "d": 7,
+    "on": [
+     "sea",
+     "fish"
+    ],
+    "c": "And the fish came to them on the Sabbath of all days, plenty on the surface",
+    "big": "﴿إِذْ تَأْتِيهِمْ حِيتَانُهُمْ يَوْمَ سَبْتِهِمْ شُرَّعًا﴾"
+   },
+   {
+    "d": 6,
+    "on": [
+     "sea"
+    ],
+    "c": "And on the other days they vanished",
+    "sub": "\"Thus did We give them trial because they were defiantly disobedient\"",
+    "big": "﴿وَيَوْمَ لَا يَسْبِتُونَ لَا تَأْتِيهِمْ﴾"
+   },
+   {
+    "d": 6,
+    "on": [
+     "week"
+    ],
+    "c": "The Sabbath was laid upon them",
+    "big": "﴿إِنَّمَا جُعِلَ السَّبْتُ عَلَى الَّذِينَ اخْتَلَفُوا فِيهِ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "week",
+     "friday"
+    ],
+    "c": "The Prophet ﷺ said: Allah led those before us away from Friday... and Allah guided us to Friday",
+    "sub": "Sahih Muslim"
+   },
+   {
+    "d": 7,
+    "on": [
+     "market",
+     "still"
+    ],
+    "c": "On Friday, trade stops for the time of the prayer",
+    "sub": "Al-Sa'di",
+    "big": "﴿إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "market",
+     "busy"
+    ],
+    "c": "And when the prayer is done, go back to your living",
+    "big": "﴿فَإِذَا قُضِيَتِ الصَّلَاةُ فَانْتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللَّهِ﴾"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "62:10",
+     "q": "فَإِذَا قُضِيَتِ الصَّلَاةُ فَانْتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللَّهِ"
+    }
+   ],
+   "say": "يوم كان عليهم قيدًا وامتحانًا، وصار لنا عيدًا نصلي فيه ونرجع لرزقنا."
+  }
+ },
+ {
+  "id": "khamsun",
+  "t": "Fifty became five",
+  "k": "Animated scene",
+  "e": "qabl-khamsun",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of the Merits of the Ansar",
+    "q": "Then the prayers were made obligatory on me: fifty prayers every day. So I came back and passed by Moses, and he said: \"What were you commanded?\" He said: \"I was commanded fifty prayers every day.\" He said: \"Your nation will not be able to do fifty prayers every day. By Allah, I have tested people before you, and I struggled with the Children of Israel with the hardest struggle. So go back to your Lord and ask Him to lighten it for your nation.\" So I went back, and He took ten off me. I came back to Moses, and he said the same. So I went back, and He took ten off me. I came back to Moses, and he said the same. So I went back, and He took ten off me. I came back to Moses, and he said the same. So I went back, and I was commanded ten prayers every day. I came back, and he said the same. So I went back, and I was commanded five prayers every day. I came back to Moses, and he said: \"What were you commanded?\" I said: \"I was commanded five prayers every day.\" He said: \"Your nation will not be able to do five prayers every day. I have tested people before you, and I struggled with the Children of Israel with the hardest struggle. So go back to your Lord and ask Him to lighten it for your nation.\" He said: \"I have asked my Lord until I feel shy, but I am content and I submit.\" He said: When I had passed on, a caller called out: \"I have carried out My obligation, and I have lightened it for My servants.\"",
+    "q_ar": "ثُمَّ فُرِضَتْ عَلَىَّ الصَّلَوَاتُ خَمْسِينَ صَلاَةً كُلَّ يَوْمٍ. فَرَجَعْتُ فَمَرَرْتُ عَلَى مُوسَى، فَقَالَ بِمَا أُمِرْتَ قَالَ أُمِرْتُ بِخَمْسِينَ صَلاَةً كُلَّ يَوْمٍ. قَالَ إِنَّ أُمَّتَكَ لاَ تَسْتَطِيعُ خَمْسِينَ صَلاَةً كُلَّ يَوْمٍ، وَإِنِّي وَاللَّهِ قَدْ جَرَّبْتُ النَّاسَ قَبْلَكَ، وَعَالَجْتُ بَنِي إِسْرَائِيلَ أَشَدَّ الْمُعَالَجَةِ، فَارْجِعْ إِلَى رَبِّكَ فَاسْأَلْهُ التَّخْفِيفَ لأُمَّتِكَ. فَرَجَعْتُ، فَوَضَعَ عَنِّي عَشْرًا، فَرَجَعْتُ إِلَى مُوسَى فَقَالَ مِثْلَهُ، فَرَجَعْتُ فَوَضَعَ عَنِّي عَشْرًا، فَرَجَعْتُ إِلَى مُوسَى فَقَالَ مِثْلَهُ، فَرَجَعْتُ فَوَضَعَ عَنِّي عَشْرًا، فَرَجَعْتُ إِلَى مُوسَى فَقَالَ مِثْلَهُ، فَرَجَعْتُ فَأُمِرْتُ بِعَشْرِ صَلَوَاتٍ كُلَّ يَوْمٍ، فَرَجَعْتُ فَقَالَ مِثْلَهُ، فَرَجَعْتُ فَأُمِرْتُ بِخَمْسِ صَلَوَاتٍ كُلَّ يَوْمٍ، فَرَجَعْتُ إِلَى مُوسَى، فَقَالَ بِمَا أُمِرْتَ قُلْتُ أُمِرْتُ بِخَمْسِ صَلَوَاتٍ كُلَّ يَوْمٍ. قَالَ إِنَّ أُمَّتَكَ لاَ تَسْتَطِيعُ خَمْسَ صَلَوَاتٍ كُلَّ يَوْمٍ، وَإِنِّي قَدْ جَرَّبْتُ النَّاسَ قَبْلَكَ، وَعَالَجْتُ بَنِي إِسْرَائِيلَ أَشَدَّ الْمُعَالَجَةِ، فَارْجِعْ إِلَى رَبِّكَ فَاسْأَلْهُ التَّخْفِيفَ لأُمَّتِكَ. قَالَ سَأَلْتُ رَبِّي حَتَّى اسْتَحْيَيْتُ، وَلَكِنْ أَرْضَى وَأُسَلِّمُ ـ قَالَ ـ فَلَمَّا جَاوَزْتُ نَادَى مُنَادٍ أَمْضَيْتُ فَرِيضَتِي وَخَفَّفْتُ عَنْ عِبَادِي"
+   },
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Prayer",
+    "q": "He said: \"They are five, and they are fifty. The word is not changed with Me.\"",
+    "q_ar": "فَقَالَ هِيَ خَمْسٌ وَهْىَ خَمْسُونَ، لاَ يُبَدَّلُ الْقَوْلُ لَدَىَّ"
+   }
+  ],
+  "src": [],
+  "s": [
+   {
+    "d": 6,
+    "on": [
+     "sky",
+     "n50"
+    ],
+    "c": "On the night of the Mi'raj, fifty prayers a day were made obligatory on the Prophet ﷺ",
+    "sub": "Sahih al-Bukhari"
+   },
+   {
+    "d": 7,
+    "on": [
+     "sky",
+     "n50"
+    ],
+    "c": "He passed by Moses (peace be upon him), who said: Your nation cannot manage fifty prayers every day"
+   },
+   {
+    "d": 7,
+    "on": [
+     "sky",
+     "n50"
+    ],
+    "c": "By Allah, I have tested people before you, and dealt with the Children of Israel most strenuously",
+    "sub": "So go back to your Lord and ask Him to lighten it for your nation"
+   },
+   {
+    "d": 4,
+    "on": [
+     "sky",
+     "n40"
+    ],
+    "c": "So he went back, and ten were taken off"
+   },
+   {
+    "d": 3,
+    "on": [
+     "sky",
+     "n30"
+    ],
+    "c": "Then ten more"
+   },
+   {
+    "d": 3,
+    "on": [
+     "sky",
+     "n20"
+    ],
+    "c": "Then ten more"
+   },
+   {
+    "d": 4,
+    "on": [
+     "sky",
+     "n10"
+    ],
+    "c": "Then he was commanded ten prayers a day"
+   },
+   {
+    "d": 6,
+    "on": [
+     "sky",
+     "n5"
+    ],
+    "c": "Then he was commanded five prayers a day",
+    "sub": "He said: I have asked my Lord until I feel shy, but I am content and I submit"
+   },
+   {
+    "d": 7,
+    "on": [
+     "sky",
+     "n5",
+     "glow"
+    ],
+    "c": "Then a caller called out:",
+    "sub": "Sahih al-Bukhari",
+    "big": "I have carried out My obligation and lightened it for My servants"
+   },
+   {
+    "d": 6,
+    "on": [
+     "sky",
+     "n5",
+     "glow"
+    ],
+    "c": "And in another narration in al-Bukhari:",
+    "sub": "The word with Me is not changed",
+    "big": "They are five, and they are fifty"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:286",
+     "q": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا"
+    }
+   ],
+   "say": "خمس صلوات تصليها كل يوم، و«هي خمسون»."
+  }
+ },
+ {
+  "id": "q-diya",
+  "t": "Retaliation, blood-money, or pardon",
+  "k": "Animated scene",
+  "e": "qabl-diya",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Tafsir",
+    "q": "Among the Children of Israel there was legal retribution, and there was no blood money among them. So Allah the Exalted said to this Ummah: {{2:178|prescribed for you is legal retribution for those murdered - the free for the free, the slave for the slave, and the female for the female. But whoever overlooks from his brother anything}}. The pardon is that he accepts blood money for deliberate killing. {{2:178|then there should be a suitable follow-up and payment to him with good conduct}}: he follows up in a suitable way and pays with good conduct. {{2:178|This is an alleviation from your Lord}} and a mercy, compared to what was prescribed for those before you.",
+    "q_ar": "كَانَ فِي بَنِي إِسْرَائِيلَ الْقِصَاصُ، وَلَمْ تَكُنْ فِيهِمُ الدِّيَةُ فَقَالَ اللَّهُ تَعَالَى لِهَذِهِ الأُمَّةِ {كُتِبَ عَلَيْكُمُ الْقِصَاصُ فِي الْقَتْلَى الْحُرُّ بِالْحُرِّ وَالْعَبْدُ بِالْعَبْدِ وَالأُنْثَى بِالأُنْثَى فَمَنْ عُفِيَ لَهُ مِنْ أَخِيهِ شَىْءٌ} فَالْعَفْوُ أَنْ يَقْبَلَ الدِّيَةَ فِي الْعَمْدِ {فَاتِّبَاعٌ بِالْمَعْرُوفِ وَأَدَاءٌ إِلَيْهِ بِإِحْسَانٍ} يَتَّبِعُ بِالْمَعْرُوفِ وَيُؤَدِّي بِإِحْسَانٍ، {ذَلِكَ تَخْفِيفٌ مِنْ رَبِّكُمْ} وَرَحْمَةٌ مِمَّا كُتِبَ عَلَى مَنْ كَانَ قَبْلَكُمْ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:178",
+    "q": "He only laid down for you the taking of blood money for deliberate killing as a lightening from Allah for you and a mercy to you, compared with what was fixed for the nations before you: execution or pardon.",
+    "q_ar": "إِنَّمَا شَرَعَ لَكُمْ أَخْذَ الدِّيَةِ فِي الْعَمْدِ تَخْفِيفًا مِنَ اللَّهِ عَلَيْكُمْ وَرَحْمَةً بِكُمْ، مِمَّا كَانَ مَحْتُومًا عَلَى الْأُمَمِ قَبْلَكُمْ مِنَ الْقَتْلِ أَوِ الْعَفْو"
+   },
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:178",
+    "q": "Allah had mercy on this Ummah and let them have blood money, and it was not lawful for anyone before them.",
+    "q_ar": "رَحِمَ اللَّهُ هَذِهِ الْأُمَّةَ وَأَطْعَمَهُمُ الدِّيَةَ، وَلَمْ تَحِلَّ لِأَحَدٍ قَبْلَهُم"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:178",
+    "q": "A softening and an encouragement to pardon in exchange for blood money, and better than that is to pardon freely.",
+    "q_ar": "ترقيق وحث على العفو إلى الدية، وأحسن من ذلك العفو مجانا"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:178",
+    "q": "And this is commanded in everything that is established as owed by people to a person.",
+    "q_ar": "وهذا مأمور به في كل ما ثبت في ذمم الناس للإنسان"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "Among the Children of Israel there was retaliation for killing, and no blood-money",
+    "sub": "Ibn 'Abbas (may Allah be pleased with him and his father), Sahih al-Bukhari"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "For this nation, the victim's family got a choice: retaliation, or pardon with blood-money",
+    "sub": "Pardon here means accepting blood-money for a deliberate killing, as Ibn 'Abbas explained",
+    "big": "﴿فَمَنْ عُفِيَ لَهُ مِنْ أَخِيهِ شَيْءٌ فَاتِّبَاعٌ بِالْمَعْرُوفِ وَأَدَاءٌ إِلَيْهِ بِإِحْسَانٍ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "And Allah called this an alleviation and a mercy",
+    "sub": "Al-Baqarah 2:178",
+    "big": "﴿ذَٰلِكَ تَخْفِيفٌ مِنْ رَبِّكُمْ وَرَحْمَةٌ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "And better than all of that is pardoning for nothing in return",
+    "sub": "Al-Sa'di"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:178",
+     "q": "ذَٰلِكَ تَخْفِيفٌ مِنْ رَبِّكُمْ وَرَحْمَةٌ"
+    }
+   ],
+   "say": "الدية رحمة أُطعمتها هذه الأمة، ولم تحل لأحد قبلها، كما نقل ابن كثير."
+  }
+ },
+ {
+  "id": "q-tawba",
+  "t": "The door of repentance",
+  "k": "Animated scene",
+  "e": "qabl-tawba",
+  "hd": [],
+  "src": [
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:54",
+    "q": "A reminder of how enormous their crime was; that is: so repent to the One who created you, when you have worshipped another alongside Him.",
+    "q_ar": "تَنْبِيهٌ عَلَى عِظَمِ جُرْمِهِمْ، أَيْ: فَتُوبُوا إِلَى الَّذِي خَلَقَكُمْ وَقَدْ عَبَدْتُمْ معه غيره"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:54",
+    "q": "Then He commanded you to repent, through His prophet Moses, by killing one another; so Allah pardoned you because of that.",
+    "q_ar": "ثم إنه أمركم بالتوبة على لسان نبيه موسى بأن يقتل بعضكم بعضا؛ فعفا الله عنكم بسبب ذلك"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 39:53",
+    "q": "And know that He forgives all sins: shirk, killing, adultery, usury, injustice, and other sins, the major and the minor.",
+    "q_ar": "واعلموا أنه يغفر الذنوب جميعا من الشرك، والقتل، والزنا، والربا، والظلم، وغير ذلك من الذنوب الكبار والصغار"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 4:110",
+    "q": "Then he seeks Allah's forgiveness completely, in a way that entails admitting the sin, regretting it, quitting it, and resolving not to return to it.",
+    "q_ar": "ثم استغفر الله استغفارا تاما يستلزم الإقرار بالذنب والندم عليه والإقلاع والعزم على أن لا يعود"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "When some of the Children of Israel worshipped the calf, Allah made their repentance severe",
+    "sub": "Al-Baqarah 2:54",
+    "big": "﴿فَتُوبُوا إِلَىٰ بَارِئِكُمْ فَاقْتُلُوا أَنْفُسَكُمْ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "They were commanded to kill one another; they obeyed, and Allah pardoned them for it",
+    "sub": "Al-Sa'di"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Our repentance: admitting the sin, regret, stopping, and resolving not to go back",
+    "sub": "Al-Sa'di",
+    "big": "﴿وَمَنْ يَعْمَلْ سُوءًا أَوْ يَظْلِمْ نَفْسَهُ ثُمَّ يَسْتَغْفِرِ اللَّهَ يَجِدِ اللَّهَ غَفُورًا رَحِيمًا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "He forgives all sins, great and small",
+    "sub": "Al-Sa'di",
+    "big": "﴿قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "And beyond forgiveness: whoever repents, believes and does good has his bad deeds replaced with good",
+    "sub": "Al-Furqan 25:70",
+    "big": "﴿فَأُولَٰئِكَ يُبَدِّلُ اللَّهُ سَيِّئَاتِهِمْ حَسَنَاتٍ﴾"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "39:53",
+     "q": "إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا"
+    }
+   ],
+   "say": "باب التوبة مفتوح لك الحين: ندم، واستغفار، وعزم ألا تعود."
+  }
+ },
+ {
+  "id": "q-tayyibat",
+  "t": "Good things",
+  "k": "Animated scene",
+  "e": "qabl-tayyibat",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Sales",
+    "q": "May Allah fight the Jews! When Allah forbade them its fat, they melted it down, then sold it, and ate its price.",
+    "q_ar": "قَاتَلَ اللَّهُ الْيَهُودَ، إِنَّ اللَّهَ لَمَّا حَرَّمَ شُحُومَهَا جَمَلُوهُ ثُمَّ بَاعُوهُ فَأَكَلُوا ثَمَنَهُ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 6:146",
+    "q": "'Ali ibn Abi Talhah said, from Ibn 'Abbas: {{6:146|And to those who are Jews We prohibited every animal of uncloven hoof}}: it is the camel and the ostrich.",
+    "q_ar": "قَالَ عَلِيُّ بْنُ أَبِي طَلْحَةَ، عَنِ ابْنِ عَبَّاسٍ: ﴿وَعَلَى الَّذِينَ هَادُوا حَرَّمْنَا كُلَّ ذِي ظُفُرٍ﴾ وَهُوَ الْبَعِيرُ وَالنَّعَامَة"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 6:146",
+    "q": "And not all of their fat was forbidden; rather, the fat of the tail and the fat covering the stomach.",
+    "q_ar": "وليس المحرم جميع الشحوم منها، بل شحم الألية والثرب"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 4:160",
+    "q": "And this is a prohibition as punishment, because of their wrongdoing and transgression.",
+    "q_ar": "وهذا تحريم عقوبة بسبب ظلمهم واعتدائهم"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 4:160",
+    "q": "As for the prohibitions on this nation, they are to keep them clean of the evil things that harm them in their religion and their worldly life.",
+    "q_ar": "وأما التحريم الذي على هذه الأمة فإنه تحريم تنزيه لهم عن الخبائث التي تضرهم في دينهم ودنياهم"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "Every animal with undivided hoof was forbidden to the Jews, like the camel and the ostrich",
+    "sub": "Ibn 'Abbas, as reported by Ibn Kathir",
+    "big": "﴿وَعَلَى الَّذِينَ هَادُوا حَرَّمْنَا كُلَّ ذِي ظُفُرٍ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "And the fat of cattle and sheep was forbidden to them, except what was exempted",
+    "sub": "Al-An'am 6:146",
+    "big": "﴿وَمِنَ الْبَقَرِ وَالْغَنَمِ حَرَّمْنَا عَلَيْهِمْ شُحُومَهُمَا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "They had been lawful to them, then were forbidden as a punishment for their wrongdoing",
+    "sub": "Al-Sa'di",
+    "big": "﴿فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا حَرَّمْنَا عَلَيْهِمْ طَيِّبَاتٍ أُحِلَّتْ لَهُمْ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "And the Prophet ﷺ came making good things lawful and evil things unlawful",
+    "sub": "Al-A'raf 7:157",
+    "big": "﴿وَيُحِلُّ لَهُمُ الطَّيِّبَاتِ وَيُحَرِّمُ عَلَيْهِمُ الْخَبَائِثَ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "What is forbidden to us is forbidden to protect us from harm in our religion and our world, not as a punishment",
+    "sub": "Al-Sa'di"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "7:157",
+     "q": "وَيُحِلُّ لَهُمُ الطَّيِّبَاتِ وَيُحَرِّمُ عَلَيْهِمُ الْخَبَائِثَ"
+    }
+   ],
+   "say": "كل طيب على سفرتك اليوم حلال لك، فاحمد الله عليه."
+  }
+ },
+ {
+  "id": "q-masjid",
+  "t": "The whole earth a place of prayer",
+  "k": "Animated scene",
+  "e": "qabl-masjid",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Tayammum",
+    "q": "I have been given five things that were not given to anyone before me: I have been helped by terror [cast into my enemies' hearts] at a distance of a month's journey; the earth has been made for me a mosque and a means of purification, so any man of my nation whom the prayer reaches, let him pray; the spoils of war have been made lawful for me, and they were not lawful for anyone before me; I have been given the intercession; and a prophet used to be sent to his own people only, while I have been sent to all people.",
+    "q_ar": "أُعْطِيتُ خَمْسًا لَمْ يُعْطَهُنَّ أَحَدٌ قَبْلِي نُصِرْتُ بِالرُّعْبِ مَسِيرَةَ شَهْرٍ، وَجُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا وَطَهُورًا، فَأَيُّمَا رَجُلٍ مِنْ أُمَّتِي أَدْرَكَتْهُ الصَّلاَةُ فَلْيُصَلِّ، وَأُحِلَّتْ لِيَ الْمَغَانِمُ وَلَمْ تَحِلَّ لأَحَدٍ قَبْلِي، وَأُعْطِيتُ الشَّفَاعَةَ، وَكَانَ النَّبِيُّ يُبْعَثُ إِلَى قَوْمِهِ خَاصَّةً، وَبُعِثْتُ إِلَى النَّاسِ عَامَّةً"
+   }
+  ],
+  "src": [
+   {
+    "n": "Ibn 'Ashur, Al-Tahrir wa al-Tanwir, 4:43",
+    "q": "And tayammum is one of the special features of the Shari'ah of Islam, as in the hadith of Jabir.",
+    "q_ar": "والتَّيَمُّمُ مِن خَصائِصِ شَرِيعَةِ الإسْلامِ كَما في حَدِيثِ جابِر"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 5:6",
+    "q": "That Allah the Exalted, in the rulings He has legislated for us, has not placed on us in that any difficulty, hardship or strain; it is only mercy from Him toward His servants, to purify them and to complete His favor upon them.",
+    "q_ar": "أن الله تعالى -فيما شرعه لنا من الأحكام- لم يجعل علينا في ذلك من حرج ولا مشقة ولا عسر، وإنما هو رحمة منه بعباده ليطهرهم، وليتم نعمته عليهم"
+   },
+   {
+    "n": "Al-Baghawi, Ma'alim al-Tanzil, 7:157",
+    "q": "And that their prayer was not valid except in the churches.",
+    "q_ar": "وَأَنَّ صَلَاتَهُمْ لَا تَجُوزُ إِلَّا فِي الْكَنَائِس"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "The Prophet ﷺ said: I have been given five things no one before me was given",
+    "sub": "Sahih al-Bukhari"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Among these five:",
+    "sub": "Sahih al-Bukhari",
+    "big": "The earth was made a place of prayer and purification for me"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Wherever the prayer time finds you, you pray right there",
+    "sub": "Sahih al-Bukhari",
+    "big": "So whoever of my nation the prayer time finds, let him pray"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "sand"
+    ],
+    "c": "And if you can't find water, you do tayammum with clean earth",
+    "sub": "And tayammum is one of the special features of Islam's law, Ibn 'Ashur",
+    "big": "﴿فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow",
+     "sand"
+    ],
+    "c": "Allah placed no hardship or difficulty on us in this",
+    "sub": "Al-Sa'di",
+    "big": "﴿مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُمْ مِنْ حَرَجٍ﴾"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "5:6",
+     "q": "مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُمْ مِنْ حَرَجٍ وَلَٰكِنْ يُرِيدُ لِيُطَهِّرَكُمْ"
+    }
+   ],
+   "say": "الأرض اللي تمشي عليها اليوم، كلها تصلح لسجدتك."
+  }
+ },
+ {
+  "id": "q-ghanaim",
+  "t": "The spoils",
+  "k": "Animated scene",
+  "e": "qabl-ghanaim",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of the Obligatory Fifth (Khumus)",
+    "q": "One of the prophets went out on a military campaign and said to his people: \"No man should follow me who has married a woman and wants to consummate the marriage with her and has not yet done so; nor anyone who has built houses and has not raised their roofs; nor anyone who has bought sheep or pregnant she-camels and is waiting for them to give birth.\" So he went out on the campaign and drew near the town at the time of the 'Asr prayer or close to it, and he said to the sun: \"You are under command and I am under command. O Allah, hold it back for us.\" So it was held back until Allah gave him victory. Then he gathered the spoils, and it, meaning the fire, came to eat them, but it did not consume them. He said: \"Among you there is theft from the spoils, so let one man from each tribe pledge allegiance to me.\" A man's hand stuck to his hand, so he said: \"The theft is among you; so let your tribe pledge allegiance to me.\" The hands of two or three men stuck to his hand, and he said: \"The theft is among you.\" So they brought a head like the head of a cow, made of gold, and put it down. Then the fire came and ate it. Then Allah made the spoils lawful for us: He saw our weakness and our inability, so He made them lawful for us.",
+    "q_ar": "غَزَا نَبِيٌّ مِنَ الأَنْبِيَاءِ فَقَالَ لِقَوْمِهِ لاَ يَتْبَعْنِي رَجُلٌ مَلَكَ بُضْعَ امْرَأَةٍ وَهْوَ يُرِيدُ أَنْ يَبْنِيَ بِهَا وَلَمَّا يَبْنِ بِهَا، وَلاَ أَحَدٌ بَنَى بُيُوتًا وَلَمْ يَرْفَعْ سُقُوفَهَا، وَلاَ أَحَدٌ اشْتَرَى غَنَمًا أَوْ خَلِفَاتٍ وَهْوَ يَنْتَظِرُ وِلاَدَهَا. فَغَزَا فَدَنَا مِنَ الْقَرْيَةِ صَلاَةَ الْعَصْرِ أَوْ قَرِيبًا مِنْ ذَلِكَ فَقَالَ لِلشَّمْسِ إِنَّكِ مَأْمُورَةٌ وَأَنَا مَأْمُورٌ، اللَّهُمَّ احْبِسْهَا عَلَيْنَا. فَحُبِسَتْ، حَتَّى فَتَحَ اللَّهُ عَلَيْهِ، فَجَمَعَ الْغَنَائِمَ، فَجَاءَتْ ـ يَعْنِي النَّارَ ـ لِتَأْكُلَهَا، فَلَمْ تَطْعَمْهَا، فَقَالَ إِنَّ فِيكُمْ غُلُولاً، فَلْيُبَايِعْنِي مِنْ كُلِّ قَبِيلَةٍ رَجُلٌ. فَلَزِقَتْ يَدُ رَجُلٍ بِيَدِهِ فَقَالَ فِيكُمُ الْغُلُولُ. فَلْتُبَايِعْنِي قَبِيلَتُكَ، فَلَزِقَتْ يَدُ رَجُلَيْنِ أَوْ ثَلاَثَةٍ بِيَدِهِ فَقَالَ فِيكُمُ الْغُلُولُ، فَجَاءُوا بِرَأْسٍ مِثْلِ رَأْسِ بَقَرَةٍ مِنَ الذَّهَبِ فَوَضَعُوهَا، فَجَاءَتِ النَّارُ فَأَكَلَتْهَا، ثُمَّ أَحَلَّ اللَّهُ لَنَا الْغَنَائِمَ، رَأَى ضَعْفَنَا وَعَجْزَنَا فَأَحَلَّهَا لَنَا"
+   },
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Tayammum",
+    "q": "I have been given five things that were not given to anyone before me: I have been helped by terror [cast into my enemies' hearts] at a distance of a month's journey; the earth has been made for me a mosque and a means of purification, so any man of my nation whom the prayer reaches, let him pray; the spoils of war have been made lawful for me, and they were not lawful for anyone before me; I have been given the intercession; and a prophet used to be sent to his own people only, while I have been sent to all people.",
+    "q_ar": "أُعْطِيتُ خَمْسًا لَمْ يُعْطَهُنَّ أَحَدٌ قَبْلِي نُصِرْتُ بِالرُّعْبِ مَسِيرَةَ شَهْرٍ، وَجُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا وَطَهُورًا، فَأَيُّمَا رَجُلٍ مِنْ أُمَّتِي أَدْرَكَتْهُ الصَّلاَةُ فَلْيُصَلِّ، وَأُحِلَّتْ لِيَ الْمَغَانِمُ وَلَمْ تَحِلَّ لأَحَدٍ قَبْلِي، وَأُعْطِيتُ الشَّفَاعَةَ، وَكَانَ النَّبِيُّ يُبْعَثُ إِلَى قَوْمِهِ خَاصَّةً، وَبُعِثْتُ إِلَى النَّاسِ عَامَّةً"
+   }
+  ],
+  "src": [
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 8:69",
+    "q": "And this is part of His gentleness, the Exalted, toward this nation: that He made the spoils lawful for it and did not make them lawful for any nation before it.",
+    "q_ar": "وهذا من لطفه تعالى بهذه الأمة، أن أحل لها الغنائم ولم يحلها لأمة قبلها"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "The Prophet ﷺ tells of a prophet before him who went out to fight, and gathered the spoils",
+    "sub": "Sahih al-Bukhari"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "fire"
+    ],
+    "c": "Spoils were not lawful for those before us: fire would come and consume them",
+    "sub": "Sahih al-Bukhari"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Then the Prophet ﷺ said:",
+    "sub": "Sahih al-Bukhari",
+    "big": "Then Allah made the spoils lawful for us; He saw our weakness and inability, so He made them lawful for us"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "And Allah said it plainly to this nation",
+    "sub": "Al-Anfal 8:69",
+    "big": "﴿فَكُلُوا مِمَّا غَنِمْتُمْ حَلَالًا طَيِّبًا وَاتَّقُوا اللَّهَ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "Out of Allah's kindness to this nation, He made the spoils lawful for it, and for no nation before it",
+    "sub": "Al-Sa'di"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "8:69",
+     "q": "فَكُلُوا مِمَّا غَنِمْتُمْ حَلَالًا طَيِّبًا وَاتَّقُوا اللَّهَ"
+    }
+   ],
+   "say": "الله رأى ضعفنا فرحمنا، فلا تستحِ تعرض ضعفك عليه."
+  }
+ },
+ {
+  "id": "q-najasa",
+  "t": "The garment and the water",
+  "k": "Animated scene",
+  "e": "qabl-najasa",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Ablution",
+    "q": "Abu Musa al-Ash'ari used to be very strict about urine, and he would say: \"When urine got on the garment of one of the Children of Israel, he would cut it out.\" Hudhayfah said: \"I wish he would hold back. The Messenger of Allah ﷺ came to the rubbish heap of some people and urinated standing.\"",
+    "q_ar": "كَانَ أَبُو مُوسَى الأَشْعَرِيُّ يُشَدِّدُ فِي الْبَوْلِ وَيَقُولُ إِنَّ بَنِي إِسْرَائِيلَ كَانَ إِذَا أَصَابَ ثَوْبَ أَحَدِهِمْ قَرَضَهُ. فَقَالَ حُذَيْفَةُ لَيْتَهُ أَمْسَكَ، أَتَى رَسُولُ اللَّهِ صلى الله عليه وسلم سُبَاطَةَ قَوْمٍ فَبَالَ قَائِمًا"
+   },
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Ablution",
+    "q": "A woman came to the Prophet ﷺ and said: \"Tell me, if one of us menstruates on her garment, what should she do?\" He said: \"She should scrape it, then rub it with water, sprinkle it, and pray in it.\"",
+    "q_ar": "جَاءَتِ امْرَأَةٌ النَّبِيَّ صلى الله عليه وسلم فَقَالَتْ أَرَأَيْتَ إِحْدَانَا تَحِيضُ فِي الثَّوْبِ كَيْفَ تَصْنَعُ قَالَ \" تَحُتُّهُ، ثُمَّ تَقْرُصُهُ بِالْمَاءِ، وَتَنْضَحُهُ وَتُصَلِّي فِيهِ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Al-Tafsir al-Muyassar, 7:157",
+    "q": "And the hard things they had been charged with are removed from them, such as cutting the spot of impurity out of the garment.",
+    "q_ar": "ويذهب عنهم ما كُلِّفوه من الأمور الشاقة كقطع موضع النجاسة من الثوب"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:285",
+    "q": "And that Allah made His law extremely easy for them, and did not load them with the hardships, burdens and shackles that He loaded onto those before them.",
+    "q_ar": "وأن الله سهل عليهم شرعه غاية التسهيل، ولم يحملهم من المشاق والآصار والأغلال، ما حمله على من قبلهم"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "Abu Musa al-Ash'ari (may Allah be pleased with him) was strict about urine, and would say:",
+    "sub": "Abu Musa's own words, Sahih al-Bukhari",
+    "big": "Among the Children of Israel, if urine touched one of their garments, he would cut it away"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "cut"
+    ],
+    "c": "Scholars of tafsir name among the burdens: cutting away the impure spot from the garment",
+    "sub": "Al-Tafsir al-Muyassar, Al-A'raf 7:157"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "A woman asked the Prophet ﷺ about menstrual blood on a garment, and he said:",
+    "sub": "Sahih al-Bukhari",
+    "big": "She scrapes it, then rubs it with water, sprinkles it, and prays in it"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "Purity stays, and the hardship is lifted",
+    "sub": "Al-Ma'idah 5:6",
+    "big": "﴿مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُمْ مِنْ حَرَجٍ وَلَٰكِنْ يُرِيدُ لِيُطَهِّرَكُمْ﴾"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "7:157",
+     "q": "وَيَضَعُ عَنْهُمْ إِصْرَهُمْ وَالْأَغْلَالَ الَّتِي كَانَتْ عَلَيْهِمْ"
+    }
+   ],
+   "say": "شوية ماء، وثوبك يرجع طاهر تصلي فيه."
+  }
+ },
+ {
+  "id": "q-haid",
+  "t": "One table",
+  "k": "Animated scene",
+  "e": "qabl-haid",
+  "hd": [
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Menstruation",
+    "q": "That the Jews, when a woman among them menstruated, would not eat with her nor be with them in the houses. So the Companions of the Prophet ﷺ asked the Prophet ﷺ, and Allah the Exalted revealed {{2:222|And they ask you about menstruation. Say, \"It is harm, so keep away from wives during menstruation}} to the end of the ayah. Then the Messenger of Allah ﷺ said: \"Do everything except intercourse.\"",
+    "q_ar": "أَنَّ الْيَهُودَ، كَانُوا إِذَا حَاضَتِ الْمَرْأَةُ فِيهِمْ لَمْ يُؤَاكِلُوهَا وَلَمْ يُجَامِعُوهُنَّ فِي الْبُيُوتِ فَسَأَلَ أَصْحَابُ النَّبِيِّ صلى الله عليه وسلم النَّبِيَّ صلى الله عليه وسلم فَأَنْزَلَ اللَّهُ تَعَالَى { وَيَسْأَلُونَكَ عَنِ الْمَحِيضِ قُلْ هُوَ أَذًى فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ} إِلَى آخِرِ الآيَةِ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" اصْنَعُوا كُلَّ شَىْءٍ إِلاَّ النِّكَاحَ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:222",
+    "q": "Or is she to be avoided completely, as the Jews do?",
+    "q_ar": "أم تجتنب مطلقا كما يفعله اليهود؟"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:222",
+    "q": "So it is wisdom that Allah the Exalted keeps His servants away from the harm alone.",
+    "q_ar": "فمن الحكمة أن يمنع الله تعالى عباده عن الأذى وحده"
+   },
+   {
+    "n": "Ibn 'Ashur, Al-Tahrir wa al-Tanwir, 2:222",
+    "q": "That the people of Yathrib had mixed with the Jews and followed their ways in many things.",
+    "q_ar": "أنَّ أهْلَ يَثْرِبَ قَدِ امْتَزَجُوا بِاليَهُودِ واسْتَنُّوا بِسُنَّتِهِمْ في كَثِيرٍ مِنَ الأشْياء"
+   },
+   {
+    "n": "Ibn 'Ashur, Al-Tahrir wa al-Tanwir, 2:222",
+    "q": "And the Jews used to keep away from the menstruating woman as far as possible, by the ruling of the Torah.",
+    "q_ar": "وكانَ اليَهُودُ يَتَباعَدُونَ عَنِ الحائِضِ أشَدَّ التَّباعُدِ بِحُكْمِ التَّوْراة"
+   },
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:222",
+    "q": "That reached the Jews, and they said: \"This man does not want to leave anything of our affairs without going against us in it!\"",
+    "q_ar": "فَبَلَغَ ذَلِكَ الْيَهُودَ، فَقَالُوا: مَا يُرِيدُ هَذَا الرَّجُلُ أَنْ يَدع مِنْ أَمْرِنَا شَيْئًا إِلَّا خَالَفَنَا فِيهِ!"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "The Jews of Madinah, when a woman menstruated, would not eat with her or live with her in the house",
+    "sub": "Anas (may Allah be pleased with him), Sahih Muslim"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "The Companions asked the Prophet ﷺ, and this was revealed:",
+    "sub": "Al-Baqarah 2:222",
+    "big": "﴿وَيَسْأَلُونَكَ عَنِ الْمَحِيضِ قُلْ هُوَ أَذًى فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Then the Prophet ﷺ said:",
+    "sub": "Sahih Muslim",
+    "big": "Do everything except intercourse"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "She stays in her home and at her family's table; keeping away is from intercourse alone",
+    "sub": "Allah kept His servants only from the harm itself, Al-Sa'di"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "When the Jews heard of it they said: This man wants to leave nothing of ours without opposing it",
+    "sub": "Ibn Kathir"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:286",
+     "q": "رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا"
+    }
+   ],
+   "say": "الرحمة وصلت حتى لسفرة البيت."
+  }
+ },
+ {
+  "id": "q-nafs",
+  "t": "What crosses the mind",
+  "k": "Animated scene",
+  "e": "qabl-nafs",
+  "hd": [
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Faith",
+    "q": "When there was revealed to the Messenger of Allah ﷺ: {{2:284|To Allah belongs whatever is in the heavens and whatever is in the earth. Whether you show what is within yourselves or conceal it, Allah will bring you to account for it. Then He will forgive whom He wills and punish whom He wills, and Allah is over all things competent}}, he said: that weighed heavily on the Companions of the Messenger of Allah ﷺ. So they came to the Messenger of Allah ﷺ, then knelt down on their knees and said: \"O Messenger of Allah, we have been charged with deeds that we are able to bear: prayer, fasting, jihad and charity. But this ayah has been revealed to you, and we are not able to bear it.\" The Messenger of Allah ﷺ said: \"Do you want to say as the people of the two Books before you said, 'We hear and we disobey'? Rather, say: 'We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.'\" They said: \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\" When the people recited it and their tongues submitted to it, Allah revealed right after it: {{2:285|The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination}}. When they did that, Allah the Exalted abrogated it.",
+    "q_ar": "لَمَّا نَزَلَتْ عَلَى رَسُولِ اللَّهِ صلى الله عليه وسلم { لِلَّهِ مَا فِي السَّمَوَاتِ وَمَا فِي الأَرْضِ وَإِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ فَيَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ وَاللَّهُ عَلَى كُلِّ شَىْءٍ قَدِيرٌ} قَالَ فَاشْتَدَّ ذَلِكَ عَلَى أَصْحَابِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَأَتَوْا رَسُولَ اللَّهِ صلى الله عليه وسلم ثُمَّ بَرَكُوا عَلَى الرُّكَبِ فَقَالُوا أَىْ رَسُولَ اللَّهِ كُلِّفْنَا مِنَ الأَعْمَالِ مَا نُطِيقُ الصَّلاَةُ وَالصِّيَامُ وَالْجِهَادُ وَالصَّدَقَةُ وَقَدْ أُنْزِلَتْ عَلَيْكَ هَذِهِ الآيَةُ وَلاَ نُطِيقُهَا . قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم \" أَتُرِيدُونَ أَنْ تَقُولُوا كَمَا قَالَ أَهْلُ الْكِتَابَيْنِ مِنْ قَبْلِكُمْ سَمِعْنَا وَعَصَيْنَا بَلْ قُولُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ \" . قَالُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ . فَلَمَّا اقْتَرَأَهَا الْقَوْمُ ذَلَّتْ بِهَا أَلْسِنَتُهُمْ فَأَنْزَلَ اللَّهُ فِي إِثْرِهَا { آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ كُلٌّ آمَنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ وَقَالُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ} فَلَمَّا فَعَلُوا ذَلِكَ نَسَخَهَا اللَّهُ تَعَالَى"
+   },
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Divorce",
+    "q": "Allah has overlooked for my Ummah what their souls tell them, as long as they do not act on it or speak of it.",
+    "q_ar": "إِنَّ اللَّهَ تَجَاوَزَ عَنْ أُمَّتِي مَا حَدَّثَتْ بِهِ أَنْفُسَهَا، مَا لَمْ تَعْمَلْ أَوْ تَتَكَلَّمْ"
+   },
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Faith",
+    "q": "And Allah, Mighty and Majestic, revealed: {{2:286|Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred}}. He said: \"Yes.\" {{2:286|Our Lord, and lay not upon us a burden like that which You laid upon those before us}}. He said: \"Yes.\" {{2:286|Our Lord, and burden us not with that which we have no ability to bear}}. He said: \"Yes.\" {{2:286|And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people}}. He said: \"Yes.\"",
+    "q_ar": "فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ { لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا} قَالَ نَعَمْ { رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا} قَالَ نَعَمْ { رَبَّنَا وَلاَ تُحَمِّلْنَا مَا لاَ طَاقَةَ لَنَا بِهِ} قَالَ نَعَمْ { وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلاَنَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ} قَالَ نَعَمْ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:285",
+    "q": "As for what cannot be pushed away of the whispering of the self and its inner talk, a person is not held responsible for it, and hating the evil whispering is part of faith.",
+    "q_ar": "فَأَمَّا مَا لَا يُمْكِنُ دَفْعُهُ مِنْ وَسْوَسَةِ النَّفْسِ وَحَدِيثِهَا، فَهَذَا لَا يُكَلِّفُ بِهِ الْإِنْسَانَ، وَكَرَاهِيَةُ الْوَسْوَسَةِ السَّيِّئَةِ مِنَ الْإِيمَانِ."
+   },
+   {
+    "n": "Ibn 'Uthaymin, Tafsir al-Qur'an, 2:284",
+    "q": "And a person came to be held accountable for nothing in himself except what he leaned toward and settled on.",
+    "q_ar": "وصار الإنسان لا يؤاخذ على ما في نفسه إلا على ما ركن إليه واطمأن به"
+   },
+   {
+    "n": "Ibn 'Ashur, Al-Tahrir wa al-Tanwir, 2:284",
+    "q": "And whoever of the early Muslims called that abrogation was following a usage that came before the terms of legal theory were pinned down, so he applied the word abrogation to the meaning of explanation.",
+    "q_ar": "وإنَّ مَن سَمّى ذَلِكَ نَسْخًا مِنَ السَّلَفِ فَإنَّما جَرى عَلى تَسْمِيَةٍ سَبَقَتْ ضَبْطَ المُصْطَلَحاتِ الأُصُولِيَّةِ، فَأطْلَقَ النَّسْخَ عَلى مَعْنى البَيان"
+   },
+   {
+    "n": "Al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an, 2:284",
+    "q": "And passing thoughts, and pushing them away, are not within one's capacity; rather, they are something that overcomes a person and are not something earned. So this explanation brought them relief and lifted their distress.",
+    "q_ar": "وَالْخَوَاطِرُ لَيْسَتْ هِيَ وَلَا دَفْعُهَا فِي الْوُسْعِ، بَلْ هِيَ أَمْرٌ غَالِبٌ وَلَيْسَتْ مِمَّا يُكْتَسَبُ، فَكَانَ فِي هَذَا الْبَيَانِ فَرَجُهُمْ وَكَشْفُ كُرَبِهِم"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "When this ayah was revealed, it weighed heavily on the Companions",
+    "sub": "Sahih Muslim",
+    "big": "﴿وَإِنْ تُبْدُوا مَا فِي أَنْفُسِكُمْ أَوْ تُخْفُوهُ يُحَاسِبْكُمْ بِهِ اللَّهُ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "heavy"
+    ],
+    "c": "They knelt down and said: O Messenger of Allah, this ayah has been revealed to you, and we cannot bear it",
+    "sub": "Sahih Muslim"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "When they said \"We hear and we obey\", the relief was revealed",
+    "sub": "Sahih Muslim",
+    "big": "﴿لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "And the Prophet ﷺ said:",
+    "sub": "Sahih al-Bukhari",
+    "big": "Allah has overlooked for my nation what their souls whisper, as long as they do not act on it or speak of it"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "Passing thoughts are not within our capacity, and in this explanation was their relief",
+    "sub": "Al-Qurtubi"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:286",
+     "q": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا"
+    }
+   ],
+   "say": "الخاطر اللي يمر ويضايقك، ما تُحاسب عليه ما دمت ما عملت به ولا تكلمت."
+  }
+ },
+ {
+  "id": "q-nisyan",
+  "t": "If we forget or err",
+  "k": "Animated scene",
+  "e": "qabl-nisyan",
+  "hd": [
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Faith",
+    "q": "He said: So Allah put faith into their hearts, and Allah the Exalted revealed: {{2:286|Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred}}. He said: \"I have done so.\" {{2:286|Our Lord, and lay not upon us a burden like that which You laid upon those before us}}. He said: \"I have done so.\" {{2:286|and forgive us; and have mercy upon us. You are our protector}}. He said: \"I have done so.\"",
+    "q_ar": "قَالَ فَأَلْقَى اللَّهُ الإِيمَانَ فِي قُلُوبِهِمْ فَأَنْزَلَ اللَّهُ تَعَالَى { لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا} قَالَ قَدْ فَعَلْتُ { رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا} - قَالَ قَدْ فَعَلْتُ { وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلاَنَا} قَالَ قَدْ فَعَلْتُ ."
+   },
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of Faith",
+    "q": "And Allah, Mighty and Majestic, revealed: {{2:286|Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred}}. He said: \"Yes.\" {{2:286|Our Lord, and lay not upon us a burden like that which You laid upon those before us}}. He said: \"Yes.\" {{2:286|Our Lord, and burden us not with that which we have no ability to bear}}. He said: \"Yes.\" {{2:286|And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people}}. He said: \"Yes.\"",
+    "q_ar": "فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ { لاَ يُكَلِّفُ اللَّهُ نَفْسًا إِلاَّ وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ رَبَّنَا لاَ تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا} قَالَ نَعَمْ { رَبَّنَا وَلاَ تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا} قَالَ نَعَمْ { رَبَّنَا وَلاَ تُحَمِّلْنَا مَا لاَ طَاقَةَ لَنَا بِهِ} قَالَ نَعَمْ { وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلاَنَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ} قَالَ نَعَمْ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:285",
+    "q": "That is: if we leave an obligation by way of forgetting, or do something forbidden in the same way.",
+    "q_ar": "أَيْ: إِنْ تَرَكْنَا فَرْضًا عَلَى جِهَةِ النِّسْيَانِ، أَوْ فَعَلْنَا حَرَامًا كَذَلِك"
+   },
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 33:5",
+    "q": "For Allah has removed the blame for error and lifted its sin.",
+    "q_ar": "فَإِنَّ اللَّهَ قَدْ وَضَعَ الْحَرَجَ فِي الْخَطَأِ وَرَفَعَ إِثْمَه"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:285",
+    "q": "And from here is taken the principle of ease and of removing hardship in all matters of religion, and the principle of pardon for forgetting and error.",
+    "q_ar": "ويؤخذ من هنا قاعدة التيسير ونفي الحرج في أمور الدين كلها، وقاعدة العفو عن النسيان والخطأ"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:285",
+    "q": "As for the obligation to compensate for what is damaged by mistake or forgetting, in lives and property, it follows from damaging without right.",
+    "q_ar": "وأما وجوب ضمان المتلفات خطأ أو نسيانا في النفوس والأموال، فإنه مرتب على الإتلاف بغير حق"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "People forget and make mistakes, and fear being taken to task for what they never meant"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "So Allah taught the believers this prayer",
+    "sub": "Al-Baqarah 2:286",
+    "big": "﴿رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Then Allah said:",
+    "sub": "Ibn 'Abbas (may Allah be pleased with him and his father), Sahih Muslim",
+    "big": "I have done so"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Allah lifted the sin from the one who errs; the reckoning is for what the heart intended",
+    "sub": "Ibn Kathir",
+    "big": "﴿وَلَيْسَ عَلَيْكُمْ جُنَاحٌ فِيمَا أَخْطَأْتُمْ بِهِ وَلَٰكِنْ مَا تَعَمَّدَتْ قُلُوبُكُمْ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "But what you destroy by mistake, of a life or property, you still make good, since it is its owner's right",
+    "sub": "Al-Sa'di"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:286",
+     "q": "رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا"
+    }
+   ],
+   "say": "إذا نسيت أو غلطت بلا قصد، فالجواب سبق: قد فعلتُ."
+  }
+ },
+ {
+  "id": "q-baqara",
+  "t": "A cow, any cow",
+  "k": "Animated scene",
+  "e": "qabl-baqara",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Holding Fast to the Qur'an and the Sunnah",
+    "q": "The Muslim who commits the greatest crime among the Muslims is the one who asks about something that was not forbidden, and it is then forbidden because of his asking.",
+    "q_ar": "إِنَّ أَعْظَمَ الْمُسْلِمِينَ جُرْمًا مَنْ سَأَلَ عَنْ شَىْءٍ لَمْ يُحَرَّمْ، فَحُرِّمَ مِنْ أَجْلِ مَسْأَلَتِهِ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:68",
+    "q": "Had they taken the most ordinary cow, it would have sufficed them; but they were strict, so Allah was strict with them.",
+    "q_ar": "لَوْ أَخَذُوا أَدْنَى بَقَرَةٍ اكْتَفَوْا بِهَا، وَلَكِنَّهُمْ شَدَّدُوا فَشَدَّدَ اللَّهُ عَلَيْهِم"
+   },
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 2:68",
+    "q": "And that is why, when they narrowed things for themselves, things were narrowed for them.",
+    "q_ar": "وَلِهَذَا لَمَّا ضَيَّقُوا عَلَى أَنْفُسِهِمْ ضُيِّقَ عَلَيْهِم"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:68",
+    "q": "And leave off strictness and being difficult.",
+    "q_ar": "واتركوا التشديد والتعنت"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:71",
+    "q": "So had they taken, that is, any cow, the purpose would have been achieved.",
+    "q_ar": "فلو أنهم اعترضوا أي: بقرة لحصل المقصود"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 5:101",
+    "q": "And like the question that leads to strict rulings in the law which might put the nation in hardship.",
+    "q_ar": "وكالسؤال الذي يترتب عليه تشديدات في الشرع ربما أحرجت الأمة"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 5:101",
+    "q": "So everything Allah was silent about is among what He has permitted and pardoned.",
+    "q_ar": "فكل ما سكت الله عنه فهو مما أباحه وعفا عنه"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 5:101",
+    "q": "As for the question that does not lead to any of that, it is commanded.",
+    "q_ar": "وأما السؤال الذي لا يترتب عليه شيء من ذلك فهذا مأمور به"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "A simple command: slaughter a cow",
+    "sub": "Had they taken any cow, the purpose would have been met, Al-Sa'di",
+    "big": "﴿إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تَذْبَحُوا بَقَرَةً﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "ask"
+    ],
+    "c": "They asked: What is it? What is its colour? What is it? And every answer narrowed it further",
+    "sub": "Al-Baqarah 2:68",
+    "big": "﴿لَا فَارِضٌ وَلَا بِكْرٌ عَوَانٌ بَيْنَ ذَٰلِكَ فَافْعَلُوا مَا تُؤْمَرُونَ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "ask"
+    ],
+    "c": "They were hard on themselves, so Allah was hard on them",
+    "sub": "Ibn Kathir",
+    "big": "﴿فَذَبَحُوهَا وَمَا كَادُوا يَفْعَلُونَ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "This nation was told not to ask questions that bring on strictness",
+    "sub": "Al-Ma'idah 5:101",
+    "big": "﴿لَا تَسْأَلُوا عَنْ أَشْيَاءَ إِنْ تُبْدَ لَكُمْ تَسُؤْكُمْ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "And the Prophet ﷺ said:",
+    "sub": "Sahih al-Bukhari",
+    "big": "The greatest wrongdoer among the Muslims is one who asked about something not forbidden, and it was forbidden because of his asking"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "Whatever Allah left unmentioned is something He allowed and pardoned",
+    "sub": "Al-Sa'di",
+    "big": "﴿عَفَا اللَّهُ عَنْهَا﴾"
+   },
+   {
+    "d": 6,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "But a question that brings no strictness and benefits you in your religion is commanded",
+    "sub": "Al-Sa'di"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "5:101",
+     "q": "عَفَا اللَّهُ عَنْهَا"
+    }
+   ],
+   "say": "اللي سكت عنه الشرع سعة لك، لا تضيّقها على نفسك."
+  }
+ },
+ {
+  "id": "q-rahbaniyya",
+  "t": "I fast and I break my fast",
+  "k": "Animated scene",
+  "e": "qabl-rahbaniyya",
+  "hd": [
+   {
+    "n": "Sahih al-Bukhari",
+    "k": "Book of Marriage",
+    "q": "A group of three men came to the houses of the wives of the Prophet ﷺ, asking about the worship of the Prophet ﷺ. When they were told, it was as if they thought it little, and they said: \"Where are we compared to the Prophet ﷺ? He has been forgiven his past and future sins.\" One of them said: \"As for me, I will pray all night, forever.\" Another said: \"I will fast every day and not break my fast.\" Another said: \"I will stay away from women and never marry.\" Then the Messenger of Allah ﷺ came and said: \"Are you the ones who said such-and-such? By Allah, I am the one among you who fears Allah most and is most mindful of Him, yet I fast and I break my fast, I pray and I sleep, and I marry women. So whoever turns away from my Sunnah is not of me.\"",
+    "q_ar": "جَاءَ ثَلاَثَةُ رَهْطٍ إِلَى بُيُوتِ أَزْوَاجِ النَّبِيِّ صلى الله عليه وسلم يَسْأَلُونَ عَنْ عِبَادَةِ النَّبِيِّ صلى الله عليه وسلم فَلَمَّا أُخْبِرُوا كَأَنَّهُمْ تَقَالُّوهَا فَقَالُوا وَأَيْنَ نَحْنُ مِنَ النَّبِيِّ صلى الله عليه وسلم قَدْ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ وَمَا تَأَخَّرَ. قَالَ أَحَدُهُمْ أَمَّا أَنَا فَإِنِّي أُصَلِّي اللَّيْلَ أَبَدًا. وَقَالَ آخَرُ أَنَا أَصُومُ الدَّهْرَ وَلاَ أُفْطِرُ. وَقَالَ آخَرُ أَنَا أَعْتَزِلُ النِّسَاءَ فَلاَ أَتَزَوَّجُ أَبَدًا. فَجَاءَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَ \" أَنْتُمُ الَّذِينَ قُلْتُمْ كَذَا وَكَذَا أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي"
+   }
+  ],
+  "src": [
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 57:27",
+    "q": "So they invented a worship of their own, imposed it on themselves, and bound themselves to obligations that Allah had not prescribed for them or made obligatory.",
+    "q_ar": "فهم ابتدعوا من عند أنفسهم عبادة، ووظفوها على أنفسهم، والتزموا لوازم ما كتبها الله عليهم ولا فرضها"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 57:27",
+    "q": "What they aimed at by that was the pleasure of Allah the Exalted.",
+    "q_ar": "قصدهم بذلك رضا الله تعالى"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 57:27",
+    "q": "So they fell short in two ways: in their inventing it, and in their not carrying out what they had made obligatory on themselves.",
+    "q_ar": "فقصروا من وجهين: من جهة ابتداعهم، ومن جهة عدم قيامهم بما فرضوه على أنفسهم"
+   },
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 57:27",
+    "q": "That is: We did not legislate it for them; rather, they took it on themselves of their own accord.",
+    "q_ar": "أَيْ: مَا شَرَعْنَاهَا لَهُمْ، وَإِنَّمَا هُمُ الْتَزَمُوهَا مِنْ تِلْقَاءِ أَنْفُسِهِمْ."
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "Some followers of Jesus (peace be upon him) invented a hard worship that Allah never prescribed for them",
+    "sub": "Al-Hadid 57:27",
+    "big": "﴿وَرَهْبَانِيَّةً ابْتَدَعُوهَا مَا كَتَبْنَاهَا عَلَيْهِمْ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "They bound themselves to it seeking Allah's pleasure, then did not keep it up",
+    "sub": "They fell short twice: inventing it, and not keeping it up, Al-Sa'di",
+    "big": "﴿فَمَا رَعَوْهَا حَقَّ رِعَايَتِهَا﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "Three men came: one said I will pray all night forever, one I will fast every day, one I will never marry",
+    "sub": "Sahih al-Bukhari"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "The Prophet ﷺ told them:",
+    "sub": "Sahih al-Bukhari",
+    "big": "But I fast and I break my fast, I pray and I sleep, and I marry women"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "Whoever turns away from my Sunnah is not of me",
+    "sub": "Sahih al-Bukhari"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "2:286",
+     "q": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا"
+    }
+   ],
+   "say": "خذ العبادة على هدي النبي صلى الله عليه وسلم: صيام وفطر، وقيام ونوم."
+  }
+ },
+ {
+  "id": "q-rukhas",
+  "t": "The road got shorter",
+  "k": "Animated scene",
+  "e": "qabl-rukhas",
+  "hd": [
+   {
+    "n": "Sahih Muslim",
+    "k": "Book of the Prayer of Travelers and Its Shortening",
+    "q": "I wondered about what you are wondering about, so I asked the Messenger of Allah ﷺ about that, and he said: \"It is a charity Allah has given you, so accept His charity.\"",
+    "q_ar": "عَجِبْتُ مِمَّا عَجِبْتَ مِنْهُ فَسَأَلْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنْ ذَلِكَ . فَقَالَ \" صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ فَاقْبَلُوا صَدَقَتَهُ"
+   }
+  ],
+  "src": [
+   {
+    "n": "Ibn Kathir, Tafsir al-Qur'an al-'Azim, 4:101",
+    "q": "'Umar said to me: I wondered about what you are wondering about, so I asked the Messenger of Allah ﷺ about that.",
+    "q_ar": "فَقَالَ لِي عُمَرُ: عجبتُ مِمَّا عجبتَ مِنْهُ، فسألتُ رَسُولَ اللَّهِ ﷺ عَنْ ذَلِك"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 4:101",
+    "q": "Because it had become settled among the Muslims that the prayer is obligatory in this complete form.",
+    "q_ar": "لأن الصلاة قد تقرر عند المسلمين وجوبها على هذه الصفة التامة"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 4:101",
+    "q": "For the concession is an ease from Allah for His servants: when they travel, they shorten the prayer and break their fast.",
+    "q_ar": "فإن الرخصة سهولة من الله لعباده إذا سافروا أن يقصروا ويفطروا"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:185",
+    "q": "And that is why everything Allah has commanded His servants is extremely easy in its origin.",
+    "q_ar": "ولهذا كان جميع ما أمر الله به عباده في غاية السهولة في أصله"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 2:185",
+    "q": "Either by dropping it, or by lightening it with all kinds of lightening.",
+    "q_ar": "إما بإسقاطه, أو تخفيفه بأنواع التخفيفات"
+   },
+   {
+    "n": "Al-Sa'di, Taysir al-Karim al-Rahman, 22:78",
+    "q": "So first, He did not command or oblige anything except what is easy on the souls, not weighing them down or burdening them.",
+    "q_ar": "فأولا ما أمر وألزم إلا بما هو سهل على النفوس، لا يثقلها ولا يؤودها"
+   }
+  ],
+  "s": [
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan"
+    ],
+    "c": "The Prophet ﷺ came to lift from people their burdens and shackles",
+    "sub": "Al-A'raf 7:157",
+    "big": "﴿وَيَضَعُ عَنْهُمْ إِصْرَهُمْ وَالْأَغْلَالَ الَّتِي كَانَتْ عَلَيْهِمْ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "So the traveller may shorten the prayer",
+    "sub": "An-Nisa 4:101",
+    "big": "﴿فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "'Umar (may Allah be pleased with him) wondered at shortening once people were safe, so he asked the Prophet ﷺ, who said:",
+    "sub": "Sahih Muslim",
+    "big": "It is a charity Allah has given you, so accept His charity"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar"
+    ],
+    "c": "And the sick and the traveller may break the fast in Ramadan",
+    "sub": "Al-Baqarah 2:185",
+    "big": "﴿يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ﴾"
+   },
+   {
+    "d": 7,
+    "on": [
+     "stage",
+     "kan",
+     "arrow",
+     "sar",
+     "glow"
+    ],
+    "c": "Allah only commanded what is easy on souls, without weighing them down",
+    "sub": "Al-Sa'di",
+    "big": "﴿وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ﴾"
+   }
+  ],
+  "end": {
+   "v": [
+    {
+     "n": "22:78",
+     "q": "وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ"
+    }
+   ],
+   "say": "الرخصة صدقة من الله، إذا جاتك فاقبلها."
+  }
  }
 ]
