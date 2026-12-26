@@ -152,6 +152,14 @@
 "aria-label=\"Word meanings\""
 ],
 [
+"<p class=\"set-t\">شكل مرح للصغار</p>",
+"<p class=\"set-t\">Playful look for children</p>"
+],
+[
+"aria-label=\"شكل مرح\"",
+"aria-label=\"Playful look\""
+],
+[
 "<p class=\"set-t\">اللغة</p><p class=\"set-d\">التطبيق كامل بالإنجليزي، ومعاني الآيات من ترجمة صحيح إنترناشيونال.</p>",
 "<p class=\"set-t\">Language</p><p class=\"set-d\">The whole app is also in Arabic, the language the stories were first written in.</p>"
 ],

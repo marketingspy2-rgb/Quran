@@ -905,6 +905,9 @@ $('scrim').onclick = () => openSheet(false);
 addEventListener('keydown', e => { if (e.key === 'Escape') { openSheet(false); closeGloss(); closeE(); closeLinkPop(true); } });
 $('smaller').onclick = () => { st.size--; applySize(); save(); };
 $('bigger').onclick = () => { st.size++; applySize(); save(); };
+{ const sw = $('skinSw'), root = document.documentElement, sync = () => sw.setAttribute('aria-checked', String(root.getAttribute('data-skin') === 'kids'));
+  let seen = null; try { seen = localStorage.getItem('qisas-skin'); } catch (e) {}
+  if (sw && seen) { $('skinRow').hidden = false; sync(); sw.onclick = () => { const on = root.getAttribute('data-skin') !== 'kids'; if (on) root.setAttribute('data-skin', 'kids'); else root.removeAttribute('data-skin'); try { localStorage.setItem('qisas-skin', on ? 'kids' : 'off'); } catch (e) {} sync(); }; } }
 $('themes').onclick = e => { const b = e.target.closest('button'); if (!b) return; st.theme = b.dataset.th; applyTheme(); save(); };
 function applyGloss() {
   root.classList.toggle('noglos', !st.gloss);
