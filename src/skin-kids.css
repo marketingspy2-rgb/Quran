@@ -244,3 +244,5 @@
 [data-skin="kids"] .ms-jump .btn.primary{--t:var(--kd-b1);--b:var(--kd-b2);--e:var(--kd-be);--s:var(--kd-bs);--c:#fff}
 [data-skin="kids"] .ms-jump .btn.primary::before{display:none}
 [data-skin="kids"] .wn-fcard-go{background:linear-gradient(var(--kd-b1),var(--kd-b2));color:#fff;box-shadow:0 3px 0 var(--kd-bs)}
+/* tappable chips on the story cover (listen, the surah's lata'if, the mushaf page) reach 48px */
+[data-skin="kids"] .cover-chips :is(a,button).pill{min-height:48px}
