@@ -1,5 +1,6 @@
 // Builds the app into dist/: one HTML shell, one fragment per story, the service worker.
 // Usage: node scripts/build.mjs [--out dist]
+import { kidsCards } from './skin-kids.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -318,6 +319,7 @@ function build() {
   // script (deferred) runs only once both are in, so the app itself never sees half its styles. Same order as one file.
   const cssHeadLen = rd('src/style.css').length;
   let css = rd('src/style.css') + '\n' + rd('src/tadabbur.css') + '\n' + rd('src/wonders.css') + '\n' + rd('src/prophets.css') + '\n' + rd('src/words.css') + '\n' + rd('src/lataif.css') + '\n' + rd('src/extra.css') + '\n' + rd('src/ulum.css') + '\n' + rd('src/wave4.css') + '\n' + rd('src/wave5.css') + '\n' + rd('src/rihla.css') + '\n' + rd('src/teacher.css') + '\n' + rd('src/classroom.css') + '\n' + rd('src/site.css') + '\n' + rd('src/platform.css') + ['mushaf', 'wave6', 'wave7', 'wave8', 'wave9', 'mathal', 'insan', 'ijaz', 'isr', 'sawa', 'limadha', 'nujoom', 'kids', 'hawiya', 'share', 'carousel'].filter(m => enOn(m) || m === 'wave7' && enOn('wave9')).map(m => '\n' + rd(`src/${m}.css`)).join('') + '\n' + rd('src/desk.css');
+  css += '\n' + rd('src/skin-kids.css') + '\n' + kidsCards(css);
   // Painted covers: every public/covers/<key>.webp is announced to art.js, which uses it instead of the drawn motif.
   const coverDir = path.join(root, 'public/covers');
   const covers = fs.existsSync(coverDir) ? fs.readdirSync(coverDir).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5)).sort() : [];
@@ -443,7 +445,7 @@ function build() {
   // (wonders, prophets, lataif, tadabbur: about 1.3 MB a reader who came for one story may never open), are cached the
   // first time they are opened (src/sw.js).
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
-  const precache = ['./', `app.${version}.js`, `app.${version}.css`, lateName, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2')).map(f => `fonts/${f}`),
+  const precache = ['./', `app.${version}.js`, `app.${version}.css`, lateName, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2') && !f.startsWith('baloo')).map(f => `fonts/${f}`),
     ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, '')))];
   // (a file a language left out is not precached)
   for (let i = precache.length - 1; i > 0; i--) if (!fs.existsSync(path.join(out, precache[i]))) precache.splice(i, 1);
