@@ -12,6 +12,7 @@ export function kidsCards(css) {
     for (let s of m[1].split(',')) {
       s = s.trim();
       if (!s || /::|:hover|:active|:focus|data-theme|^:root|^html|^body|^\.sheet\b|^\.tabs\b/.test(s)) continue;
+      if (/button|opt\b|-opt|tags|\sa$|\sa\[|btn/.test(s)) continue; // tappable things are buttons, not floating cards
       out.add(s);
     }
   }

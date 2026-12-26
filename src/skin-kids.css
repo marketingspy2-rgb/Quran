@@ -10,14 +10,14 @@
 
 /* ---------- tokens: light (sky), paper (sand), dark (night sky) ---------- */
 :root[data-skin="kids"]{
-  --bg:#E4F3FF;--surface:#FFFFFF;--surface2:#E6F2FC;--text:#1D3354;--soft:#46607F;--faint:#52698A;--line:rgba(29,51,84,.10);
+  --bg:#E4F3FF;--surface:#FFFFFF;--surface2:#E6F2FC;--text:#1D3354;--soft:#3A5272;--faint:#3E5677;--line:rgba(29,51,84,.10);
   --brand:#F28A14;--brand-ink:#A84E06;--on-brand:#3D1C00;--hl:rgba(255,182,62,.28);--glass:rgba(255,255,255,.86);
   --shadow:0 5px 0 #B9D6EF,0 12px 24px -8px rgba(20,50,100,.22);
-  --display:"Baloo Bhaijaan 2","Vazirmatn",system-ui,sans-serif;
+  --kd-font:"Baloo Bhaijaan 2","Vazirmatn",system-ui,sans-serif;
   --r-lg:30px;--r-md:22px;
   /* the kit's tones: top, bottom, edge, socle (the solid base under a button), light, text */
   --kd-o1:#FFB63E;--kd-o2:#FB8A14;--kd-oe:#D8690F;--kd-os:#C25A0C;--kd-oc:#3D1C00;
-  --kd-b1:#2B84DE;--kd-b2:#1565C5;--kd-be:#0F59AE;--kd-bs:#0A4A92;
+  --kd-b1:#1A6BC4;--kd-b2:#0F5AB3;--kd-be:#0F59AE;--kd-bs:#0A4A92;
   --kd-g1:#55D46D;--kd-g2:#2BB351;--kd-gs:#187A37;
   --kd-w1:#FFFFFF;--kd-w2:#EEF6FD;--kd-we:#C9DDEF;--kd-ws:#B3CBE2;
   --kd-socle:5px;
@@ -81,59 +81,59 @@
     radial-gradient(1.4px 1.4px at 56% 16%,#fff 98%,transparent),radial-gradient(1.2px 1.2px at 6% 34%,#fff 98%,transparent),
     radial-gradient(64px 64px at 86% 11%,rgba(255,214,102,.22) 98%,transparent),
     radial-gradient(140px 140px at 104% 74%,rgba(130,110,255,.16) 98%,transparent)}}
-[data-skin="kids"] html,[data-skin="kids"]{background:var(--bg)}
 
 /* ---------- type ---------- */
-[data-skin="kids"] .h-title{font-weight:800;font-size:34px;color:var(--kd-title);paint-order:stroke fill;-webkit-text-stroke:7px var(--kd-title-stroke);text-shadow:0 4px 0 var(--kd-title-drop);letter-spacing:0;line-height:1.35}
-[data-skin="kids"] .hello{color:var(--text);font-weight:700;font-family:var(--display);font-size:16px}
-[data-skin="kids"] :is(.shelf h2,.sec-shelf,.sheet-t){font-family:var(--display);font-weight:800;color:var(--text)}
+/* The rounded font is only for the app's own words (titles, buttons, labels). Quran verses, and any text that may hold
+   one (entry titles, word cards, quotes), keep the usual calm font, so --display is left as it is. */
+[data-skin="kids"] :is(.h-title,.k-h1,.x-h1,.lt-h1,.x-h2,.tc-h2,.rh-h2,.k-h2,.wn-h2,.lt-h2,[class$="-shelf"],[class*="-shelf "],[class$="films-h"],.sec-shelf,.shelf h2,.sheet-t,.set-t,.hello,.k-hi,
+  .btn,.chip,.tabs a,.pill,.hero-go,.lang-sw,.streak,.card-name,.sec-t,.door-in b,.door-n,.jm-t,.next-in .t,.td-home-t,.home-more b,.ms-door-in b,.ms-go b,.k-card-in b,.k-next b,.cover-kicker,.link,.themes button){font-family:var(--kd-font)}
+[data-skin="kids"] :is(.h-title,.lt-h1){font-weight:800;font-size:34px;color:var(--kd-title);paint-order:stroke fill;-webkit-text-stroke:7px var(--kd-title-stroke);text-shadow:0 4px 0 var(--kd-title-drop);letter-spacing:0;line-height:1.35}
+[data-skin="kids"] .hello{color:var(--text);font-weight:700;font-family:var(--kd-font);font-size:16px}
+[data-skin="kids"] :is(.shelf h2,.sec-shelf,.sheet-t){font-family:var(--kd-font);font-weight:800;color:var(--text)}
 [data-skin="kids"] .shelf h2{font-size:23px}
 [data-skin="kids"] .sec-shelf{font-size:21px}
 [data-skin="kids"] .sheet-t{font-size:16px}
 
 /* ---------- buttons: thick objects that sink when pressed ---------- */
 [data-skin="kids"] :is(.btn,.hero-go,.kd-press){position:relative;border:1.4px solid var(--e,var(--kd-we));border-radius:18px;
-  background:linear-gradient(var(--t,var(--kd-w1)),var(--b,var(--kd-w2)));color:var(--c,var(--text));font-family:var(--display);font-weight:800;
+  background:linear-gradient(var(--t,var(--kd-w1)),var(--b,var(--kd-w2)));color:var(--c,var(--text));font-family:var(--kd-font);font-weight:800;
   box-shadow:inset 0 1.5px 0 rgba(255,255,255,.7),0 var(--kd-socle) 0 var(--s,var(--kd-ws)),0 calc(var(--kd-socle) + 5px) 12px rgba(20,40,80,.18);
   margin-bottom:var(--kd-socle);transition:transform 90ms ease-out,box-shadow 90ms ease-out}
 [data-skin="kids"] :is(.btn,.hero-go,.kd-press):active{transform:translateY(calc(var(--kd-socle) - 1px));box-shadow:inset 0 1.5px 0 rgba(255,255,255,.7),0 1px 0 var(--s,var(--kd-ws)),0 2px 4px rgba(20,40,80,.18)}
 [data-skin="kids"] :is(.btn.primary,.hero-go){--t:var(--kd-o1);--b:var(--kd-o2);--e:var(--kd-oe);--s:var(--kd-os);--c:var(--kd-oc)}
 [data-skin="kids"] .btn{height:54px;font-size:17px}
-[data-skin="kids"] .btn.small{height:44px;font-size:15px;border-radius:14px}
+[data-skin="kids"] .btn.small{height:48px;font-size:15px;border-radius:14px}
 /* the little shine on top of coloured buttons */
 [data-skin="kids"] :is(.btn.primary,.hero-go)::before{content:"";position:absolute;inset-inline-end:12px;top:8px;width:13px;height:6px;border-radius:50%;background:rgba(255,255,255,.65);transform:rotate(28deg);pointer-events:none}
 [data-skin="kids"] .hero-go{height:52px;padding:0 24px;font-size:17px;color:var(--kd-oc)}
-[data-skin="kids"] .link{font-family:var(--display);font-weight:800}
+[data-skin="kids"] .link{font-family:var(--kd-font);font-weight:800}
 
-[data-skin="kids"] .round{background:linear-gradient(var(--kd-w1),var(--kd-w2));border:1.4px solid var(--kd-we);box-shadow:0 4px 0 var(--kd-ws),0 8px 14px rgba(20,40,80,.16);-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--text);transition:transform 90ms ease-out,box-shadow 90ms ease-out}
+[data-skin="kids"] .round{width:48px;height:48px;background:linear-gradient(var(--kd-w1),var(--kd-w2));border:1.4px solid var(--kd-we);box-shadow:0 4px 0 var(--kd-ws),0 8px 14px rgba(20,40,80,.16);-webkit-backdrop-filter:none;backdrop-filter:none;color:var(--text);transition:transform 90ms ease-out,box-shadow 90ms ease-out}
 [data-skin="kids"] .round:active{transform:translateY(3px);box-shadow:0 1px 0 var(--kd-ws),0 2px 4px rgba(20,40,80,.16)}
 [data-skin="kids"] .round svg{stroke-width:2.8}
 
 /* pills in the header: white bubbles */
-[data-skin="kids"] :is(.lang-sw,.streak){background:linear-gradient(var(--kd-w1),var(--kd-w2));border:1.4px solid var(--kd-we);box-shadow:0 4px 0 var(--kd-ws),0 8px 14px rgba(20,40,80,.14);font-family:var(--display);font-weight:800;height:42px;border-radius:14px;margin-bottom:4px}
+[data-skin="kids"] :is(.lang-sw,.streak){background:linear-gradient(var(--kd-w1),var(--kd-w2));border:1.4px solid var(--kd-we);box-shadow:0 4px 0 var(--kd-ws),0 8px 14px rgba(20,40,80,.14);font-family:var(--kd-font);font-weight:800;height:48px;border-radius:14px;margin-bottom:4px}
 [data-skin="kids"] .streak svg{fill:#F7B02C}
 
 /* ---------- floating cards: white rim, a soft base, never sink ---------- */
 [data-skin="kids"] :is(.journey-mini,.next-card,.td-home,.sources){border:3px solid var(--kd-card-edge);border-radius:var(--r-md);box-shadow:0 4px 0 var(--kd-card-socle),0 10px 22px rgba(20,40,80,.10);background:linear-gradient(var(--surface),color-mix(in srgb,var(--surface) 88%,var(--kd-sky2)))}
-[data-skin="kids"] :is(.journey-mini,.next-card,.td-home):active{transform:translateY(2px)}
 [data-skin="kids"] :is(.jm-t,.next-in .t,.td-home-t){font-weight:800}
 [data-skin="kids"] .td-home-ic{border-radius:16px;box-shadow:0 3px 0 color-mix(in srgb,var(--td) 35%,transparent)}
 
 /* the big story card on home */
 [data-skin="kids"] .hero{border:4px solid var(--kd-card-edge);border-radius:32px;box-shadow:0 6px 0 var(--kd-card-socle),0 16px 30px -10px rgba(20,50,100,.35)}
-[data-skin="kids"] .hero:active{transform:translateY(3px)}
 /* titles over pictures may be a verse: no outline on them, only a soft drop (the outline is kept for page titles) */
 [data-skin="kids"] .hero-t{font-weight:800;text-shadow:0 3px 0 rgba(10,30,70,.45),0 6px 18px rgba(0,0,0,.35)}
 /* labels on pictures: gold for the one kicker, white bubbles for facts (orange stays for the main action) */
-[data-skin="kids"] .hero .pill{background:linear-gradient(#FFD35A,#F7B02C);color:#4A3000;font-family:var(--display);font-weight:800;box-shadow:0 3px 0 #BD7A0C;height:30px;border-radius:12px;-webkit-backdrop-filter:none;backdrop-filter:none}
-[data-skin="kids"] .cover-chips .pill{background:rgba(255,255,255,.92);color:#1D3354;font-family:var(--display);font-weight:800;box-shadow:0 3px 0 rgba(10,30,70,.35);height:32px;border-radius:12px;-webkit-backdrop-filter:none;backdrop-filter:none}
+[data-skin="kids"] .hero .pill{background:linear-gradient(#FFD35A,#F7B02C);color:#4A3000;font-family:var(--kd-font);font-weight:800;box-shadow:0 3px 0 #BD7A0C;height:30px;border-radius:12px;-webkit-backdrop-filter:none;backdrop-filter:none}
+[data-skin="kids"] .cover-chips .pill{background:rgba(255,255,255,.92);color:#1D3354;font-family:var(--kd-font);font-weight:800;box-shadow:0 3px 0 rgba(10,30,70,.35);height:32px;border-radius:12px;-webkit-backdrop-filter:none;backdrop-filter:none}
 [data-skin="kids"] .bar{height:12px;border-radius:9px;background:rgba(255,255,255,.35)}
 [data-skin="kids"] .bar i{background:linear-gradient(var(--kd-g1),var(--kd-g2));border-radius:9px;box-shadow:inset 0 2px 0 rgba(255,255,255,.55)}
-[data-skin="kids"] .hero-browse{font-family:var(--display);font-weight:800;color:var(--text)}
+[data-skin="kids"] .hero-browse{font-family:var(--kd-font);font-weight:800;color:var(--text)}
 
 /* story cards in shelves and the library grid */
 [data-skin="kids"] .card-art{border:3px solid var(--kd-card-edge);border-radius:24px;box-shadow:0 5px 0 var(--kd-card-socle),0 10px 20px -6px rgba(20,50,100,.28)}
-[data-skin="kids"] .card:active{transform:translateY(3px)}
 [data-skin="kids"] .card-name{font-weight:800;font-size:22px}
 [data-skin="kids"] .card-sub{color:var(--soft);font-weight:500}
 [data-skin="kids"] .card-badge{background:linear-gradient(var(--kd-g1),var(--kd-g2));box-shadow:0 2px 0 var(--kd-gs);height:26px;min-width:26px;border-radius:10px}
@@ -146,13 +146,11 @@
 [data-skin="kids"] .home-more a:nth-child(1){--kd-tint-1:var(--kd-tb1);--kd-tint-2:var(--kd-tb2);--kd-tint-s:var(--kd-tbs)}
 [data-skin="kids"] .home-more a:nth-child(2){--kd-tint-1:var(--kd-tp1);--kd-tint-2:var(--kd-tp2);--kd-tint-s:var(--kd-tps)}
 [data-skin="kids"] .home-more a:nth-child(3){--kd-tint-1:var(--kd-to1);--kd-tint-2:var(--kd-to2);--kd-tint-s:var(--kd-tos)}
-[data-skin="kids"] .home-more a:active{transform:translateY(2px)}
 [data-skin="kids"] .home-more b{font-weight:800;font-size:18px}
 [data-skin="kids"] .home-more .hm-th{border-radius:16px;border:2.5px solid #fff;box-shadow:0 3px 0 rgba(20,50,100,.15)}
 
 /* ---------- sections hub: each door a tinted bubble card ---------- */
 [data-skin="kids"] .sec-card{border:4px solid var(--kd-card-edge);border-radius:28px;box-shadow:0 6px 0 var(--kd-door,var(--kd-card-socle)),0 14px 26px -10px rgba(20,50,100,.30)}
-[data-skin="kids"] .sec-card:active{transform:translateY(3px)}
 [data-skin="kids"] .sec-row .sec-card:nth-child(5n+1){--kd-door:#7FB8EC}
 [data-skin="kids"] .sec-row .sec-card:nth-child(5n+2){--kd-door:#B49BEA}
 [data-skin="kids"] .sec-row .sec-card:nth-child(5n+3){--kd-door:#86CF9C}
@@ -165,34 +163,33 @@
 [data-skin="kids"] .search:focus-within{box-shadow:0 4px 0 var(--kd-card-socle),0 0 0 3px var(--kd-b2)}
 [data-skin="kids"] .search svg{stroke:var(--kd-b2);stroke-width:2.8}
 [data-skin="kids"] .chips{padding-bottom:8px}
-[data-skin="kids"] .chip{height:42px;border-radius:14px;border:1.4px solid var(--kd-we);background:linear-gradient(var(--kd-w1),var(--kd-w2));box-shadow:0 4px 0 var(--kd-ws);font-family:var(--display);font-weight:800;font-size:15px;color:var(--text);margin-bottom:4px;transition:transform 90ms,box-shadow 90ms}
+[data-skin="kids"] .chip{height:48px;border-radius:14px;border:1.4px solid var(--kd-we);background:linear-gradient(var(--kd-w1),var(--kd-w2));box-shadow:0 4px 0 var(--kd-ws);font-family:var(--kd-font);font-weight:800;font-size:15px;color:var(--text);margin-bottom:4px;transition:transform 90ms,box-shadow 90ms}
 [data-skin="kids"] .chip:active{transform:translateY(3px);box-shadow:0 1px 0 var(--kd-ws)}
 [data-skin="kids"] .chip[aria-selected="true"]{background:linear-gradient(var(--kd-b1),var(--kd-b2));border-color:var(--kd-be);box-shadow:0 4px 0 var(--kd-bs);color:#fff}
 
 /* ---------- the tab bar: a white bubble, the open tab a blue button ---------- */
 [data-skin="kids"] .tabs{background:linear-gradient(var(--kd-w1),var(--kd-w2));border:3px solid var(--kd-card-edge);box-shadow:0 5px 0 var(--kd-card-socle),0 14px 30px -8px rgba(20,40,80,.30);-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:26px;padding:6px}
-[data-skin="kids"] .tabs a{border-radius:18px;font-family:var(--display);font-weight:800;color:var(--soft)}
+[data-skin="kids"] .tabs a{border-radius:18px;font-size:12.5px;font-family:var(--kd-font);font-weight:800;color:var(--soft)}
 [data-skin="kids"] .tabs a svg{stroke-width:2.6}
 [data-skin="kids"] .tabs a.on{background:linear-gradient(var(--kd-b1),var(--kd-b2));color:#fff;box-shadow:0 4px 0 var(--kd-bs),inset 0 1.5px 0 rgba(255,255,255,.35)}
 
 /* ---------- reading: the story sits on a calm paper sheet over its cover ---------- */
 [data-skin="kids"] .sheet-body{background:var(--surface);border-radius:34px 34px 0 0;box-shadow:0 -6px 0 var(--kd-tedge)}
-[data-skin="kids"] .cover-text h1{font-family:var(--display);font-weight:800;text-shadow:0 3px 0 rgba(10,30,70,.45),0 6px 18px rgba(0,0,0,.35)}
-[data-skin="kids"] .cover-kicker{font-family:var(--display);font-weight:800}
-[data-skin="kids"] .prose h2,[data-skin="kids"] .prose h3{font-family:var(--display);font-weight:800}
+[data-skin="kids"] .cover-text h1{font-weight:800;text-shadow:0 3px 0 rgba(10,30,70,.45),0 6px 18px rgba(0,0,0,.35)}
+[data-skin="kids"] .cover-kicker{font-family:var(--kd-font);font-weight:800}
 [data-skin="kids"] .ring-fg{stroke:var(--kd-g2)}
 [data-skin="kids"] .ring circle{stroke-width:5}
 
 /* ---------- sheets (settings, word meaning) ---------- */
 [data-skin="kids"] .sheet{border-radius:30px 30px 0 0;border:3px solid var(--kd-card-edge);border-bottom:0}
 [data-skin="kids"] .grab{height:7px;width:48px;background:var(--kd-we)}
-[data-skin="kids"] .themes button{font-family:var(--display);font-weight:800}
-[data-skin="kids"] .skin-row .k-skins{display:flex;gap:8px}
+[data-skin="kids"] .themes button{font-family:var(--kd-font);font-weight:800}
 [data-skin="kids"] .switch[aria-checked="true"]{background:linear-gradient(var(--kd-g1),var(--kd-g2))}
 
 /* ---------- focus: thick and clear ---------- */
-[data-skin="kids"] :focus-visible{outline:4px solid #0B3F86;outline-offset:3px;border-radius:14px}
+[data-skin="kids"] :focus-visible{outline:4px solid #0B3F86;outline-offset:3px}
 :root[data-skin="kids"][data-theme="dark"] :focus-visible{outline-color:#FFD35A}
+@media (prefers-color-scheme:dark){:root[data-skin="kids"]:not([data-theme="light"]):not([data-theme="paper"]) :focus-visible{outline-color:#FFD35A}}
 
 /* the main action on home breathes slowly (only one thing moves) */
 @keyframes kd-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
@@ -202,7 +199,6 @@
 
 /* ---------- the sections list (doors) ---------- */
 [data-skin="kids"] .door{border:3px solid var(--kd-card-edge);border-radius:28px;box-shadow:0 5px 0 var(--kd-door,var(--kd-card-socle)),0 12px 24px -10px rgba(20,50,100,.28)}
-[data-skin="kids"] .door:active{transform:translateY(3px)}
 [data-skin="kids"] .door-list .door:nth-child(5n+1){--kd-door:#8EC2F0}
 [data-skin="kids"] .door-list .door:nth-child(5n+2){--kd-door:#BDA6EE}
 [data-skin="kids"] .door-list .door:nth-child(5n+3){--kd-door:#8FD4A4}
@@ -210,12 +206,12 @@
 [data-skin="kids"] .door-list .door:nth-child(5n+5){--kd-door:#E9CD72}
 [data-skin="kids"] .door-art{margin:8px;border-radius:20px;overflow:hidden}
 [data-skin="kids"] .door-in b{font-size:21px}
-[data-skin="kids"] .door-n{background:linear-gradient(#FFD35A,#F7B02C);color:#4A3000;font-family:var(--display);font-weight:800;box-shadow:0 2px 0 #BD7A0C;border-radius:10px}
+[data-skin="kids"] .door-n{background:linear-gradient(#FFD35A,#F7B02C);color:#4A3000;font-family:var(--kd-font);font-weight:800;box-shadow:0 2px 0 #BD7A0C;border-radius:10px}
 
 /* ---------- main actions inside sections: orange bubbles ---------- */
-[data-skin="kids"] :is(.ms-go,.rh-go,.play,.next-pg){background:linear-gradient(var(--kd-o1),var(--kd-o2));color:var(--kd-oc);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 5px 0 var(--kd-os),0 12px 20px -8px rgba(120,60,0,.35);font-family:var(--display);font-weight:800}
+[data-skin="kids"] :is(.ms-go,.rh-go,.play,.next-pg){background:linear-gradient(var(--kd-o1),var(--kd-o2));color:var(--kd-oc);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 5px 0 var(--kd-os),0 12px 20px -8px rgba(120,60,0,.35);font-family:var(--kd-font);font-weight:800}
 [data-skin="kids"] .ms-go{border:3px solid #FFE1A8;border-radius:28px}
-[data-skin="kids"] .ms-go:active,[data-skin="kids"] .play:active{transform:translateY(3px)}
+[data-skin="kids"] .play:active{transform:translateY(3px)}
 [data-skin="kids"] .ms-go .pill{background:rgba(255,255,255,.55);color:var(--kd-oc)}
 [data-skin="kids"] .ms-go-pg{background:#fff;color:var(--kd-oc);box-shadow:0 3px 0 var(--kd-os)}
 [data-skin="kids"] .rh-go{border-radius:14px;height:40px;margin-bottom:5px}
@@ -228,17 +224,23 @@
 [data-skin="kids"] #kids{--k-bg:transparent;background:transparent}
 [data-skin="kids"] #kids{--k-card:var(--surface);--k-ink:var(--text);--k-soft:var(--soft)}
 [data-skin="kids"] .k-h1{color:var(--kd-title);paint-order:stroke fill;-webkit-text-stroke:7px var(--kd-title-stroke);text-shadow:0 4px 0 var(--kd-title-drop);line-height:1.35}
-[data-skin="kids"] .k-hi{font-family:var(--display);font-weight:800;color:var(--text)}
+[data-skin="kids"] .k-hi{font-family:var(--kd-font);font-weight:800;color:var(--text)}
 [data-skin="kids"] .k-card{box-shadow:inset 0 0 0 2.5px var(--kd-card-edge),0 5px 0 var(--kd-card-socle),0 10px 20px -6px rgba(20,40,80,.16)}
-[data-skin="kids"] .k-card:active{transform:translateY(3px)}
 [data-skin="kids"] .k-next{border:4px solid rgba(255,255,255,.85);box-shadow:0 6px 0 hsl(var(--h) 60% 36%),0 16px 30px -12px hsl(var(--h) 70% 30%)}
-[data-skin="kids"] .k-next:active{transform:translateY(3px)}
 [data-skin="kids"] .k-next b{text-shadow:0 3px 0 hsl(var(--h) 60% 30% / .55)}
 
 /* «اقرأ مع مصحفك» link on home and in the library: a floating card */
 [data-skin="kids"] .ms-door{padding:14px 16px;border-radius:var(--r-md);background:linear-gradient(var(--kd-ty1),var(--kd-ty2));box-shadow:inset 0 0 0 3px var(--kd-tedge),0 4px 0 var(--kd-tys),0 10px 22px rgba(20,40,80,.10)}
-[data-skin="kids"] .ms-door:active{transform:translateY(2px)}
-[data-skin="kids"] .ms-door-in b{font-family:var(--display);font-weight:800}
+[data-skin="kids"] .ms-door-in b{font-family:var(--kd-font);font-weight:800}
 
 /* with the skin switch showing (only for whoever opened ?skin=...), the settings sheet is one row taller: let it scroll on short phones */
 .sheet:has(#skinRow:not([hidden])){max-height:calc(100dvh - 12px);overflow-y:auto}
+
+/* the cover's «مع المصحف» chip is a link: same white bubble as the other facts, dark text */
+[data-skin="kids"] .cover-chips a.pill.ms-alt{color:#1D3354;box-shadow:0 3px 0 rgba(10,30,70,.35);min-height:40px}
+/* ركن الصغار follows the skin's colours in every theme (its own dark colours would win otherwise) */
+[data-skin="kids"] #kids{--k-card:var(--surface)!important;--k-ink:var(--text)!important;--k-soft:var(--soft)!important}
+/* one orange action per screen: page jump and small play circles are secondary (blue) */
+[data-skin="kids"] .ms-jump .btn.primary{--t:var(--kd-b1);--b:var(--kd-b2);--e:var(--kd-be);--s:var(--kd-bs);--c:#fff}
+[data-skin="kids"] .ms-jump .btn.primary::before{display:none}
+[data-skin="kids"] .wn-fcard-go{background:linear-gradient(var(--kd-b1),var(--kd-b2));color:#fff;box-shadow:0 3px 0 var(--kd-bs)}
