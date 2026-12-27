@@ -530,7 +530,7 @@ const SHARE = (() => {
         ctx.fillStyle = C.band; rr(ctx, a - pd, cy - lh * .42, b - a + 2 * pd, lh * .84, lh * .28); ctx.fill();
       }
       ctx.lineWidth = fs * .028; ctx.lineJoin = 'round';   // the same weight as the page (-webkit-text-stroke)
-      r.forEach((t, j) => { const col = t === numTok ? C.gold : t.k === K ? C.ink : 'rgba(30,26,21,.28)'; ctx.fillStyle = col; ctx.fillText(t.g, pos[j], cy); if (t !== numTok) { ctx.strokeStyle = col; ctx.strokeText(t.g, pos[j], cy); } });
+      r.forEach((t, j) => { const col = t === numTok ? '#6E4712' : t.k === K ? C.ink : 'rgba(30,26,21,.28)'; ctx.fillStyle = col; ctx.fillText(t.g, pos[j], cy); ctx.strokeStyle = col; ctx.lineWidth = fs * (t === numTok ? .018 : .025); ctx.strokeText(t.g, pos[j], cy); });
     });
     ctx.direction = 'rtl';
     return rows.length * lh;
@@ -561,8 +561,11 @@ const SHARE = (() => {
     title(sx, W / 2, y + w / 16, w); y += w / 8 + (story ? 60 : 36);
     y += mushaf(sx, W - pd, y, w, story ? 560 : 400) + (story ? 60 : 36);
     divider(sx, W / 2, y, 300); y += story ? 70 : 50;
-    y += para(sx, lead(story ? 420 : 230), W - pd - 10, y, w - 20, story ? 46 : 40, 1.95, '#2E271E', story ? 11 : 5);
-    const top = story ? 150 : 110, bot = H - (story ? 220 : 170), off = Math.max(top, top + (bot - top - y) / 2);
+    // the explanation gets only the lines that fit above the reference line, so the two never overlap
+    const top = story ? 150 : 110, bot = H - (story ? 220 : 170), pfs = story ? 46 : 40;
+    const room = Math.max(1, Math.floor((bot - top - y - 20) / (pfs * 1.95)));
+    y += para(sx, lead(story ? 420 : 230), W - pd - 10, y, w - 20, pfs, 1.95, '#2E271E', Math.min(story ? 11 : 5, room));
+    const off = Math.max(top, top + (bot - top - y) / 2);
     ctx.drawImage(s, 0, 0, W, y + 20, 0, off, W, y + 20);
     refLine(ctx, W / 2, H - (story ? 150 : 110), story ? 34 : 30);
     return [c];
@@ -626,7 +629,8 @@ const SHARE = (() => {
     const e = el(); if (!e || !LINES) return;
     K = k; PGN = PG; L = LINES;
     const ex = await explain(at || byPg[PG]);
-    const items = ex.out[k] || [];
+    // ﷺ in words: the app font has no glyph for it, and the fallback comes out as a smudge on the canvas
+    const items = (ex.out[k] || []).map(x => x.replace(/\uFDFA/g, 'صلى الله عليه وسلم'));
     paras = items.filter(x => !isH(x)).map(plain).filter(Boolean);
     rich = items.map(toRich).filter(Boolean);
     e.innerHTML = `<div class="mp-sh"><b>شارك الآية</b><button class="mp-cb" type="button" data-x aria-label="إغلاق">${ICO.x}</button></div>
