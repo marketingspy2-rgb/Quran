@@ -1491,7 +1491,7 @@ loadNotes();
 let entry = '';
 try { entry = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
 // An old gift link (…?h=<id>#<story>) opens like any story link, and its tag leaves the address bar.
-try { if (new URLSearchParams(location.search).has('h')) history.replaceState(null, '', location.pathname + location.hash); } catch (e) {}
+try { if (new URLSearchParams(location.search).has('h')) history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) {}
 show();
 if (typeof COUNT !== 'undefined' && !editing()) COUNT.open(!entry || /^(home|edit|count|nocount)$/.test(entry) ? 'app' : bySlug[entry] || sameSurah(entry) ? 'story' : /^kids(\/|$)/.test(entry) ? 'kids' : 'sec', knownDevice, st.days[st.days.length - 1]);
 })();
