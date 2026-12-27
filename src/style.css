@@ -32,10 +32,10 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);-we
 /* Arabic text fills its line from the right edge to the left one, everywhere (it is inherited; what is centred says so itself) */
 html[lang="ar"] body{text-align:justify;text-justify:inter-word}
 /* titles and small tiles are too short or too narrow for it: stretched words would leave holes */
-html[lang="ar"] :is(.x-title,.x-h1,.lt-title,.lt-h1,.lt-today-t,.lt-item-t,.x-item-t,.wn-title,.td-title,.p-title,.p-ch-title,.hero-t,.h-title,.w-qstart-in,.sw-grades .x-h2,.card,.sec-card,.w-card,.w-mapc,.tq-tile,.u-tile,.x-chip,.x-place-in>b,.sw-vs-w,.mt-tab-b,.cr-status,.prose h2,.prose h3,.x-h2,.x-hero-in h1,.x-half-t,.sh-h,.next-card,.door-names,.lt-type-d,.kh-mlist b,.kh-step-in>b,.kh-count-l,.wd-count-l,.mt-count-l,.qf-mini,.sr-near,.ij-rel,.mp-pt){text-align:start}
+html[lang="ar"] :is(.x-title,.x-h1,.lt-title,.lt-h1,.lt-today-t,.lt-item-t,.x-item-t,.wn-title,.td-title,.p-title,.p-ch-title,.hero-t,.h-title,.w-qstart-in,.sw-grades .x-h2,.card,.sec-card,.w-card,.w-mapc,.tq-tile,.u-tile,.x-chip,.x-place-in>b,.sw-vs-w,.mt-tab-b,.cr-status,.prose h2,.prose h3,.x-h2,.x-hero-in h1,.x-half-t,.sh-h,.next-card,.door-names,.lt-type-d,.kh-mlist b,.kh-step-in>b,.kh-count-l,.wd-count-l,.mt-count-l,.qf-mini,.sr-near,.ij-rel,.mp-pt,.wn-gq,.w-qq,.rh-h,.rh-deed){text-align:start}
 html[lang="ar"] :is(.wd-card,.kh-card,.sw-card,.sh-card,.mt-card,.lm-card,.ij-card)>b{text-align:start}
 @media (min-width:900px){html[lang="ar"] .wd-card{text-align:start}}
-html[lang="ar"] .w-hook{text-wrap:wrap}
+html[lang="ar"] :is(.w-hook,.rh-verse){text-wrap:wrap}
 /* a centred verse fills its lines too, and only its last line stays in the middle */
 html[lang="ar"] :is(.prose p.ayah,.wn-verse blockquote,.w-verse.big,.ij-ayah blockquote,.qf-station p){text-align:justify;text-align-last:center;text-wrap:wrap}
 html[lang="ar"] :is(.dua-t,.cmp-it){text-align:justify}
