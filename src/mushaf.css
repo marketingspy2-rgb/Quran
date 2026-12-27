@@ -65,7 +65,7 @@
 .mp-pg{position:relative;will-change:transform}.mp-pg.drag{transition:none}.mp-pg.snap{transition:transform .22s cubic-bezier(.2,.8,.2,1),opacity .22s}
 .mp-pg.turn-l{animation:mp-tl .3s cubic-bezier(.2,.8,.2,1)}.mp-pg.turn-r{animation:mp-tr .3s cubic-bezier(.2,.8,.2,1)}
 @keyframes mp-tl{from{transform:translateX(-30%);opacity:0}}@keyframes mp-tr{from{transform:translateX(30%);opacity:0}}
-.mp-ln{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;white-space:nowrap;height:var(--lh);line-height:1;font-size:var(--fs);font-weight:400;-webkit-text-stroke:calc(var(--fs) * var(--mp-wt,.025)) currentColor}
+.mp-ln{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;white-space:nowrap;height:var(--lh);line-height:1;font-size:var(--fs);font-weight:400;-webkit-text-stroke:calc(var(--fs) * var(--mp-wt,0)) currentColor}
 .mp-ln.c{justify-content:center;gap:calc(var(--fs) * .22)}
 .mp-ln .w{display:inline-block;cursor:default}
 .mp-ln .w.mp-an{color:#6E4712;-webkit-text-stroke:.018em #6E4712}

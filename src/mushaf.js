@@ -156,7 +156,8 @@ HIZB_PAGES.forEach((pg, i) => { if (!HIZB[pg]) HIZB[pg] = ['', '١/٤ ', '١/٢ 
 // (the line layout comes one juz at a time: public/mushaf/l/j01.json … j30.json)
 const juzOfPg = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
 const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
-const BISM = 'ﱁﱂﱃﱄ';   // بسم الله الرحمن الرحيم: the first ayah of the Fatiha, in the page 1 font
+// the basmala line: one glyph of the page 1 font (QCF4 has three forms; the layout names the one printed)
+const BISM = b => String.fromCharCode(b > 1 ? b : 0xF8D6);
 const keysOf = a => { const [su, a1, , a2] = a.split(':').map(Number); const out = []; for (let x = a1; x <= (a2 || a1); x++) out.push(su + ':' + x); return out; };
 const pageKeys = L => { const o = []; for (const l of L) for (const r of l.r || []) if (!o.includes(r[0])) o.push(r[0]); return o; };
 // Everything the page's story says about each ayah, in order (an ayah can be quoted in two parts); the lines before the
@@ -269,7 +270,7 @@ function draw() {
   $('mpFtr').innerHTML = `<div class="mp-cart" style="width:${cw}px">${CART(cw)}<span>${hz ? `<i>${hz}</i>` : ''}<i>${AR(PG)}</i></span></div>`;
   const W = host.clientWidth, H = host.clientHeight, px = W * .028;
   const fam = l => l.b ? 'qp1' : 'qp' + PG;
-  const glyphs = l => l.b ? [[null, BISM.split('').join(' ')]] : l.r || [];
+  const glyphs = l => l.b ? [[null, BISM(l.b)]] : l.r || [];
   // natural width of each line at 40px
   const m = document.createElement('div');
   m.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap;top:0;left:0';
@@ -557,8 +558,8 @@ const SHARE = (() => {
         const a = Math.min(...on.map(j => pos[j])), b = Math.max(...on.map(j => pos[j] + ws[j])), pd = lh * .16;
         ctx.fillStyle = C.band; rr(ctx, a - pd, cy - lh * .42, b - a + 2 * pd, lh * .84, lh * .28); ctx.fill();
       }
-      ctx.lineWidth = fs * .028; ctx.lineJoin = 'round';   // the same weight as the page (-webkit-text-stroke)
-      r.forEach((t, j) => { const col = t === numTok ? '#6E4712' : t.k === K ? C.ink : 'rgba(30,26,21,.28)'; ctx.fillStyle = col; ctx.fillText(t.g, pos[j], cy); ctx.strokeStyle = col; ctx.lineWidth = fs * (t === numTok ? .018 : .025); ctx.strokeText(t.g, pos[j], cy); });
+      ctx.lineJoin = 'round';   // the QCF4 letters carry their own weight; only the ayah number gets the page's thin stroke
+      r.forEach((t, j) => { const col = t === numTok ? '#6E4712' : t.k === K ? C.ink : 'rgba(30,26,21,.28)'; ctx.fillStyle = col; ctx.fillText(t.g, pos[j], cy); if (t === numTok) { ctx.strokeStyle = col; ctx.lineWidth = fs * .018; ctx.strokeText(t.g, pos[j], cy); } });
     });
     ctx.direction = 'rtl';
     return rows.length * lh;
