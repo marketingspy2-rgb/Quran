@@ -88,17 +88,17 @@ const IX = {};
 // text or a change with the words around it, and only the copies made from that file follow.
 const FIX = Object.entries(CFG.fix && typeof CFG.fix === 'object' ? CFG.fix : {}).map(([f, L]) => {
   const m = /^(prophets|tadabbur|lataif|words|extra)\/([a-z-]+)|^(wonders)\.json$/.exec(f); if (!m || !Array.isArray(L)) return null;
-  return { id: m[3] || (m[1] === 'extra' ? m[2] : m[1]), file: m[2], L: L.filter(x => Array.isArray(x) && x[0] && typeof x[1] === 'string') };
+  return { f, id: m[3] || (m[1] === 'extra' ? m[2] : m[1]), file: m[2], L: L.filter(x => Array.isArray(x) && x[0] && typeof x[1] === 'string') };
 }).filter(Boolean);
 const fixT = (L, t) => { for (const [a, b] of L) if (t.trim() === a) t = b; else if (a.length > 23 && t.includes(a)) t = t.replace(a, () => b); return t; };
 function fixIn(L, o) { if (o && typeof o === 'object') for (const k of Object.keys(o)) if (typeof o[k] === 'string') o[k] = fixT(L, o[k]); else fixIn(L, o[k]); }
 function recopy(p, d) {
-  for (const { id, file, L } of FIX) {
+  for (const { f, id, file, L } of FIX) {
     if (p === 'META') { if (id === 'prophets') fixIn(L, d.prophets); else if (id === 'wonders') { fixIn(L, d.wonders); fixIn(L, d.wonderCats); } else if (id === 'tadabbur') fixIn(L, d.journeys.filter(j => j.id === file)); else { fixIn(L, d.peek[id]); if (id === 'names') fixIn(L, d.names); } }
     else if (/^front\/pro\//.test(p)) { if (id === 'prophets') fixIn(L, d); }
     else if (p === 'front/days.json') { if (id === 'tadabbur') fixIn(L, d.filter(r => r[0] === file)); }
     else if (p === 'front/search.json') { const at = id === 'prophets' ? '#p/' : '#' + id + '/'; fixIn(L, d.filter(r => String(r[2]).startsWith(at))); }
-    else if (/^(lataif|words)\//.test(p)) { if (p.startsWith(id + '/')) fixIn(L, d); }
+    else if (/^(lataif|words)\//.test(p)) { if (f !== p && p.startsWith(id + '/')) fixIn(L, d); } // (a file's own corrections are in it already)
     else if (/^front\/sec\//.test(p)) { if (p === `front/sec/${id}.json` || p.startsWith(`front/sec/${id}/`)) fixIn(L, d); }
     else if (/^front\/rel\//.test(p)) for (const rows of Object.values(d)) fixIn(L, rows.filter(r => r[4] === id));
   }

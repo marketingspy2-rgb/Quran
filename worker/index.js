@@ -93,7 +93,7 @@ async function getEdits(env) {
 }
 function nthIndex(text, from, n) { let i = -1; for (let k = 0; k <= n; k++) { i = text.indexOf(from, i + 1); if (i < 0) return -1; } return i; }
 export function applyEdits(text, list) {
-  for (const e of list || []) { const i = nthIndex(text, e.from, e.n || 0); if (i >= 0) text = text.slice(0, i) + e.to + text.slice(i + e.from.length); }
+  for (const e of Array.isArray(list) ? list : []) { if (!e || typeof e.from !== 'string' || typeof e.to !== 'string') continue; const i = nthIndex(text, e.from, e.n || 0); if (i >= 0) text = text.slice(0, i) + e.to + text.slice(i + e.from.length); }
   return text;
 }
 

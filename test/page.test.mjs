@@ -207,6 +207,7 @@ test('classic.html, shown in a frame inside the app: its settings, only this sit
     await put(e2, 'classic.html', '<html><head><!--page--><script>var SITE_CFG=null;var BOOT=null;</script><!--/page--></head><body>C</body></html>');
     await e2.APP.put('text-edits', JSON.stringify({ files: { 'prophets/index.json': bad } }));
     const b = await get(e2, '/classic.html'); assert.strictEqual(b.status, 200, 'a broken record never takes the page down'); assert.ok(!/"fix"/.test(await b.text()));
+    await put(e2, 'prophets/index.json', '{"t":1}', 'application/json'); assert.strictEqual((await get(e2, '/prophets/index.json')).status, 200, 'nor its file');
   }
   assert.match(html, /var BOOT=null;/, 'no first story is put into a page that opens on none');
   assert.strictEqual(r.headers.get('X-Frame-Options'), 'SAMEORIGIN'); assert.match(r.headers.get('Content-Security-Policy'), /frame-ancestors 'self'/);
