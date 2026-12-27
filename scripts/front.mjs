@@ -254,7 +254,7 @@ function labels(x) {
   if (x.daraja) o.daraja = x.daraja;
   if (x.gn) o.grade = x.gn;
   if (x.who && !Array.isArray(x.who) && x.items.some(i => Array.isArray(i.who))) o.who = x.who;
-  if (x.traits) o.trait = x.traits;
+  if (x.traits) { o.trait = x.traits; if (x.kinds) o.kind = x.kinds; }
   if (x.tags) o.tag = x.tags;
   if (x.places) o.place = Object.fromEntries(Object.entries(x.places).map(([k, p]) => [k, p.t]));
   return Object.keys(o).length ? o : null;

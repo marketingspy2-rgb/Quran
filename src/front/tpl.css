@@ -191,6 +191,7 @@ html[data-theme="dark"] .box mark,html[data-theme="dark"] .prose mark,html[data-
 .box .t3 td,.box .t3 th{padding:10px 6px;border-top:1px solid var(--acl);text-align:right;text-justify:none;line-height:1.75;vertical-align:top}
 .box .t3 tr:first-child th{border-top:0;color:var(--ac);font-weight:800}
 .box .t3 td:first-child{width:24%;padding-inline-start:0}.box .t3 td+td{padding-inline-start:12px;border-inline-start:1px solid var(--acl)}
+.box .t3.two :is(td,th){width:50%;padding-inline-start:12px}
 @font-face{font-family:qf;src:url(amiri-quran.woff2) format("woff2");font-display:swap}
 .qf{font-family:qf,Vazirmatn;font-weight:400;font-size:1.12em;line-height:2.2}
 .rf2{color:var(--soft)!important;opacity:1}

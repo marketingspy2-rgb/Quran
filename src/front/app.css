@@ -171,7 +171,7 @@ html[data-theme="dark"] .today q{color:#5CC79B}html[data-theme="dark"] .today b{
 .prose details>:not(summary),.src>:not(summary){padding:0 16px;font-size:14px;line-height:1.9;color:var(--soft)}
 .prose details>:last-child,.src>:last-child{padding-bottom:14px}
 .src ul,.box ul{margin:0;padding-inline-start:1.3em}.tell li{margin-bottom:14px}.vs mark{background:var(--goldbg);color:inherit;border-radius:4px;box-shadow:0 0 0 2px var(--goldbg)}
-.src ol{margin:0;padding-inline-start:2.2em}
+.src ol{list-style:arabic-indic;margin:0;padding-inline-start:2.2em}
 .src li{margin-bottom:8px}
 .vs{margin:4px 0 18px;padding:16px 18px;border-radius:18px;background:#FEFCF5;box-shadow:0 0 0 1px rgba(169,140,95,.3)}
 html[data-theme="dark"] .vs{background:#201C16;box-shadow:0 0 0 1px rgba(201,174,126,.22)}

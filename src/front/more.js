@@ -114,7 +114,7 @@ async function viewAll(id, g) {
   const line = (l, t) => t ? `<p><b>${l}</b> ${inline(t)}</p>` : '';
   const one = v => {
     const q = Array.isArray(v.t) ? v.t.join(' ') : v.t || '', e = v.e && E[v.e], to = e ? `e-${id}--${v.e}` : v.x && IX.sec[v.x] ? `e-${v.x}--${v.xid}` : '';
-    const tag = [G[gOf(v)], v.tg || v.tag, v.r === 'B' && id === 'mathal' ? 'قول بعض المفسرين' : ''].filter(Boolean).join('، ');
+    const tag = [G[gOf(v)], v.tg || v.tag, id === 'insan' ? ((d.lb || {}).trait || {})[v.tr] : '', id === 'insan' ? ((d.lb || {}).kind || {})[v.k] : '', v.r === 'B' && id === 'mathal' ? 'قول بعض المفسرين' : ''].filter(Boolean).join('، ');
     return `<section class="al"><small class="al-t">${esc(tag)}</small>${q ? verseBlock(v.s, v.a, q) : `<p class="al-w">«${esc(v.w)}» <a href="${ayahHref(v.s, v.a)}">${refText(v.s, v.a)}</a></p>`}
       ${id === 'mathal' ? line('لمن ضُرب:', v.l) + line('الصورة:', v.p) + line('المعنى:', v.m) : id === 'wuud' ? line('الموعود:', v.w) + line('الشرط:', v.sh) + line('الوعد:', v.wd) : ''}
       ${typeof v.d === 'string' ? `<p>${inline(v.d)}</p>` : v.d && v.d.q ? `<p>«${esc(v.d.q)}» <small class="rf2">${esc(v.d.n)}</small></p>` : ''}${v.src && v.src.q ? `<p>«${esc(v.src.q)}» <small class="rf2">${esc(v.src.n)}</small></p>` : ''}
@@ -127,7 +127,7 @@ async function viewAll(id, g) {
   const body = () => { const L = cur === '*' ? x.items : x.items.filter(v => gOf(v) === cur); return `<div id="lst" class="als">${L.slice(0, shown).map(one).join('')}${L.length > shown ? moreBtn() : ''}</div>`; };
   const put = first => { if (!first) $('lst').outerHTML = body(); fixLinks($('lst')); quranMarks($('lst')); const b = $('more'); if (b) b.onclick = () => { shown += 40; SS.set('p2-sh-all-' + id, shown); put(); }; };
   document.title = title;
-  paint(topbar(title, par, aaBtn()) + `<div class="pg-h fr"><h1>${esc(title)}</h1></div>` + (gs.length > 1 ? chipsHTML([['*', 'الكل']].concat(gs), cur) : '') + body() + (left ? (x.kinds ? '<h2 class="grp pad">آيات لم تُحسب هنا، وسبب ذلك</h2>' : '') + left : ''));
+  paint(topbar(title, par, aaBtn()) + `<div class="pg-h fr"><h1>${esc(title)}</h1></div>` + (gs.length > 1 ? chipsHTML([['*', 'الكل']].concat(gs), cur) : '') + body() + '<p class="empty">الجمع جهد بشري، وقد يفوت منه موضع.</p>' + (left ? (x.kinds ? '<h2 class="grp pad">آيات لم تُحسب هنا، وسبب ذلك</h2>' : '') + left : ''));
   wireChips('all-' + id, k => { cur = k; shown = 30; SS.del('p2-sh-all-' + id); put(); const c = view().querySelector('.chips'); if (scrollY > c.offsetTop) window.scrollTo(0, c.offsetTop); });
   put(true);
 }
@@ -218,13 +218,13 @@ function viewDaftar() {
   document.title = 'دفتر تدبّري';
   paint(topbar('دفتر تدبّري', 'me') + `<div class="pg-h fr"><h1>دفتر تدبّري</h1></div>
     <form class="nb-f" id="nbF"><textarea id="nbT" rows="3" maxlength="4000" aria-label="اكتب في دفتر تدبّري" placeholder="اكتب هنا"></textarea><button class="btn" type="submit">احفظ</button></form>
-    ${L.map(n => `<div class="sv nt"><div><span class="kk">${esc([n.w, dateAR(n.at)].filter(Boolean).join('، '))}</span><p>${esc(n.t).replace(/\n/g, '<br>')}</p>${n.h && isRoute(n.h) && !isOff(n.h) ? `<a class="nt-go" href="#${esc(n.h)}">افتح موضعها${I.chev}</a>` : ''}</div><button type="button" data-n="${esc(n.id)}" aria-label="احذفها من دفتري">${I.x}</button></div>`).join('')}
+    ${L.map(n => `<div class="sv nt"><div><span class="kk">${esc([n.w, n.at && dateAR(n.at)].filter(Boolean).join('، '))}</span><p>${esc(n.t).replace(/\n/g, '<br>')}</p>${n.h && isRoute(n.h) && !isOff(n.h) ? `<a class="nt-go" href="#${esc(n.h)}">افتح موضعها${I.chev}</a>` : ''}</div><button type="button" data-n="${esc(n.id)}" aria-label="احذفها من دفتري">${I.x}</button></div>`).join('')}
     ${L.length ? '<button class="more" type="button" id="nbD">نزّل دفتري</button>' : ''}`);
   const v = view(), ta = $('nbT'); ta.oninput = () => grow1(ta);
   $('nbF').onsubmit = e => { e.preventDefault(); const t = ta.value.trim(); if (!t) return ta.focus(); jset(NKEY, [{ id: 'n' + Date.now().toString(36), t, at: Date.now() }].concat(notes())); toast('حُفظت في دفترك.'); viewDaftar(); };
   v.querySelectorAll('[data-n]').forEach(b => { let armed = 0; b.onclick = () => { if (!armed) { armed = 1; b.classList.add('arm'); b.textContent = 'احذف'; setTimeout(() => { if (b.isConnected) { armed = 0; b.classList.remove('arm'); b.innerHTML = I.x; } }, 3000); return; } jset(NKEY, notes().filter(n => n.id !== b.dataset.n)); toast('حُذفت من دفترك.'); viewDaftar(); }; });
   if ($('nbD')) $('nbD').onclick = () => {
-    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\uFEFF' + 'دفتر تدبّري\n\n' + L.map(n => [n.w, dateAR(n.at)].filter(Boolean).join('، ') + '\n' + n.t).join('\n\n')], { type: 'text/plain;charset=utf-8' }));
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\uFEFF' + 'دفتر تدبّري\n\n' + L.map(n => [n.w, n.at && dateAR(n.at)].filter(Boolean).join('، ') + '\n' + n.t).join('\n\n')], { type: 'text/plain;charset=utf-8' }));
     a.download = 'دفتر-تدبري.txt'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   };
 }

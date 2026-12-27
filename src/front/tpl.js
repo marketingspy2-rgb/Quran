@@ -160,6 +160,7 @@ async function viewSec(id, g) {
   const body = () => { const L = sel(); return `<div id="lst">${(K === 'rizma' ? Z.list : SW.list)(L.slice(0, shown)) + (L.length > shown ? moreBtn() : '')}</div>`; };
   const wire = () => { const b = $('more'); if (b) b.onclick = () => { shown += 60; SS.set('p2-sh-' + id, shown); $('lst').outerHTML = body(); wire(); }; };
   paint(bar() + (K === 'rizma' ? Z.secHead(id) : '') + (o.groups.length > 1 ? chipsHTML([['*', 'الكل']].concat(o.groups), cur) : '') + (id === 'prophets' ? `<a class="sec-all" href="#pduas">${I.book || I.mushaf}<span>أدعية الأنبياء</span>${I.chev}</a>` : '') + (M.all[id] ? `<a class="sec-all" href="#all-${id}">${I.mushaf}<span>كل المواضع في المصحف</span>${I.chev}</a>` : '') + body());
+  if (id === 'prophets') view().insertAdjacentHTML('beforeend', '<p class="empty">الترتيب تقريبي، على المشهور عند أهل العلم.</p>');
   if (!lastNavBack) SS.del('p2-sh-' + id);
   wireChips('sec-' + id, k => { cur = k; shown = 40; SS.del('p2-sh-' + id); $('lst').outerHTML = body(); wire(); const c = view().querySelector('.chips'), y = c.offsetTop; if (scrollY > y) window.scrollTo(0, y); });
   wire();

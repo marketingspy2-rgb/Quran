@@ -120,6 +120,8 @@ const PARTS = {
     await has('e-shubuhat--' + await first('shubuhat', 'i.who'), ['يطرحها غالبًا']);
     await has('e-qadfaalt--' + await first('qadfaalt', "i.kan && i.kan.tag === 'sahih'"), ['حديث صحيح']);
     await has('w--zawj-imraa', ['تنبيه', 'هذا استقراء لباحثين معاصرين']);
+    await has('e-awla--adafan-mudaafa', ['ليس للقيد مفهوم', 'ما لا يُخرجه القيد من الحكم'], ['من الأدنى إلى الأعلى']); await has('e-awla--qadhf-arrijal', ['بالمساواة']);
+    await has('e-fadl--qirat', ['أما الأجر نفسه فغيب']); assert.ok(/حال المكذّب/.test(await at('all-insan', '#lst .al')) || await p.evaluate(async () => { const d = await secList('insan'); return !!d.lb.kind.mukadhdhib; }));
     const lens = await at('sec-manahij--lens', '#lst a'); assert.ok(/كيف شرح المفسرون/.test(lens)); await has('e-manahij--lens-1-5', ['الطبري، جامع البيان', 'التفسير الميسر']);
     // a prophet's story: its sources on every episode, and everything about it after the last one
     const n = await p.evaluate(() => IX.prophet.hud.parts);
@@ -197,15 +199,17 @@ const PARTS = {
     await p.goto(base + '#sec-sira'); await until(p, () => /قريبًا/.test(document.querySelector('#view').innerText), null, 'a coming section says so');
     await p.goto(base + 's/quraysh'); await wait(p, 900); assert.ok(!(await p.$('#view .prose')), 'a hidden surah has no story: ' + p.url() + (await text(p)).slice(0, 80));
     // on again, and a corrected text: the entry is read from the corrected file, and a corrected title reaches the lists
-    const W = await p.evaluate(() => M.wonders[0]);
-    await server.kv.put('text-edits', JSON.stringify({ files: { 'extra/mathal.json': [{ from: 'حصن من خيوط', to: 'حصن من خيوط واهية', n: 0 }], 'wonders.json': [{ from: 'x', to: 'y', n: 0, was: W[2], now: 'عنوان مصحح للتجربة' }] } }));
+    const W = JSON.parse(require('fs').readFileSync(path.join(dir, 'prophets/index.json'), 'utf8')).duas[0].note.slice(0, 60); // (a change with the words around it)
+    await server.kv.put('text-edits', JSON.stringify({ files: { 'extra/mathal.json': [{ from: 'حصن من خيوط', to: 'حصن من خيوط واهية', n: 0 }], 'prophets/index.json': [{ from: 'x', to: 'y', n: 0, was: 'يوسف', now: 'يوسف عليه السلام' }, { from: 'x', to: 'y', n: 0, was: W, now: W.replace('شوف', 'انظر') }] } }));
     await server.kv.put('notes', JSON.stringify({ v: 1, notes: [{ id: 'n1', slug: 'quraysh', quote: 'قريش', text: 'شرح أضافه المحرر', prefix: '', suffix: '', src: '' }] }));
     await set({ v: 3 });
     const q = await visit({ 'p2-tpl': 'rizma' });
     await q.goto(base + '#kids'); await q.waitForSelector('#kids .k-home'); assert.strictEqual(new URL(q.url()).pathname, '/classic.html');
     await q.evaluate(() => { location.hash = '#home'; }); await until(q, () => location.pathname === '/' && document.documentElement.classList.contains('in-m'), null, 'and leads back to the app');
     await q.goto(base + '#e-mathal--ankabut'); await until(q, () => /خيوط واهية/.test(document.querySelector('#view').innerText), null, 'the correction shows');
-    await q.goto(base + '#sec-wonders'); await until(q, () => /عنوان مصحح للتجربة/.test(document.querySelector('#view').innerText), null, 'a corrected title shows in its section');
+    await q.goto(base + '#sec-prophets'); await until(q, () => /يوسف عليه السلام/.test(document.querySelector('#view').innerText), null, 'a corrected name shows in its section');
+    assert.strictEqual(await q.evaluate(() => IX.surah[12].name), 'يوسف', 'and nowhere else');
+    await q.goto(base + '#pduas'); await until(q, () => /انظر كيف بدوا/.test(document.querySelector('#view').innerText), null, 'a corrected sentence shows in its copy');
     await q.goto(base + '#s-quraysh'); await q.waitForSelector('.prose .g.n'); await q.click('.prose .g.n'); await until(q, () => /شرح أضافه المحرر/.test(document.querySelector('#gl').textContent), null, 'an explanation the editor added opens');
   },
 

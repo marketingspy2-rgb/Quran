@@ -79,7 +79,7 @@ function markAt(s, a) {
 const TOP = [['wd', 'الكلمة'], ['names', 'من أسمائها'], ['tr', 'الصفة'], ['feel', 'الشعور'], ['qawl', 'السؤال كما يُقال'], ['scene', 'المشهد'], ['who', 'من دعا به'], ['when', 'متى'], ['known', 'كيف ذكرهم القرآن'], ['where', 'المكان'], ['animal', 'الحيوان'], ['role', 'الدور'], ['nm', 'الاسم'], ['mean', 'المعنى'], ['shart', 'الشرط'], ['wad', 'الوعد'], ['amal', 'العمل'], ['ajr', 'الأجر'], ['trait', 'الصفة'], ['dhidd', 'وضدها'], ['mir', 'متى تشعر بها؟'], ['book', 'الكتاب'], ['kind', 'نوع الكتاب'], ['died', 'الوفاة']];
 const BOTTOM = [['athar', 'أثره عليك'], ['do', 'كيف تطبّقها'], ['ilaj', 'العلاج'], ['alan', 'اليوم'], ['mawqif', 'موقف'], ['imsak', 'أمسك نفسك'], ['ghayrak', 'وغيرك'], ['sual', 'سؤال لك'], ['think', 'فكّر'], ['you', 'وأنت؟'], ['fakkir', 'فكّر'], ['jawab', 'الجواب باختصار'], ['ant', 'وأنت تقرأ'], ['ulama', 'قال العلماء'], ['adab', 'متى تستعمله'], ['tard', 'الفرق'], ['words', 'الكلمات'], ['qarn', 'الشيطان والنفس'], ['swap', 'لو بدّلت الكلمة'], ['jadwal', 'الصورة ومعناها'], ['kamin', 'مثل كامن'], ['miqyas', 'بالأرقام'], ['takhayyal', 'تخيّل'], ['qr', 'القراءات'], ['faces', 'وجوه الكلمة'], ['steps', 'الخطوات'], ['rasm', 'في الرسم'], ['cut', 'أين تقف؟'], ['end', 'الخاتمة'], ['kan', 'كان'], ['sar', 'صار'], ['scale', 'من الأدنى إلى الأعلى'], ['tip', 'نصيحة'], ['pair', 'الآيتان'], ['ask', 'السؤال'], ['dua', 'دعاء'], ['phrase', 'العبارة'], ['lens', 'كلام كل تفسير']];
 // the same key means something else in a few sections
-const LBL = { 'duas.when': 'متى تدعو به', 'wuud.who': 'لمن هذا الوعد', 'asma.pair': 'يأتي في القرآن كثيرًا مع', 'qadfaalt.amal': 'وأنت؟' };
+const LBL = { 'duas.when': 'متى تدعو به', 'wuud.who': 'لمن هذا الوعد', 'asma.pair': 'يأتي في القرآن كثيرًا مع', 'qadfaalt.amal': 'وأنت؟', 'wuud.amal': 'جرّب اليوم', 'awla.scale': 'المنطوق والمسكوت عنه' };
 const labelOf = (sec, k, l, it) => k === 'role' && it.g === 'khuluq' ? 'الخُلُق' : LBL[sec + '.' + k] || l;
 // how sure a point is, in its section's own words: it stands under the title, where the reader sees it before the point itself
 const CERT = { thabit: 'موقعه معروف', taqribi: 'موقعه تقريبي', khilaf: 'مختلف في موقعه' };
@@ -118,6 +118,7 @@ function objLine(o) {
   return `${k ? `<b>${inline(k)}</b>` : ''}${k && v.length ? '<br>' : ''}${v.map(inline).join('<br>')}${r ? (k || v.length ? '<br>' : '') + r : ''}${o.q && typeof o.q === 'string' ? `<br>«${inline(o.q)}»` : ''}${srcLine(o.src)}`;
 }
 // the shapes a few sections have of their own
+const SCALE = { awla: ['المذكور في الآية', 'المسكوت عنه، وهو أولى بالحكم', 'من باب أولى'], musawi: ['المذكور في الآية', 'المسكوت عنه، وهو مثله تمامًا', 'بالمساواة'], qayd: ['قيد في الآية', 'ما لا يُخرجه القيد من الحكم', 'ليس للقيد مفهوم'] };
 const side = o => o && o.t ? `<p class="c"><b>${inline(o.t)}</b></p><p>${inline(o.d)}</p>${o.tag ? `<p class="c"><small class="rf2">${esc(o.tag)}</small></p>` : ''}` : '';
 const OWN = {
   qarn: L => `<table class="t3"><tr><th></th><th>الشيطان</th><th>النفس</th></tr>${L.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`,
@@ -125,6 +126,9 @@ const OWN = {
   qr: L => `<ul>${L.map(r => `<li><b class="qv">${esc(r.t)}</b><br><small class="rf2">${esc(r.who)}</small><br>${inline(r.m)}${r.rt ? `<br><span class="qv qf">${esc(r.rt)}</span>${r.rn ? ` <small class="rf2">(${esc(r.rn)})</small>` : ''}` : ''}</li>`).join('')}</ul>`,
   end: o => o.lead ? `<p class="qv c">${esc(o.lead)} <mark>${esc(o.end)}</mark></p><p class="c"><small class="rf2">${refText(o.s, o.a)}</small></p>` : '',
   pair: o => o.t && o.m && o.m.q ? `<p class="c"><b>آية تحتاج إلى تأمل</b></p>${verseBlock(o.t.s, o.t.a, o.t.q)}<p class="c"><b>الآية الواضحة التي تبيّنها</b></p>${verseBlock(o.m.s, o.m.a, o.m.q)}` : '',
+  // the Quran names one thing: another is more entitled to its ruling, or equal to it, or the wording does not let it out
+  scale: o => { const [a, b, k] = SCALE[o.k] || SCALE.awla; return `<table class="t3 two"><tr><th>${a}</th><th>${b}</th></tr><tr><td>${inline(o.from)}</td><td>${inline(o.to)}</td></tr></table><p class="c"><b>${k}</b></p>`; },
+  miqyas: L => `<ul>${L.map(m => `<li><b>${esc(m.n)}</b><br>${esc(m.t)}</li>`).join('')}</ul><p><small class="rf2">هذه أرقام الشيء الدنيوي الذي جاء في الحديث. أما الأجر نفسه فغيب، نؤمن به كما أخبر النبي صلى الله عليه وسلم، ولا نعطيه رقمًا.</small></p>`,
   kan: o => side(o), sar: o => side(o),
   lens: L => `<ul>${L.map(x => `<li><b>${esc(x.n)}</b><br>«${esc(x.q)}»<br>${inline(x.say)}</li>`).join('')}</ul>`,
   kamin: o => `<p class="c"><b>«${esc(o.m)}»</b></p><p>${esc(o.n)}${o.p ? '، ' + AR(o.p) : ''}: «${esc(o.q)}»</p>`,

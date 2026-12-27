@@ -22,7 +22,7 @@ const RM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // counted nouns in Arabic: one, two, 3–10 take the plural, 11–99 the singular (accusative), and a hundred's own 0–2
 // the singular again («١٠٢ آية», «١٠٣ آيات», «١١٠ آيات»)
 const NOUN = {
-  aya: ['آية واحدة', 'آيتان', 'آيات', 'آية'], sura: ['صورة واحدة', 'صورتان', 'صور', 'صورة'], daqiqa: ['دقيقة واحدة', 'دقيقتان', 'دقائق', 'دقيقة'],
+  aya: ['آية واحدة', 'آيتان', 'آيات', 'آية'], pic: ['صورة واحدة', 'صورتان', 'صور', 'صورة'], daqiqa: ['دقيقة واحدة', 'دقيقتان', 'دقائق', 'دقيقة'],
   halqa: ['حلقة واحدة', 'حلقتان', 'حلقات', 'حلقة'], qissa: ['قصة واحدة', 'قصتان', 'قصص', 'قصة'],
   yawm: ['يوم واحد', 'يومان', 'أيام', 'يومًا', 'يوم'], madda: ['مادة واحدة', 'مادتان', 'مواد', 'مادة'],
   khatm: ['ختم واحد', 'ختمان', 'أختام', 'ختمًا', 'ختم'], safha: ['صفحة واحدة', 'صفحتان', 'صفحات', 'صفحة'], latifa: ['لطيفة واحدة', 'لطيفتان', 'لطائف', 'لطيفة'],
@@ -57,7 +57,7 @@ const I = {
 const DATA = {};
 // every file is fetched once and kept while the app is open; one that failed is asked for again the next time
 const fetchOnce = (p, how) => DATA[p] || (DATA[p] = fetch(p).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return r[how](); }).catch(e => { delete DATA[p]; throw e; }));
-const getJSON = p => /^front\//.test(p) && !DATA[p] ? (DATA[p] = fetchOnce(p, 'json').then(recopy)) : fetchOnce(p, 'json'), getText = p => fetchOnce(p, 'text');
+const getJSON = p => /^front\//.test(p) && !DATA[p] ? (DATA[p] = fetchOnce(p, 'json').then(d => recopy(p, d))) : fetchOnce(p, 'json'), getText = p => fetchOnce(p, 'text');
 // a section's list and its entries. When the control panel has corrected a section's text, the corrected file is
 // extra/<id>.json itself (the Worker names those sections in the page): the list and the entries then come from it.
 const edited = id => (CFG.edited || []).includes(id);
@@ -80,14 +80,26 @@ const isOff = h => { const id = secOfRoute(h); return !!id && !IX.sec[id]; };
 const M = META;
 const IX = {};
 // The control panel's corrections reach the texts' own files; this app also keeps copies of some of those texts (titles in
-// META, the lists under front/). The page brings each correction as [as it was, as it is now], and a copy that is that whole text follows.
-const FIX = new Map((CFG.fix || []).filter(x => Array.isArray(x) && x[0] && typeof x[1] === 'string'));
-function recopy(o) {
-  if (FIX.size && o && typeof o === 'object') for (const k of Object.keys(o)) { const v = o[k]; if (typeof v === 'string') { let t = v.trim(), n = 0; while (FIX.has(t) && n++ < 9) t = FIX.get(t); if (n) o[k] = t; } else recopy(v); }
-  return o;
+// META, the lists under front/). The page brings each file's corrections as [as it was, as it is now], each a whole short
+// text or a change with the words around it, and only the copies made from that file follow.
+const FIX = Object.entries(CFG.fix && typeof CFG.fix === 'object' ? CFG.fix : {}).map(([f, L]) => {
+  const m = /^(prophets|tadabbur|lataif|extra)\/([a-z-]+)/.exec(f); if (!m || !Array.isArray(L)) return null;
+  return { id: m[1] === 'extra' ? m[2] : m[1], file: m[2], L: L.filter(x => Array.isArray(x) && x[0] && typeof x[1] === 'string') };
+}).filter(Boolean);
+const fixT = (L, t) => { for (const [a, b] of L) if (t.trim() === a) t = b; else if (a.length > 23 && t.includes(a)) t = t.replace(a, () => b); return t; };
+function fixIn(L, o) { if (o && typeof o === 'object') for (const k of Object.keys(o)) if (typeof o[k] === 'string') o[k] = fixT(L, o[k]); else fixIn(L, o[k]); }
+function recopy(p, d) {
+  for (const { id, file, L } of FIX) {
+    if (p === 'META') { if (id === 'prophets') fixIn(L, d.prophets); else if (id === 'tadabbur') fixIn(L, d.journeys.filter(j => j.id === file)); else { fixIn(L, d.peek[id]); if (id === 'names') fixIn(L, d.names); } }
+    else if (/^front\/pro\//.test(p)) { if (id === 'prophets') fixIn(L, d); }
+    else if (p === 'front/days.json') { if (id === 'tadabbur') fixIn(L, d.filter(r => r[0] === file)); }
+    else if (p === 'front/search.json') { const at = id === 'prophets' ? '#p/' : '#' + id + '/'; fixIn(L, d.filter(r => String(r[2]).startsWith(at))); }
+    else if (/^front\/rel\//.test(p)) for (const rows of Object.values(d)) fixIn(L, rows.filter(r => r[4] === id));
+  }
+  return d;
 }
 function indexMeta() {
-  recopy(M);
+  recopy('META', M);
   IX.surah = Object.create(null); M.surahs.forEach(s => (IX.surah[s.n] = s));
   IX.page = Object.create(null); M.pages.forEach(p => (IX.page[p.pg] = p));
   // (never all of them: the app needs at least one story to stand on)
@@ -145,9 +157,9 @@ function mapLive(h) {
   if ((m = /^wonders\/([a-z0-9-]+)(?:\/([a-z0-9-]+))?$/.exec(h))) return m[1] === 'c' ? 'sec-wonders--' + (m[2] || '') : m[1] === 'saved' ? 'saved' : filmOf('wonders', m[1]) ? 'f-wonders--' + m[1] : 'w--' + m[1];
   if ((m = /^tadabbur\/([a-z0-9-]+)(?:\/([a-z0-9-]+))?$/.exec(h))) return m[1] === 'd' && m[2] ? dayOfYear(+m[2] || 1) : m[1] === 'j' && m[2] ? 'j--' + m[2] : m[1] === 'journal' ? 'daftar' : IX.journey[m[1]] ? (m[2] ? `t--${m[1]}--${m[2]}` : 'j--' + m[1]) : 'sec-tadabbur';
   if ((m = /^jalsa\/(\d+)$/.exec(h))) return dayOfYear(+m[1]);
-  if (/^jalsa\//.test(h)) return 'today';
   if (h === 'prophets/duas') return 'pduas';
   if ((m = /^jalsa\/s\/(\d+)$/.exec(h)) && IX.surah[m[1]]) return 'rs-' + m[1];
+  if (/^jalsa\//.test(h)) return 'today';
   if ((m = /^([a-z]+)\/saved$/.exec(h)) && IX.sec[m[1]]) return 'saved';
   if ((m = /^words\/([a-z]+)(?:\/([^/]+))?/.exec(h))) return m[2] ? { r: 'wr--' + m[2], f: 'wf--' + m[2], m: 'wm--' + m[2], s: 'find--' + m[2] }[m[1]] || 'sec-words--all' : 'sec-words--' + ({ f: 'furuq', m: 'maps', all: 'all' }[m[1]] || 'all');
   if (/^(?:journey|library|home|mushaf)\//.test(h)) return mapLive(h.split('/')[0]);
@@ -476,12 +488,13 @@ function takeOver() {
 // everything written in دفتر تدبّري, in the daily tadabbur and under the tadabbur questions
 function takeNotes(old) {
   if (LS.get('p2-notes')) return;
-  const L = [], when = x => { const t = Date.parse(x); return isNaN(t) ? Date.now() : t; }, put = (t, at, o) => { t = String(t || '').trim(); if (t && !L.some(n => n.t === t)) L.push({ id: 'o' + L.length, t, at, ...o }); };
+  const L = [], when = x => { const t = Date.parse(x); return isNaN(t) ? Date.now() : t; }, put = (t, at, o) => { t = String(t || '').trim(); if (t && !L.some(n => n.t === t && n.h === o.h)) L.push({ id: 'o' + L.length, t, at, ...o }); };
   for (const n of arr(old('qisas-rihla-v1').notes)) { const h = mapLive(String(n.href || '').replace(/^#/, '')); put(n.t, +n.at || when(n.at), { ...(h && isRoute(h) ? { h } : {}), ...(n.title ? { w: n.title } : {}) }); }
   const td = old('qisas-tadabbur-v1').notes || {};
-  for (const d of Object.keys(td)) { const h = dayOfYear(+d || 1), m = /^t--([a-z0-9-]+)--(\d+)$/.exec(h); put(td[d] && td[d].t, when(td[d] && (td[d].up || td[d].at)), m ? { h, w: IX.journey[m[1]].days[m[2] - 1][0] } : {}); }
+  for (const d of Object.keys(td)) { const h = dayOfYear(+d || 1), m = /^t--([a-z0-9-]+)--(\d+)$/.exec(h); put(td[d] && td[d].t, when(td[d] && (td[d].up || td[d].at)), m ? { h, w: ((IX.journey[m[1]] || { days: [] }).days[m[2] - 1] || [])[0] } : {}); }
   const tq = old('qisas-extra-v1').tq || {};
-  for (const id of Object.keys(tq)) put(tq[id], Date.now(), { h: 'e-asila--' + id });
+  for (const id of Object.keys(tq)) put(tq[id], 0, { // (the older app kept no date for these)
+    h: 'e-asila--' + id });
   if (L.length) jset('p2-notes', L.sort((a, b) => b.at - a.at));
 }
 // saved entries, lata'if and wonders were kept by number alone: their titles come from the sections' lists
