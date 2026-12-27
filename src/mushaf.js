@@ -201,7 +201,7 @@ const ICO = {
   down: svg('M6 9l6 6 6-6'),
 };
 // the page number cartouche (wider when it carries the hizb)
-const CART = w => `<svg viewBox="0 0 ${w} 38" preserveAspectRatio="none" aria-hidden="true"><path d="M18 2 H${w - 18} q8 0 14 8 l4 9 l-4 9 q-6 8 -14 8 H18 q-8 0 -14 -8 l-4 -9 l4 -9 q6 -8 14 -8z" fill="#EFE3C8" stroke="#8A6A36" stroke-width="1.4"/><path d="M22 7 H${w - 22} q6 0 10 6 l3 6 l-3 6 q-4 6 -10 6 H22 q-6 0 -10 -6 l-3 -6 l3 -6 q4 -6 10 -6z" fill="#FBF6EA" stroke="#8A6A36" stroke-width="1"/><circle cx="9" cy="19" r="2.4" fill="#8A6A36"/><circle cx="${w - 9}" cy="19" r="2.4" fill="#8A6A36"/></svg>`;
+const CART = w => `<svg viewBox="0 0 ${w} 38" preserveAspectRatio="none" aria-hidden="true"><path d="M18 2 H${w - 18} q8 0 14 8 l4 9 l-4 9 q-6 8 -14 8 H18 q-8 0 -14 -8 l-4 -9 l4 -9 q6 -8 14 -8z" fill="#EFE3C8" stroke="#9C7E4E" stroke-width="1.4"/><path d="M22 7 H${w - 22} q6 0 10 6 l3 6 l-3 6 q-4 6 -10 6 H22 q-6 0 -10 -6 l-3 -6 l3 -6 q4 -6 10 -6z" fill="#FBF6EA" stroke="#9C7E4E" stroke-width="1"/><circle cx="9" cy="19" r="2.4" fill="#9C7E4E"/><circle cx="${w - 9}" cy="19" r="2.4" fill="#9C7E4E"/></svg>`;
 let PG = 0, LINES = null, NEXTK = null, pageEl = null, want = null, turnDir = 0, chrome = false;
 function routeOf(h) {
   const m = /^m(\d{1,3})(?:\/(\d{1,3}:\d{1,3}))?$/.exec(h);
@@ -221,14 +221,16 @@ async function showPage(el, h) {
       chrome = !want;   // coming in: the bars show the way back until the first tap or turn
     }
     el.classList.toggle('chrome', chrome);
-    $('mpStage').innerHTML = `<p class="mp-wait">صفحة ${AR(r.pg)}</p>`;
+    const st0 = $('mpStage'), wt = setTimeout(() => { if (PG === r.pg && !LINES) st0.innerHTML = `<p class="mp-wait">صفحة ${AR(r.pg)}</p>`; }, fresh ? 0 : 450);
     try {
       const [L] = await Promise.all([layout(r.pg), font(r.pg), layoutNeedsBism(r.pg), bsml().catch(() => null), names().catch(() => null)]);
       // is the page's last ayah finished here? (its number is drawn only then)
       const nx = byPg[r.pg + 1] ? await layout(r.pg + 1).catch(() => null) : null;
+      clearTimeout(wt);
       if (PG !== r.pg) return;
       LINES = L.l; NEXTK = nx ? pageKeys(nx.l)[0] : null;
     } catch (e) {
+      clearTimeout(wt);
       if (PG === r.pg) $('mpStage').innerHTML = `<p class="mp-wait">ما قدرنا نفتح الصفحة الحين. <a href="#${p.slug}">اقرأ شرحها</a></p>`;
       return;
     }
@@ -239,7 +241,7 @@ async function showPage(el, h) {
   hint();
   explain(p);
   // the pages on either side, ready for a swipe
-  setTimeout(() => [r.pg + 1, r.pg - 1].forEach(n => { if (byPg[n]) { layout(n).catch(() => {}); font(n).catch(() => {}); } }), 600);
+  setTimeout(() => [r.pg + 1, r.pg - 1].forEach(n => { if (byPg[n]) { layout(n).catch(() => {}); font(n).catch(() => {}); if (byPg[n + 1]) layout(n + 1).catch(() => {}); } }), 300);
   if (want) { const k = want; want = null; requestAnimationFrame(() => openPop(k, true)); }
 }
 // pages with a basmala line need the page 1 font too
@@ -314,7 +316,7 @@ function hint() {
 }
 
 // the explanation over the page
-let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, fromHash = false, at = null;
+let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = false, lx = 0, lt = 0, vx = 0, fromHash = false, at = null;
 async function openPop(k, viaHash) {
   const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl) return;
   open = k; fromHash = !!viaHash; band(k);
@@ -392,20 +394,41 @@ function wire(el) {
   // hold an ayah to open its explanation; a sideways swipe turns the page; a plain tap shows or hides the bars
   st.onpointerdown = e => {
     if (open) return;
-    x0 = e.clientX; y0 = e.clientY; t0 = Date.now(); held = false;
+    x0 = lx = e.clientX; y0 = e.clientY; t0 = Date.now(); lt = e.timeStamp; vx = 0; held = false; drag = false;
     const w = e.target.closest && e.target.closest('.w[data-k]'); clearTimeout(timer); timer = 0;
     if (!w) return;
     const k = w.dataset.k;
     timer = setTimeout(() => { timer = 0; held = true; band(k, true); setTimeout(() => openPop(k), 110); }, 350);
   };
-  st.onpointermove = e => { if (timer && x0 != null && Math.hypot(e.clientX - x0, e.clientY - y0) > 12) { clearTimeout(timer); timer = 0; } };
+  st.onpointermove = e => {
+    if (x0 == null || held || open) return;
+    const dx = e.clientX - x0, dy = e.clientY - y0;
+    if (timer && Math.hypot(dx, dy) > 12) { clearTimeout(timer); timer = 0; }
+    if (!drag && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { drag = true; if (pageEl) pageEl.classList.remove('snap', 'turn-l', 'turn-r'); }
+    if (drag && pageEl) {
+      // past the first or last page the page only gives a little
+      const end = !byPg[PG + (dx > 0 ? 1 : -1)], x = end ? dx * .25 : dx;
+      pageEl.classList.add('drag'); pageEl.style.transform = `translateX(${x}px)`; pageEl.style.opacity = end ? '' : String(1 - Math.min(.5, Math.abs(dx) / innerWidth * .6));
+      vx = (e.clientX - lx) / Math.max(1, e.timeStamp - lt); lx = e.clientX; lt = e.timeStamp;
+    }
+  };
   st.onpointerup = st.onpointercancel = e => {
     if (timer) { clearTimeout(timer); timer = 0; }
     if (x0 == null) return;
     const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+    const was = drag; drag = false;
     if (held || open) return;
     // a sideways swipe turns the page: to the right is the next page, as in a printed mushaf
-    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.3 && Date.now() - t0 < 900) turn(dx > 0 ? 1 : -1);
+    if (was && pageEl) {
+      const d = dx > 0 ? 1 : -1, pg = pageEl;
+      pg.classList.remove('drag'); pg.classList.add('snap');
+      if (byPg[PG + d] && e.type === 'pointerup' && (Math.abs(dx) > innerWidth * .2 || (Math.abs(dx) > 40 && Math.abs(vx) > .35 && Math.sign(vx) === d))) {
+        pg.style.transform = `translateX(${d * innerWidth}px)`; pg.style.opacity = '0';
+        setTimeout(() => turn(d), 150);
+      } else { pg.style.transform = ''; pg.style.opacity = ''; }
+      return;
+    }
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.3) turn(dx > 0 ? 1 : -1);
     else if (e.type === 'pointerup' && Math.hypot(dx, dy) < 10) setChrome(!chrome);
   };
   st.oncontextmenu = e => e.preventDefault();
@@ -424,7 +447,7 @@ addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if 
 // or a carousel of the whole explanation with its headings and coloured verses. Drawn on a canvas in the page's own fonts, so
 // the picture matches what the reader sees; shared with the link that opens this ayah (#m546/59:5).
 const SHARE = (() => {
-  const C = { paper: '#FFFFFF', ink: '#0A0806', soft: '#7A6342', gold: '#8A6A36', beige: '#E6D3A8', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
+  const C = { paper: '#FCF9F1', ink: '#1C1814', soft: '#93795A', gold: '#9C7E4E', beige: '#EADCBD', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
   const V = 'Vazirmatn', HEAD = '#2D5A8C', VERSE = '#1E7A55';
   let K = null, PGN = 0, L = null, paras = [], rich = [], mode = 'pic', size = 'story', imgs = [];
   const el = () => $('mpShr');
@@ -501,7 +524,7 @@ const SHARE = (() => {
     const bw = w / 8, s = +K.split(':')[0];
     ctx.save();
     ctx.fillStyle = C.beige; ctx.fillRect(cx - w / 2 + w * .006, cy - bw * .43, w * .988, bw * .86);
-    ctx.fillStyle = '#FFFDF6'; ctx.beginPath(); ctx.ellipse(cx, cy, w * .245, bw * .33, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#FDF9F0'; ctx.beginPath(); ctx.ellipse(cx, cy, w * .245, bw * .33, 0, 0, Math.PI * 2); ctx.fill();
     ctx.font = `${bw}px qbs`; ctx.fillStyle = C.gold; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     const fw = ctx.measureText(FRAME).width; ctx.save(); ctx.translate(cx, cy); ctx.scale(w / fw, 1); ctx.fillText(FRAME, 0, 0); ctx.restore();
     ctx.font = `${bw * .6}px qsn`; ctx.fillStyle = '#2E2418'; ctx.direction = 'rtl'; ctx.fillText(SN(s), cx, cy);
