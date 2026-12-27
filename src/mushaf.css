@@ -108,7 +108,7 @@
 .mp-num span{position:relative}
 .mp-pt{flex:1;min-width:0;line-height:1.3}
 .mp-pt b{display:block;font:400 28px/1.35 qsn;color:#3B2F20;white-space:nowrap}
-.mp-pt small{display:block;font-size:13px;font-weight:500;color:#8C7C65}
+.mp-pt small{display:block;font-size:13px;font-weight:500;color:#8C7C65;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mp-cb{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;background:#fff!important;color:var(--brown)!important;box-shadow:0 0 0 1px rgba(169,140,95,.3)}
 .mp-cb:disabled{opacity:.35;cursor:default}
 #mpage .mp-sv[aria-pressed="true"]{background:var(--gold)!important;color:#fff!important;box-shadow:none}
@@ -185,3 +185,32 @@
 .sv-x{position:absolute;top:10px;inset-inline-end:10px;width:40px;height:40px;border:0;border-radius:50%;background:var(--surface2);color:var(--soft);cursor:pointer}
 .sv-empty{padding:18px 0}
 .sv-empty p{color:var(--soft);line-height:1.95;margin:0 0 16px}
+/* the reader's three coloured marks */
+.mp-mark{position:absolute;z-index:0;border-radius:calc(var(--lh) * .28);background:color-mix(in srgb,var(--mc) 26%,transparent);box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--mc) 70%,transparent);pointer-events:none}
+.mp-mark.flash{animation:mpMarkFlash 1.4s ease-out}
+@keyframes mpMarkFlash{0%,40%{background:color-mix(in srgb,var(--mc) 55%,transparent)}100%{background:color-mix(in srgb,var(--mc) 26%,transparent)}}
+.mp-mks{display:flex;gap:2px;flex:none}
+#mpage .mp-mkd{width:34px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+#mpage .mp-mkd::before{content:'';width:16px;height:16px;border-radius:50%;background:var(--mc);box-shadow:inset 0 0 0 1.5px rgba(40,28,12,.45)}
+#mpage .mp-mkd.off{cursor:default}#mpage .mp-mkd.off::before{background:none;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--mc) 55%,transparent)}
+.mp-cb.mp-mkb.on{color:var(--mc)!important}
+.mp-cb.mp-mkb svg{fill:currentColor;stroke:none}
+.mp-cb.mp-mkb:not(.on){color:#8A7A60!important}
+.mp-mk{padding:4px 16px 10px;border-bottom:1px solid #EADCBD}
+#mpage .mp-mk .mk-row{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:4px 0}
+#mpage .mp-mk .mk-s{display:flex;align-items:center;gap:7px;height:40px;padding:0 14px;border-radius:999px;border:1px solid #E2D3B4;background:#fff;color:#4A3F33;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+#mpage .mp-mk .mk-s i{width:14px;height:14px;border-radius:50%;background:var(--mc)}
+#mpage .mp-mk .mk-s[aria-pressed="true"]{border-color:var(--mc);box-shadow:0 0 0 2px var(--mc);background:color-mix(in srgb,var(--mc) 12%,#fff)}
+#mpage .mp-mk .mk-ed{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid #E2D3B4;background:#fff;color:#7A6342;cursor:pointer}
+#mpage .mp-mk .mk-ed svg{width:18px;height:18px}
+#mpage .mp-mk .mk-c{width:38px;height:38px;box-shadow:inset 0 0 0 1.5px rgba(40,28,12,.35);border-radius:50%;border:0;padding:0;background:var(--mc);cursor:pointer}
+#mpage .mp-mk .mk-c[aria-checked="true"]{box-shadow:0 0 0 3px #FEFCF5,0 0 0 5px var(--mc)}
+#mpage .mp-mk .mk-c:disabled{opacity:.2;cursor:default}
+#mpage .mp-mk .mk-done{display:block;margin:6px auto 0;height:38px;padding:0 22px;border-radius:999px;border:0;background:#5E4B30;color:#FEFCF5;font:inherit;font-weight:600;cursor:pointer}
+.ms-marks{display:grid;gap:8px;margin:14px 0 0}
+.ms-mark{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:var(--r-md);background:var(--surface);color:inherit;text-decoration:none;box-shadow:var(--shadow-sm,0 1px 2px rgba(0,0,0,.06))}
+.ms-mark i{width:14px;height:14px;border-radius:50%;background:var(--mc);flex:none}
+.ms-mark span{display:flex;flex-direction:column}.ms-mark small{color:var(--soft);font-size:13px}
+@media (prefers-reduced-motion:reduce){.mp-mark.flash{animation:none}}
+@media (max-width:420px){.mp-ph{gap:6px;padding-inline:10px}.mp-ph .mp-cb{width:38px;height:38px}.mp-num{width:40px;height:40px}.mp-pt b{font-size:24px}
+  #mpage .mp-mkd{width:30px}#mpage .mp-mks:not(:empty)~.mp-pill{padding:0 11px}#mpage .mp-mks:not(:empty)~.mp-pill .mp-pl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
