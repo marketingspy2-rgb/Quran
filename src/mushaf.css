@@ -124,7 +124,7 @@
 .mp-txt .qv{color:#1E7A55;font-weight:600}
 .mp-txt .mp-src{text-align:center;font-size:14.5px;margin:6px 0 0}
 .mp-txt .mp-src a{color:#8A5E1E;font-weight:600}
-.mp-end{display:flex;align-items:center;gap:10px;margin:22px 0 10px;color:var(--gold);font-size:13px;font-weight:600}
+.mp-end{display:flex;align-items:center;gap:10px;margin:22px 0 10px;color:#7A6342;font-size:13px;font-weight:600}
 .mp-end::before,.mp-end::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(169,140,95,.55),transparent)}
 .mp-fade{position:absolute;left:0;right:0;bottom:0;height:110px;background:linear-gradient(rgba(254,252,245,0),var(--paper) 72%);pointer-events:none;transition:opacity .25s}
 #mpage .mp-more{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;height:40px;padding:0 16px 0 12px;border-radius:99px;background:var(--brown);color:#FBF6EA;font-size:14px;font-weight:600;box-shadow:0 8px 20px -8px rgba(60,40,10,.6);transition:opacity .25s;animation:mp-nudge 1.8s ease-in-out infinite}

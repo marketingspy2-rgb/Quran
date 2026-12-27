@@ -394,11 +394,13 @@ function wire(el) {
   // hold an ayah to open its explanation; a sideways swipe turns the page; a plain tap shows or hides the bars
   st.onpointerdown = e => {
     if (open) return;
-    if (pageEl && pageEl.style.transform) { pageEl.classList.remove('drag'); pageEl.style.transform = ''; pageEl.style.opacity = ''; }
-    try { st.setPointerCapture(e.pointerId); } catch (_) {}
+    // while the next page is still loading, the old page has already slid out: leave it, a swipe still turns (below)
+    const ready = !!LINES;
+    if (ready && pageEl && pageEl.style.transform) { pageEl.classList.remove('drag'); pageEl.style.transform = ''; pageEl.style.opacity = ''; }
+    if (!(e.target.closest && e.target.closest('a,button'))) try { st.setPointerCapture(e.pointerId); } catch (_) {}
     x0 = lx = e.clientX; y0 = e.clientY; t0 = Date.now(); lt = e.timeStamp; vx = 0; held = false; drag = false;
     const w = e.target.closest && e.target.closest('.w[data-k]'); clearTimeout(timer); timer = 0;
-    if (!w) return;
+    if (!w || !ready) return;
     const k = w.dataset.k;
     timer = setTimeout(() => { timer = 0; held = true; band(k, true); setTimeout(() => openPop(k), 110); }, 350);
   };
@@ -406,7 +408,7 @@ function wire(el) {
     if (x0 == null || held || open) return;
     const dx = e.clientX - x0, dy = e.clientY - y0;
     if (timer && Math.hypot(dx, dy) > 12) { clearTimeout(timer); timer = 0; }
-    if (!drag && !timer && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { drag = true; if (pageEl) pageEl.classList.remove('snap', 'turn-l', 'turn-r'); }
+    if (!drag && !timer && LINES && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { drag = true; if (pageEl) pageEl.classList.remove('snap', 'turn-l', 'turn-r'); }
     if (drag && pageEl) {
       // past the first or last page the page only gives a little
       const end = !byPg[PG + (dx > 0 ? 1 : -1)], x = end ? dx * .25 : dx;
@@ -425,7 +427,7 @@ function wire(el) {
     if (was && pageEl) {
       const d = dx > 0 ? 1 : -1, pg = pageEl;
       pg.classList.remove('drag'); pg.classList.add('snap');
-      if (byPg[PG + d] && e.type === 'pointerup' && Math.abs(dx) > Math.abs(dy) * 1.2 && (Math.abs(dx) > innerWidth * .2 || (Math.abs(dx) > 40 && Math.abs(vx) > .35 && Math.sign(vx) === d))) {
+      if (byPg[PG + d] && e.type === 'pointerup' && Math.abs(dx) > Math.abs(dy) * 1.2 && (Math.abs(dx) > innerWidth * .2 || (Math.abs(dx) > 40 && e.timeStamp - lt < 100 && Math.abs(vx) > .35 && Math.sign(vx) === d))) {
         pg.style.transform = `translateX(${d * innerWidth}px)`; pg.style.opacity = '0';
         setTimeout(() => turn(d), 150);
       } else { pg.style.transform = ''; pg.style.opacity = ''; }
