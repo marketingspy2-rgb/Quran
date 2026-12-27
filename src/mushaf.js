@@ -7,6 +7,7 @@ const MUSHAF_UI = (() => {
 'use strict';
 if (typeof MUSHAF === 'undefined' || !Array.isArray(MUSHAF) || !MUSHAF.length) return undefined;
 const AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const toN = t => +String(t).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g, '') || 0;
 // (the build leaves the title out of the page list: it is always «السورة: صفحة N»)
 for (const p of MUSHAF) p.title = p.name + ': صفحة ' + AR(p.pg);
 const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -142,7 +143,7 @@ function storyLink(s) {
 const pad = n => String(n).padStart(3, '0');
 const FONTS = {}, LAY = {}, EXP = {};
 // (?e=1441: the 1441 edition replaced the 1421 files under the same names; a browser that kept an old file for a few minutes must not mix the two)
-const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2?e=1441)`, { display: 'block' }); document.fonts.add(f); return f.load(); })());
+const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2?e=1441)`, { display: 'block' }); document.fonts.add(f); return f.load().catch(e => { delete FONTS[pg]; throw e; }); })());
 const bsml = () => FONTS.bs || (FONTS.bs = (() => { const f = new FontFace('qbs', 'url(mushaf/bsml.woff2)', { display: 'block' }); document.fonts.add(f); return f.load(); })());
 const FRAME = '\uFC20';   // the title frame in QCF2BSML
 // The surah name for the title band and the window: «سورة …» as one glyph of the Complex's QCF4_QBSML font
@@ -156,7 +157,7 @@ const HIZB = {};
 HIZB_PAGES.forEach((pg, i) => { if (!HIZB[pg]) HIZB[pg] = ['', '١/٤ ', '١/٢ ', '٣/٤ '][i % 4] + 'الحزب ' + AR(Math.floor(i / 4) + 1); });
 // (the line layout comes one juz at a time: public/mushaf/l/j01.json … j30.json)
 const juzOfPg = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
-const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json?e=1441`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
+const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json?e=1441`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete LAY[j]; throw e; }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
 // the basmala line: one glyph of the page 1 font (QCF4 has three forms; the layout names the one printed)
 const BISM = b => String.fromCharCode(b > 1 ? b : 0xF8D6);
 const keysOf = a => { const [su, a1, , a2] = a.split(':').map(Number); const out = []; for (let x = a1; x <= (a2 || a1); x++) out.push(su + ':' + x); return out; };
@@ -180,9 +181,13 @@ function explain(p) {
       if (el.tagName !== 'P') continue;
       const vs = [...el.querySelectorAll('.v[data-a]')];
       let ks = [...new Set(vs.flatMap(v => keysOf(v.dataset.a)))];
+      // the printed ayah number wins when the build matched the words to another ayah that ends the same way
+      const an = el.querySelector('.anum'), su0 = ks[0] && ks[0].split(':')[0], n0 = an && toN(an.textContent);
+      if (n0 && su0 && ks.length === 1 && on.has(su0 + ':' + n0) && ks[0] !== su0 + ':' + n0) ks = [su0 + ':' + n0];
       const bare = vs.length && !el.classList.contains('cond') && vs.reduce((t, v) => t.replace(v.textContent, ''), el.textContent).replace(/[\s.،:؛!؟«»"()\d٠-٩]/g, '') === '';
       if (el.classList.contains('ayah') || (bare && ks.some(k => on.has(k)))) {
-        if (on.size && ks.some(k => on.has(k))) ks = ks.filter(k => on.has(k));
+        // a verse of another page quoted in passing: what follows still belongs to the ayah being told
+        if (on.size) { if (!ks.some(k => on.has(k))) continue; ks = ks.filter(k => on.has(k)); }
         if (ks.length) { cur = ks; first = first || ks[0]; ks.forEach(k => { verse[k] = verse[k] || el.querySelector('.v').textContent.trim(); }); }
         continue;
       }
@@ -326,7 +331,7 @@ function hint() {
 // the explanation over the page
 let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = false, lx = 0, lt = 0, vx = 0, fromHash = false, at = null;
 async function openPop(k, viaHash) {
-  const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl || !LINES) return;
+  const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl || !LINES || !pageKeys(LINES).includes(k)) return;
   open = k; fromHash = !!viaHash; band(k);
   const [su, a] = k.split(':');
   $('mpPn').innerHTML = `<span>${AR(a)}</span>`;
@@ -342,9 +347,10 @@ async function openPop(k, viaHash) {
   $('mpage').classList.add('peek'); pageEl.classList.add('peek');
   try { navigator.vibrate && navigator.vibrate(8); } catch (e) {}
   // its own page first; an ayah that crosses pages may be told on the page before or after
-  let e = await explain(p); at = p;
-  if (!e.out[k]) for (const q of [byPg[PG - 1], byPg[PG + 1]]) { const e2 = await explain(q); if (e2.out[k]) { e = e2; at = q; break; } }
+  let e = await explain(p), from = p;
+  if (!e.out[k]) for (const q of [byPg[PG - 1], byPg[PG + 1]]) { const e2 = await explain(q); if (e2.out[k]) { e = e2; from = q; break; } }
   if (open !== k) return;
+  at = from;
   const paras = e.out[k];
   // everything stays inside the popup: the ayah's sources fold open under it; an ayah told together with its neighbour
   // opens that neighbour's explanation
@@ -375,7 +381,7 @@ function closePop(quiet) {
   if (pageEl) pageEl.classList.remove('peek');
   const pop = $('mpPop');
   if (pop && open) { pop.classList.remove('on'); setTimeout(() => { if (!open) { pop.hidden = true; band(null); } }, 260); }
-  if (open && fromHash && !quiet && /^#m\d+\//.test(location.hash)) history.replaceState(null, '', '#m' + PG);
+  if (open && !quiet && /^#m\d+\//.test(location.hash)) history.replaceState(null, '', '#m' + PG);
   open = null; fromHash = false;
 }
 // saving the open explanation in «محفوظاتي»
