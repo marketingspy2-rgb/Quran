@@ -143,9 +143,12 @@ const pad = n => String(n).padStart(3, '0');
 const FONTS = {}, LAY = {}, EXP = {};
 const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2)`, { display: 'block' }); document.fonts.add(f); return f.load(); })());
 const bsml = () => FONTS.bs || (FONTS.bs = (() => { const f = new FontFace('qbs', 'url(mushaf/bsml.woff2)', { display: 'block' }); document.fonts.add(f); return f.load(); })());
-// The surah name in the QCF2BSML font: surahs 1-37 from U+FB8D, 38-114 from U+FBD3; U+FB8C is «سورة», U+FC20 the frame.
-const SG = s => String.fromCharCode(s <= 37 ? 0xFB8D + s - 1 : 0xFBD3 + s - 38);
-const SURA = '\uFB8C', FRAME = '\uFC20';
+const FRAME = '\uFC20';   // the title frame in QCF2BSML
+// The surah name for the title band and the window: «سورة …» as one glyph of the Complex's QCF4_QBSML font
+// (public/mushaf/names.woff2, U+F100 + surah - 1), the bold naskh of the printed headers; QCF2BSML's own names are
+// a small thuluth whose marks run into each other at this size.
+const names = () => FONTS.sn || (FONTS.sn = (() => { const f = new FontFace('qsn', 'url(mushaf/names.woff2)', { display: 'block' }); document.fonts.add(f); return f.load(); })());
+const SN = s => String.fromCharCode(0xF100 + s - 1);
 // The page each quarter of a hizb begins on (240 quarters, Hafs, Madinah mushaf; from quran-meta, MIT).
 const HIZB_PAGES = [1,5,7,9,11,14,17,19,22,24,27,29,32,34,37,39,42,44,46,49,51,54,56,59,62,64,67,69,72,74,77,79,82,84,87,89,92,94,97,100,102,104,106,109,112,114,117,119,121,124,126,129,132,134,137,140,142,144,146,148,151,154,156,158,162,164,167,170,173,175,177,179,182,184,187,189,192,194,196,199,201,204,206,209,212,214,217,219,222,224,226,228,231,233,236,238,242,244,247,249,252,254,256,259,262,264,267,270,272,275,277,280,282,284,287,289,292,295,297,299,302,304,306,309,312,315,317,319,322,324,326,329,332,334,336,339,342,344,347,350,352,354,356,359,362,364,367,369,371,374,377,379,382,384,386,389,392,394,396,399,402,404,407,410,413,415,418,420,422,425,426,429,431,433,436,439,442,444,446,449,451,454,456,459,462,464,467,469,472,474,477,479,482,484,486,488,491,493,496,499,502,505,507,510,513,515,517,519,522,524,526,529,531,534,536,539,542,544,547,550,553,554,558,560,562,564,566,569,572,575,577,579,582,585,587,589,591,594,596,599,602,604];
 const HIZB = {};
@@ -220,7 +223,7 @@ async function showPage(el, h) {
     el.classList.toggle('chrome', chrome);
     $('mpStage').innerHTML = `<p class="mp-wait">صفحة ${AR(r.pg)}</p>`;
     try {
-      const [L] = await Promise.all([layout(r.pg), font(r.pg), layoutNeedsBism(r.pg), bsml().catch(() => null)]);
+      const [L] = await Promise.all([layout(r.pg), font(r.pg), layoutNeedsBism(r.pg), bsml().catch(() => null), names().catch(() => null)]);
       // is the page's last ayah finished here? (its number is drawn only then)
       const nx = byPg[r.pg + 1] ? await layout(r.pg + 1).catch(() => null) : null;
       if (PG !== r.pg) return;
@@ -281,7 +284,7 @@ function draw() {
   const ends = new Set(pageKeys(LINES).filter(k => k !== NEXTK)), lastTok = {};
   LINES.forEach((l, li) => (l.r || []).forEach((r, ri) => { lastTok[r[0]] = li + '.' + ri + '.' + (r[1].split(' ').length - 1); }));
   host.innerHTML = `<div class="mp-pg" id="mpPg" style="--fs:${fs}px;--lh:${lh}px;--pw:${W - 2 * px}px;width:${W - 2 * px}px">${LINES.map((l, li) => l.h
-    ? `<div class="mp-h" role="heading" aria-level="2" aria-label="سورة ${esc(NAMES[l.h] || '')}"><i></i><span class="mp-fr" aria-hidden="true">${FRAME}</span><b aria-hidden="true">${SURA} ${SG(l.h)}</b></div>`
+    ? `<div class="mp-h" role="heading" aria-level="2" aria-label="سورة ${esc(NAMES[l.h] || '')}"><i></i><span class="mp-fr" aria-hidden="true">${FRAME}</span><b aria-hidden="true">${SN(l.h)}</b></div>`
     : `<div class="mp-ln${l.c || l.b ? ' c' : ''}" style="font-family:${fam(l)}">${glyphs(l).map((r, ri) => r[1].split(' ').map((g, gi) => `<span class="w${r[0] && ends.has(r[0]) && lastTok[r[0]] === li + '.' + ri + '.' + gi ? ' mp-an' : ''}"${r[0] ? ` data-k="${r[0]}"` : ''}>${g}</span>`).join('')).join('')}</div>`).join('')}</div>`;
   pageEl = $('mpPg');
   if (turnDir) { const d = turnDir; turnDir = 0; pageEl.classList.add(d > 0 ? 'turn-l' : 'turn-r'); }
@@ -317,7 +320,7 @@ async function openPop(k, viaHash) {
   open = k; fromHash = !!viaHash; band(k);
   const [su, a] = k.split(':');
   $('mpPn').innerHTML = `<span>${AR(a)}</span>`;
-  $('mpPs').textContent = SURA + ' ' + SG(+su); $('mpPs').setAttribute('aria-label', 'سورة ' + (NAMES[su] || ''));
+  $('mpPs').textContent = SN(+su); $('mpPs').setAttribute('aria-label', 'سورة ' + (NAMES[su] || ''));
   $('mpPw').textContent = 'الآية ' + AR(a) + ' · صفحة ' + AR(PG);
   const ks = pageKeys(LINES), i = ks.indexOf(k);
   document.querySelectorAll('#mpPop [data-step]').forEach(b => b.disabled = !ks[i + +b.dataset.step]);
@@ -501,7 +504,7 @@ const SHARE = (() => {
     ctx.fillStyle = C.light; ctx.beginPath(); ctx.ellipse(cx, cy, w * .245, bw * .33, 0, 0, Math.PI * 2); ctx.fill();
     ctx.font = `${bw}px qbs`; ctx.fillStyle = C.gold; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     const fw = ctx.measureText(FRAME).width; ctx.save(); ctx.translate(cx, cy); ctx.scale(w / fw, 1); ctx.fillText(FRAME, 0, 0); ctx.restore();
-    ctx.font = `${bw * .62}px qbs`; ctx.fillStyle = '#3B2F20'; ctx.direction = 'rtl'; ctx.fillText(SURA + ' ' + SG(s), cx, cy);
+    ctx.font = `${bw * .6}px qsn`; ctx.fillStyle = '#2E2418'; ctx.direction = 'rtl'; ctx.fillText(SN(s), cx, cy);
     ctx.restore();
   }
   // the ayah's own lines from the page, the ayah on a green band and the rest of each line faded
@@ -526,7 +529,8 @@ const SHARE = (() => {
         const a = Math.min(...on.map(j => pos[j])), b = Math.max(...on.map(j => pos[j] + ws[j])), pd = lh * .16;
         ctx.fillStyle = C.band; rr(ctx, a - pd, cy - lh * .42, b - a + 2 * pd, lh * .84, lh * .28); ctx.fill();
       }
-      r.forEach((t, j) => { ctx.fillStyle = t === numTok ? C.gold : t.k === K ? C.ink : 'rgba(30,26,21,.28)'; ctx.fillText(t.g, pos[j], cy); });
+      ctx.lineWidth = fs * .028; ctx.lineJoin = 'round';   // the same weight as the page (-webkit-text-stroke)
+      r.forEach((t, j) => { const col = t === numTok ? C.gold : t.k === K ? C.ink : 'rgba(30,26,21,.28)'; ctx.fillStyle = col; ctx.fillText(t.g, pos[j], cy); if (t !== numTok) { ctx.strokeStyle = col; ctx.strokeText(t.g, pos[j], cy); } });
     });
     ctx.direction = 'rtl';
     return rows.length * lh;
@@ -631,7 +635,7 @@ const SHARE = (() => {
       <div class="mp-opts" role="group" aria-label="المقاس"><button type="button" data-size="story">ستوري</button><button type="button" data-size="post">بوست</button></div>
       <div class="mp-acts"><button class="sec" type="button" data-copy aria-label="انسخ الرابط">${ICO.link}</button><button class="sec" type="button" data-dl aria-label="احفظ الصور">${ICO.dl}</button><button class="go" type="button" data-share>${ICO.share}شارك</button></div>`;
     e.hidden = false; void e.offsetWidth; e.classList.add('on');
-    await Promise.all(['500', '600', '700'].map(w => document.fonts.load(`${w} 40px ${V}`, 'ا')).concat(bsml().catch(() => null)));
+    await Promise.all(['500', '600', '700'].map(w => document.fonts.load(`${w} 40px ${V}`, 'ا')).concat(bsml().catch(() => null), names().catch(() => null)));
     render();
   }
   function close() { const e = el(); if (!e || e.hidden) return; e.classList.remove('on'); setTimeout(() => { if (!e.classList.contains('on')) e.hidden = true; }, 360); }
