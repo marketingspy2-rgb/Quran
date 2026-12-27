@@ -23,14 +23,14 @@ const PAL = [['أحمر', '#E0524A'], ['برتقالي', '#EE8A2E'], ['أصفر'
 const marks = () => {
   let m = null; try { m = JSON.parse(lsGet(MKEY) || 'null'); } catch (e) {}
   if (!Array.isArray(m) || m.length !== 3) m = [{}, {}, {}];
-  const used = new Set();
+  const used = new Set(), seen = new Set();
   return m.map((x, i) => {
     x = x && typeof x === 'object' ? x : {};
     const o = {};
     let c = Number.isInteger(x.c) && PAL[x.c] && !used.has(x.c) ? x.c : [0, 4, 3][i];
     if (used.has(c)) c = PAL.findIndex((_, j) => !used.has(j));
     used.add(c); o.c = c;
-    if (typeof x.k === 'string' && /^\d{1,3}:\d{1,3}$/.test(x.k) && byPg[x.pg]) { o.k = x.k; o.pg = x.pg; o.t = x.t; }
+    if (typeof x.k === 'string' && /^\d{1,3}:\d{1,3}$/.test(x.k) && byPg[+x.pg] && !seen.has(x.k)) { seen.add(x.k); o.k = x.k; o.pg = +x.pg; o.t = x.t; }
     return o;
   });
 };
