@@ -141,7 +141,8 @@ function storyLink(s) {
 // until ✕ or a tap outside, can be kept in «محفوظاتي», and shared as a picture. A plain tap shows the bars.
 const pad = n => String(n).padStart(3, '0');
 const FONTS = {}, LAY = {}, EXP = {};
-const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2)`, { display: 'block' }); document.fonts.add(f); return f.load(); })());
+// (?e=1441: the 1441 edition replaced the 1421 files under the same names; a browser that kept an old file for a few minutes must not mix the two)
+const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2?e=1441)`, { display: 'block' }); document.fonts.add(f); return f.load(); })());
 const bsml = () => FONTS.bs || (FONTS.bs = (() => { const f = new FontFace('qbs', 'url(mushaf/bsml.woff2)', { display: 'block' }); document.fonts.add(f); return f.load(); })());
 const FRAME = '\uFC20';   // the title frame in QCF2BSML
 // The surah name for the title band and the window: «سورة …» as one glyph of the Complex's QCF4_QBSML font
@@ -155,7 +156,7 @@ const HIZB = {};
 HIZB_PAGES.forEach((pg, i) => { if (!HIZB[pg]) HIZB[pg] = ['', '١/٤ ', '١/٢ ', '٣/٤ '][i % 4] + 'الحزب ' + AR(Math.floor(i / 4) + 1); });
 // (the line layout comes one juz at a time: public/mushaf/l/j01.json … j30.json)
 const juzOfPg = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
-const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
+const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json?e=1441`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
 // the basmala line: one glyph of the page 1 font (QCF4 has three forms; the layout names the one printed)
 const BISM = b => String.fromCharCode(b > 1 ? b : 0xF8D6);
 const keysOf = a => { const [su, a1, , a2] = a.split(':').map(Number); const out = []; for (let x = a1; x <= (a2 || a1); x++) out.push(su + ':' + x); return out; };
