@@ -18,6 +18,7 @@ import { buildWords } from './words.mjs';
 import { loadLataif } from './lataif.mjs';
 import { loadExtra } from './extra.mjs';
 import { loadTeacher } from './teacher.mjs';
+import { mushafMap, pageRekeyer, buildFront } from './front.mjs';
 import { pageBlock, bootOf } from '../worker/page.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -177,6 +178,8 @@ function build() {
   const index = [];
   const files = [];
   const mushaf = [];
+  // Arabic: the front (scripts/front.mjs) opens an ayah's explanation by the ayah each verse line is keyed to
+  const map = EN || !pages.length ? null : mushafMap(root), rekeyer = map && pageRekeyer(map);
   for (const s of stories.concat(pages)) {
     const narrFile = path.join(croot, 'content/narration', s.file.replace(/\.md$/, '.json'));
     const narration = fs.existsSync(narrFile) ? JSON.parse(fs.readFileSync(narrFile, 'utf8')) : null;
@@ -184,6 +187,7 @@ function build() {
     // Share cards: each quoted verse points to its place in the mushaf (data-a), so a card prints the mushaf text.
     let html = r0.html;
     if (locate) { const a = annotateVerses(html, locate, s.pg ? pageSurahs(s) : s.num); html = a.html; versesSeen += a.seen; versesFound += a.found; }
+    if (rekeyer && s.pg) html = rekeyer.rekey(s.pg, html);
     for (const id of report.glossed) (glossUsed[id] = glossUsed[id] || []).push(s.slug);
     if (narration) {
       const ratio = report.matched / report.words;
@@ -212,6 +216,7 @@ function build() {
     console.log(`  share cards: ${versesFound}/${versesSeen} quoted verses found in the mushaf`);
     if (versesFound < versesSeen * 0.98) throw new Error(`share cards: only ${versesFound}/${versesSeen} verses found in the mushaf text`);
   }
+  if (rekeyer) console.log(`  mushaf: ${rekeyer.count.keyed} verse lines keyed to the ayah they quote, ${rekeyer.count.numbers} printed numbers corrected (${rekeyer.count.pages} pages)`);
   // Every glossary word must show up somewhere, or its match/surahs are wrong (or the story already explains it).
   const unused = glossary.filter(g => !glossUsed[g.id]).map(g => g.id);
   if (unused.length) throw new Error(`glossary words never marked: ${unused.join(', ')}. Fix "match"/"surahs", or drop the word if the story explains it.`);
@@ -377,6 +382,8 @@ function build() {
     pages: { ...(kids.list.length && P.kids ? { kids: { ...P.kids, img: 'kids' } } : {}) } };
   fs.writeFileSync(path.join(out, 'og.json'), JSON.stringify(ogInfo));
   // The app's own address opens a new visitor on the first story: its first lines are in the page from the start.
+  const front = map ? buildFront({ root, out, map, stories: index, pages: mushaf, start: JSON.parse(startData), tadabbur: tadabbur.index, wonders: JSON.parse(wonData), lataif: lataif.data, hub: extra.hub,
+    site: JSON.parse(siteData), gloss, covers, films: filmList(out, won.data.film), live: liveLangs().filter(k => k !== 'ar') }) : null;
   const page = pageBlock({ title: P.site, desc: P.desc, site: P.site, image: (EN ? '../' : '') + 'og/app.jpg',
     boot: bootOf(ogInfo, ogInfo.first, fs.readFileSync(path.join(out, 'stories', `${ogInfo.first}.html`), 'utf8')) });
 
@@ -386,7 +393,7 @@ function build() {
   const assets = EN ? `/${LANG}/` : '/';
   let appJs = `const STORIES = ${data};\nconst MUSHAF = ${mushafData};\nconst MUSHAF_START = ${startData};\nconst GLOSS = ${glossData};\n` +
     `const TADABBUR_DATA = ${tadabburDataX};\nconst WONDERS = ${wonDataX};\nconst LATAIF_DATA = ${lataifDataX};\nconst EXTRA_DATA = ${extraDataX};\n` +
-    `const TEACHER_DATA = ${teacherData};\nconst SITE_DATA = ${siteData};\nconst VERSION = ${JSON.stringify(version)};\n` + js;
+    `const TEACHER_DATA = ${teacherData};\nconst SITE_DATA = ${siteData};\nconst VERSION = ${JSON.stringify(version)};\n// a shared link opens the app itself, also from classic.html\nconst PAGE_PATH = location.pathname.replace(/classic\\.html$/, '');\n` + js;
   // the language's own styles are in both: in the head for the first screen (a back arrow turned the other way...),
   // and again at their place in the second file, so that they still come after the sections' styles as before
   const cssHead = css.slice(0, cssHeadLen) + css.slice(cssLangAt), cssLate = css.slice(cssHeadLen);
@@ -436,6 +443,14 @@ function build() {
   fs.writeFileSync(path.join(out, `app.${version}.js`), appJs);
   fs.writeFileSync(path.join(out, `app.${version}.css`), cssHead);
   fs.writeFileSync(path.join(out, lateName), cssLate);
+  // The Arabic edition opens on the front; the app before it stays beside it as classic.html, for what the front shows
+  // from it (the moving scenes, in a frame) or still leaves to it (ركن الصغار, وضع المعلم, #edit).
+  if (front) {
+    const FILM_CSS = 'html[data-film],html[data-film] body{height:auto;min-height:0;margin:0;padding:0;overflow:hidden;background:transparent}html[data-film] body *:not([data-stage],[data-stage-in],[data-stage] *){display:none!important}html[data-film] [data-stage-in]{display:block!important;margin:0!important;padding:0!important;max-width:none!important;width:auto!important;min-height:0!important;border:0!important;box-shadow:none!important;background:none!important;transform:none!important;animation:none!important}html[data-film] [data-stage]{margin:0 auto!important;border-radius:0!important;max-height:none!important}html[data-film] :is(.sn-shr,.sn-end-shr){display:none!important}';
+    fs.writeFileSync(path.join(out, 'classic.html'), shell.replace('<!--/page-->', () => `<!--/page-->\n<script>${rd('src/classic.js').trim()}</script>\n<style>${FILM_CSS}</style>`));
+    shell = front.shell.replace('<!--page--><!--/page-->', () => pageBlock({ title: P.site, desc: P.desc, site: P.site, image: 'og/app.jpg' }));
+    console.log(`  front: ${front.files.length} data files, script ${front.kb.js} KB (index ${front.kb.meta} KB), styles ${front.kb.css} KB`);
+  }
   fs.writeFileSync(path.join(out, 'index.html'), shell);
   // catalog.json: what the admin control panel (qisas-admin /control) lists: the doors and sections as the app shows
   // them, and every surah with its story slugs. Arabic edition only; the panel reads it from the live files.
@@ -445,14 +460,29 @@ function build() {
   // (wonders, prophets, lataif, tadabbur: about 1.3 MB a reader who came for one story may never open), are cached the
   // first time they are opened (src/sw.js).
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
-  const precache = ['./', `app.${version}.js`, `app.${version}.css`, lateName, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2') && !f.startsWith('baloo')).map(f => `fonts/${f}`),
+  const shellFiles = front ? [front.jsName, front.cssName, 'front/amiri-quran.woff2', 'front/search.json', 'mushaf/names.woff2', 'mushaf/bsml.woff2', 'mushaf/l/j01.json', 'mushaf/f/001.woff2'] : [`app.${version}.js`, `app.${version}.css`, lateName];
+  const precache = ['./', ...shellFiles, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2') && !f.startsWith('baloo')).map(f => `fonts/${f}`),
     ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, '')))];
   // (a file a language left out is not precached)
   for (let i = precache.length - 1; i > 0; i--) if (!fs.existsSync(path.join(out, precache[i]))) precache.splice(i, 1);
-  fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', version).replace('"__PRECACHE__"', JSON.stringify(precache)));
+  fs.writeFileSync(path.join(out, 'sw.js'), rd('src/sw.js').replace('__VERSION__', front ? version + front.jsName.slice(10, 14) + front.cssName.slice(10, 14) : version).replace('"__PRECACHE__"', JSON.stringify(precache)));
 
   const kb = f => Math.round(fs.statSync(path.join(out, f)).size / 1024);
   console.log(`built ${stories.length} stories${pages.length ? ` and ${pages.length} mushaf pages` : ''} into ${path.relative(root, out) || out} (shell ${kb('index.html')} KB, script ${kb(`app.${version}.js`)} KB, styles ${kb(`app.${version}.css`)} + ${kb(lateName)} KB, version ${version})`);
+}
+
+// The moving scenes, by section: [scene id, its title, the entry it belongs to ('' for none), its address in classic.html].
+// Scenes of mathal and ijaz are drawn by the section's own script (FILMS), the others are listed in the section's data.
+function filmList(dir, azwaj) {
+  const o = {}, data = id => JSON.parse(fs.readFileSync(path.join(dir, 'extra', id + '.json'), 'utf8'));
+  for (const id of ['fadl', 'insan', 'qadfaalt']) { const d = data(id); o[id] = d.films.map(f => { const e = d.items.find(i => i.id === f.e) || d.items.find(i => i.film === f.id); return [f.id, f.t, e ? e.id : '', `${id}/f/${f.id}`]; }); }
+  for (const id of ['mathal', 'ijaz']) {
+    const js = fs.readFileSync(path.join(root, `src/${id}.js`), 'utf8'), ids = new Set([...js.matchAll(/^\s*(?:FILMS\.|FILMS\[')([\w-]+)(?:'\])? = \{|^film\('([\w-]+)'/gm)].map(m => m[1] || m[2]));
+    o[id] = data(id).items.filter(i => ids.has(i.film || i.id)).map(i => [i.film || i.id, i.t, i.id, `${id}/e/${i.id}`]);
+    const got = new Set(o[id].map(x => x[0])); for (const x of ids) if (!got.has(x)) throw new Error(`src/${id}.js: scene ${x} belongs to no entry`);
+  }
+  if (azwaj) o.wonders = [[azwaj.id, azwaj.title, '', 'wonders/' + azwaj.id]];
+  return o;
 }
 
 // The files each section owns (fetched only when it is opened), for an edition where the section is switched off.

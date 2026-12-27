@@ -28,8 +28,8 @@
 "  if (k) return loadImg('../covers/' + k + '.webp');"
 ],
 [
-"const linkOf = spec => location.origin + location.pathname + '#' + (spec.link || 'home');",
-"const linkOf = spec => location.origin + location.pathname + '#' + (spec.link || 'home');\nconst FONT = 'Vazirmatn, system-ui, sans-serif';"
+"const linkOf = spec => location.origin + PAGE_PATH + '#' + (spec.link || 'home');",
+"const linkOf = spec => location.origin + PAGE_PATH + '#' + (spec.link || 'home');\nconst FONT = 'Vazirmatn, system-ui, sans-serif';"
 ],
 [
 "      x.font = `${b.w} ${size}px Vazirmatn, system-ui, sans-serif`;",

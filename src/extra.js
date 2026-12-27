@@ -389,7 +389,7 @@ function replayBeats(st, api, B, upto, quiet) {
 }
 function stageShare(o) {
   if (typeof SHARE !== 'undefined') return SHARE.open(o);
-  const url = location.origin + location.pathname + '#' + o.link, text = `${o.title}\n${o.text || ''}\n${url}`;
+  const url = location.origin + PAGE_PATH + '#' + o.link, text = `${o.title}\n${o.text || ''}\n${url}`;
   try { if (navigator.share) navigator.share({ title: o.title, text: o.text || '', url }).catch(() => {}); else navigator.clipboard.writeText(text).then(() => ctx.toast('نسخنا الرابط، الصقه وين ما تبي'), () => {}); } catch (err) {}
 }
 // src/ulum.js adds its sections' homes and pieces to UI, using these helpers.

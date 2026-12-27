@@ -99,7 +99,7 @@ function drawQR(x, url, X, Y, S) {
   for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) x.fillRect(X + pad + c * m, Y + pad + r * m, Math.ceil(m), Math.ceil(m));
   return true;
 }
-const linkOf = spec => location.origin + location.pathname + '#' + (spec.link || 'home');
+const linkOf = spec => location.origin + PAGE_PATH + '#' + (spec.link || 'home');
 
 // Lays text blocks out in a box, shrinking everything together until it fits.
 function fit(x, blocks, W, H) {

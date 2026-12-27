@@ -129,6 +129,10 @@ function publicSite(s) {
   const e = effective(s);
   return { v: v || 0, sections: e.sections, doors: doors || [], order: order || [], surahs: { hidden: e.hidden }, banner: banner || null };
 }
+const withEdits = (pub, edits) => {
+  const edited = Object.keys(edits).map(k => (/^extra\/([a-z]+)\.json$/.exec(k) || [])[1]).filter(Boolean).sort();
+  return edited.length ? { ...pub, edited } : pub;
+};
 // A short fingerprint of what the page will carry (it changes when a scheduled opening passes, not only on saves).
 const fp = t => { let h = 2166136261; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619); return (h >>> 0).toString(36); };
 
@@ -244,32 +248,38 @@ async function serveFile(req, env, path) {
     value = new TextEncoder().encode(new TextDecoder().decode(value).replace(/const CACHE = '([^']+)'/, (m, c) => `const CACHE = '${c}-e${tag}'`)).buffer;
     etag = '"' + ((metadata && metadata.h) || '') + '-e' + tag + '"';
   }
-  if (/(^|\/)index\.html$/.test(key)) {
-    // The settings go into the page itself; "<" is escaped so no text in them can close the script.
-    const pub = JSON.stringify(publicSite(site)), cfg = inScript(publicSite(site));
-    const origin = new URL(req.url).origin, dir = key.slice(0, -'index.html'.length);
+  // classic.html: the app as it was before the mushaf came first; the new one still shows some of its places in a frame
+  const classic = key === 'classic.html';
+  if (/(^|\/)index\.html$/.test(key) || classic) {
+    // The settings go into the page itself; "<" is escaped so no text in them can close the script. The first page reads
+    // its sections from files of its own (front/): withEdits tells it which sections hold a correction, to read those whole.
+    const pubSite = withEdits(publicSite(site), edits);
+    const pub = JSON.stringify(pubSite), cfg = inScript(pubSite);
+    const origin = new URL(req.url).origin, dir = key.replace(/[^/]*$/, '');
     // A correction to the first story also corrects its first lines kept in the page.
     const info = await getInfo(env, dir), firstKey = info && dir + 'stories/' + info.first + '.html';
     const boot = firstKey && edits[firstKey] ? bootOf(info, info.first, applyEdits((await env.APP.get('f:' + firstKey, 'text')) || '', edits[firstKey])) : null;
     const done = patchShell(value, b => {
       b = b.replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';').replace(/(property="og:image" content=")(?:\.\.\/)?og\//, (m, a) => a + origin + '/og/');
-      return boot ? b.replace(/var BOOT=[\s\S]*?;<\/script>/, () => 'var BOOT=' + inScript(boot) + ';</script>') : b;
+      return boot && !b.includes('var BOOT=null;') ? b.replace(/var BOOT=[\s\S]*?;<\/script>/, () => 'var BOOT=' + inScript(boot) + ';</script>') : b;
     });
     // (a shell built before the page had its own block: the settings are swapped in the old way)
     value = done ? done.value : enc.encode(dec.decode(value).replace('var SITE_CFG=null;', () => 'var SITE_CFG=' + cfg + ';')).buffer;
     etag = '"' + ((metadata && metadata.h) || '') + '-' + fp(pub) + (boot ? '-b' + fp(boot.html) : '') + '"';
   }
-  const fresh = /(^|\/)(index\.html|sw\.js)$/.test(key) || key.endsWith('.webmanifest') || /^(en\/)?stories\//.test(key);
+  const fresh = classic || /(^|\/)(index\.html|sw\.js)$/.test(key) || key.endsWith('.webmanifest') || /^(en\/)?stories\//.test(key);
   // app.<version>.js / .css never change under their name: kept for a year (a new version has a new name).
-  return respond(req, env, value, type, etag, /(^|\/)app\.[0-9a-f]+\.(js|css)$/.test(key) && !edits[key] ? 'immutable' : fresh);
+  return respond(req, env, value, type, etag, /(^|\/)app\.[0-9a-f]+\.(js|css)$/.test(key) && !edits[key] ? 'immutable' : fresh, classic);
 }
 
-async function respond(req, env, value, type, etag, fresh) {
+// framed: a page the app shows inside itself (never inside another site)
+async function respond(req, env, value, type, etag, fresh, framed) {
   // Behind the reader password nothing may sit in a shared cache (a proxy or CDN would hand it to anyone).
   const cache = fresh === 'immutable' ? (env.APP_PASSWORD ? 'private' : 'public') + ', max-age=31536000, immutable'
     : env.APP_PASSWORD ? (fresh ? 'private, no-cache' : 'private, max-age=300') : fresh ? 'no-cache' : 'public, max-age=300';
   const head = { 'Content-Type': type, ETag: etag, 'Accept-Ranges': 'bytes', 'Cache-Control': cache, ...SEC };
-  if (type.startsWith('text/html')) head['Content-Security-Policy'] = await scriptPolicy(dec.decode(value));
+  if (type.startsWith('text/html')) head['Content-Security-Policy'] = (await scriptPolicy(dec.decode(value))).replace("frame-ancestors 'none'", framed ? "frame-ancestors 'self'" : '$&');
+  if (framed) head['X-Frame-Options'] = 'SAMEORIGIN';
   if (req.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers: head });
   const range = /bytes=(\d*)-(\d*)/.exec(req.headers.get('Range') || '');
   if (range) {
@@ -321,7 +331,7 @@ async function ownPage(req, env, url, lang, slug, page) {
   if (!shell.value || story == null) return away();
   let value = shell.value;
   if (edits[shellKey]) value = enc.encode(applyEdits(dec.decode(value), edits[shellKey])).buffer;
-  const opt = { origin: url.origin, lang, cfg: inScript(publicSite(site)) };
+  const opt = { origin: url.origin, lang, cfg: inScript(withEdits(publicSite(site), edits)) };
   const done = patchShell(value, () => slug ? storyBlock(info, slug, edits[sKey] ? applyEdits(story, edits[sKey]) : story, opt) : sectionBlock(info, page, opt));
   if (!done) return away();
   return respond(req, env, done.value, 'text/html; charset=utf-8', '"' + ((shell.metadata && shell.metadata.h) || '') + '-s' + fp(done.block) + '"', true);
