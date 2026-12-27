@@ -74,7 +74,7 @@
 @font-face{font-family:qbs;src:url(mushaf/bsml.woff2) format("woff2");font-display:block}
 @font-face{font-family:qsn;src:url(mushaf/names.woff2) format("woff2");font-display:block}
 .mp-h{position:relative;height:var(--lh);display:flex;align-items:center;justify-content:center;--bw:calc(var(--pw) / 8)}
-.mp-h i{position:absolute;left:.6%;right:.6%;top:50%;height:calc(var(--bw) * .86);transform:translateY(-50%);background:#EADCBD;border-radius:2px}
+.mp-h i{position:absolute;left:.6%;right:.6%;top:calc(50% + var(--bw) * .02);height:calc(var(--bw) * .92);transform:translateY(-50%);background:#EADCBD;border-radius:2px}
 .mp-h i::after{content:"";position:absolute;left:25.5%;right:25.5%;top:12%;bottom:12%;background:#FDF9F0;border-radius:40% / 100%}
 .mp-fr{position:relative;font:var(--bw)/1 qbs;color:var(--gold);white-space:nowrap}
 .mp-h b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 calc(var(--bw) * .6)/1 qsn;color:#2E2418;-webkit-text-stroke:calc(var(--bw) * .006) currentColor;white-space:nowrap}

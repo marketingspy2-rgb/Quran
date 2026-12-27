@@ -394,6 +394,8 @@ function wire(el) {
   // hold an ayah to open its explanation; a sideways swipe turns the page; a plain tap shows or hides the bars
   st.onpointerdown = e => {
     if (open) return;
+    if (pageEl && pageEl.style.transform) { pageEl.classList.remove('drag'); pageEl.style.transform = ''; pageEl.style.opacity = ''; }
+    try { st.setPointerCapture(e.pointerId); } catch (_) {}
     x0 = lx = e.clientX; y0 = e.clientY; t0 = Date.now(); lt = e.timeStamp; vx = 0; held = false; drag = false;
     const w = e.target.closest && e.target.closest('.w[data-k]'); clearTimeout(timer); timer = 0;
     if (!w) return;
@@ -404,7 +406,7 @@ function wire(el) {
     if (x0 == null || held || open) return;
     const dx = e.clientX - x0, dy = e.clientY - y0;
     if (timer && Math.hypot(dx, dy) > 12) { clearTimeout(timer); timer = 0; }
-    if (!drag && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { drag = true; if (pageEl) pageEl.classList.remove('snap', 'turn-l', 'turn-r'); }
+    if (!drag && !timer && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { drag = true; if (pageEl) pageEl.classList.remove('snap', 'turn-l', 'turn-r'); }
     if (drag && pageEl) {
       // past the first or last page the page only gives a little
       const end = !byPg[PG + (dx > 0 ? 1 : -1)], x = end ? dx * .25 : dx;
@@ -417,12 +419,13 @@ function wire(el) {
     if (x0 == null) return;
     const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
     const was = drag; drag = false;
+    if (was && pageEl && (held || open)) { pageEl.classList.remove('drag'); pageEl.style.transform = ''; pageEl.style.opacity = ''; }
     if (held || open) return;
     // a sideways swipe turns the page: to the right is the next page, as in a printed mushaf
     if (was && pageEl) {
       const d = dx > 0 ? 1 : -1, pg = pageEl;
       pg.classList.remove('drag'); pg.classList.add('snap');
-      if (byPg[PG + d] && e.type === 'pointerup' && (Math.abs(dx) > innerWidth * .2 || (Math.abs(dx) > 40 && Math.abs(vx) > .35 && Math.sign(vx) === d))) {
+      if (byPg[PG + d] && e.type === 'pointerup' && Math.abs(dx) > Math.abs(dy) * 1.2 && (Math.abs(dx) > innerWidth * .2 || (Math.abs(dx) > 40 && Math.abs(vx) > .35 && Math.sign(vx) === d))) {
         pg.style.transform = `translateX(${d * innerWidth}px)`; pg.style.opacity = '0';
         setTimeout(() => turn(d), 150);
       } else { pg.style.transform = ''; pg.style.opacity = ''; }

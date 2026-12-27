@@ -1498,7 +1498,9 @@ function show() {
 }
 function go() {
   const turning = root.dataset.turn;
-  if (document.startViewTransition && !reduce) {
+  // turning mushaf pages animates itself; a root cross-fade on top would swallow the next swipe for ~400 ms
+  const pageTurn = /^m\d/.test(lastHash) && /^#m\d/.test(location.hash);
+  if (document.startViewTransition && !reduce && !pageTurn) {
     // A second navigation before the first animation ends skips it; that is fine, not an error.
     const vt = document.startViewTransition(show);
     if (vt && vt.ready) vt.ready.catch(() => {});
