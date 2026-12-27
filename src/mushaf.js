@@ -7,6 +7,7 @@ const MUSHAF_UI = (() => {
 'use strict';
 if (typeof MUSHAF === 'undefined' || !Array.isArray(MUSHAF) || !MUSHAF.length) return undefined;
 const AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const toN = t => +String(t).replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g, '') || 0;
 // (the build leaves the title out of the page list: it is always «السورة: صفحة N»)
 for (const p of MUSHAF) p.title = p.name + ': صفحة ' + AR(p.pg);
 const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -16,6 +17,26 @@ const PKEY = 'qisas-mpage', SKEY = 'qisas-saved';
 const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
 const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 // «محفوظاتي»: explanations the reader kept, newest first: [{ k: '59:5', pg: 546, at, v: verse words, t: first lines }]
+// three coloured bookmarks, each a place to come back to (one ayah per colour); the reader picks each one's colour
+const MKEY = 'qisas-marks';
+const PAL = [['أحمر', '#E0524A'], ['برتقالي', '#EE8A2E'], ['أصفر', '#E3B728'], ['أخضر', '#3FA866'], ['أزرق', '#3D82D6'], ['بنفسجي', '#8A5CC9']];
+const marks = () => {
+  let m = null; try { m = JSON.parse(lsGet(MKEY) || 'null'); } catch (e) {}
+  if (!Array.isArray(m) || m.length !== 3) m = [{}, {}, {}];
+  const used = new Set(), seen = new Set();
+  return m.map((x, i) => {
+    x = x && typeof x === 'object' ? x : {};
+    const o = {};
+    let c = Number.isInteger(x.c) && PAL[x.c] && !used.has(x.c) ? x.c : [0, 4, 3][i];
+    if (used.has(c)) c = PAL.findIndex((_, j) => !used.has(j));
+    used.add(c); o.c = c;
+    if (typeof x.k === 'string' && /^\d{1,3}:\d{1,3}$/.test(x.k) && byPg[+x.pg] && !seen.has(x.k)) { seen.add(x.k); o.k = x.k; o.pg = +x.pg; o.t = x.t; }
+    return o;
+  });
+};
+const setMarks = m => lsSet(MKEY, JSON.stringify(m));
+const mcol = x => (PAL[x.c] || PAL[0])[1], mname = x => (PAL[x.c] || PAL[0])[0];
+let pendingFlash = -1;
 const saved = () => { try { const a = JSON.parse(lsGet(SKEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
 const savedLabel = n => n === 1 ? 'شرح آية وحدة حفظته' : n === 2 ? 'شرح آيتين حفظتهم' : AR(n) + (n <= 10 ? ' آيات حفظت شرحها' : ' آية حفظت شرحها');
 // (indexed at init, after src/platform.js has taken out the pages of any surah the admin hid)
@@ -54,6 +75,10 @@ function door(el, where) {
 }
 
 // ---------- the index screen (#mushaf) ----------
+function marksList() {
+  const m = marks().map((x, i) => ({ x, i })).filter(o => o.x.k && byPg[o.x.pg]);
+  return m.length ? `<div class="ms-marks">${m.map(({ x }) => { const [su, a] = x.k.split(':'); return `<a class="ms-mark" href="#m${x.pg}" style="--mc:${mcol(x)}"><i aria-hidden="true"></i><span><b>${esc(NAMES[su] || '')} · الآية ${esc(AR(a))}</b><small>${mname(x)} · صفحة ${AR(x.pg)}</small></span></a>`; }).join('')}</div>` : '';
+}
 function show(el) {
   if (!el) return;
   const r = resume();
@@ -62,6 +87,7 @@ function show(el) {
   <div class="ms-intro"><p>صفحات مصحف المدينة كما هي. اضغط مطوّل على أي آية ويطلع لك شرحها، واسحب يمين ويسار تقلّب الصفحات.</p></div>
   <a class="ms-go" href="#m${r.p.pg}"><span class="ms-go-pg" aria-hidden="true">${AR(r.p.pg)}</span><span><span class="pill">${r.k}</span><b>صفحة ${AR(r.p.pg)}</b><small>${esc(namesOf(r.p).map(x => 'سورة ' + x).join('، '))} · ${esc(r.p.sub)}</small></span></a>
   <form class="ms-jump" id="msJump"><label for="msPg">افتح صفحة</label><input id="msPg" type="text" inputmode="numeric" autocomplete="off" placeholder="١ إلى ٦٠٤" aria-describedby="msErr"><button class="btn primary small" type="submit">افتح</button><p class="ms-err" id="msErr" aria-live="polite"></p></form>
+  ${marksList()}
   ${saved().length ? `<a class="ms-saved-link" href="#mahfuzat"><b>محفوظاتي</b><small>${savedLabel(saved().length)}</small></a>` : ''}
   <h2 class="grp">الأجزاء</h2>
   <div class="ms-juz">${juz.map(j => {
@@ -129,7 +155,7 @@ function storyLink(s) {
 const pad = n => String(n).padStart(3, '0');
 const FONTS = {}, LAY = {}, EXP = {};
 // (?e=1441: the 1441 edition replaced the 1421 files under the same names; a browser that kept an old file for a few minutes must not mix the two)
-const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2?e=1441)`, { display: 'block' }); document.fonts.add(f); return f.load(); })());
+const font = pg => FONTS[pg] || (FONTS[pg] = (() => { const f = new FontFace('qp' + pg, `url(mushaf/f/${pad(pg)}.woff2?e=1441)`, { display: 'block' }); document.fonts.add(f); return f.load().catch(e => { delete FONTS[pg]; throw e; }); })());
 const bsml = () => FONTS.bs || (FONTS.bs = (() => { const f = new FontFace('qbs', 'url(mushaf/bsml.woff2)', { display: 'block' }); document.fonts.add(f); return f.load(); })());
 const FRAME = '\uFC20';   // the title frame in QCF2BSML
 // The surah name for the title band and the window: «سورة …» as one glyph of the Complex's QCF4_QBSML font
@@ -143,21 +169,25 @@ const HIZB = {};
 HIZB_PAGES.forEach((pg, i) => { if (!HIZB[pg]) HIZB[pg] = ['', '١/٤ ', '١/٢ ', '٣/٤ '][i % 4] + 'الحزب ' + AR(Math.floor(i / 4) + 1); });
 // (the line layout comes one juz at a time: public/mushaf/l/j01.json … j30.json)
 const juzOfPg = pg => pg <= 21 ? 1 : Math.min(30, Math.floor((pg - 22) / 20) + 2);
-const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json?e=1441`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
+const layout = pg => { const j = juzOfPg(pg); return (LAY[j] || (LAY[j] = fetch(`mushaf/l/j${String(j).padStart(2, '0')}.json?e=1441`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete LAY[j]; throw e; }))).then(all => { if (!all[pg]) throw new Error('no page ' + pg); return all[pg]; }); };
 // the basmala line: one glyph of the page 1 font (QCF4 has three forms; the layout names the one printed)
 const BISM = b => String.fromCharCode(b > 1 ? b : 0xF8D6);
 const keysOf = a => { const [su, a1, , a2] = a.split(':').map(Number); const out = []; for (let x = a1; x <= (a2 || a1); x++) out.push(su + ':' + x); return out; };
 const pageKeys = L => { const o = []; for (const l of L) for (const r of l.r || []) if (!o.includes(r[0])) o.push(r[0]); return o; };
 // Everything the page's story says about each ayah, in order (an ayah can be quoted in two parts); the lines before the
-// first ayah go with it. Links to the sources stay in the full page. A verse paragraph is one the build marked as an
+// first ayah go with it. Each source marker stays as a button that opens its source inside the popup (nothing in the
+// popup leads out of the mushaf); the sources an ayah's paragraphs cite come with it. A verse paragraph is one the build marked as an
 // ayah of the story's surah, or one that holds nothing but a verse of this page: on a page where a new surah begins,
 // that surah's ayat are quoted the same way but the build only knows the story's own surah.
 function explain(p) {
-  if (!p) return Promise.resolve({ out: {}, verse: {} });
-  return EXP[p.pg] || (EXP[p.pg] = Promise.all([fetch(`stories/${p.slug}.html`).then(r => r.ok ? r.text() : ''), layout(p.pg).catch(() => null)]).then(([html, L]) => {
+  if (!p) return Promise.resolve({ out: {}, verse: {}, src: {}, srcs: {} });
+  return EXP[p.pg] || (EXP[p.pg] = Promise.all([fetch(`stories/${p.slug}.html`).then(r => r.ok ? r.text() : ''), ...[p.pg, p.pg - 1, p.pg + 1].map(g => g >= 1 && g <= 604 ? layout(g).catch(() => null) : null)]).then(([html, L, Lp, Ln]) => {
     const box = new DOMParser().parseFromString(`<div>${html}</div>`, 'text/html').body.firstChild;
     const on = new Set(L ? pageKeys(L.l) : []);
-    const out = {}, verse = {}, intro = [];
+    // the pages either side: an ayah crossing onto them, or told before this page's first one, is explained here for them
+    const kp = Lp ? pageKeys(Lp.l) : [], kn = Ln ? pageKeys(Ln.l) : [], edge = new Set([kp[kp.length - 1], kn[0]]), adj = new Set(kp.concat(kn));
+    const out = {}, verse = {}, intro = [], src = {}, srcs = {}, introS = [];
+    box.querySelectorAll('.sources li[id^="src-"]').forEach(li => { li.querySelectorAll('.src-back').forEach(a => a.remove()); srcs[li.id.slice(4)] = li.innerHTML.trim(); });
     let cur = null, first = null;
     for (const el of [...box.children]) {
       // a heading (### in content/pages) opens the next group of paragraphs of the ayah being told
@@ -165,18 +195,30 @@ function explain(p) {
       if (el.tagName !== 'P') continue;
       const vs = [...el.querySelectorAll('.v[data-a]')];
       let ks = [...new Set(vs.flatMap(v => keysOf(v.dataset.a)))];
+      // the printed ayah number wins when the build matched the words to another ayah that ends the same way
+      const an = el.querySelector('.anum'), su0 = ks[0] && ks[0].split(':')[0], n0 = an && toN(an.textContent);
+      if (n0 && su0 && ks.length === 1 && vs.length === 1 && el.querySelectorAll('.v').length === 1 && on.has(su0 + ':' + n0) && ks[0] !== su0 + ':' + n0) ks = [su0 + ':' + n0];
       const bare = vs.length && !el.classList.contains('cond') && vs.reduce((t, v) => t.replace(v.textContent, ''), el.textContent).replace(/[\s.،:؛!؟«»"()\d٠-٩]/g, '') === '';
       if (el.classList.contains('ayah') || (bare && ks.some(k => on.has(k)))) {
-        if (on.size && ks.some(k => on.has(k))) ks = ks.filter(k => on.has(k));
+        // a verse of another page quoted in passing: what follows still belongs to the ayah being told
+        if (on.size) {
+          if (ks.some(k => on.has(k))) ks = ks.filter(k => on.has(k));
+          else if (ks.some(k => edge.has(k)) || (!cur && ks.some(k => adj.has(k)))) ks = ks.filter(k => adj.has(k));
+          else continue;
+        }
         if (ks.length) { cur = ks; first = first || ks[0]; ks.forEach(k => { verse[k] = verse[k] || el.querySelector('.v').textContent.trim(); }); }
         continue;
       }
-      el.querySelectorAll('a').forEach(a => a.replaceWith(...a.childNodes));
-      if (cur) cur.forEach(k => (out[k] = out[k] || []).push(el.innerHTML)); else intro.push(el.innerHTML);
+      const ss = [];
+      el.querySelectorAll('a').forEach(a => {
+        if (a.classList.contains('sm') && a.dataset.s && srcs[a.dataset.s]) { ss.push(a.dataset.s); const b = document.createElement('button'); b.type = 'button'; b.className = 'mp-sm'; b.dataset.s = a.dataset.s; b.append(...a.childNodes); a.replaceWith(b); }
+        else a.replaceWith(...a.childNodes);
+      });
+      if (cur) cur.forEach(k => { (out[k] = out[k] || []).push(el.innerHTML); (src[k] = src[k] || []).push(...ss); }); else { intro.push(el.innerHTML); introS.push(...ss); }
     }
-    if (first && intro.length) out[first] = intro.concat(out[first] || []);
-    return { out, verse };
-  }).catch(() => ({ out: {}, verse: {} })));
+    if (first && intro.length) { out[first] = intro.concat(out[first] || []); src[first] = introS.concat(src[first] || []); }
+    return { out, verse, src, srcs };
+  }).catch(() => ({ out: {}, verse: {}, src: {}, srcs: {} })));
 }
 const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ICO = {
@@ -188,6 +230,8 @@ const ICO = {
   dl: svg('M12 4v11M8 11l4 4 4-4M5 19h14'),
   link: svg('M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1'),
   down: svg('M6 9l6 6 6-6'),
+  mark: svg('M4 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0zM9 6a3 3 0 1 0 6 0a3 3 0 1 0-6 0zM14 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0zM9 18a3 3 0 1 0 6 0a3 3 0 1 0-6 0z'),
+  pen: svg('M4 20h4L19 9l-4-4L4 16v4z'),
 };
 // the page number cartouche (wider when it carries the hizb)
 const CART = w => `<svg viewBox="0 0 ${w} 38" preserveAspectRatio="none" aria-hidden="true"><path d="M18 2 H${w - 18} q8 0 14 8 l4 9 l-4 9 q-6 8 -14 8 H18 q-8 0 -14 -8 l-4 -9 l4 -9 q6 -8 14 -8z" fill="#EFE3C8" stroke="#9C7E4E" stroke-width="1.4"/><path d="M22 7 H${w - 22} q6 0 10 6 l3 6 l-3 6 q-4 6 -10 6 H22 q-6 0 -10 -6 l-3 -6 l3 -6 q4 -6 10 -6z" fill="#FBF6EA" stroke="#9C7E4E" stroke-width="1"/><circle cx="9" cy="19" r="2.4" fill="#9C7E4E"/><circle cx="${w - 9}" cy="19" r="2.4" fill="#9C7E4E"/></svg>`;
@@ -220,7 +264,7 @@ async function showPage(el, h) {
       LINES = L.l; NEXTK = nx ? pageKeys(nx.l)[0] : null;
     } catch (e) {
       clearTimeout(wt);
-      if (PG === r.pg) $('mpStage').innerHTML = `<p class="mp-wait">ما قدرنا نفتح الصفحة الحين. <a href="#${p.slug}">اقرأ شرحها</a></p>`;
+      if (PG === r.pg) $('mpStage').innerHTML = `<p class="mp-wait">ما قدرنا نفتح الصفحة الحين. <button type="button" class="mp-retry">جرّب مرة ثانية</button></p>`;
       return;
     }
   }
@@ -236,11 +280,12 @@ async function showPage(el, h) {
 // pages with a basmala line need the page 1 font too
 const layoutNeedsBism = pg => layout(pg).then(L => L.l.some(x => x.b) ? font(1) : null);
 const shellHTML = `<div class="mp-read" id="mpRead"><div class="mp-hdr" id="mpHdr"></div><div class="mp-stage" id="mpStage"></div><div class="mp-ftr" id="mpFtr"></div></div>
-  <div class="mp-bar t"><a class="mp-ib" href="#mushaf" aria-label="فهرس المصحف">${ICO.list}</a><span class="mp-tt" id="mpTt"></span><a class="mp-pill" href="#mahfuzat">${ICO.save}محفوظاتي</a></div>
-  <div class="mp-bar b"><button class="mp-ib" type="button" data-go="-1" aria-label="الصفحة اللي قبل">${ICO.prev}</button><a class="mp-tt" id="mpFull" href="#"></a><button class="mp-ib" type="button" data-go="1" aria-label="الصفحة اللي بعد">${ICO.next}</button></div>
+  <div class="mp-bar t"><a class="mp-ib" href="#mushaf" aria-label="فهرس المصحف">${ICO.list}</a><span class="mp-tt" id="mpTt"></span><span class="mp-mks" id="mpMks"></span><a class="mp-pill" href="#mahfuzat">${ICO.save}<span class="mp-pl">محفوظاتي</span></a></div>
+  <div class="mp-bar b"><button class="mp-ib" type="button" data-go="-1" aria-label="الصفحة اللي قبل">${ICO.prev}</button><button class="mp-tt" id="mpFull" type="button"></button><button class="mp-ib" type="button" data-go="1" aria-label="الصفحة اللي بعد">${ICO.next}</button></div>
   <div class="mp-scrim" id="mpScrim"></div>
   <div class="mp-pop" id="mpPop" role="dialog" aria-modal="true" aria-labelledby="mpPs" tabindex="-1" hidden>
-    <div class="mp-ph"><span class="mp-num" id="mpPn"></span><span class="mp-pt"><b id="mpPs"></b><small id="mpPw"></small></span><button class="mp-cb" id="mpShare" type="button" aria-label="شارك">${ICO.share}</button><button class="mp-cb mp-sv" id="mpSave" type="button" aria-pressed="false" aria-label="احفظ">${ICO.save}</button><button class="mp-cb" id="mpX" type="button" aria-label="إغلاق">${ICO.x}</button></div>
+    <div class="mp-ph"><span class="mp-num" id="mpPn"></span><span class="mp-pt"><b id="mpPs"></b><small id="mpPw"></small></span><button class="mp-cb" id="mpShare" type="button" aria-label="شارك">${ICO.share}</button><button class="mp-cb mp-mkb" id="mpMark" type="button" aria-expanded="false" aria-controls="mpMk" aria-label="علّم الآية بلون">${ICO.mark}</button><button class="mp-cb mp-sv" id="mpSave" type="button" aria-pressed="false" aria-label="احفظ">${ICO.save}</button><button class="mp-cb" id="mpX" type="button" aria-label="إغلاق">${ICO.x}</button></div>
+    <div class="mp-mk" id="mpMk" hidden></div>
     <div class="mp-prog"><i id="mpProg"></i></div>
     <div class="mp-mid"><div class="mp-txt" id="mpTxt"></div><div class="mp-fade"></div><button class="mp-more" id="mpMore" type="button">كمّل القراءة${ICO.down}</button></div>
     <div class="mp-pf"><button type="button" data-step="-1">${ICO.prev}الآية السابقة</button><button type="button" data-step="1">الآية التالية${ICO.next}</button></div></div>
@@ -252,7 +297,7 @@ function draw() {
   const p = byPg[PG], names = pageNames(p);
   $('mpHdr').innerHTML = `<span>الجزء ${AR(p.juz)}</span><span>${esc(names.join(' و'))}</span>`;
   $('mpTt').textContent = 'سورة ' + names.join(' و');
-  const full = $('mpFull'); full.href = '#' + p.slug; full.textContent = 'صفحة ' + AR(PG) + ' · شرحها كامل';
+  $('mpFull').textContent = 'صفحة ' + AR(PG) + ' · شرحها';
   document.querySelectorAll('#mpage [data-go]').forEach(b => b.disabled = !byPg[PG + +b.dataset.go]);
   const hz = HIZB[PG], cw = hz ? 196 : 70;
   $('mpFtr').innerHTML = `<div class="mp-cart" style="width:${cw}px">${CART(cw)}<span>${hz ? `<i>${hz}</i>` : ''}<i>${AR(PG)}</i></span></div>`;
@@ -280,21 +325,63 @@ function draw() {
   pageEl = $('mpPg');
   if (turnDir) { const d = turnDir; turnDir = 0; pageEl.classList.add(d > 0 ? 'turn-l' : 'turn-r'); }
   if (open) { band(open); pageEl.classList.add('peek'); }
+  drawMarks(); barMarks();
+  if (pendingFlash >= 0) { const i = pendingFlash; pendingFlash = -1; setTimeout(() => flashMark(i), 250); }
 }
 // a soft green band behind the ayah on each of its lines, like a highlighter
-function band(k, pre) {
-  const pg = pageEl; if (!pg) return;
-  pg.querySelectorAll('.mp-band').forEach(b => b.remove());
-  if (!k) return;
-  const pr = pg.getBoundingClientRect();
+function bandsOf(k, cls, color) {
+  const pg = pageEl, pr = pg.getBoundingClientRect();
   pg.querySelectorAll('.mp-ln').forEach(ln => {
     const ws = [...ln.querySelectorAll(`.w[data-k="${k}"]`)]; if (!ws.length) return;
     const rs = ws.map(w => w.getBoundingClientRect()), lr = ln.getBoundingClientRect();
     const x0 = Math.min(...rs.map(r => r.left)), x1 = Math.max(...rs.map(r => r.right)), pd = lr.height * .14;
-    const b = document.createElement('div'); b.className = 'mp-band' + (pre ? ' pre' : '');
-    b.style.cssText = `left:${x0 - pr.left - pd}px;width:${x1 - x0 + 2 * pd}px;top:${lr.top - pr.top + lr.height * .08}px;height:${lr.height * .84}px`;
+    const b = document.createElement('div'); b.className = cls;
+    b.style.cssText = `left:${x0 - pr.left - pd}px;width:${x1 - x0 + 2 * pd}px;top:${lr.top - pr.top + lr.height * .08}px;height:${lr.height * .84}px` + (color ? `;--mc:${color}` : '');
     pg.appendChild(b);
   });
+}
+function band(k, pre) {
+  const pg = pageEl; if (!pg) return;
+  pg.querySelectorAll('.mp-band').forEach(b => b.remove());
+  if (k) bandsOf(k, 'mp-band' + (pre ? ' pre' : ''));
+}
+// the reader's coloured marks stay on their ayat
+function drawMarks() {
+  const pg = pageEl; if (!pg) return;
+  pg.querySelectorAll('.mp-mark').forEach(b => b.remove());
+  // an ayah that runs onto the next page keeps its colour on both
+  const on = new Set(LINES ? pageKeys(LINES) : []);
+  marks().forEach((x, i) => { if (x.k && on.has(x.k)) bandsOf(x.k, 'mp-mark m' + i, mcol(x)); });
+}
+// the three marks in the top bar: one tap goes to the page and ayah
+function barMarks() {
+  const box = $('mpMks'); if (!box) return;
+  box.innerHTML = marks().map((x, i) => `<button type="button" class="mp-mkd${x.k ? '' : ' off'}" data-i="${i}" style="--mc:${mcol(x)}" aria-label="${x.k ? `العلامة ${mname(x)}: ${esc(NAMES[x.k.split(':')[0]] || '')} الآية ${AR(x.k.split(':')[1])}، صفحة ${AR(x.pg)}` : `العلامة ${mname(x)}، فاضية`}"${x.k ? '' : ' disabled'}></button>`).join('');
+}
+function goMark(i) {
+  const x = marks()[i]; if (!x || !x.k) return;
+  setChrome(false);
+  if (x.pg === PG) flashMark(i); else { pendingFlash = i; location.hash = '#m' + x.pg; }
+}
+function flashMark(i) { if (!pageEl) return; pageEl.querySelectorAll('.mp-mark.m' + i).forEach(b => { b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash'); }); }
+// the colour strip under the popup header
+function markStrip(edit, focus) {
+  const box = $('mpMk'), btn = $('mpMark'); if (!box || !btn) return;
+  const m = marks(), on = m.findIndex(x => x.k === open);
+  btn.style.setProperty('--mc', on >= 0 ? mcol(m[on]) : '');
+  btn.classList.toggle('on', on >= 0);
+  if (box.hidden) return;
+  box.innerHTML = edit
+    ? m.map((x, i) => `<div class="mk-row" role="radiogroup" aria-label="لون العلامة ${AR(i + 1)}">${PAL.map((c, ci) => `<button type="button" class="mk-c" role="radio" aria-checked="${x.c === ci}" aria-label="${c[0]}" data-i="${i}" data-c="${ci}" style="--mc:${c[1]}"${ci !== x.c && m.some((y, j) => j !== i && y.c === ci) ? ' disabled' : ''}></button>`).join('')}</div>`).join('') + '<button type="button" class="mk-done">تم</button>'
+    : `<div class="mk-row">${m.map((x, i) => `<button type="button" class="mk-s" aria-pressed="${x.k === open}" data-i="${i}" style="--mc:${mcol(x)}"${x.k && x.k !== open ? ` aria-label="${mname(x)}، الآن على ${esc(NAMES[x.k.split(':')[0]] || '')} الآية ${AR(x.k.split(':')[1])}"` : ''}><i></i>${mname(x)}</button>`).join('')}<button type="button" class="mk-ed" aria-label="غيّر الألوان">${ICO.pen}</button></div>`;
+  // keep the keyboard and screen reader where they were
+  const f = focus && box.querySelector(focus); if (f) f.focus();
+}
+function setMark(i) {
+  const m = marks(), x = m[i]; if (!x || !open) return;
+  if (x.k === open) { delete x.k; delete x.pg; api.toast('شلت العلامة.'); }
+  else { m.forEach(y => { if (y.k === open) { delete y.k; delete y.pg; } }); x.k = open; x.pg = PG; x.t = Date.now(); api.toast('علّمتها بال' + mname(x) + '.'); }
+  setMarks(m); drawMarks(); barMarks(); markStrip(false, `.mk-s[data-i="${i}"]`);
 }
 function turn(d) { const n = PG + d; if (!byPg[n]) return; turnDir = d; setChrome(false); location.replace('#m' + n); }
 function setChrome(on) { chrome = on; const v = $('mpage'); if (v) v.classList.toggle('chrome', on); }
@@ -307,7 +394,7 @@ function hint() {
 // the explanation over the page
 let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = false, lx = 0, lt = 0, vx = 0, fromHash = false, at = null;
 async function openPop(k, viaHash) {
-  const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl) return;
+  const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl || !LINES || !pageKeys(LINES).includes(k)) return;
   open = k; fromHash = !!viaHash; band(k);
   const [su, a] = k.split(':');
   $('mpPn').innerHTML = `<span>${AR(a)}</span>`;
@@ -316,6 +403,7 @@ async function openPop(k, viaHash) {
   const ks = pageKeys(LINES), i = ks.indexOf(k);
   document.querySelectorAll('#mpPop [data-step]').forEach(b => b.disabled = !ks[i + +b.dataset.step]);
   saveBtn();
+  $('mpMk').hidden = true; $('mpMark').setAttribute('aria-expanded', 'false'); markStrip();
   const txt = $('mpTxt');
   txt.innerHTML = '<p class="mp-wait">لحظة…</p>';
   pop.hidden = false; void pop.offsetWidth; pop.classList.add('on');
@@ -323,12 +411,23 @@ async function openPop(k, viaHash) {
   $('mpage').classList.add('peek'); pageEl.classList.add('peek');
   try { navigator.vibrate && navigator.vibrate(8); } catch (e) {}
   // its own page first; an ayah that crosses pages may be told on the page before or after
-  let e = await explain(p); at = p;
-  if (!e.out[k]) for (const q of [byPg[PG - 1], byPg[PG + 1]]) { const e2 = await explain(q); if (e2.out[k]) { e = e2; at = q; break; } }
+  let e = await explain(p), from = p;
+  if (!e.out[k]) for (const q of [byPg[PG - 1], byPg[PG + 1]]) { const e2 = await explain(q); if (e2.out[k]) { e = e2; from = q; break; } }
   if (open !== k) return;
+  at = from;
   const paras = e.out[k];
-  txt.innerHTML = paras ? paras.map(x => isH(x) ? x : `<p>${x}</p>`).join('') + `<div class="mp-end">انتهى شرح الآية</div><p class="mp-src"><a href="#${at.slug}">${at === p ? 'الشرح كامل والمصادر' : 'من شرح صفحة ' + AR(at.pg) + '، اقرأه كامل'}</a></p>`
-    : `<p>شرح هالآية في قصة الصفحة كاملة.</p><p class="mp-src"><a href="#${p.slug}">اقرأ شرح الصفحة</a></p>`;
+  // everything stays inside the popup: the ayah's sources fold open under it; an ayah told together with its neighbour
+  // opens that neighbour's explanation
+  const nums = [...new Set(e.src[k] || [])];
+  if (paras) txt.innerHTML = paras.map(x => isH(x) ? x : `<p>${x}</p>`).join('') + `<div class="mp-end">انتهى شرح الآية</div>`
+    + (at !== p ? `<p class="mp-src">من شرح صفحة ${AR(at.pg)}</p>` : '')
+    + (nums.length ? `<details class="mp-srcs"><summary>المصادر</summary><ol>${nums.map(n => `<li data-s="${n}">${e.srcs[n]}</li>`).join('')}</ol></details>` : '');
+  else {
+    const own = (await explain(p)).out, near = ks.slice(i + 1).find(x => own[x]) || ks.slice(0, i).reverse().find(x => own[x]);
+    if (open !== k) return;
+    txt.innerHTML = near ? `<p>هالآية شرحها مع الآية ${AR(near.split(':')[1])}.</p><p class="mp-src"><button type="button" class="mp-near" data-k="${near}">افتح شرح الآية ${AR(near.split(':')[1])}</button></p>`
+      : '<p>هالآية شرحها مع الآيات اللي حولها في الصفحة اللي قبل أو بعد.</p>';
+  }
   $('mpShare').disabled = !paras;
   txt.scrollTop = 0; requestAnimationFrame(cue);
   pop.focus({ preventScroll: true });
@@ -346,7 +445,7 @@ function closePop(quiet) {
   if (pageEl) pageEl.classList.remove('peek');
   const pop = $('mpPop');
   if (pop && open) { pop.classList.remove('on'); setTimeout(() => { if (!open) { pop.hidden = true; band(null); } }, 260); }
-  if (open && fromHash && !quiet && /^#m\d+\//.test(location.hash)) history.replaceState(null, '', '#m' + PG);
+  if (open && !quiet && /^#m\d+\//.test(location.hash)) history.replaceState(null, '', '#m' + PG);
   open = null; fromHash = false;
 }
 // saving the open explanation in «محفوظاتي»
@@ -374,7 +473,27 @@ function wire(el) {
   $('mpX').onclick = () => closePop();
   $('mpScrim').onclick = () => closePop();
   $('mpSave').onclick = toggleSave;
+  $('mpMark').onclick = () => { const b = $('mpMk'); b.hidden = !b.hidden; $('mpMark').setAttribute('aria-expanded', String(!b.hidden)); markStrip(); };
+  $('mpMk').addEventListener('click', e => {
+    const s = e.target.closest('.mk-s'), c = e.target.closest('.mk-c');
+    if (s) setMark(+s.dataset.i);
+    else if (e.target.closest('.mk-ed')) markStrip(true, '.mk-c[aria-checked="true"]');
+    else if (e.target.closest('.mk-done')) markStrip(false, '.mk-ed');
+    else if (c && !c.disabled) { const m = marks(); m[+c.dataset.i].c = +c.dataset.c; setMarks(m); drawMarks(); barMarks(); markStrip(true, `.mk-c[data-i="${c.dataset.i}"][data-c="${c.dataset.c}"]`); }
+  });
+  $('mpMks').addEventListener('click', e => { const d = e.target.closest('.mp-mkd'); if (d) goMark(+d.dataset.i); });
+  // a tap anywhere on the page (its margins too) shows or hides the bars
+  [$('mpHdr'), $('mpFtr')].forEach(x => x && x.addEventListener('click', () => { if (!open) setChrome(!chrome); }));
   $('mpShare').onclick = () => { if (open) SHARE.open(open); };
+  $('mpFull').onclick = () => { const ks = LINES && pageKeys(LINES); if (ks && ks.length) openPop(ks[0]); };
+  $('mpTxt').addEventListener('click', e => {
+    const n = e.target.closest('.mp-near'); if (n) { openPop(n.dataset.k); return; }
+    const m = e.target.closest('.mp-sm'); if (!m) return;
+    const d = $('mpTxt').querySelector('.mp-srcs'), li = d && d.querySelector(`li[data-s="${m.dataset.s}"]`); if (!li) return;
+    d.open = true; d.querySelectorAll('li.on').forEach(x => x.classList.remove('on')); li.classList.add('on');
+    li.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+  $('mpStage').addEventListener('click', e => { if (e.target.closest('.mp-retry')) { PG = 0; showPage(el, location.hash.slice(1)); } });
   $('mpMore').onclick = () => { const t = $('mpTxt'); t.scrollBy({ top: t.clientHeight * .8, behavior: 'smooth' }); };
   $('mpTxt').addEventListener('scroll', cue, { passive: true });
   el.querySelectorAll('[data-go]').forEach(b => b.onclick = () => turn(+b.dataset.go));
