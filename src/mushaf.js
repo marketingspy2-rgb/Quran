@@ -20,7 +20,20 @@ const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 // three coloured bookmarks, each a place to come back to (one ayah per colour); the reader picks each one's colour
 const MKEY = 'qisas-marks';
 const PAL = [['أحمر', '#E0524A'], ['برتقالي', '#EE8A2E'], ['أصفر', '#E3B728'], ['أخضر', '#3FA866'], ['أزرق', '#3D82D6'], ['بنفسجي', '#8A5CC9']];
-const marks = () => { let m = null; try { m = JSON.parse(lsGet(MKEY) || 'null'); } catch (e) {} return Array.isArray(m) && m.length === 3 ? m.map((x, i) => Object.assign({ c: [0, 4, 3][i] }, x)) : [{ c: 0 }, { c: 4 }, { c: 3 }]; };
+const marks = () => {
+  let m = null; try { m = JSON.parse(lsGet(MKEY) || 'null'); } catch (e) {}
+  if (!Array.isArray(m) || m.length !== 3) m = [{}, {}, {}];
+  const used = new Set();
+  return m.map((x, i) => {
+    x = x && typeof x === 'object' ? x : {};
+    const o = {};
+    let c = Number.isInteger(x.c) && PAL[x.c] && !used.has(x.c) ? x.c : [0, 4, 3][i];
+    if (used.has(c)) c = PAL.findIndex((_, j) => !used.has(j));
+    used.add(c); o.c = c;
+    if (typeof x.k === 'string' && /^\d{1,3}:\d{1,3}$/.test(x.k) && byPg[x.pg]) { o.k = x.k; o.pg = x.pg; o.t = x.t; }
+    return o;
+  });
+};
 const setMarks = m => lsSet(MKEY, JSON.stringify(m));
 const mcol = x => (PAL[x.c] || PAL[0])[1], mname = x => (PAL[x.c] || PAL[0])[0];
 let pendingFlash = -1;
@@ -65,7 +78,7 @@ function door(el, where) {
 // ---------- the index screen (#mushaf) ----------
 function marksList() {
   const m = marks().map((x, i) => ({ x, i })).filter(o => o.x.k && byPg[o.x.pg]);
-  return m.length ? `<div class="ms-marks">${m.map(({ x }) => { const [su, a] = x.k.split(':'); return `<a class="ms-mark" href="#m${x.pg}" style="--mc:${mcol(x)}"><i aria-hidden="true"></i><span><b>${esc(NAMES[su] || '')} · الآية ${AR(a)}</b><small>صفحة ${AR(x.pg)}</small></span></a>`; }).join('')}</div>` : '';
+  return m.length ? `<div class="ms-marks">${m.map(({ x }) => { const [su, a] = x.k.split(':'); return `<a class="ms-mark" href="#m${x.pg}" style="--mc:${mcol(x)}"><i aria-hidden="true"></i><span><b>${esc(NAMES[su] || '')} · الآية ${esc(AR(a))}</b><small>${mname(x)} · صفحة ${AR(x.pg)}</small></span></a>`; }).join('')}</div>` : '';
 }
 function show(el) {
   if (!el) return;
@@ -280,7 +293,7 @@ async function showPage(el, h) {
 // pages with a basmala line need the page 1 font too
 const layoutNeedsBism = pg => layout(pg).then(L => L.l.some(x => x.b) ? font(1) : null);
 const shellHTML = `<div class="mp-read" id="mpRead"><div class="mp-hdr" id="mpHdr"></div><div class="mp-stage" id="mpStage"></div><div class="mp-ftr" id="mpFtr"></div></div>
-  <div class="mp-bar t"><a class="mp-ib" href="#mushaf" aria-label="فهرس المصحف">${ICO.list}</a><span class="mp-tt" id="mpTt"></span><span class="mp-mks" id="mpMks"></span><a class="mp-pill" href="#mahfuzat">${ICO.save}محفوظاتي</a></div>
+  <div class="mp-bar t"><a class="mp-ib" href="#mushaf" aria-label="فهرس المصحف">${ICO.list}</a><span class="mp-tt" id="mpTt"></span><span class="mp-mks" id="mpMks"></span><a class="mp-pill" href="#mahfuzat">${ICO.save}<span class="mp-pl">محفوظاتي</span></a></div>
   <div class="mp-bar b"><button class="mp-ib" type="button" data-go="-1" aria-label="الصفحة اللي قبل">${ICO.prev}</button><button class="mp-tt" id="mpFull" type="button"></button><button class="mp-ib" type="button" data-go="1" aria-label="الصفحة اللي بعد">${ICO.next}</button></div>
   <div class="mp-scrim" id="mpScrim"></div>
   <div class="mp-pop" id="mpPop" role="dialog" aria-modal="true" aria-labelledby="mpPs" tabindex="-1" hidden>
@@ -365,7 +378,7 @@ function goMark(i) {
 }
 function flashMark(i) { if (!pageEl) return; pageEl.querySelectorAll('.mp-mark.m' + i).forEach(b => { b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash'); }); }
 // the colour strip under the popup header
-function markStrip(edit) {
+function markStrip(edit, focus) {
   const box = $('mpMk'), btn = $('mpMark'); if (!box || !btn) return;
   const m = marks(), on = m.findIndex(x => x.k === open);
   btn.style.setProperty('--mc', on >= 0 ? mcol(m[on]) : '');
@@ -373,13 +386,15 @@ function markStrip(edit) {
   if (box.hidden) return;
   box.innerHTML = edit
     ? m.map((x, i) => `<div class="mk-row" role="radiogroup" aria-label="لون العلامة ${AR(i + 1)}">${PAL.map((c, ci) => `<button type="button" class="mk-c" role="radio" aria-checked="${x.c === ci}" aria-label="${c[0]}" data-i="${i}" data-c="${ci}" style="--mc:${c[1]}"${ci !== x.c && m.some((y, j) => j !== i && y.c === ci) ? ' disabled' : ''}></button>`).join('')}</div>`).join('') + '<button type="button" class="mk-done">تم</button>'
-    : `<div class="mk-row">${m.map((x, i) => `<button type="button" class="mk-s" aria-pressed="${x.k === open}" data-i="${i}" style="--mc:${mcol(x)}"><i></i>${mname(x)}</button>`).join('')}<button type="button" class="mk-ed" aria-label="غيّر الألوان">${ICO.pen}</button></div>`;
+    : `<div class="mk-row">${m.map((x, i) => `<button type="button" class="mk-s" aria-pressed="${x.k === open}" data-i="${i}" style="--mc:${mcol(x)}"${x.k && x.k !== open ? ` aria-label="${mname(x)}، الآن على ${esc(NAMES[x.k.split(':')[0]] || '')} الآية ${AR(x.k.split(':')[1])}"` : ''}><i></i>${mname(x)}</button>`).join('')}<button type="button" class="mk-ed" aria-label="غيّر الألوان">${ICO.pen}</button></div>`;
+  // keep the keyboard and screen reader where they were
+  const f = focus && box.querySelector(focus); if (f) f.focus();
 }
 function setMark(i) {
   const m = marks(), x = m[i]; if (!x || !open) return;
   if (x.k === open) { delete x.k; delete x.pg; api.toast('شلت العلامة.'); }
   else { m.forEach(y => { if (y.k === open) { delete y.k; delete y.pg; } }); x.k = open; x.pg = PG; x.t = Date.now(); api.toast('علّمتها بال' + mname(x) + '.'); }
-  setMarks(m); drawMarks(); barMarks(); markStrip();
+  setMarks(m); drawMarks(); barMarks(); markStrip(false, `.mk-s[data-i="${i}"]`);
 }
 function turn(d) { const n = PG + d; if (!byPg[n]) return; turnDir = d; setChrome(false); location.replace('#m' + n); }
 function setChrome(on) { chrome = on; const v = $('mpage'); if (v) v.classList.toggle('chrome', on); }
@@ -475,9 +490,9 @@ function wire(el) {
   $('mpMk').addEventListener('click', e => {
     const s = e.target.closest('.mk-s'), c = e.target.closest('.mk-c');
     if (s) setMark(+s.dataset.i);
-    else if (e.target.closest('.mk-ed')) markStrip(true);
-    else if (e.target.closest('.mk-done')) markStrip();
-    else if (c && !c.disabled) { const m = marks(); m[+c.dataset.i].c = +c.dataset.c; setMarks(m); drawMarks(); barMarks(); markStrip(true); }
+    else if (e.target.closest('.mk-ed')) markStrip(true, '.mk-c[aria-checked="true"]');
+    else if (e.target.closest('.mk-done')) markStrip(false, '.mk-ed');
+    else if (c && !c.disabled) { const m = marks(); m[+c.dataset.i].c = +c.dataset.c; setMarks(m); drawMarks(); barMarks(); markStrip(true, `.mk-c[data-i="${c.dataset.i}"][data-c="${c.dataset.c}"]`); }
   });
   $('mpMks').addEventListener('click', e => { const d = e.target.closest('.mp-mkd'); if (d) goMark(+d.dataset.i); });
   // a tap anywhere on the page (its margins too) shows or hides the bars
