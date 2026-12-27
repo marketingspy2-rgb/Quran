@@ -7,7 +7,8 @@
 //   Reading them is open to anyone who can open the app. Writing needs a short-lived token that
 //   POST /api/unlock hands out only for the right PIN (secret EDITOR_PIN). The PIN never reaches
 //   the browser's storage, only the token does.
-// - Teacher accounts, kits and the virtual class: worker/class.js (D1 binding DB, optional).
+// - Teacher accounts, kits and the virtual class: worker/class.js (D1 binding DB, optional). Closed (503 "off") while the
+//   control panel has وضع المعلم switched off or not open yet.
 // - The «تواصل معنا» form: POST /api/contact keeps each message in KV ("msg:<time>-<id>"); they are read only on the
 //   admin Worker's /messages page and the control panel (no email).
 // - Platform settings (KV key "site"), written by the admin control panel (qisas-admin /api/control): which sections
@@ -345,7 +346,8 @@ export default {
         return (req.headers.get('Accept') || '').includes('text/html') || p === '/' ? loginPage(false) : new Response('login', { status: 401, headers: SEC });
       }
     }
-    if (/^\/api\/(t|c|kit)\//.test(p)) return classApi(req, env, url);
+    // وضع المعلم switched off (or not open yet) in the control panel: its accounts, kits and classes take nothing in either.
+    if (/^\/api\/(t|c|kit)\//.test(p)) return effective(await getSite(env)).sections.teacher ? json({ error: 'off' }, 503) : classApi(req, env, url);
     if (p.startsWith('/api/g/')) return giftApi(req, env, url);
     if (p === '/api/count') return countApi(req, env, async lang => { const i = await getInfo(env, lang === 'ar' ? '' : lang + '/'); return i && i.stories; });
     if (p.startsWith('/api/')) return api(req, env, url);

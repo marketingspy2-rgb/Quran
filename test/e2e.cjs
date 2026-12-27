@@ -1024,6 +1024,10 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     await op.goto(base + '#sections'); await op.waitForSelector('#secGrid .door');
     assert.strictEqual(await op.locator('#secGrid a[href="#sections/sighar"]').count(), 0, 'the door «للصغار والمعلمين» is gone');
     assert.ok(!/ركن الصغار|وضع المعلم/.test(await op.textContent('#secGrid')), 'neither section is named on the sections screen');
+    await op.goto(base + '#home'); await op.waitForSelector('#home:not([hidden])');
+    await op.goto(base + '#sections/sighar'); await op.waitForSelector('#sections:not([hidden]) #secGrid .door');
+    assert.strictEqual(await op.textContent('#sections .h-title'), 'الأقسام', 'the old address of their door shows the list of doors');
+    assert.ok(!/للصغار والمعلمين/.test(await op.textContent('#sections')), 'and does not name the door');
     await op.goto(base + '#library');
     for (const q of ['الصغار', 'المعلم']) {
       await op.fill('#q', q);

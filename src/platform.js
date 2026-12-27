@@ -1,9 +1,9 @@
 // The platform settings that the admin sets from the control panel (qisas-admin /control).
 // The Worker puts them into the page as it is served (var SITE_CFG = {...}); with no settings everything shows.
 // - sections: { <id>: { s: 'off' | 'soon', d: 'date text' } }: off hides a section everywhere (its card, links to it,
-//   search results, and any text marked data-sec="<id>", such as its line on the «من نحن» page); soon keeps its card
-//   with a «قريبًا» badge. Opening a soon one shows a calm «coming soon» screen; an old link to an off one only says
-//   the section is not available, without naming it.
+//   search results, and any text marked data-sec="<id>", such as its line on the «من نحن» page); soon hides the same
+//   but keeps its card, with a «قريبًا» badge. Opening a soon one shows a calm «coming soon» screen; an old link to an
+//   off one only says the section is not available, without naming it.
 //   A section with an opening time is dropped from the list by the Worker once that time passes.
 // - doors / order: the order of the six doors and of the sections inside them.
 // - surahs.hidden: surah numbers taken out of the app until they are published (never all of them).
@@ -100,7 +100,7 @@ function soon(el, h, name) {
   const d = b.id ? soonDate(b.id) : '';
   // A section switched off is gone for now, not on its way: an old link to it says only that, and does not name it.
   const gone = b.kind === 'sec' && !b.soon;
-  el.innerHTML = `<div class="site-soonpage"><span class="site-soonic" aria-hidden="true">✦</span>
+  el.innerHTML = `<div class="site-soonpage">${gone ? '' : '<span class="site-soonic" aria-hidden="true">✦</span>'}
     <h1>${gone ? 'هذا القسم غير متاح حاليًا' : story ? 'هالقصة جاية قريب' : name ? esc(name) + ' جاي قريب' : 'هالقسم جاي قريب'}</h1>
     ${gone ? '' : `<p>${story ? 'نراجعها الحين قبل ما ننشرها، وبتنزل في التطبيق أول ما تجهز.' : 'نراجع محتواه الحين قبل ما ننشره.'}${d ? ` موعده: <b>${esc(d)}</b>.` : ''}</p>`}
     <a class="btn primary" href="#home">ارجع للرئيسية</a> <a class="btn ghost" href="#library">كل القصص</a></div>`;
