@@ -262,7 +262,7 @@ async function readScreen(s, d, which) {
       const pgs = [...new Set(vs.map(([s1, a1]) => pageOf(s1, a1)))], pages = Object.fromEntries((await pagesText(Math.min(...pgs), Math.max(...pgs))).map(([pg, list]) => [pg, list]));
       const text = vs.map(([s1, a1]) => pages[pageOf(s1, a1)].find(v => v[0] === s1 && v[1] === a1));
       title = which ? r.t : portionLabel(x);
-      html = `<div class="kh-test"><button class="btn ghost small" id="khTest" type="button" aria-pressed="false">${ic.eye}اخفِ الآيات وسمّع</button><small>اقرأ من حفظك، واضغط على أي آية عشان تتأكد.</small></div>
+      html = `<div class="kh-test"><button class="btn ghost small" id="khTest" type="button" aria-pressed="false">${ic.eye}اخفِ الآيات وسمّع</button></div>
         <section class="kh-page"><header><span>${esc(vRange(r.from, r.to))}</span></header><p class="kh-text" id="khText">${text.map(v => verseHtml(v)).join('')}</p></section>`;
     }
   } catch (e) { R.innerHTML = `<div class="x-empty"><p>ما قدرنا نجيب الصفحات. تأكد من النت وجرّب مرة ثانية.</p></div>`; return; }
@@ -271,7 +271,7 @@ async function readScreen(s, d, which) {
   R.innerHTML = `<div class="kh-read" style="${hue(SEC[s].hue)}"><div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a></div>
     <span class="kh-today-k">${which ? 'مراجعة' : p.mode === 'khatma' ? 'وردك اليوم' : 'حفظك اليوم'}</span><h1 class="x-h1">${esc(title)}</h1>
     ${html}
-    ${which ? `<a class="btn primary kh-fin" href="#${s}">${ic.check}راجعتها</a>` : ok ? `<p class="kh-fin-ok">${ic.check}خلّصت وردك اليوم، الله يتقبل منك</p>` : `<button class="btn primary kh-fin" id="khFin" type="button">${ic.check}خلّصت وردي</button>`}
+    ${which ? `<a class="btn primary kh-fin" href="#${s}">رجوع للخطة</a>` : ok ? `<p class="kh-fin-ok">${ic.check}خلّصت وردك اليوم، الله يتقبل منك</p>` : `<button class="btn primary kh-fin" id="khFin" type="button">${ic.check}خلّصت وردي</button>`}
     <p class="kh-fine">نص الآيات بالرسم الإملائي المشكول، والصفحات على ترقيم مصحف المدينة. للتلاوة الأدق اقرأ من مصحف مطبوع أو برسم المصحف.</p></div>`;
   window.scrollTo(0, 0);
   if ($('khFin')) $('khFin').onclick = () => finishToday(s);
@@ -322,7 +322,7 @@ UI.mawdui = {
   },
   head(s, d, e) {
     const list = stations(d, e.g);
-    return `<div class="md-where"><span>المحطة ${AR(e.st)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : isRead(s, x.id) ? 'on' : ''}"></a>`).join('')}</span></div>`;
+    return `<div class="md-where"><span>المحطة ${AR(e.st)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : ''}"></a>`).join('')}</span></div>`;
   },
   after(s, d, e) {
     const list = stations(d, e.g), nx = list[list.indexOf(e) + 1];

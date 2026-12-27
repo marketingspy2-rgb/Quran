@@ -22,7 +22,7 @@ const BY_SLUG = Object.fromEntries(STORIES.map(s => [s.slug, s]));
 
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-rihla-v1';
-const st = { notes: [], sess: {}, deed: null, trail: [], seen: 0, hush: '' };
+const st = { notes: [], sess: {}, trail: [], seen: 0, hush: '' };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 let saveT = 0;
 const saveNow = () => { clearTimeout(saveT); try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };

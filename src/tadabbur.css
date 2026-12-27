@@ -148,10 +148,8 @@
 .td-n-text{margin:10px 0 0;font-size:16px;line-height:1.95;white-space:pre-wrap;overflow-wrap:anywhere}
 .td-tools{text-align:center;margin-top:24px}
 
-/* my year */
-
 @media (min-width:760px){
   .td-hero{min-height:400px}
-    .td-cover{margin-inline:0;border-radius:var(--r-lg);margin-top:0}
+  .td-cover{margin-inline:0;border-radius:var(--r-lg);margin-top:0}
 }
 @media (max-width:359px){.td-nav a{font-size:13px}.td-cover h1{font-size:32px}.td-title{font-size:26px}}

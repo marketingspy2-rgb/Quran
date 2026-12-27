@@ -195,7 +195,7 @@ Three words. "Pardon us": wipe out the sin. "Forgive us": cover it over. "Have m
 
 {{2:286|You are our protector, so give us victory over the disbelieving people}}.
 
-And the answer? Al-Sa'di says: "And Allah the Exalted answered their supplication on the tongue of His Prophet." And at every sentence, Allah said: "I have done so."
+And the answer? Al-Sa'di says: "And Allah the Exalted answered their supplication on the tongue of His Prophet." And after three of these prayers, Allah said: "I have done so."
 
 (The hadith "I have done so" is in Sahih Muslim from Ibn 'Abbas.)
 

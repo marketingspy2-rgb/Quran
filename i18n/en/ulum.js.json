@@ -34,7 +34,7 @@
 ["aria-label=\"قف هنا\"","aria-label=\"Stop here\""],
 ["${ic.pen}اضغط على علامة الوقف وشوف وش يصير المعنى</p>\n      <div class=\"u-waqf-v\">${words}</div>","${ic.pen}Tap a stop mark and see what happens to the meaning</p>\n      <div class=\"u-waqf-v\" lang=\"ar\" dir=\"rtl\">${words}</div><span class=\"v-en\" data-saheeh=\"${e.cut.s}:${e.cut.a}\"></span>"],
 ["${st.ok ? 'وقف صحيح' : 'انتبه: هالوقف يغيّر المعنى'}","${st.ok ? 'A sound stop' : 'Careful: this stop changes the meaning'}"],
-["${ic.check}في يومك</h2>","${ic.check}In your day</h2>"],
+["${ic.list}في يومك</h2>","${ic.list}In your day</h2>"],
 ["<div class=\"u-core\"><b>${esc(e.w || '')}</b><small>${AR(n)} معاني</small></div>","<div class=\"u-core\"><b lang=\"ar\">${esc(e.w || '')}</b><small>${n} meanings</small></div>"],
 ["<p class=\"u-face-hint\">اضغط على أي معنى وشوف الآية</p>","<p class=\"u-face-hint\">Tap any meaning to see the ayah</p>"],
 ["<b>${esc(f.src.n)}</b>«${esc(f.src.q)}»","<b>${esc(f.src.n)}</b>“${esc(f.src.q)}”"],
