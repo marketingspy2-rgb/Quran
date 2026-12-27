@@ -31,7 +31,6 @@ function index() {
 // The page a surah begins on (or, if that page is not written, the first page filed under it).
 const pageOfSurah = num => byPg[START[num - 1]] || MUSHAF.find(p => p.num === num || (p.also || []).some(a => a.num === num)) || null;
 const namesOf = p => [p.name].concat((p.also || []).map(a => a.name));
-const pagesLabel = n => n === 1 ? 'صفحة وحدة' : n === 2 ? 'صفحتين' : n <= 10 ? AR(n) + ' صفحات' : AR(n) + ' صفحة';
 const doneCount = list => list.filter(p => api.isDone(p.slug)).length;
 // Where the reader is: the last page opened (unless finished, then the one after it), else page 1.
 function resume() {
@@ -41,34 +40,33 @@ function resume() {
   if (!l) return { p: MUSHAF[0], k: 'ابدأ من أول المصحف', fresh: true };
   if (!api.isDone(l.slug)) return { p: l, k: 'كمّل من مكانك' };
   const nx = MUSHAF[MUSHAF.indexOf(l) + 1];
-  return nx ? { p: nx, k: 'الصفحة اللي بعدها' } : { p: l, k: 'خلصت المصحف' };
+  return nx ? { p: nx, k: 'الصفحة اللي بعدها' } : { p: l, k: 'آخر صفحة' };
 }
 
 // ---------- the doors: home and library ----------
 function door(el, where) {
   if (!el) return;
-  const r = resume(), n = doneCount(MUSHAF);
+  const r = resume();
   el.innerHTML = `<a class="ms-door${where === 'lib' ? ' lib' : ''}" href="#mushaf">
     <span class="ms-door-pages" aria-hidden="true"><i></i><i></i><i><b>${AR(r.p.pg)}</b></i></span>
     <span class="ms-door-in"><b>اقرأ مع مصحفك، صفحة صفحة</b>
-    <small>${r.fresh ? 'صفحات مصحف المدينة كما هي، واضغط مطوّل على أي آية يطلع لك شرحها.' : `${r.k}: صفحة ${AR(r.p.pg)}، ${esc(namesOf(r.p).join(' و'))}${n ? ` · قريت ${AR(n)} من ٦٠٤` : ''}`}</small></span></a>`;
+    <small>${r.fresh ? 'صفحات مصحف المدينة كما هي، واضغط مطوّل على أي آية يطلع لك شرحها.' : `${r.k}: صفحة ${AR(r.p.pg)}، ${esc(namesOf(r.p).join(' و'))}`}</small></span></a>`;
 }
 
 // ---------- the index screen (#mushaf) ----------
 function show(el) {
   if (!el) return;
-  const r = resume(), n = doneCount(MUSHAF), pct = Math.round(n / MUSHAF.length * 100);
+  const r = resume();
   const juz = Object.keys(JUZ).map(Number).sort((a, b) => a - b);
   el.innerHTML = `<header class="top"><h1 class="h-title">مع المصحف</h1></header>
   <div class="ms-intro"><p>صفحات مصحف المدينة كما هي. اضغط مطوّل على أي آية ويطلع لك شرحها، واسحب يمين ويسار تقلّب الصفحات.</p></div>
   <a class="ms-go" href="#m${r.p.pg}"><span class="ms-go-pg" aria-hidden="true">${AR(r.p.pg)}</span><span><span class="pill">${r.k}</span><b>صفحة ${AR(r.p.pg)}</b><small>${esc(namesOf(r.p).map(x => 'سورة ' + x).join('، '))} · ${esc(r.p.sub)}</small></span></a>
   <form class="ms-jump" id="msJump"><label for="msPg">افتح صفحة</label><input id="msPg" type="text" inputmode="numeric" autocomplete="off" placeholder="١ إلى ٦٠٤" aria-describedby="msErr"><button class="btn primary small" type="submit">افتح</button><p class="ms-err" id="msErr" aria-live="polite"></p></form>
   ${saved().length ? `<a class="ms-saved-link" href="#mahfuzat"><b>محفوظاتي</b><small>${savedLabel(saved().length)}</small></a>` : ''}
-  ${n ? `<div class="ms-prog"><div class="ms-prog-h"><b>قريت ${AR(n)} من ٦٠٤ صفحة</b><span>${pct ? AR(pct) + '٪' : ''}</span></div><span class="bar"><i style="width:${pct}%"></i></span></div>` : ''}
   <h2 class="grp">الأجزاء</h2>
   <div class="ms-juz">${juz.map(j => {
     const list = JUZ[j], d = doneCount(list), t = list.find(p => !api.isDone(p.slug)) || list[0];
-    return `<a class="ms-j${d === list.length ? ' done' : ''}" href="#m${t.pg}"><b>الجزء ${AR(j)}</b><small>صفحة ${AR(list[0].pg)} إلى ${AR(list[list.length - 1].pg)}</small>${d ? `<span class="ms-j-bar"><i style="width:${Math.round(d / list.length * 100)}%"></i></span>` : ''}</a>`;
+    return `<a class="ms-j${d === list.length ? ' done' : ''}" href="#m${t.pg}"><b>الجزء ${AR(j)}</b><small>صفحة ${AR(list[0].pg)} إلى ${AR(list[list.length - 1].pg)}</small></a>`;
   }).join('')}</div>
   <h2 class="grp">السور</h2>
   <div class="ms-surahs">${START.map((pg, i) => {
@@ -98,12 +96,6 @@ function reader(s, eps) {
   const st = api.storyOf(s.num);
   if (st) chips.insertAdjacentHTML('beforeend', `<a class="pill ms-alt" href="#${st.slug}">قصة سورة ${esc(s.name)}</a>`);
   chips.insertAdjacentHTML('beforeend', `<a class="pill ms-alt ms-page" href="#m${s.pg}">صفحة المصحف</a>`);
-  // the last page of the mushaf: say «you finished» only when every page was read
-  if (!MUSHAF[s.i + 1]) {
-    const f = $('aFinal'), n = doneCount(MUSHAF);
-    if (f) f.textContent = n >= MUSHAF.length ? 'وبهذا خلصت المصحف صفحة صفحة. افتحه من جديد على صفحة ١، واقرأ «الحمد لله رب العالمين» بعين ثانية.'
-      : `هذي آخر صفحة في المصحف. قريت ${AR(n)} من ${AR(MUSHAF.length)} صفحة: كمّل الباقي من «مع المصحف»، أو ابدأ من صفحة ١.`;
-  }
 }
 // The page strip: the pages of this juz.
 function barHead(bar, s, eps) {
@@ -114,18 +106,13 @@ function barHead(bar, s, eps) {
 function doneText(s, eps) {
   const read = doneCount(eps);
   $('aDone').textContent = read === eps.length ? 'خلصت الجزء ' + AR(s.juz) : 'وصلت لآخر الجزء ' + AR(s.juz);
-  $('aDoneSub').textContent = read === eps.length ? `قريته كله مع المصحف، ${pagesLabel(eps.length)}` : `قريت ${AR(read)} من ${pagesLabel(eps.length)}، والباقي تلقاه في شريط الصفحات فوق`;
 }
-// The end-of-juz box and the gift box on a mushaf page: they speak of this juz and this page, not of the first surah
-// of the juz (the page's own surahs are all named).
+// The end-of-juz box on a mushaf page: it speaks of this juz and this page, not of the first surah of the juz (the
+// page's own surahs are all named).
 function take(s) {
   const juz = 'الجزء ' + AR(s.juz), names = namesOf(s).join(' و');
   return Object.assign({}, s, { name: juz, noteTitle: juz + ' مع المصحف', noteWhere: 'صفحة ' + AR(s.pg) + ' · ' + names });
 }
-const giftOf = s => {
-  const lb = 'صفحة ' + AR(s.pg) + ' (' + namesOf(s).join(' و') + ')';
-  return Object.assign({}, s, { name: 'صفحة ' + AR(s.pg) + ' مع المصحف', giftHead: 'أهدِ ' + lb + ' لأحد تحبه', giftText: 'أهديتك ' + lb + ' مع المصحف. اقرأها على راحتك.' });
-};
 // On a surah story: the same surah, page by page.
 function storyLink(s) {
   const p = pageOfSurah(s.num);
@@ -381,7 +368,7 @@ async function toggleSave() {
   list.unshift({ k, pg: PG, at: Date.now(), v: cut(e.verse[k] || '', 140), t: cut(t, 220) });
   lsSet(SKEY, JSON.stringify(list.slice(0, 500)));
   saveBtn();
-  api.toast('انحفظت في محفوظاتي. تلقاها في «رحلتي».');
+  api.toast('انحفظت في محفوظاتي.');
 }
 function wire(el) {
   $('mpX').onclick = () => closePop();
@@ -704,7 +691,7 @@ const closeShare = () => SHARE.close();
 function showSaved(el) {
   const list = saved();
   document.title = 'محفوظاتي';
-  el.innerHTML = `<header class="top"><div><a class="sec-back" href="#journey">${ICO.back}رحلتي</a><h1 class="h-title">محفوظاتي</h1></div></header>
+  el.innerHTML = `<header class="top"><div><a class="sec-back" href="#m${resume().p.pg}">${ICO.back}المصحف</a><h1 class="h-title">محفوظاتي</h1></div></header>
   ${list.length ? `<div class="sv-list">${list.map(x => {
     const [su, a] = x.k.split(':');
     return `<div class="sv-item"><a class="sv-card" href="#m${x.pg}/${x.k}"><span class="sv-k">${esc(NAMES[su] || '')} · الآية ${AR(a)} · صفحة ${AR(x.pg)}</span>${x.v ? `<span class="sv-v">${esc(x.v)}</span>` : ''}${x.t ? `<span class="sv-t">${esc(x.t)}</span>` : ''}</a><button class="sv-x" type="button" data-k="${x.k}" aria-label="احذفها من محفوظاتي">✕</button></div>`;
@@ -715,11 +702,6 @@ function showSaved(el) {
     showSaved(el);
   });
 }
-// «رحلتي» (the reader's own corner) gets a way to them
-function journeyLink() {
-  const box = document.querySelector('#journey .rh-jlinks');
-  if (box && !box.querySelector('a[href="#mahfuzat"]')) box.insertAdjacentHTML('beforeend', '<a href="#mahfuzat"><b>محفوظاتي</b><small>شروح الآيات اللي حفظتها من المصحف</small></a>');
-}
 const route = h => h === 'mushaf' ? 'mushaf' : h === 'mahfuzat' ? 'mahfuzat' : routeOf(h) ? 'mpage' : null;
 function showView(v, h) {
   if (v !== 'mpage') { closePop(true); closeShare(); }
@@ -728,5 +710,5 @@ function showView(v, h) {
   else if (v === 'mahfuzat') showSaved($('mahfuzat'));
 }
 
-return { init: a => { api = Object.assign(api, a); index(); journeyLink(); }, owns: h => h === 'mushaf', route, showView, views: ['mushaf', 'mpage', 'mahfuzat'], show, door, reader, barHead, doneText, take, giftOf, storyLink, juzOf: s => JUZ[s.juz] };
+return { init: a => { api = Object.assign(api, a); index(); }, owns: h => h === 'mushaf', route, showView, views: ['mushaf', 'mpage', 'mahfuzat'], show, door, reader, barHead, doneText, take, storyLink, juzOf: s => JUZ[s.juz] };
 })();

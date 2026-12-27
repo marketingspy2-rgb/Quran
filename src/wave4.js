@@ -1,8 +1,8 @@
 // The fourth wave of sections (scripts/wave4.mjs), added to the second-wave engine (src/extra.js) through EXTRA.UI:
-// رحلة ختمة (a planner: finish the Quran or memorise it, today's portion read inside the app, reminders, progress),
-// التفسير الموضوعي (topics walked station by station), أسماء الله الحسنى (a sky of names), خواتيم الآيات (guess the
-// ending), أخلاق القرآن والأسرة (by trait or by your role at home), السيرة (a timeline of years with a map).
-// Motion is gentle and stops under prefers-reduced-motion. Plans, ticks and scores stay on this device.
+// رحلة ختمة (a planner: finish the Quran or memorise it, today's portion read inside the app, reminders),
+// التفسير الموضوعي (topics walked station by station), أسماء الله الحسنى (a sky of names), خواتيم الآيات (why a verse
+// ends the way it does), أخلاق القرآن والأسرة (by trait or by your role at home), السيرة (a timeline of years with a map).
+// Motion is gentle and stops under prefers-reduced-motion. Plans stay on this device.
 const WAVE4 = (() => {
 'use strict';
 const { UI, kit: K } = EXTRA;
@@ -11,7 +11,6 @@ const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const strip = t => String(t).replace(/[ً-ْٰۡ-ۭـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
 const where = (d, v) => `سورة ${d.names[v.s - 1]} · ${ayahLabel(v.a)}`;
 const fig = (d, v, cls = '', body) => `<figure class="x-verse ${cls}"><blockquote>${body || esc(v.q)}</blockquote><figcaption>${where(d, v)}</figcaption></figure>`;
-const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const ic = {
   check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   bell: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0112 0v5.5l1.5 2h-15zM10 20.5a2.2 2.2 0 004 0"/></svg>',
@@ -31,7 +30,7 @@ const ic = {
 // khatma: pos = the last page read. Each day fixes its portion the first time it is seen: the pages left over the days
 // left, so a missed day spreads over the rest instead of piling up. hifz: pos = how many verses of the order are learnt.
 const KKEY = 'qisas-khatma-v1';
-const ks = { plan: null, pos: 0, days: {}, done: 0, time: '05:00', tip: 0 };
+const ks = { plan: null, pos: 0, days: {}, time: '05:00', tip: 0 };
 try { Object.assign(ks, JSON.parse(localStorage.getItem(KKEY) || '{}')); } catch (e) {}
 const ksave = () => { try { localStorage.setItem(KKEY, JSON.stringify(ks)); } catch (e) {} };
 const ymd = (t = new Date()) => `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
@@ -73,11 +72,6 @@ function today() {
   return ks.days[t];
 }
 const doneToday = () => { const k = ks.days[ymd()]; return !!(k && k.ok); };
-function streak() {
-  let n = 0; const d = new Date(); if (!doneToday()) d.setDate(d.getDate() - 1);
-  while (ks.days[ymd(d)] && ks.days[ymd(d)].ok) { n++; d.setDate(d.getDate() - 1); }
-  return n;
-}
 // what to review today (hifz): the last five days' new portions, and one older portion going round in turn
 function reviews() {
   const o = ord(), learnt = ks.pos, per = ks.plan.per, near = Math.min(learnt, per * 5);
@@ -93,7 +87,6 @@ const vRange = (from, to) => { const o = ord(), [s1, a1] = o[from - 1], [s2, a2]
 const portionLabel = x => ks.plan.mode === 'khatma'
   ? (x.from === x.to ? `صفحة ${AR(x.from)}` : `من صفحة ${AR(x.from)} إلى ${AR(x.to)}`)
   : vRange(x.from, x.to);
-const progress = () => ks.plan.mode === 'khatma' ? ks.pos / 604 : ks.pos / TOTAL_V;
 
 // the reminder: a daily event the reader adds to their phone's calendar (the app can't wake itself up when closed)
 function icsFile() {
@@ -116,10 +109,6 @@ function nudge() {
   try { if ('Notification' in window && Notification.permission === 'granted' && navigator.serviceWorker) navigator.serviceWorker.ready.then(r => r.showNotification('وردك من القرآن', { body: 'وردك اليوم ينتظرك. افتحه وكمّل رحلتك.', tag: 'khatma', lang: 'ar', dir: 'rtl', data: { url: '#khatma' } })); } catch (e) {}
 }
 
-const ring = (frac, big) => { const r = big ? 52 : 15.5, c = 2 * Math.PI * r, w = big ? 10 : 4, box = big ? 124 : 36;
-  return `<svg class="kh-ring" viewBox="0 0 ${box} ${box}" aria-hidden="true"><circle cx="${box / 2}" cy="${box / 2}" r="${r}" fill="none" stroke="var(--surface2)" stroke-width="${w}"/>
-    <circle class="kh-ring-v" cx="${box / 2}" cy="${box / 2}" r="${r}" fill="none" stroke="var(--x)" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${(c * (1 - frac)).toFixed(1)}" style="--c:${c.toFixed(1)}"/></svg>`; };
-
 // The card on the home screen: today's portion, or an invitation.
 function homeCard(el) {
   if (!el) return;
@@ -129,12 +118,12 @@ function homeCard(el) {
     el.innerHTML = `<span class="kh-home-ic">${ic.open}</span><span class="kh-home-in"><span class="kh-home-k">رحلة ختمة</span><span class="kh-home-t">ابدأ ختمتك أو حفظك اليوم</span><span class="kh-home-s">اختر المدة، والتطبيق يقسم لك الورد كل يوم</span></span><svg class="chev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>`;
     return;
   }
-  const ok = doneToday(), sk = streak(), frac = progress();
+  const ok = doneToday();
   const lbl = ks.plan.mode === 'khatma' ? 'ورد ختمتك اليوم' : 'حفظك اليوم';
   let sub = ok ? 'خلّصت وردك اليوم، الله يتقبل' : '';
   if (!ok && MUS) { const x = today(); sub = x ? portionLabel(x) : 'خلّصت الخطة كلها'; }
   else if (!ok) sub = 'وردك ينتظرك';
-  el.innerHTML = `<span class="kh-home-ring">${ring(frac)}<b>${AR(Math.round(frac * 100))}٪</b></span><span class="kh-home-in"><span class="kh-home-k">${lbl}${sk ? ` · ${ic.flag}${AR(sk)}` : ''}</span><span class="kh-home-t">${ok ? 'تم بحمد الله' : 'افتح وردك'}</span><span class="kh-home-s">${esc(sub)}</span></span>${ok ? `<span class="kh-home-ok">${ic.check}</span>` : '<svg class="chev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>'}`;
+  el.innerHTML = `<span class="kh-home-ic">${ic.open}</span><span class="kh-home-in"><span class="kh-home-k">${lbl}</span><span class="kh-home-t">${ok ? 'تم بحمد الله' : 'افتح وردك'}</span><span class="kh-home-s">${esc(sub)}</span></span>${ok ? `<span class="kh-home-ok">${ic.check}</span>` : '<svg class="chev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>'}`;
   el.classList.toggle('ok', ok);
   nudge();
 }
@@ -195,15 +184,6 @@ function setupScreen(s, d) {
   if ($('khStop')) $('khStop').onclick = () => { ks.plan = null; delete ks.days[ymd()]; ksave(); location.hash = s; };
 }
 
-// The last days as small squares: read, missed, today, ahead.
-function strip14() {
-  const out = [], d = new Date(); d.setDate(d.getDate() - 20);
-  const start = ks.plan ? dayN(ks.plan.start) : 0;
-  for (let i = 0; i < 28; i++) { const k = ymd(d), n = dayN(k), t = ymd(), x = ks.days[k];
-    const c = x && x.ok ? 'ok' : k === t ? 'now' : n > dayN(t) ? 'ahead' : n < start ? 'before' : 'miss';
-    out.push(`<i class="kh-d ${c}" title="${k}"></i>`); d.setDate(d.getDate() + 1); }
-  return `<div class="kh-days" aria-label="آخر الأيام">${out.join('')}</div>`;
-}
 function khatmaHome(s, d) {
   const tip = d.items.length ? d.items[(dayN(ymd()) % d.items.length)] : null;
   const adab = d.items.length ? `<h2 class="x-h2">${I.leaf}قبل ما تقرأ<small>${AR(d.items.length)} وقفة</small></h2><div class="x-list">${d.items.map(e => card(s, d, e, true)).join('')}</div>` : '';
@@ -211,41 +191,36 @@ function khatmaHome(s, d) {
     K.root().innerHTML = `${hero(s, d)}
       <div class="kh-start"><div class="kh-start-art" aria-hidden="true"><i></i><i></i><i></i></div>
         <h2>ختمة أو حفظ، بخطة تناسبك</h2>
-        <p>تختار المدة أو عدد الآيات، والتطبيق يقسم لك الورد كل يوم، وتقرأه هنا صفحة صفحة، وتشوف تقدمك يكبر. ولو فاتك يوم، نوزع الباقي على الأيام الجاية بدون ما يتكدس عليك.</p>
+        <p>تختار المدة أو عدد الآيات، والتطبيق يقسم لك الورد كل يوم، وتقرأه هنا صفحة صفحة. ولو فاتك يوم، نوزع الباقي على الأيام الجاية بدون ما يتكدس عليك.</p>
         <a class="btn primary" href="#${s}/new">ابدأ خطتك</a></div>
       ${adab}${draftNote}`;
     return;
   }
-  const p = ks.plan, x = today(), ok = doneToday(), frac = progress(), sk = streak();
+  const p = ks.plan, x = today(), ok = doneToday();
   const mode = p.mode === 'khatma';
   const passed = Math.max(0, dayN(ymd()) - dayN(p.start));
   let pace = '';
   if (mode) { const left = 604 - ks.pos, dl = Math.max(0, p.days - passed); pace = left <= 0 ? 'خلّصت الختمة' : dl > 0 ? `باقي ${pagesW(left)} في ${daysW(dl)}` : `باقي ${pagesW(left)}، والمدة خلصت. نكمل بنفس الورد`; }
-  else pace = `حفظت ${ayatW(ks.pos)} من ${AR(TOTAL_V)}`;
   const finished = !x && !ok;
   const rv = !mode ? reviews() : [];
-  const tk = ks.days[ymd()] || {};
   K.root().innerHTML = `<div class="kh-top" style="${hue(SEC[s].hue)}">
       <div class="x-top"><a class="round" href="#sections" aria-label="الأقسام">${I.back}</a><span class="x-top-act"><a class="round" href="#${s}/new" aria-label="غيّر الخطة">${I.swap}</a></span></div>
-      <div class="kh-dash"><div class="kh-big">${ring(frac, true)}<span><b>${AR(Math.round(frac * 100))}٪</b><small>${mode ? 'من المصحف' : 'من الحفظ'}</small></span></div>
-        <div class="kh-dash-in"><span class="kh-k">${mode ? `ختمة في ${daysW(p.days)}` : `حفظ ${KH_PER.find(z => z[0] === p.per)[1]} في اليوم`}${ks.done ? ` · ختمت ${plural(ks.done, 'مرة', 'مرتين', 'مرات', 'مرة')}` : ''}</span>
-          <b class="kh-pace">${pace}</b><span class="kh-streak">${ic.flag}${sk ? `${daysW(sk)} ورا بعض` : 'ابدأ سلسلتك اليوم'}</span></div></div>
-      ${strip14()}
+      <div class="kh-dash"><div class="kh-dash-in"><span class="kh-k">${mode ? `ختمة في ${daysW(p.days)}` : `حفظ ${KH_PER.find(z => z[0] === p.per)[1]} في اليوم`}</span>
+          ${pace ? `<b class="kh-pace">${pace}</b>` : ''}</div></div>
     </div>
-    ${finished ? `<div class="kh-today done-all"><h2>${mode ? 'ختمت القرآن، ما شاء الله تبارك الله' : 'حفظت كل الخطة، ما شاء الله'}</h2><p>الله يجعله شاهد لك. تبي تبدأ ختمة جديدة؟</p><a class="btn primary" href="#${s}/new">خطة جديدة</a></div>` : `
+    ${finished ? `<div class="kh-today done-all"><h2>${mode ? 'ختمت القرآن، الله يتقبل منك' : 'حفظت كل الخطة، الله يتقبل منك'}</h2><p>الله يجعله شاهد لك. تبي تبدأ ختمة جديدة؟</p><a class="btn primary" href="#${s}/new">خطة جديدة</a></div>` : `
     <div class="kh-today${ok ? ' ok' : ''}" style="${hue(SEC[s].hue)}"><span class="kh-today-k">${ok ? 'خلّصت وردك اليوم' : 'وردك اليوم'}</span>
       <h2>${esc(portionLabel(x))}</h2>
       <p>${mode ? `${pagesW(x.to - x.from + 1)} · ${x.from === x.to ? '' : `تبدأ من ${esc(pageLabel(x.from))} · `}الجزء ${AR(juzOfPage(x.from))}` : ayatW(x.to - x.from + 1) + ' جديدة'}</p>
       <div class="kh-today-act"><a class="btn primary" href="#${s}/read">${ic.open}${ok ? 'اقرأه مرة ثانية' : 'اقرأ وردك'}</a>${ok ? `<span class="kh-ok-badge">${ic.check}تم</span>` : `<button class="btn ghost" id="khMark" type="button">${ic.check}قرأته من مصحفي</button>`}</div>
     </div>`}
-    ${rv.length && !finished ? `<div class="kh-rev">${rv.map(r => `<label class="kh-rev-i${tk[r.k] ? ' on' : ''}"><input type="checkbox" data-k="${r.k}"${tk[r.k] ? ' checked' : ''}><span class="u-do-box">${ic.check}</span><span class="kh-rev-in"><b>${r.t}</b><small>${esc(vRange(r.from, r.to))}</small></span><a class="kh-rev-go" href="#${s}/read/${r.k}" aria-label="اقرأ">${ic.open}</a></label>`).join('')}</div>` : ''}
+    ${rv.length && !finished ? `<div class="kh-rev">${rv.map(r => `<a class="kh-rev-i" href="#${s}/read/${r.k}"><span class="kh-rev-in"><b>${r.t}</b><small>${esc(vRange(r.from, r.to))}</small></span><span class="kh-rev-go" aria-hidden="true">${ic.open}</span></a>`).join('')}</div>` : ''}
     ${tip && !finished ? `<a class="kh-tip" href="#${s}/e/${tip.id}" style="${hue(SEC[s].hue)}"><span class="kh-tip-k">${I.leaf}وقفة اليوم</span><b>${esc(tip.t)}</b>${tip.tip ? `<span>${esc(tip.tip)}</span>` : ''}</a>` : ''}
     <div class="kh-remind" style="${hue(SEC[s].hue)}"><h2 class="x-h2">${ic.bell}التذكير<small>الساعة ${esc(ks.time)}</small></h2>
       <p class="x-sub">التطبيق ما يقدر يذكّرك وهو مسكّر، فأضف التذكير لتقويم جوالك مرة وحدة، ويجيك كل يوم بنفس الوقت.</p>
       <div class="kh-remind-act"><button class="btn ghost small" id="khIcs" type="button">${ic.cal}أضف التذكير لتقويمك</button>${'Notification' in window ? `<button class="btn ghost small" id="khNotif" type="button" aria-pressed="${!!ks.remind}">${ic.bell}${ks.remind ? 'التنبيه داخل التطبيق شغّال' : 'نبّهني لما أفتح التطبيق'}</button>` : ''}</div></div>
     ${adab}${draftNote}`;
   if ($('khMark')) $('khMark').onclick = () => finishToday(s);
-  K.root().querySelectorAll('.kh-rev input').forEach(c => c.onchange = () => { const t = ks.days[ymd()]; t[c.dataset.k] = c.checked ? 1 : 0; ksave(); c.closest('.kh-rev-i').classList.toggle('on', c.checked); });
   $('khIcs').onclick = () => { downloadIcs(); K.ctx().toast('افتح الملف واختر «إضافة للتقويم»'); };
   if ($('khNotif')) $('khNotif').onclick = async () => {
     if (ks.remind) { ks.remind = false; ksave(); khatmaHome(s, d); return; }
@@ -254,18 +229,14 @@ function khatmaHome(s, d) {
     if (!ok2) { K.ctx().toast('التنبيهات مقفلة من إعدادات المتصفح'); return; }
     ks.remind = true; ksave(); K.ctx().toast('بننبهك إذا فتحت التطبيق بعد الساعة ' + ks.time + ' وما قرأت وردك'); khatmaHome(s, d);
   };
-  if (!still()) { const v = K.root().querySelector('.kh-big .kh-ring-v'); if (v) v.animate([{ strokeDashoffset: v.style.getPropertyValue('--c') }, { strokeDashoffset: v.getAttribute('stroke-dashoffset') }], { duration: 1100, easing: 'cubic-bezier(.2,.8,.2,1)' }); }
 }
 function finishToday(s) {
   const x = today(); if (!x) return;
   const t = ks.days[ymd()]; if (t.ok) return;
   t.ok = 1; ks.pos = Math.max(ks.pos, x.to);
   const end = ks.plan.mode === 'khatma' ? ks.pos >= 604 : ks.pos >= TOTAL_V;
-  if (end && ks.plan.mode === 'khatma') ks.done = (ks.done || 0) + 1;
   ksave();
-  const c = K.ctx();
-  c.confetti(end ? ['#E4572E', '#FFB547', '#2EC4B6', '#5B8DEF'] : ['#2EC4B6', '#FFB547']);
-  c.toast(end ? (ks.plan.mode === 'khatma' ? 'ختمت القرآن، الله يتقبل منك' : 'خلّصت خطة الحفظ، ما شاء الله') : 'الله يتقبل منك، نشوفك بكرة');
+  if (!end) K.ctx().toast('الله يتقبل منك');
   if (location.hash !== '#' + s) location.hash = s; else EXTRA.show(s);
 }
 
@@ -291,7 +262,7 @@ async function readScreen(s, d, which) {
       const pgs = [...new Set(vs.map(([s1, a1]) => pageOf(s1, a1)))], pages = Object.fromEntries((await pagesText(Math.min(...pgs), Math.max(...pgs))).map(([pg, list]) => [pg, list]));
       const text = vs.map(([s1, a1]) => pages[pageOf(s1, a1)].find(v => v[0] === s1 && v[1] === a1));
       title = which ? r.t : portionLabel(x);
-      html = `<div class="kh-test"><button class="btn ghost small" id="khTest" type="button" aria-pressed="false">${ic.eye}اختبر نفسك: اخفِ الآيات</button><small>اقرأ من حفظك، واضغط على أي آية عشان تتأكد.</small></div>
+      html = `<div class="kh-test"><button class="btn ghost small" id="khTest" type="button" aria-pressed="false">${ic.eye}اخفِ الآيات وسمّع</button><small>اقرأ من حفظك، واضغط على أي آية عشان تتأكد.</small></div>
         <section class="kh-page"><header><span>${esc(vRange(r.from, r.to))}</span></header><p class="kh-text" id="khText">${text.map(v => verseHtml(v)).join('')}</p></section>`;
     }
   } catch (e) { R.innerHTML = `<div class="x-empty"><p>ما قدرنا نجيب الصفحات. تأكد من النت وجرّب مرة ثانية.</p></div>`; return; }
@@ -300,11 +271,10 @@ async function readScreen(s, d, which) {
   R.innerHTML = `<div class="kh-read" style="${hue(SEC[s].hue)}"><div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a></div>
     <span class="kh-today-k">${which ? 'مراجعة' : p.mode === 'khatma' ? 'وردك اليوم' : 'حفظك اليوم'}</span><h1 class="x-h1">${esc(title)}</h1>
     ${html}
-    ${which ? `<button class="btn primary kh-fin" id="khRevDone" type="button">${ic.check}راجعتها</button>` : ok ? `<p class="kh-fin-ok">${ic.check}خلّصت وردك اليوم، الله يتقبل منك</p>` : `<button class="btn primary kh-fin" id="khFin" type="button">${ic.check}خلّصت وردي</button>`}
+    ${which ? `<a class="btn primary kh-fin" href="#${s}">${ic.check}راجعتها</a>` : ok ? `<p class="kh-fin-ok">${ic.check}خلّصت وردك اليوم، الله يتقبل منك</p>` : `<button class="btn primary kh-fin" id="khFin" type="button">${ic.check}خلّصت وردي</button>`}
     <p class="kh-fine">نص الآيات بالرسم الإملائي المشكول، والصفحات على ترقيم مصحف المدينة. للتلاوة الأدق اقرأ من مصحف مطبوع أو برسم المصحف.</p></div>`;
   window.scrollTo(0, 0);
   if ($('khFin')) $('khFin').onclick = () => finishToday(s);
-  if ($('khRevDone')) $('khRevDone').onclick = () => { const t = ks.days[ymd()] || (ks.days[ymd()] = {}); t[which] = 1; ksave(); K.ctx().toast('زين، الله يثبته في قلبك'); location.hash = s; };
   R.querySelectorAll('.kh-here').forEach(b => b.onclick = () => { ks.pos = Math.max(ks.pos, +b.dataset.pg); ksave(); K.ctx().toast(`حفظنا مكانك: صفحة ${AR(b.dataset.pg)}`); b.classList.add('on'); });
   const tst = $('khTest');
   if (tst) {
@@ -332,9 +302,9 @@ const stations = (d, g) => d.items.filter(e => e.g === g).sort((a, b) => a.st - 
 UI.mawdui = {
   home(s, d) {
     const S = SEC[s], used = d.groups.filter(([k]) => d.items.some(e => e.g === k));
-    const tiles = used.map(([k, t, h, line], i) => { const list = stations(d, k), r = list.filter(e => isRead(s, e.id)).length;
-      return `<a class="md-tile" href="#${s}/t/${k}" style="${hue(h)};--i:${i}"><span class="md-tile-dots" aria-hidden="true">${list.map(e => `<i class="${isRead(s, e.id) ? 'on' : ''}"></i>`).join('')}</span>
-        <b>${esc(t)}</b><small>${esc(line)}</small><span class="md-tile-n">${r ? `قرأت ${AR(r)} من ${AR(list.length)}` : `${AR(list.length)} محطات`}</span></a>`; }).join('');
+    const tiles = used.map(([k, t, h, line], i) => { const list = stations(d, k);
+      return `<a class="md-tile" href="#${s}/t/${k}" style="${hue(h)};--i:${i}">
+        <b>${esc(t)}</b><small>${esc(line)}</small><span class="md-tile-n">${AR(list.length)} محطات</span></a>`; }).join('');
     return `${hero(s, d)}<p class="x-sub md-intro">التفسير العادي يمشي مع المصحف آية آية. هنا العكس: نختار موضوع، ونجمع كل اللي قاله القرآن عنه من كل السور، ونمشي معه محطة محطة لين تطلع وعندك الصورة كاملة.</p>
       ${searchBox()}<div id="xMain"><h2 class="x-h2">${esc(S.ask)}</h2><div class="md-tiles">${tiles}</div>${d.ayat ? `<a class="md-all" href="#${s}/ayat">${ic.open}كل آيات المواضيع (${AR(d.ayat)} آية)${I.chev}</a>` : ''}${savedLink(s)}${draftNote}</div>`;
   },
@@ -397,68 +367,6 @@ UI.asma = {
 };
 
 // ======================================================================================================
-// خواتيم الآيات: the ending is hidden until you guess it; and a round of eight from the whole section
-// ======================================================================================================
-const ending = (d, e, k) => { const x = e.end, opts = shuffle([x.end, ...x.alt]);
-  return `<div class="kw-guess" id="kwG${k}" data-k="${k}"><small class="kw-k">${I.spark}خمّن الختام قبل ما تقرأ</small>
-    <p class="kw-lead">${esc(x.lead)} <span class="kw-blank" aria-label="فراغ">${'<i></i>'.repeat(3)}</span></p>
-    <div class="kw-opts">${opts.map(o => `<button type="button" data-ok="${o === x.end ? 1 : 0}">${esc(o)}</button>`).join('')}</div>
-    <p class="kw-where">سورة ${d.names[x.s - 1]} · ${ayahLabel(x.a)}</p></div>`; };
-function wireGuess(box, x, done) {
-  box.querySelectorAll('.kw-opts button').forEach(b => b.onclick = () => {
-    if (box.classList.contains('solved')) return;
-    const right = b.dataset.ok === '1';
-    box.classList.add('solved', right ? 'right' : 'wrong'); b.classList.add('picked');
-    box.querySelectorAll('.kw-opts button').forEach(o => { o.disabled = true; if (o.dataset.ok === '1') o.classList.add('the'); });
-    box.querySelector('.kw-blank').outerHTML = `<mark class="kw-end">${esc(x.end)}</mark>`;
-    if (!right && !still()) b.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-6px)' }, { transform: 'translateX(6px)' }, { transform: 'translateX(0)' }], { duration: 320 });
-    done && done(right);
-  });
-}
-const KW = () => (st.kw ||= {}); // id -> 1 right, 0 wrong (last try)
-UI.khawatim = {
-  home(s, d) {
-    const n = d.items.filter(e => e.end).length, sc = KW(), got = Object.values(sc).filter(v => v === 1).length;
-    return `${hero(s, d)}<a class="kw-play" href="#${s}/play" style="${hue(SEC[s].hue)}"><span class="kw-play-ic">${I.spark}</span><span><b>العب: خمّن الختام</b><small>${AR(Math.min(8, n))} آيات، كل وحدة ناقصها آخرها. ${got ? `عرفت ${AR(got)} من ${AR(n)} لين الحين` : 'تعرف تكملها؟'}</small></span>${I.chev}</a>
-      ${defaultHome(s, d).replace(/^[\s\S]*?<label class="x-search">/, '<label class="x-search">')}`;
-  },
-  verses(s, d, e) { return (e.end ? ending(d, e, 0) : '') + versesBlock(d, e); },
-  wireEntry(s, d, e) {
-    const box = $('kwG0'); if (!box) return;
-    const body = K.root().querySelector('.x-body'); body.classList.add('kw-wait');
-    const open = () => body.classList.remove('kw-wait');
-    body.insertAdjacentHTML('beforebegin', '<button class="btn ghost small kw-skip" id="kwSkip" type="button">وريني الشرح بدون ما أخمّن</button>');
-    $('kwSkip').onclick = () => { open(); $('kwSkip').remove(); };
-    wireGuess(box, e.end, right => { KW()[e.id] = right ? 1 : 0; save(); open(); if ($('kwSkip')) $('kwSkip').remove(); K.ctx().toast(right ? 'صح عليك' : 'قريب، اقرأ ليش'); });
-  },
-  route(s, d, kind) {
-    if (kind !== 'play') return false;
-    const pool = d.items.filter(e => e.end), sc = KW();
-    const round = shuffle(pool).sort((a, b) => (sc[a.id] === 1) - (sc[b.id] === 1)).slice(0, 8);
-    let i = 0, right = 0;
-    const step = () => {
-      if (i >= round.length) {
-        K.ctx().confetti(right >= round.length - 1 ? ['#E4572E', '#FFB547', '#2EC4B6', '#5B8DEF'] : ['#2EC4B6']);
-        K.root().innerHTML = `<div class="kw-end-screen" style="${hue(SEC[s].hue)}"><div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a></div>
-          <b class="kw-score">${AR(right)}<small>من ${AR(round.length)}</small></b><h1 class="x-h1">${right === round.length ? 'كلها صح، ما شاء الله' : right >= round.length / 2 ? 'عينك صارت تلقط الختام' : 'كل مرة بتلقطها أسرع'}</h1>
-          <p class="x-sub">الختام مو زينة: له علاقة بالكلام اللي قبله. اقرأ شرح أي وحدة غلطت فيها وشوف ليش.</p>
-          <div class="x-list">${round.map(e => card(s, d, e)).join('')}</div>
-          <div class="x-pager"><a class="btn primary" href="#${s}/play" id="kwAgain">جولة ثانية</a><a class="btn ghost" href="#${s}">كل الخواتيم</a></div></div>`;
-        $('kwAgain').onclick = ev => { ev.preventDefault(); UI.khawatim.route(s, d, 'play'); };
-        return;
-      }
-      const e = round[i];
-      K.root().innerHTML = `<div class="kw-round" style="${hue(SEC[s].hue)}"><div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a><span class="kw-prog">${round.map((_, k) => `<i class="${k < i ? 'on' : k === i ? 'cur' : ''}"></i>`).join('')}</span></div>
-        ${ending(d, e, 1)}<div class="kw-after" id="kwAfter" hidden><a class="kw-why" href="#${s}/e/${e.id}">${I.book}ليش هالختام؟ ${esc(e.t)}</a><button class="btn primary" id="kwNext" type="button">${i + 1 < round.length ? 'اللي بعدها' : 'النتيجة'}</button></div></div>`;
-      wireGuess($('kwG1'), e.end, ok => { if (ok) right++; KW()[e.id] = ok ? 1 : 0; save(); $('kwAfter').hidden = false; $('kwNext').focus(); });
-      $('kwNext').onclick = () => { i++; step(); };
-    };
-    step();
-    return true;
-  },
-};
-
-// ======================================================================================================
 // أخلاق القرآن والأسرة: by trait or by role; the scene where it was lived; and «جرّبها اليوم»
 // ======================================================================================================
 UI.akhlaq = {
@@ -479,7 +387,6 @@ UI.akhlaq = {
   head: (s, d, e) => e.role ? `<div class="x-meta one"><span><small>${e.g === 'khuluq' ? 'الخُلق' : 'الدور'}</small><b>${esc(e.role)}</b></span></div>` : '',
   mid: (s, d, e) => e.scene ? `<div class="ak-scene"><small>${I.spark}المشهد في القرآن</small>${fig(d, e.scene)}</div>` : '',
   after: (s, d, e) => e.do ? UI.ahkam.after(s, d, e).replace('في يومك', 'جرّبها اليوم') : '',
-  wireEntry: (s, d, e) => UI.ahkam.wireEntry(s, d, e),
 };
 
 // ======================================================================================================

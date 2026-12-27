@@ -19,7 +19,7 @@ export const WAVE4 = [
     groups: [['kamal', 'الكمال والجلال', 42, ''], ['rahma', 'الرحمة والمغفرة', 330, ''], ['ilm', 'العلم والحكمة', 205, ''], ['qudra', 'القوة والعزة', 12, ''],
       ['mulk', 'الملك والتدبير', 262, ''], ['ata', 'العطاء والخلق', 140, ''], ['qurb', 'القرب والولاية', 175, ''],
       ['sunna', 'أسماء من السنة', 95, 'جمعها ابن عثيمين من الأحاديث']] },
-  { id: 'khawatim', t: 'خواتيم الآيات', s: 'ليش «غفور رحيم» هنا و«عزيز حكيم» هناك؟ خمّن', art: 55, hue: 300, unit: 'ختام', ask: 'من وين تبدأ؟',
+  { id: 'khawatim', t: 'خواتيم الآيات', s: 'ليش «غفور رحيم» هنا و«عزيز حكيم» هناك؟', art: 55, hue: 300, unit: 'ختام', ask: 'من وين تبدأ؟',
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['asma', 'ختام باسمين', 300, ''], ['afala', 'ختام يخاطب عقلك', 205, ''], ['siyaq', 'ختام يربط الحكاية', 30, '']] },
   { id: 'akhlaq', t: 'أخلاق القرآن والأسرة', s: 'كيف تكون مع نفسك وأهلك والناس', art: 68, hue: 22, unit: 'موضوع', ask: 'وش تبي تشتغل عليه؟',
     groups: [['khuluq', 'أخلاقك', 22, 'خُلق خُلق'], ['bayt', 'بيتك', 330, 'حسب دورك في البيت'], ['nas', 'الناس من حولك', 160, 'الجار والقريب والمحتاج']] },
@@ -48,13 +48,6 @@ export function checkWave4(id, e, q, all, err) {
     if (e.group !== 'sunna') e.nm.forEach((w, k) => inText(w, `nm[${k}]`)); (e.pair || []).forEach((w, k) => inText(w, `pair[${k}]`));
     if (!Array.isArray(e.athar) || e.athar.length < 2) err(`${e.id}: needs athar`);
     if (e.dua) x.dua = piece(e.dua, 'dua');
-  }
-  if (id === 'khawatim' && e.end) {
-    const m = /^(\d{1,3}):(\d{1,3})$/.exec(e.end.ref || ''); const t = m && q[+m[1]] && q[+m[1]][+m[2] - 1];
-    if (!t || !t.endsWith(e.end.end) || !t.includes(e.end.lead + ' ' + e.end.end)) err(`${e.id}: end is not the exact ending of ${e.end.ref}`);
-    if (!Array.isArray(e.end.alt) || e.end.alt.length !== 2) err(`${e.id}: end needs two other endings`);
-    e.end.alt.forEach((a, k) => { inText(a, `end.alt[${k}]`); if (a === e.end.end) err(`${e.id}: end.alt[${k}] is the right ending`); });
-    x.end = { s: +m[1], a: m[2], lead: e.end.lead, end: e.end.end, alt: e.end.alt };
   }
   if (id === 'akhlaq' && e.scene) x.scene = piece(e.scene, 'scene');
   if (id === 'sira' && typeof e.yr !== 'number') err(`${e.id}: an event needs yr`);

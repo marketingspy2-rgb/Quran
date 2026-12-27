@@ -53,7 +53,7 @@
   #pstory .cover-text{max-width:72rem}
   .wn-entry{max-width:72rem}
 
-  /* the films and games keep a stage that fits the screen's height */
+  /* the films keep a stage that fits the screen's height */
   .fd-film,.in-film,.qf-film,.wn-film{max-width:min(64rem,calc((100vh - 220px) * 1.25));margin-inline:auto}
 }
 @media (min-width:1600px){

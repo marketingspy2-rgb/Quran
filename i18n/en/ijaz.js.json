@@ -4,10 +4,6 @@
 "${v ? `Surah ${d.names[v.s - 1]} · ${ayahLabel(v.a)}` : ''}${FILMS[e.id] ? ` <i class=\"ij-card-f\">${ic.play}Animated scene</i>` : ''}${e.sh ? ` <i class=\"ij-card-w\">${e.sh.length} ${e.sh.length === 1 ? 'example' : 'examples'}</i>` : ''}"
 ],
 [
-"`قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`",
-"`Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`"
-],
-[
 "<figure class=\"ij-ayah\"><blockquote>وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ</blockquote><figcaption>سورة البقرة · ${ayahLabel('23')}</figcaption></figure>",
 "<figure class=\"ij-ayah\"><blockquote lang=\"ar\" dir=\"rtl\">وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ</blockquote><span class=\"v-en\" data-saheeh=\"2:23\"></span><figcaption>Surah ${d.names[1]} · ${ayahLabel('23')}</figcaption></figure>"
 ],
@@ -669,5 +665,6 @@
 ],
 ["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""],
 ["id=\"ijShare\" class=\"sn-end-shr\">شارك</button>", "id=\"ijShare\" class=\"sn-end-shr\">Share</button>"],
-["map(x => x.n))].join('، '), id: 'ijf'", "map(x => x.n))].join(', '), id: 'ijf'"]
+["map(x => x.n))].join('، '), id: 'ijf'", "map(x => x.n))].join(', '), id: 'ijf'"],
+["<span class=\"pill\">${AR(d.items.length)} مدخل</span>", "<span class=\"pill\">${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}</span>"]
 ]

@@ -117,8 +117,6 @@ function todays() {
 let root;
 function homeScreen() {
   const e = todays();
-  const read = Object.keys(st.read).filter(id => byId[id]).length;
-  const pct = Math.round(read / INDEX.length * 100);
   const saved = st.saved.filter(id => byId[id]);
   root.innerHTML = `
     <div class="lt-hello"><p class="lt-kick">${I.spark}لطائف القرآن</p>
@@ -137,10 +135,6 @@ function homeScreen() {
     <label class="lt-search">${I.search}<input id="ltQ" type="search" placeholder="دوّر: كلمة، سورة، أو فكرة" autocomplete="off" enterkeyhint="search"></label>
     <div id="ltRes"></div>
     <div id="ltMain">
-      <div class="lt-progress"><span class="lt-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - read / INDEX.length)).toFixed(1)}"/></svg><b>${AR(pct)}٪</b></span>
-        <span><b>${read ? `قرأت ${count(read)}` : 'ما بدأت للحين'}</b><small>${read ? `باقي ${AR(INDEX.length - read)}، على راحتك` : 'ابدأ بلطيفة اليوم، أو اختر نوع يشدّك'}</small></span>
-        ${saved.length ? `<a class="lt-saved-link" href="#lataif/saved">${I.save}${AR(saved.length)}</a>` : ''}
-      </div>
       <h2 class="lt-h2">اختر من وين تبدأ</h2>
       <div class="lt-types">${D.types.filter(t => INDEX.some(x => x.t === t.k)).map(t => `<a class="lt-type" href="#lataif/t/${t.k}" style="--h:${t.h}">
         <span class="lt-type-ic">${tIcon(t.k)}</span><span class="lt-type-t">${t.t}</span><span class="lt-type-d">${t.d}</span><span class="lt-type-n">${AR(INDEX.filter(x => x.t === t.k).length)}</span></a>`).join('')}</div>
@@ -149,6 +143,7 @@ function homeScreen() {
         <a class="lt-way" href="#lataif/surahs">${I.book}<span><b>سورة سورة</b><small>${AR(D.surahs.filter(Boolean).length)} سورة، اختر وحدة</small></span>${I.chev}</a>
         <form class="lt-way lt-jump" id="ltJump">${I.page}<span><b>صفحة كم؟</b><small>من ١ إلى ٦٠٤ في مصحف المدينة</small></span>
           <input id="ltPg" inputmode="numeric" maxlength="3" placeholder="٢٤٥" aria-label="رقم الصفحة"><button class="btn primary small" type="submit">روح</button></form>
+        ${saved.length ? `<a class="lt-way" href="#lataif/saved">${I.save}<span><b>محفوظاتك</b><small>اللي حفظتها عشان ترجع لها</small></span>${I.chev}</a>` : ''}
       </div>
       <p class="lt-note">تحت كل لطيفة اسم الكتاب اللي أخذناها منه ونص كلامه.</p>
     </div>`;
@@ -251,8 +246,6 @@ async function noteScreen(id) {
     </div></article>`;
   if (!isRead(id)) {
     st.read[id] = 1; save();
-    const n = Object.keys(st.read).length;
-    if (n === 1 || n % 50 === 0) setTimeout(() => { ctx.toast(n === 1 ? 'أول لطيفة! كمّل على راحتك' : `قرأت ${count(n)}، ما شاء الله`); if (n > 1) ctx.confetti(['#E4572E', '#FFB547', '#5B8DEF', '#2EC4B6', '#B57CF2']); }, 900);
   }
   $('ltSave').onclick = () => {
     const on = !isSaved(id);
@@ -270,7 +263,7 @@ async function noteScreen(id) {
 function notFound() { root.innerHTML = head('ما لقيناها', 'يمكن الرابط قديم.') + `<a class="btn primary" href="#lataif">لطائف القرآن</a>`; }
 
 // ---------- glue ----------
-let ctx = { confetti: () => {}, toast: () => {}, storyOf: () => null };
+let ctx = { toast: () => {}, storyOf: () => null };
 const owns = h => h === 'lataif' || h.startsWith('lataif/');
 async function show(h, c) {
   ctx = Object.assign(ctx, c || {});

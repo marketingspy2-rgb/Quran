@@ -8,10 +8,6 @@
 "const STEPS = [['say', 'The doubt', 'As its people put it, fairly'], ['think', 'Think', 'A question before you read the answer'], ['answer', 'The answer', 'From the ayah, its context and its language'], ['pass', 'If someone asks you', 'The short version to pass on']];"
 ],
 [
-"`قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`",
-"`Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`"
-],
-[
 "سمعت أحد يستدل بآية على إن القرآن فيه خطأ، أو تناقض، أو ظلم؟ أو مر في صدرك أنت سؤال عن آية وما لقيت له جواب؟ هنا كل شبهة نعرضها بإنصاف مثل ما يقولها أصحابها، وبعدها نرجع للآية نفسها: وين نزلت، ووش قبلها وبعدها، ووش معنى كلماتها عند العرب، ووش قال العلماء. وكثير من الشبهات تنحل بمجرد إنك تقرأ الآية كاملة.",
 "Heard someone use an ayah to claim the Qur'an has a mistake, a contradiction or an injustice? Or has a question about an ayah crossed your own heart and you found no answer? Here we lay out each doubt fairly, the way its people put it, and then go back to the ayah itself: where it was revealed, what comes before and after it, what its words meant to the Arabs, and what the scholars said. Many doubts fall apart the moment you read the whole ayah."
 ],
@@ -118,5 +114,9 @@
 [
 "fold(v.w + ' ' + v.d + ' ' + all.names[v.s - 1])",
 "fold(v.w + ' ' + v.d + ' ' + d.names[v.s - 1])"
+],
+[
+"<span class=\"pill\">${AR(d.items.length)} مدخل</span>",
+"<span class=\"pill\">${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}</span>"
 ]
 ]

@@ -19,9 +19,6 @@
 .sw-start-a small{font-size:12.5px;font-weight:800;color:var(--x)}
 .sw-start-a b{font-family:var(--display);font-weight:800;font-size:16px;line-height:1.5}
 .sw-start-a.read b::after{content:" ✓";color:var(--x);font-size:13px}
-.sw-start-play{position:relative;padding-inline-start:62px;justify-content:center}
-.sw-play-ic{position:absolute;inset-inline-start:14px;top:50%;translate:0 -50%;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--x);color:var(--surface)}
-.sw-play-ic svg{width:16px;height:16px;fill:currentColor}
 .sw-grades{margin-top:22px}
 .sw-grades .x-h2 small{display:block;font-family:var(--body);font-weight:400;font-size:13px;color:var(--soft);margin-top:2px}
 .sw-grades-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
@@ -37,8 +34,8 @@
 .sw-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:10px}
 .sw-card{display:flex;flex-direction:column;gap:6px;padding:14px 14px 12px;border-radius:var(--r-md);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);border-inline-start:4px solid var(--sc);color:inherit;text-decoration:none;min-width:0;animation:x-up .4s ease-out backwards;animation-delay:calc(var(--i) * 30ms)}
 .sw-card-w{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;font-family:var(--display);font-weight:800;font-size:19px;line-height:1.5;color:var(--sc)}
-.sw-card-w i,.sw-vs-grid i,.sw-rel a i,.sw-fb-go i{display:inline-grid;color:var(--faint)}
-.sw-card-w svg,.sw-rel a svg,.sw-fb-go svg:not(.chev){width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.sw-card-w i,.sw-vs-grid i,.sw-rel a i{display:inline-grid;color:var(--faint)}
+.sw-card-w svg,.sw-rel a svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 .sw-card-t{font-family:var(--display);font-weight:800;font-size:16px;line-height:1.5}
 .sw-card small{font-size:13.5px;color:var(--soft);line-height:1.7}
 .sw-card-f{margin-top:auto;padding-top:2px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -68,7 +65,6 @@ mark.sw-w{background:none;color:var(--x);font-weight:inherit;box-shadow:inset 0 
 .sw-tard p{margin:8px 0 0;line-height:1.9}
 .sw-link{display:flex;align-items:center;gap:10px;margin-top:14px;padding:12px 14px;border-radius:var(--r-md);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);color:inherit;text-decoration:none;font-weight:700}
 .sw-link>svg:first-child{width:20px;height:20px;flex:none;fill:none;stroke:var(--x);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.sw-link-play>svg:first-child{fill:var(--x);stroke:none}
 .sw-link span{flex:1;display:flex;flex-direction:column}
 .sw-link small{font-weight:400;font-size:12.5px;color:var(--soft)}
 .sw-link .chev{width:16px;height:16px;color:var(--faint)}
@@ -76,15 +72,8 @@ mark.sw-w{background:none;color:var(--x);font-weight:inherit;box-shadow:inset 0 
 .sw-rel>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .sw-rel a{display:inline-flex;align-items:center;gap:4px;padding:6px 12px;border-radius:20px;background:var(--x-soft);color:var(--x);font-weight:800;text-decoration:none}
 
-/* ---------- the game ---------- */
-.sw-qverse blockquote{line-height:2.2}
-.sw-blank{display:inline-block;min-width:3.2em;margin:0 2px;padding:0 6px;border-radius:6px;background:var(--x-soft);border:1.5px dashed var(--x-mid);color:var(--x);text-align:center;font-weight:800;animation:sw-pulse 1.6s ease-in-out infinite}
-@keyframes sw-pulse{50%{background:var(--x-mid)}}
-.sw-opts{grid-template-columns:1fr 1fr}
-.sw-opts .x-opt{font-family:var(--display);font-size:22px;font-weight:800;text-align:center}
-.sw-fb-go{display:inline-flex;align-items:center;gap:4px;margin-top:4px;color:var(--x);font-weight:800;text-decoration:none}
-.sw-fb-go .chev{width:14px;height:14px}
-@media (prefers-reduced-motion:reduce){.sw-card,.sw-vs-w{animation:none}.sw-blank{animation:none}.sw-target{transition:none}}
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){.sw-card,.sw-vs-w{animation:none}.sw-target{transition:none}}
 
 /* what the grade means, under «الفرق في سطر» (a reader from a link has not seen the grades on the home) */
 .sw-vs-g{margin:12px 0 0;font-size:13.5px;line-height:1.7;color:var(--soft)}

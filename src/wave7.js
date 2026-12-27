@@ -2,14 +2,14 @@
 // خطوات الشيطان. A home with «ملف العدو» (what the Quran tells of him, line by line, each line opening its entry),
 // the count (every passage of the mushaf that speaks of him), his tools as a staircase going down step by step, and
 // the other groups as shelves. Each entry ends with «وين تشوفها اليوم» (the same step in today's life) and
-// «سكّر الباب» (small things to do, ticked on this device); the entry that compares Satan and the self shows its table.
+// «سكّر الباب» (small things to do); the entry that compares Satan and the self shows its table.
 // #khutuwat/j[/<side>] is the whole inventory (filter by side, by tool, by who acts, or a word), #khutuwat/x/<id> the
 // passages one entry explains, #khutuwat/m how we counted. Motion is gentle and stops under prefers-reduced-motion.
 const WAVE7 = (() => {
 'use strict';
 if (typeof EXTRA === 'undefined') return {};
 const { UI, kit: K } = EXTRA;
-const { $, AR, esc, prose, fold, I, hue, hero, searchBox, savedLink, ayahLabel, draftNote, isRead, st, save } = K;
+const { $, AR, esc, prose, fold, I, hue, hero, searchBox, savedLink, ayahLabel, draftNote, isRead } = K;
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ic = {
   file: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8l4 4v13H6z"/><path d="M14 3.5v4h4M9 12h6M9 15.5h6"/></svg>',
@@ -34,7 +34,6 @@ const DOSSIER = [
   ['سلاحه', 'الدعوة بس: «ما كان لي عليكم من سلطان»', 'khutba'],
   ['ضعفه', 'ما له سلطان على المخلصين', 'ikhlas'],
 ];
-const ticks = () => (st.kh ||= {}); // entry id -> [true, false, ...] for its «سكّر الباب» list
 const passage = v => { const [f] = v.a.split('-').map(Number); return v.t.map((t, i) => `${esc(t)} <span class="anum" aria-label="آية ${AR(f + i)}">${AR(f + i)}</span>`).join(' '); };
 
 function kcard(s, d, e, i) {
@@ -50,14 +49,13 @@ function stairs(s, d, list) {
 UI.khutuwat = {
   home(s, d) {
     const S = d.stats || { n: 0, side: {} }, W = d.words || {};
-    const read = d.items.filter(e => isRead(s, e.id)).length;
     const rows = DOSSIER.filter(r => d.byId[r[2]]);
     const sides = d.groups.filter(([k]) => S.side[k]);
     let i = 0;
     const shelf = k => { const list = d.items.filter(e => e.g === k); if (!list.length) return ''; const g = d.group[k];
       return `<h2 class="x-h2 kh-shelf" id="xg-${k}" style="${hue(g.h)}"><i aria-hidden="true"></i>${esc(g.t)}<small>${esc(g.line)}</small>${S.side[k] ? `<a href="#${s}/j/${k}">${AR(S.side[k])} موضع${I.chev}</a>` : ''}</h2>
         ${k === 'khutuwat' ? stairs(s, d, list) : `<div class="kh-cards">${list.map(e => kcard(s, d, e, i++)).join('')}</div>`}`; };
-    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`}</span>`)}
+    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${AR(d.items.length)} مدخل</span>`)}
       <p class="x-sub kh-intro">الله ما تركنا نتعرف على عدونا من الخسارة. عرّفنا عليه في القرآن من أول يوم: من هو، ووش سوى مع أبونا آدم، ووش سوى مع الأمم من بعده، وكيف يشتغل خطوة خطوة، وكيف نغلبه. هنا جمعنا كل هذا، من القرآن وكلام العلماء.</p>
       ${rows.length ? `<section class="kh-file" aria-label="ملف العدو"><div class="kh-file-top"><span class="kh-file-k">${ic.file}ملف العدو</span><span class="kh-stamp" aria-hidden="true">من القرآن</span></div>
         <dl>${rows.map(([k, v, id], n) => `<a href="#${s}/e/${id}" style="--n:${n}"><dt>${esc(k)}</dt><dd>${esc(v)}</dd>${I.chev}</a>`).join('')}</dl></section>` : ''}
@@ -80,21 +78,14 @@ UI.khutuwat = {
     return false;
   },
   after(s, d, e) {
-    const n = d.je && d.je[e.id], done = ticks()[e.id] || [];
+    const n = d.je && d.je[e.id];
     return `${e.qarn ? `<div class="kh-qarn" role="table" aria-label="الشيطان والنفس"><div class="kh-qarn-h" role="row"><span role="columnheader"></span><span role="columnheader">${ic.vs}الشيطان</span><span role="columnheader">النفس</span></div>
         ${e.qarn.map(r => `<div class="kh-qarn-r" role="row"><b role="rowheader">${esc(r[0])}</b><span role="cell">${esc(r[1])}</span><span role="cell">${esc(r[2])}</span></div>`).join('')}</div>` : ''}
       ${e.alan ? `<div class="kh-alan"><span class="kh-alan-k">${ic.eye}وين تشوفها اليوم؟</span><p>${prose(e.alan)}</p></div>` : ''}
       ${e.ilaj && e.ilaj.length ? `<div class="kh-ilaj"><span class="kh-ilaj-k">${ic.door}سكّر الباب</span><p class="kh-ilaj-sub">خطوات صغيرة تقدر تبدأ فيها اليوم:</p>
-        <ul>${e.ilaj.map((a, k) => `<li><label><input type="checkbox" data-k="${k}"${done[k] ? ' checked' : ''}><span>${prose(a)}</span></label></li>`).join('')}</ul></div>` : ''}
+        <ul>${e.ilaj.map(a => `<li>${prose(a)}</li>`).join('')}</ul></div>` : ''}
       ${n ? `<a class="md-all" href="#${s}/x/${e.id}">${ic.list}المواضع اللي يشرحها هالمدخل في القرآن (${AR(n)})${I.chev}</a>` : ''}
       ${e.g === 'fahm' && d.stats && d.stats.n ? `<a class="md-all" href="#${s}/m">${ic.ruler}كيف عددنا المواضع؟${I.chev}</a>` : ''}`;
-  },
-  wireEntry(s, d, e) {
-    K.root().querySelectorAll('.kh-ilaj input').forEach(b => b.onchange = () => {
-      const t = ticks(), list = t[e.id] || (t[e.id] = []); list[+b.dataset.k] = b.checked;
-      if (!list.some(Boolean)) delete t[e.id]; save();
-      if (b.checked && e.ilaj.every((_, k) => list[k])) { K.ctx().toast('سكّرت الباب. والله معك'); if (!still()) K.root().querySelector('.kh-ilaj').animate([{ boxShadow: '0 0 0 0 var(--x-mid)' }, { boxShadow: '0 0 0 10px transparent' }], { duration: 700 }); }
-    });
   },
 };
 

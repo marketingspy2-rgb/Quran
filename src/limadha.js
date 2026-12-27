@@ -29,13 +29,13 @@ function card(s, d, e, i) {
 
 UI.limadha = {
   home(s, d) {
-    const read = d.items.filter(e => isRead(s, e.id)).length, gr = d.grades || {};
+    const gr = d.grades || {};
     const asked = d.items.filter(e => e.grade).length;
     let i = 0;
     const shelf = ([k]) => { const list = d.items.filter(e => e.g === k); if (!list.length) return ''; const g = d.group[k];
       return `<section class="lm-shelf" data-g="${k}" style="${hue(g.h)}"><h2 class="x-h2" id="xg-${k}"><i aria-hidden="true"></i>${esc(g.t)}<small>${esc(g.line)}</small></h2>
         <div class="lm-cards">${list.map(e => card(s, d, e, i++)).join('')}</div></section>`; };
-    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(asked)} سؤال`}</span>`)}
+    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${AR(asked)} سؤال</span>`)}
       <p class="x-sub lm-intro">ليش عيسى عليه السلام هو اللي ينزل آخر الزمان؟ ليش مريم الوحيدة اللي انذكر اسمها؟ ليش «اقرأ» أول ما نزل؟ أسئلة تمر في البال وأنت تقرأ، وهنا جوابها من الآية والحديث وكلام العلماء. وكل جواب مكتوب عليه وش قوته، عشان تعرف وش الثابت ووش الاجتهاد ووش اللي ما نعرفه.</p>
       <div class="lm-legend" role="group" aria-label="درجة الجواب"><button type="button" data-g="" aria-pressed="${!pick}"><b>الكل</b><small>${AR(asked)} سؤال</small></button>${Object.keys(LINE).filter(g => gr[g]).map(g => `<button type="button" data-g="${g}" aria-pressed="${pick === g}">${badge(d, g)}<small>${esc(LINE[g])}</small><span class="lm-n">${AR(gr[g])}</span></button>`).join('')}</div>
       ${searchBox()}<div id="xMain">

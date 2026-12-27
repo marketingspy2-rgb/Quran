@@ -54,13 +54,12 @@ function mcard(s, d, e, i) {
 UI[S_ID] = {
   home(s, d) {
     const S = d.stats || { n: 0, side: {}, an: {} };
-    const read = d.items.filter(e => isRead(s, e.id)).length;
     const ans = Object.entries(S.an || {}).sort((a, b) => b[1] - a[1]);
     let i = 0;
     const shelf = k => { const list = d.items.filter(e => e.g === k); if (!list.length) return ''; const g = d.group[k];
       return `<h2 class="x-h2 mt-shelf" id="xg-${k}" style="${hue(g.h)}"><i aria-hidden="true"></i>${esc(g.t)}<small>${esc(g.line)}</small>${S.side && S.side[k] ? `<a href="#${s}/j/${k}">${AR(S.side[k])} مثل${I.chev}</a>` : ''}</h2>
         <div class="mt-cards">${list.map(e => mcard(s, d, e, i++)).join('')}</div>`; };
-    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`}</span>`)}
+    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${AR(d.items.length)} مدخل</span>`)}
       <p class="x-sub mt-intro">الله يقول: «وَلَقَدْ صَرَّفْنَا فِي هَٰذَا الْقُرْآنِ لِلنَّاسِ مِنْ كُلِّ مَثَلٍ». المثل صورة تشوفها بعينك، تفهم منها معنى ما تشوفه. هنا جمعنا كل مثل استخرجه العلماء من القرآن: الصورة، ووش تعني، ووين أنت منها.</p>
       ${S.n ? `<section class="mt-count" aria-label="الأمثال بالأرقام">
         <a class="mt-count-big" href="#${s}/j"><span class="mt-count-n" data-n="${S.n}">${AR(S.n)}</span><span class="mt-count-l">مثل مصرّح في القرآن<small>في ${AR(S.surahs)} سورة. وكلمة «مَثَل» بصيغها جت ${AR(d.words || 0)} مرة في ${AR(d.wordVerses || 0)} آية</small></span>${I.chev}</a>

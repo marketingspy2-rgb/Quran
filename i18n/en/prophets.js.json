@@ -108,10 +108,6 @@
 "${PLAY}${pct > 3 ? 'Continue' : 'Start the story'}</span>"
 ],
 [
-"<span class=\"pill\">ما شاء الله</span><span class=\"hero-t\">خلصت القصص كلها</span><span class=\"hero-s\">ترجع لأي قصة متى ما بغيت، أو مر على أدعية الأنبياء.</span>",
-"<span class=\"pill\">Masha'Allah</span><span class=\"hero-t\">You finished every story</span><span class=\"hero-s\">Come back to any story whenever you like, or spend some time with the duas of the prophets.</span>"
-],
-[
 "<p class=\"p-lead\">القرآن ما حكى قصة النبي في مكان واحد. وزّعها على سور كثيرة، وكل سورة تاخذ منها اللي يخدم موضوعها. هنا نجمع لك القصة من كل السور بترتيب أحداثها، ونوريك ليش كل سورة حكتها بطريقتها.</p>",
 "<p class=\"p-lead\">The Qur'an doesn't tell a prophet's story in one place. It spreads it over many surahs, and each surah takes the part that serves its theme. Here we gather the story from every surah, in the order things happened, and show you why each surah told it its own way.</p>"
 ],
@@ -162,10 +158,6 @@
 [
 "<p class=\"tl-k\">${AR(idx)} من ${AR(D.prophets.length)}",
 "<p class=\"tl-k\">${idx} of ${D.prophets.length}"
-],
-[
-"${dn ? `<span>خلصت ${AR(dn)} من ${AR(n)}</span>` : ''}</div>\n    <a class=\"btn primary small\" href=\"#p/${s.id}\">${dn === n ? 'افتحها مرة ثانية' : dn ? 'كمّل القصة' : 'افتح القصة'}</a></div></div>`;",
-"${dn ? `<span>${dn} of ${n} done</span>` : ''}</div>\n    <a class=\"btn primary small\" href=\"#p/${s.id}\">${dn === n ? 'Read it again' : dn ? 'Continue the story' : 'Open the story'}</a></div></div>`;"
 ],
 [
 "aria-label=\"خريطة تقريبية لأماكن القصص\"",
@@ -296,10 +288,6 @@
 "chDone(s.id, curCh) ? 'Finished' : !pct ? 'read' : left <= 0 ? 'You reached the end' : minutes(left) + ' left';"
 ],
 [
-"storyDone(s) ? `خلصت فصولها كلها · ${AR(D.stories.filter(storyDone).length)} من ${AR(D.stories.length)} قصة` : `${AR(doneCount(s))} من ${AR(s.ch.length)} فصول`;",
-"storyDone(s) ? `Every chapter done · ${D.stories.filter(storyDone).length} of ${D.stories.length} stories` : `${doneCount(s)} of ${s.ch.length} chapters`;"
-],
-[
 "aria-selected=\"${duaWho === 'all'}\">الكل</button>",
 "aria-selected=\"${duaWho === 'all'}\">All</button>"
 ],
@@ -322,5 +310,13 @@
 [
 "SHARE.open({ k: 'title', label: 'قصص الأنبياء', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'قصص الأنبياء، قصص السور',",
 "SHARE.open({ k: 'title', label: 'Stories of the Prophets', title: s.title, text: s.tagline, link: 'p/' + s.id, src: 'Stories of the Prophets, Surah Stories',"
+],
+[
+"<span class=\"pill\">بنص القرآن، كلمة كلمة</span><span class=\"hero-t\">أدعية الأنبياء</span><span class=\"hero-s\">وش قالوا لربهم في أصعب لحظاتهم، بنص القرآن، ومتى قالوه.</span>",
+"<span class=\"pill\">In the Qur'an's own words</span><span class=\"hero-t\">Duas of the Prophets</span><span class=\"hero-s\">What they said to their Lord in their hardest moments, in the Qur'an's own words, and when they said it.</span>"
+],
+[
+"${dn === n ? 'افتحها مرة ثانية' : dn ? 'كمّل القصة' : 'افتح القصة'}",
+"${dn === n ? 'Read it again' : dn ? 'Continue the story' : 'Open the story'}"
 ]
 ]

@@ -54,10 +54,11 @@ test('بين الجنة والنار: the verse index is in mushaf order and lin
   }
 });
 
-test('اختبار المفردات: four different options, the word inside its verse', () => {
+test('المفردات الصعبة: each word inside its verse, with its meaning and a note', () => {
   const d = files.gharib; if (!d) return;
   for (const e of d.items) {
-    assert.strictEqual(new Set([e.r, ...e.x]).size, 4, `${e.id}: four different options`);
+    assert.ok(e.r && e.d, `${e.id}: meaning and note`);
+    assert.strictEqual(e.x, undefined, `${e.id}: no quiz options ship`);
     assert.ok(e.q.includes(e.w), `${e.id}: word in quote`);
   }
 });
@@ -76,7 +77,7 @@ test('علوم القرآن: each section ships its interactive fields', () => {
   const d = id => files[id] ? files[id].items : [];
   for (const e of d('nuzul')) assert.ok(typeof e.yr === 'number' && e.when, `nuzul/${e.id}: year and when`);
   const yrs = d('nuzul').map(e => e.yr); assert.deepStrictEqual(yrs, yrs.slice().sort((a, b) => a - b), 'stations in time order');
-  for (const e of d('mutashabih')) { assert.strictEqual(e.v.length, 2, `${e.id}: two verses`); assert.ok(e.da && e.db && e.ask, `${e.id}: the difference and the question`); }
+  for (const e of d('mutashabih')) { assert.strictEqual(e.v.length, 2, `${e.id}: two verses`); assert.ok(e.da && e.db, `${e.id}: the difference`); }
   for (const e of d('fadail')) assert.ok(e.hd && e.hd.every(h => h.q && h.k && ['البخاري', 'مسلم'].some(n => h.n.includes(n))) || e.g === 'tanbih', `fadail/${e.id}: a Sahih hadith`);
   for (const e of d('qiraat').filter(e => e.qr)) assert.ok(/حفص/.test(e.qr[0].who) && e.qr.length >= 2, `qiraat/${e.id}: Hafs first`);
   for (const e of d('waqf').filter(e => e.cut)) for (const st of e.cut.stops) assert.ok(e.cut.q.startsWith(st.at), `waqf/${e.id}: stop inside the verse`);
@@ -92,7 +93,6 @@ test('الموجة الرابعة: each section ships its interactive fields', (
   for (const e of d('mawdui')) assert.ok(Number.isInteger(e.st), `mawdui/${e.id}: station number`);
   for (const g of new Set(d('mawdui').map(e => e.g))) { const ns = d('mawdui').filter(e => e.g === g).map(e => e.st); assert.deepStrictEqual(ns, ns.map((_, i) => i + 1), `mawdui/${g}: stations 1..n in order`); }
   for (const e of d('asma')) assert.ok(e.nm && e.nm.length && e.athar && e.athar.length >= 2, `asma/${e.id}: names and their effect`);
-  for (const e of d('khawatim').filter(e => e.end)) { assert.strictEqual(e.end.alt.length, 2, `khawatim/${e.id}: two wrong endings`); assert.ok(!e.end.alt.includes(e.end.end), `khawatim/${e.id}: the right ending is not among the wrong ones`); }
   for (const e of d('akhlaq')) assert.ok(e.do && e.do.length >= 2, `akhlaq/${e.id}: things to do`);
   const yrs = d('sira').map(e => e.yr); assert.deepStrictEqual(yrs, yrs.slice().sort((a, b) => a - b), 'sira: events in time order');
   for (const e of d('sira')) assert.ok(e.when && yrs.every(y => y >= -13 && y <= 11), `sira/${e.id}: when, and a year on the line`);

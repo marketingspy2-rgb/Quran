@@ -48,14 +48,6 @@ test('written entries carry no unfilled placeholder and every example lights a w
   assert.ok(content.roots.length >= 60 && content.furuq.length >= 25 && content.maps.length >= 8);
 });
 
-test('the quiz has enough to ask about: every pair word has its own clue', () => {
-  for (const e of content.furuq) {
-    const clues = e.words.map(w => w.clue);
-    assert.ok(clues.every(Boolean), e.id);
-    assert.equal(new Set(clues).size, clues.length, e.id);
-  }
-});
-
 test('known counts hold', () => {
   const W = loadWords(root);
   assert.equal(W.byRoot.get('رحم').n, index.roots.find(r => r[0] === 'رحم')[1]);

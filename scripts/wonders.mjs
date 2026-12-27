@@ -9,7 +9,7 @@
 //   note: optional caution shown under the entry
 //   v: 7:84 | وَأَمْطَرْنَا عَلَيْهِمْ [مَطَرًا]        (a verse card; [..] marks the word the entry is about; … skips words; 30:2-4 is a range)
 //   src: where the point comes from
-//   quiz: question | *right answer | wrong | wrong      (optional)
+//   quiz: question | *right answer | wrong | wrong      (optional; still read, no longer shipped: the app has no quizzes)
 //   ---
 //   body paragraphs. **verse text with tashkeel** inside the prose is checked too.
 import fs from 'node:fs';
@@ -285,7 +285,7 @@ export function buildWonders(root, stories = []) {
         ref: `${SURAH_NAMES[v.s]} ${toAr(v.a)}${v.b !== v.a ? '–' + toAr(v.b) : ''}`,
         pg: Q.pageOf(v.s, v.a), story: storyFor(v.s, v.t),
       })),
-      html: renderBody(e.body), quiz: e.quiz || null,
+      html: renderBody(e.body),
     })),
     film: buildFilm(root),
   };
