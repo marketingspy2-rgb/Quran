@@ -201,7 +201,7 @@ const ICO = {
   down: svg('M6 9l6 6 6-6'),
 };
 // the page number cartouche (wider when it carries the hizb)
-const CART = w => `<svg viewBox="0 0 ${w} 38" preserveAspectRatio="none" aria-hidden="true"><path d="M18 2 H${w - 18} q8 0 14 8 l4 9 l-4 9 q-6 8 -14 8 H18 q-8 0 -14 -8 l-4 -9 l4 -9 q6 -8 14 -8z" fill="#EFE3C8" stroke="#A98C5F" stroke-width="1.4"/><path d="M22 7 H${w - 22} q6 0 10 6 l3 6 l-3 6 q-4 6 -10 6 H22 q-6 0 -10 -6 l-3 -6 l3 -6 q4 -6 10 -6z" fill="#FBF6EA" stroke="#C4AD84" stroke-width="1"/><circle cx="9" cy="19" r="2.4" fill="#A98C5F"/><circle cx="${w - 9}" cy="19" r="2.4" fill="#A98C5F"/></svg>`;
+const CART = w => `<svg viewBox="0 0 ${w} 38" preserveAspectRatio="none" aria-hidden="true"><path d="M18 2 H${w - 18} q8 0 14 8 l4 9 l-4 9 q-6 8 -14 8 H18 q-8 0 -14 -8 l-4 -9 l4 -9 q6 -8 14 -8z" fill="#EFE3C8" stroke="#8A6A36" stroke-width="1.4"/><path d="M22 7 H${w - 22} q6 0 10 6 l3 6 l-3 6 q-4 6 -10 6 H22 q-6 0 -10 -6 l-3 -6 l3 -6 q4 -6 10 -6z" fill="#FBF6EA" stroke="#8A6A36" stroke-width="1"/><circle cx="9" cy="19" r="2.4" fill="#8A6A36"/><circle cx="${w - 9}" cy="19" r="2.4" fill="#8A6A36"/></svg>`;
 let PG = 0, LINES = null, NEXTK = null, pageEl = null, want = null, turnDir = 0, chrome = false;
 function routeOf(h) {
   const m = /^m(\d{1,3})(?:\/(\d{1,3}:\d{1,3}))?$/.exec(h);
@@ -424,7 +424,7 @@ addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if 
 // or a carousel of the whole explanation with its headings and coloured verses. Drawn on a canvas in the page's own fonts, so
 // the picture matches what the reader sees; shared with the link that opens this ayah (#m546/59:5).
 const SHARE = (() => {
-  const C = { paper: '#FEFCF5', ink: '#1E1A15', soft: '#8C7C65', gold: '#A98C5F', beige: '#EEE2C6', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
+  const C = { paper: '#FFFFFF', ink: '#0A0806', soft: '#7A6342', gold: '#8A6A36', beige: '#E6D3A8', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
   const V = 'Vazirmatn', HEAD = '#2D5A8C', VERSE = '#1E7A55';
   let K = null, PGN = 0, L = null, paras = [], rich = [], mode = 'pic', size = 'story', imgs = [];
   const el = () => $('mpShr');
@@ -501,7 +501,7 @@ const SHARE = (() => {
     const bw = w / 8, s = +K.split(':')[0];
     ctx.save();
     ctx.fillStyle = C.beige; ctx.fillRect(cx - w / 2 + w * .006, cy - bw * .43, w * .988, bw * .86);
-    ctx.fillStyle = C.light; ctx.beginPath(); ctx.ellipse(cx, cy, w * .245, bw * .33, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#FFFDF6'; ctx.beginPath(); ctx.ellipse(cx, cy, w * .245, bw * .33, 0, 0, Math.PI * 2); ctx.fill();
     ctx.font = `${bw}px qbs`; ctx.fillStyle = C.gold; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     const fw = ctx.measureText(FRAME).width; ctx.save(); ctx.translate(cx, cy); ctx.scale(w / fw, 1); ctx.fillText(FRAME, 0, 0); ctx.restore();
     ctx.font = `${bw * .6}px qsn`; ctx.fillStyle = '#2E2418'; ctx.direction = 'rtl'; ctx.fillText(SN(s), cx, cy);
