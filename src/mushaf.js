@@ -169,9 +169,11 @@ const pageKeys = L => { const o = []; for (const l of L) for (const r of l.r || 
 // that surah's ayat are quoted the same way but the build only knows the story's own surah.
 function explain(p) {
   if (!p) return Promise.resolve({ out: {}, verse: {}, src: {}, srcs: {} });
-  return EXP[p.pg] || (EXP[p.pg] = Promise.all([fetch(`stories/${p.slug}.html`).then(r => r.ok ? r.text() : ''), layout(p.pg).catch(() => null)]).then(([html, L]) => {
+  return EXP[p.pg] || (EXP[p.pg] = Promise.all([fetch(`stories/${p.slug}.html`).then(r => r.ok ? r.text() : ''), ...[p.pg, p.pg - 1, p.pg + 1].map(g => g >= 1 && g <= 604 ? layout(g).catch(() => null) : null)]).then(([html, L, Lp, Ln]) => {
     const box = new DOMParser().parseFromString(`<div>${html}</div>`, 'text/html').body.firstChild;
     const on = new Set(L ? pageKeys(L.l) : []);
+    // the pages either side: an ayah crossing onto them, or told before this page's first one, is explained here for them
+    const kp = Lp ? pageKeys(Lp.l) : [], kn = Ln ? pageKeys(Ln.l) : [], edge = new Set([kp[kp.length - 1], kn[0]]), adj = new Set(kp.concat(kn));
     const out = {}, verse = {}, intro = [], src = {}, srcs = {}, introS = [];
     box.querySelectorAll('.sources li[id^="src-"]').forEach(li => { li.querySelectorAll('.src-back').forEach(a => a.remove()); srcs[li.id.slice(4)] = li.innerHTML.trim(); });
     let cur = null, first = null;
@@ -183,11 +185,15 @@ function explain(p) {
       let ks = [...new Set(vs.flatMap(v => keysOf(v.dataset.a)))];
       // the printed ayah number wins when the build matched the words to another ayah that ends the same way
       const an = el.querySelector('.anum'), su0 = ks[0] && ks[0].split(':')[0], n0 = an && toN(an.textContent);
-      if (n0 && su0 && ks.length === 1 && on.has(su0 + ':' + n0) && ks[0] !== su0 + ':' + n0) ks = [su0 + ':' + n0];
+      if (n0 && su0 && ks.length === 1 && vs.length === 1 && el.querySelectorAll('.v').length === 1 && on.has(su0 + ':' + n0) && ks[0] !== su0 + ':' + n0) ks = [su0 + ':' + n0];
       const bare = vs.length && !el.classList.contains('cond') && vs.reduce((t, v) => t.replace(v.textContent, ''), el.textContent).replace(/[\s.،:؛!؟«»"()\d٠-٩]/g, '') === '';
       if (el.classList.contains('ayah') || (bare && ks.some(k => on.has(k)))) {
         // a verse of another page quoted in passing: what follows still belongs to the ayah being told
-        if (on.size) { if (!ks.some(k => on.has(k))) continue; ks = ks.filter(k => on.has(k)); }
+        if (on.size) {
+          if (ks.some(k => on.has(k))) ks = ks.filter(k => on.has(k));
+          else if (ks.some(k => edge.has(k)) || (!cur && ks.some(k => adj.has(k)))) ks = ks.filter(k => adj.has(k));
+          else continue;
+        }
         if (ks.length) { cur = ks; first = first || ks[0]; ks.forEach(k => { verse[k] = verse[k] || el.querySelector('.v').textContent.trim(); }); }
         continue;
       }
