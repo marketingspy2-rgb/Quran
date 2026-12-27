@@ -428,7 +428,7 @@ html[data-theme="dark"] .vs{box-shadow:0 0 0 1.5px rgba(201,174,126,.45)}
 html[data-theme="dark"] :is(.sc-why,.sc-story,.sc-acts a:not(.pri),.cont,.menu,.sv,.next,.pn>a,.prose details,.src){box-shadow:0 0 0 1.5px rgba(201,174,126,.32)}
 .prose p.ayah.at{background:var(--goldbg);box-shadow:0 0 0 2px var(--gold)}
 .prose p{text-wrap:wrap}
-.it .rf,.box td,.vs .vr>span,.go-m b{text-align:justify;text-justify:inter-word}
+.it .rf,.box td,.go-m b{text-align:justify;text-justify:inter-word}
 .pn b,.allsec li a{text-align:center}
 .allsec li a{justify-content:center}
 @media (max-width:359px){html[data-size="l"]{--rs:19px}html[data-size="xl"]{--rs:20px}.lib-h h1{font-size:24px}.lib-h .me{padding:0 6px}}
