@@ -131,7 +131,9 @@ function publicSite(s) {
 }
 const withEdits = (pub, edits) => {
   const edited = Object.keys(edits).map(k => (/^extra\/([a-z]+)\.json$/.exec(k) || [])[1]).filter(Boolean).sort();
-  return edited.length ? { ...pub, edited } : pub;
+  // Titles and short texts the first page keeps copies of (front/, its own script): each correction as [as it was, as it is].
+  const fix = Object.values(edits).flat().filter(e => e && e.was && e.now && e.was !== e.now && e.was.length < 400).map(e => [e.was, e.now]);
+  return edited.length || fix.length ? { ...pub, ...(edited.length ? { edited } : {}), ...(fix.length ? { fix } : {}) } : pub;
 };
 // A short fingerprint of what the page will carry (it changes when a scheduled opening passes, not only on saves).
 const fp = t => { let h = 2166136261; for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619); return (h >>> 0).toString(36); };

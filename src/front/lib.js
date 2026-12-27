@@ -76,8 +76,36 @@ function markAt(s, a) {
   v.dataset.keep = '1';
   requestAnimationFrame(() => el.scrollIntoView({ block: 'center' }));
 }
-const TOP = [['wd', 'الكلمة'], ['names', 'من أسمائها'], ['tr', 'الصفة'], ['feel', 'الشعور'], ['qawl', 'السؤال كما يُقال'], ['scene', 'المشهد'], ['who', 'من دعا به'], ['when', 'متى تدعو به'], ['known', 'يُعرفون بـ'], ['where', 'المكان'], ['animal', 'الحيوان'], ['role', 'الخُلُق'], ['nm', 'الاسم'], ['mean', 'المعنى'], ['wad', 'الوعد'], ['shart', 'الشرط'], ['amal', 'العمل'], ['ajr', 'الأجر'], ['dhidd', 'وضدها'], ['mir', 'متى تشعر بها؟'], ['book', 'الكتاب'], ['kind', 'منهجه'], ['died', 'الوفاة']];
-const BOTTOM = [['athar', 'أثره عليك'], ['do', 'كيف تطبّقها'], ['ilaj', 'العلاج'], ['alan', 'اليوم'], ['mawqif', 'موقف'], ['imsak', 'أمسك نفسك'], ['ghayrak', 'وغيرك'], ['sual', 'سؤال لك'], ['think', 'فكّر'], ['you', 'وأنت؟'], ['fakkir', 'فكّر'], ['jawab', 'الجواب باختصار'], ['ant', 'وأنت تقرأ'], ['ulama', 'قال العلماء'], ['adab', 'متى تستعمله'], ['tard', 'الفرق'], ['words', 'الكلمات'], ['qarn', 'الشيطان والنفس'], ['swap', 'لو بدّلت الكلمة'], ['jadwal', 'الصورة ومعناها'], ['kamin', 'مثل كامن'], ['miqyas', 'بالأرقام'], ['takhayyal', 'تخيّل'], ['qr', 'القراءات'], ['faces', 'وجوه الكلمة'], ['steps', 'الخطوات'], ['rasm', 'في الرسم'], ['cut', 'أين تقف؟'], ['end', 'الخاتمة'], ['kan', 'كان'], ['sar', 'صار'], ['scale', 'من الأدنى إلى الأعلى'], ['tip', 'نصيحة'], ['pair', 'الآيتان'], ['ask', 'السؤال'], ['dua', 'دعاء'], ['phrase', 'العبارة']];
+const TOP = [['wd', 'الكلمة'], ['names', 'من أسمائها'], ['tr', 'الصفة'], ['feel', 'الشعور'], ['qawl', 'السؤال كما يُقال'], ['scene', 'المشهد'], ['who', 'من دعا به'], ['when', 'متى'], ['known', 'كيف ذكرهم القرآن'], ['where', 'المكان'], ['animal', 'الحيوان'], ['role', 'الدور'], ['nm', 'الاسم'], ['mean', 'المعنى'], ['shart', 'الشرط'], ['wad', 'الوعد'], ['amal', 'العمل'], ['ajr', 'الأجر'], ['trait', 'الصفة'], ['dhidd', 'وضدها'], ['mir', 'متى تشعر بها؟'], ['book', 'الكتاب'], ['kind', 'نوع الكتاب'], ['died', 'الوفاة']];
+const BOTTOM = [['athar', 'أثره عليك'], ['do', 'كيف تطبّقها'], ['ilaj', 'العلاج'], ['alan', 'اليوم'], ['mawqif', 'موقف'], ['imsak', 'أمسك نفسك'], ['ghayrak', 'وغيرك'], ['sual', 'سؤال لك'], ['think', 'فكّر'], ['you', 'وأنت؟'], ['fakkir', 'فكّر'], ['jawab', 'الجواب باختصار'], ['ant', 'وأنت تقرأ'], ['ulama', 'قال العلماء'], ['adab', 'متى تستعمله'], ['tard', 'الفرق'], ['words', 'الكلمات'], ['qarn', 'الشيطان والنفس'], ['swap', 'لو بدّلت الكلمة'], ['jadwal', 'الصورة ومعناها'], ['kamin', 'مثل كامن'], ['miqyas', 'بالأرقام'], ['takhayyal', 'تخيّل'], ['qr', 'القراءات'], ['faces', 'وجوه الكلمة'], ['steps', 'الخطوات'], ['rasm', 'في الرسم'], ['cut', 'أين تقف؟'], ['end', 'الخاتمة'], ['kan', 'كان'], ['sar', 'صار'], ['scale', 'من الأدنى إلى الأعلى'], ['tip', 'نصيحة'], ['pair', 'الآيتان'], ['ask', 'السؤال'], ['dua', 'دعاء'], ['phrase', 'العبارة'], ['lens', 'كلام كل تفسير']];
+// the same key means something else in a few sections
+const LBL = { 'duas.when': 'متى تدعو به', 'wuud.who': 'لمن هذا الوعد', 'asma.pair': 'يأتي في القرآن كثيرًا مع', 'qadfaalt.amal': 'وأنت؟' };
+const labelOf = (sec, k, l, it) => k === 'role' && it.g === 'khuluq' ? 'الخُلُق' : LBL[sec + '.' + k] || l;
+// how sure a point is, in its section's own words: it stands under the title, where the reader sees it before the point itself
+const CERT = { thabit: 'موقعه معروف', taqribi: 'موقعه تقريبي', khilaf: 'مختلف في موقعه' };
+const sure = (sec, it, lb) => sec === 'sawa' ? (lb.daraja || {})[it.daraja] : sec === 'limadha' ? (lb.grade || {})[it.grade] : sec === 'places' ? CERT[it.cert]
+  : sec === 'shubuhat' && Array.isArray(it.who) ? 'يطرحها غالبًا: ' + it.who.map(w => (lb.who || {})[w]).filter(Boolean).join('، ') : '';
+// an entry's codes put into words, and the few things a section says by leaving a field empty
+function worded(sec, it, lb) {
+  const o = { ...it };
+  if (sec === 'shubuhat') delete o.who;
+  if (sec === 'wuud' && !o.shart) o.shart = 'من فضل الله، بلا شرط';
+  if (o.trait) o.trait = (lb.trait || {})[o.trait] || '';
+  if (sec === 'sira' && (lb.place || {})[o.place]) o.where = lb.place[o.place];
+  for (const k of ['kan', 'sar']) if (o[k] && o[k].tag) o[k] = { ...o[k], tag: (lb.tag || {})[o[k].tag] || '' };
+  return o;
+}
+// two ayat that differ in a word or two (المتشابه): the words that differ are marked in both
+function diffMarks(a, b, da = '', db = '') {
+  const A = a.split(' '), B = b.split(' '), x = A.map(bare), y = B.map(bare), L = Array.from({ length: A.length + 1 }, () => new Array(B.length + 1).fill(0));
+  for (let i = A.length - 1; i >= 0; i--) for (let j = B.length - 1; j >= 0; j--) L[i][j] = x[i] === y[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const okA = new Set(), okB = new Set(); let i = 0, j = 0;
+  while (i < A.length && j < B.length) { if (x[i] === y[j]) { okA.add(i++); okB.add(j++); } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }
+  // a quote cut shorter is not a difference: only between the first and the last word they share, and what the entry itself names
+  const out = (W, ok, s) => { const t = W.join(' '), at = s ? t.indexOf(s) : -1, f = at < 0 ? -1 : t.slice(0, at).split(' ').length - 1, l = at < 0 ? -1 : f + s.split(' ').length - 1, m = [...ok], lo = Math.min(...m), hi = Math.max(...m);
+    return W.map((w, k) => (!ok.has(k) && k > lo && k < hi) || (k >= f && k <= l && f >= 0) ? `<mark>${esc(w)}</mark>` : esc(w)).join(' '); };
+  return [out(A, okA, da), out(B, okB, db)];
+}
 // an ayah, a word or a saying with everything written about it: nothing in the entry is left out
 const srcLine = x => x && (x.n || x.q) ? `<br><small class="rf2">${esc(x.n || '')}${x.k ? '، ' + esc(x.k) : ''}${x.q ? `: «${esc(x.q)}»` : ''}</small>` : '';
 function objLine(o) {
@@ -88,11 +116,15 @@ function objLine(o) {
   return `${k ? `<b>${inline(k)}</b>` : ''}${k && v.length ? '<br>' : ''}${v.map(inline).join('<br>')}${r ? (k || v.length ? '<br>' : '') + r : ''}${o.q && typeof o.q === 'string' ? `<br>«${inline(o.q)}»` : ''}${srcLine(o.src)}`;
 }
 // the shapes a few sections have of their own
+const side = o => o && o.t ? `<p class="c"><b>${inline(o.t)}</b></p><p>${inline(o.d)}</p>${o.tag ? `<p class="c"><small class="rf2">${esc(o.tag)}</small></p>` : ''}` : '';
 const OWN = {
   qarn: L => `<table class="t3"><tr><th></th><th>الشيطان</th><th>النفس</th></tr>${L.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`,
   swap: o => `<p class="qv c">${esc(o.q).replace(esc(o.w), `<mark>${esc(o.w)}</mark>`)}</p><p class="c"><small class="rf2">${refText(o.s, o.a)}</small></p><p class="c"><b>${esc(o.w)}</b> ← <b>${esc(o.to)}</b></p><p>${inline(o.why)}</p>`,
   qr: L => `<ul>${L.map(r => `<li><b class="qv">${esc(r.t)}</b><br><small class="rf2">${esc(r.who)}</small><br>${inline(r.m)}${r.rt ? `<br><span class="qv qf">${esc(r.rt)}</span>${r.rn ? ` <small class="rf2">(${esc(r.rn)})</small>` : ''}` : ''}</li>`).join('')}</ul>`,
   end: o => o.lead ? `<p class="qv c">${esc(o.lead)} <mark>${esc(o.end)}</mark></p><p class="c"><small class="rf2">${refText(o.s, o.a)}</small></p>` : '',
+  pair: o => o.t && o.m && o.m.q ? `<p class="c"><b>آية تحتاج إلى تأمل</b></p>${verseBlock(o.t.s, o.t.a, o.t.q)}<p class="c"><b>الآية الواضحة التي تبيّنها</b></p>${verseBlock(o.m.s, o.m.a, o.m.q)}` : '',
+  kan: o => side(o), sar: o => side(o),
+  lens: L => `<ul>${L.map(x => `<li><b>${esc(x.n)}</b><br>«${esc(x.q)}»<br>${inline(x.say)}</li>`).join('')}</ul>`,
   kamin: o => `<p class="c"><b>«${esc(o.m)}»</b></p><p>${esc(o.n)}${o.p ? '، ' + AR(o.p) : ''}: «${esc(o.q)}»</p>`,
 };
 function field(label, v, cls = '', key = '') {
@@ -136,7 +168,9 @@ async function viewEntry(sec, id, s, a) {
   const i = d.items.findIndex(x => String(x.id) === id), pv = d.items[i - 1], nx = d.items[i + 1];
   const grp = (d.groups || []).find(g => g[0] === it.g), title = titleOf(it), h = `e-${sec}--${id}`;
   if (it.t && it.w && typeof it.w === 'string' && sec === 'wujuh') it.wd = it.w;
-  const top = TOP.map(([k, l]) => field(l, it[k], '', k)).join(''), bottom = BOTTOM.map(([k, l]) => field(l, it[k], ' bt', k)).join('');
+  const lb = d.lb || {}, w = worded(sec, it, lb), box = cls => ([k, l]) => field(labelOf(sec, k, l, it), w[k], cls, k);
+  const top = TOP.map(box('')).join(''), bottom = BOTTOM.map(box(' bt')).join(''), how = sure(sec, it, lb);
+  const pair = sec === 'mutashabih' && Array.isArray(it.v) && it.v.length === 2 ? diffMarks(it.v[0].q, it.v[1].q, it.da, it.db) : null;
   const relL = (it.rel || []).map(r => {
     if (typeof r === 'string') { const x = d.items.find(y => String(y.id) === r); return x ? relLink(`e-${sec}--${x.id}`, titleOf(x), S.t) : ''; }
     return r && r.x && r.id && IX.sec[r.x] ? relLink(`e-${r.x}--${r.id}`, r.t, secTitle(r.x)) : '';
@@ -145,8 +179,8 @@ async function viewEntry(sec, id, s, a) {
   paint(topbar(title, par, saveBtn(h, title, S.t) + aaBtn()) + `<article class="doc">
     <a class="k" href="#${grp && /^[a-z0-9-]+$/.test(grp[0]) ? `${par}--${grp[0]}` : par}">${esc(S.t)}${grp ? '، ' + esc(grp[1]) : ''}</a>
     <h1>${esc(title)}</h1>
-    ${it.h ? `<p class="hook">${esc(it.h)}</p>` : ''}
-    ${verses(it.v)}${!Array.isArray(it.v) && it.q && it.s ? verseBlock(it.s, it.a, it.q) : ''}
+    ${it.h ? `<p class="hook">${esc(it.h)}</p>` : ''}${how ? `<p class="meta">${esc(how)}</p>` : ''}
+    ${pair ? it.v.map((x, i) => verseBlock(x.s, x.a, '', pair[i])).join('') : verses(it.v)}${!Array.isArray(it.v) && it.q && it.s ? verseBlock(it.s, it.a, it.q) : ''}
     ${sec === 'gharib' ? meaning(it) : top + `<div class="prose">${richText(it.b)}</div>` + bottom}
     ${filmLink(sec, id)}${sec === 'asila' ? noteBox(h, title) : ''}
     ${sources(it.src, it.hd)}${endShare(h, title)}
@@ -181,27 +215,45 @@ async function viewWonder(id, s, a) {
   const it = d.items[id] || { v: [], html: '' }, cat = M.wonderCats.find(c => c.id === w[1]), h = 'w--' + id;
   const i = M.wonders.indexOf(w), pv = M.wonders[i - 1], nx = M.wonders[i + 1];
   document.title = w[2];
-  paint(topbar(w[2], 'sec-wonders', saveBtn(h, w[2], S.t) + aaBtn()) + `<article class="doc"><a class="k" href="#sec-wonders${cat ? '--' + cat.id : ''}">${esc(S.t)}${cat ? '، ' + esc(cat.short || cat.name) : ''}</a><h1>${esc(w[2])}</h1><p class="hook">${esc(w[3])}</p>
+  paint(topbar(w[2], 'sec-wonders', saveBtn(h, w[2], S.t) + aaBtn()) + `<article class="doc"><a class="k" href="#sec-wonders${cat ? '--' + cat.id : ''}">${esc(S.t)}${cat ? '، ' + esc(cat.short || cat.name) : ''}</a><h1>${esc(w[2])}</h1><p class="hook">${esc(w[3])}</p>${M.wonderLv[w[4]] ? `<p class="meta">${esc(M.wonderLv[w[4]])}</p>` : ''}
     ${(it.v || []).filter(v => v.s).map(v => verseBlock(v.s, v.b && v.b !== v.a ? `${v.a}-${v.b}` : v.a, '', v.h)).join('')}
-    <div class="prose">${it.html || ''}</div>${it.src ? `<details class="src"><summary>المصادر</summary><ol><li>${inline(it.src)}</li></ol></details>` : ''}${endShare(h, w[2])}
+    <div class="prose">${it.html || ''}</div>${it.note ? `<div class="box"><h3>تنبيه</h3><p>${it.note}</p></div>` : ''}${it.src ? `<details class="src"><summary>المصادر</summary><ol><li>${inline(it.src)}</li></ol></details>` : ''}${endShare(h, w[2])}
     ${pn(pv && ['w--' + pv[0], pv[2], 'السابق'], nx && ['w--' + nx[0], nx[2], 'التالي'])}</article>`);
   markAt(s, a);
   seen(h, w[2], S.t, secImg(S));
+}
+// after the last episode: where it happened, the same scene in two wordings, and every place the Quran tells the story
+const TELL = { main: 'قصة كاملة', scene: 'مشهد', mention: 'ذكر' };
+const aboutProphet = X => `${(X.pl || []).length || X.pn ? `<div class="box"><h3>المكان</h3>${(X.pl || []).length ? `<p class="c"><b>${X.pl.map(p => esc(p[0])).join('، ')}</b></p>` : ''}<p>${inline(X.pn || X.pl.map(p => p[1]).join('\n'))}</p></div>` : ''}
+  ${(X.cmp || []).length ? `<h2 class="grp">المشهد نفسه بكلمات مختلفة</h2>${X.cmp.map(c => `<div class="box"><h3>${esc(c.t)}</h3>${c.v.map(([r, t]) => { const [s, a] = r.split(':'); return verseBlock(+s, a, t); }).join('')}<p>${inline(c.m)}</p></div>`).join('')}` : ''}
+  ${(X.apps || []).length ? `<details class="src tell"><summary>مواضع القصة في القرآن</summary><ul>${X.apps.map(([s, a, w, t]) => `<li><a href="${ayahHref(s, a)}">${refText(s, a)}</a> <small class="rf2">${TELL[w] || ''}</small><br>${inline(t)}</li>`).join('')}</ul></details>` : ''}`;
+// أدعية الأنبياء
+async function viewProDuas(g) {
+  const par = 'sec-prophets', title = 'أدعية الأنبياء', T = token(); if (!IX.sec.prophets) return go('lib', true);
+  paint(topbar(title, par) + loading());
+  let L; try { L = await getJSON('front/pro/duas.json'); } catch (e) { if (T()) fail(title, par); return; }
+  if (!T()) return;
+  const who = [...new Set(L.map(d => d.who))].filter(w => IX.prophet[w]); let cur = who.includes(g) ? g : '*';
+  const body = () => `<div id="lst" class="als">${who.filter(w => cur === '*' || w === cur).map(w => `<h2 class="grp"><a href="#p--${w}">${esc(IX.prophet[w].name)}</a></h2>${L.filter(d => d.who === w).map(d => { const [s, a] = d.r.split(':'); return `<section class="al"><p>${inline(d.when)}</p>${verseBlock(+s, a, d.text)}${d.note ? `<p>${inline(d.note)}</p>` : ''}</section>`; }).join('')}`).join('')}</div>`;
+  document.title = title;
+  paint(topbar(title, par, aaBtn()) + `<div class="pg-h fr"><h1>${title}</h1></div>` + chipsHTML([['*', 'الكل']].concat(who.map(w => [w, IX.prophet[w].name])), cur) + body());
+  wireChips('pduas', k => { cur = k; $('lst').outerHTML = body(); fixLinks($('lst')); const c = view().querySelector('.chips'); if (scrollY > c.offsetTop) window.scrollTo(0, c.offsetTop); });
 }
 async function viewProphet(id, n, s, a) {
   const p = IX.prophet[id], T = token(); if (!p) return go('sec-prophets', true);
   paint(topbar(p.title, 'sec-prophets') + loading());
   const N = p.parts || 1, n0 = n; n = Math.min(Math.max(1, n || 1), N);
   // the episode, and its neighbours for their titles
-  const part = k => getText(`prophets/${id}-${k}.html`), parts = [];
-  try { [parts[n - 1], parts[n - 2], parts[n]] = await Promise.all([part(n), n > 1 && part(n - 1).catch(() => ''), n < N && part(n + 1).catch(() => '')]); } catch (e) { if (T()) fail(p.title, 'sec-prophets'); return; }
+  const part = k => getText(`prophets/${id}-${k}.html`), parts = []; let X;
+  try { [parts[n - 1], parts[n - 2], parts[n], X] = await Promise.all([part(n), n > 1 && part(n - 1).catch(() => ''), n < N && part(n + 1).catch(() => ''), getJSON(`front/pro/${p.c}.json`)]); X = X[id] || {}; } catch (e) { if (T()) fail(p.title, 'sec-prophets'); return; }
   if (!T()) return;
   if (n !== n0) replaceH(`p--${id}--${n}`);
   const img = cover('p-' + id), h = 'p--' + id, main = (p.apps || []).find(x => x[3] === 'main');
   const partT = k => firstHead(parts[k - 1]) || `الحلقة ${AR(k)}`;
   document.title = p.title;
   paint(topbar(p.title, 'sec-prophets', saveBtn(N > 1 ? `${h}--${n}` : h, p.title + (N > 1 ? '، الحلقة ' + AR(n) : ''), 'قصص الأنبياء') + aaBtn()) + (n === 1 && img ? `<div class="cover"><img src="${img}" alt=""></div>` : '') + `<article class="doc"><a class="k" href="#sec-prophets">قصص الأنبياء</a><h1>${esc(p.title)}</h1>${n === 1 && p.tagline ? `<p class="hook">${esc(p.tagline)}</p>` : ''}${N > 1 ? `<p class="meta">الحلقة ${AR(n)} من ${AR(N)}</p>` : ''}
-    <div class="prose">${parts[n - 1] || ''}</div>${endShare(`p--${id}--${n}`, p.title)}
+    <div class="prose">${parts[n - 1] || ''}</div>${n === N ? aboutProphet(X) : ''}${sources((X.src || []).map(x => ({ n: x })))}${endShare(`p--${id}--${n}`, p.title)}
+    ${n === N && (X.rel || []).some(r => IX.prophet[r[0]]) ? `<h2 class="grp">قصص مرتبطة بها</h2><div class="list flat">${X.rel.filter(r => IX.prophet[r[0]]).map(r => relLink('p--' + r[0], IX.prophet[r[0]].name, r[1])).join('')}</div>` : ''}
     ${main && n === N ? `<a class="go-m" href="${ayahHref(main[0], main[1])}"><span class="pg">${AR(pageOf(main[0], main[1]))}</span><span><b>اقرأ قصته في المصحف</b><small>${refText(main[0], main[1] + (main[2] > main[1] ? '-' + main[2] : ''))}</small></span>${I.chev}</a>` : ''}
     ${pn(n > 1 && [`p--${id}--${n - 1}`, partT(n - 1), 'الحلقة السابقة'], n < N && [`p--${id}--${n + 1}`, partT(n + 1), 'الحلقة التالية'])}</article>`);
   markAt(s, a);
@@ -240,7 +292,7 @@ async function viewStory(slug) {
     <a class="go-m" href="#m${s.pg}" data-sur="${st.num}"><span class="pg">${AR(s.pg)}</span><span><b>اقرأ سورة ${esc(s.name)} في المصحف</b><small>من صفحة ${AR(s.pg)}</small></span>${I.chev}</a>
     ${pn(i > 0 && ['s-' + eps[i - 1].slug, eps[i - 1].title, 'الحلقة السابقة'], i < N - 1 ? ['s-' + eps[i + 1].slug, eps[i + 1].title, 'الحلقة التالية'] : nextS && ['s-' + nextS.slug, nextS.title, 'القصة التالية'])}</article>`);
   seen(h, st.title, 'قصص السور', img);
-  countStory(slug); if (st.audio) wireAudio(slug);
+  countStory(slug); storyNotes(slug); if (st.audio) wireAudio(slug);
 }
 // ---------- everything about a surah / an ayah ----------
 // a group of rows in its section's colour: the section's picture, its name and how many
@@ -267,7 +319,7 @@ async function viewSurahLib(n) {
   const t = 'سورة ' + s.name;
   SS.set('p2-sur', n);
   paint(topbar(t, 'm' + s.pg, '', s.pg) + loading());
-  let list; try { list = await MUSHAF.surahRel(n); } catch (e) { if (T()) fail(t, 'm' + s.pg, s.pg); return; }
+  let list, why; try { [list, why] = await Promise.all([MUSHAF.surahRel(n), IX.sec.prophets ? getJSON('front/pro/surahs.json').catch(() => ({})) : {}]); why = why[n]; } catch (e) { if (T()) fail(t, 'm' + s.pg, s.pg); return; }
   if (!T()) return;
   const st = IX.storiesOf[n] || [], nm = M.names['s' + n];
   GPC = [];
@@ -275,7 +327,7 @@ async function viewSurahLib(n) {
   paint(topbar(t, 'm' + s.pg, '', s.pg) + `<div class="pg-h fr"><h1>سورة ${esc(s.name)}</h1></div>
     <div class="list">${st.length ? group('stories', 'قصة السورة', st.length, st.map((x, i) => grow('s-' + x.slug, st.length > 1 ? x.sub : x.title, null, '', st.length > 1 ? 'الحلقة ' + AR(i + 1) : '')).join('')) : ''}
     ${nm && IX.sec.names ? group('names', 'اسمها', 1, grow('e-names--s' + n, nm[0])) : ''}
-    ${grouped(list, it => 'الآية ' + AR(it[5]), it => n + ':' + it[5])}</div>`);
+    ${grouped(list, it => 'الآية ' + AR(it[5]), it => n + ':' + it[5])}</div>${why ? `<div class="doc"><details class="src"><summary>قصص الأنبياء في هذه السورة</summary><p>${inline(why.note)}</p>${why.src ? `<p><small class="rf2">${esc(why.src)}</small></p>` : ''}</details></div>` : ''}`);
 }
 async function viewAyahLib(s, a) {
   if (!IX.surah[s] || a < 1 || a > IX.surah[s].ayat) return go('lib', true);
@@ -426,9 +478,11 @@ const rank = (x, wantP) => x.r[3] === 'prophets' ? (wantP ? 0 : 1) : x.r[3] === 
 const ordOf = x => { if (x.r[3] === 'story') { const st = IX.story[x.r[2].slice(1)]; if (st) return st.num * 100 + st.ep; } return 100000 + x.i; };
 const resRow = (h, t, s, kind, vq, s2, sur) => `<a class="it" href="#${h}"${sur ? ` data-sur="${sur}"` : ''}><span class="rk ${kind}">${kind === 'm' ? I.mushaf : kind === 'g' ? I.list : I.book}</span><span class="tx"><b${vq ? ' class="vq"' : ''}>${esc(t)}</b>${s ? `<span class="rf">${esc(s)}</span>` : ''}${s2 ? `<small class="cl2">${esc(s2)}</small>` : ''}</span></a>`;
 const SUGG = ['الكهف', 'آية الكرسي', 'جزء عم', 'يوسف', 'الصبر', 'الحسد', 'دعاء الكرب', 'صفحة ٥٤٥'];
+let findQ = false; // an old link that brings its own words to look for
 function viewFind() {
   document.title = 'ابحث';
-  if (!lastNavBack) SS.del('p2-q');
+  if (!lastNavBack && !findQ) SS.del('p2-q');
+  findQ = false;
   const q0 = SS.get('p2-q') || '';
   paint(`<div class="find-bar"><button class="ib" type="button" data-back="lib" aria-label="رجوع">${I.back}</button><div class="fq"><input id="q" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="${HOST ? 'سورة، آية، صفحة، أو موضوع' : 'ابحث'}" aria-label="ابحث في المصحف والمكتبة" value="${esc(q0)}"><button class="qx" id="qx" type="button" aria-label="امسح البحث"${q0 ? '' : ' hidden'}>${I.x}</button></div>${HOST ? '' : toM()}</div><div id="res" class="res" aria-live="polite"></div>`);
   // inside the mushaf the results open there too: no sections, only what reads in its window
@@ -500,4 +554,6 @@ on(/^me$/, viewMe);
 on(/^saved$/, viewSaved);
 on(/^site-([a-z]+)$/, m => viewSite(m[1]));
 on(/^find$/, viewFind);
+on(/^find--(.+)$/, m => { SS.set('p2-q', m[1]); findQ = true; go('find', true); });
+on(/^pduas(?:--([a-z0-9-]+))?$/, m => viewProDuas(m[1]));
 

@@ -121,10 +121,13 @@ async function viewAll(id, g) {
       ${to ? `<a class="al-go" href="#${to}"><span>${esc(e ? titleOf(e) : v.xt || secTitle(v.x))}</span>${I.chev}</a>` : ''}</section>`;
   };
   let cur = gs.some(q => q[0] === g) ? g : '*', shown = lastNavBack ? +SS.get('p2-sh-all-' + id) || 30 : 30;
+  // the ayat that were looked at and left out, each with its reason
+  const SK = {}; for (const o of x.skip || []) (SK[o.k || ''] = SK[o.k || ''] || []).push(o);
+  const left = Object.keys(SK).length ? `<div class="doc">${Object.entries(SK).map(([k, L]) => `<details class="src tell"><summary>${esc((x.kinds || {})[k] || 'آيات لم تُحسب هنا، وسبب ذلك')}</summary><ul>${L.map(o => `<li><a href="${ayahHref(o.s, o.a)}">${refText(o.s, o.a)}</a><br>${inline(o.d)}</li>`).join('')}</ul></details>`).join('')}</div>` : '';
   const body = () => { const L = cur === '*' ? x.items : x.items.filter(v => gOf(v) === cur); return `<div id="lst" class="als">${L.slice(0, shown).map(one).join('')}${L.length > shown ? moreBtn() : ''}</div>`; };
   const put = first => { if (!first) $('lst').outerHTML = body(); fixLinks($('lst')); quranMarks($('lst')); const b = $('more'); if (b) b.onclick = () => { shown += 40; SS.set('p2-sh-all-' + id, shown); put(); }; };
   document.title = title;
-  paint(topbar(title, par, aaBtn()) + `<div class="pg-h fr"><h1>${esc(title)}</h1></div>` + (gs.length > 1 ? chipsHTML([['*', 'الكل']].concat(gs), cur) : '') + body());
+  paint(topbar(title, par, aaBtn()) + `<div class="pg-h fr"><h1>${esc(title)}</h1></div>` + (gs.length > 1 ? chipsHTML([['*', 'الكل']].concat(gs), cur) : '') + body() + (left ? (x.kinds ? '<h2 class="grp pad">آيات لم تُحسب هنا، وسبب ذلك</h2>' : '') + left : ''));
   wireChips('all-' + id, k => { cur = k; shown = 30; SS.del('p2-sh-all-' + id); put(); const c = view().querySelector('.chips'); if (scrollY > c.offsetTop) window.scrollTo(0, c.offsetTop); });
   put(true);
 }
@@ -259,21 +262,50 @@ function bannerHTML() {
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-ban]'); if (b) { LS.set('qisas-banner-off', b.dataset.ban); b.parentNode.remove(); } });
 
+// ---------- the explanations the editor adds to a story from inside the app (the server's /api/notes) ----------
+// each finds its words again by what comes before and after them; a copy stays on the device for reading offline
+let NOTES = arr((jget('qisas-notes', null) || {}).notes), notesAt = 0;
+async function storyNotes(slug) {
+  if (Date.now() - notesAt > 60000) {
+    notesAt = Date.now();
+    try { const r = await fetch('/api/notes', { cache: 'no-store' }), d = r.ok ? await r.json() : null; if (d && Array.isArray(d.notes)) { NOTES = arr(d.notes); jset('qisas-notes', { v: d.v || 0, notes: d.notes }); } } catch (e) { /* offline */ }
+  }
+  const body = curH === 's-' + slug && view().querySelector('.doc>.prose'); if (!body || body.querySelector('.g.n')) return;
+  for (const n of NOTES) if (n.slug === slug && !n.gid && n.quote) {
+    const T = [], tw = document.createTreeWalker(body, NodeFilter.SHOW_TEXT); let all = '', best = -1, top = -1;
+    for (let t; (t = tw.nextNode());) { T.push([t, all.length]); all += t.data; }
+    const pre = n.prefix || '', suf = n.suffix || '';
+    for (let i = all.indexOf(n.quote); i >= 0; i = all.indexOf(n.quote, i + 1)) {
+      let k = 0, j = 0; while (k < pre.length && all[i - 1 - k] === pre[pre.length - 1 - k]) k++; while (j < suf.length && all[i + n.quote.length + j] === suf[j]) j++;
+      if (k + j > top) { top = k + j; best = i; }
+    }
+    if (best < 0) continue;
+    const end = best + n.quote.length; let first = true;
+    for (const [t0, s] of T) {
+      const e = s + t0.data.length; if (e <= best || s >= end || t0.parentNode === body || !t0.data.trim()) continue;
+      let t = t0; if (best > s) t = t.splitText(best - s); if (end < e) t.splitText(end - Math.max(best, s));
+      const sp = document.createElement('span'); sp.className = 'g n'; sp.dataset.n = n.id; if (first) { sp.tabIndex = 0; sp.setAttribute('role', 'button'); first = false; }
+      t.replaceWith(sp); sp.append(t);
+    }
+  }
+}
+
 // ---------- the meaning of a word marked inside a story ----------
 let glO = null, glAt = 0;
 function closeGl(back) { const g = $('gl'); if (g.hidden) return; g.hidden = true; if (back && glO && glO.isConnected) glO.focus({ preventScroll: true }); glO = null; }
 function openGl(el) {
-  const m = M.gloss[el.dataset.g]; if (!m) return;
+  const N = el.dataset.n && NOTES.find(n => n.id === el.dataset.n), own = !N && NOTES.find(n => n.gid === el.dataset.g), m0 = M.gloss[el.dataset.g];
+  const m = N ? { w: N.quote, g: N.text, q: '', from: N.src } : own ? { w: own.quote || (m0 || {}).w || '', g: own.text, q: '', from: own.src } : m0; if (!m) return;
   const g = $('gl'); glO = el; glAt = performance.now();
-  g.innerHTML = `<b>${esc(m.w)}</b><p>${inline(m.g)}</p>${m.q ? `<p class="q">${esc(m.s || '')}: «${esc(m.q)}»</p>` : ''}`;
+  g.innerHTML = `<b>${esc(m.w)}</b><p>${inline(m.g)}</p>${m.q ? `<p class="q">${esc(m.s || '')}: «${esc(m.q)}»</p>` : m.from ? `<p class="q">${esc(m.from)}</p>` : ''}`;
   g.hidden = false;
   const r = el.getBoundingClientRect(), w = g.offsetWidth, h = g.offsetHeight;
   g.style.left = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2)) + 'px';
   g.style.top = (r.bottom + h + 16 < innerHeight ? r.bottom + 8 : Math.max(12, r.top - h - 8)) + 'px';
   g.focus({ preventScroll: true });
 }
-document.addEventListener('click', e => { const g = e.target.closest('.g[data-g]'); if (g) { e.preventDefault(); if (glO === g) closeGl(true); else openGl(g); } else if (!e.target.closest('#gl')) closeGl(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('gl').hidden) { e.stopPropagation(); closeGl(true); } } else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.g[data-g]')) { e.preventDefault(); openGl(e.target); } }, true);
+document.addEventListener('click', e => { const g = e.target.closest('.g[data-g],.g[data-n]'); if (g) { e.preventDefault(); if (glO === g) closeGl(true); else openGl(g); } else if (!e.target.closest('#gl')) closeGl(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('gl').hidden) { e.stopPropagation(); closeGl(true); } } else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.g[data-g],.g[data-n]')) { e.preventDefault(); openGl(e.target); } }, true);
 // (the end of a scroll already under way when the word was touched does not close it)
 addEventListener('scroll', () => { if (performance.now() - glAt > 300) closeGl(); }, { passive: true, capture: true });
 addEventListener('hashchange', () => closeGl());

@@ -170,6 +170,7 @@ html[data-theme="dark"] .today q{color:#5CC79B}html[data-theme="dark"] .today b{
 .prose details[open] summary::after,.src[open] summary::after{transform:rotate(-135deg)}
 .prose details>:not(summary),.src>:not(summary){padding:0 16px;font-size:14px;line-height:1.9;color:var(--soft)}
 .prose details>:last-child,.src>:last-child{padding-bottom:14px}
+.src ul,.box ul{margin:0;padding-inline-start:1.3em}.tell li{margin-bottom:14px}.vs mark{background:var(--goldbg);color:inherit;border-radius:4px;box-shadow:0 0 0 2px var(--goldbg)}
 .src ol{margin:0;padding-inline-start:2.2em}
 .src li{margin-bottom:8px}
 .vs{margin:4px 0 18px;padding:16px 18px;border-radius:18px;background:#FEFCF5;box-shadow:0 0 0 1px rgba(169,140,95,.3)}
@@ -319,7 +320,7 @@ html:not([data-theme="dark"]) .sr.cur .pp{color:#6F604C}
 .sc-acts a small{font-weight:500;font-size:12.5px;color:var(--soft)}
 .sc-acts a.pri{background:#5E4B30;color:#FBF6EA;box-shadow:none}
 .sc-acts a.pri small{color:rgba(251,246,234,.8)}
-.sc-tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 6px;scrollbar-width:none}
+.sc-tabs{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;margin:0 0 6px;scrollbar-width:none}
 
 .toast{position:fixed;z-index:300;left:50%;bottom:calc(env(safe-area-inset-bottom) + 84px);transform:translate(-50%,20px);width:max-content;max-width:calc(100vw - 40px);padding:12px 18px;border-radius:16px;background:#2E271E;color:#FBF6EA;font-size:15px;font-weight:600;line-height:1.6;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
@@ -335,7 +336,7 @@ a.more{gap:8px;text-decoration:none}
 a.more svg.i{width:18px;height:18px}
 
 /* ---- every text fills its line from the right edge to the left one; a card's words, a heading and a verse's last line sit in the middle ---- */
-.prose p,.prose li,.prose blockquote,.box p,.box li,.src li,.prose details>:not(summary),.it b,.it small,.sv .vv,.sv .tt,.sc-why span,.sc-story i,.fail p,.empty{text-align:justify;text-justify:inter-word}
+.prose p,.prose li,.prose blockquote,.box p,.box li,.src li,.prose details>:not(summary),.it small,.sv .vv,.sv .tt,.sc-why span,.sc-story i,.fail p,.empty{text-align:justify;text-justify:inter-word}
 .empty,.fail p{text-align-last:center}
 .vs q,.today q,.prose p.ayah{text-align:justify;text-justify:inter-word;text-align-last:center;text-wrap:wrap}
 .today>b,.today>small{text-align:center}
@@ -428,7 +429,7 @@ html[data-theme="dark"] .vs{box-shadow:0 0 0 1.5px rgba(201,174,126,.45)}
 html[data-theme="dark"] :is(.sc-why,.sc-story,.sc-acts a:not(.pri),.cont,.menu,.sv,.next,.pn>a,.prose details,.src){box-shadow:0 0 0 1.5px rgba(201,174,126,.32)}
 .prose p.ayah.at{background:var(--goldbg);box-shadow:0 0 0 2px var(--gold)}
 .prose p{text-wrap:wrap}
-.it .rf,.box td,.go-m b{text-align:justify;text-justify:inter-word}
+.box td{text-align:justify;text-justify:inter-word}
 .pn b,.allsec li a{text-align:center}
 .allsec li a{justify-content:center}
 @media (max-width:359px){html[data-size="l"]{--rs:19px}html[data-size="xl"]{--rs:20px}.lib-h h1{font-size:24px}.lib-h .me{padding:0 6px}}

@@ -114,13 +114,20 @@ export function buildFront(d) {
     const id = f.replace(/\.json$/, ''); if (/-(jard|ayat|t\d+)$/.test(id)) continue;
     const x = readJSON(path.join(out, 'extra', f)); if (!x || !Array.isArray(x.items) || !x.items.length) continue;
     const groups = (x.groups || []).map(g => [g[0], F.groupTitle(id, g[0], g[1]), ...g.slice(2)]);
+    // المفسرون: one ayah, and how each commentary explains it (the section's own examples), as entries of a group of their own
+    if (Array.isArray(x.lens) && x.lens.length) {
+      groups.push(['lens', 'آية واحدة، وتفاسير كثيرة']);
+      x.items = x.items.concat(x.lens.map(l => ({ id: `lens-${l.s}-${l.a}`, g: 'lens', t: `كيف شرح المفسرون «${l.q}»`, h: l.note, v: [{ s: l.s, a: l.a, q: l.q }], b: '', lens: l.items.map(({ n, q, say }) => ({ n, q, say })) })));
+    }
     SEC[id] = { groups, items: x.items };
+    // the words behind the short codes an entry carries (how sure a point is, a trait's name, a place's name...)
+    const lb = labels(x);
     const chunks = [[]]; let size = 0;
     for (const it of x.items) { const n = Buffer.byteLength(JSON.stringify(it)); if (size && size + n > CHUNK) { chunks.push([]); size = 0; } chunks[chunks.length - 1].push(it); size += n; }
     const list = [];
     chunks.forEach((ch, c) => { write(`sec/${id}/${c}.json`, ch); for (const it of ch) list.push(lightItem(it, c)); });
     const jard = ['jard', 'ayat'].find(k => fs.existsSync(path.join(out, 'extra', `${id}-${k}.json`)));
-    write(`sec/${id}.json`, { groups, items: list, ...(jard ? { all: jard } : {}) });
+    write(`sec/${id}.json`, { groups, items: list, ...(lb ? { lb } : {}), ...(jard ? { all: jard } : {}) });
     SEC[id].list = list;
     if (jard) inv[id] = jard;
   }
@@ -129,8 +136,22 @@ export function buildFront(d) {
   for (const j of d.tadabbur.journeys) j.days.forEach((x, i) => days.push([j.id, i, x.t, x.u, String(x.a), Q[x.u][parseInt(x.a, 10) - 1]]));
   write('days.json', days);
 
+  // what goes with a prophet's story: its sources, every place the Quran tells it and what each telling is after, the same
+  // scene in two wordings, where it happened, the stories tied to it
+  const PRO = readJSON(path.join(out, 'prophets/index.json')), proAt = {};
+  const PLACE = Object.fromEntries([...fs.readFileSync(path.join(root, 'src/prophets.js'), 'utf8').matchAll(/^  ([a-z]+):\s*\{ n: '([^']+)'.*?note: '([^']+)'/gm)].map(m => [m[1], [m[2], m[3]]]));
+  let pc = 0, pack = {}, psz = 0;
+  const flush = () => { if (psz) write(`pro/${pc++}.json`, pack); pack = {}; psz = 0; };
+  for (const s of PRO.stories) {
+    const o = { src: s.sources || [], apps: (s.apps || []).map(a => [a.s, a.b != null && a.b !== a.a ? `${a.a}-${a.b}` : String(a.a), a.w, a.angle || '']), cmp: (s.compare || []).map(c => ({ t: c.title, m: c.note, v: c.items.map(i => [i.r, i.text]) })), pl: (s.places || []).map(p => PLACE[p]).filter(Boolean), pn: s.placeNote || '', rel: (s.related || []).map(r => [r.id, r.why]) };
+    const n = Buffer.byteLength(JSON.stringify(o)); if (psz && psz + n > 90000) flush();
+    pack[s.id] = o; proAt[s.id] = pc; psz += n;
+  }
+  flush();
+  write('pro/duas.json', PRO.duas); write('pro/surahs.json', PRO.surahNotes || {});
+
   // which part of a prophet's story quotes which ayah
-  const pro = readJSON(path.join(out, 'prophets/index.json')).stories.map(s => {
+  const pro = PRO.stories.map(s => {
     const quoted = new Map(), named = new Map(); let n = 0;
     for (;;) {
       const f = path.join(out, 'prophets', `${s.id}-${n + 1}.html`); if (!fs.existsSync(f)) break; n++;
@@ -139,7 +160,7 @@ export function buildFront(d) {
       for (const [, p] of h.matchAll(/<p class="ayah">([\s\S]*?)<\/p>/g)) put(quoted, p);
       put(named, h);
     }
-    return { quoted, named, o: { id: s.id, name: s.name, title: s.title, tagline: s.tagline, order: s.order, parts: n || 1, apps: (s.apps || []).map(a => [a.s, a.a, a.b == null ? a.a : a.b, a.w]) } };
+    return { quoted, named, o: { id: s.id, name: s.name, title: s.title, tagline: s.tagline, order: s.order, parts: n || 1, c: proAt[s.id], apps: (s.apps || []).map(a => [a.s, a.a, a.b == null ? a.a : a.b, a.w]) } };
   });
 
   // ---------- ayah -> library ----------
@@ -211,7 +232,7 @@ export function buildFront(d) {
     surahs, pages, juzStart: JUZ_START, stories: d.stories.map(({ slug, title, name, sub, num, ep, min, audio }) => ({ slug, title, name, sub, num, ep, min, ...(audio ? { audio: 1 } : {}) })),
     core, secs, lataifTypes: d.lataif.types, journeys,
     wonderCats: d.wonders.cats.map(c => ({ id: c.id, name: c.name, short: F.WONDER_SHORT[c.id] || c.short })),
-    wonders: d.wonders.items.map(w => [w.id, w.cat, w.title, w.hook || '']),
+    wonders: d.wonders.items.map(w => [w.id, w.cat, w.title, w.hook || '', w.level || '']), wonderLv: d.wonders.levels || {},
     prophets: pro.map(p => p.o), covers: d.covers, names: Object.fromEntries(SEC.names.items.map(i => [i.id, [i.t, i.h]])), site, peek, gloss: d.gloss, films: d.films, all: inv,
   };
 
@@ -227,6 +248,17 @@ export function buildFront(d) {
   return { shell, files, jsName, cssName, kb: { js: Math.round(Buffer.byteLength(js) / 1024), meta: Math.round(Buffer.byteLength(JSON.stringify(meta)) / 1024), css: Math.round(css.length / 1024) } };
 }
 
+// a section's own words for the codes its entries carry
+function labels(x) {
+  const o = {};
+  if (x.daraja) o.daraja = x.daraja;
+  if (x.gn) o.grade = x.gn;
+  if (x.who && !Array.isArray(x.who) && x.items.some(i => Array.isArray(i.who))) o.who = x.who;
+  if (x.traits) o.trait = x.traits;
+  if (x.tags) o.tag = x.tags;
+  if (x.places) o.place = Object.fromEntries(Object.entries(x.places).map(([k, p]) => [k, p.t]));
+  return Object.keys(o).length ? o : null;
+}
 function lightItem(it, c) {
   const o = {};
   for (const k of ['id', 'g', 't', 'h', 'w', 's', 'a']) if (typeof it[k] === 'string' || Number.isInteger(it[k])) o[k] = it[k];

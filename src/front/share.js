@@ -201,7 +201,7 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
     const box = e.querySelector('.mp-prev');
     if (!imgs.length) { box.innerHTML = '<p class="mp-wait">تعذّر رسم الصورة.</p>'; return; }
     const urls = imgs.map(cv => cv.toDataURL('image/jpeg', .88));
-    box.innerHTML = imgs.length > 1 ? `<div class="mp-strip">${urls.map((u, i) => `<img src="${u}" alt="صورة ${AR(i + 1)} من ${AR(urls.length)}">`).join('')}</div><span class="mp-cnt">${AR(imgs.length)} صور</span>` : `<img src="${urls[0]}" alt="صورة الآية للمشاركة">`;
+    box.innerHTML = imgs.length > 1 ? `<div class="mp-strip">${urls.map((u, i) => `<img src="${u}" alt="صورة ${AR(i + 1)} من ${AR(urls.length)}">`).join('')}</div><span class="mp-cnt">${nn(imgs.length, 'sura')}</span>` : `<img src="${urls[0]}" alt="صورة الآية للمشاركة">`;
     e.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
     e.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.size === size)));
     e.querySelector('.mp-opts').hidden = mode === 'car';

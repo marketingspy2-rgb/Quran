@@ -64,7 +64,7 @@ html[data-theme="dark"][data-tpl="rizma"] [data-ac="ulum"],html[data-theme="dark
 .rz-i .no,.rz-i img{flex:none;width:62px;height:62px;border-radius:17px;object-fit:cover}
 .rz-i .no{display:grid;place-items:center;background:var(--act);color:var(--ac);font-size:23px;font-weight:800}
 .rz-i .tx{flex:1;min-width:0}
-.rz-i b{text-align:justify;display:block;font-size:16.5px;font-weight:700;line-height:1.6}
+.rz-i b{text-align:start;display:block;font-size:16.5px;font-weight:700;line-height:1.6}
 .rz-i small{display:block;font-size:13.5px;font-weight:600;color:var(--ac)}
 .rz-all{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:20px;background:var(--ink);color:var(--bg);font-size:16.5px;font-weight:800;text-decoration:none}
 .rz-l{padding:12px 14px 0}
@@ -111,7 +111,7 @@ html[data-theme="dark"][data-tpl="sawalef"],html[data-theme="dark"] [data-tpl="s
 .sw-r{display:flex;align-items:center;gap:13px;min-height:78px;padding:10px 10px;border-radius:20px;text-decoration:none;color:var(--ink)}
 .sw-r:active{background:var(--surface2)}
 .sw-r .tx{flex:1;min-width:0;align-self:stretch;display:grid;align-content:center;border-bottom:1px solid var(--line);margin-bottom:-10px;padding-bottom:10px}
-.sw-r b{text-align:justify;font-size:17px;font-weight:700;line-height:1.55}
+.sw-r b{text-align:start;font-size:17px;font-weight:700;line-height:1.55}
 .sw-r small{font-size:14px;font-weight:500;color:var(--soft);line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sw-r .sd{flex:none;display:grid;justify-items:center;gap:5px;min-width:30px}
 .sw-r .sd svg.i{width:18px;height:18px}
@@ -191,7 +191,7 @@ html[data-theme="dark"] .box mark,html[data-theme="dark"] .prose mark,html[data-
 .box .t3 td,.box .t3 th{padding:10px 6px;border-top:1px solid var(--acl);text-align:right;text-justify:none;line-height:1.75;vertical-align:top}
 .box .t3 tr:first-child th{border-top:0;color:var(--ac);font-weight:800}
 .box .t3 td:first-child{width:24%;padding-inline-start:0}.box .t3 td+td{padding-inline-start:12px;border-inline-start:1px solid var(--acl)}
-@font-face{font-family:qf;src:url(../fonts/amiri-quran.woff2) format("woff2");font-display:swap}
+@font-face{font-family:qf;src:url(amiri-quran.woff2) format("woff2");font-display:swap}
 .qf{font-family:qf,Vazirmatn;font-weight:400;font-size:1.12em;line-height:2.2}
 .rf2{color:var(--soft)!important;opacity:1}
 

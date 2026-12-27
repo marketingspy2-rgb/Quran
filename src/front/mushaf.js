@@ -419,7 +419,7 @@ function paintLayer(html) {
   t.innerHTML = html;
   const c = t.content, q = s => c.querySelector(s), un = a => a.replaceWith(...a.childNodes);
   const k = q('.k'), bt = q('.bar .t'), sv = q('.sv-b');
-  $('mpLt').textContent = h === 'find' ? 'ابحث في المصحف' : k ? k.textContent : bt ? bt.textContent : '';
+  $('mpLt').textContent = h === 'find' ? 'ابحث في المصحف' : (k ? k.textContent : bt ? bt.textContent : '').replace(/([؟!.])،/g, '$1');
   $('mpLs').innerHTML = '';
   if (sv) { sv.className = 'mp-cb mp-sv sv-b'; $('mpLs').append(sv); }
   c.querySelectorAll('.bar,.k,.go-m,.vs .vr a,p.cond,.find-bar>[data-back],[target="_blank"].it').forEach(e => e.remove());

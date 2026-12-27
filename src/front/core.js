@@ -22,7 +22,7 @@ const RM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // counted nouns in Arabic: one, two, 3–10 take the plural, 11–99 the singular (accusative), and a hundred's own 0–2
 // the singular again («١٠٢ آية», «١٠٣ آيات», «١١٠ آيات»)
 const NOUN = {
-  aya: ['آية واحدة', 'آيتان', 'آيات', 'آية'], daqiqa: ['دقيقة واحدة', 'دقيقتان', 'دقائق', 'دقيقة'],
+  aya: ['آية واحدة', 'آيتان', 'آيات', 'آية'], sura: ['صورة واحدة', 'صورتان', 'صور', 'صورة'], daqiqa: ['دقيقة واحدة', 'دقيقتان', 'دقائق', 'دقيقة'],
   halqa: ['حلقة واحدة', 'حلقتان', 'حلقات', 'حلقة'], qissa: ['قصة واحدة', 'قصتان', 'قصص', 'قصة'],
   yawm: ['يوم واحد', 'يومان', 'أيام', 'يومًا', 'يوم'], madda: ['مادة واحدة', 'مادتان', 'مواد', 'مادة'],
   khatm: ['ختم واحد', 'ختمان', 'أختام', 'ختمًا', 'ختم'], safha: ['صفحة واحدة', 'صفحتان', 'صفحات', 'صفحة'], latifa: ['لطيفة واحدة', 'لطيفتان', 'لطائف', 'لطيفة'],
@@ -57,7 +57,7 @@ const I = {
 const DATA = {};
 // every file is fetched once and kept while the app is open; one that failed is asked for again the next time
 const fetchOnce = (p, how) => DATA[p] || (DATA[p] = fetch(p).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return r[how](); }).catch(e => { delete DATA[p]; throw e; }));
-const getJSON = p => fetchOnce(p, 'json'), getText = p => fetchOnce(p, 'text');
+const getJSON = p => /^front\//.test(p) && !DATA[p] ? (DATA[p] = fetchOnce(p, 'json').then(recopy)) : fetchOnce(p, 'json'), getText = p => fetchOnce(p, 'text');
 // a section's list and its entries. When the control panel has corrected a section's text, the corrected file is
 // extra/<id>.json itself (the Worker names those sections in the page): the list and the entries then come from it.
 const edited = id => (CFG.edited || []).includes(id);
@@ -79,20 +79,28 @@ const secOfRoute = h => { const m = /^(?:sec|e|f|all)-([a-z]+)/.exec(h); return 
 const isOff = h => { const id = secOfRoute(h); return !!id && !IX.sec[id]; };
 const M = META;
 const IX = {};
+// The control panel's corrections reach the texts' own files; this app also keeps copies of some of those texts (titles in
+// META, the lists under front/). The page brings each correction as [as it was, as it is now], and a copy that is that whole text follows.
+const FIX = new Map((CFG.fix || []).filter(x => Array.isArray(x) && x[0] && typeof x[1] === 'string'));
+function recopy(o) {
+  if (FIX.size && o && typeof o === 'object') for (const k of Object.keys(o)) { const v = o[k]; if (typeof v === 'string') { let t = v.trim(), n = 0; while (FIX.has(t) && n++ < 9) t = FIX.get(t); if (n) o[k] = t; } else recopy(v); }
+  return o;
+}
 function indexMeta() {
-  IX.surah = {}; M.surahs.forEach(s => (IX.surah[s.n] = s));
-  IX.page = {}; M.pages.forEach(p => (IX.page[p.pg] = p));
+  recopy(M);
+  IX.surah = Object.create(null); M.surahs.forEach(s => (IX.surah[s.n] = s));
+  IX.page = Object.create(null); M.pages.forEach(p => (IX.page[p.pg] = p));
   // (never all of them: the app needs at least one story to stand on)
   if (HID.size && M.stories.some(s => !HID.has(s.num))) M.stories = M.stories.filter(s => !HID.has(s.num)); else HID.clear();
-  IX.story = {}; IX.storiesOf = {};
+  IX.story = Object.create(null); IX.storiesOf = Object.create(null);
   M.stories.forEach(s => { IX.story[s.slug] = s; (IX.storiesOf[s.num] = IX.storiesOf[s.num] || []).push(s); });
   Object.values(IX.storiesOf).forEach(a => a.sort((x, y) => x.ep - y.ep));
   IX.storyList = M.stories.slice().sort((a, b) => a.num - b.num || a.ep - b.ep);
-  IX.sec = {};
+  IX.sec = Object.create(null);
   M.core.concat(M.secs).forEach(s => { const st = secState(s.id, s.ulum); if (st === 'off') return; if (st === 'soon') s.soon = String(((CFG.sections[s.id] || CFG.sections.ulum).d) || '').slice(0, 60) || true; IX.sec[s.id] = s; });
-  IX.prophet = {}; M.prophets.forEach(p => (IX.prophet[p.id] = p));
-  IX.journey = {}; M.journeys.forEach(j => (IX.journey[j.id] = j));
-  IX.wonder = {}; M.wonders.forEach(w => (IX.wonder[w[0]] = w));
+  IX.prophet = Object.create(null); M.prophets.forEach(p => (IX.prophet[p.id] = p));
+  IX.journey = Object.create(null); M.journeys.forEach(j => (IX.journey[j.id] = j));
+  IX.wonder = Object.create(null); M.wonders.forEach(w => (IX.wonder[w[0]] = w));
   IX.covers = new Set(M.covers);
 }
 const cover = id => IX.covers.has(String(id)) ? `covers/${id}.webp` : null;
@@ -138,14 +146,17 @@ function mapLive(h) {
   if ((m = /^tadabbur\/([a-z0-9-]+)(?:\/([a-z0-9-]+))?$/.exec(h))) return m[1] === 'd' && m[2] ? dayOfYear(+m[2] || 1) : m[1] === 'j' && m[2] ? 'j--' + m[2] : m[1] === 'journal' ? 'daftar' : IX.journey[m[1]] ? (m[2] ? `t--${m[1]}--${m[2]}` : 'j--' + m[1]) : 'sec-tadabbur';
   if ((m = /^jalsa\/(\d+)$/.exec(h))) return dayOfYear(+m[1]);
   if (/^jalsa\//.test(h)) return 'today';
-  if ((m = /^words\/([a-z]+)(?:\/([^/]+))?/.exec(h))) return m[2] ? { r: 'wr--' + m[2], f: 'wf--' + m[2], m: 'wm--' + m[2], s: 'find' }[m[1]] || 'sec-words--all' : 'sec-words--' + ({ f: 'furuq', m: 'maps', all: 'all' }[m[1]] || 'all');
+  if (h === 'prophets/duas') return 'pduas';
+  if ((m = /^jalsa\/s\/(\d+)$/.exec(h)) && IX.surah[m[1]]) return 'rs-' + m[1];
+  if ((m = /^([a-z]+)\/saved$/.exec(h)) && IX.sec[m[1]]) return 'saved';
+  if ((m = /^words\/([a-z]+)(?:\/([^/]+))?/.exec(h))) return m[2] ? { r: 'wr--' + m[2], f: 'wf--' + m[2], m: 'wm--' + m[2], s: 'find--' + m[2] }[m[1]] || 'sec-words--all' : 'sec-words--' + ({ f: 'furuq', m: 'maps', all: 'all' }[m[1]] || 'all');
   if (/^(?:journey|library|home|mushaf)\//.test(h)) return mapLive(h.split('/')[0]);
   // a section's own places: an entry, a scene, its list of every ayah, one of its groups
   if ((m = /^([a-z]+)(?:\/([a-z]+)(?:\/([a-z0-9-]+))?)?$/.exec(h)) && IX.sec[m[1]]) {
     const [, id, k, x] = m;
     if (k === 'e' || k === 'x') return x ? `e-${id}--${x}` : 'sec-' + id;
     if (k === 'f' && x && filmOf(id, x)) return `f-${id}--${x}`;
-    if (k === 'ayat' || k === 'j' || k === 'm') return M.all[id] ? 'all-' + id : 'sec-' + id;
+    if (k === 'ayat' || k === 'j' || k === 'm' || k === 's') return M.all[id] ? 'all-' + id : 'sec-' + id;
     return 'sec-' + id + (x ? '--' + x : '');
   }
   if ((m = /-p(\d{1,3})$/.exec(h)) && IX.page[+m[1]]) return expAt(+m[1]);
@@ -358,14 +369,15 @@ function wirePrefs(root, again) {
   root.querySelectorAll('[data-size]').forEach(b => (b.onclick = () => { LS.set('p2-size', b.dataset.size); applyPrefs(); again(); }));
   root.querySelectorAll('[data-theme]').forEach(b => (b.onclick = () => { LS.set('p2-theme', b.dataset.theme); applyPrefs(); again(); }));
 }
-function settingsSheet() {
+function settingsSheet(from) {
   const sz = LS.get('p2-size') || 'm', th = LS.get('p2-theme') || 'auto';
-  const s = openSheet(`<div class="sh-h"><h2>القراءة</h2><button class="ib" type="button" data-x aria-label="إغلاق">${I.x}</button></div>
+  const s = openSheet(`<div class="sh-h">${from ? `<button class="ib" type="button" data-idx aria-label="رجوع إلى الفهرس">${I.back}</button>` : ''}<h2>القراءة</h2><button class="ib" type="button" data-x aria-label="إغلاق">${I.x}</button></div>
     <div class="sh-b"><div class="set"><span>حجم الخط</span>${segs('size', SIZES, sz, 'حجم الخط')}</div>
     <div class="set"><span>المظهر</span>${segs('theme', THEMES, th, 'المظهر')}</div>
     <p class="set-x">«وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ»</p></div>`, { label: 'إعدادات القراءة' });
   s.querySelector('[data-x]').onclick = () => closeSheet();
-  wirePrefs(s, settingsSheet);
+  if (from) s.querySelector('[data-idx]').onclick = () => MUSHAF.indexSheet();
+  wirePrefs(s, () => settingsSheet(from));
 }
 
 // ---------- toast ----------
@@ -407,7 +419,7 @@ addEventListener('click', e => { if (performance.now() - doorAt < 700 && e.targe
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-back]');
   if (b) { e.preventDefault(); back(b.dataset.back); return; }
-  if (e.target.closest('[data-aa]')) { e.preventDefault(); settingsSheet(); return; }
+  if (e.target.closest('[data-aa]')) { e.preventDefault(); settingsSheet(sheetOn); return; }
   const sv = e.target.closest('[data-save-e]');
   if (sv) { e.preventDefault(); toggleSaveE(sv); return; }
   if (e.target.closest('[data-retry]')) { e.preventDefault(); if (typeof MUSHAF !== 'undefined' && e.target.closest('#mpage')) MUSHAF.retry(); else { NAV++; curH = null; route(); } return; }
@@ -445,9 +457,11 @@ addEventListener('popstate', () => {
 });
 
 // ---------- what this device kept from the app before this one: taken over once, the first time this one opens ----------
+const arr = v => Array.isArray(v) ? v.filter(x => x != null) : [];
 function takeOver() {
-  if (LS.get('p2-took')) return;
-  LS.set('p2-took', '1');
+  const saved = () => takeSaved(old).then(() => LS.del('p2-took-e'), () => {});
+  if (LS.get('p2-took')) { if (LS.get('p2-took-e')) saved(); return; }
+  LS.set('p2-took', '1'); LS.set('p2-took-e', '1'); // (saved entries wait for their sections' lists: tried again until they come)
   const old = k => { const v = jget(k, null); return v && typeof v === 'object' ? v : {}; };
   if (!LS.get('p2-mpage') && +LS.get('qisas-mpage')) LS.set('p2-mpage', LS.get('qisas-mpage'));
   if (!LS.get('p2-marks') && LS.get('qisas-marks')) LS.set('p2-marks', LS.get('qisas-marks'));
@@ -457,13 +471,13 @@ function takeOver() {
   if (!LS.get('p2-seen') && v2.p) { const l = Object.keys(v2.p).filter(s => IX.story[s] && v2.p[s] && v2.p[s].done).slice(-60).map(s => ({ h: 's-' + s, t: IX.story[s].title, k: 'قصص السور' })); if (l.length) jset('p2-seen', l); }
   if (!LS.get('p2-next') && IX.story[v2.last]) jset('p2-next', { h: 's-' + v2.last, t: IX.story[v2.last].title });
   takeNotes(old);
-  takeSaved(old).catch(() => LS.del('p2-took-e'));
+  saved();
 }
 // everything written in دفتر تدبّري, in the daily tadabbur and under the tadabbur questions
 function takeNotes(old) {
   if (LS.get('p2-notes')) return;
   const L = [], when = x => { const t = Date.parse(x); return isNaN(t) ? Date.now() : t; }, put = (t, at, o) => { t = String(t || '').trim(); if (t && !L.some(n => n.t === t)) L.push({ id: 'o' + L.length, t, at, ...o }); };
-  for (const n of old('qisas-rihla-v1').notes || []) { const h = mapLive(String(n.href || '').replace(/^#/, '')); put(n.t, +n.at || when(n.at), { ...(h && isRoute(h) ? { h } : {}), ...(n.title ? { w: n.title } : {}) }); }
+  for (const n of arr(old('qisas-rihla-v1').notes)) { const h = mapLive(String(n.href || '').replace(/^#/, '')); put(n.t, +n.at || when(n.at), { ...(h && isRoute(h) ? { h } : {}), ...(n.title ? { w: n.title } : {}) }); }
   const td = old('qisas-tadabbur-v1').notes || {};
   for (const d of Object.keys(td)) { const h = dayOfYear(+d || 1), m = /^t--([a-z0-9-]+)--(\d+)$/.exec(h); put(td[d] && td[d].t, when(td[d] && (td[d].up || td[d].at)), m ? { h, w: IX.journey[m[1]].days[m[2] - 1][0] } : {}); }
   const tq = old('qisas-extra-v1').tq || {};
@@ -472,20 +486,21 @@ function takeNotes(old) {
 }
 // saved entries, lata'if and wonders were kept by number alone: their titles come from the sections' lists
 async function takeSaved(old) {
-  const l = savedE(), add = (h, t, k) => { if (t && !l.some(x => x.h === h)) l.push({ h, t, k, at: Date.now() }); };
-  const ex = {}; for (const x of old('qisas-extra-v1').saved || []) { const [s, id] = String(x).split('/'); if (id && IX.sec[s]) (ex[s] = ex[s] || []).push(id); }
-  const la = old('qisas-lataif-v1').saved || [], wo = Object.keys(old('qisas-wonders-v1').saved || {});
+  const l = [], add = (h, t, k) => { if (t && !l.some(x => x.h === h)) l.push({ h, t, k, at: Date.now() }); };
+  const ex = {}; for (const x of arr(old('qisas-extra-v1').saved)) { const [s, id] = String(x).split('/'); if (id && IX.sec[s]) (ex[s] = ex[s] || []).push(id); }
+  const la = arr(old('qisas-lataif-v1').saved), wo = Object.keys(old('qisas-wonders-v1').saved || {});
   for (const id of wo) if (IX.wonder[id]) add('w--' + id, IX.wonder[id][2], secTitle('wonders'));
-  for (const k of old('qisas-words-v1').fav || []) add('wr--' + k, k, secTitle('words'));
+  for (const k of arr(old('qisas-words-v1').fav)) add('wr--' + k, k, secTitle('words'));
   if (la.length) for (const r of await getJSON('lataif/index.json')) if (la.includes(r[0])) add('l--' + r[0], r[5], secTitle('lataif'));
   for (const s of Object.keys(ex)) for (const i of (await secList(s)).items) if (ex[s].includes(String(i.id))) add(`e-${s}--${i.id}`, titleOf(i), secTitle(s));
-  if (l.length) jset(EKEY, l);
+  const now = savedE(), more = l.filter(x => !now.some(y => y.h === x.h)); // (saved here meanwhile: kept, and first)
+  if (more.length) jset(EKEY, now.concat(more));
 }
 
 async function boot() {
   indexMeta(); arrangeShelves();
   const known = LS.get('p2-mpage') || LS.get('qisas-v2') || LS.get('qisas-mpage'), entry = deco(location.hash.slice(1));
-  takeOver();
+  try { takeOver(); } catch (e) { console.error(e); } // whatever an older visit left, the app opens
   applyPrefs(); applyTpl();
   MUSHAF.init();
   addEventListener('hashchange', route);

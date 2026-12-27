@@ -94,8 +94,8 @@
 .mt-cap .ayah{font-size:21px;font-weight:800}
 .mt-cap small{display:block;font-size:12.5px;font-weight:400;opacity:.8;margin-top:4px}
 .mt-mute{position:absolute;top:22px;left:12px;z-index:4;width:36px;height:36px;border-radius:50%;border:0;background:rgba(0,0,0,.28);display:grid;place-items:center;cursor:pointer}
-.mt-mute svg{width:18px;height:18px;fill:#fff;stroke:#fff;stroke-width:1.6}
-.mt-mute .w{fill:none}
+.mt-stage .mt-mute svg,.mt-stage .mt-mute svg path{width:18px;height:18px;fill:#fff;stroke:#fff;stroke-width:1.6}
+.mt-stage .mt-mute svg .w{fill:none}
 .mt-mute[aria-pressed="true"] .w{opacity:0}
 .mt-mute[aria-pressed="true"] svg{opacity:.6}
 .mt-pause{position:absolute;inset:0;display:grid;place-items:center;z-index:3;opacity:0;pointer-events:none;transition:opacity .3s}
@@ -108,7 +108,7 @@
 .mt-start p{margin:0;font-size:13px;opacity:.85}
 .mt-end{position:absolute;inset:0;z-index:5;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;color:#fff;background:rgba(10,12,22,.55)}
 .mt-stage.over .mt-end{display:flex}
-.mt-end .v{margin:0;font-size:19px;line-height:1.9;font-weight:700}
+.mt-stage .mt-end .v{color:#fff;background:none;box-shadow:none;margin:0;font-size:19px;line-height:1.9;font-weight:700}
 .mt-end .r{margin:0;font-size:12.5px;opacity:.8}
 .mt-end button{border:0;border-radius:40px;padding:10px 20px;font:inherit;font-weight:700;background:rgba(255,255,255,.92);color:#1d2230;cursor:pointer}
 /* the parts a film draws */

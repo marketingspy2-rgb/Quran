@@ -7,7 +7,7 @@
 html[data-theme="dark"] .share-b{color:#E9DCC2}
 #mpLy .share-b{background:#F3EBDA;color:#5E4B30}
 .share-b svg.i{width:20px;height:20px}
-.g[data-g]{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,currentColor 55%,transparent);text-decoration-thickness:2px;text-underline-offset:.42em;border-radius:4px}
+.g[data-g],.g[data-n]{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,currentColor 55%,transparent);text-decoration-thickness:2px;text-underline-offset:.42em;border-radius:4px}
 .gl{position:fixed;z-index:180;width:min(330px,calc(100vw - 24px));padding:16px 18px;border-radius:18px;background:#FEFCF5;color:#2E271E;box-shadow:0 0 0 1.5px rgba(169,140,95,.6),0 20px 44px -18px rgba(60,40,10,.6);font-size:16px;line-height:1.9;outline:none}
 .gl b{display:block;color:#1E7A55;font-size:19px;font-weight:700}
 .gl p{margin:4px 0 0;text-align:justify}.gl .q{margin-top:8px;padding-top:8px;border-top:1px solid rgba(169,140,95,.35);font-size:14px;color:#665847}
