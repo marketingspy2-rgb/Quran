@@ -52,7 +52,7 @@
 /* the clean mushaf page (#m546), as the printed Madinah mushaf: cream paper, juz and surah in the top corners, 15 lines
    edge to edge in the King Fahd Complex page fonts, gold ayah numbers, the surah title in the Complex's own frame and
    calligraphy (QCF2BSML), the page number in a cartouche. Holding an ayah opens its explanation in a large cream window. */
-#mpage{position:fixed;inset:0;z-index:60;--paper:#FFFFFF;--qink:#0A0806;--label:#7A6342;--gold:#8A6A36;--goldbg:#F3EBDA;--brown:#5E4B30;--band:rgba(120,228,170,.42);--band2:rgba(120,228,170,.2);
+#mpage{position:fixed;inset:0;z-index:60;--paper:#FCF9F1;--qink:#1C1814;--label:#93795A;--gold:#9C7E4E;--goldbg:#F3EBDA;--brown:#5E4B30;--band:rgba(120,228,170,.42);--band2:rgba(120,228,170,.2);
   background:var(--paper);color:var(--qink);overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 #mpage button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #mpage svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -62,7 +62,7 @@
 .mp-ftr{display:flex;align-items:center;flex:none;height:calc(env(safe-area-inset-bottom) + 44px);padding:0 4.5% env(safe-area-inset-bottom)}
 .mp-wait{color:var(--label);font-size:16px;text-align:center;padding:24px;line-height:1.9}
 .mp-wait a{color:inherit}
-.mp-pg{position:relative}
+.mp-pg{position:relative;will-change:transform}.mp-pg.drag{transition:none}.mp-pg.snap{transition:transform .22s cubic-bezier(.2,.8,.2,1),opacity .22s}
 .mp-pg.turn-l{animation:mp-tl .3s cubic-bezier(.2,.8,.2,1)}.mp-pg.turn-r{animation:mp-tr .3s cubic-bezier(.2,.8,.2,1)}
 @keyframes mp-tl{from{transform:translateX(-30%);opacity:0}}@keyframes mp-tr{from{transform:translateX(30%);opacity:0}}
 .mp-ln{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;white-space:nowrap;height:var(--lh);line-height:1;font-size:var(--fs);font-weight:400;-webkit-text-stroke:calc(var(--fs) * var(--mp-wt,.025)) currentColor}
@@ -74,8 +74,8 @@
 @font-face{font-family:qbs;src:url(mushaf/bsml.woff2) format("woff2");font-display:block}
 @font-face{font-family:qsn;src:url(mushaf/names.woff2) format("woff2");font-display:block}
 .mp-h{position:relative;height:var(--lh);display:flex;align-items:center;justify-content:center;--bw:calc(var(--pw) / 8)}
-.mp-h i{position:absolute;left:.6%;right:.6%;top:50%;height:calc(var(--bw) * .86);transform:translateY(-50%);background:#E6D3A8;border-radius:2px}
-.mp-h i::after{content:"";position:absolute;left:25.5%;right:25.5%;top:12%;bottom:12%;background:#FFFDF6;border-radius:40% / 100%}
+.mp-h i{position:absolute;left:.6%;right:.6%;top:calc(50% + var(--bw) * .02);height:calc(var(--bw) * .92);transform:translateY(-50%);background:#EADCBD;border-radius:2px}
+.mp-h i::after{content:"";position:absolute;left:25.5%;right:25.5%;top:12%;bottom:12%;background:#FDF9F0;border-radius:40% / 100%}
 .mp-fr{position:relative;font:var(--bw)/1 qbs;color:var(--gold);white-space:nowrap}
 .mp-h b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 calc(var(--bw) * .6)/1 qsn;color:#2E2418;-webkit-text-stroke:calc(var(--bw) * .006) currentColor;white-space:nowrap}
 .mp-cart{position:relative;display:flex;align-items:center;height:38px}
@@ -83,7 +83,7 @@
 .mp-cart span{position:relative;display:flex;gap:18px;white-space:nowrap;width:100%;justify-content:center;font-size:16px;font-weight:600;color:#3B3226;padding:0 26px}
 .mp-cart i{font-style:normal}
 /* the bars a tap shows */
-.mp-bar{position:absolute;z-index:8;left:12px;right:12px;display:flex;align-items:center;gap:6px;padding:6px;border-radius:22px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px -14px rgba(60,40,10,.45),0 0 0 1px rgba(169,140,95,.18);transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s .3s;opacity:0;visibility:hidden}
+.mp-bar{position:absolute;z-index:8;left:12px;right:12px;display:flex;align-items:center;gap:6px;padding:6px;border-radius:22px;background:rgba(252,249,241,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 10px 30px -14px rgba(60,40,10,.45),0 0 0 1px rgba(169,140,95,.18);transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .25s,visibility 0s .3s;opacity:0;visibility:hidden}
 .mp-bar.t{top:calc(env(safe-area-inset-top) + 8px);transform:translateY(-14px)}
 .mp-bar.b{bottom:calc(env(safe-area-inset-bottom) + 14px);transform:translateY(14px)}
 #mpage.chrome .mp-bar{opacity:1;visibility:visible;transform:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .25s}
