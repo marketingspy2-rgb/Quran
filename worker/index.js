@@ -132,7 +132,7 @@ function publicSite(s) {
 const withEdits = (pub, edits) => {
   const edited = Object.keys(edits).map(k => (/^extra\/([a-z]+)\.json$/.exec(k) || [])[1]).filter(Boolean).sort();
   // Titles and short texts the first page keeps copies of (front/, its own script): each file's corrections as [as it was, as it is].
-  const fix = Object.fromEntries(Object.entries(edits).filter(([k]) => /^(extra|prophets|tadabbur|lataif)\//.test(k)).map(([k, l]) => [k, l.filter(e => e.was && e.now && e.was !== e.now && e.was.length < 400).map(e => [e.was, e.now])]).filter(([, l]) => l.length));
+  const fix = Object.fromEntries(Object.entries(edits).filter(([k]) => /^(extra|prophets|tadabbur|lataif|words)\/|^wonders\.json$/.test(k)).map(([k, l]) => [k, (Array.isArray(l) ? l : []).filter(e => e && typeof e.was === 'string' && typeof e.now === 'string' && e.was && e.now && e.was !== e.now && e.was.length < 400 && e.now.length < 400).map(e => [e.was, e.now])]).filter(([, l]) => l.length));
   return edited.length || Object.keys(fix).length ? { ...pub, ...(edited.length ? { edited } : {}), ...(Object.keys(fix).length ? { fix } : {}) } : pub;
 };
 // A short fingerprint of what the page will carry (it changes when a scheduled opening passes, not only on saves).

@@ -200,7 +200,10 @@ const PARTS = {
     await p.goto(base + 's/quraysh'); await wait(p, 900); assert.ok(!(await p.$('#view .prose')), 'a hidden surah has no story: ' + p.url() + (await text(p)).slice(0, 80));
     // on again, and a corrected text: the entry is read from the corrected file, and a corrected title reaches the lists
     const W = JSON.parse(require('fs').readFileSync(path.join(dir, 'prophets/index.json'), 'utf8')).duas[0].note.slice(0, 60); // (a change with the words around it)
-    await server.kv.put('text-edits', JSON.stringify({ files: { 'extra/mathal.json': [{ from: 'حصن من خيوط', to: 'حصن من خيوط واهية', n: 0 }], 'prophets/index.json': [{ from: 'x', to: 'y', n: 0, was: 'يوسف', now: 'يوسف عليه السلام' }, { from: 'x', to: 'y', n: 0, was: W, now: W.replace('شوف', 'انظر') }] } }));
+    const LT = JSON.parse(require('fs').readFileSync(path.join(dir, 'lataif/index.json'), 'utf8'))[0][5];
+    await server.kv.put('text-edits', JSON.stringify({ files: { 'extra/mathal.json': [{ from: 'حصن من خيوط', to: 'حصن من خيوط واهية', n: 0 }], 'prophets/index.json': [{ from: 'x', to: 'y', n: 0, was: 'يوسف', now: 'يوسف عليه السلام' }, { from: 'x', to: 'y', n: 0, was: W, now: W.replace('شوف', 'انظر') }],
+      'wonders.json': [{ from: 'x', to: 'y', n: 0, was: 'المطر والغيث', now: 'المطر والغيث معًا' }], 'words/content.json': [{ from: 'x', to: 'y', n: 0, was: 'المغفرة', now: 'المغفرة والستر' }],
+      'lataif/s/1.json': [{ from: 'x', to: 'y', n: 0, was: LT, now: 'عنوان لطيفة مصحح' }], 'extra/manahij.json': [{ from: 'x', to: 'y', n: 0, was: 'نص لا وجود له', now: 'نص' }] } }));
     await server.kv.put('notes', JSON.stringify({ v: 1, notes: [{ id: 'n1', slug: 'quraysh', quote: 'قريش', text: 'شرح أضافه المحرر', prefix: '', suffix: '', src: '' }] }));
     await set({ v: 3 });
     const q = await visit({ 'p2-tpl': 'rizma' });
@@ -210,6 +213,8 @@ const PARTS = {
     await q.goto(base + '#sec-prophets'); await until(q, () => /يوسف عليه السلام/.test(document.querySelector('#view').innerText), null, 'a corrected name shows in its section');
     assert.strictEqual(await q.evaluate(() => IX.surah[12].name), 'يوسف', 'and nowhere else');
     await q.goto(base + '#pduas'); await until(q, () => /انظر كيف بدوا/.test(document.querySelector('#view').innerText), null, 'a corrected sentence shows in its copy');
+    for (const [h, t] of [['sec-wonders', 'المطر والغيث معًا'], ['w--matar-ghayth', 'المطر والغيث معًا'], ['sec-words', 'المغفرة والستر'], ['sec-lataif', 'عنوان لطيفة مصحح']]) { await q.goto(base + '#' + h); await until(q, s => document.querySelector('#view').textContent.includes(s), t, h + ' shows its corrected title'); }
+    await q.goto(base + '#e-manahij--lens-1-5'); await until(q, () => /كيف شرح المفسرون/.test(document.querySelector('#view').innerText), null, 'an entry only the build makes opens in a corrected section');
     await q.goto(base + '#s-quraysh'); await q.waitForSelector('.prose .g.n'); await q.click('.prose .g.n'); await until(q, () => /شرح أضافه المحرر/.test(document.querySelector('#gl').textContent), null, 'an explanation the editor added opens');
   },
 

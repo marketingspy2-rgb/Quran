@@ -114,7 +114,7 @@ async function viewAll(id, g) {
   const line = (l, t) => t ? `<p><b>${l}</b> ${inline(t)}</p>` : '';
   const one = v => {
     const q = Array.isArray(v.t) ? v.t.join(' ') : v.t || '', e = v.e && E[v.e], to = e ? `e-${id}--${v.e}` : v.x && IX.sec[v.x] ? `e-${v.x}--${v.xid}` : '';
-    const tag = [G[gOf(v)], v.tg || v.tag, id === 'insan' ? ((d.lb || {}).trait || {})[v.tr] : '', id === 'insan' ? ((d.lb || {}).kind || {})[v.k] : '', v.r === 'B' && id === 'mathal' ? 'قول بعض المفسرين' : ''].filter(Boolean).join('، ');
+    const tag = [G[gOf(v)], v.tg || v.tag, id === 'insan' ? ((d.lb || {}).trait || {})[v.tr] : '', id === 'insan' ? ((d.lb || {}).kind || {})[v.k] : '', v.r === 'B' && id === 'mathal' ? 'قول بعض المفسرين' : ''].filter((x, i, a) => x && a.indexOf(x) === i).join('، ');
     return `<section class="al"><small class="al-t">${esc(tag)}</small>${q ? verseBlock(v.s, v.a, q) : `<p class="al-w">«${esc(v.w)}» <a href="${ayahHref(v.s, v.a)}">${refText(v.s, v.a)}</a></p>`}
       ${id === 'mathal' ? line('لمن ضُرب:', v.l) + line('الصورة:', v.p) + line('المعنى:', v.m) : id === 'wuud' ? line('الموعود:', v.w) + line('الشرط:', v.sh) + line('الوعد:', v.wd) : ''}
       ${typeof v.d === 'string' ? `<p>${inline(v.d)}</p>` : v.d && v.d.q ? `<p>«${esc(v.d.q)}» <small class="rf2">${esc(v.d.n)}</small></p>` : ''}${v.src && v.src.q ? `<p>«${esc(v.src.q)}» <small class="rf2">${esc(v.src.n)}</small></p>` : ''}

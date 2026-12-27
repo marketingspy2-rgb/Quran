@@ -202,6 +202,12 @@ test('classic.html, shown in a frame inside the app: its settings, only this sit
   const r = await get(e, '/classic.html'), html = await r.text();
   assert.match(html, /var SITE_CFG=\{"v":5/); assert.match(html, /"edited":\["mathal"\]/);
   assert.match(html, /"fix":\{"extra\/mathal\.json":\[\["عنوان a","عنوان b"\]\]\}/, 'a corrected title reaches the copies the app keeps of it');
+  for (const bad of [[null], { a: 1 }, 'x', [{ was: 1, now: 'b' }], [{ was: 'a', now: 'b'.repeat(400) }]]) {
+    const e2 = await app({ v: 5 });
+    await put(e2, 'classic.html', '<html><head><!--page--><script>var SITE_CFG=null;var BOOT=null;</script><!--/page--></head><body>C</body></html>');
+    await e2.APP.put('text-edits', JSON.stringify({ files: { 'prophets/index.json': bad } }));
+    const b = await get(e2, '/classic.html'); assert.strictEqual(b.status, 200, 'a broken record never takes the page down'); assert.ok(!/"fix"/.test(await b.text()));
+  }
   assert.match(html, /var BOOT=null;/, 'no first story is put into a page that opens on none');
   assert.strictEqual(r.headers.get('X-Frame-Options'), 'SAMEORIGIN'); assert.match(r.headers.get('Content-Security-Policy'), /frame-ancestors 'self'/);
   assert.match(r.headers.get('Cache-Control'), /no-cache/);

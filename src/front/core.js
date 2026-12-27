@@ -57,14 +57,18 @@ const I = {
 const DATA = {};
 // every file is fetched once and kept while the app is open; one that failed is asked for again the next time
 const fetchOnce = (p, how) => DATA[p] || (DATA[p] = fetch(p).then(r => { if (!r.ok) throw new Error(p + ' ' + r.status); return r[how](); }).catch(e => { delete DATA[p]; throw e; }));
-const getJSON = p => /^front\//.test(p) && !DATA[p] ? (DATA[p] = fetchOnce(p, 'json').then(d => recopy(p, d))) : fetchOnce(p, 'json'), getText = p => fetchOnce(p, 'text');
+const COPIES = /^front\/|^lataif\/|^words\/(index|content)\./; // files that repeat a text of another file
+const getJSON = p => COPIES.test(p) && !DATA[p] ? (DATA[p] = fetchOnce(p, 'json').then(d => recopy(p, d))) : fetchOnce(p, 'json'), getText = p => fetchOnce(p, 'text');
 // a section's list and its entries. When the control panel has corrected a section's text, the corrected file is
 // extra/<id>.json itself (the Worker names those sections in the page): the list and the entries then come from it.
 const edited = id => (CFG.edited || []).includes(id);
 const secFull = id => getJSON(`extra/${id}.json`);
 const secList = id => !edited(id) ? getJSON(`front/sec/${id}.json`)
   : Promise.all([getJSON(`front/sec/${id}.json`), secFull(id)]).then(([d, x]) => { const by = new Map(x.items.map(i => [String(i.id), i])); return { ...d, items: d.items.map(i => { const n = by.get(String(i.id)) || {}, o = { ...i }; for (const k of ['t', 'h', 'w']) if (typeof n[k] === 'string') o[k] = n[k]; return o; }) }; });
-const secItem = (id, li) => (edited(id) ? secFull(id).then(x => x.items) : getJSON(`front/sec/${id}/${li.c}.json`)).then(L => L.find(x => String(x.id) === String(li.id)));
+const secItem = (id, li) => {
+  const one = L => L.find(x => String(x.id) === String(li.id)), own = () => getJSON(`front/sec/${id}/${li.c}.json`).then(one);
+  return edited(id) ? secFull(id).then(x => one(x.items) || own()) : own(); // (some entries are made by the build alone)
+};
 
 // ---------- the control panel's settings (var SITE_CFG, put into the page by the Worker) ----------
 // a section switched off is not in the app at all; one marked «قريبًا» keeps its card and opens on that word alone;
@@ -83,17 +87,19 @@ const IX = {};
 // META, the lists under front/). The page brings each file's corrections as [as it was, as it is now], each a whole short
 // text or a change with the words around it, and only the copies made from that file follow.
 const FIX = Object.entries(CFG.fix && typeof CFG.fix === 'object' ? CFG.fix : {}).map(([f, L]) => {
-  const m = /^(prophets|tadabbur|lataif|extra)\/([a-z-]+)/.exec(f); if (!m || !Array.isArray(L)) return null;
-  return { id: m[1] === 'extra' ? m[2] : m[1], file: m[2], L: L.filter(x => Array.isArray(x) && x[0] && typeof x[1] === 'string') };
+  const m = /^(prophets|tadabbur|lataif|words|extra)\/([a-z-]+)|^(wonders)\.json$/.exec(f); if (!m || !Array.isArray(L)) return null;
+  return { id: m[3] || (m[1] === 'extra' ? m[2] : m[1]), file: m[2], L: L.filter(x => Array.isArray(x) && x[0] && typeof x[1] === 'string') };
 }).filter(Boolean);
 const fixT = (L, t) => { for (const [a, b] of L) if (t.trim() === a) t = b; else if (a.length > 23 && t.includes(a)) t = t.replace(a, () => b); return t; };
 function fixIn(L, o) { if (o && typeof o === 'object') for (const k of Object.keys(o)) if (typeof o[k] === 'string') o[k] = fixT(L, o[k]); else fixIn(L, o[k]); }
 function recopy(p, d) {
   for (const { id, file, L } of FIX) {
-    if (p === 'META') { if (id === 'prophets') fixIn(L, d.prophets); else if (id === 'tadabbur') fixIn(L, d.journeys.filter(j => j.id === file)); else { fixIn(L, d.peek[id]); if (id === 'names') fixIn(L, d.names); } }
+    if (p === 'META') { if (id === 'prophets') fixIn(L, d.prophets); else if (id === 'wonders') { fixIn(L, d.wonders); fixIn(L, d.wonderCats); } else if (id === 'tadabbur') fixIn(L, d.journeys.filter(j => j.id === file)); else { fixIn(L, d.peek[id]); if (id === 'names') fixIn(L, d.names); } }
     else if (/^front\/pro\//.test(p)) { if (id === 'prophets') fixIn(L, d); }
     else if (p === 'front/days.json') { if (id === 'tadabbur') fixIn(L, d.filter(r => r[0] === file)); }
     else if (p === 'front/search.json') { const at = id === 'prophets' ? '#p/' : '#' + id + '/'; fixIn(L, d.filter(r => String(r[2]).startsWith(at))); }
+    else if (/^(lataif|words)\//.test(p)) { if (p.startsWith(id + '/')) fixIn(L, d); }
+    else if (/^front\/sec\//.test(p)) { if (p === `front/sec/${id}.json` || p.startsWith(`front/sec/${id}/`)) fixIn(L, d); }
     else if (/^front\/rel\//.test(p)) for (const rows of Object.values(d)) fixIn(L, rows.filter(r => r[4] === id));
   }
   return d;
