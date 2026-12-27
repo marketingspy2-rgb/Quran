@@ -20,12 +20,11 @@ const notes = () => (st.tq ||= {}); // step id -> what the reader wrote before r
 const words = t => esc(t).split(' ').map((w, i) => `<span style="--w:${i}">${w}</span>`).join(' ');
 
 function tile(s, d, k, i) {
-  const g = d.group[k], list = steps(d, k), r = list.filter(e => isRead(s, e.id)).length, done = r === list.length;
-  return `<a class="tq-tile${done ? ' done' : ''}" href="#${s}/q/${k}" style="${hue(g.h)};--i:${i}">
+  const g = d.group[k], list = steps(d, k);
+  return `<a class="tq-tile" href="#${s}/q/${k}" style="${hue(g.h)};--i:${i}">
     <span class="tq-tile-q" aria-hidden="true">؟</span>
-    <span class="tq-dots" aria-hidden="true">${list.map(e => `<i class="${isRead(s, e.id) ? 'on' : ''}"></i>`).join('')}</span>
     <b>${esc(g.t)}</b><small>${esc(g.line)}</small>
-    <span class="tq-tile-n">${r ? (done ? 'خلّصته' : `قرأت ${AR(r)} من ${AR(list.length)}`) : `${AR(list.length)} خطوات`}${d.jn && d.jn[k] ? `<em>${ic.list}قائمة ${AR(d.jn[k])} آية</em>` : ''}</span></a>`;
+    <span class="tq-tile-n">${AR(list.length)} خطوات${d.jn && d.jn[k] ? `<em>${ic.list}قائمة ${AR(d.jn[k])} آية</em>` : ''}</span></a>`;
 }
 
 UI.asila = {
@@ -33,8 +32,7 @@ UI.asila = {
     const keys = d.shelves.flatMap(x => x[2]);
     const day = keys[Math.floor(Date.now() / 864e5) % keys.length], g = d.group[day];
     let i = 0;
-    const read = d.items.filter(e => isRead(s, e.id)).length;
-    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)} خطوة` : `${AR(keys.length)} سؤال، ${AR(d.items.length)} خطوة`}</span>`)}
+    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${AR(keys.length)} سؤال، ${AR(d.items.length)} خطوة</span>`)}
       <p class="x-sub tq-intro">بعض الأسئلة ما ينفع لها جواب بسطر. هنا ناخذ سؤال كبير، ونجمع له الآيات من سور كثيرة، ونمشي فيه خطوة خطوة لين يطلع الجواب من القرآن نفسه. وكل خطوة تبدأ بسؤال لك: فكّر فيه شوي قبل ما تقرأ.</p>
       <a class="tq-day" href="#${s}/q/${day}" style="${hue(g.h)}"><span class="tq-day-qs" aria-hidden="true"><i>؟</i><i>؟</i><i>؟</i></span>
         <small>${ic.q}سؤال اليوم</small><b>${esc(g.t)}</b><span>${esc(g.line)}</span></a>
@@ -51,7 +49,7 @@ UI.asila = {
     const list = steps(d, e.g);
     UI.asila.wasRead = isRead(s, e.id);
     return `<a class="tq-ask" href="#${s}/q/${e.g}">${ic.q}<span>${esc(d.group[e.g].t)}</span></a>
-      <div class="md-where"><span>الخطوة ${AR(e.st)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : isRead(s, x.id) ? 'on' : ''}"></a>`).join('')}</span></div>`;
+      <div class="md-where"><span>الخطوة ${AR(e.st)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : ''}"></a>`).join('')}</span></div>`;
   },
   mid(s, d, e) {
     const mine = notes()[e.id] || '';

@@ -1,6 +1,6 @@
 // «علوم القرآن»: the #ulum hub and the fifteen sciences' own homes and pieces, added to the second-wave engine
 // (src/extra.js) through EXTRA.UI. Each piece is small and optional: an entry without its field falls back to the
-// plain engine. Motion is gentle and stops under prefers-reduced-motion. What the reader ticks stays on this device.
+// plain engine. Motion is gentle and stops under prefers-reduced-motion.
 (() => {
 'use strict';
 const { UI, kit: K } = EXTRA;
@@ -9,26 +9,23 @@ const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const strip = t => String(t).replace(/[ً-ْٰۡ-ۭـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
 const where = (d, v) => `سورة ${d.names[v.s - 1]} · ${ayahLabel(v.a)}`;
 const fig = (d, v, cls = '', body) => `<figure class="x-verse ${cls}"><blockquote>${body || esc(v.q)}</blockquote><figcaption>${where(d, v)}</figcaption></figure>`;
-const readOf = id => Object.keys(st.read).filter(k => k.startsWith(id + '/')).length;
 const ic = {
   eye: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg>',
   link: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/></svg>',
   step: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h5v-5h5V9h6"/></svg>',
-  check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  list: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.8" cy="6.5" r="1.2"/><circle cx="4.8" cy="12" r="1.2"/><circle cx="4.8" cy="17.5" r="1.2"/></svg>',
   pen: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.5-1 10-10a2.1 2.1 0 00-3-3l-10 10z"/></svg>',
   play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>',
 };
 
-// ---------- the #ulum hub: four shelves of tiles, each with how much you read ----------
+// ---------- the #ulum hub: four shelves of tiles ----------
 UI.ulum = {
   home(s) {
     const H = SEC.ulum, by = Object.fromEntries(HUB.map(x => [x.id, x]));
     let i = 0;
-    const tile = x => { const r = readOf(x.id), pct = x.n ? Math.round(r / x.n * 100) : 0;
-      return `<a class="u-tile" href="#${x.id}" style="${hue(x.hue)};--i:${i++}"><span class="u-tile-art">${artSVG(x.art, 'sec-' + x.id)}</span>
+    const tile = x => `<a class="u-tile" href="#${x.id}" style="${hue(x.hue)};--i:${i++}"><span class="u-tile-art">${artSVG(x.art, 'sec-' + x.id)}</span>
         <span class="u-tile-in"><b>${esc(x.t)}</b><small>${esc(x.s)}</small>
-        <span class="u-tile-bar" aria-label="${r ? `قرأت ${AR(r)} من ${AR(x.n)}` : `${AR(x.n)} ${x.unit || 'موضوع'}`}"><i style="width:${pct}%"></i></span>
-        <span class="u-tile-n">${r ? `قرأت ${AR(r)} من ${AR(x.n)}` : `${AR(x.n)} ${x.unit || 'موضوع'}`}</span></span></a>`; };
+        <span class="u-tile-n">${AR(x.n)} ${x.unit || 'موضوع'}</span></span></a>`;
     return `<div class="u-hub-hero" style="${hue(H.hue)}"><div class="u-orbit" aria-hidden="true">${'<i></i>'.repeat(15)}</div>
         <div class="x-hero-in"><a class="round" href="#sections" aria-label="الأقسام">${I.back}</a>
         <h1>علوم القرآن</h1><p>العلوم اللي يحتاجها أي واحد يبي يفهم القرآن: كيف نزل، وكيف وصلنا، وكيف نقرأه ونفهمه. كل علم بقصصه وأمثلته من القرآن.</p></div></div>
@@ -122,7 +119,7 @@ UI.naskh = {
   },
 };
 
-// ---------- المتشابه اللفظي: the two verses side by side, the different words lit; and a quiz ----------
+// ---------- المتشابه اللفظي: the two verses side by side, the different words lit ----------
 // Word-level difference: words of a that are not in the longest common run with b (tashkeel ignored).
 function diffMarks(a, b, da = '', db = '') {
   const A = a.split(' '), B = b.split(' '), x = A.map(strip), y = B.map(strip);
@@ -140,57 +137,9 @@ function diffMarks(a, b, da = '', db = '') {
 }
 const pairView = (d, e) => { const [a, b] = diffMarks(e.v[0].q, e.v[1].q, e.da, e.db);
   return `<div class="u-pair">${fig(d, e.v[0], 'u-pa', a)}<span class="u-pair-vs" aria-hidden="true">≈</span>${fig(d, e.v[1], 'u-pb', b)}</div>`; };
-const QN = 8;
-let G = null;
 UI.mutashabih = {
-  home(s, d) {
-    const g = st.mt || {}, ok = d.items.filter(e => g[e.id] === 1).length;
-    return `${hero(s, d)}<div class="x-qhome"><a class="btn primary x-qgo" href="#${s}/play">${ok ? 'جولة جديدة' : 'اختبر حفظك'}: ${AR(Math.min(QN, d.items.length))} أسئلة</a>
-      <p class="x-sub">يطلع لك جزء من آية فيه فراغ، واختر الكلمة الصح من كلمتين. بعدها تشوف الآيتين جنب بعض، ونقول لك ليش كل كلمة في مكانها.</p></div>
-      ${defaultHome(s, d).replace(/^[\s\S]*?<label class="x-search">/, '<label class="x-search">')}`;
-  },
-  route(s, d, kind) { if (kind !== 'play') return false; play(s, d); return true; },
   verses: (s, d, e) => e.v.length === 2 ? pairView(d, e) : versesBlock(d, e),
-  head: (s, d, e) => e.ask ? `<p class="u-ask">${esc(e.ask)}</p>` : '',
 };
-function play(s, d) {
-  const g = (st.mt ||= {});
-  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const fresh = d.items.filter(e => g[e.id] !== 1), pool = fresh.length >= QN ? fresh : fresh.concat(shuffle(d.items.filter(e => g[e.id] === 1)));
-  G = { s, qs: shuffle(pool).slice(0, QN).map(e => ({ e, opts: shuffle([e.da, e.db]) })), i: 0, score: 0 };
-  ask(d);
-}
-function ask(d) {
-  const { s } = G, Q = G.qs[G.i], e = Q.e, R = K.root();
-  const gap = esc(e.v[0].q).replace(esc(e.da), '<span class="u-gap" id="uGap">؟</span>');
-  R.innerHTML = `<div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a><span class="x-qcount">${AR(G.i + 1)} من ${AR(G.qs.length)}</span></div>
-    <div class="x-qbar">${G.qs.map((x, i) => `<i class="${i < G.i ? (x.ok ? 'ok' : 'no') : i === G.i ? 'on' : ''}"></i>`).join('')}</div>
-    <p class="u-ask">${esc(e.ask)}</p>
-    <figure class="x-qverse"><blockquote>${gap}</blockquote><figcaption>${where(d, e.v[0])}</figcaption></figure>
-    <div class="x-opts u-opts">${Q.opts.map((o, k) => `<button class="x-opt" type="button" data-k="${k}">${esc(o)}</button>`).join('')}</div><div id="xFb"></div>`;
-  R.querySelectorAll('.x-opt').forEach(b => b.onclick = () => {
-    if (Q.done) return; Q.done = true;
-    const ok = Q.opts[+b.dataset.k] === e.da; Q.ok = ok; if (ok) G.score++;
-    st.mt[e.id] = ok ? 1 : 0; save();
-    R.querySelectorAll('.x-opt').forEach(x => { x.disabled = true; if (Q.opts[+x.dataset.k] === e.da) x.classList.add('ok'); else if (x === b) x.classList.add('no'); });
-    const gp = $('uGap'); gp.textContent = e.da; gp.classList.add(ok ? 'ok' : 'no');
-    const last = G.i === G.qs.length - 1, why = e.b.split(/\n\n/)[0];
-    $('xFb').innerHTML = `<div class="x-fb ${ok ? 'ok' : 'no'}"><p class="x-fb-k">${ok ? 'صح، ما شاء الله' : 'قريبة، بس الكلمة هنا غير'}</p>${pairView(d, e)}<p>${prose(why)}</p><a class="u-more" href="#${s}/e/${e.id}">الشرح كامل${I.chev}</a></div>
-      <button class="btn primary x-qnext" type="button" id="xNext">${last ? 'شوف نتيجتك' : 'اللي بعده'}</button>`;
-    $('xNext').onclick = () => { if (last) end(d); else { G.i++; ask(d); scrollTo(0, 0); } };
-    $('xFb').scrollIntoView({ behavior: still() ? 'auto' : 'smooth', block: 'nearest' });
-  });
-}
-function end(d) {
-  const { s, score } = G, n = G.qs.length, R = K.root();
-  const line = score === n ? 'كاملة! حفظك مضبوط' : score >= n * 0.7 ? 'ممتاز، قريب من الكمال' : score >= n * 0.4 ? 'حلو، وكل جولة تثبت الفروق أكثر' : 'هذي أصعب مواضع الحفظ فعلًا. راجعها وارجع لها';
-  R.innerHTML = `<div class="x-top"><a class="round" href="#${s}" aria-label="رجوع">${I.back}</a></div><div class="x-qend"><p class="x-qend-n">${AR(score)}<span>/${AR(n)}</span></p><h2>${line}</h2></div>
-    <div class="x-list">${G.qs.filter(x => !x.ok).map(x => card(s, d, x.e)).join('')}</div>
-    <div class="x-qhome"><a class="btn primary x-qgo" href="#${s}/play" id="xAgain">جولة ثانية</a><a class="btn ghost x-qgo" href="#${s}">كل الأزواج</a></div>`;
-  if (score === n) K.ctx().confetti(['#C04BC9', '#FFB547', '#2EC4B6', '#5B8DEF']);
-  $('xAgain').onclick = ev => { ev.preventDefault(); play(s, d); };
-}
-
 // ---------- المحكم والمتشابه: «ردّها للمحكم» brings the clear verse up to the one that needs thought ----------
 UI.muhkam = {
   verses: (s, d, e) => e.pair ? '' : versesBlock(d, e),
@@ -298,20 +247,11 @@ UI.waqf = {
   },
 };
 
-// ---------- آيات الأحكام: «في يومك», a small list you can tick ----------
+// ---------- آيات الأحكام: «في يومك», a short list of what the ruling means in a day ----------
 UI.ahkam = {
   after(s, d, e) {
     if (!e.do) return '';
-    const done = ((st.do ||= {})[s + '/' + e.id]) || [];
-    return `<div class="u-do" id="uDo"><h2 class="x-h2">${ic.check}في يومك</h2>${e.do.map((t, k) => `<label class="u-do-i${done[k] ? ' on' : ''}"><input type="checkbox" data-k="${k}"${done[k] ? ' checked' : ''}><span class="u-do-box">${ic.check}</span><span>${esc(t)}</span></label>`).join('')}</div>`;
-  },
-  wireEntry(s, d, e) {
-    const box = $('uDo'); if (!box) return;
-    box.querySelectorAll('input').forEach(c => c.onchange = () => {
-      const k = s + '/' + e.id, arr = (st.do[k] ||= []); arr[+c.dataset.k] = c.checked ? 1 : 0; save();
-      c.closest('.u-do-i').classList.toggle('on', c.checked);
-      if (e.do.every((x, i) => arr[i])) K.ctx().toast('الله يتقبل منك');
-    });
+    return `<div class="u-do"><h2 class="x-h2">${ic.list}في يومك</h2><ul class="u-do-l">${e.do.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`;
   },
 };
 
@@ -330,7 +270,6 @@ UI.awla = {
   },
   after: (s, d, e) => UI.ahkam.after(s, d, e),
   wireEntry(s, d, e) {
-    UI.ahkam.wireEntry(s, d, e);
     const el = $('uAwla'); if (!el || still()) return;
     const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { el.classList.add('go'); io.disconnect(); } }), { threshold: .5 });
     io.observe(el);

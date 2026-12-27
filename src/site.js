@@ -1,6 +1,6 @@
 // The site's basic pages: من نحن، المصادر والمنهج، تواصل معنا، سياسة الخصوصية، الشروط والأحكام.
 // Every text comes from content/site.json (content-en/site.json in the English edition), so this file holds none.
-// Routes: #about, #method, #contact, #privacy, #terms. Also adds the small footer to home, sections and journey,
+// Routes: #about, #method, #contact, #privacy, #terms. Also adds the small footer to home and sections,
 // and a row of links to the settings sheet. The contact form posts to /api/contact (see worker/index.js).
 const SITE = (() => {
   const D = SITE_DATA;
@@ -12,7 +12,7 @@ const SITE = (() => {
   let opened = 0, from = 'home';
 
   function footer() {
-    for (const v of ['home', 'sections', 'journey']) {
+    for (const v of ['home', 'sections']) {
       const host = el(v);
       if (!host || host.querySelector('.site-foot')) continue;
       host.insertAdjacentHTML('beforeend', `<footer class="site-foot">${links('site-links')}<p>${esc(D.brand)} · ${esc(D.foot_note)}</p></footer>`);
@@ -56,7 +56,6 @@ const SITE = (() => {
           page: from, lang: document.documentElement.lang || 'ar', ms: Date.now() - opened }) });
         if (r.ok) {
           f.hidden = true; el('sfOk').hidden = false; el('sfOk').focus();
-          if (ctx && ctx.confetti) ctx.confetti();
           return;
         }
         const j = await r.json().catch(() => ({}));

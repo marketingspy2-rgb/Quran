@@ -1,4 +1,0 @@
-[
-"q: '[^']*' \\}",
-"^const wkey = w => w\\.replace"
-]

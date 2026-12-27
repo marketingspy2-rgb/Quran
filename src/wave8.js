@@ -31,13 +31,13 @@ function card(s, d, e, i) {
 
 UI.shubuhat = {
   home(s, d) {
-    const read = d.items.filter(e => isRead(s, e.id)).length, st = d.stats || { who: {} };
+    const st = d.stats || { who: {} };
     const whos = Object.entries(d.who || {}).filter(([k]) => st.who[k]);
     let i = 0;
     const shelf = ([k]) => { const list = d.items.filter(e => e.g === k); if (!list.length) return ''; const g = d.group[k];
       return `<section class="sh-shelf" data-g="${k}" style="${hue(g.h)}"><h2 class="x-h2" id="xg-${k}"><i aria-hidden="true"></i>${esc(g.t)}<small>${esc(g.line)}</small></h2>
         <div class="sh-cards">${list.map(e => card(s, d, e, i++)).join('')}</div></section>`; };
-    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`}</span>`)}
+    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${AR(d.items.length)} مدخل</span>`)}
       <p class="x-sub sh-intro">سمعت أحد يستدل بآية على إن القرآن فيه خطأ، أو تناقض، أو ظلم؟ أو مر في صدرك أنت سؤال عن آية وما لقيت له جواب؟ هنا كل شبهة نعرضها بإنصاف مثل ما يقولها أصحابها، وبعدها نرجع للآية نفسها: وين نزلت، ووش قبلها وبعدها، ووش معنى كلماتها عند العرب، ووش قال العلماء. وكثير من الشبهات تنحل بمجرد إنك تقرأ الآية كاملة.</p>
       <ol class="sh-steps" aria-label="كيف تقرأ كل مدخل">${STEPS.map(([k, t, l], n) => `<li style="--n:${n}"><span class="sh-step-i">${ic[k]}</span><b>${t}</b><small>${l}</small></li>`).join('')}</ol>
       ${whos.length > 1 ? `<div class="sh-pick" role="group" aria-label="مين يسأل؟"><span>مين يسأل؟</span><button type="button" data-w="" aria-pressed="${!pick}">الكل</button>${whos.map(([k, t]) => `<button type="button" data-w="${k}" aria-pressed="${pick === k}">${esc(t)} <small>${AR(st.who[k])}</small></button>`).join('')}</div>` : ''}

@@ -43,7 +43,7 @@ document.addEventListener('click', e => {
 
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-v2';
-const st = { seen: false, last: null, size: 1, theme: 'auto', gloss: true, p: {}, days: [], mins: 0 };
+const st = { seen: false, last: null, size: 1, theme: 'auto', gloss: true, p: {}, days: [] };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 let saveT = 0;
 const saveNow = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
@@ -51,7 +51,6 @@ const save = () => { clearTimeout(saveT); saveT = setTimeout(saveNow, 200); };
 const prog = slug => st.p[slug] || (st.p[slug] = { max: 0, pos: 0, done: false });
 const isDone = slug => !!(st.p[slug] && st.p[slug].done);
 const started = slug => !!(st.p[slug] && st.p[slug].max > 0.03);
-const surahDone = g => g.eps.every(e => isDone(e.slug));
 // Before this visit: had this device opened the app at all (for the anonymous count, see src/count.js)?
 const knownDevice = !!st.seen || Object.keys(st.p).length > 0;
 // The page can already be showing a story when this script arrives: its cover and first lines are in the page itself
@@ -77,17 +76,6 @@ const count = (ev, k) => { if (typeof COUNT !== 'undefined' && !root.classList.c
 
 function today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
 function markDay() { const t = today(); if (!st.days.includes(t)) { st.days.push(t); st.days = st.days.slice(-400); save(); } }
-function streak() {
-  const set = new Set(st.days);
-  const d = new Date();
-  if (!set.has(today())) d.setDate(d.getDate() - 1);
-  let n = 0;
-  for (;;) {
-    const k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-    if (!set.has(k)) return n;
-    n++; d.setDate(d.getDate() - 1);
-  }
-}
 
 function minutes(n) {
   if (n <= 1) return 'دقيقة';
@@ -108,7 +96,6 @@ const ICON = {
   wave: '<svg viewBox="0 0 24 24"><path d="M3 10h2v4H3zM7 7h2v10H7zM11 4h2v16h-2zM15 7h2v10h-2zM19 10h2v4h-2z"/></svg>',
   clock: '<svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm1 9.6V7h-2v6.4l4.2 2.5 1-1.7z"/></svg>',
   back: '<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',
-  flame: '<svg viewBox="0 0 24 24"><path d="M12.6 2.5c.4 3-1.2 4.7-2.7 6.3C8.4 10.4 7 12 7 14.6A5 5 0 0012 19.5a5 5 0 005-4.9c0-2-.9-3.4-1.8-4.6-.3 1.3-1 2.2-2 2.6.6-3.6-.2-7.1-.6-10.1z"/></svg>',
 };
 
 // ---------- theme & size ----------
@@ -135,7 +122,7 @@ function nextUp() {
   if (last && !isDone(last.slug) && started(last.slug)) return { s: last, k: 'كمّل من مكانك' };
   const s = STORIES.find(x => !isDone(x.slug));
   if (!s) return null;
-  return { s, k: STORIES.some(x => isDone(x.slug)) ? 'اللي بعدها في رحلتك' : 'ابدأ من هنا' };
+  return { s, k: STORIES.some(x => isDone(x.slug)) ? 'اللي بعدها' : 'ابدأ من هنا' };
 }
 
 function card(s) {
@@ -156,37 +143,6 @@ function shelf(title, desc, list) {
 const firstOf = num => STORIES.find(x => x.num === num);
 if (MS) MS.init({ isDone, last: () => st.mlast, storyOf: firstOf, toast: m => toast(m) });
 
-// ---------- the first seven days ----------
-// A new reader doesn't get every section at once: one small step a day, from short surahs to a prophet, a name of
-// Allah, a du'a, and a day of tadabbur. A step is done when its page is opened. «مو الحين» hides the path for good.
-const PATH = [
-  ['#an-nas', 'سورة الناس', 'أول قصة، ٦ دقائق'],
-  ['#al-falaq', 'سورة الفلق', 'أختها، وقصة الصبح'],
-  ['#al-ikhlas', 'سورة الإخلاص', 'أربع آيات، وسؤال كبير'],
-  ['#p/yunus/1', 'قصة يونس', 'الفصل الأول من قصص الأنبياء'],
-  ['#asma/e/a-alrahman', 'الرحمن الرحيم', 'اسم من أسماء الله الحسنى'],
-  ['#duas/e/ihdina-assirat', 'اهدنا الصراط المستقيم', 'دعاء تقوله كل يوم'],
-  ['#tadabbur/d/1', 'تدبّر اليوم', 'آية، وعمل صغير تسويه'],
-];
-// Steps that lead to a section or story the admin closed are left out.
-for (let i = PATH.length - 1; i >= 0; i--) if (PLATFORM.blocked(PATH[i][0])) PATH.splice(i, 1);
-const pathDone = () => PATH.filter(([u]) => st.path && st.path[u]).length;
-function trackPath(h) {
-  const u = '#' + h;
-  if (!PATH.some(([x]) => x === u) || (st.path && st.path[u])) return;
-  (st.path ||= {})[u] = today(); save();
-}
-function pathCard() {
-  if (st.pathOff) return '';
-  const n = pathDone();
-  // someone who already reads here regularly doesn't need the tour
-  if (!n && STORIES.filter(x => isDone(x.slug)).length >= 3) return '';
-  if (n === PATH.length) return '';
-  const next = PATH.findIndex(([u]) => !(st.path && st.path[u]));
-  return `<section class="path7"><div class="path7-h"><div><h2>أول ٧ أيام معنا</h2><p>خطوة صغيرة كل يوم، وتتعرف على التطبيق كله على راحتك.</p></div><button class="link" type="button" id="pathOff">مو الحين</button></div>
-    <ol class="path7-l">${PATH.map(([u, t, d], i) => `<li class="${st.path && st.path[u] ? 'done' : i === next ? 'now' : ''}"><a href="${u}"><span class="path7-n">${st.path && st.path[u] ? ICON.check : AR(i + 1)}</span><span><b>${t}</b><small>${d}</small></span></a></li>`).join('')}</ol></section>`;
-}
-
 // ---------- home ----------
 // The big picture at the top of a screen is what the reader sees first: load it now, ahead of the rest.
 const eager = el => { const i = el && el.querySelector('img.art'); if (i) { i.loading = 'eager'; i.fetchPriority = 'high'; } };
@@ -196,17 +152,13 @@ function renderHome() {
   // the ways onward each carry a picture from the place they open
   // (another language lives one folder down, /en/, and the pictures stay at the top)
   const top = /^\/[a-z]{2}\//.test(location.pathname) ? '../' : '';
-  [['#library', 'covers/18.webp'], ['#sections', 'covers/12.webp'], ['#kids', 'pictures/k-001-al-fatiha.webp']].forEach(([h, src]) => {
+  [['#library', 'covers/18.webp'], ['#sections', 'covers/12.webp'], ['#daftar', 'covers/96.webp'], ['#kids', 'pictures/k-001-al-fatiha.webp']].forEach(([h, src]) => {
     const a = document.querySelector(`.home-more a[href="${h}"]`);
     if (a && !a.querySelector('.hm-th')) a.insertAdjacentHTML('afterbegin', `<img class="hm-th" src="${top + src}" alt="" width="56" height="56" loading="lazy" decoding="async">`);
   });
   PLATFORM.banner($('siteBanner'));
-  const sk = streak();
-  if (typeof NUJOOM !== 'undefined' && NUJOOM.pill($('streak'))) {} else {
-  $('streak').className = 'streak' + (sk ? '' : ' off');
-  $('streak').innerHTML = ICON.flame + (sk ? AR(sk) + (sk === 1 ? ' يوم' : sk === 2 ? ' يومين' : sk <= 10 ? ' أيام' : ' يوم') : '');
-  $('streak').setAttribute('aria-label', sk ? 'رحلتي، ' + AR(sk) + ' أيام ورا بعض' : 'رحلتي');
-  }
+  // the notebook (src/rihla.js) is one of the ways onward once the reader has written something in it
+  $('hmDaftar').hidden = !RIHLA.hasNotes();
 
   const up = nextUp();
   const hero = $('hero');
@@ -222,15 +174,14 @@ function renderHome() {
       <span class="hero-row"><span class="hero-go">${ICON.play}${pct > 3 ? 'كمّل' : 'ابدأ القصة'}</span><span class="hero-meta">${minutes(s.min)}${s.audio ? ' · تقرأها أو تسمعها' : ''}</span></span>
     </span>`;
   } else {
-    hero.href = '#journey';
-    hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت المصحف كامل</span><span class="hero-s">من الناس لين الفاتحة. تقدر ترجع لأي قصة متى ما بغيت.</span></span>`;
+    hero.href = '#library';
+    hero.innerHTML = artSVG(110) + `<span class="hero-shade"></span><span class="hero-in"><span class="hero-t">كل القصص</span><span class="hero-s">ارجع لأي قصة متى ما بغيت.</span></span>`;
   }
   eager(hero);
 
   // A first-time visitor gets one start (the story above) and the doors at the bottom. The rest of home (what do you
-  // need today, today's ayah, the seven-day path) shows once a first story is finished, a second day is read, or a
-  // second step of the path is opened (the first one is the story a first visit lands on).
-  const fresh = !STORIES.some(x => isDone(x.slug)) && st.days.length < 2 && !Object.keys(TADABBUR._state.done || {}).length && pathDone() < 2;
+  // need today, today's ayah, what's next) shows once a first story is finished or a second day is read.
+  const fresh = !STORIES.some(x => isDone(x.slug)) && st.days.length < 2 && !Object.keys(TADABBUR._state.done || {}).length;
   if (fresh) {
     $('rhHome').innerHTML = ''; $('rhNeed').innerHTML = ''; $('shelves').innerHTML = '';
     $('khHome').hidden = true; $('tdHome').hidden = true;
@@ -245,10 +196,7 @@ function renderHome() {
   const ahead = STORIES.filter(s => !isDone(s.slug) && s.slug !== upSlug)
     .filter((s, i, a) => !s.pg || !a.slice(0, i).some(x => x.num === s.num) && !(up && up.s.num === s.num)).slice(0, 8);
   // The topic shelves (الأنبياء، يوم القيامة…) live in the library as topics now, so home stays short.
-  // A new reader gets the seven-day path; everyone else gets what's next in the mushaf.
-  const path = pathCard();
-  $('shelves').innerHTML = path || shelf('اللي بعدها', 'بالترتيب، سورة ورا سورة', ahead);
-  const off = $('pathOff'); if (off) off.onclick = () => { st.pathOff = true; saveNow(); renderHome(); };
+  $('shelves').innerHTML = shelf('اللي بعدها', 'بالترتيب، سورة ورا سورة', ahead);
 }
 
 // ---------- library ----------
@@ -311,9 +259,10 @@ function surahCard(g) {
   if (doneN === n) badge = `<span class="card-badge">${ICON.check}</span>`;
   else if (target.audio) badge = `<span class="card-badge audio">${ICON.wave}</span>`;
   else if (n > 1) badge = `<span class="card-badge">${unitsLabel(g, n)}</span>`;
-  const frac = n > 1 ? doneN / n : (st.p[target.slug] && st.p[target.slug].max) || 0;
+  // (the bar is where the reader stopped in the story the card opens)
+  const frac = (st.p[target.slug] && !isDone(target.slug) && st.p[target.slug].max) || 0;
   const bar = doneN < n && frac > 0.03 ? `<span class="card-prog"><i style="width:${Math.round(frac * 100)}%"></i></span>` : '';
-  const sub = n > 1 ? (doneN ? `خلصت ${AR(doneN)} من ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'مع المصحف · ' : ''}${unitsLabel(g, n)} · ${minutes(g.eps.reduce((m, e) => m + e.min, 0))}`) : target.sub;
+  const sub = n > 1 ? `${g.eps[0].pg ? 'مع المصحف · ' : ''}${unitsLabel(g, n)} · ${minutes(g.eps.reduce((m, e) => m + e.min, 0))}` : target.sub;
   return `<a class="card" href="#${target.slug}"><span class="card-art">${artSVG(g.num)}${badge}<span class="card-name">${g.name}</span>${bar}</span><span class="card-sub">${sub}</span></a>`;
 }
 const LIB_FIRST = 24;
@@ -388,46 +337,6 @@ $('grid').addEventListener('click', e => { if (e.target.closest('#libMore')) { l
 $('q').addEventListener('input', renderLibrary);
 $('q').addEventListener('focus', () => { loadAll(); }, { once: true });
 
-// ---------- journey ----------
-const ZIG = [50, 74, 82, 66, 40, 22, 16, 32];
-function renderJourney() {
-  const doneS = SURAHS.filter(surahDone).length;
-  const totalMin = st.mins;
-  // A new reader sees one friendly line, not three zeros (the Arabic zero is a small dot that reads as "broken").
-  $('stats').innerHTML = doneS || totalMin || streak()
-    ? `<div class="stat"><b>${AR(doneS)}</b><span>سورة خلصتها</span></div><div class="stat"><b>${AR(totalMin)}</b><span>دقيقة قراءة</span></div><div class="stat"><b>${AR(streak())}</b><span>أيام ورا بعض</span></div>`
-    : `<p class="stats-new">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p><a class="btn primary stats-go" href="#${STORIES[0].slug}">ابدأ بأول قصة: ${STORIES[0].name}</a>`;
-  if (typeof NUJOOM !== 'undefined') NUJOOM.journey($('njJourney'));
-  const up = nextUp();
-  const curNum = up ? up.s.num : null;
-  const W = $('path').clientWidth || 340, STEP = 112, TOP = 56;
-  // Each new juz opens a gap in the trail with its name in it.
-  const GAP = 46;
-  let gaps = 0;
-  const pts = SURAHS.map((g, i) => { if (i && SURAHS[i - 1].juz !== g.juz) gaps++; return { x: W * ZIG[i % ZIG.length] / 100, y: TOP + GAP + i * STEP + gaps * GAP }; });
-  const H = pts[pts.length - 1].y + 90;
-  const d = pts.map((p, i) => i ? `C${pts[i - 1].x} ${pts[i - 1].y + STEP / 2} ${p.x} ${p.y - STEP / 2} ${p.x} ${p.y}` : `M${p.x} ${p.y}`).join(' ');
-  let lastDone = -1; SURAHS.forEach((g, i) => { if (surahDone(g)) lastDone = i; });
-  const dDone = lastDone > 0 ? pts.slice(0, lastDone + 1).map((p, i) => i ? `C${pts[i - 1].x} ${pts[i - 1].y + STEP / 2} ${p.x} ${p.y - STEP / 2} ${p.x} ${p.y}` : `M${p.x} ${p.y}`).join(' ') : '';
-  let html = `<svg class="trail" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="height:${H}px"><path d="${d}"/>${dDone ? `<path class="done" d="${dDone}"/>` : ''}</svg>`;
-  SURAHS.forEach((g, i) => {
-    const done = surahDone(g), isCur = g.num === curNum, any = g.eps.some(e => started(e.slug) || isDone(e.slug));
-    const target = g.eps.find(e => !isDone(e.slug)) || g.eps[0];
-    const cls = done ? 'done' : isCur ? 'cur' : any ? 'going' : 'todo';
-    if (!i || SURAHS[i - 1].juz !== g.juz) html += `<span class="juz-mark" style="top:${pts[i].y - 92}px">${juzLabel(g.juz)}</span>`;
-    html += `<a class="node ${cls}" href="#${target.slug}" style="left:${pts[i].x - 35}px;top:${pts[i].y - 32}px" aria-label="${g.name}${done ? '، خلصتها' : ''}">
-      ${isCur ? '<span class="here">انت هنا</span>' : ''}
-      <span class="node-dot">${artSVG(g.num)}${done ? `<span class="node-check">${ICON.check}</span>` : ''}</span>
-      <span class="node-name">${g.name}</span></a>`;
-  });
-  $('path').style.height = H + 'px';
-  $('path').innerHTML = html;
-}
-addEventListener('resize', () => { if (view === 'journey') renderJourney(); });
-$('reset').onclick = () => { $('resetConfirm').hidden = false; };
-$('resetNo').onclick = () => { $('resetConfirm').hidden = true; };
-$('resetYes').onclick = () => { st.p = {}; st.days = []; st.mins = 0; st.last = null; saveNow(); $('resetConfirm').hidden = true; renderJourney(); };
-
 // ---------- story ----------
 const cache = {};
 function getText(url) {
@@ -436,12 +345,11 @@ function getText(url) {
 }
 let cur = null, view = null, player = null, coverH = 0;
 
-// Reaching the last page is not the same as reading them all: say which, and point at the strip for the rest.
+// Reaching the last page is not the same as reading them all: say which.
 function pgDoneText(s, eps) {
   if (s.m) return MS.doneText(s, eps);
-  const read = eps.filter(e => isDone(e.slug)).length, all = unitsLabel(SURAHS.find(g => g.num === s.num), eps.length);
+  const read = eps.filter(e => isDone(e.slug)).length;
   $('aDone').textContent = read === eps.length ? 'خلصت سورة ' + s.name : 'وصلت لآخر سورة ' + s.name;
-  $('aDoneSub').textContent = read === eps.length ? `قريت صفحاتها كلها مع المصحف، ${all}` : `خلصت ${AR(read)} من ${all}، والباقي تلقاه في شريط الصفحات فوق`;
 }
 // Has the reader read the story that comes before this one in the reading order (the last part of the surah after it
 // in the mushaf; the stories were written from الناس back to النبأ, then الفاتحة, then from المرسلات back to البقرة)?
@@ -480,14 +388,12 @@ async function openStory(s) {
   $('after').classList.toggle('done', p.done);
   $('finishArt').innerHTML = artSVG(s.num);
   $('aDone').textContent = 'خلصت قصة ' + s.title;
-  $('aDoneSub').textContent = '';
   if (pg) pgDoneText(s, eps);
   $('finishCard').hidden = pg && !lastPg;
   $('rhTake').hidden = pg && !lastPg;
   RIHLA.storyEnd($('rhTake'), s.m ? MS.take(s) : pg ? eps[0] : s);
-  if (typeof NUJOOM !== 'undefined') NUJOOM.storyEnd($('njGift'), s.m ? MS.giftOf(s) : s);
   const nx = seqOf(s)[s.i + 1], pv = pg && turnable(s, seqOf(s)[s.i - 1]) ? seqOf(s)[s.i - 1] : null;
-  $('aNext').hidden = !nx; $('aFinal').hidden = !!nx;
+  $('aNext').hidden = !nx;
   $('aNext').classList.toggle('turn', pg && turnable(s, nx));
   if (nx) {
     const inSurah = pg && turnable(s, nx);
@@ -611,7 +517,7 @@ function storySeries(s, url) {
 // «احفظها صور» (src/carousel.js): the story's own colours for its carousel.
 if (typeof CAROUSEL !== 'undefined') CAROUSEL.init({ gloss: id => GLOSS[id], toast: m => toast(m), num: () => view === 'read' && cur && bySlug[cur] ? bySlug[cur].num : null, onSave: () => count('share', 'pics') });
 if (HAS_SHARE) SHARE.init({
-  onShare: () => { if (typeof NUJOOM !== 'undefined') NUJOOM.shared(); count('share', 'pics'); },
+  onShare: () => count('share', 'pics'),
   onLink: () => count('share', 'link'),
   name: n => (SURAHS.find(g => g.num === n) || {}).name || String(n),
   toast: m => toast(m),
@@ -666,7 +572,7 @@ function finish(s) {
   if (p.done) return;
   if (p.max <= 0.1) count('read', s.slug);
   p.done = true; p.max = 1;
-  st.mins += s.min; markDay(); saveNow();
+  markDay(); saveNow();
   count('done', s.slug);
   keepCard(s);
   if (s.pg) {
@@ -675,37 +581,10 @@ function finish(s) {
     if (s !== eps[eps.length - 1]) { updateDock(); return; }
     pgDoneText(s, eps);
     $('after').classList.add('done');
-    confetti((ART[s.num] || { p: ['#E4572E'] }).p.concat(['#ffffff']));
-    if (typeof NUJOOM !== 'undefined') NUJOOM.after(s.slug);
     updateDock(); return;
   }
-  const doneN = STORIES.filter(x => isDone(x.slug)).length;
-  $('aDoneSub').textContent = `أضفت ${minutes(s.min)} لرحلتك · ${AR(doneN)} من ${AR(STORIES.length)} قصة`;
   $('after').classList.add('done');
-  confetti((ART[s.num] || { p: ['#E4572E'] }).p.concat(['#ffffff']));
-  if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.hasBeenActive)) try { navigator.vibrate(18); } catch (e) {}
-  if (typeof NUJOOM !== 'undefined') NUJOOM.after(s.slug);
   updateDock();
-}
-
-// ---------- confetti (small, once per finished story) ----------
-window.qisasConfetti = confetti;
-function confetti(colors) {
-  if (reduce) return;
-  const c = $('confetti'), x = c.getContext('2d'), dpr = devicePixelRatio || 1;
-  c.width = innerWidth * dpr; c.height = innerHeight * dpr; x.scale(dpr, dpr);
-  const parts = Array.from({ length: 90 }, () => ({ x: innerWidth / 2 + (Math.random() - .5) * 80, y: innerHeight * .55, vx: (Math.random() - .5) * 9, vy: -Math.random() * 11 - 4, r: Math.random() * 4 + 3, c: colors[Math.random() * colors.length | 0], a: Math.random() * 6, va: (Math.random() - .5) * .3 }));
-  const t0 = performance.now();
-  (function frame(t) {
-    const k = (t - t0) / 1600;
-    x.clearRect(0, 0, innerWidth, innerHeight);
-    if (k >= 1) return;
-    for (const p of parts) {
-      p.vy += .32; p.x += p.vx; p.y += p.vy; p.a += p.va; p.vx *= .99;
-      x.save(); x.globalAlpha = 1 - k; x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.c; x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore();
-    }
-    requestAnimationFrame(frame);
-  })(t0);
 }
 
 // ---------- narration player (verses play from a real reciter, never TTS) ----------
@@ -1330,16 +1209,15 @@ $('share').onclick = async () => {
 const SECTIONS = [
   typeof Prophets !== 'undefined' && Prophets,
   typeof Kids !== 'undefined' && { views: Kids.views, route: Kids.route, show: (v, h) => Kids.show(v, h, { toast }), deep: Kids.deep },
-  typeof NUJOOM !== 'undefined' && { views: ['nujoom'], route: h => NUJOOM.owns(h) && 'nujoom', show: (v, h) => { if (v === 'nujoom') NUJOOM.show(h, { confetti, toast }); }, deep: () => false },
-  { views: ['rihla'], route: h => RIHLA.owns(h) && 'rihla', show: (v, h) => { if (v === 'rihla') RIHLA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'rihla' && RIHLA.deep(h) },
-  { views: ['teacher'], route: h => TEACHER.owns(h) && 'teacher', show: (v, h) => { if (v === 'teacher') TEACHER.show(h, { confetti, toast }); }, deep: (v, h) => v === 'teacher' && TEACHER.deep(h) },
-  { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { confetti, toast }); }, deep: () => false },
+  { views: ['rihla'], route: h => RIHLA.owns(h) && 'rihla', show: (v, h) => { if (v === 'rihla') RIHLA.show(h, { toast }); }, deep: (v, h) => v === 'rihla' && RIHLA.deep(h) },
+  { views: ['teacher'], route: h => TEACHER.owns(h) && 'teacher', show: (v, h) => { if (v === 'teacher') TEACHER.show(h, { toast }); }, deep: (v, h) => v === 'teacher' && TEACHER.deep(h) },
+  { views: ['tadabbur'], route: h => TADABBUR.owns(h) && 'tadabbur', show: (v, h) => { if (v === 'tadabbur') TADABBUR.show(h, { toast }); }, deep: () => false },
   MS && { views: MS.views, route: h => MS.route(h), show: (v, h) => MS.showView(v, h), deep: v => v === 'mpage' },
   { views: ['wonders'], route: h => Wonders.handles(h) && 'wonders', show: (v, h) => { if (v === 'wonders') Wonders.show(h); }, deep: (v, h) => v === 'wonders' && !Wonders.isHome(h) },
-  { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { confetti, toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
+  { views: ['lataif'], route: h => LATAIF.owns(h) && 'lataif', show: (v, h) => { if (v === 'lataif') LATAIF.show(h, { toast, storyOf: n => firstOf(n) }); }, deep: (v, h) => v === 'lataif' && h.startsWith('lataif/l/') },
   { views: ['words'], route: h => (h === 'words' || h.startsWith('words/')) && 'words', show: (v, h) => { if (v === 'words') Words.show(h); }, deep: () => false },
-  { views: ['site'], route: h => SITE.owns(h) && 'site', show: (v, h) => { if (v === 'site') SITE.show(h, { confetti }); }, deep: () => false },
-  { views: ['extra'], route: h => EXTRA.owns(h) && 'extra', show: (v, h) => { if (v === 'extra') EXTRA.show(h, { confetti, toast }); }, deep: (v, h) => v === 'extra' && EXTRA.deep(h) },
+  { views: ['site'], route: h => SITE.owns(h) && 'site', show: (v, h) => { if (v === 'site') SITE.show(h, {}); }, deep: () => false },
+  { views: ['extra'], route: h => EXTRA.owns(h) && 'extra', show: (v, h) => { if (v === 'extra') EXTRA.show(h, { toast }); }, deep: (v, h) => v === 'extra' && EXTRA.deep(h) },
   // «Coming soon» for a section or story the admin closed from the control panel (src/platform.js); route() sends them here.
   { views: ['soon'], route: () => null, show: (v, h) => { if (v === 'soon') PLATFORM.soon($('soon'), h, nameOf[PLATFORM.secOf(h)]); }, deep: () => false },
 ].filter(Boolean);
@@ -1364,7 +1242,7 @@ for (let i = HUB.length - 1; i >= 0; i--) if (PLATFORM.state(HUB[i].h) === 'off'
 const DOORS = [
   ['qisas', 'قصص وشخصيات', 'الأنبياء، والسيرة، وناس وحيوانات وأماكن حكى عنها القرآن', ['prophets', 'sira', 'people', 'animals', 'places', 'names']],
   ['yawm', 'عِش مع الآية كل يوم', 'آية لليوم، وآية لموقفك، وأسئلة كبيرة، وختمتك', ['tadabbur', 'mawqif', 'asila', 'khatma']],
-  ['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ واختبر مفرداتك', ['lataif', 'limadha', 'wonders', 'ijaz', 'khawatim', 'words', 'sawa', 'gharib']],
+  ['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ ومعنى الكلمات الصعبة', ['lataif', 'limadha', 'wonders', 'ijaz', 'khawatim', 'words', 'sawa', 'gharib']],
   ['rabb', 'اعرف ربك', 'أسماؤه الحسنى، ووعوده، ودعوات القرآن، والجنة والنار', ['asma', 'wuud', 'fadl', 'qadfaalt', 'duas', 'akhira']],
   ['ulum', 'موضوعات وعلوم', 'موضوعات القرآن وأخلاقه، وكيف نزل ووصلنا', ['mawdui', 'khutuwat', 'shubuhat', 'mathal', 'insan', 'akhlaq', 'ulum']],
   ['sighar', 'للصغار والمعلمين', 'حكايات السور للأطفال، ودروس جاهزة للفصل', ['kids', 'teacher']],
@@ -1413,13 +1291,13 @@ function renderSections(h) {
     return `<a class="door" href="#sections/${d[0]}"><span class="door-art">${artSVG(lead.art, 'sec-' + lead.h)}</span><span class="door-in"><b>${d[1]}</b><small>${d[2]}</small><span class="door-names">${d[3].map(k => byH[k].t).join(' · ')}</span></span><span class="door-n">${AR(d[3].length)}</span></a>`;
   }).join('')}</div>`;
 }
-const VIEWS = ['home', 'library', 'journey', 'sections', 'read'].concat(...SECTIONS.map(x => x.views));
-const scrollMem = { home: 0, library: 0, journey: 0, sections: 0, prophets: 0 };
+const VIEWS = ['home', 'library', 'sections', 'read'].concat(...SECTIONS.map(x => x.views));
+const scrollMem = { home: 0, library: 0, sections: 0, prophets: 0 };
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (bySlug[h]) return 'read';
   if (PLATFORM.blocked(h)) return 'soon';
-  if (h === 'home' || h === 'library' || h === 'journey' || h === 'sections') return h;
+  if (h === 'home' || h === 'library' || h === 'sections') return h;
   if (h.startsWith('sections/')) return 'sections';
   for (const x of SECTIONS) { const v = x.route(h); if (v) return v; }
   return 'home';
@@ -1474,7 +1352,6 @@ function show() {
   if (v === 'home') renderHome();
   if (v === 'library') renderLibrary();
   if (v === 'sections') renderSections(h);
-  if (v === 'journey') requestAnimationFrame(renderJourney);
   if (!booted) scrollTo(0, v in scrollMem && !(v === 'sections' && h !== 'sections') ? scrollMem[v] : 0);
   if (v === 'read') { if (!st.seen) { st.seen = true; save(); } openStory(bySlug[h]); }
   // The first screen is drawn: from here on the page is the app's own (see data-boot in index.html).
@@ -1487,7 +1364,6 @@ function show() {
   for (const x of SECTIONS) x.show(v, h);
   if (byH[h] && v !== 'read') backToDoor(el, h);
   RIHLA.track(h);
-  trackPath(h);
   // («مع المصحف» is the surah stories read another way: it belongs to the library tab)
   { const tab = v === 'mushaf' ? 'library' : v === 'sections' || (v !== 'site' && v !== 'soon' && SECTIONS.some(x => x.views.includes(v))) ? 'sections' : v;
     document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab)); }
@@ -1606,7 +1482,6 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 
-Words.init({ confetti });
 applySize();
 applyTheme();
 applyGloss();
@@ -1615,6 +1490,8 @@ loadNotes();
 // The address the visitor came in on, before the app settles on a screen (for the anonymous count).
 let entry = '';
 try { entry = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+// An old gift link (…?h=<id>#<story>) opens like any story link, and its tag leaves the address bar.
+try { if (new URLSearchParams(location.search).has('h')) history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) {}
 show();
 if (typeof COUNT !== 'undefined' && !editing()) COUNT.open(!entry || /^(home|edit|count|nocount)$/.test(entry) ? 'app' : bySlug[entry] || sameSurah(entry) ? 'story' : /^kids(\/|$)/.test(entry) ? 'kids' : 'sec', knownDevice, st.days[st.days.length - 1]);
 })();

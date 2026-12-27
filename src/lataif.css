@@ -58,15 +58,6 @@
 .lt-search svg{width:20px;height:20px;flex:0 0 auto}
 /* unslop-anything-ignore focus-removed */ /* the ring is on the whole box: .lt-search:focus-within */
 .lt-search input{flex:1;min-width:0;height:100%;border:0;background:none;font:inherit;font-size:16px;color:var(--text);outline:none}
-.lt-progress{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 16px;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line)}
-.lt-progress>span:nth-child(2){flex:1;min-width:0}
-.lt-progress b{display:block;font-family:var(--display);font-size:16px}
-.lt-progress small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
-.lt-ring{position:relative;width:52px;height:52px;flex:0 0 auto}
-.lt-ring svg{width:52px;height:52px;transform:rotate(-90deg)}
-.lt-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:12.5px!important}
-.lt-saved-link{display:inline-flex;align-items:center;gap:5px;height:36px;padding:0 12px;border-radius:999px;background:var(--surface2);font-weight:700;font-size:14px}
-.lt-saved-link svg{width:16px;height:16px;fill:currentColor}
 
 .lt-types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .lt-type{position:relative;display:flex;flex-direction:column;gap:4px;min-height:132px;padding:14px;border-radius:var(--r-md);background:var(--lt-soft);overflow:hidden;transition:transform .2s}

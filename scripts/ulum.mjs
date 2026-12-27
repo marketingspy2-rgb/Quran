@@ -30,7 +30,7 @@ export const ULUM = [
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['qalb', 'وقف يقلب المعنى', 10, ''], ['wajhan', 'وقفان ومعنيان', 160, ''], ['rumuz', 'علامات المصحف', 262, '']] },
   { id: 'huruf', t: 'الحروف المقطعة', s: 'الم، كهيعص، ن: وش قال العلماء', art: 20, hue: 45, unit: 'موضوع',
     groups: [['mafhum', 'افهم الفكرة', 200, 'ابدأ من هنا'], ['aqwal', 'أقوال العلماء', 45, ''], ['tilawa', 'كيف تنقرأ', 160, '']] },
-  { id: 'mutashabih', t: 'المتشابه اللفظي', s: 'آيتان شبه بعض والفرق كلمة. تعرفها؟', art: 55, hue: 300, unit: 'زوج', kind: 'pairs',
+  { id: 'mutashabih', t: 'المتشابه اللفظي', s: 'آيتان شبه بعض والفرق كلمة.', art: 55, hue: 300, unit: 'زوج', kind: 'pairs',
     groups: [['harf', 'فرق حرف', 300, ''], ['kalima', 'فرق كلمة', 200, ''], ['tartib', 'تقديم وتأخير', 30, ''], ['ziyada', 'زيادة ونقص', 150, '']] },
   { id: 'fadail', t: 'فضائل السور والآيات', s: 'اللي صح فقط، من البخاري ومسلم', art: 97, hue: 48, unit: 'فضل',
     groups: [['suwar', 'فضل سورة', 45, ''], ['ayat', 'فضل آيات', 200, ''], ['tanbih', 'انتبه قبل ما تنشر', 10, '']] },
@@ -62,7 +62,7 @@ for (const x of ULUM) {
 
 // Fields each section ships besides the common ones.
 export const KEEP3 = {
-  asbab: ['scene'], nuzul: ['yr', 'when'], naskh: ['steps'], mutashabih: ['da', 'db', 'ask'], muhkam: ['pair'], jam: ['when'],
+  asbab: ['scene'], nuzul: ['yr', 'when'], naskh: ['steps'], mutashabih: ['da', 'db'], muhkam: ['pair'], jam: ['when'],
   rasm: ['rasm'], qiraat: ['qr'], waqf: ['cut'], ahkam: ['do'], awla: ['do', 'scale'], wujuh: ['w', 'faces'], fadail: ['ss'], manahij: ['book', 'died', 'kind'],
 };
 

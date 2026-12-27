@@ -10,14 +10,12 @@ const Wonders = (() => {
   const byId = {}, catOf = {};
   W.items.forEach((x, i) => { x.i = i; byId[x.id] = x; });
   W.cats.forEach((c, i) => { catOf[c.id] = c; c.items = W.items.filter(x => x.cat === c.id); ART[900 + i] = { m: c.m, p: c.c }; c.art = 900 + i; });
-  const QUIZ_LEN = 7;
 
   // ---------- saved on this device ----------
   const KEY = 'qisas-wonders-v1';
-  const st = { seen: {}, saved: {}, best: 0, right: {} };
+  const st = { seen: {}, saved: {} };
   try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
-  const seenN = list => list.filter(x => st.seen[x.id]).length;
 
   // ---------- full texts ----------
   let full = null, loading = null;
@@ -33,7 +31,6 @@ const Wonders = (() => {
     mark: '<svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></svg>',
     share: '<svg viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6"/></svg>',
     dice: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1.2"/><circle cx="15" cy="15" r="1.2"/><circle cx="12" cy="12" r="1.2"/></svg>',
-    quiz: '<svg viewBox="0 0 24 24"><path d="M9.5 9a2.5 2.5 0 115 0c0 1.7-2.5 2-2.5 4"/><circle cx="12" cy="17" r=".6"/><circle cx="12" cy="12" r="9"/></svg>',
     check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
     x: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     book: '<svg viewBox="0 0 24 24"><path d="M5 5h6a2 2 0 012 2v12a2 2 0 00-2-2H5zM19 5h-4a2 2 0 00-2 2"/><path d="M13 19a2 2 0 012-2h4V5"/></svg>',
@@ -58,27 +55,21 @@ const Wonders = (() => {
   // ---------- screens ----------
   function home() {
     const t = today(), c = catOf[t.cat];
-    const done = seenN(W.items), frac = done / W.items.length;
     const savedN = Object.keys(st.saved).filter(id => byId[id]).length;
     $('wonders').innerHTML = `<div class="tabbed wn-home">
-      <header class="top"><div><a class="sec-back" href="#sections/asrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>الأقسام</a><p class="hello">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class="h-title">عجائب القرآن</h1></div>
-        <span class="wn-ring" aria-label="اكتشفت ${AR(done)} من ${AR(W.items.length)}"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - frac)).toFixed(1)}"/></svg><b>${done ? AR(done) : '<small>جديد</small>'}</b></span></header>
+      <header class="top"><div><a class="sec-back" href="#sections/asrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>الأقسام</a><p class="hello">${AR(W.items.length)} عجيبة في ${AR(W.cats.length)} أبواب</p><h1 class="h-title">عجائب القرآن</h1></div></header>
       <a class="hero wn-hero" href="#wonders/${t.id}">${artSVG(c.art)}<span class="hero-shade"></span><span class="hero-in">
         <span class="pill">عجيبة اليوم · ${esc(c.short)}</span>
         <span class="hero-t">${esc(t.title)}</span><span class="hero-s">${esc(t.hook)}</span>
         <span class="hero-row"><span class="hero-go">${st.seen[t.id] ? 'اقرأها مرة ثانية' : 'وش السر؟'}</span></span></span></a>
       <div class="wn-acts">
         <button class="wn-act" id="wnWRandom" type="button">${ICON.dice}<b>فاجئني</b><span>عجيبة ما قريتها</span></button>
-        <a class="wn-act" href="#wonders/quiz">${ICON.quiz}<b>اختبر نفسك</b><span>${st.best ? 'أحسن نتيجة ' + AR(st.best) + ' من ' + AR(QUIZ_LEN) : AR(QUIZ_LEN) + ' أسئلة سريعة'}</span></a>
         <a class="wn-act" href="#wonders/saved">${ICON.mark}<b>المحفوظات</b><span>${savedN ? AR(savedN) + ' محفوظة' : 'احفظ اللي يعجبك'}</span></a>
       </div>
       ${W.film ? `<a class="wn-fcard" href="#wonders/${W.film.id}"><span class="wn-fcard-art" aria-hidden="true"><i>${esc(W.film.open.a)}</i><i>${esc(W.film.open.b)}</i></span><span class="wn-fcard-in"><span class="wn-fcard-k">فيلم قصير</span><b>${esc(W.film.title)}</b><span>${esc(W.film.hook)}</span></span><span class="wn-fcard-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6v12l9-6z"/></svg></span></a>` : ''}
       <label class="search wn-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="wnWq" type="search" placeholder="دوّر: مطر، يوسف، الفاتحة" autocomplete="off"></label>
       <div id="wnWFound" hidden></div>
-      <div id="wnWCats"><h2 class="wn-h2">الأبواب</h2><div class="wn-grid">${W.cats.map(k => {
-        const n = seenN(k.items);
-        return `<a class="wn-cat" href="#wonders/c/${k.id}"><span class="wn-cat-art">${artSVG(k.art)}</span><span class="wn-cat-in"><span class="wn-cat-n">${AR(k.items.length)} عجيبة</span><span class="wn-cat-t">${esc(k.name)}</span><span class="wn-cat-s">${esc(k.short)}</span><span class="bar"><i style="width:${Math.round(n / k.items.length * 100)}%"></i></span></span></a>`;
-      }).join('')}</div></div>
+      <div id="wnWCats"><h2 class="wn-h2">الأبواب</h2><div class="wn-grid">${W.cats.map(k => `<a class="wn-cat" href="#wonders/c/${k.id}"><span class="wn-cat-art">${artSVG(k.art)}</span><span class="wn-cat-in"><span class="wn-cat-n">${AR(k.items.length)} عجيبة</span><span class="wn-cat-t">${esc(k.name)}</span><span class="wn-cat-s">${esc(k.short)}</span></span></a>`).join('')}</div></div>
       <p class="draft-note">كل عجيبة مكتوب تحتها مصدرها ودرجتها: ثابتة عند المفسرين، أو استنباط بلاغي، أو فيها أكثر من قول.</p></div>`;
     $('wnWRandom').onclick = () => {
       const pool = W.items.filter(x => !st.seen[x.id]);
@@ -102,7 +93,7 @@ const Wonders = (() => {
     $('wonders').innerHTML = `<div class="wn-page">
       <div class="wn-cover">${art ? artSVG(art) : ''}<span class="hero-shade"></span>
         <a class="round wn-back" href="#wonders" aria-label="رجوع">${ICON.back}</a>
-        <div class="wn-cover-in"><h1>${esc(title)}</h1><p>${esc(sub)}</p>${list.length ? `<span class="pill">${AR(seenN(list))} من ${AR(list.length)}</span>` : ''}</div></div>
+        <div class="wn-cover-in"><h1>${esc(title)}</h1><p>${esc(sub)}</p></div></div>
       <div class="wn-list">${list.length ? list.map(rowHtml).join('') : `<p class="empty">${emptyText}</p>`}</div></div>`;
   }
 
@@ -149,77 +140,17 @@ const Wonders = (() => {
     const open = !!st.seen[x.id];
     const verses = f.v.map((v, i) => `${i && f.v.length === 2 ? '<span class="wn-vs" aria-hidden="true">و</span>' : ''}<figure class="wn-verse"><blockquote>${v.h}</blockquote>
       <figcaption><span>${v.ref} · صفحة ${AR(v.pg)}</span>${v.story && typeof STORIES !== 'undefined' && STORIES.some(s => s.slug === v.story) ? `<a href="#${v.story}">${ICON.book}قصة السورة</a>` : ''}</figcaption></figure>`).join('');
-    const quiz = f.quiz ? `<section class="wn-quiz" id="wnWQuiz"><p class="wn-quiz-k">جرّب نفسك</p><p class="wn-quiz-q">${esc(f.quiz.q)}</p><div class="wn-opts">${shuffle(f.quiz.o.map((o, i) => ({ o, i }))).map(({ o, i }) => `<button type="button" data-i="${i}">${esc(o)}</button>`).join('')}</div><p class="wn-quiz-r" id="wnWQuizR" aria-live="polite"></p></section>` : '';
     $('wnWBody').innerHTML = `<div class="wn-verses${f.v.length === 2 ? ' two' : ''}">${verses}</div>
       <button class="btn primary wn-reveal" id="wnWReveal" type="button"${open ? ' hidden' : ''}>وش السر؟</button>
       <div class="wn-answer" id="wnWAnswer"${open ? '' : ' hidden'}>
         <div class="prose wn-prose">${f.html}</div>
         ${f.note ? `<aside class="wn-note"><b>تنبيه</b><p>${f.note}</p></aside>` : ''}
-        ${quiz}
         <div class="wn-meta"><p class="wn-level ${x.level}"><b>${W.levels[x.level]}</b>${LEVEL_D[x.level]}</p>
           <p class="wn-src"><b>المصدر</b>${esc(f.src)}</p></div></div>`;
     $('wnWReveal').onclick = () => {
       $('wnWReveal').hidden = true; const a = $('wnWAnswer'); a.hidden = false; a.classList.add('in');
       st.seen[x.id] = 1; save();
     };
-    const qz = $('wnWQuiz');
-    if (qz) qz.querySelectorAll('button').forEach(b => {
-      b.onclick = () => {
-        if (qz.classList.contains('done')) return;
-        const ok = +b.dataset.i === f.quiz.r;
-        qz.classList.add('done'); b.classList.add(ok ? 'ok' : 'no');
-        qz.querySelector(`button[data-i="${f.quiz.r}"]`).classList.add('ok');
-        $('wnWQuizR').textContent = ok ? 'صح عليك.' : 'مو هذي. الجواب الصح باللون الأخضر.';
-        if (ok) { st.right[x.id] = 1; save(); }
-      };
-    });
-  }
-  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-
-  // ---------- quiz game ----------
-  let game = null;
-  function quiz() {
-    $('wonders').innerHTML = `<div class="wn-game"><div class="wn-top"><a class="round" href="#wonders" aria-label="سكّر">${ICON.x}</a><span class="wn-count" id="wnGCount"></span><span class="wn-top-acts"></span></div><div id="wnGBody"><div class="wn-skel"><i></i><i></i><i></i></div></div></div>`;
-    load().then(d => {
-      if (cur !== 'wonders/quiz') return;
-      const pool = shuffle(W.items.filter(x => d.items[x.id].quiz)).slice(0, QUIZ_LEN);
-      game = { d, pool, at: 0, score: 0 };
-      ask();
-    }).catch(() => { if (cur === 'wonders/quiz') $('wnGBody').innerHTML = '<p class="empty">ما قدرنا نحمّل الأسئلة. تأكد من النت وحاول مرة ثانية.</p>'; });
-  }
-  function ask() {
-    const g = game, x = g.pool[g.at], f = g.d.items[x.id], c = catOf[x.cat];
-    $('wonders').style.setProperty('--wnc', c.c[1]);
-    $('wnGCount').textContent = `${AR(g.at + 1)} / ${AR(g.pool.length)}`;
-    $('wnGBody').innerHTML = `<div class="wn-gbar"><i style="width:${g.at / g.pool.length * 100}%"></i></div>
-      <p class="wn-kicker">${esc(c.short)}</p>
-      <p class="wn-gq">${esc(f.quiz.q)}</p>
-      <div class="wn-opts big" id="wnGOpts">${shuffle(f.quiz.o.map((o, i) => ({ o, i }))).map(({ o, i }) => `<button type="button" data-i="${i}">${esc(o)}</button>`).join('')}</div>
-      <div class="wn-gafter" id="wnGAfter" hidden><p id="wnGSay"></p><a class="link" href="#wonders/${x.id}">اقرأ العجيبة: ${esc(x.title)}</a><button class="btn primary" id="wnGNext" type="button">${g.at === g.pool.length - 1 ? 'شوف النتيجة' : 'السؤال اللي بعده'}</button></div>`;
-    const box = $('wnGOpts');
-    box.querySelectorAll('button').forEach(b => {
-      b.onclick = () => {
-        if (box.classList.contains('done')) return;
-        const ok = +b.dataset.i === f.quiz.r;
-        box.classList.add('done'); b.classList.add(ok ? 'ok' : 'no');
-        box.querySelector(`button[data-i="${f.quiz.r}"]`).classList.add('ok');
-        if (ok) { g.score++; st.right[x.id] = 1; }
-        $('wnGSay').textContent = ok ? 'صح عليك.' : 'مو هذي. الجواب الصح باللون الأخضر.';
-        $('wnGAfter').hidden = false;
-        $('wnGNext').onclick = () => { g.at++; if (g.at < g.pool.length) ask(); else result(); };
-      };
-    });
-  }
-  function result() {
-    const g = game, n = g.pool.length;
-    if (g.score > st.best) st.best = g.score;
-    save();
-    const say = g.score === n ? 'ما شاء الله، ولا غلطة.' : g.score >= n - 2 ? 'ممتاز، قريب من الكمال.' : g.score >= n / 2 ? 'زين. كل عجيبة تقراها تزيد نتيجتك.' : 'بداية. اقرأ كم عجيبة وارجع جرّب.';
-    $('wnGCount').textContent = '';
-    $('wnGBody').innerHTML = `<div class="wn-result"><p class="wn-score"><b>${AR(g.score)}</b><span>من ${AR(n)}</span></p><p class="wn-say">${say}</p>
-      <div class="acts"><button class="btn primary" id="wnGAgain" type="button">جولة ثانية</button><a class="btn ghost" href="#wonders">ارجع للعجائب</a></div>
-      <h2 class="wn-h2">أسئلة هالجولة</h2><div class="wn-list flat">${g.pool.map(rowHtml).join('')}</div></div>`;
-    $('wnGAgain').onclick = quiz;
   }
 
   // ---------- the film «كل شيء زوجين» ----------
@@ -284,24 +215,23 @@ const Wonders = (() => {
   // true for the screens that keep the tab bar
   const isHome = h => h === 'wonders';
   function show(h) {
-    if (cur && !byId[cur.slice(8)] && cur !== 'wonders/quiz') mem[cur] = scrollY;
+    if (cur && !byId[cur.slice(8)]) mem[cur] = scrollY;
     prev = cur; cur = h; filmStop();
     const rest = h.slice(8);       // after "wonders/"
     document.title = 'عجائب القرآن';
     if (h === 'wonders') home();
-    else if (rest === 'quiz') quiz();
     else if (W.film && rest === W.film.id) { filmScreen(); document.title = W.film.title + ' · عجائب القرآن'; }
     else if (rest === 'saved') listPage('المحفوظات', 'العجائب اللي حفظتها على هالجهاز.', W.items.filter(x => st.saved[x.id]), 0, 'ما حفظت شي لسه. افتح أي عجيبة واضغط علامة الحفظ فوق.');
     else if (rest.startsWith('c/')) { const c = catOf[rest.slice(2)]; listPage(c.name, c.d, c.items, c.art, ''); }
     else if (byId[rest]) { entry(byId[rest]); document.title = byId[rest].title + ' · عجائب القرآن'; }
-    requestAnimationFrame(() => scrollTo(0, byId[rest] || rest === 'quiz' || (W.film && rest === W.film.id) ? 0 : mem[h] || 0));
+    requestAnimationFrame(() => scrollTo(0, byId[rest] || (W.film && rest === W.film.id) ? 0 : mem[h] || 0));
   }
   // An address this section doesn't know opens the app's home, like any other unknown address.
   const handles = h => {
     if (h === 'wonders') return true;
     if (!h.startsWith('wonders/')) return false;
     const rest = h.slice(8);
-    return rest === 'quiz' || rest === 'saved' || (!!W.film && rest === W.film.id) || !!byId[rest] || (rest.startsWith('c/') && !!catOf[rest.slice(2)]);
+    return rest === 'saved' || (!!W.film && rest === W.film.id) || !!byId[rest] || (rest.startsWith('c/') && !!catOf[rest.slice(2)]);
   };
 
   // Swipe between entries: like the story pages, swiping right goes to the next one.

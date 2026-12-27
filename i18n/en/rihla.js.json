@@ -108,14 +108,6 @@
 "  steps.push({ k: 'Today\\'s deed', html: `<p class=\"rh-step-k\">From the ayah to action</p><p class=\"rh-deed\">${prose(e.am)}</p>"
 ],
 [
-"      <button type=\"button\" class=\"rh-commit\" id=\"rhCommit\" aria-pressed=\"${deedOn}\"><i>${I.check}</i><span>${deedOn ? 'بسويها اليوم إن شاء الله' : 'بسويها اليوم'}</span></button>",
-"      <button type=\"button\" class=\"rh-commit\" id=\"rhCommit\" aria-pressed=\"${deedOn}\"><i>${I.check}</i><span>${deedOn ? 'I\\'ll do it today, God willing' : 'I\\'ll do it today'}</span></button>"
-],
-[
-"      <p class=\"rh-hint\">بكرة نسألك: سويتها؟ بدون عدّاد، بس تذكير.</p>` });",
-"      <p class=\"rh-hint\">Tomorrow we'll ask if you did it. No counters, just a gentle reminder.</p>` });"
-],
-[
 "  const sugg = [d.t].concat(lt && !/[؟?]$/.test(lt.title) ? [lt.title.replace(/«|»/g, '')] : []).filter((x, i, a) => a.indexOf(x) === i);",
 "  const sugg = [plainTok(d.t)].concat(lt && !/\\?$/.test(plainTok(lt.title)) ? [plainTok(lt.title).replace(/«|»/g, '')] : []).filter((x, i, a) => a.indexOf(x) === i);"
 ],
@@ -166,10 +158,6 @@
 [
 "  host.onkeydown = ev => { if (ev.target.matches('textarea,input')) return; if (ev.key === 'ArrowLeft') go(at + 1); if (ev.key === 'ArrowRight') go(at - 1); };",
 "  host.onkeydown = ev => { if (ev.target.matches('textarea,input')) return; if (ev.key === 'ArrowRight') go(at + 1); if (ev.key === 'ArrowLeft') go(at - 1); };"
-],
-[
-"    commit.querySelector('span').textContent = on ? 'بسويها اليوم إن شاء الله' : 'بسويها اليوم';",
-"    commit.querySelector('span').textContent = on ? 'I\\'ll do it today, God willing' : 'I\\'ll do it today';"
 ],
 [
 "    endS.innerHTML = `<div class=\"rh-done\"><div class=\"tick\">${I.check}</div><p class=\"rh-done-t\">خلصت جلسة اليوم</p>",
@@ -296,62 +284,6 @@
 "  form.onsubmit = ev => { ev.preventDefault(); const t = $('dfText').value.trim(); if (!t) return; addNote({ t, k: 'free', where: 'A thought of my own' }); dfFilter = 'all'; renderDaftar(); if (api.toast) api.toast('Saved in your notebook'); };"
 ],
 [
-"  if (read) lines.push(`عشت مع <b>${read === 1 ? 'سورة وحدة' : read === 2 ? 'سورتين' : read <= 10 ? AR(read) + ' سور' : AR(read) + ' سورة'}</b>`);",
-"  if (read) lines.push(`spent time with <b>${read === 1 ? '1 surah' : read + ' surahs'}</b>`);"
-],
-[
-"  if (notes) lines.push(`وكتبت <b>${ideas(notes)}</b> في دفترك`);",
-"  if (notes) lines.push(`written <b>${ideas(notes)}</b> in your notebook`);"
-],
-[
-"  if (jDone[0]) lines.push(`ومشيت <b>${AR(jDone[0][1])} ${jDone[0][1] === 1 ? 'يوم' : jDone[0][1] === 2 ? 'يومين' : jDone[0][1] <= 10 ? 'أيام' : 'يوم'}</b> من رحلة ${esc(jDone[0][0].name)}`);",
-"  if (jDone[0]) lines.push(`walked <b>${jDone[0][1] === 1 ? '1 day' : jDone[0][1] + ' days'}</b> of the ${esc(jDone[0][0].name)} journey`);"
-],
-[
-"  host.innerHTML = `<div class=\"rh-page\"><header class=\"rh-head\"><a class=\"round\" href=\"#journey\" aria-label=\"رجوع\">${I.back}</a><div><p class=\"hello\">وش صار بينك وبين القرآن</p><h1 class=\"h-title\">خريطتك</h1></div></header>",
-"  host.innerHTML = `<div class=\"rh-page\"><header class=\"rh-head\"><a class=\"round\" href=\"#journey\" aria-label=\"Back\">${I.back}</a><div><p class=\"hello\">You and the Qur'an so far</p><h1 class=\"h-title\">Your Map</h1></div></header>"
-],
-[
-"    <p class=\"rh-sub\">كل مربع سورة، من الفاتحة إلى الناس. يتلوّن على قد ما عشت معها، مو على قد ما أسرعت.</p>",
-"    <p class=\"rh-sub\">Each square is a surah (a chapter of the Qur'an), from Al-Fatihah to An-Nas. It fills with colour as you spend time with it, not by how fast you go.</p>"
-],
-[
-"    <div class=\"rh-legend\"><span><i class=\"l0\"></i>للحين</span><span><i class=\"l1\"></i>قريت قصتها</span><span><i class=\"l2\"></i>تدبّرت فيها</span><span><i class=\"l3\"></i>كتبت فيها فكرة</span></div>",
-"    <div class=\"rh-legend\"><span><i class=\"l0\"></i>Not yet</span><span><i class=\"l1\"></i>Read its story</span><span><i class=\"l2\"></i>Reflected on it</span><span><i class=\"l3\"></i>Wrote a thought</span></div>"
-],
-[
-"    <div class=\"rh-grid\" id=\"rhGrid\">${Array.from({ length: 114 }, (_, i) => i + 1).map(n => `<button type=\"button\" class=\"rh-t l${lv[n] || 0}\" data-n=\"${n}\" style=\"--i:${n}\" aria-label=\"سورة ${esc(NAME[n] || '')}\"><span>${AR(n)}</span></button>`).join('')}</div>",
-"    <div class=\"rh-grid\" id=\"rhGrid\">${Array.from({ length: 114 }, (_, i) => i + 1).map(n => `<button type=\"button\" class=\"rh-t l${lv[n] || 0}\" data-n=\"${n}\" style=\"--i:${n}\" aria-label=\"Surah ${esc(NAME[n] || '')}\"><span>${AR(n)}</span></button>`).join('')}</div>"
-],
-[
-"    <div class=\"rh-tip\" id=\"rhTip\"><p class=\"rh-hint\">اضغط على أي مربع.</p></div>",
-"    <div class=\"rh-tip\" id=\"rhTip\"><p class=\"rh-hint\">Tap any square.</p></div>"
-],
-[
-"    <p class=\"rh-sum\">${lines.length ? lines.join('، ') + '.' : 'خريطتك تنتظر أول سورة. كل قصة تقرأها، وكل جلسة، وكل فكرة تكتبها، تلوّن مربع.'}</p>",
-"    <p class=\"rh-sum\">${lines.length ? 'You\\'ve ' + (lines.length > 1 ? lines.slice(0, -1).join(', ') + ' and ' + lines[lines.length - 1] : lines[0]) + '.' : 'Your map is waiting for its first surah. Every story you read, every session, and every thought you write colours in a square.'}</p>"
-],
-[
-"    ${jDone.length ? `<h2 class=\"rh-h2\">معاني تكررت معك</h2><div class=\"rh-themes\">${jDone.slice(0, 6).map(([j]) => `<a class=\"chip\" href=\"#tadabbur/j/${j.id}\" style=\"--h:${j.hue}\">${esc(j.name)}</a>`).join('')}</div>` : ''}",
-"    ${jDone.length ? `<h2 class=\"rh-h2\">Themes you keep coming back to</h2><div class=\"rh-themes\">${jDone.slice(0, 6).map(([j]) => `<a class=\"chip\" href=\"#tadabbur/j/${j.id}\" style=\"--h:${j.hue}\">${esc(j.name)}</a>`).join('')}</div>` : ''}"
-],
-[
-"    <p class=\"draft-note\">ما فيه نقاط ولا ترتيب بين الناس. الخريطة على جهازك بس.</p></div>`;",
-"    <p class=\"draft-note\">No points, and no ranking against anyone. Your map stays on your device.</p></div>`;"
-],
-[
-"    const what = ['لسه ما بدأت فيها', 'قريت قصتها', 'تدبّرت فيها', 'كتبت فيها فكرة'][l];",
-"    const what = ['You haven\\'t started it yet', 'You read its story', 'You reflected on it', 'You wrote a thought on it'][l];"
-],
-[
-"    $('rhTip').innerHTML = `<div class=\"rh-tip-in\"><span class=\"rh-tip-art\">${artSVG(n)}</span><div><b>سورة ${esc(NAME[n] || '')}</b><small>${what}</small></div></div>",
-"    $('rhTip').innerHTML = `<div class=\"rh-tip-in\"><span class=\"rh-tip-art\">${artSVG(n)}</span><div><b>Surah ${esc(NAME[n] || '')}</b><small>${what}</small></div></div>"
-],
-[
-"      <div class=\"rh-tip-acts\">${story ? `<a class=\"btn ghost small\" href=\"#${story.slug}\">قصتها</a>` : ''}${has ? `<a class=\"btn ghost small\" href=\"#jalsa/s/${n}\">جلسة فيها</a>` : ''}<a class=\"btn ghost small\" href=\"#lataif/s/${n}\">لطائفها</a></div>`;",
-"      <div class=\"rh-tip-acts\">${story ? `<a class=\"btn ghost small\" href=\"#${story.slug}\">Its story</a>` : ''}${has ? `<a class=\"btn ghost small\" href=\"#jalsa/s/${n}\">A session</a>` : ''}<a class=\"btn ghost small\" href=\"#lataif/s/${n}\">Its gems</a></div>`;"
-],
-[
 "    h += `<section class=\"rh-back\" id=\"rhBack\"><button class=\"rh-x\" type=\"button\" id=\"rhHush\" aria-label=\"سكّر\">${I.x}</button>",
 "    h += `<section class=\"rh-back\" id=\"rhBack\"><button class=\"rh-x\" type=\"button\" id=\"rhHush\" aria-label=\"Close\">${I.x}</button>"
 ],
@@ -362,10 +294,6 @@
 [
 "      ${last ? `<a class=\"rh-back-last\" href=\"#${last.h}\"><span class=\"rh-back-art\">${last.n ? artSVG(last.n) : I.spark}</span><span><small>آخر مرة وقفت عند</small><b>${esc(last.t)}</b><small>${left ? `باقي لك ${minutes(left)} تقريبًا` : esc(last.s || '')}</small></span><span class=\"rh-go\">${I.play}كمّل</span></a>` : ''}",
 "      ${last ? `<a class=\"rh-back-last\" href=\"#${last.h}\"><span class=\"rh-back-art\">${last.n ? artSVG(last.n) : I.spark}</span><span><small>Last time you stopped at</small><b>${esc(last.t)}</b><small>${left ? `About ${minutes(left)} left` : esc(last.s || '')}</small></span><span class=\"rh-go\">${I.play}Continue</span></a>` : ''}"
-],
-[
-"      ${deed ? `<div class=\"rh-deedq\" id=\"rhDeed\"><p><small>عمل ${ago(deed.at) === 'أمس' ? 'أمس' : ago(deed.at)}: سويته؟</small>${prose(deed.t)}</p><div><button class=\"chip\" type=\"button\" data-did=\"1\">إيه، الحمد لله</button><button class=\"chip\" type=\"button\" data-did=\"0\">لا، بحاول</button></div></div>` : ''}",
-"      ${deed ? `<div class=\"rh-deedq\" id=\"rhDeed\"><p><small>${ago(deed.at) === 'Yesterday' ? 'Yesterday\\'s deed' : 'Your deed from ' + ago(deed.at)}: did you do it?</small>${prose(deed.t)}</p><div><button class=\"chip\" type=\"button\" data-did=\"1\">Yes, thank God</button><button class=\"chip\" type=\"button\" data-did=\"0\">Not yet, I'll try</button></div></div>` : ''}"
 ],
 [
 "      ${lastNote ? `<a class=\"rh-back-note\" href=\"#daftar\"><small>فكرتك آخر مرة${lastNote.where ? ' · ' + esc(lastNote.where) : ''}</small><span>${esc(lastNote.t.length > 120 ? lastNote.t.slice(0, 118) + '…' : lastNote.t)}</span></a>` : ''}",
@@ -396,20 +324,12 @@
 "    ${last && last.k !== 'story' && !h.includes('rh-back-last') ? `<a class=\"rh-resume\" href=\"#${last.h}\"><span>${I.play}</span><span><b>Pick up where you left off</b><small>${esc(last.t)}</small></span>${I.chev}</a>` : ''}"
 ],
 [
-"    dq.innerHTML = `<p class=\"rh-deed-ok\">${b.dataset.did === '1' ? 'الله يتقبّل منك.' : 'ولا يهمك، المهم النية. جرّبها اليوم.'}</p>`;",
-"    dq.innerHTML = `<p class=\"rh-deed-ok\">${b.dataset.did === '1' ? 'May Allah accept it from you.' : 'No worries, the intention counts. Give it a try today.'}</p>`;"
-],
-[
 "    host.innerHTML = '<div class=\"rh-ses\"><p class=\"rh-loading\">لحظة...</p></div>';",
 "    host.innerHTML = '<div class=\"rh-ses\"><p class=\"rh-loading\">One moment...</p></div>';"
 ],
 [
 "  if (h === 'daftar') { document.title = 'دفتر تدبري'; return renderDaftar(); }",
 "  if (h === 'daftar') { document.title = 'My Notebook'; return renderDaftar(); }"
-],
-[
-"  if (h === 'khareeta') { document.title = 'خريطتك'; return renderMap(); }",
-"  if (h === 'khareeta') { document.title = 'Your Map'; return renderMap(); }"
 ],
 [
 "  el.innerHTML = `<div class=\"rh-take\"><p class=\"rh-take-k\">${I.pen}قبل ما تطلع</p><p class=\"rh-take-t\">وش الفكرة اللي بتاخذها من ${esc(s.name)}؟</p>",

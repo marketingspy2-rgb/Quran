@@ -1,10 +1,10 @@
 // The guided layer for a visitor (رحلة الزائر): one question on the home screen («وش تحتاج اليوم؟») that sends
 // the reader somewhere useful, a guided «جلسة» built from a daily-tadabbur day (the verse, its meaning, a لطيفة on
 // the same verses, a question, a deed, and one sentence to keep), one notebook that gathers everything the reader
-// wrote anywhere in the app (#daftar), a welcome-back card, and a calm map of the 114 surahs (#khareeta).
-// Routes: #jalsa (today's session), #jalsa/<day 1-365>, #jalsa/s (pick a surah), #daftar, #khareeta.
+// wrote anywhere in the app (#daftar), and a welcome-back card.
+// Routes: #jalsa (today's session), #jalsa/<day 1-365>, #jalsa/s (pick a surah), #daftar.
 // It writes no religious text of its own: every verse, meaning, لطيفة and question comes from the reviewed sections.
-// Everything stays on this device. It reads the other sections' saved state (read-only) to draw the notebook and map.
+// Everything stays on this device. It reads the other sections' saved state (read-only) to draw the notebook.
 const RIHLA = (() => {
 'use strict';
 const $ = id => document.getElementById(id);
@@ -22,7 +22,7 @@ const BY_SLUG = Object.fromEntries(STORIES.map(s => [s.slug, s]));
 
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-rihla-v1';
-const st = { notes: [], sess: {}, deed: null, trail: [], seen: 0, hush: '' };
+const st = { notes: [], sess: {}, trail: [], seen: 0, hush: '' };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 let saveT = 0;
 const saveNow = () => { clearTimeout(saveT); try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
@@ -52,7 +52,6 @@ const I = {
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.5s-7.5-4.4-7.5-9.7A4.2 4.2 0 0112 7.4a4.2 4.2 0 017.5 2.4c0 5.3-7.5 9.7-7.5 9.7z"/></svg>',
   spark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/></svg>',
   play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>',
-  map: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>',
   trash: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/></svg>',
 };
 
@@ -165,7 +164,6 @@ function renderSession(n) {
 function drawSession(d, e, lt) {
   const mins = sessionMins(e, lt);
   const sName = NAME[d.u] || d.s;
-  const deedOn = st.deed && st.deed.n === d.n;
   const mine = (T().state.notes[d.n] || {}).t || '';
   const steps = [
     { k: 'الآية', html: `<figure class="rh-fig">${artSVG(d.u)}<span class="rh-fig-shade"></span><figcaption>
@@ -181,9 +179,7 @@ function drawSession(d, e, lt) {
       <p class="rh-hint">ما فيه جواب صح وغلط. خذ نص دقيقة وفكّر.</p>
       <div class="rh-breath" aria-hidden="true"><i></i></div>
       <label class="rh-note"><span>${I.pen}اكتب جوابك لو تحب (يبقى عندك بس)</span><textarea id="rhAns" rows="3" maxlength="4000" placeholder="اللي في خاطري...">${esc(mine)}</textarea></label></div>` });
-  steps.push({ k: 'عمل اليوم', html: `<p class="rh-step-k">من الآية للفعل</p><p class="rh-deed">${prose(e.am)}</p>
-      <button type="button" class="rh-commit" id="rhCommit" aria-pressed="${deedOn}"><i>${I.check}</i><span>${deedOn ? 'بسويها اليوم إن شاء الله' : 'بسويها اليوم'}</span></button>
-      <p class="rh-hint">بكرة نسألك: سويتها؟ بدون عدّاد، بس تذكير.</p>` });
+  steps.push({ k: 'عمل اليوم', html: `<p class="rh-step-k">من الآية للفعل</p><p class="rh-deed">${prose(e.am)}</p>` });
   const sugg = [d.t].concat(lt && !/[؟?]$/.test(lt.title) ? [lt.title.replace(/«|»/g, '')] : []).filter((x, i, a) => a.indexOf(x) === i);
   steps.push({ k: 'خذها معك', html: `<p class="rh-step-k">آخر خطوة · قبل ما تطلع</p><h2 class="rh-h">وش الفكرة اللي بتاخذها معك؟</h2>
       <p class="rh-hint">بكلماتك انت، ولو سطر واحد. بتنحفظ في دفترك.</p>
@@ -221,13 +217,6 @@ function drawSession(d, e, lt) {
   if (w) w.onclick = () => { const m = $('rhWMean'), open = m.hidden; m.hidden = !open; w.setAttribute('aria-expanded', String(open)); };
   const ans = $('rhAns');
   ans.oninput = () => T().setNote(d.n, ans.value);
-  const commit = $('rhCommit');
-  commit.onclick = () => {
-    const on = !(st.deed && st.deed.n === d.n);
-    st.deed = on ? { n: d.n, t: e.am, at: today() } : null; saveNow();
-    commit.setAttribute('aria-pressed', String(on));
-    commit.querySelector('span').textContent = on ? 'بسويها اليوم إن شاء الله' : 'بسويها اليوم';
-  };
   const keep = $('rhKeep');
   host.querySelectorAll('.rh-sugg .chip').forEach(b => b.onclick = () => { keep.value = b.textContent; keep.focus(); });
   const finish = saved => {
@@ -245,7 +234,6 @@ function drawSession(d, e, lt) {
       ${nextDay ? `<p class="rh-tomorrow">جلسة بكرة: ${esc(nextDay.t)}</p>` : ''}
       <div class="rh-acts"><a class="btn primary" href="#home">الرئيسية</a></div>`;
     go(secs.length - 1);
-    if (api.confetti && !still()) api.confetti([`hsl(${d.j.hue} 70% 55%)`, `hsl(${(d.j.hue + 40) % 360} 75% 62%)`, '#ffffff']);
   };
   $('rhSave').onclick = () => {
     const t = keep.value.trim();
@@ -326,60 +314,20 @@ function wireNew() {
   form.onsubmit = ev => { ev.preventDefault(); const t = $('dfText').value.trim(); if (!t) return; addNote({ t, k: 'free', where: 'فكرة حرّة' }); dfFilter = 'all'; renderDaftar(); if (api.toast) api.toast('انحفظت في دفترك'); };
 }
 
-// ---------- the map of the 114 surahs ----------
-function depth() {
-  const lv = {}; const up = (n, k) => { if (n >= 1 && n <= 114) lv[n] = Math.max(lv[n] || 0, k); };
-  const p = other('qisas-v2').p || {};
-  for (const [slug, v] of Object.entries(p)) { const s = BY_SLUG[slug]; if (s && (v.done || v.max > 0.3)) up(s.num, 1); }
-  for (const d of T().days) if (T().isDone(d.n)) up(d.u, 2);
-  for (const id of Object.keys(other('qisas-lataif-v1').read || {})) up(+id.split('-')[0], 2);
-  for (const n of allNotes()) if (n.s) up(n.s, 3);
-  return lv;
-}
-function renderMap() {
-  const lv = depth();
-  const counts = [0, 0, 0, 0]; for (let n = 1; n <= 114; n++) counts[lv[n] || 0]++;
-  const read = 114 - counts[0], notes = allNotes().length;
-  const td = T().state.done || {};
-  const jDone = T().journeys.map(j => [j, j.days.filter(d => td[d.n]).length]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]);
-  const lines = [];
-  if (read) lines.push(`عشت مع <b>${read === 1 ? 'سورة وحدة' : read === 2 ? 'سورتين' : read <= 10 ? AR(read) + ' سور' : AR(read) + ' سورة'}</b>`);
-  if (notes) lines.push(`وكتبت <b>${ideas(notes)}</b> في دفترك`);
-  if (jDone[0]) lines.push(`ومشيت <b>${AR(jDone[0][1])} ${jDone[0][1] === 1 ? 'يوم' : jDone[0][1] === 2 ? 'يومين' : jDone[0][1] <= 10 ? 'أيام' : 'يوم'}</b> من رحلة ${esc(jDone[0][0].name)}`);
-  host.innerHTML = `<div class="rh-page"><header class="rh-head"><a class="round" href="#journey" aria-label="رجوع">${I.back}</a><div><p class="hello">وش صار بينك وبين القرآن</p><h1 class="h-title">خريطتك</h1></div></header>
-    <p class="rh-sub">كل مربع سورة، من الفاتحة إلى الناس. يتلوّن على قد ما عشت معها، مو على قد ما أسرعت.</p>
-    <div class="rh-legend"><span><i class="l0"></i>للحين</span><span><i class="l1"></i>قريت قصتها</span><span><i class="l2"></i>تدبّرت فيها</span><span><i class="l3"></i>كتبت فيها فكرة</span></div>
-    <div class="rh-grid" id="rhGrid">${Array.from({ length: 114 }, (_, i) => i + 1).map(n => `<button type="button" class="rh-t l${lv[n] || 0}" data-n="${n}" style="--i:${n}" aria-label="سورة ${esc(NAME[n] || '')}"><span>${AR(n)}</span></button>`).join('')}</div>
-    <div class="rh-tip" id="rhTip"><p class="rh-hint">اضغط على أي مربع.</p></div>
-    <p class="rh-sum">${lines.length ? lines.join('، ') + '.' : 'خريطتك تنتظر أول سورة. كل قصة تقرأها، وكل جلسة، وكل فكرة تكتبها، تلوّن مربع.'}</p>
-    ${jDone.length ? `<h2 class="rh-h2">معاني تكررت معك</h2><div class="rh-themes">${jDone.slice(0, 6).map(([j]) => `<a class="chip" href="#tadabbur/j/${j.id}" style="--h:${j.hue}">${esc(j.name)}</a>`).join('')}</div>` : ''}
-    <p class="draft-note">ما فيه نقاط ولا ترتيب بين الناس. الخريطة على جهازك بس.</p></div>`;
-  $('rhGrid').onclick = ev => {
-    const b = ev.target.closest('.rh-t'); if (!b) return;
-    host.querySelectorAll('.rh-t.sel').forEach(x => x.classList.remove('sel')); b.classList.add('sel');
-    const n = +b.dataset.n, l = lv[n] || 0, story = FIRST[n], has = daysOfSurah(n).length;
-    const what = ['لسه ما بدأت فيها', 'قريت قصتها', 'تدبّرت فيها', 'كتبت فيها فكرة'][l];
-    $('rhTip').innerHTML = `<div class="rh-tip-in"><span class="rh-tip-art">${artSVG(n)}</span><div><b>سورة ${esc(NAME[n] || '')}</b><small>${what}</small></div></div>
-      <div class="rh-tip-acts">${story ? `<a class="btn ghost small" href="#${story.slug}">قصتها</a>` : ''}${has ? `<a class="btn ghost small" href="#jalsa/s/${n}">جلسة فيها</a>` : ''}<a class="btn ghost small" href="#lataif/s/${n}">لطائفها</a></div>`;
-  };
-}
-
 // ---------- the home: one question, and a welcome back ----------
 // el gets the «welcome back» card; needEl (when given) gets «وش تحتاج اليوم؟», so home can put the hero between them.
 function home(el, needEl) {
   if (!el) return;
   const last = lastPlace();
   const back = Date.now() - (st.seen || 0) > 4 * 3600e3 && st.seen;
-  const deed = st.deed && st.deed.at !== today() ? st.deed : null;
   const td = T().todayDay();
   const lastNote = allNotes()[0];
   let h = '';
-  if (back && st.hush !== today() && (last || deed || lastNote)) {
+  if (back && st.hush !== today() && (last || lastNote)) {
     const left = last && last.k === 'story' ? storyLeft(last.h) : null;
     h += `<section class="rh-back" id="rhBack"><button class="rh-x" type="button" id="rhHush" aria-label="سكّر">${I.x}</button>
       <p class="rh-back-k">هلا فيك من جديد</p>
       ${last ? `<a class="rh-back-last" href="#${last.h}"><span class="rh-back-art">${last.n ? artSVG(last.n) : I.spark}</span><span><small>آخر مرة وقفت عند</small><b>${esc(last.t)}</b><small>${left ? `باقي لك ${minutes(left)} تقريبًا` : esc(last.s || '')}</small></span><span class="rh-go">${I.play}كمّل</span></a>` : ''}
-      ${deed ? `<div class="rh-deedq" id="rhDeed"><p><small>عمل ${ago(deed.at) === 'أمس' ? 'أمس' : ago(deed.at)}: سويته؟</small>${prose(deed.t)}</p><div><button class="chip" type="button" data-did="1">إيه، الحمد لله</button><button class="chip" type="button" data-did="0">لا، بحاول</button></div></div>` : ''}
       ${lastNote ? `<a class="rh-back-note" href="#daftar"><small>فكرتك آخر مرة${lastNote.where ? ' · ' + esc(lastNote.where) : ''}</small><span>${esc(lastNote.t.length > 120 ? lastNote.t.slice(0, 118) + '…' : lastNote.t)}</span></a>` : ''}
     </section>`;
   }
@@ -399,17 +347,10 @@ function home(el, needEl) {
   st.seen = Date.now(); save();
   const hush = $('rhHush');
   if (hush) hush.onclick = () => { st.hush = today(); saveNow(); const b = $('rhBack'); if (still()) b.remove(); else b.animate([{ opacity: 1 }, { opacity: 0, transform: 'translateY(-6px)' }], { duration: 200 }).finished.then(() => b.remove()); };
-  const dq = $('rhDeed');
-  if (dq) dq.onclick = ev => {
-    const b = ev.target.closest('[data-did]'); if (!b) return;
-    if (b.dataset.did === '1') T().setAct(st.deed.n, true);
-    dq.innerHTML = `<p class="rh-deed-ok">${b.dataset.did === '1' ? 'الله يتقبّل منك.' : 'ولا يهمك، المهم النية. جرّبها اليوم.'}</p>`;
-    st.deed = null; saveNow();
-  };
 }
 
 // ---------- entry points used by app.js ----------
-const owns = h => h === 'jalsa' || h.startsWith('jalsa/') || h === 'daftar' || h === 'khareeta';
+const owns = h => h === 'jalsa' || h.startsWith('jalsa/') || h === 'daftar';
 const deep = h => h.startsWith('jalsa') && h !== 'jalsa/s';
 async function show(h, a) {
   api = a || {}; host = $('rihla'); sub = h;
@@ -434,7 +375,6 @@ async function show(h, a) {
   }
   if ((m = /^jalsa\/(\d+)$/.exec(h))) return renderSession(+m[1]);
   if (h === 'daftar') { document.title = 'دفتر تدبري'; return renderDaftar(); }
-  if (h === 'khareeta') { document.title = 'خريطتك'; return renderMap(); }
 }
 
 // The box at the end of a story: one sentence to keep from it.
@@ -451,5 +391,5 @@ function storyEnd(el, s) {
     if (api.toast) api.toast('انحفظت في دفترك');
   };
 }
-return { owns, deep, show, home, track, storyEnd, setApi: a => { api = a; }, _state: st };
+return { owns, deep, show, home, track, storyEnd, hasNotes: () => allNotes().length > 0, setApi: a => { api = a; }, _state: st };
 })();

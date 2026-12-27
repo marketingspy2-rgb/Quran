@@ -28,10 +28,6 @@
 "${k ? 'Then' : 'Start here'}"
 ],
 [
-"<small>العب</small><b>أي كلمة تناسب؟</b>",
-"<small>Play</small><b>Which word fits?</b>"
-],
-[
 "aria-label=\"درجة الفرق\"><h2 class=\"x-h2\">كل فرق وله درجة<small>عشان تعرف وش اللي ثابت ووش اللي فيه خلاف</small></h2>",
 "aria-label=\"How strong each difference is\"><h2 class=\"x-h2\">Every difference has a grade<small>So you know what is settled and what scholars differ on</small></h2>"
 ],
@@ -80,75 +76,11 @@
 "<span class=\"sw-k\">Related differences</span>"
 ],
 [
-"<small>جرّب نفسك</small>أي كلمة تناسب الآية؟",
-"<small>Test yourself</small>Which word fits the ayah?"
-],
-[
 "aria-label=\"رجوع\"",
 "aria-label=\"Back\""
 ],
 [
 "<h1 class=\"x-h1\">${esc(d.daraja[k])}: ${AR(list.length)}</h1>",
 "<h1 class=\"x-h1\">${esc(d.daraja[k])}: ${list.length}</h1>"
-],
-[
-"<span class=\"sw-blank\" aria-label=\"كلمة ناقصة\">؟</span>",
-"<span class=\"sw-blank\" aria-label=\"Missing word\">?</span>"
-],
-[
-"<span class=\"x-qcount\">${AR(P.i + 1)} من ${AR(P.qs.length)}</span>",
-"<span class=\"x-qcount\">${P.i + 1} of ${P.qs.length}</span>"
-],
-[
-"<h2 class=\"x-qask\">أي كلمة جت في الآية؟</h2>",
-"<h2 class=\"x-qask\">Which word is in the ayah?</h2>"
-],
-[
-"<figure class=\"x-qverse sw-qverse\"><blockquote>${blank}</blockquote><figcaption>سورة ${d.names[sw.s - 1]} · ${ayahLabel(sw.a)}</figcaption></figure>",
-"<figure class=\"x-qverse sw-qverse\"><blockquote lang=\"ar\" dir=\"rtl\">${blank}</blockquote><span class=\"v-en\" data-saheeh=\"${sw.s}:${sw.a}\" hidden></span><figcaption>Surah ${d.names[sw.s - 1]} · ${ayahLabel(sw.a)}</figcaption></figure>"
-],
-[
-"<button class=\"x-opt\" type=\"button\" data-k=\"${k}\">${esc(bare(o.w))}</button>",
-"<button class=\"x-opt\" type=\"button\" data-k=\"${k}\" lang=\"ar\">${esc(bare(o.w))}</button>"
-],
-[
-"if (bl) { bl.outerHTML = `<mark class=\"sw-w on\">${esc(sw.w)}</mark>`; }",
-"if (bl) { bl.outerHTML = `<mark class=\"sw-w on\">${esc(sw.w)}</mark>`; }\n    { const en = K.root().querySelector('.sw-qverse .v-en'); if (en) en.hidden = false; }"
-],
-[
-"${Q.ok ? 'صح، ما شاء الله' : `لا، الآية قالت «${esc(sw.w)}»`}",
-"${Q.ok ? \"Right, masha'Allah\" : `No, the ayah says <span lang=\"ar\">${esc(sw.w)}</span>`}"
-],
-[
-"<p>لو جت «${esc(sw.to)}» مكانها: ${prose(sw.why)}</p>",
-"<p>If <span lang=\"ar\">${esc(sw.to)}</span> came in its place: ${prose(sw.why)}</p>"
-],
-[
-"الفرق كامل: ${wordsLine(e)}",
-"The full difference: ${wordsLine(e)}"
-],
-[
-"${last ? 'شوف نتيجتك' : 'اللي بعدها'}",
-"${last ? 'See your score' : 'Next'}"
-],
-[
-"const line = score === n ? 'كاملة! عينك صارت تلقط الفرق' : score >= n * 0.7 ? 'ممتاز، قريب من الكمال' : score >= n * 0.4 ? 'بداية حلوة، وكل جولة تفتح لك فروق جديدة' : 'عادي، هالفروق دقيقة فعلًا. اقرأها وارجع جرّب';",
-"const line = score === n ? 'A perfect round! Your eye now catches the difference' : score >= n * 0.7 ? 'Excellent, nearly perfect' : score >= n * 0.4 ? 'A good start, and every round opens new differences' : \"That's fine, these differences really are fine ones. Read them and try again\";"
-],
-[
-"<p class=\"x-qend-n\">${AR(score)}<span>/${AR(n)}</span></p>",
-"<p class=\"x-qend-n\">${score}<span>/${n}</span></p>"
-],
-[
-"<h3 class=\"x-h3\">اقرأ فرقها</h3>",
-"<h3 class=\"x-h3\">Read the ones you missed</h3>"
-],
-[
-">جولة ثانية</a>",
-">Another round</a>"
-],
-[
-">رجوع للفروق</a>",
-">Back to the differences</a>"
 ]
 ]

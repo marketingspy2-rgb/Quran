@@ -12,12 +12,10 @@ html[dir=ltr] .rh-wmean b[lang=ar]{text-align:right;font-size:22px}
 /* English sentences are longer than the Arabic: a calmer size for the big lines */
 html[dir=ltr] .rh-ask-q, html[dir=ltr] .rh-deed{font-size:20px;line-height:1.55}
 html[dir=ltr] .rh-prose p{line-height:1.75}
-html[dir=ltr] .rh-sum{line-height:1.75}
 html[dir=ltr] .rh-need h2{font-size:24px}
 /* corner marks placed with a physical left in right to left */
 html[dir=ltr] .rh-x{left:auto;right:10px}
 html[dir=ltr] .rh-back-k{padding-right:36px}
 html[dir=ltr] .rh-surah.done::after{left:auto;right:6px}
-/* small spacing for the English line under the notebook search, and centred theme chips on the map */
+/* small spacing for the English line under the notebook search */
 html[dir=ltr] #rihla .search + .rh-sub{margin-top:10px}
-html[dir=ltr] .rh-themes .chip{display:inline-flex;align-items:center}

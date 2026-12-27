@@ -76,10 +76,6 @@
 "<span>${e.g === 'khusum' ? 'Their parable' : 'In the picture'}</span><span>${e.g === 'khusum' ? \"The Qur'an's answer\" : 'In reality'}</span>"
 ],
 [
-"`<span class=\"pill\">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`}</span>`",
-"`<span class=\"pill\">${read ? `Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`}</span>`"
-],
-[
 "<span class=\"mt-tab-a\">${esc(r[0])}</span><i aria-hidden=\"true\"></i><span class=\"mt-tab-b\">${esc(r[1])}</span>",
 "<span class=\"mt-tab-a\">${prose(r[0])}</span><i aria-hidden=\"true\"></i><span class=\"mt-tab-b\">${prose(r[1])}</span>"
 ],
@@ -808,5 +804,6 @@
 "'and provision'"
 ],
 ["aria-label=\"شارك المشهد\"", "aria-label=\"Share the scene\""],
-["map(x => x.n))].join('، '), id: 'mtf'", "map(x => x.n))].join(', '), id: 'mtf'"]
+["map(x => x.n))].join('، '), id: 'mtf'", "map(x => x.n))].join(', '), id: 'mtf'"],
+["<span class=\"pill\">${AR(d.items.length)} مدخل</span>", "<span class=\"pill\">${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}</span>"]
 ]

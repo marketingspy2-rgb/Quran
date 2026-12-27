@@ -108,7 +108,7 @@ $('main').insertAdjacentHTML('beforeend', `
   <div class="sheet-body">
     <div id="prBody" class="prose"></div>
     <div class="finish" id="prAfter">
-      <div class="finish-card"><div class="finish-art" id="prFinArt"></div><div class="finish-in"><div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><p class="finish-t" id="prDone"></p><p class="finish-s" id="prDoneSub"></p></div></div>
+      <div class="finish-card"><div class="finish-art" id="prFinArt"></div><div class="finish-in"><div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><p class="finish-t" id="prDone"></p></div></div>
       <a class="next-card" id="prNext" href="#"><div class="next-art" id="prNextArt"></div><div class="next-in"><span class="kicker" id="prNextK"></span><span class="t" id="prNextT"></span><span class="s" id="prNextS"></span></div>${CHEV}</a>
       <div class="acts"><a class="btn primary" id="prAll" href="#">كل الفصول</a><a class="btn ghost" href="#prophets">قصص الأنبياء</a></div>
       <p class="p-draft">الآيات من نص المصحف مباشرة، اضغط على أي آية وتشوف مكانها.</p>
@@ -191,8 +191,10 @@ function storyCard(s) {
   const dn = doneCount(s), n = s.ch.length;
   let badge = '';
   if (dn === n) badge = '<span class="card-badge"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>';
-  else if (n > 1) badge = `<span class="card-badge">${dn ? AR(dn) + '/' + AR(n) : count(n, 'فصل', 'فصلين', 'فصول', 'فصل')}</span>`;
-  const bar = dn && dn < n ? `<span class="card-prog"><i style="width:${Math.round(dn / n * 100)}%"></i></span>` : '';
+  else if (n > 1) badge = `<span class="card-badge">${count(n, 'فصل', 'فصلين', 'فصول', 'فصل')}</span>`;
+  // (the bar is where the reader stopped in the chapter that comes next, not how many chapters are done)
+  const p = dn < n && ps.p[pk(s.id, nextCh(s))], pct = p && !p.done ? Math.round(p.max * 100) : 0;
+  const bar = pct > 3 ? `<span class="card-prog"><i style="width:${pct}%"></i></span>` : '';
   return `<a class="card" href="#p/${s.id}"><span class="card-art">${art(s.id)}${badge}<span class="card-name">${esc(s.name)}</span>${bar}</span><span class="card-sub">${esc(s.tagline)}</span></a>`;
 }
 function upNext() {
@@ -215,7 +217,7 @@ function renderHome() {
       ${pct > 3 ? `<span class="bar"><i style="width:${pct}%"></i></span>` : ''}
       <span class="hero-row"><span class="hero-go">${PLAY}${pct > 3 ? 'كمّل' : 'ابدأ القصة'}</span><span class="hero-meta">${minutes(c.min)}</span></span></span></a>`;
   } else {
-    html += `<a class="hero" href="#prophets/duas">${art('muhammad-madinah')}<span class="hero-shade"></span><span class="hero-in"><span class="pill">ما شاء الله</span><span class="hero-t">خلصت القصص كلها</span><span class="hero-s">ترجع لأي قصة متى ما بغيت، أو مر على أدعية الأنبياء.</span></span></a>`;
+    html += `<a class="hero" href="#prophets/duas">${art('muhammad-madinah')}<span class="hero-shade"></span><span class="hero-in"><span class="pill">بنص القرآن، كلمة كلمة</span><span class="hero-t">أدعية الأنبياء</span><span class="hero-s">وش قالوا لربهم في أصعب لحظاتهم، بنص القرآن، ومتى قالوه.</span></span></a>`;
   }
   html += `<p class="p-lead">القرآن ما حكى قصة النبي في مكان واحد. وزّعها على سور كثيرة، وكل سورة تاخذ منها اللي يخدم موضوعها. هنا نجمع لك القصة من كل السور بترتيب أحداثها، ونوريك ليش كل سورة حكتها بطريقتها.</p>`;
 
@@ -267,7 +269,7 @@ function pick(id, user) {
   const surahs = new Set(s.apps.map(a => a.s)).size;
   $('pTlCard').innerHTML = `<div class="tl-card"><a class="tl-art" href="#p/${s.id}" aria-hidden="true" tabindex="-1">${art(s.id)}</a><div class="tl-in">
     <p class="tl-k">${AR(idx)} من ${AR(D.prophets.length)}${s.people ? ' · ' + esc(s.people) : ''}</p><h3>${esc(s.title)}</h3><p class="tl-s">${esc(s.tagline)}</p>
-    <div class="p-chips"><span>${count(surahs, 'سورة وحدة', 'سورتين', 'سور', 'سورة')}</span><span>${count(n, 'فصل', 'فصلين', 'فصول', 'فصل')}</span><span>${minutes(s.min)}</span>${dn ? `<span>خلصت ${AR(dn)} من ${AR(n)}</span>` : ''}</div>
+    <div class="p-chips"><span>${count(surahs, 'سورة وحدة', 'سورتين', 'سور', 'سورة')}</span><span>${count(n, 'فصل', 'فصلين', 'فصول', 'فصل')}</span><span>${minutes(s.min)}</span></div>
     <a class="btn primary small" href="#p/${s.id}">${dn === n ? 'افتحها مرة ثانية' : dn ? 'كمّل القصة' : 'افتح القصة'}</a></div></div>`;
   if (el) { const box = $('pTl'), r = el.getBoundingClientRect(), b = box.getBoundingClientRect(); box.scrollBy({ left: r.left + r.width / 2 - (b.left + b.width / 2), behavior: user && !reduce ? 'smooth' : 'auto' }); }
 }
@@ -450,7 +452,6 @@ async function openChapter(s, n) {
   body.innerHTML = Array.from({ length: 7 }, (_, i) => `<div class="skel" style="width:${[96, 88, 92, 70, 94, 84, 60][i]}%"></div>`).join('');
   $('prAfter').classList.toggle('done', p.done);
   $('prDone').textContent = n === s.ch.length ? 'خلصت قصة ' + s.name : 'خلصت ' + chName(n);
-  $('prDoneSub').textContent = '';
   const nx = $('prNext');
   if (n < s.ch.length) {
     const d = s.ch[n]; nx.hidden = false; nx.href = `#p/${s.id}/${n + 1}`;
@@ -482,9 +483,7 @@ function updateDock() {
 function finish(s, n) {
   const p = prog(pk(s.id, n)); if (p.done) return;
   p.done = true; p.max = 1; saveNow();
-  $('prDoneSub').textContent = storyDone(s) ? `خلصت فصولها كلها · ${AR(D.stories.filter(storyDone).length)} من ${AR(D.stories.length)} قصة` : `${AR(doneCount(s))} من ${AR(s.ch.length)} فصول`;
   $('prAfter').classList.add('done');
-  if (window.qisasConfetti && (storyDone(s) || n === 1)) window.qisasConfetti(LOOK[s.id].slice(1).concat(['#ffffff']));
   updateDock();
 }
 let lastY = 0;

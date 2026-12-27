@@ -44,16 +44,8 @@
 "return { s: last, k: 'Pick up where you left off' };"
 ],
 [
-"k: STORIES.some(x => isDone(x.slug)) ? 'اللي بعدها في رحلتك' : 'ابدأ من هنا' };",
-"k: STORIES.some(x => isDone(x.slug)) ? 'Next on your journey' : 'Start here' };"
-],
-[
 "${pct > 3 ? 'كمّل' : 'ابدأ القصة'}</span><span class=\"hero-meta\">${minutes(s.min)}${s.audio ? ' · تقرأها أو تسمعها' : ''}",
 "${pct > 3 ? 'Continue' : 'Start the story'}</span><span class=\"hero-meta\">${minutes(s.min)}${s.audio ? ' · read it or listen' : ''}"
-],
-[
-"<span class=\"pill\">ما شاء الله</span><span class=\"hero-t\">خلصت المصحف كامل</span><span class=\"hero-s\">من الناس لين الفاتحة. تقدر ترجع لأي قصة متى ما بغيت.</span>",
-"<span class=\"pill\">Masha'Allah</span><span class=\"hero-t\">You finished the whole mushaf</span><span class=\"hero-s\">From An-Nas all the way to Al-Fatihah. Come back to any story whenever you like.</span>"
 ],
 [
 "shelf('اللي بعدها', 'بالترتيب، سورة ورا سورة', ahead);",
@@ -88,36 +80,8 @@
 "['eps', 'In episodes',"
 ],
 [
-"(doneN ? `خلصت ${AR(doneN)} من ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'مع المصحف · ' : ''}",
-"(doneN ? `Finished ${doneN} of ${unitsLabel(g, n)}` : `${g.eps[0].pg ? 'With the mushaf · ' : ''}"
-],
-[
-"<span>سورة خلصتها</span>",
-"<span>surahs finished</span>"
-],
-[
-"<span>دقيقة قراءة</span>",
-"<span>minutes of reading</span>"
-],
-[
-"<span>أيام ورا بعض</span>",
-"<span>days in a row</span>"
-],
-[
-"${done ? '، خلصتها' : ''}",
-"${done ? ', finished' : ''}"
-],
-[
-"'<span class=\"here\">انت هنا</span>'",
-"'<span class=\"here\">You are here</span>'"
-],
-[
 "'خلصت سورة ' + s.name : 'وصلت لآخر سورة ' + s.name;",
 "'You finished Surah ' + s.name : 'You reached the end of Surah ' + s.name;"
-],
-[
-"`قريت صفحاتها كلها مع المصحف، ${all}` : `خلصت ${AR(read)} من ${all}، والباقي تلقاه في شريط الصفحات فوق`;",
-"`You read all its pages with the mushaf, ${all}` : `You finished ${read} of ${all}; the rest are in the page strip above`;"
 ],
 [
 "pg ? 'سورة ' + s.name + ' · مع المصحف · ' + juzLabel(s.juz)\n    : 'سورة ' + s.name + (eps.length > 1 ? ' · الحلقة ' + ORD[s.ep] + ' من ' + AR(eps.length) : '') + ' · ' + juzLabel(s.juz);",
@@ -166,10 +130,6 @@
 [
 ".replace(/[.،:؛!؟«»\"\\s]/g, '')",
 ".replace(/[.,:;!?“”\"\\s]/g, '')"
-],
-[
-"`أضفت ${minutes(s.min)} لرحلتك · ${AR(doneN)} من ${AR(STORIES.length)} قصة`;",
-"`You added ${minutes(s.min)} to your journey · ${doneN} of ${STORIES.length} stories`;"
 ],
 [
 "on ? 'وقّف' : si > 0 ? 'كمّل' : 'اسمعها'; btn.setAttribute('aria-label', on ? 'إيقاف مؤقت' : 'استمع');",
@@ -344,50 +304,6 @@
 "    $('gSrc').textContent = 'Saheeh International'; $('gSrc').hidden = false;\n    if ($('gCard')) { const s0 = bySlug[cur]; $('gCard').hidden = !HAS_SHARE; $('gCard').onclick = () => { closeGloss(); SHARE.open(s0 && s0.num === keys[0][0] ? ayahSpec(s0, el) : { k: 'verse', at: atOf(el), label: 'Ayah', num: keys[0][0], link: cur || location.hash.slice(1), id: 'v' + el.dataset.r }); }; }"
 ],
 [
-"AR(sk) + (sk === 1 ? ' يوم' : sk === 2 ? ' يومين' : sk <= 10 ? ' أيام' : ' يوم') : '');",
-"sk + (sk === 1 ? ' day' : ' days') : '');"
-],
-[
-"sk ? 'رحلتي، ' + AR(sk) + ' أيام ورا بعض' : 'رحلتي'",
-"sk ? 'My journey, ' + sk + (sk === 1 ? ' day' : ' days in a row') : 'My journey'"
-],
-[
-"['#an-nas', 'سورة الناس', 'أول قصة، ٦ دقائق'],",
-"['#an-nas', 'Surah An-Nas', 'Your first story, a few minutes'],"
-],
-[
-"['#al-falaq', 'سورة الفلق', 'أختها، وقصة الصبح'],",
-"['#al-falaq', 'Surah Al-Falaq', 'Its sister surah, and the story of daybreak'],"
-],
-[
-"['#al-ikhlas', 'سورة الإخلاص', 'أربع آيات، وسؤال كبير'],",
-"['#al-ikhlas', 'Surah Al-Ikhlas', 'Four ayahs, and one big question'],"
-],
-[
-"['#p/yunus/1', 'قصة يونس', 'الفصل الأول من قصص الأنبياء'],",
-"['#p/yunus/1', 'The story of Yunus', 'The first chapter from the Prophets section'],"
-],
-[
-"['#asma/e/a-alrahman', 'الرحمن الرحيم', 'اسم من أسماء الله الحسنى'],",
-"['#asma/e/a-alrahman', 'Ar-Rahman, Ar-Raheem', 'One of the Most Beautiful Names of Allah'],"
-],
-[
-"['#duas/e/ihdina-assirat', 'اهدنا الصراط المستقيم', 'دعاء تقوله كل يوم'],",
-"['#duas/e/ihdina-assirat', 'Guide us to the straight path', 'A du‘a you say every day'],"
-],
-[
-"['#tadabbur/d/1', 'تدبّر اليوم', 'آية، وعمل صغير تسويه'],",
-"['#tadabbur/d/1', 'Today’s Reflection', 'One ayah, and one small thing to do'],"
-],
-[
-"<h2>أول ٧ أيام معنا</h2><p>خطوة صغيرة كل يوم، وتتعرف على التطبيق كله على راحتك.</p></div><button class=\"link\" type=\"button\" id=\"pathOff\">مو الحين</button>",
-"<h2>Your first 7 days</h2><p>One small step a day, and you get to know the whole app at your own pace.</p></div><button class=\"link\" type=\"button\" id=\"pathOff\">Not now</button>"
-],
-[
-"ICON.check : AR(i + 1)}",
-"ICON.check : i + 1}"
-],
-[
 "const normAr = t => t.replace(/[ً-ْٰـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[ؤئ]/g, 'ء').replace(/^ال/, '').replace(/\\sال/g, ' ').trim();",
 "const normAr = t => t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/['’‘`ʿʾ-]/g, '').replace(/\\b(al|an|ar|as|ash|at|ad|adh|az)(?=[a-z]{3})/g, '').replace(/\\s+/g, ' ').trim();"
 ],
@@ -440,10 +356,6 @@
 "`<p class=\"empty\">Nothing found for “${esc(raw)}”. Try another word, or just the surah’s name.</p>`"
 ],
 [
-"`<p class=\"stats-new\">رحلتك تبدأ من أول قصة تقرأها. بعدها بتشوف هنا كم سورة خلصت، وكم دقيقة قريت، وكم يوم ورا بعض.</p><a class=\"btn primary stats-go\" href=\"#${STORIES[0].slug}\">ابدأ بأول قصة: ${STORIES[0].name}</a>`",
-"`<p class=\"stats-new\">Your journey starts with the first story you read. After that you’ll see here how many surahs you’ve finished, how many minutes you’ve read, and how many days in a row.</p><a class=\"btn primary stats-go\" href=\"#${STORIES[0].slug}\">Start with the first story: ${STORIES[0].name}</a>`"
-],
-[
 "nav.setAttribute('aria-label', 'محتوى القصة');",
 "nav.setAttribute('aria-label', 'Story contents');"
 ],
@@ -474,10 +386,6 @@
 [
 "['yawm', 'عِش مع الآية كل يوم', 'آية لليوم، وآية لموقفك، وأسئلة كبيرة، وختمتك',",
 "['yawm', 'Live with an ayah every day', 'An ayah for today, an ayah for your moment, big questions, and your khatmah',"
-],
-[
-"['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ واختبر مفرداتك',",
-"['asrar', 'Secrets of the word and the ayah', 'Why this word exactly? Why does the ayah end this way? And test your vocabulary',"
 ],
 [
 "['rabb', 'اعرف ربك', 'أسماؤه الحسنى، ووعوده، ودعوات القرآن، والجنة والنار',",
@@ -590,5 +498,21 @@
 [
 "const NAV_T = { next: 'التالية', prev: 'السابقة', pages: 'قلّب الصفحة', turn: 'الحلقات', parts: 'حلقات السورة', keys: 'تقدر تقلّب بالأسهم كمان' };",
 "const NAV_T = { next: 'Next', prev: 'Previous', pages: 'Turn the page', turn: 'Parts', parts: 'Parts of this surah', keys: 'The arrow keys turn pages too' };"
+],
+[
+"k: STORIES.some(x => isDone(x.slug)) ? 'اللي بعدها' : 'ابدأ من هنا' };",
+"k: STORIES.some(x => isDone(x.slug)) ? 'Up next' : 'Start here' };"
+],
+[
+"<span class=\"hero-t\">كل القصص</span><span class=\"hero-s\">ارجع لأي قصة متى ما بغيت.</span>",
+"<span class=\"hero-t\">All the stories</span><span class=\"hero-s\">Come back to any story whenever you like.</span>"
+],
+[
+"${g.eps[0].pg ? 'مع المصحف · ' : ''}",
+"${g.eps[0].pg ? 'With the mushaf · ' : ''}"
+],
+[
+"['asrar', 'أسرار الكلمة والآية', 'ليش هالكلمة بالذات؟ وليش ختمت الآية كذا؟ ومعنى الكلمات الصعبة',",
+"['asrar', 'Secrets of the word and the ayah', 'Why this word exactly? Why does the ayah end this way? And what the hard words mean',"
 ]
 ]

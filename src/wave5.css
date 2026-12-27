@@ -31,10 +31,6 @@
 .tq-tile-n{position:relative;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:auto;padding-top:6px;font-size:12px;font-weight:700;color:var(--faint)}
 .tq-tile-n em{display:inline-flex;align-items:center;gap:3px;font-style:normal;color:var(--x)}
 .tq-tile-n svg{width:13px;height:13px}
-.tq-tile.done{box-shadow:0 1px 0 var(--line),inset 0 0 0 1.5px var(--x)}
-.tq-dots{display:flex;gap:4px;position:relative}
-.tq-dots i{width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--x)}
-.tq-dots i.on{background:var(--x)}
 
 /* ---------- a question ---------- */
 .tq-q{position:relative}

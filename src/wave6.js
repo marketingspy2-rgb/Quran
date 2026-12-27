@@ -4,12 +4,12 @@
 // (the condition) and Allah's side (the promise) under a seal you break; then the story, and small things to try today.
 // #wuud/j[/<side>] is the whole inventory (filter by side, this life or the next, the word وعد itself, or a word),
 // #wuud/x/<id> the passages of one explained promise, #wuud/m how we counted (and every word of the root و ع د).
-// Motion is gentle and stops under prefers-reduced-motion. What the reader ticks stays on this device.
+// Motion is gentle and stops under prefers-reduced-motion.
 const WAVE6 = (() => {
 'use strict';
 if (typeof EXTRA === 'undefined') return {};
 const { UI, kit: K } = EXTRA;
-const { $, AR, esc, prose, fold, I, hue, hero, searchBox, savedLink, ayahLabel, draftNote, isRead, st, save } = K;
+const { $, AR, esc, prose, fold, I, hue, hero, searchBox, savedLink, ayahLabel, draftNote, isRead } = K;
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ic = {
   seal: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path d="M12 7.8l1.3 2.7 3 .4-2.2 2 .6 2.9L12 14.4l-2.7 1.4.6-2.9-2.2-2 3-.4z"/></svg>',
@@ -17,7 +17,6 @@ const ic = {
   you: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/></svg>',
   gift: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M12 9v11M4 13h16M12 9c-1.5-3-5-3.5-5-1.2C7 9 9.5 9 12 9zm0 0c1.5-3 5-3.5 5-1.2C17 9 14.5 9 12 9z"/></svg>',
   ruler: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16.5L16.5 4 20 7.5 7.5 20z"/><path d="M8 12.5l1.5 1.5M10.5 10l1.5 1.5M13 7.5l1.5 1.5"/></svg>',
-  check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
 };
 const NEEDS = [ // «وش تحتاج الحين؟»: a feeling, and the side whose promises speak to it
   ['ضاقت عليّ', 'faraj'], ['أبي رزق وبركة', 'rizq'], ['أذنبت وأبي أرجع', 'maghfira'], ['محتار وش الصح', 'hidaya'],
@@ -25,7 +24,6 @@ const NEEDS = [ // «وش تحتاج الحين؟»: a feeling, and the side who
   ['خايف من الآخرة', 'najat'], ['أشتاق للجنة', 'jannah'], ['أبي الله يحبني', 'hubb'], ['الحق مغلوب', 'nasr'],
 ];
 const pactLine = e => `${e.shart ? esc(e.shart) : 'من فضله، بلا شرط'}<i aria-hidden="true">←</i>${esc(e.wad)}`;
-const ticks = () => (st.wd ||= {}); // entry id -> [true, false, ...] for its «جرّبها اليوم» list
 
 // A passage of the inventory: its verses joined into one text with ayah numbers (as the stories show them).
 const passage = v => { const [f] = v.a.split('-').map(Number); return v.t.map((t, i) => `${esc(t)} <span class="anum" aria-label="آية ${AR(f + i)}">${AR(f + i)}</span>`).join(' '); };
@@ -42,10 +40,9 @@ UI.wuud = {
   home(s, d) {
     const S = d.stats || { n: 0, v: 0, side: {} }, sides = d.groups.filter(([k]) => k !== 'fahm' && S.side[k]);
     const pool = d.items.filter(e => e.g !== 'fahm'), day = pool.length ? pool[Math.floor(Date.now() / 864e5) % pool.length] : null;
-    const read = d.items.filter(e => isRead(s, e.id)).length;
     const fahm = d.items.filter(e => e.g === 'fahm');
     let i = 0;
-    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(pool.length)} وعد مشروح`}</span>`)}
+    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${AR(pool.length)} وعد مشروح</span>`)}
       <p class="x-sub wd-intro">الله وعد في القرآن وعود كثيرة: لمن يتقيه، ولمن يصبر، ولمن يتوب، ولمن يدعوه. هنا جمعناها كلها من المصحف، آية آية، وشرحنا كل وعد: وش شرطه، ووش الموعود بالضبط، وكيف تعيش به في يومك.</p>
       ${S.n ? `<div class="wd-count"><div class="wd-count-top"><span class="wd-count-n" data-n="${S.n}">${AR(S.n)}</span><span class="wd-count-l">موضع وعد في القرآن<small>في ${AR(S.v)} آية، من ${AR(S.surahs)} سورة. منها ${AR(S.lafz)} جات بلفظ الوعد نفسه</small></span></div>
         <div class="wd-bar" role="img" aria-label="توزيع الوعود على أنواعها">${sides.map(([k, t, h]) => `<a href="#${s}/j/${k}" style="--h:${h};flex:${S.side[k]}" title="${esc(t)}: ${AR(S.side[k])}"></a>`).join('')}</div>
@@ -82,9 +79,9 @@ UI.wuud = {
       <p class="wd-pact-who"><small>لمين الوعد؟</small> ${esc(e.who)}</p></div>`;
   },
   after(s, d, e) {
-    const n = d.je && d.je[e.id], done = ticks()[e.id] || [];
-    return `${e.amal && e.amal.length ? `<div class="wd-amal"><span class="wd-amal-k">${ic.check}جرّبها اليوم</span><p class="wd-amal-sub">الوعد على الله، والشرط علينا. هذي خطوات صغيرة تبدأ فيها:</p>
-      <ul>${e.amal.map((a, k) => `<li><label><input type="checkbox" data-k="${k}"${done[k] ? ' checked' : ''}><span>${prose(a)}</span></label></li>`).join('')}</ul></div>` : ''}
+    const n = d.je && d.je[e.id];
+    return `${e.amal && e.amal.length ? `<div class="wd-amal"><span class="wd-amal-k">${ic.list}جرّبها اليوم</span><p class="wd-amal-sub">الوعد على الله، والشرط علينا. هذي خطوات صغيرة تبدأ فيها:</p>
+      <ul>${e.amal.map(a => `<li>${prose(a)}</li>`).join('')}</ul></div>` : ''}
       ${n ? `<a class="md-all" href="#${s}/x/${e.id}">${ic.list}كل مواضع هالوعد في القرآن (${AR(n)})${I.chev}</a>` : ''}
       ${e.g === 'fahm' && d.stats && d.stats.n ? `<a class="md-all" href="#${s}/m">${ic.ruler}كيف عددنا الوعود؟${I.chev}</a>` : ''}`;
   },
@@ -96,12 +93,6 @@ UI.wuud = {
       $('wdPactSeal').onclick = () => open(true);
       if (UI.wuud.wasRead) open(false);
     }
-    K.root().querySelectorAll('.wd-amal input').forEach(b => b.onchange = () => {
-      const t = ticks(), list = t[e.id] || (t[e.id] = []); list[+b.dataset.k] = b.checked;
-      if (!list.some(Boolean)) delete t[e.id]; save();
-      const all = e.amal.every((_, k) => list[k]);
-      if (b.checked && all) { K.ctx().toast('خطوة حلوة. والوعد على الله، والله ما يخلف الميعاد'); if (!still()) K.root().querySelector('.wd-amal').animate([{ boxShadow: '0 0 0 0 var(--x-mid)' }, { boxShadow: '0 0 0 10px transparent' }], { duration: 700 }); }
-    });
   },
 };
 

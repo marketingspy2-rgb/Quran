@@ -20,10 +20,6 @@
 "${S.side[k]} ${S.side[k] === 1 ? 'place' : 'places'}${I.chev}"
 ],
 [
-"`قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`",
-"`Read ${read} of ${d.items.length}` : `${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}`"
-],
-[
 "الله ما تركنا نتعرف على عدونا من الخسارة. عرّفنا عليه في القرآن من أول يوم: من هو، ووش سوى مع أبونا آدم، ووش سوى مع الأمم من بعده، وكيف يشتغل خطوة خطوة، وكيف نغلبه. هنا جمعنا كل هذا، من القرآن وكلام العلماء.",
 "Allah didn't leave us to learn about our enemy the hard way. He introduced him to us in the Qur'an from day one: who he is, what he did to our father Adam, what he did to the nations after him, how he works step by step, and how to beat him. We gathered all of it here, from the Qur'an and the words of the scholars."
 ],
@@ -66,10 +62,6 @@
 [
 "${ic.ruler}كيف عددنا المواضع؟${I.chev}",
 "${ic.ruler}How did we count the places?${I.chev}"
-],
-[
-"K.ctx().toast('سكّرت الباب. والله معك')",
-"K.ctx().toast('You closed the door. Allah is with you')"
 ],
 [
 "<p>ما قدرنا نجيب القائمة. تأكد من النت وجرّب مرة ثانية.</p>",
@@ -190,5 +182,9 @@
 [
 "<span role=\"cell\">${esc(r[1])}</span><span role=\"cell\">${esc(r[2])}</span>",
 "<span role=\"cell\">${prose(r[1])}</span><span role=\"cell\">${prose(r[2])}</span>"
+],
+[
+"<span class=\"pill\">${AR(d.items.length)} مدخل</span>",
+"<span class=\"pill\">${d.items.length} ${d.items.length === 1 ? 'entry' : 'entries'}</span>"
 ]
 ]

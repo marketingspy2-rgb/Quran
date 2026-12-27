@@ -4,7 +4,6 @@
 //   #words/m, #words/m/<id>   theme maps
 //   #words/all                every root, by letter
 //   #words/s/<text>           search in the text of the mushaf
-//   #words/quiz               the game
 //   #words/about              sources and method
 // Data is built by scripts/words.mjs into words/*.json and fetched when first needed.
 const Words = (() => {
@@ -36,7 +35,7 @@ const I = {
 
 // ---------- saved on this device ----------
 const KEY = 'qisas-words-v1';
-const st = { seen: {}, fav: [], xp: 0, best: 0, rounds: 0 };
+const st = { seen: {}, fav: [] };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
 
@@ -104,7 +103,6 @@ function show(h) {
       else if (kind === 'm') await (parts[2] ? mapPage(parts[2]) : mapList());
       else if (kind === 'all') await allRoots(parts[2]);
       else if (kind === 's') await textSearch(parts.slice(2).join('/'));
-      else if (kind === 'quiz') await quiz();
       else if (kind === 'about') await about();
       else { location.replace('#words'); return; }
       if (page === h && want) requestAnimationFrame(() => scrollTo(0, want));
@@ -138,20 +136,17 @@ async function home() {
   await get('index');
   if (page !== 'words') return;
   const X = D.index, cur = X.cur;
-  const seenN = cur.filter(c => st.seen[c.root]).length;
   const day = cur.length ? cur[today() % cur.length] : null;
   const dr = day && X.roots[rootIdx[day.root]];
   const fav = st.fav.filter(k => k in rootIdx);
-  let html = `<header class="top"><div><p class="hello">كل كلمة لها أصل وحكاية</p><h1 class="h-title">كلمات القرآن</h1></div><a class="streak" href="#words/quiz">${I.play}${st.xp ? AR(st.xp) + ' نقطة' : 'العب'}</a></header>
+  let html = `<header class="top"><div><p class="hello">كل كلمة لها أصل وحكاية</p><h1 class="h-title">كلمات القرآن</h1></div></header>
   <label class="search w-search">${I.search}<input id="wq" type="search" placeholder="اكتب كلمة أو جذر: رحمة، صبر، نور…" autocomplete="off" enterkeyhint="search"></label>
   <div id="wResults" hidden></div><div id="wHome">`;
   if (day) html += `<a class="hero w-hero" href="${hrefRoot(day.root)}">${art(day.root)}<span class="hero-shade"></span><span class="hero-in"><span class="pill">كلمة اليوم</span><span class="w-hero-root">${letters(day.root)}</span><span class="hero-t">${day.title}</span><span class="hero-s">${day.hook}</span><span class="hero-row"><span class="hero-go">اكتشفها</span><span class="hero-meta">وردت ${times(dr[1])} في ${surahs(dr[2])}</span></span></span></a>`;
   html += `<div class="w-tiles">
-    <a class="w-tile" href="#words/quiz"><span class="w-tile-i t1">${I.play}</span><b>العب</b><span>اختبر نفسك في ٨ أسئلة</span></a>
     <a class="w-tile" href="#words/f"><span class="w-tile-i t2">${I.vs}</span><b>وش الفرق؟</b><span>${AR(X.furuq.length)} من الكلمات المتقاربة</span></a>
     <a class="w-tile" href="#words/m"><span class="w-tile-i t3">${I.map}</span><b>خرائط المواضيع</b><span>${AR(X.maps.length)} خرائط</span></a>
     <a class="w-tile" href="#words/all"><span class="w-tile-i t4">${I.list}</span><b>كل الجذور</b><span>${AR(X.roots.filter(r => r[0]).length)} جذر</span></a></div>`;
-  if (cur.length) html += `<a class="journey-mini" href="#words/all/cur"><span class="jm-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--surface2)" stroke-width="4"/><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--brand)" stroke-width="4" stroke-linecap="round" stroke-dasharray="97.4" stroke-dashoffset="${(97.4 * (1 - seenN / cur.length)).toFixed(1)}"/></svg><b>${AR(seenN)}</b></span><span class="jm-in"><span class="jm-t">كلماتك</span><span class="jm-s">${seenN ? `اكتشفت ${AR(seenN)} من ${AR(cur.length)} كلمة مشروحة` : `${AR(cur.length)} كلمة مشروحة تنتظرك`}</span></span>${I.chev}</a>`;
   if (fav.length) html += `<section class="shelf"><div class="shelf-h"><h2>المحفوظة</h2></div><p class="shelf-d">كلمات حفظتها عشان ترجع لها</p><div class="row">${fav.map(k => curOf[k] ? wordCard(curOf[k]) : plainCard(rootIdx[k])).join('')}</div></section>`;
   for (const g of X.groups) {
     const list = cur.filter(c => c.group === g.id);
@@ -414,119 +409,6 @@ async function textSearch(text) {
   document.title = 'بحث في المصحف · كلمات القرآن';
 }
 
-// ---------- the game ----------
-const LEVELS = [[0, 'مستكشف'], [60, 'قارئ منتبه'], [160, 'صاحب كلمات'], [320, 'متدبّر'], [600, 'خبير الجذور'], [1000, 'حافظ الكلمات']];
-const levelOf = xp => { let l = 0; LEVELS.forEach((x, i) => { if (xp >= x[0]) l = i; }); return l; };
-const rnd = n => Math.floor(Math.random() * n);
-const pickN = (list, n, bad = () => false) => { const pool = list.filter(x => !bad(x)), out = []; while (out.length < n && pool.length) out.push(pool.splice(rnd(pool.length), 1)[0]); return out; };
-const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-let G = null;
-function makeQuestion(kind, deep = 0) {
-  const X = D.index, cur = X.cur;
-  if (deep > 3) kind = 'meaning';
-  if (kind === 'meaning') {
-    const c = cur[rnd(cur.length)];
-    const opts = shuffle([c, ...pickN(cur, 3, x => x.short === c.short)]);
-    return { k: 'أصل المعنى', q: `«${c.title}» من الجذر <b>${letters(c.root)}</b>. وش أصل معناه في اللغة؟`, opts: opts.map(o => o.short), ok: opts.indexOf(c), why: c.hook, link: hrefRoot(c.root) };
-  }
-  if (kind === 'more') {
-    for (let t = 0; t < 40; t++) {
-      const [a, b] = pickN(cur, 2), na = X.roots[rootIdx[a.root]][1], nb = X.roots[rootIdx[b.root]][1];
-      if (Math.max(na, nb) / Math.min(na, nb) < 1.25) continue;
-      return { k: 'أيهم أكثر؟', q: 'أي جذر ورد أكثر في القرآن؟', big: true, opts: [`<b>${a.title}</b><i>${letters(a.root)}</i>`, `<b>${b.title}</b><i>${letters(b.root)}</i>`], reveal: [times(na), times(nb)], ok: na > nb ? 0 : 1, why: `${a.title}: ${times(na)}. ${b.title}: ${times(nb)}.` };
-    }
-  }
-  if (kind === 'root' || kind === 'fill') {
-    for (let t = 0; t < 60; t++) {
-      const c = cur[rnd(cur.length)], i = rootIdx[c.root], ls = lemOf[i], li = ls[rnd(ls.length)], o = D.occ[li];
-      const j = rnd(o.length / 2) * 2, vi = o[j], w = D.q[vi].split(' ');
-      if (w.length < 4 || w.length > 16) continue;
-      const word = w[o[j + 1]];
-      if (kind === 'root') {
-        if (strip(word).length < 4) continue;
-        const opts = shuffle([c, ...pickN(cur, 3, x => x.root === c.root)]);
-        return { k: 'وش جذرها؟', q: `الكلمة <b class="v">${word}</b> في هالآية، وش جذرها؟`, verse: [vi, o[j + 1]], opts: opts.map(x => letters(x.root)), ok: opts.indexOf(c), why: `من الجذر ${letters(c.root)}: ${c.short}.`, link: hrefRoot(c.root) };
-      }
-      const others = [];
-      for (let g = 0; g < 80 && others.length < 3; g++) {
-        const c2 = cur[rnd(cur.length)]; if (c2.root === c.root) continue;
-        const l2 = lemOf[rootIdx[c2.root]], o2 = D.occ[l2[rnd(l2.length)]], j2 = rnd(o2.length / 2) * 2, w2 = D.q[o2[j2]].split(' ')[o2[j2 + 1]];
-        if (norm(w2) !== norm(word) && !others.some(x => norm(x) === norm(w2)) && Math.abs(strip(w2).length - strip(word).length) <= 3) others.push(w2);
-      }
-      if (others.length < 3) continue;
-      const opts = shuffle([word, ...others]);
-      return { k: 'كمّل الآية', q: 'أي كلمة مكانها في الآية؟', blank: [vi, o[j + 1]], verse: [vi, o[j + 1]], opts, ok: opts.indexOf(word), why: `الكلمة من الجذر ${letters(c.root)}: ${c.short}.`, link: hrefRoot(c.root) };
-    }
-  }
-  if (kind === 'pair') {
-    const fs = D.content.furuq.filter(f => f.words.every(w => w.clue));
-    if (fs.length) {
-      const f = fs[rnd(fs.length)], w = f.words[rnd(f.words.length)];
-      const opts = shuffle(f.words.map(x => x.w));
-      return { k: 'وش الفرق؟', q: `أي كلمة ينطبق عليها هالوصف؟<br><b>${w.clue}</b>`, opts, ok: opts.indexOf(w.w), why: f.hook, link: '#words/f/' + f.id };
-    }
-  }
-  return makeQuestion('meaning', deep + 1);
-}
-async function quiz() {
-  el().innerHTML = top('العب') + skeleton(8);
-  await need('index', 'content', 'occ', 'q');
-  if (page !== 'words/quiz') return;
-  G = null;
-  const lv = levelOf(st.xp), nextLv = LEVELS[lv + 1];
-  el().innerHTML = top('العب') + `<div class="w-body w-quiz"><div class="w-qstart">${art('quiz')}<span class="hero-shade"></span><div class="w-qstart-in"><span class="pill">مستواك: ${LEVELS[lv][1]}</span><h1>٨ أسئلة عن كلمات القرآن</h1><p>معاني، جذور، وتكملة آيات. كل جولة غير عن اللي قبلها.</p><button class="btn primary" type="button" data-act="qGo">${st.rounds ? 'جولة جديدة' : 'يلا نبدأ'}</button></div></div>
-    <div class="stats"><div class="stat"><b>${AR(st.xp)}</b><span>نقطة</span></div><div class="stat"><b>${AR(st.best)}/٨</b><span>أحسن جولة</span></div><div class="stat"><b>${AR(st.rounds)}</b><span>جولة لعبتها</span></div></div>
-    ${nextLv ? `<p class="w-fine" style="text-align:center">باقي ${AR(nextLv[0] - st.xp)} نقطة وتوصل «${nextLv[1]}».</p>` : ''}</div>${draftNote}`;
-  document.title = 'العب · كلمات القرآن';
-}
-ACT.qGo = () => {
-  const kinds = shuffle(['meaning', 'meaning', 'fill', 'fill', 'root', 'root', 'more', 'pair']);
-  G = { qs: kinds.map(makeQuestion), i: 0, score: 0, lock: false };
-  askQ();
-};
-function askQ() {
-  const q = G.qs[G.i];
-  const verse = q.blank ? (() => { const w = D.q[q.blank[0]].split(' '); return w.map((x, i) => i === q.blank[1] ? '<mark class="w-blank">؟؟؟</mark>' : x).join(' '); })() : q.verse ? verseHTML(q.verse[0], q.verse.slice(1), false) : '';
-  el().innerHTML = top(`سؤال ${AR(G.i + 1)} من ٨`) + `<div class="w-body w-quiz"><div class="w-qbar">${G.qs.map((x, i) => `<i class="${i < G.i ? (x.right ? 'ok' : 'no') : i === G.i ? 'on' : ''}"></i>`).join('')}</div>
-    <p class="w-qk">${q.k}</p><h2 class="w-qq">${q.q}</h2>${verse ? `<p class="w-verse big"><span class="v">${verse}</span></p>` : ''}
-    <div class="w-opts${q.big ? ' big' : ''}">${q.opts.map((o, i) => `<button type="button" class="w-opt" data-act="qPick" data-i="${i}"><span>${o}</span></button>`).join('')}</div>
-    <div class="w-qfb" id="wFb" hidden></div></div>`;
-  scrollTo(0, 0);
-}
-ACT.qPick = b => {
-  if (G.lock) return;
-  G.lock = true;
-  const q = G.qs[G.i], pick = +b.dataset.i;
-  q.right = pick === q.ok;
-  if (q.right) G.score++;
-  document.querySelectorAll('.w-opt').forEach((o, i) => {
-    o.disabled = true;
-    if (i === q.ok) o.classList.add('ok'); else if (i === pick) o.classList.add('no');
-    if (q.reveal) o.insertAdjacentHTML('beforeend', `<em>${q.reveal[i]}</em>`);
-  });
-  if (q.blank) { const m = document.querySelector('.w-blank'); if (m) { m.textContent = q.opts[q.ok]; m.classList.add('done'); } }
-  const fb = $('wFb');
-  fb.className = 'w-qfb ' + (q.right ? 'ok' : 'no');
-  fb.innerHTML = `<p class="w-qfb-t">${q.right ? I.ok + 'صح عليك' : I.no + 'مو هذي'}</p><p>${q.why}</p>${q.verse ? `<p class="w-fine">${refHTML(q.verse[0])}</p>` : ''}<div class="ed-acts"><button class="btn primary" type="button" data-act="qNext">${G.i === 7 ? 'النتيجة' : 'التالي'}</button>${q.link ? `<a class="btn ghost" href="${q.link}">اعرف أكثر</a>` : ''}</div>`;
-  fb.hidden = false;
-  if (navigator.vibrate) try { navigator.vibrate(q.right ? 12 : [20, 40, 20]); } catch (e) {}
-  fb.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-};
-ACT.qNext = () => {
-  G.lock = false;
-  if (++G.i < 8) { askQ(); return; }
-  const gain = G.score * 10 + (G.score === 8 ? 20 : 0), before = levelOf(st.xp);
-  st.xp += gain; st.rounds++; st.best = Math.max(st.best, G.score); save();
-  const up = levelOf(st.xp) > before;
-  const line = G.score === 8 ? 'جولة كاملة بدون ولا غلطة.' : G.score >= 6 ? 'ممتاز، باقي شوي وتقفلها.' : G.score >= 4 ? 'زين، والجولة الجاية أحسن.' : 'عادي، كل جولة تتعلم منها كلمة جديدة.';
-  el().innerHTML = top('النتيجة') + `<div class="w-body w-quiz"><div class="w-qend"><p class="w-qend-n">${AR(G.score)}<span>/٨</span></p><h2>${line}</h2><p>أخذت ${AR(gain)} نقطة${up ? `، ووصلت مستوى «${LEVELS[levelOf(st.xp)][1]}»` : ''}.</p>
-    <div class="w-qbar">${G.qs.map(x => `<i class="${x.right ? 'ok' : 'no'}"></i>`).join('')}</div>
-    <div class="ed-acts"><button class="btn primary" type="button" data-act="qGo">جولة ثانية</button><a class="btn ghost" href="#words">الكلمات</a></div></div>
-    ${G.qs.filter(x => !x.right && x.link).length ? `<section class="w-sec"><h2>راجع اللي فاتك</h2><div class="w-roots">${G.qs.filter(x => !x.right && x.link).map(x => `<a class="w-rootrow" href="${x.link}"><span class="w-rootrow-t">${x.why}</span>${I.chev}</a>`).join('')}</div></section>` : ''}</div>`;
-  scrollTo(0, 0);
-  if (G.score >= 6 && hooks.confetti) hooks.confetti(['#E4572E', '#F7B32B', '#2EC4B6', '#ffffff']);
-};
-
 // ---------- sources ----------
 async function about() {
   await get('index');
@@ -547,6 +429,5 @@ async function about() {
   document.title = 'المصادر · كلمات القرآن';
 }
 
-const hooks = {};
-return { show, init: h => Object.assign(hooks, h) };
+return { show };
 })();

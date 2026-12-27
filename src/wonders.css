@@ -1,16 +1,13 @@
 /* «عجائب القرآن». Uses the app's tokens; --wnc is the open category's colour. */
 #wonders{--wnc:var(--brand)}
-.wn-ring{flex:0 0 54px;height:54px;position:relative}
-.wn-ring svg{width:54px;height:54px;transform:rotate(-90deg)}
-.wn-ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--display);font-size:14px}
 .wn-hero{height:min(92vw,400px)}
 .wn-hero .hero-t{font-size:34px}
 
-.wn-acts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.wn-acts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0}
 .wn-act{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:14px 12px;border:0;border-radius:var(--r-md);background:var(--surface);box-shadow:0 1px 0 var(--line);text-align:start;transition:transform .2s}
 .wn-act:active{transform:scale(.97)}
 .wn-act svg{width:24px;height:24px;fill:none;stroke:var(--brand);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}
-.wn-act svg circle[r="1.2"],.wn-act svg circle[r=".6"]{fill:var(--brand)}
+.wn-act svg circle[r="1.2"]{fill:var(--brand)}
 .wn-act b{font-family:var(--display);font-weight:700;font-size:15px}
 .wn-act span{color:var(--soft);font-size:12.5px;line-height:1.5}
 
@@ -25,7 +22,6 @@
 .wn-cat-n{display:block;font-size:12px;opacity:.85}
 .wn-cat-t{display:block;font-family:var(--display);font-weight:700;font-size:18px;line-height:1.35;margin:2px 0;text-wrap:balance}
 .wn-cat-s{display:block;font-size:12.5px;opacity:.85;line-height:1.5}
-.wn-cat .bar{margin-top:10px;height:4px}
 
 @media (max-width:39.99rem){.wn-cat:last-child:nth-child(odd){grid-column:1/-1;height:150px}}
 /* rows: search results, a category's list, saved */
@@ -51,7 +47,7 @@
 @media (min-width:46rem){.wn-cover{border-radius:0 0 var(--r-lg) var(--r-lg)}}
 
 /* one entry */
-.wn-entry,.wn-game,.wn-film{max-width:40rem;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 14px) max(20px,env(safe-area-inset-right,0px)) calc(48px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
+.wn-entry,.wn-film{max-width:40rem;margin:0 auto;padding:calc(env(safe-area-inset-top,0px) + 14px) max(20px,env(safe-area-inset-right,0px)) calc(48px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
 .wn-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:22px}
 .wn-top .round{background:var(--surface2)}
 .wn-top .round.on{background:var(--wnc);color:#fff}
@@ -82,18 +78,6 @@
 .wn-note>b{display:block;font-family:var(--display);font-size:14px;margin-bottom:4px}
 .wn-note p{margin:0;font-size:15.5px;line-height:1.95}
 
-.wn-quiz{margin-top:26px;padding:20px;border-radius:var(--r-lg);background:var(--surface);box-shadow:0 1px 0 var(--line)}
-.wn-quiz-k{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--brand-ink)}
-.wn-quiz-q{margin:0 0 14px;font-family:var(--display);font-weight:700;font-size:18px;line-height:1.8}
-.wn-quiz-r{margin:12px 0 0;min-height:1.5em;font-size:14.5px;color:var(--soft)}
-.wn-opts{display:grid;gap:8px}
-.wn-opts button{min-height:50px;padding:10px 16px;border:2px solid transparent;border-radius:16px;background:var(--surface2);text-align:start;font-size:16px;line-height:1.7;transition:transform .15s,background-color .2s,border-color .2s}
-.wn-opts.big button{min-height:60px;background:var(--surface);box-shadow:0 1px 0 var(--line);font-size:17px}
-.wn-opts button:active{transform:scale(.985)}
-.wn-opts button.ok{border-color:#1E9E5A;background:color-mix(in srgb,#1E9E5A 16%,var(--surface))}
-.wn-opts button.no{border-color:#D23A3A;background:color-mix(in srgb,#D23A3A 14%,var(--surface))}
-.wn-quiz.done button,.wn-opts.done button{cursor:default}
-.wn-quiz.done button:not(.ok):not(.no),.wn-opts.done button:not(.ok):not(.no){opacity:.55}
 
 .wn-meta{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;line-height:1.9;color:var(--soft)}
 .wn-meta p{margin:0 0 8px}
@@ -107,20 +91,6 @@
 .wn-nav-a.next{text-align:end;background:var(--text);color:var(--bg)}
 .wn-nav-a span{display:block;font-size:12.5px;opacity:.7}
 .wn-nav-a b{display:block;font-family:var(--display);font-size:15px;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-
-/* quiz game */
-.wn-gbar{height:6px;border-radius:9px;background:var(--surface2);overflow:hidden;margin-bottom:26px}
-.wn-gbar i{display:block;height:100%;border-radius:9px;background:var(--wnc);transition:width .4s}
-.wn-gq{font-family:var(--display);font-weight:700;font-size:24px;line-height:1.7;margin:14px 0 22px;text-wrap:balance}
-.wn-gafter{margin-top:20px;display:grid;gap:10px;justify-items:start;animation:enter .35s}
-.wn-gafter p{margin:0;font-weight:600}
-.wn-gafter .btn{width:100%;margin-top:6px}
-.wn-result{text-align:center;padding-top:10px}
-.wn-score{margin:0;display:flex;align-items:baseline;justify-content:center;gap:10px}
-.wn-score b{font-family:var(--display);font-weight:800;font-size:96px;line-height:1.1;color:var(--brand)}
-.wn-score span{font-size:20px;color:var(--soft)}
-.wn-say{margin:6px 0 20px;font-size:18px}
-.wn-result .wn-h2,.wn-result .wn-list{text-align:start}
 
 /* the card on the app's home screen */
 .wnh-art{flex:0 0 54px;height:54px;border-radius:16px;overflow:hidden}

@@ -21,4 +21,3 @@ html[dir=ltr] .lt-item-q{text-align:right}
 .wn-verse .v-en{text-align:center!important;margin-top:10px}
 /* inline ayahs in English prose */
 .td-v[data-r], .lt-v[data-r], .wn-q[data-r]{font-style:normal}
-html[dir=ltr] #tadabbur .streak{white-space:nowrap}

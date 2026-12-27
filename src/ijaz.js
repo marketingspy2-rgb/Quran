@@ -44,11 +44,10 @@ function icard(s, d, e, i) {
 UI[S_ID] = {
   home(s, d) {
     const S = d.stats || { g: {}, sh: 0 };
-    const read = d.items.filter(e => isRead(s, e.id)).length;
     const used = d.groups.filter(([k]) => S.g[k]);
     const film = d.byId[FILM_ON];
     let i = 0;
-    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${read ? `قرأت ${AR(read)} من ${AR(d.items.length)}` : `${AR(d.items.length)} مدخل`}</span>`)}
+    return `${hero(s, d).replace(/<span class="pill">[^<]*<\/span>/, `<span class="pill">${AR(d.items.length)} مدخل</span>`)}
       <figure class="ij-ayah"><blockquote>وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ</blockquote><figcaption>سورة البقرة · ${ayahLabel('23')}</figcaption></figure>
       <p class="x-sub ij-intro">«معجزة» يعني شي يعجز الناس إنهم يسوون مثله، يشهد إن اللي جاب به صادق. والقرآن ما صار معجزة من باب واحد: من كلماته، ومن أثره في القلوب، ومن حال النبي ﷺ اللي جاب به، ومن أخبار ما كان يعرفها أحد، ومن أحكامه. وكل باب هنا تقدر تقراه لحاله.</p>
       ${film ? `<a class="ij-film-card" href="#${s}/e/${film.id}"><span class="ij-film-art" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i></span>
