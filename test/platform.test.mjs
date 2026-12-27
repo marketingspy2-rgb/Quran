@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert';
 import fs from 'node:fs';
 import worker from '../worker/index.js';
-import { memoryKV } from './worker-server.mjs';
+import { memoryKV, memoryD1 } from './worker-server.mjs';
 import { catalog } from '../scripts/build.mjs';
 
 const kv = () => {
@@ -54,6 +54,21 @@ test('the control panel can open editing without the Worker variable', async () 
   // the Worker re-reads settings every few seconds; a new KV handle (same data) stands for a later instance
   const later = { APP: { ...env.APP }, EDITOR_PIN: '123456' };
   assert.strictEqual((await call(later, 'PUT', '/api/notes/abc123', { slug: 'an-nas', quote: 'x', text: 'y' })).status, 200);
+});
+
+test('with وضع المعلم switched off, its accounts, kits and classes take nothing in', async () => {
+  const env = { APP: kv(), DB: await memoryD1() };
+  await env.APP.put('site', JSON.stringify({ sections: { teacher: { s: 'off' } } }));
+  const signup = { email: 'a@b.test', password: 'long enough pw' };
+  for (const [m, p, b] of [['POST', '/api/t/signup', signup], ['POST', '/api/c/join', { code: '123456', nick: 'x' }], ['GET', '/api/kit/abc']]) {
+    const r = await call(env, m, p, b);
+    assert.strictEqual(r.status, 503, p);
+    assert.deepStrictEqual(await r.json(), { error: 'off' }, p);
+  }
+  assert.strictEqual((await env.DB.prepare('SELECT COUNT(*) AS n FROM teachers').first()).n, 0, 'no account was made');
+  // shown again, it works again (a new KV handle with the same data stands for a later Worker instance)
+  await env.APP.put('site', JSON.stringify({ sections: {} }));
+  assert.strictEqual((await call({ APP: { ...env.APP }, DB: env.DB }, 'POST', '/api/t/signup', signup)).status, 200);
 });
 
 test('the catalog comes from the app lists: every section in a door, every surah with its slugs', () => {

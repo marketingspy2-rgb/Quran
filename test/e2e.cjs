@@ -1004,6 +1004,54 @@ const shot = async (page, name) => shots && page.screenshot({ path: path.join(sh
     await vc.close();
   }
 
+  // Sections the admin switches off in the control panel (here ركن الصغار and وضع المعلم) leave the whole app: home,
+  // the sections screen, search, their lines on «من نحن» and the privacy page. An old link only says the section is
+  // not available, without its name, in both editions.
+  {
+    await server.kv.put('site', JSON.stringify({ v: 2, sections: { kids: { s: 'off' }, teacher: { s: 'off' } } }));
+    await new Promise(r => setTimeout(r, 5200)); // the Worker reads its settings again after a few seconds
+    const oc = await browser.newContext({ ...devices['iPhone 13'] });
+    const op = await oc.newPage();
+    op.on('pageerror', e => errors.push(e.message));
+    const gone = async (h, title) => {
+      await op.goto(base + h);
+      await op.waitForSelector('#soon .site-soonpage h1');
+      assert.strictEqual(await op.textContent('#soon h1'), title, h);
+      assert.ok(!/الصغار|المعلم|Kids|Teacher/.test(await op.textContent('#soon')), h + ': the page does not name the section');
+    };
+    await op.goto(base + '#home'); await op.waitForSelector('#home:not([hidden])');
+    assert.ok(await op.isHidden('#home .home-more a[href="#kids"]'), 'no door to ركن الصغار on home');
+    await op.goto(base + '#sections'); await op.waitForSelector('#secGrid .door');
+    assert.strictEqual(await op.locator('#secGrid a[href="#sections/sighar"]').count(), 0, 'the door «للصغار والمعلمين» is gone');
+    assert.ok(!/ركن الصغار|وضع المعلم/.test(await op.textContent('#secGrid')), 'neither section is named on the sections screen');
+    await op.goto(base + '#home'); await op.waitForSelector('#home:not([hidden])');
+    await op.goto(base + '#sections/sighar'); await op.waitForSelector('#sections:not([hidden]) #secGrid .door');
+    assert.strictEqual(await op.textContent('#sections .h-title'), 'الأقسام', 'the old address of their door shows the list of doors');
+    assert.ok(!/للصغار والمعلمين/.test(await op.textContent('#sections')), 'and does not name the door');
+    await op.goto(base + '#library');
+    for (const q of ['الصغار', 'المعلم']) {
+      await op.fill('#q', q);
+      assert.strictEqual(await op.locator('#qAll a[href="#kids"], #qAll a[href="#teacher"]').count(), 0, `search for «${q}» does not find them`);
+    }
+    await gone('#kids', 'هذا القسم غير متاح حاليًا');
+    await gone('#kids/k-105-al-fil', 'هذا القسم غير متاح حاليًا');
+    await gone('#teacher/l/114', 'هذا القسم غير متاح حاليًا');
+    await gone('#fasl/123456', 'هذا القسم غير متاح حاليًا');
+    await gone('kids', 'هذا القسم غير متاح حاليًا');
+    assert.strictEqual(op.url(), base + '#kids', '/kids leads into the app');
+    await op.goto(base + '#about'); await op.waitForSelector('#site .site-body ul');
+    assert.strictEqual(await op.locator('#site [data-sec]:visible').count(), 0, 'their lines on «من نحن» are hidden');
+    assert.ok(await op.isVisible('#site .site-body li >> nth=0'), 'the other lines stay');
+    await op.goto(base + '#privacy'); await op.waitForFunction(() => document.querySelector('#site h1').textContent === 'سياسة الخصوصية');
+    assert.ok(!/وضع المعلم|حساب معلم|ركن الصغار/.test(await op.$eval('#site .site-body', el => el.innerText)), 'the privacy page no longer speaks of them');
+    assert.match(await op.$eval('#site .site-body', el => el.innerText), /تبي نمسح رسالة أرسلتها لنا؟/, 'and its sentences still read whole');
+    await op.goto(base + 'en/index.html#about'); await op.waitForSelector('#site .site-body ul');
+    assert.strictEqual(await op.locator('#site [data-sec]:visible').count(), 0, 'English «About» too');
+    await gone('en/index.html#teacher', 'This section is not available right now');
+    await oc.close();
+    await server.kv.delete('site');
+  }
+
   const real = errors.filter(e => !/net::ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e));
   assert.deepStrictEqual(real, [], 'no page errors');
   await browser.close(); server.close();

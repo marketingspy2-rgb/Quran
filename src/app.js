@@ -1399,7 +1399,8 @@ function backToDoor(el, h) {
 }
 const secCard = (x, big) => `<a class="sec-card${big ? '' : ' small'}${PLATFORM.state(x.h) === 'soon' ? ' site-keep is-soon' : ''}" href="#${x.h}"><span class="sec-art">${artSVG(x.art, 'sec-' + x.h)}</span><span class="sec-in">${PLATFORM.badge(x.h)}<span class="sec-t">${x.t}</span><span class="sec-s">${x.s}</span></span></a>`;
 function renderSections(h) {
-  const door = DOORS.find(d => 'sections/' + d[0] === h);
+  // (a door whose sections are all switched off is gone too: its old address shows the list of doors)
+  const door = DOORS.find(d => 'sections/' + d[0] === h && d[3].length);
   const head = $('sections').querySelector('.top');
   if (door) {
     head.innerHTML = `<div><a class="sec-back" href="#sections">${ICON.back}كل الأقسام</a><h1 class="h-title">${door[1]}</h1><p class="sec-lead">${door[2]}</p></div>`;
