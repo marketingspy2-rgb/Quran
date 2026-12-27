@@ -68,8 +68,8 @@
 "<small>Who is it for?</small>"
 ],
 [
-"${ic.check}جرّبها اليوم</span><p class=\"wd-amal-sub\">الوعد على الله، والشرط علينا. هذي خطوات صغيرة تبدأ فيها:</p>",
-"${ic.check}Try it today</span><p class=\"wd-amal-sub\">The promise is Allah's to keep, the condition is ours. Here are small steps to start with:</p>"
+"${ic.list}جرّبها اليوم</span><p class=\"wd-amal-sub\">الوعد على الله، والشرط علينا. هذي خطوات صغيرة تبدأ فيها:</p>",
+"${ic.list}Try it today</span><p class=\"wd-amal-sub\">The promise is Allah's to keep, the condition is ours. Here are small steps to start with:</p>"
 ],
 [
 "${ic.list}كل مواضع هالوعد في القرآن (${AR(n)})${I.chev}",

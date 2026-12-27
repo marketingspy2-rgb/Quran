@@ -43,7 +43,7 @@ document.addEventListener('click', e => {
 
 // ---------- saved state (this device only) ----------
 const KEY = 'qisas-v2';
-const st = { seen: false, last: null, size: 1, theme: 'auto', gloss: true, p: {}, days: [], mins: 0 };
+const st = { seen: false, last: null, size: 1, theme: 'auto', gloss: true, p: {}, days: [] };
 try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
 let saveT = 0;
 const saveNow = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
@@ -1490,6 +1490,8 @@ loadNotes();
 // The address the visitor came in on, before the app settles on a screen (for the anonymous count).
 let entry = '';
 try { entry = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+// An old gift link (…?h=<id>#<story>) opens like any story link, and its tag leaves the address bar.
+try { if (new URLSearchParams(location.search).has('h')) history.replaceState(null, '', location.pathname + location.hash); } catch (e) {}
 show();
 if (typeof COUNT !== 'undefined' && !editing()) COUNT.open(!entry || /^(home|edit|count|nocount)$/.test(entry) ? 'app' : bySlug[entry] || sameSurah(entry) ? 'story' : /^kids(\/|$)/.test(entry) ? 'kids' : 'sec', knownDevice, st.days[st.days.length - 1]);
 })();

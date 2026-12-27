@@ -17,7 +17,6 @@ const ic = {
   you: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-4 3.6-6 7-6s6.2 2 7 6"/></svg>',
   gift: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M12 9v11M4 13h16M12 9c-1.5-3-5-3.5-5-1.2C7 9 9.5 9 12 9zm0 0c1.5-3 5-3.5 5-1.2C17 9 14.5 9 12 9z"/></svg>',
   ruler: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16.5L16.5 4 20 7.5 7.5 20z"/><path d="M8 12.5l1.5 1.5M10.5 10l1.5 1.5M13 7.5l1.5 1.5"/></svg>',
-  check: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
 };
 const NEEDS = [ // «وش تحتاج الحين؟»: a feeling, and the side whose promises speak to it
   ['ضاقت عليّ', 'faraj'], ['أبي رزق وبركة', 'rizq'], ['أذنبت وأبي أرجع', 'maghfira'], ['محتار وش الصح', 'hidaya'],
@@ -81,7 +80,7 @@ UI.wuud = {
   },
   after(s, d, e) {
     const n = d.je && d.je[e.id];
-    return `${e.amal && e.amal.length ? `<div class="wd-amal"><span class="wd-amal-k">${ic.check}جرّبها اليوم</span><p class="wd-amal-sub">الوعد على الله، والشرط علينا. هذي خطوات صغيرة تبدأ فيها:</p>
+    return `${e.amal && e.amal.length ? `<div class="wd-amal"><span class="wd-amal-k">${ic.list}جرّبها اليوم</span><p class="wd-amal-sub">الوعد على الله، والشرط علينا. هذي خطوات صغيرة تبدأ فيها:</p>
       <ul>${e.amal.map(a => `<li>${prose(a)}</li>`).join('')}</ul></div>` : ''}
       ${n ? `<a class="md-all" href="#${s}/x/${e.id}">${ic.list}كل مواضع هالوعد في القرآن (${AR(n)})${I.chev}</a>` : ''}
       ${e.g === 'fahm' && d.stats && d.stats.n ? `<a class="md-all" href="#${s}/m">${ic.ruler}كيف عددنا الوعود؟${I.chev}</a>` : ''}`;

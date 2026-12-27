@@ -49,7 +49,7 @@ UI.asila = {
     const list = steps(d, e.g);
     UI.asila.wasRead = isRead(s, e.id);
     return `<a class="tq-ask" href="#${s}/q/${e.g}">${ic.q}<span>${esc(d.group[e.g].t)}</span></a>
-      <div class="md-where"><span>الخطوة ${AR(e.st)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : isRead(s, x.id) ? 'on' : ''}"></a>`).join('')}</span></div>`;
+      <div class="md-where"><span>الخطوة ${AR(e.st)} من ${AR(list.length)}</span><span class="md-where-dots" aria-hidden="true">${list.map(x => `<a href="#${s}/e/${x.id}" class="${x === e ? 'cur' : ''}"></a>`).join('')}</span></div>`;
   },
   mid(s, d, e) {
     const mine = notes()[e.id] || '';

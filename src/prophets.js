@@ -192,7 +192,9 @@ function storyCard(s) {
   let badge = '';
   if (dn === n) badge = '<span class="card-badge"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>';
   else if (n > 1) badge = `<span class="card-badge">${count(n, 'فصل', 'فصلين', 'فصول', 'فصل')}</span>`;
-  const bar = dn && dn < n ? `<span class="card-prog"><i style="width:${Math.round(dn / n * 100)}%"></i></span>` : '';
+  // (the bar is where the reader stopped in the chapter that comes next, not how many chapters are done)
+  const p = dn < n && ps.p[pk(s.id, nextCh(s))], pct = p && !p.done ? Math.round(p.max * 100) : 0;
+  const bar = pct > 3 ? `<span class="card-prog"><i style="width:${pct}%"></i></span>` : '';
   return `<a class="card" href="#p/${s.id}"><span class="card-art">${art(s.id)}${badge}<span class="card-name">${esc(s.name)}</span>${bar}</span><span class="card-sub">${esc(s.tagline)}</span></a>`;
 }
 function upNext() {
