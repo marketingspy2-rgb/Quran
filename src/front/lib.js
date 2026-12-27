@@ -92,12 +92,14 @@ function worded(sec, it, lb) {
   if (sec === 'wuud' && !o.shart) o.shart = 'من فضل الله، بلا شرط';
   if (o.trait) o.trait = (lb.trait || {})[o.trait] || '';
   if (sec === 'sira' && (lb.place || {})[o.place]) o.where = lb.place[o.place];
+  if (sec === 'qadfaalt' && typeof o.amal === 'string') o.amal = o.amal.replace(/^وأنت؟\s*/, ''); // (the box says it)
   for (const k of ['kan', 'sar']) if (o[k] && o[k].tag) o[k] = { ...o[k], tag: (lb.tag || {})[o[k].tag] || '' };
   return o;
 }
 // two ayat that differ in a word or two (المتشابه): the words that differ are marked in both
+const bareW = t => String(t).replace(/[ً-ْٰۡ-ۭـ]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
 function diffMarks(a, b, da = '', db = '') {
-  const A = a.split(' '), B = b.split(' '), x = A.map(bare), y = B.map(bare), L = Array.from({ length: A.length + 1 }, () => new Array(B.length + 1).fill(0));
+  const A = a.split(' '), B = b.split(' '), x = A.map(bareW), y = B.map(bareW), L = Array.from({ length: A.length + 1 }, () => new Array(B.length + 1).fill(0));
   for (let i = A.length - 1; i >= 0; i--) for (let j = B.length - 1; j >= 0; j--) L[i][j] = x[i] === y[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
   const okA = new Set(), okB = new Set(); let i = 0, j = 0;
   while (i < A.length && j < B.length) { if (x[i] === y[j]) { okA.add(i++); okB.add(j++); } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }

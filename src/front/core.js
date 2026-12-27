@@ -459,10 +459,10 @@ addEventListener('popstate', () => {
 // ---------- what this device kept from the app before this one: taken over once, the first time this one opens ----------
 const arr = v => Array.isArray(v) ? v.filter(x => x != null) : [];
 function takeOver() {
+  const old = k => { const v = jget(k, null); return v && typeof v === 'object' ? v : {}; };
   const saved = () => takeSaved(old).then(() => LS.del('p2-took-e'), () => {});
   if (LS.get('p2-took')) { if (LS.get('p2-took-e')) saved(); return; }
   LS.set('p2-took', '1'); LS.set('p2-took-e', '1'); // (saved entries wait for their sections' lists: tried again until they come)
-  const old = k => { const v = jget(k, null); return v && typeof v === 'object' ? v : {}; };
   if (!LS.get('p2-mpage') && +LS.get('qisas-mpage')) LS.set('p2-mpage', LS.get('qisas-mpage'));
   if (!LS.get('p2-marks') && LS.get('qisas-marks')) LS.set('p2-marks', LS.get('qisas-marks'));
   if (!LS.get('p2-saved')) { const l = jget('qisas-saved', []); if (Array.isArray(l) && l.length) jset('p2-saved', l.filter(x => x && /^\d+:\d+$/.test(x.k) && IX.page[x.pg] && IX.surah[x.k.split(':')[0]])); }

@@ -12,7 +12,7 @@ const wGet = async (...L) => {
   await Promise.all(L.map(async n => {
     if (W[n]) return;
     const d = await getJSON(`words/${n}.json`);
-    if (n === 'index') { W.key = d.roots.map(r => r[0] || 'علم:' + r[3]); W.at = Object.fromEntries(W.key.map((k, i) => [k, i])); W.lems = d.roots.map(() => []); d.lem.forEach((l, i) => W.lems[l[1]].push(i)); }
+    if (n === 'index') { W.key = d.roots.map(r => r[0] || 'علم:' + r[3]); W.at = Object.assign(Object.create(null), Object.fromEntries(W.key.map((k, i) => [k, i]))); W.lems = d.roots.map(() => []); d.lem.forEach((l, i) => W.lems[l[1]].push(i)); }
     W[n] = n === 'q' ? d.flat() : d;
   }));
   return W;
@@ -123,7 +123,7 @@ async function viewAll(id, g) {
   let cur = gs.some(q => q[0] === g) ? g : '*', shown = lastNavBack ? +SS.get('p2-sh-all-' + id) || 30 : 30;
   // the ayat that were looked at and left out, each with its reason
   const SK = {}; for (const o of x.skip || []) (SK[o.k || ''] = SK[o.k || ''] || []).push(o);
-  const left = Object.keys(SK).length ? `<div class="doc">${Object.entries(SK).map(([k, L]) => `<details class="src tell"><summary>${esc((x.kinds || {})[k] || 'آيات لم تُحسب هنا، وسبب ذلك')}</summary><ul>${L.map(o => `<li><a href="${ayahHref(o.s, o.a)}">${refText(o.s, o.a)}</a><br>${inline(o.d)}</li>`).join('')}</ul></details>`).join('')}</div>` : '';
+  const left = Object.keys(SK).length ? `<div class="doc">${Object.entries(SK).sort((a, b) => (a[0] === 'other') - (b[0] === 'other')).map(([k, L]) => `<details class="src tell"><summary>${esc((x.kinds || {})[k] || 'آيات لم تُحسب هنا، وسبب ذلك')}</summary><ul>${L.map(o => `<li><a href="${ayahHref(o.s, o.a)}">${refText(o.s, o.a)}</a><br>${inline(o.d)}</li>`).join('')}</ul></details>`).join('')}</div>` : '';
   const body = () => { const L = cur === '*' ? x.items : x.items.filter(v => gOf(v) === cur); return `<div id="lst" class="als">${L.slice(0, shown).map(one).join('')}${L.length > shown ? moreBtn() : ''}</div>`; };
   const put = first => { if (!first) $('lst').outerHTML = body(); fixLinks($('lst')); quranMarks($('lst')); const b = $('more'); if (b) b.onclick = () => { shown += 40; SS.set('p2-sh-all-' + id, shown); put(); }; };
   document.title = title;

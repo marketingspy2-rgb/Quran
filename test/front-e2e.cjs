@@ -106,6 +106,46 @@ const PARTS = {
     assert.ok((await q.evaluate(() => localStorage.getItem('p2-seen'))).includes('s-quraysh') && !(await q.evaluate(() => localStorage.getItem('p2-seen'))).includes('al-fil'));
   },
 
+  // what an entry says about itself: the right names for its fields, how sure the point is, and where it comes from
+  async details({ visit, base }) {
+    const p = await visit({ 'p2-tpl': 'rizma' }), at = async (h, sel) => { await p.goto(base + '#' + h); await until(p, ([h, s]) => decodeURIComponent(location.hash) === '#' + h && document.querySelector('#view ' + s), [h, sel || '.doc .prose'], h + ' opens'); return p.evaluate(() => { document.querySelectorAll('#view details').forEach(d => (d.open = true)); return document.querySelector('#view').innerText; }); };
+    const has = async (h, yes, no) => { const t = await at(h); for (const x of yes) assert.ok(t.includes(x), `#${h} says «${x}»`); for (const x of no || []) assert.ok(!t.includes(x), `#${h} does not say «${x}»`); };
+    const first = async (s, f) => JSON.parse(require('fs').readFileSync(path.join(dir, `extra/${s}.json`), 'utf8')).items.find(new Function('i', 'return ' + f)).id;
+    await p.goto(base + '#lib'); await p.waitForSelector('.rz-c');
+    for (const s of ['nuzul', 'jam', 'sira']) await has(`e-${s}--${await first(s, 'i.when')}`, ['متى'], ['متى تدعو به', 'من دعا به']);
+    await has('e-wuud--' + await first('wuud', '!i.shart'), ['لمن هذا الوعد', 'من فضل الله، بلا شرط'], ['من دعا به']);
+    await has('e-duas--' + await first('duas', 'i.when'), ['من دعا به', 'متى تدعو به']);
+    await has('e-sawa--' + await first('sawa', "i.daraja === 'khilaf'"), ['فيه خلاف']);
+    await has('e-limadha--maryam', ['اجتهاد العلماء']); await has('e-places--bahr-musa', ['موقعه تقريبي']);
+    await has('e-shubuhat--' + await first('shubuhat', 'i.who'), ['يطرحها غالبًا']);
+    await has('e-qadfaalt--' + await first('qadfaalt', "i.kan && i.kan.tag === 'sahih'"), ['حديث صحيح']);
+    await has('w--zawj-imraa', ['تنبيه', 'هذا استقراء لباحثين معاصرين']);
+    const lens = await at('sec-manahij--lens', '#lst a'); assert.ok(/كيف شرح المفسرون/.test(lens)); await has('e-manahij--lens-1-5', ['الطبري، جامع البيان', 'التفسير الميسر']);
+    // a prophet's story: its sources on every episode, and everything about it after the last one
+    const n = await p.evaluate(() => IX.prophet.hud.parts);
+    await has('p--hud--1', ['المصادر', 'نظم الدرر']); await has('p--hud--' + n, ['المصادر', 'المكان', 'الأحقاف', 'مواضع القصة في القرآن', 'الأعراف تمشي على نسق', 'قصص مرتبطة بها', 'المشهد نفسه بكلمات مختلفة']);
+    assert.strictEqual(await p.evaluate(async () => { let bad = 0; for (const q of M.prophets) { const x = (await getJSON(`front/pro/${q.c}.json`))[q.id]; if (!x || !x.src.length || !x.apps.length) bad++; } return bad; }), 0, 'every prophet has sources');
+    await p.goto(base + '#sec-prophets'); await p.click('a[href="#pduas"]'); await until(p, () => document.querySelectorAll('#lst .al').length === 90, null, 'all their duas');
+    await p.click('.chip[data-c="adam"]'); await until(p, () => document.querySelectorAll('#lst .al').length < 9); assert.strictEqual(await hash(p), '#pduas--adam');
+    assert.ok(/لم تُحسب/.test(await at('all-mathal', '#lst .al')));
+    // what differs between two ayat is marked in both
+    await at('e-mutashabih--' + await first('mutashabih', "i.da === 'فَكُلَا'")); assert.ok(await p.$$eval('#view .vs mark', l => l.length >= 2));
+    // the marks font arrives
+    assert.ok(await p.evaluate(async () => { const u = [...document.styleSheets].flatMap(s => [...s.cssRules]).filter(r => r.type === 5 && /amiri/.test(r.cssText)).map(r => new URL(/url\("?([^")]+)/.exec(r.cssText)[1], r.parentStyleSheet.href).href); return u.length && (await Promise.all(u.map(x => fetch(x)))).every(r => r.ok); }), 'its address is right');
+    // an address with an unknown word is not a crash
+    for (const h of ['wr--constructor', 'e-constructor--x', 's-constructor', 'p--constructor']) { await p.goto(base + '#' + h); await wait(p, 500); }
+  },
+
+  // whatever an older visit left on the device, the app opens, and nothing kept is lost
+  async takeover({ visit, base }) {
+    const q = await visit({ 'qisas-rihla-v1': '{"notes":{"a":1}}', 'qisas-extra-v1': JSON.stringify({ saved: ['mathal/ankabut', null], tq: null }), 'qisas-words-v1': '{"fav":"x"}', 'qisas-v2': '[]' });
+    let block = true; await q.route('**/front/sec/mathal.json', r => block ? r.abort() : r.continue());
+    await q.goto(base); await q.waitForSelector('.mp-ln'); await wait(q, 600); assert.ok(!(await q.evaluate(() => localStorage.getItem('p2-saved-e'))), 'the list did not come');
+    block = false; await q.reload(); await until(q, () => /ankabut/.test(localStorage.getItem('p2-saved-e') || ''), null, 'the next visit brings the saved entry');
+    await q.evaluate(() => localStorage.setItem('p2-saved-e', '[]')); await q.reload(); await wait(q, 900); assert.strictEqual(await q.evaluate(() => localStorage.getItem('p2-saved-e')), '[]', 'and it is taken once');
+    await q.goto(base + 'themes'); await wait(q, 900); assert.match(q.url(), /themes\.html/);
+  },
+
   // a moving scene in its frame, the narrated story, the meaning of a word, the notebook, the contact form
   async pieces({ visit, base, server }) {
     const p = await visit({ 'p2-tpl': 'rizma' });
@@ -156,13 +196,17 @@ const PARTS = {
     for (const h of ['#lib', '#shelf-qisas', '#shelf-qalb', '#sec-duas', '#site-about', '#site-privacy', '#s-quraysh', '#rs-106']) { await p.goto(base + h); await wait(p, 700); assert.ok(!/ركن الصغار|وضع المعلم|حساب معلم/.test(await text(p)), h); }
     await p.goto(base + '#sec-sira'); await until(p, () => /قريبًا/.test(document.querySelector('#view').innerText), null, 'a coming section says so');
     await p.goto(base + 's/quraysh'); await wait(p, 900); assert.ok(!(await p.$('#view .prose')), 'a hidden surah has no story: ' + p.url() + (await text(p)).slice(0, 80));
-    // on again, and a corrected text: the entry is read from the corrected file
-    await server.kv.put('text-edits', JSON.stringify({ files: { 'extra/mathal.json': [{ from: 'حصن من خيوط', to: 'حصن من خيوط واهية', n: 0 }] } }));
+    // on again, and a corrected text: the entry is read from the corrected file, and a corrected title reaches the lists
+    const W = await p.evaluate(() => M.wonders[0]);
+    await server.kv.put('text-edits', JSON.stringify({ files: { 'extra/mathal.json': [{ from: 'حصن من خيوط', to: 'حصن من خيوط واهية', n: 0 }], 'wonders.json': [{ from: 'x', to: 'y', n: 0, was: W[2], now: 'عنوان مصحح للتجربة' }] } }));
+    await server.kv.put('notes', JSON.stringify({ v: 1, notes: [{ id: 'n1', slug: 'quraysh', quote: 'قريش', text: 'شرح أضافه المحرر', prefix: '', suffix: '', src: '' }] }));
     await set({ v: 3 });
     const q = await visit({ 'p2-tpl': 'rizma' });
     await q.goto(base + '#kids'); await q.waitForSelector('#kids .k-home'); assert.strictEqual(new URL(q.url()).pathname, '/classic.html');
     await q.evaluate(() => { location.hash = '#home'; }); await until(q, () => location.pathname === '/' && document.documentElement.classList.contains('in-m'), null, 'and leads back to the app');
     await q.goto(base + '#e-mathal--ankabut'); await until(q, () => /خيوط واهية/.test(document.querySelector('#view').innerText), null, 'the correction shows');
+    await q.goto(base + '#sec-wonders'); await until(q, () => /عنوان مصحح للتجربة/.test(document.querySelector('#view').innerText), null, 'a corrected title shows in its section');
+    await q.goto(base + '#s-quraysh'); await q.waitForSelector('.prose .g.n'); await q.click('.prose .g.n'); await until(q, () => /شرح أضافه المحرر/.test(document.querySelector('#gl').textContent), null, 'an explanation the editor added opens');
   },
 
   async offline({ visit, base }) {
