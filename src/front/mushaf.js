@@ -1,7 +1,7 @@
-// The mushaf: home of the platform, and a closed place to read. The page and its hold-to-read explanation are the live
-// app's approved «آية» design (src/mushaf.js). Nothing here leads out: an ayah's sources unfold under its explanation,
-// and what the library holds about it opens in the same window, in the same dress (the layer). «رجوع» goes one step
-// back, ✕ closes everything onto the page and lights the ayah for a moment. The library is one row in the index.
+// The mushaf: the whole app. The page and its hold-to-read explanation are the approved «آية» design (src/mushaf.js).
+// Nothing leads out of it: an ayah's sources unfold under its explanation, then everything else written about it, and each
+// opens in the same window, in the same dress (the layer). What belongs to no single ayah is in the index: the surahs, the
+// juz, the topics, the saved. «رجوع» goes one step back, ✕ closes everything onto the page and lights the ayah for a moment.
 const MUSHAF = (() => {
 'use strict';
 let byPg = {}, START = [], NAMES = {};
@@ -94,7 +94,7 @@ function explain(p) {
     return { out, verse, src, ok: true };
   }).catch(() => { delete EXP[p.pg]; return { out: {}, verse: {}, src: {}, ok: false }; }));
 }
-// what the library holds about an ayah: [weight, kind, id, title, section], the closest first
+// what else is written about an ayah: [weight, kind, id, title, section], the closest first
 function relOf(k, pg) {
   const js = [...new Set([juzOfPg(pg), juzOfPg(Math.max(1, pg - 1)), juzOfPg(Math.min(604, pg + 1))])];
   return Promise.all(js.map(j => getJSON(`front/rel/j${pad2(j)}.json`))).then(ds => { for (const d of ds) if (d[k]) return d[k].filter(relOpen); return []; });
@@ -118,11 +118,14 @@ function pick3(items) {
   if (!out.length && items[0] && items[0][0] >= 2) out.push(items[0]);
   return out;
 }
+// what else is written about the ayah, under its explanation: the closest few, and the rest unfold in place
+const relLi = (it, k) => { const h = relHref(it, k), m = /^p--[a-z0-9-]+?--(\d+)/.exec(h); return `<a class="mp-li" href="#${h}"><span><small>${esc(secTitle(it[4]))}${m ? '، الحلقة ' + AR(m[1]) : ''}</small><b>${esc(it[3])}</b></span>${I.chev}</a>`; };
 function bridge(k, items) {
-  const shown = pick3(items);
+  items = items.filter(it => it[0]); // (0: the explanation itself tells it)
   if (!items.length) return '';
-  const [s, a] = k.split(':');
-  return `<div class="mp-lib" id="mpLibBox" tabindex="-1"><h5>وعن هذه الآية</h5>${shown.map(it => `<a class="mp-li" href="#${relHref(it, k)}"><span><small>${esc(secTitle(it[4]))}</small><b>${esc(it[3])}</b></span>${I.chev}</a>`).join('')}${items.length > shown.length ? `<a class="mp-all" href="#ra-${s}-${a}">${shown.length ? 'المزيد عنها' : 'ما كُتب عنها'}</a>` : ''}</div>`;
+  let shown = pick3(items); if (!shown.length || items.length - shown.length < 3) shown = items.slice(0, 5);
+  const rest = items.filter(it => !shown.includes(it));
+  return `<div class="mp-lib" id="mpLibBox" tabindex="-1"><h5>وعن هذه الآية</h5>${shown.map(it => relLi(it, k)).join('')}${rest.length ? `<div id="mpRest" hidden>${rest.map(it => relLi(it, k)).join('')}</div><button class="mp-all" type="button" data-rest>المزيد</button>` : ''}</div>`;
 }
 const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ICO = {
@@ -150,17 +153,20 @@ function canon(h) {
 }
 async function showPage(el, h) {
   const r = routeOf(h); if (!r) return;
-  const p = byPg[r.pg], show = ++SHOWN;
+  const p = byPg[r.pg], show = ++SHOWN, wasBack = lastNavBack, st = history.state || {}, atop = !!(st.ly || st.sh);
   // closed by the system's back: the ayah just read is lit for a moment, as after ✕
-  if (open && !r.k && r.pg === PG) glowK = open;
+  if (open && !r.k && r.pg === PG && !atop) glowK = open;
   closePop(true);
   want = r.k;
   // on arrival the bars show themselves, then leave the page alone
-  if (away && !want) { chrome = true; clearTimeout(chromeT); chromeT = setTimeout(() => { if (!document.querySelector('.mp-bar :focus-visible')) setChrome(false); }, 3200); }
+  if (away && !want && !atop) { chrome = true; clearTimeout(chromeT); chromeT = setTimeout(() => { if (!document.querySelector('.mp-bar :focus-visible')) setChrome(false); }, 3200); }
   away = false;
-  if (PG !== r.pg || !el.querySelector('.mp-read')) {
-    if (!el.querySelector('.mp-read')) { el.innerHTML = shellHTML; wire(el); }
-    PG = r.pg; LINES = null; NEXTK = null;
+  const fresh = PG !== r.pg || !el.querySelector('.mp-read');
+  if (!el.querySelector('.mp-read')) { el.innerHTML = shellHTML; wire(el); }
+  if (fresh) { PG = r.pg; LINES = null; NEXTK = null; pageTitle(); }
+  // what stands over the page does not wait for the page to be drawn (an ayah's explanation does: it lights its lines)
+  if (atop && !want) over(st, wasBack);
+  if (fresh) {
     el.classList.toggle('chrome', chrome);
     const st0 = $('mpStage'), first = !pageEl || !st0.contains(pageEl);
     // between two pages the old one stays out of sight; the page number shows only if the next is slow
@@ -177,18 +183,18 @@ async function showPage(el, h) {
       return;
     }
   }
-  if (show !== SHOWN || $('mpage').hidden) return;
+  if (show !== SHOWN) return;
   LS.set(PKEY, r.pg);
-  document.title = 'صفحة ' + AR(r.pg) + '، ' + surahsLabel(pageNames(p));
+  if (!ly) pageTitle();
   el.classList.toggle('chrome', chrome);
   draw();
   glow();
-  if (!want) hint();
+  if (!want && !atop) hint();
   explain(p); relOf('', r.pg).catch(() => {});
   setTimeout(() => { if (PG !== r.pg) return; explain(p).then(() => [r.pg + 1, r.pg - 1].forEach(n => { if (byPg[n]) { layout(n).catch(() => {}); font(n).catch(() => {}); if (byPg[n + 1]) layout(n + 1).catch(() => {}); } })); }, 300);
-  const lay = history.state && history.state.ly;
-  if (want || lay) { const k = want; want = null; requestAnimationFrame(() => { if (show !== SHOWN) return; if (k) openPop(k, true); if (lay) showLayer(lay, true); }); }
+  if (want) { const k = want; want = null; requestAnimationFrame(() => { if (show !== SHOWN) return; openPop(k, true); if (atop) over(history.state, wasBack); }); }
 }
+const pageTitle = () => { document.title = 'صفحة ' + AR(PG) + '، ' + surahsLabel(pageNames(byPg[PG])); };
 const layoutNeedsBism = pg => layout(pg).then(L => L.l.some(x => x.b) ? font(1) : null);
 const bsmlIfBanner = pg => layout(pg).then(L => L.l.some(x => x.h) ? Promise.all([bsml().catch(() => null), names().catch(() => null)]) : null);
 const shellHTML = `<div class="mp-read" id="mpRead"><div class="mp-hdr" id="mpHdr"></div><div class="mp-stage" id="mpStage"></div><div class="mp-ftr" id="mpFtr"></div></div>
@@ -301,8 +307,7 @@ function turn(d) {
 function setChrome(on) { clearTimeout(chromeT); chrome = on; const v = $('mpage'); if (v) v.classList.toggle('chrome', on); }
 function hint() {
   if (LS.get('p2-hint')) return;
-  LS.set('p2-hint', '1');
-  setTimeout(() => { if (!open && !ly && !sheetOn && !$('mpage').hidden) toast('اضغط مطوّلًا على أي آية لترى شرحها.', 4200); }, 700);
+  setTimeout(() => { if (open || ly || sheetOn || LS.get('p2-hint')) return; LS.set('p2-hint', '1'); toast('اضغط مطوّلًا على أي آية لترى شرحها.', 4200); }, 700);
 }
 
 let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = false, lx = 0, lt = 0, vx = 0, at = null, holdS = 0, swallow = false, swallowT = 0;
@@ -375,25 +380,29 @@ function cue() {
   const seenEnd = end && end.getBoundingClientRect().top < t.getBoundingClientRect().bottom - 30;
   $('mpPop').classList.toggle('done', t.scrollTop >= max - 8 || !!seenEnd);
 }
-// ---------- the layer: what the library holds, read inside the mushaf's own window ----------
+// ---------- the layer: everything that is written, read inside the mushaf's own window ----------
 // Each step is a history entry of its own on the same address ({ ly: 'e-asma--x' }), so the phone's back button and
 // «رجوع» do the same thing, a reload keeps the place, and ✕ steps over all of them at once.
-const isLayer = h => /^(?:e-|f-|l--|w--|p--|t--|s-|rs-|ra-)[a-z0-9]|^w[rfm]--.|^find$/.test(h || '');
+const isLayer = h => !isMushafH(h) && !IDX.test(h || '') && R.some(r => r.re.test(h || ''));
 function openLayer(h, o = {}) {
-  if (o.sheet) sheetOff();
+  const id = secOfRoute(h); if (id && isSoon(id) && !/^sec-/.test(h)) h = 'sec-' + id;
+  // the sheet's own step stays underneath: «back» from what was opened in the index finds the index
+  if (sheetOn) sheetOff();
   const st = d => ({ d, ly: h });
-  if (o.sheet || (o.swap && ly)) try { history.replaceState(st(curD), ''); } catch (e) {}
+  if (o.swap && ly) try { history.replaceState(st(curD), ''); } catch (e) {}
   else { curD++; try { history.pushState(st(curD), ''); } catch (e) {} STK.length = curD; }
-  stkSet(curD, '~ly'); delete LYS[curD];
+  stkSet(curD, overK()); delete LYS[curD];
   showLayer(h);
 }
+// the same screen under another choice (a chip): its entry keeps it
+function relayer(h) { ly = h; try { history.replaceState({ d: curD, ly: h }, ''); } catch (e) {} }
 function showLayer(h, back) {
   const box = $('mpLy'), pop = $('mpPop'), y = back ? LYS[curD] || 0 : 0; if (!box) return;
-  ly = h; HOST = box; NAV++; lastNavBack = !!back; stkSet(curD, '~ly');
+  ly = h; HOST = box; NAV++; lastNavBack = !!back; stopAudio();
   pop.classList.add('ly'); pop.setAttribute('aria-labelledby', 'mpLt');
-  $('mpBack').hidden = !open && STK[curD - 1] !== '~ly';
+  $('mpBack').hidden = !open && STK[curD - 1] !== overK();
   $('mpTxt').inert = true;
-  if (!back || !box.firstChild) $('mpLt').textContent = '';
+  if (!back || !box.firstChild) { $('mpLt').textContent = ''; box.innerHTML = ''; }
   showPop();
   const r = R.find(x => x.re.test(h));
   Promise.resolve(r.fn(r.re.exec(h), h)).then(() => {
@@ -401,34 +410,45 @@ function showLayer(h, back) {
     const put = n => { if (ly !== h || !y) return; box.scrollTop = y; if (box.scrollTop < y - 2 && n) setTimeout(() => put(n - 1), 120); };
     put(8);
   });
-  if (h !== 'find') pop.focus({ preventScroll: true });
+  if (!/^find/.test(h)) pop.focus({ preventScroll: true });
 }
-function endLayer() { if (!ly) return; ly = null; HOST = null; NAV++; $('mpTxt').inert = false; }
+function endLayer() { if (!ly) return; stopAudio(); pageTitle(); ly = null; HOST = null; NAV++; $('mpTxt').inert = false; }
 const clearLayer = () => { $('mpPop').classList.remove('ly'); $('mpPop').setAttribute('aria-labelledby', 'mpPs'); $('mpLy').innerHTML = ''; $('mpLs').innerHTML = ''; };
 function onState(s) {
   if (SHARE.isOpen()) return SHARE.hide();
   if (flat) { flat = false; replaceH('m' + PG); return; }
   // another page or ayah: the router draws it first
-  if ($('mpage').hidden || deco(location.hash.slice(1)) !== curH) return;
-  if (s && s.ly) showLayer(s.ly, true);
-  else if (ly) { if (open) { endLayer(); clearLayer(); } else closePop(true); }
+  if (deco(location.hash.slice(1)) === curH) over(s, true);
 }
-// a library screen as it reads here: the text, its verses and its sources, with only the links that open in this window
+// what stands over the page by a history entry: a layer, a sheet, or nothing
+function over(s, back) {
+  s = s || {};
+  if (s.ly) return showLayer(s.ly, back);
+  if (ly) { if (open) { endLayer(); clearLayer(); } else closePop(true); }
+  if (typeof s.sh === 'string') openIndex(s.sh, true);
+}
+function openIndex(sh, re) {
+  const [k, x, g] = sh.split('-');
+  if (k === 'c') surahCard(+x, re); else indexSheet(x, { g, re });
+}
+// a screen as it reads here: its title and its save button go up to the window's header
 function paintLayer(html) {
-  const v = $('mpLy'), t = document.createElement('template'), h = ly;
+  const v = $('mpLy'), t = document.createElement('template');
   t.innerHTML = html;
   const c = t.content, q = s => c.querySelector(s), un = a => a.replaceWith(...a.childNodes);
   const k = q('.k'), bt = q('.bar .t'), sv = q('.sv-b');
-  $('mpLt').textContent = h === 'find' ? 'ابحث في المصحف' : (k ? k.textContent : bt ? bt.textContent : '').replace(/([؟!.])،/g, '$1');
+  $('mpLt').textContent = (k ? k.textContent : bt ? bt.textContent : '').replace(/([؟!.])،/g, '$1');
   $('mpLs').innerHTML = '';
   if (sv) { sv.className = 'mp-cb mp-sv sv-b'; $('mpLs').append(sv); }
-  c.querySelectorAll('.bar,.k,.go-m,.vs .vr a,p.cond,.find-bar>[data-back],[target="_blank"].it').forEach(e => e.remove());
-  c.querySelectorAll('.pn>*').forEach(a => { const s = a.querySelector('small'); if (s && /^الحلقة/.test(s.textContent)) a.setAttribute('data-swap', ''); else a.remove(); });
-  c.querySelectorAll('.pn').forEach(n => { if (!n.children.length) n.remove(); });
+  c.querySelectorAll('.bar,.k').forEach(e => e.remove());
+  // the paragraph for the reader who has just come from the next surah's story: others never see it
+  const s = /^s-/.test(ly) && IX.story[ly.slice(2)], nb = s && IX.storiesOf[s.num === 1 ? 78 : s.num === 77 ? 1 : s.num + 1];
+  if (!nb || !wasSeen('s-' + nb[nb.length - 1].slug)) c.querySelectorAll('p.cond').forEach(e => e.remove());
+  // beside an ayah there is only what speaks of it: no way on to the next entry of a list, but the story's own episodes
+  if (open) { c.querySelectorAll('a.go-m').forEach(e => e.remove()); c.querySelectorAll('.pn>a').forEach(a => { if (!/^الحلقة/.test(a.querySelector('small').textContent)) a.replaceWith(document.createElement('span')); }); }
+  c.querySelectorAll('.pn').forEach(n => { const L = n.querySelectorAll('a'); if (!L.length) n.remove(); L.forEach(a => a.setAttribute('data-swap', '')); });
   fixLinks(c);
-  c.querySelectorAll('a').forEach(a => { const x = deco((a.getAttribute('href') || '').slice(1)); if (a.dataset.src || isLayer(x) || ((h === 'find' || /^wr--/.test(h)) && isMushafH(x))) return; un(a); });
-  // its own class names, so the library's two dresses do not reach in here
-  c.querySelectorAll('.prose').forEach(e => e.classList.replace('prose', 'lp')); c.querySelectorAll('.doc').forEach(e => e.classList.replace('doc', 'ld'));
+  c.querySelectorAll(`a[href="#${curH}"]`).forEach(un); // (the ayah it was opened from)
   v.replaceChildren(c); v.scrollTop = 0;
   quranMarks(v);
   return v;
@@ -443,8 +463,9 @@ function closePop(quiet) {
   if (pop && any) { pop.classList.remove('on'); setTimeout(() => { if (!open && !ly) { pop.hidden = true; clearLayer(); $('mpTxt').innerHTML = ''; } }, 260); }
   if (!quiet && was) glowK = was; else if (!glowK) band(null);
   if (!any || quiet) return;
-  // the page's own entry under the popup and its layers; opened from the library, there is none: the first one becomes it
-  const on = h => h === '~ly' || (h || '').startsWith('m' + PG + '-');
+  hint();
+  // the page's own entry under the popup, its layers and the index; when there is none, the first of them becomes it
+  const on = h => h === '~m' + PG || (h || '').startsWith('m' + PG + '-');
   let d = curD; while (d > 1 && on(STK[d - 1])) d--;
   if (STK[d - 1] === 'm' + PG) history.go(d - 1 - curD);
   else if (d < curD) { flat = true; history.go(d - curD); }
@@ -481,7 +502,7 @@ async function toggleSave() {
 async function shareAyah() {
   const k = open; if (!k || !LINES) return;
   const e = await explain(at || byPg[PG]); if (open !== k) return;
-  curD++; try { history.pushState({ d: curD, shr: 1 }, ''); } catch (x) {} STK.length = curD; stkSet(curD, '~ly');
+  curD++; try { history.pushState({ d: curD, shr: 1 }, ''); } catch (x) {} STK.length = curD; stkSet(curD, overK());
   SHARE.open({ k, pg: PG, lines: LINES, nextK: NEXTK, items: e.out[k] || [] });
 }
 function wire(el) {
@@ -511,10 +532,11 @@ function wire(el) {
   const T = $('mpTxt'), show = (x, cl) => { if (!x) return; x.scrollIntoView({ block: 'center', behavior: RM() ? 'auto' : 'smooth' }); x.classList.add(cl); setTimeout(() => x.classList.remove(cl), 1800); };
   T.addEventListener('click', e => {
     const go2 = x => { if (x) { if (x.tagName === 'LI') x = x.querySelector('button'); x.focus({ preventScroll: true }); } };
-    const m = e.target.closest('a.sm'), r = e.target.closest('[data-ret]'), n = e.target.closest('[data-near]');
+    const m = e.target.closest('a.sm'), r = e.target.closest('[data-ret]'), n = e.target.closest('[data-near]'), more = e.target.closest('[data-rest]');
     if (m && $('mpSrcs')) { $('mpSrcs').open = true; const li = $('mpSrcs').querySelector(`li[data-n="${m.dataset.s}"]`); go2(li); show(li, 'lit'); }
     else if (r) { const x = T.querySelector(`a.sm[data-s="${r.dataset.ret}"]`); go2(x); show(x, 'lit'); }
     else if (n) toAyah(n.dataset.near);
+    else if (more) { const b = $('mpRest'); b.hidden = false; more.remove(); b.querySelector('a').focus({ preventScroll: true }); }
   });
   T.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('a.sm')) { e.preventDefault(); e.target.click(); } });
   el.querySelectorAll('[data-go]').forEach(b => (b.onclick = () => turn(+b.dataset.go)));
@@ -580,7 +602,7 @@ document.addEventListener('click', e => { if (swallow) { e.preventDefault(); e.s
 document.addEventListener('pointerup', () => { if (swallow) { clearTimeout(swallowT); swallowT = setTimeout(() => (swallow = false), 400); } }, true);
 document.addEventListener('touchend', e => { if (swallow && e.cancelable) e.preventDefault(); }, { capture: true, passive: false });
 addEventListener('keydown', e => {
-  if (!PG || $('mpage').hidden || document.querySelector('.sheet.on')) return;
+  if (!PG || document.querySelector('.sheet.on')) return;
   if (e.key === 'Escape') { if (SHARE.isOpen()) history.back(); else if (open || ly) closePop(); return; }
   if (open || ly) return;
   // the keyboard finds the bars even after they have left
@@ -588,39 +610,50 @@ addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') turn(1); else if (e.key === 'ArrowRight') turn(-1);
 });
 let rz = 0;
-addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (!$('mpage').hidden && LINES) draw(); }, 150); });
+addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (LINES) draw(); }, 150); });
 
-// ---------- ☰ the index: surahs, juz, saved, and the way to search, the reading settings and the library ----------
-function indexSheet(tab) {
-  tab = tab || LS.get('p2-itab') || 's';
+// ---------- ☰ the index: the surahs, the juz, the topics (what belongs to no single ayah), the saved ----------
+const TABS = [['s', 'السور'], ['j', 'الأجزاء'], ['t', 'المواضيع'], ['v', 'محفوظاتي']], ITOP = {};
+function indexSheet(tab, o = {}) {
+  tab = [tab, LS.get('p2-itab')].find(x => TABS.some(t => t[0] === x)) || 's';
   const p = byPg[PG] || byPg[1], here = numsOf(p);
-  const tabs = [['s', 'السور'], ['j', 'الأجزاء'], ['v', 'محفوظاتي']];
   let body = '';
   if (tab === 's') body = M.surahs.map(s => `<a class="sr${here.includes(s.n) ? ' cur' : ''}"${here.includes(s.n) ? ' aria-current="true"' : ''} href="#m${s.pg}" data-sur="${s.n}"><span class="no">${AR(s.n)}</span><span><b>${esc(s.name)}</b><small>${s.mk ? 'مكية' : 'مدنية'}، ${nn(s.ayat, 'aya')}</small></span><span class="pp">${AR(s.pg)}</span></a>`).join('');
   else if (tab === 'j') body = Array.from({ length: 30 }, (_, i) => i + 1).map(j => {
     const a = juzStart(j), pg0 = byPg[a];
     return `<a class="sr${p.juz === j ? ' cur' : ''}"${p.juz === j ? ' aria-current="true"' : ''} href="#m${a}"><span class="no">${AR(j)}</span><span><b>الجزء ${AR(j)}</b><small>من سورة ${esc(NAMES[pageNums(pg0)] || pg0.name)}</small></span><span class="pp">${AR(a)}</span></a>`;
   }).join('');
-  else {
-    const list = saved(), le = savedE();
-    body = marksOn().map(([x, i]) => `<a class="sr" href="#m${x.pg}" data-mk="${i}"><span class="no mk" style="--mc:${mcol(x)}"></span><span><b>${esc(mwhere(x))}</b><small>علامة ${mfem(x)}</small></span><span class="pp">${AR(x.pg)}</span></a>`).join('')
-      + list.map(x => { const [su, a] = x.k.split(':'); return `<a class="sr" href="#${keyH(x.pg, x.k)}"><span class="no">${AR(a)}</span><span><b>سورة ${esc(NAMES[su] || '')}، الآية ${AR(a)}</b><small class="cl2">${esc(x.v || x.t || '')}</small></span><span class="pp">${AR(x.pg)}</span></a>`; }).join('')
-      + (le.length ? `<h3 class="sh-sub">من المكتبة</h3>` + le.map(x => `<a class="sr" href="#${esc(x.h)}"><span class="no">${I.book}</span><span><b>${esc(x.t)}</b><small>${esc(x.k || '')}</small></span></a>`).join('') : '');
-    if (!body) body = `<p class="empty">لا شيء محفوظ بعد.</p>`;
-  }
-  const s = openSheet(`<div class="sh-h"><h2>فهرس المصحف</h2><button class="ib" type="button" data-aa aria-label="حجم الخط والمظهر">${I.aa}</button><button class="ib" type="button" data-x aria-label="إغلاق">${I.x}</button></div>
-    <div class="tabs" role="tablist">${tabs.map(([k, t]) => `<button type="button" role="tab" aria-selected="${k === tab}" data-tab="${k}">${t}</button>`).join('')}</div>
-    <div class="sh-b" id="shB" role="tabpanel">${body}</div>
-    ${bannerHTML()}<div class="sh-foot"><a href="#lib">${I.book}المكتبة</a></div>`, { tall: true, label: 'فهرس المصحف' });
+  else if (tab === 't') body = topicsHTML();
+  else body = savedHTML();
+  const sh = 'i-' + tab;
+  if (sheetOn) try { history.replaceState({ ...history.state, sh }, ''); } catch (e) {}
+  const s = openSheet(`<div class="sh-h"><h2>فهرس المصحف</h2><a class="ib" href="#me" aria-label="الإعدادات">${I.set}</a><button class="ib" type="button" data-x aria-label="إغلاق">${I.x}</button></div>
+    <div class="tabs" role="tablist">${TABS.map(([k, t]) => `<button type="button" role="tab" aria-selected="${k === tab}" data-tab="${k}">${t}</button>`).join('')}</div>
+    ${bannerHTML()}<div class="sh-b" id="shB" role="tabpanel">${body}</div>`, { tall: true, label: 'فهرس المصحف', sh, re: o.re }), B = $('shB');
+  LS.set('p2-itab', tab);
   s.querySelector('[data-x]').onclick = () => closeSheet();
-  s.querySelectorAll('[data-tab]').forEach(b => (b.onclick = () => { LS.set('p2-itab', b.dataset.tab); indexSheet(b.dataset.tab); }));
+  s.querySelectorAll('[data-tab]').forEach(b => (b.onclick = () => indexSheet(b.dataset.tab)));
   s.querySelectorAll('[data-mk]').forEach(b => (b.onclick = () => { const i = +b.dataset.mk; if (marks()[i].pg === PG) setTimeout(() => flashMark(i), 350); else flashNext = i; }));
-  const cur = s.querySelector('.sr.cur'); if (cur) requestAnimationFrame(() => cur.scrollIntoView({ block: 'center' }));
+  s.querySelectorAll('[data-un]').forEach(b => (b.onclick = () => { const [k, x] = [b.dataset.un, b.dataset.v]; if (k === 'm') unmark(+x); else if (k === 'a') jset(SKEY, saved().filter(y => y.k !== x)); else jset(EKEY, savedE().filter(y => y.h !== x)); if (k === 'm') { drawMarks(); barMarks(); } toast(k === 'm' ? 'أُزيلت العلامة.' : 'أُزيلت من محفوظاتي.'); const y = B.scrollTop; indexSheet('v'); $('shB').scrollTop = y; }));
+  B.addEventListener('scroll', () => { ITOP[tab] = B.scrollTop; }, { passive: true });
+  const at = o.g ? B.querySelector(`[data-g="${o.g}"]`) : s.querySelector('.sr.cur'), y = ITOP[tab];
+  if (o.re && y) B.scrollTop = y; else if (at) requestAnimationFrame(() => at.scrollIntoView({ block: o.g ? 'start' : 'center' }));
+}
+// the topics, by what the reader is after; each opens its list in the window
+const topicsHTML = () => SHELVES.map(sh => `<h3 class="sh-sub" data-g="${sh.k}">${sh.t}</h3>` + shelfIds(sh).map(id => `<a class="sr tp" href="${secHref(id)}">${secImg(IX.sec[id]) ? `<img src="${secImg(IX.sec[id])}" alt="" loading="lazy">` : ''}<span><b>${esc(IX.sec[id].t)}</b>${isSoon(id) ? '<small>قريبًا</small>' : ''}</span>${I.chev}</a>`).join('')).join('');
+const unBtn = (k, v, t) => `<button type="button" class="un" data-un="${k}" data-v="${esc(v)}" aria-label="${t}">${I.x}</button>`;
+function savedHTML() {
+  const K = marksOn(), A = saved(), E = savedE(), un = 'أزلها من محفوظاتي';
+  return `<a class="sr tp" href="#daftar"><span class="no">${I.pen}</span><span><b>دفتر تدبّري</b></span>${I.chev}</a>`
+    + (K.length ? '<h3 class="sh-sub">العلامات</h3>' + K.map(([x, i]) => `<div class="srw"><a class="sr" href="#m${x.pg}" data-mk="${i}"><span class="no mk" style="--mc:${mcol(x)}"></span><span><b>${esc(mwhere(x))}</b><small>علامة ${mfem(x)}، صفحة ${AR(x.pg)}</small></span></a>${unBtn('m', i, 'أزل العلامة')}</div>`).join('') : '')
+    + (A.length ? '<h3 class="sh-sub">آيات</h3>' + A.map(x => { const [su, a] = x.k.split(':'); return `<div class="srw"><a class="sr" href="#${keyH(x.pg, x.k)}"><span class="no">${AR(a)}</span><span><b>سورة ${esc(NAMES[su] || '')}، الآية ${AR(a)}</b><small class="cl2">${esc(x.v || x.t || '')}</small></span></a>${unBtn('a', x.k, un)}</div>`; }).join('') : '')
+    + (E.length ? '<h3 class="sh-sub">قصص وفوائد</h3>' + E.map(x => `<div class="srw"><a class="sr" href="#${esc(x.h)}"><span class="no">${I.book}</span><span><b>${esc(x.t)}</b><small>${esc(x.k || '')}</small></span></a>${unBtn('e', x.h, un)}</div>`).join('') : '')
+    + (K.length || A.length || E.length ? '' : '<p class="empty">لا شيء محفوظ بعد.</p>');
 }
 const pageNums = pg0 => { const b = START.indexOf(pg0.pg); return b >= 0 ? b + 1 : pg0.num; };
 
-// ---------- the surah card: its name, why it is called so, its story, everything about it in the library ----------
-function surahCard(n) {
+// ---------- the surah card: its name, why it is called so, its story, everything written about it ----------
+function surahCard(n, re) {
   const s = IX.surah[n]; if (!s) return;
   const p = byPg[PG] || byPg[s.pg], others = numsOf(p).includes(n) ? numsOf(p) : [n];
   const nm = M.names['s' + n], st = IX.storiesOf[n] || [];
@@ -634,12 +667,13 @@ function surahCard(n) {
       ${st.length > 1 ? `<div class="sc-eps">${st.map(x => `<a href="#s-${x.slug}">${AR(x.ep)}. ${esc(x.sub || x.title)}</a>`).join('')}</div>` : ''}` : ''}
     <div class="sc-acts"><a class="pri" href="#m${s.pg}" data-sur="${n}">ابدأ من أول السورة<small>صفحة ${AR(s.pg)}</small></a><a href="#rs-${n}">في هذه السورة</a></div>
     </div>`;
-  openSheet(html, { label: 'سورة ' + s.name });
+  if (sheetOn) try { history.replaceState({ ...history.state, sh: 'c-' + n }, ''); } catch (e) {}
+  openSheet(html, { label: 'سورة ' + s.name, sh: 'c-' + n, re });
   const el = $('sheet');
   el.querySelector('[data-x]').onclick = () => closeSheet();
   el.querySelectorAll('[data-s]').forEach(b => (b.onclick = () => surahCard(+b.dataset.s)));
 }
-// everything in the library about a surah's ayat (unique items, each with the first ayah it speaks of)
+// everything written about a surah's ayat (unique items, each with the first ayah it speaks of)
 const SREL = {};
 function surahRel(n) {
   if (SREL[n]) return SREL[n];
@@ -653,7 +687,6 @@ function surahRel(n) {
 }
 
 function retry() { const k = open; if (ly) showLayer(ly); else if (k) { const t = $('mpTxt'); t.innerHTML = '<p class="mp-wait">لحظة…</p>'; open = null; openPop(k, true); } else { const h = location.hash.slice(1); PG = 0; showPage($('mpage'), h); } }
-function leave() { if (open || ly) closePop(true); glowK = null; away = true; setChrome(false); }
-return { marksOn, mcol, mfem, mwhere, unmark, light: i => (flashNext = i), init, showPage: h => showPage($('mpage'), h), leave, surahCard, indexSheet, isLayer, openLayer, paintLayer, onState, close: () => closePop(), relOf, relHref, surahRel, routeOf, saved, SKEY, juzOfPg, numsOf, canon, retry, explain, bsml, names, FRAME, SN, NAMES, ICO, isH, plain, inPop: () => !!(open || ly) };
+return { init, showPage: h => showPage($('mpage'), h), indexSheet, openIndex, isLayer, openLayer, relayer, over, paintLayer, onState, close: () => closePop(), relHref, surahRel, routeOf, saved, SKEY, juzOfPg, numsOf, canon, retry, explain, bsml, names, FRAME, SN, NAMES, ICO, isH, plain, inPop: () => !!(open || ly) };
 })();
-on(/^m\d{1,3}(?:[-/]\d{1,3}[-:]\d{1,3})?$/, (m, h) => MUSHAF.showPage(h), { mushaf: true });
+on(/^m\d{1,3}(?:[-/]\d{1,3}[-:]\d{1,3})?$/);

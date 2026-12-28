@@ -1,8 +1,8 @@
-// The Arabic edition's own front: the mushaf (home) and the library. Called by scripts/build.mjs once every content file
+// The Arabic edition's own front: the mushaf, with everything written opening over its page. Called by scripts/build.mjs once every content file
 // is in dist/. It writes
 //   front/app.<hash>.js, front/app.<hash>.css   the app itself, with its small index (surahs, pages, sections...) inside
 //   front/sec/<id>.json                         a section's light list; front/sec/<id>/<n>.json its entries, ~200 KB each
-//   front/rel/jNN.json                          ayah -> what the library says about it, a juz a file
+//   front/rel/jNN.json                          ayah -> everything written about it, a juz a file
 //   front/search.json, front/days.json          the search index; one tadabbur day for each day of the year
 // Everything else (stories, page explanations, prophets, lata'if, fonts...) is read from the files the app always had, so
 // the control panel's text corrections and hidden surahs keep working on them.
@@ -163,7 +163,7 @@ export function buildFront(d) {
     return { quoted, named, o: { id: s.id, name: s.name, title: s.title, tagline: s.tagline, order: s.order, parts: n || 1, c: proAt[s.id], apps: (s.apps || []).map(a => [a.s, a.a, a.b == null ? a.a : a.b, a.w]) } };
   });
 
-  // ---------- ayah -> library ----------
+  // ---------- ayah -> what is written about it ----------
   // How closely an item speaks of this ayah: lata'if, tadabbur days and wonders are written about one ayah; an entry counts
   // more when the ayah is in its first verse block and that block is short; a prophet's story when a part of it quotes it.
   const REL = new Map();
@@ -185,18 +185,29 @@ export function buildFront(d) {
   }
   const won = readJSON(path.join(out, 'wonders.json')).items, wTitle = Object.fromEntries(d.wonders.items.map(w => [w.id, w.title]));
   for (const id of Object.keys(won)) (won[id].v || []).forEach((v, i) => { if (v.s == null) return; const ks = rng(v.s, `${v.a}-${v.b == null ? v.a : v.b}`); for (const k of ks) rel(k, (i ? 2 : 3.5) + spec(ks.length) * .5, 'w', id, wTitle[id] || id, 'wonders'); });
-  const byJuz = {};
+  // what a page's explanation tells in full already (content/absorbed.tsv: the page, then the item: lataif/<id>,
+  // extra/<section>/<id>, wonders/<id>, tadabbur/<journey>/<day>, prophets/<id>/<part>) weighs 0 beside the ayat that page
+  // explains: it is not offered again under them, and it stays in its topic, in its surah and in the search
+  const gone = new Set(), AB = path.join(root, 'content/absorbed.tsv');
+  if (fs.existsSync(AB)) fs.readFileSync(AB, 'utf8').split('\n').forEach((line, i) => {
+    const [pg, item] = line.trim().split(/\s+/); if (!/^\d/.test(pg)) return;
+    if (!range[pg] || !item) throw new Error(`absorbed.tsv, line ${i + 1}: ${line}`);
+    for (const [s, x] of map.ayatOf(range[pg])) gone.add(key(s, x) + '|' + item.replace(/^extra\//, ''));
+  });
+  const nameOf = (kind, id) => kind === 'e' ? id : kind === 'l' ? 'lataif/' + id : kind === 'w' ? 'wonders/' + id : kind === 'p' ? 'prophets/' + id : 'tadabbur/' + id.replace(/\d+$/, n => +n + 1);
+  const hit = new Set(), byJuz = {};
   for (const [k, L] of REL) {
     const seen = new Set(), titles = new Set(), o = [];
     for (const [sc, kind, id, t, sec] of L.slice().sort((x, y) => y[0] - x[0])) {
       const u = kind + '|' + (kind === 'p' ? id.split('/')[0] : id); if (seen.has(u) || titles.has(tnorm(t))) continue;
-      seen.add(u); titles.add(tnorm(t)); o.push([Math.max(1, Math.round(sc * 2)), kind, id, t, sec]);
+      seen.add(u); titles.add(tnorm(t)); o.push([gone.has(k + '|' + nameOf(kind, id)) && hit.add(nameOf(kind, id)) ? 0 : Math.max(1, Math.round(sc * 2)), kind, id, t, sec]);
     }
-    (byJuz[juzFile(drawn.get(k))] = byJuz[juzFile(drawn.get(k))] || {})[k] = o.slice(0, 14);
+    (byJuz[juzFile(drawn.get(k))] = byJuz[juzFile(drawn.get(k))] || {})[k] = o;
   }
+  for (const n of new Set([...gone].map(x => x.split('|')[1]))) if (!hit.has(n)) console.warn(`absorbed.tsv: ${n} is under no ayah of its page`);
   for (const j of Object.keys(byJuz)) write(`rel/j${pad2(j)}.json`, byJuz[j]);
 
-  // ---------- the library's registry ----------
+  // ---------- the topics' registry ----------
   const img = k => has.has(k) ? 'covers/' + k : null;
   const core = [['stories', 'قصص السور', 'covers/18'], ['prophets', 'قصص الأنبياء'], ['tadabbur', 'تدبّر يومي'], ['lataif', 'لطائف القرآن'], ['wonders', 'عجائب القرآن'], ['words', 'كلمات القرآن'], ['kids', 'ركن الصغار'], ['teacher', 'وضع المعلم']]
     .map(([id, t, i]) => ({ id, t, s: F.CORE_S[id] || '', img: i || img('sec-' + id) }));
@@ -238,8 +249,8 @@ export function buildFront(d) {
 
   // ---------- the app's own files ----------
   const src = f => fs.readFileSync(path.join(root, 'src/front', f), 'utf8');
-  const css = ['app.css', 'mushaf.css', 'tpl.css', 'more.css'].map(src).join('\n');
-  const js = `'use strict';\nconst META = ${JSON.stringify(meta).replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')};\n` + fs.readFileSync(path.join(root, 'src/count.js'), 'utf8') + '\n' + ['core.js', 'mushaf.js', 'share.js', 'lib.js', 'more.js', 'tpl.js'].map(src).join('\n');
+  const css = ['app.css', 'mushaf.css', 'more.css'].map(src).join('\n');
+  const js = `'use strict';\nconst META = ${JSON.stringify(meta).replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029')};\n` + fs.readFileSync(path.join(root, 'src/count.js'), 'utf8') + '\n' + ['core.js', 'mushaf.js', 'share.js', 'lib.js', 'more.js'].map(src).join('\n');
   const hash = t => crypto.createHash('sha256').update(t).digest('hex').slice(0, 10);
   const jsName = `front/app.${hash(js)}.js`, cssName = `front/app.${hash(css)}.css`;
   fs.writeFileSync(path.join(out, jsName), js); fs.writeFileSync(path.join(out, cssName), css);

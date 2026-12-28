@@ -1,6 +1,6 @@
-// What the library holds besides its lists and entries: كلمات القرآن (a word's root, two words close in meaning, a theme's
-// words), دفتر تدبّري, the lists of every ayah of a section, the short films, the narrated story, the meaning of a word
-// inside a story, the contact form, the control panel's line, and keeping the app on the phone.
+// The pieces with a shape of their own: كلمات القرآن (a word's root, two words close in meaning, a theme's words), دفتر
+// تدبّري, the lists of every ayah of a section, the short films, the narrated story, the meaning of a word inside a
+// story, the contact form, the control panel's line, and keeping the app on the phone.
 'use strict';
 
 // ---------- كلمات القرآن ----------
@@ -38,13 +38,13 @@ async function wordsModel() {
         X.roots.map((r, i) => ({ h: wHref(key[i]), t: r[0] ? wLetters(r[0]) : r[3], m: `${r[0] ? r[3] + '، ' : ''}${wTimes(r[1])}`, g: 'all', dup: 1 }))),
   };
 }
-const wTop = (t, h) => topbar(t, 'sec-words', saveBtn(h, t, secTitle('words')) + aaBtn());
+const wTop = (t, h) => topbar(t, saveBtn(h, t, secTitle('words')));
 const wKick = (g, t) => `<a class="k" href="#sec-words--${g}">${esc(secTitle('words'))}، ${esc(t)}</a>`;
 const WORD_SRC = [['المدونة القرآنية العربية', 'عدد الكلمات وجذورها ومواضعها، الإصدار ٠٫٤'], ['ابن فارس، معجم مقاييس اللغة', 'تحقيق عبد السلام هارون'], ['الراغب الأصفهاني، المفردات في غريب القرآن', 'تحقيق صفوان الداودي']];
 async function viewRoot(key) {
   const T = token(), par = 'sec-words', S = secTitle('words');
-  paint(topbar(S, par) + loading());
-  try { await wGet('index', 'content', 'lex', 'occ', 'q'); } catch (e) { if (T()) fail(S, par); return; }
+  paint(topbar(S) + loading());
+  try { await wGet('index', 'content', 'lex', 'occ', 'q'); } catch (e) { if (T()) fail(S); return; }
   if (!T()) return;
   const X = W.index, i = W.at[key]; if (i == null) return go(par, true);
   const r = X.roots[i], c = W.content.roots.find(x => x.root === key), lex = W.lex[key] || {}, h = 'wr--' + key;
@@ -77,22 +77,22 @@ async function viewRoot(key) {
 }
 async function viewFuruq(id) {
   const T = token(), par = 'sec-words', S = secTitle('words');
-  paint(topbar(S, par) + loading());
-  try { await wGet('index', 'content', 'q'); } catch (e) { if (T()) fail(S, par); return; }
+  paint(topbar(S) + loading());
+  try { await wGet('index', 'content', 'q'); } catch (e) { if (T()) fail(S); return; }
   if (!T()) return;
   const L = W.content.furuq, i = L.findIndex(x => x.id === id), f = L[i], h = 'wf--' + id; if (!f) return go(par + '--furuq', true);
   document.title = f.title;
   paint(wTop(f.title, h) + `<article class="doc">${wKick('furuq', 'الفرق بين كلمتين')}<h1>${esc(f.title)}</h1><p class="hook">${esc(f.hook)}</p>
     <div class="prose">${wParas(f.body)}${f.words.map(w => `<h3>${esc(w.w)}</h3><p>${inline(w.d)}</p>${w.ex ? wEx(w.ex) : ''}`).join('')}</div>
     ${f.quote ? `<div class="box"><h3>من كلام أهل اللغة</h3><p>«${esc(f.quote.text)}»<br><small class="rf2">${esc(f.quote.src)}</small></p></div>` : ''}${field('تنبيه', f.caveat)}${endShare(h, f.title)}
-    <h2 class="grp">اقرأ أيضًا</h2><div class="list flat">${f.words.filter(w => w.root in W.at).map(w => relLink(wHref(w.root), w.w, `الجذر ${wLetters(w.root)}، ${wTimes(W.index.roots[W.at[w.root]][1])}`)).join('')}</div>
+    <h2 class="grp">اقرأ أيضًا</h2><div class="list flat">${f.words.filter(w => w.root in W.at).map(w => row(wHref(w.root), w.w, { rf: `الجذر ${wLetters(w.root)}، ${wTimes(W.index.roots[W.at[w.root]][1])}` })).join('')}</div>
     ${pn(L[i - 1] && ['wf--' + L[i - 1].id, L[i - 1].title, 'السابق'], L[i + 1] && ['wf--' + L[i + 1].id, L[i + 1].title, 'التالي'])}</article>`);
   seen(h, f.title, S, secImg(IX.sec.words));
 }
 async function viewWMap(id) {
   const T = token(), par = 'sec-words', S = secTitle('words');
-  paint(topbar(S, par) + loading());
-  try { await wGet('index', 'content', 'q'); } catch (e) { if (T()) fail(S, par); return; }
+  paint(topbar(S) + loading());
+  try { await wGet('index', 'content', 'q'); } catch (e) { if (T()) fail(S); return; }
   if (!T()) return;
   const L = W.content.maps, i = L.findIndex(x => x.id === id), m = L[i], h = 'wm--' + id; if (!m) return go(par + '--maps', true);
   document.title = m.title;
@@ -106,8 +106,8 @@ async function viewWMap(id) {
 async function viewAll(id, g) {
   const S = IX.sec[id], par = 'sec-' + id; if (!S || !M.all[id]) return go(S ? par : 'lib', true);
   const T = token(), title = S.t + '، كل المواضع';
-  paint(topbar(title, par) + loading());
-  let d, x; try { [d, x] = await Promise.all([secList(id), getJSON(`extra/${id}-${M.all[id]}.json`)]); } catch (e) { if (T()) fail(title, par); return; }
+  paint(topbar(title) + loading());
+  let d, x; try { [d, x] = await Promise.all([secList(id), getJSON(`extra/${id}-${M.all[id]}.json`)]); } catch (e) { if (T()) fail(title); return; }
   if (!T()) return;
   const E = Object.fromEntries(d.items.map(i => [String(i.id), i])), G = Object.fromEntries((d.groups || []).map(q => [q[0], q[1]]));
   const gOf = v => G[v.g] ? v.g : v.e && E[v.e] ? E[v.e].g : v.g, gs = (d.groups || []).filter(q => x.items.some(v => gOf(v) === q[0])).map(q => [q[0], q[1]]);
@@ -127,8 +127,8 @@ async function viewAll(id, g) {
   const body = () => { const L = cur === '*' ? x.items : x.items.filter(v => gOf(v) === cur); return `<div id="lst" class="als">${L.slice(0, shown).map(one).join('')}${L.length > shown ? moreBtn() : ''}</div>`; };
   const put = first => { if (!first) $('lst').outerHTML = body(); fixLinks($('lst')); quranMarks($('lst')); const b = $('more'); if (b) b.onclick = () => { shown += 40; SS.set('p2-sh-all-' + id, shown); put(); }; };
   document.title = title;
-  paint(topbar(title, par, aaBtn()) + `<div class="pg-h fr"><h1>${esc(title)}</h1></div>` + (gs.length > 1 ? chipsHTML([['*', 'الكل']].concat(gs), cur) : '') + body() + '<p class="empty">الجمع جهد بشري، وقد يفوت منه موضع.</p>' + (left ? (x.kinds ? '<h2 class="grp pad">آيات لم تُحسب هنا، وسبب ذلك</h2>' : '') + left : ''));
-  wireChips('all-' + id, k => { cur = k; shown = 30; SS.del('p2-sh-all-' + id); put(); const c = view().querySelector('.chips'); if (scrollY > c.offsetTop) window.scrollTo(0, c.offsetTop); });
+  paint(topbar(title) + (gs.length > 1 ? chipsHTML([['*', 'الكل']].concat(gs), cur) : '') + body() + '<p class="empty">الجمع جهد بشري، وقد يفوت منه موضع.</p>' + (left ? (x.kinds ? '<h2 class="grp pad">آيات لم تُحسب هنا، وسبب ذلك</h2>' : '') + left : ''));
+  wireChips('all-' + id, k => { cur = k; shown = 30; SS.del('p2-sh-all-' + id); put(); toChips(); });
   put(true);
 }
 
@@ -136,12 +136,12 @@ async function viewAll(id, g) {
 const filmLink = (sec, id) => { const f = (M.films[sec] || []).find(x => x[2] === id); return f ? `<a class="film-b" href="#f-${sec}--${f[0]}">${I.play}<span><small>شاهد المشهد</small><b>${esc(f[1])}</b></span></a>` : ''; };
 function viewFilm(sec, id) {
   const f = filmOf(sec, id), S = IX.sec[sec]; if (!f || !S) return go(S ? 'sec-' + sec : 'lib', true);
-  const L = M.films[sec], i = L.indexOf(f), par = 'sec-' + sec, dark = document.documentElement.dataset.theme === 'dark';
+  const L = M.films[sec], i = L.indexOf(f), par = 'sec-' + sec;
   document.title = f[1];
-  paint(topbar(f[1], par) + `<article class="doc"><a class="k" href="#${par}--films">${esc(S.t)}، المشاهد</a><h1>${esc(f[1])}</h1>
-    <iframe class="film" title="${esc(f[1])}" src="/classic.html?film=1&theme=${dark ? 'dark' : 'light'}#${f[3]}" allow="web-share; clipboard-write; fullscreen"></iframe>
+  paint(topbar(f[1]) + `<article class="doc"><a class="k" href="#${par}--films">${esc(S.t)}، المشاهد</a><h1>${esc(f[1])}</h1>
+    <iframe class="film" title="${esc(f[1])}" src="/classic.html?film=1&theme=light#${f[3]}" allow="web-share; clipboard-write; fullscreen"></iframe>
     ${endShare(`f-${sec}--${id}`, f[1])}
-    ${f[2] ? `<h2 class="grp">اقرأ شرحه</h2><div class="list flat">${relLink(`e-${sec}--${f[2]}`, f[1], S.t)}</div>` : ''}
+    ${f[2] ? `<h2 class="grp">اقرأ شرحه</h2><div class="list flat">${row(`e-${sec}--${f[2]}`, f[1], { rf: S.t })}</div>` : ''}
     ${pn(L[i - 1] && [`f-${sec}--${L[i - 1][0]}`, L[i - 1][1], 'المشهد السابق'], L[i + 1] && [`f-${sec}--${L[i + 1][0]}`, L[i + 1][1], 'المشهد التالي'])}</article>`);
 }
 // the frame says how tall its film is
@@ -174,8 +174,6 @@ async function wireAudio(slug) {
   nar.onended = () => act === nar && next(); rec.onended = () => act === rec && setTimeout(() => on && next(), 350); rec.onerror = () => act === rec && setTimeout(next, 1200);
   btn.onclick = async () => {
     if (on) { on = false; act && act.pause(); cancelAnimationFrame(raf); return face(); }
-    // a story read as a chat arrives in parts: the voice needs all of it on the page
-    const all = document.querySelector('.sw-re .al'); if (all) all.click();
     if (!d) try { d = await getJSON(`stories/${slug}.audio.json`); } catch (e) { return toast('تعذّر تشغيل الصوت الآن.'); }
     if (dead) return;
     on = true; face(); raf = requestAnimationFrame(tick);
@@ -183,19 +181,17 @@ async function wireAudio(slug) {
   };
   AU = { end() { dead = true; on = false; nar.pause(); rec.pause(); nar.removeAttribute('src'); rec.removeAttribute('src'); cancelAnimationFrame(raf); light(null); removeEventListener('touchmove', mark); removeEventListener('wheel', mark); } };
 }
-// leaving the story stops it
-addEventListener('hashchange', stopAudio); addEventListener('popstate', () => { if (AU && !document.querySelector('#auB')) stopAudio(); });
 
 // ---------- the anonymous count: a story begun (a little way in) and read to its end ----------
 function countStory(slug) {
-  const v = view(), box = HOST || window, T = token(); let began = false;
+  const v = view(), T = token(); let began = false;
   const f = () => {
-    if (!T()) return box.removeEventListener('scroll', f);
-    const y = HOST ? HOST.scrollTop : scrollY, end = v.querySelector('.share-b');
+    if (!T()) return v.removeEventListener('scroll', f);
+    const y = v.scrollTop, end = v.querySelector('.share-b');
     if (!began && y > 300) { began = true; COUNT.ev('read', slug); }
-    if (began && end && end.offsetParent && end.getBoundingClientRect().top < innerHeight) { COUNT.ev('done', slug); box.removeEventListener('scroll', f); }
+    if (began && end && end.offsetParent && end.getBoundingClientRect().top < innerHeight) { COUNT.ev('done', slug); v.removeEventListener('scroll', f); }
   };
-  box.addEventListener('scroll', f, { passive: true });
+  v.addEventListener('scroll', f, { passive: true });
 }
 const endShare = (h, t) => `<button class="share-b" type="button" data-share-h="${esc(h)}" data-t="${esc(t)}">${I.share}<span>شارك</span></button>`;
 
@@ -216,8 +212,7 @@ const dateAR = t => { try { return new Intl.DateTimeFormat('ar-SA-u-ca-gregory-n
 function viewDaftar() {
   const L = notes().sort((a, b) => b.at - a.at);
   document.title = 'دفتر تدبّري';
-  paint(topbar('دفتر تدبّري', 'me') + `<div class="pg-h fr"><h1>دفتر تدبّري</h1></div>
-    <form class="nb-f" id="nbF"><textarea id="nbT" rows="3" maxlength="4000" aria-label="اكتب في دفتر تدبّري" placeholder="اكتب هنا"></textarea><button class="btn" type="submit">احفظ</button></form>
+  paint(topbar('دفتر تدبّري') + `<form class="nb-f" id="nbF"><textarea id="nbT" rows="3" maxlength="4000" aria-label="اكتب في دفتر تدبّري" placeholder="اكتب هنا"></textarea><button class="btn" type="submit">احفظ</button></form>
     ${L.map(n => `<div class="sv nt"><div><span class="kk">${esc([n.w, n.at && dateAR(n.at)].filter(Boolean).join('، '))}</span><p>${esc(n.t).replace(/\n/g, '<br>')}</p>${n.h && isRoute(n.h) && !isOff(n.h) ? `<a class="nt-go" href="#${esc(n.h)}">افتح موضعها${I.chev}</a>` : ''}</div><button type="button" data-n="${esc(n.id)}" aria-label="احذفها من دفتري">${I.x}</button></div>`).join('')}
     ${L.length ? '<button class="more" type="button" id="nbD">نزّل دفتري</button>' : ''}`);
   const v = view(), ta = $('nbT'); ta.oninput = () => grow1(ta);
@@ -254,7 +249,7 @@ function contactForm(doc) {
   };
 }
 
-// ---------- the control panel's one line, on the library's first screen and in the mushaf's index (never on the page) ----------
+// ---------- the control panel's one line, in the mushaf's index (never on the page) ----------
 function bannerHTML() {
   const b = CFG.banner, text = b && b.on && String(b.text || '').trim(); if (!text || LS.get('qisas-banner-off') === String(b.id || '')) return '';
   const raw = String(b.link || ''), to = /^#/.test(raw) ? mapLive(raw.slice(1)) : '', url = /^https:\/\/[^\s"]+$/i.test(raw) ? raw : to && !isOff(to) ? '#' + to : '', lt = String(b.linkText || '').trim();
@@ -266,11 +261,12 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-ban]
 // each finds its words again by what comes before and after them; a copy stays on the device for reading offline
 let NOTES = arr((jget('qisas-notes', null) || {}).notes), notesAt = 0;
 async function storyNotes(slug) {
+  const T = token();
   if (Date.now() - notesAt > 60000) {
     notesAt = Date.now();
     try { const r = await fetch('/api/notes', { cache: 'no-store' }), d = r.ok ? await r.json() : null; if (d && Array.isArray(d.notes)) { NOTES = arr(d.notes); jset('qisas-notes', { v: d.v || 0, notes: d.notes }); } } catch (e) { /* offline */ }
   }
-  const body = curH === 's-' + slug && view().querySelector('.doc>.prose'); if (!body || body.querySelector('.g.n')) return;
+  const body = T() && view().querySelector('.doc>.prose'); if (!body || body.querySelector('.g.n')) return;
   for (const n of NOTES) if (n.slug === slug && !n.gid && n.quote) {
     const T = [], tw = document.createTreeWalker(body, NodeFilter.SHOW_TEXT); let all = '', best = -1, top = -1;
     for (let t; (t = tw.nextNode());) { T.push([t, all.length]); all += t.data; }
@@ -328,4 +324,5 @@ on(/^wm--([a-z0-9-]+)$/, m => viewWMap(m[1]));
 on(/^all-([a-z]+)(?:--([a-z0-9-]+))?$/, m => viewAll(m[1], m[2]));
 on(/^f-([a-z]+)--([a-z0-9-]+)$/, m => viewFilm(m[1], m[2]));
 on(/^daftar$/, viewDaftar);
-on(/^today$/, async () => { paint(topbar('تدبّر يومي', 'sec-tadabbur') + loading()); const T = token(); try { const x = await todayItem(); if (T()) go(x.h, true); } catch (e) { if (T()) go('sec-tadabbur', true); } });
+on(/^today$/, async () => { const T = token(); paint(topbar(secTitle('tadabbur')) + loading()); try { const h = await todayItem(); if (T()) go(h, true); } catch (e) { if (T()) go('sec-tadabbur', true); } });
+boot();

@@ -1,7 +1,7 @@
 // «شارك» on an ayah: a picture of its own lines from the mushaf page (a green band on the ayah, the rest faded) with the
 // first of its explanation, or a carousel of the whole explanation with its headings and coloured verses. Drawn on a
 // canvas in the page's own fonts, so the picture matches what the reader sees; it goes out with the link that opens this
-// ayah (#m546/59:5). Below it, sharing anything read in the library: its link.
+// ayah (#m546/59:5). Below it, sharing anything else that is read: its link.
 const SHARE = (() => {
 'use strict';
 const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
@@ -254,7 +254,6 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
 // ---------- a story or an entry: its link, through the phone's own share sheet when there is one ----------
 // a story's link is its own address (/s/<slug>), which shows its title and picture where it is sent
 const linkOf = h => { const st = /^s-(.+)$/.exec(h); return st && IX.story[st[1]] ? SITE + 's/' + st[1] : SITE + '#' + encodeURI(h); };
-const shareBtn = (h, t) => `<button class="ib" type="button" data-share-h="${esc(h)}" data-t="${esc(t)}" aria-label="شارك">${I.share}</button>`;
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-share-h]'); if (!b) return;
   const url = linkOf(b.dataset.shareH), title = b.dataset.t;

@@ -1,4 +1,4 @@
-// The library's own labels in simple fusha: section names and blurbs, group chips, journey tags, site-page lines.
+// The topics' own labels in simple fusha: section names and blurbs, group chips, journey tags, site-page lines.
 // Only what the reader moves around with; the content itself (entries, stories, explanations) is left as written.
 // Used by scripts/front.mjs. A null keeps the content's own wording.
 export const CORE_S = {
