@@ -229,7 +229,7 @@ And al-Biqa'i says that the end of Al-Baqarah "is in reality Ayat al-Kursi (the 
 
 ## The threads of Juz' 4
 
-The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') has Ali 'Imran from ayah 92 to the end, and the beginning of An-Nisa' (which we wrote in full with the fifth and sixth juz'). And the threads:
+The fourth juz' (the Qur'an is divided into thirty parts, each called a juz') has Ali 'Imran from ayah 93 to the end, and the beginning of An-Nisa' (which we wrote in full with the fifth and sixth juz'). And the threads:
 
 **Uhud and the orphans.** Ali 'Imran told the story of Uhud. Seventy martyrs. And the beginning of An-Nisa' (The Women)? It started with the orphans: {{4:2|And give to the orphans their properties}}. Remember? The orphans left behind by the martyrs of Uhud.
 
