@@ -45,7 +45,7 @@ h1{margin:4px 0 14px;font-size:calc(var(--rs) + 6px);font-weight:800;line-height
 .prose li{margin-bottom:.4em}
 .prose>:is(h2,h3,h4),.grp{display:flex;align-items:center;justify-content:center;gap:12px;margin:30px 0 10px;font-size:calc(var(--rs) + 2px);font-weight:700;line-height:1.6;color:var(--navy);text-align:center}
 .prose>:is(h2,h3,h4)::before,.prose>:is(h2,h3,h4)::after,.grp::before,.grp::after{content:"";flex:0 1 46px;height:2px;border-radius:2px;background:var(--navy);opacity:.45}
-.grp a{text-decoration:none}
+.grp a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .prose :is(.qv,.v,.wn-q){color:var(--verse);font-weight:600}
 .prose p.ayah{color:var(--verse);font-weight:600;text-align-last:center}
 .prose p.ayah .vr{display:block;margin-top:2px;font-size:.78em;line-height:1.8;font-weight:700;color:var(--gold-t);text-align:center;text-align-last:center}
@@ -155,7 +155,7 @@ h1{margin:4px 0 14px;font-size:calc(var(--rs) + 6px);font-weight:800;line-height
 .res h2{margin:20px 0 4px;padding:7px 16px;border-radius:14px;background:var(--tint);box-shadow:0 0 0 1.5px var(--frame);color:var(--navy);font-size:15px;font-weight:800;text-align:center}
 .res .rk{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--surface2);color:var(--brown)}
 .res .rk svg.i{width:20px;height:20px}
-.vq{color:var(--verse);font-weight:600!important}
+.vq{color:var(--verse);font-weight:600!important;text-align:justify;text-justify:inter-word}
 
 /* ---------- settings ---------- */
 .menu{margin:0 0 16px;border-radius:18px;background:var(--surface);box-shadow:0 0 0 1.5px var(--frame);overflow:hidden}

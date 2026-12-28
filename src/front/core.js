@@ -345,6 +345,8 @@ $('shScrim').onclick = () => closeSheet();
   const end = () => { if (y0 == null) return; y0 = null; s.style.transition = ''; if (dy > 90) closeSheet(); else s.style.transform = ''; };
   s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
 })();
+// a picture that did not come (no connection) leaves its frame empty, not a broken sign
+document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.target.style.opacity = 0; }, true);
 // ---------- toast ----------
 let toastT = 0;
 function toast(t, ms = 2800) { const e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), ms); }
@@ -373,6 +375,9 @@ document.addEventListener('click', e => {
   const sv = e.target.closest('[data-save-e]');
   if (sv) { e.preventDefault(); toggleSaveE(sv); return; }
   if (e.target.closest('[data-retry]')) { e.preventDefault(); MUSHAF.retry(); return; }
+  // «المزيد»: the rest of a list unfolds where it is
+  const rest = e.target.closest('[data-rest]');
+  if (rest) { const b = rest.previousElementSibling; b.hidden = false; rest.remove(); b.querySelector('a').focus({ preventScroll: true }); return; }
   const src = e.target.closest('[data-src]');
   if (src) { e.preventDefault(); const t = document.getElementById(src.dataset.src); if (t) { const d = t.closest('details'); if (d) d.open = true; t.scrollIntoView({ behavior: RM() ? 'auto' : 'smooth', block: 'center' }); } return; }
   const sur = e.target.closest('[data-sur]');
@@ -383,6 +388,8 @@ document.addEventListener('click', e => {
   if (IDX.test(h)) { e.preventDefault(); MUSHAF.openIndex(overOf(h).sh); return; }
   if (MUSHAF.isLayer(h) && !isOff(h)) { e.preventDefault(); MUSHAF.openLayer(h, { swap: a.hasAttribute('data-swap') }); return; }
   if (HOST && h === curH) { e.preventDefault(); MUSHAF.close(); return; }
+  // an ayah opened from a screen keeps the way back to it (the search is how the reader goes to a page of their own)
+  if (HOST) jset('p2-from', { d: curD, t: $('mpLt').textContent, v: /^find/.test(history.state.ly || '') ? 0 : 1 }, SS);
   // a page picked in the sheet takes the sheet's own step, so «back» from there skips the closed sheet
   if (sheetOn && $('sheet').contains(a)) {
     e.preventDefault(); sheetOff();
@@ -390,7 +397,7 @@ document.addEventListener('click', e => {
     replaceNext = true; location.replace('#' + h);
   }
 });
-addEventListener('keydown', e => { if (e.key === 'Escape' && sheetOn) closeSheet(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && sheetOn) { e.stopImmediatePropagation(); closeSheet(); } }); // (one press, one step)
 addEventListener('popstate', () => {
   if (history.state && history.state.d) curD = history.state.d;
   if (sheetOn) { sheetPushed = false; closeSheet(true); }

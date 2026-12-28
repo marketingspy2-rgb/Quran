@@ -125,7 +125,7 @@ function bridge(k, items) {
   if (!items.length) return '';
   let shown = pick3(items); if (!shown.length || items.length - shown.length < 3) shown = items.slice(0, 5);
   const rest = items.filter(it => !shown.includes(it));
-  return `<div class="mp-lib" id="mpLibBox" tabindex="-1"><h5>وعن هذه الآية</h5>${shown.map(it => relLi(it, k)).join('')}${rest.length ? `<div id="mpRest" hidden>${rest.map(it => relLi(it, k)).join('')}</div><button class="mp-all" type="button" data-rest>المزيد</button>` : ''}</div>`;
+  return `<div class="mp-lib" id="mpLibBox" tabindex="-1"><h5>وعن هذه الآية</h5>${shown.map(it => relLi(it, k)).join('')}${rest.length ? `<div class="mp-rest" hidden>${rest.map(it => relLi(it, k)).join('')}</div><button class="mp-all" type="button" data-rest>المزيد</button>` : ''}</div>`;
 }
 const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ICO = {
@@ -184,7 +184,7 @@ async function showPage(el, h) {
     }
   }
   if (show !== SHOWN) return;
-  LS.set(PKEY, r.pg);
+  if (!(r.k && (cameFrom() || {}).v)) LS.set(PKEY, r.pg);
   if (!ly) pageTitle();
   el.classList.toggle('chrome', chrome);
   draw();
@@ -197,12 +197,13 @@ async function showPage(el, h) {
 const pageTitle = () => { document.title = 'صفحة ' + AR(PG) + '، ' + surahsLabel(pageNames(byPg[PG])); };
 const layoutNeedsBism = pg => layout(pg).then(L => L.l.some(x => x.b) ? font(1) : null);
 const bsmlIfBanner = pg => layout(pg).then(L => L.l.some(x => x.h) ? Promise.all([bsml().catch(() => null), names().catch(() => null)]) : null);
-const shellHTML = `<div class="mp-read" id="mpRead"><div class="mp-hdr" id="mpHdr"></div><div class="mp-stage" id="mpStage"></div><div class="mp-ftr" id="mpFtr"></div></div>
+const shellHTML = `<div class="mp-read" id="mpRead"><div class="mp-hdr" id="mpHdr"></div><div class="mp-stage" id="mpStage" tabindex="-1"></div><div class="mp-ftr" id="mpFtr"></div></div>
   <div class="mp-bar t"><button class="mp-ib" type="button" id="mpIdx" aria-label="فهرس المصحف">${ICO.list}</button><button class="mp-tt" type="button" id="mpTt"></button><span class="mp-mks" id="mpMks"></span><a class="mp-ib" href="#find" aria-label="ابحث">${ICO.search}</a></div>
   <div class="mp-bar b"><button class="mp-ib" type="button" data-go="-1" aria-label="الصفحة السابقة">${ICO.prev}</button><button class="mp-tt" type="button" id="mpFull"></button><button class="mp-ib" type="button" data-go="1" aria-label="الصفحة التالية">${ICO.next}</button></div>
   <div class="mp-scrim" id="mpScrim"></div>
   <div class="mp-pop" id="mpPop" role="dialog" aria-modal="true" aria-labelledby="mpPs" tabindex="-1" hidden>
     <div class="mp-ph"><button class="mp-cb" id="mpBack" type="button" aria-label="رجوع">${ICO.prev}</button><b class="mp-lt" id="mpLt"></b><span class="mp-num" id="mpPn"></span><span class="mp-pt"><b id="mpPs"></b><small id="mpPw"></small></span><button class="mp-cb" id="mpShare" type="button" aria-label="شارك الآية">${ICO.share}</button><button class="mp-cb mp-mkb" id="mpMark" type="button" aria-expanded="false" aria-controls="mpMk" aria-label="علّم الآية بلون">${ICO.mark}</button><button class="mp-cb mp-sv" id="mpSave" type="button" aria-pressed="false" aria-label="احفظ">${ICO.save}</button><span id="mpLs"></span><button class="mp-cb" id="mpX" type="button" aria-label="إغلاق">${ICO.x}</button></div>
+    <button class="mp-from" id="mpFrom" type="button" hidden>${ICO.prev}<span></span></button>
     <div class="mp-mk" id="mpMk" hidden></div>
     <div class="mp-prog"></div>
     <div class="mp-mid"><div class="mp-txt" id="mpTxt"></div><div class="mp-txt" id="mpLy"></div><div class="mp-fade"></div><button class="mp-more" id="mpMore" type="button">كمّل القراءة${ICO.down}</button></div>
@@ -312,7 +313,8 @@ function hint() {
 
 let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = false, lx = 0, lt = 0, vx = 0, at = null, holdS = 0, swallow = false, swallowT = 0;
 let ly = null, glowK = null, flat = false;
-const LYS = {};
+const LYS = jget('p2-lys', {}, SS); // where each layer was left, for «back» and for a reload
+addEventListener('pagehide', () => jset('p2-lys', LYS, SS));
 async function openPop(k, viaHash) {
   const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl) return;
   open = k; glowK = null; band(k);
@@ -324,7 +326,7 @@ async function openPop(k, viaHash) {
   $('mpPw').textContent = 'الآية ' + AR(a) + ' · صفحة ' + AR(PG);
   const ks = pageKeys(LINES), i = ks.indexOf(k);
   document.querySelectorAll('#mpPop [data-step]').forEach(b => (b.disabled = !ks[i + +b.dataset.step]));
-  saveBtnP();
+  saveBtnP(); fromBar();
   $('mpMk').hidden = true; markStrip();
   const txt = $('mpTxt');
   if (!ly) clearLayer();
@@ -345,6 +347,10 @@ async function openPop(k, viaHash) {
   requestAnimationFrame(cue);
   if (!ly) pop.focus({ preventScroll: true });
 }
+// an ayah reached from an entry (a verse's place under it): the way back to that entry stands over the explanation, and the
+// page is only a visit: the reader's own last page stays until they turn a page from there
+const cameFrom = () => { const f = jget('p2-from', null, SS); return f && f.d === curD - 1 && /^~/.test(STK[f.d] || '') ? f : null; };
+function fromBar() { const f = cameFrom(), b = $('mpFrom'); b.hidden = !f; if (f) b.querySelector('span').textContent = f.t || 'رجوع'; }
 // the anonymous count: a page's explanation read, once each time the app is opened
 const READ = new Set();
 function countRead(slug) { if (!READ.has(slug)) { READ.add(slug); COUNT.ev('read', slug); } }
@@ -353,7 +359,7 @@ function showPop() {
   pop.hidden = false; void pop.offsetWidth; pop.classList.add('on');
   $('toast').classList.remove('on');
   setChrome(false);
-  $('mpage').classList.add('peek'); if (pageEl) pageEl.classList.add('peek');
+  $('mpage').classList.add('peek'); $('mpRead').inert = true; if (pageEl) pageEl.classList.add('peek');
 }
 // the sources this ayah's own explanation cites, folded under it
 function srcBox(paras, src) {
@@ -398,7 +404,7 @@ function openLayer(h, o = {}) {
 function relayer(h) { ly = h; try { history.replaceState({ d: curD, ly: h }, ''); } catch (e) {} }
 function showLayer(h, back) {
   const box = $('mpLy'), pop = $('mpPop'), y = back ? LYS[curD] || 0 : 0; if (!box) return;
-  ly = h; HOST = box; NAV++; lastNavBack = !!back; stopAudio();
+  ly = h; HOST = box; NAV++; lastNavBack = !!back; stopAudio(); closeGl();
   pop.classList.add('ly'); pop.setAttribute('aria-labelledby', 'mpLt');
   $('mpBack').hidden = !open && STK[curD - 1] !== overK();
   $('mpTxt').inert = true;
@@ -448,7 +454,7 @@ function paintLayer(html) {
   if (open) { c.querySelectorAll('a.go-m').forEach(e => e.remove()); c.querySelectorAll('.pn>a').forEach(a => { if (!/^الحلقة/.test(a.querySelector('small').textContent)) a.replaceWith(document.createElement('span')); }); }
   c.querySelectorAll('.pn').forEach(n => { const L = n.querySelectorAll('a'); if (!L.length) n.remove(); L.forEach(a => a.setAttribute('data-swap', '')); });
   fixLinks(c);
-  c.querySelectorAll(`a[href="#${curH}"]`).forEach(un); // (the ayah it was opened from)
+  c.querySelectorAll(`a[href="#${curH}"]`).forEach(a => a.matches('.go-m') ? a.remove() : un(a)); // (the ayah or the page it was opened from)
   v.replaceChildren(c); v.scrollTop = 0;
   quranMarks(v);
   return v;
@@ -459,10 +465,11 @@ function closePop(quiet) {
   const v = $('mpage'); if (v) v.classList.remove('peek');
   if (pageEl) pageEl.classList.remove('peek');
   const pop = $('mpPop'), was = open, any = open || ly;
-  endLayer(); open = null; SHARE.hide();
+  endLayer(); open = null; SHARE.hide(); closeGl(); $('mpRead') && ($('mpRead').inert = false);
   if (pop && any) { pop.classList.remove('on'); setTimeout(() => { if (!open && !ly) { pop.hidden = true; clearLayer(); $('mpTxt').innerHTML = ''; } }, 260); }
   if (!quiet && was) glowK = was; else if (!glowK) band(null);
   if (!any || quiet) return;
+  $('mpStage').focus({ preventScroll: true });
   hint();
   // the page's own entry under the popup, its layers and the index; when there is none, the first of them becomes it
   const on = h => h === '~m' + PG || (h || '').startsWith('m' + PG + '-');
@@ -524,7 +531,7 @@ function wire(el) {
   $('mpIdx').onclick = () => indexSheet();
   $('mpTt').onclick = () => surahCard(curSurah());
   $('mpFull').onclick = pageExp;
-  $('mpBack').onclick = () => history.back();
+  $('mpBack').onclick = $('mpFrom').onclick = () => history.back();
   $('mpLy').addEventListener('scroll', () => { if (ly) LYS[curD] = $('mpLy').scrollTop; }, { passive: true });
   $('mpMore').onclick = () => { const t = $('mpTxt'); t.scrollBy({ top: t.clientHeight * .8, behavior: RM() ? 'auto' : 'smooth' }); };
   $('mpTxt').addEventListener('scroll', cue, { passive: true });
@@ -532,11 +539,10 @@ function wire(el) {
   const T = $('mpTxt'), show = (x, cl) => { if (!x) return; x.scrollIntoView({ block: 'center', behavior: RM() ? 'auto' : 'smooth' }); x.classList.add(cl); setTimeout(() => x.classList.remove(cl), 1800); };
   T.addEventListener('click', e => {
     const go2 = x => { if (x) { if (x.tagName === 'LI') x = x.querySelector('button'); x.focus({ preventScroll: true }); } };
-    const m = e.target.closest('a.sm'), r = e.target.closest('[data-ret]'), n = e.target.closest('[data-near]'), more = e.target.closest('[data-rest]');
+    const m = e.target.closest('a.sm'), r = e.target.closest('[data-ret]'), n = e.target.closest('[data-near]');
     if (m && $('mpSrcs')) { $('mpSrcs').open = true; const li = $('mpSrcs').querySelector(`li[data-n="${m.dataset.s}"]`); go2(li); show(li, 'lit'); }
     else if (r) { const x = T.querySelector(`a.sm[data-s="${r.dataset.ret}"]`); go2(x); show(x, 'lit'); }
     else if (n) toAyah(n.dataset.near);
-    else if (more) { const b = $('mpRest'); b.hidden = false; more.remove(); b.querySelector('a').focus({ preventScroll: true }); }
   });
   T.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('a.sm')) { e.preventDefault(); e.target.click(); } });
   el.querySelectorAll('[data-go]').forEach(b => (b.onclick = () => turn(+b.dataset.go)));
@@ -628,11 +634,12 @@ function indexSheet(tab, o = {}) {
   const sh = 'i-' + tab;
   if (sheetOn) try { history.replaceState({ ...history.state, sh }, ''); } catch (e) {}
   const s = openSheet(`<div class="sh-h"><h2>فهرس المصحف</h2><a class="ib" href="#me" aria-label="الإعدادات">${I.set}</a><button class="ib" type="button" data-x aria-label="إغلاق">${I.x}</button></div>
-    <div class="tabs" role="tablist">${TABS.map(([k, t]) => `<button type="button" role="tab" aria-selected="${k === tab}" data-tab="${k}">${t}</button>`).join('')}</div>
+    <div class="tabs" role="tablist">${TABS.map(([k, t]) => `<button type="button" role="tab" aria-selected="${k === tab}" tabindex="${k === tab ? 0 : -1}" aria-controls="shB" data-tab="${k}">${t}</button>`).join('')}</div>
     ${bannerHTML()}<div class="sh-b" id="shB" role="tabpanel">${body}</div>`, { tall: true, label: 'فهرس المصحف', sh, re: o.re }), B = $('shB');
   LS.set('p2-itab', tab);
   s.querySelector('[data-x]').onclick = () => closeSheet();
-  s.querySelectorAll('[data-tab]').forEach(b => (b.onclick = () => indexSheet(b.dataset.tab)));
+  const pick = t => { indexSheet(t); $('sheet').querySelector('[aria-selected="true"]').focus({ preventScroll: true }); };
+  s.querySelectorAll('[data-tab]').forEach((b, i) => { b.onclick = () => pick(b.dataset.tab); b.onkeydown = e => { const d = { ArrowLeft: 1, ArrowRight: -1 }[e.key]; if (d) { e.preventDefault(); pick(TABS[(i + d + TABS.length) % TABS.length][0]); } }; });
   s.querySelectorAll('[data-mk]').forEach(b => (b.onclick = () => { const i = +b.dataset.mk; if (marks()[i].pg === PG) setTimeout(() => flashMark(i), 350); else flashNext = i; }));
   s.querySelectorAll('[data-un]').forEach(b => (b.onclick = () => { const [k, x] = [b.dataset.un, b.dataset.v]; if (k === 'm') unmark(+x); else if (k === 'a') jset(SKEY, saved().filter(y => y.k !== x)); else jset(EKEY, savedE().filter(y => y.h !== x)); if (k === 'm') { drawMarks(); barMarks(); } toast(k === 'm' ? 'أُزيلت العلامة.' : 'أُزيلت من محفوظاتي.'); const y = B.scrollTop; indexSheet('v'); $('shB').scrollTop = y; }));
   B.addEventListener('scroll', () => { ITOP[tab] = B.scrollTop; }, { passive: true });
@@ -681,7 +688,7 @@ function surahRel(n) {
   const js = []; for (let pg = s.pg; pg <= end; pg++) { const j = juzOfPg(pg); if (!js.includes(j)) js.push(j); }
   return (SREL[n] = Promise.all(js.map(j => getJSON(`front/rel/j${pad2(j)}.json`))).then(ds => {
     const out = [], seenK = new Set();
-    for (let a = 1; a <= s.ayat; a++) for (const d of ds) { const L = d[n + ':' + a]; if (!L) continue; for (const it of L) { if (!relOpen(it)) continue; const key = it[1] + it[2].split('/')[0]; if (seenK.has(key)) continue; seenK.add(key); out.push(it.concat([a])); } break; }
+    for (let a = 1; a <= s.ayat; a++) for (const d of ds) { const L = d[n + ':' + a]; if (!L) continue; for (const it of L) { if (!relOpen(it)) continue; const key = it[1] + (it[1] === 'p' ? it[2].split('/')[0] : it[2]); if (seenK.has(key)) continue; seenK.add(key); out.push(it.concat([a])); } break; }
     return out;
   }).catch(e => { delete SREL[n]; throw e; }));
 }

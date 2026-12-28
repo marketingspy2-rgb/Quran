@@ -77,9 +77,18 @@ const PARTS = {
     await p.evaluate(() => MUSHAF.openIndex('i-t')); await p.click('.sr.tp[href="#sec-prophets"]'); await lyIs(p, 'sec-prophets'); await p.click('#mpLy a[href="#p--nuh"]'); await lyIs(p, 'p--nuh'); await p.waitForSelector('#mpLy .pn a');
     await p.click('#mpLy .pn a >> nth=-1'); await lyIs(p, 'p--nuh--2'); await p.click('#mpX'); await closed(p); assert.strictEqual(await hash(p), '#m3'); await wait(p, 500); assert.ok(await p.evaluate(() => !history.state.ly && !history.state.sh));
     // a verse's place under it goes to the ayah itself, and back returns to the entry
-    await p.goto(base + '#e-mathal--ankabut'); await lyIs(p, 'e-mathal--ankabut'); await p.click('#mpLy .vs .vr a >> nth=0'); await until(p, () => /^#m\d+-29-41$/.test(location.hash)); await popped(p); await p.goBack(); await lyIs(p, 'e-mathal--ankabut');
+    await p.goto(base + '#e-mathal--ankabut'); await lyIs(p, 'e-mathal--ankabut'); await p.click('#mpLy .vs .vr a >> nth=0'); await until(p, () => /^#m\d+-29-41$/.test(location.hash)); await popped(p);
+    assert.strictEqual(await p.evaluate(() => localStorage.getItem('p2-mpage')), '3', 'a visit from an entry does not move the reader\'s own page');
+    await p.click('#mpFrom'); await lyIs(p, 'e-mathal--ankabut');
+    // a story over its own surah's page has no way to where the reader already is; a word's meaning closes with its window; one press of Escape is one step
+    await p.goto(base + '#m604'); await wait(p, 500); await p.evaluate(() => MUSHAF.openLayer('s-quraysh')); await p.waitForSelector('#mpLy .share-b'); assert.ok(await p.$('#mpLy .go-m')); await p.click('#mpX'); await closed(p);
+    await p.goto(base + '#m602'); await wait(p, 500); await p.evaluate(() => MUSHAF.openLayer('s-quraysh')); await p.waitForSelector('#mpLy .share-b'); assert.ok(!/في المصحف/.test(await p.$eval('#mpLy', e => e.innerText.slice(-200))));
+    await p.click('#mpLy .g[data-g], #mpLy .prose p').catch(() => {}); await p.goBack(); await closed(p); assert.ok(await p.isHidden('#gl'));
+    await p.goto(base + '#m50-3-1'); await popped(p); await p.evaluate(() => MUSHAF.openIndex('i-t')); await sheet(p, 'i-t'); await p.keyboard.press('Escape'); await popped(p); await p.keyboard.press('Escape'); await closed(p); assert.strictEqual(await hash(p), '#m50');
+    await p.goto(base + '#m3'); await wait(p, 500);
+    await p.evaluate(() => MUSHAF.openLayer('e-mathal--ankabut')); await lyIs(p, 'e-mathal--ankabut');
     // the surah card
-    await p.click('#mpX'); await closed(p); await p.evaluate(() => document.querySelector('#mpTt').click()); await sheet(p, 'c-2'); await p.click('.sheet a[href="#rs-2"]'); await lyIs(p, 'rs-2'); await until(p, () => document.querySelectorAll('#mpLy .gp').length > 5); await p.goBack(); await sheet(p, 'c-2'); await p.goBack(); await closed(p);
+    await p.click('#mpX'); await closed(p); await p.evaluate(() => document.querySelector('#mpTt').click()); await sheet(p, 'c-2'); await p.click('.sheet a[href="#rs-2"]'); await lyIs(p, 'rs-2'); await until(p, () => document.querySelectorAll('#mpLy .gp').length > 5); assert.ok(await p.$$eval('#mpLy .gp a[href*="--"]', l => l.length) > 500, 'everything written about the surah'); await p.goBack(); await sheet(p, 'c-2'); await p.goBack(); await closed(p);
     // what the reader saved: opened from the index, and taken off there
     await p.goto(base + '#e-mathal--ankabut'); await p.click('#mpLs [data-save-e]'); await p.goto(base + '#m545-58-22'); await popped(p); await p.click('#mpSave'); await wait(p, 300); await p.click('#mpX'); await closed(p);
     await p.goto(base + '#saved'); await sheet(p, 'i-v'); assert.strictEqual(await p.$$eval('.srw', l => l.length), 2);

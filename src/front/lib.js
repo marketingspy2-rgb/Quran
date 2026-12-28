@@ -339,7 +339,7 @@ async function viewStory(slug) {
   countStory(slug); storyNotes(slug); if (st.audio) wireAudio(slug);
 }
 // ---------- everything about a surah ----------
-const group = (id, title, rows) => { const img = secImg(IX.sec[id]); return `<section class="gp"><h2>${img ? `<img src="${img}" alt="" loading="lazy">` : ''}<span>${esc(title)}</span></h2>${rows}</section>`; };
+const group = (id, title, rows) => { const img = secImg(IX.sec[id]), n = rows.length > 8 ? 6 : 8; rows = rows.slice(0, n).join('') + (rows.length > n ? `<div hidden>${rows.slice(n).join('')}</div><button class="mp-all" type="button" data-rest>المزيد</button>` : ''); return `<section class="gp"><h2>${img ? `<img src="${img}" alt="" loading="lazy">` : ''}<span>${esc(title)}</span></h2>${rows}</section>`; };
 async function viewSurahLib(n) {
   const s = IX.surah[n], T = token(); if (!s) return go('lib', true);
   const t = 'سورة ' + s.name;
@@ -350,9 +350,9 @@ async function viewSurahLib(n) {
   const st = IX.storiesOf[n] || [], nm = M.names['s' + n], g = {};
   list.forEach(it => (g[it[4]] = g[it[4]] || []).push(it));
   document.title = t;
-  paint(topbar(t) + `<div class="list">${st.length ? group('stories', 'قصة السورة', st.map((x, i) => row('s-' + x.slug, st.length > 1 ? x.sub : x.title, { rf: st.length > 1 ? 'الحلقة ' + AR(i + 1) : '' })).join('')) : ''}
-    ${nm && IX.sec.names ? group('names', 'اسمها', row('e-names--s' + n, nm[0])) : ''}
-    ${Object.keys(g).sort((a, b) => g[b].length - g[a].length).map(k => group(k, secTitle(k), g[k].map(it => { const h = MUSHAF.relHref(it, n + ':' + it[5]), m = /^p--[a-z0-9-]+?--(\d+)/.exec(h); return row(h, it[3], { rf: (m ? `الحلقة ${AR(m[1])}، ` : '') + 'الآية ' + AR(it[5]) }); }).join(''))).join('')}</div>${why ? `<details class="src"><summary>قصص الأنبياء في هذه السورة</summary><p>${inline(why.note)}</p>${why.src ? `<p><small class="rf2">${esc(why.src)}</small></p>` : ''}</details>` : ''}`);
+  paint(topbar(t) + `<div class="list">${st.length ? group('stories', 'قصة السورة', st.map((x, i) => row('s-' + x.slug, st.length > 1 ? x.sub : x.title, { rf: st.length > 1 ? 'الحلقة ' + AR(i + 1) : '' }))) : ''}
+    ${nm && IX.sec.names ? group('names', 'اسمها', [row('e-names--s' + n, nm[0])]) : ''}
+    ${SHELVES.flatMap(shelfIds).filter(k => g[k]).map(k => group(k, secTitle(k), g[k].map(it => { const h = MUSHAF.relHref(it, n + ':' + it[5]), m = /^p--[a-z0-9-]+?--(\d+)/.exec(h); return row(h, it[3], { rf: (m ? `الحلقة ${AR(m[1])}، ` : '') + 'الآية ' + AR(it[5]) }); }))).join('')}</div>${why ? `<details class="src"><summary>قصص الأنبياء في هذه السورة</summary><p>${inline(why.note)}</p>${why.src ? `<p><small class="rf2">${esc(why.src)}</small></p>` : ''}</details>` : ''}`);
 }
 
 // ---------- the settings ----------

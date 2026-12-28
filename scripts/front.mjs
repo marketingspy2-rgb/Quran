@@ -160,7 +160,7 @@ export function buildFront(d) {
       for (const [, p] of h.matchAll(/<p class="ayah">([\s\S]*?)<\/p>/g)) put(quoted, p);
       put(named, h);
     }
-    return { quoted, named, o: { id: s.id, name: s.name, title: s.title, tagline: s.tagline, order: s.order, parts: n || 1, c: proAt[s.id], apps: (s.apps || []).map(a => [a.s, a.a, a.b == null ? a.a : a.b, a.w]) } };
+    return { quoted, named, o: { id: s.id, name: s.name, title: s.title, tagline: s.tagline, order: s.order + (s.kind === 'prophet' ? 0 : 100), parts: n || 1, c: proAt[s.id], apps: (s.apps || []).map(a => [a.s, a.a, a.b == null ? a.a : a.b, a.w]) } };
   });
 
   // ---------- ayah -> what is written about it ----------
