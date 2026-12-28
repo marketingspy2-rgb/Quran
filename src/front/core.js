@@ -1,7 +1,8 @@
-// The shell: data, the router, the sheet, the toast and the way back to the reader's ayah.
-// Two places only: the mushaf (#m545, home) and the library (#lib, everything else). The app opens on the last page read.
-// Nothing in the mushaf leads out of it: what belongs to an ayah opens over the page (mushaf.js, the layer), and the
-// library is a choice of its own in the index. Each screen is a plain #hash so a link can open it; an ayah is #m545-58-22.
+// The shell: data, the router, the sheet, the toast.
+// One place only: the mushaf. The app opens on the last page read, and everything else (an ayah's explanation, a story, a
+// topic's list, the search, the settings) opens over that page: in its window (mushaf.js, the layer) or in its index sheet.
+// ✕ is always the page. The address is the page's own; a screen's plain #hash (a shared link, a link of the app before this
+// one) opens it over a page, so «back» and ✕ land on the mushaf.
 const SITE = location.origin + '/';
 const AR = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -23,11 +24,7 @@ const RM = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // the singular again («١٠٢ آية», «١٠٣ آيات», «١١٠ آيات»)
 const NOUN = {
   aya: ['آية واحدة', 'آيتان', 'آيات', 'آية'], pic: ['صورة واحدة', 'صورتان', 'صور', 'صورة'], daqiqa: ['دقيقة واحدة', 'دقيقتان', 'دقائق', 'دقيقة'],
-  halqa: ['حلقة واحدة', 'حلقتان', 'حلقات', 'حلقة'], qissa: ['قصة واحدة', 'قصتان', 'قصص', 'قصة'],
-  yawm: ['يوم واحد', 'يومان', 'أيام', 'يومًا', 'يوم'], madda: ['مادة واحدة', 'مادتان', 'مواد', 'مادة'],
-  khatm: ['ختم واحد', 'ختمان', 'أختام', 'ختمًا', 'ختم'], safha: ['صفحة واحدة', 'صفحتان', 'صفحات', 'صفحة'], latifa: ['لطيفة واحدة', 'لطيفتان', 'لطائف', 'لطيفة'],
-  rihla: ['رحلة واحدة', 'رحلتان', 'رحلات', 'رحلة'], sura: ['سورة واحدة', 'سورتان', 'سور', 'سورة'],
-  natija: ['نتيجة واحدة', 'نتيجتان', 'نتائج', 'نتيجة'], qism: ['قسم واحد', 'قسمان', 'أقسام', 'قسمًا', 'قسم'],
+  halqa: ['حلقة واحدة', 'حلقتان', 'حلقات', 'حلقة'],
 };
 function nn(n, k) {
   const f = NOUN[k], r = n % 100;
@@ -41,16 +38,11 @@ function nn(n, k) {
 const ic = d => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${d.startsWith('<') ? d : `<path d="${d}"/>`}</svg>`;
 const I = {
   back: ic('M9 5l7 7-7 7'), chev: ic('M15 6l-6 6 6 6'), x: ic('M6 6l12 12M18 6L6 18'),
-  search: ic('<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.3-4.3"/>'),
   book: ic('M3.5 5.5c2.8-1 5.6-.8 8.5 1.2 2.9-2 5.7-2.2 8.5-1.2V19c-2.8-1-5.6-.8-8.5 1.2-2.9-2-5.7-2.2-8.5-1.2zM12 6.7v13.5'),
   mushaf: ic('M6.5 3.5h11a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1zM9 8h6M9 11.5h6M9 15h4'),
-  user: ic('<circle cx="12" cy="8.2" r="3.6"/><path d="M5 20c1.2-3.6 3.8-5.4 7-5.4s5.8 1.8 7 5.4"/>'),
-  ext: ic('M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4'),
   share: ic('M12 4v11M8 8l4-4 4 4M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5'), pen: ic('M4 20h4L19 9l-4-4L4 16v4z'), play: ic('M8 5.5v13l10-6.5z'), pause: ic('M8.5 6v12M15.5 6v12'),
   list: ic('M4 7h16M4 12h16M4 17h10'), save: ic('M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z'),
-  aa: ic('M3 18.5l5-12.5 5 12.5M4.9 14h6.2M14 18.5l3.5-8.5 3.5 8.5M15.3 15.6h4.4'),
-  down: ic('M6 9l6 6 6-6'), star: ic('M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 9.7l5.4-.8z'),
-  flag: ic('M6 21V4M6 4h10l-2 4 2 4H6'), set: ic('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/>'),
+  set: ic('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/>'),
 };
 
 // ---------- data ----------
@@ -136,7 +128,6 @@ function pageOf(s, a) {
   return (PGOF[key] = IX.surah[s] ? IX.surah[s].pg : 1);
 }
 const juzStart = j => M.juzStart[j - 1];
-const juzNum = pg => { let j = 1; M.juzStart.forEach((p, i) => { if (p <= pg) j = i + 1; }); return j; };
 const lastPage = () => { const p = +LS.get('p2-mpage'); return IX.page[p] ? p : 1; };
 const ayahHref = (s, a) => { a = parseInt(a, 10) || 1; return `#m${pageOf(s, a)}-${s}-${a}`; };
 function refText(s, a) {
@@ -148,7 +139,7 @@ function refText(s, a) {
 // an address from the app before this one (#yusuf-1, #p/musa, #duas/e/x, #wonders/x, #lataif/l/x, #m546/59:5…): links
 // already sent, links inside the content and the control panel's banner still use them
 const OLD_DOOR = { qisas: 'qisas', yawm: 'qalb', asrar: 'maani', rabb: 'rabb', ulum: 'ulum' };
-const OLD_PAGE = { mushaf: () => 'm' + lastPage(), home: () => 'm' + lastPage(), library: 'lib', sections: 'lib', mahfuzat: 'saved', journey: 'me', jalsa: 'today', daftar: 'daftar', words: 'sec-words', about: 'site-about', method: 'site-method', contact: 'site-contact', privacy: 'site-privacy', terms: 'site-terms' };
+const OLD_PAGE = { mushaf: () => 'm' + lastPage(), home: () => 'm' + lastPage(), library: 'lib', sections: 'lib', mahfuzat: 'saved', journey: 'me', jalsa: 'today', words: 'sec-words', about: 'site-about', method: 'site-method', contact: 'site-contact', privacy: 'site-privacy', terms: 'site-terms' };
 // day n of the year (1 to 365), counted through the journeys in their order
 function dayOfYear(n) { for (const j of M.journeys) { if (n <= j.days.length) return `t--${j.id}--${n}`; n -= j.days.length; } return 'today'; }
 function mapLive(h) {
@@ -182,6 +173,8 @@ function mapLive(h) {
   if ((m = /^\d{3}-([a-z0-9-]+)$/.exec(h)) && IX.story[m[1]]) return 's-' + m[1];
   if ((m = /^(\d{3})-[a-z-]+$/.exec(h)) && IX.storiesOf[+m[1]]) return 's-' + IX.storiesOf[+m[1]][0].slug;
   if ((m = /^x-(\d{1,3})$/.exec(h)) && IX.page[+m[1]]) return expAt(+m[1]);
+  // what was written about an ayah stands under its explanation
+  if ((m = /^ra-(\d{1,3})-(\d{1,3})$/.exec(h)) && IX.surah[m[1]]) return ayahHref(m[1], m[2]).slice(1);
   // an episode this edition does not have (the English edition divides some surahs differently): the surah's first one
   if ((m = /^(?:s-)?([a-z-]+)-\d+$/.exec(h))) { const s = IX.storyList.find(x => x.slug.replace(/-\d+$/, '') === m[1]); if (s) return 's-' + s.slug; }
   return null;
@@ -200,32 +193,33 @@ function fixLinks(root) {
     if (h[0] !== '#') { a.target = '_blank'; a.rel = 'noopener'; return; }
     if (h.length < 2) return;
     const x = h.slice(1), to = isRoute(x) ? x : mapLive(deco(x));
-    if (to && isOff(to) && a.matches('.it,.mp-li')) a.remove(); else if (!to || isOff(to)) a.replaceWith(...a.childNodes); else if (to !== x) a.setAttribute('href', '#' + to);
+    if (to && isOff(to) && a.matches('.it,.mp-li,.sr')) a.remove(); else if (!to || isOff(to)) a.replaceWith(...a.childNodes); else if (to !== x) a.setAttribute('href', '#' + to);
   });
 }
 
 // ---------- router ----------
 const deco = h => { try { return decodeURIComponent(h); } catch (e) { return h; } };
 const R = [];
-const on = (re, fn, o = {}) => R.push({ re, fn, o });
-const isRoute = h => R.some(r => r.re.test(h));
-let curH = null, curD = 0, replaceNext = false, NAV = 0, lastNavBack = false, doorAt = -1e9;
-const SCROLL = {};
-// the element a library screen is drawn in: the page itself, or the layer over the mushaf while it is open
+const on = (re, fn) => R.push({ re, fn });
+// the index sheet's own addresses: its tab of topics (what was once a library), one group of it, and what the reader saved
+const IDX = /^(?:lib|start|saved|shelf-([a-z]+))$/;
+const isRoute = h => IDX.test(h) || R.some(r => r.re.test(h));
+let curH = null, curD = 0, replaceNext = false, NAV = 0, lastNavBack = false;
+// the layer over the page, while one is open: every screen is drawn in it
 let HOST = null;
 const token = () => { const n = NAV; return () => n === NAV; };
 function go(h, replace) {
-  if (HOST && !isMushafH(h)) { toast('تعذّر فتحها الآن.'); history.back(); return; }
+  if (HOST && MUSHAF.isLayer(h)) return MUSHAF.openLayer(h, { swap: replace });
   if (replace) { replaceNext = true; location.replace('#' + h); } else location.hash = h;
 }
-// every history entry this tab made carries its depth, and STK keeps each depth's hash: «back» only steps back inside
-// the app, a door to a screen the reader just left steps back to it instead of piling up, and a popup closes onto its
-// own page
+// every history entry this tab made carries its depth, and STK keeps what stands at each depth: a page's or an ayah's
+// address, or «~m545» for a window or a sheet over page 545. ✕ steps over all of a page's windows at once
 let STK = jget('p2-stk', [], SS);
 const stkSet = (d, h) => { STK[d] = h; jset('p2-stk', STK, SS); };
+const overK = () => '~' + /^m\d+/.exec(curH || 'm1')[0];
 function stamp(h) {
   const s = history.state;
-  if (s && s.d) { curD = s.d; replaceNext = false; stkSet(curD, h); return; }
+  if (s && s.d) { curD = s.d; replaceNext = false; if (!s.ly && !s.sh) stkSet(curD, h); return; }
   const fresh = !replaceNext;
   curD = replaceNext ? Math.max(1, curD) : curD + 1;
   replaceNext = false;
@@ -234,74 +228,54 @@ function stamp(h) {
   stkSet(curD, h);
 }
 const pushH = h => { curD++; try { history.pushState({ d: curD }, '', '#' + h); } catch (e) { location.hash = h; } STK.length = curD; stkSet(curD, h); curH = h; };
-const replaceH = h => { if (HOST) return; try { history.replaceState({ d: curD }, '', '#' + h); } catch (e) {} stkSet(curD, h); curH = h; };
-const prevH = () => STK[curD - 1];
-const canBack = () => curD > 1;
-// with no earlier step in this tab (a shared link), the parent takes this entry's place, so back never loops child↔parent
-// a step the browser has already dropped (a long session) is replaced by the parent too
-function back(parent) {
-  if (!canBack()) return go(parent || 'lib', true);
-  const n0 = NAV; history.back();
-  setTimeout(() => { if (NAV === n0) go(parent || 'lib', true); }, 700);
-}
-// go to a screen; when the reader came from it a few steps ago, step back to it (its scroll and state come back too)
-function backTo(h) {
-  for (let d = curD - 1; d >= 1; d--) if (STK[d] === h) {
-    // a browser keeps only so many steps (about fifty): a step it has dropped is opened afresh
-    if (curD - d > history.length - 1) break;
-    const n0 = NAV; history.go(d - curD);
-    setTimeout(() => { if (NAV === n0) go(h); }, 700);
-    return;
-  }
-  go(h);
-}
+const replaceH = h => { if (HOST) return MUSHAF.relayer(h); try { history.replaceState({ d: curD }, '', '#' + h); } catch (e) {} stkSet(curD, h); curH = h; };
 const isMushafH = h => /^m\d/.test(h || '');
+// the page a screen opened by its own address stands on: the reader's own; for a first visit, the one it speaks of
+function under(h) {
+  if (LS.get('p2-mpage')) return 'm' + lastPage();
+  let m;
+  if ((m = /--at-(\d+)-(\d+)$/.exec(h)) || (m = /^l--(\d+)-(\d+)/.exec(h))) return 'm' + pageOf(m[1], m[2]);
+  if ((m = /^s-(.+)$/.exec(h)) && IX.story[m[1]]) return 'm' + IX.surah[IX.story[m[1]].num].pg;
+  if ((m = /^rs-(\d+)$/.exec(h)) && IX.surah[m[1]]) return 'm' + IX.surah[m[1]].pg;
+  if ((m = /^p--([a-z0-9-]+?)(?:--\d+)?$/.exec(h)) && IX.prophet[m[1]]) { const a = (IX.prophet[m[1]].apps || []).find(x => x[3] === 'main'); if (a) return 'm' + pageOf(a[0], a[1]); }
+  return 'm' + lastPage();
+}
+// what a screen is over its page: a layer, or the index at one of its tabs
+const overOf = h => { const m = IDX.exec(h); return !m ? { ly: h } : { sh: h === 'saved' ? 'i-v' : 'i-t' + (m[1] ? '-' + m[1] : '') }; };
 function route() {
-  const h = deco(location.hash.slice(1));
+  let h = deco(location.hash.slice(1));
   if (!h) return go('m' + lastPage(), true);
   // the team's own phones stay out of the anonymous count: open the app once at #nocount (and at #count to undo it)
   if (h === 'nocount' || h === 'count') { COUNT.mute(h === 'nocount'); toast(h === 'nocount' ? 'لن يُحسب هذا الجهاز في أرقام الزوار.' : 'عاد هذا الجهاز إلى أرقام الزوار.'); return go('m' + lastPage(), true); }
   if (/^(?:kids|teacher|fasl|edit)(?:\/|$)/.test(h) && !(isOff('sec-' + (/^k/.test(h) ? 'kids' : 'teacher')) && h !== 'edit')) { location.replace('/classic.html' + (h === 'edit' ? '?all=1' : '') + '#' + h); return; }
   if (!isRoute(h)) { const to = mapLive(h); return go(to && isRoute(to) ? to : 'm' + lastPage(), true); }
   if (isOff(h)) { toast('هذا القسم غير متاح حاليًا.'); return go('m' + lastPage(), true); }
-  if (isSoon(secOfRoute(h)) && !/^sec-/.test(h)) return go('sec-' + secOfRoute(h), true);
   // an entry this tab already stamped (back, forward, a reload): its scroll comes back and its screen keeps its state
-  const wasBack = !!(history.state && history.state.d);
+  const s = history.state, wasBack = !!(s && s.d), cold = !wasBack && curD === 0;
   lastNavBack = wasBack;
   if (isMushafH(h)) {
     const c = MUSHAF.canon(h); if (c !== h) return go(c, true);
     // a shared ayah opened cold: its page gets an entry of its own under the popup, so «back» closes the popup first
     const mr = /^m(\d{1,3})-\d{1,3}-\d{1,3}$/.exec(h);
-    if (mr && !(history.state && history.state.d) && curD === 0) {
+    if (mr && cold) {
       try { history.replaceState({ d: 1 }, '', '#m' + mr[1]); stkSet(1, 'm' + mr[1]); history.pushState({ d: 2 }, '', '#' + h); curD = 2; STK.length = 2; } catch (e) {}
     }
+    stamp(h);
+  } else {
+    // any other screen stands over a page: the one that is open, or one put under it
+    const here = isMushafH(curH), at = here ? curH : under(h), st = overOf(h);
+    if (cold) { history.replaceState({ d: 1 }, '', '#' + at); stkSet(1, at); curD = 2; history.pushState({ d: 2, ...st }, '', '#' + at); }
+    else { curD = wasBack ? s.d : replaceNext ? Math.max(1, curD) : curD + 1; history.replaceState({ d: curD, ...st }, '', '#' + at); }
+    replaceNext = false; if (!wasBack) STK.length = curD;
+    curH = at; stkSet(curD, overK()); closeSheet(true);
+    if (here) return MUSHAF.over(history.state, wasBack);
+    h = at;
   }
-  stamp(h);
-  if (curH && !isMushafH(curH)) SCROLL[curH] = scrollY;
-  const prev = curH; curH = h; NAV++;
-  closeSheet(true); if ($('cover')) $('cover').remove();
-  for (const r of R) {
-    const m = r.re.exec(h); if (!m) continue;
-    const mush = !!r.o.mushaf;
-    document.documentElement.classList.toggle('in-m', mush);
-    $('mpage').hidden = !mush; $('view').hidden = mush;
-    themeColor();
-    if (!mush && typeof MUSHAF !== 'undefined') MUSHAF.leave();
-    const done = r.fn(m, h, prev);
-    if (!mush) {
-      const T = token();
-      Promise.resolve(done).then(() => {
-        if (!T()) return;
-        const y = wasBack && SCROLL[h] != null ? SCROLL[h] : 0;
-        if (!view().dataset.keep) window.scrollTo(0, y);
-        delete view().dataset.keep;
-        barWatch();
-      });
-    }
-    return;
-  }
+  curH = h; NAV++;
+  closeSheet(true);
+  MUSHAF.showPage(h);
 }
-const view = () => HOST || $('view');
+const view = () => HOST || $('mpLy');
 // a few words carry the printed mushaf's own marks (another reading, the Uthmani spelling), which Vazirmatn does not
 // have: a letter that wears one would vanish, so those words alone are set in a Quran font
 const QMARK = /[^\s«»()]*[\u0621-\u06FF][\u06D6-\u06DB\u06DF-\u06E8\u06EA-\u06EC\u065C\u065E\u08F0-\u08F2][^\s«»()]*|[ \u00a0]?[\u06D6-\u06DB]/;
@@ -310,27 +284,17 @@ function quranMarks(root) {
   while (w.nextNode()) if (QMARK.test(w.currentNode.data) && !w.currentNode.parentNode.closest('.qf')) L.push(w.currentNode);
   L.forEach(n => { const s = document.createElement('span'); s.innerHTML = esc(n.data).replace(new RegExp(QMARK, 'g'), x => `<span class="${/[\u0621-\u064A]/.test(x) ? 'qf' : 'qf qm'}">${x}</span>`); n.replaceWith(...s.childNodes); });
 }
-function paint(html) {
-  if (HOST) return MUSHAF.paintLayer(html);
-  const v = view(); v.innerHTML = html; v.dataset.ac = acOf(curH); fixLinks(v);
-  // an article opens with its section, title and first line together in one frame
-  const d = v.querySelector('article.doc'), H = [];
-  for (let e = d && d.firstElementChild; e && e.matches('.k,h1,.hook,.meta'); e = e.nextElementSibling) H.push(e);
-  if (H.length) { const f = document.createElement('header'); f.className = 'dh'; H[0].before(f); f.append(...H); }
-  quranMarks(v);
-  dress(v);
-  return v;
-}
+const paint = html => MUSHAF.paintLayer(html);
 // a screen whose data did not come: say so, and try again in place
 const failHTML = (t = 'تعذّر التحميل الآن. تحقّق من الاتصال.') => `<div class="fail"><p>${t}</p><button class="more" type="button" data-retry>حاول مرة أخرى</button></div>`;
 
-// the bar on top of every library screen: back, the title (after scrolling), extra buttons, the door to the mushaf
-const toM = pg => { pg = pg || lastPage(); return `<a class="to-m" href="#m${pg}" data-to="m${pg}" aria-label="المصحف، صفحة ${AR(pg)}">${I.mushaf}<span>المصحف</span><span class="pg">${AR(pg)}</span></a>`; };
-const topbar = (title, parent, extra = '', pg) => `<header class="bar" id="bar"><button class="ib" type="button" data-back="${parent || 'lib'}" aria-label="رجوع">${I.back}</button><span class="t">${esc(title)}</span>${extra}${toM(pg)}</header>`;
-function barWatch() { const b = $('bar'); if (b) b.classList.toggle('scrolled', scrollY > 70); const l = $('libH'); if (l) l.classList.toggle('scrolled', scrollY > 8); }
-addEventListener('scroll', barWatch, { passive: true });
+// what the window's own header takes from a screen: its title, and the save button beside it
+const topbar = (title, extra = '') => `<header class="bar"><span class="t">${esc(title)}</span>${extra}</header>`;
+// a list that starts over under its chips starts from its top
+const toChips = () => { const c = view().querySelector('.chips'); if (c && view().scrollTop > c.offsetTop) view().scrollTop = c.offsetTop; };
 
-// ---------- the sheet (mushaf index, surah card, reading settings) ----------
+// ---------- the sheet (mushaf index, surah card) ----------
+// { sh } in its history entry says which one it is, so «back» from what was opened in it finds it again
 let sheetOn = false, sheetPushed = false, sheetOpener = null;
 const GRAB = `<div class="sh-grab" aria-hidden="true"><i></i></div>`;
 function openSheet(html, opts = {}) {
@@ -345,8 +309,9 @@ function openSheet(html, opts = {}) {
   fixLinks(s);
   s.hidden = false; sc.hidden = false; void s.offsetWidth;
   s.classList.add('on'); sc.classList.add('on');
-  $('view').inert = true; $('mpage').inert = true;
-  curD++; try { history.pushState({ d: curD, sh: 1 }, ''); sheetPushed = true; STK.length = curD; stkSet(curD, '~' + curH); } catch (e) { sheetPushed = false; curD--; }
+  $('mpage').inert = true;
+  if (opts.re) sheetPushed = true; // (its entry is the one we are on)
+  else { curD++; try { history.pushState({ d: curD, sh: opts.sh || 1 }, ''); sheetPushed = true; STK.length = curD; stkSet(curD, overK()); } catch (e) { sheetPushed = false; curD--; } }
   sheetOn = true; $('toast').classList.remove('on');
   s.focus({ preventScroll: true });
   return s;
@@ -356,7 +321,7 @@ function closeSheet(quiet) {
   sheetOn = false;
   const s = $('sheet'), sc = $('shScrim');
   s.classList.remove('on'); sc.classList.remove('on'); s.style.transform = '';
-  $('view').inert = false; $('mpage').inert = false;
+  $('mpage').inert = false;
   setTimeout(() => { if (!sheetOn) { s.hidden = true; sc.hidden = true; s.innerHTML = ''; } }, 320);
   if (!quiet && sheetPushed) { sheetPushed = false; history.back(); }
   sheetPushed = false;
@@ -367,7 +332,7 @@ function closeSheet(quiet) {
 function sheetOff() {
   sheetOn = false; sheetPushed = false; sheetOpener = null;
   $('sheet').classList.remove('on'); $('shScrim').classList.remove('on');
-  $('view').inert = false; $('mpage').inert = false;
+  $('mpage').inert = false;
   setTimeout(() => { if (!sheetOn) { $('sheet').hidden = true; $('shScrim').hidden = true; } }, 320);
 }
 $('shScrim').onclick = () => closeSheet();
@@ -380,43 +345,17 @@ $('shScrim').onclick = () => closeSheet();
   const end = () => { if (y0 == null) return; y0 = null; s.style.transition = ''; if (dy > 90) closeSheet(); else s.style.transform = ''; };
   s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
 })();
-// size and theme, from «Aa» anywhere
-const SIZES = [['s', 'صغير'], ['m', 'متوسط'], ['l', 'كبير'], ['xl', 'أكبر']], THEMES = [['auto', 'تلقائي'], ['light', 'فاتح'], ['dark', 'داكن']];
-const segs = (key, list, cur, label) => `<div class="seg" role="group" aria-label="${label}">${list.map(([k, t]) => `<button type="button" data-${key}="${k}" aria-pressed="${k === cur}">${t}</button>`).join('')}</div>`;
-function wirePrefs(root, again) {
-  root.querySelectorAll('[data-size]').forEach(b => (b.onclick = () => { LS.set('p2-size', b.dataset.size); applyPrefs(); again(); }));
-  root.querySelectorAll('[data-theme]').forEach(b => (b.onclick = () => { LS.set('p2-theme', b.dataset.theme); applyPrefs(); again(); }));
-}
-function settingsSheet(from) {
-  const sz = LS.get('p2-size') || 'm', th = LS.get('p2-theme') || 'auto';
-  const s = openSheet(`<div class="sh-h">${from ? `<button class="ib" type="button" data-idx aria-label="رجوع إلى الفهرس">${I.back}</button>` : ''}<h2>القراءة</h2><button class="ib" type="button" data-x aria-label="إغلاق">${I.x}</button></div>
-    <div class="sh-b"><div class="set"><span>حجم الخط</span>${segs('size', SIZES, sz, 'حجم الخط')}</div>
-    <div class="set"><span>المظهر</span>${segs('theme', THEMES, th, 'المظهر')}</div>
-    <p class="set-x">«وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ»</p></div>`, { label: 'إعدادات القراءة' });
-  s.querySelector('[data-x]').onclick = () => closeSheet();
-  if (from) s.querySelector('[data-idx]').onclick = () => MUSHAF.indexSheet();
-  wirePrefs(s, () => settingsSheet(from));
-}
-
+// a picture that did not come (no connection) leaves its frame empty, not a broken sign
+document.addEventListener('error', e => { if (e.target.tagName === 'IMG') e.target.style.opacity = 0; }, true);
 // ---------- toast ----------
 let toastT = 0;
 function toast(t, ms = 2800) { const e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), ms); }
 
 // ---------- reading preferences ----------
-const darkMQ = matchMedia('(prefers-color-scheme: dark)');
-function applyPrefs() {
-  const d = document.documentElement, th = LS.get('p2-theme') || 'auto';
-  if (th === 'dark' || (th === 'auto' && darkMQ.matches)) d.dataset.theme = 'dark'; else delete d.dataset.theme;
-  const sz = LS.get('p2-size'); if (['s', 'l', 'xl'].includes(sz)) d.dataset.size = sz; else delete d.dataset.size;
-  themeColor();
-}
-function themeColor() {
-  const m = document.querySelector('meta[name="theme-color"]'), d = document.documentElement;
-  if (m) m.content = d.classList.contains('in-m') ? '#FEFCF5' : d.dataset.theme === 'dark' ? '#14110D' : '#F6F1E6';
-}
-try { darkMQ.addEventListener('change', applyPrefs); } catch (e) {}
+const SIZES = [['s', 'صغير'], ['m', 'متوسط'], ['l', 'كبير'], ['xl', 'أكبر']];
+function applyPrefs() { const d = document.documentElement, sz = LS.get('p2-size'); if (['s', 'l', 'xl'].includes(sz)) d.dataset.size = sz; else delete d.dataset.size; }
 const seen = (h, t, k, img) => { const l = jget('p2-seen', []).filter(x => x.h !== h); l.unshift({ h, t, k, img }); jset('p2-seen', l.slice(0, 60)); };
-// saving a library item (a du'a, a story, a lata'if…) next to the saved ayat
+// saving a story, a du'a, a lata'if… next to the saved ayat
 const EKEY = 'p2-saved-e';
 const savedE = () => jget(EKEY, []);
 const isSavedE = h => savedE().some(x => x.h === h);
@@ -432,46 +371,37 @@ function toggleSaveE(b) {
 }
 
 // ---------- clicks everywhere ----------
-// a second tap on the library's mushaf door must not land on the mushaf's own bar, which has just taken its place
-addEventListener('click', e => { if (performance.now() - doorAt < 700 && e.target.closest('.mp-bar')) { e.preventDefault(); e.stopPropagation(); } }, true);
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-back]');
-  if (b) { e.preventDefault(); back(b.dataset.back); return; }
-  if (e.target.closest('[data-aa]')) { e.preventDefault(); settingsSheet(sheetOn); return; }
   const sv = e.target.closest('[data-save-e]');
   if (sv) { e.preventDefault(); toggleSaveE(sv); return; }
-  if (e.target.closest('[data-retry]')) { e.preventDefault(); if (typeof MUSHAF !== 'undefined' && e.target.closest('#mpage')) MUSHAF.retry(); else { NAV++; curH = null; route(); } return; }
+  if (e.target.closest('[data-retry]')) { e.preventDefault(); MUSHAF.retry(); return; }
+  // «المزيد»: the rest of a list unfolds where it is
+  const rest = e.target.closest('[data-rest]');
+  if (rest) { const b = rest.previousElementSibling; b.hidden = false; rest.hidden = true; if (HOST) MUSHAF.unfolded(); b.querySelector('a').focus({ preventScroll: true }); return; }
   const src = e.target.closest('[data-src]');
   if (src) { e.preventDefault(); const t = document.getElementById(src.dataset.src); if (t) { const d = t.closest('details'); if (d) d.open = true; t.scrollIntoView({ behavior: RM() ? 'auto' : 'smooth', block: 'center' }); } return; }
   const sur = e.target.closest('[data-sur]');
   if (sur) SS.set('p2-sur', sur.dataset.sur);
-  // a link inside the sheet replaces the sheet's own history step, so «back» from there skips the closed sheet
-  const a = e.target.closest('a[href^="#"]');
-  // in the mushaf, anything written opens over the page; only a page, an ayah or the library itself is a real step
-  if (a && document.documentElement.classList.contains('in-m')) {
-    const h = deco(a.getAttribute('href').slice(1));
-    if (MUSHAF.isLayer(h) && !isOff(h)) { e.preventDefault(); MUSHAF.openLayer(h, { sheet: sheetOn, swap: a.hasAttribute('data-swap') }); return; }
-    if (HOST && h === curH) { e.preventDefault(); MUSHAF.close(); return; }
-  }
-  if (a && sheetOn && $('sheet').contains(a)) {
-    e.preventDefault();
-    const h = a.getAttribute('href').slice(1);
-    sheetOff();
+  const a = e.target.closest('a[href^="#"]'); if (!a || e.metaKey || e.ctrlKey) return;
+  // a page or an ayah is a real step; anything else opens over the page
+  const h = deco(a.getAttribute('href').slice(1));
+  if (IDX.test(h)) { e.preventDefault(); MUSHAF.openIndex(overOf(h).sh); return; }
+  if (MUSHAF.isLayer(h) && !isOff(h)) { e.preventDefault(); MUSHAF.openLayer(h, { swap: a.hasAttribute('data-swap') }); return; }
+  if (HOST && h === curH) { e.preventDefault(); MUSHAF.close(); return; }
+  // an ayah opened from a screen keeps the way back to it (the search is how the reader goes to a page of their own)
+  if (HOST) { const F = jget('p2-from', [], SS); F.length = curD; F[curD] = [$('mpLt').textContent, /^find/.test(history.state.ly || '') ? 0 : 1]; jset('p2-from', F, SS); }
+  // a page picked in the sheet takes the sheet's own step, so «back» from there skips the closed sheet
+  if (sheetOn && $('sheet').contains(a)) {
+    e.preventDefault(); sheetOff(); SS.del('p2-visit');
     if (h === curH) { history.back(); return; }
     replaceNext = true; location.replace('#' + h);
-    return;
   }
-  // the doors (the mushaf, the library) step back when that screen is right behind
-  const to = e.target.closest('a[data-to]');
-  // a double tap on «المكتبة» must not land on the library's own mushaf door, which sits in the same spot
-  if (to && performance.now() - doorAt < 350) { e.preventDefault(); return; }
-  if (to && !e.defaultPrevented && !e.metaKey && !e.ctrlKey) { e.preventDefault(); doorAt = performance.now(); backTo(to.dataset.to); }
 });
-addEventListener('keydown', e => { if (e.key === 'Escape' && sheetOn) closeSheet(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && sheetOn) { e.stopImmediatePropagation(); closeSheet(); } }); // (one press, one step)
 addEventListener('popstate', () => {
   if (history.state && history.state.d) curD = history.state.d;
   if (sheetOn) { sheetPushed = false; closeSheet(true); }
-  if (typeof MUSHAF !== 'undefined') MUSHAF.onState(history.state);
+  MUSHAF.onState(history.state);
 });
 
 // ---------- what this device kept from the app before this one: taken over once, the first time this one opens ----------
@@ -484,10 +414,9 @@ function takeOver() {
   if (!LS.get('p2-mpage') && +LS.get('qisas-mpage')) LS.set('p2-mpage', LS.get('qisas-mpage'));
   if (!LS.get('p2-marks') && LS.get('qisas-marks')) LS.set('p2-marks', LS.get('qisas-marks'));
   if (!LS.get('p2-saved')) { const l = jget('qisas-saved', []); if (Array.isArray(l) && l.length) jset('p2-saved', l.filter(x => x && /^\d+:\d+$/.test(x.k) && IX.page[x.pg] && IX.surah[x.k.split(':')[0]])); }
-  // the stories already read open whole, and the library goes on from the last one
+  // the stories already read
   const v2 = old('qisas-v2');
   if (!LS.get('p2-seen') && v2.p) { const l = Object.keys(v2.p).filter(s => IX.story[s] && v2.p[s] && v2.p[s].done).slice(-60).map(s => ({ h: 's-' + s, t: IX.story[s].title, k: 'قصص السور' })); if (l.length) jset('p2-seen', l); }
-  if (!LS.get('p2-next') && IX.story[v2.last]) jset('p2-next', { h: 's-' + v2.last, t: IX.story[v2.last].title });
   takeNotes(old);
   saved();
 }
@@ -520,7 +449,7 @@ async function boot() {
   indexMeta(); arrangeShelves();
   const known = LS.get('p2-mpage') || LS.get('qisas-v2') || LS.get('qisas-mpage'), entry = deco(location.hash.slice(1));
   try { takeOver(); } catch (e) { console.error(e); } // whatever an older visit left, the app opens
-  applyPrefs(); applyTpl();
+  applyPrefs();
   MUSHAF.init();
   addEventListener('hashchange', route);
   route();

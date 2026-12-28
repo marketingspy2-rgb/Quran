@@ -30,7 +30,7 @@
 - `content/prophets/*.md`: قصص الأنبياء والقصص القرآنية، و`_duas.json` (أدعية الأنبياء) و`_surahs.json` (سطر عن كل سورة فيها قصص). `data/quran-simple.json`: نص المصحف، و`data/mushaf-pages.json`: صفحات مصحف المدينة.
 - `scripts/prophets.mjs`: يقرأ قصص الأنبياء ويلصق الآيات من نص المصحف. `src/prophets.js` و`src/prophets.css`: واجهة القسم، مستقلة عن باقي التطبيق.
 - `public/`: الخطوط والصوت والأيقونات وملف التثبيت.
-- `src/front/`: التطبيق نفسه (النسخة العربية): المصحف أولًا، وكل ما يخص الآية يفتح فوق صفحتها، والمكتبة بجانبه. يجمعه `scripts/front.mjs` في `dist/index.html` و`dist/front/`.
+- `src/front/`: التطبيق نفسه (النسخة العربية): المصحف هو المكان الوحيد. ما يخص الآية يفتح فوق صفحتها، وما لا يخص آية واحدة يفتح من الفهرس. يجمعه `scripts/front.mjs` في `dist/index.html` و`dist/front/`.
 - `src/`: التطبيق السابق، ومنه النسخة الإنجليزية و`classic.html` (المشاهد المتحركة، وركن الصغار، ووضع المعلم، و`#edit`) (`index.html`، `style.css`، `art.js`، `app.js`، وقسم التدبّر في `tadabbur.js` و`tadabbur.css`) وعامل الخدمة `sw.js`.
 - `scripts/build.mjs`: يبني `dist/`. `scripts/deploy-app.mjs`: يرفع `dist/` (الملفات اللي تغيّرت بس).
 - `worker/index.js`: عامل Cloudflare اللي يقدّم التطبيق، ويحفظ الشروح الإضافية، ويتحقق من الرقم السري (وكلمة مرور القراء لو انحطت).
@@ -44,7 +44,7 @@
 npm run build     # يبني dist/
 npm test          # اختبارات تحويل القصص
 npm run e2e       # يبني ويجرب التطبيق في متصفح بمقاس آيفون (يحتاج Playwright)
-node test/front-e2e.cjs dist mushaf   # جزء واحد من تجربة التطبيق (mushaf, share, library, search, old, pieces, address, panel, offline)
+node test/front-e2e.cjs dist mushaf   # جزء واحد من تجربة التطبيق (mushaf, share, topics, search, old, pieces, address, panel, offline)
 npm run icons     # يرسم الأيقونات من جديد
 ```
 
