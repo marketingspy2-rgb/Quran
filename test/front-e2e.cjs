@@ -79,6 +79,9 @@ const PARTS = {
     // a verse's place under it goes to the ayah itself, and back returns to the entry
     await p.goto(base + '#e-mathal--ankabut'); await lyIs(p, 'e-mathal--ankabut'); await p.click('#mpLy .vs .vr a >> nth=0'); await until(p, () => /^#m\d+-29-41$/.test(location.hash)); await popped(p);
     assert.strictEqual(await p.evaluate(() => localStorage.getItem('p2-mpage')), '3', 'a visit from an entry does not move the reader\'s own page');
+    // from entry to ayah to entry to ayah, and all the way back
+    const A = await hash(p); await p.evaluate(() => MUSHAF.openLayer('e-duas--balad-amin')); await p.waitForSelector('#mpLy .vs .vr a'); await p.click('#mpLy .vs .vr a >> nth=-1'); await popped(p); assert.notStrictEqual(await hash(p), A);
+    await p.click('#mpFrom'); await layer(p); await p.click('#mpBack'); await until(p, h => decodeURIComponent(location.hash) === h && !history.state.ly, A); await popped(p); assert.strictEqual(await p.evaluate(() => localStorage.getItem('p2-mpage')), '3');
     await p.click('#mpFrom'); await lyIs(p, 'e-mathal--ankabut');
     // a story over its own surah's page has no way to where the reader already is; a word's meaning closes with its window; one press of Escape is one step
     await p.goto(base + '#m604'); await wait(p, 500); await p.evaluate(() => MUSHAF.openLayer('s-quraysh')); await p.waitForSelector('#mpLy .share-b'); assert.ok(await p.$('#mpLy .go-m')); await p.click('#mpX'); await closed(p);
@@ -100,7 +103,8 @@ const PARTS = {
     const has = async (h, sel, n = 1) => { await p.goto(base + '#' + encodeURI(h)); await lyIs(p, h); await until(p, ([s, n]) => document.querySelectorAll(s).length >= n, [sel, n], h + ': ' + sel); assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth && document.querySelector('#mpLy').scrollWidth <= document.querySelector('#mpLy').clientWidth), 'no sideways scroll on ' + h); assert.ok(!/undefined|\[object |NaN/.test(await p.evaluate(() => document.body.innerText)), h); };
     await has('sec-lataif', '#mpLy a[href^="#l--"]', 10); await has('l--58-22-taqdim', '.prose p'); await has('sec-prophets', '#mpLy a[href^="#p--"]', 30); await has('p--nuh--2', '.prose p', 3);
     await has('sec-words', '#mpLy a[href^="#wr--"]', 20); await has('wr--غفر', '#occ a', 25); await has('wf--khawf-khashya', '.vs', 2); await has('wm--rahma', '.box', 5);
-    await p.goto(base + '#wr--' + encodeURIComponent('غفر')); await p.waitForSelector('#occ .more'); await p.click('.occ .chip >> nth=1'); await until(p, () => document.querySelectorAll('#occ a').length === 25);
+    await p.goto(base + '#wr--' + encodeURIComponent('غفر')); await p.waitForSelector('#occ .more'); await p.click('.occ .chip >> nth=1'); await until(p, () => document.querySelectorAll('#occ a').length === 25); await p.click('#occ a >> nth=0'); await popped(p); await p.click('#mpFrom'); await until(p, () => { const c = document.querySelectorAll('.occ .chip')[1]; return c && c.getAttribute('aria-pressed') === 'true'; }, null, 'the chosen form is kept');
+    await p.goto(base + '#rs-2'); await p.click('.gp .mp-all >> nth=1'); const tall = await p.$eval('#mpLy', e => e.scrollHeight); await p.click('.gp:has(.mp-all[hidden]) div a >> nth=1'); await layer(p); await wait(p, 400); await p.click('#mpBack'); await lyIs(p, 'rs-2'); await until(p, t => document.querySelector('#mpLy').scrollHeight >= t - 40, tall, 'an unfolded list stays unfolded');
     for (const s of ['mathal', 'fadl', 'asila', 'wuud', 'insan', 'khutuwat', 'shubuhat', 'akhira', 'mawdui']) await has('all-' + s, '.al', 20);
     await has('site-method', '.doc h2', 5); await has('t--thabat--1', 'textarea[data-note]');
   },

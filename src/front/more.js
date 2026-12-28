@@ -61,16 +61,18 @@ async function viewRoot(key) {
     ${c ? `<div class="prose">${wParas(c.core)}${(c.senses || []).map(s => `<h3>${esc(s.t)}</h3><p>${inline(s.d)}</p>${s.ex ? wEx(s.ex) : ''}`).join('')}</div>${field('لفتة', [].concat(c.note || []))}` : ''}
     ${lex.maq || lex.muf ? `<div class="box"><h3>في معاجم العربية</h3>${lex.maq ? `<p>«${esc(lex.maq)}»<br><small class="rf2">ابن فارس، مقاييس اللغة</small></p>` : ''}${lex.muf ? `<p>«${esc(lex.muf)}»<br><small class="rf2">الراغب الأصفهاني، المفردات</small></p>` : ''}</div>` : ''}
     <h2 class="grp">مواضعها في المصحف</h2>
-    <div class="list flat occ">${lems.length > 1 ? `<div class="chips in" role="group" aria-label="تصفية">${[['*', 'الكل', r[1]]].concat(lems.map(li => [li, X.lem[li][0], X.lem[li][2]])).map(([k, t, n]) => `<button class="chip" type="button" data-l="${k}" aria-pressed="${k === '*'}">${esc(t)}<small>${AR(n)}</small></button>`).join('')}</div>` : ''}<div id="occ"></div></div>
+    <div class="list flat occ">${lems.length > 1 ? `<div class="chips in" role="group" aria-label="تصفية">${[['*', 'الكل', r[1]]].concat(lems.map(li => [li, X.lem[li][0], X.lem[li][2]])).map(([k, t, n]) => `<button class="chip" type="button" data-l="${k}" aria-pressed="false">${esc(t)}<small>${AR(n)}</small></button>`).join('')}</div>` : ''}<div id="occ"></div></div>
     <details class="src"><summary>المصادر</summary><ol>${WORD_SRC.map(([a, b]) => `<li><b>${a}</b>: ${b}.</li>`).join('')}</ol></details>${endShare(h, title)}
     ${pn(pv && [wHref(pv.root), pv.title, 'السابق'], nx && [wHref(nx.root), nx.title, 'التالي'])}</article>`);
-  const v = view(), box = v.querySelector('#occ'); let pick = '*', shown = 25;
+  const v = view(), box = v.querySelector('#occ'); const was = lastNavBack && jget('p2-occ', 0, SS); let [pick, shown] = was && was[0] === h ? was.slice(1) : ['*', 25];
   const draw = () => {
+    jset('p2-occ', [h, pick, shown], SS);
     const M1 = rows.map(([vi, L]) => [vi, L.filter(x => pick === '*' || x[1] === pick).map(x => x[0])]).filter(x => x[1].length);
     box.innerHTML = M1.slice(0, shown).map(([vi, at]) => { const [s, a] = wRef(vi); return `<a class="it" href="${ayahHref(s, a)}"><span class="tx"><b class="vq">${wVerse(vi, at)}</b><span class="rf">${refText(s, a)}</span></span></a>`; }).join('') + (M1.length > shown ? '<button class="more" type="button">المزيد</button>' : '');
     quranMarks(box);
     const b = box.querySelector('.more'); if (b) b.onclick = () => { shown += 50; draw(); };
   };
+  v.querySelectorAll('.occ .chip').forEach(b => { if (b.dataset.l === String(pick)) b.setAttribute('aria-pressed', 'true'); });
   v.querySelectorAll('.occ .chip').forEach(b => (b.onclick = () => { pick = b.dataset.l === '*' ? '*' : +b.dataset.l; shown = 25; v.querySelectorAll('.occ .chip').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); }));
   draw();
   seen(h, title, S, secImg(IX.sec.words));

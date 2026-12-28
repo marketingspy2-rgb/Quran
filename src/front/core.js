@@ -377,7 +377,7 @@ document.addEventListener('click', e => {
   if (e.target.closest('[data-retry]')) { e.preventDefault(); MUSHAF.retry(); return; }
   // «المزيد»: the rest of a list unfolds where it is
   const rest = e.target.closest('[data-rest]');
-  if (rest) { const b = rest.previousElementSibling; b.hidden = false; rest.remove(); b.querySelector('a').focus({ preventScroll: true }); return; }
+  if (rest) { const b = rest.previousElementSibling; b.hidden = false; rest.hidden = true; if (HOST) MUSHAF.unfolded(); b.querySelector('a').focus({ preventScroll: true }); return; }
   const src = e.target.closest('[data-src]');
   if (src) { e.preventDefault(); const t = document.getElementById(src.dataset.src); if (t) { const d = t.closest('details'); if (d) d.open = true; t.scrollIntoView({ behavior: RM() ? 'auto' : 'smooth', block: 'center' }); } return; }
   const sur = e.target.closest('[data-sur]');
@@ -389,10 +389,10 @@ document.addEventListener('click', e => {
   if (MUSHAF.isLayer(h) && !isOff(h)) { e.preventDefault(); MUSHAF.openLayer(h, { swap: a.hasAttribute('data-swap') }); return; }
   if (HOST && h === curH) { e.preventDefault(); MUSHAF.close(); return; }
   // an ayah opened from a screen keeps the way back to it (the search is how the reader goes to a page of their own)
-  if (HOST) jset('p2-from', { d: curD, t: $('mpLt').textContent, v: /^find/.test(history.state.ly || '') ? 0 : 1 }, SS);
+  if (HOST) { const F = jget('p2-from', [], SS); F.length = curD; F[curD] = [$('mpLt').textContent, /^find/.test(history.state.ly || '') ? 0 : 1]; jset('p2-from', F, SS); }
   // a page picked in the sheet takes the sheet's own step, so «back» from there skips the closed sheet
   if (sheetOn && $('sheet').contains(a)) {
-    e.preventDefault(); sheetOff();
+    e.preventDefault(); sheetOff(); SS.del('p2-visit');
     if (h === curH) { history.back(); return; }
     replaceNext = true; location.replace('#' + h);
   }

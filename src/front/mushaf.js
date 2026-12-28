@@ -184,7 +184,8 @@ async function showPage(el, h) {
     }
   }
   if (show !== SHOWN) return;
-  if (!(r.k && (cameFrom() || {}).v)) LS.set(PKEY, r.pg);
+  if (r.k && (cameFrom() || [])[1]) SS.set('p2-visit', r.pg);
+  if (+SS.get('p2-visit') !== r.pg) { SS.del('p2-visit'); LS.set(PKEY, r.pg); }
   if (!ly) pageTitle();
   el.classList.toggle('chrome', chrome);
   draw();
@@ -315,6 +316,9 @@ let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = fals
 let ly = null, glowK = null, flat = false;
 const LYS = jget('p2-lys', {}, SS); // where each layer was left, for «back» and for a reload
 addEventListener('pagehide', () => jset('p2-lys', LYS, SS));
+// and which of its lists were unfolded
+const rests = () => [...$('mpLy').querySelectorAll('[data-rest]')];
+const unfolded = () => jset('p2-rest-' + curD, rests().map(b => +b.hidden), SS);
 async function openPop(k, viaHash) {
   const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl) return;
   open = k; glowK = null; band(k);
@@ -349,8 +353,9 @@ async function openPop(k, viaHash) {
 }
 // an ayah reached from an entry (a verse's place under it): the way back to that entry stands over the explanation, and the
 // page is only a visit: the reader's own last page stays until they turn a page from there
-const cameFrom = () => { const f = jget('p2-from', null, SS); return f && f.d === curD - 1 && /^~/.test(STK[f.d] || '') ? f : null; };
-function fromBar() { const f = cameFrom(), b = $('mpFrom'); b.hidden = !f; if (f) b.querySelector('span').textContent = f.t || 'رجوع'; }
+// (its own step may have layers on top of it: they are not the ones it came from) [the entry's title, is it a visit]
+const cameFrom = () => { let d = curD; const over = i => /^~/.test(STK[i] || ''); while (d > 1 && over(d)) d--; return over(d - 1) && jget('p2-from', [], SS)[d - 1] || null; };
+function fromBar() { const f = cameFrom(), b = $('mpFrom'); b.hidden = !f; if (f) b.querySelector('span').textContent = f[0] || 'رجوع'; }
 // the anonymous count: a page's explanation read, once each time the app is opened
 const READ = new Set();
 function countRead(slug) { if (!READ.has(slug)) { READ.add(slug); COUNT.ev('read', slug); } }
@@ -430,7 +435,7 @@ function onState(s) {
 function over(s, back) {
   s = s || {};
   if (s.ly) return showLayer(s.ly, back);
-  if (ly) { if (open) { endLayer(); clearLayer(); } else closePop(true); }
+  if (ly) { if (open) { endLayer(); clearLayer(); $('mpPop').focus({ preventScroll: true }); } else closePop(true); }
   if (typeof s.sh === 'string') openIndex(s.sh, true);
 }
 function openIndex(sh, re) {
@@ -456,6 +461,7 @@ function paintLayer(html) {
   fixLinks(c);
   c.querySelectorAll(`a[href="#${curH}"]`).forEach(a => a.matches('.go-m') ? a.remove() : un(a)); // (the ayah or the page it was opened from)
   v.replaceChildren(c); v.scrollTop = 0;
+  if (lastNavBack) { const U = jget('p2-rest-' + curD, [], SS); rests().forEach((b, i) => { if (U[i]) { b.previousElementSibling.hidden = false; b.hidden = true; } }); } else SS.del('p2-rest-' + curD);
   quranMarks(v);
   return v;
 }
@@ -468,8 +474,8 @@ function closePop(quiet) {
   endLayer(); open = null; SHARE.hide(); closeGl(); $('mpRead') && ($('mpRead').inert = false);
   if (pop && any) { pop.classList.remove('on'); setTimeout(() => { if (!open && !ly) { pop.hidden = true; clearLayer(); $('mpTxt').innerHTML = ''; } }, 260); }
   if (!quiet && was) glowK = was; else if (!glowK) band(null);
+  if (any && $('mpStage')) $('mpStage').focus({ preventScroll: true });
   if (!any || quiet) return;
-  $('mpStage').focus({ preventScroll: true });
   hint();
   // the page's own entry under the popup, its layers and the index; when there is none, the first of them becomes it
   const on = h => h === '~m' + PG || (h || '').startsWith('m' + PG + '-');
@@ -694,6 +700,6 @@ function surahRel(n) {
 }
 
 function retry() { const k = open; if (ly) showLayer(ly); else if (k) { const t = $('mpTxt'); t.innerHTML = '<p class="mp-wait">لحظة…</p>'; open = null; openPop(k, true); } else { const h = location.hash.slice(1); PG = 0; showPage($('mpage'), h); } }
-return { init, showPage: h => showPage($('mpage'), h), indexSheet, openIndex, isLayer, openLayer, relayer, over, paintLayer, onState, close: () => closePop(), relHref, surahRel, routeOf, saved, SKEY, juzOfPg, numsOf, canon, retry, explain, bsml, names, FRAME, SN, NAMES, ICO, isH, plain, inPop: () => !!(open || ly) };
+return { init, showPage: h => showPage($('mpage'), h), indexSheet, openIndex, isLayer, unfolded, openLayer, relayer, over, paintLayer, onState, close: () => closePop(), relHref, surahRel, routeOf, saved, SKEY, juzOfPg, numsOf, canon, retry, explain, bsml, names, FRAME, SN, NAMES, ICO, isH, plain, inPop: () => !!(open || ly) };
 })();
 on(/^m\d{1,3}(?:[-/]\d{1,3}[-:]\d{1,3})?$/);
