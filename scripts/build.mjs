@@ -460,7 +460,7 @@ function build() {
   // (wonders, prophets, lataif, tadabbur: about 1.3 MB a reader who came for one story may never open), are cached the
   // first time they are opened (src/sw.js).
   const first = new Set(stories.filter(s => s.juz === 30).map(s => s.slug));
-  const shellFiles = front ? [front.jsName, front.cssName, 'front/amiri-quran.woff2', 'front/search.json', 'mushaf/names.woff2', 'mushaf/bsml.woff2', 'mushaf/l/j01.json', 'mushaf/f/001.woff2'] : [`app.${version}.js`, `app.${version}.css`, lateName];
+  const shellFiles = front ? [front.jsName, front.cssName, 'front/amiri-quran.woff2', 'front/search.json', 'mushaf/names.woff2', 'mushaf/bsml.woff2', 'mushaf/l/j01.json', 'mushaf/f/001.woff2', 'mushaf/f/002.woff2', 'stories/al-fatiha-p1.html', 'stories/al-baqarah-p2.html'] : [`app.${version}.js`, `app.${version}.css`, lateName];
   const precache = ['./', ...shellFiles, 'manifest.webmanifest', ...fs.readdirSync(path.join(out, 'fonts')).filter(f => f.endsWith('.woff2') && !f.startsWith('baloo')).map(f => `fonts/${f}`),
     ...fs.readdirSync(path.join(out, 'icons')).map(f => `icons/${f}`), ...files.filter(f => first.has((f.split('/')[1] || '').replace(/\.(audio\.json|html)$/, '')))];
   // (a file a language left out is not precached)

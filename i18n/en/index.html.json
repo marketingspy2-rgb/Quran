@@ -136,6 +136,10 @@
 "<p class=\"set-t\">Language</p><p class=\"set-d\">The whole app is also in Arabic, the language the stories were first written in.</p>"
 ],
 [
+"<div class=\"top-acts\"><a class=\"lang-sw\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" data-lang=\"en\">English</a></div>",
+"<div class=\"top-acts\"><a class=\"lang-sw\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">العربية</a></div>"
+],
+[
 "<a class=\"lang-sw\" href=\"en/index.html\" lang=\"en\" hreflang=\"en\" data-lang=\"en\">English</a>\n  </div>",
 "<a class=\"lang-sw\" href=\"../\" lang=\"ar\" hreflang=\"ar\" data-lang=\"ar\">العربية</a>\n  </div>"
 ],
