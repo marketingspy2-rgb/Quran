@@ -13,6 +13,7 @@ const day = (t = Date.now()) => new Date(t + 3 * 3600e3).toISOString().slice(0, 
 const gap = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 function off() {
   const n = navigator;
+  if ((document.documentElement.dataset || {}).film) return true; // a scene in a frame: the app around it is what is open
   try { if (localStorage.getItem(OFF) === '1') return true; } catch (e) { return true; }
   return !!n.webdriver || n.globalPrivacyControl === true || n.doNotTrack === '1' || window.doNotTrack === '1' || !location.protocol.startsWith('http');
 }

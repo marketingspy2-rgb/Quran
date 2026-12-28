@@ -194,3 +194,23 @@ test('a correction to the first story from the control panel also corrects its f
   assert.match(await (await get(e, '/')).text(), /ست آيات قصار/);
   assert.match(await (await get(e, '/s/an-nas')).text(), /ست آيات قصار/);
 });
+
+test('classic.html, shown in a frame inside the app: its settings, only this site may frame it, never kept stale', async () => {
+  const e = await app({ v: 5 });
+  await put(e, 'classic.html', '<html><head><!--page--><script>var SITE_CFG=null;var BOOT=null;</script><!--/page--></head><body>C</body></html>');
+  await e.APP.put('text-edits', JSON.stringify({ files: { 'extra/mathal.json': [{ from: 'a', to: 'b', n: 0, was: 'عنوان a', now: 'عنوان b' }], 'stories/an-nas.html': [{ from: 'x', to: 'y', n: 0 }] } }));
+  const r = await get(e, '/classic.html'), html = await r.text();
+  assert.match(html, /var SITE_CFG=\{"v":5/); assert.match(html, /"edited":\["mathal"\]/);
+  assert.match(html, /"fix":\{"extra\/mathal\.json":\[\["عنوان a","عنوان b"\]\]\}/, 'a corrected title reaches the copies the app keeps of it');
+  for (const bad of [[null], { a: 1 }, 'x', [{ was: 1, now: 'b' }], [{ was: 'a', now: 'b'.repeat(400) }]]) {
+    const e2 = await app({ v: 5 });
+    await put(e2, 'classic.html', '<html><head><!--page--><script>var SITE_CFG=null;var BOOT=null;</script><!--/page--></head><body>C</body></html>');
+    await e2.APP.put('text-edits', JSON.stringify({ files: { 'prophets/index.json': bad } }));
+    const b = await get(e2, '/classic.html'); assert.strictEqual(b.status, 200, 'a broken record never takes the page down'); assert.ok(!/"fix"/.test(await b.text()));
+    await put(e2, 'prophets/index.json', '{"t":1}', 'application/json'); assert.strictEqual((await get(e2, '/prophets/index.json')).status, 200, 'nor its file');
+  }
+  assert.match(html, /var BOOT=null;/, 'no first story is put into a page that opens on none');
+  assert.strictEqual(r.headers.get('X-Frame-Options'), 'SAMEORIGIN'); assert.match(r.headers.get('Content-Security-Policy'), /frame-ancestors 'self'/);
+  assert.match(r.headers.get('Cache-Control'), /no-cache/);
+  const home = await get(e, '/'); assert.strictEqual(home.headers.get('X-Frame-Options'), 'DENY'); assert.match(home.headers.get('Content-Security-Policy'), /frame-ancestors 'none'/);
+});

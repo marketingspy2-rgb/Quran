@@ -25,5 +25,7 @@ jobs:
         run: npm run build:all
       - name: Unit tests
         run: npm test
-      - name: Browser test
+      - name: Browser test (the app)
+        run: node test/front-e2e.cjs dist
+      - name: Browser test (classic.html and the English edition)
         run: node test/e2e.cjs dist
