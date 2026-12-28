@@ -224,6 +224,9 @@ const PARTS = {
     const p = await visit({ 'p2-tpl': 'rizma' }, { sw: true });
     await p.goto(base + '#m1'); await p.evaluate(() => navigator.serviceWorker.ready); await p.reload(); await until(p, () => navigator.serviceWorker.controller);
     await p.goto(base + '#m545-58-22'); await popped(p); await wait(p, 600);
+    const kept = await p.evaluate(async () => { const o = []; for (const f of ['mushaf/f/001.woff2', 'mushaf/f/002.woff2', 'stories/al-fatiha-p1.html', 'stories/al-baqarah-p2.html']) if (!(await caches.match(f))) o.push(f); return o; });
+    assert.deepStrictEqual(kept, [], 'the first two pages are kept from the first visit');
+    assert.ok(!/href="en\/index\.html"/.test(require('fs').readFileSync(path.join(dir, 'en/index.html'), 'utf8')), 'the English edition links back to Arabic, not to itself');
     await p.context().setOffline(true);
     await p.reload(); await popped(p);
     await p.goto(base + '#s-quraysh'); await until(p, () => document.querySelectorAll('.prose p').length > 3, null, 'Juz Amma stories open offline');
