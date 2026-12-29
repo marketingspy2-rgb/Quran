@@ -114,6 +114,7 @@ html[data-size="s"] #mpage{--mrs:16.5px}html[data-size="l"] #mpage{--mrs:20.5px}
 .mp-srcs ul{list-style:none;margin:0;padding:0 14px 8px}
 .mp-srcs li{padding:10px 4px;border-top:1px solid rgba(169,140,95,.22);font-size:14.5px;line-height:1.9;color:#3B3226;text-align:justify;overflow-wrap:anywhere}
 .mp-srcs li a{color:#8A5E1E}
+.mp-srcs .mp-own{margin:0 14px;padding:10px 4px 14px;border-top:1px solid rgba(169,140,95,.22);font-size:12.5px;line-height:1.9;text-align:start;color:#7A6342}
 #mpage .mp-srcs li button{display:inline-grid;place-items:center;width:44px;height:44px;margin:-12px 0;font-size:17px;color:#8A5E1E}
 /* a layer: anything else opened over the page, in this same window and dress */
 #mpage .mp-pop [hidden]{display:none}

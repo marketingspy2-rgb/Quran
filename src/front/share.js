@@ -7,13 +7,15 @@ const SHARE = (() => {
 const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
   const C = { paper: '#FCF9F1', ink: '#1C1814', soft: '#93795A', gold: '#9C7E4E', beige: '#EADCBD', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
   const V = 'Vazirmatn', HEAD = '#2D5A8C', VERSE = '#1E7A55';
-  let K = null, PGN = 0, L = null, NEXTK = null, on = false, opener = null, paras = [], rich = [], mode = 'pic', size = 'story', imgs = [];
+  let K = null, PGN = 0, OWN = '', L = null, NEXTK = null, on = false, opener = null, paras = [], rich = [], mode = 'pic', size = 'story', imgs = [];
   const el = () => $('mpShr');
   const link = () => `${SITE}#m${PGN}/${K}`;
   const ref = () => { const [s, a] = K.split(':'); return `سورة ${NAMES[s] || ''} · الآية ${AR(a)}`; };
+  // the older pages talk about the page and its commentators in places: those sentences do not open a picture. The new
+  // pages (they end with the closing line OWN) have none, and every sentence of theirs counts.
   const META = /الصفحة|التفسير|المفسر|الآية الجاية|ذكرنا|سبق|[:：]$/;
-  const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x.length > 25 && x.length < 260 && !/[:：]$/.test(x));
-  const lead = (max = 230) => { const all = sentences(), ss = all.filter(x => !META.test(x)); const src = ss.length ? ss : all; let t = ''; for (const x of src) { if ((t + ' ' + x).length > max) break; t = (t + ' ' + x).trim(); } return t || (src[0] || ''); };
+  const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x && x.length < 260 && !/[:：]$/.test(x));
+  const lead = (max = 230) => { const all = sentences(), ss = OWN ? all : all.filter(x => !META.test(x)); const src = ss.length ? ss : all; let t = ''; for (const x of src) { if ((t + ' ' + x).length > max) break; t = (t + ' ' + x).trim(); } return t || (src[0] || ''); };
   function wrap(ctx, text, w) {
     const out = []; let line = '';
     for (const word of text.split(/\s+/)) { const t = line ? line + ' ' + word : word; if (ctx.measureText(t).width > w && line) { out.push(line); line = word; } else line = t; }
@@ -208,7 +210,7 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
   }
   async function open(o) {
     const e = el(); if (!e) return;
-    K = o.k; PGN = o.pg; L = o.lines; NEXTK = o.nextK; on = true; opener = document.activeElement;
+    K = o.k; PGN = o.pg; OWN = o.own || ''; L = o.lines; NEXTK = o.nextK; on = true; opener = document.activeElement;
     // ﷺ in words: the app font has no glyph for it, and the fallback comes out as a smudge on the canvas
     const items = o.items.map(x => x.replace(/\uFDFA/g, 'صلى الله عليه وسلم'));
     paras = items.filter(x => !isH(x)).map(plain).filter(Boolean);
