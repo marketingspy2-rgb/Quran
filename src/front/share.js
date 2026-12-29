@@ -147,7 +147,11 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
     // the explanation gets only the lines that fit above the reference line, so the two never overlap
     const top = story ? 150 : 110, bot = H - (story ? 220 : 170), pfs = story ? 46 : 40;
     const room = Math.max(1, Math.floor((bot - top - y - 20) / (pfs * 1.95)));
-    y += para(sx, lead(story ? 420 : 230), W - pd - 10, y, w - 20, pfs, 1.95, '#2E271E', Math.min(story ? 11 : 5, room));
+    // whole sentences only: when the ayah's own lines leave less room, the text ends at an earlier sentence, not in the middle of one
+    const max = Math.min(story ? 11 : 5, room); let text = lead(story ? 420 : 230);
+    sx.font = `500 ${pfs}px ${V}`;
+    for (let n = text.length - 1; n > 60 && wrap(sx, text, w - 20).length > max; n = Math.min(n - 1, text.length - 1)) text = lead(n);
+    y += para(sx, text, W - pd - 10, y, w - 20, pfs, 1.95, '#2E271E', max);
     const off = Math.max(top, top + (bot - top - y) / 2);
     ctx.drawImage(s, 0, 0, W, y + 20, 0, off, W, y + 20);
     refLine(ctx, W / 2, H - (story ? 150 : 110), story ? 34 : 30);

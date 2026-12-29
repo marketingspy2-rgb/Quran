@@ -164,7 +164,7 @@ async function showPage(el, h) {
   // on arrival the bars show themselves, then leave the page alone
   if (away && !want && !atop) { chrome = true; clearTimeout(chromeT); chromeT = setTimeout(() => { if (!document.querySelector('.mp-bar :focus-visible')) setChrome(false); }, 3200); }
   away = false;
-  const fresh = PG !== r.pg || !el.querySelector('.mp-read');
+  const fresh = PG !== r.pg || !LINES || !el.querySelector('.mp-read');   // (no lines yet: this call cancels the one that was loading them)
   if (!el.querySelector('.mp-read')) { el.innerHTML = shellHTML; wire(el); }
   if (fresh) { PG = r.pg; LINES = null; NEXTK = null; pageTitle(); }
   // what stands over the page does not wait for the page to be drawn (an ayah's explanation does: it lights its lines)

@@ -56,6 +56,10 @@ const PARTS = {
     // a coloured mark stays on the ayah
     await p.goto(base + '#m545-58-22'); await popped(p); await p.click('#mpMark'); await p.click('.mk-s >> nth=0'); await p.click('#mpX'); await closed(p);
     assert.ok(await p.$('.mp-mark.m0')); await p.reload(); await p.waitForSelector('.mp-mark.m0');
+    // on a slow connection, «back» before the page of a linked ayah is drawn still leaves a drawn page, not an empty one
+    const q = await visit(); await q.route('**/mushaf/l/*.json*', async r => { await new Promise(f => setTimeout(f, 1500)); await r.continue().catch(() => {}); });
+    await q.goto(base + '#m72-3-167'); await q.waitForSelector('.mp-wait'); await q.goBack();
+    await until(q, () => location.hash === '#m72' && document.querySelectorAll('.mp-ln').length >= 13, null, 'an early «back» draws the page');
     // no scores, streaks or badges anywhere
     assert.ok(!/سلسلة|نقاط|وسام|أوسمة|ختم اليوم|جواز/.test(await p.evaluate(() => document.body.innerText)));
   },
