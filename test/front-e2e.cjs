@@ -67,6 +67,12 @@ const PARTS = {
     await until(p, () => { const c = document.querySelector('#mpShr canvas, #mpShr img'); return c && (c.naturalWidth || c.width) > 300; }, null, 'and is drawn');
     await p.goBack(); await until(p, () => !SHARE.isOpen()); await popped(p);
     assert.strictEqual(await hash(p), '#m545-58-22', 'back from the picture is the explanation');
+    // the text under the ayah is the explanation as it is written: a short sentence in the middle is not dropped (4:23, «وبناتكم» ابنتك وحفيدتك.)
+    await p.goto(base + '#m81-4-23'); await until(p, () => /وحفيدتك/.test(document.querySelector('#mpTxt').textContent));
+    await p.evaluate(() => { const draw = CanvasRenderingContext2D.prototype.fillText; window.drawn = []; CanvasRenderingContext2D.prototype.fillText = function (t, ...a) { window.drawn.push(t); return draw.call(this, t, ...a); }; });
+    await p.click('#mpShare'); await until(p, () => SHARE.isOpen() && document.querySelector('#mpShr .mp-prev img'));
+    assert.ok((await p.evaluate(() => window.drawn.join(' '))).includes('ابنتك وحفيدتك'), 'a short sentence stays in the picture');
+    await p.goBack(); await until(p, () => !SHARE.isOpen());
     await p.goto(base + '#s-quraysh'); await p.waitForSelector('#mpLy .share-b');
     await p.evaluate(() => { navigator.share = undefined; });
     await p.$eval('.share-b', b => b.click()); await wait(p, 400);

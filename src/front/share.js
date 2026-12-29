@@ -12,7 +12,7 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
   const link = () => `${SITE}#m${PGN}/${K}`;
   const ref = () => { const [s, a] = K.split(':'); return `سورة ${NAMES[s] || ''} · الآية ${AR(a)}`; };
   const META = /الصفحة|التفسير|المفسر|الآية الجاية|ذكرنا|سبق|[:：]$/;
-  const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x.length > 25 && x.length < 260 && !/[:：]$/.test(x));
+  const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x && x.length < 260 && !/[:：]$/.test(x));
   const lead = (max = 230) => { const all = sentences(), ss = all.filter(x => !META.test(x)); const src = ss.length ? ss : all; let t = ''; for (const x of src) { if ((t + ' ' + x).length > max) break; t = (t + ' ' + x).trim(); } return t || (src[0] || ''); };
   function wrap(ctx, text, w) {
     const out = []; let line = '';
