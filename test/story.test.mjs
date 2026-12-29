@@ -232,6 +232,26 @@ ${closing}
   assert.deepStrictEqual(green(page('**ملاحظة:** نص.', 'فقال: «يغفر الله لكم»')), ['يغفر الله لكم'], 'the older pages stay as they are');
 });
 
+test('a line «-words» in pages-qv.tsv takes the colour off words the page\'s ayat hold only by chance', () => {
+  // page 109 is al-Maida 10 to 13; «لا» there is the Prophet's ﷺ answer in a hadith
+  const html = renderStory(parsePages(`# سورة المائدة مع المصحف
+
+## صفحة ١٠٩: من الآية ١٠ إلى الآية ١٣
+
+قالوا: ألا نقتله؟ قال: «لا». والآية تقول: «فاعف عنهم واصفح» [كما في الصحيح]{1}.
+
+<details>
+<summary>المصادر</summary>
+
+1. **الخبر.** البخاري.
+
+الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.
+
+</details>
+`, '005-al-maida.md')[0], null, null).html;
+  assert.deepStrictEqual([...html.matchAll(/<span class="qv">«([^»]*)»/g)].map(m => m[1]), ['فاعف عنهم واصفح']);
+});
+
 test('illustrations sit after the paragraph they name, and a wrong anchor fails the build', async () => {
   const { placeFigures } = await import('../scripts/story.mjs');
   const s = parseStory(md, '112-al-ikhlas.md');

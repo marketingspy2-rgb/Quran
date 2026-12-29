@@ -262,7 +262,8 @@ function quranKeys() {
 // The new pages (their sources close with the line OURS) speak of the page's own ayat, and tell what the Prophet ﷺ and his
 // companions said: «الله أكبر» or «من هذا؟» in a story stays the speaker's. There a quote is a verse when the page's own
 // ayat have it (a letter joined to its first word may be left out: «أولي الألباب» of «لأولي الألباب»), when it is four words
-// or more of any ayah, or when content/pages-qv.tsv names it (page TAB words: a short verse of another page).
+// or more of any ayah, or when content/pages-qv.tsv names it (page TAB words: a short verse of another page). With a dash
+// before the words the line says the opposite: a speaker's words on that page that its ayat happen to have («لا», «الماء»).
 const OURS = 'الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.';
 let QW = null;
 const qkey = t => t.split(/\s+/).map(akey).filter(Boolean);
@@ -270,10 +271,10 @@ function quranWords() {
   if (QW) return QW;
   const read = f => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
   const W = JSON.parse(read('content/words/quran.json')).ayahs.map(s => s.map(a => ` ${qkey(a).join(' ')} `));
-  const range = JSON.parse(read('data/mushaf-pages-madinah.json')), named = {};
-  for (const l of read('content/pages-qv.tsv').split('\n')) { const [pg, t] = l.split('\t'); if (t) (named[pg] = named[pg] || new Set()).add(qkey(t).join(' ')); }
+  const range = JSON.parse(read('data/mushaf-pages-madinah.json')), named = {}, spoken = {};
+  for (const l of read('content/pages-qv.tsv').split('\n')) { const [pg, t] = l.split('\t'), by = t && t[0] === '-' ? spoken : named; if (t) (by[pg] = by[pg] || new Set()).add(qkey(t.replace(/^-/, '')).join(' ')); }
   const page = pg => { const [[s1, a1], [s2, a2]] = range[pg]; let out = []; for (let s = s1; s <= s2; s++) out = out.concat(W[s - 1].slice(s === s1 ? a1 - 1 : 0, s === s2 ? a2 : undefined)); return out.join('|'); };
-  return QW = { all: W.map(s => s.join('|')).join('|'), by: W.map(s => s.join('|')), page, named };
+  return QW = { all: W.map(s => s.join('|')).join('|'), by: W.map(s => s.join('|')), page, named, spoken };
 }
 const JOINED = /(?:^| )(?:[وف]?(?:ال|لل|[بلك]ال|[بلك])?)$/;
 export function markQuran(html, surah, pg) {
@@ -281,7 +282,7 @@ export function markQuran(html, surah, pg) {
   const onPage = k => { for (let i = own.indexOf(k + ' '); i >= 0; i = own.indexOf(k + ' ', i + 1)) if (JOINED.test(own.slice(Math.max(0, i - 5), i))) return true; return false; };
   return html.replace(/«([^«»<>]+)»/g, (m, q) => {
     const w = qkey(q), k = w.join(' ');
-    if (!w.length) return m;
+    if (!w.length || (Q.spoken[pg] && Q.spoken[pg].has(k))) return m;
     const hit = pg ? onPage(k) || (w.length > 3 && Q.all.includes(` ${k} `)) || !!(Q.named[pg] && Q.named[pg].has(k))
       : (w.length > 1 ? Q.all : Q.by[surah - 1] || '').includes(` ${k} `);
     return hit ? `<span class="qv">«${q}»</span>` : m;
