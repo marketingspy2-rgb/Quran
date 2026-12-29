@@ -34,6 +34,15 @@ const PARTS = {
     await p.goto(base + '#m545-58-22'); await popped(p);
     await p.click('#mpTxt a.sm'); await until(p, () => document.querySelector('#mpSrcs').open, null, 'a source opens in its place');
     assert.strictEqual(await hash(p), '#m545-58-22');
+    // a page whose sources close by saying its examples from today are ours says so once, under the last source of the ayah;
+    // a page without that line, and an ayah that cites nothing, show nothing new
+    const ours = () => p.evaluate(() => ({ srcs: document.querySelectorAll('#mpSrcs li').length, line: [...document.querySelectorAll('#mpTxt .mp-own')].map(x => x.textContent), last: !!document.querySelector('#mpSrcs > ul + .mp-own:last-child'), quiet: [...document.querySelectorAll('#mpSrcs .mp-own')].every(x => parseFloat(getComputedStyle(x).fontSize) < parseFloat(getComputedStyle(document.querySelector('#mpSrcs li')).fontSize)), seen: document.querySelector('#mpTxt').innerText.includes('الأمثلة من حياتنا اليوم') }));
+    const page545 = await ours(); assert.ok(page545.srcs && !page545.line.length && !page545.seen, 'no closing line on a page without it');
+    await p.goto(base + '#m16-2-102'); await until(p, () => document.querySelector('#mpSrcs') && /سليمان/.test(document.querySelector('#mpTxt').textContent));
+    assert.strictEqual((await ours()).seen, false, 'folded with the sources'); await p.click('#mpSrcs summary'); const page16 = await ours();
+    assert.deepStrictEqual([page16.srcs > 1, page16.line, page16.last, page16.quiet, page16.seen], [true, ['الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.'], true, true, true], 'the closing line, once, after the last source, in smaller letters');
+    await p.goto(base + '#m24-2-160'); await until(p, () => document.querySelector('#mpTxt .mp-end') && !document.querySelector('#mpSrcs')); assert.deepStrictEqual((await ours()).line, [], 'an ayah that cites no source has no closing line');
+    await p.goto(base + '#m545-58-22'); await popped(p); await p.waitForSelector('#mpTxt .mp-li');
     await p.click('#mpTxt .mp-li'); await layer(p); assert.strictEqual(await hash(p), '#m545-58-22', 'an entry opens over the page');
     await p.goBack(); await popped(p); assert.ok(!(await p.$('#mpPop.ly')), 'one step back is the explanation');
     // the rest unfolds where it is, and an entry opened from an entry comes back a step at a time
