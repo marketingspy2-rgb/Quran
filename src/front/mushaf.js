@@ -519,7 +519,7 @@ async function shareAyah() {
   const k = open; if (!k || !LINES) return;
   const e = await explain(at || byPg[PG]); if (open !== k) return;
   curD++; try { history.pushState({ d: curD, shr: 1 }, ''); } catch (x) {} STK.length = curD; stkSet(curD, overK());
-  SHARE.open({ k, pg: PG, lines: LINES, nextK: NEXTK, items: e.out[k] || [] });
+  SHARE.open({ k, pg: PG, lines: LINES, nextK: NEXTK, items: e.out[k] || [], own: e.own });
 }
 function wire(el) {
   $('mpX').onclick = () => closePop();

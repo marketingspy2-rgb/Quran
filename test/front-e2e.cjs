@@ -73,6 +73,12 @@ const PARTS = {
     await p.click('#mpShare'); await until(p, () => SHARE.isOpen() && document.querySelector('#mpShr .mp-prev img'));
     assert.ok((await p.evaluate(() => window.drawn.join(' '))).includes('ابنتك وحفيدتك'), 'a short sentence stays in the picture');
     await p.goBack(); await until(p, () => !SHARE.isOpen());
+    // and the story starts at its start: «في الليلة التي سبقت معركة أُحد» holds «سبق», which only opens nothing on the older pages (3:167)
+    await p.goto(base + '#m72-3-167'); await until(p, () => /دعا رجل من الأنصار/.test(document.querySelector('#mpTxt').textContent));
+    await p.evaluate(() => { window.drawn = []; });
+    await p.click('#mpShare'); await until(p, () => SHARE.isOpen() && document.querySelector('#mpShr .mp-prev img'));
+    assert.ok((await p.evaluate(() => window.drawn.join(' '))).includes('دعا رجل من الأنصار ابنه'), 'the first sentence of the story opens the picture');
+    await p.goBack(); await until(p, () => !SHARE.isOpen());
     await p.goto(base + '#s-quraysh'); await p.waitForSelector('#mpLy .share-b');
     await p.evaluate(() => { navigator.share = undefined; });
     await p.$eval('.share-b', b => b.click()); await wait(p, 400);
