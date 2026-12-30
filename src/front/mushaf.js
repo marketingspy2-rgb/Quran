@@ -307,7 +307,7 @@ function pinAt(i, k) {
 }
 // ---------- a light tap on an ayah: a small menu beside it (the explanation, a mark, and only what is written about it) ----------
 // (a hold still opens the explanation at once; a tap off the words still shows the bars)
-let menuK = null;
+let menuK = null, menuT = 0, amBack = null;
 const KIND = { p: 'قصة', l: 'لطيفة', t: 'تدبّر', w: 'من عجائب القرآن' };
 async function ayahMenu(k, w) {
   closeMenu(); if (!pageEl || !LINES) return;
@@ -318,7 +318,7 @@ async function ayahMenu(k, w) {
   const x = document.createElement('div'); x.className = 'mp-amx'; x.id = 'mpAmx';
   const b = document.createElement('div'); b.className = 'mp-am'; b.id = 'mpAm'; b.setAttribute('role', 'menu'); b.setAttribute('aria-label', 'الآية ' + AR(a));
   b.innerHTML = `<button type="button" class="am-r am-ex" role="menuitem" data-am="ex">${AM.ex}<span>الشرح</span></button>`
-    + `<div class="am-r am-pin">${AM.pin}<span>ثبّت هنا</span><i class="am-dots">${m.map((y, i) => `<button type="button" class="am-d" role="menuitemcheckbox" aria-checked="${y.k === k}" data-pin="${i}" style="--mc:${mcol(y)}" aria-label="ثبّت بال${mname(y)}"></button>`).join('')}</i></div>`
+    + `<div class="am-r am-pin" role="group" aria-label="ثبّت هنا">${AM.pin}<span aria-hidden="true">ثبّت هنا</span><i class="am-dots">${m.map((y, i) => `<button type="button" class="am-d" role="menuitemcheckbox" aria-checked="${y.k === k}" data-pin="${i}" style="--mc:${mcol(y)}" aria-label="ثبّت بال${mname(y)}"></button>`).join('')}</i></div>`
     + (items.length ? `<div class="am-it">${items.map((it, i) => `<button type="button" class="am-r am-li" role="menuitem" data-it="${i}"><span><small>${esc(KIND[it[1]] || secTitle(it[4]))}</small><b>${esc(it[3])}</b></span>${I.chev}</button>`).join('')}</div>` : '');
   const host = $('mpage'); host.append(x, b);
   // under the ayah when it fits, else over it, else under the tapped line; never off the screen
@@ -329,21 +329,35 @@ async function ayahMenu(k, w) {
   const left = Math.max(M, Math.min((wr.left + wr.right) / 2 - W / 2, innerWidth - W - M));
   b.style.top = top + 'px'; b.style.left = left + 'px'; b.style.transformOrigin = `${(wr.left + wr.right) / 2 - left}px ${top > lr.top ? '0' : '100%'}`;
   requestAnimationFrame(() => b.classList.add('on'));
+  menuT = Date.now();
+  // a step of its own, so «back» closes the menu alone
+  curD++; try { history.pushState({ d: curD, am: 1 }, ''); } catch (e) {} STK.length = curD; stkSet(curD, overK());
+  x.addEventListener('mousedown', e => e.preventDefault());
   // a touch beside the menu closes it and goes no further (the click of the tap that opened it lands here too: it does nothing)
   x.onpointerdown = e => { e.preventDefault(); closeMenu(true); swallow = true; clearTimeout(swallowT); swallowT = setTimeout(() => (swallow = false), 4000); };
   b.onclick = e => {
-    const t = e.target.closest('button'); if (!t) return;
-    if (t.dataset.am === 'ex') { closeMenu(); band(k, true); openPop(k); }
+    // (the click of the very tap that opened it, when the menu had to stand over the finger)
+    const t = e.target.closest('button'); if (!t || Date.now() - menuT < 450) return;
+    if (t.dataset.am === 'ex') closeMenu(false, () => { band(k, true); openPop(k); });
     else if (t.dataset.pin) { pinAt(+t.dataset.pin, k); closeMenu(true); }
-    else if (t.dataset.it) { const it = items[+t.dataset.it]; closeMenu(); openLayer(relHref(it, k)); }
+    else if (t.dataset.it) { const it = items[+t.dataset.it]; closeMenu(false, () => openLayer(relHref(it, k))); }
+  };
+  // the keys stay inside it: arrows and Tab go round its buttons
+  b.onkeydown = e => {
+    const bs = [...b.querySelectorAll('button')], i = bs.indexOf(document.activeElement);
+    const d = e.key === 'ArrowDown' || (e.key === 'Tab' && !e.shiftKey) ? 1 : e.key === 'ArrowUp' || (e.key === 'Tab' && e.shiftKey) ? -1 : 0;
+    if (d) { e.preventDefault(); e.stopPropagation(); bs[(i + d + bs.length) % bs.length].focus(); }
   };
   b.querySelector('button').focus({ preventScroll: true });
 }
-function closeMenu(lit) {
+// then: what was chosen, done once the menu's own step is gone from history
+function closeMenu(lit, then) {
   if (!menuK) return;
-  const k = menuK; menuK = null;
+  const k = menuK, had = !!$('mpAm'); menuK = null;
   ['mpAm', 'mpAmx'].forEach(id => { const e = $(id); if (e) e.remove(); });
   if (lit && !open) { glowK = k; glow(); } else if (!open) band(null);
+  if (!then && $('mpStage')) $('mpStage').focus({ preventScroll: true });
+  if (had && history.state && history.state.am) { amBack = then || true; history.back(); } else if (then) then();
 }
 const AM = {
   ex: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.6 12 6.5c2.5-1.9 5.5-2 8-1v13c-2.5-1-5.5-.9-8 1-2.5-1.9-5.5-2-8-1z"/><path d="M12 6.5v13"/></svg>`,
@@ -476,6 +490,8 @@ function showLayer(h, back) {
 function endLayer() { if (!ly) return; stopAudio(); pageTitle(); ly = null; HOST = null; NAV++; $('mpTxt').inert = false; }
 const clearLayer = () => { $('mpPop').classList.remove('ly'); $('mpPop').setAttribute('aria-labelledby', 'mpPs'); $('mpLy').innerHTML = ''; $('mpLs').innerHTML = ''; };
 function onState(s) {
+  if (amBack) { const f = amBack; amBack = null; if (typeof f === 'function') f(); return; }
+  if (menuK) return closeMenu(true);
   if (SHARE.isOpen()) return SHARE.hide();
   if (flat) { flat = false; replaceH('m' + PG); return; }
   // another page or ayah: the router draws it first
@@ -609,7 +625,7 @@ function wire(el) {
   let turning = false;
   const still = () => { if (!pageEl) return; pageEl.classList.remove('drag'); pageEl.style.transform = ''; pageEl.style.opacity = ''; };
   st.onpointerdown = e => {
-    if (open || ly) return;
+    if (open || ly || menuK) return;
     if (glowK || pageEl && pageEl.querySelector('.bye')) { glowK = null; band(null); }
     // the page just turned away stays out of sight until the next one is drawn
     const gone = !LINES;
@@ -666,16 +682,15 @@ document.addEventListener('pointerup', () => { if (swallow) { clearTimeout(swall
 document.addEventListener('touchend', e => { if (swallow && e.cancelable) e.preventDefault(); }, { capture: true, passive: false });
 addEventListener('keydown', e => {
   if (!PG || document.querySelector('.sheet.on')) return;
-  if (e.key === 'Escape' && menuK) { closeMenu(true); return; }
+  if (menuK) { if (e.key === 'Escape') closeMenu(true); return; }
   if (e.key === 'Escape') { if (SHARE.isOpen()) history.back(); else if (open || ly) closePop(); return; }
   if (open || ly) return;
   // the keyboard finds the bars even after they have left
   if (e.key === 'Tab' && !chrome) setChrome(true);
   if (e.key === 'ArrowLeft') turn(1); else if (e.key === 'ArrowRight') turn(-1);
 });
-addEventListener('popstate', () => closeMenu());
 let rz = 0;
-addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (LINES) draw(); }, 150); });
+addEventListener('resize', () => { if (menuK) closeMenu(); clearTimeout(rz); rz = setTimeout(() => { if (LINES) draw(); }, 150); });
 
 // ---------- ☰ the index: the surahs, the juz, the topics (what belongs to no single ayah), the saved ----------
 const TABS = [['s', 'السور'], ['j', 'الأجزاء'], ['t', 'المواضيع'], ['v', 'محفوظاتي']], ITOP = {};
