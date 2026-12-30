@@ -159,7 +159,7 @@ async function showPage(el, h) {
   const p = byPg[r.pg], show = ++SHOWN, wasBack = lastNavBack, st = history.state || {}, atop = !!(st.ly || st.sh);
   // closed by the system's back: the ayah just read is lit for a moment, as after ✕
   if (open && !r.k && r.pg === PG && !atop) glowK = open;
-  closePop(true);
+  closeMenu(); closePop(true);
   want = r.k;
   // on arrival the bars show themselves, then leave the page alone
   if (away && !want && !atop) { chrome = true; clearTimeout(chromeT); chromeT = setTimeout(() => { if (!document.querySelector('.mp-bar :focus-visible')) setChrome(false); }, 3200); }
@@ -298,12 +298,71 @@ function markStrip(edit, focus) {
     : `<div class="mk-row">${m.map((x, i) => `<button type="button" class="mk-s${x.k ? '' : ' free'}" aria-pressed="${x.k === open}" data-i="${i}" style="--mc:${mcol(x)}"${x.k && x.k !== open ? ` aria-label="${mname(x)}، الآن على ${esc(mwhere(x))}"` : ''}><i></i>${mname(x)}</button>`).join('')}<button type="button" class="mk-ed" aria-label="غيّر الألوان">${ICO.pen}</button></div>`;
   const f = focus && box.querySelector(focus); if (f) f.focus();
 }
-function setMark(i) {
-  const m = marks(), x = m[i], was = x.k && x.k !== open ? mwhere(x) : ''; if (!open) return;
-  if (x.k === open) { delete x.k; delete x.pg; toast('أُزيلت العلامة.'); }
-  else { m.forEach(y => { if (y.k === open) { delete y.k; delete y.pg; } }); x.k = open; x.pg = PG; toast(was ? `انتقلت العلامة ال${mfem(x)} من ${was}.` : `عُلّمت بال${mname(x)}.`, was ? 4200 : 2800); }
-  jset(MKEY, m); drawMarks(); barMarks(); markStrip(false, `.mk-s[data-i="${i}"]`);
+function setMark(i) { if (!open) return; pinAt(i, open); markStrip(false, `.mk-s[data-i="${i}"]`); }
+function pinAt(i, k) {
+  const m = marks(), x = m[i], was = x.k && x.k !== k ? mwhere(x) : '';
+  if (x.k === k) { delete x.k; delete x.pg; toast('أُزيلت العلامة.'); }
+  else { m.forEach(y => { if (y.k === k) { delete y.k; delete y.pg; } }); x.k = k; x.pg = PG; toast(was ? `انتقلت العلامة ال${mfem(x)} من ${was}.` : `عُلّمت بال${mname(x)}.`, was ? 4200 : 2800); }
+  jset(MKEY, m); drawMarks(); barMarks();
 }
+// ---------- a light tap on an ayah: a small menu beside it (the explanation, a mark, and only what is written about it) ----------
+// (a hold still opens the explanation at once; a tap off the words still shows the bars)
+let menuK = null, menuT = 0, amBack = null;
+const KIND = { p: 'قصة', l: 'لطيفة', t: 'تدبّر', w: 'من عجائب القرآن' };
+async function ayahMenu(k, w) {
+  closeMenu(); if (!pageEl || !LINES) return;
+  menuK = k; setChrome(false); band(k, true);
+  const rel = await Promise.race([relOf(k, PG).catch(() => []), new Promise(r => setTimeout(() => r([]), 400))]);
+  if (menuK !== k || open || ly) return;
+  const items = pick3(rel.filter(it => it[0])), m = marks(), a = k.split(':')[1];
+  const x = document.createElement('div'); x.className = 'mp-amx'; x.id = 'mpAmx';
+  const b = document.createElement('div'); b.className = 'mp-am'; b.id = 'mpAm'; b.setAttribute('role', 'menu'); b.setAttribute('aria-label', 'الآية ' + AR(a));
+  b.innerHTML = `<button type="button" class="am-r am-ex" role="menuitem" data-am="ex">${AM.ex}<span>الشرح</span></button>`
+    + `<div class="am-r am-pin" role="group" aria-label="ثبّت هنا">${AM.pin}<span aria-hidden="true">ثبّت هنا</span><i class="am-dots">${m.map((y, i) => `<button type="button" class="am-d" role="menuitemcheckbox" aria-checked="${y.k === k}" data-pin="${i}" style="--mc:${mcol(y)}" aria-label="ثبّت بال${mname(y)}"></button>`).join('')}</i></div>`
+    + (items.length ? `<div class="am-it">${items.map((it, i) => `<button type="button" class="am-r am-li" role="menuitem" data-it="${i}"><span><small>${esc(KIND[it[1]] || secTitle(it[4]))}</small><b>${esc(it[3])}</b></span>${I.chev}</button>`).join('')}</div>` : '');
+  const host = $('mpage'); host.append(x, b);
+  // under the ayah when it fits, else over it, else under the tapped line; never off the screen
+  const rs = [...pageEl.querySelectorAll(`.w[data-k="${k}"]`)].map(e => e.getBoundingClientRect()), wr = w.getBoundingClientRect(), W = b.offsetWidth, H = b.offsetHeight, M = 12;
+  const all = { top: Math.min(...rs.map(r => r.top)), bottom: Math.max(...rs.map(r => r.bottom)) }, wl = (w.closest('.mp-ln') || w).getBoundingClientRect();
+  const lr = all.bottom + 6 + H <= innerHeight - M || all.top - 6 - H >= M ? all : wl;
+  let top = lr.bottom + 6; if (top + H > innerHeight - M) top = lr.top - H - 6; top = Math.max(M, Math.min(top, innerHeight - H - M));
+  const left = Math.max(M, Math.min((wr.left + wr.right) / 2 - W / 2, innerWidth - W - M));
+  b.style.top = top + 'px'; b.style.left = left + 'px'; b.style.transformOrigin = `${(wr.left + wr.right) / 2 - left}px ${top > lr.top ? '0' : '100%'}`;
+  requestAnimationFrame(() => b.classList.add('on'));
+  menuT = Date.now();
+  // a step of its own, so «back» closes the menu alone
+  curD++; try { history.pushState({ d: curD, am: 1 }, ''); } catch (e) {} STK.length = curD; stkSet(curD, overK());
+  x.addEventListener('mousedown', e => e.preventDefault());
+  // a touch beside the menu closes it and goes no further (the click of the tap that opened it lands here too: it does nothing)
+  x.onpointerdown = e => { e.preventDefault(); closeMenu(true); swallow = true; clearTimeout(swallowT); swallowT = setTimeout(() => (swallow = false), 4000); };
+  b.onclick = e => {
+    // (the click of the very tap that opened it, when the menu had to stand over the finger)
+    const t = e.target.closest('button'); if (!t || Date.now() - menuT < 450) return;
+    if (t.dataset.am === 'ex') closeMenu(false, () => { band(k, true); openPop(k); });
+    else if (t.dataset.pin) { pinAt(+t.dataset.pin, k); closeMenu(true); }
+    else if (t.dataset.it) { const it = items[+t.dataset.it]; closeMenu(false, () => openLayer(relHref(it, k))); }
+  };
+  // the keys stay inside it: arrows and Tab go round its buttons
+  b.onkeydown = e => {
+    const bs = [...b.querySelectorAll('button')], i = bs.indexOf(document.activeElement);
+    const d = e.key === 'ArrowDown' || (e.key === 'Tab' && !e.shiftKey) ? 1 : e.key === 'ArrowUp' || (e.key === 'Tab' && e.shiftKey) ? -1 : 0;
+    if (d) { e.preventDefault(); e.stopPropagation(); bs[(i + d + bs.length) % bs.length].focus(); }
+  };
+  b.querySelector('button').focus({ preventScroll: true });
+}
+// then: what was chosen, done once the menu's own step is gone from history
+function closeMenu(lit, then) {
+  if (!menuK) return;
+  const k = menuK, had = !!$('mpAm'); menuK = null;
+  ['mpAm', 'mpAmx'].forEach(id => { const e = $(id); if (e) e.remove(); });
+  if (lit && !open) { glowK = k; glow(); } else if (!open) band(null);
+  if (!then && $('mpStage')) $('mpStage').focus({ preventScroll: true });
+  if (had && history.state && history.state.am) { amBack = then || true; history.back(); } else if (then) then();
+}
+const AM = {
+  ex: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.5 9.5 4.6 12 6.5c2.5-1.9 5.5-2 8-1v13c-2.5-1-5.5-.9-8 1-2.5-1.9-5.5-2-8-1z"/><path d="M12 6.5v13"/></svg>`,
+  pin: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z"/></svg>`,
+};
 function turn(d) {
   const n = PG + d; if (!byPg[n]) return;
   const ns = numsOf(byPg[PG]); SS.set('p2-sur', d > 0 ? ns[ns.length - 1] : ns[0]);
@@ -312,10 +371,10 @@ function turn(d) {
 function setChrome(on) { clearTimeout(chromeT); chrome = on; const v = $('mpage'); if (v) v.classList.toggle('chrome', on); }
 function hint() {
   if (LS.get('p2-hint')) return;
-  setTimeout(() => { if (open || ly || sheetOn || LS.get('p2-hint')) return; LS.set('p2-hint', '1'); toast('اضغط مطوّلًا على أي آية لترى شرحها.', 4200); }, 700);
+  setTimeout(() => { if (open || ly || sheetOn || LS.get('p2-hint')) return; LS.set('p2-hint', '1'); toast('اضغط على أي آية.', 3600); }, 700);
 }
 
-let timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = false, lx = 0, lt = 0, vx = 0, at = null, holdS = 0, swallow = false, swallowT = 0;
+let tapW = null, timer = 0, open = null, x0 = null, y0 = 0, t0 = 0, held = false, drag = false, lx = 0, lt = 0, vx = 0, at = null, holdS = 0, swallow = false, swallowT = 0;
 let ly = null, glowK = null, flat = false;
 const LYS = jget('p2-lys', {}, SS); // where each layer was left, for «back» and for a reload
 addEventListener('pagehide', () => jset('p2-lys', LYS, SS));
@@ -324,6 +383,7 @@ const rests = () => [...$('mpLy').querySelectorAll('[data-rest]')];
 const unfolded = () => jset('p2-rest-' + curD, rests().map(b => +b.hidden), SS);
 async function openPop(k, viaHash) {
   const p = byPg[PG], pop = $('mpPop'); if (!pop || !pageEl) return;
+  if (menuK) closeMenu();
   open = k; glowK = null; band(k);
   if (!viaHash) pushH(keyH(PG, k));
   const [su, a] = k.split(':');
@@ -412,6 +472,7 @@ function openLayer(h, o = {}) {
 function relayer(h) { ly = h; try { history.replaceState({ d: curD, ly: h }, ''); } catch (e) {} }
 function showLayer(h, back) {
   const box = $('mpLy'), pop = $('mpPop'), y = back ? LYS[curD] || 0 : 0; if (!box) return;
+  closeMenu();
   ly = h; HOST = box; NAV++; lastNavBack = !!back; stopAudio(); closeGl();
   pop.classList.add('ly'); pop.setAttribute('aria-labelledby', 'mpLt');
   $('mpBack').hidden = !open && STK[curD - 1] !== overK();
@@ -429,6 +490,8 @@ function showLayer(h, back) {
 function endLayer() { if (!ly) return; stopAudio(); pageTitle(); ly = null; HOST = null; NAV++; $('mpTxt').inert = false; }
 const clearLayer = () => { $('mpPop').classList.remove('ly'); $('mpPop').setAttribute('aria-labelledby', 'mpPs'); $('mpLy').innerHTML = ''; $('mpLs').innerHTML = ''; };
 function onState(s) {
+  if (amBack) { const f = amBack; amBack = null; if (typeof f === 'function') f(); return; }
+  if (menuK) return closeMenu(true);
   if (SHARE.isOpen()) return SHARE.hide();
   if (flat) { flat = false; replaceH('m' + PG); return; }
   // another page or ayah: the router draws it first
@@ -562,19 +625,20 @@ function wire(el) {
   let turning = false;
   const still = () => { if (!pageEl) return; pageEl.classList.remove('drag'); pageEl.style.transform = ''; pageEl.style.opacity = ''; };
   st.onpointerdown = e => {
-    if (open || ly) return;
+    if (open || ly || menuK) return;
     if (glowK || pageEl && pageEl.querySelector('.bye')) { glowK = null; band(null); }
     // the page just turned away stays out of sight until the next one is drawn
     const gone = !LINES;
     if (!gone && pageEl && pageEl.style.transform && !turning) still();
     // (not over a link or a button: a captured pointer would take their click)
     if (!e.target.closest('a,button')) try { st.setPointerCapture(e.pointerId); } catch (x) {}
-    x0 = lx = e.clientX; y0 = e.clientY; t0 = Date.now(); lt = e.timeStamp; vx = 0; held = drag = false;
+    x0 = lx = e.clientX; y0 = e.clientY; t0 = Date.now(); lt = e.timeStamp; vx = 0; held = drag = false; tapW = null;
     clearTimeout(timer); timer = 0; clearTimeout(holdS); holdS = 0;
     if (gone) return;
     const hd = e.target.closest && e.target.closest('.mp-h[data-s]');
     if (hd) { holdS = setTimeout(() => { holdS = 0; holdFired(); surahCard(+hd.dataset.s); }, 450); return; }
     const w = e.target.closest && e.target.closest('.w[data-k]');
+    tapW = w || null;
     if (!w) return;
     const k = w.dataset.k;
     timer = setTimeout(() => { timer = 0; holdFired(); band(k, true); setTimeout(() => openPop(k), 110); }, 350);
@@ -609,7 +673,7 @@ function wire(el) {
       return;
     }
     if (!turning && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.3) turn(dx > 0 ? 1 : -1);
-    else if (e.type === 'pointerup' && Math.hypot(dx, dy) < 10) setChrome(!chrome);
+    else if (e.type === 'pointerup' && Math.hypot(dx, dy) < 10) { if (tapW && tapW.isConnected) ayahMenu(tapW.dataset.k, tapW); else setChrome(!chrome); }
   };
   st.oncontextmenu = e => e.preventDefault();
 }
@@ -618,6 +682,7 @@ document.addEventListener('pointerup', () => { if (swallow) { clearTimeout(swall
 document.addEventListener('touchend', e => { if (swallow && e.cancelable) e.preventDefault(); }, { capture: true, passive: false });
 addEventListener('keydown', e => {
   if (!PG || document.querySelector('.sheet.on')) return;
+  if (menuK) { if (e.key === 'Escape') closeMenu(true); return; }
   if (e.key === 'Escape') { if (SHARE.isOpen()) history.back(); else if (open || ly) closePop(); return; }
   if (open || ly) return;
   // the keyboard finds the bars even after they have left
@@ -625,7 +690,7 @@ addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') turn(1); else if (e.key === 'ArrowRight') turn(-1);
 });
 let rz = 0;
-addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (LINES) draw(); }, 150); });
+addEventListener('resize', () => { if (menuK) closeMenu(); clearTimeout(rz); rz = setTimeout(() => { if (LINES) draw(); }, 150); });
 
 // ---------- ☰ the index: the surahs, the juz, the topics (what belongs to no single ayah), the saved ----------
 const TABS = [['s', 'السور'], ['j', 'الأجزاء'], ['t', 'المواضيع'], ['v', 'محفوظاتي']], ITOP = {};

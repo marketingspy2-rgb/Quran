@@ -161,3 +161,24 @@ html[data-size="s"] #mpage{--mrs:16.5px}html[data-size="l"] #mpage{--mrs:20.5px}
 @media (max-width:379px){.mp-pt b{font-size:6.2vw}}
 @media (max-width:359px){.mk-row{gap:6px}#mpage .mk-s{padding:0 8px;gap:5px;font-size:13.5px}#mpage .mp-mkd{width:28px}}
 @media (prefers-reduced-motion:reduce){.mp-mark.flash{animation:none}}
+/* a light tap on an ayah: its small menu */
+.mp-amx{position:absolute;inset:0;z-index:40}
+.mp-am{position:fixed;z-index:41;width:min(320px,calc(100vw - 24px));padding:6px;border-radius:20px;background:#FEFCF5;color:var(--qink);font-family:Vazirmatn,system-ui,sans-serif;box-shadow:0 22px 50px -18px rgba(60,40,10,.5),0 0 0 1px rgba(169,140,95,.35);transform:scale(.94);opacity:0;transition:transform .2s cubic-bezier(.2,.8,.2,1),opacity .15s;-webkit-user-select:none;user-select:none}
+.mp-am.on{transform:none;opacity:1}
+.mp-am .am-r{display:flex;align-items:center;gap:12px;width:100%;min-height:50px;padding:6px 12px;border:0;border-radius:14px;background:none;color:inherit;font:inherit;font-size:16px;font-weight:600;text-align:right}
+.mp-am button.am-r:active,.mp-am button.am-r:hover{background:#F5ECDA}
+.mp-am .am-r>svg{width:22px;height:22px;flex:none;fill:none;stroke:#8A6D3F;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.mp-am .am-ex{font-weight:700}
+.mp-am .am-pin>span{flex:1}
+.am-dots{display:flex;gap:4px;font-style:normal}
+.mp-am .am-d{width:40px;height:40px;padding:0;border:0;border-radius:50%;background:none;display:grid;place-items:center}
+.mp-am .am-d::before{content:"";width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 2.5px var(--mc)}
+.mp-am .am-d[aria-checked="true"]::before{background:var(--mc);box-shadow:0 0 0 3px #FEFCF5,0 0 0 5px var(--mc)}
+.mp-am .am-it{margin-top:4px;padding-top:4px;border-top:1px solid rgba(169,140,95,.25)}
+.mp-am .am-li{gap:8px;padding-block:8px}
+.mp-am .am-li span{flex:1;min-width:0;display:flex;flex-direction:column}
+.mp-am .am-li small{font-size:12.5px;font-weight:700;color:#7A5F36;line-height:1.5}
+.mp-am .am-li b{font-size:15px;font-weight:600;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mp-am .am-li svg{width:18px;height:18px;color:#A98C5F;flex:none}
+.mp-am :focus-visible{outline:2px solid #8A6D3F;outline-offset:-2px}
+@media (prefers-reduced-motion:reduce){.mp-am{transition:none}}
