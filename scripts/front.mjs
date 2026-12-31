@@ -47,9 +47,9 @@ const skel = t => t.replace(/<[^>]+>/g, '').replace(/[\u0610-\u061A\u064B-\u065F
 const VSPAN = /<span class="v"((?: data-a="[^"]*")?)>((?:(?!<\/span>)[\s\S])*)<\/span>/g;
 const ANUM = /^(\s*<span class="anum" aria-label="آية )([٠-٩]+)(">)([٠-٩]+)(<\/span>)/;
 const D = '٠١٢٣٤٥٦٧٨٩', toAr = n => String(n).replace(/\d/g, c => D[c]), fromAr = t => +[...t].map(c => D.indexOf(c)).join('');
-// a refrain that stands twice on the page of its first place (55:13 and 55:16): the second line is the later ayah, not the
-// first again. Pages 580 (77:15, 77:19) and 589 (84:2, 84:5) have the same fault and still wait for their new text.
-const TWICE = new Set([531]);
+// an ayah that stands twice, in the same words, on the page of its first place: 55:13 and 55:16, 77:15 and 77:19, 84:2 and
+// 84:5. The second line is the later ayah, not the first again.
+const TWICE = new Set([531, 580, 589]);
 // a line that only ends like another ayah, so the letters alone cannot tell: page -> [as keyed, as it should be]
 const BY_HAND = { 534: ['data-a="55:56:3:56:8"', 'data-a="55:74:0:74:5"'] };
 export function pageRekeyer(map) {
