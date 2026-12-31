@@ -34,11 +34,11 @@ const PARTS = {
     await p.goto(base + '#m545-58-22'); await popped(p);
     await p.click('#mpTxt a.sm'); await until(p, () => document.querySelector('#mpSrcs').open, null, 'a source opens in its place');
     assert.strictEqual(await hash(p), '#m545-58-22');
-    // a page whose sources close by saying its examples from today are ours says so once, under the last source of the ayah;
-    // a page without that line, and an ayah that cites nothing, show nothing new
+    // every page's sources close by saying its examples from today are ours: said once, under the last source of the ayah;
+    // an ayah that cites nothing shows nothing new
     const ours = () => p.evaluate(() => ({ srcs: document.querySelectorAll('#mpSrcs li').length, line: [...document.querySelectorAll('#mpTxt .mp-own')].map(x => x.textContent), last: !!document.querySelector('#mpSrcs > ul + .mp-own:last-child'), quiet: [...document.querySelectorAll('#mpSrcs .mp-own')].every(x => parseFloat(getComputedStyle(x).fontSize) < parseFloat(getComputedStyle(document.querySelector('#mpSrcs li')).fontSize)), seen: document.querySelector('#mpTxt').innerText.includes('الأمثلة من حياتنا اليوم') }));
-    await p.goto(base + '#m604-112-1'); await until(p, () => document.querySelector('#mpSrcs') && /أحد/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')) && document.querySelector('#mpTxt .mp-end'));
-    const page604 = await ours(); assert.ok(page604.srcs && !page604.line.length && !page604.seen, 'no closing line on a page without it');
+    // page 604 holds three surahs in one block: the line stands under the ayat of each of them
+    for (const s of [112, 113, 114]) { await p.goto(base + `#m604-${s}-1`); await until(p, s => location.hash === `#m604-${s}-1` && document.querySelector('#mpSrcs') && document.querySelector('#mpTxt .mp-end'), s); const o = await ours(); assert.deepStrictEqual([o.srcs > 0, o.line.length, o.last], [true, 1, true], 'the closing line, once, under ' + s + ':1'); }
     await p.goto(base + '#m16-2-102'); await until(p, () => document.querySelector('#mpSrcs') && /سليمان/.test(document.querySelector('#mpTxt').textContent));
     assert.strictEqual((await ours()).seen, false, 'folded with the sources'); await p.click('#mpSrcs summary'); const page16 = await ours();
     assert.deepStrictEqual([page16.srcs > 1, page16.line, page16.last, page16.quiet, page16.seen], [true, ['الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.'], true, true, true], 'the closing line, once, after the last source, in smaller letters');
@@ -75,6 +75,9 @@ const PARTS = {
     // the text under the ayah is the explanation as it is written: a short sentence in the middle is not dropped (4:23, «وبناتكم» ابنتك وحفيدتك.)
     // 55:16 has the words of 55:13 and stands on the same page: it opens with its own passage
     await p.goto(base + '#m531-55-16'); await until(p, () => location.hash === '#m531-55-16' && /صلصال/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')) && !/إحدى وثلاثين/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')));
+    // so do 77:15 and 77:19, 84:2 and 84:5: each its own passage, and nothing of the other one
+    for (const [id, its, not] of [['580-77-15', 'كلمة تهديد', 'قوم نوح'], ['580-77-19', 'قوم نوح', 'كلمة تهديد'], ['589-84-2', 'سورة الانشقاق', 'ما في بطنها'], ['589-84-5', 'ما في بطنها', 'سورة الانشقاق']])
+      await until(p, ([id, its, not]) => { if (location.hash !== '#m' + id) { location.hash = '#m' + id; return false; } const t = document.querySelector('#mpTxt'), x = t.textContent.replace(/[\u064b-\u0652]/g, ''); return t.querySelector('.mp-end') && x.includes(its) && !x.includes(not); }, [id, its, not], id + ' opens with its own passage');
     // 14:2 and 14:3 share one passage, on a page whose first surah is another one: its heading opens both
     for (const a of [2, 3]) { await p.goto(base + '#m255-14-' + a); await until(p, () => /تتكلم الآيتان عن الكفار/.test(document.querySelector('#mpTxt').textContent)); assert.strictEqual(await p.evaluate(() => document.querySelector('#mpTxt').firstElementChild.className), 'mp-h', 'the heading stands over 14:' + a); }
     await p.goto(base + '#m81-4-23'); await until(p, () => /وحفيدتك/.test(document.querySelector('#mpTxt').textContent));
