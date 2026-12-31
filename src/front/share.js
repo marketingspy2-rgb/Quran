@@ -15,7 +15,8 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
   // pages (they end with the closing line OWN) have none, and every sentence of theirs counts.
   const META = /الصفحة|التفسير|المفسر|الآية الجاية|ذكرنا|سبق|[:：]$/;
   const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x && x.length < 260 && !/[:：]$/.test(x));
-  const lead = (max = 230) => { const all = sentences(), ss = OWN ? all : all.filter(x => !META.test(x)); const src = ss.length ? ss : all; let t = ''; for (const x of src) { if ((t + ' ' + x).length > max) break; t = (t + ' ' + x).trim(); } return t || (src[0] || ''); };
+  // a picture is sent alone, so a text that had to be cut never ends on a question whose answer was cut off
+  const lead = (max = 230) => { const all = sentences(), ss = OWN ? all : all.filter(x => !META.test(x)); const src = ss.length ? ss : all; const t = []; for (const x of src) { if ([...t, x].join(' ').length > max) break; t.push(x); } while (t.length > 1 && t.length < src.length && /؟[»"]?$/.test(t[t.length - 1]) && t.slice(0, -1).join(' ').length >= 60) t.pop(); return t.join(' ') || (src[0] || ''); };
   function wrap(ctx, text, w) {
     const out = []; let line = '';
     for (const word of text.split(/\s+/)) { const t = line ? line + ' ' + word : word; if (ctx.measureText(t).width > w && line) { out.push(line); line = word; } else line = t; }

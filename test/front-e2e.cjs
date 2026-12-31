@@ -72,6 +72,8 @@ const PARTS = {
     await p.goBack(); await until(p, () => !SHARE.isOpen()); await popped(p);
     assert.strictEqual(await hash(p), '#m545-58-22', 'back from the picture is the explanation');
     // the text under the ayah is the explanation as it is written: a short sentence in the middle is not dropped (4:23, «وبناتكم» ابنتك وحفيدتك.)
+    // 14:2 and 14:3 share one passage, on a page whose first surah is another one: its heading opens both
+    for (const a of [2, 3]) { await p.goto(base + '#m255-14-' + a); await until(p, () => /تتكلم الآيتان عن الكفار/.test(document.querySelector('#mpTxt').textContent)); assert.strictEqual(await p.evaluate(() => document.querySelector('#mpTxt').firstElementChild.className), 'mp-h', 'the heading stands over 14:' + a); }
     await p.goto(base + '#m81-4-23'); await until(p, () => /وحفيدتك/.test(document.querySelector('#mpTxt').textContent));
     await p.evaluate(() => { const draw = CanvasRenderingContext2D.prototype.fillText; window.drawn = []; CanvasRenderingContext2D.prototype.fillText = function (t, ...a) { window.drawn.push(t); return draw.call(this, t, ...a); }; });
     await p.click('#mpShare'); await until(p, () => SHARE.isOpen() && document.querySelector('#mpShr .mp-prev img'));
