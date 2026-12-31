@@ -67,7 +67,7 @@ function explain(p) {
     box.querySelectorAll('details.sources li[id]').forEach(li => { li.querySelectorAll('.src-back').forEach(x => x.remove()); src[li.id.slice(4)] = li.innerHTML.trim(); });
     const own = [...box.querySelectorAll('details.sources .src-x')].some(x => x.textContent.trim() === OURS) ? OURS : '';
     const add = (ks, h) => ks.forEach(k => (out[k] = out[k] || []).push(h));
-    let cur = null, first = null, textSince = true, pending = [], intro = [];
+    let cur = null, first = null, textSince = true, pending = [], head = [], intro = [];
     for (const el of [...box.children]) {
       // a heading waits: it opens the next ayah's explanation, or the next paragraph's
       if (el.tagName === 'H2') { pending.push(`<h4 class="mp-h">${el.innerHTML}</h4>`); continue; }
@@ -79,7 +79,9 @@ function explain(p) {
         if (ks.some(mine)) ks = ks.filter(mine);
         if (!ks.length) continue;
         ks.forEach(k => { verse[k] = verse[k] || el.querySelector('.v').textContent.trim(); });
-        cur = cur && !textSince ? cur.concat(ks.filter(k => !cur.includes(k))) : ks;
+        // the heading that opened the passage opens it for the verse lines that join it too
+        const more = cur && !textSince ? ks.filter(k => !cur.includes(k)) : null;
+        if (more) { head.forEach(h => add(more, h)); cur = cur.concat(more); } else { head = [...pending]; cur = ks; }
         if (!first) first = ks[0];
         if (pending.length) { pending.forEach(h => add(ks, h)); pending = []; }
         textSince = false;
