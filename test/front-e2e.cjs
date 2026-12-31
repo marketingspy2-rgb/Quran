@@ -37,7 +37,8 @@ const PARTS = {
     // a page whose sources close by saying its examples from today are ours says so once, under the last source of the ayah;
     // a page without that line, and an ayah that cites nothing, show nothing new
     const ours = () => p.evaluate(() => ({ srcs: document.querySelectorAll('#mpSrcs li').length, line: [...document.querySelectorAll('#mpTxt .mp-own')].map(x => x.textContent), last: !!document.querySelector('#mpSrcs > ul + .mp-own:last-child'), quiet: [...document.querySelectorAll('#mpSrcs .mp-own')].every(x => parseFloat(getComputedStyle(x).fontSize) < parseFloat(getComputedStyle(document.querySelector('#mpSrcs li')).fontSize)), seen: document.querySelector('#mpTxt').innerText.includes('الأمثلة من حياتنا اليوم') }));
-    const page545 = await ours(); assert.ok(page545.srcs && !page545.line.length && !page545.seen, 'no closing line on a page without it');
+    await p.goto(base + '#m604-112-1'); await until(p, () => document.querySelector('#mpSrcs') && /أحد/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')) && document.querySelector('#mpTxt .mp-end'));
+    const page604 = await ours(); assert.ok(page604.srcs && !page604.line.length && !page604.seen, 'no closing line on a page without it');
     await p.goto(base + '#m16-2-102'); await until(p, () => document.querySelector('#mpSrcs') && /سليمان/.test(document.querySelector('#mpTxt').textContent));
     assert.strictEqual((await ours()).seen, false, 'folded with the sources'); await p.click('#mpSrcs summary'); const page16 = await ours();
     assert.deepStrictEqual([page16.srcs > 1, page16.line, page16.last, page16.quiet, page16.seen], [true, ['الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.'], true, true, true], 'the closing line, once, after the last source, in smaller letters');
@@ -72,6 +73,8 @@ const PARTS = {
     await p.goBack(); await until(p, () => !SHARE.isOpen()); await popped(p);
     assert.strictEqual(await hash(p), '#m545-58-22', 'back from the picture is the explanation');
     // the text under the ayah is the explanation as it is written: a short sentence in the middle is not dropped (4:23, «وبناتكم» ابنتك وحفيدتك.)
+    // 55:16 has the words of 55:13 and stands on the same page: it opens with its own passage
+    await p.goto(base + '#m531-55-16'); await until(p, () => location.hash === '#m531-55-16' && /صلصال/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')) && !/إحدى وثلاثين/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')));
     // 14:2 and 14:3 share one passage, on a page whose first surah is another one: its heading opens both
     for (const a of [2, 3]) { await p.goto(base + '#m255-14-' + a); await until(p, () => /تتكلم الآيتان عن الكفار/.test(document.querySelector('#mpTxt').textContent)); assert.strictEqual(await p.evaluate(() => document.querySelector('#mpTxt').firstElementChild.className), 'mp-h', 'the heading stands over 14:' + a); }
     await p.goto(base + '#m81-4-23'); await until(p, () => /وحفيدتك/.test(document.querySelector('#mpTxt').textContent));
