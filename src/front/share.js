@@ -7,13 +7,16 @@ const SHARE = (() => {
 const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
   const C = { paper: '#FCF9F1', ink: '#1C1814', soft: '#93795A', gold: '#9C7E4E', beige: '#EADCBD', light: '#FBF6EA', band: 'rgba(120,228,170,.45)' };
   const V = 'Vazirmatn', HEAD = '#2D5A8C', VERSE = '#1E7A55';
-  let K = null, PGN = 0, L = null, NEXTK = null, on = false, opener = null, paras = [], rich = [], mode = 'pic', size = 'story', imgs = [];
+  let K = null, PGN = 0, OWN = '', L = null, NEXTK = null, on = false, opener = null, paras = [], rich = [], mode = 'pic', size = 'story', imgs = [];
   const el = () => $('mpShr');
   const link = () => `${SITE}#m${PGN}/${K}`;
   const ref = () => { const [s, a] = K.split(':'); return `سورة ${NAMES[s] || ''} · الآية ${AR(a)}`; };
+  // the older pages talk about the page and its commentators in places: those sentences do not open a picture. The new
+  // pages (they end with the closing line OWN) have none, and every sentence of theirs counts.
   const META = /الصفحة|التفسير|المفسر|الآية الجاية|ذكرنا|سبق|[:：]$/;
-  const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x.length > 25 && x.length < 260 && !/[:：]$/.test(x));
-  const lead = (max = 230) => { const all = sentences(), ss = all.filter(x => !META.test(x)); const src = ss.length ? ss : all; let t = ''; for (const x of src) { if ((t + ' ' + x).length > max) break; t = (t + ' ' + x).trim(); } return t || (src[0] || ''); };
+  const sentences = () => paras.flatMap(p => p.split(/(?<=[.؟!])\s+/)).map(x => x.trim()).filter(x => x && x.length < 260 && !/[:：]$/.test(x));
+  // a picture is sent alone, so a text that had to be cut never ends on a question whose answer was cut off
+  const lead = (max = 230) => { const all = sentences(), ss = OWN ? all : all.filter(x => !META.test(x)); const src = ss.length ? ss : all; const t = []; for (const x of src) { if ([...t, x].join(' ').length > max) break; t.push(x); } while (t.length > 1 && t.length < src.length && /؟[»"]?$/.test(t[t.length - 1]) && t.slice(0, -1).join(' ').length >= 60) t.pop(); return t.join(' ') || (src[0] || ''); };
   function wrap(ctx, text, w) {
     const out = []; let line = '';
     for (const word of text.split(/\s+/)) { const t = line ? line + ' ' + word : word; if (ctx.measureText(t).width > w && line) { out.push(line); line = word; } else line = t; }
@@ -145,7 +148,11 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
     // the explanation gets only the lines that fit above the reference line, so the two never overlap
     const top = story ? 150 : 110, bot = H - (story ? 220 : 170), pfs = story ? 46 : 40;
     const room = Math.max(1, Math.floor((bot - top - y - 20) / (pfs * 1.95)));
-    y += para(sx, lead(story ? 420 : 230), W - pd - 10, y, w - 20, pfs, 1.95, '#2E271E', Math.min(story ? 11 : 5, room));
+    // whole sentences only: when the ayah's own lines leave less room, the text ends at an earlier sentence, not in the middle of one
+    const max = Math.min(story ? 11 : 5, room); let text = lead(story ? 420 : 230);
+    sx.font = `500 ${pfs}px ${V}`;
+    for (let n = text.length - 1; n > 60 && wrap(sx, text, w - 20).length > max; n = Math.min(n - 1, text.length - 1)) text = lead(n);
+    y += para(sx, text, W - pd - 10, y, w - 20, pfs, 1.95, '#2E271E', max);
     const off = Math.max(top, top + (bot - top - y) / 2);
     ctx.drawImage(s, 0, 0, W, y + 20, 0, off, W, y + 20);
     refLine(ctx, W / 2, H - (story ? 150 : 110), story ? 34 : 30);
@@ -208,7 +215,7 @@ const { bsml, names, FRAME, SN, NAMES, ICO, isH, plain } = MUSHAF;
   }
   async function open(o) {
     const e = el(); if (!e) return;
-    K = o.k; PGN = o.pg; L = o.lines; NEXTK = o.nextK; on = true; opener = document.activeElement;
+    K = o.k; PGN = o.pg; OWN = o.own || ''; L = o.lines; NEXTK = o.nextK; on = true; opener = document.activeElement;
     // ﷺ in words: the app font has no glyph for it, and the fallback comes out as a smudge on the canvas
     const items = o.items.map(x => x.replace(/\uFDFA/g, 'صلى الله عليه وسلم'));
     paras = items.filter(x => !isH(x)).map(plain).filter(Boolean);

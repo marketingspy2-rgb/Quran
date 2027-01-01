@@ -34,6 +34,16 @@ const PARTS = {
     await p.goto(base + '#m545-58-22'); await popped(p);
     await p.click('#mpTxt a.sm'); await until(p, () => document.querySelector('#mpSrcs').open, null, 'a source opens in its place');
     assert.strictEqual(await hash(p), '#m545-58-22');
+    // every page's sources close by saying its examples from today are ours: said once, under the last source of the ayah;
+    // an ayah that cites nothing shows nothing new
+    const ours = () => p.evaluate(() => ({ srcs: document.querySelectorAll('#mpSrcs li').length, line: [...document.querySelectorAll('#mpTxt .mp-own')].map(x => x.textContent), last: !!document.querySelector('#mpSrcs > ul + .mp-own:last-child'), quiet: [...document.querySelectorAll('#mpSrcs .mp-own')].every(x => parseFloat(getComputedStyle(x).fontSize) < parseFloat(getComputedStyle(document.querySelector('#mpSrcs li')).fontSize)), seen: document.querySelector('#mpTxt').innerText.includes('الأمثلة من حياتنا اليوم') }));
+    // page 604 holds three surahs in one block: the line stands under the ayat of each of them
+    for (const s of [112, 113, 114]) { await p.evaluate(() => document.querySelector('#mpTxt').insertAdjacentHTML('beforeend', '<i class="was"></i>')); await p.goto(base + `#m604-${s}-1`); await until(p, s => location.hash === `#m604-${s}-1` && document.querySelector('#mpSrcs') && document.querySelector('#mpTxt .mp-end') && !document.querySelector('#mpTxt .was'), s); const o = await ours(); assert.deepStrictEqual([o.srcs > 0, o.line.length, o.last], [true, 1, true], 'the closing line, once, under ' + s + ':1'); }
+    await p.goto(base + '#m16-2-102'); await until(p, () => document.querySelector('#mpSrcs') && /سليمان/.test(document.querySelector('#mpTxt').textContent));
+    assert.strictEqual((await ours()).seen, false, 'folded with the sources'); await p.click('#mpSrcs summary'); const page16 = await ours();
+    assert.deepStrictEqual([page16.srcs > 1, page16.line, page16.last, page16.quiet, page16.seen], [true, ['الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.'], true, true, true], 'the closing line, once, after the last source, in smaller letters');
+    await p.goto(base + '#m24-2-160'); await until(p, () => document.querySelector('#mpTxt .mp-end') && !document.querySelector('#mpSrcs')); assert.deepStrictEqual((await ours()).line, [], 'an ayah that cites no source has no closing line');
+    await p.goto(base + '#m545-58-22'); await popped(p); await p.waitForSelector('#mpTxt .mp-li');
     await p.click('#mpTxt .mp-li'); await layer(p); assert.strictEqual(await hash(p), '#m545-58-22', 'an entry opens over the page');
     await p.goBack(); await popped(p); assert.ok(!(await p.$('#mpPop.ly')), 'one step back is the explanation');
     // the rest unfolds where it is, and an entry opened from an entry comes back a step at a time
@@ -47,6 +57,10 @@ const PARTS = {
     // a coloured mark stays on the ayah
     await p.goto(base + '#m545-58-22'); await popped(p); await p.click('#mpMark'); await p.click('.mk-s >> nth=0'); await p.click('#mpX'); await closed(p);
     assert.ok(await p.$('.mp-mark.m0')); await p.reload(); await p.waitForSelector('.mp-mark.m0');
+    // on a slow connection, «back» before the page of a linked ayah is drawn still leaves a drawn page, not an empty one
+    const q = await visit(); await q.route('**/mushaf/l/*.json*', async r => { await new Promise(f => setTimeout(f, 1500)); await r.continue().catch(() => {}); });
+    await q.goto(base + '#m72-3-167'); await q.waitForSelector('.mp-wait'); await q.goBack();
+    await until(q, () => location.hash === '#m72' && document.querySelectorAll('.mp-ln').length >= 13, null, 'an early «back» draws the page');
     // no scores, streaks or badges anywhere
     assert.ok(!/سلسلة|نقاط|وسام|أوسمة|ختم اليوم|جواز/.test(await p.evaluate(() => document.body.innerText)));
   },
@@ -58,6 +72,25 @@ const PARTS = {
     await until(p, () => { const c = document.querySelector('#mpShr canvas, #mpShr img'); return c && (c.naturalWidth || c.width) > 300; }, null, 'and is drawn');
     await p.goBack(); await until(p, () => !SHARE.isOpen()); await popped(p);
     assert.strictEqual(await hash(p), '#m545-58-22', 'back from the picture is the explanation');
+    // the text under the ayah is the explanation as it is written: a short sentence in the middle is not dropped (4:23, «وبناتكم» ابنتك وحفيدتك.)
+    // 55:16 has the words of 55:13 and stands on the same page: it opens with its own passage
+    await p.goto(base + '#m531-55-16'); await until(p, () => location.hash === '#m531-55-16' && /صلصال/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')) && !/إحدى وثلاثين/.test(document.querySelector('#mpTxt').textContent.replace(/[\u064b-\u0652]/g, '')));
+    // so do 77:15 and 77:19, 84:2 and 84:5: each its own passage, and nothing of the other one
+    for (const [id, its, not] of [['580-77-15', 'كلمة تهديد', 'قوم نوح'], ['580-77-19', 'قوم نوح', 'كلمة تهديد'], ['589-84-2', 'سورة الانشقاق', 'ما في بطنها'], ['589-84-5', 'ما في بطنها', 'سورة الانشقاق']])
+      await until(p, ([id, its, not]) => { if (location.hash !== '#m' + id) { location.hash = '#m' + id; return false; } const t = document.querySelector('#mpTxt'), x = t.textContent.replace(/[\u064b-\u0652]/g, ''); return t.querySelector('.mp-end') && x.includes(its) && !x.includes(not); }, [id, its, not], id + ' opens with its own passage');
+    // 14:2 and 14:3 share one passage, on a page whose first surah is another one: its heading opens both
+    for (const a of [2, 3]) { await p.goto(base + '#m255-14-' + a); await until(p, () => /تتكلم الآيتان عن الكفار/.test(document.querySelector('#mpTxt').textContent)); assert.strictEqual(await p.evaluate(() => document.querySelector('#mpTxt').firstElementChild.className), 'mp-h', 'the heading stands over 14:' + a); }
+    await p.goto(base + '#m81-4-23'); await until(p, () => /وحفيدتك/.test(document.querySelector('#mpTxt').textContent));
+    await p.evaluate(() => { const draw = CanvasRenderingContext2D.prototype.fillText; window.drawn = []; CanvasRenderingContext2D.prototype.fillText = function (t, ...a) { window.drawn.push(t); return draw.call(this, t, ...a); }; });
+    await p.click('#mpShare'); await until(p, () => SHARE.isOpen() && document.querySelector('#mpShr .mp-prev img'));
+    assert.ok((await p.evaluate(() => window.drawn.join(' '))).includes('ابنتك وحفيدتك'), 'a short sentence stays in the picture');
+    await p.goBack(); await until(p, () => !SHARE.isOpen());
+    // and the story starts at its start: «في الليلة التي سبقت معركة أُحد» holds «سبق», which only opens nothing on the older pages (3:167)
+    await p.goto(base + '#m72-3-167'); await until(p, () => /دعا رجل من الأنصار/.test(document.querySelector('#mpTxt').textContent));
+    await p.evaluate(() => { window.drawn = []; });
+    await p.click('#mpShare'); await until(p, () => SHARE.isOpen() && document.querySelector('#mpShr .mp-prev img'));
+    assert.ok((await p.evaluate(() => window.drawn.join(' '))).includes('دعا رجل من الأنصار ابنه'), 'the first sentence of the story opens the picture');
+    await p.goBack(); await until(p, () => !SHARE.isOpen());
     await p.goto(base + '#s-quraysh'); await p.waitForSelector('#mpLy .share-b');
     await p.evaluate(() => { navigator.share = undefined; });
     await p.$eval('.share-b', b => b.click()); await wait(p, 400);

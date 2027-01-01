@@ -51,20 +51,23 @@ const BISM = b => String.fromCharCode(b > 1 ? b : 0xF8D6);
 const keysOf = a => { const [su, a1, , a2] = a.split(':').map(Number); const out = []; for (let x = a1; x <= (a2 || a1); x++) out.push(su + ':' + x); return out; };
 const pageKeys = L => { const o = []; for (const l of L) for (const r of l.r || []) if (!o.includes(r[0])) o.push(r[0]); return o; };
 const inRange = (p, k) => { const [s, a] = k.split(':').map(Number); return cmpK(p.from, [s, a]) <= 0 && cmpK([s, a], p.to) <= 0; };
+// the line that closes a page's sources, where the page has it: its examples from today are ours
+const OURS = 'الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.';
 // what the page's explanation says about each ayah (the live explain(), reading the packed page files). Two fixes
 // found by the review: verse lines that follow one another share the explanation that comes after them (before, only
 // the last one got it, and 380 ayat showed none), and a verse line counts as an ayah of this page when the page's own
 // explanation covers it, even if the page font draws it on the next page (56 ayat)
 function explain(p) {
   // (a surah hidden from the control panel until it is published: its pages open, without their explanation)
-  if (!p || HID.has(p.num)) return Promise.resolve({ out: {}, verse: {}, src: {}, ok: true });
+  if (!p || HID.has(p.num)) return Promise.resolve({ out: {}, verse: {}, src: {}, own: '', ok: true });
   return EXP[p.pg] || (EXP[p.pg] = Promise.all([getText(`stories/${p.slug}.html`), layout(p.pg).catch(() => null)]).then(([html, L]) => {
     const box = new DOMParser().parseFromString(`<div>${html}</div>`, 'text/html').body.firstChild;
     const on = new Set(L ? pageKeys(L.l) : []), mine = k => on.has(k) || inRange(p, k);
     const out = {}, verse = {}, src = {};
     box.querySelectorAll('details.sources li[id]').forEach(li => { li.querySelectorAll('.src-back').forEach(x => x.remove()); src[li.id.slice(4)] = li.innerHTML.trim(); });
+    const own = [...box.querySelectorAll('details.sources .src-x')].some(x => x.textContent.trim() === OURS) ? OURS : '';
     const add = (ks, h) => ks.forEach(k => (out[k] = out[k] || []).push(h));
-    let cur = null, first = null, textSince = true, pending = [], intro = [];
+    let cur = null, first = null, textSince = true, pending = [], head = [], intro = [];
     for (const el of [...box.children]) {
       // a heading waits: it opens the next ayah's explanation, or the next paragraph's
       if (el.tagName === 'H2') { pending.push(`<h4 class="mp-h">${el.innerHTML}</h4>`); continue; }
@@ -76,7 +79,9 @@ function explain(p) {
         if (ks.some(mine)) ks = ks.filter(mine);
         if (!ks.length) continue;
         ks.forEach(k => { verse[k] = verse[k] || el.querySelector('.v').textContent.trim(); });
-        cur = cur && !textSince ? cur.concat(ks.filter(k => !cur.includes(k))) : ks;
+        // the heading that opened the passage opens it for the verse lines that join it too
+        const more = cur && !textSince ? ks.filter(k => !cur.includes(k)) : null;
+        if (more) { head.forEach(h => add(more, h)); cur = cur.concat(more); } else { head = [...pending]; cur = ks; }
         if (!first) first = ks[0];
         if (pending.length) { pending.forEach(h => add(ks, h)); pending = []; }
         textSince = false;
@@ -91,8 +96,8 @@ function explain(p) {
     }
     if (cur && pending.length) pending.forEach(h => add(cur, h));
     if (first && intro.length) out[first] = intro.concat(out[first] || []);
-    return { out, verse, src, ok: true };
-  }).catch(() => { delete EXP[p.pg]; return { out: {}, verse: {}, src: {}, ok: false }; }));
+    return { out, verse, src, own, ok: true };
+  }).catch(() => { delete EXP[p.pg]; return { out: {}, verse: {}, src: {}, own: '', ok: false }; }));
 }
 // what else is written about an ayah: [weight, kind, id, title, section], the closest first
 function relOf(k, pg) {
@@ -161,7 +166,7 @@ async function showPage(el, h) {
   // on arrival the bars show themselves, then leave the page alone
   if (away && !want && !atop) { chrome = true; clearTimeout(chromeT); chromeT = setTimeout(() => { if (!document.querySelector('.mp-bar :focus-visible')) setChrome(false); }, 3200); }
   away = false;
-  const fresh = PG !== r.pg || !el.querySelector('.mp-read');
+  const fresh = PG !== r.pg || !LINES || !el.querySelector('.mp-read');   // (no lines yet: this call cancels the one that was loading them)
   if (!el.querySelector('.mp-read')) { el.innerHTML = shellHTML; wire(el); }
   if (fresh) { PG = r.pg; LINES = null; NEXTK = null; pageTitle(); }
   // what stands over the page does not wait for the page to be drawn (an ayah's explanation does: it lights its lines)
@@ -345,7 +350,7 @@ async function openPop(k, viaHash) {
   if (e.out[k] && at) countRead(at.slug);
   const paras = e.out[k];
   if (!paras && !e.ok) { txt.innerHTML = `<div class="mp-wait">تعذّر تحميل الشرح الآن.<br><button type="button" class="mp-retry" data-retry>حاول مرة أخرى</button></div>`; requestAnimationFrame(cue); return; }
-  txt.innerHTML = (paras ? paras.map(x => isH(x) ? x : `<p>${x}</p>`).join('') + `<div class="mp-end">انتهى شرح الآية</div>` + srcBox(paras, e.src)
+  txt.innerHTML = (paras ? paras.map(x => isH(x) ? x : `<p>${x}</p>`).join('') + `<div class="mp-end">انتهى شرح الآية</div>` + srcBox(paras, e.src, e.own)
     : nearBtn(ks, i, e)) + bridge(k, rel);
   txt.scrollTop = 0;
   requestAnimationFrame(cue);
@@ -366,10 +371,10 @@ function showPop() {
   setChrome(false);
   $('mpage').classList.add('peek'); $('mpRead').inert = true; if (pageEl) pageEl.classList.add('peek');
 }
-// the sources this ayah's own explanation cites, folded under it
-function srcBox(paras, src) {
+// the sources this ayah's own explanation cites, folded under it, and under the last of them the page's closing line
+function srcBox(paras, src, own) {
   const ns = [...new Set((paras.join(' ').match(/data-s="\d+"/g) || []).map(x => x.slice(8, -1)))].filter(n => src[n]).sort((a, b) => a - b);
-  return ns.length ? `<details class="mp-srcs" id="mpSrcs"><summary>المصادر</summary><ul>${ns.map(n => `<li data-n="${n}" tabindex="-1">${src[n]} <button type="button" data-ret="${n}" aria-label="ارجع إلى موضعها في الشرح">↩︎</button></li>`).join('')}</ul></details>` : '';
+  return ns.length ? `<details class="mp-srcs" id="mpSrcs"><summary>المصادر</summary><ul>${ns.map(n => `<li data-n="${n}" tabindex="-1">${src[n]} <button type="button" data-ret="${n}" aria-label="ارجع إلى موضعها في الشرح">↩︎</button></li>`).join('')}</ul>${own ? `<p class="mp-own">${own}</p>` : ''}</details>` : '';
 }
 // an ayah explained together with its neighbour: straight to that one, the next first
 function nearBtn(ks, i, e) {
@@ -516,7 +521,7 @@ async function shareAyah() {
   const k = open; if (!k || !LINES) return;
   const e = await explain(at || byPg[PG]); if (open !== k) return;
   curD++; try { history.pushState({ d: curD, shr: 1 }, ''); } catch (x) {} STK.length = curD; stkSet(curD, overK());
-  SHARE.open({ k, pg: PG, lines: LINES, nextK: NEXTK, items: e.out[k] || [] });
+  SHARE.open({ k, pg: PG, lines: LINES, nextK: NEXTK, items: e.out[k] || [], own: e.own });
 }
 function wire(el) {
   $('mpX').onclick = () => closePop();

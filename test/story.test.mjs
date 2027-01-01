@@ -209,6 +209,51 @@ test('smooth narration: a [phrase]{n} mark links to numbered source n at the bot
   assert.throws(() => parsePages(pmd.replace('2. **ظلما', '3. **ظلما'), '027-an-naml.md'), /should be number 2/);
 });
 
+test('a new page: the colour of verses is for the Quran only, not for the words of the people in its stories', () => {
+  // page 93 is an-Nisa 92 to 94; the three words of Hudhayfa stand, by chance, in an-Nur 22 too
+  const page = (closing, text, name = 'النساء', head = '٩٣: من الآية ٩٢ إلى الآية ٩٤', file = '004-an-nisa.md') => renderStory(parsePages(`# سورة ${name} مع المصحف
+
+## صفحة ${head}
+
+${text} [كما في الصحيح]{1}.
+
+<details>
+<summary>المصادر</summary>
+
+1. **الخبر.** البخاري.
+
+${closing}
+
+</details>
+`, file)[0], null, null).html, green = h => [...h.matchAll(/<span class="qv">«([^»]*)»/g)].map(m => m[1]);
+  const ours = 'الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.';
+  assert.deepStrictEqual(green(page(ours, 'فقال: «يغفر الله لكم». وقال: «الله أكبر». والآية تقول: «فتبينوا»')), ['فتبينوا']);
+  assert.deepStrictEqual(green(page(ours, 'قال: «تحرير رقبة مؤمنة»، ثم «إن الله لا يغفر أن يشرك به»')), ['تحرير رقبة مؤمنة', 'إن الله لا يغفر أن يشرك به'], 'a letter joined to the first word left out; a long verse of another page');
+  assert.deepStrictEqual(green(page('**ملاحظة:** نص.', 'فقال: «يغفر الله لكم»')), ['يغفر الله لكم'], 'the older pages stay as they are');
+  // page 156 is al-Araf 44 to 51: 7:50 has the word «الماء», and content/pages-qv.tsv says that there it is the Prophet's answer
+  assert.deepStrictEqual(green(page(ours, 'قال: «الماء». والآية تقول: «أفيضوا علينا من الماء»', 'الأعراف', '١٥٦: من الآية ٤٤ إلى الآية ٥١', '007-al-araf.md')), ['أفيضوا علينا من الماء'], 'a word of the page said by a person');
+});
+
+test('a line «-words» in pages-qv.tsv takes the colour off words the page\'s ayat hold only by chance', () => {
+  // page 109 is al-Maida 10 to 13; «لا» there is the Prophet's ﷺ answer in a hadith
+  const html = renderStory(parsePages(`# سورة المائدة مع المصحف
+
+## صفحة ١٠٩: من الآية ١٠ إلى الآية ١٣
+
+قالوا: ألا نقتله؟ قال: «لا». والآية تقول: «فاعف عنهم واصفح» [كما في الصحيح]{1}.
+
+<details>
+<summary>المصادر</summary>
+
+1. **الخبر.** البخاري.
+
+الأمثلة من حياتنا اليوم من عندنا، وليست منقولة عن المفسرين.
+
+</details>
+`, '005-al-maida.md')[0], null, null).html;
+  assert.deepStrictEqual([...html.matchAll(/<span class="qv">«([^»]*)»/g)].map(m => m[1]), ['فاعف عنهم واصفح']);
+});
+
 test('illustrations sit after the paragraph they name, and a wrong anchor fails the build', async () => {
   const { placeFigures } = await import('../scripts/story.mjs');
   const s = parseStory(md, '112-al-ikhlas.md');

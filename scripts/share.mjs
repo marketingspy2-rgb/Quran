@@ -2,6 +2,15 @@
 // can print the mushaf's own text and the right surah and ayah number (never the story's typing of it).
 import { wordKey } from './story.mjs';
 
+// The few words our pages type differently from the app's mushaf text (word keys: ours, then the mushaf's).
+// Looked up only when a verse was not found as typed, so a verse that is found today keeps its place.
+const SPELL = {
+  تتلوا: 'تتلو', ويبصط: 'ويبسط', بصطه: 'بسطه', الزني: 'الزنا', نجي: 'ننجي', بنعمه: 'بنعمت', بايكم: 'باييكم',
+  اءذا: 'ااذا', اءنا: 'اانا', اءنك: 'اانك', والو: 'وان لو',
+};
+// Openings of surahs that are too short to look for as a word. Alone on a line they are the first word of the surah.
+const LETTERS = ['ص', 'ق', 'ن', 'طه', 'طس', 'يس', 'حم', 'الم', 'الر', 'طسم'];
+
 // One surah as a flat list of words: [ayah, index in ayah, key].
 function flat(ayahs) {
   const out = [];
@@ -27,11 +36,18 @@ export function makeLocator(ayahsBySurah) {
   // is found in الصف and not in الحشر, whose first ayah has the same words)
   return (text, surah) => {
     const keys = text.split(/\s+/).map(wordKey).filter(Boolean);
-    if (keys.length < 2 && !(keys.length === 1 && keys[0].length >= 4)) return null;
     const first = [].concat(surah || []);
-    for (const s of first) { const r = find(keys, s); if (r) return r; }
-    for (let s = 1; s <= flats.length; s++) if (!first.includes(s)) { const r = find(keys, s); if (r) return r; }
-    return null;
+    if (keys.length === 1 && LETTERS.includes(keys[0])) {
+      const s = first.find(n => flats[n - 1][0][2] === keys[0]);
+      return s ? `${s}:1:0:1:0` : null;
+    }
+    if (keys.length < 2 && !(keys.length === 1 && keys[0].length >= 4)) return null;
+    const search = ks => {
+      for (const s of first) { const r = find(ks, s); if (r) return r; }
+      for (let s = 1; s <= flats.length; s++) if (!first.includes(s)) { const r = find(ks, s); if (r) return r; }
+      return null;
+    };
+    return search(keys) || (keys.some(k => Object.hasOwn(SPELL, k)) ? search(keys.flatMap(k => Object.hasOwn(SPELL, k) ? SPELL[k].split(' ') : k)) : null);
   };
 }
 
